@@ -1,0 +1,582 @@
+[
+	{
+		"id": "e12-intercultural-orientation",
+		"stage": "intercultural",
+		"title": "Use what you know",
+		"skill": "Orientierungswissen über die Zielkulturen in vielfältigen Situationen anwenden und fremdsprachige Konventionen zu Distanz und Nähe beachten.",
+		"bindings": [
+			"2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Orientierungswissen ist dein Wissen über Gebräuche, Erwartungen und Kommunikationsregeln der Zielkulturen. Du nutzt es in konkreten Situationen: Wer wird mit Vor- und Nachname angesprochen, wann wechselt man zum Vornamen, was bedeutet eine förmliche Anrede, und wie viel Nähe eine Frage zulässt.",
+			"Fremdsprachige Konventionen zu Distanz und Nähe sind Muster, keine Grenzen. In vielen englischsprachigen Arbeitswelten wird zügig der Vorname verwendet, ohne dass damit Geringschätzung verbunden ist; in formellen Kontexten bleiben Titel und Nachname die Regel. Maßgeblich ist die Situation, nicht das Herkunftsland, und deine Beobachtung bleibt eine überprüfbare Annahme.",
+			"Eine gute Vorbereitung verbindet Wissen mit Offenheit: Du wählst eine Form, die zur Situation passt, und prüfst im Gespräch, ob sie angenommen wird. So entsteht kein Urteil über eine ganze Kultur, sondern eine nachvollziehbare Entscheidung für einen Moment."
+		],
+		"material": "English offers several ways to show how close you are to another person, and each one carries an expectation.\n\nA title plus a surname is the safe form in a first email: Dear Ms Adeyemi, I am writing about the exchange week. If someone says, Please call me Nora, the invitation is clear and the surname is no longer needed.\n\nUsing first names early is not the same as being informal. In many offices and classrooms a first name is simply the normal way to address a colleague, and keeping the surname can create more distance than the speaker intended.\n\nNot every question invites an answer. How do you do? is a formal greeting that is rarely used now, while How are you? is often only a greeting, like Hallo. Questions about age, salary or somebody’s family are unusual between colleagues; you wait until the other person offers that ground.\n\nWhen you are unsure, you can ask about the question itself: Is first name all right, or would you prefer a title? That question counts as care, not as a mistake.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the text say about using first names early in an English-speaking workplace?",
+			"answer": "It is often the normal way to address a colleague and does not signal disrespect.",
+			"wrong": [
+				"It shows that the speaker wants to keep a formal distance.",
+				"It is only acceptable after the other person has formally invited it."
+			],
+			"explanation": "Im Text steht, der Vorname sei in vielen Büros und Klassenzimmern die normale Anrede und kein Mangel an Respekt; der Nachname kann sogar mehr Distanz schaffen als beabsichtigt."
+		},
+		"takeaway": "Formen der Anrede sind Konventionen, keine Grenzen: Wähle sie nach Situation und Wirkung, nicht nach Herkunftsland, und prüfe deine Annahme im Gespräch.",
+		"practice": [
+			{
+				"prompt": "In your first email you write: Dear ___, thank you for the invitation.",
+				"answers": [
+					"Ms Adeyemi",
+					"Ms. Adeyemi"
+				],
+				"feedback": "Titel und Nachname wahren Distanz und passen zur förmlichen Anrede einer ersten E-Mail; den Vornamen verwendet man erst nach der ausdrücklichen Einladung."
+			},
+			{
+				"prompt": "A colleague greets you with: Hello, how ___ you? You answer with the same question.",
+				"answers": [
+					"are"
+				],
+				"feedback": "How are you? dient heute als Begrüßungsformel; die förmliche Variante How do you do? wird kaum noch verwendet und erwartet keine Antwort."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the first three lines of an email to Ms Adeyemi, who runs the international office where you will spend four weeks. Include a greeting that keeps a respectful distance and one sentence about the exchange week. Use words from the material.",
+				"model": "Dear Ms Adeyemi, thank you for your email about the exchange week. I am writing to confirm that I have received the programme and that I am looking forward to the visit.",
+				"criteria": [
+					"Die Anrede verwendet Titel und Nachnamen und wahrt damit die distanzierte Form einer ersten E-Mail.",
+					"Die Begrüßung entspricht dem Register einer förmlichen Nachricht an eine dir unbekannte Person.",
+					"Ein konkreter Bezug zur Austauschwoche ist im ersten Satz erkennbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You will spend four weeks in a school abroad. Write an email of about one hundred and twenty words to your host family. Explain how you would like to be addressed, how you will address students of your own age and how you will address the teachers, and give one reason for each choice.",
+				"model": "Dear Sam and Nia, thank you for having me. I would like to be called by my first name, Anja, because that is how I speak to my friends, but I am happy to use a title if you prefer it. With students of my age I will use first names as well; with your teachers I will begin with a title such as Ms or Mr until someone invites me to do otherwise. I chose these forms because I want to be friendly without being too informal in a school I do not know yet.",
+				"criteria": [
+					"Die gewünschte eigene Anrede wird begründet und nicht bloß genannt.",
+					"Für Gleichaltrige und für Lehrkräfte werden unterschiedliche Formen der Anrede gewählt.",
+					"Die Registerwahl ist als eigene Entscheidung mit Blick auf die neue Umgebung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Distanz, Nähe oder Situation?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "distance",
+						"label": "Distance",
+						"note": "Titel, Nachname und förmliche Anrede schaffen Distanz und passen zu offiziellen Anlässen."
+					},
+					{
+						"id": "closeness",
+						"label": "Closeness",
+						"note": "Vorname, Spitzname und lockere Begrüßung signalisieren Nähe, oft ohne Respektverlust."
+					},
+					{
+						"id": "situation",
+						"label": "Situation",
+						"note": "Die konkrete Situation entscheidet, welche Form passt, nicht das Herkunftsland allein."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "The head teacher signs her mail with a title and a surname. What do you write first?",
+					"explanation": "Titel und Nachname sind die sichere distanzierte Form, bis die andere Person eine andere Form anbietet.",
+					"answer": "distance"
+				},
+				{
+					"label": "A colleague says: Please call me Nora! What does that offer you?",
+					"explanation": "Die ausdrückliche Einladung erlaubt den Vornamen; Nähe entsteht durch die angebotene Form, nicht durch die Nationalität.",
+					"answer": "closeness"
+				},
+				{
+					"label": "You are unsure which form fits. What decides it?",
+					"explanation": "Situation, Alter und Wirkung sind der Maßstab; Orientierungswissen bleibt eine überprüfbare Annahme.",
+					"answer": "situation"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-intercultural-perspectives",
+		"stage": "intercultural",
+		"title": "Change perspective, check assumptions",
+		"skill": "Eigene Wahrnehmungen und Vorurteile hinterfragen, einen Perspektivenwechsel vollziehen und verschiedene Perspektiven abwägen.",
+		"bindings": [
+			"2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"ted-adichie"
+		],
+		"paragraphs": [
+			"Jede Wahrnehmung beginnt mit einer Auswahl: Du bemerkst einen Ausschnitt und hältst ihn für das Ganze. Ein Perspektivenwechsel heißt, diese Auswahl sichtbar zu machen, die Sicht einer anderen Person zu rekonstruieren und beide Sichten am selben Gegenstand zu prüfen, statt eine davon zur Wahrheit zu erklären.",
+			"Ein Text hilft dabei, wenn er mehrere Stimmen nebeneinander stehen lässt. Lege für jede Stimme fest: Was sieht sie? Was kann sie nicht sehen? Welche Annahme steckt dahinter? Erst wenn die Unterschiede benannt sind, kannst du deine eigene Deutung relativieren und bei Bedarf revidieren.",
+			"Die Formel dafür ist einfach: Wahrnehmung beschreiben, Annahme benennen, Gegenperspektive suchen, Urteil zurückstellen. Wer Perspektiven abwägt, formuliert sie als begründete Deutung und nicht als Eigenschaft einer ganzen Gruppe."
+		],
+		"material": "One Tuesday, three accounts.\n\nFemi: When the rain came, our football match was called off and we carried the chairs into the hall. I was disappointed, but the maths group used the two hours to finish the project for the science fair.\n\nMs Doyle: For me the rain was a problem of planning, not a lost lesson. I moved the project groups into the hall on Thursday anyway, because the fair does not move. I also noticed that Femi wrote the list of materials.\n\nAoife: I arrived at nine and saw a wet field, a crowded hall and a lot of paper. Nobody told me that the match had been cancelled, so my first version of the day was wrong. A visitor sees the result, not the decision.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Aoife say that her first version of the day was wrong?",
+			"answer": "She had seen the result of the change but not the decision behind it.",
+			"wrong": [
+				"She had arrived too late to see the match being called off.",
+				"She thought the science fair project had been cancelled as well."
+			],
+			"explanation": "Aoife beschreibt genau diesen Unterschied: Sie sieht das Ergebnis der Planung, aber nicht die Entscheidung; nur die weitere Information macht ihre Deutung korrigierbar."
+		},
+		"takeaway": "Perspektivenwechsel heißt: eigene Wahrnehmung beschreiben, Annahme benennen, Gegenperspektive suchen und das eigene Urteil erst danach formulieren.",
+		"practice": [
+			{
+				"prompt": "Femi is disappointed because the match was called off, but he also uses the two hours to ___ the project.",
+				"answers": [
+					"finish"
+				],
+				"feedback": "Er nennt beide Folgen: die Enttäuschung über den Ausfall und zugleich die Arbeit, die aus den Stunden im Saal entstanden ist."
+			},
+			{
+				"prompt": "Ms Doyle moved the project groups into the hall on Thursday anyway, because the fair does not ___.",
+				"answers": [
+					"move"
+				],
+				"feedback": "Für sie ist der Termin der entscheidende Bezugspunkt; eine Terminverschiebung löst das Problem aus ihrer Sicht nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a comparison with the headings What Femi sees and What Ms Doyle sees. Use three details from the text for each heading, and add one sentence that names the difference between their plans.",
+				"model": "Femi sees the match called off because of the rain, the chairs carried into the hall and the maths group using the two hours to finish the project for the science fair. Ms Doyle sees a planning problem rather than a lost lesson: she moved the project groups into the hall on Thursday anyway, the fair does not move, and she noticed that Femi wrote the list of materials. Femi measures the day by what was lost, Ms Doyle by what has to happen next.",
+				"criteria": [
+					"Für beide Stimmen werden je drei konkrete Details aus dem Text benannt.",
+					"Der Unterschied zwischen Erwartung und Planung wird in einem Satz benannt.",
+					"Die Gegenüberstellung bleibt bei den beiden Personen und verallgemeinert nicht zu nationalen Typen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You noticed a habit among your exchange partners that seems strange to you: they always invite you to join them after the lesson ends, without asking first. Write about one hundred and twenty words. Describe your first reading of the habit, then explain what the partners might make of it, and finish with the question you would ask to check.",
+				"model": "At first I read the invitation as an order, because nobody asked whether I had time. My reading made the invitation sound impolite and left the partners as people who expect obedience. A different reading is possible: the invitation may be the normal way of saying that I am welcome to stay, and it may carry no pressure at all, because the offer can always be declined. What the habit means depends on what is expected after the lesson, and I do not know that yet. The question I would ask is simple: is there anything you would like me to do if I cannot stay?",
+				"criteria": [
+					"Die erste Deutung wird als eigene Wahrnehmung beschrieben, nicht als allgemeine Regel.",
+					"Die Gegenperspektive wird als mögliche Lesart formuliert und nicht als bewiesene Wahrheit.",
+					"Die abschließende Frage prüft die Annahme, statt sie zu bestätigen oder zu verwerfen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Meine Deutung, die andere Sicht, der gemeinsame Rahmen",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "my-reading",
+						"label": "My first reading",
+						"note": "Die eigene Deutung wird benannt: Was du siehst, was du ergänzt, was du nicht weißt."
+					},
+					{
+						"id": "other-reading",
+						"label": "Another reading",
+						"note": "Die Sicht der anderen Person wird rekonstruiert, mit ihren Motiven und ihrem Rahmen."
+					},
+					{
+						"id": "common-ground",
+						"label": "Common ground",
+						"note": "Der gemeinsame Bezugsrahmen trägt das Abwägen: Was beide beschreiben können."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "Which detail shows what Femi expected on that Tuesday?",
+					"explanation": "Seine Erwartung steht im Text: Der ausgefallene Spielplan gehört zu Femis erster Lesart des Tages.",
+					"answer": "my-reading"
+				},
+				{
+					"label": "What can both accounts state without guessing?",
+					"explanation": "Der Regen, der verlegte Unterricht und die Projektarbeit stehen in beiden Berichten und bilden den gemeinsamen Rahmen.",
+					"answer": "common-ground"
+				},
+				{
+					"label": "What does Ms Doyle see that Femi does not mention?",
+					"explanation": "Für die Lehrerin ist der Termin der Fair entscheidend, für Femi der Ausfall des Spiels; beide lesen denselben Tag anders.",
+					"answer": "other-reading"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-intercultural-values",
+		"stage": "intercultural",
+		"title": "Read values and human rights",
+		"skill": "Werte, Haltungen und Einstellungen der Gesprächspartner erkennen, fremde und eigene Werte reflektieren und an international gültigen Konventionen messen.",
+		"bindings": [
+			"2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"un-udhr"
+		],
+		"paragraphs": [
+			"Werte zeigen sich nicht in Etiketten, sondern in Entscheidungen: Wer von muss, sollte, darf oder hätte nicht spricht, verrät, was er für verbindlich hält. Du liest Werte aus einem Text, indem du Modalverben, Begründungen und Gegenargumente sammelst und fragst, welche Handlung die Person damit schützt oder verlangt.",
+			"International gültige Konventionen, etwa die Menschenrechtserklärung der Vereinten Nationen, geben dir einen wertneutralen Vergleichsmaßstab: Du prüfst, ob eine Position Freiheit, Gleichheit, Beteiligung oder Schutz voraussetzt, statt sie mit dem Etikett des Herkunftslands zu bewerten. Der Maßstab prüft die Aussage, nicht die Person.",
+			"Angemessen reagieren heißt: Du benennst den Wert, den du erkannt hast, formulierst deine eigene Haltung dazu und lässt der anderen Person Raum für ihre Begründung. So wird aus einer Begegnung kein Verhör, sondern ein Gespräch über gemeinsame Maßstäbe."
+		],
+		"material": "Voices at the school council, Bellhaven International School.\n\nMrs Kalu, parent representative: A decision about our children must not be taken in a room the families never enter. I do not ask for a vote on every question, but I ask to be heard before a decision is made.\n\nTom Fleming, head teacher: Fairness means the same rule for everyone. If we change the rule for one group, we must be able to explain to every family why the same rule does not fit them. That is harder, but it is fairer.\n\nAoife Byrne, student representative: Nobody has asked me what I think about my own data. I am not against the school caring for us; I only want to know who reads my file, and I want to say no.\n\nChair: So we have three requests: to be heard before a decision, to apply the same rule to everyone, and to know who may read your own information.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which value does Tom Fleming defend most clearly in his statement?",
+			"answer": "That the same rule should apply to everyone, even if it is harder to defend.",
+			"wrong": [
+				"That every family should decide each question by a vote.",
+				"That the school should stop collecting information about students."
+			],
+			"explanation": "Seine Begründung nennt ausdrücklich dieselbe Regel für alle und den Preis dieser Fairness; Beteiligung fordert Mrs Kalu, Schutz der eigenen Daten Aoife Byrne."
+		},
+		"takeaway": "Werte erkennst du an Begründungen, nicht an Etiketten: Was muss geschützt werden, wer soll beteiligt sein, und welche Konvention prüft diese Forderung?",
+		"practice": [
+			{
+				"prompt": "Mrs Kalu asks to be ___ before a decision is made, because a decision about our children must not be taken in a room the families never enter.",
+				"answers": [
+					"heard"
+				],
+				"feedback": "Ihre Forderung lautet Beteiligung vor der Entscheidung; am stärksten zeigt sie das Modalverb must in ihrer Begründung."
+			},
+			{
+				"prompt": "Tom Fleming says that applying the same rule to everyone is harder, but it is ___.",
+				"answers": [
+					"fairer",
+					"fair"
+				],
+				"feedback": "Er stellt den Preis in den Vordergrund: Die Regel bleibt gleich, die Begründung wird schwieriger, das Ergebnis fairer."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Collect the values from the text. Make a list with three lines, one line for each speaker. For every line name the value, the modal verb or phrase that shows it, and one request the speaker makes. Use only what the text says.",
+				"model": "Mrs Kalu: value of participation; modal verb must; request to be heard before a decision. Tom Fleming: value of equal treatment; modal verb must; request that the same rule applies to everyone. Aoife Byrne: value of privacy and autonomy; phrases want to know and want to say no; request to know who reads her file and to be allowed to refuse.",
+				"criteria": [
+					"Für jede der drei Stimmen wird ein Wert mit dem sprachlichen Beleg im Text benannt.",
+					"Die Modalverben und Schlüsselphrasen tragen die Beweislast, nicht bloße Etiketten.",
+					"Die Wünsche der Sprecherinnen und Sprecher werden getrennt wiedergegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "The school council has to answer Aoife Byrne. Write a reply of about one hundred and twenty words that names the value behind her request, agrees with the part you find convincing, and states one limit or one question you would still like to ask. Keep the tone respectful.",
+				"model": "Dear Aoife, your request rests on a value the school also claims: that a student should have a say in what happens to her own information. We agree that students must be able to say no, and we will explain who may read a file and for what reason. One part we cannot simply promise: some information has to stay available for support and for safety. We would rather answer that question openly than repeat a promise we cannot keep. Would you like to see the form that lists these cases?",
+				"criteria": [
+					"Der Wert hinter der Forderung wird benannt und mit der Bitte der Sprecherin verbunden.",
+					"Zustimmung und Grenze sind getrennt formuliert, ohne die Person abzuwerten.",
+					"Die Frage am Ende ist offen und prüft die eigene Position, statt sie zu verdecken."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wert, Konvention oder passende Reaktion",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "value",
+						"label": "Value in the wording",
+						"note": "Modalverben und Begründungen zeigen, was die Person für verbindlich hält."
+					},
+					{
+						"id": "convention",
+						"label": "International convention",
+						"note": "Ein wertneutraler Maßstab prüft die Aussage: Freiheit, Gleichheit, Beteiligung, Schutz."
+					},
+					{
+						"id": "response",
+						"label": "A fitting response",
+						"note": "Wert benennen, eigene Haltung zeigen, Raum für die Begründung der anderen lassen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "Which article of the declaration could test the request about the school file?",
+					"explanation": "Artikel 12 schützt die Privatsphäre; er prüft die Aussage, ohne die Person oder ihre Kultur zu bewerten.",
+					"answer": "convention"
+				},
+				{
+					"label": "Which words in Mrs Kalu’s statement reveal her value?",
+					"explanation": "Das Modalverb must zusammen mit dem Wunsch, gehört zu werden, zeigt, dass sie Beteiligung für verbindlich hält.",
+					"answer": "value"
+				},
+				{
+					"label": "You want to answer Tom Fleming. What does a fitting reply do?",
+					"explanation": "Sie benennt den Wert, zeigt die eigene Haltung und lässt Raum für seine Begründung, statt ihn zu widerlegen.",
+					"answer": "response"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-intercultural-discourses",
+		"stage": "intercultural",
+		"title": "Read texts in their cultural dimension",
+		"skill": "Fremdsprachige Texte und Diskurse in ihrer fremdkulturellen Dimension deuten und Missverständnisse sowie Konflikte erkennen und klären.",
+		"bindings": [
+			"2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Fremdsprachige Texte und Diskurse tragen Regeln, die sie nicht aussprechen: Wer eine Einladung annimmt, eine Frage stellt oder eine Ablehnung formuliert, folgt einer Erwartung, die im Text nur durch Handlungen sichtbar wird. Du deutest diese fremdkulturelle Dimension, indem du Handlung, Erwartung und mögliche Fehldeutung auseinanderhältst.",
+			"Ein Missverständnis entsteht oft nicht aus böser Absicht, sondern aus einer verschiedenen Bedeutung. Auf englisch kann dasselbe Wort einmal eine Einladung und einmal eine Anweisung sein, und ein Satz kann Dank oder nur Höflichkeit ausdrücken. Erst wenn du die konkurrierenden Lesarten benennst, kannst du den Konflikt klären statt ihn zu bewerten.",
+			"Klären heißt konkret handeln: die unausgesprochene Regel aussprechen, die eigene Deutung überprüfen, eine Formulierung anbieten, die beide Lesarten trägt, und die nächste Begegnung so vorbereiten, dass die Deutung nicht wieder preisgegeben wird."
+		],
+		"material": "Culture corner, the newsletter of Bellhaven International School for the exchange week.\n\nOn Thursday afternoon our class has a sharing table. Everyone brings a dish from home and tells the story of it. You are expected to stay until the last container is empty, because leaving early says: the food was not worth it. Last year a visitor said thank you, took a small portion and left after ten minutes. Nobody meant her any harm, but the class read her plate as a verdict on the whole table, and the conversation went quiet for a week.\n\nThe teachers learned two things from it. First, the ritual is not about the food at all; it is about being a guest in someone else’s home. Second, a guest from another culture cannot be expected to know the rules of a table she has never seen. So this year the rules are written down, and every guest is told them before the first shared meal: stay for the story, try one thing, and you may say honestly that you cannot eat something.\n\nThe class council asked for one more rule, and it is this: if you cannot stay, you explain, and the explanation is part of the hospitality.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the newsletter, what did the class read into the visitor’s early departure?",
+			"answer": "That the food and the whole table were not worth it.",
+			"wrong": [
+				"That the visitor had understood the rules but did not want to follow them.",
+				"That the shared meal had been cancelled by the teachers."
+			],
+			"explanation": "Der Text sagt, die Klasse habe die kleine Portion als Urteil über den ganzen Tisch gelesen; getragen wird die Regel von Gastlichkeit, nicht vom Essen selbst."
+		},
+		"takeaway": "Ein kultureller Text trägt Regeln, die er nicht ausspricht: Lies die Szene in ihrer Dimension, benenne das Missverständnis und kläre es mit einer konkreten Handlung.",
+		"practice": [
+			{
+				"prompt": "The ritual of the sharing table is not about the food; it is about being a ___ in someone else’s home.",
+				"answers": [
+					"guest"
+				],
+				"feedback": "Der Newsletter deutet das Mahl als Gastschaft; ein Gast kann die Regeln eines fremden Tisches deshalb nicht einfach voraussetzen."
+			},
+			{
+				"prompt": "If you cannot stay at the shared meal, you ___, and the explanation is part of the hospitality.",
+				"answers": [
+					"explain"
+				],
+				"feedback": "Die Regel des Schulrats verlangt eine Erklärung; genau diese Regel verhindert das Missverständnis vom Vorjahr."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Work through the newsletter in three steps. First, name the unwritten rule of the sharing table. Second, write down what the visitor misunderstood and what the class misunderstood. Third, write one sentence a guest could say to leave without insulting anyone.",
+				"model": "Rule: staying until the containers are empty shows that the food and the story were welcome, and leaving early reads as a verdict. The guest misunderstood the meaning of an early exit, the class read the small portion as rejection. A guest could say: I am honoured by the invitation, but I have to leave now; I would love the recipe and I will cook it at home.",
+				"criteria": [
+					"Die unausgesprochene Regel wird als Regel benannt und nicht als Essensvorliebe gedeutet.",
+					"Beide Seiten des Missverständnisses werden getrennt und mit Textbezug beschrieben.",
+					"Die Klärungsformulierung nennt Anlass und Dank und klingt nicht vorwurfsvoll."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are the exchange teacher. The class council wants to publish the rules of the sharing table for the next visitors. Write a notice of about one hundred and twenty words for the school website: explain the meaning of the ritual, describe what a guest can do if they cannot stay, and name one change that prevents misunderstandings.",
+				"model": "Every Thursday our class shares food from home and tells the story of each dish. The rule behind the table is hospitality: a guest is welcome to stay, to try something and to listen to the story. This year we write the rules down, and we tell every guest about them before the first meal, because nobody can follow a rule they have never been told. Guests who cannot stay may leave with a short explanation, and that explanation is part of the welcome, not a refusal. One change: each guest is asked at the door what they cannot eat, so that no one is surprised by a dish they have to avoid.",
+				"criteria": [
+					"Die Bedeutung des Rituals wird erklärt, ohne die Praxis als exotisch zu markieren.",
+					"Die Regel für Gäste ist so formuliert, dass sie ein Missverständnis verhindert.",
+					"Die angekündigte Änderung ist praktisch umsetzbar und am Text orientiert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Regel, welches Missverständnis, welche Klärung?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "rule",
+						"label": "The unwritten rule",
+						"note": "Die Regel steckt im Ritual und bestimmt, was ein Gast tun soll, ohne dass sie ausgesprochen wird."
+					},
+					{
+						"id": "misreading",
+						"label": "The misreading",
+						"note": "Beide Seiten lesen die Szene unterschiedlich; das Missverständnis liegt in der Bedeutung, nicht in den Absichten."
+					},
+					{
+						"id": "repair",
+						"label": "The clarification",
+						"note": "Klären heißt: Regel benennen, Erklärung ermöglichen, nächste Begegnung vorbereiten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "What did the class read into the visitor’s small portion?",
+					"explanation": "Die Klasse deutete die Portion als Urteil über den ganzen Tisch; genau diese Deutung erzeugte die Stille.",
+					"answer": "misreading"
+				},
+				{
+					"label": "What could have prevented the misunderstanding this year?",
+					"explanation": "Klären heißt hier: die Regel vor der Mahlzeit benennen und den Gästen die Erklärung ermöglichen, wenn sie nicht bleiben können.",
+					"answer": "repair"
+				},
+				{
+					"label": "What is the real purpose of the sharing table?",
+					"explanation": "Der Text nennt Gastschaft als Zweck; das Essen ist der Anlass, nicht der Grund der Feier.",
+					"answer": "rule"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-intercultural-encounters",
+		"stage": "intercultural",
+		"title": "Stay open in real encounters",
+		"skill": "Sich auf interkulturelle Kommunikationssituationen einlassen, das eigene sprachliche Verhalten reflektieren und in herausfordernden Situationen reflektiert agieren.",
+		"bindings": [
+			"2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Begegnungen verlaufen selten wie geplant. Du verstehst einzelne Wörter, verlierst aber den Faden, oder eine Formulierung klingt strenger als gemeint. Das ist normal und kein Zeichen mangelnder Vorbereitung. Entscheidend ist, was du dann tust: Nachfragen, paraphraseieren, dein Verständnis prüfen und die Situation mit den Mitteln lösen, die dir zur Verfügung stehen.",
+			"Reflexion wirkt dort, wo sie konkret ist. Notiere nach einer Begegnung, was du gesagt hast, wie dein Gegenüber reagiert hat und was du beim nächsten Mal anders machen würdest. Kurze Formulierungen wie Could you say that again? oder Did I understand you correctly that...? tragen weiter, wo eine lange Rechtfertigung den Gesprächsfaden zerreißt.",
+			"Souverän handelst du, wenn du Fremdes auf seinen Hintergrund beziehst, ohne es sofort zu bewerten: Du fragst nach dem Grund, kennzeichnest deine Beobachtung als Beobachtung, und du hältst deine eigene Position offen, solange dir Informationen fehlen."
+		],
+		"material": "Messages from the first week of the exchange.\n\nMessage 1, Ruth to you: Hi! Just to say that you should come to the youth club on Friday. You will love it.\n\nYou understand it as an order. Ruth means: come if you feel like it. There is no penalty for staying away, and nobody will ask why.\n\nMessage 2, you to Ruth: Sorry, I did not catch that. Could you say that again?\n\nRuth answers: I said that you should come on Friday. She repeats the same words and means the same thing. The words stay; your understanding of them is what changed.\n\nMessage 3, Ruth to you: We will see you at the club then. You read this as a promise. For Ruth it is only a good guess.\n\nMessage 4, you to Ruth: Shall we go together? I have not decided yet.\n\nRuth answers: Sure, if you want. No pressure. The question makes the distance smaller, because now both of you know what is open and what is decided.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In message four, what changes by asking Shall we go together?",
+			"answer": "Both partners now know what is open and what is decided.",
+			"wrong": [
+				"Ruth now knows that you do not want to go at all.",
+				"The invitation becomes a fixed appointment that you cannot cancel."
+			],
+			"explanation": "Die Frage macht die Lage explizit: Du hast noch nicht entschieden, und Ruth signalisiert, dass es keinen Druck gibt; genau diese Klarheit fehlte vorher."
+		},
+		"takeaway": "Wenn du nicht sicher bist, klärst du die Bedeutung, statt zu raten: Frage nach, prüfe dein Verständnis und halte deine Position offen, solange Informationen fehlen.",
+		"practice": [
+			{
+				"prompt": "You did not understand her sentence. You say: Sorry, I did not catch that. Could you ___ that again?",
+				"answers": [
+					"say"
+				],
+				"feedback": "Die Formel fordert eine Wiederholung an, ohne die andere Person zu beschuldigen, und hält den Gesprächsfaden offen."
+			},
+			{
+				"prompt": "To check what you understood, you say: Did I understand you correctly ___ you would come if you felt like it?",
+				"answers": [
+					"that"
+				],
+				"feedback": "Das that nach richtig macht deine Verdutung überprüfbar und gibt deinem Gegenüber die Möglichkeit, sie zu korrigieren."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Prepare for your first meeting with your exchange partner. Write three short sentences: one that asks for a word you did not understand, one that checks your understanding of a rule of the school, and one that says honestly what you can and what you cannot do. Keep every sentence under fifteen words.",
+				"model": "Could you say that again, please? Just to be sure: am I allowed to come to the club without my partner? I can join the activities on Monday, but I cannot stay for the evening event.",
+				"criteria": [
+					"Die drei Sätze erfüllen je eine Funktion: Klärung, Prüfung und ehrliche Grenze.",
+					"Die Formulierungen bleiben höflich und knapp, ohne den Gesprächsfluss zu stoppen.",
+					"Die genannte Grenze ist konkret und nicht allgemein abgelehnt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken reflection for your exchange partner and note down your key points. In about one hundred and fifty words, describe one moment when you misunderstood something during your first week, explain which strategy helped you to keep the conversation going, and say what you will try next. Speak with your notes in front of you and do not read them out.",
+				"model": "One moment stands out: on Tuesday I did not understand why my partner laughed at my question about lunch, so I said nothing and felt left out. Asking directly was what saved the conversation: I said, I am not sure what you mean, please. She explained that the question was the way of joining in, and we talked about the canteen for ten minutes. Next week I will name the moment when I have not understood, instead of waiting for the other side to guess. I also want to keep my notes short enough to look at and not read.",
+				"criteria": [
+					"Die Reflexion nennt eine konkrete Situation, eine eigene Reaktion und eine gewählte Strategie.",
+					"Die Sprechweise ist frei formuliert und stützt sich auf Stichpunkte, statt abzulesen.",
+					"Der Vorsatz für die nächste Begegnung ist überprüfbar und ohne Schuldzuweisung formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Reparieren, prüfen oder die eigene Wirkung reflektieren",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "repair",
+						"label": "Repair the message",
+						"note": "Nachfragen, paraphrasieren, um Wiederholung bitten: kurz und ohne Vorwurf."
+					},
+					{
+						"id": "check",
+						"label": "Check your understanding",
+						"note": "Eigene Deutung laut wiederholen, damit die andere Person sie korrigieren kann."
+					},
+					{
+						"id": "reflect",
+						"label": "Reflect on your effect",
+						"note": "Was hast du gesagt, wie wurde reagiert, was änderst du beim nächsten Mal?"
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "After the meeting, what belongs in your notes?",
+					"explanation": "Was du gesagt hast, wie dein Gegenüber reagiert hat und was du beim nächsten Mal anders machst.",
+					"answer": "reflect"
+				},
+				{
+					"label": "You did not understand a rule. What do you do first?",
+					"explanation": "Du fragst nach oder paraphrasierst, statt zu raten; nur so bleibt das Gespräch beweglich.",
+					"answer": "repair"
+				},
+				{
+					"label": "How do you check that you have understood the rule?",
+					"explanation": "Du wiederholst deine eigene Deutung, damit die andere Person sie korrigieren kann.",
+					"answer": "check"
+				}
+			]
+		}
+	}
+]

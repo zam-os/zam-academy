@@ -1,0 +1,551 @@
+[
+	{
+		"id": "e11-midlands-industrialisation",
+		"stage": "global",
+		"title": "Industry reshapes the Midlands",
+		"skill": "Industrialisierung im UK mit Technik, Arbeit, Stadtentwicklung, Umwelt und sozialem Wandel erklären.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"govuk"
+		],
+		"paragraphs": [
+			"Industrialisierung veränderte Produktion, Verkehr und Stadtwachstum. In den Midlands verbanden Kohle, Eisen, Maschinen, Kanäle und Fabriken Arbeit und Kapital. Einkommen und Mobilität wuchsen neben gefährlicher Arbeit, Umweltlast und Klassenunterschieden.",
+			"Eine Analyse fragt nach Energie, Rohstoffen, Verkehr, Arbeitsorganisation und Stadtstruktur. Industrielle Landschaft ist zugleich Infrastruktur, Erinnerung und ökologische Altlast; Technik allein erzählt nicht die Sozialgeschichte."
+		],
+		"material": "A canal links coal, iron and a factory. A worker diary records long shifts and unsafe work. A later redevelopment turns the site into housing. The industrial past appears in infrastructure and memory, not only in a famous inventor.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What captures industrialisation best?",
+			"answer": "Technical change connected with work, urban growth and environmental cost.",
+			"wrong": [
+				"A list of machines.",
+				"The replacement of all labour."
+			],
+			"explanation": "Industrialisierung verband Produktion, Arbeit, Städte und Umwelt."
+		},
+		"takeaway": "Industrialisierung = Technik + Energie + Verkehr + Arbeit + Stadt + Umwelt. Nutzen und Kosten mit Akteuren erklären.",
+		"practice": [
+			{
+				"prompt": "Coal and iron were linked by canal and ___.",
+				"answers": [
+					"rail"
+				],
+				"feedback": "Verkehrssysteme verbanden Rohstoffe und Markt."
+			},
+			{
+				"prompt": "Factory change altered working ___.",
+				"answers": [
+					"conditions"
+				],
+				"feedback": "Arbeitsbedingungen gehören zur Sozialgeschichte."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Chain coal and iron to growth and pollution.",
+				"model": "Resources support production. Canal and rail connect market. Jobs grow towns. Dense housing and emissions create health and environment costs.",
+				"criteria": [
+					"Ressourcen und Technik werden mit Produktion und Verkehr verbunden.",
+					"Arbeitskräfte und Stadtwachstum erklären die räumliche Entwicklung.",
+					"Soziale und Umweltkosten werden nicht als Nebeneffekt weggelassen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan an industrial exhibition.",
+				"model": "Show a tool, a shift record and a canal map. Ask who received the wealth and who carried bodily and environmental costs.",
+				"criteria": [
+					"Werkzeug, Arbeitsquelle und Transportkarte bilden drei verschiedene Objektarten.",
+					"Arbeit sowie Umweltbelastung stehen neben Erfindung und Produktivität.",
+					"Die Ausstellung enthält eine kritische Leitfrage zu Nutzen und Kosten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Technik, Arbeit oder Umwelt?",
+				"pieces": [
+					{
+						"id": "machine",
+						"label": "Machine and transport",
+						"note": "Technik erhöhte Output und Reichweite."
+					},
+					{
+						"id": "work",
+						"label": "Working conditions",
+						"note": "Lohn, Zeit und Sicherheit zeigen gesellschaftliche Wirkung."
+					},
+					{
+						"id": "environment",
+						"label": "Coal and pollution",
+						"note": "Energie und Abfall prägen Umwelt und Gesundheit."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "environment",
+					"label": "Smoke, waste and water",
+					"explanation": "Energie und Abfall prägen Umwelt und Gesundheit."
+				},
+				{
+					"answer": "machine",
+					"label": "Canal, steam and factory",
+					"explanation": "Technik erhöhte Output und Reichweite."
+				},
+				{
+					"answer": "work",
+					"label": "Shift book and safety notice",
+					"explanation": "Lohn, Zeit und Sicherheit zeigen gesellschaftliche Wirkung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-globalisation",
+		"stage": "global",
+		"title": "Globalisation has several routes",
+		"skill": "Globalisierung als Austausch von Waren, Kapital, Arbeit, Daten und Kultur mit Chancen, Abhängigkeiten und Umweltfolgen erklären.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"worldbank"
+		],
+		"paragraphs": [
+			"Globalisierung bezeichnet grenzüberschreitende Verflechtungen, nicht einen Vertrag oder Zustand. Lieferketten verbinden Rohstoff, Produktion, Konsum und Dienstleistung; Kapital, Menschen, Daten und Gesetze bewegen sich unterschiedlich.",
+			"Chancen wie Spezialisierung und Austausch stehen neben Abhängigkeit, ungleicher Verteilung und Transportemissionen. Systemanalyse fragt nach Knoten, Regeln, Macht und externen Kosten, nicht nur nach Marken und Produktvielfalt."
+		],
+		"material": "A jacket is designed in London, woven elsewhere, sewn in another country and sold online. A port delay affects the whole chain. The final price hides labour, transport and environmental costs; connection does not prove fairness.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which model shows globalisation well?",
+			"answer": "A connected production chain with rules, labour, transport and consumption.",
+			"wrong": [
+				"One isolated country.",
+				"A list of brands."
+			],
+			"explanation": "Verflechtung und Verteilung gehören zusammen."
+		},
+		"takeaway": "Globalisierung = Verflechtung von Gütern, Kapital, Arbeit, Daten und Kultur. Kette, Regeln, Macht, Umwelt und Verteilung analysieren.",
+		"practice": [
+			{
+				"prompt": "A supply ___ links design, production and sale.",
+				"answers": [
+					"chain"
+				],
+				"feedback": "Die Lieferkette zeigt Orte und Stufen."
+			},
+			{
+				"prompt": "Global links create benefits and ___.",
+				"answers": [
+					"dependencies"
+				],
+				"feedback": "Wichtige Knoten erzeugen Abhängigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Map a jacket chain with benefit, dependency and cost.",
+				"model": "Benefit: specialisation. Dependency: a port delay. Environmental cost: materials and international transport.",
+				"criteria": [
+					"Mindestens drei Stationen der Lieferkette sind räumlich oder funktional verbunden.",
+					"Ein möglicher Nutzen und eine konkrete Abhängigkeit werden unterschieden.",
+					"Material- oder Transportkosten werden als Umweltfolge benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Judge the claim that online shopping makes the world equal.",
+				"model": "Ask who gains access, whose labour is visible, which rules protect work and who carries transport costs. Availability alone does not prove equality.",
+				"criteria": [
+					"Mindestens drei Kriterien zu Arbeit, Regeln, Zugang oder Umwelt prüfen Gleichheit.",
+					"Produktverfügbarkeit wird von gerechter Verteilung unterschieden.",
+					"Die Antwort benennt, welche Evidenz für die Behauptung fehlen würde."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Chance, Abhängigkeit oder Umwelt?",
+				"pieces": [
+					{
+						"id": "chance",
+						"label": "Specialisation",
+						"note": "Verflechtung kann Austausch und Zugang erweitern."
+					},
+					{
+						"id": "dependency",
+						"label": "One delayed port",
+						"note": "Ein Knotenpunkt beeinflusst spätere Stufen."
+					},
+					{
+						"id": "environment",
+						"label": "Material and transport",
+						"note": "Lieferketten verbrauchen Energie und verschieben Kosten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "chance",
+					"label": "Design and production cooperate globally.",
+					"explanation": "Verflechtung kann Austausch und Zugang erweitern."
+				},
+				{
+					"answer": "dependency",
+					"label": "A port delay stops delivery.",
+					"explanation": "Ein Knotenpunkt beeinflusst spätere Stufen."
+				},
+				{
+					"answer": "environment",
+					"label": "Long routes require energy.",
+					"explanation": "Lieferketten verbrauchen Energie und verschieben Kosten."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-california-digital",
+		"stage": "global",
+		"title": "California and the digital economy",
+		"skill": "Digitalisierung und Innovationsstandorte am Beispiel Kaliforniens mit Arbeit, Infrastruktur, Kapital, Daten und sozialer Wirkung verbinden.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"worldbank"
+		],
+		"paragraphs": [
+			"Kalifornien ist ein Symbol digitaler Innovation, doch ein Innovationsstandort umfasst auch Universitäten, Kapital, Fachkräfte, Infrastruktur, Recht und globalen Handel. Hinter Plattformkomfort liegen prekäre Arbeit, Wohnkosten und Energiebedarf.",
+			"Eine App-Oberfläche zeigt wenig über Arbeits- und Datenbeziehungen. Analyse fragt, wem eine Plattform dient, welche Daten sie sammelt und welche Risiken sie auf Nutzer, Betriebe oder Beschäftigte verschiebt."
+		],
+		"material": "A delivery app looks simple. Behind it link dispatch data, drivers, restaurants, devices, roads and payment rules. A promotional clip highlights convenience; a worker interview adds unstable schedules and risk.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is an app interface incomplete?",
+			"answer": "It hides labour, data, infrastructure and risk behind convenience.",
+			"wrong": [
+				"Digital tools cannot connect people.",
+				"Only physical goods create work."
+			],
+			"explanation": "Die Oberfläche zeigt Nutzen, nicht die Produktionsbeziehungen."
+		},
+		"takeaway": "Digitalökonomie = Interface + Arbeit + Daten + Infrastruktur + Kapital + Regeln. Nutzerkomfort und Standortmythos von Verteilung trennen.",
+		"practice": [
+			{
+				"prompt": "A visible app hides data and labour ___.",
+				"answers": [
+					"infrastructure"
+				],
+				"feedback": "Infrastruktur liegt hinter der Oberfläche."
+			},
+			{
+				"prompt": "A platform can shift ___ to workers.",
+				"answers": [
+					"risk"
+				],
+				"feedback": "Arbeits- und Finanzrisiken können verschoben werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Draw the hidden delivery system.",
+				"model": "Order and platform data connect restaurant, worker, device, road and energy. Payment and risk rules shape every link.",
+				"criteria": [
+					"Mindestens vier Akteure, Systeme oder Ressourcen stehen hinter der App.",
+					"Daten und technische Infrastruktur sind sichtbar.",
+					"Zahlungs-, Arbeits- oder Risikoregeln verbinden die Kettenglieder."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare a promo with a worker interview.",
+				"model": "The promo shows speed; the interview shows unstable time and risk. A missing question is independent evidence on long-term pay and data practice.",
+				"criteria": [
+					"Werbeversprechen und Arbeitsinterview werden als zwei Quellenperspektiven verglichen.",
+					"Eine echte Informationslücke wird als Prüfauftrag formuliert.",
+					"Die Antwort vermeidet, eine der Quellen für das ganze System sprechen zu lassen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Interface, Arbeit oder Infrastruktur?",
+				"pieces": [
+					{
+						"id": "interface",
+						"label": "App convenience",
+						"note": "Die Oberfläche reduziert Komplexität."
+					},
+					{
+						"id": "work",
+						"label": "Worker and seller",
+						"note": "Menschen tragen Zeit- und Produktionskosten."
+					},
+					{
+						"id": "system",
+						"label": "Data and infrastructure",
+						"note": "Server, Daten, Verkehr und Regeln verbinden die Plattform."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "work",
+					"label": "Unstable shifts and delivery risk",
+					"explanation": "Menschen tragen Zeit- und Produktionskosten."
+				},
+				{
+					"answer": "system",
+					"label": "Dispatch, roads and devices",
+					"explanation": "Server, Daten, Verkehr und Regeln verbinden die Plattform."
+				},
+				{
+					"answer": "interface",
+					"label": "Tap once and track a delivery.",
+					"explanation": "Die Oberfläche reduziert Komplexität."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-ai-digital-world",
+		"stage": "global",
+		"title": "AI: potential, error and responsibility",
+		"skill": "Künstliche Intelligenz mit Zweck, Daten, Bias, Transparenz und menschlicher Verantwortung bewerten.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"fullfact",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Ein KI-System erzeugt Ausgaben aus Daten, Regeln und Modellen; eine Ausgabe ist kein automatischer Wahrheitsbeweis. Nützliche Aufgaben sind begrenzte Vorschläge, Struktur oder Vergleich, wenn Zweck und Fehlerkosten sichtbar sind.",
+			"Bias kann aus Datenauswahl, Zieldefinition oder Kontext entstehen. Verantwortlicher Einsatz dokumentiert Grenzen, prüft Beispiele, erlaubt Einspruch und hält Menschen für Folgen verantwortlich."
+		],
+		"material": "A system ranks comments for a review team. Sarcasm or a minority register may be misread. The team tests a sample, offers appeal and records who changed a decision; the model assists and responsibility remains human.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes AI use responsible?",
+			"answer": "Clear purpose, error checks, human review and an appeal route.",
+			"wrong": [
+				"Automated output is always objective.",
+				"No record of a decision is necessary."
+			],
+			"explanation": "Zweck, Prüfung, Verantwortung und Einspruch machen Einsatz überprüfbar."
+		},
+		"takeaway": "KI = Werkzeug mit Zweck und Grenzen. Daten + Ziel + Kontext können Bias erzeugen. Prüfen, dokumentieren, entscheiden und Einspruch ermöglichen.",
+		"practice": [
+			{
+				"prompt": "A model does not remove human ___.",
+				"answers": [
+					"responsibility"
+				],
+				"feedback": "Menschen tragen die Verantwortung für Folgen."
+			},
+			{
+				"prompt": "Underrepresented data can create ___.",
+				"answers": [
+					"bias"
+				],
+				"feedback": "Datenauswahl kann Gruppen systematisch benachteiligen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "List risk, test and safeguard for comment ranking.",
+				"model": "Risk: misreading sarcasm. Test: compare false flags across registers. Safeguard: human appeal and documented changes.",
+				"criteria": [
+					"Ein konkretes Risiko wie Fehlklassifikation oder Bias ist benannt.",
+					"Ein Test vergleicht eine Stichprobe über relevante Gruppen oder Registers.",
+					"Menschlicher Einspruch und dokumentierte Änderung begrenzen die Automatisierung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a policy for a school research project.",
+				"model": "Name the task, enter no private learner text, verify claims, record corrections and keep the student responsible for the final analysis.",
+				"criteria": [
+					"Der Zweck des KI-Einsatzes und der Datenschutz sind eng begrenzt.",
+					"Faktische Ausgaben werden extern verifiziert statt übernommen.",
+					"Verantwortung und finale Urheberschaft bleiben bei Menschen und Lernenden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zweck, Fehler oder Verantwortung?",
+				"pieces": [
+					{
+						"id": "purpose",
+						"label": "Clear purpose",
+						"note": "Begrenzung vermeidet eine pauschale Wahrheitsrolle."
+					},
+					{
+						"id": "error",
+						"label": "Bias and sampling",
+						"note": "Stichproben prüfen systematische Fehler."
+					},
+					{
+						"id": "human",
+						"label": "Review and appeal",
+						"note": "Menschen dokumentieren und tragen Folgen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "human",
+					"label": "A learner can appeal a changed decision.",
+					"explanation": "Menschen dokumentieren und tragen Folgen."
+				},
+				{
+					"answer": "purpose",
+					"label": "Rank likely comments for checking.",
+					"explanation": "Begrenzung vermeidet eine pauschale Wahrheitsrolle."
+				},
+				{
+					"answer": "error",
+					"label": "Sarcasm in a minority register is misread.",
+					"explanation": "Stichproben prüfen systematische Fehler."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-world-englishes",
+		"stage": "global",
+		"title": "World Englishes, Globish and belonging",
+		"skill": "Englisch als Weltsprache, World Englishes und Globish hinsichtlich Verständlichkeit, Variation und Identität reflektieren.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge",
+			"british-library"
+		],
+		"paragraphs": [
+			"World Englishes beschreibt regionale Varietäten mit eigener Geschichte und Norm. Globish oder English as a lingua franca betont funktionale internationale Verständigung. Varietäten sind Systeme, keine defekten Annäherungen an eine einzige Norm.",
+			"Verständlichkeit hängt von Fachbegriff, Akzent, Register und kultureller Erwartung ab. Nachfragen, Umschreibung und gemeinsames Fachregister können mehr leisten als eine Forderung nach identischer Aussprache."
+		],
+		"material": "At an online meeting, participants use different words and accents. The meeting succeeds because speakers confirm key terms and paraphrase, not because everyone sounds identical. The minutes use a shared technical register.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How do the two concepts differ?",
+			"answer": "World Englishes focuses on varieties and identity; Globish on contact function.",
+			"wrong": [
+				"World Englishes has no grammar.",
+				"Both require one accent."
+			],
+			"explanation": "Varietät/Identität und funktionaler Kontakt sind unterschiedliche Perspektiven."
+		},
+		"takeaway": "World Englishes = regionale Varietät und Identität. Globish = funktionale Verständigung. Intelligibility durch Anpassung, nicht Akzentverbot.",
+		"practice": [
+			{
+				"prompt": "A regional variety can carry local ___.",
+				"answers": [
+					"identity"
+				],
+				"feedback": "Sprachvariation verbindet Ausdruck und Zugehörigkeit."
+			},
+			{
+				"prompt": "A shared technical ___ supports a meeting.",
+				"answers": [
+					"register"
+				],
+				"feedback": "Gemeinsames Fachregister verbessert Verständlichkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain variety and contact function in two pairs.",
+				"model": "World Englishes focuses on regional variety and identity; Globish focuses on shared contact use. Neither makes all speakers identical.",
+				"criteria": [
+					"World Englishes wird mit regionaler Varietät und Identität erklärt.",
+					"Globish oder lingua franca wird mit einer funktionalen Kontaktrolle erklärt.",
+					"Keine der beiden Perspektiven fordert identische Aussprache aller Sprechenden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Create three repair strategies for an international meeting.",
+				"model": "Paraphrase the term, ask the speaker to confirm it and write one shared definition in the minutes. This clarifies without erasing identity.",
+				"criteria": [
+					"Drei konkrete repair strategies für Mehrdeutigkeit sind vorhanden.",
+					"Die Strategien sichern Verständlichkeit durch Umschreibung, Nachfrage oder Notiz.",
+					"Die sprachliche Identität des Gegenübers wird dabei nicht abgewertet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Varietät, Kontakt oder Verständigung?",
+				"pieces": [
+					{
+						"id": "variety",
+						"label": "World Englishes",
+						"note": "Regionale Formen tragen Geschichte und Identität."
+					},
+					{
+						"id": "function",
+						"label": "Globish / lingua franca",
+						"note": "Ein Kontaktkode unterstützt internationale Kommunikation."
+					},
+					{
+						"id": "repair",
+						"label": "Clarify and adapt",
+						"note": "Nachfragen und Umschreiben erhöhen Intelligibility."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "variety",
+					"label": "A local pattern carries identity.",
+					"explanation": "Regionale Formen tragen Geschichte und Identität."
+				},
+				{
+					"answer": "function",
+					"label": "A shared code supports a meeting.",
+					"explanation": "Ein Kontaktkode unterstützt internationale Kommunikation."
+				},
+				{
+					"answer": "repair",
+					"label": "Could you define that key term?",
+					"explanation": "Nachfragen und Umschreiben erhöhen Intelligibility."
+				}
+			]
+		}
+	}
+]

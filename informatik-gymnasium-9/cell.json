@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:informatik-gymnasium-9",
-  "version": "2026.11.1",
+  "version": "2026.12.1",
   "title": "Informatik 9 Gymnasium (ZAM Academy)",
   "description": "LehrplanPLUS Informatik 9 (NTG, Gymnasium Bayern): Funktionen und Tabellenkalkulation, Datenbanken und SQL, objektorientierte Modellierung und Programmierung, Datenschutz. 19 Lektionen in 4 Etappen mit Werkstätten, zweistufigen Aufgaben und 57 verknüpften Abrufkarten.",
   "publisher": "ZAM Academy",
@@ -338,7 +338,7 @@
           "question": "In C2 steht =B2*E1, E1 enthält die Klassengröße. Nach dem Kopieren bis C5 zeigen C3 bis C5 nur 0 €. Erkläre den Fehler und korrigiere die Formel.",
           "concept": "Der Bezug auf E1 wandert zu leeren Zellen; richtig ist =B2*$E$1.",
           "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-zellbezug",
-          "sample_solution": "Beide Bezüge in =B2*E1 sind relativ. Beim Kopieren nach C3 wird daraus =B3*E2, nach C4 =B4*E3. E2 bis E4 sind leer und zählen als 0, deshalb erscheint 0 €. Die Klassengröße steht nur in E1, dieser Bezug muss beim Kopieren fest bleiben: In C2 gehört =B2*$E$1. Dann steht in C3 =B3*$E$1, und alle Ergebnisse stimmen.",
+          "sample_solution": "Beide Bezüge in =B2*E1 sind relativ. Beim Kopieren nach C3 wird daraus =B3*E2, nach C4 =B4*E3. E2 bis E4 sind leer und zählen als 0, deshalb erscheint 0 €. Die Klassengröße steht nur in E1, dieser Bezug muss beim Kopieren fest bleiben: In C2 gehört =B2*$E$1. Dann bleibt der Bezug auf E1 beim Kopieren fest, und alle Ergebnisse stimmen.",
           "choice_distractors": [
             {
               "text": "Die Spalte C ist zu schmal und muss verbreitert werden.",

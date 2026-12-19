@@ -83,6 +83,7 @@ export interface LabGoal {
 export interface LabAction {
   id: string;
   label: string;
+  available?: (values: LabValues) => boolean;
   /** The values after the action; may change state and visible params. */
   apply: (values: LabValues) => LabValues;
 }
@@ -112,6 +113,9 @@ export type LabKind =
   | "roots"
   | "parabola-line"
   | "fence"
+  | "outcomes"
+  | "laplace"
+  | "frequency"
   | "urn"
   | "at-least-once"
   | "test-table"
@@ -197,6 +201,8 @@ export interface Lesson {
   title: string;
   subtitle: string;
   tracks: Track[];
+  /** Optional enrichment outside the grade-9 curriculum. */
+  enrichment?: true;
   /** Where LehrplanPLUS places it, e.g. "M9 LB 3 (I) · M9 LB 3 (II/III)". */
   lehrplan: string;
   whyItMatters: string;

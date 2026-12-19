@@ -1,0 +1,905 @@
+[
+	{
+		"id": "efos13-vocab-elaborate",
+		"stage": "language",
+		"title": "Deploy elaborate vocabulary with intent",
+		"skill": "Einen differenzierten und elaborierten Wortschatz rezeptiv und produktiv in komplexen unmittelbaren sowie medial vermittelten Situationen intentionsadäquat einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Elaborierter Wortschatz bedeutet nicht, möglichst lange Fremdwörter aneinanderzureihen. Entscheidend sind Präzision, Kollokation und Sprechabsicht: Das Verb undermine benennt eine schleichende Schwächung weit genauer als hurt; exacerbate beschreibt das Verschärfen eines bestehenden Problems präziser als make worse.",
+			"Prüfe beim Wählen anspruchsvoller Ausdrücke immer drei Merkmale: Denotation (Kernbedeutung), Konnotation (positive, neutrale oder kritische Wertung) und Register (formell, neutral oder umgangssprachlich). Ein zu pathetisches Wort in einem sachlichen Bericht wirkt ebenso unpassend wie Slang im Abitur-Essay.",
+			"Auch beim Lesen und Hören schützt dich dieses Wissen: Ob ein Bericht von a surge, a steady rise oder a modest uptick spricht, verändert die Wahrnehmung derselben Zahl."
+		],
+		"material": "Compare two draft sentences for an essay on urban mobility: Version A: Bad bus schedules make rural isolation worse and hurt trust in local politics. Version B: Unreliable rural transit schedules exacerbate regional isolation and gradually erode public trust in local institutions. Both sentences share the same core claim, yet Version B replaces vague general verbs (make worse, hurt) with precise collocations (exacerbate isolation, erode trust) that specify both the mechanism and the register.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is erode public trust more precise than hurt trust in an analytical essay?",
+			"answer": "It captures a gradual weakening in an appropriate formal collocation.",
+			"wrong": [
+				"It means trust vanishes instantaneously after a single event.",
+				"It is an informal slang idiom suited only to casual dialogue."
+			],
+			"explanation": "Erode trust ist eine etablierte formelle Kollokation, die einen allmählichen Vertrauensverlust benennt."
+		},
+		"takeaway": "Elaborierter Wortschatz überzeugt durch treffsichere Verben, echte Kollokationen und stimmiges Register — nicht durch künstliche Wortlänge.",
+		"practice": [
+			{
+				"prompt": "To make an already serious problem worse is to ___ it.",
+				"answers": [
+					"exacerbate",
+					"aggravate"
+				],
+				"feedback": "Exacerbate oder aggravate benennt das Verschärfen eines bestehenden Problems."
+			},
+			{
+				"prompt": "Words that naturally belong together, such as erode trust, form a ___.",
+				"answers": [
+					"collocation"
+				],
+				"feedback": "Kollokationen sichern idiomatisches Englisch auf Oberstufenniveau."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Upgrade three vague sentences into precise formal English: 1) High rents make inequality bigger. 2) The law stops unfair data use. 3) Many citizens have big doubts about the project.",
+				"model": "1) Rising rents widen economic inequality. 2) The legislation curtails the misuse of personal data. 3) Many citizens harbour serious reservations about the project.",
+				"criteria": [
+					"Vage Allerweltsverben (make bigger, stop, have) sind durch präzise Verben ersetzt.",
+					"Alle drei Sätze nutzen idiomatische englische Kollokationen im formellen Register.",
+					"Die ursprüngliche Bedeutung bleibt unverändert und genau getroffen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in four sentences how replacing neutral verbs with emotionally loaded ones (e.g. claim vs. reveal, surge vs. increase) alters a newspaper article’s stance.",
+				"model": "Word choice signals stance even before an author states an explicit opinion. Writing that a report claims a figure casts doubt on its reliability, whereas writing that it reveals a pattern treats the finding as established fact. Similarly, describing a five-per-cent change as a surge creates urgency and alarm, while calling it a modest increase frames the same data calmly. Recognising connotation and register therefore helps readers separate verifiable data from editorial framing.",
+				"criteria": [
+					"Mindestens zwei konkrete Wortpaare werden mit ihrer Wertungswirkung verglichen.",
+					"Der Unterschied zwischen neutraler Information und sprachlicher Rahmung wird klar.",
+					"Der Absatz ist selbst in präzisem, sachlichem Englisch formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Prüfungsfragen vor der Wortwahl",
+				"pieces": [
+					{
+						"id": "denotation",
+						"label": "Exact meaning",
+						"note": "Trifft das Wort genau den Vorgang (z. B. verschärfen statt bloß verändern)?"
+					},
+					{
+						"id": "collocation",
+						"label": "Collocation",
+						"note": "Passt das Wortpaar im Englischen natürlich zusammen (erode trust, harbour reservations)?"
+					},
+					{
+						"id": "connotation",
+						"label": "Tone & register",
+						"note": "Stimmt die Wertung und Förmlichkeit mit Textsorte und Adressat überein?"
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "denotation",
+					"label": "Which check distinguishes exacerbate (make worse) from trigger (cause from scratch)?",
+					"explanation": "Die genaue Kernbedeutung verhindert sachliche Unschärfen in Analysen."
+				},
+				{
+					"answer": "collocation",
+					"label": "Which check tells you why erode trust sounds idiomatic whereas break trust slowly feels clunky?",
+					"explanation": "Kollokationen sind feste, natürliche Wortverbindungen der Zielsprache."
+				},
+				{
+					"answer": "connotation",
+					"label": "Which check explains the evaluative gap between claim and reveal?",
+					"explanation": "Konnotation und Register steuern, wie neutral oder skeptisch eine Aussage klingt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-vocab-political-literary",
+		"stage": "language",
+		"title": "Expand political and literary lexis",
+		"skill": "Den allgemeinen, thematischen und funktionalen Wortschatz gezielt für sozioökonomische, politische und literarische Fragestellungen erweitern.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"gutenberg"
+		],
+		"paragraphs": [
+			"In der dreizehnten Klasse brauchst du zwei hochspezialisierte Wortfelder parallel: ein sozioökonomisch-politisches Vokabular (z. B. sovereignty, welfare state, grassroots movement, polarisation, accountability) und ein literaturanalytisches Vokabular (z. B. unreliable narrator, foreshadowing, protagonist, dramatic irony, stream of consciousness).",
+			"Verbinde thematischen Wortschatz immer mit funktionalem Analysewortschatz. Wörter wie exemplifies, juxtaposes, undermines, sheds light on oder challenges erlauben es dir, sowohl politische Debatten als auch literarische Gestaltungsmittel präzise zu deuten.",
+			"Lerne Begriffe in Wortfamilien und Gegensatzpaaren: Wer censor, censorship und self-censorship oder integrate, integration und marginalisation gemeinsam verankert, formuliert flexibler in Essay, Analyse und Diskussion."
+		],
+		"material": "Glossary pairs from a seminar reader combining politics and literature: Political/socioeconomic sphere — accountability (rechenschaftspflichtige Verantwortung), austerity (Sparpolitik), multilateral cooperation (mehrseitige Zusammenarbeit), social mobility (soziale Durchlässigkeit). Literary analysis sphere — limited third-person narrator (personale Erzählinstanz), motif (wiederkehrendes Motiv), foil (Kontrastfigur), ambiguity (Mehrdeutigkeit). Functional bridge verbs — juxtapose (gegenüberstellen), critique (kritisch hinterfragen), evoke (hervorrufen), undermine (untergraben).",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In literary analysis, what is a foil?",
+			"answer": "A contrasting character whose traits highlight qualities of the protagonist.",
+			"wrong": [
+				"A decorative metallic cover used on hardcover novels.",
+				"A narrator who knows every character’s thoughts across time."
+			],
+			"explanation": "Als foil bezeichnet die englische Literaturanalyse eine Kontrastfigur, die Merkmale der Hauptfigur schärft."
+		},
+		"takeaway": "Verknüpfe politisches und literarisches Fachvokabular gezielt mit funktionalen Analyseverben — so bleiben deine Deutungen in beiden Prüfungsbereichen präzise.",
+		"practice": [
+			{
+				"prompt": "Placing two contrasting scenes side by side is called ___ (verb: juxtapose).",
+				"answers": [
+					"juxtaposition",
+					"juxtaposing"
+				],
+				"feedback": "Juxtaposition benennt die bewusste Gegenüberstellung zweier Szenen oder Positionen."
+			},
+			{
+				"prompt": "The ability of individuals to move up or down the socioeconomic ladder is social ___.",
+				"answers": [
+					"mobility"
+				],
+				"feedback": "Social mobility ist der zentrale englische Fachbegriff für soziale Durchlässigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write four original sentences — two using political lexis (accountability, social mobility) and two using literary lexis (unreliable narrator, motif) — each paired with an analytical verb.",
+				"model": "1) Transparent public budgets strengthen institutional accountability across municipalities. 2) Unequal access to higher education undermines long-term social mobility. 3) Throughout the novel, the unreliable narrator subtly conceals his own role in the conflict. 4) The recurring motif of locked doors evokes the protagonist’s fear of exclusion.",
+				"criteria": [
+					"Alle vier Fachbegriffe sind fachlich korrekt im jeweiligen Kontext eingesetzt.",
+					"Jeder Satz nutzt ein präzises funktionales Analyseverben (strengthen, undermine, conceal, evoke o. ä.).",
+					"Grammatik, Kollokation und formelles Register sind durchweg sauber."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a five-sentence mini-analysis explaining how a political novel can use a foil and deliberate ambiguity to critique authoritarian power.",
+				"model": "In a political novel, an author can critique authoritarian power more subtly than a pamphlet by pairing the protagonist with a pragmatic foil. Whereas the protagonist hesitates before signing a loyalty oath, the foil embraces promotion without asking questions, juxtaposing moral doubt with opportunism. Rather than ending with a neat moral lesson, the narrative relies on deliberate ambiguity that leaves readers questioning whether compromise ever protects freedom. This structural tension invites debate about individual accountability under political pressure. Literary devices thus become analytical tools for exploring civic responsibility.",
+				"criteria": [
+					"Literarische Fachbegriffe (foil, ambiguity, juxtapose) werden funktional erklärt.",
+					"Politische Fragestellung und literarische Form greifen schlüssig ineinander.",
+					"Der Text bleibt analytisch und frei von umgangssprachlichen Wendungen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Säulen deines Oberstufenwortschatzes",
+				"pieces": [
+					{
+						"id": "political",
+						"label": "Socioeconomic",
+						"note": "Begriffe wie accountability, sovereignty oder social mobility erfassen politische Strukturen."
+					},
+					{
+						"id": "literary",
+						"label": "Literary terms",
+						"note": "Begriffe wie foil, motif, ambiguity oder unreliable narrator tragen Textanalysen."
+					},
+					{
+						"id": "functional",
+						"label": "Analytical verbs",
+						"note": "Verben wie juxtapose, critique, evoke und undermine verbinden Befund und Deutung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "functional",
+					"label": "Which pillar supplies verbs like juxtapose and undermine to connect evidence to effect?",
+					"explanation": "Funktionale Analyseverben bilden die Brücke zwischen Textbeleg und Deutung."
+				},
+				{
+					"answer": "literary",
+					"label": "Which pillar includes foil, motif and limited third-person narrator?",
+					"explanation": "Literaturanalytische Fachbegriffe benennen Gestaltungsmittel statt sie umständlich zu umschreiben."
+				},
+				{
+					"answer": "political",
+					"label": "Which pillar covers accountability, austerity and multilateral cooperation?",
+					"explanation": "Politischer und sozioökonomischer Wortschatz präzisiert gesellschaftliche Debatten."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-grammar-participles",
+		"stage": "language",
+		"title": "Condense ideas with participle clauses",
+		"skill": "Partizipialkonstruktionen gezielt und fehlerfrei einsetzen, um komplexe Begründungen, Zeitverhältnisse und Folgen in Essays und Mediation zu verdichten.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"un-ageing"
+		],
+		"paragraphs": [
+			"Partizipialkonstruktionen (participle clauses) gehören zu den wirksamsten Mitteln, um sich wiederholende Nebensätze mit because, when, although oder who/which im Abitur-Essay und in der Mediation elegant zu straffen.",
+			"Unterscheide drei Formen nach Aktiv, Passiv und Vorzeitigkeit: Das Present Participle (-ing) steht bei aktivem Gleichzeitigem oder Grund (Facing higher costs, …), das Past Participle (-ed/3. Form) bei passivem Sinn (Faced with higher costs, …), und das Perfect Participle (Having + 3. Form) bei klarer Vorzeitigkeit (Having reviewed the report, …).",
+			"Die wichtigste Fehlerquelle ist das dangling participle: Das unausgesprochene Subjekt des Partizips muss immer identisch mit dem Subjekt des Hauptsatzes sein. Falsch wäre Walking into the clinic, the waiting room looked empty (das Wartezimmer geht nicht hinein)."
+		],
+		"material": "Compare these pairs from a student’s revision notes:\n1) Because they lacked affordable housing, several nurses declined the hospital offer. -> Lacking affordable housing, several nurses declined the hospital offer.\n2) Once it was ratified by twelve states, the treaty took effect in March. -> Ratified by twelve states, the treaty took effect in March.\n3) After she had analysed both datasets, Dr Malik spotted the sampling error. -> Having analysed both datasets, Dr Malik spotted the sampling error.\nFaulty example to avoid: Having read the editorial, the argument seemed one-sided. (Correct: Having read the editorial, I found the argument one-sided.)",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence avoids a dangling participle?",
+			"answer": "Having compared both forecasts, the committee revised its budget.",
+			"wrong": [
+				"Having compared both forecasts, the budget was revised quickly.",
+				"Comparing both forecasts, the numbers looked increasingly uncertain."
+			],
+			"explanation": "Nur im ersten Satz stimmt das gedachte Subjekt (the committee) mit dem Subjekt des Hauptsatzes überein."
+		},
+		"takeaway": "Nutze -ing für aktiv, die dritte Form für passiv und having + dritte Form für Vorzeitigkeit — und prüfe immer, ob Hauptsatzsubjekt und Partizipsubjekt übereinstimmen.",
+		"practice": [
+			{
+				"prompt": "___ (publish) in 2024, the study triggered a lively debate on care work.",
+				"answers": [
+					"Published"
+				],
+				"feedback": "Passiver Sinn (was published) verlangt das Past Participle Published."
+			},
+			{
+				"prompt": "___ (evaluate) the counter-arguments, the author still defends the reform.",
+				"answers": [
+					"Having evaluated"
+				],
+				"feedback": "Vorzeitige aktive Handlung verlangt Having evaluated."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite three sentences using participle clauses while keeping the subject accurate: 1) Because it depends on global trade, the port invests in clean energy. 2) After they had interviewed twenty migrants, the reporters revised their headline. 3) Because it is funded by public grants, the archive remains free.",
+				"model": "1) Depending on global trade, the port invests in clean energy. 2) Having interviewed twenty migrants, the reporters revised their headline. 3) Funded by public grants, the archive remains free.",
+				"criteria": [
+					"Alle drei Partizipformen (aktiv, vorzeitig, passiv) sind grammatisch korrekt gebildet.",
+					"In keinem Satz entsteht ein dangling participle.",
+					"Zeichensetzung mit Komma nach vorangestellter Partizipgruppe stimmt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Fix two dangling participles and explain each fix in one sentence: A) Driving past the border fence, the signs looked intimidating. B) Having finished the novel, the ending remained ambiguous to the class.",
+				"model": "A) Driving past the border fence, we found the signs intimidating. Fix: We, not the signs, were driving past the fence, so we must be the main-clause subject. B) Having finished the novel, the class still found the ending ambiguous. Fix: The class, not the ending, finished the novel, so both clauses now share the same subject.",
+				"criteria": [
+					"Beide dangling participles sind sauber korrigiert.",
+					"Die knappe Begründung benennt jeweils das fehlerhafte Subjektverhältnis.",
+					"Die korrigierten Sätze klingen natürlich und stilistisch sicher."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Partizipform passt zur Aussage?",
+				"pieces": [
+					{
+						"id": "active",
+						"label": "Present (-ing)",
+						"note": "Aktiv und gleichzeitig oder begründend: Facing rising rents, young workers commute further."
+					},
+					{
+						"id": "passive",
+						"label": "Past (-ed / 3rd)",
+						"note": "Passiv: Funded by local taxes, the library stays open on Sundays."
+					},
+					{
+						"id": "perfect",
+						"label": "Having + 3rd",
+						"note": "Aktiv und abgeschlossen vor dem Hauptsatz: Having weighed both risks, she refused."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "passive",
+					"label": "Which form condenses Once it was ratified by twelve states into Ratified by twelve states?",
+					"explanation": "Da der Vertrag ratifiziert wird (Passiv), steht das Past Participle."
+				},
+				{
+					"answer": "perfect",
+					"label": "Which form shows Dr Malik completed her analysis before spotting the error?",
+					"explanation": "Having + Past Participle markiert eindeutig die abgeschlossene Vorhandlung."
+				},
+				{
+					"answer": "active",
+					"label": "Which form condenses Because they lacked affordable housing into Lacking affordable housing?",
+					"explanation": "Bei aktiver, gleichzeitiger Begründung steht das Present Participle (-ing)."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-grammar-inversion-cleft",
+		"stage": "language",
+		"title": "Shift focus with inversion and cleft sentences",
+		"skill": "Inversion und Spaltsätze (cleft sentences) gezielt einsetzen, um rhetorische Schwerpunkte in Argumentationen und Reden wirkungsvoll herauszuarbeiten.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"un-human-rights"
+		],
+		"paragraphs": [
+			"In anspruchsvollen Essays und Reden genügt die normale Satzstellung Subjekt–Verb–Objekt nicht immer, um eine zentrale Pointe hervorzuheben. Zwei elegante Oberstufenstrukturen lenken den Blick des Lesers gezielt: negative Inversion und Spaltsätze (cleft sentences).",
+			"Bei der Inversion rückt ein negatives oder einschränkendes Adverbial an den Satzanfang (Not only, Seldom, Rarely, Never before). Direkt danach folgt — wie in einer Frage — das Hilfsverb vor dem Subjekt: Not only did the law reduce emissions, but it also created skilled jobs. Beginnt der Satz dagegen mit Only when, Only after oder Only if plus Nebensatz, folgt die Inversion erst im Hauptsatz danach: Only when the report appeared did the council act.",
+			"Cleft sentences spalten einen Satz, um genau ein Element zu fokussieren: It is transparency — not secrecy — that builds public confidence (it-cleft) oder What voters resent most is broken accountability (what-cleft). Setze beide sparsam an echten Schlüsselsätzen ein!"
+		],
+		"material": "Rhetorical revisions for a closing essay paragraph:\nStandard: The policy did not only lower tuition fees; it also widened access for first-generation students.\nInversion: Not only did the policy lower tuition fees, but it also widened access for first-generation students.\nStandard: Independent oversight, rather than tougher slogans, prevents abuse of surveillance powers.\nIt-cleft: It is independent oversight, rather than tougher slogans, that prevents abuse of surveillance powers.\nWhat-cleft: What prevents abuse of surveillance powers is independent oversight.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence applies negative inversion grammatically correctly?",
+			"answer": "Rarely have international treaties addressed digital privacy so directly.",
+			"wrong": [
+				"Rarely international treaties have addressed digital privacy so directly.",
+				"Rarely did international treaties have addressed digital privacy so directly."
+			],
+			"explanation": "Nach Rarely rückt das vorhandene Hilfsverb have direkt vor das Subjekt international treaties."
+		},
+		"takeaway": "Nach vorangestellten negativen Adverbialen steht Hilfsverb vor Subjekt; cleft sentences heben genau den einen Punkt hervor, der deine Argumentation trägt.",
+		"practice": [
+			{
+				"prompt": "Not only ___ (do) the reform cut waiting times, but it also lowered costs.",
+				"answers": [
+					"did"
+				],
+				"feedback": "In der Vergangenheit (lowered) braucht Not only das Hilfsverb did vor dem Subjekt."
+			},
+			{
+				"prompt": "___ matters most in a crisis is clear, verifiable communication.",
+				"answers": [
+					"What"
+				],
+				"feedback": "Ein what-cleft lenkt den Fokus direkt auf das Prädikatsnomen am Satzende."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Transform three standard sentences for rhetorical emphasis: 1) Use Not only …: The programme funds childcare and supports part-time training. 2) Use an it-cleft to focus on education: Education, not surveillance, counters extremism over time. 3) Use a what-cleft: Communities need reliable clinics most.",
+				"model": "1) Not only does the programme fund childcare, but it also supports part-time training. 2) It is education, not surveillance, that counters extremism over time. 3) What communities need most is reliable clinics.",
+				"criteria": [
+					"Inversion mit do-Umschreibung (does … fund) ist grammatisch fehlerfrei.",
+					"It-cleft und what-cleft fokussieren jeweils das vorgegebene Satzelement exakt.",
+					"Alle drei Sätze bleiben natürlich, flüssig und frei von Überladung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a four-sentence closing paragraph for a speech on press freedom that uses exactly one inversion and one cleft sentence without sounding repetitive.",
+				"model": "A free press is never effortless to maintain, especially when digital platforms reward outrage over accuracy. Yet rarely have citizens needed independent verification more urgently than in an era of synthetic media. It is patient investigative reporting, not viral rumours, that equips voters to hold power to account. Protecting public-interest journalism is therefore an investment in democracy itself.",
+				"criteria": [
+					"Genau eine korrekte Inversion und ein sauberer Spaltsatz sind sinnvoll platziert.",
+					"Die übrigen Sätze variieren den Satzbau, sodass die Hervorhebung gezielt wirkt.",
+					"Der Schlussabsatz überzeugt inhaltlich und rhetorisch als Redeschluss."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Mittel für rhetorischen Fokus",
+				"pieces": [
+					{
+						"id": "inversion",
+						"label": "Negative inversion",
+						"note": "Not only / Rarely / Never + Hilfsverb + Subjekt betont doppelte Wirkung oder Seltenheit."
+					},
+					{
+						"id": "itcleft",
+						"label": "It-cleft",
+						"note": "It is X, not Y, that … schärft einen direkten Kontrast zwischen zwei Ursachen."
+					},
+					{
+						"id": "whatcleft",
+						"label": "What-cleft",
+						"note": "What … is … baut Spannung auf und stellt das Kernergebnis ans Satzende."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "whatcleft",
+					"label": "Which structure places the decisive point right at the end after What … is?",
+					"explanation": "Der what-cleft sammelt die Erwartung im ersten Teil und löst sie am Ende auf."
+				},
+				{
+					"answer": "inversion",
+					"label": "Which structure requires placing did, does or have before the subject?",
+					"explanation": "Bei der negativen Inversion folgt die Hilfsverb-Subjekt-Stellung unmittelbar auf das Adverbial."
+				},
+				{
+					"answer": "itcleft",
+					"label": "Which structure works best to contrast independent oversight with tougher slogans?",
+					"explanation": "It is X, rather than Y, that … hebt den Gegensatz besonders klar hervor."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-grammar-hedging-modality",
+		"stage": "language",
+		"title": "Calibrate claims with modality and hedging",
+		"skill": "Modalverben, epistemische Ausdrücke und Hedging gezielt einsetzen, um den Gewissheitsgrad von Thesen und Gegenargumenten differenziert abzustufen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"fullfact"
+		],
+		"paragraphs": [
+			"In der Wissenschaftspropädeutik und im Abitur-Essay verraten zu absolute Aussagen (always, proves beyond doubt, inevitably) oft fehlende Differenzierung. Gute Autorinnen und Autoren dosieren genau, wie sicher eine Aussage durch ihre Belege gedeckt ist.",
+			"Dafür bietet das Englische eine feine Skala: Vorsichtiges Hedging (might, could, appears to, may partly explain) markiert eine plausible Hypothese; ausgewogene Bewertung (tends to, suggests, is likely to, arguably) stützt eine gut begründete Tendenz; kategorische Aussagen (must, clearly demonstrates, proves) gehören nur zu zwingend belegten Fakten.",
+			"Umgekehrt gilt beim Lesen: Wenn ein Text trotz dünner Daten kategorische Sprache verwendet, ist das ein Warnsignal für Übertreibung oder Manipulation."
+		],
+		"material": "Compare three versions of a claim about automation and wages:\n1) Tentative (low certainty): Automated screening tools might discourage applicants with unconventional career paths.\n2) Balanced (moderate certainty): Available studies suggest that automated screening tools tend to disadvantage applicants with unconventional career paths.\n3) Categorical (high certainty): Automated screening tools always destroy fair hiring everywhere.\nIn academic writing, matching grammatical certainty to actual evidence makes an argument stronger, not weaker.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does hedging strengthen an academic argument?",
+			"answer": "It aligns the strength of the claim with the actual scope of the evidence.",
+			"wrong": [
+				"It hides the writer’s opinion so the reader never knows what is argued.",
+				"It replaces verifiable sources with vague guesses."
+			],
+			"explanation": "Präzises Hedging macht eine These unangreifbarer, weil sie nicht mehr behauptet, als der Beleg trägt."
+		},
+		"takeaway": "Stimme Modalverben und Adverbien immer auf die Beleglage ab: Hypothese vorsichtig absichern, Trend ausgewogen benennen, absolute Aussagen nur bei sicherem Beleg nutzen.",
+		"practice": [
+			{
+				"prompt": "The modal verb ___ expresses a cautious possibility rather than certainty.",
+				"answers": [
+					"might",
+					"may",
+					"could"
+				],
+				"feedback": "Might, may oder could signalisieren eine vorsichtige Möglichkeit."
+			},
+			{
+				"prompt": "Replacing proves with ___ turns an overstated claim into a balanced academic statement.",
+				"answers": [
+					"suggests",
+					"indicates"
+				],
+				"feedback": "Suggests oder indicates formuliert Schlussfolgerungen sachlich und wissenschaftsnah."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Soften three overstated claims into balanced, well-hedged academic sentences: 1) Social media ruins every teenager’s attention span. 2) Migration always strains public budgets. 3) Strict laws immediately stop hate speech online.",
+				"model": "1) Heavy social media use appears to reduce sustained attention among many adolescents, though effects vary by usage pattern. 2) Depending on labour-market integration and age structure, migration may create short-term local costs while often strengthening public finances over time. 3) Strict regulation can curb the most visible forms of online hate speech, yet enforcement alone rarely eliminates it completely.",
+				"criteria": [
+					"Alle drei pauschalen Aussagen sind sinnvoll und differenziert abgeschwächt.",
+					"Passende Hedging-Mittel (appears to, may, can, rarely) werden grammatisch sicher genutzt.",
+					"Die Sätze bleiben klar positioniert statt inhaltsleer."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a four-sentence evaluation of a bold headline — AI Tutors Will Replace All Teachers by 2035 — showing where stronger evidence would be needed before moving beyond cautious hedging.",
+				"model": "The headline makes a categorical prediction that goes far beyond current educational evidence. While adaptive software can clearly support individual drill and immediate feedback, teaching also involves social guidance, ethical judgement and classroom moderation that algorithms cannot replicate. A more defensible claim would state that AI tools are likely to reshape teachers’ workflows rather than replace the profession altogether. Before predicting full replacement, researchers would need longitudinal evidence showing comparable student well-being and critical-thinking gains without human mentors.",
+				"criteria": [
+					"Der Sprung von begrenztem Befund zu kategorischer Schlagzeile wird präzise kritisiert.",
+					"Eigene Abstufungen (can clearly, are likely to) sind sauber als Gegenmodell gesetzt.",
+					"Konkrete Kriterien für stärkere Belege werden benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Gewissheitsskala im akademischen Englisch (Stärke 0–100)",
+				"pieces": [
+					{
+						"id": "tentative",
+						"label": "Might / appears",
+						"value": 25,
+						"note": "Stärke 25: vorsichtige Hypothese bei erstem Hinweis oder Einzelfall."
+					},
+					{
+						"id": "balanced",
+						"label": "Suggests / tends",
+						"value": 60,
+						"note": "Stärke 60: ausgewogener Trend auf Basis mehrerer Studien oder Vergleichsdaten."
+					},
+					{
+						"id": "categorical",
+						"label": "Always / proves",
+						"value": 95,
+						"note": "Stärke 95: kategorische Behauptung — nur zulässig bei lückenlosem Beweis."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "categorical",
+					"label": "Which certainty level makes Automated tools always destroy fair hiring vulnerable to counter-examples?",
+					"explanation": "Eine kategorische Behauptung (Stärke 95) fällt schon durch ein einziges Gegenbeispiel zusammen."
+				},
+				{
+					"answer": "tentative",
+					"label": "Which certainty level fits an early hypothesis phrased with might or could?",
+					"explanation": "Vorsichtiges Hedging (Stärke 25) zeigt Offenheit für weitere Prüfung."
+				},
+				{
+					"answer": "balanced",
+					"label": "Which certainty level fits Available studies suggest that tools tend to disadvantage …?",
+					"explanation": "Ausgewogene Tendenzsprache (Stärke 60) verbindet Klarheit mit wissenschaftlicher Redlichkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-grammar-cohesion-nominal",
+		"stage": "language",
+		"title": "Link abstract arguments through nominalisation",
+		"skill": "Abstrakte Argumentationsketten mithilfe von Nominalisierung, Referenzwörtern (this shift, such measures) und komplexer Subordination kohäsiv verknüpfen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"un-sdgs"
+		],
+		"paragraphs": [
+			"Lange englische Texte zerfallen schnell in abgehackte Einzelpunkte, wenn jeder Satz neu ansetzt. Eines der stärksten Kohäsionsmittel im akademischen Englisch ist die gezielte Nominalisierung als Satzbrücke (anaphoric noun / shell noun).",
+			"So funktioniert das Prinzip: Satz eins beschreibt einen Vorgang mit einem Verb (Municipalities have expanded night-bus routes). Satz zwei bündelt diesen Vorgang in einer präzisen Nomengruppe mit Verweiswort (This expansion has lowered car dependence among shift workers). So entsteht ein flüssiger Themen-Rhema-Übergang.",
+			"Wichtig bleibt das richtige Maß: Übermäßige Nomenketten machen Texte blutleer und unklar. Nutze aktive Verben für neue Handlungen und Nominalisierungen gezielt dort, wo du den vorherigen Gedanken als Sprungbrett für den nächsten brauchst."
+		],
+		"material": "Compare two ways of linking three ideas:\nChoppy: Local factories closed in the nineties. Because of that, many younger residents left the valley. This meant the remaining schools lost funding.\nCohesive: Local factories closed rapidly in the nineties. This industrial decline prompted many younger residents to leave the valley, an outflow that in turn reduced funding for remaining schools.\nNotice how this industrial decline and an outflow package each preceding clause into a compact stepping stone.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does this industrial decline improve cohesion in the second version?",
+			"answer": "It summarises the previous clause as a noun phrase that launches the next cause.",
+			"wrong": [
+				"It deletes the time reference from the paragraph.",
+				"It replaces every verb in the entire text with an adjective."
+			],
+			"explanation": "Die rückverweisende Nomengruppe bündelt den vorangehenden Satz und führt direkt zur Folge weiter."
+		},
+		"takeaway": "Bündle einen vorangegangenen Gedanken mit Verweiswort und abstraktem Nomen (this shift, such reluctance), um komplexe Ursachenketten flüssig zu verknüpfen.",
+		"practice": [
+			{
+				"prompt": "Voters increasingly distrust unverified posts. This ___ (sceptical -> noun) has boosted demand for fact-checking.",
+				"answers": [
+					"scepticism",
+					"skepticism"
+				],
+				"feedback": "This scepticism greift die Haltung aus Satz eins prägnant auf."
+			},
+			{
+				"prompt": "The council delayed the housing vote twice. Such ___ (delay / hesitate -> noun) frustrated local tenants.",
+				"answers": [
+					"delays",
+					"hesitation",
+					"indecision"
+				],
+				"feedback": "Such delays / hesitation fasst den Vorgang als klares Subjekt für den Folgesatz zusammen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Combine two choppy three-sentence sequences into cohesive two-sentence passages using shell nouns (e.g. this trend, such disparity): A) More people work remotely today. Because of that, office districts empty out on Fridays. That hurts nearby cafés. B) Women still perform most unpaid care work. Because of that, they work part-time more often. That lowers their pensions later.",
+				"model": "A) Remote work has spread rapidly across service sectors. This shift leaves central office districts quieter on Fridays, a change that directly reduces revenue for nearby cafés. B) Women continue to shoulder the majority of unpaid care work. Such disparity pushes many into part-time employment, an imbalance that significantly lowers their long-term pensions.",
+				"criteria": [
+					"Beide Passagen nutzen präzise rückverweisende Nomengruppen (this shift, such disparity o. ä.).",
+					"Ursache-Wirkungs-Ketten bleiben logisch, lesbar und ohne schwerfällige Nomenstapel.",
+					"Alle Ausgangsinformationen bleiben exakt erhalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Unpack the overly nominalised sentence into clearer, active academic English while preserving cohesion: The implementation of the utilisation of algorithmic grading led to the emergence of widespread student dissatisfaction and the reduction of trust.",
+				"model": "When the school introduced algorithmic grading, widespread dissatisfaction emerged among students. This rollout noticeably weakened trust between learners and staff.",
+				"criteria": [
+					"Die schwerfälligen Nomenketten (implementation of the utilisation …) sind in klare Verben aufgelöst.",
+					"Eine gezielte Brücke (This rollout) hält die Kohäsion trotzdem aufrecht.",
+					"Der Stil wirkt flüssig, prägnant und frei von bürokratischem Ballast."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Vorgang über die Nomenbrücke zur Folge",
+				"pieces": [
+					{
+						"id": "event",
+						"label": "Active clause",
+						"note": "Satz eins benennt den konkreten Vorgang klar mit einem starken Verb."
+					},
+					{
+						"id": "bridge",
+						"label": "Shell-noun link",
+						"note": "This decline / such disparity bündelt den vorherigen Satz zu einem kompakten Begriff."
+					},
+					{
+						"id": "effect",
+						"label": "Next consequence",
+						"note": "Das aktive Verb im zweiten Satz führt die Argumentationskette zum nächsten Ergebnis."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "event",
+					"label": "Which stage states Local factories closed rapidly in the nineties using a concrete verb?",
+					"explanation": "Ein klarer aktiver Einstieg verhindert schwerfälligen Nominalstil."
+				},
+				{
+					"answer": "effect",
+					"label": "Which stage introduces the drop in school funding as the downstream result?",
+					"explanation": "Erst die Folge vervollständigt die kausale Argumentationskette."
+				},
+				{
+					"answer": "bridge",
+					"label": "Which stage uses This industrial decline to package the first sentence smoothly?",
+					"explanation": "Die Nomenbrücke verknüpft beide Sätze, ohne dass der Lesefluss abreißt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-intonation-rhetoric",
+		"stage": "language",
+		"title": "Use intonation for persuasive presenting",
+		"skill": "Ein breites Spektrum an Wörtern und Strukturen in einer Standardvarietät flüssig und korrekt intonieren und Intonationsmuster beim wirkungsvollen Referieren und Diskutieren bewusst einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Beim Referieren und Debattieren entscheidet die Intonation oft stärker als die reine Lautbildung darüber, ob Zuhörende deinen Gedankengang mühelos erfassen. Monotones Vorlesen lässt selbst starke Argumente flach wirken.",
+			"Drei Intonationsmuster helfen dir sofort: Erstens kontrastive Betonung (contrastive stress), die Gegensätze hörbar macht (not ONLY access, but FAIR access). Zweitens gliedernde Pausen (chunking) zwischen Sinnabschnitten, damit komplexe Sätze atmen können. Drittens gezielte Tonbewegung: leicht steigend bei Aufzählungen und noch offenen Nebensätzen, klar fallend bei einer abgeschlossenen Kernaussage.",
+			"Übertrage bekannte Muster auf neue, längere Strukturen — etwa bei Aufzählungen von drei Punkten (tricolon): erst leicht steigend, zweitens leicht steigend, drittens bestimmt fallend."
+		],
+		"material": "Marked presentation script on global water security (slash = brief pause, CAPITALS = main stress, ↑ = rising tone, ↓ = falling tone):\nWater scarcity is NOT just an environmental issue / — it is a POLITICAL and economic one.↓ When rivers cross national borders,↑ shared data,↑ transparent quotas,↑ and joint maintenance↓ decide whether neighbours cooperate / or collide.↓ So the question BEFORE us today / is not whether technology EXISTS,↑ — but whether institutions are willing to SHARE it.↓",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the list shared data, transparent quotas, and joint maintenance, why does the pitch fall only on maintenance?",
+			"answer": "Falling intonation signals that the list is complete and leads into the main verb.",
+			"wrong": [
+				"Falling intonation means the speaker forgot the fourth item.",
+				"English lists always end on the highest possible rising pitch."
+			],
+			"explanation": "Steigende Tonbewegung hält die Aufmerksamkeit offen; die fallende schließt die Dreiergruppe bestimmt ab."
+		},
+		"takeaway": "Gliedere lange englische Sätze durch kurze Pausen, setze kontrastive Betonung auf Schlüsselwörter und schließe Kernthesen mit sicher fallender Satzmelodie ab.",
+		"practice": [
+			{
+				"prompt": "Emphasising POLITICAL over environmental uses ___ stress.",
+				"answers": [
+					"contrastive"
+				],
+				"feedback": "Kontrastive Betonung macht den inhaltlichen Gegensatz sofort hörbar."
+			},
+			{
+				"prompt": "Dividing a long sentence into meaningful spoken units with brief pauses is called ___.",
+				"answers": [
+					"chunking"
+				],
+				"feedback": "Chunking strukturiert komplexe Sätze für das Publikum."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the marked water-security script aloud twice, then mark pauses (/), main stresses (CAPITALS) and final tone (↑ or ↓) on these two new sentences for a presentation: Migration is rarely driven by a single factor; economic pressure, regional conflict and family ties often overlap. Therefore, realistic policy requires patience, cooperation and honest debate.",
+				"model": "Migration is RARELY driven / by a SINGLE factor;↓ economic PRESSURE,↑ regional CONFLICT,↑ and family TIES↓ often OVERLAP.↓ Therefore, / realistic POLICY / requires PATIENCE,↑ COOPERATION,↑ and HONEST debate.↓",
+				"criteria": [
+					"Sinnvolle Sprechpausen gliedern beide Sätze ohne grammatische Einheiten zu zerreißen.",
+					"Inhalts- und Kontrastwörter sind treffend betont.",
+					"Aufzählungen zeigen steigend-steigend-fallend, abgeschlossene Aussagen enden fallend."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in four sentences how you adjust your intonation when moving from reading a statistical slide to handling a sceptical audience question.",
+				"model": "When presenting data from a slide, I slow down slightly, pause before key figures and use falling intonation to state each confirmed number clearly. When a sceptical audience member asks a question, I avoid a defensive high pitch and begin with a calm, steady tone to acknowledge the point. I then use contrastive stress gently to separate what we agree on from where our views differ. Finally, a clear falling tone on my concluding sentence signals confidence and invites the next question.",
+				"criteria": [
+					"Unterschiede zwischen Datenpräsentation und Rückfrage-Reaktion sind konkret beschrieben.",
+					"Betonung, Tempo, Pause und Tonverlauf sind funktional zugeordnet.",
+					"Die Reflexion ist praxisnah für eine freie Präsentation formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Intonationswerkzeuge für Reden",
+				"pieces": [
+					{
+						"id": "chunking",
+						"label": "Pause & chunk",
+						"note": "Kurze Pausen vor Kerngedanken geben dem Publikum Zeit zum Mitdenken."
+					},
+					{
+						"id": "contrast",
+						"label": "Contrast stress",
+						"note": "Betone das Wort, das den Gegensatz trägt (not EXISTS, but SHARE)."
+					},
+					{
+						"id": "contour",
+						"label": "Rise & fall",
+						"note": "Leicht steigend hält Aufzählungen offen; fallend schließt Kernaussagen bestimmt ab."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "contrast",
+					"label": "Which tool highlights the shift from whether technology EXISTS to whether institutions SHARE it?",
+					"explanation": "Kontrastive Betonung lenkt das Ohr sofort auf das entscheidende Gegensatzpaar."
+				},
+				{
+					"answer": "contour",
+					"label": "Which tool governs the rise-rise-fall melody of a three-part list?",
+					"explanation": "Die Tonbewegung signalisiert, ob ein Gedanke weiterläuft oder abgeschlossen ist."
+				},
+				{
+					"answer": "chunking",
+					"label": "Which tool prevents a long complex sentence from rushing past the audience?",
+					"explanation": "Sinnvolle Sprechpausen teilen komplexe Syntax in leicht hörbare Einheiten."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-intonation-irony-tone",
+		"stage": "language",
+		"title": "Decode irony and emotionally marked language",
+		"skill": "Emotional markierte Sprache (z. B. Ironie, Erstaunen, Untertreibung) in Diskussionen und literarischen Texten sicher erkennen, interpretieren und angemessen darauf reagieren.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Aufbauend auf E12 vertiefst du hier den sicheren Umgang mit emotional markierter Sprache in politischen Debatten und literarischen Dialogen — besonders verbale Ironie, britisches Understatement (Untertreibung), bitterer Sarkasmus und ungläubiges Erstaunen.",
+			"Wer eine ironische Bemerkung wörtlich nimmt, missversteht die gesamte Sprecherhaltung. Prüfe immer drei Signale gemeinsam: Erstens den Kontrast zwischen Wortlaut und offenkundiger Situation (z. B. überschwängliches Lob nach einem Scheitern), zweitens Registerbrüche oder Übertreibungen, drittens im Gesprochenen gedehnte Betonung oder betont trockenen Tonfall.",
+			"Auch deine eigene Reaktion zählt: In einer Diskussion entkräftest du bissige Ironie meist wirksamer, indem du den sachlichen Kern dahinter ruhig benennst, statt in persönlichen Spott einzusteigen."
+		],
+		"material": "Two brief examples from a debate and a novel:\n1) Panel debate after a platform suffered its fourth data breach in a year: Moderator quotes the company’s press release promising world-class vigilance. Consumer advocate (dryly): Truly inspiring — four breaches in twelve months certainly show remarkable consistency.\n2) Novel dialogue: After walking six miles through freezing rain with a torn boot, Arthur tells his sister, It was a touch damp out there, before collapsing into the armchair. She stares at his soaked coat: A touch damp? You look as if you swam across the estuary!",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which stylistic device does Arthur use when calling freezing rain a touch damp?",
+			"answer": "Understatement",
+			"wrong": [
+				"Hyperbole",
+				"Literal neutrality"
+			],
+			"explanation": "A touch damp untertreibt die extreme Nässe und Kälte bewusst (understatement)."
+		},
+		"takeaway": "Ironie, Untertreibung und Erstaunen entschlüsselst du über den Widerspruch zwischen Wortlaut, Kontext und Tonfall — nicht über isolierte Einzelwörter.",
+		"practice": [
+			{
+				"prompt": "Praising four data breaches as remarkable consistency is an example of verbal ___.",
+				"answers": [
+					"irony",
+					"sarcasm"
+				],
+				"feedback": "Das scheinbare Lob kehrt den Wortsinn ins kritische Gegenteil um."
+			},
+			{
+				"prompt": "Arthur’s sister expresses ___ by echoing his words as a question (A touch damp?).",
+				"answers": [
+					"astonishment",
+					"disbelief",
+					"surprise"
+				],
+				"feedback": "Das ungläubige Wiederholen einer Äußerung als Frage markiert Erstaunen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Interpret both examples in four to five sentences, explaining how context reveals the speaker’s real attitude in each case.",
+				"model": "In the first example, the consumer advocate uses biting verbal irony: words like truly inspiring and remarkable consistency normally express praise, yet paired with four data breaches in one year they expose the company’s slogan as hollow. In the second example, Arthur uses classic understatement by calling a freezing six-mile walk a touch damp, masking exhaustion with quiet humour. His sister immediately signals astonishment through an echo question and humorous hyperbole about swimming across the estuary. In both cases, meaning depends on the clash between literal wording and visible reality.",
+				"criteria": [
+					"Beide Stellen (Ironie im Panel und Untertreibung/Erstaunen im Roman) sind präzise gedeutet.",
+					"Die Spannung zwischen Wortlaut und Kontext wird jeweils konkret nachgewiesen.",
+					"Passende Fachbegriffe (verbal irony, understatement, echo question, hyperbole) sind korrekt verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a calm, professional three-sentence response that a company spokesperson could give to the consumer advocate’s sarcastic remark without turning defensive or rude.",
+				"model": "Your frustration is completely understandable, and repeating reassuring slogans after four incidents is clearly not enough. We take responsibility for those failures and have commissioned an independent security audit whose findings will be published next month. Our focus now is earning back trust through verifiable fixes rather than promises.",
+				"criteria": [
+					"Die Antwort greift den berechtigten Sachkern hinter dem Sarkasmus ruhig auf.",
+					"Sie vermeidet Gegen-Spott und nennt stattdessen eine überprüfbare Handlung.",
+					"Der Ton bleibt glaubwürdig, professionell und situationsadäquat."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Formen emotional markierter Sprache",
+				"pieces": [
+					{
+						"id": "irony",
+						"label": "Verbal irony",
+						"note": "Scheinbares Lob im Kontrast zu klarem Versagen (remarkable consistency nach vier Pannen)."
+					},
+					{
+						"id": "understatement",
+						"label": "Understatement",
+						"note": "Bewusste Abschwächung einer starken Belastung (a touch damp bei Eisregen)."
+					},
+					{
+						"id": "astonishment",
+						"label": "Astonishment",
+						"note": "Echo-Frage und Übertreibung drücken ungläubiges Erstaunen aus (A touch damp?)."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "irony",
+					"label": "Which device turns truly inspiring into sharp criticism of four security breaches?",
+					"explanation": "Bei verbaler Ironie steht die eigentliche Wertung im direkten Gegensatz zum Wortlaut."
+				},
+				{
+					"answer": "understatement",
+					"label": "Which device softens a miserable walk in freezing rain into a touch damp?",
+					"explanation": "Untertreibung dämpft den Ausdruck bewusst, um Haltung oder trockenen Humor zu zeigen."
+				},
+				{
+					"answer": "astonishment",
+					"label": "Which reaction echoes a speaker’s own phrase as a disbelieving question?",
+					"explanation": "Die Echo-Frage A touch damp? zeigt sofort ungläubiges Erstaunen über die Untertreibung."
+				}
+			]
+		}
+	}
+]

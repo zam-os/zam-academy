@@ -1,0 +1,318 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/informatik",
+  "checked": "2026-12-05",
+  "curriculum_sha256": "4aebb36641ab4edf223e1e63d12cd6237cb219db3b53e924536f0ff6ce29964a",
+  "lernbereiche": [
+    {
+      "lb": "1",
+      "title": "Datenmodellierung und relationale Datenbanksysteme",
+      "hours": 17,
+      "track": "NTG"
+    },
+    {
+      "lb": "2",
+      "title": "Objektorientierte Modellierung und Programmierung",
+      "hours": 27,
+      "track": "NTG"
+    },
+    {
+      "lb": "3",
+      "title": "Projekt",
+      "hours": 12,
+      "track": "NTG"
+    }
+  ],
+  "rows": [
+    {
+      "lb": "1",
+      "position": 1,
+      "track": "NTG",
+      "competence": "analysieren und strukturieren mithilfe objektorientierter Konzepte Datenbestände geeigneter Beispiele aus der Praxis (z. B. Bibliotheksverwaltung) und stellen das daraus entwickelte Datenmodell als Klassendiagramm mit mehreren Klassen dar.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-klassendiagramm"
+      ],
+      "evidence": "Library examples distinguish objects, classes and attributes. The diagram workshop reads both association ends; exercises transfer the model to courses and teams."
+    },
+    {
+      "lb": "1",
+      "position": 2,
+      "track": "NTG",
+      "competence": "überführen objektorientierte Datenmodelle in entsprechende relationale Modelle und setzen diese in einem Datenbanksystem um.",
+      "status": "supported",
+      "lessons": [
+        "inf10-fremdschluessel",
+        "inf10-projekt-umsetzen"
+      ],
+      "evidence": "The schema workshop derives keys and types. The project provides executable SQLite setup; pupils create and run a database in class."
+    },
+    {
+      "lb": "1",
+      "position": 3,
+      "track": "NTG",
+      "competence": "konzipieren geeignete SQL-Abfragen, um zielgerichtet Informationen aus einer relationalen Datenbank zu gewinnen.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-sql-join",
+        "inf10-sql-filter"
+      ],
+      "evidence": "The query workshop changes JOIN and WHERE and recomputes the resulting rows; two levels include typed SQL conditions and transfer cases."
+    },
+    {
+      "lb": "1",
+      "position": 4,
+      "track": "NTG",
+      "competence": "erkennen Redundanzen und Anomalien in einer relationalen Datenbank und beurteilen die dadurch entstehende Problematik im Hinblick auf die Konsistenz des Datenbestands.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-anomalien"
+      ],
+      "evidence": "Compare the same change, insertion and deletion in combined and separated data, then evaluate the remaining data state."
+    },
+    {
+      "lb": "1",
+      "position": 5,
+      "track": "NTG",
+      "competence": "bewerten Chancen und Risiken der automatisierten Analyse verknüpfter Datenbestände, auch im Hinblick auf gesellschaftliche Auswirkungen.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-verknuepfte-daten"
+      ],
+      "evidence": "Evaluate school occupancy uses, reidentification and the consequences of acting on an automated flag; the workshop prompts reasons and protective choices."
+    },
+    {
+      "lb": "2",
+      "position": 1,
+      "track": "NTG",
+      "competence": "wenden eine eindimensional indizierte Datenstruktur bei einfachen Problemstellungen zur Speicherung und Verwaltung gleichartiger Daten an.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-array"
+      ],
+      "evidence": "Read first, last and out-of-bounds slots in the workshop and apply zero-based indexing, update and loop limits in the Java examples and exercises."
+    },
+    {
+      "lb": "2",
+      "position": 2,
+      "track": "NTG",
+      "competence": "analysieren und modellieren Objektbeziehungen und das Kommunikationsverhalten innerhalb eines Systems (beispielsweise eines Fahrradverleihs).",
+      "status": "implemented",
+      "lessons": [
+        "inf10-referenzen",
+        "inf10-methodenaufruf"
+      ],
+      "evidence": "Model the bicycle rental, follow two references to one bicycle, and identify the receiver, state check and return value of a method call."
+    },
+    {
+      "lb": "2",
+      "position": 3,
+      "track": "NTG",
+      "competence": "implementieren die im Klassendiagramm festgelegten Beziehungen sachgerecht durch Referenzen, um während der Laufzeit des Programms die Kommunikation zwischen den entsprechenden Objekten durch den Aufruf geeigneter Methoden zu ermöglichen. Dabei wird ihnen die Grundidee der Datenkapselung bewusst.",
+      "status": "supported",
+      "lessons": [
+        "inf10-referenzen",
+        "inf10-methodenaufruf"
+      ],
+      "evidence": "Java examples show required references and controlled access. The workshop traces calls; pupils implement and execute their own application in a Java environment."
+    },
+    {
+      "lb": "2",
+      "position": 4,
+      "track": "NTG",
+      "competence": "modellieren und implementieren im Rahmen eines einfachen Beispiels aus der Praxis (etwa der Mitgliederverwaltung eines Vereins) eine Struktur zur Verwaltung gleichartiger Objekte. Hierbei entwickeln sie ausgewählte Methoden, z. B. zum Einfügen, Entfernen und Bearbeiten von Elementen.",
+      "status": "supported",
+      "lessons": [
+        "inf10-objekte-verwalten",
+        "inf10-objekte-bearbeiten"
+      ],
+      "evidence": "The register model executes insert and remove. Java examples and exercises cover traversal and checked edits; pupils implement and run a register in class."
+    },
+    {
+      "lb": "2",
+      "position": 5,
+      "track": "NTG",
+      "competence": "nutzen in Generalisierungshierarchien das Konzept des Polymorphismus zur Implementierung verschiedener Verhaltensweisen, z. B. die spartenabhängige Berechnung der Mitgliedsbeiträge eines Sportvereins.",
+      "status": "supported",
+      "lessons": [
+        "inf10-polymorphismus"
+      ],
+      "evidence": "Trace inherited and overridden contribution methods over a mixed array. Pupils implement and run the hierarchy in Java in class."
+    },
+    {
+      "lb": "3",
+      "position": 1,
+      "track": "NTG",
+      "competence": "erstellen im Team einen Projektplan, um eine Datenbank bzw. ein objektorientiertes Programm zu einem Szenario aus ihrer Erfahrungswelt, wie z. B. einem Buchungssystem (ggf. mit Benutzerschnittstelle) oder einem einfachen Spiel, zu entwickeln.",
+      "status": "supported",
+      "lessons": [
+        "inf10-projekt-planen"
+      ],
+      "evidence": "The workshop prepares responsibilities, dependencies and verifiable acceptance criteria; pupils make their own plan with a real team."
+    },
+    {
+      "lb": "3",
+      "position": 2,
+      "track": "NTG",
+      "competence": "analysieren das gegebene Szenario und modellieren relevante Ausschnitte durch ein Klassendiagramm und ggf. weitere Diagramme. Dabei arbeiten sie ggf. mit bereits existierenden Modellen bzw. Modellausschnitten.",
+      "status": "implemented",
+      "lessons": [
+        "inf10-projekt-modell"
+      ],
+      "evidence": "Derive classes, roles and an additional uniqueness rule from the booking scenario and reuse the relation pattern from lesson 1."
+    },
+    {
+      "lb": "3",
+      "position": 3,
+      "track": "NTG",
+      "competence": "implementieren zum gegebenen Szenario arbeitsteilig und auf Grundlage der vorhandenen Modellierung die Datenbank einschließlich geeigneter Abfragen bzw. das objektorientierte Programm.",
+      "status": "supported",
+      "lessons": [
+        "inf10-projekt-umsetzen"
+      ],
+      "evidence": "A complete SQLite schema, seed data and join query provide a starting point; pupils implement and integrate their own work in teams."
+    },
+    {
+      "lb": "3",
+      "position": 4,
+      "track": "NTG",
+      "competence": "testen die entwickelte Datenbank bzw. das entwickelte Programm hinsichtlich der Anforderungen des gegebenen Szenarios.",
+      "status": "supported",
+      "lessons": [
+        "inf10-projekt-test"
+      ],
+      "evidence": "Predict and execute three simulated test cases with resettable starting data; pupils verify and record the results against their own implementation."
+    },
+    {
+      "lb": "3",
+      "position": 5,
+      "track": "NTG",
+      "competence": "dokumentieren ihre Projektarbeit geeignet.",
+      "status": "supported",
+      "lessons": [
+        "inf10-projekt-test"
+      ],
+      "evidence": "The handover template names model, setup, rules, tests and scope. Pupils write and hand over their own documentation."
+    }
+  ],
+  "contents": [
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "objektorientiertes Datenmodell: Objekt, Klasse, Attribut, Beziehung, Kardinalität",
+      "lessons": [
+        "inf10-klassendiagramm"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "relationales Modell: Tabellenschema, Datenbankschema, Primär- und Fremdschlüssel, Datentyp",
+      "lessons": [
+        "inf10-fremdschluessel",
+        "inf10-projekt-umsetzen"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "relationales Datenbanksystem",
+      "lessons": [
+        "inf10-fremdschluessel",
+        "inf10-projekt-umsetzen"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "Redundanz und Konsistenz von Datenbeständen, Anomalien",
+      "lessons": [
+        "inf10-anomalien"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "Abfragesprache am Beispiel von SQL: Verknüpfung von Bedingungen; Abfrage über verknüpfte Tabellen",
+      "lessons": [
+        "inf10-sql-join",
+        "inf10-sql-filter"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "NTG",
+      "content": "Fachbegriffe: Datenbankschema, Primär- und Fremdschlüssel, Kardinalität, Redundanz, Konsistenz, Anomalie",
+      "lessons": [
+        "inf10-klassendiagramm",
+        "inf10-fremdschluessel",
+        "inf10-anomalien"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "eindimensional indizierte Datenstruktur (Array/Feld): Index, Element, Länge",
+      "lessons": [
+        "inf10-array",
+        "inf10-objekte-verwalten"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "Interpretation von Klassen als Datentypen",
+      "lessons": [
+        "inf10-referenzen",
+        "inf10-polymorphismus"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "Umsetzung von Klassenbeziehungen unterschiedlicher Kardinalitäten mithilfe von Referenzen",
+      "lessons": [
+        "inf10-referenzen"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "Kommunikation zwischen Objekten durch Methodenaufrufe, Datenkapselung durch kontrollierten Zugriff auf die Attribute",
+      "lessons": [
+        "inf10-methodenaufruf",
+        "inf10-objekte-bearbeiten"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "Polymorphismus und Überschreiben von Methoden",
+      "lessons": [
+        "inf10-polymorphismus"
+      ]
+    },
+    {
+      "lb": "2",
+      "track": "NTG",
+      "content": "Fachbegriffe: Referenz, Kardinalität, Array/Feld, Index, Datenkapselung, Polymorphismus",
+      "lessons": [
+        "inf10-array",
+        "inf10-referenzen",
+        "inf10-methodenaufruf",
+        "inf10-polymorphismus"
+      ]
+    },
+    {
+      "lb": "3",
+      "track": "NTG",
+      "content": "Datenbank- bzw. Softwareentwicklungsprojekt: Planung, Modellierung, Implementierung, Test, Dokumentation",
+      "lessons": [
+        "inf10-projekt-planen",
+        "inf10-projekt-modell",
+        "inf10-projekt-umsetzen",
+        "inf10-projekt-test"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}

@@ -1,0 +1,497 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/kuenstliche_intelligenz_informatik_u_technologie",
+  "checked": "2026-12-06",
+  "curriculum_sha256": "a26d2615978f3a115abe9484f71a6d478349c454b2c079fb8afd46bd9d160fdf",
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "kit",
+  "focus": "Fachlehrplan Künstliche Intelligenz, Informatik und Technologie 11 (KIT), gültig ab Schuljahr 2026/27",
+  "hours": "ca. 80 Std. (LB 1 ca. 12 Std., LB 2 ca. 8 Std., LB 3 ca. 12 Std., LB 4 ca. 12 Std., LB 5 ca. 12 Std., LB 6 ca. 12 Std., LB 7 ca. 12 Std.).",
+  "modules": {
+    "compulsory": [
+      "1",
+      "2",
+      "7"
+    ],
+    "optional": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "rule": "In Jahrgangsstufe 11 müssen neben den Pflichtmodulen LB 1, LB 2 und LB 7 noch zwei weitere Module gewählt werden."
+  },
+  "note": "Es gibt keinen Fachlehrplan Informatik 11 der Fachoberschule: Das Fach Informatik wird laut Fachprofil erst in den Jahrgangsstufen 12 und 13 unterrichtet. Dieses Paket deckt deshalb den Fachlehrplan Künstliche Intelligenz, Informatik und Technologie 11 mit allen sieben Lernbereichen in 28 Lektionen ab. Die Lernbereiche 3 bis 6 sind Wahlmodule; die Lektionen dieser Lernbereiche sind in optional_lessons aufgeführt.",
+  "optional_lessons": [
+    "kit11-belastung-beanspruchung",
+    "kit11-werkstoffe",
+    "kit11-spannung-dimensionierung",
+    "kit11-maschinen-funktion",
+    "kit11-reihen-parallel",
+    "kit11-kirchhoff",
+    "kit11-schaltkreis-dimensionierung",
+    "kit11-elektrosysteme",
+    "kit11-gewerke",
+    "kit11-baulogistik",
+    "kit11-u-wert",
+    "kit11-heizlast-nachhaltigkeit",
+    "kit11-digitalisierung-formate",
+    "kit11-zahlensysteme",
+    "kit11-codierung-pruefsummen",
+    "kit11-iuk-aufgaben"
+  ],
+  "rows": [
+    {
+      "lb": "1",
+      "position": 1,
+      "competence": "diskutieren Ansätze zur Definition des Begriffs Künstliche Intelligenz (KI), beschreiben verschiedene Grundideen von Verfahren der KI (u. a. maschinelles Lernen) sowie ihre Anwendungsbereiche.",
+      "lessons": [
+        "kit11-ki-begriff"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-ki-begriff stellt Ansätze zur Definition von KI gegenüber, ordnet schwache und starke KI ein und zeigt die drei Teilbereiche maschinellen Lernens an Anwendungsbereichen wie Spamfilter, Kundengruppen und Robotik."
+    },
+    {
+      "lb": "1",
+      "position": 2,
+      "competence": "wenden Sprachmodelle effizient an, vergleichen unterschiedliche Modelle und bewerten deren Ausgaben.",
+      "lessons": [
+        "kit11-sprachmodelle"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-sprachmodelle erklärt, wie ein Sprachmodell Wahrscheinlichkeiten berechnet, baut Prompts aus Rolle, Aufgabe, Kontext und Format und bewertet Ausgaben verschiedener Modelle nach Inhalt, Passung und überprüfbaren Quellen."
+    },
+    {
+      "lb": "1",
+      "position": 3,
+      "competence": "beschreiben und bewerten die Grenzen der KI‑Systeme.",
+      "lessons": [
+        "kit11-ki-grenzen"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-ki-grenzen behandelt Halluzinationen, Stand und Umfang der Trainingsdaten sowie Bias; die Werkstatt bewertet eine konkrete KI-Ausgabe nach Quelle, Aktualität und geprüften Aussagen."
+    },
+    {
+      "lb": "1",
+      "position": 4,
+      "competence": "nehmen zu ausgewählten aktuellen Einsatzmöglichkeiten der Künstlichen Intelligenz Stellung, beurteilen (mithilfe fachlicher Kriterien) und bewerten (unter Berücksichtigung gesellschaftlicher Werte und Normen) Chancen und Risiken für Individuum und Gesellschaft.",
+      "lessons": [
+        "kit11-ki-chancen-risiken"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-ki-chancen-risiken trennt das Beurteilen mit fachlichen Kriterien (Zuverlässigkeit, Prognose, Entscheidungsfindung) vom Bewerten mit Werten und Normen (Transparenz, Fairness, Privatsphäre, Gesetzgebung, Urheberrecht) und wendet beides auf Einsatzszenarien an."
+    },
+    {
+      "lb": "2",
+      "position": 1,
+      "competence": "erarbeiten anhand einer technischen Aufgabenstellung grundsätzliche Lösungsstrategien mithilfe eines Tabellenkalkulationsprogramms.",
+      "lessons": [
+        "kit11-tabellenaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-tabellenaufbau zerlegt eine technische Aufgabenstellung in Eingabe-, Verarbeitungs- und Ausgabebereich und baut daraus eine Tabelle aus Zellen, Zeilen und Spalten; die Werkstatt prüft Aufbau und Gestaltung."
+    },
+    {
+      "lb": "2",
+      "position": 2,
+      "competence": "unterscheiden Adressierungsmöglichkeiten und nutzen Formeln und Zellformatierungen, um Aufgabenstellungen fachgerecht und zeitsparend zu bearbeiten.",
+      "lessons": [
+        "kit11-adressierung"
+      ],
+      "status": "supported",
+      "evidence": "kit11-adressierung zeigt relative und absolute Bezüge beim Kopieren, einfache Formeln wie =A1+B2 und Zellformatierungen an einer Tabelle; das Ausführen in einem echten Tabellenkalkulationsprogramm geschieht im Unterricht."
+    },
+    {
+      "lb": "2",
+      "position": 3,
+      "competence": "analysieren komplexere Problemstellungen auch mit Verzweigungen und setzen diese mithilfe gegebener Funktionen sicher um.",
+      "lessons": [
+        "kit11-funktionen-verzweigung"
+      ],
+      "status": "supported",
+      "evidence": "kit11-funktionen-verzweigung übt SUMME, MITTELWERT, MIN, MAX und ANZAHL sowie die WENN-Funktion mit logischen Funktionen an Fallbeispielen; die Umsetzung im echten Programm folgt im Unterricht."
+    },
+    {
+      "lb": "2",
+      "position": 4,
+      "competence": "erläutern Möglichkeiten der Visualisierung von Daten in Diagrammen mit Tabellenkalkulationsprogrammen und beurteilen deren Aussagekraft und Einsatzmöglichkeiten.",
+      "lessons": [
+        "kit11-diagramme"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-diagramme vergleicht Säulen-, Linien- und Kreisdiagramm an derselben Datenreihe und beurteilt Aussagekraft und Einsatzmöglichkeiten der Visualisierung."
+    },
+    {
+      "lb": "3",
+      "position": 1,
+      "competence": "erkennen und unterscheiden die Belastungen auf ein Bauteil, sie analysieren daraus die Beanspruchung im Inneren des Bauteils, um aus den quantitativen Zusammenhängen zwischen Kraft und Querschnittsfläche den Begriff Spannung abzuleiten.",
+      "lessons": [
+        "kit11-belastung-beanspruchung"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-belastung-beanspruchung unterscheidet Belastungs- und Beanspruchungsarten, führt von Einzelkraft und Querschnittsfläche zur Normalspannung und Schubspannung und rechnet Flächenpressung nach."
+    },
+    {
+      "lb": "3",
+      "position": 2,
+      "competence": "erläutern die Eigenschaften von Werkstoffgruppen (Metalle, Nichtmetalle), vergleichen deren Festigkeit bei Zug- und Druckbelastung und erkennen die Notwendigkeit von Mindestanforderungen eines Werkstoffs in Bezug auf Festigkeit und Dehnung. Sie folgern daraus auf die Einsatzbereiche bestimmter Werkstoffe.",
+      "lessons": [
+        "kit11-werkstoffe"
+      ],
+      "status": "supported",
+      "evidence": "kit11-werkstoffe vergleicht Metalle und Nichtmetalle, wertet Zugversuch und ein weiteres Prüfverfahren aus und leitet aus Festigkeit und Dehnung Einsatzbereiche ab; die Werkstoffprüfung selbst findet im Unterricht statt."
+    },
+    {
+      "lb": "3",
+      "position": 3,
+      "competence": "analysieren die auftretenden Spannungen bei Zug- und Druckbeanspruchungen und beurteilen mithilfe fachgerechter Berechnungen und Tabellen die Werkstoffauswahl und Bauteildimensionierung.",
+      "lessons": [
+        "kit11-spannung-dimensionierung"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-spannung-dimensionierung berechnet Zug- und Druckspannung sowie Flächenpressung, liest Werkstoffkennwerte aus Tabellen und beurteilt damit Werkstoffauswahl und Bauteildimensionierung."
+    },
+    {
+      "lb": "3",
+      "position": 4,
+      "competence": "erklären die Funktionsweise einer aktuell relevanten Maschine und erläutern dabei Aufbau und technische Realisierung der jeweiligen Komponenten.",
+      "lessons": [
+        "kit11-maschinen-funktion"
+      ],
+      "status": "supported",
+      "evidence": "kit11-maschinen-funktion erklärt Aufbau und Funktion einer aktuell relevanten Maschine mit ihren Komponenten; die Maschine selbst wird im Unterricht oder bei einer Exkursion betrachtet."
+    },
+    {
+      "lb": "4",
+      "position": 1,
+      "competence": "erarbeiten anhand der Zusammenhänge in Reihen- und Parallelschaltung die Kirchhoff'schen Gesetze und untersuchen damit quantitativ Spannungs- und Stromverläufe in komplexeren elektrotechnischen Schaltungen und dimensionieren dabei elektrische Bauteile.",
+      "lessons": [
+        "kit11-reihen-parallel",
+        "kit11-kirchhoff",
+        "kit11-schaltkreis-dimensionierung"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-reihen-parallel leitet aus Reihen- und Parallelschaltung die Kirchhoffschen Gesetze her, kit11-kirchhoff wendet Knoten- und Maschenregel auf komplexere Schaltungen an und kit11-schaltkreis-dimensionierung dimensioniert Bauteile im Gleichstromkreis."
+    },
+    {
+      "lb": "4",
+      "position": 2,
+      "competence": "erläutern technische Entwicklungsstufen eines exemplarisch gewählten elektrotechnischen Systems, untersuchen dessen Konstruktionen, Funktionen und Einsatzgebiete und bewerten daraus resultierende Einflüsse, z. B. auf Produktgestaltung, Produktqualität, Einsatzgebiete.",
+      "lessons": [
+        "kit11-elektrosysteme"
+      ],
+      "status": "supported",
+      "evidence": "kit11-elektrosysteme stellt die Entwicklungsstufen eines exemplarischen elektrotechnischen Systems dar und bewertet die Einflüsse auf Produktgestaltung, Produktqualität und Einsatzgebiete; das System selbst wird im Unterricht untersucht."
+    },
+    {
+      "lb": "4",
+      "position": 3,
+      "competence": "erklären die Funktionsweise eines realitätsnahen elektrotechnischen Systems, erläutern Aufbau und technische Realisierung der jeweiligen Komponenten.",
+      "lessons": [
+        "kit11-elektrosysteme"
+      ],
+      "status": "supported",
+      "evidence": "kit11-elektrosysteme erklärt Aufbau und technische Realisierung der Komponenten eines realitätsnahen Systems; die praktische Untersuchung des Systems geschieht im Unterricht."
+    },
+    {
+      "lb": "5",
+      "position": 1,
+      "competence": "untersuchen verschiedene Aufgaben- und Tätigkeitsbereiche der Bautechnik und ordnen diese den Gewerken zu.",
+      "lessons": [
+        "kit11-gewerke"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-gewerke ordnet Aufgaben- und Tätigkeitsbereiche der Bautechnik den Hauptgewerken Rohbau, Innenausbau und technische Gewerke zu und beschreibt deren Anforderungsprofile."
+    },
+    {
+      "lb": "5",
+      "position": 2,
+      "competence": "planen, strukturieren und erläutern grundlegende logistische Arbeitsabläufe eines einfachen Bauprojekts unter Berücksichtigung der wichtigsten Gewerke und deren Schnittstellen. Sie gewinnen dabei Erkenntnisse über die Abfolge und Abhängigkeiten der Gewerke.",
+      "lessons": [
+        "kit11-baulogistik"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-baulogistik plant die Abfolge der Gewerke, benennt kritische Schnittstellen und bestimmt im Bauablaufplan Abhängigkeiten, kritischen Pfad und Pufferzeiten."
+    },
+    {
+      "lb": "5",
+      "position": 3,
+      "competence": "führen grundlegende bauphysikalische Berechnungen durch, interpretieren die Ergebnisse und formulieren Maßnahmen zur Verbesserung der Energieeffizienz und Nachhaltigkeit.",
+      "lessons": [
+        "kit11-u-wert",
+        "kit11-heizlast-nachhaltigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-u-wert berechnet U-Werte typischer Wandaufbauten aus Schichtdicken und Wärmeleitfähigkeiten, kit11-heizlast-nachhaltigkeit bestimmt die Heizlast anhand von Kennwerten und formuliert Maßnahmen für Energieeffizienz und Nachhaltigkeit."
+    },
+    {
+      "lb": "6",
+      "position": 1,
+      "competence": "erklären die Grundlagen der Digitalisierung und deren Bedeutung für die Speicherung, Verarbeitung und Übertragung von Informationen, untersuchen gängige digitale Formate zur Speicherung von Texten, Bildern und Sprache, führen praktische Übungen zur Digitalisierung von Texten und Bildern durch und diskutieren die Bedeutung und Auswirkungen der Digitalisierung, einschließlich der Effizienz, Zugänglichkeit und Herausforderungen.",
+      "lessons": [
+        "kit11-digitalisierung-formate"
+      ],
+      "status": "supported",
+      "evidence": "kit11-digitalisierung-formate stellt analoge und digitale Daten gegenüber, vergleicht JPEG, MP3 und PDF nach Speicherbedarf, Zugänglichkeit und Datenschutz; die praktischen Übungen zum Scannen und Aufnehmen finden im Unterricht statt."
+    },
+    {
+      "lb": "6",
+      "position": 2,
+      "competence": "verwenden unterschiedliche Zahlensysteme und rechnen natürliche Zahlen zwischen diesen um.",
+      "lessons": [
+        "kit11-zahlensysteme"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-zahlensysteme rechnet natürliche Zahlen zwischen Dezimal-, Binär- und Hexadezimalsystem um und ordnet Bit und Byte ein."
+    },
+    {
+      "lb": "6",
+      "position": 3,
+      "competence": "erläutern das Prinzip und die Bedeutung von Codierung von Information anhand geeigneter Beispiele aus der Informationstechnologie (z. B. Strichcode, RGB‑Farbcode, QR‑Code) sowie die Möglichkeit der Validierung codierter Information durch Verwendung von Prüfsummen.",
+      "lessons": [
+        "kit11-codierung-pruefsummen"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-codierung-pruefsummen erklärt Strichcode, RGB-Farbcode und QR-Code als Codierungen und prüft codierte Information mit Prüfsummenverfahren wie GTIN, IBAN und ISBN."
+    },
+    {
+      "lb": "6",
+      "position": 4,
+      "competence": "erläutern Hauptaufgaben informations- und kommunikationstechnischer (IuK) Systeme, untersuchen deren technische Umsetzung exemplarisch und führen einfache Berechnungen durch.",
+      "lessons": [
+        "kit11-iuk-aufgaben"
+      ],
+      "status": "implemented",
+      "evidence": "kit11-iuk-aufgaben ordnet Datenübertragung, Datenspeicherung und Datenverarbeitung den Hauptaufgaben von IuK-Systemen zu und berechnet Dateigröße, Speichergröße und Übertragungsdauer."
+    },
+    {
+      "lb": "7",
+      "position": 1,
+      "competence": "analysieren einfache Problemstellungen mit konkretem, vertiefendem Bezug zu technologischen Themengebieten und übernehmen Verantwortung für die eigene lösungsorientierte Arbeit und den Gruppenarbeitsprozess.",
+      "lessons": [
+        "kit11-projektentstehung"
+      ],
+      "status": "supported",
+      "evidence": "kit11-projektentstehung begleitet Themenfindung, Zielformulierung sowie Rollen- und Aufgabenverteilung; die eigentliche Projektarbeit und die Verantwortung im Gruppenprozess liegen im Unterricht."
+    },
+    {
+      "lb": "7",
+      "position": 2,
+      "competence": "wenden unter Anleitung Methoden des Projektmanagements zielorientiert an.",
+      "lessons": [
+        "kit11-projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "kit11-projektmanagement übt ein einfaches Projektphasenmodell, Ablaufplan, Meilensteine, Feedback-Runden und Zwischenreflexion; angewendet werden die Methoden im eigenen Projekt."
+    },
+    {
+      "lb": "7",
+      "position": 3,
+      "competence": "arbeiten strukturiert, lösungsorientiert und dokumentieren ihre Bearbeitungsschritte.",
+      "lessons": [
+        "kit11-projektdokumentation"
+      ],
+      "status": "supported",
+      "evidence": "kit11-projektdokumentation führt durch Lastenheft, Pflichtenheft, Systemdarstellung und Portfolio; die Dokumentation des eigenen Projekts entsteht im Unterricht."
+    },
+    {
+      "lb": "7",
+      "position": 4,
+      "competence": "präsentieren die Projektergebnisse adressatengerecht und reflektieren ihr eigenes Vorgehen",
+      "lessons": [
+        "kit11-praesentation-reflexion"
+      ],
+      "status": "supported",
+      "evidence": "kit11-praesentation-reflexion bereitet adressatengerechte Präsentationsformen und die kritische Selbstreflexion vor; Präsentation und Reflexion finden am Projekttag statt."
+    }
+  ],
+  "contents": [
+    {
+      "lb": "1",
+      "content": "starke und schwache KI, Teilbereiche maschinellen Lernens (überwacht, unüberwacht, bestärkend)",
+      "lessons": [
+        "kit11-ki-begriff"
+      ]
+    },
+    {
+      "lb": "1",
+      "content": "Aufbau effektiver und strukturierter Prompts",
+      "lessons": [
+        "kit11-sprachmodelle"
+      ]
+    },
+    {
+      "lb": "1",
+      "content": "Grenzen (z. B. Halluzinationen, Aktualität bzw. Umfang der Trainingsdaten, Bias)",
+      "lessons": [
+        "kit11-ki-grenzen"
+      ]
+    },
+    {
+      "lb": "1",
+      "content": "weitere Nutzungsszenarien der generativen KI (z. B. Bild, Ton), Chancen, Risiken und Herausforderungen in Bezug auf technische (z. B. Zuverlässigkeit, Prognosen, Entscheidungsfindung) und gesellschaftliche (z. B. Personalisierung, Transparenz, Fairness, Gesetzgebung, Urheberrecht) Aspekte",
+      "lessons": [
+        "kit11-ki-chancen-risiken"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Aufgabenanalyse; Eingabe-, Verarbeitungs-, Ausgabebereich; Zellen, Zeilen, Spalten, sinnvolle Tabellengestaltung",
+      "lessons": [
+        "kit11-tabellenaufbau"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Bezüge, relative und absolute Adressierung, einfache selbst erstellte Formeln (u. a. = A1 + B2), vorgegebene Funktionen (u. a. Summe, Mittelwert, Min/Max, Anzahl), Zellenformatierung",
+      "lessons": [
+        "kit11-adressierung"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Verzweigungen (u. a. Wenn‑Funktion), logische Funktionen",
+      "lessons": [
+        "kit11-funktionen-verzweigung"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Diagramme",
+      "lessons": [
+        "kit11-diagramme"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Belastungsarten, Beanspruchungsarten, Einzelkraft, Flächenpressung, Normalspannung und Schubspannung",
+      "lessons": [
+        "kit11-belastung-beanspruchung"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Werkstoffgruppen, Werkstoffprüfverfahren: Zugversuch und ein weiteres Prüfverfahren (z. B. Härteprüfung: Brinell, Rockwell, Vickers oder Kerbschlagbiegeversuch)",
+      "lessons": [
+        "kit11-werkstoffe"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Werkstoffeigenschaften, Werkstoffkennwerte (z. B. E-Modul, Streckgrenze, Zugfestigkeit, Bruchdehnung, Reißlänge, Spannungs‑Dehnungs‑Diagramm, Dehngrenze), Zug-, Druckspannung und Flächenpressung (ebene, geneigte, gewölbte Flächen), Werkstoffkennwerte von Normprofilen (Tabellen)",
+      "lessons": [
+        "kit11-werkstoffe",
+        "kit11-spannung-dimensionierung"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Aufbau und Funktion von technischen Maschinen (z. B. Kran, Windrad, Verbrennungsmotor, Stirlingmotor, Strahltriebwerk, Gasturbine)",
+      "lessons": [
+        "kit11-maschinen-funktion"
+      ]
+    },
+    {
+      "lb": "4",
+      "content": "Knotenregel, Maschenregel, Untersuchung und Dimensionierung elektrischer Schaltkreise, Spannungs- und Stromverläufe im Gleichstromkreis",
+      "lessons": [
+        "kit11-reihen-parallel",
+        "kit11-kirchhoff",
+        "kit11-schaltkreis-dimensionierung"
+      ]
+    },
+    {
+      "lb": "4",
+      "content": "Entwicklungsstufen eines elektrotechnischen Systems (z. B. datenverarbeitende Systeme, steuerungs- und regeltechnische Systeme, automatisierungstechnische Systeme, energieübertragende Systeme)",
+      "lessons": [
+        "kit11-elektrosysteme"
+      ]
+    },
+    {
+      "lb": "4",
+      "content": "Funktionsweise elektrotechnischer Systeme (z. B. Computer, Haushaltsgeräte, Haustechnik)",
+      "lessons": [
+        "kit11-elektrosysteme"
+      ]
+    },
+    {
+      "lb": "5",
+      "content": "grundlegende Anforderungsprofile der Hauptgewerke (Rohbau, Innenausbau, technische Gewerke)",
+      "lessons": [
+        "kit11-gewerke"
+      ]
+    },
+    {
+      "lb": "5",
+      "content": "kritische Schnittstellen zwischen den Gewerken, Grundprinzipien der Baulogistik, einfacher Bauablaufplan (mit Abfolge der Gewerke, kritischer Pfad, Abhängigkeiten, Pufferzeiten)",
+      "lessons": [
+        "kit11-baulogistik"
+      ]
+    },
+    {
+      "lb": "5",
+      "content": "Grundlagen der Bauphysik (z. B. exemplarische Berechnung von U‑Werten für typische Wandaufbauten, vereinfachte Heizlastberechnung anhand von Kennwerten), Anwendung von Tabellenwerken und einfacher Simulationssoftware, nachhaltige Baupraktiken",
+      "lessons": [
+        "kit11-u-wert",
+        "kit11-heizlast-nachhaltigkeit"
+      ]
+    },
+    {
+      "lb": "6",
+      "content": "Definition der Digitalisierung und Unterschiede zwischen analogen und digitalen Daten, Umwandlungsprozesse wie Scannen, digitale Fotografie und Audioaufnahme, Vor- und Nachteile gängiger digitaler Formate (z. B. JPEG, MP3, PDF), Effizienz in Speicherung, Verarbeitung und Übertragung, Zugänglichkeit, Datenschutz und Datensicherheit",
+      "lessons": [
+        "kit11-digitalisierung-formate"
+      ]
+    },
+    {
+      "lb": "6",
+      "content": "binäre und hexadezimale Codierung von Zahlen (Binärsystem, Hexadezimalsystem), Bit, Byte",
+      "lessons": [
+        "kit11-zahlensysteme"
+      ]
+    },
+    {
+      "lb": "6",
+      "content": "Strichcode, RGB‑Farbcode, QR‑Code, Prüfsumme (z. B. GTIN, EAN, IBAN, ISBN)",
+      "lessons": [
+        "kit11-codierung-pruefsummen"
+      ]
+    },
+    {
+      "lb": "6",
+      "content": "Aufgaben (Datenübertragung, Datenspeicherung, Datenverarbeitung), technische Umsetzung im IuK‑System (z. B. PC, Mobilfunk, Rechnernetz), Dateigröße, Speichergröße und Übertragungsrate",
+      "lessons": [
+        "kit11-iuk-aufgaben"
+      ]
+    },
+    {
+      "lb": "7",
+      "content": "Projektentstehung und Projektmanagement (z. B. Themenfindung, Rollen- und Aufgabenverteilung, Ablaufplan, Meilensteine, Zielformulierung), einfaches Projektphasenmodell, Feedback‑Runden, Zwischenreflexion",
+      "lessons": [
+        "kit11-projektentstehung",
+        "kit11-projektmanagement"
+      ]
+    },
+    {
+      "lb": "7",
+      "content": "Durchführung und einfache Dokumentation (z. B. Lastenheft, Pflichtenheft, Systemdarstellung, analoge oder digitale Projektdokumentation, Portfolio)",
+      "lessons": [
+        "kit11-projektdokumentation"
+      ]
+    },
+    {
+      "lb": "7",
+      "content": "Präsentation (z. B. Projekttag, (digitale) Ausstellung, Vortragsreihe, wissenschaftliche Plakate)",
+      "lessons": [
+        "kit11-praesentation-reflexion"
+      ]
+    },
+    {
+      "lb": "7",
+      "content": "Projektabschluss mit kritischer Selbstreflexion",
+      "lessons": [
+        "kit11-praesentation-reflexion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+[
+  {
+    "id": "l10-einhard-vorbild",
+    "stage": "europa",
+    "title": "Ein König wie ein Kaiser",
+    "skill": "Einhards Beschreibung Karls des Großen übersetzen und das antike Vorbild der Biografie erkennen",
+    "bindings": [
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33"
+    ],
+    "paragraphs": [
+      "Einhard (um 770–840) war Gelehrter und Vertrauter am Hof Karls des Großen, der von 768 bis 814 die Franken regierte und sich ab 800 Kaiser nannte. Um 830 schrieb Einhard dessen Lebensbeschreibung, die Vita Karoli Magni. Sie folgt dem Vorbild der Kaiserbiografien Suetons: Nach den Taten kommen das private Leben, das Aussehen und die Eigenschaften. Eine antike Form dient damit einem fränkischen Herrscher.",
+      "Kapitel 22 beschreibt Karl körperlich: corpore amplo atque robusto, von kräftigem und festem Körperbau; statura eminenti, von hervorragender Größe. Die Eigenschaften stehen im Ablativ der Beschreibung nach fuit: mit rundem Scheitel, mit sehr großen und lebhaften Augen, mit einer Nase etwas über dem mittleren Maß, mit schönem weißem Haar, mit heiterem Gesicht.",
+      "Der Einschub mit nam begründet die Größe: constat … habuisse mensuram, es gilt als sicher, dass er sieben seiner eigenen Füße groß war (AcI nach constat). quae tamen iustam non excederet ist ein Relativsatz mit Konjunktiv: der die Größe als „das rechte Maß nicht überschreitend“ kennzeichnet. Solche beschreibenden Relativsätze und die Maßangabe sind typisch für die antike Biografie."
+    ],
+    "material": "Corpore fuit amplo atque robusto, statura eminenti, quae tamen iustam non excederet – nam septem suorum pedum proceritatem eius constat habuisse mensuram –, apice capitis rotundo, oculis praegrandibus ac vegetis, naso paululum mediocritatem excedenti, canitie pulchra, facie laeta et hilari.",
+    "materialLabel": "Einhard, Vita Karoli Magni 22 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ein",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Antike Form, fränkischer Herrscher",
+      "caption": "Vergleiche Vorbild, Verfasser und Gegenstand.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Sueton",
+          "badge": "Vorbild",
+          "detail": "Die Kaiserbiografien ordnen ein Leben nach Taten, Aussehen und Eigenschaften."
+        },
+        {
+          "id": "part-2",
+          "label": "Einhard",
+          "badge": "Biograf",
+          "detail": "Er übernimmt die antike Form für seinen König und Herrn.",
+          "latin": "Corpore fuit amplo atque robusto"
+        },
+        {
+          "id": "part-3",
+          "label": "Karl",
+          "badge": "Gegenstand",
+          "detail": "Sieben eigene Füße groß, heiteren Gesichts: ein Franke wie ein römischer Kaiser.",
+          "latin": "septem suorum pedum proceritatem"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie groß war Karl nach Einhard?",
+      "answer": "sieben seiner eigenen Füße",
+      "wrong": [
+        "genau drei Meter",
+        "genau so groß wie sein Vater"
+      ],
+      "explanation": "constat … habuisse mensuram: es gilt als sicher, dass er sieben seiner Füße maß.",
+      "hint": "Lies den Einschub nach nam."
+    },
+    "takeaway": "Biografien wählen ihre Form. Wer ein Leben nach antikem Vorbild beschreibt, sagt damit auch, wie der Mensch gemeint ist.",
+    "practice": [
+      {
+        "prompt": "Welche Konstruktion steht in constat … habuisse mensuram? Nenne sie.",
+        "answers": [
+          "Akkusativ mit Infinitiv",
+          "AcI"
+        ],
+        "hint": "Ein Infinitiv (habuisse) hängt von constat ab.",
+        "feedback": "eius … proceritatem … habuisse: AcI nach constat."
+      },
+      {
+        "prompt": "Welcher Modus steht in excederet, und welcher Satztyp liegt vor? Nenne beides.",
+        "answers": [
+          "Konjunktiv: kennzeichnender Relativsatz",
+          "Konjunktiv, Relativsatz der Eigenschaft",
+          "Relativsatz mit Konjunktiv",
+          "kennzeichnender Relativsatz mit Konjunktiv"
+        ],
+        "hint": "Der Relativsatz beschreibt, wie die Größe beschaffen ist.",
+        "feedback": "quae tamen iustam non excederet: ein Relativsatz, der die Größe näher bestimmt, steht im Konjunktiv."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Stelle. Gib die Ablative der Beschreibung im Deutschen als Eigenschaften wieder.",
+        "model": "Er war von kräftigem und festem Körperbau und von hervorragender, dabei jedoch das rechte Maß nicht überschreitender Größe – denn es ist sicher, dass er sieben seiner eigenen Füße groß war –, mit rundem Scheitel, sehr großen und lebhaften Augen, einer Nase etwas über dem mittleren Maß, schönem weißem Haar und heiterem, fröhlichem Gesicht.",
+        "criteria": [
+          "Ablative der Beschreibung erkannt.",
+          "AcI nach constat übersetzt.",
+          "Relativsatz mit Konjunktiv als Eigenschaft wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Sueton (Klasse 9) und Einhard beschreiben Herrscher nach demselben Muster: Taten, dann Aussehen, dann Charakter. Vergleiche: Was gewinnt Einhard, wenn er Karl wie einen römischen Kaiser darstellt, und was ändert sich, wenn der Kaisertitel von 800 auf einen Franken übergeht? Begründe mit zwei lateinischen Wendungen.",
+        "model": "Einhard gewinnt Ansehen für Karl: Wer so beschrieben wird wie Caesar oder Augustus, gehört in ihre Reihe. Zugleich bleibt Karl Franke und Christ: Er trägt die fränkische Tracht, und sein Titel kommt – nach Einhard – vom Papst in Rom. Die Wendung corpore amplo atque robusto stellt ihn als Herrschergestalt dar; septem suorum pedum proceritatem hebt ihn durch das erstaunliche Maß heraus. Die antike Form übernimmt der Norden für seinen eigenen Kaiser.",
+        "criteria": [
+          "Gemeinsamkeiten und Unterschiede erklärt.",
+          "Zwei lateinische Wendungen als Beleg.",
+          "Bezug zum Kaisertitel von 800."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Größe.",
+          "before": "statura eminenti",
+          "after": "",
+          "options": [
+            "von hervorragender Größe",
+            "von winziger Größe",
+            "von kränklicher Gesundheit"
+          ],
+          "answer": "von hervorragender Größe",
+          "explanation": "statura eminenti: Ablativ der Beschreibung zu fuit."
+        },
+        {
+          "label": "Bestimme die Beschreibungsform.",
+          "before": "oculis praegrandibus ac vegetis",
+          "after": "",
+          "options": [
+            "Ablativ der Beschreibung: mit sehr großen und lebhaften Augen",
+            "Akkusativ der Richtung",
+            "Genitiv der Qualität"
+          ],
+          "answer": "Ablativ der Beschreibung: mit sehr großen und lebhaften Augen",
+          "explanation": "oculis … vegetis steht im Ablativ und beschreibt Karl."
+        },
+        {
+          "label": "Erkenne das Vorbild.",
+          "before": "Corpore fuit amplo",
+          "after": "",
+          "options": [
+            "Beschreibung nach Art der Kaiserbiografien Suetons",
+            "Abschrift einer Grabinschrift",
+            "Gebet an Karl"
+          ],
+          "answer": "Beschreibung nach Art der Kaiserbiografien Suetons",
+          "explanation": "Die Reihenfolge Körper, Gesicht, Haar folgt Suetons Aufbau."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-einhard-rom",
+    "stage": "europa",
+    "title": "Säulen aus Rom",
+    "skill": "Karls Bildung und seinen Import aus Rom und Ravenna als Fortleben der Antike lesen",
+    "bindings": [
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33",
+      "L10-46"
+    ],
+    "paragraphs": [
+      "Die Artes liberales, die freien Künste, waren das Bildungsprogramm der Antike: Grammatik, Rhetorik, Dialektik, Arithmetik, Geometrie, Astronomie und Musik. In Klöstern und an Höfen blieb es lebendig. Karl lernte Grammatik bei dem alten Diakon Petrus Pisanus, die übrigen Disziplinen bei Albinus, genannt Alkuin, einem Diakon aus Britannien (de Brittania Saxonici generis), dem gelehrtesten Mann seiner Zeit.",
+      "Einhard zeigt auch den Menschen: Karl versuchte zu schreiben und trug dafür Tafeln und Heftchen unter dem Kopfkissen mit sich, um in freier Zeit die Hand an das Formen der Buchstaben zu gewöhnen (manum litteris effigiendis adsuesceret). sed parum successit labor praeposterus ac sero inchoatus: Aber die Mühe hatte wenig Erfolg, weil sie verkehrt herum und zu spät begonnen wurde.",
+      "Für seine Pfalzkapelle in Aachen (basilicam Aquisgrani) ließ Karl Säulen und Marmor herbeischaffen, weil er sie anderswo nicht bekommen konnte: Roma atque Ravenna devehenda curavit. Bauteile aus den alten Kaiserstädten wurden in der neuen Residenz im Norden wieder verwendet. 800 nahm er den Titel eines Kaisers an (imperatoris et augusti nomen accepit). Antikes Wissen, antike Baustoffe und ein antiker Titel gingen so auf das Frankenreich über."
+    ],
+    "material": "Artes liberales studiosissime coluit, earumque doctores plurimum veneratus magnis adficiebat honoribus. In discenda grammatica Petrum Pisanum diaconem senem audivit, in ceteris disciplinis Albinum cognomento Alcoinum, item diaconem, de Brittania Saxonici generis hominem, virum undecumque doctissimum, praeceptorem habuit, […]\nTemptabat et scribere tabulasque et codicellos ad hoc in lecto sub cervicalibus circumferre solebat, ut, cum vacuum tempus esset, manum litteris effigiendis adsuesceret, sed parum successit labor praeposterus ac sero inchoatus.\n[…]\nAd cuius structuram cum columnas et marmora aliunde habere non posset, Roma atque Ravenna devehenda curavit.",
+    "materialLabel": "Einhard, Vita Karoli Magni 25 und 26 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ein",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Von Rom und Ravenna nach Aachen",
+      "caption": "Das Schema zeigt ungefähre Lagebeziehungen, keine Entfernungen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Aquisgranum",
+          "badge": "Ziel",
+          "detail": "Karls Pfalzkapelle: Hier wurden die Säulen und der Marmor wieder verbaut.",
+          "latin": "basilicam Aquisgrani exstruxit"
+        },
+        {
+          "id": "part-2",
+          "label": "Ravenna",
+          "badge": "Spolie",
+          "detail": "Die spätantike Residenzstadt Ravenna liefert Marmor und Säulen."
+        },
+        {
+          "id": "part-3",
+          "label": "Roma",
+          "badge": "Vorbild",
+          "detail": "Auch aus Rom kommen Bauteile; die Stadt gilt als Maßstab des kaiserlichen Ansehens.",
+          "latin": "Roma atque Ravenna devehenda curavit"
+        }
+      ],
+      "geography": {
+        "shape": "europa",
+        "water": "Mare Mediterranum",
+        "region": "Frankenreich"
+      }
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Woher ließ Karl Säulen und Marmor für seine Kirche bringen?",
+      "answer": "aus Rom und Ravenna",
+      "wrong": [
+        "aus Byzanz",
+        "aus dem Heiligen Land"
+      ],
+      "explanation": "Roma atque Ravenna devehenda curavit.",
+      "hint": "Lies den letzten Auszug."
+    },
+    "takeaway": "Antike wird nicht nur bewahrt, sondern verwendet: Bauteile, Fächer und Titel wandern in eine neue Welt.",
+    "practice": [
+      {
+        "prompt": "Welche Konstruktion steht in devehenda curavit? Nenne sie.",
+        "answers": [
+          "Gerundivum",
+          "Gerundiv"
+        ],
+        "hint": "Ein Verbaladjektiv der Notwendigkeit hängt von curavit ab.",
+        "feedback": "devehenda curavit: er sorgte dafür, dass sie herbeigeschafft wurden (Gerundivum nach curare)."
+      },
+      {
+        "prompt": "Nenne den Lehrer, der Karl die Grammatik beibrachte.",
+        "answers": [
+          "Petrus Pisanus",
+          "Peter von Pisa",
+          "Petrus",
+          "Peter"
+        ],
+        "hint": "Er steht im ersten Satz nach In discenda grammatica.",
+        "feedback": "In discenda grammatica Petrum Pisanum diaconem senem audivit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den ersten Satz und den letzten Auszug.",
+        "model": "Die freien Künste pflegte er mit größtem Eifer, und er ehrte ihre Lehrer so sehr, dass er sie mit großen Auszeichnungen bedachte. … Da er für deren Bau Säulen und Marmor anderswo nicht beschaffen konnte, sorgte er dafür, dass sie aus Rom und Ravenna herbeigeschafft wurden.",
+        "criteria": [
+          "coluit und veneratus richtig wiedergegeben.",
+          "cum-Satz mit Konjunktiv als Grund erkannt.",
+          "Gerundivum devehenda curavit übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Karl ließ Säulen und Marmor aus Rom und Ravenna nach Aachen bringen und nannte sich Kaiser. Erörtere: Ist das Bewahren der Antike oder eine Aneignung? Was gewinnt Karl dadurch, und wie geht man heute mit dem Erbe anderer um? Beziehe zwei lateinische Wörter des Textes ein.",
+        "model": "Es ist beides: Bewahren, weil die Steine sonst vielleicht zerstört worden wären; Aneignung, weil Karl mit columnae und marmora aus den Kaiserstädten seine eigene Herrschaft wie eine römische aussehen lässt. Er gewinnt Ansehen: Wer im alten Material baut, erbt dessen auctoritas. Heute würde man fremdes Kulturgut nicht einfach abtransportieren; Museen geben Kunstwerke zunehmend zurück. Der Unterschied liegt in der Frage, wer darüber bestimmen darf.",
+        "criteria": [
+          "Bewahren und Aneignen unterschieden.",
+          "Gewinn für Karl erklärt.",
+          "Heutiger Umgang verglichen und mit lateinischen Wörtern belegt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Ehrung.",
+          "before": "magnis adficiebat honoribus",
+          "after": "",
+          "options": [
+            "er ehrte sie mit großen Auszeichnungen",
+            "er bestrafte sie hart",
+            "er verkaufte sie"
+          ],
+          "answer": "er ehrte sie mit großen Auszeichnungen",
+          "explanation": "afficere honoribus: jemandem Auszeichnungen zuteilwerden lassen."
+        },
+        {
+          "label": "Deute das Scheitern.",
+          "before": "parum successit labor praeposterus ac sero inchoatus",
+          "after": "",
+          "options": [
+            "das Üben gelang kaum, weil zu spät begonnen",
+            "das Schreiben gelang sofort",
+            "die Tafeln waren zu klein"
+          ],
+          "answer": "das Üben gelang kaum, weil zu spät begonnen",
+          "explanation": "sero inchoatus: zu spät begonnen; praeposterus: am falschen Ende angefangen."
+        },
+        {
+          "label": "Erkenne die Herkunft.",
+          "before": "Roma atque Ravenna devehenda curavit",
+          "after": "",
+          "options": [
+            "Bauteile aus zwei antiken Städten",
+            "Lehrer aus zwei Städten",
+            "Bücher aus zwei Klöstern"
+          ],
+          "answer": "Bauteile aus zwei antiken Städten",
+          "explanation": "columnas et marmora bezieht sich auf Roma atque Ravenna."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-legenda-georg",
+    "stage": "europa",
+    "title": "Der Drache am See",
+    "skill": "Die Georgslegende der Legenda aurea lesen und antike Motive im Heiligenleben erkennen",
+    "bindings": [
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33"
+    ],
+    "paragraphs": [
+      "Die Legenda aurea, die Goldene Legende, stellte der Dominikaner Jacobus de Voragine um 1260 zusammen; später wurde er Erzbischof von Genua. Die Sammlung von Heiligenleben gehörte im Mittelalter zu den meistverbreiteten Büchern. Die Legende Georgs beginnt wie ein Abenteuer: Ein Tribun aus Kappadokien (genere Cappadox) kommt in eine Stadt Libyens, an der ein See liegt, so groß wie ein Meer (stagnum instar maris). In ihm lauert ein Seuche bringender Drache (draco pestifer).",
+      "Das Ungeheuer hatte das Volk, das gegen ihn bewaffnet war (populum contra se armatum), oft in die Flucht geschlagen und mit seinem Hauch alle an den Mauern vergiftet (omnes inficiebat). Die Bürger opferten zuerst Schafe, dann, per Los entschieden, junge Menschen. Schließlich fiel das Los auf die einzige Tochter des Königs. Georg trifft zufällig dort ein (casu), tröstet sie und wartet auf das Tier.",
+      "Im Kampf siegt Georg nicht durch Stärke allein: Er rüstet sich mit dem Kreuz (crucem se muniens), empfiehlt sich Gott (se Deo commendens) und verwundet den Drachen mit der Lanze. Das Motiv des Helden, der eine Jungfrau vor einem Ungeheuer rettet, ist antik – man denke an Perseus und Andromeda. Verwandelt hat die Legende den Stoff: Aus einem Helden wird ein Heiliger, aus dem Sieg eine Bekehrung: Erst als das Volk getauft ist, tötet er den Drachen."
+    ],
+    "material": "Georgius tribunus, genere Cappadox, pervenit quadam vice in provinciam Libyae in civitatem quae dicitur Silena, iuxta quam civitatem erat stagnum instar maris in quo draco pestifer latitabat, qui saepe populum contra se armatum in fugam converterat, flatuque suo ad muros civitatis accedens omnes inficiebat. […]\nTunc Georgius equum ascendens et crucem se muniens draconem contra se venientem audacter aggreditur et, lanceam fortiter vibrans et se Deo commendens, ipsum graviter vulneravit et ad terram deiecit.",
+    "materialLabel": "Jacobus de Voragine, Legenda aurea · De sancto Georgio · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "georg",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Der Weg eines Heiligen",
+      "caption": "Folge der Ankunft, dem Kampf und dem Sieg.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ankunft",
+          "badge": "Silena",
+          "detail": "Georg kommt in die Stadt am See, in dem der Drache lauert.",
+          "latin": "pervenit … in civitatem quae dicitur Silena"
+        },
+        {
+          "id": "part-2",
+          "label": "Kampf",
+          "badge": "audacter",
+          "detail": "Er reitet hin, rüstet sich mit dem Kreuz und greift tapfer an.",
+          "latin": "draconem … audacter aggreditur"
+        },
+        {
+          "id": "part-3",
+          "label": "Sieg",
+          "badge": "Deo commendens",
+          "detail": "Mit Lanze und Gottvertrauen wirft er das Tier zu Boden.",
+          "latin": "ipsum graviter vulneravit et ad terram deiecit"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wodurch besiegt Georg den Drachen?",
+      "answer": "mit Lanze, Kreuz und Gottvertrauen",
+      "wrong": [
+        "mit einem Gifttrank",
+        "mit dem Heer des Königs"
+      ],
+      "explanation": "crucem se muniens, lanceam vibrans, se Deo commendens: drei Mittel.",
+      "hint": "Nenne die drei Handlungen im zweiten Auszug, die Georg vor und beim Kampf ausführt."
+    },
+    "takeaway": "Legenden erzählen ein Beispiel: Der Sieg des Heiligen ist eine Bekehrungsgeschichte.",
+    "practice": [
+      {
+        "prompt": "Welchen Kasus regiert instar in instar maris? Nenne ihn.",
+        "answers": [
+          "Genitiv"
+        ],
+        "hint": "maris ist Genitiv von mare.",
+        "feedback": "instar regiert den Genitiv: so groß wie ein Meer."
+      },
+      {
+        "prompt": "Bestimme die Form armatum in contra se armatum. Auf welches Wort bezieht es sich?",
+        "answers": [
+          "populum",
+          "auf populum",
+          "Partizip zu populum",
+          "PPP zu populum",
+          "Partizip Perfekt Passiv zu populum"
+        ],
+        "hint": "Es kongruiert mit populum (Akkusativ Singular maskulin).",
+        "feedback": "armatum gehört zu populum: das gegen ihn bewaffnete Volk."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Auszug (Tunc Georgius … deiecit).",
+        "model": "Da bestieg Georg sein Pferd, rüstete sich mit dem Kreuz und griff den Drachen, der ihm entgegenkam, tapfer an; und indem er die Lanze kräftig schwang und sich Gott empfahl, verwundete er ihn schwer und warf ihn zu Boden.",
+        "criteria": [
+          "Partizipien (ascendens, muniens) aufgelöst.",
+          "audacter als „tapfer“ wiedergegeben.",
+          "vulneravit und deiecit als Hauptverben erkannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Der Drachenkampf ähnelt dem antiken Mythos von Perseus, der Andromeda vor einem Seeungeheuer rettet. Erörtere: Was hat die Legende mit dem antiken Stoff gemeinsam, was ist verwandelt? Nimm Stellung: Warum erzählt man solche Geschichten – und woran erkennt man eine Legende?",
+        "model": "Gemeinsam ist der rettende Held, die bedrohte Jungfrau und das Ungeheuer am Wasser. Verwandelt ist die Begründung: Perseus siegt als Halbgott mit göttlichen Waffen, Georg als Mensch durch Kreuz und Gebet; aus dem Sieg wird eine Bekehrung. Solche Geschichten geben ein Vorbild und stärken das Vertrauen. Eine Legende erkennt man daran, dass das Wunderbare die Verehrung des Heiligen begründen soll.",
+        "criteria": [
+          "Gemeinsamkeiten und Verwandlung benannt.",
+          "Funktion der Legende erklärt.",
+          "Merkmale der Gattung genannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Herkunft.",
+          "before": "genere Cappadox",
+          "after": "",
+          "options": [
+            "aus kappadokischem Geschlecht",
+            "aus römischem Adel",
+            "aus Libyen"
+          ],
+          "answer": "aus kappadokischem Geschlecht",
+          "explanation": "genere: Ablativ der Herkunft; Cappadox: Kappadokier."
+        },
+        {
+          "label": "Bestimme die Größe.",
+          "before": "stagnum instar maris",
+          "after": "",
+          "options": [
+            "einen See so groß wie ein Meer",
+            "einen tropfenkleinen See",
+            "einen Fluss"
+          ],
+          "answer": "einen See so groß wie ein Meer",
+          "explanation": "instar + Genitiv: gleich groß wie."
+        },
+        {
+          "label": "Erkenne die Mittel.",
+          "before": "crucem se muniens … se Deo commendens",
+          "after": "",
+          "options": [
+            "Kreuz und Gottvertrauen",
+            "Gold und List",
+            "Zaubertrank"
+          ],
+          "answer": "Kreuz und Gottvertrauen",
+          "explanation": "muniens: sich ausrüsten; commendens: sich anvertrauen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-carmina-taberna",
+    "stage": "europa",
+    "title": "In der Schenke",
+    "skill": "Ein Vagantenlied der Carmina Burana lesen und die Macht der Wiederholung erklären",
+    "bindings": [
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33"
+    ],
+    "paragraphs": [
+      "Die Carmina Burana sind eine um 1230 entstandene Liederhandschrift aus dem Kloster Benediktbeuern in Oberbayern. Sie enthält lateinische und deutsche Lieder von Klerikern, Studenten und fahrenden Leuten: über den Frühling, die Liebe, das Würfelspiel, den Wein und die satirische Kritik. In taberna quando sumus („Wenn wir in der Schenke sind“) ist ein Trinklied in vierzeiligen Strophen mit Endreim.",
+      "Die Strophe zählt auf, wer alles trinkt: Herrin und Herr (hera, herus), Soldat und Kleriker (miles, clerus), Sklave und Sklavin (servus, ancilla), der Schnelle und der Träge, Weißer und Schwarzer, Beständiger und Umherziehender, Unerfahrener und Meister. Fünfzehn der sechzehn Verse beginnen mit bibit; nur der letzte Vers wechselt zu bibunt. Die Anapher hebt alle Standesunterschiede auf: In der Schenke trinkt jeder.",
+      "In einer früheren Strophe heißt es: Ibi nullus timet mortem, sed pro Baccho mittunt sortem. Bacchus, der antike Gott des Weines, lebt im mittelalterlichen Lied weiter – als Herr des Spiels und des Rauschs. Zugleich verbindet die lateinische Sprache die Kleriker Europas: clerus, presul und decanus sind Wörter der Kirche. 1936 vertonte Carl Orff Lieder der Handschrift; In taberna wurde Teil seiner Kantate Carmina Burana."
+    ],
+    "material": "Ibi nullus timet mortem,\nsed pro Baccho mittunt sortem.\n[…]\nBibit hera, bibit herus,\nbibit miles, bibit clerus,\nbibit ille, bibit illa,\nbibit servus cum ancilla,\nbibit velox, bibit piger,\nbibit albus, bibit niger,\nbibit constans, bibit vagus,\nbibit rudis, bibit magus.\nBibit pauper et egrotus,\nbibit exul et ignotus,\nbibit puer, bibit canus,\nbibit presul et decanus,\nbibit soror, bibit frater,\nbibit anus, bibit mater,\nbibit ista, bibit ille,\nbibunt centum, bibunt mille.",
+    "materialLabel": "Carmina Burana · In taberna quando sumus · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "cb",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Wer trinkt alles?",
+      "caption": "Vergleiche Stände, Gegensätze und die Zahl am Schluss.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Stände",
+          "badge": "miles · clerus",
+          "detail": "Soldat und Kleriker, Herr und Sklave: Stände verlieren ihre Schranken.",
+          "latin": "bibit miles, bibit clerus"
+        },
+        {
+          "id": "part-2",
+          "label": "Gegensätze",
+          "badge": "velox · piger",
+          "detail": "Schnell und träge, arm und reich, jung und alt: Das Lied nennt Paare.",
+          "latin": "bibit velox, bibit piger"
+        },
+        {
+          "id": "part-3",
+          "label": "Zahl",
+          "badge": "bibunt",
+          "detail": "Hundert und tausend: eine unbestimmte Menge.",
+          "latin": "bibunt centum, bibunt mille"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche antike Gottheit erscheint im Lied?",
+      "answer": "Bacchus, der Gott des Weines",
+      "wrong": [
+        "Jupiter",
+        "Venus"
+      ],
+      "explanation": "sed pro Baccho mittunt sortem: sie losen für Bacchus.",
+      "hint": "Suche im ersten Auszug den Namen mit großem Anfangsbuchstaben."
+    },
+    "takeaway": "Wiederholung kann vieles gleichmachen. Prüfe, was ein Lied erreicht, wenn es immer dasselbe Wort an den Versanfang stellt.",
+    "practice": [
+      {
+        "prompt": "Welche Personen bezeichnen hera und herus? Gib eine deutsche Übersetzung an.",
+        "answers": [
+          "Herrin und Herr",
+          "die Herrin, der Herr",
+          "Herrin, Herr",
+          "Herr und Herrin",
+          "der Herr und die Herrin",
+          "Gebieterin und Gebieter",
+          "Dame und Herr",
+          "Herrin",
+          "Herr"
+        ],
+        "hint": "Es sind die weibliche und die männliche Form desselben Wortes.",
+        "feedback": "hera = Herrin, herus = Herr."
+      },
+      {
+        "prompt": "Wie viele der sechzehn Verse der Strophe beginnen mit bibit? Gib eine Zahl an.",
+        "answers": [
+          "15",
+          "fünfzehn"
+        ],
+        "hint": "Zähle die Verse; im letzten steht bibunt.",
+        "feedback": "Fünfzehn Verse beginnen mit bibit; nur der letzte beginnt mit bibunt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die ersten sechs Trinkverse (bibit hera … cum ancilla).",
+        "model": "Es trinkt die Herrin, es trinkt der Herr, es trinkt der Soldat, es trinkt der Kleriker, es trinkt der eine, es trinkt die eine, es trinkt der Sklave mit der Sklavin.",
+        "criteria": [
+          "hera und herus richtig zugeordnet.",
+          "ille und illa als „der eine, die eine“ wiedergegeben.",
+          "cum ancilla erfasst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche die trinkende Gesellschaft der Schenke mit einer heutigen Feier: Wer ist dort dabei? Erörtere, ob das Lied die Gesellschaft verspottet oder feiert, und was die Anapher bibit dabei leistet. Beziehe clerus und Bacchus ein.",
+        "model": "Auch heute feiern Menschen verschiedener Gruppen zusammen, etwa auf einem Festival oder in einer Bar. Das Lied verspottet die Gesellschaft, indem es alle Stände in derselben Tätigkeit zeigt – der Kleriker (clerus) trinkt wie der Soldat. Zugleich feiert es die Gemeinschaft, in der für die Dauer des Trinkens alle gleich sind. Die Anapher bibit macht die Gleichheit hörbar; dass ausgerechnet Bacchus, der alte Gott, angerufen wird, gibt dem Lied einen frechen Zug gegen die kirchliche Ordnung.",
+        "criteria": [
+          "Vergleich mit heutigem Feiern.",
+          "Deutung als Spott und Feier begründet.",
+          "Anapher und clerus/Bacchus einbezogen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Reihung.",
+          "before": "bibit velox, bibit piger",
+          "after": "",
+          "options": [
+            "der Schnelle trinkt, der Träge trinkt",
+            "der Schnelle läuft, der Träge schläft",
+            "nur der Schnelle trinkt"
+          ],
+          "answer": "der Schnelle trinkt, der Träge trinkt",
+          "explanation": "velox und piger sind Subjekte; bibit ist das Prädikat."
+        },
+        {
+          "label": "Bestimme das Stilmittel.",
+          "before": "bibit hera, bibit herus, bibit miles …",
+          "after": "",
+          "options": [
+            "Anapher",
+            "Chiasmus",
+            "Ellipse"
+          ],
+          "answer": "Anapher",
+          "explanation": "Das gleiche Wort steht am Versanfang."
+        },
+        {
+          "label": "Deute den Schluss.",
+          "before": "bibunt centum, bibunt mille",
+          "after": "",
+          "options": [
+            "Alle trinken in großer Zahl",
+            "Nur Hundert dürfen trinken",
+            "Tausend zahlen die Rechnung"
+          ],
+          "answer": "Alle trinken in großer Zahl",
+          "explanation": "centum und mille stehen stellvertretend für eine unbestimmte Menge."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-piccolomini-brief",
+    "stage": "europa",
+    "title": "Liebesbriefe aus Siena",
+    "skill": "Einen Briefwechsel der Renaissance lesen und Kontinuität und Wandel der Gattung Brief bestimmen",
+    "bindings": [
+      "L10-01",
+      "L10-16",
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33",
+      "L10-47"
+    ],
+    "paragraphs": [
+      "Enea Silvio Piccolomini (1405–1464), später Papst Pius II., schrieb 1444 die Historia de duobus amantibus, die Geschichte von Eurialus (Euryalus) und Lucretia – einer der ersten Prosaromane in lateinischer Sprache, umrahmt von einem Brief an seinen Lehrer Mariano Sozzini. Die Geschichte spielt 1434 in Siena, als Herzog Sigismund von Österreich die Stadt besucht. Der Trojaner Eurialus und die Römerin Lucretia tragen antike Namen: Euryalus ist in Vergils Aeneis der Gefährte des Nisus, Lucretia die römische Ehrenfrau.",
+      "Der erste Brief des Euryalus beginnt wie ein echter Brief mit Absender und Empfänger (Eurialus Lucreciae) und einer Abwandlung der Grußformel: Salutarem te … si qua mihi salutis copia foret – ich würde dich grüßen, wenn mir selbst irgendein Anteil an Heil bliebe. salus meint Gruß, Heil und Gesundheit zugleich; omnis tum salus tum vitae spes meae ex te dependet: alle Gesundheit und alle Lebenshoffnung hängt von dir ab.",
+      "Lucretias Antwort bleibt bei der Form und verändert den Inhalt: Desine sperare quod assequi non licet – hör auf zu hoffen auf das, was nicht erlaubt ist. Sie verweigert sich: non sum quam putas, ich bin nicht, wie du denkst; und sie nennt ihren Maßstab: Me nullus amor nisi pudicus sequatur, mir soll keine Liebe folgen außer einer ehrenhaften. Vale schließt den Brief wie bei Plinius. Kontinuität: Aufbau, Grußformel und Schluss. Wandel: Der Brief ist eine gedruckte erfundene Geschichte – und eine Frau antwortet selbst."
+    ],
+    "material": "Eurialus Lucreciae: Salutarem te, Lucrecia, meis scriptis, si qua mihi salutis copia foret. Sed omnis tum salus tum vitae spes meae ex te dependet. […]\nDesine sperare quod assequi non licet, Euriale. Parce nunciis ac litteris me vexare: nec me illarum ex grege credito quae se vendunt: non sum quam putas: nec cui submittere lenam debeas: quaere aliam incestandam: Me nullus amor nisi pudicus sequatur: cum aliis ut libet agito. Ex me nil postules temere atque indignum. Vale.",
+    "materialLabel": "Enea Silvio Piccolomini, Historia de duobus amantibus · Briefe des Eurialus und der Lucretia · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "picc",
+      "ep1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Brief und Antwort",
+      "caption": "Folge dem Liebhaber, der Weigerung und der Form.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Eurialus",
+          "badge": "Salutatio",
+          "detail": "Der Liebhaber beginnt mit einem variierten Gruß: Sein Heil hängt an ihr.",
+          "latin": "Salutarem te, Lucrecia"
+        },
+        {
+          "id": "part-2",
+          "label": "Lucretia",
+          "badge": "Weigerung",
+          "detail": "Sie weist ihn zurück: Nur ehrenhafte Liebe darf ihr folgen.",
+          "latin": "Desine sperare quod assequi non licet"
+        },
+        {
+          "id": "part-3",
+          "label": "Gattung",
+          "badge": "Vale",
+          "detail": "Der Briefroman nutzt die Form des echten Briefs für eine erfundene Geschichte.",
+          "latin": "Vale"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie endet Lucretias Antwortbrief?",
+      "answer": "mit Vale, wie ein echter Brief",
+      "wrong": [
+        "mit einer Unterschrift",
+        "mit einem Gedicht"
+      ],
+      "explanation": "Vale schließt den Brief; das kennst du schon von Plinius.",
+      "hint": "Lies das letzte Wort des Auszugs."
+    },
+    "takeaway": "Ein Brief kann Literatur sein. Prüfe, was die Form des Briefes einer erfundenen Geschichte gibt.",
+    "practice": [
+      {
+        "prompt": "Welcher Name des Liebhabers stammt aus Vergils Aeneis (dort der Gefährte des Nisus)? Nenne die Form im Text.",
+        "answers": [
+          "Eurialus",
+          "Euriale",
+          "Euryalus"
+        ],
+        "hint": "Er ist der Absender des ersten Briefs.",
+        "feedback": "Eurialus (Euryalus) heißt auch der junge Trojaner im neunten Buch der Aeneis."
+      },
+      {
+        "prompt": "Bestimme den Modus von sequatur und seine Funktion.",
+        "answers": [
+          "Konjunktiv: Wunsch",
+          "Konjunktiv des Wunsches",
+          "Wunsch, Konjunktiv",
+          "Konjunktiv (Wunsch)"
+        ],
+        "hint": "Es ist ein Wunsch für die dritte Person: „es möge …“.",
+        "feedback": "Me nullus amor nisi pudicus sequatur: Nur ehrenhafte Liebe soll mir folgen (Wunsch)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Lucretias Antwort (Desine sperare … Vale).",
+        "model": "„Hör auf zu hoffen auf das, was dir nicht erlaubt ist, Eurialus! Hör auf, mich mit Boten und Briefen zu quälen! Zähl mich nicht zu denen, die sich verkaufen: Ich bin nicht, wie du denkst, und nicht eine, der du eine Kupplerin schicken dürftest; such dir eine andere, die du aufstacheln willst. Mir soll keine Liebe folgen außer einer ehrenhaften; mit anderen tu, was dir gefällt. Von mir verlange nichts Unüberlegtes und Unwürdiges. Leb wohl.“",
+        "criteria": [
+          "Desine mit Infinitiv als Befehl erkannt.",
+          "non sum quam putas richtig bezogen.",
+          "sequatur als Wunsch und Vale als Schluss wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Piccolominis Briefe sind erfunden, folgen aber der Form echter Briefe. Vergleiche mit Plinius' Brief an Calpurnia: Was ist gleich (Aufbau, Vale, Thema Liebe und Ferne), was anders (Fiktion, Verbreitung, antike Namen)? Schreibe anschließend den nächsten Brief des Eurialus in drei Sätzen – auf Deutsch oder auf Latein.",
+        "model": "Gleich sind Aufbau und Schluss: Absender und Empfänger stehen über dem Brief, Vale beendet ihn; beide Male geht es um Liebe über Entfernung. Anders ist, dass Plinius an eine reale Frau schreibt, Piccolomini aber erfundene Figuren mit antiken Namen in einer gedruckten Geschichte. Eurialus' nächster Brief: „Lucrecia, dein Brief hat mich getroffen, aber nicht geheilt. Ich bitte um nichts Unwürdiges, nur um ein Wort. Wenn ehrenhafte Liebe dir folgen darf, dann lass es die meine sein.“",
+        "criteria": [
+          "Gleichheiten und Unterschiede genannt.",
+          "Eigener Brief passt zur Situation.",
+          "Drei Sätze, wählbar in Deutsch oder Latein."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Grußformel.",
+          "before": "Salutarem te, Lucrecia",
+          "after": "",
+          "options": [
+            "Ich würde dich grüßen, Lucrecia",
+            "Ich grüße dich immer, Lucrecia",
+            "Ich hasse dich, Lucrecia"
+          ],
+          "answer": "Ich würde dich grüßen, Lucrecia",
+          "explanation": "Salutarem: Konjunktiv Imperfekt – ein Gruß, der eine Bedingung nennt."
+        },
+        {
+          "label": "Bestimme die Weigerung.",
+          "before": "non sum quam putas",
+          "after": "",
+          "options": [
+            "ich bin nicht, wie du denkst",
+            "ich bin genau, wie du denkst",
+            "ich denke wie du"
+          ],
+          "answer": "ich bin nicht, wie du denkst",
+          "explanation": "quam putas: als die du sie dir vorstellst."
+        },
+        {
+          "label": "Erkenne den Wertbegriff.",
+          "before": "Me nullus amor nisi pudicus sequatur",
+          "after": "",
+          "options": [
+            "pudicus: ehrenhaft, keusch",
+            "pudicus: leidenschaftlich",
+            "pudicus: heimlich"
+          ],
+          "answer": "pudicus: ehrenhaft, keusch",
+          "explanation": "pudicus gehört zu pudicitia, der römischen Tugend der Ehrenhaftigkeit."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-inschrift-augsburg",
+    "stage": "europa",
+    "title": "Der Stein aus der Lech",
+    "skill": "Eine römische Weiheinschrift aus Augsburg lesen und Kalendardaten entschlüsseln",
+    "bindings": [
+      "L10-30",
+      "L10-31",
+      "L10-32",
+      "L10-33"
+    ],
+    "paragraphs": [
+      "1992 wurde im Kiesbett der Lech in Augsburg ein Stein gebaggert: der Siegesaltar, den der Statthalter der Provinz Raetien im Jahr 260 n. Chr. in Augusta Vindelicorum, dem römischen Augsburg, aufstellen ließ. Soldaten der Provinz, Truppen aus Germanien und einheimische Männer (populares) hatten Semnonen oder Iuthungen geschlagen, die mit Tausenden Gefangenen aus Italien heimkehrten. Später meißelten Steinmetze den Namen des Gegenkaisers Postumus und den des Statthalters aus dem Text: Auch eine Inschrift hat eine Perspektive, die verändert werden kann.",
+      "Inschriften sparen Platz mit Abkürzungen: h(onorem), d(omus), d(ivinae), Kal(endas), Maiar(um). In h(onorem) d(omus) d(ivinae) heißt „zu Ehren des göttlichen Kaiserhauses“ – eine feste Formel. Deae sanctae Victoriae steht im Dativ der Widmung: der heiligen Siegesgöttin Victoria. ob barbaros … caesos: ob regiert den Akkusativ und nennt den Grund; die Partizipien caesos (niedergemacht) und fugatos (in die Flucht geschlagen) beziehen sich auf barbaros.",
+      "Die Datumsgabe ist römisch: die VIII et VII Kal(endas) Maiar(um) sind der achte und der siebte Tag vor den Kalenden des Mai, also der 24. und 25. April – römisch wird rückwärts gezählt, der Tag der Kalenden selbst mitgezählt. excussis multis milibus Italorum captivor(um) ist ein Ablativus absolutus: nachdem viele Tausend Gefangene aus Italien befreit worden waren (excussis: herausgerissen, befreit). Der Altar bringt ein Stück römischer Staatsreligion nach Bayern."
+    ],
+    "material": "In h(onorem) d(omus) d(ivinae)\nDeae sanctae Victoriae.\nOb barbaros gentis Semnonum\nsive Iouthungorum die\nVIII et VII Kal(endas) Maiar(um) caesos\nfugatosque a militibus prov(inciae)\nRaetiae sed et Germanicianis\nitemque popularibus, excussis\nmultis milibus Italorum captivor(um),",
+    "materialLabel": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "insc",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Eine Inschrift lesen",
+      "caption": "Folge Widmung, Grund und Befreiung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Widmung",
+          "badge": "Dativ",
+          "detail": "Der heiligen Siegesgöttin – wem der Altar gilt.",
+          "latin": "Deae sanctae Victoriae"
+        },
+        {
+          "id": "part-2",
+          "label": "Grund",
+          "badge": "ob",
+          "detail": "Weil die Barbaren besiegt wurden – ob mit Akkusativ.",
+          "latin": "Ob barbaros gentis Semnonum"
+        },
+        {
+          "id": "part-3",
+          "label": "Befreiung",
+          "badge": "Ablativus absolutus",
+          "detail": "Viele Tausend Gefangene aus Italien waren befreit worden.",
+          "latin": "excussis multis milibus Italorum captivor(um)"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wem ist der Altar geweiht?",
+      "answer": "der Siegesgöttin Victoria",
+      "wrong": [
+        "dem Gott Mars",
+        "dem Kaiser Postumus"
+      ],
+      "explanation": "Deae sanctae Victoriae: Dativ der Widmung.",
+      "hint": "Lies die zweite Zeile: ein Dativ."
+    },
+    "takeaway": "Inschriften sind öffentliche Sätze aus Stein: kurz, regelmäßig, mit festen Formeln – und mit einer Absicht.",
+    "practice": [
+      {
+        "prompt": "Welche Präposition bedeutet „wegen“ und welchen Kasus regiert sie hier? Nenne beides.",
+        "answers": [
+          "ob mit Akkusativ",
+          "ob + Akkusativ",
+          "ob, Akkusativ",
+          "ob Akkusativ",
+          "ob (Akkusativ)"
+        ],
+        "hint": "Das Wort ob leitet die Begründung ein; barbaros ist Akkusativ.",
+        "feedback": "ob barbaros … caesos: ob regiert den Akkusativ."
+      },
+      {
+        "prompt": "Auf welche Tage fallen VIII et VII Kal(endas) Maiar(um)? Nenne die beiden Daten.",
+        "answers": [
+          "24. und 25. April",
+          "24. und 25.4.",
+          "24.4. und 25.4."
+        ],
+        "hint": "Zähle vom 1. Mai rückwärts, den 1. Mai mitgezählt.",
+        "feedback": "Die Kalenden des Mai sind der 1. Mai; römisch wird rückwärts und einschließlich gezählt: 24. und 25. April."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Widmung (Zeilen 1 und 2) und den Grund (Zeilen 3 bis 9). Ergänze in eckigen Klammern, was die Inschrift auslässt.",
+        "model": "Zu Ehren des göttlichen Kaiserhauses [geweiht] der heiligen Siegesgöttin. Weil die Barbaren vom Stamm der Semnonen oder Iuthungen am achten und siebten Tag vor den Kalenden des Mai, also am 24. und 25. April, niedergemacht und in die Flucht geschlagen worden sind von den Soldaten der Provinz Raetien, aber auch von den Germanicanern und ebenso von den Ortsansässigen, [und] nachdem viele Tausend italienischer Gefangene befreit worden waren,",
+        "criteria": [
+          "Dativ der Widmung erkannt und ergänzt.",
+          "ob mit Akkusativ wiedergegeben.",
+          "Ablativus absolutus aufgelöst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Auf dem Altar wurden später der Name des Gegenkaisers Postumus und der des Statthalters ausgemeißelt. Erörtere, was das über die Absicht von Inschriften verrät. Öffne dazu die Quellenseite der Universität Heidelberg und lies nach, welche Namen in doppelten eckigen Klammern stehen.",
+        "model": "Inschriften sollen ein Andenken für die Nachwelt sichern – und sie passen sich der Macht an. Wessen Andenken getilgt werden soll, dessen Name wird aus dem Stein entfernt (damnatio memoriae). Dass ausgerechnet Postumus und der Statthalter verschwinden, zeigt: Der Altar galt dem Sieg, aber seine Widmung diente den Herrschenden. Heute ist gerade das Ausgemeißelte ein Beleg für den Wechsel der Macht.",
+        "criteria": [
+          "Absicht von Inschriften erklärt.",
+          "Namen der Ausmeißelung korrekt benannt.",
+          "Begriff der damnatio memoriae sinngemäß verwendet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Löse die Abkürzung auf.",
+          "before": "In h(onorem) d(omus) d(ivinae)",
+          "after": "",
+          "options": [
+            "Zu Ehren des göttlichen Kaiserhauses",
+            "Im Namen des Herrn",
+            "Im Jahr des Kaisers"
+          ],
+          "answer": "Zu Ehren des göttlichen Kaiserhauses",
+          "explanation": "honor, domus divina: Ehre, göttliches Haus – eine feste Widmungsformel."
+        },
+        {
+          "label": "Bestimme die Konstruktion.",
+          "before": "excussis multis milibus Italorum captivor(um)",
+          "after": "",
+          "options": [
+            "Ablativus absolutus: nachdem … befreit worden waren",
+            "Akkusativ mit Infinitiv",
+            "Gerundivum"
+          ],
+          "answer": "Ablativus absolutus: nachdem … befreit worden waren",
+          "explanation": "excussis und milibus … captivorum stehen im Ablativ."
+        },
+        {
+          "label": "Bestimme das Partizip.",
+          "before": "caesos",
+          "after": "",
+          "options": [
+            "PPP zu barbaros: niedergemacht",
+            "PPP zu Victoriae",
+            "Adjektiv zu die"
+          ],
+          "answer": "PPP zu barbaros: niedergemacht",
+          "explanation": "caesos ist Akkusativ Plural maskulin und gehört zu barbaros."
+        }
+      ]
+    }
+  }
+]

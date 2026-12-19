@@ -1,0 +1,505 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+	"checked": "2026-12-06",
+	"curriculum_sha256": "dc85d863bccb6909b902f23fa041427112a3f2aff2d09ae76ad942f5ab2527fe",
+	"scope": "Bavaria, Gymnasium Grade 11, English. One Fachlehrplan serves both language sequences and all Ausbildungsrichtungen; no Profilbereich.",
+	"indexing": "E11-01–E11-44 follow source order. The four grammar sub-items remain one expectation at E11-19.",
+	"hours": "mindestens 6 Stunden im 1. Halbjahr",
+	"hours_note": "Die Mindestdauer gilt ausdrücklich für die thematische Sequenz „Visionen der Zukunft aus Vergangenheit und Gegenwart“.",
+	"neighbours": {
+		"grade10": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+			"sha256": "b5df8660245c9a1b8dc3ea8028acbc083bc0e51dd70628aeca4ae4b619a9a3bd",
+			"note": "Grade 10 revises earlier grammar and introduces Scotland, African Americans, youth culture and music. Grade 11 advances to postcolonial developments, world cities, globalisation and future visions."
+		}
+	},
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "E11-01",
+			"lb": "1.1",
+			"competence": "verstehen in natürlichem Tempo, unter realistischen Bedingungen und auch in leichten Abweichungen von der Standardsprache vorgetragene, inhaltlich und sprachlich anspruchsvollere Sprachäußerungen, Gespräche sowie authentische Hör- und Hörsehtexte auch zu spezifischeren thematischen Aspekten, die auch unbekanntes, nicht immer erschließbares Sprachmaterial beinhalten, z. B. Interviews, Vorträge, Podcasts, Dokumentarfilme beispielsweise zu Weltstädten wie New York, Literaturverfilmungen, TED Talks, explainer videos, video tutorials, digital stories.",
+			"lessons": [
+				"e11-world-city-listening"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-02",
+			"lb": "1.1",
+			"competence": "entnehmen oben genannten Texten sowohl Global- als auch spezifischere Detailinformationen, ggf. auch unter Berücksichtigung visueller bzw. filmischer Gestaltungsmittel, und erfassen Aussage und Wirkungsabsicht der Texte sowie ggf. Stimmungen und Einstellungen der Sprecherinnen und Sprecher, auch wenn diese nur angedeutet werden.",
+			"lessons": [
+				"e11-world-city-listening"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-03",
+			"lb": "1.1",
+			"competence": "erschließen weitgehend selbständig vielfältige längere und komplexere, authentische Sachtexte (z. B. Interviews mit Wissenschaftlern, Zeitungsartikel zu Künstlicher Intelligenz, Blogbeiträge zu postkolonialen Entwicklungen) und literarische Texte (z. B. short stories aus Ländern des Commonwealth, Auszüge aus dystopian novels, Gedichte) zu einem breiten Themenspektrum.",
+			"lessons": [
+				"e11-reading-facts"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-04",
+			"lb": "1.1",
+			"competence": "nutzen Hilfsmittel (z. B. Wörterbücher, Lexika, auch digital) und ggf. vorhandene visuelle und grafische Zusatzinformationen (z. B. Layout, begleitende infographics) zur gezielten Informationsentnahme; sie stimmen Lesetechnik und -tempo zunehmend differenziert auf Länge und Schwierigkeitsgrad des Textes sowie die jeweilige Leseintention ab und erfassen so explizite und implizite Informationen.",
+			"lessons": [
+				"e11-reading-facts"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-05",
+			"lb": "1.1",
+			"competence": "beziehen unter Anleitung mehrfach kodierte Texte und Textteile aufeinander (z. B. cartoon, graphic novel) und erkennen sie in ihrer Einzel- und Gesamtaussage.",
+			"lessons": [
+				"e11-multimodal-text"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-06",
+			"lb": "1.1",
+			"competence": "stellen Sachverhalte aus einem breiteren Spektrum anspruchsvollerer Themen (z. B. zur Rolle des Englischen in der Welt, zu postkolonialen Entwicklungen in verschiedenen englischsprachigen Ländern) klar strukturiert, überzeugend und detailliert dar, kommentieren und bewerten sie und ordnen sie in einen größeren Zusammenhang ein.",
+			"lessons": [
+				"e11-debate-perspectives"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-07",
+			"lb": "1.1",
+			"competence": "drücken Gedanken, Meinungen, Hypothesen und Gefühle klar strukturiert und differenziert aus, nehmen zu den Haltungen anderer Stellung und erörtern die Vor- und Nachteile verschiedener Standpunkte, auch unter Einbezug historischer und soziokultureller Gegebenheiten, z. B. Home Rule, volunteering.",
+			"lessons": [
+				"e11-debate-perspectives",
+				"e11-city-inequality"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-08",
+			"lb": "1.1",
+			"competence": "beteiligen sich analog oder digital aktiv an längeren, anspruchsvolleren Gesprächen in unterschiedlichen Kontexten (formal, informal) und an verschiedenen Arten von Diskussionen (z. B. panel, [mobile] debate, video conference) zu einem relativ breiten Themenspektrum bzw. leiten diese; dabei drücken sie sich zunehmend spontan und flüssig aus, argumentieren überzeugend (z. B. bei politischen und gesellschaftlichen Fragestellungen) und reagieren adäquat auch auf unvorhergesehene Wendungen von Gesprächen und Situationen.",
+			"lessons": [
+				"e11-debate-perspectives"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-09",
+			"lb": "1.1",
+			"competence": "präsentieren Arbeitsergebnisse und ggf. längerfristig vorbereitete Referate oder spontane Kurzvorträge auch zu anspruchsvolleren (z. B. historischen, politischen, wirtschaftlichen, [natur-]wissenschaftlichen, gesellschaftlichen, kulturellen, weltanschaulichen, literarischen) Themen wirkungsvoll, strukturiert und klar sowie adressatengerecht mithilfe adäquater, auch multimedialer Präsentationstechniken (z. B. TED-ähnliche Präsentationen); sie tragen weitgehend frei und flüssig vor und reagieren flexibel auf Nachfragen.",
+			"lessons": [
+				"e11-ted-presentation"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-10",
+			"lb": "1.1",
+			"competence": "verfassen längere, zunehmend komplexe sowie vermehrt argumentative Texte, auch in digitaler Form, (z. B. Stellungnahme zu einem gesellschaftlichen Problem im Rahmen eines internetbasierten Projekts, Filmrezension, Blogbeitrag, wiki) zu einem breiteren Spektrum zunehmend anspruchsvoller Themen; dabei bedienen sie sich nach Bedarf digitaler Werkzeuge und be- und überarbeiten Texte ggf. in Kooperation synchron und asynchron.",
+			"lessons": [
+				"e11-writing-digital"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-11",
+			"lb": "1.1",
+			"competence": "drücken Meinungen und Standpunkte, Gefühle und Gedanken klar strukturiert, differenziert und überzeugend aus und achten dabei auf Kohärenz, Kohäsion, die Anordnung und Strukturierung von Absätzen und eine der Textsorte und dem Adressaten angemessene sprachliche, stilistische, formale und ggf. kreative und multimediale Gestaltung.",
+			"lessons": [
+				"e11-writing-digital",
+				"e11-comment-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-12",
+			"lb": "1.1",
+			"competence": "wenden für private, studienbezogene und berufliche Zwecke relevante Schreibformen weitgehend sicher an (z. B. offizielle Anfrage, formales Schreiben) und achten dabei auf die für die jeweilige Textsorte gültigen Konventionen.",
+			"lessons": [
+				"e11-formal-inquiry"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-13",
+			"lb": "1.1",
+			"competence": "agieren in vielfältigen mündlichen Kommunikationssituationen sprachmittelnd bzw. geben den Inhalt komplexerer, authentischer Texte und Äußerungen zu einem zunehmend breiten Themenspektrum adressaten- und situationsgerecht wieder, z. B. Filmbeitrag zur Industrialisierung im UK, Diskussion über die Auswirkungen der Globalisierung.",
+			"lessons": [
+				"e11-mediation"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-14",
+			"lb": "1.1",
+			"competence": "übertragen längere authentische Texte zu einem zunehmend breiten Themenspektrum (z. B. Online-Beiträge zur Stadtentwicklung New Yorks, Artikel zur Entwicklung des Englischen als Weltsprache) sinngemäß bzw. zusammenfassend in die jeweils andere Sprache, wobei sie selbständig auf eine der jeweiligen Kommunikationssituation angemessene Auswahl der Inhalte achten; sie nutzen neben vielfältigen Kompensationsstrategien und passenden Hilfsmitteln auch ihre interkulturelle Kompetenz, um ggf. kulturspezifische Phänomene (z. B. Schultüte) transparent und stimmig wiederzugeben.",
+			"lessons": [
+				"e11-mediation"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-15",
+			"lb": "1.2",
+			"competence": "beherrschen einen allgemeinen, funktionalen und themenspezifischen Wortschatz im Rahmen der unter 11.5 aufgeführten Themengebiete (u. a. wichtige [Fach-]Begriffe zu politischen Systemen, ökologischen, stadtgeographischen und [sozio-]kulturellen Fragen, zu Literatur und digitaler Welt), der es ihnen ermöglicht, sich zu einem zunehmend breiten Spektrum an Themen von allgemeinem und individuellem Interesse weitgehend differenziert zu äußern und sprachlich anspruchsvollere Alltagssituationen (z. B. Vermittlung in Konfliktsituationen, small talk, Online-Treffen) zu bewältigen.",
+			"lessons": [
+				"e11-topic-vocabulary"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-16",
+			"lb": "1.2",
+			"competence": "nutzen digitale Angebote/Werkzeuge bewusst, um Wortschatz zu strukturieren, zu vernetzen und selbständig zu erweitern.",
+			"lessons": [
+				"e11-topic-vocabulary"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-17",
+			"lb": "1.2",
+			"competence": "setzen den erforderlichen Wortschatz zur Realisierung von Schreibabsichten in komplexeren argumentativen Texten bzw. zu Begründungen und Stellungnahmen sowie zur Zusammenfassung und Abstraktion (z. B. im Rahmen von Sprachmittlung) zunehmend variabel und sicher um.",
+			"lessons": [
+				"e11-topic-vocabulary",
+				"e11-comment-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-18",
+			"lb": "1.2",
+			"competence": "wenden den erforderlichen Funktionswortschatz zur Analyse, Interpretation und Kommentierung v. a. von Sachtexten, literarischen Texten, Filmen und bildlichen bzw. grafischen Darstellungen sicher an.",
+			"lessons": [
+				"e11-topic-vocabulary",
+				"e11-implicit-analysis"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-19",
+			"lb": "1.2",
+			"competence": "gestalten Texte sprachlich und stilistisch differenzierter und formulieren situations- und adressatengerecht: Wiederholung, Vertiefung und Erweiterung nach Bedarf, v. a.: Gerund- und Partizipialkonstruktionen, auch mit eigenem Sinnsubjekt Aspekt Relativsätze sprachliche Mittel zum Ausdruck der Emphase und der Hervorhebung: cleft sentences, emphatic pronouns",
+			"lessons": [
+				"e11-gerund-participle",
+				"e11-own-subject",
+				"e11-aspect",
+				"e11-relative-clauses",
+				"e11-emphasis-intonation"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-20",
+			"lb": "1.2",
+			"competence": "sprechen auch bei längeren, freien Äußerungen und Vorträgen korrekt und flüssig, wobei sie Intonation und Prosodie angemessen und bewusst einsetzen.",
+			"lessons": [
+				"e11-emphasis-intonation"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-21",
+			"lb": "2",
+			"competence": "verfügen über zunehmend fundierte Kenntnisse zu grundlegenden geographischen, historischen, politischen, wirtschaftlichen, sozialen, kulturellen und umweltrelevanten Gegebenheiten sowie zu aktuellen Entwicklungen im UK, in den USA sowie in weiteren englischsprachigen Ländern.",
+			"lessons": [
+				"e11-first-empire",
+				"e11-canada-postcolonial",
+				"e11-india-postcolonial",
+				"e11-south-africa",
+				"e11-city-profile"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-22",
+			"lb": "2",
+			"competence": "hinterfragen bei der analogen und digitalen Begegnung mit authentischen, auch komplexen Texten (z. B. aus den Bereichen Literatur, Film und Musik) eigene sowie fremde Wahrnehmungen, Werte, Einstellungen und Normen, auch indem sie Perspektivenwechsel vornehmen; sie erkennen durch die kontrastive Betrachtung von Nachrichten deren kulturelle Prägung.",
+			"lessons": [
+				"e11-postcolonial-hybridity",
+				"e11-lit-film-music",
+				"e11-implicit-analysis"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-23",
+			"lb": "2",
+			"competence": "setzen sich vor ihrem jeweiligen kulturellen Hintergrund differenziert mit gesellschaftlichen Entwicklungen der Zielkulturen auseinander, z. B. Herausforderungen und Chancen des Lebens in der Großstadt.",
+			"lessons": [
+				"e11-world-city-listening",
+				"e11-city-inequality",
+				"e11-black-lives-matter"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-24",
+			"lb": "2",
+			"competence": "agieren in verschiedenen, ggf. auch digitalen Kommunikationssituationen flexibel und sprachlich-kulturell angemessen, klären Missverständnisse und gestalten ihr eigenes interkulturelles Handeln bewusst mit Toleranz und Empathie.",
+			"lessons": [
+				"e11-debate-perspectives",
+				"e11-mediation",
+				"e11-world-englishes"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-25",
+			"lb": "3",
+			"competence": "erschließen – auch multimedial gestaltete – informierende und argumentative Texte (z. B. Zeitungsberichte und -kommentare, interactive news stories, Reportagen, Interviews, Reden, TV-Nachrichten, Dokumentarfilme, Filmausschnitte) sowie erzählende Texte (z. B. Roman, literarische Kurzformen wie short stories), Gedichte und Songs und wenden dabei grundlegende Analysetechniken an; sie erkennen seriöse Nachrichten selbständig, auch im Vergleich zu anderen Informationsangeboten, z. B. im Hinblick auf fact-checking, mis-/disinformation, emotional bias.",
+			"lessons": [
+				"e11-news-fact-check",
+				"e11-implicit-analysis"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-26",
+			"lb": "3",
+			"competence": "beantworten auch komplexere Inhaltsfragen und Fragen zur formalen, sprachlichen und stilistischen Gestaltung von etwas längeren Texten und deren Wirkung weitgehend differenziert, belegen ggf. ihre gewonnenen Erkenntnisse am Text und erfassen und deuten implizite Informationen (z. B. Sprecherhaltung) sowie offene Aussagen; sie fassen konkrete inhaltliche Aspekte, ggf. auch Textteile oder Texte strukturiert zusammen; sie vergleichen und kommentieren Texte im Hinblick auf Inhalt und Wirkungsabsicht; sie wenden bei der Erschließung literarischer Texte grundlegende Techniken und Begriffe der literarischen Interpretation an (u. a. Gattung, Form, Erzählperspektive, Figurenkonstellation, plot), reflektieren zunehmend selbständig auf der Basis einer umfassenden Auseinandersetzung mit dem Text ihr Erstverstehen und schätzen ihr Urteilsvermögen kritisch ein.",
+			"lessons": [
+				"e11-implicit-analysis",
+				"e11-comment-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-27",
+			"lb": "3",
+			"competence": "vergleichen geeignete Themen in der Literatur und anderen künstlerischen Ausdrucksformen (z. B. Film, Musik), erleben literarische Texte zunehmend auch in ihrer unmittelbaren emotionalen und ästhetischen Wirkung, äußern spontan ihre Gedanken und Gefühle hierzu und reflektieren eigene Einstellungen und Wertvorstellungen.",
+			"lessons": [
+				"e11-lit-film-music",
+				"e11-dystopian-future"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-28",
+			"lb": "3",
+			"competence": "erstellen auch längere eigene argumentative Texte zu bekannten Themen, erläutern und kommentieren Texte (auch bildliche und grafische Darstellungen), stellen Sachverhalte zunehmend differenziert dar und achten dabei insbesondere auf klare Strukturierung, logische Argumentation und Kohäsion sowie angemessene sprachliche Gestaltung (v. a. Register, Verknüpfungen).",
+			"lessons": [
+				"e11-comment-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-29",
+			"lb": "3",
+			"competence": "erstellen selbständig kreative eigene Texte (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten, Umwandeln in eine andere Textsorte, Verfassen und Gestalten von Nachrichtenbeiträgen, vlog, explainer video), setzen dabei weitestgehend eigenständig gestalterische Mittel ein, stellen eigene Eindrücke und Empfindungen dar und wählen das für den jeweiligen Text geeignete Medium aus; sie setzen sich mit verschiedenen Perspektiven und Standpunkten auseinander und gestalten z. B. bei Diskussionen zugeteilte Rollen entsprechend aus.",
+			"lessons": [
+				"e11-creative-vlog"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-30",
+			"lb": "3",
+			"competence": "erkennen in authentischen Filmsequenzen, auch zu komplexeren Themen und Problemen, wichtige Informationen und erfassen filmische Gestaltungsmittel in ihrer Bedeutung für die Wirkungsabsicht.",
+			"lessons": [
+				"e11-film-analysis"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-31",
+			"lb": "3",
+			"competence": "erkennen durch die Beschäftigung mit unterschiedlichen Texten weitgehend selbständig Potenziale und Risiken von Medien und der digitalen Welt; sie erschließen und analysieren authentische Filme und Filmsequenzen zu einem breiteren Spektrum an Themen und Problemen und wenden dabei grundlegende Techniken der Filmanalyse an, z. B. Übergänge, Kameraperspektive.",
+			"lessons": [
+				"e11-film-analysis",
+				"e11-ai-digital-world"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-32",
+			"lb": "4",
+			"competence": "schätzen das Niveau ihrer eigenen Sprachkompetenz weitgehend sicher ein (Selbstevaluation), reflektieren ihren individuellen Lernprozess und wählen aus einem großen Spektrum von Lernstrategien und – analogen und digitalen – Arbeitstechniken (z. B. Wortschatzarbeit, Planung unterschiedlicher Schreibprozesse) die für sie geeigneten aus; sie nutzen gezielt Methoden der Fehleranalyse und Fehlerprophylaxe.",
+			"lessons": [
+				"e11-learning-plan"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-33",
+			"lb": "4",
+			"competence": "wenden zur selbständigen Texterschließung und -erstellung vielfältige Strategien und Techniken des Lese- und Hör-/Hörsehverstehens sowie der mündlichen und schriftlichen Sprachproduktion an (z. B. note making und note taking), wobei sie auf diverse Worterschließungstechniken zurückgreifen sowie für das Verständnis nicht relevante Passagen übergehen und zur Verfügung stehende Hilfsmittel gezielt und sicher einsetzen.",
+			"lessons": [
+				"e11-note-making"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-34",
+			"lb": "4",
+			"competence": "nutzen für das eigene Sprachenlernen selbständig Begegnungen in der Fremdsprache (z. B. persönliche Begegnungen, Online-Plattformen, Filme, Theateraufführungen) und beschaffen sich selbständig und reflektiert aus geeigneten Quellen, auch in digitaler Form (v. a. Enzyklopädien, ein- und zweisprachige Wörterbücher, Grammatiken, relevante Internetseiten), benötigte Informationen für Sprachrezeption und -produktion (auch zur Überarbeitung eigener Texte).",
+			"lessons": [
+				"e11-authentic-sources"
+			],
+			"status": "supported",
+			"evidence": "Die App bereitet die Kompetenz in den genannten Lektionen vor; natürliche Aufnahme, reale Begegnung oder Publikumstätigkeit bleibt ergänzende Praxis im Unterricht."
+		},
+		{
+			"id": "E11-35",
+			"lb": "4",
+			"competence": "nutzen in zunehmendem Maß kompetent und kritisch geeignete Informationsquellen (z. B. online media outlets, Websites ausgewählter Organisationen, fact-checking websites) und wenden einige elementare Techniken des wissenschaftlichen Arbeitens an, z. B. einfache Literaturrecherche, Exzerpieren, Verwendung von Textbelegen.",
+			"lessons": [
+				"e11-authentic-sources"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-36",
+			"lb": "5",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e11-world-city-listening",
+				"e11-writing-digital",
+				"e11-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-37",
+			"lb": "5",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e11-world-englishes",
+				"e11-postcolonial-hybridity"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-38",
+			"lb": "5",
+			"competence": "Kolonialisierung und koloniales Erbe (First Empire, Second Empire, Commonwealth; Umgang mit indigenous populations); postkoloniale Entwicklungen in verschiedenen Ländern der englischsprachigen Welt, v.a. Kanada, Indien, Südafrika, ggf. ein weiteres afrikanisches Land; Massenproteste des Jahres 2020 (Black Lives Matter)",
+			"lessons": [
+				"e11-first-empire",
+				"e11-second-empire",
+				"e11-indigenous-populations",
+				"e11-commonwealth",
+				"e11-canada-postcolonial",
+				"e11-india-postcolonial",
+				"e11-south-africa",
+				"e11-black-lives-matter",
+				"e11-postcolonial-hybridity"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-39",
+			"lb": "5",
+			"competence": "vielfältige Aspekte einer Weltstadt am Beispiel von London oder New York, z. B. Wirtschaft, Kultur, Stadtentwicklung, Verkehr, Sicherheit, soziale Gegensätze",
+			"lessons": [
+				"e11-city-profile",
+				"e11-urban-development",
+				"e11-city-economy-culture",
+				"e11-transport-security",
+				"e11-city-inequality"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-40",
+			"lb": "5",
+			"competence": "Industrialisierung, Globalisierung und Digitalisierung: Auswirkungen auf Gesellschaft, Wirtschaft und Umwelt illustriert an Beispielen aus dem UK und den USA, z. B. Midlands und Kalifornien",
+			"lessons": [
+				"e11-midlands-industrialisation",
+				"e11-globalisation",
+				"e11-california-digital"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-41",
+			"lb": "5",
+			"competence": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e11-news-fact-check",
+				"e11-ai-digital-world"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-42",
+			"lb": "5",
+			"competence": "Sprachreflexion: grundlegende Einblicke in die Veränderungen, die das Englische durch seine Verwendung als Weltsprache und als Kommunikationsmittel im digitalen Zeitalter erfährt (World Englishes, Globish)",
+			"lessons": [
+				"e11-world-englishes"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-43",
+			"lb": "5",
+			"competence": "Literatur und Medien: kürzere literarische Texte (z. B. Romanauszug, short story, Gedicht, Song); Spiel- und Dokumentarfilm (ggf. in Ausschnitten)",
+			"lessons": [
+				"e11-lit-film-music",
+				"e11-creative-vlog",
+				"e11-film-analysis",
+				"e11-dystopian-future"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		},
+		{
+			"id": "E11-44",
+			"lb": "5",
+			"competence": "thematische Sequenz „Visionen der Zukunft aus Vergangenheit und Gegenwart“: wissenschaftlich-technologische Entwicklungen, gesellschaftlich-kultureller Wandel, politische Kulturen, auch in Literatur und Film, ggf. vergleichend Im Rahmen dieser Unterrichtseinheit beschäftigen sich die Schülerinnen und Schüler in einem zeitlichen Umfang von mindestens 6 Stunden im 1. Halbjahr mit dem Themenkomplex „Visionen der Zukunft aus Vergangenheit und Gegenwart“. Als Grundlage bieten sich vor allem Auszüge aus literarischen Texten, ggf. auch Sachtexte und/oder Filme an. Im Rahmen der Beschäftigung mit diesem Thema können die Lernenden ihre kommunikativen und methodischen Kompetenzen (Erschließungsstrategien, Recherche- und Präsentationstechniken) sowie den Umgang mit digitalen Medien schulen. Auf der Basis des Vorwissens aus früheren Jahrgangsstufen bzw. unter Einbeziehung von Vorkenntnissen aus anderen Fächern arbeiten sie differenziert an beispielsweise gesellschaftlichen, politischen und geschichtlichen Fragestellungen und vollziehen ggf. im Kontext interkultureller Reflexion auch Perspektivwechsel, bei denen sie eigene wie fremde Wertvorstellungen und historisch bedingte Sichtweisen hinterfragen.",
+			"lessons": [
+				"e11-dystopian-future",
+				"e11-technology-futures",
+				"e11-social-cultural-change",
+				"e11-political-futures"
+			],
+			"status": "implemented",
+			"evidence": "Die Kompetenz wird mit Material, Werkstatt, Schnellcheck, Kurzaufgaben und zwei Schreib- oder Transferstufen bearbeitet."
+		}
+	]
+}

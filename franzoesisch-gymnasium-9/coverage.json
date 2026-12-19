@@ -1,0 +1,715 @@
+{
+	"curriculum": [
+		"https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/1-fremdsprache"
+	],
+	"checked": "2026-12-04",
+	"curricula": [
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/1-fremdsprache",
+			"file": "tests/fixtures/lehrplanplus-f9-1.html",
+			"curriculum_sha256": "636932fbe44a631f3b627bf1d4be472247b884c437585d55ad59607fbee6eed6"
+		}
+	],
+	"neighbours": [
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/franzoesisch/1fs",
+			"file": "tests/fixtures/lehrplanplus-f8-1.html",
+			"grade": 8,
+			"sha256": "916bbab75874765cdac6f09a276ff58e2d2c8bcf1d95b04c2f856f0daf70b143"
+		},
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/franzoesisch/1-2-fremdsprache",
+			"file": "tests/fixtures/lehrplanplus-f10-12.html",
+			"grade": 10,
+			"sha256": "1ba49289e12aef837c88cf7462b1f32c235fd535ee83b8296dd171af2ab3343a"
+		}
+	],
+	"rows": [
+		{
+			"id": "F1-01",
+			"track": "F1",
+			"lb": "F9 1.1 · Hör- und Hörsehverstehen",
+			"competence": "verstehen klar gegliederte, in zunehmend natürlichem Tempo gesprochene und realistische Bedingungen (z. B. Hintergrundgeräusche, Unterbrechungen) widerspiegelnde Hör- und Hörsehtexte mit wenig unbekanntem Wortschatz global und im Detail, auch wenn sie von Sprecherinnen und Sprechern der Frankophonie in Standardsprache gesprochen werden, z. B. Streitgespräche, einfachere Diskussionen, Nachrichtenmeldungen, (Kurz-)Filme, ggf. mit frz. Untertiteln, Vlogs, geeignete Musikvideos.",
+			"lessons": [
+				"f9-1-debat-ecoute",
+				"f9-1-intonation-flux",
+				"f9-1-francais-suisse",
+				"f9-1-film-vlog"
+			],
+			"status": "supported",
+			"evidence": "Original listening scripts on a youth discussion, connected sense units, standard Swiss French, and a vlog/film reflection build global and detail comprehension with an installed voice or a partner reading aloud; natural-speed authentic recordings with background noise, music videos, and audiovisual clips stay in class."
+		},
+		{
+			"id": "F1-02",
+			"track": "F1",
+			"lb": "F9 1.1 · Leseverstehen",
+			"competence": "verstehen ggf. leicht didaktisierte Texte aus authentischen Quellen mit altersgemäßer Thematik, die einem klaren Aufbau folgen und teilweise unbekanntes Sprachmaterial beinhalten, z. B. kurze annotierte Auszüge aus Jugendromanen, ggf. auch digital aufbereitete Informationsbroschüren und Artikel aus Jugendzeitschriften.",
+			"lessons": [
+				"f9-1-roman-personnages",
+				"f9-1-lifestyle-medias",
+				"f9-1-suisse-romande",
+				"f9-1-amitie-22-janvier"
+			],
+			"status": "implemented",
+			"evidence": "Guided reading passages cover an annotated youth-novel extract, a youth-magazine lifestyle text, a Suisse romande information text, and a Franco-German friendship feature with comprehension checks."
+		},
+		{
+			"id": "F1-03",
+			"track": "F1",
+			"lb": "F9 1.1 · Leseverstehen",
+			"competence": "entnehmen gezielt Informationen, ggf. auch aus verschiedenen Texten oder Textteilen.",
+			"lessons": [
+				"f9-1-diagrammes",
+				"f9-1-roi-soleil-versailles",
+				"f9-1-architecture-chateaux",
+				"f9-1-roman-personnages"
+			],
+			"status": "implemented",
+			"evidence": "Selective reading tasks combine data from a proportional chart and caption, historical timelines and descriptions of Versailles and Loire castles, and multi-part narrative scenes."
+		},
+		{
+			"id": "F1-04",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprechen",
+			"competence": "tragen vorbereitete Kurzpräsentationen zu vertrauten Themen mithilfe von kurzen Notizen und ggf. unter Verwendung von digitalen Präsentationsformen vor.",
+			"lessons": [
+				"f9-1-presentation"
+			],
+			"status": "supported",
+			"evidence": "A structured three-part talk model and keyword note prompts prepare short presentations; delivering the talk live with slides and receiving teacher or peer feedback happens in class."
+		},
+		{
+			"id": "F1-05",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprechen",
+			"competence": "geben kurze Begründungen oder Erklärungen für Ansichten, Pläne oder Handlungen, drücken persönliche Meinungen mit einem etwas breiteren Spektrum sprachlicher Mittel aus und reagieren auf entsprechende Äußerungen.",
+			"lessons": [
+				"f9-1-opinion-politesse",
+				"f9-1-metiers-stage",
+				"f9-1-conditionnel-present"
+			],
+			"status": "supported",
+			"evidence": "Broadened opinion frames, career motivations, and polite conditional statements are practised in prompts and spoken-note tasks; live oral interaction requires a partner."
+		},
+		{
+			"id": "F1-06",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprechen",
+			"competence": "beginnen Gespräche über vertraute Themen und erhalten sie auch bei sprachlichen Schwierigkeiten aufrecht.",
+			"lessons": [
+				"f9-1-services-quotidien",
+				"f9-1-intonation-flux",
+				"f9-1-interview-creatif"
+			],
+			"status": "supported",
+			"evidence": "Dialogue openers, hesitation and paraphrase phrases, and interview prompts train sustaining conversations; spontaneous spoken repair happens with a real conversation partner."
+		},
+		{
+			"id": "F1-07",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprechen",
+			"competence": "bewältigen vertraute Gesprächssituationen sowie die meisten Dienstleistungsgespräche.",
+			"lessons": [
+				"f9-1-services-quotidien",
+				"f9-1-metiers-stage"
+			],
+			"status": "supported",
+			"evidence": "Service-counter exchanges (pharmacy, station, tourist office) and internship inquiries are modelled and rehearsed as speaking notes; live service encounters happen outside the app."
+		},
+		{
+			"id": "F1-08",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprechen",
+			"competence": "nehmen in Gesprächen und Diskussionen kurz zu den Standpunkten anderer Stellung und drücken Überzeugungen, Meinungen, Zustimmung und Ablehnung unter Beachtung der konventionellen Höflichkeitsformen aus.",
+			"lessons": [
+				"f9-1-opinion-politesse",
+				"f9-1-roles-perspectives"
+			],
+			"status": "supported",
+			"evidence": "Polite agreement, softened disagreement, and role-adjusted replies are trained in interactive workshops and speaking prompts; spontaneous group discussion stays in class."
+		},
+		{
+			"id": "F1-09",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "verfassen längere, orthographisch weitgehend korrekte Texte zu altersgemäßen Themen.",
+			"lessons": [
+				"f9-1-futur-simple",
+				"f9-1-futur-irreguliers",
+				"f9-1-verbes-f9",
+				"f9-1-actualite-sources"
+			],
+			"status": "implemented",
+			"evidence": "Writing tasks build connected multi-sentence texts with accent-sensitive short checks and self-checked orthography criteria."
+		},
+		{
+			"id": "F1-10",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "legen einfache Informationen, Gedanken, Bedingungen und Ratschläge dar, z. B. in persönlichen Briefen und E-Mails.",
+			"lessons": [
+				"f9-1-lettre-conseils",
+				"f9-1-conditionnel-present",
+				"f9-1-conditionnel-passe"
+			],
+			"status": "implemented",
+			"evidence": "Email and personal-letter lessons guide explaining situations, hypotheses, and polite advice using conditionnel and si-clauses."
+		},
+		{
+			"id": "F1-11",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "verfassen kurze, differenzierte Beschreibungen, z. B. von Bildern, Filmszenen, (literarischen) Figuren, und gestalten auf der Basis von Vorlagen auch etwas komplexere Texte, z. B. längere Geschichten, (innere) Monologe.",
+			"lessons": [
+				"f9-1-description-monologue",
+				"f9-1-architecture-chateaux",
+				"f9-1-film-vlog"
+			],
+			"status": "implemented",
+			"evidence": "Dedicated writing tasks guide detailed architectural, scene, and character descriptions as well as inner monologues built from story templates."
+		},
+		{
+			"id": "F1-12",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "verfassen zusammenhängende Texte, in denen sie die ggf. in der Aufgabenstellung enthaltenen Angaben zu Textsorte sowie Adressatenbezug umsetzen.",
+			"lessons": [
+				"f9-1-lettre-conseils",
+				"f9-1-interview-creatif",
+				"f9-1-diagrammes"
+			],
+			"status": "implemented",
+			"evidence": "Register, addressee forms (tu/vous), and text-type conventions (email, interview script, factual diagram report) are explicitly structured and checked."
+		},
+		{
+			"id": "F1-13",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "achten bei der Texterstellung auf die innere Struktur ihrer Texte und setzen Konnektoren ein.",
+			"lessons": [
+				"f9-1-connecteurs-structure",
+				"f9-1-y-ou-en",
+				"f9-1-indefinis-quantite",
+				"f9-1-indefinis-variete"
+			],
+			"status": "implemented",
+			"evidence": "A dedicated text-structure and connector lesson plus cohesion lessons (y/en, indefinites) train logical paragraph flow."
+		},
+		{
+			"id": "F1-14",
+			"track": "F1",
+			"lb": "F9 1.1 · Schreiben",
+			"competence": "überwinden Formulierungsschwierigkeiten selbständig, ggf. unter Zuhilfenahme geeigneter Hilfsmittel, und überarbeiten ihre Texte unter Anleitung.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies",
+				"f9-1-connecteurs-structure"
+			],
+			"status": "supported",
+			"evidence": "Guided self-check rubrics, paraphrase patterns, and dictionary-lookup tips support revising drafts; teacher or external-tool feedback stays outside the app."
+		},
+		{
+			"id": "F1-15",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprachmittlung",
+			"competence": "dolmetschen etwas längere, relativ einfache Gespräche in gängigen Standardsituationen bzw. fassen deren Inhalte zusammen, z. B. Äußerungen zu Traumjobs und Praktika.",
+			"lessons": [
+				"f9-1-mediation-stage",
+				"f9-1-services-quotidien"
+			],
+			"status": "supported",
+			"evidence": "Written and note-based mediation tasks prepare summarising longer job/internship and service dialogues; real-time interpreting with live speakers stays in class."
+		},
+		{
+			"id": "F1-16",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprachmittlung",
+			"competence": "übertragen, hauptsächlich vom Deutschen ins Französische, mündlich bzw. schriftlich sinngemäß sowie situations- und adressatengerecht zunehmend längere Textpassagen (z. B. Rezensionen und Zeitungsartikel aus der regionalen Presse in gedruckter oder digitaler Form, Informationsbroschüren, Interviews), wenn diese sich auf bekannte Sachverhalte und altersgemäße Themen beziehen.",
+			"lessons": [
+				"f9-1-mediation-presse",
+				"f9-1-mediation-stage"
+			],
+			"status": "supported",
+			"evidence": "Written German-to-French mediation lessons cover regional press articles, brochures, and internship infos; oral mediation in live interaction stays in class."
+		},
+		{
+			"id": "F1-17",
+			"track": "F1",
+			"lb": "F9 1.1 · Sprachmittlung",
+			"competence": "setzen Strategien zur Umschreibung und Umformulierung etwas flexibler ein.",
+			"lessons": [
+				"f9-1-mediation-presse",
+				"f9-1-mediation-stage"
+			],
+			"status": "implemented",
+			"evidence": "Paraphrase workshops and tasks train conveying German terms like Schülerpraktikum or Stadtrundgang idiomatically instead of translating word-for-word."
+		},
+		{
+			"id": "F1-18",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "wenden im Rahmen der erarbeiteten Kommunikationssituationen und Themen den Grundwortschatz adäquat an.",
+			"lessons": [
+				"f9-1-metiers-stage",
+				"f9-1-services-quotidien",
+				"f9-1-opinion-politesse",
+				"f9-1-lettre-conseils"
+			],
+			"status": "implemented",
+			"evidence": "Core vocabulary for careers, internships, services, polite opinions, and personal correspondence is practised actively across checks and tasks."
+		},
+		{
+			"id": "F1-19",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "verwenden in etwas größerem Umfang einen an ihren individuellen Interessen orientierten Wortschatz.",
+			"lessons": [
+				"f9-1-metiers-stage",
+				"f9-1-presentation"
+			],
+			"status": "supported",
+			"evidence": "Open-ended dream-job and personal-project prompts invite learners to bring in personal interest vocabulary; individual wordlists are maintained alongside the app."
+		},
+		{
+			"id": "F1-20",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "beherrschen ein erweitertes Repertoire grammatikalischer Begriffe der französischen Sprache.",
+			"lessons": [
+				"f9-1-futur-simple",
+				"f9-1-futur-irreguliers",
+				"f9-1-conditionnel-present",
+				"f9-1-conditionnel-passe",
+				"f9-1-si-type-1-2",
+				"f9-1-si-type-3",
+				"f9-1-pronom-y",
+				"f9-1-pronom-en",
+				"f9-1-y-ou-en",
+				"f9-1-connecteurs-structure"
+			],
+			"status": "implemented",
+			"evidence": "Lessons explicitly teach and query French grammatical terminology (futur simple, radical, conditionnel présent/passé, pronom adverbial, déterminant/pronom indéfini, connecteur)."
+		},
+		{
+			"id": "F1-21",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "setzen im Umgang mit der Sprache Strategien zur Umschreibung und Umformulierung etwas flexibler ein.",
+			"lessons": [
+				"f9-1-mediation-stage",
+				"f9-1-mediation-presse",
+				"f9-1-services-quotidien"
+			],
+			"status": "implemented",
+			"evidence": "Flexible circumlocution and reformulation frames are taught in both mediation lessons and everyday-conversation repair exercises."
+		},
+		{
+			"id": "F1-22",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "verwenden déterminants et pronoms indéfinis (certain/e/s, chaque, chacun/e, différent/e/s, divers/e/s, la plupart de, plusieurs, tout/e/s, quelque/s).",
+			"lessons": [
+				"f9-1-indefinis-quantite",
+				"f9-1-indefinis-variete"
+			],
+			"status": "implemented",
+			"evidence": "Two dedicated lessons cover all nine prescribed indefinite determiners and pronouns (chaque, chacun/e, quelque/s, plusieurs, la plupart de, tout/e/s, certain/e/s, différent/e/s, divers/e/s) with agreement and usage tasks."
+		},
+		{
+			"id": "F1-23",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "verwenden den erforderlichen Funktionswortschatz, um diskontinuierliche Texte (z. B. Diagramme) genau zu beschreiben.",
+			"lessons": [
+				"f9-1-diagrammes"
+			],
+			"status": "implemented",
+			"evidence": "A proportional SVG bar chart and exercises teach exact chart vocabulary (la majorité, la plupart, par rapport à, en revanche, diminuer, augmenter)."
+		},
+		{
+			"id": "F1-24",
+			"track": "F1",
+			"lb": "F9 1.2 · Wortschatz",
+			"competence": "erschließen zunehmend eigenständig Wortschatz aus dem situativen Kontext sowie aufgrund ihres Weltwissens bzw. ihrer Vorkenntnisse aus anderen Sprachen und lernen diesen.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies",
+				"f9-1-verbes-f9",
+				"f9-1-debat-ecoute"
+			],
+			"status": "supported",
+			"evidence": "Context-clue, cognate, and word-family strategies are demonstrated and practised; sustained long-term vocabulary acquisition happens through ZAM spaced repetition and a personal notebook."
+		},
+		{
+			"id": "F1-25",
+			"track": "F1",
+			"lb": "F9 1.2 · Grammatik",
+			"competence": "stellen erfüllbare und nicht erfüllbare Bedingungen und Hypothesen, auch in der Vergangenheit, auf: conditionnel présent et passé les propositions de condition (types I, II et III)",
+			"lessons": [
+				"f9-1-conditionnel-present",
+				"f9-1-conditionnel-passe",
+				"f9-1-si-type-1-2",
+				"f9-1-si-type-3",
+				"f9-1-lettre-conseils"
+			],
+			"status": "implemented",
+			"evidence": "Dedicated lessons cover conditionnel présent, conditionnel passé, and si-clauses types I, II, and III (building on Grade 8 plus-que-parfait), applied in advice letters."
+		},
+		{
+			"id": "F1-26",
+			"track": "F1",
+			"lb": "F9 1.2 · Grammatik",
+			"competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: pronoms adverbiaux « y » / « en »",
+			"lessons": [
+				"f9-1-pronom-y",
+				"f9-1-pronom-en",
+				"f9-1-y-ou-en"
+			],
+			"status": "implemented",
+			"evidence": "Three lessons teach adverbial y, en, their placement in simple, negative, and compound tenses, and contrasting them with direct/indirect object pronouns."
+		},
+		{
+			"id": "F1-27",
+			"track": "F1",
+			"lb": "F9 1.2 · Grammatik",
+			"competence": "stellen zeitliche und logische Bezüge zwischen Handlungen her und drücken sie aus: futur simple verbes irréguliers : « s’en aller », « fuir », « recevoir », « suivre »",
+			"lessons": [
+				"f9-1-futur-simple",
+				"f9-1-futur-irreguliers",
+				"f9-1-verbes-f9"
+			],
+			"status": "implemented",
+			"evidence": "Regular futur simple, irregular future stems, and the four irregular verbs s’en aller, fuir, recevoir, and suivre are taught with interactive tiles, timelines, and practice items."
+		},
+		{
+			"id": "F1-28",
+			"track": "F1",
+			"lb": "F9 1.2 · Aussprache und Intonation",
+			"competence": "sprechen Sinneinheiten flüssig, artikulieren und betonen verständlich und fast immer korrekt, auch in etwas längeren Äußerungen.",
+			"lessons": [
+				"f9-1-intonation-flux"
+			],
+			"status": "supported",
+			"evidence": "Sense-unit chunking, liaison, and sentence-melody models are presented with a listening script and reading-aloud tasks; real pronunciation assessment requires a teacher or partner."
+		},
+		{
+			"id": "F1-29",
+			"track": "F1",
+			"lb": "F9 2 · Interkulturelle Kompetenzen",
+			"competence": "betrachten soziale, politische und kulturelle Gegebenheiten, die das Leben Gleichaltriger in Frankreich und der Schweiz prägen, von verschiedenen Seiten (z. B. soziale Herkunft und ihre Konsequenzen) und stellen Vergleiche mit der eigenen Lebenswirklichkeit an.",
+			"lessons": [
+				"f9-1-lifestyle-medias",
+				"f9-1-suisse-romande",
+				"f9-1-roi-soleil-versailles"
+			],
+			"status": "supported",
+			"evidence": "Readings and multi-perspective reflection tasks compare youth opportunities, Swiss multilingual life, and historical context in France with Bavaria; authentic peer exchange extends beyond the app."
+		},
+		{
+			"id": "F1-30",
+			"track": "F1",
+			"lb": "F9 2 · Interkulturelle Kompetenzen",
+			"competence": "zeigen sich aufgeschlossen für die Entwicklung und Bedeutung der deutsch-französischen Freundschaft.",
+			"lessons": [
+				"f9-1-amitie-22-janvier",
+				"f9-1-metiers-stage"
+			],
+			"status": "supported",
+			"evidence": "The Élysée and Aachen treaties (22 January) and DFJW/OFAJ youth programmes build historical and cultural understanding; attitudes and real exchange encounters happen outside the app."
+		},
+		{
+			"id": "F1-31",
+			"track": "F1",
+			"lb": "F9 2 · Interkulturelle Kompetenzen",
+			"competence": "nehmen kulturelle Unterschiede bei Einstellungen, Werten und Überzeugungen sowie kulturspezifische Verhaltensweisen im alltäglichen Miteinander bewusst wahr und begegnen ihnen offen, verständnisvoll und tolerant.",
+			"lessons": [
+				"f9-1-opinion-politesse",
+				"f9-1-roles-perspectives",
+				"f9-1-services-quotidien",
+				"f9-1-francais-suisse"
+			],
+			"status": "supported",
+			"evidence": "Politeness conventions, role perspectives, and Swiss French awareness promote respectful reflection; real intercultural openness develops in human interaction."
+		},
+		{
+			"id": "F1-32",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "erschließen Texte aufgrund ihrer Kenntnisse der Wortbildung, der Parallelen zu anderen Sprachen sowie von Fremdwörtern im Deutschen und mithilfe des zweisprachigen Wörterbuches.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Word-formation analysis, German/English cognates, and bilingual dictionary disambiguation are directly exercised."
+		},
+		{
+			"id": "F1-33",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "beantworten auch differenziertere Fragen zum Inhalt von Texten und benennen grundlegende formale und sprachliche Gestaltungsmerkmale, z. B. Zitate, gesprochene Sprache.",
+			"lessons": [
+				"f9-1-roman-personnages",
+				"f9-1-roi-soleil-versailles",
+				"f9-1-architecture-chateaux"
+			],
+			"status": "implemented",
+			"evidence": "Detailed comprehension and stylistic-feature questions examine quotes, spoken-language markers, and visual/architectural composition."
+		},
+		{
+			"id": "F1-34",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "beschreiben und bewerten erkennbare Aussageabsichten.",
+			"lessons": [
+				"f9-1-lifestyle-medias",
+				"f9-1-actualite-sources",
+				"f9-1-film-vlog"
+			],
+			"status": "implemented",
+			"evidence": "Learners identify and evaluate communicative intentions in youth articles, news items, and vlog presentations."
+		},
+		{
+			"id": "F1-35",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "erfassen in fiktionalen Texten Charaktere und beschreiben Beziehungen zwischen den Protagonisten.",
+			"lessons": [
+				"f9-1-roman-personnages",
+				"f9-1-description-monologue"
+			],
+			"status": "implemented",
+			"evidence": "A youth-novel extract and character-map explorer train analysing character traits and relationships."
+		},
+		{
+			"id": "F1-36",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "erschließen Hör-, Hörsehtexte, Filme und Filmsequenzen und äußern sich, auch kritisch, zur Wirkung gängiger filmischer Gestaltungsmittel, z. B. Art der (Selbst-)Darstellung in Vlogs.",
+			"lessons": [
+				"f9-1-film-vlog"
+			],
+			"status": "supported",
+			"evidence": "An interactive camera/editing explorer and analytical tasks examine vlog self-presentation and shot framing; watching actual video clips remains classroom or external study."
+		},
+		{
+			"id": "F1-37",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "arbeiten Texte nach vorgegebenen Impulsen fantasievoll aus bzw. um und setzen dabei gestalterische Mittel bewusst ein, z. B. Erstellen eines Interviews als Audiodokument oder Videoclip.",
+			"lessons": [
+				"f9-1-interview-creatif",
+				"f9-1-description-monologue"
+			],
+			"status": "supported",
+			"evidence": "Learners script creative interviews and inner monologues from prompts; recording and editing real audio or video files takes place outside the app."
+		},
+		{
+			"id": "F1-38",
+			"track": "F1",
+			"lb": "F9 3 · Text- und Medienkompetenzen",
+			"competence": "simulieren vertraute Kommunikationssituationen und versetzen sich dabei in zugeteilte Rollen, z. B. Perspektive der Eltern oder Lehrkräfte.",
+			"lessons": [
+				"f9-1-roles-perspectives"
+			],
+			"status": "supported",
+			"evidence": "Perspective-switch dialogues model parent, teacher, and teen viewpoints; live role-play stays in class."
+		},
+		{
+			"id": "F1-39",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "wenden eigenständig ein differenziertes Inventar verschiedener Sprachlerntechniken (z. B. Lernprogramme im Internet, Apps) und insbesondere vernetzte Verfahren der Wortschatzarbeit an.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies",
+				"f9-1-verbes-f9"
+			],
+			"status": "supported",
+			"evidence": "Word-network maps, collocation notes, and spaced-repetition ZAM links model study techniques; independent daily tool use stays with the learner."
+		},
+		{
+			"id": "F1-40",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "evaluieren und beurteilen den eigenen Lernfortschritt im Französischen und stellen ggf. Querbezüge zu anderen Fremdsprachen her.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies",
+				"f9-1-intonation-flux"
+			],
+			"status": "supported",
+			"evidence": "Three-point self-assessment rubrics and cross-linguistic notes prompt learners to judge their drafts and progress; teacher assessment complements self-evaluation."
+		},
+		{
+			"id": "F1-41",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "benutzen zweisprachige Wörterbücher selbständig.",
+			"lessons": [
+				"f9-1-dictionnaire-strategies"
+			],
+			"status": "implemented",
+			"evidence": "A structured dictionary-entry explorer and practice items train reading word classes, phonetic transcription, and contextual sub-senses."
+		},
+		{
+			"id": "F1-42",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "gehen mit verschiedenen Medien, auch mit den Hilfen und Informationen, die das Internet bietet (z. B. Online-Wörterbücher, Übersetzungsprogramme) relativ kritisch um, z. B. Nutzung verlässlicher Quellen bei der Recherche.",
+			"lessons": [
+				"f9-1-actualite-sources",
+				"f9-1-mediation-presse"
+			],
+			"status": "supported",
+			"evidence": "Criteria for verifying official sources and spotting pitfalls in machine translation are taught; live web research takes place outside the offline app."
+		},
+		{
+			"id": "F1-43",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "nutzen aufgrund ihrer Kenntnisse der Erstsprache, des Englischen und ggf. weiterer Fremdsprachen ihr Verständnis für den Systemcharakter von Sprache (z. B. Nebensätze mit Konjunktionen, Konditionalsätze mit if und si) zum Erlernen des Französischen.",
+			"lessons": [
+				"f9-1-si-type-1-2",
+				"f9-1-si-type-3",
+				"f9-1-futur-simple",
+				"f9-1-futur-irreguliers",
+				"f9-1-pronom-y",
+				"f9-1-pronom-en",
+				"f9-1-indefinis-quantite",
+				"f9-1-indefinis-variete",
+				"f9-1-connecteurs-structure"
+			],
+			"status": "implemented",
+			"evidence": "Explicit comparisons connect English if-clauses to French si-clauses, contrast German prepositional adverbs (daran/davon) with y/en, and systematise stems and connectors."
+		},
+		{
+			"id": "F1-44",
+			"track": "F1",
+			"lb": "F9 4 · Methodische Kompetenzen",
+			"competence": "setzen Strategien zum Hör-/Hörseh- und Leseverstehen (z. B. kursorisch, selektiv, kombinierend) sowie zur mündlichen und schriftlichen Sprachproduktion selbständig ein.",
+			"lessons": [
+				"f9-1-debat-ecoute",
+				"f9-1-presentation",
+				"f9-1-mediation-stage",
+				"f9-1-interview-creatif"
+			],
+			"status": "supported",
+			"evidence": "Listening, skimming/scanning, note-based talk planning, and writing-planning strategies are practised on structured materials; autonomous application continues across lessons."
+		},
+		{
+			"id": "F1-45",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"f9-1-metiers-stage",
+				"f9-1-mediation-stage",
+				"f9-1-lettre-conseils",
+				"f9-1-opinion-politesse",
+				"f9-1-roles-perspectives",
+				"f9-1-mediation-presse"
+			],
+			"status": "supported",
+			"evidence": "Integrated tasks connect linguistic means and strategies to Grade 9 topic areas; spontaneous real-world communication stays classroom and exchange practice."
+		},
+		{
+			"id": "F1-46",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und Kultur auseinander.",
+			"lessons": [
+				"f9-1-suisse-romande",
+				"f9-1-francais-suisse",
+				"f9-1-roi-soleil-versailles",
+				"f9-1-architecture-chateaux",
+				"f9-1-amitie-22-janvier"
+			],
+			"status": "supported",
+			"evidence": "Cultural lessons and verified official links support informed reflection on Switzerland, French heritage, and Franco-German history."
+		},
+		{
+			"id": "F1-47",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "Alltag und altersgemäße Erfahrungen: Lebensstil Jugendlicher, z. B. Mediennutzung, Beziehungen zu Gleichaltrigen",
+			"lessons": [
+				"f9-1-debat-ecoute",
+				"f9-1-lifestyle-medias",
+				"f9-1-opinion-politesse",
+				"f9-1-roles-perspectives",
+				"f9-1-film-vlog"
+			],
+			"status": "supported",
+			"evidence": "Youth lifestyle, social media, vlogs, and peer/family perspectives are explored in readings, dialogues, and writing tasks; live exchange stays in class."
+		},
+		{
+			"id": "F1-48",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "erste Aspekte des Berufslebens, u. a. Traumjob, Praktikum",
+			"lessons": [
+				"f9-1-metiers-stage",
+				"f9-1-mediation-stage"
+			],
+			"status": "supported",
+			"evidence": "Vocabulary, DFJW links, speaking prompts, and German-to-French mediation train talking about dream jobs and internships; real job interviews stay outside the app."
+		},
+		{
+			"id": "F1-49",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "Geographie: erster Einblick in die Schweiz als weiteres frankophones Land Europas",
+			"lessons": [
+				"f9-1-suisse-romande"
+			],
+			"status": "implemented",
+			"evidence": "An interactive SVG map of Switzerland and verified Swiss Federal sources introduce Suisse romande (Genève, Lausanne, Fribourg), Berne, and Switzerland’s four national languages."
+		},
+		{
+			"id": "F1-50",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "Politik und Geschichte: Sonnenkönig, Versailles damals und heute deutsch-französische Freundschaft und ihre Bedeutung für beide Länder, 22. Januar in seiner historischen, politischen und gesellschaftlichen Dimension",
+			"lessons": [
+				"f9-1-roi-soleil-versailles",
+				"f9-1-amitie-22-janvier"
+			],
+			"status": "implemented",
+			"evidence": "Timelines, readings, and verified Château de Versailles, DFJW, and EU sources cover Louis XIV, Versailles past and present, and 22 January (Élysée and Aachen treaties)."
+		},
+		{
+			"id": "F1-51",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "altersgemäßes Aufgreifen von aktuellen Anlässen, z. B. kulturelle Veranstaltungen, Sportereignisse, Wahlen",
+			"lessons": [
+				"f9-1-actualite-sources"
+			],
+			"status": "supported",
+			"evidence": "A structured current-events reporter model and verified event links guide writing about real cultural, sporting, or political events without inventing statistics."
+		},
+		{
+			"id": "F1-52",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "Kunst, Kultur und Literatur: Architektur als Gestaltungsmittel, u. a. Versailles und Loire-Schlösser kurze narrative Texte, z. B. Lektüre zum Schulbuch, Auszüge aus Jugendromanen",
+			"lessons": [
+				"f9-1-architecture-chateaux",
+				"f9-1-roman-personnages",
+				"f9-1-description-monologue"
+			],
+			"status": "implemented",
+			"evidence": "An interactive Versailles/Chambord/Chenonceau architecture sketch, a youth-novel extract, and creative story/monologue prompts cover architecture and narrative literature."
+		},
+		{
+			"id": "F1-53",
+			"track": "F1",
+			"lb": "F9 5 · Themengebiete",
+			"competence": "Sprachreflexion: einige Merkmale des Schweizer Französisch",
+			"lessons": [
+				"f9-1-francais-suisse"
+			],
+			"status": "implemented",
+			"evidence": "A dedicated listening and vocabulary lesson introduces Swiss French numbers (septante, huitante, nonante), regional words (natel, action), and meal terms."
+		}
+	]
+}

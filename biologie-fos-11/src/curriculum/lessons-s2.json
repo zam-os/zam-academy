@@ -1,0 +1,319 @@
+[
+  {
+    "id": "bf11-kennzeichen-leben",
+    "lb": 2,
+    "title": "Kennzeichen des Lebens und Viren als Grenzfall",
+    "period": "B11 LB 2 · Grundlagen der Evolution",
+    "intro": "Ein Samenkorn im Vorratsglas, ein bewegliches Pantoffeltierchen und ein Influenza-Virus: Woran entscheidet die Biologie exakt, was als Lebewesen gilt?",
+    "paragraphs": [
+      "Lebewesen zeichnen sich durch ein Bündel charakteristischer Kennzeichen des Lebens aus: Sie bestehen aus mindestens einer Zelle als kleinster lebensfähiger Einheit, betreiben einen eigenen Stoffwechsel mit Stoff- und Energieumwandlung und reagieren als Reizbarkeit aktiv auf Umweltreize.",
+      "Zudem zeigen Lebewesen aktive oder gerichtete Bewegung (etwa Geißelschlag bei Mikroben, Muskelbewegung bei Tieren oder Wuchsbewegungen bei Pflanzen), durchlaufen Wachstum und Entwicklung und bringen durch Vermehrung und Fortpflanzung Nachkommen mit Vererbung hervor.",
+      "Ein einzelnes Merkmal reicht nicht aus – auch ein Kristall wächst und ein Roboter bewegt sich. Viren bilden einen Grenzfall zwischen belebter und unbelebter Natur: Sie besitzen zwar Erbinformation und können sich vermehren und verändern, haben aber weder einen zellulären Aufbau noch einen eigenen Stoffwechsel und sind außerhalb einer Wirtszelle inaktiv."
+    ],
+    "example": "Ein trockener Weizensame zeigt äußerlich keine Bewegung, trägt aber lebende Zellen mit aktivierbarem Stoffwechsel und Erbanlagen: Sobald Wasser und Wärme hinzukommen, keimt er und wächst. Ein Tabakmosaikvirus dagegen besitzt nur RNA und eine Proteinhülle und vermehrt sich niemals ohne lebende Pflanzenzelle.",
+    "takeaway": "Nur wer alle Kennzeichen des Lebens – insbesondere Zellaufbau, eigenen Stoffwechsel, Reizbarkeit, Bewegung, Wachstum/Entwicklung und Vermehrung – vereint, ist ein Lebewesen; Viren bleiben ohne eigenen Stoffwechsel ein Grenzfall.",
+    "review": "Wiederholung aus der Mittelstufe: Grundmerkmale von Tieren, Pflanzen und Zellen.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-kennzeichen-leben"
+    ],
+    "quiz": {
+      "question": "Warum gelten Viren in der Biologie als Grenzfall und nicht als eigenständige Lebewesen?",
+      "answer": "Sie bestehen nicht aus Zellen und besitzen keinen eigenen Stoffwechsel zur Energiegewinnung, sondern nutzen dafür eine Wirtszelle.",
+      "wrong": [
+        "Sie enthalten keinerlei Erbinformation aus DNA oder RNA und können niemals mutieren.",
+        "Sie treten ausschließlich in nicht-lebenden Gesteins- und Wasserproben außerhalb von Organismen auf."
+      ],
+      "explanation": "Viren tragen zwar Erbmaterial, brauchen für Stoffwechsel und Vermehrung aber zwingend den Syntheseapparat einer lebenden Wirtszelle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Lebewesen, Grenzfall oder unbelebtes Objekt?",
+      "instruction": "Prüfe die sechs Objekte anhand der Kennzeichen des Lebens und ordne jedes passend ein.",
+      "categories": [
+        "Lebewesen",
+        "Grenzfall (Virus)",
+        "Unbelebt"
+      ],
+      "entries": [
+        {
+          "text": "Bäckerhefe (Saccharomyces cerevisiae): Einzeller mit Zellkern, eigenem Energiestoffwechsel und Sprossung.",
+          "target": 0,
+          "feedback": "Einzellige Pilze erfüllen alle Kennzeichen des Lebens einschließlich eigenem Stoffwechsel."
+        },
+        {
+          "text": "Bakteriophage T4: Proteinkopf mit DNA, der zur Vermehrung in ein Bakterium injiziert wird.",
+          "target": 1,
+          "feedback": "Ohne Wirtszelle fehlt ihm jeder eigene Stoffwechsel: Grenzfall Virus."
+        },
+        {
+          "text": "Salzkristall in gesättigter Sole: lagert außen weitere Ionen an und vergrößert seine Kanten.",
+          "target": 2,
+          "feedback": "Reines physikalisches Kristallwachstum ohne Zellen, Stoffwechsel oder Vererbung."
+        },
+        {
+          "text": "Sonnenblume (Helianthus annuus): wendet den Blütenstand zur Sonne, betreibt Fotosynthese und bildet Samen.",
+          "target": 0,
+          "feedback": "Bewegung, Reizbarkeit, Fotosynthese-Stoffwechsel und Fortpflanzung zeigen ein Lebewesen."
+        },
+        {
+          "text": "Autonomer Mähroboter: fährt über Rasen, weicht Hindernissen per Sensor aus und lädt seinen Akku.",
+          "target": 2,
+          "feedback": "Sensorik und Bewegung entstehen technisch ohne Zellen, Wachstum oder Fortpflanzung."
+        },
+        {
+          "text": "HI-Virus: RNA-Partikel mit Lipidhülle, das T-Helferzellen befällt und Kopien von ihnen herstellen lässt.",
+          "target": 1,
+          "feedback": "Viren sind zelllos und vermehren sich nur parasitär in Wirtszellen."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel aus Zellbau, eigenem Stoffwechsel, Reizbarkeit, Entwicklung und Vermehrung trennt Lebewesen sicher von Viren und unbelebten Systemen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche ein Pantoffeltierchen (Paramecium) und eine Kerzenflamme anhand von fünf Kennzeichen des Lebens und begründe die eindeutige Zuordnung.",
+        "hints": [
+          "Prüfe jeweils Zellaufbau, Stoffwechsel, Reizbarkeit, Bewegung und Vermehrung.",
+          "Zeige an der Kerzenflamme, warum scheinbare Ähnlichkeiten wie Energieumsatz oder „Wachsen“ täuschen."
+        ],
+        "model": "Ein Pantoffeltierchen ist ein Einzeller, nimmt Nahrung auf und gewinnt über seinen geregelten Zellstoffwechsel Energie. Es schlägt seine Wimpern zur Bewegung, reagiert gezielt auf chemische oder mechanische Reize, wächst nach der Zellteilung und vermehrt sich. Eine Kerzenflamme setzt zwar Wachs und Sauerstoff um und reagiert auf Luftzug, besteht jedoch nicht aus Zellen, speichert keine Erbinformation und betreibt keine geregelte Fortpflanzung – sie ist ein rein chemisch-physikalischer Verbrennungsvorgang.",
+        "criteria": [
+          "Ich prüfe fünf Kennzeichen des Lebens an beiden Beispielen.",
+          "Ich erkläre beim Pantoffeltierchen Zellaufbau und geregelten Stoffwechsel.",
+          "Ich widerlege die scheinbaren Lebensmerkmale der Flamme sachlich."
+        ]
+      },
+      "2": {
+        "prompt": "Ein neu entdecktes Partikel im Meerwasser ist 150 nm groß, trägt doppelsträngige DNA in einer Proteinkapsel, verbraucht im Nährmedium ohne Zellen aber weder Glucose noch Sauerstoff. Erst nach Zugabe von Algen entstehen Tausende neue Partikel. Ordne den Fund ein.",
+        "hints": [
+          "Bewerte zuerst Zellbau und Stoffwechsel im zellfreien Nährmedium.",
+          "Beziehe die Rolle der Algenzellen für die Vermehrung ein."
+        ],
+        "model": "Das Partikel ist kein eigenständiges Lebewesen, sondern ein Virus (Grenzfall). Gegen einen zellulären Organismus sprechen sowohl die geringe Größe von 150 nm als auch das vollständige Fehlen von Stoffwechsel und Vermehrung im zellfreien Nährmedium. Da neue Partikel erst in Gegenwart lebender Algenzellen gebildet werden, nutzt es offenbar deren Enzyme und Ribosomen zur Vervielfältigung seiner DNA und Proteine.",
+        "criteria": [
+          "Ich nutze den fehlenden eigenen Stoffwechsel im zellfreien Medium als Hauptargument.",
+          "Ich begründe die Wirtsabhängigkeit anhand der Algenzugabe.",
+          "Ich ordne das Partikel fachlich als Virus (Grenzfall) ein."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-taxonomie-stammbaum",
+    "lb": 2,
+    "title": "Taxonomie und Stammbaum des Lebens",
+    "period": "B11 LB 2 · Grundlagen der Evolution",
+    "intro": "Warum ist eine Eule näher mit einem Krokodil verwandt als ein Hai mit einem Delfin, obwohl beide im Wasser eine Stromlinienform besitzen?",
+    "paragraphs": [
+      "Die Systematik ordnet Organismen in eine abgestufte Rangfolge: Domäne, Reich, Stamm, Klasse, Ordnung, Familie, Gattung und Art. Oberhalb der Reiche stehen die drei Domänen Bacteria, Archaea und Eukaryota; zu den Eukaryoten gehören die Reiche der Tiere, Pflanzen und Pilze sowie einzellige Eukaryoten.",
+      "Im Tierreich unterscheidet man bei den Wirbeltieren fünf klassische Klassen: Fische, Amphibien, Reptilien, Vögel und Säugetiere. In moderner stammesgeschichtlicher Sicht bilden Vögel eine Untergruppe innerhalb der Archosaurier neben den Krokodilen, weil sie auf einen jüngeren gemeinsamen Vorfahren zurückgehen.",
+      "Ein Stammbaum des Lebens bildet tatsächliche Verwandtschaft ab, also gemeinsame Vorfahren und vererbte abgeleitete Merkmale (Homologien). Äußere Ähnlichkeiten durch gleiche Umweltanforderungen – etwa die Körperform von Hai (Fisch) und Delfin (Säugetier) – sind Analogien und begründen keine nahe Verwandtschaft."
+    ],
+    "example": "Der Rotfuchs (Vulpes vulpes) gehört zur Domäne Eukaryota, Reich Tiere (Animalia), Stamm Chordatiere, Klasse Säugetiere, Ordnung Raubtiere, Familie Hundeartige, Gattung Vulpes, Art Vulpes vulpes.",
+    "takeaway": "Die Taxonomie staffelt Lebewesen von der Domäne bis zur Art; Stammbäume ordnen nicht nach äußerer Ähnlichkeit, sondern nach gemeinsamer Abstammung.",
+    "sourceIds": [
+      "lehrplan",
+      "floraweb"
+    ],
+    "figures": [
+      "bf11-taxonomie-stammbaum"
+    ],
+    "quiz": {
+      "question": "Welche taxonomische Rangstufe umfasst am meisten Arten und steht am weitesten oben in der Hierarchie?",
+      "answer": "Die Domäne, gefolgt von Reich, Stamm, Klasse, Ordnung, Familie, Gattung und Art.",
+      "wrong": [
+        "Die Familie, weil sie alle Organismen eines gesamten Lebensraums zusammenfasst.",
+        "Die Gattung, weil sie direkt über der Domäne steht."
+      ],
+      "explanation": "Die Hierarchie verengt sich von Domäne über Reich, Stamm, Klasse, Ordnung, Familie und Gattung bis zur einzelnen Art."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Taxonomische Rangstufen ordnen",
+      "instruction": "Ordne die acht taxonomischen Stufen von der umfassendsten Gruppe (1) bis zur kleinsten Einheit (8).",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "entries": [
+        {
+          "text": "Domäne (z. B. Eukaryota)",
+          "target": 0,
+          "feedback": "Die Domäne ist die oberste Ebene über allen Reichen."
+        },
+        {
+          "text": "Reich (z. B. Pflanzen oder Tiere)",
+          "target": 1,
+          "feedback": "Das Reich unterteilt die Domäne in Großgruppen wie Tiere, Pflanzen oder Pilze."
+        },
+        {
+          "text": "Stamm (z. B. Chordatiere oder Bedecktsamer)",
+          "target": 2,
+          "feedback": "Der Stamm fasst Baupläne innerhalb eines Reichs zusammen."
+        },
+        {
+          "text": "Klasse (z. B. Säugetiere oder Vögel)",
+          "target": 3,
+          "feedback": "Klassen gliedern den Stamm, etwa die fünf Wirbeltierklassen."
+        },
+        {
+          "text": "Ordnung (z. B. Raubtiere)",
+          "target": 4,
+          "feedback": "Die Ordnung unterteilt eine Klasse in verwandte Gruppen."
+        },
+        {
+          "text": "Familie (z. B. Hundeartige oder Rosengewächse)",
+          "target": 5,
+          "feedback": "Familien tragen im Tierreich oft „-idae“, bei Pflanzen „-aceae“."
+        },
+        {
+          "text": "Gattung (z. B. Canis)",
+          "target": 6,
+          "feedback": "Die Gattung bildet das erste, groß geschriebene Wort des Artnamens."
+        },
+        {
+          "text": "Art (z. B. Canis lupus)",
+          "target": 7,
+          "feedback": "Die Art ist die unterste Stufe und wird binär mit Gattung und Artzusatz benannt."
+        }
+      ],
+      "conclusion": "Mit der festen Stufenfolge lassen sich verwandte Arten eindeutig im Stammbaum einordnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne die Hauskatze (Felis catus) in die taxonomische Hierarchie (Domäne, Reich, Stamm, Klasse, Familie, Gattung, Art) ein und benenne drei Merkmale ihrer Wirbeltierklasse.",
+        "hints": [
+          "Prüfe zuerst Domäne und Wirbeltierstamm der Katze.",
+          "Nenne typische Kennzeichen von Säugetieren wie Fell, Milchdrüsen oder gleichwarme Körpertemperatur."
+        ],
+        "model": "Die Hauskatze gehört zur Domäne Eukaryota, Reich Tiere, Stamm Chordatiere (Unterstamm Wirbeltiere), Klasse Säugetiere, Ordnung Raubtiere, Familie Katzenartige (Felidae), Gattung Felis und Art Felis catus. Als Säugetier besitzt sie ein Haarkleid (Fell), säugt ihre Jungtiere über Milchdrüsen, ist gleichwarm und atmet über Lungen.",
+        "criteria": [
+          "Ich ordne alle gefragten taxonomischen Ebenen korrekt zu.",
+          "Ich benenne die Wirbeltierklasse Säugetiere richtig.",
+          "Ich nenne drei stichhaltige Merkmale dieser Klasse."
+        ]
+      },
+      "2": {
+        "prompt": "Im Schaukasten liegen ein Knochenhecht (Fisch), ein Feuersalamander (Amphibium), eine Zauneidechse (Reptil), ein Mäusebussard (Vogel) und ein Maulwurf (Säuger). Erkläre, warum der Stammbaum der Wirbeltiere nicht die Hautfarbe oder Flügel-/Flossenform, sondern innere Merkmale und Abstammung zugrunde legt.",
+        "hints": [
+          "Unterscheide zwischen gleicher Anpassung an Luft/Wasser und gemeinsam geerbten Bauplänen.",
+          "Greife die enge Verwandtschaft zwischen Reptilien (Krokodilen) und Vögeln auf."
+        ],
+        "model": "Äußere Merkmale wie Flossen bei Fischen und Walen oder Flügel bei Vögeln und Fledermäusen können unabhängig als Anpassung an den Lebensraum entstanden sein (Analogien). Ein Stammbaum bildet jedoch Abstammungsgemeinschaften anhand gemeinsam ererbter homologer Merkmale ab – etwa Kiemen- vs. Lungenatmung, Amnion-Ei der Landwirbeltiere (Reptilien, Vögel, Säuger) oder knöcherne Skelettdetails. Deshalb stehen Bussard und Eidechse stammesgeschichtlich näher beieinander als Knochenhecht und Salamander.",
+        "criteria": [
+          "Ich erkläre, warum äußere Lebensraum-Anpassungen täuschen können.",
+          "Ich nenne mindestens zwei anatomische oder entwicklungsbiologische Vergleichsmerkmale.",
+          "Ich leite die zutreffende Verwandtschaft im Wirbeltierstammbaum ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-evolution-artbildung",
+    "lb": 2,
+    "title": "Grundlagen der Evolution und Artenentstehung",
+    "period": "B11 LB 2 · Grundlagen der Evolution",
+    "intro": "Wie entstehen aus einer einzigen Ursprungsart über viele Generationen zwei getrennte Tierarten, die sich nicht mehr miteinander fortpflanzen?",
+    "paragraphs": [
+      "Evolution beruht auf dem Zusammenspiel aus genetischer Variabilität, Vererbung und natürlicher Selektion. Innerhalb einer Population unterscheiden sich Individuen zufällig durch Mutationen und Neukombination ihrer Erbanlagen; diese Unterschiede beeinflussen Überleben und Fortpflanzungserfolg in einer bestimmten Umwelt.",
+      "Gut angepasste Individuen hinterlassen im Durchschnitt mehr fruchtbare Nachkommen und geben ihre vorteilhaften Merkmale häufiger weiter. So verschiebt sich die Merkmalshäufigkeit der Population über Generationen hinweg, ohne dass ein Tier sich „zielgerichtet“ anpasst.",
+      "Eine neue Art entsteht häufig nach räumlicher Trennung (geografische Isolation) zweier Teilpopulationen – etwa durch ein Gebirge, einen Fluss oder eine Meeresstraße. Da in beiden Gebieten andere Umweltbedingungen und Selektionsfaktoren wirken, entwickeln sich beide Gruppen so weit auseinander, dass sie schließlich auch bei erneutem Aufeinandertreffen keine fruchtbaren Nachkommen mehr bilden (reproduktive Isolation)."
+    ],
+    "lab": "selektion",
+    "example": "Auf den Galapagos-Inseln stammen verschiedene Darwinfinken von einer gemeinsamen Stammart ab. Je nach vorherrschendem Nahrungsangebot auf einer Insel hatten Vögel mit breiterem, kräftigem Schnabel oder mit schmalem Insektenschnabel bessere Überlebens- und Fortpflanzungschancen, bis schließlich eigenständige Arten entstanden.",
+    "takeaway": "Zufällige vererbbare Variabilität plus Selektion verändert Populationen; trennt räumliche Isolation zwei Teilpopulationen dauerhaft, führt unterschiedliche Weiterentwicklung zur Artenentstehung.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-evolution-artbildung"
+    ],
+    "quiz": {
+      "question": "Welche Reihenfolge beschreibt das Grundprinzip der natürlichen Selektion biologisch korrekt?",
+      "answer": "Innerhalb einer Population gibt es zufällige vererbbare Unterschiede; Varianten mit höherer Angepasstheit hinterlassen mehr Nachkommen.",
+      "wrong": [
+        "Ein einzelnes Tier verändert seinen Körperbau willentlich durch Übung und vererbt dieses erworbene Merkmal direkt.",
+        "Erst wenn alle Individuen gleich sind, löst die Umwelt bei sämtlichen Tieren gleichzeitig dieselbe Mutation aus."
+      ],
+      "explanation": "Selektion greift an bereits vorhandener, vererbbarer Variabilität an und verschiebt deren Häufigkeit über Generationen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Ursprungsbestand zu zwei getrennten Arten",
+      "instruction": "Ordne die fünf Schritte der geografischen Artenentstehung an einem zoologischen Beispiel.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Eine Ausgangspopulation mit genetischer Variabilität besiedelt ein zusammenhängendes Gebiet.",
+          "target": 0,
+          "feedback": "Am Anfang steht eine noch durchmischte Population mit erblichen Unterschieden."
+        },
+        {
+          "text": "Eine Barriere wie ein breiter Fluss oder Gebirgszug teilt den Lebensraum in zwei getrennte Gebiete.",
+          "target": 1,
+          "feedback": "Geografische Isolation unterbricht den Genaustausch zwischen den Teilgruppen."
+        },
+        {
+          "text": "In beiden Teilgebieten treten unabhängige Mutationen auf und unterschiedliche Umweltbedingungen wirken.",
+          "target": 2,
+          "feedback": "Verschiedene Lebensräume setzen unterschiedliche Selektionsdrücke."
+        },
+        {
+          "text": "Unterschiedliche Merkmalsausprägungen reichern sich durch Vererbung und Selektion in beiden Gruppen an.",
+          "target": 3,
+          "feedback": "Beide Teilpopulationen passen sich zunehmend an ihr jeweiliges Gebiet an."
+        },
+        {
+          "text": "Bei erneutem Kontakt paaren sich beide Gruppen nicht mehr erfolgreich: Zwei Arten sind entstanden.",
+          "target": 4,
+          "feedback": "Reproduktive Isolation schließt die Artbildung ab."
+        }
+      ],
+      "conclusion": "Unterbrochener Genaustausch und verschiedene Selektionsfaktoren erklären die Aufspaltung einer Stammart in zwei Tochterarten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel der hellen und dunklen Birkenspanner auf unterschiedlich stark verrußten Baumrinden, wie natürliche Selektion funktioniert.",
+        "hints": [
+          "Benenne die vorhandene Variabilität und die Rolle der Vögel als Selektionsfaktor.",
+          "Stelle klar, was sich im Bestand über Generationen ändert."
+        ],
+        "model": "In einer Population des Birkenspanners kommen durch erbliche Variabilität sowohl helle als auch dunkle Falter vor. Auf hellen, flechtenbewachsenen Stämmen sind helle Falter besser getarnt, während Fressfeinde (Vögel) dunkle Tiere leichter entdecken. Auf rußgeschwärzten Bäumen kehrt sich der Tarnvorteil um: Dunkle Falter überleben häufiger, pflanzen sich öfter fort und vererben die dunkle Färbung an ihre Nachkommen, sodass ihr Anteil in der Population steigt.",
+        "criteria": [
+          "Ich nenne genetische Variabilität als Ausgangspunkt (keine spontane Anpassung eines Einzeltiers).",
+          "Ich benenne den Fressdruck durch Vögel als Selektionsfaktor.",
+          "Ich beschreibe die höhere Vermehrungsrate der besser getarnten Variante über Generationen."
+        ]
+      },
+      "2": {
+        "prompt": "Durch Klimawandel verliert eine Gebirgsregion ihre durchgehende Baumgrenze; zwei Teilpopulationen eines Waldvogels überleben nur noch auf zwei isolierten Bergmassiven mit unterschiedlichem Samenangebot. Entwirf ein begründetes Szenario für die langfristige Entwicklung beider Bestände.",
+        "hints": [
+          "Prüfe zuerst, ob zwischen beiden Massiven noch Paarung (Genfluss) stattfindet.",
+          "Leite aus unterschiedlichem Futterangebot veränderte Schnabel- oder Verhaltensmerkmale bis hin zur Artbildung ab."
+        ],
+        "model": "Solange die beiden Bergmassive räumlich getrennt sind und kein Austausch zwischen den Vogelgruppen stattfindet, besteht geografische Isolation. Auf beiden Bergen wirken neue Selektionsfaktoren – etwa härtere Nüsse auf Massiv A und weichere Beeren oder Insekten auf Massiv B –, sodass Individuen mit jeweils passenden Schnabelformen und Nahrungsvorlieben häufiger überleben. Über viele Generationen können sich zudem Paarungsgesänge oder Brutzeiten verschieben; sobald sich die Vögel bei einem späteren Zusammentreffen nicht mehr erfolgreich paaren, sind zwei eigenständige Arten entstanden.",
+        "criteria": [
+          "Ich benenne die Unterbrechung des Genflusses durch geografische Isolation.",
+          "Ich verknüpfe unterschiedliche Umweltbedingungen mit Selektionsdruck.",
+          "Ich erkläre den Übergang zu reproduktiver Isolation als Kriterium neuer Arten."
+        ]
+      }
+    }
+  }
+]

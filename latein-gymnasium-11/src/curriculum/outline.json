@@ -1,0 +1,178 @@
+{
+  "stages": [
+    {
+      "id": "politik",
+      "title": "Politik in Krisenzeiten",
+      "subtitle": "Sallust und Ciceros Philippicae · Krise der Republik",
+      "iconId": "politik",
+      "hue": 12
+    },
+    {
+      "id": "mythos",
+      "title": "Mythos – Verwandlung und Spiel",
+      "subtitle": "Ovids Metamorphosen · Epos, Hexameter und Rezeption",
+      "iconId": "mythos",
+      "hue": 280
+    },
+    {
+      "id": "denken",
+      "title": "Denken – ein Schlüssel zur Welt",
+      "subtitle": "Cicero und Erasmus · Antike Philosophie und Europa",
+      "iconId": "denken",
+      "hue": 160
+    },
+    {
+      "id": "woerter",
+      "title": "Wortschatz",
+      "subtitle": "Lektürevokabular · Bedeutungen im Kontext · Wendungen",
+      "iconId": "woerter",
+      "hue": 38
+    },
+    {
+      "id": "satz",
+      "title": "Formen- und Satzlehre",
+      "subtitle": "Besonderheiten der Lektüre · Satzperioden · Sprachvergleich",
+      "iconId": "satz",
+      "hue": 220
+    },
+    {
+      "id": "methode",
+      "title": "Methodik",
+      "subtitle": "Lesen, nachschlagen, übersetzen und Wissenschaftswoche",
+      "iconId": "methode",
+      "hue": 192
+    }
+  ],
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 11 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein"
+    },
+    {
+      "id": "sall",
+      "label": "Sallust · Bellum Catilinae (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/sall.1.html"
+    },
+    {
+      "id": "cat1",
+      "label": "Cicero · In Catilinam 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/cat1.shtml"
+    },
+    {
+      "id": "phil1",
+      "label": "Cicero · Philippica 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil1.shtml"
+    },
+    {
+      "id": "phil2",
+      "label": "Cicero · Philippica 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil2.shtml"
+    },
+    {
+      "id": "phil3",
+      "label": "Cicero · Philippica 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil3.shtml"
+    },
+    {
+      "id": "phil4",
+      "label": "Cicero · Philippica 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil4.shtml"
+    },
+    {
+      "id": "fam10",
+      "label": "Cicero · Epistulae ad familiares 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fam10.shtml"
+    },
+    {
+      "id": "fam12",
+      "label": "Cicero · Epistulae ad familiares 12 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fam12.shtml"
+    },
+    {
+      "id": "shakespeare",
+      "label": "William Shakespeare · Julius Caesar, Act III (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Julius_Caesar_(1919)_Yale/Text/Act_III"
+    },
+    {
+      "id": "gerome",
+      "label": "Jean-Léon Gérôme · The Death of Caesar (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar_-_Walters_37884.jpg"
+    },
+    {
+      "id": "met1",
+      "label": "Ovid · Metamorphoses, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met1.shtml"
+    },
+    {
+      "id": "met3",
+      "label": "Ovid · Metamorphoses, Buch 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml"
+    },
+    {
+      "id": "met4",
+      "label": "Ovid · Metamorphoses, Buch 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met4.shtml"
+    },
+    {
+      "id": "met8",
+      "label": "Ovid · Metamorphoses, Buch 8 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met8.shtml"
+    },
+    {
+      "id": "met10",
+      "label": "Ovid · Metamorphoses, Buch 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml"
+    },
+    {
+      "id": "met15",
+      "label": "Ovid · Metamorphoses, Buch 15 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met15.shtml"
+    },
+    {
+      "id": "ovid_de",
+      "label": "Ovid · Metamorphosen, Dädalus in der Übertragung von Voß (Projekt Gutenberg-DE)",
+      "url": "https://projekt-gutenberg.org/authors/ovid/books/metamorphosen/chapter/37"
+    },
+    {
+      "id": "bruegel",
+      "label": "Pieter Bruegel d. Ä. · Landschaft mit dem Sturz des Ikarus (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_de_Oude_-_De_val_van_Icarus.jpg"
+    },
+    {
+      "id": "tusc1",
+      "label": "Cicero · Tusculanae disputationes, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc1.shtml"
+    },
+    {
+      "id": "tusc5",
+      "label": "Cicero · Tusculanae disputationes, Buch 5 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc5.shtml"
+    },
+    {
+      "id": "nd1",
+      "label": "Cicero · De natura deorum, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/nd1.shtml"
+    },
+    {
+      "id": "fin1",
+      "label": "Cicero · De finibus, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fin1.shtml"
+    },
+    {
+      "id": "erasmus",
+      "label": "Erasmus von Rotterdam · Moriae encomium (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/erasmus/moriae.shtml"
+    },
+    {
+      "id": "david",
+      "label": "Jacques-Louis David · Der Tod des Sokrates (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+[
+  {
+    "id": "b12-molekulare-homologien",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": ["gA", "eA"],
+    "title": "Molekulare Homologien und Stammbäume",
+    "period": "B12 LB 3.1 · Evolutionsforschung",
+    "intro": "Knochen und Federn zeigen Verwandtschaft, DNA zeigt sie genauer. Je ähnlicher zwei Sequenzen sind, desto kürzer liegt der gemeinsame Vorfahr zurück.",
+    "paragraphs": [
+      "Homologe Strukturen gehen auf einen gemeinsamen Vorfahren zurück. Auch Moleküle können homolog sein: Proteine wie Cytochrom c, das in der Zellatmung fast aller Lebewesen vorkommt, und die Gene, die sie codieren. Nach der Trennung zweier Linien sammeln sich in beiden unabhängig Mutationen an; deshalb unterscheiden sich die Sequenzen umso mehr, je länger die Trennung zurückliegt.",
+      "Beim Basensequenzvergleich zählst du die Positionen, an denen sich zwei DNA-Abschnitte unterscheiden; beim Aminosäuresequenzvergleich die abweichenden Aminosäuren. Basensequenzen sind genauer, weil auch stumme Mutationen sichtbar werden, die die Aminosäure nicht ändern.",
+      "Aus einer Tabelle der Unterschiede erstellst du einen Stammbaum: Zuerst verbindest du die beiden Arten mit den wenigsten Unterschieden, dann ordnest du schrittweise die nächsten an. Molekulare Stammbäume stimmen meist gut mit morphologischen überein und sind so ein unabhängiger Beleg für die Evolution; wo sie abweichen, korrigieren sie oft frühere Annahmen."
+    ],
+    "example": "Modelldaten eines Proteinausschnitts (Zahl der abweichenden Aminosäuren): A–B 2, A–C 9, B–C 8, A–D 15, B–D 14, C–D 13. A und B sind am nächsten verwandt und werden zuerst verbunden. C schließt sich an die Gruppe A+B an, D zweigt am frühesten ab.",
+    "takeaway": "Molekulare Homologien zeigen Verwandtschaft: Je weniger Unterschiede in Basen- oder Aminosäuresequenzen, desto näher die Verwandtschaft; aus Unterschiedstabellen werden Stammbäume schrittweise aufgebaut.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-molekulare-homologien"],
+    "quiz": {
+      "question": "Warum zeigt ein Basensequenzvergleich Verwandtschaft oft feiner als ein Aminosäuresequenzvergleich desselben Gens?",
+      "answer": "Er erfasst auch stumme Mutationen, die die Aminosäure nicht verändern.",
+      "wrong": [
+        "Basen mutieren nie, Aminosäuren dagegen häufig.",
+        "Aminosäuresequenzen werden nicht vererbt, Basensequenzen schon."
+      ],
+      "explanation": "Wegen der Degeneration des Codes verändern manche Basenaustausche die Aminosäure nicht; sie bleiben nur im DNA-Vergleich sichtbar."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Einen Stammbaum aus Sequenzdaten aufbauen",
+      "instruction": "Ordne die Arbeitsschritte (Modelldaten wie im Beispiel).",
+      "categories": ["1", "2", "3", "4", "5"],
+      "entries": [
+        { "text": "Homologe Sequenzen aller Arten untereinander anordnen", "target": 0, "feedback": "Nur homologe Positionen dürfen verglichen werden." },
+        { "text": "Unterschiede für jedes Artenpaar zählen und in eine Tabelle eintragen", "target": 1, "feedback": "Die Distanztabelle ist die Datengrundlage." },
+        { "text": "Das Paar mit den wenigsten Unterschieden (A und B) verbinden", "target": 2, "feedback": "Die nächsten Verwandten stehen nebeneinander." },
+        { "text": "Die nächstähnliche Art (C) an die Gruppe A+B anschließen", "target": 3, "feedback": "C hat zu A und B die wenigsten verbleibenden Unterschiede." },
+        { "text": "D als früheste Abzweigung einordnen und den Stammbaum prüfen", "target": 4, "feedback": "Ein Abgleich mit morphologischen Daten stützt das Ergebnis." }
+      ],
+      "conclusion": "Der Stammbaum ist eine Hypothese über Verwandtschaft; mehr Gene und Arten machen sie belastbarer."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die DNA-Abschnitte und erstelle einen Stammbaum: Art P: ATGCCGTA, Art Q: ATGCCGTT, Art R: ATGACGTT, Art S: TTGACCTT.",
+        "hints": [
+          "Zähle die abweichenden Positionen für jedes Paar.",
+          "Verbinde zuerst das ähnlichste Paar."
+        ],
+        "model": "Unterschiede: P–Q 1, P–R 2, Q–R 1, P–S 4, Q–S 3, R–S 2. Q und R sowie P und Q unterscheiden sich je an einer Position; P, Q und R bilden deshalb eine enge Gruppe, in der Q zwischen P und R vermittelt. S hat zu allen anderen die meisten Unterschiede (am wenigsten zu R) und zweigt am frühesten ab. Stammbaum: S als Außenast, dann R, dann P und Q als nächste Verwandte; mit so kurzen Sequenzen ist die Reihenfolge innerhalb von P, Q, R allerdings unsicher.",
+        "criteria": [
+          "Ich zähle alle Paarunterschiede richtig.",
+          "Ich ordne S als früheste Abzweigung ein.",
+          "Ich benenne die Unsicherheit bei kurzen Sequenzen."
+        ]
+      },
+      "2": {
+        "prompt": "Früher galten Wale wegen ihres Körperbaus als eigene, isolierte Säugetiergruppe. Molekulare Daten zeigen, dass Flusspferde ihre nächsten heute lebenden Verwandten sind. Erkläre, wie das zu den Kriterien wissenschaftlicher Erkenntnis passt.",
+        "hints": [
+          "Warum kann der Körperbau bei Walen irreführend sein?",
+          "Was bedeutet Vorläufigkeit wissenschaftlicher Aussagen?"
+        ],
+        "model": "Der Körperbau der Wale ist stark an das Leben im Wasser angepasst; ähnliche Lebensweisen erzeugen ähnliche Formen, die verwandtschaftliche Merkmale überdecken können. Molekulare Daten sind unabhängig von dieser Anpassung und zeigen über viele Gene übereinstimmend die Nähe zu Flusspferden; Fossilfunde von Walvorfahren mit Paarhuferknöchel stützten das. Die frühere Einordnung war eine vorläufige Hypothese, die durch neue Evidenz korrigiert wurde. Das zeigt die Vorläufigkeit und die Evidenzbasierung naturwissenschaftlicher Erkenntnis.",
+        "criteria": [
+          "Ich erkläre, warum morphologische Merkmale täuschen können.",
+          "Ich nenne die Unabhängigkeit molekularer Daten als Stärke.",
+          "Ich verknüpfe den Befund mit Vorläufigkeit und Evidenz."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-kladogramm",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": ["gA", "eA"],
+    "title": "Kladogramme aus ursprünglichen und abgeleiteten Merkmalen",
+    "period": "B12 LB 3.1 · Evolutionsforschung",
+    "intro": "Haare hat die Maus, Kiefer haben Hai und Maus. Welche gemeinsamen Merkmale verraten wirklich Verwandtschaft, und welche nicht?",
+    "paragraphs": [
+      "In der phylogenetischen Systematik unterscheidest du ursprüngliche Merkmale, die schon ein weiter zurückliegender Vorfahr besaß, von abgeleiteten Merkmalen, die neu in einer Linie entstanden sind. Nur gemeinsam abgeleitete Merkmale belegen, dass Arten einen gemeinsamen Vorfahren haben, der dieses Merkmal als Erster ausbildete.",
+      "Für ein Kladogramm wählst du eine Außengruppe, die die ursprünglichen Merkmale zeigt. Dann ordnest du die Arten so, dass jedes abgeleitete Merkmal nur einmal entsteht: Auf jedem Ast stehen die Merkmale, die von dort an alle folgenden Arten tragen. Jede Verzweigung steht für einen gemeinsamen Vorfahren.",
+      "Gruppen, die einen Vorfahren und alle seine Nachkommen umfassen, heißen monophyletisch; nur sie gelten in der heutigen Systematik als natürliche Gruppen. Ähnlichkeiten durch Anpassung an gleiche Lebensräume (analoge Merkmale wie Flügel von Vögeln und Insekten) dürfen nicht zur Gruppenbildung genutzt werden."
+    ],
+    "example": "Außengruppe Lanzettfischchen (keines der Merkmale). Hai: Kiefer. Frosch: Kiefer, vier Gliedmaßen. Eidechse: Kiefer, vier Gliedmaßen, Eihäute (Amnion). Maus: zusätzlich Haare. Kladogramm: Lanzettfischchen zweigt zuerst ab, dann Hai, dann Frosch, dann Eidechse und Maus als Schwestergruppen.",
+    "takeaway": "Nur gemeinsam abgeleitete Merkmale begründen Verwandtschaftsgruppen; ein Kladogramm ordnet Arten von einer Außengruppe aus so, dass jedes abgeleitete Merkmal einmal entsteht, und natürliche Gruppen sind monophyletisch.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio9"],
+    "figures": ["b12-kladogramm"],
+    "quiz": {
+      "question": "Hai, Frosch und Maus besitzen Kiefer, das Lanzettfischchen nicht. Was belegt dieses Merkmal im Kladogramm?",
+      "answer": "Hai, Frosch und Maus haben einen gemeinsamen Vorfahren, der als Erster Kiefer besaß.",
+      "wrong": [
+        "Hai und Maus sind näher miteinander verwandt als Frosch und Maus.",
+        "Kiefer sind ein ursprüngliches Merkmal aller Chordatiere."
+      ],
+      "explanation": "Kiefer sind gegenüber der Außengruppe abgeleitet und gemeinsam; sie definieren die Gruppe der Kiefermünder, sagen aber nichts über die Verwandtschaft innerhalb dieser Gruppe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ursprünglich oder abgeleitet?",
+      "instruction": "Betrachte die Gruppe Eidechse und Maus mit dem Frosch als Außengruppe. Ordne die Merkmale ein.",
+      "categories": ["gemeinsam abgeleitet (belegt die Gruppe)", "ursprünglich (belegt die Gruppe nicht)", "nur bei einer Art abgeleitet"],
+      "entries": [
+        { "text": "Eihäute (Amnion)", "target": 0, "feedback": "Eidechse und Maus teilen das Amnion, der Frosch nicht." },
+        { "text": "vier Gliedmaßen", "target": 1, "feedback": "Auch der Frosch hat sie; sie sind hier ursprünglich." },
+        { "text": "Haare", "target": 2, "feedback": "Nur die Maus hat Haare." },
+        { "text": "Kiefer", "target": 1, "feedback": "Alle drei besitzen Kiefer." },
+        { "text": "Hornschuppen der Haut", "target": 2, "feedback": "Nur die Eidechse trägt Hornschuppen." }
+      ],
+      "conclusion": "Ob ein Merkmal ursprünglich oder abgeleitet ist, hängt von der betrachteten Gruppe ab; deshalb braucht jedes Kladogramm eine Außengruppe."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle aus der Merkmalstabelle ein Kladogramm: Außengruppe Farn (keine Samen, keine Blüten); Kiefer (Samen); Gras (Samen, Blüten); Rose (Samen, Blüten, zwei Keimblätter).",
+        "hints": [
+          "Welches Merkmal haben drei der vier Pflanzen gemeinsam?",
+          "Welches Merkmal grenzt die Rose von allen anderen ab?"
+        ],
+        "model": "Der Farn zweigt zuerst ab. Die übrigen teilen das abgeleitete Merkmal Samen; auf dem Ast zu ihnen steht „Samen“. Dann zweigt die Kiefer ab; Gras und Rose teilen das abgeleitete Merkmal Blüten. Zwei Keimblätter stehen auf dem Ast zur Rose. Kladogramm: Farn – Kiefer – (Gras, Rose), wobei Gras und Rose Schwestergruppen sind. Innerhalb dieser vier Arten ist „zwei Keimblätter“ nur bei der Rose abgeleitet und sagt nichts über weitere Gruppierungen.",
+        "criteria": [
+          "Ich wähle den Farn als Außengruppe.",
+          "Ich setze jedes abgeleitete Merkmal auf genau einen Ast.",
+          "Ich gebe die richtige Verzweigungsfolge an."
+        ]
+      },
+      "2": {
+        "prompt": "In der traditionellen Systematik bilden Reptilien eine eigene Klasse neben den Vögeln. Kladogramme zeigen, dass Krokodile näher mit Vögeln verwandt sind als mit Eidechsen. Beurteile, ob die Klasse Reptilien eine natürliche Gruppe ist.",
+        "hints": [
+          "Was bedeutet monophyletisch?",
+          "Welche Nachkommen des gemeinsamen Vorfahren fehlen in der Gruppe Reptilien?"
+        ],
+        "model": "Eine natürliche Gruppe umfasst einen Vorfahren und alle seine Nachkommen. Der gemeinsame Vorfahr von Eidechsen, Schildkröten und Krokodilen ist auch Vorfahr der Vögel, die über Dinosaurier mit den Krokodilen verwandt sind. Die klassische Klasse Reptilien schließt die Vögel aus und ist deshalb nicht monophyletisch (paraphyletisch). Sie beruht vor allem auf ursprünglichen Merkmalen wie Schuppen und wechselwarmer Lebensweise. In der phylogenetischen Systematik gehören Vögel zu den Reptilien im weiteren Sinn; im Alltag ist die alte Einteilung trotzdem verbreitet.",
+        "criteria": [
+          "Ich wende den Begriff monophyletisch richtig an.",
+          "Ich erkenne, dass die Vögel ausgeschlossen sind.",
+          "Ich ziehe eine begründete Schlussfolgerung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-systematik-artbegriff",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": ["gA", "eA"],
+    "title": "Lebewesen ordnen: von Linné zum natürlichen System",
+    "period": "B12 LB 3.1 · Evolutionsforschung",
+    "intro": "Wale galten lange als Fische, Pilze als Pflanzen. Wie haben sich die Ordnungsprinzipien der Biologie verändert, und was ist eigentlich eine Art?",
+    "paragraphs": [
+      "Aristoteles ordnete Lebewesen in einer Stufenleiter vom Einfachen zum Vollkommenen. Carl von Linné schuf im 18. Jahrhundert ein hierarchisches System mit zweiteiligen Artnamen wie Homo sapiens; er ordnete nach äußerer Ähnlichkeit und hielt Arten für unveränderlich. Sein System war praktisch, aber künstlich, weil es nicht nach Abstammung fragte.",
+      "Nach Darwin wurde Abstammung zum Ordnungsprinzip: Das natürliche System teilt Lebewesen nach ihrer Verwandtschaft ein. Die phylogenetische Systematik bildet nur Gruppen aus gemeinsam abgeleiteten Merkmalen; molekulare Daten haben etwa zum System der drei Domänen Bakterien, Archaeen und Eukaryoten geführt. Jedes System ist eine Hypothese, deren Aussagekraft von den verwendeten Merkmalen abhängt.",
+      "Der morphologische Artbegriff fasst Individuen zu einer Art zusammen, die in wesentlichen Merkmalen übereinstimmen. Er ist bei Fossilien und im Freiland gut anwendbar, stößt aber an Grenzen: Männchen und Weibchen oder Larven und Erwachsene sehen oft verschieden aus, und Zwillingsarten wie Fitis und Zilpzalp sehen fast gleich aus, singen aber unterschiedlich und paaren sich nicht miteinander."
+    ],
+    "example": "Pilze wurden lange zu den Pflanzen gezählt, weil sie ortsfest wachsen. Molekulare Vergleiche zeigen, dass sie näher mit Tieren verwandt sind; sie speichern wie Tiere Glykogen und haben Zellwände aus Chitin statt Cellulose. Heute bilden sie ein eigenes Reich in der Domäne der Eukaryoten.",
+    "takeaway": "Linnés System ordnete nach Ähnlichkeit mit festen Arten, das natürliche System ordnet nach Abstammung und nutzt abgeleitete und molekulare Merkmale; der morphologische Artbegriff ist praktisch, aber bei Geschlechtsunterschieden, Entwicklungsstadien und Zwillingsarten begrenzt.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bfn-vielfalt"],
+    "figures": ["b12-systematik-artbegriff"],
+    "quiz": {
+      "question": "Was unterscheidet das natürliche System grundsätzlich von Linnés ursprünglichem System?",
+      "answer": "Es ordnet Lebewesen nach ihrer Abstammung statt nur nach äußerer Ähnlichkeit.",
+      "wrong": [
+        "Es verwendet keine wissenschaftlichen Namen mehr.",
+        "Es ordnet Lebewesen nach ihrem Nutzen für den Menschen."
+      ],
+      "explanation": "Linnés zweiteilige Namen werden weiter benutzt; geändert hat sich das Ordnungsprinzip von Ähnlichkeit zu Verwandtschaft."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ordnungsprinzipien im Wandel",
+      "instruction": "Ordne die Ansätze zur Systematisierung zeitlich.",
+      "categories": ["1", "2", "3", "4", "5"],
+      "entries": [
+        { "text": "Stufenleiter der Natur vom Einfachen zum Vollkommenen", "target": 0, "feedback": "Aristoteles: eine Rangordnung, kein Stammbaum." },
+        { "text": "Hierarchisches System mit zweiteiligen Artnamen nach Ähnlichkeit", "target": 1, "feedback": "Linné im 18. Jahrhundert." },
+        { "text": "Abstammung als Grundlage der Ordnung", "target": 2, "feedback": "Nach Darwins Evolutionstheorie im 19. Jahrhundert." },
+        { "text": "Gruppen nur aus gemeinsam abgeleiteten Merkmalen", "target": 3, "feedback": "Phylogenetische Systematik im 20. Jahrhundert." },
+        { "text": "Drei Domänen auf Grundlage molekularer Vergleiche", "target": 4, "feedback": "Sequenzdaten veränderten die Großgliederung des Lebens." }
+      ],
+      "conclusion": "Mit jeder neuen Methode wurde das System stärker an der Stammesgeschichte ausgerichtet."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Beispiele, in denen der morphologische Artbegriff zu falschen Einteilungen führt, und erkläre jeweils, warum.",
+        "hints": [
+          "Denke an Männchen und Weibchen oder an Larven.",
+          "Denke an Tiere, die fast gleich aussehen."
+        ],
+        "model": "Erstens: Bei Arten mit starkem Geschlechtsdimorphismus wie dem Stockenten-Erpel und der Ente könnte man Männchen und Weibchen wegen ihrer unterschiedlichen Gefiederfarbe für verschiedene Arten halten. Zweitens: Zwillingsarten wie Fitis und Zilpzalp sehen fast gleich aus und würden zu einer Art zusammengefasst, obwohl sie sich durch Gesang und Paarungsverhalten nicht miteinander fortpflanzen. Der Artbegriff bewertet also nur Ähnlichkeit, nicht die Fortpflanzungsgemeinschaft.",
+        "criteria": [
+          "Ich nenne ein Beispiel mit äußerlich verschiedenen Formen einer Art.",
+          "Ich nenne ein Beispiel ähnlicher, aber verschiedener Arten.",
+          "Ich erkläre die Grenze des Artbegriffs."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussagekraft von Linnés System und dem heutigen natürlichen System für zwei Zwecke: das Bestimmen von Arten im Gelände und das Verstehen der Evolution.",
+        "hints": [
+          "Welche Merkmale sind im Gelände sichtbar?",
+          "Was sagt ein System über gemeinsame Vorfahren aus?"
+        ],
+        "model": "Für das Bestimmen im Gelände sind äußerlich sichtbare Merkmale entscheidend; ein System nach Ähnlichkeit wie das von Linné und viele Bestimmungsschlüssel sind dafür praktisch. Für das Verstehen der Evolution ist es ungeeignet, weil Ähnlichkeit auch durch Angepasstheit an gleiche Lebensräume entsteht. Das natürliche System bildet dagegen Verwandtschaft ab und erlaubt Aussagen über gemeinsame Vorfahren, ist aber teils auf molekulare Daten angewiesen, die im Gelände nicht verfügbar sind. Beide Ansätze haben also eine je eigene, begrenzte Aussagekraft.",
+        "criteria": [
+          "Ich beurteile beide Systeme für beide Zwecke.",
+          "Ich nenne Analogien als Fehlerquelle der Ähnlichkeit.",
+          "Ich komme zu einem differenzierten Urteil."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-arten-bestimmen",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": ["gA", "eA"],
+    "title": "Tier- und Pflanzenarten bestimmen",
+    "period": "B12 LB 3.1 · Evolutionsforschung",
+    "intro": "Wer Arten schützen will, muss sie erkennen. Bestimmungsschlüssel führen in Ja-Nein-Schritten zum Namen, Apps helfen dabei, ersetzen aber nicht den prüfenden Blick.",
+    "paragraphs": [
+      "Ein dichotomer Bestimmungsschlüssel stellt bei jedem Schritt zwei sich ausschließende Merkmalsbeschreibungen gegenüber. Du wählst die zutreffende und gelangst so zum nächsten Schritt, bis ein Artname erreicht ist. Gute Schlüssel verwenden eindeutig erkennbare Merkmale wie Blattform, Blattstellung, Zahl der Beine oder Flügeladern.",
+      "Beim Bestimmen arbeitest du genau: Du prüfst mehrere Individuen, nutzt Lupe oder Binokular, vergleichst mit Abbildungen und dokumentierst Fundort, Datum und Merkmale. Beim Sammeln und Beobachten im Freiland gelten Natur- und Artenschutzregeln; geschützte Arten werden nur beobachtet und fotografiert.",
+      "Bestimmungs-Apps vergleichen Fotos mit großen Bilddatenbanken und schlagen Arten mit einer Wahrscheinlichkeit vor. Sie sind schnell, irren sich aber bei ähnlichen Arten, untypischen Exemplaren oder schlechten Fotos. Deshalb überprüfst du den Vorschlag mit einem Schlüssel und an Merkmalen, die du selbst beobachtet hast."
+    ],
+    "example": "Ein Blatt ist gefiedert und sitzt gegenständig am Zweig: Der Schlüssel führt zur Esche. Ein handförmig gelapptes, gegenständiges Blatt führt zum Ahorn, ein gefingertes zur Rosskastanie. Ein ungeteiltes, buchtig gelapptes, wechselständiges Blatt gehört zur Eiche.",
+    "takeaway": "Ein dichotomer Schlüssel führt über eindeutige Merkmalspaare zur Art; genaues Beobachten, Dokumentieren und das Prüfen von App-Vorschlägen gehören zum fachgerechten Bestimmen, Naturschutzregeln gelten im Freiland.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bfn-vielfalt"],
+    "figures": ["b12-arten-bestimmen"],
+    "quiz": {
+      "question": "Eine App schlägt für ein Foto „Zilpzalp, 62 %“ vor. Wie gehst du fachgerecht vor?",
+      "answer": "Du prüfst den Vorschlag mit einem Schlüssel und weiteren Merkmalen wie dem Gesang, weil der Fitis sehr ähnlich aussieht.",
+      "wrong": [
+        "Du übernimmst den Vorschlag, weil die App über die Hälfte Sicherheit angibt.",
+        "Du verwirfst den Vorschlag und trägst „unbestimmbar“ ein, weil Apps immer irren."
+      ],
+      "explanation": "App-Vorschläge sind Hypothesen; bei ähnlichen Arten entscheidet die Überprüfung an eindeutigen Merkmalen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Laubbäume mit dem Schlüssel bestimmen",
+      "instruction": "Schlüssel: 1a Blatt aus Teilblättern → 2; 1b Blatt ungeteilt → 3. 2a Teilblätter fingerförmig → Rosskastanie; 2b Teilblätter fiederförmig → Esche. 3a Blatt handförmig gelappt → Ahorn; 3b nicht handförmig gelappt → 4. 4a buchtig gelappt → Eiche; 4b Rand ganz und gewellt → Rotbuche. Bestimme die Blätter.",
+      "categories": ["Rosskastanie", "Esche", "Ahorn", "Eiche", "Rotbuche"],
+      "entries": [
+        { "text": "Fünf bis sieben Teilblätter strahlen von einem Punkt aus.", "target": 0, "feedback": "1a, 2a: gefingert." },
+        { "text": "Viele Teilblätter sitzen paarweise an einer Mittelrippe.", "target": 1, "feedback": "1a, 2b: gefiedert." },
+        { "text": "Ungeteiltes Blatt mit fünf spitzen, handförmigen Lappen", "target": 2, "feedback": "1b, 3a: handförmig gelappt." },
+        { "text": "Ungeteiltes Blatt mit abgerundeten Buchten", "target": 3, "feedback": "1b, 3b, 4a: buchtig gelappt." },
+        { "text": "Ungeteiltes, ovales Blatt mit welligem, glattem Rand", "target": 4, "feedback": "1b, 3b, 4b: ganzrandig." }
+      ],
+      "conclusion": "Jeder Schritt schließt die Hälfte der Möglichkeiten aus; ein falsch erkanntes Merkmal führt deshalb zu einem falschen Namen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf einen dichotomen Schlüssel für vier Tiere: Honigbiene, Kreuzspinne, Regenwurm und Weinbergschnecke.",
+        "hints": [
+          "Welches Merkmal trennt Gliederfüßer von den anderen?",
+          "Wie unterscheidest du Insekt und Spinne?"
+        ],
+        "model": "1a Körper mit gegliederten Beinen → 2; 1b ohne Beine → 3. 2a sechs Beine, Körper in Kopf, Brust und Hinterleib → Honigbiene; 2b acht Beine, Körper aus zwei Abschnitten → Kreuzspinne. 3a Körper aus vielen ringförmigen Segmenten, ohne Schale → Regenwurm; 3b Körper ungegliedert, mit Gehäuse → Weinbergschnecke.",
+        "criteria": [
+          "Jeder Schritt enthält zwei sich ausschließende Beschreibungen.",
+          "Ich verwende gut sichtbare Merkmale.",
+          "Der Schlüssel führt zu allen vier Tieren."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Klasse soll mit Apps eine Wiese kartieren. Plane das Vorgehen so, dass die Ergebnisse verlässlich sind und der Naturschutz beachtet wird.",
+        "hints": [
+          "Wie prüfst du App-Vorschläge?",
+          "Was darfst du auf einer Wiese tun und was nicht?"
+        ],
+        "model": "Vorgehen: Feste Probeflächen markieren, jede Art mehrfach und aus mehreren Blickwinkeln fotografieren, Fundort und Datum notieren. App-Vorschläge werden als Hypothese behandelt und mit einem Bestimmungsbuch an beobachteten Merkmalen geprüft; unsichere Funde werden als „Gattung“ oder „nicht sicher bestimmt“ dokumentiert. Zwei Personen bestimmen unabhängig, Abweichungen werden besprochen. Naturschutz: Wege und Flächen nicht zertrampeln, keine geschützten Pflanzen pflücken, Tiere nur kurz beobachten und zurücksetzen, Genehmigung für Schutzgebiete einholen.",
+        "criteria": [
+          "Ich plane eine Überprüfung der App-Vorschläge.",
+          "Ich sichere Ergebnisse durch Dokumentation und unabhängige Bestimmung.",
+          "Ich berücksichtige Naturschutzregeln."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-evolution-mensch",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": ["eA"],
+    "title": "Evolution des Menschen",
+    "period": "B12 LB 3.1 · Evolutionsforschung",
+    "intro": "Fossilien aus Afrika, Höhlen in Europa und alte DNA erzählen, wie sich der Mensch entwickelt und über die Erde verbreitet hat. Die Geschichte ist ein verzweigter Busch, keine Leiter.",
+    "paragraphs": [
+      "Der Mensch gehört zu den Primaten; seine nächsten heute lebenden Verwandten sind Schimpanse und Bonobo, mit denen er einen gemeinsamen Vorfahren vor etwa sechs bis sieben Millionen Jahren teilt. Innerhalb der Primaten entstanden Arten wie bei anderen Tieren durch Isolation: Schimpansen und Bonobos etwa wurden durch den Kongo-Fluss getrennt und entwickelten sich zu zwei Arten.",
+      "Die ältesten Fossilien der menschlichen Linie stammen aus Afrika. Australopithecinen wie „Lucy“ (etwa 3,2 Millionen Jahre) gingen bereits aufrecht, hatten aber ein kleines Gehirn. Frühe Vertreter der Gattung Homo stellten Steinwerkzeuge her; Homo erectus verließ als erste Menschenart Afrika. Zeitweise lebten mehrere Menschenarten gleichzeitig, etwa der Neandertaler in Europa und Westasien.",
+      "Homo sapiens entstand vor etwa 300 000 Jahren in Afrika und breitete sich von dort über die ganze Erde aus (Out-of-Africa-Modell). Alte DNA zeigt, dass sich moderne Menschen dabei mit Neandertalern und Denisova-Menschen vermischten; Menschen außerhalb Afrikas tragen einen kleinen Anteil Neandertaler-DNA. Stammbäume der Homininen sind Hypothesen, die mit jedem Fund überprüft werden."
+    ],
+    "example": "Im Genom heutiger Europäer und Asiaten stammen wenige Prozent aus Neandertalern, bei Menschen aus Afrika südlich der Sahara kaum etwas. Das passt dazu, dass sich Homo sapiens nach dem Verlassen Afrikas im Nahen Osten mit Neandertalern fortpflanzte und die Nachkommen sich weiter ausbreiteten.",
+    "takeaway": "Der Mensch teilt mit Schimpanse und Bonobo einen Vorfahren vor etwa sechs bis sieben Millionen Jahren; die Homininen entstanden in Afrika, mehrere Menschenarten lebten zeitgleich, und Homo sapiens verbreitete sich von Afrika aus und vermischte sich mit Neandertalern.",
+    "sourceIds": ["lehrplan-ea", "humanorigins", "bio13"],
+    "figures": ["b12-evolution-mensch"],
+    "quiz": {
+      "question": "Welche Aussage zur Evolution des Menschen ist fachlich richtig?",
+      "answer": "Mensch und Schimpanse haben einen gemeinsamen Vorfahren; der Mensch stammt nicht vom heutigen Schimpansen ab.",
+      "wrong": [
+        "Der Mensch hat sich aus dem heutigen Schimpansen entwickelt.",
+        "Die Menschenarten folgten in einer geraden Linie nacheinander, nie lebten zwei zur selben Zeit."
+      ],
+      "explanation": "Heutige Arten sind Nachkommen gemeinsamer Vorfahren und haben sich jeweils weiterentwickelt; der Stammbaum der Homininen ist verzweigt mit zeitgleichen Arten."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen der Menschwerdung",
+      "instruction": "Ordne die Ereignisse vom ältesten zum jüngsten.",
+      "categories": ["1", "2", "3", "4", "5"],
+      "entries": [
+        { "text": "Trennung der Linien zu Mensch und Schimpanse", "target": 0, "feedback": "Vor etwa sechs bis sieben Millionen Jahren." },
+        { "text": "Australopithecinen gehen in Afrika aufrecht.", "target": 1, "feedback": "Der aufrechte Gang kam vor dem großen Gehirn." },
+        { "text": "Homo erectus verlässt als erste Menschenart Afrika.", "target": 2, "feedback": "Vor knapp zwei Millionen Jahren." },
+        { "text": "Homo sapiens entsteht in Afrika.", "target": 3, "feedback": "Vor etwa 300 000 Jahren." },
+        { "text": "Homo sapiens breitet sich weltweit aus und vermischt sich mit Neandertalern.", "target": 4, "feedback": "Alte DNA belegt die Vermischung." }
+      ],
+      "conclusion": "Jede Station beruht auf Fossilien, Datierungen und zunehmend auf alter DNA; neue Funde verschieben Daten, aber nicht das Grundmuster."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entstehung von Schimpanse und Bonobo als zwei Arten mit den Evolutionsfaktoren.",
+        "hints": [
+          "Welche Rolle spielt der Kongo-Fluss?",
+          "Was geschah in den getrennten Populationen über viele Generationen?"
+        ],
+        "model": "Eine Ausgangspopulation wurde durch den Kongo-Fluss in zwei Teilpopulationen getrennt, zwischen denen kein Genfluss mehr bestand (geographische Isolation). In beiden entstanden unabhängig Mutationen und neue Allelkombinationen; Selektion durch unterschiedliche Lebensbedingungen und Gendrift veränderten die Genpools verschieden. Im Lauf der Zeit unterschieden sie sich in Körperbau und Sozialverhalten. Heute gelten sie als zwei Arten.",
+        "criteria": [
+          "Ich nenne die geographische Isolation.",
+          "Ich nenne Mutation, Rekombination, Selektion und Drift.",
+          "Ich erkläre die Auseinanderentwicklung der Genpools."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die verbreitete Darstellung der Menschwerdung als Reihe vom gebückten Affen zum aufrechten Menschen.",
+        "hints": [
+          "Was zeigen Fossilien über zeitgleiche Menschenarten?",
+          "Hat Evolution ein Ziel?"
+        ],
+        "model": "Die Bildreihe suggeriert eine lineare, zielgerichtete Entwicklung mit dem heutigen Menschen als Endpunkt. Fossilien zeigen jedoch einen verzweigten Stammbaum mit mehreren gleichzeitig lebenden Arten, von denen viele ausstarben, etwa die Neandertaler. Zudem entstand der aufrechte Gang lange vor dem großen Gehirn, nicht schrittweise zusammen mit allen anderen Merkmalen. Evolution hat kein Ziel; Homo sapiens ist eine von mehreren Linien. Die Darstellung ist daher fachlich irreführend.",
+        "criteria": [
+          "Ich benenne die Linearität als Fehler.",
+          "Ich nenne zeitgleiche Arten als Gegenbeleg.",
+          "Ich lehne die Zielgerichtetheit begründet ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-darwin-lamarck",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["gA", "eA"],
+    "title": "Darwin und Lamarck: Erklärungen im Vergleich",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Warum haben Giraffen lange Hälse? Zwei berühmte Antworten unterscheiden sich grundsätzlich, und nur eine passt zur heutigen Genetik.",
+    "paragraphs": [
+      "Jean-Baptiste de Lamarck erklärte um 1800 den Wandel der Arten mit einem inneren Streben nach Vervollkommnung, dem verstärkten Gebrauch oder Nichtgebrauch von Organen und der Vererbung so erworbener Eigenschaften: Giraffen hätten sich nach Blättern gestreckt und den etwas längeren Hals an ihre Jungen weitergegeben.",
+      "Charles Darwin begründete 1859 seine Theorie mit Beobachtungen: Lebewesen erzeugen mehr Nachkommen, als überleben können; Individuen einer Art unterscheiden sich in erblichen Merkmalen; im Wettbewerb um Ressourcen überleben und vermehren sich die besser angepassten Varianten häufiger (natürliche Selektion). Über viele Generationen verändern sich so die Merkmale einer Population.",
+      "Die Genetik stützt Darwins Kern: Variation entsteht zufällig durch Mutation und Rekombination, nicht gezielt durch Bedürfnisse. Erworbene Veränderungen von Körperzellen, etwa trainierte Muskeln, gelangen nicht in die Keimzellen. Darwins Theorie ist naturwissenschaftlich, weil sie prüfbare Vorhersagen macht; Vorstellungen wie ein planender Schöpfer lassen sich dagegen nicht empirisch prüfen und gehören nicht zur Naturwissenschaft."
+    ],
+    "example": "Darwins Erklärung der Giraffe: In der Ausgangspopulation variierte die Halslänge erblich. In Trockenzeiten erreichten Tiere mit längerem Hals mehr Nahrung, überlebten häufiger und hatten mehr Nachkommen. Der Anteil der Allele für längere Hälse stieg über viele Generationen an.",
+    "takeaway": "Lamarck: Bedürfnis, Gebrauch und Vererbung erworbener Eigenschaften. Darwin: Überproduktion, erbliche Variation, natürliche Selektion. Die Genetik stützt Darwin, weil Variation zufällig entsteht und erworbene Körpermerkmale nicht vererbt werden.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-darwin-lamarck"],
+    "quiz": {
+      "question": "Welcher Befund widerspricht Lamarcks Vorstellung der Vererbung erworbener Eigenschaften?",
+      "answer": "Kinder von Bodybuildern werden nicht mit stärkeren Muskeln geboren als andere Kinder.",
+      "wrong": [
+        "Giraffen mit längeren Hälsen erreichen mehr Blätter.",
+        "In einer Population unterscheiden sich die Individuen in ihrer Halslänge."
+      ],
+      "explanation": "Trainierte Muskeln sind eine Veränderung von Körperzellen; sie ändern nicht die DNA der Keimzellen und werden daher nicht vererbt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Darwin oder Lamarck?",
+      "instruction": "Ordne jede Aussage der passenden Erklärung zu.",
+      "categories": ["Darwin", "Lamarck"],
+      "entries": [
+        { "text": "Organe, die viel gebraucht werden, wachsen und werden weitervererbt.", "target": 1, "feedback": "Gebrauch und Vererbung erworbener Eigenschaften." },
+        { "text": "Es werden mehr Nachkommen erzeugt, als überleben können.", "target": 0, "feedback": "Überproduktion ist eine Grundbeobachtung Darwins." },
+        { "text": "Lebewesen streben von sich aus nach Vervollkommnung.", "target": 1, "feedback": "Ein innerer Trieb als Ursache des Wandels." },
+        { "text": "Individuen variieren erblich, und die besser angepassten vermehren sich stärker.", "target": 0, "feedback": "Variation und natürliche Selektion." },
+        { "text": "Höhlentiere verloren ihre Augen, weil sie sie nicht benutzten.", "target": 1, "feedback": "Nichtgebrauch als Ursache ist lamarckistisch." }
+      ],
+      "conclusion": "Darwins Erklärung kommt ohne Ziel und Bedürfnis aus; die Genetik liefert die Quelle der Variation, die Darwin noch nicht kannte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entstehung blinder Höhlenfische einmal nach Lamarck und einmal nach Darwin und begründe, welche Erklärung mit der Genetik vereinbar ist.",
+        "hints": [
+          "Was sagt Lamarck über Nichtgebrauch?",
+          "Welcher Nachteil oder Vorteil könnte Augen in völliger Dunkelheit betreffen?"
+        ],
+        "model": "Lamarck: Die Fische benutzten im Dunkeln ihre Augen nicht, die Augen verkümmerten und dieser Zustand wurde vererbt. Darwin: In der Höhlenpopulation traten erblich Varianten mit kleineren Augen auf; in Dunkelheit hatten Augen keinen Nutzen, kosteten aber Energie und waren verletzlich, sodass Fische mit reduzierten Augen eher überlebten und sich vermehrten, und Mutationen, die Augen schädigen, nicht mehr aussortiert wurden. Mit der Genetik vereinbar ist Darwins Erklärung, weil erworbene Veränderungen nicht in die Keimbahn gelangen.",
+        "criteria": [
+          "Ich gebe beide Erklärungen korrekt wieder.",
+          "Ich begründe die Selektion ohne Zielformulierung.",
+          "Ich beziehe mich auf die fehlende Vererbung erworbener Eigenschaften."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Text behauptet, die Komplexität des Auges beweise einen intelligenten Planer. Prüfe, ob dies eine naturwissenschaftliche Erklärung ist, und stelle eine evolutionsbiologische Erklärung dagegen.",
+        "hints": [
+          "Ist die Behauptung prüfbar oder widerlegbar?",
+          "Welche Zwischenstufen von Lichtsinnesorganen gibt es bei heutigen Tieren?"
+        ],
+        "model": "Die Behauptung ist nicht falsifizierbar: Jeder Befund ließe sich als Absicht eines Planers deuten, eine Beobachtung, die ihr widerspricht, ist nicht denkbar. Sie ist daher keine naturwissenschaftliche Erklärung. Evolutionsbiologisch zeigen heutige Tiere eine Reihe von Lichtsinnesorganen vom lichtempfindlichen Fleck über den Becher bis zum Linsenauge; jede Stufe brachte gegenüber der vorherigen einen Vorteil und konnte durch Mutation, Rekombination und Selektion schrittweise entstehen. Diese Erklärung macht prüfbare Vorhersagen, etwa zu Genen der Augenentwicklung.",
+        "criteria": [
+          "Ich wende das Kriterium der Falsifizierbarkeit an.",
+          "Ich gebe eine schrittweise evolutionäre Erklärung.",
+          "Ich nenne eine prüfbare Vorhersage."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-evolutionsfaktoren",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["gA", "eA"],
+    "title": "Synthetische Evolutionstheorie: Evolutionsfaktoren",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Evolution ist messbar: als Veränderung der Allelhäufigkeiten in einer Population. Mehrere Faktoren treiben sie an, gerichtete wie zufällige.",
+    "paragraphs": [
+      "Die synthetische Evolutionstheorie verbindet Darwins Selektion mit Genetik und Populationsbiologie. Eine Population ist eine Fortpflanzungsgemeinschaft einer Art in einem Gebiet; die Gesamtheit ihrer Allele ist der Genpool. Evolution bedeutet, dass sich die Allelhäufigkeiten im Genpool über Generationen ändern.",
+      "Mutationen schaffen neue Allele, Rekombination kombiniert sie in jeder Generation neu; zusammen erzeugen sie Variation. Natürliche Selektion verändert die Allelhäufigkeiten gerichtet: Individuen mit höherer Fitness, also mehr fortpflanzungsfähigen Nachkommen, geben ihre Allele häufiger weiter. Fitness bedeutet Fortpflanzungserfolg, nicht Stärke.",
+      "Alleldrift (Gendrift) verändert Allelhäufigkeiten zufällig, weil in jeder Generation nur eine Stichprobe der Allele weitergegeben wird. In kleinen Populationen wirkt sie stark: Allele können ohne Selektionsvorteil häufig werden oder verloren gehen. Beim Gründereffekt besiedeln wenige Individuen ein neues Gebiet, beim Flaschenhalseffekt überleben nach einer Katastrophe nur wenige; beide Male ist der neue Genpool ärmer und zufällig zusammengesetzt."
+    ],
+    "example": "Nördliche See-Elefanten wurden im 19. Jahrhundert bis auf wenige Dutzend Tiere bejagt. Heute gibt es wieder sehr viele Tiere, doch ihre genetische Vielfalt ist außergewöhnlich gering: Der Flaschenhals hat zufällig nur wenige Allele übrig gelassen.",
+    "takeaway": "Evolution ist die Änderung der Allelhäufigkeiten im Genpool. Mutation und Rekombination erzeugen Variation, Selektion verändert die Häufigkeiten nach Fitness (Fortpflanzungserfolg), Alleldrift zufällig und besonders stark in kleinen Populationen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bfn-vielfalt"],
+    "figures": ["b12-evolutionsfaktoren"],
+    "quiz": {
+      "question": "Was bedeutet Fitness in der Evolutionsbiologie?",
+      "answer": "Den relativen Fortpflanzungserfolg eines Individuums, also wie viele seiner Allele in die nächste Generation gelangen",
+      "wrong": [
+        "Die körperliche Kraft und Ausdauer eines Individuums",
+        "Die Lebensdauer eines Individuums unabhängig von seinen Nachkommen"
+      ],
+      "explanation": "Ein starkes, langlebiges Tier ohne Nachkommen hat die Fitness null; entscheidend ist der Beitrag zum Genpool der nächsten Generation."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Evolutionsfaktor wirkt?",
+      "instruction": "Ordne jeden Fall dem hauptsächlich wirkenden Faktor zu.",
+      "categories": ["Mutation", "Rekombination", "Selektion", "Alleldrift"],
+      "entries": [
+        { "text": "Ein Basenaustausch erzeugt ein neues Allel für Insektizidresistenz.", "target": 0, "feedback": "Neue Allele entstehen durch Mutation." },
+        { "text": "Nach Insektizideinsatz überleben vor allem resistente Mücken.", "target": 2, "feedback": "Die Umwelt begünstigt bestimmte Varianten." },
+        { "text": "Fünf Vögel besiedeln eine Insel; ein seltenes Allel ist zufällig bei drei von ihnen vorhanden.", "target": 3, "feedback": "Gründereffekt: zufällige Stichprobe des Genpools." },
+        { "text": "Geschwister haben trotz gleicher Eltern verschiedene Allelkombinationen.", "target": 1, "feedback": "Meiose und Befruchtung kombinieren neu." },
+        { "text": "Ein Sturm tötet zufällig die Hälfte einer kleinen Käferpopulation.", "target": 3, "feedback": "Wer überlebt, hängt nicht von Allelen ab: Drift." }
+      ],
+      "conclusion": "Selektion ist der einzige gerichtete Faktor; Mutation, Rekombination und Drift wirken ungerichtet."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In einer Population von 500 Tieren liegt ein Allel a mit 10 % Häufigkeit vor. Nach einem Hochwasser überleben zufällig 20 Tiere, von denen 8 Allele a tragen (von 40 Allelen insgesamt). Berechne die neue Allelhäufigkeit und benenne den Vorgang.",
+        "hints": [
+          "Allelhäufigkeit = Zahl der Allele a durch alle Allele.",
+          "Hing das Überleben vom Allel ab?"
+        ],
+        "model": "Neue Häufigkeit von a: 8 / 40 = 20 %. Sie hat sich verdoppelt, obwohl das Allel keinen Vorteil brachte, denn das Überleben war zufällig. Es handelt sich um Alleldrift in Form eines Flaschenhalseffekts. Der neue, kleine Genpool ist zufällig zusammengesetzt und wahrscheinlich ärmer an seltenen Allelen.",
+        "criteria": [
+          "Ich berechne 20 % richtig.",
+          "Ich erkenne Zufall statt Selektion.",
+          "Ich benenne den Flaschenhalseffekt als Form der Drift."
+        ]
+      },
+      "2": {
+        "prompt": "Bei den Amischen in Pennsylvania ist eine sonst sehr seltene Erbkrankheit mit Kleinwuchs und zusätzlichen Fingern relativ häufig. Erkläre den Befund mit den Evolutionsfaktoren.",
+        "hints": [
+          "Wie entstand die Gemeinschaft und wie groß war sie anfangs?",
+          "Heiraten Mitglieder meist innerhalb der Gemeinschaft?"
+        ],
+        "model": "Die Gemeinschaft geht auf eine kleine Zahl von Einwanderern zurück. Trug einer von ihnen zufällig das seltene Allel, war es im Genpool der Gründer viel häufiger als in der Ausgangsbevölkerung (Gründereffekt). Weil die Mitglieder überwiegend untereinander heiraten, bleibt die Population genetisch isoliert, und Drift konnte die Häufigkeit weiter verändern. Dadurch treffen häufiger zwei Überträger aufeinander, und die rezessive Krankheit tritt auf. Selektion begünstigt das Allel nicht; seine Häufigkeit ist eine Folge des Zufalls.",
+        "criteria": [
+          "Ich erkläre den Gründereffekt.",
+          "Ich nenne Isolation und Drift.",
+          "Ich grenze das von Selektion ab."
+        ]
+      }
+    },
+    "lab": "drift"
+  },
+  {
+    "id": "b12-selektionsformen",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["gA", "eA"],
+    "title": "Selektionsformen: stabilisierend, transformierend, disruptiv",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Selektion kann eine Population stabil halten, sie in eine Richtung schieben oder sie spalten. Die Form zeigt sich in der Verteilung eines Merkmals.",
+    "paragraphs": [
+      "Stabilisierende Selektion begünstigt Individuen mit mittleren Merkmalswerten und benachteiligt beide Extreme. Die Verteilung wird schmaler, der Mittelwert bleibt gleich. Sie wirkt in gleichbleibender Umwelt, etwa beim Geburtsgewicht: Sehr leichte und sehr schwere Neugeborene hatten ohne medizinische Versorgung geringere Überlebenschancen.",
+      "Transformierende (gerichtete) Selektion begünstigt ein Extrem; der Mittelwert verschiebt sich über Generationen. Sie wirkt, wenn sich die Umwelt ändert: Als Ruß in Industriegebieten Baumrinden schwärzte, wurden dunkle Birkenspanner seltener von Vögeln entdeckt, und ihr Anteil stieg; mit sauberer Luft kehrte sich der Trend um. Auch Antibiotikaresistenz entsteht so.",
+      "Disruptive Selektion begünstigt beide Extreme gegenüber der Mitte; die Verteilung spaltet sich in zwei Gipfel. Sie wirkt, wenn zwei verschiedene Ressourcen genutzt werden, etwa bei afrikanischen Finken mit großen Schnäbeln für harte und kleinen für weiche Samen. Neben Umweltfaktoren wirken auch Artgenossen als Selektionsfaktor, zum Beispiel bei der sexuellen Selektion."
+    ],
+    "example": "In einer Finkenpopulation messen Forschende vor und nach einer Dürre die Schnabelhöhe. Nur harte, große Samen sind übrig geblieben; die Überlebenden haben im Mittel deutlich höhere Schnäbel, und ihre Nachkommen auch. Das ist transformierende Selektion, die in wenigen Generationen messbar ist.",
+    "takeaway": "Stabilisierende Selektion begünstigt die Mitte (Verteilung schmaler), transformierende ein Extrem (Mittelwert verschiebt sich), disruptive beide Extreme (Verteilung spaltet sich); die Form hängt von der Umwelt und ihrer Veränderung ab.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-selektionsformen"],
+    "quiz": {
+      "question": "Welche Selektionsform liegt vor, wenn sich die Verteilung eines Merkmals über Generationen in zwei Gipfel aufspaltet?",
+      "answer": "Disruptive Selektion",
+      "wrong": ["Stabilisierende Selektion", "Transformierende Selektion"],
+      "explanation": "Disruptive Selektion benachteiligt die Mitte und begünstigt beide Extreme; so entstehen zwei Häufigkeitsgipfel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Selektionsform erkennen",
+      "instruction": "Ordne jedes Beispiel der passenden Selektionsform zu.",
+      "categories": ["stabilisierend", "transformierend", "disruptiv"],
+      "entries": [
+        { "text": "Mittelgroße Gelege haben die meisten überlebenden Jungvögel.", "target": 0, "feedback": "Zu kleine und zu große Gelege sind benachteiligt." },
+        { "text": "Unter Antibiotikaeinsatz steigt der Anteil resistenter Bakterien.", "target": 1, "feedback": "Ein Extrem wird begünstigt, der Mittelwert verschiebt sich." },
+        { "text": "Lachse: Große Männchen kämpfen, kleine schleichen sich ein; mittelgroße sind benachteiligt.", "target": 2, "feedback": "Zwei erfolgreiche Strategien an den Enden der Verteilung." },
+        { "text": "Nach der Luftreinhaltung nimmt der Anteil heller Birkenspanner wieder zu.", "target": 1, "feedback": "Die veränderte Umwelt begünstigt nun das andere Extrem." },
+        { "text": "Die Flügellänge von Sperlingen bleibt über Jahrzehnte nahezu gleich, Extreme sterben bei Stürmen häufiger.", "target": 0, "feedback": "Die Mitte ist begünstigt." }
+      ],
+      "conclusion": "Dieselbe Population kann je nach Umwelt nacheinander verschiedene Selektionsformen erfahren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere in Worten die Häufigkeitsverteilung der Körpergröße einer Population vor und nach stabilisierender, transformierender und disruptiver Selektion.",
+        "hints": [
+          "Was passiert mit Mittelwert und Breite der Kurve?",
+          "Wie viele Gipfel hat die Kurve danach?"
+        ],
+        "model": "Vorher: eine glockenförmige Verteilung mit einem Gipfel. Nach stabilisierender Selektion: gleicher Mittelwert, schmalere und höhere Glocke. Nach transformierender Selektion: Die Glocke ist zu größeren (oder kleineren) Werten verschoben. Nach disruptiver Selektion: Die Mitte wird seltener, es entstehen zwei Gipfel an den Rändern.",
+        "criteria": [
+          "Ich beschreibe die Ausgangsverteilung.",
+          "Ich beschreibe alle drei Veränderungen korrekt.",
+          "Ich verwende Mittelwert, Breite und Gipfelzahl."
+        ]
+      },
+      "2": {
+        "prompt": "Das Geburtsgewicht beim Menschen unterlag früher stabilisierender Selektion. Erkläre, wie moderne Medizin die Selektion verändert, und beurteile, ob man deshalb von einem Ende der menschlichen Evolution sprechen kann.",
+        "hints": [
+          "Was geschieht mit den Überlebenschancen sehr leichter und sehr schwerer Babys?",
+          "Welche Evolutionsfaktoren wirken weiterhin?"
+        ],
+        "model": "Durch Kaiserschnitt und Frühgeborenenmedizin überleben heute auch sehr leichte und sehr schwere Neugeborene; der Selektionsdruck auf das Geburtsgewicht wird schwächer, die stabilisierende Selektion lässt nach. Von einem Ende der Evolution kann man trotzdem nicht sprechen: Mutationen, Rekombination und Drift wirken weiter, und Selektion besteht etwa durch Krankheitserreger, Ernährung oder unterschiedliche Kinderzahlen fort. Die Evolution des Menschen verändert ihre Richtung, sie hört nicht auf.",
+        "criteria": [
+          "Ich erkläre die Abschwächung der stabilisierenden Selektion.",
+          "Ich nenne weiterhin wirkende Evolutionsfaktoren.",
+          "Ich komme zu einem begründeten Urteil."
+        ]
+      }
+    },
+    "lab": "selektion"
+  },
+  {
+    "id": "b12-artbildung",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["gA", "eA"],
+    "title": "Artbildung durch Isolation",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Wann wird aus einer Population eine neue Art? Wenn kein Genfluss mehr möglich ist. Flüsse, Gebirge und sogar Wirtspflanzen können die Trennung auslösen.",
+    "paragraphs": [
+      "Nach dem populationsgenetischen (biologischen) Artbegriff bilden Individuen eine Art, wenn sie sich unter natürlichen Bedingungen miteinander fortpflanzen und fruchtbare Nachkommen haben; gegenüber anderen Arten sind sie reproduktiv isoliert. Isolationsmechanismen verhindern die Paarung (präzygotisch: andere Paarungszeit, anderes Balzverhalten, anderer Lebensraum, unpassende Geschlechtsorgane) oder führen zu unfruchtbaren Hybriden (postzygotisch, wie beim Maultier).",
+      "Bei der geographischen (allopatrischen) Artbildung trennt eine Barriere wie ein Meer oder ein Gebirge eine Population. In den Teilpopulationen wirken Mutation, Rekombination, Selektion und Drift unabhängig; die Genpools entwickeln sich auseinander. Treffen sich die Populationen später wieder, können sie sich nicht mehr fruchtbar kreuzen: Reproduktive Isolation ist entstanden.",
+      "Bei der ökologischen Artbildung im selben Gebiet nutzen Teile einer Population verschiedene Ressourcen oder Lebensräume, paaren sich bevorzugt untereinander und trennen sich so genetisch. Der Artbegriff hat Grenzen: Er ist auf Fossilien und Organismen ohne geschlechtliche Fortpflanzung nicht anwendbar, und manche Arten bilden fruchtbare Hybride."
+    ],
+    "example": "Die Apfelfliege legte ihre Eier ursprünglich in Weißdornfrüchte. Seit Äpfel in Nordamerika angebaut werden, gibt es eine Teilpopulation auf Äpfeln. Weil sich die Fliegen auf ihrer Wirtspflanze paaren und Äpfel früher reifen, paaren sich die beiden Gruppen kaum noch miteinander; ihre Genpools unterscheiden sich bereits messbar.",
+    "takeaway": "Arten sind reproduktiv isolierte Fortpflanzungsgemeinschaften; geographische Isolation (allopatrisch) oder ökologische Isolation unterbricht den Genfluss, und unabhängige Evolution der Genpools führt zu Isolationsmechanismen und neuen Arten.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bfn-vielfalt"],
+    "figures": ["b12-artbildung"],
+    "quiz": {
+      "question": "Pferd und Esel können das Maultier zeugen. Warum gelten sie trotzdem als zwei Arten?",
+      "answer": "Das Maultier ist unfruchtbar; zwischen den Genpools findet kein Genfluss statt.",
+      "wrong": [
+        "Sie sehen verschieden aus und gehören deshalb nach jedem Artbegriff zu verschiedenen Arten.",
+        "Pferd und Esel können sich gar nicht paaren."
+      ],
+      "explanation": "Der biologische Artbegriff verlangt fruchtbare Nachkommen; die Unfruchtbarkeit des Hybriden ist eine postzygotische Isolation."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Isolationsmechanismen zuordnen",
+      "instruction": "Ordne jedes Beispiel dem Isolationstyp zu.",
+      "categories": ["zeitliche Isolation", "ethologische Isolation", "ökologische Isolation", "postzygotische Isolation"],
+      "entries": [
+        { "text": "Zwei Froscharten laichen im März bzw. im Mai.", "target": 0, "feedback": "Verschiedene Paarungszeiten verhindern Kontakt." },
+        { "text": "Weibchen reagieren nur auf den Gesang der eigenen Art.", "target": 1, "feedback": "Balzsignale wirken als Schranke." },
+        { "text": "Eine Fliegengruppe paart sich auf Äpfeln, die andere auf Weißdorn.", "target": 2, "feedback": "Unterschiedliche Lebensräume trennen die Partner." },
+        { "text": "Hybride zweier Arten sind lebensfähig, aber unfruchtbar.", "target": 3, "feedback": "Die Isolation wirkt nach der Befruchtung." },
+        { "text": "Fitis und Zilpzalp singen unterschiedlich und paaren sich nicht miteinander.", "target": 1, "feedback": "Gesang als Arterkennungssignal." }
+      ],
+      "conclusion": "Präzygotische Mechanismen sparen Ressourcen, weil keine unfruchtbaren Nachkommen entstehen; Selektion verstärkt sie oft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entstehung zweier Antilopenziesel-Arten (kleine Erdhörnchen) am Nord- und Südrand des Grand Canyon nach dem Modell der geographischen Artbildung.",
+        "hints": [
+          "Welche Rolle spielt der Canyon für den Genfluss?",
+          "Was geschieht in den getrennten Populationen?"
+        ],
+        "model": "Eine Ausgangspopulation wurde durch den immer tieferen Canyon in zwei Teilpopulationen getrennt, zwischen denen kein Genfluss mehr bestand. In beiden entstanden unabhängig Mutationen und Rekombinationen; unterschiedliche Lebensbedingungen führten zu unterschiedlicher Selektion, und Drift veränderte die Genpools zufällig. Über viele Generationen wurden die Unterschiede so groß, dass sich die Tiere bei Kontakt nicht mehr fruchtbar paaren würden. Aus einer Art sind zwei entstanden.",
+        "criteria": [
+          "Ich nenne die geographische Trennung als Auslöser.",
+          "Ich nenne die Evolutionsfaktoren in den Teilpopulationen.",
+          "Ich erkläre das Entstehen reproduktiver Isolation."
+        ]
+      },
+      "2": {
+        "prompt": "Paläontologen beschreiben zwei Fossilformen als verschiedene Arten. Beurteile, welcher Artbegriff hier angewendet wird und welche Probleme dabei bestehen.",
+        "hints": [
+          "Kann man bei Fossilien prüfen, ob sie sich fortgepflanzt haben?",
+          "Welche Merkmale sind an Fossilien erhalten?"
+        ],
+        "model": "Bei Fossilien kann man die Fortpflanzungsgemeinschaft nicht prüfen, daher wird der morphologische Artbegriff angewendet: Die Formen unterscheiden sich in erhaltenen Merkmalen wie Knochen oder Schalen. Probleme: Männchen und Weibchen, Jungtiere und Alttiere oder Varianten einer Art können als verschiedene Arten fehlgedeutet werden; umgekehrt können Zwillingsarten unentdeckt bleiben. Außerdem verändern sich Linien allmählich, sodass Grenzen zwischen Arten in einer Zeitfolge willkürlich gezogen werden. Fossilarten sind deshalb Hypothesen mit begrenzter Aussagekraft.",
+        "criteria": [
+          "Ich erkenne den morphologischen Artbegriff.",
+          "Ich nenne mindestens zwei Probleme.",
+          "Ich beurteile die Aussagekraft begründet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-koevolution",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["gA", "eA"],
+    "title": "Koevolution: wechselseitige Angepasstheit",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Eine Orchidee mit 30 Zentimeter langem Sporn ließ Darwin einen Falter mit ebenso langem Rüssel vorhersagen. Jahrzehnte später wurde er entdeckt.",
+    "paragraphs": [
+      "Koevolution ist die wechselseitige evolutionäre Anpassung zweier Arten, die eng miteinander interagieren. Jede Art wirkt als Selektionsfaktor für die andere; eine Veränderung der einen verändert den Selektionsdruck auf die andere. Über viele Generationen entstehen so aufeinander abgestimmte Merkmale.",
+      "Bei mutualistischer Koevolution profitieren beide Partner. Blüten und Bestäuber sind ein klassisches Beispiel: Die Orchidee Angraecum sesquipedale bietet Nektar am Ende eines sehr langen Sporns. Nur ein Schwärmer mit ebenso langem Rüssel erreicht ihn und überträgt dabei Pollen. Längere Sporne erhöhen den Bestäubungserfolg, längere Rüssel den Nahrungserfolg.",
+      "Bei antagonistischer Koevolution hat ein Partner Nachteile, etwa Beute und Räuber oder Wirt und Parasit. Es entsteht ein evolutionäres Wettrüsten: Der Kuckuck legt Eier, die denen seiner Wirtsvögel ähneln; Wirte, die fremde Eier erkennen und hinauswerfen, haben mehr eigene Junge, wodurch Kuckuckseier mit noch besserer Nachahmung begünstigt werden."
+    ],
+    "example": "Rauhäutige Gelbbauchmolche speichern das starke Gift Tetrodotoxin in der Haut. Strumpfbandnattern, die sie fressen, sind in denselben Gebieten resistent gegen das Gift; wo die Molche besonders giftig sind, sind auch die Nattern besonders resistent. Dieses geographische Muster passt zu einem Wettrüsten zwischen Beute und Räuber.",
+    "takeaway": "Koevolution ist wechselseitige Anpassung interagierender Arten, die sich gegenseitig als Selektionsfaktor beeinflussen: mutualistisch zum Vorteil beider (Blüte und Bestäuber), antagonistisch als Wettrüsten (Räuber und Beute, Wirt und Parasit).",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bfn-vielfalt"],
+    "figures": ["b12-koevolution"],
+    "quiz": {
+      "question": "Welches Beispiel beschreibt antagonistische Koevolution?",
+      "answer": "Wirtsvögel erkennen Kuckuckseier immer besser, und Kuckuckseier ähneln den Wirtseiern immer genauer.",
+      "wrong": [
+        "Eine Blüte bietet Nektar, ein Insekt überträgt dafür Pollen.",
+        "Zwei Vogelarten nutzen zufällig dieselben Nistplätze, ohne einander zu beeinflussen."
+      ],
+      "explanation": "Antagonistisch heißt: Ein Partner wird geschädigt, beide passen sich im Wettrüsten wechselseitig an. Blüte und Bestäuber sind ein mutualistisches Beispiel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mutualistisch oder antagonistisch?",
+      "instruction": "Ordne die Beziehungen zu.",
+      "categories": ["mutualistisch", "antagonistisch"],
+      "entries": [
+        { "text": "Orchidee mit langem Sporn und Schwärmer mit langem Rüssel", "target": 0, "feedback": "Nektar gegen Bestäubung: beide profitieren." },
+        { "text": "Giftiger Molch und resistente Schlange", "target": 1, "feedback": "Räuber und Beute im Wettrüsten." },
+        { "text": "Akazien bieten Ameisen Nahrung und Wohnraum, Ameisen vertreiben Pflanzenfresser.", "target": 0, "feedback": "Gegenseitiger Nutzen." },
+        { "text": "Kuckuck und Teichrohrsänger", "target": 1, "feedback": "Ein Brutparasit schädigt seinen Wirt." },
+        { "text": "Malariaerreger und menschliches Immunsystem", "target": 1, "feedback": "Parasit und Wirt beeinflussen sich wechselseitig." }
+      ],
+      "conclusion": "Koevolution erklärt viele erstaunlich genaue Passungen zwischen Arten, ohne ein Ziel oder einen Plan anzunehmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entstehung des langen Sporns der Orchidee und des langen Rüssels des Schwärmers als Koevolution, ohne finale Begründungen zu verwenden.",
+        "hints": [
+          "Welche Blüten wurden bei einem gegebenen Rüssel besser bestäubt?",
+          "Welche Falter bekamen bei einem gegebenen Sporn mehr Nektar?"
+        ],
+        "model": "In der Orchideenpopulation variierte die Spornlänge erblich. War der Sporn länger als der Rüssel, musste der Falter tief eindringen und streifte dabei Pollen ab; diese Blüten wurden besser bestäubt und hatten mehr Samen. In der Falterpopulation variierte die Rüssellänge; Falter mit längerem Rüssel erreichten mehr Nektar, überlebten besser und hatten mehr Nachkommen. Jede Verlängerung auf der einen Seite verschob den Selektionsdruck auf der anderen; über viele Generationen wurden beide Merkmale länger.",
+        "criteria": [
+          "Ich gehe von erblicher Variation in beiden Populationen aus.",
+          "Ich erkläre den wechselseitigen Selektionsdruck.",
+          "Ich verwende keine Zielformulierung."
+        ]
+      },
+      "2": {
+        "prompt": "In Regionen, in denen der Kuckuck neu auftaucht, werfen Wirtsvögel fremde Eier kaum hinaus; in Regionen mit langer Kuckucksgeschichte tun sie es häufig. Deute diesen Befund.",
+        "hints": [
+          "Wie lange konnte Selektion in den beiden Regionen wirken?",
+          "Welche Folge hat das Hinauswerfen für den Kuckuck?"
+        ],
+        "model": "In Regionen mit langer Kuckucksgeschichte wirkte über viele Generationen Selektion auf die Wirtsvögel: Paare, die fremde Eier erkannten, zogen mehr eigene Junge groß, deshalb wurde das Erkennungsverhalten häufig. In neu besiedelten Regionen hatte diese Selektion noch keine Zeit zu wirken. Der Befund stützt, dass die Abwehr eine koevolutive Antwort auf den Brutparasiten ist; zugleich erhöht sie den Selektionsdruck auf den Kuckuck, die Eier noch genauer nachzuahmen.",
+        "criteria": [
+          "Ich erkläre den Unterschied über die Dauer der Selektion.",
+          "Ich ordne den Befund der antagonistischen Koevolution zu.",
+          "Ich nenne die Rückwirkung auf den Kuckuck."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-kulturelle-evolution",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["eA"],
+    "title": "Soziale und kulturelle Evolution des Menschen",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Kein Mensch erfindet das Feuer, das Rad und die Schrift neu. Weil wir Wissen weitergeben, verändert sich unser Verhalten schneller, als Gene es je könnten.",
+    "paragraphs": [
+      "Kulturelle Evolution ist die Veränderung erlernter Verhaltensweisen und Informationen, die durch Lernen von anderen weitergegeben werden. Traditionen gibt es auch bei Tieren: Schimpansengruppen nutzen unterschiedliche Werkzeuge zum Termitenangeln oder Nüsseknacken, und junge Tiere lernen sie von älteren.",
+      "Beim Menschen ermöglicht vor allem die Sprache eine genaue Weitergabe: Erfahrungen, Werkzeugtechniken und Regeln gelangen an Gruppenmitglieder und an die nächste Generation. Mit Schrift und später digitalen Speichern wird Information auch unabhängig vom einzelnen Menschen gespeichert. Wissen sammelt sich so über Generationen an.",
+      "Kulturelle Evolution verläuft anders als biologische: Erworbenes Wissen wird weitergegeben, auch an Nicht-Verwandte, und Veränderungen können sich innerhalb einer Generation ausbreiten. Daraus ergeben sich Selektionsvorteile: Kleidung, Feuer und Boote erlaubten dem Menschen, sehr verschiedene Lebensräume zu besiedeln, ohne dass sich sein Körper genetisch anpassen musste. Das erklärt seine weltweite Verbreitung."
+    ],
+    "example": "Inuit lebten in der Arktis lange vor dem Zeitalter moderner Technik mit Kajaks, Harpunen, Pelzkleidung und Iglus. Diese Techniken erlernte jede Generation von der vorherigen und verbesserte sie. Biologisch unterscheiden sich Inuit nur wenig von Menschen in den Tropen; ihre Angepasstheit an die Kälte ist überwiegend kulturell.",
+    "takeaway": "Kulturelle Evolution gibt erlerntes Verhalten und Wissen über Sprache, Traditionen und Informationsspeicher weiter, auch an Nicht-Verwandte und innerhalb einer Generation; sie ist viel schneller als biologische Evolution und erklärt die weltweite Verbreitung des Menschen.",
+    "sourceIds": ["lehrplan-ea", "humanorigins", "bio13"],
+    "figures": ["b12-kulturelle-evolution"],
+    "quiz": {
+      "question": "Warum verläuft kulturelle Evolution meist schneller als biologische?",
+      "answer": "Erworbenes Wissen kann sofort an viele andere weitergegeben werden, ohne auf neue Generationen und Mutationen zu warten.",
+      "wrong": [
+        "Kulturelle Merkmale werden in den Genen gespeichert und schneller vererbt.",
+        "Bei der kulturellen Evolution gibt es keine Selektion."
+      ],
+      "explanation": "Kulturelle Information wird durch Lernen übertragen, auch horizontal zwischen Zeitgenossen; Gene nur von Eltern an Nachkommen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Biologisch oder kulturell?",
+      "instruction": "Ordne zu, ob die Weitergabe biologisch (genetisch) oder kulturell erfolgt.",
+      "categories": ["biologische Evolution", "kulturelle Evolution"],
+      "entries": [
+        { "text": "Eine Gruppe Schimpansen knackt Nüsse mit Steinen, eine benachbarte nicht.", "target": 1, "feedback": "Eine erlernte, gruppenspezifische Tradition." },
+        { "text": "Menschen in Hochgebirgsregionen haben Allele, die bei Sauerstoffmangel helfen.", "target": 0, "feedback": "Eine genetische Angepasstheit durch Selektion." },
+        { "text": "Eine neue Anbaumethode verbreitet sich in wenigen Jahren über einen Kontinent.", "target": 1, "feedback": "Wissen breitet sich horizontal aus." },
+        { "text": "Kinder lernen von Erwachsenen, Werkzeuge herzustellen.", "target": 1, "feedback": "Weitergabe durch Lernen." },
+        { "text": "Die Häufigkeit eines Resistenz-Allels gegen Malaria steigt über Generationen.", "target": 0, "feedback": "Änderung der Allelhäufigkeit im Genpool." }
+      ],
+      "conclusion": "Beide Evolutionsformen greifen ineinander: Kultur kann neue Selektionsbedingungen für Gene schaffen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche biologische und kulturelle Evolution nach Informationsträger, Weg der Weitergabe und Geschwindigkeit.",
+        "hints": [
+          "Wo ist die Information jeweils gespeichert?",
+          "Wer gibt sie an wen weiter?"
+        ],
+        "model": "Biologische Evolution: Information in Genen (DNA); Weitergabe nur von Eltern an Nachkommen bei der Fortpflanzung; Veränderung über Mutation, Rekombination, Selektion und Drift, langsam über viele Generationen. Kulturelle Evolution: Information in Gehirnen, Sprache, Schrift und Speichern; Weitergabe durch Lernen, auch an Nicht-Verwandte und Zeitgenossen; erworbenes Wissen wird weitergegeben, Veränderungen können sich in wenigen Jahren ausbreiten.",
+        "criteria": [
+          "Ich nenne für beide den Informationsträger.",
+          "Ich unterscheide die Wege der Weitergabe.",
+          "Ich vergleiche die Geschwindigkeit begründet."
+        ]
+      },
+      "2": {
+        "prompt": "Leite ab, warum die Fähigkeit zur Sprache für frühe Menschen einen Selektionsvorteil bedeutet haben könnte, und erkläre, wie sie zur Besiedlung neuer Lebensräume beitrug.",
+        "hints": [
+          "Was kann eine Gruppe mit Sprache besser als ohne?",
+          "Welche Kenntnisse braucht man in einem fremden Lebensraum?"
+        ],
+        "model": "Mit Sprache konnten Gruppenmitglieder Jagd und Sammeln planen, vor Gefahren warnen, Fundorte von Wasser und Nahrung mitteilen und komplexe Werkzeugtechniken genau weitergeben. Gruppen mit besserer Verständigung überlebten und vermehrten sich wahrscheinlich erfolgreicher; Individuen mit besseren sprachlichen Fähigkeiten hatten innerhalb der Gruppe Vorteile. In neuen Lebensräumen konnte Wissen über Kleidung, Feuer, Unterkünfte und essbare Pflanzen schnell verbreitet und verbessert werden, sodass Menschen sich kulturell statt genetisch anpassten und so alle Kontinente besiedeln konnten.",
+        "criteria": [
+          "Ich nenne konkrete Vorteile der Sprache für die Gruppe.",
+          "Ich verknüpfe sie mit Fortpflanzungserfolg.",
+          "Ich erkläre die Besiedlung über kulturelle Anpassung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-mensch-eingriff-evolution",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": ["eA"],
+    "title": "Der Mensch verändert Umwelt und Evolution",
+    "period": "B12 LB 3.2 · Mechanismen der Evolution",
+    "intro": "Der Mensch passt sich nicht nur an seine Umwelt an, er passt die Umwelt an sich an. Das verändert auch die Evolution anderer Arten und seine eigene.",
+    "paragraphs": [
+      "Durch Rodung, Ackerbau und Viehzucht gestaltet der Mensch seine Umwelt aktiv nach seinen Bedürfnissen. Damit setzt er neue Selektionsbedingungen: für Wildtiere, für Kulturpflanzen und Haustiere und für sich selbst. Ein Beispiel für Koevolution beim Menschen ist die Laktasepersistenz, die sich in Gruppen mit Milchviehhaltung ausbreitete, während das Rind zugleich auf hohe Milchleistung gezüchtet wurde.",
+      "Züchtung ist künstliche Selektion: Der Mensch wählt gezielt Individuen mit gewünschten Merkmalen zur Fortpflanzung aus. Anders als die natürliche Selektion verfolgt sie ein vom Menschen gesetztes Ziel und kann Merkmale sehr schnell verändern. Natürliche Selektion begünstigt dagegen ohne Ziel, was unter den jeweiligen Bedingungen den Fortpflanzungserfolg erhöht.",
+      "Eingriffe haben Grenzen und Gefahren. Überzüchtung führt zu Qualzuchten wie kurznasigen Hunden mit Atemnot. Der Genpool von Nutzpflanzen und Nutztieren verarmt, wenn wenige Hochleistungssorten alte Sorten verdrängen, was sie anfällig für neue Krankheiten macht. Antibiotika und Pestizide selektieren resistente Organismen. Beim Sozialdarwinismus wurde Selektion fälschlich als Rechtfertigung für Ungleichheit, Rassismus und Eugenik benutzt, ein naturalistischer Fehlschluss mit verheerenden Folgen."
+    ],
+    "example": "Die Bananensorte, die in den 1950er-Jahren den Welthandel beherrschte, wurde durch eine Pilzkrankheit weitgehend vernichtet, weil alle Pflanzen genetisch fast identisch waren. Die heute vorherrschende Sorte ist ebenfalls ein Klon und wird von einer neuen Variante des Pilzes bedroht. Genetische Vielfalt wäre ein Schutz gewesen.",
+    "takeaway": "Der Mensch verändert seine Umwelt aktiv und setzt damit neue Selektionsbedingungen; Züchtung ist zielgerichtete künstliche Selektion. Gefahren sind Überzüchtung, verarmte Genpools, Resistenzen und der Missbrauch der Evolutionstheorie im Sozialdarwinismus.",
+    "sourceIds": ["lehrplan-ea", "bfn-vielfalt", "drze"],
+    "figures": ["b12-mensch-eingriff-evolution"],
+    "quiz": {
+      "question": "Worin unterscheidet sich künstliche Selektion grundsätzlich von natürlicher Selektion?",
+      "answer": "Bei der künstlichen Selektion bestimmt der Mensch nach einem Zuchtziel, welche Individuen sich fortpflanzen.",
+      "wrong": [
+        "Künstliche Selektion erzeugt neue Allele, natürliche nur neue Kombinationen.",
+        "Natürliche Selektion verfolgt das Ziel, Arten zu verbessern."
+      ],
+      "explanation": "Beide wirken auf vorhandene Variation; nur bei der Züchtung gibt es ein von außen gesetztes Ziel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Folgen menschlicher Eingriffe",
+      "instruction": "Ordne jedes Beispiel der passenden Kategorie zu.",
+      "categories": ["Überzüchtung", "Veränderung des Genpools", "Missbrauch der Evolutionstheorie"],
+      "entries": [
+        { "text": "Puten können wegen ihrer massigen Brust kaum noch laufen.", "target": 0, "feedback": "Ein Zuchtziel schadet dem Tier." },
+        { "text": "Wenige Weizensorten ersetzen tausende regionale Landsorten.", "target": 1, "feedback": "Die genetische Vielfalt sinkt." },
+        { "text": "Ungleichheit wird als „natürliche Auslese“ der Gesellschaft gerechtfertigt.", "target": 2, "feedback": "Sozialdarwinismus: aus „ist“ wird unzulässig „soll“." },
+        { "text": "Kurznasige Hunderassen leiden an Atemnot.", "target": 0, "feedback": "Eine Qualzucht durch extreme Merkmale." },
+        { "text": "Durch Fischerei mit großen Maschen werden Fische früher und kleiner geschlechtsreif.", "target": 1, "feedback": "Der Mensch selektiert ungewollt bestimmte Allele." }
+      ],
+      "conclusion": "Wer Selektion steuert, trägt Verantwortung für die Folgen; biologische Befunde rechtfertigen keine gesellschaftlichen Wertungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Ausbreitung der Laktasepersistenz als Beispiel für die Wechselwirkung zwischen kultureller Umweltveränderung und biologischer Evolution.",
+        "hints": [
+          "Welche kulturelle Neuerung veränderte die Nahrung?",
+          "Welche Menschen hatten dadurch einen Vorteil?"
+        ],
+        "model": "Mit der Domestikation von Rindern und der Milchviehhaltung entstand eine neue Nahrungsquelle. Erwachsene, die durch eine Mutation die Laktase weiterhin bildeten, konnten Milch verdauen, waren besser ernährt und hatten mehr überlebende Nachkommen. In diesen Gruppen stieg die Häufigkeit des Allels stark an. Zugleich züchteten die Menschen Rinder auf höhere Milchleistung. Kultur veränderte so die Selektion auf menschliche Gene, und Menschen veränderten durch Züchtung die Rinder: eine Koevolution.",
+        "criteria": [
+          "Ich nenne die kulturelle Neuerung als Auslöser.",
+          "Ich erkläre den Selektionsvorteil und die Allelhäufigkeit.",
+          "Ich zeige die wechselseitige Beeinflussung."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage „Der Stärkere setzt sich in der Natur durch, also ist es richtig, dass Schwächere in der Gesellschaft benachteiligt werden“ fachlich und ethisch.",
+        "hints": [
+          "Was bedeutet Fitness wirklich?",
+          "Darf man aus einem Naturvorgang eine Norm ableiten?"
+        ],
+        "model": "Fachlich ist schon die Voraussetzung falsch: Fitness bedeutet Fortpflanzungserfolg unter bestimmten Bedingungen, nicht Stärke; Kooperation und Fürsorge sind bei sozialen Arten oft vorteilhaft. Ethisch liegt ein naturalistischer Fehlschluss vor: Aus einer Beschreibung, wie Selektion wirkt, folgt keine Aussage darüber, wie Menschen handeln sollen. Gesellschaftliche Normen beruhen auf Werten wie Menschenwürde und Gerechtigkeit. Der Sozialdarwinismus hat mit solchen Argumenten Rassismus und Eugenik gerechtfertigt; die Aussage ist daher fachlich und ethisch zurückzuweisen.",
+        "criteria": [
+          "Ich korrigiere den Fitnessbegriff fachlich.",
+          "Ich benenne den naturalistischen Fehlschluss.",
+          "Ich beziehe historische Folgen und Werte in mein Urteil ein."
+        ]
+      }
+    }
+  }
+]

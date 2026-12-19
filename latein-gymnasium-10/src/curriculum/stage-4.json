@@ -1,0 +1,440 @@
+[
+  {
+    "id": "l10-woerter-prozess",
+    "stage": "woerter",
+    "title": "Wörter des Prozesses",
+    "skill": "Lektürevokabular einem Wortfeld zuordnen und im Kontext übersetzen",
+    "bindings": [
+      "L10-34"
+    ],
+    "paragraphs": [
+      "Vor Gericht hat jedes Wort seinen festen Platz: causa ist der Rechtsfall, reus der Angeklagte, actor der Ankläger, iudex der Richter, iudicium das Gericht. potestas iudicandi heißt „die Macht zu richten“, damnari „verurteilt werden“. Diese Wörter bilden ein Wortfeld: Sie bezeichnen zusammen die Teile eines Prozesses.",
+      "Der Kulturwortschatz der Reden erklärt die römische Welt: aerarium ist die Staatskasse, ordo der Stand (etwa der Senat), corona der Kreis der Zuschauer um die Richterbank, existimatio iudiciorum das Ansehen der Gerichte, infamia communis der gemeinsame schlechte Ruf. consuetudo fori meint die Gewohnheit des Forums, redire in gratiam cum populo Romano „wieder in Gunst beim römischen Volk stehen“.",
+      "Beim Lektürevokabular genügt die Grundbedeutung nicht: actor heißt zunächst „Treiber, Handelnder“, in Huic ego causae … actor accessi aber „Ankläger“. satis facere heißt „genug tun“, in satis facere exteris nationibus aber „Genugtuung leisten“. Ordne neue Wörter nach Wortfeldern und notiere zu jedem die Bedeutung im Text."
+    ],
+    "material": "pecuniosum hominem, quamvis sit nocens, neminem posse damnari\ndepeculatorem aerari, vexatorem Asiae atque Pamphyliae, praedonem iuris urbani\nHuic ego causae … actor accessi\nnon ut augerem invidiam ordinis, sed ut infamiae communi succurrerem\npotestas iudicandi",
+    "materialLabel": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ver1",
+      "milo",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Ebenen des Wortschatzes",
+      "caption": "Ordne die Wortgruppen dem Wortfeld, dem Kulturwortschatz und dem Kontext zu.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Wortfeld",
+          "badge": "Prozess",
+          "detail": "Richter, Ankläger, Verurteilung: die Rollen und Handlungen des Verfahrens.",
+          "latin": "potestas iudicandi"
+        },
+        {
+          "id": "part-2",
+          "label": "Kulturwortschatz",
+          "badge": "Rom",
+          "detail": "Staatskasse, Stand, Ansehen: Wörter, die die römische Staatswelt erschließen.",
+          "latin": "depeculatorem aerari"
+        },
+        {
+          "id": "part-3",
+          "label": "Kontext",
+          "badge": "Bedeutung",
+          "detail": "Grundbedeutung und Fachbedeutung unterscheiden: actor, satis facere.",
+          "latin": "Huic ego causae … actor accessi"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet actor in Huic ego causae … actor accessi?",
+      "answer": "Ankläger",
+      "wrong": [
+        "Schauspieler",
+        "Zeuge"
+      ],
+      "explanation": "actor accessi: als Ankläger trat ich dem Rechtsfall bei – die Grundbedeutung „Treiber, Handelnder“ ist hier fachsprachlich.",
+      "hint": "In einem Prozess ist der, der den Fall vorantreibt, der Kläger."
+    },
+    "takeaway": "Ein Wort hat eine Grundbedeutung und eine Bedeutung im Text. Notiere beide.",
+    "practice": [
+      {
+        "prompt": "Nenne das lateinische Wort für „Staatskasse“ im Text (Grundform oder Form im Text).",
+        "answers": [
+          "aerarium",
+          "aerari"
+        ],
+        "hint": "Es steht nach depeculatorem.",
+        "feedback": "depeculatorem aerari: der Plünderer der Staatskasse."
+      },
+      {
+        "prompt": "Übersetze damnari.",
+        "answers": [
+          "verurteilt werden",
+          "verdammt werden"
+        ],
+        "hint": "Es ist ein Infinitiv Passiv.",
+        "feedback": "damnari: verurteilt werden (Passivinfinitiv)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Ordne die fünf Wortgruppen in die Felder Verurteilung, Staatskasse und Provinzen, Ankläger, Ansehen, Richter ein und übersetze sie.",
+        "model": "Verurteilung: dass kein reicher Mensch verurteilt werden kann, mag er auch schuldig sein. Staatskasse und Provinzen: den Plünderer der Staatskasse, den Bedrücker Asiens und Pamphyliens, den Räuber des Stadtrechts. Ankläger: diesem Rechtsfall trat ich als Ankläger bei. Ansehen: nicht um den Anstoß beim Stand zu vergrößern, sondern um dem gemeinsamen schlechten Ruf abzuhelfen. Richter: die Macht zu richten.",
+        "criteria": [
+          "Fünf Wortgruppen richtig zugeordnet.",
+          "Grundbedeutung und Kontextbedeutung unterschieden.",
+          "Fachwörter (aerarium, actor) erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wähle drei Wörter aus dem Wortfeld Prozess und erkläre je die Grundbedeutung und die Bedeutung im Kontext. Vergleiche anschließend mit einem deutschen Wort, das ebenfalls eine allgemeine und eine fachsprachliche Bedeutung hat (z. B. „Prozess“ oder „Akteur“).",
+        "model": "causa heißt „Sache“ und im Prozess „Rechtsfall“; actor heißt „Handelnder“ und bei Cicero „Ankläger“; damnare heißt „schlecht machen, verdammen“ und bei Cicero „verurteilen“. Im Deutschen ist „Prozess“ ursprünglich ein „Vorgang“ und bezeichnet im Recht ein Gerichtsverfahren; „Akteur“ ist allgemein ein Handelnder, in der Politik aber ein mitgestaltender Spieler. Beide Sprachen übertragen also alltägliche Wörter in die Fachsprache.",
+        "criteria": [
+          "Drei Wörter mit zwei Bedeutungen erklärt.",
+          "Deutsches Vergleichswort sinnvoll gewählt.",
+          "Gemeinsamkeit benannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Wendung.",
+          "before": "potestas iudicandi",
+          "after": "",
+          "options": [
+            "die Macht zu richten",
+            "die Macht, gerichtet zu werden",
+            "der Gerichtsort"
+          ],
+          "answer": "die Macht zu richten",
+          "explanation": "Gerundium iudicandi im Genitiv: die Macht des Richtens."
+        },
+        {
+          "label": "Bestimme das Wortfeld.",
+          "before": "infamiae communi succurrerem",
+          "after": "",
+          "options": [
+            "Ansehen und Ruf",
+            "Militär",
+            "Haustiere"
+          ],
+          "answer": "Ansehen und Ruf",
+          "explanation": "infamia: schlechter Ruf; succurrere: zu Hilfe kommen."
+        },
+        {
+          "label": "Erschließe die Fachbedeutung.",
+          "before": "Huic ego causae … actor accessi",
+          "after": "",
+          "options": [
+            "Ankläger",
+            "Schauspieler",
+            "Verteidiger"
+          ],
+          "answer": "Ankläger",
+          "explanation": "accedere mit Dativ: einem Fall beitreten – als Kläger."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-woerter-kontext",
+    "stage": "woerter",
+    "title": "Welche Bedeutung passt?",
+    "skill": "Mehrdeutige Wörter mit Formenbestimmung, Satzbau und Wörterbuch erschließen",
+    "bindings": [
+      "L10-35"
+    ],
+    "paragraphs": [
+      "Viele lateinische Wörter haben mehrere Bedeutungen; erst der Satz entscheidet. Der Weg: zuerst die Form bestimmen (causae kann Genitiv, Dativ oder Nominativ Plural sein), dann den Satzbau klären (wessen? wem? was?), dann die Bedeutungen im Wörterbuch durchgehen und die passende wählen, zuletzt am Kontext prüfen.",
+      "causa heißt „Sache“ und je nach Zusammenhang „Grund“ oder „Rechtsfall“. In Huic ego causae … actor accessi ist causae Dativ Singular (accedere mit Dativ): „diesem Rechtsfall trat ich als Ankläger bei“. In accipe causas rogandi ist causas Akkusativ Plural: „vernimm die Gründe meiner Bitte“ – rogandi ist der Genitiv des Gerundiums.",
+      "sermo heißt „Gespräch, Rede“; omnium sermone percrebruit heißt „hat sich durch die Rede aller verbreitet“, also „in aller Munde“. artifex ist der „Handwerker, Künstler“: Me Venus artificem … praefecit Amori – Venus setzte mich als Künstler über den jungen Amor. otium ac studium nennt bei Cicero Muße und Eifer für die Studien – eine positive Muße, anders als Catulls gefährliches otium in c. 51."
+    ],
+    "material": "Huic ego causae … actor accessi\naccipe causas rogandi\nomnium sermone percrebruit\nMe Venus artificem tenero praefecit Amori\npropter otium ac studium",
+    "materialLabel": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ver1",
+      "ep4",
+      "ars1",
+      "arch",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Wort zur Bedeutung",
+      "caption": "Folge den vier Schritten vom Bestimmen bis zum Prüfen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Grundform",
+          "badge": "causa",
+          "detail": "causae → causa, -ae: erst die Form, dann die Bedeutung."
+        },
+        {
+          "id": "part-2",
+          "label": "Satzbau",
+          "badge": "accedere",
+          "detail": "huic causae accessi: Dativ zu accessi – diesem Rechtsfall trat ich bei.",
+          "latin": "Huic ego causae … actor accessi"
+        },
+        {
+          "id": "part-3",
+          "label": "Kontext",
+          "badge": "Wörterbuch",
+          "detail": "causas rogandi: Grund; sermone percrebruit: in aller Munde.",
+          "latin": "causas rogandi"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Bedeutung hat causa in accipe causas rogandi?",
+      "answer": "Grund",
+      "wrong": [
+        "Rechtsfall",
+        "Subjekt (grammatisch)"
+      ],
+      "explanation": "causas rogandi: die Gründe der Bitte (Genitiv des Gerundiums rogandi).",
+      "hint": "Plinius fährt fort: deinde ipsum quod peto – erst die Gründe, dann die Bitte."
+    },
+    "takeaway": "Erst die Form, dann der Satz, dann das Wörterbuch, dann der Kontext: So findet jede Bedeutung ihren Ort.",
+    "practice": [
+      {
+        "prompt": "Bestimme die Form: causae in huic causae. Nenne Kasus, Numerus und Genus.",
+        "answers": [
+          "Dativ Singular Feminin",
+          "Dativ Singular, feminin",
+          "Dativ Sg. Feminin",
+          "Dativ Singular feminin"
+        ],
+        "hint": "Das zugehörige Demonstrativpronomen huic zeigt den Dativ.",
+        "feedback": "huic causae: Dativ Singular Feminin – diesem Rechtsfall trat ich bei (accedere mit Dativ)."
+      },
+      {
+        "prompt": "Nenne den Genitiv zu artifex.",
+        "answers": [
+          "artificis"
+        ],
+        "hint": "Ein maskulines Wort der konsonantischen Deklination auf -ex.",
+        "feedback": "artifex, artificis m.: Handwerker, Künstler."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Bestimme für jede Wortgruppe die Grundform und übersetze das mehrdeutige Wort im Kontext.",
+        "model": "Huic causae (Dativ): diesem Rechtsfall trat ich als Ankläger bei – causa = Rechtsfall. causas (Akkusativ Plural): vernimm die Gründe meiner Bitte – causa = Grund. sermone (Ablativ Singular): durch die Rede aller – sermo = Rede, Gerücht. artifex, artificis: Venus setzte mich als Künstler über den jungen Amor. otium, otii und studium, -i: wegen der Muße und des Eifers – beides hier positiv.",
+        "criteria": [
+          "Formen richtig bestimmt.",
+          "Fünf Kontextbedeutungen genannt.",
+          "Zwei Bedeutungen von causa unterschieden."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Suche in deinem Schulwörterbuch den Artikel zu studium (oder otium) auf. Notiere drei Bedeutungen und je einen Satzzusammenhang, in dem sie passen. Erkläre anschließend, welche Bedeutung in propter otium ac studium passt und woran du das erkennst.",
+        "model": "studium: 1. Eifer, Bemühen; 2. wissenschaftliches Studium (studia litterarum: die literarischen Studien); 3. Wohlwollen, Anteilnahme (studium amicitiae). In propter otium ac studium passt „Bemühen um die Studien“: Cicero spricht von Archias, der sich wegen seiner Muße und seines Eifers nicht in Prozesse und Gefahren brachte. Die Umgebung entscheidet: otium, litterae und die Person des Dichters.",
+        "criteria": [
+          "Drei Bedeutungen mit Zusammenhängen notiert.",
+          "Passende Bedeutung gewählt.",
+          "Am Kontext begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die Kontextbedeutung.",
+          "before": "Huic ego causae … actor accessi",
+          "after": "",
+          "options": [
+            "Rechtsfall",
+            "Grund",
+            "Subjekt (grammatisch)"
+          ],
+          "answer": "Rechtsfall",
+          "explanation": "Ein Fall, dem der Ankläger beitritt, ist ein Rechtsfall."
+        },
+        {
+          "label": "Bestimme die Form.",
+          "before": "causas rogandi",
+          "after": "",
+          "options": [
+            "Akkusativ Plural",
+            "Nominativ Singular",
+            "Ablativ Singular"
+          ],
+          "answer": "Akkusativ Plural",
+          "explanation": "accipe verlangt den Akkusativ: vernimm die Gründe."
+        },
+        {
+          "label": "Wähle die Kontextbedeutung.",
+          "before": "omnium sermone percrebruit",
+          "after": "",
+          "options": [
+            "in aller Munde verbreitet",
+            "durch ein Gesetz verbreitet",
+            "durch ein Buch verbreitet"
+          ],
+          "answer": "in aller Munde verbreitet",
+          "explanation": "sermo aller Menschen: Gerücht und Rede zugleich."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-woerter-wendungen",
+    "stage": "woerter",
+    "title": "Wörtlich und übertragen",
+    "skill": "Feste Wendungen verstehen und angemessen ins Deutsche bringen",
+    "bindings": [
+      "L10-36"
+    ],
+    "paragraphs": [
+      "Wendungen (Junkturen) sind feste Verbindungen, deren Bedeutung sich nicht einfach aus den einzelnen Wörtern ergibt. Plinius schreibt über seine Bücher: libelli quos emisimus dicuntur in manibus esse – wörtlich „unsere Büchlein, die wir herausgegeben haben, werden gesagt, in den Händen zu sein“. Gemeint ist: Sie sind überall in Umlauf, sie werden gelesen.",
+      "Catull vergleicht in c. 70 die Versprechen einer Frau an ihren Liebhaber: Sie müsste man in vento et rapida scribere oportet aqua, „auf den Wind und in rasches Wasser schreiben“. Das Bild sagt: Solche Worte halten nicht, sie sind sofort fortgetragen. Cicero spricht davon, redire in gratiam cum populo Romano: „in die Gunst zum römischen Volk zurückkehren“ – sich die Gunst zurückgewinnen.",
+      "Bei Wendungen übersetzt du in zwei Schritten: erst wörtlich, um das Bild zu erkennen, dann sinngemäß. sub oculis parentum heißt „unter den Augen der Eltern“, also „in ihrer Obhut“. Est enim quaedam etiam dolendi voluptas: „auch das Trauern hat seinen gewissen Reiz“ – dolendi ist der Genitiv des Gerundiums und hängt von voluptas ab. Suche im Deutschen eine Wendung, die dasselbe Bild oder dieselbe Wirkung hat."
+    ],
+    "material": "libelli quos emisimus dicuntur in manibus esse\nin vento et rapida scribere oportet aqua\nredire in gratiam cum populo Romano\nsub oculis parentum\nEst enim quaedam etiam dolendi voluptas",
+    "materialLabel": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep1",
+      "catull",
+      "ver1",
+      "ep4",
+      "ep8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Wendungen, zwei Ebenen",
+      "caption": "Vergleiche das wörtliche Bild mit der übertragenen Bedeutung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Bücher",
+          "badge": "in manibus esse",
+          "detail": "Wörtlich „in den Händen sein“ – übertragen: in Umlauf sein, gelesen werden.",
+          "latin": "in manibus esse"
+        },
+        {
+          "id": "part-2",
+          "label": "Versprechen",
+          "badge": "Wind und Wasser",
+          "detail": "Was auf Wind und Wasser geschrieben ist, hält nicht: Vergänglichkeit.",
+          "latin": "in vento et rapida scribere oportet aqua"
+        },
+        {
+          "id": "part-3",
+          "label": "Trauer",
+          "badge": "dolendi voluptas",
+          "detail": "Auch im Trauern liegt eine gewisse Lust – ein Genitiv des Gerundiums.",
+          "latin": "Est enim quaedam etiam dolendi voluptas"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet „in manibus esse“ bei Plinius?",
+      "answer": "in Umlauf sein, gelesen werden",
+      "wrong": [
+        "in Gefangenschaft sein",
+        "hart arbeiten müssen"
+      ],
+      "explanation": "libelli … dicuntur in manibus esse: die Büchlein seien in aller Hände, überall gelesen.",
+      "hint": "Um welche Gegenstände geht es? libelli – Bücher."
+    },
+    "takeaway": "Wendungen versteht man über ihr Bild. Übersetze zuerst wörtlich, dann angemessen.",
+    "practice": [
+      {
+        "prompt": "Nenne den Genitiv des Gerundiums in Est enim quaedam etiam dolendi voluptas.",
+        "answers": [
+          "dolendi"
+        ],
+        "hint": "Es ist die -ndi-Form im Satz.",
+        "feedback": "dolendi (Genitiv des Gerundiums von dolere): die Lust des Trauerns."
+      },
+      {
+        "prompt": "Welcher Kasus steht in sub oculis parentum? Nenne Kasus und Präposition.",
+        "answers": [
+          "Ablativ",
+          "sub mit Ablativ",
+          "Ablativ (sub)",
+          "Ablativ Plural"
+        ],
+        "hint": "sub steht hier bei einer ruhenden Lage (unter den Augen).",
+        "feedback": "sub oculis: Ablativ Plural nach sub (ruhende Lage)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die fünf Wendungen – zuerst wörtlich, dann sinngemäß.",
+        "model": "Wörtlich: 1 unsere Büchlein, die wir herausgegeben haben, werden gesagt in den Händen zu sein; 2 man muss auf den Wind und in rasches Wasser schreiben; 3 in die Gunst mit dem römischen Volk zurückkehren; 4 unter den Augen der Eltern; 5 es gibt auch eine gewisse Lust des Trauerns. Sinngemäß: 1 … sind überall in Umlauf; 2 solche Versprechen halten nicht; 3 sich die Gunst des römischen Volkes zurückgewinnen; 4 in Obhut der Eltern; 5 auch das Trauern hat seinen eigenen Reiz.",
+        "criteria": [
+          "Fünf wörtliche Fassungen vollständig.",
+          "Bilder erkannt und sinngemäß wiedergegeben.",
+          "Unterschied zwischen wörtlich und übertragen ersichtlich."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Suche zu zwei der Wendungen eine deutsche Redewendung mit ähnlicher Bedeutung (etwa „auf Sand gebaut“). Erkläre jeweils, welches Bild die lateinische Wendung und welches die deutsche verwendet und ob sie austauschbar sind.",
+        "model": "Zu in vento et rapida scribere oportet aqua passt „auf Sand gebaut“: Beide Bilder zeigen, dass etwas keinen Halt hat – der lateinische Text betont das Fortgetragenwerden, der deutsche das Fehlen eines Fundaments; sie sind austauschbar. Zu in manibus esse passt „in aller Munde sein“: Die Lateiner sehen das Lesen (Hände), die Deutschen das Reden (Mund); beide meinen weite Verbreitung, das deutsche Bild betont aber das Sprechen über eine Sache, nicht das Lesen.",
+        "criteria": [
+          "Zwei deutsche Wendungen sinnvoll gewählt.",
+          "Bilder verglichen.",
+          "Austauschbarkeit begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze wörtlich.",
+          "before": "in vento et rapida scribere oportet aqua",
+          "after": "",
+          "options": [
+            "auf den Wind und in rasches Wasser schreiben",
+            "in den Wind schreiben und schnell laufen",
+            "Wasser trinken"
+          ],
+          "answer": "auf den Wind und in rasches Wasser schreiben",
+          "explanation": "oportet mit Infinitiv: man muss …"
+        },
+        {
+          "label": "Übersetze übertragen.",
+          "before": "in manibus esse",
+          "after": "",
+          "options": [
+            "in Umlauf sein",
+            "in der Hand halten",
+            "Hände waschen"
+          ],
+          "answer": "in Umlauf sein",
+          "explanation": "Was in allen Händen ist, wird überall gelesen."
+        },
+        {
+          "label": "Erkenne die Bedeutung.",
+          "before": "sub oculis parentum",
+          "after": "",
+          "options": [
+            "unter den Augen der Eltern: in ihrer Obhut",
+            "unter der Erde begraben",
+            "hinter dem Rücken der Eltern"
+          ],
+          "answer": "unter den Augen der Eltern: in ihrer Obhut",
+          "explanation": "Die Eltern sehen hin, was ihre Kinder tun."
+        }
+      ]
+    }
+  }
+]

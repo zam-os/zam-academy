@@ -1,0 +1,400 @@
+[
+  {
+    "id": "mw-ausbreitung",
+    "stage": "mw",
+    "plans": [
+      "abu"
+    ],
+    "title": "Mechanische Wellen",
+    "intro": "Verfolge eine Welle und bestimme Wellenlänge, Frequenz und Ausbreitungsgeschwindigkeit.",
+    "paragraphs": [
+      "Eine Welle entsteht, wenn viele Körper oder Teilchen miteinander gekoppelt sind. Wird das erste angeregt, gibt es seine Schwingung mit etwas Verspätung an das nächste weiter. Auf der Wellenmaschine siehst du das gut: Jeder Stab schwingt nur um seine Ruhelage, aber der Wellenberg läuft durch. Eine Welle transportiert Energie, jedoch keine Materie.",
+      "Schwingen die Teilchen quer zur Ausbreitungsrichtung, heißt die Welle Querwelle oder Transversalwelle, etwa auf einem Seil oder der Wellenmaschine. Schwingen sie längs dazu, ist es eine Längswelle oder Longitudinalwelle mit Verdichtungen und Verdünnungen. Beides kannst du mit einer langen weichen Feder (Federwurm) zeigen. Schall in Luft ist eine Längswelle.",
+      "Die Wellenlänge λ ist der Abstand zweier benachbarter Wellenberge. Während ein Teilchen eine volle Schwingung ausführt, läuft die Welle genau um eine Wellenlänge weiter. Daraus folgt c = λ/T = λ · f. Die Frequenz gibt der Erreger vor, die Ausbreitungsgeschwindigkeit c der Träger der Welle. Erhöhst du am selben Träger die Frequenz, wird die Wellenlänge kleiner. Unterscheide zwei Bilder: Das Momentbild zeigt alle Orte zu einer Zeit, daraus liest du λ ab. Das Zeitdiagramm zeigt einen Ort zu allen Zeiten, daraus liest du T ab.",
+      "Beispiel. In einer Wellenwanne liegen der erste und der sechste Wellenberg 10,0 cm auseinander. Dazwischen liegen fünf Wellenlängen, also ist λ = 2,0 cm. Der Erreger schwingt mit f = 12 Hz. Dann ist c = 2,0 cm · 12 Hz = 24 cm/s."
+    ],
+    "takeaway": "Eine Welle transportiert Energie, aber keine Materie; für jede Welle gilt c = λ · f.",
+    "formulas": [
+      "c = λ f = λ/T",
+      "Querwelle: Schwingung senkrecht zur Ausbreitung",
+      "Längswelle: Schwingung parallel zur Ausbreitung",
+      "Momentbild → λ, Zeitdiagramm → T"
+    ],
+    "sourceIds": [
+      "lp-mw",
+      "wiki-welle"
+    ],
+    "quiz": {
+      "question": "In einer Wellenwanne wird die Frequenz des Erregers verdoppelt, die Wassertiefe bleibt gleich. Was geschieht mit der Wellenlänge?",
+      "answer": "Sie halbiert sich ungefähr.",
+      "wrong": [
+        "Sie verdoppelt sich.",
+        "Sie bleibt gleich."
+      ],
+      "explanation": "Die Ausbreitungsgeschwindigkeit bleibt in guter Näherung gleich. Wegen λ = c/f halbiert sich die Wellenlänge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Momentbild oder Zeitdiagramm?",
+      "instruction": "Woraus liest du die Information ab?",
+      "categories": [
+        "Momentbild",
+        "Zeitdiagramm"
+      ],
+      "entries": [
+        {
+          "text": "Abstand zweier benachbarter Wellenberge",
+          "target": 0,
+          "feedback": "Das ist die Wellenlänge; das Momentbild zeigt den Ort auf der Achse."
+        },
+        {
+          "text": "Dauer einer Schwingung eines einzelnen Teilchens",
+          "target": 1,
+          "feedback": "Das ist T; das Zeitdiagramm gehört zu einem festen Ort."
+        },
+        {
+          "text": "Form des ganzen Seils in einem Augenblick",
+          "target": 0,
+          "feedback": "Ein Foto des Seils ist ein Momentbild."
+        },
+        {
+          "text": "Elongation eines Korkens in der Wellenwanne in den nächsten zwei Sekunden",
+          "target": 1,
+          "feedback": "Hier bleibt der Ort fest, die Zeit läuft."
+        }
+      ],
+      "conclusion": "Beide Kurven sehen gleich aus. Erst die Achse verrät, ob du λ oder T abliest."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Frequenz auf 1 Hz und dann auf 2 Hz. Lies die Wellenlänge ab und erkläre den Zusammenhang mit c.",
+        "hints": [
+          "Das Seil bleibt dasselbe, also bleibt auch c gleich.",
+          "Berechne beide Male λ · f."
+        ],
+        "model": "Bei 1 Hz ist λ = 4,0 m, bei 2 Hz ist λ = 2,0 m. Das Produkt λ · f ist beide Male 4,0 m/s, das ist die Ausbreitungsgeschwindigkeit auf diesem Seil. Doppelte Frequenz bedeutet deshalb halbe Wellenlänge.",
+        "criteria": [
+          "λ = 4,0 m und 2,0 m abgelesen",
+          "c = 4,0 m/s berechnet",
+          "Umgekehrte Proportionalität von λ und f erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Schwimmer liegen auf einem See 12 m auseinander. Wellen laufen vom ersten zum zweiten; zwischen beiden liegen genau drei Wellenlängen. Jeder Schwimmer geht in 20 s zehnmal auf und ab. Bestimme λ, f und c und entscheide, ob die Wellen die Schwimmer zum Ufer treiben.",
+        "hints": [
+          "Drei Wellenlängen passen in 12 m.",
+          "Überlege, was eine Welle transportiert."
+        ],
+        "model": "λ = 12 m/3 = 4,0 m und f = 10/20 s = 0,50 Hz, also c = 4,0 m · 0,50 Hz = 2,0 m/s. Die Wellen transportieren Energie, aber keine Materie. Die Schwimmer bewegen sich auf und ab und bleiben im Mittel an ihrem Ort, solange Wind und Strömung sie nicht verschieben.",
+        "criteria": [
+          "λ = 4,0 m und f = 0,50 Hz bestimmt",
+          "c = 2,0 m/s berechnet",
+          "Kein Materietransport begründet"
+        ]
+      }
+    },
+    "model": "mw-ausbreitung",
+    "calculation": "mw-ausbreitung"
+  },
+  {
+    "id": "mw-huygens",
+    "stage": "mw",
+    "plans": [
+      "abu"
+    ],
+    "title": "Huygens’sches Prinzip und Beugung",
+    "intro": "Erkläre mit Elementarwellen, warum Wellen hinter Hindernisse gelangen.",
+    "paragraphs": [
+      "Christiaan Huygens beschrieb die Ausbreitung von Wellen mit einem einfachen Bild: Jeder Punkt einer Wellenfront ist Ausgangspunkt einer kleinen Kreiswelle, der Elementarwelle. Die Einhüllende aller Elementarwellen bildet kurze Zeit später die neue Wellenfront. So bleibt eine gerade Front gerade und eine kreisförmige kreisförmig.",
+      "Treffen mehrere Wellen aufeinander, addieren sich an jedem Ort ihre Elongationen mit Vorzeichen. Danach laufen sie ungestört weiter. Das ist das Superpositionsprinzip. Zusammen mit den Elementarwellen erklärt es die Beugung: Trifft eine gerade Front auf einen engen Spalt, bleiben nur wenige Elementarwellen übrig. Es fehlen die Nachbarn, die sich mit ihnen zu einer geraden Front ergänzen. Hinter dem Spalt läuft die Welle fast kreisförmig weiter und gelangt auch in den Bereich, den ein gerader Strahl nie erreichen würde.",
+      "Wie stark die Beugung ausfällt, hängt vom Verhältnis der Spaltbreite b zur Wellenlänge λ ab. Ist b etwa so groß wie λ oder kleiner, ist sie stark. Ist b viel größer als λ, bleibt die Front in der Mitte gerade und nur die Ränder krümmen sich. Dasselbe gilt am Hindernis: Eine Welle läuft um einen schmalen Pfosten herum, hinter einer langen Mauer entsteht dagegen ein Schatten.",
+      "Beispiel. In einer Wellenwanne ist λ = 2,0 cm. Hinter einem Spalt von 1,5 cm Breite beobachtet man fast kreisförmige Wellen, hinter einer Öffnung von 20 cm eine nahezu gerade Front mit gebogenen Rändern. Mit Schall und Licht ist es ebenso: Schall der Wellenlänge 0,7 m wird an einer Tür von 0,9 m Breite stark gebeugt, Licht mit 500 nm an derselben Tür praktisch nicht. Deshalb hörst du jemanden im Nebenraum, bevor du ihn siehst."
+    ],
+    "takeaway": "Jeder Punkt einer Wellenfront sendet Elementarwellen aus; ihre Überlagerung erklärt die Beugung, die bei engem Spalt am stärksten ist.",
+    "formulas": [
+      "Huygens: Jeder Punkt einer Wellenfront ist Ausgangspunkt einer Elementarwelle",
+      "Superposition: Elongationen addieren sich mit Vorzeichen",
+      "starke Beugung bei b ≲ λ, schwache Beugung bei b ≫ λ"
+    ],
+    "sourceIds": [
+      "lp-mw",
+      "wiki-huygens",
+      "wiki-beugung"
+    ],
+    "quiz": {
+      "question": "Wann wird eine Wasserwelle an einer Öffnung am stärksten gebeugt?",
+      "answer": "Wenn die Öffnung etwa so breit ist wie die Wellenlänge oder schmaler.",
+      "wrong": [
+        "Wenn die Öffnung viele Wellenlängen breit ist.",
+        "Wenn die Wellenlänge viel kleiner ist als die Öffnung."
+      ],
+      "explanation": "Bei schmaler Öffnung bleiben nur wenige Elementarwellen übrig, die sich nicht zu einer geraden Front ergänzen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Starke oder schwache Beugung?",
+      "instruction": "Vergleiche die Abmessung mit der Wellenlänge.",
+      "categories": [
+        "Starke Beugung",
+        "Schwache Beugung"
+      ],
+      "entries": [
+        {
+          "text": "Schall mit λ = 0,7 m an einer 0,9 m breiten Tür",
+          "target": 0,
+          "feedback": "Öffnung und Wellenlänge sind ähnlich groß."
+        },
+        {
+          "text": "Licht mit λ = 500 nm an einer 0,9 m breiten Tür",
+          "target": 1,
+          "feedback": "Die Tür ist fast zwei Millionen Wellenlängen breit."
+        },
+        {
+          "text": "Wasserwelle mit λ = 2 cm an einem Spalt von 1 cm",
+          "target": 0,
+          "feedback": "Der Spalt ist schmaler als die Wellenlänge."
+        },
+        {
+          "text": "Wasserwelle mit λ = 2 cm an einer Öffnung von 40 cm",
+          "target": 1,
+          "feedback": "Nur an den Rändern biegt sich die Front."
+        }
+      ],
+      "conclusion": "Nicht die Breite allein zählt, sondern das Verhältnis von Breite zu Wellenlänge."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell den schmalen und den breiten Spalt. Beschreibe die Wellenfronten dahinter und erkläre den Unterschied mit Elementarwellen.",
+        "hints": [
+          "Zähle, von wie vielen Punkten im Spalt Elementarwellen ausgehen.",
+          "Achte auf den Bereich seitlich hinter dem Schirm."
+        ],
+        "model": "Hinter dem schmalen Spalt geht fast nur eine Elementarwelle aus, die Fronten sind kreisförmig und laufen weit in den Schattenraum. Beim breiten Spalt überlagern sich viele Elementarwellen nebeneinander. Ihre Einhüllende ist in der Mitte gerade, nur an den Rändern fehlen die Nachbarn, dort krümmt sich die Front.",
+        "criteria": [
+          "Fronten hinter beiden Spalten beschrieben",
+          "Zahl der Elementarwellen verglichen",
+          "Krümmung am Rand mit fehlenden Nachbarn erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Hafeneinfahrt ist 40 m breit. Draußen laufen Wellen mit λ = 35 m, an einem anderen Tag kleine Wellen mit λ = 2 m ein. Beurteile, an welchem Tag Boote seitlich hinter der Mole stärker schaukeln, und schlage eine bauliche Änderung vor.",
+        "hints": [
+          "Vergleiche jeweils die Breite der Einfahrt mit der Wellenlänge.",
+          "Was geschieht mit der eingelassenen Energie, wenn die Einfahrt schmaler wird?"
+        ],
+        "model": "Bei λ = 35 m ist die Einfahrt ungefähr so breit wie die Wellenlänge. Die Wellen werden stark gebeugt und erreichen auch die Plätze seitlich hinter der Mole. Bei λ = 2 m laufen sie fast geradeaus weiter, seitlich bleibt es ruhig. Eine schmalere Einfahrt beugt zwar stärker, lässt aber weniger Energie herein; wirksamer ist eine zweite, versetzte Mole, die die direkte Richtung versperrt.",
+        "criteria": [
+          "Verhältnis von Breite zu Wellenlänge für beide Tage gebildet",
+          "Stärkere Beugung bei λ = 35 m begründet",
+          "Vorschlag mit einer physikalischen Begründung gemacht"
+        ]
+      }
+    },
+    "model": "mw-huygens"
+  },
+  {
+    "id": "mw-interferenz",
+    "stage": "mw",
+    "plans": [
+      "abu"
+    ],
+    "title": "Interferenz zweier Kreiswellen",
+    "intro": "Finde die Orte, an denen sich zwei Kreiswellen verstärken oder auslöschen.",
+    "paragraphs": [
+      "Zwei Stifte tauchen im gleichen Takt in eine Wellenwanne. Von beiden gehen Kreiswellen mit gleicher Frequenz aus. Weil sie dauerhaft im Takt bleiben, nennt man sie kohärent. Wo sich ihre Wellen überlagern, entsteht ein festes Muster aus Streifen mit kräftiger Bewegung und Streifen, in denen das Wasser ruhig bleibt. Diese Erscheinung heißt Interferenz.",
+      "Entscheidend ist der Gangunterschied Δs = |s₂ − s₁|, also die Differenz der Wege von den beiden Erregern zum betrachteten Punkt P. Beträgt er eine ganze Zahl von Wellenlängen, trifft Berg auf Berg: Es entsteht ein Interferenzmaximum, Δs = k · λ mit k = 0, 1, 2, … Beträgt er eine halbe, anderthalbe oder zweieinhalbe Wellenlänge, trifft Berg auf Tal: Es entsteht ein Minimum, Δs = (k + ½) · λ.",
+      "Im Wellenbild zeichnest du um beide Erreger Kreise für die Wellenberge (durchgezogen) und die Wellentäler (gestrichelt). Schnittpunkte gleichartiger Kreise sind Maxima, Schnittpunkte verschiedener Kreise Minima. Verbindest du benachbarte Schnittpunkte, erhältst du die Interferenzlinien. Auf der Mittelsenkrechten ist Δs = 0, dort liegt immer ein Maximum. Weil Δs nie größer sein kann als der Abstand d der Erreger, gibt es nur begrenzt viele Linien. Die Amplitude am Punkt P erhältst du auch mit zwei Zeigern, die um den Winkel 360° · Δs/λ gegeneinander gedreht sind.",
+      "Beispiel. Zwei Erreger sind d = 6,0 cm voneinander entfernt, λ = 2,0 cm. Ein Punkt P liegt s₁ = 10,0 cm und s₂ = 13,0 cm entfernt. Dann ist Δs = 3,0 cm = 1,5 λ, also liegt P auf einem Minimum. Ein Punkt mit s₁ = 8,0 cm und s₂ = 12,0 cm hat Δs = 4,0 cm = 2 λ und liegt auf dem Maximum 2. Ordnung."
+    ],
+    "takeaway": "Bei Δs = k · λ verstärken sich die Wellen, bei Δs = (k + ½) · λ löschen sie sich bei gleicher Amplitude aus.",
+    "formulas": [
+      "Δs = |s₂ − s₁| (Gangunterschied)",
+      "Maximum: Δs = k λ (k = 0, 1, 2, …)",
+      "Minimum: Δs = (k + ½) λ",
+      "Phasendifferenz: Δφ = 360° · Δs/λ",
+      "Es gilt immer Δs ≤ d (Abstand der Erreger)"
+    ],
+    "sourceIds": [
+      "lp-mw",
+      "wiki-interferenz"
+    ],
+    "quiz": {
+      "question": "Zwei gleichphasige Erreger senden Wellen mit λ = 4 cm aus. Ein Punkt ist 14 cm vom einen und 20 cm vom anderen entfernt. Was beobachtet man dort?",
+      "answer": "Ein Minimum, denn Δs = 6 cm = 1,5 λ.",
+      "wrong": [
+        "Ein Maximum, denn 14 cm und 20 cm sind gerade Zahlen.",
+        "Ein Maximum, denn Δs = 6 cm ist größer als λ."
+      ],
+      "explanation": "Es zählt der Gangunterschied in Wellenlängen. 1,5 Wellenlängen bedeuten Berg auf Tal."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Maximum oder Minimum?",
+      "instruction": "Entscheide für gleichphasige Erreger mit λ = 3 cm.",
+      "categories": [
+        "Maximum",
+        "Minimum"
+      ],
+      "entries": [
+        {
+          "text": "s₁ = 9 cm, s₂ = 15 cm",
+          "target": 0,
+          "feedback": "Δs = 6 cm = 2 λ."
+        },
+        {
+          "text": "s₁ = 10 cm, s₂ = 11,5 cm",
+          "target": 1,
+          "feedback": "Δs = 1,5 cm = 0,5 λ."
+        },
+        {
+          "text": "P liegt auf der Mittelsenkrechten.",
+          "target": 0,
+          "feedback": "Δs = 0."
+        },
+        {
+          "text": "Ein Wellenberg trifft ständig auf ein Wellental.",
+          "target": 1,
+          "feedback": "Die Elongationen heben sich auf."
+        }
+      ],
+      "conclusion": "Teile den Gangunterschied durch die Wellenlänge: ganze Zahl heißt Maximum, halbe Zahl heißt Minimum."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell den Gangunterschied auf 1,0 cm, 2,0 cm und 3,0 cm. Lies die Amplitude der Überlagerung ab und ordne die Punkte den Maxima und Minima zu.",
+        "hints": [
+          "Das Modell verwendet λ = 2,0 cm.",
+          "Vergleiche Δs mit λ/2 und λ."
+        ],
+        "model": "Bei 1,0 cm = 0,5 λ und 3,0 cm = 1,5 λ ist die Amplitude null, dort liegen Minima. Bei 2,0 cm = 1 λ ist sie doppelt so groß wie bei einer einzelnen Welle, dort liegt das Maximum 1. Ordnung.",
+        "criteria": [
+          "Amplituden für alle drei Werte abgelesen",
+          "Δs in Wellenlängen angegeben",
+          "Maximum und Minima richtig zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei gleichphasige Lautsprecher stehen 2,0 m auseinander und senden einen Ton mit f = 680 Hz (c = 340 m/s). Du stehst 6,0 m vor dem einen und 6,75 m vor dem anderen. Entscheide rechnerisch, ob es dort laut oder leise ist, und bestimme, wie viele Maximumslinien es insgesamt gibt.",
+        "hints": [
+          "Berechne zuerst λ = c/f.",
+          "Für die Zahl der Linien gilt kλ ≤ d; zähle beide Seiten und die Mitte."
+        ],
+        "model": "λ = 340/680 m = 0,50 m. Der Gangunterschied ist 0,75 m = 1,5 λ, dort ist es leise. Maxima gibt es für kλ ≤ 2,0 m, also für k = 0, 1, 2, 3, 4. Mit beiden Seiten sind das 2 · 4 + 1 = 9 Linien; die beiden äußersten liegen auf der Verlängerung der Verbindungsstrecke.",
+        "criteria": [
+          "λ = 0,50 m berechnet",
+          "Δs = 1,5 λ als Minimum gedeutet",
+          "9 Maximumslinien begründet"
+        ]
+      }
+    },
+    "model": "mw-interferenz",
+    "calculation": "mw-interferenz"
+  },
+  {
+    "id": "mw-licht",
+    "stage": "mw",
+    "plans": [
+      "abu"
+    ],
+    "title": "Licht als Welle: Interferenz am Gitter",
+    "intro": "Bestimme die Wellenlänge von Laserlicht mit einem Beugungsgitter.",
+    "paragraphs": [
+      "Schickt man Laserlicht durch ein Gitter mit vielen feinen, gleich breiten Spalten, erscheinen auf dem Schirm einzelne helle Punkte mit dunklen Zwischenräumen. Mit geradlinigen Strahlen lässt sich das nicht erklären, mit Wellen schon: Jeder Spalt sendet Elementarwellen aus, die sich überlagern. Licht zeigt also Beugung und Interferenz. Es ist eine elektromagnetische Welle und braucht im Gegensatz zu Wasser- oder Schallwellen keinen Träger.",
+      "Der Abstand benachbarter Spalte heißt Gitterkonstante d. Betrachtet man Licht, das unter dem Winkel α weiterläuft, haben die Wellen benachbarter Spalte den Gangunterschied Δs = d · sin α. Ist er eine ganze Zahl von Wellenlängen, verstärken sich die Wellen aller Spalte: d · sin α = k · λ mit der Ordnung k = 0, 1, 2, … In fast allen anderen Richtungen löschen sich die vielen Beiträge aus. Darum sind die Maxima beim Gitter scharf und hell.",
+      "Im Versuch misst du den Abstand e vom Gitter zum Schirm und den Abstand x des Maximums k. Ordnung von der Mitte. Aus tan α = x/e folgt der Winkel und daraus λ = d · sin α/k. Genauer wird es, wenn du den Abstand der beiden Maxima links und rechts misst und halbierst. Blicke nie in den Laserstrahl, auch nicht in eine Spiegelung. Die Wellenlängen des sichtbaren Lichts liegen etwa zwischen 400 nm (violett) und 750 nm (rot).",
+      "Beispiel. Ein Gitter hat 300 Striche pro Millimeter, also d = 1 mm/300 ≈ 3,33 µm. Auf dem Schirm in e = 2,00 m Entfernung liegt das Maximum 1. Ordnung bei x = 38,7 cm. Dann ist tan α = 0,387/2,00 = 0,1935, also α ≈ 10,95° und sin α ≈ 0,190. Damit ist λ = 3,33 µm · 0,190 ≈ 633 nm: rotes Licht."
+    ],
+    "takeaway": "Licht zeigt Beugung und Interferenz wie eine Welle; am Gitter liegen die Maxima bei d · sin α = k · λ.",
+    "formulas": [
+      "d = 1/(Striche pro Länge)",
+      "tan α = x/e (x Abstand von der Mitte, e Abstand zum Schirm)",
+      "Maxima: d sin α = k λ (k = 0, 1, 2, …)",
+      "λ = d sin α/k",
+      "sichtbares Licht: etwa 400 nm bis 750 nm"
+    ],
+    "sourceIds": [
+      "lp-mw",
+      "wiki-gitter",
+      "wiki-laser"
+    ],
+    "quiz": {
+      "question": "Ein Gitter wird durch ein feineres mit mehr Strichen pro Millimeter ersetzt. Was geschieht mit den Maxima auf dem Schirm?",
+      "answer": "Sie rücken weiter auseinander.",
+      "wrong": [
+        "Sie rücken näher zusammen.",
+        "Ihre Lage ändert sich nicht."
+      ],
+      "explanation": "Eine kleinere Gitterkonstante d verlangt nach d · sin α = k · λ einen größeren Winkel."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Wellenlänge messen",
+      "instruction": "Bringe die Schritte des Versuchs in eine sinnvolle Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Laser sichern und so ausrichten, dass niemand in den Strahl blicken kann",
+          "target": 0,
+          "feedback": "Sicherheit kommt vor dem Einschalten."
+        },
+        {
+          "text": "Gitter senkrecht in den Strahl stellen und den Schirmabstand e messen",
+          "target": 1,
+          "feedback": "Die Formel setzt senkrechten Einfall voraus."
+        },
+        {
+          "text": "Abstand der beiden Maxima 1. Ordnung messen und halbieren",
+          "target": 2,
+          "feedback": "So mittelst du einen kleinen Schieflauf heraus."
+        },
+        {
+          "text": "Winkel aus tan α = x/e berechnen",
+          "target": 3,
+          "feedback": "x und e sind die Katheten des rechtwinkligen Dreiecks."
+        },
+        {
+          "text": "λ = d · sin α/k berechnen und mit der Herstellerangabe vergleichen",
+          "target": 4,
+          "feedback": "Der Vergleich zeigt, wie genau die Messung war."
+        }
+      ],
+      "conclusion": "Erst sichern und aufbauen, dann messen, zuletzt rechnen und vergleichen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Wellenlängen 450 nm und 650 nm ein. Lies die Winkel der 1. Ordnung für das Gitter mit 300 Strichen pro Millimeter ab und prüfe einen Wert.",
+        "hints": [
+          "d = 1 mm/300 ≈ 3333 nm.",
+          "Berechne sin α = λ/d."
+        ],
+        "model": "Bei 450 nm zeigt das Modell α ≈ 7,76°, bei 650 nm α ≈ 11,2°. Die Rechnung sin α = 450/3333 = 0,135 ergibt α ≈ 7,76°. Rotes Licht hat die größere Wellenlänge und wird am Gitter stärker abgelenkt als blaues.",
+        "criteria": [
+          "Winkel für beide Wellenlängen abgelesen",
+          "sin α = λ/d nachgerechnet",
+          "Größerer Winkel bei größerer Wellenlänge begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein grüner Laser trifft auf ein Gitter mit 500 Strichen pro Millimeter. Auf dem Schirm in 1,50 m Entfernung liegen die beiden Maxima 1. Ordnung 82,8 cm auseinander. Bestimme die Wellenlänge und prüfe, wie viele Ordnungen möglich sind.",
+        "hints": [
+          "Der Abstand von der Mitte ist die Hälfte von 82,8 cm.",
+          "sin α kann höchstens 1 sein, also ist k ≤ d/λ."
+        ],
+        "model": "Es ist x = 41,4 cm und tan α = 0,414/1,50 = 0,276, also α ≈ 15,4° und sin α ≈ 0,266. Mit d = 1 mm/500 = 2000 nm folgt λ ≈ 532 nm. Wegen d/λ = 2000/532 ≈ 3,76 sind die Ordnungen 1, 2 und 3 auf jeder Seite möglich, dazu das Maximum 0. Ordnung.",
+        "criteria": [
+          "x halbiert und α ≈ 15,4° bestimmt",
+          "λ ≈ 532 nm berechnet",
+          "Höchste Ordnung k = 3 begründet"
+        ]
+      }
+    },
+    "model": "mw-licht",
+    "calculation": "mw-licht"
+  }
+]

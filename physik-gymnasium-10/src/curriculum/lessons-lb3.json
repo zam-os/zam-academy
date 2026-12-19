@@ -1,0 +1,368 @@
+[
+  {
+    "id": "bewegungsdiagramme",
+    "lb": 3,
+    "title": "Zeit, Ort und Geschwindigkeit im Diagramm",
+    "period": "Ph10 · Lernbereich 3 · alle Ausbildungsrichtungen",
+    "intro": "Lies aus zwei synchronen Diagrammen dieselbe Bewegung ab.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Lege Ursprung und positive Richtung fest und beschrifte Achsen mit Größen samt Einheiten. Im t-x-Diagramm ist die Steigung die Geschwindigkeit. Ein waagrechtes Stück bedeutet Stillstand. Eine steigende Gerade zeigt Bewegung mit konstanter positiver Geschwindigkeit. Im t-v-Diagramm ist die Steigung die Beschleunigung.",
+      "Konstante Beschleunigung liefert eine Gerade im t-v-Diagramm und eine quadratische Ortsfunktion. Die Fläche zwischen dem Geschwindigkeitsgraphen und der Zeitachse ist die Ortsänderung mit Vorzeichen. Ein Stück unter der Zeitachse liefert einen negativen Beitrag. Ausschließlich aus dem Ort eines einzelnen Messpunkts lässt sich die Geschwindigkeit nicht ablesen.",
+      "Beispiel: Eine Bahn fährt zuerst 3 s mit 2 m/s, dann 2 s mit −1 m/s. Die Flächen ergeben +6 m und −2 m. Der Endort liegt 4 m vom Start in positiver Richtung, während die zurückgelegte Strecke 8 m beträgt. Ein Video mit bekannter Bildrate und einer Längenskala liefert Ort-Zeit-Paare für eine eigene Messung."
+    ],
+    "takeaway": "Steigung von x(t) ergibt v. Steigung von v(t) ergibt a. Die vorzeichenbehaftete Fläche unter v(t) ergibt Δx.",
+    "formulas": [
+      "v = Δx / Δt (konstant)",
+      "a = Δv / Δt (konstant)"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Der Graph im t-x-Diagramm fällt geradlinig. Welche Aussage passt?",
+      "answer": "Die Geschwindigkeit ist konstant und negativ.",
+      "wrong": [
+        "Die Geschwindigkeit nimmt zu.",
+        "Die Beschleunigung ist konstant und negativ."
+      ],
+      "explanation": "Die Steigung ist konstant und negativ, also auch die Geschwindigkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Achsen und Flächen",
+      "instruction": "Ordne die Auswertung der richtigen Darstellung zu.",
+      "categories": [
+        "Steigung von x(t)",
+        "Steigung von v(t)",
+        "Fläche unter v(t)"
+      ],
+      "entries": [
+        {
+          "text": "Du suchst die Geschwindigkeit eines Wagens.",
+          "target": 0,
+          "feedback": "Ort pro Zeit ergibt m/s."
+        },
+        {
+          "text": "Du bestimmst, wie rasch sein Tempo in positiver Richtung zunimmt.",
+          "target": 1,
+          "feedback": "Geschwindigkeit pro Zeit ergibt m/s²."
+        },
+        {
+          "text": "Du bestimmst den Endort relativ zum Startort.",
+          "target": 2,
+          "feedback": "Geschwindigkeit mal Zeit ergibt bei der Flächenbilanz Meter."
+        }
+      ],
+      "conclusion": "Prüfe die Einheit, wenn du zwischen Steigung und Fläche schwankst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei gleichförmiger Fahrt liegen die Messpunkte bei (0 s; 1 m), (2 s; 5 m) und (4 s; 9 m). Erstelle beide Diagramme und gib die Ort-Zeit-Funktion an.",
+        "hints": [
+          "Beginne mit dem Startort.",
+          "Berechne die Steigung aus zwei Messpunkten."
+        ],
+        "model": "x(t) = 1 m + (2 m/s) · t. Im t-x-Diagramm steigt die Gerade ab 1 m; im t-v-Diagramm ist v = 2 m/s konstant.",
+        "criteria": [
+          "Achsen mit Einheiten",
+          "Steigung 2 m/s",
+          "Startort 1 m"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe hat v(0 s) = −2 m/s, v(2 s) = 0 m/s und v(4 s) = 2 m/s. Dazwischen hat der Graph konstante Steigung. Bestimme Endort relativ zum Start, Strecke und Ort des Wendepunkts der Fahrt.",
+        "hints": [
+          "Vergleiche die beiden Dreiecksflächen.",
+          "Beim Richtungswechsel ist v = 0."
+        ],
+        "model": "Die Flächen sind −2 m und +2 m. Die Ortsänderung ist null, die Gesamtstrecke 4 m und der Umkehrpunkt liegt 2 m in negativer Richtung vom Start.",
+        "criteria": [
+          "Beide Flächen richtig",
+          "Strecke und Ortsänderung getrennt",
+          "Umkehrpunkt lokalisiert"
+        ]
+      }
+    },
+    "model": "motion"
+  },
+  {
+    "id": "beschleunigung-freier-fall",
+    "lb": 3,
+    "title": "Beschleunigung und freier Fall",
+    "period": "Ph10 · Lernbereich 3 · alle Ausbildungsrichtungen",
+    "intro": "Vergleiche am Ort-Zeit-Graphen, wie sich gleichmäßige Beschleunigung bemerkbar macht.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Bei konstanter Beschleunigung gilt v(t) = v₀ + a · t. Der Ort ist x(t) = x₀ + v₀ · t + ½ · a · t². Der quadratische Beitrag kommt aus der Dreiecksfläche unter dem zusätzlichen Geschwindigkeitsanteil a · t. Bei a = 0 bleibt nur die lineare Bewegung.",
+      "Freier Fall nahe der Erdoberfläche lässt sich ohne Luftwiderstand durch g ≈ 9,81 m/s² modellieren. Wählst du unten positiv, gilt a = +g. In einem Vakuum haben verschieden schwere Gegenstände dieselbe Fallbeschleunigung. Im Alltag verändert Luftwiderstand die Bewegung, gerade bei kleinen Massen mit großen Flächen.",
+      "Beispiel: Ein Körper startet aus der Ruhe, unten ist positiv. Nach 0,5 s ist er rund 1,23 m gefallen und bewegt sich mit rund 4,91 m/s nach unten. Nach 1 s fällt er rund 4,91 m und erreicht 9,81 m/s. Doppelte Zeit ergibt doppelte Geschwindigkeit, aber vierfachen Fallweg."
+    ],
+    "takeaway": "Aus der Ruhe wächst der Weg bei konstanter Beschleunigung mit t².",
+    "formulas": [
+      "v(t) = v₀ + a · t",
+      "x(t) = x₀ + v₀ · t + ½ · a · t²",
+      "g ≈ 9,81 m/s²"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Du verdoppelst beim idealen Fall aus Ruhe die Fallzeit. Wie ändert sich der Fallweg?",
+      "answer": "Er vervierfacht sich.",
+      "wrong": [
+        "Er verdoppelt sich.",
+        "Er bleibt gleich."
+      ],
+      "explanation": "In der Wegfunktion aus Ruhe steht t²."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Modellannahmen erkennen",
+      "instruction": "Ordne die Beobachtung dem passenden Modell zu.",
+      "categories": [
+        "Gleichförmig",
+        "Konstante Beschleunigung",
+        "Konstante Beschleunigung unpassend"
+      ],
+      "entries": [
+        {
+          "text": "In jedem gleich langen Zeitabschnitt legt ein Wagen gleich viel Weg in dieselbe Richtung zurück.",
+          "target": 0,
+          "feedback": "Das ist mit konstanter Geschwindigkeit vereinbar."
+        },
+        {
+          "text": "Beim idealisierten Fall nimmt der Betrag der Geschwindigkeit in gleichen Zeiten gleich viel zu.",
+          "target": 1,
+          "feedback": "Das ist konstante Beschleunigung."
+        },
+        {
+          "text": "Ein fallender Kaffeefilter wird erst schneller und nähert sich dann einer Grenzgeschwindigkeit.",
+          "target": 2,
+          "feedback": "Während der Annäherung nimmt die Beschleunigung ab."
+        }
+      ],
+      "conclusion": "Vergleiche Geschwindigkeitsänderungen über gleich lange Zeitintervalle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Ball fällt aus der Ruhe. Berechne Weg und Tempo nach 0,8 s ohne Luftwiderstand und wähle eine positive Richtung.",
+        "hints": [
+          "Unten positiv macht g positiv.",
+          "Berechne v und x getrennt."
+        ],
+        "model": "v = 9,81 m/s² · 0,8 s = 7,848 m/s. Der Fallweg ist ½ · 9,81 m/s² · (0,8 s)² ≈ 3,139 m.",
+        "criteria": [
+          "Richtung festgelegt",
+          "Weg mit t²",
+          "Tempo mit Einheit"
+        ]
+      },
+      "2": {
+        "prompt": "Du lässt eine flache und eine zusammengeknüllte Kopie desselben Papierblatts aus gleicher Höhe los. Die Kugel kommt zuerst an. Plane einen Vergleich, der die Erklärung Luftwiderstand stärkt.",
+        "hints": [
+          "Beide Versionen haben annähernd dieselbe Masse.",
+          "Kontrolliere Höhe, Startzeit und die Orientierung des flachen Blatts."
+        ],
+        "model": "Wiederhole den Vergleich mit gleicher Abwurfhöhe und ohne Anschub. Variiere in einer dritten Reihe nur die Orientierung des flachen Blatts. Wenn die Ausrichtung die Zeiten ändert, obwohl Masse und Höhe gleich bleiben, stützt das den Einfluss des Luftwiderstands. Unsicher bleiben Luftzug und die wechselnde Orientierung während des Falls.",
+        "criteria": [
+          "Masse konstant",
+          "Orientierung gezielt variiert",
+          "Aussage und Unsicherheit getrennt"
+        ]
+      }
+    },
+    "model": "motion",
+    "calculation": "motion"
+  },
+  {
+    "id": "waagrechter-wurf",
+    "lb": 3,
+    "title": "Den waagrechten Wurf zerlegen",
+    "period": "Ph10 · Lernbereich 3 · alle Ausbildungsrichtungen",
+    "intro": "Beobachte getrennt, wie sich der Ball nach rechts und nach unten bewegt.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Ein Ball verlässt eine Tischkante in waagrechter Richtung. Lege den Ursprung an den Abwurfpunkt, x nach rechts und y nach unten. Ohne Luftwiderstand bleibt vₓ = v₀ konstant, während vᵧ = g · t wächst. Der Ort ist (x; y) = (v₀ · t; ½ · g · t²). Die beiden Teilbewegungen haben dieselbe Zeit.",
+      "Bei gegebener Höhe h folgt die Fallzeit aus h = ½ · g · t². Das anfängliche waagrechte Tempo ändert die Fallzeit im Modell nicht. Es ändert die Reichweite x = v₀ · t. Der Betrag der Auftreffgeschwindigkeit ergibt sich mit Pythagoras aus den beiden Komponenten.",
+      "Beispiel: Ein Ball startet waagrecht mit 3 m/s aus 1,25 m Höhe. Mit g ≈ 10 m/s² folgt t = 0,5 s. Er landet 1,5 m vom Tisch entfernt. Beim Auftreffen ist sein Geschwindigkeitsvektor (3; 5) m/s und der Betrag ungefähr 5,83 m/s."
+    ],
+    "takeaway": "Horizontal gleichförmig und vertikal frei fallend. Beide Komponenten beschreiben denselben Zeitpunkt.",
+    "formulas": [
+      "x = v₀ · t, y = ½ · g · t² (y nach unten)",
+      "t_Fall = √(2 · h / g)",
+      "v = √(vₓ² + vᵧ²)"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Zwei Bälle starten waagrecht aus derselben Höhe. Einer hat das doppelte horizontale Anfangstempo. Was zeigt das Modell ohne Luftwiderstand?",
+      "answer": "Gleiche Fallzeit, doppelte Reichweite.",
+      "wrong": [
+        "Doppelte Fallzeit, gleiche Reichweite.",
+        "Halbe Fallzeit, doppelte Reichweite."
+      ],
+      "explanation": "Nur die horizontale Teilbewegung hängt vom horizontalen Starttempo ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein Video auswerten",
+      "instruction": "Ordne den zu prüfenden Teil der Messung zu.",
+      "categories": [
+        "x-Koordinaten",
+        "y-Koordinaten",
+        "Beide Zeitreihen"
+      ],
+      "entries": [
+        {
+          "text": "Prüfe, ob die Abstände der Bilder horizontal gleich bleiben.",
+          "target": 0,
+          "feedback": "Bei gleicher Bildrate zeigt das konstantes vₓ."
+        },
+        {
+          "text": "Prüfe, ob die vertikalen Abstände je Bild zunehmen.",
+          "target": 1,
+          "feedback": "Bei einem zunächst waagrechten Wurf wächst vᵧ."
+        },
+        {
+          "text": "Berechne für dasselbe Bild den Betrag der Geschwindigkeit aus den Komponenten.",
+          "target": 2,
+          "feedback": "Für den Betrag brauchst du vₓ und vᵧ am selben Zeitpunkt."
+        }
+      ],
+      "conclusion": "Eine Seitenaufnahme mit Maßstab und Zeitstempeln liefert die Koordinaten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Ball startet mit 2 m/s aus 0,8 m Höhe. Rechne mit g ≈ 10 m/s². Bestimme Fallzeit, Reichweite und vertikale Auftreffgeschwindigkeit.",
+        "hints": [
+          "Löse zuerst die y-Gleichung.",
+          "Setze dieselbe Zeit in die x-Gleichung und vᵧ ein."
+        ],
+        "model": "t = √(2 · 0,8 m / (10 m/s²)) = 0,4 s. Daraus folgen x = 0,8 m und vᵧ = 4 m/s nach unten.",
+        "criteria": [
+          "Fallzeit richtig",
+          "Reichweite richtig",
+          "Vertikales Tempo samt Richtung"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Videoauswertung ergibt bei zwei Anlaufgeschwindigkeiten verschiedene Fallzeiten. Plane einen Kontrollversuch und erkläre zwei plausible Gründe für die Abweichung.",
+        "hints": [
+          "Halte Abwurfhöhe und Gegenstand fest.",
+          "Prüfe anhand der ersten Bilder die Abwurfrichtung."
+        ],
+        "model": "Verwende eine Führung, die waagrecht endet, und markiere eine feste Abwurfhöhe. Filme seitlich mit einer Längenskala und wiederhole beide Tempi. Ein schräger Abwurf erzeugt ein anfängliches vᵧ; ein falsch identifiziertes Startbild ändert die gemessene Zeit. Gib die Zeitauflösung aus der Bildrate an.",
+        "criteria": [
+          "Hypothese prüfbar",
+          "Kontrollierte Größen",
+          "Zwei konkrete Abweichungsquellen"
+        ]
+      }
+    },
+    "model": "throw",
+    "calculation": "throw"
+  },
+  {
+    "id": "anhalteweg",
+    "lb": 3,
+    "title": "Anhalteweg und Sicherheit im Verkehr",
+    "period": "Ph10 · Lernbereich 3 · alle Ausbildungsrichtungen",
+    "intro": "Trenne Reaktionsweg und Bremsweg und prüfe den Einfluss der Geschwindigkeit.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Der Anhalteweg setzt sich aus Reaktionsweg und Bremsweg zusammen. Während der vereinfachten Reaktionsphase bleibt v konstant. Der Weg ist v · tᵣ. Beim Bremsen mit konstantem Verzögerungsbetrag aᵦ ist der Bremsweg v² / (2 · aᵦ). Der Term folgt aus der Abnahme der Geschwindigkeit oder aus der Bilanz von Bewegungsenergie und Bremsarbeit.",
+      "Reaktionszeit hängt unter anderem von Aufmerksamkeit ab, die erreichbare Verzögerung von Fahrbahn, Reifen und Fahrzeug. Größere Geschwindigkeit erhöht den Reaktionsweg proportional und den Bremsweg quadratisch. Ein Assistenzsystem kann früher warnen oder bremsen; es ändert in diesem Modell die Reaktionszeit, während die Haftung die mögliche Verzögerung begrenzt.",
+      "Beispiel: Bei 36 km/h fährst du 10 m/s. Mit Reaktionszeit 1 s und Verzögerung 5 m/s² sind beide Teilwege 10 m lang. Bei 72 km/h sind sie 20 m und 40 m lang. In derselben Modellrechnung wächst der Anhalteweg also von 20 m auf 60 m."
+    ],
+    "takeaway": "Addiere beide Teilwege. Größeres Tempo wirkt besonders stark auf den Bremsweg.",
+    "formulas": [
+      "v in m/s = Zahlenwert in km/h geteilt durch 3,6",
+      "sᵣ = v · tᵣ",
+      "sᵦ = v² / (2 · aᵦ)"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Welcher Teilweg vervierfacht sich bei doppeltem Tempo und sonst gleichen Bedingungen?",
+      "answer": "Der Bremsweg.",
+      "wrong": [
+        "Der Reaktionsweg.",
+        "Der gesamte Anhalteweg."
+      ],
+      "explanation": "Nur der Bremsweg hängt quadratisch vom Tempo ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einflussgrößen zuordnen",
+      "instruction": "Welchen Modellterm verändert die Maßnahme direkt?",
+      "categories": [
+        "Reaktionsweg",
+        "Bremsweg",
+        "Beide Wege"
+      ],
+      "entries": [
+        {
+          "text": "Du wirst weniger abgelenkt und reagierst schneller.",
+          "target": 0,
+          "feedback": "Die Reaktionszeit wird kürzer."
+        },
+        {
+          "text": "Bei gleichem Tempo verbessert sich die Haftung und damit die mögliche Verzögerung.",
+          "target": 1,
+          "feedback": "Die Verzögerung steht im Nenner des Bremswegs."
+        },
+        {
+          "text": "Du fährst langsamer.",
+          "target": 2,
+          "feedback": "Die Geschwindigkeit steht in beiden Termen."
+        }
+      ],
+      "conclusion": "Prüfe, welche Ausgangsgröße sich ändert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Rad fährt mit 18 km/h. Berechne bei 1 s Reaktionszeit und 2,5 m/s² Verzögerung den Anhalteweg.",
+        "hints": [
+          "Rechne in m/s um.",
+          "Addiere die beiden Teilwege."
+        ],
+        "model": "18 km/h sind 5 m/s. Der Reaktionsweg ist (5 m/s) · 1 s = 5 m. Der Bremsweg ist (5 m/s)² / (2 · 2,5 m/s²) = 5 m. Der Anhalteweg beträgt 5 m + 5 m = 10 m.",
+        "criteria": [
+          "Umrechnung",
+          "Beide Teilwege",
+          "Summe richtig"
+        ]
+      },
+      "2": {
+        "prompt": "Bei 36 km/h erscheint ein Hindernis 23 m voraus. Vergleiche bei 0,8 s Reaktionszeit die Modellfälle aᵦ = 5 m/s² und aᵦ = 3 m/s². Bewerte Spielraum und mögliche Maßnahmen.",
+        "hints": [
+          "Reaktionsweg in beiden Fällen gleich.",
+          "Vergleiche erst die Ergebnisse mit 23 m, dann die Annahmen."
+        ],
+        "model": "Der Reaktionsweg ist 8 m. Mit 5 m/s² beträgt der Anhalteweg 18 m, also bleiben 5 m. Mit 3 m/s² sind es rund 24,67 m und das Fahrzeug erreicht das Hindernis vor dem Stillstand. Passe das Tempo der Sicht und Haftung an; die Modellwerte schwanken mit der Situation.",
+        "criteria": [
+          "Teilwege und beide Ergebnisse",
+          "Vergleich mit 23 m",
+          "Maßnahme und Modellgrenze genannt"
+        ]
+      }
+    },
+    "model": "braking",
+    "calculation": "braking"
+  }
+]

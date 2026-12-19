@@ -1,0 +1,75 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel",
+			"icon": "sprechen"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Vom Barock bis heute, Ganzschriften, Quellenkritik und filmische Gestaltung",
+			"icon": "lesen"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Exzerpt, Essay, Interpretation und Schreibkonferenz",
+			"icon": "schreiben"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Sprachphilosophie, Gesprächsanalyse, Satzbau, Stil und Fehlerdiagnose",
+			"icon": "sprache"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/deutsch/gueltig_ab_28_29",
+			"label": "Deutsch 13 ab 2028/29 · LehrplanPLUS - Fachoberschule - 13 - Deutsch - Fachlehrpläne"
+		},
+		{
+			"id": "bisher",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/deutsch/gueltig_bis_26_27",
+			"label": "Deutsch 13 · bisherige Fassung · LehrplanPLUS - Fachoberschule - 13 - Deutsch - Fachlehrpläne"
+		},
+		{
+			"id": "nathan",
+			"url": "https://www.projekt-gutenberg.org/lessing/nathan/nathan.html",
+			"label": "Projekt Gutenberg · Nathan der Weise – Gotthold Ephraim Lessing"
+		},
+		{
+			"id": "kafka",
+			"url": "https://de.wikisource.org/wiki/Die_Verwandlung",
+			"label": "Franz Kafka · Die Verwandlung – Wikisource"
+		},
+		{
+			"id": "barock",
+			"url": "https://de.wikisource.org/wiki/Es_ist_alles_eitel",
+			"label": "Andreas Gryphius · Es ist alles eitel – Wikisource"
+		},
+		{
+			"id": "prom",
+			"url": "https://de.wikisource.org/wiki/Prometheus_(Gedicht)",
+			"label": "Johann Wolfgang von Goethe · Prometheus (Gedicht, frühe Fassung) – Wikisource"
+		},
+		{
+			"id": "ideal",
+			"url": "https://de.wikisource.org/wiki/Das_G%C3%B6ttliche",
+			"label": "Johann Wolfgang von Goethe · Das Göttliche – Wikisource"
+		},
+		{
+			"id": "mond",
+			"url": "https://de.wikisource.org/wiki/Mondnacht",
+			"label": "Joseph von Eichendorff · Mondnacht – Wikisource"
+		},
+		{
+			"id": "regeln",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"label": "Rat für deutsche Rechtschreibung · Regeln und Wörterverzeichnis"
+		}
+	]
+}

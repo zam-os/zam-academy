@@ -1,0 +1,436 @@
+[
+	{
+		"id": "e11-dystopian-future",
+		"stage": "future",
+		"title": "Read a dystopian warning",
+		"skill": "Eine dystopische Kurzform als Zukunftsvision lesen, Regeln, Erzählsicht und Warnwirkung mit der Gegenwart verknüpfen.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"british-library"
+		],
+		"paragraphs": [
+			"Dystopie verlängert einen realen Trend in eine warnende Systemlogik. Regeln, Kontrolle, Sprache, Rollen und Ausnahmen zeigen, wie die Gesellschaft funktioniert. Die Erzählperspektive begrenzt Wissen und kann Unterdrückung normalisieren.",
+			"Die Warnform ist keine sichere Prognose. Analyse trennt narrativen Prozess, persönlichen Konflikt, Spiegel zur Gegenwart und offene ethische Frage."
+		],
+		"material": "In 2044 access rights depend on a daily score. The narrator calls it fair until a neighbour loses travel rights after a missing sensor record. The appeal remains unanswered, and missing data becomes missing trust.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes dystopia analytically useful?",
+			"answer": "It extends a present tendency into a coherent warning system.",
+			"wrong": [
+				"It predicts one exact date.",
+				"It makes every tool evil."
+			],
+			"explanation": "Extrapolation prüft Folgen, ohne Zukunft zu beweisen."
+		},
+		"takeaway": "Dystopie = Trend + Systemregel + begrenzte Perspektive + Warnfrage. Als Gegenwartsanalyse, nicht Prognose lesen.",
+		"practice": [
+			{
+				"prompt": "A dystopian warning is not a ___.",
+				"answers": [
+					"prediction"
+				],
+				"feedback": "Dystopie extrapoliert, beweist aber keine Zukunft."
+			},
+			{
+				"prompt": "A limited narrator may treat control as ___.",
+				"answers": [
+					"normal"
+				],
+				"feedback": "Die Sicht kann die Logik normalisieren."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Identify trend, system rule and doubt.",
+				"model": "Trend: constant data. Rule: score controls access. Doubt: a missing record becomes lost trust, and appeal is open.",
+				"criteria": [
+					"Der gegenwärtige Trend, den die Geschichte extrapoliert, ist benannt.",
+					"Die Systemregel verbindet Datenscore und Zugang als Ursache/Folge.",
+					"Der offene Appeal dient als Beleg für Zweifel, Verantwortung und Warnfrage."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an ending with an ethical question.",
+				"model": "A panel sees hundreds of missing-record cases and calls for a public vote on whether data absence may remove rights. Technology does not settle the issue.",
+				"criteria": [
+					"Das Ende führt zu einer gesellschaftlichen oder ethischen Entscheidung.",
+					"Technik beendet den Konflikt nicht automatisch.",
+					"Die Warnfrage bleibt konkret mit Rechteverlust und Verantwortung verbunden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Trend, Systemregel oder Warnfrage?",
+				"pieces": [
+					{
+						"id": "trend",
+						"label": "Data score",
+						"note": "Ein gegenwärtiger Trend wird extrapoliert."
+					},
+					{
+						"id": "rule",
+						"label": "Access follows score",
+						"note": "Daten werden in Rechte übersetzt."
+					},
+					{
+						"id": "doubt",
+						"label": "Open appeal",
+						"note": "Fehler und Verantwortung bleiben sichtbar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rule",
+					"label": "No record, so no travel right.",
+					"explanation": "Daten werden in Rechte übersetzt."
+				},
+				{
+					"answer": "doubt",
+					"label": "The final appeal has no answer.",
+					"explanation": "Fehler und Verantwortung bleiben sichtbar."
+				},
+				{
+					"answer": "trend",
+					"label": "Routine data begins to rank citizens.",
+					"explanation": "Ein gegenwärtiger Trend wird extrapoliert."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-technology-futures",
+		"stage": "future",
+		"title": "Imagine technology with trade-offs",
+		"skill": "Technologische Zukunftsentwürfe mit Chancen, Fehlertoleranz, Zugang und Verantwortung entwerfen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein technischer Zukunftstext bleibt politisch: Wer erhält Zugang, welche Daten sind nötig, wer trägt Kosten, wer entscheidet über Fehler und was geschieht bei Ausfall? Diese Fragen sind Teil der Idee, nicht ihr Nachtrag.",
+			"Szenarien benennen Annahme, Wirkung, Gegenindikator und Fallback. Vergleich mit Vergangenheit verhindert das Klischee, Innovation löse jedes Problem; Technik verändert Arbeit und Verantwortung."
+		],
+		"material": "A school proposes AI transport planning. Scenario A assumes complete data and faster routes. Scenario B assumes missing records and power failure. A responsible plan includes human routes and fixed schedules if the system fails.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What belongs in a credible future scenario?",
+			"answer": "Assumption, effect, failure case and fallback.",
+			"wrong": [
+				"A promise that nothing fails.",
+				"A product name without users."
+			],
+			"explanation": "Szenarien prüfen Chancen und Ausfall."
+		},
+		"takeaway": "Zukunft = Ziel + Annahme + Wirkung + Risikosignal + Fallback. Zugang, Vergangenheit und Verantwortung mitdenken.",
+		"practice": [
+			{
+				"prompt": "A future plan needs a ___ for system failure.",
+				"answers": [
+					"fallback"
+				],
+				"feedback": "Fehlertoleranz hält Kernzugang."
+			},
+			{
+				"prompt": "A scenario rests on an explicit ___.",
+				"answers": [
+					"assumption"
+				],
+				"feedback": "Annahmen müssen sichtbar sein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a best case and failure case for transport AI.",
+				"model": "Best: consented data reduces waits. Failure: missing records and power loss create blind spots. Fallback: staff and fixed public timetable continue.",
+				"criteria": [
+					"Die optimistische Annahme ist ausdrücklich sichtbar.",
+					"Best Case und glaubwürdiger Ausfall unterscheiden Nutzung, Daten und Risiko.",
+					"Ein funktionaler Fallback erhält den Kernservice ohne das System."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare past, present and proposed transport.",
+				"model": "Past fixed timetables reduced uncertainty. Present live data improves updates. Future responsive routes help only if equality and offline service remain.",
+				"criteria": [
+					"Vergangenheit, Gegenwart und Zukunft beantworten dieselbe Leitfrage.",
+					"Technik wird an dauerhaften Bedürfnissen statt bloßer Neuheit gemessen.",
+					"Zugang, Offline-Alternative oder Verantwortung begrenzen die Projektion."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Annahme, Wirkung oder Fallback?",
+				"pieces": [
+					{
+						"id": "assumption",
+						"label": "Complete and consented data",
+						"note": "Projektion hängt von überprüfbaren Annahmen ab."
+					},
+					{
+						"id": "effect",
+						"label": "Routes respond faster",
+						"note": "Erwartete Wirkung ist mit dem Ziel verbunden."
+					},
+					{
+						"id": "fallback",
+						"label": "Offline timetable",
+						"note": "Reserve erhält Zugang bei Ausfall."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "fallback",
+					"label": "Paper timetable and staff route",
+					"explanation": "Reserve erhält Zugang bei Ausfall."
+				},
+				{
+					"answer": "assumption",
+					"label": "Missing records are not neutral.",
+					"explanation": "Projektion hängt von überprüfbaren Annahmen ab."
+				},
+				{
+					"answer": "effect",
+					"label": "Wait time falls for named groups.",
+					"explanation": "Erwartete Wirkung ist mit dem Ziel verbunden."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-social-cultural-change",
+		"stage": "future",
+		"title": "Future culture: continuity and change",
+		"skill": "Gesellschaftlich-kulturellen Wandel als Mischung aus Innovation, Gewohnheit, Generation und Identität darstellen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Kultureller Wandel verläuft nicht gleichmäßig. Medien, Arbeit und Mobilität erzeugen neue Möglichkeiten, während Sprache, Ritual, Familie und Erinnerung weiterbestehen oder neu gedeutet werden. Generation ist keine feste Meinung.",
+			"Eine Zukunftserzählung braucht Kontinuität und Veränderung. Perspektivwechsel zeigt, was Figuren schützen, ausprobieren und als Zugehörigkeit verstehen. Zukunft besteht nicht nur aus Geräten."
+		],
+		"material": "A future public meal moves from a hall to online booking. Older residents value conversation, younger ones value flexible times, a new family uses the meals to learn the area. A hybrid model keeps an unbooked table.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What creates convincing cultural future?",
+			"answer": "Change and continuity are negotiated through people, practices and access.",
+			"wrong": [
+				"Everyone adopts one behaviour.",
+				"Only devices indicate the future."
+			],
+			"explanation": "Konflikt, Anpassung und soziale Praxis gehören zusammen."
+		},
+		"takeaway": "Kulturelle Zukunft = Wandel + Kontinuität + Zugang + Zugehörigkeit. Generation differenzieren, Technik nicht mit sozialer Praxis gleichsetzen.",
+		"practice": [
+			{
+				"prompt": "A familiar ritual maintains ___.",
+				"answers": [
+					"belonging"
+				],
+				"feedback": "Rituale stützen Zugehörigkeit."
+			},
+			{
+				"prompt": "Online choice can create a new ___.",
+				"answers": [
+					"barrier"
+				],
+				"feedback": "Gerätezwang kann ausschließen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write two perspectives and one shared need.",
+				"model": "Older resident: familiar conversation. Younger resident: flexible booking. New family: low-threshold welcome. Shared need: an event that keeps choice and contact.",
+				"criteria": [
+					"Zwei Bewohnerperspektiven verfolgen unterschiedliche Bedürfnisse.",
+					"Ein gemeinsames Bedürfnis verbindet persönliche Begegnung und flexible Nutzung.",
+					"Die vorgeschlagene Lösung erhält sozialen und digitalen Zugang."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Add a 20-year change with one continuity.",
+				"model": "In 2046 booking uses several languages and remains available offline. Continuity: a shared weekly table. Conflict: anonymity versus long-term community bonds.",
+				"criteria": [
+					"Die 20-Jahres-Veränderung ist konkret und folgt aus heutiger Organisation.",
+					"Mindestens eine soziale Kontinuität bleibt erhalten.",
+					"Der Wertekonflikt wird ohne feste Generationenstereotype dargestellt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kontinuität, Wandel oder Zugang?",
+				"pieces": [
+					{
+						"id": "continuity",
+						"label": "Shared table",
+						"note": "Ritual hält Begegnung und Erinnerung."
+					},
+					{
+						"id": "change",
+						"label": "Digital booking",
+						"note": "Neue Organisation verändert Zeiten."
+					},
+					{
+						"id": "access",
+						"label": "Unbooked option",
+						"note": "Zugang bleibt auch ohne Gerät."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "continuity",
+					"label": "The monthly meal remains familiar.",
+					"explanation": "Ritual hält Begegnung und Erinnerung."
+				},
+				{
+					"answer": "change",
+					"label": "Booking adapts to work times.",
+					"explanation": "Neue Organisation verändert Zeiten."
+				},
+				{
+					"answer": "access",
+					"label": "Keep seats for people without a phone.",
+					"explanation": "Zugang bleibt auch ohne Gerät."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-political-futures",
+		"stage": "future",
+		"title": "Compare political futures",
+		"skill": "Politische Kulturen und Werte in Zukunftsvisionen vergleichen und Perspektivwechsel begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Politische Zukunftsentwürfe arbeiten mit Freiheit, Gleichheit, Sicherheit, Beteiligung und Nachhaltigkeit. Institutionen und Verfahren zeigen, welcher Wert im Konflikt Priorität erhält; keine Zukunftsform ist wertneutral.",
+			"Vergleich braucht gleiche Kategorien und unterschiedliche historische Kontexte. Trade-offs werden transparent, indem historische Erfahrung einer Figur erklärt wird statt die eigene Präferenz als Naturrecht zu behandeln."
+		],
+		"material": "Charter A gives emergency decisions to a small council. Charter B requires a slower public vote. A refugee values speed because delay once cost safety; an activist values oversight because emergency power once became permanent.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a political future comparison useful?",
+			"answer": "Use shared criteria and explain how history shapes values.",
+			"wrong": [
+				"Rank one model as natural.",
+				"Ignore who holds emergency power."
+			],
+			"explanation": "Kriterien und historische Perspektiven machen den Trade-off prüfbar."
+		},
+		"takeaway": "Politische Zukunft = Werte + Institution + Verfahren + Akteure. Gleiche Kriterien und historische Erfahrungen sichtbar machen.",
+		"practice": [
+			{
+				"prompt": "Crisis power needs a time ___.",
+				"answers": [
+					"limit"
+				],
+				"feedback": "Fristen begrenzen Ausnahmevollmacht."
+			},
+			{
+				"prompt": "Equal voice needs public ___.",
+				"answers": [
+					"participation"
+				],
+				"feedback": "Beteiligung bringt Erfahrungen ins Verfahren."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare A and B by speed, oversight and historical concern.",
+				"model": "A is fast but concentrates power. B is slow but adds oversight. A review clause can answer fear of both delay and permanent power.",
+				"criteria": [
+					"Tempo, Kontrolle und historische Erfahrung bilden die gemeinsamen Kriterien.",
+					"Charter A und B werden nach denselben Maßstäben verglichen.",
+					"Eine Review- oder Sunset-Klausel antwortet auf beide Risiken."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a role discussion and neutral synthesis.",
+				"model": "Refugee: emergency action can protect now. Activist: review prevents permanence. Shared rule: action should be immediate, time-limited and appealable.",
+				"criteria": [
+					"Beide Rollen begründen ihren Wert aus einer unterschiedlichen Erfahrung.",
+					"Die Synthese respektiert schnellen Schutz und begrenzte Macht.",
+					"Die gemeinsame Regel enthält Tempo, Befristung und überprüfbare Einspruchsmöglichkeit."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Tempo, Kontrolle oder Erfahrung?",
+				"pieces": [
+					{
+						"id": "speed",
+						"label": "Quick decision",
+						"note": "Tempo kann Schutz erhöhen."
+					},
+					{
+						"id": "oversight",
+						"label": "Review and vote",
+						"note": "Kontrolle begrenzt Macht."
+					},
+					{
+						"id": "history",
+						"label": "Past emergency",
+						"note": "Erfahrung prägt den Wert von Sicherheit oder Freiheit."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "oversight",
+					"label": "Set a sunset and public review.",
+					"explanation": "Kontrolle begrenzt Macht."
+				},
+				{
+					"answer": "history",
+					"label": "Delay once cost safety.",
+					"explanation": "Erfahrung prägt den Wert von Sicherheit oder Freiheit."
+				},
+				{
+					"answer": "speed",
+					"label": "Act immediately in the crisis.",
+					"explanation": "Tempo kann Schutz erhöhen."
+				}
+			]
+		}
+	}
+]

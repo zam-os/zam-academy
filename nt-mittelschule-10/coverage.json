@@ -1,0 +1,464 @@
+{
+	"curriculum": {
+		"M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/nt/mittlere-reife-klasse"
+	},
+	"curriculum_sha256": {
+		"M": "5df4fe677f9000b87f5bfaa0eff7eea1abdfcb00e98e463aadbf557a1b4fef5b"
+	},
+	"checked": "2026-12-05",
+	"scope": {
+		"sections": [
+			"1",
+			"2",
+			"3.1",
+			"3.2",
+			"3.3",
+			"3.4",
+			"4.1",
+			"4.2",
+			"4.3"
+		],
+		"note": "The whole Fachlehrplan Natur und Technik 10 of the Mittelschule (only the Mittlere-Reife-Klasse has Grade 10): Lernbereich 1 (scientific methods), 2 (digital technology), 3 (biology: brain, hormones, evolution, cell nucleus and genetics) and 4 (chemistry: periodic table and bonding, carbon chemistry; physics: linear and accelerated motion). Real experiments, research and discussions are supported, not claimed (status supported).",
+		"not_covered": []
+	},
+	"neighbours": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/mittlere-reife-klasse",
+			"title": "LehrplanPLUS - Mittelschule - 9 - Natur und Technik - Fachlehrpläne",
+			"sha256": "b602ed8e2fe0773fea1110f03acc778ec2146112239e902636715cddf720b0ee"
+		}
+	],
+	"rows": [
+		{
+			"id": "M-1-1",
+			"track": "M",
+			"lb": "1",
+			"competence": "beurteilen die Aussagekraft von erhobenen oder recherchierten Daten und finden in diesen Daten Trends, Strukturen und Beziehungen zu den im Unterricht behandelten Themen.",
+			"lessons": [
+				"daten-auswerten"
+			],
+			"status": "implemented",
+			"evidence": "The data lab shows model data series (cress growth, braking distances, a series without a trend); tasks ask for trends, outliers and the limits of a small sample."
+		},
+		{
+			"id": "M-1-2",
+			"track": "M",
+			"lb": "1",
+			"competence": "zeigen weitgehend selbständig Verknüpfungen zwischen gesellschaftlichen, technischen und ökologischen Entwicklungen und Erkenntnissen der Naturwissenschaften auf.",
+			"lessons": [
+				"bewerten-nachhaltig",
+				"digitale-geraete",
+				"kunststoff-recycling"
+			],
+			"status": "implemented",
+			"evidence": "The value matrix weighs ecological, economic and social criteria of everyday decisions; Digitaltechnik and Kunststoffe link physics and chemistry to society and environment."
+		},
+		{
+			"id": "M-1-3",
+			"track": "M",
+			"lb": "1",
+			"competence": "diskutieren Arbeitsergebnisse und Sachverhalte unter verschiedenen Gesichtspunkten fachlich korrekt und folgerichtig, vertreten ihre Standpunkte zu naturwissenschaftlichen Sachverhalten und reflektieren Einwände kritisch.",
+			"lessons": [
+				"medien-pruefen",
+				"bewerten-nachhaltig",
+				"humangenetik"
+			],
+			"status": "supported",
+			"evidence": "Quick checks and tasks ask for consistent arguments and counter-arguments (media claims, value matrix, reproductive medicine). The discussion itself, defending a position and answering objections, stays in class."
+		},
+		{
+			"id": "M-1-4",
+			"track": "M",
+			"lb": "1",
+			"competence": "prüfen Darstellungen zu naturwissenschaftlichen Themen in verschiedenen Medien hinsichtlich ihrer fachlichen Richtigkeit.",
+			"lessons": [
+				"medien-pruefen"
+			],
+			"status": "implemented",
+			"evidence": "The media check lab presents claims (e.g. the 10 % brain myth, cloning, \"man descends from the ape\") to be judged factually right or wrong with a reason."
+		},
+		{
+			"id": "M-1-5",
+			"track": "M",
+			"lb": "1",
+			"competence": "ordnen naturwissenschaftliche Sachverhalte in historische, gesellschaftliche oder ökologische Zusammenhänge ein und bewerten Handlungsoptionen im Sinne der Nachhaltigkeit.",
+			"lessons": [
+				"bewerten-nachhaltig",
+				"digitale-geraete",
+				"stammesgeschichte-mensch"
+			],
+			"status": "implemented",
+			"evidence": "The value matrix rates options for sustainability; device history and human evolution place findings in their historical context."
+		},
+		{
+			"id": "M-1-6",
+			"track": "M",
+			"lb": "1",
+			"competence": "legen ein Wertesystem zugrunde, um normative Aussagen zu naturwissenschaftlichen Themen zu beurteilen.",
+			"lessons": [
+				"bewerten-nachhaltig",
+				"humangenetik"
+			],
+			"status": "implemented",
+			"evidence": "Learners set their own weights (value system) in the value matrix and see how the ranking follows; the human genetics lab separates legal facts from normative statements."
+		},
+		{
+			"id": "M-2-1",
+			"track": "M",
+			"lb": "2",
+			"competence": "beschreiben die Vorteile der modernen Digitaltechnik, indem sie die historische Entwicklung von digitalen Geräten aus ihrem Alltag recherchieren.",
+			"lessons": [
+				"digitale-geraete"
+			],
+			"status": "supported",
+			"evidence": "The device-history lab compares analogue and digital devices of everyday life and their advantages. Researching the history of one's own devices stays in class."
+		},
+		{
+			"id": "M-2-2",
+			"track": "M",
+			"lb": "2",
+			"competence": "beschreiben den Unterschied zwischen digitalen und analogen Signalen und erklären anhand vereinfachter Darstellungen ein Verfahren zur Umwandlung analoger in digitale Signale.",
+			"lessons": [
+				"analog-digital"
+			],
+			"status": "implemented",
+			"evidence": "The A/D converter lab samples an analogue signal with adjustable rate and resolution; tasks count levels and data amounts."
+		},
+		{
+			"id": "M-2-3",
+			"track": "M",
+			"lb": "2",
+			"competence": "erklären das Prinzip der Datenverarbeitung eines Computers, indem sie natürliche Zahlen vom Dezimalsystem in das Binärsystem umwandeln.",
+			"lessons": [
+				"binaersystem"
+			],
+			"status": "implemented",
+			"evidence": "The binary lab switches bits on and off; generated tasks convert decimal to binary numbers."
+		},
+		{
+			"id": "M-2-4",
+			"track": "M",
+			"lb": "2",
+			"competence": "führen einfache, selbst geplante Experimente zu logischen Schaltungen durch, um damit die Verarbeitung digitaler Signale durch Transistoren im Prozessor zu beschreiben.",
+			"lessons": [
+				"logische-schaltungen"
+			],
+			"status": "supported",
+			"evidence": "The logic-gate lab simulates AND, OR and NOT with transistor switches and truth tables. Planning and building real circuits stays in class."
+		},
+		{
+			"id": "M-2-5",
+			"track": "M",
+			"lb": "2",
+			"competence": "vergleichen aktuelle Medien zur digitalen Datenübertragung und ‑speicherung, um diese zu bewerten.",
+			"lessons": [
+				"datenuebertragung",
+				"datenspeicher"
+			],
+			"status": "implemented",
+			"evidence": "Labs compare transmission media (Bluetooth, WLAN, 5G, DSL, fibre) by rate, security and interference, and storage media (optical, magnetic, electronic) by capacity and durability; tasks compute transfer times and capacities."
+		},
+		{
+			"id": "M-2-6",
+			"track": "M",
+			"lb": "2",
+			"competence": "beurteilen Chancen und Risiken der digitalen Technik, um den eigenen Umgang mit modernen Kommunikationsgeräten zu reflektieren.",
+			"lessons": [
+				"chancen-risiken"
+			],
+			"status": "implemented",
+			"evidence": "The digital-balance lab judges everyday situations (app permissions, open WLAN, …) by chances and risks; quick checks on data protection, cyberbullying and health."
+		},
+		{
+			"id": "M-3.1-1",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "erläutern die zentrale Bedeutung des menschlichen Gehirns im Nervensystem.",
+			"lessons": [
+				"gehirn"
+			],
+			"status": "implemented",
+			"evidence": "The brain map assigns functions (movement, vision, speech, balance, vital functions) to brain regions and explains its central role in the nervous system."
+		},
+		{
+			"id": "M-3.1-2",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "beschreiben den Aufbau und die Vernetzung von Nerven und Nervenzellen, um die Bedeutung der Synapsen bei der Reizleitung zu erläutern.",
+			"lessons": [
+				"nervenzelle"
+			],
+			"status": "implemented",
+			"evidence": "The synapse lab varies impulse rate and substances (transmitter, blocker); tasks compute conduction times."
+		},
+		{
+			"id": "M-3.1-3",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "stellen Ursachen, Symptome sowie Therapie- und Präventionsmöglichkeiten dar, indem sie anhand ausgewählter Medien zu einer Erkrankung des Gehirns oder des Nervensystems recherchieren.",
+			"lessons": [
+				"gehirn-erkrankungen"
+			],
+			"status": "supported",
+			"evidence": "The lesson presents Parkinson's disease (causes, symptoms, L‑Dopa therapy, prevention) with a dopamine model. Researching a disease in selected media stays in class."
+		},
+		{
+			"id": "M-3.2-1",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "beschreiben die Funktionsweise der Hormone als biochemische Signalstoffe im Körper. Sie benennen wichtige Wirkungsbereiche, um die Bedeutung der Hormone für die Stoffwechselvorgänge des Körpers zu erklären.",
+			"lessons": [
+				"hormone"
+			],
+			"status": "implemented",
+			"evidence": "The hormone-lock lab matches hormones to receptors (key–lock principle); the lesson names glands and their effects on metabolism."
+		},
+		{
+			"id": "M-3.2-2",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "erläutern die Steuerung einer Körperfunktion durch Hormone mittels idealtypischer Schemazeichnungen.",
+			"lessons": [
+				"blutzucker-regelkreis"
+			],
+			"status": "implemented",
+			"evidence": "The glucose lab shows the blood sugar control loop with insulin and glucagon in a schematic drawing, for a healthy person and type 1 diabetes."
+		},
+		{
+			"id": "M-3.2-3",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "erläutern das Zusammenwirken von Nerven- und Hormonsystem bei der Reaktion auf Stressoren, um Verhaltensweisen zur Stressbewältigung und ‑prävention zu bewerten.",
+			"lessons": [
+				"stress"
+			],
+			"status": "implemented",
+			"evidence": "The stress lab shows alarm, resistance and exhaustion phases with nerve and hormone signals; learners rate coping strategies (sport, breaks, sleep)."
+		},
+		{
+			"id": "M-3.3-1",
+			"track": "M",
+			"lb": "3.3",
+			"competence": "ordnen Leitfossilien erdgeschichtlich ein, um den Verlauf der Stammesentwicklung zu beschreiben.",
+			"lessons": [
+				"fossilien"
+			],
+			"status": "implemented",
+			"evidence": "The fossil-layer lab assigns index fossils (trilobite, ammonite, Archaeopteryx …) to eras; tasks use the geological clock."
+		},
+		{
+			"id": "M-3.3-2",
+			"track": "M",
+			"lb": "3.3",
+			"competence": "beschreiben Mutation, Selektion und Isolation als Evolutionsfaktoren, um die Bildung neuer Arten zu erklären.",
+			"lessons": [
+				"evolutionsfaktoren"
+			],
+			"status": "implemented",
+			"evidence": "The selection lab models the peppered moth (mutation, selection over generations); the lesson explains isolation and speciation."
+		},
+		{
+			"id": "M-3.3-3",
+			"track": "M",
+			"lb": "3.3",
+			"competence": "beschreiben die Entwicklungsgeschichte des Menschen an einem Stammbaum, indem sie wichtige Entwicklungsschritte und deren Vorteile erklären.",
+			"lessons": [
+				"stammesgeschichte-mensch"
+			],
+			"status": "implemented",
+			"evidence": "The human-evolution lab places hominins on a time line and family tree with their developmental steps (upright gait, tool use, brain size) and their advantages."
+		},
+		{
+			"id": "M-3.4-1",
+			"track": "M",
+			"lb": "3.4",
+			"competence": "beschreiben anhand von Schemazeichnungen die Vorgänge bei der Bildung der Geschlechtszellen und erklären die Kombinationen von Chromosomen als Ergebnis der Meiose an einem Modell.",
+			"lessons": [
+				"meiose"
+			],
+			"status": "implemented",
+			"evidence": "The meiosis lab steps through the formation of germ cells with schematic chromosome drawings; tasks compute combinations 2ⁿ."
+		},
+		{
+			"id": "M-3.4-2",
+			"track": "M",
+			"lb": "3.4",
+			"competence": "stellen den molekularen Aufbau der DNA mithilfe geeigneter Modelle anschaulich dar und erklären ihre Verdopplung sowie die Bildung von Proteinen.",
+			"lessons": [
+				"dna",
+				"proteinbiosynthese"
+			],
+			"status": "implemented",
+			"evidence": "The DNA lab models the double helix and its replication; the protein-synthesis lab transcribes and translates a short gene, including a point mutation."
+		},
+		{
+			"id": "M-3.4-3",
+			"track": "M",
+			"lb": "3.4",
+			"competence": "erläutern eine Methode der Gentechnik und bewerten deren Chancen und Risiken.",
+			"lessons": [
+				"gentechnik"
+			],
+			"status": "implemented",
+			"evidence": "The gene-tech lab steps through cloning (Dolly) and gene pharming; quick checks weigh chances and risks."
+		},
+		{
+			"id": "M-3.4-4",
+			"track": "M",
+			"lb": "3.4",
+			"competence": "stellen zu einem Bereich der angewandten Humangenetik wissenschaftliche Grundlagen und Probleme dar und diskutieren sie unter Einbeziehung rechtlicher und ethischer Aspekte, um einen eigenen Standpunkt zu beziehen.",
+			"lessons": [
+				"humangenetik"
+			],
+			"status": "supported",
+			"evidence": "The lesson presents in‑vitro fertilisation with its scientific basis, success rates and legal limits (Embryonenschutzgesetz); the lab sorts statements. Discussing and taking one's own position stays in class."
+		},
+		{
+			"id": "M-4.1-1",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "erklären unter Einbeziehung der Nebengruppenelemente maßgebliche Ordnungskriterien, um die Anordnung der Elemente im Periodensystem zu beschreiben.",
+			"lessons": [
+				"periodensystem"
+			],
+			"status": "implemented",
+			"evidence": "The periodic-table lab shows the first 36 elements with shell model, periods, main groups and the transition elements (Nebengruppen) from scandium on."
+		},
+		{
+			"id": "M-4.1-2",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "nutzen Modelle, um an ausgewählten Elementen mithilfe der Edelgasregel das Bindungsverhalten zu begründen.",
+			"lessons": [
+				"ionenbindung",
+				"metallbindung",
+				"elektronenpaarbindung"
+			],
+			"status": "implemented",
+			"evidence": "Models of ionic bonding (electron transfer to noble gas configuration, ratio formulas), metallic bonding (electron gas) and electron-pair bonding, each justified with the noble gas rule."
+		},
+		{
+			"id": "M-4.1-3",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "nutzen Angaben zur Elektronegativität chemischer Elemente, um zwischen polaren und unpolaren Elektronenpaarbindungen zu unterscheiden.",
+			"lessons": [
+				"elektronenpaarbindung"
+			],
+			"status": "implemented",
+			"evidence": "The electronegativity lab compares bond partners on the Pauling scale and classifies the bond by ΔEN (rule of thumb)."
+		},
+		{
+			"id": "M-4.1-4",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "begründen Eigenschaften des Wassers mit dessen Dipolcharakter.",
+			"lessons": [
+				"wasser"
+			],
+			"status": "implemented",
+			"evidence": "The water lab explains the deflected water jet, hydration of salts and the high boiling point with the dipole and hydrogen bonds."
+		},
+		{
+			"id": "M-4.2-1",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "beschreiben mithilfe von Modellen das Cracken von längerkettigen Alkanen zur Gewinnung von Alkenen und vergleichen es mit Crackverfahren in der Technik.",
+			"lessons": [
+				"cracken-alkene"
+			],
+			"status": "implemented",
+			"evidence": "The cracking lab splits long-chain alkanes into an alkane and an alkene (formulas and carbon skeletons); the lesson compares thermal (steam) and catalytic cracking."
+		},
+		{
+			"id": "M-4.2-2",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "schließen vom Molekülbau verschiedener organischer Stoffe auf typische Eigenschaften und Verwendungsmöglichkeiten.",
+			"lessons": [
+				"molekuel-eigenschaften"
+			],
+			"status": "implemented",
+			"evidence": "The structure-property lab compares boiling points, state at 20 °C, water solubility and uses of alkanes and alkanols by chain length and OH group."
+		},
+		{
+			"id": "M-4.2-3",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "beschreiben an ausgewählten Beispielen schematisch die Prinzipien verschiedener Reaktionstypen zur Herstellung von Kunststoffen, zeichnen die Strukturformeln von Edukten (Monomere) sowie Produkten (Polymere) und erläutern die Einsatzmöglichkeiten der entstandenen Kunststoffe.",
+			"lessons": [
+				"kunststoffe-herstellen"
+			],
+			"status": "implemented",
+			"evidence": "The polymer lab links monomers by polymerisation (PE, PP) and polycondensation (PET, polyamide) with released water; the lesson shows monomer and polymer formulas and uses. Drawing structural formulas by hand stays in class."
+		},
+		{
+			"id": "M-4.2-4",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "diskutieren Möglichkeiten und Grenzen des Kunststoffrecyclings, um den eigenen Umgang mit Kunststoffen unter dem Aspekt der Nachhaltigkeit zu reflektieren.",
+			"lessons": [
+				"kunststoff-recycling"
+			],
+			"status": "implemented",
+			"evidence": "The recycling lab rates material, feedstock and energy recovery for three items, including limits (mixed films, downcycling); tasks on recyclate shares, quick checks on microplastics and one's own use. The class discussion stays in class."
+		},
+		{
+			"id": "M-4.2-5",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "beschreiben schematisch die Reinigungswirkung von Waschsubstanzen und exemplarisch deren Umweltverträglichkeit.",
+			"lessons": [
+				"waschmittel"
+			],
+			"status": "implemented",
+			"evidence": "The surfactant lab shows head and tail of surfactants, micelles and dosing in a particle model; the lesson covers biodegradability and correct dosing."
+		},
+		{
+			"id": "M-4.3-1",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "erstellen Weg-Zeit-, Geschwindigkeits-Zeit- und Beschleunigungs-Zeit-Diagramme von linearen gleichförmigen und gleichmäßig beschleunigten linearen Bewegungen in alltagsrelevanten Kontexten und verbalisieren die in den Diagrammen dargestellten Bewegungsabläufe.",
+			"lessons": [
+				"gleichfoermige-bewegung",
+				"beschleunigte-bewegung"
+			],
+			"status": "implemented",
+			"evidence": "Both motion labs draw s‑t, v‑t and a‑t diagrams for everyday motions and describe them in words."
+		},
+		{
+			"id": "M-4.3-2",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "stellen Beziehungen zwischen den in den Diagrammen dargestellten Bewegungsabläufen und den entsprechenden linearen bzw. quadratischen Bewegungsfunktionen her.",
+			"lessons": [
+				"gleichfoermige-bewegung",
+				"beschleunigte-bewegung"
+			],
+			"status": "implemented",
+			"evidence": "The lessons connect the diagrams with s = v · t (linear) and s = ½ · a · t² (quadratic); tasks read values from both."
+		},
+		{
+			"id": "M-4.3-3",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "bestimmen Geschwindigkeiten und Beschleunigungen von Körpern aus experimentellen Messdaten sowie anhand von Bewegungsdiagrammen.",
+			"lessons": [
+				"bewegungen-messen"
+			],
+			"status": "implemented",
+			"evidence": "The motion-data lab gives measured position–time tables (model data) from which learners determine v and a; real measurements stay in class."
+		},
+		{
+			"id": "M-4.3-4",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "schätzen und berechnen den Bremsweg von Fahrzeugen im Straßenverkehr in Abhängigkeit von deren Anfangsgeschwindigkeit und der vorliegenden Bremsverzögerung. Auf der Grundlage abgeschätzter und berechneter Werte bewerten sie auch kritische Situationen im Straßenverkehr und diskutieren hierfür mögliche Sicherheitsvorkehrungen.",
+			"lessons": [
+				"bremsweg"
+			],
+			"status": "implemented",
+			"evidence": "The braking lab computes reaction and braking distance from speed, road surface (dry, wet, snow) and reaction time; goals and tasks judge critical situations such as stopping before an obstacle at 40 m."
+		}
+	]
+}

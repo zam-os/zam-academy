@@ -1,0 +1,440 @@
+[
+  {
+    "id": "l10-formen-besonderheiten",
+    "stage": "satz",
+    "title": "Besonderheiten der Lektüre",
+    "skill": "Ungewohnte Formen der Dichtung erkennen und in das grammatische System einordnen",
+    "bindings": [
+      "L10-37",
+      "L10-38",
+      "L10-41"
+    ],
+    "paragraphs": [
+      "Dichter sparen Silben und verwenden alte Formen. fulsere (statt fulserunt) ist die versübliche Endung -ere für -erunt der 3. Person Plural Perfekt: „einstmals schienen“. mi (statt mihi) lässt das -hi weg – eine Apokope, die in der Dichtung häufig ist: da mi basia mille, „gib mir tausend Küsse“.",
+      "di magni bewahrt den alten Nominativ Plural di statt dei: „die großen Götter“. Ille mi par esse deo videtur zeigt das Adjektiv par, paris (eine Endung für alle Genera): „jener scheint mir einem Gott gleich zu sein“. Hier steht das Subjekt des Infinitivs im Nominativ, weil videtur passivisch konstruiert ist.",
+      "attuleris in si tecum attuleris gehört zu afferre, attuli, allatum: Vor dem t der Stammform verschmilzt das d der Präposition ad zu tt (Assimilation) – eine Erscheinung der Lautlehre. Die Form selbst ist Futur II (oder Perfekt Konjunktiv) im si-Satz der Zukunft. Inschriften schreiben V für u und v: VIII et VII Kal(endas) Maiar(um). Ordne jeden Befund einer Ebene zu: Lautlehre, Formenlehre oder Satzlehre."
+    ],
+    "material": "fulsere quondam candidi tibi soles\nda mi basia mille\ndi magni, facite ut vere promittere possit\nIlle mi par esse deo videtur\nsi tecum attuleris bonam atque magnam",
+    "materialLabel": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "insc",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Ebenen der Besonderheiten",
+      "caption": "Ordne jede Form ihrer Ebene zu.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Lautlehre",
+          "badge": "Assimilation",
+          "detail": "ad + tuli wird attuli: Laute verschmelzen vor folgendem Konsonanten.",
+          "latin": "si tecum attuleris bonam atque magnam"
+        },
+        {
+          "id": "part-2",
+          "label": "Formenlehre",
+          "badge": "-ere statt -erunt",
+          "detail": "fulsere, mi, di: alte oder versübliche Formen neben den üblichen.",
+          "latin": "fulsere quondam candidi tibi soles"
+        },
+        {
+          "id": "part-3",
+          "label": "Satzlehre",
+          "badge": "Nominativ beim Infinitiv",
+          "detail": "Ille mi par esse deo videtur: Subjekt und Infinitiv im Nominativ nach videtur.",
+          "latin": "Ille mi par esse deo videtur"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Form verbirgt sich in fulsere?",
+      "answer": "fulserunt (3. Person Plural Perfekt)",
+      "wrong": [
+        "fulgebant (Imperfekt)",
+        "fulsisti (2. Person Singular)"
+      ],
+      "explanation": "Die Endung -ere kann im Vers für -erunt stehen.",
+      "hint": "fulsere hat keine Endung auf -nt, ist aber Plural: soles."
+    },
+    "takeaway": "Prüfe jede ungewohnte Form nach Person, Numerus, Tempus und Diathese und nenne die übliche Form.",
+    "practice": [
+      {
+        "prompt": "Welche vollständige Form steckt in mi? Nenne sie.",
+        "answers": [
+          "mihi"
+        ],
+        "hint": "Ein Pronomen: mir.",
+        "feedback": "mi = mihi, Dativ der 1. Person Singular."
+      },
+      {
+        "prompt": "Welche übliche Form steht hinter di in di magni?",
+        "answers": [
+          "dei",
+          "dī"
+        ],
+        "hint": "Der Nominativ Plural von deus.",
+        "feedback": "di magni = dei magni: die großen Götter."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Bestimme die Formen fulsere, mi, di und attuleris vollständig und gib jeweils die übliche Form an.",
+        "model": "fulsere: 3. Person Plural Perfekt Aktiv Indikativ von fulgere (fulsere = fulserunt). mi: Dativ Singular des Personalpronomens der 1. Person (mi = mihi). di: Nominativ Plural maskulin von deus (di = dei). attuleris: 2. Person Singular Futur II (oder Perfekt Konjunktiv) von afferre (ad + ferre, attuli, allatum).",
+        "criteria": [
+          "Vier Formen vollständig bestimmt.",
+          "Übliche Formen genannt.",
+          "Tempora und Modi korrekt zugeordnet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Suche in deiner Grammatik die Abschnitte zu -ere statt -erunt und zum Nominativ Plural di. Ordne die vier Erscheinungen dieser Lektion in das System ein: Lautlehre, Formenlehre oder Satzlehre? Begründe jede Zuordnung und notiere die Fundstelle der Grammatik.",
+        "model": "attuleris gehört zur Lautlehre: Assimilation des d vor t. fulsere, mi und di gehören zur Formenlehre: versübliche Endung, Apokope und alte Nominativform sind Formvarianten. Ille mi par esse deo videtur gehört zur Satzlehre: Die Konstruktion Nominativ mit Infinitiv nach einem passivischen Verb ist ein Satzbaumuster. Die Fundstellen notiere ich nach Kapitel und Seitenzahl meiner Grammatik.",
+        "criteria": [
+          "Vier Erscheinungen richtig zugeordnet.",
+          "Jede Zuordnung begründet.",
+          "Grammatikfundstellen genannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme die Form.",
+          "before": "fulsere",
+          "after": "",
+          "options": [
+            "3. Person Plural Perfekt",
+            "2. Person Singular Perfekt",
+            "3. Person Singular Imperfekt"
+          ],
+          "answer": "3. Person Plural Perfekt",
+          "explanation": "-ere steht im Vers für -erunt."
+        },
+        {
+          "label": "Ordne die Erscheinung ein.",
+          "before": "mi",
+          "after": "",
+          "options": [
+            "Apokope: ein Wort endet verkürzt",
+            "Elision zwischen zwei Wörtern",
+            "Positionslänge"
+          ],
+          "answer": "Apokope: ein Wort endet verkürzt",
+          "explanation": "mihi verliert im Vers sein -hi."
+        },
+        {
+          "label": "Erkenne die Lautveränderung.",
+          "before": "attuleris",
+          "after": "",
+          "options": [
+            "Assimilation: ad + tuli wird attuli",
+            "Synkope: ein Vokal fällt weg",
+            "Elision vor folgendem Vokal"
+          ],
+          "answer": "Assimilation: ad + tuli wird attuli",
+          "explanation": "Das d gleicht sich dem folgenden t an."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-satz-perioden",
+    "stage": "satz",
+    "title": "Ein Satz, viele Ebenen",
+    "skill": "Eine lange Satzperiode Ciceros in ihre Ebenen zerlegen",
+    "bindings": [
+      "L10-39",
+      "L10-41"
+    ],
+    "paragraphs": [
+      "Cicero baut lange Sätze (Perioden) wie ein Gebäude um einen Rahmen: Ein Hauptsatz hält die Konstruktion, Nebensätze und Einschübe gliedern den Gedanken. Beim ersten Lesen suchst du alle finiten Verben: adsit, miretur, sit, exerceatur. Dann bestimmst du den Hauptsatz: miretur profecto – „so wird er sich sicher wundern“.",
+      "Der Rahmen: Si quis … adsit ist eine Bedingung mit Konjunktiv (Potential): „Wenn jemand … anwesend sein sollte“. ignarus legum, iudiciorum, consuetudinis nostrae ist eine Beifügung zum Subjekt: „unwissend der Gesetze, der Prozesse und unserer Gewohnheit“. Quae sit tanta atrocitas huiusce causae ist eine indirekte Frage nach miretur: „worin die so große Schwere dieses Falles besteht“.",
+      "quod … unum hoc iudicium exerceatur ist ein kausaler Satz mit Konjunktiv: „dass ausgerechnet dieses eine Verfahren durchgeführt wird“. Darin stecken zwei Zusätze: diebus festis ludisque publicis ist ein Ablativ der Zeit („an Fest- und Spieltagen“), omnibus forensibus negotiis intermissis ist ein Ablativus absolutus („nachdem alle Geschäfte des Forums ausgesetzt worden sind“). Im Deutschen stellst du um: Bedingung voran, Hauptsatz, dann die Frage mit „worin …, dass …“."
+    ],
+    "material": "Si quis, iudices, forte nunc adsit ignarus legum, iudiciorum, consuetudinis nostrae, miretur profecto, quae sit tanta atrocitas huiusce causae, quod diebus festis ludisque publicis, omnibus forensibus negotiis intermissis unum hoc iudicium exerceatur",
+    "materialLabel": "Cicero, Pro Caelio 1 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "cael",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Drei Ebenen einer Periode",
+      "caption": "Öffne Rahmen, Bedingung und Frage.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Hauptsatz",
+          "badge": "miretur",
+          "detail": "miretur profecto: Der Rahmen, an dem alles hängt.",
+          "latin": "miretur profecto"
+        },
+        {
+          "id": "part-2",
+          "label": "Bedingung",
+          "badge": "si + Konjunktiv",
+          "detail": "Si quis … adsit mit der Beifügung ignarus …: wer sich wundern wird.",
+          "latin": "Si quis … forte nunc adsit"
+        },
+        {
+          "id": "part-3",
+          "label": "Indirekte Frage",
+          "badge": "quae sit",
+          "detail": "quae sit tanta atrocitas: worin die Schwere des Falles besteht – mit kausalem quod-Satz.",
+          "latin": "quae sit tanta atrocitas huiusce causae"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Verb gehört zum Hauptsatz?",
+      "answer": "miretur",
+      "wrong": [
+        "adsit",
+        "exerceatur"
+      ],
+      "explanation": "miretur profecto: so wird er sich sicher wundern; adsit steht im si-Satz, exerceatur im quod-Satz.",
+      "hint": "Frage: Was tut die Person, von der der Satz handelt? Sie wird sich wundern."
+    },
+    "takeaway": "Erst die finiten Verben, dann den Hauptsatz, dann die Nebensätze: So zerlegst du jede Periode.",
+    "practice": [
+      {
+        "prompt": "Welche Konstruktion ist omnibus forensibus negotiis intermissis? Nenne sie.",
+        "answers": [
+          "Ablativus absolutus",
+          "Ablativus absolut"
+        ],
+        "hint": "Ein Nomen und ein Partizip stehen im Ablativ.",
+        "feedback": "Ablativus absolutus: nachdem alle Geschäfte des Forums ausgesetzt worden waren."
+      },
+      {
+        "prompt": "Welcher Satztyp ist quae sit tanta atrocitas …? Nenne ihn.",
+        "answers": [
+          "indirekte Frage",
+          "Indirekte Frage",
+          "indirekter Fragesatz"
+        ],
+        "hint": "Es hängt von miretur ab und fragt: was?",
+        "feedback": "miretur, quae sit: indirekte Frage mit Konjunktiv."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Periode. Beginne mit der Bedingung und lasse die indirekte Frage mit „worin“ beginnen.",
+        "model": "Wenn jetzt jemand, ihr Richter, zufällig anwesend sein sollte, der die Gesetze, die Prozesse und unsere Gewohnheit nicht kennt, so wird er sich sicher wundern, worin die so große Schwere dieses Falles besteht, dass an Fest- und Spieltagen, nachdem alle Geschäfte des Forums ausgesetzt worden sind, ausgerechnet dieses eine Verfahren geführt wird.",
+        "criteria": [
+          "Bedingung, Hauptsatz und Frage in dieser Reihenfolge.",
+          "Beifügung ignarus … richtig zugeordnet.",
+          "Ablativ der Zeit und Ablativus absolutus aufgelöst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Zeichne die Periode als Stufenmodell: Hauptsatz oben, darunter die Bedingung mit Beifügung, darunter die Frage, darunter den quod-Satz mit seinen beiden Zusätzen. Vergleiche deine Zeichnung mit der deutschen Übersetzung: Wo muss das Deutsche anders ordnen?",
+        "model": "Stufe 1: miretur profecto. Stufe 2: Si quis … adsit – ignarus …. Stufe 3: quae sit tanta atrocitas huiusce causae. Stufe 4: quod … exerceatur – diebus festis …, omnibus forensibus negotiis intermissis. Das Deutsche stellt den si-Satz voran, das finite Verb des Hauptsatzes an zweiter Stelle und die Nebensätze mit Verb am Ende; Cicero schachtelt die Nebensätze ineinander, das Deutsche löst sie eher zu eigenen Sätzen.",
+        "criteria": [
+          "Vier Stufen richtig gezeichnet.",
+          "Zusätze dem quod-Satz zugeordnet.",
+          "Unterschied der Wortstellung erklärt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den Rahmen.",
+          "before": "Si quis, iudices, forte nunc adsit",
+          "after": "",
+          "options": [
+            "Bedingung mit si und Konjunktiv",
+            "Absicht mit ut",
+            "Relativsatz"
+          ],
+          "answer": "Bedingung mit si und Konjunktiv",
+          "explanation": "si quis adsit: wenn jemand anwesend sein sollte."
+        },
+        {
+          "label": "Bestimme den Einschub.",
+          "before": "ignarus legum, iudiciorum, consuetudinis nostrae",
+          "after": "",
+          "options": [
+            "Beifügung: unwissend der Gesetze …",
+            "Objekt von miretur",
+            "Ablativus absolutus"
+          ],
+          "answer": "Beifügung: unwissend der Gesetze …",
+          "explanation": "ignarus gehört zum Subjekt quis und beschreibt ihn näher."
+        },
+        {
+          "label": "Erkenne den Ablativ.",
+          "before": "diebus festis ludisque publicis",
+          "after": "",
+          "options": [
+            "Ablativ der Zeit: an Fest- und Spieltagen",
+            "Ablativ des Ortes",
+            "Ablativ des Grundes"
+          ],
+          "answer": "Ablativ der Zeit: an Fest- und Spieltagen",
+          "explanation": "diebus … publicis antwortet auf die Frage wann?"
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-satz-sprachvergleich",
+    "stage": "satz",
+    "title": "Latein und Deutsch im Vergleich",
+    "skill": "Komplexe Strukturen ins Deutsche bringen und die Entscheidungen begründen",
+    "bindings": [
+      "L10-40"
+    ],
+    "paragraphs": [
+      "Latein und Deutsch bauen Sätze unterschiedlich: Latein lässt das Personalpronomen weg, liebt Infinitiv- und Partizipialkonstruktionen und stellt das Verb oft ans Ende seines Satzteils; das Deutsche braucht Subjekt und Hilfszeitwort und bringt in Nebensätzen das Verb zuletzt. Wer übersetzt, entscheidet für jede Konstruktion, ob sie im Deutschen bleiben kann oder zum Nebensatz wird.",
+      "Der erste Satz zeigt zwei ut-Sätze mit Konjunktiv: non ut …, sed ut … wird im Deutschen „nicht um … zu …, sondern um … zu …“ – gleiche Struktur, aber mit „zu“. actor accessi steht im Lateinischen als Subjektbezeichnung; im Deutschen daraus „trat ich als Ankläger bei“. Der zweite Satz hängt an einer Apposition zwei cum-Sätze an: unum cum …, alterum cum … – im Deutschen „der eine, als …, der andere, als …“ mit wiederholtem Bezugswort.",
+      "Im dritten Satz ist Educentur ein Gerundivum: „sie sollen erzogen werden“. consuescant + Infinitive (amare, frequentare) wird im Deutschen „sich gewöhnen zu“ – mit zwei zu-Infinitiven. Der Relativsatz qui hic nascuntur ist im Deutschen gleich gebaut („die hier geboren werden“), nur das Verb wandert ans Ende. Jede dieser Entscheidungen lässt sich am lateinischen Satz begründen."
+    ],
+    "material": "Huic ego causae … actor accessi, non ut augerem invidiam ordinis, sed ut infamiae communi succurrerem.\nErgo haec duo tempora carent crimine, unum cum est legatus profectus, alterum cum efflagitatus a provincia praepositus Africae est.\nEducentur hic qui hic nascuntur, statimque ab infantia natale solum amare frequentare consuescant.",
+    "materialLabel": "Sätze aus Cicero, In Verrem 1,1 und Pro Ligario 4 sowie Plinius, Epistulae 4,13",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ver1",
+      "lig",
+      "ep4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Bausteine und ihre deutschen Entsprechungen",
+      "caption": "Öffne die drei Bausteine und ihre Wiedergabe im Deutschen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "ut + Konjunktiv",
+          "badge": "Zweck",
+          "detail": "non ut … sed ut …: nicht um … zu …, sondern um … zu ….",
+          "latin": "non ut augerem invidiam ordinis, sed ut infamiae communi succurrerem"
+        },
+        {
+          "id": "part-2",
+          "label": "Apposition",
+          "badge": "cum-Sätze",
+          "detail": "unum cum …, alterum cum …: der eine, als …, der andere, als …",
+          "latin": "unum cum est legatus profectus, alterum cum efflagitatus a provincia praepositus Africae est"
+        },
+        {
+          "id": "part-3",
+          "label": "Gerundivum",
+          "badge": "Pflicht",
+          "detail": "Educentur: sie sollen erzogen werden – consuescant mit Infinitiven.",
+          "latin": "Educentur hic qui hic nascuntur"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie übersetzt du Educentur angemessen?",
+      "answer": "sie sollen erzogen werden",
+      "wrong": [
+        "sie erzogen",
+        "sie werden erzogen gewesen sein"
+      ],
+      "explanation": "Gerundivum mit Konjunktiv: Notwendigkeit oder Aufforderung – im Deutschen oft mit „sollen“.",
+      "hint": "Educentur ist ein Gerundivum; im Deutschen steht dafür oft „sollen“."
+    },
+    "takeaway": "Übersetzen heißt entscheiden: Welche lateinische Konstruktion wird im Deutschen zur gleichen Form, welche zum Nebensatz?",
+    "practice": [
+      {
+        "prompt": "Welche Tempusform liegt in efflagitatus a provincia praepositus Africae est? Nenne sie.",
+        "answers": [
+          "Perfekt Passiv",
+          "Perfekt, Passiv",
+          "Perfekt Passiv (PPP mit esse)",
+          "PPP mit esse: Perfekt Passiv"
+        ],
+        "hint": "Zwei PPP-Formen und ein esse bilden das Perfekt Passiv.",
+        "feedback": "efflagitatus … praepositus … est: er war auf Verlangen der Provinz zum Statthalter Afrikas bestellt worden."
+      },
+      {
+        "prompt": "Womit leitet Latein einen Zweck ein, den das Deutsche mit „um … zu“ wiedergibt? Nenne Konjunktion und Modus.",
+        "answers": [
+          "ut mit Konjunktiv",
+          "ut + Konjunktiv",
+          "ut (Konjunktiv)"
+        ],
+        "hint": "Es steht zweimal vor augerem und succurrerem.",
+        "feedback": "non ut …, sed ut …: nicht um … zu, sondern um … zu."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die drei Sätze und markiere in jeder Fassung, welche lateinische Konstruktion welcher deutschen Form entspricht.",
+        "model": "1 Diesem Rechtsfall trat ich [– ihr Richter, mit dem stärksten Willen und in der Erwartung des römischen Volkes –] als Ankläger bei, nicht um den Anstoß beim Stande zu vergrößern, sondern um dem gemeinsamen schlechten Ruf abzuhelfen. (non ut/sed ut → nicht um … zu, sondern um … zu) 2 Also sind diese zwei Zeitabschnitte frei von Schuld: der eine, als er als Gesandter aufgebrochen war, der andere, als er auf Verlangen der Provinz zum Statthalter von Afrika bestellt worden war. (Apposition mit cum-Sätzen → Beifügung „der eine …, der andere …“) 3 Die hier Geborenen sollen hier erzogen werden und sich von Kindheit an gewöhnen, ihre Heimat zu lieben und aufzusuchen. (Educentur → „sollen“; consuescant mit Infinitiven → „sich gewöhnen zu“)",
+        "criteria": [
+          "Drei Sätze vollständig übersetzt.",
+          "Sechs Entsprechungen markiert.",
+          "Deutsche Wiedergabe idiomatisch."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Forme Satz 2 zweimal ins Deutsche: einmal mit vorangestellten Nebensätzen („Als er …, als er …, …“), einmal mit nachgestellten. Erörtere, welche Fassung Ciceros Periodenbau näher kommt und wo das Deutsche gegenüber dem Lateinischen umstellen muss.",
+        "model": "Vorangestellt: „Als er als Gesandter aufgebrochen war, und als er auf Verlangen der Provinz die Statthalterschaft von Afrika übernommen hatte, sind diese zwei Zeitabschnitte frei von Schuld.“ Nachgestellt: „Diese zwei Zeitabschnitte sind frei von Schuld: der eine, als …, der andere, als …“. Die nachgestellte Fassung entspricht Ciceros Bau: die Aussage zuerst, die Begründung in Beifügungen danach. Voranstellen muss das Deutsche, wo Latein die Bezüge durch Kasus kennzeichnet (haec … unum … alterum); im Deutschen braucht es die Wörter „der eine“, „der andere“.",
+        "criteria": [
+          "Zwei deutsche Fassungen gebildet.",
+          "Periode mit Ciceros Bau verglichen.",
+          "Unterschied in der Kennzeichnung der Bezüge erklärt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Zweckangabe.",
+          "before": "non ut augerem invidiam ordinis, sed ut infamiae communi succurrerem",
+          "after": "",
+          "options": [
+            "nicht um den Anstoß beim Stand zu vergrößern, sondern um dem gemeinsamen Ruf abzuhelfen",
+            "weil er den Anstoß vergrößerte",
+            "ohne den Anstoß zu vergrößern"
+          ],
+          "answer": "nicht um den Anstoß beim Stand zu vergrößern, sondern um dem gemeinsamen Ruf abzuhelfen",
+          "explanation": "ut mit Konjunktiv: Ziel; non ut … sed ut …: Gegensatz zweier Ziele."
+        },
+        {
+          "label": "Bestimme die Beifügung.",
+          "before": "unum cum est legatus profectus, alterum cum efflagitatus a provincia praepositus Africae est",
+          "after": "",
+          "options": [
+            "zwei Zeitpunkte mit je einem cum-Satz",
+            "zwei Personen",
+            "zwei Orte"
+          ],
+          "answer": "zwei Zeitpunkte mit je einem cum-Satz",
+          "explanation": "unum … alterum nimmt duo tempora wieder auf."
+        },
+        {
+          "label": "Erkenne die Infinitive.",
+          "before": "natale solum amare frequentare consuescant",
+          "after": "",
+          "options": [
+            "zwei Infinitive nach consuescant",
+            "drei finite Verben",
+            "ein AcI"
+          ],
+          "answer": "zwei Infinitive nach consuescant",
+          "explanation": "consuescere regiert die Infinitive amare und frequentare."
+        }
+      ]
+    }
+  }
+]

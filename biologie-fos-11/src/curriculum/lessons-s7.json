@@ -1,0 +1,617 @@
+[
+  {
+    "id": "bf11-viren-bakteriophage",
+    "lb": 7,
+    "title": "Viren: Bau, Bakteriophagen-Vermehrung und Wirkstoffgrenzen",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Warum wirkt Penicillin bei einer eitrigen Mandelentzündung zuverlässig, versagt bei Grippe, Masern oder Schnupfen aber vollständig?",
+    "paragraphs": [
+      "Viren sind submikroskopische infektiöse Partikel ohne eigenen Zellaufbau und ohne eigenen Stoffwechsel. Im Grundbau bestehen sie aus Erbinformation (entweder DNA oder RNA, ein- oder doppelsträngig) und einer schützenden Proteinkapsel (Kapsid); behüllte Viren wie Influenza- oder Coronaviren tragen zusätzlich eine Lipidhülle mit eingelagerten Oberflächenproteinen (Spikes), während nackte Viren (z. B. Bakteriophagen oder Tabakmosaikvirus) allein aus Nucleinsäure und Proteinhülle bestehen.",
+      "Ein klassisches Modell für die Vermehrung ist der Bakteriophage (z. B. Phage T4 auf Escherichia coli): Er dockt nach dem Schlüssel-Schloss-Prinzip mit seinen Schwanzfasern an Rezeptoren der Bakterienzellwand an und injiziert seine DNA ins Zellinnere. Im lytischen Zyklus übernimmt die Phagen-DNA sofort das Kommando, zwingt Ribosomen und Enzyme des Wirts zur Massenproduktion neuer Phagenbauteile und bringt die Zelle schließlich zum Platzen (Lyse). Im lysogenen Zyklus baut sich die Phagen-DNA zunächst still als Prophage ins Wirtschromosom ein, wird bei jeder Bakterienteilung mitkopiert und tritt erst auf einen Auslöser (z. B. UV-Strahlung oder Zellstress) in den lytischen Zyklus über.",
+      "Diese Vermehrungsstrategie erklärt unmittelbar die Grenzen von Medikamenten: Antibiotika greifen bakterielle Zielstrukturen an, etwa die Murein-Zellwand-Synthese oder bakterielle 70S-Ribosomen. Da Viren beides nicht besitzen und in menschlichen Wirtszellen versteckt deren eigene Synthesemaschinerie nutzen, sind Antibiotika gegen Viren wirkungslos – medizinisch wirken nur gezielte Virostatika (Hemmstoffe viraler Enzyme wie der Virus-Polymerase) oder vorbeugende Impfungen."
+    ],
+    "example": "Bakteriophagen unterscheiden sich äußerlich markant von kugeligen behüllten Viren: Sie ähneln einer Mondlandefähre mit ikosaedrischem Proteinkopf (DNA-Speicher), Schwanzrohr, Kragen und sechs Landebeinen zur Erkennung passender Wirtsbakterien.",
+    "takeaway": "Viren tragen DNA oder RNA im Proteinkapsid (teils mit Lipidhülle) und nutzen Wirtszellen lytisch oder lysogen; weil sie weder Zellwand noch eigenen Stoffwechsel besitzen, bleiben Antibiotika wirkungslos.",
+    "review": "Knüpft an LB 2 (Viren als Grenzfall) und LB 3 (Procyte vs. Eucyte) an.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-viren-bakteriophage"
+    ],
+    "quiz": {
+      "question": "Worin unterscheiden sich lytischer und lysogener Vermehrungszyklus eines Bakteriophagen?",
+      "answer": "Im lytischen Zyklus werden sofort neue Phagen gebaut und die Wirtszelle wird zerstört; im lysogenen Zyklus wird die Phagen-DNA zunächst als Prophage ins Wirtsgenom eingebaut und bei Teilungen weitergegeben.",
+      "wrong": [
+        "Im lysogenen Zyklus vermehren sich die Phagen völlig ohne Wirtsbakterien im freien Nährbouillon-Medium.",
+        "Im lytischen Zyklus teilt sich der Phage selbständig durch Zweiteilung wie ein Stäbchenbakterium."
+      ],
+      "explanation": "Lytisch bedeutet sofortige Zerstörung der Wirtszelle; lysogen bedeutet vorübergehende Integration als Prophage ohne sofortige Lyse."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Lytischen Vermehrungszyklus eines Bakteriophagen ordnen",
+      "instruction": "Ordne die fünf Phasen vom Kontakt bis zur Freisetzung neuer Viren beim lytischen Zyklus.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Adsorption: Schwanzfasern des Phagen erkennen spezifische Oberflächenrezeptoren des Bakteriums.",
+          "target": 0,
+          "feedback": "Ohne spezifische Rezeptorbindung kann kein Virus eine Wirtszelle infizieren."
+        },
+        {
+          "text": "Injektion: Der Phage drückt das Schwanzrohr durch die Zellwand und injiziert seine DNA ins Cytoplasma.",
+          "target": 1,
+          "feedback": "Nur die Erbinformation gelangt ins Zellinnere; das Kapsid bleibt außen."
+        },
+        {
+          "text": "Replikation und Synthese: Wirtseigene Enzyme bauen vielfache Kopien von Phagen-DNA und Kapsidproteinen.",
+          "target": 2,
+          "feedback": "Das Bakterium wird auf Kosten seines eigenen Erbguts umprogrammiert."
+        },
+        {
+          "text": "Zusammenbau (Montage): Neue DNA-Stränge werden in fertige Proteinköpfe mit Schwanzteilen verpackt.",
+          "target": 3,
+          "feedback": "Aus den Einzelbauteilen setzen sich Dutzende infektiöse Phagen zusammen."
+        },
+        {
+          "text": "Lyse: Virale Enzyme lösen die Murein-Zellwand auf; die Zelle platzt und entlässt die Phagen.",
+          "target": 4,
+          "feedback": "Freigesetzte Phagen infizieren unmittelbar benachbarte Bakterien."
+        }
+      ],
+      "conclusion": "Jeder Schritt des Zyklus bietet einen möglichen Ansatzpunkt für spezifische Schutzmaßnahmen – jedoch keinen für Antibiotika."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Aufbau eines Bakteriophagen und eines behüllten tierischen Virus (z. B. Influenza) und erkläre mithilfe von zwei Gründen, warum ein Antibiotikum bei einer Virusinfektion nicht hilft.",
+        "hints": [
+          "Vergleiche jeweils Erbgut, Kapsid und mögliche Lipidhülle mit Spikes.",
+          "Nenne typische Angriffspunkte von Antibiotika (Murein-Zellwand, 70S-Ribosomen) und vergleiche sie mit dem Virus."
+        ],
+        "model": "Ein Bakteriophage besteht aus einem Proteinkopf mit DNA, einem kontraktierten Schwanzrohr und Schwanzfasern (ohne Lipidhülle). Ein behülltes tierisches Virus enthält Erbinformation (oft RNA) im Proteinkapsid, umgeben von einer Lipid-Doppelschicht mit Oberflächenproteinen (Spikes). Antibiotika wirken nicht gegen Viren, weil Viren erstens keine bakterielle Murein-Zellwand aufbauen und zweitens keine eigenen 70S-Ribosomen oder eigene Stoffwechselenzyme besitzen – sie lassen sich in den Wirtszellen von den eukaryotischen Werkzeugen des Menschen kopieren.",
+        "criteria": [
+          "Ich beschreibe den Bau beider Virustypen mit Erbgut, Kapsid und ggf. Lipidhülle.",
+          "Ich nenne zwei konkrete Angriffspunkte von Antibiotika, die Viren fehlen.",
+          "Ich verknüpfe den fehlenden eigenen Stoffwechsel mit der fehlenden Antibiotikawirkung."
+        ]
+      },
+      "2": {
+        "prompt": "Warum bleiben Seifenlösung und Alkoholdesinfektionsmittel besonders bei behüllten Viren (z. B. Grippe- oder Coronaviren) gut wirksam, während unbehüllte Viren wie Noroviren deutlich widerstandsfähiger sind? Erkläre zugleich, warum Virostatika viel gezielter je Virusgruppe entwickelt werden müssen als Breitbandantibiotika.",
+        "hints": [
+          "Bedenke den chemischen Bau einer Lipidhülle (LB 5) im Vergleich zur reinen Proteinkapsel.",
+          "Überlege bei Virostatika, wie sich virale Enzyme ohne Schädigung der Wirtszelle hemmen lassen."
+        ],
+        "model": "Seifen und Alkohole lösen die äußere Phospholipid-Doppelschicht behüllter Viren auf; dadurch werden die darin verankerten Spike-Proteine zum Andocken zerstört und das Virus inaktiviert. Unbehüllte Viren schützen ihr Erbgut allein durch ein dicht gepacktes Proteinkapsid, gegen das Lipidlöser kaum wirken. Virostatika müssen gezielt genau ein virusspezifisches Enzym (z. B. eine virale Polymerase oder Protease) blockieren, damit nicht gleichzeitig lebenswichtige körpereigene Enzyme der menschlichen Wirtszelle gehemmt werden – daher gibt es keine universellen „Breitband-Virostatika“ wie gegen Bakterien.",
+        "criteria": [
+          "Ich erkläre die Empfindlichkeit behüllter Viren aus der auflösbaren Lipidhülle.",
+          "Ich begründe die höhere Stabilität unbehüllter Viren über das reine Proteinkapsid.",
+          "Ich erkläre die hohe Virusspezifität von Virostatika zum Schutz der Wirtszelle."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-infektionen-wirtschaft",
+    "lb": 7,
+    "title": "Bakterielle und virale Infektionen bei Pflanze, Tier und Mensch",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Gelbfleckige Tabak- oder Tomatenblätter, eine Salmonellen-Sperrung im Geflügelbetrieb oder eine Grippewelle im Betrieb: Wie unterscheiden sich Infektionskrankheiten über alle Organismengruppen – und welche wirtschaftlichen Folgen ziehen sie nach sich?",
+    "paragraphs": [
+      "Bakterielle und virale Infektionen befallen Pflanzen, Tiere und Menschen über charakteristische Übertragungswege wie Tröpfchen-, Schmier- und Kontaktinfektion, verunreinigte Lebensmittel, Insektenvektoren (Blattläuse, Mücken) oder Wunden. Typische Symptome ergeben sich direkt aus dem Zellschaden: Bei Pflanzen treten bei Virosen wie dem Tabakmosaikvirus (TMV) gelb-grüne Mosaikflecken, Blattkräuselungen und Kümmerwuchs auf, weil Chloroplasten geschädigt werden; bakterielle Pflanzenkrankheiten wie Feuerbrand an Obstbäumen führen zu Welke und braunschwarzem Absterben ganzer Triebe.",
+      "Bei Nutztieren und Menschen äußern sich bakterielle Erkrankungen – etwa Salmonellose (Durchfall, Fieber) oder Tuberkulose/Euterentzündung – oft durch Gewebeschäden, Entzündungsreaktionen und teils Giftstoffe (Toxine) der Bakterien. Virale Infektionen wie Influenza beim Menschen oder Maul- und Klauenseuche bzw. Vogelgrippe bei Nutztieren zerstören befallene Schleimhaut- oder Organzellen und führen zu hohem Fieber, Atemwegs- oder Schleimhautschäden.",
+      "Die wirtschaftlichen Folgen reichen in der Landwirtschaft und Lebensmittelproduktion weit über den einzelnen Erkrankungsfall hinaus: Ernteausfälle, geringere Produktqualität, Stallsperren und Keulungen, Milch- oder Fleischvernichtung nach Rückrufen sowie teure Quarantäne-, Hygiene- und Impfkosten; beim Menschen entstehen zudem hohe Behandlungskosten und Arbeitsausfälle in Betrieben."
+    ],
+    "example": "Das Tabakmosaikvirus befällt neben Tabak auch Tomaten und Paprika im Gewächshaus; über Pflanzensaft an Scheren oder Händen breitet es sich rasch aus und mindert den Marktertrag ganzer Kulturreihen durch gestörte Fotosynthese und fleckige Früchte.",
+    "takeaway": "Bakterielle und virale Infektionen schädigen bei Pflanze, Tier und Mensch Zellen und Ertrag unterschiedlich; neben medizinischen Maßnahmen verursachen sie erhebliche agrar- und volkswirtschaftliche Schäden.",
+    "sourceIds": [
+      "lehrplan",
+      "lfl",
+      "bfr",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-infektionen-wirtschaft"
+    ],
+    "quiz": {
+      "question": "Welche Aussage trifft auf die wirtschaftliche Bedeutung pflanzlicher und tierischer Infektionen wie TMV oder Salmonellose zu?",
+      "answer": "Sie führen neben direkten Ernte-, Milch- oder Tierverlusten zu aufwändigen Hygiene-, Quarantäne- und Rückrufmaßnahmen entlang der gesamten Wertschöpfungskette.",
+      "wrong": [
+        "Pflanzenviren wie das Tabakmosaikvirus betreffen ausschließlich Zierpflanzen ohne Bedeutung für Gemüsekulturen.",
+        "Bakterielle Infektionen bei Nutztieren haben keinerlei Einfluss auf Lebensmittelbetriebe, weil sie sich nie auf Produkte auswirken."
+      ],
+      "explanation": "Virosen mindern Assimilation und Ertrag erheblich; bakterielle Infektionen verursachen Ertragsausfälle, Sperren und Lebensmittelsicherheitsrisiken."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Infektionsbeispiele nach Erregertyp und Folgewirkung sortieren",
+      "instruction": "Ordne die sechs Beispiele aus Mensch, Tier und Pflanze passend ein.",
+      "categories": [
+        "Pflanzen-Virose",
+        "Bakterielle Pflanzen-/Tierinfektion",
+        "Tier-/Human-Virose",
+        "Wirtschaftliche Folge"
+      ],
+      "entries": [
+        {
+          "text": "Tabakmosaikvirus (TMV): hellgrün-gelbe Mosaikscheckung an Tomaten- und Tabakblättern mit reduziertem Wuchs.",
+          "target": 0,
+          "feedback": "Klassische Virusinfektion bei Nutzpflanzen."
+        },
+        {
+          "text": "Salmonellen in Geflügelbeständen: Darminfektion beim Tier und Durchfallrisiko beim Menschen über rohe Eier.",
+          "target": 1,
+          "feedback": "Bakterielle Infektion mit Zoonose-Relevanz in der Lebensmittelkette."
+        },
+        {
+          "text": "Influenza-Ausbruch: plötzliches hohes Fieber, Husten und Zerstörung von Atemwegszellen durch behüllte RNA-Viren.",
+          "target": 2,
+          "feedback": "Typische akute Virusinfektion des Menschen."
+        },
+        {
+          "text": "Sperrung eines Gewächshausblocks, Entsorgung befallener Jungpflanzen und komplette Werkzeugdesinfektion.",
+          "target": 3,
+          "feedback": "Direkte ökonomische und betriebliche Folgekosten eines Infektionsausbruchs."
+        },
+        {
+          "text": "Feuerbrand (Erwinia amylovora): Welke und hakenförmiges Absterben junger Obstbaumtriebe durch Bakterien.",
+          "target": 1,
+          "feedback": "Gefürchtete bakterielle Erkrankung im Kernobstbau."
+        },
+        {
+          "text": "Ausfall von 15 % der Belegschaft in einem Betrieb während einer Wintergrippe-Welle.",
+          "target": 3,
+          "feedback": "Volkswirtschaftlicher Schaden durch krankheitsbedingte Arbeitsausfälle."
+        }
+      ],
+      "conclusion": "Prävention im Gewächshaus, Stall und Alltag schützt gleichzeitig Gesundheit und Betriebswirtschaft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine typische Virusinfektion der Pflanze (Tabakmosaikvirus) mit einer bakteriellen Infektion des Menschen oder Nutztiers (z. B. Salmonellen) hinsichtlich Erreger, Übertragung, Symptom und wirtschaftlicher Folge.",
+        "hints": [
+          "Stelle die vier Punkte übersichtlich für beide Beispiele gegenüber.",
+          "Nenne jeweils mindestens eine konkrete wirtschaftliche Auswirkung."
+        ],
+        "model": "Beim Tabakmosaikvirus ist der Erreger ein stäbchenförmiges nacktes RNA-Virus, das über verletzte Blattzellen durch Hände, Werkzeuge oder Blattkontakt übertragen wird; Symptome sind gelb-grüne Blattmosaike und Kümmerwuchs durch gestörte Chloroplasten, was zu Ernteverlusten und Bestandsentsorgung im Gartenbau führt. Bei einer Salmonellose ist der Erreger ein Stäbchenbakterium, das meist über kontaminiertes Futter oder ungekochte Lebensmittel aufgenommen wird; Symptome beim Menschen sind Fieber und schwere Durchfälle, wirtschaftlich drohen Produktrückrufe, Stallsperren und Produktionsausfälle.",
+        "criteria": [
+          "Ich nenne Erreger und Übertragungsweg für beide Beispiele korrekt.",
+          "Ich beschreibe typische Krankheitssymptome beider Infektionen.",
+          "Ich ordne jeweils eine konkrete wirtschaftliche Folge zu."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Gemüsebaubetrieb werden beim Ausgeizen von Tomatenpflanzen erste gelbfleckige Pflanzen entdeckt. Eine Auszubildende schlägt vor, das Gewächshaus sofort mit einem Antibiotikum zu spritzen und die Werkzeuge nach Arbeitsende nur kurz mit kaltem Wasser abzuspülen. Bewerte beide Vorschläge und entwirf wirksame Maßnahmen.",
+        "hints": [
+          "Prüfe, ob gegen eine wahrscheinliche Virose (z. B. TMV) Antibiotika überhaupt wirken.",
+          "Prüfe das Infektionsrisiko durch Pflanzensaft an Messern und Händen."
+        ],
+        "model": "Beide Vorschläge sind ungeeignet. Gelbfleckige Mosaiksymptome deuten auf eine Virusinfektion (z. B. TMV) hin, gegen die Antibiotika wirkungslos bleiben – ihr Versprühen belastet nur unnötig Umwelt und Pflanzen und fördert bakterielle Resistenzen. Zudem genügt kaltes Wasser an Messern und Händen nicht, da stabile unbehüllte Pflanzenviren im Pflanzensaft aktiv bleiben und beim nächsten Schnitt direkt auf gesunde Tomaten übertragen werden. Wirksam sind das sofortige Entfernen und getrennte Entsorgen befallener Pflanzen, die Desinfektion von Werkzeugen mit geeigneten viruziden Mitteln oder Hitze, Einmalhandschuhe sowie strenge Hygiene zwischen Gewächshausabschnitten.",
+        "criteria": [
+          "Ich begründe die Unwirksamkeit von Antibiotika gegen Virosen.",
+          "Ich erkenne die Übertragungsgefahr durch unzureichend gereinigtes Werkzeug.",
+          "Ich benenne sachgerechte Quarantäne-, Entsorgungs- und Hygienemaßnahmen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-spezifische-immunabwehr",
+    "lb": 7,
+    "title": "Spezifische Immunabwehr: Antigene, Antikörper und Leukocyten",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Nach der unspezifischen Erstbarriere aus Haut, Schleimhaut und Fresszellen startet eine maßgeschneiderte Abwehr: Wie erkennt der Körper genau diesen einen Erreger aus Millionen möglichen?",
+    "paragraphs": [
+      "Während die unspezifische Abwehr allgemein Fremdkörper bekämpft, reagiert die spezifische Immunabwehr zielgerichtet auf bestimmte Oberflächenmoleküle eines Erregers – sogenannte Antigene (z. B. Proteine von Bakterien, Viren oder Fremdzellen). Spezialisierte weiße Blutkörperchen (Leukocyten), vor allem B-Lymphocyten und T-Lymphocyten, tragen auf ihrer Membran hochspezifische Rezeptoren, von denen jeder genau zu einem passenden Antigen nach dem Schlüssel-Schloss-Prinzip passt.",
+      "Die spezifische Abwehr arbeitet zweigleisig über humorale und zellvermittelte Immunantwort: Nachdem ein Makrophage einen Erreger aufgenommen und Antigenbruchstücke auf seiner Oberfläche präsentiert hat, erkennt eine passende T-Helferzelle dieses Signal, vermehrt sich und aktiviert über Botenstoffe beide Arme. In der humoralen Immunantwort verwandeln sich aktivierte B-Lymphocyten überwiegend in Plasmazellen, die massenhaft lösliche Antikörper in Blut und Lymphe abgeben. Ein Antikörper ist ein Y-förmiges Protein aus je zwei schweren und zwei leichten Ketten: Die konstante Basis ist gleichartig, während die zwei variablen Bindungsarme an der Spitze die enorme Vielgestaltigkeit zur präzisen Bindung freier Bakterien, Viren oder Toxine liefern (Antigen-Antikörper-Komplex/Verklumpung).",
+      "In der zellvermittelten Immunantwort greifen aktivierte cytotoxische T-Zellen (T-Killerzellen) bereits infizierte oder veränderte körpereigene Zellen direkt an und lösen deren gezieltes Absterben aus – entscheidend vor allem bei Viren, die sich im Zellinneren vor freien Antikörpern verstecken. Parallel entstehen langlebige B- und T-Gedächtniszellen für künftige Begegnungen mit demselben Antigen."
+    ],
+    "example": "Dringt das Masernvirus in den Körper ein, verklumpen freie Viren in Blut und Gewebe durch passende Antikörper der Plasmazellen (humorale Antwort). Bereits von Masernviren befallene Schleimhautzellen werden dagegen von cytotoxischen T-Zellen erkannt und abgetötet, bevor noch mehr neue Viren austreten (zellvermittelte Antwort).",
+    "takeaway": "Antigene aktivieren über T-Helferzellen die humorale Abwehr (B-Zellen/Plasmazellen bilden hochspezifische Y-Antikörper gegen freie Erreger) und die zellvermittelte Abwehr (T-Killerzellen beseitigen befallene Körperzellen); Gedächtniszellen sichern langfristige Immunität.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-spezifische-immunabwehr"
+    ],
+    "quiz": {
+      "question": "Welche Rolle übernimmt der variable Bereich an den beiden Armspitzen eines Y-förmigen Antikörpers?",
+      "answer": "Er passt räumlich nach dem Schlüssel-Schloss-Prinzip genau zu einem bestimmten Antigen und bildet die Grundlage für die enorme Antikörper-Vielgestaltigkeit.",
+      "wrong": [
+        "Er zerstört körpereigene Erythrocyten unabhängig von deren Oberfläche.",
+        "Er wandelt Antikörper automatisch in T-Killerzellen um."
+      ],
+      "explanation": "Während der Y-Stamm innerhalb einer Antikörperklasse konstant bleibt, ermöglicht die variable Spitze die hochspezifische Antigenbindung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zellen und Mechanismen der spezifischen Abwehr zuordnen",
+      "instruction": "Ordne die sechs Beschreibungen den passenden Bestandteilen der spezifischen Immunantwort zu.",
+      "categories": [
+        "Antigen & Präsentation",
+        "Humorale Abwehr (B-Zellen/Antikörper)",
+        "Zellvermittelte Abwehr (T-Killerzellen)",
+        "Steuerung & Gedächtnis"
+      ],
+      "entries": [
+        {
+          "text": "Makrophagen zerlegen aufgenommene Bakterien und zeigen Bruchstücke des Oberflächenproteins auf ihrer Membran.",
+          "target": 0,
+          "feedback": "Antigenpräsentation liefert den Startimpuls für die spezifische Antwort."
+        },
+        {
+          "text": "Plasmazellen schütten bis zu tausende Y-förmige Antikörper je Sekunde aus, die freie Viren verklumpen.",
+          "target": 1,
+          "feedback": "Lösliche Antikörper in Körperflüssigkeiten tragen die humorale Immunantwort."
+        },
+        {
+          "text": "Cytotoxische T-Zellen erkennen virusinfizierte Körperzellen an fremden Oberflächenfragmenten und lösen deren Tod aus.",
+          "target": 2,
+          "feedback": "Direktes Ausschalten befallener Körperzellen ist Aufgabe der zellvermittelten Abwehr."
+        },
+        {
+          "text": "T-Helferzellen aktivieren nach Antigenerkennung sowohl passende B-Zellen als auch T-Killerzellen über Botenstoffe.",
+          "target": 3,
+          "feedback": "T-Helferzellen koordinieren beide Arme der spezifischen Abwehr."
+        },
+        {
+          "text": "Nach Abklingen der Infektion zirkulieren langlebige Gedächtniszellen jahrelang für einen erneuten Kontakt.",
+          "target": 3,
+          "feedback": "Immunologisches Gedächtnis ermöglicht die schnelle Zweitantwort."
+        },
+        {
+          "text": "Durch unterschiedliche Aminosäuresequenzen an den beiden Spitzen des Y-Moleküls entstehen Millionen passgenaue Bindungsstellen.",
+          "target": 1,
+          "feedback": "Vielgestaltigkeit der variablen Antikörper-Regionen."
+        }
+      ],
+      "conclusion": "Humoral und zellvermittelt greifen Hand in Hand: Antikörper fangen freie Erreger ab, T-Killerzellen räumen infizierte Wirtszellen auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen humoraler und zellvermittelter Immunantwort und benenne dabei genau die Aufgaben von Antigenen, T-Helferzellen, B-Lymphocyten/Plasmazellen, Antikörpern und T-Killerzellen.",
+        "hints": [
+          "Ordne die Begriffe entlang der Frage: Was greift freie Erreger an, und was bekämpft bereits infizierte Körperzellen?",
+          "Beschreibe kurz den Bau und die Wirkung eines Antikörpers."
+        ],
+        "model": "Antigene sind körperfremde Strukturen auf Erregern, die nach Aufnahme und Präsentation durch Fresszellen von passenden T-Helferzellen erkannt werden. Diese aktivieren beide Arme der spezifischen Abwehr: Bei der humoralen Immunantwort differenzieren sich B-Lymphocyten zu Plasmazellen und geben Y-förmige Antikörper in Blut und Lymphe ab; deren variable Armspitzen binden freie Viren, Bakterien oder Toxine und verklumpen sie für Fresszellen. Bei der zellvermittelten Immunantwort töten cytotoxische T-Killerzellen bereits infizierte Körperzellen gezielt ab, sodass sich Viren darin nicht weiter vermehren.",
+        "criteria": [
+          "Ich erkläre die Rolle von Antigenen und aktivierenden T-Helferzellen.",
+          "Ich ordne B-Zellen/Plasmazellen/Antikörper sauber der humoralen Antwort gegen freie Erreger zu.",
+          "Ich ordne T-Killerzellen der zellvermittelten Beseitigung infizierter Körperzellen zu."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Medikament unterdrückt gezielt ausschließlich die Teilung und Funktion von T-Helferzellen im menschlichen Körper. Leite begründet ab, warum dadurch nicht nur die zellvermittelte Immunantwort, sondern auch die Antikörperbildung gegen neue Bakterien stark einbricht.",
+        "hints": [
+          "Überlege, welches Aktivierungssignal sowohl B-Zellen als auch T-Killerzellen benötigen.",
+          "Vergleiche diese gedankliche Blockade mit dem Angriffspunkt bekannter Immunschwächen."
+        ],
+        "model": "T-Helferzellen stehen im Zentrum der spezifischen Immunantwort: Erst ihre Botenstoffe nach Erkennung des präsentierten Antigens regen sowohl passende B-Lymphocyten zur massenhaften Teilung und Reifung in antikörperbildende Plasmazellen an als auch cytotoxische T-Killerzellen zur Vermehrung. Fallen die T-Helferzellen aus, fehlt beiden Armen das entscheidende Start- und Verstärkungssignal. Daher bricht gleichzeitig die zellvermittelte Abwehr gegen Viren als auch die humorale Antikörperproduktion gegen neue bakterielle Antigene weitgehend zusammen.",
+        "criteria": [
+          "Ich zeige die koordinierende Rolle der T-Helferzellen für beide Arme auf.",
+          "Ich begründe den Einbruch der Plasmazell- und Antikörperbildung.",
+          "Ich folgere korrekt die gleichzeitige Schwächung der zellvermittelten Virusabwehr."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-immunisierung-impfschutz",
+    "lb": 7,
+    "title": "Aktive und passive Immunisierung & Impfentscheidungen",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Nach einer durchgemachten Infektion oder einer Schutzimpfung bleibt man oft jahrelang geschützt; nach einem Tierbiss mit Tollwutverdacht bleibt dagegen keine Zeit zum Warten. Wann hilft aktiv, wann passiv?",
+    "paragraphs": [
+      "Beim ersten Kontakt mit einem unbekannten Erreger oder Impf-Antigen braucht die spezifische Abwehr einige Tage Anlaufzeit, bevor messbare Antikörpertiter entstehen (primäre Immunantwort). Dabei bleiben spezifische Gedächtniszellen zurück. Trifft derselbe Erreger später erneut ein, starten diese Gedächtniszellen eine sekundäre Immunantwort: Innerhalb von ein bis zwei Tagen steigt der Antikörperspiegel um ein Vielfaches höher an und unterdrückt die Infektion meist, bevor Symptome auftreten.",
+      "Die aktive Immunisierung (Schutzimpfung) nutzt genau dieses Prinzip: Sie verabreicht abgeschwächte, abgetötete Erreger oder einzelne Erreger-Antigene bzw. Baupläne (etwa Totimpfstoff, Lebendimpfstoff oder mRNA-Impfstoff). Das eigene Immunsystem produziert selbst Antikörper und Gedächtniszellen und erwirbt damit einen jahrelangen vorbeugenden Schutz – allerdings erst nach ein bis zwei Wochen.",
+      "Bei der passiven Immunisierung (Heilimpfung) werden fertige Antikörper aus Immunseren injiziert. Sie wirken sofort ab dem ersten Tag als Schutz für Akut- oder Notfälle (z. B. nach ungeschützter Verletzung mit Tetanus- oder Tollwutrisiko), werden jedoch innerhalb weniger Wochen vom Körper abgebaut und hinterlassen keine eigenen Gedächtniszellen. Gesellschaftlich verhindern hohe Impfquoten gemäß STIKO-Empfehlungen Ausbrüche und schützen Neugeborene oder immungeschwächte Menschen per Herdenimmunität; Impfmüdigkeit lässt gefährliche Infektionsketten dagegen wieder aufflammen."
+    ],
+    "lab": "immunantwort",
+    "example": "Tritt sich jemand ohne gültige Tetanus-Impfung einen tiefen rostigen Nagel ein, gibt die Ärztin sofort fertiges Tetanus-Immunglobulin (passiv für Sofortschutz) und parallel eine Tetanus-Auffrischung bzw. Grundimmunisierung an einer anderen Stelle (aktiv für Langzeitschutz).",
+    "takeaway": "Aktive Immunisierung bildet mit eigenen Gedächtniszellen langsamen, aber dauerhaften Schutz (Sekundärantwort); passive Immunisierung liefert sofort wirksame Fremd-Antikörper für den Akutfall ohne Langzeitgedächtnis.",
+    "sourceIds": [
+      "lehrplan",
+      "pei",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-immunisierung-impfschutz"
+    ],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich die sekundäre Immunantwort nach einer Impfung von der primären Immunantwort beim Erstkontakt?",
+      "answer": "Dank vorhandener Gedächtniszellen beginnt sie deutlich schneller (innerhalb weniger Tage) und erreicht einen wesentlich höheren, länger anhaltenden Antikörperspiegel.",
+      "wrong": [
+        "Sie erfolgt ausschließlich durch fremde Antikörper aus einer passiven Impfspritze ohne Beteiligung eigener B-Zellen.",
+        "Sie läuft erst nach mehreren Monaten an und bildet weniger Antikörper als beim ersten Kontakt."
+      ],
+      "explanation": "Langlebige Gedächtniszellen verkürzen die Reaktionszeit drastisch und vervielfachen die Antikörperproduktion bei Zweitkontakt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aktive und passive Immunisierung nach Einsatzfall entscheiden",
+      "instruction": "Ordne die sechs Situationen oder Merkmale jeweils der aktiven Immunisierung, der passiven Immunisierung oder einer gesellschaftlichen Impfbewertung zu.",
+      "categories": [
+        "Aktive Immunisierung",
+        "Passive Immunisierung",
+        "Impfempfehlung & Gesellschaft"
+      ],
+      "entries": [
+        {
+          "text": "Eine Jugendliche erhält planmäßig die Masern-Mumps-Röteln-Impfung als abgeschwächten Lebendimpfstoff.",
+          "target": 0,
+          "feedback": "Vorbeugender Aufbau eigener Antikörper und Gedächtniszellen: aktiv."
+        },
+        {
+          "text": "Nach einem verdächtigen Fledermausbiss werden sofort fertige Tollwut-Antikörper gespritzt.",
+          "target": 1,
+          "feedback": "Sofortschutz durch direkte Gabe fertiger Antikörper im Akutfall: passiv."
+        },
+        {
+          "text": "Der Schutz hält nur einige Wochen an, da die zugeführten Proteine langsam abgebaut werden.",
+          "target": 1,
+          "feedback": "Kein eigenes Gedächtnis und begrenzter Abbauzeitraum: passiv."
+        },
+        {
+          "text": "Beim Zweitkontakt nach Jahren löst der Körper binnen kurzer Zeit eine starke Sekundärantwort aus.",
+          "target": 0,
+          "feedback": "Nur eigene Gedächtniszellen nach aktiver Immunisierung leisten eine Sekundärantwort."
+        },
+        {
+          "text": "Sinkt die Impfquote in einer Region wegen Impfmüdigkeit deutlich unter die Schwelle, stecken sich ungeimpfte Säuglinge leichter an.",
+          "target": 2,
+          "feedback": "Fehlender Herdenschutz trifft verletzliche Gruppen ohne eigenen Impfschutz."
+        },
+        {
+          "text": "Die STIKO prüft fortlaufend Nutzen, Nebenwirkungen und Wirksamkeit neuer Impfstoffe für öffentliche Empfehlungen.",
+          "target": 2,
+          "feedback": "Evidenzbasierte Impfempfehlungen verbinden individuellen und gesellschaftlichen Gesundheitsschutz."
+        }
+      ],
+      "conclusion": "Vorbeugende aktive Impfung schützt langfristig Mensch und Gemeinschaft; passive Antikörpergabe rettet bei Zeitdruck nach Exposition."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die aktive und passive Immunisierung anhand von fünf Kriterien (Impfstoffinhalt, Zeitpunkt der Anwendung, Wirkungseintritt, Wirkdauer, Gedächtniszellen) gegenüber.",
+        "hints": [
+          "Unterscheide genau zwischen Erreger-Antigen (aktiv) und fertigen Antikörpern (passiv).",
+          "Nenne typische Zeitspannen für Eintritt und Dauer."
+        ],
+        "model": "Bei der aktiven Immunisierung enthält der Impfstoff Antigene (abgeschwächte, abgetötete Erreger oder Teilantigene); sie wird vorbeugend vor einer Ansteckung eingesetzt, der Schutz baut sich nach etwa ein bis zwei Wochen auf, hält Jahre bis lebenslang und bildet Gedächtniszellen. Bei der passiven Immunisierung werden fertige Antikörper gespritzt; sie erfolgt nach möglicher Ansteckung im Akutfall, wirkt sofort am selben Tag, hält jedoch nur wenige Wochen bis zum Abbau der Proteine und erzeugt keine eigenen Gedächtniszellen.",
+        "criteria": [
+          "Ich nenne jeweils den richtigen Inhalt (Antigene vs. fertige Antikörper).",
+          "Ich vergleiche Einsatzzeitpunkt, Wirkungseintritt und Wirkdauer fachlich zutreffend.",
+          "Ich kläre die Bildung von Gedächtniszellen bei beiden Formen."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion behauptet eine Person: „Weil ich selbst gesund und jung bin, lasse ich mich gegen Masern nicht impfen; wenn alle anderen geimpft sind, kann ja niemand erkranken – und falls ich mich anstecke, nehme ich eben nachher schnell eine Impfung.“ Prüfe beide Aussagen immunologisch und gesellschaftlich.",
+        "hints": [
+          "Prüfe zuerst die Wirkungsweise einer aktiven Impfung erst nach Infektionsausbruch.",
+          "Erkläre das Problem von Impflücken für Säuglinge oder immungeschwächte Menschen (Impfmüdigkeit vs. Herdenimmunität)."
+        ],
+        "model": "Beide Annahmen greifen immunologisch zu kurz. Erstens ist eine vorbeugende aktive Masernimpfung nach bereits ausgebrochener Infektion zu spät, weil der Aufbau einer eigenen Primärantwort rund ein bis zwei Wochen dauert und währenddessen das Virus bereits schwer verlaufen kann. Zweitens funktioniert der Herdenschutz nur, wenn ausreichend viele Menschen immun sind (bei sehr ansteckenden Erregern wie Masern etwa 95 %); verweigern viele aus Bequemlichkeit oder Impfmüdigkeit die Impfung, brechen Infektionsketten wieder aus und gefährden besonders Säuglinge im ersten Lebensjahr und Immungeschwächte, die selbst nicht geimpft werden können.",
+        "criteria": [
+          "Ich widerlege die Idee einer schnellen nachträglichen aktiven Schutzimpfung über die Dauer der Primärantwort.",
+          "Ich erkläre das Prinzip der Herdenimmunität bei hoher Ansteckungsfähigkeit.",
+          "Ich benenne die Gefährdung besonders verletzlicher Gruppen durch sinkende Impfquoten."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-hiv-retrovirus",
+    "lb": 7,
+    "title": "HIV und AIDS: Retrovirus, Therapieansätze und Schutz",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Warum gelingt dem Immunsystem bei Grippe meist nach einer Woche die Abwehr, während unbehandelte HIV-Infektionen genau das Abwehrsystem Schritt für Schritt lahmlegen?",
+    "paragraphs": [
+      "Das Humane Immundefizienz-Virus (HIV) ist ein behülltes Retrovirus mit zwei RNA-Einzelsträngen als Erbgut und einem entscheidenden Spezialenzym: der Reversen Transkriptase. Nach dem Andocken über seine Oberflächenproteine (gp120) an den CD4-Rezeptor menschlicher T-Helferzellen schreibt die Reverse Transkriptase die virale RNA in doppelsträngige DNA um. Eine virale Integrase baut diese DNA anschließend fest in das Chromosom der menschlichen Wirtszelle ein.",
+      "Die Infektion durchläuft typische Phasen: Nach einer akuten Phase mit grippeähnlichen Symptomen folgt oft eine jahrelange symptomfreie Latenzzeit, in der HIV sich dennoch vermehrt und fortlaufend T-Helferzellen zerstört. Sinkt die Zahl der T-Helferzellen unter einen kritischen Schwellenwert, fallen humorale und zellvermittelte Immunantwort weitgehend aus – es entsteht das erworbene Immunschwächesyndrom AIDS, bei dem eigentlich harmlose Keime oder Pilze lebensbedrohliche opportunistische Infektionen auslösen.",
+      "Übertragen wird HIV über Blut (z. B. verunreinigte Nadeln), Sperma, Vaginalflüssigkeit, Analsekret sowie bei Geburt oder Stillen – nicht über Alltagskontakt wie Händeschütteln oder gemeinsames Geschirr. Moderne Kombinationstherapien (ART) hemmen gleichzeitig mehrere virusspezifische Schritte (z. B. Eintritt, Reverse Transkriptase, Integrase, Protease), senken die Viruslast meist unter die Nachweisgrenze und verhindern bei erfolgreicher Behandlung sogar eine sexuelle Weitergabe; vorbeugend schützen Kondome bei Sexualkontakten, sterile Injektionsbestecke, getestete Blutkonserven und ärztlich begleitete Präexpositionsprophylaxe (PrEP) sowie offene, verantwortungsvolle Kommunikation unter Sexualpartnern."
+    ],
+    "example": "Durch Kombination dreier Wirkstoffe aus unterschiedlichen Wirkstoffklassen (z. B. zwei Hemmstoffe der Reversen Transkriptase plus ein Integrase-Hemmer) sinkt die Wahrscheinlichkeit drastisch, dass eine einzelne Virus-Mutation gleichzeitig gegen alle drei Angriffspunkte resistent ist.",
+    "takeaway": "Als Retrovirus schreibt HIV seine RNA per Reverser Transkriptase in Wirts-DNA um und zerstört T-Helferzellen bis zu AIDS; gezielte Enzym-Blocker und verantwortungsvoller Schutz (Kondome, Testung, PrEP) verhindern Ausbruch und Weitergabe.",
+    "sourceIds": [
+      "lehrplan",
+      "liebesleben",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-hiv-retrovirus"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet HIV als Retrovirus und macht es für das Immunsystem besonders gefährlich?",
+      "answer": "Es schreibt seine RNA mithilfe der Reversen Transkriptase in DNA um, integriert diese ins Erbgut von T-Helferzellen und schaltet so die Steuerzentrale der Abwehr aus.",
+      "wrong": [
+        "Es vermehrt sich außerhalb jeder Körperzelle auf der Hautoberfläche und greift nur rote Blutkörperchen an.",
+        "Es zerstört ausschließlich bakterielle Darmkeime ohne jede Wirkung auf menschliche Leukocyten."
+      ],
+      "explanation": "Die Umschreibung von RNA in DNA (Reverse Transkriptase) und der gezielte Befall der CD4-T-Helferzellen charakterisieren HIV."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "HIV-Vermehrung, Therapieansätze und Übertragungswege prüfen",
+      "instruction": "Ordne die sechs Aussagen jeweils dem passenden Themenbereich zu.",
+      "categories": [
+        "Retrovirus-Vermehrung",
+        "Pharmazeutischer Ansatzpunkt",
+        "Wirksamer Schutz / kein Risiko"
+      ],
+      "entries": [
+        {
+          "text": "Die Reverse Transkriptase übersetzt virale RNA im Zellinneren in doppelsträngige DNA.",
+          "target": 0,
+          "feedback": "Namensgebende „Rückwärts“-Umschreibung bei Retroviren."
+        },
+        {
+          "text": "Ein Wirkstoff blockiert gezielt die Integrase, sodass die Virus-DNA nicht ins Chromosom gelangt.",
+          "target": 1,
+          "feedback": "Spezifische Hemmung eines rein viralen Enzyms in der Kombinationstherapie."
+        },
+        {
+          "text": "Die konsequente Verwendung von Kondomen verhindert den Austausch infektiöser Körperflüssigkeiten beim Geschlechtsverkehr.",
+          "target": 2,
+          "feedback": "Bewährte, unmittelbar wirksame Vorbeugemaßnahme."
+        },
+        {
+          "text": "Virus-Protease schneidet lange Vorläuferproteine an der Knospungsstelle für reife neue HI-Viren.",
+          "target": 0,
+          "feedback": "Spätphase der Virusreifung in befallenen T-Helferzellen."
+        },
+        {
+          "text": "Gemeinsame Benutzung von Schwimmbad, Toilette oder Besteck überträgt HIV nicht.",
+          "target": 2,
+          "feedback": "Alltagskontakte übertragen kein HIV."
+        },
+        {
+          "text": "Eintritts- und Fusionshemmer blockieren das Andocken viraler Hüllproteine an den CD4-Rezeptor.",
+          "target": 1,
+          "feedback": "Gezieltes Unterbrechen des Eintritts in die Wirtszelle."
+        }
+      ],
+      "conclusion": "Wer Übertragungswege und Retrovirus-Schritte kennt, versteht sowohl den Schutz vor Ansteckung als auch moderne Kombinationstherapien."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre schrittweise, wie das HI-Virus in eine T-Helferzelle eindringt, seine Information dauerhaft verankert und langfristig zu AIDS führt; nenne außerdem zwei mögliche pharmazeutische Ansatzpunkte.",
+        "hints": [
+          "Benenne CD4-Rezeptor, Reverse Transkriptase, Integrase und die Rolle der T-Helferzellen.",
+          "Leite aus den Vermehrungsschritten zwei gezielte Enzym- oder Eintrittsblockaden ab."
+        ],
+        "model": "HIV dockt mit seinen Hüllproteinen an den CD4-Rezeptor einer T-Helferzelle an und entlässt seine RNA ins Zellplasma. Die virale Reverse Transkriptase schreibt diese RNA in DNA um, welche die Integrase in ein Chromosom der Wirtszelle einfügt. Über Jahre gehen dabei zahlreiche T-Helferzellen zugrunde, bis deren Zahl so tief sinkt, dass weder B-Zellen noch T-Killerzellen ausreichend aktiviert werden (AIDS) und harmlose Erreger lebensgefährlich werden. Pharmazeutika setzen z. B. als Hemmstoffe der Reversen Transkriptase (verhindern DNA-Bildung) oder als Integrase- bzw. Proteasehemmer direkt an viralen Enzymen an.",
+        "criteria": [
+          "Ich erkläre Andocken (CD4), Reverse Transkriptase und Integration in die Wirts-DNA.",
+          "Ich begründe den Übergang zu AIDS über den Verlust der T-Helferzellen.",
+          "Ich benenne zwei konkrete molekulare Ansatzpunkte von Medikamenten."
+        ]
+      },
+      "2": {
+        "prompt": "Warum schlägt bei HIV oft ein einzelner Wirkstoff nach einigen Monaten fehl, während eine Dreifach-Kombinationstherapie den Ausbruch von AIDS meist dauerhaft verhindert? Beziehe zudem Stellung dazu, warum Aufklärung über reale Übertragungswege Vorurteile abbaut und verantwortungsvolles Handeln unter Partnern stärkt.",
+        "hints": [
+          "Denke an die fehlende Korrekturlesung der Reversen Transkriptase und die hohe Mutationsrate (Selektion!).",
+          "Unterscheide beim Verhalten zwischen unnötiger Ausgrenzung im Alltag und echtem Schutz bei Sexualkontakten oder Blut."
+        ],
+        "model": "Die Reverse Transkriptase arbeitet ohne strenge Fehlerkorrektur, sodass bei schneller HIV-Vermehrung ständig mutierte Virusvarianten entstehen. Gegen einen einzelnen Wirkstoff taucht statistisch bald eine resistente Variante auf, die sich unter dem Selektionsdruck vermehrt. Bei einer Kombination aus drei Medikamenten an verschiedenen viralen Enzymen müsste ein einzelnes Virus zufällig gleichzeitig drei passende Mutationen tragen – die Viruslast fällt unter die Nachweisgrenze, und die T-Helferzellen erholen sich. Sachliches Wissen über die realen Übertragungswege (Blut, ungeschützte Schleimhautkontakte bei Sexualverkehr – nicht aber Alltagskontakte) verhindert Ausgrenzung und fördert verantwortungsvolle Schutzmaßnahmen wie Kondome, rechtzeitige Tests und ärztliche Therapie.",
+        "criteria": [
+          "Ich erkläre die Resistenzbildung unter Einzeltherapie über hohe Mutationsrate und Selektion.",
+          "Ich begründe die Überlegenheit der Kombinationstherapie fachlich.",
+          "Ich trenne reale Übertragungswege sachlich von harmlosen Alltagskontakten und begründe verantwortungsvollen Schutz."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-fehlreaktionen-blutgruppen",
+    "lb": 7,
+    "title": "Organabstoßung, Allergien, Autoimmunerkrankungen und Blutgruppen",
+    "period": "B11 LB 7 · Immunologie",
+    "intro": "Das Immunsystem soll Eindringlinge bekämpfen – was läuft schief, wenn harmlose Birkenpollen Atemnot auslösen, der eigene Körper die Schilddrüse angreift oder eine Bluttransfusion lebensbedrohlich verklumpt?",
+    "paragraphs": [
+      "Jede Körperzelle trägt individuelle Oberflächenproteine (beim Menschen die MHC-Merkmale als „zellulären Personalausweis“), anhand derer das Immunsystem zwischen „eigen“ und „fremd“ unterscheidet. Bei einer Organtransplantation erkennt das Immunsystem fremde Gewebemerkmale eines Spenderorgans und löst über T-Zellen und Antikörper eine Organabstoßung aus; neben möglichst ähnlichen Spendern dämpfen Immunsuppressiva diese Reaktion gezielt ab.",
+      "Auch Fehlsteuerungen belasten den Körper: Bei einer Allergie reagiert das Immunsystem überschießend auf eigentlich harmlose Umweltstoffe (Allergene wie Pollen, Hausstaubmilben oder Erdnussproteine) – beim verbreiteten Soforttyp setzen Mastzellen nach Kontakt über IgE-Antikörper schlagartig Histamin frei (Schwellung, Niesen, Verengung der Bronchien); helfen können Allergenvermeidung, Antihistaminika oder eine schrittweise Hyposensibilisierung. Bei Autoimmunerkrankungen (z. B. Typ-1-Diabetes oder Rheumatoide Arthritis) verliert das System die Toleranz gegen körpereigene Zellen und greift eigenes Gewebe an; entzündungshemmende Medikamente und Immunsuppressiva bremsen die Zerstörung.",
+      "Besondere Regeln gelten bei Bluttransfusionen im AB0- und Rhesus-System: Auf roten Blutkörperchen (Erythrocyten) sitzen je nach Blutgruppe die Antigene A, B, beide (AB) oder keines (0), während im Blutplasma natürlich die gegen das jeweils fehlende Merkmal gerichteten Antikörper schwimmen (Anti-B bei Gruppe A, Anti-A bei Gruppe B, keine bei AB, Anti-A und Anti-B bei 0). Bei einer unverträglichen Spende verklumpen zugeführte Spender-Erythrocyten mit den Antikörpern im Empfängerblut (Agglutination) und verstopfen lebensgefährlich Gefäße – deshalb gilt die Verträglichkeitsregel für Erythrocytenkonzentrate sowie zusätzlich der Rhesus-Abgleich (Rh⁺/Rh⁻), insbesondere auch in der Schwangerschaft."
+    ],
+    "lab": "blutgruppen",
+    "example": "Einem Empfänger der Blutgruppe A (Antigen A auf den Erythrocyten, Anti-B im Plasma) dürfen nur Erythrocyten der Gruppe A oder 0 übertragen werden: Gruppe B oder AB tragen das Antigen B und würden vom Empfänger-Anti-B sofort verklumpt.",
+    "takeaway": "Organabstoßung, Allergien, Autoimmunerkrankungen und Transfusionszwischenfälle beruhen auf Erkennungs- oder Toleranzreaktionen gegen fremde oder eigene Antigene; passende Gewebemerkmale, Therapien und strikte AB0-/Rhesus-Regeln schützen den Organismus.",
+    "sourceIds": [
+      "lehrplan",
+      "blutspenden",
+      "allergieinfo"
+    ],
+    "figures": [
+      "bf11-fehlreaktionen-blutgruppen"
+    ],
+    "quiz": {
+      "question": "Warum dürfen einem Patienten der Blutgruppe B im Regelfall keine Erythrocyten der Blutgruppe A oder AB übertragen werden?",
+      "answer": "Im Blutplasma der Blutgruppe B befinden sich Anti-A-Antikörper, die Spender-Erythrocyten mit dem Antigen A sofort verklumpen (Agglutination).",
+      "wrong": [
+        "Weil Erythrocyten der Gruppe A keinerlei Sauerstoff binden können, sobald sie die Gruppe B berühren.",
+        "Weil Blutgruppe B bereits beide Antigene A und B trägt und deshalb überhaupt keine Antikörper besitzt."
+      ],
+      "explanation": "Die Verklumpung droht immer dann, wenn ein auf den Spender-Erythrocyten vorhandenes Antigen auf den passenden Antikörper im Empfängerplasma trifft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Immunologische Störungen, Blutgruppen und Therapien unterscheiden",
+      "instruction": "Ordne die sechs Fallbeschreibungen der passenden immunologischen Ursache zu.",
+      "categories": [
+        "Organabstoßung",
+        "Allergie",
+        "Autoimmunerkrankung",
+        "Blutgruppenunverträglichkeit"
+      ],
+      "entries": [
+        {
+          "text": "Nach einer Nierentransplantation greifen T-Killerzellen das fremde Spendergewebe wegen unterschiedlicher MHC-Merkmale an.",
+          "target": 0,
+          "feedback": "Immunreaktion gegen fremde Gewebeverträglichkeitsmerkmale; gedämpft durch Immunsuppressiva."
+        },
+        {
+          "text": "Birkenpollen lösen über Mastzellen und Histamin binnen Minuten juckende Augen und Atemnot aus.",
+          "target": 1,
+          "feedback": "Überschießende Abwehrreaktion gegen ein harmloses Umweltantigen: Allergie."
+        },
+        {
+          "text": "Körpereigene T-Zellen zerstören irrtümlich die insulinproduzierenden Zellen der Bauchspeicheldrüse.",
+          "target": 2,
+          "feedback": "Verlust der Selbsttoleranz bei Typ-1-Diabetes: Autoimmunerkrankung."
+        },
+        {
+          "text": "Im Notfall erhält ein Empfänger der Gruppe 0 versehentlich Gruppe A-Erythrocyten; das Blut agglutiniert schwer.",
+          "target": 3,
+          "feedback": "Anti-A und Anti-B im Empfängerplasma verklumpen fremde A- oder B-Erythrocyten."
+        },
+        {
+          "text": "Durch eine dreijährige Hyposensibilisierung mit steigenden kleinen Allergenmengen wird das System schrittweise umgestimmt.",
+          "target": 1,
+          "feedback": "Spezifische kausale Allergietherapie zur Gewöhnung an das Allergen."
+        },
+        {
+          "text": "Vor einer zweiten Schwangerschaft einer Rh-negativen Mutter mit einem Rh-positiven Kind wird gezielt Anti-D-Prophylaxe gegeben.",
+          "target": 3,
+          "feedback": "Verhindert die Bildung mütterlicher Anti-Rhesus-Antikörper gegen kindliche Erythrocyten."
+        }
+      ],
+      "conclusion": "Dieselben Erkennungsmechanismen können fremdes Gewebe abweisen, auf Harmloses überreagieren oder Transfusionen gefährden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle Allergien und Autoimmunerkrankungen in Ursache und einem Therapieansatz gegenüber und erkläre an den Blutgruppen A, B, AB und 0, welche Person als Universalempfänger bzw. Universalspender für Erythrocytenkonzentrate gilt.",
+        "hints": [
+          "Unterscheide beim Ziel des Immunangriffs: harmloser Umweltstoff vs. körpereigenes Gewebe.",
+          "Prüfe bei AB und 0 jeweils vorhandene Antigene auf den Erythrocyten und Antikörper im Plasma."
+        ],
+        "model": "Bei einer Allergie reagiert das Immunsystem übermäßig auf ein harmloses fremdes Allergen (z. B. Pollen); Therapien sind Vermeidung, Antihistaminika oder Hyposensibilisierung. Bei einer Autoimmunerkrankung richtet sich die Abwehr gegen körpereigene Zellen oder Proteine; behandelt wird etwa mit Immunsuppressiva oder fehlenden Hormonen (z. B. Insulin). Bei Erythrocytenkonzentraten gilt Blutgruppe 0 (negativ) als Universalspender, weil ihre Erythrocyten weder A-, B- noch Rhesus-D-Antigene tragen und daher von keinem Empfängerplasma verklumpt werden; Blutgruppe AB (positiv) gilt als Universalempfänger, da im Plasma keine Anti-A-, Anti-B- oder Anti-D-Antikörper vorliegen.",
+        "criteria": [
+          "Ich trenne Allergie (fremdes harmloses Allergen) und Autoimmunerkrankung (eigenes Gewebe) inkl. Therapie.",
+          "Ich begründe Gruppe 0 als Erythrocyten-Universalspender über fehlende Oberflächenantigene.",
+          "Ich begründe Gruppe AB als Universalempfänger über fehlende Antikörper im Plasma."
+        ]
+      },
+      "2": {
+        "prompt": "Bei Vollblut- oder Blutplasmaspenden kehren sich die Verträglichkeitsregeln gegenüber reinen Erythrocytenkonzentraten um, und bei Organtransplantationen entsteht durch notwendige Immunsuppressiva ein medizinisches Dilemma. Erkläre beide Zusammenhänge.",
+        "hints": [
+          "Bedenke beim Blutplasma, welche Antikörper darin gelöst mitübertragen werden (0 hat Anti-A und Anti-B!).",
+          "Überlege bei Immunsuppressiva nach Transplantation, welche Nebenwirkung auf Infektionen droht."
+        ],
+        "model": "Bei reinem Blutplasma werden keine Erythrocyten, sondern die gelösten Antikörper des Spenders übertragen: Plasma der Gruppe 0 enthält sowohl Anti-A als auch Anti-B und würde die Erythrocyten von A-, B- und AB-Empfängern verklumpen; umgekehrt ist AB-Plasma frei von Anti-A und Anti-B und daher universell verträglich. Bei Organtransplantationen verhindern Immunsuppressiva zuverlässig die Zerstörung des fremden Organs durch T-Zellen, unterdrücken aber zugleich die natürliche Abwehr gegen Bakterien, Pilze und Viren – transplantierte Patientinnen und Patienten müssen daher besonders vor Infektionen geschützt werden.",
+        "criteria": [
+          "Ich erkläre die Umkehr bei reinem Plasma über die mitgelieferten Antikörper (AB antikörperfrei, 0 mit Anti-A/Anti-B).",
+          "Ich benenne den Konflikt zwischen Abstoßungsschutz und erhöhter Infektanfälligkeit bei Immunsuppressiva.",
+          "Ich verknüpfe beide Fälle mit der korrekten Antigen-Antikörper- bzw. MHC-Logik."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,801 @@
+[
+  {
+    "id": "em-dipol-nahfeld",
+    "lb": 3,
+    "title": "Hertzscher Dipol und elektromagnetisches Nahfeld",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Wie löst ein offener Schwingkreis elektrische und magnetische Felder von der Antenne ab?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Biegt man einen geschlossenen Schwingkreis aus Spule und Kondensator langsam zu einem gestreckten Draht auf, sinken Induktivität und Kapazität drastisch. Der gestreckte Stab wirkt als Hertzscher Dipol (offener Schwingkreis) mit sehr hoher Eigenfrequenz: Elektronen schwingen darin zwischen den beiden Stabenden hin und her. An den offenen Enden ist die Ladung maximal und der Strom null, in der Stabmitte erreicht dagegen der Strom sein Maximum.",
+      "Im unmittelbaren Nahbereich um den schwingenden Dipol bilden sich zeitlich veränderliche elektrische Dipolfelder (Feldlinien verlaufen zwischen beiden Stabenden) und kreisförmige Magnetfelder um den stromdurchflossenen Leiter. Elektrisches Feld E und magnetisches Feld B schwingen im Nahfeld zeitlich um eine Viertelperiodendauer T/4 phasenverschoben: Wenn die Ladung maximal ist (t = 0), ist E am stärksten und B null; eine Viertelperiode später (t = T/4) fließen maximale Ströme, sodass B sein Maximum erreicht und E verschwindet. In dieser Nahzone kehrt Energie zwischen Feld und Leiter zurück.",
+      "Beispiel: Ein gestreckter Halbwellendipol der Gesamtlänge l = 1,00 m schwingt in seiner Grundschwingung mit der Wellenlänge λ = 2 · l = 2,00 m. Mit der Lichtgeschwindigkeit c = 2,998 · 10⁸ m/s beträgt seine Resonanzfrequenz f = c / λ = 2,998 · 10⁸ m/s / 2,00 m = 149,9 MHz ≈ 150 MHz. Durch solche Frequenzen lösen sich geschlossene elektrische Feldlinien schon innerhalb weniger Wellenlängen vom Stab ab und gehen in das abgestrahlte Fernfeld über."
+    ],
+    "takeaway": "Im Nahfeld eines Hertzschen Dipols schwingen elektrisches und magnetisches Feld um T/4 phasenverschoben; die Grundwellenlänge eines Halbwellendipols beträgt λ = 2 · l.",
+    "formulas": [
+      "Halbwellendipol (Grundschwingung): λ = 2 · l",
+      "Ausbreitungsgleichung: c = λ · f"
+    ],
+    "sourceIds": ["lp-ea", "os-em-prod"],
+    "quiz": {
+      "question": "Wie verhalten sich Ladung und Stromstärke im schwingenden Hertzschen Dipol zu t = T/4 nach maximaler Endladung?",
+      "answer": "Die Ladung auf den Dipolenden geht durch null, während die Stromstärke in der Dipolmitte ihren Maximalwert erreicht.",
+      "wrong": [
+        "Ladung und Stromstärke erreichen am Dipolende immer gleichzeitig ihr Maximum.",
+        "Im offenen Dipol fließt überhaupt kein Strom, weil der Stromkreis unterbrochen ist."
+      ],
+      "explanation": "Wie im geschlossenen LC-Schwingkreis schwingen Ladung (elektrisches Feld) und Stromstärke (magnetisches Feld) im Nahbereich um eine Viertelperiode (90°) phasenverschoben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vom geschlossenen Schwingkreis zur Sendeantenne",
+      "instruction": "Ordne jede Eigenschaft entweder dem geschlossenen LC-Kreis oder dem offenen Hertzschen Dipol (Nahfeld) zu.",
+      "categories": [
+        "Geschlossener LC-Schwingkreis",
+        "Offener Hertzscher Dipol",
+        "Gemeinsamkeit beider Systeme"
+      ],
+      "entries": [
+        { "text": "Elektrisches und magnetisches Feld bleiben räumlich in Kondensator und Spule begrenzt.", "target": 0, "feedback": "Beim geschlossenen Kreis findet fast keine Abstrahlung in den Raum statt." },
+        { "text": "Die Eigenfrequenz steigt durch Aufbiegen auf typische MHz- bis GHz-Bereiche.", "target": 1, "feedback": "Kleine Restkapazität und -induktivität erlauben schnelle Schwingungen mit starker Abstrahlung." },
+        { "text": "Energie pendelt zwischen elektrischem und magnetischem Feld um T/4 phasenversetzt.", "target": 2, "feedback": "Dieses Grundprinzip des LC-Schwunges bleibt im Nahfeld erhalten." },
+        { "text": "Geschlossene E-Feldlinien schnüren sich bei schneller Umpolung vom Stab ab.", "target": 1, "feedback": "Das Abschnüren markiert den Übergang vom Nah- zum Fernfeld." }
+      ],
+      "conclusion": "Erst das Aufbiegen zum offenen Dipol ermöglicht es den Feldern, sich bei hohen Frequenzen als Welle vom Leiter zu lösen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine UKW-Empfangsantenne arbeitet als Halbwellendipol für die Frequenz f = 100 MHz. Berechne die Wellenlänge in Luft sowie die ideale Gesamtlänge l des Dipolstabs.",
+        "hints": ["λ = c / f mit c = 2,998 · 10⁸ m/s", "Bei der Grundschwingung gilt l = λ / 2"],
+        "model": "Die Wellenlänge beträgt λ = 2,998 · 10⁸ m/s / (100 · 10⁶ Hz) = 2,998 m ≈ 3,00 m. Für die Grundschwingung eines Halbwellendipols benötigt der Stab die Länge l = λ / 2 ≈ 1,50 m.",
+        "criteria": ["Wellenlänge λ ≈ 3,00 m richtig berechnet", "Bedingung l = λ / 2 angewendet", "Dipollänge l ≈ 1,50 m korrekt angegeben"]
+      },
+      "2": {
+        "prompt": "Erkläre anhand einer Skizze im Kopf, warum im Nahbereich eines Dipols ein Nachweisgerät mit geringer Reichweite noch eine Phasenverschiebung zwischen E- und B-Feld feststellt, während im Fernfeld beide gleichphasig schwingen.",
+        "hints": ["Welcher Feldanteil entsteht durch die ruhende bzw. zurückfließende Ladung?", "Welcher Anteil entsteht durch das wechselweise Abschnüren nach Maxwell?"],
+        "model": "Direkt am Dipol dominiert das quasistatische elektrische Feld der Endladungen (maximales E bei I = 0) gegenüber dem Biot-Savart-Magnetfeld des Stroms (maximales B bei Q = 0); beide sind um T/4 phasenverschoben und klingen räumlich rasch mit 1/r³ bzw. 1/r² ab. Im Fernbereich bleiben nur die gegenseitig induzierten Wirbelfelder mit langsamerem 1/r-Abfall übrig, die als gekoppelte elektromagnetische Welle stets phasengleich sind.",
+        "criteria": ["Phasenversatz um T/4 im Nahfeld richtig begründet", "Schnelleres Abklingen der Nahfeldanteile erwähnt", "Gleichphasige Kopplung der Fernfeldanteile abgegrenzt"]
+      }
+    },
+    "model": "dipole",
+    "calculation": "dipole"
+  },
+  {
+    "id": "em-maxwell",
+    "lb": 3,
+    "title": "Maxwellgleichungen und Ablösung der Welle",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Welche Naturgesetze halten eine elektromagnetische Welle im leeren Raum auch ohne Leiter zusammen?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "James Clerk Maxwell fasste Elektrizität und Magnetismus um 1864 in vier Grundgleichungen zusammen. Zwei Gleichungen beschreiben Quellen und Quellenfreiheit: Elektrische Ladungen sind Quellen des elektrischen Feldes (E-Feldlinien beginnen und enden an Ladungen), während es keine magnetischen Monopole gibt – magnetische Feldlinien sind stets in sich geschlossen.",
+      "Die entscheidende Dynamik liefern die beiden Wirbelgleichungen: Erstens erzeugt nach dem Induktionsgesetz jedes zeitlich veränderliche Magnetfeld (dB/dt ≠ 0) ein ringförmiges elektrisches Wirbelfeld (∇ × E ∼ −∂B/∂t). Zweitens ergänzte Maxwell das Durchflutungsgesetz um den Verschiebungsstrom: Nicht nur bewegte Ladungen, sondern auch jedes zeitlich veränderliche elektrische Feld (dE/dt ≠ 0) erzeugt im leeren Raum ein ringförmiges magnetisches Wirbelfeld (∇ × B ∼ μ₀·ε₀ · ∂E/∂t).",
+      "Schwingen Ladungen im Dipol hin und her, ändert sich direkt daneben das elektrische Feld stark und baut ein ringförmiges Magnetfeld auf. Dessen zeitliche Änderung induziert weiter außen wieder ein elektrisches Wirbelfeld, welches beim erneuten Wachsen ein Magnetfeld weiter außen anstößt. So pflanzt sich eine geschlossene Wirbelkette mit der festen Lichtgeschwindigkeit c = 1 / √(ε₀ · μ₀) eigenständig durch das Vakuum fort – ohne Trägermedium und ohne weitere Ladungen."
+    ],
+    "takeaway": "Nach den Maxwellgleichungen erzeugen zeitliche Änderungen des elektrischen Feldes magnetische Wirbelfelder und Änderungen des magnetischen Feldes elektrische Wirbelfelder; diese wechselseitige Verknüpfung ermöglicht die freie Wellenausbreitung mit c = 1 / √(ε₀·μ₀).",
+    "formulas": [
+      "Lichtgeschwindigkeit im Vakuum: c = 1 / √(ε₀ · μ₀)",
+      "Induktion: ΔB / Δt erzeugt E-Wirbelfeld · Verschiebungsstrom: ΔE / Δt erzeugt B-Wirbelfeld"
+    ],
+    "sourceIds": ["lp-ea", "os-maxwell"],
+    "quiz": {
+      "question": "Welche entscheidende Ergänzung von James Clerk Maxwell erklärt, dass elektromagnetische Wellen auch im Vakuum ohne Leitungsstrom entstehen können?",
+      "answer": "Ein sich zeitlich änderndes elektrisches Feld (Verschiebungsstrom) erzeugt auch im leeren Raum ein ringförmiges magnetisches Wirbelfeld.",
+      "wrong": [
+        "Magnetische Monopole fliegen im Vakuum von der Sendeantenne zur Empfangsantenne.",
+        "Im Vakuum existiert ein elastischer Lichtäther, der mechanisch in Schwingung versetzt wird."
+      ],
+      "explanation": "Erst der Maxwell’sche Verschiebungsstrom macht das System symmetrisch: dB/dt erzeugt E-Wirbel und dE/dt erzeugt B-Wirbel."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Kausale Wirbelkette der Wellenausbreitung",
+      "instruction": "Bringe die Schritte vom schwingenden Dipol zur frei laufenden Welle in kausal logische Reihenfolge.",
+      "categories": [
+        "1. Wechselstrom im Dipol",
+        "2. dE/dt erzeugt B-Wirbel",
+        "3. dB/dt induziert E-Wirbel",
+        "4. Eigenständige Fernfeldwelle"
+      ],
+      "entries": [
+        { "text": "Beschleunigte Elektronen im Stab ändern das umgebende E-Feld zeitlich.", "target": 0, "feedback": "Ohne beschleunigte Ladungen findet keine Wellenabstrahlung statt." },
+        { "text": "Das veränderliche E-Feld baut nach Maxwells Verschiebungsstrom ein B-Wirbelfeld auf.", "target": 1, "feedback": "dE/dt wirkt selbst im Vakuum als Quelle magnetischer Wirbelfelder." },
+        { "text": "Das zeitlich schwankende B-Feld induziert nach Faraday wieder geschlossene E-Wirbel.", "target": 2, "feedback": "Beide Wirbel stützen sich gegenseitig abseits des Leiters." },
+        { "text": "Die abgeschnürte E-B-Feldstruktur wandert mit c = 1/√(ε₀·μ₀) fort.", "target": 3, "feedback": "Im Fernfeld benötigt die Welle keine leitenden Drähte mehr." }
+      ],
+      "conclusion": "Aus zwei lokalen Kopplungsgesetzen entsteht eine universelle Naturkonstante: die Lichtgeschwindigkeit c im Vakuum."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die Kernaussagen aller vier Maxwellgleichungen in schülergerechter Sprache und erkläre, welche zwei für die Wellenausbreitung im Vakuum entscheidend sind.",
+        "hints": ["Welche Rolle spielen Ladungen und Magnetpole?", "Welche Gleichungen verknüpfen Änderungen über die Zeit?"],
+        "model": "1. Ladungen sind Quellen elektrischer Felder. 2. Magnetfelder sind quellenfrei (Feldlinien stets geschlossen). 3. Zeitliche Änderungen von B erzeugen elektrische Wirbelfelder (Induktionsgesetz). 4. Ströme und zeitliche Änderungen von E (Verschiebungsstrom) erzeugen magnetische Wirbelfelder. Im Vakuum fehlen Ladungen und Ströme; genau Gleichung 3 und 4 greifen dort wechselseitig ineinander und tragen die Welle mit c fort.",
+        "criteria": ["Quellen- und Quellenfreiheitsaussage für E und B genannt", "Induktion (dB/dt → E) und Verschiebungsstrom (dE/dt → B) benannt", "Wechselseitiges Zusammenwirken im Vakuum kausal erklärt"]
+      },
+      "2": {
+        "prompt": "Reflektiere kurz, warum Maxwells Formel c = 1 / √(ε₀ · μ₀) einen historischen Meilenstein für die Einheit der Physik darstellte.",
+        "hints": ["Aus welchen Teilgebieten stammen ε₀ und μ₀?", "Welcher Messwert stimmte überraschend mit diesem Term überein?"],
+        "model": "Die elektrische Feldkonstante ε₀ stammte aus statischen Ladungsversuchen, die magnetische Feldkonstante μ₀ aus Stromkraftmessungen. Dass ihr Kehrwert unter der Wurzel gerade die aus Optik und Astronomie bekannte Lichtgeschwindigkeit c ≈ 3 · 10⁸ m/s ergab, vereinigte Elektrizität, Magnetismus und Optik zu einer einzigen Theorie – Licht wurde als elektromagnetische Welle erkannt.",
+        "criteria": ["Herkunft von ε₀ (Elektrostatik) und μ₀ (Magnetismus) erwähnt", "Übereinstimmung mit der gemessenen Lichtgeschwindigkeit erklärt", "Vereinigung von Elektromagnetismus und Optik gewürdigt"]
+      }
+    },
+    "model": "maxwell"
+  },
+  {
+    "id": "em-fernfeld-polarisation",
+    "lb": 3,
+    "title": "Fernfeld des Dipols und Polarisation",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Warum lassen sich Radiowellen und Licht mit einem Drahtgitter oder Polfilter gezielt auslöschen?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Im großen Abstand vom Dipol (Fernbereich, r ≫ λ) sind elektrisches Feld E und magnetisches Feld B nicht mehr phasenverschoben, sondern schwingen gleichphasig und erreichen überall gleichzeitig ihre Maxima und Nulldurchgänge. Dabei stehen drei Richtungen stets paarweise senkrecht aufeinander: der Vektor des E-Feldes, der Vektor des B-Feldes und die Ausbreitungsrichtung der Welle. Weil beide Feldvektoren senkrecht zur Ausbreitungsrichtung schwingen, ist jede elektromagnetische Welle eine reine Transversalwelle (Querwelle).",
+      "In Richtung der Dipolachse selbst wird keine Strahlung ausgesendet, weil ein schwingender Stab aus dieser Blickrichtung keine seitliche Ladungsverschiebung zeigt; am stärksten strahlt der Dipol senkrecht zu seiner Achse ab (Abstrahlcharakteristik). Weil der E-Feldvektor einer einzelnen Dipolantenne immer parallel zum Dipolstab ausgerichtet bleibt, ist die Welle linear polarisiert. Drehbare Empfangsdipole messen genau dann die maximale Spannung, wenn ihr Stab parallel zum elektrischen Feldvektor ausgerichtet ist – bei 90° Drehung sinkt das Signal auf null.",
+      "Für sichtbares Licht übernimmt ein Polfilter dieselbe Funktion wie ein drehbarer Gitterpolarisator bei Mikrowellen: Fällt linear polarisiertes Licht der Intensität I₀ unter dem Winkel α zur Durchlassrichtung auf einen Analysator, lässt dieser nur die parallele Komponente E = E₀ · cos α hindurch. Da die Intensität proportional zu E² ist, folgt das Gesetz von Malus: I = I₀ · cos² α. Fällt dagegen unpolarisiertes Licht auf einen ersten Polfilter, sinkt die Intensität zunächst auf I₁ = 0,5 · I₀.",
+      "Beispiel: Trifft unpolarisiertes Licht mit der Intensität I₀ = 80 W/m² nacheinander auf zwei ideale Polfilter, deren Durchlassrichtungen um α = 45° gegeneinander verdreht sind, lässt der erste Filter I₁ = 0,5 · 80 W/m² = 40 W/m² linear polarisiertes Licht hindurch; der Analysator reduziert diese Intensität nach dem Gesetz von Malus auf I₂ = 40 W/m² · cos²(45°) = 40 W/m² · 0,5 = 20 W/m²."
+    ],
+    "takeaway": "Im Fernfeld sind elektromagnetische Wellen streng transversale, gleichphasige E-B-Wellen (E ⊥ B ⊥ Ausbreitungsrichtung); Polarisation beweist diese Transversalität und folgt dem Gesetz von Malus I = I₀ · cos² α.",
+    "formulas": [
+      "Geometrie: E ⊥ B ⊥ c (Transversalwelle)",
+      "Gesetz von Malus: I = I₀ · cos² α (bei unpolarisiertem Licht nach 1. Filter: I₁ = 0,5 · I₀)"
+    ],
+    "sourceIds": ["lp", "os-pol"],
+    "quiz": {
+      "question": "Welche Aussage über die Ausbreitungs- und Schwingungsrichtungen im Fernfeld eines Hertzschen Dipols trifft zu?",
+      "answer": "Elektrisches Feld E, magnetisches Feld B und Ausbreitungsrichtung stehen paarweise senkrecht aufeinander; E und B schwingen gleichphasig.",
+      "wrong": [
+        "Das E-Feld schwingt entlang der Ausbreitungsrichtung (Longitudinalwelle), während das B-Feld senkrecht steht.",
+        "Elektrisches und magnetisches Feld schwingen auch im Fernbereich um 90° phasenverschoben."
+      ],
+      "explanation": "Im Fernfeld bilden E, B und Ausbreitungsrichtung ein orthogonales Rechtssystem; anders als im Nahfeld schwingen E und B im Gleichtakt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Polarisation von Mikrowellen und Licht verstehen",
+      "instruction": "Ordne jede experimentelle Beobachtung der passenden physikalischen Deutung zu.",
+      "categories": [
+        "Parallele Ausrichtung (α = 0°)",
+        "Gekreuzte Stellung (α = 90°)",
+        "Beleg für Transversalität"
+      ],
+      "entries": [
+        { "text": "Ein Drahtgitter mit Stäben senkrecht zum E-Feld lässt die Mikrowelle nahezu ungeschwächt passieren.", "target": 0, "feedback": "Wenn keine freien Elektronen längs zum E-Feld beschleunigt werden können, bleibt die Welle durch." },
+        { "text": "Zwei gekreuzte Polfilter vor einem LCD-Bildschirm erscheinen vollständig dunkel (I = 0).", "target": 1, "feedback": "cos²(90°) = 0: keine Komponente von E liegt in Durchlassrichtung des Analysators." },
+        { "text": "Longitudinale Schallwellen lassen sich auch durch noch so feine Polarisationsfilter nicht auslöschen.", "target": 2, "feedback": "Nur Wellen mit Vorzugsrichtung senkrecht zur Ausbreitung können polarisiert werden." },
+        { "text": "Ein Empfangsdipol parallel zum Sendedipol liefert maximale Wechselspannung.", "target": 0, "feedback": "E-Feld und Empfangsdipol liegen parallel (α = 0°)." }
+      ],
+      "conclusion": "Polarisation ist das klassische Unterscheidungsmerkmal zwischen Quer- und Längswellen und macht die Richtung des E-Feldvektors sichtbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Unpolarisiertes Licht der Intensität I₀ = 120 W/m² durchläuft zunächst einen ersten Polarisator und trifft anschließend auf einen um α = 60° verdrehten Analysator. Berechne die austretenden Intensitäten nach dem ersten und nach dem zweiten Filter.",
+        "hints": ["Nach dem 1. Filter beträgt I₁ die Hälfte von I₀", "Für den 2. Filter gilt I₂ = I₁ · cos²(60°)"],
+        "model": "Der erste Polarisator halbiert unpolarisiertes Licht im zeitlichen Mittel auf I₁ = 0,5 · 120 W/m² = 60 W/m². Der um 60° gedrehte Analysator lässt nach dem Gesetz von Malus I₂ = 60 W/m² · cos²(60°) = 60 W/m² · 0,25 = 15 W/m² hindurch.",
+        "criteria": ["Halbierung von unpolarisiertem Licht auf 60 W/m² berücksichtigt", "Gesetz von Malus mit cos²(60°) = 0,25 korrekt eingesetzt", "Endergebnis I₂ = 15 W/m² richtig bestimmt"]
+      },
+      "2": {
+        "prompt": "In einem Versuch stehen zwei gekreuzte Polfilter (0° und 90°) hintereinander, sodass hinten kein Licht ankommt. Nun schiebt man einen dritten Polfilter im 45°-Winkel zwischen die beiden Filter. Begründe qualitativ und quantitativ, warum hinter dem System plötzlich wieder Licht austritt.",
+        "hints": ["Zerlege den E-Feldvektor am mittleren 45°-Filter in Komponenten", "Berechne anschließend die Weiterleitung durch den 90°-Filter"],
+        "model": "Ohne den mittleren Filter beträgt die Komponente des 0°-Lichts längs 90° exakt null. Der eingeschobene 45°-Filter projiziert das 0°-Feld unter 45° auf eine neue Schwingungsrichtung mit I₁ = I₀ · cos²(45°) = 0,5 · I₀. Dieses unter 45° polarisierte Licht besitzt nun eine nicht verschwindende Komponente längs des 90°-Analysators (Winkeldifferenz erneut 45°), sodass I₂ = 0,5 · I₀ · cos²(45°) = 0,25 · I₀ austritt – ein anschaulicher Beweis des Vektorcharakters von E.",
+        "criteria": ["Drehung der effektiven Polarisationsebene am 45°-Filter erklärt", "Zweimalige Anwendung von cos²(45°) = 0,5 nachvollzogen", "Gesamttransmission von 25 % der Ausgangsintensität nach 1. Filter hergeleitet"]
+      }
+    },
+    "model": "polarization",
+    "calculation": "polarization"
+  },
+  {
+    "id": "em-wellengleichung",
+    "lb": 3,
+    "title": "Mathematische Beschreibung einer ebenen Welle",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Wie beschreibst du elektrisches und magnetisches Feld gleichzeitig an jedem Ort x und zu jeder Zeit t?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Entfernt man sich weit von einer Strahlungsquelle, sind die Kugelwellenflächen lokal nahezu eben – man idealisiert sie als ebene monochromatische Welle, die sich längs der x-Achse ausbreitet. Schwingt das elektrische Feld in y-Richtung, zeigt das magnetische Feld gleichzeitig in z-Richtung. Für beide Felder beschreibt dieselbe harmonische Wellenfunktion den Zusammenhang von Ort x und Zeit t: E(x, t) = E₀ · sin(2π · (t / T − x / λ)) und B(x, t) = B₀ · sin(2π · (t / T − x / λ)).",
+      "Mit der Kreisfrequenz ω = 2π · f = 2π / T und der Wellenzahl k = 2π / λ (in 1/m) schreibt man die Wellengleichung besonders kompakt als E(x, t) = E₀ · sin(ω · t − k · x). Hältst du die Phase ω·t − k·x konstant und verfolgst einen Wellenberg, wächst x mit der Phasengeschwindigkeit c = ω / k = λ · f. Weil außerdem die Energiedichte im elektrischen und magnetischen Feld exakt gleich groß ist (½ · ε₀ · E² = ½ · B² / μ₀), gilt zu jedem Zeitpunkt und an jedem Ort das feste Amplitudenverhältnis E₀ / B₀ = c.",
+      "Beispiel: In einer ebenen Mikrowelle der Wellenlänge λ = 2,0 m besitzt die elektrische Feldstärke eine Amplitude von E₀ = 6,0 V/m. Die magnetische Amplitude fällt wegen des Faktors c sehr klein aus: B₀ = E₀ / c = 6,0 V/m / (2,998 · 10⁸ m/s) = 20,0 · 10⁻⁹ T = 20,0 nT. Die Wellenzahl beträgt k = 2π / 2,0 m = 3,142 m⁻¹."
+    ],
+    "takeaway": "Eine ebene elektromagnetische Welle wird in Raum und Zeit durch E(x, t) = E₀ · sin(ω·t − k·x) und B(x, t) = B₀ · sin(ω·t − k·x) mit E₀ = c · B₀, ω = 2π·f und k = 2π/λ beschrieben.",
+    "formulas": [
+      "Wellenfunktion: E(x, t) = E₀ · sin(ω · t − k · x) mit k = 2π / λ",
+      "Amplitudenverhältnis im Vakuum: E₀ / B₀ = c"
+    ],
+    "sourceIds": ["lp-ea", "os-maxwell"],
+    "quiz": {
+      "question": "Was verändert sich in der Gleichung E(x, t) = E₀ · sin(ω · t + k · x) gegenüber dem Minuszeichen in sin(ω · t − k · x)?",
+      "answer": "Die Welle breitet sich in negative x-Richtung statt in positive x-Richtung aus.",
+      "wrong": [
+        "Das elektrische und das magnetische Feld stehen plötzlich parallel statt senkrecht aufeinander.",
+        "Die Welle wird von einer Transversalwelle zu einer Longitudinalwelle."
+      ],
+      "explanation": "Bleibt ω·t + k·x konstant, muss x bei wachsendem t abnehmen (dx/dt = −ω/k = −c); das Pluszeichen beschreibt also eine linkslaufende Welle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Größen der Wellengleichung entschlüsseln",
+      "instruction": "Ordne jede Größe in E(x, t) = E₀ · sin(ω·t − k·x) ihrer physikalischen Bedeutung zu.",
+      "categories": [
+        "Räumliche Periodizität (k, λ)",
+        "Zeitliche Periodizität (ω, T)",
+        "Feldkopplung (E₀, B₀)"
+      ],
+      "entries": [
+        { "text": "Wird der Ort x festgehalten, liest man die Schwingungsdauer T aus 2π/ω ab.", "target": 1, "feedback": "Die Kreisfrequenz ω steuert die zeitliche Veränderung an einem festen Punkt." },
+        { "text": "Die Wellenzahl k = 2π/λ bestimmt, wie viele Radiant Phase pro Meter hinzukommen.", "target": 0, "feedback": "k spielt für den Ort dieselbe Rolle wie ω für die Zeit." },
+        { "text": "Im Vakuum beträgt B₀ stets genau den 1/c-Teil von E₀.", "target": 2, "feedback": "E₀/B₀ = c folgt direkt aus der Energiegleichverteilung und den Maxwellgleichungen." },
+        { "text": "Eine Momentaufnahme zu festem Zeitpunkt t₀ ergibt eine Sinuswelle über dem Ort x.", "target": 0, "feedback": "Die räumliche Periode dieser Momentaufnahme ist die Wellenlänge λ." }
+      ],
+      "conclusion": "Die Wellengleichung trennt Raum- und Zeitabhängigkeit sauber durch k·x und ω·t und koppelt beide durch c = ω/k."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine ebene Radiowelle im Vakuum besitzt die elektrische Feldamplitude E₀ = 12 V/m und die Wellenlänge λ = 4,0 m. Berechne die Amplitude der magnetischen Flussdichte B₀ (in nT) sowie die Wellenzahl k (in 1/m).",
+        "hints": ["B₀ = E₀ / c", "k = 2π / λ"],
+        "model": "Für das magnetische Feld folgt B₀ = 12 V/m / (2,998 · 10⁸ m/s) = 4,00 · 10⁻⁸ T = 40,0 nT. Die Wellenzahl beträgt k = 2π / 4,0 m = 1,571 m⁻¹.",
+        "criteria": ["B₀ = E₀ / c korrekt in nT umgerechnet (40,0 nT)", "Wellenzahl k = 2π/λ richtig berechnet (1,571 m⁻¹)", "Bezug zur ebenen Welle mit Einheiten sauber notiert"]
+      },
+      "2": {
+        "prompt": "Begründe anhand der Sinusargumente für E(x, t) und B(x, t), warum beide Felder dieselben Nulldurchgänge besitzen müssen, obwohl im Nahbereich eine Phasenverschiebung vorlag.",
+        "hints": ["Vergleiche das Argument (ω·t − k·x) bei E(x, t) und B(x, t)", "Was würde ein permanenter Phasenversatz zwischen E₀·sin(...) und B₀·cos(...) für dE/dt und dB/dt bedeuten?"],
+        "model": "In den Maxwellgleichungen des Vakuums koppeln ∂E/∂x = −∂B/∂t und ∂B/∂x = −ε₀μ₀·∂E/∂t die Ableitungen beider Felder direkt. Setzt man für E(x, t) und B(x, t) die Funktion sin(ω·t − k·x) ein, liefern beide Ableitungen exakt den Faktor cos(ω·t − k·x), sodass die Gleichungen an jedem Ort und zu jeder Zeit identisch erfüllt sind. Wären E und B um 90° versetzt (sin und cos), würden die Wirbelgleichungen nicht zu einer laufenden Welle passen.",
+        "criteria": ["Identisches Phasenargument (ω·t − k·x) für E und B erkannt", "Zusammenhang über Ableitungen (∂/∂x und ∂/∂t → cos) genannt", "Unterschied zwischen Fernfeldwelle und statischer Nahfeldschwingung begründet"]
+      }
+    },
+    "model": "emwave",
+    "calculation": "emwave"
+  },
+  {
+    "id": "em-interferenz-stehend",
+    "lb": 3,
+    "title": "Doppelspalt und stehende elektromagnetische Welle",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Wie bestimmst du die Wellenlänge von Mikrowellen am Reflektor oder von Licht hinter einem Doppelspalt?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Überlagern sich zwei gleichfrequente, phasengekoppelte (kohärente) elektromagnetische Wellen, addieren sich an jedem Ort ihre elektrischen Feldvektoren ungestört (Superpositionsprinzip). Trifft eine Mikrowelle senkrecht auf eine Metallplatte, wird sie mit Phasensprung π (entsprechend λ/2) reflektiert. Hinlaufende und rücklaufende Welle bilden eine stehende Welle mit ortsfesten Knoten (dauerhafte Auslöschung, E_res = 0) und Bäuchen. Der Abstand Δx zwischen zwei benachbarten Schwingungsknoten beträgt stets genau die halbe Wellenlänge: Δx = λ / 2. So lässt sich mit einer beweglichen Empfangssonde die Wellenlänge λ = 2 · Δx direkt mit dem Lineal messen.",
+      "Für sichtbares Licht liegt die Wellenlänge bei wenigen Hundert Nanometern; man lässt daher kohärentes Licht auf einen Doppelspalt (Spaltabstand b) fallen und beobachtet das Interferenzmuster auf einem Schirm im Abstand a ≫ b. Konstruktive Interferenz (Helligkeitsmaxima k-ter Ordnung) entsteht immer dort, wo der Gangunterschied Δs = b · sin α_k zwischen den beiden Teilwellen ein ganzzahliges Vielfaches von λ ist: b · sin α_k = k · λ (k ∈ ℕ₀). Bei destruktiver Interferenz (Minima) gilt Δs = (k + 0,5) · λ.",
+      "Im eA-Bereich reflektiert man die Grenzen dieser geometrischen Formel: Nur wenn der Abstand zum Schirm groß gegen den Spaltabstand ist (Fernfeld) und nur bei kleinen Ablenkwinkeln (sin α ≈ tan α = s_k / a) liegen die Maxima äquidistant bei s_k ≈ k · λ · a / b. Bei großen Winkeln nimmt der Abstand zweier Maxima nach außen zu, und die endliche Breite der Einzelspalte moduliert die Helligkeit zusätzlich.",
+      "Beispiel: Fällt rotes Licht mit der Wellenlänge λ = 650 nm auf einen Doppelspalt mit Spaltabstand b = 0,20 mm im Abstand a = 2,0 m vor dem Schirm, liegt das 1. Maximum (k = 1) näherungsweise bei s₁ ≈ (650 · 10⁻⁹ m · 2,0 m) / (0,20 · 10⁻³ m) = 6,5 mm neben der optischen Achse (exakter Winkel α₁ = 0,186°)."
+    ],
+    "takeaway": "Stehende Wellen haben den Knotenabstand Δx = λ / 2; beim Doppelspalt markiert Δs = b · sin α_k = k · λ die Maxima k-ter Ordnung (kleine Winkel: s_k ≈ k · λ · a / b).",
+    "formulas": [
+      "Stehende Welle (Knotenabstand): Δx = λ / 2",
+      "Doppelspalt-Maximum: b · sin α_k = k · λ · Kleinwinkelnäherung: s_k ≈ k · λ · a / b"
+    ],
+    "sourceIds": ["lp", "os-doubleslit"],
+    "quiz": {
+      "question": "Bei der Vermessung einer stehenden Mikrowelle vor einem Metallreflektor werden zehn aufeinanderfolgende Knotenabstände über eine Gesamtstrecke von 15,0 cm gemessen. Welche Wellenlänge hat die Strahlung?",
+      "answer": "λ = 3,00 cm",
+      "wrong": [
+        "λ = 1,50 cm",
+        "λ = 0,75 cm"
+      ],
+      "explanation": "Jeder einzelne Knotenabstand beträgt Δx = 15,0 cm / 10 = 1,50 cm. Da Δx = λ / 2 gilt, folgt λ = 2 · 1,50 cm = 3,00 cm."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Doppelspalt und Stehwelle vergleichen",
+      "instruction": "Ordne jede Aussage dem Phänomen Doppelspalt, der stehenden Welle oder der Näherungsgrenze zu.",
+      "categories": [
+        "Doppelspalt-Interferenz",
+        "Stehende Welle (Reflexion)",
+        "Modellannahme & Abweichung (eA)"
+      ],
+      "entries": [
+        { "text": "Benachbarte Auslöschungsstellen auf der Messachse besitzen den konstanten Abstand λ/2.", "target": 1, "feedback": "Beim Gegenlauf gleicher Wellen entsteht alle λ/2 ein Knoten." },
+        { "text": "Verdoppelt man den Spaltabstand b, halbiert sich der Abstand s₁ des 1. Maximums.", "target": 0, "feedback": "Nach s₁ ≈ λ · a / b sind Spaltabstand und Streifenabstand umgekehrt proportional." },
+        { "text": "Für Winkel oberhalb von etwa 10° weicht tan α = s/a spürbar von sin α = k·λ/b ab.", "target": 2, "feedback": "Die scheinbar gleiche Streifenbreite gilt nur in Kleinwinkelnäherung." },
+        { "text": "Verkürzt man die Wellenlänge von Rot auf Blau, rücken alle Beugungsmaxima näher zur Mitte.", "target": 0, "feedback": "Kleineres λ benötigt einen kleineren Winkel α für denselben Gangunterschied k·λ." }
+      ],
+      "conclusion": "Beide Verfahren überführen unsichtbare Wellenlängen in direkt messbare Makrolängen – vorausgesetzt, die Modellannahmen (a ≫ b, ebene Wellenfront) sind erfüllt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Grünes Laserlicht (λ = 520 nm) beleuchtet einen Doppelspalt mit Spaltabstand b = 0,25 mm. Auf einem Schirm in a = 2,5 m Entfernung werden die Maxima gemessen. Berechne in Kleinwinkelnäherung den Abstand s₂ des 2. Maximums von der Mitte in Millimetern.",
+        "hints": ["Setze k = 2 in s_k ≈ k · λ · a / b ein", "Achte auf Meter: 520 nm = 520 · 10⁻⁹ m und 0,25 mm = 0,25 · 10⁻³ m"],
+        "model": "Mit k = 2 ergibt die Kleinwinkelnäherung s₂ ≈ 2 · 520 · 10⁻⁹ m · 2,5 m / (0,25 · 10⁻³ m) = 0,0104 m = 10,4 mm.",
+        "criteria": ["Formel s_k ≈ k · λ · a / b für k = 2 korrekt angesetzt", "Präfixe nm und mm fehlerfrei in Meter umgerechnet", "Ergebnis s₂ = 10,4 mm richtig berechnet"]
+      },
+      "2": {
+        "prompt": "Im Experiment misst ein Kurs am Doppelspalt trotz scheinbar sehr dünner Spalte, dass das 5. Maximum komplett fehlt und die Helligkeit der Maxima nach außen deutlich abnimmt. Erkläre die Abweichung von der einfachen Zweiwellen-Formel.",
+        "hints": ["Ein realer Doppelspalt hat keine punktförmigen Löcher", "Welche Überlagerung tritt bereits innerhalb eines einzigen Spalts auf?"],
+        "model": "Das Zweiwellen-Modell b · sin α = k · λ setzt unendlich schmale Spalte mit gleicher Ausstrahlung in alle Richtungen voraus. Reale Spalte besitzen jedoch eine endliche Spaltbreite d. Innerhalb jedes einzelnen Spalts entsteht zusätzlich ein Einfachspalt-Beugungsmuster, dessen Intensität als Einhüllende die Doppelspalt-Maxima dämpft. Fällt genau das 1. Minimum des Einfachspalts (sin α = λ/d) mit dem 5. Doppelspaltmaximum zusammen (also b = 5 · d), wird das 5. Maximum vollständig unterdrückt.",
+        "criteria": ["Endliche Spaltbreite als verletzte Modellannahme identifiziert", "Modulation durch Einzelspalt-Beugung (Einhüllende) erklärt", "Bedingung b = 5 · d für das Ausfallen der 5. Ordnung korrekt hergeleitet"]
+      }
+    },
+    "model": "doubleslit",
+    "calculation": "doubleslit"
+  },
+  {
+    "id": "em-zeiger-kohaerenz",
+    "lb": 3,
+    "title": "Zeigeraddition und Kohärenzbedingungen",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Wie bestimmst du Amplitude und Intensität an Punkten abseits von perfekten Maxima und Minima?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Zwei gewöhnliche Glühlampen oder LEDs erzeugen zusammen nur die Summe ihrer Einzelhelligkeiten, niemals ein stabiles Interferenzstreifenmuster. Damit ein zeitlich stabiles Interferenzbild beobachtet werden kann, müssen die sich überlagernden Teilwellen kohärent sein: Sie benötigen exakt dieselbe Frequenz f und eine zeitlich konstante Phasendifferenz Δφ. Bei thermischen Lichtquellen wechseln die spontanen Emissionsvorgänge der Atome jedoch nach wenigen Nanosekunden regellos die Phase, sodass die Interferenzterme sich über die Beobachtungszeit herausmitteln; ein Doppelspalt teilt deshalb meist ein einziges Wellenbündel räumlich auf.",
+      "Erfüllen zwei Teilwellen mit Amplituden A₁ und A₂ sowie Gangunterschied Δs die Kohärenzbedingungen, beschreibt ein Gangunterschied Δs eine konstante Phasenverschiebung Δφ = 2π · (Δs / λ). Während die einfache Bedingung Δs = k·λ nur konstruktive Maxima und Δs = (k + 0,5)·λ nur Minima liefert, erlaubt der Zeigerformalismus die Berechnung an jedem beliebigen Zwischenpunkt: Man legt den Zeiger A₂ unter dem Phasenwinkel Δφ an die Spitze des Zeigers A₁ und bestimmt die resultierende Amplitude A_res durch geometrische Vektoraddition (Kosinussatz): A_res = √(A₁² + A₂² + 2 · A₁ · A₂ · cos Δφ). Die beobachtete Intensität ist stets proportional zum Quadrat der resultierenden Amplitude: I ∼ A_res².",
+      "Beispiel: Zwei kohärente Mikrowellen-Teilbündel mit den Amplituden A₁ = 3,0 und A₂ = 4,0 treffen mit dem Gangunterschied Δs = 0,25 · λ auf eine Empfangssonde. Daraus folgt eine Phasendifferenz von Δφ = 90°. Da die Zeiger senkrecht aufeinanderstehen (cos 90° = 0), beträgt die resultierende Amplitude nach Pythagoras A_res = √(3² + 4²) = 5,0. Im Vergleich zur maximal möglichen Amplitude A_max = 3 + 4 = 7 ergibt das eine relative Intensität I / I_max = 5² / 7² = 25 / 49 ≈ 0,510 (51 %)."
+    ],
+    "takeaway": "Kohärente Wellen besitzen gleiche Frequenz und feste Phasendifferenz Δφ = 2π · Δs / λ; der Zeigerformalismus liefert überall A_res = √(A₁² + A₂² + 2·A₁·A₂·cos Δφ) und I ∼ A_res².",
+    "formulas": [
+      "Phasendifferenz: Δφ = 2π · (Δs / λ)",
+      "Zeigeraddition: A_res² = A₁² + A₂² + 2 · A₁ · A₂ · cos Δφ · I / I_max = A_res² / (A₁ + A₂)²"
+    ],
+    "sourceIds": ["lp-ea", "os-doubleslit"],
+    "quiz": {
+      "question": "Zwei gleiche kohärente Teilwellen (A₁ = A₂ = A₀) überlagern sich mit einem Gangunterschied Δs = λ / 4. Welche resultierende Intensität I entsteht im Vergleich zur Maximalintensität I_max = (2·A₀)²?",
+      "answer": "Genau die Hälfte der Maximalintensität (I = 0,5 · I_max).",
+      "wrong": [
+        "Ein Viertel der Maximalintensität (I = 0,25 · I_max).",
+        "Vollständige Auslöschung (I = 0)."
+      ],
+      "explanation": "Δs = λ/4 entspricht Δφ = 90°, sodass A_res = √(A₀² + A₀²) = √2 · A₀ folgt. Quadriert erhält man I ∼ 2·A₀² = 0,5 · (4·A₀²) = 0,5 · I_max."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kohärenz und Zeigeraddition prüfen",
+      "instruction": "Ordne jedes Szenario der passenden Konsequenz im Zeigermodell zu.",
+      "categories": [
+        "Stabiler Zeigerwinkel (Interferenz sichtbar)",
+        "Regelloser Zeigerwinkel (keine Interferenz)",
+        "Unvollständige Auslöschung (A₁ ≠ A₂)"
+      ],
+      "entries": [
+        { "text": "Zwei voneinander unabhängige Taschenlampen beleuchten denselben Schirm.", "target": 1, "feedback": "Ihre Phasen springen unabhängig zufällig; über dem Zeitmittel mittelt sich 2·A₁·A₂·cos Δφ zu null." },
+        { "text": "Zwei phasenstarr gekoppelte Mikrowellenhörner speisen denselben Doppelspalt.", "target": 0, "feedback": "Feste Phase und Frequenz erhalten das räumliche Interferenzmuster dauerhaft." },
+        { "text": "Bei Δs = 0,5 λ haben die Teilwellen Amplituden A₁ = 4 und A₂ = 2.", "target": 2, "feedback": "Entgegenlaufende ungleiche Zeiger lassen einen Restbetrag |4 − 2| = 2 übrig; die Minima bleiben schwach beleuchtet." },
+        { "text": "Laserlicht passiert einen feinen Doppelspalt mit engem Schmalbündel davor.", "target": 0, "feedback": "Durch Wellenfrontteilung stammen beide Spaltwellen aus derselben Primärwelle." }
+      ],
+      "conclusion": "Erst das Zeigermodell vereint perfekte Maxima, unvollständige Minima und jede beliebige Teilüberlagerung in einer einzigen geometrischen Regel."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei kohärente Teilwellen gleicher Frequenz mit A₁ = 4,0 und A₂ = 3,0 überlagern sich an einem Punkt mit dem Gangunterschied Δs = 0,25 λ. Berechne die resultierende Amplitude A_res sowie das Intensitätsverhältnis I / I_max.",
+        "hints": ["Δs = 0,25 λ entspricht einem Winkel Δφ = 90°", "I / I_max = A_res² / (A₁ + A₂)²"],
+        "model": "Bei Δφ = 90° ist cos 90° = 0, sodass A_res = √(4,0² + 3,0²) = 5,0 gilt. Da im Maximum A_max = 4,0 + 3,0 = 7,0 wäre, folgt I / I_max = 25 / 49 ≈ 0,510 (also rund 51 %).",
+        "criteria": ["Phasenwinkel 90° aus Δs = 0,25 λ abgeleitet", "Resultierende Amplitude A_res = 5,0 berechnet", "Intensitätsverhältnis 25 / 49 ≈ 0,510 bestimmt"]
+      },
+      "2": {
+        "prompt": "Begründe physikalisch, warum beim Einschalten zweier beliebiger Taschenlampen an einer weißen Wand die Gesamtintensität an jedem Punkt schlicht gleich I₁ + I₂ ist und keine Streifen erscheinen – obwohl in jedem Augenblick zwei Lichtwellen überlagert werden.",
+        "hints": ["Wie lange hält ein atomarer Emissionsakt in einer Lampe eine feste Phase?", "Was misst das menschliche Auge im Zeitmittel über I = E²?"],
+        "model": "Die thermische Strahlung einer Glühlampe besteht aus Milliarden winziger, wenige Nanosekunden langer Wellenzüge mit zufällig springenden Startphasen. Zu einem beliebigen Punkt wandert daher das mittlere Quadrat E_res² = E₁² + E₂² + 2·E₁·E₂·cos Δφ(t). Da sich Δφ(t) innerhalb der menschlichen Integrationszeit milliardenfach gleichverteilt ändert, wird der zeitliche Mittelwert von cos Δφ(t) null – übrig bleibt rein die Summe der Einzelintensitäten I₁ + I₂.",
+        "criteria": ["Kurze Kohärenzdauer / zufällige Phasensprünge thermischer Quellen benannt", "Zeitliches Wegmitteln des Interferenzterms 2·E₁·E₂·cos Δφ erklärt", "Kohärenzbedingung (f gleich, Δφ zeitlich konstant) sauber abgeleitet"]
+      }
+    },
+    "model": "wavephasor",
+    "calculation": "wavephasor"
+  },
+  {
+    "id": "em-gitter-led",
+    "lb": 3,
+    "title": "Optisches Gitter, LED-Spektren und Messunsicherheit",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Wie bestimmst du mit einem optischen Gitter die Wellenlängen von LEDs und minimierst dabei den Messfehler?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Ein optisches Gitter besteht aus tausenden parallelen Spalten im winzigen konstanten Abstand g (der Gitterkonstanten), der oft über die Strichzahl pro Millimeter angegeben wird (z. B. 500 Striche/mm ⇒ g = 1 mm / 500 = 2,0 µm). Weil erst bei genau passenden Winkeln sämtliche tausende Zeiger in dieselbe Richtung weisen und bei leichter Winkelabweichung schon völlig gegeneinanderlaufen, liefert ein Gitter extrem scharfe, schmale und helle Hauptmaxima unter den Beugungswinkeln k · λ = g · sin α_k – hier darf man bei großen Winkeln nicht die Kleinwinkelnäherung verwenden!",
+      "Untersucht man alltägliche Lichtquellen durch ein Gitter, erkennt man ihren physikalischen Charakter direkt am Spektrum: Eine Glühlampe zeigt ein kontinuierliches Spektrum aller Farben, eine Gasentladungslampe diskrete schmale Spektrallinien und eine blaue LED oft ein schmales blaues Band plus breiten Phosphor-Leuchtbereich (bei weißen LEDs). Da jede Farbe mit ihrer eigenen Wellenlänge unter einem anderen Winkel α_k gebeugt wird, wirkt das Gitter als Spektrometer – anders als beim Prisma wird dabei langwelliges rotes Licht stärker abgelenkt als kurzwelliges blaues.",
+      "Beim Schülerexperiment misst man in der Regel den Abstand d vom Gitter zum Schirm sowie den Abstand e_k zwischen den symmetrischen Maxima links und rechts (also sin α_k = (e_k / 2) / √((e_k / 2)² + d²), oder α_k direkt mit tan α_k = e_k / (2·d)). Um Messunsicherheiten zu minimieren, wählt man große Gitter-Schirm-Abstände d, arbeitet wenn möglich in höherer Beugungsordnung (k = 2) und misst stets den symmetrischen Gesamtabstand von links bis rechts (halbiert so den Justierfehler der 0. Ordnung).",
+      "Beispiel: Eine grüne LED (λ = 540 nm) beleuchtet senkrecht ein optisches Gitter mit 500 Strichen pro Millimeter (Gitterkonstante g = 1 mm / 500 = 2,0 µm). In der 1. Beugungsordnung (k = 1) gilt sin α₁ = 540 · 10⁻⁹ m / (2,0 · 10⁻⁶ m) = 0,270 ⇒ α₁ = 15,7°, in der 2. Beugungsordnung sin α₂ = 0,540 ⇒ α₂ = 32,7°."
+    ],
+    "takeaway": "Am optischen Gitter entstehen scharfe Hauptmaxima nach sin α_k = k · λ / g (g = 1 / Strichdichte); große Schirmabstände, höhere Ordnungen und symmetrische Ablesungen verkleinern die Messunsicherheit von λ.",
+    "formulas": [
+      "Gittergleichung: g · sin α_k = k · λ",
+      "Gitterkonstante: g = 1 mm / Strichzahl pro mm · Aus Aufbau: tan α_k = e_k / (2 · d)"
+    ],
+    "sourceIds": ["lp", "os-grating"],
+    "quiz": {
+      "question": "Ein Spektrometer verwendet ein Gitter mit 1.000 Strichen pro Millimeter statt 500 Strichen pro Millimeter. Wie verändern sich Gitterkonstante g und Beugungswinkel α₁ einer bestimmten LED?",
+      "answer": "Die Gitterkonstante g halbiert sich auf 1,0 µm, und der Beugungswinkel α₁ wird deutlich größer.",
+      "wrong": [
+        "Die Gitterkonstante verdoppelt sich, wodurch die Beugungswinkel halb so groß werden.",
+        "Nur die Helligkeit der Linien ändert sich; die Winkel hängen allein von λ ab."
+      ],
+      "explanation": "Mehr Striche pro Millimeter bedeuten einen kleineren Spaltabstand g. Nach sin α₁ = λ / g wird der Sinus des Winkels und damit α₁ entsprechend größer."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gitteraufbau optimieren und Spektren deuten",
+      "instruction": "Ordne jede Maßnahme bzw. Beobachtung der richtigen physikalischen Erklärung zu.",
+      "categories": [
+        "Messunsicherheit verkleinern",
+        "Aufbaufunktion / Auswertung",
+        "Spektrum einer Lichtquelle"
+      ],
+      "entries": [
+        { "text": "Der Abstand zwischen linkem und rechtem Maximum 1. Ordnung (2·s) wird gemessen und halbiert.", "target": 0, "feedback": "Ein eventueller Nullpunktfehler des 0.-Ordnungs-Strahls hebt sich dadurch vollständig auf." },
+        { "text": "Eine Spaltblende und eine Sammellinse vor dem Gitter bündeln paralleles Licht auf den Schirm.", "target": 1, "feedback": "So entstehen scharfe, voneinander getrennte Spektrallinien statt verwaschener Flecken." },
+        { "text": "Eine weiße Alltags-LED zeigt einen scharfen blauen Peak neben einem breiten gelbgrünen Band.", "target": 2, "feedback": "Eine blaue Halbleiter-LED regt eine Leuchtstoffschicht zu breitbandiger Fluoreszenz an." },
+        { "text": "Den Abstand Gitter–Schirm verdoppeln und ggf. die 2. Beugungsordnung ablesen.", "target": 0, "feedback": "Größere Abstände s und größere k verringern die relative Ableseunsicherheit Δs / s." }
+      ],
+      "conclusion": "Erst das Zusammenspiel von sauberer Justage, genauer Gittergleichung ohne Kleinwinkelnäherung und bewusster Fehlerminimierung macht das Gitter zum Präzisionsinstrument."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine rote LED beleuchtet ein Gitter mit 500 Strichen pro Millimeter (g = 2,0 µm). In der 1. Beugungsordnung misst man einen Beugungswinkel α₁ = 18,4°. Berechne die Wellenlänge der LED und überprüfe mit sin α₂, ob eine 2. Ordnung sichtbar ist.",
+        "hints": ["λ = g · sin α₁ / k", "Für k = 2 muss sin α₂ = 2 · λ / g ≤ 1 gelten"],
+        "model": "Mit g = 2,0 · 10⁻⁶ m folgt λ = 2,0 · 10⁻⁶ m · sin(18,4°) = 2,0 · 10⁻⁶ m · 0,3156 ≈ 631 nm. Für die 2. Ordnung wäre sin α₂ = 2 · 0,3156 = 0,6313 < 1 ⇒ α₂ ≈ 39,1°, die 2. Ordnung ist also gut sichtbar.",
+        "criteria": ["Gittergleichung korrekt nach λ aufgelöst (≈ 631 nm)", "Rechnung ohne Kleinwinkelnäherung direkt mit sin α₁ durchgeführt", "Existenzbedingung sin α₂ ≤ 1 richtig für k = 2 geprüft (39,1°)"]
+      },
+      "2": {
+        "prompt": "Beim Vermessen einer grünen LED im Schülerexperiment beträgt der Gitter-Schirm-Abstand d = (1,000 ± 0,005) m und der Abstand zwischen den beiden 1. Maxima e₁ = (56,4 ± 0,4) cm. Begründe mit der relativen Unsicherheit, welche der beiden Größen das Ergebnis am stärksten begrenzt.",
+        "hints": ["Berechne Δd/d und Δe₁/e₁ in Prozent", "Vergleiche sin α über tan α ≈ s/d bei kleinem Winkel"],
+        "model": "Die relative Unsicherheit des Schirmabstands beträgt Δd / d = 0,005 / 1,000 = 0,5 %. Für den Maximaabstand ergibt sich Δe₁ / e₁ = 0,4 cm / 56,4 cm ≈ 0,71 %. Die Ablesegenauigkeit am Schirm dominiert also die Messunsicherheit leicht – genau deshalb lohnt es sich, den Schirmabstand weiter zu vergrößern (was e₁ vergrößert) oder eine feinere Gitterkonstante zu wählen.",
+        "criteria": ["Relative Unsicherheiten Δd/d = 0,5 % und Δe₁/e₁ ≈ 0,71 % verglichen", "Dominante Fehlerquelle (Ablesung am Schirm) identifiziert", "Sinnvolle Verbesserungsmaßnahme (größeres d oder feineres g) abgeleitet"]
+      }
+    },
+    "model": "grating",
+    "calculation": "grating"
+  },
+  {
+    "id": "em-mehrfachspalt",
+    "lb": 3,
+    "title": "Vom Mehrfachspalt zum optischen Gitter",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Warum werden Hauptmaxima bei N Spalten extrem scharf und hell, und was geschieht zwischen ihnen?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Erhöht man die Spaltzahl N schrittweise von N = 2 (Doppelspalt) über N = 3, 4, 8 auf viele tausend Spalte eines Gitters, verändert sich das Interferenzbild in drei charakteristischen Merkmalen: Erstens wächst die Spitzenintensität in den Hauptmaxima mit N², weil sich alle N gleich langen Einzelzeiger mit Phasendifferenz Δφ = 0° (bzw. k · 360°) phasengleich zur Gesamtlänge N · A₁ aneinanderreihen (I_max = N² · I₁).",
+      "Zweitens werden die Hauptmaxima immer schmaler, je größer N ist: Die erste Nullstelle neben einem Hauptmaximum tritt bereits dann auf, wenn die N Einheitszeiger sich genau zu einem geschlossenen regulären N-Eck krümmen, die Summe der Phasenverschiebungen über alle N Spalte also 360° beträgt – das bedeutet pro Spaltabstand eine Phasendifferenz von nur Δφ = 360° / N! Bei N = 8 genügt also schon Δφ = 45° zur ersten Nullstelle; bei einem Gitter mit N = 2.000 Spalten fällt die Helligkeit schon bei winzigsten Winkeländerungen auf null.",
+      "Drittens entstehen zwischen zwei benachbarten Hauptmaxima genau (N − 1) Minima und (N − 2) sehr schwache Nebenmaxima, deren Zeigerzüge fast geschlossene Polygone bilden. Für N → ∞ verschwinden diese Nebenmaxima im Vergleich zur N²-Spitze praktisch vollständig: Übrig bleiben extrem schmale, leuchtende Spektrallinien.",
+      "Beispiel: Bei einem Vierfachspalt (N = 4) und benachbarter Phasendifferenz Δφ = 60° bilden die vier Einheitszeiger die Winkel 0°, 60°, 120° und 180°. Ihre waagrechten Komponenten heben sich exakt zu null auf (1 + 0,5 − 0,5 − 1 = 0), und die senkrechten addieren sich zu A_res = √3 ≈ 1,732; damit beträgt die relative Intensität I / I_max = (√3 / 4)² = 3 / 16 = 0,1875 (18,8 %)."
+    ],
+    "takeaway": "Bei N gleichartigen Spalten steigt die Spitzenintensität auf N² · I₁; die erste Nullstelle neben dem Hauptmaximum rückt auf Δφ = 360° / N heran, dazwischen liegen (N − 1) Minima und (N − 2) schwache Nebenmaxima.",
+    "formulas": [
+      "Hauptmaximum: I_max = N² · I₁ (für Δφ = k · 360°)",
+      "1. Minimum neben Hauptmaximum: Δφ_min = 360° / N · Anzahl Nebenmaxima = N − 2"
+    ],
+    "sourceIds": ["lp-ea", "os-grating"],
+    "quiz": {
+      "question": "Bei welchem Phasenunterschied Δφ zwischen zwei benachbarten Spalten erscheint bei einem 6-fach-Spalt (N = 6) das erste Minimum direkt neben dem zentralen Hauptmaximum?",
+      "answer": "Bei Δφ = 360° / 6 = 60°.",
+      "wrong": [
+        "Immer bei Δφ = 180° wie beim Doppelspalt.",
+        "Bei Δφ = 360°."
+      ],
+      "explanation": "Bilden 6 gleich lange Zeiger jeweils einen Knickwinkel von 60°, schließen sie sich genau zu einem regelmäßigen Sechseck: Die resultierende Amplitude wird null."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Polygone in der Zeigerkette von N Spalten deuten",
+      "instruction": "Ordne die jeweilige Form der N-Zeiger-Kette dem dazugehörigen Punkt im Beugungsbild zu.",
+      "categories": [
+        "Hauptmaximum",
+        "Erstes Minimum",
+        "Nebenmaximum"
+      ],
+      "entries": [
+        { "text": "Alle N Zeiger liegen ausgestreckt auf einer geraden Linie (Δφ = 0° oder 360°).", "target": 0, "feedback": "Maximale konstruktive Addition liefert N-fache Amplitude und N²-fache Intensität." },
+        { "text": "Die Zeiger schließen sich zu einem regelmäßigen N-Eck (Δφ = 360° / N).", "target": 1, "feedback": "Endpunkt fällt auf den Startpunkt: A_res = 0." },
+        { "text": "Die Kette durchläuft eineinhalb Umdrehungen, sodass ein kleiner Restpfeil übersteht.", "target": 2, "feedback": "Bei etwa Δφ ≈ 3·180° / N ragt noch eine Restamplitude von knapp einem Zeiger heraus." },
+        { "text": "Bei N = 8 beträgt der Winkelknick zwischen je zwei Zeigern 45°.", "target": 1, "feedback": "8 · 45° = 360° schließt das Achteck vollständig." }
+      ],
+      "conclusion": "Mit zunehmender Spaltzahl N schließen sich die Zeigerpolygone immer schneller, wodurch das Gitter schmale Linien liefert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche einen Vierfachspalt (N = 4): a) Berechne mithilfe der Zeigeraddition die relative Intensität I / I_max bei Δφ = 60°. b) Um welchen Faktor ist die Hauptmaximum-Intensität größer als bei einem Einzelspalt derselben Breite?",
+        "hints": ["Zeichne oder zerlege die 4 Zeiger (0°, 60°, 120°, 180°) in x- und y-Komponenten", "Hauptmaximum: I_max = N² · I₁"],
+        "model": "a) Für Δφ = 60° zeigen die vier Zeiger in Richtung 0°, 60°, 120° und 180°. Die x-Komponenten sind 1 + 0,5 − 0,5 − 1 = 0; die y-Komponenten summieren sich zu 0 + √3/2 + √3/2 + 0 = √3 ≈ 1,732. Damit beträgt I / I_max = (√3 / 4)² = 3 / 16 = 0,1875 (18,8 %). b) Im Hauptmaximum zeigen alle 4 Zeiger in eine Richtung: Die Amplitude vervierfacht sich, also steigt die Intensität um N² = 16.",
+        "criteria": ["Komponentenzerlegung oder geometrische Länge A_res = √3 sauber ermittelt", "Relative Intensität I/I_max = 3/16 = 0,1875 richtig berechnet", "Faktor N² = 16 fürs Hauptmaximum korrekt begründet"]
+      },
+      "2": {
+        "prompt": "Erkläre anschaulich mithilfe der Zeigerdarstellung, warum ein Gitter mit N = 1.000 Spalten für die Trennung dicht beieinanderliegender Spektrallinien dem Doppelspalt weit überlegen ist.",
+        "hints": ["Vergleiche die Breite des Hauptmaximums (1. Nullstelle bei Δφ = 360° / N)", "Wie stark sind eventuell sichtbare Nebenmaxima im Vergleich zur Spitze?"],
+        "model": "Beim Doppelspalt nimmt der Phasenknick langsam bis Δφ = 180° zu, die Maxima sind breit und verwaschen – nahe beieinander liegende Wellenlängen überlappen. Bei N = 1.000 Spalten bildet sich das geschlossene Tausendeck bereits bei Δφ = 0,36°. Jede Spektrallinie schrumpft deshalb auf eine extrem schmale, scharfe Spitze, deren Amplitude N = 1.000-mal so groß ist wie die der ersten Nebenmaxima (Intensitätsverhältnis rund 10⁶ : 1). Dadurch bleiben selbst eng benachbarte Linien (z. B. Natrium-Doppellinie) sauber getrennt.",
+        "criteria": ["Verengung des Maximums durch Δφ_min = 360° / N klar gezeigt", "Unterdrückung der Nebenmaxima durch N²-Skalierung der Spitze begründet", "Hohes Auflösungsvermögen / Linienschärfe schlüssig gefolgert"]
+      }
+    },
+    "model": "multislit",
+    "calculation": "multislit"
+  },
+  {
+    "id": "em-einfachspalt",
+    "lb": 3,
+    "title": "Beugung am Einfachspalt im Zeigermodell",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Wie entsteht auch hinter nur einem einzelnen Spalt ein gestreiftes Beugungsmuster, das sogar den Doppelspalt einhüllt?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Nach dem Huygens-Prinzip wird jeder Punkt einer Wellenfront im Inneren eines einzelnen Spalts der Breite b zum Ausgangspunkt neuer Elementarwellen. Unterteilt man die Spaltbreite gedanklich in sehr viele schmale Streifen, entsteht in Richtung α eine gleichmäßige kontinuierliche Phasenverschiebung zwischen den Nachbarstreifen. Die zahllosen winzigen Zeiger krümmen sich dadurch zu einem glatten Kreisbogen!",
+      "In Geradeausrichtung (α = 0°) bleibt der Kreisbogen eine gerade Strecke: Alle Zeiger liegen hintereinander im zentralen Hauptmaximum. Vergrößert man den Winkel α so weit, bis der oberste und der unterste Randstrahl des Spalts genau den Gangunterschied Δs_Rand = b · sin α = λ besitzen, schließt sich die Zeigerkette exakt zu einem Vollkreis (Gesamtkrümmung 360°): Die resultierende Sehne vom Start- zum Endpunkt ist null – hier liegt das 1. Beugungsminimum: b · sin α_k = k · λ (k = 1, 2, 3, ...).",
+      "Zwischen den Minima wölben sich Nebenmaxima, deren Amplituden über den Kreisbogen rasch kleiner werden: Das 1. Nebenmaximum entspricht etwa einem Anderthalb-Kreis (360° + 180° = 540°), sodass die Sehne nur noch einen Kreisdurchmesser (2 / (3π) ≈ 0,21 der gestreckten Bogenlänge) misst; seine Intensität beträgt kaum 4,7 % der Mitte. Diese Einzelspaltfunktion wirkt bei realen Doppelspalten und Gittern als einhüllende Helligkeitskurve: Fallen ein Gittermaximum und ein Einzelspaltminimum unter demselben Winkel zusammen, fällt diese Ordnung aus.",
+      "Beispiel: Ein schmaler Einzelspalt der Breite b = 40 µm wird senkrecht mit Licht der Wellenlänge λ = 600 nm beleuchtet. Das 1. Beugungsminimum (Vollkreis der Elementarzeiger) erscheint bei sin α₁ = 600 · 10⁻⁹ m / (40 · 10⁻⁶ m) = 0,0150 (α₁ = 0,86°); auf einem Schirm im Abstand a = 2,0 m liegt diese erste dunkle Zone rund y₁ ≈ 0,0150 · 2,0 m = 30 mm abseits der Mitte."
+    ],
+    "takeaway": "Am Einfachspalt der Breite b krümmen sich die Elementarzeiger zum Kreisbogen; bei Vollkreisen (b · sin α_k = k · λ) entstehen Minima – andersherum als beim Doppelspalt mit seinen Maxima.",
+    "formulas": [
+      "Minima am Einfachspalt: b · sin α_k = k · λ (k = 1, 2, 3, ...)",
+      "Erstes Nebenmaximum: ca. 4,7 % der Maximalintensität · Einhüllende bei Doppelspalt/Gitter"
+    ],
+    "sourceIds": ["lp-ea", "os-singleslit"],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich die Gleichung b · sin α = 1 · λ am Einfachspalt grundsätzlich von derselben Form am Doppelspalt?",
+      "answer": "Am Einfachspalt kennzeichnet b · sin α = λ das erste Minimum (Auslöschung), am Doppelspalt dagegen das erste Maximum (Verstärkung).",
+      "wrong": [
+        "Am Einfachspalt beschreibt die Gleichung nur das zentrale Maximum bei α = 0°.",
+        "Die Gleichung gilt am Einfachspalt ausschließlich für Röntgenstrahlung, am Doppelspalt für Licht."
+      ],
+      "explanation": "Am Einfachspalt haben oberster und unterster Randstrahl zwar Δs = λ, aber in der Mitte des Spalts hat der Teilstrahl Δs = λ/2 – paarweise löschen sich alle Streifen aus (geschlossener Zeigerkreis)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einfachspalt im Kreisbogenmodell verstehen",
+      "instruction": "Ordne jede geometrische Zeigerform dem zugehörigen Zustand am Einfachspalt zu.",
+      "categories": [
+        "Zentrales Maximum (α = 0°)",
+        "Minimum k-ter Ordnung",
+        "1. Nebenmaximum"
+      ],
+      "entries": [
+        { "text": "Die unendlich vielen Elementarzeiger bilden eine ungebogene Gerade.", "target": 0, "feedback": "Ohne Gangunterschied bleibt der Bogen gerade und maximal lang." },
+        { "text": "Die Randstrahlen haben Δs = λ; der Zeigerbogen schließt sich genau zu einem vollen Kreis.", "target": 1, "feedback": "Start- und Endpunkt der Zeigerkette fallen zusammen (A_res = 0)." },
+        { "text": "Der Bogen durchläuft eineinhalb Umdrehungen (Rand-Gangunterschied ≈ 1,5 λ).", "target": 2, "feedback": "Der Abstand zwischen Start und Ziel entspricht dem Kreisdurchmesser: Bogenlänge / (1,5·π) ≈ 0,212." },
+        { "text": "Die Randstrahlen besitzen Δs = 2·λ, wodurch der Bogen zwei volle Kreise überstreicht.", "target": 1, "feedback": "Geschlossener Doppelkreis führt zum 2. Minimum (k = 2)." }
+      ],
+      "conclusion": "Das Kreisbogenmodell zeigt visuell, warum das Hauptmaximum doppelt so breit ist wie jedes Nebenmaximum und weshalb Einhüllende Doppelspaltordnungen tilgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Licht der Wellenlänge λ = 480 nm trifft auf einen Einfachspalt der Breite b = 30 µm. Berechne den Beugungswinkel α₁ des 1. Minimums sowie seinen Abstand y₁ von der Mitte auf einem Schirm in a = 2,0 m Entfernung.",
+        "hints": ["Verwende für das 1. Minimum sin α₁ = λ / b", "In Kleinwinkelnäherung gilt y₁ ≈ a · (λ / b)"],
+        "model": "Es gilt sin α₁ = 480 · 10⁻⁹ m / (30 · 10⁻⁶ m) = 0,0160, woraus α₁ = 0,917° folgt. Auf dem Schirm in a = 2,0 m Entfernung misst man y₁ ≈ 0,0160 · 2,0 m = 0,032 m = 32,0 mm. Das zentrale Beugungsmaximum zwischen linkem und rechtem 1. Minimum ist damit 64,0 mm breit.",
+        "criteria": ["Einfachspalt-Minimumbedingung sin α₁ = λ/b korrekt eingesetzt", "Winkel α₁ ≈ 0,917° berechnet", "Schirmabstand y₁ = 32,0 mm bestimmt"]
+      },
+      "2": {
+        "prompt": "Ein Doppelspalt besitzt den Spaltabstand g = 0,18 mm, wobei jeder der beiden Einzelspalte b = 0,045 mm breit ist. Begründe ohne lange Rechnung, welche Hauptmaxima des Doppelspalts durch die Einzelspaltbeugung komplett ausgelöscht werden.",
+        "hints": ["Teile g durch b", "Vergleiche g · sin α = m · λ mit b · sin α = k · λ"],
+        "model": "Dividiert man die beiden Bedingungen für denselben Winkel α, erhält man m / k = g / b = 0,18 mm / 0,045 mm = 4. Immer wenn das k-te Minimum des Einzelspalts auf dasselbe Winkelmaß trifft wie das m = 4·k-te Maximum des Doppelspalts, drückt die Einhüllende die Intensität auf null. Es fallen also die 4., 8., 12., ... Ordnung des Doppelspalts aus.",
+        "criteria": ["Verhältnis g / b = 4 richtig ermittelt", "Gleichsetzung der Winkel von Doppelspaltmaximum und Einzelspaltminimum erkannt", "Ausfall der 4., 8., ... Ordnung sauber benannt"]
+      }
+    },
+    "model": "singleslit",
+    "calculation": "singleslit"
+  },
+  {
+    "id": "em-bragg",
+    "lb": 3,
+    "title": "Bragg-Reflexion und Strukturanalyse",
+    "period": "Ph12 · Lernbereich 3 · eA",
+    "intro": "Wie verraten Interferenzreflexe an regelmäßigen Ebenen den verborgenen Abstand von Atomen im Kristall?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Röntgenstrahlung besitzt winzige Wellenlängen um etwa 10 pm bis 200 pm und liegt damit genau in derselben Größenordnung wie die Atomabstände in Kristallen. Herkömmliche mechanische Strichgitter wären dafür viel zu grob. Stattdessen wirken die regelmäßig geschichteten Netzebenen eines Kristalls im Abstand d als dreidimensionales Raumgitter für elektromagnetische Wellen; im Unterricht bildet man das Experiment anschaulich mit Zentimeter-Mikrowellen oder Ultraschall an einem makroskopischen Würfelgitter aus Metallkugeln nach.",
+      "Fällt eine ebene Welle unter dem Glanzwinkel ϑ (gemessen zwischen Strahlrichtung und Netzebene, nicht zum Lot!) auf parallele Netzebenen im Abstand d, wird sie an jeder Ebene wie an einem Teilspiegel reflektiert. Ein an der zweiten Ebene reflektierter Strahl legt gegenüber dem Strahl an der oberen Ebene einen Umweg von jeweils d · sin ϑ beim Hineinlaufen und erneut d · sin ϑ beim Herauslaufen zurück. Der gesamte Gangunterschied beträgt also Δs = 2 · d · sin ϑ.",
+      "Konstruktive Interferenz tritt genau dann auf, wenn dieser Gangunterschied ein ganzzahliges Vielfaches der Wellenlänge bildet – das ist die Bragg-Bedingung: 2 · d · sin ϑ = k · λ (k = 1, 2, ...). Da sin ϑ maximal den Wert 1 annehmen darf, existiert überhaupt nur dann ein Reflex 1. Ordnung, wenn λ ≤ 2 · d gilt.",
+      "Beispiel: Auf einen Einkristall mit Netzebenenabstand d = 250 pm trifft monochromatische Röntgenstrahlung der Wellenlänge λ = 100 pm. In der 1. Bragg-Ordnung (k = 1) gilt sin ϑ₁ = 100 pm / (2 · 250 pm) = 0,200 ⇒ Glanzwinkel ϑ₁ = 11,54° (Ablenkwinkel des Strahls 2ϑ₁ = 23,1°). Umgekehrt entschlüsselt man bei bekanntem λ aus gemessenem ϑ₁ direkt d."
+    ],
+    "takeaway": "Bei der Bragg-Reflexion entsteht ein Umweg Δs = 2 · d · sin ϑ zwischen benachbarten Netzebenen; konstruktive Reflexe treten unter dem Glanzwinkel 2 · d · sin ϑ = k · λ auf.",
+    "formulas": [
+      "Bragg-Bedingung: 2 · d · sin ϑ = k · λ",
+      "Beobachtbarkeitsgrenze: k · λ ≤ 2 · d"
+    ],
+    "sourceIds": ["lp-ea", "os-bragg", "wiki-bragg"],
+    "quiz": {
+      "question": "Wodurch wird der Glanzwinkel ϑ in der Bragg-Gleichung 2 · d · sin ϑ = k · λ definiert, und wie groß ist der Wegunterschied Δs zwischen zwei benachbarten Netzebenen?",
+      "answer": "ϑ ist der Winkel zwischen Strahl und Netzebene; der geometrische Umweg der tiefer reflektierten Welle beträgt zweimal d · sin ϑ.",
+      "wrong": [
+        "ϑ wird wie beim Brechungsgesetz zum Einfallslot gemessen; der Umweg beträgt d · sin ϑ.",
+        "Der Strahl durchquert beim Eintritt die halbe Wellenlänge ohne Ablenkung."
+      ],
+      "explanation": "Im Dreieck unter der Auftreffstelle liegen auf dem ein- und dem auslaufenden Strahl je eine Gegenkathete der Länge d · sin ϑ – zusammen also 2 · d · sin ϑ."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vom Modellversuch zur Kristallstrukturanalyse",
+      "instruction": "Ordne jede Aussage dem entsprechenden physikalischen Zusammenhang der Bragg-Reflexion zu.",
+      "categories": [
+        "Geometrie des Glanzwinkels",
+        "Modellversuch (Mikrowellen)",
+        "Strukturgrenze (λ ≤ 2·d)"
+      ],
+      "entries": [
+        { "text": "Der Empfänger steht gegenüber dem Einfallsstrahl unter dem gesamten Ablenkwinkel 2ϑ.", "target": 0, "feedback": "Weil Einfallswinkel und Ausfallswinkel zur Netzebene je ϑ sind, dreht sich der Detektor um 2ϑ." },
+        { "text": "Ein Styropor-Kugelgitter mit Ebenenabstand d = 3,5 cm reflektiert 3-cm-Mikrowellen.", "target": 1, "feedback": "Das Verhältnis λ / d ≈ 1 lässt sich im Maßstab 10⁸ : 1 direkt mit Mikrowellen untersuchen." },
+        { "text": "Sichtbares Licht (λ = 500 nm) zeigt an Salzkristallen (d ≈ 0,3 nm) keinerlei Bragg-Beugung.", "target": 2, "feedback": "λ ist viel größer als 2·d: sin ϑ müsste über 1 liegen, es gibt keine Beugungsmaxima." },
+        { "text": "Nur wenn alle Netzebenen reflektieren dürfen, liegen 2·d·sin ϑ exakt auf k·λ.", "target": 0, "feedback": "Schon eine kleine Winkelabweichung stört die Gleichphasigkeit über dutzende Tiefenebenen." }
+      ],
+      "conclusion": "Dieselbe Wellenphysik erklärt sowohl den Mikrowellen-Modellversuch im Unterricht als auch die Röntgenbeugung an Kristallen und Biomolekülen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In einem Modellversuch mit Mikrowellen wird ein Würfelgitter aus Metallkugeln mit Ebenenabstand d = 3,6 cm bestrahlt. Das erste Bragg-Maximum (k = 1) erscheint bei einem Glanzwinkel von ϑ₁ = 24,6°. Berechne die Wellenlänge λ der Mikrowelle in Zentimetern.",
+        "hints": ["Setze k = 1 in λ = 2 · d · sin ϑ ein", "sin(24,6°) ≈ 0,4163"],
+        "model": "Aus der Bragg-Gleichung folgt λ = 2 · 3,6 cm · sin(24,6°) = 7,2 cm · 0,4163 = 3,00 cm.",
+        "criteria": ["Bragg-Bedingung nach λ umgestellt", "Glanzwinkel ϑ₁ richtig eingesetzt", "Wellenlänge λ ≈ 3,00 cm korrekt berechnet"]
+      },
+      "2": {
+        "prompt": "Warum lässt sich der Atomabstand eines Kochsalzkristalls (d = 282 pm) nicht mit sichtbarem grünen Laserlicht (λ = 532 nm), wohl aber mit Röntgenstrahlung untersuchen? Begründe dies mathematisch anhand der Bragg-Bedingung.",
+        "hints": ["Berechne den maximal möglichen Wert von k · λ für d = 282 pm", "Vergleiche λ = 532 nm = 532.000 pm mit diesem Grenzwert"],
+        "model": "Da sin ϑ ≤ 1 gelten muss, verlangt schon die 1. Ordnung (k = 1) die Bedingung λ ≤ 2 · d = 2 · 282 pm = 564 pm. Sichtbares Licht besitzt mit λ = 532.000 pm eine rund tausendfach zu große Wellenlänge – die Lichtwelle „sieht“ das Gitter als glatte Oberfläche ohne Phasendifferenzmuster. Erst Röntgenstrahlung (λ ≈ 70 pm bis 150 pm) liegt unterhalb von 564 pm und erzeugt messbare Bragg-Reflexe.",
+        "criteria": ["Bedingung sin ϑ ≤ 1 → λ ≤ 2·d aufgestellt", "Grenzwert 2·d = 564 pm mit λ_Licht = 532.000 pm verglichen", "Notwendigkeit von Röntgenstrahlung zur Strukturauflösung schlüssig begründet"]
+      }
+    },
+    "model": "bragg",
+    "calculation": "bragg"
+  },
+  {
+    "id": "em-roentgen",
+    "lb": 3,
+    "title": "Röntgenbremsstrahlung und medizinische Anwendung",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Wie entsteht kontinuierliche Röntgenbremsstrahlung, und wie wägst du ihren medizinischen Nutzen gegen Risiken ab?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "In einer Röntgenröhre werden Elektronen aus einer Glühkathode herausgelöst, im Vakuum durch eine hohe Gleichspannung U_B (oft 20 kV bis 120 kV) auf enorme Geschwindigkeiten beschleunigt und prallen auf ein Metalltarget (Anode aus Wolfram oder Molybdän). Fast 99 % ihrer Energie erwärmt lediglich die Anode; rund 1 % wird durch das starke Abbremsen in den elektrischen Feldern der Atomkerne in kurzwellige elektromagnetische Strahlung umgewandelt: Man spricht von Röntgenbremsstrahlung.",
+      "Die Energieverteilung dieser Bremsstrahlung bildet ein kontinuierliches Bremsspektrum, das jedoch bei einer scharfen maximalen Frequenz f_max bzw. einer minimalen Grenzwellenlänge λ_min abbricht. Mit dem reinen Wellenbild ließe sich diese harte Kante bei konstanter Spannung nicht erklären: Erst das Photonenmodell nach Einstein und Duane-Hunt liefert die Lösung. Jedes Röntgenphoton trägt das Energiepaket E_Photon = h · f = h · c / λ (mit dem Planck’schen Wirkungsquantum h = 6,626 · 10⁻³⁴ J·s). Gibt ein Elektron seine gesamte beim Durchlaufen von U_B gewonnene kinetische Energie e · U_B in einem einzigen Bremsvorgang ab, entsteht das energiereichste Photon: e · U_B = h · f_max = h · c / λ_min.",
+      "Beispiel: Betreibt man eine Röntgenröhre mit U_B = 30 kV, erhält jedes Elektron maximal die Energie e · U_B = 30 keV = 4,807 · 10⁻¹⁵ J. Daraus folgt eine Maximalfrequenz f_max = e · U_B / h = 7,25 · 10¹⁸ Hz und die scharfe Grenzwellenlänge λ_min = h · c / (e · U_B) = 41,3 pm. In der Medizin machen diese hochenergetischen Photonen (kurzwelliger und weit energiereicher als UV-Licht!) Knochenbrüche oder Tumore durch unterschiedliche Absorption sichtbar, können aber als ionisierende Strahlung gleichzeitig DNA-Moleküle schädigen; jede Röntgenuntersuchung bedarf daher einer strengen Abwägung zwischen diagnostischem Nutzen und Strahlenexposition (ALARA-Prinzip)."
+    ],
+    "takeaway": "Röntgenbremsstrahlung entsteht beim Abbremsen schneller Elektronen in der Anode; ihre kurzwellige Grenze λ_min = h · c / (e · U_B) beweist die Energiequantelung E_Photon = h · f.",
+    "formulas": [
+      "Maximale Photonenenergie: e · U_B = h · f_max",
+      "Kurzwellige Grenzwellenlänge: λ_min = h · c / (e · U_B)"
+    ],
+    "sourceIds": ["lp", "os-xray", "bfs-xray"],
+    "quiz": {
+      "question": "Eine Röntgenröhre arbeitet zunächst mit U_B = 30 kV. Nun verdoppelt man die Beschleunigungsspannung auf U_B = 60 kV. Wie verändert sich die kurzwellige Grenzwellenlänge λ_min des Bremsspektrums?",
+      "answer": "Die Grenzwellenlänge λ_min halbiert sich (von 41,3 pm auf 20,7 pm).",
+      "wrong": [
+        "λ_min verdoppelt sich, weil doppelt so schnelle Elektronen länger bremsen.",
+        "λ_min bleibt unverändert, da die Anode weiterhin aus Molybdän besteht."
+      ],
+      "explanation": "Nach dem Duane-Hunt-Gesetz λ_min = h·c / (e·U_B) ist λ_min umgekehrt proportional zur Beschleunigungsspannung U_B und hängt nicht vom Anodenmaterial ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Physik der Röntgenröhre und Strahlenschutz bewerten",
+      "instruction": "Ordne jede Aussage dem passenden Aspekt der Röntgenstrahlung zu.",
+      "categories": [
+        "Bremsspektrum & Grenzwellenlänge",
+        "Wellen- vs. Photonenmodell",
+        "Medizinische Bewertung"
+      ],
+      "entries": [
+        { "text": "Die Elektronen werden mit e·U_B beschleunigt und geben beim Abbremsen beliebige Bruchteile davon ab.", "target": 0, "feedback": "Unterschiedlich starke Abbremsstöße erzeugen ein breites Kontinuum oberhalb von λ_min." },
+        { "text": "Die scharfe kurzwellige Abbruchkante bei e·U_B = h·c/λ_min widerspricht der rein klassischen Wellenstrahlung.", "target": 1, "feedback": "Ein einzelnes Elektron kann höchstens ein Photon der Energie h·f_max = e·U_B abgeben." },
+        { "text": "Eine Bleischürze absorbiert Streustrahlung und senkt die Dosis in nicht untersuchten Organen.", "target": 2, "feedback": "Da Röntgenphotonen ionisieren können, gilt im Strahlenschutz das Minimierungsgebot." },
+        { "text": "Der Heizstrom der Glühkathode verändert die Gesamtintensität, verschiebt aber λ_min nicht.", "target": 0, "feedback": "Mehr Heizstrom liefert mehr Elektronen pro Sekunde, aber keine höhere Energie pro Elektron." }
+      ],
+      "conclusion": "Nur die Verknüpfung von Röhrenphysik, Photonenenergie und dem Risiko ionisierender Strahlung ermöglicht verantwortungsvolle medizinische Entscheidungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine zahnmedizinische Röntgenröhre arbeitet bei der Beschleunigungsspannung U_B = 60 kV. Berechne die maximale Frequenz f_max und die kurzwellige Grenzwellenlänge λ_min der Bremsstrahlung.",
+        "hints": ["f_max = e · U_B / h", "λ_min = c / f_max = h · c / (e · U_B)"],
+        "model": "Mit U_B = 60.000 V erhält man f_max = (1,602 · 10⁻¹⁹ C · 60.000 V) / (6,626 · 10⁻³⁴ J·s) = 1,45 · 10¹⁹ Hz. Die Grenzwellenlänge beträgt λ_min = 2,998 · 10⁸ m/s / (1,45 · 10¹⁹ Hz) ≈ 20,7 pm.",
+        "criteria": ["Energiebilanz e·U_B = h·f_max richtig aufgestellt", "Maximalfrequenz f_max ≈ 1,45 · 10¹⁹ Hz berechnet", "Grenzwellenlänge λ_min ≈ 20,7 pm richtig ermittelt"]
+      },
+      "2": {
+        "prompt": "Nach einem Fahrradsturz soll zur Abklärung eines möglichen Handgelenksbruchs geröntgt werden. Beurteile die Entscheidung mithilfe des elektromagnetischen Spektrums (Röntgenstrahlung vs. sichtbares Licht) und führe drei Kriterien an, die vor bzw. bei der Aufnahme beachtet werden sollten.",
+        "hints": ["Warum durchdringt Röntgenstrahlung Gewebe, und warum schädigt sie es zugleich?", "Welche Schutzmaßnahmen begrenzen die Strahlenbelastung?"],
+        "model": "Im Gegensatz zu sichtbarem Licht (Photonenenergie ~ 2 eV) tragen Röntgenphotonen Zehntausende Elektronenvolt, durchdringen weiches Gewebe leicht und werden im kalziumreichen Knochen stärker absorbiert – dadurch lassen sich Brüche zweifelsfrei erkennen. Wegen der hohen Photonenenergie ionisiert Röntgenstrahlung jedoch Biomoleküle (Erbgutschäden). Daher gelten drei Kriterien: 1. Strenge medizinische Indikation (kein unnötiges Röntgen), 2. Minimale Dosis und Einblendung nur auf das Handgelenk (ALARA-Prinzip), 3. Schutz empfindlicher Organe (Bleischürze).",
+        "criteria": ["Hohe Photonenenergie und Durchdringungs-/Absorptionskontrast korrekt erklärt", "Ionisierungsrisiko durch hohe Frequenz (E = h·f) benannt", "Mindestens drei konkrete Abwägungs-/Schutzkriterien angeführt"]
+      }
+    },
+    "model": "xray",
+    "calculation": "xray"
+  },
+  {
+    "id": "em-spektrum",
+    "lb": 3,
+    "title": "Universalität des elektromagnetischen Spektrums",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Was verbindet Radiowellen, Mikrowellen, Licht und Gammastrahlen trotz völlig verschiedener Messverfahren?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Ob Kilometerwellen beim Langwellensender, Zentimeterwellen im Mikrowellenofen, Wärmestrahlung (Infrarot), sichtbares Licht (ca. 380 nm bis 780 nm), UV-, Röntgen- oder Gammastrahlung: Physikalisch handelt es sich ausnahmslos um transversale elektromagnetische Wellen, die sich im Vakuum mit exakt derselben Geschwindigkeit c = 2,998 · 10⁸ m/s ausbreiten und den Maxwellgleichungen gehorchen. Ihre Vielfalt entsteht allein durch Frequenz f und Wellenlänge λ = c / f – über mehr als zwanzig Größenordnungen hinweg!",
+      "Je nach Größenordnung der Wellenlänge braucht man angepasste Messverfahren, um f oder λ präzise zu bestimmen: Im MHz- bis GHz-Bereich schwingen Ladungen noch so langsam, dass man Antennenresonanzen, elektronische Zähler oder stehende Mikrowellen (Δx = λ / 2) direkt mit dem Lineal vermisst. Zwischen Infrarot, sichtbarem Licht und UV liegen die Wellenlängen im Mikro- und Nanometerbereich – hier eignen sich mechanisch gefertigte Doppelspalte und optische Gitter mit Gitterkonstanten im Mikrometerbereich.",
+      "Bei noch kleineren Wellenlängen unter einem Nanometer (Röntgenstrahlung) versagen künstliche Strichgitter wegen zu kleiner Ablenkwinkel; stattdessen nutzt man natürliche Atomgitter (Bragg-Reflexion an Kristallen) oder misst im eA-/Photonenbild die Grenzfrequenz über die Anodenspannung (e · U_B = h · f_max).",
+      "Beispiel: Ein Radarsender strahlt im Mikrowellenbereich mit der Frequenz f = 10 GHz ab, woraus die Wellenlänge λ = 2,998 · 10⁸ m/s / (10 · 10⁹ Hz) = 30,0 mm folgt (vermessbar per Stehwelle). Ein grüner Lichtimpuls mit λ = 500 nm trägt hingegen im Photonenbild die Energie E = h · c / (λ · e) = 2,48 eV (vermessbar per Gitter)."
+    ],
+    "takeaway": "Alle Bereiche von Radio- bis Gammastrahlung sind elektromagnetische Wellen mit c = λ · f; die Messmethode für λ wird passend zur Größenordnung gewählt (Stehwelle, Gitter, Bragg-Kristall).",
+    "formulas": [
+      "Universelle Wellengleichung im Vakuum: c = λ · f ≈ 2,998 · 10⁸ m/s",
+      "Photonenenergie: E = h · f = h · c / λ"
+    ],
+    "sourceIds": ["lp", "os-em-spec"],
+    "quiz": {
+      "question": "Warum lassen sich zur Messung der Wellenlänge von UKW-Radiowellen (λ ≈ 3 m) keine Labor-Strichgitter (g = 2 µm) wie beim sichtbaren Licht einsetzen?",
+      "answer": "Bei λ ≫ g gäbe es für k ≥ 1 keinen reellen Beugungswinkel (k·λ/g wäre weit größer als 1); zudem bräuchte ein sinnvolles Gitter hunderte Meter Größe.",
+      "wrong": [
+        "Radiowellen sind Longitudinalwellen und können deshalb nicht gebeugt werden.",
+        "Radiowellen bewegen sich mit deutlich geringerer Geschwindigkeit als Licht."
+      ],
+      "explanation": "Beugungs- und Interferenzmessverfahren erfordern Strukturen in der Größenordnung der Wellenlänge (λ ≤ 2·g beim Gitter, λ ≤ 2·d bei Bragg)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messverfahren den Spektralbereichen zuordnen",
+      "instruction": "Ordne jeden Spektralbereich dem geeignetsten Verfahren zur Wellenlängenbestimmung zu.",
+      "categories": [
+        "Stehende Welle / Dipol (cm–m)",
+        "Optisches Gitter / Doppelspalt (nm–µm)",
+        "Bragg-Kristall / Bremsspektrum (pm)"
+      ],
+      "entries": [
+        { "text": "Mikrowellen (f = 9,5 GHz, λ ≈ 3,2 cm) aus einem Hornsender.", "target": 0, "feedback": "Vor einer Metallplatte lassen sich Knotenabstände Δx = λ/2 exakt mit dem Millimetermaß ablesen." },
+        { "text": "Sichtbares Licht einer roten und blauen LED (λ = 450 nm bis 650 nm).", "target": 1, "feedback": "Feine Gitter (g ≈ 1–2 µm) erzeugen weite, scharf getrennte Beugungswinkel." },
+        { "text": "Charakteristische K_α-Linien einer Molybdän-Röntgenröhre (λ ≈ 71 pm).", "target": 2, "feedback": "Atomare Netzebenen im Einkristall (d ≈ 200–300 pm) dienen als natürliches Beugungsgitter." },
+        { "text": "Nahes UV-Licht einer Quecksilber-Spektrallampe bei λ = 365 nm.", "target": 1, "feedback": "Auch nahes UV liegt noch in der Größenordnung optischer Gitter." }
+      ],
+      "conclusion": "Dasselbe Interferenzprinzip trägt quer durchs Spektrum – nur die Gittergröße wandert vom Meter- über den Mikrometer- bis zum Pikometermaßstab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne die Wellenlängen 3,0 m, 3,0 cm, 550 nm und 100 pm den passenden Bereichen des elektromagnetischen Spektrums zu und berechne beispielhaft die Frequenz der 3,0-cm-Strahlung sowie die Photonenenergie von 550-nm-Licht in eV.",
+        "hints": ["f = c / λ für die Frequenz", "E = h · c / λ und durch e = 1,602 · 10⁻¹⁹ C teilen ergibt Elektronenvolt"],
+        "model": "3,0 m sind Radiowellen (UKW), 3,0 cm Mikrowellen, 550 nm sichtbares grünes Licht und 100 pm Röntgenstrahlung. Für λ = 0,030 m folgt f = 2,998 · 10⁸ / 0,030 ≈ 9,99 · 10⁹ Hz ≈ 10 GHz. Für λ = 550 nm ergibt sich E = (6,626 · 10⁻³⁴ · 2,998 · 10⁸) / (550 · 10⁻⁹ · 1,602 · 10⁻¹⁹) ≈ 2,25 eV.",
+        "criteria": ["Alle vier Spektralbereiche korrekt zugeordnet", "Frequenz für 3,0 cm richtig berechnet (≈ 10 GHz)", "Photonenenergie für 550 nm korrekt in eV angegeben (≈ 2,25 eV)"]
+      },
+      "2": {
+        "prompt": "Vergleiche die Eignung von Stehwelle, optischem Gitter (g = 2 µm) und Bragg-Beugung an LiF (d = 201 pm) als Messverfahren über das gesamte elektromagnetische Spektrum hinweg.",
+        "hints": ["Welcher Parameter limitiert jedes Verfahren nach oben (λ_max) oder unten (Messgenauigkeit)?", "Welche Größenordnung deckt welches Verfahren sauber ab?"],
+        "model": "Jedes Verfahren funktioniert optimal, wenn seine Strukturkonstante nahe bei λ liegt: Eine Stehwelle versagt bei Nanometer-Wellenlängen, weil sich Knotenabstände unter 1 µm nicht mit dem Lineal trennen lassen, eignet sich aber ideal für Zentimeter bis Meter. Ein Strichgitter (g = 2 µm) kann wegen sin α ≤ 1 prinzipiell keine Wellenlängen über 2 µm beugen und liefert für Picometer-Strahlung unmessbar kleine Winkel von hundertstel Grad – ideal ist es von ca. 200 nm bis 1,5 µm (UV bis nahes IR). Ein LiF-Kristall (2·d = 402 pm) übernimmt lückenlos unterhalb von etwa 400 pm bis in den zweistelligen Pikometer-Röntgenbereich.",
+        "criteria": ["Verfahrensgrenzen über λ ~ Strukturgröße (Gitterkonstante / Netzebenenabstand) erklärt", "Mathematische Grenze sin α ≤ 1 bzw. praktische Messgenauigkeit berücksichtigt", "Sinnvolle Bereichsaufteilung über alle drei Methoden begründet"]
+      }
+    },
+    "model": "spectrum",
+    "calculation": "spectrum"
+  },
+  {
+    "id": "em-alltag-bewerten",
+    "lb": 3,
+    "title": "Elektromagnetische Wellen im Alltag bewerten",
+    "period": "Ph12 · Lernbereich 3 · gA & eA",
+    "intro": "Wie trennst du bei Debatten um Mobilfunk und Strahlenschutz physikalische Fakten von Panikmache – und entscheidest mit einer Nutzwertanalyse?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "In Medienberichten über 5G-Mobilfunk, WLAN oder Smartphones werden oft pauschal Begriffe wie „Strahlung“ mit nuklearer oder Röntgenstrahlung in einen Topf geworfen. Physikalisch entscheidend ist die Photonenenergie E = h · f: Während Röntgenstrahlung (f > 10¹⁶ Hz, h·f im keV-Bereich) Elektronen aus Molekülen herausschlagen kann (ionisierende Strahlung), liegen die Quantenenergien von Mobilfunk und WLAN (f ≈ 0,9 bis 5 GHz ⇒ h·f ≈ 10⁻⁵ eV) um viele Größenordnungen unter den chemischen Bindungsenergien – sie wirken im Körpergewebe nicht ionisierend, sondern bei sehr hohen Intensitäten lediglich durch Erwärmung (thermischer Effekt, begrenzt durch gesetzliche SAR-Grenzwerte).",
+      "Um mediale Argumentationen und Risikoeinschätzungen sachgerecht zu prüfen, hinterfragst du Quelle und Methodik: Stützt sich eine Aussage auf überprüfte Fachgremien wie das Bundesamt für Strahlenschutz (BfS) und begutachtete Langzeitstudien, oder stammen Schlagzeilen aus interessengeleiteten Blogs ohne Kontrollgruppe und Dosisangabe? Ein schlüssiges Argument unterscheidet sauber zwischen physikalischer Gefährdungshypothese, realer Exposition (Abstand, Sendeleistung, Dauer) und verbleibender Wissenslücke.",
+      "Will man auf dieser Grundlage rationale Handlungsoptionen im Alltag vergleichen – etwa beim Telefonieren im Zug, mit Freisprecheinrichtung oder mit strahlungsarmem Gerät –, hilft eine strukturierte Nutzwertanalyse: Du legst relevante Bewertungskriterien fest (z. B. Strahlenminimierung, Alltagstauglichkeit, Verbindungsqualität), vergibst je nach Priorität Gewichte w_i und bewertest jede Option auf einer einheitlichen Punkteskala (z. B. 0 bis 10). Die gewichtete Summe macht offen sichtbar, warum verschiedene Gewichte zu verschiedenen sinnvollen Empfehlungen führen."
+    ],
+    "takeaway": "Mobilfunkwellen (GHz) sind nicht-ionisierend und werden thermisch über SAR-Grenzwerte reguliert; Quellenprüfung und gewichtete Nutzwertanalyse erlauben sachliche Alltagsentscheidungen ohne Spekulation.",
+    "formulas": [
+      "Grenzlinie Ionisation: Mobilfunk (h·f ~ 10⁻⁵ eV) ≪ Molekülbindung (~ eV) ≪ Röntgen (keV)",
+      "Nutzwertanalyse: N = Σ (w_i · P_i) / Σ w_i"
+    ],
+    "sourceIds": ["lp", "bfs-emf"],
+    "quiz": {
+      "question": "Welcher zentrale physikalische Unterschied trennt Mobilfunkstrahlung (2,4 GHz) von medizinischer Röntgenstrahlung?",
+      "answer": "Die Photonenenergie von Mobilfunk liegt im Bereich 10⁻⁵ eV und ist damit weit zu klein, um Moleküle zu ionisieren; gesetzliche Grenzwerte schützen vor Erwärmung.",
+      "wrong": [
+        "Mobilfunkwellen bewegen sich im Vakuum langsamer als Röntgenstrahlung.",
+        "Mobilfunkwellen sind im Gegensatz zu Röntgenstrahlung Longitudinalwellen ohne elektrisches Feld."
+      ],
+      "explanation": "Beide sind transversale elektromagnetische Wellen mit c, unterscheiden sich aber um fast zehn Größenordnungen in Frequenz und Photonenenergie E = h·f."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Medienbehauptungen und Bewertungskriterien prüfen",
+      "instruction": "Prüfe die folgenden Aussagen aus Alltagsdiskussionen und ordne sie fachlich korrekt ein.",
+      "categories": [
+        "Physikalisch zutreffend",
+        "Irreführend / unschlüssig",
+        "Sinnvolle Handlungsoption"
+      ],
+      "entries": [
+        { "text": "„Handystrahlung bricht genauso DNA auf wie ein Röntgengerät im Krankenhaus.“", "target": 1, "feedback": "Falsch: Bei rund 2 GHz reicht h·f ≈ 8 · 10⁻⁶ eV nicht ansatzweise für Ionisationen (mehrere eV nötig)." },
+        { "text": "„Mit steigendem Abstand zum Smartphone und guter Empfangslage sinkt die Exposition am Kopf deutlich.“", "target": 0, "feedback": "Leistungsregelung senkt die Sendeleistung bei gutem Netz, und die Feldstärke fällt rasch mit dem Abstand." },
+        { "text": "„Ein Headset oder die Freisprechfunktion hält das sendende Gerät beim Telefonieren weiter vom Körper weg.“", "target": 2, "feedback": "Einfache Vorsorgemaßnahme ohne Komfortverlust." },
+        { "text": "„Dieser Chip-Aufkleber auf der Handyhülle neutralisiert 100 Prozent aller gefährlichen Wellen sofort.“", "target": 1, "feedback": "Würde eine Hülle Wellen vollständig abschirmen, hätte das Smartphone keinen Empfang mehr; zudem fehlen belegte Wirkmechanismen." }
+      ],
+      "conclusion": "Verlässliche Technikbewertung verbindet Fachwissen über Photonenenergie und Grenzwerte mit sauberer Quellenkritik und transparenter Kriteriengewichtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Video behauptet: „WLAN und 5G-Masten senden genauso gefährliche Strahlung aus wie die Röntgenstrahlung beim Arzt.“ Verfasse eine kurze, fachlich fundierte Entgegnung auf Grundlage des Photonenmodells und des Strahlenschutzes.",
+        "hints": ["Vergleiche Frequenzen und Photonenenergien h·f beider Strahlungsarten", "Erkläre den Unterschied zwischen thermischer Wirkung (SAR) und Ionisation"],
+        "model": "Beide Technologien nutzen zwar elektromagnetische Wellen, unterscheiden sich aber um den Faktor rund 10 Milliarden in der Frequenz. Ein Röntgenphoton (f ≈ 10¹⁹ Hz) trägt über 10.000 eV und schlägt Elektronen aus Biomolekülen heraus (ionisierende Strahlung). Ein 5G- oder WLAN-Photon (f ≈ 2,4–3,6 GHz) besitzt nur etwa 10⁻⁵ eV – zu wenig für chemische Bindungsbrüche. Bei intensiver Befeldung erwärmt es lediglich Gewebe; genau diese Erwärmung begrenzen gesetzliche SAR-Werte mit großem Sicherheitsabstand.",
+        "criteria": ["Größenordnung der Frequenzen / Photonenenergien verglichen", "Nicht-ionisierend vs. ionisierend sauber unterschieden", "Wirkungsmechanismus und Grenzwertprinzip (SAR) korrekt genannt"]
+      },
+      "2": {
+        "prompt": "Vergleiche zwei Handlungsoptionen fürs Telefonieren (Option A: Smartphone direkt am Ohr, Option B: Kabel-Headset nutzen) anhand selbst gewählter Kriterien (z. B. Strahlenminimierung, Alltagstauglichkeit, Ausfallrisiko) in einer gewichteten Nutzwertanalyse und erkläre den Einfluss der Gewichtung.",
+        "hints": ["Vergib Kriteriengewichte w_i (z. B. 1 bis 10) und Punkte P_i (z. B. 0 bis 10)", "Berechne den gewichteten Durchschnitt für beide Optionen"],
+        "model": "Kriterien mit Gewichtung w = [Strahlenminimierung: 6, Komfort/Alltagstauglichkeit: 4]. Bewertung (0–10): Option A (am Ohr) erzielt [2, 9] ⇒ (6·2 + 4·9) / 10 = 4,8 Punkte. Option B (Headset) erzielt [9, 6] ⇒ (6·9 + 4·6) / 10 = 7,8 Punkte. Wer Strahlenminimierung stark gewichtet, bevorzugt klar Option B. Wird dagegen Alltagstauglichkeit extrem betont (w = [1, 9]), steigt Option A auf (1·2 + 9·9)/10 = 8,3 Punkte und gewinnt – die Nutzwertanalyse macht Werturteile transparent, statt sie hinter Zahlen zu verstecken.",
+        "criteria": ["Nachvollziehbare Kriterien, Skala und Gewichte festgelegt", "Gewichtete Scores beider Handlungsoptionen korrekt berechnet", "Einfluss unterschiedlicher Gewichtung auf das Gesamturteil reflektiert"]
+      }
+    },
+    "model": "emutility"
+  }
+]

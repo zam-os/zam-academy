@@ -64,6 +64,17 @@ function cardTextProblems(tile) {
           problems.push(`${item.id} (${item.slug}): ${field} needs exactly one of ${field} or ${field}_segments`);
         }
       }
+      // ZAM's bundle check reads plain question, concept and sample-solution
+      // text with zam-core's markup rules: two `$` with math-like text between
+      // them (spreadsheet references such as `$E$1` twice in one sentence)
+      // count as LaTeX.
+      if (typeof zam.findPlainTextMarkup !== "function") continue;
+      for (const field of ["question", "concept", "sample_solution"]) {
+        if (typeof item[field] !== "string") continue;
+        for (const markup of zam.findPlainTextMarkup(item[field])) {
+          problems.push(`${item.id} (${item.slug}): ${field} has ${markup.code} ${markup.text.slice(0, 40)}`);
+        }
+      }
     }
   }
   return problems;

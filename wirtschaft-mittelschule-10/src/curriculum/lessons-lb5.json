@@ -1,0 +1,70 @@
+[
+  {
+    "id": "te-innovation-wirtschaft",
+    "lb": 5,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 5 · M10",
+    "title": "Technische Innovation und wirtschaftliche Entwicklung",
+    "intro": "Du stellst den Zusammenhang von technischer Innovation und wirtschaftlicher Entwicklung an ausgewählten aktuellen Beispielen her und reflektierst perspektivisch deren Auswirkungen auf die nationale und internationale Wirtschaft.",
+    "paragraphs": [
+      "Technischer Fortschritt ist ein Wirtschaftsfaktor: Neue Maschinen, Verfahren und digitale Technik steigern die Produktivität (Stück je Stunde), senken Stückkosten und schaffen neue Produkte und Berufsfelder. Aktuelle Beispiele sind Automatisierung und Robotik, künstliche Intelligenz, erneuerbare Energien und die Digitalisierung von Verwaltung und Handel. Die Auswirkungen reichen über den einzelnen Betrieb hinaus: National entstehen neue Branchen und Wohlstand, international verschieben sich Wettbewerbsvorteile und Lieferketten (Volkswirtschaft und Globalisierung). Zugleich fallen einfache Tätigkeiten weg, und Beschäftigte müssen sich weiterbilden. Perspektiven technischer Machbarkeit sind nicht grenzenlos: Zeit, Kosten, Können, Sicherheit, Vorschriften und Umwelt setzen Grenzen (Wiederholung aus WiB 9). Wer den Zusammenhang versteht, kann Chancen nutzen und die nötige Anpassung mitdenken.",
+      "Beispiel: Ein Logistikzentrum hat im Lernmodell 50 Stellen für einfache Tätigkeiten und 50 Fachkraftstellen. Automatisierung ersetzt 40 % der einfachen Tätigkeiten, also 20 Stellen, schafft aber 6 neue Fachkraftstellen je 10 wegfallende, also 12 neue. Sind 60 % der Betroffenen weitergebildet (12 Personen), können alle 12 neuen Stellen intern besetzt werden; 8 Personen müssen sich neu orientieren. Die Produktivität steigt, die Stückkosten sinken, und der Betrieb bleibt im globalen Wettbewerb wettbewerbsfähig. Ohne Weiterbildung blieben die neuen Stellen unbesetzt oder würden von außen besetzt – die Betroffenen verlören ihren Arbeitsplatz. Das Modell zeigt: Technik schafft Wohlstand, aber nur Qualifikation macht ihn teilbar."
+    ],
+    "takeaway": "Technische Innovation steigert Produktivität und Wettbewerbsfähigkeit und wirkt auf die nationale und internationale Wirtschaft; sie ersetzt einfache Tätigkeiten, schafft Fachkraftstellen und verlangt Weiterbildung – Machbarkeit hat Grenzen.",
+    "sourceIds": ["lpm", "lpm9", "bpbFortschritt", "bpbInnovation", "bpbGlobal"],
+    "quiz": {
+      "question": "Im Modell ersetzt Automatisierung einfache Tätigkeiten und schafft neue Fachkraftstellen. Was entscheidet, ob die Betroffenen die neuen Stellen bekommen?",
+      "answer": "Ihre Weiterbildung und Qualifikation.",
+      "wrong": [
+        "Ihr Alter.",
+        "Nur die Größe des Betriebs."
+      ],
+      "explanation": "Die neuen Fachkraftstellen können nur besetzen, wer passend weitergebildet ist. Das Alter oder die Betriebsgröße entscheiden nicht darüber; Qualifikation ist der Schlüssel, damit Beschäftigte den Wandel mitgehen können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chance oder Anpassungsbedarf?",
+      "instruction": "Ordne die Auswirkungen technischen Fortschritts zu: Chance für die Wirtschaft oder Risiko, das Anpassung verlangt.",
+      "categories": ["Chance", "Risiko / Anpassungsbedarf"],
+      "entries": [
+        { "text": "Höhere Produktivität senkt die Stückkosten.", "target": 0, "feedback": "Günstigere Produktion ist eine Chance im Wettbewerb." },
+        { "text": "Einfache Tätigkeiten fallen weg.", "target": 1, "feedback": "Wegfallende Stellen verlangen Neuorientierung." },
+        { "text": "Neue Berufsfelder und Branchen entstehen.", "target": 0, "feedback": "Neue Berufe sind eine Chance." },
+        { "text": "Beschäftigte stehen unter Weiterbildungsdruck.", "target": 1, "feedback": "Lebenslanges Lernen ist die nötige Anpassung." },
+        { "text": "Bessere Produkte stärken den globalen Wettbewerb.", "target": 0, "feedback": "Wettbewerbsfähigkeit ist eine Chance." },
+        { "text": "Abhängigkeit von Technik und Lieferketten wächst.", "target": 1, "feedback": "Abhängigkeiten sind ein Risiko, das Absicherung verlangt." }
+      ],
+      "conclusion": "Technischer Fortschritt schafft Chancen und verlangt Anpassung. Wer Produktivität nutzt und Weiterbildung ermöglicht, macht den Wohlstand teilbar – national und international."
+    },
+    "practice": "productivityGain",
+    "lab": "automationShift",
+    "tasks": {
+      "1": {
+        "prompt": "Vor einer Innovation fertigt ein Betrieb 120 Stück in 8 Stunden, danach 180 Stück in 8 Stunden. Berechne die Produktivität (Stück je Stunde) vorher und nachher und den Zuwachs in Prozent.",
+        "hints": [
+          "Produktivität = Stück : Stunden.",
+          "Zuwachs in % = (neu − alt) : alt · 100 %."
+        ],
+        "model": "Vorher: 120 : 8 = 15 Stück je Stunde. Nachher: 180 : 8 = 22,5 Stück je Stunde. Zuwachs = (22,5 − 15) : 15 · 100 = 7,5 : 15 · 100 = 50 %. Die Innovation steigert die Produktivität um 50 %; bei gleichem Lohn sinken die Stückkosten der Arbeit, und der Betrieb wird wettbewerbsfähiger.",
+        "criteria": [
+          "Du berechnest die Produktivität vorher und nachher.",
+          "Du bestimmst den Zuwachs in Prozent.",
+          "Du deutest die Wirkung auf Stückkosten und Wettbewerb."
+        ]
+      },
+      "2": {
+        "prompt": "Stelle den Zusammenhang von technischer Innovation und wirtschaftlicher Entwicklung an einem aktuellen Beispiel her (z. B. künstliche Intelligenz, Automatisierung oder Energietechnik). Reflektiere die Auswirkungen auf die nationale und internationale Wirtschaft: Wer gewinnt, wer muss sich anpassen, und welche Grenzen der Machbarkeit gibt es?",
+        "hints": [
+          "Wähle ein aktuelles Beispiel und beschreibe die Innovation.",
+          "Bedenke Produktivität, neue Berufe, Wegfall einfacher Tätigkeiten und Globalisierung."
+        ],
+        "model": "Am Beispiel künstlicher Intelligenz in der Fertigung: Sie optimiert Abläufe und steigert die Produktivität, senkt Stückkosten und sichert Wettbewerbsfähigkeit. National entstehen neue Berufe in Daten und Technik, einfache Tätigkeiten fallen weg – Beschäftigte müssen sich weiterbilden. International verschieben sich Wettbewerbsvorteile zu Ländern, die die Technik beherrschen, und Lieferketten werden enger verflochten. Grenzen der Machbarkeit sind Zeit, Kosten, Können, Sicherheit, Vorschriften und Umwelt. Gewinner sind Betriebe und Beschäftigte, die die Innovation nutzen und sich anpassen; anpassen müssen sich alle, deren Tätigkeiten ersetzt werden.",
+        "criteria": [
+          "Du beschreibst ein aktuelles Beispiel und die Innovation.",
+          "Du reflektierst nationale und internationale Auswirkungen.",
+          "Du benennst Gewinner, Anpassungsbedarf und Grenzen der Machbarkeit."
+        ]
+      }
+    }
+  }
+]

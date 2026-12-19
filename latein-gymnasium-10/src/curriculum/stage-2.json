@@ -1,0 +1,1670 @@
+[
+  {
+    "id": "l10-catull-basia",
+    "stage": "liebe",
+    "title": "Küsse ohne Zahl",
+    "skill": "Catulls Aufforderung zum Leben lesen und eine Zahl aus dem Text begründen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-21",
+      "L10-26",
+      "L10-28",
+      "L10-47"
+    ],
+    "paragraphs": [
+      "Catull lebte etwa von 84 bis 54 v. Chr. in Verona und Rom. Viele seiner Gedichte gelten einer Frau, die er Lesbia nennt – ein Kunstname, der an die griechische Dichterin Sappho von der Insel Lesbos erinnert. Carmen 5 ist in Hendekasyllaben geschrieben, elfsilbigen Versen ohne festes Fußschema.",
+      "Die Aufforderung vivamus … atque amemus steht im Konjunktiv: Lasst uns leben und lieben! Die Gerüchte der strengen Alten (rumores senum severiorum) sollen alle zusammen nur einen einzigen As gelten (omnes unius aestimemus assis); der As war die kleinste Münze. Sonnen können untergehen und zurückkehren (occidere et redire); das menschliche Licht nicht: nox est perpetua una dormienda – eine ewige Nacht ist zu schlafen. dormienda ist ein Gerundivum.",
+      "Dann fordert Catull Küsse in einer gewollt unordentlichen Rechnung: tausend, hundert, wieder tausend. Mi steht für mihi, „mir“. Am Ende sollen die Zahlen verwirrt werden (conturbabimus), damit Catull und Lesbia selbst die Zahl nicht kennen (ne sciamus) und kein Übelwollender neiden kann, der genau weiß, wie viele Küsse es sind (cum tantum sciat esse basiorum)."
+    ],
+    "material": "Vivamus mea Lesbia, atque amemus,\nrumoresque senum severiorum\nomnes unius aestimemus assis!\nsoles occidere et redire possunt:\nnobis cum semel occidit brevis lux,\nnox est perpetua una dormienda.\nda mi basia mille, deinde centum,\ndein mille altera, dein secunda centum,\ndeinde usque altera mille, deinde centum.\ndein, cum milia multa fecerimus,\nconturbabimus illa, ne sciamus,\naut ne quis malus invidere possit,\ncum tantum sciat esse basiorum.",
+    "materialLabel": "Catull, Carmina 5 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Vom Lebensmut zur Geheimzahl",
+      "caption": "Folge der Aufforderung bis zur verwirrten Zahl.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Aufforderung",
+          "badge": "vivamus",
+          "detail": "Lasst uns leben und lieben – ein Appell an die eigene Gruppe.",
+          "latin": "Vivamus … atque amemus"
+        },
+        {
+          "id": "part-2",
+          "label": "Begründung",
+          "badge": "vanitas",
+          "detail": "Das Leben ist kurz; nach ihm steht nur eine ewige Nacht.",
+          "latin": "nox est perpetua una dormienda"
+        },
+        {
+          "id": "part-3",
+          "label": "Geheimnis",
+          "badge": "ne sciamus",
+          "detail": "Die Zahl der Küsse wird verwirrt, damit niemand sie genau kennt.",
+          "latin": "conturbabimus illa, ne sciamus"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum sollen die Küsse gezählt und dann verwirrt werden?",
+      "answer": "Damit Catull und Lesbia selbst die Zahl nicht kennen und niemand sie beneiden kann.",
+      "wrong": [
+        "Weil Lesbia nur eine bestimmte Zahl küsst.",
+        "Weil die Alten die Küsse verbieten."
+      ],
+      "explanation": "ne sciamus und ne quis malus invidere possit nennen beide Gründe: die eigene Unwissenheit und den Schutz vor Neid.",
+      "hint": "Lies die beiden Nebensätze mit ne nach conturbabimus illa."
+    },
+    "takeaway": "Carpe diem heißt hier: Gegen die Gerüchte der Alten das Leben nutzen, bevor die Nacht kommt. Zahlen können ein Geheimnis stiften.",
+    "practice": [
+      {
+        "prompt": "Bestimme den Modus von vivamus und amemus.",
+        "answers": [
+          "Konjunktiv",
+          "Konjunktiv Präsens",
+          "1. Person Plural Konjunktiv"
+        ],
+        "hint": "Lasst uns leben: Welche Verbform drückt eine Aufforderung an die eigene Gruppe aus?",
+        "feedback": "Auffordernder Konjunktiv der 1. Person Plural: Lasst uns …"
+      },
+      {
+        "prompt": "mi in da mi basia mille ist eine Kurzform. Welches Wort steht dahinter?",
+        "answers": [
+          "mihi"
+        ],
+        "hint": "Es ist das Dativpronomen der 1. Person Singular.",
+        "feedback": "mi = mihi (Dativ): gib mir."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 1 bis 6.",
+        "model": "Lasst uns leben, meine Lesbia, und uns lieben, und alle Gerüchte der strengeren Alten wollen wir für einen einzigen As halten! Sonnen können untergehen und wiederkehren; für uns aber gilt: Ist unser kurzes Licht einmal untergegangen, müssen wir eine ewige Nacht schlafen, eine einzige, endlose.",
+        "criteria": [
+          "Auffordernder Konjunktiv als Appell wiedergegeben.",
+          "unius assis als winziger Wert erkannt.",
+          "Gerundivum dormienda als Notwendigkeit übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Zähle die Küsse der Verse 7 bis 9 zusammen (mille = 1000, centum = 100). Erkläre anschließend mit ne sciamus und invidere, warum Catull die Zahl am Ende verwirren will.",
+        "model": "Catull nennt in den Versen 7 bis 9 insgesamt 3300 Küsse: dreimal tausend und dreimal hundert. Er will die Zahl später verwirren (conturbabimus), damit niemand – auch er selbst nicht – genau weiß, wie viele es waren (ne sciamus). So kennt auch ein Neider die Zahl nicht und kann nicht über sie herfallen (ne quis malus invidere possit); die Küsse bleiben ein gemeinsames Geheimnis.",
+        "criteria": [
+          "Summe richtig bestimmt (3300).",
+          "ne sciamus und invidere sinnvoll gedeutet.",
+          "Eigene Erklärung mit Bezug zu conturbabimus."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Aufforderung.",
+          "before": "Vivamus … atque amemus",
+          "after": "",
+          "options": [
+            "Lasst uns leben und lieben",
+            "Wir lebten und liebten",
+            "Wir sollen nicht leben"
+          ],
+          "answer": "Lasst uns leben und lieben",
+          "explanation": "Konjunktiv Präsens der 1. Person Plural: Aufforderung an die eigene Gruppe."
+        },
+        {
+          "label": "Bestimme den Wert.",
+          "before": "omnes unius aestimemus assis",
+          "after": "",
+          "options": [
+            "alles für einen einzigen As halten",
+            "alles für eine riesige Summe halten",
+            "alles bezahlen"
+          ],
+          "answer": "alles für einen einzigen As halten",
+          "explanation": "unius assis ist Genitiv des Wertes; ein As war die kleinste Münze."
+        },
+        {
+          "label": "Deute das Gerundivum.",
+          "before": "nox est perpetua una dormienda",
+          "after": "",
+          "options": [
+            "eine ewige Nacht muss geschlafen werden",
+            "eine ewige Nacht ist geschlafen worden",
+            "eine Nacht voller Träume"
+          ],
+          "answer": "eine ewige Nacht muss geschlafen werden",
+          "explanation": "dormienda ist Gerundivum: zu schlafen, muss geschlafen werden."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-catull-sappho",
+    "stage": "liebe",
+    "title": "Der Mann neben ihr",
+    "skill": "Catulls Nachdichtung der Sappho lesen und otium als Wertbegriff erklären",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-20",
+      "L10-23",
+      "L10-24",
+      "L10-25"
+    ],
+    "paragraphs": [
+      "Das Vorbild von Carmen 51 ist ein Gedicht der griechischen Dichterin Sappho, die um 600 v. Chr. auf Lesbos lebte. Dort beobachtet eine Sprecherin einen Mann, der einer geliebten Frau gegenübersitzt – und die Sprecherin verliert darüber die Sprache. Catull überträgt die Szene in hendekasyllabische Verse und wählt den Namen Lesbia als Hinweis auf Sapphos Heimat.",
+      "Ille mi par esse deo videtur: mi steht für mihi; par regiert den Dativ (deo): Jener scheint mir einem Gott gleich zu sein. qui sedens adversus identidem te spectat et audit beschreibt den Mann: Er sitzt dir gegenüber und sieht und hört dich immer wieder. dulce ridentem ist ein Partizip im Akkusativ zu te: dich, die du süß lachst.",
+      "Die Schlussstrophe dreht den Blick auf Catull selbst: otium, Catulle, tibi molestum est – Muße ist dir zum Schaden. otium ist ein römischer Wertbegriff: Wer nichts zu tun hat (negotium fehlt), gerät in Versuchung. otio exsultas nimiumque gestis: In der Muße tobst du dich aus. Muße, sagt Catull, hat schon Könige und glückliche Städte zugrunde gerichtet."
+    ],
+    "material": "Ille mi par esse deo videtur,\nille, si fas est, superare divos,\nqui sedens adversus identidem te\nspectat et audit\ndulce ridentem, misero quod omnis\neripit sensus mihi: nam simul te,\nLesbia, aspexi, nihil est super mi\n[…]\notium, Catulle, tibi molestum est:\notio exsultas nimiumque gestis:\notium et reges prius et beatas\nperdidit urbes.",
+    "materialLabel": "Catull, Carmina 51 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Ein Mann, ein Ich, ein Vorwurf",
+      "caption": "Vergleiche den Mann, das sprachlose Ich und die Muße.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Der Mann",
+          "badge": "ille",
+          "detail": "Er sitzt gegenüber und scheint einem Gott gleich.",
+          "latin": "par esse deo"
+        },
+        {
+          "id": "part-2",
+          "label": "Das Ich",
+          "badge": "sensus",
+          "detail": "Catull verliert alle Sinne, sobald er Lesbia ansieht.",
+          "latin": "eripit sensus mihi"
+        },
+        {
+          "id": "part-3",
+          "label": "Die Muße",
+          "badge": "otium",
+          "detail": "Der Vorwurf trifft Catull selbst: Otium bringt ihn um den Verstand.",
+          "latin": "otium, Catulle, tibi molestum est"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Folgen hatte die otium nach Catulls Schlussstrophe?",
+      "answer": "Sie hat Könige und Städte zugrunde gerichtet.",
+      "wrong": [
+        "Sie ist die Voraussetzung für Dichtung.",
+        "Sie macht Catull berühmt."
+      ],
+      "explanation": "otium et reges prius et beatas perdidit urbes nennt zwei Opfer: Könige und Städte.",
+      "hint": "Lies den letzten Vers: perdidit reges … urbes."
+    },
+    "takeaway": "Ein Vorbild ändern heißt es deuten: Catull hängt an Sapphos Szene eine Selbstanklage an.",
+    "practice": [
+      {
+        "prompt": "Welcher Kasus steht in Catulle? Nenne den deutschen Namen.",
+        "answers": [
+          "Vokativ",
+          "Vocativ"
+        ],
+        "hint": "Catull spricht sich selbst an.",
+        "feedback": "Catulle ist der Vokativ von Catullus."
+      },
+      {
+        "prompt": "par esse deo: Welcher Kasus steht bei deo?",
+        "answers": [
+          "Dativ"
+        ],
+        "hint": "par regiert den Dativ.",
+        "feedback": "par + Dativ: einem Gott gleich sein."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Schlussstrophe (otium, Catulle … perdidit urbes).",
+        "model": "Muße, Catull, ist dir zum Verderben: In der Muße tobst du dich aus und regst du dich zu sehr auf; Muße hat früher schon Könige und glückliche Städte zugrunde gerichtet.",
+        "criteria": [
+          "Vokativ Catulle erkannt.",
+          "otio als Ablativ wiedergegeben.",
+          "reges und urbes als Objekte zu perdidit zugeordnet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Bei Sappho wie bei Catull beobachtet ein Ich einen Mann an der Seite der geliebten Frau. Erörtere, warum die Sprachlosigkeit (nihil est super mi, lingua torpet) stärker wirkt als ein direktes Geständnis. Erkläre anschließend, ob die Schlussstrophe über die Muße zu dieser Szene passt oder wie ein fremder Zusatz wirkt.",
+        "model": "Die Sprachlosigkeit zeigt die Liebe als körperlichen Zustand: Die Sinne verschwinden, die Zunge erstarrt. Das wirkt stärker als jedes Wort, weil die Szene den Verlust der Sprache vorspielt, ohne zu klagen. Die Schlussstrophe passt nur teilweise: Sie erklärt die Liebe als Folge der Muße und klingt wie ein Warnruf an Catull selbst. Manche Forscher halten sie deshalb für einen selbstständigen Gedanken, der erst später an das Gedicht kam.",
+        "criteria": [
+          "Wirkung der Sprachlosigkeit erklärt.",
+          "Beurteilung der Schlussstrophe begründet.",
+          "Lateinische Belege aus dem Gedicht."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Gleichsetzung.",
+          "before": "par esse deo",
+          "after": "",
+          "options": [
+            "einem Gott gleich sein",
+            "über einen Gott herrschen",
+            "einen Gott fürchten"
+          ],
+          "answer": "einem Gott gleich sein",
+          "explanation": "par esse mit Dativ: gleich sein wie."
+        },
+        {
+          "label": "Bestimme den Fall.",
+          "before": "otio exsultas",
+          "after": "",
+          "options": [
+            "Ablativ: in der Muße",
+            "Nominativ: die Muße",
+            "Akkusativ: die Muße"
+          ],
+          "answer": "Ablativ: in der Muße",
+          "explanation": "otio ist Ablativ: in der Muße tobst du dich aus."
+        },
+        {
+          "label": "Erkenne den Nachweis.",
+          "before": "otium et reges prius … perdidit urbes",
+          "after": "",
+          "options": [
+            "Muße als Ursache des Untergangs",
+            "Muße als Grund des Glücks",
+            "Könige als Verursacher der Muße"
+          ],
+          "answer": "Muße als Ursache des Untergangs",
+          "explanation": "perdidit: die Muße hat sie vernichtet."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-catull-odi",
+    "stage": "liebe",
+    "title": "Hassen und lieben",
+    "skill": "Catulls kürzestes Gedicht übersetzen und Form mit Inhalt vergleichen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-22",
+      "L10-23",
+      "L10-26",
+      "L10-28"
+    ],
+    "paragraphs": [
+      "Carmen 85 ist ein Epigramm von zwei Versen, einem elegischen Distichon. Es enthält keine Erzählung, nur einen Zustand: odi et amo, ich hasse und liebe. odi ist Perfekt mit Präsensbedeutung, wie du es von memini und novi kennst; amo steht im Präsens. Beides gilt jetzt.",
+      "quare id faciam ist eine indirekte Frage im Konjunktiv: Warum ich das tue – vielleicht fragst du danach (fortasse requiris). Die Antwort im zweiten Vers ist ein Eingeständnis: nescio, ich weiß es nicht. sed fieri sentio: Aber ich fühle, dass es geschieht (AcI nach sentio). et excrucior schließt mit dem Körper: Ich werde gefoltert, ich werde zerrissen.",
+      "Die Form trägt die Aussage: Der Hexameter beginnt mit dem Widerspruch in den ersten zwei Worten und endet mit der Frage. Der Pentameter antwortet mit nescio und endet auf excrucior. Zwei Verben am Anfang, zwei am Ende, zweimal et: Der Satzbau spiegelt die Zerrissenheit zwischen Hass und Liebe."
+    ],
+    "material": "Odi et amo. quare id faciam, fortasse requiris.\nnescio, sed fieri sentio et excrucior.",
+    "materialLabel": "Catull, Carmina 85 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Verse, zwei Zustände",
+      "caption": "Vergleiche Widerspruch, Frage und Gefühl.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Widerspruch",
+          "badge": "odi et amo",
+          "detail": "Zwei Verben ohne Erklärung: hassend liebt das Ich.",
+          "latin": "Odi et amo"
+        },
+        {
+          "id": "part-2",
+          "label": "Frage",
+          "badge": "quare",
+          "detail": "Die indirekte Frage nennt den Grund nicht, sondern nur die Nachfrage.",
+          "latin": "quare id faciam"
+        },
+        {
+          "id": "part-3",
+          "label": "Gefühl",
+          "badge": "excrucior",
+          "detail": "Fühlen und Folter: Der Pentameter endet mit dem Körper.",
+          "latin": "sentio et excrucior"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Zeitform hat odi und was bedeutet sie?",
+      "answer": "Perfekt mit Präsensbedeutung: ich hasse",
+      "wrong": [
+        "Plusquamperfekt: ich hatte gehasst",
+        "Futur II: ich werde gehasst haben"
+      ],
+      "explanation": "ōdī ist wie meminī und nōvī ein Perfekt mit Präsensbedeutung.",
+      "hint": "Vergleiche mit novi und memini: Auch diese Perfektformen bedeuten Gegenwart."
+    },
+    "takeaway": "Ein kürzerer Text kann mehr sagen als ein langer: Prüfe, welche Wörter am Anfang und am Ende stehen.",
+    "practice": [
+      {
+        "prompt": "Warum steht faciam im Konjunktiv? Nenne den Satztyp.",
+        "answers": [
+          "indirekte Frage",
+          "weil es eine indirekte Frage ist",
+          "Indirekte Frage",
+          "indirekter Fragesatz"
+        ],
+        "hint": "Nach quare folgt hier kein Hauptsatz, sondern eine wiedergegebene Frage.",
+        "feedback": "quare id faciam ist eine indirekte Frage nach dem Grund."
+      },
+      {
+        "prompt": "Übersetze excrucior mit einem deutschen Ausdruck.",
+        "answers": [
+          "ich werde gefoltert",
+          "ich leide Qualen",
+          "ich werde gequält",
+          "ich werde zerrissen",
+          "ich leide",
+          "ich werde gemartert",
+          "gefoltert",
+          "ich werde durchgequält",
+          "ich bin gefoltert"
+        ],
+        "hint": "Das Verb stammt von crux, die Kreuzesfolter; es steht im Präsens Passiv.",
+        "feedback": "excrucior: 1. Person Singular Präsens Passiv – ich werde gefoltert, ich werde zerrissen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze das Distichon. Achte darauf, dass faciam als Frage und fieri als AcI erkennbar bleiben.",
+        "model": "Ich hasse und liebe. Du fragst vielleicht, warum ich das tue. Ich weiß es nicht; aber ich fühle, dass es geschieht, und werde zerrissen.",
+        "criteria": [
+          "odi mit Präsensbedeutung übersetzt.",
+          "Indirekte Frage wiedergegeben.",
+          "AcI fieri und excrucior erfasst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche zwei deutsche Fassungen. A: „Ich hasse und liebe. Du fragst vielleicht, warum ich das tue. / Ich weiß es nicht; aber ich fühle, dass es geschieht, und werde zerrissen.“ B: „Hassen und lieben zugleich – vielleicht fragst du, warum. / Ich weiß es nicht, doch ich spüre es und leide darunter.“ Beurteile beide nach Form, Wortwahl und Satzbau: Was leistet jede Fassung?",
+        "model": "A bleibt nah am Satzbau: Zwei Verben am Anfang, Frage im ersten Vers, Antwort im zweiten; excrucior wird mit „zerrissen“ körperlich. B löst den Satzbau auf („Hassen und lieben zugleich“) und gibt excrucior mit „leide darunter“ wieder – das ist weicher, aber der Widerspruch klingt weniger schroff. Für den Eindruck des Originals ist A genauer; B liest sich flüssiger und eignet sich als erste Annäherung.",
+        "criteria": [
+          "Beide Fassungen an Form, Wortwahl und Satzbau geprüft.",
+          "Lateinische Belege für das Urteil.",
+          "Unterschied in der Wirkung benannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Anfang.",
+          "before": "Odi et amo",
+          "after": "",
+          "options": [
+            "Ich hasse und liebe",
+            "Ich hasste und liebte",
+            "Ich werde hassen und lieben"
+          ],
+          "answer": "Ich hasse und liebe",
+          "explanation": "odi ist Perfekt mit Präsensbedeutung; amo ist Präsens."
+        },
+        {
+          "label": "Bestimme die Konstruktion.",
+          "before": "fieri sentio",
+          "after": "",
+          "options": [
+            "Akkusativ mit Infinitiv",
+            "Ablativus absolutus",
+            "Gerundivum"
+          ],
+          "answer": "Akkusativ mit Infinitiv",
+          "explanation": "sentio regiert den Infinitiv fieri: ich fühle, dass es geschieht."
+        },
+        {
+          "label": "Erkenne den Aufbau.",
+          "before": "nescio",
+          "after": "",
+          "options": [
+            "Antwort auf die Frage des ersten Verses",
+            "eine neue Frage",
+            "ein Abbruch ohne Bezug"
+          ],
+          "answer": "Antwort auf die Frage des ersten Verses",
+          "explanation": "nescio beantwortet quare id faciam: Ich weiß es nicht."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-catull-schwenck",
+    "stage": "liebe",
+    "title": "Catull auf Deutsch im Jahr 1818",
+    "skill": "Eine historische Übersetzung prüfen und das griechische Vorbild Kallimachos zuordnen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-22",
+      "L10-23",
+      "L10-24",
+      "L10-27",
+      "L10-46"
+    ],
+    "paragraphs": [
+      "Carmen 7 antwortet auf Lesbias Frage, wie viele Küsse wohl genug seien. Catull vergleicht die Zahl mit zweierlei: mit dem Sand von Kyrene in Libyen, der zwischen dem Tempel des Jupiter und dem Grab des Battus liegt, und mit der Zahl der Sterne, die in stillen Nächten die heimliche Liebe der Menschen sehen. Battus gilt als Gründer Kyrenes; der griechische Dichter Kallimachos stammt aus dieser Stadt. Catull nennt ihn deshalb an anderer Stelle Battiades, den Nachkommen des Battus.",
+      "lasarpiciferis „silphiumtragend“ nennt eine Pflanze, die Kyrene berühmt machte. oraclum Iovis inter aestuosi: zwischen dem Tempel des glühenden, in der Wüste liegenden Jupiter (Ammon). curiosi sind die Neugierigen, die alles mitzählen; mala lingua ist die böse Zunge, die mit einem Spruch schaden kann (fascinare).",
+      "Konrad Schwenck veröffentlichte seine Übersetzung 1818 in der Zeitschrift Wünschelruthe. Er behält die zwölf Zeilen und den verschachtelten Satzbau bei, wählt aber ein eigenes Versmaß und Wörter, die heute altmodisch klingen: „Libysser-Sand“ für Libyssae harenae, „Weissagtempel“ für oraclum Iovis, „toller Catull“ für vesano Catullo. Solche Übersetzungen sind Rezeptionsdokumente: Sie zeigen, wie eine Zeit Catull las."
+    ],
+    "material": "Quaeris, quot mihi basiationes\ntuae, Lesbia, sint satis superque.\nquam magnus numerus Libyssae harenae\nlasarpiciferis iacet Cyrenis\noraclum Iovis inter aestuosi\net Batti veteris sacrum sepulcrum;\naut quam sidera multa, cum tacet nox,\nfurtivos hominum vident amores:\ntam te basia multa basiare\nvesano satis et super Catullo est,\nquae nec pernumerare curiosi\npossint nec mala fascinare lingua.",
+    "materialLabel": "Catull, Carmina 7 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)",
+      "language": "de",
+      "text": "Wie viel, fragest du, mir von deinen Küssen\nWohl, o Lesbia, sey’n genug und drüber?\nAlso mächtig die Zahl Libysser-Sandes\nLiegt auf Silphionreichen Aun Kyrenes,\nZwischen Jupiters glühem Weissagtempel,\nUnd dem heiligen Grab des alten Battus;\nUnd wie viele der Stern’ in stillen Nächten,\nAuf der Menschen verstohlne Liebe blicken;\nAlso viele der Küsse dich zu küssen,\nIst dem tollen Catull genug und drüber,\nDie kein Neidischer jemals zählen könnte,\nNoch mit freveler Zunge sie bezaubern."
+    },
+    "sourceIds": [
+      "catull",
+      "schwenck7",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Original und Übersetzung von 1818",
+      "caption": "Vergleiche Wortlaut, Form und Wirkung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Catull",
+          "badge": "Original",
+          "detail": "Zwölf hendekasyllabische Verse mit zwei Vergleichen.",
+          "latin": "vesano satis et super Catullo est"
+        },
+        {
+          "id": "part-2",
+          "label": "Schwenck",
+          "badge": "1818",
+          "detail": "Zwölf Zeilen wie das Original, aber ein eigenes Versmaß und Wörter wie „toll“ und „Weissagtempel“."
+        },
+        {
+          "id": "part-3",
+          "label": "Kriterien",
+          "badge": "Prüfung",
+          "detail": "Form: Zeilenzahl bleibt, Versmaß wechselt. Wortwahl: „toll“ für vesanus. Satzbau: Verschachtelung bleibt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worauf bezieht sich „Batti veteris sacrum sepulcrum“?",
+      "answer": "Auf das Grab des Battus, des Gründers von Kyrene und Ahnherrn des Dichters Kallimachos",
+      "wrong": [
+        "Auf das Grab von Catulls Vater",
+        "Auf einen Tempel in Rom"
+      ],
+      "explanation": "Kyrene in Libyen war die Heimat des Kallimachos; Catull nennt ihn deshalb Battiades.",
+      "hint": "Lies den ersten Absatz über Kyrene und Kallimachos."
+    },
+    "takeaway": "Eine Übersetzung ist ein Dokument ihrer Zeit. Prüfe sie nach Form, Wortwahl und Satzbau – nicht nur danach, ob sie „schön“ klingt.",
+    "practice": [
+      {
+        "prompt": "Bestimme den Kasus von basiationes tuae.",
+        "answers": [
+          "Nominativ"
+        ],
+        "hint": "Es ist Subjekt des Konjunktivs sint.",
+        "feedback": "basiationes tuae ist Subjekt von sint: wie viele deiner Küsse genug sind."
+      },
+      {
+        "prompt": "Welches Wort bedeutet „rasend“?",
+        "answers": [
+          "vesano"
+        ],
+        "hint": "Es steht vor Catullo im Dativ.",
+        "feedback": "vesano Catullo: dem rasenden Catull."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 9 bis 12.",
+        "model": "So viele Küsse dir zu geben, ist dem rasenden Catull genug und mehr – Küsse, die die Neugierigen nicht auszählen können und keine böse Zunge bezaubern kann.",
+        "criteria": [
+          "vesano Catullo richtig zugeordnet.",
+          "Relativsatz quae … possint auf basia bezogen.",
+          "curiosi und mala lingua sinngemäß übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Prüfe Schwencks Übersetzung nach drei Kriterien: äußere Form, Wortwahl, Satzbau. Nenne je ein Beispiel mit Zeile und urteile, was erhalten bleibt und was sich ändert.",
+        "model": "Form: Schwenck behält die zwölf Zeilen, aber sein deutsches Versmaß ersetzt die hendekasyllabischen Verse (Zeile 1: „Wie viel, fragest du, mir von deinen Küssen“). Wortwahl: „Libysser-Sandes“ und „Weissagtempel“ (Zeile 3 und 5) geben Libyssae harenae und oraclum Iovis wörtlich, während „toller Catull“ (Zeile 11) vesanus abschwächt. Satzbau: Die Verschachtelung bleibt, etwa wenn in Zeile 9 und 10 „Also viele der Küsse dich zu küssen / Ist dem tollen Catull genug“ das Subjekt vom Prädikat getrennt ist. Erhalten bleibt der schwärmerische Ton; verloren geht das antike Versmaß und ein Teil der Derbheit.",
+        "criteria": [
+          "Drei Kriterien mit je einem Beispiel.",
+          "Zeilen genannt.",
+          "Urteil über Erhaltenes und Verändertes."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Frage.",
+          "before": "Quaeris, quot mihi basiationes",
+          "after": "",
+          "options": [
+            "Du fragst, wie viele Küsse mir …",
+            "Du fragst, wann ich …",
+            "Du sagst, wie viele Küsse du …"
+          ],
+          "answer": "Du fragst, wie viele Küsse mir …",
+          "explanation": "quaerere fragt; quot leitet die indirekte Frage ein: wie viele."
+        },
+        {
+          "label": "Bestimme die Aussage.",
+          "before": "nec pernumerare curiosi possint",
+          "after": "",
+          "options": [
+            "Neugierige können sie nicht auszählen",
+            "Die Neugierigen zählen sie aus",
+            "Niemand ist neugierig"
+          ],
+          "answer": "Neugierige können sie nicht auszählen",
+          "explanation": "nec … possint: können nicht; curiosi ist Subjekt."
+        },
+        {
+          "label": "Prüfe die Übersetzung.",
+          "before": "vesano satis et super Catullo est",
+          "after": "",
+          "options": [
+            "Schwenck: „Ist dem tollen Catull genug und drüber“",
+            "Schwenck: „Der weise Catull ist zufrieden“",
+            "Schwenck übersetzt das Wort gar nicht."
+          ],
+          "answer": "Schwenck: „Ist dem tollen Catull genug und drüber“",
+          "explanation": "toll gibt vesanus (rasend) wieder; genug und drüber gibt satis superque."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-catull-foedus",
+    "stage": "liebe",
+    "title": "Ein Bund der Freundschaft",
+    "skill": "Catulls Liebe mit Begriffen des Rechts beschreiben und foedus, amicitia und fides erläutern",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-23",
+      "L10-25"
+    ],
+    "paragraphs": [
+      "In Carmen 109 sieht Catull die Liebe als Bund: Lesbia schlage ihm eine Liebe vor, die zwischen ihnen für immer und ewig bestehen werde (perpetuumque fore). Der Infinitiv fore ist das Futur von esse: „dass sie sein werde“. di magni, facite ut … ist ein Wunsch an die Götter: Sie sollen es ermöglichen, dass sie es aufrichtig meint (vere promittere possit) und von Herzen sagt (ex animo).",
+      "Das Ziel heißt aeternum hoc sanctae foedus amicitiae: dieser ewige Bund der heiligen Freundschaft. foedus ist eigentlich ein Vertrag zwischen Staaten oder ein feierliches Bündnis; amicitia meint Freundschaft, aber auch das politische Freundschaftsverhältnis zwischen Römern. Catull überträgt Begriffe aus Recht und Politik auf die Liebe: Die Liebe soll so verbindlich sein wie ein Vertrag.",
+      "Carmen 87 ergänzt den Wertbegriff fides: nulla fides ullo fuit umquam foedere tanta – nie gab es in irgendeinem Bund so große Treue wie in seiner Liebe zu Lesbia. fides ist die Zuverlässigkeit, die ein Bündnis trägt. Wer Liebe mit foedus, amicitia und fides beschreibt, erwartet Dauer und Gegenseitigkeit – und riskiert, dass der Bund zerbricht."
+    ],
+    "material": "Iucundum, mea vita, mihi proponis amorem\nhunc nostrum inter nos perpetuumque fore.\ndi magni, facite ut vere promittere possit,\natque id sincere dicat et ex animo,\nut liceat nobis tota perducere vita\naeternum hoc sanctae foedus amicitiae.",
+    "materialLabel": "Catull, Carmina 109 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Catull, Carmina 87 · Vergleichsgedicht",
+      "language": "la",
+      "text": "Nulla potest mulier tantum se dicere amatam\nvere, quantum a me Lesbia amata mea est.\nnulla fides ullo fuit umquam foedere tanta,\nquanta in amore tuo ex parte reperta mea est."
+    },
+    "sourceIds": [
+      "catull",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Begriffe aus Recht und Politik",
+      "caption": "Ordne foedus, amicitia und fides einander zu.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "foedus",
+          "badge": "Bund",
+          "detail": "Ein feierlicher Vertrag: Die Liebe soll ewig und heilig binden.",
+          "latin": "aeternum hoc sanctae foedus amicitiae"
+        },
+        {
+          "id": "part-2",
+          "label": "amicitia",
+          "badge": "Freundschaft",
+          "detail": "Mehr als Gefühl: ein Verhältnis, das auf Dauer angelegt ist.",
+          "latin": "foedus amicitiae"
+        },
+        {
+          "id": "part-3",
+          "label": "fides",
+          "badge": "Treue",
+          "detail": "Die Zuverlässigkeit, die einen Bund trägt – im Vergleichsgedicht c. 87 bewiesen.",
+          "latin": "nulla fides ullo fuit umquam foedere tanta"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welchen Bund wünscht sich Catull am Ende von c. 109?",
+      "answer": "einen ewigen Bund heiliger Freundschaft",
+      "wrong": [
+        "eine Heirat nach dem Gesetz",
+        "einen Bund mit den Göttern gegen Lesbia"
+      ],
+      "explanation": "aeternum hoc sanctae foedus amicitiae: ein ewiger Bund der heiligen Freundschaft.",
+      "hint": "Lies den letzten Vers."
+    },
+    "takeaway": "Wer Liebe als Bund beschreibt, verlangt Treue. Prüfe, ob ein Gedicht Liebe als Gefühl oder als Verhältnis zeigt.",
+    "practice": [
+      {
+        "prompt": "Welche Form ist fore und was bedeutet sie?",
+        "answers": [
+          "Infinitiv Futur von esse",
+          "Infinitiv Futur esse",
+          "Futur Infinitiv von esse",
+          "sein werden",
+          "Infinitiv Futur von sum",
+          "futurum esse"
+        ],
+        "hint": "Es ist der Infinitiv des Futurs von sum.",
+        "feedback": "fore = futurum esse: dass … sein werde."
+      },
+      {
+        "prompt": "Nenne den Wertbegriff für „Treue, Verlässlichkeit“ aus c. 87.",
+        "answers": [
+          "fides"
+        ],
+        "hint": "Es steht am Anfang von Vers 3 von c. 87.",
+        "feedback": "nulla fides ullo fuit umquam foedere tanta."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze c. 109 vollständig. Achte darauf, dass der AcI mit fore und der Wunsch mit facite ut erkennbar bleiben.",
+        "model": "Eine angenehme Liebe, mein Leben, schlägst du mir vor: dass diese unsere Liebe zwischen uns für immer und ewig bestehen werde. Große Götter, macht, dass sie es wahrhaft versprechen kann, und es aufrichtig und von Herzen sagt, damit wir diesen Bund der heiligen Freundschaft ein ganzes Leben lang führen dürfen!",
+        "criteria": [
+          "AcI mit fore wiedergegeben.",
+          "facite ut als Wunsch an die Götter erkannt.",
+          "tota … vita als Zeitangabe übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Catull beschreibt Liebe mit Begriffen aus Politik und Recht (foedus, amicitia, fides). Erörtere, was diese Wahl über sein Verständnis von Partnerschaft aussagt, und wo der Unterschied zwischen einem Vertrag und einer Liebesbeziehung liegt. Nimm Stellung: Ist es wünschenswert, Liebe wie einen Bund zu behandeln?",
+        "model": "Die Wahl zeigt, dass Catull Dauer, Verbindlichkeit und Gegenseitigkeit will: Wie ein Vertrag soll die Liebe Treue (fides) verlangen und nicht nur Gefühl sein. Der Unterschied: Ein Vertrag kann gekündigt oder eingeklagt werden, Liebe nicht; sie lebt vom freiwilligen Ja der anderen Person. Liebe wie einen Bund zu behandeln ist wünschenswert, weil beide Seiten sich darauf verlassen können; gefährlich wird es, wenn einer den Bund dem anderen aufzwingt oder daraus einen Anspruch ableitet.",
+        "criteria": [
+          "Aussage der Wortwahl erklärt.",
+          "Unterschied Vertrag und Liebe benannt.",
+          "Eigene Stellung mit Begründung."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Anrede.",
+          "before": "mea vita",
+          "after": "",
+          "options": [
+            "mein Leben",
+            "meine Feindin",
+            "meine Mutter"
+          ],
+          "answer": "mein Leben",
+          "explanation": "mea vita: Vokativ – eine zärtliche Anrede."
+        },
+        {
+          "label": "Bestimme die Konstruktion.",
+          "before": "proponis … fore",
+          "after": "",
+          "options": [
+            "Akkusativ mit Infinitiv",
+            "Ablativus absolutus",
+            "Gerundivum"
+          ],
+          "answer": "Akkusativ mit Infinitiv",
+          "explanation": "proponere regiert hier den AcI: amorem … fore."
+        },
+        {
+          "label": "Deute den Begriff.",
+          "before": "sanctae foedus amicitiae",
+          "after": "",
+          "options": [
+            "heiliger Bund der Freundschaft",
+            "vertragliche Feindschaft",
+            "geheimes Bündnis gegen Rom"
+          ],
+          "answer": "heiliger Bund der Freundschaft",
+          "explanation": "foedus amicitiae überträgt den Sprachgebrauch von Verträgen auf die Liebe."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-catull-miser",
+    "stage": "liebe",
+    "title": "Armer Catull",
+    "skill": "Catulls Selbstgespräch nach der Trennung lesen und zu Verhaltensweisen Stellung nehmen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-25",
+      "L10-26",
+      "L10-28",
+      "L10-47"
+    ],
+    "paragraphs": [
+      "In Carmen 8 ist die Liebe zu Ende. Catull spricht mit sich selbst: miser Catulle, desinas ineptire – armer Catull, hör auf, dich albern zu benehmen. Das Selbstgespräch ist in Hendekasyllaben verfasst. Der Konjunktiv desinas wirkt wie ein Befehl an die eigene Person; quod vides perisse perditum ducas heißt: Was du verloren gegangen siehst, das halte für verloren.",
+      "Die glückliche Zeit erscheint als Bild: fulsere quondam candidi tibi soles – einst schienen dir strahlende Sonnen. fulsere ist die versübliche Kurzform von fulserunt. cum ventitabas quo puella ducebat: als du dahin gingst, wohin das Mädchen führte. amata nobis quantum amabitur nulla: geliebt von uns, wie keine geliebt werden wird – ein Anspruch auf Einmaligkeit.",
+      "Dann wechselt Catull in die dritte Person: iam Catullus obdurat, jetzt verhärtet sich Catull. Er wird sie nicht mehr suchen und nicht gegen ihren Willen bitten (nec rogabit invitam). Eine Kette von Fragen folgt – quis nunc te adibit? cui videberis bella? – und ein Fluch: scelesta, vae te. Am Ende steht der Appell an sich selbst: at tu, Catulle, destinatus obdura – du aber, Catull, fest entschlossen: sei hart."
+    ],
+    "material": "Miser Catulle, desinas ineptire,\net quod vides perisse perditum ducas.\nfulsere quondam candidi tibi soles,\ncum ventitabas quo puella ducebat\namata nobis quantum amabitur nulla.\n[…]\nvale puella, iam Catullus obdurat,\nnec te requiret nec rogabit invitam.\nat tu dolebis, cum rogaberis nulla.\nscelesta, vae te, quae tibi manet vita?\nquis nunc te adibit? cui videberis bella?\nquem nunc amabis? cuius esse diceris?\nquem basiabis? cui labella mordebis?\nat tu, Catulle, destinatus obdura.",
+    "materialLabel": "Catull, Carmina 8 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Selbstgespräch in drei Schritten",
+      "caption": "Folge dem Wechsel von Erinnerung über Entschluss zum Appell.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vergangenheit",
+          "badge": "quondam",
+          "detail": "Einst schienen strahlende Sonnen; das Glück wird als Bild festgehalten.",
+          "latin": "fulsere quondam candidi tibi soles"
+        },
+        {
+          "id": "part-2",
+          "label": "Gegenwart",
+          "badge": "Catullus",
+          "detail": "Catull redet von sich in der dritten Person: Er verhärtet sich, er wird nicht mehr bitten.",
+          "latin": "iam Catullus obdurat"
+        },
+        {
+          "id": "part-3",
+          "label": "Appell",
+          "badge": "obdura",
+          "detail": "Der Schlussbefehl gilt ihm selbst: fest entschlossen, sei hart.",
+          "latin": "at tu, Catulle, destinatus obdura"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wen redet Catull in c. 8 an?",
+      "answer": "sich selbst, in der zweiten und in der dritten Person",
+      "wrong": [
+        "Lesbia, nur sie",
+        "die Götter"
+      ],
+      "explanation": "Miser Catulle … at tu, Catulle … obdura: Er spricht sich selbst an; iam Catullus obdurat nennt er sich in der dritten Person.",
+      "hint": "Achte auf die Namen im Vokativ (Catulle) und im Nominativ (Catullus)."
+    },
+    "takeaway": "Ein Gedicht kann einen Menschen beim Abschied zeigen, ohne ihn zu schonen. Achte auf den Wechsel der Perspektive.",
+    "practice": [
+      {
+        "prompt": "Welche Form verbirgt sich in fulsere? Nenne die übliche Form.",
+        "answers": [
+          "fulserunt"
+        ],
+        "hint": "Das -ere am Ende steht für -erunt im 3. Person Plural Perfekt.",
+        "feedback": "Die Endung -ere kann im Vers für -erunt stehen (3. Person Plural Perfekt)."
+      },
+      {
+        "prompt": "Welche Person und welcher Numerus stehen in obdura?",
+        "answers": [
+          "2. Person Singular",
+          "du-Form",
+          "2. Person Singular Imperativ",
+          "zweite Person Singular"
+        ],
+        "hint": "Es ist ein Befehl an eine Person.",
+        "feedback": "obdura: sei hart! Imperativ der 2. Person Singular."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 1 bis 5.",
+        "model": "Armer Catull, hör auf, dich albern zu benehmen, und was du verloren siehst, das halte für verloren. Einst schienen dir strahlende Sonnen, als du dahin gingst, wohin das Mädchen führte, von uns geliebt, wie keine je geliebt werden wird.",
+        "criteria": [
+          "desinas als Aufforderung wiedergegeben.",
+          "AcI nach vides erkannt (perisse).",
+          "fulsere als Perfekt übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Catull spricht sich selbst an – in der zweiten und in der dritten Person. Erörtere, warum das eine Stärke des Gedichts ist. Schreibe anschließend als Antwort an Catull drei bis vier Sätze, wie ein Freund oder eine Freundin ihn heute trösten und zugleich auf den Fluch scelesta, vae te ansprechen würde.",
+        "model": "Der Perspektivwechsel zeigt einen Menschen, der sich selbst beim Loslassen zusieht: Er klagt, er erklärt den Entschluss, er kommandiert sich. Das wirkt stärker als ein Klagegedicht, weil es die Anstrengung sichtbar macht. Antwort: „Du hast recht: Was weg ist, ist weg, und du musst nicht mehr betteln. Aber der Fluch trifft dich selbst – du redest von ihr, als wäre sie eine Verbrecherin, und bist doch der, der noch liebt. Sei hart gegen die Sehnsucht, nicht gegen den Menschen.“",
+        "criteria": [
+          "Wirkung des Perspektivwechsels erklärt.",
+          "Trost und Kritik am Fluch in der Antwort.",
+          "Antwort bezieht lateinische Wörter ein."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Befehl.",
+          "before": "desinas ineptire",
+          "after": "",
+          "options": [
+            "hör auf, dich albern zu benehmen",
+            "hör auf, Dichtung zu schreiben",
+            "hör auf zu gehorchen"
+          ],
+          "answer": "hör auf, dich albern zu benehmen",
+          "explanation": "desinas: Konjunktiv als Befehl an sich selbst; ineptire: albern tun."
+        },
+        {
+          "label": "Bestimme die Perspektive.",
+          "before": "iam Catullus obdurat",
+          "after": "",
+          "options": [
+            "3. Person Singular: Catull über sich selbst",
+            "2. Person: Ansprache an Lesbia",
+            "1. Person: Catull spricht von sich"
+          ],
+          "answer": "3. Person Singular: Catull über sich selbst",
+          "explanation": "Catullus ist Nominativ; Catull beobachtet sich selbst von außen."
+        },
+        {
+          "label": "Deute das Ende.",
+          "before": "at tu, Catulle, destinatus obdura",
+          "after": "",
+          "options": [
+            "Appell an sich selbst, standzuhalten",
+            "Drohung gegen Lesbia",
+            "Bitte an die Götter"
+          ],
+          "answer": "Appell an sich selbst, standzuhalten",
+          "explanation": "tu und Catulle wenden den Befehl an den Sprecher selbst."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-ovid-prooemium",
+    "stage": "liebe",
+    "title": "Liebe als Kunst",
+    "skill": "Ovids Auftakt der Ars amatoria lesen und das Lehrgedicht erkennen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-23",
+      "L10-29"
+    ],
+    "paragraphs": [
+      "Ovid lebte von 43 v. Chr. bis 17 n. Chr. Die Ars amatoria, die Kunst des Liebens, entstand um die Zeitenwende in drei Büchern: Die ersten beiden wenden sich an Männer, das dritte an Frauen. Sie ist ein Lehrgedicht in elegischen Distichen und tut so, als könne man Lieben wie ein Handwerk lernen – mit Vorschriften, Beispielen und Lehrmeister.",
+      "Der Auftakt ist ein Programm: Si quis in hoc artem populo non novit amandi – wenn jemand in diesem Volk die Kunst des Liebens nicht kennt, soll er dieses Buch lesen und, belehrt, lieben (doctus amet). Das Wort ars nennt ein Können mit Regeln. Die Verse 3 und 4 sind eine Anapher: dreimal arte, durch Kunst – Schiffe, Wagen, und dann: arte regendus amor. regendus ist ein Gerundivum: Amor muss gelenkt werden.",
+      "Ovid gibt sich als Lehrmeister eine Berufung: So wie Tiphys der Steuermann des Schiffs Argo und Automedon der Wagenlenker des Achilles war, so sei er von Venus eingesetzt (praefecit) für den jungen Amor. praeficere regiert zwei Akkusative: jemanden über jemanden setzen. dicar: ich werde genannt werden – Futur Passiv."
+    ],
+    "material": "Siquis in hoc artem populo non novit amandi,\nhoc legat et lecto carmine doctus amet.\nArte citae veloque rates remoque moventur,\narte leves currus: arte regendus amor.\nCurribus Automedon lentisque erat aptus habenis,\nTiphys in Haemonia puppe magister erat:\nMe Venus artificem tenero praefecit Amori;\nTiphys et Automedon dicar Amoris ego.",
+    "materialLabel": "Ovid, Ars amatoria 1,1–8 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ars1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Ein Lehrbuch der Liebe in drei Schritten",
+      "caption": "Folge vom Leser über den Vergleich zur Berufung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Leser",
+          "badge": "propositio",
+          "detail": "Wer die Kunst nicht kennt, soll lesen und belehrt lieben.",
+          "latin": "Siquis in hoc artem populo non novit amandi"
+        },
+        {
+          "id": "part-2",
+          "label": "Vergleich",
+          "badge": "ars",
+          "detail": "Wie Schiffe und Wagen durch Kunst bewegt werden, ist Amor durch Kunst zu lenken.",
+          "latin": "arte regendus amor"
+        },
+        {
+          "id": "part-3",
+          "label": "Berufung",
+          "badge": "Venus",
+          "detail": "Venus setzt Ovid als Künstler über den jungen Amor.",
+          "latin": "Me Venus artificem tenero praefecit Amori"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Womit vergleicht Ovid die Kunst des Liebens?",
+      "answer": "mit dem Lenken von Schiffen und Wagen, die ebenfalls Kunst verlangen",
+      "wrong": [
+        "mit dem Kriegführen",
+        "mit der Landwirtschaft"
+      ],
+      "explanation": "rates … remoque moventur und currus: Schiffe und Wagen, die durch Kunst bewegt werden.",
+      "hint": "Lies die Verse 3 und 4: Was wird durch arte bewegt?"
+    },
+    "takeaway": "Ein Lehrgedicht erhebt einen Anspruch: Es will belehren. Prüfe, ob der Ton ernst oder spielerisch ist.",
+    "practice": [
+      {
+        "prompt": "Welche Form ist regendus und was bedeutet sie?",
+        "answers": [
+          "Gerundivum: muss gelenkt werden",
+          "Gerundivum",
+          "Gerundiv",
+          "Gerundivum (Notwendigkeit): muss gelenkt werden"
+        ],
+        "hint": "Verbaladjektiv mit esse: Notwendigkeit.",
+        "feedback": "regendus amor: Amor muss gelenkt werden (Notwendigkeit)."
+      },
+      {
+        "prompt": "Welche Gottheit setzt Ovid als Lehrmeister ein?",
+        "answers": [
+          "Venus"
+        ],
+        "hint": "Sie steht am Anfang von Vers 7.",
+        "feedback": "Me Venus artificem tenero praefecit Amori."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 1 bis 4.",
+        "model": "Wenn jemand in diesem Volk die Kunst zu lieben nicht kennt, der lese dieses Gedicht und liebe, belehrt durch das gelesene Werk! Durch Kunst werden schnelle Schiffe durch Segel und Ruder bewegt, durch Kunst leichte Wagen: durch Kunst muss Amor gelenkt werden.",
+        "criteria": [
+          "ars amandi als „Kunst des Liebens“ wiedergegeben.",
+          "legat und amet als Aufforderung erkannt.",
+          "Gerundivum regendus als Notwendigkeit übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ovid tut so, als sei Lieben ein Handwerk mit Lehrbuch, wie Segeln oder Wagenlenken. Erörtere, was dieser spielerische Ton über sein Rollenverständnis aussagt: Wer lernt hier von wem, und was ist damit über Liebe gesagt? Vergleiche mit Catulls c. 85.",
+        "model": "Bei Ovid ist Liebe lenkbar: Ein Lehrer gibt Regeln, Schüler setzen sie um – wie bei einem Handwerk. Der spielerische Ton nimmt der Liebe das Schicksalhafte und macht sie zur Übungsfrage; zugleich bleibt der Lehrer selbst von Amor getroffen. Catulls c. 85 ist das Gegenteil: Dort ist die Liebe ein Zustand ohne Regel (nescio), der den Menschen zerreißt. Ovid antwortet darauf gewissermaßen mit arte regendus amor.",
+        "criteria": [
+          "Rollenverständnis (Lehrer und Schüler) erklärt.",
+          "Aussage über die Liebe formuliert.",
+          "Vergleich mit Catulls c. 85."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Aufruf.",
+          "before": "hoc legat",
+          "after": "",
+          "options": [
+            "der lese dies",
+            "er hat gelesen",
+            "wir lasen"
+          ],
+          "answer": "der lese dies",
+          "explanation": "legat ist Konjunktiv: eine Aufforderung an den Leser."
+        },
+        {
+          "label": "Erkenne das Stilmittel.",
+          "before": "arte … arte … arte",
+          "after": "",
+          "options": [
+            "Anapher",
+            "Chiasmus",
+            "Ellipse"
+          ],
+          "answer": "Anapher",
+          "explanation": "Das gleiche Wort steht am Anfang der Satzteile."
+        },
+        {
+          "label": "Bestimme die Form.",
+          "before": "dicar",
+          "after": "",
+          "options": [
+            "1. Person Singular Futur Passiv",
+            "1. Person Singular Futur Aktiv",
+            "3. Person Singular Konjunktiv"
+          ],
+          "answer": "1. Person Singular Futur Passiv",
+          "explanation": "dicar: ich werde genannt werden."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-ovid-daedalus",
+    "stage": "liebe",
+    "title": "Flügel gegen Minos",
+    "skill": "Ovids Daedalus-Erzählung als Argument eines Lehrgedichts lesen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-26",
+      "L10-29"
+    ],
+    "paragraphs": [
+      "Das zweite Buch der Ars amatoria lehrt, wie man eine Liebe erhält. Ovid hat eben gesagt, Amor sei leicht und habe zwei Flügel, mit denen er davonfliegen könne – schwer zu bändigen. Dann erzählt er von Daedalus: König Minos von Kreta hatte ihm jede Flucht verstellt (praestruxerat omnia). Daedalus fand einen kühnen Weg – mit Flügeln (pinnis).",
+      "crimine matris bedeutet „durch das Verbrechen der Mutter“: Der Minotaurus war gezeugt, als Pasiphae, die Frau des Minos, mit einem Stier das Ungeheuer empfing. semibovemque virum semivirumque bovem ist ein Wortspiel in Chiasmus: einen halb Stier Menschen und einen halb Menschen Stier. Daedalus hatte dieses Wesen im Labyrinth eingeschlossen (clausit).",
+      "Zwei Aussagen machen aus dem Mythos ein Argument. Erstens: Ingenium mala saepe movent – Not erregt oft den Erfindungsgeist; wer hätte geglaubt, dass ein Mensch Luftwege reisen kann (aerias hominem carpere posse vias)? Zweitens, am Ende des Abschnitts: Non potuit Minos hominis conpescere pinnas; ipse deum volucrem detinuisse paro – Minos konnte die Flügel eines Menschen nicht bändigen; ich selbst mache mich daran, den Geflügelten der Götter festzuhalten: Amor."
+    ],
+    "material": "Hospitis effugio praestruxerat omnia Minos:\naudacem pinnis repperit ille viam.\nDaedalus ut clausit conceptum crimine matris\nsemibovemque virum semivirumque bovem,\n[…]\nIngenium mala saepe movent: quis crederet umquam\naerias hominem carpere posse vias?\n[…]\nNon potuit Minos hominis conpescere pinnas;\nipse deum volucrem detinuisse paro.",
+    "materialLabel": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ars2",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Ein Mythos als Argument",
+      "caption": "Folge von der Not über die Erfindung zur Übertragung auf Amor.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Not",
+          "badge": "Minos",
+          "detail": "Der König verstellt dem Gast jede Flucht.",
+          "latin": "Hospitis effugio praestruxerat omnia Minos"
+        },
+        {
+          "id": "part-2",
+          "label": "Erfindung",
+          "badge": "Daedalus",
+          "detail": "Er findet einen kühnen Weg durch die Luft – mit Flügeln.",
+          "latin": "audacem pinnis repperit ille viam"
+        },
+        {
+          "id": "part-3",
+          "label": "Übertragung",
+          "badge": "Amor",
+          "detail": "Wie Minos die Flügel nicht bändigen konnte, will Ovid Amor lehren.",
+          "latin": "Ipse deum volucrem detinuisse paro"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wen meint Ovid mit dem „Geflügelten der Götter“?",
+      "answer": "Amor, den geflügelten Liebesgott",
+      "wrong": [
+        "Daedalus",
+        "Minos"
+      ],
+      "explanation": "Vorher hat Ovid gesagt, dass Amor Flügel hat; detinuisse paro heißt: ich bin dabei, ihn festzuhalten.",
+      "hint": "Denk an die Flügel, von denen im Lehrbuch vorher die Rede war."
+    },
+    "takeaway": "Ein Mythos kann als Beispiel dienen. Prüfe, welche Aussage er beweisen soll.",
+    "practice": [
+      {
+        "prompt": "Welchen Kasus regiert praestruxerat in effugio? Nenne den deutschen Namen.",
+        "answers": [
+          "Dativ"
+        ],
+        "hint": "effugio endet auf -o: Dativ Singular.",
+        "feedback": "praestruxerat omnia effugio: er hatte alles gegen die Flucht verbaut (Dativ der Bestimmung)."
+      },
+      {
+        "prompt": "Übersetze ingenium mala saepe movent in drei bis vier Wörtern.",
+        "answers": [
+          "Not erregt den Erfindungsgeist",
+          "Not macht erfinderisch",
+          "Not weckt den Erfindungsgeist",
+          "Not erregt oft den Erfindungsgeist",
+          "Not macht oft erfinderisch",
+          "Not erregt den Geist",
+          "Not weckt die Erfindung"
+        ],
+        "hint": "mala ist Subjekt (Neutrum Plural), ingenium Objekt.",
+        "feedback": "mala (Übel) bewegen das ingenium (den Erfindungsgeist)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 43 und 44 sowie 97 und 98.",
+        "model": "Not erregt oft den Erfindungsgeist: Wer hätte je geglaubt, dass ein Mensch Luftwege zurücklegen kann? … Minos konnte die Flügel eines Menschen nicht bändigen; ich selbst mache mich daran, den Geflügelten der Götter festzuhalten.",
+        "criteria": [
+          "Ingenium und mala richtig zugeordnet.",
+          "AcI nach crederet erkannt.",
+          "conpescere und detinuisse übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ovid erzählt den Daedalus-Mythos nicht um seiner selbst willen, sondern als Argument in einem Liebeslehrbuch. Erörtere: Was gewinnt er damit, und was geht verloren, wenn man einen Mythos nur als Beispiel benutzt? Schreibe anschließend in drei Sätzen, was Ovids Leserinnen und Leser daraus für Amor lernen sollen.",
+        "model": "Ovid gewinnt Anschaulichkeit und Witz: Ein bekannter Mythos beweist, dass Not erfinderisch macht und dass sich Flügel nicht einsperren lassen – die Lehre bleibt hängen. Verloren geht das Eigentliche der Erzählung: Daedalus' Sohn Ikarus stürzt später ab, weil er zu hoch fliegt; als bloßes Beispiel verschwindet die Warnung vor Maßlosigkeit. Für Amor lernen die Leser: Wer den Geflügelten halten will, braucht selbst Kunst und Regeln (ars), nicht Gewalt.",
+        "criteria": [
+          "Gewinn und Verlust des Mythos als Beispiel erkannt.",
+          "Bezug zur Ikarus-Erzählung.",
+          "Lehre für die Liebe formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze das Wortspiel.",
+          "before": "semibovemque virum semivirumque bovem",
+          "after": "",
+          "options": [
+            "Halbstier-Mensch und halber Mensch-Stier",
+            "ein ganzer Stier und ein ganzer Mensch",
+            "ein Mensch ohne Stier"
+          ],
+          "answer": "Halbstier-Mensch und halber Mensch-Stier",
+          "explanation": "semibovem virum: den halb Stier Menschen; semivirum bovem: den halb Menschen Stier – ein Chiasmus."
+        },
+        {
+          "label": "Bestimme die Aussage.",
+          "before": "Ingenium mala saepe movent",
+          "after": "",
+          "options": [
+            "Not erregt den Erfindungsgeist",
+            "Not macht dumm",
+            "Erfindungen bringen Not"
+          ],
+          "answer": "Not erregt den Erfindungsgeist",
+          "explanation": "mala (Nöte) sind Subjekt; das Ingenium wird bewegt."
+        },
+        {
+          "label": "Ordne das Ziel ein.",
+          "before": "Ipse deum volucrem detinuisse paro",
+          "after": "",
+          "options": [
+            "Ovid will Amor bändigen",
+            "Ovid will Daedalus helfen",
+            "Ovid flieht aus Kreta"
+          ],
+          "answer": "Ovid will Amor bändigen",
+          "explanation": "deum volucrem ist der geflügelte Gott Amor; detinuisse: festhalten."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-ovid-frauen",
+    "stage": "liebe",
+    "title": "Waffen für beide Seiten",
+    "skill": "Ovids Auftakt des dritten Buches lesen und zum Rollenverständnis Stellung nehmen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-19",
+      "L10-23",
+      "L10-25",
+      "L10-26",
+      "L10-29"
+    ],
+    "paragraphs": [
+      "Nach zwei Büchern für Männer beginnt Ovid das dritte Buch der Ars amatoria mit einem kriegerischen Bild: Arma dedi Danais in Amazonas – den griechischen Männern (Danaer) hat er Waffen gegen die Amazonen gegeben; die übrigen Waffen (arma supersunt) bekommt nun Penthesilea, die Königin der Amazonen, und ihre Scharen – also den Frauen. Ite in bella pares: Geht als Ebenbürtige in den Kampf.",
+      "Non erat armatis aequum concurrere nudas: Es war nicht recht, dass Unbewaffnete gegen Bewaffnete kämpften. Mit dieser Begründung rüstet Ovid auch die Frauen aus. sic etiam vobis vincere turpe, viri – so wäre es sogar für euch Männer schändlich zu siegen. alma Dione ist Venus; der Knabe, der um den ganzen Erdkreis fliegt (toto … orbe puer), ist Amor.",
+      "Der Lehrplan bleibt jedoch derselbe Lehrer: Nil nisi lascivi per me discuntur amores – durch mich wird nichts als die Kunst der (leidenschaftlichen) Liebe gelehrt; femina praecipiam quo sit amanda modo – ich werde lehren, auf welche Weise eine Frau liebenswert sein soll. amanda ist Gerundivum. Die Frauen werden als Ebenbürtige angeredet und zugleich zu Schülerinnen gemacht, die lernen sollen, wie man sie liebt."
+    ],
+    "material": "Arma dedi Danais in Amazonas; arma supersunt,\nquae tibi dem et turmae, Penthesilea, tuae.\nIte in bella pares; vincant, quibus alma Dione\nfaverit et toto qui volat orbe puer.\nNon erat armatis aequum concurrere nudas;\nsic etiam vobis vincere turpe, viri.\n[…]\nNil nisi lascivi per me discuntur amores;\nfemina praecipiam quo sit amanda modo.",
+    "materialLabel": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ars3",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Waffen für beide Seiten",
+      "caption": "Vergleiche die Waffen für die Männer mit denen für die Frauen und dem Lehrplan.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Bücher 1 und 2",
+          "badge": "Danais",
+          "detail": "Den Männern wurden bereits Waffen gegeben.",
+          "latin": "Arma dedi Danais"
+        },
+        {
+          "id": "part-2",
+          "label": "Buch 3",
+          "badge": "Penthesilea",
+          "detail": "Die übrigen Waffen bekommen die Frauen: Sie sollen als Ebenbürtige kämpfen.",
+          "latin": "Ite in bella pares"
+        },
+        {
+          "id": "part-3",
+          "label": "Lehrplan",
+          "badge": "amanda",
+          "detail": "Die Frau soll liebenswert sein – der Lehrer bleibt Ovid.",
+          "latin": "femina praecipiam quo sit amanda modo"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wem widmet Ovid das dritte Buch der Ars amatoria?",
+      "answer": "den Frauen, die wie die Männer bewaffnet werden sollen",
+      "wrong": [
+        "den Männern aus Buch 1",
+        "den Göttern"
+      ],
+      "explanation": "Arma dedi Danais … arma supersunt, quae tibi dem … Penthesilea: Nach den Waffen für die Griechen bekommt Penthesilea (die Frauen) die übrigen.",
+      "hint": "Vergleiche, wer arma bekommt: Danais (den Männern) und Penthesilea (den Frauen)."
+    },
+    "takeaway": "Gleichberechtigung in der Anrede ist nicht immer Gleichberechtigung im Lehrplan. Lies genau, wer was lernen soll.",
+    "practice": [
+      {
+        "prompt": "Welche Form ist amanda und was bedeutet sie?",
+        "answers": [
+          "Gerundivum: soll geliebt werden",
+          "Gerundivum",
+          "Gerundiv",
+          "Gerundivum (liebenswert)"
+        ],
+        "hint": "Verbaladjektiv von amare mit Notwendigkeit.",
+        "feedback": "femina … amanda modo: auf welche Weise eine Frau liebenswert sein soll."
+      },
+      {
+        "prompt": "Wie übersetzt du pares in Ite in bella pares?",
+        "answers": [
+          "als Gleiche",
+          "gleichwertig",
+          "ebenbürtig",
+          "Gleiche",
+          "gleich",
+          "als Ebenbürtige",
+          "ebenbürtig (Nominativ Plural)"
+        ],
+        "hint": "Es bezeichnet das Verhältnis, in dem Frauen und Männer in den Kampf gehen.",
+        "feedback": "pares: als Ebenbürtige – Nominativ Plural zu dem angeredeten ihr."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 5 und 6 sowie 27 und 28.",
+        "model": "Es war nicht recht, dass Unbewaffnete gegen Bewaffnete kämpften; so wäre es sogar für euch schändlich zu siegen, Männer. … Durch mich wird nichts als die Kunst der leidenschaftlichen Liebe gelehrt; ich werde lehren, auf welche Weise eine Frau liebenswert sein soll.",
+        "criteria": [
+          "nudas auf die Frauen bezogen.",
+          "vobis … viri als Anrede erkannt.",
+          "Gerundivum amanda als „liebenswert“ übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ovid rüstet die Frauen mit denselben Waffen aus wie zuvor die Männer – aber er bleibt ihr Lehrer und bestimmt, wie sie liebenswert sein sollen. Erörtere, ob das ein Fortschritt im Rollenverständnis ist oder eine männliche Perspektive bleibt. Beziehe pares und amanda modo ein und nimm Stellung.",
+        "model": "Ein Fortschritt ist, dass Frauen überhaupt als Adressatinnen ernst genommen und mit pares als Ebenbürtige angeredet werden; sie bekommen eigene Regeln, statt nur Objekt männlicher Kunst zu sein. Eine männliche Perspektive bleibt, weil der Lehrer bestimmt, was eine liebenswerte Frau ist (amanda modo), statt sie selbst sprechen zu lassen. Mein Urteil: Ovid öffnet die Tür, bleibt aber auf der Schwelle stehen – sein Spiel mit den Rollen regt zum Denken an, nimmt aber Frauen noch nicht als gleichberechtigte Partnerinnen ernst.",
+        "criteria": [
+          "Fortschritt und Grenze benannt.",
+          "pares und amanda modo als Belege.",
+          "Eigene Stellung mit Begründung."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Aufruf.",
+          "before": "Ite in bella pares",
+          "after": "",
+          "options": [
+            "Geht als Ebenbürtige in den Kampf",
+            "Geht allein nach Hause",
+            "Bleibt zu Hause"
+          ],
+          "answer": "Geht als Ebenbürtige in den Kampf",
+          "explanation": "Ite ist Imperativ; pares nennt die Frauen als gleichwertig."
+        },
+        {
+          "label": "Erkenne die Begründung.",
+          "before": "Non erat armatis aequum concurrere nudas",
+          "after": "",
+          "options": [
+            "Ungleich Bewaffnete sollen nicht gegeneinander kämpfen",
+            "Männer sollen nackt kämpfen",
+            "Frauen verlieren immer"
+          ],
+          "answer": "Ungleich Bewaffnete sollen nicht gegeneinander kämpfen",
+          "explanation": "armatis … nudas: Bewaffnete gegen Unbewaffnete."
+        },
+        {
+          "label": "Deute den Lehrplan.",
+          "before": "Nil nisi lascivi per me discuntur amores",
+          "after": "",
+          "options": [
+            "Ovid lehrt nur die Kunst der Liebe",
+            "Ovid lehrt Kriegskunst",
+            "Ovid verbietet die Liebe"
+          ],
+          "answer": "Ovid lehrt nur die Kunst der Liebe",
+          "explanation": "nil nisi: nichts als – die Kunst der Liebe."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-distichon",
+    "stage": "liebe",
+    "title": "Hexameter und Pentameter lesen",
+    "skill": "Ein elegisches Distichon gliedern, Elisionen erkennen und den Vortrag vorbereiten",
+    "bindings": [
+      "L10-19",
+      "L10-20",
+      "L10-21",
+      "L10-23"
+    ],
+    "paragraphs": [
+      "Ein elegisches Distichon besteht aus einem Hexameter und einem Pentameter. Der Hexameter hat sechs Füße; jeder Fuß ist ein Daktylus (— ◡ ◡) oder ein Spondeen (— —), der fünfte meist ein Daktylus, der letzte zweisilbig (— ×). Der Pentameter hat zwei Hälften: vor dem festen Einschnitt (‖) zwei Füße und eine lange Silbe, danach zwei Daktylen und eine Schlussilbe.",
+      "Eine Silbe ist von Natur lang (Diphthong oder langes Vokal, im Schema mit Makron gezeigt) oder durch Position lang, wenn auf ihren kurzen Vokal zwei Konsonanten folgen. Endet ein Wort auf Vokal oder -m und beginnt das nächste mit Vokal oder h, wird die Endsilbe elidiert: Sie zählt nicht mit. Das -ō der 1. Person Singular darf im Vers kurz sein.",
+      "In Catulls Pentameter passiert beides: Das -o von nescio ist gekürzt (nēs ci o), das -o von sentio wird vor et elidiert. Zum Vortrag: Halte lange Silben voll, sprich kurze leicht, mache nach amō und nach rī je eine kleine Pause und lasse excruciōr langsam enden."
+    ],
+    "material": "Odi et amo. quare id faciam, fortasse requiris.\nnescio, sed fieri sentio et excrucior.",
+    "materialLabel": "Catull, Carmina 85 · Original für den Vortrag",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Ovid, Ars amatoria 1,1–2 · Übungsdistichon",
+      "language": "la",
+      "text": "Siquis in hoc artem populo non novit amandi,\nhoc legat et lecto carmine doctus amet."
+    },
+    "sourceIds": [
+      "catull",
+      "ars1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "meter",
+      "title": "Das Distichon aus Catull 85",
+      "caption": "Lies die beiden Versschemata. Öffne anschließend die Anleitung zum Vortrag.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vers 1",
+          "badge": "Hexameter",
+          "detail": "Das i von odi und das e von quare sind elidiert. id, am und for sind durch folgende Konsonanten lang; Ō, mō, quā, tās und quī von Natur.",
+          "latin": "Ō d(i) et a | mō quār(e) | id fa ci | am for | tās se re | quī rīs | — ◡ ◡ | — — | — ◡ ◡ | — — | — ◡ ◡ | — ×."
+        },
+        {
+          "id": "part-2",
+          "label": "Vers 2",
+          "badge": "Pentameter",
+          "detail": "Das -o von nescio ist hier gekürzt, das -o von sentio vor et elidiert. sēd, rī, sēn und ēx sind lang, et und ci kurz.",
+          "latin": "nēs ci o | sed fi e | rī ‖ sēn ti (o) et | ēx cru ci | ōr | — ◡ ◡ | — ◡ ◡ | — | — ◡ ◡ | — ◡ ◡ | ×."
+        },
+        {
+          "id": "part-3",
+          "label": "Vortrag",
+          "badge": "Laut lesen",
+          "detail": "Lies das Distichon laut. Halte die langen Silben, pausiere nach amō und nach rī und betone das Schlusswort.",
+          "latin": "Odi et amo … et excrucior"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Aus wie vielen Füßen besteht ein daktylischer Hexameter?",
+      "answer": "aus sechs Füßen",
+      "wrong": [
+        "aus fünf Füßen",
+        "aus zwölf Füßen"
+      ],
+      "explanation": "Der Name sagt es: hexa- steht für sechs; der letzte Fuß hat zwei Silben.",
+      "hint": "Zähle die Gruppen zwischen den Trennstrichen im ersten Schema."
+    },
+    "takeaway": "Ein Distichon hat zwei verschiedene Verse. Längen, Elisionen und der feste Einschnitt helfen dir beim Vortrag.",
+    "practice": [
+      {
+        "prompt": "Wie heißt der Versfuß aus einer langen und zwei kurzen Silben?",
+        "answers": [
+          "Daktylus",
+          "Daktylos"
+        ],
+        "hint": "Sein Name stammt von griechisch daktylos, Finger: ein langer und zwei kurze Knochen.",
+        "feedback": "Daktylus: — ◡ ◡."
+      },
+      {
+        "prompt": "Wo liegt der feste Einschnitt des Pentameters? Nenne das lateinische Wort davor.",
+        "answers": [
+          "rī",
+          "ri",
+          "fieri",
+          "fiĕri"
+        ],
+        "hint": "Das Zeichen ‖ zeigt den Einschnitt an.",
+        "feedback": "Nach rī (aus fieri) endet die erste Hälfte."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Der Hexameter von ars 1,1 ist geteilt: Sī quis in | hōc ar | tem po pu | lō nōn | nō vit a | man dī. Begründe für quis, in, ar und nō die Länge oder Kürze. Lies den Vers anschließend laut.",
+        "model": "quis ist kurz: Sein i ist kurz, und das s steht vor Vokal. in ist kurz, weil die Präposition in ein kurzes i hat. ar ist durch Position lang, weil auf den kurzen Vokal r und t folgen. nō in novit ist von Natur lang, weil novit das Perfekt von noscere mit Präsensbedeutung ist. Beim lauten Lesen betone ich die Längen und lasse die Kürzen leicht klingen.",
+        "criteria": [
+          "quis und in richtig begründet.",
+          "Positionslänge ar erkannt.",
+          "nō in novit als natürlich lang erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Skandiere den Pentameter ars 1,2 (hoc legat et lecto carmine doctus amet) selbst: Teile die Füße, bestimme die Quantitäten und trage das Distichon 1,1–2 laut vor. Vergleiche mit Catulls Pentameter: Wo liegt der Einschnitt?",
+        "model": "hōc lĕ găt | et lēc | tō ‖ car mĭ nĕ | doc tŭs ă | mĕt. Die Makren zeigen metrische Längen. hōc (c + l), et (t + l), lēc (c + t), car (r + m) und doc (c + t) sind durch Position lang; tō ist von Natur lang. lĕ, găt, mĭ, nĕ, tŭs und ă sind kurz. Der Einschnitt liegt nach tō: Er trennt die Wörtergruppe lecto carmine. In Catulls Vers liegt er nach rī, also zwischen fieri und sentio. Der feste Einschnitt fällt also nicht immer mit einer Satzgrenze zusammen.",
+        "criteria": [
+          "Fünf Füße und Einschnitt richtig geteilt.",
+          "Quantitäten begründet.",
+          "Vortrag ausgeführt und Einschnitt verglichen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den Fuß.",
+          "before": "— ◡ ◡",
+          "after": "",
+          "options": [
+            "Daktylus",
+            "Spondeus",
+            "Jambus"
+          ],
+          "answer": "Daktylus",
+          "explanation": "Eine Länge, zwei Kürzen."
+        },
+        {
+          "label": "Erkenne die Elision.",
+          "before": "Odi et",
+          "after": "",
+          "options": [
+            "Das i von odi fällt weg",
+            "Das et fällt weg",
+            "Nichts fällt weg"
+          ],
+          "answer": "Das i von odi fällt weg",
+          "explanation": "odi endet auf Vokal, et beginnt mit Vokal: Das i wird elidiert."
+        },
+        {
+          "label": "Finde den Spondeen.",
+          "before": "mō quār(e)",
+          "after": "",
+          "options": [
+            "Spondeus: zwei lange Silben",
+            "Daktylus: eine lange, zwei kurze",
+            "Endsilbe"
+          ],
+          "answer": "Spondeus: zwei lange Silben",
+          "explanation": "mō und quār sind beide lang."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-liebe-rezeption",
+    "stage": "liebe",
+    "title": "Wirkung über Jahrhunderte",
+    "skill": "Ovids Exil und ein Gemälde von 1862 als Wirkungsgeschichte der Liebesdichtung lesen",
+    "bindings": [
+      "L10-17",
+      "L10-18",
+      "L10-23",
+      "L10-24",
+      "L10-27",
+      "L10-46"
+    ],
+    "paragraphs": [
+      "Ovid wurde 43 v. Chr. in Sulmo geboren und 8 n. Chr. von Kaiser Augustus nach Tomis am Schwarzen Meer verbannt. Dort schrieb er die Tristia, „Trauergedichte“. An einer Stelle nennt er zwei Gründe seines Unglücks: duo crimina, carmen et error – ein Gedicht und ein Irrtum. Das Gedicht wird meist mit der Ars amatoria gleichgesetzt; den Irrtum verschweigt er: alterius facti culpa silenda mihi, über die Schuld an der anderen Tat muss ich schweigen.",
+      "Catulls Liebesgedichte und Ovids Ars amatoria wurden über Jahrhunderte gelesen; das Exil aber machte Ovid für spätere Zeiten zur Symbolfigur des verfolgten Dichters. Eugène Delacroix malte das Motiv „Ovid bei den Skythen“ zweimal, 1859 und 1862. Das Bild von 1862 zeigt den Dichter in einem blauen Mantel am Boden sitzend, während andere Menschen stehen und hocken und rechts ein dunkles Pferd wartet: der zarte Dichter unter vermeintlich wilden Völkern – so sah das 19. Jahrhundert den Verbannten.",
+      "Die römische Liebesdichtung steht zwischen zwei griechischen Vorbildern: Sappho (um 600 v. Chr.) lieferte Catull das Vorbild für c. 51, Kallimachos aus Kyrene (um 310–240 v. Chr.) galt als Meister der feinen, gelehrten Kleindichtung, an dem Catull und die nachfolgende römische Dichtung sich orientierten. Vergil (70–19 v. Chr.) und Ovid führen diese Tradition fort. Das Zeitgerüst hilft, jede Dichtung an ihrem Ort zu sehen."
+    ],
+    "material": "Perdiderint cum me duo crimina, carmen et error,\nalterius facti culpa silenda mihi:",
+    "materialLabel": "Ovid, Tristia 2,207–208 · Original",
+    "materialLanguage": "la",
+    "art": "delacroix-ovid",
+    "sourceIds": [
+      "trist2",
+      "delacroix",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Von Sappho bis Delacroix",
+      "caption": "Drei Stationen der Wirkungsgeschichte.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "um 600 v. Chr.",
+          "badge": "Sappho",
+          "detail": "Catull übernimmt in c. 51 eine Szene der Dichterin von Lesbos."
+        },
+        {
+          "id": "part-2",
+          "label": "um die Zeitenwende",
+          "badge": "Ovid",
+          "detail": "Die Ars amatoria entsteht in drei Büchern; 8 n. Chr. folgt die Verbannung.",
+          "latin": "carmen et error"
+        },
+        {
+          "id": "part-3",
+          "label": "1862 n. Chr.",
+          "badge": "Delacroix",
+          "detail": "Der Maler zeigt Ovid in der Verbannung am Schwarzen Meer."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche zwei Ursachen seines Exils nennt Ovid?",
+      "answer": "ein Gedicht und ein Irrtum (carmen et error)",
+      "wrong": [
+        "eine Krankheit und ein Unfall",
+        "eine Schlacht und ein Verrat"
+      ],
+      "explanation": "duo crimina, carmen et error: zwei Anklagepunkte.",
+      "hint": "Lies den ersten Vers: Auf duo crimina folgen zwei Substantive."
+    },
+    "takeaway": "Wirkungsgeschichte fragt, wie spätere Zeiten einen Dichter sahen. Prüfe, ob ein Zeugnis Beleg oder Vorstellung ist.",
+    "practice": [
+      {
+        "prompt": "Bestimme die Form von silenda.",
+        "answers": [
+          "Gerundivum",
+          "Gerundiv",
+          "Gerundivum (Notwendigkeit)"
+        ],
+        "hint": "Verbaladjektiv mit Notwendigkeit.",
+        "feedback": "silenda ist Gerundiv: culpa silenda mihi = die für mich zu verschweigende Schuld."
+      },
+      {
+        "prompt": "Welches Wort bezeichnet die „Schuld“ im zweiten Vers?",
+        "answers": [
+          "culpa"
+        ],
+        "hint": "Es folgt auf alterius facti.",
+        "feedback": "alterius facti culpa: die Schuld an der anderen Tat."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die beiden Verse (Perdiderint … silenda mihi).",
+        "model": "Wenn mich zwei Vergehen zugrunde gerichtet haben, ein Gedicht und ein Irrtum, so muss die Schuld an der einen Tat für mich verschwiegen werden.",
+        "criteria": [
+          "duo crimina mit carmen et error verbunden.",
+          "alterius facti auf culpa bezogen.",
+          "Gerundivum silenda als Notwendigkeit wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche das Gemälde mit Ovids Vers: Was sieht der Betrachter (Landschaft, Menschen, Haltung des Dichters), was nennt der Vers? Erörtere, warum das Exil Dichter und Maler bis ins 19. Jahrhundert beschäftigte, und prüfe, ob das Bild eine Quelle hat oder eine Vorstellung.",
+        "model": "Das Bild zeigt eine hügelige Landschaft mit Wasser, Menschen, die stehen und hocken, ein dunkles Pferd und den Dichter in blauem Mantel am Boden – zurückgezogen, ohne Aufgabe. Der Vers nennt nur zwei Ursachen und verschweigt die eine. Das Exil beschäftigt, weil es den geliebten Dichter am fernen Rand der Welt zeigt, unter Menschen, die ihn nicht kennen. Das Bild ist eine Vorstellung des 19. Jahrhunderts: Wie Ovid in Tomis lebte, wissen wir nur aus seinen Gedichten, nicht aus Bildern.",
+        "criteria": [
+          "Beobachtung und Deutung getrennt.",
+          "Frage nach Beleg und Vorstellung beantwortet.",
+          "Vergleich mit carmen et error."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Wendung.",
+          "before": "carmen et error",
+          "after": "",
+          "options": [
+            "ein Gedicht und ein Irrtum",
+            "ein Lied und ein Tanz",
+            "ein Buch und ein Brief"
+          ],
+          "answer": "ein Gedicht und ein Irrtum",
+          "explanation": "carmen ist hier ein Gedicht; error ein Irren, ein Fehltritt."
+        },
+        {
+          "label": "Bestimme den Genitiv.",
+          "before": "alterius facti",
+          "after": "",
+          "options": [
+            "der anderen Tat",
+            "des anderen Gedichts",
+            "der anderen Person"
+          ],
+          "answer": "der anderen Tat",
+          "explanation": "facti gehört zu culpa: die Schuld der anderen Tat."
+        },
+        {
+          "label": "Ordne das Bild ein.",
+          "before": "Ovide chez les Scythes",
+          "after": "",
+          "options": [
+            "Gemälde von 1862: Ovid in der Verbannung",
+            "Zeichnung von Ovids Geburtshaus",
+            "Porträt von Augustus"
+          ],
+          "answer": "Gemälde von 1862: Ovid in der Verbannung",
+          "explanation": "Delacroix stellt den verbannten Dichter unter fremden Menschen dar."
+        }
+      ]
+    }
+  }
+]

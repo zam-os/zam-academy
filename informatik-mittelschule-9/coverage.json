@@ -1,0 +1,340 @@
+{
+  "curriculum": {
+    "R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/informatik/regelklasse",
+    "M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/informatik/mittlere-reife-klasse"
+  },
+  "checked": "2026-12-03",
+  "curriculum_sha256": {
+    "R": "ecd2859f3d79087c2fe7b3f21279961c4be78919c5d9ed5051acef0d8a7ee8ac",
+    "M": "b08beb24a58fd394fe86ae4704117bf3481a2cd8849e00abfc0d1e0cfdf24f0f"
+  },
+  "school_type": "mittelschule",
+  "grade": 9,
+  "subject": "informatik",
+  "hours": {
+    "R": {
+      "1": null,
+      "2": null,
+      "3": null
+    },
+    "M": {
+      "1": null,
+      "2": null,
+      "3": null
+    }
+  },
+  "note": "Neither published Fachlehrplan specifies hours for these Lernbereiche.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 1,
+      "competence": "stellen angeleitet lokale Netzwerke unter Berücksichtigung gängiger Netzwerkkomponenten bildlich dar.",
+      "lessons": [
+        "ms9-lokales-netzwerk",
+        "ms9-ip-adressen"
+      ],
+      "status": "implemented",
+      "evidence": "The interactive network topology workshop lets learners configure and verify local networks with Router, Switch, Accesspoint and endpoints as live SVG diagrams; the IP workshop shows addressing inside the LAN."
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 2,
+      "competence": "bilden die Verbindung lokaler Netzwerke zum Internet mit einem Simulationsprogramm ab, um zu erkennen, dass es nur eine vermeintliche Anonymität in einem Netzwerk gibt.",
+      "lessons": [
+        "ms9-ip-adressen",
+        "ms9-vermeintliche-anonymitaet"
+      ],
+      "status": "implemented",
+      "evidence": "The IP simulator and trace simulator connect a local LAN via a router to external internet servers, displaying private vs. public IP addresses, provider assignment and server log entries even in incognito mode or with a pseudonym."
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 3,
+      "competence": "beschreiben angeleitet die Prozesse von der Eingabe einer URL bis zur Anzeige einer Web-Seite, um das grundlegende Funktionsprinzip des Internets wiederzugeben.",
+      "lessons": [
+        "ms9-url-dns-http-https"
+      ],
+      "status": "implemented",
+      "evidence": "The step-by-step web flow workshop traces URL parsing, DNS name resolution, HTTP-Request/HTTP-Response and HTTPS encryption plus server authentication with an optional WLAN eavesdropper."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 1,
+      "competence": "wenden angeleitet vordefinierte Funktionen eines Tabellenkalkulationsprogramms sowie mathematische Verknüpfungen der Zellen an, um Berechnungen durchzuführen (z. B. Prozentrechnung, relative Häufigkeit, geometrische Berechnungen).",
+      "lessons": [
+        "ms9-tabellen-funktionen",
+        "ms9-prozent-haeufigkeit-geometrie",
+        "ms9-wenn-funktion"
+      ],
+      "status": "supported",
+      "evidence": "Interactive spreadsheet workshops and formula exercises practise SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL and WENN with cell references across percentages, relative frequencies and geometry. Multi-sheet work in a desktop spreadsheet application stays in class."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 2,
+      "competence": "stellen Daten in Schaubildern dar. Dabei wählen sie passend zu den darzustellenden Daten einen geeigneten Diagrammtyp aus.",
+      "lessons": [
+        "ms9-diagramme-waehlen"
+      ],
+      "status": "supported",
+      "evidence": "The live chart workshop renders datasets proportionally as Säulen-, Balken-, Streifen-, Kreis- and Liniendiagramme, evaluates chart suitability and checks angle and strip calculations. Formatting charts in an external spreadsheet suite stays in class."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 1,
+      "competence": "erstellen in einer geeigneten Entwicklungsumgebung Objekte und verändern diese mit algorithmischen Bausteinen, um die objektorientierte Arbeitsweise anzuwenden.",
+      "lessons": [
+        "ms9-objekte-bausteine",
+        "ms9-variablen-ein-ausgabe"
+      ],
+      "status": "implemented",
+      "evidence": "The 2D object arena and structogram workshop instantiates a drone object and manipulates its attributes via methods, sequences, branches, loops, nesting and typed variables."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 2,
+      "competence": "verwenden einfache Entwicklungsumgebungen, um weitgehend selbständig Anwendungen zur Ein- und Ausgabe von Daten – auch in Projektform – zu implementieren (z. B. selbstgestaltetes Spiel). Dabei verwenden sie Teilmethoden zur weiteren Strukturierung des Ablaufs und optimieren ihre implementierten Anwendungen.",
+      "lessons": [
+        "ms9-variablen-ein-ausgabe",
+        "ms9-teilmethoden-strukturieren",
+        "ms9-spiel-testen-optimieren"
+      ],
+      "status": "supported",
+      "evidence": "Learners operate an interactive I/O number-guessing lab, trace submethod decomposition vs. monolithic code and fix boundary, input-validation and reset bugs in a mini-game test bench. Building a full open-ended game project from scratch in a desktop IDE stays in class."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 1,
+      "competence": "stellen lokale Netzwerke unter Berücksichtigung gängiger Netzwerkkomponenten bildlich dar.",
+      "lessons": [
+        "ms9-lokales-netzwerk",
+        "ms9-ip-adressen"
+      ],
+      "status": "implemented",
+      "evidence": "The interactive network topology workshop lets learners configure and verify local networks with Router, Switch, Accesspoint and endpoints as live SVG diagrams; Level 2 transfer tasks require independent topology diagnosis."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 2,
+      "competence": "bilden die Verbindung lokaler Netzwerke zum Internet mit einem Simulationsprogramm ab, um zu erkennen, dass es nur eine vermeintliche Anonymität in einem Netzwerk gibt.",
+      "lessons": [
+        "ms9-ip-adressen",
+        "ms9-vermeintliche-anonymitaet"
+      ],
+      "status": "implemented",
+      "evidence": "The IP simulator and trace simulator connect a local LAN via a router to external internet servers, displaying private vs. public IP addresses, provider assignment and server log entries even in incognito mode or with a pseudonym."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 3,
+      "competence": "beschreiben weitgehend selbständig die Prozesse von der Eingabe einer URL bis zur Anzeige einer Web-Seite, um das grundlegende Funktionsprinzip des Internets wiederzugeben.",
+      "lessons": [
+        "ms9-url-dns-http-https"
+      ],
+      "status": "implemented",
+      "evidence": "The step-by-step web flow workshop traces URL parsing, DNS name resolution, HTTP-Request/HTTP-Response and HTTPS encryption plus authentication; Level 2 tasks ask learners to reconstruct and diagnose the process without hints."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 1,
+      "competence": "wenden weitgehend selbständig vordefinierte Funktionen eines Tabellenkalkulationsprogramms sowie mathematische Verknüpfungen der Zellen an, um Berechnungen durchzuführen (z. B. Prozentrechnung, relative Häufigkeit, geometrische Berechnungen).",
+      "lessons": [
+        "ms9-tabellen-funktionen",
+        "ms9-prozent-haeufigkeit-geometrie",
+        "ms9-wenn-funktion"
+      ],
+      "status": "supported",
+      "evidence": "Interactive spreadsheet workshops and Level 2 transfer tasks require independent formula construction with SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL and WENN across percentages, relative frequencies and geometry. Desktop spreadsheet work stays in class."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 2,
+      "competence": "stellen Daten in Schaubildern dar. Dabei wählen sie passend zu den darzustellenden Daten einen geeigneten Diagrammtyp aus.",
+      "lessons": [
+        "ms9-diagramme-waehlen"
+      ],
+      "status": "supported",
+      "evidence": "The live chart workshop renders datasets proportionally as Säulen-, Balken-, Streifen-, Linien- (explicitly required in M9) and Kreisdiagramme and tests chart selection and angle/strip calculations. External spreadsheet export stays in class."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 1,
+      "competence": "erstellen in einer geeigneten Entwicklungsumgebung Objekte und verändern diese mit algorithmischen Bausteinen, um die objektorientierte Arbeitsweise anzuwenden.",
+      "lessons": [
+        "ms9-objekte-bausteine",
+        "ms9-variablen-ein-ausgabe"
+      ],
+      "status": "implemented",
+      "evidence": "The 2D object arena and structogram workshop instantiates a drone object and manipulates its attributes via methods, sequences, branches, loops, nesting and typed variables."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 2,
+      "competence": "verwenden einfache Entwicklungsumgebungen, um selbständig Anwendungen zur Ein- und Ausgabe von Daten – auch in Projektform – zu implementieren (z. B. selbstgestaltetes Spiel). Dabei verwenden sie Teilmethoden zur weiteren Strukturierung des Ablaufs und optimieren ihre implementierten Anwendungen.",
+      "lessons": [
+        "ms9-variablen-ein-ausgabe",
+        "ms9-teilmethoden-strukturieren",
+        "ms9-spiel-testen-optimieren"
+      ],
+      "status": "supported",
+      "evidence": "Learners operate an interactive I/O number-guessing lab, trace submethod decomposition vs. monolithic code and fix boundary, input-validation and reset bugs in a mini-game test bench. Independent full-project implementation in a desktop IDE stays in class."
+    }
+  ],
+  "contents": [
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 1,
+      "content": "Netzwerkkomponenten (z. B. Router, Accesspoint, Switch)",
+      "lessons": [
+        "ms9-lokales-netzwerk",
+        "ms9-vermeintliche-anonymitaet"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 2,
+      "content": "IP‑Adresse (ohne Subnetz)",
+      "lessons": [
+        "ms9-ip-adressen",
+        "ms9-vermeintliche-anonymitaet"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 3,
+      "content": "Kommunikation über Browser, Protokolle HTTP (HTTP-Request/HTTP-Response) und HTTPS (Sicherheit durch Verschlüsselung und Authentifizierung), Namensauflösung (DNS)",
+      "lessons": [
+        "ms9-url-dns-http-https"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 1,
+      "content": "Funktionen (z. B. Summe, Produkt, Quotient, Runden, Wurzel, Wenn), mathematische Verknüpfungen von Zellen",
+      "lessons": [
+        "ms9-tabellen-funktionen",
+        "ms9-prozent-haeufigkeit-geometrie",
+        "ms9-wenn-funktion"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 2,
+      "content": "Diagrammtypen (z. B. Säulen-, Balken-, Streifen- und Kreisdiagramm)",
+      "lessons": [
+        "ms9-diagramme-waehlen"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 1,
+      "content": "algorithmische Strukturen (z. B. Methoden, Anweisung, Sequenz, Bedingung, Alternative, Wiederholung sowie deren Schachtelung)",
+      "lessons": [
+        "ms9-objekte-bausteine",
+        "ms9-teilmethoden-strukturieren",
+        "ms9-spiel-testen-optimieren"
+      ]
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 2,
+      "content": "Variablenkonzept (z. B. Bezeichner, Datentypen, Wertzuweisung)",
+      "lessons": [
+        "ms9-variablen-ein-ausgabe",
+        "ms9-spiel-testen-optimieren"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 1,
+      "content": "Netzwerkkomponenten (z. B. Router, Accesspoint, Switch)",
+      "lessons": [
+        "ms9-lokales-netzwerk",
+        "ms9-vermeintliche-anonymitaet"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 2,
+      "content": "IP‑Adresse (ohne Subnetz)",
+      "lessons": [
+        "ms9-ip-adressen",
+        "ms9-vermeintliche-anonymitaet"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 3,
+      "content": "Kommunikation über Browser, Protokolle HTTP (HTTP-Request/HTTP-Response) und HTTPS (Sicherheit durch Verschlüsselung und Authentifizierung), Namensauflösung (DNS)",
+      "lessons": [
+        "ms9-url-dns-http-https"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 1,
+      "content": "Funktionen (z. B. Summe, Produkt, Quotient, Runden, Wurzel, Wenn), mathematische Verknüpfungen von Zellen",
+      "lessons": [
+        "ms9-tabellen-funktionen",
+        "ms9-prozent-haeufigkeit-geometrie",
+        "ms9-wenn-funktion"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 2,
+      "content": "Diagrammtypen (z. B. Säulen-, Balken-, Streifen-, Linien- und Kreisdiagramm)",
+      "lessons": [
+        "ms9-diagramme-waehlen"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 1,
+      "content": "algorithmische Strukturen (z. B. Methoden, Anweisung, Sequenz, Bedingung, Alternative, Wiederholung sowie deren Schachtelung)",
+      "lessons": [
+        "ms9-objekte-bausteine",
+        "ms9-teilmethoden-strukturieren",
+        "ms9-spiel-testen-optimieren"
+      ]
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 2,
+      "content": "Variablenkonzept (z. B. Bezeichner, Datentypen, Wertzuweisung)",
+      "lessons": [
+        "ms9-variablen-ein-ausgabe",
+        "ms9-spiel-testen-optimieren"
+      ]
+    }
+  ]
+}

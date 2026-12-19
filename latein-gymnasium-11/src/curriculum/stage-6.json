@@ -1,0 +1,582 @@
+[
+  {
+    "id": "l11-methode-kursorisch",
+    "stage": "methode",
+    "title": "Kursorisch lesen und Texte erschließen",
+    "skill": "Inhalte längerer Originaltexte über W-Fragen und kursorisches Lesen rasch erfassen und Texterschließungsmethoden anwenden",
+    "bindings": [
+      "L11-43",
+      "L11-46",
+      "L11-48"
+    ],
+    "paragraphs": [
+      "Nicht jeder Text muss sofort Wort für Wort auskonstruiert werden. Beim kursorischen Lesen (Quer- und Überblickslesen) verschaffst du dir in zwei Minuten Klarheit über Thema, Akteure, Ort, Zeitpunkt und Grundhaltung, indem du den Originaltext gezielt nach Signalwörtern (Eigennamen, Ortsangaben, Negationen, Zeitangaben, Gefühls- oder Wertwörtern) durchkämmst.",
+      "Gerade bei Reden Ciceros oder längeren Erzählungen Ovids hilft dieser Ersteindruck doppelt: Du erkennst die Gliederung des Abschnitts (z. B. These – Begründung – Appell) und übersetzt im zweiten Durchgang schwierige Stellen zielsicher, weil der Gesamtzusammenhang schon steht."
+    ],
+    "material": "Quis est enim, qui hoc non intellegat, nisi Caesar exercitum paravisset, non sine exitio nostro futurum Antoni reditum fuisse? Ita enim se recipiebat ardens odio vestri, cruentus sanguine civium Romanorum, quos Suessae, quos Brundisi occiderat, ut nihil nisi de pernicie populi Romani cogitaret. Quod autem praesidium erat salutis libertatisque vestrae, si C. Caesaris fortissimorum sui patris militum exercitus non fuisset?",
+    "materialLabel": "Cicero, Philippica 4,4 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Kontextsignal im Folgeabschnitt (Cicero, Philippica 4,5) · Original",
+      "language": "la",
+      "text": "legio Martia, quae mihi videtur divinitus ab eo deo traxisse nomen, a quo populum Romanum generatum accepimus, non ipsa suis decretis prius quam senatus hostem iudicavit Antonium?"
+    },
+    "sourceIds": [
+      "phil4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Dreischritt der kursorischen Texterschließung",
+      "caption": "Vom raschen Scannen nach W-Fragen zur präzisen Detailarbeit.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "1. Personen & Orte scannen",
+          "badge": "Wer? Wo?",
+          "detail": "Eigennamen und Orte (Caesar, Antonius, Suessa, Brundisium, legio Martia) umreißen sofort das Handlungsfeld."
+        },
+        {
+          "id": "part-2",
+          "label": "2. Leitbegriffe & Wertung",
+          "badge": "Was? Wie?",
+          "detail": "Polaritäten (exitium / pernicies / cruentus gegen salus / libertas / praesidium) zeigen Ciceros Schwarz-Weiß-Argumentation."
+        },
+        {
+          "id": "part-3",
+          "label": "3. Gliederung & Detailprüfung",
+          "badge": "Frage → Beleg → Folgerung",
+          "detail": "Nach rhetorischer Frage (Quis non intellegat?) folgt der historische Beleg (Suessa/Brundisium), dann das Fazit über den Schutz durch C. Caesar."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Kernaussage lässt sich aus Phil. 4,4 allein schon durch kursorisches Erfassen der Schlüsselwörter ableiten?",
+      "answer": "Nur das Heer des jungen C. Caesar (Octavian) hat Rom vor der blutigen Rache des aus Brundisium anrückenden Antonius bewahrt.",
+      "wrong": [
+        "Antonius und Caesar haben in Brundisium gemeinsam einen Friedensvertrag unterzeichnet.",
+        "Die Bevölkerung von Suessa hat gegen den Senat die Waffen erhoben."
+      ],
+      "explanation": "Die Signalwörter Caesar exercitum paravisset + Antoni reditum + odio/sanguine/pernicie gegen praesidium salutis libertatisque ergeben den Gesamtsinn sofort.",
+      "hint": "Verbinde die Ortsnamen Suessae, Brundisi und die zwei Gegensätze exitio/pernicie gegen salutis libertatisque."
+    },
+    "takeaway": "Kursorisches Lesen über W-Fragen, Eigennamen und Wortfelder sichert zuerst das Textverständnis im Großen – danach gelingt die genaue Konstruktion deutlich schneller.",
+    "practice": [
+      {
+        "prompt": "Welche beiden italienischen Städte nennt Cicero in Phil. 4,4 als Schauplätze von Bluttaten des Antonius?",
+        "answers": [
+          "Suessa und Brundisium",
+          "Suessae, Brundisi",
+          "Suessa, Brundisium"
+        ],
+        "hint": "Schau im Relativsatz quos …, quos … occiderat.",
+        "feedback": "In Suessa und Brundisium ließ Antonius Ende 44 v. Chr. aufständische Soldaten hinrichten."
+      },
+      {
+        "prompt": "Welches zweigliedrige Rettungspaar steht in der Abschlussfrage von Phil. 4,4 neben praesidium („Schutz“)?",
+        "answers": [
+          "salutis libertatisque",
+          "salus et libertas",
+          "Rettung und Freiheit"
+        ],
+        "hint": "Suche hinter Quod autem praesidium erat.",
+        "feedback": "salutis libertatisque („eurer Rettung und Freiheit“) fasst das Ziel von Ciceros gesamtem Kampf gegen Antonius zusammen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Wende die W-Fragen-Methode auf Phil. 4,4 an (Wer? Wo? Was drohte? Wer schützte?) und übersetze anschließend den ganzen Abschnitt präzise.",
+        "model": "Kursorische W-Fragen: Wer handelt? Der junge C. Caesar (Octavian) mit den Veteranen seines Adoptivvaters gegen M. Antonius. Wo geschah Gewalt? In Suessa und Brundisium. Was drohte? Untergang (exitium, pernicies) durch den hasserfüllten Antonius. Wer schützte? Caesars Heer (praesidium salutis libertatisque).\nÜbersetzung: Denn wer gäbe es, der nicht einsähe, dass die Rückkehr des Antonius nicht ohne unseren Untergang erfolgt wäre, wenn Caesar kein Heer aufgestellt hätte? So sehr nämlich zog er sich zurück, brennend vor Hass auf euch und befleckt vom Blut römischer Bürger, die er in Suessa und in Brundisium hatte töten lassen, dass er an nichts anderes dachte als an das Verderben des römischen Volkes. Welchen Schutz aber gäbe es für eure Rettung und Freiheit, wenn das Heer des C. Caesar aus den tapfersten Soldaten seines Vaters nicht dagewesen wäre?",
+        "criteria": [
+          "Kursorische Voranalyse anhand konkreter Textsignale stichhaltig durchgeführt.",
+          "Irreale Bedingungsgefüge und AcI (futurum … fuisse) treffend wiedergegeben.",
+          "Partizipialkonstruktion (ardens odio, cruentus sanguine) und Konsekutivsatz (ita …, ut …) sauber gelöst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Entwirf für eine unbekannte Dichtungspassage aus Ovids Metamorphosen ein eigenes 4-Schritte-Rezept zur literarischen Vorerschließung (Textsorte, Erzählrahmen, Konnektoren, Isotopieketten) und zeige kurz, wo sich das Vorgehen von einer politischen Rede unterscheidet.",
+        "model": "Rezept für Ovid: 1. Rahmen bestimmen (Wer erzählt gerade – Hauptdichter oder Binnenerzähler? Welcher Mythos?). 2. Versmaß und Einschnitte (Zäsur, Enjambement, Namens-Signale) nutzen, um Sinneinheiten über das Versende hinweg zu erkennen. 3. Verwandlungs- oder Sinnesverben sowie Isotopieketten (z. B. Wasser, Feuer, Flügel) herausheben. 4. Redepassagen von Erzählung trennen (Anführungszeichen, inquit/ait). Unterschied zu Cicero: Bei einer politischen Rede steuern logische Argumentationsmarker (enim, igitur, si/nisi, rhetorische Fragen) den Überblick, im Epos dagegen zeitliche Umbrüche (interea, postquam, dum) und Bildmotive.",
+        "criteria": [
+          "Konkret anwendbare Erschließungsmethode für epische Dichtung formuliert.",
+          "Typische Sprachmerkmale (Vers/Enjambement, Bildfelder, Erzähltempus) berücksichtigt.",
+          "Unterschiede zwischen Rhetorik (Cicero) und Epik (Ovid) trennscharf herausgearbeitet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Finde das Gegengewicht zum Drohszenario (exitium / pernicies).",
+          "before": "Phil. 4,4 · W-Fragen-Scan",
+          "after": "Positives Wortfeld",
+          "options": [
+            "odio und sanguine",
+            "praesidium salutis libertatisque",
+            "redire und occidere"
+          ],
+          "answer": "praesidium salutis libertatisque",
+          "explanation": "Cicero setzt dem Vernichtungsplan sofort Rettung und Freiheit entgegen."
+        },
+        {
+          "label": "Ordne die rhetorische Frage im ersten Satz ein.",
+          "before": "Quis est enim, qui hoc non intellegat …",
+          "after": "Wirkung auf das Publikum",
+          "options": [
+            "Zwingt zur Zustimmung (niemand kann es leugnen)",
+            "Bittet um ruhige Abstimmung über Steuersätze",
+            "Stellt die Existenz Octavians in Frage"
+          ],
+          "answer": "Zwingt zur Zustimmung (niemand kann es leugnen)",
+          "explanation": "Quis est qui non … + Konjunktiv ist ein typischer Zustimmungsappell vor der Volksversammlung."
+        },
+        {
+          "label": "Bestimme die Rolle von Philippica 4,5 im Fortgang.",
+          "before": "legio Martia … hostem iudicavit Antonium",
+          "after": "Argumentationsschritt",
+          "options": [
+            "Übergang zur privaten Biografie Ciceros",
+            "Weiterer Beleg: Sogar eine Legion handelt vor dem Senat",
+            "Widerruf der Vorwürfe gegen Antonius"
+          ],
+          "answer": "Weiterer Beleg: Sogar eine Legion handelt vor dem Senat",
+          "explanation": "Nach Caesar führt Cicero die Marslegion als selbstständige Zeugin gegen Antonius an."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-methode-woerterbuch",
+    "stage": "methode",
+    "title": "Wörterbuch, Grammatik und Wissenssicherung",
+    "skill": "Schulwörterbuch und Grammatik sicher nutzen, Online-Wörterbücher kritisch prüfen und Grundwissen dauerhaft sichern",
+    "bindings": [
+      "L11-37",
+      "L11-40",
+      "L11-44",
+      "L11-50"
+    ],
+    "paragraphs": [
+      "Ein lateinisch-deutsches Schulwörterbuch gibt nicht einfach „die“ Übersetzung vor, sondern ordnet die Bedeutungen nach Kasusrektion, Konstruktion und Stilebene (z. B. propius mit Akkusativ, niti mit Ablativ, exercere im Sinne von „in Atem halten / beschäftigen“).",
+      "Online-Wörterbücher liefern zwar blitzschnell Wortformen, verleiten aber oft zu mechanischem Klicken: Sie werfen bei Homonymen (etwa copia „Fülle“ im Singular vs. copiae „Truppen“ im Plural) oder verwechselbaren Stämmen (vitium vs. vita, nitere vs. niti) unpassende Treffer ganz nach oben. Wer parallel die Systemgrammatik nutzt und schwierige Konstruktionen regelmäßig in eigenen Merkkarten oder im Bereich Nachschlagen sichert, bleibt vom Zufallstreffer unabhängig."
+    ],
+    "material": "Sed primo magis ambitio quam avaritia animos hominum exercebat, quod tamen vitium propius virtutem erat. Nam gloriam, honorem, imperium bonus et ignavus aeque sibi exoptant; sed ille vera via nititur, huic quia bonae artes desunt, dolis atque fallaciis contendit. Avaritia pecuniae studium habet, quam nemo sapiens concupivit: ea quasi venenis malis inbuta corpus animumque virilem effeminat, semper infinita, insatiabilis est, neque copia neque inopia minuitur.",
+    "materialLabel": "Sallust, Bellum Catilinae 11,1–3 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Kritischer Werkzeugkasten: Wörterbuch & Wissensordnung",
+      "caption": "Vom grammatischen Befund über die kritische Lexikonwahl zur dauerhaften Sicherung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "1. Form & Kasus klären",
+          "badge": "Stamm & Rektion",
+          "detail": "Vor dem Nachschlagen Stamm und Endung bestimmen (nititur ← Deponens nitor, nixus sum; propius + Akk. virtutem → Grammatik prüfen!)."
+        },
+        {
+          "id": "part-2",
+          "label": "2. Artikel kritisch lesen",
+          "badge": "Schulbuch vs. Online",
+          "detail": "Online-Treffer gegen Konstruktion und Plural-/Singularwechsel abgleichen (copia Sg. „Überfluss“, nicht „Truppen“; exercebat hier „hielt in Atem / trieb um“)."
+        },
+        {
+          "id": "part-3",
+          "label": "3. Grundwissen sichern",
+          "badge": "System & Karte",
+          "detail": "Erkannte Fallstricke sofort im grammatischen Gesamtsystem einordnen (z. B. Komparativ-Adverbien als Präposition) und aktiv wiederholen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Falle droht beim unkritischen Online-Nachschlagen der Wörter propius und copia in Sallust, Cat. 11,1–3?",
+      "answer": "Man übersetzt propius ohne Blick auf die Grammatik als bloßes Adverb und übersieht den Akkusativ virtutem („näher bei“), oder man verwechselt Singular copia („Überfluss“) mit Plural copiae („Truppen“).",
+      "wrong": [
+        "copia bedeutet immer „Abschrift“ und propius stammt von proprius („eigen“).",
+        "Online-Wörterbücher kennen grundsätzlich keine Verben der 3. Konjugation wie minuitur."
+      ],
+      "explanation": "propius regiert hier wie eine Präposition den Akkusativ (virtutem); copia bildet mit dem Gegenwort inopia („Mangel“) den Gegensatz „Überfluss“ vs. „Mangel“.",
+      "hint": "Achte im Satzschluss auf die Gegenüberstellung neque copia neque inopia."
+    },
+    "takeaway": "Prüfe bei jedem Wörterbuchartikel – analog wie digital – zuerst Kasus, Numerus und Wortart im Originalsatz und sichere neu verstandene Regeln systematisch in deinem Grundwissen.",
+    "practice": [
+      {
+        "prompt": "Zu welchem lateinischen Deponens (1. Person Sg. Präsens) gehört die Form nititur im Ausdruck ille vera via nititur?",
+        "answers": [
+          "nitor",
+          "niti"
+        ],
+        "hint": "Es bedeutet „sich stützen / sich bemühen / vorwärtsstreben“ und bildet Partizip nixus/nisus.",
+        "feedback": "nititur gehört zu nitor / niti („vorwärtsstreben, sich bemühen“) – nicht zu niteo („glänzen“)!"
+      },
+      {
+        "prompt": "Welches lateinische Wort bildet in Cat. 11,3 das direkte Gegenwort zu copia („Überfluss“)?",
+        "answers": [
+          "inopia"
+        ],
+        "hint": "Schau auf neque copia neque …",
+        "feedback": "inopia („Armut / Mangel“) beweist sofort, dass copia hier im Singular „Überfluss / Fülle“ heißt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 11,1–3 mithilfe gezielter Wörterbuch- und Grammatikprüfungen und dokumentiere zu drei Wörtern (exercebat, propius virtutem, nititur oder copia) deine Nachschlageentscheidung.",
+        "model": "Aber anfangs hielt eher der Ehrgeiz als die Habgier den Geist der Menschen in Atem – ein Fehler, der immerhin der Tugend noch näherstand. Denn Ruhm, Ehre und Macht wünschen sich der Tüchtige und der Feige gleichermaßen; doch jener strebt auf dem wahren Weg voran, dieser kämpft, weil ihm gute Fähigkeiten fehlen, mit Listen und Täuschungen. Die Habgier hingegen bringt ein Verlangen nach Geld mit sich, das kein Weiser begehrt hat: Gleichsam von schlimmen Giften durchtränkt, verweichlicht sie Körper und Manneskraft; sie ist stets grenzenlos, unersättlich und wird weder durch Überfluss noch durch Mangel gemindert.\nWörterbuch-Notizen: 1. exercebat: übertragene Bedeutung neben animos („in Atem halten / beschäftigen“), nicht „trainieren“. 2. propius virtutem: Grammatik-Eintrag bei Komparativ-Präpositionen („näher an + Akk.“). 3. nititur: Unterscheidung zwischen nitor („vorwärtsstreben“) und niteo („glänzen“); abl. vera via als „auf dem rechten Weg“. 4. copia: Kontrast zu inopia sichert Singular „Überfluss“.",
+        "criteria": [
+          "Text präzise und sinngemäß übersetzt (inkl. Konjunktiv/Relativanschluss quod tamen vitium).",
+          "Drei konkrete Wörterbuch-/Grammatikprüfungen fachlich exakt erklärt.",
+          "Unterscheidung homonymer oder polysemer Formen nachgewiesen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Entwirf für den Übergang in die Oberstufe (Q12) ein systematisches Sicherungskonzept für dein lateinisches Grundwissen (Wortschatz + Grammatik + Fehleranalyse): Wie nutzt du Schulwörterbuch, Systemgrammatik und eigene Wiederholungskarten zusammen, statt dich auf schnelle Online-Treffer zu verlassen?",
+        "model": "Mein Sicherungskonzept trennt drei Schritte: 1. Beim Lesen einer Klausurpassage schlage ich im gedruckten Schulwörterbuch nur noch unbekannte Vollwörter nach, nachdem ich Subjekt, Prädikat und Kasusfunktion selbst markiert habe; bei Online-Recherchen in der Vorbereitung prüfe ich jede Wortbedeutung gegen den vollständigen Artikel eines Standardwörterbuchs (wie Stowasser/Pons/Georges) und achte besonders auf Verwechselbares (nitor/niteo, copia/copiae, vitium/vita). 2. Beobachtete grammatische Sonderfälle wie propius + Akkusativ oder historische Infinitive trage ich direkt mit dem Originalbeleg in meine Grammatik-Checkliste ein (z. B. im Nachschlagebereich der App). 3. Über wöchentliche aktive Erinnerungskarten wiederhole ich sowohl Kernvokabeln als auch typische Konstruktionssignale (z. B. quippe cum + Konjunktiv, irrealer AcI auf -turum fuisse), damit Grundwissen abrufbereit bleibt.",
+        "criteria": [
+          "Kritisches Bewusstsein gegenüber isolierten Online-Treffern an konkreten Beispielen begründet.",
+          "Zusammenspiel von Wörterbuch, Grammatiksystem und eigenverantwortlicher Wissenssicherung dargestellt.",
+          "Praktikable Routine für regelmäßige Wiederholung formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die richtige Grundform zu nititur (Cat. 11,2).",
+          "before": "ille vera via nititur",
+          "after": "Vermeide Homonym-Falle",
+          "options": [
+            "nitor, niti, nixus sum (vorwärtsstreben)",
+            "niteo, nitere (glänzen, schimmern)",
+            "nitrum, nitri (Natron, Laugensalz)"
+          ],
+          "answer": "nitor, niti, nixus sum (vorwärtsstreben)",
+          "explanation": "Präsens von nitor (3./konsonantisch → nititur) versus niteo (2./e-Konjugation → nitet)."
+        },
+        {
+          "label": "Prüfe copia gegen das Satzumfeld.",
+          "before": "neque copia neque inopia minuitur",
+          "after": "Bedeutung im Singular",
+          "options": [
+            "militärische Truppen",
+            "Überfluss / Fülle",
+            "Schreibvorlage"
+          ],
+          "answer": "Überfluss / Fülle",
+          "explanation": "Erst der Plural copiae heißt „Truppen“; neben inopia („Mangel“) steht Singular „Überfluss“."
+        },
+        {
+          "label": "Ordne propius virtutem grammatisch ein.",
+          "before": "quod tamen vitium propius virtutem erat",
+          "after": "Syntaktischer Status",
+          "options": [
+            "Komparativ von propior als Präposition mit Akkusativ",
+            "Nominativ Neutrum als Subjekt zu erat",
+            "Unflektierter Genitiv Singular"
+          ],
+          "answer": "Komparativ von propior als Präposition mit Akkusativ",
+          "explanation": "prope, propius, proxime können wie Präpositionen einen Akkusativ bei sich haben."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-methode-uebersetzung-kreativ",
+    "stage": "methode",
+    "title": "Übersetzungen vergleichen und kreativ deuten",
+    "skill": "Eigene Übersetzungen mit literarischen Übertragungen (Voß) vergleichen, zweisprachige Ausgaben gezielt einsetzen und Texte produktiv-kreativ rezipieren",
+    "bindings": [
+      "L11-45",
+      "L11-47",
+      "L11-49"
+    ],
+    "paragraphs": [
+      "Keine deutsche Übersetzung bildet ein lateinisches Kunstwerk vollständig ab: Eine wörtliche Arbeitsübersetzung macht Konstruktionen sichtbar, verliert aber Rhythmus und Bildkraft; eine dichterische Übertragung wie die berühmte Hexameter-Fassung von Johann Heinrich Voß bewahrt das Versmaß, muss dafür im Deutschen manchmal altertümelnde Wortstellungen wählen.",
+      "Zweisprachige Ausgaben und Übersetzungen helfen dir dabei vor allem auf zwei Wegen: Du erarbeitest damit größere Handlungszusammenhänge (etwa die ganzen Verwandlungen zwischen zwei Originalpassagen) und schärfst im Vergleich mit dem Original dein Sprachgefühl für bewusste stilistische Entscheidungen. In der produktiven Rezeption – vom modernen Rollentext bis zum kurzen Audio- oder Videoformat – überträgst du diese Wirkung in eine zeitgemäße Form."
+    ],
+    "material": "instruit et natum 'medio' que 'ut limite curras,\nIcare,' ait 'moneo, ne, si demissior ibis,\nunda gravet pennas, si celsior, ignis adurat:\ninter utrumque vola. nec te spectare Booten\naut Helicen iubeo strictumque Orionis ensem:\nme duce carpe viam!' pariter praecepta volandi\ntradit et ignotas umeris accommodat alas.\ninter opus monitusque genae maduere seniles,\net patriae tremuere manus; dedit oscula nato\nnon iterum repetenda suo pennisque levatus\nante volat comitique timet, velut ales, ab alto\nquae teneram prolem produxit in aera nido,\nhortaturque sequi damnosasque erudit artes\net movet ipse suas et nati respicit alas.",
+    "materialLabel": "Ovid, Metamorphoses 8,203–216 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Johann Heinrich Voß (Metamorphosen, Dädalus) · Literarische Hexameter-Übertragung",
+      "language": "de",
+      "text": "Dann wird gerüstet der Sohn: Ich warne dich, Ikarus, sprach er,\nFlieg' auf der mittelsten Bahn; daß nicht, wenn gesenkter du hinfährst,\nWasser die Fittiche laste; wenn steigender, Glut dich versenge.\nSchwebe von beiden entfernt. Nicht Helice, oder Bootes\nSchaue mir rechts, noch links das gezogene Schwert des Orion.\nHinter mir eile den Weg. – Zugleich die Gebote des Fluges\nLehrt er, und fügt an die Schultern die ungewohnte Beschwingung."
+    },
+    "sourceIds": [
+      "met8",
+      "ovid_de",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Perspektiven auf denselben Originaltext",
+      "caption": "Arbeitsübersetzung, poetische Übertragung (Voß) und kreative Rezeption im Vergleich.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Lateinisches Original",
+          "badge": "Met. 8,203–216",
+          "detail": "Prägnante Dichte: me duce carpe viam, non iterum repetenda, damnosas artes und symmetrische Wortstellung im Hexameter."
+        },
+        {
+          "id": "part-2",
+          "label": "Poetische Fassung (Voß)",
+          "badge": "Deutscher Hexameter",
+          "detail": "Bewahrt den epischen Sechsheber, erweitert aber Bilder („rechts, noch links“) oder verändert Tempora/Satzbau für den Rhythmus."
+        },
+        {
+          "id": "part-3",
+          "label": "Moderne Prosa & Kreativität",
+          "badge": "Sinn + Produktiv",
+          "detail": "Eigene Prosa klärt Syntax (nicht zu wiederholende Küsse), kreative Formate (z. B. Dialog/Story) machen den Vater-Sohn-Konflikt heute greifbar."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was gewinnt die Hexameter-Übersetzung von Johann Heinrich Voß gegenüber einer nüchternen Prosaübersetzung – und welchen Preis zahlt sie dafür?",
+      "answer": "Sie bewahrt den epischen Rhythmus des Hexameters, erkauft das aber mit gestelzten Wortstellungen („wenn gesenkter du hinfährst“) und freien Ausschmückungen („rechts, noch links“).",
+      "wrong": [
+        "Sie verzichtet vollständig auf eigene Verben und gibt nur die lateinischen Stammformen wieder.",
+        "Sie überträgt die mythologischen Sternbilder vollständig in moderne deutsche Straßennamen."
+      ],
+      "explanation": "Jede Versübersetzung muss Silbenzahl und Hebungen treffen; dadurch entstehen syntaktische Verfremdungen und leichte Zusätze gegenüber dem Urtext.",
+      "hint": "Vergleiche Ovids zwei Verse nec te spectare Booten … me duce carpe viam mit Voß’ Zusatz „rechts, noch links“."
+    },
+    "takeaway": "Vergleiche jede fremde Übersetzung am Latein auf Gewinn (Rhythmus, Bild) und Verlust (Genauigkeit, Freiheit) und nutze zweisprachige Ausgaben gezielt für den großen Kontext.",
+    "practice": [
+      {
+        "prompt": "Welchen lateinischen Ausdruck in Met. 8,208 gibt Voß mit „Hinter mir eile den Weg“ wieder (3 Wörter)?",
+        "answers": [
+          "me duce carpe viam",
+          "carpe viam"
+        ],
+        "hint": "Suche am Ende der direkten Rede des Dädalus.",
+        "feedback": "me duce carpe viam heißt wörtlich „nimm den Weg unter meiner Führung!“ – Voß ändert den Ablativus absolutus in „Hinter mir“ und wählt „eile“ fürs Versmaß."
+      },
+      {
+        "prompt": "Welches zweisilbige Adjektiv in Met. 8,215 deutet als tragische Vorausdeutung auf den Absturz hin (wörtlich: „verderbenbringend“)?",
+        "answers": [
+          "damnosas",
+          "damnosasque"
+        ],
+        "hint": "Es steht vor erudit artes.",
+        "feedback": "damnosas („unheilvoll / verderbenbringend“) bricht die Vogel-Idylle jäh ab: Dädalus ahnt oder besiegelt das Verhängnis."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 8,209–216 (inter opus monitusque … nati respicit alas) selbst in klares Deutsch und vergleiche danach Met. 8,203–208 mit Voß’ Fassung an zwei konkreten Stellen.",
+        "model": "Eigene Übersetzung (V. 209–216): Während dieser Arbeit und Ermahnung wurden die Wangen des alten Mannes feucht, und die väterlichen Hände zitterten; er gab seinem Sohn Küsse, die nicht wiederholt werden sollten, hob sich mit den Schwingen empor, flog voraus und fürchtete für seinen Begleiter – wie ein Vogel, der seine zarte Brut aus dem hohen Nest hinaus in die Lüfte geführt hat –, ermahnt ihn zum Folgen, lehrt ihn die unheilvolle Kunst und bewegt selbst seine eigenen Flügel und schaut zurück auf die seines Sohnes.\nVergleich mit Voß (V. 203–208): 1. Ovid sagt medio … limite („auf mittlerer Bahn“) und inter utrumque vola; Voß setzt für den Hexameter die Verlegenheitsform „wenn gesenkter du hinfährst“ und ergänzt „rechts, noch links“, was nicht im Text steht. 2. Wo Ovid schlicht und dringlich me duce („unter meiner Führung“) setzt, räumlicht Voß ein („Hinter mir“) und streicht die Anrede an den Führungswillen.",
+        "criteria": [
+          "Gerundiv (non iterum repetenda) und Vogelsimile (velut ales … nido) genau übersetzt.",
+          "Zwei konkrete Abweichungen zwischen Voß und Original (Versmaßzwang, Zusatz/Satzbau) belegt.",
+          "Fundiertes Urteil über Vor- und Nachteile beider Fassungen gefällt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Skizziere ein kurzes produktiv-kreatives Rezeptionsprojekt (z. B. ein Audio-Monolog des Dädalus nach dem Verlust oder eine dreiteilige digitale Bild-Text-Collage zu Voß, Ovid und dem Ikarus-Bild aus dem Umkreis Bruegels) und zeige, wie du zweisprachige Gesamtausgaben einsetzt, um den Kontext von Met. 8 und Met. 15 einzuarbeiten.",
+        "model": "Projektidee (Audio-/Video-Clip „Funkspruch über dem Ägäischen Meer“, 90 Sekunden): Teil 1 blendet Originalverse (Met. 8,203–208) mit Takt-Markierungen neben eine knappe moderne Synchronstimme des Vaters, der Sicherheitsanweisungen wie ein Fluglotse einspricht. Teil 2 stellt im stummen Umschlag die Vorausdeutungen (non iterum repetenda, damnosas artes) als innere Warn-Untertitel neben den stillen Absturz auf dem Brüsseler Gemälde aus dem Umkreis Bruegels. Einsatz der zweisprachigen Gesamtausgabe: Um die Vorgeschichte (Labyrinth, Minos, Ariadne) vor V. 183 und das spätere Perdix-Kapitel ab V. 236 rasch einzubinden, lese ich die deutschen Übersetzungspassagen kursorisch mit und greife nur für Schlüsselbegriffe (invidit, crimen) direkt in die linke lateinische Spalte.",
+        "criteria": [
+          "Konkrete produktive/digitale Rezeptionsidee mit klarer Textverankerung entwickelt.",
+          "Sinnvolle Nutzung einer zweisprachigen Ausgabe zur Einordnung in den Werkzusammenhang beschrieben.",
+          "Bezug zu Motiv und Stimmung der Originalstelle gewahrt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bewerte Voß’ „wenn gesenkter du hinfährst“ am Original.",
+          "before": "ne, si demissior ibis, unda gravet pennas",
+          "after": "Kritischer Befund",
+          "options": [
+            "Wortgetreuere Prosa als der Urtext",
+            "Verändert die Wortstellung für den deutschen Hexameter",
+            "Fehlübersetzung von ibis als Vergangenheit"
+          ],
+          "answer": "Verändert die Wortstellung für den deutschen Hexameter",
+          "explanation": "Um Daktylen zu bauen, stellt Voß Satzglieder dichterisch um („gesenkter“ statt „tiefer fliegst“)."
+        },
+        {
+          "label": "Nutze zweisprachige Ausgaben methodisch sinnvoll.",
+          "before": "Arbeit am Epos (z. B. Ovid, Met. 8)",
+          "after": "Zulässiger Einsatz",
+          "options": [
+            "Zum Erschließen von Rahmenhandlung und Vor-/Nachgeschichte",
+            "Als Ersatz für jede eigene Grammatikanalyse im Klausurtext",
+            "Zum Auswendiglernen ohne Blick in die linke Spalte"
+          ],
+          "answer": "Zum Erschließen von Rahmenhandlung und Vor-/Nachgeschichte",
+          "explanation": "Zweisprachige Ausgaben eröffnen den Gesamtzusammenhang eines Werkes, ersetzen aber nicht die eigene Satzanalyse."
+        },
+        {
+          "label": "Deute non iterum repetenda (Met. 8,212).",
+          "before": "dedit oscula nato / non iterum repetenda suo",
+          "after": "Erzähltechnik Ovids",
+          "options": [
+            "Epische Vorausdeutung auf den tödlichen Ausgang",
+            "Rückblende auf Kreta",
+            "Komische Verwechslung des Namens"
+          ],
+          "answer": "Epische Vorausdeutung auf den tödlichen Ausgang",
+          "explanation": "Das Gerundiv zeigt unerbittlich voraus, dass Vater und Sohn sich zum letzten Mal küssen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-methode-wissenschaftswoche",
+    "stage": "methode",
+    "title": "Wissenschaftswoche: Recherchieren und planen",
+    "skill": "Fächerübergreifend recherchieren, digitale Quellen kritisch prüfen sowie Präsentation und Projektmanagement (für die Schulphase) vorbereiten",
+    "bindings": [
+      "L11-51",
+      "L11-52",
+      "L11-53",
+      "L11-54"
+    ],
+    "paragraphs": [
+      "In der Wissenschaftswoche der 11. Jahrgangsstufe verlässt du die Einzelstunde und arbeitest – allein oder im Team – an einer fächerübergreifenden Fragestellung, die Latein etwa mit Ethik, Geschichte, Physik oder Informatik verbindet. Ein klassischer Ausgangspunkt ist Ciceros Würdigung der sokratischen Wende (Tusc. 5,10): Wie wurde aus Naturforschung über Zahlen und Sterne (numeri motusque) eine praktische Wissenschaft über menschliches Handeln?",
+      "Damit aus einer interessanten Idee ein verlässliches Projekt wird, brauchst du geprüfte Fachmedien statt ungefilterter Suchmaschinen- oder KI-Behauptungen (Primärzitat, Verfasser, Entstehungsjahr, Querkontrolle) sowie klare Meilensteine und Visualisierungen für deine spätere Präsentation. Beachte: Das eigentliche Teamprojekt, mögliche echte Experimente oder Recherchen vor Ort und dein freier Vortrag mit Rückfragen finden in der Schule und im Unterricht statt – hier trainierst du die methodische und rhetorische Planung."
+    ],
+    "material": "Sed ab antiqua philosophia usque ad Socratem, qui Archelaum, Anaxagorae discipulum, audierat, numeri motusque tractabantur, et unde omnia orerentur quove reciderent, studioseque ab is siderum magnitudines intervalla cursus anquirebantur et cuncta caelestia. Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere.",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,10 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "tusc5",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Drei Phasen vom Forschungsprojekt bis zur Präsentation",
+      "caption": "Recherche, Quellenkritik und Strukturplanung greifen für die Wissenschaftswoche ineinander.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "1. Fragestellung & Quellen",
+          "badge": "Primärtext + Fachportal",
+          "detail": "Leitfrage schärfen (z. B. Cicero Tusc. 5,10 im Dialog mit moderner Technikethik), Primärbeleg und seriöse Fachliteratur verknüpfen."
+        },
+        {
+          "id": "part-2",
+          "label": "2. Quellenkritik & Projektplan",
+          "badge": "Gegencheck · Meilensteine",
+          "detail": "Digitale Treffer anhand von Autor, Ausgabe, Belegstelle und Zweitquelle prüfen; Arbeitspakete, Rollen und Zeitpuffer festlegen."
+        },
+        {
+          "id": "part-3",
+          "label": "3. Präsentation entwerfen",
+          "badge": "Visualisierung · Rhetorik",
+          "detail": "Kernaussage, Diagramme/Zitate und rhetorische Gliederung entwerfen (Einstieg, Hauptteil, Fazit); der reale Vortrag folgt im Unterricht."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Woran erkennst du bei einer digitalen Fachrecherche zu einem antiken Text, ob eine Quelle wissenschaftlich belastbar ist?",
+      "answer": "Sie nennt eine überprüfbare Stellenangabe im Original (z. B. Cic. Tusc. 5,10), benennt Autor oder Herausgeber sowie Publikationsort und lässt sich durch eine unabhängige zweite Fachquelle bestätigen.",
+      "wrong": [
+        "Sie steht auf Platz eins einer allgemeinen Internetsuchmaschine und enthält möglichst viele Bilder.",
+        "Sie verzichtet bewusst auf lateinische Belege, damit der Text leichter verständlich wirkt."
+      ],
+      "explanation": "Primärzitat, Provenienz (Autor/Institution) und Gegenprüfung über Fachbibliografien unterscheiden belastbare Wissenschaftsmedien von ungeprüften Zusammenfassungen.",
+      "hint": "Welche drei Kriterien braucht jedes Zitat, bevor es auf eine Präsentationsfolie darf?"
+    },
+    "takeaway": "Gute Wissenschaftswochen-Projekte verbinden saubere Primärbelege und geprüfte Fachquellen mit klar getakteten Meilensteinen und einer anschaulichen Präsentationsstruktur.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wortpaar in Tusc. 5,10 fasst die Gegenstände der älteren Naturphilosophie vor Sokrates zusammen („Zahlen und Bewegungen“)?",
+        "answers": [
+          "numeri motusque"
+        ],
+        "hint": "Suche hinter Anaxagorae discipulum, audierat.",
+        "feedback": "numeri motusque („Zahlen und Bewegungsverhältnisse“) zeigen die mathematisch-astronomische Ausrichtung der frühen Naturdenker."
+      },
+      {
+        "prompt": "Wohin holt Sokrates laut dem berühmten zweiten Satz die Philosophie herab? Nenne einen der beiden Pluralorte neben in domus („in die Häuser“)!",
+        "answers": [
+          "in urbibus",
+          "urbibus",
+          "e caelo",
+          "in den Städten",
+          "in die Städte"
+        ],
+        "hint": "Schau nach devocavit e caelo et …",
+        "feedback": "e caelo … in urbibus … in domus („vom Himmel … in den Städten … in die Häuser“): Philosophie wird Alltags- und Lebensfrage."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cicero, Tusc. 5,10 (Sed ab antiqua philosophia … quaerere) und formuliere aus diesem Kontrast eine fächerübergreifende Leitfrage für eine Wissenschaftswoche (z. B. Latein + Informatik, Physik oder Ethik).",
+        "model": "Übersetzung: Aber von der ältesten Philosophie an bis zu Sokrates, der Archelaos, einen Schüler des Anaxagoras, gehört hatte, wurden Zahlen und Bewegungen behandelt und gefragt, woher alles entstehe oder wohin es zurücksinke, und eifrig wurden von ihnen Größen, Abstände und Bahnen der Gestirne sowie alle Himmelserscheinungen erforscht. Sokrates aber rief als Erster die Philosophie vom Himmel herab, siedelte sie in den Städten an, führte sie sogar in die Wohnhäuser ein und zwang sie dazu, nach Leben, Charakter und Gut und Böse zu fragen.\nFächerübergreifende Leitfrage (Latein + Informatik/Physik): „Wie verhalten sich reine Naturberechnung (numeri motusque – damals Astronomie, heute Algorithmen) und ethische Verantwortung (de vita et moribus) zueinander, und was lehrt Ciceros Sokrates-Bild für Technikfolgenabschätzung heute?“",
+        "criteria": [
+          "Indirekte Fragesätze (unde … orerentur quove reciderent) und Trikolon des zweiten Satzes korrekt übertragen.",
+          "Gegensatz zwischen Himmels-/Naturforschung und Ethik präzise getroffen.",
+          "Tragfähige fächerübergreifende Leitfrage formuliert."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plane ein Projekt für ein dreiköpfiges Team zur Wissenschaftswoche (Meilensteine, digitale Quellenchecks, Rollenverteilung und Gliederung einer zehnminütigen Präsentation mit zwei Visualisierungen).",
+        "model": "Projektplan („Vom Himmelsmodell zur Alltagsethik“, 4 Tage): Tag 1: Textarbeit und Leitfrage – Person A sichert den Originaltext (Cic. Tusc. 5,10) in kritischer Ausgabe und prüft Fachlexika (z. B. Der Neue Pauly / Bibliotheksportal); Person B recherchiert ein aktuelles Beispiel (z. B. Ethik-Leitlinien für KI-Systeme) über zwei unabhängige Fachquellen (Universitätsinstitut + Fachartikel) und prüft jede Quelle im Vier-Augen-Prinzip auf Urheber und Erscheinungsjahr. Tag 2: Auswertung und Synthese. Tag 3: Visualisierungen (1. Zweispaltige Zeitachse Naturphilosophie vs. Sokratische Wende; 2. Zitat-Folie mit markierten Schlüsselbegriffen) und rhetorischer Aufbau (Einstieg mit Zitat, drei Thesenpunkte, Ausblick). Tag 4: Probevortrag mit Zeitnahme und Quellenverzeichnis. Die eigentliche Umsetzung im Team und der freie Vortrag finden anschließend in der Schule statt.",
+        "criteria": [
+          "Klare Rollenverteilung, Meilensteine und Zeitpuffer benannt.",
+          "Konkrete Kriterien kritischer digitaler Quellenprüfung angewendet.",
+          "Adressatenbezogene Präsentationsstruktur mit gezielten Visualisierungen entworfen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Prüfe eine Internetquelle auf Belastbarkeit.",
+          "before": "Blogartikel ohne Autor zitiert „Sokrates sagte schon …“",
+          "after": "Bewertung für das Referat",
+          "options": [
+            "Ungeprüft unbrauchbar: zuerst Originalstelle (z. B. Tusc. 5,10) und Urheber verifizieren",
+            "Sofort auf die Titelfolie übernehmen, weil der Text kurz ist",
+            "Einfach ohne Quellenangabe als eigene These umformulieren"
+          ],
+          "answer": "Ungeprüft unbrauchbar: zuerst Originalstelle (z. B. Tusc. 5,10) und Urheber verifizieren",
+          "explanation": "Ohne prüfbaren Primärbeleg und nachvollziehbare Autorschaft darf kein Zitat in eine Facharbeit."
+        },
+        {
+          "label": "Plane einen sinnvollen Meilenstein für Tag 2 einer Gruppenarbeit.",
+          "before": "Dreierteam · Abgabe an Tag 4",
+          "after": "Projektmanagement",
+          "options": [
+            "Alle Folien fertigstellen, bevor die Fragestellung feststeht",
+            "Zwischenreview: Exzerpte und Gegenprüfung der Quellen zusammenführen",
+            "Ein einziges Teammitglied alle Teile am Vorabend zusammensetzen lassen"
+          ],
+          "answer": "Zwischenreview: Exzerpte und Gegenprüfung der Quellen zusammenführen",
+          "explanation": "Ein fester Zwischenstopp sichert inhaltliche Konsistenz und fängt Fehler frühzeitig ab."
+        },
+        {
+          "label": "Optimiere eine Präsentationsfolie zum Sokrates-Zitat.",
+          "before": "Cic. Tusc. 5,10 auf der Beamer-Folie",
+          "after": "Adressatengerechte Visualisierung",
+          "options": [
+            "Die komplette Buchseite in kleiner Schrift abtippen",
+            "Kernzitat + 3 markierte Signalwörter (e caelo, in urbibus, de vita) neben knappem Schaubild",
+            "Nur ein dekoratives Foto ohne jeden Textbezug zeigen"
+          ],
+          "answer": "Kernzitat + 3 markierte Signalwörter (e caelo, in urbibus, de vita) neben knappem Schaubild",
+          "explanation": "Visualisierungen entlasten den Vortrag, wenn sie das Wesentliche sichtbar fokussieren statt Folien mit Textwüsten zu füllen."
+        }
+      ]
+    }
+  }
+]

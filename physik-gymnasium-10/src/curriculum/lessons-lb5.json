@@ -1,0 +1,271 @@
+[
+  {
+    "id": "diode-kennlinie",
+    "lb": 5,
+    "title": "Diode und Kennlinie",
+    "period": "Ph10 · Lernbereich 5 · NTG · Halbleiterbauelemente",
+    "intro": "Wechsle die Polung und lies Stromstärke und Spannung am Arbeitspunkt ab.",
+    "tracks": [
+      "NTG"
+    ],
+    "paragraphs": [
+      "Reines Silicium leitet bei Raumtemperatur schwächer als ein Metall. Dotierung ändert die Zahl der beweglichen Ladungsträger. Im n-Gebiet leiten vor allem Elektronen, im p-Gebiet beschreibt man fehlende Elektronen als bewegliche Löcher. Treffen p- und n-Gebiet aufeinander, bildet sich eine Zone mit wenigen beweglichen Ladungsträgern.",
+      "In Durchlassrichtung liegt der p-Anschluss auf höherem Potenzial als der n-Anschluss. Die Sperrschicht wird schmaler und der Strom steigt bei zunehmender Spannung stark an. In Sperrrichtung ist der Strom im betrachteten Bereich sehr klein. Eine Kennlinie zeigt die Stärke dieses nichtlinearen Zusammenhangs. Ein Vorwiderstand schützt eine Diode vor zu großem Strom.",
+      "Beispiel: Eine gedachte Siliciumdiode führt bei 0,55 V ungefähr 3,5 mA und bei 0,70 V ungefähr 15 mA. Der Strom wächst stärker als die Spannung. Die Werte hängen vom Bauteil und der Temperatur ab. Im Schulversuch misst du die Spannung parallel zur Diode und den Strom in Reihe."
+    ],
+    "takeaway": "Eine Diode hat eine richtungsabhängige, nichtlineare Kennlinie.",
+    "formulas": [
+      "p-Gebiet: Löcher als bewegliche Ladungsträger",
+      "n-Gebiet: bewegliche Elektronen",
+      "Durchlassrichtung: p an höherem Potenzial"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Woran erkennst du, dass die Diode kein ohmscher Widerstand ist?",
+      "answer": "Die Kennlinie ist im betrachteten Bereich gekrümmt und unsymmetrisch.",
+      "wrong": [
+        "Sie hat genau zwei Anschlüsse.",
+        "Ihre Kennlinie geht durch den Ursprung."
+      ],
+      "explanation": "Ein ohmscher Widerstand hat eine Gerade durch den Ursprung; bei der Diode ändert sich die Steigung stark."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messaufbau und Kennlinie",
+      "instruction": "Ordne die Beobachtung zu.",
+      "categories": [
+        "Durchlassrichtung",
+        "Sperrrichtung",
+        "Messfehler"
+      ],
+      "entries": [
+        {
+          "text": "Bei höherer Spannung in positiver Polung wächst der Strom steil.",
+          "target": 0,
+          "feedback": "Die Sperrschicht wird in Durchlassrichtung schmaler."
+        },
+        {
+          "text": "Das Umpolen ergibt im gewählten Bereich einen kaum messbaren Strom.",
+          "target": 1,
+          "feedback": "Die Sperrschicht wird breiter."
+        },
+        {
+          "text": "Das Amperemeter wurde parallel zur Diode verbunden.",
+          "target": 2,
+          "feedback": "Strommessung erfolgt in Reihe; parallel kann ein Kurzschluss entstehen."
+        }
+      ],
+      "conclusion": "Beschrifte die Kennlinie mit U an der Diode und I durch die Diode."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Messaufbau mit verstellbarer Kleinspannungsquelle, Diode, Vorwiderstand und zwei Messgeräten. Erkläre das Umpolen.",
+        "hints": [
+          "Amperemeter in Reihe, Voltmeter parallel.",
+          "Trage auch negative Werte mit dem passenden Vorzeichen ein."
+        ],
+        "model": "Der Vorwiderstand, das Amperemeter und die Diode liegen in Reihe. Das Voltmeter liegt an den Diodenanschlüssen. Bei ausgeschalteter Quelle polst du nach Absprache die Diode um. Miss mehrere U-I-Paare und zeichne die Sperrseite mit negativen Vorzeichen.",
+        "criteria": [
+          "Reihen- und Parallelschaltung stimmen",
+          "Vorwiderstand vorhanden",
+          "Vorzeichen erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "In zwei Messreihen ist bei gleicher Diodenspannung der Strom in einer Reihe größer. Entwickle eine Hypothese und plane eine gezielte Wiederholung.",
+        "hints": [
+          "Die Temperatur kann die Kennlinie verändern.",
+          "Prüfe daneben Messbereich und tatsächliche Spannung an der Diode."
+        ],
+        "model": "Prüfe zuerst, ob wirklich die Diodenspannung statt der Quellenspannung gemessen wurde. Wiederhole mit demselben Bauteil und gleicher Messanordnung nach einer Pause und nach einer längeren Messreihe unter vergleichbaren Bedingungen. Eine systematische Verschiebung kann auf Erwärmung hindeuten; miss die Temperatur separat, wenn möglich.",
+        "criteria": [
+          "Plausible Hypothese",
+          "Nur eine Einflussgröße variiert",
+          "Aussage und Unsicherheit unterschieden"
+        ]
+      }
+    },
+    "model": "diode"
+  },
+  {
+    "id": "transistor",
+    "lb": 5,
+    "title": "Transistor als Schalter und Verstärker",
+    "period": "Ph10 · Lernbereich 5 · NTG · Halbleiterbauelemente",
+    "intro": "Vergleiche, wie Basisstrom und Last den Ausgang beeinflussen.",
+    "tracks": [
+      "NTG"
+    ],
+    "paragraphs": [
+      "Ein Bipolartransistor hat Emitter, Basis und Kollektor. Beim vereinfachten NPN-Modell kann ein kleiner Basisstrom einen größeren Strom im Kollektorkreis steuern. Die Last erhält ihre Energie aus der Versorgung des Kollektorkreises. Ein Basiswiderstand begrenzt den Steuerstrom.",
+      "Als Schalter arbeitet der Transistor zwischen Sperren und starker Ansteuerung. In Sättigung wird der Kollektorstrom hauptsächlich durch Versorgung und Last begrenzt. Als Verstärker nutzt du den Zwischenbereich: Eine kleine Änderung des Steuerstroms steuert eine größere Änderung des Kollektorstroms. Eine Verstärkerschaltung braucht einen passend gewählten Arbeitspunkt, damit beide Aussteuerungsrichtungen Platz haben.",
+      "Beispiel: Im einfachen Modell mit Stromverstärkung 100 bewirken 0,05 mA Basisstrom ungefähr 5 mA Kollektorstrom. Bei einem Lastlimit von 8 mA führen 0,2 mA Basisstrom nicht zu 20 mA. Das Modell geht bei 8 mA in Sättigung."
+    ],
+    "takeaway": "Schalten nutzt Sperre und Sättigung. Verstärken nutzt Änderungen um einen Arbeitspunkt im aktiven Bereich.",
+    "formulas": [
+      "I_C ≈ β · I_B im aktiven Bereich",
+      "Sättigung: Last begrenzt den Kollektorstrom"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Wo kann der Transistor kleine Steueränderungen gut in beide Richtungen verstärken?",
+      "answer": "Im aktiven Bereich um einen geeigneten Arbeitspunkt.",
+      "wrong": [
+        "Tief in der Sperre.",
+        "Tief in der Sättigung."
+      ],
+      "explanation": "Im aktiven Bereich kann der Kollektorstrom bei kleinen Änderungen steigen und sinken."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Betriebszustände",
+      "instruction": "Ordne die Beobachtung zu.",
+      "categories": [
+        "Sperre",
+        "Aktiver Bereich",
+        "Sättigung"
+      ],
+      "entries": [
+        {
+          "text": "Der Basisstrom ist null und im Modell fließt kein Kollektorstrom.",
+          "target": 0,
+          "feedback": "Der Transistor sperrt."
+        },
+        {
+          "text": "Ein kleiner Anstieg des Basisstroms verursacht einen größeren Anstieg des Kollektorstroms.",
+          "target": 1,
+          "feedback": "Hier arbeitet der Transistor als Stromverstärker."
+        },
+        {
+          "text": "Mehr Basisstrom verändert den bereits lastbegrenzten Ausgangsstrom kaum.",
+          "target": 2,
+          "feedback": "Der Transistor ist stark angesteuert."
+        }
+      ],
+      "conclusion": "Miss beide Ströme und vergleiche die Änderung, nicht nur den Ausgangswert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Im Modell beträgt β = 100. Berechne I_C bei 0,03 mA Basisstrom und prüfe, ob das Lastlimit 6 mA erreicht ist.",
+        "hints": [
+          "Multipliziere im aktiven Bereich mit β.",
+          "Vergleiche das Ergebnis mit dem Lastlimit."
+        ],
+        "model": "Der Modellwert ist 3 mA und liegt unter 6 mA. Der Transistor arbeitet nach dieser Rechnung im aktiven Bereich.",
+        "criteria": [
+          "Strom 3 mA",
+          "Vergleich mit 6 mA",
+          "Arbeitsbereich richtig"
+        ]
+      },
+      "2": {
+        "prompt": "Plane im Unterricht einen LED-Schalter mit einem NPN-Transistor an einer schulgeeigneten Kleinspannungsquelle. Beschreibe, wie du Sperren und Einschalten prüfst und die LED schützt.",
+        "hints": [
+          "Trenne Basis- und Lastkreis.",
+          "Setze einen Strombegrenzungswiderstand in Reihe zur LED."
+        ],
+        "model": "Der Steueranschluss führt über einen Basiswiderstand zur Basis. Eine korrekt gepolte LED mit Vorwiderstand liegt im Kollektorkreis. Beide Kreise haben das Bezugspotenzial am Emitter gemeinsam. Prüfe bei verschiedenen Steuersignalen LED und Laststrom. Begrenze beide Ströme gemäß Unterrichtsaufbau und Bauteildaten.",
+        "criteria": [
+          "Steuer- und Lastkreis klar",
+          "LED und Basisstrom begrenzt",
+          "Beide Schaltzustände überprüft"
+        ]
+      }
+    },
+    "model": "transistor"
+  },
+  {
+    "id": "wirbelstrom-projekt",
+    "lb": 5,
+    "title": "Wahlprojekt: Eine Wirbelstrombremse untersuchen",
+    "period": "Ph10 · Lernbereich 5 · NTG · Wahlprojekt",
+    "intro": "Vergleiche geschlossene und unterbrochene Strompfade im Modell.",
+    "tracks": [
+      "NTG"
+    ],
+    "paragraphs": [
+      "Bewegt sich eine leitfähige Scheibe durch ein räumlich begrenztes Magnetfeld, ändert sich der Fluss durch mögliche Stromschleifen in der Scheibe. Induzierte Wirbelströme erzeugen Felder, die der verursachenden Bewegung entgegenwirken. Bewegungsenergie geht in innere Energie der Scheibe über. Ein Schlitz unterbricht einen Teil der zusammenhängenden Strompfade.",
+      "Eine Forschungsfrage könnte lauten: „Wie verändert ein Schlitz die Bremswirkung bei vergleichbarem Anfangstempo?“ Vergleiche möglichst ähnliche Scheiben und kontrolliere zusätzlich die Bremsung ohne Magnet, weil Lagerreibung und unterschiedliche Scheiben sonst das Ergebnis verfälschen können. Definiere vor dem Versuch, wie du die Abbremsung aus Zeit und Drehzahl bestimmen willst.",
+      "Beispiel: In einer fiktiven Messreihe braucht eine Scheibe mit Magnet 4 s, ohne Magnet 7 s, um von derselben Anfangsdrehzahl auf die Hälfte zu fallen. Dieser Vergleich stützt eine magnetische Zusatzbremsung. Für einen Schlitzvergleich brauchst du dieselben Messungen mit der geschlitzten Scheibe und Wiederholungen in beiden Anordnungen."
+    ],
+    "takeaway": "Begründe eine Modellvorhersage mit der Lenzschen Regel. Prüfe sie mit einer Kontrollmessung und wiederholten Daten.",
+    "formulas": [
+      "Wirbelströme: geschlossene induzierte Ströme im Leiter",
+      "Kontrollmessung: gleiche Anordnung ohne Magnet"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Wozu dient eine Messung ohne Magnet?",
+      "answer": "Sie hilft, die Bremswirkung durch Lager und Luft von der magnetischen Wirkung zu unterscheiden.",
+      "wrong": [
+        "Sie ersetzt Wiederholungen mit Magnet.",
+        "Sie erzeugt besonders starke Wirbelströme."
+      ],
+      "explanation": "Der Vergleich liefert die Grundbremsung der Anordnung ohne das untersuchte Magnetfeld."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Von Frage bis Auswertung",
+      "instruction": "Ordne die Aussage einem Teil deines Projekts zu.",
+      "categories": [
+        "Hypothese",
+        "Versuchsplanung",
+        "Auswertung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Schlitz schwächt die magnetische Bremsung bei gleichem Anfangstempo.",
+          "target": 0,
+          "feedback": "Das ist eine prüfbare Vorhersage."
+        },
+        {
+          "text": "Ich nehme je fünf Läufe mit und ohne Magnet auf.",
+          "target": 1,
+          "feedback": "Hier legst du Vergleich und Wiederholungen fest."
+        },
+        {
+          "text": "Bei beiden Aufbauten überlappt die Streuung der Messwerte stark.",
+          "target": 2,
+          "feedback": "Das begrenzt die Tragfähigkeit der Schlussfolgerung."
+        }
+      ],
+      "conclusion": "Dokumentiere Aufbauten, Rohdaten und Unsicherheiten getrennt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane die Messreihe mit einer Drehzahl-Zeit-Darstellung. Lege fest, wann du stoppst, was du konstant hältst und wie du die Ergebnisse vergleichst.",
+        "hints": [
+          "Verwende ein festgelegtes Drehzahlintervall.",
+          "Halte Magnetabstand und Startbedingungen konstant."
+        ],
+        "model": "Bei jedem Versuch starte ich am gleichen Messwert und bestimme die Zeit bis zur halben Drehzahl. Ich verwende dieselben Magnetabstände und nehme Vergleichsläufe ohne Magnet auf. Dann zeichne ich Zeit und Drehzahl mit Einheiten und vergleiche die Streuung mehrerer Läufe.",
+        "criteria": [
+          "Messkriterium festgelegt",
+          "Kontrolle und Wiederholungen",
+          "Darstellung mit Einheiten"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine Kurzpräsentation mit deiner Forschungsfrage, einer Grafik und einer begründeten Einschränkung. Erkläre außerdem, warum Wirbelstrombremsen beim Stillstand eine Ergänzung brauchen.",
+        "hints": [
+          "Zeige Messdaten und Modellvorhersage sichtbar getrennt.",
+          "Wende die Induktion auf v = 0 an."
+        ],
+        "model": "Ich zeige vergleichbare Drehzahlkurven und erläutere, wo das Modell die Beobachtung erklärt. Falls die Scheiben verschieden schwer sind, kann die unterschiedliche Trägheit einen Teil des Effekts erklären. Im Stillstand ändert sich beim stationären Magneten der Fluss nicht; so entsteht keine dauerhafte Haltekraft durch Wirbelströme. Feedback zur Grafik sammle ich bei der Präsentation.",
+        "criteria": [
+          "Grafik und Vorhersage unterschieden",
+          "Grenze des direkten Vergleichs",
+          "Stillstand fachlich erklärt"
+        ]
+      }
+    },
+    "model": "eddy",
+    "optional": true
+  }
+]

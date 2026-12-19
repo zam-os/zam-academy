@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/franzoesisch/1-2-fremdsprache",
+  "checked": "2026-12-06",
+  "curriculum_file": "tests/fixtures/lehrplanplus-f11-gymnasium.html",
+  "curriculum_sha256": "d9be36b0ef7ca917376a2888f4e9e8e2121fa71a0c3172a122121f0ab008fefe",
+  "school_type": "gymnasium",
+  "grade": 11,
+  "subject": "franzoesisch",
+  "sequences": [
+    "F1",
+    "F2"
+  ],
+  "core_lessons": 56,
+  "scope_note": "Französisch 11 gilt am bayerischen Gymnasium gemeinsam für die 1. und 2. Fremdsprache. Die 42 Kompetenzerwartungen und elf ausdrücklich gelisteten Themeninhalte werden in 56 curriculumsgebundenen Lektionen abgedeckt. Beide Sprachfolgen benötigen keine getrennten Cellen.",
+  "neighbours": [
+    {
+      "grade": 10,
+      "track": "F1/F2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/franzoesisch/1-2-fremdsprache",
+      "file": "tests/fixtures/lehrplanplus-f10-gymnasium.html",
+      "sha256": "1ba49289e12aef837c88cf7462b1f32c235fd535ee83b8296dd171af2ab3343a"
+    }
+  ],
+  "outside_app": [
+    "Authentische Hör- und Hörsehtexte, spontane Gespräche, Aussprache und Präsentationen werden mit echten Medien oder Partnerinnen und Partnern im Unterricht geübt; die App bewertet keine Stimme oder Aufnahme.",
+    "Aktuelle Ereignisse, Zahlen, Programme, Orte, Bewerbungen und Quellenstände werden mit datierten Primär- oder offiziellen Quellen geprüft und nicht aus Erinnerungswissen ergänzt.",
+    "Die mindestens sechsstündige kulturelle Identitätssequenz benötigt echte Film-, Musik- und Bildkunstwerke sowie gemeinsame Unterrichtsdiskussion; die App stellt Analyse- und Produktionsstruktur bereit.",
+    "Eigene Texte werden mit Kriterien und Musterlösung verglichen und von den Lernenden selbst eingeschätzt, nicht automatisch bewertet."
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.1",
+      "kind": "expectation",
+      "competence": "verstehen anspruchsvollere authentische, ggf. leicht didaktisierte, klar gegliederte, auch von Sprecherinnen und Sprechern der Frankophonie in Standardsprache gesprochene Hör- und Hörsehtexte mit teilweise unbekanntem Wortschatz global und im Detail, u. a. Nachrichten zu weniger vertrauten Themen, (Auszüge aus) Reden, Podcasts, Serien, Filmen.",
+      "lessons": [
+        "fr11-ecouter-essentiel-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Authentisches Audio global und im Detail verstehen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.2",
+      "kind": "expectation",
+      "competence": "verstehen und erschließen authentische, ggf. annotierte Texte auch zu weniger vertrauten Themen mit erkennbarer innerer Struktur (z. B. Auszüge aus Jugendromanen, Pressetexte, auch in digitaler Erscheinungsform) und achten dabei auf Hauptaussagen und Einzelinformationen.",
+      "lessons": [
+        "fr11-lire-textes-authentiques"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere authentische Texte erschließen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.3",
+      "kind": "expectation",
+      "competence": "entnehmen relevante Informationen, auch aus mehreren, auch digitalen, Quellen, die sie gezielt, z. B. für Kurzreferate und Projekte, nutzen.",
+      "lessons": [
+        "fr11-recherche-plusieurs-sources"
+      ],
+      "status": "implemented",
+      "evidence": "„Relevante Informationen aus mehreren Quellen wählen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.4",
+      "kind": "expectation",
+      "competence": "tragen vorbereitete Präsentationen zu weniger vertrauten Themen (z. B. Gesellschaft, Berufsleben, Europäische Union) mithilfe von Stichworten und unter Verwendung von digitalen Präsentationsformen flüssig und weitgehend frei vor und stellen ihren eigenen Standpunkt etwas ausführlicher dar.",
+      "lessons": [
+        "fr11-presentation-stichworte"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Präsentation mit Standpunkt tragen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.5",
+      "kind": "expectation",
+      "competence": "bewältigen, auch virtuell, weniger routinemäßige Gesprächssituationen und geben präzise Auskünfte, z. B. in Bewerbungsgesprächen.",
+      "lessons": [
+        "fr11-entretien-non-routinier"
+      ],
+      "status": "supported",
+      "evidence": "„Ungewohnte Gesprächssituationen bewältigen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.6",
+      "kind": "expectation",
+      "competence": "nehmen in Gesprächen und Diskussionen unter Verwendung mehrerer Argumente etwas differenzierter zu den Standpunkten anderer Stellung, drücken sachlich Überzeugungen, Meinungen, Zustimmung und Ablehnung aus und werden selbst initiativ, ggf. auch in Videokonferenzen.",
+      "lessons": [
+        "fr11-discussion-argumentee"
+      ],
+      "status": "supported",
+      "evidence": "„Positionen differenziert diskutieren“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.7",
+      "kind": "expectation",
+      "competence": "verfassen zunehmend längere Texte (u. a. zu Bildimpulsen und Zitaten) zu einer größeren Bandbreite von Themen.",
+      "lessons": [
+        "fr11-ecrire-long-image-citation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte zu Bild und Zitat verfassen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.8",
+      "kind": "expectation",
+      "competence": "verfassen einen Lebenslauf und Bewerbungsschreiben, in denen sie auf Stellenangebote aus der frankophonen Welt reagieren.",
+      "lessons": [
+        "fr11-cv-demande-stage"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebenslauf und Bewerbung für die Praxis“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.9",
+      "kind": "expectation",
+      "competence": "argumentieren etwas differenzierter, indem sie Problemstellungen zu vertrauten Themen aus unterschiedlichen Perspektiven betrachten, ihren Standpunkt strukturiert darlegen und auf überzeugende Weise ihre Meinung äußern und begründen, u. a. in einem commentaire personnel .",
+      "lessons": [
+        "fr11-commentaire-personnel"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein commentaire personnel strukturieren“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.10",
+      "kind": "expectation",
+      "competence": "berücksichtigen bei der Texterstellung ggf. die Konventionen der geforderten Textsorte (u. a. Bewerbungsschreiben, commentaire personnel ) sowie den Situations- und Adressatenbezug, u. a. ausformulierter Blogbeitrag.",
+      "lessons": [
+        "fr11-conventions-situation"
+      ],
+      "status": "implemented",
+      "evidence": "„Textsorte, Situation und Adressat berücksichtigen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.11",
+      "kind": "expectation",
+      "competence": "erstellen ihre Texte strukturiert und kohärent und verwenden der jeweiligen Textart angemessene Konnektoren und Überleitungen.",
+      "lessons": [
+        "fr11-coherence-connecteurs"
+      ],
+      "status": "implemented",
+      "evidence": "„Textkohärenz und passende Konnektoren“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.12",
+      "kind": "expectation",
+      "competence": "behelfen sich bei Formulierungsschwierigkeiten mit geeigneten, auch digitalen, Hilfsmitteln und überarbeiten ihre Texte sprachlich und stilistisch, z. B. in Bezug auf Idiomatik und Sprachniveau.",
+      "lessons": [
+        "fr11-reviser-style-outils"
+      ],
+      "status": "implemented",
+      "evidence": "„Formulierungen mit Hilfsmitteln überarbeiten“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.13",
+      "kind": "expectation",
+      "competence": "dolmetschen längere, etwas komplexere Gespräche und Äußerungen zu bekannten Themen (z. B. persönliche Zukunftspläne, aktuelle Anlässe) bzw. geben deren Inhalte zusammenfassend wieder.",
+      "lessons": [
+        "fr11-mediation-orale-longue"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Gespräche sinnvoll vermitteln“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.14",
+      "kind": "expectation",
+      "competence": "übertragen, vom Deutschen ins Französische und vereinzelt auch umgekehrt, mündlich bzw. schriftlich sowie situations- und adressatengerecht die geforderten Informationen aus längeren, zunehmend komplexen, auch digitalen Texten, deren Inhalt sich auf ihre erweiterte Lebenswelt bezieht, z. B. Rezensionen von Filmen und literarischen Texten, Studienangebote, interkulturell relevante Aspekte in den deutsch-französischen Beziehungen.",
+      "lessons": [
+        "fr11-mediation-texte-complexes"
+      ],
+      "status": "supported",
+      "evidence": "„Komplexe Texte adressatengerecht übertragen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.15",
+      "kind": "expectation",
+      "competence": "wenden geeignete Übertragungs- und Umschreibungsstrategien an.",
+      "lessons": [
+        "fr11-strategies-paraphrase"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategisch umschreiben und übertragen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.1",
+      "kind": "expectation",
+      "competence": "verbessern Texte stilistisch: « sans » / « après » / « avant de » + infinitif gérondif deux pronoms objets / « en » / « y » : place pronoms démonstratifs",
+      "lessons": [
+        "fr11-sans-apres-avant-infinitif",
+        "fr11-gerondif",
+        "fr11-deux-pronoms-y-en",
+        "fr11-pronoms-demonstratifs"
+      ],
+      "status": "implemented",
+      "evidence": "„Satzverkürzung mit « sans », « après » und « avant de »“; „Das gérondif für Gleichzeitigkeit, Art und Bedingung“; „Zwei Objektpronomen sowie « y » und « en » ordnen“; „Demonstrativbegleiter und Demonstrativpronomen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.2",
+      "kind": "expectation",
+      "competence": "beziehen sich genauer, ggf. wertend, auf Sachverhalte: proposition relative avec « ce qui », « ce que » proposition relative avec « dont », préposition + « qui », préposition + « lequel »",
+      "lessons": [
+        "fr11-ce-qui-ce-que",
+        "fr11-relatifs-dont-prepositions"
+      ],
+      "status": "implemented",
+      "evidence": "„« Ce qui » und « ce que » im Relativsatz“; „« Dont », « préposition + qui » und « préposition + lequel »“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.3",
+      "kind": "expectation",
+      "competence": "optimieren Texte selbständig sprachlich, indem sie wichtige Grammatikkapitel wiederholen und vertiefen, u. a.: verbes irréguliers temps et modes",
+      "lessons": [
+        "fr11-verbes-irreguliers",
+        "fr11-temps-modes-revision"
+      ],
+      "status": "implemented",
+      "evidence": "„Unregelmäßige Verben gezielt vertiefen“; „Zeiten und Modi gezielt wiederholen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.1",
+      "kind": "expectation",
+      "competence": "beherrschen im Rahmen der erarbeiteten Kommunikationssituationen und Themen einen ausreichend breiten Wortschatz, der es ihnen ermöglicht, sich zu im Unterricht behandelten Themen von allgemeinem und individuellem Interesse zu äußern.",
+      "lessons": [
+        "fr11-vocabulaire-thematique"
+      ],
+      "status": "implemented",
+      "evidence": "„Breites Themenvokabular produktiv nutzen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.2",
+      "kind": "expectation",
+      "competence": "umschreiben flexibel und formulieren geschickt um.",
+      "lessons": [
+        "fr11-paraphraser-flexiblement"
+      ],
+      "status": "implemented",
+      "evidence": "„Flexibel und gezielt umschreiben“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.3",
+      "kind": "expectation",
+      "competence": "verfügen über den erforderlichen Basiswortschatz zur Realisierung von Schreibabsichten in einfachen argumentativen Texten und äußern ihre Meinung zu vertrauten Fragestellungen etwas differenzierter.",
+      "lessons": [
+        "fr11-vocabulaire-argumentatif"
+      ],
+      "status": "implemented",
+      "evidence": "„Differenzierter argumentativer Grundwortschatz“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.4",
+      "kind": "expectation",
+      "competence": "nutzen den für den Lernbereich Text- und Medienkompetenzen erforderlichen Funktionswortschatz.",
+      "lessons": [
+        "fr11-vocabulaire-analyse-medias"
+      ],
+      "status": "implemented",
+      "evidence": "„Funktionswortschatz für Text- und Medienanalyse“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.5",
+      "kind": "expectation",
+      "competence": "erschließen eigenständig auch umfangreicheren Wortschatz aus dem situativen Kontext sowie aufgrund ihres Weltwissens bzw. ihrer Vorkenntnisse aus anderen Sprachen und erweitern so ihre Redemittel.",
+      "lessons": [
+        "fr11-vocabulaire-contexte"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannten Wortschatz aus Kontext und Vorwissen erschließen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.3",
+      "code": "1.2.3.1",
+      "kind": "expectation",
+      "competence": "verwenden ein zunehmend gefestigtes Repertoire typischer Aussprache- und Intonationsmuster.",
+      "lessons": [
+        "fr11-repertoire-prononciation"
+      ],
+      "status": "supported",
+      "evidence": "„Ein festes Aussprache- und Intonationsrepertoire“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.3",
+      "code": "1.2.3.2",
+      "kind": "expectation",
+      "competence": "sprechen auch bei Präsentationen und längeren freien Äußerungen korrekt, im Allgemeinen flüssig sowie annähernd authentisch und artikulieren und betonen dabei bewusst.",
+      "lessons": [
+        "fr11-parler-correct-fluide"
+      ],
+      "status": "supported",
+      "evidence": "„Korrekt, flüssig und bewusst betonen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.1",
+      "kind": "expectation",
+      "competence": "stellen etwas vertieftere Reflexionen an über bedeutende soziale, politische und kulturelle Gegebenheiten, welche die Gesellschaft und insbesondere das Leben Gleichaltriger in frankophonen Ländern prägen, betrachten diese von verschiedenen Seiten und vergleichen sie kritisch mit der eigenen Lebenswirklichkeit.",
+      "lessons": [
+        "fr11-jeunes-francophones"
+      ],
+      "status": "implemented",
+      "evidence": "„Jugendleben aus mehreren frankophonen Perspektiven“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.2",
+      "kind": "expectation",
+      "competence": "vergleichen ihre aufgrund der Beschäftigung mit etwas komplexeren, auch politischen, Texten und Dokumenten, auch in digitalen Medien, gewonnenen Einblicke in aktuelle Ereignisse in Frankreich und Belgien kritisch mit den Gegebenheiten in Deutschland, vor allem auch vor dem Hintergrund des europäischen Gedankens.",
+      "lessons": [
+        "fr11-france-belgique-europe"
+      ],
+      "status": "supported",
+      "evidence": "„Frankreich, Belgien und Deutschland im europäischen Kontext“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.3",
+      "kind": "expectation",
+      "competence": "wägen verschiedene Perspektiven in Bezug auf Einstellungen, Werte und Überzeugungen in der Auseinandersetzung mit unterschiedlichen Kulturen in frankophonen Ländern ab, wobei sie Empathie und Toleranz zeigen.",
+      "lessons": [
+        "fr11-perspectives-valeurs-empathie"
+      ],
+      "status": "implemented",
+      "evidence": "„Perspektiven und Werte mit Empathie abwägen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.1",
+      "kind": "expectation",
+      "competence": "erschließen und analysieren weitgehend selbständig informierende und argumentierende sowie fiktionale, auch multimodale, Texte (u. a. Jugendliteratur, BD ) bezüglich Inhalt und Aufbau.",
+      "lessons": [
+        "fr11-structure-texte-multimodal"
+      ],
+      "status": "implemented",
+      "evidence": "„Inhalt und Aufbau informierender, argumentierender und fiktionaler Texte“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.2",
+      "kind": "expectation",
+      "competence": "beantworten auch komplexere Inhaltsfragen zu etwas längeren Texten und fassen konkrete inhaltliche Aspekte, ggf. auch Texte oder Textteile, strukturiert zusammen.",
+      "lessons": [
+        "fr11-questions-resumer"
+      ],
+      "status": "implemented",
+      "evidence": "„Komplexe Inhaltsfragen beantworten und strukturieren“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.3",
+      "kind": "expectation",
+      "competence": "beschreiben und analysieren einfache Karikaturen und äußern sich grundlegend zu deren Intention und Wirkung.",
+      "lessons": [
+        "fr11-caricature-intention"
+      ],
+      "status": "implemented",
+      "evidence": "„Karikaturen beschreiben und deuten“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.4",
+      "kind": "expectation",
+      "competence": "analysieren auch etwas anspruchsvollere Texte und deren Wirkung mithilfe ihres Wissens über Textsorten und Gestaltungsmittel wie häufig auftretende Stilmittel (z. B. Metapher, Parallelismus), auch im Hinblick auf Wahrheitsgehalt und Tendenz, besonders auch in digitalen Medien, unterscheiden kritisch zwischen Information und Meinungsäußerung und belegen ihre Erkenntnisse an passenden Textstellen.",
+      "lessons": [
+        "fr11-style-verite-tendance"
+      ],
+      "status": "implemented",
+      "evidence": "„Stilmittel, Wahrheitsgehalt und Tendenz prüfen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.5",
+      "kind": "expectation",
+      "competence": "erschließen in fiktionalen Texten – auch implizite – Beziehungen zwischen Protagonisten.",
+      "lessons": [
+        "fr11-relations-personnages"
+      ],
+      "status": "implemented",
+      "evidence": "„Implizite Beziehungen zwischen Figuren erschließen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.6",
+      "kind": "expectation",
+      "competence": "nehmen bewusst die emotionale und ästhetische Wirkung von multimodalen Texten wahr und analysieren diese unter Berücksichtigung typischer Gestaltungsmittel und ihres Hintergrundwissens.",
+      "lessons": [
+        "fr11-multimodal-emotion-esthetique"
+      ],
+      "status": "implemented",
+      "evidence": "„Emotionale und ästhetische Wirkung multimodaler Texte“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.7",
+      "kind": "expectation",
+      "competence": "gestalten Texte kreativ (z. B. Fortschreiben eines fiktionalen Textes, Perspektivwechsel) und setzen dabei bewusst gestalterische Mittel ein.",
+      "lessons": [
+        "fr11-reecriture-perspective"
+      ],
+      "status": "implemented",
+      "evidence": "„Fiktional fortschreiben und Perspektive wechseln“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.1",
+      "kind": "expectation",
+      "competence": "wenden in Eigeninitiative eine an ihren individuellen Bedürfnissen und Zielen orientierte Auswahl von Strategien des Sprachenlernens an (z. B. unterschiedliche Verfahren der Wortschatzarbeit) und greifen dabei gezielt auch auf Online-Angebote zurück wie Hördokumente oder Modelltexte für eigene Textproduktionen aus dem Internet.",
+      "lessons": [
+        "fr11-apprendre-strategies"
+      ],
+      "status": "supported",
+      "evidence": "„Lernstrategien und Online-Angebote gezielt auswählen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.2",
+      "kind": "expectation",
+      "competence": "nutzen selbständig das jeweils passende, auch digitale, Hilfsmittel zum Nachschlagen und Lernen, auch das einsprachige (Online-)Wörterbuch nach entsprechender Einführung.",
+      "lessons": [
+        "fr11-dictionnaire-monolingue"
+      ],
+      "status": "implemented",
+      "evidence": "„Das einsprachige Wörterbuch selbständig nutzen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.3",
+      "kind": "expectation",
+      "competence": "wenden einige elementare Techniken des wissenschaftlichen Arbeitens an, z. B. einfache Literaturrecherche, Exzerpieren, Verwendung von Textbelegen.",
+      "lessons": [
+        "fr11-travail-scientifique"
+      ],
+      "status": "implemented",
+      "evidence": "„Einfach wissenschaftlich recherchieren, exzerpieren und belegen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.4",
+      "kind": "expectation",
+      "competence": "nutzen aufgrund ihrer Kenntnisse der Erstsprache, des Englischen und ggf. weiterer Fremdsprachen ein breites Verständnis für den Systemcharakter von Sprache (z. B. gérondif / gerund , Stilebenen), um ihre Französischkenntnisse zu erweitern und ihren Stil zu verbessern.",
+      "lessons": [
+        "fr11-langues-comparer"
+      ],
+      "status": "implemented",
+      "evidence": "„Deutsch, Englisch und weitere Sprachen zum Lernen nutzen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.5",
+      "kind": "expectation",
+      "competence": "setzen adäquate Strategien zum Hör-/Hörseh- und Leseverstehen (z. B. kursorisch, selektiv, detailliert, kombinierend) sowie zur mündlichen und schriftlichen Sprachproduktion routiniert ein.",
+      "lessons": [
+        "fr11-strategies-comprendre-produire"
+      ],
+      "status": "implemented",
+      "evidence": "„Rezeptions- und Produktionsstrategien kombinieren“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.1",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+      "lessons": [
+        "fr11-vie-jeunes",
+        "fr11-orientation-candidatures",
+        "fr11-belgique-bruxelles",
+        "fr11-environnement-solutions",
+        "fr11-relations-franco-allemandes-europe",
+        "fr11-actualite-methode",
+        "fr11-roman-jeunesse",
+        "fr11-bd-diversite",
+        "fr11-numerique-chances-risques",
+        "fr11-belgique-multilinguisme",
+        "fr11-identite-culturelle-arts"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“; „Berufliche Orientierung und Bewerbungen in frankophoner Praxis“; „Belgien und Bruxelles im europäischen Alltag“; „Umweltprobleme und Lösungswege“; „Deutsch-französische Beziehungen und die Europäische Union“; „Aktuelle Anlässe prüfen und einordnen“; „Einen Jugendroman erschließen“; „Französischsprachige Comics in ihrer Vielfalt“; „Chancen und Risiken der Digitalisierung“; „Sprachenvielfalt in Belgien reflektieren“; „Kulturelle Identität in Film, Musik und Bildender Kunst“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.2",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und Kultur auseinander.",
+      "lessons": [
+        "fr11-vie-jeunes",
+        "fr11-orientation-candidatures",
+        "fr11-belgique-bruxelles",
+        "fr11-environnement-solutions",
+        "fr11-relations-franco-allemandes-europe",
+        "fr11-actualite-methode",
+        "fr11-roman-jeunesse",
+        "fr11-bd-diversite",
+        "fr11-numerique-chances-risques",
+        "fr11-belgique-multilinguisme",
+        "fr11-identite-culturelle-arts"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“; „Berufliche Orientierung und Bewerbungen in frankophoner Praxis“; „Belgien und Bruxelles im europäischen Alltag“; „Umweltprobleme und Lösungswege“; „Deutsch-französische Beziehungen und die Europäische Union“; „Aktuelle Anlässe prüfen und einordnen“; „Einen Jugendroman erschließen“; „Französischsprachige Comics in ihrer Vielfalt“; „Chancen und Risiken der Digitalisierung“; „Sprachenvielfalt in Belgien reflektieren“; „Kulturelle Identität in Film, Musik und Bildender Kunst“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.3",
+      "kind": "content",
+      "competence": "Gesellschaft: junge Menschen, u. a. Lebensstil, Ausbildung, Zukunftsperspektiven, zwischenmenschliche Beziehungen",
+      "lessons": [
+        "fr11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.4",
+      "kind": "content",
+      "competence": "berufliche Orientierung: Schreiben von Bewerbungen, z. B. für Praktika in Frankreich oder bei französischen Firmen in Deutschland bzw. für einen Studienaufenthalt",
+      "lessons": [
+        "fr11-orientation-candidatures"
+      ],
+      "status": "implemented",
+      "evidence": "„Berufliche Orientierung und Bewerbungen in frankophoner Praxis“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.5",
+      "kind": "content",
+      "competence": "Geographie und Umwelt: Belgien (u. a. Bruxelles ), auch als Sitzland zahlreicher europäischer Institutionen",
+      "lessons": [
+        "fr11-belgique-bruxelles"
+      ],
+      "status": "implemented",
+      "evidence": "„Belgien und Bruxelles im europäischen Alltag“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.6",
+      "kind": "content",
+      "competence": "Einblicke in Umweltprobleme und mögliche Lösungswege, z. B. Klimawandel, Verkehr, Nachhaltigkeit",
+      "lessons": [
+        "fr11-environnement-solutions"
+      ],
+      "status": "implemented",
+      "evidence": "„Umweltprobleme und Lösungswege“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.7",
+      "kind": "content",
+      "competence": "Politik und Geschichte: deutsch-französische Beziehungen im europäischen Kontext und die Bedeutung der Europäischen Union",
+      "lessons": [
+        "fr11-relations-franco-allemandes-europe"
+      ],
+      "status": "implemented",
+      "evidence": "„Deutsch-französische Beziehungen und die Europäische Union“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.8",
+      "kind": "content",
+      "competence": "Aufgreifen von aktuellen Anlässen, z. B. politisches Tagesgeschehen, kulturelle Veranstaltungen, Sportereignisse",
+      "lessons": [
+        "fr11-actualite-methode"
+      ],
+      "status": "supported",
+      "evidence": "„Aktuelle Anlässe prüfen und einordnen“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.9",
+      "kind": "content",
+      "competence": "Kultur und Literatur: ein Jugendroman",
+      "lessons": [
+        "fr11-roman-jeunesse"
+      ],
+      "status": "implemented",
+      "evidence": "„Einen Jugendroman erschließen“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.10",
+      "kind": "content",
+      "competence": "französischsprachige Comics in ihrer Vielfalt",
+      "lessons": [
+        "fr11-bd-diversite"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Comics in ihrer Vielfalt“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.11",
+      "kind": "content",
+      "competence": "Chancen und Risiken der Digitalisierung und des Lebens in einer zunehmend digitalisierten Welt, u. a. Teilhabe und Zugang zu Informationen versus Beeinflussungs- und Manipulationsmöglichkeiten in verschiedenen Lebensbereichen",
+      "lessons": [
+        "fr11-numerique-chances-risques"
+      ],
+      "status": "implemented",
+      "evidence": "„Chancen und Risiken der Digitalisierung“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.12",
+      "kind": "content",
+      "competence": "Sprachreflexion: Sprachenvielfalt in Belgien",
+      "lessons": [
+        "fr11-belgique-multilinguisme"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachenvielfalt in Belgien reflektieren“: Erklärung, Beispiel, Schnellcheck, Werkstatt, Textfall und zwei Aufgaben stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.13",
+      "kind": "content",
+      "competence": "thematische Sequenz: kulturelle Identität Frankreichs und ggf. zusätzlich Einblicke in die kulturelle Identität eines anderen frankophonen Landes im Spiegel von Film, Musik und Bildender Kunst",
+      "lessons": [
+        "fr11-identite-culturelle-arts"
+      ],
+      "status": "supported",
+      "evidence": "„Kulturelle Identität in Film, Musik und Bildender Kunst“: Die App bereitet die Kompetenz mit Material, Werkstatt, Textfall und zwei Aufgaben vor; reale Audio-, Sprech-, Präsentations-, Recherche- oder Kunstpraxis bleibt ergänzend im Unterricht."
+    }
+  ],
+  "optional_lessons": [],
+  "optional_note": "Alle 56 Lektionen sind an mindestens eine F11-Kompetenz oder einen ausdrücklich genannten Themeninhalt des aktuellen Fachlehrplans gebunden."
+}

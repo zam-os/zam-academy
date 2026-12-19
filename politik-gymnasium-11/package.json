@@ -1,0 +1,23 @@
+{
+  "name": "zam-academy-politik-gymnasium-11",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Politik und Gesellschaft für das bayerische Gymnasium (Jahrgangsstufe 11, alle Ausbildungsrichtungen zweistündig sowie vertieft für das SWG dreistündig, LehrplanPLUS Bayern): demografischer Wandel und Wertewandel, politische Willensbildung im Medienzeitalter, demokratischer Rechtsstaat und wehrhafte Demokratie, föderale und direkte Demokratie sowie globale Politik und Vereinte Nationen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.1.5",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^4.1.10"
+  },
+  "license": "Apache-2.0"
+}

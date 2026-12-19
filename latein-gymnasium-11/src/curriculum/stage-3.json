@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "l11-phil-anfang",
+    "stage": "denken",
+    "title": "Vom Staunen zum Namen Philosophie",
+    "skill": "Die Ursprünge bei den Vorsokratikern (Thales) und die Deutung des Worts philosophia durch Pythagoras erfassen",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-30",
+      "L11-31"
+    ],
+    "paragraphs": [
+      "Lange bevor Römer Philosophie lasen, begannen griechische Denker an der Küste Kleinasiens (in Milet) damit, die Welt nicht mehr nur mit Göttermythen zu erklären, sondern nach einem vernünftig erkennbaren Urprinzip (initium rerum) zu fragen. In Ciceros De natura deorum 1,25 berichtet der Epikureer Velleius vom ersten dieser Vorsokratiker: Thales von Milet erklärte das Wasser (aquam) zum Urstoff aller Dinge und verband es mit einem ordnenden Geist (mens) – und sogleich setzt Velleius nach dem Doppelpunkt seinen eigenen kritischen Einwand dagegen (si dei possunt …).",
+      "Während solche frühen Denker einfach „Weise“ (sapientes) hießen, soll Pythagoras – wie Cicero in den Tusculanen (5,8–9) überliefert – aus Bescheidenheit einen neuen Namen gewählt haben: Er nenne sich nicht Weiser, sondern „Liebhaber / Suchender der Weisheit“ (philosophus, wörtlich sapientiae studiosus).",
+      "Sein Gleichnis vom Festmarkt bei den Spielen (mercatum ludorum) erklärt diese Haltung anschaulich: Die einen jagen nach sportlichem Siegerkranz (Ruhm), die anderen nach Gewinn im Handel (Geld), doch eine kleine dritte Gruppe – die würdigste – schaut nur aufmerksam zu (visendi causa), um das Wesen und das Wie der Dinge zu verstehen."
+    ],
+    "material": "Pythagoram autem respondisse similem sibi videri vitam hominum et mercatum eum, qui haberetur maxumo ludorum apparatu totius Graeciae celebritate; nam ut illic alii corporibus exercitatis gloriam et nobilitatem coronae peterent, alii emendi aut vendendi quaestu et lucro ducerentur, esset autem quoddam genus eorum, idque vel maxime ingenuum, qui nec plausum nec lucrum quaererent, sed visendi causa venirent studioseque perspicerent, quid ageretur et quo modo, item nos quasi in mercatus quandam celebritatem ex urbe aliqua sic in hanc vitam ex alia vita et natura profectos alios gloriae servire, alios pecuniae, raros esse quosdam, qui ceteris omnibus pro nihilo habitis rerum naturam studiose intuerentur; hos se appellare sapientiae studiosos—id est enim philosophos -; et ut illic liberalissimum esset spectare nihil sibi adquirentem, sic in vita longe omnibus studiis contemplationem rerum, cognitionemque praestare.",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,9 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Der Epikureer Velleius über Thales von Milet und sein Einwand (Cicero, De natura deorum 1,25) · Original",
+      "language": "la",
+      "text": "Thales enim Milesius, qui primus de talibus rebus quaesivit, aquam dixit esse initium rerum, deum autem eam mentem, quae ex aqua cuncta fingeret: si dei possunt esse sine sensu; et mentem cur aquae adiunxit, si ipsa mens constare potest vacans corpore?"
+    },
+    "sourceIds": [
+      "tusc5",
+      "nd1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Wege des frühen Denkens im Mittelmeerraum",
+      "caption": "Von Ionien (Milet) über Griechenland bis nach Unteritalien und Rom.",
+      "geography": {
+        "shape": "griechenland",
+        "water": "Mare Aegaeum · Mare Ionium",
+        "region": "Milet · Athen · Großgriechenland"
+      },
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Milet · Vorsokratiker",
+          "badge": "Milet (Thales)",
+          "detail": "Thales und die Naturphilosophen Ioniens suchen einen vernünftigen Urstoff der Natur (initium rerum)."
+        },
+        {
+          "id": "part-2",
+          "label": "Peloponnes · Phlius",
+          "badge": "Phlius · Pythagoras",
+          "detail": "Im Gespräch mit Fürst Leon deutet Pythagoras das Leben als Festmarkt und prägt den Namen philosophus."
+        },
+        {
+          "id": "part-3",
+          "label": "Unteritalien & Rom",
+          "badge": "Magna Graecia",
+          "detail": "Pythagoras wirkt in Unteritalien; später übersetzt und überliefert Cicero diese Lehren für Rom."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Gruppe im Gleichnis des Pythagoras (Tusc. 5,9) entspricht den Philosophen?",
+      "answer": "Die wenigen Zuschauer, die ohne Streben nach Beifall oder Gewinn die Natur aufmerksam erforschen.",
+      "wrong": [
+        "Die Wettkämpfer, die durch hartes Training den Siegeskranz erlangen wollen.",
+        "Die Kaufleute, die auf dem Festmarkt möglichst viel Gewinn erzielen."
+      ],
+      "explanation": "Pythagoras trennt drei Lebensformen: Ruhmsucht (gloria), Geldgier (pecunia) und freie Erkenntnis (contemplatio rerum).",
+      "hint": "Suche im zweiten Teil der AcI-Rede die dritte Gruppe nach alii … alios … raros esse quosdam."
+    },
+    "takeaway": "Griechische Philosophie beginnt mit der Frage nach dem Urprinzip (Thales) und versteht sich nach Pythagoras als zweckfreies Erforschen der Wirklichkeit.",
+    "practice": [
+      {
+        "prompt": "Welchen lateinischen Ausdruck nennt Cicero in Tusc. 5,9 als wörtliche Erklärung für philosophos („nach Weisheit Strebende“)?",
+        "answers": [
+          "sapientiae studiosos"
+        ],
+        "hint": "Es steht direkt vor id est enim philosophos.",
+        "feedback": "sapientiae studiosos übersetzt griechisch philosophos genau: Suchende der Weisheit."
+      },
+      {
+        "prompt": "Welchen Urstoff der Dinge (initium rerum) nennt Thales von Milet laut De natura deorum 1,25?",
+        "answers": [
+          "aquam",
+          "aqua",
+          "Wasser",
+          "das Wasser"
+        ],
+        "hint": "Suche im verwandten Text nach quaesivit, … dixit esse initium rerum.",
+        "feedback": "Thales sah im Wasser (aqua) das Grundelement, aus dem ein Geist alles formt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Teil von Tusc. 5,9 (item nos quasi … praestare) und ordne die drei Lebensziele aus dem Gleichnis in eigenen Worten.",
+        "model": "Ebenso dienten wir, die wir gleichsam in das Gedränge eines großen Marktes aus irgendeiner Stadt – so in dieses Leben aus einem anderen Leben und einer anderen Natur – aufgebrochen sind, teils dem Ruhm, teils dem Geld; einige wenige aber gebe es, die alles Übrige für nichts achteten und die Natur der Dinge eifrig betrachteten; diese nenne er nach Weisheit Strebende – denn das bedeutet „Philosophen“ –; und wie es dort am freiesten sei, ohne etwas für sich zu erwerben zuzuschauen, so übertreffe im Leben bei Weitem alle Beschäftigungen das Betrachten und Erkennen der Dinge. Die drei Lebensziele sind: 1. äußerer Ruhm und Erfolg, 2. Geld und Besitz, 3. geistige Erkenntnis um ihrer selbst willen.",
+        "criteria": [
+          "Abhängige Infinitive im fortgesetzten AcI (servire, esse, appellare, praestare) richtig wiedergegeben.",
+          "Drei Gruppen des Gleichnisses klar voneinander getrennt.",
+          "Vorrang der contemplatio rerum herausgestellt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Thales’ Frage nach der Natur (De nat. deor. 1,25) und Pythagoras’ Festmarkt-Gleichnis mit modernen Ansprüchen an Schule und Wissenschaft: Brauchen wir „zweckfreies“ Nachdenken, auch wenn es weder sofort Geld noch Ruhm bringt?",
+        "model": "Pythagoras nennt die Zuschauer liberalissimum („eines freien Menschen am würdigsten“), weil sie nicht sofort auf Nutzen oder Beifall schauen. Ohne diese Neugier, einfach verstehen zu wollen, wie die Welt funktioniert (wie bei Thales’ Frage nach dem Urprinzip), gäbe es weder Grundlagenforschung noch unabhängige Kritik an Werten. Auch heute braucht Bildung Raum für zweckfreies Nachdenken neben beruflicher Verwertbarkeit.",
+        "criteria": [
+          "Verbindung von Pythagoras’ liberalissimum und Thales’ Forscherfrage hergestellt.",
+          "Spannung zwischen Nützlichkeitsdruck und freier Erkenntnis diskutiert.",
+          "Eigene begründete Stellungnahme zur Bedeutung heute formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die drei Gruppen des Festmarkts zu.",
+          "before": "gloriae servire · pecuniae servire",
+          "after": "Gegenpol",
+          "options": [
+            "rerum naturam intueri (Erkenntnis)",
+            "proeliis vincere (Krieg)",
+            "leges scribere (Gesetzgebung)"
+          ],
+          "answer": "rerum naturam intueri (Erkenntnis)",
+          "explanation": "Nur wenige wählen die uneigennützige Betrachtung der Welt."
+        },
+        {
+          "label": "Erkläre den Namen philosophus.",
+          "before": "sapientiae studiosus",
+          "after": "",
+          "options": [
+            "Bescheidenheit: Suchender statt Wissender",
+            "Anspruch auf allwissende Herrschaft",
+            "Berufsbezeichnung eines Arztes"
+          ],
+          "answer": "Bescheidenheit: Suchender statt Wissender",
+          "explanation": "Pythagoras vermeidet das stolze Wort „Weiser“ (sapiens)."
+        },
+        {
+          "label": "Bestimme den Schritt des Thales.",
+          "before": "aquam dixit esse initium rerum",
+          "after": "",
+          "options": [
+            "Naturerklärung durch Vernunft statt Mythos",
+            "Verbot der Geometrie in Ägypten",
+            "Gleichsetzung der Götter mit Sternbildern"
+          ],
+          "answer": "Naturerklärung durch Vernunft statt Mythos",
+          "explanation": "Die Vorsokratiker suchen rationale Ursachen hinter den Naturerscheinungen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-sokrates",
+    "stage": "denken",
+    "title": "Sokrates holt die Philosophie vom Himmel",
+    "skill": "Die sokratische Wende von der Naturphilosophie zur Ethik und Lebensführung erklären",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-29",
+      "L11-31",
+      "L11-33"
+    ],
+    "paragraphs": [
+      "Bis ins fünfte Jahrhundert v. Chr. erforschten die griechischen Philosophen vor allem Zahlen, Bewegungen des Kosmos und die Entstehung der Welt (siderum magnitudines intervalla cursus). In Athen aber leitete Sokrates (469–399 v. Chr.) eine Wende ein, die das europäische Denken dauerhaft veränderte.",
+      "Cicero fasst diese Tat in den Tusculanen (5,10) in einem einzigen leuchtenden Satz zusammen: Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere. Mit vier steigenden Verben (Klimax) beschreibt er, wie Denken vom fernen Sternenhimmel in die Städte, ja in die privaten Häuser gelangt.",
+      "Im Zentrum steht fortan nicht mehr nur das Was der Natur, sondern wie der Mensch gut, gerecht und glücklich lebt (de vita et moribus). In einer bekannten Stelle aus dem Gorgias (Tusc. 5,35) antwortet Sokrates auf die Frage nach dem mächtigen Makedonenkönig Archelaos, dem Sohn des Perdikkas (nicht zu verwechseln mit dem Naturphilosophen Archelaos in Tusc. 5,10) – und überträgt dies sogleich auch auf den Großkönig der Perser: Er wisse nicht, ob jener glücklich (beatus) sei, solange er nichts über dessen Bildung und Rechtschaffenheit wisse – denn nur Rechtschaffene seien glücklich (bonos beatos, improbos miseros)."
+    ],
+    "material": "Sed ab antiqua philosophia usque ad Socratem, qui Archelaum, Anaxagorae discipulum, audierat, numeri motusque tractabantur, et unde omnia orerentur quove reciderent, studioseque ab is siderum magnitudines intervalla cursus anquirebantur et cuncta caelestia. Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere.\n\nVelut in Gorgia Socrates, cum esset ex eo quaesitum, Archelaum Perdiccae filium, qui tum fortunatissimus haberetur, nonne beatum putaret, 'Haud scio' inquit; 'numquam enim cum eo conlocutus sum.—Ain tu? an aliter id scire non potes?—Nullo modo.—Tu igitur ne de Persarum quidem rege magno potes dicere, beatusne sit?—An ego possim, cum ignorem, quam sit doctus, quam vir bonus?—Quid? tu in eo sitam vitam beatam putas?—Ita prorsus existimo, bonos beatos, improbos miseros.—Miser ergo Archelaus?—Certe, si iniustus.'",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,10 und 5,35 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "tusc5",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Die sokratische Wende",
+      "caption": "Wie Sokrates die Philosophie vom Himmel in den Alltag und in die Ethik bringt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Frühe Kosmologie",
+          "badge": "cuncta caelestia",
+          "detail": "Vor Sokrates stehen Zahlen, Entstehen und Vergehen der Welt sowie die Bahnen der Gestirne im Vordergrund."
+        },
+        {
+          "id": "part-2",
+          "label": "Abstieg in die Stadt",
+          "badge": "e caelo in urbes",
+          "detail": "Vier Verben (devocavit – conlocavit – introduxit – coegit) führen das Denken bis ins eigene Haus."
+        },
+        {
+          "id": "part-3",
+          "label": "Maßstab des Glücks",
+          "badge": "bonos beatos",
+          "detail": "Nicht Reichtum oder Königsmacht, sondern Gerechtigkeit und Einsicht (vir bonus) machen glücklich."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Woran misst Sokrates laut Tusc. 5,35, ob ein mächtiger König wahrhaft glücklich (beatus) ist?",
+      "answer": "Daran, ob er gebildet und ein rechtschaffener, gerechter Mensch (vir bonus) ist.",
+      "wrong": [
+        "An der Größe seines Palastes und seines Goldschatzes in Persien.",
+        "Daran, wie viele Nachbarstaaten er militärisch unterworfen hat."
+      ],
+      "explanation": "Sokrates antwortet kompromisslos: bonos beatos, improbos miseros – nur moralische Rechtschaffenheit macht glücklich.",
+      "hint": "Lies die Schlusszeilen des Dialogs aus Tusc. 5,35 genau."
+    },
+    "takeaway": "Sokrates wendet die Philosophie von der Himmelskunde zur menschlichen Lebensführung: Glück hängt nicht an Macht, sondern an Charakter und Gerechtigkeit.",
+    "practice": [
+      {
+        "prompt": "Mit welcher lateinischen Verbform leitet Cicero in Tusc. 5,10 das „Herabrufen“ der Philosophie vom Himmel ein?",
+        "answers": [
+          "devocavit"
+        ],
+        "hint": "Suche nach Socrates autem primus philosophiam … e caelo.",
+        "feedback": "devocavit e caelo macht die Abstraktion greifbar und persönlich."
+      },
+      {
+        "prompt": "Wie lautet der kurze lateinische Merksatz des Sokrates am Ende von Tusc. 5,35 für „die Guten (sind) glücklich“?",
+        "answers": [
+          "bonos beatos"
+        ],
+        "hint": "Er steht unmittelbar vor improbos miseros.",
+        "feedback": "bonos beatos, improbos miseros verknüpft Glück (vita beata) untrennbar mit Moral."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Tusc. 5,10 (Sed ab antiqua … quaerere) und erkläre an den Verben, wie Cicero den Wandel des Denkens rhetorisch gestaltet.",
+        "model": "Aber von der alten Philosophie bis zu Sokrates, der Archelaus, den Schüler des Anaxagoras, gehört hatte, wurden Zahlen und Bewegungen behandelt und woher alles entstehe oder wohin es zurückfalle, und eifrig wurden von ihnen Größen, Abstände und Bahnen der Gestirne und alle Himmelserscheinungen erforscht. Sokrates aber rief als Erster die Philosophie vom Himmel herab, siedelte sie in den Städten an, führte sie sogar in die Häuser ein und zwang sie, nach Leben, Sitten und nach guten und schlechten Dingen zu fragen. Durch die dreigliedrige bzw. viergliedrige Steigerung (Klimax: devocavit – conlocavit – introduxit – coegit) verengt sich der Raum Schritt für Schritt vom Kosmos bis zum eigenen Alltag.",
+        "criteria": [
+          "Indirekte Fragesätze unde omnia orerentur quove reciderent richtig übersetzt.",
+          "Asyndeton siderum magnitudines intervalla cursus sauber wiedergegeben.",
+          "Steigernde Bewegung der vier Verben in der Erklärung herausgearbeitet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Prüfe Sokrates’ These aus dem Gorgias-Gespräch (Tusc. 5,35): Stimmt es, dass ein ungerechter Mensch trotz Reichtum und Erfolg unglücklich (miser) ist? Diskutiere ein Gegenargument und deine eigene Haltung.",
+        "model": "Ein Gegenargument könnte lauten, dass rücksichtslose Menschen subjektiv oft zufrieden wirken, solange sie Macht und Wohlstand genießen und keine Strafe fürchten. Sokrates meint mit beatus jedoch nicht flüchtiges Wohlgefühl, sondern ein im Ganzen gelungenes, vor dem eigenen Gewissen und der Gemeinschaft verantwortetes Leben. Selbst wenn äußerer Wohlstand kurzfristig verlockt, untergraben Ungerechtigkeit und Misstrauen echte Beziehungen und innere Freiheit.",
+        "criteria": [
+          "Sokratische Gleichsetzung von Tugend/Gerechtigkeit und Glück präzise benannt.",
+          "Möglichen Einwand (subjektives Wohlgefühl vs. objektive Lebensqualität) diskutiert.",
+          "Begründetes eigenes Urteil formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme das Thema vor Sokrates.",
+          "before": "numeri, motus, siderum cursus",
+          "after": "",
+          "options": [
+            "Naturphilosophie und Astronomie",
+            "Prozessrhetorik vor dem Senat",
+            "mythologische Liebesdichtung"
+          ],
+          "answer": "Naturphilosophie und Astronomie",
+          "explanation": "Die Vorsokratiker fragten vor allem nach Kosmos, Ursprung und Gestirnen."
+        },
+        {
+          "label": "Verfolge die Klimax des Sokrates.",
+          "before": "e caelo → in urbibus → in domus",
+          "after": "",
+          "options": [
+            "Ethik erreicht jeden einzelnen Alltag",
+            "Philosophie wird ein Geheimkult im Tempel",
+            "nur Könige dürfen noch nachdenken"
+          ],
+          "answer": "Ethik erreicht jeden einzelnen Alltag",
+          "explanation": "Denken geht alle Bürger im privaten und öffentlichen Leben an."
+        },
+        {
+          "label": "Ordne den Glücksbegriff zu.",
+          "before": "Certe, si iniustus",
+          "after": "macht unglücklich",
+          "options": [
+            "Unrecht verfehlt das gute Leben trotz Reichtum",
+            "Armut verhindert jedes Denken",
+            "nur ein Gespräch mit einem Dichter hilft"
+          ],
+          "answer": "Unrecht verfehlt das gute Leben trotz Reichtum",
+          "explanation": "Für Sokrates zerstört Ungerechtigkeit die Seele mehr als äußerer Mangel."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-sokrates-tod",
+    "stage": "denken",
+    "title": "Gelassenheit im Angesicht des Todes",
+    "skill": "Sokrates’ Abschiedsrede in Tusc. 1 und Davids Gemälde unter ethischen Maßstäben deuten",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-31",
+      "L11-33",
+      "L11-34",
+      "L11-35"
+    ],
+    "paragraphs": [
+      "399 v. Chr. wurde Sokrates in Athen wegen angeblicher Gottlosigkeit und Verführung der Jugend zum Tod durch den Schierlingsbecher verurteilt. Er hätte fliehen oder um Gnade betteln können – doch er blieb seinem Gewissen und den Gesetzen seiner Stadt treu. Cicero übersetzt im ersten Buch der Tusculanen (Tusc. 1,97–99) den berühmten Schluss von Platons Apologie fast wörtlich ins Lateinische.",
+      "Vor den Richtern entwirft Sokrates eine nüchterne Alternative über den Tod (alterum de duobus): Entweder löscht der Tod jede Empfindung aus wie ein traumloser tiefer Schlaf – welch ein Gewinn! Oder die Seele wandert in eine andere Welt zu gerechten Richtern und den großen Dichtern und Helden der Vorzeit, wo man weiterfragen darf, ohne dafür verurteilt zu werden.",
+      "Unvergessen bleibt sein letzter Satz: „Doch es ist Zeit, von hier fortzugehen – für mich, um zu sterben, für euch, um das Leben zu führen.“ Jacques-Louis David fängt diesen Augenblick in seinem Gemälde Der Tod des Sokrates (1787) ein: Während Schüler weinen, zeigt Sokrates unerschütterlich nach oben und greift gefasst nach dem Schierlingsbecher."
+    ],
+    "material": "'Magna me' inquit 'spes tenet, iudices, bene mihi evenire, quod mittar ad mortem. necesse est enim sit alterum de duobus, ut aut sensus omnino omnes mors auferat aut in alium quendam locum ex his locis migretur. quam ob rem, sive sensus extinguitur morsque ei somno similis est, qui non numquam etiam sine visis somniorum placatissimam quietem adfert, di boni, quid lucri est emori!\n\nnec enim cuiquam bono mali quicquam evenire potest nec vivo nec mortuo, nec umquam eius res a dis inmortalibus neglegentur, nec mihi ipsi hoc accidit fortuito. nec vero ego is, a quibus accusatus aut a quibus condemnatus sum, habeo quod suscenseam, nisi quod mihi nocere se crediderunt.' et haec quidem hoc modo; nihil autem melius extremo: 'sed tempus est' inquit 'iam hinc abire, me, ut moriar, vos, ut vitam agatis. utrum autem sit melius, dii inmortales sciunt, hominem quidem scire arbitror neminem.'",
+    "materialLabel": "Cicero, Tusculanae disputationes 1,97 und 1,99 (nach Platon, Apologie) · Original",
+    "materialLanguage": "la",
+    "art": "david-socrates",
+    "sourceIds": [
+      "tusc1",
+      "david",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Sokrates’ Ruhe vor dem Tod",
+      "caption": "Logische Prüfung, sittliche Überzeugung und künstlerische Darstellung bei David.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Möglichkeit 1 · Schlaf",
+          "badge": "sine visis quies",
+          "detail": "Wenn jede Empfindung erlischt, ist der Tod wie eine vollkommen friedliche Nacht ohne Träume."
+        },
+        {
+          "id": "part-2",
+          "label": "Möglichkeit 2 · Wanderung",
+          "badge": "migretur in locum",
+          "detail": "Gibt es ein Jenseits, begegnet der Gute dort wahren Richtern und Gleichgesinnten."
+        },
+        {
+          "id": "part-3",
+          "label": "Haltung & Rezeption",
+          "badge": "aequitas animi",
+          "detail": "Keinem Guten kann Böses zustoßen; Davids Gemälde (1787) macht diese innere Ruhe zum Symbol der Aufklärung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was antwortet Sokrates auf die Frage, ob es besser sei zu sterben oder weiterzuleben (Tusc. 1,99)?",
+      "answer": "Das wissen allein die unsterblichen Götter, kein Mensch weiß es sicher.",
+      "wrong": [
+        "Nur seine Ankläger werden nach dem Urteil ein glückliches Leben führen.",
+        "Der Mensch könne die Zukunft der Seele mathematisch exakt beweisen."
+      ],
+      "explanation": "utrum autem sit melius, dii inmortales sciunt, hominem quidem scire arbitror neminem: Sokrates bleibt selbst im Tod bei seinem Wissen des Nichtwissens.",
+      "hint": "Lies den allerletzten Satz von Tusc. 1,99.",
+      "language": "de"
+    },
+    "takeaway": "Sokrates bewahrt vor seinen Richtern innere Ruhe (aequitas animi): Er zerlegt Todesfurcht durch klare Alternative, verzeiht ohne Groll und steht fest zu seiner Überzeugung.",
+    "practice": [
+      {
+        "prompt": "Welcher Zustand dient Sokrates in Tusc. 1,97 als Vergleich für den Tod ohne Empfindung (ei … similis)?",
+        "answers": [
+          "somno",
+          "somnus",
+          "Schlaf"
+        ],
+        "hint": "Es steht im Dativ nach ei.",
+        "feedback": "somno similis: Ein tiefer Schlaf ohne störende Traumbilder nimmt dem Tod den Schrecken."
+      },
+      {
+        "prompt": "Welches lateinische Adverb drückt aus, dass einem guten Menschen laut Sokrates (Tusc. 1,99) sein Tod „nicht zufällig“ widerfahren ist?",
+        "answers": [
+          "fortuito"
+        ],
+        "hint": "Es steht am Ende des ersten Satzes von 1,99 nach accidit.",
+        "feedback": "nec mihi ipsi hoc accidit fortuito: Sokrates deutet sein Schicksal als Teil einer sinnvollen Ordnung."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Abschnitt (Tusc. 1,99: nec enim cuiquam … neminem) und benenne zwei Werte, die Sokrates im Urteil über seine Ankläger zeigt.",
+        "model": "Denn keinem Guten kann irgendetwas Böses widerfahren, weder lebend noch tot, noch werden seine Angelegenheiten jemals von den unsterblichen Göttern vernachlässigt, und auch mir selbst ist dies nicht zufällig zugestoßen. Und wirklich habe ich keinen Grund, denen zu zürnen, von denen ich angeklagt oder verurteilt worden bin, außer dass sie mir zu schaden glaubten.“ Und dies sagte er auf solche Weise; nichts aber ist besser als der Schluss: „Doch es ist Zeit“, sprach er, „nun von hier fortzugehen – für mich, um zu sterben, für euch, um euer Leben zu führen. Was aber von beiden besser ist, wissen die unsterblichen Götter; ich glaube, dass kein Mensch es weiß.“ Werte: Versöhnlichkeit/Freiheit von Rache (kein Groll gegen Verfolger) sowie Bescheidenheit der Erkenntnis (Anerkennen menschlicher Grenzen).",
+        "criteria": [
+          "Genitivpartitivus mali quicquam und unpersönliches migretur/accidit korrekt übersetzt.",
+          "Gegenüberstellung me, ut moriar, vos, ut vitam agatis präzise gefasst.",
+          "Zwei Haltungen/Werte aus dem Text benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Betrachte Jacques-Louis Davids Gemälde Der Tod des Sokrates (1787, zwei Jahre vor der Französischen Revolution): Wie setzt David Sokrates’ geistige Haltung ins Bild um, und wie bewertest du Sokrates’ Verzicht auf Flucht für die Frage nach Gewissensfreiheit heute?",
+        "model": "David rückt Sokrates hell beleuchtet in die Bildmitte: Sein Blick geht klar nach vorn, der ausgestreckte Zeigefinger nach oben verweist auf Vernunft und Unsterblichkeit, während der Diener mit abgewandtem Gesicht zitternd den Becher reicht – Sokrates ist souveräner Herr der Situation, nicht Opfer. Indem Sokrates nicht flieht, zeigt er Standfestigkeit für das eigene Gewissen und Achtung vor dem Recht seiner Stadt, auch wenn das Urteil ungerecht war – für uns heute ein Anstoß, unfaire Gesetze offen zu kritisieren statt Gewalt zu wählen, aber auch eine Warnung vor politischer Justiz gegen Andersdenkende.",
+        "criteria": [
+          "Bildkomposition Davids (Gestik, Licht, Kontrast zu Schülern) präzise beschrieben.",
+          "Historischen Kontext (Vorabend der Französischen Revolution / Aufklärung) einbezogen.",
+          "Kritische Reflexion zu Gewissen und Recht heute formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Zerlege die Todesfurcht.",
+          "before": "alterum de duobus",
+          "after": "",
+          "options": [
+            "entweder tiefer Schlaf oder Übergang an einen besseren Ort",
+            "entweder Flucht ins Ausland oder Freispruch",
+            "entweder sofortiges Schweigen oder Vergessen aller Taten"
+          ],
+          "answer": "entweder tiefer Schlaf oder Übergang an einen besseren Ort",
+          "explanation": "Beide Möglichkeiten erweisen sich für den Guten als Gewinn."
+        },
+        {
+          "label": "Prüfe Sokrates’ Grundsatz.",
+          "before": "cuiquam bono mali quicquam evenire non potest",
+          "after": "",
+          "options": [
+            "wer rechtschaffen lebt, kann innerlich nicht zerstört werden",
+            "gute Menschen werden niemals verurteilt",
+            "Geld schützt zuverlässig vor dem Tod"
+          ],
+          "answer": "wer rechtschaffen lebt, kann innerlich nicht zerstört werden",
+          "explanation": "Moralische Integrität wiegt schwerer als äußeres Unglück."
+        },
+        {
+          "label": "Deute die Bildsprache bei David.",
+          "before": "aufrechte Haltung + Fingerzeig nach oben",
+          "after": "",
+          "options": [
+            "innere Freiheit und geistige Souveränität im Tod",
+            "Bitte um Aufschub der Hinrichtung",
+            "Verzweiflung über den Verlust der Freunde"
+          ],
+          "answer": "innere Freiheit und geistige Souveränität im Tod",
+          "explanation": "David macht Sokrates zum Vorbild aufrechter Gesinnung."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-diogenes",
+    "stage": "denken",
+    "title": "Diogenes in der Sonne",
+    "skill": "Kynische Bedürfnislosigkeit (autarkeia) am Text untersuchen und mit modernen Konsumgewohnheiten vergleichen",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-31",
+      "L11-33",
+      "L11-34"
+    ],
+    "paragraphs": [
+      "Wie wenig braucht ein Mensch wirklich, um frei zu sein? Während Sokrates im Gespräch nach dem Guten sucht, geht Diogenes von Sinope (4. Jahrhundert v. Chr.), der berühmteste Vertreter der Kyniker, den Weg radikaler Anspruchslosigkeit: Er lebt in einer Tonne (Pithos), verspottet gesellschaftliche Eitelkeiten und beweist Unabhängigkeit gegenüber jeder äußeren Macht.",
+      "Cicero erzählt in den Tusculanen (5,91–92) zwei berühmte Anekdoten über Maß und Freiheit: Sokrates schaut auf einen prunkvollen Gold- und Silberzug und ruft aus: „Wie vieles begehre ich nicht!“ Noch direkter antwortet Diogenes dem Welteroberer Alexander dem Großen, als dieser ihm jeden Wunsch erfüllen will: „Geh mir jetzt doch ein wenig aus der Sonne!“ (Nunc quidem paululum a sole.)",
+      "Im zweiten Teil des Kapitels begründet Diogenes seine Überlegenheit sogar gegenüber dem Großkönig der Perser: Ihm selbst fehle nichts (sibi nihil deesse), jenem dagegen werde niemals etwas genügen (illi nihil satis umquam fore). Wahre Freiheit (autarkeia = Selbstgenügsamkeit) liegt demnach nicht im Anhäufen von Besitz, sondern im Begrenzen unnötiger Bedürfnisse."
+    ],
+    "material": "Socrates, in pompa cum magna vis auri argentique ferretur, 'Quam multa non desidero!' inquit.\n\nAt vero Diogenes liberius, ut Cynicus, Alexandro roganti, ut diceret, si quid opus esset, 'Nunc quidem paululum' inquit 'a sole.' Offecerat videlicet apricanti. Et hic quidem disputare solebat, quanto regem Persarum vita fortunaque superaret; sibi nihil deesse, illi nihil satis umquam fore; se eius voluptates non desiderare, quibus numquam satiari ille posset, suas eum consequi nullo modo posse.",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,91–92 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "tusc5",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Diogenes gegen den Weltherrscher",
+      "caption": "Zwei Auffassungen von Reichtum und Freiheit im direkten Aufeinandertreffen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Der Herrscher · Alexander",
+          "badge": "nihil satis umquam",
+          "detail": "Kann ganze Reiche verschenken, bleibt aber abhängig von immer neuen Begierden und Macht."
+        },
+        {
+          "id": "part-2",
+          "label": "Der Kyniker · Diogenes",
+          "badge": "sibi nihil deesse",
+          "detail": "Besitzt fast nichts, braucht nichts und wahrt dadurch volle Freiheit gegenüber dem König."
+        },
+        {
+          "id": "part-3",
+          "label": "Kriterium der Freiheit",
+          "badge": "Autarkie · Bedürfnis",
+          "detail": "Reichtum misst sich nicht am Besitz, sondern daran, wie wenig man zum Leben benötigt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum sieht sich Diogenes laut Tusc. 5,92 dem König der Perser überlegen?",
+      "answer": "Weil ihm selbst nichts fehlt, während der unersättliche König niemals genug haben wird.",
+      "wrong": [
+        "Weil er mehr Soldaten unter Waffen hat als Alexander und der Perserkönig.",
+        "Weil Alexander ihm heimlich die Hälfte des Perserreiches geschenkt hat."
+      ],
+      "explanation": "sibi nihil deesse, illi nihil satis umquam fore: Zufriedenheit aus Genügsamkeit schlägt unstillbaren Besitzdrang.",
+      "hint": "Vergleiche sibi nihil deesse mit illi nihil satis umquam fore."
+    },
+    "takeaway": "Die Anekdote von Diogenes und Alexander verdichtet kynische Autarkie in einem einzigen Satz: Innere Freiheit wächst, je unabhängiger du von äußerem Luxus wirst.",
+    "practice": [
+      {
+        "prompt": "Welcher kurze Ausruf des Sokrates beim Anblick von Gold und Silber leitet den Text ein (Quam multa …)?",
+        "answers": [
+          "non desidero"
+        ],
+        "hint": "Es besteht aus zwei Wörtern: Verneinung + Verb „vermissen/begehren“.",
+        "feedback": "Quam multa non desidero! – „Wie vieles habe ich nicht nötig!“ zeigt Gelassenheit angesichts von Prunk."
+      },
+      {
+        "prompt": "Welches Partizip begründet in Offecerat videlicet apricanti, dass Alexander dem Philosophierenden genau was genommen hat?",
+        "answers": [
+          "apricanti",
+          "dem sich Sonnenden"
+        ],
+        "hint": "Es ist das Dativpartizip am Schluss des kurzen Satzes nach der wörtlichen Rede.",
+        "feedback": "apricanti („ihm, der sich in der Sonne wärmte“): Alexander stand Diogenes tatsächlich einfach im Licht."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die gesamte Diogenes-Passage (At vero Diogenes … posse) und zeige an dem Gegensatz sibi / illi, worin Diogenes’ Überlegenheit liegt.",
+        "model": "Diogenes aber sagte noch freier, ganz als Kyniker, zu Alexander, als dieser fragte, er solle sagen, wenn er etwas nötig habe: „Jetzt allerdings geh ein wenig aus der Sonne!“ Er hatte ihm nämlich, während er sich sonnte, das Licht verstellt. Und dieser pflegte freilich zu erörtern, wie sehr er den König der Perser an Lebensführung und Glück übertreffe: Ihm selbst fehle nichts, jenem werde niemals etwas genug sein; er selbst begehre dessen Genüsse nicht, an denen jener sich niemals sättigen könne, die eigenen Genüsse aber könne jener auf keine Weise erlangen. Der Gegensatz sibi (ihm selbst: nichts fehlt) vs. illi (jenem König: niemals genug) stellt innere Unabhängigkeit (Autarkie) über äußere Fülle.",
+        "criteria": [
+          "Partizipialkonstruktion Alexandro roganti und Dativ apricanti sauber übersetzt.",
+          "Abhängigen AcI nach disputare solebat korrekt wiedergegeben.",
+          "Gegensatz von sibi und illi für das Freiheitsverständnis erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Prüfe Diogenes’ Ideal der Bedürfnislosigkeit an der heutigen Konsum- und Medienwelt (z. B. ständiger Neukauf, Statussymbole, Likes): Wo ist diese Haltung heute hilfreich, und wo stößt extremer Verzicht an Grenzen?",
+        "model": "In einer Welt ständiger Werbung, schneller Moden und sozialer Vergleiche erinnert Diogenes daran, bewusster zu fragen: Was brauche ich wirklich, und was macht mich abhängig (non desidero)? Weniger Konsumdruck schützt sowohl die eigene Freiheit als auch Ressourcen und Umwelt. Gleichzeitig stößt radikaler Kynismus an Grenzen: Ein Gemeinwesen braucht verlässliche Arbeit, soziale Verantwortung und Infrastruktur – niemand kann allein in einer Tonne eine Gesellschaft tragen.",
+        "criteria": [
+          "Transfer von Diogenes’ Autarkie auf Konsum oder digitale Statusjagd.",
+          "Stärken der Genügsamkeit (Freiheit, Nachhaltigkeit) benannt.",
+          "Grenzen einer radikalen Aussteigerhaltung begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute Diogenes’ Antwort.",
+          "before": "Nunc quidem paululum a sole",
+          "after": "",
+          "options": [
+            "Freiheit heißt, vom mächtigsten Herrscher nichts zu wollen",
+            "Diogenes fürchtet einen Feldzug gegen Persien",
+            "Alexander soll ihm einen Palast bauen"
+          ],
+          "answer": "Freiheit heißt, vom mächtigsten Herrscher nichts zu wollen",
+          "explanation": "Selbst der größte König kann ihm nichts geben, was die Natur nicht umsonst schenkt."
+        },
+        {
+          "label": "Verstehe die Asymmetrie der Zufriedenheit.",
+          "before": "sibi nihil deesse vs. illi nihil satis",
+          "after": "",
+          "options": [
+            "Begierde macht arm trotz Reichtum",
+            "Könige sind immer weiser als Philosophen",
+            "Geld garantiert sofortiges Glück"
+          ],
+          "answer": "Begierde macht arm trotz Reichtum",
+          "explanation": "Unstillbares Verlangen erzeugt ständigen Mangel."
+        },
+        {
+          "label": "Ordne die Philosophenschule zu.",
+          "before": "ut Cynicus",
+          "after": "",
+          "options": [
+            "Kynismus (Unabhängigkeit von Konvention und Besitz)",
+            "Epikureismus (Garten der Freundschaft)",
+            "Akademie (Mathematik und Ideenlehre)"
+          ],
+          "answer": "Kynismus (Unabhängigkeit von Konvention und Besitz)",
+          "explanation": "Diogenes verkörpert den Provokateur gegen falsche Konventionen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-schulen",
+    "stage": "denken",
+    "title": "Schulen der Antike und ihre Wege",
+    "skill": "Die wichtigsten Schulen der griechisch-römischen Philosophie im geistesgeschichtlichen Überblick einordnen",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-29",
+      "L11-30",
+      "L11-33",
+      "L11-34"
+    ],
+    "paragraphs": [
+      "Aus dem Gesprächskreis des Sokrates gingen die großen philosophischen Schulen hervor, die das Denken über Jahrhunderte prägten. Platon gründete in Athen die Akademie (Suche nach dauerhafter Wahrheit und Ideen), sein Schüler Aristoteles den Peripatos (Erforschung von Natur, Logik und praktischer Tugendmitte).",
+      "In der hellenistischen Epoche traten zwei Lebenslehren hinzu, die besonders für Rom bedeutsam wurden: Zenons Stoa (Vernunft, Pflichterfüllung im Staat, Unerschütterlichkeit gegen Affekte und Schicksalsschläge) sowie Epikurs Kepos („Garten“: Seelenruhe im kleinen Freundeskreis abseits politischer Kämpfe, maßvolle Lebensfreude).",
+      "Cicero selbst fühlte sich keiner Schule starr unterworfen (skeptische Akademie: Prüfen aller Argumente pro und contra), verehrte aber besonders die lebensleitende Kraft der Philosophie überhaupt. Im Hymnus der fünften Tusculane (Tusc. 5,5) ruft er sie in begeisterter Apostrophe und fünffacher Anapher an: O vitae philosophia dux! Sie habe Städte gegründet, Gesetze erfunden und Sitten gelehrt."
+    ],
+    "material": "O vitae philosophia dux, o virtutis indagatrix expultrixque vitiorum! quid non modo nos, sed omnino vita hominum sine te esse potuisset? Tu urbis peperisti, tu dissipatos homines in societatem vitae convocasti, tu eos inter se primo domiciliis, deinde coniugiis, tum litterarum et vocum communione iunxisti, tu inventrix legum, tu magistra morum et disciplinae fuisti; ad te confugimus, a te opem petimus, tibi nos, ut antea magna ex parte, sic nunc penitus totosque tradimus. Est autem unus dies bene et ex praeceptis tuis actus peccanti inmortalitati anteponendus.",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,5 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Ciceros Prüfung Epikurs (Tusc. 5,26) · Original",
+      "language": "la",
+      "text": "Negat quemquam iucunde posse vivere, nisi idem honeste sapienter iusteque vivat. Nihil gravius, nihil philosophia dignius, nisi idem hoc ipsum 'honeste sapienter iuste' ad voluptatem referret."
+    },
+    "sourceIds": [
+      "tusc5",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Von der Klassik zum Hellenismus in Rom",
+      "caption": "Vier Hauptschulen der Antike und ihre Wirkung auf Ciceros Denken.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Klassik (Athen, 4. Jh. v. Chr.)",
+          "badge": "Akademie · Peripatos",
+          "detail": "Platon (Ideen, gerechter Staat) und Aristoteles (Wissenschaftssystem, goldene Mitte)."
+        },
+        {
+          "id": "part-2",
+          "label": "Hellenismus (um 300 v. Chr.)",
+          "badge": "Stoa · Kepos",
+          "detail": "Stoa fordert Dienst am Gemeinwohl und Seelenruhe; Epikurs Kepos rät zum Rückzug in Freundschaft."
+        },
+        {
+          "id": "part-3",
+          "label": "Rom (1. Jh. v. Chr.)",
+          "badge": "Cicero (philosophia dux)",
+          "detail": "Cicero prüft alle Schulen und preist die Philosophie als Gründerin von Gesetz, Sprache und Gemeinschaft."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was kritisiert Cicero in Tusc. 5,26 an Epikurs Lebenslehre, obwohl er dessen Forderung nach ehrenhaftem Leben zunächst lobt?",
+      "answer": "Dass Epikur auch Tugenden wie Anstand und Gerechtigkeit letztlich der Lust (voluptas) unterordnet.",
+      "wrong": [
+        "Dass Epikur alle Freunde aus seinem Garten vertrieben habe.",
+        "Dass Epikur verlangt habe, alle Gesetze durch Kriege abzuschaffen."
+      ],
+      "explanation": "Für Cicero (wie für die Stoa) ist Tugend (honestum) ein Wert in sich, kein bloßes Mittel für Wohlbefinden (voluptas).",
+      "hint": "Schau im Nebensatz von Tusc. 5,26 auf nisi … ad voluptatem referret."
+    },
+    "takeaway": "Akademie, Peripatos, Stoa und Kepos antworten unterschiedlich auf die Frage nach dem guten Leben – Cicero sieht in der Philosophie die Grundlage menschlicher Kultur überhaupt.",
+    "practice": [
+      {
+        "prompt": "Welcher berühmte Anruf an die Philosophie als „Führerin des Lebens“ beginnt Tusc. 5,5 (vier Wörter)?",
+        "answers": [
+          "O vitae philosophia dux"
+        ],
+        "hint": "Es sind die ersten vier lateinischen Wörter.",
+        "feedback": "O vitae philosophia dux! eröffnet eines der berühmtesten Bekenntnisse der römischen Philosophie."
+      },
+      {
+        "prompt": "Welches Stilmittel trägt den gesamten Absatz Tu urbis …, tu dissipatos …, tu eos …, tu inventrix …, tu magistra …?",
+        "answers": [
+          "Anapher",
+          "Du-Anapher",
+          "Apostrophe"
+        ],
+        "hint": "Dasselbe Pronomen kehrt am Beginn jedes Satzglieds wieder.",
+        "feedback": "Die sechsfache Tu-Anapher (mit Polyptoton ad te, a te, tibi) verleiht dem Prosastück die Form eines Gebets."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Tusc. 5,5 (O vitae … anteponendus) und weise zwei rhetorische Mittel nach, die dem Abschnitt hymnischen Klang verleihen.",
+        "model": "O Philosophie, Führerin des Lebens, o Erforscherin der Tugend und Vertreiberin der Laster! Was hätten nicht nur wir, sondern überhaupt das Leben der Menschen ohne dich sein können? Du hast die Städte hervorgebracht, du hast die verstreuten Menschen in die Gemeinschaft des Lebens zusammengerufen, du hast sie untereinander zuerst durch feste Wohnsitze, dann durch Ehen, schließlich durch die Gemeinschaft der Schrift und der Sprache verbunden, du bist die Erfinderin der Gesetze, du bist die Lehrerin der Sitten und der Zucht gewesen; zu dir flüchten wir, von dir erbitten wir Hilfe, dir übergeben wir uns, wie früher zum großen Teil, so jetzt völlig und ganz. Ein einziger Tag aber, der gut und nach deinen Vorschriften verbracht wurde, ist einer sündigenden Unsterblichkeit vorzuziehen. Stilmittel: 1. Apostrophe an die personifizierte Philosophie (O … dux), 2. Du-Anapher (Tu … tu … tu) und Polyptoton (ad te, a te, tibi) wie in einem antiken Götterhymnus.",
+        "criteria": [
+          "Gerundivum anteponendus („ist vorzuziehen“) mit Dativ exakt übersetzt.",
+          "Reihe primo … deinde … tum richtig gegliedert.",
+          "Zwei konkrete Stilmittel mit Textbelegen und Wirkung genannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche die Grundhaltungen von Stoa (aktives Engagement im Gemeinwohl) und Epikurs Kepos („Lebe im Verborgenen“ mit Freunden): Zu welcher der beiden Haltungen neigst du heute eher, und was spricht jeweils dafür oder dagegen?",
+        "model": "Die Stoa überzeugt dort, wo Demokratie und Rechtsstaat tätigen Einsatz fordern – wer sich heraushält, überlässt das Feld denen, die nur Macht suchen. Epikurs Kepos erinnert hingegen berechtigt daran, dass rastloser Karriere- und Statuswettlauf unglücklich macht und enge Freundschaften sowie Maßhalten im Alltag heilsam sind. Eine tragfähige moderne Haltung verbindet stoische Verantwortung im Gemeinwesen mit epikureischer Achtsamkeit vor Überforderung.",
+        "criteria": [
+          "Kernunterschied zwischen Stoa und Kepos genau benannt.",
+          "Stärken und Risiken beider Positionen abgewogen.",
+          "Eigene begründete Entscheidung formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne Epikurs Garten zu.",
+          "before": "Kepos (Epikur)",
+          "after": "",
+          "options": [
+            "Seelenruhe, Freundschaft, Rückzug aus Machtkämpfen",
+            "Pflicht im Senat und Führung der Legionen",
+            "Erforschung von Ideen über den Sternen"
+          ],
+          "answer": "Seelenruhe, Freundschaft, Rückzug aus Machtkämpfen",
+          "explanation": "Epikur sucht ein ruhiges, maßvolles Leben fern politischer Unruhe."
+        },
+        {
+          "label": "Bestimme die Aufgabe der Stoa.",
+          "before": "Stoa (Zenon, später Seneca)",
+          "after": "",
+          "options": [
+            "vernunftgemäß handeln, Affekte zügeln, dem Staat dienen",
+            "jeden Schmerz durch Reichtum beseitigen",
+            "Wissen grundsätzlich für unmöglich erklären"
+          ],
+          "answer": "vernunftgemäß handeln, Affekte zügeln, dem Staat dienen",
+          "explanation": "Stoiker verbinden innere Unerschütterlichkeit mit Bürgerpflicht."
+        },
+        {
+          "label": "Deute den Schluss-Satz von Tusc. 5,5.",
+          "before": "unus dies bene actus anteponendus",
+          "after": "",
+          "options": [
+            "Qualität eines tugendhaften Lebens zählt mehr als bloße Dauer",
+            "ein langes Leben voller Fehler ist stets besser",
+            "nur unsterbliche Götter handeln gut"
+          ],
+          "answer": "Qualität eines tugendhaften Lebens zählt mehr als bloße Dauer",
+          "explanation": "Wert und Sinn bestimmen sich nach richtigem Handeln, nicht nach bloßer Lebenslänge."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-cicero-vermittler",
+    "stage": "denken",
+    "title": "Cicero übersetzt das Denken nach Rom",
+    "skill": "Ciceros Rolle als entscheidender Vermittler griechischer Philosophie und die Leistung der lateinischen Sprache verstehen",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-29",
+      "L11-32"
+    ],
+    "paragraphs": [
+      "Als Cicero zwischen 46 und 44 v. Chr. durch Caesars Alleinherrschaft von Senat und Gericht zurückgedrängt war, verfasste er in atemberaubendem Tempo eine ganze Bibliothek philosophischer Schriften (Tusculanen, De finibus, De natura deorum, De officiis). Sein erklärtes Ziel: die griechische Philosophie in gültiger lateinischer Form für Rom zugänglich zu machen.",
+      "Viele gebildete Römer hielten Latein für zu arm an abstrakten Begriffen und lasen Philosophie lieber auf Griechisch. Diesem Vorurteil widerspricht Cicero in De finibus 1,10 selbstbewusst: Latinam linguam non modo non inopem, ut vulgo putarent, sed locupletiorem etiam esse quam Graecam! Gleichzeitig erklärt er in Tusc. 1,5–6, warum bisherige lateinische Bücher versagt hätten: Ihren Verfassern fehlten Ordnung und sprachliche Klarheit (disponere, inlustrare, polite eloqui).",
+      "Ciceros Leistung war sprachschöpferisch auf zwei Wegen: Begriffe wie qualitas oder moralis prägte er neu, und vorhandene lateinische Wörter wie ratio, humanitas oder providentia grenzte er erstmals als feste philosophische Fachwörter scharf ab – über Latein wanderten sie später ins Deutsche, Englische und Französische weiter."
+    ],
+    "material": "Philosophia iacuit usque ad hanc aetatem nec ullum habuit lumen litterarum Latinarum; quae inlustranda et excitanda nobis est, ut, si occupati profuimus aliquid civibus nostris, prosimus etiam, si possumus, otiosi. in quo eo magis nobis est elaborandum, quod multi iam esse libri Latini dicuntur scripti inconsiderate ab optimis illis quidem viris, sed non satis eruditis. fieri autem potest, ut recte quis sentiat et id quod sentit polite eloqui non possit; sed mandare quemquam litteris cogitationes suas, qui eas nec disponere nec inlustrare possit nec delectatione aliqua allicere lectorem, hominis est intemperanter abutentis et otio et litteris.\n\nita sentio et saepe disserui, Latinam linguam non modo non inopem, ut vulgo putarent, sed locupletiorem etiam esse quam Graecam.",
+    "materialLabel": "Cicero, Tusculanae disputationes 1,5–6 und De finibus 1,10 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "tusc1",
+      "fin1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Von Athen über Rom in die Sprachen Europas",
+      "caption": "Wie Cicero griechische Gedanken auf Latein neu formt und weiterträgt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ausgangslage in Rom",
+          "badge": "Philosophia iacuit",
+          "detail": "Vor Cicero fehlte der Philosophie in lateinischer Sprache literarischer Glanz und klare Begrifflichkeit."
+        },
+        {
+          "id": "part-2",
+          "label": "Ciceros doppeltes Programm",
+          "badge": "disponere · inlustrare",
+          "detail": "Stoff ordnen, sprachlich erhellen und Leser gewinnen – nicht bloß wörtlich abschreiben, sondern eigens denken."
+        },
+        {
+          "id": "part-3",
+          "label": "Brücke nach Europa",
+          "badge": "lingua locupletior",
+          "detail": "Über Ciceros lateinische Fachwörter lernte das ganze europäische Mittelalter und die Neuzeit Philosophie."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was kritisiert Cicero in Tusc. 1,6 an früheren Verfassern lateinischer Philosophie-Bücher?",
+      "answer": "Sie mögen richtig denken, können ihre Gedanken aber weder ordnen noch klar und ansprechend ausdrücken.",
+      "wrong": [
+        "Sie hätten ausschließlich Verse in griechischem Metrum veröffentlicht.",
+        "Sie seien sämtlich politische Anhänger Catilinas gewesen."
+      ],
+      "explanation": "Cicero verbindet philosophische Bildung mit Rhetorik: Ohne Gliederung (disponere) und klare Sprache (inlustrare) verfehlt ein Text den Leser.",
+      "hint": "Lies fieri autem potest … nec disponere nec inlustrare possit.",
+      "language": "de"
+    },
+    "takeaway": "Cicero schuf die lateinische Sprache der Philosophie, indem er griechische Begriffe präzis übertrug und mit literarischer Klarheit verband – die Basis des europäischen Wortschatzes.",
+    "practice": [
+      {
+        "prompt": "Welcher Komparativ bezeichnet in De finibus 1,10 Ciceros Urteil, die lateinische Sprache sei sogar „reicher“ als die griechische?",
+        "answers": [
+          "locupletiorem",
+          "locupletior"
+        ],
+        "hint": "Es steht nach non modo non inopem … sed …",
+        "feedback": "locupletiorem quam Graecam: Cicero traut dem Lateinischen höchste begriffliche Präzision zu."
+      },
+      {
+        "prompt": "Welchen Gegenbegriff nutzt Cicero in Tusc. 1,5 für sein Wirken in der Politik (occupati) vs. im philosophischen Ruhestand?",
+        "answers": [
+          "otiosi"
+        ],
+        "hint": "Es ist das letzte Wort des ersten Satzes.",
+        "feedback": "occupati … otiosi: Selbst aus dem Staatsdienst verdrängt, nutzt Cicero seine Muße (otium) für die Mitbürger."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Tusc. 1,5 (Philosophia … otiosi) sowie den Satz aus De finibus 1,10 und erkläre, warum Cicero sein philosophisches Schreiben selbst als Dienst am Staat versteht.",
+        "model": "Die Philosophie lag bis zu dieser Zeit darnieder und besaß kein Licht der lateinischen Literatur; diese muss von uns erhellt und belebt werden, damit wir, wenn wir im Dienst unseren Mitbürgern etwas genützt haben, ihnen auch, wenn wir es vermögen, in der Muße nützen. – Ich bin dieser Ansicht und habe es oft ausgeführt, dass die lateinische Sprache nicht nur nicht arm ist, wie man gemeinhin glaubt, sondern sogar reicher als die griechische. Weil Cicero im politischen Alltag ausgeschaltet war, übertrug er seinen Dienstgedanken (prosimus civibus nostris) auf die Bildung der Bürgerschaft durch lateinische Philosophie.",
+        "criteria": [
+          "Gerundiva inlustranda et excitanda mit Dativ der handelnden Person (nobis) korrekt wiedergegeben.",
+          "Antithese occupati vs. otiosi sauber aufgelöst.",
+          "Bedeutung der Spracharbeit als politischer Beitrag erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Viele Fachbegriffe im Deutschen (Moral, Qualität, Natur, Individuum, Humanität, Prinzip) stammen aus dem Lateinischen, das Cicero mitgeprägt hat. Erkläre die historische Bedeutung der lateinischen Sprache als Vermittlerin griechischen Denkens bis in die Neuzeit.",
+        "model": "Während das Griechische im westlichen Europa im Mittelalter fast in Vergessenheit geriet, blieb Latein die gemeinsame Gelehrtensprache Europas. Weil Cicero griechische Konzepte – etwa arete als virtus, ethos als mores oder ποιότης (poiotēs, zu ποῖος) als qualitas – klug ins Lateinische überführt und stilistisch meisterhaft geformt hatte, konnten Denker von Augustinus über Erasmus bis Kant auf einem gemeinsamen Begriffsnetz weiterbauen.",
+        "criteria": [
+          "Vermittlungsweg Griechisch → Latein (Cicero) → europäische Sprachen skizziert.",
+          "Mindestens zwei konkrete Begriffsbeispiele genannt.",
+          "Zusammenhang von Sprache und Verbreitung von Ideen begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute Ciceros Zielbild.",
+          "before": "si occupati profuimus …, prosimus otiosi",
+          "after": "",
+          "options": [
+            "auch abseits des Senats den Bürgern durch Bildung dienen",
+            "sich völlig von jeder Verantwortung zurückziehen",
+            "nur noch griechische Reden auswendig lernen"
+          ],
+          "answer": "auch abseits des Senats den Bürgern durch Bildung dienen",
+          "explanation": "Philosophie ersetzt das verwehrte politische Handeln."
+        },
+        {
+          "label": "Finde die fehlende Voraussetzung früherer Autoren.",
+          "before": "nec disponere nec inlustrare possit",
+          "after": "",
+          "options": [
+            "gedankliche Ordnung und sprachliche Klarheit",
+            "Erlaubnis des Königs von Makedonien",
+            "Verzicht auf jeden Leser"
+          ],
+          "answer": "gedankliche Ordnung und sprachliche Klarheit",
+          "explanation": "Gute Philosophie braucht klare Gliederung und gute Sprache."
+        },
+        {
+          "label": "Bewerte Ciceros Urteil über das Lateinische.",
+          "before": "non modo non inopem, sed locupletiorem",
+          "after": "",
+          "options": [
+            "Latein ist der Philosophie voll gewachsen",
+            "Latein taugt nur für Militärbefehle",
+            "Griechisch soll in Rom verboten werden"
+          ],
+          "answer": "Latein ist der Philosophie voll gewachsen",
+          "explanation": "Durch bewusste Begriffsbildung erschließt Cicero das Latein für Europa."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-erasmus",
+    "stage": "denken",
+    "title": "Erasmus spottet über weltfremde Weise",
+    "skill": "Ein neulateinisches Rezeptionswerk (Erasmus von Rotterdam) übersetzen und das Verhältnis von Theorie und Alltag reflektieren",
+    "bindings": [
+      "L11-27",
+      "L11-28",
+      "L11-29",
+      "L11-31",
+      "L11-34"
+    ],
+    "paragraphs": [
+      "Mehr als 1500 Jahre nach Cicero schrieb der große Humanist Erasmus von Rotterdam (um 1466–1536) in glänzendem Latein das ironische Meisterwerk Moriae encomium („Lob der Torheit“, 1509/1511). Darin tritt die personifizierte Torheit (Stultitia) selbst als Rednerin auf – und nimmt ausgerechnet jene „Stubengelehrten“ aufs Korn, die vor lauter Theorie den Alltag vergessen (Philosophis lucernariis).",
+      "Im 24. Kapitel wählt die Sprecherin keinen Geringeren als Sokrates als Hauptbeispiel: Obwohl ihn das Orakel des Apollon für weise erklärt habe, habe er sich bei einem öffentlichen Auftritt völlig blamiert und sei unter allgemeinem Gelächter abgezogen (summo cum omnium risu discessit). Auch vor Gericht habe ihn gerade seine Weltfremdheit den Schierlingsbecher gekostet.",
+      "Erasmus parodiert dabei Motive der antiken Komödie (Wolken, Messen von Flohfüßen – aus Aristophanes’ Wolken!) und kritisiert Platon, weil er vor lauter Schreck vor dem Lärm der Menge kaum einen halben Satz herausgebracht habe. Durch diese Übertreibung fragt Erasmus ernsthaft: Was nützt Klugheit ohne Sinn für Gemeinschaft, Bodenhaftung und Menschlichkeit (quae ad vitam communem attinent)?"
+    ],
+    "material": "Qui quidem quam sint ad omnem vitae usum inutiles, vel Socrates ipse unus Apollinis oraculo sapiens, sed minime sapienter iudicatus, documento esse potest, qui nescio quid publice conatus agere, summo cum omnium risu discessit. Quamquam vir is in hoc non usquequaque desipit, quod sapientis cognomen non agnoscit, atque ipsi Deo rescribit, quodque censet sapienti a Republica tractanda abstinendum esse, nisi quod potius monere debuerat, a sapientia temperandum ei, qui velit in hominum haberi numero. Deinde quid eumdem accusatum ad cicutam bibendam adegit, nisi sapientia? Nam dum nubes et ideas philosophatur, dum pulicis pedes metitur, dum culicum vocem miratur, quae ad vitam communem attinent, non didicit.",
+    "materialLabel": "Erasmus von Rotterdam, Moriae encomium 24 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "erasmus",
+      "tusc1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Ciceros Sokrates vs. Erasmus’ Satire",
+      "caption": "Wie ein Humanist der Renaissance dasselbe Vorbild ironisch auf den Kopf stellt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Antikes Ideal (Cicero)",
+          "badge": "aequitas animi",
+          "detail": "Sokrates stirbt gefasst für Wahrheit und Gewissen als Vorbild moralischer Festigkeit."
+        },
+        {
+          "id": "part-2",
+          "label": "Ironie der Torheit (Erasmus)",
+          "badge": "ad vitae usum inutilis",
+          "detail": "Die Sprecherin Torheit dreht Sokrates’ Prozess ins Groteske: abgehobenes Grübeln schadet im Alltag."
+        },
+        {
+          "id": "part-3",
+          "label": "Ernster Kern",
+          "badge": "vita communis",
+          "detail": "Wissen darf sich nicht in Spitzfindigkeiten verlieren, sondern muss dem gemeinsamen Leben dienen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was wirft die Sprecherin Torheit bei Erasmus (Moriae encomium 24) den weltfremden Philosophen spöttisch vor?",
+      "answer": "Sie beschäftigen sich mit abgehobenen Spitzfindigkeiten und lernen nicht, was zum gemeinsamen Leben gehört.",
+      "wrong": [
+        "Sie hätten die gesamte griechische Sprache im Mittelalter verboten.",
+        "Sie seien heimlich alle zu reichen Feldherren aufgestiegen."
+      ],
+      "explanation": "dum nubes et ideas philosophatur … quae ad vitam communem attinent, non didicit trifft ironisch den Gegensatz von Theorie und Alltag.",
+      "hint": "Lies den letzten Satz des Auszugs: quae ad vitam communem attinent …"
+    },
+    "takeaway": "Erasmus nutzt im Lob der Torheit geistreiche Ironie über Sokrates, um vor abgehobener Gelehrsamkeit ohne Bezug zum gemeinsamen Leben (vita communis) zu warnen.",
+    "practice": [
+      {
+        "prompt": "Welches Gift trinkt Sokrates im Ausdruck ad … bibendam?",
+        "answers": [
+          "cicutam",
+          "Schierling",
+          "Schierlingsbecher"
+        ],
+        "hint": "Es ist das lateinische Wort für den Schierling (im Akkusativ vor bibendam).",
+        "feedback": "cicutam (den Schierlingstrank) verbindet Erasmus wörtlich mit dem berühmten Tod des Sokrates."
+      },
+      {
+        "prompt": "Welche zwei lateinischen Wörter am Schluss des Auszugs benennen das „gemeinsame Leben“ der Gesellschaft (ad …)?",
+        "answers": [
+          "vitam communem",
+          "vita communis"
+        ],
+        "hint": "Suche im Relativsatz vor attinent, non didicit.",
+        "feedback": "vita communis ist der Prüfstein des Humanismus: Bildung muss lebensnah bleiben."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die ersten und letzten Sätze von Erasmus, Moriae encomium 24 (Qui quidem … discessit; Deinde quid … non didicit) und benenne ein antikes Zitat bzw. Motiv, das Erasmus aufnimmt.",
+        "model": "Wie unnütz diese allerdings für jeden Gebrauch des Lebens sind, dafür kann sogar Sokrates selbst als Beweis dienen, der als Einziger durch den Spruch Apollons für weise, aber keineswegs als weise beurteilt wurde, da er, als er versuchte, öffentlich irgendetwas zu betreiben, unter allgemeinem Gelächter aller abzog. – Was trieb dann ebendiesen unter Anklage dazu, den Schierling zu trinken, wenn nicht die Weisheit? Denn während er über Wolken und Ideen philosophiert, während er die Füße eines Flohs ausmisst, während er über die Stimme der Mücken staunt, hat er das, was zum gemeinsamen Leben gehört, nicht gelernt. Antikes Motiv: Die Anspielung auf den Orakelspruch Apollons aus Platons Apologie (und Ciceros Tusc. 1) sowie die Spottmotive (Wolken, Flohfüße) aus Aristophanes’ Komödie.",
+        "criteria": [
+          "Gerundiv ad cicutam bibendam („um den Schierling zu trinken“) richtig übersetzt.",
+          "Anapher dum … dum … dum mit Alltags-Kontrast wiedergegeben.",
+          "Mindestens einen antiken Bezug (Orakel / Aristophanes) benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Sokrates’ eigene Tat bei Cicero (Tusc. 5,10: Philosophie in Städte und Häuser führen) mit Erasmus’ ironischem Angriff (Moriae encomium 24): Widersprechen sich beide wirklich, oder trifft Erasmus vor allem falsche Nachahmer?",
+        "model": "Auf den ersten Blick kehrt die Rednerin Torheit Ciceros Lob genau um. Bei genauerem Lesen zeigt sich aber: Der echte Sokrates bei Cicero wollte gerade von weltfremden „Wolken“ weg ins menschliche Leben (Tusc. 5,10), während die Narrenfigur bei Erasmus absichtlich das alte Komödien-Klischee des abgehobenen Grüblers (pulicis pedes metitur) zitiert. Erasmus zielt damit weniger auf Sokrates selbst als auf spitzfindige Gelehrte seiner eigenen Zeit, die das gemeinsame Leben (vita communis) vergessen.",
+        "criteria": [
+          "Gegenüberstellung von Tusc. 5,10 und Moriae encomium 24 klar geleistet.",
+          "Rolle der ironischen Sprecherin Torheit (Stultitia) berücksichtigt.",
+          "Eigenes Urteil über Theorie vs. Alltagspraxis begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne die Ironie der Sprecherin.",
+          "before": "Quid ad cicutam bibendam adegit, nisi sapientia?",
+          "after": "",
+          "options": [
+            "spielt übertreibend gegen weltfremde Buchweisheit",
+            "preist den Giftmord als vorbildlich",
+            "fordert das Verbot aller Schulen in Rotterdam"
+          ],
+          "answer": "spielt übertreibend gegen weltfremde Buchweisheit",
+          "explanation": "Die Torheit übertreibt, um gelehrten Hochmut zu entlarven."
+        },
+        {
+          "label": "Ordne die Verspottung zu.",
+          "before": "dum nubes et ideas philosophatur",
+          "after": "",
+          "options": [
+            "abgehobene Theorie fern der Praxis",
+            "Wetterbericht für die Seefahrt",
+            "Gesetzesantrag im römischen Senat"
+          ],
+          "answer": "abgehobene Theorie fern der Praxis",
+          "explanation": "Erasmus verbindet Aristophanes’ „Wolken“ mit Platons Ideenlehre."
+        },
+        {
+          "label": "Finde den positiven Gegenmaßstab.",
+          "before": "quae ad vitam communem attinent",
+          "after": "",
+          "options": [
+            "Urteilskraft und Einsatz im sozialen Alltag",
+            "Auswendiglernen seltener Tiernamen",
+            "Rückzug in totale Schweigsamkeit"
+          ],
+          "answer": "Urteilskraft und Einsatz im sozialen Alltag",
+          "explanation": "Humanistische Bildung soll den Menschen im Miteinander tauglich machen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-phil-rezeption",
+    "stage": "denken",
+    "title": "Die Schule von Athen im Bild",
+    "skill": "Bekannte Philosophen und Schulen in Raffaels Fresko wiedererkennen und künstlerische Deutung analysieren",
+    "bindings": [
+      "L11-27",
+      "L11-35"
+    ],
+    "paragraphs": [
+      "1509 bis 1511 – genau in den Jahren, als Erasmus sein Lob der Torheit verfasste – schuf Raffael im Vatikan (Stanza della Segnatura) eines der berühmtesten Gemälde der europäischen Geistesgeschichte: Die Schule von Athen. Vor einer monumentalen, der römischen Antike nachempfundenen Bogenhalle versammelt er Denker aus sechs Jahrhunderten zu einem einzigen großen Gespräch.",
+      "Im Zentrum schreiten die beiden Hauptgestalten auf uns zu: links der alte Platon (er zeigt mit dem Zeigefinger nach oben zur Welt der Ideen), rechts sein jüngerer Schüler Aristoteles (seine ausgestreckte Hand weist waagerecht zur irdischen Erfahrungswelt). Links im hellgrünen Mantel spricht Sokrates lebhaft mit Zuhörern – genau wie in Ciceros Bericht von dem Mann, der das Fragen in die Stadt trug.",
+      "Halbliegend auf den Marmorstufen unterhalb des Zentrums sitzt einsam und unbekümmert Diogenes in schlichtem Gewand – ganz als Gegenbild zu allen vornehmen Gelehrten und Machthabern. So übersetzt Raffael die philosophischen Grundhaltungen der antiken Texte in räumliche Bewegung, Gesten und Blickachsen."
+    ],
+    "material": "Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere.\n\nAt vero Diogenes liberius, ut Cynicus, Alexandro roganti, ut diceret, si quid opus esset, 'Nunc quidem paululum' inquit 'a sole.'",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,10 und 5,92 · Original",
+    "materialLanguage": "la",
+    "art": "raffael-athen",
+    "sourceIds": [
+      "tusc5",
+      "raffael",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Gestalten in Raffaels Bildraum",
+      "caption": "Wie Gesten und Platzierung im Gemälde philosophische Positionen sichtbar machen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Mitte · Platon & Aristoteles",
+          "badge": "Himmel vs. Erde",
+          "detail": "Platons Finger zeigt empor zu ewigen Ideen; Aristoteles’ flache Hand verweist auf die konkrete Welt."
+        },
+        {
+          "id": "part-2",
+          "label": "Links · Sokrates im Kreis",
+          "badge": "in urbibus conlocavit",
+          "detail": "Sokrates diskutiert gestikulierend mit Bürgern und Schülern im lebendigen Dialog."
+        },
+        {
+          "id": "part-3",
+          "label": "Stufen · Diogenes allein",
+          "badge": "a sole (Autarkie)",
+          "detail": "Abseits der prachtvollen Gruppen lagert Diogenes frei und bedürfnislos auf den Treppen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was drückt der Gegensatz der Handgesten von Platon (Finger nach oben) und Aristoteles (Hand flach nach vorn) in Raffaels Schule von Athen aus?",
+      "answer": "Platons Orientierung an ewigen Ideen gegenüber Aristoteles’ Fokus auf die erfahrbare Wirklichkeit.",
+      "wrong": [
+        "Platon zeigt nach Norden auf Athen, Aristoteles auf das Perserreich.",
+        "Beide verweisen einen Schüler aus der Säulenhalle."
+      ],
+      "explanation": "Raffael übersetzt den philosophischen Kernunterschied zwischen Ideenlehre und Erfahrungswissenschaft in eine klare Körpersprache.",
+      "hint": "Verbinde die Richtungen „nach oben“ und „waagerecht zur Erde“ mit den Lehren der beiden Denker."
+    },
+    "takeaway": "Raffaels Schule von Athen macht antike Philosophie sichtbar: Ideenlehre und Empirie schreiten nebeneinander, Sokrates debattiert im Kreis, Diogenes ruht frei auf der Treppe.",
+    "practice": [
+      {
+        "prompt": "Welcher Philosoph sitzt in Raffaels Gemälde halbliegend und völlig zwanglos allein auf den vorderen Stufen?",
+        "answers": [
+          "Diogenes"
+        ],
+        "hint": "Es ist der Kyniker aus der Alexander-Anekdote.",
+        "feedback": "Raffael platziert Diogenes mitten in den Vordergrund auf den Stein, um kynische Freiheit sichtbar zu machen."
+      },
+      {
+        "prompt": "Welcher antike Philosoph links vom Zentrum verkörpert im Gespräch mit Zuhörern genau Ciceros Satz in urbibus conlocavit?",
+        "answers": [
+          "Sokrates",
+          "Socrates"
+        ],
+        "hint": "Er zählt den jungen Zuhörern Argumente an den Fingern auf.",
+        "feedback": "Sokrates erscheint im lebendigen Dialog – nicht als einsamer Grübler, sondern im Austausch mit Menschen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Ordne die Figuren Sokrates, Platon, Aristoteles und Diogenes in Raffaels Gemälde zu und verbinde jede Bildposition mit je einer Aussage aus den gelesenen Cicero-Texten.",
+        "model": "Platon (Mitte links) weist empor zu unveränderlichen Ideen und erinnert an die jenseitigen Fragen (Tusc. 1,98); Aristoteles (Mitte rechts) hält die Hand über der konkreten Erde für Ethik und Erfahrung. Sokrates (links im Kreis) diskutiert lebhaft mit Mitbürgern und verkörpert Ciceros Wort „in urbibus conlocavit“ (Tusc. 5,10). Diogenes (vorne auf den Stufen) liegt allein und unabhängig – ein Bild für seine Antwort an Alexander „paululum a sole“ und sein „sibi nihil deesse“ (Tusc. 5,92).",
+        "criteria": [
+          "Alle vier Philosophen im Bildraum eindeutig lokalisiert.",
+          "Gesten/Körperhaltung jeder Figur genau beschrieben.",
+          "Textbezüge zu Cicero zutreffend hergestellt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Raffael malte das Fresko für die Privatbibliothek von Papst Julius II. im Vatikan. Warum ist es geistesgeschichtlich bemerkenswert, dass direkt gegenüber christlichen Theologie-Bildern antike heidnische Philosophen so hoch geehrt werden?",
+        "model": "In der Renaissance entdeckte man, dass Vernunft, Naturerkenntnis und ethisches Fragen (Ciceros philosophia dux) nicht im Widerspruch zum Glauben stehen müssen, sondern als eigenständiges Erbe der Menschheit Würde besitzen. Indem Raffael antike Denker aller Zeiten und Schulen (einschließlich des provokanten Kynikers Diogenes) in einer idealen römischen Architektur vereint, macht er das Suchen nach Wahrheit über Epochengrenzen hinweg zu einem gemeinsamen europäischen Projekt.",
+        "criteria": [
+          "Renaissance-Kontext (Vatikan / Zusammenspiel von Antike und Gegenwart) beachtet.",
+          "Bedeutung der gemeinsamen Versammlung verschiedener Schulen erklärt.",
+          "Bezug auf den Kulturbeitrag antiker Philosophie für Europa formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute die Mittelachse des Bildes.",
+          "before": "Platon (↑) neben Aristoteles (→)",
+          "after": "",
+          "options": [
+            "Dialog zweier Denkrichtungen als Herzstück der Philosophie",
+            "persönlicher Streit um den Königsthron",
+            "Verurteilung des Sokrates durch das Gericht"
+          ],
+          "answer": "Dialog zweier Denkrichtungen als Herzstück der Philosophie",
+          "explanation": "Idee und Erfahrung stehen gleichberechtigt im Zentrum."
+        },
+        {
+          "label": "Erkenne Diogenes’ Pose.",
+          "before": "halbliegend auf den Stufen im Vordergrund",
+          "after": "",
+          "options": [
+            "sichtbare Unabhängigkeit von Konvention und Prunk",
+            "Erschöpfung nach einem verlorenen Krieg",
+            "Suche nach verlorenen Münzen auf der Treppe"
+          ],
+          "answer": "sichtbare Unabhängigkeit von Konvention und Prunk",
+          "explanation": "Die Körperhaltung zeigt kynische Bedürfnislosigkeit auf den ersten Blick."
+        },
+        {
+          "label": "Verstehe die Architektur der Halle.",
+          "before": "zeitgenössische Denker verschiedener Jahrhunderte vereint",
+          "after": "",
+          "options": [
+            "zeitlose Gesprächsgemeinschaft des europäischen Denkens",
+            "historisches Foto einer einzelnen Sitzung in Athen",
+            "Grundriss eines römischen Amphitheaters"
+          ],
+          "answer": "zeitlose Gesprächsgemeinschaft des europäischen Denkens",
+          "explanation": "Raffael verbindet Epochen durch gemeinsames Nachdenken."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,443 @@
+[
+	{
+		"id": "d10-mug-ringparabel-inszenieren",
+		"stage": "mug",
+		"title": "MuG: Die Ringparabel fächerverbindend inszenieren",
+		"skill": "Plane einen Inszenierungsversuch für das Schulleben, in dem Sprache, Musik, Licht und Bild gemeinsam die Deutung eines Textes tragen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"MuG"
+		],
+		"paragraphs": [
+			"Am Musischen Gymnasium gestaltet ihr Texte für das Schulleben, etwa für einen Abend der offenen Tür, eine Ausstellung oder einen Videobeitrag. Ein Inszenierungsversuch beginnt mit einer Deutung: Was soll das Publikum an der Ringparabel verstehen? Zum Beispiel, dass die drei Ringe gleichwertig sind und sich ihr Wert erst im Handeln zeigt. Daraus folgen die Entscheidungen für Musik, Kunst und Bühne.",
+			"Fächerverbindend heißt, dass jedes Fach etwas beiträgt, das der Text allein nicht kann. Musik kann Gleichwertigkeit hörbar machen, etwa durch einen Kanon, in dem drei Gruppen dieselbe Melodie zeitversetzt singen. Die Kunst kann ein Schattenspiel mit drei gleichen Ringen gestalten, deren Schatten sich überlagern. Licht kann den Wechsel zwischen Rahmenhandlung am Hof Saladins und erzählter Parabel markieren. Probt vor Publikum und prüft, ob eure Deutung ankommt."
+		],
+		"material": "Planungsnotiz der Theater-AG für den Abend der offenen Tür:\nText: Gotthold Ephraim Lessing, „Nathan der Weise“ (1779), Dritter Aufzug, siebenter Auftritt, gekürzt auf etwa zehn Minuten.\nIdeen: Schattenspiel mit drei Ringen hinter einer Leinwand · Kanon des Schulchors · warmes Licht für die Parabel, kühles für den Hof · Saladin auf einem Podest, Nathan unten.\nOffene Frage der Musikgruppe: Soll der Kanon am Anfang oder erst beim Rat des Richters erklingen?",
+		"materialLabel": "Projektplanung",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Ein Inszenierungsversuch beginnt mit einer Deutung. Jedes Fach trägt etwas bei, das der Text allein nicht kann; Probe und Rückmeldung zeigen, ob die Deutung ankommt.",
+		"lehrplan": "D10 · 5 · MuG",
+		"check": {
+			"wrong": "Die Zahl der Mitwirkenden",
+			"explanation": "Erst die Deutung legt fest, was das Publikum verstehen soll. Musik, Licht und Bild werden dann danach ausgewählt."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Antwort auf die offene Frage der Musikgruppe ist textnah begründet?",
+				"options": [
+					"Beim Rat des Richters, denn erst dort wird die Gleichwertigkeit der Ringe zur Botschaft.",
+					"Am Anfang, weil der Chor früh nach Hause möchte.",
+					"Gar nicht, weil Musik vom Text ablenkt."
+				],
+				"answer": "Beim Rat des Richters, denn erst dort wird die Gleichwertigkeit der Ringe zur Botschaft.",
+				"feedback": "Die Entscheidung folgt aus der Deutung: Die Musik unterstreicht den Moment, in dem der Richter jeden Sohn auffordert, seinen Ring durch Handeln zu bewähren."
+			},
+			{
+				"prompt": "Was zeigt die Aufstellung „Saladin auf einem Podest, Nathan unten“?",
+				"options": [
+					"Das Machtgefälle der Ausgangssituation, das die Parabel überwindet",
+					"Dass Nathan unwichtig ist",
+					"Nur einen praktischen Grund der Bühnentechnik"
+				],
+				"answer": "Das Machtgefälle der Ausgangssituation, das die Parabel überwindet",
+				"feedback": "Die Raumordnung macht die Machtprobe sichtbar. Eine Inszenierung könnte Saladin am Ende vom Podest herabsteigen lassen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere eine Deutung der Ringparabel in einem Satz und leite daraus je eine Entscheidung für Musik, Licht und Bühnenbild ab.",
+				"model": "Deutung: Die drei Religionen sind wie die drei Ringe gleichwertig, und ihr Wert zeigt sich im Handeln. Musik: Ein dreistimmiger Kanon beim Rat des Richters macht die Gleichwertigkeit hörbar. Licht: Warmes Licht für die Parabel, kühles für den Hof Saladins trennt Erzählung und Rahmen. Bühnenbild: Ein Schattenspiel zeigt drei gleiche Ringe, deren Schatten sich am Ende überlagern.",
+				"criteria": [
+					"Deutung in einem Satz",
+					"Drei Entscheidungen",
+					"Jede aus der Deutung begründet"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf einen Ablaufplan für die zehnminütige Aufführung mit vier Abschnitten. Nenne für jeden die beteiligten Fächer, die Gestaltungsmittel und die gewünschte Wirkung.",
+				"model": "Erstens, Machtprobe (Deutsch, Kunst): Saladin auf dem Podest, kühles Licht, Nathan unten; Wirkung: Spannung und Gefahr. Zweitens, Parabel vom Ring (Deutsch, Kunst): Nathan erzählt, warmes Licht, ein Ring erscheint im Schattenspiel; Wirkung: Zuhörer werden in die Erzählung gezogen. Drittens, drei gleiche Ringe und Streit (Kunst, Deutsch): Der Schatten teilt sich in drei Ringe, Stimmen der Söhne überlappen; Wirkung: Ratlosigkeit. Viertens, Rat des Richters (Deutsch, Musik, Kunst): Der Kanon setzt ein, die drei Schatten überlagern sich, Saladin steigt vom Podest; Wirkung: Versöhnung und Gleichwertigkeit.",
+				"criteria": [
+					"Vier Abschnitte",
+					"Fächer und Mittel je Abschnitt",
+					"Wirkung je Abschnitt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Die Ringparabel auf der Schulbühne",
+			"steps": [
+				{
+					"label": "Machtprobe",
+					"text": "kühles Licht, Podest",
+					"detail": "Saladin steht erhöht, Nathan unten. Die Frage nach der wahren Religion ist eine Falle.",
+					"blocks": [
+						{
+							"text": "Saladin oben, Nathan unten",
+							"label": "Raum",
+							"tone": "subject"
+						},
+						{
+							"text": "Gefahr",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Parabel",
+					"text": "warmes Licht, Schattenspiel",
+					"detail": "Ein Ring erscheint als Schatten; dann teilt er sich in drei gleiche Ringe.",
+					"blocks": [
+						{
+							"text": "ein Ring wird zu drei",
+							"label": "Schattenspiel",
+							"tone": "subject"
+						},
+						{
+							"text": "Erzählung zieht hinein",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Rat des Richters",
+					"text": "Kanon, Schatten überlagern sich",
+					"detail": "Drei Gruppen singen dieselbe Melodie zeitversetzt; Saladin steigt vom Podest.",
+					"blocks": [
+						{
+							"text": "dreistimmiger Kanon",
+							"label": "Musik",
+							"tone": "subject"
+						},
+						{
+							"text": "Gleichwertigkeit",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ringparabel am Abend der offenen Tür",
+						"label": "Projekt",
+						"tone": "subject"
+					}
+				]
+			},
+			"frames": [
+				{
+					"label": "Podest und Leinwand",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Nathan erzählt die Parabel",
+					"shot": "halbnah"
+				},
+				{
+					"label": "Saladin steigt herab",
+					"shot": "totale",
+					"figures": 2
+				}
+			]
+		},
+		"extension": "Erprobt mit Musik- und Kunstgruppen einen Ausschnitt der Inszenierung vor einer Parallelklasse. Fragt danach, welche Deutung beim Publikum angekommen ist."
+	},
+	{
+		"id": "d10-mug-aufklaerung-kuenste",
+		"stage": "mug",
+		"title": "MuG: Motive der Aufklärung in Literatur, Bild und Musik",
+		"skill": "Erschließe themenorientiert weitere Texte der Aufklärung und vergleiche, wie Literatur, Malerei und Musik Motive wie Vernunft, Licht und Täuschung gestalten.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"MuG"
+		],
+		"paragraphs": [
+			"Die Aufklärung hat nicht nur philosophische Texte wie Kants Aufsatz hervorgebracht, sondern auch Fabeln, Dramen, Bilder und Opern. Lessing schreibt in „Der Rabe und der Fuchs“ eine bekannte Fabel um: Bei Äsop und Phaedrus lässt der Rabe seine Beute fallen, weil der Fuchs ihm schmeichelt. Bei Lessing trägt der Rabe vergiftetes Fleisch, der schmeichelnde Fuchs frisst es und stirbt. Die Fabel endet mit einem Fluch über die „verdammte[n] Schmeichler“. Die Vernunft entlarvt Täuschung, und die Fabel belehrt kurz und zugespitzt.",
+			"Ein Leitmotiv der Epoche ist das Licht der Vernunft, das die Dunkelheit von Unwissen und Vorurteil vertreibt; im Französischen heißt die Epoche „les Lumières“, im Englischen „Enlightenment“. Mozarts Oper „Die Zauberflöte“ (1791) stellt das Reich der Königin der Nacht dem Sonnentempel Sarastros gegenüber. Francisco de Goya zeigt auf dem Blatt „Der Schlaf der Vernunft gebiert Ungeheuer“ (1799) einen Schlafenden, über dem Eulen und Fledermäuse aufsteigen. Wer vergleicht, fragt: Welches Motiv ist gemeinsam, und mit welchen Mitteln gestaltet es jede Kunst?"
+		],
+		"material": "Gotthold Ephraim Lessing, „Der Rabe und der Fuchs“ (aus: Fabeln, 1759), Schluss:\n„Der Fuchs fing das Fleisch lachend auf und fraß es mit boshafter Freude. Doch bald verkehrte sich die Freude in ein schmerzhaftes Gefühl; das Gift fing an zu wirken, und er verreckte.\nMöchtet ihr euch nie etwas anders als Gift erloben, verdammte Schmeichler!“\nWeitere Werke zum Vergleich: Mozart, „Die Zauberflöte“ (1791); Goya, „Der Schlaf der Vernunft gebiert Ungeheuer“ (1799).",
+		"materialLabel": "Originaltext · Werkangaben",
+		"sourceIds": [
+			"lessing-fabel",
+			"kant",
+			"lehrplan"
+		],
+		"takeaway": "Die Aufklärung gestaltet ihre Themen in allen Künsten: die Fabel belehrt zugespitzt, die Oper setzt Licht gegen Nacht, das Bild zeigt die Folgen schlafender Vernunft. Vergleiche das gemeinsame Motiv und die Mittel jeder Kunst.",
+		"lehrplan": "D10 · 5 · MuG",
+		"check": {
+			"wrong": "Die Raben",
+			"explanation": "Die Schlusszeile verflucht die „verdammte[n] Schmeichler“. Lessing kehrt die alte Fabel um: Diesmal wird der Schmeichler bestraft."
+		},
+		"cases": [
+			{
+				"prompt": "Was verändert Lessing gegenüber der Fabel bei Äsop und Phaedrus?",
+				"options": [
+					"Das Fleisch ist vergiftet; nicht der Getäuschte, sondern der Schmeichler wird bestraft.",
+					"Der Rabe wird durch den Fuchs getötet.",
+					"Lessing streicht die Lehre am Ende."
+				],
+				"answer": "Das Fleisch ist vergiftet; nicht der Getäuschte, sondern der Schmeichler wird bestraft.",
+				"feedback": "Lessing kehrt die bekannte Fabel um und macht die Schmeichelei selbst zur Gefahr für den Schmeichler."
+			},
+			{
+				"prompt": "Welches gemeinsame Motiv verbindet „Die Zauberflöte“ und Goyas Blatt?",
+				"options": [
+					"Der Gegensatz von Licht und Vernunft gegenüber Nacht und Ungeheuern",
+					"Die Liebe zwischen zwei Figuren",
+					"Das Leben auf dem Land"
+				],
+				"answer": "Der Gegensatz von Licht und Vernunft gegenüber Nacht und Ungeheuern",
+				"feedback": "Die Oper stellt Sonnentempel und Königin der Nacht gegenüber; Goya zeigt, was aufsteigt, wenn die Vernunft schläft."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche den Schluss von Lessings Fabel: Benenne die Lehre, erkläre, wie Lessing die bekannte Fabel umkehrt, und zeige, was daran typisch für die Aufklärung ist.",
+				"model": "Die Lehre lautet: Schmeichelei schadet am Ende dem Schmeichler selbst. Bei Äsop und Phaedrus gewinnt der schmeichelnde Fuchs die Beute; bei Lessing ist das Fleisch vergiftet, und der Fuchs „verreckte“. Typisch für die Aufklärung ist, dass die Fabel kurz, zugespitzt und belehrend ist und den Leser auffordert, Täuschung mit eigener Vernunft zu durchschauen. Der direkte Fluch „verdammte Schmeichler“ richtet sich an die Leser, die sich angesprochen fühlen sollen.",
+				"criteria": [
+					"Lehre benannt",
+					"Umkehrung erklärt",
+					"Bezug zur Aufklärung"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche, wie Lessings Fabel, Mozarts „Zauberflöte“ und Goyas Blatt das Thema Vernunft gestalten. Nenne für jedes Werk das Mittel seiner Kunst und das gemeinsame Anliegen.",
+				"model": "Lessing gestaltet das Thema mit den Mitteln der Literatur: einer knappen Handlung mit Tieren als Figuren, einer überraschenden Wendung und einer zugespitzten Lehre. Mozarts Oper arbeitet mit dem Gegensatz von Figuren und Räumen, dem Reich der Königin der Nacht und dem Sonnentempel Sarastros, und mit Musik, die diesen Gegensatz hörbar macht. Goya nutzt ein Bild: Ein Schlafender ist umgeben von Eulen und Fledermäusen, Tieren der Nacht. Gemeinsam ist allen drei Werken, dass Vernunft und Klarheit gegen Täuschung, Nacht und Angst stehen; sie fordern auf, wach zu bleiben und selbst zu denken.",
+				"criteria": [
+					"Drei Werke mit ihren Mitteln",
+					"Gemeinsames Anliegen",
+					"Bezug zur Aufklärung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Motiv, drei Künste",
+			"steps": [
+				{
+					"label": "Literatur",
+					"text": "Fabel",
+					"detail": "Lessing kehrt die alte Fabel um: Der Schmeichler stirbt am Gift.",
+					"blocks": [
+						{
+							"text": "„verdammte Schmeichler!“",
+							"label": "Lessing 1759",
+							"tone": "subject"
+						},
+						{
+							"text": "Täuschung entlarvt",
+							"label": "Motiv",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Musik",
+					"text": "Oper",
+					"detail": "Der Sonnentempel steht gegen das Reich der Königin der Nacht.",
+					"blocks": [
+						{
+							"text": "Sonne gegen Nacht",
+							"label": "Mozart 1791",
+							"tone": "subject"
+						},
+						{
+							"text": "Licht der Vernunft",
+							"label": "Motiv",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Bild",
+					"text": "Radierung",
+					"detail": "Über dem Schlafenden steigen Eulen und Fledermäuse auf.",
+					"blocks": [
+						{
+							"text": "Schlaf der Vernunft",
+							"label": "Goya 1799",
+							"tone": "subject"
+						},
+						{
+							"text": "Ungeheuer der Nacht",
+							"label": "Motiv",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sapere aude!",
+						"label": "Kant 1784, Wahlspruch der Aufklärung",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Wählt in Gruppen ein weiteres Werk der Aufklärung aus Literatur, Musik oder Kunst und stellt es der Klasse in einer kurzen Präsentation vor. Zeigt, wie es das Motiv der Vernunft gestaltet."
+	},
+	{
+		"id": "d10-mug-schreiben-nach-bild-musik",
+		"stage": "mug",
+		"title": "MuG: Eigene literarische Texte nach Bildern und Musik schreiben",
+		"skill": "Verfasse im Anschluss an Bilder, Musikstücke oder literarische Texte eigene literarische Texte und begründe deine Gestaltungsentscheidungen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"MuG"
+		],
+		"paragraphs": [
+			"Ein Bild oder ein Musikstück kann Anstoß für einen eigenen Text sein. Beginne mit genauer Wahrnehmung: Was siehst oder hörst du, welche Farben, Formen, Klänge, Tempi? Notiere dann Eindrücke und Assoziationen, ohne sie gleich zu ordnen. Erst danach wählst du eine Perspektive: Du kannst eine Figur im Bild sprechen lassen, einen Gegenstand, den Betrachter oder den Maler selbst. Auch die Form ist eine Entscheidung: Gedicht, innerer Monolog, Brief oder kurze Erzählung.",
+			"Beispiel zu Goyas „Der Schlaf der Vernunft gebiert Ungeheuer“: Eine Schülerin lässt eine der Eulen sprechen: „Er hat die Feder hingelegt. Jetzt sind wir dran.“ Der kurze Monolog macht aus dem Bild eine Szene und gibt dem Unheimlichen eine Stimme. Nach dem Schreiben überarbeitest du: Passt die Form zum Eindruck? Ist jedes Bild genau? Begründe deine Entscheidungen in einer kurzen Reflexion, etwa warum du kurze Sätze für ein schnelles Musikstück gewählt hast."
+		],
+		"material": "Zwei Schreibanlässe:\nBild: Francisco de Goya, „Der Schlaf der Vernunft gebiert Ungeheuer“ (1799): Ein Mann ist über einem Tisch eingeschlafen, den Kopf auf den Armen; hinter ihm steigen Eulen und Fledermäuse auf, eine Katze sitzt am Boden.\nMusik: ein Musikstück eurer Wahl aus dem Musikunterricht, das mit starken Gegensätzen arbeitet, etwa leise und laut, langsam und schnell.\nAnfang von Lenas Text: „Er hat die Feder hingelegt. Jetzt sind wir dran.“",
+		"materialLabel": "Schreibanlass",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Schreiben nach Bild oder Musik beginnt mit genauer Wahrnehmung, dann folgen Assoziationen, die Wahl von Perspektive und Form und die Überarbeitung. Eine kurze Reflexion begründet die Gestaltungsentscheidungen.",
+		"lehrplan": "D10 · 5 · MuG",
+		"check": {
+			"wrong": "Sofort eine Lehre formulieren",
+			"explanation": "Am Anfang steht die genaue Wahrnehmung. Wer gleich deutet oder belehrt, übersieht die Einzelheiten, aus denen ein lebendiger Text entsteht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Perspektive wählt Lena in ihrem Textanfang?",
+				"options": [
+					"Die einer Eule im Bild, die auf den Schlafenden blickt",
+					"Die des Malers Goya",
+					"Die eines Museumsbesuchers"
+				],
+				"answer": "Die einer Eule im Bild, die auf den Schlafenden blickt",
+				"feedback": "Das „wir“ und der Blick auf „die Feder“ zeigen, dass ein Tier im Bild spricht, das auf den Moment des Einschlafens gewartet hat."
+			},
+			{
+				"prompt": "Welche Gestaltung passt zu einem Musikstück, das plötzlich von leise zu laut wechselt?",
+				"options": [
+					"Ein Gedicht, das nach ruhigen, langen Versen abrupt in kurze Ausrufe wechselt",
+					"Ein gleichmäßiger Bericht ohne Wechsel",
+					"Eine Inhaltsangabe des Stücks"
+				],
+				"answer": "Ein Gedicht, das nach ruhigen, langen Versen abrupt in kurze Ausrufe wechselt",
+				"feedback": "Die Form des Textes nimmt den musikalischen Gegensatz auf. So wird der Eindruck der Musik sprachlich erfahrbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Setze Lenas Monolog der Eule mit fünf bis acht Sätzen fort. Nutze mindestens zwei genaue Einzelheiten aus der Bildbeschreibung.",
+				"model": "„Er hat die Feder hingelegt. Jetzt sind wir dran. Den ganzen Abend hat er geschrieben, Zeile um Zeile, als könne er uns mit Buchstaben vertreiben. Jetzt liegt sein Kopf auf den Armen, und es ist dunkel geworden. Die Fledermäuse haben es zuerst gemerkt; sie flattern schon über seinem Rücken. Nur die Katze am Boden sieht uns an, als wüsste sie, dass wir verschwinden, sobald er die Augen öffnet. Also bleiben wir leise. Solange er schläft, gehört die Nacht uns.“",
+				"criteria": [
+					"Perspektive beibehalten",
+					"Zwei Bildeinzelheiten",
+					"Stimmige Fortsetzung"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe zu einem Musikstück eurer Wahl ein Gedicht oder einen inneren Monolog und begründe in einer Reflexion von drei bis vier Sätzen, wie Form und Sprache deines Textes auf die Musik antworten.",
+				"model": "Gedicht: „Leise, / ein Faden aus Tönen, / so dünn, dass man ihn mit dem Atem zerreißen könnte. / Dann: Schlag. / Schlag. / Die Stille zerspringt.“ Reflexion: Das Musikstück beginnt sehr leise und bricht dann in laute Akkorde aus. Deshalb beginnt mein Gedicht mit einem langen, ruhigen Satz über mehrere Verse und wechselt abrupt in Ein-Wort-Verse. Die Wiederholung „Schlag. / Schlag.“ ahmt die Akkorde nach, und das Bild der zerspringenden Stille fasst den Gegensatz zusammen.",
+				"criteria": [
+					"Eigener literarischer Text",
+					"Bezug von Form und Musik",
+					"Begründete Reflexion"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Bild zum eigenen Text",
+			"steps": [
+				{
+					"label": "Wahrnehmen",
+					"text": "genau hinsehen",
+					"detail": "Schlafender am Tisch, Eulen, Fledermäuse, eine Katze am Boden.",
+					"blocks": [
+						{
+							"text": "Eulen und Fledermäuse",
+							"label": "Einzelheit",
+							"tone": "subject"
+						},
+						{
+							"text": "Katze am Boden",
+							"label": "Einzelheit",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Perspektive",
+					"text": "eine Stimme wählen",
+					"detail": "Eine Eule spricht und macht aus dem Bild eine Szene.",
+					"blocks": [
+						{
+							"text": "Eule",
+							"label": "Sprecherin",
+							"tone": "predicate"
+						},
+						{
+							"text": "Jetzt sind wir dran.",
+							"label": "erster Satz",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Reflektieren",
+					"text": "Entscheidungen begründen",
+					"detail": "Form und Sprache werden auf Bild oder Musik bezogen und überarbeitet.",
+					"blocks": [
+						{
+							"text": "innerer Monolog",
+							"label": "Form",
+							"tone": "detail"
+						},
+						{
+							"text": "macht das Unheimliche hörbar",
+							"label": "Begründung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Goya, Der Schlaf der Vernunft gebiert Ungeheuer",
+						"label": "Schreibanlass",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Wahrnehmen",
+					"Assoziieren",
+					"Perspektive",
+					"Form",
+					"Überarbeiten"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			}
+		},
+		"extension": "Gestaltet in Zusammenarbeit mit dem Kunst- oder Musikunterricht eine kleine Ausstellung oder Lesung, in der eure Texte neben den Bildern oder zu den Musikstücken präsentiert werden."
+	}
+]

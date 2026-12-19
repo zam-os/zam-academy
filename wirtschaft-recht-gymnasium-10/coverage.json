@@ -1,0 +1,1005 @@
+{
+  "curriculum": {
+    "WWG": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/wirtschaft-und-recht/wwg",
+    "andere": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/wirtschaft-und-recht/andere"
+  },
+  "checked": "2026-12-05",
+  "curriculum_sha256": {
+    "WWG": "89cbed17ae4286cb4a167a53e19ab0341712b4cc22445f2254434a7ce71aba8f",
+    "andere": "a714794c69b463af87be38a03448aa0eae64fd8482d7a34fe71bcc9de2ff5be3"
+  },
+  "areas": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "hours": 16
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "hours": 12
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "hours": 16
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "hours": 12
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "hours": null
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "hours": 18
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "hours": 18
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "hours": 20
+    }
+  ],
+  "rows": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "gleichen ihre Persönlichkeit mit den Anforderungen an eine Unternehmerpersönlichkeit sowie den Erwartungen eines Unternehmens an seine Mitarbeiter ab. Dabei haben sie ihre eigene berufliche Orientierung im Blick.",
+      "lessons": [
+        "unternehmerpersoenlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Founder traits, soft and hard skills and employer expectations; the profile lab compares a self-assessment with two model profiles and links it to career orientation."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "analysieren anhand von quantitativen Daten die Struktur der deutschen Unternehmenslandschaft, auch mit Blick auf die eigene Berufswahl. Sie stellen ihre Ergebnisse auch mit geeigneten Diagrammen dar, die sie mithilfe eines Tabellenkalkulationsprogramms erstellen.",
+      "lessons": [
+        "unternehmenslandschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Criteria (employees, turnover, value added, tax, sectors) and the EU SME definition; the lab switches between one series, grouped and 100 % stacked columns of a model region, the generator computes shares. Building the chart in a spreadsheet and researching current Destatis figures stay with the learner (task level 2)."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "beurteilen Chancen und Risiken aktueller Entwicklungen in der Arbeitswelt und reflektieren diese auch mit Blick auf ihre eigene berufliche Orientierung.",
+      "lessons": [
+        "arbeitswelt"
+      ],
+      "status": "implemented",
+      "evidence": "Digitalisation, automation, flexible work and lifelong learning, judged for chances and risks and linked to an own career choice."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "schätzen anhand konkreter Beispiele ein, wie staatliche Rahmenbedingungen unternehmerisches Handeln beeinflussen können.",
+      "lessons": [
+        "staatliche-rahmenbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Taxes, social contributions, subsidies and environmental rules in a waterfall lab and generated tasks; a case on a filter obligation."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "beurteilen anhand konkreter Beispiele unternehmerisches Handeln aus der Perspektive unterschiedlicher Interessengruppen sowie im Hinblick auf die unternehmerische Verantwortung für die Gesellschaft. Dabei ist ihnen auch die Bedeutung von Unternehmen für die Gesellschaft bewusst.",
+      "lessons": [
+        "stakeholder-csr"
+      ],
+      "status": "implemented",
+      "evidence": "Shareholder and stakeholder interests, economic, social and ecological effects and CSR, judged in a supply-chain case."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "analysieren die rechtlichen Konsequenzen ihres Handelns als Jugendliche im Bereich des öffentlichen Rechts.",
+      "lessons": [
+        "oeffentliches-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Public versus private law, StGB, StVG, StVO and BtMG, fines, Geldstrafe and Freiheitsstrafe, sorted and applied to a moped case."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "beurteilen die Zweckmäßigkeit ausgewählter Regelungen des öffentlichen Rechts vor dem Hintergrund von z. B. Rechtsfunktionen, grundlegenden Gerechtigkeitsvorstellungen, gesellschaftlichem Wandel.",
+      "lessons": [
+        "zweckmaessigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Suitable, necessary and appropriate as a test, applied to § 24c StVG and a curfew proposal with functions of law, justice and social change."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "überprüfen typische Fallbeispiele der Jugendkriminalität im Hinblick auf die Frage der Tatbestandsmäßigkeit. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück.",
+      "lessons": [
+        "tatbestand-jugendkriminalitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Elements of §§ 242, 303, 223 and 265a StGB; the lab checks theft element by element including guilt."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "beurteilen anhand konkreter Beispiele die Rechtsfolgen von Straftaten Jugendlicher im Hinblick auf die Umsetzung des Erziehungsgedankens.",
+      "lessons": [
+        "jugendstrafrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Educational principle, Erziehungsmaßregeln, Zuchtmittel, Jugendstrafe and Jugendgerichtshilfe; the lab shows who falls under the JGG and which reactions come into question."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "wenden das Marktmodell auf konkrete Beispiele an, um die Koordinationsfunktion von Märkten darzustellen. Dabei kontrastieren sie Prämissen des Marktmodells mit der Realität.",
+      "lessons": [
+        "marktmodell",
+        "koordination-praemissen"
+      ],
+      "status": "implemented",
+      "evidence": "Demand and supply with an equilibrium of 22 € and 52 jackets, surpluses and curve shifts in the market lab; premises contrasted with reality."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "zeigen anhand aktueller Beispiele die Auswirkungen der fortschreitenden Digitalisierung auf Märkte auf. Dabei bewerten sie die Folgen für Anbieter und Nachfrager.",
+      "lessons": [
+        "digitale-maerkte"
+      ],
+      "status": "implemented",
+      "evidence": "Platforms, network effects, concentration, transparency, personalised prices and data, judged for suppliers and buyers."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "treffen reflektierte Konsumentscheidungen beim Einkauf auf virtuellen Marktplätzen. Dabei berücksichtigen sie die Vorzüge aber auch die Probleme eines Einkaufs im Internet.",
+      "lessons": [
+        "online-einkauf"
+      ],
+      "status": "implemented",
+      "evidence": "Right of withdrawal only towards businesses, fake shop signs, reviews, dark patterns and payment methods, checked in a case."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "competence": "beurteilen ihre eigenen Entscheidungen kritisch mit Blick auf die Rationalität. Dabei erkennen sie, dass Menschen oft nur beschränkt rational entscheiden und sich in ihrem Verhalten systematisch beeinflussen lassen.",
+      "lessons": [
+        "homo-oeconomicus",
+        "heuristiken",
+        "verzerrungen"
+      ],
+      "status": "implemented",
+      "evidence": "Own decisions are judged against the Homo Oeconomicus; heuristics and biases show bounded rationality; written tasks ask for a critical self-review."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "competence": "analysieren unternehmerische und politische Maßnahmen aus verhaltensökonomischer Perspektive. Dabei diskutieren sie, inwieweit es ethisch vertretbar ist, durch verhaltensökonomische Maßnahmen Verhaltensweisen zu beeinflussen bzw. politisch gewollte Verhaltensweisen durchzusetzen.",
+      "lessons": [
+        "verhaltensoekonomie-massnahmen",
+        "verzerrungen"
+      ],
+      "status": "implemented",
+      "evidence": "Marketing and policy nudges (defaults, organ donation, energy comparison) and their ethics; the nudge lab contrasts opt-in, opt-out and freedom of choice."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.1",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „10.1 Unternehmen als Teil von Gesamtwirtschaft und Gesellschaft“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-innovation",
+        "profil-statistik"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: founders and innovation, the influence of chart design (axis lab) and lobbying with the lobby register."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.2",
+      "competence": "vertiefen ihre Kompetenzen aus den Lernbereichen 9.1 und 10.2 „Recht als Handlungsrahmen“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-vertraege",
+        "profil-verfahren"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: rental, work and service contracts, family law, criminal and civil procedure, prison and probation and a comparison with the USA and France. Visits to a court or prison stay in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.3",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „10.3 Ökonomisches Handeln auf Märkten“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-elastizitaet",
+        "profil-marktformen"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: price elasticity with a revenue lab and generator, marginal utility and cost, market forms and online reviews."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.4",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „10.4 Entscheidungen aus verhaltensökonomischer Sicht“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-prospect",
+        "profil-paternalismus"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: expected value versus prospect theory with a generator, further experiments, libertarian paternalism and mental accounting."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "competence": "führen ein Projekt zu einer ausgewählten Themenstellung durch.",
+      "lessons": [
+        "homo-oeconomicus",
+        "heuristiken"
+      ],
+      "status": "supported",
+      "evidence": "The project itself happens in class. The app describes classic experiments to replicate and keeps a project note (question, source, observations, result) under 'Quellen, Praxis und Behalten mit ZAM'."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "treffen reflektierte Verbraucherentscheidungen in ökonomischen Knappheitssituationen mit Blick auf persönliche Anreizsysteme und das Prinzip der Nachhaltigkeit. Dabei berücksichtigen sie auch den Einfluss von Werbung, verkaufspsychologischen Maßnahmen sowie verhaltensökonomischer Effekte auf ihr Verbraucherverhalten.",
+      "lessons": [
+        "ko-knappheit",
+        "ko-opportunitaetskosten",
+        "ko-entscheidungsmatrix",
+        "ko-nachhaltigkeit",
+        "ko-werbung",
+        "ko-verhaltensoekonomie",
+        "ge-ueberschuldung"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 8 (WWG) LB 1: scarcity, opportunity cost, a weighted decision matrix, sustainability, advertising, behavioural effects and over-indebtedness, with labs and generators."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "wählen geeignete Zahlungsarten situationsbezogen aus.",
+      "lessons": [
+        "ge-zahlungsarten",
+        "ge-digital"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 8 (WWG) LB 1: payment methods by safety, cost and purpose, digital payment and phishing."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "treffen reflektierte Anlageentscheidungen. Dabei berücksichtigen sie grundlegende Kriterien der Geldanlage sowie die Bedeutung der Geldwertstabilität vor dem Hintergrund der Funktionen des Geldes.",
+      "lessons": [
+        "geldanlage",
+        "ge-geldfunktionen",
+        "ge-geldwert"
+      ],
+      "status": "implemented",
+      "evidence": "Magic triangle lab, deposit protection, real interest and generated interest tasks; money functions and purchasing power from WR 8."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "wenden das Marktmodell auf konkrete Beispiele an, um die Koordinationsfunktion von Märkten darzustellen. Dabei kontrastieren sie Prämissen des Marktmodells mit der Realität.",
+      "lessons": [
+        "marktmodell",
+        "koordination-praemissen"
+      ],
+      "status": "implemented",
+      "evidence": "Shared with WWG LB 3: market lab with equilibrium, surpluses and shifts, premises contrasted with reality."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "analysieren die rechtlichen Konsequenzen ihres Handelns. Dabei sind sie sich des Zustandekommens und der rechtlichen Folgen von Verträgen sowie der rechtlichen Folgen widerrechtlichen Handelns bewusst.",
+      "lessons": [
+        "kaufvertrag",
+        "besitz-eigentum",
+        "re-unerlaubte-handlung",
+        "re-straftat",
+        "re-urheberrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 9 (WWG) LB 1 and WR 8 (WWG) LB 3: contract formation and duties, tort and crime with the stone-throw lab; copyright infringement online shows the consequences of unlawful acts (warning letter, damages)."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "nehmen bei Kaufhandlungen des täglichen Lebens ihre rechtlichen Handlungsmöglichkeiten als beschränkt Geschäftsfähige wahr.",
+      "lessons": [
+        "geschaeftsfaehigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 9: stages of legal capacity and the pocket-money rule in the minor lab."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "sind sich in konkreten Problemsituationen beim Kauf passender Rechte als Verbraucher bewusst und kommunizieren diese gegenüber dem Verkäufer situationsgerecht.",
+      "lessons": [
+        "sachmangel",
+        "widerruf-beweislast"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 9: buyer rights for a defect, reversal of the burden of proof and withdrawal, with the purchase-protection lab."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "wenden Rechtsnormen auf konkrete Sachverhalte an. Dazu analysieren sie Rechtsnormen, ggf. in vereinfachter Form, indem sie Tatbestandsmerkmale sowie Rechtsfolgen strukturiert herausarbeiten.",
+      "lessons": [
+        "re-normen",
+        "re-unerlaubte-handlung",
+        "re-straftat"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 8: elements and legal consequences of norms, applied to tort and criminal cases."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "analysieren rechtliche Rahmenbedingungen im Hinblick auf zentrale Funktionen des Rechts.",
+      "lessons": [
+        "re-funktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 8: functions of law applied to rules for minors and warranty."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "stellen im Rahmen eines Projekts zur Entwicklung eines eigenen Geschäftsmodells wesentliche Elemente eines erfolgreichen Unternehmens systematisch dar. Dabei identifizieren sie den Kernprozess und vollziehen grundlegende unternehmerische Entscheidungen nach.",
+      "lessons": [
+        "geschaeftsidee",
+        "kernprozess",
+        "standort-marketing",
+        "preiskalkulation",
+        "kapitalbedarf",
+        "rechtsform"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 9 (WWG) LB 2.1: the bicycle workshop model from idea to core process, location, marketing, price, capital and legal form, with labs and generators."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "erstellen eine vereinfachte Bilanz, indem sie für ihr Geschäftsmodell benötigte Vermögenswerte und Kapitalquellen gegenüberstellen.",
+      "lessons": [
+        "bilanzaufbau",
+        "bilanzveraenderungen"
+      ],
+      "status": "implemented",
+      "evidence": "Ported from WR 9 LB 2.2: balance sheet structure and the four balance sheet changes in the balance lab and generator."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "wenden im Team grundlegende Methoden des Projektmanagements ergebnisorientiert an. Dabei setzen sie digitale Medien bedarfsgerecht ein.",
+      "lessons": [
+        "projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "Goals, structure and schedule, communication, documentation, presentation and evaluation are explained; the team project itself stays in class, supported by the practice note."
+    }
+  ],
+  "contents": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Anforderungen an die Unternehmerpersönlichkeit",
+      "lessons": [
+        "unternehmerpersoenlichkeit"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Soft- und Hardskills, Schlüsselqualifikationen",
+      "lessons": [
+        "unternehmerpersoenlichkeit"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Kriterien für die Beschreibung der Struktur der deutschen Unternehmenslandschaft, z. B. Beschäftigte, Umsatz, Wertschöpfung, Steueraufkommen, Wirtschaftsbereiche",
+      "lessons": [
+        "unternehmenslandschaft"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Tabellenkalkulationsprogramm: Diagramme mit mehreren Datenreihen",
+      "lessons": [
+        "unternehmenslandschaft"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "aktuelle Entwicklungen in der Arbeitswelt, z. B. zunehmende Digitalisierung",
+      "lessons": [
+        "arbeitswelt"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "staatliche Rahmenbedingungen für unternehmerisches Handeln, z. B. Besteuerung, Sozialabgaben, Subventionen, Umweltauflagen",
+      "lessons": [
+        "staatliche-rahmenbedingungen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Interessengruppen des Unternehmens: Shareholder, Stakeholder",
+      "lessons": [
+        "stakeholder-csr"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "ökonomische, soziale, ökologische Auswirkungen unternehmerischen Handelns",
+      "lessons": [
+        "stakeholder-csr"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Corporate Social Responsibility",
+      "lessons": [
+        "stakeholder-csr"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "öffentliches Recht in Abgrenzung zum Privatrecht",
+      "lessons": [
+        "oeffentliches-recht"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "ausgewählte Rechtsnormen des öffentlichen Rechts, z. B. aus Strafgesetzbuch, Straßenverkehrsgesetz und -ordnung, Betäubungsmittelgesetz",
+      "lessons": [
+        "oeffentliches-recht",
+        "tatbestand-jugendkriminalitaet"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "rechtliche Konsequenzen, z. B. Bußgeld, Geldstrafe, Freiheitsstrafe",
+      "lessons": [
+        "oeffentliches-recht"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Besonderheiten des Jugendstrafrechts, u. a. Erziehungsgedanke, Folgen der Jugendstraftat, Jugendgerichtshilfe",
+      "lessons": [
+        "jugendstrafrecht"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Marktmodell: Angebot, Nachfrage, Gleichgewichtspreis, Prämissen",
+      "lessons": [
+        "marktmodell"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Koordinationsfunktion von Märkten",
+      "lessons": [
+        "koordination-praemissen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Merkmale virtueller Marktplätze, Chancen und Risiken, z. B. Konzentrationsprozess, Markttransparenz, Möglichkeit individueller Preisdifferenzierung, Datennutzung",
+      "lessons": [
+        "digitale-maerkte"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Homo Oeconomicus als grundlegendes wirtschaftswissenschaftliches Modell",
+      "lessons": [
+        "homo-oeconomicus"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "ausgewählte verhaltensökonomische Experimente zu Heuristiken und Verzerrungen",
+      "lessons": [
+        "homo-oeconomicus",
+        "heuristiken",
+        "verzerrungen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Heuristiken zur Vereinfachung von Entscheidungen, z. B. Repräsentativitäts-, Verfügbarkeitsheuristik, Bestätigungsirrtum",
+      "lessons": [
+        "heuristiken"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Verzerrungen in der Entscheidungsfindung durch inkonsistente Präferenzen, irrationale Überzeugungen (z. B. übermäßiges Selbstvertrauen), soziale Normen und verhaltensökonomische Effekte, z. B. Besitztums-, Entscheidungsrahmen-, Ankereffekt",
+      "lessons": [
+        "verzerrungen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "unternehmerische (z. B. im Marketing) und politische (z. B. in der Gesundheitspolitik, Umweltpolitik) Maßnahmen aus verhaltensökonomischer Perspektive",
+      "lessons": [
+        "verhaltensoekonomie-massnahmen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.1",
+      "content": "Unternehmerpersönlichkeiten",
+      "lessons": [
+        "profil-innovation"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.1",
+      "content": "Einfluss von Innovationen auf Gesamtwirtschaft und Gesellschaft",
+      "lessons": [
+        "profil-innovation"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.1",
+      "content": "Möglichkeiten der Beeinflussung von Adressaten durch die Art der Aufbereitung von statistischen Daten",
+      "lessons": [
+        "profil-statistik"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.1",
+      "content": "Einflussnahme von Interessengruppen auf politische Entscheidungen",
+      "lessons": [
+        "profil-innovation"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.2",
+      "content": "ausgewählte Rechtsnormen des Privatrechts anhand von Alltagsbeispielen, z. B. weitere schuldrechtliche Verträge, Familienrecht",
+      "lessons": [
+        "profil-vertraege"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.2",
+      "content": "Vergleich der Rechtsfolgen von Straftaten bei Jugendlichen mit denen anderer Länder, z. B. USA, Frankreich",
+      "lessons": [
+        "profil-verfahren"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.2",
+      "content": "Strafverfahren, Zivilprozess, ggf. Besuch einer Gerichtsverhandlung",
+      "lessons": [
+        "profil-verfahren"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.2",
+      "content": "Strafvollzug und Bewährungshilfe, ggf. Besuch einer Justizvollzugsanstalt",
+      "lessons": [
+        "profil-verfahren"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.3",
+      "content": "Alltagsbeispiele zu Preiselastizitäten",
+      "lessons": [
+        "profil-elastizitaet"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.3",
+      "content": "Alltagsbeispiele zu Grenznutzen und Grenzkosten",
+      "lessons": [
+        "profil-elastizitaet"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.3",
+      "content": "Marktformen (Monopol, Oligopol, Polypol)",
+      "lessons": [
+        "profil-marktformen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.3",
+      "content": "Kundenbewertungen im Internet: Chancen und Risiken",
+      "lessons": [
+        "profil-marktformen"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.4",
+      "content": "weitere verhaltensökonomische Experimente",
+      "lessons": [
+        "profil-prospect",
+        "profil-paternalismus"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.4",
+      "content": "Erwartungsnutzentheorie vs. Prospect-Theory",
+      "lessons": [
+        "profil-prospect"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.4",
+      "content": "libertärer Paternalismus",
+      "lessons": [
+        "profil-paternalismus"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.4",
+      "content": "mentale Buchführung",
+      "lessons": [
+        "profil-paternalismus"
+      ]
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "content": "Durchführung eines bilingualen Unterrichts, z. B. Business & Economics",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Bilingual lessons happen in class; the app is German only."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "content": "Durchführung von Experimenten zur Verhaltensökonomie",
+      "lessons": [
+        "homo-oeconomicus",
+        "heuristiken",
+        "verzerrungen"
+      ],
+      "status": "supported",
+      "evidence": "The lessons describe the ultimatum game, the Linda problem and the mug experiment; running them happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "content": "Durchführung ökonomischer Fallstudien und Planspiele",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Every lesson has a case file; full case studies and business games happen in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "content": "Teilnahme an ökonomischen Wettbewerben",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Competitions happen outside the app."
+    },
+    {
+      "track": "WWG",
+      "lb": "5.5",
+      "content": "Erstellen von Erklärvideos zu wirtschaftlichen und rechtlichen Inhalten",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Explainer videos are made in class; the app links no videos."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Knappheit, Bedürfnisse, Opportunitätskosten, Kosten-Nutzen-Analyse, Wirtschaftlichkeitsprinzip",
+      "lessons": [
+        "ko-knappheit",
+        "ko-opportunitaetskosten",
+        "ko-entscheidungsmatrix"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Prinzip der Nachhaltigkeit: ökonomische, ökologische und soziale Aspekte",
+      "lessons": [
+        "ko-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Techniken der Werbung, verkaufspsychologische Maßnahmen, verhaltensökonomische Effekte",
+      "lessons": [
+        "ko-werbung",
+        "ko-verhaltensoekonomie"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Überschuldung",
+      "lessons": [
+        "ge-ueberschuldung"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Überblick über wichtige Zahlungsarten",
+      "lessons": [
+        "ge-zahlungsarten"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Kriterien der Auswahl geeigneter Zahlungsarten, z. B. Sicherheit, Kosten, Zweckmäßigkeit",
+      "lessons": [
+        "ge-zahlungsarten"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "aktuelle Entwicklungen im Zahlungsverkehr, insbesondere digitale Zahlungsverfahren: Möglichkeiten und Risiken",
+      "lessons": [
+        "ge-digital"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Kriterien der Geldanlage: Rentabilität, Liquidität, Sicherheit, ethische Aspekte",
+      "lessons": [
+        "geldanlage"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "grundlegende Anlagearten, z. B. Spar- und Termineinlagen, Wertpapiere, Immobilien",
+      "lessons": [
+        "geldanlage"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Geldwertstabilität, Geldfunktionen",
+      "lessons": [
+        "ge-geldfunktionen",
+        "ge-geldwert"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Marktmodell: Angebot, Nachfrage, Gleichgewichtspreis, Prämissen",
+      "lessons": [
+        "marktmodell"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Koordinationsfunktion von Märkten",
+      "lessons": [
+        "koordination-praemissen"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Zustandekommen von Verträgen",
+      "lessons": [
+        "kaufvertrag"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Rechte und Pflichten aus dem Kaufvertrag",
+      "lessons": [
+        "kaufvertrag"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Verpflichtungsgeschäft, Erfüllungsgeschäft",
+      "lessons": [
+        "besitz-eigentum"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Abgrenzung von Besitz und Eigentum",
+      "lessons": [
+        "besitz-eigentum"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Stufen der Geschäftsfähigkeit",
+      "lessons": [
+        "geschaeftsfaehigkeit"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "rechtliche Handlungsmöglichkeiten des beschränkt Geschäftsfähigen",
+      "lessons": [
+        "geschaeftsfaehigkeit"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Überblick über grundlegende Ansprüche bzw. Rechte des Käufers bei Vorliegen eines behebbaren Sachmangels beim Verbrauchsgüterkauf",
+      "lessons": [
+        "sachmangel"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "ausgewählte Verbraucherschutzregelungen, u. a. Beweislastumkehr, Widerrufsrecht",
+      "lessons": [
+        "widerruf-beweislast"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "widerrechtliches Handeln: unerlaubte Handlung, Straftat",
+      "lessons": [
+        "re-unerlaubte-handlung",
+        "re-straftat"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Deliktsfähigkeit, Strafmündigkeit",
+      "lessons": [
+        "re-unerlaubte-handlung",
+        "re-straftat"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Rechtsfolgen von Urheberrechtsverletzungen, z. B. im Internet",
+      "lessons": [
+        "re-urheberrecht"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Rechtsfolgen von z. B. Sachbeschädigung, Diebstahl, Körperverletzung",
+      "lessons": [
+        "re-straftat"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Funktionen des Rechts",
+      "lessons": [
+        "re-funktionen"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Rechtsnormen: Tatbestandsmerkmale und Rechtsfolgen",
+      "lessons": [
+        "re-normen"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "rechtliche Rahmenbedingungen, z. B. Minderjährigenrecht, Gewährleistungsrecht",
+      "lessons": [
+        "re-funktionen",
+        "geschaeftsfaehigkeit",
+        "sachmangel"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Elemente eines Geschäftsmodells, z. B. Geschäftsidee, Marktchancen, ausgewählte Marketingmaßnahmen, Preiskalkulation, Standortentscheidung, Wahl der Rechtsform, Ermittlung von Kapitalbedarf und Finanzierungsmöglichkeiten, Organisation der Leistungserstellung",
+      "lessons": [
+        "geschaeftsidee",
+        "kernprozess",
+        "standort-marketing",
+        "preiskalkulation",
+        "kapitalbedarf",
+        "rechtsform"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Aufbau einer Bilanz: Mittelverwendung (Aktiva), Mittelherkunft (Passiva), Anlage-, Umlaufvermögen, Eigen-, Fremdkapital",
+      "lessons": [
+        "bilanzaufbau"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Bilanzveränderungen: Aktiv-, Passivtausch, Bilanzverlängerung, -verkürzung",
+      "lessons": [
+        "bilanzveraenderungen"
+      ]
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "grundlegende Methoden des Projektmanagements, z. B. Zielformulierung, Struktur- und Ablaufplanung, Projektkommunikation, -dokumentation, -präsentation, -evaluation",
+      "lessons": [
+        "projektmanagement"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}

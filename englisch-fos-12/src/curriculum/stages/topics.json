@@ -1,0 +1,668 @@
+[
+	{
+		"id": "efos12-topic-media-society",
+		"stage": "topics",
+		"title": "How media shape opinion and behaviour",
+		"skill": "Soziale Netzwerke und Medien nach Auswahl, Wirkung und gesellschaftlicher Verantwortung analysieren und eigene Mediennutzung argumentativ reflektieren.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Medien zeigen keine Wirklichkeit, sondern eine Auswahl. Eine Überschrift, ein Bildausschnitt, ein Algorithmus und die Reihenfolge der Beiträge entscheiden mit, welche Bedeutung beim Publikum entsteht.",
+			"Eine belastbare Analyse trennt vier Ebenen: Was ist behauptet, welcher Beleg steht dahinter, was wird durch Auswahl betont oder ausgelassen, und welcher Effekt könnte daraus folgen. Wirkung ist eine begründete Hypothese und kein automatisch eintretendes Ergebnis.",
+			"Für deine eigene Meinung musst du nicht jedes Medium ablehnen. Du prüfst, welche Quelle die Reihenfolge gesteuert hat, welche Perspektive fehlt und wie du eine Behauptung mit einer unabhängigen Information abgleichen kannst."
+		],
+		"material": "For one week, a fictional discussion group compared two versions of the same community meeting. The first version was a short video in which the camera stayed on an angry comment, while the second version included the complete question, the reply and a later agreement. In an online feed, the short clip received more reactions than the full account. A member of the group concluded that social media always makes people aggressive. Another member rejected that explanation. The feed makes visible what people click, she said, but it does not show whether the same people became aggressive. The group tested the claim by asking three questions: Who selected the clip, what did the longer account add, and which evidence would be needed to say that behaviour changed? They did not prove the cause, but they found one clear effect of the edit: viewers who saw only the short version missed the compromise and judged the meeting as a failure.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What can the group state from its comparison?",
+			"answer": "The short edit changed what viewers could know about the meeting.",
+			"wrong": [
+				"The short edit proved that social media cause aggression.",
+				"The complete account had no effect on how the meeting appeared."
+			],
+			"explanation": "Das Material belegt eine Auswahlwirkung, aber keine allgemeine Verhaltensursache."
+		},
+		"takeaway": "Behauptung, Auswahl, Beleg und angenommene Wirkung müssen getrennt werden, sonst wird aus einem Medienbeispiel eine unbelegte Kausalbehauptung.",
+		"practice": [
+			{
+				"prompt": "A headline or clip presents a ___ of an event.",
+				"answers": [
+					"selection"
+				],
+				"feedback": "Der Ausschnitt ist eine Auswahl, nicht die ganze Wirklichkeit."
+			},
+			{
+				"prompt": "A change in behaviour is a ___ until evidence supports it.",
+				"answers": [
+					"hypothesis"
+				],
+				"feedback": "Wirkung darf nur so weit behauptet werden, wie der Beleg reicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain in three sentences what the short clip selected, what it omitted and what the evidence proves.",
+				"model": "The clip selected an angry comment and left out the question, the reply and the later compromise. Viewers therefore received no information about the agreement. The comparison proves a difference in what people could know, but it does not prove that the clip caused aggressive behaviour.",
+				"criteria": [
+					"Auswahl, Auslassung und belegte Wirkung werden getrennt.",
+					"Die nicht belegte Kausalität wird ausdrücklich begrenzt.",
+					"Die Erklärung beantwortet die Medienfrage in zusammenhängenden Sätzen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short comment for a school media account on how to share a controversial video responsibly.",
+				"model": "Before sharing the clip, write the date, the context and a link to the full source. Say what the visible extract cannot show and avoid a headline that states an effect as a fact. Add an independent account if it changes the interpretation. Then invite readers to compare the short and long versions and to name the evidence for any conclusion about behaviour. The goal is not to remove every emotion, but to stop selection from becoming an invisible fact.",
+				"criteria": [
+					"Kontext, vollständige Quelle und unabhängiger Vergleich sind als konkrete Schritte genannt.",
+					"Die Wirkung von Auswahl wird erklärt, ohne Medien oder Nutzer pauschal zu bewerten.",
+					"Der Text passt als knapper, verantwortlicher Medienhinweis zur Zielgruppe."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Behauptung, Auswahl oder Beleg?",
+				"pieces": [
+					{
+						"id": "claim",
+						"label": "Claim",
+						"note": "Eine Behauptung muss von der Ursache und der Wirkung getrennt werden."
+					},
+					{
+						"id": "selection",
+						"label": "Selection",
+						"note": "Ausschnitt und Reihenfolge bestimmen, was sichtbar wird."
+					},
+					{
+						"id": "evidence",
+						"label": "Evidence",
+						"note": "Unabhängige Angaben prüfen, welche Aussage der Ausschnitt trägt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "selection",
+					"label": "What did the feed show?",
+					"explanation": "Das Beispiel belegt zunächst eine Auswahl durch den Ausschnitt."
+				},
+				{
+					"answer": "claim",
+					"label": "What is not yet proved?",
+					"explanation": "Die allgemeine Verhaltensbehauptung geht über den Beleg hinaus."
+				},
+				{
+					"answer": "evidence",
+					"label": "How could it be checked?",
+					"explanation": "Eine unabhängige Quelle oder Beobachtung prüft die angenommene Wirkung."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-topic-pluralism-lifestyles",
+		"stage": "topics",
+		"title": "Pluralism and different ways of life",
+		"skill": "Kulturelle Vielfalt und unterschiedliche Lebensentwürfe differenziert darstellen, individuelle Erfahrung von pauschaler kultureller Zuschreibung trennen und Vorurteile prüfen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Pluralismus beschreibt das Zusammenleben unterschiedlicher Lebensentwürfe, Glaubensrichtungen, Sprachen und Herkunftserfahrungen. Er sagt noch nicht, was eine einzelne Person denkt oder tut.",
+			"In einer Argumentation trennst du deshalb drei Aussagen: eine gesellschaftliche Regel, die Position einer bestimmten Gruppe und die Erfahrung einer einzelnen Person. Nur wenn diese Ebenen klar bleiben, kannst du Unterschiede vergleichen, ohne zu stereotypisieren.",
+			"Ein Urteil wird stärker, wenn du auch eine innere Gegenperspektive nennst: Welche Gemeinsamkeit mit deiner eigenen Erfahrung gibt es, welche Grenze deiner Kenntnis und welche Nachfrage brauchst du?"
+		],
+		"material": "At a college seminar, students prepare a discussion about living arrangements after school. Mara says that in her family three generations share one home because rent is expensive and care is organised between relatives. Leon says that independence means living alone, but he adds that this is possible for him only because a relative can pay the deposit. Nina grew up between two households and dislikes being asked to name one normal family model. The chair of the discussion wants to organise the accounts by culture of origin. Nina objects. The origin may matter for some people, she says, but here it does not explain the reasons by itself. Housing prices, care duties, income and personal choice appear in every account. The group creates a comparison table instead. It keeps one column for a personal decision, one for an economic condition and one for a social value. The table shows both differences and connections without turning one biography into a rule for all people with the same background.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Nina reject the first way of organising the accounts?",
+			"answer": "Origin alone cannot explain the different decisions in the examples.",
+			"wrong": [
+				"Only culture can explain why people choose a home.",
+				"Personal experience must never be compared with social conditions."
+			],
+			"explanation": "Die Gruppe braucht mehrere Ebenen; Herkunft wird weder negiert noch zur alleinigen Erklärung gemacht."
+		},
+		"takeaway": "Vergleiche Lebensentwürfe über begründete Bedingungen und einzelne Erfahrungen, nicht über eine pauschale Aussage über eine Kultur.",
+		"practice": [
+			{
+				"prompt": "One biography does not become a rule for a whole ___.",
+				"answers": [
+					"culture"
+				],
+				"feedback": "Eine persönliche Erfahrung darf nicht verallgemeinert werden."
+			},
+			{
+				"prompt": "A fair comparison separates personal choice from social ___.",
+				"answers": [
+					"conditions"
+				],
+				"feedback": "Entscheidung und gesellschaftliche Bedingungen sind verschiedene Ebenen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Complete a three-column comparison for Mara, Leon and Nina with personal decision, condition and limit of the evidence.",
+				"model": "Mara: decision to share a home; condition is rent and care; limit is that her case says nothing about every family in a country. Leon: decision to live alone; condition is help with a deposit; limit is that financial support is not available to everyone. Nina: decision to reject one normal model; condition is experience in two households; limit is that her criticism does not tell us what all children of separated parents want.",
+				"criteria": [
+					"Alle drei Ebenen werden je Person getrennt und aus dem Text belegt.",
+					"Die Grenze der Aussage verhindert eine Verallgemeinerung.",
+					"Gemeinsamkeiten werden nicht durch eine kulturelle Pauschalbehauptung ersetzt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a discussion paragraph on whether one normal family or living model should be taught at school.",
+				"model": "The school can teach patterns that help students describe society, but it should not present one pattern as the normal life. The examples show that housing, care, money and personal choice combine in different ways. A plural approach also has limits: it still needs shared rules for safety and equal participation. I would therefore use several case studies and ask students to name the conditions behind each choice. This approach recognises difference without claiming that every decision is beyond discussion.",
+				"criteria": [
+					"Die Position ist mit Bedingungen und einem Gegenargument begründet.",
+					"Pluralismus wird nicht als völlige Beliebigkeit dargestellt.",
+					"Ein konkreter Vorschlag übersetzt die Position in schulische Praxis."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Person, Bedingung oder kulturelle Zuschreibung?",
+				"pieces": [
+					{
+						"id": "person",
+						"label": "One biography",
+						"note": "Die einzelne Erfahrung zeigt eine Möglichkeit, nicht eine Gruppenregel."
+					},
+					{
+						"id": "condition",
+						"label": "Social condition",
+						"note": "Miete, Einkommen oder Fürsorge beeinflussen Entscheidungen."
+					},
+					{
+						"id": "stereotype",
+						"label": "Group label",
+						"note": "Eine Pauschalzuschreibung überspringt Belege und innere Vielfalt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "condition",
+					"label": "What shaped the choice?",
+					"explanation": "Eine gesellschaftliche Bedingung erklärt einen Teil der Entscheidung."
+				},
+				{
+					"answer": "stereotype",
+					"label": "What should be rejected?",
+					"explanation": "Das Etikett für eine ganze Gruppe übersieht die einzelnen Belege."
+				},
+				{
+					"answer": "person",
+					"label": "What can a biography show?",
+					"explanation": "Eine Lebensgeschichte zeigt eine konkrete Erfahrung mit klarer Reichweite."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-topic-deviance",
+		"stage": "topics",
+		"title": "Discuss crime, addiction and social judgement",
+		"skill": "Abweichendes Verhalten wie Kriminalität oder Sucht sachlich erklären, Ursachen und Folgen unterscheiden und stigmatisierende Urteile durch prüfbare Perspektiven ersetzen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs"
+		],
+		"paragraphs": [
+			"Abweichendes Verhalten wird immer vor einer sozialen Norm beschrieben. Für eine faire Analyse musst du sagen, welche Regel gilt, was genau geschah, welche Folge entstand und welche Ursachen belegt sind.",
+			"Kriminalität und Sucht sind keine Erklärung durch ein einzelnes Etikett. Eine Handlung, eine gesundheitliche Belastung, eine soziale Bedingung und eine rechtliche Bewertung dürfen nicht gleichgesetzt werden.",
+			"Eine sachliche Stellungnahme kann Verantwortung und Schutz verbinden: Sie bewertet die Handlung, prüft Ursachen, nennt Betroffene und begründet Maßnahmen, ohne Menschen auf einen Vorfall oder eine Abhängigkeit zu reduzieren."
+		],
+		"material": "A youth centre has to decide how to respond after a group damages a public noticeboard. The board is repaired from the centre budget, and the people responsible are identified. One visitor calls the group dangerous and wants them excluded from all programmes. The coordinator separates four questions. First, what rule was broken and what damage occurred. Second, whether anyone was threatened. Third, which circumstances were reported, including a later statement that two members were under pressure to take part. Fourth, which response restores the damage and reduces the risk of another incident. In a separate seminar the group discusses addiction. A counsellor explains that no one becomes understandable through a label alone; health, opportunity, dependence and responsibility can appear together. The centre decides on a plan: repair the board, an individual conversation, clear limits and an offer of support. The plan does not excuse the damage, but it avoids treating a whole group as permanently the same.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the centre combine responsibility and support?",
+			"answer": "It addresses the damage and limits while it examines circumstances and offers help.",
+			"wrong": [
+				"It excuses the damage because pressure may have played a role.",
+				"It treats every member as dangerous and closes every programme."
+			],
+			"explanation": "Die Reaktion trennt Verantwortung, Wiederherstellung und mögliche Unterstützung, statt in eine extreme Zuordnung zu fallen."
+		},
+		"takeaway": "Eine sachliche Reaktion trennt Tat und Normverletzung, belegte Umstände, Betroffene und Folgen voneinander; sie verbindet Grenze mit einer verhältnismäßigen Maßnahme.",
+		"practice": [
+			{
+				"prompt": "A label cannot replace the description of a specific ___.",
+				"answers": [
+					"act"
+				],
+				"feedback": "Die Handlung muss konkret beschrieben werden."
+			},
+			{
+				"prompt": "A fair response combines responsibility with a proportionate ___.",
+				"answers": [
+					"measure"
+				],
+				"feedback": "Die Maßnahme muss zur wiederhergestellten Sicherheit und zum Schaden passen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Use the four questions from the centre to organise the case of the damaged noticeboard.",
+				"model": "Rule: a shared board was damaged. Harm: repair costs and loss of information. Threat: the text reports none, so that has to stay open. Circumstances: two members said they were pressured, but the source does not explain everything. Response: restore the board, hold individual conversations, set limits and offer support.",
+				"criteria": [
+					"Regel, Schaden, mögliche Gefährdung und Umstände werden getrennt.",
+					"Nicht belegte Annahmen werden nicht als Tatsache ausgegeben.",
+					"Die vorgeschlagene Reaktion ist an Folgen und Verhältnismäßigkeit gebunden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a comment on a policy that would ban every person involved from all youth-centre activities and justify an alternative.",
+				"model": "A complete ban would remove the distinction between degrees of responsibility and between the damaged board and a future threat. I would first repair the damage and speak to the people individually. Clear rules should name the consequences of another incident, while participation remains linked to safe behaviour. If pressure or addiction appears in a statement, a trained counsellor can assess what support is needed. This keeps the people responsible without presenting exclusion as the only way to protect the group.",
+				"criteria": [
+					"Die Position bewertet die konkrete Handlung statt eine Personengruppe zu etikettieren.",
+					"Ein Gegenargument zum vollständigen Ausschluss wird mit Schutz und Verantwortung beantwortet.",
+					"Die Alternative nennt überprüfbare Schritte, Grenzen und Zuständigkeit."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Tat, Bewertung oder Maßnahme?",
+				"pieces": [
+					{
+						"id": "act",
+						"label": "Specific act",
+						"note": "Die beschädigte Tafel ist die konkrete, belegbare Handlung."
+					},
+					{
+						"id": "judgement",
+						"label": "Group label",
+						"note": "Ein Etikett sagt noch nichts über jede Person oder künftige Gefahr."
+					},
+					{
+						"id": "response",
+						"label": "Proportionate response",
+						"note": "Schaden, Grenze, Gespräch und Hilfe werden abgestimmt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "act",
+					"label": "What actually happened?",
+					"explanation": "Die Handlung wird sachlich beschrieben, bevor sie bewertet wird."
+				},
+				{
+					"answer": "judgement",
+					"label": "Which shortcut is risky?",
+					"explanation": "Das Gruppenetikett ersetzt individuelle Belege und Verantwortlichkeit."
+				},
+				{
+					"answer": "response",
+					"label": "What follows from it?",
+					"explanation": "Eine verhältnismäßige Reaktion verbindet Verantwortung und Schutz."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-topic-work-technology",
+		"stage": "topics",
+		"title": "Technology, structural change and work",
+		"skill": "Technologische Entwicklung, Strukturwandel, Arbeitsbedingungen, Arbeitslosigkeit und Weiterbildung in einem multiperspektivischen Argument darstellen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures",
+			"eea"
+		],
+		"paragraphs": [
+			"Technologischer Wandel verändert Aufgaben, Standorte und Qualifikationen. Eine sinnvolle Analyse fragt deshalb nicht nur, ob Arbeitsplätze entstehen oder verschwinden, sondern welche Tätigkeiten, Personen, Regionen und Übergangszeiten betroffen sind.",
+			"Produktivität und Belastung können gleichzeitig wachsen: Ein System spart Wege, erzeugt aber neue Kontroll-, Lern- oder Schichtanforderungen. Arbeitsschutz, Mitbestimmung und Weiterbildung gehören deshalb in dieselbe Beurteilung wie technische Leistung.",
+			"Arbeitslosigkeit ist eine wirtschaftliche und persönliche Erfahrung, aber kein Individualmerkmal. Eine verantwortliche Aussage trennt strukturelle Ursachen, Qualifikation, Zugang zu Übergangshilfen und individuelle Chancen."
+		],
+		"material": "A fictional regional manufacturer replaces manual stock checks with a digital system. The company reports that the change removes one repetitive night task and prevents missing orders. The works council receives a different picture. Some employees need no night rounds now, but the new dashboard requires training, and two older readers find the small labels difficult to follow. A warehouse assistant explains that the system makes the route faster, while a dispatcher says that every delay is now visible to managers. The company proposes three measures: daytime training for everyone, larger displays for shared stations and a review after six weeks. It will not move people out of the job at once. A second division closes after demand falls, but that decision is linked to a lost contract rather than to the software alone. A report that describes both cases must separate automation, demand, training, working conditions and job security.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why should the report not describe every job loss as an effect of automation?",
+			"answer": "The division closed after a lost contract, which is a separate cause from the software.",
+			"wrong": [
+				"The digital system created a job for every employee in both divisions.",
+				"Working conditions never change when a new system removes a task."
+			],
+			"explanation": "Eine belastbare Analyse trennt technologische, marktbedingte, organisatorische und persönliche Faktoren."
+		},
+		"takeaway": "Technischer Wandel wird mit Tätigkeit, Qualifikation, Arbeitsbedingungen, Nachfrage und Übergang gemeinsam bewertet, nicht durch die Kurzform Technik vernichtet Jobs.",
+		"practice": [
+			{
+				"prompt": "A technical system changes tasks, routes and ___.",
+				"answers": [
+					"working conditions"
+				],
+				"feedback": "Die Arbeitsbedingungen gehören zur selben Bewertung wie die Produktivität."
+			},
+			{
+				"prompt": "A cause statement must not mix a lost contract with ___.",
+				"answers": [
+					"automation"
+				],
+				"feedback": "Verschiedene Ursachen bleiben getrennt, bis ein Beleg sie verbindet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare the benefits and risks of the digital system for the warehouse assistant and the dispatcher.",
+				"model": "The assistant saves a repetitive route and can follow stock more quickly, but needs readable displays and training. The dispatcher gains earlier information about delays, but the same visibility can become pressure because managers see every event. The report must not add a job promise or a fear that the text does not prove.",
+				"criteria": [
+					"Nutzen und Belastung werden aus beiden Rollen konkret abgeleitet.",
+					"Training, Lesbarkeit und Sichtbarkeit sind als Arbeitsbedingungen benannt.",
+					"Unbelegte Folgen für Beschäftigung oder Kontrolle werden begrenzt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an argument on how a region should support workers during structural change and address job loss without blaming individuals.",
+				"model": "The region should combine early qualification, advice and income support during the move to a new task or sector. Training only works if it takes place during paid working time and matches access needs. Employers must publish which tasks change and consult staff before the system is introduced. At the same time, a lost contract cannot be solved by a course alone. The response therefore needs both business support and a safety net for people whose jobs actually disappear. This is not a promise of a job for everyone, but it keeps the transition visible and shared.",
+				"criteria": [
+					"Die Maßnahmen verbinden Qualifikation, Zugang, Mitbestimmung und soziale Absicherung.",
+					"Verschiedene Ursachen von Strukturwandel werden nicht ineinander aufgelöst.",
+					"Das Gegenargument oder die Grenze der vorgeschlagenen Hilfen wird sachlich beantwortet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Technik, Arbeitsbedingung oder Nachfrage?",
+				"pieces": [
+					{
+						"id": "technology",
+						"label": "Digital system",
+						"note": "Automatisierung verändert eine konkrete Aufgabe und den Informationsfluss."
+					},
+					{
+						"id": "condition",
+						"label": "Working condition",
+						"note": "Training, Anzeigen und Kontrolle entscheiden über die Arbeitssituation."
+					},
+					{
+						"id": "demand",
+						"label": "Lost demand",
+						"note": "Ein verlorener Auftrag ist eine gesonderte wirtschaftliche Ursache."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "condition",
+					"label": "What shapes daily work?",
+					"explanation": "Training, Lesbarkeit und Sichtbarkeit gehören zur Arbeitsbedingung."
+				},
+				{
+					"answer": "demand",
+					"label": "Why can a job disappear?",
+					"explanation": "Ein verlorener Auftrag darf nicht pauschal als Automatisierung gedeutet werden."
+				},
+				{
+					"answer": "technology",
+					"label": "What did the system change?",
+					"explanation": "Die Technik betrifft Route, Bestand und Informationsfluss."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-topic-current-events",
+		"stage": "topics",
+		"title": "Read current events without freezing the headline",
+		"skill": "Aktuelle Ereignisse zeitlich, quellenkritisch und multiperspektivisch einordnen, neue Informationen in eine frühere Einschätzung einarbeiten und die eigene Position begrenzen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Aktuelle Ereignisse sind eine Momentaufnahme. Eine Meldung kann sich nach einer späteren Aussage, einer Korrektur oder neuen Daten verändern; deshalb gehört ein Datum zu jeder Einordnung.",
+			"Arbeite mit einer Zeitleiste: Was war zum Veröffentlichungszeitpunkt bekannt, was wurde erst später belegt, wer hatte eine Information und welche Rolle spielte die Quelle. Die spätere Kenntnis verändert nicht rückwirkend die frühere.",
+			"Eine begründete Haltung nennt deshalb nicht nur, wofür du dich entscheidest, sondern auch, welcher Teil offen bleibt und welche Information deine Einschätzung verändern würde."
+		],
+		"material": "The fictional town paper reports on Monday that a bus line will stop at the end of the month. The headline says Council cuts local transport. A spokesperson says only that funding is being reviewed. On Tuesday the transport office publishes a table: one route is to be shortened, while a different route will run more often. On Wednesday a meeting records two causes, lower passenger use outside school times and a delay in a grant. A resident group supports the new timetable but criticises the short consultation. A student who reads only the Monday headline writes that all bus travel will end. A later article corrects the claim, dates every statement and keeps the discussion about the consultation separate from the route decision. The situation is still current, but an exact summary now describes the changes instead of turning an open funding review into a final fact.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What changes between Monday and Wednesday?",
+			"answer": "The available evidence turns an open claim into a dated account of several route changes.",
+			"wrong": [
+				"The council finally proves that every bus route will stop.",
+				"Nothing changes because a headline is always the final report."
+			],
+			"explanation": "Die spätere Tabelle und das Protokoll präzisieren Ursachen und Umfang der Entscheidung."
+		},
+		"takeaway": "Zu jeder aktuellen Aussage gehören Zeitpunkt, Stand der Belege und eine Grenze; spätere Informationen werden als neue Ebene datiert und nicht unbemerkt in die erste Meldung eingeschoben.",
+		"practice": [
+			{
+				"prompt": "Every summary of a current event needs a clear ___.",
+				"answers": [
+					"date"
+				],
+				"feedback": "Das Datum kennzeichnet den Wissensstand."
+			},
+			{
+				"prompt": "A later source can update a claim, not silently rewrite what was first ___.",
+				"answers": [
+					"known"
+				],
+				"feedback": "Erstmeldung und spätere Bestätigung bleiben unterscheidbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a three-date timeline for the bus story and mark what was still unknown on Monday.",
+				"model": "Monday: the funding review is reported, but the new network is not known and the headline overstates the plan. Tuesday: a table shows one shortened and one more frequent route. Wednesday: a meeting records lower use and a delayed grant, while residents criticise the consultation. The full decision and all local effects should still be read in the dated documents.",
+				"criteria": [
+					"Die drei Daten enthalten jeweils den damaligen Wissensstand.",
+					"Die Montagsüberschrift wird von der späteren Tabelle getrennt.",
+					"Offene Punkte werden nicht rückwirkend als bekannt dargestellt."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Verfasse eine kurze deutschsprachige Nachrichteneinordnung, die sowohl die Linienänderung als auch die Kritik an der Beteiligung fair darstellt und nennt, was dich vom Urteil noch abhält.",
+				"model": "Am Dienstag wurde eine Änderung des Busnetzes veröffentlicht: Eine Linie soll verkürzt, eine andere häufiger bedient werden. Beim Mittwochs-Termin nannte die Verwaltung eine geringere Nutzung außerhalb der Schulzeiten und eine verspätete Förderung als Gründe. Eine Anwohnergruppe sieht die Veränderungen teilweise positiv, beanstandet aber die kurze Beteiligungszeit. Für ein endgültiges Urteil fehlen die vollständige Fahrgastprognose und die genauen Auswirkungen in den Außenorten. Eine neue datierte Tabelle könnte meine Einschätzung ändern.",
+				"criteria": [
+					"Planänderung, Begründung und Beteiligungskritik werden getrennt wiedergegeben.",
+					"Die Grenzen des eigenen Wissens und mögliche neue Evidenz sind genannt.",
+					"Die deutsche Sprachmittlung ist knapp, präzise und frei von dramatisierender Zuspitzung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Erste Meldung, neue Belege oder Einordnung?",
+				"pieces": [
+					{
+						"id": "monday",
+						"label": "Headline",
+						"note": "Am Montag ist nur ein Prüfstand bekannt."
+					},
+					{
+						"id": "tuesday",
+						"label": "Route table",
+						"note": "Am Dienstag präzisieren Zahlen und Linien die Änderung."
+					},
+					{
+						"id": "wednesday",
+						"label": "Meeting note",
+						"note": "Am Mittwoch werden Gründe und Beteiligungskritik sichtbar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "monday",
+					"label": "What was only a claim?",
+					"explanation": "Die frühe Überschrift ist weiter gefasst als der dokumentierte Plan."
+				},
+				{
+					"answer": "wednesday",
+					"label": "When did the reasons appear?",
+					"explanation": "Erst das Protokoll nennt Gründe und die Kritik an der Beteiligung."
+				},
+				{
+					"answer": "tuesday",
+					"label": "What changed the facts?",
+					"explanation": "Die Tabelle ersetzt die allgemeine Aussage durch konkrete Linienänderungen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-english-world",
+		"stage": "topics",
+		"title": "English across cultures: choice, power and change",
+		"skill": "Englischsprachige Kulturräume wie USA, Großbritannien und Australien nicht als feste Blöcke, sondern über Varietäten, historische Prägung, Umgangsformen und innerkulturelle Vielfalt vergleichen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gov-uk",
+			"usa-gov",
+			"australia-gov"
+		],
+		"paragraphs": [
+			"Die englische Sprache verbindet weltweite Kommunikationsräume, ist dort aber historisch und sozial unterschiedlich geprägt. Varietät zeigt sich in Wortschatz, Aussprache, Rechtschreibung, Höflichkeit und institutioneller Sprache.",
+			"USA, Großbritannien und Australien sind nützliche Vergleichsräume, aber keine homogenen Sprachblöcke. Innerhalb jedes Landes unterscheiden sich Region, Gemeinschaft, soziale Lage, Migration und Kommunikationsziel.",
+			"Eine reflektierte Wahl von Englisch hängt vom Adressaten und der Situation ab. Wer eine Form kennt, kann sie einsetzen, ohne andere Varietäten als falsch zu bewerten; wer nur eine Norm kennt, braucht Vergleich und Hintergrund."
+		],
+		"material": "Three students prepare an exchange session for visitors from the United States, Great Britain and Australia. They start with spelling examples, but the exercise soon becomes too simple. A visitor from northern England uses different words and rhythms from a relative in London. An Australian student says that a common greeting can sound too familiar in a formal office. The United States group explains that one expression is ordinary in one workplace and abrupt in another. They change the lesson. Instead of a chart with one correct national style, they record four questions for each example: Where and by whom was it said, for which relationship, in which medium and with what intention? The final comparison contains British, American and Australian patterns, but every example keeps its local and situational limits. The participants also discuss that English has power in international education and work, because speakers who learned it early do not always have to adjust to the same extent.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why do the students replace the national-style chart?",
+			"answer": "A variety depends on region, group, relationship and situation, not on one national label.",
+			"wrong": [
+				"Only spelling can show which national variety is spoken.",
+				"Every speaker in one country uses the same correct English."
+			],
+			"explanation": "Die Beispiele bleiben kulturell und situativ begrenzt; der Vergleich zeigt Vielfalt statt einer pauschalen Norm."
+		},
+		"takeaway": "Vergleiche englischsprachige Kulturräume über konkrete Varietäten und Situationen und frage auch, welche sprachliche Macht hinter einer Norm steht.",
+		"practice": [
+			{
+				"prompt": "A regional or social variety is not the same as the whole ___.",
+				"answers": [
+					"country"
+				],
+				"feedback": "Nationale Bezeichnungen verdecken innere Vielfalt, wenn sie zu pauschal verwendet werden."
+			},
+			{
+				"prompt": "A speech choice becomes understandable when you name its ___ and purpose.",
+				"answers": [
+					"context"
+				],
+				"feedback": "Situations- und Adressatenbezug erklären die sprachliche Wirkung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Use the four questions from the students to analyse one greeting or spelling example from your own English use.",
+				"model": "My school texts mostly use British spelling because our textbook follows that convention. The speaker is a learner addressing a teacher in a formal assignment, so the choice signals school context rather than citizenship. I know that American spelling can be correct in another task, and I would state the source convention before changing it. I do not claim that every British speaker chooses the same form.",
+				"criteria": [
+					"Beispiel, Sprechergruppe, Beziehung und Zweck werden konkret genannt.",
+					"Die nationale Bezeichnung wird durch Kontext und innere Vielfalt begrenzt.",
+					"Die Analyse vermeidet eine Hierarchie zwischen Varietäten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Discuss whether schools should teach one variety of English or several, and include the question of power in your answer.",
+				"model": "A stable reference is useful for beginners, but the goal should not be one national model for every situation. Students need to understand a major variety well enough to communicate, and then compare how words, spelling and tone change across places and groups. Teaching several varieties makes the listener more flexible and shows that language belongs to many communities. It can also be more fair, because people who learned a dominant variety early already have an advantage in international work. The limit is clear: a comparison needs exact examples and contexts, not a checklist of stereotypes.",
+				"criteria": [
+					"Eine nachvollziehbare Position verbindet Sicherheit und plurale Varietätenkenntnis.",
+					"Die Macht asymmetrischer Spracherwartungen wird mit einem konkreten Beispiel erklärt.",
+					"Ein Gegenargument und eine Grenze der eigenen Schlussfolgerung sind enthalten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Region, Situation oder Macht?",
+				"pieces": [
+					{
+						"id": "region",
+						"label": "Regional pattern",
+						"note": "Wortschatz, Aussprache oder Schreibung zeigen eine konkrete regionale Prägung."
+					},
+					{
+						"id": "situation",
+						"label": "Social situation",
+						"note": "Adressat, Beziehung und Medium steuern die sprachliche Wirkung."
+					},
+					{
+						"id": "power",
+						"label": "Language power",
+						"note": "Internationale Normen verteilen Anpassungsarbeit nicht immer gleich."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "situation",
+					"label": "Why this form here?",
+					"explanation": "Die Situation erklärt, warum eine Form vertraut oder formell klingt."
+				},
+				{
+					"answer": "power",
+					"label": "Who has to adapt?",
+					"explanation": "Sprachliche Macht wird sichtbar, wenn manche Sprecher weniger ändern müssen."
+				},
+				{
+					"answer": "region",
+					"label": "What shows a regional pattern?",
+					"explanation": "Aussprache oder Wortwahl kann einen regionalen Hinweis geben, ohne alle Sprecher festzulegen."
+				}
+			]
+		}
+	}
+]

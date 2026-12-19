@@ -1,0 +1,861 @@
+[
+  {
+    "id": "pg10-politik-vorerfahrungen",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 1 (HG, SG, NTG, MuG, WWG): Werte leben im demokratischen Staat",
+    "title": "Politik im Alltag: eigene Vorerfahrungen und Grundhaltungen",
+    "period": "LB 1 · Werte leben im demokratischen Staat",
+    "intro": "Politik begegnet dir nicht erst im Parlament oder in den Abendnachrichten: Schulregeln, Nahverkehr, Verbraucherrechte und digitale Plattformen beruhen auf verbindlichen politischen Entscheidungen.",
+    "review": "Wiederholung aus der Mittelstufe (Geschichte & PuG SWG 8/9): Öffentliche Regeln betreffen Jugendliche auf kommunaler, Landes- und Bundesebene.",
+    "grundwissen": [
+      "Das Politische",
+      "Politische Vorerfahrung",
+      "Verbindliche Entscheidung",
+      "Grundhaltung"
+    ],
+    "paragraphs": [
+      "Wenn du morgens mit dem Bus zur Schule fährst, im Klassenraum auf eine aktuelle Stundentafel blickst oder nachmittags eine Plattform mit Alters- und Datenschutzregeln nutzt, bewegst du dich mitten in politischen Entscheidungen. Politik bezeichnet im engen Sinn staatliches Handeln von Parlamenten und Regierungen, im weiten Sinn aber jede Auseinandersetzung darüber, wie eine Gemeinschaft ihr Zusammenleben verbindlich regelt.",
+      "Unterschiedliche Erfahrungen prägen die eigene politische Grundhaltung: Wer im Schülerrat, im Sportverein oder in einer Initiative erlebt, dass Argumente etwas bewegen, bewertet Mitwirkung anders als jemand, der Entscheidungen nur als Vorgabe von oben wahrnimmt. Zugleich zeigen Gespräche im Freundeskreis und in der Familie, dass ein und dieselbe Maßnahme – etwa ein günstigeres Schülerticket oder ein strengerer Lärmschutz – je nach Lebenslage verschieden beurteilt wird.",
+      "Damit aus persönlichen Erfahrungen belastbare politische Urteile werden, lohnt sich ein dreistufiger Blick auf jeden Streitfall: Welche Interessen stehen dahinter? Welche Grundwerte wie Freiheit, Gleichheit oder Sicherheit werden berührt? Und welche Folgen hätte eine bestimmte Regel für alle Betroffenen, nicht nur für die eigene Gruppe?",
+      "Im Politikunterricht der zehnten Jahrgangsstufe prüfst du genau diese Fragen systematisch: Du trennst persönliche Betroffenheit von sachlicher Analyse, überprüfst Behauptungen anhand rechtlicher Regeln und lernst, deine eigene Position nachvollziehbar zu begründen."
+    ],
+    "takeaway": "Das Politische durchzieht zahlreiche Lebensbereiche; bewusste Reflexion trennt persönliche Vorerfahrungen von überprüfbaren Interessen, Werten und Folgen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "fachprofil",
+      "bpb-lexikon",
+      "wiki-politik"
+    ],
+    "figures": [
+      "politikLebensbereiche"
+    ],
+    "quiz": {
+      "question": "Woran erkennst du, dass eine Alltagssituation eine politische Dimension besitzt?",
+      "answer": "Daran, dass verbindliche Regeln für viele Menschen ausgehandelt, entschieden und durchgesetzt werden müssen.",
+      "wrong": [
+        "Daran, dass über die Frage ausschließlich in geschlossenen Parteigremien in Berlin beraten wird.",
+        "Daran, dass alle Beteiligten von Anfang an dieselbe persönliche Erfahrung mitbringen."
+      ],
+      "explanation": "Politisch wird eine Frage immer dort, wo Regeln für das gemeinsame Zusammenleben verbindlich festgelegt und konkurrierende Interessen abgewogen werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Alltagserfahrungen nach politischer Reichweite einordnen",
+      "instruction": "Ordne vier typische Situationen aus dem Schul- und Freizeitalltag dem passenden Bereich politischer Regelung zu.",
+      "categories": [
+        "Schule & Kommune",
+        "Landesebene",
+        "Bundesebene"
+      ],
+      "entries": [
+        {
+          "text": "Beleuchtung und Winterdienst auf den Fahrradwegen zum Gymnasium",
+          "target": 0,
+          "feedback": "Verkehrssicherheit vor Ort, Schulträgerschaft und lokale Infrastruktur sind Aufgaben von Gemeinde und Landkreis."
+        },
+        {
+          "text": "Festlegung von Stundentafel, Fächern und Lehrplänen am Gymnasium",
+          "target": 1,
+          "feedback": "Schul- und Bildungspolitik fällt in Deutschland in die Zuständigkeit der Bundesländer."
+        },
+        {
+          "text": "Gesetzliche Vorschriften zu Datenschutz, Jugendschutz und Volljährigkeit",
+          "target": 2,
+          "feedback": "Grundlegende zivil- und jugendschutzrechtliche Rahmenregeln beschließt der Bund."
+        },
+        {
+          "text": "Einrichtung eines neuen Aufenthaltsraums über Haushaltsmittel des Schulaufwandsträgers",
+          "target": 0,
+          "feedback": "Über Schulausstattung und Gebäude entscheidet der kommunale Sachaufwandsträger mit der Schulgemeinschaft."
+        }
+      ],
+      "conclusion": "Wer politische Erfahrungen einordnet, erkennt schnell, auf welcher Ebene Entscheidungen fallen und wo eigene Mitsprache ansetzt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Bereiche deines Alltags, die dir zunächst unpolitisch erscheinen, und zeige anhand konkreter Regeln, warum in beiden Fällen politische Entscheidungen stecken.",
+        "hints": [
+          "Denke zum Beispiel an den Schulweg, Freizeitangebote, digitale Plattformen oder Arbeitszeiten von Jugendlichen.",
+          "Benenne jeweils, wer die Regel festlegt und welche Interessen dabei abgewogen wurden."
+        ],
+        "model": "Erstens erscheint die Nutzung eines sozialen Netzwerks rein privat, doch Altersgrenzen, Werbeverbote für Minderjährige und Regeln gegen Hassrede beruhen auf staatlichen Gesetzen zum Jugend- und Datenschutz. Zweitens wirkt der Fahrplan des Schulbusses technisch, hängt aber von Beschlüssen des Landkreises zum Nahverkehrsplan und zum Haushalt ab. In beiden Fällen zeigen sich politische Abwägungen zwischen Freiheit, Schutz und öffentlichen Kosten.",
+        "criteria": [
+          "Zwei konkrete Alltagsbereiche benannt",
+          "Dahinterstehende verbindliche Regeln oder Beschlüsse erklärt",
+          "Abwägung verschiedener Interessen erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "Eine zehnte Klasse diskutiert über ein Handyverbot auf dem Schulhof. Zeige an diesem Beispiel, wie eine begründete politische Grundhaltung über bloßes Bauchgefühl hinausgeht.",
+        "hints": [
+          "Unterscheide zwischen unmittelbarer eigener Vorerfahrung (z. B. Bequemlichkeit oder Störung) und überprüfbaren Werten und Folgen.",
+          "Prüfe, welche Perspektiven von Schülerinnen, Schülern, Lehrkräften und Eltern einbezogen werden müssen."
+        ],
+        "model": "Ein spontanes Bauchgefühl richtet sich meist nur nach dem eigenen Nutzen: Wer ständig erreichbar sein will, lehnt Einschränkungen ab; wer sich gestört fühlt, fordert ein vollständiges Verbot. Eine begründete Grundhaltung fragt stattdessen nach Zielen, Interessen und Alternativen: Wie lassen sich konzentriertes Lernen, Persönlichkeitsschutz bei Fotos und das Informationsinteresse der Jugendlichen ausbalancieren? Eine differenzierte Lösung wie klare Nutzungszonen statt Pauschalverbot berücksichtigt mehrere berechtigte Interessen und macht das eigene Urteil für andere nachvollziehbar.",
+        "criteria": [
+          "Unterschied zwischen spontaner Vorerfahrung und begründetem Urteil erklärt",
+          "Mehrere betroffene Perspektiven sachlich gegenübergestellt",
+          "Nachvollziehbare Abwägung mit Lösungsansatz formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-werte-normen-inselspiel",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 1 (HG, SG, NTG, MuG, WWG · SWG): Werte leben im demokratischen Staat",
+    "title": "Werte, Normen und Regeln: das Inselspiel als Modell",
+    "period": "LB 1 · Werte leben im demokratischen Staat",
+    "intro": "Ohne gemeinsame Regeln gerät selbst eine kleine Gruppe rasch in Konflikte: Am Gedankenexperiment des Inselspiels wird sichtbar, warum eine Gemeinschaft Werte, Normen und Grundrechte braucht.",
+    "grundwissen": [
+      "Wert",
+      "Norm",
+      "Grundrecht",
+      "Minderheitenschutz"
+    ],
+    "paragraphs": [
+      "Stell dir eine Gruppe von Jugendlichen vor, die nach einem Sturm gemeinsam auf einer unbewohnten Insel strandet. Wasser, Nahrung und sichere Schlafplätze sind knapp. Solange jeder allein nimmt, was er gerade will, entscheidet schnell körperliche Überlegenheit oder Durchsetzungskraft. Misstrauen wächst, Vorräte werden versteckt und die Schwächeren gehen leer aus.",
+      "Sobald die Gruppe merkt, dass bloße Macht den Frieden zerstört, sucht sie nach gemeinsamen Regeln. Dafür unterscheidet man zwischen Werten und Normen: Werte sind grundlegende Vorstellungen davon, was erstrebenswert und schützenswert ist – etwa Fairness, Sicherheit, Achtung vor dem anderen oder Freiheit. Normen übersetzen diese Werte in konkrete Verhaltensregeln, etwa das Verbot von Gewalt, feste Verteilungsregeln für Trinkwasser oder ein gemeinsames Abstimmungsverfahren.",
+      "Im Modell des Inselspiels zeigt sich jedoch noch ein zweites Problem: Selbst eine Mehrheitsregel reicht nicht immer aus. Wenn fünf Personen beschließen, den sechsten allein für unangenehme Arbeiten einzuteilen oder ihm das Mitspracherecht zu entziehen, herrscht zwar Mehrheit, aber keine Gerechtigkeit. Erst unverfügbare Schutzregeln – im modernen Staat die Grundrechte – ziehen selbst der Mehrheit eine Grenze.",
+      "Deshalb dienen Grundrechte in einer Demokratie nicht als dekorativer Anhang, sondern als verlässlicher Schutzschild für jedes einzelne Mitglied der Gesellschaft: Sie sichern Freiheit, Gleichheit und Würde, auch wenn man einmal zur Minderheit gehört."
+    ],
+    "takeaway": "Gemeinsame Werte und verbindliche Normen sichern friedliches Zusammenleben; Grundrechte schützen darüber hinaus jeden Einzelnen selbst vor ungerechten Mehrheitsbeschlüssen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-lexikon",
+      "bpb-demokratie"
+    ],
+    "figures": [
+      "inselspielRegelmodell"
+    ],
+    "lab": "inselspielRegelLab",
+    "quiz": {
+      "question": "Welche zentrale Erkenntnis liefert das Inselspiel für das Verständnis von Grundrechten?",
+      "answer": "Auch eine Mehrheitsregel braucht Grundrechte als Schutzgrenze, damit Einzelne und Minderheiten nicht schutzlos bleiben.",
+      "wrong": [
+        "Ohne Polizei funktionieren auf einer Insel weder Absprachen noch gemeinsame Werte.",
+        "Sobald über die Hälfte der Gruppe zustimmt, ist jede Entscheidung automatisch gerecht."
+      ],
+      "explanation": "Reine Macht führt zu Unsicherheit, und eine unbegrenzte Mehrheitsherrschaft kann Minderheiten unterdrücken; Grundrechte sichern dauerhaft Schutz für alle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vom Chaos zur Verfassungsordnung: Modellbausteine zuordnen",
+      "instruction": "Ordne die vier Begriffe den passenden Erklärungen aus dem Inselspiel zu.",
+      "categories": [
+        "Werte",
+        "Normen",
+        "Mehrheitsprinzip",
+        "Grundrechte"
+      ],
+      "entries": [
+        {
+          "text": "Gemeinsame Überzeugung, dass jeder Mensch auf der Insel geachtet werden muss",
+          "target": 0,
+          "feedback": "Grundlegende Überzeugungen wie Achtung, Fairness und Freiheit sind Werte."
+        },
+        {
+          "text": "Verbindliche Regel: Trinkwasser wird täglich gleichmäßig verteilt, Gewalt ist untersagt",
+          "target": 1,
+          "feedback": "Konkrete Verhaltensgebote und Verbote setzen Werte in Normen um."
+        },
+        {
+          "text": "Entscheidungsverfahren, bei dem die größere Zahl an Stimmen den Arbeitsplan festlegt",
+          "target": 2,
+          "feedback": "Das Mehrheitsprinzip ermöglicht Handlungsfähigkeit, braucht aber rechtliche Schranken."
+        },
+        {
+          "text": "Unantastbarer Schutz davor, dass fünf Personen einer sechsten Person Grundversorgung entziehen",
+          "target": 3,
+          "feedback": "Grundrechte begrenzen auch Mehrheiten zugunsten jedes Einzelnen."
+        }
+      ],
+      "conclusion": "Werte geben Orientierung, Normen schaffen Verlässlichkeit, das Mehrheitsprinzip ermöglicht Entscheidungen und Grundrechte ziehen unüberschreitbare Grenzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel des Inselspiels den Unterschied zwischen einem Wert, einer Norm und einem Grundrecht.",
+        "hints": [
+          "Wähle für alle drei Begriffe ein konkretes Beispiel aus der Situation der gestrandeten Gruppe.",
+          "Zeige bei den Grundrechten besonders, warum sie selbst die Mehrheit binden."
+        ],
+        "model": "Ein Wert auf der Insel ist zum Beispiel die Fairness oder der Schutz des Lebens als gemeinsames Leitbild. Eine daraus abgeleitete Norm ist die konkrete Pflicht, Nahrung zu teilen und niemanden anzugreifen. Ein Grundrecht geht noch weiter: Es garantiert jeder einzelnen Person – etwa dem Recht auf körperliche Unversehrtheit und freie Meinungsäußerung –, dass auch eine Mehrheit der Gruppe ihr diese Rechte nicht aberkennen darf.",
+        "criteria": [
+          "Wert und Norm sauber anhand von Beispielen unterschieden",
+          "Funktion von Grundrechten als Schutz gegenüber Mehrheitsmacht erklärt",
+          "Schlüssige Verknüpfung mit dem Inselmodell hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Teilnehmer des Inselspiels argumentiert: „Demokratie heißt einfach, dass die Mehrheit immer alles bestimmen darf.“ Nimm zu dieser Aussage begründet Stellung.",
+        "hints": [
+          "Prüfe, welche Vorzüge das Mehrheitsprinzip für schnelle und akzeptierte Entscheidungen hat.",
+          "Zeige anhand eines möglichen Konflikts auf der Insel, warum schrankenlose Mehrheitsmacht in Unrecht umschlagen kann."
+        ],
+        "model": "Das Mehrheitsprinzip ist unverzichtbar, weil sonst bei Meinungsverschiedenheiten jede Entscheidung durch ein einzelnes Veto blockiert wäre. Dennoch greift die Aussage zu kurz: Wenn eine Mehrheit allein über alles verfügen dürfte, könnte sie einer Minderheit die Vorräte streichen oder ihre Meinungsäußerung verbieten. Zur Demokratie gehört deshalb zwingend der Schutz von Grundrechten und Minderheiten. Erst die Verbindung von Mehrheitsentscheid und Grundrechtsbindung sichert Freiheit für alle.",
+        "criteria": [
+          "Bedeutung des Mehrheitsprinzips für demokratische Entscheidungen anerkannt",
+          "Gefahr einer schrankenlosen Mehrheitsherrschaft konkret aufgezeigt",
+          "Klar begründetes Urteil zur Notwendigkeit von Grundrechten formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-staatstheorie-hobbes",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 1 (SWG): Werte leben im demokratischen Staat",
+    "title": "Staatstheorie und Staatsfunktionen: Thomas Hobbes’ Leviathan",
+    "period": "LB 1 · Werte leben im demokratischen Staat (SWG)",
+    "intro": "Warum akzeptieren Menschen überhaupt einen Staat mit Gesetzen, Polizei und Steuern? Der englische Philosoph Thomas Hobbes entwarf 1651 im „Leviathan“ ein berühmtes Gedankenmodell.",
+    "grundwissen": [
+      "Naturzustand",
+      "Gesellschaftsvertrag",
+      "Gewaltmonopol",
+      "Staatsfunktionen"
+    ],
+    "paragraphs": [
+      "Thomas Hobbes lebte in einer Zeit schwerer Bürgerkriege in England. In seinem Werk „Leviathan“ (1651) stellte er sich die Frage, wie Menschen ohne jede staatliche Ordnung zusammenleben würden. Diesen gedachten Zustand vor jeder Staatsgründung nannte er Naturzustand. Weil alle Menschen ähnliche Bedürfnisse haben und ihre Sicherheit selbst verteidigen müssten, entstünde nach Hobbes aus Misstrauen ein „Krieg aller gegen alle“.",
+      "Um dieser dauerhaften Unsicherheit zu entkommen, schließen die Menschen in Hobbes’ Theorie aus Vernunft einen Gesellschaftsvertrag: Alle verzichten darauf, eigene Ansprüche mit privater Gewalt durchzusetzen, und übertragen die Zwangsgewalt einer übergeordneten Instanz – dem Staat, bei Hobbes sinnbildlich als mächtiger „Leviathan“ bezeichnet.",
+      "Damit wird der Kern einer zentralen Staatsfunktion sichtbar: Das staatliche Gewaltmonopol beendet private Rache und Fehde, indem allein Gerichte und Polizei Recht durchsetzen dürfen. Neben dieser inneren und äußeren Friedens- und Sicherheitsfunktion erfüllt ein Staat weitere Aufgaben wie Rechtssicherheit, Infrastruktur und soziale Absicherung.",
+      "Gerade für eine Demokratie liegt hier jedoch ein wichtiger Prüfstein: Hobbes wollte dem Herrscher fast unbegrenzte Macht geben, damit Frieden herrscht. Der moderne demokratische Verfassungsstaat übernimmt zwar Hobbes’ Einsicht in die Notwendigkeit des staatlichen Gewaltmonopols, begrenzt die Staatsgewalt aber durch Gewaltenteilung, Wahlen und Grundrechte."
+    ],
+    "sourceExcerpt": {
+      "label": "Kontextmodell nach Hobbes",
+      "quote": "Der Mensch ist im Naturzustand seines Lebens nicht sicher; erst durch den gemeinsamen Vertrag überträgt er die Durchsetzung von Recht an eine schützende Ordnung.",
+      "attribution": "Zusammenfassende Darstellung der Vertragsidee nach Thomas Hobbes, Leviathan (1651)"
+    },
+    "takeaway": "Hobbes erklärt den Staat aus einem Vernunftvertrag zur Sicherung des Friedens; der demokratische Verfassungsstaat verbindet dieses Gewaltmonopol mit Kontrolle und Grundrechten.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "wiki-hobbes",
+      "wiki-staat",
+      "bpb-lexikon"
+    ],
+    "figures": [
+      "hobbesStaatsvertrag"
+    ],
+    "quiz": {
+      "question": "Warum schließen die Menschen bei Thomas Hobbes einen Gesellschaftsvertrag?",
+      "answer": "Um den unsicheren Naturzustand durch ein staatliches Gewaltmonopol zu beenden und Schutz sowie Frieden zu gewinnen.",
+      "wrong": [
+        "Um Steuern möglichst vollständig abzuschaffen und jedem Einzelnen die Selbstjustiz zu sichern.",
+        "Um möglichst viele Parteien zur Wahl eines Parlaments im vierjährigen Rhythmus zu gründen."
+      ],
+      "explanation": "Im Modell des Leviathan geben alle ihre private Gewaltanwendung zugunsten einer schützenden Staatsgewalt auf, die Recht und Sicherheit gewährleistet."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Gedankengang von Thomas Hobbes’ Vertragstheorie ordnen",
+      "instruction": "Bringe die vier Schritte vom Naturzustand bis zur demokratischen Weiterentwicklung in die richtige logische Abfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ausgangspunkt ohne Regeln: Jeder sichert sich selbst, Misstrauen erzeugt Unsicherheit im Naturzustand.",
+          "target": 0,
+          "feedback": "Am Anfang des Gedankenexperiments steht das Leben ohne staatliche Ordnung."
+        },
+        {
+          "text": "Vernunfteinsicht: Alle erkennen, dass dauerhafte Sicherheit nur durch Verzicht auf private Gewalt entsteht.",
+          "target": 1,
+          "feedback": "Die Einsicht in das gemeinsame Sicherheitsinteresse motiviert die Einigung."
+        },
+        {
+          "text": "Gesellschaftsvertrag: Die Menschen übertragen dem Staat das Gewaltmonopol zur Friedenssicherung.",
+          "target": 2,
+          "feedback": "Der Vertrag begründet den Staat als übergeordnete Rechts- und Schutzinstanz."
+        },
+        {
+          "text": "Demokratische Weiterentwicklung: Gewaltenteilung und Grundrechte kontrollieren die übertragene Staatsmacht.",
+          "target": 3,
+          "feedback": "Moderne Verfassungsstaaten ergänzen Hobbes’ Sicherheitsgedanken um Machtbegrenzung."
+        }
+      ],
+      "conclusion": "Hobbes zeigt überzeugend, warum es einen Staat braucht – und die Demokratie ergänzt die Frage, wer diesen Staat kontrolliert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Begriffe Naturzustand, Gesellschaftsvertrag und Gewaltmonopol im Modell von Thomas Hobbes.",
+        "hints": [
+          "Beschreibe, welches Problem im Naturzustand entsteht, wenn jede Person Richter in eigener Sache ist.",
+          "Zeige, was der Gesellschaftsvertrag genau ändert und welche Aufgabe der Staat übernimmt."
+        ],
+        "model": "Im Naturzustand gibt es keine übergeordnete Rechtsinstanz; deshalb befürchtet jeder Angriffe anderer und setzt Gewalt vorsorglich selbst ein. Mit dem Gesellschaftsvertrag einigen sich die Menschen aus Vernunft darauf, auf private Gewalt zu verzichten. Das Gewaltmonopol liegt nun allein beim Staat, der über Gesetze, Polizei und Gerichte den inneren Frieden schützt.",
+        "criteria": [
+          "Naturzustand als Zustand ohne staatliche Ordnung zutreffend erklärt",
+          "Gesellschaftsvertrag als freiwilligen Verzicht auf Selbstjustiz beschrieben",
+          "Gewaltmonopol und Schutzfunktion des Staates klar benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Hobbes’ Vorschlag eines nahezu allmächtigen Herrschers mit den Prinzipien des Grundgesetzes. Wo folgt ihm die Bundesrepublik, und wo widerspricht sie ihm bewusst?",
+        "hints": [
+          "Prüfe einerseits das Gewaltmonopol von Polizei und Gerichten.",
+          "Vergleiche andererseits Hobbes’ unkontrollierten Souverän mit Gewaltenteilung, Grundrechten und Wahlen."
+        ],
+        "model": "Die Bundesrepublik folgt Hobbes beim staatlichen Gewaltmonopol: Niemand darf Selbstjustiz üben, allein staatliche Organe schützen Recht und Sicherheit. Bewusst widerspricht das Grundgesetz jedoch der unbegrenzten Machtfülle des Leviathan. Aus Erfahrung mit Diktaturen bindet Art. 1 und Art. 20 GG jede Staatsgewalt an Menschenwürde, Grundrechte, Gewaltenteilung und zeitlich begrenzte demokratische Wahlen. So bleibt der Staat schützend, ohne über den Bürgern frei zu schalten.",
+        "criteria": [
+          "Gemeinsamkeit beim staatlichen Gewaltmonopol erkannt",
+          "Unterschied bei Machtbegrenzung, Grundrechten und Gewaltenteilung begründet",
+          "Historisch-verfassungsrechtlichen Bezug zum Grundgesetz hergestellt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-historische-gegenbilder",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 1 (SWG): Werte leben im demokratischen Staat",
+    "title": "Demokratische Werte im historischen Kontrast: Absolutismus und NS-Diktatur",
+    "period": "LB 1 · Werte leben im demokratischen Staat (SWG)",
+    "intro": "Warum Grundrechte und Gewaltenteilung nicht selbstverständlich sind, zeigt der Blick auf historische Herrschaftsformen ohne demokratische Werte.",
+    "review": "Wiederholung aus Geschichte 7 und 9: Merkmale absolutistischer Fürstenherrschaft und nationalsozialistischer Diktatur.",
+    "grundwissen": [
+      "Absolutismus",
+      "Nationalsozialistische Diktatur",
+      "Rechtsstaatlichkeit",
+      "Gleichberechtigung"
+    ],
+    "paragraphs": [
+      "Demokratische Grundwerte werden besonders deutlich, wenn man sie mit Epochen vergleicht, in denen es weder Grundrechte noch Gewaltenteilung gab. Im Absolutismus der Frühen Neuzeit beanspruchte der Monarch die ungeteilte Staatsgewalt: Er erließ Gesetze, leitete die Verwaltung und konnte Urteile beeinflussen, ohne an eine Verfassung oder freie Parlamentswahlen gebunden zu sein.",
+      "Die Bewohner waren nicht gleichberechtigte Bürgerinnen und Bürger, sondern rechtlich abgestufte Untertanen der Ständegesellschaft. Adel und Klerus genossen Privilegien, während Bauern und Bürger kaum politische Mitsprache besaßen. Presse und Religion wurden vielfach zensiert, und gegen fürstliche Willkür fehlte ein unabhängiger Grundrechtsschutz.",
+      "Noch radikaler zerstörte die nationalsozialistische Diktatur zwischen 1933 und 1945 jede Menschlichkeit und Rechtsstaatlichkeit. Nach der Ausschaltung des Parlaments, dem Verbot der Oppositionsparteien und der Gleichschaltung von Justiz und Medien erklärte das Regime den sogenannten „Führerwillen“ zur höchsten Quelle des Rechts.",
+      "Ausgrenzung, Terror, Konzentrationslager und die systematische Entrechtung und Ermordung von Millionen Menschen – insbesondere der europäischen Jüdinnen und Juden sowie von Sinti und Roma, politisch Verfolgten und Menschen mit Behinderung – führten 1949 zu einer bewussten Lehre im Grundgesetz: Menschenwürde, Grundrechtsbindung und Gewaltenteilung dürfen nie wieder zur Disposition stehen."
+    ],
+    "takeaway": "Im Vergleich mit Absolutismus und NS-Diktatur erweisen sich Menschenwürde, Grundrechte und Gewaltenteilung als notwendiger Schutz gegen staatliche Willkür und Entrechtung.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "wiki-absolutismus",
+      "wiki-nationalsozialismus",
+      "bpb-demokratie"
+    ],
+    "figures": [
+      "demokratieKontrast"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet den demokratischen Rechtsstaat am deutlichsten von Absolutismus und NS-Diktatur?",
+      "answer": "Alle Staatsgewalt ist an unveräußerliche Grundrechte, unabhängige Gerichte und demokratische Kontrolle gebunden.",
+      "wrong": [
+        "Im demokratischen Rechtsstaat erlässt das Parlament zwar Gesetze, prüft aber keine Verfassungsregeln.",
+        "Der Staat verzichtet im demokratischen Rechtsstaat auf Polizei, Gerichte und Steuern."
+      ],
+      "explanation": "Während unkontrollierte Herrschaft Rechte willkürlich entziehen konnte, stehen im demokratischen Rechtsstaat Grundrechte und Gewaltenteilung über jeder Regierung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale historischer Gegenbilder und der Demokratie unterscheiden",
+      "instruction": "Ordne die fünf Aussagen der jeweils zutreffenden Herrschaftsform zu.",
+      "categories": [
+        "Absolutismus",
+        "NS-Diktatur",
+        "Demokratischer Rechtsstaat"
+      ],
+      "entries": [
+        {
+          "text": "Gesetzgebung, Regierung und oberste Richtergewalt liegen ungeteilt in der Hand eines Monarchen innerhalb einer Ständegesellschaft.",
+          "target": 0,
+          "feedback": "Ungeteilte Fürstengewalt und ständische Privilegien kennzeichnen den Absolutismus."
+        },
+        {
+          "text": "Opposition wird verboten, Medien gleichgeschaltet und Menschen aufgrund rassistischer Ideologie systematisch entrechtet und ermordet.",
+          "target": 1,
+          "feedback": "Totalitärer Terror, Gleichschaltung und Entrechtung prägten die nationalsozialistische Diktatur."
+        },
+        {
+          "text": "Grundrechte binden Gesetzgebung, Verwaltung und Gerichte unmittelbar; unabhängige Richter prüfen Eingriffe.",
+          "target": 2,
+          "feedback": "Unmittelbare Grundrechtsbindung nach Art. 1 Abs. 3 GG schützt vor staatlicher Willkür."
+        },
+        {
+          "text": "Meinungsvielfalt wird durch freie Wahlen, Pressefreiheit und Mehrparteiensystem geschützt.",
+          "target": 2,
+          "feedback": "Freie Willensbildung und politische Konkurrenz gehören zu den Kernmerkmalen einer Demokratie."
+        },
+        {
+          "text": "Bewohner gelten als rechtlich ungleiche Untertanen, deren Meinungsäußerung durch königliche Zensur kontrolliert wird.",
+          "target": 0,
+          "feedback": "Untertanenstatus ohne allgemeine Bürgerrechte ist charakteristisch für die absolutistische Ordnung."
+        }
+      ],
+      "conclusion": "Der historische Kontrast macht verständlich, weshalb das Grundgesetz Würde, Freiheit und Kontrolle an den Anfang stellt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei wesentliche Unterschiede zwischen dem Leben eines Untertanen im Absolutismus und dem eines Bürgers unter dem Grundgesetz.",
+        "hints": [
+          "Vergleiche jeweils die Rechtsstellung (Stände vs. Gleichheit vor dem Gesetz) und die Gewaltenteilung.",
+          "Gehe auch auf Meinungsfreiheit oder politische Mitbestimmung ein."
+        ],
+        "model": "Erstens waren Menschen im Absolutismus rechtlich ungleiche Untertanen einer Ständegesellschaft ohne einklagbare Grundrechte, während das Grundgesetz in Art. 3 GG die Gleichheit vor dem Gesetz garantiert. Zweitens vereinigte der Monarch Gesetzgebung, Regierung und Einfluss auf die Justiz auf sich, während im Grundgesetz unabhängige Gerichte staatliches Handeln prüfen und Bürgerinnen und Bürger durch freie Wahlen sowie Meinungsfreiheit mitbestimmen.",
+        "criteria": [
+          "Rechtsstellung (Untertan vs. gleichberechtigte Grundrechtsträger) verglichen",
+          "Machtkonzentration vs. Gewaltenteilung und Rechtsschutz erklärt",
+          "Konkreten Bezug zu demokratischen Grundwerten hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum das Grundgesetz von 1949 oft als bewusste Antwort auf die nationalsozialistische Diktatur bezeichnet wird.",
+        "hints": [
+          "Beziehe dich auf den Schutz der Menschenwürde, die Bindung der Staatsgewalt an die Grundrechte und das Verbot verfassungsfeindlicher Beseitigung der Ordnung.",
+          "Erkläre, was passieren würde, wenn die damalige Schutzlosigkeit der Gerichte und Parlamente sich wiederholte."
+        ],
+        "model": "In der NS-Diktatur wurden Grundrechte außer Kraft gesetzt, das Parlament entmachtet und die Menschenwürde systematisch mit Füßen getreten. Als direkte Lehre daraus stellt das Grundgesetz Art. 1 Abs. 1 an die allererste Stelle: Die Menschenwürde ist unantastbar und verpflichtet jede staatliche Gewalt. Zudem bindet Art. 1 Abs. 3 alle drei Gewalten unmittelbar an die Grundrechte, und Art. 79 Abs. 3 entzieht diesen Verfassungskern jeder Änderung. So schützt die Verfassung die Demokratie davor, sich selbst abzuschaffen.",
+        "criteria": [
+          "Zentrale Elemente des NS-Unrechts (Entrechtung, Ausschaltung des Rechtsstaats) benannt",
+          "Antwort des Grundgesetzes (Art. 1, Gewaltenteilung, Ewigkeitsklausel) präzise zugeordnet",
+          "Schlüssige Gesamtbegründung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-menschenwuerde-grundrechte",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 1 (HG, SG, NTG, MuG, WWG · SWG): Werte leben im demokratischen Staat",
+    "title": "Menschenwürde (Art. 1 GG) sowie Menschen- und Bürgerrechte (Art. 2–19 GG)",
+    "period": "LB 1 · Werte leben im demokratischen Staat",
+    "intro": "„Die Würde des Menschen ist unantastbar“ – dieser Satz eröffnet nicht zufällig das Grundgesetz. Er bildet das Wertfundament aller Menschen- und Bürgerrechte.",
+    "review": "Wiederholung aus PuG 9 (SWG): Grundrechte als Abwehrrechte des Einzelnen gegenüber dem Staat.",
+    "grundwissen": [
+      "Menschenwürde (Art. 1 GG)",
+      "Menschenrechte",
+      "Bürgerrechte",
+      "Unmittelbare Grundrechtsbindung"
+    ],
+    "paragraphs": [
+      "Artikel 1 Absatz 1 des Grundgesetzes schützt jeden Menschen allein aufgrund seines Menschseins – unabhängig von Alter, Herkunft, Leistung, Geschlecht oder Meinung. Staatliche Gewalt darf einen Menschen niemals zum bloßen Objekt herabwürdigen, sondern muss ihn achten und aktiv vor Entwürdigung schützen.",
+      "An dieses Fundament schließen sich die einzelnen Grundrechte der Artikel 2 bis 19 an. Dabei unterscheidet das Grundgesetz zwischen Menschenrechten (Jedermann-Rechten) und Bürgerrechten (Deutschenrechten): Menschenrechte wie die freie Entfaltung der Persönlichkeit (Art. 2 GG), die Gleichheit vor dem Gesetz (Art. 3 GG) oder die Meinungsfreiheit (Art. 5 GG) stehen jedem Menschen in Deutschland zu. Bürgerrechte wie die Versammlungsfreiheit (Art. 8 GG), die Vereinigungsfreiheit (Art. 9 GG) oder die Berufsfreiheit (Art. 12 GG) gelten nach dem Wortlaut für Deutsche, wobei für andere Menschen das allgemeine Recht aus Art. 2 Abs. 1 GG sowie EU-Rechte schützend eingreifen.",
+      "Besonders wirksam wird der Grundrechtskatalog durch Art. 1 Abs. 3 GG: Die Grundrechte sind keine unverbindlichen Wunschziele, sondern binden Gesetzgebung, Verwaltung und Gerichte als unmittelbar geltendes Recht. Wer sich durch staatliches Handeln verletzt sieht, kann vor Gerichten – bis hin zum Bundesverfassungsgericht – Rechtsschutz suchen.",
+      "Auch im Alltag Jugendlicher, etwa in sozialen Netzwerken, spielt die Achtung der Menschenwürde eine zentrale Rolle: Zwar schützt Art. 5 GG kontroverse und zugespitzte Meinungen, doch gezielte Erniedrigung, Drohungen oder Entmenschlichung verletzen die Würde und Ehre anderer und können nicht mit Meinungsfreiheit gerechtfertigt werden."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 1 Abs. 1 bis 3",
+      "quote": "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt. […] Die nachfolgenden Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Die Menschenwürde (Art. 1 GG) ist Ziel und Maßstab aller Grundrechte; Grundrechte unterscheiden zwischen Menschen- und Bürgerrechten und binden alle drei Staatsgewalten unmittelbar.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art1",
+      "gg-art2",
+      "gg-art3",
+      "wiki-menschenwuerde",
+      "wiki-grundrecht"
+    ],
+    "figures": [
+      "menschenwuerdeFundament"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet im Grundgesetz ein Menschenrecht von einem Bürgerrecht?",
+      "answer": "Ein Menschenrecht gilt für alle Menschen in Deutschland, ein Bürgerrecht nach dem Verfassungswortlaut für deutsche Staatsangehörige.",
+      "wrong": [
+        "Menschenrechte gelten erst ab dem 18. Lebensjahr, während Bürgerrechte bereits ab Geburt greifen.",
+        "Bürgerrechte gelten nur vor Gerichten, während Menschenrechte reine Wunschvorstellungen ohne Bindung sind."
+      ],
+      "explanation": "Im Grundgesetz erkennt man Menschenrechte meist an Formulierungen wie „Jeder hat das Recht“ oder „Alle Menschen“, Bürgerrechte an „Alle Deutschen haben das Recht“."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Menschenrechte, Bürgerrechte und Staatsaufgaben unterscheiden",
+      "instruction": "Ordne die vier Grundgesetz-Artikel der passenden Kategorie zu.",
+      "categories": [
+        "Fundament & Bindung",
+        "Menschenrecht (Jedermann)",
+        "Bürgerrecht (Deutsche)"
+      ],
+      "entries": [
+        {
+          "text": "Art. 1 GG: Schutz der Menschenwürde und Bindung aller drei Staatsgewalten",
+          "target": 0,
+          "feedback": "Art. 1 GG begründet das oberste Verfassungsprinzip und die unmittelbare Grundrechtsbindung."
+        },
+        {
+          "text": "Art. 5 Abs. 1 GG: Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern",
+          "target": 1,
+          "feedback": "Die Formulierung „Jeder“ weist die Meinungsfreiheit als Menschenrecht aus."
+        },
+        {
+          "text": "Art. 8 Abs. 1 GG: Alle Deutschen haben das Recht, sich friedlich und ohne Waffen zu versammeln",
+          "target": 2,
+          "feedback": "Die Versammlungsfreiheit ist nach dem Text des Grundgesetzes als Bürgerrecht formuliert."
+        },
+        {
+          "text": "Art. 3 Abs. 1 GG: Alle Menschen sind vor dem Gesetz gleich",
+          "target": 1,
+          "feedback": "Der Gleichheitssatz steht allen Menschen gleichermaßen zu."
+        }
+      ],
+      "conclusion": "Am Wortlaut des Grundgesetzes erkennst du sofort, wer geschützt ist und dass alle staatliche Gewalt gebunden bleibt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mithilfe von Art. 1 GG, warum alle nachfolgenden Grundrechte (Art. 2 bis 19 GG) auf die Menschenwürde bezogen sind und was Art. 1 Abs. 3 GG für staatliche Behörden bedeutet.",
+        "hints": [
+          "Gehe auf die Doppelpflicht des Staates in Art. 1 Abs. 1 („achten und schützen“) ein.",
+          "Erkläre, welche drei Staatsgewalten nach Art. 1 Abs. 3 unmittelbar gebunden sind."
+        ],
+        "model": "Art. 1 Abs. 1 GG stellt die Menschenwürde an die Spitze der Verfassung und verpflichtet den Staat doppelt: Er darf sie selbst nicht verletzen („achten“) und muss Übergriffe Dritter abwehren („schützen“). Alle Einzelgrundrechte wie Persönlichkeitsentfaltung, Gleichheit oder Meinungsfreiheit konkretisieren diese Würde im Alltag. Nach Art. 1 Abs. 3 GG sind Parlament, Verwaltung und Polizei sowie die Gerichte direkt an diese Rechte gebunden – sie dürfen kein Gesetz und keine Maßnahme erlassen, die Grundrechte ohne verfassungsrechtliche Grundlage verletzt.",
+        "criteria": [
+          "Zusammenhang zwischen Menschenwürde und Einzelgrundrechten erklärt",
+          "Doppelpflicht (Achten und Schützen) benannt",
+          "Unmittelbare Bindung aller drei Staatsgewalten nach Art. 1 Abs. 3 GG erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Klassen-Chatgruppe werden Mitschülerinnen und Mitschüler wegen ihrer Herkunft massiv beschimpft. Ein Beteiligter beruft sich auf die Meinungsfreiheit. Beurteile den Konflikt anhand von Art. 1 und Art. 5 GG.",
+        "hints": [
+          "Prüfe zunächst, wie weit das Recht auf freie Meinungsäußerung in kontroversen Fragen reicht.",
+          "Zeige anschließend, wo Menschenwürde und persönliche Ehre (Art. 5 Abs. 2 GG) eine klare Grenze ziehen."
+        ],
+        "model": "Eine Demokratie lebt von offenen, auch kontroversen Debatten über politische Ideen – diese schützt Art. 5 Abs. 1 GG ausdrücklich. Gezielte herabwürdigende Beschimpfungen von Mitschülerinnen und Mitschülern wegen ihrer Herkunft greifen jedoch deren Menschenwürde (Art. 1 GG) und persönliche Ehre (Art. 5 Abs. 2 GG) an und verstoßen gegen das Diskriminierungsverbot aus Art. 3 Abs. 3 GG. Sie dienen keiner sachlichen Auseinandersetzung, sondern erniedrigen Betroffene als Menschen. Die Meinungsfreiheit deckt solche Herabsetzungen nicht.",
+        "criteria": [
+          "Bedeutung der Meinungsfreiheit für sachliche Kritik anerkannt",
+          "Grenze an Menschenwürde, persönlicher Ehre und Gleichheitssatz aufgezeigt",
+          "Begründetes Urteil zum Chat-Fall formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-grundrechte-spannungsfeld",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 1 (HG, SG, NTG, MuG, WWG · SWG): Werte leben im demokratischen Staat",
+    "title": "Grundrechte im Spannungsverhältnis: Meinungsfreiheit und ihre Grenzen",
+    "period": "LB 1 · Werte leben im demokratischen Staat",
+    "intro": "Grundrechte stehen im Alltag selten allein: Oft prallt das Recht einer Person auf das ebenso geschützte Recht einer anderen – etwa bei Meinungsfreiheit, Datenschutz oder Demonstrationen.",
+    "grundwissen": [
+      "Grundrechtskollision",
+      "Schranken (Art. 5 Abs. 2 GG)",
+      "Verhältnismäßigkeit",
+      "Praktische Konkordanz"
+    ],
+    "paragraphs": [
+      "Wenn eine Schülerin ein kritisches Plakat zur Verkehrspolitik im Ort aufhängt, berührt sie vielleicht Ärgernis bei Einzelnen, macht aber von ihrer Meinungsfreiheit (Art. 5 Abs. 1 GG) Gebrauch. Veröffentlicht dagegen jemand ohne Einwilligung peinliche Privatfotos einer Mitschülerin, kollidiert die Meinungs- oder Bildäußerung mit dem allgemeinen Persönlichkeitsrecht aus Art. 2 Abs. 1 in Verbindung mit Art. 1 Abs. 1 GG.",
+      "Deshalb gelten die meisten Grundrechte nicht grenzenlos. Art. 5 Abs. 2 GG nennt drei ausdrückliche Schranken für die Meinungsfreiheit: die Vorschriften der allgemeinen Gesetze (etwa Strafgesetze gegen Beleidigung oder Volksverhetzung), die gesetzlichen Bestimmungen zum Schutz der Jugend und das Recht der persönlichen Ehre.",
+      "Damit der Staat eine Freiheit aber nicht übermäßig einschnürt, verlangt das Rechtsstaatsprinzip zwei weitere Schutzprüfungen: Jede Einschränkung muss auf einem Gesetz beruhen und dem Grundsatz der Verhältnismäßigkeit genügen – also einen legitimen Zweck verfolgen, geeignet, erforderlich (mildestes wirksames Mittel) und angemessen sein.",
+      "Bei Konflikten zwischen zwei Grundrechten gilt das Prinzip der Abwägung (praktische Konkordanz): Keines der beiden Rechte soll vorschnell vollständig geopfert werden; stattdessen wird ein Ausgleich gesucht, bei dem beide Schutzgüter möglichst weitgehend wirksam bleiben."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 5 Abs. 1 und 2",
+      "quote": "Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten […] Diese Rechte finden ihre Schranken in den Vorschriften der allgemeinen Gesetze, den gesetzlichen Bestimmungen zum Schutze der Jugend und in dem Recht der persönlichen Ehre.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Wo Grundrechte kollidieren, werden sie anhand verfassungsrechtlicher Schranken und der Verhältnismäßigkeit abgewogen, damit Freiheit und Schutz anderer im Gleichgewicht bleiben.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art5",
+      "gg-art2",
+      "gg-art8",
+      "bpb-recht",
+      "wiki-meinungsfreiheit"
+    ],
+    "figures": [
+      "grundrechteKollision"
+    ],
+    "lab": "grundrechteAbwaegungLab",
+    "kriterien": {
+      "title": "Prüfschema: Grundrechte in Konfliktfällen abwägen",
+      "steps": [
+        "Betroffene Grundrechte und Grundrechtsträger auf beiden Seiten genau benennen.",
+        "Prüfen, ob die geäußerte Position oder Handlung überhaupt in den Schutzbereich (z. B. Meinung vs. reine Schmähung) fällt.",
+        "Gesetzliche Schranken (allgemeine Gesetze, Jugendschutz, persönliche Ehre) ermitteln.",
+        "Verhältnismäßigkeit der Einschränkung testen: Ist sie geeignet, das mildeste wirksame Mittel (erforderlich) und angemessen?",
+        "Ausgleich begründen, sodass keines der kollidierenden Grundrechte pauschal verdrängt wird."
+      ]
+    },
+    "quiz": {
+      "question": "Was bedeutet der Grundsatz der Verhältnismäßigkeit beim Eingriff in ein Grundrecht?",
+      "answer": "Der Eingriff muss einen erlaubten Zweck verfolgen, wirksam sein, als mildestes Mittel erforderlich sein und in einem angemessenen Verhältnis stehen.",
+      "wrong": [
+        "Jeder Eingriff ist erlaubt, sobald eine Mehrheit im Rathaus oder in der Schule zustimmt.",
+        "Ein Grundrecht darf nur dann eingeschränkt werden, wenn absolut niemand widerspricht."
+      ],
+      "explanation": "Die Verhältnismäßigkeit verhindert überzogene staatliche Verbote, indem sie Geeignetheit, Erforderlichkeit (mildestes Mittel) und Angemessenheit prüft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fälle zur Meinungsfreiheit anhand der Schranken prüfen",
+      "instruction": "Ordne vier konkrete Situationen nach Art. 5 GG ein: Was bleibt geschützt, welche Schranke greift?",
+      "categories": [
+        "Geschützte Meinungsäußerung",
+        "Schranke: Persönliche Ehre",
+        "Schranke: Allgemeine Gesetze / Jugendschutz"
+      ],
+      "entries": [
+        {
+          "text": "Scharfe Kritik an einer Stadtplanung auf einem Leserbrief-Portal ohne persönliche Beschimpfung",
+          "target": 0,
+          "feedback": "Sachbezogene, auch zugespitzte Kritik am öffentlichen Handeln gehört zum Kern von Art. 5 Abs. 1 GG."
+        },
+        {
+          "text": "Öffentliche Verbreitung herabsetzender Lügen und Beschimpfungen über eine Privatperson",
+          "target": 1,
+          "feedback": "Hier greifen das Recht der persönlichen Ehre und entsprechende Strafgesetze gegen Beleidigung und Verleumdung."
+        },
+        {
+          "text": "Verbreitung gewaltverherrlichender Medieninhalte ohne Alterskontrolle gegenüber Kindern",
+          "target": 2,
+          "feedback": "Gesetzliche Bestimmungen zum Schutz der Jugend bilden eine ausdrückliche Schranke in Art. 5 Abs. 2 GG."
+        },
+        {
+          "text": "Aufruf zu einer strafbaren Körperverletzung gegen politische Gegner im Netz",
+          "target": 2,
+          "feedback": "Allgemeine Strafgesetze verbieten Aufrufe zu Gewalt; dies ist von der Meinungsfreiheit nicht gedeckt."
+        }
+      ],
+      "conclusion": "Eine klare Unterscheidung zwischen geschützter Kritik und strafbaren Übergriffen bewahrt die offene Debatte und schützt Betroffene."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei Schranken der Meinungsfreiheit aus Art. 5 Abs. 2 GG und erläutere jede an einem knappen Beispiel.",
+        "hints": [
+          "Schau in den Gesetzestext oben: allgemeine Gesetze, Jugendschutz und persönliche Ehre.",
+          "Wähle für jede Schranke einen realistischen Fall aus Alltag oder Medien."
+        ],
+        "model": "Art. 5 Abs. 2 GG nennt erstens allgemeine Gesetze – etwa das Verbot von Aufrufen zu Straftaten oder Volksverhetzung. Zweitens begrenzen gesetzliche Bestimmungen zum Schutz der Jugend die Verbreitung, zum Beispiel durch Altersfreigaben für gewalthaltige Filme oder Spiele. Drittens schützt das Recht der persönlichen Ehre davor, dass Menschen öffentlich verleumdet oder als Person beleidigt werden.",
+        "criteria": [
+          "Alle drei Schranken aus Art. 5 Abs. 2 GG korrekt genannt",
+          "Zu jeder Schranke ein passendes Beispiel gegeben",
+          "Unterschied zu zulässiger politischer Kritik erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt möchte wegen Lärmbeschwerden zweier Anwohner jede Demonstration auf dem Marktplatz komplett verbieten. Prüfe dieses Vorhaben nach den Kriterien der Grundrechtsabwägung.",
+        "hints": [
+          "Stelle die Versammlungs- und Meinungsfreiheit der Demonstrierenden den Rechten der Anwohner gegenüber.",
+          "Prüfe im Schritt „Erforderlichkeit“, ob es mildere Mittel als ein Totalverbot gibt."
+        ],
+        "model": "Auf Seiten der Organisatoren stehen die Versammlungsfreiheit (Art. 8 GG) und die Meinungsfreiheit (Art. 5 GG), auf Seiten der Anwohner Schutz vor erheblichen Gesundheits- oder Ruhestörungen. Ein vollständiges Dauerverbot wäre unverhältnismäßig, weil es nicht das mildeste wirksame Mittel ist: Zeitliche Begrenzungen am Abend, Lautstärkerichtwerte oder wechselnde Standorte schützen die Anwohner wirksam, ohne das Grundrecht auf Versammlungsfreiheit im Zentrum völlig auszuschalten.",
+        "criteria": [
+          "Kollidierende Grundrechte und Interessen beider Seiten benannt",
+          "Erforderlichkeit und mildere Alternativen geprüft",
+          "Ausgewogenes Urteil im Sinne praktischer Konkordanz formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-verfassungskern-wehrhafte-demokratie",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 1 (HG, SG, NTG, MuG, WWG · SWG): Werte leben im demokratischen Staat",
+    "title": "Verfassungskern und wehrhafte Demokratie (Art. 1, 20 und 79 Abs. 3 GG)",
+    "period": "LB 1 · Werte leben im demokratischen Staat",
+    "intro": "Kann eine Parlamentsmehrheit die Demokratie im Grundgesetz legal abschaffen? Artikel 1, 20 und 79 Absatz 3 greifen wie ein dreifaches Schutzschloss ineinander.",
+    "review": "Wiederholung aus PuG 9 (SWG): Strukturprinzipien des Grundgesetzes und historische Lehren aus dem Scheitern der Weimarer Republik.",
+    "grundwissen": [
+      "Staatsstrukturprinzipien (Art. 20 GG)",
+      "Ewigkeitsklausel (Art. 79 Abs. 3 GG)",
+      "Wehrhafte Demokratie",
+      "Verfassungsänderung"
+    ],
+    "paragraphs": [
+      "In den meisten Artikeln lässt sich das Grundgesetz an neue gesellschaftliche Aufgaben anpassen – zum Beispiel bei der Einführung neuer Staatsziele oder geänderten Zuständigkeiten. Artikel 79 Absatz 2 GG verlangt dafür allerdings hohe Hürden: Sowohl zwei Drittel der Mitglieder des Bundestages als auch zwei Drittel der Stimmen des Bundesrates müssen zustimmen.",
+      "Ein harter Verfassungskern ist jedoch selbst dieser Zweidrittelmehrheit entzogen. Artikel 79 Absatz 3 GG – die Ewigkeitsklausel – erklärt jede Änderung des Grundgesetzes für unzulässig, welche die Gliederung des Bundes in Länder, die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung oder die in den Artikeln 1 und 20 niedergelegten Grundsätze berührt.",
+      "Was damit geschützt ist, steht in Art. 1 GG (Menschenwürde und unmittelbare Grundrechtsbindung) und Art. 20 GG: Deutschland ist ein demokratischer und sozialer Bundesstaat sowie ein Rechtsstaat mit Volkssouveränität, Gewaltenteilung und Bindung aller Staatsorgane an Verfassung, Gesetz und Recht.",
+      "Zusammen mit weiteren Instrumenten – etwa der Bindung staatlicher Organe an die Verfassung, dem Ausschluss verfassungsfeindlicher Bestrebungen aus dem Schutz der Demokratie (z. B. in Art. 21 GG oder Art. 20 Abs. 4 GG als letztem Widerstandsrecht) – bildet dieser unantastbare Kern das Konzept der wehrhaften Demokratie: Sie bleibt offen für politischen Streit, schützt aber ihre eigenen Grundlagen vor legaler Selbstabschaffung."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 79 Abs. 3",
+      "quote": "Eine Änderung dieses Grundgesetzes, durch welche die Gliederung des Bundes in Länder, die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung oder die in den Artikeln 1 und 20 niedergelegten Grundsätze berührt werden, ist unzulässig.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Art. 1, Art. 20 und die Ewigkeitsklausel (Art. 79 Abs. 3 GG) schützen Menschenwürde, Demokratie, Rechtsstaat, Sozialstaat und Bundesstaat selbst vor Zweidrittelmehrheiten.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art1",
+      "gg-art20",
+      "gg-art79",
+      "wiki-wehrhafte-demokratie"
+    ],
+    "figures": [
+      "verfassungsSchutzring"
+    ],
+    "lab": "verfassungsPruefstandLab",
+    "quiz": {
+      "question": "Was bewirkt die Ewigkeitsklausel in Art. 79 Abs. 3 GG für geplante Verfassungsänderungen?",
+      "answer": "Sie verbietet selbst einer Zweidrittelmehrheit in Bundestag und Bundesrat, die Grundsätze aus Art. 1 und Art. 20 GG oder die Bundesstaatlichkeit abzuschaffen.",
+      "wrong": [
+        "Sie verhindert jede einzelne Änderung an irgendeinem Artikel des Grundgesetzes auf Dauer.",
+        "Sie erlaubt dem Bundeskanzler, Verfassungsänderungen per Verordnung ohne Parlament zu beschließen."
+      ],
+      "explanation": "Während normale Grundgesetzänderungen mit jeweils zwei Dritteln der Stimmen möglich sind (Art. 79 Abs. 2 GG), sperrt Abs. 3 Eingriffe in den Verfassungskern komplett."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verfassungsänderungen am Maßstab von Art. 79 GG prüfen",
+      "instruction": "Ordne vier fiktive Gesetzespläne danach ein, ob sie zulässig wären (mit Zweidrittelmehrheit) oder durch Art. 79 Abs. 3 GG gesperrt sind.",
+      "categories": [
+        "Änderbar mit Zweidrittelmehrheit",
+        "Unzulässig nach Art. 79 Abs. 3 GG"
+      ],
+      "entries": [
+        {
+          "text": "Absenkung des Wahlalters für Bundestagswahlen im Grundgesetz von 18 auf 16 Jahre",
+          "target": 0,
+          "feedback": "Das Wahlalter in Art. 38 GG lässt sich durch Zweidrittelmehrheiten in Bundestag und Bundesrat ändern, solange demokratische Wahlen erhalten bleiben."
+        },
+        {
+          "text": "Auflösung aller Bundesländer, um Deutschland in einen reinen Zentralstaat umzubauen",
+          "target": 1,
+          "feedback": "Art. 79 Abs. 3 GG schützt die Gliederung des Bundes in Länder und deren Mitwirkung bei der Gesetzgebung ausdrücklich."
+        },
+        {
+          "text": "Streichung der Unantastbarkeit der Menschenwürde aus Art. 1 Abs. 1 GG",
+          "target": 1,
+          "feedback": "Die in Art. 1 GG niedergelegten Grundsätze gehören zum unveränderlichen Kern der Ewigkeitsklausel."
+        },
+        {
+          "text": "Neuordnung der digitalen Zusammenarbeit zwischen Bund und Ländern in der Schulverwaltung",
+          "target": 0,
+          "feedback": "Konkrete Zuständigkeitsregeln können nach Art. 79 Abs. 2 GG angepasst werden, solange das Bundesstaatsprinzip gewahrt bleibt."
+        }
+      ],
+      "conclusion": "Art. 79 GG verbindet Anpassungsfähigkeit im Detail (Abs. 2) mit unumstößlichem Schutz der Grundlagen (Abs. 3)."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das Zusammenspiel der Artikel 1, 20 und 79 Absatz 3 GG für die Stabilität unserer Demokratie.",
+        "hints": [
+          "Benenne die Schutzinhalte von Art. 1 GG und die Prinzipien aus Art. 20 GG.",
+          "Zeige, welche besondere Sperrwirkung Art. 79 Abs. 3 GG hinzufügt."
+        ],
+        "model": "Art. 1 GG legt Menschenwürde und Grundrechtsbindung aller Staatsgewalt fest. Art. 20 GG bestimmt die Staatsstrukturprinzipien Demokratie, Rechtsstaat, Sozialstaat und Bundesstaat sowie die Volkssouveränität. Art. 79 Abs. 3 GG verankert beide Artikel als unantastbaren Verfassungskern: Selbst eine Zweidrittelmehrheit in Bundestag und Bundesrat darf diese Grundlagen nicht beseitigen. Damit verhindert das Grundgesetz eine scheinlegale Zerstörung der Demokratie von innen.",
+        "criteria": [
+          "Inhalt von Art. 1 GG (Würde und Grundrechtsbindung) korrekt dargestellt",
+          "Prinzipien von Art. 20 GG (Demokratie, Rechts-, Sozial-, Bundesstaat) genannt",
+          "Sperrwirkung der Ewigkeitsklausel (Art. 79 Abs. 3 GG) sauber verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere die Aussage: „Wehrhafte Demokratie darf abweichende politische Meinungen nicht unterdrücken, muss aber ihre eigenen Spielregeln verteidigen.“",
+        "hints": [
+          "Erkläre den Unterschied zwischen unbequemen, aber demokratischen Meinungen und Bestrebungen zur Beseitigung der Grundordnung.",
+          "Nutze Art. 5 GG einerseits und Art. 20 / Art. 79 Abs. 3 GG andererseits."
+        ],
+        "model": "Eine Demokratie darf nicht schon dann eingreifen, wenn Bürgerinnen und Bürger die Regierung scharf kritisieren oder grundlegende Reformen innerhalb der Verfassung fordern – genau das schützt Art. 5 GG. Die Grenze der wehrhaften Demokratie verläuft dort, wo jemand die Grundregeln selbst – Menschenwürde, freie Wahlen, Gewaltenteilung und Minderheitenschutz – abschaffen will. Wer etwa durch Ewigkeitsklausel und Verfassungsbindung der Staatsorgane diese Spielregeln schützt, sichert gerade, dass demokratischer Meinungsstreit dauerhaft möglich bleibt.",
+        "criteria": [
+          "Unterschied zwischen legitimer Opposition/Kritik und Verfassungsfeindschaft geklärt",
+          "Spannungsverhältnis zwischen Meinungsfreiheit und Verfassungsschutz abgewogen",
+          "Schlüssiges eigenes Werturteil begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-karikaturen-grundrechte",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 1 (SWG): Werte leben im demokratischen Staat",
+    "title": "Mediale Debatten über Grundrechte: politische Karikaturen auswerten",
+    "period": "LB 1 · Werte leben im demokratischen Staat (SWG)",
+    "intro": "Politische Karikaturen spitzen Streitfragen um Grundrechte bildlich zu. Wer sie systematisch auswertet, unterscheidet künstlerische Überzeichnung von einer sachlichen Stellungnahme.",
+    "grundwissen": [
+      "Politische Karikatur",
+      "Symbolik und Überzeichnung",
+      "Adressat und Kontext",
+      "Kritische Stellungnahme"
+    ],
+    "paragraphs": [
+      "Eine politische Karikatur ist kein neutrales Foto und keine ausgewogene Nachricht, sondern eine zeichnerische Meinungsäußerung. Sie greift aktuelle Konflikte auf – etwa wenn um Grenzen der Meinungsfreiheit im Netz, Überwachung im öffentlichen Raum oder den Schutz der Pressefreiheit gestritten wird – und übersetzt komplexe Rechtsfragen in ein prägnantes Bild.",
+      "Typische Stilmittel sind Übertreibung, Kontrast und politische Symbole: Eine Waage steht für Recht und Abwägung, ein Schloss für Verbot oder Zensur, ein Megafon für öffentliche Stimme, und Figuren werden bewusst groß oder klein gezeichnet, um Machtverhältnisse sichtbar zu machen.",
+      "Wer eine Karikatur auswertet, geht am besten in vier klaren Schritten vor: Zuerst beschreibt man genau, was sichtbar ist (Figuren, Symbole, Bildtext, Datum und Veröffentlichungsort), ohne schon zu deuten. Im zweiten Schritt ordnet man die Bildzeichen dem konkreten politischen Konflikt und den betroffenen Grundrechten zu.",
+      "Im dritten Schritt arbeitet man die Aussageabsicht heraus: Wen kritisiert die Zeichnung, welche Gefahr spitzt sie zu? Im vierten Schritt folgt die eigene Beurteilung: Trifft die Zuspitzung einen wahren Kern, oder blendet sie wichtige Gegenargumente aus?"
+    ],
+    "takeaway": "Eine systematische Karikaturenanalyse trennt Beschreibung, Kontextdeutung und Bewertung und prüft, wie überzeugend die bildliche Zuspitzung den Grundrechtskonflikt erfasst.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-medien",
+      "gg-art5",
+      "wiki-karikatur"
+    ],
+    "figures": [
+      "karikaturAnalyseSchema"
+    ],
+    "kriterien": {
+      "title": "Methode: Politische Karikaturen Schritt für Schritt auswerten",
+      "steps": [
+        "Basisdaten und Bildelemente genau beschreiben: Titel, Quelle/Datum, Figuren, Haltung, Sprechblasen und Gegenstände.",
+        "Symbole, Überzeichnungen und Kontraste erkennen (z. B. Waage, Mauer, Vergrößerung einzelner Figuren).",
+        "Historischen oder aktuellen politischen Kontext (welcher Grundrechtskonflikt?) und Botschaft des Zeichners herausarbeiten.",
+        "Aussage sachlich bewerten: Welche Perspektive wird sichtbar, welche Gegenargumente fehlen wegen der Zuspitzung?"
+      ]
+    },
+    "quiz": {
+      "question": "Welcher Fehler passiert bei der Auswertung politischer Karikaturen am häufigsten?",
+      "answer": "Man springt sofort zur Bewertung, ohne vorher Bildelemente, Symbole und aktuellen Kontext sauber getrennt zu beschreiben.",
+      "wrong": [
+        "Man achtet auf das Erscheinungsdatum und die politische Streitfrage im Hintergrund.",
+        "Man benennt sowohl die Aussage der Zeichnung als auch mögliche Einwände dagegen."
+      ],
+      "explanation": "Erst die Trennung von nüchterner Beschreibung, Symboldeutung und abschließender Stellungnahme schützt davor, eigene Vermutungen in das Bild hineinzulesen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vier Arbeitsschritte der Karikaturenanalyse ordnen",
+      "instruction": "Bringe die Schritte einer methodisch sauberen Karikaturenauswertung in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Beschreibung & Basisdaten: Figuren, Symbole, Textelemente, Quelle und Datum neutral benennen.",
+          "target": 0,
+          "feedback": "Am Anfang steht das genaue Hinsehen ohne voreilige Deutung."
+        },
+        {
+          "text": "Deutung der Bildmittel: Überzeichnungen und Symbole auf den politischen Grundrechtskonflikt beziehen.",
+          "target": 1,
+          "feedback": "Erst nach der Beschreibung werden Zeichen und Metaphern entschlüsselt."
+        },
+        {
+          "text": "Aussageabsicht bestimmen: Herausarbeiten, wen oder welche Politik die Karikatur kritisiert.",
+          "target": 2,
+          "feedback": "Die Deutung bündelt die zentrale These der Zeichnung."
+        },
+        {
+          "text": "Eigene Stellungnahme: Prüfen, inwieweit die Zuspitzung berechtigt ist und welche Gegenpositionen fehlen.",
+          "target": 3,
+          "feedback": "Am Schluss steht dein begründetes Sach- und Werturteil."
+        }
+      ],
+      "conclusion": "Mit dieser Reihenfolge von Beschreiben, Deuten, Zuspitzen und Bewerten analysierst du jede politische Karikatur treffsicher."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Sieh dir die gezeichnete Modell-Karikatur oben in der Lektion genau an. Beschreibe zunächst ihre Bildelemente und arbeite danach heraus, welche Aussage zum Thema „Meinungsfreiheit und Regulierung“ sie vermittelt.",
+        "hints": [
+          "Nenne im ersten Schritt das Megafon, die Schilder, die Schranke und den Größenkontrast ohne vorzugreifen.",
+          "Erkläre im zweiten Schritt die Spannung zwischen Schutz vor Hass und Überregulierung."
+        ],
+        "model": "In der Modell-Karikatur stehen auf der linken Seite eine Person mit Megafon („Meinung“) und ein kleiner Schutzschild („Persönlichkeitsrecht“), während rechts eine überdimensionale Schranke mit der Aufschrift „Filter“ fast den gesamten Weg versperrt. Durch diese Überzeichnung macht der Zeichner auf ein Dilemma aufmerksam: Zwar sollen Regeln den Schutz der Ehre sichern, doch zu pauschal angesetzte Filter drohen auch zulässige Kritik zu blockieren. Die Karikatur plädiert damit für maßvolle statt überzogener Eingriffe in Art. 5 GG.",
+        "criteria": [
+          "Sichtbare Bildelemente sauber vor der Deutung beschrieben",
+          "Überzeichnung und Symbolik treffend auf Art. 5 GG bezogen",
+          "Zentrale Aussageabsicht klar formuliert"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum politische Karikaturen einerseits unter die Presse- und Meinungsfreiheit (Art. 5 GG) fallen, andererseits aber nicht jedes beliebige Motiv zulässig ist.",
+        "hints": [
+          "Erkläre den Wert satirischer Zuspitzung für die demokratische Kontrolle.",
+          "Ziehe die Grenze anhand von Menschenwürde (Art. 1 GG) und persönlicher Ehre (Art. 5 Abs. 2 GG)."
+        ],
+        "model": "Politische Karikaturen sind durch Meinungs-, Presse- und Kunstfreiheit (Art. 5 GG) besonders geschützt, weil scharfe Zuspitzung Missstände aufdeckt und Machthabende kritisch begleitet. Übertreibungen gehören ausdrücklich zum Wesen der Satire. Dennoch endet diese Freiheit dort, wo eine Zeichnung Menschen pauschal entmenschlicht, die Menschenwürde (Art. 1 GG) verletzt oder gezielt verleumdet (Art. 5 Abs. 2 GG). In einer freien Gesellschaft muss man daher unterscheiden zwischen bissiger politischer Kritik und verletzender Herabwürdigung.",
+        "criteria": [
+          "Schutzfunktion von Art. 5 GG für Satire und Karikatur begründet",
+          "Verfassungsrechtliche Grenzen (Art. 1 GG, Ehrenschutz) klar benannt",
+          "Differenziertes Gesamturteil formuliert"
+        ]
+      }
+    }
+  }
+]

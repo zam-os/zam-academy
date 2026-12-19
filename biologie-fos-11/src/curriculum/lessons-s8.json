@@ -1,0 +1,632 @@
+[
+  {
+    "id": "bf11-prak-mikroskopieren",
+    "lb": 8,
+    "title": "Praktikum 8.1: Lichtmikroskop, Präparate, Zeichnen und Osmose",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.1)",
+    "intro": "Wie gehst du von einem frischen Pflanzenblatt oder einer Zwiebelhaut zu einem scharfen mikroskopischen Bild, einer sauberen biologischen Zeichnung und einer sicheren räumlichen Vorstellung?",
+    "paragraphs": [
+      "Ein Lichtmikroskop besteht aus Beleuchtungsapparat (Lichtquelle, Kondensor und Blende), Objekttisch mit Präparatehalter, Revolver mit Objektiven (z. B. 4×, 10×, 40×), Okular (meist 10×) sowie Grob- und Feintrieb. Man beginnt grundsätzlich mit der kleinsten Objektivvergrößerung und dem größten Arbeitsabstand, richtet Licht und Kontrast über die Blende ein und stellt anschließend über das nächsthöhere Objektiv nur noch mit dem Feintrieb scharf. Die Gesamtvergrößerung ergibt sich als Produkt aus Okular- und Objektivvergrößerung (z. B. 10 · 40 = 400-fach).",
+      "Je nach Fragestellung fertigt man einfache Wasser-Nasspräparate (Deckglas schräg aufsetzen, um Luftblasen zu vermeiden), Quetschpräparate, Rasierklingen-Dünnschnitte für Blatt- oder Sprossquerschnitte oder gezielte Färbepräparate an (z. B. Methylenblau für Zellkerne von Mundschleimhautzellen oder Karminessigsäure). Da das scharfe Bild immer nur eine dünne optische Ebene (Schärfeebene) zeigt, übersetzt das langsame Durchfokussieren mit dem Feintrieb das zweidimensionale Schnittbild in eine dreidimensionale Vorstellung des Gewebes.",
+      "Eine biologische Zeichnung dokumentiert Beobachtungen präziser als ein Schnappschuss: Man zeichnet mit hartem Bleistift (HB oder H) in durchgehenden, dünnen Linien ohne Schattierung, skizziert exakt beobachtete Zellformen und Wanddicken statt Lehrbuch-Symbole, versieht das Blatt mit Titel, Färbung und Gesamtvergrößerung und ordnet parallele waagrechte Beschriftungsstriche rechts an. Diffusion und Osmose werden im Praktikum oft direkt unter dem Mikroskop beobachtet, indem Salzlösung und danach reines Wasser mit Filterpapier unter dem Deckglas hindurchgesaugt werden."
+    ],
+    "example": "Beobachtest du einen Blattquerschnitt zuerst mit 10er-Okular und 10er-Objektiv (100-fach) zur Übersicht über obere Epidermis, Palisaden- und Schwammgewebe sowie Leitbündel, wechselst du danach aufs 40er-Objektiv (400-fach) und drehst leicht am Feintrieb, um die räumliche Lage einzelner Chloroplasten entlang der Zellwand zu erkennen.",
+    "takeaway": "Sauberes Mikroskopieren startet stets bei kleiner Vergrößerung und richtiger Blende; exakte ungefüllte Linienzeichnungen und das Durchfokussieren erschließen Zelltypen, Blatt- und Sprossquerschnitte sowie Osmose dreidimensional.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-prak-mikroskopieren"
+    ],
+    "quiz": {
+      "question": "Welche Arbeitsweise schützt Präparat und Objektivlinse beim Mikroskopieren sicher vor Schäden?",
+      "answer": "Stets mit der kleinsten Vergrößerung beginnen, mit dem Grobtrieb bei seitlichem Blick annähern, dann hochschalten und beim 40×-Objektiv ausschließlich den Feintrieb benutzen.",
+      "wrong": [
+        "Sofort mit dem 40×-Objektiv beginnen und den Objekttisch mit dem Grobtrieb zügig ganz nach oben drehen.",
+        "Das Deckglas weglassen, damit das Wasser zwischen Linse und Objektiv einen Tropfen bildet."
+      ],
+      "explanation": "Bei großer Vergrößerung ist der Arbeitsabstand winzig; unvorsichtiges Drehen am Grobtrieb drückt das Objektiv durch das Deckglas."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Präparat zur 3D-gedeuteten Mikroskop-Zeichnung",
+      "instruction": "Ordne die sechs praktischen Schritte von der Vorbereitung bis zur Auswertung im Praktikum.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Dünnes Gewebe in einen Wassertropfen auf den Objektträger legen und Deckglas schräg ohne Luftblasen aufsetzen.",
+          "target": 0,
+          "feedback": "Ein blasenfreies, dünnes Nasspräparat ist Voraussetzung für ein klares Bild."
+        },
+        {
+          "text": "Mit dem kleinsten Objektiv (z. B. 4× oder 10×) Übersichtsposition suchen und Blende für guten Kontrast einstellen.",
+          "target": 1,
+          "feedback": "Die Übersicht erleichtert Orientierung und Zentrierung des Zielbereichs."
+        },
+        {
+          "text": "Auf das 40×-Objektiv einschwenken und ausschließlich mithilfe des Feintriebs scharfstellen.",
+          "target": 2,
+          "feedback": "Der kurze Arbeitsabstand bei 400-fach erfordert feinfühliges Nachstellen."
+        },
+        {
+          "text": "Durch leichtes Heben und Senken des Feintriebs mehrere Schärfeebenen abfahren, um den 3D-Bau zu erfassen.",
+          "target": 3,
+          "feedback": "Optisches Durchmustern macht sichtbar, ob Organellen wandständig liegen oder Räume tiefer reichen."
+        },
+        {
+          "text": "Beobachtete Zellen sauber als durchgehende Bleistiftlinien ohne Schraffur mit Maßstab/Vergrößerung zeichnen.",
+          "target": 4,
+          "feedback": "Dokumentation zeigt exakt Gesehenes statt Schema aus dem Kopf."
+        },
+        {
+          "text": "Für einen Osmose-Versuch am Deckglasrand Salzlösung anlegen und gegenüber mit Filterpapier ansaugen.",
+          "target": 5,
+          "feedback": "So lässt sich Plasmolyse direkt in Echtzeit unter dem Okular verfolgen."
+        }
+      ],
+      "conclusion": "Sorgfältiges Präparieren, schrittweises Fokussieren und präzises Zeichnen machen Zellstrukturen unmittelbar verständlich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne vier wichtige Regeln für eine fachgerechte mikroskopische Zeichnung und erkläre, wie du im Blattquerschnitt zweidimensionales Bild und dreidimensionalen Bau des Palisadengewebes verknüpfst.",
+        "hints": [
+          "Denke an Bleistiftart, Linienführung, fehlende Schattierung sowie Beschriftung mit Vergrößerung.",
+          "Überlege, wie säulenförmige Palisadenzellen von oben versus im Querschnitt aussehen."
+        ],
+        "model": "Für eine biologische Zeichnung gelten vier Regeln: erstens dünne, geschlossene Linien mit hartem Bleistift ohne Schattierung oder Schraffur zeichnen; zweitens nur real Beobachtetes statt stilisierter Schemata darstellen; drittens Zellwände als Doppellinie abbilden; viertens die Zeichnung mit Objekt, Färbung, Gesamtvergrößerung (Okular · Objektiv) und waagrechten Beschriftungspfeilen versehen. Im zweidimensionalen Blattquerschnitt erscheinen Palisadenzellen als hohe Rechtecke dicht unter der Epidermis; beim Durchfokussieren oder Vergleich mit einer Aufsicht erkennt man ihre räumlich zylindrische Säulenform mit wandständigen Chloroplasten rund um eine große zentrale Vakuole.",
+        "criteria": [
+          "Ich nenne vier konkrete, zutreffende Zeichenregeln.",
+          "Ich berechne bzw. benenne die Gesamtvergrößerung korrekt.",
+          "Ich übertrage den zweidimensionalen Schnitt schlüssig auf die dreidimensionale Zellform."
+        ]
+      },
+      "2": {
+        "prompt": "Beim Mikroskopieren eines selbst angefertigten Sprossquerschnitts bleibt das Bild bei 400-facher Vergrößerung flau grau, es zeigen sich viele kreisrunde schwarze Ringe, und das 40×-Objektiv lässt sich nur mit Mühe scharfstellen. Diagnostiziere drei wahrscheinliche Praxisfehler und gib konkrete Abhilfen.",
+        "hints": [
+          "Woran erkennt man Luftblasen unter dem Deckglas?",
+          "Welche Bauteile beeinflussen Kontrast (Blende) und Durchleuchtbarkeit (Schnittdicke)?"
+        ],
+        "model": "Erstens deuten kreisrunde schwarze Ringe mit hellem Zentrum auf eingeschlossene Luftblasen hin; Abhilfe schafft ein neues Präparat, bei dem das Deckglas im 45-Grad-Winkel schräg an den Wassertropfen angelegt und langsam abgesenkt wird. Zweitens spricht ein flau graues, schlecht auflösbares Bild oft für eine viel zu weit geöffnete Kondensorblende oder einen zu dicken Querschnitt mit mehreren Zellschichten übereinander; hier helfen ein dünnerer Rasierklingenschnitt und das engere Schließen der Irisblende für mehr Kontrast. Drittens muss geprüft werden, ob beim Scharfstellen der richtige Arbeitsabstand bei kleinster Vergrößerung zuerst getroffen war und kein Wasser auf der Frontlinse des 40×-Objektivs klebt.",
+        "criteria": [
+          "Ich erkenne die schwarzen Ringe als Luftblasen und erkläre das schräge Auflegen des Deckglases.",
+          "Ich führe mangelnden Kontrast und Unschärfe auf Blende und zu dicken Schnitt zurück.",
+          "Ich benenne konkrete, sachgerechte Abhilfen für jeden Fehler."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-prak-mikrobiologie",
+    "lb": 8,
+    "title": "Praktikum 8.2 (Wahlbereich): Steriles Arbeiten und Biostatistik",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.2)",
+    "intro": "Wie züchtet man gezielt genau einen Mikroorganismenstamm ohne fremde Luftkeime – und wie prüft man mit Mittelwert und Standardabweichung, ob ausgezählte Koloniezahlen belastbar sind?",
+    "paragraphs": [
+      "Gute mikrobiologische Technik schützt sowohl die Probe vor Verunreinigung als auch die Arbeitenden vor Infektionen: Arbeitsflächen werden desinfiziert, Hände gewaschen, Pipettierhilfen statt Mundpipettieren verwendet, Deckel von Petrischalen nur spaltbreit geöffnet und Glasgeräte bzw. Impfösen in der Brennerflamme ausgeglüht oder steril bezogen. Alle biologischen Abfälle werden nach dem Versuch autoklaviert (bei 121 °C unter Druck sterilisiert) oder nach Vorschrift entsorgt.",
+      "Zur Untersuchung von Keimzahlen gießt man sterile Nährböden (z. B. Nähragar), prüft Oberflächen mit Abklatschplatten oder stellt eine definierte dekadische Verdünnungsreihe (je Schritt 1 : 10, also 10⁻¹ bis 10⁻⁶) her, damit beim anschließenden Ausplattieren einzeln zählbare Kolonien (typischerweise 30 bis 300 Koloniebildende Einheiten, KBE, pro Platte) wachsen. In Flüssigkulturen misst man zusätzlich die Trübung mithilfe der fotometrischen Dichtebestimmung (optische Dichte), und dokumentiert jeden Schritt lückenlos im Protokoll.",
+      "Einzelne Platten oder Pipettierungen schwanken zufällig. Deshalb prüft die Biostatistik Wiederholungsansätze über Mittelwert (Durchschnitt), Häufigkeitsverteilung und Standardabweichung (Maß für die Streuung rund um den Mittelwert): Erst eine geringe relative Streuung zeigt präzises Pipettieren und eine aussagekräftige Aussage; bei überlappenden Standardabweichungen zweier Gruppen ist ein kleiner Unterschied meist noch kein belastbarer Effekt."
+    ],
+    "lab": "biostatistik",
+    "example": "Wachsen nach Ausplattieren von 0,1 ml der Verdünnungsstufe 10⁻⁴ auf vier parallelen Agarplatten 112, 118, 124 und 126 Kolonien, liegt der Mittelwert bei 120 KBE und die kleine Stichproben-Standardabweichung bei rund 6,3 KBE (etwa 5 % Streuung) – bezogen auf 1 ml unverdünnte Probe ergibt das 120 · 10 · 10⁴ = 1,2 · 10⁷ KBE/ml.",
+    "takeaway": "Steriles Arbeiten, dekadische Verdünnungsreihen und quantitative Auszählung liefern erst zusammen mit Biostatistik (Mittelwert, Verteilung, Standardabweichung) verlässliche mikrobiologische Messwerte.",
+    "sourceIds": [
+      "lehrplan",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-prak-mikrobiologie"
+    ],
+    "quiz": {
+      "question": "Warum legt man vor dem Ausplattieren einer unbekannten Bakteriensuspension fast immer eine dekadische Verdünnungsreihe (10⁻¹ bis 10⁻⁶) an?",
+      "answer": "Nur in geeigneten Verdünnungsstufen wachsen rund 30 bis 300 einzeln getrennte Kolonien pro Platte, die sich zuverlässig auszählen lassen.",
+      "wrong": [
+        "Weil jedes Verdünnen mit sterilem Wasser die genetische Mutationsrate der Bakterien halbiert.",
+        "Weil unverdünnte Bakterien auf Nähragar überhaupt nicht wachsen können."
+      ],
+      "explanation": "Unverdünnte Kulturen erzeugen einen geschlossenen Rasen, in dem Einzelkolonien nicht mehr unterscheidbar und zählbar sind."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Sterile Keimzahlbestimmung in sechs Arbeitsschritten",
+      "instruction": "Ordne die Schritte einer quantitativen Keimzahlbestimmung vom vorbereiteten Medium bis zur statistischen Prüfung.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Arbeitsplatz desinfizieren, sterile Agarplatten beschriften und Schutzmaßnahmen einhalten.",
+          "target": 0,
+          "feedback": "Saubere Vorbereitung und Kennzeichnung schließen Verwechslungen und Fremdkeime aus."
+        },
+        {
+          "text": "Probe mit sterilen Pipetten schrittweise 1 : 10 in definierten Verdünnungsröhrchen verdünnen.",
+          "target": 1,
+          "feedback": "Dekadische Verdünnungsreihe über mehrere Zehnerpotenzen."
+        },
+        {
+          "text": "Ausgewählte Verdünnungsstufen steril mit dem Drigalski-Spatel jeweils in Dreifach-Parallelen ausplattieren.",
+          "target": 2,
+          "feedback": "Mehrfachansätze ermöglichen später eine statistische Prüfung."
+        },
+        {
+          "text": "Platten umgedreht (Deckel unten) bei geeigneter Temperatur im Brutschrank inkubieren.",
+          "target": 3,
+          "feedback": "Umdrehen verhindert das Herabtropfen von Kondenswasser auf den Nährboden."
+        },
+        {
+          "text": "Ausgewählte Platten mit 30 bis 300 Einzelkolonien auszählen und über den Verdünnungsfaktor umrechnen.",
+          "target": 4,
+          "feedback": "Nur einzeln abgrenzbare Kolonien ergeben präzise Keimzahlen."
+        },
+        {
+          "text": "Mittelwert und Standardabweichung berechnen sowie die Streuung bewerten; benutztes Material anschließend autoklavieren.",
+          "target": 5,
+          "feedback": "Statistik bewertet die Aussagekraft; Autoklavieren sichert sterile Entsorgung."
+        }
+      ],
+      "conclusion": "Gute mikrobiologische Technik verbindet Sicherheitsdisziplin, korrekte Verdünnung und biostatistische Qualitätskontrolle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei einer Joghurtprobe werden 0,1 ml aus der Verdünnung 10⁻⁵ dreifach ausplattiert; es wachsen 45, 51 und 54 Kolonien. Berechne Mittelwert und Ausgangskeimzahl je Milliliter und nenne drei wichtige Regeln guter mikrobiologischer Technik.",
+        "hints": [
+          "Berechne zuerst den Mittelwert der drei Koloniezahlen.",
+          "Beachte beim Hochrechnen auf 1 ml sowohl das Auftragsvolumen (0,1 ml -> Faktor 10) als auch den Verdünnungsfaktor 10⁵."
+        ],
+        "model": "Mittelwert der Platten: (45 + 51 + 54) : 3 = 150 : 3 = 50 Kolonien je 0,1 ml. Hochgerechnet auf 1 ml der Verdünnung entspricht dies 50 · 10 = 500 KBE/ml, multipliziert mit dem Verdünnungsfaktor 10⁵ ergibt sich 5,0 · 10⁷ KBE/ml in der Originalprobe. Drei Grundregeln: Erstens nie mit dem Mund pipettieren und Arbeitsfläche vorher wie nachher desinfizieren; zweitens Deckel nur kurz und spaltbreit über der Platte öffnen und Impfwerkzeuge abflammen bzw. steril halten; drittens alle gebrauchten Platten und Röhrchen vor dem Verwerfen autoklavieren.",
+        "criteria": [
+          "Ich berechne exakt den Mittelwert von 50 KBE.",
+          "Ich rechne mit 0,1 ml und 10⁻⁵ korrekt auf 5,0 · 10⁷ KBE/ml hoch.",
+          "Ich nenne drei konkrete Regeln guter mikrobiologischer Technik."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Betriebskontrolle prüft Labor A eine Kultur bei zwei Nährböden mit drei Parallelen: Nährboden 1 ergibt 110, 120, 130 Kolonien (Mittelwert 120, Standardabweichung 10); Nährboden 2 ergibt 60, 135, 195 Kolonien (Mittelwert 130, Standardabweichung ca. 68). Eine Person schließt: „Nährboden 2 ist eindeutig überlegen.“ Beurteile diese Aussage statistisch.",
+        "hints": [
+          "Vergleiche die Spannweite und Standardabweichung beider Gruppen gegenüber dem Abstand der Mittelwerte (120 vs. 130).",
+          "Nenne mögliche Laborursachen für solch enorme Streuung auf Nährboden 2."
+        ],
+        "model": "Die Schlussfolgerung ist statistisch nicht haltbar. Zwar liegt der Mittelwert auf Nährboden 2 mit 130 etwas über 120, doch ist die Standardabweichung bei Nährboden 2 mit rund 68 enorm hoch – die Messwerte streuen von 60 bis 195 und überdecken den Bereich von Nährboden 1 vollständig. Bei einer solch geringen Stichprobe (n = 3) und gewaltigen Streuung kann der Unterschied rein zufällig entstanden sein (z. B. durch ungleichmäßiges Mischen der Suspension, Pipettierfehler oder unsteriles Arbeiten). Um eine belastbare Aussage zu treffen, müssen Misch- und Pipettiertechnik geprüft und deutlich mehr Wiederholungen erhoben werden.",
+        "criteria": [
+          "Ich zeige die enorme Überlappung von Standardabweichung und Messbereich gegenüber dem kleinen Abstand der Mittelwerte.",
+          "Ich begründe, warum der Befund keine eindeutige Überlegenheit beweist.",
+          "Ich benenne konkrete Fehlerursachen und statistische Verbesserungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-prak-fotosynthese-elodea",
+    "lb": 8,
+    "title": "Praktikum 8.3: Fotosyntheseversuche mit Wasserpest (Elodea)",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.3)",
+    "intro": "Wenn man einen Spross der Kanadischen Wasserpest in hydrogencarbonatreiches Wasser stellt und eine Lampe anschaltet, perlen aus der Schnittfläche Sauerstoffbläschen – wie stark steuern Licht, CO₂ und Temperatur diese Rate?",
+    "paragraphs": [
+      "Die Fotosynthese wandelt mithilfe von Lichtenergie in den Chloroplasten energiearme anorganische Stoffe (Kohlenstoffdioxid und Wasser) in energiereiche Glucose um und setzt dabei molekularen Sauerstoff (O₂) frei (6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂). Damit liefert sie zugleich die stoffliche Nahrungsbasis für fast alle Ökosysteme und den Sauerstoff für die Zellatmung.",
+      "Im Praktikumsversuch mit der Wasserpest (Elodea) misst man die freigesetzten O₂-Bläschen je Minute als Maß für die Fotosyntheserate und variiert jeweils einen Außenfaktor systematisch: Steigende Lichtintensität (kleinerer Abstand einer kühlen LED-Lampe zur Pflanze) erhöht die Rate zunächst linear bis zur Lichtsättigung. Steigende CO₂-Konzentration (über zugegebenes Natriumhydrogencarbonat, NaHCO₃) beschleunigt die Rate ebenfalls bis zu einer Sättigung, und auch das Lichtspektrum (Lichtqualität: Blau und Rot besonders wirksam, Grün schwach) prägt das Ergebnis.",
+      "Die Temperatur beeinflusst als enzymatischer Reaktionsanteil die Kurve deutlich: Zwischen etwa 5 °C und 30 °C steigt die Bläschenzahl je 10 °C Erhöhung deutlich an (RGT-Regel im Anstieg), erreicht je nach Wasserpflanze bei rund 25 °C bis 35 °C ein Optimum und bricht bei weiterer Überhitzung durch Denaturierung der beteiligten Enzyme rasch ein. Wichtig für saubere Messungen ist eine Wärme- bzw. Kontrollanordnung (z. B. LED-Licht statt heißer Glühlampe), damit Wärmeabstrahlung den Lichtversuch nicht verfälscht."
+    ],
+    "lab": "fotosynthese",
+    "example": "Zählt man bei 20 cm Abstand einer kühlen LED-Lampe in Wasser mit 0,2 % NaHCO₃ im Mittel 32 Blasen/min und sinkt die Zahl beim selben Lichtabstand in abgekochtem (CO₂-armem) Wasser auf 4 Blasen/min, begrenzt fehlendes Kohlenstoffdioxid die Fotosynthese unmittelbar.",
+    "takeaway": "Lichtintensität, Lichtqualität, CO₂-Konzentration und Temperatur steuern die Fotosyntheserate bis zum jeweils begrenzenden Faktor (Minimumgesetz) oder Temperaturoptimum und belegen die grundlegende O₂- und Biomassebildung der Pflanzen.",
+    "sourceIds": [
+      "lehrplan",
+      "fos12"
+    ],
+    "figures": [
+      "bf11-prak-fotosynthese-elodea"
+    ],
+    "quiz": {
+      "question": "Bei einem Elodea-Versuch bleibt die Sauerstoff-Bläschenrate ab 25 cm Lampenabstand auch bei noch näherem Licht völlig unverändert, steigt aber sofort sprunghaft an, wenn etwas Natriumhydrogencarbonat (NaHCO₃) zugegeben wird. Was zeigt dieses Ergebnis?",
+      "answer": "Bei starkem Licht war nicht das Licht, sondern die zu geringe CO₂-Konzentration im Wasser der begrenzende Faktor.",
+      "wrong": [
+        "Elodea kann bei starkem Licht nur noch Zellatmung, aber gar keine Fotosynthese mehr betreiben.",
+        "Natriumhydrogencarbonat erhöht direkt die Lichtintensität der Lampe."
+      ],
+      "explanation": "Die Reaktion ist durch den knappsten Faktor begrenzt; sobald CO₂ über NaHCO₃ nachgeliefert wird, nutzt die Pflanze das stärkere Licht aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messreihe an Elodea auf begrenzende Faktoren prüfen",
+      "instruction": "Ordne die fünf Versuchsbedingungen und beobachteten Bläschenraten am Wasserpest-Versuch richtig zu.",
+      "dataTable": {
+        "title": "Sauerstoffblasen pro Minute bei Elodea (22 °C, konstantes Experiment)",
+        "unit": "Blasen/min",
+        "rows": [
+          { "label": "Dunkelheit, 0,2 % NaHCO₃", "value": 0 },
+          { "label": "Schwaches Licht (50 cm), 0,2 % NaHCO₃", "value": 11 },
+          { "label": "Starkes Licht (15 cm), nur destilliertes Wasser", "value": 3 },
+          { "label": "Starkes Licht (15 cm), 0,2 % NaHCO₃", "value": 38 },
+          { "label": "Starkes Licht (15 cm), 0,2 % NaHCO₃, 55 °C", "value": 1 }
+        ],
+        "note": "Schematische Messreihe aus fünf Einzelbedingungen."
+      },
+      "categories": [
+        "Lichtmangel",
+        "CO₂-Mangel",
+        "Günstige Kombination",
+        "Hitzeschädigung (Denaturierung)"
+      ],
+      "entries": [
+        {
+          "text": "Dunkelheit, 0,2 % NaHCO₃: 0 Blasen/min trotz vorhandenem gelösten CO₂.",
+          "target": 0,
+          "feedback": "Ohne Lichtenergie findet keine Fotosynthese statt."
+        },
+        {
+          "text": "Schwaches Licht (50 cm), 0,2 % NaHCO₃: nur 11 Blasen/min.",
+          "target": 0,
+          "feedback": "Bei schwacher Bestrahlung begrenzt die Lichtintensität die Rate."
+        },
+        {
+          "text": "Starkes Licht (15 cm), destilliertes Wasser: nur 3 Blasen/min.",
+          "target": 1,
+          "feedback": "Trotz vollem Licht fehlt der Kohlenstoffdioxid-Rohstoff im Wasser."
+        },
+        {
+          "text": "Starkes Licht (15 cm), 0,2 % NaHCO₃, 22 °C: 38 Blasen/min.",
+          "target": 2,
+          "feedback": "Licht, CO₂ und moderate Temperatur liegen gleichzeitig im günstigen Bereich."
+        },
+        {
+          "text": "Starkes Licht (15 cm), 0,2 % NaHCO₃, 55 °C: Abfall auf 1 Blase/min.",
+          "target": 3,
+          "feedback": "Oberhalb des Temperaturoptimums denaturieren wichtige Stoffwechselenzyme."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel aller vier Außenfaktoren entscheidet über die tatsächliche Sauerstoffproduktion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen kontrollierten Wasserpest-Versuch zur Frage, ob die Lichtqualität (blaues, grünes und rotes Licht) die Fotosyntheserate verändert, und begründe eine Sicherheits- oder Fehlervermeidungsmaßnahme gegen Erwärmung.",
+        "hints": [
+          "Benenne konstante Faktoren (Spross, Abstand, Temperatur, NaHCO₃-Gehalt) und variierte Lichtfarbe.",
+          "Erkläre, wie man unterschiedliche Lampenwärme ausschließt (z. B. kaltweiße LED + Filter oder Wasserwärmefilter)."
+        ],
+        "model": "Ich verwende denselben gesunden Elodea-Spross im selben Becherglas mit 0,2 % NaHCO₃-Lösung bei konstanter Raumtemperatur (21 °C) im abgedunkelten Raum. Die kühle LED-Lichtquelle steht im festen Abstand von 20 cm, und nacheinander werden gleichartige Blau-, Grün- und Rotlichtfilter vorgeschaltet (gleiche Helligkeit bzw. Photonendichte anstreben). Nach je 3 min Eingewöhnung zähle ich dreimal je 1 min die Blasen. Um Temperaturfehler durch Lampenwärme auszuschließen, nutze ich ein wärmearmes LED-Leuchtmittel oder stelle eine klare Wasserküvette als Wärmefilter dazwischen.",
+        "criteria": [
+          "Ich halte Pflanze, CO₂-Gehalt, Abstand und Temperatur konstant.",
+          "Ich variiere systematisch die Lichtqualität und plane Eingewöhnung + Wiederholungen.",
+          "Ich verhindere gezielt eine unerwünschte Erwärmung als Störgröße."
+        ]
+      },
+      "2": {
+        "prompt": "Im Versuch wird eine alte Glühlampe ohne Wärmeschutz eingesetzt und von 40 cm auf 10 cm Abstand an das Elodea-Glas herangeschoben. Die Gruppe zählt erst einen starken Anstieg auf 45 Blasen/min, beobachtet dann nach 15 min aber plötzlich ein Absinken auf 8 Blasen/min und erklärt das nur durch „CO₂-Verbrauch“. Prüfe kritisch anhand weiterer Effekte (Wärmeabstrahlung, Gaslöslichkeit, Denaturierung).",
+        "hints": [
+          "Was ändert eine heiße Glühlampe im kleinen Wasserglas außer der Lichtmenge noch?",
+          "Was passiert mit gelöstem Sauerstoff in wärmer werdendem Wasser sowie mit Enzymen bei über 40 °C?"
+        ],
+        "model": "Eine einfache Erklärung allein über CO₂-Verbrauch greift zu kurz, weil eine nahe Glühlampe das kleine Wasservolumen stark aufheizt. Zum einen entweichen beim Erwärmen anfangs rein physikalisch mehr gelöste Gasblasen (Scheinanstieg), zum anderen überlagern sich Licht- und Temperatureinfluss. Steigt die Wassertemperatur nach 15 min schließlich deutlich über 40 °C, denaturieren die Fotosyntheseenzyme im Chloroplasten, sodass die biologische Sauerstoffbildung zusammenbricht. Sauber trennen lässt sich dies nur mit kontinuierlicher Temperaturmessung, einem Wärmefilter bzw. kühlen LEDs und frischer NaHCO₃-Lösung.",
+        "criteria": [
+          "Ich erkenne die unkontrollierte Erwärmung durch die Glühlampe als wesentliche Störgröße.",
+          "Ich unterscheide physikalisches Ausgasen von biologischer Enzymdenaturierung bei Überhitzung.",
+          "Ich schlage wirksame Korrekturen für einen validen Versuch vor."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-prak-blattfarbstoffe",
+    "lb": 8,
+    "title": "Praktikum 8.3: Blattfarbstoffe, Chromatografie und Fotometrie",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.3)",
+    "intro": "Warum färbt sich ein Laubblatt im Herbst gelb und orange, wenn das grüne Chlorophyll abgebaut wird – und welches Licht fangen diese verschiedenen Farbstoffe im Fotometer tatsächlich ein?",
+    "paragraphs": [
+      "Grüne Laubblätter enthalten nicht nur einen einzigen grünen Farbstoff, sondern ein Gemisch verschiedener Blattfarbstoffe (Pigmente): vor allem blaugrünes Chlorophyll a, gelbgrünes Chlorophyll b sowie gelbe bis orangefarbene Carotinoide (Carotine und Xanthophylle). Um sie zu untersuchen, verreibt man Blattstücke im Mörser mit Quarzsand und einem geeigneten organischen Lösungsmittel (z. B. Aceton oder Benzin-Aceton-Gemisch unter Beachtung des Brandschutzes und Abzugs), sodass die Farbstoffe aus den Chloroplasten gelöst und anschließend filtriert werden.",
+      "Durch Chromatografie (Papier- oder Dünnschichtchromatografie) wird das Stoffgemisch aufgetrennt: Ein kleiner konzentrierter Startfleck des Rohextrakts wird knapp über der Laufmittelkante aufgetragen. Das hochsteigende Fließmittel trägt die Farbstoffe je nach unterschiedlicher Löslichkeit im Fließmittel und Haftung (Adsorption) an der stationären Phase verschieden weit mit nach oben. Der charakteristische Rf-Wert ergibt sich als Quotient aus Laufstrecke des Farbstoffs und Laufstrecke der Fließmittelfront (stets zwischen 0 und 1).",
+      "Im Fotometer misst man anschließend, wie stark die gelösten Blattfarbstoffe Licht verschiedener Wellenlängen zwischen 400 nm (violettblau) und 700 nm (tiefrot) absorbieren. Chlorophyll a und b zeigen zwei ausgeprägte Absorptionsmaxima im blauen (ca. 430–460 nm) und im roten Bereich (ca. 640–665 nm), während sie grünes Licht (ca. 500–580 nm) überwiegend reflektieren und durchlassen („Grünlücke“) – genau deshalb erscheinen Blätter unserem Auge grün. Carotinoide absorbieren zusätzlich im blaugrünen Bereich und schützen den Fotosyntheseapparat vor Lichtschäden."
+    ],
+    "lab": "absorption",
+    "example": "Wandert die Laufmittelfront auf einer DC-Platte genau 80 mm weit und liegt das blaugrüne Chlorophyll a bei 36 mm, der gelbe Xanthophyll-Fleck bei 48 mm und orangefarbenes Carotin bei 72 mm, betragen die Rf-Werte: 36 : 80 = 0,45 (Chlorophyll a), 48 : 80 = 0,60 (Xanthophyll) und 72 : 80 = 0,90 (Carotin).",
+    "takeaway": "Chromatografie trennt Blattfarbstoffe nach unterschiedlicher Löslichkeit und Adsorption (Rf-Wert); das Fotometer zeigt, dass Chlorophylle blaues und rotes Licht stark absorbieren und grünes Licht durch die Grünlücke weitgehend zurückwerfen.",
+    "sourceIds": [
+      "lehrplan",
+      "fos12"
+    ],
+    "figures": [
+      "bf11-prak-blattfarbstoffe"
+    ],
+    "quiz": {
+      "question": "Warum erscheinen gesunde Blätter unter weißem Sonnenlicht grün, obwohl Chlorophyll Licht für die Fotosynthese aufnimmt?",
+      "answer": "Chlorophyll a und b absorbieren stark im blauen und roten Wellenlängenbereich, werfen grünes Licht zwischen 500 nm und 580 nm jedoch größtenteils zurück („Grünlücke“).",
+      "wrong": [
+        "Weil Blätter allein grünes Licht chemisch verwerten und blaues sowie rotes Licht überhaupt nicht aufnehmen können.",
+        "Weil jedes Blatt nur einen einzigen grünen Farbstoff ohne weitere Begleitpigmente enthält."
+      ],
+      "explanation": "Wir sehen stets jene Lichtanteile, die von einem Farbstoff nicht absorbiert, sondern reflektiert bzw. durchgelassen werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chromatografie-Banden und Fotometrie-Daten deuten",
+      "instruction": "Ordne die fünf Laborbefunde aus der Blattfarbstoff-Analyse der passenden Deutung zu.",
+      "dataTable": {
+        "title": "Laufstrecken der Blattfarbstoffe (Laufmittelfront: 100 mm)",
+        "unit": "Laufstrecke in mm",
+        "rows": [
+          { "label": "Gelbgrüne Bande (Chlorophyll b)", "value": 34 },
+          { "label": "Blaugrüne Bande (Chlorophyll a)", "value": 48 },
+          { "label": "Gelbe Bande (Xanthophyll)", "value": 62 },
+          { "label": "Orange Bande (Carotin)", "value": 92 }
+        ],
+        "note": "Beispieltrennung auf unpolarem/schwach polarem Laufmittel; Front bei 100 mm."
+      },
+      "categories": [
+        "Chlorophyll b (gelbgrün)",
+        "Chlorophyll a (blaugrün)",
+        "Carotinoide (Carotin/Xanthophyll)",
+        "Methodik & Lichtabsorption"
+      ],
+      "entries": [
+        {
+          "text": "Bande bei 34 mm (Rf = 0,34): haftet am stärksten an der polaren Trägerschicht.",
+          "target": 0,
+          "feedback": "Chlorophyll b besitzt eine zusätzliche polare Gruppe und wandert in apolaren Laufmitteln langsamer."
+        },
+        {
+          "text": "Bande bei 48 mm (Rf = 0,48): Hauptpigment aller grünen Pflanzen mit Maximum bei 430 nm und 662 nm.",
+          "target": 1,
+          "feedback": "Chlorophyll a ist der zentrale blaugrüne Fotosynthesefarbstoff."
+        },
+        {
+          "text": "Orange Bande nahe der Front bei 92 mm (Rf = 0,92): unpolar, löst sich ausgezeichnet im Laufmittel.",
+          "target": 2,
+          "feedback": "Carotin ist ein reiner Kohlenwasserstoff ohne Sauerstoff und läuft fast bis zur Front."
+        },
+        {
+          "text": "Im Fotometer fällt die Lichtabsorption eines Gesamtextrakts bei 540 nm tief ab.",
+          "target": 3,
+          "feedback": "Typische Grünlücke bei mittleren grünen Wellenlängen."
+        },
+        {
+          "text": "Die Extraktion erfolgt mit Seesand/Quarzsand im Mörser, um Zellwände und Chloroplasten mechanisch aufzubrechen.",
+          "target": 3,
+          "feedback": "Mechanisches Zermahlen erleichtert das Herauslösen der Farbstoffe ins Lösungsmittel."
+        }
+      ],
+      "conclusion": "Rf-Werte trennen die Einzelpigmente sauber auf; ihre Absorptionsspektren erklären sowohl Blattfarbe als auch Lichtnutzung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den vollständigen Ablauf von der Extraktion eines Blattextrakts bis zur Trennung per Dünnschichtchromatografie und berechne den Rf-Wert für eine Bande bei 54 mm und einer Laufmittelfront bei 90 mm.",
+        "hints": [
+          "Nenne Zerkleinern mit Quarzsand/Aceton unter Sicherheitsvorgabe, punktförmiges Auftragen über der Flüssigkeitsoberfläche und Entwicklung in geschlossener Kammer.",
+          "Rf = Laufstrecke der Bande geteilt durch Laufstrecke der Front."
+        ],
+        "model": "Zuerst verreibt man frische Blätter mit Quarzsand und wenig Aceton im Mörser (am Abzug, ohne offene Flamme), filtriert den tiefgrünen Extrakt ab und trägt ihn punktförmig mit einer Kapillare auf die Startlinie über der Fließmittelhöhe einer DC-Platte auf; nach dem Trocknen wird wiederholt nachgetupft. Die Platte stellt man aufrecht in eine abgedeckte Chromatografiekammer, bis die Front weit hochgestiegen ist, markiert sofort die Front und misst die Bandenmitte. Für eine Bande bei 54 mm und einer Front bei 90 mm beträgt der Rf-Wert 54 : 90 = 0,60.",
+        "criteria": [
+          "Ich beschreibe Aufschluss, sicheres Lösen und punktförmiges Auftragen über dem Laufmittelspiegel.",
+          "Ich erläutere die Entwicklung und sofortige Frontmarkierung.",
+          "Ich berechne exakt Rf = 0,60."
+        ]
+      },
+      "2": {
+        "prompt": "Verknüpfe die Ergebnisse aus dieser Lektion (Absorptionsspektrum im Fotometer) mit dem Elodea-Lichtversuch aus dem Praktikumsteil Fotosyntheseversuche: Warum produzierte eine Wasserpest unter grünem Filter deutlich weniger O₂-Blasen als unter blauem oder rotem Licht gleicher Intensität – und wie erklären die Farbstoffe im herbstlichen Ahornblatt, dass das Blatt nach außen gelbrot strahlt?",
+        "hints": [
+          "Beziehe die Grünlücke des Chlorophylls direkt auf die Energieaufnahme bei der Fotosynthese.",
+          "Überlege, was im Herbst gezielt zuerst abgebaut wird und welche Farbstoffe sichtbar zurückbleiben."
+        ],
+        "model": "Das Absorptionsspektrum zeigt in der Grünlücke (ca. 500–580 nm) eine sehr geringe Lichtaufnahme durch Chlorophyll a und b: Grünes Licht dringt durch oder wird reflektiert und liefert kaum Anregungsenergie für die Fotosynthese, während blaues und rotes Licht stark absorbiert werden und die O₂-Bildung antreiben. Im Herbst zieht der Ahorn wertvollen Stickstoff und Magnesium aus dem Chlorophyllabbau in Stamm und Knospen zurück; das grüne Chlorophyll verschwindet, und die zuvor überdeckten gelben und orangen Carotinoide (sowie neugebildete Anthocyane) treten sichtbar hervor.",
+        "criteria": [
+          "Ich erkläre die geringe Elodea-Rate im Grünlicht mithilfe der fotometrischen Grünlücke.",
+          "Ich erkläre die hohe Rate im blauen und roten Licht über die Absorptionsmaxima.",
+          "Ich begründe das Herbstlaub über den vorrangigen Chlorophyllabbau bei Sichtbarwerden der Carotinoide."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-prak-umweltfaktoren",
+    "lb": 8,
+    "title": "Praktikum 8.4 (Wahlbereich): Gewässer-, Boden- und Schadstoffuntersuchung",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.4)",
+    "intro": "Steinfliegenlarve im klaren Gebirgsbach versus Schlammröhrenwurm im trägen Abwassergraben: Wie verraten Organismen und Bodendaten den Zustand eines Lebensraums – und wie misst man Schadstoffwirkungen sauber?",
+    "paragraphs": [
+      "Bei der biologischen Gewässeruntersuchung nach dem Saprobiensystem beurteilt man nicht nur eine Moment-Chemieprobe, sondern die über Wochen gewachsene Lebensgemeinschaft am Gewässergrund (Makrozoobenthos). Anspruchsvolle Zeigerorganismen mit hohem Sauerstoffbedarf wie Steinfliegen- oder Eintagsfliegenlarven (Saprobienwert um 1,0–1,5) zeigen Gewässergüteklasse I bis I–II (unbelastet bis gering belastet) an; bei starker organischer Belastung mit Sauerstoffmangel dominieren anspruchslose Arten wie Rote Zuckmückenlarven oder Schlammröhrenwürmer (Tubifex, Güteklasse III–IV).",
+      "Ähnlich charakterisiert die biologische Bodenuntersuchung Standorte wie Waldboden, Wiesenboden und Ackerboden anhand von Humusgehalt, pH-Wert, Bodentieren (Regenwürmer, Springschwänze, Asseln) und Zersetzungsstufen von Laubblättern (Streu- bis Humushorizont). Beim Sammeln und Beobachten von Tieren sind gesetzliche Tierschutzbestimmungen strikt einzuhalten: Nur wenige Tiere kurzzeitig schonend in feuchten, kühlen Gefäßen bestimmen und rasch lebend am Fundort wieder aussetzen; geschützte Arten bleiben unberührt.",
+      "Zur Prüfung abiotischer Belastungen plant man kontrollierte Schadstoffversuche an Pflanzen (z. B. Kresse- oder Weizenkeimung unter steigenden Konzentrationen gelöster Schwermetallionen, Tenside oder saurer/schwefeldioxidhaltiger Lösungen gegenüber einer Wasser-Kontrolle). Keimraten oder Pflanzengrößen vieler Einzelsamen werden statistisch über Mittelwert und Standardabweichung ausgewertet, um zufällige Ausreißer sicher von echten Schadwirkungen auf Membranen, Enzyme oder Wurzelwachstum zu trennen."
+    ],
+    "lab": "saprobien",
+    "example": "Findet ein Team im Bach bei 10 mg/l gelöstem O₂ und kaum Nitrit Steinfliegenlarven (s = 1,0; Häufigkeit h = 4), Eintagsfliegenlarven (s = 1,5; h = 3) und Bachflohkrebse (s = 2,0; h = 3), ergibt der gewichtete Saprobienindex SI = (1,0 · 4 + 1,5 · 3 + 2,0 · 3) : (4 + 3 + 3) = 14,5 : 10 = 1,45 – das Fließgewässer liegt im unbelasteten bis gering belasteten Bereich (Güteklasse I–II).",
+    "takeaway": "Saprobiensystem und Bodenanalyse nutzen Bioindikatoren unter Einhaltung des Tierschutzes als Langzeitzeugnis eines Lebensraums; statistisch geprüfte Keim- und Vitalitätstests zeigen die Dosiswirkung von Schadstoffen auf Lebewesen.",
+    "sourceIds": [
+      "lehrplan",
+      "uba-wasser",
+      "uba-boden"
+    ],
+    "figures": [
+      "bf11-prak-umweltfaktoren"
+    ],
+    "quiz": {
+      "question": "Welchen besonderen Vorteil bietet die biologische Gewässergütebestimmung nach dem Saprobiensystem gegenüber einer einmaligen chemischen Wasserprobe?",
+      "answer": "Die Zusammensetzung der langlebigen Bodenorganismen bildet auch zurückliegende Sauerstoffengpässe und Abwasserwellen über Wochen und Monate hinweg zuverlässig ab.",
+      "wrong": [
+        "Das Saprobiensystem benötigt überhaupt kein Bestimmen von Organismen, sondern schätzt nur nach der Wasserfarbe.",
+        "Schlammröhrenwürmer und Rote Zuckmückenlarven leben ausschließlich in völlig sauerstoffreichen, unbelasteten Gebirgsquellen."
+      ],
+      "explanation": "Während eine chemische Wasserprobe nur den Sekundenwert beim Schöpfen liefert, zeigt das Makrozoobenthos die langfristige Belastungshistorie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Lebensräume, Indikatorfunde und Tierschutz einordnen",
+      "instruction": "Ordne die sechs Befunde aus Freiland- und Laboruntersuchung jeweils dem passenden Bereich zu.",
+      "categories": [
+        "Sauberes Gewässer (Klasse I–II)",
+        "Stark belastetes Gewässer (III–IV)",
+        "Bodenuntersuchung",
+        "Schadstofftest & Tierschutz"
+      ],
+      "entries": [
+        {
+          "text": "Unter Steinen im kühlen Bach finden sich häufig Larven von Steinfliegen und Eintagsfliegen neben Bachflohkrebsen.",
+          "target": 0,
+          "feedback": "Sauerstoffbedürftige Zeigerarten zeigen hohe Wasserqualität an."
+        },
+        {
+          "text": "Im trüben Unterlauf überwiegen dichte Kolonien von Schlammröhrenwürmern (Tubifex) und Roten Zuckmückenlarven.",
+          "target": 1,
+          "feedback": "Typische Indikatoren für starke organische Belastung und niedrigen O₂-Gehalt."
+        },
+        {
+          "text": "Waldboden zeigt eine geschichtete Laubstreu-Auflage mit stark zersetzten Blättern, Pilzhyphen und hohem Humusanteil.",
+          "target": 2,
+          "feedback": "Stufenweise Streuzersetzung durch Destruenten prägt den Waldboden."
+        },
+        {
+          "text": "Abgefangene Bachorganismen werden in kühlem Bachwasser in einer weißen Schale kurz bestimmt und lebend zurückgesetzt.",
+          "target": 3,
+          "feedback": "Gebotene Rücksicht nach Tierschutzbestimmungen bei Freilandfunden."
+        },
+        {
+          "text": "Mit steigender Tensid- oder Schwermetallkonzentration sinken Keimquote und Sprosslänge von 40 Kressesamen signifikant.",
+          "target": 3,
+          "feedback": "Schadstoffe schädigen Biomembranen oder Enzymsysteme; große Stichprobe erlaubt Statistik."
+        },
+        {
+          "text": "Im Ackerboden fehlen ungestörte Streuhorizonte, während intensive Bearbeitung Humusgehalt und Regenwurmzahl beeinflusst.",
+          "target": 2,
+          "feedback": "Vergleich von Bodenaufbau und Bodentier-Aktivität zwischen Nutzungsformen."
+        }
+      ],
+      "conclusion": "Biologische Indikatoren, Bodenprofile und abgesicherte Keimtests ergänzen chemische Einzelmessungen zum Gesamtbild."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche einen Laubwaldboden mit einem intensiv genutzten Ackerboden anhand von Humusgehalt, Zersetzungsstufen von Laubblättern und Aktivität der Bodentiere, und nenne zwei Tierschutzregeln beim Arbeiten mit Wassertieren.",
+        "hints": [
+          "Denke an ungestörte Streuauflage vs. jährliches Pflügen und Ernteentzug.",
+          "Nenne beim Tierschutz z. B. schonendes Keschern, Wassertemperatur/Sauerstoff und Wiederaussetzen."
+        ],
+        "model": "Im Laubwaldboden bildet herabfallendes Laub eine dauerhafte Streuschicht, in der man alle Zersetzungsstufen vom frischen Blatt über angefressene Skelette bis zu dunklem Mull-Humus findet; zahlreiche Regenwürmer, Asseln, Milben und Pilze sorgen für einen hohen Humusgehalt und krümelige Bodenstruktur. Auf einem intensiv bewirtschafteten Acker wird das Pflanzenmaterial abgeerntet und der Boden regelmäßig umgebrochen, sodass eine Streuschicht fehlt und der Humusgehalt oft niedriger liegt. Tierschutzregeln am Bach: Tiere nur in geringer Zahl vorsichtig mit weichem Kescher entnehmen, in schattigen Schalen mit originalem kühlem Bachwasser halten und nach der Bestimmung sofort lebend an derselben Stelle zurücksetzen.",
+        "criteria": [
+          "Ich vergleiche Laubstreu/Zersetzungsstufen, Humus und Bodentiere zwischen Wald- und Ackerboden.",
+          "Ich begründe den Unterschied über Materialnachschub und Bodenbearbeitung.",
+          "Ich nenne zwei konkrete Tierschutzmaßnahmen für Gewässerorganismen."
+        ]
+      },
+      "2": {
+        "prompt": "Zur Untersuchung der Tensidwirkung eines Spülmittels auf Pflanzen setzt eine Gruppe drei Schalen mit je 30 Kressesamen an: Kontrolle (Leitungswasser), 0,5 % Tensid und 2 % Tensid. Nach 5 Tagen beträgt die mittlere Keimlingslänge 42 mm (Streuung ± 4 mm), 29 mm (± 5 mm) und 6 mm (± 3 mm). Werte das Ergebnis statistisch und erkläre die wahrscheinliche zelluläre Schadwirkung von Tensiden sowie mögliche Folgen gelöster Schwermetallionen.",
+        "hints": [
+          "Prüfe anhand der Mittelwerte und Streubereiche, ob sich die Gruppen klar trennen.",
+          "Verknüpfe Tenside mit dem Phospholipidbau der Biomembran (LB 3/5) und Schwermetalle mit Enzymproteinen (LB 5)."
+        ],
+        "model": "Die Mittelwerte fallen von 42 mm über 29 mm auf 6 mm stark ab, und die Streubereiche von ± 3 mm bis ± 5 mm überlappen zwischen den drei Stufen überhaupt nicht – der konzentrationsabhängige Hemmeffekt ist bei je 30 Samen statistisch klar belegt. Biologisch greifen Tenside als grenzflächenaktive Stoffe die Phospholipid-Doppelschicht der Wurzelzellmembranen an, zerstören deren selektive Permeabilität und lassen Zellinhalt auslaufen. Gelöste Schwermetallionen lagern sich dagegen an funktionelle Gruppen von Proteinen an und denaturieren dadurch lebenswichtige Enzyme des Stoffwechsels.",
+        "criteria": [
+          "Ich werte die fehlende Überlappung der Streubereiche korrekt als klare Wirkung.",
+          "Ich erkläre die Tensidschädigung über den Verlust der Membran-Permeabilität (Phospholipide).",
+          "Ich erkläre die Wirkung von Schwermetallionen über Enzym-Denaturierung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-prak-pflanzensystematik",
+    "lb": 8,
+    "title": "Praktikum 8.5: Binäre Nomenklatur, Pflanzenfamilien und Zeigerpflanzen",
+    "period": "B11 LB 8 · Biologisches Praktikum (8.5)",
+    "intro": "Warum heißt der Löwenzahn in der Botanik weltweit eindeutig Taraxacum officinale statt regional „Kuhblume“ oder „Pusteblume“ – und was verraten Brennnesseln auf einer Wiese sofort über den Boden?",
+    "paragraphs": [
+      "Nach Carl von Linné trägt jede Pflanzen- und Tierart weltweit einen zweiteiligen lateinischen Namen (binäre Nomenklatur): Das erste Wort nennt die Gattung und beginnt stets groß (z. B. Bellis), das zweite Wort ist der klein geschriebene Artzusatz (Epitheton, z. B. perennis). Im Druck steht der Artname kursiv, oft ergänzt durch das verkürzte Kürzel des Erstbeschreibers (z. B. Bellis perennis L. für das Gänseblümchen). Eindeutige wissenschaftliche Namen vermeiden Verwechslungen durch unterschiedliche deutsche Volksnamen.",
+      "Beim Bestimmen unbekannter Wildpflanzen nutzt man dichotome Bestimmungsschlüssel (jeweils Entscheidung zwischen zwei gegensätzlichen Merkmalen: z. B. Stängel vierkantig vs. rund, Kronblätter frei vs. verwachsen) und achtet auf familienspezifische Blüten-, Frucht- und Blattmerkmale. Fünf wirtschaftlich und ökologisch bedeutsame Familien begegnen dir ständig: Süßgräser (Poaceae: runde hohle Halme mit Knoten, unscheinbare Ährchen, alle Getreide wie Weizen und Mais), Hülsenfrüchtler (Fabaceae: Schmetterlingsblüten mit Fahne/Flügeln/Schiffchen, Hülse, Wurzelknöllchen mit N₂-bindenden Bakterien wie Erbse und Klee), Kreuzblütler (Brassicaceae: vier kreuzweise gestellte freie Kronblätter, sechs Staubblätter, Schote/Schötchen wie Raps und Kohl), Korbblütler (Asteraceae: Scheinblüte aus vielen Einzelblüten im Körbchen, oft mit Pappus wie Löwenzahn und Sonnenblume) sowie Lippenblütler (Lamiaceae: vierkantiger Stängel, gegenständige Blätter, zweilippige Blüte und oft ätherische Öle wie Taubnessel, Minze und Salbei).",
+      "Im Freiland dienen Zeigerpflanzen und einfache pflanzensoziologische Einheiten (wie Fettwiese, Magerrasen oder Röhricht) als lebendige Standortanzeiger: Große Brennnessel und Kletten-Labkraut zeigen stickstoffreiche, frische Böden an, Wiesensalbei und Aufrechte Trespe deuten auf trockene, kalkreiche, nährstoffarme Böden (Halbtrockenrasen), während Sumpfdotterblume und Schilf nasse Standorte verraten."
+    ],
+    "example": "Findest du an einem Wegrand eine Pflanze mit vierkantigem Stängel, kreuzgegenständigen Blättern, weißer Ober- und Unterlippe der Blüte ohne Brennhaare, schließt du sofort auf die Familie Lamiaceae (Lippenblütler) und gelangst über den Schlüssel zur Weißen Taubnessel (Lamium album L.).",
+    "takeaway": "Die binäre Nomenklatur benennt jede Art weltweit eindeutig (Gattung groß + Artzusatz klein); typische Familienmerkmale (Poaceae, Fabaceae, Brassicaceae, Asteraceae, Lamiaceae) führen durch den Bestimmungsschlüssel, und Zeigerpflanzen zeigen Boden- und Klimazustand an.",
+    "sourceIds": [
+      "lehrplan",
+      "floraweb",
+      "uba-boden"
+    ],
+    "figures": [
+      "bf11-prak-pflanzensystematik"
+    ],
+    "quiz": {
+      "question": "Welche Schreibweise entspricht exakt den Regeln der binären Nomenklatur nach Linné?",
+      "answer": "Trifolium pratense (Gattungsname groß, Artzusatz klein).",
+      "wrong": [
+        "trifolium Pratense (Gattungsname klein, Artzusatz groß).",
+        "Rotklee-Klee (einfacher regionaler Doppelname ohne Gattungszuordnung)."
+      ],
+      "explanation": "Bei der binären Nomenklatur steht zuerst das groß geschriebene Gattungswort, danach der klein geschriebene Artzusatz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fünf wichtige Pflanzenfamilien sicher erkennen",
+      "instruction": "Ordne jede Merkmals- und Nutzenbeschreibung der richtigen botanischen Pflanzenfamilie zu.",
+      "categories": [
+        "Poaceae (Süßgräser)",
+        "Fabaceae (Hülsenfrüchtler)",
+        "Brassicaceae (Kreuzblütler)",
+        "Asteraceae / Lamiaceae"
+      ],
+      "entries": [
+        {
+          "text": "Hohler runder Stängel (Halm) mit deutlichen Knoten, schmale parallelnervige Blätter, Ährchen (Weizen, Roggen).",
+          "target": 0,
+          "feedback": "Unverwechselbare Merkmale der Süßgräser – weltweite Hauptgrundlage der Getreideernährung."
+        },
+        {
+          "text": "Schmetterlingsblüte, Hülsenfrucht und Symbiose mit Knöllchenbakterien zur Luftstickstoff-Fixierung (Erbse, Klee).",
+          "target": 1,
+          "feedback": "Eiweißreiche Körnerleguminosen und Gründüngung aus der Familie Fabaceae."
+        },
+        {
+          "text": "Vier freie Kronblätter in Kreuzform, vier lange und zwei kurze Staubblätter, Schotenfrucht (Raps, Senf).",
+          "target": 2,
+          "feedback": "Klassischer Bauplan der Kreuzblütler (Brassicaceae) – wichtige Öl- und Gemüselieferanten."
+        },
+        {
+          "text": "Scheinblüte aus vielen Einzelblüten in einem Blütenkorb, oft mit Zungen- und Röhrenblüten (Sonnenblume).",
+          "target": 3,
+          "feedback": "Korbblütler (Asteraceae): viele kleine Einzelblüten wirken zusammen wie eine große Blüte."
+        },
+        {
+          "text": "Vierkantiger Stängel, gegenständige Blätter, Ober- und Unterlippe der Krone, oft aromatische Öle (Minze).",
+          "target": 3,
+          "feedback": "Lippenblütler (Lamiaceae): typisch für viele Heil-, Gewürz- und Wiesenpflanzen."
+        }
+      ],
+      "conclusion": "Wenige klare Erkennungsmerkmale an Stängel, Blattstellung und Blüte führen dich rasch in die richtige Familie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die Regeln der binären Nomenklatur anhand eines konkreten Beispiels (z. B. Weißklee oder Raps) und stelle für drei der fünf Pflanzenfamilien (Poaceae, Fabaceae, Brassicaceae, Asteraceae, Lamiaceae) je zwei Erkennungsmerkmale und eine wirtschaftliche Bedeutung dar.",
+        "hints": [
+          "Achte auf Groß-/Kleinschreibung von Gattung und Epitheton sowie Sinn des wissenschaftlichen Namens.",
+          "Wähle drei Familien mit klaren Blüten- oder Stängelmerkmalen und bekannten Nutzpflanzen."
+        ],
+        "model": "In der binären Nomenklatur besteht der Artname aus dem groß geschriebenen Gattungsnamen und dem klein geschriebenen Artzusatz, z. B. Brassica napus L. für Raps; er macht Arten weltweit eindeutig unterscheidbar. Drei Familien: Erstens Poaceae (Süßgräser) mit hohlen knotigen Halmen und unscheinbaren Ährchen – wirtschaftlich zentral als Getreide wie Weizen und Mais sowie Futtergräser. Zweitens Fabaceae (Hülsenfrüchtler) mit Schmetterlingsblüte und Hülsenfrucht (sowie N₂-Knöllchenbakterien) – wichtig für eiweißreiche Erbsen, Bohnen, Soja und Gründüngung. Drittens Brassicaceae (Kreuzblütler) mit vier kreuzweise gestellten Kronblättern und Schote/Schötchen – bedeutend für Rapsöl und Kohlarten.",
+        "criteria": [
+          "Ich erkläre Gattung (groß) + Epitheton (klein) an einem korrekten Beispiel.",
+          "Ich nenne für drei Familien je zwei anatomische/blütenbiologische Merkmale.",
+          "Ich ordne jeder Familie eine zutreffende wirtschaftliche Bedeutung zu."
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Freiland-Kartierung findest du auf Flurstück A dichte Bestände von Großer Brennnessel (Urtica dioica), Stumpfblättrigem Ampfer und Giersch; auf dem benachbarten Flurstück B wachsen dagegen Aufrechte Trespe, Wiesensalbei (Salvia pratensis) und Gewöhnlicher Hornklee. Leite daraus vergleichend den Nährstoff- und Wasserhaushalt beider Standorte ab und prüfe eine mögliche Erklärung aus menschlicher Bewirtschaftung oder Evolution der Familienvielfalt.",
+        "hints": [
+          "Beziehe die genannten Zeigerpflanzen auf Stickstoffangebot und Feuchte versus Magerkeit und Trockenheit.",
+          "Bedenke, wie Düngung oder Entwässerung die Pflanzenzusammensetzung (pflanzensoziologische Einheit) verschiebt."
+        ],
+        "model": "Flurstück A weist mit Brennnessel, Ampfer und Giersch klassische Stickstoff- und Feuchtezeiger auf: Der Boden ist sehr nährstoff- (v. a. nitrat-) und wasserreich, typisch für überdüngte Randstreifen oder Wirtschaftswiesen (Fettwiese bzw. Ruderalflur). Flurstück B zeigt dagegen einen kalkreichen, trockeneren und nährstoffarmen Magerrasen bzw. Halbtrockenrasen, auf dem konkurrenzschwächere Spezialisten wie Wiesensalbei und Hornklee überleben, weil ihnen auf dem gedüngten Flurstück A schnellwüchsige Stickstoffzeiger Licht und Platz wegnehmen. Gleichzeitig veranschaulicht die Vielfalt der hier vertretenen Familien (z. B. Lamiaceae Salvia und Fabaceae Lotus), wie unterschiedliche Blütenbaupläne und Wurzel-Symbiosen (Stickstofffixierung beim Hornklee auf magerem Boden) im Laufe der Evolution die Besiedlung verschiedener ökologischer Nischen ermöglichten.",
+        "criteria": [
+          "Ich unterscheide Flurstück A (stickstoffreich/frisch) sauber von Flurstück B (nährstoffarm/trocken).",
+          "Ich erkläre die Verschiebung durch Konkurrenz und Düngung bzw. Bewirtschaftung.",
+          "Ich stelle einen Bezug zur evolutionären Angepasstheit (z. B. N₂-Fixierung bei Fabaceae oder Blütenformen) her."
+        ]
+      }
+    }
+  }
+]

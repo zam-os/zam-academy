@@ -661,13 +661,13 @@ const sachungleichung = L(5, {
         return task(
           level,
           `Du hast höchstens ${fmt(budget)} € für ${fee} € Grundgebühr und ${price} € je Fahrt. Wie viele ganze Fahrten sind maximal möglich?`,
-          `Ein Gutschein verlangt Gesamtkosten weniger als ${budget} €. Grundgebühr ${fee} €, Preis je Fahrt ${price} €. Wie viele ganze Fahrten sind höchstens möglich, und was kostet eine weitere?`,
+          `Ein Ausflug kostet ${fee} € Grundgebühr und ${price} € je Fahrt. Du willst insgesamt weniger als ${fmt(budget)} € ausgeben. Wie viele ganze Fahrten sind höchstens möglich, und was würden die Fahrten insgesamt kosten, wenn du eine Fahrt mehr fährst?`,
           [
             num("maximale Anzahl =", answer, "", 0),
             ...(level === 2
               ? [
                   num(
-                    "Kosten einer weiteren Fahrtanzahl =",
+                    "Gesamtkosten bei einer Fahrt mehr =",
                     fee + price * (answer + 1),
                     "€",
                     2,
@@ -677,9 +677,9 @@ const sachungleichung = L(5, {
           ],
           level === 1
             ? "Löse Grundgebühr + Preis · x ≤ Budget und runde die obere Grenze auf die größte erlaubte ganze Anzahl ab."
-            : "Löse Grundgebühr + Preis · x < Budget. Die ganzzahlige Grenze selbst ist ausgeschlossen: Wähle die nächstkleinere ganze Anzahl und prüfe ihre Kosten.",
+            : "Löse Grundgebühr + Preis · x < Budget. Die ganzzahlige Grenze selbst ist ausgeschlossen: Wähle die nächstkleinere ganze Anzahl und berechne, was eine Fahrt mehr insgesamt kosten würde.",
           `${fee} + ${price}x ${level === 1 ? "≤" : "<"} ${fmt(budget)} ⇒ x ${level === 1 ? "≤" : "<"} ${fmt((budget - fee) / price)}. ${level === 2 ? "Die ganzzahlige Grenze selbst ist ausgeschlossen." : "Nur ganze Fahrten sind erlaubt."}`,
-          `Höchstens ${answer} Fahrten kosten ${fmt(fee + price * answer)} €. ${answer + 1} Fahrten kosten ${fmt(fee + price * (answer + 1))} €${level === 2 ? ` und treffen das ausgeschlossene Budget von ${fmt(budget)} € genau` : ` und überschreiten das Budget von ${fmt(budget)} €`}.`,
+          `Höchstens ${answer} Fahrten sind möglich und kosten ${fmt(fee + price * answer)} €. Eine Fahrt mehr: ${answer + 1} Fahrten kosten ${fmt(fee + price * (answer + 1))} €${level === 2 ? ` und treffen das ausgeschlossene Budget von ${fmt(budget)} € genau` : ` und überschreiten das Budget von ${fmt(budget)} €`}.`,
           { fee, price, budget, answer },
         );
       },

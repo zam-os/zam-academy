@@ -1,0 +1,298 @@
+[
+  {
+    "id": "alpen-entstehung",
+    "lb": 6,
+    "title": "Gebirgsbildung, Verwitterung und Erosion",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Endogene Kräfte wirken aus dem Erdinneren. Bei der Alpenentstehung wurde ozeanische Lithosphäre zwischen europäischen und adriatischen Krustenbereichen verbraucht. Die anschließende Konvergenz führte zu Faltungen und Überschiebungen und verdickte die Kruste. Hebung und Abtragung wirken gleichzeitig und formen das heutige Relief.",
+      "Exogene Prozesse setzen an der Oberfläche an: Wasser, Eis und Schwerkraft verwittern, transportieren und lagern ab. Gletscher formen breite Trogtäler. Flüsse können sich später in den Talboden einschneiden. Gesteinsart und Klüftung beeinflussen, wie schnell Hänge verwittern."
+    ],
+    "workedExample": "In einem alpinen Querschnitt liegen gefaltete Sedimentgesteine hoch über einem heutigen Trogtal. Die Faltung belegt tektonische Verformung. Die U-Form des Tals weist im Zusammenspiel mit Moränen auf frühere Gletschererosion hin.",
+    "takeaway": "Das Relief eines Hochgebirges entsteht durch das Zusammenwirken von Hebung und Abtragung.",
+    "sourceIds": [
+      "plates",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Welche Beobachtung stützt die Deutung einer tektonischen Überschiebung?",
+      "answer": "Gesteinspakete sind entlang einer flachen Störung übereinander geschoben.",
+      "wrong": [
+        "Ein Fluss bildet Mäander im Talboden.",
+        "Feiner Schutt wird am Fuß eines Hangs abgelagert."
+      ],
+      "explanation": "Überschiebungen entstehen durch Krustenverkürzung."
+    },
+    "transferCheck": {
+      "question": "Welche Kombination stützt frühere Gletschererosion in einem Alpental?",
+      "answer": "Breiter Trogtalquerschnitt und Moränenreste.",
+      "wrong": [
+        "Nur ein einzelner aktueller Regentag.",
+        "Allein die Höhe des nächstgelegenen Gipfels."
+      ],
+      "explanation": "Talform und Ablagerungen geben unabhängige Hinweise auf Vergletscherung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Endogen",
+        "Exogen",
+        "Beide über Zeit"
+      ],
+      "entries": [
+        {
+          "text": "Falten und Überschiebungen bei Krustenverkürzung",
+          "target": 0,
+          "feedback": "Sie entstehen durch Tektonik."
+        },
+        {
+          "text": "Gletschereis schleift Untergrund ab und transportiert Material.",
+          "target": 1,
+          "feedback": "Eis gestaltet die Oberfläche."
+        },
+        {
+          "text": "Ein Gebirge wird gehoben, obwohl Flüsse und Hänge Material abtragen.",
+          "target": 2,
+          "feedback": "Beide Prozesse können gleichzeitig wirken."
+        }
+      ],
+      "conclusion": "Das Relief eines Hochgebirges entsteht durch das Zusammenwirken von Hebung und Abtragung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne hintereinander Kollision, Krustenverdickung und ein später vom Gletscher geformtes Tal.",
+        "hints": [
+          "Beschrifte Pfeile für Konvergenz.",
+          "Kennzeichne den exogenen Schritt."
+        ],
+        "model": "Konvergierende Krustenbereiche werden zusammengeschoben und verdickt. Hebung schafft Relief. Gletscher tragen Material ab und verbreitern eingetiefte Täler.",
+        "criteria": [
+          "Konvergenz",
+          "Hebung",
+          "Gletschererosion"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Karte zeigt ein tiefes Flusstal in einem gehobenen Gebirge. Prüfe, ob die Tiefe allein die heutige Hebungsrate belegt.",
+        "hints": [
+          "Unterscheide Form und Geschwindigkeit.",
+          "Welche Prozesse können die Taleintiefung verstärken?"
+        ],
+        "model": "Ein tiefes Tal zeigt langen oder intensiven Abtrag. Wasserführung, Gestein und frühere Vergletscherung können die Form mitbestimmen. Heutige Hebungsraten brauchen unabhängige Messungen wie wiederholte geodätische Daten.",
+        "criteria": [
+          "Reliefform von Rate unterschieden",
+          "exogene Einflüsse",
+          "passender Beleg"
+        ]
+      }
+    },
+    "diagram": [
+      "Kollision",
+      "Hebung",
+      "Abtragung"
+    ],
+    "review": "Wiederholung aus Geographie 7: Plattentektonik."
+  },
+  {
+    "id": "alpen-gefahren",
+    "lb": 6,
+    "title": "Alpine Massenbewegungen und Anpassung",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Steinschlag, Felssturz, Rutschung und Mure unterscheiden sich nach Material und Bewegung. Eine Mure ist ein rasch fließendes Wasser-Gesteins-Gemisch. Starkregen oder Schmelzwasser können lockeres Material mobilisieren. Bei einer Rutschung bewegt sich ein Hangkörper auf einer Gleitfläche. Das Risiko hängt zusätzlich davon ab, wer oder was auf dem Weg liegt.",
+      "Rückzug von Gletschern legt Schutt und steile Flanken frei. Taut Permafrost in geklüftetem Fels, kann dessen Stabilität abnehmen. Der Zusammenhang ist standortabhängig. Schutzmaßnahmen reichen von Auffangnetzen und Sperren über Monitoring bis zu Bauverboten, Routenumlegung und Sperrung bei kritischen Bedingungen."
+    ],
+    "workedExample": "Ein Dorf unter einem Wildbach schützt bestehende Gebäude mit einem Geschieberückhalt und hält einen potenziell überströmten Korridor frei. Ein Warnplan regelt Sperren und Ausweichwege. Jede Maßnahme hat Grenzen, etwa wenn Bauwerke überlastet werden.",
+    "takeaway": "Schutz kann den Prozess bremsen, die Exposition senken oder die Reaktionszeit verbessern.",
+    "sourceIds": [
+      "landslide",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet eine Mure?",
+      "answer": "Ein rasch talwärts fließendes Gemisch aus Wasser und Feststoffen.",
+      "wrong": [
+        "Ein ausschließlich trockener Felsblock im freien Fall.",
+        "Eine langsame Krustenbewegung entlang einer Plattengrenze."
+      ],
+      "explanation": "Wasser mobilisiert und transportiert eine hohe Feststofffracht."
+    },
+    "transferCheck": {
+      "question": "Wann verringert eine Trassenverlegung Murenrisiko direkt?",
+      "answer": "Wenn Menschen und Infrastruktur aus der möglichen Prozessbahn genommen werden.",
+      "wrong": [
+        "Wenn die Trasse lediglich parallel zur Prozessbahn verschoben wird und in deren Auslaufbereich bleibt.",
+        "Wenn die verlegte Trasse denselben Kegel tiefer quert."
+      ],
+      "explanation": "Exposition sinkt nur, wenn der neue Standort außerhalb des betrachteten Gefahrenbereichs liegt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Auslöser",
+        "Prozess",
+        "Risikominderung"
+      ],
+      "entries": [
+        {
+          "text": "Starkregen sättigt lockeres Hangmaterial.",
+          "target": 0,
+          "feedback": "Das kann Material mobilisieren."
+        },
+        {
+          "text": "Ein Wasser-Gesteins-Gemisch fließt durch die Rinne.",
+          "target": 1,
+          "feedback": "Das ist die Bewegung einer Mure."
+        },
+        {
+          "text": "Ein Schutzkorridor bleibt frei von Bebauung.",
+          "target": 2,
+          "feedback": "Weniger Werte liegen in der Prozessbahn."
+        }
+      ],
+      "conclusion": "Schutz kann den Prozess bremsen, die Exposition senken oder die Reaktionszeit verbessern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre eine mögliche Wirkung von Gletscherrückzug auf eine Berghütte unterhalb einer steilen Flanke.",
+        "hints": [
+          "Was kann der Gletscher freigeben?",
+          "Wo verläuft der Weg zur Hütte?"
+        ],
+        "model": "Freigelegte steile Flanken und Schutt können instabil sein. Ob die Hütte gefährdet ist, hängt von Sturz- oder Abflussbahnen und Schutz ab.",
+        "criteria": [
+          "freigelegtes Material",
+          "Prozessbahn",
+          "Exposition"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile ein Auffangnetz und eine Wegverlegung für einen stark besuchten Wanderweg unter instabilem Fels.",
+        "hints": [
+          "Welche Maßnahme verändert die Prozessbahn?",
+          "Welches Risiko bleibt?"
+        ],
+        "model": "Ein geeignetes Netz kann einzelne Blöcke zurückhalten, ist aber für bestimmte Energien ausgelegt. Eine Verlegung außerhalb der potenziellen Sturzbahn senkt Exposition, wenn der neue Weg nicht andere Gefahren quert.",
+        "criteria": [
+          "technische Wirkung",
+          "Wegverlegung",
+          "Grenzen"
+        ]
+      }
+    },
+    "diagram": [
+      "Hangbedingungen",
+      "Prozessbahn",
+      "Schutz"
+    ],
+    "lab": "hangrisiko"
+  },
+  {
+    "id": "alpen-nutzung",
+    "lb": 6,
+    "title": "Transit, Tourismus und Schutz in den Alpen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Transit und Tourismus schaffen Zugang, Arbeit und Einkommen. Enge Täler bündeln Straße, Schiene, Siedlungen und Erholungsräume. Verkehr verursacht lokal Lärm und Schadstoffe. Touristische Bauten verändern Flächen und Lebensräume. Erschließung kann den Druck von einem Ort nehmen und zugleich an einen anderen Ort verlagern.",
+      "Mit dem Rückgang der Schneesicherheit ändern sich touristische Angebote. Beschneiung braucht Wasser, Energie und geeignete Temperaturen. Ein nachhaltiges Konzept prüft regionale Anreise, saisonale Belastungen, Schutzgebiete und Alternativen für Einkommen. Folgen des Gletscherrückzugs treffen unter anderem Touren, Trink- und Brauchwasser sowie die Sicherheit von Infrastruktur."
+    ],
+    "workedExample": "Eine Alpenregion vergleicht die Erweiterung einer Piste in empfindlichem Gelände mit einem ganzjährigen Angebot entlang bestehender Wege und Bahnanschlüsse. Sie bewertet Flächenbedarf, Wasserverbrauch, Einkommen und Belastung der Anwohnenden und passt Besucherlenkung nach Beobachtungen an.",
+    "takeaway": "Beurteile alpine Projekte nach Standort, langfristiger Klimatauglichkeit und Folgen für die verschiedenen Betroffenen.",
+    "sourceIds": [
+      "ipcc",
+      "alp"
+    ],
+    "quiz": {
+      "question": "Warum kann ein Straßentunnel die Verkehrsbelastung eines Orts senken, ohne das Verkehrsproblem der Region aufzulösen?",
+      "answer": "Er kann Belastung räumlich verlagern, während Verkehrsmenge und Emissionen bleiben.",
+      "wrong": [
+        "Er verhindert, dass die Verkehrsmenge auf der Zufahrtsstrecke wächst.",
+        "Er verringert auch sämtliche Verkehrsbelastung an den Portalen."
+      ],
+      "explanation": "Räumliche Nebenwirkungen müssen mitbewertet werden."
+    },
+    "transferCheck": {
+      "question": "Was begrenzt künstliche Beschneiung bei wärmeren Wintern?",
+      "answer": "Geeignete Kältefenster sowie verfügbarer Wasser- und Energieeinsatz.",
+      "wrong": [
+        "Nur der Umfang der vorhandenen Wasserleitungen.",
+        "Lediglich die Anzahl der vorhandenen Schneekanonen."
+      ],
+      "explanation": "Technischer Schnee braucht physische Voraussetzungen und Ressourcen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Ökologie",
+        "Ökonomie",
+        "Soziales"
+      ],
+      "entries": [
+        {
+          "text": "Eine neue Piste zerschneidet einen Lebensraum.",
+          "target": 0,
+          "feedback": "Der Eingriff verändert die Landschaftsstruktur."
+        },
+        {
+          "text": "Ganzjährige Angebote verteilen Einnahmen über mehrere Monate.",
+          "target": 1,
+          "feedback": "Das kann eine einseitige Saisonabhängigkeit mindern."
+        },
+        {
+          "text": "Ein Bahnangebot verbessert die Anreise für Personen ohne Auto.",
+          "target": 2,
+          "feedback": "Erreichbarkeit und Belastung der Anwohnenden sind soziale Kriterien."
+        }
+      ],
+      "conclusion": "Beurteile alpine Projekte nach Standort, langfristiger Klimatauglichkeit und Folgen für die verschiedenen Betroffenen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere zwei Prüfkriterien für ein neues Ferienprojekt im Gebirge und begründe sie.",
+        "hints": [
+          "Wähle verschiedene Perspektiven.",
+          "Denke über die erste Saison hinaus."
+        ],
+        "model": "Flächenverbrauch und Störung von Arten zeigen ökologische Wirkungen. Saisonübergreifende Arbeitsplätze zeigen, ob Einkommen langfristig und breiter verteilt entstehen können.",
+        "criteria": [
+          "ökologisches Kriterium",
+          "wirtschaftliches oder soziales Kriterium",
+          "beide begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Entscheide zwischen Pistenbau und der Aufwertung vorhandener Wege bei abnehmender Schneesicherheit. Nenne auch einen Zielkonflikt.",
+        "hints": [
+          "Berücksichtige Klimaanpassung.",
+          "Beziehe Besucherlenkung ein."
+        ],
+        "model": "Ich würde bestehende Wege mit Bahnanschluss und Ruhezonen verbinden. Das nutzt Infrastruktur und verringert Schneeabhängigkeit. Mehrere Saisons können aber mehr Störungen in sensiblen Zeiten bringen, weshalb ich Bereiche für Brut- und Ruhezeiten sperren würde.",
+        "criteria": [
+          "begründete Wahl",
+          "Zielkonflikt",
+          "Schutzmaßnahme"
+        ]
+      }
+    },
+    "diagram": [
+      "Nutzungsdruck",
+      "Raumwirkung",
+      "Abwägung"
+    ]
+  }
+]

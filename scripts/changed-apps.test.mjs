@@ -186,6 +186,24 @@ test("CI finds every package that Pages publishes", () => {
   );
 });
 
+test("the Pages app loop stays inside its run block", () => {
+  // A merge once left `for app in …` at column 0. That ends the YAML block
+  // scalar, GitHub rejects the workflow and every Pages run fails in 0 s.
+  const lines = readFileSync(join(root, ".github/workflows/pages.yml"), "utf8").split("\n");
+  const run = lines.findIndex((line) => /^\s+- name: Build site$/.test(line)) + 1;
+  assert.match(lines[run], /^ +run: \|$/);
+  const indent = lines[run].match(/^ */)[0].length + 2;
+  const loop = lines.findIndex((line) => /for app in .+; do$/.test(line));
+  assert.ok(loop > run, "the Build site step contains the app loop");
+  for (const line of lines.slice(run + 1, loop + 1)) {
+    if (line.trim() === "") continue;
+    assert.ok(
+      line.startsWith(" ".repeat(indent)),
+      `indented by at least ${indent} spaces: ${line.slice(0, 40)}`,
+    );
+  }
+});
+
 test("package CI configuration only refers to current packages and scripts", () => {
   const found = new Set(discoverApps(root));
   for (const [

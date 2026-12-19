@@ -1,0 +1,550 @@
+[
+	{
+		"id": "e11-city-profile",
+		"stage": "world-cities",
+		"title": "Read a world city in layers",
+		"skill": "Eine Weltstadt wie New York räumlich, wirtschaftlich, kulturell und sozial als geschichtetes System untersuchen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Eine Weltstadt bündelt Finanzströme, Migration, Kulturproduktion, Infrastruktur und Politik. Sie ist mehr als Skyline oder Einwohnerzahl. Wirtschaftlicher Erfolg bedeutet nicht automatisch sozial gleichmäßigen Zugang.",
+			"Ein tragfähiges Profil kombiniert Lage und Verkehr, Wirtschaft und Arbeit, Kultur und Identität, Wohnen und Ungleichheit. Eine Karte, Kennzahl oder Quelle vereinfacht immer für einen Zweck; mehrere Ebenen verhindern eine falsche Gesamtwahrheit."
+		],
+		"material": "A subway map of New York highlights connections, a property map highlights value and a language map highlights diversity. None is false. Each selects one aspect, so a city profile combines rather than ranks them.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why can one map not explain a world city?",
+			"answer": "A map selects one spatial variable and hides others.",
+			"wrong": [
+				"Cities have no geographical structure.",
+				"Maps are always fictional."
+			],
+			"explanation": "Jede Karte reduziert nach Zweck; ein Profil braucht mehrere Ebenen."
+		},
+		"takeaway": "Weltstadt = Netzwerk aus Raum, Wirtschaft, Kultur, Migration, Infrastruktur und Politik. Karten kombinieren, nicht eine Kennzahl verabsolutieren.",
+		"practice": [
+			{
+				"prompt": "A subway map emphasises ___.",
+				"answers": [
+					"connections"
+				],
+				"feedback": "Eine Netzkarte zeigt Erreichbarkeit."
+			},
+			{
+				"prompt": "A property map emphasises economic ___.",
+				"answers": [
+					"value"
+				],
+				"feedback": "Wertkarten zeigen räumliche Unterschiede."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build a four-layer profile and assign one source to each layer.",
+				"model": "Space: map; economy: employment or rent source; culture: arts and migration source; access: transport and housing source. The guiding question is who can use the city.",
+				"criteria": [
+					"Vier Ebenen wie Raum, Wirtschaft, Kultur und Zugang sind sinnvoll ausgewählt.",
+					"Jede Ebene erhält eine passende Karten- oder Quellenart.",
+					"Eine übergreifende Frage verbindet die Ebenen zum Stadtprofil."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a comparison without current statistics.",
+				"model": "Compare official planning aims, a transport-access map and a resident account. Avoid invented percentages or rankings.",
+				"criteria": [
+					"Erfolg und strukturelles Problem einer Stadt werden ausgewogen verglichen.",
+					"Die geplanten Quellen ersetzen erfundene aktuelle Zahlen oder Rankings.",
+					"Die gewählte Stadt und die verbindende Leitfrage bleiben klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Verkehr, Wert oder Kultur?",
+				"pieces": [
+					{
+						"id": "network",
+						"label": "Network map",
+						"note": "Das Netz zeigt Verbindungen und Erreichbarkeit."
+					},
+					{
+						"id": "value",
+						"label": "Property value",
+						"note": "Wertekarten zeigen wirtschaftliche räumliche Unterschiede."
+					},
+					{
+						"id": "culture",
+						"label": "Language and culture",
+						"note": "Kulturelle Karten zeigen Migration und Vielfalt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "network",
+					"label": "Who can reach work and services?",
+					"explanation": "Das Netz zeigt Verbindungen und Erreichbarkeit."
+				},
+				{
+					"answer": "value",
+					"label": "Where is economic power concentrated?",
+					"explanation": "Wertekarten zeigen wirtschaftliche räumliche Unterschiede."
+				},
+				{
+					"answer": "culture",
+					"label": "Which city image appears through migration?",
+					"explanation": "Kulturelle Karten zeigen Migration und Vielfalt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-urban-development",
+		"stage": "world-cities",
+		"title": "How cities change",
+		"skill": "Stadtentwicklung anhand von Nutzung, Verdichtung, Gentrification, Infrastruktur und Beteiligung analysieren.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Regeneration kann eine verlassene Fläche erneuern. Gentrification bezeichnet eine Dynamik, in der Aufwertung und steigende Kosten Verdrängungsdruck erzeugen können. Entwicklung verändert Zugang zu Wohnen, Arbeit, Bildung und öffentlichem Raum.",
+			"Planung braucht Kriterien über Gewinner und Verlierer, Beteiligung, langfristige Kosten und Umwelt. Ein schöner oder teurer Bezirk ist nicht automatisch gerecht, daher zählen sowohl Investition als auch Recht auf Verbleib."
+		],
+		"material": "A former warehouse becomes a design school. Foot traffic increases, while a nearby rent notice becomes unaffordable. The council offers options: protect homes, preserve the building or add public space. Good development depends on criteria and policy.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does gentrification describe?",
+			"answer": "Investment and rising costs can create displacement pressure.",
+			"wrong": [
+				"Any renovation without social effects.",
+				"The disappearance of private property."
+			],
+			"explanation": "Aufwertung kann steigende Kosten und Verdrängung erzeugen."
+		},
+		"takeaway": "Erneuerung nach Nutzung, Kosten, Zugang und Beteiligung beurteilen. Gentrification = Aufwertung + mögliche Verdrängungswirkung.",
+		"practice": [
+			{
+				"prompt": "Rising costs create displacement ___.",
+				"answers": [
+					"pressure"
+				],
+				"feedback": "Aufwertung kann Verdrängungsdruck erhöhen."
+			},
+			{
+				"prompt": "Planning should include public ___.",
+				"answers": [
+					"participation"
+				],
+				"feedback": "Beteiligung macht lokale Interessen sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Evaluate the design school by benefit, risk and participation.",
+				"model": "Benefit: education and activity. Risk: rent increase. Participation: residents should shape protections before growth continues.",
+				"criteria": [
+					"Der Bildungs- und Nutzwert des Projekts wird konkret benannt.",
+					"Steigende Miete oder Verdrängungsdruck wird als Risiko bewertet.",
+					"Beteiligung und ein Kriterium machen die Abwägung nachvollziehbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a planning compromise for affected groups.",
+				"model": "Preserve affordable units, restore the school and reserve public space. Add resident participation and a funding plan.",
+				"criteria": [
+					"Mindestens zwei betroffene Gruppen oder Interessen werden berücksichtigt.",
+					"Der Kompromiss enthält konkrete Schutz-, Zugangs- oder Finanzierungsbedingungen.",
+					"Der Interessenkonflikt wird transparent abgewogen statt aufgelöst behauptet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Nutzen, Verdrängung oder Beteiligung?",
+				"pieces": [
+					{
+						"id": "benefit",
+						"label": "New use",
+						"note": "Neue Nutzung schafft Bildung und Aktivität."
+					},
+					{
+						"id": "risk",
+						"label": "Rising rent",
+						"note": "Aufwertung kann Bewohner ausschließen."
+					},
+					{
+						"id": "voice",
+						"label": "Participation",
+						"note": "Beteiligte verändern Planung, wenn Mitsprache real ist."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "risk",
+					"label": "A rent notice rises sharply.",
+					"explanation": "Aufwertung kann Bewohner ausschließen."
+				},
+				{
+					"answer": "voice",
+					"label": "Residents enter the consultation early.",
+					"explanation": "Beteiligte verändern Planung, wenn Mitsprache real ist."
+				},
+				{
+					"answer": "benefit",
+					"label": "An empty warehouse becomes a school.",
+					"explanation": "Neue Nutzung schafft Bildung und Aktivität."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-city-economy-culture",
+		"stage": "world-cities",
+		"title": "Money and culture in a world city",
+		"skill": "Wirtschaftliche Vernetzung, Arbeit und Kulturproduktion einer Weltstadt untersuchen, ohne Kultur auf Tourismus zu reduzieren.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Weltstädte bündeln Unternehmen, Medien, Wissenschaft und Kreativwirtschaft. Diese Funktionen schaffen Arbeit und international sichtbare Kultur, sind aber ungleich verteilt. Ein Theater braucht Stars ebenso wie Technik, Reinigung und unsichtbare Logistik.",
+			"Kultur entsteht auch in Nachbarschaften, Migrant communities, Musik, Sprache und Straßenraum. Analyse von Wertschöpfung muss daher Einkommen, Zugang, bezahlte und unbezahlte Arbeit sowie kulturelle Zugehörigkeit gemeinsam betrachten."
+		],
+		"material": "A film premiere attracts attention. Behind it are costume makers, stage crews, cleaners and catering staff. A nearby group runs a music workshop at low cost. Both shape culture, yet economic accounts record them differently.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a broad cultural analysis?",
+			"answer": "It includes institutions, neighbourhood practice, labour and audience access.",
+			"wrong": [
+				"It counts only famous premieres.",
+				"It treats every area as identical."
+			],
+			"explanation": "Kulturproduktion umfasst Institution, lokale Praxis, Arbeit und Zugang."
+		},
+		"takeaway": "Sichtbare Institutionen, unsichtbare Arbeit, lokale communities und Zugang zusammendenken. Wert ist mehr als Umsatz oder Aufmerksamkeit.",
+		"practice": [
+			{
+				"prompt": "Cultural events need unseen ___ labour.",
+				"answers": [
+					"technical"
+				],
+				"feedback": "Hinter der Bühne arbeitet technisches Personal."
+			},
+			{
+				"prompt": "Local music can create cultural ___.",
+				"answers": [
+					"belonging"
+				],
+				"feedback": "Praxis schafft Zugehörigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Draw a cultural production chain for a premiere.",
+				"model": "Funding and preparation lead to stage and service work, performance, attention and audience access; visible stars and less visible labour are connected.",
+				"criteria": [
+					"Mindestens vier Glieder verbinden Finanzierung, Produktion, Ereignis und Publikum.",
+					"Unsichtbare technische oder dienstleistende Arbeit gehört zur Kette.",
+					"Der öffentliche Zugang wird als Teil kultureller Wertschöpfung berücksichtigt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare a major venue with a neighbourhood workshop.",
+				"model": "The venue attracts investment and visitors; the workshop builds local skill and trust. Use scale and inclusion as criteria, not money alone.",
+				"criteria": [
+					"Wirtschaftliche Reichweite der Institution und lokale soziale Wirkung des Workshops sind getrennt.",
+					"Ein Vergleichskriterium macht unterschiedliche Maßstäbe benennbar.",
+					"Die beiden Kulturorte werden nicht als gegenseitiger Ersatz behandelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Institution, Arbeit oder Zugang?",
+				"pieces": [
+					{
+						"id": "institution",
+						"label": "Major venue",
+						"note": "Institutionen bündeln Aufmerksamkeit und Ressourcen."
+					},
+					{
+						"id": "labour",
+						"label": "Backstage work",
+						"note": "Technische und dienstliche Arbeit ermöglicht das Ereignis."
+					},
+					{
+						"id": "community",
+						"label": "Neighbourhood workshop",
+						"note": "Lokale Praxis schafft Beteiligung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "community",
+					"label": "Who can create culture without a ticket?",
+					"explanation": "Lokale Praxis schafft Beteiligung."
+				},
+				{
+					"answer": "institution",
+					"label": "A premiere attracts media and funding.",
+					"explanation": "Institutionen bündeln Aufmerksamkeit und Ressourcen."
+				},
+				{
+					"answer": "labour",
+					"label": "Who carries, builds and cleans?",
+					"explanation": "Technische und dienstliche Arbeit ermöglicht das Ereignis."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-transport-security",
+		"stage": "world-cities",
+		"title": "Mobility, safety and public space",
+		"skill": "Verkehr, Sicherheit, Mobilität und öffentliche Räume nach Zugang, Zweck und Gerechtigkeit bewerten.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Mobilität ist nicht nur Tempo. Ein Netz ist brauchbar, wenn Menschen Ziele erreichen, sich orientieren, bezahlen und sich barrierefrei bewegen können. Sicherheitsmaßnahmen können Schutz erhöhen, aber auch Ausschluss oder Überwachung erzeugen.",
+			"Analyse fragt für welche Personen, Zeiten und Reisen eine Maßnahme gilt. Hellere Beleuchtung allein sichert keinen Zugang; barrierefreie Route, Bedienung, Datenschutz und Vertrauen gehören zur Wirkung."
+		],
+		"material": "A station closes one entrance at night for security. Travel is still possible, but people with limited mobility need a longer route. Cameras record the hall. Review measures incidents, journey time and complaints separately.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which transport review question is most useful?",
+			"answer": "Who gains access and who faces a new barrier?",
+			"wrong": [
+				"Is the camera visible?",
+				"Is one passenger satisfied?"
+			],
+			"explanation": "Gerechte Bewertung untersucht Nutzen und Belastung verschiedener Nutzender."
+		},
+		"takeaway": "Mobilität = Erreichbarkeit, Kosten, Barrierefreiheit und Sicherheit. Maßnahme, Ziel und unbeabsichtigte Wirkung trennen.",
+		"practice": [
+			{
+				"prompt": "A route is useful only if people can ___ it.",
+				"answers": [
+					"access"
+				],
+				"feedback": "Access verbindet Erreichbarkeit und Nutzbarkeit."
+			},
+			{
+				"prompt": "A security tool can create a privacy ___.",
+				"answers": [
+					"risk"
+				],
+				"feedback": "Kontrolle kann Datenschutzrisiken erzeugen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Evaluate the closure by safety goal, access and missing evidence.",
+				"model": "Goal: protect a low-use entrance. Effect: longer route. Evidence needed: incident pattern, barrier-free route and passenger groups.",
+				"criteria": [
+					"Das konkrete Sicherheitsziel der Schließung ist benannt.",
+					"Die neue Zugangsbarriere wird für unterschiedliche Nutzende erklärt.",
+					"Fehlende Evidenz zu Vorfällen, barrierefreier Route oder Beschwerden ist konkret benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a safer late station without losing access.",
+				"model": "Keep a barrier-free route open, use staff visibility and clear signs, limit camera retention and test whether incidents fall without more exclusion.",
+				"criteria": [
+					"Sicherheitsmaßnahme und offener barrierefreier Zugang sind gleichzeitig geplant.",
+					"Datenschutz erhält eine erkennbare Begrenzung.",
+					"Zwei überprüfbare Wirkungskriterien prüfen Ausschluss und Sicherheitsverbesserung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Erreichbarkeit, Sicherheit oder Nebenwirkung?",
+				"pieces": [
+					{
+						"id": "access",
+						"label": "Access",
+						"note": "Zugang schließt Kosten, Zeit und Barrierefreiheit ein."
+					},
+					{
+						"id": "safety",
+						"label": "Safety aim",
+						"note": "Eine Maßnahme soll ein konkretes Risiko bearbeiten."
+					},
+					{
+						"id": "effect",
+						"label": "Side effect",
+						"note": "Sicherheit kann Zugang oder Privatsphäre verkleinern."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "access",
+					"label": "Can a wheelchair user use the route?",
+					"explanation": "Zugang schließt Kosten, Zeit und Barrierefreiheit ein."
+				},
+				{
+					"answer": "safety",
+					"label": "What exact risk should it reduce?",
+					"explanation": "Eine Maßnahme soll ein konkretes Risiko bearbeiten."
+				},
+				{
+					"answer": "effect",
+					"label": "The open route becomes longer.",
+					"explanation": "Sicherheit kann Zugang oder Privatsphäre verkleinern."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-city-inequality",
+		"stage": "world-cities",
+		"title": "Who can live in the city?",
+		"skill": "Soziale Gegensätze mit Wohnraum, Einkommen, Migration, Dienstleistungen und Perspektivwechsel analysieren.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Ungleichheit wird räumlich sichtbar: Wohnen, Schulen, Parks, Verkehr und Umweltbelastung verteilen sich unterschiedlich. Einkommen allein erklärt wenig; Verhältnis von Wohnkosten, Zeit und Dienstleistungen zur Verfügung zeigt Zugang besser.",
+			"Zahlen brauchen Erfahrung, Anekdoten brauchen Struktur. Karte, Budget, Planungstext und Bewohnerperspektive zeigen verschiedene Dimensionen. Eine faire Analyse nennt Begünstigte, Begrenzungen und individuelle Handlungsspielräume."
+		],
+		"material": "A household budget includes rent, transport and food. The area has jobs and a park, but the walk to affordable housing is long. A policy claims improvement; a resident says the improvement now costs access.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What strengthens inequality analysis?",
+			"answer": "Compare access, costs and beneficiaries across sources.",
+			"wrong": [
+				"Use one luxury flat as proof for every household.",
+				"Ignore who benefits."
+			],
+			"explanation": "Mehrdimensionale Quellen zeigen Verteilung statt Einzelfall."
+		},
+		"takeaway": "Soziale Gegensätze räumlich und mehrdimensional lesen. Wohnen, Einkommen, Mobilität, Dienste und Umwelt mit Perspektivwechsel koppeln.",
+		"practice": [
+			{
+				"prompt": "A budget compares income with ___.",
+				"answers": [
+					"rent"
+				],
+				"feedback": "Das Verhältnis zeigt finanzielle Erschwinglichkeit."
+			},
+			{
+				"prompt": "A park is useful when residents can ___ it.",
+				"answers": [
+					"reach"
+				],
+				"feedback": "Erreichbarkeit macht öffentlichen Raum nutzbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Plan four sources for a renewed district.",
+				"model": "Official plan for aim, household budget for affordability, access map for services and resident account for experience. Compare the named beneficiary.",
+				"criteria": [
+					"Offizielle Planung, Budget, Zugangskarte und Bewohnerperspektive erhalten getrennte Rollen.",
+					"Die in jeder Quelle benannten Begünstigten werden verglichen.",
+					"Jede Aussageart erhält eine Begrenzung gegenüber den anderen Quellen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Comment on a district described as improved but expensive.",
+				"model": "Investment may add buildings and space, but it is incomplete if residents cannot remain. Judge with affordable homes, transport and participation.",
+				"criteria": [
+					"Sichtbare Aufwertung und die Gefahr von Ausschluss werden zusammen beurteilt.",
+					"Mindestens zwei Zugangskriterien wie Wohnen, Verkehr oder Beteiligung sind benannt.",
+					"Der Kommentar unterscheidet Struktur und individuelle Erfahrung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kosten, Zugang oder Erfahrung?",
+				"pieces": [
+					{
+						"id": "cost",
+						"label": "Household cost",
+						"note": "Wohn- und Mobilitätskosten zeigen finanziellen Zugang."
+					},
+					{
+						"id": "access",
+						"label": "Access map",
+						"note": "Karten zeigen Verteilung von Park, Arbeit und Verkehr."
+					},
+					{
+						"id": "voice",
+						"label": "Resident perspective",
+						"note": "Erfahrung zeigt Wirkung, ersetzt aber keine Strukturdaten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "access",
+					"label": "Can a household reach services?",
+					"explanation": "Karten zeigen Verteilung von Park, Arbeit und Verkehr."
+				},
+				{
+					"answer": "voice",
+					"label": "The area improved, but I had to leave.",
+					"explanation": "Erfahrung zeigt Wirkung, ersetzt aber keine Strukturdaten."
+				},
+				{
+					"answer": "cost",
+					"label": "Income and rent pressure",
+					"explanation": "Wohn- und Mobilitätskosten zeigen finanziellen Zugang."
+				}
+			]
+		}
+	}
+]

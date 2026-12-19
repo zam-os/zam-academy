@@ -1,0 +1,229 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/geschichte",
+  "checked": "2026-12-07",
+  "curriculum_sha256": "203cc88e69673c6e1816834d3af8c2c61bf3d584b227407a3c43ce94b1743d98",
+  "note": "Ein Fachlehrplan gilt für alle Ausbildungsrichtungen der Fachoberschule. Lernbereich 1 hat keine eigenen Stunden; der Lehrplan integriert die Methodenkompetenzen in alle anderen Lernbereiche.",
+  "areas": [
+    {
+      "lb": 1,
+      "hours": null
+    },
+    {
+      "lb": 2,
+      "hours": 8
+    },
+    {
+      "lb": 3,
+      "hours": 14
+    },
+    {
+      "lb": 4,
+      "hours": 20
+    },
+    {
+      "lb": 5,
+      "hours": 14
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "erschließen strukturiert anspruchsvollere Textquellen, bewerten dabei die Darstellung der zugrunde liegenden historischen Ereignisse kritisch, um dadurch historische Prozesse reflektiert zu erfassen.",
+      "lessons": [
+        "textquellen-erschliessen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion übt Quelle und Darstellung, die drei Arbeitsschritte äußere Merkmale, Inhalt und Einordnung an Wilsons 14 Punkten und die kritische Bewertung durch Vergleich mit späteren Befunden. Weitere Lektionen wenden das Vorgehen auf Reden, Verträge und Zeitzeugnisse an."
+    },
+    {
+      "lb": 1,
+      "competence": "nutzen ihre Kenntnisse der Analyse von visuellen Quellen (z. B. Bilder, Fotografien, Schaubilder, Statistiken und Wahlplakate), um diese zielgerichtet in den historischen Kontext einzuordnen.",
+      "lessons": [
+        "bilder-plakate-statistiken"
+      ],
+      "status": "supported",
+      "evidence": "Die App beschreibt Fotos, das CDU-Wahlplakat von 1953 und Statistiken in Worten, übt Beschreiben, Entstehung und Deutung und prüft Achsen, Zeitraum und Datenherkunft. Die Analyse der Originalbilder gehört in den Unterricht; die App verlinkt die Fundstellen."
+    },
+    {
+      "lb": 1,
+      "competence": "analysieren und interpretieren historische und aktuelle Karikaturen, um diese in Bezug zu entsprechenden Ereignissen, Personen und Prozessen zu setzen und zu hinterfragen.",
+      "lessons": [
+        "karikaturen-deuten"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt die vier Schritte Beschreiben, Einordnen, Entschlüsseln und Hinterfragen an der beschriebenen Kubakrisen-Karikatur von Leslie Illingworth und an einer DDR-Karikatur. Die Zeichnungen selbst werden nicht abgebildet, sondern im Unterricht im Original analysiert."
+    },
+    {
+      "lb": 1,
+      "competence": "analysieren zielgerichtet Geschichtskarten, um z. B. zentrale Probleme der deutschen und europäischen Geschichte in einer schlüssigen Argumentation zu erörtern.",
+      "lessons": [
+        "geschichtskarten-lesen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion unterscheidet historische Karte und Geschichtskarte, übt Titel, Legende und Ausschnitt und begründet mit einer Bündniskarte von 1955 die deutsche Teilung als Problem der europäischen Geschichte; das Zweispaltenbild stellt die Legende dar."
+    },
+    {
+      "lb": 1,
+      "competence": "wenden ihre Kenntnisse der Analyse von Ton- und Filmdokumenten historischer Ereignisse an, um deren Aussage, Perspektive und Intention zu beurteilen.",
+      "lessons": [
+        "film-und-tondokumente"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt die getrennte Prüfung von Bild, Ton, Kommentar und Schnitt an der Schabowski-Pressekonferenz und einer DDR-Wochenschau und ordnet die Ereigniskette des 9. November. Die Aufnahmen selbst sehen die Lernenden über die verlinkten Archive oder im Unterricht."
+    },
+    {
+      "lb": 1,
+      "competence": "erkennen die Bedeutung der historischen Fachsprache und verwenden diese sicher.",
+      "lessons": [
+        "fachsprache-recherche",
+        "textquellen-erschliessen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trennt analytische Fachbegriffe von Quellensprache wie „Republikflucht“ oder „antifaschistischer Schutzwall“ und vergleicht „Wende“ und „Friedliche Revolution“. Das Glossar mit über 50 Begriffen und Daten verweist auf die Lektionen."
+    },
+    {
+      "lb": 1,
+      "competence": "recherchieren selbständig in Medien (z. B. Fachliteratur, Lexika, Internet) nach Informationen zu historischen Fragestellungen, um komplexe historische Prozesse zu erfassen und zu bewerten.",
+      "lessons": [
+        "fachsprache-recherche"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt Leitfrage, Suchbegriffe, verlässliche Angebote, Quellenprüfung und Dokumentation am Beispiel der Treuhand. Die selbständige Recherche in Fachliteratur, Lexika und Internet geschieht außerhalb der App."
+    },
+    {
+      "lb": 2,
+      "competence": "leiten aus regionalgeschichtlichen Quellen ihrer Lebenswelt historische Fragen ab, um Zeitdifferenz reflektiert wahrzunehmen.",
+      "lessons": [
+        "regionalgeschichte-fragen"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion leitet am Beispiel Regensburgs und der bayerischen Flüchtlingsgemeinden historische Fragen aus regionalen Spuren ab und übt Zeitdifferenz. Die Arbeit mit den Quellen der eigenen Lebenswelt geschieht im Unterricht oder vor Ort; die Transferaufgabe leitet dazu an."
+    },
+    {
+      "lb": 2,
+      "competence": "verfügen über geeignete Strukturen, um historische Fakten und Zusammenhänge in einen Kontext einzuordnen. Sie hinterfragen Epochengrenzen als historische Konstrukte.",
+      "lessons": [
+        "epochengrenzen",
+        "regionalgeschichte-fragen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen ordnen Spuren den Epochen zu und hinterfragen Epochengrenzen (476, um 1450, 1453, 1492, 1517, das kurze 20. Jahrhundert) als Konstrukte, die je andere Entwicklungen betonen."
+    },
+    {
+      "lb": 2,
+      "competence": "beurteilen anhand aktueller Entwicklungen, Phänomene und Herausforderungen die Relevanz von Ereignissen für die Lebenswirklichkeit des Einzelnen.",
+      "lessons": [
+        "neue-epoche"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion beurteilt die im Lehrplan genannten Herausforderungen nach ihrer Wirkung auf das Leben des Einzelnen und mit den Kriterien Breite, Dauer und Tiefe des Wandels; aktuelle Daten recherchieren die Lernenden bei amtlichen Stellen."
+    },
+    {
+      "lb": 3,
+      "competence": "nutzen ihre Kenntnisse der politischen Leitideen des 20. Jahrhunderts, um die wesentlichen Entwicklungen der internationalen Politik einzuordnen.",
+      "lessons": [
+        "leitideen-usa",
+        "marxismus-sowjetsystem",
+        "bipolare-welt"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen erklären Demokratie und Wirtschaftsliberalismus der USA mit Wilsons 14 Punkten, Marxismus, Leninismus und Sowjetsystem sowie den Zerfall der Anti-Hitler-Koalition und ordnen damit die internationale Politik bis 1955 ein."
+    },
+    {
+      "lb": 3,
+      "competence": "kennen die grundlegenden Strukturen zeitgeschichtlicher Entwicklungen seit 1945, um auf dieser Basis die Grundzüge heutiger Lebenswirklichkeiten zu erkennen.",
+      "lessons": [
+        "bipolare-welt",
+        "krisen-kalter-krieg",
+        "ende-kalter-krieg"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen behandeln die bipolare Weltordnung, die Krisen und Kriege des Kalten Kriegs und die demokratischen Reformbewegungen bis zum Ende des Ostblocks 1991 als Grundlage heutiger Lebenswirklichkeiten."
+    },
+    {
+      "lb": 3,
+      "competence": "erkennen Strategien diplomatischen Handelns (z. B. Containment-Politik, Entspannungspolitik) und bewerten deren Wirksamkeit, um Chancen und Grenzen internationaler Politik in ihrer Gegenwart zu verstehen.",
+      "lessons": [
+        "leitideen-usa",
+        "krisen-kalter-krieg",
+        "entspannungspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen erklären Containment mit Truman-Doktrin und Marshallplan, bewerten seine Wirksamkeit in Korea und Vietnam und beurteilen Erfolge und Grenzen der Entspannungspolitik mit KSZE-Schlussakte und Rückschlägen."
+    },
+    {
+      "lb": 4,
+      "competence": "erwerben vertiefte Kenntnisse über verschiedene Aspekte des politischen, wirtschaftlichen, gesellschaftlichen und kulturellen Lebens, um die unterschiedlichen Lebenswirklichkeiten in den beiden deutschen Staaten vor dem Hintergrund ihres Wissens zu beurteilen.",
+      "lessons": [
+        "doppelte-staatsgruendung",
+        "marktwirtschaft-planwirtschaft",
+        "politik-bundesrepublik-ddr",
+        "alltag-gesellschaft-kultur",
+        "deutsche-frage"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Lektionen vergleichen Staatsgründung, Soziale Marktwirtschaft und Planwirtschaft, Politik, Gesellschaft, Alltag und Kultur sowie das deutsch-deutsche Verhältnis in beiden deutschen Staaten und lassen die Lebenswirklichkeiten mit Zeitzeugenperspektiven beurteilen."
+    },
+    {
+      "lb": 4,
+      "competence": "werden durch das Untersuchen von Hintergründen und Zusammenhängen in die Lage versetzt, sich mit unterschiedlichen Deutungen der historischen Entwicklungen in West und Ost auseinanderzusetzen. Dadurch reflektieren sie die damit verbundenen ideologischen und politischen Interessen.",
+      "lessons": [
+        "deutungen-west-ost",
+        "deutsche-frage"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen stellen die gegensätzlichen Deutungen des 17. Juni 1953, des Mauerbaus und der Ostpolitik gegenüber, prüfen sie an den Quellen und benennen die ideologischen und politischen Interessen dahinter."
+    },
+    {
+      "lb": 4,
+      "competence": "nutzen ihre Kenntnisse über Voraussetzungen, Ursachen und Folgen der Wiedervereinigung, um die Chancen und Herausforderungen der gesellschaftlichen Dynamik in Deutschland seit 1990 zu diskutieren.",
+      "lessons": [
+        "friedliche-revolution-einheit",
+        "deutschland-seit-1990"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen erklären Voraussetzungen, Verlauf und Verträge der Einheit 1989/90 und diskutieren Chancen und Herausforderungen seit 1990 mit Treuhand, Aufbau Ost, Abwanderung, Rechtsextremismus und dem regionalen Beispiel Mödlareuth."
+    },
+    {
+      "lb": 5,
+      "competence": "erkennen am Beispiel der Geschichte der beiden deutschen Diktaturen, wie sich Interpretationen und Narrationen historischer Vorgänge im Laufe der Zeit verändern, und bauen dadurch ein reflektiertes Geschichtsbewusstsein auf.",
+      "lessons": [
+        "ns-aufarbeitung-bundesrepublik",
+        "ns-erinnerung-ddr",
+        "ddr-aufarbeitung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen zeigen die Phasen der Auseinandersetzung mit dem Nationalsozialismus in der Bundesrepublik, den verordneten Antifaschismus der DDR und die Aufarbeitung der SED-Diktatur und machen den Wandel der Deutungen sichtbar."
+    },
+    {
+      "lb": 5,
+      "competence": "analysieren zentrale Geschichtsdiskurse über die jüngere Vergangenheit unter kognitiven, politischen und ästhetischen Gesichtspunkten, um kritisch mit eigenen und fremden historischen Sinnbildungen umzugehen.",
+      "lessons": [
+        "erinnerung-gegenwart",
+        "diskurs-und-demokratie",
+        "ddr-aufarbeitung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen analysieren Erinnerungsformen, den Historikerstreit, die Debatte um die Wehrmachtsausstellung und die Ostalgie-Debatte nach Funktion, politischer Absicht und Darstellungsform."
+    },
+    {
+      "lb": 5,
+      "competence": "stellen den Zusammenhang zwischen einer diskursiven Auseinandersetzung mit der Geschichte und der Entwicklung einer freiheitlichen und demokratischen Gesellschaft her, um deren Wert für die politische Kultur und das eigene Leben zu erkennen.",
+      "lessons": [
+        "diskurs-und-demokratie",
+        "erinnerung-gegenwart"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen vergleichen verordnete und diskursive Geschichte und verbinden die offene, belegte Auseinandersetzung mit der Menschenwürde des Grundgesetzes und dem Wert für die politische Kultur."
+    },
+    {
+      "lb": 5,
+      "competence": "beurteilen revisionistische Thesen kritisch unter den Aspekten der Perspektivität, Plausibilität und Triftigkeit, um ihnen im Alltag argumentativ begegnen zu können.",
+      "lessons": [
+        "revisionismus-pruefen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion prüft die Autobahn- und die Präventivkriegsthese mit Perspektivität, Plausibilität und Triftigkeit und nennt die Strafbarkeit der Holocaustleugnung nach § 130 StGB; die Transferaufgabe übt eine sachliche Antwort im Alltag."
+    }
+  ]
+}

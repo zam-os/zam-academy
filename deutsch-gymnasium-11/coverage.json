@@ -1,0 +1,569 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/deutsch",
+	"checked": "2026-12-06",
+	"curriculum_sha256": "a57b1ce1415d1980e583d1c4ef11e836ca323daed740b12b74b53a9c9d8a66fe",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Sprechen und Zuhören",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Lesen – mit Texten und weiteren Medien umgehen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Schreiben",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+			"hours": null
+		}
+	],
+	"neighbours": [
+		{
+			"grade": 10,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/deutsch",
+			"file": "tests/fixtures/zam-deutsch10-lehrplan.html.gz",
+			"sha256": "35b8c6ca8be867194547600a920f16d447b03c9256d68aecc5e4294a61582c26"
+		},
+		{
+			"grade": 12,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer",
+			"file": "tests/fixtures/zam-deutsch12-lehrplan.html.gz",
+			"sha256": "40f6a1b3b18bf3d030481c58efec7920a86b6425cb5944dad0ca2e2fce7a77f0"
+		}
+	],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"position": 1,
+			"competence": "hören in Gesprächen, auch zu komplexeren Themen, aufmerksam zu, um Aussage, Intention und ggf. Argumentation zu erfassen und Wertschätzung auszudrücken. Sie geben differenziert Rückmeldung und bewerten eigenes Gesprächsverhalten unter Berücksichtigung der Anforderungen eines demokratischen Diskurses.",
+			"lessons": [
+				"d11-zuhoeren-diskurs"
+			],
+			"status": "supported",
+			"evidence": "The lesson separates statement, intention and argument in a discussion contribution and models appreciative, differentiated feedback and a democratic self-check. Live listening and feedback in real conversations stay in class."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"position": 2,
+			"competence": "erfassen thematische Zusammenhänge, sprachliche Gestaltung und Aussageabsicht gesprochener literarischer und pragmatischer Texte. Sie erläutern und erörtern wesentliche, das Textverständnis vertiefende Aspekte.",
+			"lessons": [
+				"d11-hoertext-vertiefen"
+			],
+			"status": "supported",
+			"evidence": "The package ships no recordings: a partner reads the text aloud before it is shown. Tasks trace thematic links, linguistic framing and authorial intention; listening to longer authentic recordings stays in class."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"position": 1,
+			"competence": "tragen bzw. lesen Texte sinn- und formgerecht vor und verdeutlichen so deren Inhalt und Aussageabsicht. Sie nutzen Möglichkeiten des interpretierenden Vortrags für das Erschließen von literarischen Texten.",
+			"lessons": [
+				"d11-vortragen-interpretierend"
+			],
+			"status": "supported",
+			"evidence": "Learners mark caesuras, stresses and pauses in Gryphius' alexandrines and Goethe's free rhythms so that reading aloud supports interpretation. Oral recitation itself takes place in class."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"position": 2,
+			"competence": "sprechen, referieren und präsentieren adressaten- und themengerecht, indem sie z. B. ihre Beiträge eigenständig und schlüssig strukturieren, inhaltlich nachvollziehbar und prägnant informieren und einen differenzierten (Fach-)Wortschatz verwenden.",
+			"lessons": [
+				"d11-referieren-struktur"
+			],
+			"status": "supported",
+			"evidence": "The lesson structures a presentation for the Wissenschaftswoche with concise explanations and subject-specific terminology. Free oral delivery before classmates takes place in class."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"position": 3,
+			"competence": "unterstützen ihre Beiträge mit kontextangemessenen, funktional ausgewählten Materialien und analogen sowie digitalen Medien und nutzen Visualisierungen zielgerichtet.",
+			"lessons": [
+				"d11-medien-visualisieren"
+			],
+			"status": "supported",
+			"evidence": "Learners select functional materials, digital or analogue media and targeted visualisations to support a talk rather than overloading slides. Presenting with live media happens in class."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"position": 4,
+			"competence": "verwenden rhetorische Mittel sicher und setzen stimmliche und nonverbale Mittel gezielt ein.",
+			"lessons": [
+				"d11-rhetorik-wirkung"
+			],
+			"status": "supported",
+			"evidence": "Anaphora, antithesis, climax and rhetorical questions are used deliberately and aligned with voice, eye contact and posture. Live vocal and nonverbal delivery is practised in class."
+		},
+		{
+			"id": "1.3.1",
+			"lb": 1,
+			"section": "1.3",
+			"position": 1,
+			"competence": "analysieren, auch mithilfe eines Kommunikationsmodells, eigenes und fremdes Gesprächsverhalten, auch im digitalen Raum, im Hinblick auf gelingende bzw. misslingende Kommunikation. Hierzu werten sie ggf. aktuelle öffentliche Diskurse aus. Sie nutzen ihre Erkenntnisse zur Bewältigung von Kommunikationssituationen, beachten Gebote kommunikativer Fairness und thematisieren Strategien unfairer Kommunikation.",
+			"lessons": [
+				"d11-kommunikationsmodell-digital",
+				"d11-unfaire-diskursstrategien"
+			],
+			"status": "implemented",
+			"evidence": "The first lesson applies a communication model (factual vs. relationship level) to failed digital and analogue exchanges; the second identifies ad hominem, straw man and whataboutism in public discourse and models fair replies."
+		},
+		{
+			"id": "1.3.2",
+			"lb": 1,
+			"section": "1.3",
+			"position": 2,
+			"competence": "handeln in unterschiedlichen Gesprächssituationen verbal und nonverbal überlegt und gewandt. Sie identifizieren zentrale Problemstellungen, geben kriterienorientiert Rückmeldung und stellen eigene Überlegungen, Meinungen und Standpunkte differenziert und schlüssig dar. Die Schülerinnen und Schüler gehen dabei auf Gegenargumente ein und kommunizieren situativ angemessen. Sie planen und moderieren Diskussionen und ggf. Debatten, auch zu aktuellen gesellschaftspolitischen Themen, weitgehend selbständig und agieren dabei situations-, partner- und sachgerecht auf der Basis demokratischer Diskursregeln.",
+			"lessons": [
+				"d11-diskussion-debatte-moderieren"
+			],
+			"status": "supported",
+			"evidence": "The lesson identifies core issues, models criteria-based feedback, integrates counterarguments and plans moderation of a socio-political debate. Leading live discussions and debates stays in class."
+		},
+		{
+			"id": "1.4.1",
+			"lb": 1,
+			"section": "1.4",
+			"position": 1,
+			"competence": "nutzen die Möglichkeiten szenischer Interpretationen für das vertiefte Verständnis eines literarischen Werkes. Sie setzen dabei auch Medien ein.",
+			"lessons": [
+				"d11-szenisch-interpretieren"
+			],
+			"status": "supported",
+			"evidence": "Freeze frame, role biography and inner monologue are applied to a scene from Schiller's Kabale und Liebe with media options. Acting out the scenic interpretation stays in class."
+		},
+		{
+			"id": "2.1.1",
+			"lb": 2,
+			"section": "2.1",
+			"position": 1,
+			"competence": "erweitern ihr Repertoire an Texten und Themen durch schulische und außerschulische Lektüre, auch in unterschiedlichen medialen Erscheinungsformen (Medienverbund).",
+			"lessons": [
+				"d11-lektuere-medienverbund"
+			],
+			"status": "supported",
+			"evidence": "Learners design a balanced reading plan across classical, contemporary and non-fiction works using media tie-ins (book, stage, audio, film). Out-of-class reading itself stays outside the app."
+		},
+		{
+			"id": "2.1.2",
+			"lb": 2,
+			"section": "2.1",
+			"position": 2,
+			"competence": "entwickeln und überprüfen im Leseprozess Verstehensentwürfe und Deutungshypothesen zu anspruchsvollen pragmatischen bzw. literarischen Texten, reflektieren Mehrdeutigkeit und überwinden Verständnisprobleme u. a. durch das Heranziehen von Kontextwissen, indem sie z. B. geschichtliche, gesellschaftliche, biografische und poetologische Hintergründe berücksichtigen und epochentypische oder geistesgeschichtliche Zusammenhänge herausarbeiten.",
+			"lessons": [
+				"d11-deutungshypothese-kontext"
+			],
+			"status": "implemented",
+			"evidence": "Learners formulate and test interpretive hypotheses on Gryphius' Abend (1650), reflect on ambiguity and resolve comprehension gaps using historical, biographical and poetological context."
+		},
+		{
+			"id": "2.1.3",
+			"lb": 2,
+			"section": "2.1",
+			"position": 3,
+			"competence": "entscheiden über die dem jeweiligen Text, der Leseabsicht und der jeweiligen analogen bzw. digitalen Präsentationsform angemessene Lesestrategie. Sie prüfen die Relevanz eines Textes für eine Fragestellung; sie lesen untersuchend-kritisch (analytisches Lesen) zur systematischen Erarbeitung und Diskussion zentraler Aussagen in komplexen Texten und wenden bei analogen und digitalen Texten die Grundlagen der Quellenkritik an. Die Schülerinnen und Schüler dokumentieren ihr Verständnis längerer Texte oder themenspezifischer Materialien in unterschiedlichen Formen wie Exzerpten oder Strukturskizzen, auch digital.",
+			"lessons": [
+				"d11-analytisches-lesen-quellenkritik"
+			],
+			"status": "implemented",
+			"evidence": "The lesson selects reading strategies by purpose, evaluates source relevance and credibility using source-criticism criteria and documents key claims in structured excerpts for the Wissenschaftswoche."
+		},
+		{
+			"id": "2.2.1",
+			"lb": 2,
+			"section": "2.2",
+			"position": 1,
+			"competence": "rezipieren literarische Texte der Gegenwart und anderer Zeiten (17. und 18. Jahrhundert), Gesellschaften, Kulturen oder Milieus, ggf. auch aus dem Bereich der Weltliteratur, und erfahren dadurch Alterität in vielfältiger Gestalt; sie lernen Literatur als Spiegel und Diskussionsraum menschlicher Erfahrungen, poetologischer Konzepte sowie gesellschaftlicher, historischer, politischer und geistesgeschichtlicher Zustände und Umbrüche kennen.",
+			"lessons": [
+				"d11-literatur-alteritaet"
+			],
+			"status": "implemented",
+			"evidence": "Using Lessing's Emilia Galotti (Act 1, Scene 1), learners experience historical alterity (absolutism, estate boundaries) and reflect on literature as a mirror and forum for human experience."
+		},
+		{
+			"id": "2.2.2",
+			"lb": 2,
+			"section": "2.2",
+			"position": 2,
+			"competence": "erweitern ihr kulturhistorisches Orientierungswissen, indem sie sich mit Texten und Werken des 17. und 18. Jahrhunderts auseinandersetzen und diese mit aktuellen Texten und Diskursen und ggf. mit Werken anderer Künste und Kulturräume in Beziehung setzen; sie diskutieren dabei am Beispiel von Barock, Aufklärung und Sturm und Drang den konstrukthaften Charakter von Epocheneinteilungen und setzen sich ggf. mit der Frage nach der Kanonisierung von Literatur auseinander.",
+			"lessons": [
+				"d11-barock-vanitas",
+				"d11-aufklaerung-emilia",
+				"d11-sturm-und-drang-genie",
+				"d11-epochen-konstrukt-kanon"
+			],
+			"status": "implemented",
+			"evidence": "Four lessons examine Baroque vanitas/antithesis (Gryphius), Enlightenment critique of absolutist power (Lessing), Sturm und Drang subjectivity and genius (Goethe), and the constructed nature of epoch labels and literary canons."
+		},
+		{
+			"id": "2.2.3",
+			"lb": 2,
+			"section": "2.2",
+			"position": 3,
+			"competence": "interpretieren literarische Texte, indem sie deren Inhalt, Aufbau und Gestaltung in ihrem Zusammenwirken erschließen und ggf. gesellschaftliche, poetologische, philosophische, biografische oder auch historische bzw. epochenspezifische Hintergründe einbeziehen. Sie untersuchen und vergleichen die Gestaltung zentraler Themen und Motive in unterschiedlichen Zeiten und Kulturkreisen. Die Schülerinnen und Schüler untersuchen in epischen Texten die Ausgestaltung der Handlung und der erzählten Welt, der Figuren- und Raumkonzeption sowie der Darstellungsweise; sie untersuchen in dramatischen Texten bzw. (ggf. filmisch repräsentierten) Inszenierungen die gattungsspezifische Ausrichtung der Texte auf ihre Bühnenrealisierung hin, indem sie besonders auf die Sprechsituation sowie die Strukturierung und Präsentation von Raum und Zeit eingehen; sie untersuchen in lyrischen Texten das Zusammenwirken von Inhalt und Form sowie den Umgang mit der Bildlichkeit und mit Vers- und Gedichtformen.",
+			"lessons": [
+				"d11-epik-werther",
+				"d11-drama-buehne-raum-zeit",
+				"d11-lyrik-form-bildlichkeit",
+				"d11-motivvergleich-zeiten"
+			],
+			"status": "implemented",
+			"evidence": "Four lessons analyse narrative perspective and space in Werther, stage directions and dialogue in Kabale und Liebe, poetic form and imagery across Gryphius and Goethe, and motif comparisons across eras."
+		},
+		{
+			"id": "2.2.4",
+			"lb": 2,
+			"section": "2.2",
+			"position": 4,
+			"competence": "arbeiten gestaltend, gehen produktiv mit Sprache und Literatur um und vertiefen so ihr Textverständnis. Sie setzen dabei auch Medien ein.",
+			"lessons": [
+				"d11-gestaltend-produktiv"
+			],
+			"status": "supported",
+			"evidence": "Learners draft productive transformations (role letter, inner monologue, stage concept) grounded in textual evidence from Emilia Galotti. Extended creative media projects stay in class."
+		},
+		{
+			"id": "2.2.5",
+			"lb": 2,
+			"section": "2.2",
+			"position": 5,
+			"competence": "lesen eine Ganzschrift aus der Zeit der Aufklärung bzw. des Sturm und Drang und rezipieren eine Graphic Novel oder einen Film.",
+			"lessons": [
+				"d11-aufklaerung-emilia",
+				"d11-epik-werther",
+				"d11-ganzschrift-medien"
+			],
+			"status": "supported",
+			"evidence": "The package prepares reading of a complete Enlightenment or Sturm und Drang work and models comparing a scene with a film or graphic novel; reading the full book and watching a complete film stay outside the app."
+		},
+		{
+			"id": "2.3.1",
+			"lb": 2,
+			"section": "2.3",
+			"position": 1,
+			"competence": "werten pragmatische Texte unterschiedlicher medialer Form zielgerichtet, kritisch und differenziert aus, um die Ergebnisse für den eigenen Erkenntnisprozess und für die Produktion eigener Texte zu nutzen; sie erweitern so ihre Diskursfähigkeit.",
+			"lessons": [
+				"d11-sachtext-auswerten"
+			],
+			"status": "implemented",
+			"evidence": "Learners critically extract and synthesise factual positions from pragmatic texts across different media to inform their own inquiry and text production."
+		},
+		{
+			"id": "2.3.2",
+			"lb": 2,
+			"section": "2.3",
+			"position": 2,
+			"competence": "analysieren und reflektieren fundiert die inhaltliche, argumentative und sprachlich-stilistische Qualität von Texten unter Berücksichtigung von Textsorte, medialer Form, Kontext bzw. Verfasserintention.",
+			"lessons": [
+				"d11-sachtext-qualitaet"
+			],
+			"status": "implemented",
+			"evidence": "Learners evaluate content, argumentative strength, stylistic register, genre conventions and authorial intention in a demanding pragmatic commentary."
+		},
+		{
+			"id": "2.3.3",
+			"lb": 2,
+			"section": "2.3",
+			"position": 3,
+			"competence": "prüfen Geltungsansprüche sowie Deutungsmuster und kontextuelle Einbettungen (z. B. Narrative, Framing) pragmatischer Texte und beurteilen deren mögliche Wirkungsabsichten; sie berücksichtigen dabei vor allem die mediale Umgebung. Die Schülerinnen und Schüler vergleichen kriteriengeleitet themengleiche Texte, ggf. auch aus einer interkulturellen Perspektive, setzen sich im Anschluss daran mit zentralen Aspekten kritisch auseinander und entwickeln so einen eigenen Standpunkt auf der Grundlage reflektierter Werthaltungen.",
+			"lessons": [
+				"d11-narrative-framing-vergleich"
+			],
+			"status": "implemented",
+			"evidence": "Learners test validity claims, narratives and framing in two thematically paired texts from different perspectives and articulate a reasoned personal stance."
+		},
+		{
+			"id": "2.4.1",
+			"lb": 2,
+			"section": "2.4",
+			"position": 1,
+			"competence": "nutzen unterschiedliche Medien reflektiert und kritisch, um sich zu informieren und sich eine Meinung zu bilden.",
+			"lessons": [
+				"d11-medien-meinungsbildung"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare information channels, evaluate editorial standards versus algorithmic feeds and verify claims before forming an opinion."
+		},
+		{
+			"id": "2.4.2",
+			"lb": 2,
+			"section": "2.4",
+			"position": 2,
+			"competence": "analysieren und interpretieren Filme oder Filmsequenzen; sie entwickeln und überprüfen Verstehensentwürfe bzw. Deutungshypothesen. Sie verorten Filme im Kontext gesellschaftlicher Diskurse und erkennen deren Rolle als Spiegel und Diskussionsraum menschlicher Erfahrungen. Sie analysieren ggf. Hörtexte oder grafische Literatur als eigenständige Kunstwerke und beurteilen deren ästhetische Qualität.",
+			"lessons": [
+				"d11-film-graphic-novel"
+			],
+			"status": "supported",
+			"evidence": "An interactive three-frame storyboard models shot sizes, perspective, sound and montage hypotheses for film and graphic literature; watching full films and analysing real audio artworks stay in class."
+		},
+		{
+			"id": "3.1.1",
+			"lb": 3,
+			"section": "3.1",
+			"position": 1,
+			"competence": "wenden die Grundformen schriftlicher Darstellung (Erzählen, Informieren und Argumentieren) sicher und selbständig in den durch die Schreibsituation geforderten Texten an, auch kombiniert.",
+			"lessons": [
+				"d11-grundformen-kombinieren"
+			],
+			"status": "implemented",
+			"evidence": "Learners distinguish narrating, informing and arguing as basic text functions and combine them intentionally in essays and commentaries."
+		},
+		{
+			"id": "3.1.2",
+			"lb": 3,
+			"section": "3.1",
+			"position": 2,
+			"competence": "verfassen kohärente Texte, indem sie klare inhaltlich-semantische sowie gedanklich-logische Zusammenhänge herstellen und verschiedene sprachliche Mittel der Textkohäsion einsetzen; die Schülerinnen und Schüler stellen komplexe Sachverhalte und Positionen präzise dar, indem sie reichhaltigen Wortschatz, angemessene Fachsprache, variable Syntax und geeignete sprachliche Register verwenden. Sie gestalten ihre Texte gezielt, indem sie geeignete sprachlich-stilistische Mittel einsetzen.",
+			"lessons": [
+				"d11-kohaerenz-register"
+			],
+			"status": "implemented",
+			"evidence": "Learners tighten logical and semantic cohesion, vary complex sentence structures and adapt formal register and stylistic choices to complex topics."
+		},
+		{
+			"id": "3.1.3",
+			"lb": 3,
+			"section": "3.1",
+			"position": 3,
+			"competence": "verfassen eigenständig strukturierte Mitschriften, z. B. von Diskussionen oder Präsentationen.",
+			"lessons": [
+				"d11-mitschrift-struktur"
+			],
+			"status": "supported",
+			"evidence": "The lesson models structured two-column notes separating thesis, evidence and open questions for talks and debates; live note-taking during class presentations stays in class."
+		},
+		{
+			"id": "3.1.4",
+			"lb": 3,
+			"section": "3.1",
+			"position": 4,
+			"competence": "werten für die Produktion ihrer Texte Materialien aus, z. B. indem sie Exzerpte anfertigen, Textbelege und Zitate auswählen und inhaltlich zielführend sowie sprachlich und formal richtig in eigenen Texten verwenden; sie weisen Quellen korrekt nach.",
+			"lessons": [
+				"d11-exzerpt-zitate-quellen"
+			],
+			"status": "implemented",
+			"evidence": "Learners turn source passages into targeted excerpts, integrate direct and indirect quotations grammatically and document references accurately."
+		},
+		{
+			"id": "3.1.5",
+			"lb": 3,
+			"section": "3.1",
+			"position": 5,
+			"competence": "setzen Textverarbeitungs- und Präsentationsprogramme sicher ein, z. B. beim Verfassen und Überarbeiten von Texten, ggf. auch im Rahmen des kollaborativen Schreibens.",
+			"lessons": [
+				"d11-digital-kollaborativ"
+			],
+			"status": "supported",
+			"evidence": "The lesson models style templates, change tracking, comments and slide structure for word-processing and presentation tools. Actual software operation and collaborative editing stay outside the app."
+		},
+		{
+			"id": "3.2.1",
+			"lb": 3,
+			"section": "3.2",
+			"position": 1,
+			"competence": "konzipieren ihre Texte adressatengerecht. Sie nutzen reflektiert analoge bzw. digitale Planungs- und Ordnungssysteme, um ihre Texte dem jeweiligen Schreibauftrag angemessen zu strukturieren. Sie bilden die Struktur ihrer Texte ab, indem sie formale Gliederungssysteme verwenden (z. B. numerische oder alphanumerische Gliederung).",
+			"lessons": [
+				"d11-planen-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "Learners plan audience-oriented texts and convert ideas into formal numeric and alphanumeric outlines with logical hierarchy."
+		},
+		{
+			"id": "3.2.2",
+			"lb": 3,
+			"section": "3.2",
+			"position": 2,
+			"competence": "wählen geeignete thematische Entfaltungen und setzen sie entsprechend der jeweiligen Schreibsituation reflektiert und textsortengerecht ein (z. B. das Verknüpfen von Informieren, Argumentieren und Erzählen beim kommentierenden und essayistischen Schreiben oder das Verknüpfen von Informieren und Argumentieren beim Interpretieren).",
+			"lessons": [
+				"d11-thematische-entfaltung"
+			],
+			"status": "implemented",
+			"evidence": "Learners select and combine thematic developments (expository, argumentative, narrative) to match genres such as essay, commentary and interpretation."
+		},
+		{
+			"id": "3.2.3",
+			"lb": 3,
+			"section": "3.2",
+			"position": 3,
+			"competence": "verfassen für verschiedene Schreibanlässe informierende Texte (auch zu aktuellen Themen), indem sie auf eigene Kenntnisse sowie auf unterschiedliche, auch selbst recherchierte Materialien zurückgreifen, Begriffe definieren und Sachverhalte erklären.",
+			"lessons": [
+				"d11-informieren-definieren"
+			],
+			"status": "implemented",
+			"evidence": "Learners synthesise materials into informative explanations, define terms via genus proximum and differentia specifica and explain mechanisms clearly."
+		},
+		{
+			"id": "3.2.4",
+			"lb": 3,
+			"section": "3.2",
+			"position": 4,
+			"competence": "analysieren anspruchsvolle pragmatische Texte, indem sie über Inhalt, Struktur, wesentliche argumentative und sprachlich-stilistische Gestaltungsmittel informieren, wobei sie Überlegungen zu einzelnen Aspekten sowie zu deren Zusammenwirken, zum Adressatenbezug und zur Intention argumentativ erläutern, auch in Auswahl und mit Hilfestellungen.",
+			"lessons": [
+				"d11-sachtextanalyse-schreiben"
+			],
+			"status": "implemented",
+			"evidence": "Learners write structured analyses of pragmatic texts linking content, line of argument, linguistic devices, audience orientation and authorial intention."
+		},
+		{
+			"id": "3.2.5",
+			"lb": 3,
+			"section": "3.2",
+			"position": 5,
+			"competence": "interpretieren literarische Texte, indem sie über Inhalt, Aufbau und wesentliche sprachlich-stilistische sowie gattungsspezifische Gestaltungsmittel informieren, eine Deutungshypothese formulieren und diese begründen, wobei sie Überlegungen zu einzelnen Aspekten sowie zu deren Zusammenwirken argumentativ erläutern, auch in Auswahl und mit Hilfestellungen. Sie beziehen ggf. Kontextwissen ein.",
+			"lessons": [
+				"d11-literatur-interpretieren"
+			],
+			"status": "implemented",
+			"evidence": "Learners write literary interpretations with a substantiated interpretive hypothesis, connecting form, genre devices and 17th/18th-century context."
+		},
+		{
+			"id": "3.2.6",
+			"lb": 3,
+			"section": "3.2",
+			"position": 6,
+			"competence": "verfassen argumentierende Texte, indem sie sich textbezogen oder materialgestützt mit komplexeren Themen (z. B. zu gesellschaftspolitischen Fragestellungen) in erörternden, kommentierenden oder essayistischen Formen differenziert auseinandersetzen. Sie strukturieren ihre Texte linear, antithetisch oder aspektorientiert, verknüpfen ihre Argumente schlüssig und variieren sinnvoll die Verwendung verschiedener Argumentationstypen. Sie berücksichtigen dabei deren Stichhaltigkeit und Plausibilität, vermeiden Pauschalurteile und Verallgemeinerungen, gehen auf Gegenargumente ein, nehmen Einräumungen vor und formulieren abwägend Schlussfolgerungen.",
+			"lessons": [
+				"d11-eroertern-material-essay"
+			],
+			"status": "implemented",
+			"evidence": "Learners compose material-based argumentative texts (Erörterung, commentary, essay) using varied argument types, concessions, counterarguments and a balanced conclusion without sweeping generalisations."
+		},
+		{
+			"id": "3.3.1",
+			"lb": 3,
+			"section": "3.3",
+			"position": 1,
+			"competence": "beurteilen, überarbeiten und gestalten eigene und fremde Texte selbständig – ggf. auch kollaborativ, z. B. in digitalen Kontexten –, achten besonders auf den inhaltlich-semantischen und gedanklich-logischen Zusammenhang (z. B. im Hinblick auf Kohärenz und Kohäsion) sowie die sprachliche Korrektheit und Präzision der Darstellung.",
+			"lessons": [
+				"d11-ueberarbeiten-kohaerenz"
+			],
+			"status": "implemented",
+			"evidence": "Learners diagnose and revise coherence, cohesion, precision and formal correctness in their own and peers' drafts."
+		},
+		{
+			"id": "3.3.2",
+			"lb": 3,
+			"section": "3.3",
+			"position": 2,
+			"competence": "nutzen beim Überarbeiten von Texten eine Auswahl von (auch digitalen) Methoden; sie überarbeiten Texte, auch im Team, und reflektieren Überarbeitungsprozesse mit Blick auf die Verbesserung ihrer Schreibprodukte.",
+			"lessons": [
+				"d11-ueberarbeiten-team"
+			],
+			"status": "supported",
+			"evidence": "The lesson provides structured peer-revision methods (Textlupe, criteria grid) and reflection prompts; real collaborative team revision and discussion happen in class."
+		},
+		{
+			"id": "4.1.1",
+			"lb": 4,
+			"section": "4.1",
+			"position": 1,
+			"competence": "untersuchen und reflektieren ausgewählte Entwicklungstendenzen der deutschen Gegenwartssprache, z. B. im Zusammenhang mit Sprachvarietäten, Mustern des Sprachwandels, auch unter dem Einfluss digitaler Medien, und vertiefen so ihr Sprachbewusstsein.",
+			"lessons": [
+				"d11-gegenwartssprache-varietaeten"
+			],
+			"status": "implemented",
+			"evidence": "Learners examine tendencies of contemporary German, language varieties and language change under the influence of digital communication descriptively."
+		},
+		{
+			"id": "4.1.2",
+			"lb": 4,
+			"section": "4.1",
+			"position": 2,
+			"competence": "analysieren unter Berücksichtigung kommunikationstheoretischer Erkenntnisse, auch mit Blick auf aktuelle Entwicklungen, unfaire, persuasive und manipulative Mechanismen in öffentlichen Bereichen (z. B. Filterblasen, Fake News) und bewerten diese.",
+			"lessons": [
+				"d11-manipulation-filterblasen"
+			],
+			"status": "implemented",
+			"evidence": "Learners analyse persuasive and manipulative mechanisms in public spheres such as filter bubbles and fake news using communication theory and evaluate their impact."
+		},
+		{
+			"id": "4.1.3",
+			"lb": 4,
+			"section": "4.1",
+			"position": 3,
+			"competence": "untersuchen und reflektieren die Beschaffenheit und Strukturierung von Texten in unterschiedlichen Medien und wenden ihre Erkenntnisse für die eigene Textproduktion an.",
+			"lessons": [
+				"d11-texte-in-medien"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare text structure and coherence across print, hypertext and social media and transfer media-appropriate structuring to their own writing."
+		},
+		{
+			"id": "4.2.1",
+			"lb": 4,
+			"section": "4.2",
+			"position": 1,
+			"competence": "beschreiben und reflektieren Sprache als Verständigungsmittel und vertiefen so ihr Sprachwissen und Sprachbewusstsein.",
+			"lessons": [
+				"d11-sprache-verstaendigung"
+			],
+			"status": "implemented",
+			"evidence": "Learners reflect on language as a sign-based medium of understanding using Karl Bühler's Organon model (Darstellung, Ausdruck, Appell)."
+		},
+		{
+			"id": "4.2.2",
+			"lb": 4,
+			"section": "4.2",
+			"position": 2,
+			"competence": "analysieren und reflektieren syntaktische und textgrammatikalische Strukturen (komplexe Satzbaupläne; Kohäsionsmittel wie Pro-Formen, Deiktika) und ihre Funktion, um Texte zu untersuchen bzw. zu gestalten.",
+			"lessons": [
+				"d11-syntax-kohaesion-deixis"
+			],
+			"status": "implemented",
+			"evidence": "Learners analyse complex clause architectures (hypotaxis, Satzklammer, Ausklammerung) and cohesion markers (pro-forms, deixis) and apply them to revise texts."
+		},
+		{
+			"id": "4.2.3",
+			"lb": 4,
+			"section": "4.2",
+			"position": 3,
+			"competence": "reflektieren unterschiedliche Formen der Verdichtung und Abstrahierung sowie deren Funktion (z. B. Bildung von Oberbegriffen, Entwicklung von Kategorien, Nominalisierungen) und verwenden diese für lineare und nichtlineare Texte (z. B. Inhaltsverzeichnisse, Gliederungen oder Präsentationstexte).",
+			"lessons": [
+				"d11-verdichtung-abstrahierung"
+			],
+			"status": "implemented",
+			"evidence": "Learners explore condensation and abstraction (hypernyms, categories, nominalisation) and apply them cleanly in linear prose as well as outlines and slides."
+		},
+		{
+			"id": "4.2.4",
+			"lb": 4,
+			"section": "4.2",
+			"position": 4,
+			"competence": "erweitern ihren aktiven und passiven Wortschatz und ihr Ausdrucksvermögen, indem sie sich mit anspruchsvollen Texten auseinandersetzen und auf Nachschlagewerke, in analoger und digitaler Form, zurückgreifen.",
+			"lessons": [
+				"d11-wortschatz-nachschlagewerke"
+			],
+			"status": "implemented",
+			"evidence": "Learners expand active and passive vocabulary through demanding texts and targeted use of digital and print reference works such as the DWDS."
+		},
+		{
+			"id": "4.3.1",
+			"lb": 4,
+			"section": "4.3",
+			"position": 1,
+			"competence": "vertiefen ihr grammatikalisches und orthografisches Wissen, indem sie Regeln, Rechtschreibstrategien bzw. Methoden der Fehleranalyse wiederholen und individuelle orthografische Schwierigkeiten beheben. Sie wenden sprachliche Normen sicher und systematisch für die korrekte Gestaltung von Texten an und reflektieren deren Bedeutung für gelingendes Sprachhandeln in unterschiedlichen Kontexten.",
+			"lessons": [
+				"d11-rechtschreibung-normen"
+			],
+			"status": "implemented",
+			"evidence": "Learners systematise grammar and orthography rules (punctuation, capitalisation, compounding), apply error-analysis routines using the Amtliches Regelwerk and reflect on why shared norms support communication."
+		}
+	],
+	"optional_lessons": []
+}

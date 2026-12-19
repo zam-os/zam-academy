@@ -1,0 +1,1527 @@
+{
+	"curriculum": {
+		"R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/regelklasse",
+		"M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/mittlere-reife-klasse"
+	},
+	"checked": "2026-12-04",
+	"optional_lessons": [],
+	"rows": [
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "verstehen teils komplexe Äußerungen zu Themen aus der Alltagswelt Jugendlicher (z. B. Ausbildungs- und Stellenmarkt), wenn überwiegend deutlich gesprochen wird und teilweise unbekannter Wortschatz oder einige komplexe Satzstrukturen aus dem Zusammenhang erschließbar sind.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-careers-conversation",
+				"e9-health-service"
+			],
+			"status": "supported",
+			"evidence": "Fiktive R9-Redeanlässe zu Ausbildung, Stellenmarkt und Dienstleistung trainieren Kernaussage und Kontext; natürliche Aufnahmen und Umgebungsgeräusche bleiben Unterrichtsaufgabe."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erfassen, worum es in längeren verständlich artikulierten Hör- oder Hörsehtexten mit weniger vertrauter Thematik geht, auch wenn der lineare Handlungsverlauf mehrfach unterbrochen wird, der Textverlauf sich aber erahnen lässt (z. B. die inhaltliche Struktur bei Nachrichten, Biografien).",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation",
+				"e9-transform-a-story"
+			],
+			"status": "supported",
+			"evidence": "Originale Gesprächs- und Textbausteine ordnen längere Abläufe und sichtbare Strukturwechsel; authentische komplexe Aufnahmen werden zusätzlich im Unterricht geprüft."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "entnehmen themenbezogenen Hör- oder Hörsehtexten (z. B. Interviews), die in weit verbreiteten Sprachvarietäten der Standardsprache oder in der internationalen Verkehrssprache Englisch vorgetragen werden, die meisten Einzelheiten, auch wenn störende Neben- und Hintergrundgeräusche (z. B. Unterhaltungen im Hintergrund) das Verständnis teilweise erschweren.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-health-service",
+				"e9-club-disagreement"
+			],
+			"status": "supported",
+			"evidence": "Lokale Skripte mit Abschlussfragen trainieren Einzelangaben in Standardsprache; verschiedene natürliche Sprecherstimmen bleiben ergänzend zu üben."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erschließen nicht genannte Informationen, indem sie vorhandene Aussagen auch aus mehreren Textteilen zusammentragen und mit themenbezogenem oder sprachlichem Wissen verknüpfen, um einfache Schlussfolgerungen zu ziehen (z. B. Gefühle eines Sprechenden).",
+			"lessons": [
+				"e9-club-disagreement",
+				"e9-health-service",
+				"e9-transform-a-story"
+			],
+			"status": "supported",
+			"evidence": "Die Materialien liefern mehrere getrennte Hinweise für vorsichtige Folgerungen; echte Gefühlslagen und nicht geskriptete Gespräche bleiben mit Lehrkraft zu bearbeiten."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "lesen und verstehen längere persönliche und sachliche Texte (z. B. Artikel aus Jugendzeitschriften) zu weniger vertrauten Alltagsthemen (z. B. Technik, Kultur).",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-application-form-email",
+				"e9-current-interest-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Längere persönliche und sachliche Ausgangstexte zu Beruf, Service und Kultur werden mit Leitfragen und Übertragungsaufgaben bearbeitet."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erfassen beim Lesen, worum es in längeren Lesetexten (z. B. Kurzgeschichten, Nachrichten) geht, auch wenn der lineare Handlungsverlauf mehrfach unterbrochen wird und unbekannter Wortschatz nur mithilfe des Wörterbuchs erschließbar ist.",
+			"lessons": [
+				"e9-transform-a-story",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Originale Kurztexte und die mehrteilige Fundgeschichte erhalten unterbrochene Abläufe; Wörterbucharbeit und Lesestrategien werden sichtbar gemacht."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "entnehmen die meisten Einzelheiten aus längeren Lesetexten zu weniger vertrauten Themen sowie aus anspruchsvollen Alltagstexten mit teilweise weniger geläufigem Wortschatz (z. B. formelle Briefe, Vorschriften).",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-infographic-evidence",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Berufliche Formulare, Servicehinweise und eine Grafik verlangen gezieltes Auffinden konkreter Angaben in anspruchsvollen Alltagstexten."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erschließen fehlende Informationen, indem sie Aussagen aus dem gesamten Text miteinander verknüpfen und themenbezogenes Vorwissen sowie Sprachwissen nutzen, um auch anspruchsvolle Schlussfolgerungen zu ziehen (z. B. Stimmungen oder Gefühle).",
+			"lessons": [
+				"e9-transform-a-story",
+				"e9-club-disagreement"
+			],
+			"status": "implemented",
+			"evidence": "Fiktive Gespräche und Geschichten verbinden Hinweise aus mehreren Stellen; die Aufgaben verlangen eine belegte und begrenzte Schlussfolgerung."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "verständigen sich in alltäglichen und beruflichen Begegnungs- sowie Dienstleistungssituationen (z. B. Vorstellungsgespräch) und beteiligen sich an Gesprächen, in denen es um den Austausch von konkreten alltäglichen und beruflichen Informationen sowie auch abstrakter Gedanken geht (z. B. eigene Berufsvorstellungen). Dabei formulieren sie längere Aussagen und Fragen und reagieren auf solche. Bei Bedarf stellen sie verständnissichernde Fragen, um das Gespräch aufrechtzuerhalten.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-careers-conversation",
+				"e9-health-service",
+				"e9-club-disagreement"
+			],
+			"status": "supported",
+			"evidence": "Originale Gesprächs-, Bewerbungs-, Health-Service- und Konfliktpläne strukturieren längere Aussagen und Fragen; echte Interaktion wird durch Partnerarbeit ergänzt."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "berichten und erzählen von Tätigkeiten, Ereignissen und Sachverhalten aus der Alltags- und Berufswelt (z. B. Ausbildungs- oder Arbeitsplatzsituation) und beschreiben ausführlich persönliche Wünsche und Pläne. Dafür verwenden sie ein umfangreiches Repertoire, auch berufsspezifischer, Redemittel und teils komplexe Strukturen.",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation"
+			],
+			"status": "supported",
+			"evidence": "Beratungs- und Präsentationsaufgaben verlangen ausführliches Berichten und persönliche oder fiktive Pläne; Tonqualität und Spontaneität brauchen Partnerfeedback."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "geben eine Präsentation auch zu einem weniger vertrauten Thema (z. B. nachhaltiges Handeln), begründen in knapper Form ihre Meinungen und beantworten einfache Nachfragen. Sie setzen auch Medien zur Visualisierung ein und sprechen weitgehend frei. Zur Vorbereitung erstellen sie eine einfache Gliederung, indem sie sich an Mustern orientieren, und wählen geeignete Informationsquellen in Print- oder digitalen Medien selbständig aus.",
+			"lessons": [
+				"e9-current-interest-presentation",
+				"e9-infographic-evidence"
+			],
+			"status": "supported",
+			"evidence": "Mini-Vorträge werden mit Gliederung, Medienhinweis und Nachfragen vorbereitet; Quellenwahl, freie Dauerpräsentation und Lehrkraftfeedback bleiben außerhalb des App-Fortschritts."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "füllen Formulare, vor allem Bewerbungsformulare, mit berufsbezogenen Angaben aus (z. B. Berufseignung, Fähigkeiten, Praktikumserfahrungen), indem sie einzelne Wörter und isolierte Wendungen eintragen, knappe Erklärungen sowie Begründungen formulieren und ihre Erfahrungen in einfachen Sätzen beschreiben.",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Formulare werden mit knappen berufsbezogenen Angaben und begründeten Erfahrungen gefüllt; reale persönliche Daten sollen Lernende nicht eingeben."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "notieren Gedanken (note-making) zu erlebten, geplanten oder fiktiven Ereignissen und nutzen ihre Notizen beim Verfassen schriftlicher Texte (z. B. Bericht, Geschichte). Sie halten stichpunktartig relevante Informationen aus mehreren kurzen Lese-, Hör- oder Hörsehtexten fest (note-taking), um diese für die Erstellung einfacher Präsentationen zu verwenden (z. B. Kurzreferat).",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-current-interest-presentation",
+				"e9-learning-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Notizen, Gliederungen und Materialauszüge werden für eigene Texte und Kurzreferate verarbeitet; Mehrquellennotizen bleiben bewusst kompakt."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "verfassen mithilfe inhaltlicher Vorgaben Texte zu weniger vertrauten Themen und formulieren adressaten- und formgerechte persönliche und formale Schreiben (z. B. Brief, E‑Mail, Bewerbung) sowie Geschichten. Dabei nehmen sie auch verschiedene Perspektiven ein und erstellen einen sprachlich und inhaltlich zusammenhängenden Text. Sie äußern ihre Meinung und begründen diese kurz.",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-transform-a-story",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Adressatenbezogene Bewerbungs- und Perspektivtexte werden als zusammenhängende fiktive Entwürfe erstellt; freie Texte werden nicht automatisch bewertet."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "schreiben den produktiven themenbezogenen Wortschatz sowie häufig vorkommende Wörter ausreichend orthographisch korrekt. Dazu überprüfen sie ihre Schreibweise im Wörterbuch. Bei weniger geläufigem Wortschatz können noch vereinzelt Verstöße gegen die sprachliche Korrektheit auftreten, wobei die Kommunikation jedoch nicht beeinträchtigt wird.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-word-families"
+			],
+			"status": "implemented",
+			"evidence": "Dictionary-Aufgaben und Schreibkontrollen verbinden Bedeutungswahl, Wortart und Rechtschreibung; individuelle Fehlerkorrektur wird durch eigene Mustervergleiche unterstützt."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "übertragen adressatenbezogen auch zunehmend komplexe Informationen in englischer oder deutscher Sprache (z. B. zu beachtende Vorschriften) in die jeweils andere Sprache, um Hilfestellung zu geben (z. B. in einer Arztpraxis). Beim Dolmetschen ins Englische greifen sie auf thematisches Hintergrundwissen sowie Weltwissen zurück und setzen bei Bedarf auch einfache Kompensationsstrategien ein (z. B. Bitten um langsames Sprechen oder Wiederholung). Sie halten den Gesprächsfluss weitgehend selbständig aufrecht.",
+			"lessons": [
+				"e9-health-mediation"
+			],
+			"status": "supported",
+			"evidence": "Eine fiktive, beschriftete Klinikmeldung wird adressatenbezogen aus dem Deutschen ins Englische übertragen; live Dolmetschen und echtes Fachvokabular bleiben zu üben."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "fassen sinngemäß auch teils längere, jedoch überwiegend klar gegliederte englischsprachige Texte mit weitgehend bekanntem Sprachmaterial zu teilweise vertrauten dienstleistungs- und berufsspezifischen Themen auf Deutsch zusammen (z. B. Informationsmaterial zu Berufen).",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation"
+			],
+			"status": "implemented",
+			"evidence": "In e9-careers-conversation fasst Level 2 den längeren englischen Berufsinfotext mit Joels Interesse, beiden Arbeitswegen, offener Frage und nächsten Schritten sinngemäß auf Deutsch zusammen; authentische Informationsblätter können ergänzend verwendet werden."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verwenden den in vorausgegangenen Jahrgangsstufen erworbenen Wortschatz auch in neuen Zusammenhängen und nutzen einen umfangreichen themenbezogenen Wortschatz an Wörtern und festen Wendungen, um Aussagen und Texte auch zu weniger vertrauten Themen und teils komplexen konkreten Sachverhalten aus der Alltags- und Berufswelt Jugendlicher (z. B. Ausbildungs- oder Arbeitsplatzsituation, Reisen, Bücher) zu formulieren:",
+			"lessons": [
+				"e9-phrasal-verbs",
+				"e9-collocations",
+				"e9-gerund-patterns",
+				"e9-comment-adverbs"
+			],
+			"status": "implemented",
+			"evidence": "Themenbezogener Wortschatz wird in phrasal verbs, Kollokationen, Gerundmustern, Adverbien und alltagsbezogenen Anwendungssätzen neu vernetzt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere, auch kommentierende, Adverbien: (un)fortunately, however, certainly",
+			"lessons": [
+				"e9-comment-adverbs"
+			],
+			"status": "implemented",
+			"evidence": "Die Kommentaradverbien fortunately, unfortunately, however und certainly werden mit Sprecherhaltung und geeigneter Position geübt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere phrasal verbs (z. B. to count on / to rely on)",
+			"lessons": [
+				"e9-phrasal-verbs"
+			],
+			"status": "implemented",
+			"evidence": "Count on, rely on, look after und look up werden als ganze Wendungen in Team- und Bewerbungskontexten gelernt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Kollokationen (z. B. to take place, to complete a form, to take an exam)",
+			"lessons": [
+				"e9-collocations"
+			],
+			"status": "implemented",
+			"evidence": "Take place, complete a form und take an exam werden als feste Verb-Nomen-Verbindungen mit passendem Kontext geübt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Gerund: ing-Form nach bestimmten Ausdrücken (z. B. I enjoy ….)",
+			"lessons": [
+				"e9-gerund-patterns"
+			],
+			"status": "implemented",
+			"evidence": "Enjoy, interested in, talk about und look forward to steuern die ing-Form in sichtbaren Mustern und eigenen Bewerbungssätzen; die R9-Zeile bleibt auf die offiziell benannten Ausdrücke begrenzt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Konjunktionen (z. B. although)",
+			"lessons": [
+				"e9-contrast-and-modals"
+			],
+			"status": "implemented",
+			"evidence": "Although wird als Einschränkung und Gegensatz in vollständigen Satzbeziehungen erklärt und angewendet."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Modalverben: may, might",
+			"lessons": [
+				"e9-contrast-and-modals"
+			],
+			"status": "implemented",
+			"evidence": "May und might werden für offene, nicht behauptete Möglichkeiten in Berufsentscheidungen trainiert."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Passivkonstruktionen (z. B. something is called/made …)",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Lexikalische Passivwendungen aus Programm- und Bewerbungstexten werden kontextuell erschlossen; kein umfassender produktiver Passivkurs wird behauptet."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Wendungen (subjunctive mood): If I were a millionaire, …. / I wish I were a millionaire.",
+			"lessons": [
+				"e9-subjunctive-expressions"
+			],
+			"status": "implemented",
+			"evidence": "If I were und I wish I were werden als Wunsch- und Vorstellungsformeln von realen Type-I-Bedingungen getrennt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verstehen gängige grammatikalische Fachbegriffe (z. B. bei der Verwendung von Nachschlagewerken): if-clauses, past progressive.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-past-progressive",
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Wörterbuchangaben, Wortarten, if-clauses und past progressive werden mit ihren Fachbezeichnungen benannt und in Nachschlageaufgaben genutzt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben hinreichend korrekt in der Vergangenheit ablaufende Vorgänge. Sie stellen zeitliche Bezüge her zwischen Handlungen, Ereignissen und Sachverhalten in der Vergangenheit, Gegenwart und Zukunft. Dazu verknüpfen sie Zeitformen entsprechend ihren kommunikativen Absichten:",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Zeitbeziehungen werden über Bedeutung und Kontext ausgewählt statt über einzelne Signalwortlisten."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "past tense progressive",
+			"lessons": [
+				"e9-past-progressive"
+			],
+			"status": "implemented",
+			"evidence": "Past progressive wird für laufende Hintergründe und simple past für eintretende Ereignisse in einem gemeinsamen Ablaufschema geübt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple past",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Simple past markiert abgeschlossene Vergangenheitsbezüge in fiktiven Ereignisberichten."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple present",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Simple present beschreibt Gewohnheiten und feste Fakten im Zeitbeziehungsmodell."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present progressive",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Present progressive zeigt laufende oder vorübergehende Gegenwartssituationen."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present perfect simple",
+			"lessons": [
+				"e9-present-perfect"
+			],
+			"status": "implemented",
+			"evidence": "Present perfect wird mit Erfahrung, Gegenwartsbezug, for und since in Bewerbungssituationen vernetzt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "will-future",
+			"lessons": [
+				"e9-future-forms"
+			],
+			"status": "implemented",
+			"evidence": "Will-future steht für offene oder spontane Reaktionen im Zukunftskontext."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "going-to-future",
+			"lessons": [
+				"e9-future-forms"
+			],
+			"status": "implemented",
+			"evidence": "Going-to-future wird für vorhandene Pläne verwendet und vom Fahrplan im simple present getrennt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "formulieren in komplexeren Aussagen und Fragen in bejahter und verneinter Form, wo, wann und wie etwas geschieht, und beantworten Fragen dazu weitgehend korrekt:",
+			"lessons": [
+				"e9-word-order-adverbials"
+			],
+			"status": "implemented",
+			"evidence": "SVO wird als Kern der Aussage erhalten, auch wenn Zeit-, Orts- oder Artangaben ergänzt werden."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Wortstellungsregeln (SVO) mit Angaben des Ortes, der Zeit und der Art und Weise",
+			"lessons": [
+				"e9-word-order-adverbials"
+			],
+			"status": "implemented",
+			"evidence": "Angaben zu Ort, Zeit und Art und Weise sowie häufige Adverbpositionen werden in drei gegliederten Schritten geübt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "drücken aus, was möglicherweise oder wahrscheinlich in der Gegenwart oder in der Zukunft stattfinden kann, wenn bestimmte Bedingungen erfüllt werden. Dazu verwenden sie die jeweils passende Struktur ausreichend korrekt.:",
+			"lessons": [
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Reale mögliche Bedingungen werden mit if + present tense und passender Hauptsatzform erklärt."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "if-clauses Typ I, Present or Future Real Condition), z. B. If you learn, you pass the test. (present tense – present tense) If you learn, you will pass the test. (present tense – will-future) If you learn, you can pass the test. (present tense – can) If you need my help, call me. (present tense – imperative)",
+			"lessons": [
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Type I nutzt will, can und Imperativ in vollständigen real möglichen Situationen ohne Type-II-Ausweitung."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "erschließen passive Satzkonstruktionen aus dem Kontext und formulieren einfache passive Satzkonstruktionen, indem sie memorierte lexikalische Wendungen nutzen:",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Lexikalische Passivformen werden als Fokus auf Gegenstand oder Ergebnis aus dem Kontext erschlossen."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Passiv (rezeptiv)",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Der rezeptive Passivschwerpunkt wird in beobachtbaren Programm- und Formularsätzen geübt; by benennt den optionalen Handelnden."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "versprachlichen den bekannten themenbezogenen Wortschatz weitgehend korrekt und verwenden eine begrenzte Anzahl unterschiedlicher Intonationsmuster, auch in komplexeren Sätzen mit mehreren Sprechtakten, die sie flüssig und in angemessenem Tempo sprechen (z. B. When ̮I ̮saw ̮her | in ̮front ̮of ̮the ̮cinema | she ̮was ̮wearing | a ̮black | coat.). Dabei achten sie auf typische Verschleifungen bekannter Redemittel und eine geeignete Betonung.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-current-interest-presentation"
+			],
+			"status": "supported",
+			"evidence": "Originale Vorträge und kurze Phrasen geben Nachsprechmaterial; lokale Computerstimmen und Partnerlesen ersetzen weder natürliche Intonation noch Lehrkraftfeedback."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "nutzen weitere Symbole der internationalen Lautschrift, um die Aussprache unbekannter Wörter zu erschließen.",
+			"lessons": [
+				"e9-dictionary-and-sound"
+			],
+			"status": "supported",
+			"evidence": "IPA-Zeichen, Lautauswahl und Betonungsmarken werden in Mini-Wörterbucheinträgen lesbar und praktisch geprüft."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verfügen über ein grundlegendes vernetztes Orientierungswissen zu Englisch als weltweiter Verkehrssprache sowie über kulturelle, gesellschaftliche und lebensraumbezogene Grundkenntnisse zu Südafrika, Indien, Australien und Neuseeland (z. B. Umgang mit Distanz, Ausbildungswege).",
+			"lessons": [
+				"e9-global-english",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa"
+			],
+			"status": "implemented",
+			"evidence": "Global English und vier Weltregionen werden über konkrete Orte, Sprachen, Projekte und gesellschaftliche Perspektiven erschlossen."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "vergleichen kulturelle Besonderheiten sowie gängige Vorurteile der eigenen und fremden Kultur und nehmen Rücksicht auf die Befindlichkeiten und Denkweisen Englisch sprechender Gesprächspartner. Sie setzen sich aufgeschlossen und kritisch tolerant mit der Vielfalt der eigenen und fremder Kulturen auseinander (z. B. Familienstrukturen) und hinterfragen Überzeugungen und Einstellungen.",
+			"lessons": [
+				"e9-stereotypes-and-fair-distance",
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Stereotype werden an Quelle, Ort, Person und Situation geprüft; fiktive Konfliktgespräche verlangen respektvolle Rückfragen und Distanzverhandlung."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verwenden situations- und adressatengerecht Sprach- und Verhaltensmuster (z. B. Meinungen äußern), um sich in alltäglichen und berufsbezogenen Begegnungssituationen mit Englisch sprechenden Personen sprachlich und kulturell angemessen zu verhalten (z. B. Aufnahmegespräch in einer Arztpraxis). Dabei versuchen sie auch Missverständnisse und Konflikte auszuräumen.",
+			"lessons": [
+				"e9-health-service",
+				"e9-club-disagreement",
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Gesundheitliche Dienstleistung, Vereinsgespräch und globale Zusammenarbeit bieten adressatenbezogene sprachliche und kulturelle Handlungsmuster."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "nutzen inhaltliche, sprachliche und textsortenspezifische Merkmale (z. B. Handlungsaufbau, Schlüsselstellen, Textgliederung), um damit längere Texte auch mit weniger vertrauter Thematik zu erschließen. Dabei berücksichtigen sie auch weitere konstitutive Textelemente (z. B. Infografiken, Tabellen, Statistiken).",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-infographic-evidence",
+				"e9-transform-a-story"
+			],
+			"status": "implemented",
+			"evidence": "Textgliederung, Schlüsselstellen, Tabellen und ein klar begrenztes fiktives Diagramm unterstützen das Lesen längerer Texte."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "orientieren sich am Aufbau und Inhalt von Alltagstexten und einfachen fiktionalen Texten (z. B. Unfallberichte, mündliche und schriftliche Anfragen, Geschichten), reflektieren über deren textsortenspezifische und adressatenbezogene Gestaltungsmittel (z. B. Gliederung, Inhalte, Textbausteine), um eigene mündliche und schriftliche Texte zu erstellen.",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-application-form-email",
+				"e9-transform-a-story"
+			],
+			"status": "implemented",
+			"evidence": "Servicehinweise, Bewerbungstexte und eine Fundgeschichte machen Zweck, Adressat und Textbausteine sichtbar und werden für eigene Texte genutzt."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "verändern einfache Texte (z. B. kurze Geschichten) inhaltlich und sprachlich, indem sie diese fortführen oder umgestalten (z. B. durch Abschließen der Handlung, durch Darstellung einzelner Aspekte aus der Sicht einer anderen Figur), und entwickeln dabei Freude am kreativen Umgang mit Sprache.",
+			"lessons": [
+				"e9-transform-a-story"
+			],
+			"status": "implemented",
+			"evidence": "Eine Ausgangsgeschichte wird aus anderer Perspektive umgebaut und mit begründetem Ende erweitert; Fantasie bleibt an den Handlungskern gebunden."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen zweisprachige Wörterbücher, um die Aussprache, Bedeutung und Schreibweise unbekannter Wörter und Wendungen zu entnehmen. Sie überprüfen grammatikalische Strukturen anhand einfacher Lernhilfen (z. B. Grammatikanhang im Lehrwerk). Sind im Wörterbuch mehrere Bedeutungen aufgelistet, so verwenden sie zur Auswahl der richtigen die Angaben zur Wortart (z. B. fine (adj.) schön; (n) Geldstrafe; (v) zu einer Geldstrafe verurteilen) oder die zusätzlichen Angaben zum jeweiligen inhaltlichen Zusammenhang (z. B. train: 1. SPORT trainieren; 2. ausbilden; 3. (a child) erziehen; 4. (an animal) abrichten).",
+			"lessons": [
+				"e9-dictionary-and-sound"
+			],
+			"status": "implemented",
+			"evidence": "Wörterbucheinträge werden nach Aussprache, Wortart, Bedeutung und Satzkontext ausgewertet; Grammatikbegriffe bleiben in der Nachschlagehilfe sichtbar."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "strukturieren den Wortschatz nach Themenfeldern und auch nach Wortfamilien (z. B. produce, producer, product, production, productive), um sich Wörter und Wendungen einzuprägen und erfolgreich abzurufen. Dabei ergänzen sie selbständig vorhandene Themenfelder und fügen weitere hinzu (z. B. Wunschberuf + Voraussetzungen).",
+			"lessons": [
+				"e9-word-families",
+				"e9-collocations"
+			],
+			"status": "implemented",
+			"evidence": "Bewerbungswortschatz wird nach Wortfamilien und Themenfeldern sortiert; false friends werden mit Beispielsatz statt Wortgleichung geprüft."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "gestalten ihren Lernprozess überwiegend eigenverantwortlich mit und wählen aus bekannten Lernmitteln und Strategien die für sie geeigneten aus, um Gelerntes mit Neuem zu vernetzen (z. B. Anwenden in neuen Zusammenhängen). Sie reflektieren weitgehend selbständig über ihren Lernerfolg und dokumentieren diesen in Bezug auf einzelne Fertigkeitsbereiche (z. B. Hör-, Hörseh- oder Leseverstehen).",
+			"lessons": [
+				"e9-learning-strategies"
+			],
+			"status": "supported",
+			"evidence": "Ein Lernlog verlangt Ziel, Strategie, Beleg und nächsten Schritt und macht den eigenen Lernprozess sichtbar; Lehrkraftgespräch kann ihn ergänzen."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen Lerntechniken und Lernstrategien (z. B. kontrastive Betrachtung von Gegebenheiten der englischen Sprache wie if-clauses Typ I mit dem Deutschen oder mit der Erstsprache) weitgehend selbständig, um ihre Kenntnisse in der Fremdsprache auszubauen.",
+			"lessons": [
+				"e9-if-type-one",
+				"e9-learning-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Die kontrastive Betrachtung von if-Sätzen und Lernbeispielen hilft, bekannte Strategien selbständig auf neue Texte anzuwenden."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "wenden Hör- und Lesetechniken an (z. B. globales, selektives, genaues, inferierendes Zuhören; überfliegendes, suchendes, genaues, inferierendes Lesen), um zu verstehen, worum es in längeren, teils komplex gegliederten Hör-, Hörseh- und Lesetexten geht bzw. um daraus Einzelheiten zu entnehmen oder Schlussfolgerungen zu ziehen (z. B. Nachrichten, Kurzgeschichten). Dazu achten sie auf den Kontext, greifen auf thematisches und sprachliches Vorwissen zurück und notieren hilfreiche Stichworte.",
+			"lessons": [
+				"e9-learning-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Vier Lesedurchgänge und begründete inferierende Schlüsse verbinden Kontext, Vorwissen und Stichworte in längeren Texten."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "bewältigen Situationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 bis 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-health-service",
+				"e9-current-interest-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektionen bündeln Kommunikations-, Sprach-, Text- und Methodenkompetenzen in anwendbaren fiktiven Beruf-, Service- und Alltagslagen."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e9-global-english",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa"
+			],
+			"status": "implemented",
+			"evidence": "Global English und konkrete Perspektiven auf vier Weltregionen bilden die Grundlage für reflektierte Auseinandersetzung mit Kulturräumen."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Südafrika, Indien, Australien und Neuseeland: Einblicke in Gesellschaft, Kultur, Natur, Umwelt und nachhaltiges Handeln berühmte Persönlichkeiten",
+			"lessons": [
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa",
+				"e9-stereotypes-and-fair-distance"
+			],
+			"status": "implemented",
+			"evidence": "Vier eigenständige Regionen werden substanziell mit Gesellschaft, Kultur, Natur, Nachhaltigkeit und historischen Persönlichkeiten bearbeitet."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Englisch als weltweite Verkehrssprache",
+			"lessons": [
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Eine internationale Projektlage trainiert Englisch als globale Verkehrssprache und die Verhandlung gemeinsamer Bedeutung."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte des Alltagslebens: Leben, Arbeiten, Kommunizieren in der globalisierten Welt Gesundheit und Krankheit Dienstleistungen: Notaufnahme, Arztpraxis, Apotheke, Polizeistation",
+			"lessons": [
+				"e9-global-english",
+				"e9-health-service",
+				"e9-health-mediation",
+				"e9-careers-conversation"
+			],
+			"status": "implemented",
+			"evidence": "Globalisiertes Arbeiten sowie fiktive sichere Sprachsituationen zu Praxis, Notaufnahme, Apotheke und Polizeischalter werden verbunden; am Polizeischalter üben Lernende Ort, Zeit, Beschreibung und eine offene Verfahrensfrage."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte aus der Arbeits- und Berufswelt: Ausbildung und Stellenmarkt Berufsberatung individuelle Bewerbung: schriftliche Bewerbung, Vorstellungsgespräch",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-application-form-email",
+				"e9-apprenticeship-interview"
+			],
+			"status": "implemented",
+			"evidence": "Bewerbung, Stellenmarkt, Berufsberatung, Formular und Vorstellungsgespräch bilden einen zusammenhängenden Ausbildungsweg; der M-Zug ergänzt den mittleren Schulabschluss."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte der Freizeitgestaltung: Freizeit im Freundeskreis, Vereinsleben Einfluss von Vorbildern Feiertage und Feste",
+			"lessons": [
+				"e9-club-disagreement",
+				"e9-current-interest-presentation",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa",
+				"e9-stereotypes-and-fair-distance"
+			],
+			"status": "implemented",
+			"evidence": "Vereinskonflikt und aktuelles Interesse decken Freundeskreis und Freizeit ab. Südafrika ergänzt Freedom Day am 27. April sowie Nelson Mandela; Indien Kalpana Chawla, Australien Cathy Freeman und Aotearoa Neuseeland Dame Whina Cooper. Alle Personen werden als einzelne Perspektiven, nicht als Regeln für ein ganzes Land, bearbeitet."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "aktuelle Themen und weitere Interessensgebiete der Schülerinnen und Schüler",
+			"lessons": [
+				"e9-current-interest-presentation",
+				"e9-infographic-evidence",
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Aktuelle Interessen und ein fiktives Klassendiagramm erlauben eigenständige, quellenkritische Arbeit ohne erfundene aktuelle Statistiken."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "verstehen teils komplexe Äußerungen zu Themen aus der Alltagswelt Jugendlicher (z. B. Berufsberatung), wenn überwiegend deutlich gesprochen wird und teilweise unbekannter Wortschatz sowie komplexe Satzstrukturen aus dem Zusammenhang erschließbar sind.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-careers-conversation",
+				"e9-health-service"
+			],
+			"status": "supported",
+			"evidence": "Fiktive R9-Redeanlässe zu Ausbildung, Stellenmarkt und Dienstleistung trainieren Kernaussage und Kontext; natürliche Aufnahmen und Umgebungsgeräusche bleiben Unterrichtsaufgabe."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erfassen, worum es in längeren verständlich artikulierten Hör- oder Hörsehtexten mit weniger vertrauter Thematik geht, wenn der Text weitgehend komplex strukturiert ist, der Textverlauf sich aber erahnen lässt (z. B. die inhaltliche Struktur bei Nachrichten, Biografien).",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation",
+				"e9-transform-a-story",
+				"e9-complex-inference"
+			],
+			"status": "supported",
+			"evidence": "Originale Gesprächs- und Textbausteine ordnen längere Abläufe und sichtbare Strukturwechsel; authentische komplexe Aufnahmen werden zusätzlich im Unterricht geprüft."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "entnehmen themenbezogenen Hör- oder Hörsehtexten (z. B. Interviews), die in weit verbreiteten Sprachvarietäten der Standardsprache oder in der internationalen Verkehrssprache Englisch vorgetragen werden, die meisten Einzelheiten, auch wenn störende Neben- und Hintergrundgeräusche (z. B. Unterhaltungen oder Lärm im Hintergrund) das Verständnis erschweren.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-health-service",
+				"e9-club-disagreement"
+			],
+			"status": "supported",
+			"evidence": "Lokale Skripte mit Abschlussfragen trainieren Einzelangaben in Standardsprache; verschiedene natürliche Sprecherstimmen bleiben ergänzend zu üben."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erschließen nicht genannte Informationen, indem sie vorhandene Aussagen auch aus mehreren Textteilen zusammentragen und mit themenbezogenem oder sprachlichem Wissen verknüpfen, um anspruchsvolle Schlussfolgerungen zu ziehen (z. B. Stimmungen, Gefühle oder Beweggründe der Sprechenden).",
+			"lessons": [
+				"e9-club-disagreement",
+				"e9-health-service",
+				"e9-transform-a-story",
+				"e9-complex-inference"
+			],
+			"status": "supported",
+			"evidence": "Die Materialien liefern mehrere getrennte Hinweise für vorsichtige Folgerungen; echte Gefühlslagen und nicht geskriptete Gespräche bleiben mit Lehrkraft zu bearbeiten."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "lesen und verstehen längere persönliche und sachliche Texte (z. B. Artikel aus Jugendzeitschriften) zu wenig vertrauten Alltagsthemen (z. B. Technik, Kultur und Gesellschaft).",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-application-form-email",
+				"e9-current-interest-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Längere persönliche und sachliche Ausgangstexte zu Beruf, Service und Kultur werden mit Leitfragen und Übertragungsaufgaben bearbeitet."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erfassen beim Lesen, worum es in längeren Lesetexten (z. B. Kurzgeschichten, Nachrichten) geht, auch wenn die inhaltliche Textstruktur komplexer ist und unbekannter Wortschatz nur mithilfe des Wörterbuchs erschließbar ist.",
+			"lessons": [
+				"e9-transform-a-story",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Originale Kurztexte und die mehrteilige Fundgeschichte erhalten unterbrochene Abläufe; Wörterbucharbeit und Lesestrategien werden sichtbar gemacht."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "entnehmen die meisten Einzelheiten aus längeren Lesetexten zu wenig vertrauten Themen sowie aus anspruchsvollen Alltagstexten mit teilweise wenig geläufigem Wortschatz (z. B. formelle Briefe, Vorschriften).",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-infographic-evidence",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Berufliche Formulare, Servicehinweise und eine Grafik verlangen gezieltes Auffinden konkreter Angaben in anspruchsvollen Alltagstexten."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erschließen fehlende Informationen, indem sie Aussagen aus dem gesamten Text miteinander verknüpfen und themenbezogenes Vorwissen sowie Sprachwissen nutzen, um anspruchsvolle Schlussfolgerungen zu ziehen (z. B. Stimmungen, Gefühle, Motive).",
+			"lessons": [
+				"e9-transform-a-story",
+				"e9-club-disagreement",
+				"e9-complex-inference"
+			],
+			"status": "implemented",
+			"evidence": "Fiktive Gespräche und Geschichten verbinden Hinweise aus mehreren Stellen; die Aufgaben verlangen eine belegte und begrenzte Schlussfolgerung."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "verständigen sich in alltäglichen und beruflichen Begegnungs- sowie Dienstleistungssituationen (z. B. Vorstellungsgespräch) und beteiligen sich an Gesprächen, in denen es um den Austausch konkreter beruflicher Informationen sowie abstrakter Gedanken geht (z. B. eigene Berufsvorstellungen). Dabei formulieren sie längere Aussagen und Fragen und reagieren auf solche. Bei Bedarf fragen sie gezielt nach und erhalten das Gespräch aufrecht, indem sie speech fillers verwenden (z. B. Really? I see. Well).",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-careers-conversation",
+				"e9-health-service",
+				"e9-club-disagreement",
+				"e9-speech-fillers"
+			],
+			"status": "supported",
+			"evidence": "Originale Gesprächs-, Bewerbungs-, Health-Service- und Konfliktpläne strukturieren längere Aussagen und Fragen; echte Interaktion wird durch Partnerarbeit ergänzt."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "berichten und erzählen von Tätigkeiten, Ereignissen und auch von weniger vertrauten Sachverhalten aus der Alltags- und Berufswelt (z. B. Herausforderungen und Chancen auf dem Stellenmarkt) und beschreiben ausführlich persönliche Wünsche und Pläne. Dafür verwenden sie ein breites Spektrum, auch berufsspezifischer, Redemittel und teils komplexe Strukturen.",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation",
+				"e9-m-leaving-transition"
+			],
+			"status": "supported",
+			"evidence": "Beratungs- und Präsentationsaufgaben verlangen ausführliches Berichten und persönliche oder fiktive Pläne; Tonqualität und Spontaneität brauchen Partnerfeedback."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "geben eine Präsentation auch zu einem weniger vertrauten Thema (z. B. nachhaltiges Handeln) sowie zu einem aktuellen Thema von persönlichem Interesse. Sie begründen ihre Meinungen und beantworten einfache Nachfragen. Sie setzen auch Medien zur Visualisierung ein und sprechen weitgehend frei. Zur Vorbereitung erstellen sie eine einfache Gliederung, indem sie sich an Mustern orientieren, und wählen geeignete Informationsquellen in Print- oder digitalen Medien selbständig aus.",
+			"lessons": [
+				"e9-current-interest-presentation",
+				"e9-infographic-evidence"
+			],
+			"status": "supported",
+			"evidence": "Mini-Vorträge werden mit Gliederung, Medienhinweis und Nachfragen vorbereitet; Quellenwahl, freie Dauerpräsentation und Lehrkraftfeedback bleiben außerhalb des App-Fortschritts."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "füllen Formulare, vor allem Bewerbungsformulare, mit berufsbezogenen Angaben aus (z. B. Berufseignung, Fähigkeiten, Praktikumserfahrungen), indem sie einzelne Wörter und isolierte Wendungen eintragen, Erklärungen sowie Begründungen formulieren und Erfahrungen detailliert beschreiben.",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-service-text-structure",
+				"e9-m-leaving-transition"
+			],
+			"status": "implemented",
+			"evidence": "Formulare werden mit knappen berufsbezogenen Angaben und begründeten Erfahrungen gefüllt; reale persönliche Daten sollen Lernende nicht eingeben."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "notieren Gedanken (note-making) zu erlebten, geplanten oder fiktiven Ereignissen und nutzen ihre Notizen beim Verfassen schriftlicher Texte (z. B. Bericht, Geschichte). Sie halten stichpunktartig relevante Informationen aus mehreren längeren Lese-, Hör- oder Hörsehtexten fest (note-taking), um diese für die Erstellung von Präsentationen zu verwenden (z. B. Referat).",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-current-interest-presentation",
+				"e9-learning-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Notizen, Gliederungen und Materialauszüge werden für eigene Texte und Kurzreferate verarbeitet; Mehrquellennotizen bleiben bewusst kompakt."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "verfassen mithilfe kompakter inhaltlicher Vorgaben Texte zu weniger vertrauten Themen und formulieren adressaten- und formgerechte persönliche und formale Schreiben (z. B. Brief, E‑Mail, Bewerbung, Anfrage) sowie Geschichten. Dabei nehmen sie auch verschiedene Perspektiven ein und erstellen einen sprachlich und inhaltlich zusammenhängenden Text. Sie äußern ihre Meinung und begründen diese.",
+			"lessons": [
+				"e9-application-form-email",
+				"e9-transform-a-story",
+				"e9-service-text-structure"
+			],
+			"status": "implemented",
+			"evidence": "Adressatenbezogene Bewerbungs- und Perspektivtexte werden als zusammenhängende fiktive Entwürfe erstellt; freie Texte werden nicht automatisch bewertet."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "schreiben den produktiven themenbezogenen Wortschatz sowie häufig vorkommende Wörter ausreichend orthographisch korrekt. Bei weniger geläufigen Wörtern leiten sie die Schreibweise von bekanntem Wortschatz ab und überprüfen diese mithilfe des Wörterbuchs, um Verstöße gegen die sprachliche Korrektheit zu vermeiden.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-word-families"
+			],
+			"status": "implemented",
+			"evidence": "Dictionary-Aufgaben und Schreibkontrollen verbinden Bedeutungswahl, Wortart und Rechtschreibung; individuelle Fehlerkorrektur wird durch eigene Mustervergleiche unterstützt."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "übertragen adressatenbezogen auch komplexe Informationen in englischer oder deutscher Sprache (z. B. zu beachtende Vorschriften) in die jeweils andere Sprache, um Hilfestellung zu geben (z. B. in einer Arztpraxis). Beim Dolmetschen ins Englische greifen sie auf thematisches Hintergrundwissen sowie Weltwissen zurück und setzen bei Bedarf auch einfache Kompensationsstrategien (z. B. Bitten um langsames Sprechen oder Wiederholung) sowie Reparaturtechniken (z. B. Umformulieren) ein. Sie halten den Gesprächsfluss weitgehend selbständig aufrecht.",
+			"lessons": [
+				"e9-health-mediation",
+				"e9-mediation-repair"
+			],
+			"status": "supported",
+			"evidence": "Eine fiktive, beschriftete Klinikmeldung wird adressatenbezogen aus dem Deutschen ins Englische übertragen; live Dolmetschen und echtes Fachvokabular bleiben zu üben."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "fassen sinngemäß auch längere englischsprachige Texte mit weitgehend bekanntem Sprachmaterial zu weniger vertrauten dienstleistungs- und berufsspezifischen Themen auf Deutsch zusammen (z. B. Informationsmaterial zu Berufen).",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-current-interest-presentation",
+				"e9-m-leaving-transition"
+			],
+			"status": "implemented",
+			"evidence": "In e9-careers-conversation fasst Level 2 den längeren englischen Berufsinfotext mit Joels Interesse, beiden Arbeitswegen, offener Frage und nächsten Schritten sinngemäß auf Deutsch zusammen; komplexere authentische Informationsblätter und der M9-Übergang können ergänzend verwendet werden."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verwenden den in vorausgegangenen Jahrgangsstufen erworbenen Wortschatz auch in neuen Zusammenhängen und nutzen ein hinreichend breites Spektrum an themenbezogenen Wörtern und festen Wendungen, um Aussagen und Texte auch zu weniger vertrauten Alltagsthemen und konkreten sowie einfachen abstrakten Sachverhalten (z. B. Ausbildungs- oder Arbeitsplatzsituation, Reisen, Bücher) zu formulieren:",
+			"lessons": [
+				"e9-phrasal-verbs",
+				"e9-collocations",
+				"e9-gerund-patterns",
+				"e9-comment-adverbs"
+			],
+			"status": "implemented",
+			"evidence": "Themenbezogener Wortschatz wird in phrasal verbs, Kollokationen, Gerundmustern, Adverbien und alltagsbezogenen Anwendungssätzen neu vernetzt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere, auch kommentierende, Adverbien sowie Gradaverbien: (un)fortunately, however, certainly, completely, absolutely",
+			"lessons": [
+				"e9-comment-adverbs",
+				"e9-speech-fillers"
+			],
+			"status": "implemented",
+			"evidence": "Die gemeinsame Lektion übt fortunately, unfortunately, however und certainly; die M-only-Lektion e9-speech-fillers ergänzt completely und absolutely als Gradadverbien in vollständigen Gesprächsbeiträgen."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere phrasal verbs (z. B. to count on / to rely on)",
+			"lessons": [
+				"e9-phrasal-verbs"
+			],
+			"status": "implemented",
+			"evidence": "Count on, rely on, look after und look up werden als ganze Wendungen in Team- und Bewerbungskontexten gelernt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Kollokationen (z. B. to take place, to complete a form, to take an exam)",
+			"lessons": [
+				"e9-collocations"
+			],
+			"status": "implemented",
+			"evidence": "Take place, complete a form und take an exam werden als feste Verb-Nomen-Verbindungen mit passendem Kontext geübt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Gerund: ing-Form nach bestimmten Ausdrücken (z. B. I enjoy …, without …, before …)",
+			"lessons": [
+				"e9-gerund-patterns",
+				"e9-m-leaving-transition"
+			],
+			"status": "implemented",
+			"evidence": "Die gemeinsame Lektion übt enjoy, interested in und feste Präpositionsmuster; die M-only-Lektion e9-m-leaving-transition ergänzt before applying und without checking in Planung und Bewerbungs-E‑Mail."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Konjunktionen (z. B. although)",
+			"lessons": [
+				"e9-contrast-and-modals"
+			],
+			"status": "implemented",
+			"evidence": "Although wird als Einschränkung und Gegensatz in vollständigen Satzbeziehungen erklärt und angewendet."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Modalverben: may, might",
+			"lessons": [
+				"e9-contrast-and-modals"
+			],
+			"status": "implemented",
+			"evidence": "May und might werden für offene, nicht behauptete Möglichkeiten in Berufsentscheidungen trainiert."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Passivkonstruktionen (z. B. something is called/allowed/included …)",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Lexikalische Passivwendungen aus Programm- und Bewerbungstexten werden kontextuell erschlossen; kein umfassender produktiver Passivkurs wird behauptet."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Wendungen (subjunctive mood): If I were a millionaire, …. / I wish I were a millionaire.",
+			"lessons": [
+				"e9-subjunctive-expressions"
+			],
+			"status": "implemented",
+			"evidence": "If I were und I wish I were werden als Wunsch- und Vorstellungsformeln von realen Type-I-Bedingungen getrennt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verstehen gängige grammatikalische Fachbegriffe (z. B. bei der Verwendung von Nachschlagewerken): if-clauses, past progressive.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-past-progressive",
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Wörterbuchangaben, Wortarten, if-clauses und past progressive werden mit ihren Fachbezeichnungen benannt und in Nachschlageaufgaben genutzt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben weitgehend korrekt in der Vergangenheit ablaufende Vorgänge. Sie stellen zeitliche Bezüge her zwischen Handlungen, Ereignissen und Sachverhalten in der Vergangenheit, Gegenwart und Zukunft. Dazu verknüpfen sie Zeitformen entsprechend ihren kommunikativen Absichten:",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Zeitbeziehungen werden über Bedeutung und Kontext ausgewählt statt über einzelne Signalwortlisten."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "past tense progressive",
+			"lessons": [
+				"e9-past-progressive"
+			],
+			"status": "implemented",
+			"evidence": "Past progressive wird für laufende Hintergründe und simple past für eintretende Ereignisse in einem gemeinsamen Ablaufschema geübt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple past",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Simple past markiert abgeschlossene Vergangenheitsbezüge in fiktiven Ereignisberichten."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple present",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Simple present beschreibt Gewohnheiten und feste Fakten im Zeitbeziehungsmodell."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present progressive",
+			"lessons": [
+				"e9-tense-relationships"
+			],
+			"status": "implemented",
+			"evidence": "Present progressive zeigt laufende oder vorübergehende Gegenwartssituationen."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present perfect simple",
+			"lessons": [
+				"e9-present-perfect"
+			],
+			"status": "implemented",
+			"evidence": "Present perfect wird mit Erfahrung, Gegenwartsbezug, for und since in Bewerbungssituationen vernetzt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "will-future",
+			"lessons": [
+				"e9-future-forms"
+			],
+			"status": "implemented",
+			"evidence": "Will-future steht für offene oder spontane Reaktionen im Zukunftskontext."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "going-to-future",
+			"lessons": [
+				"e9-future-forms"
+			],
+			"status": "implemented",
+			"evidence": "Going-to-future wird für vorhandene Pläne verwendet und vom Fahrplan im simple present getrennt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "formulieren in anspruchsvolleren Aussagen und Fragen in bejahter und verneinter Form, wo, wann und wie etwas geschieht, und beantworten Fragen dazu überwiegend korrekt:",
+			"lessons": [
+				"e9-word-order-adverbials"
+			],
+			"status": "implemented",
+			"evidence": "SVO wird als Kern der Aussage erhalten, auch wenn Zeit-, Orts- oder Artangaben ergänzt werden."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Wortstellungsregeln (SVO) mit Angaben des Ortes, der Zeit und der Art und Weise",
+			"lessons": [
+				"e9-word-order-adverbials"
+			],
+			"status": "implemented",
+			"evidence": "Angaben zu Ort, Zeit und Art und Weise sowie häufige Adverbpositionen werden in drei gegliederten Schritten geübt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "drücken aus, was möglicherweise oder wahrscheinlich in der Gegenwart oder in der Zukunft stattfinden kann, wenn bestimmte Bedingungen erfüllt werden. Dazu verwenden sie die jeweils passende Struktur weitgehend korrekt:",
+			"lessons": [
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Reale mögliche Bedingungen werden mit if + present tense und passender Hauptsatzform erklärt."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "if-clauses Typ I, Present or Future Real Condition, z. B. If you learn, you pass the test. (present tense – present tense) If you learn, you will pass the test. (present tense – will-future) If you learn, you can pass the test. (present tense – can) If you need my help, call me. (present tense – imperative)",
+			"lessons": [
+				"e9-if-type-one"
+			],
+			"status": "implemented",
+			"evidence": "Type I nutzt will, can und Imperativ in vollständigen real möglichen Situationen ohne Type-II-Ausweitung."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "erschließen passive Satzkonstruktionen aus dem Kontext und formulieren einfache passive Satzkonstruktionen, indem sie entsprechende lexikalische Wendungen nutzen oder anpassen:",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Lexikalische Passivformen werden als Fokus auf Gegenstand oder Ergebnis aus dem Kontext erschlossen."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Passiv (rezeptiv)",
+			"lessons": [
+				"e9-passive-receptive"
+			],
+			"status": "implemented",
+			"evidence": "Der rezeptive Passivschwerpunkt wird in beobachtbaren Programm- und Formularsätzen geübt; by benennt den optionalen Handelnden."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "versprachlichen den bekannten themenbezogenen Wortschatz weitgehend korrekt, sodass die Verständlichkeit auf Wort- und Satzebene sichergestellt ist. Dabei formulieren sie ihre Äußerungen flüssig und in annähernd natürlichem Tempo.",
+			"lessons": [
+				"e9-dictionary-and-sound",
+				"e9-current-interest-presentation",
+				"e9-speech-fillers"
+			],
+			"status": "supported",
+			"evidence": "Originale Vorträge und kurze Phrasen geben Nachsprechmaterial; lokale Computerstimmen und Partnerlesen ersetzen weder natürliche Intonation noch Lehrkraftfeedback."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "nutzen die Symbole der internationalen Lautschrift, um die Aussprache unbekannter Wörter zu erschließen.",
+			"lessons": [
+				"e9-dictionary-and-sound"
+			],
+			"status": "supported",
+			"evidence": "IPA-Zeichen, Lautauswahl und Betonungsmarken werden in Mini-Wörterbucheinträgen lesbar und praktisch geprüft."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verfügen über ein vernetztes Orientierungswissen zu Englisch als weltweiter Verkehrssprache sowie über kulturelle, gesellschaftliche und lebensraumbezogene Grundkenntnisse zu Südafrika, Indien, Australien und Neuseeland (z. B. Umgang mit Distanz, Ausbildungswege).",
+			"lessons": [
+				"e9-global-english",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa"
+			],
+			"status": "implemented",
+			"evidence": "Global English und vier Weltregionen werden über konkrete Orte, Sprachen, Projekte und gesellschaftliche Perspektiven erschlossen."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "vergleichen kulturelle Besonderheiten sowie gängige Vorurteile und Klischees der eigenen und fremden Kultur und nehmen Rücksicht auf die Befindlichkeiten und Denkweisen Englisch sprechender Gesprächspartner. Sie setzen sich aufgeschlossen und kritisch tolerant mit der eigen- und fremdkulturellen Vielfalt (z. B. Familienstrukturen) auseinander und hinterfragen Werte und Einstellungen.",
+			"lessons": [
+				"e9-stereotypes-and-fair-distance",
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Stereotype werden an Quelle, Ort, Person und Situation geprüft; fiktive Konfliktgespräche verlangen respektvolle Rückfragen und Distanzverhandlung."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verwenden situations- und adressatengerecht Sprach- und Verhaltensmuster (z. B. Meinungen äußern), um sich in alltäglichen und berufsbezogenen Begegnungssituationen mit Englisch sprechenden Personen, auch bei Missverständnissen und Konflikten, sprachlich und kulturell angemessen zu verhalten (z. B. Aufnahmegespräch in einer Arztpraxis).",
+			"lessons": [
+				"e9-health-service",
+				"e9-club-disagreement",
+				"e9-global-english",
+				"e9-mediation-repair"
+			],
+			"status": "implemented",
+			"evidence": "Gesundheitliche Dienstleistung, Vereinsgespräch und globale Zusammenarbeit bieten adressatenbezogene sprachliche und kulturelle Handlungsmuster."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "nutzen inhaltliche, sprachliche und textsortenspezifische Merkmale (z. B. Handlungsaufbau, Schlüsselstellen, Textgliederung), um damit längere teils komplexe Texte mit weniger vertrauter Thematik zu erschließen. Dabei berücksichtigen sie auch weitere dazu gehörende Elemente (z. B. Infografiken, Tabellen, Statistiken).",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-infographic-evidence",
+				"e9-transform-a-story",
+				"e9-complex-inference"
+			],
+			"status": "implemented",
+			"evidence": "Textgliederung, Schlüsselstellen, Tabellen und ein klar begrenztes fiktives Diagramm unterstützen das Lesen längerer Texte."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "orientieren sich am Aufbau und Inhalt von Alltagstexten und fiktionalen Texten (z. B. Unfallberichte, mündliche und schriftliche Anfragen, Geschichten), reflektieren über deren textsortenspezifische und adressatenbezogene Gestaltungsmittel (z. B. Gliederung, Inhalte, Textbausteine), um eigene mündliche und schriftliche Texte zu erstellen.",
+			"lessons": [
+				"e9-service-text-structure",
+				"e9-application-form-email",
+				"e9-transform-a-story"
+			],
+			"status": "implemented",
+			"evidence": "Servicehinweise, Bewerbungstexte und eine Fundgeschichte machen Zweck, Adressat und Textbausteine sichtbar und werden für eigene Texte genutzt."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "verändern einfache Texte (z. B. kurze Geschichten) inhaltlich und sprachlich, indem sie diese fortführen, umgestalten oder deren Textart verändern (z. B. durch Abschließen der Handlung, durch Darstellung einzelner Aspekte aus der Sicht einer anderen Figur, Comic in einen narrativen Text umschreiben), und entwickeln dabei Freude am kreativen Umgang mit Sprache.",
+			"lessons": [
+				"e9-transform-a-story"
+			],
+			"status": "implemented",
+			"evidence": "Eine Ausgangsgeschichte wird aus anderer Perspektive umgebaut und mit begründetem Ende erweitert; Fantasie bleibt an den Handlungskern gebunden."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen zweisprachige Wörterbücher, um die Aussprache, Bedeutung und Schreibweise unbekannter Wörter und Wendungen zu entnehmen. Sie überprüfen grammatikalische Strukturen anhand einfacher Lernhilfen (z. B. Grammatikanhang im Lehrwerk). Sind im Wörterbuch mehrere Bedeutungen aufgelistet, so verwenden sie zur Auswahl der richtigen die Angaben zur Wortart (z. B. fine (adj.) schön; (n) Geldstrafe; (v) zu einer Geldstrafe verurteilen) oder Synonyme (z. B. für suppose: 1. (think) vermuten, glauben, meinen; 2. (assume) annehmen; 3. (imagine) sich vorstellen).",
+			"lessons": [
+				"e9-dictionary-and-sound"
+			],
+			"status": "implemented",
+			"evidence": "Wörterbucheinträge werden nach Aussprache, Wortart, Bedeutung und Satzkontext ausgewertet; Grammatikbegriffe bleiben in der Nachschlagehilfe sichtbar."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "strukturieren den Wortschatz nach Themenfeldern und auch nach Aspekten wortübergreifender Bedeutung (z. B. to look after, to look away, to look for, to look forward to, to look into, to look out, to look through, to look up, to look up to), um sich Wörter und Wendungen einzuprägen und erfolgreich abzurufen. Dabei ergänzen sie vorhandene Themenfelder und fügen weitere hinzu (z. B. Wunschberuf + Voraussetzungen).",
+			"lessons": [
+				"e9-word-families",
+				"e9-collocations"
+			],
+			"status": "implemented",
+			"evidence": "Bewerbungswortschatz wird nach Wortfamilien und Themenfeldern sortiert; false friends werden mit Beispielsatz statt Wortgleichung geprüft."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "gestalten ihren Lernprozess überwiegend eigenverantwortlich mit und wählen aus bekannten Lernmitteln und Strategien die für sie geeigneten aus, um Gelerntes mit Neuem zu vernetzen und mögliche Fehlerquellen zu vermeiden (z. B. Bewusstmachung gängiger false friends). Sie reflektieren weitgehend selbständig über ihren Lernerfolg und dokumentieren diesen in Bezug auf einzelne Fertigkeitsbereiche (z. B. Sprechen).",
+			"lessons": [
+				"e9-learning-strategies"
+			],
+			"status": "supported",
+			"evidence": "Ein Lernlog verlangt Ziel, Strategie, Beleg und nächsten Schritt und macht den eigenen Lernprozess sichtbar; Lehrkraftgespräch kann ihn ergänzen."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen Lerntechniken und Lernstrategien (z. B. kontrastive Betrachtung von Gegebenheiten der englischen Sprache wie if-clauses Typ I mit dem Deutschen oder mit der Erstsprache) überwiegend selbständig, um ihre Kenntnisse in der Fremdsprache auszubauen.",
+			"lessons": [
+				"e9-if-type-one",
+				"e9-learning-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Die kontrastive Betrachtung von if-Sätzen und Lernbeispielen hilft, bekannte Strategien selbständig auf neue Texte anzuwenden."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "wenden Hör- und Lesetechniken an (z. B. globales, selektives, genaues, inferierendes Zuhören; überfliegendes, suchendes, genaues, inferierendes Lesen), um zu verstehen, worum es in längeren, weitgehend komplex gegliederten Hör-, Hörseh- und Lesetexten geht bzw. um daraus Einzelheiten zu entnehmen oder Schlussfolgerungen zu ziehen (z. B. Nachrichten, Kurzgeschichten). Dazu achten sie auf den Kontext, greifen auf thematisches und sprachliches Vorwissen zurück und notieren hilfreiche Stichworte.",
+			"lessons": [
+				"e9-learning-strategies",
+				"e9-complex-inference"
+			],
+			"status": "implemented",
+			"evidence": "Vier Lesedurchgänge und begründete inferierende Schlüsse verbinden Kontext, Vorwissen und Stichworte in längeren Texten."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "bewältigen Situationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 bis 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e9-apprenticeship-interview",
+				"e9-health-service",
+				"e9-current-interest-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektionen bündeln Kommunikations-, Sprach-, Text- und Methodenkompetenzen in anwendbaren fiktiven Beruf-, Service- und Alltagslagen."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e9-global-english",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa"
+			],
+			"status": "implemented",
+			"evidence": "Global English und konkrete Perspektiven auf vier Weltregionen bilden die Grundlage für reflektierte Auseinandersetzung mit Kulturräumen."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Südafrika, Indien, Australien und Neuseeland: Einblicke in Gesellschaft, Kultur, Natur, Umwelt und nachhaltiges Handeln berühmte Persönlichkeiten",
+			"lessons": [
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa",
+				"e9-stereotypes-and-fair-distance"
+			],
+			"status": "implemented",
+			"evidence": "Vier eigenständige Regionen werden substanziell mit Gesellschaft, Kultur, Natur, Nachhaltigkeit und historischen Persönlichkeiten bearbeitet."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Englisch als weltweite Verkehrssprache",
+			"lessons": [
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Eine internationale Projektlage trainiert Englisch als globale Verkehrssprache und die Verhandlung gemeinsamer Bedeutung."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte des Alltagslebens: Leben, Arbeiten, Kommunizieren in der globalisierten Welt Gesundheit und Krankheit Dienstleistungen: Notaufnahme, Arztpraxis, Apotheke, Polizeistation",
+			"lessons": [
+				"e9-global-english",
+				"e9-health-service",
+				"e9-health-mediation",
+				"e9-careers-conversation"
+			],
+			"status": "implemented",
+			"evidence": "Globalisiertes Arbeiten sowie fiktive sichere Sprachsituationen zu Praxis, Notaufnahme, Apotheke und Polizeischalter werden verbunden; am Polizeischalter üben Lernende Ort, Zeit, Beschreibung und eine offene Verfahrensfrage."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte aus der Arbeits- und Berufswelt: Ausbildung und Stellenmarkt (auch mit dem mittleren Schulabschluss) Berufsberatung individuelle Bewerbung: schriftliche Bewerbung, Vorstellungsgespräch",
+			"lessons": [
+				"e9-careers-conversation",
+				"e9-application-form-email",
+				"e9-apprenticeship-interview",
+				"e9-m-leaving-transition"
+			],
+			"status": "implemented",
+			"evidence": "Bewerbung, Stellenmarkt, Berufsberatung, Formular und Vorstellungsgespräch bilden einen zusammenhängenden Ausbildungsweg; der M-Zug ergänzt den mittleren Schulabschluss."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte der Freizeitgestaltung: Freizeit im Freundeskreis, Vereinsleben Einfluss von Vorbildern Feiertage und Feste",
+			"lessons": [
+				"e9-club-disagreement",
+				"e9-current-interest-presentation",
+				"e9-south-africa-perspectives",
+				"e9-india-multiple-lives",
+				"e9-australia-place-and-care",
+				"e9-new-zealand-aotearoa",
+				"e9-stereotypes-and-fair-distance"
+			],
+			"status": "implemented",
+			"evidence": "Vereinskonflikt und aktuelles Interesse decken Freundeskreis und Freizeit ab. Südafrika ergänzt Freedom Day am 27. April sowie Nelson Mandela; Indien Kalpana Chawla, Australien Cathy Freeman und Aotearoa Neuseeland Dame Whina Cooper. Alle Personen werden als einzelne Perspektiven, nicht als Regeln für ein ganzes Land, bearbeitet."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "aktuelle Themen und weitere Interessensgebiete der Schülerinnen und Schüler",
+			"lessons": [
+				"e9-current-interest-presentation",
+				"e9-infographic-evidence",
+				"e9-global-english"
+			],
+			"status": "implemented",
+			"evidence": "Aktuelle Interessen und ein fiktives Klassendiagramm erlauben eigenständige, quellenkritische Arbeit ohne erfundene aktuelle Statistiken."
+		}
+	],
+	"curriculum_r_sha256": "4634e447728477036c1724c7c8ef19d1e85685f50c3492e3b6268c14e889231f",
+	"curriculum_m_sha256": "e4f3d73562aa37adbfec21ca1c360700e8e975d27813be010d3e6be4e66e7314"
+}

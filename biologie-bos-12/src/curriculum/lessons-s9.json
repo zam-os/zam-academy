@@ -1,0 +1,271 @@
+[
+  {
+    "id": "bb12-mikroorganismen",
+    "lb": 9,
+    "title": "Mikroorganismen im Stoffkreislauf",
+    "tracks": {
+      "ABU": "6"
+    },
+    "intro": "Vergleiche, woher Mikroorganismen den Kohlenstoff und die Energie für ihren Stoffwechsel beziehen.",
+    "paragraphs": [
+      "Zu den Mikroorganismen zählen unter anderem Bakterien, mikroskopisch kleine Algen und Hefen. Viele Bakterien vermehren sich durch Zweiteilung. Erbliche Unterschiede können durch Mutation entstehen. Welche Varianten häufiger werden, hängt von den Bedingungen und vom Fortpflanzungserfolg ab.",
+      "Fotoautotrophe Mikroorganismen wie viele Algen nutzen Lichtenergie und bauen organische Stoffe aus Kohlenstoffdioxid auf. Chemoautotrophe Mikroorganismen gewinnen Energie aus chemischen Reaktionen mit anorganischen Stoffen. Heterotrophe Mikroorganismen wie Backhefe nutzen organische Stoffe als Kohlenstoffquelle.",
+      "Produzenten binden Kohlenstoff und speichern Energie in organischen Verbindungen. Destruenten bauen organische Stoffe ab und setzen unter anderem Kohlenstoffdioxid und Mineralstoffe frei. Kohlenstoff und Mineralstoffe zirkulieren dabei; Energie fließt durch das System und wird schließlich als Wärme abgegeben."
+    ],
+    "example": "In einem Teich bilden einzellige Algen Biomasse aus Kohlenstoffdioxid. Abgestorbene Algen liefern Destruenten organische Stoffe. Beim Abbau gelangt ein Teil des Kohlenstoffs wieder als Kohlenstoffdioxid ins Wasser.",
+    "takeaway": "Autotroph und heterotroph unterscheiden sich durch die Kohlenstoffquelle. Die Energiequelle ist eine zweite Frage.",
+    "sourceIds": [
+      "ABU"
+    ],
+    "quiz": {
+      "question": "Was nutzt eine fotoautotrophe Alge als Kohlenstoffquelle?",
+      "answer": "Kohlenstoffdioxid.",
+      "wrong": [
+        "Sonnenlicht.",
+        "Nur aufgenommene organische Kohlenstoffverbindungen."
+      ],
+      "explanation": "Licht liefert Energie. Die Kohlenstoffatome stammen aus Kohlenstoffdioxid."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kohlenstoff oder Energie?",
+      "instruction": "Ordne jede Beobachtung dem passenden Begriff zu.",
+      "categories": [
+        "Kohlenstoffquelle",
+        "Energiequelle",
+        "Rückführung eines Stoffs"
+      ],
+      "entries": [
+        {
+          "text": "Eine Alge baut Kohlenstoff aus CO₂ in Zucker ein.",
+          "target": 0,
+          "feedback": "Das CO₂ liefert die Kohlenstoffatome."
+        },
+        {
+          "text": "Ein Pigment fängt Licht für die Fotosynthese auf.",
+          "target": 1,
+          "feedback": "Das Licht liefert die Energie für den Aufbau."
+        },
+        {
+          "text": "Beim Abbau toter Biomasse entsteht CO₂.",
+          "target": 2,
+          "feedback": "Kohlenstoff gelangt in den anorganischen Pool zurück."
+        }
+      ],
+      "conclusion": "Eine Bilanz lässt sich nur erklären, wenn du Stoff und Energie getrennt verfolgst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Kohlenstoff- und Energiequelle einer fotosynthetisch aktiven Alge.",
+        "hints": [
+          "Unterscheide Stoffzufuhr und Energiezufuhr.",
+          "Verfolge die Kohlenstoffatome bis zum Zucker."
+        ],
+        "model": "Die Alge baut Kohlenstoff aus gelöstem CO₂ in organische Moleküle ein. Licht liefert die Energie für den Aufbau. Der Kohlenstoff im Produkt stammt somit aus CO₂.",
+        "criteria": [
+          "CO₂ als Kohlenstoffquelle genannt",
+          "Licht als Energiequelle genannt",
+          "Einbau in organische Moleküle erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Im vereinfachten Teichmodell entsteht viel tote Algenbiomasse. Erkläre, wie Destruenten den verfügbaren Kohlenstoff und den Sauerstoffgehalt ändern können.",
+        "hints": [
+          "Destruenten nehmen organische Stoffe auf.",
+          "Aerober Abbau verbraucht einen gelösten Stoff."
+        ],
+        "model": "Destruenten nutzen die tote Biomasse als organische Kohlenstoffquelle. Beim aeroben Abbau verbrauchen sie Sauerstoff und setzen CO₂ frei. Der Sauerstoffgehalt kann sinken, wenn der Verbrauch den Nachschub übersteigt.",
+        "criteria": [
+          "Heterotrophen Abbau beschrieben",
+          "CO₂-Freisetzung erklärt",
+          "Sauerstoffbilanz berücksichtigt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Den Kohlenstoff im Teich verfolgen",
+      "prompt": "Verfolge die Kohlenstoffquelle vom gelösten CO₂ bis zum Abbau.",
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Kohlenstoff kann zwischen organischen und anorganischen Formen wechseln.",
+          "nodes": [
+            "CO₂ im Wasser",
+            "Biomasse",
+            "Abbau"
+          ]
+        },
+        {
+          "label": "Autotrophie",
+          "readout": "Die Alge baut organische Stoffe aus CO₂ auf.",
+          "nodes": [
+            "CO₂",
+            "Alge bei Licht",
+            "Organische Stoffe"
+          ]
+        },
+        {
+          "label": "Heterotrophie",
+          "readout": "Destruenten beziehen Kohlenstoff aus vorhandenen organischen Stoffen.",
+          "nodes": [
+            "Abgestorbene Biomasse",
+            "Destruenten",
+            "CO₂"
+          ]
+        },
+        {
+          "label": "Bilanz",
+          "readout": "Kohlenstoff zirkuliert, Energie wird bei Umwandlungen als Wärme abgegeben.",
+          "nodes": [
+            "Stoffkreislauf",
+            "Energiezufuhr",
+            "Wärmeabgabe"
+          ]
+        }
+      ],
+      "illustration": "carbonCycle"
+    }
+  },
+  {
+    "id": "bb12-pilze-messdaten",
+    "lb": 9,
+    "title": "Hefen, Pilze und Messreihen",
+    "tracks": {
+      "ABU": "6"
+    },
+    "intro": "Deute Befunde aus der Lebensmittelproduktion und unterscheide zwei Fortpflanzungsweisen bei Pilzen.",
+    "paragraphs": [
+      "Viele Hefen vermehren sich ungeschlechtlich durch Sprossung. Eine Tochterzelle wächst als Knospe und löst sich von der Mutterzelle. Bei der geschlechtlichen Fortpflanzung von Pilzen werden genetische Informationen zusammengeführt; dabei können nach einer Meiose genetisch verschiedene Sporen entstehen. Sporen können bei Pilzen auch ungeschlechtlich gebildet werden.",
+      "Nahrungsangebot, Temperatur, Wasserverfügbarkeit, pH-Wert und Sauerstoff können beeinflussen, welche Mikroorganismen aktiv sind. In der Lebensmittelproduktion kann man Prozessdaten vergleichen. Beim Brotbacken lockert Kohlendioxid aus dem Stoffwechsel von Backhefe den Teig. In der Landwirtschaft können Pilze Pflanzengewebe schädigen und den Ertrag mindern.",
+      "Ein Protokoll trennt Fragestellung, dokumentierte Bedingungen, Beobachtung und Auswertung. Eine Abweichung in einem Vergleich ohne Probe lässt an Verunreinigung oder an einen Gerätefehler denken. Der Befund allein entscheidet die Ursache nicht. Hier arbeitest du mit vorgegebenen Daten; praktische sterile Arbeit findet unter Anleitung im Unterricht statt."
+    ],
+    "example": "In einer fiktiven Messreihe steigt das Gasvolumen bei Backhefe in zwei Wiederholungen um 8 und 9 ml, im Vergleich ohne Hefe um 0 ml. Die Daten stützen einen Beitrag der Hefe zur Gasbildung. Für eine Aussage über die Zahl der lebenden Hefezellen bräuchtest du eine andere Messgröße.",
+    "takeaway": "Eine Messgröße beantwortet eine bestimmte Frage. Kontrolle und Wiederholungen bestimmen, wie belastbar die Deutung ist.",
+    "sourceIds": [
+      "ABU"
+    ],
+    "quiz": {
+      "question": "Welche Beobachtung stützt einen Beitrag der Hefe zur Gasbildung?",
+      "answer": "Gas entsteht wiederholt im Hefeansatz und bleibt im Vergleich ohne Hefe aus.",
+      "wrong": [
+        "Ein Einzelwert ohne Vergleich liegt vor.",
+        "Das Messgerät zeigt vor Versuchsbeginn eine Skala."
+      ],
+      "explanation": "Der Vergleich ohne Hefe liefert eine Bezugsmessung; die Wiederholung zeigt die Streuung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Protokollbausteine",
+      "instruction": "Ordne jeden Satz der passenden Rolle in einem Protokoll zu.",
+      "categories": [
+        "Fragestellung",
+        "Beobachtung",
+        "Deutung"
+      ],
+      "entries": [
+        {
+          "text": "Trägt Backhefe im Modell zur Gasbildung bei?",
+          "target": 0,
+          "feedback": "Die Frage legt fest, was der Vergleich beantworten soll."
+        },
+        {
+          "text": "Die Anzeige steigt um 8 ml.",
+          "target": 1,
+          "feedback": "Der Satz dokumentiert den Messwert."
+        },
+        {
+          "text": "Die Wiederholung stärkt den Befund, einzelne Werte können streuen.",
+          "target": 2,
+          "feedback": "Der Satz beurteilt die Aussagekraft."
+        }
+      ],
+      "conclusion": "Eine gute Auswertung trennt die beobachtete Zahl von der Erklärung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Sprossung und Sporenbildung nach Meiose der jeweiligen Fortpflanzungsweise zu. Erkläre den Unterschied für die genetische Vielfalt.",
+        "hints": [
+          "Bei der Sprossung entsteht eine Tochterzelle aus einer Ausgangszelle.",
+          "Meiose weist auf einen geschlechtlichen Zyklus hin."
+        ],
+        "model": "Sprossung ist eine ungeschlechtliche Vermehrung. Bei Sporenbildung nach Meiose können durch Neukombination genetisch verschiedene Sporen entstehen. Allein an der Bezeichnung Spore lässt sich der Fortpflanzungstyp nicht ablesen.",
+        "criteria": [
+          "Sprossung zugeordnet",
+          "Meiose und Neukombination verbunden",
+          "Sporen richtig eingeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Wiederholung ohne Backhefe ergibt in einer fiktiven Reihe ein Gassignal. Ein zweiter Vergleich ohne Hefe zeigt keines. Formuliere den Befund, nenne zwei plausible Erklärungen und begrenze die Folgerung.",
+        "hints": [
+          "Trenne Rohbefund und Interpretation.",
+          "Denke an das Messgerät und den Vergleichsansatz."
+        ],
+        "model": "Ein Vergleich ohne Hefe zeigte ein Signal, der andere blieb bei null. Denkbar sind ein Gerätefehler oder eine Verunreinigung. Die Reihe erlaubt erst nach Klärung und Wiederholung einen belastbaren Vergleich zwischen Ansätzen mit und ohne Backhefe.",
+        "criteria": [
+          "Widerspruch der Kontrollen genannt",
+          "Zwei Erklärungen formuliert",
+          "Aussagekraft begrenzt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Fiktive Gasvolumina vergleichen",
+      "prompt": "Lies alle Fälle auf derselben Skala. Die Balken zeigen Volumenzuwachs in ml.",
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Der erste Vergleich spricht für einen Beitrag der Backhefe.",
+          "bars": [
+            {
+              "label": "Mit Backhefe",
+              "value": 8
+            },
+            {
+              "label": "Ohne Backhefe",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Wiederholung",
+          "readout": "Kleine Unterschiede zwischen Wiederholungen sind sichtbar.",
+          "bars": [
+            {
+              "label": "Mit Backhefe",
+              "value": 9
+            },
+            {
+              "label": "Ohne Backhefe",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Auffällige Kontrolle",
+          "readout": "Das Signal ohne Hefe verlangt eine zusätzliche Erklärung.",
+          "bars": [
+            {
+              "label": "Mit Backhefe",
+              "value": 8
+            },
+            {
+              "label": "Ohne Backhefe",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "label": "Ohne Kontrolle",
+          "readout": "Ohne Bezugsmessung lässt sich die Ursache des Signals weniger gut beurteilen.",
+          "bars": [
+            {
+              "label": "Mit Backhefe",
+              "value": 8
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

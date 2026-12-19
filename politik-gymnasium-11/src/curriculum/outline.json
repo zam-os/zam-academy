@@ -1,0 +1,506 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "LB 1",
+      "hours": {
+        "basis": "ca. 11 Std.",
+        "swg": "ca. 17 Std."
+      },
+      "title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+      "shortTitle": "Demografie & Werte",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": "LB 2",
+      "hours": {
+        "basis": "ca. 12 Std.",
+        "swg": "ca. 17 Std."
+      },
+      "title": "Politische Willensbildung im Medienzeitalter reflektieren",
+      "shortTitle": "Medien & Diskurs",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4.9 19.1C1 15.2 1 8.8 4.9 4.9\"/><path d=\"M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5\"/><path d=\"M19.1 4.9C23 8.8 23 15.2 19.1 19.1\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": "LB 3",
+      "hours": {
+        "basis": "ca. 12 Std.",
+        "swg": "ca. 17 Std."
+      },
+      "title": "Für den demokratischen Rechtsstaat eintreten",
+      "shortTitle": "Rechtsstaat & Schutz",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 4v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V7l8-4Z\"/><path d=\"M9 12l2 2 4-4\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": "LB 4",
+      "hours": {
+        "basis": "ca. 8 Std.",
+        "swg": "ca. 14 Std."
+      },
+      "title": "Die föderale Demokratie Deutschlands mitgestalten",
+      "shortTitle": "Föderalismus & Land",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M5 10V19M10 10V19M14 10V19M19 10V19\"/><path d=\"M3 19h18\"/><path d=\"M3 10l9-6 9 6\"/></svg>"
+    },
+    {
+      "lb": 5,
+      "code": "LB 5",
+      "hours": {
+        "basis": "ca. 11 Std.",
+        "swg": "ca. 16 Std."
+      },
+      "title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+      "shortTitle": "Global & UN",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18\"/><path d=\"M12 3a14 14 0 0 1 0 18\"/><path d=\"M12 3a14 14 0 0 0 0 18\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-basis",
+      "label": "ISB Bayern · LehrplanPLUS PuG 11 (HG, SG, NTG, MuG, WWG · zweistündig)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/zweistuendig"
+    },
+    {
+      "id": "lehrplan-swg",
+      "label": "ISB Bayern · LehrplanPLUS PuG 11 (SWG · dreistündig)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/dreistuendig"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug"
+    },
+    {
+      "id": "gg",
+      "label": "Grundgesetz · amtliches Inhaltsverzeichnis",
+      "url": "https://www.gesetze-im-internet.de/gg/"
+    },
+    {
+      "id": "gg-art1",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "id": "gg-art2",
+      "label": "Grundgesetz · Art. 2 (Freie Entfaltung der Persönlichkeit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_2.html"
+    },
+    {
+      "id": "gg-art3",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "id": "gg-art5",
+      "label": "Grundgesetz · Art. 5 (Meinungs- und Pressefreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "id": "gg-art6",
+      "label": "Grundgesetz · Art. 6 (Ehe und Familie)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_6.html"
+    },
+    {
+      "id": "gg-art9",
+      "label": "Grundgesetz · Art. 9 (Vereinigungsfreiheit und Verbot)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_9.html"
+    },
+    {
+      "id": "gg-art18",
+      "label": "Grundgesetz · Art. 18 (Verwirkung von Grundrechten)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_18.html"
+    },
+    {
+      "id": "gg-art19",
+      "label": "Grundgesetz · Art. 19 (Rechtsweggarantie und Wesensgehalt)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_19.html"
+    },
+    {
+      "id": "gg-art20",
+      "label": "Grundgesetz · Art. 20 (Verfassungsprinzipien, Rechtsstaat, Widerstandsrecht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "id": "gg-art21",
+      "label": "Grundgesetz · Art. 21 (Parteien und Parteiverbot)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "id": "gg-art28",
+      "label": "Grundgesetz · Art. 28 (Verfassungsordnung der Länder und kommunale Selbstverwaltung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_28.html"
+    },
+    {
+      "id": "gg-art29",
+      "label": "Grundgesetz · Art. 29 (Neugliederung des Bundesgebietes)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_29.html"
+    },
+    {
+      "id": "gg-art30",
+      "label": "Grundgesetz · Art. 30 (Zuständigkeit der Länder)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_30.html"
+    },
+    {
+      "id": "gg-art70",
+      "label": "Grundgesetz · Art. 70 (Gesetzgebungszuständigkeit von Bund und Ländern)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_70.html"
+    },
+    {
+      "id": "gg-art72",
+      "label": "Grundgesetz · Art. 72 (Konkurrierende Gesetzgebung und gleichwertige Lebensverhältnisse)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_72.html"
+    },
+    {
+      "id": "gg-art79",
+      "label": "Grundgesetz · Art. 79 (Verfassungsänderung und Ewigkeitsklausel)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "id": "gg-art146",
+      "label": "Grundgesetz · Art. 146 (Geltungsdauer und Volksabstimmung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_146.html"
+    },
+    {
+      "id": "stgb-130",
+      "label": "Strafgesetzbuch · § 130 StGB (Volksverhetzung)",
+      "url": "https://www.gesetze-im-internet.de/stgb/__130.html"
+    },
+    {
+      "id": "agg",
+      "label": "Allgemeines Gleichbehandlungsgesetz (AGG)",
+      "url": "https://www.gesetze-im-internet.de/agg/"
+    },
+    {
+      "id": "beeg",
+      "label": "Bundeselterngeld- und Elternzeitgesetz (BEEG)",
+      "url": "https://www.gesetze-im-internet.de/beeg/"
+    },
+    {
+      "id": "bv-art11",
+      "label": "Bayerische Verfassung · Art. 11 (Gemeinden und Gemeindeverbände)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-11"
+    },
+    {
+      "id": "bv-art74",
+      "label": "Bayerische Verfassung · Art. 74 (Volksbegehren und Volksentscheid)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-74"
+    },
+    {
+      "id": "bv-art75",
+      "label": "Bayerische Verfassung · Art. 75 (Verfassungsänderung per Volksentscheid)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-75"
+    },
+    {
+      "id": "baygo-art18a",
+      "label": "Gemeindeordnung Bayern · Art. 18a (Bürgerbegehren und Bürgerentscheid)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a"
+    },
+    {
+      "id": "baylwg-art63",
+      "label": "Bayerisches Landeswahlgesetz · Art. 63 (Zulassungsantrag Volksbegehren)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayLWG-63"
+    },
+    {
+      "id": "baylwg-art65",
+      "label": "Bayerisches Landeswahlgesetz · Art. 65 (Eintragungsfrist Volksbegehren)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayLWG-65"
+    },
+    {
+      "id": "baylwg-art79",
+      "label": "Bayerisches Landeswahlgesetz · Art. 79 (Ergebnis des Volksentscheids)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayLWG-79"
+    },
+    {
+      "id": "destatis-bevoelkerung",
+      "label": "Statistisches Bundesamt · Bevölkerung in Deutschland",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "destatis-demografie",
+      "label": "Statistisches Bundesamt · Demografischer Wandel in Deutschland",
+      "url": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/_inhalt.html"
+    },
+    {
+      "id": "bmfsfj-elterngeld",
+      "label": "Familienportal des Bundes · Elterngeld",
+      "url": "https://familienportal.de/familienportal/familienleistungen/elterngeld"
+    },
+    {
+      "id": "antidiskriminierung",
+      "label": "Antidiskriminierungsstelle des Bundes",
+      "url": "https://www.antidiskriminierungsstelle.de/DE/startseite/startseite-node.html"
+    },
+    {
+      "id": "bpb-lexikon",
+      "label": "bpb · Das Politiklexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/"
+    },
+    {
+      "id": "bpb-recht",
+      "label": "bpb · Das Rechtslexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/"
+    },
+    {
+      "id": "bpb-demografie",
+      "label": "bpb · Themenfeld Demografischer Wandel",
+      "url": "https://www.bpb.de/themen/soziale-lage/demografischer-wandel/"
+    },
+    {
+      "id": "bpb-demokratie",
+      "label": "bpb · Deutsche Demokratie",
+      "url": "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"
+    },
+    {
+      "id": "bpb-medien",
+      "label": "bpb · Medien und Journalismus",
+      "url": "https://www.bpb.de/themen/medien-journalismus/"
+    },
+    {
+      "id": "bpb-rechtsextremismus",
+      "label": "bpb · Themenfeld Rechtsextremismus",
+      "url": "https://www.bpb.de/themen/rechtsextremismus/"
+    },
+    {
+      "id": "bpb-islamismus",
+      "label": "bpb · Themenfeld Islamismus",
+      "url": "https://www.bpb.de/themen/islamismus/"
+    },
+    {
+      "id": "bpb-linksextremismus",
+      "label": "bpb · Themenfeld Linksextremismus",
+      "url": "https://www.bpb.de/themen/linksextremismus/"
+    },
+    {
+      "id": "bpb-foederalismus",
+      "label": "bpb · Politiklexikon: Föderalismus",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17497/foederalismus/"
+    },
+    {
+      "id": "bpb-globalisierung",
+      "label": "bpb · Themenfeld Globalisierung",
+      "url": "https://www.bpb.de/themen/wirtschaft/globalisierung/"
+    },
+    {
+      "id": "bpb-un",
+      "label": "bpb · Vereinte Nationen",
+      "url": "https://www.bpb.de/themen/internationale-organisationen/vereinte-nationen/"
+    },
+    {
+      "id": "presserat",
+      "label": "Deutscher Presserat · Pressekodex",
+      "url": "https://www.presserat.de/pressekodex.html"
+    },
+    {
+      "id": "eu-dsa",
+      "label": "Europäische Kommission · Digital Services Act (DSA)",
+      "url": "https://digital-strategy.ec.europa.eu/de/policies/digital-services-act-package"
+    },
+    {
+      "id": "bverfg",
+      "label": "Bundesverfassungsgericht · Aufgaben und Verfahren",
+      "url": "https://www.bundesverfassungsgericht.de/DE/Homepage/homepage_node.html"
+    },
+    {
+      "id": "stmi-wahlen",
+      "label": "Bayerisches Staatsministerium des Innern · Wahlen und Abstimmungen",
+      "url": "https://www.stmi.bayern.de/suv/wahlen/index.php"
+    },
+    {
+      "id": "bayern-landtag",
+      "label": "Bayerischer Landtag · Parlament und Aufgaben",
+      "url": "https://www.bayern.landtag.de/"
+    },
+    {
+      "id": "auswaertiges-amt",
+      "label": "Auswärtiges Amt · Deutsche Außenpolitik",
+      "url": "https://www.auswaertiges-amt.de/de"
+    },
+    {
+      "id": "bmz",
+      "label": "BMZ · Entwicklungspolitik und globale Kooperation",
+      "url": "https://www.bmz.de/de"
+    },
+    {
+      "id": "unric-home",
+      "label": "UNRIC · Regionales Informationszentrum der Vereinten Nationen",
+      "url": "https://unric.org/de/"
+    },
+    {
+      "id": "unric-charta",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "url": "https://unric.org/de/die-charta-der-vereinten-nationen/"
+    },
+    {
+      "id": "unric-sdg",
+      "label": "UNRIC · 17 Ziele für nachhaltige Entwicklung (SDGs)",
+      "url": "https://unric.org/de/17ziele/"
+    },
+    {
+      "id": "unicef",
+      "label": "UNICEF Deutschland · Kinderhilfswerk der Vereinten Nationen",
+      "url": "https://www.unicef.de/"
+    },
+    {
+      "id": "wiki-demografischer-wandel",
+      "label": "Wikipedia · Demografischer Wandel in Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Demografischer_Wandel_in_Deutschland"
+    },
+    {
+      "id": "wiki-generationenvertrag",
+      "label": "Wikipedia · Generationenvertrag",
+      "url": "https://de.wikipedia.org/wiki/Generationenvertrag"
+    },
+    {
+      "id": "wiki-wertewandel",
+      "label": "Wikipedia · Wertewandel",
+      "url": "https://de.wikipedia.org/wiki/Wertewandel"
+    },
+    {
+      "id": "wiki-individualisierung",
+      "label": "Wikipedia · Individualisierung",
+      "url": "https://de.wikipedia.org/wiki/Individualisierung"
+    },
+    {
+      "id": "wiki-vierte-gewalt",
+      "label": "Wikipedia · Vierte Gewalt",
+      "url": "https://de.wikipedia.org/wiki/Vierte_Gewalt"
+    },
+    {
+      "id": "wiki-presserat",
+      "label": "Wikipedia · Deutscher Presserat",
+      "url": "https://de.wikipedia.org/wiki/Deutscher_Presserat"
+    },
+    {
+      "id": "wiki-infotainment",
+      "label": "Wikipedia · Infotainment",
+      "url": "https://de.wikipedia.org/wiki/Infotainment"
+    },
+    {
+      "id": "wiki-social-bot",
+      "label": "Wikipedia · Bot (inkl. Social Bots)",
+      "url": "https://de.wikipedia.org/wiki/Bot"
+    },
+    {
+      "id": "wiki-verschwoerungstheorie",
+      "label": "Wikipedia · Verschwörungstheorie",
+      "url": "https://de.wikipedia.org/wiki/Verschw%C3%B6rungstheorie"
+    },
+    {
+      "id": "wiki-desinformation",
+      "label": "Wikipedia · Desinformation",
+      "url": "https://de.wikipedia.org/wiki/Desinformation"
+    },
+    {
+      "id": "wiki-dsa",
+      "label": "Wikipedia · Gesetz über digitale Dienste (DSA)",
+      "url": "https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_digitale_Dienste"
+    },
+    {
+      "id": "wiki-pressefreiheit",
+      "label": "Wikipedia · Pressefreiheit",
+      "url": "https://de.wikipedia.org/wiki/Pressefreiheit"
+    },
+    {
+      "id": "wiki-rechtsstaat",
+      "label": "Wikipedia · Rechtsstaat",
+      "url": "https://de.wikipedia.org/wiki/Rechtsstaat"
+    },
+    {
+      "id": "wiki-unschuldsvermutung",
+      "label": "Wikipedia · Unschuldsvermutung",
+      "url": "https://de.wikipedia.org/wiki/Unschuldsvermutung"
+    },
+    {
+      "id": "wiki-extremismus",
+      "label": "Wikipedia · Extremismus",
+      "url": "https://de.wikipedia.org/wiki/Extremismus"
+    },
+    {
+      "id": "wiki-wehrhafte-demokratie",
+      "label": "Wikipedia · Streitbare Demokratie",
+      "url": "https://de.wikipedia.org/wiki/Streitbare_Demokratie"
+    },
+    {
+      "id": "wiki-populismus",
+      "label": "Wikipedia · Populismus",
+      "url": "https://de.wikipedia.org/wiki/Populismus"
+    },
+    {
+      "id": "wiki-zivilcourage",
+      "label": "Wikipedia · Zivilcourage",
+      "url": "https://de.wikipedia.org/wiki/Zivilcourage"
+    },
+    {
+      "id": "wiki-foederalismus-de",
+      "label": "Wikipedia · Föderalismus in Deutschland",
+      "url": "https://de.wikipedia.org/wiki/F%C3%B6deralismus_in_Deutschland"
+    },
+    {
+      "id": "wiki-zentralismus",
+      "label": "Wikipedia · Zentralismus",
+      "url": "https://de.wikipedia.org/wiki/Zentralismus"
+    },
+    {
+      "id": "wiki-subsidiaritaet",
+      "label": "Wikipedia · Subsidiarität",
+      "url": "https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t"
+    },
+    {
+      "id": "wiki-volksbegehren-by",
+      "label": "Wikipedia · Volksgesetzgebung in Bayern",
+      "url": "https://de.wikipedia.org/wiki/Volksgesetzgebung_in_Bayern"
+    },
+    {
+      "id": "wiki-buergerentscheid",
+      "label": "Wikipedia · Bürgerentscheid",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCrgerentscheid"
+    },
+    {
+      "id": "wiki-globalisierung",
+      "label": "Wikipedia · Globalisierung",
+      "url": "https://de.wikipedia.org/wiki/Globalisierung"
+    },
+    {
+      "id": "wiki-un",
+      "label": "Wikipedia · Vereinte Nationen",
+      "url": "https://de.wikipedia.org/wiki/Vereinte_Nationen"
+    },
+    {
+      "id": "wiki-un-sicherheitsrat",
+      "label": "Wikipedia · Sicherheitsrat der Vereinten Nationen",
+      "url": "https://de.wikipedia.org/wiki/Sicherheitsrat_der_Vereinten_Nationen"
+    },
+    {
+      "id": "wiki-sdg",
+      "label": "Wikipedia · Ziele für nachhaltige Entwicklung",
+      "url": "https://de.wikipedia.org/wiki/Ziele_f%C3%BCr_nachhaltige_Entwicklung"
+    },
+    {
+      "id": "wiki-global-governance",
+      "label": "Wikipedia · Global Governance",
+      "url": "https://de.wikipedia.org/wiki/Global_Governance"
+    },
+    {
+      "id": "wiki-int-regime",
+      "label": "Wikipedia · Regimetheorie (Internationale Regime)",
+      "url": "https://de.wikipedia.org/wiki/Regimetheorie"
+    },
+    {
+      "id": "wiki-paris-klima",
+      "label": "Wikipedia · Übereinkommen von Paris",
+      "url": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris"
+    },
+    {
+      "id": "wiki-montreal-protokoll",
+      "label": "Wikipedia · Montreal-Protokoll",
+      "url": "https://de.wikipedia.org/wiki/Montreal-Protokoll"
+    },
+    {
+      "id": "wiki-glokalisierung",
+      "label": "Wikipedia · Glokalisierung",
+      "url": "https://de.wikipedia.org/wiki/Glokalisierung"
+    }
+  ]
+}

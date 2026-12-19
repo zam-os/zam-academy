@@ -1,0 +1,2002 @@
+[
+	{
+		"id": "d10-schreibformen-kombinieren",
+		"stage": "schreiben",
+		"title": "Erzählen, informieren, argumentieren: Grundformen kombinieren",
+		"skill": "Verbinde die Grundformen schriftlicher Darstellung gezielt, etwa eine erzählende Passage zur Veranschaulichung in einem Kommentar.",
+		"bindings": [
+			"3.1",
+			"3.2"
+		],
+		"paragraphs": [
+			"Die drei Grundformen schriftlicher Darstellung sind Erzählen, Informieren und Argumentieren. In vielen Texten kommen sie kombiniert vor: Ein Kommentar beginnt mit einer kurzen Szene, informiert dann über Fakten und argumentiert schließlich für eine Position. Entscheidend ist, dass jede Form eine Funktion erfüllt. Die erzählende oder schildernde Passage veranschaulicht ein Problem oder unterhält, die informierende schafft eine sachliche Grundlage, die argumentierende begründet ein Urteil.",
+			"Beispiel für den Einstieg eines Kommentars über Lärm in der Mensa: „Kaum hat Leonie sich gesetzt, dröhnt das Geschirrklappern so laut, dass sie ihre Freundin gegenüber nicht mehr versteht.“ Diese erzählende Passage holt die Leser in die Situation. Es folgt eine Information: „Gemessen wurden in der Mittagspause Werte wie an einer Hauptstraße.“ Dann kommt das Argument: „Wer in der Pause nicht abschalten kann, lernt danach schlechter.“ Achte beim Wechsel der Formen auf Überleitungen und auf das Tempus: Erzählt wird oft im Präteritum oder szenischen Präsens, informiert und argumentiert im Präsens."
+		],
+		"material": "Entwurf eines Kommentars für die Schülerzeitung zum Thema „Ruheraum für die Mittagspause“:\n„Ein Ruheraum ist sinnvoll. Es gibt viele Gründe. Erstens ist es in der Mensa laut. Zweitens brauchen Schüler Erholung. Drittens haben andere Schulen auch einen. Deshalb sollte unsere Schule einen Ruheraum einrichten.“\nRückmeldung der Redaktion: „Inhaltlich richtig, aber trocken. Uns fehlt ein Bild der Situation und eine Information, die wir überprüfen können.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Kombiniere die Grundformen mit klarer Funktion: Erzählen veranschaulicht, Informieren schafft Grundlagen, Argumentieren begründet. Überleitungen verbinden die Teile.",
+		"lehrplan": "D10 · 3.1 / 3.2",
+		"check": {
+			"wrong": "Sie ersetzt die Begründung der These.",
+			"explanation": "Die erzählende Passage veranschaulicht das Problem und holt die Leser in die Situation. Die Begründung leistet weiterhin der argumentierende Teil."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Einstieg erfüllt den Wunsch der Redaktion nach einem Bild der Situation?",
+				"options": [
+					"„Halb eins: Tabletts klappern, Stühle schaben, und Ben hält sich die Ohren zu, während er sein Vokabelheft aufschlägt.“",
+					"„Ein Ruheraum ist sinnvoll.“",
+					"„In diesem Kommentar geht es um einen Ruheraum.“"
+				],
+				"answer": "„Halb eins: Tabletts klappern, Stühle schaben, und Ben hält sich die Ohren zu, während er sein Vokabelheft aufschlägt.“",
+				"feedback": "Die schildernde Passage macht den Lärm erfahrbar. Die anderen Sätze kündigen nur an oder behaupten."
+			},
+			{
+				"prompt": "Welcher Satz ergänzt eine überprüfbare Information?",
+				"options": [
+					"„Laut Hausmeister stehen im zweiten Stock zwei Räume in der Mittagspause leer.“",
+					"„Jeder weiß doch, dass Ruhe guttut.“",
+					"„Ein Ruheraum wäre einfach toll.“"
+				],
+				"answer": "„Laut Hausmeister stehen im zweiten Stock zwei Räume in der Mittagspause leer.“",
+				"feedback": "Die Angabe hat eine Quelle und lässt sich prüfen. Sie macht die Forderung umsetzbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe für den Kommentar einen neuen Einstieg mit einer kurzen erzählenden oder schildernden Passage und leite zur These über.",
+				"model": "Halb eins in der Mensa: Tabletts klappern, Stühle schaben, an jedem Tisch wird gerufen. Ben hält sich die Ohren zu und schlägt trotzdem sein Vokabelheft auf, denn in der sechsten Stunde schreibt er einen Test. Er ist nicht der Einzige, der in der Mittagspause einen ruhigen Ort sucht und keinen findet. Deshalb sollte unsere Schule einen Ruheraum einrichten.",
+				"criteria": [
+					"Anschauliche Szene",
+					"Überleitung zur These",
+					"Passendes Tempus"
+				]
+			},
+			"2": {
+				"prompt": "Überarbeite den ganzen Kommentar: Kombiniere eine erzählende Passage, einen informierenden Teil mit einer überprüfbaren Angabe und zwei begründete Argumente. Markiere in Klammern, welche Grundform jeder Abschnitt hat.",
+				"model": "(erzählend) Halb eins in der Mensa: Tabletts klappern, Stühle schaben, und Ben hält sich die Ohren zu, während er für den Test in der sechsten Stunde lernt. (informierend) Laut Hausmeister stehen im zweiten Stock zwei Räume in der Mittagspause leer; die Schülervertretung könnte die Aufsicht organisieren. (argumentierend) Ein Ruheraum hilft erstens denen, die vor einem Test noch einmal konzentriert wiederholen wollen. Zweitens brauchen gerade Fahrschüler mit langen Tagen eine echte Pause, um am Nachmittag aufnahmefähig zu bleiben. Ein Raum, der ohnehin leer steht, kostet die Schule fast nichts. Deshalb sollte die Schulleitung den Versuch noch in diesem Halbjahr wagen.",
+				"criteria": [
+					"Drei Grundformen",
+					"Überprüfbare Information",
+					"Zwei begründete Argumente"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Kommentar, drei Grundformen",
+			"steps": [
+				{
+					"label": "Erzählen",
+					"text": "veranschaulichen",
+					"detail": "Eine Szene holt die Leser in die Situation und macht das Problem erfahrbar.",
+					"blocks": [
+						{
+							"text": "„Tabletts klappern, Ben hält sich die Ohren zu …“",
+							"label": "Szene",
+							"tone": "subject"
+						},
+						{
+							"text": "Interesse wecken",
+							"label": "Funktion",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Informieren",
+					"text": "Grundlage schaffen",
+					"detail": "Eine überprüfbare Angabe macht die Forderung realistisch.",
+					"blocks": [
+						{
+							"text": "zwei Räume stehen leer",
+							"label": "Information",
+							"tone": "subject"
+						},
+						{
+							"text": "laut Hausmeister",
+							"label": "Quelle",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Argumentieren",
+					"text": "begründen",
+					"detail": "Begründete Argumente führen zur Forderung.",
+					"blocks": [
+						{
+							"text": "konzentriert wiederholen",
+							"label": "Argument 1",
+							"tone": "predicate"
+						},
+						{
+							"text": "echte Pause für Fahrschüler",
+							"label": "Argument 2",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Ein Ruheraum ist sinnvoll. Es gibt viele Gründe.“",
+						"label": "Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Schreibe einen Kommentar für eure Schülerzeitung oder Schulwebseite zu einem Thema, das deine Klasse betrifft. Lass ihn von der Redaktion prüfen, ob alle drei Grundformen eine klare Funktion haben."
+	},
+	{
+		"id": "d10-stilmittel-gestalten",
+		"stage": "schreiben",
+		"title": "Mit Nominalstil, Perspektivwechsel, Ironie und Pointe gestalten",
+		"skill": "Setze sprachliche Mittel und Stilebenen gezielt ein und orientiere dich dabei an Vorbildern aus Journalismus und Literatur.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Gute Texte setzen sprachliche Mittel bewusst ein. Der Nominalstil verdichtet Informationen durch Substantive („Die Einführung des Ruheraums erfolgt nach Prüfung der Aufsichtsfrage“); er wirkt sachlich, kann aber schwerfällig werden. Der Verbalstil ist lebendiger („Sobald die Aufsicht geklärt ist, führen wir den Ruheraum ein“). Ein Perspektivwechsel lässt ein Thema aus einer ungewohnten Sicht erscheinen, etwa aus der Sicht eines Schulranzens oder einer Lehrkraft.",
+			"Ironie sagt etwas anderes, als gemeint ist; der Leser erkennt das am Zusammenhang („Wie schön, dass der Bus pünktlich zum Unterrichtsende abfährt, während wir noch Hausaufgaben notieren“). Eine Pointe ist ein überraschender, zugespitzter Schluss. Journalistische Glossen nutzen Ironie und Pointe, um Missstände zu kritisieren. Wähle die Stilebene passend zur Schreibsituation: gehoben in einer Rede, neutral in einem Bericht, umgangssprachlich nur gezielt, etwa in einer Figurenrede."
+		],
+		"material": "Glosse aus einer Schülerzeitung (Übungstext): „Hurra, die Hausaufgabenplattform!“\n„Endlich ist sie da, die neue Plattform, die uns das Leben erleichtert. Man meldet sich nur viermal an, bestätigt drei E-Mails und findet die Aufgabe dann in Ordner sieben, Unterordner zwölf. Praktisch ist auch, dass sie abends um neun abstürzt, genau dann, wenn alle gleichzeitig abgeben. So lernen wir fürs Leben: Geduld. Nur Deutsch lernen wir nicht mehr, denn die Aufgabe heißt dort ‚Aufsatz Erötterung‘.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nominalstil verdichtet, Verbalstil belebt. Perspektivwechsel, Ironie und Pointe schärfen Kritik, wenn sie zur Schreibsituation und Stilebene passen.",
+		"lehrplan": "D10 · 3.1",
+		"check": {
+			"wrong": "Eine Aufzählung von Fakten",
+			"explanation": "Eine Pointe ist ein überraschender, zugespitzter Schluss. In der Glosse ist es der Rechtschreibfehler in der Aufgabe selbst."
+		},
+		"cases": [
+			{
+				"prompt": "Woran erkennst du, dass „die uns das Leben erleichtert“ ironisch gemeint ist?",
+				"options": [
+					"Die folgenden Beispiele zeigen das Gegenteil: viele Anmeldungen, Abstürze, verschachtelte Ordner.",
+					"Der Satz ist in Anführungszeichen gesetzt.",
+					"Der Satz ist sehr kurz."
+				],
+				"answer": "Die folgenden Beispiele zeigen das Gegenteil: viele Anmeldungen, Abstürze, verschachtelte Ordner.",
+				"feedback": "Ironie erkennt man am Widerspruch zwischen Aussage und Zusammenhang."
+			},
+			{
+				"prompt": "Welcher Satz ist im Nominalstil formuliert?",
+				"options": [
+					"„Die Behebung der Störung erfolgt nach Prüfung durch die Systembetreuung.“",
+					"„Sobald die Systembetreuung den Fehler gefunden hat, behebt sie ihn.“",
+					"„Die Plattform stürzt ab.“"
+				],
+				"answer": "„Die Behebung der Störung erfolgt nach Prüfung durch die Systembetreuung.“",
+				"feedback": "Die Handlungen stecken in Substantiven: Behebung, Störung, Prüfung. Das Verb „erfolgt“ trägt kaum Bedeutung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere den Satz „Die Abgabe der Hausaufgaben erfolgt nach erfolgreicher Anmeldung auf der Plattform“ in Verbalstil um und schreibe einen ironischen Satz über ein anderes Ärgernis im Schulalltag.",
+				"model": "Verbalstil: Sobald du dich auf der Plattform angemeldet hast, kannst du deine Hausaufgaben abgeben. Ironischer Satz: Wie rücksichtsvoll, dass der Getränkeautomat genau in der großen Pause leer ist; so bleibt mehr Zeit für Gespräche in der Schlange.",
+				"criteria": [
+					"Verbalstil korrekt",
+					"Ironie erkennbar",
+					"Bezug zum Schulalltag"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine kurze Glosse zu einem Ärgernis an deiner Schule. Nutze Ironie, einen Perspektivwechsel oder eine gezielt gewählte Stilebene und ende mit einer Pointe. Erkläre danach in zwei Sätzen deine Mittel.",
+				"model": "Ich bin der Fahrradständer vor dem Haupteingang, und ich bin stolz: Auf meine zwanzig Plätze passen jeden Morgen sechzig Räder. Manche liegen übereinander wie Liebende, andere lehnen erschöpft an der Hauswand. Die Schulleitung lobt mich als Beitrag zum Klimaschutz. Nur eine Bitte habe ich: Wer mich das nächste Mal lobt, möge doch mit dem Rad kommen. Erklärung: Der Perspektivwechsel lässt den Fahrradständer selbst sprechen und macht die Überfüllung anschaulich. Die Pointe am Ende kritisiert ironisch, dass Klimaschutz gelobt, aber nicht gelebt wird.",
+				"criteria": [
+					"Ironie oder Perspektivwechsel",
+					"Pointe am Schluss",
+					"Mittel erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Gedanke, drei Gestaltungen",
+			"steps": [
+				{
+					"label": "Nominalstil",
+					"text": "verdichtet",
+					"detail": "Substantive tragen die Handlung. Das wirkt sachlich, aber schwerfällig.",
+					"blocks": [
+						{
+							"text": "Die Behebung der Störung",
+							"label": "Substantive",
+							"tone": "subject"
+						},
+						{
+							"text": "erfolgt",
+							"label": "blasses Verb",
+							"tone": "predicate"
+						},
+						{
+							"text": "nach Prüfung",
+							"label": "Substantiv",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ironie",
+					"text": "das Gegenteil meinen",
+					"detail": "Lob und Wirklichkeit widersprechen sich. Der Leser erkennt die Kritik.",
+					"blocks": [
+						{
+							"text": "„die uns das Leben erleichtert“",
+							"label": "Lob",
+							"tone": "subject"
+						},
+						{
+							"text": "viermal anmelden, Absturz um neun",
+							"label": "Wirklichkeit",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Pointe",
+					"text": "überraschend zuspitzen",
+					"detail": "Der Schluss überrascht: Die Plattform selbst schreibt „Erötterung“ falsch.",
+					"blocks": [
+						{
+							"text": "„Nur Deutsch lernen wir nicht mehr“",
+							"label": "Zuspitzung",
+							"tone": "predicate"
+						},
+						{
+							"text": "‚Aufsatz Erötterung‘",
+							"label": "Überraschung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Die Plattform funktioniert schlecht.",
+						"label": "Gedanke",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Sammle Glossen aus Zeitungen oder Online-Magazinen und markiere Ironie, Perspektivwechsel und Pointe. Stellt in der Klasse die Glosse vor, die euch sprachlich am meisten überzeugt."
+	},
+	{
+		"id": "d10-mitschrift",
+		"stage": "schreiben",
+		"title": "Strukturiert mitschreiben und protokollieren",
+		"skill": "Verfasse eigenständig strukturierte Mitschriften von Diskussionen und Präsentationen, auch als Verlaufs- oder Ergebnisprotokoll.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Eine Mitschrift hält während einer Diskussion oder Präsentation das Wichtigste fest. Du schreibst in Stichworten, kürzt ab und ordnest von Anfang an: Thema oben, links Hauptpunkte, rechts Einzelheiten oder Fragen. Formalisierte Formen sind das Verlaufsprotokoll, das den Gang einer Sitzung mit Redebeiträgen in der Reihenfolge wiedergibt, und das Ergebnisprotokoll, das nur Beschlüsse und Ergebnisse festhält.",
+			"Ein Protokoll hat einen festen Kopf: Anlass, Datum, Ort, Beginn und Ende, Anwesende, Protokollführung und Tagesordnung. Es steht im Präsens; Redebeiträge gibst du in indirekter Rede im Konjunktiv wieder („Ben betont, Apps seien hilfreich“). Beispiel für einen Eintrag in einem Ergebnisprotokoll: „Beschluss: Die Klasse beantragt beim Schulforum eine Probephase mit Schultablets. Abstimmung: 21 dafür, 3 dagegen, 2 Enthaltungen.“ Am Ende unterschreiben Protokollführung und Sitzungsleitung."
+		],
+		"material": "Stichwortmitschrift von Aylin während der Klassendiskussion über Schultablets (Klasse 10c, Mittwoch, 2. Dezember):\n– Sophie leitet; Thema: Handys/Tablets im Unterricht?\n– Ben: dafür! Recherche, Vokabel-Apps, Arbeitswelt\n– Mara: dagegen, Ablenkung, nicht alle haben Geräte\n– Herr Ott: Schultablets mit Regeln?\n– Abstimmung Probephase Schultablets: 21 ja, 3 nein, 2 Enthaltung\n– offen: wer macht die Regeln? → nächstes Schulforum",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Mitschriften ordnest du von Anfang an in Stichworten. Ein Protokoll hat einen festen Kopf, steht im Präsens und gibt Beiträge in indirekter Rede wieder; das Ergebnisprotokoll hält nur Ergebnisse fest.",
+		"lehrplan": "D10 · 3.1",
+		"check": {
+			"wrong": "Alle Redebeiträge wörtlich in der Reihenfolge",
+			"explanation": "Das Ergebnisprotokoll hält nur Beschlüsse und Ergebnisse fest. Die Wiedergabe des Verlaufs ist Aufgabe des Verlaufsprotokolls."
+		},
+		"cases": [
+			{
+				"prompt": "Wie gibst du Bens Beitrag im Protokoll richtig wieder?",
+				"options": [
+					"„Ben betont, Apps seien für das Vokabellernen hilfreich.“",
+					"„Ben: dafür!“",
+					"„Ben hat gesagt: ‚Apps sind voll hilfreich.‘“"
+				],
+				"answer": "„Ben betont, Apps seien für das Vokabellernen hilfreich.“",
+				"feedback": "Im Protokoll stehen Beiträge im Präsens und in indirekter Rede mit Konjunktiv. Stichworte gehören in die Mitschrift."
+			},
+			{
+				"prompt": "Welcher Eintrag aus Aylins Mitschrift gehört in ein Ergebnisprotokoll?",
+				"options": [
+					"Die Abstimmung über die Probephase mit 21 Ja-Stimmen",
+					"Bens Ausruf „dafür!“",
+					"Wer die Diskussion geleitet hat, als Redebeitrag"
+				],
+				"answer": "Die Abstimmung über die Probephase mit 21 Ja-Stimmen",
+				"feedback": "Das Ergebnisprotokoll hält Beschlüsse und Ergebnisse fest. Einzelne Ausrufe gehören nicht hinein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe den Kopf eines Protokolls für die Klassendiskussion und gib die Beiträge von Ben und Mara in indirekter Rede wieder.",
+				"model": "Protokoll der Klassendiskussion der 10c. Datum: Mittwoch, 2. Dezember. Ort: Klassenzimmer 214. Beginn: 10 Uhr, Ende: 10:40 Uhr. Anwesend: 26 Schülerinnen und Schüler, Herr Ott. Leitung: Sophie. Protokoll: Aylin. Tagesordnung: Handys und Tablets im Unterricht. Ben spricht sich für eine Nutzung aus; Geräte erleichterten die Recherche und das Vokabellernen und seien in der Arbeitswelt üblich. Mara widerspricht, Nachrichten lenkten ab, und nicht alle hätten ein eigenes Gerät.",
+				"criteria": [
+					"Vollständiger Kopf",
+					"Indirekte Rede",
+					"Präsens"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse aus Aylins Mitschrift ein Ergebnisprotokoll. Halte Ergebnis, Abstimmung und offene Frage fest und schließe formal korrekt ab.",
+				"model": "Ergebnisprotokoll der Klassendiskussion der 10c. Datum: Mittwoch, 2. Dezember. Ort: Raum 214. Anwesend: 26 Schülerinnen und Schüler, Herr Ott. Leitung: Sophie. Protokoll: Aylin. Tagesordnung: Handys und Tablets im Unterricht. Ergebnis: Die Klasse sieht Vorteile digitaler Geräte für Recherche und Vokabellernen, befürchtet aber Ablenkung und ungleiche Ausstattung. Beschluss: Die Klasse beantragt beim Schulforum eine Probephase mit Schultablets. Abstimmung: 21 dafür, 3 dagegen, 2 Enthaltungen. Offen: Wer die Nutzungsregeln festlegt, klärt das nächste Schulforum. Unterschriften: Sophie (Leitung), Aylin (Protokoll).",
+				"criteria": [
+					"Nur Ergebnisse",
+					"Abstimmung und offene Frage",
+					"Formaler Abschluss"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Von der Mitschrift zum Protokoll",
+			"steps": [
+				{
+					"label": "Mitschrift",
+					"text": "Stichworte, geordnet",
+					"detail": "Während der Diskussion: kurz, abgekürzt, aber von Anfang an geordnet.",
+					"blocks": [
+						{
+							"text": "Ben: dafür! Apps, Recherche",
+							"label": "Stichwort",
+							"tone": "detail"
+						},
+						{
+							"text": "offen: Regeln?",
+							"label": "Frage",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Verlaufsprotokoll",
+					"text": "Gang der Sitzung",
+					"detail": "Beiträge in der Reihenfolge, im Präsens und in indirekter Rede.",
+					"blocks": [
+						{
+							"text": "Ben betont, Apps seien hilfreich.",
+							"label": "Beitrag 1",
+							"tone": "subject"
+						},
+						{
+							"text": "Mara entgegnet, Nachrichten lenkten ab.",
+							"label": "Beitrag 2",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Ergebnisprotokoll",
+					"text": "nur Ergebnisse",
+					"detail": "Beschlüsse, Abstimmungen und offene Fragen, ohne den Verlauf.",
+					"blocks": [
+						{
+							"text": "Probephase beantragen",
+							"label": "Beschluss",
+							"tone": "predicate"
+						},
+						{
+							"text": "21 · 3 · 2",
+							"label": "Abstimmung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Klassendiskussion über Schultablets",
+						"label": "Anlass",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Übernimm in der nächsten Diskussion oder Präsentation im Unterricht die Protokollführung. Vergleicht danach zwei Mitschriften derselben Stunde: Was haben beide festgehalten, was fehlt?"
+	},
+	{
+		"id": "d10-exzerpt-zitieren",
+		"stage": "schreiben",
+		"title": "Exzerpieren, zitieren und Quellen nachweisen",
+		"skill": "Fertige ein Exzerpt an, baue Zitate sprachlich und formal richtig in eigene Texte ein und weise Quellen korrekt nach.",
+		"bindings": [
+			"2.1",
+			"3.1"
+		],
+		"paragraphs": [
+			"Ein Exzerpt ist ein geordneter Auszug aus einem Text für eine bestimmte Fragestellung. Es beginnt mit der vollständigen Quellenangabe und hält dann die für dich wichtigen Aussagen fest: in eigenen Worten und dazu ausgewählte wörtliche Zitate mit Seiten- oder Zeilenangabe. So kannst du später schreiben, ohne den Text noch einmal ganz zu lesen, und weißt genau, was von wem stammt.",
+			"Ein wörtliches Zitat steht in Anführungszeichen und wird nicht verändert. Lässt du etwas aus, markierst du es mit […]; passt du ein Wort an deinen Satz an, steht die Änderung in eckigen Klammern. Baue Zitate in deine Sätze ein, statt sie unverbunden hinzustellen. Beispiel: Kant nennt die Aufklärung den „Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit“ (Kant 1784, S. 481). Für sinngemäße Wiedergaben verwendest du indirekte Rede oder „vgl.“. Am Ende des Textes stehen alle Quellen im Literaturverzeichnis, bei Internetquellen mit Adresse und Abrufdatum."
+		],
+		"material": "Ausschnitt aus Leonies Facharbeit über Kant:\n„Kant sagt, Aufklärung ist der Ausgang aus der Unmündigkeit. ‚Faulheit und Feigheit sind die Ursachen‘. Das finde ich richtig. Viele Menschen denken nicht selbst.“\nQuelle in ihrem Literaturverzeichnis: „Kant, Internet“.\nVorliegende Angaben: Immanuel Kant: Beantwortung der Frage: Was ist Aufklärung? In: Berlinische Monatsschrift, Dezember 1784, S. 481 bis 494. Online bei Wikisource.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"kant",
+			"lehrplan"
+		],
+		"takeaway": "Ein Exzerpt beginnt mit der Quelle und hält Aussagen in eigenen Worten und ausgewählte Zitate mit Fundstelle fest. Zitate bleiben unverändert, Auslassungen stehen in […], und jede Quelle wird nachgewiesen.",
+		"lehrplan": "D10 · 2.1 / 3.1",
+		"check": {
+			"wrong": "Mit drei Punkten ohne Klammern",
+			"explanation": "Eine Auslassung im Zitat markierst du mit eckigen Klammern um drei Punkte: […]. So ist sichtbar, dass du gekürzt hast."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Fassung baut das Kant-Zitat korrekt ein?",
+				"options": [
+					"Kant nennt „Faulheit und Feigheit“ als Ursachen dafür, dass viele Menschen unmündig bleiben (Kant 1784, S. 481).",
+					"‚Faulheit und Feigheit sind die Ursachen‘. Das finde ich richtig.",
+					"Kant sagt, dass Faulheit und Feigheit die Ursachen sind, Zitat Ende."
+				],
+				"answer": "Kant nennt „Faulheit und Feigheit“ als Ursachen dafür, dass viele Menschen unmündig bleiben (Kant 1784, S. 481).",
+				"feedback": "Das Zitat ist wörtlich, in den eigenen Satz eingebaut und mit Fundstelle belegt."
+			},
+			{
+				"prompt": "Was ist an Leonies Quellenangabe „Kant, Internet“ falsch?",
+				"options": [
+					"Titel, Erscheinungsort und -jahr, Seiten sowie Adresse und Abrufdatum fehlen.",
+					"Der Name Kant ist falsch geschrieben.",
+					"Internetquellen darf man nie verwenden."
+				],
+				"answer": "Titel, Erscheinungsort und -jahr, Seiten sowie Adresse und Abrufdatum fehlen.",
+				"feedback": "Ein Leser muss die Quelle wiederfinden können. Dafür braucht er alle Angaben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite Leonies Ausschnitt: Gib Kants Definition korrekt wieder, baue das Zitat zu Faulheit und Feigheit richtig ein und schreibe eine vollständige Quellenangabe.",
+				"model": "Kant bestimmt die Aufklärung als „Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit“ (Kant 1784, S. 481). Als Ursachen dafür, dass viele Menschen trotzdem unmündig bleiben, nennt er „Faulheit und Feigheit“ (ebd.). Literaturverzeichnis: Kant, Immanuel: Beantwortung der Frage: Was ist Aufklärung? In: Berlinische Monatsschrift, Dezember 1784, S. 481 bis 494. Online bei Wikisource, abgerufen am 5. Dezember.",
+				"criteria": [
+					"Zitate wörtlich und eingebaut",
+					"Fundstellen",
+					"Vollständige Quellenangabe"
+				]
+			},
+			"2": {
+				"prompt": "Lege ein Exzerpt zum Anfang von Kants Aufsatz für die Fragestellung „Was hindert Menschen am Selbstdenken?“ an. Verbinde eigene Formulierungen mit zwei kurzen Zitaten.",
+				"model": "Quelle: Kant, Immanuel: Beantwortung der Frage: Was ist Aufklärung? Berlinische Monatsschrift, Dezember 1784, S. 481 bis 494. Fragestellung: Was hindert Menschen am Selbstdenken? Kernaussage: Menschen bleiben unmündig, obwohl sie Verstand haben, weil ihnen Entschluss und Mut fehlen, ihn ohne fremde Leitung zu gebrauchen; Kant nennt diese Unmündigkeit „selbst verschuldet“ (S. 481). Ursachen: Bequemlichkeit und Angst; im Original „Faulheit und Feigheit“ (S. 481). Folgerung für meine Arbeit: Selbstdenken ist eine Frage des Mutes und muss geübt werden.",
+				"criteria": [
+					"Quelle und Fragestellung",
+					"Eigene Worte",
+					"Zwei Zitate mit Fundstelle"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Zitat richtig einbauen",
+			"steps": [
+				{
+					"label": "Einbetten",
+					"text": "in den eigenen Satz",
+					"detail": "Das Zitat wird Teil deines Satzes; die Anführungszeichen zeigen, was wörtlich ist.",
+					"blocks": [
+						{
+							"text": "Kant nennt",
+							"label": "eigener Satz",
+							"tone": "subject"
+						},
+						{
+							"text": "„Faulheit und Feigheit“",
+							"label": "Zitat",
+							"tone": "predicate"
+						},
+						{
+							"text": "als Ursachen.",
+							"label": "eigener Satz",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Kürzen",
+					"text": "Auslassung markieren",
+					"detail": "Was du weglässt, markierst du mit […]. Der Wortlaut bleibt sonst unverändert.",
+					"blocks": [
+						{
+							"text": "„Unmündigkeit ist das Unvermögen,",
+							"label": "Zitat",
+							"tone": "predicate"
+						},
+						{
+							"text": "[…]",
+							"label": "Auslassung",
+							"tone": "detail"
+						},
+						{
+							"text": "ohne Leitung eines anderen“",
+							"label": "Zitat",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Belegen",
+					"text": "Fundstelle angeben",
+					"detail": "Hinter dem Zitat steht die Fundstelle, im Verzeichnis die vollständige Quelle.",
+					"blocks": [
+						{
+							"text": "(Kant 1784, S. 481)",
+							"label": "Kurzbeleg",
+							"tone": "detail"
+						},
+						{
+							"text": "Berlinische Monatsschrift, Dezember 1784",
+							"label": "Verzeichnis",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Faulheit und Feigheit sind die Ursachen“. Das finde ich richtig.",
+						"label": "Leonies Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Lege für deine nächste Facharbeit oder dein nächstes Referat zu jeder Quelle ein Exzerpt an. Prüft euch gegenseitig, ob jedes Zitat wörtlich ist und eine Fundstelle hat."
+	},
+	{
+		"id": "d10-digital-ueberarbeiten",
+		"stage": "schreiben",
+		"title": "Digital schreiben, im Team überarbeiten, im Portfolio dokumentieren",
+		"skill": "Nutze Textverarbeitung und Präsentationsprogramme sicher, überarbeite Texte im Team und dokumentiere den Prozess in einem Portfolio.",
+		"bindings": [
+			"3.1",
+			"3.3"
+		],
+		"paragraphs": [
+			"Textverarbeitungsprogramme erleichtern das Überarbeiten: Mit Formatvorlagen für Überschriften entsteht automatisch ein Inhaltsverzeichnis; mit der Kommentarfunktion geben andere Rückmeldung am Rand; mit „Änderungen nachverfolgen“ bleiben Streichungen und Ergänzungen sichtbar, bis du sie annimmst oder ablehnst. Die Rechtschreibprüfung hilft, ersetzt aber nicht dein eigenes Korrekturlesen, denn sie erkennt etwa „das“ statt „dass“ oft nicht.",
+			"Im Team überarbeitet ihr Texte mit festen Methoden, etwa in einer Schreibkonferenz: Jede Person liest den Text mit einem anderen Schwerpunkt, zum Beispiel Aufbau, Argumente oder Sprache, und kommentiert. In einem Prozess-Portfolio dokumentierst du die Entwicklung: erste Fassung, Rückmeldungen, überarbeitete Fassung und eine kurze Reflexion, was du verändert hast und warum. Beispiel einer Reflexion: „Nach dem Kommentar zu meinem Einstieg habe ich eine Szene ergänzt; der Text wirkt jetzt anschaulicher.“"
+		],
+		"material": "Kommentare am Rand von Emres Erörterung (geteiltes Dokument):\nKommentar 1 (Lina, Schwerpunkt Aufbau): „Dein stärkstes Argument steht am Anfang. Wäre es am Ende nicht wirkungsvoller?“\nKommentar 2 (Jakob, Schwerpunkt Sprache): „Dreimal ‚außerdem‘ hintereinander.“\nKommentar 3 (Jakob): „‚Ich denke das wir‘ → dass“\nEmres Notiz: „Ich habe alles einfach angenommen und die Kommentare gelöscht.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze Kommentarfunktion und Änderungsverfolgung, um Überarbeitungen sichtbar zu machen. Im Prozess-Portfolio dokumentierst du Fassungen, Rückmeldungen und deine Reflexion.",
+		"lehrplan": "D10 · 3.1 / 3.3",
+		"check": {
+			"wrong": "Nur die fertige Endfassung",
+			"explanation": "Ein Prozess-Portfolio zeigt die Entwicklung: frühere Fassungen, Rückmeldungen und eine Reflexion über die Überarbeitung."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist an Emres Vorgehen problematisch?",
+				"options": [
+					"Er prüft die Vorschläge nicht und löscht die Kommentare, sodass sein Überarbeitungsprozess nicht mehr nachvollziehbar ist.",
+					"Er hat zu wenige Kommentare bekommen.",
+					"Er hat die Kommentare zu spät gelesen."
+				],
+				"answer": "Er prüft die Vorschläge nicht und löscht die Kommentare, sodass sein Überarbeitungsprozess nicht mehr nachvollziehbar ist.",
+				"feedback": "Überarbeiten heißt entscheiden, nicht nur annehmen. Und ohne Kommentare fehlt die Grundlage für das Portfolio."
+			},
+			{
+				"prompt": "Welche Methode passt zu den Kommentaren von Lina und Jakob?",
+				"options": [
+					"Schreibkonferenz mit verteilten Schwerpunkten",
+					"Diktat",
+					"Abschreiben aus dem Lehrbuch"
+				],
+				"answer": "Schreibkonferenz mit verteilten Schwerpunkten",
+				"feedback": "Lina achtet auf den Aufbau, Jakob auf die Sprache. Verteilte Schwerpunkte machen die Rückmeldung gründlich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entscheide für jeden der drei Kommentare, ob Emre ihn annehmen sollte, und begründe kurz. Formuliere einen Ersatz für das dreifache „außerdem“.",
+				"model": "Kommentar 1 sollte Emre prüfen und meist annehmen: Bei einer steigernden Argumentation wirkt das stärkste Argument am Ende am meisten nach. Kommentar 2 ist berechtigt, denn die Wiederholung wirkt eintönig; Ersatz: „Hinzu kommt …“, „Ein weiterer Grund ist …“, „Schwerer wiegt jedoch …“. Kommentar 3 ist richtig, denn „dass“ leitet hier einen Nebensatz ein und ist eine Konjunktion.",
+				"criteria": [
+					"Alle drei entschieden",
+					"Begründungen",
+					"Abwechslungsreiche Konnektoren"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe für Emre eine Portfolio-Reflexion zu seiner Überarbeitung: Was wurde geändert, warum, und was nimmt er sich für den nächsten Text vor?",
+				"model": "Fassung 1 meiner Erörterung habe ich in der Schreibkonferenz von Lina und Jakob kommentieren lassen. Lina hat mich darauf hingewiesen, dass mein stärkstes Argument am Anfang stand; ich habe es ans Ende verschoben, weil es dort den Schluss vorbereitet. Jakob hat Wiederholungen und einen dass-Fehler markiert; ich habe die Konnektoren abwechslungsreicher gestaltet. Beim ersten Mal hatte ich alle Vorschläge ungeprüft angenommen und die Kommentare gelöscht; in Fassung 2 habe ich mit „Änderungen nachverfolgen“ gearbeitet, damit man sieht, was ich verändert habe. Für den nächsten Text nehme ich mir vor, vor der Abgabe gezielt nach das und dass zu suchen.",
+				"criteria": [
+					"Änderungen benannt",
+					"Gründe genannt",
+					"Vorsatz für später"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Der Weg eines Textes im Portfolio",
+			"steps": [
+				{
+					"label": "Erste Fassung",
+					"text": "schreiben und teilen",
+					"detail": "Der Text entsteht mit Formatvorlagen und wird zur Rückmeldung geteilt.",
+					"blocks": [
+						{
+							"text": "Fassung 1",
+							"label": "Datei",
+							"tone": "subject"
+						},
+						{
+							"text": "Überschriften als Formatvorlage",
+							"label": "Werkzeug",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rückmeldung",
+					"text": "Schreibkonferenz",
+					"detail": "Mitschüler kommentieren mit verteilten Schwerpunkten am Rand.",
+					"blocks": [
+						{
+							"text": "Aufbau: stärkstes Argument ans Ende?",
+							"label": "Lina",
+							"tone": "predicate"
+						},
+						{
+							"text": "Sprache: dreimal „außerdem“",
+							"label": "Jakob",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "begründet überarbeiten",
+					"detail": "Mit sichtbaren Änderungen entsteht Fassung 2; die Reflexion erklärt die Entscheidungen.",
+					"blocks": [
+						{
+							"text": "Fassung 2 mit Änderungsverfolgung",
+							"label": "Datei",
+							"tone": "subject"
+						},
+						{
+							"text": "Was habe ich warum geändert?",
+							"label": "Reflexion",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Emres Erörterung",
+						"label": "Text",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Fassung 1",
+					"Kommentare",
+					"Entscheidung",
+					"Fassung 2",
+					"Reflexion"
+				],
+				"active": [
+					0,
+					1,
+					4
+				]
+			}
+		},
+		"extension": "Lege für deine nächste Schulaufgabenvorbereitung ein Prozess-Portfolio an. Arbeitet in einer Schreibkonferenz mit der Kommentarfunktion und vergleicht am Ende erste und letzte Fassung."
+	},
+	{
+		"id": "d10-gliederung",
+		"stage": "schreiben",
+		"title": "Texte adressatengerecht planen und formal gliedern",
+		"skill": "Wähle eine passende thematische Entfaltung und bilde die Struktur deines Textes in einer numerischen oder alphanumerischen Gliederung im Nominalstil ab.",
+		"bindings": [
+			"3.2",
+			"4.2"
+		],
+		"paragraphs": [
+			"Bevor du schreibst, planst du: Für wen schreibst du, und was verlangt der Schreibauftrag? Dann wählst du eine thematische Entfaltung, also die Art, wie sich die Gedanken entwickeln: deskriptiv (beschreibend, etwa bei einem Sachverhalt), explikativ (erklärend, warum etwas so ist) oder argumentativ (begründend). Ordnungssysteme wie Mindmap, Cluster oder Tabelle helfen beim Sammeln; die formale Gliederung bildet anschließend die fertige Struktur ab.",
+			"Eine alphanumerische Gliederung arbeitet mit Großbuchstaben, römischen Ziffern, arabischen Ziffern und Kleinbuchstaben (A, I, 1, a). In einer numerischen Gliederung trägt jeder Unterpunkt die Nummer seines Oberpunkts, ergänzt um eine eigene Ziffer. Gliederungspunkte formulierst du knapp und einheitlich, meist im Nominalstil: „Entlastung der Familien“ statt „Die Familien werden entlastet.“ Wer einen Punkt unterteilt, braucht mindestens zwei Unterpunkte; ein einzelner Unterpunkt gehört in den Oberpunkt."
+		],
+		"material": "Gliederungsentwurf von Paul zur Frage „Sollte der Landkreis Schülerinnen und Schülern den Nahverkehr kostenlos anbieten?“:\nA Einleitung: Bus ist voll\nB Gründe\nI Die Familien werden entlastet.\nII Gewöhnung an Bus und Bahn\n1 man kauft später kein Auto\nIII Kosten?\nC Schluss",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Plane nach Adressat und Auftrag, wähle die thematische Entfaltung und bilde die Struktur formal ab. Gliederungspunkte stehen einheitlich im Nominalstil; wer unterteilt, braucht mindestens zwei Unterpunkte.",
+		"lehrplan": "D10 · 3.2 / 4.2",
+		"check": {
+			"wrong": "Als ganze Sätze mit Verb",
+			"explanation": "Gliederungspunkte formulierst du knapp und einheitlich, meist im Nominalstil. So bleibt die Struktur auf einen Blick erkennbar."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist an Pauls Punkt „II Gewöhnung an Bus und Bahn“ mit nur einem Unterpunkt falsch?",
+				"options": [
+					"Eine Unterteilung braucht mindestens zwei Unterpunkte.",
+					"Römische Ziffern sind in Gliederungen verboten.",
+					"Der Punkt ist zu kurz formuliert."
+				],
+				"answer": "Eine Unterteilung braucht mindestens zwei Unterpunkte.",
+				"feedback": "Ein einzelner Unterpunkt teilt nichts. Paul ergänzt einen zweiten oder nimmt den Gedanken in den Oberpunkt auf."
+			},
+			{
+				"prompt": "Welche Formulierung passt einheitlich zu „II Gewöhnung an Bus und Bahn“?",
+				"options": [
+					"I Entlastung der Familien",
+					"I Die Familien werden entlastet.",
+					"I Familien? Entlastung!"
+				],
+				"answer": "I Entlastung der Familien",
+				"feedback": "Beide Punkte stehen nun im Nominalstil. Die Gliederung wirkt einheitlich und knapp."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite Pauls Gliederung: Formuliere alle Punkte einheitlich im Nominalstil, ergänze bei Punkt II einen zweiten Unterpunkt und mache aus „Kosten?“ einen sinnvollen Gliederungspunkt.",
+				"model": "A Überfüllte Schulbusse als Anlass\nB Gründe für einen kostenlosen Nahverkehr für Schüler\nI Entlastung der Familien\nII Gewöhnung an Bus und Bahn\n1 Verzicht auf ein frühes eigenes Auto\n2 Mehr Selbständigkeit in der Freizeit\nIII Finanzierbarkeit durch Umschichtung im Haushalt des Landkreises\nC Forderung an den Kreistag",
+				"criteria": [
+					"Einheitlicher Nominalstil",
+					"Zwei Unterpunkte bei II",
+					"Sinnvoller Punkt III"
+				]
+			},
+			"2": {
+				"prompt": "Plane einen informierenden Text für Fünftklässler zum Thema „Wie entsteht eine Sturmflut?“. Bestimme Adressaten und thematische Entfaltung und erstelle eine alphanumerische Gliederung mit mindestens zwei Ebenen im Nominalstil.",
+				"model": "Adressaten: Fünftklässler ohne Vorwissen; also kurze Sätze, Erklärung jedes Fachbegriffs, ein Bild. Thematische Entfaltung: explikativ, denn der Text erklärt Ursachen und Abläufe.\nA Die Sturmflut als Gefahr an der Nordsee\nB Entstehung einer Sturmflut\nI Ursachen\n1 Starker Wind vom Meer\n2 Zusammentreffen mit der Flut\nII Ablauf\n1 Aufstauen des Wassers an der Küste\n2 Überflutung bei brechenden Deichen\nC Schutz durch Deiche und Warnsysteme",
+				"criteria": [
+					"Adressaten bestimmt",
+					"Entfaltung begründet",
+					"Korrekte Gliederung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Eine Gliederung entsteht",
+			"steps": [
+				{
+					"label": "Alphanumerisch",
+					"text": "A, I, 1",
+					"detail": "Großbuchstaben, römische und arabische Ziffern ordnen die Ebenen.",
+					"blocks": [
+						{
+							"label": "A",
+							"text": "Überfüllte Schulbusse als Anlass",
+							"tone": "depth-0"
+						},
+						{
+							"label": "B",
+							"text": "Gründe für kostenlosen Nahverkehr",
+							"tone": "depth-0"
+						},
+						{
+							"label": "I",
+							"text": "Entlastung der Familien",
+							"tone": "depth-1"
+						},
+						{
+							"label": "II",
+							"text": "Gewöhnung an Bus und Bahn",
+							"tone": "depth-1"
+						},
+						{
+							"label": "C",
+							"text": "Forderung an den Kreistag",
+							"tone": "depth-0"
+						}
+					]
+				},
+				{
+					"label": "Numerisch",
+					"text": "Nummer des Oberpunkts",
+					"detail": "Jeder Unterpunkt trägt die Nummer seines Oberpunkts und eine eigene Ziffer.",
+					"blocks": [
+						{
+							"label": "1",
+							"text": "Überfüllte Schulbusse als Anlass",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2",
+							"text": "Gründe für kostenlosen Nahverkehr",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2.1",
+							"text": "Entlastung der Familien",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2.2",
+							"text": "Gewöhnung an Bus und Bahn",
+							"tone": "depth-1"
+						},
+						{
+							"label": "3",
+							"text": "Forderung an den Kreistag",
+							"tone": "depth-0"
+						}
+					]
+				},
+				{
+					"label": "Nominalstil",
+					"text": "einheitlich und knapp",
+					"detail": "Aus Sätzen werden Nominalgruppen: „Die Familien werden entlastet“ wird „Entlastung der Familien“.",
+					"blocks": [
+						{
+							"label": "2.2",
+							"text": "Gewöhnung an Bus und Bahn",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2.2.1",
+							"text": "Verzicht auf ein frühes eigenes Auto",
+							"tone": "depth-2"
+						},
+						{
+							"label": "2.2.2",
+							"text": "Mehr Selbständigkeit in der Freizeit",
+							"tone": "depth-2"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "?",
+						"text": "Sollte der Nahverkehr für Schüler kostenlos sein?",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"extension": "Gliedere deinen nächsten längeren Text, bevor du schreibst, und lass die Gliederung von einer Mitschülerin prüfen: Sind die Punkte einheitlich formuliert, und hat jede Unterteilung mindestens zwei Punkte?"
+	},
+	{
+		"id": "d10-informieren-material",
+		"stage": "schreiben",
+		"title": "Aus Materialien informieren: definieren und erklären",
+		"skill": "Verfasse einen informierenden Text auf Grundlage verschiedener, auch selbst recherchierter Materialien und definiere dabei Begriffe.",
+		"bindings": [
+			"2.3",
+			"3.2"
+		],
+		"paragraphs": [
+			"Ein informierender Text erklärt einen Sachverhalt sachlich, verständlich und geordnet. Du wertest dazu verschiedene Materialien aus: Sachtexte, Statistiken, Grafiken, eigene Recherchen. Wähle aus, was für deine Leser und deine Frage wichtig ist, und verknüpfe die Informationen, statt die Materialien nacheinander nachzuerzählen. Zahlen aus einer Grafik beschreibst du in Worten und ordnest sie ein („knapp die Hälfte“, „mehr als doppelt so viele wie“).",
+			"Fachbegriffe definierst du, wenn deine Leser sie nicht kennen. Eine Definition nennt den Oberbegriff und das unterscheidende Merkmal: „Ein Fahrschüler ist eine Schülerin oder ein Schüler (Oberbegriff), die mit öffentlichen Verkehrsmitteln zur Schule kommen (Merkmal).“ Beispiel einer Grafikbeschreibung: „In der Umfrage der Schülervertretung geben 312 von 640 Befragten an, mit dem Bus zu kommen, also knapp die Hälfte. Mit dem Fahrrad fahren 148, zu Fuß gehen 96.“ Informierende Texte bleiben neutral; deine Meinung gehört nicht hinein."
+		],
+		"material": "Materialien für einen Artikel der Schülerzeitung „Wie kommen wir zur Schule?“:\nM1 Umfrage der Schülervertretung (640 Befragte, eigene Erhebung): Bus 312, Fahrrad 148, zu Fuß 96, mit dem Auto gebracht 84.\nM2 Auskunft des Landkreises: Schülerinnen und Schüler mit langem Schulweg erhalten eine Fahrkarte für den Schulweg; Fahrten am Nachmittag in der Freizeit sind nicht enthalten.\nM3 Notiz aus einem Interview mit dem Hausmeister: „Vor der ersten Stunde stehen oft mehr Autos vor dem Tor als Fahrräder im Ständer.“",
+		"materialLabel": "Übungsmaterial · eigene Erhebung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Werte Materialien aus und verknüpfe sie zu einem geordneten, neutralen Text. Definiere Fachbegriffe mit Oberbegriff und Merkmal und beschreibe Zahlen in Worten.",
+		"lehrplan": "D10 · 2.3 / 3.2",
+		"check": {
+			"wrong": "Ein Beispiel und eine Meinung",
+			"explanation": "Eine Definition ordnet den Begriff einem Oberbegriff zu und nennt das Merkmal, das ihn von anderen unterscheidet."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Beschreibung der Umfrage ist sachlich richtig?",
+				"options": [
+					"Knapp die Hälfte der Befragten kommt mit dem Bus, nämlich 312 von 640.",
+					"Die meisten kommen mit dem Fahrrad.",
+					"Fast niemand wird mit dem Auto gebracht."
+				],
+				"answer": "Knapp die Hälfte der Befragten kommt mit dem Bus, nämlich 312 von 640.",
+				"feedback": "312 von 640 ist knapp die Hälfte. Mit dem Fahrrad kommen 148; mit dem Auto werden immerhin 84 gebracht."
+			},
+			{
+				"prompt": "Wie verknüpfst du M1 und M3 sinnvoll?",
+				"options": [
+					"84 Befragte werden mit dem Auto gebracht; der Hausmeister beobachtet morgens viele Autos vor dem Tor.",
+					"M1 und M3 widersprechen sich, deshalb lässt man beide weg.",
+					"Man zitiert M3 und verschweigt M1."
+				],
+				"answer": "84 Befragte werden mit dem Auto gebracht; der Hausmeister beobachtet morgens viele Autos vor dem Tor.",
+				"feedback": "Die Beobachtung des Hausmeisters veranschaulicht die Zahl aus der Umfrage. Beide Materialien ergänzen sich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe die Ergebnisse der Umfrage M1 in drei Sätzen und definiere den Begriff „Fahrschüler“ mit Oberbegriff und Merkmal.",
+				"model": "In der Umfrage der Schülervertretung wurden 640 Schülerinnen und Schüler befragt, wie sie zur Schule kommen. Knapp die Hälfte, nämlich 312, fährt mit dem Bus, 148 kommen mit dem Fahrrad und 96 zu Fuß. 84 werden mit dem Auto gebracht. Fahrschüler sind Schülerinnen und Schüler, die mit öffentlichen Verkehrsmitteln zur Schule fahren.",
+				"criteria": [
+					"Zahlen korrekt",
+					"In Worten eingeordnet",
+					"Definition mit Oberbegriff und Merkmal"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse einen informierenden Artikel „Wie kommen wir zur Schule?“ für die Schülerzeitung. Verknüpfe alle drei Materialien, erkläre die Regelung des Landkreises und bleibe neutral.",
+				"model": "Wie kommen wir zur Schule? Eine Umfrage der Schülervertretung unter 640 Schülerinnen und Schülern gibt Antwort. Knapp die Hälfte, 312 Befragte, sind Fahrschüler, also Schülerinnen und Schüler, die mit öffentlichen Verkehrsmitteln kommen. 148 fahren mit dem Fahrrad, 96 gehen zu Fuß. 84 werden mit dem Auto gebracht; das zeigt sich auch morgens vor dem Tor, wo nach Beobachtung des Hausmeisters oft mehr Autos stehen als Fahrräder im Ständer. Wer einen langen Schulweg hat, erhält laut Landkreis eine Fahrkarte für den Schulweg. Fahrten am Nachmittag, etwa zum Sportverein, sind darin jedoch nicht enthalten.",
+				"criteria": [
+					"Alle Materialien verknüpft",
+					"Regelung erklärt",
+					"Neutral und geordnet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Umfrage: Wie kommst du zur Schule?",
+			"steps": [
+				{
+					"label": "Größte Gruppe",
+					"text": "Bus",
+					"detail": "312 von 640 Befragten kommen mit dem Bus, also knapp die Hälfte.",
+					"blocks": [
+						{
+							"text": "knapp die Hälfte",
+							"label": "in Worten",
+							"tone": "subject"
+						},
+						{
+							"text": "Fahrschüler definieren",
+							"label": "Begriff",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Aus eigener Kraft",
+					"text": "Fahrrad und zu Fuß",
+					"detail": "148 kommen mit dem Fahrrad, 96 zu Fuß; zusammen 244.",
+					"blocks": [
+						{
+							"text": "148 und 96",
+							"label": "Werte",
+							"tone": "subject"
+						},
+						{
+							"text": "zusammen mehr als ein Drittel",
+							"label": "in Worten",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Mit dem Auto",
+					"text": "Material verknüpfen",
+					"detail": "84 werden gebracht; die Beobachtung des Hausmeisters veranschaulicht die Zahl.",
+					"blocks": [
+						{
+							"text": "84 Befragte",
+							"label": "M1",
+							"tone": "subject"
+						},
+						{
+							"text": "„mehr Autos als Fahrräder“",
+							"label": "M3",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "640 Befragte, eigene Erhebung",
+						"label": "Umfrage M1",
+						"tone": "subject"
+					}
+				]
+			},
+			"chart": {
+				"unit": "Befragte (Umfrage der Schülervertretung)",
+				"max": 400,
+				"ticks": [
+					0,
+					100,
+					200,
+					300,
+					400
+				],
+				"bars": [
+					{
+						"label": "Bus",
+						"value": 312
+					},
+					{
+						"label": "Fahrrad",
+						"value": 148
+					},
+					{
+						"label": "zu Fuß",
+						"value": 96
+					},
+					{
+						"label": "mit dem Auto gebracht",
+						"value": 84
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[
+						3
+					]
+				]
+			}
+		},
+		"extension": "Führt in eurer Klasse eine eigene kleine Umfrage zu einem Thema des Schulalltags durch. Stellt die Ergebnisse in einem Diagramm dar und schreibt einen informierenden Artikel dazu."
+	},
+	{
+		"id": "d10-sachtextanalyse-schreiben",
+		"stage": "schreiben",
+		"title": "Die Analyse eines pragmatischen Textes schreiben",
+		"skill": "Informiere über Inhalt, Struktur, Argumentation und Sprache eines anspruchsvollen Sachtextes und erläutere ihr Zusammenwirken mit Adressatenbezug und Intention.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Eine Sachtextanalyse beginnt mit einer Einleitung: Autorin oder Autor, Titel, Textsorte, Erscheinungsort und -datum sowie das Thema in einem Satz. Im Hauptteil gibst du den Inhalt knapp und strukturiert wieder und untersuchst dann Argumentation und sprachliche Gestaltung. Entscheidend ist das Zusammenwirken: Du erklärst nicht nur, welche Mittel vorkommen, sondern wie sie die Absicht des Textes bei seinen Adressaten unterstützen. Belege jede Aussage mit Zitat und Zeilenangabe.",
+			"Ein Analysesatz hat drei Teile: Beobachtung, Beleg, Funktion. Beispiel zum Kommentar „Freie Fahrt für Schüler!“: „Die Autorin räumt das Kostenargument zunächst ein (‚Natürlich kostet das Geld‘), entkräftet es aber sofort mit einer rhetorischen Frage. So wirkt sie fair und verlagert die Debatte zugleich von Zahlen auf Werte, was Eltern als Adressaten emotional anspricht.“ Im Schluss fasst du die Intention zusammen und beurteilst begründet, wie überzeugend der Text für seine Adressaten ist."
+		],
+		"material": "Analyseentwurf von Felix zum Kommentar „Freie Fahrt für Schüler!“:\n„Der Text ist ein Kommentar. Es gibt eine rhetorische Frage. Es gibt auch eine Aufzählung mit ‚Erstens‘ und ‚Zweitens‘. Am Anfang steht ein Beispiel. Der Text ist gut geschrieben und ich bin auch für kostenlose Busse.“\nAngaben zum Text: Kommentar aus einer Regionalzeitung, Übungstext ohne Autorangabe.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Ein Analysesatz verbindet Beobachtung, Beleg und Funktion. Die Analyse erklärt, wie Inhalt, Struktur, Argumentation und Sprache zusammen die Absicht bei den Adressaten unterstützen.",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "Beobachtung, Meinung, Ausrufezeichen",
+			"explanation": "Ein Analysesatz benennt eine Beobachtung, belegt sie am Text und erklärt ihre Funktion. Die eigene Meinung gehört in den Schluss."
+		},
+		"cases": [
+			{
+				"prompt": "Was fehlt Felix' Satz „Es gibt eine rhetorische Frage“ vor allem?",
+				"options": [
+					"Beleg am Text und Erklärung der Funktion",
+					"Ein Ausrufezeichen",
+					"Seine eigene Meinung zum Thema"
+				],
+				"answer": "Beleg am Text und Erklärung der Funktion",
+				"feedback": "Ein bloßes Benennen ist noch keine Analyse. Erst die Funktion zeigt, wie das Mittel die Absicht unterstützt."
+			},
+			{
+				"prompt": "Wohin gehört Felix' Satz „ich bin auch für kostenlose Busse“?",
+				"options": [
+					"Er gehört nicht in die Analyse; im Schluss kann Felix die Überzeugungskraft des Textes beurteilen.",
+					"An den Anfang der Einleitung",
+					"In jeden Absatz des Hauptteils"
+				],
+				"answer": "Er gehört nicht in die Analyse; im Schluss kann Felix die Überzeugungskraft des Textes beurteilen.",
+				"feedback": "Die Analyse beurteilt den Text, nicht das Thema. Ob Felix selbst dafür ist, ist für die Analyse unerheblich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine Einleitung zur Analyse des Kommentars „Freie Fahrt für Schüler!“ und formuliere einen vollständigen Analysesatz zum Einstieg des Kommentars.",
+				"model": "Der Kommentar „Freie Fahrt für Schüler!“, erschienen in einer Regionalzeitung, fordert, dass der Landkreis Schülerinnen und Schülern Bus und Bahn kostenlos zur Verfügung stellt. Analysesatz: Die Autorin beginnt mit der Alltagserfahrung eines überfüllten Busses („Wer morgens im überfüllten Bus steht, weiß …“), die viele Leser teilen. So gewinnt sie Zustimmung, bevor sie ihre These nennt.",
+				"criteria": [
+					"Vollständige Einleitung",
+					"Beobachtung mit Beleg",
+					"Funktion erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen Hauptteilabschnitt, der Argumentation und Sprache des Kommentars im Zusammenwirken analysiert, und einen Schluss mit Intention und begründetem Urteil.",
+				"model": "Die Autorin stützt ihre These mit zwei Argumenten, die sie mit „Erstens“ und „Zweitens“ deutlich gliedert. Beide beruhen auf Alltagsplausibilität und Prognosen; Zahlen nennt sie nicht. Diese Lücke überspielt sie sprachlich: Die Wendung „liegt die Lösung auf der Hand“ stellt die Forderung als selbstverständlich dar, und das Kostenargument räumt sie nur kurz ein, um es mit der rhetorischen Frage nach der „Zukunft unserer Kinder“ zu entkräften. So verlagert sie die Debatte von Zahlen auf Werte. Schluss: Der Kommentar will Eltern und Kreistag zu einer Entscheidung für kostenlosen Nahverkehr bewegen. Für zustimmende Leser ist er durch klare Gliederung und emotionale Ansprache wirkungsvoll; skeptische Leser überzeugt er kaum, weil Belege zu Kosten und Wirkung fehlen.",
+				"criteria": [
+					"Argumentation und Sprache verknüpft",
+					"Belege am Text",
+					"Intention und Urteil im Schluss"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Benennen zum Analysieren",
+			"steps": [
+				{
+					"label": "Beobachtung",
+					"text": "Was fällt auf?",
+					"detail": "Du benennst ein Mittel präzise mit Fachbegriff.",
+					"blocks": [
+						{
+							"text": "Einräumung und rhetorische Frage",
+							"label": "Mittel",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Beleg",
+					"text": "Wo steht es?",
+					"detail": "Ein kurzes Zitat, in der Klausur mit Zeilenangabe, macht die Beobachtung überprüfbar.",
+					"blocks": [
+						{
+							"text": "Einräumung und rhetorische Frage",
+							"label": "Mittel",
+							"tone": "subject"
+						},
+						{
+							"text": "„Natürlich kostet das Geld“",
+							"label": "Beleg",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Funktion",
+					"text": "Was bewirkt es?",
+					"detail": "Du erklärst, wie das Mittel die Absicht bei den Adressaten unterstützt.",
+					"blocks": [
+						{
+							"text": "Einräumung und rhetorische Frage",
+							"label": "Mittel",
+							"tone": "subject"
+						},
+						{
+							"text": "„Natürlich kostet das Geld“",
+							"label": "Beleg",
+							"tone": "detail"
+						},
+						{
+							"text": "wirkt fair, verlagert die Debatte auf Werte",
+							"label": "Funktion",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Es gibt eine rhetorische Frage.“",
+						"label": "Felix' Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Analysiere einen aktuellen Kommentar aus einer Zeitung schriftlich. Tauscht eure Analysen und markiert gegenseitig jeden Satz, der Beobachtung, Beleg und Funktion verbindet."
+	},
+	{
+		"id": "d10-interpretation-schreiben",
+		"stage": "schreiben",
+		"title": "Literarische Texte interpretieren und Figuren charakterisieren",
+		"skill": "Stelle deine Lesart eines literarischen Textes begründet dar, charakterisiere Figuren und beziehe historische oder aktuelle Kontexte ein.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Eine Interpretation beginnt mit einer Einleitung, die Autor, Titel, Gattung, Entstehungszeit und eine Deutungshypothese nennt. Im Hauptteil informierst du knapp über Inhalt und Aufbau und untersuchst dann sprachlich-stilistische und gattungsspezifische Gestaltungsmittel. Du zeigst, wie Inhalt, Aufbau und Gestaltung zusammenwirken, und belegst jede Aussage am Text. Im Schluss prüfst du deine Hypothese und erweiterst sie, etwa durch einen Kontext.",
+			"Eine Figurencharakterisierung ist oft Teil der Interpretation. Du unterscheidest direkte Charakterisierung (der Erzähler oder eine andere Figur sagt, wie jemand ist) und indirekte Charakterisierung (Eigenschaften zeigen sich im Verhalten und in der Sprache der Figur). Beispiel: Saladin wird indirekt als ungeduldig charakterisiert, wenn er Nathan mit „Mach! erzähl, erzähle!“ drängt; sein „Herrlich! herrlich!“ zeigt, dass er sich begeistern und überzeugen lässt. Ein Kontext stützt die Deutung: Im Sinne der Aufklärung zeigt Lessing einen Herrscher, der durch Vernunft lernt."
+		],
+		"material": "Interpretationsanfang von Hannah zur Ringparabel-Szene:\n„In dem Drama Nathan der Weise geht es um Nathan. Er ist weise. Saladin fragt ihn etwas und Nathan erzählt eine Geschichte von Ringen. Dann sagt Saladin ‚Herrlich! herrlich!‘. Das Drama ist von Lessing.“\nZusatzinformation: Lessing veröffentlichte das Drama 1779, in der Zeit der Aufklärung; er stand damals selbst wegen religionskritischer Schriften in einem öffentlichen Streit.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Eine Interpretation stellt eine begründete Lesart dar: Einleitung mit Deutungshypothese, Hauptteil zu Inhalt, Aufbau und Gestaltung mit Belegen, Schluss mit geprüfter und erweiterter Hypothese. Figuren charakterisierst du direkt und indirekt.",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "Wenn der Erzähler eine Eigenschaft ausdrücklich nennt",
+			"explanation": "Indirekt charakterisiert wird eine Figur durch ihr Verhalten und ihre Sprache. Nennt der Erzähler die Eigenschaft ausdrücklich, ist das direkte Charakterisierung."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz eignet sich als Deutungshypothese in der Einleitung?",
+				"options": [
+					"„Die Szene zeigt, wie Nathan eine Machtprobe durch eine Parabel in ein Gespräch über Toleranz verwandelt.“",
+					"„In der Szene erzählt Nathan eine Geschichte.“",
+					"„Die Szene ist sehr lang.“"
+				],
+				"answer": "„Die Szene zeigt, wie Nathan eine Machtprobe durch eine Parabel in ein Gespräch über Toleranz verwandelt.“",
+				"feedback": "Die Hypothese deutet die Szene und lässt sich im Hauptteil am Text überprüfen. Die anderen Sätze beschreiben nur."
+			},
+			{
+				"prompt": "Wie hilft die Zusatzinformation über Lessings Streit bei der Interpretation?",
+				"options": [
+					"Sie lässt die Parabel auch als Antwort auf religiöse Unduldsamkeit seiner eigenen Zeit lesen.",
+					"Sie beweist, dass Nathan Lessing ist.",
+					"Sie ersetzt die Untersuchung des Textes."
+				],
+				"answer": "Sie lässt die Parabel auch als Antwort auf religiöse Unduldsamkeit seiner eigenen Zeit lesen.",
+				"feedback": "Der Kontext erweitert die Deutung. Er ersetzt aber nicht die Belege am Text und setzt Figur und Autor nicht gleich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Charakterisiere Saladin in der Ringparabel-Szene. Unterscheide eine indirekte Charakterisierung durch Verhalten und eine durch Sprache und belege beide.",
+				"model": "Saladin wird in der Szene vor allem indirekt charakterisiert. Durch sein Verhalten zeigt er sich als berechnender Herrscher, denn er stellt Nathan eine Frage, auf die jede direkte Antwort gefährlich wäre. Seine Sprache zeigt zunächst Ungeduld und Macht: Mit dem drängenden „Mach! erzähl, erzähle!“ fordert er Nathan auf, und während der Parabel drängt er: „Komm mit deinem Märchen / Nur bald zu Ende.“ Im Beiseite „Der Mann hat recht. / Ich muß verstummen.“ gibt er Nathan innerlich recht; danach will er selbst das Urteil des Richters hören, und der Ausruf „Herrlich! herrlich!“ zeigt, dass er sich von guten Gründen begeistern lässt. Saladin ist also mächtig, aber lernfähig.",
+				"criteria": [
+					"Verhalten belegt",
+					"Sprache belegt",
+					"Zusammenfassendes Urteil"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe Hannahs Interpretationsanfang neu: eine Einleitung mit Deutungshypothese und einen Hauptteilabschnitt, der Inhalt, Gestaltung und den Kontext der Aufklärung verbindet.",
+				"model": "Gotthold Ephraim Lessings Drama „Nathan der Weise“ von 1779 zeigt im siebenten Auftritt des Dritten Aufzugs, wie der jüdische Kaufmann Nathan eine Machtprobe des Sultans Saladin durch eine Parabel in ein Gespräch über Toleranz verwandelt. Saladin will von Nathan wissen, welche Religion die wahre sei. Statt direkt zu antworten, erzählt Nathan von drei gleichen Ringen, deren Echtheit niemand beweisen kann. Die Dialogführung zeigt die Wirkung: Aus dem ungeduldigen Drängen des Sultans wird das Eingeständnis „Der Mann hat recht. / Ich muß verstummen.“, und am Ende bittet er Nathan: „Aber sei mein Freund.“ Die Parabel überzeugt ihn also durch Vernunft und nicht durch Macht. Darin zeigt sich das Ideal der Aufklärung, das Lessing in einer Zeit eigener religiöser Auseinandersetzungen vertrat: Wahrheit lässt sich nicht erzwingen, sondern Menschen sollen ihren Glauben durch gutes Handeln bewähren.",
+				"criteria": [
+					"Einleitung mit Hypothese",
+					"Inhalt und Gestaltung verbunden",
+					"Kontext einbezogen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Der Weg zur begründeten Lesart",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Hypothese aufstellen",
+					"detail": "Autor, Titel, Gattung, Zeit und eine überprüfbare Deutungshypothese.",
+					"blocks": [
+						{
+							"text": "Lessing, Nathan der Weise, Drama, 1779",
+							"label": "Angaben",
+							"tone": "detail"
+						},
+						{
+							"text": "Machtprobe wird Gespräch über Toleranz",
+							"label": "Hypothese",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "am Text belegen",
+					"detail": "Inhalt, Aufbau und Gestaltung werden untersucht, Figuren charakterisiert.",
+					"blocks": [
+						{
+							"text": "„Mach! erzähl, erzähle!“",
+							"label": "ungeduldig",
+							"tone": "subject"
+						},
+						{
+							"text": "„Herrlich! herrlich!“",
+							"label": "überzeugt",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Kontext und Schluss",
+					"text": "Hypothese erweitern",
+					"detail": "Der Kontext der Aufklärung erweitert die Hypothese zur Aussage über Vernunft und Toleranz.",
+					"blocks": [
+						{
+							"text": "Aufklärung: Vernunft statt Macht",
+							"label": "Kontext",
+							"tone": "detail"
+						},
+						{
+							"text": "Glauben durch Handeln bewähren",
+							"label": "erweiterte Deutung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„In dem Drama geht es um Nathan. Er ist weise.“",
+						"label": "Hannahs Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Schreibe eine vollständige Interpretation zu einer Szene oder einem Kapitel deiner Ganzschrift. Lass sie gegenlesen: Ist die Deutungshypothese in jedem Hauptteilabschnitt erkennbar?"
+	},
+	{
+		"id": "d10-eroerterung-material",
+		"stage": "schreiben",
+		"title": "Materialgestützt und differenziert erörtern",
+		"skill": "Erörtere eine gesellschaftspolitische Frage im Anschluss an Material, vermeide Pauschalurteile, nimm Einräumungen vor und formuliere ein abwägendes Fazit.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Bei einer materialgestützten Erörterung nutzt du vorgegebene Texte, Statistiken oder Grafiken als Belege für deine Argumente. Du zitierst oder verweist auf das Material („vgl. M2“) und wertest es aus, statt es nur nachzuerzählen. Eine textgebundene Erörterung setzt sich mit der Position eines vorliegenden Textes auseinander: Du gibst sie wieder, prüfst ihre Argumente und entwickelst eine eigene Position.",
+			"Differenziert erörtern heißt: Du vermeidest Pauschalurteile und Verallgemeinerungen wie „Alle Jugendlichen sind handysüchtig“ und schränkst ein („Manche Jugendliche …“, „unter bestimmten Bedingungen …“). Du gehst auf Gegenargumente ein, nimmst Einräumungen vor („Zwar …, doch …“) und ziehst ein abwägendes Fazit, in dem dein Standpunkt erkennbar wird. Beispiel: „Zwar kann ein Mindestalter für soziale Netzwerke Jüngere vor belastenden Inhalten schützen (vgl. M1), doch lässt es sich ohne Ausweiskontrolle kaum durchsetzen (vgl. M2). Wirksamer erscheint mir deshalb …“"
+		],
+		"material": "Materialien zur Frage „Sollen soziale Netzwerke erst ab 16 Jahren erlaubt sein?“ (Übungsmaterial):\nM1 Aussage einer Kinderärztin: „Ich erlebe Jugendliche, die nachts nicht abschalten können, weil ständig neue Nachrichten kommen.“\nM2 Auszug aus einem Fachartikel: Altersgrenzen der Plattformen werden oft umgangen, weil das Alter bei der Anmeldung nur selten überprüft wird.\nM3 Umfrage in einer 9. Klasse (eigene Erhebung, 28 Befragte): 19 nutzen soziale Netzwerke für Absprachen zu Hausaufgaben und Vereinstraining.\nEntwurf von Moritz: „Soziale Netzwerke machen alle Jugendlichen süchtig und dumm. Deshalb muss man sie verbieten.“",
+		"materialLabel": "Übungsmaterial · eigene Erhebung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze Material als ausgewerteten Beleg, vermeide Pauschalurteile durch Einschränkungen, räume berechtigte Gegenargumente ein und ziehe ein abwägendes Fazit mit erkennbarem Standpunkt.",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "„Soziale Netzwerke sind immer schädlich.“",
+			"explanation": "Ein Pauschalurteil gilt ohne Einschränkung für alle Fälle. Die differenzierte Formulierung schränkt ein und benennt Bedingungen."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist das Hauptproblem in Moritz' Entwurf?",
+				"options": [
+					"Er verallgemeinert pauschal („alle“, „süchtig und dumm“) und nutzt kein Material.",
+					"Er ist zu höflich formuliert.",
+					"Er zitiert zu viel aus M1."
+				],
+				"answer": "Er verallgemeinert pauschal („alle“, „süchtig und dumm“) und nutzt kein Material.",
+				"feedback": "Ein Pauschalurteil ist leicht zu widerlegen. M3 zeigt etwa, dass viele die Netzwerke für sinnvolle Absprachen nutzen."
+			},
+			{
+				"prompt": "Welcher Satz wertet M2 als Beleg aus?",
+				"options": [
+					"„Ein Mindestalter allein schützt wenig, weil das Alter bei der Anmeldung selten überprüft wird (vgl. M2).“",
+					"„In M2 steht etwas über Altersgrenzen.“",
+					"„M2 ist ein Fachartikel.“"
+				],
+				"answer": "„Ein Mindestalter allein schützt wenig, weil das Alter bei der Anmeldung selten überprüft wird (vgl. M2).“",
+				"feedback": "Der Satz nutzt die Information als Begründung für ein Argument und verweist auf das Material."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Moritz' Entwurf differenziert um: Schränke die Aussage ein, beziehe M1 ein und ergänze eine Einräumung mit M3.",
+				"model": "Für manche Jugendliche kann die ständige Erreichbarkeit in sozialen Netzwerken belastend sein; eine Kinderärztin berichtet von Jugendlichen, die nachts nicht abschalten können (vgl. M1). Zwar nutzen viele die Netzwerke auch sinnvoll, etwa für Absprachen zu Hausaufgaben und Training, wie 19 von 28 Befragten einer 9. Klasse angeben (vgl. M3), doch sollten Jüngere lernen, Grenzen zu setzen.",
+				"criteria": [
+					"Pauschalurteil vermieden",
+					"M1 als Beleg",
+					"Einräumung mit M3"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe den Hauptteil-Schluss und das Fazit einer materialgestützten Erörterung zur Frage „Sollen soziale Netzwerke erst ab 16 Jahren erlaubt sein?“. Nutze alle drei Materialien und formuliere einen abwägenden Standpunkt.",
+				"model": "Für ein Mindestalter von 16 Jahren spricht, dass Jüngere besonders schwer abschalten können; eine Kinderärztin berichtet von Jugendlichen, die nachts wegen ständig neuer Nachrichten wach bleiben (vgl. M1). Gegen eine starre Altersgrenze spricht jedoch, dass sie sich kaum durchsetzen lässt, weil das Alter bei der Anmeldung selten überprüft wird (vgl. M2). Zudem nutzen viele Jugendliche die Netzwerke sinnvoll, etwa 19 von 28 Befragten einer 9. Klasse für Absprachen zu Schule und Verein (vgl. M3); ein Verbot träfe auch sie. Fazit: Zwar ist der Schutz Jüngerer ein berechtigtes Ziel, doch halte ich ein allgemeines Verbot bis 16 für wenig wirksam. Sinnvoller erscheinen mir Funktionen, die nachts Benachrichtigungen abschalten, und Medienbildung in der Schule, die Jugendlichen hilft, selbst Grenzen zu setzen.",
+				"criteria": [
+					"Alle Materialien ausgewertet",
+					"Gegenargument mit Einräumung",
+					"Abwägendes Fazit mit Standpunkt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Pauschalurteil zum abwägenden Urteil",
+			"steps": [
+				{
+					"label": "Einschränken",
+					"text": "statt verallgemeinern",
+					"detail": "„Alle“ und „immer“ werden durch genaue Angaben und Bedingungen ersetzt.",
+					"blocks": [
+						{
+							"text": "„alle Jugendlichen süchtig“",
+							"label": "pauschal",
+							"tone": "detail"
+						},
+						{
+							"text": "„für manche kann … belastend sein“",
+							"label": "differenziert",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Einräumen",
+					"text": "Gegenargument anerkennen",
+					"detail": "Ein berechtigter Einwand wird anerkannt und dann gewichtet.",
+					"blocks": [
+						{
+							"text": "Zwar sinnvolle Absprachen (M3),",
+							"label": "Einräumung",
+							"tone": "subject"
+						},
+						{
+							"text": "doch Grenzen lernen.",
+							"label": "Gewichtung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Abwägen",
+					"text": "Fazit mit Standpunkt",
+					"detail": "Das Fazit gewichtet beide Seiten und macht den eigenen Standpunkt erkennbar.",
+					"blocks": [
+						{
+							"text": "Schutz berechtigt (M1)",
+							"label": "Pro",
+							"tone": "subject"
+						},
+						{
+							"text": "kaum durchsetzbar (M2)",
+							"label": "Kontra",
+							"tone": "detail"
+						},
+						{
+							"text": "Nachtmodus und Medienbildung",
+							"label": "Standpunkt",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Soziale Netzwerke machen alle süchtig und dumm.“",
+						"label": "Moritz' Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Sammelt in der Klasse aktuelle Materialien zu einer gesellschaftspolitischen Frage, etwa aus Zeitungen oder von amtlichen Stellen. Schreibt eine materialgestützte Erörterung und prüft gegenseitig, ob jedes Material ausgewertet und nicht nur erwähnt wird."
+	},
+	{
+		"id": "d10-essay",
+		"stage": "schreiben",
+		"title": "Essayistisch schreiben: einen Gedanken umkreisen",
+		"skill": "Erörtere eine Frage in Form eines Essays: persönlich, offen und gedanklich beweglich, mit Beispielen, Fragen und erzählenden Passagen.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Ein Essay ist ein Versuch, über eine Frage nachzudenken. Anders als die Erörterung folgt er keinem festen Schema: Er umkreist sein Thema, wechselt die Blickrichtung, stellt Fragen, verwirft Gedanken und kommt manchmal zu einem offenen Ergebnis. Trotzdem braucht er einen roten Faden. Typisch sind eine persönliche Stimme (auch „ich“), anschauliche Beispiele, erzählende Passagen, Zitate, Vergleiche und eine sorgfältig gestaltete Sprache.",
+			"Beispiel für den Anfang eines Essays zur Frage „Brauchen wir Langeweile?“: „Neulich fiel im Zug das Netz aus. Zehn Minuten lang starrte ich aus dem Fenster, und irgendwann merkte ich, dass ich über ein Gespräch mit meinem Großvater nachdachte, an das ich seit Monaten nicht mehr gedacht hatte. War das Langeweile? Oder war es das Gegenteil?“ Die kleine Szene führt zur Frage, und die Frage öffnet den Gedankengang. Wie in jeder Erörterung vermeidest du Pauschalurteile und gehst auf Gegenpositionen ein, aber spielerischer und persönlicher."
+		],
+		"material": "Zwei Schlussabsätze zur Frage „Brauchen wir Langeweile?“:\nA: „Zusammenfassend lässt sich sagen, dass die Pro-Argumente überwiegen. Daher brauchen wir Langeweile.“\nB: „Vielleicht ist Langeweile wie ein leeres Zimmer: Man hält es kaum aus, bis man merkt, dass man darin Platz für eigene Gedanken hat. Ich werde das Netz im Zug nicht abschalten. Aber wenn es das nächste Mal ausfällt, werde ich mich nicht ärgern.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Der Essay umkreist eine Frage persönlich und offen, mit Beispielen, Erzählung, Fragen und gestalteter Sprache. Ein roter Faden hält ihn zusammen, auch wenn das Ergebnis offen bleibt.",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "Ein fester Aufbau nach dem Sanduhr-Prinzip",
+			"explanation": "Der Essay folgt keinem festen Schema wie die Erörterung. Er umkreist sein Thema gedanklich beweglich, braucht aber einen roten Faden."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Schluss ist essayistisch?",
+				"options": [
+					"B",
+					"A",
+					"Keiner von beiden"
+				],
+				"answer": "B",
+				"feedback": "B arbeitet mit einem Vergleich, einer persönlichen Stimme und einem offenen, nachdenklichen Ende. A ist die Formel einer Erörterung."
+			},
+			{
+				"prompt": "Welche Funktion hat die Zugszene am Anfang des Beispiel-Essays?",
+				"options": [
+					"Sie führt anschaulich zur Leitfrage und öffnet den Gedankengang.",
+					"Sie beweist, dass Langeweile immer gut ist.",
+					"Sie ersetzt die Auseinandersetzung mit Gegenpositionen."
+				],
+				"answer": "Sie führt anschaulich zur Leitfrage und öffnet den Gedankengang.",
+				"feedback": "Die Erzählung ist kein Beweis, sondern ein Anlass zum Nachdenken. Gegenpositionen folgen im weiteren Essay."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen essayistischen Einstieg zur Frage „Brauchen wir Langeweile?“ mit einer kurzen erzählenden Passage und einer Frage, die den Gedankengang öffnet.",
+				"model": "Am Sonntagnachmittag war mein Handy leer, und das Ladekabel lag bei meiner Freundin. Erst lief ich unruhig durch die Wohnung, öffnete den Kühlschrank, schloss ihn wieder. Dann setzte ich mich ans Fenster und sah zu, wie der Nachbar seine Hecke schnitt, sehr langsam, sehr genau. Nach einer Stunde hatte ich die Idee für meine Kurzgeschichte. War das verlorene Zeit, oder war es die nützlichste Stunde der Woche?",
+				"criteria": [
+					"Erzählende Passage",
+					"Öffnende Frage",
+					"Persönliche Stimme"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen Mittelteil des Essays, der eine Gegenposition aufnimmt, einen Vergleich nutzt und den Gedanken weiterführt, ohne in ein starres Pro-und-Kontra-Schema zu fallen.",
+				"model": "Man könnte einwenden, Langeweile sei ein Luxus. Wer nach der Schule zum Training muss, Hausaufgaben macht und am Abend noch für die Familie da ist, hat keine Zeit, aus dem Fenster zu schauen. Das stimmt, und doch frage ich mich, ob die Lücken nicht gerade dort sind: an der Bushaltestelle, in der Schlange vor der Mensa. Wir füllen sie, bevor sie entstehen, wie ein Gärtner, der jede freie Stelle sofort bepflanzt, sodass nie etwas Unerwartetes wachsen kann. Vielleicht brauchen wir nicht mehr freie Zeit, sondern den Mut, die kleinen Lücken leer zu lassen.",
+				"criteria": [
+					"Gegenposition aufgenommen",
+					"Vergleich",
+					"Gedanke weitergeführt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Erörterung und Essay im Vergleich",
+			"steps": [
+				{
+					"label": "Einstieg",
+					"text": "Szene statt Definition",
+					"detail": "Der Essay beginnt oft mit einer kleinen Erzählung, die zur Frage führt.",
+					"blocks": [
+						{
+							"text": "„Neulich fiel im Zug das Netz aus …“",
+							"label": "Essay",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Langeweile ist ein Zustand …“",
+							"label": "Erörterung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gedankengang",
+					"text": "umkreisen statt reihen",
+					"detail": "Der Essay wechselt Blickrichtungen und verwirft Gedanken; die Erörterung reiht Argumente.",
+					"blocks": [
+						{
+							"text": "Frage, Einwand, Vergleich, neue Frage",
+							"label": "Essay",
+							"tone": "predicate"
+						},
+						{
+							"text": "Argument 1, 2, 3",
+							"label": "Erörterung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "offen statt abschließend",
+					"detail": "Der Essay endet oft nachdenklich und persönlich; die Erörterung fasst zusammen.",
+					"blocks": [
+						{
+							"text": "„wie ein leeres Zimmer …“",
+							"label": "Essay",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Die Pro-Argumente überwiegen.“",
+							"label": "Erörterung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Brauchen wir Langeweile?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Lest in der Klasse einen Essay aus einer Zeitung oder einem Sammelband und markiert erzählende Passagen, Fragen und Vergleiche. Schreibt danach einen eigenen Essay zu einer Frage, die euch beschäftigt."
+	},
+	{
+		"id": "d10-argumentationstypen",
+		"stage": "schreiben",
+		"title": "Argumentationstypen variieren und auf Stichhaltigkeit prüfen",
+		"skill": "Setze Fakten-, Autoritäts-, normative und Analogieargumente gezielt ein und prüfe, wie stichhaltig und plausibel sie sind.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Argumente lassen sich nach ihrer Stütze unterscheiden. Ein Faktenargument beruft sich auf überprüfbare Tatsachen oder Zahlen. Ein Autoritätsargument zieht das Urteil anerkannter Fachleute oder Institutionen heran. Ein normatives Argument stützt sich auf allgemein anerkannte Werte oder Normen, etwa Gerechtigkeit oder Gesundheit. Ein Analogieargument überträgt einen vergleichbaren Fall aus einem anderen Bereich. Wer die Typen variiert, überzeugt verschiedene Leser.",
+			"Jeder Typ hat eine Schwachstelle, die du prüfen musst. Fakten müssen stimmen und zur These passen. Eine Autorität muss im Fachgebiet zuständig sein: Eine Sportlerin ist keine Expertin für Medikamente. Ein Wert muss wirklich geteilt werden. Eine Analogie trägt nur, wenn die Fälle in den entscheidenden Punkten vergleichbar sind. Beispiel: „Schulen sollten wie Firmen Gleitzeit einführen“ ist nur plausibel, wenn Unterricht in einer Klasse ähnlich flexibel organisierbar ist wie Büroarbeit, was zweifelhaft ist."
+		],
+		"material": "Argumente zur These „Der Unterricht sollte erst um neun Uhr beginnen“:\nA: „Laut einer Stellungnahme schlafmedizinischer Fachgesellschaften verschiebt sich der Schlafrhythmus in der Pubertät nach hinten.“\nB: „Ein bekannter Fußballprofi hat in einem Interview gesagt, er sei als Schüler morgens immer müde gewesen.“\nC: „Jeder Mensch hat ein Recht auf Gesundheit, und dazu gehört ausreichender Schlaf.“\nD: „Auch Theater beginnen ihre Vorstellungen am Abend, wenn das Publikum wach ist.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Variiere Fakten-, Autoritäts-, normative und Analogieargumente. Prüfe jedes auf Stichhaltigkeit: stimmen die Fakten, ist die Autorität zuständig, wird der Wert geteilt, sind die Fälle vergleichbar?",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "Faktenargument",
+			"explanation": "Ein Analogieargument überträgt einen vergleichbaren Fall aus einem anderen Bereich. Es trägt nur, wenn die Fälle in den entscheidenden Punkten vergleichbar sind."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Argument ist ein Autoritätsargument mit schwacher Stichhaltigkeit?",
+				"options": [
+					"B, weil ein Fußballprofi kein Fachmann für Schlafmedizin ist",
+					"A, weil Fachgesellschaften unzuständig sind",
+					"C, weil Gesundheit kein Wert ist"
+				],
+				"answer": "B, weil ein Fußballprofi kein Fachmann für Schlafmedizin ist",
+				"feedback": "Bekanntheit ersetzt keine Fachkompetenz. A ist dagegen ein stichhaltiges Autoritätsargument."
+			},
+			{
+				"prompt": "Wie plausibel ist die Analogie D?",
+				"options": [
+					"Schwach: Theater und Schule unterscheiden sich in Zweck und Organisation.",
+					"Sehr stark: Theater und Schule sind gleich organisiert.",
+					"Sie ist kein Argument, sondern ein Faktum."
+				],
+				"answer": "Schwach: Theater und Schule unterscheiden sich in Zweck und Organisation.",
+				"feedback": "Eine Analogie trägt nur, wenn die Fälle in den entscheidenden Punkten vergleichbar sind. Ein Theaterabend ist kein Lernalltag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme für die Argumente A bis D den Argumentationstyp und beurteile jeweils in einem Satz ihre Stichhaltigkeit.",
+				"model": "A ist ein Autoritätsargument; es ist stichhaltig, weil sich Fachgesellschaften der Schlafmedizin zu ihrem eigenen Fachgebiet äußern. B ist ebenfalls ein Autoritätsargument, aber schwach, weil ein Fußballprofi keine Fachautorität für Schlaf ist und nur von sich erzählt. C ist ein normatives Argument; es ist plausibel, weil das Recht auf Gesundheit weithin geteilt wird, braucht aber einen Beleg, dass der frühe Beginn der Gesundheit schadet. D ist ein Analogieargument; es ist schwach, weil Theater und Schule kaum vergleichbar sind.",
+				"criteria": [
+					"Alle Typen richtig",
+					"Stichhaltigkeit je beurteilt",
+					"Begründungen"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen Absatz, der die These mit drei verschiedenen Argumentationstypen stützt, und schwäche dabei ein naheliegendes Gegenargument mit einer Einräumung ab.",
+				"model": "Für einen späteren Unterrichtsbeginn spricht zunächst, dass sich der Schlafrhythmus in der Pubertät nach Angaben schlafmedizinischer Fachgesellschaften nach hinten verschiebt; wer um acht Uhr eine Mathearbeit schreibt, ist biologisch gesehen noch im Halbschlaf. Hinzu kommt ein normatives Argument: Schulen sollen die Gesundheit ihrer Schüler schützen, und ausreichender Schlaf gehört dazu. Ein Vergleich mit dem Sport stützt das: Auch Trainer legen Wettkämpfe nicht in Phasen, in denen ihre Sportler erschöpft sind. Zwar würde der Unterricht dann länger in den Nachmittag reichen, was Vereine und Familien belastet, doch ließe sich das durch kürzere Mittagspausen teilweise ausgleichen.",
+				"criteria": [
+					"Drei Typen variiert",
+					"Typen erkennbar",
+					"Einräumung mit Entkräftung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Argumenttypen und ihre Prüffrage",
+			"steps": [
+				{
+					"label": "Autorität",
+					"text": "zuständig?",
+					"detail": "Fachgesellschaften für Schlafmedizin: zuständig. Fußballprofi: nicht zuständig.",
+					"blocks": [
+						{
+							"text": "Fachgesellschaften",
+							"label": "stichhaltig",
+							"tone": "predicate"
+						},
+						{
+							"text": "Fußballprofi",
+							"label": "schwach",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Norm",
+					"text": "geteilter Wert?",
+					"detail": "Das Recht auf Gesundheit wird weithin geteilt. Es braucht aber einen Beleg für den Zusammenhang.",
+					"blocks": [
+						{
+							"text": "Recht auf Gesundheit",
+							"label": "Wert",
+							"tone": "subject"
+						},
+						{
+							"text": "Zusammenhang belegen",
+							"label": "Prüfauftrag",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Analogie",
+					"text": "vergleichbar?",
+					"detail": "Theater und Schule unterscheiden sich in Zweck und Organisation. Die Analogie trägt kaum.",
+					"blocks": [
+						{
+							"text": "Theater beginnt abends",
+							"label": "Vergleichsfall",
+							"tone": "subject"
+						},
+						{
+							"text": "Schule ist kein Theaterabend",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Unterricht erst um neun Uhr?",
+						"label": "These",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Untersuche in deiner nächsten Erörterung, welche Argumenttypen du verwendest. Ersetze ein schwaches Argument durch einen anderen, stichhaltigeren Typ."
+	},
+	{
+		"id": "d10-aufbau-verknuepfen",
+		"stage": "schreiben",
+		"title": "Linear, antithetisch oder nach Sachgebieten aufbauen und schlüssig verknüpfen",
+		"skill": "Wähle den passenden Aufbau für eine Erörterung und verbinde die Argumente mit Konnektoren zu einem schlüssigen Gedankengang.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Der Aufbau einer Erörterung hängt von der Frage ab. Eine lineare Erörterung entfaltet eine Seite, etwa die Ursachen oder Folgen eines Problems, vom schwächsten zum stärksten Argument. Eine antithetische Erörterung stellt Pro und Kontra gegenüber, entweder im Block nach dem Sanduhr-Prinzip (Gegenseite vom stärksten zum schwächsten Argument, dann die eigene Seite vom schwächsten zum stärksten) oder im Wechsel, bei dem jedes Argument direkt beantwortet wird. Der Aufbau nach Sachgebieten ordnet die Argumente nach Bereichen wie Gesundheit, Umwelt und Kosten.",
+			"Schlüssig wird ein Text erst durch Verknüpfungen. Konnektoren zeigen die logische Beziehung: Steigerung („hinzu kommt“, „schwerer wiegt“), Gegensatz („zwar … doch“, „dagegen“), Folge („deshalb“, „folglich“), Begründung („denn“, „weil“). Beispiel einer Überleitung im Sanduhr-Aufbau: „Diese Einwände wiegen schwer. Dennoch sprechen gewichtige Gründe für einen späteren Unterrichtsbeginn.“ Solche Scharniersätze machen den Wendepunkt sichtbar und führen die Leser durch den Text."
+		],
+		"material": "Drei Fragen für eine Erörterung:\nF1: „Warum lesen viele Jugendliche weniger Bücher als früher?“\nF2: „Sollte der Unterricht erst um neun Uhr beginnen?“\nF3: „Welche Folgen hätte eine Vier-Tage-Woche an Schulen für Schüler, Familien und Lehrkräfte?“\nAbsatz von Lea: „Ein späterer Beginn ist gut für den Schlaf. Es gibt Probleme mit den Bussen. Schüler sind konzentrierter. Der Nachmittag wird kürzer.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Wähle den Aufbau nach der Frage: linear für eine Seite, antithetisch für Pro und Kontra, nach Sachgebieten für Bereiche. Konnektoren und Scharniersätze machen die Gedankenführung schlüssig.",
+		"lehrplan": "D10 · 3.2",
+		"check": {
+			"wrong": "Linear",
+			"explanation": "Eine Entscheidungsfrage wie „Sollte …?“ verlangt die Abwägung von Pro und Kontra, also einen antithetischen Aufbau."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Aufbau passt zu F3 über die Folgen einer Vier-Tage-Woche?",
+				"options": [
+					"Nach Sachgebieten: Folgen für Schüler, Familien und Lehrkräfte",
+					"Antithetisch im Wechsel",
+					"Gar keine Gliederung"
+				],
+				"answer": "Nach Sachgebieten: Folgen für Schüler, Familien und Lehrkräfte",
+				"feedback": "Die Frage nennt selbst drei Bereiche. Eine Ordnung nach Sachgebieten macht die Folgen übersichtlich."
+			},
+			{
+				"prompt": "Was fehlt Leas Absatz vor allem?",
+				"options": [
+					"Konnektoren, die Pro und Kontra verbinden und gewichten",
+					"Weitere Argumente",
+					"Ein Zitat"
+				],
+				"answer": "Konnektoren, die Pro und Kontra verbinden und gewichten",
+				"feedback": "Lea reiht Pro und Kontra unverbunden. Erst Wörter wie „zwar“, „doch“ und „schwerer wiegt“ zeigen die Beziehungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne den Fragen F1 bis F3 jeweils einen Aufbau zu und begründe kurz. Überarbeite dann Leas Absatz mit mindestens drei Konnektoren.",
+				"model": "F1 verlangt einen linearen Aufbau, weil nach Ursachen eines Sachverhalts gefragt wird. F2 ist eine Entscheidungsfrage und verlangt einen antithetischen Aufbau. F3 nennt drei Bereiche; ein Aufbau nach Sachgebieten ist übersichtlich. Leas Absatz: Zwar müssten bei einem späteren Beginn die Busfahrpläne geändert werden, und der Nachmittag würde kürzer. Doch wäre ein späterer Beginn gut für den Schlaf der Jugendlichen. Schwerer wiegt außerdem, dass ausgeschlafene Schüler konzentrierter lernen.",
+				"criteria": [
+					"Drei Zuordnungen begründet",
+					"Mindestens drei Konnektoren",
+					"Gewichtung erkennbar"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe zu F2 den Wendepunkt einer Erörterung nach dem Sanduhr-Prinzip: das schwächste Kontra-Argument, einen Scharniersatz und das schwächste Pro-Argument, jeweils schlüssig verknüpft.",
+				"model": "Schließlich wird eingewandt, dass Schülerinnen und Schüler sich an einen frühen Beginn gewöhnen könnten, wie es Generationen vor ihnen getan hätten. Dieser Einwand übersieht jedoch, dass Gewohnheit den biologischen Schlafrhythmus nicht verändert. Die Bedenken gegen einen späteren Beginn sind also ernst zu nehmen, doch überzeugen sie nicht vollständig. Für einen Beginn um neun Uhr spricht zunächst, dass weniger Schüler im Dunkeln zur Schule fahren müssten, was den Schulweg im Winter sicherer macht. Schwerer wiegt jedoch, dass …",
+				"criteria": [
+					"Schwächstes Kontra am Ende",
+					"Scharniersatz",
+					"Schwächstes Pro am Anfang"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Konnektoren bauen den Gedankengang",
+			"steps": [
+				{
+					"label": "Linear",
+					"text": "steigern",
+					"detail": "Eine Seite wird entfaltet; Konnektoren zeigen die Steigerung bis zum stärksten Argument.",
+					"blocks": [
+						{
+							"text": "Zunächst …",
+							"label": "Beginn",
+							"tone": "detail"
+						},
+						{
+							"text": "Hinzu kommt …",
+							"label": "Steigerung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Am schwersten wiegt …",
+							"label": "Höhepunkt",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Antithetisch",
+					"text": "wenden",
+					"detail": "Ein Scharniersatz markiert den Wendepunkt zwischen Gegenseite und eigener Seite.",
+					"blocks": [
+						{
+							"text": "Zwar …",
+							"label": "Einräumung",
+							"tone": "detail"
+						},
+						{
+							"text": "Dennoch sprechen gewichtige Gründe …",
+							"label": "Scharnier",
+							"tone": "predicate"
+						},
+						{
+							"text": "Schwerer wiegt …",
+							"label": "eigene Seite",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Sachgebiete",
+					"text": "ordnen",
+					"detail": "Überleitungen führen von Bereich zu Bereich.",
+					"blocks": [
+						{
+							"text": "Für die Schüler …",
+							"label": "Bereich 1",
+							"tone": "subject"
+						},
+						{
+							"text": "Auch die Familien …",
+							"label": "Bereich 2",
+							"tone": "subject"
+						},
+						{
+							"text": "Schließlich die Lehrkräfte …",
+							"label": "Bereich 3",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Schlaf. Busse. Konzentration. Nachmittag.",
+						"label": "Leas Reihung",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Markiere in deiner letzten Erörterung alle Konnektoren. Prüfe, ob jede logische Beziehung (Steigerung, Gegensatz, Folge, Begründung) richtig ausgedrückt ist, und ergänze einen Scharniersatz am Wendepunkt."
+	},
+	{
+		"id": "d10-kohaerenz-ueberarbeiten",
+		"stage": "schreiben",
+		"title": "Texte auf Kohärenz und Geschlossenheit überarbeiten",
+		"skill": "Beurteile und überarbeite eigene und fremde Texte im Hinblick auf Zusammenhang, Verweise und eine geschlossene Darstellung.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Ein Text ist kohärent, wenn seine Sätze inhaltlich und logisch zusammenhängen. Sprachlich zeigen das Kohäsionsmittel: Pronomen und Wiederaufnahmen verweisen auf Gesagtes („Kant … der Philosoph … er“), Konnektoren verbinden Gedanken, und Sätze knüpfen an Bekanntes an, bevor Neues kommt. Fehlt ein Bezug, stolpert der Leser: „Lessing und Kant schrieben in der Aufklärung. Er fordert Mut.“ Wer ist „er“?",
+			"Geschlossen ist eine Darstellung, wenn Einleitung, Hauptteil und Schluss aufeinander bezogen sind: Der Schluss greift die Frage der Einleitung wieder auf, kein Absatz weicht vom Thema ab, und keine Behauptung bleibt unbegründet. Beim Überarbeiten liest du deshalb mit einem Prüfauftrag nach dem anderen: Bezug jedes Pronomens, Übergänge zwischen Absätzen, roter Faden vom Anfang zum Schluss. Beispiel: Ein Essay beginnt mit der Zugszene; ein geschlossener Schluss kehrt zum ausgefallenen Netz zurück."
+		],
+		"material": "Abschnitt aus Ninas Interpretation:\n„Lessing schrieb das Drama 1779. Saladin stellt Nathan eine Frage. Sie ist gefährlich. Lessing war mit einem Theologen im Streit. Er antwortet mit einer Geschichte. Die Geschichte von den Ringen ist eine Parabel. Mein Lieblingsfach ist Deutsch. Am Ende ist Saladin begeistert.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Kohärent ist ein Text, dessen Sätze inhaltlich und logisch zusammenhängen; Pronomen, Wiederaufnahmen und Konnektoren zeigen die Bezüge. Geschlossen ist er, wenn Schluss und Einleitung aufeinander verweisen und nichts vom Thema abweicht.",
+		"lehrplan": "D10 · 3.3",
+		"check": {
+			"wrong": "Er enthält möglichst viele Fremdwörter.",
+			"explanation": "Kohärenz bedeutet inhaltlichen und logischen Zusammenhang. Fremdwörter machen einen Text nicht zusammenhängender."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Problem hat der Satz „Er antwortet mit einer Geschichte“ in Ninas Abschnitt?",
+				"options": [
+					"„Er“ bezieht sich grammatisch auf den Theologen oder Lessing, gemeint ist aber Nathan.",
+					"Der Satz ist zu kurz.",
+					"„Geschichte“ ist falsch geschrieben."
+				],
+				"answer": "„Er“ bezieht sich grammatisch auf den Theologen oder Lessing, gemeint ist aber Nathan.",
+				"feedback": "Der Satz über Lessings Streit schiebt sich dazwischen. Das Pronomen verweist nun auf die falsche Person."
+			},
+			{
+				"prompt": "Welcher Satz zerstört die Geschlossenheit des Abschnitts?",
+				"options": [
+					"„Mein Lieblingsfach ist Deutsch.“",
+					"„Am Ende ist Saladin begeistert.“",
+					"„Saladin stellt Nathan eine Frage.“"
+				],
+				"answer": "„Mein Lieblingsfach ist Deutsch.“",
+				"feedback": "Der Satz weicht vom Thema ab. Er gehört nicht in eine Interpretation."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite Ninas Abschnitt: Stelle eindeutige Bezüge her, verschiebe oder streiche den Satz über den Theologen sinnvoll und entferne den themenfremden Satz. Verbinde die Sätze mit Konnektoren.",
+				"model": "Lessing veröffentlichte das Drama 1779, als er selbst mit einem Theologen über Religion stritt. In der Ringparabel-Szene stellt Saladin Nathan eine gefährliche Frage, denn jede direkte Antwort könnte einen Glauben kränken. Deshalb antwortet Nathan mit einer Geschichte von drei Ringen, einer Parabel. Am Ende ist Saladin von dieser Antwort begeistert.",
+				"criteria": [
+					"Pronomen eindeutig",
+					"Themenfremdes gestrichen",
+					"Konnektoren ergänzt"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere für eine Schreibkonferenz drei Prüfaufträge zu Kohärenz und Geschlossenheit und wende sie auf Ninas ursprünglichen Abschnitt an. Gib zu jedem Auftrag eine konkrete Rückmeldung.",
+				"model": "Prüfauftrag 1: Verweist jedes Pronomen eindeutig? Rückmeldung: „Er antwortet“ bezieht sich auf den Theologen, gemeint ist Nathan; nenne den Namen. Prüfauftrag 2: Hängen die Sätze logisch zusammen? Rückmeldung: Zwischen „Sie ist gefährlich“ und der Antwort fehlt eine Begründung; ergänze „denn jede direkte Antwort könnte einen Glauben kränken“. Prüfauftrag 3: Bleibt jeder Satz beim Thema, und schließt der Abschnitt ab? Rückmeldung: Streiche den Satz über dein Lieblingsfach; der letzte Satz könnte Saladins Begeisterung auf die Parabel zurückbeziehen.",
+				"criteria": [
+					"Drei Prüfaufträge",
+					"Konkrete Rückmeldungen",
+					"Bezug auf den Text"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Bezüge im Text sichtbar machen",
+			"steps": [
+				{
+					"label": "Verweis",
+					"text": "Pronomen klären",
+					"detail": "Das Pronomen „er“ verweist auf die falsche Person; der Name schafft Eindeutigkeit.",
+					"blocks": [
+						{
+							"text": "Lessing war mit einem Theologen im Streit.",
+							"label": "Satz davor",
+							"tone": "detail"
+						},
+						{
+							"text": "Er → Nathan",
+							"label": "Bezug klären",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Verknüpfung",
+					"text": "Konnektor einfügen",
+					"detail": "„denn“ zeigt, warum die Frage gefährlich ist; „deshalb“ verbindet Frage und Antwort.",
+					"blocks": [
+						{
+							"text": "Die Frage ist gefährlich,",
+							"label": "Aussage",
+							"tone": "subject"
+						},
+						{
+							"text": "denn",
+							"label": "Begründung",
+							"tone": "predicate"
+						},
+						{
+							"text": "jede Antwort könnte kränken.",
+							"label": "Grund",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Geschlossenheit",
+					"text": "beim Thema bleiben",
+					"detail": "Der themenfremde Satz fällt weg; der Schluss bezieht sich auf die Parabel zurück.",
+					"blocks": [
+						{
+							"text": "Mein Lieblingsfach ist Deutsch.",
+							"label": "streichen",
+							"tone": "detail"
+						},
+						{
+							"text": "Saladin ist von dieser Antwort begeistert.",
+							"label": "Rückbezug",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Er antwortet mit einer Geschichte.“",
+						"label": "Wer ist „er“?",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Überarbeitet in einer Schreibkonferenz eure letzten Aufsätze mit den drei Prüfaufträgen. Jede Person übernimmt einen Auftrag und markiert die Stellen am Rand."
+	}
+]

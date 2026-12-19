@@ -1,0 +1,675 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/deutsch",
+	"checked": "2026-12-05",
+	"curriculum_sha256": "35b8c6ca8be867194547600a920f16d447b03c9256d68aecc5e4294a61582c26",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Sprechen und Zuhören",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Lesen – mit Texten und weiteren Medien umgehen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Schreiben",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+			"hours": null
+		},
+		{
+			"lb": 5,
+			"title": "Profilbereich am MuG",
+			"hours": null,
+			"track": "MuG"
+		}
+	],
+	"neighbours": [
+		{
+			"grade": 9,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/deutsch",
+			"file": "tests/fixtures/zam-deutsch9-lehrplan.html.gz",
+			"sha256": "ffb20be52500bb616a15c44703ec2bab51b86063d235dc7b871ec41da0d360ff"
+		},
+		{
+			"grade": 11,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/deutsch",
+			"file": "tests/fixtures/zam-deutsch11-lehrplan.html.gz",
+			"sha256": "a57b1ce1415d1980e583d1c4ef11e836ca323daed740b12b74b53a9c9d8a66fe"
+		}
+	],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"position": 1,
+			"competence": "hören in Gesprächen aufmerksam zu, um Aussage, Intention und ggf. Argumentation genau zu erfassen und Wertschätzung auszudrücken. Sie geben differenziert Rückmeldung zu längeren Beiträgen und bewerten eigenes Gesprächsverhalten unter Berücksichtigung der Anforderungen eines demokratischen Diskurses.",
+			"lessons": [
+				"d10-zuhoeren-diskurs"
+			],
+			"status": "supported",
+			"evidence": "The lesson separates statement, intention and argument in a discussion contribution and models appreciative, differentiated feedback and a self-check against democratic discourse. Listening in real discussions and assessing one's own conduct take place in class."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"position": 2,
+			"competence": "erfassen wesentliche Aussagen aus umfangreichen gesprochenen literarischen oder pragmatischen Texten, indem sie Inhalte in eigenen Worten zusammenfassen, Intentionen darlegen bzw. Strittiges erörtern.",
+			"lessons": [
+				"d10-hoertext-eroertern"
+			],
+			"status": "supported",
+			"evidence": "The package ships no recordings: a partner reads the text aloud before it is shown. Tasks summarise the essentials, set out the intention and discuss the contested point; listening to longer authentic audio stays in class."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"position": 1,
+			"competence": "tragen bzw. lesen literarische und pragmatische Texte flüssig und interpretierend vor und vertiefen so das Textverständnis.",
+			"lessons": [
+				"d10-vortragen-interpretierend"
+			],
+			"status": "supported",
+			"evidence": "Learners mark stress, pauses and tempo in a passage of the Ringparabel so that the reading carries an interpretation. Reading aloud itself happens in class."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"position": 2,
+			"competence": "sprechen frei, strukturiert, adressatenorientiert und themengerecht und wählen bzw. kombinieren je nach Situation erzählende, informierende bzw. argumentierende Formen (z. B. bei Debatten, Präsentationen und in pragmatischen Gesprächssituationen).",
+			"lessons": [
+				"d10-praesentieren-frei",
+				"d10-diskussion-leiten"
+			],
+			"status": "supported",
+			"evidence": "The lessons plan a presentation that combines narrative, informative and argumentative parts and a discussion round. Free speaking in debates and presentations is practised in class."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"position": 3,
+			"competence": "informieren die Mitschülerinnen und Mitschüler über komplexe Themen und Texte und unterstützen ihre möglichst frei präsentierten Beiträge mit ausgewählten Materialien und Medien.",
+			"lessons": [
+				"d10-praesentieren-frei"
+			],
+			"status": "supported",
+			"evidence": "The lesson structures a presentation on a complex topic and selects supporting materials and media. Presenting to classmates takes place in class."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"position": 4,
+			"competence": "verwenden rhetorische Mittel sicher und setzen stimmliche und nonverbale Mittel gezielt ein.",
+			"lessons": [
+				"d10-rhetorik-stimme"
+			],
+			"status": "supported",
+			"evidence": "Trikolon, rhetorical question and antithesis are identified and used, with planned use of voice, eye contact and posture. Delivery is practised in class."
+		},
+		{
+			"id": "1.3.1",
+			"lb": 1,
+			"section": "1.3",
+			"position": 1,
+			"competence": "reflektieren Bedingungen gelingender bzw. misslingender Kommunikation, indem sie auf der Basis eines Kommunikationsmodells zwischen Sach- und Beziehungsebene unterscheiden. Sie analysieren und bewältigen Kommunikationssituationen sicher und beheben Verstehensprobleme. Sie beachten Gebote kommunikativer Fairness und identifizieren Strategien unfairer Kommunikation, auch im Rahmen der medialen Öffentlichkeit.",
+			"lessons": [
+				"d10-sach-beziehungsebene",
+				"d10-unfaire-kommunikation"
+			],
+			"status": "implemented",
+			"evidence": "A communication model separates the factual and the relationship level in a failed conversation and repairs the misunderstanding; a second lesson identifies personal attacks, straw man and exaggeration, also in talk shows and comment sections."
+		},
+		{
+			"id": "1.3.2",
+			"lb": 1,
+			"section": "1.3",
+			"position": 2,
+			"competence": "handeln in der jeweiligen Gesprächssituation gewandt und sicher, indem sie die Argumente anderer aufgreifen, verbale und nonverbale Ausdrucksmittel benennen, gezielt nachfragen sowie das angemessene Sprachregister verwenden. Sie stellen die eigene Meinung und den persönlichen Standpunkt sicher, überzeugend und ggf. unter Berücksichtigung von Einräumungen dar, z. B. in Diskussionsrunden. Sie bereiten ggf. Diskussionen vor, auch im Team, führen sie weitgehend selbständig im Sinne einer demokratischen Gesprächskultur durch, werten sie aus und fassen Gesprächsergebnisse zusammen.",
+			"lessons": [
+				"d10-diskussion-leiten"
+			],
+			"status": "supported",
+			"evidence": "The lessons plan and lead a discussion round, take up others' arguments, ask follow-up questions, use concessions and summarise results. Conducting real discussions stays in class."
+		},
+		{
+			"id": "1.4.1",
+			"lb": 1,
+			"section": "1.4",
+			"position": 1,
+			"competence": "reflektieren szenische Verfahren für die Interpretation von Texten und setzen sie ggf. bei der eigenen szenischen Gestaltung sicher um. Sie setzen dabei ggf. Medien ein.",
+			"lessons": [
+				"d10-szenisch-interpretieren"
+			],
+			"status": "supported",
+			"evidence": "Freeze frame, role biography and alter ego are reflected as methods of interpreting a scene from Nathan der Weise and justified from the text. Acting the scene happens in class."
+		},
+		{
+			"id": "2.1.1",
+			"lb": 2,
+			"section": "2.1",
+			"position": 1,
+			"competence": "erweitern ihr Repertoire an Texten und Themen durch schulische und außerschulische Lektüre, auch in unterschiedlichen medialen Erscheinungsformen (Medienverbund), insbesondere im Bereich der modernen und klassischen Literatur und des Sachbuchs. Sie erhalten Einblicke in die gegenwärtigen Tendenzen der Literaturproduktion, z. B. auch der digitalen.",
+			"lessons": [
+				"d10-lektuere-repertoire",
+				"d10-digitale-literatur"
+			],
+			"status": "supported",
+			"evidence": "The lessons plan reading across classical and modern literature and non-fiction, use several versions of a work in the media network and look at current digital literature. The reading itself happens in and outside school."
+		},
+		{
+			"id": "2.1.2",
+			"lb": 2,
+			"section": "2.1",
+			"position": 2,
+			"competence": "entwickeln und überprüfen selbständig Verstehensentwürfe und Deutungshypothesen zu pragmatischen bzw. literarischen Texten, beziehen Zusatzinformationen ein und nutzen Kontextualisierungen für ein differenziertes Textverständnis.",
+			"lessons": [
+				"d10-deutungshypothese"
+			],
+			"status": "implemented",
+			"evidence": "Learners form an interpretive hypothesis on Gryphius' sonnet, test it against the text and widen it with additional information on the time, leading ideas and biography."
+		},
+		{
+			"id": "2.1.3",
+			"lb": 2,
+			"section": "2.1",
+			"position": 3,
+			"competence": "entscheiden über die dem jeweiligen Text, der Leseabsicht und der jeweiligen Präsentationsform angemessene Lesestrategie. Sie erkennen die Relevanz eines Textes für eine Fragestellung; sie lesen untersuchend-kritisch (analytisches Lesen) zur systematischen Erarbeitung und Diskussion zentraler Aussagen in komplexen Texten und wenden (u. a. bei Internetseiten) die Grundlagen der Quellenkritik an. Die Schülerinnen und Schüler dokumentieren ihr Verständnis längerer Texte oder themenspezifischer Materialien in unterschiedlichen Formen wie Exzerpten oder Portfolios, ggf. auch digital.",
+			"lessons": [
+				"d10-analytisch-lesen",
+				"d10-exzerpt-zitieren"
+			],
+			"status": "implemented",
+			"evidence": "The lessons choose a reading strategy for a purpose, judge relevance, read analytically, apply source criticism to websites and document understanding of a longer text in an excerpt."
+		},
+		{
+			"id": "2.2.1",
+			"lb": 2,
+			"section": "2.2",
+			"position": 1,
+			"competence": "rezipieren literarische Texte anderer Zeiten, Gesellschaften, Kulturen oder Milieus und reflektieren dabei deren Mehrdeutigkeit. Sie diskutieren eigene Einstellungen, Verhaltensweisen und Wertvorstellungen sowie Grundfragen menschlicher Existenz.",
+			"lessons": [
+				"d10-ringparabel",
+				"d10-sonett",
+				"d10-lyrik-modern",
+				"d10-aufklaerung-kant"
+			],
+			"status": "implemented",
+			"evidence": "Texts from the Baroque, the Enlightenment and Expressionism are read with attention to their ambiguity; tasks discuss tolerance, transience and life in the city as basic questions of human existence."
+		},
+		{
+			"id": "2.2.2",
+			"lb": 2,
+			"section": "2.2",
+			"position": 2,
+			"competence": "erschließen literarische Texte. Sie berücksichtigen ggf. Zeitbezug, Leitideen, Motivik oder biografische Informationen und entwickeln dadurch ihr Textverständnis und ihre Deutungshypothesen weiter. Sie setzen sich mit den Ideen und der grundlegenden Bedeutung der Aufklärung für Politik, Gesellschaft und Individuum auseinander.",
+			"lessons": [
+				"d10-aufklaerung-kant",
+				"d10-ringparabel",
+				"d10-deutungshypothese"
+			],
+			"status": "implemented",
+			"evidence": "Kant's definition of Enlightenment and the Ringparabel are opened up with context, leading ideas and motifs; tasks discuss the importance of the Enlightenment for politics, society and the individual."
+		},
+		{
+			"id": "2.2.3",
+			"lb": 2,
+			"section": "2.2",
+			"position": 3,
+			"competence": "erschließen Inhalt, Aufbau und Gestaltung literarischer Texte in ihrem Zusammenwirken, untersuchen den Umgang mit traditionellen Gestaltungsmitteln und dichterischen Konventionen und entwickeln so ein vertieftes Textverständnis. Sie wenden dabei gattungsspezifische Kategorien an: Sie untersuchen in epischen Texten (z. B. Novellen) die Handlung und die erzählte Welt (z. B. Rahmen- und Binnenerzählung, Motive, Raumsemantik) sowie die Darstellungsweise (z. B. zeitliche Ordnung, Fokalisierung); sie untersuchen in dramatischen Texten v. a. die Figurenkonzeption und aufführungsbezogene Aspekte (z. B. Sprechweise, Mimik, Körpersprache) und davon ausgehend die Dialogführung; sie untersuchen in lyrischen Texten v. a. traditionelle und moderne Gestaltungsmittel und deren Funktion (z. B. beim Sonett) sowie den produktiven Umgang mit Formvorgaben (z. B. Vers- und Gedichtformen, dichterische Traditionen); sie untersuchen ggf. die Eigenheiten aktueller digitaler Literatur (z. B. kollaborativer Charakter, Textstruktur, Entlinearisierung, Multimedialität); sie unterscheiden fiktionale von faktualen Texten und reflektieren den Textbegriff.",
+			"lessons": [
+				"d10-novelle-rahmen",
+				"d10-raumsemantik-motive",
+				"d10-zeit-fokalisierung",
+				"d10-drama-figuren",
+				"d10-drama-inszenierung",
+				"d10-sonett",
+				"d10-lyrik-modern",
+				"d10-digitale-literatur",
+				"d10-fiktional-faktual"
+			],
+			"status": "implemented",
+			"evidence": "Each named category has a lesson: frame and embedded narrative, motifs and spatial semantics, time and focalisation in Der Schimmelreiter; character design, performance aspects and dialogue in Nathan der Weise; the sonnet and its modern use; digital literature; fictional versus factual texts and the concept of text."
+		},
+		{
+			"id": "2.2.4",
+			"lb": 2,
+			"section": "2.2",
+			"position": 4,
+			"competence": "erarbeiten unterschiedliche Kriterien für die Bewertung von Texten, z. B. subjektive Relevanz, zeitgenössische Bedeutsamkeit und ästhetische Qualität. Sie wenden selbständig Kriterien der literarischen Wertung an und vertreten einen eigenen Standpunkt.",
+			"lessons": [
+				"d10-literarische-wertung"
+			],
+			"status": "implemented",
+			"evidence": "Learners apply subjective relevance, contemporary significance and aesthetic quality as criteria and argue a position of their own."
+		},
+		{
+			"id": "2.2.5",
+			"lb": 2,
+			"section": "2.2",
+			"position": 5,
+			"competence": "arbeiten gestaltend und gehen produktiv mit Sprache und Literatur um, z. B. durch szenisches Interpretieren oder kreative Schreibformen, um ihr Textverständnis zu vertiefen.",
+			"lessons": [
+				"d10-gestaltend-schreiben",
+				"d10-szenisch-interpretieren"
+			],
+			"status": "implemented",
+			"evidence": "A parallel poem in fixed form and a gap filled from a character's perspective deepen understanding; the scenic lesson adds scenic interpretation."
+		},
+		{
+			"id": "2.2.6",
+			"lb": 2,
+			"section": "2.2",
+			"position": 6,
+			"competence": "rezipieren ein Drama, auch als (ggf. filmisch repräsentierte) Theaterinszenierung, und eine weitere Ganzschrift (z. B. einen Roman des 20. oder 21. Jahrhunderts). Sie stellen bei der Rezeption ausgewählter kürzerer Werke thematische bzw. motivgeschichtliche Zusammenhänge her und setzen sich im Unterricht damit auseinander.",
+			"lessons": [
+				"d10-ringparabel",
+				"d10-drama-figuren",
+				"d10-drama-inszenierung",
+				"d10-lektuere-repertoire"
+			],
+			"status": "supported",
+			"evidence": "The lessons work with Nathan der Weise as text and as staging and plan a further complete work; motif links connect the Baroque and Expressionist sonnets. Reading the complete drama and a further full-length work, and watching a staging, happen in class."
+		},
+		{
+			"id": "2.3.1",
+			"lb": 2,
+			"section": "2.3",
+			"position": 1,
+			"competence": "verstehen und nutzen pragmatische Texte unterschiedlicher medialer Form, um sich produktiv mit komplexen Themen auseinanderzusetzen und sich eine Grundlage an Informationen für das Verfassen eigener Texte zu verschaffen.",
+			"lessons": [
+				"d10-informieren-material",
+				"d10-fiktional-faktual"
+			],
+			"status": "implemented",
+			"evidence": "Learners use a survey chart and texts of different media forms as the information base for their own informative text."
+		},
+		{
+			"id": "2.3.2",
+			"lb": 2,
+			"section": "2.3",
+			"position": 2,
+			"competence": "untersuchen informierende und argumentierende Texte, indem sie Thesen, Struktur, Argumentationsweise, Adressatenbezug, Intention und sprachliche Gestaltung herausarbeiten und dabei die jeweiligen textsorten- und medienspezifischen Eigenheiten erfassen und die jeweilige Textbeschaffenheit analysieren. Sie reflektieren den Textbegriff im digitalen Zeitalter.",
+			"lessons": [
+				"d10-argumentierende-texte",
+				"d10-fiktional-faktual"
+			],
+			"status": "implemented",
+			"evidence": "Thesis, structure, mode of argument, addressees, intention and language of a commentary are worked out; a lesson reflects what counts as a text in the digital age."
+		},
+		{
+			"id": "2.3.3",
+			"lb": 2,
+			"section": "2.3",
+			"position": 3,
+			"competence": "beurteilen die inhaltliche und argumentative Qualität von Texten, auch indem sie themengleiche Texte unter vorgegebenen Aspekten vergleichen und dabei auf die jeweilige mediale Form eingehen. Sie entwickeln einen eigenen Standpunkt und überprüfen Werthaltungen.",
+			"lessons": [
+				"d10-texte-vergleichen"
+			],
+			"status": "implemented",
+			"evidence": "A commentary, an explainer video and a post on the same topic are compared under given aspects, including their media form and the share of supported claims, and learners take a position."
+		},
+		{
+			"id": "2.4.1",
+			"lb": 2,
+			"section": "2.4",
+			"position": 1,
+			"competence": "nutzen die modernen Medien in verantwortlicher Weise zum Informationsgewinn und zum Meinungsaustausch. Sie vergleichen systematisch verschiedene Darstellungen zu einem Thema und bewerten diese v. a. im Hinblick auf deren Intentionen und Wirkungen differenziert. Sie gehen kritisch mit Informationsquellen um und reflektieren ihre eigene Mediennutzung und -rezeption, auch im gesellschaftlichen Kontext.",
+			"lessons": [
+				"d10-analytisch-lesen",
+				"d10-texte-vergleichen"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare representations of a topic, judge intention and effect, apply source criticism and reflect their own media use."
+		},
+		{
+			"id": "2.4.2",
+			"lb": 2,
+			"section": "2.4",
+			"position": 2,
+			"competence": "analysieren ggf. Hörtexte, Filme und grafische Literatur als eigenständige Kunstwerke, untersuchen und bewerten dabei Einsatz und Wirkung medienspezifischer Gestaltungsmittel. Die Schülerinnen und Schüler setzen Medien ggf. gestalterisch ein.",
+			"lessons": [
+				"d10-medien-gestaltungsmittel",
+				"d10-drama-inszenierung"
+			],
+			"status": "implemented",
+			"evidence": "Shot sizes, sound and panel sequence are analysed as media-specific means in film, audio and graphic literature, and learners plan a storyboard of their own."
+		},
+		{
+			"id": "3.1.1",
+			"lb": 3,
+			"section": "3.1",
+			"position": 1,
+			"competence": "wenden die Grundformen schriftlicher Darstellung (Erzählen, Informieren und Argumentieren) sicher und selbständig in den durch die Schreibsituation geforderten Texten an, auch kombiniert.",
+			"lessons": [
+				"d10-schreibformen-kombinieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson combines narrating, informing and arguing, for instance a narrative passage that illustrates a point in a commentary."
+		},
+		{
+			"id": "3.1.2",
+			"lb": 3,
+			"section": "3.1",
+			"position": 2,
+			"competence": "setzen unterschiedliche sprachliche Mittel gezielt zur Gestaltung ihrer Texte ein (z. B. Nominalstil, Perspektivwechsel, Ironie, Pointe), wobei sie nach Möglichkeit unterschiedliche Stilebenen verwenden und sich an Vorbildern aus Journalismus und Literatur orientieren.",
+			"lessons": [
+				"d10-stilmittel-gestalten"
+			],
+			"status": "implemented",
+			"evidence": "Nominal style, change of perspective, irony and punch line are used deliberately, with models from journalism and literature."
+		},
+		{
+			"id": "3.1.3",
+			"lb": 3,
+			"section": "3.1",
+			"position": 3,
+			"competence": "verfassen eigenständig strukturierte Mitschriften, z. B. von Diskussionen oder Präsentationen, ggf. in formalisierter oder standardisierter Form.",
+			"lessons": [
+				"d10-mitschrift"
+			],
+			"status": "supported",
+			"evidence": "The lesson models structured notes of a discussion and a presentation, including minutes of proceedings and of results. Taking notes live happens in class."
+		},
+		{
+			"id": "3.1.4",
+			"lb": 3,
+			"section": "3.1",
+			"position": 4,
+			"competence": "exzerpieren Texte als Grundlage für eigene Textentwürfe. Sie sammeln und ordnen dabei Zitate und Textbelege und verwenden sie inhaltlich zielführend sowie sprachlich und formal richtig in eigenen Texten; sie weisen Quellen korrekt nach.",
+			"lessons": [
+				"d10-exzerpt-zitieren"
+			],
+			"status": "implemented",
+			"evidence": "An excerpt of Kant's essay is made, quotations are integrated grammatically and formally correctly, and the source is cited."
+		},
+		{
+			"id": "3.1.5",
+			"lb": 3,
+			"section": "3.1",
+			"position": 5,
+			"competence": "setzen Textverarbeitungs- und Präsentationsprogramme sicher ein (z. B. beim Überarbeiten von selbst verfassten Texten).",
+			"lessons": [
+				"d10-digital-ueberarbeiten"
+			],
+			"status": "supported",
+			"evidence": "The lesson plans revision with styles, comments and versions in a word processor and a presentation. Using the software itself happens at school computers."
+		},
+		{
+			"id": "3.2.1",
+			"lb": 3,
+			"section": "3.2",
+			"position": 1,
+			"competence": "konzipieren ihre Texte adressatengerecht und nutzen dabei reflektiert unterschiedliche Ordnungssysteme. Sie strukturieren und gliedern ihre Texte dem jeweiligen Schreibauftrag angemessen. Sie wählen geeignete thematische Entfaltungen, um die gedanklichen Schritte ihres Textes der gewählten Textsorte gemäß zu gestalten. Sie bilden die Struktur ihrer Texte ab, indem sie formale Gliederungssysteme verwenden (z. B. numerische oder alphanumerische Gliederung).",
+			"lessons": [
+				"d10-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "Learners choose a thematic development and render the structure in numeric and alphanumeric outlines in nominal style."
+		},
+		{
+			"id": "3.2.2",
+			"lb": 3,
+			"section": "3.2",
+			"position": 2,
+			"competence": "verfassen erzählende oder schildernde Texte oder Textpassagen und setzen sie reflektiert entsprechend der Schreibsituation ein (z. B. zur Veranschaulichung oder Unterhaltung in Kommentaren oder beim essayistischen Schreiben).",
+			"lessons": [
+				"d10-schreibformen-kombinieren",
+				"d10-essay"
+			],
+			"status": "implemented",
+			"evidence": "Narrative passages are written for illustration in a commentary and in an essay."
+		},
+		{
+			"id": "3.2.3",
+			"lb": 3,
+			"section": "3.2",
+			"position": 3,
+			"competence": "verfassen informierende Texte, indem sie unterschiedliche, auch selbst recherchierte Materialien als Grundlage hinzuziehen. Sie definieren dabei Begriffe und erklären Sachverhalte.",
+			"lessons": [
+				"d10-informieren-material"
+			],
+			"status": "implemented",
+			"evidence": "An informative text is written from several materials, including a survey, and defines terms and explains facts."
+		},
+		{
+			"id": "3.2.4",
+			"lb": 3,
+			"section": "3.2",
+			"position": 4,
+			"competence": "informieren über Inhalt, Struktur, argumentative und sprachliche Gestaltung anspruchsvoller pragmatischer Texte und stellen ihr Verständnis des Textes dar, indem sie das Zusammenwirken von Inhalt, Struktur und Gestaltung sowie den Adressatenbezug und die Intention begründet erläutern.",
+			"lessons": [
+				"d10-sachtextanalyse-schreiben"
+			],
+			"status": "implemented",
+			"evidence": "The analysis of a commentary links content, structure and language with addressees and intention in sentences of observation, evidence and function."
+		},
+		{
+			"id": "3.2.5",
+			"lb": 3,
+			"section": "3.2",
+			"position": 5,
+			"competence": "informieren über den Inhalt, den Aufbau sowie wesentliche sprachlich-stilistische und gattungsspezifische Gestaltungsmittel literarischer Texte. Sie stellen ihre Lesart der Zusammenhänge zwischen Inhalt, Aufbau und Gestaltung begründet dar. Sie entwickeln eigene Deutungshypothesen zu literarischen Texten weiter, u. a. indem sie Figuren charakterisieren oder z. B. historische, kulturelle bzw. aktuelle Kontexte miteinbeziehen, und begründen sie.",
+			"lessons": [
+				"d10-interpretation-schreiben"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes an interpretation of the Ringparabel scene with a hypothesis, characterises Saladin directly and indirectly and includes the context of the Enlightenment."
+		},
+		{
+			"id": "3.2.6",
+			"lb": 3,
+			"section": "3.2",
+			"position": 6,
+			"competence": "erörtern für sich und gegenüber anderen komplexere Themen (z. B. zu gesellschaftspolitischen Fragestellungen) differenziert in unterschiedlichen Formen (z. B. als Erörterung oder als Essay), im Anschluss an Texte oder unter Bezugnahme auf Material. Sie vermeiden Pauschalurteile und Verallgemeinerungen, gehen auf Gegenargumente ein, nehmen Einräumungen vor und formulieren abwägend Schlussfolgerungen, in denen der eigene Standpunkt ersichtlich wird. Sie variieren sinnvoll in der Verwendung verschiedener Argumentationstypen und berücksichtigen dabei deren Stichhaltigkeit und Plausibilität.",
+			"lessons": [
+				"d10-eroerterung-material",
+				"d10-essay",
+				"d10-argumentationstypen"
+			],
+			"status": "implemented",
+			"evidence": "A material-based discussion avoids sweeping judgements, makes concessions and reaches a weighed conclusion; the essay offers another form; argument types are varied and tested for soundness and plausibility."
+		},
+		{
+			"id": "3.2.7",
+			"lb": 3,
+			"section": "3.2",
+			"position": 7,
+			"competence": "strukturieren ihre Texte linear, antithetisch oder nach Sachgebieten und verknüpfen ihre Argumente schlüssig.",
+			"lessons": [
+				"d10-aufbau-verknuepfen",
+				"d10-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "Linear, antithetical and subject-area structures are matched to questions, and arguments are linked with connectives and a pivot sentence."
+		},
+		{
+			"id": "3.3.1",
+			"lb": 3,
+			"section": "3.3",
+			"position": 1,
+			"competence": "beurteilen, überarbeiten und gestalten eigene und fremde Texte selbständig, achten besonders auf die Geschlossenheit der Darstellung (z. B. im Hinblick auf Kohärenz).",
+			"lessons": [
+				"d10-kohaerenz-ueberarbeiten"
+			],
+			"status": "implemented",
+			"evidence": "Learners revise a paragraph for clear reference, links and unity and give feedback with three checking tasks."
+		},
+		{
+			"id": "3.3.2",
+			"lb": 3,
+			"section": "3.3",
+			"position": 2,
+			"competence": "nutzen beim Überarbeiten von Texten eine Auswahl von Methoden; sie überarbeiten Texte, auch im Team, indem sie z. B. Prozess-Portfolios anlegen und so ihre Überarbeitung dokumentieren.",
+			"lessons": [
+				"d10-digital-ueberarbeiten",
+				"d10-kohaerenz-ueberarbeiten"
+			],
+			"status": "supported",
+			"evidence": "The lessons model revision methods, a writing conference and a process portfolio. Revising in teams happens in class."
+		},
+		{
+			"id": "4.1.1",
+			"lb": 4,
+			"section": "4.1",
+			"position": 1,
+			"competence": "unterscheiden und reflektieren Merkmale und Leistungen von verschiedenen Sprach- und Stilebenen sowie Registern (z. B. Fachsprache, Dialekt und Jugendsprache), beschreiben Erscheinungen des Sprachwandels in Vergangenheit und Gegenwart, erkennen die Bedeutung von Sprachkontakt und Mehrsprachigkeit für ihn und vertiefen so ihr Sprachwissen sowie ihr Sprachbewusstsein.",
+			"lessons": [
+				"d10-sprachebenen-register",
+				"d10-sprachwandel",
+				"d10-sprachkontakt-mehrsprachigkeit"
+			],
+			"status": "implemented",
+			"evidence": "Technical language, standard language, youth language and Bavarian dialect are compared for their achievements and limits; language change is described in Gryphius, Kant and present-day German; loanwords, pseudo-anglicisms and code-switching show the role of language contact and multilingualism."
+		},
+		{
+			"id": "4.1.2",
+			"lb": 4,
+			"section": "4.1",
+			"position": 2,
+			"competence": "analysieren und reflektieren Kommunikationsvorgänge in öffentlichen und privaten Zusammenhängen sowie konzeptionell bzw. medial mündliche und schriftliche Kommunikation.",
+			"lessons": [
+				"d10-kommunikation-oeffentlich-privat"
+			],
+			"status": "implemented",
+			"evidence": "Three statements are classified by medium, conception and public or private reach; a screenshot case shows private talk becoming public."
+		},
+		{
+			"id": "4.1.3",
+			"lb": 4,
+			"section": "4.1",
+			"position": 3,
+			"competence": "untersuchen und reflektieren auf der Basis eines gängigen Kommunikationsmodells gelingende bzw. misslingende Kommunikation, auch im Hinblick auf sprachliche und rhetorische Mittel.",
+			"lessons": [
+				"d10-sach-beziehungsebene",
+				"d10-unfaire-kommunikation"
+			],
+			"status": "implemented",
+			"evidence": "The lessons apply a communication model to a failed conversation and examine rhetorical means of unfair communication."
+		},
+		{
+			"id": "4.1.4",
+			"lb": 4,
+			"section": "4.1",
+			"position": 4,
+			"competence": "untersuchen und reflektieren die Beschaffenheit von Texten, insbesondere Zusammenhänge zwischen sprachlich-stilistischer Gestaltung und Wirkung bzw. Funktion für die Textkohärenz (u. a. Stilbruch, Ironie, Ellipse, explizite Textverknüpfung).",
+			"lessons": [
+				"d10-stil-kohaerenz"
+			],
+			"status": "implemented",
+			"evidence": "Stylistic break, irony, ellipsis (Heym) and explicit text linking are examined for their effect and their function for coherence."
+		},
+		{
+			"id": "4.2.1",
+			"lb": 4,
+			"section": "4.2",
+			"position": 1,
+			"competence": "beschreiben und reflektieren Sprache als System und als Verständigungsmittel und vertiefen so ihr Sprachwissen und ihr Sprachbewusstsein.",
+			"lessons": [
+				"d10-sprache-system"
+			],
+			"status": "implemented",
+			"evidence": "The levels of the language system, the arbitrary sign and the difference between semantics and pragmatics are described and reflected."
+		},
+		{
+			"id": "4.2.2",
+			"lb": 4,
+			"section": "4.2",
+			"position": 2,
+			"competence": "beschreiben syntaktische und textgrammatikalische Strukturen und ihre Funktion, um Texte zu untersuchen bzw. zu gestalten.",
+			"lessons": [
+				"d10-satzbau-textgrammatik"
+			],
+			"status": "implemented",
+			"evidence": "Parataxis, hypotaxis and the theme-rheme sequence are described in Kant, Heym and a learner's paragraph and used for writing."
+		},
+		{
+			"id": "4.2.3",
+			"lb": 4,
+			"section": "4.2",
+			"position": 3,
+			"competence": "verwenden und reflektieren unterschiedliche Formen der Abstrahierung und deren Funktion, z. B. Nominalisierungen beim Verfassen einer Gliederung.",
+			"lessons": [
+				"d10-abstraktion-nominalisierung",
+				"d10-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "Nominalisation, generic terms and passive are used in outline points and reflected for their function and limits."
+		},
+		{
+			"id": "4.2.4",
+			"lb": 4,
+			"section": "4.2",
+			"position": 4,
+			"competence": "erweitern ihren aktiven und passiven Wortschatz und ihr Ausdrucksvermögen, indem sie sich mit anspruchsvollen Texten auseinandersetzen und Nachschlagewerke, auch in digitaler Form, verwenden.",
+			"lessons": [
+				"d10-wortschatz-nachschlagen"
+			],
+			"status": "implemented",
+			"evidence": "Words from Goethe, Kant and Gryphius are inferred from context and word formation and checked in the DWDS; synonyms are compared for connotation."
+		},
+		{
+			"id": "4.3.1",
+			"lb": 4,
+			"section": "4.3",
+			"position": 1,
+			"competence": "wenden ihre differenzierten Kenntnisse der Orthografie und des grammatikalischen Systems bei der Produktion eigener Texte an und setzen dabei Rechtschreibstrategien und Methoden der Fehleranalyse ein (z. B. Reflexion orthografischer Besonderheiten).",
+			"lessons": [
+				"d10-rechtschreibung-fehleranalyse"
+			],
+			"status": "implemented",
+			"evidence": "A learner's text is corrected with the substitution and article tests and the comma rules for infinitive groups; an error profile leads to a practice plan."
+		},
+		{
+			"id": "5.1",
+			"lb": 5,
+			"section": "5",
+			"position": 1,
+			"competence": "vertiefen ihre Kenntnisse und Fähigkeiten im Bereich des Gestaltens und der ästhetischen Bildung, vor allem im Hinblick auf das fächerverbindende Arbeiten und die Ausgestaltung des schulischen Lebens (z. B. Inszenierungsversuche, mediale Gestaltung, produktive Auseinandersetzung mit Bildern und Texten).",
+			"lessons": [
+				"d10-mug-ringparabel-inszenieren"
+			],
+			"status": "supported",
+			"evidence": "A staging attempt of the Ringparabel is planned across German, music and art with shadow play, canon and light. Performing it for the school community is group work outside the app.",
+			"track": "MuG"
+		},
+		{
+			"id": "5.2",
+			"lb": 5,
+			"section": "5",
+			"position": 2,
+			"competence": "erschließen sich themenorientiert weitere literarische und philosophische Texte des Zeitalters der Aufklärung und vergleichen die Gestaltung von Motiven und Themen in Literatur und anderen Künsten. Sie vertiefen so ihre ästhetisch-literarische Bildung.",
+			"lessons": [
+				"d10-mug-aufklaerung-kuenste"
+			],
+			"status": "implemented",
+			"evidence": "Lessing's fable Der Rabe und der Fuchs is read as a further Enlightenment text and compared with the motif of reason and light in Mozart's Die Zauberflöte and Goya's etching.",
+			"track": "MuG"
+		},
+		{
+			"id": "5.3",
+			"lb": 5,
+			"section": "5",
+			"position": 3,
+			"competence": "verfassen im Anschluss an die Auseinandersetzung mit literarischen Texten, Bildern oder Musikstücken eigene literarische Texte.",
+			"lessons": [
+				"d10-mug-schreiben-nach-bild-musik"
+			],
+			"status": "implemented",
+			"evidence": "Learners write a monologue after Goya's etching and a poem after a piece of music and justify their choices in a reflection.",
+			"track": "MuG"
+		}
+	],
+	"optional_lessons": []
+}

@@ -411,7 +411,7 @@ describe("Reviewregression: Fachangebot und Zahlendarstellung", () => {
 			8,
 		);
 		const absent = registry.kein_unterricht.filter(
-			(entry) => entry.fach === "pug",
+			(entry) => entry.fach === "pug" && entry.school === "realschule",
 		);
 		expect(
 			absent.map((entry) => `${entry.school}:${entry.grade}`).sort(),

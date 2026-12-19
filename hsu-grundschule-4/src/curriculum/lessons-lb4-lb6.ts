@@ -898,7 +898,7 @@ export const LESSONS_LB4_LB6: ReadonlyArray<Lesson> = [
 			{
 				term: "8 Punkte beim Linksabbiegen",
 				definition:
-					"1. Umschauen · 2. Handzeichen links · 3. Zur Mitte einordnen · 4. Vorfahrt/Gegenverkehr achten · 5. Umschauen · 6. Weiter Bogen · 7. Rechtsfahrgebot · 8. Weiterfahren.",
+					"1. Umschauen · 2. Handzeichen links · 3. Einordnen zur Mitte · 4. Vorfahrt und Gegenverkehr beachten · 5. nochmals umschauen · 6. im weiten Bogen abbiegen · 7. rechts fahren · 8. konzentriert weiterfahren.",
 			},
 			{
 				term: "Verkehrszeichen-Gruppen",

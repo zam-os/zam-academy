@@ -1,0 +1,1000 @@
+{
+  "curriculum": {
+    "NTG": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/chemie/ch-ntg",
+    "CH": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/chemie/ch"
+  },
+  "checked": "2026-12-05",
+  "curriculum_sha256": {
+    "NTG": "5ab7e026aefe4abac6aa27d9096d1b3ab422d44ad9333a7b8b64978426cbf63c",
+    "CH": "22111b9cdcf50a86f9901be3cddca71aa15610a984ade0f63e09e5b6aa865b1c"
+  },
+  "learning_areas": {
+    "NTG": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität chemischer Reaktionen bei Protonenübergängen",
+        "hours": 28
+      },
+      {
+        "lb": 3,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität chemischer Reaktionen bei Elektronenübergängen: Redoxreaktionen",
+        "hours": 28
+      },
+      {
+        "lb": 4,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität bei Nukleophil-Elektrophil-Reaktionen",
+        "hours": 28
+      }
+    ],
+    "CH": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Moleküle – Mit dem einfachen Orbitalmodell zum Elektronenpaarabstoßungsmodell",
+        "hours": 15
+      },
+      {
+        "lb": 3,
+        "title": "Wechselwirkungskonzept – Anziehung zwischen Teilchen",
+        "hours": 20
+      },
+      {
+        "lb": 4,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität chemischer Reaktionen bei Protonenübergängen",
+        "hours": 18
+      },
+      {
+        "lb": 5,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität chemischer Reaktionen bei Redoxreaktionen in wässriger Lösung",
+        "hours": 18
+      },
+      {
+        "lb": 6,
+        "title": "Donator-Akzeptor-Konzept und Reversibilität bei Nukleophil-Elektrophil-Reaktionen",
+        "hours": 13
+      }
+    ]
+  },
+  "rows": [
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "recherchieren die Gefahrstoffkennzeichnung ausgewählter Chemikalien und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab, um durch geeignete Maßnahmen das Gefahrenpotenzial beim Experimentieren zu minimieren.",
+      "lessons": [
+        "gefahrstoffe-sicherheit"
+      ],
+      "evidence": "Interpret model labels and check the matching safety and disposal instructions. Actual safety assessment, database research and handling are classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "setzen Arbeitstechniken bei der Durchführung selbst geplanter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Compare repeated measurements and identify bias in a digital model. Students still conduct and document their own investigation.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "leiten aus komplexer strukturierten Phänomenen des Alltags und der Technik chemische Fragestellungen ab und planen hypothesengeleitet qualitative oder quantitative Experimente zu deren Beantwortung.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Choose a control and isolate one independent variable in a model washing comparison. Independent experimental planning stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beurteilen die Gültigkeit von erhobenen oder recherchierten Daten und finden in diesen Daten Trends, Strukturen und Beziehungen.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Read repeated observations, distinguish spread from bias and compare chart scales.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beschreiben Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs generierten Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Limit a finding to the tested hardness and discuss the effect of an altered scale.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beschreiben Eigenschaften von Modellen und verwenden Modelle zur Veranschaulichung sowie zur Erklärung von Stoffeigenschaften und des Reaktionsverhaltens von Teilchen.",
+      "lessons": [
+        "modelle-formelsprache",
+        "oxidationszahlen"
+      ],
+      "evidence": "Switch formula representations and separate observations from particle-level explanations.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "verwenden z. B. Bindungs- und Wechselwirkungsmodelle im Rahmen eines Erkenntniswegs zur hypothesengeleiteten Beantwortung chemischer Fragestellungen.",
+      "lessons": [
+        "modelle-formelsprache",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Use a particle model to interpret a result and select a fair comparison. Independent hypothesis formulation needs classroom feedback.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "leiten aus Ungenauigkeiten der Alltagsprache die Notwendigkeit einer exakten Fachsprache ab (u. a. Säurebegriff in der Alltags- und Fachsprache).",
+      "lessons": [
+        "modelle-formelsprache",
+        "broensted-protolyse"
+      ],
+      "evidence": "Distinguish descriptions of an observed substance from statements about an individual molecule. The Brønsted lesson separately distinguishes the acid particle from its solution.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "modelle-formelsprache",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Compare an advertising claim with a documented measurement and choose an appropriate representation. Open-ended source work stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um chemische Reaktionen zu beschreiben.",
+      "lessons": [
+        "modelle-formelsprache",
+        "redoxgleichungen"
+      ],
+      "evidence": "Distinguish half-equations from net reaction equations and check conserved atoms and charge.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese angeleitet im Rahmen eines Entscheidungsfindungsprozesses auch hinsichtlich weiterer Aspekte (z. B. ökologische, wirtschaftliche).",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Weigh washing performance, energy and effluent. Classroom discussion expands the ethical comparison.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "recherchieren in bereitgestellten fachwissenschaftlichen Quellen bzw. im Internet Informationen und bereiten diese so auf, dass aus ihnen Bewertungskriterien abgeleitet werden können.",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Identify useful source properties and construct criteria from a model investigation. Independent research remains classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "formulieren unter Nutzung fachwissenschaftlicher Erkenntnisse der Chemie systematisch und begründet Handlungsoptionen, wenden dabei Entscheidungsstrategien an und reflektieren über getroffene Entscheidungen.",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Describe alternative actions and explain how changing the weight of a criterion alters a decision.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "unterscheiden saure, neutrale und basische Lösungen experimentell mithilfe von Indikatoren und verwenden die pH-Skala zur Charakterisierung der untersuchten Lösungen.",
+      "lessons": [
+        "ph-indikatoren",
+        "profil-indikatoren-ionen"
+      ],
+      "evidence": "Model indicator colors and locate a solution on the pH scale. Real indicator experiments need classroom equipment.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erörtern die Bedeutung von sauren und basischen Lösungen im Alltag, in der Technik und in biologischen Systemen und beurteilen die Folgen von pH-Wert-Änderungen.",
+      "lessons": [
+        "ph-indikatoren"
+      ],
+      "evidence": "Interpret pH in digestion, cleaning and water bodies and compare the effect of a measured pH change.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "charakterisieren saure und basische Lösungen auf der Teilchenebene durch das Vorhandensein von Oxonium- bzw. Hydroxid-Ionen.",
+      "lessons": [
+        "ph-indikatoren",
+        "broensted-protolyse",
+        "profil-indikatoren-ionen"
+      ],
+      "evidence": "Describe excess oxonium or hydroxide ions in an aqueous solution.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "beschreiben mithilfe des Brönsted-Konzepts die Eigenschaften von Säuren und Basen auf der Teilchenebene und nutzen die Begriffe Säure und Base zur Beschreibung von Teilchen, saure und basische Lösungen zur Beschreibung entsprechender Stoffgemische.",
+      "lessons": [
+        "broensted-protolyse"
+      ],
+      "evidence": "Identify proton donors, acceptors and conjugate pairs and distinguish acid particles from acidic mixtures.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "stellen Protonenübergänge in Reaktionsgleichungen dar, um die Vorgänge bei der Bildung saurer, neutraler oder basischer Lösungen zu verdeutlichen.",
+      "lessons": [
+        "broensted-protolyse",
+        "neutralisation",
+        "profil-indikatoren-ionen"
+      ],
+      "evidence": "Write and interpret proton-transfer and neutralization equations.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erkennen in Formeldarstellungen die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base und leiten die Reversibilität von Protonenübergängen aus experimentellen Beobachtungen ab.",
+      "lessons": [
+        "broensted-protolyse",
+        "aciditaet-kohlensaeure"
+      ],
+      "evidence": "Explain proton transfer and its reverse using structures. Direct evidence from an experiment requires classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "vergleichen die Acidität von Alkohol-Molekülen mit der von Carbonsäure-Molekülen und begründen die Acidität von Carbonsäure-Molekülen.",
+      "lessons": [
+        "aciditaet-kohlensaeure"
+      ],
+      "evidence": "Compare the stability of acetate and ethoxide using the resonance model.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erklären die Beeinflussung ausgewählter Säure-Base-Reaktionen, indem sie das Konzept der Reversibilität von Reaktionen anwenden.",
+      "lessons": [
+        "aciditaet-kohlensaeure"
+      ],
+      "evidence": "Use conditions in the dissolved carbon dioxide model to explain how a reversible reaction can be influenced.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "führen Berechnungen durch, um saure und basische Lösungen definierter Stoffmengenkonzentrationen herzustellen.",
+      "lessons": [
+        "stoffmengenkonzentration"
+      ],
+      "evidence": "Calculate solute amount, final volume and concentration. Preparation of standard solutions stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "beschreiben die Neutralisation auf der Teilchenebene und wenden sie zur umweltgerechten Entsorgung von sauren und basischen Lösungen an.",
+      "lessons": [
+        "neutralisation",
+        "profil-neutralisationswaerme"
+      ],
+      "evidence": "Use the ion equation and stoichiometric ratio. Supervised application to laboratory waste is class work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "führen einfache Titrationen zur Konzentrationsbestimmung durch, um unbekannte Konzentrationen saurer oder basischer Lösungen zu ermitteln.",
+      "lessons": [
+        "saeure-base-titration"
+      ],
+      "evidence": "Use the simulated burette and determine equivalence and concentration. Conducting a titration stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "charakterisieren die Reaktion von Metallen mit molekularen Stoffen als Redoxreaktion, indem sie das Donator-Akzeptor-Konzept anwenden.",
+      "lessons": [
+        "oxidationszahlen",
+        "redoxgleichungen"
+      ],
+      "evidence": "Identify the donor and acceptor for a metal reacting with oxygen or acid.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "ermitteln Oxidationszahlen in anorganischen und organischen Teilchen, um Redoxreaktionen zu identifizieren.",
+      "lessons": [
+        "oxidationszahlen"
+      ],
+      "evidence": "Derive oxidation numbers for inorganic and organic examples.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "verwenden die Regeln zum Aufstellen von Redoxteilgleichungen in wässrigen Lösungen, um Redoxgleichungen zu formulieren.",
+      "lessons": [
+        "redoxgleichungen"
+      ],
+      "evidence": "Balance electrons, atoms and charge in half-equations and combine the halves.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "grenzen Redoxreaktionen von Säure-Base-Reaktionen ab, indem sie z. B. die Reaktion von unedlen Metallen und von Carbonaten mit sauren Lösungen vergleichen.",
+      "lessons": [
+        "redoxgleichungen"
+      ],
+      "evidence": "Contrast metal/acid and carbonate/acid gas evolution in particle equations.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "vergleichen die Oxidierbarkeit primärer, sekundärer und tertiärer Alkohole, um die Bildung von Aldehyden, Ketonen und Carbonsäuren zu erklären.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "evidence": "Predict the products of mild oxidation of primary and secondary alcohols and explain the tertiary case.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "führen geeignete Nachweisreaktionen durch, um Aldehyde von Ketonen zu unterscheiden.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "evidence": "Interpret Fehling, silver mirror and Schiff observations. Students perform approved tests in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "beschreiben Schädigungen des Körpers, die durch den Konsum alkoholhaltiger Getränke entstehen, Gefährdungen unter Alkoholeinfluss und Ursachen für Abhängigkeit.",
+      "lessons": [
+        "ethanol-gaerung-gesundheit"
+      ],
+      "evidence": "Relate the metabolism and effects of ethanol to health, impairment and dependence.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "competence": "erörtern die Bedeutung von Redoxreaktionen im Alltag und in der Technik.",
+      "lessons": [
+        "brennstoffzellen"
+      ],
+      "evidence": "Trace electron and proton paths and balance reactions in hydrogen and direct methanol cells.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen die Stoffeigenschaften der Ester mithilfe der zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "ester-kondensation"
+      ],
+      "evidence": "Reconstruct esterification from schematic evidence and explain ester properties. Confirming the reactions experimentally stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "wenden das Prinzip der Reversibilität chemischer Reaktionen bei der Stoffklasse der Ester an, um Alltagsbeobachtungen zu erklären.",
+      "lessons": [
+        "ester-hydrolyse"
+      ],
+      "evidence": "Compare reversible acidic hydrolysis and the product balance of base-induced hydrolysis.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "erkennen den Einsatz von Estern in Alltagsprodukten und in der Technik und identifizieren Fette über das Strukturmerkmal Estergruppe als Ester.",
+      "lessons": [
+        "ester-kondensation",
+        "ester-hydrolyse",
+        "fette-oele"
+      ],
+      "evidence": "Identify ester groups in products and in triglycerides.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "beschreiben den Bau von Fett-Molekülen über geeignete Darstellungsformen (z. B. Skelettformel, Halbstrukturformel).",
+      "lessons": [
+        "fette-oele"
+      ],
+      "evidence": "Draw or read the glycerol skeleton with three ester links in condensed form.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "erklären die physikalischen Eigenschaften von Fetten und fetten Ölen durch den Vergleich des räumlichen Baus von Fett-Molekülen mit gesättigten und ungesättigten Fettsäureresten.",
+      "lessons": [
+        "fette-oele"
+      ],
+      "evidence": "Compare chain packing with and without a Z double bond.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "erläutern die Bedeutung von Fetten und fetten Ölen als nachwachsende Rohstoffe und bewerten deren Verwendungsmöglichkeiten.",
+      "lessons": [
+        "fette-oele"
+      ],
+      "evidence": "Weigh land use and resource trade-offs for renewable feedstocks. Complete the evaluation in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "unterscheiden Seifen von modernen Tensiden und bewerten Vor- und Nachteile verschiedener Tenside.",
+      "lessons": [
+        "tenside-waschmittel"
+      ],
+      "evidence": "Compare soap and synthetic surfactants using hard-water, acidity and interfacial models.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "beschreiben die Zusammensetzung moderner Waschmittel und bewerten deren Funktionalität und Umweltverträglichkeit.",
+      "lessons": [
+        "tenside-waschmittel"
+      ],
+      "evidence": "Match detergent components to roles and choose criteria for environmental evaluation. Full product research stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "beschreiben die Verwendung von wichtigen Zuckern im Alltag und bewerten deren Bedeutung für die Ernährung.",
+      "lessons": [
+        "zucker-struktur"
+      ],
+      "evidence": "Compare dietary uses and portions. A broader nutritional assessment remains guided classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 4,
+      "competence": "vergleichen ausgewählte Zucker anhand des molekularen Baus und begründen damit deren chemisches Reaktionsverhalten.",
+      "lessons": [
+        "zucker-struktur"
+      ],
+      "evidence": "Use open-chain and cyclic representations to explain reducing behavior and the effect of hydrolysis.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab.",
+      "lessons": [
+        "gefahrstoffe-sicherheit"
+      ],
+      "evidence": "Interpret model labels and check the matching safety and disposal instructions. Actual safety assessment, database research and handling are classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "setzen grundlegende Arbeitstechniken bei der Durchführung selbst geplanter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Compare repeated measurements and identify bias in a digital model. Students still conduct and document their own investigation.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "formulieren zu komplexer strukturierten Phänomenen des Alltags chemische Fragestellungen und planen hypothesengeleitet vermehrt auch quantitative Experimente zu deren Beantwortung.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Choose a control and isolate one independent variable in a model washing comparison. Independent experimental planning stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "beurteilen die Gültigkeit von erhobenen oder recherchierten Daten und finden in diesen Daten Trends, Strukturen und Beziehungen.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Read repeated observations, distinguish spread from bias and compare chart scales.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "beschreiben Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs generierten Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Limit a finding to the tested hardness and discuss the effect of an altered scale.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "beschreiben Eigenschaften von Modellen und verwenden Modelle zur Veranschaulichung sowie zur Erklärung von Stoffeigenschaften und des Reaktionsverhaltens von Teilchen.",
+      "lessons": [
+        "modelle-formelsprache",
+        "molekuelpolaritaet-dipol"
+      ],
+      "evidence": "Switch formula representations and separate observations from particle-level explanations.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "verwenden z. B. Bindungs- und Wechselwirkungsmodelle im Rahmen eines Erkenntniswegs zur hypothesengeleiteten Beantwortung chemischer Fragestellungen.",
+      "lessons": [
+        "modelle-formelsprache",
+        "daten-quellen-entscheidung",
+        "molekuelpolaritaet-dipol"
+      ],
+      "evidence": "Use a particle model to interpret a result and select a fair comparison. Independent hypothesis formulation needs classroom feedback.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "leiten aus Ungenauigkeiten der Alltagsprache die Notwendigkeit einer exakten Fachsprache ab (u. a. Säurebegriff in der Alltags- und Fachsprache).",
+      "lessons": [
+        "modelle-formelsprache",
+        "broensted-protolyse"
+      ],
+      "evidence": "Distinguish descriptions of an observed substance from statements about an individual molecule. The Brønsted lesson separately distinguishes the acid particle from its solution.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "modelle-formelsprache",
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Compare an advertising claim with a documented measurement and choose an appropriate representation. Open-ended source work stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um chemische Reaktionen zu beschreiben.",
+      "lessons": [
+        "modelle-formelsprache",
+        "redoxgleichungen"
+      ],
+      "evidence": "Distinguish half-equations from net reaction equations and check conserved atoms and charge.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese angeleitet im Rahmen eines Entscheidungsfindungsprozesses auch hinsichtlich weiterer Aspekte (z. B. ökologische, wirtschaftliche).",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Weigh washing performance, energy and effluent. Classroom discussion expands the ethical comparison.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "recherchieren in bereitgestellten fachwissenschaftlichen Quellen bzw. im Internet Informationen und bereiten diese so auf, dass aus ihnen Bewertungskriterien abgeleitet werden können.",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Identify useful source properties and construct criteria from a model investigation. Independent research remains classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 1,
+      "competence": "formulieren unter Nutzung fachwissenschaftlicher Erkenntnisse der Chemie systematisch und begründet Handlungsoptionen, wenden dabei Entscheidungsstrategien an und reflektieren über getroffene Entscheidungen.",
+      "lessons": [
+        "daten-quellen-entscheidung"
+      ],
+      "evidence": "Describe alternative actions and explain how changing the weight of a criterion alters a decision.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "verwenden ein einfaches Orbitalmodell und die Valenzstrichschreibweise, um die Valenzelektronenkonfiguration von Atomen und Atom-Ionen darzustellen.",
+      "lessons": [
+        "orbitalmodell-valenzstrich",
+        "bindigkeit-valenzstrichformeln"
+      ],
+      "evidence": "Construct simplified valence diagrams for atoms and ions.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "erklären den Zusammenhalt von Atomen in Molekülen durch die Überlagerung von Orbitalen.",
+      "lessons": [
+        "elektronenpaarbindung-mo"
+      ],
+      "evidence": "Compare H₂ and a model He₂ in an orbital-overlap and energy model.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "sagen mithilfe der Edelgasregel die Bindigkeit von Nichtmetall-Atomen vorher und stellen Valenzstrichformeln von Molekülen und ausgewählten Molekül-Ionen unter Berücksichtigung des Mesomerie-Modells auf.",
+      "lessons": [
+        "bindigkeit-valenzstrichformeln",
+        "formalladung-mesomerie"
+      ],
+      "evidence": "Use the octet rule, count bonds and test formal charges in resonance forms.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "leiten unter Anwendung des Elektronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle ab und schätzen Bindungswinkel in diesen Molekülen ab.",
+      "lessons": [
+        "epa-molekuelbau"
+      ],
+      "evidence": "Compare linear, trigonal and tetrahedral arrangements and account for lone pairs.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "erstellen aus dem systematischen Namen von Kohlenwasserstoffen die Strukturformel und umgekehrt, um Moleküle eindeutig zu beschreiben und Stoffe zu identifizieren.",
+      "lessons": [
+        "verzweigte-zyklische-kw",
+        "alkene-alkine-ez"
+      ],
+      "evidence": "Name branched and unsaturated hydrocarbons and interpret E/Z notation.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 2,
+      "competence": "wandeln verschiedene Formeldarstellungen für Moleküle ineinander um und wählen situationsbedingt geeignete Darstellungen aus.",
+      "lessons": [
+        "formeldarstellungen"
+      ],
+      "evidence": "Switch molecular, condensed, skeletal and spatial representations.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "verwenden die Elektronegativität zur Erklärung der Bindungspolaritäten und leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab.",
+      "lessons": [
+        "elektronegativitaet-bindungspolaritaet",
+        "molekuelpolaritaet-dipol"
+      ],
+      "evidence": "Predict bond polarization from electronegativity and add the dipoles in the given geometry.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "teilen ausgewählte organische Verbindungklassen (Alkohole, Aldehyde, Ketone, Carbonsäuren) anhand der funktionellen Gruppen ihrer Moleküle ein und kennen in Alltag und Technik verwendete Vertreter der Verbindungklassen.",
+      "lessons": [
+        "funktionelle-gruppen"
+      ],
+      "evidence": "Identify alcohols, aldehydes, ketones and carboxylic acids by functional group and use context.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "nutzen die Nomenklaturregeln nach IUPAC, um typische Moleküle der Verbindungsklassen Alkohole, Aldehyde, Ketone und Carbonsäuren zu benennen.",
+      "lessons": [
+        "iupac-sauerstoffverbindungen"
+      ],
+      "evidence": "Build and name molecules from a chain, functional group and position.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "vergleichen die physikalischen Eigenschaften einfacher molekularer Stoffe, und erklären die Gemeinsamkeiten bzw. Unterschiede durch die auftretenden zwischenmolekularen Wechselwirkungen, um hypothesengeleitet Eigenschaftsunterschiede aus den Molekülstrukturen vorauszusagen, z. B. für die Auswahl geeigneter Lösemittel.",
+      "lessons": [
+        "zwischenmolekulare-kraefte",
+        "siedetemperatur-viskositaet",
+        "wasser-loesemittel"
+      ],
+      "evidence": "Compare boiling point, viscosity and solubility using intermolecular forces.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "beurteilen die Bedeutung von Erdölprodukten in verschiedenen Einsatzbereichen in Alltag und Technik und schätzen die Konsequenzen des Einsatzes für die Umwelt ab.",
+      "lessons": [
+        "erdoelprodukte-umwelt"
+      ],
+      "evidence": "Compare uses, resource constraints and water impacts. Open-ended environmental assessment stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 3,
+      "competence": "erklären die Besonderheiten des Stoffes Wasser mithilfe der aus dem Bau des Wassermoleküls und den Wechselwirkungen zwischen den Wassermolekülen resultierenden Eigenschaften und sind sich dadurch der Bedeutung des Wassers als Grundlage für das Leben bewusst.",
+      "lessons": [
+        "wasser-loesemittel",
+        "zwischenmolekulare-kraefte"
+      ],
+      "evidence": "Explain surface tension, density anomaly, boiling and hydration.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "unterscheiden saure, neutrale und basische Lösungen experimentell mithilfe von Indikatoren und verwenden die pH-Skala zur Charakterisierung der untersuchten Lösungen.",
+      "lessons": [
+        "ph-indikatoren"
+      ],
+      "evidence": "Model indicator colors and locate a solution on the pH scale. Real indicator experiments need classroom equipment.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "erörtern die Bedeutung von sauren und basischen Lösungen im Alltag, in der Technik und in biologischen Systemen und betrachten die Folgen von pH-Wert-Änderungen.",
+      "lessons": [
+        "ph-indikatoren"
+      ],
+      "evidence": "Interpret pH in digestion, cleaning and water bodies and compare the effect of a measured pH change.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "charakterisieren saure und basische Lösungen auf der Teilchenebene durch das Vorhandensein von Oxonium- bzw. Hydroxid-Ionen.",
+      "lessons": [
+        "ph-indikatoren",
+        "broensted-protolyse"
+      ],
+      "evidence": "Describe excess oxonium or hydroxide ions in an aqueous solution.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "beschreiben mithilfe des Brönsted-Konzepts die Eigenschaften von Säuren und Basen auf der Teilchenebene und nutzen die Begriffe Säure und Base zur Beschreibung von Teilchen, saure und basische Lösungen zur Beschreibung entsprechender Stoffgemische.",
+      "lessons": [
+        "broensted-protolyse"
+      ],
+      "evidence": "Identify proton donors, acceptors and conjugate pairs and distinguish acid particles from acidic mixtures.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "stellen Protonenübergänge in Reaktionsgleichungen dar, um die Vorgänge bei der Bildung saurer, neutraler oder basischer Lösungen zu verdeutlichen.",
+      "lessons": [
+        "broensted-protolyse",
+        "neutralisation"
+      ],
+      "evidence": "Write and interpret proton-transfer and neutralization equations.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "erkennen in Formeldarstellungen die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base und leiten daraus die Reversibilität von Protonenübergängen ab.",
+      "lessons": [
+        "broensted-protolyse",
+        "aciditaet-kohlensaeure"
+      ],
+      "evidence": "Explain proton transfer and its reverse using structures. Direct evidence from an experiment requires classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "vergleichen die Acidität von Alkohol-Molekülen mit der von Carbonsäure-Molekülen und begründen die Acidität von Carbonsäure-Molekülen.",
+      "lessons": [
+        "aciditaet-kohlensaeure"
+      ],
+      "evidence": "Compare the stability of acetate and ethoxide using the resonance model.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "führen Berechnungen durch, um saure und basische Lösungen definierter Stoffmengenkonzentrationen herzustellen.",
+      "lessons": [
+        "stoffmengenkonzentration"
+      ],
+      "evidence": "Calculate solute amount, final volume and concentration. Preparation of standard solutions stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "beschreiben die Neutralisation auf der Teilchenebene und erklären damit z. B. die Wirkung von Antazida oder die umweltgerechte Entsorgung von sauren und basischen Lösungen.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "evidence": "Use the ion equation and stoichiometric ratio. Supervised application to laboratory waste is class work.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 4,
+      "competence": "führen einfache Titrationen durch, um die Konzentrationen saurer oder basischer Lösungen zu ermitteln.",
+      "lessons": [
+        "saeure-base-titration"
+      ],
+      "evidence": "Use the simulated burette and determine equivalence and concentration. Conducting a titration stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "ermitteln Oxidationszahlen in anorganischen und organischen Teilchen, um Redoxreaktionen zu identifizieren.",
+      "lessons": [
+        "oxidationszahlen"
+      ],
+      "evidence": "Derive oxidation numbers for inorganic and organic examples.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "verwenden die Regeln zum Aufstellen von Redoxteilgleichungen in wässrigen Lösungen, um Redoxgleichungen zu formulieren.",
+      "lessons": [
+        "redoxgleichungen"
+      ],
+      "evidence": "Balance electrons, atoms and charge in half-equations and combine the halves.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "grenzen Redoxreaktionen von Säure-Base-Reaktionen ab, indem sie z. B. die Reaktion von unedlen Metallen und von Calciumcarbonat mit sauren Lösungen vergleichen.",
+      "lessons": [
+        "redoxgleichungen"
+      ],
+      "evidence": "Contrast metal/acid and carbonate/acid gas evolution in particle equations.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "vergleichen die Oxidierbarkeit primärer, sekundärer und tertiärer Alkohole, um die Bildung von Aldehyden, Ketonen und Carbonsäuren zu erklären.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "evidence": "Predict the products of mild oxidation of primary and secondary alcohols and explain the tertiary case.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "führen geeignete Nachweisreaktionen durch, um Aldehyde von Ketonen zu unterscheiden.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "evidence": "Interpret Fehling, silver mirror and Schiff observations. Students perform approved tests in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "beschreiben Schädigungen des Körpers, die durch den Konsum alkoholhaltiger Getränke entstehen, Gefährdungen unter Alkoholeinfluss und Ursachen für Abhängigkeit.",
+      "lessons": [
+        "ethanol-gaerung-gesundheit"
+      ],
+      "evidence": "Relate the metabolism and effects of ethanol to health, impairment and dependence.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 5,
+      "competence": "beschreiben die Funktionsweise von Brennstoffzellen und stellen die ablaufenden chemischen Reaktionen geeignet dar.",
+      "lessons": [
+        "brennstoffzellen"
+      ],
+      "evidence": "Trace electron and proton paths and balance reactions in hydrogen and direct methanol cells.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 6,
+      "competence": "beschreiben die Verwendung von wichtigen Zuckern im Alltag und bewerten deren Bedeutung für die Ernährung.",
+      "lessons": [
+        "zucker-struktur"
+      ],
+      "evidence": "Compare dietary uses and portions. A broader nutritional assessment remains guided classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 6,
+      "competence": "vergleichen ausgewählte Zucker anhand des molekularen Baus und begründen damit deren chemisches Reaktionsverhalten.",
+      "lessons": [
+        "zucker-struktur"
+      ],
+      "evidence": "Use open-chain and cyclic representations to explain reducing behavior and the effect of hydrolysis.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 6,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen die Stoffeigenschaften der Ester mithilfe der zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "ester-kondensation"
+      ],
+      "evidence": "Reconstruct esterification from schematic evidence and explain ester properties. Confirming the reactions experimentally stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "CH",
+      "lb": 6,
+      "competence": "wenden das Prinzip der Reversibilität chemischer Reaktionen bei der Stoffklasse der Ester an, um Alltagsbeobachtungen zu erklären.",
+      "lessons": [
+        "ester-hydrolyse"
+      ],
+      "evidence": "Compare reversible acidic hydrolysis and the product balance of base-induced hydrolysis.",
+      "status": "implemented"
+    },
+    {
+      "track": "CH",
+      "lb": 6,
+      "competence": "erkennen den Einsatz von Estern in Alltagsprodukten und in der Technik und identifizieren Fette über das Strukturmerkmal Estergruppe als Ester.",
+      "lessons": [
+        "ester-kondensation",
+        "ester-hydrolyse"
+      ],
+      "evidence": "Match practical uses to ester structures and recognize three ester linkages in fats.",
+      "status": "implemented"
+    }
+  ],
+  "optional_lessons": []
+}

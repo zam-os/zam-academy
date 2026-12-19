@@ -1,0 +1,474 @@
+[
+  {
+    "id": "bf13-gentechnik-verfahren",
+    "lb": 5,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 4 },
+    "title": "Werkzeuge der Gentechnik, Vektoren und transgene Organismen",
+    "period": "B13 LB 4 (ABU) · Angewandte Genetik",
+    "intro": "Wie bringt man ein menschliches Insulingen in ein Bakterium oder ein Resistenzgen in eine Nutzpflanze — und welche Chancen, Risiken und Gesetze begleiten diese Verfahren?",
+    "review": "Knüpft an DNA-Aufbau, Replikation und Proteinbiosynthese aus B11 und B12 an.",
+    "paragraphs": [
+      "Die Herstellung gentechnisch veränderter Organismen (GVO) nutzt präzise molekulare Werkzeuge: Zunächst wird das gewünschte Gen isoliert — bei eukaryotischen Genen mit Introns oft über die reverse Transkription aus reifer mRNA in intronfreie cDNA (weil Bakterien nicht spleißen können). Restriktionsenzyme (molekulare Scheren) schneiden Ziel-DNA und Vektor (z. B. ein bakterielles Plasmid) an spezifischen palindromischen Erkennungssequenzen, häufig mit versetzten, komplementären Enden („sticky ends“). Das Enzym DNA-Ligase verknüpft beide Stücke zu einem rekombinanten Hybridplasmid.",
+      "Zum Einschleusen des fremden Gens (Gentransfer) stehen je nach Zielorganismus verschiedene Methoden bereit: Bakterien nehmen Hybridplasmide durch Transformation oder Elektroporation auf; bei der Selektion helfen Markergene (z. B. Antibiotikaresistenz- oder Fluoreszenzmarker) und Gensonden, erfolgreich veränderte Zellen herauszufiltern. Bei Pflanzen überträgt das Bodenbakterium Agrobacterium tumefaciens über sein modifiziertes Ti-Plasmid Gene in Zellen zweikeimblättriger Pflanzen, während bei einkeimblättrigen Pflanzen (wie Mais) oft die Genkanone (DNA-beschichtete Gold- oder Wolframpartikel) eingesetzt wird. Tierische Zellen lassen sich über Mikroinjektion oder entschärfte Viren als Vektoren verändern.",
+      "In der roten Gentechnik (Medizin) erzeugen transgene E.-coli-Bakterien oder Hefen heute hochreines Humaninsulin in großen Fermentern — sicherer, kostengünstiger und ohne allergische Reaktionen wie früher bei Schweineinsulin. In der grünen Gentechnik (Agrarwirtschaft) stehen herbizid- oder insektenresistente Sorten (z. B. Bt-Mais, glyphosattolerantes Soja) im Mittelpunkt kontroverser Debatten: Höheren Erträgen oder reduziertem Insektizideinsatz stehen ökologische Risiken (Auskreuzung auf Wildpflanzen, Resistenzbildung bei Unkräutern/Schädlingen, Verlust an Begleitflora) sowie wirtschaftliche Abhängigkeiten der Landwirte von Saatgut- und Pflanzenschutzkonzernen gegenüber. In Deutschland regelt das Gentechnikgesetz (GenTG) Sicherheitsstufen, Freisetzungsprüfungen, Kennzeichnungspflichten und das Vorsorgeprinzip."
+    ],
+    "example": "Für die Humaninsulin-Herstellung isoliert man mRNA aus menschlichen Bauchspeicheldrüsenzellen, schreibt sie per reverser Transkriptase in cDNA um, baut sie per Restriktionsenzym und Ligase in ein E.-coli-Plasmid ein und wählt über Markergene jene Bakterienkolonien aus, die das Plasmid tragen und menschliches Insulin produzieren.",
+    "takeaway": "Gentechnik kombiniert reverse Transkription, Restriktionsenzyme, Ligase, Vektoren (Plasmide, Viren, Agrobacterium) und Gentransfermethoden; medizinische und agrarische Anwendungen erfordern eine Abwägung von Nutzen, ökologischen Risiken, wirtschaftlicher Abhängigkeit und GenTG.",
+    "sourceIds": ["lehrplan-abu", "bvl-gentechnik", "gentg"],
+    "quiz": {
+      "question": "Warum gewinnen Forschende das menschliche Insulingen für den Einbau in Bakterien meist über reverse Transkription aus reifer mRNA (cDNA)?",
+      "answer": "Weil Bakterien keine Introns herausspleißen können und reife eukaryotische mRNA bereits intronfrei vorliegt.",
+      "wrong": [
+        "Weil Bakterien überhaupt keine DNA besitzen und ausschließlich mRNA vervielfältigen.",
+        "Weil Restriktionsenzyme nur RNA-Einzelstränge, aber niemals DNA schneiden können."
+      ],
+      "explanation": "Eukaryotische Gene enthalten nicht-codierende Introns. Reife mRNA wurde bereits gespleißt; die reverse Transkriptase erzeugt daraus intronfreie cDNA, die Prokaryoten fehlerfrei ablesen können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Werkzeuge und Gentransfermethoden der Gentechnik zuordnen",
+      "instruction": "Ordne jede Methode bzw. jedes Werkzeug seiner biologischen Aufgabe zu.",
+      "categories": [
+        "Schneiden & Verknüpfen",
+        "Vektor & Transfer (Bakterien / Tiere)",
+        "Transfer (Pflanzen)",
+        "Nachweis & Auswahl"
+      ],
+      "entries": [
+        {
+          "text": "Restriktionsenzyme erzeugen komplementäre „sticky ends“; DNA-Ligase schließt das Zucker-Phosphat-Rückgrat.",
+          "target": 0,
+          "feedback": "Restriktionsenzyme und Ligase sind Schere und Klebstoff der Rekombination."
+        },
+        {
+          "text": "Elektroporation öffnet kurzzeitig Membranporen; Mikroinjektion bringt DNA direkt in eine Eizelle ein.",
+          "target": 1,
+          "feedback": "Beide Verfahren schleusen rekombinante DNA gezielt in Bakterien- bzw. Tierzellen ein."
+        },
+        {
+          "text": "Agrobacterium tumefaciens überträgt T-DNA des Ti-Plasmids; die Genkanone schießt DNA-Partikel in Pflanzenzellen.",
+          "target": 2,
+          "feedback": "Beide Methoden überwinden die feste pflanzliche Zellwand beim Gentransfer."
+        },
+        {
+          "text": "Antibiotika-Markergene und fluoreszierende Gensonden identifizieren erfolgreich transformierte Klone.",
+          "target": 3,
+          "feedback": "Da nur ein kleiner Teil der Zellen das Konstrukt aufnimmt, sind Selektionsmarker unverzichtbar."
+        },
+        {
+          "text": "Modifizierte Viren nutzen ihren natürlichen Infektionsweg, um therapeutische Gene in Zielzellen zu bringen.",
+          "target": 1,
+          "feedback": "Entschärfte virale Vektoren erreichen tierische und menschliche Zellen besonders effizient."
+        }
+      ],
+      "conclusion": "Jedes Zielsystem — Bakterium, Pflanze oder Tierzelle — erfordert das passende Zusammenspiel aus Vektor, Transfermethode und Marker."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die wesentlichen Arbeitsschritte von der menschlichen Insulin-mRNA bis zur selektierten, insulinproduzierenden Bakterienkolonie.",
+        "hints": [
+          "Nenne reverse Transkription, Restriktionsenzym, Hybridplasmid, DNA-Ligase und Transformation.",
+          "Erkläre, wie erfolgreich transformierte Bakterien erkannt werden."
+        ],
+        "model": "Zunächst wird reife Insulin-mRNA aus menschlichen β-Zellen isoliert und mithilfe der reversen Transkriptase in intronfreie cDNA umgeschrieben. Dasselbe Restriktionsenzym schneidet die cDNA und ein bakterielles Plasmid mit Markergen, sodass passende „sticky ends“ entstehen, die durch DNA-Ligase zum Hybridplasmid verknüpft werden. Anschließend wird das Plasmid per Transformation oder Elektroporation in E.-coli-Bakterien eingebracht. Auf einem Selektionsnährboden (z. B. mit passendem Antibiotikum) überleben nur Bakterien, die das Plasmid aufgenommen haben, und werden im Fermenter vermehrt.",
+        "criteria": [
+          "cDNA-Bildung per reverser Transkription ist fachlich begründet.",
+          "Restriktionsenzym, Ligase und Hybridplasmid sind in richtiger Reihenfolge verknüpft.",
+          "Transformation und Selektion über Markergene sind nachvollziehbar beschrieben."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte den Einsatz herbizidresistenter Nutzpflanzen in der Landwirtschaft aus ökologischer, wirtschaftlicher und gesetzlicher Perspektive.",
+        "hints": [
+          "Stelle Arbeitserleichterung/Ertragssicherheit den Risiken von Unkrautresistenzen, Auskreuzung und Konzernabhängigkeit gegenüber.",
+          "Beziehe die Schutzziele des Gentechnikgesetzes (GenTG) mit ein."
+        ],
+        "model": "Herbizidresistente Nutzpflanzen erlauben eine vereinfachte Unkrautbekämpfung mit einem Breitbandherbizid und erleichtern pfluglose, erosionsmindernde Bodenbearbeitung. Dem stehen gravierende Nachteile gegenüber: Der einseitige Herbizideinsatz fördert resistente Unkräuter, verringert die Begleitflora und damit die Insektenvielfalt, birgt das Risiko einer Auskreuzung auf verwandte Wildpflanzen und bindet Landwirte wirtschaftlich über Patent- und Lizenzverträge an Saatgut- und Herbizidpakete einzelner Konzerne. Das deutsche Gentechnikgesetz (GenTG) schützt deshalb über strenge Risikoprüfung, Vorsorgeprinzip, Abstandsregeln und Kennzeichnungspflicht sowohl Umwelt als auch Wahlfreiheit von Betrieben und Verbrauchern.",
+        "criteria": [
+          "Ökologische Chancen und Risiken (z. B. Resistenzen, Biodiversität, Auskreuzung) sind abgewogen.",
+          "Wirtschaftliche Abhängigkeit von Saatgut- und Pflanzenschutzanbietern wird benannt.",
+          "Der gesetzliche Rahmen (GenTG: Vorsorgeprinzip, Prüfung, Kennzeichnung) ist einbezogen."
+        ]
+      }
+    },
+    "figures": ["bf13-gentechnik-verfahren"]
+  },
+  {
+    "id": "bf13-pcr-gelelektrophorese",
+    "lb": 5,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 4 },
+    "title": "PCR, Gelelektrophorese und genetischer Fingerabdruck",
+    "period": "B13 LB 4 (ABU) · Angewandte Genetik",
+    "intro": "Aus einer einzigen Haarzelle am Tatort oder einem winzigen Abstrich Millionen DNA-Kopien erzeugen und nach Länge auftrennen: PCR und Gelelektrophorese bilden das Rückgrat moderner DNA-Analytik.",
+    "paragraphs": [
+      "Die Polymerase-Kettenreaktion (PCR) vervielfältigt gezielt einen definierten DNA-Abschnitt im Reagenzglas (Thermocycler) in sich wiederholenden Temperaturzyklen: 1. Denaturierung bei etwa 94–95 °C (Wasserstoffbrücken brechen, die Doppelhelix trennt sich in Einzelstränge); 2. Hybridisierung (Annealing) bei etwa 50–65 °C (zwei spezifische künstliche DNA-Primer lagern sich komplementär an die Start- und Endgrenzen der Zielsequenz an); 3. Elongation bei etwa 72 °C (die hitzebeständige Taq-Polymerase aus dem Thermophilbakterium Thermus aquaticus baut freie DNA-Nukleotide in 5'→3'-Richtung an). Mit jedem Zyklus verdoppelt sich die Ziel-DNA theoretisch exponentiell (2ⁿ Kopien nach n Zyklen).",
+      "Im direkten Vergleich zur natürlichen DNA-Replikation in der Zelle zeigen sich klare Parallelen und Unterschiede: Beide nutzen DNA-Nukleotide, Primer und die 5'→3'-Polymerisationsrichtung nach dem semikonservativen Prinzip. Doch während in der Zelle bei 37 °C das Enzym Helicase die Stränge entwindet, Primase kurze RNA-Primer setzt und das gesamte Chromosom mit Leit- und Folgestrang kopiert wird, ersetzt die PCR die Helicase durch Hitze (95 °C), nutzt fertige DNA-Primer, vervielfältigt nur einen kurzen Zielabschnitt und benötigt die hitzestabile Taq-Polymerase.",
+      "Zur Sichtbarmachung der PCR-Produkte dient die Agarose-Gelelektrophorese: Da das Phosphat-Rückgrat der DNA negativ geladen ist, wandern die Fragmente im elektrischen Feld von der Kathode (−) zur Anode (+). Das engmaschige Gel bremst große Stücke stärker als kleine — kurze Fragmente laufen also weiter. Ein mitgeführter Größenmarker (DNA-Leiter) erlaubt das Ablesen der Basenpaarlängen. Für den genetischen Fingerabdruck (Vaterschaftstest, Forensik) vervielfältigt man hochvariable, nicht-codierende STR-Regionen (Short Tandem Repeats): Da jeder Mensch (außer eineiigen Zwillingen) eine individuelle Kombination von Wiederholungslängen an mehreren Genorten trägt, entsteht ein unverwechselbares Bandenmuster."
+    ],
+    "example": "Startet eine PCR mit einer einzigen DNA-Vorlage und durchläuft 20 Zyklen, entstehen theoretisch 2²⁰ = 1.048.576 Kopien (über eine Million). Nach 30 Zyklen sind es bereits über eine Milliarde (2³⁰ ≈ 1,07 · 10⁹) Kopien — genug für ein klares Bandenmuster im Gel.",
+    "takeaway": "Die PCR vervielfältigt einen Zielabschnitt exponentiell über Denaturierung (95 °C), Hybridisierung (Primer) und Elongation (Taq-Polymerase, 72 °C); die Gelelektrophorese trennt die negativ geladenen DNA-Fragmente nach ihrer Größe für den genetischen Fingerabdruck.",
+    "sourceIds": ["lehrplan-abu", "pcr", "gendg"],
+    "quiz": {
+      "question": "Warum wird in der PCR die Taq-Polymerase aus dem Bakterium Thermus aquaticus statt einer menschlichen DNA-Polymerase verwendet?",
+      "answer": "Weil die Taq-Polymerase die 95 °C der Denaturierung hitzestabil übersteht und nicht nach jedem Zyklus neu zugegeben werden muss.",
+      "wrong": [
+        "Weil nur die Taq-Polymerase Wasserstoffbrücken bei 37 °C wie eine Helicase spalten kann.",
+        "Weil die Taq-Polymerase DNA ausschließlich in 3'→5'-Richtung statt in 5'→3'-Richtung verlängert."
+      ],
+      "explanation": "Menschliche DNA-Polymerase würde bei 95 °C sofort denaturieren. Die thermostabile Taq-Polymerase übersteht die Hitzezyklen und arbeitet optimal bei etwa 72 °C."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "PCR und natürliche DNA-Replikation systematisch vergleichen",
+      "instruction": "Ordne jede Eigenschaft entweder nur der PCR, nur der natürlichen Replikation oder beiden Verfahren zu.",
+      "categories": [
+        "Nur PCR (Thermocycler)",
+        "Nur natürliche Replikation",
+        "Beide Verfahren"
+      ],
+      "entries": [
+        {
+          "text": "Trennung der DNA-Doppelhelix durch Erhitzen auf ca. 95 °C ohne Helicase.",
+          "target": 0,
+          "feedback": "Thermische Denaturierung ersetzt im Thermocycler die enzymatische Entwindung."
+        },
+        {
+          "text": "Vervielfältigung des gesamten Genoms bei 37 °C mit Leitstrang, Folgestrang und Okazaki-Fragmenten.",
+          "target": 1,
+          "feedback": "In der Zelle wird die komplette DNA enzymatisch über Replikationsgabeln kopiert."
+        },
+        {
+          "text": "Neusynthese komplementärer DNA-Stränge ausschließlich in 5'→3'-Richtung mithilfe von DNA-Nukleotiden.",
+          "target": 2,
+          "feedback": "Die chemische Syntheserichtung und Basenpaarung gelten in Zelle wie Reagenzglas."
+        },
+        {
+          "text": "Einsatz hitzebeständiger Taq-Polymerase und künstlicher DNA-Primer zur Eingrenzung eines Zielabschnitts.",
+          "target": 0,
+          "feedback": "Taq-Polymerase und zwei flankierende DNA-Primer machen die automatische Zyklus-PCR möglich."
+        },
+        {
+          "text": "Primase synthetisiert vorübergehende RNA-Primer, die später durch DNA ersetzt und von Ligase verknüpft werden.",
+          "target": 1,
+          "feedback": "RNA-Primer und DNA-Ligase gehören zur zellulären Replikation."
+        }
+      ],
+      "conclusion": "Der Vergleich zeigt, wie Biotechnologie ein Naturprinzip gezielt vereinfacht und für spezifische Laborzwecke optimiert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die drei Temperaturphasen eines PCR-Zyklus dar und vergleiche die PCR anhand von drei Merkmalen (Strangtrennung, Primer, kopierter Bereich) mit der natürlichen DNA-Replikation.",
+        "hints": [
+          "Nenne Denaturierung (~95 °C), Hybridisierung (~55–65 °C) und Elongation (~72 °C).",
+          "Vergleiche Helicase vs. Hitze, RNA- vs. DNA-Primer sowie Gesamtgenom vs. Zielabschnitt."
+        ],
+        "model": "Ein PCR-Zyklus umfasst erstens die Denaturierung bei ca. 95 °C (Strangtrennung), zweitens die Hybridisierung bei ca. 55–65 °C (Anlagerung der DNA-Primer) und drittens die Elongation bei ca. 72 °C (Strangverlängerung durch Taq-Polymerase). Im Vergleich zur natürlichen Replikation ersetzt Hitze die Helicase, künstliche DNA-Primer ersetzen enzymatisch gebildete RNA-Primer, und statt des gesamten Chromosoms wird gezielt nur der kurze DNA-Abschnitt zwischen beiden Primern exponentiell vervielfältigt.",
+        "criteria": [
+          "Alle drei PCR-Phasen sind mit passenden Temperaturen und Vorgängen erklärt.",
+          "Die drei geforderten Vergleichsmerkmale sind präzise gegenübergestellt.",
+          "Die Rolle der thermostabilen Taq-Polymerase wird korrekt genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Bei einem Vaterschaftstest werden die STR-Banden von Mutter, Kind und zwei möglichen Vätern im Gel verglichen. Erkläre, nach welcher Regel das kindliche Bandenmuster ausgewertet wird, und begründe, warum die Polizei in der Forensik nicht-codierende STR-Bereiche nutzt.",
+        "hints": [
+          "Woher stammt jeweils eine der beiden Allelbanden eines Kindes an jedem STR-Genort?",
+          "Welchen Datenschutz- und Aussagevorteil haben nicht-codierende STR-Regionen?"
+        ],
+        "model": "Da ein Kind an jedem diploiden Genort ein Allel von der Mutter und eines vom biologischen Vater erbt, muss jede Bande des Kindes, die nicht bei der Mutter vorkommt, zwingend beim leiblichen Vater vorhanden sein; fehlt eine solche kindliche Bande bei einem Mann an mehreren Loci, ist er sicher ausgeschlossen. In der Forensik untersucht man bewusst hochvariable, nicht-codierende STR-Bereiche, weil sie einerseits eine extrem hohe Unterscheidungskraft besitzen und andererseits keine Rückschlüsse auf Krankheitsrisiken oder persönliche Merkmale zulassen (Persönlichkeitsschutz nach GenDG/StPO).",
+        "criteria": [
+          "Die Vererbungsregel (ein Allel von Mutter, das andere zwingend vom Vater) ist korrekt erklärt.",
+          "Ausschluss- und Zuordnungslogik am Bandenmuster sind verständlich beschrieben.",
+          "Datenschutz und hohe Variabilität nicht-codierender STRs sind als Grund benannt."
+        ]
+      }
+    },
+    "figures": ["bf13-pcr-gelelektrophorese"],
+    "lab": "pcr_gel"
+  },
+  {
+    "id": "bf13-dna-analytik-diagnostik",
+    "lb": 5,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 4 },
+    "title": "DNA-Analytik, Pränatal- und Präimplantationsdiagnostik und GenDG",
+    "period": "B13 LB 4 (ABU) · Angewandte Genetik",
+    "intro": "Von Southern Blot und DNA-Chip bis zu Amniozentese, NIPT und PID: Moderne Gendiagnostik macht Erbanlagen sichtbar — und wirft tiefgreifende medizinethische Fragen auf.",
+    "paragraphs": [
+      "Über PCR und Gelelektrophorese hinaus nutzt die moderne DNA-Analytik spezialisierte Nachweisverfahren: Beim Blotting-Verfahren (z. B. Southern Blot für DNA) werden elektrophoretisch getrennte Fragmente auf eine Membran übertragen und mit markierten, komplementären Gensonden hybridisiert, sodass selbst eine einzelne krankheitsrelevante Mutation gezielt aufleuchtet. DNA-Chips (Microarrays) tragen Tausende verschiedene kurze DNA-Sonden auf einer winzigen Glasfläche und messen parallel, welche Mutationen vorliegen oder welche Gene in einer Gewebeprobe (z. B. Tumor vs. gesundes Gewebe) aktiv transkribiert werden.",
+      "In der medizinischen Diagnostik von Erbkrankheiten und Chromosomenaberrationen unterscheidet man Verfahren vor und während einer Schwangerschaft: Bei der Pränataldiagnostik (PND) prüft man das ungeborene Kind entweder nicht-invasiv (Ultraschall, Ersttrimester-Screening, nicht-invasiver Pränataltest NIPT aus zellfreier fetaler DNA im mütterlichen Blut — ohne Fehlgeburtsrisiko, aber meist als Suchtest mit Bestätigungsbedarf) oder invasiv mittels Chorionzottenbiopsie (ab ca. 11. SSW, Gewebeprobe aus der Plazentaanlage) bzw. Amniozentese (Fruchtwasserpunktion ab ca. 15. SSW, Zellkultur für Karyogramm und Genanalyse — sehr genau, aber mit kleinem eingriffsbedingtem Fehlgeburtsrisiko von ca. 0,2–0,5 %). Bei der Präimplantationsdiagnostik (PID) werden nach künstlicher Befruchtung (IVF) einzelne Zellen eines frühen Embryos vor dem Einsetzen in die Gebärmutter genetisch untersucht.",
+      "Diagnostisches Wissen ohne Therapieoption schafft schwere Konflikte: Während ein Befund Eltern gezielte medizinische Vorbereitung ermöglicht, drohen seelische Belastung, Selektionsdruck gegen Menschen mit Behinderung und Missbrauch durch Dritte. In Deutschland zieht das Gendiagnostikgesetz (GenDG) klare Grenzen: Genetische Untersuchungen verlangen ärztliche Aufklärung, Einwilligung und genetische Beratung; Arbeitgeber und Versicherungen dürfen in der Regel keine Gentests verlangen; und jeder Mensch hat ein „Recht auf Nichtwissen“. Die PID ist im Embryonenschutzgesetz streng auf schwere erbliche Krankheiten oder hohe Tot-/Fehlgeburtsrisiken nach Prüfung durch eine Ethikkommission beschränkt."
+    ],
+    "example": "Bei einem Paar, in dessen Familie eine schwere monogene Erbkrankheit bekannt ist, klärt eine humangenetische Beratung nach GenDG zunächst das Vererbungsrisiko. Erst nach umfassender Aufklärung entscheidet das Paar selbstbestimmt über eine mögliche PND oder einen streng geprüften PID-Antrag — und darf den Test jederzeit ablehnen (Recht auf Nichtwissen).",
+    "takeaway": "Blotting, Gensonden, DNA-Chips, PND (nicht-invasiv und invasiv) und PID ermöglichen hochgenaue genetische Diagnosen; das Gendiagnostikgesetz schützt Selbstbestimmung, Beratungspflicht, Datenschutz und das Recht auf Nichtwissen.",
+    "sourceIds": ["lehrplan-abu", "gendg", "ethikrat"],
+    "quiz": {
+      "question": "Was unterscheidet nicht-invasive Pränataltests (NIPT) grundsätzlich von Amniozentese und Chorionzottenbiopsie?",
+      "answer": "Der NIPT analysiert fetale DNA-Fragmente aus einer mütterlichen Blutprobe ohne direktes Eingriffsrisiko für den Fetus.",
+      "wrong": [
+        "Der NIPT wird ausschließlich vor dem Einsetzen eines Embryos nach künstlicher Befruchtung durchgeführt.",
+        "Amniozentese und Chorionzottenbiopsie liefern überhaupt keine Informationen über Chromosomenzahlen."
+      ],
+      "explanation": "NIPT ist eine Blutuntersuchung der Schwangeren ohne Punktion der Fruchtblase oder Plazenta; auffällige NIPT-Ergebnisse werden bei Bedarf durch eine invasive Diagnostik abgesichert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Methoden der DNA-Analytik und pränatalen Diagnostik einordnen",
+      "instruction": "Ordne jede Beschreibung dem richtigen analytischen oder diagnostischen Verfahren zu.",
+      "categories": [
+        "Blotting / Gensonde / DNA-Chip",
+        "Nicht-invasive PND",
+        "Invasive PND",
+        "PID & GenDG"
+      ],
+      "entries": [
+        {
+          "text": "Auf einer kleinen Glasplatte hybridisieren Tausende markierte DNA-Proben gleichzeitig mit fixierten Sonden.",
+          "target": 0,
+          "feedback": "DNA-Chips (Microarrays) erlauben Hochdurchsatz-Genexpressions- und Mutationsanalysen."
+        },
+        {
+          "text": "Analyse zellfreier kindlicher DNA-Stücke im Blut der Mutter zur Risikoeinschätzung für Trisomie 21.",
+          "target": 1,
+          "feedback": "Der nicht-invasive Pränataltest (NIPT) greift nicht in die Gebärmutter ein."
+        },
+        {
+          "text": "Entnahme von Fruchtwasserzellen per Punktion ab etwa der 15. Schwangerschaftswoche für ein Karyogramm.",
+          "target": 2,
+          "feedback": "Die Amniozentese ist ein invasives Verfahren mit hoher Sicherheit und kleinem Eingriffsrisiko."
+        },
+        {
+          "text": "Genetische Prüfung eines IVF-Embryos vor dem Transfer nach Genehmigung durch eine Ethikkommission.",
+          "target": 3,
+          "feedback": "Die Präimplantationsdiagnostik (PID) ist in Deutschland nur in streng definierten Ausnahmefällen erlaubt."
+        },
+        {
+          "text": "Gesetzliche Pflicht zu Aufklärung, Einwilligung, Beratung sowie Schutz vor Diskriminierung durch Versicherer.",
+          "target": 3,
+          "feedback": "Das Gendiagnostikgesetz (GenDG) schützt die informationelle Selbstbestimmung."
+        }
+      ],
+      "conclusion": "Technischer Fortschritt in der Gendiagnostik erfordert stets parallel starke rechtliche und ethische Leitplanken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Amniozentese, Chorionzottenbiopsie und NIPT hinsichtlich Zeitpunkt, Probengewinnung, Fehlgeburtsrisiko und diagnostischer Aussagekraft.",
+        "hints": [
+          "Ordne den drei Verfahren jeweils Blutprobe, Plazentagewebe oder Fruchtwasser zu.",
+          "Erkläre, warum ein auffälliger NIPT meist noch invasiv bestätigt wird."
+        ],
+        "model": "Der NIPT untersucht ab ca. der 10. SSW zellfreie fetale DNA aus dem Blut der Mutter; er birgt kein eingriffsbedingtes Fehlgeburtsrisiko, erfasst aber meist nur ausgewählte Chromosomenstörungen (z. B. Trisomien) und gilt als Screening-Test, der bei Auffälligkeit invasiv bestätigt werden sollte. Die Chorionzottenbiopsie (ab ca. 11. SSW, Gewebe aus der Plazentaanlage) und die Amniozentese (ab ca. 15. SSW, kindliche Zellen aus Fruchtwasser) erlauben vollständige Chromosomen- und Einzelgenanalysen mit sehr hoher Diagnosesicherheit, tragen aber ein geringes eingriffsbedingtes Fehlgeburtsrisiko.",
+        "criteria": [
+          "Zeitpunkt und Probenmaterial aller drei Verfahren sind korrekt unterschieden.",
+          "Eingriffsrisiko (kein Risiko bei NIPT vs. geringes Risiko bei invasiven Verfahren) ist benannt.",
+          "Die unterschiedliche diagnostische Breite und Bestätigungslogik wird korrekt erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum das „Recht auf Nichtwissen“ im Gendiagnostikgesetz (GenDG) besonders bei spät ausbrechenden, derzeit nicht heilbaren Erbkrankheiten (z. B. Chorea Huntington) ethisch zentral ist.",
+        "hints": [
+          "Welche psychischen und sozialen Folgen kann das sichere Wissen über eine unheilbare Erkrankung Jahrzehnte vor Ausbruch haben?",
+          "Welche Rolle spielt das Verbot der Diskriminierung durch Arbeitgeber oder Versicherungen?"
+        ],
+        "model": "Bei spät manifestierenden, bisher unheilbaren Erbkrankheiten wie Chorea Huntington eröffnet ein prädiktiver Gentest keine heilende Therapie, kann das gesamte weitere Leben aber massiv psychisch belasten und Lebensplanung, Familie und Selbstbild prägen. Das Recht auf Nichtwissen schützt die persönliche Selbstbestimmung: Niemand darf gezwungen werden, seine genetische Zukunft zu erfahren — weder durch Angehörige noch durch Arbeitgeber oder Versicherungen, deren Zugriff das GenDG ebenfalls strikt begrenzt.",
+        "criteria": [
+          "Die fehlende therapeutische Konsequenz und mögliche psychische Belastung sind klar herausgearbeitet.",
+          "Selbstbestimmung und Schutz vor sozialem oder wirtschaftlichem Druck werden begründet.",
+          "Die Schutzmechanismen des GenDG (Beratung, Einwilligung, Diskriminierungsverbot) sind einbezogen."
+        ]
+      }
+    },
+    "figures": ["bf13-dna-analytik-diagnostik"]
+  },
+  {
+    "id": "bf13-stammzellen-gentherapie",
+    "lb": 5,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 4 },
+    "title": "Stammzellen, Gentherapie und bioethische Bewertung",
+    "period": "B13 LB 4 (ABU) · Angewandte Genetik",
+    "intro": "Sie können sich endlos teilen und in verschiedenste Gewebe ausreifen — Stammzellen und Gentherapien wecken große medizinische Hoffnungen, stoßen aber an ernste ethische Grenzen.",
+    "paragraphs": [
+      "Stammzellen sind noch nicht vollständig spezialisierte Körperzellen, die sich teilen und zu unterschiedlichen Zelltypen ausdifferenzieren können. Nach ihrem Entwicklungspotenzial unterscheidet man vier Stufen: Totipotente Zellen (die befruchtete Eizelle und erste Furchungszellen bis etwa zum 8-Zell-Stadium) können noch einen vollständigen eigenständigen Organismus bilden. Pluripotente embryonale Stammzellen (ES-Zellen aus der inneren Zellmasse der Blastocyste) können fast alle Körpergewebe bilden, aber keinen vollständigen Embryo mehr. Multipotente adulte Stammzellen (z. B. blutbildende Stammzellen im Knochenmark oder Nabelschnurblut) erneuern lebenslang bestimmte Gewebetypen; unipotente Zellen bilden nur noch einen Zelltyp.",
+      "Einen medizinischen Durchbruch brachten induzierte pluripotente Stammzellen (iPS-Zellen): Durch gezielte Reprogrammierung erwachsener Körperzellen (z. B. Hautzellen) mittels weniger Transkriptionsfaktoren entstehen patienteneigene pluripotente Zellen — ganz ohne Embryonen zu zerstören und ohne Abstoßungsrisiko. Adulte Stammzellenspenden (Knochenmark- oder periphere Blutstammzellspende) retten bereits heute täglich Menschen mit Leukämie. Bei der Gentherapie werden defekte Gene in Körperzellen durch intakte Genkopien ergänzt oder korrigiert: Während die somatische Gentherapie nur einzelne Körpergewebe (z. B. Blutstammzellen oder Netzhaut) des Patienten verändert und nicht vererbt wird, würde eine Keimbahntherapie das Erbgut aller Nachkommen dauerhaft verändern — sie ist in Deutschland wegen unkalkulierbarer Risiken und ethischer Grenzen strikt verboten.",
+      "Die bioethische Debatte um embryonale Stammzellen dreht sich um den moralischen Schutzstatus früher menschlicher Embryonen (SKIP-Argumente: Spezieszugehörigkeit, Kontinuität, Identität, Potenzialität): Da zur Gewinnung menschlicher ES-Zellen ein früher Embryo zerstört werden muss, kollidiert das Lebensrecht des Embryos mit der Heilungshoffnung schwerkranker Patientinnen und Patienten. Das deutsche Embryonenschutzgesetz und das Stammzellgesetz verbieten daher die Erzeugung und Zerstörung von Embryonen zu Forschungszwecken im Inland und erlauben die Forschung an importierten ES-Zelllinien nur unter strengen Stichtags- und Prüfauflagen — während adulte Stammzellen und iPS-Zellen ethisch weitgehend unbedenkliche Alternativen bieten."
+    ],
+    "example": "Bei einer schweren erblichen Immunschwäche entnimmt man dem Patienten eigene adulte Blutstammzellen aus dem Knochenmark, fügt im Labor per entschärftem Virusvektor das intakte Gen ein und gibt die korrigierten Zellen zurück (ex-vivo somatische Gentherapie). Der Patient erhält ein funktionsfähiges Immunsystem, ohne dass seine Keimzellen verändert werden.",
+    "takeaway": "Stammzellen unterscheiden sich nach Potenzial (toti-, pluri-, multipotent) und Herkunft (embryonal, adult, iPS); während adulte Stammzellspenden, iPS-Zellen und somatische Gentherapie große Chancen bieten, bleiben Embryonenverbrauch und Keimbahneingriffe ethisch und gesetzlich streng begrenzt.",
+    "sourceIds": ["lehrplan-abu", "ethikrat", "gentg"],
+    "quiz": {
+      "question": "Welchen entscheidenden ethischen und medizinischen Vorteil bieten induzierte pluripotente Stammzellen (iPS-Zellen) gegenüber embryonalen Stammzellen?",
+      "answer": "Sie werden durch Reprogrammierung aus körpereigenen adulten Zellen gewonnen — ohne Zerstörung von Embryonen und mit geringem Abstoßungsrisiko.",
+      "wrong": [
+        "Sie sind totipotent und können außerhalb des Körpers direkt komplette Organe samt Plazenta bilden.",
+        "Sie verändern gezielt die Keimbahn, sodass eine einmalige Therapie automatisch alle künftigen Generationen heilt."
+      ],
+      "explanation": "iPS-Zellen umgehen den ethischen Konflikt der Embryonenzerstörung und sind genetisch identisch mit der Patientin bzw. dem Patienten; allerdings müssen Tumorrisiken bei der Anwendung streng geprüft werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stammzelltypen und Gentherapieformen sauber abgrenzen",
+      "instruction": "Ordne jede Aussage dem passenden Zelltyp bzw. Therapiekonzept zu.",
+      "categories": [
+        "Totipotent / Embryonal (ES)",
+        "Adulte Stammzellen",
+        "iPS-Zellen",
+        "Somatische vs. Keimbahn-Gentherapie"
+      ],
+      "entries": [
+        {
+          "text": "Gewinnung aus der Blastocyste zerstört den Embryo; Zellen können nahezu alle Körpergewebe bilden.",
+          "target": 0,
+          "feedback": "Embryonale Stammzellen (ES) sind pluripotent, werfen aber gravierende ethische Konflikte auf."
+        },
+        {
+          "text": "Blutbildende Stammzellen aus Knochenmark oder Nabelschnurblut helfen seit Jahrzehnten bei Leukämie.",
+          "target": 1,
+          "feedback": "Multipotente adulte Stammzellen sind klinisch etabliert und ethisch unbedenklich."
+        },
+        {
+          "text": "Hautzellen eines Erwachsenen werden im Labor in einen pluripotenten Zustand zurückversetzt.",
+          "target": 2,
+          "feedback": "Reprogrammierte iPS-Zellen verbinden Pluripotenz mit ethischer Unbedenklichkeit."
+        },
+        {
+          "text": "Korrektur eines Gendefekts nur in Körperzellen des Patienten ohne Weitergabe an Nachkommen.",
+          "target": 3,
+          "feedback": "Die somatische Gentherapie bleibt auf das behandelte Individuum begrenzt."
+        },
+        {
+          "text": "Eingriff in befruchtete Eizellen würde alle künftigen Generationen betreffen und ist in Deutschland verboten.",
+          "target": 3,
+          "feedback": "Die Keimbahntherapie ist wegen unkalkulierbarer, vererbbarer Risiken gesetzlich untersagt."
+        }
+      ],
+      "conclusion": "Eine differenzierte Bewertung trennt stets Zellpotenzial, Herkunft, medizinisches Risiko und moralischen Schutzstatus."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Unterscheide totipotente, pluripotente und multipotente Stammzellen und erkläre, warum in Deutschland zwar die Knochenmarkspende breit gefördert, die Herstellung neuer embryonaler Stammzelllinien aber verboten ist.",
+        "hints": [
+          "Nenne jeweils das Entwicklungspotenzial und ein konkretes Vorkommen.",
+          "Stelle den Embryonenschutz der ethischen Unbedenklichkeit freiwilliger adulter Spenden gegenüber."
+        ],
+        "model": "Totipotente Zellen (bis ca. 8-Zell-Stadium) können noch einen ganzen Organismus bilden; pluripotente Zellen (z. B. ES-Zellen aus der Blastocyste oder iPS-Zellen) entwickeln sich zu fast allen Körperzelltypen, nicht aber zu einem vollständigen Menschen; multipotente adulte Stammzellen (z. B. im Knochenmark) bilden die Zelltypen eines bestimmten Organsystems. Da die Gewinnung neuer embryonaler Stammzellen einen menschlichen Embryo zerstört, ist sie durch das Embryonenschutzgesetz verboten, während eine freiwillige Knochenmark- oder Blutstammzellspende Leben rettet, ohne ein anderes Lebewesen zu gefährden.",
+        "criteria": [
+          "Toti-, Pluri- und Multipotenz sind präzise definiert und mit Beispielen belegt.",
+          "Der ethische Kernkonflikt der Embryonenzerstörung bei ES-Zellen ist benannt.",
+          "Die Abgrenzung zur freiwilligen adulten Stammzellspende ist schlüssig."
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere aus ethischer Sicht die Frage, ob Forschung an embryonalen Stammzellen trotz der Entwicklung von iPS-Zellen noch gerechtfertigt werden kann, und nutze dabei gezielt Pro- und Kontra-Argumente.",
+        "hints": [
+          "Nutze einerseits Heilungsforschung/Vergleichsstandard (Pro) und andererseits Embryonenschutz/SKIP-Argumente sowie iPS-Alternativen (Kontra).",
+          "Formuliere ein abgewogenes eigenes Fazit."
+        ],
+        "model": "Befürworter argumentieren, dass ES-Zellen als biologischer Referenzstandard für die Überprüfung von iPS-Zellen dienen und Grundlagenwissen über frühe Entwicklungs- und Erbkrankheiten liefern, das schwerkranken Menschen langfristig helfen könnte. Kritiker verweisen auf das Lebensrecht und die Menschenwürde des Embryos ab der Befruchtung (Kontinuität, Identität, Potenzialität) und betonen, dass mit iPS- und adulten Stammzellen bereits leistungsfähige Alternativen ohne Embryonenverbrauch bestehen. Ein abgewogenes Urteil stützt daher die klare Vorrangregel für adulte und iPS-Zellen und begrenzt ES-Forschung — wie im deutschen Stammzellgesetz — allenfalls auf streng geprüfte Ausnahmefälle an bestehenden Linien.",
+        "criteria": [
+          "Fundierte Argumente für und gegen ES-Forschung sind gegenübergestellt.",
+          "Die Rolle von iPS-Zellen als ethisch weniger belastete Alternative ist einbezogen.",
+          "Ein eigenes, kriteriengeleitetes Fazit wird schlüssig formuliert."
+        ]
+      }
+    },
+    "figures": ["bf13-stammzellen-gentherapie"]
+  },
+  {
+    "id": "bf13-epigenetik",
+    "lb": 5,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 4 },
+    "title": "Epigenetik: DNA-Methylierung, Histone und Evolution",
+    "period": "B13 LB 4 (ABU) · Angewandte Genetik",
+    "intro": "Eineiige Zwillinge starten mit identischer DNA — und entwickeln im Laufe des Lebens dennoch unterschiedliche Merkmale und Krankheitsrisiken. Der Grund liegt „über“ den Genen: in der Epigenetik.",
+    "paragraphs": [
+      "Epigenetik erforscht vererbbare (zumindest bei der Zellteilung überdauernde) Veränderungen der Genaktivität, bei denen die eigentliche DNA-Basensequenz vollständig unverändert bleibt. Sie erklärt zunächst, warum eine Nervenzelle und eine Leberzelle trotz identischen Genoms völlig verschiedene Proteine herstellen: Je nach Zelltyp sind unterschiedliche Gene dauerhaft zugänglich („eingeschaltet“) oder dicht verpackt („stummgeschaltet“).",
+      "Zwei Hauptmechanismen steuern diese Zugänglichkeit des Chromatins: Bei der DNA-Methylierung hängen Enzyme (DNA-Methyltransferasen) Methylgruppen (−CH₃) an Cytosin-Basen im Promotorbereich eines Gens; dadurch können Transkriptionsfaktoren und RNA-Polymerase schlechter binden — das Gen wird stillgelegt. Bei Histon-Modifikationen werden freie Schwänze der Histonproteine chemisch markiert: Histon-Acetylierung neutralisiert positive Ladungen, lockert die Bindung zur negativ geladenen DNA auf (Euchromatin) und aktiviert die Transkription; Deacetylierung bzw. bestimmte Histon-Methylierungen verdichten das Chromatin zu kompaktem Heterochromatin und bremsen die Genablesung.",
+      "Epigenetische Muster reagieren sensibel auf Umweltfaktoren wie Ernährung, Stress, Schadstoffe, Rauchen oder Bewegung. In der Zwillingsforschung zeigt sich, dass eineiige Zwillinge im Kindesalter fast identische Methylierungsmuster tragen, die im Erwachsenenalter je nach Lebensstil deutlich auseinanderdriften („epigenetische Drift“). Eine spannende Frage für die Evolutionsbiologie betrifft die transgenerationale Epigenetik: Bei der Keimzellbildung und nach der Befruchtung werden die meisten epigenetischen Marken zwar wieder gelöscht (Reprogrammierung), einzelne Prägungen können bei Pflanzen und teils bei Tieren jedoch über wenige Generationen weitergegeben werden — das ist keine Rückkehr zu Lamarcks gezielter Vererbung erworbener Organe, ermöglicht aber eine schnelle, reversible Kurzzeitanpassung an schwankende Umwelten."
+    ],
+    "example": "Bei Honigbienen haben Königin und Arbeiterin exakt dieselben Erbanlagen. Erhält eine Larve dauerhaft Gelée royale, werden bestimmte DNA-Methyltransferasen gehemmt — hunderte Gene bleiben aktiv, sodass eine große, fruchtbare Königin statt einer sterilen Arbeiterin heranwächst.",
+    "takeaway": "Epigenetik steuert die Genaktivität ohne Änderung der DNA-Sequenz vor allem über DNA-Methylierung (Hemmung) und Histon-Acetylierung (Aktivierung); Umweltfaktoren prägen diese Muster lebenslang und ermöglichen in Grenzen schnelle, reversible Anpassungen.",
+    "sourceIds": ["lehrplan-abu", "epigenetik"],
+    "quiz": {
+      "question": "Wie wirkt sich eine starke DNA-Methylierung im Promotorbereich eines Gens in der Regel auf dessen Transkription aus?",
+      "answer": "Die Transkription wird gehemmt oder stillgelegt, weil Transkriptionsfaktoren und RNA-Polymerase schlechter binden.",
+      "wrong": [
+        "Die Basenabfolge wird dauerhaft mutiert und Cytosin in Adenin umgewandelt.",
+        "Das Chromatin lockert sich maximal auf, sodass das Gen zehnmal häufiger abgelesen wird."
+      ],
+      "explanation": "Methylgruppen am Promotor blockieren die Bindung des Transkriptionsapparats und ziehen Chromatin-verdichtende Proteine an — ohne die Basensequenz zu verändern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Epigenetische Mechanismen, Zwillingsforschung und Evolution einordnen",
+      "instruction": "Ordne jede Aussage dem passenden epigenetischen Konzept zu.",
+      "categories": [
+        "Genaktivierung (Euchromatin)",
+        "Genstilllegung (Heterochromatin)",
+        "Zwillingsforschung & Umwelt",
+        "Evolutive Einordnung"
+      ],
+      "entries": [
+        {
+          "text": "Histon-Acetylierung neutralisiert positive Ladungen und lockert die DNA-Aufwicklung für die RNA-Polymerase.",
+          "target": 0,
+          "feedback": "Aufgelockertes Euchromatin ermöglicht eine aktive Transkription."
+        },
+        {
+          "text": "Hohe Cytosin-Methylierung am Promotor verhindert das Andocken von Transkriptionsfaktoren.",
+          "target": 1,
+          "feedback": "Promotor-Methylierung ist das klassische epigenetische Stoppsignal."
+        },
+        {
+          "text": "50-jährige eineiige Zwillinge zeigen trotz identischer DNA deutlich unterschiedliche Methylierungsprofile.",
+          "target": 2,
+          "feedback": "Unterschiedliche Ernährung, Stress und Lebensführung hinterlassen sichtbare epigenetische Spuren."
+        },
+        {
+          "text": "Fast alle epigenetischen Marken werden in der Keimbahn gelöscht; einzelne können kurzfristig über Generationen wirken.",
+          "target": 3,
+          "feedback": "Epigenetik ergänzt die Evolution als flexible, reversible Kurzzeitmodulation, ersetzt aber keine Mutationen."
+        },
+        {
+          "text": "Histon-Deacetylierung zieht die DNA eng um die Histonkomplexe zusammen.",
+          "target": 1,
+          "feedback": "Verdichtetes Heterochromatin blockiert die Ablesbarkeit der enthaltenen Gene."
+        }
+      ],
+      "conclusion": "Gene sind kein starres Schicksal: Epigenetische Schalter verbinden das Genom flexibel mit Zelltyp und Umwelt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die molekulare Wirkung von DNA-Methylierung und Histon-Acetylierung auf die Genexpression und grenze eine epigenetische Veränderung sauber von einer Genmutation ab.",
+        "hints": [
+          "Wie ändert sich die elektrische Anziehung zwischen DNA und Histonen bei Acetylierung?",
+          "Was bleibt bei Epigenetik konstant, was ändert sich bei einer Mutation?"
+        ],
+        "model": "Bei der DNA-Methylierung werden Methylgruppen an Cytosinbasen im Promotor angehängt, was die Bindung von Transkriptionsfaktoren erschwert und das Gen stilllegt. Bei der Histon-Acetylierung werden positiv geladene Histonschwänze neutralisiert, sodass die negativ geladene DNA lockerer liegt (Euchromatin) und aktiv transkribiert werden kann. Im Gegensatz zu einer Genmutation, die die DNA-Basensequenz dauerhaft verändert, bleibt die Basenfolge bei epigenetischen Modifikationen völlig unverändert und die Markierungen sind grundsätzlich reversibel.",
+        "criteria": [
+          "DNA-Methylierung (Promotorhemmung) und Histon-Acetylierung (Auflockerung/Aktivierung) sind korrekt erklärt.",
+          "Der entscheidende Unterschied zur Mutation (unveränderte DNA-Sequenz, Reversibilität) ist klar benannt.",
+          "Die Begriffe Euchromatin bzw. Heterochromatin oder Transkriptionszugänglichkeit werden sinnvoll genutzt."
+        ]
+      },
+      "2": {
+        "prompt": "In populären Medien liest man manchmal die Schlagzeile „Die Epigenetik gibt Lamarck doch recht!“. Nimm zu dieser Aussage differenziert Stellung.",
+        "hints": [
+          "Welche oberflächliche Ähnlichkeit gibt es zu Lamarck (Einfluss von Umwelt/Lebensweise, teils kurzfristige Weitergabe)?",
+          "Warum widerlegen Reprogrammierung in der Keimbahn, fehlende DNA-Sequenzänderung und Reversibilität eine echte Rückkehr zu Lamarck?"
+        ],
+        "model": "Die Schlagzeile greift einen realen Kern auf, übertreibt aber stark: Tatsächlich können Umweltfaktoren wie Ernährung oder Stress epigenetische Markierungen verändern, und bei Pflanzen sowie vereinzelt bei Tieren überdauern einzelne Muster ein bis wenige Generationen. Dennoch bestätigt dies nicht Lamarcks Theorie: Die DNA-Sequenz bleibt unverändert, fast alle epigenetischen Marken werden bei der Keimzellbildung gelöscht (Reprogrammierung), und die Veränderungen sind reversibel statt dauerhafte, gezielte Organumbauten. Langfristige Artbildung beruht weiterhin auf zufälliger Mutation, Rekombination und Selektion — Epigenetik ergänzt sie lediglich als schnellen, flexiblen Puffer.",
+        "criteria": [
+          "Der reale Befund (umweltabhängige, teils kurzfristig überdauernde Modifikationen) wird anerkannt.",
+          "Die zentralen Unterschiede zu Lamarck (Reprogrammierung, Reversibilität, unveränderte DNA-Sequenz) werden belegt.",
+          "Ein ausgewogenes, wissenschaftlich präzises Urteil zur Rolle der Epigenetik in der Evolution wird gefällt."
+        ]
+      }
+    },
+    "figures": ["bf13-epigenetik"],
+    "lab": "epigenetik"
+  }
+]

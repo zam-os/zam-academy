@@ -1,0 +1,307 @@
+[
+	{
+		"id": "e10-youth-culture",
+		"stage": "youth-music",
+		"title": "Youth culture then and now",
+		"skill": "Jugendkultur gestern und heute vergleichen: historische, soziale und technologisch bedingte Wertvorstellungen und Verhaltensweisen, auch unter Berücksichtigung von gender-Fragen.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "bpb"],
+		"paragraphs": [
+			"Jugendkultur entsteht im Spannungsfeld von Geschichte, Gesellschaft und Technologie. In den 1950er-Jahren prägten Rock ’n’ Roll und eine eigene Teenager-Identität das Bild; in den 1960er-Jahren protestierten Hippies gegen Krieg und Konsum; in den 1970er- und 1980er-Jahren drückten Punk und New Wave Rebellion aus. Heute prägen digitale Medien und soziale Netzwerke Jugendkultur.",
+			"Wertvorstellungen wandeln sich: Was eine Generation als normal ansieht, hinterfragt die nächste. Auch gender-Fragen gehören dazu: Erwartungen an Jungen und Mädchen, Rollenbilder und die Frage, wie frei junge Menschen ihre Identität leben können, werden heute offener diskutiert als früher.",
+			"Vergleiche gestern und heute, ohne zu vereinfachen: Jede Jugendkultur reagiert auf ihre Zeit. Frage, welche Werte sich geändert haben, welche geblieben sind und welche Rolle Technologie und Geschlechterrollen dabei spielen."
+		],
+		"material": "Youth culture changes with history, society and technology. In the 1950s rock and roll shaped a new teenage identity. In the 1960s hippies protested against war and consumerism. In the 1970s and 1980s punk and new wave expressed rebellion. Today digital media and social networks shape youth culture. Values shift too: each generation questions what the previous one took for granted, including gender roles and expectations.",
+		"materialLabel": "Originaler Übungstext zu Jugendkultur gestern und heute",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What most strongly shapes youth culture today?",
+			"answer": "Digital media and social networks.",
+			"wrong": [
+				"Only traditional folk music.",
+				"Government rules about clothing."
+			],
+			"explanation": "Heute prägen digitale Medien und soziale Netzwerke Jugendkultur. Frühere Generationen wurden stärker von Musikrichtungen und Protest geprägt."
+		},
+		"takeaway": "Jugendkultur reagiert auf Geschichte, Gesellschaft und Technologie: 1950er Rock ’n’ Roll, 1960er Hippies, 1970/80er Punk, heute digitale Medien. Werte und gender-Fragen wandeln sich; vergleichen ohne zu vereinfachen.",
+		"practice": [
+			{
+				"prompt": "In the 1960s ___ protested against war and consumerism. (Nomen: Hippies)",
+				"answers": ["hippies"],
+				"feedback": "Hippies protestierten in den 1960er-Jahren gegen Krieg und Konsum."
+			},
+			{
+				"prompt": "Today digital ___ and social networks shape youth culture. (Nomen: Medien)",
+				"answers": ["media"],
+				"feedback": "Digital media (digitale Medien) prägen heute Jugendkultur."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare two youth cultures (one past, one today) in 4 sentences: their music or media, their values and one gender-related change.",
+				"model": "The 1960s hippies valued peace and community and protested against war. Today’s youth use social networks to connect and campaign. Both question authority, but today’s tools are digital. Gender roles are discussed more openly now than in the 1960s.",
+				"criteria": [
+					"Eine vergangene und eine heutige Jugendkultur sind verglichen.",
+					"Musik/Medien und Werte sind benannt.",
+					"Eine gender-bezogene Veränderung ist genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "How does technology change the values and behaviour of your generation? Argue in 5 sentences, including one gender question and one risk.",
+				"model": "Technology lets us organise and share ideas instantly, which shapes how we see fairness. Online, gender expectations can be challenged but also reinforced by stereotypes. We value authenticity yet face pressure to perform. A risk is that algorithms narrow what we see. Overall technology expands our voice but demands critical use.",
+				"criteria": [
+					"Der Einfluss der Technologie auf Werte ist erklärt.",
+					"Eine gender-Frage ist eingebunden.",
+					"Ein Risiko ist benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Gestern, heute oder Werte?",
+				"pieces": [
+					{ "id": "then", "label": "Past cultures", "note": "Rock ’n’ Roll, Hippies und Punk prägten frühere Jugendkulturen." },
+					{ "id": "now", "label": "Digital today", "note": "Heute prägen digitale Medien und soziale Netzwerke Jugendkultur." },
+					{ "id": "values", "label": "Changing values", "note": "Wertvorstellungen und gender-Fragen wandeln sich von Generation zu Generation." }
+				]
+			},
+			"goals": [
+				{ "answer": "now", "label": "Was prägt Jugend heute?", "explanation": "Heute prägen digitale Medien und soziale Netzwerke Jugendkultur." },
+				{ "answer": "values", "label": "Warum ändern sich Rollenbilder?", "explanation": "Wertvorstellungen und gender-Fragen wandeln sich von Generation zu Generation." },
+				{ "answer": "then", "label": "Wofür standen die Hippies?", "explanation": "Die Hippies der 1960er standen für Frieden und Protest gegen Krieg und Konsum." }
+			]
+		}
+	},
+	{
+		"id": "e10-black-music",
+		"stage": "youth-music",
+		"title": "Black Music and society",
+		"skill": "Black Music im gesellschaftlichen Kontext einordnen: von Blues und Gospel über Jazz und Soul bis zu Hip-Hop, mit Wurzeln in der Geschichte der African Americans.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp", "rockhall", "civil-rights-museum"],
+		"paragraphs": [
+			"Black Music ist tief mit der Geschichte der African Americans verbunden. Ihre Wurzeln liegen in Work Songs und Spirituals der Versklavten. Ende des 19. Jahrhunderts entstand im Süden der Blues; Gospel wächst aus Spirituals und Kirchenliedern, und Jazz nimmt den Blues als eine Quelle unter mehreren. Jazz wurde in New Orleans geboren und prägte die Musik des 20. Jahrhunderts.",
+			"Soul verband in den 1950er- und 1960er-Jahren Gospel mit Rhythm and Blues und wurde zum Soundtrack des Civil Rights Movement. Hip-Hop entstand in den 1970er-Jahren in der Bronx in New York und gab marginalisierten Jugendlichen eine Stimme. Jede dieser Formen trägt soziale Erfahrung und Protest in sich.",
+			"Musik ist also nicht nur Unterhaltung, sondern ein Spiegel der Gesellschaft. Ordne die Formen auf einer Zeitlinie ein und erkenne, wie Black Music Geschichte, Identität und Widerstand ausdrückt."
+		],
+		"material": "Black Music is rooted in the work songs and spirituals of enslaved people. In the late nineteenth century the blues emerged in the South; gospel grows from spirituals and church songs, and jazz takes the blues as one source among several. Jazz was born in New Orleans. Soul blended gospel with rhythm and blues in the 1950s and 1960s and became a soundtrack of the Civil Rights Movement. Hip-hop began in the 1970s in the Bronx, New York, giving marginalised youth a voice.",
+		"materialLabel": "Originaler Übungstext zu Black Music im gesellschaftlichen Kontext",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Where did hip-hop emerge in the 1970s?",
+			"answer": "The Bronx, New York.",
+			"wrong": ["New Orleans", "Memphis"],
+			"explanation": "Hip-Hop entstand in den 1970er-Jahren in der Bronx in New York. Jazz wurde in New Orleans geboren, Soul ist eng mit Memphis verbunden."
+		},
+		"takeaway": "Black Music: Wurzeln in Work Songs/Spirituals. Blues (spätes 19. Jh., Süden), Jazz (New Orleans), Soul (1950/60er, Soundtrack des Civil Rights Movement), Hip-Hop (1970er, Bronx). Musik als Spiegel von Geschichte und Protest.",
+		"practice": [
+			{
+				"prompt": "Jazz was born in New ___. (Stadt)",
+				"answers": ["Orleans"],
+				"feedback": "Jazz wurde in New Orleans geboren."
+			},
+			{
+				"prompt": "Soul became a soundtrack of the Civil Rights ___. (Nomen: Bewegung)",
+				"answers": ["Movement"],
+				"feedback": "Soul wurde zum Soundtrack des Civil Rights Movement."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Place blues, jazz, soul and hip-hop on a timeline with their origin and one social meaning each.",
+				"model": "Blues: late 19th century South, expressing hardship and resilience. Jazz: early 20th century New Orleans, creativity and urban life. Soul: 1950s–60s, soundtrack of the Civil Rights Movement. Hip-hop: 1970s Bronx, a voice for marginalised youth.",
+				"criteria": [
+					"Die vier Formen stehen in der richtigen Reihenfolge.",
+					"Ort oder Zeit ist jeweils genannt.",
+					"Eine soziale Bedeutung ist pro Form erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose one Black Music genre and explain in 5 sentences how it reflects the social context of its time. Link it to African American history.",
+				"model": "Soul grew from gospel and rhythm and blues in the 1950s and 1960s. Its emotional singing matched the hope and struggle of the Civil Rights Movement. Songs like A Change Is Gonna Come voiced the demand for equality. The genre turned church feeling into public protest. In this way soul reflects the fight for dignity and freedom.",
+				"criteria": [
+					"Eine Genre ist gewählt und eingeordnet.",
+					"Der gesellschaftliche Kontext ist erklärt.",
+					"Die Verbindung zur Geschichte der African Americans ist klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Blues, Jazz, Hip-Hop",
+				"pieces": [
+					{ "id": "blues", "label": "Blues (South)", "note": "Der Blues entstand Ende des 19. Jahrhunderts im Süden aus Work Songs und Spirituals." },
+					{ "id": "jazz", "label": "Jazz (New Orleans)", "note": "Jazz wurde in New Orleans geboren und prägte das 20. Jahrhundert." },
+					{ "id": "hiphop", "label": "Hip-Hop (Bronx)", "note": "Hip-Hop entstand in den 1970er-Jahren in der Bronx in New York." }
+				]
+			},
+			"goals": [
+				{ "answer": "hiphop", "label": "Wo entstand Hip-Hop?", "explanation": "Hip-Hop entstand in den 1970er-Jahren in der Bronx in New York." },
+				{ "answer": "blues", "label": "Wo liegen die Wurzeln des Blues?", "explanation": "Der Blues entstand im Süden aus Work Songs und Spirituals der Versklavten." },
+				{ "answer": "jazz", "label": "Wo wurde Jazz geboren?", "explanation": "Jazz wurde in New Orleans geboren." }
+			]
+		}
+	},
+	{
+		"id": "e10-punk-rock",
+		"stage": "youth-music",
+		"title": "Punk Rock and rebellion",
+		"skill": "Punk Rock im gesellschaftlichen Kontext einordnen: Rebellion, DIY-Haltung und ein bewusst roher Sound als Ausdruck einer Jugendbewegung.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp", "rockhall"],
+		"paragraphs": [
+			"Punk Rock entstand Mitte der 1970er-Jahre in New York (Ramones) und London (Sex Pistols). Er war eine Reaktion auf Arbeitslosigkeit, Langeweile und einen als erstarrt empfundenen Rock-Mainstream. Die Musik war schnell, laut und kurz; die Haltung rebellisch und provokant.",
+			"Zentral ist die DIY-Haltung (do it yourself): Jeder kann eine Band gründen, ein Fanzine machen oder Musik aufnehmen, ohne auf die Industrie zu warten. Mode mit Sicherheitsnadeln, Leder und provokanten Slogans machte die Rebellion sichtbar. Punk stellte Fragen nach Authentizität und Kommerz.",
+			"Punk ist also mehr als ein Sound: Er ist eine soziale Bewegung, die Jugendkultur, Politik und Ästhetik verbindet. Ordne seine Merkmale ein und erkenne, warum er bis heute nachwirkt."
+		],
+		"material": "Punk rock emerged in the mid-1970s in New York with the Ramones and in London with the Sex Pistols. It reacted against unemployment, boredom and a stagnant rock mainstream. The music was fast, loud and short; the attitude rebellious. The DIY ethic said anyone could start a band or make a fanzine without waiting for the industry. Fashion with safety pins and slogans made the rebellion visible.",
+		"materialLabel": "Originaler Übungstext zu Punk Rock im gesellschaftlichen Kontext",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the punk DIY ethic mean?",
+			"answer": "Do it yourself: anyone can make music or media without the industry.",
+			"wrong": [
+				"Only professional studios can release music.",
+				"Musicians must follow mainstream rules."
+			],
+			"explanation": "DIY (do it yourself) bedeutet, dass jeder selbst Musik oder Medien machen kann, ohne auf die Industrie zu warten. Das ist ein Kern von Punk."
+		},
+		"takeaway": "Punk Rock: Mitte der 1970er, New York (Ramones) und London (Sex Pistols). Schnell, laut, kurz; rebellisch. DIY-Haltung (do it yourself), provokante Mode. Punk als soziale Bewegung gegen Mainstream und Kommerz.",
+		"practice": [
+			{
+				"prompt": "DIY stands for do it ___. (Pronomen)",
+				"answers": ["yourself"],
+				"feedback": "DIY bedeutet do it yourself – selbst machen, ohne auf die Industrie zu warten."
+			},
+			{
+				"prompt": "Punk music was fast, loud and ___. (Adjektiv: kurz)",
+				"answers": ["short"],
+				"feedback": "Punk-Songs waren typischerweise schnell, laut und kurz."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe punk rock in 4 sentences: its origin, its sound, its DIY ethic and its fashion. Name one band.",
+				"model": "Punk began in the mid-1970s in New York and London, with bands like the Ramones. Its sound was fast, loud and short. The DIY ethic meant anyone could make music without the industry. Fashion with safety pins and slogans showed the rebellion.",
+				"criteria": [
+					"Ort und Zeit des Punk sind genannt.",
+					"Sound und DIY-Haltung sind beschrieben.",
+					"Eine Band und die Mode sind erwähnt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Why does punk still influence youth culture today? Argue in 5 sentences, linking its rebellion and DIY idea to a current example.",
+				"model": "Punk’s DIY idea lives on whenever young people create their own media. Today anyone can publish music or zines online without a label. Its rebellious attitude still inspires protest against injustice. The raw sound influences modern genres. So punk remains a model for self-made, critical youth culture.",
+				"criteria": [
+					"Die bleibende Wirkung des Punk ist erklärt.",
+					"Rebellion und DIY sind mit einem heutigen Beispiel verbunden.",
+					"Die Argumentation ist schlüssig."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Rebellion, DIY oder Sound?",
+				"pieces": [
+					{ "id": "rebellion", "label": "Rebellion", "note": "Punk richtete sich gegen Mainstream, Langeweile und soziale Missstände." },
+					{ "id": "diy", "label": "DIY ethic", "note": "Do it yourself: Jeder kann Musik oder Medien ohne die Industrie machen." },
+					{ "id": "sound", "label": "Raw sound", "note": "Der Sound war schnell, laut und kurz – bewusst roh." }
+				]
+			},
+			"goals": [
+				{ "answer": "diy", "label": "Jeder kann eine Band gründen.", "explanation": "Das ist die DIY-Haltung: selbst machen, ohne auf die Industrie zu warten." },
+				{ "answer": "sound", "label": "Schnell, laut und kurz.", "explanation": "Der bewusst rohe Sound ist ein Merkmal von Punk Rock." },
+				{ "answer": "rebellion", "label": "Gegen den erstarrten Mainstream.", "explanation": "Punk war eine Rebellion gegen Mainstream und soziale Missstände." }
+			]
+		}
+	},
+	{
+		"id": "e10-varieties-register",
+		"stage": "youth-music",
+		"title": "Varieties and register",
+		"skill": "Soziale und regionale Varietäten des Englischen unterscheiden und das Register an Situation und Adressat anpassen.",
+		"bindings": ["1.2", "2", "5"],
+		"sourceIds": ["lp", "gaidhlig", "cambridge"],
+		"paragraphs": [
+			"Englisch ist nicht einheitlich. Regionale Varietäten (British, American, Scottish, Australian English) unterscheiden sich in Wortschatz, Aussprache und teils Grammatik. Soziale Varietäten wie African American Vernacular English (AAVE) haben eine eigene, regelhafte Grammatik und sind kein falsches Englisch. Sie sind Teil der sprachlichen Vielfalt.",
+			"Das Register passt sich Situation und Adressat an: formell (I am writing to enquire …), neutral (I want to ask …) oder informell (Hey, what’s up?). In einem Bewerbungsschreiben nutzt du formelles Register, unter Freunden informelles. Kurzformen und Umgangssprache gehören nicht in formelle Texte.",
+			"Sprachreflexion heißt, diese Unterschiede bewusst wahrzunehmen und angemessen zu wählen, ohne eine Varietät als besser oder schlechter abzuwerten. Standard English ist eine gemeinsame Schriftform, aber die gesprochene Vielfalt ist gleichwertig."
+		],
+		"material": "English has many varieties. Regional varieties such as British, American and Scottish English differ in vocabulary and pronunciation. Social varieties such as African American Vernacular English have their own regular grammar and are not wrong English. Register adapts to the situation: formal (I am writing to enquire), neutral (I want to ask) or informal (Hey, what is up?). A job application needs formal register; a chat with friends uses informal language.",
+		"materialLabel": "Originaler Übungstext zu Varietäten und Register",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses formal register?",
+			"answer": "I am writing to enquire about the course.",
+			"wrong": [
+				"Hey, what is up with the course?",
+				"Wanna know about the course?"
+			],
+			"explanation": "Formelles Register vermeidet Kurzformen und Umgangssprache. I am writing to enquire ist formell; die anderen sind informell."
+		},
+		"takeaway": "Regionale Varietäten (British, American, Scottish) und soziale Varietäten (AAVE mit eigener Grammatik) sind gleichwertig. Register: formell, neutral, informell – an Situation und Adressat anpassen. Standard English ist die gemeinsame Schriftform.",
+		"practice": [
+			{
+				"prompt": "A job application should use ___ register. (Adjektiv: formell)",
+				"answers": ["formal"],
+				"feedback": "Ein Bewerbungsschreiben nutzt formelles Register ohne Kurzformen."
+			},
+			{
+				"prompt": "AAVE has its own regular ___. (Nomen: Grammatik)",
+				"answers": ["grammar"],
+				"feedback": "African American Vernacular English hat eine eigene, regelhafte Grammatik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite this informal message in formal register: ’Hey, wanna know if the trip is still on? Cheers.’ Then label the register of each version.",
+				"model": "Informal: Hey, wanna know if the trip is still on? Cheers. Formal: Dear Sir or Madam, I am writing to ask whether the trip is still scheduled. Yours faithfully.",
+				"criteria": [
+					"Die formelle Version vermeidet Kurzformen und Umgangssprache.",
+					"Anrede und Grußformel passen zum formellen Register.",
+					"Beide Register sind benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in 5 sentences why a social variety like AAVE is not ’wrong English’, and why register still matters in different situations.",
+				"model": "AAVE follows its own consistent grammatical rules, so it is a variety, not an error. Judging it as wrong reflects prejudice, not linguistics. Different varieties carry identity and history. Register still matters because a job application and a chat have different expectations. Choosing the right register shows awareness, not that one variety is better.",
+				"criteria": [
+					"AAVE ist als regelhafte Varietät erklärt.",
+					"Die Gleichwertigkeit der Varietäten ist betont.",
+					"Die Bedeutung des Registers ist begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Regional, sozial oder Register?",
+				"pieces": [
+					{ "id": "regional", "label": "Regional variety", "note": "British, American und Scottish English unterscheiden sich in Wortschatz und Aussprache." },
+					{ "id": "social", "label": "Social variety", "note": "AAVE hat eine eigene regelhafte Grammatik und ist kein falsches Englisch." },
+					{ "id": "register", "label": "Register", "note": "Formell, neutral oder informell – passend zu Situation und Adressat." }
+				]
+			},
+			"goals": [
+				{ "answer": "register", "label": "I am writing to enquire …", "explanation": "Das ist formelles Register, passend zu einem offiziellen Schreiben." },
+				{ "answer": "regional", "label": "wee und bonnie", "explanation": "Das sind Wörter des schottischen Englischen, einer regionalen Varietät." },
+				{ "answer": "social", "label": "AAVE mit eigener Grammatik", "explanation": "AAVE ist eine soziale Varietät mit eigener, regelhafter Grammatik." }
+			]
+		}
+	}
+]

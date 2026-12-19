@@ -1,0 +1,458 @@
+{
+  "curriculum": {
+    "NTG": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/chemie"
+  },
+  "checked": "2026-12-06",
+  "curriculum_sha256": {
+    "NTG": "59d8c6c8d272e87bea15cc914416df90b508b0e62012f5e8c85f1c4019ac9bff"
+  },
+  "note": "Chemie 11 is taught only in the NTG (GSO Anlage 1). The live LehrplanPLUS page was fetched on 2026-12-06 with a browser User-Agent; every competence is copied from it.",
+  "learning_areas": {
+    "NTG": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Lebensmittelchemie",
+        "hours": 34
+      },
+      {
+        "lb": 3,
+        "title": "Pharmazie",
+        "hours": 20,
+        "sections": [
+          {
+            "section": "3.1",
+            "title": "Arzneimittel im Verdauungssystem",
+            "hours": 8
+          },
+          {
+            "section": "3.2",
+            "title": "Schmerzmittel",
+            "hours": 12
+          }
+        ]
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "recherchieren an ausgewählten Beispielen die Gefahrstoffkennzeichnung von Chemikalien und leiten daraus geeignete Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab, um dadurch das Gefahrenpotential beim Experimentieren zu minimieren.",
+      "lessons": [
+        "gefahrstoffe-entsorgung"
+      ],
+      "evidence": "Lesson and lab interpret GHS pictograms, H/P statements and disposal routes of four school chemicals. Researching a hazardous-substance database and the safety briefing stay in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "setzen Analysemethoden und fachgemäße Arbeitstechniken (u. a. Dünnschichtchromatographie, Säure-Base- bzw. Redox-Titration) bei der selbständigen, sicherheitsgerechten Durchführung qualitativer und quantitativer naturwissenschaftlicher Untersuchungen ein.",
+      "lessons": [
+        "erkenntnisweg-messfehler",
+        "saeure-base-titration-ph",
+        "vitamin-c-redoxtitration",
+        "duennschichtchromatographie",
+        "ass-synthese-analyse"
+      ],
+      "evidence": "Titration, redox titration and thin-layer chromatography are modelled with labs and evaluated in tasks. Carrying out the analyses independently and safely is classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "stellen theoriebasiert zu chemischen Fragestellungen Hypothesen auf, planen ausgehend von diesen überwiegend selbständig naturwissenschaftliche Untersuchungen und nutzen Modelle und digitale Simulationen, um chemische Fragestellungen zu bearbeiten.",
+      "lessons": [
+        "erkenntnisweg-messfehler",
+        "modelle-darstellungen"
+      ],
+      "evidence": "Hypothesis, plan and evaluation are practised with the vitamin C example; models and simulations are used throughout. Planning and running own investigations stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beurteilen die Validität von erhobenen oder recherchierten Daten (u. a. digitale Messwerterfassung, Internetrecherche) und benennen mögliche Ursachen für Mess- und Verfahrensfehler.",
+      "lessons": [
+        "erkenntnisweg-messfehler",
+        "quellen-entscheidungen"
+      ],
+      "evidence": "Measurement-series lab separates random and systematic errors (parallax reading); lesson text and tasks judge the validity of digital and researched data.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten für die Auswertung auf, indem sie verstärkt Tabellenkalkulationsprogramme nutzen. Sie finden Trends, Strukturen und Beziehungen, um die zugrunde liegende Hypothese zu stützen bzw. zu falsifizieren.",
+      "lessons": [
+        "erkenntnisweg-messfehler",
+        "ernaehrung-bewerten"
+      ],
+      "evidence": "Tasks compute means, deviations and energy shares that a spreadsheet would compute; supporting or falsifying a hypothesis is asked. Building the spreadsheet itself is classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "verwenden verschiedene Modelle (u. a. Moleküldarstellungen und Simulationen am Computer) zur Veranschaulichung von Bindungsverhältnissen und Molekülgeometrien in komplexen organischen Molekülen (z. B. Enzyme, Wirkstoff-Moleküle) und Wechselwirkungen zwischen Wirkstoff-Molekül und Rezeptor-Molekül bzw. Substrat-Molekül und Enzym-Molekül.",
+      "lessons": [
+        "modelle-darstellungen",
+        "enzyme-hemmung",
+        "cox-hemmung"
+      ],
+      "evidence": "Lessons compare molecular representations and show substrate–enzyme and drug–enzyme interactions in drawn models (lock and key, competitive and irreversible COX inhibition).",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beschreiben charakteristische funktionelle Gruppen und Strukturelemente sowie den Bau von Molekülen, indem sie geeignete Darstellungsformen (z. B. Fischer-Projektionsformel, Haworth-Projektionsformel, analoge und digitale 3D-Darstellungen) nutzen oder interpretieren.",
+      "lessons": [
+        "modelle-darstellungen",
+        "fischer-projektion-dl",
+        "monosaccharide-ringform",
+        "schmerzmittel-ueberblick"
+      ],
+      "evidence": "Fischer and Haworth projections and structure drawings of drug molecules are drawn and read; tasks ask for functional groups and structural elements.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "überführen Sachverhalte in eine sach-, adressaten- und situationsgerechte Darstellungsform, um chemische und pharmazeutische Problemstellungen zu bearbeiten und darzustellen.",
+      "lessons": [
+        "modelle-darstellungen"
+      ],
+      "evidence": "The lesson asks which representation suits which audience and situation (table, diagram, particle picture). Producing own presentations stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "schätzen auch selbständig beschaffte analoge und digitale Quellen im Hinblick auf ihre Eignung ein und nutzen sie, um Sachverhalte zu bewerten.",
+      "lessons": [
+        "quellen-entscheidungen"
+      ],
+      "evidence": "Criteria for judging sources (author, interest, currency, evidence, agreement) are taught and applied to examples. Finding and using own sources is classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "formulieren unter Nutzung fachwissenschaftlicher Erkenntnisse der Chemie systematisch und begründet Handlungsoptionen (u. a. Lebensmittelauswahl, Verwendung von Arzneimitteln), wenden dabei Entscheidungsstrategien an und reflektieren über getroffene Entscheidungen.",
+      "lessons": [
+        "quellen-entscheidungen",
+        "ernaehrung-bewerten",
+        "antazida"
+      ],
+      "evidence": "Weighted decision matrix lab and tasks formulate and compare options for food choice and medicine use and reflect on the weighting.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 1,
+      "competence": "beschreiben und bewerten soziale, kulturelle, technologische sowie ökologische und ökonomische Einflüsse auf die Entwicklung naturwissenschaftlichen Wissens.",
+      "lessons": [
+        "quellen-entscheidungen"
+      ],
+      "evidence": "The lesson explains how society, technology, economy and environment shape scientific knowledge, with nutrition recommendations as example. The broader discussion stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "recherchieren die Zusammensetzung von Lebensmitteln, um sie nach selbstgewählten Kriterien zu kategorisieren.",
+      "lessons": [
+        "lebensmittel-inhaltsstoffe"
+      ],
+      "evidence": "The lesson sorts foods by self-chosen criteria (main nutrient, processing, energy density, additives). Researching real compositions stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "vergleichen ausgewählte Inhaltsstoffe von Nahrungsmitteln anhand des submikroskopischen Baus, um sie den Makronährstoffen (Kohlenhydrate, Fette und Proteine) und Mikronährstoffen zuzuordnen und deren Bedeutung für den menschlichen Körper zu beschreiben.",
+      "lessons": [
+        "lebensmittel-inhaltsstoffe",
+        "fette-oele",
+        "aminosaeuren-proteine",
+        "hydrophil-lipophil-vitamine"
+      ],
+      "evidence": "Macronutrients are assigned by functional groups (ester, peptide, glycosidic bonds); micronutrients with vitamin C and iron as examples of their importance.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "führen experimentelle Untersuchungen an Lebensmitteln durch, um Makronährstoffe und weitere Bestandteile nachzuweisen.",
+      "lessons": [
+        "nachweise-lebensmittel",
+        "disaccharide"
+      ],
+      "evidence": "Experiment lab reads the results of iodine, GOD, biuret and fat-spot tests; Fehling, silver mirror and Seliwanow tests are explained. The experiments themselves are classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "wählen geeignete Verfahren aus, um den Gehalt von Lebensmittelinhaltsstoffen experimentell zu bestimmen.",
+      "lessons": [
+        "saeure-base-titration-ph",
+        "vitamin-c-redoxtitration"
+      ],
+      "evidence": "Acid–base titration with pH/pOH and iodometric vitamin C titration in labs; generated tasks compute acid and ascorbic acid contents on two levels.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "wenden chromatographische Analysemethoden an und werten Chromatogramme aus, um die enthaltenen Reinstoffe in Lebensmitteln zu identifizieren.",
+      "lessons": [
+        "duennschichtchromatographie"
+      ],
+      "evidence": "Lab varies the eluent and run time; tasks compute Rf values and identify substances by co-chromatography. Running a real TLC stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "beschreiben den spezifischen Drehwinkel als Kenneigenschaft, um optisch aktive Substanzen zu charakterisieren sowie zu identifizieren.",
+      "lessons": [
+        "polarimetrie"
+      ],
+      "evidence": "Polarimeter lab and Biot tasks use the specific rotation to characterise and identify sucrose, glucose and fructose.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erkennen in Molekülen asymmetrische Kohlenstoff-Atome als Stereozentren, um Moleküle den verschiedenen Stereoisomerietypen zuzuordnen.",
+      "lessons": [
+        "chiralitaet-stereoisomere",
+        "fischer-projektion-dl"
+      ],
+      "evidence": "Stereocentres are found in lactic acid and monosaccharides; enantiomers and diastereomers are distinguished; tasks count stereoisomers.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "benennen chirale Moleküle mithilfe der Nomenklatur und ordnen ausgewählte einfache Biomoleküle dem D- oder L-Typ zu.",
+      "lessons": [
+        "fischer-projektion-dl",
+        "aminosaeuren-proteine"
+      ],
+      "evidence": "Fischer projections of glyceraldehyde, glucose and amino acids are assigned to the D or L series.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "charakterisieren ausgewählte Kohlenhydrate aufgrund des Molekülbaus als Mono-, Di- und Polysaccharide und begründen deren chemische und physiologische Eigenschaften u. a. mithilfe des Struktur-Eigenschafts-Konzepts.",
+      "lessons": [
+        "monosaccharide-ringform",
+        "disaccharide",
+        "polysaccharide-ernaehrung"
+      ],
+      "evidence": "Glucose, fructose, galactose, anomer equilibrium (mutarotation lab), glycosidic bond, reducing and non-reducing disaccharides, starch, glycogen and cellulose are explained by structure.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "bewerten die Bedeutung von Kohlenhydraten für die Ernährung.",
+      "lessons": [
+        "polysaccharide-ernaehrung"
+      ],
+      "evidence": "Energy supply from carbohydrates and the problem of free sugars are evaluated; tasks compute the energy share of free sugar.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erklären die Bedeutung von Fetten und fetten Ölen für die Ernährung mithilfe der Zusammensetzung und Struktur von Fett-Molekülen.",
+      "lessons": [
+        "fette-oele"
+      ],
+      "evidence": "Fatty-acid lab links double bonds and cis/trans to melting point; essential fatty acids, fat pattern and hardened fats are explained.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "beschreiben die allgemeine Grundstruktur von L-2-Aminocarbonsäure-Molekülen, leiten daraus den allgemeinen Aufbau von Protein-Molekülen ab und beschreiben deren Bedeutung für den menschlichen Körper.",
+      "lessons": [
+        "aminosaeuren-proteine"
+      ],
+      "evidence": "General structure of L-2-amino acids, peptide bond, essential amino acids and protein functions; peptide lab and molar-mass tasks.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "unterteilen die Bestandteile von Nahrungsmitteln in hydrophile, lipophile und amphiphile Stoffe, um z. B. die Resorption und Verweildauer von Vitaminen im Körper zu begründen und geeignete Lösemittel für die Zubereitung abzuleiten.",
+      "lessons": [
+        "hydrophil-lipophil-vitamine"
+      ],
+      "evidence": "Hydrophilic, lipophilic and amphiphilic components explain absorption and storage of vitamins and suitable preparation.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "erklären die Bedeutung der verschiedenen Verdauungssäfte aus chemischer Sicht.",
+      "lessons": [
+        "verdauungssaefte"
+      ],
+      "evidence": "Saliva, gastric juice, pancreatic juice and bile are explained chemically, including surface enlargement by denaturation and emulsification.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "beschreiben anhand einer einfachen Modellvorstellung Enzymreaktionen und deren Hemmung.",
+      "lessons": [
+        "enzyme-hemmung"
+      ],
+      "evidence": "Lock-and-key model, substrate and reaction specificity and reversible competitive and non-competitive inhibition with an enzyme-rate lab.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "begründen individuelle Unterschiede (genetisch bedingt oder erworben) bei der Verdauung und Resorption von Nahrungsbestandteilen.",
+      "lessons": [
+        "verdauung-individuell"
+      ],
+      "evidence": "Lactose intolerance (genetic or acquired), fructose malabsorption and the gut microbiome explain individual differences.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 2,
+      "competence": "vergleichen verschiedene Möglichkeiten der Lebensmittelauswahl bezüglich der chemischen Zusammensetzung der Nahrung und bewerten diese im Hinblick auf Ausgewogenheit und Nachhaltigkeit, z. B. Klimawandel. Dabei berücksichtigen sie kontroverse Vorstellungen zwischen wissenschaftlicher Erkenntnis, tradiertem Wissen und Ernährungstrends.",
+      "lessons": [
+        "ernaehrung-bewerten"
+      ],
+      "evidence": "Energy balance lab, mass and energy shares, energy density, essential components and the ecological footprint; claims of nutrition trends are checked against evidence.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.1",
+      "competence": "beschreiben die Bildung von Magensäure und erklären daran die Wirkweise von Protonenpumpen-Hemmern.",
+      "lessons": [
+        "magensaeure-ppi"
+      ],
+      "evidence": "Formation of gastric acid by the proton pump and the action of proton-pump inhibitors; gastric-acid lab and pH tasks.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.1",
+      "competence": "recherchieren und beschreiben die Wirkung und Nebenwirkungen (z. B. Völlegefühl) von Antazida unterschiedlicher Zusammensetzung und verschiedenen Wirkprinzips und bewerten die verschiedenen Behandlungsmöglichkeiten von Sodbrennen.",
+      "lessons": [
+        "antazida"
+      ],
+      "evidence": "Antacids of different composition with equations, side effects (gas, laxative, constipating) and evaluation of heartburn treatments; antacid lab and tasks. Researching products stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.1",
+      "competence": "recherchieren die Wirkung und bewerten die Einnahme von Verdauungshilfsmitteln, wie z. B. Verdauungsenzymen (z. B. Lactase, Lipasen), Entschäumern, Prä- oder Probiotika.",
+      "lessons": [
+        "verdauungshilfen"
+      ],
+      "evidence": "Lactase and lipase preparations, simethicone, prebiotics and probiotics with their principle of action and criteria for evaluation. Researching products stays in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "recherchieren u. a. im Internet die Zusammensetzung und den Konsum von Schmerzmitteln (z. B. Acetylsalicylsäure, Ibuprofen, Paracetamol) und bewerten deren Anwendung, indem sie sich über die Chemie der Wirkstoff-Moleküle informieren.",
+      "lessons": [
+        "schmerzmittel-ueberblick"
+      ],
+      "evidence": "Composition and functional groups of ASS, ibuprofen and paracetamol, risks and use are explained. Researching consumption data stays in class; the app gives no statistics.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "wenden den Mechanismus von Kondensationsreaktionen an, um die Bildung von Carbonsäureestern und -amiden zu beschreiben.",
+      "lessons": [
+        "kondensation-ester-amid"
+      ],
+      "evidence": "Mechanism of acid-catalysed ester and amide formation (nucleophilic attack at the carbonyl C) with drawings and quick checks.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "leiten aus den Strukturformeln ausgewählter Wirkstoff-Moleküle retrosynthetisch die Edukte und den Reaktionstyp ab.",
+      "lessons": [
+        "retrosynthese"
+      ],
+      "evidence": "Retrosynthesis of ASS, paracetamol and benzocaine to educts and reaction type.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "planen ein Experiment zur Extraktion von Acetylsalicylsäure aus Schmerztabletten, um deren Eigenschaften mit im Schulexperiment hergestellter Acetylsalicylsäure zu vergleichen.",
+      "lessons": [
+        "ass-synthese-analyse"
+      ],
+      "evidence": "Synthesis, extraction with ethanol and purity checks (TLC, FeCl3 test, melting point) are explained and evaluated. Planning and running the extraction is classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "werten Experimente zum qualitativen und quantitativen Nachweis von Wirkstoffen in frei verkäuflichen Schmerzmitteln aus, um deren Zusammensetzung zu vergleichen.",
+      "lessons": [
+        "ass-synthese-analyse",
+        "schmerzmittel-ueberblick"
+      ],
+      "evidence": "Titration lab and generated tasks evaluate the ASS content of tablets; TLC and melting point results are interpreted.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "beschreiben stark vereinfacht die Entstehung von Schmerzen und erläutern die Wirkung von Schmerzmittelwirkstoffen auf Cyclooxygenasen.",
+      "lessons": [
+        "cox-hemmung"
+      ],
+      "evidence": "Simplified origin of pain via prostaglandins; reversible and irreversible COX inhibition in a lab.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": 3,
+      "section": "3.2",
+      "competence": "vergleichen und beurteilen verschiedene Darreichungsformen von Arzneimitteln im Hinblick auf Wirkungseintritt und Wirkungsdauer.",
+      "lessons": [
+        "darreichungsformen"
+      ],
+      "evidence": "Blood-level lab compares effervescent, film-coated, enteric-coated and retard tablets by onset and duration of action.",
+      "status": "implemented"
+    }
+  ]
+}

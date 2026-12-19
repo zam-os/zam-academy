@@ -6,6 +6,56 @@ import type { Level, Task } from "../src/types";
 
 const RUNS = 80;
 
+const GLUE =
+	/^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|an|auf|in|im|zu|zur|zum|vom|von|mit|nach|bei|vor|über|für|am|ans|ins|beim)$/i;
+const SUBJECT = /^(ich|du|er|sie|es|wir|ihr|man|tinto|tim|lea|mia|ben|oma)$/i;
+const ARTICLE = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer)$/i;
+/** Irregular finite verbs, plus anything ending in -t, -e, -st or -en. Not nouns or adjectives of this lesson. */
+const NOT_VERB =
+	/^(kalt|laut|wort|bindewort|satz|grund|sinn|ende|stelle|gegensatz|komma|film|wasser|hund|tür|schirm|jacke|geburtstag|brezen|sonne|ferien|kino|tee|kakao|haus|hause|stark|sehr|genau|sicher|froh|müde|lustig|drinnen|weiter|morgen|trotzdem|raus|vor|an|mit|ausverkauft|schwimmen|ruhig|märchen)$/i;
+/** A bare separable verb ("hört zu") fills second position and the end at once. */
+const PARTICLE = /^(ab|an|auf|aus|ein|her|hin|mit|vor|weg|zu|zurück)$/i;
+const VERB = /(?:t|e|st|en)$|^(?:ist|sind|hat|mag|war|bin|bist|seid|wird|will|kann|muss|soll|darf|weiß|weiss)$/i;
+
+function constituents(clause: string): string[][] {
+	const words = clause
+		.replace(/[„“"”]/g, "")
+		.replace(/[^\p{L}\p{N}]+/gu, " ")
+		.trim()
+		.split(/\s+/)
+		.filter(Boolean);
+	const parts: string[][] = [];
+	for (const word of words) {
+		if (parts.length > 0 && GLUE.test(parts.at(-1)!.at(-1)!)) parts.at(-1)!.push(word);
+		else parts.push([word]);
+	}
+	return parts;
+}
+
+function clausesOf(text: string): string[] {
+	const out: string[] = [];
+	for (const sentence of text.replace(/\([^)]*\)/g, " ").split(/[.!?;:…]+/))
+		for (const piece of sentence.split(/,/))
+			for (const bit of piece.split(/\b(?:und|oder|aber|denn|weil|dass|obwohl)\b/i)) {
+				const words = bit.trim().split(/\s+/).filter(Boolean);
+				if (words.length < 2) continue;
+				out.push(words.join(" "));
+			}
+	return out;
+}
+
+/** Subject + finite verb, and nothing after it but a separable particle: second position and the end coincide. */
+function verbIsSecondAndLast(clause: string): boolean {
+	const parts = constituents(clause);
+	const head = parts[0]?.[0] ?? "";
+	const subjectLike = (parts[0]?.length === 1 && SUBJECT.test(head)) || (parts[0]?.length === 2 && ARTICLE.test(head));
+	const verb = parts[1]?.length === 1 ? parts[1][0] : "";
+	if (!subjectLike || !VERB.test(verb) || NOT_VERB.test(verb)) return false;
+	if (parts.length === 2) return true;
+	const particle = parts[2]?.length === 1 ? parts[2][0] : "";
+	return parts.length === 3 && PARTICLE.test(particle);
+}
+
 function tasks(lessonId: string, level: Level): Task[] {
 	const lesson = LESSONS.find((l) => l.id === lessonId);
 	if (!lesson) throw new Error(lessonId);
@@ -96,13 +146,40 @@ describe("Gleichwertige Antworten zählen", () => {
 	});
 	it("accepts a weil or dass sentence in front, but keeps the order of aber and denn", () => {
 		const tasks = all("saetze-verbinden", 2).filter((x) => x.key.startsWith("verbinde:"));
-		const weil = tasks.find((x) => x.accept[0] === "Tim lacht, weil der Film lustig ist.");
-		expect(checkAnswer(weil as Task, "Weil der Film lustig ist, lacht Tim.").correct).toBe(true);
-		const dass = tasks.find((x) => x.accept[0] === "Ich weiß, dass Tinto Brezen mag.");
-		expect(checkAnswer(dass as Task, "Dass Tinto Brezen mag, weiß ich.").correct).toBe(true);
-		expect(checkAnswer(dass as Task, "Dass Tinto Brezen mag weiß ich.").hint).toMatch(/Komma/);
+		const weil = tasks.find((x) => x.accept[0] === "Tim lacht laut, weil der Film lustig ist.");
+		expect(checkAnswer(weil as Task, "Weil der Film lustig ist, lacht Tim laut.").correct).toBe(true);
+		const dass = tasks.find((x) => x.accept[0] === "Ich weiß genau, dass Tinto Brezen mag.");
+		expect(checkAnswer(dass as Task, "Dass Tinto Brezen mag, weiß ich genau.").correct).toBe(true);
+		expect(checkAnswer(dass as Task, "Dass Tinto Brezen mag weiß ich genau.").hint).toMatch(/Komma/);
 		const aber = tasks.find((x) => x.accept[0] === "Mia ist müde, aber sie spielt weiter.");
 		expect(aber?.accept).toHaveLength(1);
+	});
+	it("keeps verb-second and verb-final in different places", () => {
+		// A clause of only subject + finite verb ("Es klingelt.") puts the verb
+		// in second position and at the end at once. Every clause in this lesson
+		// has another part, so the two positions can be told apart.
+		const lesson = LESSONS.find((l) => l.id === "saetze-verbinden");
+		if (!lesson || lesson.workshop.kind !== "machine") throw new Error("saetze-verbinden");
+		const texts = [
+			...lesson.paragraphs,
+			...lesson.example.lines,
+			lesson.takeaway,
+			lesson.check.wrong,
+			lesson.check.explanation,
+			lesson.quiz.answer,
+			...lesson.quiz.wrong,
+			lesson.workshop.intro,
+		];
+		const words = lesson.workshop.controls.find((c) => c.id === "wort")?.options ?? [];
+		const orders = lesson.workshop.controls.find((c) => c.id === "folge")?.options ?? [];
+		for (const wort of words)
+			for (const folge of orders) texts.push(lesson.workshop.view({ wort, folge }).display);
+		for (const level of [1, 2] as Level[])
+			for (const t of all("saetze-verbinden", level))
+				texts.push(t.prompt, t.material ?? "", t.hint, t.explanation, ...t.accept, ...(t.options ?? []));
+		expect(texts.flatMap(clausesOf).filter(verbIsSecondAndLast)).toEqual([]);
+		expect(lesson.example.lines.join("\n")).toContain("denn es regnet stark");
+		expect(lesson.example.lines.join("\n")).toContain("weil es stark regnet");
 	});
 	it("counts every noun in the 'zwei Nomen' sentences", () => {
 		// A first name is a noun too; the sentences hold exactly the two asked for.

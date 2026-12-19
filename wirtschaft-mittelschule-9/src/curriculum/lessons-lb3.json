@@ -1,0 +1,664 @@
+[
+  {
+    "id": "bo-berufswahlportfolio",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 3 · R9 & M9",
+    "title": "Den Berufswahlprozess dokumentieren und überprüfen",
+    "intro": "Deine Berufsentscheidung soll auf einem Prozess beruhen, den du selbst dokumentiert und überprüft hast. Dein Berufswahlportfolio ist dafür das Werkzeug.",
+    "paragraphs": [
+      "In einem Berufswahlportfolio (Ordner oder digitale Mappe) sammelst du alles, was zu deiner Berufswahl gehört: Interessen und Stärken, Ergebnisse von Tests wie Check-U, Berichte und Bescheinigungen aus Praktika, Notizen aus der Berufsberatung, Steckbriefe von Berufen, Bewerbungsunterlagen sowie Termine und Fristen. Dokumentieren heißt, regelmäßig und mit Datum festzuhalten, was du getan und herausgefunden hast. Überprüfen heißt, in Abständen zurückzublicken: Passt mein Berufswunsch noch zu meinen Erfahrungen? Welche Schritte fehlen noch? Die Dokumentation aus der 7. und 8. Klasse führst du dabei weiter.",
+      "Beispiel: Nils hatte in der 8. Klasse den Wunsch Kfz-Mechatroniker. Sein Portfolio zeigt: Check-U ergab hohe Werte bei Technik, das Praktikum in der Werkstatt hat ihm gefallen, aber in der Rückmeldung steht, dass er beim Fehlerdiagnose-Programm Mühe hatte. Bei der Überprüfung im Oktober der 9. Klasse ergänzt Nils deshalb einen Termin bei der Berufsberatung und ein zweites Praktikum als Land- und Baumaschinenmechatroniker. Ohne Portfolio hätte er nur ein Bauchgefühl, mit Portfolio hat er Belege für seine Entscheidung."
+    ],
+    "takeaway": "Ein Berufswahlportfolio hält Interessen, Tests, Praktika, Beratung und Fristen mit Datum fest; in regelmäßigen Abständen prüfst du daran, ob dein Berufswunsch noch zu deinen Erfahrungen passt.",
+    "sourceIds": ["lpr", "lpm", "checku", "meinberuf"],
+    "quiz": {
+      "question": "Wozu dient die regelmäßige Überprüfung des Berufswahlportfolios?",
+      "answer": "Um festzustellen, ob der Berufswunsch noch zu den gesammelten Erfahrungen passt und welche Schritte fehlen.",
+      "wrong": [
+        "Um die Mappe möglichst dick zu machen, damit Betriebe beeindruckt sind.",
+        "Um alte Unterlagen auszusortieren, damit nur der aktuelle Wunsch zu sehen ist."
+      ],
+      "explanation": "Das Portfolio ist ein Arbeitsinstrument. Beim Überprüfen vergleichst du Wunsch und Belege und planst die nächsten Schritte; auch Erfahrungen, die gegen einen Beruf sprechen, sind wertvoll."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wohin im Portfolio?",
+      "instruction": "Ordne jedes Dokument dem passenden Teil des Berufswahlportfolios zu.",
+      "categories": ["Ich über mich", "Berufe erkunden", "Bewerbung und Planung"],
+      "entries": [
+        { "text": "Ergebnis des Check-U-Tests zu Fähigkeiten und Interessen", "target": 0, "feedback": "Testergebnisse beschreiben dich selbst." },
+        { "text": "Praktikumsbericht aus der Bäckerei", "target": 1, "feedback": "Ein Praktikum erkundet einen Beruf." },
+        { "text": "Lebenslauf und Musteranschreiben", "target": 2, "feedback": "Bewerbungsunterlagen gehören zur Bewerbung." },
+        { "text": "Notizen aus dem Gespräch mit der Berufsberaterin", "target": 1, "feedback": "Beratung liefert Informationen über Berufe und Wege." },
+        { "text": "Liste mit Bewerbungsfristen der Wunschbetriebe", "target": 2, "feedback": "Termine und Fristen dienen der Planung." },
+        { "text": "Selbsteinschätzung deiner Stärken mit Rückmeldung einer Freundin", "target": 0, "feedback": "Selbst- und Fremdeinschätzung beschreiben dich." }
+      ],
+      "conclusion": "Ein gut geordnetes Portfolio zeigt dir auf einen Blick, wo du stehst und was als Nächstes kommt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle eine Checkliste mit sechs Einträgen, die in deinem Berufswahlportfolio am Ende der 9. Klasse vorhanden sein sollten, und markiere, welche du schon hast.",
+        "hints": [
+          "Denke an Selbsteinschätzung, Tests, Praktika, Beratung, Bewerbung, Fristen.",
+          "Zu jedem Eintrag gehört ein Datum."
+        ],
+        "model": "1. Interessen und Stärken mit Datum (vorhanden). 2. Ergebnis von Check-U (vorhanden). 3. Praktikumsberichte und Bescheinigungen aus Klasse 8 und 9 (vorhanden). 4. Notizen aus der Berufsberatung (fehlt, Termin vereinbaren). 5. Lebenslauf und Anschreiben (in Arbeit). 6. Liste mit Fristen der Wunschbetriebe (fehlt). Damit sehe ich, dass Beratung und Fristen als Nächstes dran sind.",
+        "criteria": [
+          "Deine Liste deckt die wichtigen Bereiche ab.",
+          "Du kennzeichnest, was vorhanden ist und was fehlt.",
+          "Du leitest nächste Schritte ab."
+        ]
+      },
+      "2": {
+        "prompt": "Überprüfe einen Berufswunsch anhand deines Portfolios: Welche Belege sprechen dafür, welche dagegen, und was folgt daraus für die nächsten zwei Monate?",
+        "hints": [
+          "Belege sind Tests, Praktikumserfahrungen, Rückmeldungen und Beratung.",
+          "Plane konkrete Schritte mit Termin."
+        ],
+        "model": "Berufswunsch: Kaufmann im Einzelhandel. Dafür spricht: Check-U zeigt gute Werte bei Kommunikation, im Praktikum im Sportgeschäft habe ich gern beraten, die Rückmeldung lobt meine Freundlichkeit. Dagegen spricht: Ich arbeite ungern samstags, das ist im Handel üblich. Nächste Schritte: Im Dezember spreche ich mit der Berufsberatung über Kaufmann für Büromanagement als Alternative, im Januar mache ich ein zweites Praktikum im Büro und vergleiche dann beide Berufe.",
+        "criteria": [
+          "Du nennst Belege für und gegen den Wunsch.",
+          "Du beziehst dich auf konkrete Portfolio-Inhalte.",
+          "Du planst Schritte mit Zeitangabe."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-berufsspezifische-taetigkeiten",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 3 · R9 & M9",
+    "title": "Anforderungsprofile mit dem eigenen Profil vergleichen",
+    "intro": "Jeder Beruf stellt bestimmte Anforderungen. Wenn du sie mit deinem eigenen Profil vergleichst, siehst du, welcher Beruf gut passt und wo du noch etwas lernen müsstest.",
+    "paragraphs": [
+      "Ein Anforderungsprofil beschreibt, was ein Beruf verlangt: fachliche Fähigkeiten (etwa handwerkliches Geschick, Rechnen), persönliche Eigenschaften (Sorgfalt, Belastbarkeit) und soziale Fähigkeiten (Kommunikation, Teamarbeit). Die Bundesagentur für Arbeit beschreibt im BERUFENET für jeden Ausbildungsberuf die typischen Tätigkeiten und Anforderungen. Dein persönliches Profil entsteht aus Selbsteinschätzung, Fremdeinschätzung, Tests und Praktikumserfahrungen. Für den Vergleich bewertest du dieselben Merkmale auf derselben Skala, z. B. von 1 bis 6, und schaust, wie groß die Abweichungen sind.",
+      "Beispiel im Lernmodell mit vier Merkmalen (Technik, Kommunikation, Sorgfalt, Rechnen): Ein Elektroniker für Energie- und Gebäudetechnik braucht 6, 3, 5, 5. Ayşe schätzt sich auf 5, 2, 5, 5 ein. Die Abweichungen sind 1, 1, 0 und 0, zusammen 2 Punkte. Bei höchstens 20 möglichen Punkten Abstand ergibt das 100 % − 2 : 20 · 100 % = 90 % Passung. Zur Medizinischen Fachangestellten (2, 6, 6, 3) beträgt der Abstand 10 Punkte, also nur 50 %. Das Modell ersetzt kein Gespräch, zeigt aber, wo du nachfragen oder üben solltest."
+    ],
+    "takeaway": "Vergleiche das Anforderungsprofil eines Berufs Merkmal für Merkmal mit deinem eigenen Profil auf derselben Skala; kleine Abstände zeigen eine gute Passung, große zeigen Lern- oder Klärungsbedarf.",
+    "sourceIds": ["lpr", "lpm", "berufenet", "checku"],
+    "quiz": {
+      "question": "Wo findest du verlässliche Anforderungsprofile für Ausbildungsberufe?",
+      "answer": "Im BERUFENET der Bundesagentur für Arbeit.",
+      "wrong": [
+        "In Erfahrungsberichten auf Social Media.",
+        "Nur in der Stellenanzeige eines einzelnen Betriebs."
+      ],
+      "explanation": "BERUFENET beschreibt alle anerkannten Ausbildungsberufe mit Tätigkeiten und Anforderungen. Stellenanzeigen und Erfahrungsberichte ergänzen das, zeigen aber nur einen Ausschnitt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Art von Anforderung?",
+      "instruction": "Ordne jede Anforderung aus einem Berufsprofil richtig zu.",
+      "categories": ["Fachliche Fähigkeit", "Persönliche Eigenschaft", "Soziale Fähigkeit"],
+      "entries": [
+        { "text": "Schaltpläne lesen können", "target": 0, "feedback": "Fachwissen, das man lernen kann." },
+        { "text": "Sorgfalt beim Abrechnen von Patientendaten", "target": 1, "feedback": "Eine Arbeitshaltung der Person." },
+        { "text": "Kundinnen freundlich beraten", "target": 2, "feedback": "Umgang mit Menschen ist eine soziale Fähigkeit." },
+        { "text": "Kopfrechnen beim Kassieren", "target": 0, "feedback": "Rechnen ist eine fachliche Fähigkeit." },
+        { "text": "Belastbarkeit bei Zeitdruck", "target": 1, "feedback": "Wie du mit Druck umgehst, ist eine persönliche Eigenschaft." },
+        { "text": "Im Team auf der Baustelle Absprachen treffen", "target": 2, "feedback": "Teamarbeit ist eine soziale Fähigkeit." }
+      ],
+      "conclusion": "Fachliche Fähigkeiten lernst du in der Ausbildung dazu; persönliche und soziale Eigenschaften solltest du schon mitbringen oder gezielt üben."
+    },
+    "lab": "profileMatch",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Beruf verlangt die Werte 4, 3, 5, 3 (Technik, Kommunikation, Sorgfalt, Rechnen). Dein Profil ist 5, 2, 4, 3. Berechne den Abstand und die Passung im Lernmodell (höchstens 20 Punkte Abstand).",
+        "hints": [
+          "Abstand = Summe der Beträge der Abweichungen.",
+          "Passung = 100 % − Abstand : 20 · 100 %."
+        ],
+        "model": "Abweichungen: |4 − 5| = 1, |3 − 2| = 1, |5 − 4| = 1, |3 − 3| = 0. Abstand 3 Punkte. Passung 100 % − 3 : 20 · 100 % = 100 % − 15 % = 85 %.",
+        "criteria": [
+          "Du bildest alle vier Abweichungen als positive Zahlen.",
+          "Du addierst sie zum Abstand.",
+          "Du rechnest die Passung richtig um."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche das Anforderungsprofil deines Wunschberufs mit deinem persönlichen Profil. Nenne zwei Stärken, die passen, eine Lücke und einen Plan, wie du die Lücke bis zum Ausbildungsbeginn verkleinerst.",
+        "hints": [
+          "Nutze BERUFENET und dein Portfolio.",
+          "Ein Plan nennt, was du tust und bis wann."
+        ],
+        "model": "Wunschberuf Medizinische Fachangestellte: Gefordert sind Kontaktfreude, Sorgfalt, Belastbarkeit und Rechnen bei der Abrechnung. Passende Stärken: Ich gehe gern auf Menschen zu, und im Praktikum wurde meine Sorgfalt gelobt. Lücke: Bei Zeitdruck werde ich hektisch. Plan: Ich übernehme bis zum Sommer im Verein die Kasse bei Turnieren, um ruhig unter Druck zu arbeiten, und bespreche meine Fortschritte mit meiner Trainerin.",
+        "criteria": [
+          "Du nennst konkrete Anforderungen des Berufs.",
+          "Du vergleichst sie ehrlich mit deinem Profil.",
+          "Dein Plan zur Lücke ist konkret."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-aus-weiter-fortbildung",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 3 · R9 & M9",
+    "title": "Ausbildung, Weiterbildung und Fortbildung",
+    "intro": "Mit der Ausbildung beginnt dein Berufsweg, er endet aber nicht dort. Weiterbildung und Fortbildung eröffnen dir später neue Aufgaben, höhere Abschlüsse und mehr Einkommen.",
+    "paragraphs": [
+      "Die Berufsausbildung findet meist dual statt, also im Betrieb und in der Berufsschule, und dauert zwei bis dreieinhalb Jahre; einige Berufe wie Physiotherapeut oder Erzieherin werden schulisch ausgebildet. Danach kommt die Weiterbildung: Kurse und Schulungen, mit denen du auf dem neuesten Stand bleibst (Anpassungsfortbildung). Die Aufstiegsfortbildung führt zu höheren Abschlüssen wie Meister oder Fachwirt (§ 1 Abs. 4 Nr. 2 BBiG); der staatlich geprüfte Techniker ist ein vergleichbarer Abschluss an einer Fachschule nach Landesrecht. Eine Umschulung befähigt zu einem anderen Beruf (§ 1 Abs. 5 BBiG). Solche Aufstiegsfortbildungen werden mit dem Aufstiegs-BAföG gefördert, und mit einem Meister kannst du auch ohne Abitur studieren.",
+      "Beispiel eines Berufswegs: Laura macht nach dem qualifizierenden Abschluss der Mittelschule eine dreijährige Ausbildung zur Elektronikerin. Im Betrieb besucht sie Schulungen zu Wärmepumpen und Photovoltaik (Weiterbildung). Mit 23 Jahren beginnt sie die Meisterschule in Teilzeit; das Aufstiegs-BAföG übernimmt einen Teil der Lehrgangskosten. Als Meisterin darf sie Lehrlinge ausbilden und einen eigenen Betrieb führen. Ihr Bruder wechselt nach einer Verletzung vom Dachdecker zum Kaufmann für Büromanagement: Das ist eine Umschulung."
+    ],
+    "takeaway": "Nach der Ausbildung hältst du dich mit Weiterbildung auf dem Laufenden; eine Aufstiegsfortbildung wie Meister, Techniker oder Fachwirt führt zu einem höheren Abschluss, eine Umschulung in einen anderen Beruf.",
+    "sourceIds": ["lpr", "lpm", "bbig1", "aufstieg", "baausbildung"],
+    "quiz": {
+      "question": "Ein Industriemechaniker legt nach einigen Berufsjahren die Prüfung zum Industriemeister ab. Was ist das?",
+      "answer": "Eine berufliche Fortbildung (Aufstiegsfortbildung).",
+      "wrong": [
+        "Eine Umschulung in einen anderen Beruf.",
+        "Eine zweite Erstausbildung."
+      ],
+      "explanation": "Er bleibt in seinem Berufsfeld und erwirbt einen höheren Abschluss; das ist eine Aufstiegsfortbildung nach § 1 Abs. 4 Nr. 2 BBiG. Eine Umschulung würde zu einem anderen Beruf führen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Bildungsweg?",
+      "instruction": "Ordne jeden Fall dem passenden Bildungsweg zu.",
+      "categories": ["Ausbildung", "Weiterbildung", "Fortbildung", "Umschulung"],
+      "entries": [
+        { "text": "Sophie lernt drei Jahre im Betrieb und in der Berufsschule Kauffrau im Einzelhandel.", "target": 0, "feedback": "Der erste Berufsabschluss ist die Ausbildung." },
+        { "text": "Ein Bäcker besucht einen Tageskurs zu neuen Hygienevorschriften.", "target": 1, "feedback": "Auf dem Laufenden bleiben ist Weiterbildung." },
+        { "text": "Eine Kauffrau wird Handelsfachwirtin.", "target": 2, "feedback": "Ein höherer Abschluss ist eine Aufstiegsfortbildung." },
+        { "text": "Ein Maurer mit Rückenleiden lernt den Beruf des Bauzeichners.", "target": 3, "feedback": "Wechsel in einen anderen Beruf: Umschulung." },
+        { "text": "Eine Mechatronikerin legt die Prüfung zur staatlich geprüften Technikerin ab.", "target": 2, "feedback": "Der staatlich geprüfte Techniker ist ein Aufstiegsabschluss an der Fachschule." },
+        { "text": "Ein Lagerist macht den Staplerschein.", "target": 1, "feedback": "Eine zusätzliche Qualifikation im selben Beruf ist Weiterbildung." }
+      ],
+      "conclusion": "Dein Abschluss der Mittelschule ist kein Endpunkt: Über Ausbildung und Fortbildung kommst du bis zum Meister und sogar zum Studium."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne einen möglichen Berufsweg für einen Ausbildungsberuf deiner Wahl mit den Stationen Ausbildung, Weiterbildung und Fortbildung. Nenne zu jeder Station ein Beispiel.",
+        "hints": [
+          "Beginne mit dem Abschluss der Mittelschule.",
+          "Typische Fortbildungen sind Meister, Techniker, Fachwirt."
+        ],
+        "model": "Abschluss der Mittelschule → Ausbildung zum Koch (3 Jahre, dual) → Weiterbildung: Kurs zu veganer Küche und Allergenkennzeichnung → Fortbildung: Küchenmeister vor der IHK, gefördert mit Aufstiegs-BAföG → Leitung einer Hotelküche.",
+        "criteria": [
+          "Dein Weg enthält alle drei Stationen.",
+          "Die Beispiele passen zur jeweiligen Station.",
+          "Die Reihenfolge ist sinnvoll."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Freund meint: „Mit dem Mittelschulabschluss ist nach der Ausbildung Schluss, studieren kann man sowieso nicht.“ Widerlege die Aussage mit den Möglichkeiten der Fort- und Weiterbildung.",
+        "hints": [
+          "Welche Abschlüsse kannst du nach der Ausbildung erreichen?",
+          "Was ermöglicht ein Meisterabschluss?"
+        ],
+        "model": "Die Aussage stimmt nicht. Nach der Ausbildung kann man sich weiterbilden und Fortbildungen wie Meister, Techniker oder Fachwirt machen. Diese Abschlüsse stehen im Deutschen Qualifikationsrahmen auf derselben Stufe wie ein Bachelor, und mit einem Meister darf man in Bayern auch ohne Abitur studieren. Zusätzlich fördert der Staat Fortbildungen mit dem Aufstiegs-BAföG. Der Weg dauert länger, aber er steht offen.",
+        "criteria": [
+          "Du nennst Fortbildungsabschlüsse.",
+          "Du erklärst den Zugang zum Studium.",
+          "Du nennst eine Förderung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-berufsentscheidung",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 3 · R9 & M9",
+    "title": "Eine begründete Berufsentscheidung treffen",
+    "intro": "Am Ende der 9. Klasse triffst du auf der Grundlage deines dokumentierten Berufswahlprozesses eine begründete Berufsentscheidung, am besten mit einem Plan B.",
+    "paragraphs": [
+      "Eine begründete Entscheidung entsteht in Schritten: Du legst Kriterien fest, die dir wichtig sind (etwa Interesse, Passung zu deinen Fähigkeiten, Ausbildungsplätze in der Nähe, Verdienst, Zukunftsaussichten), gewichtest sie, bewertest jeden Beruf mit Punkten und berechnest den Nutzwert als Summe aus Punkte mal Gewicht. Die Belege dafür stammen aus deinem Portfolio. Das Ergebnis ist kein Automatismus: Wenn dein Bauchgefühl stark widerspricht, prüfst du, welches Kriterium du vergessen hast. Zu einer guten Entscheidung gehört ein Plan B, falls du im Wunschberuf keinen Platz findest.",
+      "Beispiel: Can vergleicht Fachkraft für Lagerlogistik und Industriemechaniker. Gewichte: Interesse 40 %, Passung 30 %, Plätze in der Nähe 20 %, Verdienst 10 %. Lagerlogistik: 3, 4, 5, 3 Punkte, Nutzwert 3 · 0,4 + 4 · 0,3 + 5 · 0,2 + 3 · 0,1 = 3,7. Industriemechaniker: 5, 4, 3, 4 Punkte, Nutzwert 2 + 1,2 + 0,6 + 0,4 = 4,2. Can entscheidet sich für den Industriemechaniker und bewirbt sich bei fünf Betrieben; Plan B ist die Lagerlogistik, bei der es in seiner Region mehr freie Plätze gibt."
+    ],
+    "takeaway": "Für eine begründete Berufsentscheidung gewichtest du deine Kriterien, bewertest die Berufe mit Belegen aus dem Portfolio, berechnest den Nutzwert und legst einen Plan B fest.",
+    "sourceIds": ["lpr", "lpm", "meinberuf", "jobsuche"],
+    "quiz": {
+      "question": "Warum gehört zu einer Berufsentscheidung ein Plan B?",
+      "answer": "Weil du im Wunschberuf vielleicht keinen Ausbildungsplatz findest und dann eine durchdachte Alternative brauchst.",
+      "wrong": [
+        "Weil man sich nie auf einen Beruf festlegen sollte.",
+        "Weil Betriebe nur Bewerbungen für zwei Berufe annehmen."
+      ],
+      "explanation": "Die Zahl der Plätze ist begrenzt. Wer vorher eine zweitbeste Lösung überlegt und vorbereitet hat, verliert nach einer Absage keine Zeit und muss nicht überstürzt entscheiden."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte zur Berufsentscheidung",
+      "instruction": "Bringe Cans Schritte in die richtige Reihenfolge.",
+      "categories": ["1 · Kriterien", "2 · Gewichten", "3 · Bewerten", "4 · Berechnen", "5 · Plan B"],
+      "entries": [
+        { "text": "Can schreibt auf, was ihm wichtig ist: Interesse, Passung, Plätze, Verdienst.", "target": 0, "feedback": "Am Anfang stehen die Kriterien." },
+        { "text": "Er verteilt 100 % auf die Kriterien, Interesse bekommt 40 %.", "target": 1, "feedback": "Gewichten zeigt, was ihm am wichtigsten ist." },
+        { "text": "Mit Praktikumsbericht und Check-U vergibt er Punkte für beide Berufe.", "target": 2, "feedback": "Bewerten mit Belegen aus dem Portfolio." },
+        { "text": "Er rechnet Punkte mal Gewicht zusammen: 4,2 gegen 3,7.", "target": 3, "feedback": "Der Nutzwert fasst alles zusammen." },
+        { "text": "Er legt fest, dass er sich bis März zusätzlich für Lagerlogistik bewirbt, falls keine Zusage kommt.", "target": 4, "feedback": "Ein Plan B mit Termin sichert die Entscheidung ab." }
+      ],
+      "conclusion": "Die Reihenfolge verhindert, dass du die Kriterien nachträglich so wählst, dass dein Lieblingsberuf gewinnt."
+    },
+    "practice": "careerDecision",
+    "tasks": {
+      "1": {
+        "prompt": "Berechne den Nutzwert für zwei Berufe. Gewichte: Interesse 50 %, Passung 30 %, Plätze 20 %. Beruf A: 4, 5, 2 Punkte. Beruf B: 5, 3, 4 Punkte. Welcher Beruf liegt vorn?",
+        "hints": [
+          "Punkte mal Gewicht als Dezimalzahl.",
+          "Die drei Teilwerte addieren."
+        ],
+        "model": "A: 4 · 0,5 + 5 · 0,3 + 2 · 0,2 = 2 + 1,5 + 0,4 = 3,9. B: 5 · 0,5 + 3 · 0,3 + 4 · 0,2 = 2,5 + 0,9 + 0,8 = 4,2. Beruf B liegt vorn.",
+        "criteria": [
+          "Du rechnest die Gewichte als Dezimalzahlen.",
+          "Du berechnest beide Nutzwerte richtig.",
+          "Du benennst den vorderen Beruf."
+        ]
+      },
+      "2": {
+        "prompt": "Triff eine begründete Berufsentscheidung für dich: Nenne zwei Berufe, deine gewichteten Kriterien, das Ergebnis und deinen Plan B. Begründe, warum du dem Ergebnis folgst oder davon abweichst.",
+        "hints": [
+          "Nutze Belege aus deinem Portfolio.",
+          "Ein Plan B braucht einen Zeitpunkt, ab dem er greift."
+        ],
+        "model": "Berufe: Zahnmedizinische Fachangestellte und Kauffrau für Büromanagement. Kriterien: Interesse 40 %, Passung 30 %, Plätze in der Nähe 20 %, Arbeitszeiten 10 %. ZFA kommt auf 4,3, Büromanagement auf 3,8, weil mir der Umgang mit Patienten im Praktikum viel Freude gemacht hat. Ich folge dem Ergebnis, denn es passt zu meinen Erfahrungen. Plan B: Wenn ich bis Ende März keine Zusage habe, bewerbe ich mich zusätzlich im Büromanagement und nutze die Lehrstellenbörsen der Kammern.",
+        "criteria": [
+          "Du nennst gewichtete Kriterien und ein Ergebnis.",
+          "Du begründest die Entscheidung mit Belegen.",
+          "Dein Plan B hat einen Zeitpunkt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-lebensplan-startposition",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Lebensplanentwurf und persönliche Startposition",
+    "intro": "Dein Beruf beeinflusst, wo und wie du lebst, wie viel Zeit du für Familie und Freizeit hast und wie viel Geld dir zur Verfügung steht. Deshalb gehört er in einen Lebensplanentwurf.",
+    "paragraphs": [
+      "Ein Lebensplanentwurf ist eine Vorstellung davon, wie dein Leben in zehn oder fünfzehn Jahren aussehen soll: Wohnort, Familie, Freizeit, Einkommen, Arbeitszeiten. Dazu gehört nicht nur Erwerbsarbeit, für die du bezahlt wirst, sondern auch Nichterwerbsarbeit wie Haushalt, Kinderbetreuung, Pflege von Angehörigen oder Ehrenamt; beides braucht Zeit. Dein Berufswunsch sollte dazu passen; wer abends Zeit für den Verein will, prüft Berufe mit Schichtarbeit genau. Deine persönliche Startposition beschreibt, womit du startest: Noten und angestrebter Abschluss, Stärken, Gesundheit, Mobilität (Führerschein, Busverbindung), Unterstützung durch die Familie, Sprachkenntnisse. Mögliche Hindernisse können persönliche Gründe haben, aber auch von außen kommen, etwa wenige Plätze in der Region oder Rollenbilder wie „das ist ein Männerberuf“.",
+      "Beispiel: Mira möchte später in ihrer Heimatregion leben, eine Familie gründen und Teilzeit arbeiten können. Ihr Wunschberuf ist Mediengestalterin, die Plätze dafür liegen aber vor allem in München. Ihre Startposition: mittlerer Schulabschluss in Sicht, gute Noten in Deutsch und Kunst, kein Führerschein. Als Hindernisse erkennt sie die Entfernung und die wenigen Plätze. Sie vergleicht mit dem Beruf Kauffrau für Marketingkommunikation, der in ihrer Region angeboten wird und Teilzeit später eher ermöglicht, und entscheidet sich, beide Wege zu verfolgen."
+    ],
+    "takeaway": "Ein Lebensplanentwurf beschreibt, wie du später leben willst; dein Berufswunsch sollte dazu passen, und deine Startposition zeigt, welche Hindernisse du angehen musst.",
+    "sourceIds": ["lpm", "meinberuf", "berufenet"],
+    "quiz": {
+      "question": "Was gehört zur persönlichen Startposition in den Beruf?",
+      "answer": "Abschluss und Noten, Stärken, Gesundheit, Mobilität und Unterstützung durch die Familie.",
+      "wrong": [
+        "Nur das Zeugnis der 9. Klasse.",
+        "Das spätere Gehalt im Wunschberuf."
+      ],
+      "explanation": "Die Startposition umfasst alles, was du mitbringst und was dich einschränken kann. Das Gehalt ist ein Kriterium für die Entscheidung, aber kein Teil deiner Ausgangslage."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hindernisse einordnen",
+      "instruction": "Entscheide, ob du das Hindernis selbst gut beeinflussen kannst oder ob es vor allem von außen kommt.",
+      "categories": ["Selbst beeinflussbar", "Vor allem von außen"],
+      "entries": [
+        { "text": "Die Mathenote reicht für den Wunschberuf knapp nicht.", "target": 0, "feedback": "Mit Übung und Nachhilfe kannst du die Note verbessern." },
+        { "text": "In der Region gibt es nur zwei Ausbildungsbetriebe für den Beruf.", "target": 1, "feedback": "Das Angebot kannst du kaum ändern, aber du kannst mobil werden." },
+        { "text": "Du kommst morgens nicht pünktlich zum Bus.", "target": 0, "feedback": "Pünktlichkeit ist eine Frage der eigenen Organisation." },
+        { "text": "Jemand sagt, Mädchen passten nicht in einen technischen Beruf.", "target": 1, "feedback": "Ein Rollenbild von außen, von dem du dich nicht abhalten lassen musst." },
+        { "text": "Du warst noch bei keiner Berufsberatung.", "target": 0, "feedback": "Einen Termin kannst du selbst vereinbaren." },
+        { "text": "Eine Allergie schließt die Arbeit mit Mehl aus.", "target": 1, "feedback": "Gesundheitliche Gründe kannst du nicht wegüben; dann suchst du einen anderen Beruf im Berufsfeld." }
+      ],
+      "conclusion": "Was du beeinflussen kannst, packst du an; bei äußeren Hindernissen suchst du Wege darum herum, etwa durch Mobilität oder einen verwandten Beruf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe deine persönliche Startposition in fünf Punkten und nenne zu einem Hindernis einen konkreten Schritt, mit dem du es angehst.",
+        "hints": [
+          "Abschluss, Stärken, Gesundheit, Mobilität, Unterstützung.",
+          "Ein Schritt ist konkret, wenn er ein Datum oder eine Person nennt."
+        ],
+        "model": "1. Ich strebe den mittleren Schulabschluss an, meine Noten in Mathe und Physik sind gut. 2. Stärken: handwerkliches Geschick, Ausdauer. 3. Gesundheit: keine Einschränkungen. 4. Mobilität: kein Führerschein, nächster Bahnhof 3 km entfernt. 5. Meine Eltern unterstützen mich bei Bewerbungen. Hindernis Mobilität: Ich prüfe bis Ende des Monats Busverbindungen zu drei Betrieben und frage nach einem Zuschuss für ein E‑Bike.",
+        "criteria": [
+          "Du beschreibst alle fünf Bereiche.",
+          "Du benennst ein Hindernis ehrlich.",
+          "Dein Schritt ist konkret."
+        ]
+      },
+      "2": {
+        "prompt": "Schreibe deinen Lebensplanentwurf für die Zeit in zehn Jahren und prüfe, ob dein Berufswunsch dazu passt. Wo gibt es Spannungen, und wie gehst du damit um?",
+        "hints": [
+          "Denke an Wohnort, Familie, Freizeit, Einkommen, Arbeitszeiten.",
+          "Spannungen zeigen sich oft bei Arbeitszeiten und Wohnort."
+        ],
+        "model": "In zehn Jahren möchte ich in der Nähe meiner Familie wohnen, eine eigene Wohnung haben, im Fußballverein trainieren und genug verdienen, um ein Auto zu finanzieren. Mein Berufswunsch ist Koch. Spannungen: Köche arbeiten oft abends und am Wochenende, das passt schlecht zum Training. Ich gehe damit um, indem ich mich auch bei Kantinen und Betriebsrestaurants bewerbe, die tagsüber arbeiten, und später eine Fortbildung zum Küchenmeister plane, die mehr Einkommen bringt.",
+        "criteria": [
+          "Dein Entwurf nennt mehrere Lebensbereiche.",
+          "Du prüfst den Berufswunsch am Entwurf.",
+          "Du zeigst einen Umgang mit Spannungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-betriebspraktikum-reflexion",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Betriebspraktikum: erproben, festhalten, reflektieren",
+    "intro": "Im mindestens einwöchigen Betriebspraktikum der 9. Klasse erprobst du unter Anleitung weitere berufliche Tätigkeiten. Wertvoll wird es erst, wenn du deine Erfahrungen festhältst und auswertest.",
+    "paragraphs": [
+      "Um den Praktikumsplatz bewirbst du dich früh, denn beliebte Betriebe vergeben ihre Plätze Monate im Voraus: Du rufst an oder schreibst eine kurze E-Mail, sagst, wann und warum du das Praktikum machen willst, und legst einen Lebenslauf bei. Vor dem Praktikum legst du Ziele fest: Welche Tätigkeiten möchtest du ausprobieren, welche Fragen zum Beruf willst du klären? Während des Praktikums hältst du täglich fest, was du getan, beobachtet und gelernt hast, z. B. in einem Tagesprotokoll mit Uhrzeiten, Tätigkeiten und Eindrücken, mit Fotos (nur mit Erlaubnis des Betriebs) oder in kurzen Sprachnotizen. Nach dem Praktikum reflektierst du: Was hat dir gefallen, was nicht? Was sagt die Rückmeldung des Betriebs? Bestätigt sich dein Berufswunsch oder ändert er sich? Darüber berichtest du in selbst gewählter Form, etwa als Präsentation, Plakat oder Videotagebuch.",
+      "Beispiel: Elif macht eine Woche Praktikum in einer Apotheke. Ziel: herausfinden, ob ihr Kundenkontakt und genaues Arbeiten liegen. Im Protokoll notiert sie am Dienstag: „Rezepte sortiert, Ware eingeräumt, beim Mischen einer Salbe zugesehen, eine Kundin zur Kasse begleitet.“ Am Freitag bewertet die Betreuerin ihre Sorgfalt mit sehr gut, ihre Zurückhaltung im Kundengespräch als ausbaufähig. Elif zieht daraus: Pharmazeutisch-kaufmännische Angestellte passt zu ihr; sie will im Gespräch selbstbewusster werden. Ihren Bericht hält sie als Plakat mit Tagesbildern."
+    ],
+    "takeaway": "Ein Praktikum bringt dich weiter, wenn du vorher Ziele setzt, währenddessen täglich festhältst, was du tust und beobachtest, und hinterher deinen Berufswunsch mit der Rückmeldung des Betriebs abgleichst.",
+    "sourceIds": ["lpm", "meinberuf"],
+    "quiz": {
+      "question": "Wozu dient ein tägliches Praktikumsprotokoll?",
+      "answer": "Damit du später deine Erfahrungen genau auswerten und darüber berichten kannst.",
+      "wrong": [
+        "Damit der Betrieb deine Arbeitszeit abrechnen kann.",
+        "Damit du am Ende eine Note für das Praktikum bekommst."
+      ],
+      "explanation": "Erinnerungen verblassen schnell. Ein Protokoll hält Tätigkeiten und Eindrücke fest, sodass du deinen Berufswunsch auf Belege statt auf ein vages Gefühl stützen kannst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vorher, währenddessen oder danach?",
+      "instruction": "Ordne jeden Schritt der passenden Phase des Betriebspraktikums zu.",
+      "categories": ["Vor dem Praktikum", "Während des Praktikums", "Nach dem Praktikum"],
+      "entries": [
+        { "text": "Drei Fragen zum Beruf aufschreiben, die du klären willst.", "target": 0, "feedback": "Ziele und Fragen legst du vorher fest." },
+        { "text": "Jeden Abend Tätigkeiten und Eindrücke ins Protokoll schreiben.", "target": 1, "feedback": "Festhalten geschieht täglich während des Praktikums." },
+        { "text": "Deinen Berufswunsch mit der Rückmeldung des Betriebs vergleichen.", "target": 2, "feedback": "Reflexion folgt nach dem Praktikum." },
+        { "text": "Fragen, ob du Fotos vom Arbeitsplatz machen darfst.", "target": 1, "feedback": "Das klärst du vor Ort, bevor du fotografierst." },
+        { "text": "Eine Präsentation für die Klasse gestalten.", "target": 2, "feedback": "Der Bericht in selbst gewählter Form kommt danach." },
+        { "text": "Anfahrtsweg und Arbeitsbeginn klären.", "target": 0, "feedback": "Organisatorisches gehört zur Vorbereitung." }
+      ],
+      "conclusion": "Ein Praktikum hat drei Phasen; wer nur hingeht und nichts festhält, verschenkt den größten Teil seines Werts."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lege für ein einwöchiges Praktikum drei Ziele fest und entwirf die Spalten eines Tagesprotokolls, mit dem du Tätigkeiten und Beobachtungen festhältst.",
+        "hints": [
+          "Ziele beziehen sich auf Tätigkeiten und Fragen zum Beruf.",
+          "Ein Protokoll braucht Zeit, Tätigkeit, Beobachtung, Eindruck."
+        ],
+        "model": "Ziele: 1. Ich will selbst an einer Maschine arbeiten. 2. Ich will herausfinden, wie viel Kundenkontakt der Beruf hat. 3. Ich will einen Azubi fragen, wie die Berufsschule abläuft. Protokoll mit den Spalten Datum und Uhrzeit, Tätigkeit, was ich beobachtet habe, was ich gelernt habe, wie es mir gefallen hat (Smiley-Skala).",
+        "criteria": [
+          "Deine Ziele sind konkret.",
+          "Das Protokoll trennt Tätigkeit und Eindruck.",
+          "Ziele und Protokoll passen zusammen."
+        ]
+      },
+      "2": {
+        "prompt": "Nach dem Praktikum ist dein Eindruck gemischt: Die Arbeit hat Spaß gemacht, die Arbeitszeiten haben dich gestört. Reflektiere, was das für deinen Berufswahlprozess bedeutet, und wähle eine Form, in der du der Klasse berichtest.",
+        "hints": [
+          "Trenne den Beruf von dem einen Betrieb.",
+          "Welche Informationen fehlen dir noch?"
+        ],
+        "model": "Die Tätigkeit selbst passt zu mir, das spricht für den Beruf. Die Arbeitszeiten können sich von Betrieb zu Betrieb unterscheiden; ich frage deshalb bei der Berufsberatung und im BERUFENET nach, ob es Betriebe mit anderen Zeiten gibt. Mein Berufswunsch bleibt, aber ich achte bei Bewerbungen auf die Arbeitszeiten. Der Klasse berichte ich mit einem kurzen Video, in dem ich drei Tätigkeiten zeige und Vor- und Nachteile nenne.",
+        "criteria": [
+          "Du wägst positive und negative Erfahrungen ab.",
+          "Du ziehst eine Folgerung für den Berufswahlprozess.",
+          "Du wählst eine passende Berichtsform."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-berufsberatung-informationen",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Berufsberatung und weitere Informationsquellen nutzen",
+    "intro": "Du nutzt selbständig die Berufsberatung und weitere Informationsquellen, um Anforderungs- und Qualifikationsprofile von Berufen mit deinem eigenen Profil zu vergleichen.",
+    "paragraphs": [
+      "Die Berufsberatung der Agentur für Arbeit ist kostenlos. Sie informiert über betriebliche Ausbildungen im dualen System und über schulische Bildungsgänge wie Berufsfachschulen oder, mit dem mittleren Schulabschluss, die Fachoberschule. Für ein Gespräch vereinbarst du einen Termin und nimmst dein Berufswahlportfolio mit; die Beraterin kann dann gezielt auf deine Erfahrungen eingehen. Weitere Quellen sind das BERUFENET mit Steckbriefen aller Ausbildungsberufe, Check-U zur Selbsterkundung, die Jobsuche der Agentur für Arbeit, die Lehrstellenbörsen der Kammern, Ausbildungsmessen, Tage der offenen Tür und Gespräche mit Azubis. Jede Quelle hat Stärken: Steckbriefe sind verlässlich und vollständig, Gespräche mit Azubis zeigen den Alltag, Messen ermöglichen den direkten Kontakt zu Betrieben.",
+      "Beispiel: Luca interessiert sich für Fachinformatiker und Elektroniker für Geräte und Systeme. Im BERUFENET liest er, dass beide gute Mathe- und Englischkenntnisse erwarten. Er vergleicht mit seinem Portfolio: Mathe 2, Englisch 3, Check-U zeigt hohes Interesse an Technik. Zur Berufsberatung bringt er diese Unterlagen mit. Die Beraterin empfiehlt ihm ein Praktikum in einem Systemhaus und nennt zwei Betriebe aus der Region. Auf der Ausbildungsmesse fragt Luca einen Azubi, wie viel Programmieren in der Ausbildung vorkommt."
+    ],
+    "takeaway": "Nutze Berufsberatung, BERUFENET, Check-U, Lehrstellenbörsen, Messen und Gespräche mit Azubis gezielt und bring dein Portfolio mit, damit du Berufsprofile mit deinem Profil vergleichen kannst.",
+    "sourceIds": ["lpm", "meinberuf", "berufenet", "checku", "jobsuche", "lehrstellenradar"],
+    "quiz": {
+      "question": "Was solltest du zu einem Termin bei der Berufsberatung mitbringen?",
+      "answer": "Dein Berufswahlportfolio mit Testergebnissen, Praktikumserfahrungen und Fragen.",
+      "wrong": [
+        "Nichts, die Beraterin entscheidet für dich.",
+        "Eine fertige Bewerbung, die sie für dich abschickt."
+      ],
+      "explanation": "Die Beratung wird gezielter, wenn die Beraterin deine bisherigen Erfahrungen kennt. Die Entscheidung bleibt bei dir; die Beratung hilft dir, sie gut vorzubereiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Die passende Quelle",
+      "instruction": "Wähle für jede Frage die Informationsquelle, die sie am besten beantwortet.",
+      "categories": ["BERUFENET", "Berufsberatung", "Gespräch mit Azubis", "Lehrstellenbörse"],
+      "entries": [
+        { "text": "Welche Schulfächer sind für Anlagenmechaniker wichtig?", "target": 0, "feedback": "Der Steckbrief nennt die Anforderungen vollständig." },
+        { "text": "Welcher Beruf passt zu meinen Testergebnissen und Praktika?", "target": 1, "feedback": "Persönliche Fragen klärst du im Beratungsgespräch." },
+        { "text": "Wie fühlt sich der erste Monat im Betrieb an?", "target": 2, "feedback": "Den Alltag kennen Azubis am besten." },
+        { "text": "Welcher Betrieb in meinem Landkreis bildet noch Bäcker aus?", "target": 3, "feedback": "Freie Plätze findest du in Lehrstellenbörsen." },
+        { "text": "Wie lange dauert die Ausbildung zur Fachkraft für Lagerlogistik?", "target": 0, "feedback": "Die Ausbildungsdauer steht im Steckbrief." },
+        { "text": "Ich schwanke zwischen zwei Berufen und brauche Hilfe beim Abwägen.", "target": 1, "feedback": "Dafür ist die Beratung da." }
+      ],
+      "conclusion": "Keine Quelle beantwortet alles; wer mehrere gezielt nutzt, entscheidet auf breiter Grundlage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bereite ein Gespräch bei der Berufsberatung vor: Nenne drei Unterlagen, die du mitbringst, und vier Fragen, die du stellen willst.",
+        "hints": [
+          "Unterlagen kommen aus deinem Portfolio.",
+          "Fragen betreffen Passung, Wege, Plätze und Alternativen."
+        ],
+        "model": "Unterlagen: Check-U-Ergebnis, Praktikumsberichte mit Rückmeldung der Betriebe, mein letztes Zeugnis. Fragen: 1. Welche Berufe passen zu meinem Profil außer meinem Wunschberuf? 2. Wie sind meine Chancen mit dem mittleren Schulabschluss in diesem Beruf? 3. Welche Betriebe in der Region bilden aus? 4. Was ist ein guter Plan B, falls ich keinen Platz bekomme?",
+        "criteria": [
+          "Deine Unterlagen stammen aus dem Portfolio.",
+          "Deine Fragen sind konkret.",
+          "Du fragst auch nach Alternativen."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche für zwei Berufe die Anforderungen laut BERUFENET mit deinem persönlichen Profil und beurteile, welche Informationsquelle du als Nächstes nutzen solltest, um die Entscheidung abzusichern.",
+        "hints": [
+          "Lege eine Tabelle mit Anforderungen und deiner Einschätzung an.",
+          "Was kann dir ein Steckbrief nicht sagen?"
+        ],
+        "model": "Berufe: Kaufmann für Spedition und Logistikdienstleistung und Fachkraft für Lagerlogistik. Beide verlangen Sorgfalt und Organisationstalent, die Spedition zusätzlich gutes Englisch und Kommunikation am Telefon. Mein Profil: sehr sorgfältig, Englisch Note 2, telefoniere ungern. Die Steckbriefe sagen mir nicht, wie viel im Alltag telefoniert wird. Deshalb frage ich als Nächstes einen Azubi auf der Ausbildungsmesse und kläre danach in der Berufsberatung, ob ein Praktikum in einer Spedition möglich ist.",
+        "criteria": [
+          "Du vergleichst Anforderungen und Profil für beide Berufe.",
+          "Du erkennst eine Grenze der genutzten Quelle.",
+          "Du begründest die nächste Quelle."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-bewerbungsmappe-ausbildung",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Eine vollständige Bewerbungsmappe erstellen",
+    "intro": "Für einen Ausbildungsplatz erstellst du eine inhaltlich vollständige Bewerbungsmappe. Viele Betriebe wollen sie heute als eine PDF-Datei per E-Mail oder über ein Bewerbungsportal.",
+    "paragraphs": [
+      "Eine vollständige Bewerbung enthält das Anschreiben, den tabellarischen Lebenslauf, Kopien der letzten beiden Zeugnisse sowie Praktikumsbescheinigungen und weitere Nachweise, etwa für Ehrenamt oder Kurse. Das Anschreiben ist auf den Betrieb zugeschnitten: Bezug auf die Stelle, warum dieser Beruf, warum dieser Betrieb, was du mitbringst und die Bitte um ein Vorstellungsgespräch. Online fasst du alles in einer PDF-Datei mit sinnvollem Dateinamen zusammen, z. B. Bewerbung_Mustermann_Elektroniker.pdf, und verwendest eine seriöse E-Mail-Adresse. Bei großen Betrieben beginnt die Bewerbungsfrist oft ein Jahr vor Ausbildungsbeginn.",
+      "Beispiel: Ausbildungsbeginn ist der 1. September 2027. Ein großer Betrieb nimmt Bewerbungen bis 31. Oktober 2026 an. Jana plant rückwärts: Anschreiben und Lebenslauf brauchen etwa zwei Wochen, als Zeugnis legt sie ihr letztes Jahreszeugnis bei, denn das Zwischenzeugnis kommt erst im Februar; eine Lehrkraft liest gegen. Für jede weitere Bewerbung passt sie nur das Anschreiben an und braucht dafür etwa 2 Stunden. Bei acht weiteren Bewerbungen sind das 16 Stunden; mit 4 Stunden pro Woche braucht sie 4 Wochen. Sie beginnt deshalb Anfang September: Mitte September geht die erste Bewerbung an den großen Betrieb, die übrigen acht folgen bis Mitte Oktober, alle vor der Frist."
+    ],
+    "takeaway": "Eine vollständige Bewerbung besteht aus Anschreiben, Lebenslauf, Zeugnissen und Nachweisen; online schickst du sie als eine PDF-Datei und planst rückwärts von der Frist des Betriebs.",
+    "sourceIds": ["lpm", "meinberuf", "baausbildung", "jobsuche"],
+    "quiz": {
+      "question": "Wie verschickst du eine Online-Bewerbung am besten?",
+      "answer": "Als eine PDF-Datei mit allen Unterlagen und einem klaren Dateinamen.",
+      "wrong": [
+        "Als zehn einzelne Handyfotos der Unterlagen.",
+        "Als Textnachricht über einen Messenger an den Chef."
+      ],
+      "explanation": "Eine einzige PDF-Datei lässt sich leicht öffnen, ausdrucken und weiterleiten. Fotos sind oft unscharf und unübersichtlich, und Messenger sind kein seriöser Bewerbungsweg."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rein in die Bewerbung?",
+      "instruction": "Entscheide, ob der Inhalt in eine Bewerbung um einen Ausbildungsplatz gehört.",
+      "categories": ["Gehört hinein", "Gehört nicht hinein"],
+      "entries": [
+        { "text": "Bescheinigung über ein Praktikum im Wunschberuf", "target": 0, "feedback": "Praktikumsnachweise belegen dein Interesse." },
+        { "text": "Partyfoto aus dem Urlaub als Bewerbungsfoto", "target": 1, "feedback": "Ein Foto ist freiwillig; wenn, dann ein seriöses." },
+        { "text": "Kopie des letzten Zeugnisses (Jahres- oder Zwischenzeugnis)", "target": 0, "feedback": "Zeugnisse gehören in jede Bewerbung." },
+        { "text": "Das Originalzeugnis der 9. Klasse", "target": 1, "feedback": "Originale behältst du; du schickst Kopien." },
+        { "text": "Nachweis über einen Erste-Hilfe-Kurs", "target": 0, "feedback": "Zusätzliche Qualifikationen sind ein Pluspunkt." },
+        { "text": "Ein Anschreiben, das an einen anderen Betrieb gerichtet ist", "target": 1, "feedback": "Ein falscher Empfänger zeigt mangelnde Sorgfalt." }
+      ],
+      "conclusion": "Vollständig heißt nicht möglichst viel, sondern alles, was der Betrieb braucht, sauber und auf ihn zugeschnitten."
+    },
+    "practice": "applicationTimeline",
+    "tasks": {
+      "1": {
+        "prompt": "Du willst zehn Bewerbungen schreiben und brauchst für jede 90 Minuten. Pro Woche hast du 3 Stunden Zeit. Wie viele Wochen brauchst du, und wann musst du spätestens beginnen, wenn die Frist in 6 Wochen endet?",
+        "hints": [
+          "Gesamtzeit = 10 · 90 Minuten.",
+          "Wochen = Gesamtzeit : 3 Stunden, aufrunden."
+        ],
+        "model": "10 · 90 = 900 Minuten = 15 Stunden. 15 : 3 = 5 Wochen. Bei einer Frist in 6 Wochen muss ich spätestens in einer Woche anfangen; besser sofort, damit eine Woche Puffer bleibt.",
+        "criteria": [
+          "Du rechnest Minuten in Stunden um.",
+          "Du berechnest die nötigen Wochen.",
+          "Du leitest den spätesten Beginn ab."
+        ]
+      },
+      "2": {
+        "prompt": "Schreibe für einen Ausbildungsberuf deiner Wahl die Gliederung eines Anschreibens mit je einem Beispielsatz pro Abschnitt und prüfe deine Mappe auf Vollständigkeit.",
+        "hints": [
+          "Abschnitte: Einstieg, Motivation, Eignung, Schluss.",
+          "Checkliste: Anschreiben, Lebenslauf, Zeugnisse, Nachweise, Dateiname."
+        ],
+        "model": "Einstieg: „Auf der Ausbildungsmesse in Landshut habe ich erfahren, dass Sie zum 1. September 2027 Industriekaufleute ausbilden.“ Motivation: „Im Praktikum in der Einkaufsabteilung hat mir das Vergleichen von Angeboten besonders gefallen.“ Eignung: „Ich arbeite sorgfältig, habe in Mathematik die Note 2 und organisiere die Kasse unseres Schülercafés.“ Schluss: „Über eine Einladung zu einem Vorstellungsgespräch freue ich mich.“ Mappe: Anschreiben, Lebenslauf, zwei Zeugniskopien, Praktikumsbescheinigung, Nachweis Schülercafé; alles als eine PDF-Datei mit dem Namen Bewerbung_Nachname_Industriekaufmann.pdf.",
+        "criteria": [
+          "Dein Anschreiben hat alle vier Abschnitte.",
+          "Die Sätze sind auf Beruf und Betrieb zugeschnitten.",
+          "Deine Checkliste ist vollständig."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-vorstellungsgespraech",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Vorstellungsgespräche erproben",
+    "intro": "Im Vorstellungsgespräch will der Betrieb herausfinden, ob du zu ihm passt. Du überprüfst deine inhaltliche und organisatorische Vorbereitung und deine Wirkung auf andere.",
+    "paragraphs": [
+      "Zur inhaltlichen Vorbereitung gehören Informationen über den Betrieb (Produkte, Größe, Standorte), über den Ausbildungsberuf und Antworten auf typische Fragen: Warum dieser Beruf? Warum unser Betrieb? Was sind deine Stärken und Schwächen? Eigene Fragen zeigen Interesse, etwa nach der Berufsschule oder den Aufgaben im ersten Jahr. Zur organisatorischen Vorbereitung gehören Anfahrt mit Zeitpuffer, Name der Ansprechperson, Bewerbungsunterlagen und ein Notizblock. Deine persönliche Wirkung entsteht durch Kleidung, Gestik, Mimik und Sprache: angemessen gekleidet, offene Körperhaltung, Blickkontakt, ein Lächeln, deutliche und höfliche Sprache.",
+      "Beispiel eines Rollenspiels: Der Interviewer fragt Kim: „Warum möchten Sie gerade bei uns lernen?“ Kim antwortet erst: „Keine Ahnung, ist halt in der Nähe.“ Die Beobachtergruppe notiert: Arme verschränkt, kaum Blickkontakt, Antwort ohne Bezug zum Betrieb. Im zweiten Durchgang sagt Kim: „Ich habe auf Ihrer Website gesehen, dass Sie Solaranlagen bauen, und im Praktikum hat mir die Arbeit auf dem Dach gefallen.“ Sie sitzt aufrecht, schaut den Interviewer an und spricht ruhig. Die Gruppe bewertet die zweite Antwort deutlich besser, weil sie Vorbereitung und Interesse zeigt."
+    ],
+    "takeaway": "Ein gutes Vorstellungsgespräch ruht auf inhaltlicher Vorbereitung, sicherer Organisation und einer stimmigen Wirkung durch Kleidung, Gestik, Mimik und Sprache.",
+    "sourceIds": ["lpm", "meinberuf"],
+    "quiz": {
+      "question": "Wie antwortest du am besten auf die Frage nach einer Schwäche?",
+      "answer": "Ehrlich eine echte Schwäche nennen und zeigen, wie du daran arbeitest.",
+      "wrong": [
+        "Behaupten, du hättest keine Schwächen.",
+        "Eine Schwäche nennen, die für den Beruf entscheidend ist, ohne Lösung."
+      ],
+      "explanation": "Betriebe wissen, dass niemand perfekt ist. Eine ehrliche Antwort mit einem Plan zeigt Selbstkenntnis und Lernbereitschaft, zwei Eigenschaften, die in der Ausbildung zählen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkung beobachten",
+      "instruction": "Ordne jede Beobachtung aus dem Rollenspiel dem Bereich der persönlichen Wirkung zu.",
+      "categories": ["Kleidung", "Gestik", "Mimik", "Sprache"],
+      "entries": [
+        { "text": "Saubere, ordentliche Kleidung, passend zum Betrieb", "target": 0, "feedback": "Das Erscheinungsbild gehört zur Kleidung." },
+        { "text": "Mit den Fingern auf den Tisch trommeln", "target": 1, "feedback": "Bewegungen der Hände sind Gestik." },
+        { "text": "Freundliches Lächeln bei der Begrüßung", "target": 2, "feedback": "Der Gesichtsausdruck ist Mimik." },
+        { "text": "„Äh, keine Ahnung, so halt.“", "target": 3, "feedback": "Wortwahl und Ausdruck gehören zur Sprache." },
+        { "text": "Mit fester Hand begrüßen und aufrecht sitzen", "target": 1, "feedback": "Körperhaltung und Händedruck gehören zur Gestik." },
+        { "text": "Den Interviewer mit Namen ansprechen und siezen", "target": 3, "feedback": "Höfliche Anrede ist eine Frage der Sprache." }
+      ],
+      "conclusion": "Im Rollenspiel siehst du dich mit den Augen anderer; so merkst du, was du vor dem echten Gespräch noch üben willst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle eine Checkliste für den Tag vor dem Vorstellungsgespräch mit je drei Punkten zur inhaltlichen und zur organisatorischen Vorbereitung.",
+        "hints": [
+          "Inhaltlich: Betrieb, Beruf, Fragen.",
+          "Organisatorisch: Anfahrt, Ansprechperson, Unterlagen."
+        ],
+        "model": "Inhaltlich: 1. Website des Betriebs gelesen, drei Fakten notiert. 2. Antworten auf „Warum dieser Beruf?“ und „Warum wir?“ laut geübt. 3. Zwei eigene Fragen vorbereitet. Organisatorisch: 1. Busverbindung geprüft, 20 Minuten früher losfahren. 2. Name der Ansprechperson notiert. 3. Mappe mit Unterlagen, Notizblock und Stift eingepackt, Kleidung bereitgelegt.",
+        "criteria": [
+          "Du nennst je drei Punkte für beide Bereiche.",
+          "Die Punkte sind konkret und umsetzbar.",
+          "Du denkst an einen Zeitpuffer."
+        ]
+      },
+      "2": {
+        "prompt": "Im Rollenspiel hast du auf die Frage nach deinen Stärken nur „Ich bin teamfähig“ gesagt und dabei auf den Boden geschaut. Werte die Rückmeldung aus und formuliere eine verbesserte Antwort mit passender Wirkung.",
+        "hints": [
+          "Eine Stärke überzeugt mit einem Beispiel.",
+          "Was zeigen Blick und Haltung?"
+        ],
+        "model": "Die Antwort war zu allgemein, und der Blick nach unten wirkte unsicher. Verbesserte Antwort, mit Blickkontakt und aufrechter Haltung: „Ich arbeite gern im Team. Beim Projekt in der Schule habe ich die Einkaufsliste übernommen und dafür gesorgt, dass wir im Budget bleiben. Am Ende waren wir 3 € unter Plan.“ Damit belege ich die Stärke mit einem Beispiel und wirke durch Blick und Haltung überzeugter.",
+        "criteria": [
+          "Du benennst, was an Antwort und Wirkung schwach war.",
+          "Deine neue Antwort belegt die Stärke mit einem Beispiel.",
+          "Du beschreibst eine bessere Körpersprache."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-regionaler-arbeitsmarkt",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 3 · M9",
+    "title": "Der regionale Ausbildungsmarkt und der mittlere Schulabschluss",
+    "intro": "Wie gut deine Chancen sind, hängt auch davon ab, wie viele Plätze es in deiner Region gibt und welche Berufe den mittleren Schulabschluss erwarten.",
+    "paragraphs": [
+      "Auf dem Ausbildungsmarkt treffen Angebot (Ausbildungsplätze der Betriebe) und Nachfrage (Jugendliche, die einen Platz suchen) aufeinander. Die Angebots-Nachfrage-Relation (ANR) gibt an, wie viele Plätze auf 100 Nachfragende kommen: ANR = Angebote : Nachfragende · 100. Liegt sie unter 100, gibt es mehr Bewerbende als Plätze; liegt sie darüber, bleiben Plätze frei. Die Lage unterscheidet sich stark nach Region und Beruf. Der mittlere Schulabschluss öffnet zusätzliche Berufe, etwa viele kaufmännische, IT- und Gesundheitsberufe, bei denen Betriebe ihn häufig erwarten, und kann die Ausbildungszeit in manchen Berufen verkürzen. Aktuelle Zahlen veröffentlicht das Bundesinstitut für Berufsbildung.",
+      "Beispiel mit Modellzahlen: Im Agenturbezirk deiner Stadt bieten Betriebe 1.900 Plätze an, 2.000 Jugendliche fragen nach. ANR = 1.900 : 2.000 · 100 = 95, also kommen 95 Plätze auf 100 Suchende. Bei Bankkaufleuten sind es nur 40 Plätze für 80 Interessierte (ANR 50), im Lebensmittelhandwerk 60 Plätze für 30 Interessierte (ANR 200). Wer flexibel ist und auch Berufe mit vielen offenen Plätzen prüft, hat bessere Chancen. Mit dem mittleren Schulabschluss stehen Mia auch die Bankkaufleute offen, sie bewirbt sich dort aber früh und schreibt zusätzlich Bewerbungen im Handel."
+    ],
+    "takeaway": "Die Angebots-Nachfrage-Relation zeigt, wie viele Ausbildungsplätze auf 100 Suchende kommen; sie unterscheidet sich nach Region und Beruf, und der mittlere Schulabschluss öffnet zusätzliche Berufe.",
+    "sourceIds": ["lpm", "bibb", "bastatistik", "lehrstellenradar", "ihk", "jobsuche"],
+    "quiz": {
+      "question": "In einem Beruf beträgt die Angebots-Nachfrage-Relation 70. Was bedeutet das?",
+      "answer": "Auf 100 Bewerbende kommen 70 Ausbildungsplätze; es gibt mehr Bewerbende als Plätze.",
+      "wrong": [
+        "70 % der Plätze bleiben unbesetzt.",
+        "Es gibt 70 Plätze mehr als Bewerbende."
+      ],
+      "explanation": "ANR = Angebote : Nachfragende · 100. Ein Wert unter 100 bedeutet Bewerberüberhang, ein Wert über 100 bedeutet, dass Plätze frei bleiben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gute oder schwierige Lage?",
+      "instruction": "Entscheide anhand der Modellzahlen, ob Bewerbende im Beruf eher gute Chancen haben oder starke Konkurrenz.",
+      "categories": ["Mehr Plätze als Bewerbende", "Mehr Bewerbende als Plätze"],
+      "entries": [
+        { "text": "Fachverkäufer/in im Lebensmittelhandwerk: 60 Plätze, 30 Bewerbende", "target": 0, "feedback": "ANR 200: Viele Plätze bleiben frei." },
+        { "text": "Mediengestalter/in: 20 Plätze, 90 Bewerbende", "target": 1, "feedback": "ANR etwa 22: starke Konkurrenz." },
+        { "text": "Anlagenmechaniker/in SHK: 45 Plätze, 35 Bewerbende", "target": 0, "feedback": "ANR etwa 129: gute Chancen." },
+        { "text": "Kaufmann/-frau für Büromanagement: 70 Plätze, 120 Bewerbende", "target": 1, "feedback": "ANR etwa 58: mehr Bewerbende als Plätze." },
+        { "text": "Bankkaufmann/-frau: 40 Plätze, 80 Bewerbende", "target": 1, "feedback": "ANR 50: früh und sorgfältig bewerben." }
+      ],
+      "conclusion": "Wo Plätze knapp sind, zählen ein guter Abschluss, eine frühe Bewerbung und ein Plan B; wo Plätze frei bleiben, lohnt ein zweiter Blick auf den Beruf."
+    },
+    "practice": "trainingMarket",
+    "tasks": {
+      "1": {
+        "prompt": "In einem Agenturbezirk gibt es 2.640 Ausbildungsangebote und 2.400 Nachfragende. Berechne die Angebots-Nachfrage-Relation und deute sie.",
+        "hints": [
+          "ANR = Angebote : Nachfragende · 100.",
+          "Über 100: Plätze bleiben frei."
+        ],
+        "model": "ANR = 2.640 : 2.400 · 100 = 110. Auf 100 Nachfragende kommen 110 Plätze. Rechnerisch bleiben Plätze frei; in einzelnen Berufen kann es trotzdem eng sein.",
+        "criteria": [
+          "Du setzt die Formel richtig ein.",
+          "Du berechnest den Wert richtig.",
+          "Du deutest den Wert in Worten."
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere in einer Lehrstellenbörse zwei Berufe in deiner Region, für die der mittlere Schulabschluss häufig erwartet wird, und zwei Berufe mit vielen freien Plätzen. Leite eine Bewerbungsstrategie für dich ab.",
+        "hints": [
+          "Nutze Lehrstellenradar, IHK-Börse oder die Jobsuche der Agentur für Arbeit.",
+          "Eine Strategie nennt Berufe, Zeitpunkt und Plan B."
+        ],
+        "model": "In meiner Region wird für Industriekaufleute und Fachinformatiker meist der mittlere Schulabschluss erwartet; dort gibt es viele Bewerbende. Viele freie Plätze finde ich bei Anlagenmechanikern SHK und im Lebensmittelhandwerk. Strategie: Ich bewerbe mich bis Oktober bei fünf Betrieben als Industriekauffrau, weil der Beruf am besten zu meinem Profil passt. Als Plan B bewerbe ich mich bis Januar als Kauffrau im Groß- und Außenhandel, wo es mehr Plätze gibt.",
+        "criteria": [
+          "Du nennst Berufe aus einer echten Recherche.",
+          "Du verbindest die Marktlage mit deinem Abschluss.",
+          "Deine Strategie enthält Zeitpunkte und einen Plan B."
+        ]
+      }
+    }
+  }
+]

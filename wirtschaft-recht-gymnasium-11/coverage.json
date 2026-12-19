@@ -1,0 +1,1349 @@
+{
+  "curriculum": {
+    "WWG": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/wirtschaft-und-recht/wwg",
+    "andere": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/wirtschaft-und-recht/andere"
+  },
+  "checked": "2026-12-07",
+  "curriculum_sha256": {
+    "WWG": "8c29bd1dc6b8953f9e3ff217198d7fd95852d80c905169a6a8e71b456143bfc6",
+    "andere": "7672c8e794d9a089ac8ac4fe168efe06c9afacd40c3323637185f04d684af768"
+  },
+  "areas": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "hours": 24
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "hours": 12
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "hours": 12
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "hours": 10
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "hours": 17
+    },
+    {
+      "track": "WWG",
+      "lb": "6",
+      "hours": 6
+    },
+    {
+      "track": "WWG",
+      "lb": "7",
+      "hours": null
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "hours": 24
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "hours": 12
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "hours": 12
+    },
+    {
+      "track": "andere",
+      "lb": "4",
+      "hours": 6
+    }
+  ],
+  "rows": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "zeigen an konkreten Beispielen die Funktionen von Preisen auf Märkten auf. Dabei erkennen sie die Vorzüge dezentraler gegenüber zentral gelenkter Ordnungssysteme.",
+      "lessons": [
+        "preisfunktionen",
+        "wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Price functions with the jacket-market lab (four goals) and a market generator; market and central planning compared with a planning case."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "beurteilen die Notwendigkeit staatlicher Eingriffe vor dem Hintergrund von Grenzen und Risiken der Lenkung durch den Markt.",
+      "lessons": [
+        "externe-effekte",
+        "oeffentliche-gueter",
+        "marktmacht-soziales"
+      ],
+      "status": "implemented",
+      "evidence": "Externalities with a Pigou-tax lab and generator, public goods with a goods-type lab, cartels and social problems; every lesson asks for a judgement on state intervention."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "beurteilen vor dem Hintergrund grundlegender Merkmale der Sozialen Marktwirtschaft wirtschafts-, sozial- und umweltpolitische Regelungen und Entscheidungen im Hinblick auf wirtschaftliche Effizienz und soziale Gerechtigkeit.",
+      "lessons": [
+        "soziale-marktwirtschaft",
+        "steuern-umverteilung",
+        "oeffentliche-haushalte"
+      ],
+      "status": "implemented",
+      "evidence": "Features of the Social Market Economy; CO2 price, minimum wage, progressive tax and the federal budget judged by efficiency and social justice."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "zeigen gesamtwirtschaftliche Zusammenhänge mithilfe des Kreislaufmodells auf. Dabei formulieren sie Ursache-Wirkungszusammenhänge unter Verwendung der Fachsprache.",
+      "lessons": [
+        "wirtschaftskreislauf",
+        "sparen-investieren"
+      ],
+      "status": "implemented",
+      "evidence": "Circular-flow lab with state and banks, a circular-flow generator and written cause-and-effect chains in technical terms; saving and growth lab."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "werten Statistiken zu wirtschafts-, sozial- und umweltpolitischen Themen aus und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "statistiken",
+        "bruttoinlandsprodukt",
+        "strukturwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Checking sources, sizes and presentation with an axis lab; nominal and real GDP; research tasks with Destatis statistics."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "competence": "analysieren journalistische Texte und interpretieren Karikaturen zu wirtschafts-, sozial- und umweltpolitischen Themen, z. B. im Hinblick auf ihre Aussagekraft und die Intention des Autors. Dabei beziehen sie vor dem Hintergrund grundlegender Merkmale der Sozialen Marktwirtschaft zu deren Aussagen Stellung, auch im Rahmen ihrer politischen Meinungsbildung.",
+      "lessons": [
+        "medien-karikaturen"
+      ],
+      "status": "implemented",
+      "evidence": "Text types, fact or opinion, a three-step cartoon analysis of a described cartoon and a commentary task with a judgement against the Social Market Economy."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "beurteilen aktuelle Beispiele rechtlicher Regelungen und Entscheidungen aus den Bereichen des öffentlichen und privaten Rechts im Hinblick auf die Erfüllung wesentlicher Funktionen des Rechts und rechtsstaatlicher Prinzipien. Dabei reflektieren sie, inwiefern das Recht einen gerechten Interessenausgleich schafft.",
+      "lessons": [
+        "recht-gerechtigkeit",
+        "rechtsstaat",
+        "oeffentliches-privatrecht",
+        "naturrecht-positivismus",
+        "recht-digitalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Functions of law, rule-of-law principles and a fair balance of interests applied to current public and private law examples (Mietpreisbremse, café permit, AI labelling, Mauerschützen)."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "competence": "analysieren anhand konkreter Beispiele Inhalt und Grenzen des Eigentums vor dem Hintergrund seiner Funktion als institutionelles Element der Sozialen Marktwirtschaft. Dabei beziehen sie grundlegende Wertvorstellungen der Eigentumsordnung im deutschen Recht mit ein.",
+      "lessons": [
+        "eigentum"
+      ],
+      "status": "implemented",
+      "evidence": "Ownership and possession, Art. 14 GG and § 903 BGB, social obligation, listed buildings and expropriation with compensation."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "diskutieren konkrete wirtschaftspolitische Maßnahmen zur Gestaltung außenwirtschaftlicher Beziehungen vor dem Hintergrund der Konzepte von Freihandel und Protektionismus. Dabei berücksichtigen sie kurz- und langfristige Folgen aus der Perspektive verschiedener Wirtschaftssubjekte.",
+      "lessons": [
+        "freihandel-protektionismus",
+        "kostenvorteile"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas and export subsidies with a tariff lab and generator; short- and long-term effects for several economic agents."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "beurteilen die Bedeutung der internationalen wirtschaftlichen Verflechtung für Deutschland, auch indem sie Folgen von Veränderungen des Außenhandels mithilfe des Kreislaufmodells analysieren.",
+      "lessons": [
+        "kreislauf-offen"
+      ],
+      "status": "implemented",
+      "evidence": "Open-economy circular-flow lab and generator, an export slump traced through the flow, research on Destatis trade data."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "analysieren Auswirkungen von Wechselkursschwankungen auf private Haushalte und Unternehmen.",
+      "lessons": [
+        "wechselkurse"
+      ],
+      "status": "implemented",
+      "evidence": "Exchange-rate lab and generator; effects on households, exporters and importers, exchange-rate risk."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "bewerten zentrale und aktuelle wirtschaftliche Entwicklungen im Rahmen der europäischen Integration. Dabei erkennen sie auch Perspektiven für ihre eigene Lebensplanung, insbesondere auch im Hinblick auf ihre berufliche Orientierung.",
+      "lessons": [
+        "binnenmarkt",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "Four freedoms, the euro and the ECB; tasks on the learner's own education and career plans in the EU."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "competence": "analysieren journalistische Texte und interpretieren Karikaturen zu Themen der internationalen wirtschaftlichen Verflechtung, z. B. im Hinblick auf ihre Aussagekraft und die Intention des Autors, auch im Rahmen ihrer politischen Meinungsbildung.",
+      "lessons": [
+        "freihandel-protektionismus",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "A tariff commentary analysed in a case and a described euro cartoon analysed in three steps."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "competence": "analysieren Akteure des Geld- und Kapitalmarkts im Hinblick auf deren Bedeutung für die Wirtschaft.",
+      "lessons": [
+        "kapitalmarkt-akteure"
+      ],
+      "status": "implemented",
+      "evidence": "Money and capital market, banks' transformation functions, stock exchange, crowdfunding and supervision."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "competence": "treffen reflektierte Anlageentscheidungen. Dabei berücksichtigen sie unterschiedliche Sparmotive und grundlegende Kriterien der Geldanlage.",
+      "lessons": [
+        "anlageentscheidungen",
+        "anlageformen"
+      ],
+      "status": "implemented",
+      "evidence": "Saving motives, the magic triangle lab plus ethics, a reasoned split of 5 000 €, a return generator."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "competence": "analysieren Regelungen in der Sozialen Marktwirtschaft aus institutionenökonomischer Sicht. Dabei erweitern sie ihre Sichtweise auf bereits bekannte wirtschaftliche Zusammenhänge und rechtliche Normen, um sich im Rahmen der politischen Meinungsbildung ein fundiertes Bild des wirtschaftlichen und politischen Geschehens zu machen.",
+      "lessons": [
+        "institutionen",
+        "transaktionskosten",
+        "informationsasymmetrien"
+      ],
+      "status": "implemented",
+      "evidence": "Known rules (warranty, minimum wage, health insurance) re-read as institutions with incentives, transaction costs and information asymmetries."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "competence": "ordnen reale soziale und wirtschaftliche Entscheidungssituationen spieltheoretischen Grundmodellen zu, um Aussagen über mögliche Strategien der Entscheidungsträger zu treffen. Dabei erkennen sie den Einfluss spieltheoretischer Überlegungen auf die Ausgestaltung der Institutionen in einer Wirtschaftsordnung.",
+      "lessons": [
+        "gefangenendilemma",
+        "koordination-taube-falke",
+        "spieltheorie-institutionen"
+      ],
+      "status": "implemented",
+      "evidence": "Real situations sorted into the three basic models; cartel ban, leniency programme, climate agreements and property rights as institutions shaped by game theory."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "competence": "entwickeln Strategien für ihr Handeln vor dem Hintergrund spieltheoretischer Überlegungen.",
+      "lessons": [
+        "spieltheorie-institutionen",
+        "koordination-taube-falke"
+      ],
+      "status": "implemented",
+      "evidence": "Own strategies for group work and a shared kitchen; repeated games and Tit for Tat."
+    },
+    {
+      "track": "WWG",
+      "lb": "6",
+      "competence": "analysieren und bewerten aktuelle wirtschaftliche und rechtliche Entwicklungen auf der Grundlage ihrer Fachkenntnisse. Dabei berücksichtigen sie auch Entwicklungen im Bereich der Digitalisierung.",
+      "lessons": [
+        "zukunftstrends"
+      ],
+      "status": "implemented",
+      "evidence": "Trend or hype, five analysis questions applied to work, finance, the world economy, resources and EU digital law."
+    },
+    {
+      "track": "WWG",
+      "lb": "6",
+      "competence": "entwickeln Zukunftsszenarien und Gestaltungsoptionen und beurteilen diese vor dem Hintergrund der jeweiligen Voraussetzungen und Rahmenbedingungen.",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "Scenario technique in five steps, scenario funnel, options judged against preconditions."
+    },
+    {
+      "track": "WWG",
+      "lb": "6",
+      "competence": "wirken als mündige Staatsbürger an der Gestaltung der ökonomischen Zukunft verantwortungsbewusst mit.",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "supported",
+      "evidence": "The lesson shows ways to take part (elections, petitions, youth parliaments, consumption, career choice) and asks for an own proposal; taking part happens outside the app."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.1",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.1 Die Wirtschaftsordnung als Handlungsrahmen“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Economy for the Common Good and its balance sheet. USA, Sweden and China compared. Eco-social market economy, demography and platforms."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.2",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.2 Recht als Handlungsrahmen“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-gerichte-eu"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Five jurisdictions, the Federal Constitutional Court and the CJEU. Regulations, directives, primacy and preliminary references. Listed buildings and expropriation for infrastructure."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.3",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.3 Internationale wirtschaftliche Verflechtung“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-handelstheorien"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Heckscher-Ohlin and the product life cycle. Modernisation, dependency and institutional approaches. Diversified supply chains, tariff conflicts and supply-chain due diligence."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.4",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.4 Kapitalmarkt und Geldanlage“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Portfolio lab with correlation and three goals. Fundamental analysis with the P/E ratio and technical analysis. Ratings, their effect on interest and their conflicts of interest."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.5",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.5 Wirtschaftliches und rechtliches Handeln aus institutionenökonomischer Sicht“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-institutionen-experimente"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Interest groups, NGOs and the lobby register. Inclusive and extractive institutions (Nobel Prize 2024). Ultimatum and public-goods games with typical results; running them happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.6",
+      "competence": "vertiefen ihre Kompetenzen aus dem Lernbereich „11.6 Globale Zukunftstrends“ anhand der folgenden Inhalte.",
+      "lessons": [
+        "profil-globale-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "Profile deepening: Climate change as an external effect and global public good; resource scarcity. Megatrends, Delphi method and wildcards."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "competence": "führen ein Projekt zu einer ausgewählten Themenstellung durch.",
+      "lessons": [
+        "zukunftsszenarien",
+        "profil-institutionen-experimente"
+      ],
+      "status": "supported",
+      "evidence": "The project itself happens in class; the app offers the scenario technique, descriptions of game-theory experiments and a practice note to document the project."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "zeigen an konkreten Beispielen die Funktionen von Preisen auf Märkten auf. Dabei erkennen sie die Vorzüge dezentraler gegenüber zentral gelenkter Ordnungssysteme.",
+      "lessons": [
+        "preisfunktionen",
+        "wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Price functions with the jacket-market lab (four goals) and a market generator; market and central planning compared with a planning case."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "beurteilen die Notwendigkeit staatlicher Eingriffe vor dem Hintergrund von Grenzen und Risiken der Lenkung durch den Markt.",
+      "lessons": [
+        "externe-effekte",
+        "oeffentliche-gueter",
+        "marktmacht-soziales"
+      ],
+      "status": "implemented",
+      "evidence": "Externalities with a Pigou-tax lab and generator, public goods with a goods-type lab, cartels and social problems; every lesson asks for a judgement on state intervention."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "beurteilen vor dem Hintergrund grundlegender Merkmale der Sozialen Marktwirtschaft wirtschafts-, sozial- und umweltpolitische Regelungen und Entscheidungen im Hinblick auf wirtschaftliche Effizienz und soziale Gerechtigkeit.",
+      "lessons": [
+        "soziale-marktwirtschaft",
+        "steuern-umverteilung",
+        "oeffentliche-haushalte"
+      ],
+      "status": "implemented",
+      "evidence": "Features of the Social Market Economy; CO2 price, minimum wage, progressive tax and the federal budget judged by efficiency and social justice."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "zeigen gesamtwirtschaftliche Zusammenhänge mithilfe des Kreislaufmodells auf. Dabei formulieren sie Ursache-Wirkungszusammenhänge unter Verwendung der Fachsprache.",
+      "lessons": [
+        "wirtschaftskreislauf",
+        "sparen-investieren"
+      ],
+      "status": "implemented",
+      "evidence": "Circular-flow lab with state and banks, a circular-flow generator and written cause-and-effect chains in technical terms; saving and growth lab."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "werten Statistiken zu wirtschafts-, sozial- und umweltpolitischen Themen aus und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "statistiken",
+        "bruttoinlandsprodukt",
+        "strukturwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Checking sources, sizes and presentation with an axis lab; nominal and real GDP; research tasks with Destatis statistics."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "competence": "analysieren journalistische Texte und interpretieren Karikaturen zu wirtschafts-, sozial- und umweltpolitischen Themen, z. B. im Hinblick auf ihre Aussagekraft und die Intention des Autors. Dabei beziehen sie vor dem Hintergrund grundlegender Merkmale der Sozialen Marktwirtschaft zu deren Aussagen Stellung, auch im Rahmen ihrer politischen Meinungsbildung.",
+      "lessons": [
+        "medien-karikaturen"
+      ],
+      "status": "implemented",
+      "evidence": "Text types, fact or opinion, a three-step cartoon analysis of a described cartoon and a commentary task with a judgement against the Social Market Economy."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "beurteilen aktuelle Beispiele rechtlicher Regelungen und Entscheidungen aus den Bereichen des öffentlichen und privaten Rechts im Hinblick auf die Erfüllung wesentlicher Funktionen des Rechts und rechtsstaatlicher Prinzipien. Dabei reflektieren sie, inwiefern das Recht einen gerechten Interessenausgleich schafft.",
+      "lessons": [
+        "recht-gerechtigkeit",
+        "rechtsstaat",
+        "oeffentliches-privatrecht",
+        "naturrecht-positivismus",
+        "recht-digitalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Functions of law, rule-of-law principles and a fair balance of interests applied to current public and private law examples (Mietpreisbremse, café permit, AI labelling, Mauerschützen)."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "competence": "analysieren anhand konkreter Beispiele Inhalt und Grenzen des Eigentums vor dem Hintergrund seiner Funktion als institutionelles Element der Sozialen Marktwirtschaft. Dabei beziehen sie grundlegende Wertvorstellungen der Eigentumsordnung im deutschen Recht mit ein.",
+      "lessons": [
+        "eigentum"
+      ],
+      "status": "implemented",
+      "evidence": "Ownership and possession, Art. 14 GG and § 903 BGB, social obligation, listed buildings and expropriation with compensation."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "diskutieren konkrete wirtschaftspolitische Maßnahmen zur Gestaltung außenwirtschaftlicher Beziehungen vor dem Hintergrund der Konzepte von Freihandel und Protektionismus. Dabei berücksichtigen sie kurz- und langfristige Folgen aus der Perspektive verschiedener Wirtschaftssubjekte.",
+      "lessons": [
+        "freihandel-protektionismus",
+        "kostenvorteile"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas and export subsidies with a tariff lab and generator; short- and long-term effects for several economic agents."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "beurteilen die Bedeutung der internationalen wirtschaftlichen Verflechtung für Deutschland, auch indem sie Folgen von Veränderungen des Außenhandels mithilfe des Kreislaufmodells analysieren.",
+      "lessons": [
+        "kreislauf-offen"
+      ],
+      "status": "implemented",
+      "evidence": "Open-economy circular-flow lab and generator, an export slump traced through the flow, research on Destatis trade data."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "analysieren Auswirkungen von Wechselkursschwankungen auf private Haushalte und Unternehmen.",
+      "lessons": [
+        "wechselkurse"
+      ],
+      "status": "implemented",
+      "evidence": "Exchange-rate lab and generator; effects on households, exporters and importers, exchange-rate risk."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "bewerten zentrale und aktuelle wirtschaftliche Entwicklungen im Rahmen der europäischen Integration. Dabei erkennen sie auch Perspektiven für ihre eigene Lebensplanung, insbesondere auch im Hinblick auf ihre berufliche Orientierung.",
+      "lessons": [
+        "binnenmarkt",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "Four freedoms, the euro and the ECB; tasks on the learner's own education and career plans in the EU."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "competence": "analysieren journalistische Texte und interpretieren Karikaturen zu Themen der internationalen wirtschaftlichen Verflechtung, z. B. im Hinblick auf ihre Aussagekraft und die Intention des Autors, auch im Rahmen ihrer politischen Meinungsbildung.",
+      "lessons": [
+        "freihandel-protektionismus",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "A tariff commentary analysed in a case and a described euro cartoon analysed in three steps."
+    },
+    {
+      "track": "andere",
+      "lb": "4",
+      "competence": "analysieren und bewerten aktuelle wirtschaftliche und rechtliche Entwicklungen auf der Grundlage ihrer Fachkenntnisse. Dabei berücksichtigen sie auch Entwicklungen im Bereich der Digitalisierung.",
+      "lessons": [
+        "zukunftstrends"
+      ],
+      "status": "implemented",
+      "evidence": "Trend or hype, five analysis questions applied to work, finance, the world economy, resources and EU digital law."
+    },
+    {
+      "track": "andere",
+      "lb": "4",
+      "competence": "entwickeln Zukunftsszenarien und Gestaltungsoptionen und beurteilen diese vor dem Hintergrund der jeweiligen Voraussetzungen und Rahmenbedingungen.",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "Scenario technique in five steps, scenario funnel, options judged against preconditions."
+    },
+    {
+      "track": "andere",
+      "lb": "4",
+      "competence": "wirken als mündige Staatsbürger an der Gestaltung der ökonomischen Zukunft verantwortungsbewusst mit.",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "supported",
+      "evidence": "The lesson shows ways to take part (elections, petitions, youth parliaments, consumption, career choice) and asks for an own proposal; taking part happens outside the app."
+    }
+  ],
+  "contents": [
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Preisfunktionen, z. B. Allokation, Koordination, Signal",
+      "lessons": [
+        "preisfunktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Signal, allocation, coordination and selection with lab and cases."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "freie Marktwirtschaft und Zentralverwaltungswirtschaft",
+      "lessons": [
+        "wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Both models compared on ownership, planning and prices."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Grenzen und Risiken der Lenkung durch den Markt: u. a. externe Effekte, öffentliche Güter, unvollkommener Wettbewerb, soziale Probleme",
+      "lessons": [
+        "externe-effekte",
+        "oeffentliche-gueter",
+        "marktmacht-soziales"
+      ],
+      "status": "implemented",
+      "evidence": "External effects, public goods, imperfect competition and social problems, one lesson each or together."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "grundlegende Merkmale der Sozialen Marktwirtschaft: Subsidiarität und Solidarität, Gewährleistung wirtschaftlicher Freiheit und sozialer Ausgleich",
+      "lessons": [
+        "soziale-marktwirtschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Subsidiarity and solidarity, economic freedom and social balance."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Umverteilung in der Sozialen Marktwirtschaft: Steuern und soziale Sicherung; Belastung eines Privathaushalts mit Steuern und Abgaben, u. a. Einkommensteuer",
+      "lessons": [
+        "steuern-umverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Progressive income tax with a model-tariff lab and generator, social contributions and a household example."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Struktur öffentlicher Haushalte, z. B. Bundeshaushalt",
+      "lessons": [
+        "oeffentliche-haushalte"
+      ],
+      "status": "implemented",
+      "evidence": "Budget right, revenue and expenditure by Einzelplan, debt brake, budget cycle; research on bundeshaushalt.de."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Kreislaufmodell einer geschlossenen Volkswirtschaft mit staatlicher Aktivität",
+      "lessons": [
+        "wirtschaftskreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Closed economy with households, firms, state and banks; S = I + (G − T)."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Sparen und Investieren: Bedeutung für das Wachstum der Wirtschaft",
+      "lessons": [
+        "sparen-investieren"
+      ],
+      "status": "implemented",
+      "evidence": "Saving finances investment; capital stock and growth in a lab with three goals."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Begriff des Bruttoinlandsprodukts",
+      "lessons": [
+        "bruttoinlandsprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "Definition, intermediate inputs, nominal and real GDP with lab and generator, limits as a welfare measure."
+    },
+    {
+      "track": "WWG",
+      "lb": "1",
+      "content": "Strukturwandel, u. a. als Auswirkung der Digitalisierung",
+      "lessons": [
+        "strukturwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Three sectors, causes including digitalisation, regional consequences."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Gerechtigkeitsbegriff",
+      "lessons": [
+        "recht-gerechtigkeit",
+        "naturrecht-positivismus"
+      ],
+      "status": "implemented",
+      "evidence": "Commutative and distributive justice, merit, need and equal opportunity."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Prinzipien des Rechtsstaats: Rechtssicherheit, Rechtsgleichheit, Rechtsschutz, Unabhängigkeit der Gerichte, Achtung der Grundrechte",
+      "lessons": [
+        "rechtsstaat"
+      ],
+      "status": "implemented",
+      "evidence": "All five principles with the Basic Law articles."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Gliederung des deutschen Rechts: Öffentliches Recht, Privatrecht",
+      "lessons": [
+        "oeffentliches-privatrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Public and private law by the kind of relationship, with courts."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Naturrecht, Rechtspositivismus",
+      "lessons": [
+        "naturrecht-positivismus"
+      ],
+      "status": "implemented",
+      "evidence": "Both positions, Radbruch formula and the eternity clause."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Rechtsfortentwicklung, u. a. infolge fortschreitender Digitalisierung",
+      "lessons": [
+        "recht-digitalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Further development by courts and legislation: right to be forgotten, GDPR, DSA, AI Act."
+    },
+    {
+      "track": "WWG",
+      "lb": "2",
+      "content": "Eigentumsordnung: Privateigentum, Wertvorstellung, Inhalt, Grenzen",
+      "lessons": [
+        "eigentum"
+      ],
+      "status": "implemented",
+      "evidence": "Private property, value judgement, content and limits."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Motive für Freihandel (u. a. absolute und komparative Kostenvorteile) und Protektionismus",
+      "lessons": [
+        "kostenvorteile",
+        "freihandel-protektionismus"
+      ],
+      "status": "implemented",
+      "evidence": "Absolute and comparative cost advantages with a Ricardo lab and generator; motives for protectionism."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "ausgewählte Handelshemmnisse, z. B. Zölle, Kontingente, Exportsubventionen",
+      "lessons": [
+        "freihandel-protektionismus"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas, export subsidies and non-tariff barriers."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Kreislaufmodell einer offenen Volkswirtschaft",
+      "lessons": [
+        "kreislauf-offen"
+      ],
+      "status": "implemented",
+      "evidence": "Y = C + I + G + (X − M) and S = I + (G − T) + (X − M)."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Auswirkungen von Wechselkursschwankungen",
+      "lessons": [
+        "wechselkurse"
+      ],
+      "status": "implemented",
+      "evidence": "Appreciation and depreciation and their effects."
+    },
+    {
+      "track": "WWG",
+      "lb": "3",
+      "content": "Europäische Wirtschafts- und Währungsunion: Freiheiten des Binnenmarktes, Vor- und Nachteile einer gemeinsamen Währung, aktuelle politische Entwicklungen",
+      "lessons": [
+        "binnenmarkt",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "Four freedoms, advantages and disadvantages of a common currency, current developments."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Akteure des Geld- und Kapitalmarktes, z. B. Kreditinstitute, Börse, Crowdfunding-Plattformen",
+      "lessons": [
+        "kapitalmarkt-akteure"
+      ],
+      "status": "implemented",
+      "evidence": "Credit institutions, stock exchange and crowdfunding platforms."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Sparmotive, z. B. Altersvorsorge, Zwecksparen, Vermögensbildung",
+      "lessons": [
+        "anlageentscheidungen"
+      ],
+      "status": "implemented",
+      "evidence": "Old-age provision, saving for a purpose, emergency reserve and wealth building."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "Kriterien der Geldanlage, insbesondere Rentabilität, Liquidität, Sicherheit, ethische Aspekte",
+      "lessons": [
+        "anlageentscheidungen",
+        "anlageformen"
+      ],
+      "status": "implemented",
+      "evidence": "Profitability, liquidity, security and ethical aspects."
+    },
+    {
+      "track": "WWG",
+      "lb": "4",
+      "content": "ausgewählte Formen der Geldanlage",
+      "lessons": [
+        "anlageformen"
+      ],
+      "status": "implemented",
+      "evidence": "Overnight and fixed deposits, bonds, shares, funds and ETFs, crypto assets as a warning."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "Institutionen: Begriff, interne und externe Institutionen",
+      "lessons": [
+        "institutionen"
+      ],
+      "status": "implemented",
+      "evidence": "Definition, internal and external institutions."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "Grundannahmen: beschränkte Rationalität, Transaktionskosten",
+      "lessons": [
+        "transaktionskosten"
+      ],
+      "status": "implemented",
+      "evidence": "Bounded rationality and three kinds of transaction costs."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "Informationsasymmetrien, Prinzipal-Agent-Theorie, adverse Selektion, moralisches Risiko",
+      "lessons": [
+        "informationsasymmetrien"
+      ],
+      "status": "implemented",
+      "evidence": "Principal-agent theory, adverse selection with a lemons lab, moral hazard."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "spieltheoretische Grundmodelle: Gefangenendilemma, Koordinationsspiele, Taube-Falke-Spiele",
+      "lessons": [
+        "gefangenendilemma",
+        "koordination-taube-falke"
+      ],
+      "status": "implemented",
+      "evidence": "Prisoner's dilemma, coordination and hawk-dove games in a matrix lab with four goals."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "Darstellung von Spielen in 2x2-Matrizen",
+      "lessons": [
+        "gefangenendilemma",
+        "koordination-taube-falke"
+      ],
+      "status": "implemented",
+      "evidence": "Games written as 2x2 matrices with payoffs for both players; a game generator on two levels."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "dominante und dominierte Strategien",
+      "lessons": [
+        "gefangenendilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Dominant and dominated strategies derived from the matrix."
+    },
+    {
+      "track": "WWG",
+      "lb": "5",
+      "content": "Nash-Gleichgewicht, Pareto-Optimum",
+      "lessons": [
+        "gefangenendilemma",
+        "koordination-taube-falke"
+      ],
+      "status": "implemented",
+      "evidence": "Nash equilibrium and Pareto optimum identified in all three models."
+    },
+    {
+      "track": "WWG",
+      "lb": "6",
+      "content": "aktuelle Entwicklungen und Zukunftstrends in ausgewählten Bereichen, z. B. Arbeitswelt, Finanzmärkte, Wirtschaftsordnung, Weltwirtschaft, Ressourcen",
+      "lessons": [
+        "zukunftstrends",
+        "zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "Work, financial markets, economic order, world economy and resources as fields of analysis."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.1",
+      "content": "alternative Wirtschaftsordnungen, z. B. Gemeinwohlökonomie",
+      "lessons": [
+        "profil-wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Economy for the Common Good and its balance sheet."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.1",
+      "content": "Wirtschaftsordnungen anderer Länder",
+      "lessons": [
+        "profil-wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "USA, Sweden and China compared."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.1",
+      "content": "aktuelle Entwicklungen im Bereich der Sozialen Marktwirtschaft",
+      "lessons": [
+        "profil-wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Eco-social market economy, demography and platforms."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.2",
+      "content": "Aufbau der Gerichtsbarkeit",
+      "lessons": [
+        "profil-gerichte-eu"
+      ],
+      "status": "implemented",
+      "evidence": "Five jurisdictions, the Federal Constitutional Court and the CJEU."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.2",
+      "content": "Einfluss der EU auf nationales Recht",
+      "lessons": [
+        "profil-gerichte-eu"
+      ],
+      "status": "implemented",
+      "evidence": "Regulations, directives, primacy and preliminary references."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.2",
+      "content": "staatliche Eingriffe in das Eigentumsrecht, z. B. Denkmalschutz, Infrastrukturprojekte",
+      "lessons": [
+        "profil-gerichte-eu"
+      ],
+      "status": "implemented",
+      "evidence": "Listed buildings and expropriation for infrastructure."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.3",
+      "content": "weitere Handelstheorien, z. B. Faktorproportionentheorie, Produktlebenszyklustheorie",
+      "lessons": [
+        "profil-handelstheorien"
+      ],
+      "status": "implemented",
+      "evidence": "Heckscher-Ohlin and the product life cycle."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.3",
+      "content": "Entwicklungstheorien",
+      "lessons": [
+        "profil-handelstheorien"
+      ],
+      "status": "implemented",
+      "evidence": "Modernisation, dependency and institutional approaches."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.3",
+      "content": "aktuelle Entwicklungen im Bereich der internationalen wirtschaftlichen Verflechtung",
+      "lessons": [
+        "profil-handelstheorien"
+      ],
+      "status": "implemented",
+      "evidence": "Diversified supply chains, tariff conflicts and supply-chain due diligence."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.4",
+      "content": "Portfoliotheorie und Diversifikation",
+      "lessons": [
+        "profil-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Portfolio lab with correlation and three goals."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.4",
+      "content": "Wertpapieranalyse",
+      "lessons": [
+        "profil-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Fundamental analysis with the P/E ratio and technical analysis."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.4",
+      "content": "Bedeutung von Rating-Agenturen",
+      "lessons": [
+        "profil-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Ratings, their effect on interest and their conflicts of interest."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.5",
+      "content": "Einfluss von Interessengruppen und NGOs auf Institutionen",
+      "lessons": [
+        "profil-institutionen-experimente"
+      ],
+      "status": "implemented",
+      "evidence": "Interest groups, NGOs and the lobby register."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.5",
+      "content": "Bedeutung von externen Institutionen für Wohlstand und Wachstum",
+      "lessons": [
+        "profil-institutionen-experimente"
+      ],
+      "status": "implemented",
+      "evidence": "Inclusive and extractive institutions (Nobel Prize 2024)."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.5",
+      "content": "spieltheoretische Experimente",
+      "lessons": [
+        "profil-institutionen-experimente"
+      ],
+      "status": "implemented",
+      "evidence": "Ultimatum and public-goods games with typical results; running them happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.6",
+      "content": "globale ökonomische Herausforderungen, z. B. durch Klimawandel, Ressourcenverknappung",
+      "lessons": [
+        "profil-globale-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "Climate change as an external effect and global public good; resource scarcity."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.6",
+      "content": "Trends der Zukunftsforschung",
+      "lessons": [
+        "profil-globale-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "Megatrends, Delphi method and wildcards."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Durchführung eines bilingualen Unterrichts, z. B. Business & Economics",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Bilingual lessons happen in class; the app is German only."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Durchführung von Experimenten zur Spieltheorie",
+      "lessons": [
+        "gefangenendilemma",
+        "profil-institutionen-experimente"
+      ],
+      "status": "supported",
+      "evidence": "The lessons describe the games and their typical results; running experiments happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Durchführung ökonomischer Fallstudien und Planspiele",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Every lesson has a case solved in steps; business games and longer case studies happen in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Teilnahme an ökonomischen Wettbewerben",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "Competitions take place outside the app."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Erstellen von Erklärvideos zu wirtschaftlichen und rechtlichen Inhalten",
+      "lessons": [],
+      "status": "supported",
+      "evidence": "The lessons model short explanations; producing explainer videos happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Anwenden der Szenariotechnik",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "supported",
+      "evidence": "The scenario technique is taught in five steps with a worked example; applying it to a project happens in class."
+    },
+    {
+      "track": "WWG",
+      "lb": "7.7",
+      "content": "Durchführung einer Zukunftswerkstatt",
+      "lessons": [
+        "zukunftsszenarien"
+      ],
+      "status": "supported",
+      "evidence": "Scenarios and options give material for a future workshop; the workshop itself happens in class."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Preisfunktionen, z. B. Allokation, Koordination, Signal",
+      "lessons": [
+        "preisfunktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Signal, allocation, coordination and selection with lab and cases."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "freie Marktwirtschaft und Zentralverwaltungswirtschaft",
+      "lessons": [
+        "wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "Both models compared on ownership, planning and prices."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Grenzen und Risiken der Lenkung durch den Markt: u. a. externe Effekte, öffentliche Güter, unvollkommener Wettbewerb, soziale Probleme",
+      "lessons": [
+        "externe-effekte",
+        "oeffentliche-gueter",
+        "marktmacht-soziales"
+      ],
+      "status": "implemented",
+      "evidence": "External effects, public goods, imperfect competition and social problems, one lesson each or together."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "grundlegende Merkmale der Sozialen Marktwirtschaft: Subsidiarität und Solidarität, Gewährleistung wirtschaftlicher Freiheit und sozialer Ausgleich",
+      "lessons": [
+        "soziale-marktwirtschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Subsidiarity and solidarity, economic freedom and social balance."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Umverteilung in der Sozialen Marktwirtschaft: Steuern und soziale Sicherung; Belastung eines Privathaushalts mit Steuern und Abgaben, u. a. Einkommensteuer",
+      "lessons": [
+        "steuern-umverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Progressive income tax with a model-tariff lab and generator, social contributions and a household example."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Struktur öffentlicher Haushalte, z. B. Bundeshaushalt",
+      "lessons": [
+        "oeffentliche-haushalte"
+      ],
+      "status": "implemented",
+      "evidence": "Budget right, revenue and expenditure by Einzelplan, debt brake, budget cycle; research on bundeshaushalt.de."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Kreislaufmodell einer geschlossenen Volkswirtschaft mit staatlicher Aktivität",
+      "lessons": [
+        "wirtschaftskreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Closed economy with households, firms, state and banks; S = I + (G − T)."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Sparen und Investieren: Bedeutung für das Wachstum der Wirtschaft",
+      "lessons": [
+        "sparen-investieren"
+      ],
+      "status": "implemented",
+      "evidence": "Saving finances investment; capital stock and growth in a lab with three goals."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Begriff des Bruttoinlandsprodukts",
+      "lessons": [
+        "bruttoinlandsprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "Definition, intermediate inputs, nominal and real GDP with lab and generator, limits as a welfare measure."
+    },
+    {
+      "track": "andere",
+      "lb": "1",
+      "content": "Strukturwandel, u. a. als Auswirkung der Digitalisierung",
+      "lessons": [
+        "strukturwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Three sectors, causes including digitalisation, regional consequences."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Gerechtigkeitsbegriff",
+      "lessons": [
+        "recht-gerechtigkeit",
+        "naturrecht-positivismus"
+      ],
+      "status": "implemented",
+      "evidence": "Commutative and distributive justice, merit, need and equal opportunity."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Prinzipien des Rechtsstaats: Rechtssicherheit, Rechtsgleichheit, Rechtsschutz, Unabhängigkeit der Gerichte, Achtung der Grundrechte",
+      "lessons": [
+        "rechtsstaat"
+      ],
+      "status": "implemented",
+      "evidence": "All five principles with the Basic Law articles."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Gliederung des deutschen Rechts: Öffentliches Recht, Privatrecht",
+      "lessons": [
+        "oeffentliches-privatrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Public and private law by the kind of relationship, with courts."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Naturrecht, Rechtspositivismus",
+      "lessons": [
+        "naturrecht-positivismus"
+      ],
+      "status": "implemented",
+      "evidence": "Both positions, Radbruch formula and the eternity clause."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Rechtsfortentwicklung, u. a. infolge fortschreitender Digitalisierung",
+      "lessons": [
+        "recht-digitalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Further development by courts and legislation: right to be forgotten, GDPR, DSA, AI Act."
+    },
+    {
+      "track": "andere",
+      "lb": "2",
+      "content": "Eigentumsordnung: Privateigentum, Wertvorstellung, Inhalt, Grenzen",
+      "lessons": [
+        "eigentum"
+      ],
+      "status": "implemented",
+      "evidence": "Private property, value judgement, content and limits."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Motive für Freihandel (u. a. absolute und komparative Kostenvorteile) und Protektionismus",
+      "lessons": [
+        "kostenvorteile",
+        "freihandel-protektionismus"
+      ],
+      "status": "implemented",
+      "evidence": "Absolute and comparative cost advantages with a Ricardo lab and generator; motives for protectionism."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "ausgewählte Handelshemmnisse, z. B. Zölle, Kontingente, Exportsubventionen",
+      "lessons": [
+        "freihandel-protektionismus"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas, export subsidies and non-tariff barriers."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Kreislaufmodell einer offenen Volkswirtschaft",
+      "lessons": [
+        "kreislauf-offen"
+      ],
+      "status": "implemented",
+      "evidence": "Y = C + I + G + (X − M) and S = I + (G − T) + (X − M)."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Auswirkungen von Wechselkursschwankungen",
+      "lessons": [
+        "wechselkurse"
+      ],
+      "status": "implemented",
+      "evidence": "Appreciation and depreciation and their effects."
+    },
+    {
+      "track": "andere",
+      "lb": "3",
+      "content": "Europäische Wirtschafts- und Währungsunion: Freiheiten des Binnenmarktes, Vor- und Nachteile einer gemeinsamen Währung, aktuelle politische Entwicklungen",
+      "lessons": [
+        "binnenmarkt",
+        "waehrungsunion"
+      ],
+      "status": "implemented",
+      "evidence": "Four freedoms, advantages and disadvantages of a common currency, current developments."
+    },
+    {
+      "track": "andere",
+      "lb": "4",
+      "content": "aktuelle Entwicklungen und Zukunftstrends in ausgewählten Bereichen, z. B. Arbeitswelt, Finanzmärkte, Wirtschaftsordnung, Weltwirtschaft, Ressourcen",
+      "lessons": [
+        "zukunftstrends",
+        "zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "Work, financial markets, economic order, world economy and resources as fields of analysis."
+    }
+  ],
+  "optional_lessons": []
+}

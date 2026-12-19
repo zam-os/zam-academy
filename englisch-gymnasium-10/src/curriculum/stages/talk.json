@@ -1,0 +1,564 @@
+[
+	{
+		"id": "e10-podcast-scotland",
+		"stage": "talk",
+		"title": "Notes from a Scotland podcast",
+		"skill": "Einen längeren Podcast über Schottland in zwei Durchgängen hören, Global- und Detailinformationen notieren und die Absicht des Sprechers erfassen.",
+		"bindings": [
+			"1.1",
+			"4"
+		],
+		"sourceIds": [
+			"lp",
+			"visitscotland",
+			"scotland-org"
+		],
+		"paragraphs": [
+			"Beim ersten Durchgang hörst du nur auf das Große: Worum geht es, welche Stimmung herrscht, wo gibt es einen Wendepunkt? Du notierst Stichwörter, keine ganzen Sätze. Beim zweiten Durchgang ergänzt du Details wie Zahlen, Namen und Orte. So trennst du Globalverstehen vom Detailverstehen.",
+			"Ein Podcast hat eine Absicht: informieren, unterhalten oder überzeugen. Achte auf Signalwörter wie actually, in fact oder the point is und auf die Satzmelodie. Sie verraten, was dem Sprecher wichtig ist und wie er zu seinem Thema steht.",
+			"Abkürzungen und Symbole sparen Zeit: b/c für because, → für eine Folge, + für einen Vorteil. Schreibe das Transkript erst nach dem Hören mit, damit du wirklich zuhörst und nicht nur mitliest."
+		],
+		"material": "Welcome back to Travel Notes. Today we are heading north, to Scotland. Many visitors arrive in Edinburgh and head straight for the castle, but the real surprise comes when you leave the cities. In the Highlands the roads turn single track, and the mountains rise straight out of the lochs. Ben Nevis, the highest peak in the British Isles, is often wrapped in cloud. Actually, the weather is the main character here: you can get four seasons in one afternoon. The point is this: Scotland is not a museum. It is a living country with its own parliament, its own languages and a very strong sense of humour. So pack a rain jacket, leave the schedule loose, and talk to people. That is where the best stories start.",
+		"materialLabel": "Originaler Podcast-Text (Übungsskript, keine echte Aufnahme)",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do you note after the FIRST listening of a longer podcast?",
+			"answer": "The topic, the mood and the turning point.",
+			"wrong": [
+				"Every number, name and place in full sentences.",
+				"Only the title of the podcast."
+			],
+			"explanation": "Der erste Durchgang dient dem Globalverstehen. Details wie Zahlen und Namen ergänzt du im zweiten Durchgang."
+		},
+		"takeaway": "Zwei Durchgänge: erst das Große (Thema, Stimmung, Wendepunkt), dann die Details (Zahlen, Namen, Orte). Notiere Stichwörter mit Abkürzungen und Symbolen.",
+		"practice": [
+			{
+				"prompt": "Write the abbreviation for because: ___ (Abkürzung, die beim Notieren Zeit spart)",
+				"answers": [
+					"b/c",
+					"bc"
+				],
+				"feedback": "b/c ist eine gängige Abkürzung für because in Notizen."
+			},
+			{
+				"prompt": "The speaker says the weather is the main ___ of the show. (Nomen: Hauptfigur)",
+				"answers": [
+					"character"
+				],
+				"feedback": "Character bedeutet hier Figur oder Hauptrolle; das Wetter bestimmt die Stimmung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen twice. After the first pass write three keywords for the gist. After the second pass add two details (a place and a fact). Use abbreviations.",
+				"model": "Gist: Scotland trip, wild nature, weather changes. Details: Ben Nevis = highest peak; Edinburgh = capital with castle. Note: pack rain jacket, talk to locals.",
+				"criteria": [
+					"Drei Stichwörter zum Globalinhalt stehen zuerst.",
+					"Zwei Details (Ort und Fakt) sind ergänzt.",
+					"Abkürzungen oder Symbole werden verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A friend only has one minute. Mediate the podcast for them in English: give the gist, one surprising detail and the speaker’s aim. Do not read the transcript.",
+				"model": "The podcast says Scotland is a living country, not a museum. Surprisingly, the weather can show four seasons in one afternoon in the Highlands. The speaker wants us to travel flexibly and talk to locals rather than follow a fixed schedule.",
+				"criteria": [
+					"Der Globalinhalt ist in einem Satz erfasst.",
+					"Ein überraschendes Detail ist ausgewählt.",
+					"Die Absicht des Sprechers ist benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zwei Durchgänge und die Absicht: Was notierst du wann?",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Gist · first pass",
+						"note": "Im ersten Durchgang geht es um Thema, Stimmung und Wendepunkt."
+					},
+					{
+						"id": "detail",
+						"label": "Details · second pass",
+						"note": "Im zweiten Durchgang ergänzt du Zahlen, Namen und Orte."
+					},
+					{
+						"id": "aim",
+						"label": "Aim and mood",
+						"note": "Signalwörter und Satzmelodie zeigen die Absicht des Sprechers."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "aim",
+					"label": "Woran erkennst du, was dem Sprecher wichtig ist?",
+					"explanation": "Signalwörter wie the point is und die Satzmelodie verraten Absicht und Stimmung."
+				},
+				{
+					"answer": "gist",
+					"label": "Was notierst du beim ersten Durchgang?",
+					"explanation": "Beim ersten Hören notierst du das Große: Thema, Stimmung und Wendepunkt."
+				},
+				{
+					"answer": "detail",
+					"label": "Wann ergänzt du Zahlen und Namen?",
+					"explanation": "Details wie Zahlen, Namen und Orte ergänzt du im zweiten Durchgang."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-discussion",
+		"stage": "talk",
+		"title": "Keep the conversation going",
+		"skill": "Sich an längeren Gesprächen beteiligen, zum Standpunkt anderer Stellung nehmen und Gesprächsstrategien wie speech fillers und repair strategies einsetzen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"speaking": true,
+		"paragraphs": [
+			"In einer Diskussion musst du nicht sofort perfekt antworten. Speech fillers wie well, let me think oder that is a good point verschaffen dir Zeit und zeigen, dass du zuhörst. Sie halten das Gespräch am Laufen, während du deine Antwort ordnest.",
+			"Repair strategies helfen, wenn etwas hakt: Sorry, could you say that again? oder What I mean is … korrigieren Missverständnisse. Du kannst auch umformulieren: Let me put it another way. So bleibst du spontan und situationsgerecht, ohne den Faden zu verlieren.",
+			"Nimm zum Standpunkt anderer Stellung, bevor du deinen eigenen nennst: I see your point, but … oder I agree up to a point, however … . Das zeigt Respekt und macht deine eigene Position klarer."
+		],
+		"material": "A: I think school should start later. Teenagers need more sleep. B: That is a good point. Let me think … I see what you mean, but buses run on a fixed schedule. A: Sorry, could you say that again? B: What I mean is, the buses cannot change easily. A: I agree up to a point. However, maybe we could try a later start once a week. B: Well, that is worth testing. Let us put it another way: a small trial first.",
+		"materialLabel": "Originaler Dialog einer Klassendiskussion (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase is a repair strategy when you did not understand something?",
+			"answer": "Sorry, could you say that again?",
+			"wrong": [
+				"That is a good point.",
+				"I agree up to a point."
+			],
+			"explanation": "Eine repair strategy behebt ein Verständnisproblem. Die anderen beiden nehmen zum Standpunkt Stellung oder zeigen Zustimmung."
+		},
+		"takeaway": "Speech fillers (well, let me think) verschaffen Zeit; repair strategies (could you say that again?, what I mean is …) beheben Missverständnisse. Nimm erst zum anderen Standpunkt Stellung, dann nenne deinen eigenen.",
+		"practice": [
+			{
+				"prompt": "___ me think, I am not sure about that. (speech filler, der Zeit verschafft)",
+				"answers": [
+					"let",
+					"Let"
+				],
+				"feedback": "Let me think ist ein speech filler, der dir Zeit zum Ordnen der Antwort gibt."
+			},
+			{
+				"prompt": "What I ___ is, the buses cannot change easily. (repair strategy: umformulieren)",
+				"answers": [
+					"mean"
+				],
+				"feedback": "What I mean is … formuliert eine Aussage um und behebt ein Missverständnis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a short discussion turn (4–6 lines) about later school start. Use one speech filler, one repair strategy and one phrase that responds to the other view.",
+				"model": "A: Well, let me think. I see your point about sleep, but the buses are fixed. B: Sorry, could you say that again? A: What I mean is, transport is the problem. B: I agree up to a point. However, a weekly trial could work.",
+				"criteria": [
+					"Ein speech filler ist verwendet.",
+					"Eine repair strategy ist verwendet.",
+					"Eine Wendung nimmt zum anderen Standpunkt Stellung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "With a partner, discuss whether your class should do a phone-free week. Take turns, respond to each other’s view and repair at least one misunderstanding. Note your own arguments here.",
+				"model": "I see your point that phones distract us, but I use mine to look up words. Let me put it another way: maybe we keep phones for research only. I agree up to a point, however a full week feels too strict. What I mean is, a trial day would show us the effect.",
+				"criteria": [
+					"Eigene Argumente sind notiert.",
+					"Mindestens eine repair strategy ist eingeplant.",
+					"Der Standpunkt des Partners wird aufgegriffen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Zeit gewinnen, reparieren oder Stellung nehmen?",
+				"pieces": [
+					{
+						"id": "filler",
+						"label": "Speech filler",
+						"note": "Well, let me think … verschafft Zeit und zeigt Zuhören."
+					},
+					{
+						"id": "repair",
+						"label": "Repair strategy",
+						"note": "Could you say that again? behebt ein Missverständnis."
+					},
+					{
+						"id": "respond",
+						"label": "Respond to a view",
+						"note": "I see your point, but … nimmt zum Standpunkt Stellung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "respond",
+					"label": "I see your point, but …",
+					"explanation": "Damit nimmst du zum Standpunkt des anderen Stellung, bevor du deinen eigenen nennst."
+				},
+				{
+					"answer": "repair",
+					"label": "Sorry, could you say that again?",
+					"explanation": "Das ist eine repair strategy: Du bittest um Wiederholung, weil du etwas nicht verstanden hast."
+				},
+				{
+					"answer": "filler",
+					"label": "Well, let me think …",
+					"explanation": "Ein speech filler verschafft dir Zeit, ohne das Gespräch abreißen zu lassen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-presentation",
+		"stage": "talk",
+		"title": "Give a clear Referat",
+		"skill": "Ein Referat zu einem historischen oder aktuellen Thema strukturiert und adressatengerecht aufbauen, mediale Mittel gezielt einsetzen und auf Nachfragen reagieren.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"speaking": true,
+		"paragraphs": [
+			"Ein gutes Referat hat einen roten Faden: Einleitung (Thema und Leitfrage), Hauptteil (zwei bis drei belegte Punkte) und Schluss (Fazit und eine Frage ans Publikum). Signposts wie first, moving on, to sum up führen die Zuhörerschaft durch den Vortrag.",
+			"Setze mediale Mittel gezielt ein: ein Bild, ein kurzes Zitat oder ein Diagramm pro Punkt, nicht alles auf einmal. Weniger Folien mit klaren Aussagen wirken besser als vollgestopfte Seiten. Du sprichst weitgehend frei und nutzt die Folien nur als Stütze.",
+			"Bereite dich auf Nachfragen vor: Überlege zwei mögliche Fragen und eine knappe Antwort. Wenn du etwas nicht weißt, sag das ehrlich und biete an, es nachzureichen. Das wirkt souveräner als eine erfundene Antwort."
+		],
+		"material": "Good morning. Today I will ask: why did the Civil Rights Movement change the USA? First, I will look at the Montgomery Bus Boycott. Moving on, I will show how the March on Washington led to new laws. To sum up, non-violent protest turned moral pressure into political change. Here is one photo from 1963. Now I am happy to take your questions.",
+		"materialLabel": "Originaler Referats-Entwurf mit Signposts (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase is a signpost that moves to the next point?",
+			"answer": "Moving on, …",
+			"wrong": [
+				"To sum up, …",
+				"Good morning."
+			],
+			"explanation": "Moving on leitet zum nächsten Punkt über. To sum up leitet den Schluss ein, Good morning die Einleitung."
+		},
+		"takeaway": "Einleitung mit Leitfrage, Hauptteil mit zwei bis drei belegten Punkten, Schluss mit Fazit. Signposts (first, moving on, to sum up) führen durch den Vortrag; ein mediales Mittel pro Punkt; Nachfragen vorbereiten.",
+		"practice": [
+			{
+				"prompt": "___ sum up, non-violent protest changed the law. (Signpost für den Schluss)",
+				"answers": [
+					"to",
+					"To"
+				],
+				"feedback": "To sum up leitet das Fazit am Ende des Referats ein."
+			},
+			{
+				"prompt": "___, I will look at the bus boycott. (Signpost für den ersten Punkt)",
+				"answers": [
+					"first",
+					"First"
+				],
+				"feedback": "First kündigt den ersten Punkt im Hauptteil an."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Outline a three-minute Referat on a historical event or person you know. Write the guiding question, three signposted points and a closing question. Add one media idea per point.",
+				"model": "Question: how did Rosa Parks spark a boycott? First, her arrest in 1955 (photo). Moving on, the 381-day bus boycott (timeline). To sum up, the Supreme Court ended segregation on buses (document). Closing question: what makes non-violent protest work?",
+				"criteria": [
+					"Eine Leitfrage steht am Anfang.",
+					"Drei Punkte sind mit Signposts verbunden.",
+					"Ein mediales Mittel ist pro Punkt geplant."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a Referat on a current development (society, politics or the digital world). Plan your free delivery, two likely follow-up questions with short answers, and note them here. Do not read a full script.",
+				"model": "Topic: how social media changes political debate. Points: reach, speed, risk of misinformation. Likely question one: is it mostly good or bad? Answer: both, it depends on source checks. Question two: what can pupils do? Answer: verify before sharing. I will speak from keywords, not a script.",
+				"criteria": [
+					"Das Thema ist eine aktuelle Entwicklung.",
+					"Zwei Nachfragen mit knappen Antworten sind vorbereitet.",
+					"Der Vortrag ist als freies Sprechen geplant."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Einleitung, Hauptteil, Schluss: Wohin gehört der Baustein?",
+				"pieces": [
+					{
+						"id": "intro",
+						"label": "Guiding question",
+						"note": "Die Einleitung nennt Thema und Leitfrage."
+					},
+					{
+						"id": "body",
+						"label": "Signposted points",
+						"note": "Der Hauptteil verbindet zwei bis drei belegte Punkte mit Signposts."
+					},
+					{
+						"id": "end",
+						"label": "Closing question",
+						"note": "Der Schluss gibt ein Fazit und eine Frage ans Publikum."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "end",
+					"label": "Now I am happy to take your questions.",
+					"explanation": "Das gehört zum Schluss: Fazit und Öffnung für Nachfragen."
+				},
+				{
+					"answer": "body",
+					"label": "First … Moving on … To sum up …",
+					"explanation": "Signposts verbinden die Punkte im Hauptteil und führen durch den Vortrag."
+				},
+				{
+					"answer": "intro",
+					"label": "Today I will ask: why did …?",
+					"explanation": "Die Leitfrage steht in der Einleitung und gibt dem Referat einen roten Faden."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-oral-mediation",
+		"stage": "talk",
+		"title": "Pass on a German podcast",
+		"skill": "Den Inhalt eines deutschen Podcasts oder Fernsehbeitrags über Schottland sinngemäß und adressatengerecht ins Englische übertragen und dabei Aspekte auswählen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"visitscotland"
+		],
+		"paragraphs": [
+			"Sprachmittlung heißt nicht Wort für Wort übersetzen. Du wählst aus, was dein Gegenüber braucht, und gibst den Sinn in eigenen Worten wieder. Ein englischer Freund muss nicht jedes deutsche Detail hören, sondern das Wesentliche in natürlicher Reihenfolge.",
+			"Kulturspezifisches erklärst du kurz: Ein clan ist eine schottische Verwandtschaftsgruppe, kein Fußballverein. Wenn ein Begriff fehlt, umschreibst du ihn: a loch is a lake, a ben is a mountain. So bleibt der Text verständlich, ohne dass du steckenbleibst.",
+			"Achte auf Adressatenbezug: Sprichst du mit einem Freund, ist der Ton locker; mit einer Lehrkraft eher neutral. Wähle die Informationen, die zur Situation passen, und lass Unwichtiges weg."
+		],
+		"material": "Aus einem deutschen Reise-Podcast: „Schottland ist mehr als Edinburgh. In den Highlands sprechen manche Menschen noch Gälisch, eine alte keltische Sprache. Ein Clan war früher eine große Verwandtschaftsgruppe mit eigenem Gebiet. Heute trifft man sich zu Highland Games, wo Baumstämme geworfen werden. Die Hauptstadt Edinburgh hat ein eigenes Parlament, das seit 1999 wieder tagt. Viele Besucher unterschätzen das Wetter: Es kann an einem Tag viermal wechseln.“",
+		"materialLabel": "Deutscher Podcast-Ausschnitt (Übungstext) für die Sprachmittlung ins Englische",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Your English friend does not know the word clan. What is the best mediation?",
+			"answer": "A clan is a large Scottish family group with its own historic territory.",
+			"wrong": [
+				"A clan is a Scottish football team.",
+				"Clan is clan, you cannot explain it."
+			],
+			"explanation": "Du umschreibst den kulturspezifischen Begriff sinngemäß und adressatengerecht, statt ihn falsch zu übersetzen oder aufzugeben."
+		},
+		"takeaway": "Sprachmittlung: Sinn in eigenen Worten, Aspekte auswählen, Kulturspezifisches kurz erklären (clan = family group, loch = lake, ben = mountain). Ton an den Adressaten anpassen.",
+		"practice": [
+			{
+				"prompt": "A loch is a Scottish word for a ___. (Englische Umschreibung)",
+				"answers": [
+					"lake"
+				],
+				"feedback": "Loch wird im Englischen als lake umschrieben."
+			},
+			{
+				"prompt": "A ben is a Scottish word for a ___. (Englische Umschreibung)",
+				"answers": [
+					"mountain"
+				],
+				"feedback": "Ben wird im Englischen als mountain umschrieben, zum Beispiel Ben Nevis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mediate the German podcast for an English friend in 4–5 sentences. Select the key points and explain clan and Gaelic briefly. Use a friendly tone.",
+				"model": "Scotland is more than Edinburgh. In the Highlands some people still speak Gaelic, an old Celtic language. A clan used to be a big family group with its own land. Today people meet at Highland Games. Edinburgh has had its own parliament again since 1999, and the weather can change four times a day.",
+				"criteria": [
+					"Die Kernaussagen sind ausgewählt und sinngemäß wiedergegeben.",
+					"Clan und Gälisch sind kurz erklärt.",
+					"Der Ton passt zu einem Freund."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A Scottish exchange partner asks what Germans find surprising about Scotland. Mediate the podcast and add one culture-specific aspect you explain in your own words. Note your version here.",
+				"model": "Germans are often surprised that Scotland has its own parliament and its own languages. I would explain that Gaelic is a Celtic language, not a dialect of English, and that a clan is a historic family group. The Highland Games keep some of these traditions alive today.",
+				"criteria": [
+					"Der Inhalt ist sinngemäß und adressatengerecht übertragen.",
+					"Ein kulturspezifischer Aspekt ist in eigenen Worten erklärt.",
+					"Unwichtige Details sind weggelassen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Auswählen, umschreiben, anpassen: Was ist Sprachmittlung?",
+				"pieces": [
+					{
+						"id": "select",
+						"label": "Select key points",
+						"note": "Du wählst aus, was das Gegenüber braucht, statt alles zu übersetzen."
+					},
+					{
+						"id": "paraphrase",
+						"label": "Paraphrase culture",
+						"note": "Kulturspezifisches wie clan oder loch erklärst du kurz in eigenen Worten."
+					},
+					{
+						"id": "adapt",
+						"label": "Adapt the tone",
+						"note": "Der Ton passt sich an Adressat und Situation an."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "paraphrase",
+					"label": "A clan is a large family group.",
+					"explanation": "Das ist eine Umschreibung eines kulturspezifischen Begriffs in eigenen Worten."
+				},
+				{
+					"answer": "select",
+					"label": "Leave out the minor details.",
+					"explanation": "Sprachmittlung wählt die wesentlichen Aspekte aus, statt Wort für Wort zu übersetzen."
+				},
+				{
+					"answer": "adapt",
+					"label": "Speak loosely to a friend.",
+					"explanation": "Der Ton wird an den Adressaten angepasst: locker zum Freund, neutral zur Lehrkraft."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-written-mediation",
+		"stage": "talk",
+		"title": "Mediate a German article",
+		"skill": "Einen deutschen Zeitungsartikel über aktuelle Aspekte der Jugendkultur sinngemäß ins Englische übertragen und kulturspezifische Begriffe wie Hotel Mama und Spießer darstellen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"bpb"
+		],
+		"paragraphs": [
+			"Schriftliche Sprachmittlung überträgt einen Text sinngemäß für einen bestimmten Adressaten. Du wählst die Informationen aus, die zur Aufgabe passen, und ordnest sie neu, statt Satz für Satz zu übersetzen. Ein englischer Jugendlicher braucht andere Erklärungen als ein deutscher Leser.",
+			"Kulturspezifische Begriffe stellst du dar, indem du sie umschreibst oder ein kurzes Beispiel gibst: Hotel Mama describes young adults who still live with their parents and enjoy full service. Spießer is a narrow-minded person who dislikes anything new. So versteht dein Gegenüber den Begriff, ohne ihn zu kennen.",
+			"Nutze Hilfsmittel wie ein Wörterbuch, wenn ein Wort fehlt, und prüfe, ob deine Umschreibung wirklich den Sinn trifft. Achte auf einen passenden Register und auf Kohärenz: Der vermittelte Text soll wie ein eigenständiger englischer Text wirken."
+		],
+		"material": "Aus einer deutschen Zeitung: „Viele junge Erwachsene wohnen länger bei den Eltern – das sogenannte Hotel Mama. Rund um die Uhr gibt es dort Essen und Wäsche. Gleichzeitig gelten junge Leute, die früh ausziehen, als selbständig. Wer Neues ablehnt und an alten Gewohnheiten festhält, wird schnell als Spießer bezeichnet. Jugendkultur heute ist geprägt von digitalen Medien und der Frage, wann man eigentlich erwachsen ist.“",
+		"materialLabel": "Deutscher Zeitungs-Ausschnitt (Übungstext) für die schriftliche Sprachmittlung",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How do you best render Hotel Mama for an English reader?",
+			"answer": "Hotel Mama: young adults living with their parents who still cook and clean for them.",
+			"wrong": [
+				"Hotel Mama: a cheap hotel for mothers.",
+				"Hotel Mama: a hotel chain in Germany."
+			],
+			"explanation": "Du stellst den kulturspezifischen Begriff durch eine Umschreibung dar, statt ihn wörtlich und damit falsch zu übersetzen."
+		},
+		"takeaway": "Schriftliche Sprachmittlung: Informationen auswählen und neu ordnen, kulturspezifische Begriffe umschreiben (Hotel Mama, Spießer), Hilfsmittel nutzen, auf Register und Kohärenz achten.",
+		"practice": [
+			{
+				"prompt": "Spießer describes a narrow-___ person who dislikes anything new. (Adjektiv)",
+				"answers": [
+					"minded"
+				],
+				"feedback": "Narrow-minded bedeutet engstirnig und trifft den Sinn von Spießer."
+			},
+			{
+				"prompt": "Young adults who live with their parents and enjoy full ___ live in Hotel Mama. (Nomen: Service)",
+				"answers": [
+					"service"
+				],
+				"feedback": "Full service beschreibt Essen und Wäsche durch die Eltern."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mediate the German article into a short English paragraph (5–6 sentences) for an English-speaking teen blog. Explain Hotel Mama and Spießer in your own words.",
+				"model": "Many young Germans live with their parents longer than before. They call it Hotel Mama, because parents still cook and do the laundry. Moving out early is seen as independent. Someone who rejects anything new is called a Spießer, a narrow-minded person. Today youth culture is shaped by digital media and the question of when you really become an adult.",
+				"criteria": [
+					"Die Kernaussagen sind sinngemäß übertragen.",
+					"Hotel Mama und Spießer sind in eigenen Worten erklärt.",
+					"Der Text wirkt wie ein eigenständiger englischer Blogbeitrag."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a mediation of a German text about youth culture and gender questions for an English class project. Select two aspects, explain one culture-specific term, and note your English version here.",
+				"model": "German debates about youth culture increasingly ask whether expectations differ for boys and girls. One term is Hotel Mama, meaning young adults who stay with their parents and get full service. Some argue this delays independence, while others say housing costs force it. The debate shows how values about growing up are changing.",
+				"criteria": [
+					"Zwei Aspekte sind ausgewählt und sinngemäß dargestellt.",
+					"Ein kulturspezifischer Begriff ist erklärt.",
+					"Register und Kohärenz passen zum englischen Projekttext."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wörtlich, umschrieben oder ausgewählt?",
+				"pieces": [
+					{
+						"id": "literal",
+						"label": "Word for word",
+						"note": "Wörtliche Übersetzung trifft den kulturspezifischen Sinn oft nicht."
+					},
+					{
+						"id": "paraphrase",
+						"label": "Explain the term",
+						"note": "Eine Umschreibung stellt Hotel Mama oder Spießer verständlich dar."
+					},
+					{
+						"id": "select",
+						"label": "Select and reorder",
+						"note": "Informationen werden ausgewählt und für den Adressaten neu geordnet."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "paraphrase",
+					"label": "Hotel Mama means parents still cook and clean.",
+					"explanation": "Eine Umschreibung stellt den kulturspezifischen Begriff verständlich dar."
+				},
+				{
+					"answer": "literal",
+					"label": "Hotel Mama is a hotel for mothers.",
+					"explanation": "Das ist eine wörtliche, falsche Übersetzung; sie trifft den Sinn nicht."
+				},
+				{
+					"answer": "select",
+					"label": "Pick the points the reader needs.",
+					"explanation": "Schriftliche Sprachmittlung wählt Informationen aus und ordnet sie für den Adressaten neu."
+				}
+			]
+		}
+	}
+]

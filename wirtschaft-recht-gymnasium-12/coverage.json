@@ -1,0 +1,445 @@
+{
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/erhoeht"
+  },
+  "checked": "2026-12-10",
+  "curriculum_sha256": {
+    "gA": "f5d4df2ddebefaa91e17744d5f35dbc9c4001509f1f9e44cf4b1f745aa618db7",
+    "eA": "d8ca59406559c602f5f743f35f4469d033bdb4e8a1873cd6462cdfe1ef31ec26"
+  },
+  "hours": {
+    "gA": {
+      "1": 16,
+      "2": 26,
+      "2.1": 6,
+      "2.2": 12,
+      "2.3": 8,
+      "3": 14,
+      "3.1": 6,
+      "3.2": 8
+    },
+    "eA": {
+      "1": 54,
+      "1.1": 8,
+      "1.2": 16,
+      "1.3": 12,
+      "1.4": 10,
+      "1.5": 8,
+      "2": 40,
+      "2.1": 6,
+      "2.2": 20,
+      "2.3": 14,
+      "3": 18,
+      "3.1": 6,
+      "3.2": 12
+    }
+  },
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "competence": "stellen die Wechselwirkungen unternehmerischer Zielsetzungen vor dem Hintergrund der Interessen verschiedener Gruppen dar. Dabei sind sie sich der Bedeutung einer langfristigen Zielorientierung bewusst.",
+      "lessons": [
+        "unternehmensziele"
+      ],
+      "status": "implemented",
+      "evidence": "Stakeholder goals and short- versus long-term trade-offs."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "competence": "vollziehen unternehmerische Entscheidungen in den Bereichen Beschaffung und Absatz mit Blick auf Kundeninteressen nach. Dabei haben sie auch die Bedeutung ökologischer, sozialer und ethischer Aspekte im Blick.",
+      "lessons": [
+        "beschaffung",
+        "absatz-marktpotenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Supplier checks, customer groups and distribution decisions."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "competence": "analysieren mithilfe einer Break-even-Analyse Auswirkungen von Veränderungen der Erlös- und Kostenstruktur auf die Gewinnsituation eines Unternehmens.",
+      "lessons": [
+        "break-even"
+      ],
+      "status": "implemented",
+      "evidence": "Graph, sensitivity analysis and capacity-limited maximum."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "competence": "beurteilen Investitionsalternativen mithilfe eines statischen Verfahrens und wägen grundlegende Arten der Finanzierung ab. Dabei ist ihnen die Bedeutung weiterer Einflussfaktoren auf eine Investitionsentscheidung bewusst.",
+      "lessons": [
+        "investition",
+        "finanzierung"
+      ],
+      "status": "implemented",
+      "evidence": "Profit and payback comparisons with financing and risk reasoning."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "competence": "analysieren Unternehmen mithilfe ausgewählter Erfolgskennzahlen.",
+      "lessons": [
+        "rentabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Two core ratios, reference values and a one-off adjustment."
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "analysieren die gesamtwirtschaftliche Lage vor dem Hintergrund der Ziele des magischen Vierecks.",
+      "lessons": [
+        "magisches-viereck",
+        "konjunktur"
+      ],
+      "status": "implemented",
+      "evidence": "Indicator dashboard, phase comparison and objective trade-offs."
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "stellen die intendierte Wirkungsweise konkreter wirtschaftspolitischer Maßnahmen auf Wachstum und Beschäftigung dar. Dabei setzen sie ihre Kompetenzen zu volkswirtschaftlichen Modellen ein.",
+      "lessons": [
+        "bip-verwendung",
+        "arbeitsmarkt",
+        "wirtschaftspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "Expenditure model, mismatch analysis and a policy transmission case."
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "bewerten wirtschaftspolitische Maßnahmen aus unterschiedlichen Perspektiven. Dabei ordnen sie diese der nachfrage- bzw. angebotsorientierten Wirtschaftspolitik zu und berücksichtigen mögliche Auswirkungen auf den Staatshaushalt und eine lebenswerte Umwelt.",
+      "lessons": [
+        "wirtschaftspolitik",
+        "arbeitsmarkt"
+      ],
+      "status": "implemented",
+      "evidence": "Comparison with fiscal, employment and environmental effects."
+    },
+    {
+      "track": "gA",
+      "lb": "2.3",
+      "competence": "beurteilen Forderungen der Tarifpartner bei aktuellen Tarifverhandlungen im Hinblick auf ihre möglichen Auswirkungen auf Wachstum und Beschäftigung.",
+      "lessons": [
+        "tarifverhandlungen"
+      ],
+      "status": "supported",
+      "evidence": "Purchasing power, unit labour costs and the hiring response. The worked tariff case models wage, price and employment effects. Research on a live dispute is assigned in the transfer exercise."
+    },
+    {
+      "track": "gA",
+      "lb": "2.3",
+      "competence": "bewerten ausgewählte Zweige der gesetzlichen Sozialversicherung hinsichtlich der Fähigkeit, aktuellen und zukünftigen Herausforderungen begegnen zu können. Dabei berücksichtigen sie insbesondere den Aspekt der Finanzierbarkeit.",
+      "lessons": [
+        "sozialversicherung"
+      ],
+      "status": "implemented",
+      "evidence": "Health and pension context plus a financing-balance simulation."
+    },
+    {
+      "track": "gA",
+      "lb": "3.1",
+      "competence": "wenden bei der Klärung rechtlicher Fragestellungen, insbesondere im Bereich der Kaufhandlung, grundlegende juristische Arbeitstechniken an. Dabei bringen sie auch ihre Kenntnisse über die Systematik des Bürgerlichen Gesetzbuches mit ein.",
+      "lessons": [
+        "kaufhandlung",
+        "gutachtenstil"
+      ],
+      "status": "implemented",
+      "evidence": "Classify acts and apply the cited provisions in a written opinion."
+    },
+    {
+      "track": "gA",
+      "lb": "3.2",
+      "competence": "begründen gesetzliche Ansprüche in konkreten Fallbeispielen. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche.",
+      "lessons": [
+        "herausgabe",
+        "gutglaeubiger-erwerb",
+        "delikt"
+      ],
+      "status": "implemented",
+      "evidence": "Claim, legal basis, application and draft correspondence."
+    },
+    {
+      "track": "gA",
+      "lb": "3.2",
+      "competence": "diskutieren die Möglichkeiten eines gerechten Interessenausgleichs anhand praxisnaher Fallbeispiele vor dem Hintergrund der einschlägigen gesetzlichen Regelungen.",
+      "lessons": [
+        "herausgabe",
+        "gutglaeubiger-erwerb",
+        "delikt"
+      ],
+      "status": "supported",
+      "evidence": "Balance owner, buyer, possessor and injured party interests. Individual legal cases compare the interests. Discussion with other learners takes place separately."
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren die Wechselwirkungen unternehmerischer Zielsetzungen vor dem Hintergrund der Interessen verschiedener Gruppen. Dabei sind sie sich der Bedeutung einer langfristigen Zielorientierung bewusst.",
+      "lessons": [
+        "unternehmensziele"
+      ],
+      "status": "implemented",
+      "evidence": "Stakeholder goals, time horizon and sustainability criteria."
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren Unternehmen im Hinblick auf Kernprozesse sowie die Bedeutung der einzelnen Funktionsbereiche für die Wertschöpfung. Dabei ist ihnen die Verschränkung von Aufbau- und Ablauforganisation bewusst.",
+      "lessons": [
+        "organisation"
+      ],
+      "status": "implemented",
+      "evidence": "Process map, division of functions and value creation."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren den Beschaffungsprozess von Unternehmen im Hinblick auf mögliche Beschaffungsarten sowie auf die Einhaltung ökologischer, sozialer und ethischer Standards bei den Lieferketten.",
+      "lessons": [
+        "beschaffung"
+      ],
+      "status": "implemented",
+      "evidence": "Procurement strategies, supplier selection and due diligence case."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren Produktionsprozesse im Hinblick auf die Umsetzung von Rationalisierung und Individualisierung, z. B. bei einer Betriebserkundung . Dabei ist ihnen der Einfluss der Prozessgestaltung auf Flexibilität, Durchlaufzeit, Qualität und Kosten bewusst.",
+      "lessons": [
+        "produktion"
+      ],
+      "status": "supported",
+      "evidence": "Lean manufacturing, customisation and measurement plan. The production scenario and measurement plan prepare a site visit. Actual observations require a site or classroom project."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren mithilfe einer Break-even-Analyse Auswirkungen von Veränderungen der Erlös- und Kostenstruktur auf die Gewinnsituation eines Unternehmens. Dabei berücksichtigen sie externe entscheidungsrelevante Einflussfaktoren.",
+      "lessons": [
+        "break-even"
+      ],
+      "status": "implemented",
+      "evidence": "Price floors, costs, demand limits and a regulatory change exercise."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren die Marktsituation und ermitteln das Marktpotenzial eines Produkts.",
+      "lessons": [
+        "absatz-marktpotenzial",
+        "abc-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Market sizing assumptions, ABC analysis and portfolio placement."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "stellen die Finanz- und Ertragslage von Unternehmen dar. Dazu berechnen sie geeignete Kennzahlen, auch mithilfe eines Tabellenkalkulationsprogramms.",
+      "lessons": [
+        "jahresabschluss",
+        "rentabilitaet"
+      ],
+      "status": "supported",
+      "evidence": "Balance sheet, income statement, ratios and spreadsheet task. The model covers computation and interpretation. The lesson gives a spreadsheet assignment for an external spreadsheet."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "beurteilen Unternehmen im Branchen- und Zeitvergleich.",
+      "lessons": [
+        "jahresabschluss",
+        "rentabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Timing and sector comparability, one-offs and book-to-market context."
+    },
+    {
+      "track": "eA",
+      "lb": "1.4",
+      "competence": "beurteilen Investitionsalternativen mithilfe statischer und dynamischer Verfahren, wobei sie auch Risikogesichtspunkte und nicht quantifizierbare Einflüsse berücksichtigen.",
+      "lessons": [
+        "investition",
+        "kapitalwert"
+      ],
+      "status": "implemented",
+      "evidence": "Static comparison, NPV and sensitivity to delayed cash flows."
+    },
+    {
+      "track": "eA",
+      "lb": "1.4",
+      "competence": "beurteilen Finanzierungsentscheidungen im Hinblick auf finanzwirtschaftliche Ziele.",
+      "lessons": [
+        "finanzierung",
+        "leverage"
+      ],
+      "status": "implemented",
+      "evidence": "Compare financing sources, returns, independence and liquidity risk."
+    },
+    {
+      "track": "eA",
+      "lb": "1.5",
+      "competence": "analysieren Unternehmen mithilfe verschiedener Analyseinstrumente .",
+      "lessons": [
+        "strategie",
+        "abc-portfolio"
+      ],
+      "status": "implemented",
+      "evidence": "Apply SWOT, ABC and positioning instruments."
+    },
+    {
+      "track": "eA",
+      "lb": "1.5",
+      "competence": "identifizieren mögliche Strategien von Unternehmen. Dabei wird ihnen die Bedeutung des Managements bewusst.",
+      "lessons": [
+        "strategie"
+      ],
+      "status": "implemented",
+      "evidence": "Porter, core competence, delegation and measurable monitoring."
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "analysieren die gesamtwirtschaftliche Lage vor dem Hintergrund der Ziele des magischen Vierecks.",
+      "lessons": [
+        "magisches-viereck",
+        "konjunktur"
+      ],
+      "status": "implemented",
+      "evidence": "Use a cycle model and indicator-specific evaluation."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "stellen die intendierte Wirkungsweise konkreter wirtschaftspolitischer Maßnahmen auf Wachstum und Beschäftigung dar. Dabei setzen sie ihre Kompetenzen zu volkswirtschaftlichen Modellen ein.",
+      "lessons": [
+        "bip-verwendung",
+        "bip-entstehung",
+        "arbeitsmarkt",
+        "arbeitslosigkeit-vertiefung",
+        "wirtschaftspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "Use output and labour market models to explain policy effects."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "zeigen an konkreten wirtschaftspolitischen Maßnahmen Nutzen und Grenzen volkwirtschaftlicher Modelle auf.",
+      "lessons": [
+        "bip-verwendung",
+        "modellgrenzen-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Vary imports, capacity, timing and climate-policy constraints."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "bewerten wirtschaftspolitische Maßnahmen aus unterschiedlichen Perspektiven. Dabei ordnen sie diese der nachfrage- bzw. angebotsorientierten Wirtschaftspolitik zu und berücksichtigen kurz- und langfristige Folgen sowie mögliche Auswirkungen auf den Staatshaushalt und eine lebenswerte Umwelt.",
+      "lessons": [
+        "wirtschaftspolitik",
+        "modellgrenzen-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Compare demand and supply interventions and their longer-term effects."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "stellen anhand staatlicher Maßnahmen zum Umweltschutz mögliche Wechselwirkungen zwischen den Zielen lebenswerte Umwelt und Wachstum dar.",
+      "lessons": [
+        "modellgrenzen-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Examine carbon pricing, transfers and conflicting short-run effects."
+    },
+    {
+      "track": "eA",
+      "lb": "2.3",
+      "competence": "beurteilen Forderungen der Tarifpartner bei aktuellen Tarifverhandlungen im Hinblick auf ihre möglichen Auswirkungen auf Wachstum und Beschäftigung sowie auf die Lohn- und Gewinnquote.",
+      "lessons": [
+        "tarifverhandlungen",
+        "lohnquote"
+      ],
+      "status": "supported",
+      "evidence": "Compare the positions and changes in distributive shares. The tariff case and distribution lesson prepare analysis. Live bargaining data must be researched separately."
+    },
+    {
+      "track": "eA",
+      "lb": "2.3",
+      "competence": "bewerten ausgewählte Zweige der gesetzlichen Sozialversicherung hinsichtlich der Fähigkeit, aktuellen und zukünftigen Herausforderungen begegnen zu können. Dabei berücksichtigen sie insbesondere die Aspekte Finanzierbarkeit und soziale Gerechtigkeit.",
+      "lessons": [
+        "sozialversicherung",
+        "soziale-gerechtigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Compare financing rules, eligibility and competing justice criteria."
+    },
+    {
+      "track": "eA",
+      "lb": "2.3",
+      "competence": "diskutieren alternative Maßnahmen und Konzepte zur sozialen Sicherung vor dem Hintergrund von sozialer Gerechtigkeit und Finanzierbarkeit.",
+      "lessons": [
+        "soziale-gerechtigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Compare a tax-financed floor and universal basic income with explicit criteria. The reform case prepares a discussion with competing justice and financing criteria. Live discussion is a classroom activity."
+    },
+    {
+      "track": "eA",
+      "lb": "3.1",
+      "competence": "wenden bei der Klärung rechtlicher Fragestellungen, insbesondere im Bereich der Kaufhandlung, grundlegende juristische Arbeitstechniken an. Dabei bringen sie auch ihre Kenntnisse über die Systematik des Bürgerlichen Gesetzbuches mit ein.",
+      "lessons": [
+        "kaufhandlung",
+        "gutachtenstil"
+      ],
+      "status": "implemented",
+      "evidence": "Apply transaction models and write a short legal opinion."
+    },
+    {
+      "track": "eA",
+      "lb": "3.2",
+      "competence": "begründen gesetzliche Ansprüche in konkreten Fallbeispielen. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche.",
+      "lessons": [
+        "herausgabe",
+        "gutglaeubiger-erwerb",
+        "delikt",
+        "gefaehrdungshaftung"
+      ],
+      "status": "implemented",
+      "evidence": "Civil-law claims and exercises in written remedies."
+    },
+    {
+      "track": "eA",
+      "lb": "3.2",
+      "competence": "erörtern im Zuge der Subsumtion die Erfüllung von Tatbestandsmerkmalen, die aufgrund des Sachverhalts einer Interpretation bzw. eines Abwägens bedarf. Dabei entwickeln sie ein vertieftes Verständnis für die juristische Arbeits- und Denkweise.",
+      "lessons": [
+        "gutglaeubiger-erwerb",
+        "gefaehrdungshaftung"
+      ],
+      "status": "implemented",
+      "evidence": "Argue from contested facts about good faith and operating risk."
+    },
+    {
+      "track": "eA",
+      "lb": "3.2",
+      "competence": "diskutieren die Möglichkeiten eines gerechten Interessenausgleichs anhand praxisnaher Fallbeispiele vor dem Hintergrund der einschlägigen gesetzlichen Regelungen.",
+      "lessons": [
+        "herausgabe",
+        "gutglaeubiger-erwerb",
+        "delikt",
+        "gefaehrdungshaftung"
+      ],
+      "status": "supported",
+      "evidence": "Balance ownership, transactional trust and risk allocation. The legal cases provide arguments from competing interests. Discussion with other learners takes place separately."
+    }
+  ],
+  "optional_lessons": []
+}

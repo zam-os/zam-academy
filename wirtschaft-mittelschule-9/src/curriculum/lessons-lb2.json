@@ -1,0 +1,337 @@
+[
+  {
+    "id": "ar-tertiarisierung",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 2 · R9 & M9",
+    "title": "Tertiarisierung: der Weg zur Dienstleistungsgesellschaft",
+    "intro": "Vor gut hundert Jahren arbeiteten viele Menschen auf dem Feld, später in Fabriken. Heute arbeiten die meisten in Dienstleistungen. Diesen Wandel nennt man Tertiarisierung.",
+    "paragraphs": [
+      "Die Wirtschaft wird in drei Sektoren eingeteilt. Der primäre Sektor umfasst die Urproduktion: Landwirtschaft, Forstwirtschaft, Fischerei. Der sekundäre Sektor verarbeitet Rohstoffe: Industrie, Handwerk, Bau, Energieversorgung. Der tertiäre Sektor erbringt Dienstleistungen: Handel, Verkehr, Banken, Gesundheit, Bildung, Verwaltung, IT. Tertiarisierung heißt, dass der Anteil des tertiären Sektors an allen Erwerbstätigen wächst, weil Maschinen in Landwirtschaft und Industrie Arbeit übernehmen und Menschen mehr Dienstleistungen nachfragen. Für dich bedeutet das: Viele Ausbildungsplätze liegen heute in Dienstleistungsberufen, und auch in Industrieberufen gehören Beratung, Service und IT immer öfter dazu.",
+      "Beispiel mit Modellzahlen: In einer Gemeinde arbeiten 300 Menschen in der Landwirtschaft, 1.500 in Industrie und Handwerk und 4.200 in Dienstleistungen, zusammen 6.000. Der Anteil des tertiären Sektors beträgt 4.200 : 6.000 · 100 % = 70 %, der sekundäre Sektor kommt auf 25 %, der primäre auf 5 %. Vor 50 Jahren lag der Dienstleistungsanteil dort viel niedriger. Die aktuellen Zahlen für Deutschland und deine Region recherchierst du in der Statistik der Bundesagentur für Arbeit; dort siehst du auch, in welchen Branchen besonders viele Stellen gemeldet sind."
+    ],
+    "takeaway": "Tertiarisierung bedeutet, dass der Anteil der Erwerbstätigen im Dienstleistungssektor wächst, während Urproduktion und Industrie anteilig schrumpfen.",
+    "sourceIds": ["lpr", "lpm", "bastatistik"],
+    "quiz": {
+      "question": "Was versteht man unter Tertiarisierung?",
+      "answer": "Der Anteil der Erwerbstätigen im Dienstleistungssektor nimmt zu.",
+      "wrong": [
+        "Die Industrie verschwindet vollständig aus Deutschland.",
+        "Immer mehr Menschen arbeiten in der Landwirtschaft."
+      ],
+      "explanation": "Tertiär heißt der dritte Sektor, also Dienstleistungen. Industrie gibt es weiter, sie beschäftigt aber anteilig weniger Menschen, weil Maschinen viel Arbeit übernehmen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Sektor?",
+      "instruction": "Ordne jeden Beruf dem Wirtschaftssektor zu, in dem er hauptsächlich arbeitet.",
+      "categories": ["Primär", "Sekundär", "Tertiär"],
+      "entries": [
+        { "text": "Landwirt/in auf einem Milchviehbetrieb", "target": 0, "feedback": "Urproduktion: primärer Sektor." },
+        { "text": "Industriemechaniker/in in einer Maschinenfabrik", "target": 1, "feedback": "Verarbeitung in der Industrie: sekundärer Sektor." },
+        { "text": "Kaufmann/-frau im Einzelhandel", "target": 2, "feedback": "Handel ist eine Dienstleistung: tertiärer Sektor." },
+        { "text": "Forstwirt/in im Staatswald", "target": 0, "feedback": "Forstwirtschaft gehört zur Urproduktion." },
+        { "text": "Medizinische/r Fachangestellte/r", "target": 2, "feedback": "Gesundheit ist eine Dienstleistung." },
+        { "text": "Maurer/in auf dem Bau", "target": 1, "feedback": "Das Baugewerbe zählt zum sekundären Sektor." }
+      ],
+      "conclusion": "Die meisten Berufe auf deiner Liste werden vermutlich im tertiären Sektor liegen; das ist die Tertiarisierung im Kleinen."
+    },
+    "practice": "sectorShares",
+    "tasks": {
+      "1": {
+        "prompt": "In einem Landkreis arbeiten 1.200 Menschen im primären, 9.600 im sekundären und 13.200 im tertiären Sektor. Berechne die Anteile der drei Sektoren in Prozent.",
+        "hints": [
+          "Erst alle Erwerbstätigen addieren.",
+          "Anteil = Sektor : alle · 100 %."
+        ],
+        "model": "Zusammen sind es 1.200 + 9.600 + 13.200 = 24.000 Erwerbstätige. Primär: 1.200 : 24.000 · 100 % = 5 %. Sekundär: 9.600 : 24.000 · 100 % = 40 %. Tertiär: 13.200 : 24.000 · 100 % = 55 %. Die Summe ergibt 100 %.",
+        "criteria": [
+          "Du bildest die richtige Gesamtzahl.",
+          "Du rechnest alle drei Anteile richtig.",
+          "Du prüfst, ob die Summe 100 % ergibt."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre an einem Ausbildungsberuf deiner Wahl, wie sich die Tertiarisierung auf seine Tätigkeiten auswirkt, und leite eine Konsequenz für deine eigene Berufswahl ab.",
+        "hints": [
+          "Welche Dienstleistungsanteile hat der Beruf heute?",
+          "Welche Fähigkeiten werden dadurch wichtiger?"
+        ],
+        "model": "Als Kfz-Mechatroniker/in arbeite ich zwar im Handwerk, aber Kundenberatung, Fehlerdiagnose am Computer und Serviceangebote nehmen zu. Reine Schraubarbeit wird weniger, Kommunikation und IT-Kenntnisse werden wichtiger. Für meine Berufswahl heißt das: Ich achte darauf, dass ich gern mit Menschen spreche und mit Technik am Rechner umgehen kann, auch wenn ich einen handwerklichen Beruf wähle.",
+        "criteria": [
+          "Du nennst Dienstleistungsanteile in einem konkreten Beruf.",
+          "Du erklärst den Zusammenhang mit der Tertiarisierung.",
+          "Du leitest eine persönliche Konsequenz ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ar-globalisierung-technik",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 2 · R9 & M9",
+    "title": "Globalisierung und neue Techniken verändern die Arbeit",
+    "intro": "Dein Handy wurde in Asien montiert, die Software kommt aus den USA, verkauft wird es weltweit. Gleichzeitig übernehmen Roboter und Software Aufgaben, die früher Menschen erledigten.",
+    "paragraphs": [
+      "Globalisierung bedeutet, dass Waren, Dienstleistungen, Kapital, Informationen und Arbeitskräfte immer enger über Ländergrenzen hinweg verflochten sind. Betriebe kaufen weltweit ein, verkaufen in viele Länder und verlagern manche Fertigung dorthin, wo sie günstiger ist. Neue Techniken wie Automatisierung, Robotik, Digitalisierung und künstliche Intelligenz übernehmen vor allem gleichförmige, einfache Tätigkeiten. Dafür entstehen neue Aufgaben in Programmierung, Wartung, Steuerung und Beratung. Beides zusammen führt dazu, dass einfache Arbeitsplätze wegfallen und die Anforderungen an Fachkräfte steigen.",
+      "Beispiel im Lernmodell: Ein Logistikzentrum hat 50 Stellen für einfache Tätigkeiten und 50 Fachkraftstellen. Es automatisiert 40 % der einfachen Tätigkeiten, also fallen 20 Stellen weg. Für je 10 wegfallende Stellen entstehen 6 neue Fachkraftstellen, hier 12. Bildet der Betrieb 60 % der Betroffenen weiter, also 12 Personen, können sie alle neuen Stellen besetzen; 8 Personen müssen sich trotzdem neu orientieren. Ohne Weiterbildung blieben die 12 Fachkraftstellen unbesetzt und 20 Menschen stünden ohne Aufgabe da."
+    ],
+    "takeaway": "Globalisierung und neue Techniken ersetzen vor allem einfache, gleichförmige Tätigkeiten und schaffen anspruchsvollere Aufgaben, für die Weiterbildung nötig ist.",
+    "sourceIds": ["lpr", "lpm", "bibb"],
+    "quiz": {
+      "question": "Welche Tätigkeiten werden durch Automatisierung am ehesten ersetzt?",
+      "answer": "Gleichförmige Routinetätigkeiten wie das Sortieren gleicher Pakete.",
+      "wrong": [
+        "Die Wartung und Programmierung der Roboter.",
+        "Die Beratung von Kundinnen und Kunden mit ungewöhnlichen Wünschen."
+      ],
+      "explanation": "Maschinen und Software sind besonders gut bei Aufgaben, die immer gleich ablaufen. Wartung, Programmierung und individuelle Beratung brauchen dagegen Fachwissen und Urteilsvermögen; dort entstehen neue Stellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ursache des Wandels",
+      "instruction": "Entscheide, ob die Veränderung vor allem durch Globalisierung oder durch neue Techniken entsteht.",
+      "categories": ["Globalisierung", "Neue Techniken"],
+      "entries": [
+        { "text": "Ein Textilbetrieb lässt T-Shirts in Bangladesch nähen statt in Bayern.", "target": 0, "feedback": "Verlagerung ins Ausland wegen niedrigerer Kosten ist Globalisierung." },
+        { "text": "Ein Roboter schweißt Karosserieteile, die früher von Hand geschweißt wurden.", "target": 1, "feedback": "Automatisierung ist eine neue Technik." },
+        { "text": "Ein Maschinenbauer verkauft die Hälfte seiner Anlagen nach China und in die USA.", "target": 0, "feedback": "Weltweiter Absatz ist Globalisierung." },
+        { "text": "Eine Software prüft Rechnungen automatisch, die vorher Sachbearbeiter abtippten.", "target": 1, "feedback": "Digitalisierung ersetzt Routinearbeit im Büro." },
+        { "text": "Ein Mittelständler bezieht Elektronikbauteile aus Taiwan.", "target": 0, "feedback": "Weltweite Beschaffung gehört zur Globalisierung." },
+        { "text": "Im Lager steuert ein Programm fahrerlose Transportfahrzeuge.", "target": 1, "feedback": "Fahrerlose Systeme sind eine neue Technik." }
+      ],
+      "conclusion": "Beide Kräfte wirken oft zusammen: Wer weltweit konkurrieren will, setzt neue Techniken ein, um Kosten zu senken."
+    },
+    "lab": "automationShift",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Betrieb mit 50 einfachen Stellen automatisiert 30 % davon. Pro 10 wegfallende Stellen entstehen 5 neue Fachkraftstellen. Wie viele Stellen fallen weg, wie viele entstehen neu, und wie viele Personen müssen weitergebildet werden, damit alle neuen Stellen intern besetzt sind?",
+        "hints": [
+          "Wegfall = 50 · 30 %.",
+          "Neue Stellen = Wegfall : 10 · 5."
+        ],
+        "model": "50 · 0,3 = 15 Stellen fallen weg. 15 : 10 · 5 = 7,5, also entstehen gerundet 8 neue Fachkraftstellen. Damit alle intern besetzt werden, müssen 8 der 15 Betroffenen weitergebildet werden; 7 Personen müssen sich neu orientieren.",
+        "criteria": [
+          "Du berechnest den Wegfall richtig.",
+          "Du berechnest die neuen Stellen.",
+          "Du ziehst eine Folgerung für Weiterbildung."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Zeitungsartikel steht: „Die Digitalisierung vernichtet Arbeitsplätze.“ Nimm Stellung, indem du Chancen und Risiken für Beschäftigte gegenüberstellst, und begründe, was du daraus für dich ableitest.",
+        "hints": [
+          "Welche Aufgaben fallen weg, welche entstehen?",
+          "Wer profitiert, wer verliert eher?"
+        ],
+        "model": "Die Aussage stimmt nur teilweise. Risiken: Einfache Routinetätigkeiten in Lager, Fertigung und Büro fallen weg; wer keine Qualifikation hat, verliert eher seine Stelle. Chancen: Es entstehen Aufgaben in Programmierung, Wartung, Datenanalyse und Beratung, oft besser bezahlt und weniger körperlich belastend. Für mich heißt das, eine solide Ausbildung zu machen und mich regelmäßig weiterzubilden, damit ich zu denen gehöre, die die neuen Aufgaben übernehmen.",
+        "criteria": [
+          "Du nennst Risiken und Chancen.",
+          "Du beziehst Stellung zur Aussage.",
+          "Du ziehst eine begründete persönliche Folgerung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ar-mobilitaet-lebenslanges-lernen",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 2 · R9 & M9",
+    "title": "Mobilität, Flexibilität und lebenslanges Lernen",
+    "intro": "Wenn sich die Arbeitswelt schnell wandelt, reicht es nicht, einmal einen Beruf zu lernen. Der Lehrplan nennt drei Forderungen an dich: Mobilität, Flexibilität und lebenslanges Lernen.",
+    "paragraphs": [
+      "Mobilität heißt, bereit zu sein, für Ausbildung oder Arbeit zu pendeln oder umzuziehen, etwa wenn der Wunschberuf nur in der nächsten Stadt angeboten wird. Flexibilität heißt, sich auf neue Aufgaben, Arbeitszeiten wie Schichtarbeit oder neue Teams einzustellen. Lebenslanges Lernen heißt, dass du dich nach der Ausbildung immer wieder weiterbildest: durch Schulungen im Betrieb, Kurse oder eine Fortbildung zum Meister oder Fachwirt. Diese Forderungen haben Vorteile (mehr Chancen, höheres Einkommen), aber auch Kosten: Fahrtzeit, weniger Freizeit, Abschied von Freunden.",
+      "Beispiel: Emre findet einen Ausbildungsplatz als Mechatroniker 35 Kilometer entfernt. Mit Bus und Bahn braucht er 45 Minuten pro Strecke. An 5 Tagen sind das 2 · 45 · 5 = 450 Minuten, also 7,5 Stunden pro Woche. In einer Woche mit langem Berufsschultag am Wohnort pendelt er nur an 4 Tagen: 6 Stunden. Emre wägt ab: Ein Ausbildungsplatz im Ort ist in seinem Wunschberuf nicht frei, das Deutschlandticket bezahlt der Betrieb zur Hälfte. Er entscheidet sich für die Mobilität und nutzt die Fahrzeit zum Lernen."
+    ],
+    "takeaway": "Mobilität, Flexibilität und lebenslanges Lernen erweitern deine beruflichen Chancen; den Preis in Fahrzeit, Freizeit und Aufwand wägst du bewusst ab.",
+    "sourceIds": ["lpr", "lpm", "aufstieg"],
+    "quiz": {
+      "question": "Eine Industriekauffrau lernt nach fünf Berufsjahren in einem Abendkurs ein neues Buchhaltungsprogramm. Welche Forderung erfüllt sie?",
+      "answer": "Lebenslanges Lernen.",
+      "wrong": [
+        "Mobilität.",
+        "Tertiarisierung."
+      ],
+      "explanation": "Sie bildet sich nach der Ausbildung weiter, um mit neuen Techniken Schritt zu halten. Das ist lebenslanges Lernen; Mobilität beträfe den Arbeitsort, Tertiarisierung ist kein persönliches Verhalten, sondern ein Wandel der Wirtschaft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Forderung?",
+      "instruction": "Ordne jedes Verhalten der passenden Forderung der Arbeitswelt zu.",
+      "categories": ["Mobilität", "Flexibilität", "Lebenslanges Lernen"],
+      "entries": [
+        { "text": "Lina zieht für ihre Ausbildung von Passau nach Regensburg.", "target": 0, "feedback": "Wohnort wechseln für die Arbeit ist Mobilität." },
+        { "text": "Tom arbeitet ab Herbst im Wechsel Früh- und Spätschicht.", "target": 1, "feedback": "Sich auf neue Arbeitszeiten einstellen ist Flexibilität." },
+        { "text": "Aylin macht nach der Gesellenprüfung die Meisterschule.", "target": 2, "feedback": "Fortbildung nach der Ausbildung ist lebenslanges Lernen." },
+        { "text": "Ben pendelt täglich 40 Minuten in die Kreisstadt.", "target": 0, "feedback": "Pendeln ist räumliche Mobilität." },
+        { "text": "Sara übernimmt nach einer Umstrukturierung Aufgaben im Kundenservice.", "target": 1, "feedback": "Neue Aufgaben übernehmen ist Flexibilität." },
+        { "text": "Jonas belegt einen Onlinekurs zu Steuerungstechnik.", "target": 2, "feedback": "Weiterbildung neben dem Beruf ist lebenslanges Lernen." }
+      ],
+      "conclusion": "Die drei Forderungen hängen zusammen: Wer flexibel bleiben will, muss weiterlernen, und manchmal führt eine neue Aufgabe an einen neuen Ort."
+    },
+    "practice": "commuteTime",
+    "tasks": {
+      "1": {
+        "prompt": "Mia braucht zu ihrem Ausbildungsbetrieb 35 Minuten pro Strecke und fährt an 4 Tagen in der Woche hin. Berechne ihre wöchentliche Fahrzeit in Stunden und Minuten.",
+        "hints": [
+          "Hin und zurück: 2 · 35 Minuten pro Tag.",
+          "Mal 4 Tage, dann durch 60 teilen."
+        ],
+        "model": "Pro Tag 2 · 35 = 70 Minuten. In der Woche 70 · 4 = 280 Minuten. 280 : 60 = 4 Rest 40, also 4 Stunden 40 Minuten, das sind etwa 4,67 Stunden.",
+        "criteria": [
+          "Du rechnest Hin- und Rückweg.",
+          "Du multiplizierst mit den Fahrtagen.",
+          "Du wandelst Minuten richtig in Stunden um."
+        ]
+      },
+      "2": {
+        "prompt": "Dir wird ein Ausbildungsplatz im Wunschberuf 60 Kilometer entfernt angeboten, im Heimatort gibt es nur einen Platz in einem anderen Beruf. Wäge Mobilität gegen den Verbleib im Ort ab und triff eine begründete Entscheidung.",
+        "hints": [
+          "Denke an Fahrtzeit, Kosten, Freizeit und Zukunftschancen.",
+          "Gibt es Hilfen, etwa Azubi-Wohnheime oder Fahrtkostenzuschüsse?"
+        ],
+        "model": "Für den Wunschberuf spricht, dass ich motivierter lerne und später bessere Aussichten habe. Dagegen stehen etwa zwei Stunden Fahrt am Tag, Kosten für das Ticket und weniger Zeit für Verein und Freunde. Ich prüfe, ob der Betrieb das Ticket bezuschusst oder ob ein Azubi-Wohnheim möglich ist. Wenn ja, entscheide ich mich für den Wunschberuf, weil drei Jahre Ausbildung die Grundlage für mein ganzes Berufsleben sind.",
+        "criteria": [
+          "Du nennst Vor- und Nachteile beider Möglichkeiten.",
+          "Du beziehst konkrete Hilfen oder Lösungen ein.",
+          "Du triffst eine begründete Entscheidung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ar-beschaeftigungsverhaeltnisse",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 2 · R9 & M9",
+    "title": "Beschäftigungsverhältnisse im Wandel",
+    "intro": "Nicht jede Arbeit ist eine unbefristete Vollzeitstelle. Teilzeit, Befristung, Minijob, Zeitarbeit und Selbständigkeit gehören zur flexiblen Arbeitswelt dazu, mit Vor- und Nachteilen.",
+    "paragraphs": [
+      "Das Normalarbeitsverhältnis ist eine unbefristete, sozialversicherungspflichtige Vollzeitstelle. Daneben gibt es Teilzeit (weniger Stunden), befristete Verträge (Ende steht vorher fest), geringfügige Beschäftigung im Minijob, Zeitarbeit (Leiharbeit) und Selbständigkeit. Die Minijob-Grenze hängt am Mindestlohn: Mindestlohn mal 130 durch 3, aufgerundet (§ 8 Abs. 1a SGB IV). Bei 13,90 € Mindestlohn seit 1. Januar 2026 sind das 603 € im Monat. In der Zeitarbeit stellt eine Verleihfirma dich an und verleiht dich an einen Einsatzbetrieb, höchstens 18 Monate an denselben Betrieb (§ 1 Abs. 1b AÜG); grundsätzlich gelten dort dieselben Arbeitsbedingungen wie für die Stammbelegschaft (§ 8 AÜG).",
+      "Beispiel: Selin ist 18, besucht die Fachoberschule und jobbt nebenher in einem Café zum Mindestlohn von 13,90 € pro Stunde. Wie viele Stunden darf sie im Monat arbeiten, ohne die Minijob-Grenze von 603 € zu überschreiten? 603 : 13,90 ≈ 43,38, also höchstens 43 Stunden: 43 · 13,90 € = 597,70 €. Mit 44 Stunden käme sie auf 611,60 € und läge über der Grenze. Unter 18 gelten für Schülerjobs die engeren Grenzen des Jugendarbeitsschutzes, und ohne Berufsabschluss besteht noch kein Anspruch auf den Mindestlohn (§ 22 MiLoG). Für Selins Vater ist eine Zeitarbeitsstelle ein Einstieg nach Arbeitslosigkeit: Er hofft, dass der Einsatzbetrieb ihn übernimmt, was in der Praxis vorkommt, aber nicht garantiert ist."
+    ],
+    "takeaway": "Neben dem unbefristeten Vollzeitjob gibt es Teilzeit, Befristung, Minijob bis 603 € im Monat, Zeitarbeit und Selbständigkeit; jede Form bringt mehr Flexibilität, aber oft weniger Sicherheit.",
+    "sourceIds": ["lpr", "lpm", "sgb4_8", "minijob", "milog1", "aueg1", "aueg8"],
+    "quiz": {
+      "question": "Wie wird die Minijob-Grenze nach § 8 SGB IV berechnet?",
+      "answer": "Mindestlohn mal 130 durch 3, aufgerundet auf volle Euro.",
+      "wrong": [
+        "Sie liegt unabhängig vom Mindestlohn immer bei 520 €.",
+        "Mindestlohn mal 40 Stunden mal 4 Wochen."
+      ],
+      "explanation": "Seit 2022 ist die Grenze an den Mindestlohn gekoppelt: Sie entspricht 10 Wochenstunden zum Mindestlohn, umgerechnet auf den Monat (130 : 3). Bei 13,90 € ergibt das 602,33 €, aufgerundet 603 €."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sicher oder flexibel?",
+      "instruction": "Ordne jede Aussage dem Beschäftigungsverhältnis zu, das sie beschreibt.",
+      "categories": ["Normalarbeitsverhältnis", "Minijob", "Zeitarbeit", "Befristung"],
+      "entries": [
+        { "text": "Unbefristet, Vollzeit, voll sozialversichert.", "target": 0, "feedback": "Das ist das Normalarbeitsverhältnis." },
+        { "text": "Höchstens 603 € im Monat, oft als Nebenjob.", "target": 1, "feedback": "Das ist die Geringfügigkeitsgrenze des Minijobs." },
+        { "text": "Angestellt bei einer Verleihfirma, eingesetzt in einem anderen Betrieb.", "target": 2, "feedback": "Das Dreiecksverhältnis kennzeichnet Zeitarbeit." },
+        { "text": "Der Vertrag endet automatisch nach 12 Monaten.", "target": 3, "feedback": "Ein festes Enddatum ist eine Befristung." },
+        { "text": "Höchstens 18 Monate beim selben Einsatzbetrieb.", "target": 2, "feedback": "Die Überlassungshöchstdauer steht in § 1 Abs. 1b AÜG." },
+        { "text": "Die Elternzeitvertretung wird für zwei Jahre eingestellt.", "target": 3, "feedback": "Eine Vertretung ist ein typischer Grund für eine Befristung." }
+      ],
+      "conclusion": "Flexible Formen erleichtern Betrieben die Planung und dir manchmal den Einstieg; dauerhafte Sicherheit bietet am ehesten das Normalarbeitsverhältnis."
+    },
+    "practice": "minijobLimit",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Minijob wird mit 14,50 € pro Stunde bezahlt. Wie viele volle Stunden darfst du im Monat höchstens arbeiten, ohne über 603 € zu kommen? Wie viel verdienst du dann?",
+        "hints": [
+          "603 durch den Stundenlohn teilen.",
+          "Abrunden auf volle Stunden, dann zurückrechnen."
+        ],
+        "model": "603 : 14,50 ≈ 41,59. Ich darf höchstens 41 volle Stunden arbeiten. 41 · 14,50 € = 594,50 €. Mit 42 Stunden wären es 609 €, also zu viel.",
+        "criteria": [
+          "Du teilst die Grenze durch den Stundenlohn.",
+          "Du rundest auf volle Stunden ab.",
+          "Du prüfst das Ergebnis durch Rückrechnung."
+        ]
+      },
+      "2": {
+        "prompt": "Nach der Ausbildung bekommst du zwei Angebote: eine befristete Stelle für 18 Monate direkt im Betrieb oder eine unbefristete Stelle bei einer Zeitarbeitsfirma mit Einsatz in genau diesem Betrieb. Vergleiche beide Angebote und entscheide dich begründet.",
+        "hints": [
+          "Was passiert jeweils nach 18 Monaten?",
+          "Denke an Sicherheit, Arbeitsbedingungen und Übernahmechancen."
+        ],
+        "model": "Befristung: Ich bin direkt im Betrieb angestellt und lerne die Abläufe kennen, aber nach 18 Monaten endet der Vertrag, wenn er nicht verlängert oder entfristet wird. Zeitarbeit: Der Vertrag mit der Verleihfirma ist unbefristet, aber nach höchstens 18 Monaten muss ich den Einsatzbetrieb verlassen (§ 1 Abs. 1b AÜG). Grundsätzlich bekomme ich gleiche Bedingungen wie die Stammbelegschaft (§ 8 AÜG). Ich würde die befristete Direktanstellung wählen, weil sie die bessere Chance auf Übernahme bietet, und mich rechtzeitig nach einer Entfristung erkundigen.",
+        "criteria": [
+          "Du stellst Merkmale beider Formen richtig dar.",
+          "Du nennst die rechtlichen Grenzen der Zeitarbeit.",
+          "Du triffst eine begründete Entscheidung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ar-arbeitslosigkeit-qualifikation",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 2 · R9 & M9",
+    "title": "Arbeitslosigkeit vorbeugen durch Qualifikation",
+    "intro": "Arbeitslosigkeit kann jeden treffen, aber nicht jeden gleich stark. Wer gut qualifiziert ist und dazulernt, hat bessere Chancen, schnell wieder eine Stelle zu finden.",
+    "paragraphs": [
+      "Arbeitslos ist, wer keine Beschäftigung hat, Arbeit sucht und bei der Agentur für Arbeit gemeldet ist. Man unterscheidet Ursachen: friktionelle Arbeitslosigkeit (kurz, beim Wechsel der Stelle), saisonale (im Winter auf dem Bau), konjunkturelle (in einer Wirtschaftskrise sinkt die Nachfrage) und strukturelle (ganze Branchen schrumpfen, oder Qualifikationen passen nicht mehr zu den offenen Stellen). Gegen strukturelle Arbeitslosigkeit hilft vor allem Qualifikation. Die Statistik der Bundesagentur für Arbeit zeigt regelmäßig, dass Menschen ohne Berufsabschluss deutlich häufiger arbeitslos sind als Fachkräfte; deshalb ist ein Abschluss deine wichtigste Vorsorge.",
+      "Beispiel mit Modellzahlen: In einem Landkreis sind 1.200 Menschen arbeitslos und 28.800 erwerbstätig. Die vereinfachte Arbeitslosenquote beträgt 1.200 : (28.800 + 1.200) · 100 % = 1.200 : 30.000 · 100 % = 4 %. Schließt das größte Werk mit 600 Stellen und finden die Beschäftigten keine neue Arbeit, steigt die Zahl auf 1.800, die Erwerbstätigen sinken auf 28.200: 1.800 : 30.000 · 100 % = 6 %. Wer eine gefragte Qualifikation hat, etwa in Elektrotechnik, findet in der Region schneller eine neue Stelle als jemand, der nur angelernt wurde."
+    ],
+    "takeaway": "Arbeitslosigkeit hat friktionelle, saisonale, konjunkturelle und strukturelle Ursachen; gegen strukturelle Arbeitslosigkeit schützt vor allem eine gute, laufend erneuerte Qualifikation.",
+    "sourceIds": ["lpr", "lpm", "bastatistik", "baalg"],
+    "quiz": {
+      "question": "Ein Druckereiarbeiter verliert seine Stelle, weil Zeitungen zunehmend digital erscheinen. Welche Art von Arbeitslosigkeit ist das?",
+      "answer": "Strukturelle Arbeitslosigkeit.",
+      "wrong": [
+        "Saisonale Arbeitslosigkeit.",
+        "Friktionelle Arbeitslosigkeit."
+      ],
+      "explanation": "Die Branche schrumpft dauerhaft, weil sich die Nachfrage verändert hat. Das ist ein Strukturwandel. Saisonal wäre ein Ausfall je nach Jahreszeit, friktionell eine kurze Lücke beim Stellenwechsel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Arten der Arbeitslosigkeit",
+      "instruction": "Ordne jeden Fall der passenden Art von Arbeitslosigkeit zu.",
+      "categories": ["Friktionell", "Saisonal", "Konjunkturell", "Strukturell"],
+      "entries": [
+        { "text": "Eine Bürokauffrau hat gekündigt und beginnt in sechs Wochen in einem neuen Betrieb.", "target": 0, "feedback": "Kurze Lücke beim Stellenwechsel: friktionell." },
+        { "text": "Ein Maurer ist im Januar wegen Frost ohne Arbeit.", "target": 1, "feedback": "Abhängig von der Jahreszeit: saisonal." },
+        { "text": "In einer Wirtschaftskrise entlassen viele Autozulieferer Beschäftigte.", "target": 2, "feedback": "Sinkende Gesamtnachfrage in der Krise: konjunkturell." },
+        { "text": "Kassiererinnen werden durch Selbstbedienungskassen ersetzt.", "target": 3, "feedback": "Neue Technik verändert die Struktur dauerhaft: strukturell." },
+        { "text": "Eine Skilehrerin hat im Sommer keine Aufträge.", "target": 1, "feedback": "Wieder ein Fall von saisonaler Arbeitslosigkeit." },
+        { "text": "Ein angelernter Lagerhelfer findet nach der Automatisierung keine Stelle, weil Fachkräfte gesucht werden.", "target": 3, "feedback": "Qualifikation und Stellenangebot passen nicht mehr zusammen." }
+      ],
+      "conclusion": "Gegen saisonale und friktionelle Arbeitslosigkeit hilft oft schon Zeit; gegen strukturelle hilft vor allem Qualifikation."
+    },
+    "practice": "unemploymentRate",
+    "tasks": {
+      "1": {
+        "prompt": "In einer Stadt gibt es 2.250 Arbeitslose und 42.750 Erwerbstätige. Berechne die vereinfachte Arbeitslosenquote.",
+        "hints": [
+          "Erwerbspersonen = Erwerbstätige + Arbeitslose.",
+          "Quote = Arbeitslose : Erwerbspersonen · 100 %."
+        ],
+        "model": "Erwerbspersonen: 42.750 + 2.250 = 45.000. Quote: 2.250 : 45.000 · 100 % = 5 %. Von 100 Erwerbspersonen sind also 5 arbeitslos.",
+        "criteria": [
+          "Du addierst Erwerbstätige und Arbeitslose.",
+          "Du setzt die Arbeitslosen ins Verhältnis.",
+          "Du gibst das Ergebnis in Prozent an."
+        ]
+      },
+      "2": {
+        "prompt": "Belege mit Argumenten, dass Qualifikation ein wichtiger Bestandteil zur Vorbeugung von Arbeitslosigkeit ist, und plane drei konkrete Schritte, mit denen du dich in den nächsten zehn Jahren qualifizierst.",
+        "hints": [
+          "Welche Arten von Arbeitslosigkeit kann Qualifikation verhindern?",
+          "Denke an Ausbildung, Weiterbildung und Fortbildung."
+        ],
+        "model": "Qualifizierte Fachkräfte sind gefragt, weil einfache Tätigkeiten durch Technik wegfallen; die Statistik zeigt, dass Menschen ohne Berufsabschluss deutlich häufiger arbeitslos sind. Qualifikation schützt vor allem vor struktureller Arbeitslosigkeit und hilft, nach einer Kündigung schneller eine neue Stelle zu finden. Meine Schritte: 1. Ausbildung zum Elektroniker abschließen. 2. In den ersten Berufsjahren Schulungen zu Photovoltaik und Gebäudetechnik besuchen. 3. Nach einigen Berufsjahren die Meisterschule besuchen, gefördert mit Aufstiegs-BAföG.",
+        "criteria": [
+          "Du belegst den Zusammenhang mit Argumenten.",
+          "Du verbindest Qualifikation mit einer Art von Arbeitslosigkeit.",
+          "Deine drei Schritte sind konkret und aufeinander aufgebaut."
+        ]
+      }
+    }
+  }
+]

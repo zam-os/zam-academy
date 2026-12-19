@@ -1,0 +1,412 @@
+[
+  {
+    "id": "bf11-basiskonzepte-modelle",
+    "lb": 1,
+    "title": "Basiskonzepte, Modelle und ihre Grenzen",
+    "period": "B11 LB 1 · Denk- und Arbeitsweisen",
+    "intro": "Wie hängt die gefaltete Innenmembran eines Mitochondriums mit seinem ATP-Ertrag zusammen – und wo stößt ein einfaches Zellmodell aus dem Lehrbuch an seine Grenzen?",
+    "paragraphs": [
+      "Biologische Basiskonzepte ordnen vielfältige Beobachtungen nach gemeinsamen Erklärungsprinzipien: Das Basiskonzept Struktur und Funktion verknüpft den Bau einer Struktur mit ihrer Aufgabe, etwa eingestülpte Membranen zur Oberflächenvergrößerung. Das Basiskonzept System beschreibt das Zusammenwirken mehrerer Ebenen vom Molekül über Organellen und Zellen bis zum Organismus, während Entwicklung individuelle Veränderungen sowie evolutionäre Anpassungen erfasst.",
+      "Modelle veranschaulichen komplexe biologische Sachverhalte, die zu klein, zu groß oder zu schnell für den direkten Blick sind. Strukturmodelle wie das schematische Schnittbild einer Pflanzenzelle zeigen die räumliche Lage der Bestandteile, während Funktionsmodelle wie das Schlüssel-Schloss-Prinzip oder das Flüssig-Mosaik-Modell Bewegungs- und Reaktionsabläufe erklären.",
+      "Jedes Modell vereinfacht die Wirklichkeit bewusst: Es hebt relevante Eigenschaften hervor und lässt Nebensächliches weg. Ein statisches Zellmodell bildet weder die ständige Dynamik des Cytoplasmas noch den dreidimensionalen Raum einer realen elektronenmikroskopischen Aufnahme vollständig ab; deshalb ergänzt der Vergleich zwischen Modell und Realbild jedes Modellverständnis."
+    ],
+    "example": "Ein schematisches Mitochondrien-Modell zeigt meist eine Bohne mit wenigen starren Cristae. Ein reales Elektronenmikroskop-Bild offenbart dagegen verzweigte, je nach Energiebedarf der Zelle unterschiedlich dichte Membransysteme – die Struktur passt sich der Funktion dynamisch an.",
+    "takeaway": "Basiskonzepte verknüpfen Bau, Systemwirkung und Entwicklung; Modelle erklären ausgewählte Zusammenhänge anschaulich, bleiben aber immer vereinfachte Abbilder der Realität.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-basiskonzepte-modelle"
+    ],
+    "quiz": {
+      "question": "Worin unterscheiden sich biologische Strukturmodelle und Funktionsmodelle am Beispiel der Zelle?",
+      "answer": "Ein Strukturmodell bildet vor allem Aufbau und räumliche Anordnung der Zellbestandteile ab, während ein Funktionsmodell Abläufe wie den Stofftransport durch Membranen erklärt.",
+      "wrong": [
+        "Ein Strukturmodell wird ausschließlich am Lichtmikroskop gezeichnet, ein Funktionsmodell nur rechnerisch aus Messwerten berechnet.",
+        "Ein Strukturmodell beschreibt reale Zellen ohne jede Vereinfachung, während ein Funktionsmodell nur geschätzte Annahmen enthält."
+      ],
+      "explanation": "Strukturmodelle betonen Bau und Lagebeziehungen, Funktionsmodelle die Dynamik von Vorgängen; beide abstrahieren die Wirklichkeit gezielt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Basiskonzepte und Modellgrenzen zuordnen",
+      "instruction": "Ordne die sechs Aussagen aus der Zell- und Stoffwechselbiologie den passenden Kategorien zu.",
+      "categories": [
+        "Struktur & Funktion",
+        "System / Entwicklung",
+        "Modellgrenze"
+      ],
+      "entries": [
+        {
+          "text": "Die vielen Einstülpungen der inneren Mitochondrienmembran vergrößern die Reaktionsfläche.",
+          "target": 0,
+          "feedback": "Bau und vergrößerte Oberfläche ermöglichen mehr Stoffumsatz: Struktur und Funktion."
+        },
+        {
+          "text": "Chloroplasten, Cytoplasma und Vakuole arbeiten beim osmotischen Gleichgewicht der Pflanzenzelle zusammen.",
+          "target": 1,
+          "feedback": "Verschiedene Zellkompartimente wirken als funktionierendes Ganzes: System."
+        },
+        {
+          "text": "Ein Plastilinmodell der Biomembran zeigt Lipiddoppelschicht und Proteine, aber keine echte Wärmebewegung.",
+          "target": 2,
+          "feedback": "Das Modell lässt Moleküldynamik weg und zeigt darin eine klare Modellgrenze."
+        },
+        {
+          "text": "Das Schlüssel-Schloss-Modell erklärt Substratspezifität, blendet aber die flexible Anpassung des Enzyms aus.",
+          "target": 2,
+          "feedback": "Vereinfachung einer starren Passform statt realer Flexibilität: Modellgrenze."
+        },
+        {
+          "text": "Antibiotikaresistente Bakterienstämme setzen sich unter Selektionsdruck im Bestand durch.",
+          "target": 1,
+          "feedback": "Veränderung von Populationen über Generationen: Entwicklung."
+        },
+        {
+          "text": "Die bikonkave Form roter Blutkörperchen verkürzt Diffusionswege und erhöht die Verformbarkeit in Kapillaren.",
+          "target": 0,
+          "feedback": "Die räumliche Zellform optimiert Gasaustausch und Transport: Struktur und Funktion."
+        }
+      ],
+      "conclusion": "Mit den Basiskonzepten erkennst du gleiche Erklärungsmuster über verschiedene Themen hinweg und schätzt Modellvorstellungen kritisch ein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche ein typisches Lehrbuch-Schema der tierischen Zelle mit einer realen elektronenmikroskopischen Aufnahme anhand von je zwei Stärken und Grenzen des Modells.",
+        "hints": [
+          "Nenne, was das Schema für Lernende übersichtlicher macht (Farben, Beschriftung, Schnitt).",
+          "Nenne zwei Eigenschaften der realen Zelle, die im Schema fehlen oder verzerrt sind."
+        ],
+        "model": "Das Lehrbuch-Schema stellt Organellen farbig getrennt und klar beschriftet dar, sodass sich Lagebeziehungen und Aufgaben nach dem Prinzip Struktur und Funktion rasch erfassen lassen. In der realen elektronenmikroskopischen Aufnahme sind Strukturen dagegen nur in Graustufen einer dünnen Schnittebene sichtbar und liegen dicht gedrängt. Zudem bildet das statische Modell weder Größenverhältnisse maßstabsgetreu ab noch die laufende Bewegung von Vesikeln und Cytoplasma.",
+        "criteria": [
+          "Ich nenne zwei Stärken des Strukturmodells für das Verständnis.",
+          "Ich nenne zwei konkrete Modellgrenzen gegenüber der realen Aufnahme.",
+          "Ich beziehe mindestens ein Basiskonzept auf den Zellbau."
+        ]
+      },
+      "2": {
+        "prompt": "In deiner fpA-Stelle oder im Unterricht wird die Zellmembran mit einer starren Ziegelmauer voller offener Türen verglichen. Prüfe dieses Funktionsmodell fachlich und schlage eine treffendere Alternative vor.",
+        "hints": [
+          "Prüfe Beweglichkeit der Moleküle, hydrophoben Kern und Transportkontrolle.",
+          "Nutze das Flüssig-Mosaik-Modell zur begründeten Korrektur."
+        ],
+        "model": "Der Vergleich mit einer starren Ziegelmauer führt in die Irre, weil eine reale Biomembran durch ihre Phospholipid-Doppelschicht flüssig-beweglich bleibt und sich nicht aus festen Bausteinen zusammensetzt. Außerdem sind Membranproteine keine dauerhaft offenen Türen, sondern selektive Tunnel- und Carrierproteine, die Teilchen gezielt oder unter Energieaufwand transportieren. Treffender ist das Flüssig-Mosaik-Modell, da es die seitliche Beweglichkeit der Lipide sowie die spezifische Steuerung durch eingelagerte Proteine abbildet.",
+        "criteria": [
+          "Ich benenne zwei biologische Widersprüche des Mauer-Modells.",
+          "Ich erkläre die selektive Steuerung statt dauerhaft offener Türen.",
+          "Ich schlage das Flüssig-Mosaik-Modell als passendere Modellvorstellung vor."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-erkenntnisweg-grenzen",
+    "lb": 1,
+    "title": "Naturwissenschaftlicher Erkenntnisweg und Grenzen des Wissens",
+    "period": "B11 LB 1 · Denk- und Arbeitsweisen",
+    "intro": "Warum gilt eine naturwissenschaftliche Aussage nicht als endgültig bewiesen, obwohl ein Versuch die Hypothese bestätigt hat?",
+    "paragraphs": [
+      "Der naturwissenschaftliche Erkenntnisweg führt von einer genauen Beobachtung zu einer präzisen Fragestellung und einer prüfbaren Hypothese. Eine Hypothese verknüpft eine gezielt variierte unabhängige Größe mit einer messbaren abhängigen Größe und muss falsifizierbar formuliert sein, also durch Daten widerlegt werden können.",
+      "Danach werden Untersuchung, Kontrollansatz und Messgrößen geplant, durchgeführt, dokumentiert und ausgewertet. In Aufgaben der Oberstufe helfen KMK-Operatoren dabei, Denkschritte sauber zu trennen: Beschreiben gibt Beobachtungen wertfrei wieder, Erklären führt auf Ursachen und Gesetzmäßigkeiten zurück, Auswerten prüft Datenmuster und Fehlerquellen.",
+      "Naturwissenschaftliches Wissen bleibt grundsätzlich vorläufig. Messungen gelten nur unter den geprüften Versuchsbedingungen und innerhalb der Messgenauigkeit; neue Messmethoden oder bisher unbeachtete Störgrößen können ein bisheriges Modell erweitern oder widerlegen, weshalb Verifizierbarkeit und Wiederholbarkeit zentrale Testkriterien sind."
+    ],
+    "example": "Beobachtung: Milch säuert bei 22 °C schneller als bei 6 °C. Eine testbare Hypothese lautet: Bei Erhöhung der Lagertemperatur von 6 °C auf 22 °C sinkt der pH-Wert von Rohmilch innerhalb von 24 h schneller, weil Milchsäurebakterien bei höherer Temperatur aktiver sind.",
+    "takeaway": "Der Erkenntnisweg verbindet Fragestellung, falsifizierbare Hypothese, kontrolliertes Experiment und Datenprüfung; seine Aussagen gelten unter den getesteten Bedingungen und bleiben vorläufig.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-erkenntnisweg-grenzen"
+    ],
+    "quiz": {
+      "question": "Wann ist eine biologische Hypothese wissenschaftlich gut prüfbar?",
+      "answer": "Wenn sie einen überprüfbaren Zusammenhang zwischen unabhängiger und abhängiger Variable vorhersagt und durch Messdaten widerlegt werden kann.",
+      "wrong": [
+        "Wenn sie möglichst allgemein formuliert ist und alle denkbaren Ausnahmen von vornherein einschließt.",
+        "Wenn sie ein persönliches Werturteil enthält, das sich durch kein Experiment widerlegen lässt."
+      ],
+      "explanation": "Prüfbarkeit erfordert klare Variablen und Falsifizierbarkeit; vage oder rein wertende Aussagen lassen sich nicht empirisch testen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Den Erkenntnisweg sauber anordnen",
+      "instruction": "Bringe die sechs Arbeitsschritte einer naturwissenschaftlichen Untersuchung in die fachgerechte Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Natur- oder Laborphänomen genau beobachten und als präzise Fragestellung eingrenzen.",
+          "target": 0,
+          "feedback": "Am Beginn stehen exakte Beobachtung und klare Eingrenzung der Frage."
+        },
+        {
+          "text": "Vorläufige, falsifizierbare Hypothese mit unabhängiger und abhängiger Variable aufstellen.",
+          "target": 1,
+          "feedback": "Die Hypothese legt fest, welche Änderung erwartet wird und geprüft werden soll."
+        },
+        {
+          "text": "Versuch mit Kontrollansatz, Konstanten und mehreren Wiederholungen planen.",
+          "target": 2,
+          "feedback": "Erst ein sauber geplanter Test verhindert verwechselte Einflussgrößen."
+        },
+        {
+          "text": "Messungen unter Sicherheitsvorgaben durchführen und Rohdaten lückenlos protokollieren.",
+          "target": 3,
+          "feedback": "Beobachtungen und Messwerte werden während des Versuchs objektiv festgehalten."
+        },
+        {
+          "text": "Daten in Tabellen und Diagrammen auswerten sowie mögliche Fehlerquellen prüfen.",
+          "target": 4,
+          "feedback": "Auswerten und Fehlerbetrachtung trennen echte Trends von Messrauschen."
+        },
+        {
+          "text": "Hypothese stützen oder verwerfen und den Gültigkeitsbereich der Aussage eingrenzen.",
+          "target": 5,
+          "feedback": "Schlussfolgerungen benennen sowohl das Ergebnis als auch die Grenzen seiner Gültigkeit."
+        }
+      ],
+      "conclusion": "Jeder Schritt baut auf dem vorigen auf und hält Ergebnis und Reichweite der Aussage transparent."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Trenne an einem selbst gewählten Beispiel aus der Bakteriologie (z. B. Joghurtkultur bei verschiedener Temperatur) eine Beobachtung, eine prüfbare Hypothese und eine Grenze der Aussage.",
+        "hints": [
+          "Formuliere die Beobachtung ohne Deutung (nur Wahrnehmbares/Messbares).",
+          "Benenne in der Grenze, welche Bedingungen nicht geprüft wurden."
+        ],
+        "model": "Beobachtung: Ein Joghurtansatz bei 40 °C wird nach 6 h deutlich fester und saurer (pH 4,4) als ein identischer Ansatz im Kühlschrank bei 6 °C (pH 6,3). Hypothese: Zwischen 6 °C und 40 °C steigt die Säurebildung von Milchsäurebakterien mit der Temperatur, weil ihre Stoffwechselprozesse schneller ablaufen. Grenze: Aus zwei Temperaturen lässt sich kein Temperaturmaximum ableiten, da höhere Temperaturen über 50 °C nicht getestet wurden.",
+        "criteria": [
+          "Ich trenne Beobachtung und Erklärung eindeutig.",
+          "Ich formuliere eine testbare Wenn-dann-/Je-desto-Hypothese.",
+          "Ich benenne eine konkrete Gültigkeitsgrenze des Versuchs."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Studie testet einen neuen Desinfektionsreiniger 10 min lang bei 20 °C an einem einzelnen Laborstamm von Escherichia coli und wirbt mit dem Satz: „Tötet alle Mikroorganismen zuverlässig ab.“ Beurteile die Aussage anhand der Grenzen naturwissenschaftlichen Wissens.",
+        "hints": [
+          "Prüfe Übertragbarkeit von einem Bakterienstamm auf Pilze, Sporen oder Viren.",
+          "Berücksichtige Einwirkzeit, Temperatur und organisches Material auf Oberflächen."
+        ],
+        "model": "Die Werbeaussage überschreitet die Gültigkeitsgrenzen des Experiments erheblich. Der Versuch prüfte genau einen Bakterienstamm bei 20 °C und 10 min Einwirkzeit unter sauberen Laborbedingungen. Er liefert weder Daten über hitzeresistente Bakteriensporen, Pilzsporen oder unbehüllte Viren noch über kürzere Einwirkzeiten oder verschmutzte Arbeitsflächen mit Eiweißresten. Wissenschaftlich haltbar wäre nur eine auf den geprüften Stamm, die Konzentration, Temperatur und Einwirkzeit begrenzte Angabe.",
+        "criteria": [
+          "Ich zeige den unzulässigen Schluss von einem Teststamm auf alle Mikroorganismen.",
+          "Ich nenne mindestens zwei veränderte Praxisbedingungen als mögliche Fehler- oder Grenzquelle.",
+          "Ich formuliere eine korrekt eingegrenzte wissenschaftliche Aussage."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-experiment-validitaet",
+    "lb": 1,
+    "title": "Experimente planen, Fehlerquellen und Validität",
+    "period": "B11 LB 1 · Denk- und Arbeitsweisen",
+    "intro": "Zwei Schülergruppen messen unterschiedliche Gasbildung bei Backhefe. Wann ist eine Messreihe valide – und wie lässt sich ein Versuchsaufbau gezielt verbessern?",
+    "paragraphs": [
+      "Ein aussagekräftiges biologisches Experiment verändert nur eine unabhängige Variable zwischen Test- und Kontrollansatz und hält alle übrigen Größen konstant (Variablenkontrolle). Vor dem Start gehören Sicherheitsvorschriften im Labor – etwa Schutzbrille, sauberer Arbeitsplatz, Beschriftung von Gefäßen und Entsorgungsregeln – verbindlich in die Planung.",
+      "Die Validität (Gültigkeit) einer Untersuchung zeigt an, ob tatsächlich die gemeinte Größe gemessen wurde. Typische Fehlerquellen sind fehlende Kontrollen, zu wenige Wiederholungen, wechselnde Temperatur, Ablesefehler am Messzylinder oder Verunreinigungen der Kultur.",
+      "Ein vollständiges Versuchsprotokoll hält Fragestellung, Hypothese, Material und Sicherheit, Durchführung, Rohwertetabelle, Auswertung mit grafischer Darstellung sowie Fehlerkritik und Optimierung des Designs getrennt fest, sodass andere das Experiment identisch wiederholen können."
+    ],
+    "lab": "versuchsplan",
+    "example": "Misst du die Gäraktivität von Hefe bei 20 °C mit 5 g Zucker und bei 37 °C mit 15 g Zucker, überlagern sich Temperatur und Substratmenge – der Versuch ist nicht valide. Erst gleiche Zuckermenge im Testansatz, ein zuckerfreier Kontrollansatz und mindestens drei Parallelen pro Stufe isolieren den Temperatureffekt.",
+    "takeaway": "Nur Variablenkontrolle, Kontrollansatz, ausreichende Wiederholungen und offengelegte Fehlerquellen machen Messdaten valide und ein Protokoll nachvollziehbar.",
+    "sourceIds": [
+      "lehrplan",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-experiment-validitaet"
+    ],
+    "quiz": {
+      "question": "Welche Maßnahme erhöht die Validität eines Experiments zur Temperaturabhängigkeit der Hefegärung direkt?",
+      "answer": "In allen Temperaturstufen werden identische Hefemengen, identische Zuckerkonzentrationen und ein Kontrollansatz ohne Zucker angesetzt.",
+      "wrong": [
+        "Jede Temperatur wird nur ein einziges Mal gemessen, um Pipettierabweichungen auszublenden.",
+        "Bei höheren Temperaturen wird vorsorglich doppelt so viel Zucker zugegeben."
+      ],
+      "explanation": "Konstante Rahmenbedingungen und ein Kontrollansatz stellen sicher, dass gemessene Unterschiede allein auf die variierte Temperatur zurückgehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fehlerquellen und Versuchsoptimierung zuordnen",
+      "instruction": "Ordne jede Maßnahme oder Beobachtung dem passenden Prüfbereich eines Laborprotokolls zu.",
+      "categories": [
+        "Variablenkontrolle",
+        "Fehlerquelle",
+        "Design-Optimierung",
+        "Laborsicherheit"
+      ],
+      "entries": [
+        {
+          "text": "Hefe-Testansätze bei 20 °C und 37 °C erhalten exakt dieselbe Glucoselösung aus einem gemeinsamen Vorrat.",
+          "target": 0,
+          "feedback": "Konstante Konzentration über eine Stammlösung sichert die Variablenkontrolle."
+        },
+        {
+          "text": "Ein Ansatz steht direkt am sonnigen Fenster, sodass sich das Wasserbad unbemerkt erwärmt.",
+          "target": 1,
+          "feedback": "Unkontrollierte Erwärmung verfälscht die Temperaturbedingung als Störgröße."
+        },
+        {
+          "text": "Die Einzelmessung je Temperatur wird auf drei parallele Ansätze im temperaturgeregelten Wasserbad erweitert.",
+          "target": 2,
+          "feedback": "Wasserbad und Parallelen beheben die Fehlerquelle gezielt."
+        },
+        {
+          "text": "Alle Reagenzgläser werden vor dem Erhitzen eindeutig beschriftet und mit Klemme statt bloßer Hand gehalten.",
+          "target": 3,
+          "feedback": "Eindeutige Kennzeichnung und Hitzeschutz verhindern Verwechslung und Verbrühung."
+        },
+        {
+          "text": "Die Glas-Steigrohre wurden unterschiedlich tief abgedichtet, wodurch Gas unbemerkt entweicht.",
+          "target": 1,
+          "feedback": "Undichte Stopfen führen zu systematisch zu niedrigen Messwerten."
+        },
+        {
+          "text": "Ein digitaler Druck- oder Gasvolumensensor ersetzt die subjektive Schätzung einzelner Blasen.",
+          "target": 2,
+          "feedback": "Genauere Messtechnik verbessert Auflösung und Wiederholbarkeit des Designs."
+        }
+      ],
+      "conclusion": "Wer Störgrößen früh erkennt und sein Design gezielt nachschärft, gewinnt belastbare Messdaten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane ein kleines Protokollgerüst für die Frage, ob Lichtmangel das Wachstum von Kressekeimlingen innerhalb von 5 Tagen verändert.",
+        "hints": [
+          "Lege Testansatz, Kontrollansatz und mindestens drei Konstanten (Temperatur, Wasser, Samenanzahl) fest.",
+          "Nenne eine mögliche Fehlerquelle und eine konkrete Maßnahme dagegen."
+        ],
+        "model": "Fragestellung: Wie unterscheidet sich die mittlere Sprosslänge von Kressekeimlingen nach 5 Tagen im Dunkeln gegenüber Tageslicht? Testansatz: 20 Samen auf feuchter Watte im lichtdichten Karton; Kontrolle: 20 Samen derselben Packung am hellen Fenster bei gleicher Raumtemperatur (21 °C) und je 10 ml Wasser täglich. Messung: Länge jedes Keimlings in mm mit Lineal, Berechnung des Mittelwerts. Fehlerquelle: Verdunstungsunterschiede; Optimierung: identisch belüftete Abdeckungen und tägliches Nachwiegen des Wassers.",
+        "criteria": [
+          "Ich definiere Test- und Kontrollansatz mit konstanter Samenanzahl, Temperatur und Wassergabe.",
+          "Ich nenne eine messbare abhängige Größe (Sprosslänge in mm).",
+          "Ich benenne eine realistische Fehlerquelle und eine Optimierung."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe vergleicht zwei Desinfektionsmittel auf Agarplatten, berührt aber Platte A mit ungewaschenen Fingern und wischt Platte B nur mit einem Tuch ab; Platte A hat nach 48 h doppelt so viele Kolonien. Bewerte die Validität und überarbeite das Design.",
+        "hints": [
+          "Prüfe, ob beide Platten denselben Ausgangskeimbestand hatten.",
+          "Entwirf eine standardisierte Beimpfung samt unbehandelter Kontrolle."
+        ],
+        "model": "Der Vergleich ist nicht valide, weil die Ausgangsbelastung beider Platten nicht gleich war (Fingerabdruck vs. Wischprobe). So bleibt unklar, ob der Unterschied vom Desinfektionsmittel oder von der unterschiedlichen Startkeimzahl stammt. Optimiertes Design: Eine einheitliche Bakteriensuspension wird mit definierter Pipettenmenge auf drei Serien identischer Platten verteilt: Kontrolle ohne Mittel, Testserie A und Testserie B jeweils mit gleicher Kontaktzeit und drei Parallelen pro Serie.",
+        "criteria": [
+          "Ich erkläre die fehlende Vergleichbarkeit der Startbedingungen als Validitätsmangel.",
+          "Ich schlage eine standardisierte Ausgangssuspension mit gleicher Auftragsmenge vor.",
+          "Ich ergänze eine Kontrolle und Wiederholungsansätze."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-quellen-fpa-bewerten",
+    "lb": 1,
+    "title": "Fachquellen, fpA-Bezüge und Bewerten im Alltag",
+    "period": "B11 LB 1 · Denk- und Arbeitsweisen",
+    "intro": "Im ABU-Praktikum (fpA), beim Einkauf oder in der Gesundheitsdebatte begegnen dir täglich biologische Behauptungen. Wie prüfst du Belege und leitest fachlich begründete Entscheidungen ab?",
+    "paragraphs": [
+      "Bereitgestellte fachwissenschaftliche Quellen lassen sich anhand klarer Prüfpunkte einordnen: Wer trägt die Herausgeberschaft (Fachbehörde, Forschungsinstitut, Fachlehrbuch oder anonymer Blog), wann wurde der Text zuletzt aktualisiert, welche Messdaten oder Originalstudien stützen die Aussage und welche Interessenkonflikte könnten bestehen?",
+      "In der Ausbildungsrichtung ABU verbindet die fachpraktische Ausbildung (fpA) Betriebspraxis in Labor, Landwirtschaft, Lebensmittelverarbeitung oder Umweltanalytik direkt mit Biologie: Hygieneketten in der Molkerei, Gärführung in der Biogasanlage, Pilzbefall im Ackerbau oder Nährstoffbilanzen folgen exakt denselben Zell- und Stoffwechselgesetzen wie im Schulbuch.",
+      "Beim Bewerten lebensweltlicher Fragen – etwa zur Wirksamkeit von Impfungen, Antibiotikagaben oder einer ausgewogenen Ernährung – trennt eine saubere Urteilsbildung fachliche Fakten (Wirkung, Nutzen-Risiko-Abwägung) von persönlichen und gesellschaftlichen Werten (Solidarität, Nachhaltigkeit, Tier- und Verbraucherschutz)."
+    ],
+    "example": "Begegnest du im Milchbetrieb der Pflicht, Tanks sofort auf 4 °C zu kühlen und nach jeder Charge alkalisch und sauer zu reinigen, erklärst du dies biologisch über die verlangsamte Bakterienteilung bei Kälte und die Zerstörung von Biofilmen bzw. Eiweiß- und Kalkresten.",
+    "takeaway": "Verlässliche Quellen nennen Herausgeber, Stand und Belege; biologische Gesetzmäßigkeiten machen Abläufe aus der fpA erklärbar und tragen fundierte Alltags- und Gesundheitsurteile.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil",
+      "infektionsschutz",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-quellen-fpa-bewerten"
+    ],
+    "quiz": {
+      "question": "Woran erkennst du bei einer biologischen Sachfrage eine tragfähige fachliche Quelle?",
+      "answer": "Sie benennt eine fachlich ausgewiesene Institution oder Autorin, nennt Datum und Methodik und belegt Zahlen nachprüfbar.",
+      "wrong": [
+        "Sie enthält möglichst reißerische Überschriften und verspricht sofortige Lösungen ohne Ausnahmen.",
+        "Sie verzichtet auf Literaturangaben, damit der Text leichter lesbar bleibt."
+      ],
+      "explanation": "Transparente Autorschaft, Aktualität und überprüfbare Belege unterscheiden Fachquellen von Meinungen oder Werbung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quellen und Praxiserklärungen prüfen",
+      "instruction": "Ordne die sechs Beispiele jeweils in eine verlässliche Fachbegründung oder eine unzureichende Aussage ein.",
+      "categories": [
+        "Tragfähiger Beleg / Erklärung",
+        "Unzureichend / fehlerhaft"
+      ],
+      "entries": [
+        {
+          "text": "BfR-Merkblatt zu Lebensmittelkeimen mit Angabe von Erregerart, Temperaturgrenze und aktuellem Stand.",
+          "target": 0,
+          "feedback": "Behördliche Fachquelle mit präzisen Parametern und Stand."
+        },
+        {
+          "text": "Werbepost ohne Impressum: „Dieses Nahrungsergänzungsmittel heilt jede Infektion binnen 24 Stunden.“",
+          "target": 1,
+          "feedback": "Pauschales Heilversprechen ohne Urheber, Daten oder Einschränkung."
+        },
+        {
+          "text": "Erklärung aus der fpA: Das Abkochen von Weckgläsern bei über 100 °C inaktiviert viele vegetative Keime durch Proteindenaturierung.",
+          "target": 0,
+          "feedback": "Alltags- und Betriebspraxis wird zutreffend auf Proteinstruktur und Denaturierung zurückgeführt."
+        },
+        {
+          "text": "Hinweis im Chat: „Antibiotika helfen gegen Erkältungsviren genauso gut wie gegen Bakterien.“",
+          "target": 1,
+          "feedback": "Biologisch falsch: Antibiotika greifen bakterielle Strukturen an, keine Viren."
+        },
+        {
+          "text": "Auswertung einer Pflanzenschutz-Empfehlung der LfL Bayern auf Basis mehrjähriger Feldversuche mit Kontrollparzellen.",
+          "target": 0,
+          "feedback": "Empirische Versuchsbasis mit Kontrollparzellen und ausgewiesener Landesanstalt."
+        },
+        {
+          "text": "Ein Erfahrungsbericht zweier Bekannter wird als Beweis gewertet, dass Impfungen überflüssig seien.",
+          "target": 1,
+          "feedback": "Einzelfälle ersetzen weder statistische Studien noch immunologische Wirkungsnachweise."
+        }
+      ],
+      "conclusion": "Mit klaren Prüfkriterien trennst du verlässliche Belege von unbelegten Behauptungen in Betrieb und Alltag."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle ein konkretes Verfahren aus der fachpraktischen Ausbildung oder dem Haushalt (z. B. Einsalzen von Gemüse, Kühlkette von Fleisch oder Kompostbelüftung) und erkläre es mit biologischen Gesetzmäßigkeiten.",
+        "hints": [
+          "Nenne den angewandten Eingriff (Salz, Kälte oder Sauerstoffzufuhr).",
+          "Erkläre die Wirkung auf Zellen oder Mikroorganismen (Osmose, Enzymaktivität oder Atmung)."
+        ],
+        "model": "Beim Einsalzen von Gemüse steigt die gelöste Teilchenkonzentration im Außenmedium stark an. Dadurch wird die Umgebung gegenüber den Zellen unerwünschter Fäulnisbakterien hypertonisch, sodass Wasser durch Osmose aus dem Zellinneren austritt. Der Wasserverlust hemmt Stoffwechsel und Vermehrung vieler Verderbniskeime, während salztolerante Milchsäurebakterien den pH-Wert senken und das Lebensmittel haltbar machen.",
+        "criteria": [
+          "Ich beschreibe ein konkretes Praxisverfahren.",
+          "Ich erkläre die Wirkung mit einer korrekten biologischen Gesetzmäßigkeit.",
+          "Ich nenne das Ziel oder Problem, das damit gelöst wird."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion behauptet jemand, eine ausgeglichene Ernährung sei reine Privatsache, während Impfungen nur der geimpften Person selbst nützten. Nimm aus biologischer und gesellschaftlicher Sicht differenziert Stellung.",
+        "hints": [
+          "Erkläre bei Impfungen sowohl den Individualschutz als auch die Unterbrechung von Infektionsketten (Herdenschutz).",
+          "Zeige bei Ernährung und Antibiotika/Alltagshygiene gesellschaftliche Bezüge wie Folgekosten oder geschützte Risikogruppen auf."
+        ],
+        "model": "Biologisch schützt eine Impfung zuerst die geimpfte Person durch die Bildung spezifischer Antikörper und Gedächtniszellen. Gleichzeitig verringert eine hohe Impfquote die Übertragung des Erregers in der Bevölkerung und schützt so auch Menschen, die selbst nicht geimpft werden können (z. B. Säuglinge oder Immungeschwächte). Auch Ernährungsgewohnheiten und der Umgang mit Hygieneregeln wirken über das Individuum hinaus, da Fehlernährung das Risiko für Stoffwechselerkrankungen im Gesundheitssystem erhöht und unkritischer Antibiotikaeinsatz Resistenzen fördert. Beides erfordert daher neben Eigenverantwortung auch gesellschaftliche Rücksichtnahme.",
+        "criteria": [
+          "Ich erkläre den biologischen Individual- und Gemeinschaftseffekt von Impfungen.",
+          "Ich beziehe individuelle und gesellschaftliche Folgen auf Ernährung oder Gesundheitsschutz.",
+          "Ich trenne biologische Fakten sauber von meiner Abwägung."
+        ]
+      }
+    }
+  }
+]

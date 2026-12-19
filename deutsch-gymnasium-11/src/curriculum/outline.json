@@ -1,0 +1,80 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Diskurs, Vortrag, Wissenschaftswoche, Kommunikationsmodelle, Debatte und szenisches Spiel",
+			"icon": "sprechen"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Barock, Aufklärung und Sturm und Drang, Epochenkonstrukt, Gattungen, Framing und Film",
+			"icon": "lesen"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Kohärenz, Exzerpt und Zitat, Gliederung, Analyse, Interpretation, Erörterung und Essay",
+			"icon": "schreiben"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Gegenwartssprache, Filterblasen, Organonmodell, Syntax, Deixis, Verdichtung und Normen",
+			"icon": "sprache"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"label": "LehrplanPLUS · Deutsch 11, Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/deutsch"
+		},
+		{
+			"id": "gryphius-thraenen",
+			"label": "Andreas Gryphius · Thränen deß Vaterlandes Anno 1636 · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Thr%C3%A4nen_de%C3%9F_Vaterlandes_Anno_1636"
+		},
+		{
+			"id": "gryphius-abend",
+			"label": "Andreas Gryphius · Abend (1650) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Abend_(Gryphius)"
+		},
+		{
+			"id": "lessing-emilia",
+			"label": "Gotthold Ephraim Lessing · Emilia Galotti (1772) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Emilia_Galotti"
+		},
+		{
+			"id": "goethe-prometheus",
+			"label": "Johann Wolfgang von Goethe · Prometheus (späte Fassung) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Prometheus_(Gedicht,_sp%C3%A4te_Fassung)"
+		},
+		{
+			"id": "goethe-willkommen",
+			"label": "Johann Wolfgang von Goethe · Willkommen und Abschied (1775) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Willkommen_und_Abschied_(1775)"
+		},
+		{
+			"id": "goethe-werther",
+			"label": "Johann Wolfgang von Goethe · Die Leiden des jungen Werther (1774), Erstes Buch · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/die-leiden-des-jungen-werther/chapter/1"
+		},
+		{
+			"id": "schiller-kabale",
+			"label": "Friedrich Schiller · Kabale und Liebe (1784), 1. Akt · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Kabale_und_Liebe/1._Akt"
+		},
+		{
+			"id": "sprache-regelwerk",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+		},
+		{
+			"id": "dwds",
+			"label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+			"url": "https://www.dwds.de/"
+		}
+	]
+}

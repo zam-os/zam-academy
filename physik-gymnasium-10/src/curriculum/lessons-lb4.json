@@ -1,0 +1,550 @@
+[
+  {
+    "id": "strahlungsarten",
+    "lb": 4,
+    "title": "Radioaktivität entdecken und nachweisen",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Vergleiche, welche Abschirmung die Zählrate für welche Strahlung senkt.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Bei einem instabilen Atomkern kann sich der Kern spontan umwandeln. Henri Becquerel beobachtete 1896, dass Uranverbindungen eine lichtdicht eingepackte Fotoplatte schwärzen. Detektoren wie ein Geiger-Müller-Zählrohr machen Ionisation als messbare Impulse sichtbar. Vergleiche bei gleicher Messzeit und Geometrie und ziehe die ohne Quelle gemessene Hintergrundzählrate ab.",
+      "α-Strahlung besteht aus Heliumkernen und hat in Luft eine kurze Reichweite. Papier hält α-Teilchen üblicher Energien weitgehend zurück. β⁻-Strahlung besteht aus Elektronen; geeignetes Material, etwa einige Millimeter Kunststoff je nach Energie, schwächt sie ab. γ-Strahlung besteht aus energiereichen Photonen. Dichte Materialien können ihre Intensität verringern; die Wirkung hängt von Photonenenergie und Schichtdicke ab.",
+      "Beispiel: Du zählst in einer Modellmessung ohne Quelle 15 Impulse pro Minute, mit Quelle 135 und mit einem Blatt Papier 20. Die korrigierten Raten sind 120 und 5 Impulse pro Minute. Das spricht für einen starken α-Anteil, wenn Geometrie und Messzeit gleich geblieben sind. Für sichere Schlüsse vergleiche Wiederholungen und die Zählschwankungen."
+    ],
+    "takeaway": "Aus Abschirmung und Hintergrundkorrektur gewinnst du Hinweise auf die Strahlungsart.",
+    "formulas": [
+      "α: Heliumkern",
+      "β⁻: Elektron",
+      "γ: Photon",
+      "Nettozählrate = gemessen − Hintergrund"
+    ],
+    "sourceIds": [
+      "lp",
+      "discovery",
+      "radiation"
+    ],
+    "quiz": {
+      "question": "Welche Messung liefert die Hintergrundzählrate?",
+      "answer": "Das Zählrohr misst ohne die untersuchte Quelle im selben Aufbau.",
+      "wrong": [
+        "Das Zählrohr misst direkt an der untersuchten Quelle.",
+        "Du setzt sie mit der Halbwertszeit gleich."
+      ],
+      "explanation": "Ein Detektor registriert auch ohne die Quelle Impulse durch natürliche Umgebungsstrahlung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messwerte und Teilchen verbinden",
+      "instruction": "Ordne die Beobachtung einer Strahlungsart zu.",
+      "categories": [
+        "α",
+        "β⁻",
+        "γ"
+      ],
+      "entries": [
+        {
+          "text": "Positiv geladene Heliumkerne.",
+          "target": 0,
+          "feedback": "Zwei Protonen tragen zusammen die Ladung +2e."
+        },
+        {
+          "text": "Negativ geladene Teilchen, die beim Kernzerfall entstehen.",
+          "target": 1,
+          "feedback": "Beim β⁻-Zerfall wird ein Elektron emittiert."
+        },
+        {
+          "text": "Elektrisch neutrale Photonen.",
+          "target": 2,
+          "feedback": "γ-Strahlung ist elektromagnetisch."
+        }
+      ],
+      "conclusion": "Neben der Durchdringung helfen Art und Ladung der Teilchen bei der Unterscheidung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Zählrohr meldet 18 Impulse in einer Minute ohne Quelle und 102 mit Quelle. Berechne die Nettozählrate und nenne eine Bedingung für einen Abschirmvergleich.",
+        "hints": [
+          "Vergleiche gleich lange Messzeiten.",
+          "Halte den Abstand konstant."
+        ],
+        "model": "Die Nettozählrate ist 84 Impulse pro Minute. Beim Vergleich müssen Abstand und Messzeit gleich sein. Wiederholungen erlauben, die Streuung einzuschätzen.",
+        "criteria": [
+          "Hintergrund subtrahiert",
+          "Einheit richtig",
+          "Vergleichsbedingung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Suche für die Frage „Wie wurde Radioaktivität zuerst nachgewiesen?“ eine historische Quelle und eine heutige Fachquelle. Vergleiche Beleg, Zweck und Verwendbarkeit.",
+        "hints": [
+          "Halte Autor, Datum und Textsorte fest.",
+          "Prüfe, welche Quelle die Beobachtung direkt belegt."
+        ],
+        "model": "Ein Originalbericht oder Faksimile ist für den Ablauf ein zeitnaher Beleg; ein Fachtext kann den heutigen Begriff Ionisation verständlicher erklären. Prüfe, ob beide die lichtdicht verpackte Platte und die Rolle des Urans belegen, und kennzeichne Unterschiede in Zweck und Sprache.",
+        "criteria": [
+          "Zwei Quellentypen",
+          "Vergleichskriterien angewandt",
+          "Auswahl für die Frage begründet"
+        ]
+      }
+    },
+    "model": "shield"
+  },
+  {
+    "id": "zerfallsgleichungen",
+    "lb": 4,
+    "title": "Zerfallsgleichungen und Quarks",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Verfolge, was sich bei einem α-, β⁻- oder γ-Übergang im Kern ändert.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Die Massenzahl A zählt Protonen und Neutronen. Die Ordnungszahl Z zählt Protonen und legt das Element fest. Isotope haben gleiches Z und verschiedenes A. Beim α-Zerfall gibt der Kern zwei Protonen und zwei Neutronen als Heliumkern ab. A sinkt um vier und Z um zwei.",
+      "Beim β⁻-Zerfall wird im Kern ein Neutron zu einem Proton. A bleibt gleich, Z steigt um eins. Ein Elektron und ein Elektron-Antineutrino werden erzeugt und emittiert. Im einfachen Quarkmodell besteht das Neutron aus udd, das Proton aus uud. Bei der schwachen Wechselwirkung wird ein Down- zu einem Up-Quark. Nach einem Zerfall kann ein angeregter Kern ein γ-Photon abgeben, ohne A oder Z zu ändern.",
+      "Beispiel: ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Auf beiden Seiten ergeben die oberen Zahlen 226 und die unteren 88. Bei ¹⁴₆C → ¹⁴₇N + e⁻ + Antineutrino gleicht die negative Elektronenladung die um eins erhöhte Kernladung aus."
+    ],
+    "takeaway": "Bilanziere Nukleonenzahl und Ladung. Das β⁻-Elektron entsteht bei der Umwandlung.",
+    "formulas": [
+      "α: ΔA = −4, ΔZ = −2",
+      "β⁻: ΔA = 0, ΔZ = +1",
+      "γ: ΔA = 0, ΔZ = 0"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was erklärt beim β⁻-Zerfall den Anstieg der Ordnungszahl?",
+      "answer": "Ein Neutron wandelt sich in ein Proton um.",
+      "wrong": [
+        "Ein Elektron verlässt die Atomhülle.",
+        "Ein Proton wandelt sich in ein Neutron um."
+      ],
+      "explanation": "Die Kernladungszahl steigt durch das zusätzliche Proton; das neu entstandene Elektron gleicht die Ladung aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kernänderungen erkennen",
+      "instruction": "Ordne die Bilanzänderung einer Zerfallsart zu.",
+      "categories": [
+        "α",
+        "β⁻",
+        "γ"
+      ],
+      "entries": [
+        {
+          "text": "Der Kern gibt vier Nukleonen ab.",
+          "target": 0,
+          "feedback": "Das α-Teilchen besteht aus vier Nukleonen."
+        },
+        {
+          "text": "Z wächst und A bleibt gleich.",
+          "target": 1,
+          "feedback": "Ein Neutron wird zum Proton."
+        },
+        {
+          "text": "Ein Photon trägt Anregungsenergie fort.",
+          "target": 2,
+          "feedback": "A und Z bleiben beim γ-Übergang gleich."
+        }
+      ],
+      "conclusion": "Nutze zuerst die beiden Bilanzzahlen und prüfe dann das emittierte Teilchen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kern hat A = 210 und Z = 84 (Po). Gib A und Z des Tochterkerns nach α-Zerfall an. Z = 82 gehört zu Pb.",
+        "hints": [
+          "Ziehe vier Nukleonen ab.",
+          "Ziehe zwei Protonen ab und prüfe die Ladungsbilanz."
+        ],
+        "model": "²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He. 206 + 4 = 210 und 82 + 2 = 84.",
+        "criteria": [
+          "Tochter A = 206",
+          "Tochter Z = 82",
+          "Gleichung bilanziert"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Entwurf steht: „Beim β⁻-Zerfall von C-14 fällt ein bereits vorhandenes Elektron aus dem Kern.“ Korrigiere den Text mit Teilchen- und Quarkmodell und ergänze die Zerfallsgleichung.",
+        "hints": [
+          "Benenne Quarks vorher und nachher.",
+          "Bilanziere die Ladung und nenne beide emittierten Teilchen."
+        ],
+        "model": "Ein Neutron (udd) wird zum Proton (uud), weil ein d-Quark in ein u-Quark übergeht. Es entstehen ein Elektron und ein Elektron-Antineutrino. ¹⁴₆C → ¹⁴₇N + e⁻ + Antineutrino. A bleibt 14; die Ladungen rechts sind 7e − e = 6e.",
+        "criteria": [
+          "Quarkumwandlung richtig",
+          "Kern und emittierte Teilchen richtig",
+          "Bilanz erläutert"
+        ]
+      }
+    },
+    "model": "decay"
+  },
+  {
+    "id": "masse-energie",
+    "lb": 4,
+    "title": "Massendifferenz und freigesetzte Energie",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Bilanziere die Ruhemasse vor und nach einem Kernprozess.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Bei einem gebundenen Kern ist die Ruhemasse kleiner als die Summe der Massen seiner getrennten Nukleonen. Die Differenz heißt Massendefekt. Die Bindungsenergie ist die Energie, die du zum vollständigen Trennen zuführen müsstest. Beim Entstehen des Kerns wird sie frei.",
+      "Für die Energiebilanz eines Zerfalls vergleichst du die Summen der Ruhemassen vor und nach der Umwandlung. Ist die Endsumme kleiner, wird ΔE = Δm · c² frei, beispielsweise als kinetische Energie der Produkte oder als Photonenenergie. Beim Vergleich verwendest du entweder konsistente Kernmassen oder konsistente Atommassen mit passender Elektronenbilanz.",
+      "Beispiel: Für einen α-Zerfall ergibt die Rechnung mit konsistenten Massen Δm = 0,005 u. Mit 1 u · c² ≈ 931,5 MeV entspricht das rund 4,66 MeV. Bei einer einfachen Kernreaktion gehst du genauso vor: Addiere alle Ausgangsmassen, ziehe alle Produktmassen ab und multipliziere mit c²."
+    ],
+    "takeaway": "Für die Reaktionsenergie zählt die Differenz der gesamten Ruhemassen. Die Gesamtenergie bleibt erhalten.",
+    "formulas": [
+      "E_B = Δm_B · c²",
+      "ΔE = (Σ m_vor − Σ m_nach) · c²",
+      "1 u · c² ≈ 931,5 MeV"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was bedeutet eine kleinere Summe der Ruhemassen nach dem Prozess?",
+      "answer": "Energie wird etwa als Bewegung oder Strahlung frei.",
+      "wrong": [
+        "Die Gesamtenergie ging verloren.",
+        "Der Prozess benötigt zwingend dieselbe Energiemenge von außen."
+      ],
+      "explanation": "Die Differenz der Ruheenergie erscheint in anderen Energieformen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Bilanz brauchst du?",
+      "instruction": "Ordne die Fragestellung der Rechnung zu.",
+      "categories": [
+        "Bindungsenergie",
+        "Reaktionsenergie",
+        "Ungeeignete Rechnung"
+      ],
+      "entries": [
+        {
+          "text": "Wie viel Energie braucht das vollständige Trennen eines Kerns in freie Nukleonen?",
+          "target": 0,
+          "feedback": "Vergleiche die Kernmasse mit der Summe der freien Nukleonen."
+        },
+        {
+          "text": "Wie viel Energie wird bei der beobachteten Umwandlung frei?",
+          "target": 1,
+          "feedback": "Vergleiche alle Ausgangs- und alle Produktmassen."
+        },
+        {
+          "text": "Ziehe nur die Masse des entstehenden Heliumkerns von der Ausgangsmasse ab.",
+          "target": 2,
+          "feedback": "Der Tochterkern gehört ebenfalls in die Bilanz."
+        }
+      ],
+      "conclusion": "Schreibe die beteiligten Teilchen zuerst als Bilanz auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Kernreaktion hat die Gesamtmassen 4,033 u vorher und 4,029 u nachher. Bestimme die Energiedifferenz in MeV.",
+        "hints": [
+          "Subtrahiere die Produktsumme.",
+          "Für 1 u verwende 931,5 MeV als Ruheenergie."
+        ],
+        "model": "Δm = 0,004 u. Daraus folgen rund 3,73 MeV frei werdende Energie.",
+        "criteria": [
+          "Differenz 0,004 u",
+          "Umrechnung",
+          "Vorzeichen gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Zerfallswege desselben Kerns haben unterschiedliche Endprodukte. Weg A hat Δm = 0,006 u, Weg B 0,008 u. Vergleiche die Energiefreisetzung und prüfe, ob du daraus die Halbwertszeit ablesen kannst.",
+        "hints": [
+          "Rechne die Differenz zwischen den Energien.",
+          "Halbwertszeit und Energiebilanz erzählen Verschiedenes."
+        ],
+        "model": "Weg B setzt etwa 1,86 MeV mehr frei. Die Energiebilanz liefert die verfügbare Energie, keine direkte Zerfallswahrscheinlichkeit oder Halbwertszeit.",
+        "criteria": [
+          "Weg B erkannt",
+          "Differenz berechnet",
+          "Keine Zeit aus der Bilanz abgeleitet"
+        ]
+      }
+    },
+    "calculation": "massEnergy"
+  },
+  {
+    "id": "halbwertszeit",
+    "lb": 4,
+    "title": "Halbwertszeit ablesen und berechnen",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Lies an einer Zerfallskurve ab, wie der jeweils verbleibende Rest halbiert wird.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Der Zerfall eines einzelnen Kerns lässt sich zeitlich nicht vorhersagen. Bei vielen gleichen instabilen Kernen halbiert sich die erwartete Anzahl der noch nicht zerfallenen Kerne in gleichen Zeitabschnitten. Diese Zeitspanne ist die Halbwertszeit. Die Aktivität eines reinen Isotops ist proportional zur verbleibenden Anzahl. Bei Messdaten korrigierst du vorher den Hintergrund.",
+      "Für ein Isotop gilt N(t) = N₀ · (½)^(t / T½). Grafisch suchst du zwei Zeitpunkte mit einem Verhältnis der Nettozählraten von zwei zu eins. Bei ganzen Halbwertszeiten kannst du wiederholt halbieren. Mit der Halbwertszeit kannst du in einem begrenzten Satz bekannter Kandidaten ein Isotop eingrenzen; verschiedene Isotope können ähnliche Werte haben.",
+      "Beispiel: Eine Nettozählrate sinkt in 12 min von 160 auf 20 Impulse pro Minute. Die Schritte 160 → 80 → 40 → 20 sind drei Halbierungen. Die Halbwertszeit ist daher 4 min. Bei einer Mischung kann eine einzige Halbwertszeit die gesamte Kurve nicht beschreiben."
+    ],
+    "takeaway": "Halbiere immer den aktuellen Rest. Die Halbwertszeit ist der waagrechte Zeitabstand für eine Halbierung.",
+    "formulas": [
+      "N(t) = N₀ · (½)^(t / T½)",
+      "Nach n Halbwertszeiten bleibt der Anteil (½)ⁿ"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Wie viel bleibt im Modell nach drei Halbwertszeiten übrig?",
+      "answer": "Ein Achtel.",
+      "wrong": [
+        "Ein Drittel.",
+        "Ein Viertel."
+      ],
+      "explanation": "Die drei aufeinanderfolgenden Halbierungen liefern 1 → ½ → ¼ → ⅛."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fehler in der Auswertung",
+      "instruction": "Ordne das Vorgehen zu.",
+      "categories": [
+        "Passend",
+        "Hintergrund fehlt",
+        "Verwechslung mit linearem Zerfall"
+      ],
+      "entries": [
+        {
+          "text": "Du misst den Zeitabstand von 80 zu 40 Nettoimpulsen pro Minute.",
+          "target": 0,
+          "feedback": "Hier halbiert sich die korrigierte Rate."
+        },
+        {
+          "text": "Du benutzt bei deutlich messbarer Umgebung die unkorrigierten Raten.",
+          "target": 1,
+          "feedback": "Der Hintergrund bleibt auch nach dem Zerfall der Quelle übrig."
+        },
+        {
+          "text": "Du ziehst nach jeder Halbwertszeit die Hälfte der ursprünglichen Kerne ab.",
+          "target": 2,
+          "feedback": "Halbiert wird der aktuelle Rest."
+        }
+      ],
+      "conclusion": "Einheiten, Hintergrund und das Bezugsniveau gehören zur Auswertung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Kurve verläuft durch (0 min; 120), (5 min; 60), (10 min; 30), jeweils Nettoimpulse pro Minute. Bestimme T½ und den Modellwert nach 15 min.",
+        "hints": [
+          "Vergleiche zwei aufeinanderfolgende Halbierungen.",
+          "Halbiere den Wert bei 10 min erneut."
+        ],
+        "model": "Die Halbwertszeit beträgt 5 min. Nach 15 min sind es 15 Nettoimpulse pro Minute.",
+        "criteria": [
+          "Halbwertszeit mit Einheit",
+          "Zwei Ablesepunkte",
+          "Wert nach dritter Halbierung"
+        ]
+      },
+      "2": {
+        "prompt": "Die gemessenen Raten sind 170 bei 0 min, 90 bei 6 min und 50 bei 12 min. Der Hintergrund beträgt 10 Impulse pro Minute. Kandidaten haben T½ = 4 min, 6 min oder 12 min. Wähle einen und begründe die Grenze der Auswahl.",
+        "hints": [
+          "Ziehe bei allen Werten 10 ab.",
+          "Schau auf die Abstände der Halbierungen."
+        ],
+        "model": "Die Nettoraten 160, 80 und 40 halbieren sich alle 6 min. Der mittlere Kandidat passt. Ohne weitere Hinweise wie Strahlungsart oder Spektrum wäre eine eindeutige Identifikation außerhalb dieser Auswahl nicht möglich.",
+        "criteria": [
+          "Alle Nettozahlen korrekt",
+          "Wahl 6 min begründet",
+          "Grenze der Identifizierung"
+        ]
+      }
+    },
+    "model": "halfLife",
+    "calculation": "halfLife"
+  },
+  {
+    "id": "kernreaktor",
+    "lb": 4,
+    "title": "Vom Kernprozess zur elektrischen Energie",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Verfolge den Energiefluss in einem vereinfachten Kraftwerksmodell.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Bei der Spaltung eines schweren Atomkerns können weitere Neutronen frei werden, die weitere Spaltungen auslösen. In einem Leistungsreaktor wird die Kettenreaktion geregelt. In einem stationären Zustand löst im Mittel ein Neutron je Spaltung eine weitere aus. Neutronenabsorber beeinflussen die Bilanz.",
+      "Die Bewegungsenergie der Spaltprodukte geht im Brennstoff in innere Energie über. Ein Kühlmittel führt Wärme ab. In einem vereinfachten Kraftwerk treibt Dampf eine Turbine, die einen Generator bewegt. Danach wird der Dampf kondensiert; dabei wird Wärme an die Umgebung abgegeben. Kühlung hat auch nach dem Abschalten eine Aufgabe, weil Zerfallsprodukte Wärme abgeben.",
+      "Beispiel: Wenn der Generator in einer gedachten Anlage aus 300 Energieeinheiten freigesetzter Wärme 100 Einheiten elektrische Energie liefert, gehen 200 Einheiten vor allem als Abwärme an die Umgebung. Die elektrische Ausbeute liegt bei etwa einem Drittel. Der Energiefluss zur Turbine und die Regelung der Kettenreaktion beantworten verschiedene Fragen."
+    ],
+    "takeaway": "Die Regelung kontrolliert die Spaltungen. Die Energiekette führt von Wärme über Turbine und Generator zu Elektrizität.",
+    "formulas": [
+      "Energiepfad: Kernprozess → Wärme → Turbine → Generator",
+      "Stationär: im Mittel eine Folgespaltung pro Spaltung"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Warum braucht ein abgeschalteter Reaktor weiterhin Kühlung?",
+      "answer": "Zerfallsprodukte geben weiterhin Wärme ab.",
+      "wrong": [
+        "Der Generator erzeugt dann besonders viel Wärme im Brennstoff.",
+        "Die Neutronenabsorber werden dann zu Brennstoff."
+      ],
+      "explanation": "Die Kettenreaktion wird unterbrochen. Der radioaktive Zerfall der Spaltprodukte geht weiter."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Funktionen zuordnen",
+      "instruction": "Ordne jedes Bauteil seiner Hauptaufgabe zu.",
+      "categories": [
+        "Kettenreaktion beeinflussen",
+        "Wärme abführen",
+        "Elektrische Energie bereitstellen"
+      ],
+      "entries": [
+        {
+          "text": "Neutronenabsorber.",
+          "target": 0,
+          "feedback": "Sie entziehen Neutronen, die sonst weitere Spaltungen auslösen könnten."
+        },
+        {
+          "text": "Kühlmittel.",
+          "target": 1,
+          "feedback": "Es transportiert thermische Energie aus dem Reaktor."
+        },
+        {
+          "text": "Generator.",
+          "target": 2,
+          "feedback": "Er wandelt die mechanische Energie der Turbine um."
+        }
+      ],
+      "conclusion": "In einer Skizze brauchen Neutronen und Energie unterschiedliche Pfeile."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne den Energiefluss von der Spaltung bis zum Stromnetz. Markiere einen Weg für Abwärme.",
+        "hints": [
+          "Beginne bei den Spaltprodukten.",
+          "Ergänze Turbine, Generator und Kondensator."
+        ],
+        "model": "Spaltprodukte erwärmen den Brennstoff. Die abgeführte Wärme ermöglicht den Dampfantrieb einer Turbine. Der Generator erzeugt elektrische Energie. Im Kondensator geht ein Teil der Energie als Wärme an die Umgebung.",
+        "criteria": [
+          "Umwandlungen in Reihenfolge",
+          "Turbine und Generator unterschieden",
+          "Abwärme markiert"
+        ]
+      },
+      "2": {
+        "prompt": "Jemand meint, eine stillstehende Turbine sei ein Beleg dafür, dass keine Wärme mehr entsteht. Bewerte die Aussage und erkläre, welche getrennten Beobachtungen du brauchst.",
+        "hints": [
+          "Der Generator und der Kernprozess sind verschiedene Teilsysteme.",
+          "Denke auch an Zerfallswärme."
+        ],
+        "model": "Eine stillstehende Turbine belegt nur, dass sie gerade keine mechanische Leistung abgibt. Ob im Reaktor noch Restwärme anfällt, erfordert Informationen über den Zustand des Reaktors und die Wärmeabfuhr. Zerfallswärme kann auch nach Ende der Kettenreaktion entstehen.",
+        "criteria": [
+          "Teilsysteme unterschieden",
+          "Restwärme erklärt",
+          "Passende weitere Information genannt"
+        ]
+      }
+    },
+    "model": "reactor"
+  },
+  {
+    "id": "strahlenschutz-urteil",
+    "lb": 4,
+    "title": "Strahlenwirkung beurteilen",
+    "period": "Ph10 · Lernbereich 4 · alle Ausbildungsrichtungen",
+    "intro": "Prüfe, wie ein Beleg, eine Annahme und ein Werturteil zusammenhängen.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Ionisierende Strahlung kann in Zellen Moleküle verändern und DNA schädigen. Die Wirkung hängt unter anderem von Energieabgabe, Strahlungsart und davon ab, wo sie auftritt. α-Strahlung dringt von außen kaum durch die Haut, kann aber nach Aufnahme α-strahlender Stoffe im Körper Strukturen in kurzer Entfernung treffen. Aktivität beschreibt Zerfälle pro Sekunde und ist allein keine Angabe der biologischen Wirkung.",
+      "Schutzmaßnahmen begrenzen die Einwirkung durch kürzere Aufenthaltsdauer, größeren Abstand und passende Abschirmung. Gegen Aufnahme radioaktiver Stoffe helfen andere Maßnahmen als ein größerer Abstand zu einer äußeren Quelle. Medizinische Anwendungen haben einen beabsichtigten Nutzen. Für eine begründete Bewertung brauchst du Fachwissen, Zweck und Alternativen.",
+      "Beispiel: „Mehr Becquerel heißt immer mehr Gefahr“ vermischt Aktivität und Wirkung. Frage nach Strahlungsart, Dauer, Expositionsweg und nach der Interessenlage des Urhebers. Ordne Aussagen zuerst als belegte Fachinformation, überprüfbare Behauptung oder Werturteil ein."
+    ],
+    "takeaway": "Bewerte Nutzen und Risiken anhand konkreter Belege. Ein Zahlenwert in Becquerel allein genügt dafür nicht.",
+    "formulas": [
+      "Aktivität: 1 Bq = 1 Zerfall pro Sekunde",
+      "Äußere Exposition: Zeit, Abstand, Abschirmung",
+      "Aufnahme radioaktiver Stoffe: Expositionsweg berücksichtigen"
+    ],
+    "sourceIds": [
+      "lp",
+      "radiation"
+    ],
+    "quiz": {
+      "question": "Wieso reicht ein Aktivitätswert für eine Bewertung der biologischen Wirkung nicht?",
+      "answer": "Strahlungsart, Energieabgabe und Expositionsweg können sich unterscheiden.",
+      "wrong": [
+        "Die Einheit Becquerel misst bereits die Wirkung in Zellen.",
+        "Bei gleichen Aktivitäten sind alle Zerfälle wirkungsgleich."
+      ],
+      "explanation": "Die Aktivität zählt Zerfälle, aber sagt nicht, welche Energie wo im Körper abgegeben wird."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Medienaussagen prüfen",
+      "instruction": "Ordne die drei Aussagen zu.",
+      "categories": [
+        "Fachlich überprüfbar und korrekt",
+        "Fachlich überprüfbar und fehlerhaft",
+        "Werturteil"
+      ],
+      "entries": [
+        {
+          "text": "Eine geringe äußere Reichweite schließt ein Risiko durch Aufnahme des Stoffs nicht aus.",
+          "target": 0,
+          "feedback": "Nähe zum Gewebe kann die Bedeutung kurzer Reichweite ändern."
+        },
+        {
+          "text": "Weil ein α-Teilchen von Papier aufgehalten wird, ist jeder α-Strahler im Körper harmlos.",
+          "target": 1,
+          "feedback": "Der Aufnahmepfad wurde übergangen."
+        },
+        {
+          "text": "Für diesen Nutzen würde ich nur ein sehr kleines zusätzliches Risiko akzeptieren.",
+          "target": 2,
+          "feedback": "Der akzeptierte Aufwand oder das Risiko ist eine Wertentscheidung."
+        }
+      ],
+      "conclusion": "In einer Stellungnahme erhalten fachliche Aussagen und Wertmaßstäbe jeweils eine Begründung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den Schutz vor einer äußeren Quelle mit dem Schutz vor der Aufnahme eines radioaktiven Stoffs. Benenne zu jedem Fall eine Maßnahme und ihre Wirkung.",
+        "hints": [
+          "Unterscheide bestrahlt werden und Stoff aufnehmen.",
+          "Beschreibe zu jeder Maßnahme einen Wirkmechanismus."
+        ],
+        "model": "Bei einer äußeren Quelle kann Abstand die einfallende Intensität verringern. Gegen Aufnahme hilft je nach Situation das Vermeiden einer Kontamination, weil der Stoff sonst nahe am Gewebe weiter zerfallen kann.",
+        "criteria": [
+          "Expositionswege unterschieden",
+          "Je eine passende Maßnahme",
+          "Wirkungsweise benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Werbeanzeige nennt ein diagnostisches Verfahren mit einem radioaktiven Stoff „völlig risikofrei“. Formuliere eine kurze Stellungnahme und nenne, welche Informationen du von einer unabhängigen Quelle erwartest.",
+        "hints": [
+          "Prüfe das absolute Wertversprechen.",
+          "Trenne physikalische Wirkung, Nutzen und Alternativen."
+        ],
+        "model": "Die Werbeaussage lässt das mögliche Risiko ionisierender Strahlung offen. Für eine Bewertung brauche ich Angaben zur diagnostischen Frage, Strahlenexposition, Aussagekraft und zu geeigneten Alternativen. Eine unabhängige Fachquelle sollte die Abwägung und Unsicherheiten beschreiben. Ob der Nutzen überzeugt, hängt vom konkreten Anlass ab.",
+        "criteria": [
+          "Interessenlage erfasst",
+          "Fachliche Kriterien und Alternative",
+          "Begründete eigene Position"
+        ]
+      }
+    }
+  }
+]

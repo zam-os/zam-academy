@@ -1,0 +1,525 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "LB 1",
+      "hours": {
+        "basis": "ca. 6 Std.",
+        "swg": "ca. 14 Std."
+      },
+      "title": "Werte leben im demokratischen Staat",
+      "shortTitle": "Werte & Grundrechte",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 4v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V7l8-4Z\"/><path d=\"M9 12l2 2 4-4\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": "LB 2",
+      "hours": {
+        "basis": "ca. 8 Std.",
+        "swg": "ca. 16 Std."
+      },
+      "title": "Politische Verantwortung übernehmen für sich und andere",
+      "shortTitle": "Wahl & Pluralismus",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"10\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 10V6l4-3 4 3v4\"/><path d=\"M9 15h6\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": "LB 3",
+      "hours": {
+        "basis": "ca. 8 Std.",
+        "swg": "ca. 16 Std."
+      },
+      "title": "Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+      "shortTitle": "Institutionen & Bund",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M5 10V19M10 10V19M14 10V19M19 10V19\"/><path d=\"M3 19h18\"/><path d=\"M3 10l9-6 9 6\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": "LB 4",
+      "hours": {
+        "basis": "ca. 6 Std.",
+        "swg": "ca. 10 Std."
+      },
+      "title": "Grundzüge der internationalen Zusammenarbeit erfassen",
+      "shortTitle": "Außenpolitik & Welt",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18\"/><path d=\"M12 3a14 14 0 0 1 0 18\"/><path d=\"M12 3a14 14 0 0 0 0 18\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-basis",
+      "label": "ISB Bayern · LehrplanPLUS PuG 10 (HG, SG, NTG, MuG, WWG)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/pug/einstuendig"
+    },
+    {
+      "id": "lehrplan-swg",
+      "label": "ISB Bayern · LehrplanPLUS PuG 10 (SWG)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/pug/zweistuendig"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug"
+    },
+    {
+      "id": "gg",
+      "label": "Grundgesetz · amtliches Inhaltsverzeichnis",
+      "url": "https://www.gesetze-im-internet.de/gg/"
+    },
+    {
+      "id": "gg-praeambel",
+      "label": "Grundgesetz · Präambel (Frieden in einem vereinten Europa)",
+      "url": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html"
+    },
+    {
+      "id": "gg-art1",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "id": "gg-art2",
+      "label": "Grundgesetz · Art. 2 (Freie Entfaltung der Persönlichkeit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_2.html"
+    },
+    {
+      "id": "gg-art3",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "id": "gg-art5",
+      "label": "Grundgesetz · Art. 5 (Meinungs-, Presse- und Kunstfreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "id": "gg-art8",
+      "label": "Grundgesetz · Art. 8 (Versammlungsfreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_8.html"
+    },
+    {
+      "id": "gg-art9",
+      "label": "Grundgesetz · Art. 9 (Vereinigungs- und Koalitionsfreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_9.html"
+    },
+    {
+      "id": "gg-art17",
+      "label": "Grundgesetz · Art. 17 (Petitionsrecht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_17.html"
+    },
+    {
+      "id": "gg-art20",
+      "label": "Grundgesetz · Art. 20 (Verfassungsprinzipien und Widerstandsrecht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "id": "gg-art21",
+      "label": "Grundgesetz · Art. 21 (Politische Parteien)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "id": "gg-art23",
+      "label": "Grundgesetz · Art. 23 (Europäische Union)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_23.html"
+    },
+    {
+      "id": "gg-art24",
+      "label": "Grundgesetz · Art. 24 (Systeme kollektiver Sicherheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_24.html"
+    },
+    {
+      "id": "gg-art25",
+      "label": "Grundgesetz · Art. 25 (Vorrang des Völkerrechts)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_25.html"
+    },
+    {
+      "id": "gg-art26",
+      "label": "Grundgesetz · Art. 26 (Verbot des Angriffskrieges)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_26.html"
+    },
+    {
+      "id": "gg-art38",
+      "label": "Grundgesetz · Art. 38 (Wahlrechtsgrundsätze und freies Mandat)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
+    },
+    {
+      "id": "gg-art50",
+      "label": "Grundgesetz · Art. 50 (Aufgaben des Bundesrates)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_50.html"
+    },
+    {
+      "id": "gg-art54",
+      "label": "Grundgesetz · Art. 54 (Wahl des Bundespräsidenten)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_54.html"
+    },
+    {
+      "id": "gg-art63",
+      "label": "Grundgesetz · Art. 63 (Wahl des Bundeskanzlers)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_63.html"
+    },
+    {
+      "id": "gg-art65",
+      "label": "Grundgesetz · Art. 65 (Richtlinien-, Ressort- und Kollegialprinzip)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_65.html"
+    },
+    {
+      "id": "gg-art67",
+      "label": "Grundgesetz · Art. 67 (Konstruktives Misstrauensvotum)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_67.html"
+    },
+    {
+      "id": "gg-art68",
+      "label": "Grundgesetz · Art. 68 (Vertrauensfrage)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_68.html"
+    },
+    {
+      "id": "gg-art76",
+      "label": "Grundgesetz · Art. 76 (Gesetzesvorlagen)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_76.html"
+    },
+    {
+      "id": "gg-art77",
+      "label": "Grundgesetz · Art. 77 (Beschlussfassung und Vermittlungsausschuss)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_77.html"
+    },
+    {
+      "id": "gg-art79",
+      "label": "Grundgesetz · Art. 79 (Verfassungsänderung und Ewigkeitsklausel)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "id": "gg-art93",
+      "label": "Grundgesetz · Art. 93 (Zuständigkeit des Bundesverfassungsgerichts)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_93.html"
+    },
+    {
+      "id": "partg",
+      "label": "Parteiengesetz (PartG) · amtliche Fassung",
+      "url": "https://www.gesetze-im-internet.de/partg/"
+    },
+    {
+      "id": "bwahlg",
+      "label": "Bundeswahlgesetz (BWahlG) · amtliche Fassung",
+      "url": "https://www.gesetze-im-internet.de/bwahlg/"
+    },
+    {
+      "id": "bpb-lexikon",
+      "label": "bpb · Das Politiklexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/"
+    },
+    {
+      "id": "bpb-recht",
+      "label": "bpb · Das Rechtslexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/"
+    },
+    {
+      "id": "bpb-demokratie",
+      "label": "bpb · Deutsche Demokratie",
+      "url": "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"
+    },
+    {
+      "id": "bpb-politiksystem",
+      "label": "bpb · einfach POLITIK",
+      "url": "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/"
+    },
+    {
+      "id": "bpb-parteien",
+      "label": "bpb · Themenfeld Parteien",
+      "url": "https://www.bpb.de/themen/parteien/"
+    },
+    {
+      "id": "bpb-wahlen",
+      "label": "bpb · Wahlen in Deutschland",
+      "url": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/"
+    },
+    {
+      "id": "bpb-bundestagswahl",
+      "label": "bpb · Bundestagswahlen",
+      "url": "https://www.bpb.de/themen/bundestagswahlen/"
+    },
+    {
+      "id": "bpb-medien",
+      "label": "bpb · Medien und Journalismus",
+      "url": "https://www.bpb.de/themen/medien-journalismus/"
+    },
+    {
+      "id": "bundeswahlleiterin",
+      "label": "Bundeswahlleiterin · Wahlsystem zur Bundestagswahl 2025",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/informationen-waehler/wahlsystem.html"
+    },
+    {
+      "id": "bundestag-aufgaben",
+      "label": "Deutscher Bundestag · Funktion und Aufgaben",
+      "url": "https://www.bundestag.de/parlament/aufgaben"
+    },
+    {
+      "id": "bundestag-gesetzgebung",
+      "label": "Deutscher Bundestag · Weg der Gesetzgebung",
+      "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+      "id": "bundestag-abgeordnete",
+      "label": "Deutscher Bundestag · Abgeordnete und Arbeitsweise",
+      "url": "https://www.bundestag.de/abgeordnete"
+    },
+    {
+      "id": "bundestag-petitionen",
+      "label": "Deutscher Bundestag · Petitionsausschuss",
+      "url": "https://www.bundestag.de/ausschuesse/a02_Petitionsausschuss"
+    },
+    {
+      "id": "bundestag-mitmischen",
+      "label": "mitmischen.de · Jugendportal des Deutschen Bundestags",
+      "url": "https://www.mitmischen.de/"
+    },
+    {
+      "id": "lobbyregister",
+      "label": "Deutscher Bundestag · Lobbyregister",
+      "url": "https://www.lobbyregister.bundestag.de/startseite"
+    },
+    {
+      "id": "bundesrat",
+      "label": "Bundesrat · Aufgaben und Mitwirkung der Länder",
+      "url": "https://www.bundesrat.de/DE/homepage/homepage-node.html"
+    },
+    {
+      "id": "bundesregierung",
+      "label": "Bundesregierung · Aufgaben und Arbeitsweise",
+      "url": "https://www.bundesregierung.de/breg-de"
+    },
+    {
+      "id": "bundespraesident",
+      "label": "Bundespräsident · Amt und Aufgaben",
+      "url": "https://www.bundespraesident.de/DE/amt-und-aufgaben/amt-und-aufgaben_node.html"
+    },
+    {
+      "id": "auswaertiges-amt",
+      "label": "Auswärtiges Amt · Deutsche Außenpolitik",
+      "url": "https://www.auswaertiges-amt.de/de"
+    },
+    {
+      "id": "bmz",
+      "label": "BMZ · Entwicklungspolitik und internationale Kooperation",
+      "url": "https://www.bmz.de/de"
+    },
+    {
+      "id": "eu-institutionen",
+      "label": "Europäische Union · Institutionen und Organe",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_de"
+    },
+    {
+      "id": "un-charta",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "url": "https://unric.org/de/die-charta-der-vereinten-nationen/"
+    },
+    {
+      "id": "nato-treaty",
+      "label": "NATO · Nordatlantikvertrag (Originaltext)",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty"
+    },
+    {
+      "id": "osze",
+      "label": "OSZE · Organization for Security and Co-operation in Europe",
+      "url": "https://www.osce.org/"
+    },
+    {
+      "id": "wiki-politik",
+      "label": "Wikipedia · Politik",
+      "url": "https://de.wikipedia.org/wiki/Politik"
+    },
+    {
+      "id": "wiki-staat",
+      "label": "Wikipedia · Staat",
+      "url": "https://de.wikipedia.org/wiki/Staat"
+    },
+    {
+      "id": "wiki-hobbes",
+      "label": "Wikipedia · Leviathan (Thomas Hobbes)",
+      "url": "https://de.wikipedia.org/wiki/Leviathan_(Thomas_Hobbes)"
+    },
+    {
+      "id": "wiki-absolutismus",
+      "label": "Wikipedia · Absolutismus",
+      "url": "https://de.wikipedia.org/wiki/Absolutismus"
+    },
+    {
+      "id": "wiki-nationalsozialismus",
+      "label": "Wikipedia · Nationalsozialismus",
+      "url": "https://de.wikipedia.org/wiki/Nationalsozialismus"
+    },
+    {
+      "id": "wiki-menschenwuerde",
+      "label": "Wikipedia · Menschenwürde",
+      "url": "https://de.wikipedia.org/wiki/Menschenw%C3%BCrde"
+    },
+    {
+      "id": "wiki-grundrecht",
+      "label": "Wikipedia · Grundrechte (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Grundrecht_(Deutschland)"
+    },
+    {
+      "id": "wiki-meinungsfreiheit",
+      "label": "Wikipedia · Meinungsfreiheit",
+      "url": "https://de.wikipedia.org/wiki/Meinungsfreiheit"
+    },
+    {
+      "id": "wiki-wehrhafte-demokratie",
+      "label": "Wikipedia · Streitbare Demokratie",
+      "url": "https://de.wikipedia.org/wiki/Streitbare_Demokratie"
+    },
+    {
+      "id": "wiki-karikatur",
+      "label": "Wikipedia · Karikatur",
+      "url": "https://de.wikipedia.org/wiki/Karikatur"
+    },
+    {
+      "id": "wiki-volkssouveraenitaet",
+      "label": "Wikipedia · Volkssouveränität",
+      "url": "https://de.wikipedia.org/wiki/Volkssouver%C3%A4nit%C3%A4t"
+    },
+    {
+      "id": "wiki-buergerinitiative",
+      "label": "Wikipedia · Bürgerinitiative",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCrgerinitiative"
+    },
+    {
+      "id": "wiki-pluralismus",
+      "label": "Wikipedia · Pluralismus (Politik)",
+      "url": "https://de.wikipedia.org/wiki/Pluralismus_(Politik)"
+    },
+    {
+      "id": "wiki-filterblase",
+      "label": "Wikipedia · Filterblase",
+      "url": "https://de.wikipedia.org/wiki/Filterblase"
+    },
+    {
+      "id": "wiki-interessenverband",
+      "label": "Wikipedia · Interessenverband",
+      "url": "https://de.wikipedia.org/wiki/Interessenverband"
+    },
+    {
+      "id": "wiki-lobbyismus",
+      "label": "Wikipedia · Lobbyismus",
+      "url": "https://de.wikipedia.org/wiki/Lobbyismus"
+    },
+    {
+      "id": "wiki-partei",
+      "label": "Wikipedia · Politische Partei",
+      "url": "https://de.wikipedia.org/wiki/Politische_Partei"
+    },
+    {
+      "id": "wiki-wahlrechtsgrundsaetze",
+      "label": "Wikipedia · Wahlrechtsgrundsätze",
+      "url": "https://de.wikipedia.org/wiki/Wahlrechtsgrunds%C3%A4tze"
+    },
+    {
+      "id": "wiki-bundestagswahlrecht",
+      "label": "Wikipedia · Bundestagswahlrecht",
+      "url": "https://de.wikipedia.org/wiki/Bundestagswahlrecht"
+    },
+    {
+      "id": "wiki-politikzyklus",
+      "label": "Wikipedia · Politikzyklus",
+      "url": "https://de.wikipedia.org/wiki/Politikzyklus"
+    },
+    {
+      "id": "wiki-verfassungsorgan",
+      "label": "Wikipedia · Verfassungsorgan",
+      "url": "https://de.wikipedia.org/wiki/Verfassungsorgan"
+    },
+    {
+      "id": "wiki-gewaltenteilung",
+      "label": "Wikipedia · Gewaltenteilung",
+      "url": "https://de.wikipedia.org/wiki/Gewaltenteilung"
+    },
+    {
+      "id": "wiki-parlamentarische-demokratie",
+      "label": "Wikipedia · Parlamentarisches Regierungssystem",
+      "url": "https://de.wikipedia.org/wiki/Parlamentarisches_Regierungssystem"
+    },
+    {
+      "id": "wiki-bundeskanzler",
+      "label": "Wikipedia · Bundeskanzler (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Bundeskanzler_(Deutschland)"
+    },
+    {
+      "id": "wiki-misstrauensvotum",
+      "label": "Wikipedia · Konstruktives Misstrauensvotum",
+      "url": "https://de.wikipedia.org/wiki/Konstruktives_Misstrauensvotum"
+    },
+    {
+      "id": "wiki-freies-mandat",
+      "label": "Wikipedia · Freies Mandat",
+      "url": "https://de.wikipedia.org/wiki/Freies_Mandat"
+    },
+    {
+      "id": "wiki-bundestag",
+      "label": "Wikipedia · Deutscher Bundestag",
+      "url": "https://de.wikipedia.org/wiki/Deutscher_Bundestag"
+    },
+    {
+      "id": "wiki-bundesrat",
+      "label": "Wikipedia · Bundesrat (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)"
+    },
+    {
+      "id": "wiki-bundespraesident",
+      "label": "Wikipedia · Bundespräsident (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Deutschland)"
+    },
+    {
+      "id": "wiki-bverfg",
+      "label": "Wikipedia · Bundesverfassungsgericht",
+      "url": "https://de.wikipedia.org/wiki/Bundesverfassungsgericht"
+    },
+    {
+      "id": "wiki-gesetzgebung-de",
+      "label": "Wikipedia · Gesetzgebungsverfahren (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Gesetzgebungsverfahren_(Deutschland)"
+    },
+    {
+      "id": "wiki-vermittlungsausschuss",
+      "label": "Wikipedia · Vermittlungsausschuss",
+      "url": "https://de.wikipedia.org/wiki/Vermittlungsausschuss"
+    },
+    {
+      "id": "wiki-aussenpolitik-de",
+      "label": "Wikipedia · Außenpolitik der Bundesrepublik Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenpolitik_der_Bundesrepublik_Deutschland"
+    },
+    {
+      "id": "wiki-un",
+      "label": "Wikipedia · Vereinte Nationen",
+      "url": "https://de.wikipedia.org/wiki/Vereinte_Nationen"
+    },
+    {
+      "id": "wiki-eu",
+      "label": "Wikipedia · Europäische Union",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union"
+    },
+    {
+      "id": "wiki-nato",
+      "label": "Wikipedia · NATO",
+      "url": "https://de.wikipedia.org/wiki/NATO"
+    },
+    {
+      "id": "wiki-europarat",
+      "label": "Wikipedia · Europarat",
+      "url": "https://de.wikipedia.org/wiki/Europarat"
+    },
+    {
+      "id": "wiki-osze",
+      "label": "Wikipedia · OSZE",
+      "url": "https://de.wikipedia.org/wiki/Organisation_f%C3%BCr_Sicherheit_und_Zusammenarbeit_in_Europa"
+    },
+    {
+      "id": "wiki-g7",
+      "label": "Wikipedia · G7",
+      "url": "https://de.wikipedia.org/wiki/G7"
+    },
+    {
+      "id": "wiki-multilateralismus",
+      "label": "Wikipedia · Multilateralismus",
+      "url": "https://de.wikipedia.org/wiki/Multilateralismus"
+    }
+  ]
+}

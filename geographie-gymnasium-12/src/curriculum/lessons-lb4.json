@@ -1,0 +1,296 @@
+[
+  {
+    "id": "polarraeume",
+    "lb": 4,
+    "title": "Polare Räume, Permafrost und Albedo",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Arktis ist überwiegend ein von Land umgebener Ozean. Die Antarktis ist ein von Ozean umgebener Kontinent. Die subpolare Tundra hat kurze Vegetationszeiten. Permafrost ist Untergrund, der mindestens zwei aufeinanderfolgende Jahre höchstens 0 °C warm bleibt. Seine oberste aktive Schicht kann saisonal auftauen.",
+      "Gefrorene Böden können große Mengen organischen Kohlenstoffs speichern. Auftauen ermöglicht Mikroorganismen, organische Substanz abzubauen. Abhängig unter anderem von Sauerstoff und Wasserstand entstehen CO₂ und Methan. Schwindendes Meereis senkt die Albedo, wodurch mehr Sonnenenergie aufgenommen werden kann."
+    ],
+    "workedExample": "Schmilzt schwimmendes Meereis, hebt es den globalen Meeresspiegel direkt kaum. Verliert Grönland Landeis und gelangt das Schmelzwasser ins Meer, steigt der Meeresspiegel. In Permafrostgebieten kann beim Auftauen die Stabilität des Bodens sinken und Infrastruktur beschädigt werden.",
+    "takeaway": "Unterscheide Landeis, Meereis und gefrorenen Boden, denn ihre Veränderungen wirken über verschiedene Prozesse.",
+    "sourceIds": [
+      "nsidc",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Wann heißt Untergrund Permafrost?",
+      "answer": "Wenn seine Temperatur mindestens zwei Jahre in Folge höchstens 0 °C bleibt.",
+      "wrong": [
+        "Wenn er in jedem Winter kurz gefriert.",
+        "Wenn jedes Jahr Schnee auf ihm liegt."
+      ],
+      "explanation": "Permafrost wird über Bodentemperatur und Dauer definiert."
+    },
+    "transferCheck": {
+      "question": "Warum verstärkt Meereisrückgang die Erwärmung der Arktis?",
+      "answer": "Dunkles Meer absorbiert mehr Sonnenstrahlung als helles Eis.",
+      "wrong": [
+        "Das offene Meer reflektiert mehr Sonnenstrahlung als Eis.",
+        "Mit weniger Meereis fällt mehr UV-Licht durch die Ozonschicht."
+      ],
+      "explanation": "Die verringerte Albedo führt zu zusätzlicher Energieaufnahme."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Meereis",
+        "Landeis",
+        "Permafrost"
+      ],
+      "entries": [
+        {
+          "text": "Schwimmendes Eis schrumpft und Ozeanwasser wird frei.",
+          "target": 0,
+          "feedback": "Der Albedo-Effekt spielt hier eine Rolle."
+        },
+        {
+          "text": "Grönlands Eis verliert Masse ins Meer.",
+          "target": 1,
+          "feedback": "Landeisverlust trägt zum Meeresspiegelanstieg bei."
+        },
+        {
+          "text": "Eine aufgetaute Bodenschicht setzt organische Stoffe dem Abbau aus.",
+          "target": 2,
+          "feedback": "Treibhausgase können freigesetzt werden."
+        }
+      ],
+      "conclusion": "Unterscheide Landeis, Meereis und gefrorenen Boden, denn ihre Veränderungen wirken über verschiedene Prozesse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die Eis-Albedo-Rückkopplung als Pfeilkette.",
+        "hints": [
+          "Starte mit Erwärmung.",
+          "Was passiert mit reflektiertem Licht?"
+        ],
+        "model": "Mehr Wärme lässt Eis schrumpfen. Dunkler Ozean reflektiert weniger Energie. Mehr absorbierte Strahlung verstärkt die Erwärmung.",
+        "criteria": [
+          "Eisverlust",
+          "Absorption",
+          "verstärkte Ausgangsänderung"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Bericht verbindet Straßenschäden in Alaska und steigenden Meeresspiegel mit Eisverlust. Erläutere die zwei unterschiedlichen Wirkungswege.",
+        "hints": [
+          "Prüfe Bodenstabilität.",
+          "Suche die zusätzliche Wasserquelle im Meer."
+        ],
+        "model": "Taut eisreicher Permafrost, kann der Boden absacken und Straßen schädigen. Gelangt Schmelzwasser vom Landeis ins Meer, steigt der Meeresspiegel. Schwimmendes Meereis liefert dazu direkt kaum einen Beitrag.",
+        "criteria": [
+          "Permafrostmechanismus",
+          "Landeisbeitrag",
+          "Meereis unterschieden"
+        ]
+      }
+    },
+    "diagram": [
+      "Eisbedeckung",
+      "Albedo",
+      "Erwärmung"
+    ],
+    "lab": "eisalbedo"
+  },
+  {
+    "id": "arktis-nutzung",
+    "lb": 4,
+    "title": "Arktische Nutzung und antarktischer Schutz",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Weniger sommerliches Meereis kann die Erreichbarkeit bestimmter arktischer Routen verbessern. Verbleibendes Eis, unzureichende Infrastruktur, Wetter und hohe Unfallfolgen begrenzen die Nutzung. Rohstoffgewinnung bringt mögliche Einnahmen und Arbeitsplätze. Sie kann sensible Lebensräume und die Nutzung durch indigene Gemeinschaften belasten.",
+      "Geopolitisch treffen Verkehrsinteressen, nationale Zuständigkeiten und der Schutz gemeinsamer Ökosysteme aufeinander. Seerechte hängen unter anderem von Küsten, ausschließlichen Wirtschaftszonen und Festlandsockel ab. Weniger Eis ändert diese Regeln nicht automatisch. In der Antarktis setzt das Vertragssystem andere Rahmenbedingungen für Forschung und Schutz; das Umweltschutzprotokoll untersagt mineralische Rohstoffaktivitäten außer wissenschaftlicher Forschung."
+    ],
+    "workedExample": "Bei einem geplanten Verladehafen in der Arktis können kürzere Routen und lokale Arbeitsplätze für das Projekt sprechen. Bei einem Ölunfall in kalten, abgelegenen Gewässern ist Reinigung aufwendig. Ein Urteil sollte auch die Nutzung des Gebiets durch Anwohnende und mögliche Alternativen einbeziehen.",
+    "takeaway": "Beurteile die Polarnutzung auf lokaler, nationaler und globaler Ebene und begründe, welches Schutzkriterium für dich Vorrang hat.",
+    "sourceIds": [
+      "ats",
+      "nsidc"
+    ],
+    "quiz": {
+      "question": "Weshalb kann eine Route trotz weniger Meereis unsicher bleiben?",
+      "answer": "Wetter, Resteis und begrenzte Rettungsinfrastruktur bleiben bedeutend.",
+      "wrong": [
+        "Nur die Fahrtdistanz bestimmt, ob eine Route sicher ist.",
+        "Die Navigation hängt allein von der durchschnittlichen Eisdicke eines Jahres ab."
+      ],
+      "explanation": "Erreichbarkeit und sicheres Befahren sind verschiedene Merkmale."
+    },
+    "transferCheck": {
+      "question": "Was ist ein geeigneter lokaler Beleg, um einen Hafenstandort zu bewerten?",
+      "answer": "Karten von Tierwanderungen und Nutzungsgebieten der Anwohnenden.",
+      "wrong": [
+        "Ausschließlich die Länge der globalen Seeroute.",
+        "Ein Vergleich der Hauptstadtbevölkerungen."
+      ],
+      "explanation": "Lokal wirken räumliche Überschneidungen von Nutzung und sensiblen Gebieten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Lokal",
+        "National",
+        "Global"
+      ],
+      "entries": [
+        {
+          "text": "Ein Hafen beeinträchtigt eine Küstenjagdroute.",
+          "target": 0,
+          "feedback": "Die Folgen betreffen zunächst Menschen vor Ort."
+        },
+        {
+          "text": "Ein Staat reguliert Rohstoffförderung in seiner Zuständigkeit.",
+          "target": 1,
+          "feedback": "Hier wirken rechtliche und politische Entscheidungen."
+        },
+        {
+          "text": "Neue Transportströme verändern internationalen Handel und Emissionen.",
+          "target": 2,
+          "feedback": "Die Wirkung überschreitet Staatsgrenzen."
+        }
+      ],
+      "conclusion": "Beurteile die Polarnutzung auf lokaler, nationaler und globaler Ebene und begründe, welches Schutzkriterium für dich Vorrang hat."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche einen Vorteil und ein Risiko einer arktischen Schifffahrtsroute.",
+        "hints": [
+          "Wer profitiert von kürzeren Wegen?",
+          "Welche Folgen hat ein Unfall?"
+        ],
+        "model": "Eine kürzere Distanz kann Fahrzeit sparen. Resteis und geringe Rettungskapazität können Unfallrisiko und Folgeschäden erhöhen. Saisonale Beschränkungen sind deshalb zu prüfen.",
+        "criteria": [
+          "Vorteil",
+          "Risiko",
+          "Bedingung"
+        ]
+      },
+      "2": {
+        "prompt": "Gib ein begründetes Votum für oder gegen einen neuen Rohstoffhafen nahe einem sensiblen arktischen Küstenraum.",
+        "hints": [
+          "Gewichte Einnahmen und Umweltfolgen.",
+          "Nenne eine überprüfbare Auflage oder Alternative."
+        ],
+        "model": "Ich würde den Standort nur prüfen, wenn sensible Gebiete gemieden werden können und lokale Gruppen mitentscheiden. Andernfalls überwiegt für mich das langfristige Risiko gegenüber Arbeitsplätzen. Ein alternativer Standort und ein geübter Notfallplan sind prüfbar.",
+        "criteria": [
+          "Position",
+          "Abwägung",
+          "konkrete Bedingung"
+        ]
+      }
+    },
+    "diagram": [
+      "Zugang",
+      "Nutzungskonflikt",
+      "Schutzentscheidung"
+    ]
+  },
+  {
+    "id": "polar-forschung",
+    "lb": 4,
+    "title": "Klimaarchive, Kippelemente und Südpolarmeer",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Eisbohrkerne enthalten Luftblasen mit alter Atmosphäre sowie Isotopenverhältnisse im Eis als indirekte Hinweise auf vergangene Temperaturen. Tiefseesedimente enthalten etwa Schalen von Kleinstlebewesen, deren Zusammensetzung und Chemie frühere Zustände anzeigen. Datierung und Kalibrierung sind nötig, weil mehrere Einflüsse dasselbe Signal verändern können.",
+      "Eine positive Rückkopplung verstärkt die Ausgangsänderung. Bei einem Kippelement kann das Überschreiten eines Schwellenbereichs einen langfristigen Zustandswechsel auslösen. Grönlands Eisschild ist ein Beispiel. Sinkt die Eisoberfläche, gelangt sie in wärmere Luftschichten, was weiteres Abschmelzen begünstigen kann. Schwellen und Zeitskalen sind mit Unsicherheit behaftet."
+    ],
+    "workedExample": "Das Südpolarmeer nimmt Wärme und Kohlenstoff auf und ist an der Bildung tiefer Wassermassen beteiligt. Krill ist eine wichtige Nahrungsgrundlage vieler Tiere und wird auch befischt. Für Fangregeln zählen verfügbare Biomasse, Räuberbedarf, lokale Fangkonzentration und Veränderungen des Meereises.",
+    "takeaway": "Unterscheide Klimaproxy, Rückkopplung und Schwelle. Alle drei Begriffe beantworten verschiedene Fragen über das Klimasystem.",
+    "sourceIds": [
+      "ipcc",
+      "ats"
+    ],
+    "quiz": {
+      "question": "Was speichern Luftblasen aus einem Eisbohrkern?",
+      "answer": "Proben früherer atmosphärischer Luft.",
+      "wrong": [
+        "Die damalige Temperatur als Thermometerwert.",
+        "Ausschließlich heutiges Gas, das durch das Eis dringt."
+      ],
+      "explanation": "Isotope im Eis liefern indirekte Hinweise, die Gasblasen enthalten Proben der Atmosphäre."
+    },
+    "transferCheck": {
+      "question": "Weshalb kann bei einem Eisschild weiteres Abschmelzen auch über eine Höhenrückkopplung begünstigt werden?",
+      "answer": "Die tiefer liegende Oberfläche ist im Mittel wärmerer Luft ausgesetzt.",
+      "wrong": [
+        "Die tiefer liegende Oberfläche erhält grundsätzlich keine Strahlung.",
+        "Die Erwärmung stoppt, sobald eine Eisfläche sinkt."
+      ],
+      "explanation": "Die Änderung der Höhe verstärkt unter geeigneten Bedingungen den Massenverlust."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Archiv",
+        "Rückkopplung",
+        "Management"
+      ],
+      "entries": [
+        {
+          "text": "Sauerstoffisotope im Eis werden kalibriert und datiert.",
+          "target": 0,
+          "feedback": "Sie können Hinweise auf frühere Klimaänderungen geben."
+        },
+        {
+          "text": "Eine sinkende Eisoberfläche wird weiteren Schmelzbedingungen ausgesetzt.",
+          "target": 1,
+          "feedback": "Die Folgewirkung verstärkt die Ausgangsänderung."
+        },
+        {
+          "text": "Krillfang in der Nähe von Brutgebieten räumlich begrenzen.",
+          "target": 2,
+          "feedback": "Die Auflage kann Konkurrenz mit Räubern mindern."
+        }
+      ],
+      "conclusion": "Unterscheide Klimaproxy, Rückkopplung und Schwelle. Alle drei Begriffe beantworten verschiedene Fragen über das Klimasystem."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie Eisbohrkerne und Sedimente gemeinsam ein Bild früherer Klimaänderung liefern.",
+        "hints": [
+          "Nenne je ein messbares Signal.",
+          "Warum ist eine Datierung wichtig?"
+        ],
+        "model": "Gasblasen erfassen frühere Konzentrationen, Isotope im Eis und Schalen im Sediment zeigen indirekte Umweltbedingungen. Mit datierten Reihen kann man prüfen, ob ähnliche Veränderungen gleichzeitig auftraten.",
+        "criteria": [
+          "Eissignal",
+          "Sedimentsignal",
+          "Zeitvergleich"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte eine Ausweitung des Krillfangs nahe einer Pinguinkolonie in einem Jahr mit wenig Meereis.",
+        "hints": [
+          "Wem dient Krill als Nahrung?",
+          "Welche Daten fehlen für eine Entscheidung?"
+        ],
+        "model": "Krill ist Beute vieler Tiere. Wenig Meereis kann die Nachwuchsbedingungen beeinflussen, und Fang nahe der Kolonie kann ihren Zugang zu Futter einschränken. Ich würde lokale Biomasse, Brutdaten und Fangkonzentration prüfen und eine räumliche Begrenzung erwägen.",
+        "criteria": [
+          "Nahrungskette",
+          "regionale Daten",
+          "begründete Maßnahme"
+        ]
+      }
+    },
+    "diagram": [
+      "Archiv",
+      "Interpretation",
+      "Unsicherheit"
+    ]
+  }
+]

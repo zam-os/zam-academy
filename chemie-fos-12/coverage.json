@@ -1,0 +1,807 @@
+{
+  "schema": 1,
+  "checked": "2026-12-10",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/chemie/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/chemie/abu"
+  },
+  "curriculum_sha256": {
+    "T": "d41e76655c9d13e372154488833001e036bffffabecd2d7f73428225220de990",
+    "ABU": "02088c4259d87d7b607e869e53400f48a81bed8cc56cf469b2dbfca4a8d2c990"
+  },
+  "school_type": "fos",
+  "grade": 12,
+  "subject": "chemie",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2018/19)",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie (Fachlehrplan gültig ab Schuljahr 2018/19)"
+  },
+  "learning_areas": {
+    "T": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+        "hours": null
+      },
+      {
+        "lb": 3,
+        "title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+        "hours": null
+      },
+      {
+        "lb": 4,
+        "title": "Redoxreaktionen und Elektrochemie",
+        "hours": null
+      }
+    ],
+    "ABU": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+        "hours": null
+      },
+      {
+        "lb": 3,
+        "title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+        "hours": null
+      },
+      {
+        "lb": 4,
+        "title": "Redoxreaktionen und Elektrochemie",
+        "hours": null
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "scope_note": "LehrplanPLUS führt für Chemie 12 an der Fachoberschule zwei Fachlehrpläne: Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU); für Sozialwesen, Wirtschaft und Gestaltung gibt es kein Chemie 12. Beide haben dieselben vier Lernbereiche ohne Stundenangaben, aber unterschiedlichen Umfang (LB 2: T 5, ABU 9 Kompetenzerwartungen; LB 3: T 7, ABU 8; LB 4: T 9, ABU 12). Die Kompetenzerwartungen stehen wortgleich wie auf den am 2026-12-10 abgerufenen Seiten. Echte Schülerexperimente, Recherche, Molekülbaukästen, Protokolle, Präsentationen und Diskussionen finden im Unterricht statt; solche Zeilen tragen den Status „supported“.",
+  "outside_app": [
+    "Schülerexperimente im Fachraum (Elementnachweise, Halogenierung, Veresterung, pH-Messung, Korrosion, galvanische Zellen)",
+    "Recherche in Sicherheitsdatenblättern, Gefahrstoffdatenbanken und Fachliteratur",
+    "Molekülbaukästen und Programme zur Moleküldarstellung",
+    "Protokolle, Präsentationen und Diskussionen"
+  ],
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 1 erklärt Piktogramme, Signalwort, H- und P-Sätze und leitet daraus Maßnahmen und Entsorgungswege ab; der Modellversuch gefahrstoffe-fos prüft vier Stoffe. Das sichere Arbeiten und die Umsetzung der Maßnahmen bleiben Aufgabe im Fachraum unter Einweisung nach der Gefahrstoffverordnung."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "setzen fachgemäße Arbeitstechniken bei der selbständigen, sicherheitsgerechten Durchführung qualitativer und quantitativer naturwissenschaftlicher Untersuchungen ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "versuche-dokumentieren-auswerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 3 trainiert Protokoll, die Tabelle mit Größensymbol und Einheit, das Diagramm und die Streuung; das Modell darstellung zeigt dieselben Werte als Tabelle und Diagramm, die erste Reihe als gekennzeichnete Modellwerte. Die Durchführung der Untersuchungen selbst bleibt Schülerexperimente im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "leiten aus alltäglichen und technischen Phänomenen chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 2 führt durch Fragestellung, Hypothese, Versuchsplan und Auswertung; das Modell messreihe lässt gezielt eine Variable verändern, der Generator wertet Mittelwert und systematische Abweichung aus. Das Durchführen des Experiments bleibt Unterrichtssache."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erkennen Trends, Strukturen und Beziehungen in erhobenen oder recherchierten Daten und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "versuche-dokumentieren-auswerten",
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 3 macht die Aussagekraft von Darstellungen erfahrbar (Trend, Reichweite, Streuung), Lektion 8 beschreibt Zusammenhänge quantitativ mit gerundeten Ergebnissen; beide Labore und die Rechenaufgaben decken die Erwartung ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in einfachen organischen Molekülen, um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Dabei bewerten sie die Aussagekraft von Modellen.",
+      "lessons": [
+        "modelle-organische-molekuele"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 5 stellt Kugel-Stab-Modell, Kalottenmodell, Keilstrichformel und Skelettformel an Ethanol, Ethansäure und Propanon gegenüber und benennt die Grenzen jedes Modells; das Labor molekuelmodell macht Bindungsverhältnisse und räumlichen Bau zugänglich."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "unterscheiden bei der detaillierten Beschreibung chemischer Sachverhalte sicher zwischen Stoff- und Teilchenebene und nutzen die Fach- und Alltagssprache korrekt.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 4 trennt Stoff- und Teilchenebene an Ethanol, Esterbildung und Kochsalz, behandelt Alltagssprache und Modellgrenzen; das Fall-Labor mit drei Szenen und der Schnellcheck prüfen die Unterscheidung."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen sowie zur Beschreibung der qualitativen und quantitativen Teilchenänderungen bei komplexen chemischen Reaktionen. Dabei kennzeichnen sie Gleichgewichtsreaktionen eindeutig.",
+      "lessons": [
+        "formelsprache-gleichgewichte",
+        "teil-gesamtgleichungen",
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 6 behandelt Summenformel, Valenzstrichformel, Reaktionsschema, Reaktionsgleichung, Teilgleichung und den Gleichgewichtspfeil an der Esterbildung; Lektion 7 beschreibt die quantitativen Teilchenänderungen beim Elektronenausgleich, Lektion 8 die quantitativen Zusammenhänge mit Einheiten. Das Fall-Labor und der Schnellcheck sichern die eindeutige Kennzeichnung von Gleichgewichtsreaktionen."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben Zusammenhänge bei chemischen Reaktionen quantitativ mithilfe mathematischer Gesetzmäßigkeiten und nutzen diese, um Vorhersagen zum Verlauf von Reaktionen zu treffen.",
+      "lessons": [
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 8 zeigt Gegebenes, Gesuchtes, Einheiten, Proportionalität und sinnvolle Rundung; der Generator rechnet Änderungen der Stoffmenge je Sekunde und Proportionalitätsaufgaben. Die Anwendungen auf Geschwindigkeit, Gleichgewicht, pH-Wert und Zellspannung folgen in LB 3 und LB 4."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um komplexe Redoxreaktionen zu beschreiben.",
+      "lessons": [
+        "teil-gesamtgleichungen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 7 stellt Teilgleichungen für einfache Fälle auf (Al/Cu²⁺, Al/Ag⁺, Zn/Ag⁺), gleicht die Elektronen auf das kleinste gemeinsame Vielfache ab und bildet daraus die Gesamtgleichung; der Generator fragt die Koeffizienten ab. Komplexe Redoxreaktionen mit Oxidationszahlen in wässriger Lösung schließt LB 4 an."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschaffen sich Quellen selbständig und überführen fachspezifische Informationen in eine sach-, adressaten-, und situationsgerechte Darstellungsform.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 9 prüft Quellen nach Autor, Interesse, Daten und Fachbegriffen und trainiert die sachgerechte Darstellung einer Information; die Recherche selbst und das adressatengerechte Umschreiben bleiben Aufgabe im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese im Rahmen eines Entscheidungsfindungsprozesses hinsichtlich weiterer Aspekte (z. B. ökologische, ressourcenschonende, wirtschaftliche) .",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 9 sammelt Pro- und Kontra-Argumente, ordnet sie Kriterien zu und gewichtet sie im Labor bewertungsmatrix; die ethische Einordnung und der Entscheidungsfindungsprozess bleiben Diskussion im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "benennen organische Moleküle mit funktionellen Gruppen, indem sie die Nomenklaturregeln anwenden, beschreiben deren Eigenschaften und Verwendungsmöglichkeiten und unterscheiden sie von denen der zugrunde liegenden Kohlenwasserstoffe.",
+      "lessons": [
+        "funktionelle-gruppen-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion funktionelle-gruppen-nomenklatur benennt Alkohole, Aldehyde, Ketone, Carbonsäuren, Ester und Halogenkohlenwasserstoffe nach den IUPAC-Regeln, vergleicht Siedepunkt und Löslichkeit mit dem zugrunde liegenden Alkan und übt das Benennen im Modell und in Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "vergleichen die Halogenierung von gesättigten bzw. ungesättigten Kohlenwasserstoffen auf der Teilchenebene, indem sie die jeweiligen Reaktionsmechanismen darstellen.",
+      "lessons": [
+        "halogenierung-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion halogenierung-mechanismen stellt die radikale Substitution mit Start, Fortpflanzung und Abbruch der elektrophilen Addition gegenüber, zeichnet beide Mechanismen mit Elektronenpaar-Pfeilen und deutet die Beobachtung am Bromwasser."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "bewerten den Einsatz von Halogenkohlenwasserstoffverbindungen in Alltag und Technik, indem sie deren Auswirkungen auf Mensch und Umwelt abschätzen.",
+      "lessons": [
+        "halogenkohlenwasserstoffe-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion halogenkohlenwasserstoffe-bewerten liefert die Bewertungskriterien, ordnet Nutzen und Risiken für Mensch und Umwelt und benennt den Einsatz als Lösemittel, Kältemittel, Biozid und Kunststoffbaustein; Recherche und Abwägung bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen Stoffeigenschaften ausgewählter Ester mithilfe zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "ester-veresterung"
+      ],
+      "status": "supported",
+      "evidence": "Lektion ester-veresterung leitet die Esterbildung aus der Kondensation von Alkohol und Carbonsäure ab, begründet Siedepunkt und Löslichkeit über zwischenmolekulare Wechselwirkungen und rechnet Stoffmengen und Ausbeuten; das Beobachten des Versuchs bleibt als Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "wenden das Prinzip der Reversibilität chemischer Reaktionen bei Estern an, um Alltagsbeobachtungen zu erklären.",
+      "lessons": [
+        "ester-reversibilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion ester-reversibilitaet erklärt die Hydrolyse als Rückreaktion der Veresterung, unterscheidet die Wirkung von Wasser, Säure und Lauge auf das Gleichgewicht und deutet Alltagsbeobachtungen wie Joghurtaroma und Verseifung."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben die Reaktionsgeschwindigkeit als Änderung der Stoffmenge pro Zeiteinheit und bestimmen Reaktionsgeschwindigkeiten aus Diagrammen, z. B. Zeit-Konzentrations-Diagrammen .",
+      "lessons": [
+        "reaktionsgeschwindigkeit",
+        "reaktionsbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion reaktionsgeschwindigkeit definiert v = Δc/Δt, liest mittlere Geschwindigkeiten aus Zeit-Konzentrations-Diagrammen ab und rechnet sie im Labor geschwindigkeit nach; die Aufgaben des Generators lb3-reaktionsgeschwindigkeit trainieren das Auswerten mit Zeiteinheiten."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "erklären anhand von Schülerexperimenten die Abhängigkeit der Reaktionsgeschwindigkeit von den Reaktionsbedingungen.",
+      "lessons": [
+        "reaktionsbedingungen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion reaktionsbedingungen erklärt Konzentration, Temperatur, Druck und Oberfläche am Teilchenmodell und im Labor kollisionen; das Paket liefert Modell und Rechenaufgaben, und die Lektion nennt geeignete Schülerexperimente; Durchführung und Auswertung bleiben im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern die Wirkungsweise eines Katalysators auf der Stoff- und Teilchenebene und beurteilen den Katalysatoreinsatz in Kraftfahrzeugen unter ökologischen Gesichtspunkten.",
+      "lessons": [
+        "katalysator"
+      ],
+      "status": "supported",
+      "evidence": "Lektion katalysator erläutert die Wirkungsweise auf Stoff- und Teilchenebene mit Energiediagramm im Labor katalysator; die ökologische Bewertung des Einsatzes in Kraftfahrzeugen braucht aktuelle amtliche Emissionsdaten und bleibt eine Recherche- und Präsentationsaufgabe im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "charakterisieren auch anhand von Modellen chemische Gleichgewichte auf der Stoff- und Teilchenebene, um den statischen Zustand auf der Stoffebene vom dynamischen Zustand auf der Teilchenebene abzugrenzen.",
+      "lessons": [
+        "chemisches-gleichgewicht",
+        "massenwirkungsgesetz"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion chemisches-gleichgewicht trennt den statischen Zustand auf der Stoffebene vom dynamischen auf der Teilchenebene im Modell gleichgewicht mit Störungen; Lektion massenwirkungsgesetz ergänzt Gleichgewichtskonstante und Verschiebung der Gleichgewichtslage."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "wenden das Donator-Akzeptor-Konzept und das Gleichgewichtskonzept auf Säure-Base-Reaktionen an und leiten mithilfe des Massenwirkungsgesetzes die Formeln zur Berechnung von Säure- und Basenkonstanten her.",
+      "lessons": [
+        "massenwirkungsgesetz",
+        "saeure-base-gleichgewichte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion saeure-base-gleichgewichte leitet die Formeln für K_S und K_B aus dem Massenwirkungsgesetz her und verbindet sie mit pK_S und pK_B; Lektion massenwirkungsgesetz liefert die allgemeine Herleitung von K_c, beide Lektionen rechnen in Aufgaben nach."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beurteilen die ätzende Wirkung von Alltagsprodukten, indem sie Säure- bzw. Basenkonstanten vergleichen und Zusammenhänge zwischen der Säure-/Basenstärke und der Oxonium-/Hydroxid-Ionenkonzentration einer sauren/basischen Lösung beschreiben.",
+      "lessons": [
+        "saeurestaerke-alltagsprodukte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion saeurestaerke-alltagsprodukte vergleicht Säure- und Basenstärken über pK_S-Werte und bringt sie mit der Oxonium- und Hydroxidkonzentration zusammen; der Generator lb3-saeurestaerke rechnet die pH-Werte gleich konzentrierter Lösungen und ihre Differenz aus."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "begründen mit dem Ionenprodukt des Wassers den pH-Wert und pOH-Wert einer neutralen Lösung und berechnen pH-Werte saurer und basischer Lösungen.",
+      "lessons": [
+        "ionenprodukt-ph-wert"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion ionenprodukt-ph-wert begründet pH und pOH über das Ionenprodukt des Wassers und berechnet pH-Werte starker und schwacher Säuren und Basen; das Labor ph-rechner und der Generator lb3-ionenprodukt-ph lassen Werte prüfen und neu berechnen."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln Oxidationszahlen in anorganischen und organischen Teilchen, um Redoxreaktionen zu identifizieren.",
+      "lessons": [
+        "oxidationszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion oxidationszahlen erklärt die Regeln für anorganische und organische Teilchen, das Modell oxidationszahlen lässt die Bilanz im Teilchen nachrechnen, und die Aufgaben fragen die Oxidationszahlen ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "verwenden die Regeln zum Aufstellen von Redoxteilgleichungen in wässrigen Lösungen, um die Redoxgesamtgleichung zu formulieren.",
+      "lessons": [
+        "redoxteilgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion redoxteilgleichungen führt Schritt für Schritt durch Elektronen-, Atom- und Ladungsbilanz, das Modell redoxausgleich zeigt beide Halbreaktionen und die Gesamtgleichung, und die Aufgaben fragen die Koeffizienten ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "grenzen Redoxreaktionen von Säure-Base-Reaktionen ab, indem sie z. B. die Reaktion von unedlen Metallen und von Carbonaten mit sauren Lösungen vergleichen .",
+      "lessons": [
+        "redox-vs-saeure-base"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion redox-vs-saeure-base grenzt Elektronenübergang und Protonenübergang an unedlen Metallen und Carbonaten ab, der Modellversuch redox-vs-saeurebase prüft vier Fälle mit Beobachtung und Deutung."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "vergleichen experimentell die Oxidierbarkeit primärer, sekundärer und tertiärer Alkohole, um die Bildung von Aldehyden, Ketonen und Carbonsäuren zu erklären.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "status": "supported",
+      "evidence": "Lektion alkohole-oxidieren erklärt die Oxidationsstufen primärer, sekundärer und tertiärer Alkohole, das Modell alkoholoxidation zeigt Produkt und Oxidationszahl je Stufe; der experimentelle Vergleich mit Reagenzien bleibt Aufgabe im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "unterscheiden Aldehyde und Ketone durch geeignete Nachweisreaktionen.",
+      "lessons": [
+        "aldehyde-ketone-nachweis"
+      ],
+      "status": "supported",
+      "evidence": "Lektion aldehyde-ketone-nachweis stellt die drei Nachweise mit Beobachtung und Erklärung vor, der Modellversuch aldehyd-keton-nachweis prüft vier Fälle; das Führen der Proben bleibt Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "charakterisieren Metalle aufgrund ihres Reaktionsverhaltens in sauren Lösungen als edel oder unedel, um deren Verwendungsmöglichkeiten zu bewerten und ihr natürliches Vorkommen zu erklären.",
+      "lessons": [
+        "edle-unedle-metalle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion edle-unedle-metalle ordnet Metalle nach ihrem Reaktionsverhalten in sauren Lösungen ein, das Modell metall-saeure zeigt Reaktion und Beobachtung je Metall und Säure, und die Aufgaben rechnen Stoffmengen und Volumina."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "formulieren mithilfe der elektrochemischen Spannungsreihe Reaktionsgleichungen für den Ablauf einer Redoxreaktion.",
+      "lessons": [
+        "spannungsreihe"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion spannungsreihe stellt die Standardpotentiale der gerundeten Schulwerte vor, das Modell spannungsreihe zeigt Potentiale, Anode und Kathode sowie die Zellspannung, und die Aufgaben berechnen Zellspannungen."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erklären die räumliche Trennung von Oxidation und Reduktion in galvanischen Zellen als Voraussetzung für die Nutzung der Reaktionsenergie als elektrische Energie und ermitteln die von galvanischen Zellen leistbare elektrische Arbeit, indem sie Spannungs- und Stromstärkemessungen durchführen.",
+      "lessons": [
+        "galvanische-zelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion galvanische-zelle erklärt die räumliche Trennung von Oxidation und Reduktion, Elektronen- und Ionenfluss sowie die elektrische Arbeit aus U, I und t; das Modell galvanische-zelle liefert die Zellspannung U, die Stromstärke I und die elektrische Arbeit W; die Spannungs- und Stromstärkemessungen bleiben Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "nutzen ihr Wissen über galvanische Zellen zur Erklärung der Vorgänge an mobilen Spannungsquellen.",
+      "lessons": [
+        "batterien-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion batterien-akkus überträgt die galvanische Zelle auf Entladen und Laden und wertet den Bleiakkumulator aus; das Fall-Labor lässt Anode, Kathode und die erzwungene Rückreaktion erklären."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 1 erklärt Piktogramme, Signalwort, H- und P-Sätze und leitet daraus Maßnahmen und Entsorgungswege ab; der Modellversuch gefahrstoffe-fos prüft vier Stoffe. Das sichere Arbeiten mit Agrar- und Umweltchemikalien und die Umsetzung der Maßnahmen bleiben Aufgabe im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "setzen fachgemäße Arbeitstechniken bei der selbständigen, sicherheitsgerechten Durchführung qualitativer und quantitativer naturwissenschaftlicher Untersuchungen ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "versuche-dokumentieren-auswerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 3 trainiert Protokoll, die Tabelle mit Größensymbol und Einheit, das Diagramm und die Streuung; das Modell darstellung zeigt dieselben Werte als Tabelle und Diagramm, die erste Reihe als gekennzeichnete Modellwerte. Die Durchführung der Untersuchungen bleibt Schülerexperimente im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "leiten aus alltäglichen und agrar-, bio- und umwelttechnischen Phänomenen chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 2 führt durch Fragestellung, Hypothese, Versuchsplan und Auswertung und nutzt dafür ein Beispiel aus dem Agrarbereich (Kalkgabe auf sauren Ackerboden, pH-Wert vor und nach der Maßnahme); das Modell messreihe lässt gezielt eine Variable verändern. Das Durchführen des Experiments bleibt Unterrichtssache."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "erkennen Trends, Strukturen und Beziehungen in erhobenen oder recherchierten Daten und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "versuche-dokumentieren-auswerten",
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 3 macht die Aussagekraft von Darstellungen erfahrbar (Trend, Reichweite, Streuung), Lektion 8 beschreibt Zusammenhänge quantitativ mit gerundeten Ergebnissen; beide Labore und die Rechenaufgaben decken die Erwartung ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in einfachen organischen Molekülen, um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Dabei bewerten sie die Aussagekraft von Modellen.",
+      "lessons": [
+        "modelle-organische-molekuele"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 5 stellt Kugel-Stab-Modell, Kalottenmodell, Keilstrichformel und Skelettformel an Ethanol, Ethansäure und Propanon gegenüber und benennt die Grenzen jedes Modells; das Labor molekuelmodell macht Bindungsverhältnisse und räumlichen Bau zugänglich."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "unterscheiden bei der detaillierten Beschreibung chemischer Sachverhalte sicher zwischen Stoff- und Teilchenebene und nutzen die Fach- und Alltagssprache korrekt.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 4 trennt Stoff- und Teilchenebene an Ethanol, Esterbildung und Kochsalz, behandelt Alltagssprache und Modellgrenzen; das Fall-Labor mit drei Szenen und der Schnellcheck prüfen die Unterscheidung."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen sowie zur Beschreibung der qualitativen und quantitativen Teilchenänderungen bei komplexen chemischen Reaktionen. Dabei kennzeichnen sie Gleichgewichtsreaktionen eindeutig.",
+      "lessons": [
+        "formelsprache-gleichgewichte",
+        "teil-gesamtgleichungen",
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 6 behandelt Summenformel, Valenzstrichformel, Reaktionsschema, Reaktionsgleichung, Teilgleichung und den Gleichgewichtspfeil an der Esterbildung; Lektion 7 beschreibt die quantitativen Teilchenänderungen beim Elektronenausgleich, Lektion 8 die quantitativen Zusammenhänge mit Einheiten. Das Fall-Labor und der Schnellcheck sichern die eindeutige Kennzeichnung von Gleichgewichtsreaktionen."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um komplexe Redoxreaktionen zu beschreiben.",
+      "lessons": [
+        "teil-gesamtgleichungen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 7 stellt Teilgleichungen für einfache Fälle auf (Al/Cu²⁺, Al/Ag⁺, Zn/Ag⁺), gleicht die Elektronen auf das kleinste gemeinsame Vielfache ab und bildet daraus die Gesamtgleichung; der Generator fragt die Koeffizienten ab. Komplexe Redoxreaktionen mit Oxidationszahlen in wässriger Lösung schließt LB 4 an."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschaffen sich Quellen selbständig und überführen fachspezifische Informationen in eine sach-, adressaten-, und situationsgerechte Darstellungsform.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 9 prüft Quellen nach Autor, Interesse, Daten und Fachbegriffen und trainiert die sachgerechte Darstellung einer Information; die Recherche selbst und das adressatengerechte Umschreiben bleiben Aufgabe im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese im Rahmen eines Entscheidungsfindungsprozesses hinsichtlich weiterer Aspekte, z. B. ökologische, ressourcenschonende, wirtschaftliche .",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion 9 sammelt Pro- und Kontra-Argumente, ordnet sie Kriterien zu und gewichtet sie im Labor bewertungsmatrix; die ethische Einordnung und der Entscheidungsfindungsprozess bleiben Diskussion im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben Zusammenhänge bei chemischen Reaktionen quantitativ mithilfe mathematischer Gesetzmäßigkeiten und nutzen diese, um Vorhersagen zum Verlauf von Reaktionen zu treffen.",
+      "lessons": [
+        "quantitative-gesetzmaessigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion 8 zeigt Gegebenes, Gesuchtes, Einheiten, Proportionalität und sinnvolle Rundung; der Generator rechnet Änderungen der Stoffmenge je Sekunde und Proportionalitätsaufgaben. Die Anwendungen auf Geschwindigkeit, Gleichgewicht, pH-Wert und Zellspannung folgen in LB 3 und LB 4."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "planen Experimente, um die in organischen Molekülen enthaltenen Elemente nachzuweisen und führen diese durch.",
+      "lessons": [
+        "elementnachweis-organik"
+      ],
+      "status": "supported",
+      "evidence": "Lektion elementnachweis-organik plant die Nachweise von Kohlenstoff, Wasserstoff und Sauerstoff, erklärt Kalkwasser, Kobaltchlorid-Papier und die Differenzmethode mit Kupfer(II)-oxid und lässt die Versuche als Schülerexperiment im Unterricht durchführen; sie deckt Kohlenstoff, Wasserstoff und Sauerstoff ab, Nachweise für Stickstoff, Schwefel und Halogene bleiben im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "benennen organische Moleküle mit funktionellen Gruppen, indem sie die Nomenklaturregeln anwenden, beschreiben deren Eigenschaften und Verwendungsmöglichkeiten und unterscheiden sie von denen der zugrunde liegenden Kohlenwasserstoffe.",
+      "lessons": [
+        "funktionelle-gruppen-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion funktionelle-gruppen-nomenklatur benennt Alkohole, Aldehyde, Ketone, Carbonsäuren, Ester und Halogenkohlenwasserstoffe nach den IUPAC-Regeln, vergleicht Siedepunkt und Löslichkeit mit dem zugrunde liegenden Alkan und übt das Benennen im Modell und in Aufgaben."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "beurteilen die Bedeutung von Erdöl und Erdölprodukten in verschiedenen Einsatzbereichen in Alltag und Technik und schätzen die Konsequenzen des Einsatzes für die Umwelt ab.",
+      "lessons": [
+        "erdoel-kohlenwasserstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Lektion erdoel-kohlenwasserstoffe zeigt die Fraktionen der Destillation mit ihren Siedebereichen, erklärt das Cracken und leitet eine Bewertung mit offiziellen Quellen an; Recherche und Umweltbewertung bleiben im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "vergleichen experimentell die Eignung verschiedener Stoffe als Lösungsmittel für organische Substanzen und begründen Unterschiede mithilfe der Molekülstruktur und den auftretenden zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "loesemittel-wechselwirkungen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion loesemittel-wechselwirkungen vergleicht Lösungsmittel und gelöste Stoffe im Modell nach London-Kräften, Dipol-Dipol-Kräften und Wasserstoffbrücken, vergleicht die Stufen 0 bis 4 und begründet sie über die Wechselwirkungen; der Mischversuch mit echten Lösungsmitteln bleibt im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "vergleichen die Halogenierung von gesättigten bzw. ungesättigten Kohlenwasserstoffen auf der Teilchenebene, indem sie die jeweiligen Reaktionsmechanismen darstellen.",
+      "lessons": [
+        "halogenierung-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion halogenierung-mechanismen stellt die radikale Substitution mit Start, Fortpflanzung und Abbruch der elektrophilen Addition gegenüber, zeichnet beide Mechanismen mit Elektronenpaar-Pfeilen und deutet die Beobachtung am Bromwasser."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "bewerten den Einsatz von Halogenkohlenwasserstoffverbindungen in Alltag und Technik, indem sie deren Auswirkungen auf Mensch und Umwelt abschätzen.",
+      "lessons": [
+        "halogenkohlenwasserstoffe-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Lektion halogenkohlenwasserstoffe-bewerten liefert die Bewertungskriterien, ordnet Nutzen und Risiken für Mensch und Umwelt und benennt den Einsatz als Lösemittel, Kältemittel, Biozid und Kunststoffbaustein; Recherche und Abwägung bleiben im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "vergleichen die Acidität von Alkoholen mit der Acidität entsprechender Carbonsäuren und erklären die beobachteten Unterschiede mithilfe von Modellvorstellungen auf der Teilchenebene.",
+      "lessons": [
+        "aciditaet-alkohole-carbonsaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Lektion aciditaet-alkohole-carbonsaeuren vergleicht die pK_S-Werte von Alkoholen und Carbonsäuren, erklärt den Unterschied mit der Mesomerie des Carboxylat-Ions und rechnet den Stärkefaktor; der Säure-Base-Test bleibt als Versuch im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen Stoffeigenschaften ausgewählter Ester mithilfe zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "ester-veresterung"
+      ],
+      "status": "supported",
+      "evidence": "Lektion ester-veresterung leitet die Esterbildung aus der Kondensation von Alkohol und Carbonsäure ab, begründet Siedepunkt und Löslichkeit über zwischenmolekulare Wechselwirkungen und rechnet Stoffmengen und Ausbeuten; das Beobachten des Versuchs bleibt als Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "wenden das Prinzip der Reversibilität chemischer Reaktionen bei Estern an, um Alltagsbeobachtungen zu erklären.",
+      "lessons": [
+        "ester-reversibilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion ester-reversibilitaet erklärt die Hydrolyse als Rückreaktion der Veresterung, unterscheidet die Wirkung von Wasser, Säure und Lauge auf das Gleichgewicht und deutet Alltagsbeobachtungen wie Joghurtaroma und Verseifung."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben die Reaktionsgeschwindigkeit als Änderung der Stoffmenge pro Zeiteinheit und bestimmen Reaktionsgeschwindigkeiten aus Diagrammen, z. B. Zeit-Konzentrations-Diagrammen .",
+      "lessons": [
+        "reaktionsgeschwindigkeit",
+        "reaktionsbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion reaktionsgeschwindigkeit definiert v = Δc/Δt, liest mittlere Geschwindigkeiten aus Zeit-Konzentrations-Diagrammen ab und rechnet sie im Labor geschwindigkeit nach; die Aufgaben des Generators lb3-reaktionsgeschwindigkeit trainieren das Auswerten mit Zeiteinheiten."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erklären anhand von Schülerexperimenten die Abhängigkeit der Reaktionsgeschwindigkeit von den Reaktionsbedingungen.",
+      "lessons": [
+        "reaktionsbedingungen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion reaktionsbedingungen erklärt Konzentration, Temperatur, Druck und Oberfläche am Teilchenmodell und im Labor kollisionen; das Paket liefert Modell und Rechenaufgaben, und die Lektion nennt geeignete Schülerexperimente; Durchführung und Auswertung bleiben im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erläutern die Wirkungsweise eines Katalysators auf der Stoff- und Teilchenebene und beurteilen den Katalysatoreinsatz in Kraftfahrzeugen unter ökologischen Gesichtspunkten.",
+      "lessons": [
+        "katalysator"
+      ],
+      "status": "supported",
+      "evidence": "Lektion katalysator erläutert die Wirkungsweise auf Stoff- und Teilchenebene mit Energiediagramm im Labor katalysator; die ökologische Bewertung des Einsatzes in Kraftfahrzeugen braucht aktuelle amtliche Emissionsdaten und bleibt eine Recherche- und Präsentationsaufgabe im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "charakterisieren auch anhand von Modellen chemische Gleichgewichte auf der Stoff- und Teilchenebene, um den statischen Zustand auf der Stoffebene vom dynamischen Zustand auf der Teilchenebene abzugrenzen.",
+      "lessons": [
+        "chemisches-gleichgewicht",
+        "massenwirkungsgesetz"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion chemisches-gleichgewicht trennt den statischen Zustand auf der Stoffebene vom dynamischen auf der Teilchenebene im Modell gleichgewicht mit Störungen; Lektion massenwirkungsgesetz ergänzt Gleichgewichtskonstante und Verschiebung der Gleichgewichtslage."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "wenden das Donator-Akzeptor-Konzept und das Gleichgewichtskonzept auf Säure-Base-Reaktionen an und leiten mithilfe des Massenwirkungsgesetzes die Formeln zur Berechnung von Säure- und Basenkonstanten her.",
+      "lessons": [
+        "massenwirkungsgesetz",
+        "saeure-base-gleichgewichte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion saeure-base-gleichgewichte leitet die Formeln für K_S und K_B aus dem Massenwirkungsgesetz her und verbindet sie mit pK_S und pK_B; Lektion massenwirkungsgesetz liefert die allgemeine Herleitung von K_c, beide Lektionen rechnen in Aufgaben nach."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beurteilen die ätzende Wirkung von Alltagsprodukten, indem sie Säure- bzw. Basenkonstanten vergleichen und Zusammenhänge zwischen der Säure-/Basenstärke und der Oxonium-/Hydroxid-Ionenkonzentration einer sauren/basischen Lösung beschreiben.",
+      "lessons": [
+        "saeurestaerke-alltagsprodukte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion saeurestaerke-alltagsprodukte vergleicht Säure- und Basenstärken über pK_S-Werte und bringt sie mit der Oxonium- und Hydroxidkonzentration zusammen; der Generator lb3-saeurestaerke rechnet die pH-Werte gleich konzentrierter Lösungen und ihre Differenz aus."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "begründen mit dem Ionenprodukt des Wassers den pH-Wert und pOH-Wert einer neutralen Lösung und berechnen pH-Werte saurer und basischer Lösungen.",
+      "lessons": [
+        "ionenprodukt-ph-wert"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion ionenprodukt-ph-wert begründet pH und pOH über das Ionenprodukt des Wassers und berechnet pH-Werte starker und schwacher Säuren und Basen; das Labor ph-rechner und der Generator lb3-ionenprodukt-ph lassen Werte prüfen und neu berechnen."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erklären das Einhalten enger pH-Bereiche in biologischen Systemen mit der Wirkung von Säure-Base-Puffersystemen.",
+      "lessons": [
+        "puffer-biologische-systeme"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion puffer-biologische-systeme erklärt das Einhalten enger pH-Bereiche in Blut und Boden mit der Wirkung von Säure-Base-Puffern und rechnet mit Henderson-Hasselbalch; das Labor puffer zeigt die Pufferwirkung bei Säure- und Basezugabe im Modell."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "ermitteln Oxidationszahlen in anorganischen und organischen Teilchen, um Redoxreaktionen zu identifizieren.",
+      "lessons": [
+        "oxidationszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion oxidationszahlen erklärt die Regeln für anorganische und organische Teilchen, das Modell oxidationszahlen lässt die Bilanz im Teilchen nachrechnen, und die Aufgaben fragen die Oxidationszahlen ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "verwenden die Regeln zum Aufstellen von Redoxteilgleichungen in wässrigen Lösungen, um die Redoxgesamtgleichung zu formulieren.",
+      "lessons": [
+        "redoxteilgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion redoxteilgleichungen führt Schritt für Schritt durch Elektronen-, Atom- und Ladungsbilanz, das Modell redoxausgleich zeigt beide Halbreaktionen und die Gesamtgleichung, und die Aufgaben fragen die Koeffizienten ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "grenzen Redoxreaktionen von Säure-Base-Reaktionen ab, indem sie z. B. die Reaktion von unedlen Metallen und von Carbonaten mit sauren Lösungen vergleichen .",
+      "lessons": [
+        "redox-vs-saeure-base"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion redox-vs-saeure-base grenzt Elektronenübergang und Protonenübergang an unedlen Metallen und Carbonaten ab, der Modellversuch redox-vs-saeurebase prüft vier Fälle mit Beobachtung und Deutung."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "vergleichen experimentell die Oxidierbarkeit primärer, sekundärer und tertiärer Alkohole, um die Bildung von Aldehyden, Ketonen und Carbonsäuren zu erklären.",
+      "lessons": [
+        "alkohole-oxidieren"
+      ],
+      "status": "supported",
+      "evidence": "Lektion alkohole-oxidieren erklärt die Oxidationsstufen primärer, sekundärer und tertiärer Alkohole, das Modell alkoholoxidation zeigt Produkt und Oxidationszahl je Stufe; der experimentelle Vergleich mit Reagenzien bleibt Aufgabe im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "unterscheiden Aldehyde und Ketone durch geeignete Nachweisreaktionen.",
+      "lessons": [
+        "aldehyde-ketone-nachweis"
+      ],
+      "status": "supported",
+      "evidence": "Lektion aldehyde-ketone-nachweis stellt die drei Nachweise mit Beobachtung und Erklärung vor, der Modellversuch aldehyd-keton-nachweis prüft vier Fälle; das Führen der Proben bleibt Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "charakterisieren Metalle aufgrund ihres Reaktionsverhaltens in sauren Lösungen als edel oder unedel, um deren Verwendungsmöglichkeiten zu bewerten und ihr natürliches Vorkommen zu erklären.",
+      "lessons": [
+        "edle-unedle-metalle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion edle-unedle-metalle ordnet Metalle nach ihrem Reaktionsverhalten in sauren Lösungen ein, das Modell metall-saeure zeigt Reaktion und Beobachtung je Metall und Säure, und die Aufgaben rechnen Stoffmengen und Volumina."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erläutern die Vorgänge bei der Sauerstoff- und Säurekorrosion auf der Teilchenebene mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "korrosion-kontaktkorrosion"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion korrosion-kontaktkorrosion erläutert Sauerstoff- und Säurekorrosion auf der Teilchenebene mit dem Donator-Akzeptor-Konzept; das Modell korrosion zeigt Anodenprozess, Kathodenprozess und Gesamtvorgang."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "nutzen die Redoxreihe der Metalle, um die Vorgänge bei der Kontaktkorrosion zu erklären.",
+      "lessons": [
+        "korrosion-kontaktkorrosion"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion korrosion-kontaktkorrosion nutzt die Redoxreihe der Metalle, um die Kontaktkorrosion zu erklären: Das Modell korrosion bestimmt aus den Standardpotentialen, welches Metall opfert und welches geschützt bleibt."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "untersuchen experimentell Ursachen der Korrosion und bewerten die Bedeutung des passiven und aktiven Korrosionsschutzes aus ökonomischer Sicht.",
+      "lessons": [
+        "korrosionsschutz"
+      ],
+      "status": "supported",
+      "evidence": "Lektion korrosionsschutz stellt passiven und aktiven Korrosionsschutz samt ökonomischer Bewertung vor, das Fall-Labor lässt Ursache, Barriere und Opferanode erklären; die experimentelle Untersuchung der Ursachen und der Kostenvergleich bleiben Aufgabe im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "formulieren mithilfe der elektrochemischen Spannungsreihe Reaktionsgleichungen für den Ablauf einer Redoxreaktion.",
+      "lessons": [
+        "spannungsreihe"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion spannungsreihe stellt die Standardpotentiale der gerundeten Schulwerte vor, das Modell spannungsreihe zeigt Potentiale, Anode und Kathode sowie die Zellspannung, und die Aufgaben berechnen Zellspannungen."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erklären die räumliche Trennung von Oxidation und Reduktion in galvanischen Zellen als Voraussetzung für die Nutzung der Reaktionsenergie als elektrische Energie und ermitteln die von galvanischen Zellen leistbare elektrische Arbeit, indem sie Spannungs- und Stromstärkemessungen durchführen.",
+      "lessons": [
+        "galvanische-zelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion galvanische-zelle erklärt die räumliche Trennung von Oxidation und Reduktion, Elektronen- und Ionenfluss sowie die elektrische Arbeit aus U, I und t; das Modell galvanische-zelle liefert die Zellspannung U, die Stromstärke I und die elektrische Arbeit W; die Spannungs- und Stromstärkemessungen bleiben Schülerexperiment im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "nutzen ihr Wissen über galvanische Zellen, um Vorgänge an mobilen Spannungsquellen zu erklären.",
+      "lessons": [
+        "batterien-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion batterien-akkus überträgt die galvanische Zelle auf Entladen und Laden und wertet den Bleiakkumulator aus; das Fall-Labor lässt Anode, Kathode und die erzwungene Rückreaktion erklären."
+    }
+  ]
+}

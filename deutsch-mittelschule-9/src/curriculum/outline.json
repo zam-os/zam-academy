@@ -1,0 +1,61 @@
+{
+	"checked": "2026-12-04",
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Hörtexte erschließen, diskutieren und Szenen gestalten",
+			"icon": "01"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen, Literatur und Medien",
+			"subtitle": "Textbelege finden, Schaubilder auswerten und Medien vergleichen",
+			"icon": "02"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Texte planen, Stellung nehmen und Entwürfe überarbeiten",
+			"icon": "03"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprachgebrauch und Sprache",
+			"subtitle": "Sprache untersuchen und Rechtschreibung begründen",
+			"icon": "04"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan-r",
+			"label": "LehrplanPLUS Bayern · Deutsch R9",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/regelklasse"
+		},
+		{
+			"id": "lehrplan-m",
+			"label": "LehrplanPLUS Bayern · Deutsch M9",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/mittlere-reife-klasse"
+		},
+		{
+			"id": "regelwerk",
+			"label": "Rat für deutsche Rechtschreibung · Amtliches Regelwerk 2024",
+			"url": "https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf"
+		},
+		{
+			"id": "grammis",
+			"label": "IDS grammis · Konjunktiv I",
+			"url": "https://grammis.ids-mannheim.de/terms/view/400"
+		},
+		{
+			"id": "lesebuecher",
+			"label": "ISB · Rezensionen und Buchtipps",
+			"url": "https://www.lesen.bayern.de/buchbesprechungen/"
+		},
+		{
+			"id": "quali",
+			"label": "ISB · Musteraufgaben für den Quali in Deutsch",
+			"url": "https://www.isb.bayern.de/schularten/mittelschule/qualifizierender-abschluss/deutsch/"
+		}
+	]
+}

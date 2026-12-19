@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "checked": "2026-12-13",
+  "curriculum": {
+    "BWL": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/betriebswirtschaftslehre",
+    "VWL": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/volkswirtschaftslehre"
+  },
+  "curriculum_sha256": {
+    "BWL": "59cfccb3bf1f82051025e37c650960a33642a66c7a4a03c805774c095f5669f4",
+    "VWL": "d0d54b9832ea7b2da2fc9ae045ddd905b27b1d50c14b3afe6f70a0fd137e78b5"
+  },
+  "school_type": "fos",
+  "grade": 12,
+  "subject": "wirtschaft",
+  "tracks": {
+    "W": "Wirtschaft (W)"
+  },
+  "core_lessons": 32,
+  "optional_lessons": [],
+  "scope_note": "Ein Paket für die beiden profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule, Jahrgangsstufe 12. Betriebswirtschaftslehre (BWL): Fachlehrplan gültig ab Schuljahr 2027/28 (direkte Fortsetzung von BWL 11 gültig ab 2026/27), vier Lernbereiche mit 20 Kompetenzerwartungen (ca. 140 Stunden). Der ältere Fachlehrplan Betriebswirtschaftslehre/Rechnungswesen 12 (BwR, gültig ab 2018/19, mit Marketing in LB 2 statt Personal in LB 4) gilt für auslaufende Kohorten und ist nicht Grundlage dieses Pakets. Volkswirtschaftslehre (VWL): Fachlehrplan gültig ab Schuljahr 2018/19, vier Lernbereiche mit zwölf Kompetenzerwartungen (ca. 84 Stunden); ein neuerer VWL-Fachlehrplan ist auf LehrplanPLUS nicht veröffentlicht. Das Wahlpflichtfach Wirtschaft und Recht 12/13 (T, ABU, G, GH) richtet sich nicht an die Ausbildungsrichtung W und ist nicht Teil dieses Pakets. Beide Seiten wurden am 13.12.2026 direkt abgerufen (keine Archivfassung); die SHA-256-Werte beziehen sich auf die LF-normalisierten Snapshots in tests/fixtures. Die 32 Kompetenzerwartungen stehen wortgleich wie auf den Seiten (Prüfung: 20 BWL-Zeilen und 12 VWL-Zeilen, 0 nicht gefunden). 28 Zeilen tragen den Status „implemented“, vier Zeilen mit zentralem Unterrichtsanteil (eigene Präsentationssoftware, aktuelle Quellen-/Presserecherche, Kursdebatte) tragen „supported“ mit klarer Abgrenzung in evidence und outside_app. In der Zelle bindet BWL 12 exam_relevant: true (schriftliches Fachabiturprüfungsfach der Ausbildungsrichtung W), VWL 12 exam_relevant: false (Pflichtfach ohne schriftliche Fachabiturprüfung). Lehrervideos enthält das Paket nicht.",
+  "rows": [
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "berechnen und bestimmen handelsrechtliche Bewertungsmaßstäbe, um die Bewertung vorzubereiten.",
+      "lessons": [
+        "bw1-bewertungsmassstaebe"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-bewertungsmassstaebe: Anschaffungskosten nach § 255 Abs. 1 HGB am Beispiel von technischen Anlagen und Maschinen (ohne nachträgliche AK), beizulegender Wert und Marktpreis; interaktives Schaubild, Live-SVG-Labor anschaffung mit drei Zielen, Generator anschaffung auf zwei Niveaus."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "bewerten ausgewählte Bilanzpositionen nach den Bewertungsprinzipien des HGB.",
+      "lessons": [
+        "bw1-bilanzbewertung"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-bilanzbewertung: allgemeine Bewertungsgrundsätze (Vorsichts-, Imparitäts-, Einzelbewertungs-, Going-concern-Prinzip), abnutzbares Sach-AV (lineare und außerplanmäßige AfA ohne Wertaufholung), Finanzanlagen inkl. Wertaufholung, RHB/Fremdbauteile nach Durchschnittswertverfahren, Auszahlungen vs. Ausgaben und Pensionsrückstellungen; Labor bewertung, Generator bewertung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "entwickeln und diskutieren Vorschläge zur Verwendung des Jahresüberschusses einer Aktiengesellschaft unter Berücksichtigung der gesetzlichen Regelungen des HGB und des AktG. Dabei berücksichtigen sie sowohl die unternehmerischen Interessen als auch die Interessen weiterer relevanter Anspruchsgruppen.",
+      "lessons": [
+        "bw1-ergebnisverwendung"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-ergebnisverwendung: Ergebnisverwendungsrechnung nach §§ 58, 150 AktG (ohne zeitanteilige Dividende) und Eigenkapitalausweis vor, nach teilweiser und nach vollständiger Ergebnisverwendung; Interessenabwägung in Fallwerkstatt und eigener Begründung; Labor ergebnisverwendung, Generator ergebnisverwendung. Die Kursdiskussion bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "benennen die Bestandteile der Rechnungslegung und beurteilen deren Informationsgehalt für interne und externe Adressaten.",
+      "lessons": [
+        "bw1-rechnungslegung"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-rechnungslegung: Bilanz, GuV, Anhang (§ 264 HGB) und Lagebericht (§ 289 HGB) sowie ESG-Kriterien und ESRS mit doppelter Wesentlichkeitsanalyse (Inside-out/Outside-in); Schaubild, Fallwerkstatt und Begründungsaufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "unterscheiden die Kosten in Abhängigkeit von der Beschäftigung.",
+      "lessons": [
+        "bw2-kostenverhalten"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-kostenverhalten: fixe und variable Kosten, Fixkostendegression und rechnerische Kostenaufspaltung (Differenzenquotientenverfahren); Live-SVG-Labor kostenfunktion, Generator kostenaufloesung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "vergleichen zur Vorbereitung betrieblicher Entscheidungen verschiedene Verfahren der Kostenrechnung in Kenntnis ihrer Vor- und Nachteile.",
+      "lessons": [
+        "bw2-vkr-tkr"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-vkr-tkr: systematischer Vergleich von Voll- und Teilkostenrechnung, Problem der Fixkostenproportionalisierung, kurzfristige vs. langfristige Einsatzbereiche; Schaubild, Fallwerkstatt und Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "berechnen den Deckungsbeitrag für Einproduktunternehmen, ermitteln die Gewinnschwellenmenge und analysieren die Einflussgrößen, die diese bestimmen. Dazu prüfen sie die Auswirkungen von Änderungen der Einflussgrößen und stellen diese auch mithilfe einer geeigneten Software dar.",
+      "lessons": [
+        "bw2-breakeven"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-breakeven: Stück- und Gesamtdeckungsbeitrag, Break-even-Analyse rechnerisch und grafisch im Live-SVG-Labor breakeven (digitales Hilfsmittel des Pakets), Sensitivitätsprüfung und Generator breakeven. Die Arbeit mit eigener Tabellenkalkulationssoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "entscheiden über die Annahme von Aufträgen und diskutieren mögliche Auswirkungen kritisch.",
+      "lessons": [
+        "bw2-zusatzauftrag"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-zusatzauftrag: kurzfristige und langfristige Preisuntergrenze, freie Kapazität, Zusatzfixkosten sowie kritische Markt- und Beschäftigtenfolgen; Labor preisuntergrenze, Generator zusatzauftrag, Begründungsaufgaben."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "ermitteln die kritische Menge zwischen Eigenfertigung und Fremdbezug und stellen ihr Ergebnis in der Gesamtbetrachtung grafisch dar.",
+      "lessons": [
+        "bw2-make-or-buy-menge"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-make-or-buy-menge: Kostenfunktionen für Eigenfertigung und Fremdbezug, kritische Menge und grafischer Gesamtkostenvergleich im Live-SVG-Labor makeorbuy; Generator makeorbuy."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "entscheiden auf Basis dieser Berechnung und qualitativer Kriterien mithilfe der Nutzwertanalyse (Scoring-Modell) begründet über Eigenfertigung und Fremdbezug von Erzeugnissen.",
+      "lessons": [
+        "bw2-make-or-buy-nutzwert"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-make-or-buy-nutzwert: Nutzwertanalyse (Scoring-Modell) mit wirtschaftlichen, qualitativen (Qualität, Lieferbereitschaft) und ESG-/ESRS-Kriterien (Umweltverschmutzung, Arbeitsbedingungen); Labor nutzwert, Generator nutzwert."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "entscheiden mithilfe der mehrstufigen Deckungsbeitragsrechnung über die Förderung und die Einstellung von Produkten.",
+      "lessons": [
+        "bw2-mehrstufiger-db"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-mehrstufiger-db: mehrstufige Deckungsbeitragsrechnung (DB I, Erzeugnisfixkosten, DB II, Bereichsfixkosten, DB III, Unternehmensfixkosten, Betriebsergebnis) und Entscheidung über Förderung/Elimination; Labor mehrstufigdb, Generator mehrstufigdb."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "beschreiben unterschiedliche Investitionsanlässe für das Anlagevermögen.",
+      "lessons": [
+        "bw3-investitionsanlaesse"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-investitionsanlaesse: Ersatz-, Rationalisierungs- und Erweiterungsinvestitionen sowie Mischformen und ihre Risikoprofile; Schaubild, Fallwerkstatt und Begründungsaufgaben."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "wenden geeignete statische Investitionsrechenverfahren an, um sich mithilfe der Nutzwertanalyse (Scoring-Modell) für eine Investitionsalternative zu entscheiden, wobei sie auch qualitative Entscheidungskriterien berücksichtigen.",
+      "lessons": [
+        "bw3-investitionsrechnung"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-investitionsrechnung: Kostenvergleichs-, Gewinnvergleichs-, Rentabilitäts- und Amortisationsrechnung kombiniert mit qualitativen und ESG-/ESRS-Kriterien im Scoring-Modell; Labor investition, Generator investition."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "veranschaulichen ihre Berechnungen und Ergebnisse in der Gesamtbetrachtung auch mithilfe einer geeigneten Software.",
+      "lessons": [
+        "bw3-investition-visualisieren"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-investition-visualisieren: grafischer Gesamtkostenvergleich zweier Investitionsanlagen, kritische Auslastungsmenge und Sensitivitätsprüfung im Live-SVG-Labor investvergleich; Generator kritischemenge. Eigene Tabellenkalkulationssoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "diskutieren Finanzierungsmöglichkeiten im Hinblick auf die Erreichung der finanzwirtschaftlichen Ziele des Unternehmens.",
+      "lessons": [
+        "bw3-finanzierung"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-finanzierung: Beteiligungsfinanzierung (ordentliche Kapitalerhöhung einer AG), Kreditfinanzierung (Annuitätendarlehen), offene Selbstfinanzierung, Rückstellungen und sonstige Vermögensumschichtung; Ziele Rentabilität (ohne Leverage-Effekt), Liquidität, Sicherheit, Unabhängigkeit; Labor annuitaet, Generator finanzierung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "analysieren die Mitarbeiterinnen und Mitarbeiter des Unternehmens mithilfe eines Personalportfolios hinsichtlich deren Leistung und Potenzial und entscheiden sich auf dieser Grundlage begründet für eine passende Normstrategie.",
+      "lessons": [
+        "bw4-personalportfolio"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-personalportfolio: Menschenbild nach Douglas McGregor (Theorie X und Y), vier Felder des Personalportfolios und Normstrategien Aufbauen, Ausbauen, Ernten, Abbauen; interaktives 2x2-SVG-Labor portfolio."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "erstellen auf dieser Basis ein Konzept, um bestehenden und zukünftigen Fähigkeitsdefiziten entgegenzuwirken und stellen dieses mithilfe einer geeigneten Präsentationssoftware dar.",
+      "lessons": [
+        "bw4-personalentwicklung"
+      ],
+      "status": "supported",
+      "evidence": "bw4-personalentwicklung: Kompetenzziele (fachliche, methodische, soziale Kompetenz), Maßnahmen (Ausbildung, Fort- und Weiterbildung, Umschulung) und Konzeptstruktur werden im Schaubild, in der Fallwerkstatt und in der Begründung erarbeitet. Das Erstellen und Vortragen eigener Folien mit einer Präsentationssoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "erstellen die Personaleinsatzplanung, indem sie eine begründete Entscheidung hinsichtlich flexibler Arbeitsmodelle treffen. Dabei diskutieren sie die Vor- und Nachteile der einzelnen Modelle aus unterschiedlichen Perspektiven auch unter Berücksichtigung aktueller Entwicklungen.",
+      "lessons": [
+        "bw4-personaleinsatz"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-personaleinsatz: zeitliche Modelle (Gleitzeit, Schichtarbeit, Teilzeit), örtliche Modelle (Homeoffice) und Arbeitsgestaltung (Job-Rotation, Job-Enlargement, Job-Enrichment, teilautonome Arbeitsgruppen) aus Unternehmer- und Arbeitnehmerperspektive. Die Diskussion aktueller Entwicklungen im Kurs bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "entwickeln Maßnahmen zur Motivierung der Mitarbeiterinnen und Mitarbeiter.",
+      "lessons": [
+        "bw4-motivation"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-motivation: Zielsetzungstheorie nach Edwin Locke und Gary Latham sowie SMART-Zielformulierung mit konkreten Prüf- und Gestaltungsaufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "beurteilen Führungsverhalten im Hinblick auf die Zusammenarbeit im Unternehmen unter Berücksichtigung der Unternehmenskultur und entscheiden sich begründet für einen Führungsstil.",
+      "lessons": [
+        "bw4-fuehrungsstile"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-fuehrungsstile: eindimensionale Führungsstile (autoritär, kooperativ) und zweidimensionales Verhaltensgitter nach Robert R. Blake und Jane Mouton (1/1 bis 9/9) unter Berücksichtigung der Unternehmenskultur; interaktives 9x9-SVG-Labor verhaltensgitter."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "leiten aus authentischen Quellen mithilfe geeigneter Indikatoren die konjunkturelle Lage und Entwicklung ab.",
+      "lessons": [
+        "vw1-konjunktur"
+      ],
+      "status": "supported",
+      "evidence": "vw1-konjunktur: Konjunkturphasen sowie Früh-, Präsenz- und Spätindikatoren werden an fiktiven Quartalsdaten geübt; die App verlinkt amtliche Quellen (Destatis) und nennt keine aktuellen Zahlen aus dem Gedächtnis. Die eigenständige Auswertung tagesaktueller authentischer Quellen bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "berechnen das Bruttoinlandsprodukt und diskutieren die ökologischen und sozialen Folgen einer einseitigen Wachstumsorientierung auf die Gesellschaft und auf ihr persönliches Leben. Hierzu analysieren sie die Entwicklung des Bruttoinlandsprodukts im Zeitverlauf und im internationalen Vergleich.",
+      "lessons": [
+        "vw1-bip"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-bip: Entstehungs-, Verwendungs- und Verteilungsrechnung, nominales vs. reales BIP, Wachstumsrate, Deutschland als Exportnation, qualitatives Wachstum und Grenzen des Wachstums; Live-SVG-Labor bip, Generator bip. Aktuelle internationale Zeitreihen werden über die verlinkten Destatis-Seiten im Unterricht ausgewertet."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "beurteilen das Bruttoinlandsprodukt kritisch als Wohlstandsindikator. Hierzu diskutieren sie alternative Ansätze der Wohlstandsmessung und reflektieren dabei ihre persönliche Definition von Glück.",
+      "lessons": [
+        "vw1-wohlstand"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-wohlstand: Grenzen des BIP als Wohlstandsmaß, alternative Indizes (HDI, OECD, Weltbank) und Glücksforschung inkl. persönlicher Reflexion in der Schreibaufgabe."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "vertreten begründet ihre eigene Wertvorstellung in Bezug auf eine gerechte Einkommens- und Vermögensverteilung, indem sie verschiedene Leitbilder analysieren.",
+      "lessons": [
+        "vw2-gerechtigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-gerechtigkeit: Gleichheits-, Leistungs- und Bedarfsprinzip sowie Startchancen- vs. Ergebnisgleichheit; eigene Wertvorstellung in lokaler Schreibaufgabe ohne automatische Bewertung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "bewerten die Verteilung des Einkommens und Vermögens in Deutschland im Vergleich zu anderen Ländern im Hinblick auf die Verwirklichung der Prinzipien der Sozialen Marktwirtschaft. Sie diskutieren anhand dieser Prinzipien, ob aktuell wirtschafts- bzw. gesellschaftspolitischer Handlungsbedarf besteht und leiten ggf. entsprechende Maßnahmen ab.",
+      "lessons": [
+        "vw2-verteilungsmessung"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-verteilungsmessung: Primär- und Sekundärverteilung, Lohnquote, Lorenz-Kurve und Gini-Koeffizient sowie Ansatzpunkte der Sozial- und Verteilungspolitik; Live-SVG-Labor lorenz, Generator verteilung. Aktuelle Ländervergleichsdaten werden über die verlinkte Destatis-Quelle im Unterricht recherchiert."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "prüfen aktuelle steuer- und sozialpolitische Regelungen der Einkommens- und Vermögensverteilung im Hinblick auf Gerechtigkeit, wirtschaftliche Effizienz und Nachhaltigkeit. Dabei reflektieren sie kritisch die Grenzen der Umverteilung im Spannungsfeld von sozialer Gerechtigkeit, Finanzierbarkeit und internationalem Wettbewerb.",
+      "lessons": [
+        "vw2-umverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-umverteilung: progressive Einkommensteuer, regressive Wirkung indirekter Steuern, Transfers und Grenzen des Sozialstaats (Anreize, Demografie, Standortwettbewerb); Generator umverteilung und Begründungsaufgaben."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "analysieren und beurteilen die Geldschöpfungsmöglichkeiten von Europäischer Zentralbank und Geschäftsbanken. Hierzu legen sie den Zusammenhang zwischen Geldmenge, Gütermenge und Preisniveau dar.",
+      "lessons": [
+        "vw3-geldschoepfung"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-geldschoepfung: Zentralbankgeld vs. Buchgeldschöpfung der Geschäftsbanken, Mindestreservesatz und Multiplikator, reale Grenzen sowie Quantitätsgleichung M · v = Y · P; Live-SVG-Labor geldschoepfung, Generator geldschoepfung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "berechnen und untersuchen Geldwertschwankungen und leiten daraus Konsequenzen für die einzelnen Wirtschaftssubjekte ab, insbesondere für ihr eigenes Konsum- und Sparverhalten. Hierzu ziehen sie auch geschichtliche und internationale Beispiele für Geldwertschwankungen heran.",
+      "lessons": [
+        "vw3-geldwert"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-geldwert: Warenkorb, VPI, Inflationsrate, Kaufkraftverlust, Realzins, Inflation und Deflation inkl. historischer/internationaler Beispiele (1923, 1929, Japan) und Konsequenzen für Konsum und Sparen; Live-SVG-Labor inflation, Generator inflation."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "beurteilen den Einsatz geldpolitischer Instrumente und Maßnahmen durch die Europäische Zentralbank vor dem Hintergrund der jeweiligen volkswirtschaftlichen Ausgangslage und zeigen Grenzen und Probleme der aktuellen Geldpolitik auch anhand von journalistischen Texten auf.",
+      "lessons": [
+        "vw3-ezb-politik"
+      ],
+      "status": "supported",
+      "evidence": "vw3-ezb-politik: geldpolitische Instrumente der EZB, expansive und restriktive Ursache-Wirkungskette sowie Grenzen (Time Lags, Angebotsschocks, Heterogenität) mit Begründungsaufgaben; die Auswertung aktueller journalistischer Originaltexte bleibt im Unterricht (EZB- und Bundesbank-Quellen sind verlinkt)."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 4,
+      "competence": "nehmen zu aktuellen Herausforderungen der Globalisierung begründet Stellung, indem sie wichtige Ursachen des internationalen Güterhandels und der Globalisierung analysieren, die Bedeutung der internationalen Verflechtungen für Deutschland anhand aktueller Daten beurteilen und Chancen und Risiken der Globalisierung identifizieren.",
+      "lessons": [
+        "vw4-globalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "vw4-globalisierung: Außenhandelsmotive (absolute und komparative Kostenvorteile nach Smith/Ricardo), ungleichgewichtige Handelsbeziehungen sowie Chancen und Risiken der Globalisierung; Generator kostenvorteile. Aktuelle Außenhandelsdaten werden über den verlinkten Destatis-Zugang im Unterricht recherchiert."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 4,
+      "competence": "analysieren die Funktionsweise von Devisenmärkten unter Anwendung der Kenntnisse über die Preisbildung auf dem vollkommenen polypolistischen Markt und identifizieren die Vor- und Nachteile von flexiblen Wechselkursen, um die Auswirkungen von Wechselkursänderungen auf Haushalte und Unternehmen abzuleiten.",
+      "lessons": [
+        "vw4-devisenmarkt"
+      ],
+      "status": "implemented",
+      "evidence": "vw4-devisenmarkt: Angebot und Nachfrage auf dem Devisenmarkt (Mengennotierung USD/Euro), Auf- und Abwertung, Vor- und Nachteile flexibler Kurse sowie Folgen für Exporteure, Importeure und Haushalte; Live-SVG-Labor devisenmarkt, Generator wechselkurs."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 4,
+      "competence": "beurteilen Instrumente der Außenwirtschaftspolitik im Hinblick auf ihre Zielwirksamkeit und debattieren auf Grundlage unterschiedlicher Informationen aus verschiedenen Quellen (z. B. Statistiken, Studien, journalistische Texte) die persönlichen und volkswirtschaftlichen Auswirkungen internationaler Abkommen zur Regelung außenwirtschaftlicher Beziehungen.",
+      "lessons": [
+        "vw4-aussenwirtschaftspolitik"
+      ],
+      "status": "supported",
+      "evidence": "vw4-aussenwirtschaftspolitik: Freihandel vs. Protektionismus (Zölle, Kontingente, nichttarifäre Handelshemmnisse) sowie WTO, IWF und EWWU werden systematisch erarbeitet und beurteilt; die quellenbasierte Debatte im Kurs bleibt im Unterricht (WTO- und Destatis-Quellen sind verlinkt)."
+    }
+  ],
+  "outside_app": [
+    "Eigene Tabellenkalkulations- und Präsentationssoftware (BWL 2.3, 3.3, 4.2): Die Live-SVG-Labore dienen als digitales Hilfsmittel in der App; das Erstellen eigener Kalkulationsblätter und Folienpräsentationen bleibt im Unterricht.",
+    "Eigene Recherche in tagesaktuellen Geschäfts- und Nachhaltigkeitsberichten, amtlichen Statistiken und journalistischen Texten (BWL 1.4, VWL 1.1, 1.2, 2.2, 3.3, 4.1, 4.3); die App verlinkt offizielle Quellen und nennt keine aktuellen Zahlen aus dem Gedächtnis.",
+    "Diskussionen, Debatten, Gruppenarbeit und mündliche Präsentationen im Kurs; die eigene Begründung in der App ist eine lokale Schreibaufgabe ohne automatische fachliche Bewertung.",
+    "Schulmodelle mit frei gewählten Beispielwerten (Isarwerk AG und Modell-Volkswirtschaft); keine vollständige steuerliche oder rechtliche Fallbearbeitung."
+  ]
+}

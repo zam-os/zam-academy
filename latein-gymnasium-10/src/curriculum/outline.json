@@ -1,0 +1,193 @@
+{
+  "stages": [
+    {
+      "id": "rede",
+      "title": "Rede und Brief",
+      "subtitle": "Cicero und Plinius · Kommunikation in der Antike",
+      "icon": "❞",
+      "hue": 205
+    },
+    {
+      "id": "liebe",
+      "title": "Liebe und Leidenschaft",
+      "subtitle": "Catull und Ovid · Verse, Küsse und Lehrgedicht",
+      "icon": "♥",
+      "hue": 330
+    },
+    {
+      "id": "europa",
+      "title": "Rom und Europa",
+      "subtitle": "Einhard, Legenda aurea, Carmina Burana, Piccolomini · Latein nach Rom",
+      "icon": "♜",
+      "hue": 95
+    },
+    {
+      "id": "woerter",
+      "title": "Wortschatz",
+      "subtitle": "Lektürevokabular · Bedeutungen im Kontext · Wendungen",
+      "icon": "Aa",
+      "hue": 35
+    },
+    {
+      "id": "satz",
+      "title": "Formen- und Satzlehre",
+      "subtitle": "Besonderheiten der Lektüre · Satzperioden · Latein und Deutsch",
+      "icon": "↳",
+      "hue": 260
+    },
+    {
+      "id": "methode",
+      "title": "Methodik",
+      "subtitle": "Lesen, nachschlagen, übersetzen und präsentieren",
+      "icon": "✓",
+      "hue": 175
+    }
+  ],
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 10 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein"
+    },
+    {
+      "id": "inv",
+      "label": "Cicero · De inventione, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/inventione1.shtml"
+    },
+    {
+      "id": "milo",
+      "label": "Cicero · Pro Milone (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/milo.shtml"
+    },
+    {
+      "id": "ver1",
+      "label": "Cicero · In Verrem, actio prima (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/ver1.shtml"
+    },
+    {
+      "id": "arch",
+      "label": "Cicero · Pro Archia (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/arch.shtml"
+    },
+    {
+      "id": "lig",
+      "label": "Cicero · Pro Ligario (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/lig.shtml"
+    },
+    {
+      "id": "cael",
+      "label": "Cicero · Pro Caelio (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/cael.shtml"
+    },
+    {
+      "id": "maccari",
+      "label": "Cesare Maccari · Cicero denuncia Catilina, Fresko (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"
+    },
+    {
+      "id": "jfk",
+      "label": "John F. Kennedy · Ich bin ein Berliner, 1963 (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Ich_bin_ein_Berliner"
+    },
+    {
+      "id": "obama",
+      "label": "Barack Obama · First Inaugural Address, 2009 (whitehouse.gov Archiv)",
+      "url": "https://obamawhitehouse.archives.gov/blog/2009/01/21/president-barack-obamas-inaugural-address"
+    },
+    {
+      "id": "ep2",
+      "label": "Plinius d. J. · Epistulae, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep2.html"
+    },
+    {
+      "id": "ep1",
+      "label": "Plinius d. J. · Epistulae, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep1.html"
+    },
+    {
+      "id": "ep4",
+      "label": "Plinius d. J. · Epistulae, Buch 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep4.html"
+    },
+    {
+      "id": "ep6",
+      "label": "Plinius d. J. · Epistulae, Buch 6 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep6.html"
+    },
+    {
+      "id": "ep8",
+      "label": "Plinius d. J. · Epistulae, Buch 8 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep8.html"
+    },
+    {
+      "id": "ep10",
+      "label": "Plinius d. J. · Epistulae, Buch 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep10.html"
+    },
+    {
+      "id": "catull",
+      "label": "Catull · Carmina (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/catullus.shtml"
+    },
+    {
+      "id": "schwenck7",
+      "label": "Konrad Schwenck · Übersetzungen aus Catull, 1818 (Wikisource)",
+      "url": "https://de.wikisource.org/wiki/Uebersetzungen_aus_Catull"
+    },
+    {
+      "id": "schwenck13",
+      "label": "Konrad Schwenck · Zwei Gedichte Catulls, 1818 (Wikisource)",
+      "url": "https://de.wikisource.org/wiki/Zwei_Gedichte_Catulls"
+    },
+    {
+      "id": "ars1",
+      "label": "Ovid · Ars amatoria, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis1.shtml"
+    },
+    {
+      "id": "ars2",
+      "label": "Ovid · Ars amatoria, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis2.shtml"
+    },
+    {
+      "id": "ars3",
+      "label": "Ovid · Ars amatoria, Buch 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis3.shtml"
+    },
+    {
+      "id": "trist2",
+      "label": "Ovid · Tristia, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.tristia2.shtml"
+    },
+    {
+      "id": "delacroix",
+      "label": "Eugène Delacroix · Ovide chez les Scythes, 1862 (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Ovide_chez_les_Scythes_(1862).jpg"
+    },
+    {
+      "id": "ein",
+      "label": "Einhard · Vita Karoli Magni (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ein.html"
+    },
+    {
+      "id": "georg",
+      "label": "Jacobus de Voragine · Legenda aurea, De sancto Georgio (Wikisource)",
+      "url": "https://la.wikisource.org/wiki/Legenda_aurea/De_sancto_Georgio"
+    },
+    {
+      "id": "cb",
+      "label": "Carmina Burana · In taberna quando sumus (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/carm.bur.html"
+    },
+    {
+      "id": "picc",
+      "label": "Enea Silvio Piccolomini · Historia de duobus amantibus (Georgetown University)",
+      "url": "https://faculty.georgetown.edu/jod/texts/pius2.html"
+    },
+    {
+      "id": "insc",
+      "label": "Augsburger Siegesaltar · Inschrift (Universität Heidelberg)",
+      "url": "https://sage.uni-heidelberg.de/de/sog-augsburger-siegesaltar"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+[
+  {
+    "id": "bf11-kohlenhydrate",
+    "lb": 5,
+    "title": "Kohlenhydrate: Symbolschreibweise, Bau und Funktionen",
+    "period": "B11 LB 5 · Biomoleküle",
+    "intro": "Warum liefert Traubenzucker sofort Energie, während der Stängel eines Grashalms dank Cellulose zugfest steht und die Kartoffelknolle Stärke einlagert?",
+    "paragraphs": [
+      "Kohlenhydrate bestehen aus Kohlenstoff, Wasserstoff und Sauerstoff und lassen sich je nach Kettenlänge in Symbolschreibweise übersichtlich als Ringe und Ketten darstellen: Monosaccharide (Einfachzucker) wie Glucose (C₆H₁₂O₆, meist Sechsring) und Fructose (Fünfring) sind gut wasserlöslich und schmecken süß. Verbinden sich zwei Monosaccharide unter Wasserabspaltung (Kondensation), entstehen Disaccharide (Zweifachzucker): Maltose (Glucose + Glucose), Saccharose (Glucose + Fructose, Haushaltszucker) und Lactose (Glucose + Galactose, Milchzucker).",
+      "Verknüpfen Zellen Hunderte bis Tausende Glucose-Bausteine zu langen Ketten, entstehen unlösliche oder kolloidale Polysaccharide (Vielfachzucker) mit verschiedenen Aufgaben: Stärke dient Pflanzen (in Chloroplasten und Amyloplasten) als kompakter Energiespeicher, Glykogen erfüllt dieselbe Reservefunktion in Leber- und Muskelzellen von Tier und Mensch, und Cellulose bildet in der pflanzlichen Zellwand unverzweigte, über Wasserstoffbrücken gebündelte Fasern von hoher Zugfestigkeit.",
+      "Die beteiligten Zellorganellen spiegeln diese Funktionen direkt wider: In den Chloroplasten entsteht Glucose durch Fotosynthese und wird vorübergehend als Assimilationsstärke gespeichert; der Golgi-Apparat liefert Begleitpolymere für die Zellwandbildung nach außen, während Mitochondrien freigesetzte Glucose-Abbauprodukte zur ATP-Bereitstellung nutzen."
+    ],
+    "example": "In der Symbolschreibweise wird Glucose als geschlossenes Sechseck (Hexose-Symbol) und Fructose als Fünfeck dargestellt: Die Kondensation zweier Hexose-Ringe liefert ein verknüpftes Doppel-Symbol (Maltose + H₂O), eine verzweigte Kette aus Dutzenden Symbolen steht für Stärke bzw. Glykogen, und ein gestrecktes Bündel paralleler Ketten symbolisiert Cellulose.",
+    "takeaway": "Mono-, Di- und Polysaccharide unterscheiden sich in Molekülgröße, Verzweigung und Löslichkeit und erfüllen in Chloroplast, Zellwand und Mitochondrium gezielte Speicher-, Bau- oder Energiefunktionen.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "bf11-kohlenhydrate"
+    ],
+    "quiz": {
+      "question": "Welches Paar aus Polysaccharid, Organell/Ort und biologischer Funktion trifft zu?",
+      "answer": "Cellulose – pflanzliche Zellwand – zugfestes Strukturmaterial durch unverzweigte Fasern.",
+      "wrong": [
+        "Stärke – Mitochondrium – unmittelbarer Membranbaustein der Phospholipid-Doppelschicht.",
+        "Glykogen – Chloroplast – Schutz vor Viren durch Antikörperbindung."
+      ],
+      "explanation": "Cellulose bildet zugfeste Fasern der pflanzlichen Zellwand; Stärke speichert Energie in Pflanzenzellen, Glykogen in Tier- und Pilzzellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kohlenhydratgruppen, Beispiele und Aufgaben zuordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils dem passenden Kohlenhydrattyp zu.",
+      "categories": [
+        "Monosaccharid",
+        "Disaccharid",
+        "Speicher-Polysaccharid",
+        "Struktur-Polysaccharid"
+      ],
+      "entries": [
+        {
+          "text": "Glucose (Traubenzucker): einzelner Sechsring, rascher Energielieferant im Blut und Zellstoffwechsel.",
+          "target": 0,
+          "feedback": "Ein einzelner Zuckerbaustein: Monosaccharid."
+        },
+        {
+          "text": "Saccharose (Rohr- und Rübenzucker): Verknüpfung aus einem Glucose- und einem Fructose-Symbol.",
+          "target": 1,
+          "feedback": "Zwei verbundene Monosaccharide bilden ein Disaccharid."
+        },
+        {
+          "text": "Stärke in Kartoffelknollen und Chloroplasten: osmotisch wenig wirksame Energiereserve.",
+          "target": 2,
+          "feedback": "Unlösliche oder gequollene Reserveform der Pflanzen: Speicher-Polysaccharid."
+        },
+        {
+          "text": "Cellulose in der Zellwand von Grashalmen und Holzfasern: unverzweigte, stabile Faserbündel.",
+          "target": 3,
+          "feedback": "Stabiles Gerüstmaterial der Pflanzenzellwand: Struktur-Polysaccharid."
+        },
+        {
+          "text": "Lactose in Milch: Doppelbaustein aus Galactose und Glucose als Energiequelle für Säugetiere.",
+          "target": 1,
+          "feedback": "Milchzucker ist ein typisches Disaccharid."
+        },
+        {
+          "text": "Glykogen in menschlichen Leber- und Muskelzellen: stark verzweigte rasch mobilisierbare Reserve.",
+          "target": 2,
+          "feedback": "Tierische Energiereserve mit vielen Enden zur schnellen Glucose-Freisetzung."
+        }
+      ],
+      "conclusion": "Bauplan und Verzweigung eines Kohlenhydrats entscheiden über Löslichkeit, Speicherfähigkeit oder Zugfestigkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle in Worten genau dar, wie du in der Symbolschreibweise Glucose, Maltose, Stärke und Cellulose unterscheidest, und erkläre dabei, warum Pflanzenzellen Glucose nicht einfach frei als Zucker speichern.",
+        "hints": [
+          "Wähle klare geometrische Symbole für Ringe, Verknüpfung und Kettenform.",
+          "Nutze dein Wissen aus der Osmose (LB 3): viele kleine gelöste Teilchen vs. ein Makromolekül."
+        ],
+        "model": "In der Symbolschreibweise steht ein einzelnes Sechseck für das Monosaccharid Glucose, zwei verbundene Sechsecke stehen für das Disaccharid Maltose, verzweigte Sechseckketten für das Speicher-Polysaccharid Stärke und parallele, unverzweigte Sechseckstränge für Cellulose. Würde eine Pflanzenzelle große Mengen freier Glucose einlagern, stiege die Konzentration gelöster Teilchen stark an – sie würde durch Osmose übermäßig Wasser anziehen und der Turgor schösse unkontrolliert hoch. Das kaum lösliche Makromolekül Stärke speichert Tausende Bausteine osmotisch neutral.",
+        "criteria": [
+          "Ich beschreibe passende, unterscheidbare Symbole für Mono-, Di- und zwei Polysaccharide.",
+          "Ich nenne den Unterschied zwischen verzweigter Stärke und paralleler, unverzweigter Cellulose.",
+          "Ich begründe den Vorteil von Stärke gegenüber freier Glucose osmotisch."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Haustierfutter-Hersteller wirbt damit, reine Cellulose sei ein „hochwertiger Energieträger wie Stärke, da beide vollständig aus Glucose bestehen“. Beurteile diese Behauptung anhand von Molekülstruktur und Organellen bzw. Verdauungsenzymen.",
+        "hints": [
+          "Vergleiche die Art der Verknüpfung zwischen den Glucose-Bausteinen und den räumlichen Bau.",
+          "Bewerte, ob körpereigene Enzyme von Mensch oder Hund beide Bindungstypen spalten können."
+        ],
+        "model": "Die Behauptung ist fachlich falsch. Zwar bestehen sowohl Stärke als auch Cellulose aus Glucose-Einheiten, doch sind diese räumlich unterschiedlich miteinander verknüpft: Stärke bildet schraubige, verzweigte Ketten, die Verdauungsenzyme wie Amylase leicht in Glucose spalten und anschließend über die Zellatmung in den Mitochondrien verwerten können. Cellulose bildet dagegen gestreckte, über Wasserstoffbrücken dicht gebündelte Fasern, für deren Bindungstyp den Verdauungsenzymen von Mensch und Hund die passende Spezifität fehlt – Cellulose wirkt daher als unverdauter Ballaststoff und liefert kaum Energie.",
+        "criteria": [
+          "Ich bestätige den gleichen Grundbaustein (Glucose), grenze aber die Verknüpfung bzw. Raumstruktur ab.",
+          "Ich erkläre die unterschiedliche Spaltbarkeit durch Verdauungsenzyme.",
+          "Ich widerlege die Werbebehauptung und benenne den Unterschied zwischen Energiereserve und Ballaststoff."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-lipide-phospholipide",
+    "lb": 5,
+    "title": "Lipide und Phospholipide",
+    "period": "B11 LB 5 · Biomoleküle",
+    "intro": "Warum schwimmt Olivenöl bei Zimmertemperatur flüssig obenauf, Kokosfett erstarrt fest und Phospholipide bilden im Wasser von selbst stabile Zellmembranen?",
+    "paragraphs": [
+      "Fette (Triglyceride) entstehen durch eine Kondensationsreaktion aus einem Molekül Glycerin (einem dreiwertigen Alkohol) und drei Fettsäuren unter Abspaltung von drei Wassermolekülen. In der Symbolschreibweise steht häufig ein Block- oder Kamm-Symbol für Glycerin, an das drei lange unpolare Zickzack- oder Balkenketten geknüpft sind.",
+      "Die Eigenschaften eines Fettes hängen von seinen Fettsäuren ab: Gesättigte Fettsäuren enthalten nur Einfachbindungen zwischen den Kohlenstoffatomen, liegen gestreckt und lagern sich dicht zusammen (höherer Schmelzpunkt, oft fest wie Butter oder Palmfett). Ungesättigte Fettsäuren tragen mindestens eine Doppelbindung mit typischem Knick in der Kette, halten mehr Abstand zueinander und bleiben daher bei Raumtemperatur flüssig (z. B. Raps- oder Leinöl).",
+      "Lipide dienen als langfristiger und wasserfreier Energiespeicher (mehr als doppelt so hoher Brennwert je Gramm wie Kohlenhydrate), als Wärme- und Polsterschutz sowie – bei Abwandlung zu Phospholipiden – als Grundbaustein jeder Biomembran: Bei einem Phospholipid ersetzt eine polare, hydrophile Phosphatgruppe eine der drei Fettsäuren. So entsteht ein Molekül mit hydrophilem Kopf und zwei hydrophoben Schwänzen, das im glatten Endoplasmatischen Reticulum gebildet wird."
+    ],
+    "example": "Bei einem Triglycerid sitzen am Glycerin drei lange unpolare Kohlenwasserstoffketten – das Molekül ist rundum hydrophob. Ersetzt man eine Fettsäure durch einen polaren Phosphatrest, entsteht ein Phospholipid mit zwei getrennten Bereichen, die sich in Wasser sofort zur Biomembran-Doppelschicht ordnen.",
+    "takeaway": "Triglyceride bilden sich durch Kondensation aus Glycerin und drei Fettsäuren (gesättigt fest, ungesättigt geknickt und flüssiger); Phospholipide ersetzen eine Fettsäure durch einen hydrophilen Kopf und formen Biomembranen.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "bf11-lipide-phospholipide"
+    ],
+    "quiz": {
+      "question": "Worauf beruht der niedrigere Schmelzpunkt von Pflanzenölen mit vielen einfach oder mehrfach ungesättigten Fettsäuren im Vergleich zu festen Fetten?",
+      "answer": "Doppelbindungen erzeugen Knicke in den Fettsäureketten, sodass sich die Moleküle weniger dicht aneinanderlagern können.",
+      "wrong": [
+        "Ungesättigte Fettsäuren enthalten zusätzlich eine große polare Phosphatgruppe statt Glycerin.",
+        "Ungesättigte Fette bilden im Wasser automatisch geschlossene Cellulose-Kapseln."
+      ],
+      "explanation": "Geknickte ungesättigte Ketten lockern die Packungsdichte und verringern die Anziehungskräfte zwischen den Molekülen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fettbausteine, Bindungstyp und biologische Funktion zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden Lipidmerkmal zu.",
+      "categories": [
+        "Aufbau & Kondensation",
+        "Gesättigt vs. ungesättigt",
+        "Phospholipid & Membran",
+        "Physiologische Aufgabe"
+      ],
+      "entries": [
+        {
+          "text": "Ein Glycerinmolekül reagiert unter Abspaltung von drei H₂O-Molekülen mit drei Fettsäuren.",
+          "target": 0,
+          "feedback": "Typische Kondensationsreaktion zur Bildung eines Triglycerids."
+        },
+        {
+          "text": "Gestreckte Ketten ohne C=C-Doppelbindung packen sich eng und erhöhen den Schmelzpunkt.",
+          "target": 1,
+          "feedback": "Kennzeichen gesättigter Fettsäuren wie Palmitin- oder Stearinsäure."
+        },
+        {
+          "text": "Ein Molekül trägt einen polaren Phosphatkopf und zwei unpolare Fettsäure-Schwänze.",
+          "target": 2,
+          "feedback": "Dieser amphiphile Aufbau macht Phospholipide zu Membranbausteinen."
+        },
+        {
+          "text": "Unterhautfettgewebe isoliert Säugetiere gegen Wärmeverlust und polstert innere Organe.",
+          "target": 3,
+          "feedback": "Wichtige Schutz- und Speicheraufgabe neutraler Fette im Organismus."
+        },
+        {
+          "text": "Ein Knick an einer Doppelbindung hält Nachbarketten auf Abstand und erhält die Beweglichkeit einer Membran.",
+          "target": 1,
+          "feedback": "Ungesättigte Fettsäuren sorgen sowohl bei Ölen als auch in Membranen für Fluidität."
+        },
+        {
+          "text": "Im glatten Endoplasmatischen Reticulum werden neue Membranlipide synthetisiert.",
+          "target": 2,
+          "feedback": "Das glatte ER ist der zentrale Bildungsort zellulärer Lipide und Phospholipide."
+        }
+      ],
+      "conclusion": "Schon geringe Unterschiede in Fettsäureketten und Kopfgruppen trennen kompakte Speicherfette von flexiblen Membranbausteinen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche ein Neutralfett (Triglycerid) mit einem Phospholipid in Aufbau und Symbolschreibweise und erkläre, warum nur das zweite Molekül eine Biomembran im Wasser aufbauen kann.",
+        "hints": [
+          "Benenne die Ausgangsbausteine beider Moleküle am Glycerin-Grundgerüst.",
+          "Beziehe die Polarität (hydrophil vs. hydrophob) auf die Wechselwirkung mit Wasser."
+        ],
+        "model": "Ein Triglycerid besteht symbolisch aus einem Glycerin-Balken mit drei langen, unpolaren Fettsäureketten und verhält sich insgesamt hydrophob; es bildet im Wasser geschlossene Fetttropfen. Ein Phospholipid trägt am Glycerin nur zwei hydrophobe Fettsäureketten und statt der dritten eine stark polare, hydrophile Phosphatgruppe (Kopf-und-zwei-Schwänze-Symbol). In Wasser richten sich die hydrophilen Köpfe beidseitig zum wässrigen Cytoplasma bzw. Außenraum und schließen die hydrophoben Schwänze geschützt dazwischen ein – so entsteht eine stabile Doppelschicht.",
+        "criteria": [
+          "Ich nenne Glycerin + drei Fettsäuren beim Triglycerid versus Glycerin + zwei Fettsäuren + Phosphatgruppe beim Phospholipid.",
+          "Ich beschreibe passende Symbole für beide Molekülklassen.",
+          "Ich erkläre die Doppelschicht-Bildung aus dem Gegensatz von hydrophilem Kopf und hydrophoben Schwänzen."
+        ]
+      },
+      "2": {
+        "prompt": "Kaltwasserfische und winterharte Pflanzen erhöhen vor dem Winter den Anteil ungesättigter Fettsäuren in ihren Zellmembranen. Begründe diesen Befund anhand des Molekülbaus und leite die Folgen für den Membrantransport ab.",
+        "hints": [
+          "Überlege, was bei Kälte mit dicht gepackten gesättigten Fettsäuren passieren würde.",
+          "Verknüpfe Membranbeweglichkeit (Flüssig-Mosaik-Modell) mit der Arbeit von Tunnel- und Carrierproteinen."
+        ],
+        "model": "Bei sinkenden Temperaturen verlangsamen sich Molekülbewegungen; Membranen mit überwiegend geraden, gesättigten Fettsäuren würden zu dicht packen und erstarren. Durch mehr ungesättigte Fettsäuren entstehen Knicke an den Doppelbindungen, die den Abstand zwischen den Schwänzen vergrößern und die Membran auch bei wenigen Grad über dem Gefrierpunkt flüssig-flexibel halten. Nur in einer ausreichend beweglichen Doppelschicht können Carrier- und Tunnelproteine ihre Gestalt noch wechseln und den selektiven Stofftransport der Zelle aufrechterhalten.",
+        "criteria": [
+          "Ich begründe die Auflockerung der Membran bei Kälte über Knicke durch Doppelbindungen.",
+          "Ich zeige, dass starre Membranen den Stofftransport behindern würden.",
+          "Ich verbinde den Lipidbau mit der Funktion eingelagerter Transportproteine."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-proteine-strukturebenen",
+    "lb": 5,
+    "title": "Proteine: Aminosäuren, Strukturebenen und Aufgaben",
+    "period": "B11 LB 5 · Biomoleküle",
+    "intro": "Haarfasern, Antikörper im Blut, Verdauungsenzyme und Membrankanäle bestehen alle aus denselben zwanzig Aminosäuren. Wie entsteht aus einer Kette eine räumliche Maschine?",
+    "paragraphs": [
+      "Proteine sind Makromoleküle aus kettenförmig durch Peptidbindungen (Kondensation) verknüpften Aminosäuren. Der menschliche Körper kann einen Teil dieser rund 20 proteinogenen Aminosäuren selbst umbauen (körpereigene/nicht-essenzielle Aminosäuren), während die übrigen – die essenziellen Aminosäuren – regelmäßig mit der Nahrung aufgenommen werden müssen. In der Symbolschreibweise stehen verschieden geformte Perlen oder Blöcke für unterschiedliche Aminosäure-Reste.",
+      "Die biologische Aktivität eines Proteins hängt von seiner vierstufigen räumlichen Struktur ab: Die Primärstruktur ist die feste Reihenfolge (Sequenz) der Aminosäuren. Durch Wasserstoffbrücken faltet sich die Kette lokal in der Sekundärstruktur zu Schrauben (Alpha-Helix) oder Faltblättern (Beta-Faltblatt). Die Tertiärstruktur beschreibt die gesamte dreidimensionale Faltung einer Polypeptidkette, und die Quartärstruktur entsteht, wenn mehrere gefaltete Untereinheiten (wie beim Hämoglobin oder bei Antikörpern) zusammenlagern.",
+      "Hitze, starke Säuren, Basen oder Schwermetalle zerstören die empfindlichen Wechselwirkungen von Sekundär- bis Quartärstruktur – das Protein verliert seine Raumform und damit seine Funktion (Denaturierung). In der Zelle übernehmen Proteine nach der Synthese an Ribosomen und Weiterverarbeitung in rauem ER und Golgi-Apparat vielfältige Aufgaben: als Strukturproteine (Kollagen, Keratin), Abwehrproteine (Antikörper), Rezeptorproteine, Transportproteine (Hämoglobin, Carrier) und Enzyme."
+    ],
+    "lab": "proteinfaltung",
+    "example": "Beim Kochen eines Hühnereis oberhalb von 60 °C entknäueln sich die wasserlöslichen Eiweißmoleküle (Denaturierung) und vernetzen sich unumkehrbar zum festen weißen Netz; in gleicher Weise zerstört starkes Fieber oder starke Säure die exakte Form eines Enzymproteins.",
+    "takeaway": "Die Reihenfolge aus körpereigenen und essenziellen Aminosäuren bestimmt die räumlichen Strukturebenen (Primär- bis Quartärstruktur) und damit Funktion und Denaturierbarkeit von Struktur-, Abwehr-, Rezeptor-, Transport- und Enzymproteinen.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "bf11-proteine-strukturebenen"
+    ],
+    "quiz": {
+      "question": "Was bleibt bei der thermischen Denaturierung eines Proteins durch Erhitzen auf 75 °C erhalten, und was geht verloren?",
+      "answer": "Die räumliche Faltung (Sekundär-, Tertiär- und Quartärstruktur) bricht auf und die Funktion geht verloren; die Primärstruktur (Aminosäurekette) bleibt zunächst erhalten.",
+      "wrong": [
+        "Jede einzelne Peptidbindung zerfällt sofort in freie Aminosäuren, während die Quartärstruktur völlig unverändert bleibt.",
+        "Durch Denaturierung verwandelt sich ein Protein automatisch in ein verzweigtes Kohlenhydrat."
+      ],
+      "explanation": "Hitze löst schwache Bindungen der Raumstruktur (Wasserstoffbrücken, Ionenbindungen, hydrophobe Wechselwirkungen), während die festen Peptidbindungen der Primärstruktur meist bestehen bleiben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Strukturebenen und Proteinklassen sicher unterscheiden",
+      "instruction": "Ordne die sechs Aussagen aus der Proteinbiologie der richtigen Kategorie zu.",
+      "categories": [
+        "Primär- / Sekundärstruktur",
+        "Tertiär- / Quartärstruktur",
+        "Denaturierung",
+        "Proteinfunktion im Körper"
+      ],
+      "entries": [
+        {
+          "text": "Die feste Abfolge von 141 Aminosäuren bildet die Ausgangskette einer Untereinheit.",
+          "target": 0,
+          "feedback": "Die bloße Reihenfolge der Bausteine ist die Primärstruktur."
+        },
+        {
+          "text": "Zwei α- und zwei β-Untereinheiten lagern sich zum funktionsfähigen Sauerstofftransporter Hämoglobin zusammen.",
+          "target": 1,
+          "feedback": "Das Zusammenwirken mehrerer gefalteter Polypeptidketten bildet die Quartärstruktur."
+        },
+        {
+          "text": "Bei stark saurem pH-Wert brechen Ionenbindungen auf; die aktive Raumform entknäuelt sich und fällt aus.",
+          "target": 2,
+          "feedback": "Verlust der nativen Raumstruktur durch pH- oder Temperatureinfluss: Denaturierung."
+        },
+        {
+          "text": "Antikörper (Immunglobuline) markieren körperfremde Antigene im Blut.",
+          "target": 3,
+          "feedback": "Spezifische Abwehrproteine im Immunsystem."
+        },
+        {
+          "text": "Membranständige Rezeptorproteine binden Botenstoffe an der Außenseite der Zelle und leiten das Signal weiter.",
+          "target": 3,
+          "feedback": "Rezeptorproteine übersetzen äußere Signale in Zellantworten."
+        },
+        {
+          "text": "Regelmäßige Wasserstoffbrücken falten ein Kettenstück schraubig zur α-Helix.",
+          "target": 0,
+          "feedback": "Regelmäßige lokale Faltmuster gehören zur Sekundärstruktur."
+        }
+      ],
+      "conclusion": "Erst von der Primär- über die Sekundär- und Tertiärstruktur entsteht die passgenaue Raumgestalt für jede Proteinfunktion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Zusammenhang zwischen den vier Strukturebenen eines Proteins (Primär-, Sekundär-, Tertiär- und Quartärstruktur) und gib für vier verschiedene Funktionsklassen von Proteinen je ein biologisches Beispiel an.",
+        "hints": [
+          "Beschreibe kurz, welche Ebene auf der vorherigen aufbaut.",
+          "Wähle je ein Beispiel für Struktur-, Abwehr-, Rezeptor-/Transport- und Enzymproteine."
+        ],
+        "model": "Die Primärstruktur legt die Abfolge der Aminosäuren fest. Dadurch bilden sich lokale Schrauben oder Faltblätter (Sekundärstruktur), die sich durch Wechselwirkungen zwischen den Aminosäureresten zur dreidimensionalen Tertiärstruktur falten. Verbinden sich mehrere solcher Ketten, entsteht die Quartärstruktur. Beispiele: Strukturprotein Keratin in Haaren oder Kollagen im Bindegewebe; Abwehrprotein Antikörper gegen Viren; Transportprotein Hämoglobin im Blut (oder Carrier in der Membran); Rezeptorprotein für Hormone an der Zellmembran sowie Enzyme wie Amylase bei der Stärkespaltung.",
+        "criteria": [
+          "Ich erkläre alle vier Strukturebenen in aufbauender Folge korrekt.",
+          "Ich benenne vier unterschiedliche Funktionsklassen von Proteinen.",
+          "Ich ordne jeder Klasse ein passendes biologisches Beispiel zu."
+        ]
+      },
+      "2": {
+        "prompt": "In einer rein pflanzlichen Mahlzeit (Linseneintopf mit Vollkornbrot) fehlen einzelne essenzielle Aminosäuren in einem der beiden Lebensmittel oder liegen nur knapp vor, ergänzen sich aber gemeinsam. Erkläre den Begriff essenzielle Aminosäure und erläutere biologisch, warum ein Mangel einer einzigen essenziellen Aminosäure den Aufbau vieler Proteine an den Ribosomen ausbremst.",
+        "hints": [
+          "Vergleiche körpereigene gegen essenzielle Aminosäuren.",
+          "Überlege, was an den Ribosomen passiert, wenn die Primärstruktur genau diese Aminosäure an einer Stelle verlangt."
+        ],
+        "model": "Essenzielle Aminosäuren kann der menschliche Stoffwechsel nicht selbst herstellen; sie müssen aus der Nahrung stammen. Da die Primärstruktur jedes Körperproteins eine exakt festgelegte Reihenfolge aller benötigten Aminosäuren verlangt, lässt sich eine fehlende essenzielle Aminosäure nicht einfach durch eine andere ersetzen. Fehlt sie im Aminosäurevorrat der Zelle, stockt der Aufbau der betreffenden Enzyme, Abwehr- oder Strukturproteine an den Ribosomen, und die übrigen Aminosäuren werden vermehrt energetisch abgebaut statt zum Proteinbau genutzt.",
+        "criteria": [
+          "Ich grenze körpereigene und essenzielle Aminosäuren sauber ab.",
+          "Ich begründe den Synthesestopp aus der festgelegten Primärstruktur.",
+          "Ich erkläre die gegenseitige Ergänzung unterschiedlicher Proteinquellen fachlich."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-naehrwert-ernaehrung",
+    "lb": 5,
+    "title": "Energetischer und stofflicher Nährwert & gesunde Ernährung",
+    "period": "B11 LB 5 · Biomoleküle",
+    "intro": "Warum liefert ein Löffel Öl mehr als doppelt so viel Energie wie dieselbe Masse Haushaltszucker – und weshalb reicht Energie allein für eine gesunde Ernährung nicht aus?",
+    "paragraphs": [
+      "Lebensmittel beurteilt man nach ihrem energetischen Nährwert (Brennwert in kJ oder kcal) und ihrem stofflichen Nährwert (Art und Qualität der enthaltenen Nährstoffe). Die drei energieliefernden Makronährstoffe besitzen charakteristische physikalische bzw. physiologische Brennwerte: Kohlenhydrate rund 17 kJ/g (4 kcal/g), Proteine ebenfalls rund 17 kJ/g (4 kcal/g) und Fette mit rund 37 kJ/g (9 kcal/g) mehr als das Doppelte.",
+      "Zum stofflichen Nährwert zählen neben der Proteinqualität (essenzielle Aminosäuren), dem Anteil ungesättigter Fettsäuren und komplexer Kohlenhydrate auch unverdauliche Ballaststoffe sowie Mikronährstoffe – Vitamine, Mineralstoffe (z. B. Calcium, Eisen) und Wasser. Im Labor lassen sich Nährstoffgruppen qualitativ durch klassische Nachweisreaktionen prüfen: Stärke mit Iod-Kaliumiodid-Lösung (Lugol, blauschwarze Färbung), reduzierende Zucker mit Fehling-Lösung (ziegelroter Niederschlag beim Erhitzen), Proteine mit Biuret-Reagenz (violett) und Fette mit der dauerhaft durchscheinenden Fettfleckprobe.",
+      "Die Ernährungspyramide ordnet Lebensmittelgruppen nach ihrer empfohlenen Anteilsmenge: Am Fuß stehen kalorienfreie Getränke (Wasser, ungesüßter Tee), gefolgt von reichlich Gemüse, Obst und Vollkornprodukten, moderaten Mengen an Milchprodukten, Fisch/Fleisch/Hülsenfrüchten und hochwertigen Pflanzenölen sowie ganz an der Spitze sparsam eingesetzten Süßigkeiten, Snacks und gesättigten Fetten. Der tägliche Kalorienbedarf setzt sich aus dem Grundumsatz (Ruhebedarf für Organe und Körpertemperatur) und dem Leistungsumsatz (Bewegung, Arbeit, Sport) zusammen."
+    ],
+    "lab": "ernaehrungsbilanz",
+    "example": "Enthält eine Zwischenmahlzeit 60 g Kohlenhydrate, 30 g Protein und 20 g Fett, beträgt der Energiegehalt exakt 60 · 17 kJ + 30 · 17 kJ + 20 · 37 kJ = 1.020 kJ + 510 kJ + 740 kJ = 2.270 kJ (rund 543 kcal, da 1 kcal ≈ 4,18 kJ).",
+    "takeaway": "Fette liefern mit 37 kJ/g deutlich mehr Energie als Kohlenhydrate und Proteine (je 17 kJ/g); eine ausgewogene Ernährung berücksichtigt neben dem persönlichen Energiebedarf vor allem den stofflichen Nährwert nach der Ernährungspyramide.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "bf11-naehrwert-ernaehrung"
+    ],
+    "quiz": {
+      "question": "Welche Aussage zum Vergleich von energetischem und stofflichem Nährwert eines Lebensmittels trifft zu?",
+      "answer": "Zwei Lebensmittel können denselben Brennwert (kJ) haben, sich aber im stofflichen Nährwert durch Vitamine, Ballaststoffe, Fettsäuremuster und essenzielle Aminosäuren stark unterscheiden.",
+      "wrong": [
+        "Vitamine und Mineralstoffe liefern pro Gramm doppelt so viel kJ wie reine Fette.",
+        "Eine gesunde Ernährung richtet sich ausschließlich nach der maximalen Kalorienmenge pro 100 g."
+      ],
+      "explanation": "Reiner Zucker kann denselben kJ-Wert haben wie Vollkorn oder Nüsse, bringt aber weder Vitamine noch Ballaststoffe oder essenzielle Bausteine mit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nährstoffnachweise und Ernährungsbewertung auswerten",
+      "instruction": "Im Praktikum wurden vier Lebensmittelproben experimentell untersucht. Ordne die Befunde und Einordnungen der Ernährungspyramide richtig zu.",
+      "dataTable": {
+        "title": "Energiegehalt je 100 g ausgewählter Vergleichslebensmittel",
+        "unit": "Brennwert in kJ/100 g",
+        "rows": [
+          { "label": "Gemüse-Rohkost (Paprika)", "value": 120 },
+          { "label": "Vollkornbrot", "value": 920 },
+          { "label": "Magerquark", "value": 280 },
+          { "label": "Rapsöl", "value": 3700 },
+          { "label": "Limonade mit Zucker", "value": 180 }
+        ],
+        "note": "Gerundete Richtwerte zum Vergleich von Energiedichte und stofflichem Nährwert."
+      },
+      "categories": [
+        "Nachweisreaktion (Labor)",
+        "Basis der Ernährungspyramide",
+        "Sparsame Spitze / Zusatzfett",
+        "Hoher stofflicher Proteinnutzen"
+      ],
+      "entries": [
+        {
+          "text": "Kartoffelsaft färbt sich mit Iod-Kaliumiodid tief blauschwarz und zeigt mit Biuret nur eine schwache Violettfärbung.",
+          "target": 0,
+          "feedback": "Lugol weist Stärke nach, Biuret reagiert auf Peptidbindungen in Proteinen."
+        },
+        {
+          "text": "Eine Scheibe Paprika liefert nur 120 kJ/100 g, aber viel Wasser, Vitamin C und Ballaststoffe.",
+          "target": 1,
+          "feedback": "Gemüse gehört wegen hoher Nährstoffdichte bei niedriger Energiedichte in den unteren Teil der Pyramide."
+        },
+        {
+          "text": "Rapsöl liefert 3.700 kJ/100 g und bildet in der Fettfleckprobe einen dauerhaft durchscheinenden Fleck.",
+          "target": 2,
+          "feedback": "Reines Fett hat sehr hohe Energiedichte und wird wegen der ungesättigten Fettsäuren gezielt, aber dosiert verwendet."
+        },
+        {
+          "text": "Magerquark liefert viel Eiweiß mit allen essenziellen Aminosäuren bei geringem Fettanteil.",
+          "target": 3,
+          "feedback": "Hohe Proteinqualität bei moderater Energiedichte."
+        },
+        {
+          "text": "Zuckerlimonade gibt nach dem Erhitzen mit Fehling-Lösung einen ziegelroten Niederschlag, liefert aber weder Vitamine noch Ballaststoffe.",
+          "target": 2,
+          "feedback": "Freie Zucker liefern sogenannte leere Kalorien und gehören an die Pyramidenspitze."
+        }
+      ],
+      "conclusion": "Wer energetischen und stofflichen Nährwert gemeinsam prüft, erkennt leicht den Unterschied zwischen nährstoffdichter Basis und energiereicher Spitze."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne den Energiegehalt einer Mahlzeit mit 80 g Kohlenhydraten, 25 g Proteinen und 15 g Fett in kJ (mit 17 kJ/g für Kohlenhydrate/Protein und 37 kJ/g für Fett) und erkläre den Unterschied zwischen Grundumsatz und Leistungsumsatz.",
+        "hints": [
+          "Multipliziere jede Grammzahl mit dem passenden Brennwert und addiere die drei Teilbeträge.",
+          "Erkläre am Beispiel Liegen im Warmen versus körperliche Arbeit oder Sport, was Grund- und Leistungsumsatz abdecken."
+        ],
+        "model": "Energiegehalt: 80 g · 17 kJ/g + 25 g · 17 kJ/g + 15 g · 37 kJ/g = 1.360 kJ + 425 kJ + 555 kJ = 2.340 kJ (rund 560 kcal). Der Grundumsatz ist der Energiebedarf in völliger körperlicher Ruhe, nüchtern und bei angenehmer Umgebungstemperatur zur Aufrechterhaltung lebenswichtiger Organfunktionen wie Herzschlag, Atmung und Körpertemperatur. Der Leistungsumsatz kommt durch jede Muskelarbeit, Bewegung, geistige Anstrengung oder Wärmeregulation bei Kälte hinzu.",
+        "criteria": [
+          "Ich berechne exakt 2.340 kJ als Summe der drei Makronährstoffe.",
+          "Ich beschreibe den Grundumsatz als Ruhebedarf lebenswichtiger Funktionen.",
+          "Ich grenze den Leistungsumsatz als zusätzlichen Bedarf durch Aktivität ab."
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Frühstücksvarianten liefern beide rund 1.900 kJ: Variante A besteht aus einem Schoko-Croissant und einem gezuckerten Erfrischungsgetränk, Variante B aus Vollkornhaferflocken mit Naturjoghurt, Beeren, einem Teelöffel Nüsse und Wasser. Vergleiche beide Varianten im Hinblick auf den stofflichen Nährwert, den Blutzuckerverlauf und die Ernährungspyramide.",
+        "hints": [
+          "Vergleiche einfache Zucker und gesättigte Fette (A) gegen Ballaststoffe, Proteine und Mikronährstoffe (B).",
+          "Beziehe die Gruppen und Mengenverhältnisse der Ernährungspyramide ein."
+        ],
+        "model": "Obwohl beide Varianten denselben energetischen Nährwert von rund 1.900 kJ liefern, unterscheidet sich ihr stofflicher Nährwert deutlich. Variante A enthält überwiegend einfache Zucker, Weißmehl und gesättigte Fette aus der Spitze der Ernährungspyramide; die Energie wird rasch resorbiert, der Blutzuckerspiegel steigt steil an und fällt schnell wieder ab, während Ballaststoffe, Vitamine und Mineralstoffe weitgehend fehlen. Variante B deckt die breiteren unteren Ebenen der Pyramide ab: Komplexe Kohlenhydrate und Ballaststoffe sorgen für langanhaltende Sättigung, Joghurt liefert hochwertiges Protein, Beeren steuern Vitamine bei und Nüsse liefern ungesättigte Fettsäuren.",
+        "criteria": [
+          "Ich vergleiche beide Varianten bei gleichem Brennwert nach ihrem stofflichen Nährwert.",
+          "Ich erkläre die Folgen für Sättigung und Blutzuckerverlauf aus Zucker vs. Ballaststoffen/Proteinen.",
+          "Ich ordne beide Mahlzeiten schlüssig in die Ernährungspyramide ein."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,914 @@
+{
+  "schema": 1,
+  "checked": "2026-12-06",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/mathematik/t_gueltig_ab_26_27",
+    "NT": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/mathematik/abu-g-s-w-gh-iw_gueltig_ab_26_27"
+  },
+  "curriculum_sha256": {
+    "T": "7b4f228793502b21efe726e101bd2e7afa2bac8c4b01b1a4b5562d05f7c1fee1",
+    "NT": "8e643973c29f875ab2488764f53f9cc3860e0a0034d3eab5121fcf52c38314b9"
+  },
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "mathematik",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2026/27)",
+    "NT": "Agrarwirtschaft, Bio- und Umwelttechnologie, Gestaltung, Sozialwesen, Wirtschaft, Gesundheit und Pflege, Informatik und Wirtschaft (Fachlehrplan gültig ab Schuljahr 2026/27)"
+  },
+  "core_lessons": 52,
+  "optional_lessons": [],
+  "scope_note": "Zwei Ausbildungsrichtungen mit zwei Fachlehrplänen, beide gültig ab Schuljahr 2026/27: Die Lernbereiche 1 bis 3 (lineare und quadratische Funktionen, ganzrationale Funktionen, Grundlagen der Differenzialrechnung) sind in beiden Plänen gleich formuliert und werden von 24 gemeinsamen Lektionen abgedeckt; dazu kommen für Technik die Parameter-Lektionen g9 und d9. Technik lernt außerdem Vektoren und lineare Gleichungssysteme (LB 4) sowie Produkte von Vektoren (LB 5), die nichttechnischen Ausbildungsrichtungen Wahrscheinlichkeitsrechnung (LB 4), bedingte Wahrscheinlichkeit (LB 5) und Kombinatorik (LB 6). Jede der 52 Lektionen nennt ihre Ausbildungsrichtungen: 24 gemeinsame, 15 nur für Technik (g9, d9, die acht Vektor-Lektionen und die fünf Produkt-Lektionen) und 13 nur für die nichttechnischen Ausbildungsrichtungen (sechs zur Wahrscheinlichkeitsrechnung, vier zur bedingten Wahrscheinlichkeit, drei zur Kombinatorik). Technik hat damit 39 Lektionen, die nichttechnischen Ausbildungsrichtungen 37. Die Kompetenzerwartungen stehen wortgleich wie auf den direkt abgerufenen Seiten; die Formelbilder der Seiten sind durch ihren Alternativtext ersetzt. Die beiden Snapshots in tests/fixtures sind LF-normalisiert, die SHA-256-Werte beziehen sich auf diese Dateien. Im Technik-Fachlehrplan bricht die Kompetenzerwartung 3.5 auf der Seite mitten im Satz ab; der nichttechnische Plan hat sie vollständig. Fünf Zeilen tragen den Status „supported“: in beiden Plänen die Zeile 1.9, in der Technik die Zeile 2.12 und in den nichttechnischen Plänen die Zeile 2.11, deren Gegenstand allein der sachgerechte Einsatz von Mathematiksoftware und KI-Tools ist, und im nichttechnischen Plan die Zeile 4.4, die das eigene Durchführen des Zufallsexperiments und die Auswertung mit einem Tabellenkalkulationsprogramm verlangt; sie sagen, was in der Klasse bleibt. Wo der Werkzeugeinsatz nur ein Zusatz zu einer vollständig abgedeckten mathematischen Erwartung ist (3.5 in beiden Plänen, 4.9 der Technik), bleibt die Zeile „implemented“, und der Nachweis nennt den Teil, der in der Klasse bleibt. Lehrervideos enthält das Paket nicht.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben eine Funktion als eindeutige Zuordnung und grenzen die zugehörigen Fachbegriffe voneinander ab. Sie unterscheiden Funktionen begründet von nicht eindeutigen Zuordnungen.",
+      "lessons": [
+        "f1-funktionsbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "f1-funktionsbegriff: Zuordnungsvorschrift, Definitions- und Wertemenge (𝔻, 𝕎), Funktionswert, Graph; nicht eindeutige Zuordnungen mit der senkrechten Testgeraden im Labor (mapping)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben, ermitteln und begründen die wesentlichen Eigenschaften von linearen und quadratischen Funktionen und deren Graphen, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Dazu verwenden sie verschiedene Darstellungsformen der Funktionsterme und führen diese ggf. in eine andere Darstellungsform über.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f6-term"
+      ],
+      "status": "implemented",
+      "evidence": "f2-linear: Steigung, y-Achsenabschnitt, Nullstelle, Gerade durch zwei Punkte, parallele und senkrechte Geraden, beschränkte Definitionsmenge (Labor line-params). f3-quadratisch: Scheitelpunktsform, allgemeine Form, Öffnung, Symmetrieachse, quadratische Ergänzung (Labor parabola-forms). f6-term: Darstellungsformen ineinander überführen."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln Nullstellen linearer und quadratischer Funktionen mithilfe geeigneter Verfahren, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Sie bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit u. a. Rückschlüsse auf den Verlauf des Graphen zu ziehen und/oder Ungleichungen zu lösen.",
+      "lessons": [
+        "f4-nullstellen",
+        "f5-vorzeichen"
+      ],
+      "status": "implemented",
+      "evidence": "f4-nullstellen: Ausklammern, Lösungsformel, Diskriminante, Anzahl der Lösungen, beschränkte Definitionsmenge (Labor roots). f5-vorzeichen: Vorzeichentabelle in der Umgebung der Nullstellen, Ungleichungen f(x) > 0, f(x) ≥ 0, f(x) < 0, f(x) ≤ 0 (Labor sign-chart)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen einen Funktionsterm einer linearen oder quadratischen Funktion anhand ausreichend vieler Informationen über die Funktion bzw. den zugehörigen Funktionsgraphen auf.",
+      "lessons": [
+        "f6-term"
+      ],
+      "status": "implemented",
+      "evidence": "f6-term: Term aus Punkt und Steigung, aus zwei Punkten, aus Scheitel und Formpunkt, aus Nullstellen und einem weiteren Punkt (Labor term-fit)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "untersuchen, ob der Graph einer linearen bzw. quadratischen Funktion den Graphen einer anderen linearen bzw. quadratischen Funktion oder die Koordinatenachsen schneidet. Sie berechnen ggf. die Koordinaten der gemeinsamen Punkte und begründen die besondere Lagebeziehung zweier Funktionsgraphen.",
+      "lessons": [
+        "f7-schnitt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "f7-schnitt-parameter: Schnittpunkte zweier Graphen und mit den Koordinatenachsen, parallele, identische und berührende Lage (Labor intersections)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "bestimmen bei einer linearen bzw. quadratischen Funktion, die von einem linearen Parameter abhängt, sämtliche Werte des Parameters so, dass die zugehörige Funktion bzw. deren Graph eine vorgegebene wesentliche Eigenschaft besitzt oder zu einem zweiten Graphen eine vorgegebene besondere Lagebeziehung aufweist.",
+      "lessons": [
+        "f7-schnitt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "f7-schnitt-parameter: linearer Parameter, für den die Gerade die Parabel berührt, keinen gemeinsamen Punkt hat oder an einer vorgegebenen Stelle schneidet."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen geeignete Ausschnitte der Graphen von linearen und quadratischen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f5-vorzeichen"
+      ],
+      "status": "implemented",
+      "evidence": "f2-linear, f3-quadratisch und f5-vorzeichen: Graphenausschnitte aus Eigenschaften und Wertetabelle zeichnen und im Labor mit dem Funktionsplotter prüfen."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben Sachkontexte durch lineare bzw. quadratische Funktionen. Sie ermitteln die in diesem Zusammenhang relevanten Eigenschaften der Funktionen bzw. ihrer Graphen, interpretieren und prüfen die Ergebnisse im Sachkontext.",
+      "lessons": [
+        "f8-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "f8-sachkontext: Wurfbahn, Brückenbogen, Kosten und Erlös mit Einheiten, Interpretation und Plausibilitätsprüfung im Kontext (Labor context-model)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu linearen und quadratischen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f4-nullstellen",
+        "f5-vorzeichen",
+        "f6-term",
+        "f7-schnitt-parameter",
+        "f8-sachkontext"
+      ],
+      "status": "supported",
+      "evidence": "Die Labore der Etappe (Funktionsplotter mit ziehbaren Punkten, Vorzeichentabelle, Termbestimmung, Schnittpunktanzeige) sind digitale Werkzeuge, mit denen die Lernenden Fragestellungen zu linearen und quadratischen Funktionen beantworten. Der Einsatz von Mathematiksoftware und KI-Tools im eigenen Unterricht und die Bewertung ihrer Ausgaben bleiben in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben Funktionen, die sich in der Form x wird abgebildet auf a_n mal x hoch n plus a_(n-1) mal x hoch (n-1) + … + a_1 mal x plus x_0 darstellen lassen, als ganzrationale Funktionen. Dabei nutzen sie für ganzrationale Funktionen spezifische Fachbegriffe.",
+      "lessons": [
+        "g1-ganzrational"
+      ],
+      "status": "implemented",
+      "evidence": "g1-ganzrational: x ↦ aₙ·xⁿ + aₙ₋₁·xⁿ⁻¹ + … + a₁·x + a₀, Grad, Koeffizient, Leitkoeffizient, Absolutglied, maximale Definitionsmenge (Labor poly-degree)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln Nullstellen ganzrationaler Funktionen samt ihrer Vielfachheit mithilfe geeigneter Verfahren, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Sie bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit u. a. Rückschlüsse auf den Verlauf des Graphen zu ziehen und/oder ganzrationale Ungleichungen zu lösen.",
+      "lessons": [
+        "g2-nullstellen",
+        "g7-ungleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "g2-nullstellen: Nullstellen mit Vielfachheit, Ausklammern, Polynomdivision, Substitution, Vorzeichenwechsel (Labor multiplicity). g7-ungleichungen: Vorzeichenverlauf als Argument für die Lösungsmenge (Labor poly-inequality)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "verwenden verschiedene Darstellungsformen der ganzrationalen Funktionsterme und führen diese ineinander über.",
+      "lessons": [
+        "g3-formen"
+      ],
+      "status": "implemented",
+      "evidence": "g3-formen: allgemeine, faktorisierte und Scheitelform ineinander überführen (Labor poly-forms)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "stellen den Funktionsterm einer ganzrationalen Funktion anhand der Lage und Vielfachheit ihrer Nullstellen und der Koordinaten eines weiteren Punktes ihres Graphen vollständig faktorisiert auf.",
+      "lessons": [
+        "g3-formen"
+      ],
+      "status": "implemented",
+      "evidence": "g3-formen: vollständig faktorisierter Term aus Nullstellen mit Vielfachheit und einem weiteren Punkt des Graphen."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "untersuchen, ob der Graph einer ganzrationalen Funktion den Graphen einer anderen ganzrationalen Funktion oder eine Koordinatenachse schneidet oder sogar berührt, und berechnen ggf. die Koordinaten der gemeinsamen Punkte.",
+      "lessons": [
+        "g4-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "g4-schnitt: Schnitt und Berührung zweier ganzrationaler Graphen und der Koordinatenachsen, Berührung als doppelte Nullstelle der Differenz (Labor poly-intersect)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entscheiden rechnerisch sowie durch Analyse des Funktionsterms einer ganzrationalen Funktion, ob deren Funktionsgraph eine Symmetrie (auch bei beschränkter Definitionsmenge) aufweist.",
+      "lessons": [
+        "g5-symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "g5-symmetrie: Achsensymmetrie zur y-Achse und Punktsymmetrie zum Ursprung rechnerisch und am Term, auch bei beschränkter Definitionsmenge (Labor symmetry)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln und begründen den Globalverlauf des Graphen einer ganzrationalen Funktion. Sie geben das Verhalten der Funktionswerte für x geht gegen minus unendlich bzw. x geht gegen plus unendlich mithilfe der Limesschreibweise an.",
+      "lessons": [
+        "g6-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "g6-globalverlauf: Verhalten für x → −∞ und x → +∞ aus Grad und Leitkoeffizient, Limesschreibweise (Labor global-behaviour)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "bestimmen bei einer ganzrationalen Funktion, die von einem linearen Parameter abhängt, sämtliche Werte des Parameters, für den die zugehörige Funktion bzw. der zugehörige Graph eine vorgegebene Eigenschaft annimmt.",
+      "lessons": [
+        "g9-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "g9-parameter: linearer Parameter in einer ganzrationalen Funktion, für den eine vorgegebene Eigenschaft eintritt (Labor poly-parameter)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "skizzieren geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen.",
+      "lessons": [
+        "g2-nullstellen",
+        "g6-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "g2-nullstellen und g6-globalverlauf: Graphenausschnitt aus Nullstellen, Vielfachheit, Symmetrie und Globalverlauf skizzieren."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln die Lösungsmenge von ganzrationalen Ungleichungen, die sich in die Form f von x größer null, f von x größer oder gleich null, f von x kleiner null oder f von x kleiner oder gleich null bringen lassen, indem sie mit dem Vorzeichenverlauf von f von x argumentieren. Sie interpretieren ganzrationale Ungleichungen und deren Lösungsmengen graphisch.",
+      "lessons": [
+        "g7-ungleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "g7-ungleichungen: Lösungsmenge von f(x) > 0, f(x) ≥ 0, f(x) < 0, f(x) ≤ 0 mit dem Vorzeichenverlauf, graphische Interpretation."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben Sachkontexte durch ganzrationale Funktionen. Sie ermitteln die in diesem Zusammenhang relevanten Eigenschaften der Funktionen bzw. ihrer Graphen, interpretieren und prüfen die Ergebnisse im Sachkontext.",
+      "lessons": [
+        "g8-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "g8-sachkontext: Sachkontexte mit ganzrationalen Funktionen, Einheiten, Interpretation und Prüfung im Kontext (Labor poly-context)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu ganzrationalen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "g1-ganzrational",
+        "g2-nullstellen",
+        "g3-formen",
+        "g4-schnitt",
+        "g5-symmetrie",
+        "g6-globalverlauf",
+        "g7-ungleichungen",
+        "g8-sachkontext"
+      ],
+      "status": "supported",
+      "evidence": "Die Labore der Etappe (Polynomplotter, Vorzeichentabelle, Termbestimmung, Schnittpunktanzeige) sind digitale Werkzeuge für Fragestellungen zu ganzrationalen Funktionen. Der Einsatz von Mathematiksoftware und KI-Tools im eigenen Unterricht und die Bewertung ihrer Ausgaben bleiben in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen die Werte von Differenzenquotienten. Sie deuten diese geometrisch als Steigung von Sekanten bzgl. zweier Punkte des Funktionsgraphen und interpretieren sie als mittlere Änderungsrate auch im Sachkontext (z. B. durchschnittliche Steigung einer Straße, Durchschnittsgeschwindigkeit).",
+      "lessons": [
+        "d1-differenzenquotient"
+      ],
+      "status": "implemented",
+      "evidence": "d1-differenzenquotient: Differenzenquotient als Sekantensteigung, mittlere Änderungsrate im Sachkontext (Labor secant)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "deuten den Wert eines Differenzialquotienten als Steigung der Tangente an den Funktionsgraphen in einem bestimmten Punkt des Graphen. Sie interpretieren ihn als lokale Änderungsrate auch im Sachkontext (z. B. Momentangeschwindigkeit, Grenzkosten). Sie erklären den Zusammenhang zwischen Differenzenquotient und Differenzialquotient auch mithilfe graphischer Darstellungen.",
+      "lessons": [
+        "d2-differenzialquotient"
+      ],
+      "status": "implemented",
+      "evidence": "d2-differenzialquotient: Grenzübergang h → 0, Tangente, Differenzialquotient als lokale Änderungsrate, Zusammenhang Sekante → Tangente (Labor tangent-limit)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "deuten den Graphen der Ableitungsfunktion als Visualisierung aller Steigungen der Tangenten am Graphen von .",
+      "lessons": [
+        "d3-ableitungsfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "d3-ableitungsfunktion: Graph von f′ als Bild aller Tangentensteigungen, Nullstellen von f′ als Extrempunkte von f (Labor derivative-graph)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "ermitteln Terme von Ableitungsfunktionen einer ganzrationalen Funktion mithilfe grundlegender Ableitungsregeln. Damit berechnen sie konkrete Ableitungswerte, um u. a. die Gleichungen der jeweils zugehörigen Tangente zu bestimmen.",
+      "lessons": [
+        "d4-ableitungsregeln",
+        "d5-tangente"
+      ],
+      "status": "implemented",
+      "evidence": "d4-ableitungsregeln: Faktor-, Summen- und Potenzregel, Ableitungswerte (Labor derivative-rules). d5-tangente: Tangentengleichung aus Ableitungswert und Berührpunkt (Labor tangent-line)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben, bestimmen und begründen die wesentlichen Eigenschaften von ganzrationalen Funktionen bzw. von deren Graphen mithilfe der Differenzialrechnung. Dabei argumentieren sie auch mit dem Vorzeichenverlauf der ersten bzw. zweiten Ableitungsfunktion und setzen auch digitale Werkzeuge",
+      "lessons": [
+        "d6-monotonie-extrempunkte",
+        "d7-kruemmung-wendepunkte",
+        "d8-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "d6-monotonie-extrempunkte: Monotonie aus dem Vorzeichen von f′, Extrempunkte mit Vorzeichenwechsel. d7-kruemmung-wendepunkte: Krümmung aus f″, Wendepunkte. d8-kurvendiskussion: alle Eigenschaften zusammen. Die Labore machen den Vorzeichenverlauf von f′ und f″ sichtbar; der Einsatz digitaler Werkzeuge im eigenen Unterricht bleibt in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "stellen geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "d8-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "d8-kurvendiskussion: vollständige Kurvendiskussion mit Skizze (Labor curve-sketch)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bestimmen bei einer ganzrationalen Funktion, die von einem linearen Parameter abhängt, sämtliche Werte des Parameters, für die der zugehörige Graph in einem seiner Punkte eine bestimmte vorgegebene Eigenschaft annimmt, z. B. bestimmte Tangentensteigung, relativer Extrempunkt, Wendepunkt.",
+      "lessons": [
+        "d9-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "d9-parameter: linearer Parameter und Differenzialrechnung: vorgegebene Tangentensteigung, relativer Extrempunkt, Wendepunkt (Labor deriv-parameter)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "zeichnen Punkte und Polygone im dreidimensionalen kartesischen Koordinatensystem in einem Schrägbild.",
+      "lessons": [
+        "v1-schraegbild"
+      ],
+      "status": "implemented",
+      "evidence": "v1-schraegbild: Punkte und Polygone im dreidimensionalen kartesischen Koordinatensystem als Schrägbild (Labor space-points)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beurteilen anhand der Koordinaten eines Punkts, ob er eine besondere Lage im kartesischen Koordinatensystem hat.",
+      "lessons": [
+        "v2-besondere-lagen"
+      ],
+      "status": "implemented",
+      "evidence": "v2-besondere-lagen: besondere Lagen eines Punkts an seinen Koordinaten erkennen (Labor point-locus)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beurteilen anhand der Koordinaten zweier Punkte im kartesischen Koordinatensystem, ob sie eine besondere symmetrische Lage zueinander haben.",
+      "lessons": [
+        "v2-besondere-lagen"
+      ],
+      "status": "implemented",
+      "evidence": "v2-besondere-lagen: symmetrische Lagen zweier Punkte, Spiegelung an Ursprung, Achsen und Koordinatenebenen."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beschreiben einen Vektor des Anschauungsraums als Menge aller Pfeile mit gleicher Richtung, Orientierung und Länge. Sie stellen die Vektoren des Anschauungsraums durch Spaltenvektoren dar und berechnen deren Beträge.",
+      "lessons": [
+        "v3-vektoren"
+      ],
+      "status": "implemented",
+      "evidence": "v3-vektoren: Vektor als Menge aller Pfeile gleicher Richtung, Orientierung und Länge, Spaltenvektor, Betrag, Gegenvektor (Labor vector-arrow)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "visualisieren geeignete Repräsentanten in einem zwei‑ und dreidimensionalen kartesischen Koordinatensystem. Zudem beschreiben sie die Lage von Punkten im kartesischen Koordinatensystem mithilfe von Ortsvektoren.",
+      "lessons": [
+        "v4-ortsvektoren"
+      ],
+      "status": "implemented",
+      "evidence": "v4-ortsvektoren: Repräsentanten in Ebene und Raum, Ortsvektor, Verbindungsvektor, Mittelpunkt einer Strecke (Labor vector-chain)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln den aus einer Linearkombination resultierenden Vektor. Dabei nutzen sie die Rechengesetze für die jeweiligen Vektorverknüpfungen.",
+      "lessons": [
+        "v5-linearkombination"
+      ],
+      "status": "implemented",
+      "evidence": "v5-linearkombination: Linearkombination und Rechengesetze der Vektorverknüpfungen (Labor linear-combination)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "überprüfen rechnerisch, ob sich ein Vektor als Linearkombination von maximal drei gegebenen Vektoren darstellen lässt, und geben ggf. eine solche Linearkombination an.",
+      "lessons": [
+        "v5-linearkombination"
+      ],
+      "status": "implemented",
+      "evidence": "v5-linearkombination: prüfen, ob ein Vektor als Linearkombination von höchstens drei gegebenen Vektoren darstellbar ist, und die Koeffizienten angeben."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "untersuchen die gegenseitige Lage der Repräsentanten von Vektoren im Anschauungsraum.",
+      "lessons": [
+        "v6-kollinear-komplanar"
+      ],
+      "status": "implemented",
+      "evidence": "v6-kollinear-komplanar: gegenseitige Lage der Repräsentanten, kollinear und komplanar, windschief als Gegenbeispiel (Labor collinear-coplanar)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln die Lösungsmenge eines linearen Gleichungssystems. Dabei setzen sie auch digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein.",
+      "lessons": [
+        "v7-lgs",
+        "v8-loesungsmenge"
+      ],
+      "status": "implemented",
+      "evidence": "v7-lgs: Gauß-Verfahren, Stufenform, Lösungsmenge (Labor gauss). v8-loesungsmenge: Lösungsfälle und ihre geometrische Deutung (Labor lgs-cases). Der Einsatz von Mathematiksoftware und KI-Tools für lineare Gleichungssysteme bleibt in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen auch anwendungsorientierte Sachverhalte und Linearkombinationen von Vektoren mithilfe von linearen Gleichungssystemen dar und interpretieren die Lösungen im Sachkontext.",
+      "lessons": [
+        "v8-loesungsmenge"
+      ],
+      "status": "implemented",
+      "evidence": "v8-loesungsmenge: Sachverhalte und Linearkombinationen von Vektoren mit linearen Gleichungssystemen darstellen und im Kontext interpretieren."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "berechnen den Wert des Skalarprodukts zweier Vektoren, um u. a. die Größe des Winkels zwischen zwei Vektoren zu bestimmen bzw. die Orthogonalität zweier Vektoren zu untersuchen. Dabei berücksichtigen sie die entsprechenden Rechengesetze.",
+      "lessons": [
+        "p1-skalarprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "p1-skalarprodukt: Skalarprodukt, Rechengesetze, Orthogonalität, Winkel zwischen zwei Vektoren (Labor dot-product)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Skalarprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor einen bestimmten Betrag hat bzw. orthogonal zu einem anderen Vektor ist.",
+      "lessons": [
+        "p2-orthogonal-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "p2-orthogonal-parameter: Vektor mit linearem Parameter, für den er orthogonal zu einem anderen ist oder einen vorgegebenen Betrag hat (Labor dot-parameter)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Kreuzprodukts zweier Vektoren einen zu beiden Vektoren orthogonalen Vektor. Sie berechnen damit u. a. auch Flächeninhalte geeigneter ebener Figuren bzw. nutzen es zur Untersuchung der Kollinearität zweier Vektoren. Dabei berücksichtigen sie die entsprechenden Rechengesetze.",
+      "lessons": [
+        "p3-kreuzprodukt",
+        "p4-flaechen"
+      ],
+      "status": "implemented",
+      "evidence": "p3-kreuzprodukt: Kreuzprodukt als zu beiden Vektoren orthogonaler Vektor, Länge, Kollinearität (Labor cross-product). p4-flaechen: Flächeninhalt von Parallelogramm und Dreieck (Labor cross-area)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Kreuzprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor kollinear zu einem anderen Vektor ist bzw. mit einem anderen Vektor ein Dreieck oder Parallelogramm mit festgelegtem Flächeninhalt aufspannt.",
+      "lessons": [
+        "p4-flaechen"
+      ],
+      "status": "implemented",
+      "evidence": "p4-flaechen: Parameter so, dass ein Vektor kollinear zu einem anderen ist oder mit ihm eine Fläche mit festgelegtem Inhalt aufspannt."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "berechnen mithilfe des Spatprodukts dreier Vektoren das Volumen eines Spats bzw. einer Pyramide bzw. untersuchen damit die Komplanarität der drei Vektoren.",
+      "lessons": [
+        "p5-spatprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "p5-spatprodukt: Spatprodukt, Volumen von Spat und Pyramide, Komplanarität dreier Vektoren (Labor scalar-triple)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Spatprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor komplanar zu zwei anderen Vektoren ist bzw. mit zwei anderen Vektoren einen Spat oder eine Pyramide mit festgelegtem Volumen aufspannt.",
+      "lessons": [
+        "p5-spatprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "p5-spatprodukt: Parameter so, dass drei Vektoren komplanar sind oder einen Spat bzw. eine Pyramide mit festgelegtem Volumen aufspannen."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben eine Funktion als eindeutige Zuordnung und grenzen die zugehörigen Fachbegriffe voneinander ab. Sie unterscheiden Funktionen begründet von nicht eindeutigen Zuordnungen.",
+      "lessons": [
+        "f1-funktionsbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "f1-funktionsbegriff: Zuordnungsvorschrift, Definitions- und Wertemenge (𝔻, 𝕎), Funktionswert, Graph; nicht eindeutige Zuordnungen mit der senkrechten Testgeraden im Labor (mapping)."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben, ermitteln und begründen die wesentlichen Eigenschaften von linearen und quadratischen Funktionen und deren Graphen, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Dazu verwenden sie verschiedene Darstellungsformen der Funktionsterme und führen diese ggf. in eine andere Darstellungsform über.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f6-term"
+      ],
+      "status": "implemented",
+      "evidence": "f2-linear: Steigung, y-Achsenabschnitt, Nullstelle, Gerade durch zwei Punkte, parallele und senkrechte Geraden, beschränkte Definitionsmenge (Labor line-params). f3-quadratisch: Scheitelpunktsform, allgemeine Form, Öffnung, Symmetrieachse, quadratische Ergänzung (Labor parabola-forms). f6-term: Darstellungsformen ineinander überführen."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln Nullstellen linearer und quadratischer Funktionen mithilfe geeigneter Verfahren, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Sie bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit u. a. Rückschlüsse auf den Verlauf des Graphen zu ziehen und/oder Ungleichungen zu lösen.",
+      "lessons": [
+        "f4-nullstellen",
+        "f5-vorzeichen"
+      ],
+      "status": "implemented",
+      "evidence": "f4-nullstellen: Ausklammern, Lösungsformel, Diskriminante, Anzahl der Lösungen, beschränkte Definitionsmenge (Labor roots). f5-vorzeichen: Vorzeichentabelle in der Umgebung der Nullstellen, Ungleichungen f(x) > 0, f(x) ≥ 0, f(x) < 0, f(x) ≤ 0 (Labor sign-chart)."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "stellen einen Funktionsterm einer linearen oder quadratischen Funktion anhand ausreichend vieler Informationen über die Funktion bzw. den zugehörigen Funktionsgraphen auf.",
+      "lessons": [
+        "f6-term"
+      ],
+      "status": "implemented",
+      "evidence": "f6-term: Term aus Punkt und Steigung, aus zwei Punkten, aus Scheitel und Formpunkt, aus Nullstellen und einem weiteren Punkt (Labor term-fit)."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "untersuchen, ob der Graph einer linearen bzw. quadratischen Funktion den Graphen einer anderen linearen bzw. quadratischen Funktion oder die Koordinatenachsen schneidet. Sie berechnen ggf. die Koordinaten der gemeinsamen Punkte und begründen die besondere Lagebeziehung zweier Funktionsgraphen.",
+      "lessons": [
+        "f7-schnitt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "f7-schnitt-parameter: Schnittpunkte zweier Graphen und mit den Koordinatenachsen, parallele, identische und berührende Lage (Labor intersections)."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "bestimmen bei einer linearen bzw. quadratischen Funktion, die von einem linearen Parameter abhängt, sämtliche Werte des Parameters so, dass die zugehörige Funktion bzw. deren Graph eine vorgegebene wesentliche Eigenschaft besitzt oder zu einem zweiten Graphen eine vorgegebene besondere Lagebeziehung aufweist.",
+      "lessons": [
+        "f7-schnitt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "f7-schnitt-parameter: linearer Parameter, für den die Gerade die Parabel berührt, keinen gemeinsamen Punkt hat oder an einer vorgegebenen Stelle schneidet."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "stellen geeignete Ausschnitte der Graphen von linearen und quadratischen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f5-vorzeichen"
+      ],
+      "status": "implemented",
+      "evidence": "f2-linear, f3-quadratisch und f5-vorzeichen: Graphenausschnitte aus Eigenschaften und Wertetabelle zeichnen und im Labor mit dem Funktionsplotter prüfen."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben Sachkontexte durch lineare bzw. quadratische Funktionen. Sie ermitteln die in diesem Zusammenhang relevanten Eigenschaften der Funktionen bzw. ihrer Graphen, interpretieren und prüfen die Ergebnisse im Sachkontext.",
+      "lessons": [
+        "f8-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "f8-sachkontext: Wurfbahn, Brückenbogen, Kosten und Erlös mit Einheiten, Interpretation und Plausibilitätsprüfung im Kontext (Labor context-model)."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu linearen und quadratischen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "f2-linear",
+        "f3-quadratisch",
+        "f4-nullstellen",
+        "f5-vorzeichen",
+        "f6-term",
+        "f7-schnitt-parameter",
+        "f8-sachkontext"
+      ],
+      "status": "supported",
+      "evidence": "Die Labore der Etappe (Funktionsplotter mit ziehbaren Punkten, Vorzeichentabelle, Termbestimmung, Schnittpunktanzeige) sind digitale Werkzeuge, mit denen die Lernenden Fragestellungen zu linearen und quadratischen Funktionen beantworten. Der Einsatz von Mathematiksoftware und KI-Tools im eigenen Unterricht und die Bewertung ihrer Ausgaben bleiben in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben Funktionen, die sich in der Form x wird abgebildet auf a_n mal x hoch n plus a_(n-1) mal x hoch (n-1) + … + a_1 mal x plus x_0 darstellen lassen, als ganzrationale Funktionen. Dabei nutzen sie für ganzrationale Funktionen spezifische Fachbegriffe.",
+      "lessons": [
+        "g1-ganzrational"
+      ],
+      "status": "implemented",
+      "evidence": "g1-ganzrational: x ↦ aₙ·xⁿ + aₙ₋₁·xⁿ⁻¹ + … + a₁·x + a₀, Grad, Koeffizient, Leitkoeffizient, Absolutglied, maximale Definitionsmenge (Labor poly-degree)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln Nullstellen ganzrationaler Funktionen samt ihrer Vielfachheit mithilfe geeigneter Verfahren, auch unter Berücksichtigung der maximalen bzw. beschränkten Definitionsmenge. Sie bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit u. a. Rückschlüsse auf den Verlauf des Graphen zu ziehen und/oder ganzrationale Ungleichungen zu lösen.",
+      "lessons": [
+        "g2-nullstellen",
+        "g7-ungleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "g2-nullstellen: Nullstellen mit Vielfachheit, Ausklammern, Polynomdivision, Substitution, Vorzeichenwechsel (Labor multiplicity). g7-ungleichungen: Vorzeichenverlauf als Argument für die Lösungsmenge (Labor poly-inequality)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "verwenden verschiedene Darstellungsformen der ganzrationalen Funktionsterme und führen diese ineinander über.",
+      "lessons": [
+        "g3-formen"
+      ],
+      "status": "implemented",
+      "evidence": "g3-formen: allgemeine, faktorisierte und Scheitelform ineinander überführen (Labor poly-forms)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "stellen den Funktionsterm einer ganzrationalen Funktion anhand der Lage und Vielfachheit ihrer Nullstellen und der Koordinaten eines weiteren Punktes ihres Graphen vollständig faktorisiert auf.",
+      "lessons": [
+        "g3-formen"
+      ],
+      "status": "implemented",
+      "evidence": "g3-formen: vollständig faktorisierter Term aus Nullstellen mit Vielfachheit und einem weiteren Punkt des Graphen."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "untersuchen, ob der Graph einer ganzrationalen Funktion den Graphen einer anderen ganzrationalen Funktion oder eine Koordinatenachse schneidet oder sogar berührt, und berechnen ggf. die Koordinaten der gemeinsamen Punkte.",
+      "lessons": [
+        "g4-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "g4-schnitt: Schnitt und Berührung zweier ganzrationaler Graphen und der Koordinatenachsen, Berührung als doppelte Nullstelle der Differenz (Labor poly-intersect)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "entscheiden rechnerisch sowie durch Analyse des Funktionsterms einer ganzrationalen Funktion, ob deren Funktionsgraph eine Symmetrie (auch bei beschränkter Definitionsmenge) aufweist.",
+      "lessons": [
+        "g5-symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "g5-symmetrie: Achsensymmetrie zur y-Achse und Punktsymmetrie zum Ursprung rechnerisch und am Term, auch bei beschränkter Definitionsmenge (Labor symmetry)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln und begründen den Globalverlauf des Graphen einer ganzrationalen Funktion. Sie geben das Verhalten der Funktionswerte für x geht gegen minus unendlich bzw. x geht gegen plus unendlich mithilfe der Limesschreibweise an.",
+      "lessons": [
+        "g6-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "g6-globalverlauf: Verhalten für x → −∞ und x → +∞ aus Grad und Leitkoeffizient, Limesschreibweise (Labor global-behaviour)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "skizzieren geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen.",
+      "lessons": [
+        "g2-nullstellen",
+        "g6-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "g2-nullstellen und g6-globalverlauf: Graphenausschnitt aus Nullstellen, Vielfachheit, Symmetrie und Globalverlauf skizzieren."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln die Lösungsmenge von ganzrationalen Ungleichungen, die sich in die Form f von x größer null, f von x größer oder gleich null, f von x kleiner null oder f von x kleiner oder gleich null bringen lassen, indem sie mit dem Vorzeichenverlauf von f von x argumentieren. Sie interpretieren ganzrationale Ungleichungen und deren Lösungsmengen graphisch.",
+      "lessons": [
+        "g7-ungleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "g7-ungleichungen: Lösungsmenge von f(x) > 0, f(x) ≥ 0, f(x) < 0, f(x) ≤ 0 mit dem Vorzeichenverlauf, graphische Interpretation."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben Sachkontexte durch ganzrationale Funktionen. Sie ermitteln die in diesem Zusammenhang relevanten Eigenschaften der Funktionen bzw. ihrer Graphen, interpretieren und prüfen die Ergebnisse im Sachkontext.",
+      "lessons": [
+        "g8-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "g8-sachkontext: Sachkontexte mit ganzrationalen Funktionen, Einheiten, Interpretation und Prüfung im Kontext (Labor poly-context)."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu ganzrationalen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "g1-ganzrational",
+        "g2-nullstellen",
+        "g3-formen",
+        "g4-schnitt",
+        "g5-symmetrie",
+        "g6-globalverlauf",
+        "g7-ungleichungen",
+        "g8-sachkontext"
+      ],
+      "status": "supported",
+      "evidence": "Die Labore der Etappe (Polynomplotter, Vorzeichentabelle, Termbestimmung, Schnittpunktanzeige) sind digitale Werkzeuge für Fragestellungen zu ganzrationalen Funktionen. Der Einsatz von Mathematiksoftware und KI-Tools im eigenen Unterricht und die Bewertung ihrer Ausgaben bleiben in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "berechnen die Werte von Differenzenquotienten. Sie deuten diese geometrisch als Steigung von Sekanten bzgl. zweier Punkte des Funktionsgraphen und interpretieren sie als mittlere Änderungsrate auch im Sachkontext (z. B. durchschnittliche Steigung einer Straße, Durchschnittsgeschwindigkeit).",
+      "lessons": [
+        "d1-differenzenquotient"
+      ],
+      "status": "implemented",
+      "evidence": "d1-differenzenquotient: Differenzenquotient als Sekantensteigung, mittlere Änderungsrate im Sachkontext (Labor secant)."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "deuten den Wert eines Differenzialquotienten als Steigung der Tangente an den Funktionsgraphen in einem bestimmten Punkt des Graphen. Sie interpretieren ihn als lokale Änderungsrate auch im Sachkontext (z. B. Momentangeschwindigkeit, Grenzkosten). Sie erklären den Zusammenhang zwischen Differenzenquotient und Differenzialquotient auch mithilfe graphischer Darstellungen.",
+      "lessons": [
+        "d2-differenzialquotient"
+      ],
+      "status": "implemented",
+      "evidence": "d2-differenzialquotient: Grenzübergang h → 0, Tangente, Differenzialquotient als lokale Änderungsrate, Zusammenhang Sekante → Tangente (Labor tangent-limit)."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "deuten den Graphen der Ableitungsfunktion als Visualisierung aller Steigungen der Tangenten am Graphen von .",
+      "lessons": [
+        "d3-ableitungsfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "d3-ableitungsfunktion: Graph von f′ als Bild aller Tangentensteigungen, Nullstellen von f′ als Extrempunkte von f (Labor derivative-graph)."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "ermitteln Terme von Ableitungsfunktionen einer ganzrationalen Funktion mithilfe grundlegender Ableitungsregeln. Damit berechnen sie konkrete Ableitungswerte, um u. a. die Gleichungen der jeweils zugehörigen Tangente zu bestimmen.",
+      "lessons": [
+        "d4-ableitungsregeln",
+        "d5-tangente"
+      ],
+      "status": "implemented",
+      "evidence": "d4-ableitungsregeln: Faktor-, Summen- und Potenzregel, Ableitungswerte (Labor derivative-rules). d5-tangente: Tangentengleichung aus Ableitungswert und Berührpunkt (Labor tangent-line)."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beschreiben, bestimmen und begründen die wesentlichen Eigenschaften von ganzrationalen Funktionen bzw. von deren Graphen mithilfe der Differenzialrechnung. Dabei argumentieren sie auch mit dem Vorzeichenverlauf der ersten bzw. zweiten Ableitungsfunktion und setzen auch digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein.",
+      "lessons": [
+        "d6-monotonie-extrempunkte",
+        "d7-kruemmung-wendepunkte",
+        "d8-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "d6-monotonie-extrempunkte: Monotonie aus dem Vorzeichen von f′, Extrempunkte mit Vorzeichenwechsel. d7-kruemmung-wendepunkte: Krümmung aus f″, Wendepunkte. d8-kurvendiskussion: alle Eigenschaften zusammen. Die Labore machen den Vorzeichenverlauf von f′ und f″ sichtbar; der Einsatz digitaler Werkzeuge im eigenen Unterricht bleibt in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "stellen geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "d8-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "d8-kurvendiskussion: vollständige Kurvendiskussion mit Skizze (Labor curve-sketch)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beurteilen, ob es sich bei bestimmten Abläufen in Alltagssituationen um Zufallsexperimente handelt.",
+      "lessons": [
+        "w1-zufallsexperiment"
+      ],
+      "status": "implemented",
+      "evidence": "w1-zufallsexperiment: Zufallsexperimente in Alltagssituationen beurteilen, Ergebnisraum (Labor sample-space)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beschreiben unter Berücksichtigung der Fachbegriffe ein‑ und mehrstufige Zufallsexperimente. Sie führen diese Zufallsexperimente auch auf Urnenmodelle zurück. Sie veranschaulichen mehrstufige Zufallsexperimente, auch solche, bei denen Unregelmäßigkeiten auftreten, in Baumdiagrammen und fassen alle möglichen Ausgänge jeweils in einem geeigneten Ergebnisraum zusammen.",
+      "lessons": [
+        "w1-zufallsexperiment",
+        "w5-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "w1-zufallsexperiment: ein- und mehrstufige Zufallsexperimente, Urnenmodelle, Ergebnisraum. w5-baumdiagramm: Baumdiagramme, auch mit Unregelmäßigkeiten."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beschreiben Ereignisse eines Zufallsexperiments, deren Gegenereignisse und Verknüpfungen mit Worten und als Teilmengen eines geeigneten Ergebnisraums. Sie stellen die Verknüpfungen zweier Ereignisse in Venn-Diagrammen dar. Sie prüfen auch, ob ein Ereignis eine besondere Eigenschaft aufweist bzw. zwei Ereignisse in einem besonderen Verhältnis zueinander stehen. Dabei verwenden sie erforderliche Rechengesetze.",
+      "lessons": [
+        "w2-ereignisse"
+      ],
+      "status": "implemented",
+      "evidence": "w2-ereignisse: Ereignisse, Gegenereignis und Verknüpfungen als Teilmengen und im Venn-Diagramm, Rechengesetze (Labor venn-events)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "führen ein Zufallsexperiment mehrmals selbst durch und ermitteln für Ereignisse dieses Zufallsexperiments die absoluten und relativen Häufigkeiten auch mithilfe eines Tabellenkalkulationsprogramms. Dabei berücksichtigen sie die Eigenschaften von relativen Häufigkeiten.",
+      "lessons": [
+        "w3-haeufigkeiten"
+      ],
+      "status": "supported",
+      "evidence": "w3-haeufigkeiten: Das Labor simuliert das Zufallsexperiment und zeigt absolute und relative Häufigkeiten. Das eigene Durchführen des Experiments und die Auswertung mit einem Tabellenkalkulationsprogramm bleiben in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "erläutern die Aussage des empirischen Gesetzes der großen Zahlen anhand konkreter Beispiele. Sie nutzen relative Häufigkeiten als Schätzwerte für Wahrscheinlichkeiten und übertragen dabei die Eigenschaften relativer Häufigkeiten auf Wahrscheinlichkeiten.",
+      "lessons": [
+        "w3-haeufigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "w3-haeufigkeiten: empirisches Gesetz der großen Zahlen, relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit (Labor frequency-sim)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beurteilen, ob es sich bei einem Zufallsexperiment um ein Laplace-Experiment handelt, und berechnen die dabei auftretenden Laplace-Wahrscheinlichkeiten.",
+      "lessons": [
+        "w4-laplace"
+      ],
+      "status": "implemented",
+      "evidence": "w4-laplace: Laplace-Experimente erkennen, P(A) = |A| : |Ω| (Labor laplace)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "berechnen und interpretieren Wahrscheinlichkeiten von Ereignissen mehrstufiger Zufallsexperimente mithilfe von Baumdiagrammen unter Verwendung der Eigenschaften von Wahrscheinlichkeiten und der erforderlichen Rechenregeln.",
+      "lessons": [
+        "w5-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "w5-baumdiagramm: Pfadregeln, Ereignisse als Pfadmengen, Wahrscheinlichkeiten mehrstufiger Experimente (Labor tree-paths)."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "bestimmen für zwei Ereignisse und deren Gegenereignisse unter Verwendung einer Vierfeldertafel die absoluten und relativen Häufigkeiten sowie Wahrscheinlichkeiten ihrer Verknüpfungen.",
+      "lessons": [
+        "w6-vierfeldertafel"
+      ],
+      "status": "implemented",
+      "evidence": "w6-vierfeldertafel: Vierfeldertafel mit absoluten und relativen Häufigkeiten, Wahrscheinlichkeiten der Verknüpfungen (Labor four-field)."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "beschreiben, inwiefern bei einem Zufallsexperiment das Eintreten eines Ereignisses B die Wahrscheinlichkeit für das Eintreten eines Ereignisses A beeinflusst. Sie berechnen die damit verbundene bedingte Wahrscheinlichkeit P von A unter der Bedingung B auch unter Verwendung verschiedener Darstellungsformen des zugrunde liegenden Zufallsexperiments.",
+      "lessons": [
+        "b1-bedingt"
+      ],
+      "status": "implemented",
+      "evidence": "b1-bedingt: bedingte Wahrscheinlichkeit P_B(A) aus Vierfeldertafel, Baumdiagramm und Mengenbild (Labor conditional)."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "unterscheiden zwischen den Wahrscheinlichkeiten P von A unter der Bedingung B, P von B unter der Bedingung A und A geschnitten B und interpretieren diese im Sachkontext.",
+      "lessons": [
+        "b2-drei-wahrscheinlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "b2-drei-wahrscheinlichkeiten: P_B(A), P_A(B) und P(A ∩ B) unterscheiden und im Sachkontext interpretieren (Labor three-probs)."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "beurteilen auch in Sachkontexten, ob zwei Ereignisse stochastisch abhängig oder unabhängig sind. Sie begründen dies mithilfe von Berechnungen bzw. verschiedenen Darstellungsformen der zugrunde liegenden Zufallsexperimente. Sie nutzen die stochastische Unabhängigkeit von Ereignissen beim Anfertigen von Vierfeldertafeln bzw. Baumdiagrammen.",
+      "lessons": [
+        "b3-unabhaengigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "b3-unabhaengigkeit: stochastische Unabhängigkeit prüfen und beim Aufstellen von Vierfeldertafeln und Baumdiagrammen nutzen (Labor independence)."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "beurteilen u. a. bei politischen oder gesellschaftlichen Ereignissen kritisch, ob Folgerungen aus Statistiken richtig sind oder ob Fehlinterpretationen vorliegen.",
+      "lessons": [
+        "b4-fehlinterpretationen"
+      ],
+      "status": "implemented",
+      "evidence": "b4-fehlinterpretationen: Fehlinterpretationen von Statistiken an erfundenen, klar gekennzeichneten Zahlen (Labor simpson)."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "beurteilen für geeignete reale Situationen, in denen nach der Anzahl bestimmter Möglichkeiten gefragt wird, welche Art kombinatorischer Problemstellung jeweils vorliegt. Sie bestimmen mithilfe der dafür geeigneten Formel die Anzahl dieser Möglichkeiten. Dabei beziehen sie sich ggf. auf Urnenmodelle.",
+      "lessons": [
+        "k1-zaehlprinzip",
+        "k2-variation-kombination"
+      ],
+      "status": "implemented",
+      "evidence": "k1-zaehlprinzip: Zählprinzip, Permutation, Urnenmodelle (Labor counting). k2-variation-kombination: Permutation, Variation und Kombination mit und ohne Zurücklegen (Labor variation-combination)."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "wenden in konkreten Alltagssituationen kombinatorische Formeln an, um damit Wahrscheinlichkeiten von Ereignissen zu berechnen. Daraus leiten sie für ausgewählte Situationen (z. B. Generieren eines sicheren Passwortes, Teilnahme an Glücksspielen) Handlungsempfehlungen ab.",
+      "lessons": [
+        "k3-kombinatorik-wahrscheinlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "k3-kombinatorik-wahrscheinlichkeit: Wahrscheinlichkeiten mit kombinatorischen Formeln, Passwort und Glücksspiel, Handlungsempfehlungen (Labor comb-probability)."
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+[
+  {
+    "id": "china-naturraum-und-disparitaeten",
+    "lb": 5,
+    "title": "China: Naturräumliches Potenzial und Raumwirksamkeit von Disparitäten",
+    "period": "Geo11 LB 5 · Naturraum & Disparitäten",
+    "intro": "Im Westen Hochgebirge und Wüsten, im Osten fruchtbare Ebenen und Megastädte – wie prägt Chinas Dreistufen-Relief die Verteilung von Menschen und Wohlstand?",
+    "paragraphs": [
+      "Mit rund 9,6 Mio km² weist China ein extremes Reliefgefälle in drei großen Stufen von West nach Ost auf: Auf der höchsten Stufe erhebt sich das Hochland von Tibet über 4000 m; auf der mittleren Stufe liegen überwiegend zwischen 1000 und 2000 m weite Trockenbecken (Tarimbecken/Taklamakan, Gobi) und Hochplateaus (Lössplateau) sowie das tiefer eingesenkte Rote Becken (Sichuan-Becken, rund 300 bis 700 m); im Osten schließen sich die tief gelegenen, dicht besiedelten Schwemmebenen entlang von Huang He (Gelber Fluss), Jangtsekiang und Perlfluss an.",
+      "Klimatisch trennt dieses Relief zwei völlig verschiedene Welten: Der Nordwesten liegt im Regenschatten der Gebirge unter trockenem Kontinentalklima, während Süd- und Ostchina vom feuchtwarmen Sommermonsun profitieren und intensiven Nassreis-, Weizen- und Gemüsebau ermöglichen. Dies spiegelt exakt die berühmte ‚Hu-Huanyong-Linie‘ (Heihe–Tengchong): Rund 94 % der chinesischen Bevölkerung leben auf etwa 43 % der Fläche östlich dieser Diagonale.",
+      "Dieses Naturpotenzial überlagert sich mit tiefen sozioökonomischen Disparitäten: Während die Küstenprovinzen und Sonderwirtschaftszonen enorme Einkommen und Spitzeninfrastruktur aufweisen, liegen weite Teile West- und Zentralchinas wirtschaftlich zurück. Das Haushaltsregistrierungssystem (Hukou) steuert bis heute den Zuzug vom Land in die Küstenstädte: Millionen Wanderarbeiter arbeiten zwar in den Boom-Metropolen, behalten aber oft nur ländliche Sozial-, Bildungs- und Krankenrechte."
+    ],
+    "workedExample": "Vergleichst du Ostchina (z. B. Shanghai im Jangtsekiang-Delta: unter 20 m Höhe, über 1100 mm Monsunniederschlag, direkte Seeanbindung) mit Westchina (z. B. Tarimbecken: Binnenlage ohne Seehafen, unter 100 mm Niederschlag, schroffe Gebirgsumrahmung), erklärt sich sowohl das enorme Gefälle der Bevölkerungsdichte als auch das wirtschaftliche Ost-West-Gefälle.",
+    "takeaway": "Chinas Dreistufenrelief und der Sommermonsun bündeln Bevölkerung und Landwirtschaft im Osten, während Küstenboom und Hukou-System räumliche Disparitäten vertiefen.",
+    "sourceIds": ["lehrplan", "natural-earth", "bpb-china"],
+    "figures": ["china-naturraum-karte"],
+    "quiz": {
+      "question": "Was macht die sogenannte ‚Hu-Huanyong-Linie‘ in China auf einen Blick sichtbar?",
+      "answer": "Die extreme Ungleichverteilung der Bevölkerung: über 90 % leben im feuchten, tief gelegenen Osten und Süden, kaum 6 % im trockenen, hoch gelegenen Westen",
+      "wrong": [
+        "Die exakte Grenze zwischen Tropischem Regenwald und ewigem Polarpackeis",
+        "Eine staatliche Autobahn rund um die Insel Hainan"
+      ],
+      "explanation": "Die Diagonale von Heihe im Nordosten nach Tengchong im Südwesten markiert bis heute die scharfe Trennlinie zwischen dünn besiedeltem Westen und dichtem Osten."
+    },
+    "transferCheck": {
+      "question": "Welche Folge hat das chinesische Hukou-System (Haushaltsregistrierung) für Millionen Binnenwanderarbeiter aus Zentral- oder Westchina in Küstenmetropolen wie Shenzhen?",
+      "answer": "Sie tragen entscheidend zum städtischen Wirtschaftsboom bei, haben aber am Arbeitsort oft eingeschränkten Zugang zu städtischen Schulen, Wohnungen und Sozialleistungen",
+      "wrong": [
+        "Sie erhalten automatisch ein kostenloses Eigenheim im historischen Kern von Peking",
+        "Sie dürfen gesetzlich in keiner Stadt Chinas arbeiten oder Fabriken betreten"
+      ],
+      "explanation": "Das Hukou bindet soziale Ansprüche an den Herkunftsort; Reformen lockern dies zwar in kleineren Städten, doch bleiben Hürden in den Megastädten hoch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Naturraumstufen und Disparitäten Chinas einordnen",
+      "instruction": "Ordne die sechs Merkmale jeweils West-/Innerchina oder Ost-/Küstenchina zu.",
+      "categories": ["West- und Nordwestchina (Stufen 1 & 2)", "Ost- und Südchina (Stufe 3 / Küste)"],
+      "entries": [
+        { "text": "Hochland von Tibet (> 4000 m) und extrem aride Becken wie die Taklamakan", "target": 0, "feedback": "Kälte in großer Höhe und Regenschatten schränken Besiedlung und Ackerbau stark ein." },
+        { "text": "Fruchtbare Schwemmebenen und feuchter Sommermonsun tragen dichte Bevölkerung und Ernten", "target": 1, "feedback": "Wasserreichtum, tiefgründige Böden und flaches Relief schaffen höchste Agrardichte." },
+        { "text": "Direkter Anschluss an Welthäfen, Sonderwirtschaftszonen und Exportindustrien", "target": 1, "feedback": "Die Öffnungspolitik ab Ende der 1970er-Jahre förderte zuerst die Küstenprovinzen." },
+        { "text": "Wichtige Rohstoff- und Energiegebiete (Kohle, Öl, Gas, Seltene Erden) bei geringerer Kaufkraft", "target": 0, "feedback": "Der rohstoffreiche Westen liefert Ressourcen für die Fabriken im Osten." },
+        { "text": "Abwanderung jüngerer Arbeitskräfte als Wanderarbeiter Richtung Perlfluss- und Jangtsedelta", "target": 0, "feedback": "Fehlende Einkommen im ländlichen Hinterland lösen die größte Binnenmigration der Welt aus." },
+        { "text": "Hohe Stadtverdichtung in Megaregionen rund um Peking–Tianjin, Shanghai und Hongkong–Shenzhen", "target": 1, "feedback": "Ballungsräume am Meer konzentrieren Kapital, Forschung und globale Steuerung." }
+      ],
+      "conclusion": "Naturräumliche Gunst im Osten wurde durch politische Wirtschaftsförderung weiter verstärkt – und schuf massive räumliche Disparitäten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Zusammenhang zwischen Chinas Reliefstufen, dem Monsun und der Bevölkerungsverteilung entlang der Hu-Huanyong-Linie.",
+        "hints": [
+          "Beschreibe das West-Ost-Absinken von Tibet über Becken und Lössplateau zur Küstenebene.",
+          "Verknüpfe feuchte Sommerwinde vom Pazifik mit Ackerbaugunst im Osten."
+        ],
+        "model": "Chinas Relief fällt in drei Stufen von über 4000 m in Tibet über innerchinesische Becken und Plateaus bis zu den flachen Schwemmebenen an der Pazifikküste ab. Während der Hochgebirgsriegel im Südwesten und weite Entfernungen Westchina trocken und schwer zugänglich halten, bringt der Sommermonsun feuchte Luftmassen auf die fruchtbaren Ebenen im Osten. Deshalb leben rund 94 % aller Einwohner auf den knapp 43 % Landesfläche östlich der Hu-Huanyong-Linie.",
+        "criteria": [
+          "Ich benenne die drei Reliefstufen von West nach Ost zutreffend.",
+          "Ich erkläre die unterschiedliche Wirkung von Monsun und Regenschatten.",
+          "Ich verbinde beide mit der extremen Bevölkerungskonzentration im Osten."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Folgen der starken räumlichen Disparitäten in China zwischen Küste und Hinterland sowie mögliche staatliche Gegenmaßnahmen (z. B. ‚Go West‘).",
+        "hints": [
+          "Nenne Folgen wie Landflucht, ‚zurückgelassene Kinder‘ auf dem Land und Überlastung von Megastädten.",
+          "Prüfe Infrastrukturprogramme (Hochgeschwindigkeitszüge, West-Ost-Leitungen) für den Westen."
+        ],
+        "model": "Das Wohlstandsgefälle trieb hunderte Millionen Menschen als Wanderarbeiter an die Küste, während viele Dörfer im Inneren überalterten und ‚zurückgelassene Kinder‘ ohne ihre Eltern aufwuchsen. Zugleich geraten Küstenmetropolen durch Verkehr, Mieten und Emissionen unter enormen Druck. Programme wie der Infrastrukturausbau im Westen (Hochgeschwindigkeitsbahnen, Energieknoten, Verlagerung von Fabriken ins Landesinnere) mindern zwar einige Distanzen, können aber die Standortvorteile der Küstenhäfen nur teilweise ausgleichen.",
+        "criteria": [
+          "Ich benenne soziale und räumliche Folgen für Hinterland und Küstenstädte.",
+          "Ich nenne staatliche Gegenstrategien zum Ausgleich der Disparitäten.",
+          "Ich bewerte deren Möglichkeiten und Grenzen sachlich."
+        ]
+      }
+    }
+  },
+  {
+    "id": "china-bevoelkerungspolitik-und-wandel",
+    "lb": 5,
+    "title": "Bevölkerungsentwicklung und Bevölkerungspolitik in China",
+    "period": "Geo11 LB 5 · Demographie China",
+    "intro": "Erst Geburtenbremse mit der Ein-Kind-Politik, dann Geburtenmangel und rasante Alterung – wie verändert staatliche Steuerung eine ganze Alterspyramide?",
+    "paragraphs": [
+      "Keine Nation griff so tief in die Familienplanung ein wie die Volksrepublik China: Nach starkem Bevölkerungswachstum in den 1950er- bis 1970er-Jahren führte der Staat 1979 die strikte Ein-Kind-Politik ein (mit Ausnahmen etwa für ländliche Familien oder Minderheiten), um den Konsum- und Bildungsdruck zu bremsen und Wirtschaftswachstum zu beschleunigen.",
+      "Die demographische Wirkung war gewaltig: Die Geburtenrate sank weit unter das Bestandserhaltungsniveau von rund 2,1 Kindern je Frau. Gleichzeitig traten tiefe gesellschaftliche Verwerfungen auf – eine traditionelle Bevorzugung männlicher Nachkommen führte zu geschlechtsselektiven Abtreibungen und einem deutlichen Männerüberschuss in jüngeren Jahrgängen, während Einzelkinder im ‚4-2-1-Problem‘ allein für zwei Eltern und vier Großeltern sorgen müssen.",
+      "Obwohl China die Ein-Kind-Regel 2015 durch eine Zwei-Kind- und 2021 durch eine Drei-Kind-Politik ersetzte, bleiben die Geburtenzahlen niedrig: Hohe Wohnungs-, Bildungs- und Betreuungskosten in den Städten sowie geänderte Lebensentwürfe halten viele Paare von größeren Familien ab. Seit 2022/2023 schrumpft die Gesamtbevölkerung leicht, und China steht vor dem Problem, ‚alt zu werden, bevor es flächendeckend reich geworden ist‘."
+    ],
+    "workedExample": "Vergleichst du in der Alterspyramide die Jahre 1970 und 2025, kippt das Bild völlig: 1970 bildeten die 0–19-Jährigen eine breite Basis von rund der Hälfte der Bevölkerung; 2025 schnürt sich die Basis unter 20 Jahren stark ein, während die Kohorten zwischen 35 und 59 Jahren weit ausladen und in Kürze ins Rentenalter rücken.",
+    "takeaway": "Chinas Ein-Kind-Politik beschleunigte zwar das frühere Wirtschaftswachstum, hinterlässt heute aber rasche Überalterung, schrumpfende Erwerbsjahrgänge und das 4-2-1-Versorgungsproblem.",
+    "sourceIds": ["lehrplan", "bpb-china", "destatis-bevoelkerung"],
+    "figures": ["china-pyramide-vergleich"],
+    "lab": "bevoelkerungspyramide",
+    "quiz": {
+      "question": "Was beschreibt das in China diskutierte demographische ‚4-2-1-Problem‘?",
+      "answer": "Ein einziges Kind muss im Erwachsenenalter Perspektiven und Pflege für zwei Eltern und bis zu vier Großeltern mittragen",
+      "wrong": [
+        "Jede Familie muss genau vier Autos, zwei Häuser und ein eigenes Kraftwerk bauen",
+        "Vier Großstädte versorgen zwei Provinzen und einen einzigen Seehafen"
+      ],
+      "explanation": "Durch jahrzehntelange Ein-Kind-Familien schrumpfte die jüngere Generation, während die Lebenserwartung der Älteren stark anstieg."
+    },
+    "transferCheck": {
+      "question": "Warum stiegen die Geburtenzahlen in China nach Abschaffung der Ein-Kind-Politik ab 2015 kaum dauerhaft an?",
+      "answer": "Hohe Wohn-, Betreuungs- und Nachhilfekosten sowie veränderte Berufspläne gut ausgebildeter junger Paare bremsen den Kinderwunsch weiter",
+      "wrong": [
+        "Weil seit 2015 gesetzlich überhaupt keine Geburten mehr in Städten erlaubt sind",
+        "Weil sich die Lebenserwartung in China auf unter 40 Jahre halbiert hat"
+      ],
+      "explanation": "Ökonomischer Druck in Großstädten und gewandelte Lebensentwürfe wirken stärker als staatliche Erlaubnisse allein."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Bevölkerungsentwicklung und -politik Chinas im Zeitverlauf",
+      "instruction": "Ordne die fünf historischen Etappen Chinas in die chronologische Reihenfolge.",
+      "categories": ["Zeitlicher Wandel"],
+      "entries": [
+        { "text": "Starkes Bevölkerungswachstum (1950er–1960er): hohe Geburtenraten, breite Basis in der Pyramide", "target": 0, "feedback": "Sinkende Sterblichkeit bei weiter hohen Geburtenzahlen führte zu rasantem Wachstum." },
+        { "text": "Einführung der Ein-Kind-Politik (1979) mit Geldstrafen und strenger Familienkontrolle", "target": 1, "feedback": "Der Staat wollte die Wachstumsbremse erzwingen, um Pro-Kopf-Ressourcen zu erhöhen." },
+        { "text": "Demographische Dividende (1990er–2010er): sehr viele junge Erwerbstätige bei wenigen Kindern", "target": 2, "feedback": "Millionen Arbeitskräfte trieben Exportfabriken und Bauwirtschaft entscheidend an." },
+        { "text": "Lockerung auf Zwei- bzw. Drei-Kind-Politik (ab 2015/2021) angesichts drohender Alterung", "target": 3, "feedback": "Die späte Kehrtwende kehrte den tief verankerten Rückgang der Geburtenrate nicht um." },
+        { "text": "Beginnende Bevölkerungsschrumpfung und rasch steigender Altenquotient (ab 2022/2025)", "target": 4, "feedback": "Starke Geburtsjahrgänge verlassen den Arbeitsmarkt bei zu schmalem Nachwuchs." }
+      ],
+      "conclusion": "Staatliche Eingriffe veränderten in kaum zwei Generationen Chinas Pyramide vom steilen Dreieck zur schmalen Urnenform."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Veranschauliche anhand der Pyramidenmerkmale, wie sich Chinas Altersaufbau von 1970 bis heute gewandelt hat, und nenne zwei gesellschaftliche Folgen.",
+        "hints": [
+          "Vergleiche Basis (unter 20 Jahre), Mittelbau und Spitze der Pyramide.",
+          "Nenne Folgen wie 4-2-1-Belastung, Männerüberschuss oder schrumpfendes Arbeitskräftepotenzial."
+        ],
+        "model": "1970 glich Chinas Altersaufbau einer klassischen Pyramide mit extrem breiter Kinder- und Jugendbasis. Heute schnürt sich die Basis unter 20 Jahren stark ein, während die mittleren und älteren Jahrgänge dominieren (Urnenform). Folgen sind zum einen das 4-2-1-Problem mit hoher Pflege- und Rentenlast auf wenigen jungen Schultern, zum anderen ein Geschlechterungleichgewicht mit Millionen mehr jungen Männern als Frauen sowie künftiger Arbeitskräftemangel in Fabriken.",
+        "criteria": [
+          "Ich beschreibe den Gestaltwandel der Pyramide von 1970 bis heute präzise.",
+          "Ich stelle zwei konkrete gesellschaftliche oder wirtschaftliche Folgen dar.",
+          "Ich verknüpfe den Wandel mit der Bevölkerungspolitik."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte, ob das Wachstum der chinesischen Wirtschaft bis etwa 2015 trotz – oder gerade wegen – der früheren Bevölkerungspolitik bald an eine demographische Grenze stößt.",
+        "hints": [
+          "Erkläre, warum weniger Kinder pro Paar zunächst kurzfristig mehr freie Arbeitszeit und Kapital ließen.",
+          "Zeige, wie sich dieser Vorteil 35 Jahre später ins Gegenteil umkehrt."
+        ],
+        "model": "Kurz- und mittelfristig beschleunigte der schnelle Geburtenrückgang den Aufstieg, weil viele junge Erwerbstätige wenig Zeit und Geld für Kindererziehung aufbringen mussten und das Pro-Kopf-Kapital wuchs (demographische Dividende). Rund 35 Jahre später kehrt sich genau dieser Mechanismus jedoch um: Es fehlen junge Arbeitskräfte, Löhne steigen, und die Versorgung einer schnell alternden Bevölkerung bindet gewaltige Staats- und Familiengelder, bevor alle ländlichen Haushalte ein hohes Wohlstandsniveau erreicht haben.",
+        "criteria": [
+          "Ich erkläre die kurzfristige Entlastung durch sinkende Kinderzahl.",
+          "Ich zeige den Umschlagspunkt beim Übergang dieser Kohorten ins Rentenalter.",
+          "Ich beurteile die wirtschaftlichen Konsequenzen differenziert."
+        ]
+      }
+    }
+  },
+  {
+    "id": "china-weltwirtschaft-global-player",
+    "lb": 5,
+    "title": "Wirtschaftsmacht China: Integration in die Weltwirtschaft & Global Player",
+    "period": "Geo11 LB 5 · Wirtschaft & BRI",
+    "intro": "Von der billigen ‚Werkbank der Welt‘ zur führenden Macht bei Solarmodulen, E-Autos, Seltenen Erden und globalen Infrastrukturkorridoren – wie agiert China weltweit?",
+    "paragraphs": [
+      "Mit den Reform- und Öffnungsprogrammen ab 1978 richtete China zunächst an der Südostküste Sonderwirtschaftszonen (wie Shenzhen, Zhuhai, Xiamen) ein: Ausländische Konzerne brachten Kapital und Technik für steuerbegünstigte Exportfabriken, während Millionen günstiger Wanderarbeiter Güter für den Weltmarkt produzierten. Nach dem WTO-Beitritt 2001 stieg China zur größten Exportnation der Welt auf.",
+      "Längst bleibt China nicht mehr bei einfacher Montage stehen: Mit gezielter Industriepolitik und hohen Forschungsbudgets entwickelte sich das Land zum führenden Akteur bei Photovoltaik, Batterien, Elektrofahrzeugen, Hochgeschwindigkeitszügen, 5G-Netzen und Robotik. Gleichzeitig benötigt diese Wirtschaftsmacht gewaltige Rohstoffimporte (Eisenerz, Öl, Kupfer, Soja) und dominiert bei Abbau und besonders bei der Aufbereitung kritischer ‚Seltener Erden‘ weltweit.",
+      "Über globale Programme – am sichtbarsten über die Neue Seidenstraße (Belt and Road Initiative, BRI) mit Häfen, Bahnlinien, Kraftwerken und Digitalnetzen durch Asien, Afrika und Europa – sichert China eigene Transportkorridore, Rohstoffzugänge und politischen Einfluss. Partnerländer gewinnen dadurch dringend benötigte Infrastruktur, geraten aber mitunter in hohe Verschuldung und politische Abhängigkeit."
+    ],
+    "workedExample": "Am Perlflussdelta entstand aus dem Fischerdorf Shenzhen binnen vier Jahrzehnten eine High-Tech-Metropole von über 17 Mio Einwohnern: Während in der Frühphase Kleidung und einfache Spielwaren montiert wurden, entwickeln dort heute Weltkonzerne Drohnen, E-Autos und Kommunikationsnetze.",
+    "takeaway": "China wandelte sich durch Sonderwirtschaftszonen und gezielte Technologiepolitik von der verlängerten Werkbank zum global steuernden Wirtschaftsgiganten.",
+    "sourceIds": ["lehrplan", "bpb-china", "wto", "destatis-aussenhandel"],
+    "figures": ["china-global-player"],
+    "quiz": {
+      "question": "Welche Rolle spielten Sonderwirtschaftszonen wie Shenzhen ab den 1980er-Jahren beim wirtschaftlichen Aufstieg Chinas?",
+      "answer": "Sie lockten durch Steuervorteile, Infrastruktur und vereinfachte Regeln ausländisches Kapital und Technik ins Land und vernetzten China mit dem Weltmarkt",
+      "wrong": [
+        "Sie verboten ausländischen Unternehmen jeden Kontakt mit chinesischen Häfen",
+        "Sie sollten ausschließlich nationale Naturschutzparks ohne Fabriken und Handel schützen"
+      ],
+      "explanation": "Sonderwirtschaftszonen dienten als gezielt begrenzte Experimentierfelder für marktwirtschaftliche Exportproduktion und Technologieimport."
+    },
+    "transferCheck": {
+      "question": "Warum verschafft die Dominanz bei der Raffination von Seltenen Erden und Batterierohstoffen China eine starke strategische Position in der globalen Energiewende?",
+      "answer": "Weil Windturbinen, Elektromotoren und Speicher weltweit von chinesisch verarbeiteten Vorprodukten abhängen",
+      "wrong": [
+        "Weil Seltene Erden ausschließlich zur Herstellung von Holzmöbeln benötigt werden",
+        "Weil Deutschland und die USA alle eigenen Elektronikfabriken abgeschafft haben und gar keine Stromnetze nutzen"
+      ],
+      "explanation": "Wer Verarbeitungskapazitäten von Rohstoffen kontrolliert, hält zentrale Engpassstellen globaler Wertschöpfungsketten in der Hand."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chinas Wirtschaftswandel und globale Strategie einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils dem passenden Baustein von Chinas Rolle als Global Player zu.",
+      "categories": ["Export- & Technologieaufstieg", "Rohstoff- & Lieferkettensicherung", "Neue Seidenstraße (BRI) & Ambivalenzen"],
+      "entries": [
+        { "text": "Sonderwirtschaftszonen an der Küste entwickeln sich von Textilmontage zu E-Auto- und Solarzentren", "target": 0, "feedback": "Industriepolitische Aufrüstung führte China vom Niedriglohnfertiger zur Hochtechnologiemacht." },
+        { "text": "Weltmarktführerschaft bei Gewinnung und chemischer Raffination Seltener Erden für Dauermagnete", "target": 1, "feedback": "Kontrolle über Vorprodukte schafft ein enormes handelspolitisches Gewicht." },
+        { "text": "Kreditfinanzierter Bau von Tiefwasserhäfen, Bahnlinien und Staudämmen entlang asiatisch-afrikanischer Routen", "target": 2, "feedback": "Die BRI vernetzt Absatzmärkte und Häfen über Kontinente hinweg mit China." },
+        { "text": "Hohe staatliche Subventionen und massive Investitionen in eigene Forschungszentren und Patente", "target": 0, "feedback": "Staatlich gelenkte Industriepolitik beschleunigt gezielte Zukunftsfelder." },
+        { "text": "Langfristige Abnahmeverträge für Eisenerz aus Australien, Öl aus dem Nahen Osten und Soja aus Brasilien", "target": 1, "feedback": "China sichert die enorme Rohstoff- und Nahrungsbasis seiner Wirtschaft weltweit ab." },
+        { "text": "Schuldenrisiken in Empfängerländern bei gleichzeitigem Aufbau dringend fehlender Verkehrsnetze", "target": 2, "feedback": "BRI-Projekte bringen zugleich reale Infrastruktur und kritische finanzielle Abhängigkeiten." }
+      ],
+      "conclusion": "China prägt als Produzent, Rohstoffkäufer und Infrastrukturfinanzier heute jede Stufe globaler Wirtschaftsräume."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeige in drei Schritten auf, wie sich Chinas Stellung in der internationalen Arbeitsteilung von den 1980er-Jahren bis heute verändert hat.",
+        "hints": [
+          "Beginne bei den küstennahen Sonderwirtschaftszonen und niedrigen Lohnkosten.",
+          "Erkläre den WTO-Beitritt 2001 sowie den heutigen Fokus auf Hochtechnologie und eigene Marken."
+        ],
+        "model": "Zunächst startete China ab etwa 1980 mit küstennahen Sonderwirtschaftszonen als günstige ‚verlängerte Werkbank‘ für einfache Konsumgüter. Mit dem WTO-Beitritt 2001 wuchsen die Exporte rasant, während ausländische Investoren Know-how ins Land brachten. Heute produziert China mit eigener Forschung, hohen Löhnen an der Küste und starken Weltmarken vor allem selbst Hochtechnologie – etwa in Photovoltaik, Elektromobilität, Bahntechnik und Digitalplattformen.",
+        "criteria": [
+          "Ich benenne die Startphase (Sonderwirtschaftszonen / Werkbank).",
+          "Ich markiere den Ausbau der Weltmarktintegration (WTO / Exportvolumen).",
+          "Ich stelle den technologischen Aufstieg in Zukunftsbranchen klar heraus."
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere Chancen und Risiken der ‚Neuen Seidenstraße‘ (Belt and Road Initiative) für ein Empfängerland in Asien oder Afrika sowie für Europa.",
+        "hints": [
+          "Nenne Vorteile wie Häfen, Straßen, Stromversorgung und Handel.",
+          "Prüfe Verschuldung, chinesische Baufirmen/Standards und geopolitische Abhängigkeiten."
+        ],
+        "model": "Empfängerländer erhalten durch chinesische Kredite und Baukonzerne in kurzer Zeit moderne Häfen, Eisenbahnen oder Kraftwerke, die wirtschaftlichen Austausch überhaupt erst ermöglichen. Zugleich bergen intransparente Kreditbedingungen, geringe Einbindung lokaler Arbeiter und hohe Schulden das Risiko politischer Abhängigkeit von Peking. Für Europa eröffnet bessere Infrastruktur nach Asien zwar Handelswege, verstärkt aber zugleich die strategische Konkurrenz um Häfen, Standards und Einfluss in Drittstaaten.",
+        "criteria": [
+          "Ich nenne konkrete Infrastruktur-Chancen für Partnerländer.",
+          "Ich analysiere Schulden-, Umwelt- oder Abhängigkeitsrisiken.",
+          "Ich ordne Auswirkungen auf Europa und den globalen Wettbewerb ein."
+        ]
+      }
+    }
+  },
+  {
+    "id": "china-oekologie-und-umweltschutz",
+    "lb": 5,
+    "title": "Ökologische Herausforderungen und Umweltschutz in China",
+    "period": "Geo11 LB 5 · Umwelt & Gegenmaßnahmen",
+    "intro": "Jahrzehnte des Turbowachstums hinterließen Smog, belastete Flüsse und vordringende Wüsten – wie weit kommen Chinas Umweltprogramme zwischen Kohle und Solarrekorden?",
+    "paragraphs": [
+      "Der beispiellose Wirtschaftsaufschwung Chinas ging über Jahrzehnte mit massivem Raubbau an Luft, Böden und Gewässern einher: Hunderte Kohlekraftwerke und Schwerindustrien erzeugten in Ballungsräumen wie Peking–Tianjin dichten Feinstaub-Smog; Chemieabwässer und ungeklärte Einleitungen belasteten große Flüsse und Grundwasserleiter schwer.",
+      "Im Norden und Nordwesten verschärften zudem Überweidung, Abholzung und Trockenheit gravierende Erosion – besonders am feinkörnigen Lössplateau – sowie Wüstenausbreitung (Desertifikation) am Rand der Gobi, die regelmäßig riesige Staubstürme bis in die Ostküstenstädte trägt.",
+      "Seit etwa 2013/2015 steuert die Regierung mit strengeren Umweltgesetzen, Grenzwerten und gigantischen Investitionen gegen: China baut weltweit mit Abstand die meisten Wind-, Solar- und Wasserkraftanlagen zu, elektrifiziert den Stadtverkehr und pflanzt im Projekt ‚Grüne Mauer‘ Milliarden Bäume gegen die Desertifikation. Dennoch bleibt ein tiefer Zielkonflikt: Aus Angst vor Stromengpässen und Wachstumseinbrüchen laufen weiter zahlreiche Kohlekraftwerke parallel, und lokale Verwaltungen setzen Umweltauflagen unter Wirtschaftsdruck ungleich konsequent um."
+    ],
+    "workedExample": "Im Ballungsraum Peking sanken die jährlichen Feinstaubwerte (PM2,5) nach strenger Verlagerung von Schwerindustrie, Kohleheizungsverboten und Millionen E-Bussen innerhalb eines Jahrzehnts deutlich – gleichzeitig gingen jedoch neue Kohleblöcke in der Provinz zur Netzstabilisierung ans Netz.",
+    "takeaway": "China bekämpft Smog, Gewässerverschmutzung und Desertifikation inzwischen massiv und führt bei Erneuerbaren, steht aber im Dauerzielkonflikt zwischen Energiesicherheit (Kohle) und Ökologie.",
+    "sourceIds": ["lehrplan", "bpb-china", "uba-energie", "uba-wasser"],
+    "figures": ["china-oekologie-massnahmen"],
+    "quiz": {
+      "question": "Welchen Zweck verfolgt das chinesische Großprojekt ‚Grüne Mauer‘ im Norden des Landes?",
+      "answer": "Die Eindämmung von Bodenerosion, Staubstürmen und Wüstenausbreitung (Desertifikation) durch großflächige Aufforstungsstreifen",
+      "wrong": [
+        "Den Bau einer durchgehenden Betonmauer entlang des Perlflusses gegen Kreuzfahrtschiffe",
+        "Die künstliche Umwandlung aller Reisfelder im Süden in Trockenwüsten"
+      ],
+      "explanation": "Mehrreihige Wald- und Strauchgürtel sollen Winderosion bremsen und den Vormarsch der Gobi nach Süden aufhalten."
+    },
+    "transferCheck": {
+      "question": "Warum verzeichnet China trotz des weltweit größten Zubaus an Wind- und Solarenergie weiterhin steigende oder sehr hohe CO₂-Emissionen?",
+      "answer": "Weil der Gesamtenergiebedarf von Industrie und Städten enorm hoch ist und neben den Erneuerbaren immer noch viele Kohlekraftwerke betrieben oder neu gebaut werden",
+      "wrong": [
+        "Weil Photovoltaikanlagen während des Betriebs direkt Kohle verbrennen",
+        "Weil chinesische Städte grundsätzlich keinen elektrischen Strom verbrauchen"
+      ],
+      "explanation": "Solange ein riesiger Stromsektor auf Kohle als Grundlast baut und der Energiehunger wächst, reichen selbst Rekordmengen grünen Stroms erst verzögert für rasche Gesamtsenkungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umweltprobleme, Gegenmaßnahmen und Hürden in China ordnen",
+      "instruction": "Ordne die sechs Sachverhalte jeweils Problem, Lösungsansatz oder Umsetzungsschwierigkeit zu.",
+      "categories": ["Ökologisches Problem", "Lösungsansatz / Gegenmaßnahme", "Schwierigkeit / Zielkonflikt"],
+      "entries": [
+        { "text": "Schwermetalle und Chemieabwässer belasten große Flussläufe und Trinkwasserreserven", "target": 0, "feedback": "Ungeregeltes Industriewachstum schädigte Oberflächengewässer und Böden über Jahrzehnte." },
+        { "text": "Ausbau gigantischer Solarparks in Westchina sowie Elektrifizierung städtischer Busflotten", "target": 1, "feedback": "Technologische Investitionen verbessern die Luftqualität in vielen Großstädten spürbar." },
+        { "text": "Neubau von Kohlekraftwerken zur Absicherung gegen trockene Wasserkraftsommer und Stromspitzen", "target": 2, "feedback": "Versorgungssicherheit hat im Zweifel Vorrang vor schneller Dekarbonisierung." },
+        { "text": "Winderosion auf überweideten Steppen und am Lössplateau verstärkt Staubstürme", "target": 0, "feedback": "Verlust der Vegetationsdecke trägt fruchtbaren Oberboden binnen Jahren ab." },
+        { "text": "Terrassierung des Lössplateaus und Anpflanzung angepasster Trockensträucher", "target": 1, "feedback": "Konturangepasste Terrassen verlangsamen den Abfluss und schützen gegen Hangabspülung." },
+        { "text": "Lokale Behörden scheuen teils harte Werksschließungen aus Sorge um Arbeitsplätze vor Ort", "target": 2, "feedback": "Vollzugsdefizite zwischen zentralen Umweltzielen und regionalen Wachstumsinteressen bremsen Erfolge." }
+      ],
+      "conclusion": "Umweltschutz in China zeigt enorme technische Tempo-Erfolge – solange Wachstum, Kohle und Standortkonkurrenz nicht dagegen arbeiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei typische Umweltprobleme in China sowie jeweils eine konkrete Gegenmaßnahme, mit der Staat oder Kommunen gegensteuern.",
+        "hints": [
+          "Wähle z. B. Luftverschmutzung in Städten und Erosion/Desertifikation im Norden.",
+          "Beschreibe Gegenmaßnahmen konkret (E-Mobilität/Kohleersatz, Grüne Mauer/Terrassierung)."
+        ],
+        "model": "Gegen die schwere Luftverschmutzung in Megastädten verlegt China emittierende Schwerindustrie aus Stadtzentren, tauscht Kohleheizungen aus, verschärft Abgasgrenzwerte und baut E-Busse sowie Solar- und Windkraft massiv aus. Gegen Lösserosion und Wüstenausbreitung im Norden legt der Staat Hänge am Lössplateau terrassenförmig an, schränkt Überweidung ein und pflanzt im Projekt ‚Grüne Mauer‘ breite Schutzwaldstreifen gegen Staubstürme.",
+        "criteria": [
+          "Ich benenne zwei verschiedene, belegte Umweltprobleme in China.",
+          "Ich ordne beiden präzise und sinnvolle Gegenmaßnahmen zu.",
+          "Ich nenne jeweils passende Räume (z. B. Oststädte vs. Nordwest-/Lössregion)."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum die Umsetzung von Umweltschutz in China oft deutlich schwieriger ist als auf dem Papier beschlossen (mindestens zwei Gründe).",
+        "hints": [
+          "Berücksichtige den Energiebedarf der Wirtschaft und Klimaschwankungen bei Wasserkraft.",
+          "Denke an Zielkonflikte zwischen zentraler Politik in Peking und Arbeitsplätzen in den Provinzen sowie Monokulturen bei Aufforstung."
+        ],
+        "model": "Erstens stehen Umweltschutz und Energiesicherheit in einem Zielkonflikt: Wenn Hitze oder Trockenheit Wasserkraftwerke drosseln und Klimaanlagen den Strombedarf hochtreiben, fahren Provinzen zum Schutz vor Blackouts Kohlekraftwerke hoch. Zweitens müssen lokale Verwaltungen zwischen Arbeitsplätzen und Steuereinnahmen durch alte Fabriken einerseits und teuren Umweltauflagen andererseits abwägen. Zudem vertrocknen bei der ‚Grünen Mauer‘ stellenweise wasserhungrige Baum-Monokulturen in Trockengebieten, weil heimische Sträucher besser angepasst wären.",
+        "criteria": [
+          "Ich erkläre das Spannungsfeld aus Stromversorgung, Wachstum und Umweltschutz.",
+          "Ich benenne lokale Vollzugs- bzw. ökologische Anpassungsprobleme (z. B. falsche Baumarten).",
+          "Ich urteile differenziert ohne einseitige Verallgemeinerung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "china-wasserbau-und-passau",
+    "lb": 5,
+    "title": "Wasserbaumaßnahmen: Drei-Schluchten-Damm, Wassertransfer & Passau",
+    "period": "Geo11 LB 5 · Wasserbau & Rückblick",
+    "intro": "Milliarden Kubikmeter Stausee am Jangtsekiang und gigantische Kanäle gen Peking – wie wägt man Hochwasserschutz gegen Umsiedlungen und Ökoschäden ab, auch mit Blick auf Passau?",
+    "paragraphs": [
+      "China leidet unter einem schroffen Wasserungleichgewicht: Der Süden um den Jangtsekiang hat häufig verheerende Sommerhochwasser, während die Millionenstädte und Weizenfelder der Nordchinesischen Tiefebene rund um Peking und Tianjin chronisch unter Wassermangel leiden. Zwei Jahrhundertprojekte begegnen diesem Problem: der Drei-Schluchten-Damm am Jangtsekiang (weltgrößtes Wasserkraftwerk) sowie das Süd-Nord-Wassertransfer-Projekt über tausende Kilometer.",
+      "Die Chancen sind beachtlich: Der Damm liefert riesige Mengen klimafreundlichen Stroms (ersetzt zig Millionen Tonnen Kohle), bremst flussabwärts Spitzenhochwasser und vertieft die Fahrrinne für Frachtschiffe bis Chongqing. Der Wassertransfer stabilisiert die Trinkwasserversorgung trockener Metropolen im Norden.",
+      "Diesen Gewinnen stehen schwere ökologische, soziale und ökonomische Konflikte gegenüber: Für den über 600 km langen Stausee mussten rund 1,3 bis 1,4 Mio Menschen umgesiedelt werden; historische Stätten versanken, Sedimente lagern sich hinter der Staumauer ab (Erosion im Mündungsdelta), Hangrutschungen häufen sich, und Wanderfische verlieren Lebensräume. Im regionalen Rückblick auf Bayern (z. B. Passau am Zusammenfluss von Donau, Inn und Ilz) zeigt sich ein anderes Abwägungsprinzip: Statt riesiger Einzelstauseen setzen Konzepte hier stärker auf Deicherhöhungen, Hochwassermauern, Objektschutz und vor allem natürliche Retentionsräume (Polder entlang der Donau), um Hochwasserspitzen wie im Juni 2013 mit über 12 m Pegelstand abzufedern."
+    ],
+    "workedExample": "Hältst du im Wasserbau-Modell den Rückhalteraum bei 85 %, schützt das Bauwerk die flussabwärts liegenden Städte gut vor Flutwellen (hohe Hochwassersicherheit), doch bei voll ausgebautem Ferntransfer und hohem Stauziel steigen sowohl die Umsiedlungs- und Sozialbelastung als auch die Flussökologie-Belastung stark an.",
+    "takeaway": "Große Wasserbauprojekte verbinden Hochwasserschutz, Strom und Versorgung mit tiefen sozialen (Umsiedlung) und ökologischen Eingriffen – ein Zielkonflikt, der auch in bayerischen Poldern abgewogen wird.",
+    "sourceIds": ["lehrplan", "bpb-china", "uba-wasser", "lfu-wasser"],
+    "figures": ["wasserbau-konflikte"],
+    "lab": "wasserbau-abwaegung",
+    "quiz": {
+      "question": "Welche dreifache Hauptaufgabe soll der Drei-Schluchten-Damm am Jangtsekiang erfüllen?",
+      "answer": "Hochwasserschutz für den Mittel- und Unterlauf, gewaltige Stromerzeugung aus Wasserkraft sowie bessere Schiffbarkeit flussaufwärts",
+      "wrong": [
+        "Entsalzung von Meerwasser für die Wüste Gobi und Verlegung des Rheins nach China",
+        "Vollständige Trockenlegung des gesamten Jangtsekiang-Deltas für den Skisport"
+      ],
+      "explanation": "Hochwasserrückhalt, Wasserkraftleistung und tiefere Schifffahrtsrinne bilden die offiziellen Kernziele des Großdamms."
+    },
+    "transferCheck": {
+      "question": "Warum setzt moderner Hochwasserschutz in Bayern (z. B. rund um Donau und Passau) zusätzlich zu Schutzmauern besonders auf geflutete Polder und Auen (Retention)?",
+      "answer": "Weil natürliche Überschwemmungsflächen Hochwasserwellen flussaufwärts zeitlich strecken und den Scheitelpegel für Unterlieger wie Passau spürbar absenken",
+      "wrong": [
+        "Weil Deiche Wasser immer schneller und höher direkt in die Passauer Altstadt leiten sollen",
+        "Weil Passau an keinem Fluss liegt und lediglich Regenwasser für Wüsten speichert"
+      ],
+      "explanation": "Wo Flüsse durch Begradigung und Bebauung ihren Raum verloren, senken gesteuerte Flutpolder den Scheitelstand für ganze Talabschnitte."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Interessenskonflikte beim Wasserbau mehrdimensional bewerten",
+      "instruction": "Ordne die sechs Folgen großer Wasserbaumaßnahmen den ökonomischen, ökologischen bzw. sozialen Gesichtspunkten zu.",
+      "categories": ["Ökonomische Perspektive", "Ökologische Perspektive", "Soziale Perspektive"],
+      "entries": [
+        { "text": "Günstiger Strom aus Wasserkraft und größere Containerschiffe bis weit ins Binnenland (Chongqing)", "target": 0, "feedback": "Energieversorgung und Transportverbilligung stützen industrielle Entwicklung im Landesinneren." },
+        { "text": "Zurückgehaltener Flussschlamm fördert Küstenerosion am Delta und unterbricht Fischwanderungen", "target": 1, "feedback": "Stauseen verändern das gesamte Sediment- und Ökosystemregime eines Stroms." },
+        { "text": "Zwangsumsiedlung von über 1,3 Mio Menschen und Verlust gewachsener Dörfer und Kulturerbe", "target": 2, "feedback": "Der soziale Preis gigantischer Stauseen trifft zumeist ärmere Landbewohner." },
+        { "text": "Trinkwassersicherheit für Millionen Menschen in trockenen Millionenstädten Nordchinas", "target": 2, "feedback": "Sicheres Trinkwasser entschärft akute Gesundheits- und Versorgungsrisiken im Norden." },
+        { "text": "Abwehr milliardenschwerer Überflutungsschäden in Industrie- und Agrarzentren flussabwärts", "target": 0, "feedback": "Verhinderte Katastrophenschäden machen Projekte volkswirtschaftlich attraktiv." },
+        { "text": "Ausbreitung von Erdrutschen an steilen Uferhängen und Schadstoffanreicherung im stehenden Wasser", "target": 1, "feedback": "Schwankende Staupegel destabilisieren Uferhänge und verlangsamen die Selbstreinigung." }
+      ],
+      "conclusion": "Jedes Wasserbauprojekt erfordert eine ehrliche Abwägung zwischen Schutzgewinn, Umweltfolgen und gesellschaftlichen Lasten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Arbeite am Beispiel des Drei-Schluchten-Damms oder des Süd-Nord-Wassertransfers je zwei Chancen und zwei Probleme aus ökologischer, ökonomischer und sozialer Sicht heraus.",
+        "hints": [
+          "Ordne deine Argumente klar nach ökonomisch, ökologisch und sozial.",
+          "Beziehe Zahlen oder konkrete Wirkungen (Strom/Schifffahrt vs. Umsiedlung/Sedimentstau) ein."
+        ],
+        "model": "Ökonomisch liefert der Drei-Schluchten-Damm gewaltige Mengen Strom, verbessert den Schiffsverkehr bis ins Binnenland und mindert Hochwasserschäden. Sozial erhöht der Schutz Sicherheit am Unterlauf, zwingt aber zur Umsiedlung von über 1,3 Mio Menschen mit Entschädigungs- und Identitätsverlusten. Ökologisch ersetzt Wasserkraft viel Kohle, doch staut die Mauer fruchtbare Sedimente auf, fördert Hangrutschungen am Seeufer, verschlechtert die Wasserqualität und zerschneidet den Lebensraum gefährdeter Flussarten.",
+        "criteria": [
+          "Ich unterscheide ausdrücklich ökonomische, ökologische und soziale Gesichtspunkte.",
+          "Ich zeige echte Chancen und konkrete Probleme auf.",
+          "Ich argumentiere differenziert am konkreten chinesischen Beispiel."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche den Hochwasserschutz am Jangtsekiang mit den Herausforderungen in der Region Passau (Donau, Inn, Ilz) und begründe unterschiedliche Planungsspielräume.",
+        "hints": [
+          "Bedenke das Zusammenfließen dreier großer Flüsse in Passau und die enge historische Altstadt.",
+          "Vergleiche das riesige zentrale Staatsbauwerk in China mit lokalen Schutzmauern, Deichen und Flutpoldern in Bayern."
+        ],
+        "model": "In Passau treffen Donau, Inn und Ilz in einer engen historischen Tal- und Halbinsellage zusammen, was bei gleichzeitiger Schneeschmelze und Dauerregen extreme Pegel (wie über 12 m im Jahr 2013) erzeugt. Während China am Jangtsekiang mit zentralistischer Durchsetzungskraft riesige Talsperren samt Millionenumsiedlungen errichten konnte, verbieten Topographie, dicht besiedelte Kulturlandschaft und demokratische Eigentumsrechte in Bayern solche Megastauseen. Deshalb setzt Bayern auf eine Mischung aus mobilen Schutzmauern, angepasster Bauweise und Rückhaltepoldern flussaufwärts, um Betroffene frühzeitig zu schützen.",
+        "criteria": [
+          "Ich benenne die besondere Fluss- und Lagekonstellation Passaus.",
+          "Ich vergleiche technische und gesellschaftliche Rahmenbedingungen in Bayern und China.",
+          "Ich nenne nachhaltige Alternativen wie natürliche Auen und Flutpolder."
+        ]
+      }
+    }
+  }
+]

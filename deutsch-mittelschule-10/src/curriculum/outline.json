@@ -1,0 +1,96 @@
+{
+	"checked": "2026-12-05",
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Hörmedien erschließen, präsentieren, debattieren und Szenen gestalten",
+			"icon": "01"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Texte und Medien erschließen, deuten, vergleichen und prüfen",
+			"icon": "02"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Texte planen, verdichten, erörtern, gestalten und überarbeiten",
+			"icon": "03"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprachgebrauch und Sprache",
+			"subtitle": "Sprache untersuchen, reflektieren und richtig schreiben",
+			"icon": "04"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan-m",
+			"label": "LehrplanPLUS Bayern · Deutsch M10",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/deutsch"
+		},
+		{
+			"id": "fachprofil",
+			"label": "LehrplanPLUS Bayern · Fachprofil Deutsch (Mittelschule)",
+			"url": "https://www.lehrplanplus.bayern.de/fachprofil/mittelschule/deutsch"
+		},
+		{
+			"id": "mittlere-reife",
+			"label": "ISB · Mittlerer Schulabschluss Deutsch (Beispielaufgaben)",
+			"url": "https://www.isb.bayern.de/schularten/mittelschule/mittlerer-schulabschluss/deutsch/"
+		},
+		{
+			"id": "bewerbung",
+			"label": "Bundesagentur für Arbeit · meinBERUF: Bewerbung",
+			"url": "https://www.planet-beruf.de/bildung/bewerbung"
+		},
+		{
+			"id": "regelwerk",
+			"label": "Rat für deutsche Rechtschreibung · Amtliches Regelwerk 2024",
+			"url": "https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf"
+		},
+		{
+			"id": "grammis",
+			"label": "IDS grammis · Konjunktiv I",
+			"url": "https://grammis.ids-mannheim.de/terms/view/400"
+		},
+		{
+			"id": "lesebuecher",
+			"label": "ISB · Rezensionen und Buchtipps",
+			"url": "https://www.lesen.bayern.de/buchbesprechungen/"
+		},
+		{
+			"id": "medieninfo",
+			"label": "klickpunkt.schule · Medienpädagogik in Bayern",
+			"url": "https://www.medieninfo.bayern.de/"
+		},
+		{
+			"id": "mpfs",
+			"label": "mpfs · Medienpädagogischer Forschungsverbund Südwest",
+			"url": "https://www.mpfs.de/"
+		},
+		{
+			"id": "klicksafe",
+			"label": "klicksafe.de · EU-Initiative für mehr Sicherheit im Netz",
+			"url": "https://www.klicksafe.de/"
+		},
+		{
+			"id": "jugendschutz",
+			"label": "jugendschutz.net",
+			"url": "https://www.jugendschutz.net/"
+		},
+		{
+			"id": "goethe",
+			"label": "Wikisource · Goethe, Willkommen und Abschied (1775)",
+			"url": "https://de.wikisource.org/wiki/Willkommen_und_Abschied_(1775)"
+		},
+		{
+			"id": "heine",
+			"label": "Wikisource · Heine, Die Lorelei (Buch der Lieder 1827)",
+			"url": "https://de.wikisource.org/wiki/Ich_weiß_nicht,_was_soll_es_bedeuten"
+		}
+	]
+}

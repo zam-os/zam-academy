@@ -1,0 +1,74 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B10 LB 1",
+      "title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "shortTitle": "Forschen und bewerten",
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B10 LB 2",
+      "title": "Ökosystem Mensch",
+      "shortTitle": "Ökosystem Mensch",
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B10 LB 3",
+      "title": "Stoff- und Energieumwandlung im Menschen",
+      "shortTitle": "Stoffwechsel im Menschen",
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B10 LB 4",
+      "title": "Vergangenheit und Zukunft des Menschen",
+      "shortTitle": "Mensch und Evolution",
+      "icon": "lb4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB · LehrplanPLUS Biologie 10",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie"
+    },
+    {
+      "id": "bio9",
+      "label": "ISB · LehrplanPLUS Biologie 9",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie"
+    },
+    {
+      "id": "infektionsschutz",
+      "label": "BZgA · infektionsschutz.de",
+      "url": "https://www.infektionsschutz.de/"
+    },
+    {
+      "id": "rki",
+      "label": "RKI · Impfen",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/impfen-node.html"
+    },
+    {
+      "id": "dge",
+      "label": "DGE · Gesunde Ernährung",
+      "url": "https://www.dge.de/gesunde-ernaehrung/"
+    },
+    {
+      "id": "bfr",
+      "label": "BfR · Fragen und Antworten zu Antibiotikaresistenzen",
+      "url": "https://www.bfr.bund.de/de/ausgewaehlte_fragen_und_antworten_zu_antibiotikaresistenzen-129837.html"
+    },
+    {
+      "id": "herz",
+      "label": "Deutsche Herzstiftung · Ihre Herzgesundheit",
+      "url": "https://www.herzstiftung.de/ihre-herzgesundheit"
+    },
+    {
+      "id": "humanorigins",
+      "label": "Smithsonian · Human Fossils and Evolution",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species"
+    }
+  ]
+}

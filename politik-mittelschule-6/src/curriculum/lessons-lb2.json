@@ -1,0 +1,498 @@
+[
+  {
+    "id": "alltag",
+    "lb": 2,
+    "title": "Vom Korn zum Brot damals und heute",
+    "period": "Früh- und Spätmittelalter",
+    "intro": "Wer durfte über Ernte und Arbeit bestimmen? Folge einem Sack Korn vom Hof bis in die Backstube.",
+    "paragraphs": [
+      "Um 800 regierte Karl der Große sein weites Reich von wechselnden Königshöfen aus. Grafen setzten seine Befehle vor Ort durch, Königsboten kontrollierten sie. Der Papst krönte Karl im Jahr 800 zum Kaiser. Kirche und Herrscher stützten einander. Landbesitz gab Adeligen und Klöstern Macht über viele Bauernfamilien.",
+      "Jahrhunderte später sah der Weg zum Brot mancherorts so aus. Eine Bauernfamilie schnitt Getreide mit Sicheln. Einen Teil der Ernte schuldete sie dem Grundherrn. Bei Missernten blieb wenig zu essen. In der Stadt lebten Lehrlinge oft im Haus des Meisters. Eine Bäckerzunft regelte die Ausbildung und wer eine eigene Backstube führen durfte.",
+      "Heute erntet in Bayern oft ein Mähdrescher. Auch moderne Bäckereien beginnen früh, doch Maschinen kneten den Teig. Auszubildende besuchen die Berufsschule und haben Anspruch auf Vergütung. Wer heute einen Hof pachtet, vereinbart dafür eine Pacht im Vertrag."
+    ],
+    "takeaway": "Vergleiche Werkzeug, Ausbildung und Abhängigkeit. Dieselbe Arbeit kann unter ganz anderen Bedingungen stattfinden.",
+    "sourceIds": [
+      "lehrplan",
+      "zuenfte"
+    ],
+    "quiz": {
+      "question": "Wie konnte Karl in entfernten Gegenden regieren?",
+      "answer": "Grafen handelten vor Ort und Königsboten überprüften sie.",
+      "wrong": [
+        "Bäckerzünfte verkündeten seine Befehle im ganzen Reich.",
+        "Jedes Dorf wählte seine Königsboten selbst."
+      ],
+      "explanation": "Karl konnte nicht überall gleichzeitig sein. Beauftragte halfen ihm, sein Reich zu verwalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Auf dem Weg zum Brot",
+      "instruction": "Ordne die Beobachtungen aus dem Beispiel ihrem Umfeld zu.",
+      "categories": [
+        "Hof damals",
+        "Stadt damals",
+        "Heute"
+      ],
+      "entries": [
+        {
+          "text": "Zum Lehrvertrag gehören Unterricht an der Berufsschule und eine Vergütung.",
+          "target": 2,
+          "feedback": "Das gehört zur heutigen dualen Ausbildung."
+        },
+        {
+          "text": "Die Familie gibt einen Teil des Korns an den Grundherrn.",
+          "target": 0,
+          "feedback": "Abgaben schränken den Ertrag der Familie ein."
+        },
+        {
+          "text": "Die Bäckerzunft entscheidet über die Aufnahme eines Meisters.",
+          "target": 1,
+          "feedback": "Zünfte ordneten das städtische Handwerk."
+        },
+        {
+          "text": "Die ganze Familie schneidet Roggen mit Sicheln.",
+          "target": 0,
+          "feedback": "Handarbeit prägt die Ernte auf diesem Hof."
+        },
+        {
+          "text": "Der Mähdrescher trennt auf dem Feld Körner von Halmen.",
+          "target": 2,
+          "feedback": "Ein Motor treibt die Maschine an."
+        },
+        {
+          "text": "Der Zunftlehrling wohnt über der Backstube des Meisters.",
+          "target": 1,
+          "feedback": "Haushalt und Werkstatt gehörten oft zusammen."
+        }
+      ],
+      "conclusion": "Frage bei jedem Vergleich auch, wer die Regeln aufstellt und wer von der Arbeit lebt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die Arbeit auf dem Hof und in der Backstube mit heute.",
+        "hints": [
+          "Was verändert der Mähdrescher?",
+          "Wer regelt das Lernen im Betrieb?"
+        ],
+        "model": "Auf dem Hof ersetzt heute der Mähdrescher viel Handarbeit mit der Sichel. In der Stadt regelte die Zunft die Lehre. Heute lernen Auszubildende im Betrieb und in der Berufsschule.",
+        "criteria": [
+          "Hof früher und heute",
+          "Backstube früher und heute",
+          "Ausbildung verglichen"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Museum zeigt nur Werkzeuge und behauptet, allein die Technik habe sich verändert. Ergänze zwei Gegenbeispiele.",
+        "hints": [
+          "Wem schuldete eine Familie Korn?",
+          "Was steht heutigen Lehrlingen zu?"
+        ],
+        "model": "Viele Bauern schuldeten einem Grundherrn Abgaben. Heute wird etwa eine Pacht vertraglich vereinbart. Auch die Macht der Zünfte über Lehrlinge ist verschwunden. Heute gibt es ein Recht auf Ausbildungsvergütung.",
+        "criteria": [
+          "Behauptung beurteilt",
+          "Abhängigkeit auf dem Land",
+          "Recht in der Ausbildung"
+        ]
+      }
+    },
+    "figures": [
+      "alltag"
+    ]
+  },
+  {
+    "id": "stadtspuren",
+    "lb": 2,
+    "title": "Was verrät ein Tor mitten in der Stadt?",
+    "period": "Stadtbild · Mittelalter bis heute",
+    "intro": "Hinter dem alten Tor stehen heute Häuser auf beiden Seiten. Wo war früher der Stadtrand?",
+    "paragraphs": [
+      "In Nürnberg siehst du am Frauentor noch Teile der mittelalterlichen Stadtbefestigung. Mauern und kontrollierte Durchgänge boten Schutz. Durch Stadttore kamen Händler mit Waren zum Markt. Die Stadt wuchs später über den Mauerring hinaus. Heute hilft dir der Verlauf der Mauer, die Altstadt zu erkennen.",
+      "Auf dem Marktplatz kamen Menschen zusammen, um Waren zu kaufen und Neuigkeiten zu hören. Auch heute treffen sie sich dort, etwa zu einem Fest. Wo früher der Rat über Regeln für den Handel beriet, findest du manchmal noch ein Rathaus. Viele Gebäude wurden umgebaut oder nach Zerstörungen wiederaufgebaut.",
+      "Lies den gezeichneten Plan wie eine Spurensuche. Ein Straßenname wie „Am Graben“ liefert eine Vermutung. Eine alte Karte oder eine Infotafel kann zeigen, ob es dort wirklich einen Stadtgraben gab."
+    ],
+    "takeaway": "Beobachte zuerst, prüfe dann deine Vermutung mit einem Beleg und vergleiche die Nutzung früher und heute.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Was spricht am stärksten für ein früheres Stadttor?",
+      "answer": "Ein datierter alter Plan zeigt am selben Ort ein Tor.",
+      "wrong": [
+        "Die heutige Straße ist eng.",
+        "Ein Café nennt sich „Zum Ritter“."
+      ],
+      "explanation": "Ein Plan verbindet Bauwerk, Ort und Zeit. Ein Name allein kann auch erst gestern entstanden sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Spuren wie Forschende prüfen",
+      "instruction": "Was siehst du direkt, was vermutest du und womit prüfst du es?",
+      "categories": [
+        "Beobachtung",
+        "Vermutung",
+        "Prüfschritt"
+      ],
+      "entries": [
+        {
+          "text": "Vielleicht hielten hier früher Wachen die Händler an.",
+          "target": 1,
+          "feedback": "Das ist eine mögliche Erklärung für das Tor."
+        },
+        {
+          "text": "Neben dem Weg steht ein Stück Mauer.",
+          "target": 0,
+          "feedback": "Das Mauerstück kannst du direkt sehen."
+        },
+        {
+          "text": "Ich vergleiche den Weg mit einem Stadtplan von 1500.",
+          "target": 2,
+          "feedback": "Der alte Plan liefert einen zweiten Hinweis."
+        },
+        {
+          "text": "Auf dem Platz stehen heute Marktstände.",
+          "target": 0,
+          "feedback": "Du beschreibst die heutige Nutzung."
+        },
+        {
+          "text": "Ich lese im Stadtarchiv nach, wann der Markt entstand.",
+          "target": 2,
+          "feedback": "Du suchst einen Beleg für das Alter."
+        },
+        {
+          "text": "Vermutlich wurden dort schon im Mittelalter Waren verkauft.",
+          "target": 1,
+          "feedback": "Der heutige Markt beweist sein Alter noch nicht."
+        }
+      ],
+      "conclusion": "Ein sichtbarer Rest und eine verlässliche Quelle zusammen helfen dir, Wandel zu erklären."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Modell, warum Tor und Markt für die Menschen wichtig waren und heute noch sind.",
+        "hints": [
+          "Wer kam durch das Tor?",
+          "Wozu treffen sich Menschen auf dem Platz?"
+        ],
+        "model": "Am Tor konnten Wachen den Zugang prüfen. Heute hilft das Tor bei der Orientierung. Auf dem Markt tauschten Menschen Waren und Nachrichten aus, heute treffen sie sich dort auch bei Festen.",
+        "criteria": [
+          "Tor mit zwei Zeiten",
+          "Markt mit zwei Zeiten",
+          "Nutzen für Menschen"
+        ]
+      },
+      "2": {
+        "prompt": "Suche mit der Klasse vor Ort oder auf einem heutigen Stadtplan eine Spur. Verfasse eine kurze Beschriftung mit Prüfidee.",
+        "hints": [
+          "Was ist wirklich sichtbar?",
+          "Welche frühere Funktion kannst du belegen oder nur vermuten?"
+        ],
+        "model": "Am Rand der Altstadt sehe ich einen Mauerbogen. Vielleicht schützte hier ein Tor den Weg der Händler. Heute ist der Bogen ein Treffpunkt. Auf einem alten Stadtplan würde ich die Lage prüfen.",
+        "criteria": [
+          "Sichtbare Spur beschrieben",
+          "Früher und heute verglichen",
+          "Beleg oder Prüfschritt genannt"
+        ]
+      }
+    },
+    "figures": [
+      "stadtspuren"
+    ]
+  },
+  {
+    "id": "wissen",
+    "lb": 2,
+    "title": "Wie reist Wissen von Stadt zu Stadt?",
+    "period": "Bagdad, Toledo und Europa",
+    "intro": "Ein Arzt in Europa liest ein Buch auf Latein. Geschrieben wurde es auf Arabisch. Wie ist das möglich?",
+    "paragraphs": [
+      "In Städten der islamisch geprägten Welt arbeiteten muslimische, jüdische und christliche Gelehrte. In Bagdad übersetzten sie unter anderem griechische Schriften ins Arabische, prüften und erweiterten das Wissen. Der Arzt Ibn Sina ordnete Krankheiten und Behandlungen im „Kanon der Medizin“. Eine lateinische Übersetzung diente lange an europäischen Hochschulen als Lehrbuch.",
+      "Auch Technik wanderte. Die Papierherstellung kam aus China über Zentralasien in die islamische Welt. Über das muslimisch geprägte Spanien erreichte sie Westeuropa. Papier war oft günstiger als Pergament aus Tierhaut. So ließen sich mehr Texte verbreiten.",
+      "In Toledo übersetzten Gelehrte arabische Texte ins Lateinische. Reisende und Händler brachten auch Musikinstrumente wie die Oud nach Europa. Aus ihr entwickelte sich die europäische Laute. Übersetzungen, Handel und später der Buchdruck halfen beim Übergang zur Neuzeit, Ideen weiterzugeben und zu überprüfen."
+    ],
+    "takeaway": "Wissen entsteht an vielen Orten. Menschen bewahren es, entwickeln es weiter und vermitteln es über Sprachen und Grenzen hinweg.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Welche Rolle spielte die islamische Welt bei der Papierherstellung?",
+      "answer": "Sie entwickelte die Technik aus China weiter und vermittelte sie nach Westen.",
+      "wrong": [
+        "In Toledo wurde Papier erstmals erfunden.",
+        "Erst der europäische Buchdruck ermöglichte die Papierherstellung."
+      ],
+      "explanation": "Papier gab es lange vor dem Buchdruck in Europa. Die Technik verbreitete sich über mehrere Regionen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Wege des Austauschs",
+      "instruction": "Verfolge jeweils eine Errungenschaft und ihre Wirkung.",
+      "categories": [
+        "Medizin",
+        "Papiertechnik",
+        "Musikkultur"
+      ],
+      "entries": [
+        {
+          "text": "Der Klang der Oud inspiriert Instrumentenbauer.",
+          "target": 2,
+          "feedback": "Die Oud ist ein Zupfinstrument."
+        },
+        {
+          "text": "Ibn Sina ordnet Behandlungen nach Krankheiten.",
+          "target": 0,
+          "feedback": "Sein Werk sammelt ärztliches Wissen."
+        },
+        {
+          "text": "Fasern werden mit Wasser zu einem Brei verarbeitet.",
+          "target": 1,
+          "feedback": "Aus dem Brei lassen sich Bögen schöpfen."
+        },
+        {
+          "text": "Studierende lesen den Kanon auf Latein.",
+          "target": 0,
+          "feedback": "Sie lernen aus dem übersetzten Lehrbuch des Arztes."
+        },
+        {
+          "text": "Spieler begleiten ein Lied auf der Laute.",
+          "target": 2,
+          "feedback": "Hier wirkt die Tradition der Oud weiter."
+        },
+        {
+          "text": "Für eine Abschrift werden weniger Tierhäute gebraucht.",
+          "target": 1,
+          "feedback": "Papier kann Pergament ersetzen."
+        }
+      ],
+      "conclusion": "Eine Übersetzung öffnet Wissen für neue Leser. Günstiges Schreibmaterial hilft, es zu verbreiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an Ibn Sina und Papier, wie Wissen in Europa mehr Menschen erreichte.",
+        "hints": [
+          "Warum war Latein wichtig?",
+          "Wie half die Technik beim Kopieren?"
+        ],
+        "model": "Gelehrte übersetzten Ibn Sinas ärztliches Werk ins Lateinische. So konnten viele Studierende in Europa es lesen. Günstigeres Papier erleichterte es, weitere Exemplare anzufertigen.",
+        "criteria": [
+          "Medizinisches Beispiel",
+          "Übersetzung erklärt",
+          "Wirkung des Papiers"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Schild behauptet „Europa übernahm alles unverändert“. Verbessere es mit zwei Beispielen aus Technik und Kultur.",
+        "hints": [
+          "Wo begann der Weg des Papiers?",
+          "Was wurde aus der Oud?"
+        ],
+        "model": "Die Papierherstellung kam aus China über die islamische Welt nach Europa. Menschen entwickelten Techniken weiter. Auch Instrumente veränderten sich. Aus der Oud entstand die europäische Laute.",
+        "criteria": [
+          "Herkunft genannt",
+          "Weg über die islamische Welt",
+          "Kulturellen Wandel erklärt"
+        ]
+      }
+    },
+    "figures": [
+      "wissen"
+    ]
+  },
+  {
+    "id": "seefahrt",
+    "lb": 2,
+    "title": "Wie gelang die Fahrt über den Atlantik?",
+    "period": "Übergang zur Neuzeit · um 1500",
+    "intro": "Du fährst tagelang ohne Land in Sicht. Wie hältst du den Kurs und was erfährst du erst nach der Rückkehr?",
+    "paragraphs": [
+      "Um 1500 suchten europäische Kaufleute und Herrscher Seewege zu den Gewürzmärkten Asiens. Sie nutzten auch älteres Wissen aus anderen Weltregionen. Ein Magnetkompass zeigte die Richtung. Mit Winkelmessgeräten wie dem Astrolabium schätzten Seeleute aus der Höhe der Sonne und Tabellen die geografische Breite.",
+      "Schiffe wie die Karavelle konnten mit schrägen Segeln gegen den Wind kreuzen. Aufzeichnungen über Winde und Strömungen halfen, die Rückfahrt zu planen. Seit etwa 1450 ließen sich in Europa mit Gutenbergs beweglichen Metalllettern Reiseberichte in vielen Exemplaren drucken. Auch Irrtümer verbreiteten sich.",
+      "1492 erreichte Kolumbus auf der Suche nach einem Westweg nach Asien Inseln der Karibik. Aus Sicht der Menschen dort war ihre Heimat längst bekannt. Auf weiteren Fahrten folgten Eroberung und Zwangsarbeit. Pflanzen gelangten über den Atlantik. Dass in Bayern heute Kartoffeln wachsen, geht auf den Anbau in den Anden und den späteren Austausch zurück."
+    ],
+    "takeaway": "Erst das Zusammenspiel von Schiffbau, Orientierung und geteilten Erfahrungen erleichterte weite Reisen mit Folgen bis heute.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Was konnte eine Mannschaft mit einem Kompass allein feststellen?",
+      "answer": "In welche Richtung sie steuerte",
+      "wrong": [
+        "Wie weit es noch bis zur Küste war",
+        "Auf welchem Breitengrad sie fuhr"
+      ],
+      "explanation": "Die Nadel orientiert sich am Magnetfeld der Erde. Sie zeigt weder die Strecke noch den genauen Ort an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Expedition ausrüsten",
+      "instruction": "Welche Aufgabe löst das Hilfsmittel hauptsächlich?",
+      "categories": [
+        "Kurs bestimmen",
+        "Schiff bewegen",
+        "Wissen teilen"
+      ],
+      "entries": [
+        {
+          "text": "Eine Magnetnadel zeigt die Nordrichtung.",
+          "target": 0,
+          "feedback": "Mit einer Bezugsrichtung lässt sich der Kurs halten."
+        },
+        {
+          "text": "Viele gedruckte Exemplare eines Reiseberichts erreichen Häfen.",
+          "target": 2,
+          "feedback": "So lernen auch andere Mannschaften aus der Fahrt."
+        },
+        {
+          "text": "Schräg gestellte Segel fangen den Wind ein.",
+          "target": 1,
+          "feedback": "Die Windkraft treibt das Schiff an."
+        },
+        {
+          "text": "Eine Mannschaft gibt ihre Aufzeichnungen über Strömungen weiter.",
+          "target": 2,
+          "feedback": "Nachfolgende Reisende können die Route verbessern."
+        },
+        {
+          "text": "Der Steuermann vergleicht seine Fahrtrichtung mit der Kompassrose.",
+          "target": 0,
+          "feedback": "Die Rose zeigt ihm die Himmelsrichtungen."
+        },
+        {
+          "text": "Die Karavelle kreuzt im Zickzack gegen den Wind.",
+          "target": 1,
+          "feedback": "So kann sie auch bei Gegenwind vorankommen."
+        }
+      ],
+      "conclusion": "Ein Instrument allein genügte nicht. Planung, Antrieb und Orientierung ergänzten einander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie drei Hilfen eine Atlantikfahrt und die nächste Reise erleichterten.",
+        "hints": [
+          "Wie bewegte sich das Schiff und hielt Kurs?",
+          "Wie halfen Berichte anderen?"
+        ],
+        "model": "Segel nutzten den Wind für den Antrieb, der Kompass half beim Kurs. Gedruckte Berichte machten Erfahrungen über Strömungen für weitere Mannschaften zugänglich.",
+        "criteria": [
+          "Antrieb erklärt",
+          "Kurs erklärt",
+          "Wissen weitergegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fest feiert die „Entdeckung Amerikas“ mit Kartoffeln. Schreibe einen Kommentar, der den Namen und das Essen erklärt.",
+        "hints": [
+          "Wer lebte schon dort?",
+          "Wie kam die Kartoffel nach Europa?"
+        ],
+        "model": "Für die Bewohner der Karibik war ihre Heimat keine Entdeckung. Europäische Fahrten führten auch zu Eroberung und Zwangsarbeit. Die Kartoffel aus den Anden gelangte später nach Europa und gehört heute zu vielen Gerichten.",
+        "criteria": [
+          "Perspektive gewechselt",
+          "Folge der Eroberung",
+          "Heutiges Beispiel erklärt"
+        ]
+      }
+    },
+    "figures": [
+      "seefahrt"
+    ]
+  },
+  {
+    "id": "reformation",
+    "lb": 2,
+    "title": "Warum spaltete sich die Kirche?",
+    "period": "1517 bis 1648",
+    "intro": "Wie wurde aus einem Streit über Ablässe ein Konflikt um Glauben, Besitz und Macht?",
+    "paragraphs": [
+      "Ein Ablass sollte nach kirchlicher Lehre zeitliche Strafen für bereits vergebene Sünden mindern. Manche Prediger erweckten den Eindruck, Geld könne das Seelenheil sichern. Martin Luther kritisierte 1517 in 95 Thesen die Ablasspraxis. Für ihn war das Vertrauen auf Gottes Gnade entscheidend. Drucker verbreiteten seine Schriften.",
+      "1521 schloss der Papst Luther aus der Kirche aus. Auf dem Reichstag in Worms verweigerte Luther den Widerruf. Einige Fürsten schützten ihn und führten Reformen ein. Evangelische Kirchen entstanden neben der katholischen Kirche. In manchen Gebieten übernahmen Landesherren Klosterbesitz und nutzten Erträge etwa für Schulen.",
+      "Der Augsburger Religionsfrieden von 1555 erlaubte vielen Landesherren die Wahl zwischen katholischem und lutherischem Bekenntnis. Die Untertanen konnten das meist nicht frei entscheiden. Im Dreißigjährigen Krieg von 1618 bis 1648 kämpften Mächte um Religion und politischen Einfluss. Plünderungen und Hunger verwüsteten ganze Landstriche. Der Westfälische Friede beendete den Krieg im Reich."
+    ],
+    "takeaway": "Die Reformation veränderte den Glauben vieler Menschen, stärkte manche Fürsten und verteilte kirchlichen Besitz neu.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Wer durfte 1555 in vielen Gebieten das Bekenntnis bestimmen?",
+      "answer": "Der Landesherr",
+      "wrong": [
+        "Jedes Kind im Gebiet",
+        "Eine Versammlung aller europäischen Geistlichen"
+      ],
+      "explanation": "Der Religionsfrieden stärkte die Fürsten. Eine allgemeine persönliche Religionsfreiheit gab es damit noch nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Die Folgen auseinanderhalten",
+      "instruction": "Welcher Gesichtspunkt steht jeweils im Mittelpunkt?",
+      "categories": [
+        "Glaube",
+        "Politische Macht",
+        "Wirtschaft"
+      ],
+      "entries": [
+        {
+          "text": "Ein Landesherr legt das Bekenntnis seines Gebiets fest.",
+          "target": 1,
+          "feedback": "Hier geht es darum, wer entscheiden darf."
+        },
+        {
+          "text": "Die Einnahmen eines Klosterguts gehen an eine Schule.",
+          "target": 2,
+          "feedback": "Die Verwendung von Erträgen verändert sich."
+        },
+        {
+          "text": "Eine Gemeinde feiert nun evangelischen Gottesdienst.",
+          "target": 0,
+          "feedback": "Das betrifft die religiöse Praxis."
+        },
+        {
+          "text": "Geplünderte Höfe liefern im Krieg kaum Getreide.",
+          "target": 2,
+          "feedback": "Die Versorgung und die Erträge brechen ein."
+        },
+        {
+          "text": "Luther betont das Vertrauen auf Gottes Gnade.",
+          "target": 0,
+          "feedback": "Es geht um eine Aussage über den Glauben."
+        },
+        {
+          "text": "Herrscher kämpfen um ihren Einfluss im Reich.",
+          "target": 1,
+          "feedback": "Einfluss ist eine Frage der Machtverteilung."
+        }
+      ],
+      "conclusion": "Ein Ereignis hat oft mehrere Folgen. Erkläre immer, für wen sich was änderte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Weg von der Ablasskritik bis zur Kirchenspaltung.",
+        "hints": [
+          "Was beanstandete Luther 1517?",
+          "Welche Rolle spielten Druck und Fürsten?"
+        ],
+        "model": "Luther kritisierte den Eindruck, man könne sich Gottes Gnade kaufen. Gedruckte Schriften verbreiteten die Kritik. Nach dem Ausschluss aus der Kirche schützten ihn Fürsten. In ihren Gebieten entstanden evangelische Kirchen.",
+        "criteria": [
+          "Anlass beschrieben",
+          "Verbreitung erklärt",
+          "Spaltung nachvollzogen"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Zeitstrahl trägt die Überschrift „Ab 1555 freie Wahl und dauerhafter Frieden“. Korrigiere sie mit einer Folge für Familien.",
+        "hints": [
+          "Wer wählte tatsächlich?",
+          "Was geschah zwischen 1618 und 1648?"
+        ],
+        "model": "1555 entschieden vielfach die Fürsten über das Bekenntnis. Im Dreißigjährigen Krieg stritten Mächte auch um politischen Einfluss. Plünderungen nahmen Familien die Ernte. Erst 1648 endete dieser Krieg im Reich.",
+        "criteria": [
+          "Grenze der Wahlfreiheit",
+          "Macht und Religion unterschieden",
+          "Wirtschaftliche Kriegsfolge"
+        ]
+      }
+    },
+    "figures": [
+      "reformation"
+    ]
+  }
+]

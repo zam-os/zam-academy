@@ -1,0 +1,63 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/gpg/mittlere-reife-klasse",
+  "checked": "2026-12-05",
+  "curriculum_sha256": "90b2c9180ea246dd23c35367fb81af99fe51c81a4bcb73891942d03f7ddea23c",
+  "snapshot": "tests/fixtures/gpg-m10-lb1.html",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Lebensraum Erde",
+      "hours": null
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "analysieren selbständig ausgehend von einer aktuellen Fragestellung ein Land oder einen Raum, erstellen ein (Länder-)Portrait und setzen sich zusätzlich mit einem Kernproblem des Globalen Wandels auseinander.",
+      "lessons": [
+        "geo-m10-indien-karte",
+        "geo-m10-quellen-pruefen",
+        "geo-m10-stadtwachstum",
+        "geo-m10-laenderportraet"
+      ],
+      "status": "supported",
+      "evidence": "A worked Delhi case and independent portrait brief prepare research and presentation. Learners find current sources and present their own portrait outside the guided app."
+    },
+    {
+      "lb": 1,
+      "competence": "untersuchen mit einem systemischen Ansatz ein Kernproblem des Globalen Wandels (z. B. Umweltproblematik aufgrund der wachsenden Gesellschaft) und stellen dieses dar, um so kritisch die Komplexität der Mensch-Umwelt-Beziehung zu diskutieren.",
+      "lessons": [
+        "geo-m10-hitzerisiko",
+        "geo-m10-wirkungsnetz",
+        "geo-m10-hitzeschutz",
+        "geo-m10-laenderportraet"
+      ],
+      "status": "supported",
+      "evidence": "The diagrams, lab and writing rubric practise exposure, vulnerability, causal links and feedback. The classroom discussion is an external activity."
+    }
+  ],
+  "content": [
+    {
+      "lb": 1,
+      "text": "Portrait eines Landes bzw. Raums unter ausgewählter Fragestellung (z. B. China, Russland, USA, Indien)",
+      "lessons": [
+        "geo-m10-indien-karte",
+        "geo-m10-quellen-pruefen",
+        "geo-m10-stadtwachstum",
+        "geo-m10-laenderportraet"
+      ]
+    },
+    {
+      "lb": 1,
+      "text": "Kernprobleme des Globalen Wandels (z. B. umweltbedingte Gefährdungen, Bevölkerungsentwicklung)",
+      "lessons": [
+        "geo-m10-stadtwachstum",
+        "geo-m10-hitzerisiko",
+        "geo-m10-wirkungsnetz",
+        "geo-m10-hitzeschutz",
+        "geo-m10-laenderportraet"
+      ]
+    }
+  ],
+  "snapshot_sha256": "cacecf2d64602aacc95dd147cd2f839ea82c6c8bcbe78ef8d5974d3881d0bf1b"
+}

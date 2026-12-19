@@ -1,0 +1,297 @@
+[
+  {
+    "id": "japan-risiko",
+    "lb": 7,
+    "title": "Japans Erdbeben- und Tsunamirisiko",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "An einer Subduktionszone taucht eine Platte unter eine andere. Verhaken sich Platten an der Kontaktfläche, kann Spannung aufgebaut werden. Ruckartige Bewegung setzt seismische Energie frei. Wird dabei der Meeresboden großräumig vertikal verschoben, kann ein Tsunami entstehen. Änderungen des Vulkanismus hängen mit Prozessen oberhalb absinkender Platten zusammen und können andere Gefahren auslösen.",
+      "Beim Tōhoku-Erdbeben vom 11. März 2011 verursachte eine große Verschiebung an der Subduktionszone vor Japan einen Tsunami. Küstenform, Wassertiefe und Geländehöhe beeinflussten die Überflutung. Die Magnitude beschreibt die Größe des Bebens. Lokale Erschütterungsintensität und Tsunamihöhe können je nach Standort stark variieren."
+    ],
+    "workedExample": "Bauvorschriften können Erschütterungsschäden verringern. Gefahrenkarten, Warnketten und Evakuierungsrouten senken Risiken für Menschen an der Küste. Kurze Zeitfenster nahe am Entstehungsgebiet und extreme Wellen begrenzen die Wirkung einzelner Schutzmaßnahmen.",
+    "takeaway": "Gefahr, Exposition und Vulnerabilität erklären gemeinsam, warum dasselbe Ereignis an verschiedenen Orten unterschiedlich große Schäden verursacht.",
+    "sourceIds": [
+      "usgs",
+      "ptws",
+      "plates"
+    ],
+    "quiz": {
+      "question": "Warum kann ein starkes Seebeben einen Tsunami auslösen?",
+      "answer": "Es kann den Meeresboden rasch vertikal versetzen und die Wassersäule bewegen.",
+      "wrong": [
+        "Es verstärkt automatisch die Windgeschwindigkeit über dem Meer.",
+        "Es lässt die Gezeiten durch geänderte Mondanziehung steigen."
+      ],
+      "explanation": "Für die typische Entstehung ist eine großräumige Verdrängung von Wasser entscheidend."
+    },
+    "transferCheck": {
+      "question": "Zwei Orte erleben ähnlich starke Erschütterung. Warum sind verschiedene Schäden plausibel?",
+      "answer": "Bauweise, Nutzung und Bodenbeschaffenheit können sich unterscheiden.",
+      "wrong": [
+        "Weil die Magnitude direkt angibt, wie stark der Untergrund an jedem Ort erschüttert wird.",
+        "Weil Vulnerabilität nur von der Einwohnerzahl abhängt."
+      ],
+      "explanation": "Der Schaden wird nicht nur von der Stärke der Erschütterung bestimmt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Gefahr",
+        "Exposition",
+        "Vulnerabilität"
+      ],
+      "entries": [
+        {
+          "text": "Eine Tsunamiwelle kann eine niedrig gelegene Küstenfläche überfluten.",
+          "target": 0,
+          "feedback": "Das beschreibt das gefährliche Naturereignis."
+        },
+        {
+          "text": "Ein Wohngebiet liegt in der möglichen Überflutungsfläche.",
+          "target": 1,
+          "feedback": "Dort befinden sich potenziell betroffene Werte und Personen."
+        },
+        {
+          "text": "Wenige erreichbare Ausweichwege erschweren Evakuierung.",
+          "target": 2,
+          "feedback": "Die Bewältigungskapazität ist gering."
+        }
+      ],
+      "conclusion": "Gefahr, Exposition und Vulnerabilität erklären gemeinsam, warum dasselbe Ereignis an verschiedenen Orten unterschiedlich große Schäden verursacht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre vom Spannungsaufbau bis zur Küstenüberflutung, wie ein Subduktionsbeben einen Tsunami auslösen kann.",
+        "hints": [
+          "Beziehe die Plattengrenze ein.",
+          "Was setzt das Wasser in Bewegung?"
+        ],
+        "model": "Verhakte Platten bauen Spannung auf. Beim Abrutschen kann sich der Meeresboden vertikal verschieben und die Wassersäule anregen. Die Welle verändert sich im flachen Küstenwasser und kann Land überfluten.",
+        "criteria": [
+          "Spannungsaufbau",
+          "Seebodenversatz",
+          "Überflutung"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Küstenort hat hohe Schutzmauern. Entwickle eine zusätzliche Maßnahme und begründe sie für ein Ereignis größer als das Bemessungsszenario.",
+        "hints": [
+          "Berücksichtige die Zeit bis zur Welle.",
+          "Wähle erreichbare Ziele."
+        ],
+        "model": "Beschilderte, geübte Wege auf höheres Gelände oder erreichbare vertikale Evakuierung schützen auch, wenn die Mauer überströmt wird. Warnungen sollten ohne Smartphone erreichbar sein. Bei sehr kurzer Vorwarnung sind Übungen vorab wichtig.",
+        "criteria": [
+          "Überströmung berücksichtigt",
+          "zusätzliche Maßnahme",
+          "Zeitgrenze beachtet"
+        ]
+      }
+    },
+    "diagram": [
+      "Subduktion",
+      "Seebodenversatz",
+      "Überflutung"
+    ],
+    "lab": "kuestenrisiko"
+  },
+  {
+    "id": "risikoforschung",
+    "lb": 7,
+    "title": "Naturgefahren untersuchen und kommunizieren",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Risikoforschung kombiniert Beobachtungs- und Modellierungsdaten, um plausible Ereignisse und betroffene Räume abzuschätzen. Seismische Netze messen Wellen, GPS erfasst Krustenbewegungen, und Überflutungsmodelle nutzen Höhen- und Wassertiefendaten. Eine Frühwarnung nach Bebensbeginn kann Signale schneller übertragen als starke Bodenbewegungen eintreffen. Der genaue Zeitpunkt eines künftigen Bebens bleibt unbekannt.",
+      "Bei Vulkanen helfen unter anderem Bodenhebung, Gasemissionen und Erdbebenschwärme, Veränderungen im System zu erkennen. Einzelne Signale können auch ausbleiben oder ohne Ausbruch vorkommen. Gefahrenkarten dokumentieren Wahrscheinlichkeiten, Szenarien und Annahmen. Die Öffentlichkeit braucht eine klare Handlungsanweisung und verständliche Unsicherheiten."
+    ],
+    "workedExample": "Aus einem Tsunamiszenario erstellt eine Gemeinde eine Karte mit Überflutungsfläche, Sammelplätzen und Gehzeiten. Zusätzlich prüft sie bei einer Übung, ob alle Gruppen die Ziele erreichen können. Sie kombiniert dabei Modellergebnis und empirische Daten.",
+    "takeaway": "Szenarien und Frühwarnung unterstützen Entscheidungen auf verschiedene Weise. Beide brauchen verständliche Annahmen und überprüfbare Wege zum Handeln.",
+    "sourceIds": [
+      "usgs",
+      "plates"
+    ],
+    "quiz": {
+      "question": "Wann kann eine Erdbebenfrühwarnung ausgelöst werden?",
+      "answer": "Nach dem Beginn, wenn erste registrierte Wellen detektiert sind.",
+      "wrong": [
+        "Erst Monate vor dem Beben durch sichere Vorhersage.",
+        "Nur nachdem alle Erschütterungen vorüber sind."
+      ],
+      "explanation": "Schnelle Messung und Übertragung können Zeit vor starken Wellen gewinnen."
+    },
+    "transferCheck": {
+      "question": "Was macht eine Gefahrenkarte für unterschiedliche Nutzergruppen geeigneter?",
+      "answer": "Legende, Szenarioannahmen und erreichbare Evakuierungsziele sind angegeben.",
+      "wrong": [
+        "Die Karte zeigt nur eine einzige Farbe für alle Gebiete.",
+        "Kartenstand und verwendete Höhenwerte werden verborgen."
+      ],
+      "explanation": "Transparente Angaben helfen, Wirkung und Grenzen einzuordnen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Beobachtung",
+        "Szenario",
+        "Kommunikation"
+      ],
+      "entries": [
+        {
+          "text": "GPS misst über längere Zeit Krustenbewegungen.",
+          "target": 0,
+          "feedback": "Das sind Beobachtungsdaten."
+        },
+        {
+          "text": "Ein Modell berechnet Überschwemmung für einen bestimmten Seebodenversatz.",
+          "target": 1,
+          "feedback": "Es hängt vom angenommenen Ereignis ab."
+        },
+        {
+          "text": "Die Karte nennt barrierearme Wege und Sammelorte.",
+          "target": 2,
+          "feedback": "Sie übersetzt Wissen in Handlungsmöglichkeiten."
+        }
+      ],
+      "conclusion": "Szenarien und Frühwarnung unterstützen Entscheidungen auf verschiedene Weise. Beide brauchen verständliche Annahmen und überprüfbare Wege zum Handeln."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Langzeit-Gefahrenkarte und Frühwarnung für eine Küstenstadt.",
+        "hints": [
+          "Wann ist welches Instrument nützlich?",
+          "Was gilt für beide bei einem sehr großen Ereignis?"
+        ],
+        "model": "Die Karte hilft vorab bei Raumplanung und Übungen. Die Warnung aktiviert bei einem beobachteten Ereignis konkrete Schritte. Die Karte hat eine Szenariogrenze und die Warnung kann zu spät kommen.",
+        "criteria": [
+          "Planung",
+          "Ereigniswarnung",
+          "Grenzen"
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere in der verlinkten USGS-Fachquelle ein dokumentiertes Beben und entwirf eine kurze digitale Karte mit Aussage zu Forschung und Folgen.",
+        "hints": [
+          "Wähle Datenstand und Unsicherheit.",
+          "Trenne Messung und räumliche Folgen."
+        ],
+        "model": "Meine Karte gibt Epizentrum, Datum und Magnitude aus dem USGS-Datensatz an. Einen modellierten Überflutungsbereich zeichne ich anders und kennzeichne Szenario und Quelle. Für mögliche Schäden brauche ich zusätzlich Gebäude- und Bevölkerungsdaten.",
+        "criteria": [
+          "Quelle und Datenstand",
+          "Messung und Modell unterschieden",
+          "Mensch-Umwelt-Folge abgeleitet"
+        ]
+      }
+    },
+    "diagram": [
+      "Beobachtung",
+      "Gefahrenkarte",
+      "Entscheidung"
+    ]
+  },
+  {
+    "id": "wirbelsturm",
+    "lb": 7,
+    "title": "Tropische Wirbelstürme und Fernerkundung",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Tropische Wirbelstürme beziehen Energie aus warmem Meer und Kondensation. Feuchte Luft, geringe vertikale Windscherung und ausreichend Corioliskraft begünstigen ihre Entwicklung. Nahe am Äquator fehlt dafür meist genügend Corioliskraft. Bei Landfall oder über kühlem Wasser kann die Energiezufuhr abnehmen.",
+      "Sichtbare und infrarote Satellitenkanäle zeigen Wolkenmuster, Wolkenoberflächentemperatur und zeitliche Entwicklung. Daraus werden unter anderem Lage und Intensitätsindikatoren abgeleitet. Zum Abschätzen der Auswirkungen braucht es zusätzlich Winddaten, Niederschlagsprognosen, Küstenrelief und Angaben zur Exposition. Ein Track-Kegel zeigt den möglichen Bereich für die Bahn des Zentrums nach definiertem Verfahren."
+    ],
+    "workedExample": "Bei Hurrikan Katrina 2005 in den USA waren Sturmflut, Schutzbauwerksversagen und niedrig liegende Stadtteile entscheidend für Schäden in New Orleans. Für eine Gefahrenabschätzung ist daher auch die Lage außerhalb des vorhergesagten Zentrums wichtig.",
+    "takeaway": "Die Zugbahnprognose beschreibt Unsicherheit über das Zentrum. Sturmflut, Wind und Regen reichen räumlich darüber hinaus.",
+    "sourceIds": [
+      "noaa",
+      "nasa"
+    ],
+    "quiz": {
+      "question": "Warum behindert starke vertikale Windscherung oft die Entwicklung eines tropischen Wirbelsturms?",
+      "answer": "Sie kann die vertikale Anordnung des Gewitterkerns stören.",
+      "wrong": [
+        "Sie sorgt immer für mehr warmes Oberflächenwasser.",
+        "Sie verstärkt zwingend den Zustrom in das Auge."
+      ],
+      "explanation": "Unterschiedliche Winde mit der Höhe können die Organisation des Systems schwächen."
+    },
+    "transferCheck": {
+      "question": "Eine Küstensiedlung liegt knapp außerhalb des Track-Kegels. Was folgt daraus?",
+      "answer": "Sie kann weiterhin von Sturmflut, Wind oder Regen getroffen werden.",
+      "wrong": [
+        "Die Siedlung liegt sicher außerhalb jedes Schadensbereichs.",
+        "Ausschließlich Regenhochwasser ist dort noch möglich."
+      ],
+      "explanation": "Der Kegel beschreibt eine Wahrscheinlichkeitsaussage zur Zentrumslage."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Voraussetzung",
+        "Fernerkundung",
+        "Auswirkung"
+      ],
+      "entries": [
+        {
+          "text": "Warmes Meer mit feuchter Luft und geringer Windscherung",
+          "target": 0,
+          "feedback": "Diese Kombination kann organisierten Aufstieg fördern."
+        },
+        {
+          "text": "Zeitreihe von Infrarotaufnahmen über dem Ozean",
+          "target": 1,
+          "feedback": "Damit lässt sich die Wolkenstruktur auch nachts verfolgen."
+        },
+        {
+          "text": "Sturmflut überflutet tiefliegende Stadtteile.",
+          "target": 2,
+          "feedback": "Exposition und Küstenform prägen das Schadenspotenzial."
+        }
+      ],
+      "conclusion": "Die Zugbahnprognose beschreibt Unsicherheit über das Zentrum. Sturmflut, Wind und Regen reichen räumlich darüber hinaus."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre einer Küstengemeinde anhand des Track-Kegels, warum auch seitlich der erwarteten Bahn Vorsorge wichtig ist.",
+        "hints": [
+          "Was liegt im Kegel?",
+          "Vergleiche Lage und Wirkungsfläche."
+        ],
+        "model": "Der Kegel betrifft die mögliche Bahn des Zentrums. Wind, Sturmflut und Niederschlag reichen seitlich hinaus. Vorsorge sollte eine Gefahrenkarte und aktuelle Warnungen für den eigenen Ort berücksichtigen.",
+        "criteria": [
+          "Zentrumsbahn",
+          "seitliche Wirkung",
+          "zusätzliche Information"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche zwei Orte mit ähnlicher Windprognose: einen flachen Mündungsort und eine höher gelegene Gemeinde. Beurteile die Grenzen eines Satellitenbilds für deine Prognose.",
+        "hints": [
+          "Unterscheide Wind und Wassergefahr.",
+          "Welche Daten ergänzen die Bildserie?"
+        ],
+        "model": "Der Mündungsort kann trotz ähnlichem Wind stärker durch Sturmflut, Rückstau und tiefe Lage bedroht sein. Eine Bildserie hilft bei Wolkenstruktur und Bahn. Für das lokale Schadenspotenzial ergänze ich Höhenmodell, Wasserstandsprognose und Angaben zu Gebäuden und Evakuierungswegen.",
+        "criteria": [
+          "Raumvergleich",
+          "Bildgrundlage begrenzt",
+          "Zusatzdaten genannt"
+        ]
+      }
+    },
+    "diagram": [
+      "Wärme und Feuchte",
+      "Zugbahn",
+      "Auswirkungen"
+    ],
+    "lab": "sturmrisiko"
+  }
+]

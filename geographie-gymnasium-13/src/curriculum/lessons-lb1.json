@@ -1,0 +1,496 @@
+[
+  {
+    "id": "karten",
+    "lb": 1,
+    "title": "Karten und Satellitenbilder auswerten",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine physische Karte zeigt zum Beispiel Relief und Gewässer. Eine thematische Karte stellt eine ausgewählte Größe dar. Prüfe bei beiden Ausschnitt, Maßstab, Aufnahmezeit und Legende. Eine Farbfläche kann eine Klasse pro Bezugsfläche darstellen. Absolute Werte lassen sich zwischen unterschiedlich großen Gebieten nur eingeschränkt vergleichen.",
+      "Ein Satellitenbild zeichnet Strahlung in bestimmten Spektralbereichen auf. In einem Falschfarbenbild können Pflanzen rot erscheinen. Vergleiche nach Möglichkeit dieselbe Jahreszeit und Bildauflösung. Schatten, Wolken und feuchte Oberflächen können ähnlich aussehen wie die gesuchte Veränderung."
+    ],
+    "workedExample": "Im BayernAtlas markierst du eine Flussaue auf der Reliefkarte und prüfst im Luftbild, ob dort Siedlungen liegen. Die Reliefkarte erklärt die tiefe Lage. Aus der Bildfarbe allein lässt sich kein zurückliegendes Hochwasser ableiten.",
+    "takeaway": "Trenne in der Materialanalyse Lagebeschreibung, Beobachtung und Erklärung.",
+    "sourceIds": [
+      "bayern",
+      "nasa"
+    ],
+    "quiz": {
+      "question": "Warum brauchst du bei einem Falschfarbenbild die Kanalzuordnung?",
+      "answer": "Sie zeigt, welche Strahlung als welcher Farbton erscheint.",
+      "wrong": [
+        "Sie bestimmt den Maßstab der Aufnahme.",
+        "Sie gibt die Höhe der Pflanzen an."
+      ],
+      "explanation": "Der Sensor misst Spektralbereiche, denen zur Ansicht Farben zugewiesen werden."
+    },
+    "transferCheck": {
+      "question": "Ist mehr rote Vegetationsfläche im Falschfarbenbild im Juli als im Januar ein Beleg für neue Parks?",
+      "answer": "Nein, der Blattaustrieb kann das Signal verändern.",
+      "wrong": [
+        "Ja, Rot bildet ausschließlich neu gepflanzte Bäume ab.",
+        "Ja, wenn beide Aufnahmen denselben Ausschnitt zeigen."
+      ],
+      "explanation": "Vergleiche gleichartige Sommertage und prüfe zusätzlich einen Flächennutzungsplan."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Beobachtung",
+        "Deutung",
+        "Überprüfung"
+      ],
+      "entries": [
+        {
+          "text": "Der dunkle Streifen folgt dem Fluss.",
+          "target": 0,
+          "feedback": "Das beschreibt das sichtbare Muster."
+        },
+        {
+          "text": "Die Fläche könnte überflutet sein.",
+          "target": 1,
+          "feedback": "Das ist eine mögliche Ursache."
+        },
+        {
+          "text": "Vergleiche das Bild mit einem Pegel und einer früheren Aufnahme.",
+          "target": 2,
+          "feedback": "Zusätzliche Daten machen die Deutung prüfbar."
+        }
+      ],
+      "conclusion": "Trenne in der Materialanalyse Lagebeschreibung, Beobachtung und Erklärung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe eine dunkle Fläche neben einem Fluss und formuliere eine prüfbare Deutung.",
+        "hints": [
+          "Wo liegt sie?",
+          "Welche zweite Quelle hilft?"
+        ],
+        "model": "Die dunkle Fläche liegt im flachen Tal neben dem Fluss. Sie könnte Wasser sein. Ich vergleiche Aufnahmezeit und Pegelstand und suche nach Wolkenschatten.",
+        "criteria": [
+          "Lage beschrieben",
+          "Deutung als Vermutung formuliert",
+          "Zweite Quelle genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Die rote Fläche ist in zwei Jahren gewachsen, also wurde dort aufgeforstet.“ Das erste Bild stammt aus dem Winter, das zweite aus dem Sommer.",
+        "hints": [
+          "Vergleiche die Aufnahmezeiten.",
+          "Prüfe eine andere Ursache."
+        ],
+        "model": "Der Vergleich kann einen jahreszeitlichen Unterschied in der Vegetation abbilden. Für eine belastbare Aussage wären Bilder derselben Jahreszeit mit ähnlicher Auflösung und ein Nachweis der Nutzungsänderung nötig.",
+        "criteria": [
+          "Saisoneffekt erkannt",
+          "Bedingung für Bildvergleich formuliert",
+          "Unabhängigen Beleg vorgeschlagen"
+        ]
+      }
+    },
+    "diagram": [
+      "Karte lesen",
+      "Merkmal vergleichen",
+      "Deutung prüfen"
+    ],
+    "review": "Wiederholung aus Geographie 12 · Methoden der Oberstufe",
+    "lab": "kartenebenen"
+  },
+  {
+    "id": "klimadiagramm",
+    "lb": 1,
+    "title": "Klimadiagramme und Daten vergleichen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein Klimadiagramm zeigt den typischen Jahresgang von Temperatur und Niederschlag für eine Station und Bezugsperiode. Die Jahresamplitude ist der Abstand zwischen dem wärmsten und kältesten Monatsmittel. Die Niederschlagssumme addiert alle Monatswerte. Lage, Höhenlage und Entfernung zum Meer helfen bei der Deutung.",
+      "Bei einem Walter-Lieth-Diagramm stehen sich 1 °C und 2 mm auf den verknüpften Skalen gegenüber. Für den grafischen Vergleich gilt dann P < 2 · T als Trockenheitskriterium. Bei getrennter Skalierung prüfst du die Zahlen direkt. Die heißen trockenen Sommer und feuchten milden Winter der Übungsstation passen zu einem mediterranen Klima. Im Sommer hemmt oft absinkende Luft die Wolkenbildung, im Winter bringen Tiefs Regen."
+    ],
+    "workedExample": "Eine Übungsstation hat Monatsmittel zwischen 4 °C und 24 °C. Die Jahresamplitude beträgt 20 K. Im Juli fallen bei 24 °C nur 20 mm. Nach dem Walter-Lieth-Kriterium ist dieser Monat arid, denn 20 mm liegen unter 48 mm.",
+    "takeaway": "Gleiche Jahressummen können eine sehr unterschiedliche Verteilung von Trocken- und Regenzeiten verbergen.",
+    "sourceIds": [
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Wie bestimmst du die Temperaturamplitude im Jahresgang?",
+      "answer": "Wärmstes minus kältestes Monatsmittel.",
+      "wrong": [
+        "Höchste minus niedrigste Tagesmessung.",
+        "Summe der zwölf Monatsmittel geteilt durch zwölf."
+      ],
+      "explanation": "Die Amplitude beschreibt die Spannweite der Monatsmittel."
+    },
+    "transferCheck": {
+      "question": "Warum kann bei gleicher Jahressumme der Bewässerungsbedarf am Mittelmeer höher sein als an einem sommerfeuchten Standort?",
+      "answer": "Trockenzeit und hoher sommerlicher Wasserbedarf fallen zusammen.",
+      "wrong": [
+        "Regen im Winter verdunstet vollständig vor dem Frühjahr.",
+        "Eine gleiche Jahressumme führt auch zu gleichen monatlichen Bodenwasservorräten."
+      ],
+      "explanation": "Speicherung und Verteilung im Jahresverlauf entscheiden über die Verfügbarkeit während der Wachstumszeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Temperatur",
+        "Niederschlag",
+        "Vergleichsgrundlage"
+      ],
+      "entries": [
+        {
+          "text": "Spanne zwischen den wärmsten und kältesten Monatsmitteln",
+          "target": 0,
+          "feedback": "Die Spanne gibt die Jahresamplitude."
+        },
+        {
+          "text": "Summe der zwölf Monatssummen",
+          "target": 1,
+          "feedback": "Sie beschreibt den Jahresniederschlag."
+        },
+        {
+          "text": "Bezugsperiode und Höhenlage",
+          "target": 2,
+          "feedback": "Beide erklären Unterschiede zwischen Stationen mit."
+        }
+      ],
+      "conclusion": "Gleiche Jahressummen können eine sehr unterschiedliche Verteilung von Trocken- und Regenzeiten verbergen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe einen Juli mit 22 °C und 18 mm und begründe, ob er nach Walter-Lieth arid ist.",
+        "hints": [
+          "Verdopple die Temperaturzahl.",
+          "Vergleiche mit dem Niederschlagswert."
+        ],
+        "model": "Die Schwelle liegt bei 44 mm. 18 mm unterschreiten sie. Der Monat ist im Diagramm arid.",
+        "criteria": [
+          "Schwelle 44 mm",
+          "18 mm verglichen",
+          "arid richtig benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere für zwei Stationen mit gleicher Jahressumme je einen Niederschlagsjahresgang. Station A hat trockene Sommer, B ein Sommermaximum. Leite eine Folge für die Nutzung ab.",
+        "hints": [
+          "Nutze dieselbe Achsenskalierung.",
+          "Beziehe dich auf die Wachstumszeit."
+        ],
+        "model": "Bei A liegen die hohen Balken im Winter und die niedrigen im Sommer. Bei B liegen sie im Sommer. A braucht bei sommerlicher Anbauzeit eher Speicher oder Bewässerung. Wie viel Wasser nötig ist, hängt auch von Pflanze und Boden ab.",
+        "criteria": [
+          "Jahresgänge sinnvoll unterschieden",
+          "gleiche Skala verwendet",
+          "Nutzungsfolge begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Monatswerte",
+      "Jahresgang",
+      "Regionale Erklärung"
+    ],
+    "lab": "klimavergleich",
+    "review": "Wiederholung aus Geographie 12 · Methoden der Oberstufe"
+  },
+  {
+    "id": "methoden",
+    "lb": 1,
+    "title": "Wirkungsgefüge, Recherche und Exkursion",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein Wirkungsgefüge verbindet Faktoren mit beschrifteten Pfeilen. Ein Plus zeigt eine gleichgerichtete Beziehung, ein Minus eine gegenläufige. Kennzeichne den Geltungsbereich einer Beziehung und prüfe, ob eine dritte Größe das Muster beeinflusst. Zwei sich gemeinsam ändernde Größen belegen für sich noch keine Ursache.",
+      "Entwickle aus der Fragestellung eine überprüfbare Erwartung. Vergleiche Karte, Messreihe und Fachquelle nach Fragestellung, Aktualität und Maßstab. Plane für eine Exkursion vorab eine Route, vergleichbare Messorte und ein Protokoll. Im Gelände dokumentierst du Zeitpunkt, Standort und Bedingungen. Recherchiere eine aktuelle Hitzekarte deiner Stadt. Präsentiere zwei Minuten lang eine Karte mit Messpunkten, ein Diagramm mit Einheiten und eine Grenze deiner Aussage. Plane im Kurs mindestens einen Exkursionstag in Klasse 12 oder 13, im erhöhten Niveau mindestens zwei."
+    ],
+    "workedExample": "Für die Frage nach Hitze in der Stadt vergleichst du einen schattigen Park mit einem versiegelten Platz. Miss möglichst gleichzeitig mit derselben Methode. Zeige die Unterschiede zusammen mit einer Karte und beschrifte mögliche Einflussfaktoren wie Wind und Verschattung.",
+    "takeaway": "Ein gutes Modell zeigt seine Annahmen und lässt sich an unabhängigen Beobachtungen prüfen.",
+    "sourceIds": [
+      "bayern",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Was bedeutet ein Minus am Wirkungspfeil von Bodenversiegelung zu Versickerung?",
+      "answer": "Mehr Versiegelung senkt unter gleichen Bedingungen die Versickerung.",
+      "wrong": [
+        "Die Versickerung nimmt im Zeitverlauf immer ab.",
+        "Beide Größen nehmen gleichzeitig ab."
+      ],
+      "explanation": "Das Vorzeichen beschreibt die Richtung einer angenommenen Wirkung."
+    },
+    "transferCheck": {
+      "question": "Im Park misst du morgens, am Marktplatz mittags. Was schwächt den Vergleich?",
+      "answer": "Standort und Tageszeit ändern sich gemeinsam.",
+      "wrong": [
+        "Die Messorte liegen in derselben Stadt.",
+        "Die Temperatur wird in Grad Celsius gemessen."
+      ],
+      "explanation": "Gleichzeitige Messungen an mehreren Tagen trennen den Ortseffekt besser vom Tagesgang."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Hypothese",
+        "Messplan",
+        "Darstellung"
+      ],
+      "entries": [
+        {
+          "text": "An beschatteten Standorten ist es mittags im Mittel kühler.",
+          "target": 0,
+          "feedback": "Das ist eine überprüfbare Erwartung."
+        },
+        {
+          "text": "An drei Standortpaaren um dieselbe Uhrzeit messen.",
+          "target": 1,
+          "feedback": "Der Plan sorgt für vergleichbare Beobachtungen."
+        },
+        {
+          "text": "Karte und Temperaturdiagramm mit Datum präsentieren.",
+          "target": 2,
+          "feedback": "Beide zeigen verschiedene Seiten des Befunds."
+        }
+      ],
+      "conclusion": "Ein gutes Modell zeigt seine Annahmen und lässt sich an unabhängigen Beobachtungen prüfen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen Ortsvergleich zur Frage, ob Verschattung die gemessene Temperatur beeinflusst.",
+        "hints": [
+          "Wähle Standortpaare.",
+          "Welche Bedingungen sollen gleich sein?"
+        ],
+        "model": "Ich vergleiche beschattete und sonnige Plätze mit ähnlichem Belag und messe gleichzeitig in gleicher Höhe. Ich schreibe Datum, Wind und Standort auf.",
+        "criteria": [
+          "Vergleich geplant",
+          "Messbedingungen kontrolliert",
+          "Protokoll vorgesehen"
+        ]
+      },
+      "2": {
+        "prompt": "Erstelle eine Skizze zum Zusammenhang zwischen Versiegelung und sommerlicher Hitze. Nenne eine alternative Erklärung und eine Möglichkeit, sie zu prüfen.",
+        "hints": [
+          "Beschrifte Wirkungsrichtungen.",
+          "Überlege, wie Schatten variiert."
+        ],
+        "model": "Mehr Versiegelung kann die Versickerung und das pflanzenverfügbare Wasser senken. Geringere Verdunstung kann die Erwärmung erhöhen. Geringere Verschattung könnte den Unterschied ebenfalls erklären. Ich vergleiche deshalb ähnlich exponierte Flächen.",
+        "criteria": [
+          "Kette beschriftet",
+          "Alternative benannt",
+          "Prüfung beschrieben"
+        ]
+      }
+    },
+    "diagram": [
+      "Frage",
+      "Belege",
+      "Urteil"
+    ],
+    "review": "Wiederholung aus Geographie 12 · Methoden der Oberstufe"
+  },
+  {
+    "id": "daten",
+    "lb": 1,
+    "title": "Vom Stadtteil zum Gesamtwert",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Choroplethenkarte färbt Flächen nach Werteklassen. Für die Versorgung vergleichst du Anteile mit demselben Nennerbegriff. Für die Anzahl benötigter Anschlüsse brauchst du dagegen absolute Zahlen. Eine große Farbfläche kann dünn besiedelt sein.",
+      "Gewichte die Teilquoten mit den jeweiligen Bevölkerungsanteilen. Selbst ein richtig berechneter Gesamtwert verdeckt räumliche Unterschiede. Wenn du Klassengrenzen verschiebst, kann ein kleiner Abstand als auffälliger Farbwechsel erscheinen."
+    ],
+    "workedExample": "Im Zentrum sind 90 von 100 Menschen angeschlossen, am Rand 30 von 50. Zusammen sind es 120 von 150, also 80 %. Das einfache Mittel der Quoten von 90 % und 60 % ergäbe nur 75 %.",
+    "takeaway": "Prüfe Nenner und Raumzuschnitt, bevor du aus einer Karte ein Urteil ableitest.",
+    "sourceIds": [
+      "atlas",
+      "de"
+    ],
+    "quiz": {
+      "question": "Wann darfst du zwei Zugangsquoten ohne Gewichtung mitteln, um die Gesamtquote zu erhalten?",
+      "answer": "Bei gleich großen Bezugsgruppen.",
+      "wrong": [
+        "Bei gleich großen Gebietsflächen.",
+        "Bei derselben Kartenfarbe."
+      ],
+      "explanation": "Bei gleicher Gruppengröße trägt jede Teilquote gleich viel zum Ergebnis bei."
+    },
+    "transferCheck": {
+      "question": "Die Gesamtquote steigt bei unveränderten Teilquoten. Wie ist das möglich?",
+      "answer": "Der besser versorgte Teilraum gewinnt Bevölkerungsanteile.",
+      "wrong": [
+        "Die Flächendarstellung wechselt von absoluten Zahlen zu Quoten.",
+        "Der schlechter versorgte Teilraum wächst relativ stärker."
+      ],
+      "explanation": "Das Gewicht der höheren Quote steigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Versorgungskarte prüfen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Bestand",
+        "Anteil",
+        "Darstellung"
+      ],
+      "entries": [
+        {
+          "text": "Im Westen fehlen 35 Anschlüsse.",
+          "target": 0,
+          "feedback": "Gezählt werden fehlende Anschlüsse."
+        },
+        {
+          "text": "Jeder fünfte Haushalt ist unversorgt.",
+          "target": 1,
+          "feedback": "Die Bezugsgruppe sind alle Haushalte."
+        },
+        {
+          "text": "Ab 80 % färbt die Karte einen Kreis grün.",
+          "target": 2,
+          "feedback": "Das ist eine Klassengrenze."
+        }
+      ],
+      "conclusion": "Prüfe Nenner und Raumzuschnitt, bevor du aus einer Karte ein Urteil ableitest."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne für das Beispiel drei Balken auf derselben Prozentskala. Begründe die Höhe des Gesamtbalkens.",
+        "hints": [
+          "Beginne bei null.",
+          "Addiere Personen vor der Division."
+        ],
+        "model": "Zentrum 90 %, Rand 60 %, Gesamt 80 %. Das Zentrum hat doppelt so viele Menschen und damit das doppelte Gewicht.",
+        "criteria": [
+          "Skala beschriftet",
+          "Quoten korrekt",
+          "Gewichtung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Förderprogramm erreicht nur Kreise unter 75 % Gesamtversorgung. Beurteile es mit dem Beispiel und schlage eine Ergänzung vor.",
+        "hints": [
+          "Wer bleibt außen vor?",
+          "Prüfe die kleinere Einheit."
+        ],
+        "model": "Der Kreis erhält mit 80 % nichts, obwohl am Rand nur 60 % versorgt sind. Ich würde unterversorgte Teilräume zusätzlich prüfen und die Zahl der fehlenden Anschlüsse berücksichtigen.",
+        "criteria": [
+          "Grenze angewandt",
+          "Benachteiligung gezeigt",
+          "Kriterium ergänzt"
+        ]
+      }
+    },
+    "diagram": [
+      "Grundgesamtheit",
+      "Teilquoten",
+      "Gewichtung"
+    ],
+    "lab": "mittelwert"
+  },
+  {
+    "id": "feldarbeit",
+    "lb": 1,
+    "title": "Vom Wetter zum Bodenprofil",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Isobaren verbinden Orte gleichen Luftdrucks. Wo sie bei gleicher Druckstufung eng liegen, ändert sich der Druck auf kurzer Strecke stark. Bei Durchzug einer Front kann Regen fallen. Eine Wetterkarte beschreibt die großräumige Lage, eine Bodenprobe einen Punkt.",
+      "Bei einer Parabraunerde wurde Ton aus dem Al-Horizont in den Bt-Horizont verlagert. Ein dichter Bt kann die Wasserbewegung bremsen. Prüfe die Hypothese mit vergleichbaren Profilen, gleicher Vorfeuchte und Wiederholungen. Suche dazu einen bodenkundlichen Fachartikel und notiere Methode, Jahr und Untersuchungsgebiet."
+    ],
+    "workedExample": "Zwei Modellflächen erhalten gleich viel Wasser. Nach zehn Minuten steht auf A noch Wasser, auf B keines. Markiere A und B in einem Geländeprofil. Prüfe außer dem Tongehalt auch, ob Maschinen den Oberboden von A verdichtet haben.",
+    "takeaway": "Verknüpfe Wetterlage, Gelände und Profil über eine prüfbare Vermutung.",
+    "sourceIds": [
+      "dwd",
+      "bayern"
+    ],
+    "quiz": {
+      "question": "Wofür steht der Bt-Horizont einer Parabraunerde?",
+      "answer": "Anreicherung von verlagertem Ton.",
+      "wrong": [
+        "Auswaschung von Ton aus dem Oberboden.",
+        "Unverändertes Ausgangsgestein."
+      ],
+      "explanation": "Feine Teilchen sammeln sich unterhalb des Verarmungshorizonts an."
+    },
+    "transferCheck": {
+      "question": "Belegt eine Kaltfront über einer Region Staunässe auf einem bestimmten Feld?",
+      "answer": "Nein, Niederschlag und örtliche Durchlässigkeit müssen geprüft werden.",
+      "wrong": [
+        "Ja, die Front zeigt die lokale Versickerungsrate.",
+        "Ja, wenn die Isobaren eng liegen."
+      ],
+      "explanation": "Großräumige Wetterdaten allein erklären die Wasserbewegung in einem Bodenprofil nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zwei Maßstäbe und ein Test",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Wetterkarte",
+        "Profil",
+        "Versuchsplan"
+      ],
+      "entries": [
+        {
+          "text": "Westlich der Inseln liegen Isobaren dicht zusammen.",
+          "target": 0,
+          "feedback": "Die Druckverteilung gilt für einen größeren Raum."
+        },
+        {
+          "text": "Unter dem helleren Horizont ist Ton angereichert.",
+          "target": 1,
+          "feedback": "Der Aufschluss zeigt eine vertikale Abfolge."
+        },
+        {
+          "text": "Gleiche Wassermengen auf gleich große Flächen geben.",
+          "target": 2,
+          "feedback": "So begrenzt du Störeinflüsse."
+        }
+      ],
+      "conclusion": "Verknüpfe Wetterlage, Gelände und Profil über eine prüfbare Vermutung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne aus beiden Abbildungen ein Kausalprofil für möglichen Regen nach Frontdurchgang.",
+        "hints": [
+          "Beginne bei der Lufthebung.",
+          "Markiere im Boden die mögliche Bremse."
+        ],
+        "model": "An der Front kann Luft aufsteigen und abkühlen. Regen erreicht den Ah-Horizont. Ich zeichne Pfeile durch Al und eine mögliche Stauzone über dichtem Bt ein.",
+        "criteria": [
+          "Atmosphäre verknüpft",
+          "Horizonte beschriftet",
+          "Unsicherheit markiert"
+        ]
+      },
+      "2": {
+        "prompt": "Plane zwei Geländetage zur Prüfung der Vermutung, Tongehalt erkläre den Unterschied zwischen A und B. Formuliere einen Gegenbefund.",
+        "hints": [
+          "Kartiere zuerst die Standorte.",
+          "Was müsste bei gleichem Tongehalt gelten?"
+        ],
+        "model": "Tag eins dient der Profilaufnahme und dem Abgleich mit der Fachliteratur. Am zweiten Tag wiederhole ich Infiltrationstests bei vergleichbarer Vorfeuchte. Unterschiede trotz gleicher Tonanteile sprechen gegen Ton als alleinige Erklärung.",
+        "criteria": [
+          "Zwei Tage geplant",
+          "Kontrolle eingebaut",
+          "Gegenbefund erklärt"
+        ]
+      }
+    },
+    "diagram": [
+      "Frontdurchgang",
+      "Wassereintrag",
+      "Profilreaktion"
+    ]
+  }
+]

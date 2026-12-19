@@ -1,10 +1,17 @@
-# Politics and Society 6 · Bavarian Mittelschule
+# Geschichte/Politik/Geographie 6 · Bavarian Mittelschule
 
-Seven German-language lessons for Grade 6, learning area 3 of Geschichte/Politik/Geographie (GPG). The path moves from life in castles and monasteries through medieval education, judicial powers and the three-estate model to work in town and countryside and freedoms under today's Basic Law.
+The German-language path for Grade 6 Regelklasse has 19 lessons, 19 atoms and 38 cards. The published app path, cell identifier, storage keys and LB 3 links still use `politik-mittelschule-6`.
 
-Every lesson has a labelled diagram, a three-option quick check, a classification workshop with feedback on individual choices, and writing tasks with model answers and criteria on two levels. The first writing level offers guiding questions. The second asks learners to apply what they know to a new case. The quick check, workshop and first writing self-assessment count towards local completion. A glossary keeps the core terms available for reference. The home illustration is an imagined scene generated with the built-in ImageGen tool. Its prompt is recorded in the [coverage notes](../docs/politik-mittelschule-6-coverage.md).
+| Learning area | Lessons | Topics |
+| --- | ---: | --- |
+| Lebensraum Erde | 4 | Europe including Türkiye, tourism, Central and South America, colonisation, natural hazards |
+| Zeit und Wandel | 5 | Medieval work and town life, knowledge exchange, ocean voyages, Reformation |
+| Politik und Gesellschaft | 7 | Castles, monasteries, education, power, estates, livelihoods and freedoms |
+| Lebenswelt | 3 | Choosing a home, municipal government and local participation |
 
-The app keeps progress and writing in the browser. The offline ZIP contains a single HTML app and launchers for Windows, macOS and Linux. Links to sources and the Academy open on a click.
+Every lesson includes an interactive inline SVG, a quick check, a six-part classification workshop with live feedback and two writing levels. A successful check, workshop and Level 1 self-assessment count towards completion. The [coverage matrix](coverage.json) marks three objectives as supported. Learners investigate a real town, conduct a voluntary family interview and try local participation outside the app. A fictional example is available for learners who prefer to keep family decisions private.
+
+Progress and drafts stay in the local browser profile. On a shared account use “Lokalen Fortschritt zurücksetzen” to delete both. The single-file build and ZIP work offline. Only deliberate clicks open source links. See the [coverage notes](../docs/politik-mittelschule-6-coverage.md) for curriculum, maps, illustration and card history.
 
 ## Develop and verify
 
@@ -19,5 +26,3 @@ ZAM_CORE=file:///absolute/path/to/zam-core/dist/index.js node scripts/validate-c
 ```
 
 Vite serves the package at `http://localhost:5261/politik-mittelschule-6/`. The ZIP is `release/ZAM-Academy-Politik-6-offline.zip`.
-
-The cell has seven atoms and 14 practice cards. Each card points to its lesson. The package starts at version 0.0 pending teacher review. See [coverage.json](coverage.json) for the official expectations and [the coverage notes](../docs/politik-mittelschule-6-coverage.md) for sources and the legacy inventory.

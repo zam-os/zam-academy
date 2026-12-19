@@ -1,0 +1,609 @@
+[
+  {
+    "id": "geo-m10-indien-karte",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Indien und Delhi auf der Karte",
+    "period": "Raum und Leitfrage",
+    "intro": "Wo liegt Delhi, und welcher Ausschnitt einer Karte hilft dir bei der Frage, wie die Stadt mit Hitze umgeht?",
+    "paragraphs": [
+      "Ein Länderporträt beginnt mit einer Frage. „Wie schützt Delhi Menschen, die bei Hitzewellen draußen arbeiten?“ ist genauer als „Wie ist Indien?“. Die erste Frage legt fest, welche Karten und Daten du brauchst.",
+      "Indien liegt in Südasien. Delhi liegt im Norden des Landes im Binnenland, südlich des Himalaya. Neu-Delhi ist die Hauptstadt Indiens und liegt innerhalb des Hauptstadtterritoriums Delhi. Mumbai liegt dagegen an der Westküste am Arabischen Meer. Die Übersichtskarte zeigt diese Lagebeziehungen.",
+      "Beispiel: Auf der Übersicht findest du Delhi und kannst es mit Mumbai vergleichen. Um festzustellen, an welchen Bushaltestellen in Delhi Schatten fehlt, brauchst du dagegen eine Quartierskarte und Daten zu den Haltestellen. Keine der beiden Karten beantwortet beide Fragen."
+    ],
+    "takeaway": "Eine Leitfrage legt Raum, Thema und Auswahl der Belege fest.",
+    "sourceIds": [
+      "lehrplan",
+      "esa"
+    ],
+    "quiz": {
+      "question": "Welche Karte hilft dir zuerst, Delhi im Verhältnis zum Himalaya zu verorten?",
+      "answer": "Eine Übersichtskarte von Südasien",
+      "wrong": [
+        "Ein Stadtplan eines Stadtteils von Delhi",
+        "Eine Weltkarte ohne Ortsnamen"
+      ],
+      "explanation": "Auf der Übersichtskarte erkennst du sowohl Delhi als auch den Himalaya."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Südasienkarte",
+        "Stadtteilkarte",
+        "Leitfrage"
+      ],
+      "entries": [
+        {
+          "text": "Delhi liegt nördlich von Mumbai.",
+          "target": 0,
+          "feedback": "Du vergleichst zwei Orte innerhalb Indiens."
+        },
+        {
+          "text": "Hier fehlt Schatten auf dem Schulweg.",
+          "target": 1,
+          "feedback": "Für einzelne Straßen brauchst du eine Karte mit vielen Details."
+        },
+        {
+          "text": "Welche Wege brauchen zuerst mehr Schatten?",
+          "target": 2,
+          "feedback": "Die Frage gibt vor, welche Wege und Daten du untersuchst."
+        }
+      ],
+      "conclusion": "Wähle immer einen Kartenausschnitt, der die gesuchte Information zeigen kann."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verorte Delhi mit zwei Lageangaben und formuliere eine Frage zum Hitzeschutz für Menschen, die im Freien arbeiten.",
+        "hints": [
+          "Nutze Norden, Süden oder Binnenland.",
+          "Nenne eine Personengruppe und einen Ort."
+        ],
+        "model": "Delhi liegt in Nordindien im Binnenland, südlich des Himalaya. Wo brauchen Straßenverkäuferinnen und Straßenverkäufer in Delhi bei Hitzewellen besonders dringend Schatten und Trinkwasser?",
+        "criteria": [
+          "Ich verorte Delhi in Indien.",
+          "Ich nenne eine weitere passende Lagebeziehung.",
+          "Meine Frage nennt einen Raum und eine betroffene Gruppe."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Küstenstadt untersucht nach Starkregen überschwemmte Schulwege. Formuliere eine Leitfrage und wähle zwei Karten mit unterschiedlichen Ausschnitten.",
+        "hints": [
+          "Welche Karte zeigt Flüsse und Küste?",
+          "Welche Karte zeigt die Schulwege?"
+        ],
+        "model": "Welche Schulwege sind bei Starkregen besonders von Überflutung betroffen? Eine Regionalkarte zeigt Küste und Flüsse, ein Stadtplan mit Höhen und Schulwegen zeigt gefährdete Abschnitte.",
+        "criteria": [
+          "Ich stelle eine räumliche Frage zu Starkregen.",
+          "Ich begründe die Übersichtskarte.",
+          "Ich begründe die kleinräumige Karte."
+        ]
+      }
+    },
+    "figures": [
+      "indien-karte"
+    ]
+  },
+  {
+    "id": "geo-m10-quellen-pruefen",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Belege zur Hitzewelle prüfen",
+    "period": "Karte, Messwert und Zeitraum",
+    "intro": "Eine Karte zeigt Hitze. Prüfe, welche Aussage sie wirklich trägt.",
+    "paragraphs": [
+      "Prüfe bei einer Quelle den Herausgeber, die Messgröße, den Raum und den Zeitraum. Lies auf Karten zuerst Titel und Legende. Eine Farbe kann sowohl eine Temperatur als auch eine Abweichung vom langjährigen Mittel zeigen.",
+      "Beispiel: Die Europäische Weltraumorganisation ESA zeigt Landoberflächentemperaturen in Indien vom 29. April 2022. In Gebieten südöstlich und südwestlich von Ahmedabad erreichten Oberflächen laut ESA etwa 65 °C. Eine besonnte Asphaltfläche kann deutlich wärmer sein als die Luft darüber. Die Karte ist daher ein Beleg dafür, wo Oberflächen an diesem Tag besonders heiß waren.",
+      "Für eine Aussage über die Lufttemperatur einer Straße brauchst du eine entsprechende Messung. Für einen Klimatrend brauchst du vergleichbare Messdaten über viele Jahre. Du kannst im Porträt mehrere Quellen verwenden, wenn du kenntlich machst, welche Aussage aus welcher Quelle stammt."
+    ],
+    "takeaway": "Vergleiche nur Werte mit passender Messgröße, passendem Raum und passendem Zeitraum.",
+    "sourceIds": [
+      "esa",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Eine Satellitenkarte zeigt die Oberflächentemperatur eines Dachs. Was kannst du direkt daraus ablesen?",
+      "answer": "Wie warm die Dachoberfläche zum Messzeitpunkt war",
+      "wrong": [
+        "Wie warm die Luft im Schlafzimmer unter dem Dach war",
+        "Wie stark sich Delhi in den letzten 30 Jahren erwärmt hat"
+      ],
+      "explanation": "Landoberfläche und Luft sind verschiedene Messgrößen. Für einen Trend brauchst du eine Zeitreihe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Beobachtung",
+        "Zusatzbeleg nötig"
+      ],
+      "entries": [
+        {
+          "text": "Im Beitrag sind auf der Karte besonders warme Oberflächen zu sehen.",
+          "target": 0,
+          "feedback": "Die Karte zeigt die Messgröße Landoberflächentemperatur."
+        },
+        {
+          "text": "Im Schatten war die Luft in dieser Straße genau so warm.",
+          "target": 1,
+          "feedback": "Dafür brauchst du eine Lufttemperaturmessung am Ort."
+        },
+        {
+          "text": "Hitzewellen werden in Delhi über Jahrzehnte häufiger.",
+          "target": 1,
+          "feedback": "Dafür brauchst du eine vergleichbare mehrjährige Messreihe."
+        }
+      ],
+      "conclusion": "Schreibe im Porträt auch auf, was dein Beleg offenlässt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Schreibe eine Bildunterschrift für eine Karte aus dem ESA-Beitrag. Nenne Jahr und Messgröße. Gib eine Grenze der Karte an.",
+        "hints": [
+          "Schau auf die gemessene Oberfläche.",
+          "Trenne den einzelnen Tag vom Klimatrend."
+        ],
+        "model": "Die ESA-Karte zeigt Landoberflächentemperaturen während der Hitzewelle in Indien im April 2022. Sie belegt keine Lufttemperatur an einem bestimmten Ort und für sich allein keinen langfristigen Trend.",
+        "criteria": [
+          "Ich nenne April 2022.",
+          "Ich benenne die Oberflächentemperatur.",
+          "Ich benenne eine Grenze."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Foto zeigt eine überflutete Straße. Ein Beitrag behauptet damit, dass in der gesamten Stadt Hochwasser häufiger geworden ist. Welche zwei zusätzlichen Belege brauchst du?",
+        "hints": [
+          "Was brauchst du räumlich?",
+          "Was brauchst du zeitlich?"
+        ],
+        "model": "Ich brauche eine Karte oder Meldungen zu weiteren Stadtteilen, um die räumliche Ausdehnung zu prüfen. Für eine Aussage über die Häufigkeit brauche ich vergleichbare Ereignisdaten aus mehreren Jahren.",
+        "criteria": [
+          "Ich erkenne den engen Ausschnitt des Fotos.",
+          "Ich nenne einen räumlichen Beleg.",
+          "Ich nenne vergleichbare Daten über mehrere Jahre."
+        ]
+      }
+    },
+    "figures": [
+      "quellen-pruefen"
+    ]
+  },
+  {
+    "id": "geo-m10-stadtwachstum",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Bevölkerung und Stadtwachstum vergleichen",
+    "period": "Zahl und Anteil",
+    "intro": "Wenn mehr Menschen in Städten leben, kann die Zahl steigen, obwohl der Anteil gleich bleibt.",
+    "paragraphs": [
+      "Die Zahl der Stadtbevölkerung sagt, wie viele Menschen in Städten leben. Der Anteil sagt, wie groß diese Gruppe im Vergleich zur gesamten Bevölkerung ist. Für den Vergleich verschiedener Jahre brauchst du auch die Definition von „städtisch“. Wenn Gemeinden neu als städtisch gezählt werden, verändert sich die Statistik.",
+      "Beispiel mit Übungszahlen: Ein Land hat zuerst 10 Millionen Einwohner, davon 3 Millionen in Städten. Später sind es 15 Millionen, davon 4,5 Millionen in Städten. Die Stadtbevölkerung wächst um 1,5 Millionen. Der Anteil bleibt bei 30 %. Die Zahlen im Schaubild sind erfunden und stellen Indien nicht dar.",
+      "Städte können etwa durch Geburtenüberschüsse, Zuwanderung oder Eingemeindungen wachsen. Für Delhi ist wichtig, wo zusätzliche Wohnungen und Arbeitsplätze entstehen. Entsteht dichter Neubau ohne Bäume und Schatten, können mehr Menschen an heißen Orten leben oder arbeiten. Ein Landeswert allein zeigt dies nicht."
+    ],
+    "takeaway": "Prüfe Bezugsgröße und Definition. Eine wachsende Stadtbevölkerung und ein steigender Stadtanteil sind zwei verschiedene Aussagen.",
+    "sourceIds": [
+      "worldbank",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Was ist im Übungsbeispiel gestiegen?",
+      "answer": "Die Zahl der Menschen in Städten",
+      "wrong": [
+        "Der Anteil der Stadtbevölkerung an der Gesamtbevölkerung",
+        "Der Anteil der Landbevölkerung an der Gesamtbevölkerung"
+      ],
+      "explanation": "3 von 10 und 4,5 von 15 ergeben jeweils 30 %. Die absolute Zahl ist trotzdem größer geworden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Absolute Zahl",
+        "Anteil",
+        "Definition"
+      ],
+      "entries": [
+        {
+          "text": "4,5 Millionen Menschen leben in Städten.",
+          "target": 0,
+          "feedback": "Die Einheit ist Menschen, nicht Prozent."
+        },
+        {
+          "text": "30 von 100 Menschen leben in Städten.",
+          "target": 1,
+          "feedback": "Du beziehst die Gruppe auf alle Einwohner."
+        },
+        {
+          "text": "Eine Gemeinde zählt ab einer bestimmten Größe als städtisch.",
+          "target": 2,
+          "feedback": "Eine Zählregel bestimmt, welche Orte in der Gruppe erscheinen."
+        }
+      ],
+      "conclusion": "Für einen fairen Vergleich müssen Zahl oder Anteil und die verwendete Definition klar sein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne den Stadtanteil im zweiten Übungsjahr. Erkläre, weshalb die zusätzliche Zahl an Stadtbewohnern die Aussage über den Anteil nicht verändert.",
+        "hints": [
+          "Teile 4,5 durch 15.",
+          "Vergleiche mit 3 von 10."
+        ],
+        "model": "4,5 Millionen von 15 Millionen sind 30 %. Auch 3 Millionen von 10 Millionen sind 30 %. Beide Zahlen wachsen im gleichen Verhältnis.",
+        "criteria": [
+          "Ich verwende 15 Millionen als Gesamtzahl.",
+          "Ich erhalte 30 %.",
+          "Ich erkläre den gleichbleibenden Anteil."
+        ]
+      },
+      "2": {
+        "prompt": "In einem anderen Land steigt die Stadtbevölkerung von 8 auf 9 Millionen, die Gesamtbevölkerung sinkt von 20 auf 18 Millionen. Vergleiche beide Anteile und erkläre, was das über Hitzebelastung aussagt.",
+        "hints": [
+          "Rechne 8 von 20 und 9 von 18.",
+          "Was fehlt für eine Aussage über Hitze?"
+        ],
+        "model": "Der Anteil steigt von 40 % auf 50 %, also um 10 Prozentpunkte. Ob mehr Menschen Hitze ausgesetzt sind, hängt unter anderem von den Wohnlagen und der Bebauung ab.",
+        "criteria": [
+          "Ich berechne 40 % und 50 %.",
+          "Ich verwende Prozentpunkte richtig.",
+          "Ich nenne fehlende Informationen zur Hitze."
+        ]
+      }
+    },
+    "figures": [
+      "stadtwachstum"
+    ]
+  },
+  {
+    "id": "geo-m10-hitzerisiko",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Warum trifft Hitze Menschen unterschiedlich?",
+    "period": "Gefährdung, Exposition und Verwundbarkeit",
+    "review": "Anknüpfung an GPG M9 · Folgen des Klimawandels",
+    "intro": "Zwei Quartiere haben am selben Tag dieselbe gemessene Lufttemperatur. Trotzdem kann das Risiko verschieden sein.",
+    "paragraphs": [
+      "Eine Gefährdung ist hier das Hitzeereignis. Exposition heißt, dass Menschen der Hitze ausgesetzt sind, etwa auf einer Baustelle zur Mittagszeit. Verwundbarkeit beschreibt, wie empfindlich sie sind und wie gut sie sich schützen können. Körperliche Belastung, Vorerkrankungen und der Zugang zu Trinkwasser oder einem kühlen Raum spielen dabei eine Rolle.",
+      "Beispiel: Zwei Gruppen warten bei gleicher Lufttemperatur auf den Bus. Die eine steht kurz im Schatten und kann Wasser nachfüllen. Die andere wartet lange in der Sonne, einige Personen sind schon erschöpft. Beim zweiten Halt wirken längere Exposition, stärkere Wärmestrahlung und schlechtere Schutzmöglichkeiten zusammen.",
+      "In dicht bebauten Vierteln kann es auch wärmer sein als im Umland. Dunkle Flächen speichern tagsüber Wärme und geben sie später ab. Pflanzen kühlen über Schatten und Verdunstung, wenn ihnen genug Wasser zur Verfügung steht. Verstädterung kann also sowohl die lokale Wärme verändern als auch beeinflussen, wer ihr ausgesetzt ist."
+    ],
+    "takeaway": "Beurteile das Risiko über das Hitzeereignis, die betroffenen Menschen und ihre Möglichkeiten zum Schutz.",
+    "sourceIds": [
+      "ipcc",
+      "delhi"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt vor allem Verwundbarkeit?",
+      "answer": "Eine Person mit einer Herzkrankheit hat keinen Zugang zu einem kühlen Raum.",
+      "wrong": [
+        "Eine Region erlebt mehrere sehr heiße Tage hintereinander.",
+        "Ein Bauarbeiter ist mittags zwei Stunden im Freien."
+      ],
+      "explanation": "Empfindlichkeit und Schutzmöglichkeiten machen Menschen bei gleicher Belastung unterschiedlich verwundbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Gefährdung",
+        "Exposition",
+        "Verwundbarkeit"
+      ],
+      "entries": [
+        {
+          "text": "Mehrere sehr heiße Tage folgen aufeinander.",
+          "target": 0,
+          "feedback": "Das ist das Hitzeereignis."
+        },
+        {
+          "text": "Während dieser Tage wartet eine Gruppe lange in der Sonne.",
+          "target": 1,
+          "feedback": "Ort und Dauer zeigen, wer Hitze erlebt."
+        },
+        {
+          "text": "Eine erkrankte Person kann sich nirgendwo abkühlen.",
+          "target": 2,
+          "feedback": "Gesundheit und verfügbare Hilfe beeinflussen ihre Verwundbarkeit."
+        }
+      ],
+      "conclusion": "Mit diesen drei Begriffen kannst du Unterschiede erklären, statt nur Temperaturen zu vergleichen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die beiden Bushaltestellen aus dem Beispiel. Erkläre Exposition und Schutzmöglichkeiten und schlage eine Maßnahme vor.",
+        "hints": [
+          "Wer steht wie lange wo?",
+          "Wem fehlen Schatten oder Wasser?"
+        ],
+        "model": "Bei gleicher Lufttemperatur wartet eine Gruppe länger in der prallen Sonne. Sie ist stärker exponiert und hat schlechteren Zugang zu Wasser. Ein Schattendach an dieser Haltestelle senkt die Belastung durch direkte Sonne.",
+        "criteria": [
+          "Ich vergleiche Dauer und Ort.",
+          "Ich nenne einen Unterschied beim Schutz.",
+          "Meine Maßnahme passt zum beschriebenen Problem."
+        ]
+      },
+      "2": {
+        "prompt": "Übertrage das Modell auf zwei Siedlungen am gleichen Fluss. In beiden steigt das Wasser gleich hoch. In einer Siedlung gibt es ebenerdige Wohnungen und viele Menschen ohne eigenes Fahrzeug. Begründe den Unterschied.",
+        "hints": [
+          "Was bleibt an beiden Orten gleich?",
+          "Wer ist betroffen und kann sich wie schnell schützen?"
+        ],
+        "model": "Der Wasseranstieg ist die gemeinsame Gefährdung. Bewohner ebenerdiger Wohnungen können dem Wasser stärker ausgesetzt sein. Eine frühe Warnung und organisierte Fahrten helfen Menschen, die den Ort nicht selbst verlassen können.",
+        "criteria": [
+          "Ich benenne die gemeinsame Gefährdung.",
+          "Ich leite unterschiedliche Exposition ab.",
+          "Ich nenne einen konkreten Schutz für Betroffene."
+        ]
+      }
+    },
+    "figures": [
+      "hitzerisiko"
+    ]
+  },
+  {
+    "id": "geo-m10-wirkungsnetz",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Ein Wirkungsnetz zur Stadthitze bauen",
+    "period": "Ursachen und Rückkopplungen",
+    "intro": "Verfolge die Pfeile von der Bebauung bis zum Strombedarf. Prüfe dann, wann sich die Wirkung selbst verstärkt.",
+    "paragraphs": [
+      "Ein Wirkungsnetz zeigt mehrere Ursachen und Folgen zugleich. Jeder Pfeil ist eine Behauptung, die du mit „dadurch“ erklären können solltest. Wenn eine Wirkung über weitere Schritte auf ihren Ausgangspunkt zurückwirkt, heißt das Rückkopplung.",
+      "Beispiel: Wachsende Nachfrage nach Wohnraum kann zu mehr versiegelten Flächen führen. Wo Bäume entfallen, gibt es weniger Schatten und oft weniger Verdunstung. Die Wärmebelastung im Freien kann steigen. Wie stark sie steigt, hängt auch von Stadtplanung, Baumstandorten und Wasser ab.",
+      "Ein zweiter Pfad verläuft über Kühlung. Mehr Hitze kann den Einsatz von Klimaanlagen erhöhen. Herkömmliche Geräte transportieren Wärme aus Innenräumen nach draußen und geben die beim Betrieb entstehende Wärme mit ab. Auf engem Raum kann das die Außenluft zusätzlich erwärmen, sodass der Kühlbedarf weiter steigt. Wenn der zusätzliche Strom aus fossilen Quellen kommt, können außerdem mehr Treibhausgase entstehen. Das wirkt über den Klimawandel auf einer anderen räumlichen und zeitlichen Ebene."
+    ],
+    "takeaway": "Benenne bei jedem Pfeil die Wirkung und die Bedingung, unter der sie eintritt.",
+    "sourceIds": [
+      "ipcc",
+      "delhi"
+    ],
+    "quiz": {
+      "question": "Welche Kette enthält eine verstärkende Rückkopplung?",
+      "answer": "Mehr Wärme draußen → mehr Klimaanlagenbetrieb → mehr Abwärme draußen → mehr Wärme draußen",
+      "wrong": [
+        "Mehr versiegelte Fläche → weniger Verdunstung → heißere Oberflächen",
+        "Mehr Schatten → weniger direkte Sonneneinstrahlung auf Wartende"
+      ],
+      "explanation": "Nur die erste Kette führt wieder zur Ausgangsgröße zurück."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Wirkung vor Ort",
+        "Wirkung über das Weltklima",
+        "Bedingung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Klimaanlage gibt in einer engen Gasse Wärme ab.",
+          "target": 0,
+          "feedback": "Die Wärme gelangt unmittelbar in die Umgebung."
+        },
+        {
+          "text": "Bei mehr fossiler Stromerzeugung können die CO₂-Emissionen steigen.",
+          "target": 1,
+          "feedback": "Treibhausgase wirken langfristig über das Klimasystem."
+        },
+        {
+          "text": "Bäume können nur verdunsten, solange Wasser verfügbar ist.",
+          "target": 2,
+          "feedback": "Das Wasserangebot begrenzt diese Kühlwirkung."
+        }
+      ],
+      "conclusion": "Räumliche und zeitliche Ebenen helfen dir, verschiedene Wirkungswege auseinanderzuhalten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne oder beschreibe eine Rückkopplung mit „Wärme draußen“, „Klimaanlagenbetrieb“ und „Abwärme“. Erkläre, wie Schatten den Ablauf bremsen kann.",
+        "hints": [
+          "Verbinde die drei Größen mit Pfeilen.",
+          "Kehre zur ersten Größe zurück."
+        ],
+        "model": "Mehr Wärme draußen erhöht den Kühlbedarf. Mehr laufende Klimaanlagen können mehr Abwärme abgeben und damit die Umgebung weiter erwärmen. Schatten an Gebäuden kann den Kühlbedarf und damit den laufenden Klimaanlagenbetrieb verringern.",
+        "criteria": [
+          "Ich erkläre alle Pfeile in Richtung der Wirkung.",
+          "Meine Kette kehrt zum Anfang zurück.",
+          "Ich benenne einen Eingriff und seinen Wirkungsweg."
+        ]
+      },
+      "2": {
+        "prompt": "Bei Starkregen fließt auf versiegelten Flächen viel Wasser rasch ab. Erstelle eine Wirkungskette mit zwei Ursachen und zeige, wo ein Rückhaltebecken eingreift.",
+        "hints": [
+          "Welche Rolle spielen Regenmenge und Oberfläche?",
+          "Was ändert die Zwischenspeicherung?"
+        ],
+        "model": "Viel Regen in kurzer Zeit und wenig Versickerung auf versiegeltem Boden führen zu hohem und schnellem Abfluss. Das kann tiefe Straßen überfluten. Ein Becken hält einen Teil des Wassers vorübergehend zurück und kann so die Abflussspitze senken, solange sein Speicher ausreicht.",
+        "criteria": [
+          "Ich nenne zwei Ursachen.",
+          "Ich verbinde sie mit einer Folge.",
+          "Ich erkläre die Wirkung und Grenze eines Beckens."
+        ]
+      }
+    },
+    "figures": [
+      "wirkungsnetz"
+    ]
+  },
+  {
+    "id": "geo-m10-hitzeschutz",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Hitzeschutz für ein Quartier abwägen",
+    "period": "Maßnahmen vergleichen",
+    "intro": "Stadtplanung muss entscheiden, wen eine Maßnahme erreicht, wie schnell sie hilft und welche Ressourcen sie braucht.",
+    "paragraphs": [
+      "Anpassung mindert die Folgen eines Hitzeereignisses. Helle Dächer reflektieren mehr Sonnenstrahlung und können Gebäude weniger stark aufheizen. Schatten an Haltestellen schützt Wartende direkt. Öffentliche Trinkstellen müssen erreichbar sein und zuverlässig versorgt werden. Wie gut ein Baum kühlt, hängt unter anderem von seinem Standort, seiner Größe und der Wasserversorgung ab.",
+      "Beispiel: Eine Haltestelle ohne Schatten braucht kurzfristig ein Schattendach. Für Menschen in heißen oberen Stockwerken kann ein helles Dach längerfristig sinnvoll sein. Eine Hitzewarnung hilft, wenn sie die Betroffenen erreicht und diese ihre Wege oder Arbeitszeiten tatsächlich ändern können.",
+      "Der Hitzeschutzplan der Behörden in Delhi von 2025 beschreibt unter anderem Warnungen und Vorbereitungen des Gesundheitswesens. Ein Plan zeigt, was vorgesehen ist. Ob es den Menschen wirklich hilft, prüfst du mit eigenen Belegen, etwa zu Standorten, Öffnungszeiten und Nutzung."
+    ],
+    "takeaway": "Begründe eine Maßnahme mit Zielgruppe, Wirkungsweg und einer Grenze.",
+    "sourceIds": [
+      "delhi",
+      "delhi-aktuell",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Welche Maßnahme schützt Wartende an einer bestimmten Haltestelle am direktesten vor starker Sonneneinstrahlung?",
+      "answer": "Ein Schattendach an genau dieser Haltestelle",
+      "wrong": [
+        "Ein helles Dach auf einem entfernten Gebäude",
+        "Eine Trinkstelle in einem anderen Stadtteil"
+      ],
+      "explanation": "Das Schattendach erreicht die Betroffenen an dem Ort, an dem sie der Sonne ausgesetzt sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Sofortschutz",
+        "Bauliche Anpassung",
+        "Wirkung prüfen"
+      ],
+      "entries": [
+        {
+          "text": "Für morgen wird ein erreichbarer kühler Raum geöffnet.",
+          "target": 0,
+          "feedback": "Der Raum kann schon während der bevorstehenden Hitze helfen."
+        },
+        {
+          "text": "Vor der nächsten heißen Jahreszeit bekommen die Gebäude helle Dächer.",
+          "target": 1,
+          "feedback": "Die Gebäude nehmen dann bei Sonnenschein weniger Strahlung auf."
+        },
+        {
+          "text": "Nach mehreren heißen Tagen wird beobachtet, wer die Trinkstelle erreicht.",
+          "target": 2,
+          "feedback": "Du prüfst, ob die geplante Maßnahme genutzt werden kann."
+        }
+      ],
+      "conclusion": "Ein Plan wird anhand seiner tatsächlichen Erreichbarkeit und Wirkung beurteilt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nutze das Modell. Wähle je eine Maßnahme für Wartende und für Bewohner heißer Dachwohnungen. Begründe, warum eine allein beide Gruppen nicht gleich gut erreicht.",
+        "hints": [
+          "Vergleiche Schutz am Weg und in der Wohnung.",
+          "Schau auf den Wirkungsort jeder Maßnahme."
+        ],
+        "model": "Ein Schattendach schützt am Warteplatz unmittelbar vor direkter Sonne. Ein helles Dach nimmt weniger Sonnenstrahlung auf und kann Räume darunter weniger stark aufheizen lassen. Ein helles Dach spendet Wartenden an der Straße keinen Schatten.",
+        "criteria": [
+          "Ich nenne eine Maßnahme für den Warteplatz.",
+          "Ich nenne eine Maßnahme für die Wohnung.",
+          "Ich erkläre, warum ihre Wirkungen räumlich verschieden sind."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Markt tagsüber ist stark besucht, seine Bäume brauchen Jahre zum Wachsen und es gibt wenig Wasser. Empfiehl eine Sofortmaßnahme und eine längerfristige Maßnahme. Wie prüfst du nach einem Sommer den Erfolg?",
+        "hints": [
+          "Was wirkt schon diesen Sommer?",
+          "Was misst du am selben Ort vor und nach der Maßnahme?"
+        ],
+        "model": "Sofort setze ich Sonnensegel über die meistgenutzten Wege. Langfristig plane ich langlebige Schattendächer und nur dort Bäume, wo Pflege und Wasser gesichert sind. An ähnlich heißen Tagen vergleiche ich die beschatteten Warteplätze und beobachte, ob Menschen sie tatsächlich nutzen.",
+        "criteria": [
+          "Ich begründe eine schnelle Maßnahme.",
+          "Ich berücksichtige Zeit und Wasser langfristig.",
+          "Ich schlage eine vergleichbare Beobachtung vor."
+        ]
+      }
+    },
+    "figures": [
+      "hitzeschutz"
+    ],
+    "labId": "hitzeschutz"
+  },
+  {
+    "id": "geo-m10-laenderportraet",
+    "lb": 1,
+    "lehrplan": "GPG M10 · LB 1",
+    "title": "Dein Länder- oder Raumporträt erstellen",
+    "period": "Recherche und begründetes Urteil",
+    "intro": "Führe Lage, Quellen und Wirkungsnetz in einem eigenen Porträt zusammen.",
+    "paragraphs": [
+      "Nutze eine aktuelle, räumlich begrenzte Leitfrage. Ein Länderporträt erklärt die gewählte Frage anhand eines Ausschnitts, beispielsweise Indien mit Delhi als Fallort. Sammle datierte Belege, beschreibe Befunde und erkläre dann, wie sie zusammenhängen.",
+      "Beispiel: „Wie schützt Delhi Menschen auf heißen Alltagswegen?“ Die Karte verortet Delhi in Nordindien. Der ESA-Beitrag belegt ein früheres Hitzeereignis. Der behördliche Plan dokumentiert vorgesehene Maßnahmen. Du kannst daraus noch nicht ablesen, wie viele Haltestellen heute Schatten haben. Genau das wäre eine Frage für weitere Recherche.",
+      "Schließe mit einem begründeten Urteil. Welche Maßnahme erreicht welche Gruppe und woran lässt sich das prüfen? Für dein eigenes Porträt suche eine aktuelle Quelle, fertige eine Karte oder Skizze und ein Wirkungsnetz an. Stell die Ergebnisse in der Klasse vor und prüfe in der Diskussion einen Einwand."
+    ],
+    "takeaway": "Ein gutes Porträt führt von der überprüfbaren Frage über Belege und Erklärungen zu einem begrenzten Urteil.",
+    "sourceIds": [
+      "lehrplan",
+      "esa",
+      "delhi",
+      "delhi-aktuell",
+      "worldbank"
+    ],
+    "quiz": {
+      "question": "Welcher Satz ist ein belegtes und begrenztes Urteil?",
+      "answer": "Der Plan sieht Warnungen vor. Ob sie Straßenverkaufende erreichen, müsste eine Befragung zeigen.",
+      "wrong": [
+        "Der Plan nennt Warnungen, deshalb schützt er alle Menschen in Delhi.",
+        "Indien ist sehr groß. Deshalb kann dort keine Stadt vor Hitze schützen."
+      ],
+      "explanation": "Die Aussage unterscheidet zwischen geplanter Maßnahme und nachgewiesener Wirkung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Am Material üben",
+      "instruction": "Ordne jede Aussage zu und prüfe deine Auswahl.",
+      "categories": [
+        "Befund",
+        "Erklärung",
+        "Urteil"
+      ],
+      "entries": [
+        {
+          "text": "Delhi liegt im Binnenland Nordindiens.",
+          "target": 0,
+          "feedback": "Die Karte liefert eine beobachtbare Lageinformation."
+        },
+        {
+          "text": "Dicht bebaute Flächen mit wenig Vegetation können sich stärker aufheizen.",
+          "target": 1,
+          "feedback": "Die Aussage beschreibt einen Wirkungszusammenhang."
+        },
+        {
+          "text": "Schatten an stark genutzten Haltestellen hat Vorrang, wenn viele Menschen dort lange warten.",
+          "target": 2,
+          "feedback": "Eine nachvollziehbare Begründung stützt die Empfehlung."
+        }
+      ],
+      "conclusion": "Ordne deine Absätze nach ihrer Rolle. So kann die Klasse deine Begründung besser prüfen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf den Kern eines Porträts zu Hitzeschutz in Delhi. Nutze das Beispielmaterial. Schreibe Leitfrage, Lage, zwei datierte Belege, eine Wirkungskette sowie eine begründete Empfehlung mit offener Frage auf.",
+        "hints": [
+          "Die ESA-Quelle und der Plan haben unterschiedliche Aufgaben.",
+          "Nenne genau, für wen die Empfehlung gilt."
+        ],
+        "model": "Wie schützt Delhi Menschen an Haltestellen? Die Stadt liegt in Nordindien. Die ESA-Karte belegt hohe Oberflächentemperaturen am 29. April 2022, der Hitzeschutzplan von 2025 dokumentiert vorgesehene Maßnahmen. Wenig Schatten erhöht die Strahlungsbelastung an Warteplätzen. Schattendächer wären sinnvoll, wo viele Personen lange warten. Welche Haltestellen schon geschützt sind, bleibt offen.",
+        "criteria": [
+          "Ich nenne Leitfrage, Lage und zwei datierte Belege.",
+          "Ich erkläre einen Mensch-Umwelt-Zusammenhang.",
+          "Ich begründe meine Empfehlung und nenne eine offene Frage."
+        ]
+      },
+      "2": {
+        "prompt": "Wähle selbst einen Raum und ein aktuelles Problem, etwa Starkregen in deiner Region oder Hitze in einer anderen Stadt. Schreibe ein kurzes Porträt und erstelle auf Papier eine Lageskizze und ein Wirkungsnetz. Nutze zwei datierte Quellen, darunter eine aktuelle. Prüfe einen Einwand zu deinem Urteil.",
+        "hints": [
+          "Wo liegen die Betroffenen im gefährdeten Raum?",
+          "Was zeigt jede Quelle, und was könntest du widerlegen?"
+        ],
+        "model": "Ein möglicher Aufbau: Frage zu überschwemmten Schulwegen, Lage am Fluss, aktuelle kommunale Gefahrenkarte und datierter Bericht zu einem Starkregenereignis. Im Netz wirken Regen und versiegelte Flächen gemeinsam auf den Abfluss. Mein Urteil begründet die Priorität eines Wegs und berücksichtigt als Einwand, dass die Karte einen anderen Hochwassertyp zeigen kann. Die Ortsbelege recherchierst du selbst.",
+        "criteria": [
+          "Ich verwende eine konkrete aktuelle Frage, Lagebezug und zwei datierte Quellen.",
+          "Ich zeichne ein Netz mit mindestens zwei Ursachen und einer Folge.",
+          "Ich begründe mein Urteil und prüfe einen Einwand."
+        ]
+      }
+    },
+    "figures": [
+      "laenderportraet"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+export const LESSON_IDS = [
+  // Etappe 1: Wie Chemiker denken und arbeiten (LB 1)
+  "gefahrstoffe-sicherheit",
+  "erkenntnisweg-fehler",
+  "modelle-formelsprache",
+  "quellen-berufe",
+  // Etappe 2: Atombau und gekürztes Periodensystem (NTG LB 2 / CH LB 5)
+  "ionisierungsenergie-stufen",
+  "flammenfaerbung-spektren",
+  "gekuerztes-pse",
+  "isotope-modellvergleich",
+  "edelgasregel-ionenladung",
+  // Etappe 3: Donator-Akzeptor-Konzept: Elektronenübergänge (NTG LB 3 / CH LB 6)
+  "elektrolyse-loesungen",
+  "salzbildung-gitterenergie",
+  "redox-donator-akzeptor",
+  "metalle-salzloesungen",
+  "redoxreihe-metalle",
+  "galvanische-elemente",
+  "reversibilitaet-akkus",
+  // Etappe 4: Moleküle und Kohlenwasserstoffe (NTG LB 4)
+  "orbitalmodell-valenzstrich",
+  "elektronenpaarbindung-mo",
+  "bindigkeit-valenzstrichformeln",
+  "formalladung-mesomerie",
+  "epa-molekuelbau",
+  "formeldarstellungen",
+  "verzweigte-zyklische-kw",
+  "alkene-alkine-ez",
+  "nachweis-mehrfachbindungen",
+  // Etappe 5: Wechselwirkungskonzept und Stoffeigenschaften (NTG LB 5)
+  "elektronegativitaet-bindungspolaritaet",
+  "molekuelpolaritaet-dipol",
+  "funktionelle-gruppen",
+  "iupac-sauerstoffverbindungen",
+  "nachweise-funktionsgruppen",
+  "zwischenmolekulare-kraefte",
+  "siedetemperatur-viskositaet",
+  "erdoelprodukte-umwelt",
+  "wasser-loesemittel",
+  "salze-loesen-hydratation",
+] as const;

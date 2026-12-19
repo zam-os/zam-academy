@@ -1,0 +1,448 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/englisch",
+	"plan": "Englisch 11, Fachoberschule, ein Fachlehrplan für alle Ausbildungsrichtungen, gültig ab Schuljahr 2017/18",
+	"school_type": "fos",
+	"grade": 11,
+	"subject": "englisch",
+	"checked": "2026-12-08",
+	"curriculum_sha256": "7492cf5e6f4ba7640db2fdc5eb12f689c5f9cfc09e6152dc19d8bc9d2cb9ffbb",
+	"scope": "Bayern, Fachoberschule, Jahrgangsstufe 11, Englisch. Der eine Fachlehrplan gilt für alle Ausbildungsrichtungen; einen Profilbereich gibt es nicht.",
+	"indexing": "Die Kennungen folgen der Reihenfolge der Quelle: Lernbereich, Abschnitt, Position.",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Kommunikative Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Interkulturelle Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Text- und Medienkompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Methodische Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 5,
+			"title": "Themengebiete",
+			"hours": null
+		}
+	],
+	"topics": [
+		"Lebensgewohnheiten: Sport, Gesundheit",
+		"Lebenswelt: Schule, Orientierung in der Arbeitswelt (z. B. Praktika, eigene Berufserfahrung), Freizeit",
+		"gesellschaftliche Herausforderungen: Tourismus, Umwelt",
+		"aktuelle Ereignisse und Entwicklungen"
+	],
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 1,
+			"competence": "verstehen authentische Sprachäußerungen, Gespräche und Diskussionen zu Themen ihrer privaten und beruflichen Erfahrungswelt, die in der Standardsprache (auch mit Akzent) geführt werden.",
+			"lessons": [
+				"efos11-listening-accents"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion trainiert das Verstehen von Standardsprache mit Akzent an einem eigenen Hörskript, gesprochen mit einer bereits installierten Stimme. Aufnahmen echter Sprecherinnen und Sprecher und das Gespräch in Echtzeit bleiben Unterricht."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 2,
+			"competence": "entnehmen authentischen Hör- und Hörsehtexten (z. B. Interviews, Radioberichte, Telefonate, Musik und Musikvideos, Fernsehsendungen, Filme, Vorträge, Audiobooks) Detail- und Globalinformationen. Dabei erfassen sie auf der Grundlage ihres soziokulturellen Orientierungswissens auch die Stimmungen, Standpunkte und Einstellungen der Sprecher und Charaktere.",
+			"lessons": [
+				"efos11-listening-gist-detail",
+				"efos11-listening-attitude"
+			],
+			"status": "supported",
+			"evidence": "Zwei Lektionen trennen Global- und Detailverständnis und erschließen Stimmungen aus Sprachsignalen. Ein echtes Musikvideo oder eine Fernsehsendung kann die App nicht zeigen; sie beschreibt die Szene und lässt sie vorlesen."
+		},
+		{
+			"id": "1.1.3",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Leseverstehen",
+			"position": 3,
+			"competence": "lesen und verstehen authentische Sachtexte und literarische Texte (z. B. short stories, Auszüge aus literarischen Ganzschriften) zu den genannten Themengebieten. Dabei entnehmen sie diesen selbständig Informationen inhaltlicher und sprachlicher Art zur Bewältigung gesellschaftlich relevanter Fragestellungen.",
+			"lessons": [
+				"efos11-reading-report",
+				"efos11-reading-short-story"
+			],
+			"status": "implemented",
+			"evidence": "Ein Sachtext und eine eigene Kurzgeschichte werden mit Aufgaben zu Kernaussage, Beleg, Erzählperspektive und sprachlichen Mitteln erschlossen."
+		},
+		{
+			"id": "1.1.4",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 4,
+			"competence": "bewältigen auch bei sprachlichen Schwierigkeiten (z. B. durch Paraphrasierung) eine Vielfalt von Kommunikationssituationen innerhalb ihrer Erfahrungswelt (z. B. Bewerbung für ein Praktikum, Alltagssituationen im Ausland) weitgehend spontan, flüssig und klar.",
+			"lessons": [
+				"efos11-speaking-situations",
+				"efos11-speaking-repair"
+			],
+			"status": "supported",
+			"evidence": "Zwei Lektionen üben Paraphrasierung, Rückfrage und Register an Alltagssituationen und an der Bewerbung. Die App speichert Notizen und Modelllösungen; das Gespräch selbst bleibt Unterricht."
+		},
+		{
+			"id": "1.1.5",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 5,
+			"competence": "nehmen in Gesprächen und Diskussionen zu Themen ihrer privaten sowie beruflichen Erfahrungswelt Stellung und drücken die eigene Meinung adressaten- und situationsgerecht aus. Sie tragen dabei zum Gesprächsfortschritt bei und übernehmen zunehmend Verantwortung für das Gesprächsergebnis.",
+			"lessons": [
+				"efos11-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion trainiert Zustimmung, Widerspruch, Begründung und Ergebniszusammenfassung an einem Diskussionsausschnitt. Die tatsächliche Diskussion mit Gesprächspartnern bleibt Unterricht."
+		},
+		{
+			"id": "1.1.6",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 6,
+			"competence": "analysieren und diskutieren Fragestellungen zu Themen ihrer privaten sowie beruflichen Erfahrungswelt in strukturierter schriftlicher Form.",
+			"lessons": [
+				"efos11-writing-discussion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion führt von der Fragestellung über beide Seiten zur eigenen Position und schließt mit einer Schlussfolgerung; Material, Modelllösung und Selbstprüfpunkte liegen im Paket."
+		},
+		{
+			"id": "1.1.7",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 7,
+			"competence": "erfassen und analysieren die Hauptaussagen von Karikaturen und Bildern in Bezug auf eine konkrete Fragestellung. Sie stellen relevante Informationen prägnant und strukturiert in schriftlicher Form dar.",
+			"lessons": [
+				"efos11-writing-cartoon"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion arbeitet mit dem Wortbild einer eigens für das Paket beschriebenen Karikatur in drei Schritten. Eine echte Karikatur liegt nicht bei, weil keine fremden Bilder eingebettet werden."
+		},
+		{
+			"id": "1.1.8",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 8,
+			"competence": "bewältigen selbständig unter Berücksichtigung der für die jeweilige Textsorte geltenden Konventionen ausgewählte private wie berufliche Schreibanlässe (z. B. Motivationsschreiben) situationsadäquat und adressatengerecht.",
+			"lessons": [
+				"efos11-writing-motivation",
+				"efos11-writing-email"
+			],
+			"status": "implemented",
+			"evidence": "Motivationsschreiben und E-Mail werden mit Aufbau, Anrede, Bezug zur Stelle, Beleg und Schlussformel geschrieben und an der Modelllösung selbst geprüft."
+		},
+		{
+			"id": "1.1.9",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 9,
+			"competence": "agieren sprachmittelnd in mündlichen Kommunikationssituationen ihrer privaten sowie beruflichen Erfahrungswelt (z. B. auf Reisen, in sozialen Netzwerken, beim Vorstellungsgespräch) und setzen ggf. Strategien zur Paraphrasierung ein.",
+			"lessons": [
+				"efos11-mediation-speaking"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion übt Auswahl, eigene Worte und Paraphrasierung an einem Rezeptionsgespräch und hält die Notizen für die mündliche Wiedergabe fest. Die mündliche Sprachmittlung selbst bleibt Unterricht."
+		},
+		{
+			"id": "1.1.10",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 10,
+			"competence": "übertragen die Hauptaussagen authentischer (Hör- und Hörseh-)Texte (z. B. Blogs, Podcasts, Firmenbeschreibungen) ins Deutsche.",
+			"lessons": [
+				"efos11-mediation-text"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion überträgt Hauptaussagen einer englischen Firmenbeschreibung ins Deutsche, mit Auswahl, Reihenfolge, Register und Umgang mit Fachbegriffen sowie einer Modelllösung."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 1,
+			"competence": "setzen einen zunehmend differenzierten Wortschatz rezeptiv und produktiv in zunehmend komplexen unmittelbaren sowie medial vermittelten Kommunikationssituationen sicher und intentionsadäquat ein.",
+			"lessons": [
+				"efos11-vocabulary-precision"
+			],
+			"status": "implemented",
+			"evidence": "Wortpaare im Kontext zeigen Bedeutungsunterschiede, Kollokationen, Register und falsche Freunde; Lückensätze und beide Aufgabenstufen prüfen die Wahl."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 2,
+			"competence": "erweitern ihren allgemeinen und thematischen Wortschatz kontinuierlich, um sich zu Themen aus ihrem privaten und beruflichen Erfahrungsbereich differenziert zu äußern.",
+			"lessons": [
+				"efos11-vocabulary-topics"
+			],
+			"status": "implemented",
+			"evidence": "Ein Wortnetz zu Arbeit und Freizeit wird mit Wortfamilien, Beispielsätzen und Aussprache aufgebaut und auf ein eigenes Thema übertragen."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Grammatik",
+			"position": 3,
+			"competence": "wenden grammatikalische Strukturen im situativen Kontext an, um authentische, zunehmend komplexe Texte und Gesprächsinhalte zu verstehen und auf diese adäquat zu reagieren. Sie verwirklichen verschiedene Sprech- und Schreibabsichten (z. B. Karikatur) korrekt und intentionsangemessen.",
+			"lessons": [
+				"efos11-grammar-aspect",
+				"efos11-grammar-conditionals",
+				"efos11-grammar-passive",
+				"efos11-grammar-linking"
+			],
+			"status": "implemented",
+			"evidence": "Vier Lektionen wenden Zeiten, Aspekt, Bedingungssätze, Passiv und Konnektoren in Bericht, Ratschlag, Prozessbeschreibung und Argumentation an; die Strukturen aus Klasse 10 werden vorausgesetzt."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 4,
+			"competence": "intonieren Wörter und komplexe Strukturen in einer der Standardvarietäten flüssig und korrekt, übertragen ihnen bereits bekannte Intonationsmuster auch auf vergleichbare Äußerungen und setzen diese auch im Rahmen wirkungsvollen Referierens ein.",
+			"lessons": [
+				"efos11-intonation-presenting"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion markiert Betonung, Pausen und Satzbogen und lässt sie sprechen. Ohne installierte Stimme liest eine Partnerin oder ein Partner; die Wirkung vor Publikum bleibt Unterricht."
+		},
+		{
+			"id": "1.2.5",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 5,
+			"competence": "identifizieren und interpretieren in vielfältigen unmittelbaren sowie medial vermittelten Kommunikationssituationen (z. B. Karikatur) emotional markierte Sprache (z. B. Ironie, Erstaunen), schätzen diese richtig ein und reagieren darauf angemessen.",
+			"lessons": [
+				"efos11-intonation-irony"
+			],
+			"status": "implemented",
+			"evidence": "Ironie, Übertreibung und Registerbruch werden an eigenen Äußerungen erkannt, eingeordnet und mit einer angemessenen Reaktion beantwortet."
+		},
+		{
+			"id": "2.1",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 1,
+			"competence": "begegnen Gesprächspartnern im interkulturellen Kontext aufgeschlossen, gehen mit kulturellen Unterschieden und ungewohnten Situationen offen und tolerant um und stehen den Chancen kultureller Vielfalt positiv gegenüber.",
+			"lessons": [
+				"efos11-culture-openness"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion reflektiert eigene Erwartungen und Stereotype an einem Erfahrungsbericht. Die Haltung in einer echten Begegnung kann die App nicht erzeugen; sie bereitet darauf vor."
+		},
+		{
+			"id": "2.2",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Basis ihres soziokulturellen Orientierungswissens mit kulturellen Gemeinsamkeiten und Unterschieden zunehmend differenziert auseinander. Dabei identifizieren und kontrastieren sie unterschiedliche Sicht- und Wahrnehmungsweisen im privaten und beruflichen Alltagsleben der eigenen und der Zielkultur (z. B. Lebensgewohnheiten, Freizeitgestaltung) und nehmen die kulturelle Prägung des eigenen Denkens bewusst wahr.",
+			"lessons": [
+				"efos11-culture-compare"
+			],
+			"status": "implemented",
+			"evidence": "Drei Alltagsporträts werden nach Lebensgewohnheiten, Freizeit und Arbeitswelt kontrastiert und mit der eigenen Prägung abgeglichen."
+		},
+		{
+			"id": "2.3",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 3,
+			"competence": "kommunizieren in komplexen interkulturellen Begegnungssituationen adäquat und adressatengerecht in der Zielsprache. Dabei versetzen sie sich bewusst in den Gesprächspartner hinein, klären eventuelle Missverständnisse und handeln interkulturell sensibel.",
+			"lessons": [
+				"efos11-culture-misunderstanding"
+			],
+			"status": "supported",
+			"evidence": "Ein Dialog mit Missverständnis wird geklärt und höflich korrigiert. Die App übt Perspektivwechsel und Formulierungen; die Begegnung selbst bleibt Unterricht."
+		},
+		{
+			"id": "3.1",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 1,
+			"competence": "erfassen und analysieren Bilder und Karikaturen in mündlicher und schriftlicher Form, wobei sie die wesentlichen Inhalte entnehmen und strukturieren. Im Rahmen einer soziokulturellen Problemstellung verwenden sie diese relevanten Aussagen argumentativ.",
+			"lessons": [
+				"efos11-writing-cartoon"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion strukturiert die Aussagen einer im Wortbild beschriebenen Karikatur und verwendet sie argumentativ. Eine echte Karikatur wird nicht eingebettet."
+		},
+		{
+			"id": "3.2",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 2,
+			"competence": "bereiten authentische Lese-, Hör- und Hörsehtexte durch die Nutzung der ihnen bekannten Hilfsmittel (z. B. Wörterbücher) auf, indem sie strukturiert deren Argumentationsaufbau und Inhalt erschließen. Dabei differenzieren sie zwischen Globalverständnis und der Entnahme zunehmend komplexer Detailinformationen.",
+			"lessons": [
+				"efos11-text-tools"
+			],
+			"status": "implemented",
+			"evidence": "Ein Sachtext wird zuerst global, dann im Detail erschlossen; das Wörterbuch wird gezielt eingesetzt und der Argumentationsaufbau festgehalten."
+		},
+		{
+			"id": "3.3",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 3,
+			"competence": "bereiten eine Arbeitsgrundlage (z. B. Gliederung, Mindmap, Pro-/Kontra-Liste) für die Erstellung argumentativer Texte vor, wobei sie ihre Argumente nach Relevanz und logischem Aufbau gliedern, in einen sinnvollen Zusammenhang bringen und kritisch reflektieren.",
+			"lessons": [
+				"efos11-outline-arguments"
+			],
+			"status": "implemented",
+			"evidence": "Aus einer unsortierten Argumentliste entstehen Gliederung, Mindmap und Pro-und-Kontra-Liste; die Argumente werden nach Relevanz geordnet und kritisch geprüft."
+		},
+		{
+			"id": "3.4",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 4,
+			"competence": "verfassen selbständig, auf der Basis erworbener Inhalte und einer erstellten Arbeitsgrundlage, argumentative Texte adressaten- und situationsadäquat. Sie gliedern die Texte sinnvoll, bauen ihre Argumentation strukturiert und kohärent auf, analysieren Sachverhalte logisch und reflektieren Standpunkte kritisch.",
+			"lessons": [
+				"efos11-argumentative-text"
+			],
+			"status": "implemented",
+			"evidence": "Ein argumentativer Text wird mit Einleitung, Belegen, Gegenargument, Abwägung und Schlussfolgerung geschrieben und an der Modelllösung geprüft."
+		},
+		{
+			"id": "3.5",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 5,
+			"competence": "wenden selbständig Strategien zur Informationsbeschaffung an, indem sie analoge und digitale Medien für ihre Recherche verwenden, ihre Ergebnisse kritisch überprüfen und wesentliche Informationen gezielt herausfiltern.",
+			"lessons": [
+				"efos11-research-check"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion plant eine Recherche, unterscheidet Quellenarten und prüft Ergebnisse. Die Suche selbst braucht Internet und Unterricht; die App verlinkt nur die Quellen."
+		},
+		{
+			"id": "4.1",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 1,
+			"competence": "wenden selbständig Strategien der mündlichen und schriftlichen Sprachproduktion an, indem sie unter anderem kulturspezifische verbale bzw. nonverbale Elemente oder Vermeidungsstrategien, wie die Umschreibung von Wörtern und Wendungen, einsetzen, um sprachliche Hürden zu überwinden und zunehmend komplexe Sachverhalte zunehmend präzise zu kommunizieren.",
+			"lessons": [
+				"efos11-speaking-repair"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion übt Umschreibungen, Rückfragen und Vermeidungsstrategien im Gespräch an eigenen Beispielen. Die schriftliche Sprachproduktion der Erwartung bleibt Unterricht."
+		},
+		{
+			"id": "4.2",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 2,
+			"competence": "vergegenwärtigen sich ihren Lerntyp (auditiv, visuell, kommunikativ, haptisch) und wenden selbständig adäquate Hilfsmittel (z. B. Wörterbücher, Mindmaps, Schaubilder) und Arbeitstechniken (z. B. Unterstreichungen, Selbstgespräche, Karteikarten, Computer-Lernprogramme, Lern-Apps) beim Wortschatzerwerb an.",
+			"lessons": [
+				"efos11-learning-vocabulary"
+			],
+			"status": "implemented",
+			"evidence": "Vier Lernwege werden verglichen, dem eigenen Lerntyp zugeordnet und mit Karteikarten, Mindmap, Selbstgespräch und Wörterbuch erprobt."
+		},
+		{
+			"id": "4.3",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 3,
+			"competence": "organisieren selbständig ihren Lernprozess (z. B. Zeitmanagement, strukturiertes Arbeiten) und übernehmen Verantwortung für ihren eigenen und vermehrt auch für den kollektiven Lernfortschritt. Sie setzen zur selbständigen Texterschließung und Textproduktion reflektiert Strategien und Arbeitstechniken (z. B. Skimming und Scanning , Sammeln von Argumenten) ein.",
+			"lessons": [
+				"efos11-study-plan"
+			],
+			"status": "implemented",
+			"evidence": "Ein Lernplan mit Etappen und Zuständigkeiten wird erstellt; Skimming und Scanning werden an einem Text angewendet und Argumente gesammelt."
+		},
+		{
+			"id": "4.4",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 4,
+			"competence": "bewerten Quellen kritisch nach Herkunft und Glaubwürdigkeit und wenden somit erste wissenschaftspropädeutische Methoden an.",
+			"lessons": [
+				"efos11-sources-credibility"
+			],
+			"status": "implemented",
+			"evidence": "Drei Quellenangaben werden nach Urheber, Institution, Datum, Interessenlage und Beleg verglichen und mit einer zweiten Quelle abgeglichen."
+		},
+		{
+			"id": "4.5",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 5,
+			"competence": "setzen analoge und digitale Medien ein, um Präsentationen zu zunehmend komplexen Themen weitgehend frei, flüssig sowie situations- und adressatengerecht zu halten. Dabei strukturieren sie die dargestellten Inhalte klar und reagieren adäquat auf Nachfragen.",
+			"lessons": [
+				"efos11-present-media"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion plant eine Präsentation mit Folienregeln und Antworten auf Nachfragen. Vortrag, Medieneinsatz und Rückfragen im Raum bleiben Unterricht."
+		},
+		{
+			"id": "5.1",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 1,
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"efos11-topic-sport-health",
+				"efos11-topic-school-work",
+				"efos11-topic-leisure",
+				"efos11-topic-tourism-environment",
+				"efos11-topic-current-events"
+			],
+			"status": "supported",
+			"evidence": "Fünf Lektionen decken Sport und Gesundheit, Schule und Arbeitswelt, Freizeit, Tourismus und Umwelt sowie aktuelle Ereignisse ab. Die Kommunikationssituationen selbst bleiben Unterricht."
+		},
+		{
+			"id": "5.2",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen (z. B. USA, Großbritannien, Australien) auseinander.",
+			"lessons": [
+				"efos11-english-world"
+			],
+			"status": "implemented",
+			"evidence": "Ein Vergleichstext zu USA, Großbritannien und Australien stellt Varietäten, Alltag und Institutionen gegenüber und regt zur eigenen Sichtweise an."
+		}
+	]
+}

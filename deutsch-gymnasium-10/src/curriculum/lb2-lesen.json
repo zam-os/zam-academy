@@ -1,0 +1,2715 @@
+[
+	{
+		"id": "d10-lektuere-repertoire",
+		"stage": "lesen",
+		"title": "Das eigene Lektürerepertoire erweitern",
+		"skill": "Plane Lektüre aus Klassik, Gegenwart und Sachbuch und nutze verschiedene Fassungen eines Werks im Medienverbund.",
+		"bindings": [
+			"2.1",
+			"2.2"
+		],
+		"paragraphs": [
+			"Wer viel und Verschiedenes liest, versteht neue Texte schneller, weil er Themen, Formen und Anspielungen wiedererkennt. Erweitere dein Repertoire deshalb bewusst in drei Richtungen: klassische Literatur, die seit Langem gelesen und gedeutet wird (zum Beispiel Lessings „Nathan der Weise“), moderne und gegenwärtige Literatur (ein Roman des 20. oder 21. Jahrhunderts) und Sachbücher, die ein Thema gründlich erklären. In der Klasse lest ihr ein Drama und eine weitere Ganzschrift.",
+			"Viele Werke gibt es im Medienverbund: als Buch, Hörbuch, Theaterinszenierung, Film oder Graphic Novel. Auch die Literaturproduktion verändert sich: Autorinnen und Autoren veröffentlichen Texte in Blogs, als Fortsetzungsgeschichten auf Plattformen oder gemeinsam mit Leserinnen und Lesern. Beispiel für einen Leseplan: im Herbst das Drama im Unterricht und dazu eine aufgezeichnete Inszenierung, im Winter einen Gegenwartsroman als Hörbuch auf dem Schulweg, im Frühjahr ein Sachbuch zum Thema eurer Projektwoche."
+		],
+		"material": "Leseliste von Tom für das Schuljahr:\n1. Fantasy-Roman, Band 4 einer Reihe\n2. Fantasy-Roman, Band 5 derselben Reihe\n3. Verfilmung von Band 1 derselben Reihe\n4. Fantasy-Roman, Band 6\nToms Begründung: „Ich lese nur, was mir gefällt. Klassiker sind langweilig, und Sachbücher sind für die Schule.“\nVorgaben der Deutschlehrerin: ein Drama mit Inszenierung, eine weitere Ganzschrift, freie Lektüre.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Erweitere dein Lektürerepertoire um Klassik, Gegenwartsliteratur und Sachbuch. Nutze den Medienverbund, um Fassungen eines Werks zu vergleichen.",
+		"lehrplan": "D10 · 2.1 / 2.2",
+		"check": {
+			"wrong": "Ein Werk liegt in mehreren Sprachen vor.",
+			"explanation": "Medienverbund bedeutet, dass ein Werk in verschiedenen medialen Formen erscheint, etwa als Buch, Hörbuch, Inszenierung, Film oder Graphic Novel."
+		},
+		"cases": [
+			{
+				"prompt": "Was fehlt Toms Leseliste am meisten?",
+				"options": [
+					"Abwechslung: ein Klassiker, ein Gegenwartsroman außerhalb der Reihe und ein Sachbuch",
+					"Ein weiterer Band derselben Reihe",
+					"Eine zweite Verfilmung derselben Reihe"
+				],
+				"answer": "Abwechslung: ein Klassiker, ein Gegenwartsroman außerhalb der Reihe und ein Sachbuch",
+				"feedback": "Tom bleibt in einer Reihe und einer Gattung. Sein Repertoire wächst erst mit anderen Zeiten, Themen und Textsorten."
+			},
+			{
+				"prompt": "Welche Ergänzung nutzt den Medienverbund sinnvoll für das Drama im Unterricht?",
+				"options": [
+					"Eine aufgezeichnete Theaterinszenierung ansehen und mit dem Dramentext vergleichen",
+					"Statt des Dramas nur eine Zusammenfassung lesen",
+					"Ein Fantasy-Hörbuch hören"
+				],
+				"answer": "Eine aufgezeichnete Theaterinszenierung ansehen und mit dem Dramentext vergleichen",
+				"feedback": "Ein Drama ist für die Bühne geschrieben. Die Inszenierung zeigt, wie Sprechweise und Körpersprache den Text deuten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ergänze Toms Leseliste um drei Titel oder Textsorten, die sein Repertoire erweitern, und begründe jede Ergänzung in einem Satz.",
+				"model": "Erstens Lessings „Nathan der Weise“ mit einer aufgezeichneten Inszenierung, weil Tom so ein klassisches Drama und seine Bühnenfassung kennenlernt. Zweitens ein Gegenwartsroman über das Erwachsenwerden, weil er dieselben Fragen wie seine Fantasy-Romane in einer realistischen Welt stellt. Drittens ein Sachbuch über Mythen und Sagen, weil es die Vorbilder seiner Fantasy-Reihe erklärt.",
+				"criteria": [
+					"Klassiker ergänzt",
+					"Gegenwart oder Sachbuch ergänzt",
+					"Jede Ergänzung begründet"
+				]
+			},
+			"2": {
+				"prompt": "Antworte Tom auf seine Begründung. Gehe auf beide Vorurteile ein und beziehe die neuen Formen der Literaturproduktion ein, etwa Literatur auf Plattformen oder Blogs.",
+				"model": "Du hast recht, dass Lesen Freude machen soll. Klassiker sind aber nicht automatisch langweilig: Die Ringparabel stellt eine Frage, die heute noch Streit auslöst, nämlich wie Religionen miteinander leben können. Und Sachbücher sind nicht nur für die Schule; ein gutes Sachbuch über Mythen zeigt dir, woher Drachen und Helden deiner Reihe kommen. Außerdem entstehen heute Geschichten auf Plattformen, an denen Leser mitschreiben. Probiere eine davon aus und vergleiche sie mit deiner Reihe.",
+				"criteria": [
+					"Beide Vorurteile widerlegt",
+					"Konkretes Beispiel",
+					"Digitale Literatur einbezogen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Lesejahr in drei Richtungen",
+			"steps": [
+				{
+					"label": "Klassik",
+					"text": "Drama und Inszenierung",
+					"detail": "Ein klassisches Drama wird im Unterricht gelesen und mit einer Inszenierung verglichen.",
+					"blocks": [
+						{
+							"text": "„Nathan der Weise“",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "aufgezeichnete Inszenierung",
+							"label": "Medienverbund",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gegenwart",
+					"text": "Roman und Hörbuch",
+					"detail": "Ein Roman des 21. Jahrhunderts, etwa als Hörbuch auf dem Schulweg.",
+					"blocks": [
+						{
+							"text": "Gegenwartsroman",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "Hörbuch",
+							"label": "Medienverbund",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Sachbuch",
+					"text": "ein Thema vertiefen",
+					"detail": "Ein Sachbuch erklärt ein Thema gründlich, zum Beispiel für die Projektwoche.",
+					"blocks": [
+						{
+							"text": "Sachbuch zur Projektwoche",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "Notizen und Exzerpt",
+							"label": "Weiterarbeit",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Fantasy, Band 4 bis 6",
+						"label": "Toms Liste",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Lies in diesem Schuljahr das Drama und eine weitere Ganzschrift vollständig. Stelle der Klasse ein Werk vor, das du außerhalb der Schule gelesen oder gehört hast, und erkläre, was es von deiner sonstigen Lektüre unterscheidet."
+	},
+	{
+		"id": "d10-deutungshypothese",
+		"stage": "lesen",
+		"title": "Deutungshypothesen entwickeln und mit Kontext prüfen",
+		"skill": "Formuliere eine erste Deutung, prüfe sie am Text und erweitere sie mit Zusatzinformationen zu Zeit, Leitideen oder Biografie.",
+		"bindings": [
+			"2.1",
+			"2.2"
+		],
+		"paragraphs": [
+			"Eine Deutungshypothese ist eine begründete Vermutung darüber, was ein Text bedeutet. Du formulierst sie nach dem ersten Lesen als Satz: „Das Gedicht zeigt …“. Dann prüfst du sie am Text: Welche Stellen stützen sie, welche widersprechen ihr? Eine gute Hypothese ist so offen, dass sie sich verändern darf, und so genau, dass man sie überprüfen kann. Literarische Texte sind oft mehrdeutig; deshalb können verschiedene Hypothesen gut begründet sein.",
+			"Zusatzinformationen schärfen die Deutung: Zeitbezug, Leitideen einer Epoche, Motive oder biografische Angaben. Beispiel: Andreas Gryphius' Sonett „Es ist alles eitel“ beginnt mit „DV sihst/ wohin du sihst nur Eitelkeit auff Erden.“ Erste Hypothese: Das Gedicht klagt über die Vergänglichkeit. Die Zusatzinformation, dass Gryphius im Dreißigjährigen Krieg aufwuchs und „eitel“ damals „nichtig, vergeblich“ bedeutete, schärft sie: Das Gedicht deutet erlebte Zerstörung als Zeichen, dass alles Irdische vergeht, und lenkt den Blick am Ende auf das Ewige."
+		],
+		"material": "Andreas Gryphius, Es ist alles eitel (Fassung 1658), Verse 1 bis 4 und 14:\n„DV sihst/ wohin du sihst nur Eitelkeit auff Erden.\nWas dieser heute baut/ reist jener morgen ein:\nWo itzund Städte stehn/ wird eine Wiesen seyn/\nAuff der ein Schäfers-Kind wird spielen mit den Herden.\n…\nNoch wil was ewig ist kein einig Mensch betrachten!“\nZusatzinformation: Gryphius lebte von 1616 bis 1664; seine Jugend fiel in den Dreißigjährigen Krieg (1618 bis 1648).",
+		"materialLabel": "Gedichtauszug · Wikisource",
+		"sourceIds": [
+			"gryphius",
+			"lehrplan"
+		],
+		"takeaway": "Formuliere nach dem ersten Lesen eine überprüfbare Deutungshypothese, belege sie am Text und schärfe sie mit Zusatzinformationen zu Zeit, Leitideen oder Biografie.",
+		"lehrplan": "D10 · 2.1 / 2.2",
+		"check": {
+			"wrong": "Eine Zusammenfassung des Inhalts",
+			"explanation": "Eine Deutungshypothese sagt, was ein Text bedeutet, nicht nur, was geschieht. Sie bleibt überprüfbar und darf sich beim Weiterlesen ändern."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Deutungshypothese zu den Gryphius-Versen ist überprüfbar und offen genug?",
+				"options": [
+					"„Das Gedicht zeigt, dass alles Irdische vergeht, und fordert dazu auf, auf das Ewige zu blicken.“",
+					"„In dem Gedicht geht es um Städte und Wiesen.“",
+					"„Das Gedicht ist schön, weil es sich reimt.“"
+				],
+				"answer": "„Das Gedicht zeigt, dass alles Irdische vergeht, und fordert dazu auf, auf das Ewige zu blicken.“",
+				"feedback": "Die Hypothese deutet den Text und lässt sich an Versen wie 2, 3 und 14 belegen. Die anderen Sätze beschreiben nur Inhalt oder Geschmack."
+			},
+			{
+				"prompt": "Welche Zusatzinformation schärft die Hypothese am meisten?",
+				"options": [
+					"„eitel“ bedeutete im 17. Jahrhundert „nichtig, vergeblich“, nicht „eingebildet“.",
+					"Gryphius schrieb mit der Hand.",
+					"Das Gedicht hat 14 Verse."
+				],
+				"answer": "„eitel“ bedeutete im 17. Jahrhundert „nichtig, vergeblich“, nicht „eingebildet“.",
+				"feedback": "Ohne diese Information würde man den Titel falsch verstehen. Die Wortbedeutung trägt die ganze Deutung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere eine Deutungshypothese zu den Gryphius-Versen und belege sie mit zwei Textstellen.",
+				"model": "Das Gedicht zeigt, dass alles, was Menschen auf der Erde schaffen, vergänglich ist. Das belegen die Verse „Was dieser heute baut/ reist jener morgen ein“ und „Wo itzund Städte stehn/ wird eine Wiesen seyn“: Selbst Städte verschwinden. Der letzte Vers kritisiert, dass trotzdem niemand das Ewige betrachten will.",
+				"criteria": [
+					"Hypothese als Deutung",
+					"Zwei Belege",
+					"Belege erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Zeige, wie die Zusatzinformationen zum Dreißigjährigen Krieg und zur Bedeutung von „eitel“ deine Hypothese verändern. Nenne, was die Information erklärt und wo sie ihre Grenze hat.",
+				"model": "Ohne Zusatzinformation könnte man den Titel als Kritik an eingebildeten Menschen lesen. Weil „eitel“ damals „nichtig“ bedeutete, wird klar: Alles Irdische ist vergeblich. Der Dreißigjährige Krieg erklärt, warum Bilder von zerstörten Städten und Asche so eindringlich wirken; Gryphius kannte solche Zerstörung. Die Grenze: Das Gedicht nennt keinen Krieg. Es deutet Zerstörung allgemein als Zeichen der Vergänglichkeit. Die Biografie stützt also die Hypothese, ersetzt aber nicht den Blick auf den Text.",
+				"criteria": [
+					"Veränderung der Hypothese",
+					"Kontext mit Textstelle verknüpft",
+					"Grenze benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Eine Hypothese wächst",
+			"steps": [
+				{
+					"label": "Erster Eindruck",
+					"text": "vorläufig formulieren",
+					"detail": "Nach dem ersten Lesen: Das Gedicht klagt über Vergänglichkeit.",
+					"blocks": [
+						{
+							"text": "Das Gedicht",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "klagt über Vergänglichkeit.",
+							"label": "Hypothese",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Am Text prüfen",
+					"text": "Belege suchen",
+					"detail": "Verse über Städte, Wiesen und Asche stützen die Hypothese; Vers 14 fügt den Blick auf das Ewige hinzu.",
+					"blocks": [
+						{
+							"text": "„Wo itzund Städte stehn …“",
+							"label": "Beleg",
+							"tone": "detail"
+						},
+						{
+							"text": "„was ewig ist“",
+							"label": "Erweiterung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Kontext nutzen",
+					"text": "Zeit und Wortbedeutung",
+					"detail": "Krieg und die alte Bedeutung von „eitel“ schärfen die Deutung: Alles Irdische ist nichtig.",
+					"blocks": [
+						{
+							"text": "eitel = nichtig",
+							"label": "Wortbedeutung",
+							"tone": "detail"
+						},
+						{
+							"text": "Dreißigjähriger Krieg",
+							"label": "Zeitbezug",
+							"tone": "detail"
+						},
+						{
+							"text": "Irdisches vergeht, Ewiges bleibt.",
+							"label": "geschärft",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„DV sihst/ wohin du sihst nur Eitelkeit auff Erden.“",
+						"label": "Vers 1",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Lies das vollständige Sonett auf Wikisource. Formuliert in der Klasse drei verschiedene Hypothesen und prüft, welche sich mit den meisten Versen belegen lässt."
+	},
+	{
+		"id": "d10-analytisch-lesen",
+		"stage": "lesen",
+		"title": "Analytisch lesen und Quellen kritisch prüfen",
+		"skill": "Wähle eine passende Lesestrategie, prüfe die Relevanz eines Textes und bewerte Internetseiten mit den Grundlagen der Quellenkritik.",
+		"bindings": [
+			"2.1",
+			"2.4"
+		],
+		"paragraphs": [
+			"Nicht jeder Text muss gleich gelesen werden. Beim orientierenden Lesen überfliegst du Überschriften und Anfänge, um die Relevanz für deine Fragestellung zu prüfen. Beim analytischen Lesen arbeitest du einen komplexen Text systematisch durch: Du markierst Thesen, nummerierst Argumente, notierst am Rand Fragen und Einwände. Das Verständnis eines längeren Textes hältst du in einem Exzerpt oder einem Portfolio fest, auch digital.",
+			"Bei Internetseiten wendest du die Grundlagen der Quellenkritik an: Wer ist verantwortlich (Impressum)? Mit welcher Absicht wird geschrieben, informieren, werben oder überzeugen? Sind Aussagen belegt, und ist der Text aktuell? Lassen sich die Angaben in einer zweiten, unabhängigen Quelle bestätigen? Beispiel: Eine Seite über Energiesparen stammt von einem Hersteller von Heizungen. Sie kann trotzdem richtige Informationen enthalten, aber du prüfst sie besonders sorgfältig, weil der Anbieter etwas verkaufen will. Reflektiere auch deine eigene Mediennutzung: Woher beziehst du Nachrichten, und wie viel Auswahl trifft ein Algorithmus für dich?"
+		],
+		"material": "Drei Treffer zur Recherchefrage „Wie wirkt sich Lärm auf das Lernen aus?“:\nA: Seite einer Universität, Artikel über eine Studie zu Lärm in Klassenzimmern, mit Datum, Autorin und Literaturangaben.\nB: Seite eines Herstellers von Kopfhörern: „Unsere Kopfhörer verdoppeln deine Konzentration! Jetzt bestellen.“ Ohne Belege, ohne Datum.\nC: Forumsbeitrag von „Nachteule99“: „Bei mir hilft laute Musik beim Lernen, also stimmt das mit dem Lärm nicht.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe zuerst die Relevanz, lies dann analytisch und halte dein Verständnis im Exzerpt fest. Bei Internetquellen fragst du nach Verantwortlichen, Absicht, Belegen, Aktualität und einer zweiten Quelle.",
+		"lehrplan": "D10 · 2.1 / 2.4",
+		"check": {
+			"wrong": "Die Zahl der Bilder auf der Seite",
+			"explanation": "Das Impressum zeigt, wer verantwortlich ist. Daraus lässt sich oft die Absicht einer Seite ableiten, etwa Information oder Werbung."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Treffer ist für eine Facharbeit zur Recherchefrage am besten geeignet?",
+				"options": [
+					"A, weil Verantwortliche, Datum und Belege genannt sind",
+					"B, weil die Aussage besonders deutlich ist",
+					"C, weil es eine persönliche Erfahrung ist"
+				],
+				"answer": "A, weil Verantwortliche, Datum und Belege genannt sind",
+				"feedback": "A erfüllt die Kriterien der Quellenkritik. B will verkaufen, C verallgemeinert eine Einzelerfahrung."
+			},
+			{
+				"prompt": "Was ist am Forumsbeitrag C das Hauptproblem?",
+				"options": [
+					"Er schließt von einer einzelnen Erfahrung auf alle Menschen.",
+					"Er ist zu lang.",
+					"Er stammt von einer Universität."
+				],
+				"answer": "Er schließt von einer einzelnen Erfahrung auf alle Menschen.",
+				"feedback": "Eine Einzelerfahrung kann eine Studie nicht widerlegen. Außerdem ist unklar, wer „Nachteule99“ ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Prüfe die Treffer B und C mit drei Fragen der Quellenkritik und begründe, warum du sie für die Facharbeit nicht als Beleg verwendest.",
+				"model": "Treffer B stammt von einem Hersteller, der Kopfhörer verkaufen will; die Absicht ist Werbung. Die Aussage „verdoppeln deine Konzentration“ ist nicht belegt, und ein Datum fehlt. Treffer C stammt von einer unbekannten Person; die Aussage beruht auf einer Einzelerfahrung und wird unzulässig verallgemeinert. Beide Treffer taugen nicht als Beleg, weil Verantwortliche, Absicht und Belege nicht den Anforderungen genügen.",
+				"criteria": [
+					"Verantwortliche geprüft",
+					"Absicht erkannt",
+					"Belege geprüft"
+				]
+			},
+			"2": {
+				"prompt": "Beschreibe, wie du Treffer A analytisch liest und dein Verständnis festhältst. Nenne außerdem, wie du die zentrale Aussage in einer zweiten Quelle überprüfst.",
+				"model": "Zuerst lese ich Überschrift, Zusammenfassung und Fazit, um zu prüfen, ob der Artikel meine Frage beantwortet. Dann lese ich ihn Absatz für Absatz, markiere die zentrale These, nummeriere die Ergebnisse der Studie und notiere am Rand Fragen, etwa wie viele Klassen untersucht wurden. In einem Exzerpt halte ich Quelle, These, Ergebnisse und ein wörtliches Zitat mit Seitenangabe fest. Die zentrale Aussage überprüfe ich in einer zweiten, unabhängigen Quelle, zum Beispiel in einem Fachartikel einer anderen Hochschule.",
+				"criteria": [
+					"Relevanz zuerst geprüft",
+					"Analytische Schritte",
+					"Zweite Quelle eingeplant"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Treffer im Quellencheck",
+			"steps": [
+				{
+					"label": "Universität",
+					"text": "belegt und datiert",
+					"detail": "Verantwortliche, Datum und Literaturangaben sind genannt. Die Absicht ist Information.",
+					"blocks": [
+						{
+							"text": "Autorin, Datum, Belege",
+							"label": "Kriterien",
+							"tone": "predicate"
+						},
+						{
+							"text": "informieren",
+							"label": "Absicht",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Hersteller",
+					"text": "Werbung",
+					"detail": "Die Seite will verkaufen. Die Aussage ist übertrieben und nicht belegt.",
+					"blocks": [
+						{
+							"text": "„verdoppeln deine Konzentration“",
+							"label": "Behauptung",
+							"tone": "detail"
+						},
+						{
+							"text": "verkaufen",
+							"label": "Absicht",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Forum",
+					"text": "Einzelerfahrung",
+					"detail": "Eine anonyme Einzelerfahrung wird verallgemeinert. Sie belegt nichts über alle Lernenden.",
+					"blocks": [
+						{
+							"text": "„bei mir hilft laute Musik“",
+							"label": "Erfahrung",
+							"tone": "detail"
+						},
+						{
+							"text": "unbekannt",
+							"label": "Verantwortlich",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wie wirkt sich Lärm auf das Lernen aus?",
+						"label": "Recherchefrage",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Führe eine Woche lang ein Medientagebuch: Woher stammen deine Nachrichten, und wie viele hast du selbst gesucht, wie viele hat dir eine App vorgeschlagen? Vergleicht eure Ergebnisse in der Klasse."
+	},
+	{
+		"id": "d10-aufklaerung-kant",
+		"stage": "lesen",
+		"title": "Die Aufklärung: Kants Antwort auf die Frage nach der Mündigkeit",
+		"skill": "Erschließe Kants Definition der Aufklärung und ihre Bedeutung für Politik, Gesellschaft und den einzelnen Menschen.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Die Aufklärung ist eine Epoche im 18. Jahrhundert, in der Denker forderten, sich auf die eigene Vernunft statt auf Autoritäten zu verlassen. Immanuel Kant beantwortete 1784 die Frage „Was ist Aufklärung?“ mit dem Satz: „Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit.“ Unmündigkeit ist das Unvermögen, den eigenen Verstand ohne Leitung eines anderen zu gebrauchen. Selbst verschuldet ist sie, wenn es nicht am Verstand fehlt, sondern an Entschluss und Mut.",
+			"Daraus folgt Kants Wahlspruch „Sapere aude!“, auf Deutsch: „Habe Muth dich deines eigenen Verstandes zu bedienen!“ Als Ursachen der Unmündigkeit nennt er Faulheit und Feigheit: Es ist bequem, andere für sich denken zu lassen. Die Ideen der Aufklärung wirken bis heute: in der Politik als Forderung nach Grundrechten und Mitbestimmung, in der Gesellschaft als Toleranz und Bildung für alle, für den Einzelnen als Aufgabe, selbst zu prüfen, statt nur zu glauben. Beispiel: Wer eine Nachricht nicht ungeprüft weiterleitet, sondern selbst nachdenkt und nachprüft, handelt im Sinne Kants."
+		],
+		"material": "Immanuel Kant, Beantwortung der Frage: Was ist Aufklärung? (1784), Anfang:\n„Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit. Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen. Selbstverschuldet ist diese Unmündigkeit, wenn die Ursache derselben nicht am Mangel des Verstandes, sondern der Entschließung und des Muthes liegt, sich seiner ohne Leitung eines andern zu bedienen.“",
+		"materialLabel": "Textauszug · Wikisource",
+		"sourceIds": [
+			"kant",
+			"lehrplan"
+		],
+		"takeaway": "Aufklärung ist nach Kant der Ausgang aus selbst verschuldeter Unmündigkeit. Ihr Wahlspruch lautet „Sapere aude!“: Habe Mut, dich deines eigenen Verstandes zu bedienen.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Wenn der Verstand fehlt",
+			"explanation": "Selbst verschuldet ist Unmündigkeit, wenn der Verstand vorhanden ist, aber Entschluss und Mut fehlen, ihn ohne fremde Leitung zu gebrauchen."
+		},
+		"cases": [
+			{
+				"prompt": "Lena lässt sich jede Meinung zu Politik von einem Influencer vorgeben, obwohl sie sich selbst informieren könnte. Wie würde Kant das nennen?",
+				"options": [
+					"Selbst verschuldete Unmündigkeit aus Bequemlichkeit",
+					"Mündigkeit, weil sie sich eine Meinung gebildet hat",
+					"Aufklärung, weil sie das Internet nutzt"
+				],
+				"answer": "Selbst verschuldete Unmündigkeit aus Bequemlichkeit",
+				"feedback": "Lena hat Verstand und Zugang zu Informationen, lässt aber andere für sich denken. Kant nennt Faulheit und Feigheit als Ursachen."
+			},
+			{
+				"prompt": "Welche heutige Forderung geht am deutlichsten auf die Ideen der Aufklärung zurück?",
+				"options": [
+					"Jeder Mensch hat das Recht, seine Meinung frei zu äußern.",
+					"Herrscher sollen allein über ihre Untertanen bestimmen.",
+					"Bildung soll nur wenigen vorbehalten sein."
+				],
+				"answer": "Jeder Mensch hat das Recht, seine Meinung frei zu äußern.",
+				"feedback": "Wer selbst denkt, braucht die Freiheit, Gedanken öffentlich zu äußern. Die anderen Forderungen widersprechen der Aufklärung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre Kants Definition der Aufklärung in eigenen Worten und erläutere sie an einem Beispiel aus deinem Alltag.",
+				"model": "Kant meint, dass Menschen oft andere für sich denken lassen, obwohl sie selbst urteilen könnten. Das nennt er selbst verschuldete Unmündigkeit, weil nicht der Verstand fehlt, sondern der Mut. Aufklärung heißt, diesen Zustand zu verlassen. Beispiel: Wenn in der Klassengruppe ein Gerücht über eine Schulschließung kursiert, prüfe ich es auf der Seite der Schule, statt es weiterzuleiten. Damit gebrauche ich meinen eigenen Verstand.",
+				"criteria": [
+					"Definition in eigenen Worten",
+					"Begriff selbst verschuldet erklärt",
+					"Passendes Alltagsbeispiel"
+				]
+			},
+			"2": {
+				"prompt": "Erläutere die Bedeutung der Aufklärung für Politik, Gesellschaft und den einzelnen Menschen. Nenne zu jedem Bereich ein Beispiel und beziehe dich auf Kants Text.",
+				"model": "Für die Politik bedeutet Aufklärung, dass Menschen mündige Bürger sind, die mitentscheiden dürfen; daraus erwachsen Grundrechte und Wahlen. Für die Gesellschaft bedeutet sie Bildung für alle und Toleranz, denn wer selbst denkt, muss auch andere Überzeugungen aushalten, wie Lessings Ringparabel zeigt. Für den Einzelnen ist sie eine Aufgabe: Kants „Sapere aude!“ verlangt Mut, Autoritäten zu prüfen, statt ihnen bequem zu folgen. Weil Faulheit und Feigheit nach Kant immer wieder verführen, ist Aufklärung kein abgeschlossener Zustand, sondern ein fortwährender Prozess.",
+				"criteria": [
+					"Drei Bereiche erläutert",
+					"Je ein Beispiel",
+					"Bezug auf Kants Text"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Kants Definition in Bausteinen",
+			"steps": [
+				{
+					"label": "Aufklärung",
+					"text": "ein Ausgang",
+					"detail": "Aufklärung ist eine Bewegung: Man verlässt einen Zustand. Sie geschieht nicht von selbst.",
+					"blocks": [
+						{
+							"text": "Aufklärung ist",
+							"label": "Begriff",
+							"tone": "subject"
+						},
+						{
+							"text": "der Ausgang",
+							"label": "Bewegung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Unmündigkeit",
+					"text": "nicht selbst denken",
+					"detail": "Unmündig ist, wer seinen Verstand nur unter fremder Leitung gebraucht.",
+					"blocks": [
+						{
+							"text": "aus der Unmündigkeit",
+							"label": "Zustand",
+							"tone": "subject"
+						},
+						{
+							"text": "ohne Leitung eines anderen?",
+							"label": "Prüffrage",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "selbst verschuldet",
+					"text": "Mut fehlt",
+					"detail": "Nicht der Verstand fehlt, sondern Entschluss und Mut. Daher der Wahlspruch „Sapere aude!“.",
+					"blocks": [
+						{
+							"text": "selbst verschuldet",
+							"label": "Ursache",
+							"tone": "predicate"
+						},
+						{
+							"text": "Faulheit und Feigheit",
+							"label": "nach Kant",
+							"tone": "detail"
+						},
+						{
+							"text": "Sapere aude!",
+							"label": "Wahlspruch",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Was ist Aufklärung?“",
+						"label": "Frage von 1784",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Lies Kants ganzen Aufsatz auf Wikisource und exzerpiere die Stelle über den „öffentlichen Gebrauch“ der Vernunft. Diskutiert in der Klasse, was er für soziale Netzwerke heute bedeuten könnte."
+	},
+	{
+		"id": "d10-ringparabel",
+		"stage": "lesen",
+		"title": "Lessings Ringparabel: Toleranz als Aufgabe",
+		"skill": "Erschließe die Ringparabel als Antwort der Aufklärung auf die Wahrheitsfrage der Religionen und deute den Rat des Richters.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"In Lessings Drama „Nathan der Weise“ (1779) fragt Sultan Saladin den jüdischen Kaufmann Nathan, welche der drei Religionen, Judentum, Christentum oder Islam, die wahre sei. Nathan antwortet mit einer Parabel: Ein Mann besitzt einen Ring, der vor Gott und Menschen angenehm macht, wenn man ihn in dieser Zuversicht trägt. Er vererbt ihn stets dem liebsten Sohn. Ein Vater liebt seine drei Söhne gleich, lässt zwei Kopien anfertigen und gibt jedem einen Ring. Nach seinem Tod streiten die Söhne vor Gericht, wer den echten besitzt.",
+			"Der Richter fällt kein Urteil, sondern gibt einen Rat: Jeder soll glauben, seinen echten Ring zu haben, und dessen Kraft durch sein Handeln beweisen: „Es eifre jeder seiner unbestochnen / Von Vorurteilen freien Liebe nach!“ Die Parabel überträgt die Frage nach der wahren Religion auf eine Geschichte. Ihre Deutung im Sinne der Aufklärung: Welche Religion wahr ist, lässt sich nicht beweisen; erkennbar wird ihr Wert an Menschlichkeit, Sanftmut und Wohltun. Toleranz ist dabei kein bloßes Dulden, sondern ein Wettstreit im guten Handeln."
+		],
+		"material": "Rat des Richters (Lessing, Nathan der Weise, Dritter Aufzug, siebenter Auftritt, Auszug):\n„So glaube jeder sicher seinen Ring\nDen echten. […]\nEs eifre jeder seiner unbestochnen\nVon Vorurteilen freien Liebe nach!\nEs strebe von euch jeder um die Wette,\nDie Kraft des Steins in seinem Ring' an Tag\nZu legen! komme dieser Kraft mit Sanftmut,\nMit herzlicher Verträglichkeit, mit Wohltun,\nMit innigster Ergebenheit in Gott\nZu Hilf'!“",
+		"materialLabel": "Textauszug · Projekt Gutenberg",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "In der Ringparabel steht der Ring für die Religion. Der Richter entscheidet nicht, welcher echt ist: Jeder soll den Wert seines Glaubens durch vorurteilsfreie Liebe und gutes Handeln zeigen.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Er erklärt den Ring des ältesten Sohnes für echt.",
+			"explanation": "Der Richter fällt kein Urteil. Er rät jedem, an seinen Ring zu glauben und dessen Kraft durch gutes Handeln zu beweisen."
+		},
+		"cases": [
+			{
+				"prompt": "Warum antwortet Nathan dem Sultan mit einer Geschichte statt mit einem Urteil?",
+				"options": [
+					"Weil sich die Wahrheitsfrage nicht beweisen lässt und eine direkte Antwort jemanden kränken würde",
+					"Weil er die Frage nicht verstanden hat",
+					"Weil der Sultan ausdrücklich ein Märchen bestellt hat"
+				],
+				"answer": "Weil sich die Wahrheitsfrage nicht beweisen lässt und eine direkte Antwort jemanden kränken würde",
+				"feedback": "Die Parabel überträgt die Frage auf eine Geschichte und lässt Saladin die Antwort selbst finden, ohne dass Nathan einen Glauben abwertet."
+			},
+			{
+				"prompt": "Welche Deutung des Rates passt am besten zur Aufklärung?",
+				"options": [
+					"Toleranz heißt, im Wettstreit um gutes Handeln die anderen Religionen gelten zu lassen.",
+					"Alle Religionen sind gleichgültig und sollten abgeschafft werden.",
+					"Nur wer den echten Ring hat, darf herrschen."
+				],
+				"answer": "Toleranz heißt, im Wettstreit um gutes Handeln die anderen Religionen gelten zu lassen.",
+				"feedback": "Der Richter fordert „Verträglichkeit“ und „Wohltun“. Er schafft die Ringe nicht ab und bevorzugt keinen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib den Inhalt der Ringparabel in fünf bis sechs Sätzen wieder und erkläre, wofür Vater, Ringe und Söhne stehen.",
+				"model": "Ein Mann besitzt einen Ring, der vor Gott und Menschen angenehm macht, und vererbt ihn immer an den liebsten Sohn. Ein Vater liebt seine drei Söhne gleich und hat jedem den Ring versprochen. Er lässt zwei gleiche Kopien anfertigen und gibt jedem Sohn einen Ring. Nach seinem Tod streiten die Söhne, wessen Ring echt ist, und gehen vor Gericht. Der Richter rät jedem, die Kraft seines Rings durch gutes Handeln zu zeigen. Der Vater steht für Gott, die Ringe für die drei Religionen und die Söhne für ihre Anhänger.",
+				"criteria": [
+					"Inhalt vollständig",
+					"Präsens und eigene Worte",
+					"Bildebene erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Deute den Rat des Richters im Zusammenhang der Aufklärung. Beziehe zwei Textstellen ein und nimm Stellung, ob die Botschaft heute noch trägt.",
+				"model": "Der Richter beantwortet die Wahrheitsfrage nicht, weil sie sich nicht beweisen lässt; das entspricht dem Denken der Aufklärung, die nur gelten lässt, was der Verstand prüfen kann. Stattdessen verlegt er den Beweis ins Handeln: Jeder soll der „von Vorurteilen freien Liebe“ nacheifern und der Kraft seines Rings „mit Sanftmut“ und „Wohltun“ zu Hilfe kommen. Toleranz wird so zu einem Wettstreit im Guten. Ich halte die Botschaft für aktuell, weil religiöse und weltanschauliche Konflikte bis heute oft mit dem Anspruch auf alleinige Wahrheit geführt werden. Die Parabel zeigt, dass man an seinem Glauben festhalten und trotzdem andere achten kann.",
+				"criteria": [
+					"Bezug zur Aufklärung",
+					"Zwei Textstellen",
+					"Begründete Stellungnahme"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Der Weg des Rings",
+			"steps": [
+				{
+					"label": "Erbe",
+					"text": "dem liebsten Sohn",
+					"detail": "Der Ring wird über Generationen an den liebsten Sohn vererbt und macht ihn zum Haupt des Hauses.",
+					"blocks": [
+						{
+							"text": "Ring mit geheimer Kraft",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "die wahre Religion?",
+							"label": "Sache",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Streit",
+					"text": "drei gleiche Ringe",
+					"detail": "Der Vater liebt drei Söhne gleich und lässt Kopien machen. Keiner kann den echten Ring beweisen.",
+					"blocks": [
+						{
+							"text": "drei Ringe, drei Söhne",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Judentum, Christentum, Islam",
+							"label": "Sache",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rat",
+					"text": "Beweis durch Tun",
+					"detail": "Der Richter verlegt den Beweis ins Handeln: Liebe, Sanftmut, Verträglichkeit, Wohltun.",
+					"blocks": [
+						{
+							"text": "„Es eifre jeder …“",
+							"label": "Rat",
+							"tone": "predicate"
+						},
+						{
+							"text": "Toleranz als Wettstreit im Guten",
+							"label": "Deutung",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Welche Religion ist die wahre?",
+						"label": "Saladins Frage",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Ring mit Kraft",
+					"Erbe an den liebsten Sohn",
+					"drei gleiche Ringe",
+					"Streit vor Gericht",
+					"Rat des Richters"
+				],
+				"active": [
+					1,
+					3,
+					4
+				]
+			}
+		},
+		"extension": "Lies den ganzen siebenten Auftritt des Dritten Aufzugs und achte darauf, wie Saladin reagiert. Diskutiert, ob der Rat des Richters auch für Konflikte zwischen nicht religiösen Weltanschauungen gilt."
+	},
+	{
+		"id": "d10-novelle-rahmen",
+		"stage": "lesen",
+		"title": "Die Novelle: unerhörte Begebenheit, Rahmen und Binnenerzählung",
+		"skill": "Bestimme Merkmale der Novelle und untersuche die Erzählebenen von Storms „Schimmelreiter“.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Die Novelle ist eine mittellange Erzählung, die eine außergewöhnliche Begebenheit straff und auf einen Wendepunkt hin erzählt. Goethe sagte 1827 im Gespräch mit Johann Peter Eckermann, eine Novelle sei „eine sich ereignete, unerhörte Begebenheit“. Typisch sind außerdem ein zentraler Konflikt, ein Leitmotiv oder Dingsymbol, das an wichtigen Stellen wiederkehrt, und oft eine Rahmenerzählung.",
+			"In einer Rahmenerzählung wird erzählt, wie eine Geschichte erzählt wird; die eingebettete Geschichte heißt Binnenerzählung. Theodor Storms Novelle „Der Schimmelreiter“ (1888) hat mehrere Ebenen: Ein Erzähler erinnert sich, wie er als Junge bei seiner Urgroßmutter eine Geschichte in einer Zeitschrift las. Darin reitet ein Reisender bei Sturm auf einem Deich, sieht eine gespenstische Gestalt auf einem Schimmel und kehrt in ein Wirtshaus ein. Dort erzählt ein Schulmeister die Geschichte des Deichgrafen Hauke Haien. Die Rahmen lassen offen, wie zuverlässig das Erzählte ist: Der Deichgraf kündigt an, der Schulmeister erzähle die Geschichte „freilich nur in seiner Weise“, und der Spuk bleibt zwischen Aberglaube und Wirklichkeit."
+		],
+		"material": "Theodor Storm, Der Schimmelreiter (1888), erster Satz:\n„Was ich zu berichten beabsichtige, ist mir vor reichlich einem halben Jahrhundert im Hause meiner Urgroßmutter, der alten Frau Senator Feddersen, kund geworden, während ich, an ihrem Lehnstuhl sitzend, mich mit dem Lesen eines in blaue Pappe eingebundenen Zeitschriftenheftes beschäftigte“\nSpäter im Wirtshaus sagt der Deichgraf: „Unser Schulmeister […] wird von uns hier Ihnen das am besten erzählen können; freilich nur in seiner Weise“.",
+		"materialLabel": "Textauszug · Wikisource",
+		"sourceIds": [
+			"storm",
+			"eckermann",
+			"lehrplan"
+		],
+		"takeaway": "Die Novelle erzählt eine „unerhörte Begebenheit“ straff auf einen Wendepunkt hin. Eine Rahmenerzählung umschließt die Binnenerzählung und lässt fragen, wie zuverlässig erzählt wird.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Ein Gedicht mit vierzehn Versen",
+			"explanation": "Goethe nennt die Novelle „eine sich ereignete, unerhörte Begebenheit“: ein außergewöhnliches Ereignis, das als wirklich geschehen erzählt wird."
+		},
+		"cases": [
+			{
+				"prompt": "Wer erzählt im „Schimmelreiter“ die Geschichte von Hauke Haien?",
+				"options": [
+					"Ein Schulmeister im Wirtshaus",
+					"Hauke Haien selbst in der Ich-Form",
+					"Die Urgroßmutter"
+				],
+				"answer": "Ein Schulmeister im Wirtshaus",
+				"feedback": "Der Schulmeister ist der Erzähler der Binnenerzählung. Die Urgroßmutter gehört zum äußersten Rahmen."
+			},
+			{
+				"prompt": "Welche Wirkung haben die mehreren Rahmen?",
+				"options": [
+					"Sie schaffen Abstand und lassen offen, ob der Spuk wirklich geschah.",
+					"Sie machen die Geschichte kürzer.",
+					"Sie beweisen, dass alles genau so passiert ist."
+				],
+				"answer": "Sie schaffen Abstand und lassen offen, ob der Spuk wirklich geschah.",
+				"feedback": "Jede Ebene ist eine Weitergabe. Der Schulmeister erzählt, wie der Deichgraf sagt, „in seiner Weise“; Gewissheit gibt es nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Erzählebenen des „Schimmelreiters“ von außen nach innen und nenne zu jeder Ebene, wer erzählt oder liest.",
+				"model": "Erste Ebene: Ein Ich-Erzähler erinnert sich, wie er vor über fünfzig Jahren bei seiner Urgroßmutter ein Zeitschriftenheft las. Zweite Ebene: In der Geschichte des Heftes erzählt ein Reisender, wie er bei Sturm auf einem Deich reitet und in ein Wirtshaus einkehrt. Dritte Ebene: Im Wirtshaus erzählt der Schulmeister die Geschichte des Deichgrafen Hauke Haien. Das ist die Binnenerzählung.",
+				"criteria": [
+					"Drei Ebenen",
+					"Richtige Reihenfolge",
+					"Erzähler jeweils genannt"
+				]
+			},
+			"2": {
+				"prompt": "Prüfe, inwiefern der „Schimmelreiter“ Goethes Bestimmung der Novelle entspricht. Erkläre außerdem, welche Funktion der Rahmen für die Deutung der Spukgeschichte hat.",
+				"model": "Goethe bestimmt die Novelle als „eine sich ereignete, unerhörte Begebenheit“. Im „Schimmelreiter“ ist das Unerhörte die Erscheinung des toten Deichgrafen auf seinem Schimmel und Hauke Haiens Schicksal in der Sturmflut. Die Rahmen geben vor, dass sich die Geschichte wirklich ereignet hat, denn sie wird von Erzähler zu Erzähler weitergegeben. Zugleich schaffen sie Abstand: Der Schulmeister erzählt nach den Worten des Deichgrafen „in seiner Weise“, und andere Dorfbewohner glauben an Spuk. So bleibt offen, ob es Gespenster gibt oder ob der Aberglaube der Dorfgemeinschaft die Geschichte formt. Diese Offenheit ist eine Deutungsaufgabe für die Leser.",
+				"criteria": [
+					"Goethes Bestimmung angewandt",
+					"Funktion des Rahmens",
+					"Offenheit der Deutung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Ebenen im „Schimmelreiter“",
+			"steps": [
+				{
+					"label": "Äußerer Rahmen",
+					"text": "Erinnerung an die Lektüre",
+					"detail": "Ein Erzähler erinnert sich an ein Zeitschriftenheft, das er als Junge bei der Urgroßmutter las.",
+					"blocks": [
+						{
+							"text": "Zeitschriftenheft in blauer Pappe",
+							"label": "Ebene 1",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Innerer Rahmen",
+					"text": "Reisender im Wirtshaus",
+					"detail": "Ein Reisender sieht bei Sturm eine Gestalt auf einem Schimmel und hört im Wirtshaus die Geschichte.",
+					"blocks": [
+						{
+							"text": "Reisender auf dem Deich",
+							"label": "Ebene 2",
+							"tone": "subject"
+						},
+						{
+							"text": "Schulmeister erzählt",
+							"label": "Übergang",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Binnenerzählung",
+					"text": "Hauke Haien",
+					"detail": "Der Schulmeister erzählt vom Aufstieg und Untergang des Deichgrafen Hauke Haien.",
+					"blocks": [
+						{
+							"text": "Hauke Haien und der neue Deich",
+							"label": "Ebene 3",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Was ich zu berichten beabsichtige …“",
+						"label": "Anfang",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Erzähler bei der Urgroßmutter",
+					"Reisender auf dem Deich",
+					"Wirtshaus",
+					"Geschichte Hauke Haiens",
+					"Rückkehr in den Rahmen"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			}
+		},
+		"extension": "Lies den „Schimmelreiter“ als Ganzschrift. Markiere beim Lesen jede Stelle, an der die Binnenerzählung unterbrochen wird, und notiere, was die Unterbrechung bewirkt."
+	},
+	{
+		"id": "d10-raumsemantik-motive",
+		"stage": "lesen",
+		"title": "Raumsemantik und Motive deuten",
+		"skill": "Deute, wie Räume, Grenzen und wiederkehrende Motive in einer Novelle Bedeutung tragen.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Räume in einer Erzählung sind nicht nur Kulisse. Die Raumsemantik fragt, welche Bedeutung Räume tragen: Oft stehen sich zwei Räume gegenüber, etwa Ordnung und Chaos, Gemeinschaft und Einsamkeit, und eine Grenze trennt sie. Wer diese Grenze überschreitet, löst ein Ereignis aus. Ein Motiv ist ein wiederkehrendes Bild oder eine Situation mit Bedeutung, zum Beispiel ein Tier, ein Gegenstand oder das Wetter. Kehrt es an Schlüsselstellen wieder, spricht man von einem Leitmotiv.",
+			"Beispiel „Der Schimmelreiter“: Schon zu Beginn reitet der Reisende auf einem Deich; links liegt die öde Marsch, rechts das Wattenmeer der Nordsee mit gelbgrauen Wellen. Der Deich ist die Grenze zwischen dem geschützten Land der Menschen und dem bedrohlichen Meer. Hauke Haien will diese Grenze mit einem neuen Deich weiter ins Meer verlegen und Ordnung gegen die Natur durchsetzen. Der Schimmel ist ein Leitmotiv: Er erscheint an Wendepunkten und verbindet Haukes Aufstieg mit dem Aberglauben des Dorfes."
+		],
+		"material": "Theodor Storm, Der Schimmelreiter (1888), Ritt des Reisenden (Auszug):\n„Zur Linken hatte ich jetzt schon seit über einer Stunde die öde, bereits von allem Vieh geleerte Marsch, zur Rechten, und zwar in unbehaglichster Nähe, das Wattenmeer der Nordsee; […] ich sah nichts als die gelbgrauen Wellen, die unaufhörlich wie mit Wuthgebrüll an den Deich hinaufschlugen“",
+		"materialLabel": "Textauszug · Wikisource",
+		"sourceIds": [
+			"storm",
+			"lehrplan"
+		],
+		"takeaway": "Raumsemantik deutet Räume und Grenzen: Wer eine Grenze überschreitet, löst ein Ereignis aus. Ein Leitmotiv kehrt an Schlüsselstellen wieder und verbindet sie.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Ein einmal erwähnter Nebengegenstand",
+			"explanation": "Ein Leitmotiv kehrt an Schlüsselstellen wieder. Durch die Wiederholung verbindet es diese Stellen und trägt Bedeutung."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Gegenüberstellung zeigt der Auszug?",
+				"options": [
+					"Leere Marsch links, tobendes Meer rechts, dazwischen der Deich",
+					"Eine belebte Stadt und ein stiller Wald",
+					"Ein warmes Haus und ein kalter Garten"
+				],
+				"answer": "Leere Marsch links, tobendes Meer rechts, dazwischen der Deich",
+				"feedback": "Der Reisende reitet genau auf der Grenze. Das Meer wird mit „Wuthgebrüll“ wie ein angreifendes Tier dargestellt."
+			},
+			{
+				"prompt": "Was zeigt die Personifikation „wie mit Wuthgebrüll“?",
+				"options": [
+					"Das Meer erscheint als feindliche, lebendige Macht gegen den Deich.",
+					"Das Meer ist ruhig und freundlich.",
+					"Der Reisende ist wütend."
+				],
+				"answer": "Das Meer erscheint als feindliche, lebendige Macht gegen den Deich.",
+				"feedback": "Der Vergleich mit Gebrüll macht die Wellen zu Angreifern. So wird die Bedrohung des Menschenraums spürbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe die beiden Räume im Auszug und erkläre, welche Bedeutung der Deich als Grenze hat. Belege mit zwei Textstellen.",
+				"model": "Links liegt „die öde, bereits von allem Vieh geleerte Marsch“, das Land der Menschen, das jetzt verlassen und schutzlos wirkt. Rechts liegt „in unbehaglichster Nähe“ das Wattenmeer, dessen Wellen „wie mit Wuthgebrüll“ gegen den Deich schlagen. Der Deich ist die Grenze zwischen dem geschützten Menschenraum und der feindlichen Natur. Dass der Reisende genau darauf reitet, zeigt, wie dünn diese Grenze ist.",
+				"criteria": [
+					"Beide Räume beschrieben",
+					"Grenze gedeutet",
+					"Zwei Belege"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre an der Figur Hauke Haien, was es bedeutet, die Grenze zwischen Land und Meer verschieben zu wollen. Deute auch den Schimmel als Leitmotiv.",
+				"model": "Hauke Haien will einen neuen Deich weiter draußen bauen und dem Meer Land abringen. Raumsemantisch überschreitet er damit die Grenze zwischen Menschen und Naturgewalt: Er setzt Vernunft und Planung gegen das Meer und gegen das Misstrauen der Dorfgemeinschaft. Der Schimmel begleitet diesen Weg als Leitmotiv. Er erscheint an Wendepunkten und wird vom Dorf mit Spuk verbunden. So verknüpft das Motiv Haukes Fortschrittsdenken mit dem Aberglauben seiner Umgebung, und sein Untergang in der Sturmflut zeigt, wie gefährlich die Grenzüberschreitung ist.",
+				"criteria": [
+					"Grenzüberschreitung erklärt",
+					"Leitmotiv gedeutet",
+					"Bezug zum Konflikt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Zwei Räume und eine Grenze",
+			"steps": [
+				{
+					"label": "Marsch",
+					"text": "Land der Menschen",
+					"detail": "Die Marsch ist bewirtschaftetes, geschütztes Land. Im Sturm wirkt sie „öde“ und verlassen.",
+					"blocks": [
+						{
+							"text": "„öde, … geleerte Marsch“",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "Ordnung, Arbeit, Schutz",
+							"label": "Bedeutung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Deich",
+					"text": "die Grenze",
+					"detail": "Der Deich trennt die Räume. Wer ihn verschiebt, löst das zentrale Ereignis aus.",
+					"blocks": [
+						{
+							"text": "der Reisende reitet auf dem Deich",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "dünne Grenze, Ort der Entscheidung",
+							"label": "Bedeutung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Meer",
+					"text": "Naturgewalt",
+					"detail": "Das Meer erscheint als lebendige, feindliche Macht.",
+					"blocks": [
+						{
+							"text": "„wie mit Wuthgebrüll“",
+							"label": "Text",
+							"tone": "detail"
+						},
+						{
+							"text": "Chaos, Bedrohung, Tod",
+							"label": "Bedeutung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ein Ritt bei Unwetter",
+						"label": "Situation",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Zeichne beim Lesen des „Schimmelreiters“ eine Raumskizze mit Dorf, altem Deich, neuem Deich und Meer. Trage ein, an welchen Stellen der Schimmel erscheint."
+	},
+	{
+		"id": "d10-zeit-fokalisierung",
+		"stage": "lesen",
+		"title": "Zeitliche Ordnung und Fokalisierung untersuchen",
+		"skill": "Untersuche Rückblenden, Vorausdeutungen, Zeitraffung und Zeitdehnung und bestimme, aus wessen Wahrnehmung erzählt wird.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Die zeitliche Ordnung beschreibt, in welcher Reihenfolge Ereignisse erzählt werden. Neben dem chronologischen Erzählen gibt es Rückblenden (Ereignisse der Vergangenheit werden nachgeholt) und Vorausdeutungen (Späteres wird angekündigt). Das Verhältnis von Erzählzeit und erzählter Zeit zeigt das Tempo: Bei der Zeitraffung werden Jahre in einem Satz erzählt, bei der Zeitdehnung braucht das Erzählen länger als das Geschehen, etwa wenn Gedanken in einem Augenblick ausgebreitet werden.",
+			"Die Fokalisierung beantwortet die Frage, wer wahrnimmt. Bei der Nullfokalisierung weiß der Erzähler mehr als jede Figur. Bei der internen Fokalisierung wird aus der Wahrnehmung einer Figur erzählt; der Leser weiß so viel wie sie. Bei der externen Fokalisierung sieht der Leser nur das Äußere, wie eine Kamera. Beispiel: „Hauke sah auf das Wasser; es stieg, und er wusste nicht, ob der Deich halten würde“ ist intern fokalisiert. „Er stand am Deich und sah auf das Wasser“ ist extern fokalisiert. „Er ahnte nicht, dass es seine letzte Nacht war“ ist eine Vorausdeutung eines allwissenden Erzählers."
+		],
+		"material": "Erzählanfang (Übungstext):\n„Drei Jahre lang baute das Dorf am neuen Deich; Sommer und Winter vergingen über der Arbeit. Dann kam die Nacht im Oktober. Merle stand am Fenster und hörte den Wind. War das ein Ruf? Sie presste die Stirn an die kalte Scheibe, sah nichts als Schwarz, dachte an ihren Bruder draußen am Deich, an sein Lachen am Morgen, an den Streit vom Vortag, den sie nicht mehr beilegen konnte. Später sollte sie sagen, sie habe in diesem Augenblick alles gewusst.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Untersuche die Reihenfolge (chronologisch, Rückblende, Vorausdeutung), das Tempo (Zeitraffung, Zeitdehnung) und die Fokalisierung: Wer nimmt wahr, und wie viel weiß der Leser?",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Rückblende",
+			"explanation": "Bei der Zeitdehnung dauert das Erzählen länger als das Geschehen. Merles Gedanken in einem Augenblick werden ausführlich ausgebreitet."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Erzähltempo zeigt der erste Satz „Drei Jahre lang baute das Dorf am neuen Deich“?",
+				"options": [
+					"Zeitraffung",
+					"Zeitdehnung",
+					"Zeitdeckung"
+				],
+				"answer": "Zeitraffung",
+				"feedback": "Drei Jahre werden in einem Satz zusammengefasst. Die Erzählzeit ist viel kürzer als die erzählte Zeit."
+			},
+			{
+				"prompt": "Was ist der letzte Satz „Später sollte sie sagen, sie habe in diesem Augenblick alles gewusst“?",
+				"options": [
+					"Eine Vorausdeutung, die Spannung auf ein Unglück erzeugt",
+					"Eine Rückblende auf den Streit",
+					"Eine externe Beschreibung des Fensters"
+				],
+				"answer": "Eine Vorausdeutung, die Spannung auf ein Unglück erzeugt",
+				"feedback": "Der Satz greift auf eine spätere Zeit vor. Der Leser ahnt, dass etwas Schlimmes geschehen wird."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche den Übungstext: Bestimme Zeitraffung, Zeitdehnung und Vorausdeutung mit je einem Beleg und erkläre die Wirkung des Tempowechsels.",
+				"model": "Zeitraffung: „Drei Jahre lang baute das Dorf am neuen Deich“ fasst eine lange Zeit in einem Satz zusammen. Zeitdehnung: Merles Gedanken an den Bruder, sein Lachen und den Streit werden für einen Augenblick am Fenster ausführlich erzählt. Vorausdeutung: „Später sollte sie sagen …“. Der Wechsel vom schnellen zum langsamen Erzählen lenkt die Aufmerksamkeit auf die eine Nacht und steigert die Spannung.",
+				"criteria": [
+					"Drei Belege richtig",
+					"Fachbegriffe",
+					"Wirkung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Bestimme die Fokalisierung im Übungstext und schreibe den Abschnitt am Fenster einmal extern fokalisiert um. Erkläre, was sich für den Leser verändert.",
+				"model": "Der Abschnitt am Fenster ist intern fokalisiert: Der Leser erfährt Merles Wahrnehmung („War das ein Ruf?“) und ihre Gedanken an den Bruder. Externe Fassung: „Merle stand am Fenster. Sie presste die Stirn an die Scheibe. Draußen war es dunkel. Sie bewegte sich lange nicht.“ Nun sieht der Leser nur ihr Verhalten wie durch eine Kamera. Ihre Angst und der Streit mit dem Bruder bleiben verborgen; der Leser muss ihr Inneres aus dem Verhalten erschließen. Die interne Fassung erzeugt Nähe und Mitgefühl, die externe Distanz und Rätselhaftigkeit.",
+				"criteria": [
+					"Fokalisierung bestimmt",
+					"Externe Umschrift",
+					"Wirkung verglichen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Erzählte Zeit und Erzähltempo",
+			"steps": [
+				{
+					"label": "Zeitraffung",
+					"text": "drei Jahre, ein Satz",
+					"detail": "Der Deichbau über drei Jahre wird in einem Satz zusammengefasst.",
+					"blocks": [
+						{
+							"text": "„Drei Jahre lang baute das Dorf …“",
+							"label": "Beleg",
+							"tone": "subject"
+						},
+						{
+							"text": "schnell",
+							"label": "Tempo",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Zeitdehnung",
+					"text": "ein Augenblick, viele Gedanken",
+					"detail": "Am Fenster wird ein Moment aus Merles Sicht ausführlich erzählt: interne Fokalisierung.",
+					"blocks": [
+						{
+							"text": "„War das ein Ruf?“",
+							"label": "Beleg",
+							"tone": "subject"
+						},
+						{
+							"text": "langsam, intern fokalisiert",
+							"label": "Tempo und Sicht",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Vorausdeutung",
+					"text": "Blick nach vorn",
+					"detail": "Der Erzähler kündigt an, was Merle später sagen wird. Spannung entsteht.",
+					"blocks": [
+						{
+							"text": "„Später sollte sie sagen …“",
+							"label": "Beleg",
+							"tone": "subject"
+						},
+						{
+							"text": "Spannung auf das Unglück",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Drei Jahre und eine Nacht",
+						"label": "Erzählte Zeit",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Deichbau, drei Jahre",
+					"Nacht im Oktober",
+					"Merle am Fenster",
+					"Unglück",
+					"Später"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			}
+		},
+		"extension": "Untersuche eine Seite deiner Ganzschrift: Markiere Zeitraffung und Zeitdehnung mit zwei Farben und bestimme, aus wessen Wahrnehmung erzählt wird."
+	},
+	{
+		"id": "d10-drama-figuren",
+		"stage": "lesen",
+		"title": "Figurenkonzeption und Dialogführung im Drama",
+		"skill": "Bestimme, wie Dramenfiguren angelegt sind, und untersuche, wie ihre Dialoge Machtverhältnisse zeigen und verändern.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Die Figurenkonzeption beschreibt, wie eine Figur angelegt ist. Eine statische Figur bleibt gleich, eine dynamische entwickelt sich. Eine typisierte Figur steht für eine Gruppe oder Eigenschaft, eine individualisierte hat viele, auch widersprüchliche Züge. In Lessings „Nathan der Weise“ ist Nathan weitgehend statisch: Er verkörpert von Anfang an Vernunft und Menschlichkeit. Der junge Tempelherr ist dynamisch: Er begegnet Nathan zunächst mit Vorurteilen gegen Juden und lernt im Lauf des Dramas, sie zu überwinden.",
+			"Die Dialogführung zeigt Beziehungen: Wer spricht viel, wer wenig? Wer fragt, wer antwortet, wer unterbricht? Wer bestimmt das Thema? Im siebenten Auftritt des Dritten Aufzugs fordert Saladin als mächtiger Sultan: „Mach! erzähl, erzähle!“. Während der Parabel drängt er („Komm mit deinem Märchen / Nur bald zu Ende.“) und widerspricht („Die Ringe! Spiele nicht mit mir!“). Die Wende zeigt ein Beiseite: „Der Mann hat recht. / Ich muß verstummen.“ Danach will Saladin selbst den Schluss hören („Und nun, der Richter? […] Sprich!“), ruft „Herrlich! herrlich!“ und ergreift am Ende Nathans Hand: „Aber sei mein Freund.“ Der Prüfende wird zum Zuhörenden, der Geprüfte bestimmt das Gespräch. Achte bei einer Inszenierung zusätzlich auf Sprechweise, Mimik und Körpersprache, denn sie machen solche Verschiebungen sichtbar."
+		],
+		"material": "Lessing, Nathan der Weise, Dritter Aufzug, siebenter Auftritt (Auszüge):\nSaladin: „Schon wieder / So stolz bescheiden? Mach! erzähl, erzähle!“\nNathan: „Vor grauen Jahren lebt' ein Mann in Osten, / Der einen Ring von unschätzbarem Wert / Aus lieber Hand besaß. […] Versteh mich, Sultan.“\nSaladin: „Ich versteh dich. Weiter!“\n[…]\nSaladin (der sich betroffen von ihm gewandt): „Ich hör, ich höre! Komm mit deinem Märchen / Nur bald zu Ende. Wird's?“\n[…]\nSaladin: „Die Ringe! Spiele nicht mit mir! […]“\n[…]\nSaladin: „(Bei dem Lebendigen! Der Mann hat recht. / Ich muß verstummen.)“\n[…]\nSaladin: „Und nun, der Richter? Mich verlangt zu hören, / Was du den Richter sagen lässest. Sprich!“\nNathan: „Der Richter sprach: […] Oh, so seid ihr alle drei / Betrogene Betrüger! Eure Ringe / Sind alle drei nicht echt. […]“\nSaladin: „Herrlich! herrlich!“\n[…]\nSaladin: „Nathan, lieber Nathan! […] Geh! Geh! Aber sei mein Freund.“",
+		"materialLabel": "Textauszug · Projekt Gutenberg",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Bestimme die Figurenkonzeption (statisch oder dynamisch, typisiert oder individualisiert). In der Dialogführung zeigen Redeanteile, Fragen und Unterbrechungen, wie sich Macht verschiebt.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Eine Figur, die nur im ersten Akt auftritt",
+			"explanation": "Eine dynamische Figur verändert sich im Lauf der Handlung, wie der Tempelherr, der seine Vorurteile überwindet."
+		},
+		"cases": [
+			{
+				"prompt": "Was zeigt Saladins Ausruf „Herrlich! herrlich!“ über die Beziehung der Figuren?",
+				"options": [
+					"Saladin ist von Nathans Antwort beeindruckt; Nathan hat die Prüfung bestanden.",
+					"Saladin will Nathan verspotten.",
+					"Saladin hat nicht zugehört."
+				],
+				"answer": "Saladin ist von Nathans Antwort beeindruckt; Nathan hat die Prüfung bestanden.",
+				"feedback": "Der kurze, wiederholte Ausruf zeigt Begeisterung. Die Fangfrage ist ins Gegenteil umgeschlagen."
+			},
+			{
+				"prompt": "Wie ist Nathan als Figur angelegt?",
+				"options": [
+					"Weitgehend statisch: Er verkörpert von Anfang an Vernunft und Menschlichkeit.",
+					"Dynamisch: Er überwindet erst am Ende seine Vorurteile.",
+					"Als komische Nebenfigur ohne Bedeutung"
+				],
+				"answer": "Weitgehend statisch: Er verkörpert von Anfang an Vernunft und Menschlichkeit.",
+				"feedback": "Nathan bleibt in seinen Überzeugungen gleich; dynamisch ist eher der Tempelherr."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche die Redeanteile im Auszug. Beschreibe, wie sich die Beiträge Saladins verändern, und erkläre, was das über die Beziehung der Figuren zeigt.",
+				"model": "Saladin beginnt als Herrscher, der fordert: „Mach! erzähl, erzähle!“. Während der Parabel drängt er ungeduldig („Komm mit deinem Märchen / Nur bald zu Ende.“) und weist Nathans Vergleich zunächst zurück („Die Ringe! Spiele nicht mit mir!“). Im Beiseite „Der Mann hat recht. / Ich muß verstummen.“ gibt er Nathan innerlich recht. Danach fordert er Nathan nicht mehr heraus, sondern will das Urteil des Richters hören („Und nun, der Richter? […] Sprich!“) und ruft begeistert „Herrlich! herrlich!“. Am Schluss bittet er Nathan: „Aber sei mein Freund.“ Der Sultan, der Nathan prüfen wollte, wird zum Zuhörer, und Nathan bestimmt den Verlauf des Gesprächs. Die Dialogführung zeigt so, dass sich das Machtverhältnis umkehrt.",
+				"criteria": [
+					"Redeanteile beschrieben",
+					"Belege",
+					"Beziehung gedeutet"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche die Figurenkonzeption von Nathan und dem Tempelherrn. Erkläre, welche Funktion der Gegensatz für die Aussage des Dramas hat.",
+				"model": "Nathan ist eine weitgehend statische Figur: Von Beginn an handelt er vernünftig, menschlich und vorurteilsfrei. Der Tempelherr ist dynamisch: Er begegnet Nathan zunächst mit Vorurteilen gegen Juden, lernt ihn dann aber als großherzigen Menschen kennen und überwindet seine Ablehnung. Der Gegensatz hat eine wichtige Funktion: Nathan zeigt das Ideal der Aufklärung, der Tempelherr den Weg dorthin. Am Tempelherrn sieht das Publikum, dass Vorurteile durch Begegnung und Nachdenken überwunden werden können. Das Drama will also nicht nur ein Ideal vorführen, sondern zu einer Veränderung ermutigen.",
+				"criteria": [
+					"Beide Figuren bestimmt",
+					"Fachbegriffe",
+					"Funktion des Gegensatzes"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Figuren in „Nathan der Weise“",
+			"steps": [
+				{
+					"label": "Saladin und Tempelherr",
+					"text": "Begnadigung",
+					"detail": "Saladin begnadigt den jungen Tempelherrn. Ohne diese Tat gäbe es die weitere Handlung nicht.",
+					"blocks": [
+						{
+							"text": "begnadigt den Gefangenen",
+							"label": "Saladin",
+							"tone": "subject"
+						},
+						{
+							"text": "Machtgefälle",
+							"label": "Beziehung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Tempelherr und Nathan",
+					"text": "Vorurteil",
+					"detail": "Der Tempelherr begegnet Nathan zunächst mit Vorurteilen. Er ist eine dynamische Figur.",
+					"blocks": [
+						{
+							"text": "lehnt Nathan zunächst ab",
+							"label": "Tempelherr",
+							"tone": "detail"
+						},
+						{
+							"text": "dynamisch",
+							"label": "Konzeption",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Nathan und Saladin",
+					"text": "Parabel und Freundschaft",
+					"detail": "Aus der Fangfrage wird ein Gespräch unter Gleichen. Nathan ist eine weitgehend statische Figur.",
+					"blocks": [
+						{
+							"text": "„Herrlich! herrlich!“",
+							"label": "Saladin",
+							"tone": "subject"
+						},
+						{
+							"text": "statisch, weise",
+							"label": "Nathan",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Jerusalem zur Zeit der Kreuzzüge",
+						"label": "Ort",
+						"tone": "subject"
+					}
+				]
+			},
+			"constellation": {
+				"figures": [
+					"Nathan",
+					"Saladin",
+					"Tempelherr"
+				],
+				"relations": [
+					{
+						"from": 1,
+						"to": 2,
+						"label": "begnadigt"
+					},
+					{
+						"from": 2,
+						"to": 0,
+						"label": "Vorurteil"
+					},
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Parabel"
+					}
+				]
+			}
+		},
+		"extension": "Lies das ganze Drama und zeichne eine Figurenkonstellation mit allen Hauptfiguren. Markiere, welche Beziehungen sich bis zum Schluss verändern."
+	},
+	{
+		"id": "d10-drama-inszenierung",
+		"stage": "lesen",
+		"title": "Ein Drama als Theaterinszenierung erschließen",
+		"skill": "Untersuche, wie eine Inszenierung mit Bühnenraum, Sprechweise, Mimik und Körpersprache einen Dramentext deutet.",
+		"bindings": [
+			"2.2",
+			"2.4"
+		],
+		"paragraphs": [
+			"Ein Drama ist für die Bühne geschrieben; erst die Inszenierung macht aus dem Text ein Theaterereignis. Die Regie entscheidet über Bühnenbild, Kostüme, Licht, Musik und darüber, wie die Schauspielerinnen und Schauspieler sprechen und sich bewegen. Jede Inszenierung ist deshalb eine Deutung. Sieh dir ein Drama, wenn möglich, als Aufführung oder als filmische Aufzeichnung an und vergleiche sie mit dem Text.",
+			"Beispiel: Eine Inszenierung der Ringparabel lässt Saladin auf einem hohen Thron sitzen, während Nathan unten steht. Während der Erzählung steigt Saladin langsam herab und setzt sich am Ende neben Nathan auf die Stufe. Ohne ein Wort zu ändern, zeigt die Regie so, dass sich das Machtverhältnis auflöst. Eine Großaufnahme in der Aufzeichnung kann Saladins Staunen zeigen. Prüfe bei jeder Entscheidung, ob sie sich am Text begründen lässt oder ihm widerspricht."
+		],
+		"material": "Regienotizen einer Schultheatergruppe zur Ringparabel-Szene:\nBühne: leer bis auf eine Treppe mit fünf Stufen; Saladin sitzt oben.\nLicht: zu Beginn kaltes Licht von oben, während der Parabel wärmer werdend.\nNathan: spricht ruhig, macht vor „Versteh mich, Sultan“ eine Pause und blickt Saladin direkt an.\nSaladin: zu Beginn Arme verschränkt; bei „Weiter!“ lehnt er sich vor; bei „Herrlich! herrlich!“ steht er auf und geht zwei Stufen hinab.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Eine Inszenierung deutet den Text durch Raum, Licht, Sprechweise, Mimik und Körpersprache. Prüfe jede Entscheidung am Text.",
+		"lehrplan": "D10 · 2.2 / 2.4",
+		"check": {
+			"wrong": "Sie verändert den Wortlaut, damit die Szene kürzer wird.",
+			"explanation": "Die Inszenierung lässt den Text gleich und deutet ihn durch Raum und Bewegung: Der Abstieg zeigt, dass Saladin Nathan als Gleichen anerkennt."
+		},
+		"cases": [
+			{
+				"prompt": "Was zeigt es, dass Saladin bei „Herrlich! herrlich!“ zwei Stufen hinabgeht?",
+				"options": [
+					"Er nähert sich Nathan an; das Machtgefälle wird kleiner.",
+					"Er will die Bühne verlassen.",
+					"Er ist müde vom Sitzen."
+				],
+				"answer": "Er nähert sich Nathan an; das Machtgefälle wird kleiner.",
+				"feedback": "Höhe auf der Bühne steht für Macht. Der Abstieg macht die Verschiebung der Beziehung sichtbar."
+			},
+			{
+				"prompt": "Welche Regieentscheidung widerspräche dem Text der Szene?",
+				"options": [
+					"Saladin gähnt während der Parabel und unterbricht Nathan ständig.",
+					"Das Licht wird während der Parabel wärmer.",
+					"Nathan spricht ruhig und blickt Saladin an."
+				],
+				"answer": "Saladin gähnt während der Parabel und unterbricht Nathan ständig.",
+				"feedback": "Saladin sagt „Weiter!“ und „Herrlich! herrlich!“. Desinteresse ließe sich am Text nicht begründen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre drei Regieentscheidungen der Schultheatergruppe: Was deutet jede Entscheidung, und mit welcher Textstelle lässt sie sich begründen?",
+				"model": "Erstens sitzt Saladin oben auf der Treppe: Das zeigt seine Macht als Sultan, der Nathan prüfen will. Zweitens wird das Licht während der Parabel wärmer: Die Stimmung wandelt sich von Misstrauen zu Vertrauen, passend zu Saladins „Ich versteh dich. Weiter!“. Drittens geht Saladin bei „Herrlich! herrlich!“ zwei Stufen hinab: Er nähert sich Nathan an und erkennt ihn als ebenbürtig an. Alle drei Entscheidungen lassen sich am Wandel der Dialogführung begründen.",
+				"criteria": [
+					"Drei Entscheidungen",
+					"Deutung jeweils",
+					"Textbezug"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf eine eigene Inszenierungsidee für den Moment, in dem der Richter seinen Rat gibt. Beschreibe Raum, Licht, Sprechweise und Körpersprache und begründe deine Deutung.",
+				"model": "Während Nathan den Rat des Richters wiedergibt, tritt er von der Treppe weg in die Mitte der Bühne und wendet sich halb ans Publikum. Ein heller Lichtkegel fällt nur auf ihn, der Rest der Bühne wird dunkler. Er spricht langsamer und betont „jeder“ und „Vorurteilen“. Saladin setzt sich auf die unterste Stufe und hört mit gefalteten Händen zu. Meine Deutung: Der Rat gilt nicht nur Saladin, sondern allen Zuschauern. Das passt zur Absicht der Aufklärung, das Publikum zum Nachdenken zu bringen.",
+				"criteria": [
+					"Raum und Licht",
+					"Sprechweise und Körpersprache",
+					"Deutung begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Eine Szene in drei Einstellungen",
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "Bühne und Treppe",
+					"detail": "Die Totale zeigt den Raum: Saladin oben, Nathan unten. Das Machtgefälle ist sichtbar.",
+					"blocks": [
+						{
+							"text": "Saladin oben, Nathan unten",
+							"label": "Raum",
+							"tone": "subject"
+						},
+						{
+							"text": "Machtgefälle",
+							"label": "Deutung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Nah",
+					"text": "Nathan erzählt",
+					"detail": "Die Nahaufnahme zeigt Nathans ruhige Mimik und seinen direkten Blick bei „Versteh mich, Sultan“.",
+					"blocks": [
+						{
+							"text": "ruhig, Pause, Blick",
+							"label": "Sprechweise",
+							"tone": "subject"
+						},
+						{
+							"text": "Sicherheit statt Angst",
+							"label": "Deutung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Groß",
+					"text": "Saladin staunt",
+					"detail": "Die Großaufnahme zeigt Saladins Staunen bei „Herrlich! herrlich!“.",
+					"blocks": [
+						{
+							"text": "geöffnete Augen, Lächeln",
+							"label": "Mimik",
+							"tone": "subject"
+						},
+						{
+							"text": "Prüfung wird Anerkennung",
+							"label": "Deutung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ringparabel auf der Bühne",
+						"label": "Szene",
+						"tone": "subject"
+					}
+				]
+			},
+			"frames": [
+				{
+					"label": "Thron und Treppe",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Nathan erzählt",
+					"shot": "nah"
+				},
+				{
+					"label": "Saladin staunt",
+					"shot": "gross"
+				}
+			]
+		},
+		"extension": "Sieh dir eine Aufzeichnung oder eine Aufführung des Dramas an, das ihr im Unterricht lest. Notiere drei Regieentscheidungen und prüfe sie am Text."
+	},
+	{
+		"id": "d10-sonett",
+		"stage": "lesen",
+		"title": "Das Sonett: Form und Funktion bei Gryphius",
+		"skill": "Bestimme Bauform, Reimschema und Versmaß eines Sonetts und erkläre, wie die Form die Aussage trägt.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Ein Sonett hat vierzehn Verse in vier Strophen: zwei Quartette mit je vier Versen und zwei Terzette mit je drei Versen. Die Quartette entfalten meist ein Thema oder eine These, die Terzette ziehen eine Folgerung oder bringen eine Wendung. Im Barock verwendeten Dichter wie Andreas Gryphius häufig den Alexandriner: einen Vers mit sechs Hebungen und einer deutlichen Pause, der Zäsur, nach der dritten Hebung. In Gryphius' Druck markiert ein Schrägstrich die Zäsur.",
+			"Die Form trägt die Aussage: Die Zäsur teilt jeden Vers in zwei Hälften, die sich als Gegensatz gegenüberstellen lassen, also als Antithese. In „Es ist alles eitel“ heißt es: „Was dieser heute baut/ reist jener morgen ein“ („reist … ein“ heißt hier „reißt … ein“). Bauen und Zerstören, heute und morgen stehen sich auf beiden Seiten der Zäsur gegenüber. Die Quartette zeigen Beispiele der Vergänglichkeit, das erste Terzett fragt, ob der Mensch überhaupt bestehen kann, und der letzte Vers lenkt den Blick auf das Ewige. Das Reimschema der Fassung von 1658 lautet abba abba ccd eed."
+		],
+		"material": "Andreas Gryphius, Es ist alles eitel (Fassung 1658):\n„DV sihst/ wohin du sihst nur Eitelkeit auff Erden.\nWas dieser heute baut/ reist jener morgen ein:\nWo itzund Städte stehn/ wird eine Wiesen seyn/\nAuff der ein Schäfers-Kind wird spielen mit den Herden.\nWas itzund prächtig blüht/ sol bald zutretten werden.\nWas itzt so pocht vnd trotzt ist morgen Asch vnd Bein/\nNichts ist/ das ewig sey/ kein Ertz/ kein Marmorstein.\nItzt lacht das Glück vns an/ bald donnern die Beschwerden.\nDer hohen Thaten Ruhm muß wie ein Traum vergehn.\nSoll denn das Spiel der Zeit/ der leichte Mensch bestehn?\nAch! was ist alles diß/ was wir vor köstlich achten/\nAls schlechte Nichtigkeit/ als Schatten/ Staub vnd Wind;\nAls eine Wiesen-Blum/ die man nicht wider find't.\nNoch wil was ewig ist kein einig Mensch betrachten!“",
+		"materialLabel": "Gedicht · Wikisource",
+		"sourceIds": [
+			"gryphius",
+			"lehrplan"
+		],
+		"takeaway": "Ein Sonett hat zwei Quartette und zwei Terzette. Der barocke Alexandriner mit Zäsur nach der dritten Hebung begünstigt Antithesen; die Terzette bringen oft Folgerung oder Wendung.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Drei Terzette und ein Quartett",
+			"explanation": "Das klassische Sonett besteht aus zwei Quartetten und zwei Terzetten, zusammen vierzehn Verse. Drei Quartette und ein Reimpaar kennzeichnen die englische Form."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Antithese steht in Vers 3 auf beiden Seiten der Zäsur?",
+				"options": [
+					"Städte heute gegen eine Wiese in der Zukunft",
+					"Glück gegen Beschwerden",
+					"Schatten gegen Wind"
+				],
+				"answer": "Städte heute gegen eine Wiese in der Zukunft",
+				"feedback": "„Wo itzund Städte stehn/ wird eine Wiesen seyn“: Das Bauwerk der Gegenwart steht gegen die Natur, die es einmal überwachsen wird."
+			},
+			{
+				"prompt": "Welche Funktion hat der letzte Vers?",
+				"options": [
+					"Er wendet den Blick vom Vergänglichen auf das Ewige und kritisiert, dass niemand es betrachten will.",
+					"Er fasst die Beispiele der Quartette noch einmal zusammen.",
+					"Er beschreibt eine weitere Landschaft."
+				],
+				"answer": "Er wendet den Blick vom Vergänglichen auf das Ewige und kritisiert, dass niemand es betrachten will.",
+				"feedback": "Nach dreizehn Versen über das Vergängliche nennt der letzte Vers erstmals das Ewige. Darin liegt die Pointe des Sonetts."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme Bauform und Reimschema des Sonetts und weise in zwei Versen den Alexandriner mit Zäsur nach.",
+				"model": "Das Gedicht besteht aus zwei Quartetten (Verse 1 bis 8) und zwei Terzetten (Verse 9 bis 14). Das Reimschema lautet abba abba ccd eed: Erden, ein, seyn, Herden; werden, Bein, Marmorstein, Beschwerden; vergehn, bestehn, achten; Wind, find't, betrachten. Vers 2 „Was dieser heute baut/ reist jener morgen ein“ hat sechs Hebungen, die Zäsur steht nach „baut“. Ebenso Vers 3 mit der Zäsur nach „stehn“.",
+				"criteria": [
+					"Quartette und Terzette",
+					"Reimschema richtig",
+					"Zäsur nachgewiesen"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre, wie Form und Inhalt im Sonett zusammenwirken. Gehe auf Antithesen, den Aufbau von Quartetten und Terzetten und den letzten Vers ein.",
+				"model": "Die Quartette reihen Beispiele der Vergänglichkeit: Bauen und Zerstören, Stadt und Wiese, Blühen und Zertreten. Die Zäsur des Alexandriners stellt jeweils Gegenwart und Zukunft gegeneinander, sodass jede Antithese die Aussage „alles vergeht“ wiederholt. Im ersten Terzett weitet sich der Blick: Selbst der Ruhm großer Taten vergeht, und die Frage, ob der „leichte Mensch“ bestehen kann, ist rhetorisch. Das zweite Terzett reiht Bilder der Nichtigkeit (Schatten, Staub, Wind, Wiesenblume). Erst der letzte Vers nennt das Ewige und macht aus der Klage eine Mahnung. Die strenge Form ordnet so die Erfahrung des Zerfalls und führt sie auf eine Pointe zu.",
+				"criteria": [
+					"Antithesen erklärt",
+					"Aufbau gedeutet",
+					"Pointe des Schlussverses"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Der Bau eines Sonetts",
+			"steps": [
+				{
+					"label": "Erstes Quartett",
+					"text": "These und Beispiele",
+					"detail": "Vers 1 stellt die These auf: überall Eitelkeit. Die Antithesen belegen sie.",
+					"blocks": [
+						{
+							"text": "Was dieser heute baut",
+							"label": "vor der Zäsur",
+							"tone": "subject"
+						},
+						{
+							"text": "reist jener morgen ein",
+							"label": "nach der Zäsur",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erstes Terzett",
+					"text": "Frage",
+					"detail": "Der Blick weitet sich vom Besitz auf den Menschen selbst. Die Frage ist rhetorisch.",
+					"blocks": [
+						{
+							"text": "Soll denn das Spiel der Zeit",
+							"label": "vor der Zäsur",
+							"tone": "subject"
+						},
+						{
+							"text": "der leichte Mensch bestehn?",
+							"label": "nach der Zäsur",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Schlussvers",
+					"text": "Wendung zum Ewigen",
+					"detail": "Erst ganz am Ende wird das Ewige genannt. Die Klage wird zur Mahnung.",
+					"blocks": [
+						{
+							"text": "Noch wil was ewig ist",
+							"label": "Wendung",
+							"tone": "predicate"
+						},
+						{
+							"text": "kein einig Mensch betrachten!",
+							"label": "Kritik",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "14 Verse · abba abba ccd eed",
+						"label": "Form",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Quartett 1",
+					"Quartett 2",
+					"Terzett 1",
+					"Terzett 2"
+				],
+				"active": [
+					0,
+					2,
+					3
+				]
+			}
+		},
+		"extension": "Trage das Sonett laut vor und mache an jeder Zäsur eine kleine Pause. Vergleicht in der Klasse, wie die Pausen die Antithesen hörbar machen."
+	},
+	{
+		"id": "d10-lyrik-modern",
+		"stage": "lesen",
+		"title": "Tradition und Moderne: Heyms Sonett „Die Stadt“",
+		"skill": "Untersuche, wie ein expressionistisches Gedicht die Sonettform mit modernen Mitteln wie dem Reihungsstil verbindet, und vergleiche es mit Gryphius.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Georg Heym schrieb 1911 das Gedicht „Die Stadt“. Es hat die traditionelle Form eines Sonetts mit zwei Quartetten und zwei Terzetten, füllt sie aber mit Bildern der modernen Großstadt. Typisch für den Expressionismus sind kühne Metaphern und Personifikationen: Die Fenster „blinzeln mit den Lidern, rot und klein“, Straßen gehen „Wie Aderwerk“ durch die Stadt. Die Menschen erscheinen als anonyme Masse: „Unzählig Menschen schwemmen aus und ein.“",
+			"Im ersten Terzett zeigt sich der Reihungsstil: Unverbundene Eindrücke werden Zeile für Zeile aneinandergereiht, ohne dass ein Satz sie logisch verknüpft: „Gebären, Tod, gewirktes Einerlei, / Lallen der Wehen, langer Sterbeschrei“. Die strenge Form steht in Spannung zum chaotischen Inhalt. Im Vergleich mit Gryphius zeigt sich motivgeschichtlich ein Wandel: Bei Gryphius ist das Vergängliche nichtig, weil es ein Ewiges gibt. Bei Heym sind Geburt und Tod nur noch „Einerlei“, und am Ende drohen Feuer und Brand ohne jeden Trost."
+		],
+		"material": "Georg Heym, Die Stadt (1911):\n„Sehr weit ist diese Nacht. Und Wolkenschein\nZerreißet vor des Mondes Untergang.\nUnd tausend Fenster stehn die Nacht entlang\nUnd blinzeln mit den Lidern, rot und klein.\nWie Aderwerk gehn Straßen durch die Stadt,\nUnzählig Menschen schwemmen aus und ein.\nUnd ewig stumpfer Ton von stumpfem Sein\nEintönig kommt heraus in Stille matt.\nGebären, Tod, gewirktes Einerlei,\nLallen der Wehen, langer Sterbeschrei,\nIm blinden Wechsel geht es dumpf vorbei.\nUnd Schein und Feuer, Fackeln rot und Brand,\nDie drohn im Weiten mit gezückter Hand\nUnd scheinen hoch von dunkler Wolkenwand.“",
+		"materialLabel": "Gedicht · Wikisource",
+		"sourceIds": [
+			"heym",
+			"gryphius",
+			"lehrplan"
+		],
+		"takeaway": "Der Reihungsstil reiht unverbundene Eindrücke Zeile für Zeile aneinander. Heym füllt die traditionelle Sonettform mit modernen Bildern; die Spannung von Form und Inhalt trägt die Aussage.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Enjambement",
+			"explanation": "Beim Reihungsstil stehen Eindrücke unverbunden nebeneinander. Ein Enjambement bezeichnet nur einen Satz, der über das Versende hinausläuft."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Stilmittel liegt in „Und tausend Fenster … blinzeln mit den Lidern“ vor?",
+				"options": [
+					"Personifikation",
+					"Alliteration",
+					"Antithese"
+				],
+				"answer": "Personifikation",
+				"feedback": "Die Fenster erhalten menschliche Züge: Sie blinzeln mit Lidern. Die Stadt wird zu einem lebendigen, unheimlichen Wesen."
+			},
+			{
+				"prompt": "Was unterscheidet Heyms Umgang mit dem Vergänglichen von Gryphius?",
+				"options": [
+					"Bei Heym gibt es keinen Ausblick auf das Ewige; Geburt und Tod sind sinnloses „Einerlei“.",
+					"Heym verwendet wie Gryphius den Alexandriner mit Zäsur.",
+					"Bei Heym endet das Gedicht mit einer Hoffnung auf Rettung."
+				],
+				"answer": "Bei Heym gibt es keinen Ausblick auf das Ewige; Geburt und Tod sind sinnloses „Einerlei“.",
+				"feedback": "Gryphius deutet Vergänglichkeit mit Blick auf das Ewige. Heym zeigt ein Leben ohne Sinn, das in eine drohende Katastrophe mündet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Weise nach, dass „Die Stadt“ ein Sonett ist, und untersuche zwei moderne Gestaltungsmittel mit je einem Beleg und ihrer Wirkung.",
+				"model": "Das Gedicht hat vierzehn Verse in zwei Quartetten und zwei Terzetten und ist durchgehend gereimt; es ist also ein Sonett. Ein modernes Mittel ist die Personifikation: Die Fenster „blinzeln mit den Lidern, rot und klein“; die Stadt wirkt wie ein lauerndes Wesen. Ein zweites ist der Reihungsstil: „Gebären, Tod, gewirktes Einerlei, / Lallen der Wehen, langer Sterbeschrei“ reiht Eindrücke ohne Verknüpfung. So wirken Geburt und Tod austauschbar und bedeutungslos.",
+				"criteria": [
+					"Sonettform nachgewiesen",
+					"Zwei Mittel belegt",
+					"Wirkung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche „Die Stadt“ mit Gryphius' „Es ist alles eitel“ unter dem Aspekt Vergänglichkeit und Tod. Gehe auf Form und Motiv ein und formuliere eine Deutungshypothese zum Wandel.",
+				"model": "Beide Gedichte sind Sonette und kreisen um Vergänglichkeit. Gryphius ordnet sie in Antithesen des Alexandriners: Jedes Bauwerk vergeht, doch der letzte Vers verweist auf das Ewige. Heym verwendet kürzere Verse und den Reihungsstil; Geburt und Tod erscheinen als „gewirktes Einerlei“, das „im blinden Wechsel“ dumpf vorbeigeht. Am Ende steht kein Trost, sondern eine Drohung aus „Feuer“ und „Brand“. Deutungshypothese: Das Motiv der Vergänglichkeit verliert bei Heym seinen religiösen Sinn. Die traditionelle Form wirkt wie ein Rahmen, der die Sinnlosigkeit der modernen Massenexistenz umso deutlicher zeigt.",
+				"criteria": [
+					"Form verglichen",
+					"Motiv verglichen",
+					"Deutungshypothese zum Wandel"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Tradition und Moderne im Sonett",
+			"steps": [
+				{
+					"label": "Form",
+					"text": "traditionell",
+					"detail": "Heym hält die Sonettform ein: zwei Quartette, zwei Terzette, durchgehender Reim.",
+					"blocks": [
+						{
+							"text": "4 · 4 · 3 · 3 Verse",
+							"label": "Bau",
+							"tone": "subject"
+						},
+						{
+							"text": "Terzette mit dreifachem Reim",
+							"label": "Reim",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Bilder",
+					"text": "modern",
+					"detail": "Personifikation und Vergleich machen die Stadt zu einem unheimlichen Körper.",
+					"blocks": [
+						{
+							"text": "„blinzeln mit den Lidern“",
+							"label": "Personifikation",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Wie Aderwerk“",
+							"label": "Vergleich",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Reihungsstil",
+					"text": "Eindrücke ohne Verbindung",
+					"detail": "Geburt und Tod stehen unverbunden nebeneinander und werden zum „Einerlei“.",
+					"blocks": [
+						{
+							"text": "Gebären, Tod,",
+							"label": "Eindruck",
+							"tone": "subject"
+						},
+						{
+							"text": "Lallen der Wehen,",
+							"label": "Eindruck",
+							"tone": "subject"
+						},
+						{
+							"text": "langer Sterbeschrei",
+							"label": "Eindruck",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Sehr weit ist diese Nacht.“",
+						"label": "Vers 1",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Sucht weitere Großstadtgedichte des Expressionismus aus dem Lesebuch und prüft, ob sie ebenfalls traditionelle Formen mit modernen Bildern verbinden."
+	},
+	{
+		"id": "d10-gestaltend-schreiben",
+		"stage": "lesen",
+		"title": "Gestaltend arbeiten: Formvorgaben und Leerstellen nutzen",
+		"skill": "Vertiefe dein Textverständnis, indem du ein Parallelgedicht in fester Form schreibst oder eine Leerstelle aus Figurensicht füllst.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Wer selbst nach einer Formvorgabe schreibt, versteht, was die Form leistet. Beim Parallelgedicht übernimmst du Bauform und Satzmuster eines Gedichts und füllst sie mit eigenem Inhalt, etwa ein Sonett mit Antithesen über dein Smartphone: „Was heute glänzt und neu ist, liegt morgen in der Schublade“. Beim Gegengedicht antwortest du einem Text aus einer anderen Haltung. Dabei merkst du, wie schwer es ist, Reim, Versmaß und Wendung im letzten Vers zu verbinden, und erkennst die Kunst der Vorlage.",
+			"Eine Leerstelle ist etwas, das ein Text nicht erzählt, obwohl es wichtig ist, etwa die Gedanken einer Figur in einem entscheidenden Moment. Du füllst sie mit einem inneren Monolog, einem Brief oder einem Tagebucheintrag. Beispiel: In Lessings Ringparabel erfährt man nicht, was Saladin nach der Erzählung allein denkt. Ein innerer Monolog könnte zeigen, wie er seine Fangfrage bereut. Wichtig ist, dass dein Text zum Original passt: Figuren handeln stimmig, Zeit und Sprache bleiben plausibel."
+		],
+		"material": "Aufgabe aus dem Unterricht: „Schreibe ein Parallelgedicht zu den ersten vier Versen von Gryphius' Sonett. Behalte die Antithesen mit Zäsur bei.“\nEntwurf von Jana:\n„Du siehst, wohin du siehst, nur Bildschirme auf Erden.\nWas heute einer postet, löscht er morgen aus.\nWo jetzt ein Video läuft, ist bald ein leeres Haus,\nin dem die Kinder lachen, die einmal Eltern werden.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"gryphius",
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Ein Parallel- oder Gegengedicht zeigt, was eine Form leistet. Beim Füllen einer Leerstelle bleibt dein Text stimmig zu Figur, Zeit und Sprache des Originals.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Ein Text, der ein Gedicht wörtlich abschreibt",
+			"explanation": "Ein Parallelgedicht übernimmt Bauform und Satzmuster, aber nicht den Inhalt. So erfährst du, was die Form leistet."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Vers aus Janas Entwurf übernimmt die Antithese mit Zäsur am deutlichsten?",
+				"options": [
+					"„Was heute einer postet, löscht er morgen aus.“",
+					"„in dem die Kinder lachen, die einmal Eltern werden.“",
+					"„Du siehst, wohin du siehst, nur Bildschirme auf Erden.“"
+				],
+				"answer": "„Was heute einer postet, löscht er morgen aus.“",
+				"feedback": "Wie bei Gryphius stehen heute und morgen, Schaffen und Vernichten auf beiden Seiten der Pause."
+			},
+			{
+				"prompt": "Welcher innere Monolog Saladins passt zur Figur nach der Ringparabel?",
+				"options": [
+					"„Ich wollte ihn fangen, und er hat mich belehrt. Vielleicht ist dieser Jude weiser als alle meine Ratgeber.“",
+					"„Egal, ich schicke ihn ins Gefängnis.“",
+					"„Morgen kaufe ich mir ein neues Smartphone.“"
+				],
+				"answer": "„Ich wollte ihn fangen, und er hat mich belehrt. Vielleicht ist dieser Jude weiser als alle meine Ratgeber.“",
+				"feedback": "Der Monolog greift Saladins Begeisterung („Herrlich! herrlich!“) auf und bleibt in Zeit und Situation stimmig."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe ein Parallelgedicht zu den ersten vier Versen von Gryphius' Sonett mit einem eigenen Thema. Verwende in jedem Vers eine Antithese mit Zäsur.",
+				"model": "Du hörst, wohin du hörst, nur Lärm in allen Gassen.\nWas heute einer ruft, verhallt schon morgen leis.\nWo jetzt die Bässe dröhnen, liegt bald nur Schnee und Eis,\nauf dem die Kinder rodeln, die Stille kaum noch fassen.",
+				"criteria": [
+					"Vier Verse",
+					"Antithese mit Zäsur",
+					"Eigenes Thema"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen inneren Monolog Saladins nach dem Gespräch mit Nathan und erkläre danach in drei Sätzen, wie dein Text zum Verständnis der Szene beiträgt.",
+				"model": "Ich wollte ihn prüfen. Ich dachte, er sagt entweder, sein Glaube sei der wahre, dann hätte ich ihn als Feind, oder er lobt meinen, dann wäre er ein Schmeichler. Und dann diese Geschichte. Drei Ringe, und keiner kann den echten beweisen. Und ich habe „Herrlich!“ gerufen wie ein Kind. Er hat recht: Wer seinen Glauben liebt, soll es durch Taten zeigen. Ich schäme mich der Falle. Ich möchte ihn zum Freund. Erklärung: Der Monolog füllt die Leerstelle zwischen Saladins Ausruf und seinem weiteren Handeln. Er zeigt, dass die Parabel nicht nur überzeugt, sondern Saladin verändert. Damit wird deutlich, dass Lessing auf die Wirkung von Vernunft und Menschlichkeit setzt.",
+				"criteria": [
+					"Ich-Form und stimmige Sprache",
+					"Bezug zur Szene",
+					"Ertrag erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege, gestaltend zu verstehen",
+			"steps": [
+				{
+					"label": "Parallelgedicht",
+					"text": "Form übernehmen",
+					"detail": "Bauform und Antithesen bleiben, der Inhalt ist neu. Du erfährst, was die Form leistet.",
+					"blocks": [
+						{
+							"text": "Was heute einer postet,",
+							"label": "vor der Zäsur",
+							"tone": "subject"
+						},
+						{
+							"text": "löscht er morgen aus.",
+							"label": "nach der Zäsur",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gegengedicht",
+					"text": "Haltung umkehren",
+					"detail": "Du antwortest aus einer anderen Haltung, etwa mit Lebensfreude gegen die Vanitas-Klage.",
+					"blocks": [
+						{
+							"text": "„Du siehst, wohin du siehst, nur Leben auf der Erden.“",
+							"label": "Antwort",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Leerstelle",
+					"text": "innerer Monolog",
+					"detail": "Du sprichst aus, was der Text verschweigt, stimmig zu Figur und Szene.",
+					"blocks": [
+						{
+							"text": "„Ich wollte ihn fangen …“",
+							"label": "Saladin",
+							"tone": "subject"
+						},
+						{
+							"text": "Wandel der Figur",
+							"label": "Ertrag",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ein Text als Anstoß zum eigenen Schreiben",
+						"label": "Ausgang",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Schreibt in der Klasse ein gemeinsames Sonett: Jede Gruppe verfasst eine Strophe zu einem gemeinsamen Thema. Prüft am Ende, ob die Terzette eine Wendung bringen."
+	},
+	{
+		"id": "d10-digitale-literatur",
+		"stage": "lesen",
+		"title": "Digitale Literatur: kollaborativ, vernetzt, multimedial",
+		"skill": "Untersuche Eigenheiten digitaler Literatur wie gemeinsames Schreiben, Hypertextstruktur, Entlinearisierung und Multimedialität.",
+		"bindings": [
+			"2.1",
+			"2.2"
+		],
+		"paragraphs": [
+			"Digitale Literatur entsteht für den Bildschirm und nutzt seine Möglichkeiten. Sie kann kollaborativ sein: Mehrere Menschen schreiben gemeinsam, oder Leserinnen und Leser stimmen ab, wie eine Fortsetzungsgeschichte weitergeht. Ihre Textstruktur kann ein Hypertext sein, also Textteile, die durch Links verbunden sind. Dann gibt es keine feste Reihenfolge mehr: Jeder Leser wählt seinen eigenen Weg durch den Text. Diese Entlinearisierung verändert das Lesen, denn Anfang, Mitte und Ende sind nicht mehr für alle gleich.",
+			"Multimedialität heißt, dass Text mit Bild, Ton, Video oder Animation verbunden wird; eine Geschichte kann etwa als Folge von Bildern mit kurzen Texten in einem sozialen Netzwerk erzählt werden. Beispiel: Eine Hyperfiction über einen Stromausfall in einer Stadt bietet nach jedem Abschnitt drei Links an: „Folge Mira in den Keller“, „Bleib bei ihrem Bruder“, „Lies die Nachrichten“. Zwei Leser erleben verschiedene Geschichten. Wer digitale Literatur untersucht, fragt deshalb auch: Was gewinnt der Text durch das Medium, und was geht verloren, etwa ein klarer Spannungsbogen?"
+		],
+		"material": "Beschreibung eines Schulprojekts „Die Nacht ohne Strom“:\nDie Klasse 10b schreibt eine Geschichte auf einer Lernplattform. Jede Gruppe verfasst einen Abschnitt. Am Ende jedes Abschnitts stehen zwei oder drei Links zu möglichen Fortsetzungen. Zu manchen Abschnitten gibt es eine Tonaufnahme mit Geräuschen der dunklen Stadt. Die Parallelklasse darf in Kommentaren vorschlagen, welche Figur als Nächstes auftreten soll.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Digitale Literatur kann kollaborativ entstehen, als Hypertext entlinearisiert und multimedial erzählt sein. Frage, was der Text durch das Medium gewinnt und verliert.",
+		"lehrplan": "D10 · 2.1 / 2.2",
+		"check": {
+			"wrong": "Ein Roman, der als E-Book gekauft wird",
+			"explanation": "Ein E-Book ist meist nur ein gedruckter Text auf dem Bildschirm. Ein Hypertext besteht aus verlinkten Teilen, durch die jeder Leser seinen eigenen Weg wählt."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Merkmal digitaler Literatur zeigt sich darin, dass die Parallelklasse neue Figuren vorschlägt?",
+				"options": [
+					"Kollaborativer Charakter",
+					"Multimedialität",
+					"Reimschema"
+				],
+				"answer": "Kollaborativer Charakter",
+				"feedback": "Leser werden zu Mitschreibenden. Der Text entsteht gemeinsam und ist nie ganz abgeschlossen."
+			},
+			{
+				"prompt": "Was geht durch die Links am Ende jedes Abschnitts möglicherweise verloren?",
+				"options": [
+					"Ein für alle Leser gleicher, klarer Spannungsbogen",
+					"Die Möglichkeit, überhaupt zu lesen",
+					"Jede Form von Spannung"
+				],
+				"answer": "Ein für alle Leser gleicher, klarer Spannungsbogen",
+				"feedback": "Weil jeder einen anderen Weg wählt, lässt sich ein Höhepunkt schwer planen. Spannung kann aber durch die Wahl selbst entstehen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche das Projekt „Die Nacht ohne Strom“: Ordne drei Elemente den Merkmalen kollaborativ, entlinearisiert und multimedial zu.",
+				"model": "Kollaborativ ist das Projekt, weil jede Gruppe einen Abschnitt schreibt und die Parallelklasse Figuren vorschlagen darf. Entlinearisiert ist es, weil am Ende jedes Abschnitts mehrere Links zu Fortsetzungen führen und es keine feste Reihenfolge gibt. Multimedial ist es, weil manche Abschnitte durch Tonaufnahmen mit Geräuschen der dunklen Stadt ergänzt werden.",
+				"criteria": [
+					"Kollaborativ belegt",
+					"Entlinearisiert belegt",
+					"Multimedial belegt"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche das Lesen einer Hyperfiction mit dem Lesen einer gedruckten Novelle wie dem „Schimmelreiter“. Nenne je zwei Gewinne und Verluste der digitalen Form.",
+				"model": "Beim „Schimmelreiter“ folgen alle Leser derselben Reihenfolge; der Autor kann Rahmen, Vorausdeutungen und einen Höhepunkt genau planen. Eine Hyperfiction gewinnt dagegen Mitbestimmung, weil Leser ihren Weg wählen, und Sinnlichkeit, wenn Ton und Bild die Stimmung verstärken. Sie verliert aber den gemeinsamen Spannungsbogen, und es ist schwerer, über den Text zu sprechen, weil jeder eine andere Fassung kennt. Beide Formen haben ihren Reiz; die digitale Form verlangt vom Leser mehr Entscheidungen, die gedruckte mehr Geduld und Konzentration.",
+				"criteria": [
+					"Zwei Gewinne",
+					"Zwei Verluste",
+					"Bezug zur Novelle"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Eigenheiten digitaler Literatur",
+			"steps": [
+				{
+					"label": "Kollaborativ",
+					"text": "viele schreiben",
+					"detail": "Gruppen schreiben Abschnitte; Leser schlagen Figuren vor.",
+					"blocks": [
+						{
+							"text": "Gruppe A, B, C schreiben",
+							"label": "Autorschaft",
+							"tone": "subject"
+						},
+						{
+							"text": "Kommentare der 10a",
+							"label": "Mitwirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Entlinearisiert",
+					"text": "eigene Wege",
+					"detail": "Links führen zu verschiedenen Fortsetzungen. Jeder liest eine andere Geschichte.",
+					"blocks": [
+						{
+							"text": "→ Folge Mira in den Keller",
+							"label": "Link 1",
+							"tone": "predicate"
+						},
+						{
+							"text": "→ Bleib bei ihrem Bruder",
+							"label": "Link 2",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Multimedial",
+					"text": "Text, Ton, Bild",
+					"detail": "Geräusche der dunklen Stadt ergänzen den Text und verstärken die Stimmung.",
+					"blocks": [
+						{
+							"text": "Abschnitt 4",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "Sirenen, Wind, Schritte",
+							"label": "Ton",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Die Nacht ohne Strom“",
+						"label": "Projekt",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Gestaltet in der Klasse eine kleine Hyperfiction mit drei Ebenen, etwa in einem gemeinsamen Dokument mit Links. Lest sie gegenseitig und vergleicht, welche Wege gewählt wurden."
+	},
+	{
+		"id": "d10-fiktional-faktual",
+		"stage": "lesen",
+		"title": "Fiktional oder faktual? Den Textbegriff klären",
+		"skill": "Unterscheide fiktionale und faktuale Texte an Signalen und reflektiere, was im digitalen Zeitalter als Text gilt.",
+		"bindings": [
+			"2.2",
+			"2.3"
+		],
+		"paragraphs": [
+			"Faktuale Texte erheben den Anspruch, über die Wirklichkeit zu berichten: Nachricht, Reportage, Biografie oder Sachbuch. Ihre Aussagen kann man überprüfen. Fiktionale Texte entwerfen eine erfundene Welt, auch wenn sie Wirkliches aufnehmen. Signale der Fiktion sind zum Beispiel ein Erzähler, der nicht der Autor ist, Einblick in die Gedanken anderer Figuren, Gattungsangaben wie „Novelle“ oder Formeln wie „Es war einmal“. Grenzfälle sind historische Romane oder Reportagen, die mit erzählerischen Mitteln arbeiten.",
+			"Auch der Textbegriff selbst hat sich gewandelt. Früher dachte man bei „Text“ vor allem an Geschriebenes auf Papier mit festem Anfang und Ende. Heute gelten auch Bild-Text-Kombinationen, Hypertexte, Chatverläufe oder Videos mit Untertiteln als Texte, wenn sie zusammenhängend (kohärent) sind und eine erkennbare Absicht haben. Beispiel: Ein Erklärvideo mit eingeblendeten Stichpunkten ist ein Text aus Bild, Ton und Schrift. Ein einzelnes Emoji ohne Zusammenhang ist eher eine Zeichengeste als ein Text."
+		],
+		"material": "Vier Textanfänge:\nA: „Hamburg, 17. Februar. In der Nacht brachen an mehreren Stellen die Deiche; die Feuerwehr meldet zahlreiche Einsätze.“\nB: „Hauke Haien saß am Fenster und rechnete; niemand im Dorf ahnte, was er plante.“\nC: „Ich bin 2009 in Augsburg geboren. In diesem Buch erzähle ich, wie ich zum Schreiben kam.“\nD: Ein Video mit Wellen, darüber die Schrift: „Was ist eine Sturmflut? In 60 Sekunden erklärt.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Faktuale Texte beanspruchen, über die Wirklichkeit zu berichten; fiktionale entwerfen eine erfundene Welt. Als Text gilt heute auch ein kohärentes Gefüge aus Schrift, Bild und Ton mit erkennbarer Absicht.",
+		"lehrplan": "D10 · 2.2 / 2.3",
+		"check": {
+			"wrong": "Eine Ortsangabe am Anfang",
+			"explanation": "Ortsangaben gibt es in Nachrichten wie in Romanen. Einblick in die Gedanken einer Figur ist dagegen ein typisches Fiktionssignal."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Textanfang ist fiktional?",
+				"options": [
+					"B",
+					"A",
+					"C"
+				],
+				"answer": "B",
+				"feedback": "Der Erzähler weiß, was Hauke plant und dass niemand es ahnt. Dieser Einblick ist ein Signal der Fiktion."
+			},
+			{
+				"prompt": "Ist D nach dem erweiterten Textbegriff ein Text?",
+				"options": [
+					"Ja, weil Bild, Schrift und Ton zusammenhängen und informieren wollen.",
+					"Nein, weil Texte nur aus Buchstaben auf Papier bestehen.",
+					"Nein, weil das Video kürzer als eine Minute ist."
+				],
+				"answer": "Ja, weil Bild, Schrift und Ton zusammenhängen und informieren wollen.",
+				"feedback": "Entscheidend sind Kohärenz und Absicht, nicht das Material oder die Länge."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Anfänge A, B und C als fiktional oder faktual ein und nenne jeweils ein Signal aus dem Text.",
+				"model": "A ist faktual: Ort und Datum („Hamburg, 17. Februar“) und die Berufung auf die Feuerwehr zeigen den Anspruch, über Wirkliches zu berichten. B ist fiktional: Der Erzähler kennt Haukes Gedanken und weiß, dass „niemand im Dorf ahnte“, was er plant. C ist faktual: Eine Ich-Erzählerin mit Geburtsjahr und Ort kündigt an, aus ihrem Leben zu erzählen; das ist der Anfang einer Autobiografie.",
+				"criteria": [
+					"Alle drei richtig",
+					"Je ein Signal",
+					"Signale erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre, warum ein historischer Roman über die Sturmflut von 1962 ein Grenzfall zwischen fiktional und faktual ist. Reflektiere danach, ob ein Chatverlauf ein Text im Sinne des erweiterten Textbegriffs ist.",
+				"model": "Ein historischer Roman über die Sturmflut verwendet wirkliche Orte, Daten und Ereignisse, die man überprüfen kann. Zugleich erfindet er Figuren, Gespräche und Gedanken und erzählt sie mit literarischen Mitteln. Er erhebt also keinen vollen Wahrheitsanspruch, nimmt aber Wirkliches auf; deshalb ist er ein Grenzfall. Ein Chatverlauf ist ein Text, wenn die Nachrichten aufeinander Bezug nehmen und ein gemeinsames Thema oder Ziel haben, etwa die Planung eines Treffens. Ein Durcheinander unverbundener Nachrichten wäre dagegen kein kohärenter Text. Der erweiterte Textbegriff fragt also nach Zusammenhang und Absicht.",
+				"criteria": [
+					"Grenzfall begründet",
+					"Chat kriteriengeleitet beurteilt",
+					"Kohärenz und Absicht genannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Was für ein Text ist das?",
+			"steps": [
+				{
+					"label": "Faktual",
+					"text": "Wirklichkeit berichten",
+					"detail": "Der Text beansprucht, über Wirkliches zu berichten. Seine Aussagen sind überprüfbar.",
+					"blocks": [
+						{
+							"text": "„Hamburg, 17. Februar …“",
+							"label": "Signal",
+							"tone": "subject"
+						},
+						{
+							"text": "überprüfbar",
+							"label": "Anspruch",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Fiktional",
+					"text": "Welt entwerfen",
+					"detail": "Der Erzähler kennt Gedanken einer Figur. Die Welt ist erfunden, auch wenn sie Wirkliches aufnimmt.",
+					"blocks": [
+						{
+							"text": "„niemand ahnte, was er plante“",
+							"label": "Signal",
+							"tone": "detail"
+						},
+						{
+							"text": "erfundene Welt",
+							"label": "Anspruch",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Erweiterter Text",
+					"text": "Bild, Ton, Schrift",
+					"detail": "Ein Erklärvideo ist ein Text, weil seine Teile zusammenhängen und eine Absicht verfolgen.",
+					"blocks": [
+						{
+							"text": "Wellen, Stimme, Stichpunkte",
+							"label": "Material",
+							"tone": "subject"
+						},
+						{
+							"text": "kohärent, informierend",
+							"label": "Kriterien",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Anfänge zum Thema Sturmflut",
+						"label": "Material",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Sammle eine Woche lang Texte aus deinem Alltag, die nicht auf Papier stehen, etwa Plakate, Videos oder Chats. Entscheide jeweils, ob sie ein Text im erweiterten Sinn sind und ob sie fiktional oder faktual sind."
+	},
+	{
+		"id": "d10-literarische-wertung",
+		"stage": "lesen",
+		"title": "Literatur begründet werten",
+		"skill": "Bewerte einen literarischen Text nach subjektiver Relevanz, zeitgenössischer Bedeutsamkeit und ästhetischer Qualität und vertritt einen Standpunkt.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"„Gefällt mir“ ist ein Geschmacksurteil; eine literarische Wertung begründet ihr Urteil mit Kriterien. Drei wichtige Kriterien sind: die subjektive Relevanz (Was bedeutet mir der Text, welche Fragen meines Lebens berührt er?), die zeitgenössische Bedeutsamkeit (Welche Bedeutung hatte oder hat er für seine Zeit und für heute?) und die ästhetische Qualität (Wie stimmig sind Sprache, Form und Aufbau, wie originell ist die Gestaltung?).",
+			"Ein Text kann in den Kriterien verschieden abschneiden. Beispiel: Lessings „Nathan der Weise“ ist zeitgenössisch bedeutsam, weil er 1779 für religiöse Toleranz eintrat, als das keineswegs selbstverständlich war, und weil die Frage heute noch aktuell ist. Ästhetisch überzeugt die Ringparabel durch ihre klare Bildlichkeit; die Verssprache kann aber heute schwer zugänglich wirken. Subjektiv mag ein Leser sie wichtig finden, weil er in einer Familie mit verschiedenen Religionen aufwächst. Eine Wertung wägt diese Kriterien ab und vertritt einen eigenen, begründeten Standpunkt."
+		],
+		"material": "Drei Äußerungen in einer Online-Rezension zum „Schimmelreiter“:\nNutzer A: „Langweilig. Fünf Seiten über einen Deich. Ein Stern.“\nNutzerin B: „Ich komme von der Nordsee. Der Kampf gegen das Meer ist für meine Familie bis heute ein Thema; deshalb hat mich das Buch sehr berührt.“\nNutzer C: „Storm verbindet Rahmen, Spuk und genaue Naturbilder so, dass man bis zum Ende nicht weiß, was man glauben soll. Die Frage, wie weit der Mensch die Natur beherrschen kann, ist heute aktueller denn je.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"storm",
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Eine literarische Wertung begründet ihr Urteil mit Kriterien: subjektive Relevanz, zeitgenössische Bedeutsamkeit und ästhetische Qualität. Sie wägt ab und vertritt einen Standpunkt.",
+		"lehrplan": "D10 · 2.2",
+		"check": {
+			"wrong": "Die Zahl der verkauften Exemplare",
+			"explanation": "Verkaufszahlen sagen etwas über Erfolg, nicht über Qualität. Ästhetische Qualität fragt nach Stimmigkeit und Originalität von Sprache, Form und Aufbau."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Kriterium nutzt Nutzerin B?",
+				"options": [
+					"Subjektive Relevanz",
+					"Ästhetische Qualität",
+					"Zeitgenössische Bedeutsamkeit"
+				],
+				"answer": "Subjektive Relevanz",
+				"feedback": "Sie begründet ihr Urteil mit der Bedeutung des Themas für ihr eigenes Leben."
+			},
+			{
+				"prompt": "Warum ist Nutzer A' Äußerung keine literarische Wertung?",
+				"options": [
+					"Sie bleibt ein Geschmacksurteil ohne begründende Kriterien.",
+					"Sie ist zu kurz für eine Rezension.",
+					"Sie gibt nur einen Stern."
+				],
+				"answer": "Sie bleibt ein Geschmacksurteil ohne begründende Kriterien.",
+				"feedback": "„Langweilig“ ist eine Empfindung. Eine Wertung müsste begründen, warum die Deichbeschreibung misslungen oder überflüssig ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Äußerungen von Nutzerin B und Nutzer C den Kriterien literarischer Wertung zu und schreibe Nutzer A' Urteil in eine begründete Wertung um.",
+				"model": "Nutzerin B wertet nach subjektiver Relevanz, weil sie vom Kampf ihrer Familie gegen das Meer berichtet. Nutzer C nutzt die ästhetische Qualität (Verbindung von Rahmen, Spuk und Naturbildern) und die zeitgenössische Bedeutsamkeit (Frage nach der Beherrschung der Natur). Begründete Fassung von A: „Mich haben die langen Deichbeschreibungen ermüdet, weil sie die Handlung bremsen. Ich erkenne aber, dass sie zeigen, wie viel Hauke Haien vom Deichbau versteht.“",
+				"criteria": [
+					"Kriterien richtig zugeordnet",
+					"Umformulierung mit Begründung",
+					"Abwägung erkennbar"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine kurze Wertung zu einem literarischen Text aus dem Unterricht. Wende alle drei Kriterien an und vertritt am Ende einen abwägenden eigenen Standpunkt.",
+				"model": "Lessings Ringparabel finde ich persönlich wichtig, weil in meiner Klasse Schülerinnen und Schüler verschiedener Religionen lernen und Streit darüber manchmal verletzend wird (subjektive Relevanz). 1779 war die Forderung nach Toleranz zwischen Judentum, Christentum und Islam mutig, und sie ist heute angesichts religiöser Konflikte weiterhin aktuell (zeitgenössische Bedeutsamkeit). Ästhetisch überzeugt mich, wie das Bild der drei Ringe eine schwierige Frage anschaulich macht; die Verse sind jedoch beim ersten Lesen schwer verständlich (ästhetische Qualität). Insgesamt halte ich die Parabel für lesenswert, weil ihre klare Botschaft die sprachliche Hürde mehr als aufwiegt.",
+				"criteria": [
+					"Drei Kriterien angewandt",
+					"Belege oder Beispiele",
+					"Abwägender Standpunkt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Kriterien für ein Urteil",
+			"steps": [
+				{
+					"label": "Subjektive Relevanz",
+					"text": "Was bedeutet es mir?",
+					"detail": "Der Text berührt Fragen meines Lebens, etwa den Kampf meiner Familie gegen das Meer.",
+					"blocks": [
+						{
+							"text": "„Ich komme von der Nordsee.“",
+							"label": "Nutzerin B",
+							"tone": "subject"
+						},
+						{
+							"text": "persönlich begründet",
+							"label": "Kriterium",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Zeitgenössische Bedeutsamkeit",
+					"text": "Damals und heute",
+					"detail": "Der Text hatte Bedeutung für seine Zeit und ist heute noch aktuell.",
+					"blocks": [
+						{
+							"text": "„heute aktueller denn je“",
+							"label": "Nutzer C",
+							"tone": "subject"
+						},
+						{
+							"text": "Mensch und Natur",
+							"label": "Thema",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ästhetische Qualität",
+					"text": "Wie ist es gemacht?",
+					"detail": "Sprache, Form und Aufbau sind stimmig und originell verbunden.",
+					"blocks": [
+						{
+							"text": "Rahmen, Spuk, Naturbilder",
+							"label": "Nutzer C",
+							"tone": "subject"
+						},
+						{
+							"text": "stimmig verbunden",
+							"label": "Urteil",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Langweilig. Ein Stern.“",
+						"label": "Geschmacksurteil",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Schreibt in der Klasse Rezensionen zu eurer Ganzschrift und hängt sie aus. Markiert in jeder Rezension mit drei Farben, welche Kriterien sie verwendet."
+	},
+	{
+		"id": "d10-argumentierende-texte",
+		"stage": "lesen",
+		"title": "Argumentierende Texte analysieren",
+		"skill": "Arbeite These, Struktur, Argumentationsweise, Adressatenbezug, Intention und sprachliche Gestaltung eines Kommentars heraus.",
+		"bindings": [
+			"2.3"
+		],
+		"paragraphs": [
+			"Argumentierende Texte wie Kommentar, Glosse, Leserbrief oder Rede wollen überzeugen. Bei der Analyse fragst du: Welche These vertritt der Text? Wie ist er aufgebaut, etwa Einstieg, These, Argumente, Gegenargument, Fazit? Welche Argumentationsweise nutzt er, zum Beispiel Fakten, Expertenmeinungen, Vergleiche oder Werte? Wen spricht er an, und mit welcher Absicht? Und wie unterstützt die Sprache die Wirkung, etwa durch Ironie, rhetorische Fragen, wertende Adjektive oder ein „wir“, das Leser einbezieht?",
+			"Jede Textsorte hat Eigenheiten: Ein Kommentar in der Zeitung begründet eine Meinung zu einem aktuellen Ereignis, eine Glosse spitzt mit Ironie zu, ein Leserbrief reagiert auf einen anderen Text. Beispiel: Ein Kommentar beginnt mit „Wer morgens im überfüllten Bus steht, weiß: So gewinnt man niemanden für den Nahverkehr.“ Der Einstieg erzeugt Zustimmung durch eine geteilte Alltagserfahrung, bevor die These kommt. Analysieren heißt, solche Mittel nicht nur zu benennen, sondern ihre Funktion für die Intention zu erklären."
+		],
+		"material": "Kommentar aus einer Regionalzeitung (Übungstext): „Freie Fahrt für Schüler!“\n„Wer morgens im überfüllten Bus steht, weiß: So gewinnt man niemanden für den Nahverkehr. Dabei liegt die Lösung auf der Hand. Der Landkreis sollte Schülerinnen und Schülern Bus und Bahn kostenlos zur Verfügung stellen, auch am Nachmittag und am Wochenende. Erstens würden Familien entlastet, die heute für Fahrten zu Verein und Musikschule zahlen. Zweitens gewöhnen sich junge Menschen an den Nahverkehr, statt mit achtzehn sofort ein Auto zu kaufen. Natürlich kostet das Geld. Aber ist uns die Zukunft unserer Kinder weniger wert als die nächste Umgehungsstraße? Der Kreistag sollte jetzt handeln.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Analysiere These, Aufbau, Argumentationsweise, Adressatenbezug, Intention und Sprache. Erkläre die Funktion jedes Mittels für die Absicht des Textes.",
+		"lehrplan": "D10 · 2.3",
+		"check": {
+			"wrong": "Ein Faktenargument mit Zahlen",
+			"explanation": "Die Frage nach der „Zukunft unserer Kinder“ appelliert an Werte und Gefühle. Sie nennt keine überprüfbaren Zahlen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion hat der Einstieg „Wer morgens im überfüllten Bus steht, weiß …“?",
+				"options": [
+					"Er knüpft an eine geteilte Alltagserfahrung an und gewinnt so Zustimmung, bevor die These kommt.",
+					"Er belegt mit Zahlen, dass Busse überfüllt sind.",
+					"Er stellt die Gegenposition dar."
+				],
+				"answer": "Er knüpft an eine geteilte Alltagserfahrung an und gewinnt so Zustimmung, bevor die These kommt.",
+				"feedback": "Viele Leser kennen die Situation und nicken innerlich. Das öffnet sie für die folgende Forderung."
+			},
+			{
+				"prompt": "Wie geht der Kommentar mit dem Gegenargument der Kosten um?",
+				"options": [
+					"Er räumt es kurz ein („Natürlich kostet das Geld“) und entkräftet es mit einer rhetorischen Frage.",
+					"Er widerlegt es mit einer genauen Kostenrechnung.",
+					"Er verschweigt es ganz."
+				],
+				"answer": "Er räumt es kurz ein („Natürlich kostet das Geld“) und entkräftet es mit einer rhetorischen Frage.",
+				"feedback": "Die Einräumung wirkt fair, die rhetorische Frage verschiebt die Diskussion aber von Zahlen zu Werten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Arbeite These, Aufbau und die zwei Argumente des Kommentars heraus und bestimme, welche Art von Argument jeweils vorliegt.",
+				"model": "Die These lautet, dass der Landkreis Schülerinnen und Schülern Bus und Bahn kostenlos zur Verfügung stellen soll. Der Kommentar beginnt mit einer Alltagserfahrung, nennt dann die These, zwei Argumente, ein Gegenargument und schließt mit einem Appell an den Kreistag. Das erste Argument (Entlastung der Familien) ist ein Plausibilitätsargument aus dem Alltag; Zahlen fehlen. Das zweite (Gewöhnung an den Nahverkehr) ist eine Folgenprognose, die ebenfalls nicht belegt wird.",
+				"criteria": [
+					"These",
+					"Aufbau",
+					"Argumenttypen bestimmt"
+				]
+			},
+			"2": {
+				"prompt": "Analysiere Adressatenbezug, Intention und sprachliche Gestaltung des Kommentars. Erkläre die Funktion von mindestens drei Mitteln und beurteile, wie überzeugend der Text ist.",
+				"model": "Der Kommentar richtet sich an Eltern und an die Politiker im Kreistag; er will sie zu einer Entscheidung bewegen. Der Einstieg mit „Wer … weiß“ unterstellt eine gemeinsame Erfahrung und schafft Zustimmung. „liegt die Lösung auf der Hand“ stellt die Forderung als selbstverständlich dar. Die Einräumung „Natürlich kostet das Geld“ wirkt fair, doch die rhetorische Frage nach der „Zukunft unserer Kinder“ setzt Gefühle an die Stelle von Zahlen und stellt Gegner moralisch ins Unrecht. Der Text ist für zustimmende Leser wirkungsvoll; wer skeptisch ist, vermisst Belege zu Kosten und Wirkung.",
+				"criteria": [
+					"Adressaten und Intention",
+					"Drei Mittel mit Funktion",
+					"Begründetes Urteil"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Der Bauplan eines Kommentars",
+			"steps": [
+				{
+					"label": "Einstieg und These",
+					"text": "Zustimmung gewinnen",
+					"detail": "Eine geteilte Erfahrung öffnet die Leser für die These.",
+					"blocks": [
+						{
+							"text": "„Wer morgens … steht, weiß“",
+							"label": "Einstieg",
+							"tone": "detail"
+						},
+						{
+							"text": "kostenloser Nahverkehr",
+							"label": "These",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Argumente",
+					"text": "plausibel, unbelegt",
+					"detail": "Zwei Argumente aus Alltag und Prognose stützen die These ohne Zahlen.",
+					"blocks": [
+						{
+							"text": "Familien entlasten",
+							"label": "Argument 1",
+							"tone": "predicate"
+						},
+						{
+							"text": "an Bus und Bahn gewöhnen",
+							"label": "Argument 2",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Einräumung und Appell",
+					"text": "Gefühl statt Zahlen",
+					"detail": "Das Kostenargument wird eingeräumt und mit einer rhetorischen Frage beiseitegeschoben.",
+					"blocks": [
+						{
+							"text": "„Natürlich kostet das Geld.“",
+							"label": "Einräumung",
+							"tone": "detail"
+						},
+						{
+							"text": "„Ist uns die Zukunft … weniger wert?“",
+							"label": "rhetorische Frage",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Der Kreistag sollte jetzt handeln.“",
+							"label": "Appell",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Freie Fahrt für Schüler!“",
+						"label": "Überschrift",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Bringt aktuelle Kommentare aus Zeitungen oder Online-Magazinen mit. Analysiert in Gruppen jeweils These, Argumentationsweise und drei sprachliche Mittel und stellt eure Ergebnisse vor."
+	},
+	{
+		"id": "d10-texte-vergleichen",
+		"stage": "lesen",
+		"title": "Themengleiche Texte und Medien vergleichen",
+		"skill": "Vergleiche Texte und Darstellungen zum selben Thema nach vorgegebenen Aspekten und beurteile ihre Qualität und Wirkung.",
+		"bindings": [
+			"2.3",
+			"2.4"
+		],
+		"paragraphs": [
+			"Zu einem Thema gibt es oft viele Darstellungen: einen Zeitungskommentar, ein Erklärvideo, einen Beitrag in einem sozialen Netzwerk. Ein systematischer Vergleich legt zuerst Aspekte fest, etwa Absicht, Belege, Argumentation, Zielgruppe und mediale Form. Dann untersuchst du jeden Text unter denselben Aspekten und hältst die Ergebnisse in einer Tabelle fest. So erkennst du Gemeinsamkeiten und Unterschiede und kannst die inhaltliche und argumentative Qualität begründet beurteilen.",
+			"Die mediale Form prägt die Wirkung: Ein Video arbeitet mit Bildern, Musik und Tempo, ein Post mit Kürze, Emojis und der Möglichkeit, sofort zu teilen. Beispiel: Ein Post mit „Gratis-Bus? Dann zahlen wir alle drauf!!!“ wirkt stark, belegt aber nichts. Ein Erklärvideo, das Kosten und Nutzen mit Quellen nennt, ist weniger zugespitzt, dafür überprüfbar. Am Ende entwickelst du einen eigenen Standpunkt und prüfst, welche Werthaltungen hinter den Texten stehen, etwa Sparsamkeit oder Chancengleichheit."
+		],
+		"material": "Drei Darstellungen zur Frage „Kostenloser Nahverkehr für Schüler?“ mit einer eigenen Auszählung der Aussagen:\nZeitungskommentar: 5 belegte Aussagen, 1 unbelegte Behauptung; Absicht: überzeugen; Ton sachlich mit rhetorischer Frage.\nErklärvideo eines Verkehrsverbunds: 4 belegte Aussagen, 1 unbelegte; Absicht: informieren, aber auch für den eigenen Verbund werben.\nPost in einem sozialen Netzwerk: 1 belegte Aussage, 4 unbelegte; Absicht: Empörung wecken; drei Ausrufezeichen, Geldsack-Emoji.",
+		"materialLabel": "Übungsmaterial · eigene Auszählung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Lege Vergleichsaspekte fest, untersuche jeden Text unter denselben Aspekten und beziehe die mediale Form ein. Beurteile Belege und Argumentation und prüfe die Werthaltungen dahinter.",
+		"lehrplan": "D10 · 2.3 / 2.4",
+		"check": {
+			"wrong": "Jeden Text mit eigenen, anderen Fragen untersuchen",
+			"explanation": "Nur wenn alle Texte unter denselben Aspekten untersucht werden, lassen sich Gemeinsamkeiten und Unterschiede begründet feststellen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Darstellung ist nach der Auszählung argumentativ am schwächsten?",
+				"options": [
+					"Der Post",
+					"Der Zeitungskommentar",
+					"Das Erklärvideo"
+				],
+				"answer": "Der Post",
+				"feedback": "Der Post enthält nur eine belegte, aber vier unbelegte Aussagen. Er setzt auf Empörung statt auf Belege."
+			},
+			{
+				"prompt": "Worauf solltest du beim Erklärvideo besonders achten?",
+				"options": [
+					"Es stammt von einem Verkehrsverbund, der zugleich für sich wirbt.",
+					"Es ist zu kurz, um ernst genommen zu werden.",
+					"Videos sind grundsätzlich unzuverlässig."
+				],
+				"answer": "Es stammt von einem Verkehrsverbund, der zugleich für sich wirbt.",
+				"feedback": "Ein Eigeninteresse macht die Informationen nicht falsch, aber du prüfst sie besonders sorgfältig."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lege drei Vergleichsaspekte fest und vergleiche die drei Darstellungen in einer kurzen Tabelle in Textform. Nutze die Auszählung.",
+				"model": "Aspekt Absicht: Der Kommentar will überzeugen, das Video informieren und zugleich werben, der Post Empörung wecken. Aspekt Belege: Der Kommentar hat fünf belegte und eine unbelegte Aussage, das Video vier und eine, der Post eine und vier. Aspekt mediale Form: Der Kommentar argumentiert ausführlich und sachlich, das Video nutzt Bild und Ton, der Post setzt auf Kürze, Ausrufezeichen und ein Emoji.",
+				"criteria": [
+					"Drei Aspekte",
+					"Alle Texte je Aspekt",
+					"Auszählung genutzt"
+				]
+			},
+			"2": {
+				"prompt": "Beurteile die inhaltliche und argumentative Qualität der drei Darstellungen. Benenne die Werthaltungen dahinter und entwickle einen eigenen, begründeten Standpunkt zur Frage.",
+				"model": "Am überzeugendsten ist der Kommentar, weil er die meisten Aussagen belegt und ein Gegenargument aufgreift; seine rhetorische Frage zur „Zukunft unserer Kinder“ ersetzt aber eine Kostenrechnung. Das Video informiert ähnlich gut, doch als Werbung des Verbunds verschweigt es möglicherweise Nachteile. Der Post ist argumentativ schwach, weil er Empörung statt Belege bietet. Hinter dem Kommentar steht der Wert Chancengleichheit, hinter dem Post Sparsamkeit mit öffentlichem Geld. Ich halte einen kostenlosen Nahverkehr für Schüler für sinnvoll, wenn der Landkreis die Kosten offenlegt, weil er Familien entlastet und junge Menschen an den Nahverkehr bindet.",
+				"criteria": [
+					"Qualität begründet beurteilt",
+					"Werthaltungen erkannt",
+					"Eigener Standpunkt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Belegte und unbelegte Aussagen im Vergleich",
+			"steps": [
+				{
+					"label": "Kommentar",
+					"text": "fünf belegt, eine unbelegt",
+					"detail": "Der Kommentar stützt sich überwiegend auf Belege und argumentiert ausführlich.",
+					"blocks": [
+						{
+							"text": "überzeugen",
+							"label": "Absicht",
+							"tone": "subject"
+						},
+						{
+							"text": "sachlich mit rhetorischer Frage",
+							"label": "Form",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erklärvideo",
+					"text": "vier belegt, eine unbelegt",
+					"detail": "Das Video informiert gut, wirbt aber zugleich für den Verbund.",
+					"blocks": [
+						{
+							"text": "informieren und werben",
+							"label": "Absicht",
+							"tone": "subject"
+						},
+						{
+							"text": "Bild, Ton, Tempo",
+							"label": "Form",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Post",
+					"text": "eine belegt, vier unbelegt",
+					"detail": "Der Post setzt auf Empörung; die meisten Aussagen sind unbelegt.",
+					"blocks": [
+						{
+							"text": "Empörung wecken",
+							"label": "Absicht",
+							"tone": "subject"
+						},
+						{
+							"text": "Kürze, „!!!“, Emoji",
+							"label": "Form",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Kostenloser Nahverkehr für Schüler?",
+						"label": "Thema",
+						"tone": "subject"
+					}
+				]
+			},
+			"chart": {
+				"unit": "Aussagen, eigene Auszählung",
+				"max": 6,
+				"ticks": [
+					0,
+					2,
+					4,
+					6
+				],
+				"bars": [
+					{
+						"label": "Kommentar: belegt",
+						"value": 5
+					},
+					{
+						"label": "Kommentar: unbelegt",
+						"value": 1
+					},
+					{
+						"label": "Video: belegt",
+						"value": 4
+					},
+					{
+						"label": "Video: unbelegt",
+						"value": 1
+					},
+					{
+						"label": "Post: belegt",
+						"value": 1
+					},
+					{
+						"label": "Post: unbelegt",
+						"value": 4
+					}
+				],
+				"emphasis": [
+					[
+						0,
+						1
+					],
+					[
+						2,
+						3
+					],
+					[
+						4,
+						5
+					]
+				]
+			}
+		},
+		"extension": "Sucht zu einem aktuellen Thema einen Zeitungsartikel, ein Video und einen Beitrag aus einem sozialen Netzwerk. Zählt belegte und unbelegte Aussagen aus und vergleicht eure Ergebnisse."
+	},
+	{
+		"id": "d10-medien-gestaltungsmittel",
+		"stage": "lesen",
+		"title": "Film, Hörspiel und Graphic Novel als eigene Kunstwerke",
+		"skill": "Untersuche und bewerte medienspezifische Gestaltungsmittel wie Einstellungsgröße, Geräusch und Panelfolge und setze sie selbst ein.",
+		"bindings": [
+			"2.4"
+		],
+		"paragraphs": [
+			"Filme, Hörspiele und Graphic Novels sind eigenständige Kunstwerke, nicht nur Nacherzählungen eines Buches. Jedes Medium hat eigene Gestaltungsmittel. Im Film sind das zum Beispiel Einstellungsgröße (von der Totale bis zum Detail), Kameraperspektive, Schnitt und Filmmusik. Im Hörspiel wirken Stimmen, Geräusche, Musik und Stille; weil nichts zu sehen ist, entstehen die Bilder im Kopf. In der Graphic Novel erzählen Panels, die Lücke zwischen ihnen, Sprechblasen, Erzählkästen und Farben.",
+			"Untersuchen heißt, nach der Wirkung zu fragen: Eine Totale zeigt einen Menschen klein im Sturm und macht ihn verloren; eine Großaufnahme zeigt Angst im Gesicht und erzeugt Nähe. Im Hörspiel kann plötzliche Stille nach lautem Wind Spannung erzeugen. Beispiel für einen eigenen Entwurf: In einer Szene, in der eine Reiterin bei Sturm auf einem Deich unterwegs ist, folgt auf eine Totale mit der kleinen Figur eine Großaufnahme ihres Gesichts. Der Schnitt vom Weiten ins Nahe macht aus Naturgewalt persönliche Angst."
+		],
+		"material": "Planungsnotizen einer Gruppe für die Umsetzung einer Sturmszene in drei Medien:\nFilm: 1. Totale: eine Reiterin klein auf dem Deich, schwarzer Himmel. 2. Halbnah: sie zügelt das Pferd. 3. Groß: Regen im Gesicht, weit geöffnete Augen.\nHörspiel: Wind und Brandung laut, dann plötzlich Stille, ein einzelnes Wiehern.\nGraphic Novel: ein breites Panel mit grauem Meer, dann drei schmale Panels mit immer näheren Ausschnitten des Gesichts, ohne Text.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Film, Hörspiel und Graphic Novel haben eigene Gestaltungsmittel. Untersuche, welche Wirkung Einstellungsgröße, Geräusch, Stille oder Panelfolge erzeugen, und bewerte ihren Einsatz.",
+		"lehrplan": "D10 · 2.4",
+		"check": {
+			"wrong": "Detailaufnahme",
+			"explanation": "Die Totale zeigt eine Figur klein in einer weiten Umgebung. So wirkt sie verloren oder bedroht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Wirkung hat die Abfolge von Totale zu Großaufnahme in der Filmplanung?",
+				"options": [
+					"Aus der Bedrohung durch die Natur wird persönliche Angst, die man nah erlebt.",
+					"Der Zuschauer verliert die Figur aus den Augen.",
+					"Die Szene wird lustig."
+				],
+				"answer": "Aus der Bedrohung durch die Natur wird persönliche Angst, die man nah erlebt.",
+				"feedback": "Die Totale zeigt die Übermacht des Sturms, die Großaufnahme die Gefühle der Figur."
+			},
+			{
+				"prompt": "Was leisten die drei schmalen Panels ohne Text in der Graphic Novel?",
+				"options": [
+					"Sie verlangsamen den Moment und lassen die Leser die Angst im Gesicht selbst deuten.",
+					"Sie sparen Platz auf der Seite.",
+					"Sie zeigen, dass die Zeichnerin keinen Text schreiben wollte."
+				],
+				"answer": "Sie verlangsamen den Moment und lassen die Leser die Angst im Gesicht selbst deuten.",
+				"feedback": "Mehrere Panels für einen Augenblick dehnen die Zeit. Ohne Text füllt der Leser die Lücke selbst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre für jedes der drei Medien in der Planung ein Gestaltungsmittel und seine Wirkung.",
+				"model": "Film: Die Großaufnahme mit Regen im Gesicht und weit geöffneten Augen zeigt die Angst der Reiterin aus nächster Nähe und lässt die Zuschauer mitfühlen. Hörspiel: Auf lauten Wind und Brandung folgt plötzlich Stille mit einem einzelnen Wiehern; die Stille erzeugt Spannung, weil man ein Unglück erwartet. Graphic Novel: Die drei schmalen Panels mit immer näheren Ausschnitten verlangsamen den Moment und zwingen den Blick auf das Gesicht.",
+				"criteria": [
+					"Film-Mittel erklärt",
+					"Hörspiel-Mittel erklärt",
+					"Panelfolge erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Plane die Sturmszene als kurzes Hörspiel mit vier Schritten. Lege Stimmen, Geräusche, Musik oder Stille fest und bewerte, was das Hörspiel besser kann als der Film und was schlechter.",
+				"model": "Schritt 1: Wind heult, Brandung schlägt, eine tiefe Streicherfläche setzt ein. Schritt 2: Hufschläge auf hartem Boden, die Reiterin keucht, ruft „Weiter!“. Schritt 3: plötzliche Stille, nur ein einzelnes Wiehern. Schritt 4: ein ferner Ruf aus dem Dorf, leise, dann wieder Wind. Bewertung: Das Hörspiel kann die Angst stärker in der Vorstellung entstehen lassen, weil jeder sich den Sturm selbst ausmalt, und die Stille wirkt intensiver als im Film. Schlechter kann es den Raum zeigen: Wie klein die Reiterin auf dem Deich ist, muss ein Film nicht erst erklären.",
+				"criteria": [
+					"Vier gestaltete Schritte",
+					"Mittel gezielt eingesetzt",
+					"Vergleich mit dem Film bewertet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Eine Sturmszene in drei Einstellungen",
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "klein im Sturm",
+					"detail": "Die Figur ist winzig auf dem Deich. Die Natur wirkt übermächtig.",
+					"blocks": [
+						{
+							"text": "Reiterin klein, schwarzer Himmel",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Bedrohung, Verlorenheit",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Halbnah",
+					"text": "Handlung",
+					"detail": "Die halbnahe Einstellung zeigt, was die Figur tut: Sie zügelt das Pferd.",
+					"blocks": [
+						{
+							"text": "sie zügelt das Pferd",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Entscheidung im Moment",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Groß",
+					"text": "Angst im Gesicht",
+					"detail": "Die Großaufnahme zeigt Gefühle und schafft Nähe.",
+					"blocks": [
+						{
+							"text": "Regen, weit geöffnete Augen",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Mitgefühl",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sturm auf dem Deich",
+						"label": "Szene",
+						"tone": "subject"
+					}
+				]
+			},
+			"frames": [
+				{
+					"label": "Reiterin auf dem Deich",
+					"shot": "totale",
+					"figures": 1
+				},
+				{
+					"label": "Sie zügelt das Pferd",
+					"shot": "halbnah"
+				},
+				{
+					"label": "Angst im Gesicht",
+					"shot": "gross"
+				}
+			]
+		},
+		"extension": "Setzt in Gruppen eine kurze Szene aus eurer Ganzschrift in einem Medium eurer Wahl um: als Handyfilm, Hörspiel oder Comicseite. Präsentiert sie und erklärt drei Gestaltungsmittel."
+	}
+]

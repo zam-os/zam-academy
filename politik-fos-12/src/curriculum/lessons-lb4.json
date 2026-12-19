@@ -1,0 +1,791 @@
+[
+  {
+    "id": "pf12-medienfunktionen",
+    "lb": 4,
+    "choice": "Wahlmodul 4.1: Medien",
+    "lehrplan": "PuG12 LB 4.1 (Wahlmodul): Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften",
+    "title": "Funktionen der Medien im Vergleich",
+    "period": "LB 4.1 · Medien als Einflussfaktor",
+    "intro": "In Deutschland informieren und kritisieren Medien, in autoritären Staaten sollen sie vor allem lenken. Der Vergleich zeigt, was Medien für deine Lebenswelt bedeuten.",
+    "grundwissen": [
+      "Informationsfunktion",
+      "Kritik- und Kontrollfunktion",
+      "Agenda-Setting",
+      "Filterblase"
+    ],
+    "paragraphs": [
+      "Medien erfüllen in einer Demokratie mehrere Funktionen. Sie informieren über das Geschehen, tragen zur Meinungsbildung bei, indem sie verschiedene Positionen darstellen, und kontrollieren die Mächtigen, indem sie Missstände aufdecken. Man nennt sie deshalb auch die vierte Gewalt. Daneben unterhalten sie und schaffen gemeinsame Gesprächsthemen, die eine Gesellschaft verbinden.",
+      "Als Einflussfaktor auf die Lebenswelt wirken Medien auf viele Arten. Durch Agenda-Setting bestimmen sie mit, worüber gesprochen wird. Soziale Netzwerke sortieren Inhalte nach Interaktion und Verweildauer; das kann dazu führen, dass Menschen vor allem Bestätigung ihrer Meinung sehen. Ob solche Filterblasen und Echokammern so stark wirken wie oft behauptet, ist wissenschaftlich umstritten, doch zugespitzte Inhalte verbreiten sich nachweislich schneller.",
+      "In autoritären Staaten haben Medien andere Funktionen. In China kontrolliert die Kommunistische Partei Presse, Rundfunk und Internet; ausländische Plattformen sind gesperrt, Kritik an der Führung wird gelöscht. In Russland dienen die großen Fernsehsender der Regierung, unabhängige Redaktionen wurden seit 2022 geschlossen oder ins Exil gedrängt. Medien sollen dort Zustimmung erzeugen, nicht kontrollieren.",
+      "Für die Politikvermittlung bieten Medien Chancen und Probleme. Sie machen Entscheidungen verständlich und erreichen viele Menschen; Politiker können über soziale Netzwerke direkt kommunizieren. Zugleich verkürzen sie komplexe Fragen, betonen Personen und Konflikte und belohnen Zuspitzung. Die Rangliste der Pressefreiheit von Reporter ohne Grenzen vergleicht jedes Jahr die Lage in rund 180 Staaten."
+    ],
+    "takeaway": "In Demokratien informieren Medien, ermöglichen Meinungsbildung und kontrollieren die Macht; in autoritären Staaten sollen sie Zustimmung erzeugen. Medien beeinflussen über Themenauswahl und Algorithmen, was Menschen wahrnehmen, und vermitteln Politik mit Chancen und Verkürzungen.",
+    "sourceIds": [
+      "lehrplan",
+      "rog-rangliste",
+      "wiki-agenda-setting",
+      "bpb-medien"
+    ],
+    "figures": [
+      "pf12-medienfunktionen"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Information",
+        "body": "Was geschieht?\nFakten und Hintergründe",
+        "detail": "Ohne Information kann niemand eine begründete Entscheidung treffen."
+      },
+      {
+        "head": "Meinungsbildung",
+        "body": "Positionen, Debatten\nKommentare",
+        "detail": "Medien bilden das Forum, in dem gestritten wird."
+      },
+      {
+        "head": "Kritik und Kontrolle",
+        "body": "vierte Gewalt\nRecherche",
+        "detail": "Investigativer Journalismus deckt Missstände auf."
+      },
+      {
+        "head": "Lenkung (autoritär)",
+        "body": "Propaganda, Zensur\nZustimmung erzeugen",
+        "detail": "In autoritären Staaten sollen Medien die Herrschaft stützen."
+      }
+    ],
+    "quiz": {
+      "question": "Warum werden Medien in Demokratien als vierte Gewalt bezeichnet?",
+      "answer": "Weil sie Regierung, Parlament und Justiz durch Recherche und Berichterstattung kontrollieren.",
+      "wrong": [
+        "Weil sie im Grundgesetz als viertes Verfassungsorgan genannt werden.",
+        "Weil sie Gesetze erlassen dürfen, wenn das Parlament untätig bleibt."
+      ],
+      "explanation": "Die Bezeichnung ist bildlich gemeint. Medien haben keine staatliche Gewalt, kontrollieren aber durch Öffentlichkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Funktion erfüllt der Beitrag?",
+      "instruction": "Ordne jeden Medienbeitrag seiner Hauptfunktion zu.",
+      "categories": [
+        "Information",
+        "Meinungsbildung",
+        "Kritik und Kontrolle",
+        "Lenkung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Erklärvideo zeigt, wie das neue Wahlrecht funktioniert.",
+          "target": 0,
+          "feedback": "Es vermittelt Wissen ohne Wertung."
+        },
+        {
+          "text": "Eine Talkshow lässt Befürworter und Gegner eines Tempolimits streiten.",
+          "target": 1,
+          "feedback": "Verschiedene Positionen treffen öffentlich aufeinander."
+        },
+        {
+          "text": "Eine Recherche deckt überhöhte Beraterverträge in einem Ministerium auf.",
+          "target": 2,
+          "feedback": "Investigativer Journalismus kontrolliert die Macht."
+        },
+        {
+          "text": "Ein Staatssender zeigt Proteste ausschließlich als vom Ausland gesteuert.",
+          "target": 3,
+          "feedback": "Die Darstellung soll Zustimmung zur Führung erzeugen."
+        },
+        {
+          "text": "Ein Leitartikel fordert eine Reform der Pflegeversicherung.",
+          "target": 1,
+          "feedback": "Ein Kommentar will zur Meinungsbildung beitragen."
+        }
+      ],
+      "conclusion": "Die Funktionen sagen viel über das politische System: Wo Kontrolle fehlt und Lenkung dominiert, sind Medien nicht frei."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die Funktion der Medien in Deutschland mit ihrer Funktion in einem autoritären Staat deiner Wahl.",
+        "hints": [
+          "Wähle China oder Russland.",
+          "Wer kontrolliert wen?"
+        ],
+        "model": "In Deutschland informieren Medien, ermöglichen Meinungsbildung und kontrollieren die Regierung; Pressefreiheit und Zensurverbot sind im Grundgesetz garantiert. In China kontrolliert die Kommunistische Partei die Medien, sperrt ausländische Plattformen und lässt Kritik an der Führung löschen. Dort kontrolliert also der Staat die Medien, während in Deutschland die Medien den Staat kontrollieren. Für Bürger bedeutet das: In Deutschland können sie sich aus vielen Quellen informieren, in China nur eingeschränkt.",
+        "criteria": [
+          "Funktion in Deutschland zutreffend beschrieben",
+          "Funktion im autoritären Staat zutreffend beschrieben",
+          "Gegensätzliches Kontrollverhältnis herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, welche Probleme und Chancen sich für den Einzelnen ergeben, wenn er sich vor allem über soziale Netzwerke informiert.",
+        "hints": [
+          "Denke an Vielfalt, Algorithmen und Desinformation.",
+          "Recherchiere den aktuellen Stand Deutschlands in der Rangliste der Pressefreiheit."
+        ],
+        "model": "Chancen liegen darin, dass soziale Netzwerke schnell, kostenlos und vielfältig informieren und auch Stimmen hörbar machen, die in klassischen Medien selten vorkommen. Probleme entstehen, weil Algorithmen Inhalte nach Interaktion sortieren und zugespitzte oder falsche Beiträge belohnen; ohne redaktionelle Prüfung verbreitet sich Desinformation leicht. Weil Deutschland in der Rangliste der Pressefreiheit gut abschneidet, steht ein vielfältiges Angebot seriöser Medien zur Verfügung. Ich halte es deshalb für sinnvoll, soziale Netzwerke als Ergänzung zu nutzen, aber regelmäßig auch Angebote mit redaktioneller Verantwortung zu lesen.",
+        "criteria": [
+          "Chancen benannt",
+          "Probleme mit Ursachen erklärt",
+          "Urteil mit Handlungsempfehlung begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-medienordnung",
+    "lb": 4,
+    "choice": "Wahlmodul 4.1: Medien",
+    "lehrplan": "PuG12 LB 4.1 (Wahlmodul): Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften",
+    "title": "Medienordnung, Staat und Medienstandort Bayern",
+    "period": "LB 4.1 · Medien und Staat",
+    "intro": "Wer darf senden, wer zahlt dafür, und wer kontrolliert wen? Ordnungspolitische Entscheidungen über Medien prägen, welche Informationen bei dir ankommen.",
+    "grundwissen": [
+      "duales Rundfunksystem",
+      "Staatsferne",
+      "Rundfunkbeitrag",
+      "Landesmedienanstalt"
+    ],
+    "paragraphs": [
+      "Artikel 5 GG garantiert Presse- und Rundfunkfreiheit und verbietet Zensur. Für den Rundfunk sind die Länder zuständig. Seit 1984 gibt es in Deutschland ein duales Rundfunksystem: Öffentlich-rechtliche Anstalten wie ARD, ZDF und Deutschlandradio werden über den Rundfunkbeitrag finanziert und haben einen Auftrag zur Grundversorgung mit Information, Bildung, Kultur und Unterhaltung. Private Sender finanzieren sich über Werbung und Abonnements.",
+      "Medien und Staat kontrollieren sich gegenseitig, aber ungleich. Medien kontrollieren den Staat durch Recherche; die Spiegel-Affäre von 1962, als Redakteure wegen eines Artikels verhaftet wurden, stärkte nach Protesten die Pressefreiheit dauerhaft. Der Staat setzt den Medien nur einen rechtlichen Rahmen. Das Bundesverfassungsgericht verlangt Staatsferne: In den Aufsichtsgremien der öffentlich-rechtlichen Sender darf der Anteil staatlicher und staatsnaher Mitglieder ein Drittel nicht übersteigen.",
+      "Der Freistaat Bayern hat eine Besonderheit: Nach Artikel 111a der Bayerischen Verfassung wird Rundfunk in öffentlicher Verantwortung und öffentlich-rechtlicher Trägerschaft betrieben. Private Programme laufen deshalb unter dem Dach der Bayerischen Landeszentrale für neue Medien, die sie zulässt und beaufsichtigt. München mit Unterföhring und Geiselgasteig ist einer der größten Medienstandorte Deutschlands, mit dem Bayerischen Rundfunk, großen Fernsehsendern, Verlagen und Filmproduktionen.",
+      "Andere Staaten treffen andere Entscheidungen. In Ungarn bündelte eine regierungsnahe Stiftung 2018 Hunderte Medien, sodass kritische Stimmen kaum noch Reichweite haben. In den USA gibt es kaum öffentlich finanzierten Rundfunk; der Markt ist kommerziell und politisch stark polarisiert. Seit 2023 verpflichtet das Gesetz über digitale Dienste der EU sehr große Plattformen, gegen illegale Inhalte und Risiken für Wahlen vorzugehen."
+    ],
+    "takeaway": "Das duale Rundfunksystem verbindet beitragsfinanzierte öffentlich-rechtliche und werbefinanzierte private Sender. Der Staat setzt nur den Rahmen und muss Staatsferne wahren. In Bayern läuft auch privater Rundfunk unter öffentlich-rechtlicher Trägerschaft der BLM.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art5",
+      "bv-art111a",
+      "blm"
+    ],
+    "figures": [
+      "pf12-medienordnung"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Öffentlich-rechtlich",
+        "body": "Rundfunkbeitrag\nGrundversorgung",
+        "detail": "ARD, ZDF, Deutschlandradio und der BR haben einen gesetzlichen Programmauftrag."
+      },
+      {
+        "head": "Privat",
+        "body": "Werbung, Abos\nZulassung durch Medienanstalt",
+        "detail": "Private Sender brauchen eine Zulassung und unterliegen der Aufsicht der Landesmedienanstalten."
+      },
+      {
+        "head": "Staatsferne",
+        "body": "höchstens ein Drittel\nstaatsnahe Mitglieder",
+        "detail": "Der Staat darf Programme nicht steuern; so verlangt es das Bundesverfassungsgericht."
+      },
+      {
+        "head": "Plattformen",
+        "body": "Gesetz über digitale Dienste\nEU-Regeln",
+        "detail": "Große Plattformen müssen Risiken für Wahlen und illegale Inhalte bekämpfen."
+      }
+    ],
+    "quiz": {
+      "question": "Was ist die Besonderheit des Rundfunks in Bayern?",
+      "answer": "Auch private Programme werden unter öffentlich-rechtlicher Trägerschaft der Bayerischen Landeszentrale für neue Medien betrieben.",
+      "wrong": [
+        "In Bayern gibt es keinen privaten Rundfunk.",
+        "Der Bayerische Rundfunk wird direkt von der Staatsregierung geleitet."
+      ],
+      "explanation": "Artikel 111a der Bayerischen Verfassung schreibt öffentliche Verantwortung und öffentlich-rechtliche Trägerschaft vor. Die BLM lässt private Anbieter zu und beaufsichtigt sie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ordnungspolitische Entscheidungen und ihre Folgen",
+      "instruction": "Ordne jede Entscheidung ihrer wahrscheinlichsten Folge für den Einzelnen zu.",
+      "categories": [
+        "mehr Vielfalt und Kontrolle",
+        "weniger Vielfalt und Kontrolle"
+      ],
+      "entries": [
+        {
+          "text": "Ein Land finanziert unabhängigen Rundfunk über einen Beitrag und kontrolliert ihn durch plurale Gremien.",
+          "target": 0,
+          "feedback": "Unabhängige Finanzierung sichert Programme jenseits des Marktes."
+        },
+        {
+          "text": "Eine regierungsnahe Stiftung übernimmt Hunderte Zeitungen und Sender.",
+          "target": 1,
+          "feedback": "Konzentration in einer Hand schwächt Vielfalt und Kritik."
+        },
+        {
+          "text": "Eine Regierung sperrt ausländische soziale Netzwerke.",
+          "target": 1,
+          "feedback": "Bürger verlieren Zugang zu anderen Sichtweisen."
+        },
+        {
+          "text": "Große Plattformen müssen Wahlrisiken prüfen und offenlegen.",
+          "target": 0,
+          "feedback": "Transparenzpflichten erleichtern die Kontrolle digitaler Macht."
+        },
+        {
+          "text": "Journalisten müssen ihre Quellen gegenüber Behörden nicht offenlegen.",
+          "target": 0,
+          "feedback": "Quellenschutz ermöglicht Recherchen über Missstände."
+        }
+      ],
+      "conclusion": "Medienpolitik entscheidet mit darüber, ob Bürger vielfältig informiert werden und Macht kontrolliert wird."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das gegenseitige Kontrollverhältnis von Medien und Staat in Deutschland an einem Beispiel.",
+        "hints": [
+          "Nutze die Spiegel-Affäre oder das Gebot der Staatsferne.",
+          "Wer kontrolliert womit?"
+        ],
+        "model": "Medien kontrollieren den Staat durch Recherche und Öffentlichkeit: In der Spiegel-Affäre 1962 ließ die Regierung Redakteure wegen eines kritischen Artikels über die Bundeswehr verhaften; nach breiten Protesten musste Verteidigungsminister Strauß zurücktreten, und die Pressefreiheit wurde gestärkt. Der Staat kontrolliert die Medien dagegen nur über einen rechtlichen Rahmen, etwa durch Zulassung privater Sender und Jugendschutz. In die Programme darf er nicht eingreifen; das Gebot der Staatsferne begrenzt seinen Einfluss auch in den Gremien.",
+        "criteria": [
+          "Kontrolle der Medien über den Staat erklärt",
+          "Begrenzte Kontrolle des Staates erklärt",
+          "Passendes Beispiel verwendet"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung, den Rundfunkbeitrag abzuschaffen und öffentlich-rechtliche Sender allein über Werbung und freiwillige Abos zu finanzieren. Vergleiche dazu mit einem anderen Land.",
+        "hints": [
+          "Was bedeutet Finanzierung für Unabhängigkeit und Programm?",
+          "Ziehe etwa die USA als Vergleich heran."
+        ],
+        "model": "Für die Forderung spricht, dass nicht jeder die Angebote nutzt und der Beitrag als Zwang empfunden wird. Dagegen spricht, dass eine Finanzierung über Werbung und Abos Programme auf Reichweite und zahlungskräftige Gruppen ausrichtet; aufwendige Recherchen, regionale Berichte und Kultur rechnen sich oft nicht. In den USA ist der Medienmarkt weitgehend kommerziell und stark polarisiert. Ich halte die Abschaffung deshalb für falsch, wohl aber eine Reform, die Kosten begrenzt und den Auftrag schärft, damit der Beitrag akzeptiert bleibt.",
+        "criteria": [
+          "Argumente beider Seiten dargestellt",
+          "Vergleich mit einem anderen Land gezogen",
+          "Begründetes Urteil mit Reformidee formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-kultur",
+    "lb": 4,
+    "choice": "Wahlmodul 4.2: Kunst und Kultur",
+    "lehrplan": "PuG12 LB 4.2 (Wahlmodul): Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften",
+    "title": "Was ist Kultur? Alltagskultur und Regionalkultur in Bayern",
+    "period": "LB 4.2 · Kultur und Identität",
+    "intro": "Oper und Gaming, Tracht und Streetwear, Fußballverein und Fanszene: Kultur ist mehr als Kunst im Museum. Sie stiftet Identität, in Bayern auch regional.",
+    "grundwissen": [
+      "enger und weiter Kulturbegriff",
+      "Alltagskultur",
+      "Jugendkultur",
+      "Regionalkultur"
+    ],
+    "paragraphs": [
+      "Der Begriff Kultur wird eng und weit verwendet. Im engen Sinn meint er Kunst, Literatur, Musik, Theater und Film, also die sogenannte Hochkultur. Im weiten Sinn umfasst er alles, was Menschen über die Natur hinaus gestalten: Sprache, Werte, Bräuche, Essen, Kleidung, Lebensweisen. Die UNESCO verwendet seit 1982 einen solchen weiten Kulturbegriff.",
+      "Alltagskultur stiftet Identität. Jugendkulturen wie Hip-Hop, Gaming oder Skaten geben Orientierung, Ausdrucksformen und Zugehörigkeit; Subkulturen grenzen sich bewusst vom Mainstream ab. Auch Sport verbindet: Im Verein oder als Fan teilen Menschen Rituale, Lieder und Farben. Kultur ist dabei Entfaltungsraum der Persönlichkeit: Wer Musik macht, schreibt, tanzt oder spielt, findet einen eigenen Ausdruck.",
+      "Bayern versteht sich nach Artikel 3 seiner Verfassung als Kulturstaat. Seine Regionalkulturen in Altbayern, Franken und Schwaben unterscheiden sich in Dialekten, Bräuchen, Küche und Festen. Manches zeigt Kontinuität, etwa Kirchweih, Maibaum oder Volksfeste. Manches wandelt sich: Tracht ist seit den 2000er-Jahren wieder modisch, während Dialekte bei Jugendlichen in Städten zurückgehen. Zugewanderte bringen neue Feste und Speisen mit, die selbst Teil der Regionalkultur werden.",
+      "Kultur und Identität können verbinden, aber auch ausgrenzen, wenn eine Lebensweise als einzig richtige gilt. Eine offene Gesellschaft lebt davon, dass verschiedene Kulturen nebeneinander bestehen und sich gegenseitig beeinflussen. Dass das nicht selbstverständlich ist, zeigt der Blick auf Staaten, die eine Einheitskultur vorschreiben."
+    ],
+    "takeaway": "Der enge Kulturbegriff meint Kunst, der weite alle gestalteten Lebensweisen. Alltags- und Jugendkulturen sowie Sport stiften Identität und Zugehörigkeit. Bayerns Regionalkulturen zeigen Kontinuität und Wandel zugleich.",
+    "sourceIds": [
+      "lehrplan",
+      "bv-art3",
+      "unesco-kultur",
+      "wiki-jugendkultur"
+    ],
+    "figures": [
+      "pf12-kultur"
+    ],
+    "diagramKind": "layers",
+    "diagramCentre": "Identität",
+    "diagram": [
+      {
+        "head": "Werte und Sprache",
+        "body": "Grundlage jeder Kultur",
+        "detail": "Gemeinsame Werte und Sprache verbinden eine Gemeinschaft."
+      },
+      {
+        "head": "Regionalkultur",
+        "body": "Dialekt, Bräuche, Feste in Altbayern, Franken, Schwaben",
+        "detail": "Regionale Traditionen schaffen Heimatgefühl."
+      },
+      {
+        "head": "Alltags- und Jugendkultur",
+        "body": "Musik, Mode, Gaming, Sport",
+        "detail": "Hier finden besonders junge Menschen Ausdruck und Zugehörigkeit."
+      },
+      {
+        "head": "Kunst",
+        "body": "Literatur, Musik, Theater, Film",
+        "detail": "Kunst im engen Sinn reflektiert und hinterfragt Gesellschaft."
+      }
+    ],
+    "quiz": {
+      "question": "Was umfasst der weite Kulturbegriff?",
+      "answer": "Alle von Menschen gestalteten Lebensweisen, etwa Sprache, Werte, Bräuche, Essen und Kleidung.",
+      "wrong": [
+        "Nur Kunstwerke, die in Museen ausgestellt werden.",
+        "Nur Traditionen, die älter als hundert Jahre sind."
+      ],
+      "explanation": "Der weite Kulturbegriff schließt Hochkultur ein, geht aber weit darüber hinaus. Auch Jugend- und Alltagskultur gehören dazu."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kontinuität oder Wandel?",
+      "instruction": "Ordne jede Beobachtung aus Bayern zu.",
+      "categories": [
+        "Kontinuität",
+        "Wandel"
+      ],
+      "entries": [
+        {
+          "text": "In vielen Dörfern wird jedes Jahr ein Maibaum aufgestellt.",
+          "target": 0,
+          "feedback": "Ein Brauch, der seit Langem gepflegt wird."
+        },
+        {
+          "text": "Jugendliche in München sprechen seltener bairischen Dialekt als ihre Großeltern.",
+          "target": 1,
+          "feedback": "Dialekte gehen besonders in Städten zurück."
+        },
+        {
+          "text": "Auf dem Volksfest werden Trachten heute auch als Mode getragen.",
+          "target": 1,
+          "feedback": "Tracht erlebt eine Wiederbelebung in neuer Bedeutung."
+        },
+        {
+          "text": "Die fränkische Kirchweih wird als Dorffest gefeiert.",
+          "target": 0,
+          "feedback": "Ein tief verwurzelter regionaler Brauch."
+        },
+        {
+          "text": "Döner und Pizza gehören zum Alltag in bayerischen Kleinstädten.",
+          "target": 1,
+          "feedback": "Zuwanderung verändert die Alltagskultur."
+        }
+      ],
+      "conclusion": "Regionalkultur ist lebendig: Sie bewahrt und verändert sich zugleich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Beispiel einer Jugendkultur, inwiefern Alltagskultur identitätsstiftend wirkt.",
+        "hints": [
+          "Wähle eine Jugendkultur, die du kennst.",
+          "Denke an Zeichen, Rituale und Zugehörigkeit."
+        ],
+        "model": "In der Hip-Hop-Kultur teilen Jugendliche Musik, Sprache, Kleidung und Ausdrucksformen wie Rap, Tanz oder Graffiti. Diese Zeichen zeigen nach außen, wozu man gehört, und schaffen nach innen Gemeinschaft. Viele finden darin eine Möglichkeit, eigene Erfahrungen auszudrücken, etwa über Herkunft oder Ungerechtigkeit. Damit stiftet die Jugendkultur Identität, weil sie Zugehörigkeit und persönlichen Ausdruck verbindet.",
+        "criteria": [
+          "Jugendkultur anschaulich beschrieben",
+          "Identitätsstiftende Elemente erläutert",
+          "Verbindung von Gruppe und Persönlichkeit erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob staatliche Förderung von Regionalkultur, etwa von Dialekt und Brauchtum, sinnvoll ist.",
+        "hints": [
+          "Was spricht für Bewahrung, was für freien Wandel?",
+          "Bedenke auch Zugezogene."
+        ],
+        "model": "Für eine Förderung spricht, dass Regionalkultur Heimat und Zusammenhalt stiftet und ohne Unterstützung manches verloren ginge, etwa Mundartliteratur oder Musiktraditionen; die Bayerische Verfassung versteht Bayern ausdrücklich als Kulturstaat. Dagegen spricht, dass Kultur lebt und sich wandelt; der Staat sollte nicht festlegen, was „echt bayerisch“ ist, zumal Zugezogene die Kultur mitprägen. Ich halte Förderung für sinnvoll, wenn sie offen gestaltet ist, also Angebote macht, statt Traditionen vorzuschreiben, und neue Einflüsse einschließt.",
+        "criteria": [
+          "Argumente für Förderung benannt",
+          "Einwände berücksichtigt",
+          "Begründetes Urteil mit Bedingung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-kunstfreiheit",
+    "lb": 4,
+    "choice": "Wahlmodul 4.2: Kunst und Kultur",
+    "lehrplan": "PuG12 LB 4.2 (Wahlmodul): Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften",
+    "title": "Kunstfreiheit und Kulturpolitik im Vergleich",
+    "period": "LB 4.2 · Kunst und Staat",
+    "intro": "Ein Rapper provoziert, ein Theaterstück schockiert, eine Künstlerin verspottet die Regierung. In Deutschland ist das geschützt, in anderen Staaten führt es ins Gefängnis.",
+    "grundwissen": [
+      "Kunstfreiheit (Art. 5 Abs. 3 GG)",
+      "Kulturförderung",
+      "Zensur",
+      "Kulturhoheit der Länder"
+    ],
+    "paragraphs": [
+      "Artikel 5 Absatz 3 GG garantiert: Kunst und Wissenschaft, Forschung und Lehre sind frei. Die Kunstfreiheit steht ohne Gesetzesvorbehalt. Sie kann nur durch andere Werte der Verfassung begrenzt werden, etwa das Persönlichkeitsrecht. So entschied das Bundesverfassungsgericht 1971 im Mephisto-Beschluss, dass ein Roman verboten bleiben durfte, weil er einen verstorbenen Schauspieler erkennbar verunglimpfte. Diese Abwägung ist die Ausnahme; in der Regel schützt die Kunstfreiheit gerade provozierende Werke.",
+      "Kunst und Kultur erfüllen in einer freien Gesellschaft viele Funktionen. Sie sind Entfaltungsraum der Persönlichkeit, spiegeln und kritisieren die Gesellschaft, schaffen Identität, unterhalten und sind ein Wirtschaftszweig. Deshalb fördert der Staat Theater, Museen, Musikschulen und Filme, in Deutschland vor allem die Länder und Gemeinden, weil Kultur Ländersache ist. Artikel 140 der Bayerischen Verfassung verpflichtet Staat und Gemeinden, Kunst und Wissenschaft zu fördern.",
+      "Förderung ist eine ordnungspolitische Entscheidung mit Folgen. Sie ermöglicht Kunst, die sich am Markt nicht trägt, und günstige Eintrittspreise. Sie wirft aber Fragen auf: Wer entscheidet, was gefördert wird, und darf der Staat Förderung an Bedingungen knüpfen? In Deutschland entscheiden meist unabhängige Jurys, damit der Staat keinen Einfluss auf Inhalte nimmt.",
+      "In autoritären Staaten wird Kunst gelenkt oder unterdrückt. Im Nationalsozialismus wurde moderne Kunst 1937 als „entartet“ diffamiert und beschlagnahmt. In Russland wurden 2012 Mitglieder der Gruppe Pussy Riot nach einem Protestauftritt in einer Kirche zu zwei Jahren Lagerhaft verurteilt; in China wurde der Künstler Ai Weiwei 2011 monatelang festgehalten. Für Künstlerinnen und Künstler entscheidet die politische Ordnung also darüber, was sie zeigen dürfen."
+    ],
+    "takeaway": "Die Kunstfreiheit nach Art. 5 Abs. 3 GG gilt ohne Gesetzesvorbehalt und wird nur durch andere Verfassungswerte begrenzt. Der Staat fördert Kultur, ohne Inhalte vorzugeben. In autoritären Systemen wird Kunst gelenkt oder verfolgt.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art5",
+      "bv-art140",
+      "wiki-mephisto-beschluss"
+    ],
+    "figures": [
+      "pf12-kunstfreiheit"
+    ],
+    "diagramKind": "spectrum",
+    "diagramAxis": [
+      "freie Kunst",
+      "gelenkte Kunst"
+    ],
+    "diagram": [
+      {
+        "head": "Freiheit mit Förderung",
+        "body": "Art. 5 Abs. 3 GG\nunabhängige Jurys",
+        "detail": "Der Staat ermöglicht Kunst, ohne über Inhalte zu bestimmen."
+      },
+      {
+        "head": "Markt ohne Förderung",
+        "body": "Kunst muss sich\nselbst tragen",
+        "detail": "Ohne Förderung überlebt vor allem, was sich verkauft."
+      },
+      {
+        "head": "Gelenkte Förderung",
+        "body": "Geld gegen\nWohlverhalten",
+        "detail": "Förderung wird an politische Treue geknüpft."
+      },
+      {
+        "head": "Zensur und Verfolgung",
+        "body": "Verbote, Haft\nExil",
+        "detail": "Kritische Kunst wird unterdrückt, Künstler werden verfolgt."
+      }
+    ],
+    "quiz": {
+      "question": "Was bedeutet es, dass die Kunstfreiheit „ohne Gesetzesvorbehalt“ gilt?",
+      "answer": "Sie darf nicht durch ein einfaches Gesetz eingeschränkt werden, sondern nur durch andere Werte der Verfassung.",
+      "wrong": [
+        "Kunst darf überhaupt nicht eingeschränkt werden, auch nicht zum Schutz anderer Menschen.",
+        "Der Bundestag kann die Kunstfreiheit jederzeit mit einfacher Mehrheit einschränken."
+      ],
+      "explanation": "Grenzen ergeben sich nur aus kollidierendem Verfassungsrecht, etwa dem Persönlichkeitsrecht. Darüber wird im Einzelfall abgewogen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo steht die Kunst?",
+      "instruction": "Ordne jeden Fall der passenden Lage zu.",
+      "categories": [
+        "geschützte Kunstfreiheit",
+        "Grenze durch andere Verfassungswerte",
+        "politische Verfolgung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Theaterstück verspottet die Bundesregierung.",
+          "target": 0,
+          "feedback": "Kritik an Mächtigen ist gerade geschützt."
+        },
+        {
+          "text": "Ein Roman verunglimpft eine reale, erkennbare Person schwer in ihrer Ehre.",
+          "target": 1,
+          "feedback": "Hier kann das Persönlichkeitsrecht überwiegen, wie im Mephisto-Beschluss."
+        },
+        {
+          "text": "Eine Band wird nach einem Protestsong gegen die Regierung zu Lagerhaft verurteilt.",
+          "target": 2,
+          "feedback": "So geschehen 2012 in Russland im Fall Pussy Riot."
+        },
+        {
+          "text": "Ein Künstler zeigt eine provozierende Installation über Migration.",
+          "target": 0,
+          "feedback": "Provokation ist kein Grund für ein Verbot."
+        },
+        {
+          "text": "Ein Künstler verschwindet nach regierungskritischen Werken monatelang in Haft.",
+          "target": 2,
+          "feedback": "Ai Weiwei wurde 2011 in China festgehalten."
+        }
+      ],
+      "conclusion": "In Deutschland ist Kunst fast immer geschützt; Grenzen ergeben sich nur im Einzelfall. Autoritäre Staaten verfolgen Kunst gezielt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere, wie sich unterschiedliche ordnungspolitische Entscheidungen über Kunst in Deutschland und in Russland auf das Leben einer Künstlerin auswirken.",
+        "hints": [
+          "Denke an Freiheit, Förderung und Risiko.",
+          "Nutze das Beispiel Pussy Riot."
+        ],
+        "model": "In Deutschland kann eine Künstlerin die Regierung kritisieren, provozieren und dafür sogar staatliche Fördergelder erhalten, über die unabhängige Jurys entscheiden; Grenzen setzen nur andere Verfassungswerte im Einzelfall. In Russland riskiert sie für regierungskritische Kunst Strafverfahren und Haft, wie die Verurteilung von Pussy Riot 2012 zeigt; viele Kulturschaffende sind deshalb ins Exil gegangen. Die ordnungspolitische Entscheidung für Freiheit oder Kontrolle bestimmt also, ob Kunst Entfaltungsraum oder Risiko ist.",
+        "criteria": [
+          "Lage in Deutschland zutreffend analysiert",
+          "Lage in Russland zutreffend analysiert",
+          "Folgen für das Leben der Künstlerin herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt will einem Theater die Förderung kürzen, weil ein Stück Politiker der Regierungspartei verspottet. Beurteile das Vorhaben.",
+        "hints": [
+          "Wie verhalten sich Förderung und Kunstfreiheit zueinander?",
+          "Welche Signalwirkung hätte die Kürzung?"
+        ],
+        "model": "Eine Kürzung wegen des Inhalts wäre problematisch, weil der Staat damit indirekt bestimmen würde, welche Kunst erwünscht ist. Zwar gibt es keinen Anspruch auf eine bestimmte Förderhöhe, aber wenn Förderung als Strafe für Kritik eingesetzt wird, schreckt das andere Kulturschaffende ab und widerspricht dem Gedanken der Kunstfreiheit. Ich lehne das Vorhaben ab; Förderentscheidungen sollten nach künstlerischen Kriterien und durch unabhängige Gremien getroffen werden.",
+        "criteria": [
+          "Spannung von Förderung und Freiheit erkannt",
+          "Abschreckende Wirkung beurteilt",
+          "Begründete Ablehnung mit Alternative formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-wirtschaftssysteme",
+    "lb": 4,
+    "choice": "Wahlmodul 4.3: Wirtschaft",
+    "lehrplan": "PuG12 LB 4.3 (Wahlmodul): Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften",
+    "title": "Wirtschaftssysteme als Bedingung der Lebensgestaltung",
+    "period": "LB 4.3 · Wirtschaftssysteme",
+    "intro": "Ob du deinen Beruf frei wählst, wie du versichert bist und was du kaufen kannst, hängt auch vom Wirtschaftssystem ab. Ein Vergleich von Deutschland, den USA und China.",
+    "grundwissen": [
+      "Soziale Marktwirtschaft",
+      "freie Marktwirtschaft",
+      "Zentralverwaltungswirtschaft",
+      "Staatskapitalismus"
+    ],
+    "paragraphs": [
+      "Wirtschaftssysteme lassen sich zwischen zwei Idealtypen einordnen. In der freien Marktwirtschaft koordinieren Angebot und Nachfrage die Wirtschaft, Produktionsmittel sind in Privateigentum, der Staat schützt nur Eigentum und Verträge. In der Zentralverwaltungswirtschaft plant der Staat Produktion und Preise, Produktionsmittel gehören dem Staat. In der Wirklichkeit gibt es nur Mischformen.",
+      "Die Soziale Marktwirtschaft der Bundesrepublik, geprägt von Ludwig Erhard und Alfred Müller-Armack, verbindet Markt und sozialen Ausgleich. Der Staat sichert Wettbewerb, etwa durch das Bundeskartellamt, und schützt vor sozialen Risiken durch Sozialversicherungen, Kündigungsschutz, Mitbestimmung und seit 2015 einen gesetzlichen Mindestlohn. Für den Einzelnen bedeutet das Freiheit bei Beruf, Konsum und Unternehmensgründung, aber auch Abgaben und Regeln.",
+      "Die USA setzen stärker auf den Markt. Steuern und Sozialabgaben sind niedriger, der Kündigungsschutz ist in den meisten Bundesstaaten schwach, und viele Leistungen wie Krankenversicherung hängen am Arbeitgeber. Das ermöglicht schnelle Gründungen und hohe Einkommen für manche, aber größere Risiken bei Krankheit oder Jobverlust. China bezeichnet sein System als sozialistische Marktwirtschaft: Private Unternehmen und Märkte sind erlaubt, doch der Staat lenkt Schlüsselbranchen, Banken und Investitionen, und die Partei hat das letzte Wort.",
+      "Wirtschaftssysteme sind damit Bedingungsfaktoren für die Lebensgestaltung. Sie beeinflussen, wie sicher Arbeitsplätze sind, wie viel vom Lohn bleibt, wie gut man gegen Risiken abgesichert ist und wie frei man wirtschaftlich handeln kann. Welche Mischung von Freiheit und Sicherheit gerecht ist, ist eine politische Wertentscheidung."
+    ],
+    "takeaway": "Reale Wirtschaftssysteme mischen Markt und Staat. Die Soziale Marktwirtschaft verbindet Wettbewerb mit sozialer Sicherung, die USA setzen stärker auf den Markt, China auf staatliche Lenkung unter Führung der Partei. Das System bestimmt Freiheiten und Risiken des Einzelnen.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-soziale-marktwirtschaft",
+      "bundeskartellamt",
+      "milog"
+    ],
+    "figures": [
+      "pf12-wirtschaftssysteme"
+    ],
+    "diagramKind": "spectrum",
+    "diagramAxis": [
+      "mehr Markt",
+      "mehr Staat"
+    ],
+    "diagram": [
+      {
+        "head": "Freie Marktwirtschaft",
+        "body": "Idealtyp\nStaat als Nachtwächter",
+        "detail": "Der Markt regelt alles; der Staat schützt nur Eigentum und Verträge."
+      },
+      {
+        "head": "USA",
+        "body": "liberale Marktwirtschaft\nwenig Absicherung",
+        "detail": "Mehr wirtschaftliche Freiheit, aber größere persönliche Risiken."
+      },
+      {
+        "head": "Deutschland",
+        "body": "Soziale Marktwirtschaft\nWettbewerb + Ausgleich",
+        "detail": "Markt mit sozialem Ausgleich, Mitbestimmung und Wettbewerbsaufsicht."
+      },
+      {
+        "head": "China",
+        "body": "Staatskapitalismus\nParteiführung",
+        "detail": "Märkte unter staatlicher Lenkung in Schlüsselbranchen."
+      },
+      {
+        "head": "Zentralverwaltungswirtschaft",
+        "body": "Idealtyp\nPlan statt Markt",
+        "detail": "Der Staat plant Produktion, Preise und Löhne."
+      }
+    ],
+    "quiz": {
+      "question": "Was unterscheidet die Soziale Marktwirtschaft von der freien Marktwirtschaft?",
+      "answer": "Der Staat sichert den Wettbewerb und sorgt für sozialen Ausgleich, etwa durch Sozialversicherungen und Mindestlohn.",
+      "wrong": [
+        "In der Sozialen Marktwirtschaft legt der Staat alle Preise fest.",
+        "In der Sozialen Marktwirtschaft gibt es kein Privateigentum an Unternehmen."
+      ],
+      "explanation": "Markt und Privateigentum bleiben die Grundlage. Neu ist die aktive Rolle des Staates für Wettbewerb und soziale Sicherheit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches System passt?",
+      "instruction": "Ordne jede Beschreibung dem Land zu, auf das sie am besten passt.",
+      "categories": [
+        "Deutschland",
+        "USA",
+        "China"
+      ],
+      "entries": [
+        {
+          "text": "Arbeitnehmer wählen in großen Unternehmen die Hälfte des Aufsichtsrats mit.",
+          "target": 0,
+          "feedback": "Die Mitbestimmung ist ein Kern der Sozialen Marktwirtschaft."
+        },
+        {
+          "text": "In den meisten Bundesstaaten kann ein Arbeitsverhältnis ohne Angabe von Gründen beendet werden.",
+          "target": 1,
+          "feedback": "Das Prinzip „employment at will“ prägt den US-Arbeitsmarkt."
+        },
+        {
+          "text": "Große Banken gehören mehrheitlich dem Staat und lenken Kredite in politisch gewünschte Branchen.",
+          "target": 2,
+          "feedback": "Staatliche Lenkung von Investitionen kennzeichnet den Staatskapitalismus."
+        },
+        {
+          "text": "Ein gesetzlicher Mindestlohn gilt bundesweit für Erwachsene.",
+          "target": 0,
+          "feedback": "Seit 2015 gilt der Mindestlohn nach dem Mindestlohngesetz."
+        },
+        {
+          "text": "Eine Krankenversicherung erhalten viele Beschäftigte über ihren Arbeitgeber.",
+          "target": 1,
+          "feedback": "Eine allgemeine Versicherungspflicht wie in Deutschland gibt es nicht."
+        }
+      ],
+      "conclusion": "Alle drei Länder haben Märkte, aber sehr unterschiedliche Rollen des Staates. Das prägt die Lebenswirklichkeit der Menschen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an zwei Beispielen, wie die Soziale Marktwirtschaft die Lebensgestaltung des Einzelnen beeinflusst.",
+        "hints": [
+          "Denke an Arbeit, Absicherung und Konsum.",
+          "Unterscheide Freiheiten und Schutz."
+        ],
+        "model": "Die Soziale Marktwirtschaft gibt mir die Freiheit, meinen Beruf zu wählen, ein Unternehmen zu gründen und zu kaufen, was ich möchte; Preise bilden sich am Markt. Zugleich schützt sie mich: Die gesetzliche Krankenversicherung trägt Behandlungskosten auch bei schwerer Krankheit, und der Mindestlohn sichert eine Lohnuntergrenze. Dafür zahle ich Steuern und Abgaben, die meinen verfügbaren Lohn verringern.",
+        "criteria": [
+          "Freiheitsseite mit Beispiel erklärt",
+          "Schutzseite mit Beispiel erklärt",
+          "Kosten der Absicherung berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob du lieber in einer liberalen Marktwirtschaft wie den USA oder in der Sozialen Marktwirtschaft Deutschlands deine berufliche Zukunft planen würdest.",
+        "hints": [
+          "Gewichte Chancen und Risiken für deine Lebensplanung.",
+          "Begründe mit deinen Werten."
+        ],
+        "model": "In den USA locken höhere Nettoeinkommen in manchen Branchen und schnelle Aufstiegs- und Gründungsmöglichkeiten. Dafür trage ich mehr Risiken: Bei Jobverlust kann die Krankenversicherung wegfallen, und der Kündigungsschutz ist schwach. In Deutschland ist mehr vom Bruttolohn für Abgaben gebunden, aber ich bin bei Krankheit, Arbeitslosigkeit und im Alter verlässlich abgesichert. Weil mir Sicherheit für eine Familienplanung wichtig ist, würde ich die Soziale Marktwirtschaft vorziehen; wer Risiko und Tempo höher gewichtet, kann begründet anders entscheiden.",
+        "criteria": [
+          "Chancen und Risiken beider Systeme verglichen",
+          "Persönliche Gewichtung offengelegt",
+          "Begründete Entscheidung getroffen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-arbeitswelt",
+    "lb": 4,
+    "choice": "Wahlmodul 4.3: Wirtschaft",
+    "lehrplan": "PuG12 LB 4.3 (Wahlmodul): Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften",
+    "title": "Arbeitsmarkt im Wandel: Globalisierung, Tarifpartner, Standort Bayern",
+    "period": "LB 4.3 · Arbeitswelt",
+    "intro": "Ein Autozulieferer in Niederbayern spürt Zölle in den USA und Konkurrenz aus China. Gewerkschaft und Arbeitgeber verhandeln über Löhne. Wie entsteht die Wirklichkeit deines künftigen Arbeitsplatzes?",
+    "grundwissen": [
+      "Tarifautonomie",
+      "Strukturwandel",
+      "Globalisierung",
+      "Mitbestimmung"
+    ],
+    "paragraphs": [
+      "Der Arbeitsmarkt wird durch Rahmenbedingungen geprägt. Globalisierung verbindet Märkte: Bayerische Unternehmen exportieren Autos, Maschinen und Elektronik in die ganze Welt und beziehen Teile aus vielen Ländern. Das schafft Arbeitsplätze, macht sie aber abhängig von Handelskonflikten, Zöllen und Lieferketten. Strukturwandel verschiebt Beschäftigung zwischen Branchen: Bayern entwickelte sich nach 1945 vom Agrarland zum Industrie- und Hightech-Standort, und heute verändern Digitalisierung und Elektromobilität ganze Berufsfelder.",
+      "In Deutschland handeln Gewerkschaften und Arbeitgeberverbände Löhne und Arbeitsbedingungen in Tarifverträgen aus, ohne dass der Staat eingreift. Diese Tarifautonomie schützt Artikel 9 Absatz 3 GG. Streiks sind als letztes Mittel erlaubt. In Betrieben vertritt der Betriebsrat die Beschäftigten, in großen Kapitalgesellschaften sitzen Arbeitnehmervertreter im Aufsichtsrat. Wo keine Tarifbindung besteht, setzt der gesetzliche Mindestlohn eine Untergrenze: 13,90 € pro Stunde seit 2026, beschlossen auf Vorschlag einer Kommission der Tarifpartner. Für Jugendliche unter 18 ohne abgeschlossene Berufsausbildung gilt er nicht.",
+      "Andere Gesellschaften organisieren Arbeit anders. In den USA ist der Kündigungsschutz meist schwach und Gewerkschaften sind in vielen Branchen kaum vertreten. In China gibt es nur einen staatlich kontrollierten Gewerkschaftsbund, unabhängige Arbeitnehmervertretungen und Streiks sind nicht vorgesehen. Unterschiedliche Realitäten in der Arbeitswelt sind deshalb ein Merkmal unterschiedlicher Gesellschaften.",
+      "Der Wirtschaftsstandort Bayern hat Stärken: gut ausgebildete Fachkräfte, Forschungseinrichtungen, starke Industrie und Mittelstand. Herausforderungen sind Fachkräftemangel, hohe Energie- und Wohnkosten und der Umbau der Autoindustrie. Für deine Lebensplanung heißt das: Berufe mit Zukunft sind oft solche, die mit technischem Wandel umgehen, und Weiterbildung wird zur Daueraufgabe."
+    ],
+    "takeaway": "Globalisierung, Strukturwandel und Tarifpartner prägen den Arbeitsmarkt. In Deutschland schützen Tarifautonomie, Mitbestimmung, Kündigungsschutz und Mindestlohn die Beschäftigten stärker als in den USA oder in China. Bayern ist ein exportstarker Hightech-Standort im Umbruch.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art9",
+      "milog",
+      "stmwi-standort"
+    ],
+    "figures": [
+      "pf12-arbeitswelt"
+    ],
+    "diagramKind": "cycle",
+    "diagramCentre": "Arbeitsplatz\nin Bayern",
+    "diagram": [
+      {
+        "head": "Globalisierung",
+        "body": "Export, Lieferketten\nZölle",
+        "detail": "Weltmärkte schaffen Absatz und Abhängigkeiten."
+      },
+      {
+        "head": "Strukturwandel",
+        "body": "Digitalisierung\nE-Mobilität",
+        "detail": "Neue Technik verändert Berufe und Branchen."
+      },
+      {
+        "head": "Tarifpartner",
+        "body": "Tarifvertrag\nStreikrecht",
+        "detail": "Gewerkschaften und Arbeitgeber regeln Löhne selbst."
+      },
+      {
+        "head": "Staat",
+        "body": "Mindestlohn\nKündigungsschutz",
+        "detail": "Der Staat setzt Mindeststandards und fördert Weiterbildung."
+      }
+    ],
+    "quiz": {
+      "question": "Was bedeutet Tarifautonomie nach Artikel 9 Absatz 3 GG?",
+      "answer": "Gewerkschaften und Arbeitgeberverbände handeln Löhne und Arbeitsbedingungen selbst aus, ohne staatliche Vorgaben.",
+      "wrong": [
+        "Der Staat legt für jede Branche die Löhne fest.",
+        "Jeder Arbeitnehmer verhandelt seinen Lohn ausschließlich allein mit dem Arbeitgeber."
+      ],
+      "explanation": "Die Tarifpartner regeln Arbeitsbedingungen in eigener Verantwortung. Der Staat setzt nur Untergrenzen wie den Mindestlohn."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rahmenbedingungen des Arbeitsmarkts erkennen",
+      "instruction": "Ordne jede Meldung der Rahmenbedingung zu, die sie vor allem zeigt.",
+      "categories": [
+        "Globalisierung",
+        "Strukturwandel",
+        "Tarifpartner",
+        "staatliche Regel"
+      ],
+      "entries": [
+        {
+          "text": "Ein Maschinenbauer in Schwaben verliert Aufträge wegen neuer Zölle in Übersee.",
+          "target": 0,
+          "feedback": "Weltmärkte wirken direkt auf Arbeitsplätze in Bayern."
+        },
+        {
+          "text": "Ein Zulieferer stellt von Getriebeteilen auf Batteriegehäuse um.",
+          "target": 1,
+          "feedback": "Die Elektromobilität verändert die Produktion."
+        },
+        {
+          "text": "Die IG Metall und der Arbeitgeberverband einigen sich auf eine Lohnerhöhung.",
+          "target": 2,
+          "feedback": "Ein Tarifvertrag gilt für viele Betriebe einer Branche."
+        },
+        {
+          "text": "Der Mindestlohn steigt zum 1. Januar 2027 auf 14,60 €.",
+          "target": 3,
+          "feedback": "Die Bundesregierung setzt den Vorschlag der Mindestlohnkommission per Verordnung um."
+        },
+        {
+          "text": "Ein Logistikzentrum ersetzt Lagerarbeit durch Roboter.",
+          "target": 1,
+          "feedback": "Automatisierung verändert Tätigkeiten."
+        }
+      ],
+      "conclusion": "Viele Kräfte wirken auf deinen künftigen Arbeitsplatz. Wer sie kennt, kann vorausschauend planen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie Globalisierung und Strukturwandel den Arbeitsmarkt in Bayern beeinflussen.",
+        "hints": [
+          "Denke an Export und Autoindustrie.",
+          "Welche Berufe entstehen, welche schrumpfen?"
+        ],
+        "model": "Bayern exportiert viele Industriegüter; die Globalisierung schafft dadurch Arbeitsplätze, macht sie aber abhängig von Weltmärkten, Zöllen und Lieferketten. Der Strukturwandel verschiebt Beschäftigung: Mit Digitalisierung und Elektromobilität wachsen Berufe in Software, Elektrotechnik und Energie, während klassische Tätigkeiten etwa im Getriebe- und Motorenbau zurückgehen. Für Beschäftigte wird Weiterbildung deshalb immer wichtiger.",
+        "criteria": [
+          "Wirkung der Globalisierung erklärt",
+          "Wirkung des Strukturwandels erklärt",
+          "Folgen für Beschäftigte genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob Tarifautonomie und Mitbestimmung für den Standort Bayern eher ein Vorteil oder ein Nachteil im internationalen Wettbewerb sind.",
+        "hints": [
+          "Vergleiche mit den USA oder China.",
+          "Denke an sozialen Frieden, Kosten und Flexibilität."
+        ],
+        "model": "Tarifautonomie und Mitbestimmung können Kosten erhöhen und Entscheidungen verlangsamen; Länder mit schwacher Arbeitnehmervertretung wie die USA oder China wirken flexibler. Zugleich sorgen sie für sozialen Frieden, verlässliche Lohnentwicklung und gemeinsame Lösungen im Strukturwandel, etwa Qualifizierung statt Massenentlassungen; Deutschland hat im internationalen Vergleich wenige Streiktage. Ich sehe sie überwiegend als Vorteil, weil qualifizierte Fachkräfte und Vertrauen im Betrieb für einen Hochtechnologiestandort wichtiger sind als niedrige Kosten.",
+        "criteria": [
+          "Mögliche Nachteile benannt",
+          "Vorteile mit Vergleich belegt",
+          "Begründetes Gesamturteil formuliert"
+        ]
+      }
+    }
+  }
+]

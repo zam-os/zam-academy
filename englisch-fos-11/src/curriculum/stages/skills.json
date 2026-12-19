@@ -1,0 +1,1562 @@
+[
+	{
+		"id": "efos11-listening-accents",
+		"stage": "skills",
+		"title": "Follow speakers with different accents",
+		"skill": "Gespräche in der Standardsprache mit Akzent verstehen und die Bedeutung mit Signalwörtern, Notizen und Rückfragen sichern.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures"
+		],
+		"paragraphs": [
+			"Akzent ist keine falsche Aussprache, sondern eine andere Ausprägung der Standardsprache. Wer Betonung, Tonfall und einige Endungen kennt, versteht mehr, auch wenn ganze Wörter verschluckt klingen.",
+			"Sicheres Zuhören läuft in drei Schritten: erst Thema und Haltung des Gesprächs erfassen, dann die Signalwörter wie deshalb, zuerst oder schließlich, zuletzt die einzelnen Details. Unbekanntes Wortmaterial wird markiert und nicht sofort geraten.",
+			"Typische Falle: Du hängst an einem Wort fest und verpasst den Rest des Satzes. Notiere das Wort, sichere die Kernaussage über die Satzstruktur und hole das fehlende Detail später mit einer kurzen Rückfrage nach."
+		],
+		"material": "Hostel common room, evening. Sophie: That is the second time you have said sorry for asking a question. Kai: Sorry. The machine was running and I did not want to bother anyone. Sophie: In Australia we say it differently. A question about safety is never a bother, it is the whole job. Kai: The supervisor gave me a job for the first morning: sort the small parts into the blue boxes. I understood sort and parts, but not the last word. Sophie: You mean the trays. Kai: The trays. That sounds right. Sophie: Good. So you did not miss the task, you missed one word. Kai: That is a better way to say it. Sophie: Here is what I do. I write the key words: sort, parts, blue, trays. I leave a gap where a word is missing and I ask at the break. Kai: And if they answer too fast? Sophie: I say: sorry, could you repeat that last part? Kai: I like that. It is short and it is normal. Sophie: Ask me any time. Kai: Actually, one more thing. What do you call the person who explains the machines? Sophie: A trainer. But you may call whoever explains things a coach as well. Kai: Trainer. That one I can keep.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Sophie recommend when a word is missing?",
+			"answer": "Write the key words, mark the gap and ask at the break.",
+			"wrong": [
+				"Guess the word from its first sound only.",
+				"Stop the machine until the supervisor is free."
+			],
+			"explanation": "Sophie schlägt eine dreiteilige Strategie vor: Stichwörter notieren, die Lücke markieren und in der Pause nachfragen."
+		},
+		"takeaway": "Erst Thema und Haltung, dann Signalwörter, dann Details. Fehlendes Wort markieren statt erraten.",
+		"practice": [
+			{
+				"prompt": "Sophie writes down the key ___ before she asks a question.",
+				"answers": [
+					"words"
+				],
+				"feedback": "Nur die Schlüsselwörter zu notieren hält den Fokus auf der Aufgabe."
+			},
+			{
+				"prompt": "A question about safety is never a ___.",
+				"answers": [
+					"bother"
+				],
+				"feedback": "Sophie dreht die übliche Höflichkeitsregel um."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write down five key words from the conversation and mark where a word was missing.",
+				"model": "Key words: sort, parts, blue, trays, trainer. Missing word: the word for the boxes was trays, and the person who explains the machines is a trainer. Sophie told me to mark the gap instead of guessing.",
+				"criteria": [
+					"Die Schlüsselwörter beziehen sich auf Aufgabe, Ort und Betriebsbegriff.",
+					"Die Lücke ist eindeutig als offener Wortschatz markiert.",
+					"Die Notizstrategie ist in eigenen Worten wiedergegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are new on a worksite and you do not understand one word in the safety briefing. Explain in three steps what you do.",
+				"model": "First I write down the key words of the briefing: machine, blue box, safety, gloves. Second I mark the gap where I did not understand and keep working on the task I can still do. Third I ask at the break: could you repeat that last part? That way the briefing does not stop and I keep my place.",
+				"criteria": [
+					"Die Reihenfolge aus Notieren, Markieren und Nachfragen ist erkennbar.",
+					"Die Nachfrage geschieht höflich und in einem kurzen Satz.",
+					"Die Erklärung trennt die Bewältigung der Lücke von einem Stopp der Arbeit."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Akzent, Signalwort oder Nachfrage?",
+				"pieces": [
+					{
+						"id": "accent",
+						"label": "Accent feature",
+						"note": "Betonung und Endungen verändern, klingen aber nicht falsch."
+					},
+					{
+						"id": "signal",
+						"label": "Signal word",
+						"note": "Wörter wie deshalb zeigen die Reihenfolge."
+					},
+					{
+						"id": "repair",
+						"label": "Ask again",
+						"note": "Kurze Rückfrage nach dem fehlenden Detail."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "signal",
+					"label": "Signal word?",
+					"explanation": "Signalwörter zeigen die Reihenfolge, auch wenn der Akzent Endungen verschluckt."
+				},
+				{
+					"answer": "accent",
+					"label": "Accent feature?",
+					"explanation": "Abweichende Betonung und Endungen bleiben verständlich, wenn du sie erwartest."
+				},
+				{
+					"answer": "repair",
+					"label": "Ask again?",
+					"explanation": "Eine kurze Rückfrage holt das Detail, ohne das Gespräch abzubrechen."
+				}
+			]
+		},
+		"listening": true,
+		"accent": "en-AU"
+	},
+	{
+		"id": "efos11-listening-gist-detail",
+		"stage": "skills",
+		"title": "Get the gist, then the details",
+		"skill": "Beim Hören erst Thema, Haltung und Wendepunkt erfassen und danach Namen, Zahlen und Beispiele gezielt entnehmen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Ein Radiobericht trägt zwei Informationsebenen: die globale Aussage und die Details. Die globale Ebene sagt dir, worum es geht und wohin die Meldung steuert; die Detailebene nennt Namen, Zahlen, Fristen und Beispiele.",
+			"Zwei Durchgänge sind wirksamer als einer mit durchgehenden Notizen. Im ersten Durchgang notierst du nur Thema, Haltung und Wendepunkt, im zweiten die konkreten Angaben an den Stellen, die du markiert hast.",
+			"Typische Falle: Du schreibst im ersten Durchgang jedes Wort mit und hörst danach nur noch auf deine eigenen Notizen. Notiere Stichwörter, lasse Pausen zu und frage nach, wenn ein Name unklar bleibt."
+		],
+		"material": "Radio news, youth desk. Presenter: A school in our region has sent students abroad for a term, and this year the exchange runs in both directions. Teacher: Yes, for the first time our students are hosting as well. Presenter: What does the project look for? Teacher: Not perfect grammar. We want students to survive a normal day in another language: buy a ticket, ask for directions, explain a problem at work. Presenter: How do you prepare them for that? Teacher: We train the situations, not the exam. Every week one situation is filmed by the drama group and the class has to find a way through. Then we compare what worked and what did not. Presenter: How many students are taking part? Teacher: This year we have twenty-four, half of them going out and half of them coming in. Presenter: Was there a moment that surprised the group? Teacher: Yes. One student came back and said the hardest part was not the language but the speed of the reply. She had to answer in a second, in a shop, while a queue waited behind her. Presenter: And what does the school do with that? Teacher: We ask for short answers first, then the details. That order helps more than long lists of vocabulary.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the school train its students for?",
+			"answer": "For everyday situations they have to handle on their own abroad.",
+			"wrong": [
+				"For long vocabulary lists before the final exam.",
+				"For correct written grammar in class work."
+			],
+			"explanation": "Die Lehrerin sagt ausdrücklich, dass die Vorbereitung in Situationen statt im Vokabeltest liegt."
+		},
+		"takeaway": "Erst Thema und Wendepunkt, dann Namen, Zahlen und Beispiele. Zwei Durchgänge schützen deine Aufmerksamkeit.",
+		"practice": [
+			{
+				"prompt": "In the first pass you note the topic, the attitude and the ___ point.",
+				"answers": [
+					"turning"
+				],
+				"feedback": "Der Wendepunkt verrät, wohin der Bericht steuert."
+			},
+			{
+				"prompt": "A radio report names people, numbers and ___ as details.",
+				"answers": [
+					"examples"
+				],
+				"feedback": "Beispiele verankern die globale Aussage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen twice and write two lists: first the global level, then the details.",
+				"model": "Global: the project sends students abroad and now works both ways; it prepares students for real situations rather than for an exam; the surprise was the speed of replies. Details: twenty-four students, half going out and half coming in; one student and the queue in the shop; the order short answer first, then details.",
+				"criteria": [
+					"Die globale Liste nennt Thema, Ziel und Wendepunkt ohne Zahlen.",
+					"Die Detailliste enthält nur Angaben, die im Bericht vorkommen.",
+					"Der Wendepunkt steht nicht zwischen den Detailangaben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are preparing a short news summary for your class. Write what you put into the first sentence and what comes later.",
+				"model": "First sentence: an exchange project in our region now runs in both directions and prepares students for real situations. Second: the teacher explains that the students train situations with the drama group. Third: the surprise, a student who found the speed of replies harder than the language. Details about numbers come last if they matter.",
+				"criteria": [
+					"Die Reihenfolge globale Aussage vor Details ist erkennbar.",
+					"Der Wendepunkt steht an eigener Stelle und ist als solcher erkennbar.",
+					"Die Zahlenangabe erscheint nach der Kernaussage und wird genau verwendet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Global oder Detail?",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Global level",
+						"note": "Thema, Haltung und Wendepunkt ohne Zahlen."
+					},
+					{
+						"id": "detail",
+						"label": "Detail level",
+						"note": "Namen, Zahlen und Beispiele zur globalen Aussage."
+					},
+					{
+						"id": "passes",
+						"label": "Two passes",
+						"note": "Erst global, dann detailliert, mit markierten Stellen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "passes",
+					"label": "Two passes?",
+					"explanation": "Zwei Durchgänge trennen Überblick und Einzelheiten."
+				},
+				{
+					"answer": "gist",
+					"label": "Global level?",
+					"explanation": "Die globale Ebene nennt Thema, Haltung und Wendepunkt."
+				},
+				{
+					"answer": "detail",
+					"label": "Detail level?",
+					"explanation": "Die Detailebene liefert Namen, Zahlen und Beispiele."
+				}
+			]
+		},
+		"listening": true,
+		"accent": "en-GB"
+	},
+	{
+		"id": "efos11-listening-attitude",
+		"stage": "skills",
+		"title": "Hear attitudes and moods",
+		"skill": "Stimmungen, Standpunkte und Einstellungen in Hörsehtexten erkennen, indem du sprachliche Signale, filmische Mittel und die Stimme miteinander verbindest.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Ein Hörsehtext sagt mehr, als die Worte allein tragen. Der Tonfall, die Musik, die Kamera und der Schnitt setzen eine Stimmung, die die sprechende Person oft nicht ausdrücklich benennt.",
+			"Sprachliche Signale sind etwa Ironie, Wiederholung, Zögern mit Füllwörtern und ein starker Wechsel zwischen sachlicher und lockerer Stimme. Filmisch tragen Kameraeinstellung, Bildschnitt und Geräusche die Stimmung.",
+			"Typische Falle: Du liest die Stimmung nur aus den Bildern und übersiehst die Stimme, oder du folgst nur dem Text und verlierst den ironischen Ton. Beides getrennt zu notieren und dann im Kontrast zu verbinden schützt vor Fehldeutungen."
+		],
+		"material": "Music video excerpt, sixty seconds. Voice: The clip opens on an empty rehearsal room. One guitar leans against the wall, no case, no cable. On the wall a handwritten sign says BACK SOON. Camera: A slow push towards the sign. Voice: Then the drummer walks in, counts four beats on his fingers and starts to play. The guitar is still leaning there. Camera: Cut to the singer in close up. She is late and she knows it. She sings the line I am not sorry for the delay. Voice: Notice the pause before the line. The band stops for one beat. Voice: On the words sorry for the delay her face does not move at all, and the camera stays. Then it cuts to the drummer, who raises his eyebrows and keeps playing. Voice: That small reaction is the joke of the clip. Nobody laughs, nobody changes the beat. The song goes on as if nothing happened, and the guitar in the corner is never picked up. Voice: The director calls the guitar the promise of the song. The band calls it something else. Voice: At the end the sign is still on the wall and the light is off.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What creates the irony in the clip?",
+			"answer": "The singer stays completely serious while the drummer reacts with raised eyebrows.",
+			"wrong": [
+				"The music becomes loud and angry.",
+				"The sign on the wall says the band will not return."
+			],
+			"explanation": "Die Ironie entsteht aus dem Kontrast zwischen der unbewegten Miene der Sängerin und der Reaktion des Schlagzeugers."
+		},
+		"takeaway": "Stimmung liegt zwischen Stimme, Text und Bild. Erst einzeln notieren, dann im Kontrast deuten.",
+		"practice": [
+			{
+				"prompt": "A ___ before a key line can show that the singer is unsure.",
+				"answers": [
+					"pause"
+				],
+				"feedback": "Eine kurze Pause verrät die Haltung hinter dem Text."
+			},
+			{
+				"prompt": "A camera that stays on a face in a ___ shot makes the line feel heavier.",
+				"answers": [
+					"close-up",
+					"close up"
+				],
+				"feedback": "Die Nahaufnahme hält die Reaktion sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Note three signals of mood in the excerpt and say which layer each one comes from.",
+				"model": "Layer of voice: the singer says I am not sorry for the delay without any feeling in her face, so the line sounds ironic. Layer of sound: the band stops for one beat before the line, which marks the joke. Layer of camera: the close up stays on her face, while the drummer raises his eyebrows in the next cut.",
+				"criteria": [
+					"Jedes Signal ist einer Ebene zugeordnet: Stimme, Ton oder Kamera.",
+					"Das ironische Moment im Material ist korrekt benannt.",
+					"Beobachtung und Deutung sind getrennt formuliert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are analysing an unknown music video for your English class. Write the three questions you ask before you interpret it.",
+				"model": "First I ask what the words say and where the voice changes. Second I ask what the camera does in the shot where the key line falls, and whether the cut changes the meaning. Third I ask what the sounds do, for example music stopping or a room tone. Only after that do I write my interpretation of the mood.",
+				"criteria": [
+					"Die drei Fragen decken Stimme, Bild und Ton ab.",
+					"Die Reihenfolge trennt Beobachtung von Deutung.",
+					"Das Vorgehen ist an ein Beispiel aus dem Material gebunden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Stimme, Bild oder Ironie?",
+				"pieces": [
+					{
+						"id": "voice",
+						"label": "Voice and tone",
+						"note": "Betonung, Pause und Füllwörter zeigen die Haltung."
+					},
+					{
+						"id": "camera",
+						"label": "Camera and cut",
+						"note": "Einstellung und Schnitt verschieben die Wirkung."
+					},
+					{
+						"id": "irony",
+						"label": "Irony by contrast",
+						"note": "Der Widerspruch zwischen den Ebenen trägt den Scherz."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "irony",
+					"label": "What makes irony?",
+					"explanation": "Erst im Widerspruch zwischen Gesicht, Musik und Bild wird der Scherz erkennbar."
+				},
+				{
+					"answer": "camera",
+					"label": "Camera and cut?",
+					"explanation": "Einstellung und Schnitt bestimmen, was der Zuschauer zuerst bemerkt."
+				},
+				{
+					"answer": "voice",
+					"label": "Voice and tone?",
+					"explanation": "Pause, Betonung und Füllwörter verraten die Haltung der Sängerin."
+				}
+			]
+		},
+		"listening": true,
+		"accent": "en-US"
+	},
+	{
+		"id": "efos11-reading-report",
+		"stage": "skills",
+		"title": "Read a report and find what matters",
+		"skill": "Sachtexte lesen und erkennen, welche Angabe die Kernaussage trägt, welcher Aufbau dahintersteht und welches Beispiel die Aussage belegt.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"who-activity"
+		],
+		"paragraphs": [
+			"Ein Bericht folgt einer klaren Ordnung: Überschrift, Problem, Vorgehen, Ergebnis, Empfehlung. Jeder Abschnitt trägt eine eigene Funktion, und die Kernaussage steht meist in einem Satz, der die übrigen Aussagen bündelt.",
+			"Inhaltliche Angaben sind Zahlen, Zeitpunkte, Orte und Beispiele; sprachliche Angaben sind Formulierungen wie deutlich, messbar, scheut oder überraschend. Sie verraten, wie sicher die Verfasserin oder der Verfasser selbst ist.",
+			"Typische Falle: Du sammelst jede Zahl, ohne zu prüfen, welche Aussage sie stützt. Markiere zuerst die Kernaussage und ordne dann jede Zahl genau dieser Aussage zu; was nicht passt, ist Randdetail oder Gegenbeispiel."
+		],
+		"material": "Practice report: moving through the school day. This model report uses example figures only and describes no real school. Title line: how students move between lessons. Problem: students report that the walk to the next room takes longer than the timetable allows. Method: a class of fourteen students noted the time and the route for two weeks and recorded where they slowed down and why. Result: the route is not the shortest one. Most students choose the longer corridor with a window, because they can talk there. Example figures: about nine minutes instead of six, and two changeovers per day in which movement happens at all. Conclusion: the distance is not the problem, the comfort is. Recommendation: keep one quiet corridor free during changeovers and test the idea for one month. Note on figures: every number in this text is an example value for classroom use.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the main claim of the report?",
+			"answer": "The distance is not the problem, the comfort of the route is.",
+			"wrong": [
+				"Students spend much more time in class than planned.",
+				"All changeovers should be removed from the timetable."
+			],
+			"explanation": "Die Kernaussage steht im Ergebnisteil, und alle Beispielzahlen stützen genau diesen Satz."
+		},
+		"takeaway": "Erst die Kernaussage, dann die Belege. Jede Zahl gehört zu genau einer Aussage.",
+		"practice": [
+			{
+				"prompt": "A report usually starts with the problem and ends with a ___.",
+				"answers": [
+					"recommendation"
+				],
+				"feedback": "Der Aufbau führt von der Diagnose zur Handlungsempfehlung."
+			},
+			{
+				"prompt": "Numbers are useful only when they support the main ___.",
+				"answers": [
+					"claim"
+				],
+				"feedback": "Die Zahl ist dann kein Randdetail, sondern Beleg."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mark the function of each part of the report and write the main claim in one sentence.",
+				"model": "Problem: the timetable and the real walking time do not match. Method: students noted time and route for two weeks. Result: students choose the longer and more comfortable corridor. Recommendation: keep one corridor free and test it for a month. Main claim: the distance is not the problem, the comfort is.",
+				"criteria": [
+					"Die vier Funktionen sind mit eigenem Inhalt belegt.",
+					"Die Kernaussage steht als ein Satz und nicht als Stichwortliste.",
+					"Die Beispielzahlen sind der Ergebnisaussage zugeordnet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You receive a short report on screen time at your school. Write the three questions you ask before you summarise it.",
+				"model": "First I ask what the report claims in one sentence. Second I ask which figures support that claim and which are only background. Third I ask how certain the authors are, looking at words like suggests or proves. Then I write the summary with claim, evidence and recommendation.",
+				"criteria": [
+					"Die Fragen zielen auf Kernaussage, Beleg und Sicherheitsgrad der Verfasser.",
+					"Die Frage nach der Sicherheit nutzt sprachliche Signale im Text.",
+					"Die Reihenfolge führt von der Aussage zur Bewertung der Belege."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Kernaussage, Beleg oder Randdetail?",
+				"pieces": [
+					{
+						"id": "claim",
+						"label": "Main claim",
+						"note": "Ein Satz, der die übrigen Aussagen bündelt."
+					},
+					{
+						"id": "evidence",
+						"label": "Evidence",
+						"note": "Zahl oder Beispiel, das genau diese Aussage stützt."
+					},
+					{
+						"id": "aside",
+						"label": "Side detail",
+						"note": "Angabe am Rand, die keine eigene Kernaussage trägt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "evidence",
+					"label": "Evidence?",
+					"explanation": "Nur die Zahl, die die Kernaussage stützt, gehört in die Beweiskette."
+				},
+				{
+					"answer": "aside",
+					"label": "Side detail?",
+					"explanation": "Randangaben stehen im Text, tragen aber keine eigene Aussage."
+				},
+				{
+					"answer": "claim",
+					"label": "Main claim?",
+					"explanation": "Die Kernaussage bündelt alle Abschnitte in einem Satz."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-reading-short-story",
+		"stage": "skills",
+		"title": "Read a short story closely",
+		"skill": "Erzähltexte lesen und Erzählperspektive, Figurenhaltung, Schlüsselstelle und sprachliche Mittel für eine eigene Deutung mit Textbeleg nutzen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan"
+		],
+		"paragraphs": [
+			"Eine Kurzgeschichte erklärt sich nicht von selbst. Du musst die Erzählperspektive bestimmen, die Haltung der Hauptfigur einschätzen und die Stelle finden, an der die Geschichte kippt, also die Schlüsselstelle.",
+			"Sprachliche Mittel tragen die Deutung: kurze Sätze erzeugen Spannung, Wiederholungen betonen, ein Wechsel von Tempus oder Person zeigt einen inneren Sprung. Lies zweimal, einmal für die Handlung und einmal für die Sprache.",
+			"Typische Falle: Du fasst nur zusammen, was passiert, und deutest nichts. Eine gute Deutung nennt die Stelle im Text, das Mittel und die Wirkung, und sie bleibt so vorsichtig wie der Text selbst."
+		],
+		"material": "The first morning. When Leila opened the door of the workshop, the noise met her like weather. Someone shouted a number, someone else laughed. The foreman, a thin man with a pen behind his ear, looked at her badge and then at the clock. “You are four minutes early,” he said, “so you can watch first.” Leila had prepared a sentence for this moment. She had prepared three. None of them fitted a man who simply handed her a pair of gloves and pointed at a row of small metal parts. For the first hour she counted. Twenty-two, twenty-three, twenty-four. The foreman came by twice and said nothing. Then he said: “Tomorrow you will get the order by phone.” Leila looked up. “And if it is wrong?” “Then you will ask,” he said, and went on. It was the shortest answer she had ever received, and it took her the whole day to understand it. A number in your head is not a mistake. A question is a tool. At half past four she put the parts in a box and wrote two lines in her small notebook: I counted without checking, I did not ask. Outside, the rain had stopped.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the foreman teach Leila?",
+			"answer": "That a question is a tool, not a sign of weakness.",
+			"wrong": [
+				"That new workers should stay quiet until they are asked something.",
+				"That counting the parts is the most important skill in the workshop."
+			],
+			"explanation": "Seine knappe Antwort kehrt die Erwartung um: Nachfragen gehört zur Arbeit und nicht gegen sie."
+		},
+		"takeaway": "Deutung = Stelle im Text + sprachliches Mittel + Wirkung. Die Perspektive färbt jedes Detail.",
+		"practice": [
+			{
+				"prompt": "The place where the story changes direction is the key ___.",
+				"answers": [
+					"scene"
+				],
+				"feedback": "Die Schlüsselstelle ist die Szene, in der die Haltung der Figur kippt."
+			},
+			{
+				"prompt": "The foreman answers in a ___ sentence, which creates tension.",
+				"answers": [
+					"short"
+				],
+				"feedback": "Kurze Sätze erzeugen Spannung und zeigen, dass die Figur wenig sagt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write down the turning point of the story and the linguistic device that carries it.",
+				"model": "The turning point is the line Tomorrow you will get the order by phone. The device is a very short answer after two silent visits, so the foreman appears to give less and less while he actually gives the most important rule of the day. The effect is that silence is shown to be a habit rather than a virtue.",
+				"criteria": [
+					"Die Schlüsselstelle ist mit einem Textzitat belegt.",
+					"Das sprachliche Mittel ist benannt und an der Stelle verankert.",
+					"Die Wirkung ist erklärt und nicht nur wiederholt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A short story is used in your exam. Write down how you find the key scene in three steps.",
+				"model": "First I read for the plot and mark where something changes. Second I read again and note the sentences around that place, especially changes in tense and in sentence length. Third I check whose point of view it is, because the perspective decides whether the short answer sounds cold or caring.",
+				"criteria": [
+					"Die drei Schritte sind in sinnvoller Reihenfolge beschrieben.",
+					"Der zweite Schritt nennt sprachliche Merkmale und nicht nur ein Gefühl.",
+					"Die Perspektive wird als eigener Prüfschritt behandelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Was trägt die Deutung?",
+				"pieces": [
+					{
+						"id": "perspective",
+						"label": "Perspective",
+						"note": "Wer erzählt, begrenzt, was wir wissen."
+					},
+					{
+						"id": "key",
+						"label": "Key scene",
+						"note": "Die Szene, in der die Geschichte kippt."
+					},
+					{
+						"id": "device",
+						"label": "Language device",
+						"note": "Kurze Sätze, Tempuswechsel, Wiederholung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "perspective",
+					"label": "Perspective?",
+					"explanation": "Die Erzählperspektive entscheidet, was die Leserin wissen darf."
+				},
+				{
+					"answer": "device",
+					"label": "Language device?",
+					"explanation": "Kurze Sätze und Tempuswechsel tragen die Wirkung der Schlüsselstelle."
+				},
+				{
+					"answer": "key",
+					"label": "Key scene?",
+					"explanation": "In dieser Szene kippt die Geschichte, und die Deutung ändert sich."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-speaking-situations",
+		"stage": "skills",
+		"title": "Handle everyday situations abroad",
+		"skill": "Alltagssituationen im Ausland spontan bewältigen: mit passender Anrede, klarer Bitte, passendem Register und einer Rückfrage, die das Gespräch weiterbringt.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism"
+		],
+		"paragraphs": [
+			"Im Ausland entscheidet das Register über den Erfolg. Mit Sie und dem Verb in der Höflichkeitsform wirkt eine Bitte distanziert, mit du und direktem Modal klingt sie natürlich. Beides kann passen, entscheidend ist die Situation.",
+			"Ein gelungenes Gespräch im Alltag hat vier Schritte: anreden, das Anliegen in einem Satz nennen, die Auskunft prüfen und mit einer Rückfrage weiterkommen. Die Rückfrage ist kein Zeichen von Schwäche, sondern Teil der Sachlogik.",
+			"Typische Falle: Du formulierst die Bitte zu höflich und kommst nie zum Anliegen, oder du redest zu schnell und verlierst die Rückfrage. Sprich langsamer als im Prüfungstempo und setze nach jedem Schritt eine kurze Pause."
+		],
+		"material": "Hostel reception, evening. Staff: Good evening, can I help you? Sam: Yes, please. I have a booking for tonight, but the confirmation is on my phone and the screen is broken. Staff: No problem. Could you tell me the name on the booking? Sam: It is under Bell. Staff: Right, one single room, one night, with breakfast, I can see it here. Sam: Thank you. One question: is the entrance open all night? Staff: The main door is locked at eleven, but the side door by the kitchen stays open until midnight. Sam: And is there a locker in the room? Staff: There is a small one under the desk in the corridor. Sam: Is it free to use? Staff: Yes, and you need a two euro coin for the key. Sam: Where can I change money? Staff: The machine in the entrance hall, but it only takes notes. Sam: Then I will change money in the morning. Staff: Good idea, the exchange office on the corner opens at nine. Sam: One last thing: is there a lift? Staff: No, the stairs are the only way to the second floor, and I am sorry about that. Sam: That is fine, I can manage the stairs. Staff: Here is your key. Breakfast is from seven to ten in the dining room. Sam: Thank you very much for your help. Staff: You are welcome. Enjoy your stay.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Sam do when the confirmation cannot be shown?",
+			"answer": "He gives the name on the booking and checks the details with the staff.",
+			"wrong": [
+				"He asks the staff to read the confirmation from his phone.",
+				"He leaves and comes back later with the confirmation."
+			],
+			"explanation": "Sam liefert die Information, die zur Zuordnung reicht, und verifiziert die Angaben im Gespräch."
+		},
+		"takeaway": "Anrede, Anliegen, Prüfen, Nachfragen. Höflichkeit im Register, Klarheit im Inhalt.",
+		"practice": [
+			{
+				"prompt": "Before you start, use a short ___ to greet the person.",
+				"answers": [
+					"greeting"
+				],
+				"feedback": "Die Anrede eröffnet das Gespräch und setzt das Register."
+			},
+			{
+				"prompt": "Ask a short ___ question when the answer is not clear.",
+				"answers": [
+					"clarifying"
+				],
+				"feedback": "Eine klärende Frage sichert die Auskunft, bevor du handelst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Play the reception scene with a partner: you are the guest. Ask three questions and answer two.",
+				"model": "Good evening, I have a booking for tonight under Bell. My first question is whether the entrance is open all night. Is there a locker in the room, and does it cost anything? Where can I change money? Staff: the side door by the kitchen stays open until midnight, the locker needs a two euro coin, and the machine in the hall only takes notes.",
+				"criteria": [
+					"Drei sinnvolle Fragen folgen der Situation und bleiben im Rahmen des Dialogs.",
+					"Anrede, Dank und Verabschiedung kommen im Gespräch vor.",
+					"Register und Tempo sind für ein echtes Gespräch gewählt, nicht für das Prüfungsformat."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare for an exam task: you need something to eat and you do not know the word for it. Explain your situation and ask for help.",
+				"model": "Good evening. I am looking for something to eat and I do not know the word for it in English. It is warm, it is served in a bowl and it comes with bread. Could you tell me what it is called and whether the kitchen still serves it in the evening? Thank you for your help.",
+				"criteria": [
+					"Die Umschreibung beschreibt die Sache, ohne das Wort zu nennen.",
+					"Die Bitte ist höflich und enthält einen konkreten Wunsch.",
+					"Die Rückfrage bringt das Gespräch weiter und endet mit einer passenden Abschlussformel."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Anrede, Bitte oder Rückfrage?",
+				"pieces": [
+					{
+						"id": "greet",
+						"label": "Greeting",
+						"note": "Anrede und Register eröffnen das Gespräch."
+					},
+					{
+						"id": "ask",
+						"label": "Clear request",
+						"note": "Ein Satz mit dem Anliegen und, wenn nötig, dem Grund."
+					},
+					{
+						"id": "confirm",
+						"label": "Follow up",
+						"note": "Die Rückfrage prüft die Auskunft und öffnet den nächsten Schritt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "greet",
+					"label": "Greeting?",
+					"explanation": "Die Anrede legt das Register fest, bevor das Anliegen kommt."
+				},
+				{
+					"answer": "ask",
+					"label": "Clear request?",
+					"explanation": "Ein kurzer Satz mit dem Anliegen kommt vor jeder Erklärung."
+				},
+				{
+					"answer": "confirm",
+					"label": "Follow up?",
+					"explanation": "Die Rückfrage sichert die Auskunft und hält den Dialog in Gang."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "efos11-speaking-repair",
+		"stage": "skills",
+		"title": "Keep talking: paraphrase and repair",
+		"skill": "Sprachliche Hürden beim Sprechen überwinden, indem du fehlende Wörter umschreibst, nach dem Wort fragst und mit Rückfragen im Gespräch bleibst.",
+		"bindings": [
+			"1.1",
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Wenn das Wort fehlt, ist Schweigen die teuerste Reaktion. Zwei Wege halten dich im Gespräch: die Umschreibung, bei der du Funktion oder Wirkung des Beispiels beschreibst, und die Nachfrage, bei der du das Wort direkt erfragst.",
+			"Umschreibungen folgen einem Muster: Funktion, Merkmal, Zweck oder Gegenstück. Eine Kaffeemaschine ist „something you use to make coffee at home“, das Schlafzimmer ist „the room where you sleep“. Beides erklärt ohne das Zielwort.",
+			"Typische Falle: Du entschuldigst dich endlos und versuchst dann, das gleiche Fachwort lauter zu wiederholen. Entschuldige dich einmal, biete eine Beschreibung an, frage nach dem Wort und sprich weiter."
+		],
+		"material": "A list of paraphrases for words you do not have. If you cannot say machine, describe it as the thing you use to make the parts. If you cannot say the name of the room, call it the room where you sleep. If you cannot say the person who gives the orders, say the one who tells us what to do next. If you cannot say a tool for measuring, say something you use to check whether the size is right. If you cannot say to be absent, say not to be there that day. If you cannot say a problem with the machine, say that it does not work the way it should. If you cannot say a document you have to sign, say the paper with your name on it. If you cannot say a place where you eat, say the place where we have our lunch. If you cannot say a person who repairs things, say the one who came and made it work again. If you cannot say to be careful, say to do it slowly and check. And if the word is still missing after your description, ask: sorry, what is this called in English?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the list suggest you do if the word is still missing?",
+			"answer": "Give a description first and then ask for the English word.",
+			"wrong": [
+				"Apologise again and try the same word louder.",
+				"Stop the conversation until the word comes back."
+			],
+			"explanation": "Die Reihenfolge ist Umschreibung, dann direkte Nachfrage; Entschuldigungsschleifen wiederholen sich nicht."
+		},
+		"takeaway": "Umschreiben statt verstummen: Funktion, Zweck, Gegenstück. Danach einmal nach dem Wort fragen.",
+		"practice": [
+			{
+				"prompt": "To avoid silence, describe the ___ of the thing you mean.",
+				"answers": [
+					"function"
+				],
+				"feedback": "Die Funktion erklärt den Zweck, ohne das Zielwort zu nennen."
+			},
+			{
+				"prompt": "A polite question is: sorry, what is this ___ in English?",
+				"answers": [
+					"called"
+				],
+				"feedback": "Die direkte Nachfrage holt das Wort, wenn die Umschreibung nicht reicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Talk for one minute about your placement and repair at least two gaps out loud.",
+				"model": "My job in the workshop is to check the parts at the end of the line, the small metal things that we put together. I stand at the end of the table, that is the place where the parts come out, and I look for scratches. When a part is broken, I say: this one does not work properly, or I ask: what is the word for this in English? Then I write it down and continue with the next part.",
+				"criteria": [
+					"An zwei Stellen wird das fehlende Wort aktiv umschrieben oder erfragt.",
+					"Das Thema bleibt erhalten und es entstehen keine langen Pausen an den Lücken.",
+					"Der Ton bleibt freundlich, auch wenn nach dem Wort gefragt wird."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken answer for your exam: describe a tool you have used without naming it.",
+				"model": "It is something you hold in your hand and it has a long handle. You put it on a wheel and you turn it, and the wheel goes around and around. It is used when something is too tight and you cannot open it by hand. It is heavy, it is metal, and you can hear a click when it works. Sorry, what is this called in English? It is used for bolts, I think.",
+				"criteria": [
+					"Die Beschreibung nutzt Funktion, Merkmale und Situation statt des Zielworts.",
+					"Das gesuchte Wort wird am Ende erfragt, ohne dass das Thema abbricht.",
+					"Die Angaben sind genau genug, damit eine andere Person das Ding identifizieren kann."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Umschreiben, fragen oder ausweichen?",
+				"pieces": [
+					{
+						"id": "paraphrase",
+						"label": "Paraphrase",
+						"note": "Funktion, Zweck oder Gegenstück beschreiben."
+					},
+					{
+						"id": "ask",
+						"label": "Ask for it",
+						"note": "Einmal freundlich nach dem englischen Wort fragen."
+					},
+					{
+						"id": "avoid",
+						"label": "Avoid it",
+						"note": "Entschuldigungsschleifen und Wiederholungen vermeiden."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "avoid",
+					"label": "Avoid it?",
+					"explanation": "Endlose Entschuldigungen kosten Zeit und bringen das Gespräch nicht weiter."
+				},
+				{
+					"answer": "ask",
+					"label": "Ask for it?",
+					"explanation": "Eine kurze Frage nach dem Wort holt den Ausdruck für den nächsten Satz."
+				},
+				{
+					"answer": "paraphrase",
+					"label": "Paraphrase?",
+					"explanation": "Die Umschreibung beschreibt denselben Gegenstand mit anderen Mitteln."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "efos11-speaking-discussion",
+		"stage": "skills",
+		"title": "Take part in a discussion",
+		"skill": "In einer Diskussion Stellung nehmen, die eigene Meinung begründen, zustimmen oder widersprechen und das Gesprächsergebnis mittragen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures"
+		],
+		"paragraphs": [
+			"In einer Diskussion nimmst du eine Position ein und begründest sie. Ein starker Beitrag nennt zuerst deine Einschätzung, dann den Grund und dann die Folge für das Gespräch.",
+			"Drei Moves tragen den Gesprächsfortschritt: zustimmen und weiterführen, mit einem Gegenargument widersprechen und einen Vorschlag machen. Am Ende fasst eine Person das Ergebnis zusammen, damit alle denselben Stand haben.",
+			"Typische Falle: Wer nur zustimmt, bleibt passiv, wer sofort widerspricht, verliert den Anschluss. Stimme zuerst den Punkt, den du teilst, und setze dann dein Gegenargument."
+		],
+		"material": "Moderator: Should unpaid internships stay legal? Lea: In my view they should not. Many students work several weeks for free, and the state calls it training. That sounds fair until you count the bus ticket and the lunch you pay yourself. Jan: I partly agree with Lea, but I would not ban them. A company has to explain what the trainee learns, and if that explanation is missing, the school should refuse the practice. Moderator: And who should decide? Jan: Both sides. The school checks the plan, the student checks whether the tasks are real. Lea: I see one risk in that: the student in the weakest position is usually the last to say no. Jan: True, so there should be a rule that protects the trainee, not only a conversation. Moderator: Let us summarise: the group sees a problem with unpaid work, but the solution should include rules, not only personal courage.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the group agree on at the end of the discussion?",
+			"answer": "The solution has to include rules, not only personal courage.",
+			"wrong": [
+				"Every unpaid practice should be banned, because Lea demands it.",
+				"The group has reached no result, because the two speakers contradict each other."
+			],
+			"explanation": "Der Moderator fasst zum Schluss zusammen: Regeln sollen helfen, nicht nur der Mut der Studierenden. Lea fordert ein Verbot, Jan nicht, das Ergebnis liegt dazwischen."
+		},
+		"takeaway": "Beitrag = Position + Grund + Folge. Am Ende fasst eine Person das Ergebnis der Diskussion zusammen.",
+		"practice": [
+			{
+				"prompt": "I see your point, but I ___ with the last part.",
+				"answers": [
+					"disagree"
+				],
+				"feedback": "Widerspruch plus Begründung trägt die Meinung, ohne das Gespräch abzubrechen."
+			},
+			{
+				"prompt": "To sum up, the group ___ that unpaid work needs clear rules.",
+				"answers": [
+					"agreed",
+					"has agreed"
+				],
+				"feedback": "Agreed markiert das Ergebnis und macht den Stand für alle sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Take part in the discussion about unpaid internships: state your own position, justify it with one reason from the material and add a proposal for a rule.",
+				"model": "I partly agree with Lea, because a trainee often pays for the practice with time and money. But I would not ban every unpaid practice, since a company can also offer real training. My proposal is a written plan that the school checks, so that nobody has to rely on personal courage alone.",
+				"criteria": [
+					"Die eigene Position wird in einem Satz benannt und mit einem Grund aus dem Material begründet.",
+					"Ein Vorschlag für eine Regel schließt den Beitrag ab, statt nur Zustimmung zu signalisieren.",
+					"Die Antwort vermeidet den Fehler, eine einzelne Meinung als Ergebnis der ganzen Gruppe auszugeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Run a three-minute discussion on a new topic: introduce your position, react to two contributions of other speakers and close with a summary of the result.",
+				"model": "First I state my position and one reason. Then I react to a colleague by agreeing with one point and disagreeing with another, using phrases such as in my view or I partly agree. At the end I summarise what the group has agreed on and what is still open.",
+				"criteria": [
+					"Position, Begründung und Vorschlag stehen in der ersten Minute.",
+					"Auf einen Beitrag wird mit einer konkreten Reaktion eingegangen, nicht nur mit einer Zustimmung.",
+					"Der Abschluss nennt das Ergebnis und benennt zugleich, was offen bleibt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Position, Grund oder Ergebnis?",
+				"pieces": [
+					{
+						"id": "position",
+						"label": "My own position",
+						"note": "Die Position wird zuerst klar benannt."
+					},
+					{
+						"id": "reason",
+						"label": "One clear reason",
+						"note": "Ein Grund mit Beispiel trägt die Position."
+					},
+					{
+						"id": "result",
+						"label": "Summary of result",
+						"note": "Am Ende steht das Ergebnis der Diskussion."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "reason",
+					"label": "My reason is ...",
+					"explanation": "Ohne Grund bleibt die Position eine Behauptung; ein Beispiel macht sie überprüfbar."
+				},
+				{
+					"answer": "position",
+					"label": "My own view?",
+					"explanation": "Die eigene Position steht am Anfang des Beitrags und ist für alle erkennbar."
+				},
+				{
+					"answer": "result",
+					"label": "Shared result?",
+					"explanation": "Der Abschluss macht das Ergebnis der Diskussion für alle Beteiligten sichtbar."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "efos11-writing-discussion",
+		"stage": "skills",
+		"title": "Write a structured discussion",
+		"skill": "Eine Fragestellung schriftlich analysieren und in strukturierter Form mit beiden Seiten, eigener Position, Beleg und Schlussfolgerung diskutieren.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures"
+		],
+		"paragraphs": [
+			"Eine strukturierte Diskussion hat einen festen Bau: Einleitung mit der Fragestellung, Darstellung beider Seiten, eigene Position mit Beleg, Schlussfolgerung. Jeder Abschnitt erfüllt eine eigene Funktion, die beim Lesen wiedererkennbar bleibt.",
+			"Hilfreich ist der Wechsel der Sprecherrolle: In der Einleitung referierst du das Material, in der Positionsübersicht berichtest du die Meinungen der beiden Seiten, in der eigenen Position argumentierst du.",
+			"Typische Falle: Die eigene Position verschwindet, weil sie erst nach der Schlussfolgerung steht. Setze sie vor den Schluss und gib ihr einen Beleg aus dem Material."
+		],
+		"material": "Should a practical placement in a company be unpaid? Two positions are presented in the following text. Position A argues that unpaid work is unfair because students lose time and money, and that a written plan cannot change a real inequality. Position B argues that a placement teaches practical skills that no school can offer, and that a clear learning plan together with a fixed allowance solves the practical problem. Both sides agree that schools should check the plan. The open question is who pays the allowance and what happens if a company refuses to name a mentor. The text therefore asks: which conditions make a placement fair enough to recommend it?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the source text leave open?",
+			"answer": "It leaves open who pays the allowance and what happens if a company names no mentor.",
+			"wrong": [
+				"It leaves open whether placements should exist at all.",
+				"It leaves open how long a placement should last."
+			],
+			"explanation": "Am Ende wird ausdrücklich eine offene Frage benannt; eine Grundsatzdebatte über die Existenz von Praktika ist damit nicht gemeint."
+		},
+		"takeaway": "Diskussion = Einleitung + beide Seiten + eigene Position mit Beleg + Schlussfolgerung.",
+		"practice": [
+			{
+				"prompt": "In the ___ you present the question and both positions.",
+				"answers": [
+					"introduction"
+				],
+				"feedback": "Die Einleitung rahmt die Fragestellung und kündigt die beiden Seiten an."
+			},
+			{
+				"prompt": "Your own position needs ___ from the material.",
+				"answers": [
+					"evidence",
+					"a piece of evidence"
+				],
+				"feedback": "Ohne Beleg bleibt die eigene Position eine Meinung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn the source text into an outline with four parts and write the opening paragraph of a structured discussion.",
+				"model": "Introduction: the question asks what makes a placement fair enough to recommend it. Position A names the costs for students, position B names the skills and the plan. My own view with evidence: the costs decide the case, because a student cannot pay for the learning. Conclusion: a placement can be recommended when plan, mentor and conditions are visible.",
+				"criteria": [
+					"Die Gliederung trennt Einleitung, beide Seiten, eigene Position und Schlussfolgerung.",
+					"Der Einleitungssatz nennt die Fragestellung und kündigt die beiden Seiten an.",
+					"Die eigene Position steht vor der Schlussfolgerung und ist mit einem Beleg aus dem Material verbunden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write the middle part of a structured discussion: present both positions fairly and then defend your own view on a new question about internships.",
+				"model": "Position A sees the costs of unpaid work as a reason to change the rules. Position B sees a placement without a clear plan as useless. In my view both sides are right, but the costs decide the case, because a student cannot pay for the learning. A compromise would be a named mentor, a written plan and a small allowance.",
+				"criteria": [
+					"Beide Positionen werden mit ihrer Argumentation wiedergegeben, nicht nur benannt.",
+					"Die eigene Position greift einen Aspekt des Materials auf und begründet ihn.",
+					"Der Text endet mit einem Vorschlag, der die Fragestellung beantwortet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Abschnitt, Position oder Beleg?",
+				"pieces": [
+					{
+						"id": "question",
+						"label": "The question",
+						"note": "Die Fragestellung wird zu Beginn klar benannt."
+					},
+					{
+						"id": "sides",
+						"label": "Both sides",
+						"note": "Beide Positionen erscheinen nachvollziehbar."
+					},
+					{
+						"id": "evidence",
+						"label": "Own evidence",
+						"note": "Die eigene Position braucht einen Beleg."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "question",
+					"label": "The question?",
+					"explanation": "Die Fragestellung ist der rote Faden der Diskussion und wird im ersten Absatz genannt."
+				},
+				{
+					"answer": "evidence",
+					"label": "My evidence: ...",
+					"explanation": "Ein Beleg aus dem Material macht die eigene Position überprüfbar."
+				},
+				{
+					"answer": "sides",
+					"label": "Both sides?",
+					"explanation": "Erst wenn beide Seiten fair dargestellt sind, wirkt die eigene Position überzeugend."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-writing-cartoon",
+		"stage": "skills",
+		"title": "Describe and analyse a cartoon",
+		"skill": "Eine Karikatur in drei Schritten erschließen: beschreiben, deuten und auf die Fragestellung beziehen, um die Hauptaussage argumentativ zu nutzen.",
+		"bindings": [
+			"1.1",
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism",
+			"un-climate"
+		],
+		"paragraphs": [
+			"Du liest eine Karikatur in drei Schritten: erst beschreiben, was zu sehen ist, dann deuten, was die Bildsprache zeigt, dann prüfen, welche Hauptaussage zur Fragestellung passt. Die Beschreibung bleibt sachlich, die Deutung wird begründet.",
+			"Zeichnungen deuten durch Größe, Position, Mimik, Symbole und Text. Wer nur eine lustige Szene nennt, verliert die Aussage; für die Argumentation brauchst du die stärkste Aussage in einem Satz.",
+			"Typische Falle: Du deutest sofort, ohne zu beschreiben, oder nimmst ein Bild an, das es so gar nicht gibt. Bleib bei den sichtbaren Elementen und markiere, was du selbst ergänzt."
+		],
+		"material": "Word picture of the cartoon: a heavy tourist bus drives on a narrow mountain road, and behind it hangs a huge dark exhaust cloud. On the right of the road a small wooden sign points to a waterfall. A person stands there with a small bucket and looks at the water. The sign under the waterfall reads: Nature for sale. The side of the bus carries the number 14, with the word tourists next to it. A second sign on the left reads: Please keep your voice down. The cartoon appeared in a school magazine about tourism and climate change. Its question is: who pays for the damage that tourism leaves in mountain villages?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the main message of the cartoon?",
+			"answer": "Tourism leaves damage in mountain villages while visitors treat nature as something to buy.",
+			"wrong": [
+				"Tour buses are too large for the narrow mountain roads.",
+				"Waterfalls are the only attraction worth visiting."
+			],
+			"explanation": "Die Hauptaussage entsteht aus dem Vergleich von Besuchern und Bewohnern; die Größe des Busses allein ist nur ein sichtbares Detail."
+		},
+		"takeaway": "Karikatur: beschreiben, deuten, beziehen. Nur Sichtbares beschreiben, die Hauptaussage argumentativ nutzen.",
+		"practice": [
+			{
+				"prompt": "In the first step you ___ what you can see in the cartoon.",
+				"answers": [
+					"describe"
+				],
+				"feedback": "Die Beschreibung nennt nur sichtbare Elemente."
+			},
+			{
+				"prompt": "A sign that offers nature for sale shows the ___ of the cartoon.",
+				"answers": [
+					"message"
+				],
+				"feedback": "Die Hauptaussage steckt in den Symbolen und im Text der Zeichnung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe and interpret the cartoon for the question: who pays for the damage that tourism leaves in mountain villages?",
+				"model": "Description: a heavy tourist bus on a narrow mountain road, a large exhaust cloud, a small wooden sign for a waterfall and a person with a bucket. Interpretation: the visitors treat the landscape as a resource, while the local person stands there with almost nothing. Main message: the costs of tourism stay with the villages, while the visitors take the benefit.",
+				"criteria": [
+					"Die Beschreibung nennt sichtbare Elemente und trennt sie von der Deutung.",
+					"Die Deutung bezieht Größe, Position und Beschriftung auf die Hauptaussage.",
+					"Die Hauptaussage beantwortet die Fragestellung und ist für eine Argumentation nutzbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Use the cartoon as evidence in a short argument for a class discussion about responsible tourism.",
+				"model": "The cartoon shows who carries the costs of tourism. A bus full of visitors passes a village that receives little from their money. If the question is how tourism should be organised, then rules about visitor numbers, quiet hours and local income are more useful than a general call for more tourism.",
+				"criteria": [
+					"Die Hauptaussage der Karikatur wird am Anfang als These übernommen.",
+					"Die genannten Elemente dienen als Beleg und nicht als bloße Beschreibung.",
+					"Der Vorschlag schließt an die Fragestellung an und ist überprüfbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Beschreibung, Deutung oder Hauptaussage?",
+				"pieces": [
+					{
+						"id": "see",
+						"label": "What I see",
+						"note": "Nur sichtbare Elemente gehören in die Beschreibung."
+					},
+					{
+						"id": "mean",
+						"label": "What it means",
+						"note": "Die Deutung erklärt Symbole, Größe und Position."
+					},
+					{
+						"id": "use",
+						"label": "What it proves",
+						"note": "Die Hauptaussage trägt die Argumentation."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "use",
+					"label": "The main message:",
+					"explanation": "Die Hauptaussage wird formuliert, damit die Karikatur in der Argumentation Arbeit macht."
+				},
+				{
+					"answer": "mean",
+					"label": "Symbols mean ...",
+					"explanation": "Größe, Position und Text der Zeichnung tragen die Deutung."
+				},
+				{
+					"answer": "see",
+					"label": "I see ...",
+					"explanation": "Die Beschreibung bleibt bei dem, was auf dem Bild tatsächlich zu sehen ist."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-writing-motivation",
+		"stage": "skills",
+		"title": "Write a letter of motivation",
+		"skill": "Ein Motivationsschreiben für eine Stelle verfassen: Anrede, Bezug zur Stelle, eigene Stärke mit Beispiel, passendes Register und Schlussformel.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures"
+		],
+		"paragraphs": [
+			"Ein Motivationsschreiben beantwortet die Frage der Firma: Warum gerade du? Deshalb beginnt es mit einem konkreten Bezug zur Stelle und endet mit einer Zusage.",
+			"Der Aufbau ist Anrede, Bezug zur Stelle, eigene Stärke mit Beispiel, passendes Register und Schlussformel. Jeder Absatz liefert andere Information; doppelte Höflichkeitsformeln kosten Platz, ohne etwas zu tragen.",
+			"Typische Falle: Du lobst die Firma nur allgemein. Eine konkrete Aufgabe aus der Stellenanzeige und ein Beispiel aus deiner bisherigen Erfahrung zeigen, dass du die Anzeige wirklich gelesen hast."
+		],
+		"material": "Job ad: a small travel agency in a coastal town is looking for a trainee. You will support the team, write customer replies in English and help to market a new walking route. We expect that you write clearly in English, know the region and can work in a team. Send a short letter of motivation with your application. Example opening: Dear hiring team, your advertisement for a trainee in your travel agency appeals to me because the job combines writing with regional knowledge. In a school project I organised a walking tour for a class of thirty and wrote the replies to the parents in English.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the example opening show?",
+			"answer": "It links the advertisement to a concrete experience that fits the job.",
+			"wrong": [
+				"It praises the agency in general terms.",
+				"It explains why the writer wants a holiday."
+			],
+			"explanation": "Der Beispielanfang nennt eine Aufgabe aus der Anzeige und verbindet sie mit einer eigenen Erfahrung; allgemeines Lob hätte denselben Zweck nicht."
+		},
+		"takeaway": "Motivationsschreiben = Bezug zur Stelle + Stärke mit Beispiel + Zusage. Der Firmenname ersetzt keine Information.",
+		"practice": [
+			{
+				"prompt": "The first paragraph must show that you have read the ___.",
+				"answers": [
+					"advertisement",
+					"job ad"
+				],
+				"feedback": "Ein konkreter Bezug zur Anzeige zeigt, dass die Stelle wirklich interessant ist."
+			},
+			{
+				"prompt": "Every strength needs an ___ from your own experience.",
+				"answers": [
+					"example"
+				],
+				"feedback": "Das Beispiel macht aus einer Behauptung eine überprüfbare Fähigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the body of the letter of motivation for the travel agency: one strength with an example and one reason for your application.",
+				"model": "In my school project I organised a walking tour for thirty classmates and wrote all replies to the parents in English, so I can write customer texts clearly. The new route in your advertisement is close to the region I know from that project, and I would like to support your team with it.",
+				"criteria": [
+					"Eine Stärke wird am Beispiel aus der eigenen Erfahrung festgemacht.",
+					"Der Bezug zur Stellenanzeige ist konkret und nennt eine Aufgabe der Firma.",
+					"Der Ton bleibt beruflich und frei von Werbesprache oder privaten Bitten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite the opening for a different advertisement and keep the conventions of a letter of motivation.",
+				"model": "Dear hiring team, the advertisement for a workplace in a bakery appeals to me because the job combines early shifts with a real product. In my family I have baked bread every Saturday for three years, and I know how to plan that work in good time.",
+				"criteria": [
+					"Der neue Anfang nennt die Stelle und die Aufgabe, nicht nur den Namen des Betriebs.",
+					"Das Beispiel passt zur neuen Stelle und ersetzt das alte Beispiel.",
+					"Anrede und Schlussformel bleiben den Konventionen des Motivationsschreibens treu."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Bezug, Beispiel oder Schluss?",
+				"pieces": [
+					{
+						"id": "job",
+						"label": "The job ad",
+						"note": "Der Bezug zur Anzeige kommt vor dem Lob."
+					},
+					{
+						"id": "example",
+						"label": "My example",
+						"note": "Das Beispiel belegt die eigene Stärke."
+					},
+					{
+						"id": "close",
+						"label": "Closing line",
+						"note": "Die Schlussformel beendet die Bitte."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "example",
+					"label": "My example is ...",
+					"explanation": "Ein Beispiel aus der eigenen Erfahrung macht die Stärke glaubwürdig."
+				},
+				{
+					"answer": "close",
+					"label": "The closing line",
+					"explanation": "Die Schlussformel beendet das Schreiben und enthält die Bitte oder Zusage."
+				},
+				{
+					"answer": "job",
+					"label": "The job ad:",
+					"explanation": "Ein Hinweis auf die Anzeige zeigt, dass die Stelle wirklich gelesen wurde."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-writing-email",
+		"stage": "skills",
+		"title": "Write emails that fit the purpose",
+		"skill": "Private und berufliche E-Mails schreiben: Betreff, Anrede, Anliegen, Höflichkeit, Anhänge und ein zum Anlass passendes Register.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan"
+		],
+		"paragraphs": [
+			"Eine E-Mail ist kurz und zielorientiert: Betreff, Anrede, Anliegen, Höflichkeit, Hinweis auf Anhänge, Schluss. Wie höflich du schreibst, hängt vom Register ab, nicht von der Textsorte allein.",
+			"Privat klingt eine Mail locker und persönlich. Beruflich stehen zuerst der Sachbezug, dann die Bitte und am Ende ein klarer Schluss mit Namen und Funktion; der Betreff kündigt den Inhalt an, damit die Mail später wiedergefunden wird.",
+			"Typische Falle: Du schreibst beruflich mit privaten Anreden wie Hallo zusammen. Ein kurzer neutraler Gruß und ein vollständiger Schluss passen immer."
+		],
+		"material": "Mail A, private: Subject: Saturday. Hi Mia, I am back from the lake and I have photos of the whole group. Are you free on Sunday afternoon, or shall we meet next week? I can bring the photos to the station. Greetings, Jonas. Mail B, professional: Subject: Request for a deadline change for the tour brochure. Dear Ms Keller, I write about the deadline for the brochure of our walking route. We would like to move the submission from Friday to Monday, because two figures are still missing. Could you confirm whether this is possible? Kind regards, Jonas Weber, class of 11B.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes Mail B a professional email?",
+			"answer": "It names the subject, the request and the deadline in a neutral tone.",
+			"wrong": [
+				"It uses a friendly greeting to make the tone personal.",
+				"It adds many details about the route to show effort."
+			],
+			"explanation": "Beruflich heißt: Sachbezug zuerst, ein klarer Wunsch, ein neutraler Gruß und ein vollständiger Schluss mit Namen."
+		},
+		"takeaway": "Betreff kündigt an, Anrede passt zum Register, Schluss nennt dich vollständig. Privat darf locker, beruflich bleibt neutral.",
+		"practice": [
+			{
+				"prompt": "A clear ___ helps the reader find the email later.",
+				"answers": [
+					"subject",
+					"subject line"
+				],
+				"feedback": "Der Betreff benennt das Anliegen in wenigen Wörtern."
+			},
+			{
+				"prompt": "In a professional email you close with your ___ and your role.",
+				"answers": [
+					"name"
+				],
+				"feedback": "Ein vollständiger Schluss ersetzt den privaten Gruß."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the body of a professional email that asks for a deadline change and explains the reason.",
+				"model": "I write about the deadline for the brochure of our walking route. We would like to move the submission from Friday to Monday, because two figures are still missing. Could you confirm whether this is possible? I will send the finished figures as soon as they are ready.",
+				"criteria": [
+					"Das Anliegen steht im ersten Satz, der Grund folgt danach.",
+					"Die Bitte ist eindeutig formuliert und endet mit einer konkreten Frage.",
+					"Der Ton bleibt neutral und dienstlich, ohne private Nebensätze."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short private email that invites a friend to a trip and refers to the photos you mentioned.",
+				"model": "Hi Mia, I am back from the lake and I have photos of the whole group. Are you free on Sunday afternoon, or shall we meet next week? I can bring the photos to the station, then we can choose one together. Greetings, Jonas.",
+				"criteria": [
+					"Der Betreff und der erste Satz nennen das Anliegen ohne steife Formeln.",
+					"Der Ton bleibt locker und persönlich, der Inhalt ist dennoch vollständig.",
+					"Der Schluss nennt den Absender, ohne eine berufliche Signatur zu imitieren."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Privat oder beruflich?",
+				"pieces": [
+					{
+						"id": "greeting",
+						"label": "Greeting",
+						"note": "Die Anrede zeigt das Register der Mail."
+					},
+					{
+						"id": "request",
+						"label": "Request",
+						"note": "Das Anliegen steht klar und früh."
+					},
+					{
+						"id": "closing",
+						"label": "Closing",
+						"note": "Der Schluss nennt Absender und Funktion."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "greeting",
+					"label": "Dear or hi?",
+					"explanation": "Die Anrede entscheidet, ob die Mail privat oder beruflich klingt."
+				},
+				{
+					"answer": "request",
+					"label": "What do I want?",
+					"explanation": "Ein klares Anliegen am Anfang spart dem Leser die Suche."
+				},
+				{
+					"answer": "closing",
+					"label": "How to sign off?",
+					"explanation": "Der Schluss nennt den Absender und hält das Register der Mail."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-mediation-speaking",
+		"stage": "skills",
+		"title": "Mediate in a conversation",
+		"skill": "Mündlich sprachmitteln: Information für den Adressaten auswählen, in eigenen Worten fassen und bei Lücken paraphrasieren.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism"
+		],
+		"paragraphs": [
+			"Beim Sprachmitteln lautet die zentrale Frage, was der Adressat wissen muss. Du überträgst nicht jedes Wort, sondern die Hauptaussage, und zwar so, dass der Empfänger sie verstehen kann.",
+			"Das Verfahren hat vier Schritte: Rolle klären, Information auswählen, in eigene Worte fassen, dann nachfragen, ob alles angekommen ist. Bei einer Lücke hilft die Paraphrasierung: ein bekanntes Wort durch eine Beschreibung ersetzen.",
+			"Typische Falle: Du überträgst Wort für Wort, und der Empfänger versteht nur die Hälfte. Prüfe, ob deine Formulierung im Alltag des Empfängers vorkommt, und vermeide Fachwörter ohne Erklärung."
+		],
+		"material": "At the reception of a small hotel near the border, a guest from Berlin and the receptionist do not speak the same language. Guest, in her own words: I would like to know whether breakfast is included on the last day, and whether I can pay the invoice in cash. Receptionist, in English: Breakfast is included until the day of departure. The invoice can be paid in cash at the desk, but the card machine is out of order. Helper, translating to the guest: She says breakfast is included until departure day and that you can pay in cash at the desk. Guest: Please ask her whether the rooms are quiet at night, because I need to sleep early for the bus. Helper, asking in English: Excuse me, could you tell her whether the rooms are quiet in the evening, since she needs to sleep early for the bus? Receptionist: The rooms on the second floor face the courtyard and are quiet. Guest: Thank you. Helper: She says the rooms on the second floor face the courtyard and are quiet.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the helper do before answering the receptionist?",
+			"answer": "She asks a question in English about the need of the guest for a quiet room.",
+			"wrong": [
+				"She translates every sentence of the conversation word by word.",
+				"She asks the receptionist to speak German only."
+			],
+			"explanation": "Die Sprachmittlerin sammelt zuerst die Information, die der Gast wirklich braucht, und formuliert sie neu."
+		},
+		"takeaway": "Sprachmitteln: Rolle klären, Information auswählen, in eigene Worte fassen, nachfragen.",
+		"practice": [
+			{
+				"prompt": "When you cannot find the right word, you ___ the idea.",
+				"answers": [
+					"paraphrase"
+				],
+				"feedback": "Paraphrasierung umschreibt die Information mit bekanntem Wortschatz."
+			},
+			{
+				"prompt": "You choose the information that the ___ needs.",
+				"answers": [
+					"listener",
+					"recipient"
+				],
+				"feedback": "Die Auswahl richtet sich nach dem, was der Empfänger wissen muss."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Fasse dein Gespräch als Sprachmittlerin zusammen: Was will der Gast wissen, welche Auswahl triffst du und welche Formulierung nutzt du für den Begriff, den du nicht sicher übersetzen kannst?",
+				"model": "Der Gast braucht zwei Informationen: ob das Frühstück am letzten Tag inklusive ist und ob er bar bezahlen kann. Ich übertrage zuerst die Antwort der Rezeption, weil sie für die Rechnung entscheidend ist. Für das Wort ruhig, das ich nicht sicher übersetzen kann, frage ich nach: Sind die Zimmer am Abend ruhig? So bleibt die Frage bei ihr, und ich erfinde kein Wort.",
+				"criteria": [
+					"Die gewählten Informationen sind an den Bedarf des Gastes angepasst und nicht vollständig wiedergegeben.",
+					"Die Paraphrasierung ersetzt das fehlende Wort durch eine Frage oder Beschreibung, ohne zu raten.",
+					"Die Rolle der Sprachmittlerin und die Richtung jeder Übergabe sind klar erkennbar."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Plane ein Sprachmittlungsgespräch an einer Hotelrezeption für eine neue Situation: Der Gast braucht eine klare Terminangabe, die Rezeption muss den Ablauf erklären. Halte fest, welche Information du zuerst sicherst, welche Formulierung du wählst und wie du prüfst, ob alles angekommen ist.",
+				"model": "Zuerst sichere ich die Terminangabe, weil beide Seiten sie für die Buchung brauchen; den Ablauf kläre ich danach, da er für die Rechnung keine Rolle spielt. Für den englischen Begriff checkout verwende ich den Ausdruck return the key, der im Alltag der Rezeption vorkommt. Am Ende frage ich den Gast, ob Termin und Ablauf klar sind, und lasse mir den Termin auf Deutsch wiederholen, wenn ein Satz unklar bleibt.",
+				"criteria": [
+					"Die Reihenfolge der Information ist mit einem sachlichen Grund begründet.",
+					"Fremdwörter werden durch eine umgangssprachliche Formulierung erklärt, nicht nur übersetzt.",
+					"Die Prüfung am Ende nutzt eine Rückfrage, die zeigt, ob die Information angekommen ist."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Auswählen, umformulieren oder nachfragen?",
+				"pieces": [
+					{
+						"id": "choose",
+						"label": "What to select",
+						"note": "Die Auswahl folgt dem Bedarf des Empfängers."
+					},
+					{
+						"id": "rephrase",
+						"label": "How to say it",
+						"note": "Eigene Worte und Alltagsvokabular machen den Inhalt klar."
+					},
+					{
+						"id": "check",
+						"label": "Did it arrive?",
+						"note": "Die Rückfrage sichert das Verstehen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "check",
+					"label": "Did it arrive?",
+					"explanation": "Eine Rückfrage zeigt, ob die übertragene Information wirklich angekommen ist."
+				},
+				{
+					"answer": "choose",
+					"label": "What he needs?",
+					"explanation": "Die Auswahl folgt dem Informationsbedarf des Empfängers, nicht der Länge des Originals."
+				},
+				{
+					"answer": "rephrase",
+					"label": "In my own words:",
+					"explanation": "Eigene Worte und Alltagsvokabular machen die Übertragung verständlich."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "efos11-mediation-text",
+		"stage": "skills",
+		"title": "Mediate a text into German",
+		"skill": "Die Hauptaussagen eines englischen Textes ins Deutsche übertragen: Auswahl treffen, Reihenfolge und Register anpassen, Fachbegriffe erklären.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures",
+			"umweltbundesamt"
+		],
+		"paragraphs": [
+			"Beim schriftlichen Sprachmitteln geht es um Hauptaussagen, nicht um Vollständigkeit. Du liest den Originaltext, markierst die Kernaussagen und entscheidest, was die Zielgruppe wirklich braucht.",
+			"Der Text wird nicht Satz für Satz übersetzt. Du fasst zusammen, ordnest die Reihenfolge neu, wenn der Empfänger es braucht, und wählst das Register: eine Firmenbeschreibung braucht sachliche, nüchterne Sätze.",
+			"Typische Falle: Ein Fachbegriff bleibt unerklärt, und der Empfänger stolpert. Ergänze ein kurzes Wort oder ein Beispiel aus dem Alltag, damit der Begriff trägt."
+		],
+		"material": "North Shore Bikes designs and repairs bicycles for the town of Elmwood. The company was founded by two mechanics in a former bakery. Today twelve people work there, and about half of the frame parts come from suppliers within two hundred kilometres. The workshop uses solar panels on the roof and repairs old frames instead of replacing them whenever possible. The owners say that the aim is not speed but long use: a bicycle that lasts ten years needs fewer new parts and gives the rider a clear advantage over public transport costs. Elmwood sees the company as part of its mobility plan, and the municipality gives the workshop a place in the old market hall.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the main message of the company description?",
+			"answer": "The workshop wants bicycles to be repaired and to last long instead of being replaced.",
+			"wrong": [
+				"The company wants to sell as many new bicycles as possible.",
+				"The municipality wants to close the old market hall."
+			],
+			"explanation": "Hauptaussage ist die langlebige Reparatur; Solaranlage und Standort stützen sie, sind aber nicht die Kernaussage."
+		},
+		"takeaway": "Textmediation: Hauptaussagen markieren, umschreiben statt übersetzen, Fachbegriffe erklären, Register der Zielgruppe wählen.",
+		"practice": [
+			{
+				"prompt": "You transfer the ___ messages, not every sentence.",
+				"answers": [
+					"main",
+					"key"
+				],
+				"feedback": "Die Hauptaussagen entscheiden, was der Empfänger wissen muss."
+			},
+			{
+				"prompt": "A technical term needs a short ___ for a German reader.",
+				"answers": [
+					"explanation",
+					"gloss"
+				],
+				"feedback": "Ein kurzer Zusatz verhindert, dass der Empfänger an einem Fachwort hängen bleibt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Übertrage die Hauptaussagen der Firmenbeschreibung ins Deutsche: Wähle die zwei wichtigsten Aussagen, ordne sie für eine deutsche Leserin und erkläre einen Fachbegriff.",
+				"model": "Die Werkstatt North Shore Bikes repariert Fahrräder, statt sie zu ersetzen, weil ein Rad mit zehn Jahren Lebensdauer weniger neue Teile braucht und gegenüber dem öffentlichen Verkehr Kosten spart. Die Hälfte der Rahmenmaterialien kommt aus der näheren Umgebung, und auf dem Dach arbeitet eine Solaranlage. Für eine deutsche Leserin ist zuerst die Reparaturidee wichtig, dann der regionale Bezug. Den Begriff Rahmen macht ein kurzer Zusatz verständlich: der metallene Teil, der das Rad zusammenhält.",
+				"criteria": [
+					"Die Auswahl nennt die zwei tragenden Aussagen und lässt Nebensachen weg.",
+					"Die Reihenfolge ist für die deutsche Leserin begründet, nicht einfach aus dem Original übernommen.",
+					"Der erklärte Fachbegriff wird mit einem kurzen alltagsnahen Zusatz verständlich."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Übertrage denselben Text für ein anderes Publikum: Eine Schülergruppe soll daraus eine Idee für den Englishclub gewinnen. Halte fest, was du auswählst, welchen Registerton du nutzt und welchen Fachbegriff du erklärst.",
+				"model": "Für die Schülergruppe wähle ich die Idee, dass alte Rahmen repariert und wieder benutzt werden, weil Nachhaltigkeit hier praktisch statt theoretisch auftaucht. Der Ton ist locker und kurz, damit die Idee in einer Minute vorstellbar bleibt. Den Begriff Solaranlage erkläre ich mit einem Satz: eine Anlage, die aus Sonnenlicht Strom für die Werkstatt macht. Der Umweltbezug bleibt erhalten, die Angaben zur Lieferkette lasse ich weg.",
+				"criteria": [
+					"Die Auswahl ist am neuen Publikum und an der neuen Aufgabe festgemacht.",
+					"Der Registerton wird mit einer konkreten sprachlichen Entscheidung begründet.",
+					"Der erklärte Begriff ist mit einem kurzen Beispiel zugänglich gemacht."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Hauptaussage, Register oder Fachbegriff?",
+				"pieces": [
+					{
+						"id": "main",
+						"label": "Main messages",
+						"note": "Die tragenden Aussagen stehen im Mittelpunkt."
+					},
+					{
+						"id": "register",
+						"label": "Target register",
+						"note": "Der Ton richtet sich nach der Zielgruppe."
+					},
+					{
+						"id": "term",
+						"label": "Terms to explain",
+						"note": "Fachwörter brauchen einen kurzen Zusatz."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "register",
+					"label": "The reader?",
+					"explanation": "Register und Ton richten sich nach der Zielgruppe und ihrer Situation."
+				},
+				{
+					"answer": "term",
+					"label": "Term means ...",
+					"explanation": "Ein kurzer Zusatz erklärt das Fachwort, ohne den Text zu unterbrechen."
+				},
+				{
+					"answer": "main",
+					"label": "The main message:",
+					"explanation": "Die Hauptaussage des Originaltextes steht im Mittelpunkt der Übertragung."
+				}
+			]
+		}
+	}
+]

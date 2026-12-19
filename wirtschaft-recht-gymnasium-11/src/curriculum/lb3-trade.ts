@@ -1,0 +1,498 @@
+import { check, compare, decide, file, place, sequence, sort, term, write } from "./lesson-parts";
+
+/** WWG LB 3 and LB 3 of the other plan: the same competences and contents, word for word. */
+export const TRADE = place({ WWG: "3", andere: "3" }, [
+  {
+    id: "kostenvorteile",
+    sourceIds: ["wto"],
+    title: "Warum Handel sich lohnt: absolute und komparative Kostenvorteile",
+    intro: "Ein Land kann alles billiger herstellen als ein anderes. Lohnt sich Handel dann überhaupt?",
+    paragraphs: [
+      "Länder handeln miteinander, weil **Arbeitsteilung** alle reicher machen kann. Adam Smith zeigte 1776 den **absoluten Kostenvorteil**: Kann Land A Weizen mit weniger Arbeit herstellen und Land B Fahrräder, dann lohnt es sich, wenn sich jedes Land auf sein Gut spezialisiert und beide tauschen. Zusammen entsteht mehr von beiden Gütern.",
+      "David Ricardo ging 1817 einen Schritt weiter. Selbst wenn ein Land **beide** Güter mit weniger Arbeit herstellt, lohnt sich Handel, solange sich die **Opportunitätskosten** unterscheiden: Sie geben an, auf wie viel von einem Gut ein Land verzichten muss, um eine Einheit des anderen herzustellen. Jedes Land spezialisiert sich auf das Gut, bei dem sein Verzicht am kleinsten ist: Das ist sein **komparativer Kostenvorteil**. Beispiel: Nordland braucht für ein Brot 2 Stunden und für einen Ballen Stoff 4 Stunden, Südland 4 und 12 Stunden. Nordland ist bei beidem schneller. Ein Ballen Stoff kostet Nordland aber 2 Brote, Südland 3 Brote. Nordland hat also einen komparativen Vorteil bei Stoff, Südland bei Brot. Verlagert Nordland einen Ballen Stoff von Südland zu sich, verzichtet es auf 2 Brote, während Südland 3 Brote zusätzlich backen kann: Weltweit entsteht ein Brot mehr.",
+      "Das Modell beruht auf Annahmen: keine Transportkosten, Arbeit kann frei zwischen Branchen wechseln, Vollbeschäftigung. In der Wirklichkeit verlieren beim Strukturwandel durch Handel manche Beschäftigte ihre Stelle, und es dauert, bis sie neue finden. Dass Handel insgesamt Wohlstand schafft, heißt deshalb nicht, dass alle gewinnen. Hier setzen die Motive für Protektionismus an.",
+    ],
+    terms: [
+      term("Absoluter Kostenvorteil", "Ein Land stellt ein Gut mit geringerem Aufwand her als ein anderes."),
+      term("Opportunitätskosten", "Verzicht auf die beste andere Verwendung; hier: wie viel vom anderen Gut ein Land für eine Einheit aufgibt."),
+      term("Komparativer Kostenvorteil", "Ein Land hat bei einem Gut geringere Opportunitätskosten als ein anderes Land."),
+    ],
+    visual: sequence(
+      "Von den Stunden zum Handelsgewinn",
+      "Stunden je Gut in beiden Ländern vergleichen",
+      "Opportunitätskosten berechnen",
+      "Jedes Land spezialisiert sich auf das Gut mit den geringeren Opportunitätskosten",
+      "Beide tauschen",
+      "Insgesamt entsteht mehr von beiden Gütern",
+    ),
+    takeaway:
+      "Handel lohnt sich schon, wenn sich die Opportunitätskosten der Länder unterscheiden. Jedes Land spezialisiert sich auf sein Gut mit komparativem Kostenvorteil, auch wenn ein Land bei allem schneller ist.",
+    quiz: check(
+      "Was besagt das Theorem der komparativen Kostenvorteile?",
+      "Handel lohnt sich für beide Länder, wenn sich jedes auf das Gut mit den geringeren Opportunitätskosten spezialisiert.",
+      ["Handel lohnt sich nur für das Land, das alle Güter billiger herstellt.", "Handel lohnt sich nur, wenn jedes Land bei einem Gut absolut schneller ist."],
+      "Entscheidend ist der relative Verzicht, nicht die absolute Produktivität.",
+    ),
+    workshop: sort(
+      "Absolut, komparativ oder kein Vorteil?",
+      "Land A braucht für ein Gut X und ein Gut Y die angegebenen Stunden, Land B ebenso. Ordne zu, welcher Fall vorliegt.",
+      ["Je ein absoluter Vorteil", "Nur komparative Vorteile", "Kein Handelsgewinn"],
+      [
+        ["A: X 2 h, Y 6 h · B: X 4 h, Y 3 h", 0, "A ist bei X schneller, B bei Y."],
+        ["A: X 2 h, Y 4 h · B: X 3 h, Y 9 h", 1, "A ist bei beidem schneller, aber 1 Y kostet A 2 X, B dagegen 3 X."],
+        ["A: X 2 h, Y 4 h · B: X 3 h, Y 6 h", 2, "1 Y kostet in beiden Ländern 2 X: gleiche Opportunitätskosten."],
+        ["A: X 1 h, Y 2 h · B: X 5 h, Y 6 h", 1, "A ist überall schneller; 1 Y kostet A 2 X, B nur 1,2 X."],
+        ["A: X 5 h, Y 2 h · B: X 3 h, Y 4 h", 0, "B ist bei X schneller, A bei Y."],
+      ],
+      "Entscheidend sind die Verhältnisse der Stunden, nicht die Stunden selbst.",
+    ),
+    casework: file(
+      "Nordland und Südland",
+      "Nordland braucht für ein Brot 2 Stunden und für einen Ballen Stoff 4 Stunden. Südland braucht 4 Stunden für ein Brot und 12 Stunden für einen Ballen Stoff.",
+      [
+        decide(
+          "Welches Land hat einen absoluten Kostenvorteil bei beiden Gütern?",
+          "Nordland",
+          "Südland",
+          "Nordland braucht für beide Güter weniger Stunden.",
+        ),
+        decide(
+          "Worauf sollte sich Südland spezialisieren?",
+          "Auf Brot, weil ein Brot dort nur ein Drittel Ballen Stoff kostet, in Nordland einen halben",
+          "Auf Stoff, weil Stoff wertvoller ist als Brot",
+          "Opportunitätskosten eines Brots: Südland 4 : 12 = 1/3 Stoff, Nordland 2 : 4 = 1/2 Stoff.",
+        ),
+      ],
+      "Auch das in allem langsamere Südland hat einen komparativen Vorteil. Spezialisierung und Tausch machen beide reicher.",
+    ),
+    tasks: {
+      1: write(
+        "Erkläre am Beispiel von Nordland und Südland, warum sich Handel trotz der Überlegenheit Nordlands lohnt.",
+        ["Was kostet ein Ballen Stoff jeweils in Brot?", "Was geschieht, wenn Nordland einen Ballen mehr und Südland einen weniger herstellt?"],
+        "Ein Ballen Stoff kostet Nordland 2 Brote, Südland 3 Brote. Stellt Nordland einen Ballen mehr her, verzichtet es auf 2 Brote. Südland stellt einen Ballen weniger her und gewinnt Zeit für 3 Brote. Insgesamt gibt es gleich viel Stoff, aber ein Brot mehr. Weil sich die Opportunitätskosten unterscheiden, lohnt sich die Spezialisierung trotz Nordlands absoluter Überlegenheit.",
+        ["Berechnet die Opportunitätskosten", "Zeigt den Mehrertrag", "Verwendet den Begriff komparativer Kostenvorteil"],
+      ),
+      2: write(
+        "Ein Politiker sagt: „Mit Billiglohnländern zu handeln schadet uns, weil sie alles billiger herstellen.“ Prüfe die Aussage mit dem Modell der komparativen Kostenvorteile und nenne eine berechtigte Sorge.",
+        ["Gibt es Güter, bei denen das Inland einen komparativen Vorteil hat?", "Wer kann trotzdem verlieren?"],
+        "Nach Ricardo kann kein Land bei allem einen komparativen Vorteil haben. Auch wenn ein anderes Land vieles billiger herstellt, hat das Inland bei bestimmten Gütern geringere Opportunitätskosten, etwa bei Maschinen oder Medikamenten. Spezialisierung und Handel erhöhen deshalb den Wohlstand beider Länder. Berechtigt ist aber die Sorge um Beschäftigte in Branchen, die der Konkurrenz nicht standhalten: Sie verlieren ihre Stelle, und der Wechsel in neue Branchen gelingt nicht sofort. Die Aussage ist also im Ganzen falsch, für einzelne Gruppen aber ernst zu nehmen.",
+        ["Wendet das Modell richtig an", "Widerlegt die Pauschalaussage", "Nennt eine berechtigte Sorge"],
+      ),
+    },
+    lab: "ricardo",
+    practice: "ricardo",
+  },
+  {
+    id: "freihandel-protektionismus",
+    sourceIds: ["wto", "destatis-aussenhandel"],
+    title: "Freihandel oder Protektionismus? Zölle, Kontingente, Subventionen",
+    intro: "Ein Land verhängt Zölle auf ausländische Autos. Wer gewinnt, wer verliert, und was passiert danach?",
+    paragraphs: [
+      "**Freihandel** bedeutet Handel ohne staatliche Hemmnisse. Seine **Motive**: Länder nutzen ihre Kostenvorteile, Unternehmen erreichen größere Märkte und können günstiger in großen Mengen produzieren, Wettbewerb treibt Innovation, und Verbraucher profitieren von niedrigeren Preisen und größerer Auswahl. **Protektionismus** schützt die eigene Wirtschaft vor ausländischer Konkurrenz. Seine Motive: Arbeitsplätze in bedrohten Branchen sichern, junge Industrien schützen, bis sie wettbewerbsfähig sind (Erziehungszoll nach Friedrich List), Abhängigkeiten bei wichtigen Gütern wie Medikamenten oder Halbleitern vermeiden, auf unfaire Praktiken wie Dumping antworten und Einnahmen erzielen.",
+      "Die wichtigsten **Handelshemmnisse**: Ein **Zoll** ist eine Abgabe auf eingeführte Waren; er verteuert Importe. Ein **Kontingent** begrenzt die Menge, die eingeführt werden darf. **Exportsubventionen** sind staatliche Zahlungen an heimische Exporteure, damit sie im Ausland billiger anbieten können. Daneben wirken nichttarifäre Hemmnisse wie besondere technische Normen oder aufwendige Zulassungen. Beispiel: Auf dem Weltmarkt kostet ein Fahrradreifen 15 €, im Inland werden 70 000 Reifen gekauft, aber nur 10 000 im Inland hergestellt. Ein Zoll von 8 € hebt den Inlandspreis auf 23 €. Die inländische Produktion steigt auf 26 000, die Käufer kaufen nur noch 54 000, und die Importe sinken von 60 000 auf 28 000. Der Staat nimmt 8 € · 28 000 = 224 000 € Zoll ein.",
+      "Kurzfristig gewinnen also heimische Hersteller und ihre Beschäftigte sowie der Staat; die Käufer verlieren, weil sie mehr zahlen und weniger kaufen. Langfristig drohen weitere Folgen: Andere Länder antworten mit **Gegenzöllen**, Exporteure verlieren Märkte, und geschützte Branchen geraten unter weniger Innovationsdruck. Die Welthandelsorganisation (WTO) soll solche Spiralen begrenzen, indem sie Regeln für den Handel setzt und Streit schlichtet. In jüngster Zeit nehmen Zollkonflikte zwischen großen Handelsmächten wieder zu; für ein Urteil lohnt es, die Folgen für jede Gruppe getrennt zu betrachten.",
+    ],
+    terms: [
+      term("Zoll", "Abgabe, die der Staat auf die Einfuhr von Waren erhebt."),
+      term("Kontingent", "Mengenmäßige Begrenzung der Einfuhr eines Gutes."),
+      term("Exportsubvention", "Staatliche Zahlung an heimische Unternehmen, damit sie im Ausland günstiger anbieten können."),
+    ],
+    visual: compare(
+      "Ein Zoll und seine Folgen",
+      "Heimische Hersteller: verkaufen mehr zu höherem Preis",
+      "Beschäftigte der geschützten Branche: Arbeitsplätze vorerst sicherer",
+      "Käufer: zahlen mehr und kaufen weniger",
+      "Staat: nimmt Zoll ein",
+      "Exporteure: riskieren Gegenzölle im Ausland",
+    ),
+    takeaway:
+      "Freihandel nutzt Kostenvorteile und Wettbewerb, Protektionismus schützt Branchen, Arbeitsplätze und Versorgung. Zölle, Kontingente und Exportsubventionen helfen kurzfristig einzelnen Gruppen und belasten Käufer; langfristig drohen Gegenmaßnahmen.",
+    quiz: check(
+      "Ein Land erlaubt nur noch die Einfuhr von 100 000 ausländischen Autos im Jahr. Welches Handelshemmnis ist das?",
+      "Ein Kontingent",
+      ["Ein Zoll", "Eine Exportsubvention"],
+      "Das Kontingent begrenzt die Menge; ein Zoll verteuert jede eingeführte Einheit.",
+    ),
+    workshop: sort(
+      "Argument für Freihandel oder für Protektionismus?",
+      "Ordne jedes Argument zu.",
+      ["Freihandel", "Protektionismus"],
+      [
+        ["Verbraucher können zwischen mehr Produkten wählen und zahlen weniger.", 0, "Konkurrenz aus dem Ausland senkt Preise und erweitert die Auswahl."],
+        ["Eine junge Solarindustrie braucht Zeit, um konkurrenzfähig zu werden.", 1, "Das Erziehungszoll-Argument nach Friedrich List."],
+        ["Unternehmen können für den Weltmarkt in großen Stückzahlen günstig produzieren.", 0, "Größere Märkte senken die Stückkosten."],
+        ["Bei Medikamenten soll das Land nicht von einem einzigen Lieferland abhängen.", 1, "Versorgungssicherheit bei wichtigen Gütern."],
+        ["Jedes Land spezialisiert sich auf seine komparativen Vorteile.", 0, "Arbeitsteilung erhöht den Wohlstand."],
+        ["Ein ausländischer Hersteller verkauft unter seinen Herstellungskosten, um Konkurrenten zu verdrängen.", 1, "Schutz vor Dumping."],
+      ],
+      "Beide Seiten haben berechtigte Argumente; ein Urteil wägt kurz- und langfristige Folgen für alle Gruppen ab.",
+    ),
+    casework: file(
+      "Ein Kommentar zu Zöllen",
+      "In einer Zeitung steht: „Endlich schützt die Regierung unsere Reifenhersteller mit einem Zoll! Wer jetzt noch über höhere Preise jammert, hat nicht verstanden, dass es um tausende Arbeitsplätze geht. Freihandel ist eine naive Idee von Professoren.“",
+      [
+        decide(
+          "Um welche Textsorte handelt es sich?",
+          "Einen Kommentar, weil der Autor bewertet und überzeugen will",
+          "Eine Nachricht, weil ein politisches Ereignis genannt wird",
+          "Wertende Wörter wie „endlich“, „jammern“ und „naiv“ verraten die Meinung.",
+        ),
+        decide(
+          "Welche Perspektive blendet der Autor aus?",
+          "Die der Käufer und der Exporteure, die unter höheren Preisen und Gegenzöllen leiden",
+          "Die der Reifenhersteller",
+          "Der Kommentar betrachtet nur die geschützte Branche.",
+        ),
+        decide(
+          "Was spricht langfristig gegen die Haltung des Autors?",
+          "Andere Länder können mit Gegenzöllen antworten, und die geschützte Branche wird weniger innovativ.",
+          "Zölle haben langfristig gar keine Folgen.",
+          "Kurzfristige Erfolge können durch Gegenmaßnahmen und fehlenden Wettbewerbsdruck verloren gehen.",
+        ),
+      ],
+      "Der Kommentar ist einseitig. Ein eigenes Urteil betrachtet Hersteller, Beschäftigte, Käufer, Exporteure und Staat, kurz- und langfristig.",
+    ),
+    tasks: {
+      1: write(
+        "Erkläre die Wirkung eines Zolls am Beispiel der Fahrradreifen für Käufer, heimische Hersteller und Staat.",
+        ["Wie verändert sich der Inlandspreis?", "Wie verändern sich Produktion, Nachfrage und Importe?"],
+        "Der Zoll von 8 € hebt den Inlandspreis von 15 € auf 23 €. Heimische Hersteller verkaufen 26 000 statt 10 000 Reifen und gewinnen. Käufer zahlen mehr und kaufen nur noch 54 000 statt 70 000 Reifen; sie verlieren. Die Importe sinken auf 28 000, auf die der Staat 224 000 € Zoll einnimmt.",
+        ["Beschreibt die Preiswirkung", "Nennt Folgen für mindestens zwei Gruppen", "Verwendet Zahlen aus dem Beispiel"],
+      ),
+      2: write(
+        "Ein großes Land erhebt hohe Zölle auf Autos aus der EU. Diskutiere die kurz- und langfristigen Folgen aus Sicht eines deutschen Autoherstellers, seiner Beschäftigten, der Verbraucher im Zollland und der EU-Politik, und beurteile, ob die EU mit Gegenzöllen antworten sollte.",
+        ["Wer verliert sofort, wer später?", "Was spricht für und gegen eine Antwort mit Gegenzöllen?"],
+        "Kurzfristig verkauft der deutsche Hersteller weniger Autos im Zollland, Beschäftigte fürchten um ihre Stellen, und Verbraucher im Zollland zahlen mehr. Langfristig könnte der Hersteller Werke ins Zollland verlagern, was Arbeitsplätze in Deutschland kostet. Gegenzölle der EU erhöhen den Druck auf das andere Land, verteuern aber auch Waren für europäische Verbraucher und können eine Spirale auslösen. Ich halte es für besser, zunächst zu verhandeln und die WTO-Streitschlichtung zu nutzen und Gegenzölle nur gezielt und befristet einzusetzen.",
+        ["Unterscheidet kurz- und langfristige Folgen", "Berücksichtigt mehrere Wirtschaftssubjekte", "Begründet ein Urteil zu Gegenzöllen"],
+      ),
+    },
+    lab: "zoll",
+    practice: "zoll",
+  },
+  {
+    id: "kreislauf-offen",
+    sourceIds: ["destatis-aussenhandel", "destatis-vgr"],
+    title: "Der Kreislauf einer offenen Volkswirtschaft",
+    intro: "Wenn in China weniger deutsche Maschinen gekauft werden, spürt das auch ein Bäcker in Bayern. Wie kommt das?",
+    paragraphs: [
+      "In einer **offenen Volkswirtschaft** kommt der Sektor **Ausland** hinzu. Ausländische Käufer zahlen für **Exporte X**, inländische Käufer für **Importe M** an das Ausland. Die Differenz heißt **Außenbeitrag**: X − M. Das Einkommen der Volkswirtschaft wird dann zu Y = C + I + G + (X − M), und für die Ersparnis gilt: S = I + (G − T) + (X − M). Ein Exportüberschuss bedeutet also, dass ein Teil der inländischen Ersparnis als Kredit ins Ausland fließt.",
+      "Deutschland ist stark in die Weltwirtschaft eingebunden. Ein großer Teil der Produktion, vor allem Autos, Maschinen und Chemieprodukte, wird exportiert, und viele Vorprodukte, Rohstoffe und Energie werden importiert. Mit dem Kreislaufmodell lassen sich die **Folgen von Veränderungen im Außenhandel** zeigen. Beispiel: Sinken die Exporte um 20 Mrd. €, nehmen die Exportunternehmen weniger ein. Sie zahlen weniger Löhne und stellen weniger ein; die Haushalte haben weniger Einkommen und konsumieren weniger, sodass auch Bäcker, Friseure und Händler weniger verkaufen. Der Rückgang breitet sich im Kreislauf aus.",
+      "Außenhandel bringt Chancen und Risiken. Er sichert Arbeitsplätze in Exportbranchen, gibt Zugang zu günstigen Vorprodukten und Rohstoffen und erweitert die Auswahl. Zugleich macht er verwundbar: durch Nachfrageeinbrüche im Ausland, unterbrochene Lieferketten oder Abhängigkeit von einzelnen Lieferländern, etwa bei Energie. Für ein Urteil über die Bedeutung der Verflechtung lohnt der Blick in die aktuellen Außenhandelsdaten des Statistischen Bundesamts: Welche Länder sind die wichtigsten Handelspartner, welche Güter dominieren?",
+    ],
+    terms: [
+      term("Außenbeitrag", "Exporte minus Importe; positiv bei einem Exportüberschuss."),
+      term("Exportüberschuss", "Ein Land verkauft mehr ans Ausland, als es von dort kauft."),
+      term("Lieferkette", "Abfolge der Unternehmen, die ein Produkt vom Rohstoff bis zum Endkunden herstellen und liefern."),
+    ],
+    visual: sequence(
+      "Ein Exporteinbruch wandert durch den Kreislauf",
+      "Das Ausland kauft weniger deutsche Maschinen",
+      "Exportunternehmen nehmen weniger ein",
+      "Weniger Löhne, weniger Einstellungen",
+      "Haushalte konsumieren weniger",
+      "Auch Handel und Handwerk im Inland setzen weniger ab",
+    ),
+    takeaway:
+      "In der offenen Volkswirtschaft gilt Y = C + I + G + (X − M) und S = I + (G − T) + (X − M). Veränderungen im Außenhandel breiten sich über Einkommen und Konsum im ganzen Kreislauf aus. Verflechtung bringt Wohlstand, aber auch Verwundbarkeit.",
+    quiz: check(
+      "Ein Land hat einen Exportüberschuss und einen ausgeglichenen Staatshaushalt. Was gilt für die Ersparnis der Haushalte?",
+      "Sie ist größer als die inländischen Investitionen; der Rest fließt als Kredit ins Ausland.",
+      ["Sie ist kleiner als die Investitionen, weil Exporte Geld kosten.", "Sie ist genau so groß wie die Exporte."],
+      "Aus S = I + (G − T) + (X − M) folgt mit G = T und X > M: S > I.",
+    ),
+    workshop: sort(
+      "Was ändert sich zuerst?",
+      "Ordne jedes Ereignis dem Strom im Kreislauf zu, der sich zuerst ändert.",
+      ["Exporte", "Importe", "Konsum"],
+      [
+        ["Ein Kunde in den USA bestellt bei einer bayerischen Firma eine Werkzeugmaschine.", 0, "Ausländische Nachfrage nach inländischen Gütern."],
+        ["Ein Autohersteller kauft Batteriezellen aus Südkorea.", 1, "Inländische Unternehmen kaufen im Ausland ein."],
+        ["Eine Familie aus Nürnberg kauft mehr Lebensmittel beim Bäcker um die Ecke.", 2, "Inländische Haushalte geben mehr für inländische Güter aus."],
+        ["Touristen aus Japan übernachten in Hotels in München.", 0, "Ausländer zahlen für Leistungen im Inland: ein Export von Dienstleistungen."],
+        ["Eine Schülerin bucht eine Unterkunft für ihren Urlaub in Spanien.", 1, "Inländer zahlen für Leistungen im Ausland: ein Import."],
+      ],
+      "Auch Dienstleistungen wie Tourismus zählen zum Außenhandel.",
+    ),
+    casework: file(
+      "Der Exporteinbruch",
+      "Eine Modellvolkswirtschaft hat (in Mrd. €): C = 200, I = 40, G = 80, T = 80, X = 90 und M = 60. Wegen einer Krise im Ausland sinken die Exporte auf 70.",
+      [
+        decide(
+          "Wie hoch ist der Außenbeitrag vor und nach dem Einbruch?",
+          "Vorher +30, nachher +10",
+          "Vorher +90, nachher +70",
+          "Außenbeitrag = X − M: 90 − 60 = 30, danach 70 − 60 = 10.",
+        ),
+        decide(
+          "Wie verändert sich das Einkommen zunächst?",
+          "Es sinkt um 20 auf 330 Mrd. €.",
+          "Es steigt, weil weniger Geld ins Ausland fließt.",
+          "Y = 200 + 40 + 80 + 10 = 330 statt 350.",
+        ),
+        decide(
+          "Was ist im Kreislauf als Nächstes zu erwarten, wenn nichts gegensteuert?",
+          "Die Haushalte konsumieren weniger, weil ihr Einkommen sinkt.",
+          "Die Importe steigen automatisch, weil Exporte fehlen.",
+          "Weniger Einkommen bedeutet weniger Konsum; der Rückgang breitet sich aus.",
+        ),
+      ],
+      "Der Exporteinbruch trifft zuerst die Exportbranchen, über sinkende Einkommen dann die ganze Volkswirtschaft.",
+    ),
+    tasks: {
+      1: write(
+        "Beschreibe, wie ein Einbruch der Exporte über den Wirtschaftskreislauf auch Branchen trifft, die gar nicht exportieren.",
+        ["Was geschieht mit den Einnahmen der Exportunternehmen?", "Wie wirkt das auf Löhne und Konsum?"],
+        "Sinken die Exporte, nehmen die Exportunternehmen weniger ein. Sie zahlen weniger Überstunden, stellen weniger ein oder bauen Stellen ab. Die betroffenen Haushalte haben weniger Einkommen und konsumieren weniger. Dadurch sinken die Umsätze von Bäckern, Händlern und Friseuren, die selbst nichts exportieren. Der Rückgang breitet sich über den Kreislauf aus.",
+        ["Beginnt bei den Exportunternehmen", "Führt die Wirkung über Einkommen und Konsum weiter", "Nennt betroffene Inlandsbranchen"],
+      ),
+      2: write(
+        "Beurteile die Bedeutung der internationalen Verflechtung für Deutschland. Recherchiere dazu beim Statistischen Bundesamt die wichtigsten Handelspartner und Exportgüter und beziehe das Kreislaufmodell ein.",
+        ["Welche Chancen bietet der Außenhandel?", "Welche Risiken zeigen sich im Kreislaufmodell?"],
+        "Laut Statistischem Bundesamt gehören die USA, China und Nachbarländer wie Frankreich und die Niederlande zu den wichtigsten Handelspartnern; die wichtigsten Exportgüter sind Kraftfahrzeuge, Maschinen und chemische Erzeugnisse. Der Außenhandel sichert viele Arbeitsplätze und Einkommen und verschafft Zugang zu Rohstoffen und Vorprodukten. Das Kreislaufmodell zeigt aber, dass Einbrüche im Ausland über Einkommen und Konsum die ganze Wirtschaft treffen. Ich halte die Verflechtung für einen Grund des deutschen Wohlstands, aber Deutschland sollte Abhängigkeiten von einzelnen Ländern verringern und die Binnennachfrage stärken.",
+        ["Nutzt recherchierte Daten mit Quelle", "Bezieht das Kreislaufmodell ein", "Wägt Chancen und Risiken ab und urteilt"],
+      ),
+    },
+    lab: "kreislauf",
+    labGoals: ["export", "import"],
+    practice: "kreislauf",
+  },
+  {
+    id: "wechselkurse",
+    sourceIds: ["ezb-kurse", "bbk-kurse"],
+    title: "Wechselkurse: Wer gewinnt bei einem starken Euro?",
+    intro: "Der Urlaub in New York wird plötzlich billiger. Warum freut sich der Maschinenbauer nebenan darüber nicht?",
+    paragraphs: [
+      "Der **Wechselkurs** ist der Preis einer Währung in einer anderen. Im Euroraum wird er meist als **Mengennotierung** angegeben: 1 € = 1,10 US-$ bedeutet, dass man für einen Euro 1,10 Dollar bekommt. Bei flexiblen Kursen bildet er sich auf dem Devisenmarkt aus Angebot und Nachfrage. Steigt der Kurs auf 1,20 US-$, ist der Euro **aufgewertet**, sinkt er auf 1,00 US-$, ist er **abgewertet**.",
+      "Wechselkursschwankungen wirken auf **private Haushalte** und **Unternehmen** unterschiedlich. Beispiel: Eine Jeans kostet in den USA 60 $. Bei 1 € = 1,10 $ zahlst du umgerechnet 54,55 €, bei 1,20 $ nur noch 50 €. Ein aufgewerteter Euro macht Importe, Reisen in den Dollarraum und in Dollar gehandelte Rohstoffe wie Öl billiger; das dämpft die Preise im Inland. Für eine bayerische Maschine zu 50 000 € muss ein amerikanischer Kunde bei 1,10 $ 55 000 $ zahlen, bei 1,20 $ schon 60 000 $. Exporteure verlieren an Wettbewerbsfähigkeit. Bei einem abgewerteten Euro ist es umgekehrt.",
+      "Für Unternehmen bedeuten Kursschwankungen ein **Wechselkursrisiko**: Wer in Dollar verkauft und erst später bezahlt wird, weiß nicht, wie viele Euro er erhält. Unternehmen können sich absichern, etwa indem sie in Euro abrechnen oder mit einer Bank vorab einen festen Kurs für einen späteren Zeitpunkt vereinbaren. Innerhalb des Euroraums entfällt dieses Risiko ganz. Aktuelle Referenzkurse veröffentlichen die Europäische Zentralbank und die Bundesbank.",
+    ],
+    terms: [
+      term("Wechselkurs", "Preis einer Währung, ausgedrückt in einer anderen Währung."),
+      term("Aufwertung", "Die eigene Währung wird wertvoller; man bekommt mehr ausländische Währung für sie."),
+      term("Wechselkursrisiko", "Gefahr, dass ein künftiger Betrag in fremder Währung durch Kursänderungen weniger wert ist."),
+    ],
+    visual: compare(
+      "Starker oder schwacher Euro",
+      "Euro wertet auf: Importe und Urlaub im Dollarraum billiger",
+      "Euro wertet auf: Exporte für Kunden außerhalb teurer",
+      "Euro wertet ab: Exporte günstiger und gefragter",
+      "Euro wertet ab: Energie und Importe teurer",
+    ),
+    takeaway:
+      "Der Wechselkurs ist der Preis einer Währung in einer anderen. Ein aufgewerteter Euro verbilligt Importe und Reisen, verteuert aber Exporte. Unternehmen tragen ein Wechselkursrisiko und können sich absichern.",
+    quiz: check(
+      "Der Kurs steigt von 1 € = 1,10 US-$ auf 1 € = 1,25 US-$. Was bedeutet das für einen Urlaub in den USA?",
+      "Er wird billiger, weil man für einen Euro mehr Dollar bekommt.",
+      ["Er wird teurer, weil der Euro abgewertet hat.", "Nichts, weil Hotelpreise in Dollar feststehen."],
+      "Der Euro ist aufgewertet. Dieselben Dollarpreise kosten nun weniger Euro.",
+    ),
+    workshop: sort(
+      "Wem hilft ein starker Euro?",
+      "Der Euro wertet gegenüber dem Dollar auf. Ordne zu, wer eher gewinnt und wer eher verliert.",
+      ["Gewinnt eher", "Verliert eher"],
+      [
+        ["Eine Familie, die Urlaub in Florida macht", 0, "Dollarpreise kosten weniger Euro."],
+        ["Ein Maschinenbauer, der vor allem in die USA verkauft", 1, "Seine Maschinen werden für amerikanische Kunden teurer."],
+        ["Ein Händler, der Elektronik aus dem Dollarraum importiert", 0, "Er kauft seine Ware billiger ein."],
+        ["Ein Hotel in Rothenburg mit vielen amerikanischen Gästen", 1, "Für Amerikaner wird der Urlaub in Deutschland teurer."],
+        ["Eine Spedition, die viel Diesel tankt", 0, "Öl wird in Dollar gehandelt und wird in Euro billiger."],
+      ],
+      "Ein Wechselkurs ist nie für alle gut: Was Importeure freut, ärgert Exporteure.",
+    ),
+    casework: file(
+      "Die Maschine für Ohio",
+      "Ein bayerischer Hersteller verkauft eine Maschine für 66 000 $ an einen Kunden in Ohio. Bei Vertragsschluss gilt 1 € = 1,10 US-$; gezahlt wird in drei Monaten. Bis dahin steigt der Kurs auf 1 € = 1,20 US-$.",
+      [
+        decide(
+          "Wie viele Euro hätte der Hersteller bei Vertragsschluss erhalten?",
+          "60 000 €",
+          "72 600 €",
+          "66 000 $ : 1,10 = 60 000 €.",
+        ),
+        decide(
+          "Wie viele Euro erhält er bei Zahlung?",
+          "55 000 €, also 5 000 € weniger",
+          "72 600 €, also mehr als erwartet",
+          "66 000 $ : 1,20 = 55 000 €. Die Aufwertung des Euro kostet ihn 5 000 €.",
+        ),
+        decide(
+          "Wie hätte er sich absichern können?",
+          "Mit einer Abrechnung in Euro oder einem vorab vereinbarten festen Kurs",
+          "Indem er die Maschine schneller baut",
+          "Absicherung verlagert oder beseitigt das Wechselkursrisiko.",
+        ),
+      ],
+      "Exporteure tragen das Risiko schwankender Kurse; Absicherung kostet Geld, macht aber die Erlöse planbar.",
+    ),
+    tasks: {
+      1: write(
+        "Erkläre an der Jeans und der Maschine, wie eine Aufwertung des Euro von 1,10 auf 1,20 US-$ private Haushalte und Unternehmen trifft.",
+        ["Was kostet die Jeans für 60 $ vorher und nachher in Euro?", "Was kostet die Maschine für 50 000 € in Dollar?"],
+        "Die Jeans kostet vorher 60 : 1,10 ≈ 54,55 €, nachher 60 : 1,20 = 50 €. Haushalte, die Importwaren kaufen oder in die USA reisen, profitieren. Die Maschine kostet einen amerikanischen Kunden vorher 55 000 $, nachher 60 000 $. Der Hersteller verkauft schwerer oder muss den Preis senken; Exportunternehmen und ihre Beschäftigten verlieren.",
+        ["Rechnet die Jeans richtig um", "Rechnet die Maschine richtig um", "Ordnet Gewinner und Verlierer zu"],
+      ),
+      2: write(
+        "Analysiere, warum eine starke Abwertung des Euro trotz Vorteilen für Exporteure auch Unternehmen in Deutschland schaden kann.",
+        ["Was kaufen deutsche Unternehmen im Dollarraum ein?", "Wie wirkt das auf Kosten und Preise?"],
+        "Eine Abwertung macht deutsche Produkte im Ausland billiger, und Exporteure verkaufen mehr. Viele Unternehmen kaufen aber Energie, Rohstoffe und Vorprodukte in Dollar ein; diese werden teurer. Das erhöht die Kosten und kann die Inflation im Inland antreiben, was die Kaufkraft der Haushalte senkt. Unternehmen, die vor allem im Inland verkaufen und importierte Vorprodukte nutzen, verlieren deshalb. Ob eine Abwertung insgesamt nützt, hängt vom Anteil der Exporte und der importierten Vorleistungen ab.",
+        ["Nennt den Exportvorteil", "Erklärt teurere Importe und Vorprodukte", "Zieht ein differenziertes Fazit"],
+      ),
+    },
+    lab: "wechselkurs",
+    practice: "wechselkurs",
+  },
+  {
+    id: "binnenmarkt",
+    sourceIds: ["ep-binnenmarkt", "eures", "erasmus"],
+    title: "Der EU-Binnenmarkt und deine Chancen in Europa",
+    intro: "Ausbildung in Wien, Studium in Maastricht, erster Job in Lyon: Was macht das so einfach?",
+    paragraphs: [
+      "Seit 1993 bilden die Staaten der Europäischen Union einen gemeinsamen **Binnenmarkt** ohne Zölle und Grenzkontrollen für Waren. Er beruht auf **vier Freiheiten**: dem **freien Warenverkehr** (Waren dürfen ohne Zölle und mengenmäßige Beschränkungen verkauft werden), der **Personenfreizügigkeit** (Bürger dürfen in jedem Mitgliedstaat leben, arbeiten und ein Unternehmen gründen), der **Dienstleistungsfreiheit** (Unternehmen dürfen ihre Leistungen in anderen Mitgliedstaaten anbieten) und dem **freien Kapital- und Zahlungsverkehr** (Geld darf frei über die Grenzen fließen). Gemeinsame Regeln, etwa für Produktsicherheit, sorgen dafür, dass ein in einem Land zugelassenes Produkt überall verkauft werden kann.",
+      "Für Unternehmen bedeutet der Binnenmarkt einen großen Absatzmarkt mit mehreren hundert Millionen Verbrauchern, weniger Bürokratie und mehr Wettbewerb. Verbraucher profitieren von größerer Auswahl und niedrigeren Preisen. Zugleich wächst der Wettbewerbsdruck, und Regeln aus Brüssel werden oft als bürokratisch empfunden. Auch Fragen wie Lohnunterschiede zwischen den Ländern oder Steuerwettbewerb um Unternehmen sorgen für Streit.",
+      "Für deine **Lebensplanung** eröffnet der Binnenmarkt viele Wege. Du darfst in jedem EU-Land ohne Arbeitserlaubnis arbeiten, eine Ausbildung machen oder studieren. Berufsabschlüsse werden in vielen Fällen anerkannt. Beispiel: Mia macht ihre Ausbildung zur Industriekauffrau in Augsburg, verbringt über das Programm Erasmus+ drei Monate in einem Partnerbetrieb in Spanien und findet über das Jobportal EURES später eine Stelle in Österreich. Fremdsprachen und Auslandserfahrung werden dadurch zu einem Vorteil bei der Berufswahl.",
+    ],
+    terms: [
+      term("Binnenmarkt", "Wirtschaftsraum ohne Binnengrenzen, in dem Waren, Personen, Dienstleistungen und Kapital frei verkehren."),
+      term("Personenfreizügigkeit", "Recht der EU-Bürger, in jedem Mitgliedstaat zu leben, zu arbeiten und sich niederzulassen."),
+      term("Dienstleistungsfreiheit", "Recht von Unternehmen und Selbstständigen, ihre Leistungen in anderen Mitgliedstaaten anzubieten."),
+    ],
+    visual: compare(
+      "Die vier Freiheiten",
+      "Waren: verkaufen ohne Zölle",
+      "Personen: leben und arbeiten in jedem Mitgliedstaat",
+      "Dienstleistungen: Leistungen grenzüberschreitend anbieten",
+      "Kapital: Geld frei über die Grenzen bewegen",
+    ),
+    takeaway:
+      "Der EU-Binnenmarkt beruht auf den vier Freiheiten für Waren, Personen, Dienstleistungen und Kapital. Er bietet Unternehmen einen großen Markt und dir die Möglichkeit, überall in der EU zu lernen und zu arbeiten.",
+    quiz: check(
+      "Ein Elektriker aus Passau repariert regelmäßig Anlagen in Salzburg. Welche Freiheit nutzt er?",
+      "Die Dienstleistungsfreiheit",
+      ["Den freien Kapitalverkehr", "Den freien Warenverkehr"],
+      "Er bietet eine Leistung in einem anderen Mitgliedstaat an, ohne dorthin umzuziehen.",
+    ),
+    workshop: sort(
+      "Welche Freiheit?",
+      "Ordne jeden Fall einer der vier Freiheiten zu.",
+      ["Waren", "Personen", "Dienstleistungen", "Kapital"],
+      [
+        ["Ein Weingut aus Franken verkauft seinen Wein zollfrei nach Belgien.", 0, "Eine Ware überquert ohne Zoll die Grenze."],
+        ["Eine Pflegerin aus Polen zieht nach Regensburg und arbeitet dort.", 1, "Freizügigkeit der Arbeitnehmer."],
+        ["Ein Münchner Architekturbüro plant ein Gebäude in Mailand.", 2, "Eine Leistung wird grenzüberschreitend erbracht."],
+        ["Eine Rentnerin aus Bamberg eröffnet ein Konto bei einer Bank in Luxemburg.", 3, "Geld darf frei angelegt werden."],
+        ["Ein Student aus Spanien studiert in Erlangen.", 1, "EU-Bürger dürfen überall leben und studieren."],
+      ],
+      "Die vier Freiheiten greifen ineinander und machen den Binnenmarkt zu einem gemeinsamen Wirtschaftsraum.",
+    ),
+    casework: file(
+      "Mias Plan",
+      "Mia, 17, will Industriekauffrau werden und gern einige Zeit im Ausland arbeiten. Ihre Eltern fürchten, dass ein Abschluss im Ausland nicht anerkannt wird und sie dort eine Arbeitserlaubnis braucht.",
+      [
+        decide(
+          "Braucht Mia als deutsche Staatsbürgerin eine Arbeitserlaubnis, um in Österreich zu arbeiten?",
+          "Nein, die Personenfreizügigkeit erlaubt ihr, in jedem EU-Land zu arbeiten.",
+          "Ja, für jedes andere Land braucht man eine Arbeitserlaubnis.",
+          "EU-Bürger dürfen ohne Arbeitserlaubnis in anderen Mitgliedstaaten arbeiten.",
+        ),
+        decide(
+          "Welches Angebot hilft ihr, schon in der Ausbildung Auslandserfahrung zu sammeln?",
+          "Erasmus+, das auch Auslandsaufenthalte in der Berufsausbildung fördert",
+          "Das Bundeskartellamt",
+          "Erasmus+ fördert Aufenthalte von Schülern, Auszubildenden und Studierenden.",
+        ),
+      ],
+      "Der Binnenmarkt öffnet Mia viele Türen. Welche Anerkennung ihr Abschluss genau braucht, klärt sie vorab bei den zuständigen Stellen.",
+    ),
+    tasks: {
+      1: write(
+        "Erkläre die vier Freiheiten des Binnenmarkts jeweils an einem Beispiel aus Bayern.",
+        ["Denke an Waren, Menschen, Leistungen und Geld.", "Was überquert jeweils die Grenze?"],
+        "Freier Warenverkehr: Ein Autozulieferer aus Ingolstadt liefert ohne Zoll Teile nach Tschechien. Personenfreizügigkeit: Eine Ärztin aus Italien arbeitet in einem Klinikum in Würzburg. Dienstleistungsfreiheit: Ein IT-Dienstleister aus Nürnberg betreut Kunden in Frankreich. Freier Kapitalverkehr: Ein bayerisches Unternehmen kauft Anteile an einer Firma in den Niederlanden.",
+        ["Nennt alle vier Freiheiten", "Gibt zu jeder ein passendes Beispiel", "Bezieht Bayern ein"],
+      ),
+      2: write(
+        "Bewerte den Binnenmarkt aus Sicht eines mittelständischen Unternehmens und aus deiner eigenen Sicht für die berufliche Orientierung.",
+        ["Welche Chancen und welche Risiken hat das Unternehmen?", "Welche Wege eröffnen sich dir?"],
+        "Ein mittelständisches Unternehmen kann ohne Zölle in einem großen Markt verkaufen und Fachkräfte aus anderen Ländern einstellen. Es trifft aber auch auf mehr Konkurrenz und muss EU-weite Vorschriften einhalten. Für mich eröffnet der Binnenmarkt die Möglichkeit, im Ausland zu studieren oder zu arbeiten, ohne Arbeitserlaubnis. Ich bewerte ihn positiv, weil er für Unternehmen und Berufseinsteiger mehr Chancen als Risiken bietet, sofern man Sprachen lernt und sich auf Wettbewerb einstellt.",
+        ["Nennt Chancen und Risiken für das Unternehmen", "Bezieht die eigene Lebensplanung ein", "Begründet eine Bewertung"],
+      ),
+    },
+  },
+  {
+    id: "waehrungsunion",
+    sourceIds: ["ezb-euro", "ezb-ziel"],
+    title: "Die Europäische Währungsunion: Vor- und Nachteile des Euro",
+    intro: "Mit demselben Geld von Finnland bis Portugal bezahlen ist bequem. Aber passt ein Zinssatz für alle?",
+    paragraphs: [
+      "Die **Europäische Wirtschafts- und Währungsunion** geht über den Binnenmarkt hinaus: Seit 1999 ist der **Euro** gemeinsame Währung, seit 2002 auch als Bargeld. Nicht alle EU-Staaten haben ihn eingeführt; später kamen weitere Länder hinzu, zuletzt Kroatien 2023 und Bulgarien 2026. Die **Europäische Zentralbank** (EZB) in Frankfurt bestimmt die Geldpolitik für den ganzen Euroraum. Ihr vorrangiges Ziel ist **Preisstabilität**; sie strebt mittelfristig eine Inflationsrate von 2 % an. Die Haushaltspolitik bleibt bei den Staaten; Regeln wie der Stabilitäts- und Wachstumspakt sollen übermäßige Defizite und Schulden begrenzen.",
+      "**Vorteile** einer gemeinsamen Währung: Innerhalb des Euroraums entfallen Umtauschkosten und Wechselkursrisiken, Preise lassen sich leicht vergleichen, und Handel und Investitionen werden einfacher. Beispiel: Ein Möbelhersteller aus Coburg, der nach Italien liefert, weiß bei Vertragsschluss genau, wie viele Euro er bekommt. **Nachteile**: Die EZB setzt einen Leitzins für alle Länder, auch wenn ihre wirtschaftliche Lage verschieden ist; was in einem boomenden Land richtig ist, kann einem Land in der Krise schaden. Ein einzelnes Land kann seine Währung nicht mehr abwerten, um wettbewerbsfähiger zu werden, und Schuldenkrisen in einem Land können andere anstecken, wie in der Eurokrise ab 2010.",
+      "**Aktuelle Entwicklungen** betreffen etwa weitere Beitritte, den Umgang mit hohen Staatsschulden einzelner Mitglieder und die Vorbereitung eines **digitalen Euro**, den die EZB als Ergänzung zum Bargeld plant. Zu solchen Themen erscheinen viele Karikaturen. Ein bekanntes Bild ist der Euro als Schuh in Einheitsgröße: Manchen Ländern ist er zu groß, anderen drückt er. Die Karikatur spielt auf die einheitliche Geldpolitik an, die nicht allen gleich gut passt.",
+    ],
+    terms: [
+      term("Euroraum", "Gesamtheit der EU-Staaten, die den Euro als Währung eingeführt haben."),
+      term("Preisstabilität", "Vorrangiges Ziel der EZB; sie strebt mittelfristig eine Inflationsrate von 2 % an."),
+      term("Leitzins", "Zinssatz, zu dem sich Banken bei der Zentralbank Geld leihen oder dort anlegen; die EZB steuert damit die Geldpolitik."),
+    ],
+    visual: compare(
+      "Ein Geld für viele Länder",
+      "Vorteil: keine Umtauschkosten und Wechselkursrisiken im Euroraum",
+      "Vorteil: Preise leicht vergleichbar, Handel einfacher",
+      "Nachteil: ein Leitzins für unterschiedliche Wirtschaftslagen",
+      "Nachteil: keine eigene Abwertung, Ansteckung in Krisen",
+    ),
+    takeaway:
+      "Die Währungsunion beseitigt Wechselkursrisiken und erleichtert Handel. Die EZB sichert vorrangig die Preisstabilität. Ein einheitlicher Leitzins passt aber nicht immer zu allen Mitgliedern, und Abwertungen sind nicht mehr möglich.",
+    quiz: check(
+      "Was ist das vorrangige Ziel der Europäischen Zentralbank?",
+      "Preisstabilität im Euroraum, mittelfristig eine Inflationsrate von 2 %",
+      ["Ein möglichst hohes Wirtschaftswachstum in Deutschland", "Ein möglichst niedriger Wechselkurs des Euro"],
+      "Das Mandat der EZB stellt die Preisstabilität an erste Stelle.",
+    ),
+    workshop: sort(
+      "Vorteil oder Nachteil der gemeinsamen Währung?",
+      "Ordne jede Aussage zu.",
+      ["Vorteil", "Nachteil"],
+      [
+        ["Eine Familie aus Passau zahlt im Urlaub in Griechenland mit demselben Geld wie zu Hause.", 0, "Keine Umtauschkosten."],
+        ["Italien kann seine Währung nicht abwerten, um Exporte zu verbilligen.", 1, "Ein Anpassungsinstrument fällt weg."],
+        ["Ein deutsches Unternehmen kann Angebote aus Frankreich und Spanien direkt vergleichen.", 0, "Preistransparenz."],
+        ["Die EZB erhöht die Zinsen gegen Inflation, obwohl ein Mitgliedsland in der Rezession steckt.", 1, "Ein Zinssatz passt nicht für alle."],
+        ["Ein Exporteur aus Bayern trägt bei Lieferungen nach Österreich kein Wechselkursrisiko.", 0, "Planbare Erlöse im Euroraum."],
+      ],
+      "Ob die Vorteile überwiegen, hängt davon ab, wie ähnlich sich die Wirtschaften der Mitglieder entwickeln.",
+    ),
+    casework: file(
+      "Der Schuh in Einheitsgröße",
+      "Eine Karikatur zeigt einen großen Schuh mit der Aufschrift „Euro-Leitzins“. Davor stehen Figuren mit Länderfahnen. Einer schwimmt fast darin, einer kann seinen Fuß kaum hineinzwängen und verzieht das Gesicht. Daneben steht ein Schuhverkäufer mit dem EZB-Logo und sagt: „Leider nur in einer Größe.“",
+      [
+        decide(
+          "Worauf spielt die Karikatur an?",
+          "Auf die einheitliche Geldpolitik der EZB für Länder mit unterschiedlicher Wirtschaftslage",
+          "Auf die Schuhindustrie im Euroraum",
+          "Der eine Schuh steht für den einen Leitzins, die verschiedenen Füße für die unterschiedlichen Länder.",
+        ),
+        decide(
+          "Welche Intention hat der Zeichner?",
+          "Er kritisiert, dass ein Zinssatz nicht allen Mitgliedern gleich gut passt.",
+          "Er lobt die EZB für ihre große Auswahl an Maßnahmen.",
+          "„Leider nur in einer Größe“ zeigt das Problem der einheitlichen Geldpolitik.",
+        ),
+      ],
+      "Die Karikatur spitzt einen echten Nachteil zu. Ein Urteil wägt ihn gegen die Vorteile ab, etwa den Wegfall von Wechselkursrisiken.",
+    ),
+    tasks: {
+      1: write(
+        "Nenne je zwei Vor- und Nachteile einer gemeinsamen Währung und erkläre sie kurz.",
+        ["Was entfällt im Handel?", "Welches Instrument verlieren die Länder?"],
+        "Vorteile: Wechselkursrisiken und Umtauschkosten entfallen, sodass Handel und Reisen einfacher und billiger werden. Preise sind leichter vergleichbar, was den Wettbewerb stärkt. Nachteile: Die EZB setzt einen Leitzins für alle, auch wenn die Länder unterschiedliche Probleme haben. Ein Land kann nicht mehr abwerten, um wettbewerbsfähiger zu werden.",
+        ["Nennt zwei Vorteile mit Erklärung", "Nennt zwei Nachteile mit Erklärung", "Verwendet Fachbegriffe richtig"],
+      ),
+      2: write(
+        "Wähle eine aktuelle Karikatur oder einen Kommentar zur Europäischen Währungsunion. Analysiere Aussage und Intention und bewerte die Entwicklung auch mit Blick auf deine eigene Zukunft.",
+        ["Beschreiben, deuten, beurteilen", "Was bedeutet der Euro für Studium, Arbeit oder Reisen im Ausland?"],
+        "Die Karikatur „Euro-Schuh in Einheitsgröße“ zeigt Länder, denen der gemeinsame Leitzins unterschiedlich gut passt. Der Zeichner kritisiert die einheitliche Geldpolitik. Das Problem ist berechtigt, aber übertrieben: Die Mitglieder haben sich über die Jahre angenähert, und die Haushaltspolitik bleibt in ihrer Hand. Für meine Zukunft ist der Euro ein Vorteil, weil ich in vielen Ländern ohne Wechselkursrisiko studieren und arbeiten kann. Ich bewerte die Währungsunion deshalb positiv, wenn die Staaten ihre Haushalte solide führen.",
+        ["Analysiert Aussage und Intention", "Bezieht Vor- und Nachteile ein", "Bewertet mit Bezug zur eigenen Lebensplanung"],
+      ),
+    },
+  },
+]);

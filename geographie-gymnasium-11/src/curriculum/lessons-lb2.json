@@ -1,0 +1,311 @@
+[
+  {
+    "id": "globalisierung-im-alltag",
+    "lb": 2,
+    "title": "Dimensionen der Globalisierung im Alltag",
+    "period": "Geo11 LB 2 · Globalisierung",
+    "intro": "Dein Wecker klingelt am Smartphone, du trinkst Tee aus Asien und streamst eine US-Serie – welche ökonomischen, ökologischen und soziokulturellen Fäden laufen hier zusammen?",
+    "paragraphs": [
+      "Globalisierung bezeichnet die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft, Umwelt und Kultur über nationale Grenzen hinweg. Sie findet nicht nur in internationalen Konferenzsälen statt, sondern beginnt unmittelbar in deinem Alltag – bei Kleidung, Elektronik, Lebensmitteln, Freizeitmedien und Reisen.",
+      "Fachlich unterscheidet man insbesondere drei miteinander verknüpfte Dimensionen: Die ökonomische Dimension umfasst weltweite Handelsströme, internationale Arbeitsteilung und transnationale Konzerne. Die ökologische Dimension zeigt, dass Emissionen, Wasserverbrauch, Rohstoffabbau und Müllströme entlang globaler Lieferketten grenzüberschreitend wirken.",
+      "Die soziokulturelle Dimension beschreibt den weltweiten Austausch von Sprachen, Konsumgewohnheiten, Musik, Jugendkultur und sozialen Normen – zugleich entstehen Gegenbewegungen wie die Rückbesinnung auf regionale Produkte (Glokalisierung) und Debatten über kulturelle Vielfalt statt bloßer Vereinheitlichung."
+    ],
+    "workedExample": "Wenn du in Bayern ein Paar Sneaker kaufst, wirken alle drei Dimensionen gleichzeitig: Die Entwicklung erfolgt in einem internationalen Konzern mit weltweiter Preis- und Lohnkalkulation (ökonomisch), Transport und Kunststoffsohle verursachen Emissionen und Abfall (ökologisch), und weltweite Kampagnen und Trends prägen das Statussymbol auf dem Schulhof (soziokulturell).",
+    "takeaway": "Globalisierung prägt deinen Alltag gleichzeitig in ökonomischen, ökologischen und soziokulturellen Dimensionen.",
+    "sourceIds": ["lehrplan", "bpb-globalisierung", "bpb-zahlen-globalisierung"],
+    "figures": ["globalisierung-dimensionen"],
+    "quiz": {
+      "question": "Welches Alltagsbeispiel zeigt am deutlichsten die soziokulturelle Dimension der Globalisierung?",
+      "answer": "Jugendliche in München und Seoul teilen über soziale Netzwerke dieselben Musiktrends, Anglizismen und Essensgewohnheiten",
+      "wrong": [
+        "Ein Containerfrachter lädt Maschinenbauteile von Rotterdam nach Shanghai",
+        "Beim Abbau von Kupfer entstehen Abwässer in einem trockenen Gebirgsbecken"
+      ],
+      "explanation": "Sprache, Werte, Medienkonsum und Lebensstile gehören zur soziokulturellen Dimension; Fracht gehört zur ökonomischen, Abwasser zur ökologischen Dimension."
+    },
+    "transferCheck": {
+      "question": "Eine internationale Fast-Food-Kette passt ihre Speisekarte in Indien mit rein vegetarischen Gerichten an lokale religiöse Speisegebote an. Welchen Begriff beschreibt die Geographie hierfür?",
+      "answer": "Glokalisierung – die Verbindung globaler Geschäftsmodelle mit regionalen und kulturellen Anpassungen",
+      "wrong": [
+        "Vollständige Abschottung vom Weltmarkt durch staatliche Importverbote",
+        "Ausschließlich ökologische Klimafolgenanpassung ohne kulturellen Bezug"
+      ],
+      "explanation": "Globalisierung erzeugt nicht überall völlige Gleichförmigkeit; globale Akteure passen Angebote häufig an lokale Kulturen an (Glokalisierung)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Alltagsbeispiele den Globalisierungsdimensionen zuordnen",
+      "instruction": "Ordne die sechs Beobachtungen aus dem Alltag jeweils der vorrangigen Dimension zu.",
+      "categories": ["Ökonomische Dimension", "Ökologische Dimension", "Soziokulturelle Dimension"],
+      "entries": [
+        { "text": "Ein Sportartikelhersteller lässt Forschung in Deutschland und Montage in Vietnam durchführen", "target": 0, "feedback": "Internationale Arbeitsteilung und Lohnkostenvorteile sind Kern der ökonomischen Globalisierung." },
+        { "text": "Durch den Seetransport und die Baumwollbewässerung werden Wasser und CO₂ global verschoben", "target": 1, "feedback": "Ressourcenverbrauch und Emissionen wirken weit über das Absatzland hinaus auf fremde Ökosysteme." },
+        { "text": "Internationale Streaming-Plattformen machen koreanische Serien und US-Sportarten weltweit populär", "target": 2, "feedback": "Geteilte Medieninhalte, Idole und Lebensstile prägen Kultur und Alltag weltweit." },
+        { "text": "Wechselkursschwankungen und Zölle verteuern importierte Halbleiter für ein bayerisches Werk", "target": 0, "feedback": "Handelsregeln, Zölle und Finanzmärkte verknüpfen regionale Betriebe mit der Weltwirtschaft." },
+        { "text": "Elektroschrott aus Europa landet teils auf informellen Verwertungsplätzen im Globalen Süden", "target": 1, "feedback": "Umwelt- und Gesundheitslasten werden räumlich in andere Weltregionen verlagert." },
+        { "text": "In einer Fußgängerzone stehen globale Modeketten direkt neben lokal verankerten Bäckereien und Streetfood", "target": 2, "feedback": "Das Nebeneinander globaler Marken und lokaler Tradition zeigt kulturelle Verflechtung im Stadtraum." }
+      ],
+      "conclusion": "Jedes Alltagsprodukt vereint wirtschaftliche Verflechtung, ökologischen Fußabdruck und kulturelle Prägung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche ein Produkt aus deinem eigenen Alltag (z. B. Kaffee, T-Shirt oder Gaming-Konsole) kurz unter den drei Dimensionen der Globalisierung.",
+        "hints": [
+          "Benenne für alle drei Dimensionen (ökonomisch, ökologisch, soziokulturell) je ein konkretes Merkmal.",
+          "Achte auf räumliche Verflechtungen zwischen Herstellungsort und Wohnort."
+        ],
+        "model": "Bei meinem T-Shirt wirkt die ökonomische Dimension durch die globale Arbeitsteilung vom Baumwollfeld über die Spinnerei bis zur Näherei in Niedriglohnländern. Ökologisch fallen hoher Wasserverbrauch, Pestizide, Färbechemikalien und Transportemissionen ins Gewicht. Soziokulturell entscheidet globale Jugendmode über Schnitte, Logos und das Bedürfnis, regelmäßig neue Kollektionen zu kaufen.",
+        "criteria": [
+          "Ich wähle ein konkretes Alltagsprodukt.",
+          "Ich analysiere alle drei Dimensionen (ökonomisch, ökologisch, soziokulturell) getrennt und treffend.",
+          "Ich zeige den räumlichen Zusammenhang zwischen Herstellung und eigenem Konsum."
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere anhand eines selbst gewählten Beispiels, ob Globalisierung im Alltag kulturelle Vielfalt eher bedroht oder bereichert.",
+        "hints": [
+          "Stelle eine Standardisierungstendenz (z. B. globale Konzerne, Sprache) einer Bereicherung oder lokalen Anpassung gegenüber.",
+          "Formuliere ein abgewogenes Urteil."
+        ],
+        "model": "Globalisierung erzeugt widersprüchliche Effekte: Einerseits verdrängen wenige globale Plattformen, Ketten und englischsprachige Medien manche regionalen Traditionen, Dialekte oder kleinere Anbieter (Homogenisierung). Andererseits erleichtert der weltweite Austausch den Zugang zu internationaler Küche, Musik, Wissen und hybriden Kulturformen wie Glokalisierung. Entscheidend ist, ob vor Ort ausreichend Raum und Wertschätzung für regionale Kultur erhalten bleiben.",
+        "criteria": [
+          "Ich nenne Argumente für eine kulturelle Vereinheitlichung.",
+          "Ich zeige Gegenbeispiele für Bereicherung oder Glokalisierung auf.",
+          "Ich ziehe ein differenziertes, begründetes Fazit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "akteure-und-triebkraefte-globalisierung",
+    "lb": 2,
+    "title": "Grundlagen, Akteure und steuernde Faktoren der Globalisierung",
+    "period": "Geo11 LB 2 · Vernetzung & Triebkräfte",
+    "intro": "Warum lassen sich Einzelteile heute quer über die Ozeane transportieren und in Echtzeit steuern – und wer bestimmt dabei die Regeln?",
+    "paragraphs": [
+      "Der historische Schub moderner Globalisierung stützt sich auf vier zentrale Triebkräfte: (1) Technologische Durchbrüche im Transport – allen voran der standardisierte ISO-Container seit den 1960er-Jahren, der Hafenumschlag und Frachtkosten drastisch verbilligte – sowie der Ausbau der Luftfracht. (2) Informations- und Kommunikationstechnologien (IKT) wie Glasfaserkabel und Internet ermöglichen die minutengenaue Steuerung weltweiter Lieferketten.",
+      "(3) Politische und rechtliche Weichenstellungen bauten Handelshemmnisse ab: Organisationen wie die Welthandelsorganisation (WTO) sowie regionale Freihandelszonen (z. B. EU-Binnenmarkt, USMCA) senkten Zölle, während der Fall des Eisernen Vorhangs und die Marktöffnung Chinas gewaltige neue Arbeits- und Absatzmärkte erschlossen. (4) Deregulierte Finanzmärkte lassen Kapital binnen Sekunden um den Globus wandern.",
+      "Gesteuert wird dieses Netzwerk von unterschiedlichen Akteuren: Transnationale Konzerne (TNK) zerlegen ihre Wertschöpfung per Offshoring und Outsourcing nach Standortvorteilen. Staaten und Staatenbünde setzen Steuer-, Zoll- und Arbeitsregeln; Nichtregierungsorganisationen (NGOs), Gewerkschaften und Konsumenten fordern Transparenz, Sozialstandards und Umweltschutz ein."
+    ],
+    "workedExample": "Auf der Vernetzungskarte verbindet der Hauptkorridor Ostasien (Shanghai, Singapur) über die Straße von Malakka und den Suezkanal mit europäischen Megahäfen wie Rotterdam sowie über den Pazifik mit Los Angeles – über diese Seerouten läuft der Großteil des interkontinentalen Containerverkehrs.",
+    "takeaway": "Containerisierung, digitale Echtzeitkommunikation, politische Marktöffnung und transnationale Konzerne treiben die globale Vernetzung über See- und Datenkorridore voran.",
+    "sourceIds": ["lehrplan", "wto", "bpb-globalisierung", "destatis-aussenhandel", "natural-earth"],
+    "figures": ["global-vernetzung-karte"],
+    "quiz": {
+      "question": "Welche logistische Innovation ab den 1960er-Jahren senkte die Seefrachtkosten so stark, dass weltweite Just-in-Time-Lieferketten rentabel wurden?",
+      "answer": "Die Standardisierung des Seetransports durch genormte ISO-Überseecontainer",
+      "wrong": [
+        "Die Wiedereinführung kleiner Holzsegelschiffe für den Stückgutverkehr",
+        "Das Verbot von Hochseehäfen zugunsten reiner Binnenschifffahrt"
+      ],
+      "explanation": "Der genormte ISO-Container ermöglicht den schnellen, mechanisierten Umschlag zwischen Schiff, Bahn und Lkw und schrumpfte Ladezeiten von Tagen auf Stunden."
+    },
+    "transferCheck": {
+      "question": "Ein deutsches Unternehmen verlagert seine Softwareprogrammierung an eine eigene Tochtergesellschaft in Indien, lässt die Kantine am Stammsitz aber durch einen lokalen Caterer betreiben. Wie grenzt man beides korrekt ab?",
+      "answer": "Softwareentwicklung in Indien ist konzerninternes Offshoring; der externe Kantinenbetrieb vor Ort ist Outsourcing",
+      "wrong": [
+        "Beides bezeichnet denselben Vorgang der vollständigen Betriebsschließung",
+        "Der Caterer betreibt Offshoring, während die indische Tochter ein lokales Insourcing darstellt"
+      ],
+      "explanation": "Offshoring meint die räumliche Verlagerung ins Ausland (intern oder extern), Outsourcing die Auslagerung an ein fremdes Unternehmen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Triebkräfte und Akteure der Globalisierung einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils der passenden Kategorie zu.",
+      "categories": ["Technik & Kommunikation", "Politik & Handelsregeln", "Akteure (TNK / NGO / Staat)"],
+      "entries": [
+        { "text": "Automatisierte Containerterminals verladen genormte 40-Fuß-Boxen zwischen Schiff und Bahn", "target": 0, "feedback": "Containerisierung und intermodale Logistik sind die physische Basis globaler Güterströme." },
+        { "text": "Unterseeische Glasfaserkabel übertragen Entwicklungspläne in Sekunden zwischen München und Bengaluru", "target": 0, "feedback": "Digitale Echtzeitkommunikation koordiniert räumlich getrennte Konzernabteilungen." },
+        { "text": "Die WTO schlichtet Zollstreitigkeiten und schützt vereinbarte multilaterale Handelsregeln", "target": 1, "feedback": "Internationale Handelsabkommen und Zollabbau setzen den politischen Rahmen." },
+        { "text": "Staatliche Sonderwirtschaftszonen gewähren ausländischen Werken Steuererleichterungen", "target": 1, "feedback": "Nationale Wirtschaftspolitik lenkt gezielt Investitionen in ausgewählte Küstenzonen." },
+        { "text": "Ein transnationaler Elektronikkonzern sucht weltweit Standorte mit niedrigen Lohn- und Umweltauflagen", "target": 2, "feedback": "TNK nutzen Standortgefälle zur Optimierung ihrer Wertschöpfungskette." },
+        { "text": "Eine internationale Umwelt-NGO deckt Flussverschmutzung durch Textilfabriken auf und startet Kampagnen", "target": 2, "feedback": "Zivilgesellschaftliche Akteure machen versteckte Kosten entlang von Lieferketten sichtbar." }
+      ],
+      "conclusion": "Erst das Zusammenspiel von Technik, Politik und unterschiedlichen Akteuren erklärt das Tempo globaler Vernetzung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere anhand zweier Triebkräfte (z. B. Transport und IKT oder Politik), warum Produkte heute in dutzenden Ländern gefertigt werden können.",
+        "hints": [
+          "Erkläre konkret, was sich durch Container und Glasfaser bei Kosten und Zeit verändert hat.",
+          "Verknüpfe dies mit dem politischen Abbau von Zöllen."
+        ],
+        "model": "Durch genormte Überseecontainer und große Frachtschiffe sanken die Transportkosten pro Einzelteil auf wenige Cent, sodass sich weite Seewege gegenüber Lohnunterschieden kaum verteuernd auswirken. Gleichzeitig erlauben Internet und digitale Planungssysteme, Entwürfe, Bestellungen und Lagerbestände in Echtzeit zwischen Entwicklungszentren in Europa und Fabriken in Asien abzustimmen. Abgebaute Zölle und Freihandelszonen verhindern, dass Grenzen diese Abläufe wieder abbremsen.",
+        "criteria": [
+          "Ich erläutere mindestens zwei Triebkräfte mit konkretem Mechanismus.",
+          "Ich zeige den Effekt auf Kosten, Geschwindigkeit und Koordinierbarkeit.",
+          "Ich erkläre die Folge der weltweiten Zerlegung von Produktionsschritten."
+        ]
+      },
+      "2": {
+        "prompt": "Warum sprechen Geographen nach Krisen wie Pandemien oder Blockaden von Seewegen (z. B. Suezkanal) zunehmend von ‚Nearshoring‘ und ‚Resilienz‘ statt reinem Offshoring?",
+        "hints": [
+          "Bedenke das Risiko von extrem langen Just-in-Time-Lieferketten mit nur einem Engpasshafen.",
+          "Erkläre, welchen räumlichen Kompromiss Nearshoring bietet."
+        ],
+        "model": "Extrem gestreckte Lieferketten senken zwar in ruhigen Zeiten die Stückkosten, legen bei Blockaden von Seekanälen, Hafenstaus oder geopolitischen Konflikten aber ganze Werke in Europa lahm. Um die Widerstandsfähigkeit (Resilienz) zu steigern, verlagern Unternehmen sensible Fertigungsschritte wieder in räumlich nähere Länder (Nearshoring, etwa nach Mittelosteuropa oder Mexiko) – höhere Löhne werden durch kürzere Transportwege, schnellere Reaktion und geringere politische Risiken aufgewogen.",
+        "criteria": [
+          "Ich benenne das Ausfallrisiko langer Just-in-Time-Ketten.",
+          "Ich definiere Nearshoring räumlich zutreffend.",
+          "Ich wäge niedrigere Stückkosten gegen Liefersicherheit (Resilienz) ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "lieferketten-und-nachhaltigkeit",
+    "lb": 2,
+    "title": "Lieferketten und Nachhaltigkeit: Beispiel Smartphone",
+    "period": "Geo11 LB 2 · Produktanalyse",
+    "intro": "Vom Kobaltbergbau über die Endmontage bis in die Schublade – an welchem Punkt einer globalen Lieferkette entstehen Nutzen, Umweltbelastung und soziale Konflikte?",
+    "paragraphs": [
+      "Am Beispiel eines Smartphones (oder einer Jeans) wird die internationale Arbeitsteilung konkret greifbar. Die Wertschöpfungskette gliedert sich in vier Hauptphasen: (1) Rohstoffgewinnung und -verarbeitung (etwa Lithium aus dem südamerikanischen Lithiumdreieck, Kobalt aus der DR Kongo, Seltene Erden und Aluminium aus China oder Australien); (2) Hochtechnologie-Komponenten wie Prozessoren aus Taiwan oder Displays aus Südkorea.",
+      "(3) Arbeitsintensive Endmontage durch Auftragsfertiger vor allem in Sonderwirtschaftszonen Ost- und Südostasiens; (4) Nutzung, Entsorgung und Recycling in den Absatzmärkten. Während Forschung, Design und Vermarktung den größten Teil des Verkaufspreises sichern, konzentrieren sich ökologische und soziale Belastungen stark an den Rohstoff- und Montagestandorten.",
+      "Zur Beurteilung nutzt man das Dreieck der Nachhaltigkeit aus Ökonomie, Ökologie und Sozialem: Eine Lieferkette ist nicht schon deshalb nachhaltig, weil das Endgerät günstig ist. Langlebigkeit, Reparierbarkeit, geprüfte Umwelt- und Sicherheitsstandards im Bergbau sowie wirksame Rücknahme- und Recyclingsysteme (Kreislaufwirtschaft) bestimmen die Gesamtbilanz – gesetzlich flankiert etwa durch Lieferkettensorgfaltspflichten."
+    ],
+    "workedExample": "In einer gängigen Modellannahme (die genauen Werte schwanken je nach Gerät und Ökobilanz-Studie) entfällt der überwiegende Teil der Treibhausgasemissionen – oft über 70 %, im Labor als Modellwert mit rund 60 kg CO₂e vor dem ersten Einschalten angesetzt – auf Rohstoffe, Fertigung und Montage. Verdoppelst du die Nutzungsdauer von 2 auf 4 Jahre, halbiert sich dieser Herstellungsanteil im Modell von 30 auf 15 kg CO₂e pro Jahr.",
+    "takeaway": "Globale Produktketten verteilen Gewinne und Belastungen höchst ungleich; erst längere Nutzung, faire Standards und Recycling verbessern alle drei Nachhaltigkeitsdimensionen.",
+    "sourceIds": ["lehrplan", "bmz-lieferketten", "bmz-agenda2030"],
+    "figures": ["lieferkette-smartphone"],
+    "lab": "lieferkette-bilanz",
+    "quiz": {
+      "question": "In welchem Abschnitt der Smartphone-Lieferkette fällt meist der größte Teil der Treibhausgasemissionen an?",
+      "answer": "Bei Rohstoffgewinnung, energieintensiver Bauteilfertigung und Endmontage vor der Auslieferung",
+      "wrong": [
+        "Allein beim Laden des Akkus zu Hause über zwei Jahre",
+        "Ausschließlich beim Versenden der Rechnung im Einzelhandel"
+      ],
+      "explanation": "Chipfabriken, Metallgewinnung und Raffination benötigen enorm viel Energie und Ressourcen – deshalb senkt eine längere Gerätenutzung die Bilanz am stärksten."
+    },
+    "transferCheck": {
+      "question": "Ein Hersteller bietet ein modulares Smartphone an, bei dem Akku und Bildschirm mit wenigen Schrauben getauscht werden können, obwohl es im Laden 120 € mehr kostet. Welche Wirkung hat das im Nachhaltigkeitsdreieck?",
+      "answer": "Ökologisch sinken Ressourcenbedarf und Elektroschrott durch längere Lebensdauer; sozial sinkt der Förderdruck auf kritische Rohstoffe",
+      "wrong": [
+        "Ökologisch steigen die Emissionen zwingend an, weil Schrauben schwerer sind als Klebstoff",
+        "Ökonomisch ist ein kürzerer Neukaufzyklus für Konsumenten immer günstiger"
+      ],
+      "explanation": "Langlebige und reparierbare Geräte verlangsamen den Rohstoffdurchsatz, sparen Elektroschrott und entlasten auf Dauer auch das Haushaltsbudget."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen einer globalen Lieferkette ordnen",
+      "instruction": "Bringe die sechs Phasen des Lebenswegs eines Smartphones in die sachlogische Abfolge.",
+      "categories": ["Lebenszyklus"],
+      "entries": [
+        { "text": "Entwicklung von Chip-Architektur, Software und Design in Innovationsclustern", "target": 0, "feedback": "Forschung und Design definieren Materialwahl, Reparierbarkeit und Wertschöpfungsanteil." },
+        { "text": "Abbau von Lithium, Kobalt, Kupfer und Seltenen Erden in spezialisierten Förderregionen", "target": 1, "feedback": "Ohne mineralische Rohstoffe existiert keine Elektronik-Hardware." },
+        { "text": "Fertigung hochkomplexer Halbleiter, Speicher und Displays in Reinraumfabriken", "target": 2, "feedback": "Bauteilproduzenten liefern präzise Vorprodukte mit hohem Strom- und Wasserbedarf." },
+        { "text": "Arbeitsintensive Endmontage, Qualitätsprüfung und Verpackung durch Auftragsfertiger", "target": 3, "feedback": "Hier arbeiten Hunderttausende unter hohem Zeitdruck an Fließbändern." },
+        { "text": "Weltweiter Luft- und Seetransport in regionale Verteilzentren und Handelshäuser", "target": 4, "feedback": "Container- und Luftfracht bringen die Geräte zeitnah zu den Absatzmärkten." },
+        { "text": "Mehrjährige Nutzung, Weitergabe, Sammlung und Rückgewinnung wertvoller Metalle", "target": 5, "feedback": "Erst schließende Recyclingkreisläufe gewinnen Gold, Kupfer oder Kobalt aus Altgeräten zurück." }
+      ],
+      "conclusion": "Jede Phase birgt eigene Zielkonflikte zwischen Kosten, sozialen Arbeitsbedingungen und ökologischer Tragfähigkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe am Beispiel Smartphone oder Jeans zwei konkrete Schritte der Lieferkette und zeige für beide mindestens eine soziale oder ökologische Herausforderung auf.",
+        "hints": [
+          "Wähle z. B. Rohstoffabbau / Baumwollanbau und Montage / Färberei.",
+          "Nenne jeweils Ort/Raumtyp und konkrete Auswirkung (Wasser, Arbeitssicherheit, Emissionen)."
+        ],
+        "model": "Beim Baumwollanbau bzw. Rohstoffabbau für ein Smartphone treten starke ökologische Eingriffe auf: Der Abbau von Lithium in südamerikanischen Salzseen oder Kobalt im Kongo belastet lokale Grundwasserspeicher und Böden, während im Kleinbergbau oft Kinderarbeit und fehlender Arbeitsschutz drohen. In der anschließenden Endmontage bzw. Färberei in asiatischen Fabriken prägen niedrige Löhne, lange Schichtzeiten und hohe Energie- oder Chemikalienemissionen die soziale und ökologische Bilanz.",
+        "criteria": [
+          "Ich stelle zwei konkrete Stufen der Produktkette korrekt dar.",
+          "Ich benenne räumliche Schwerpunkte der Produktion.",
+          "Ich verknüpfe jede Stufe mit einer sozialen oder ökologischen Belastung."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Reichweite eines deutschen oder europäischen Lieferkettengesetzes: Was kann es verbessern, und wo stößt es an Grenzen?",
+        "hints": [
+          "Überlege, welchen Einfluss große Einkäufer auf direkte Zulieferer (Arbeitsrechte, Umweltauflagen) haben.",
+          "Prüfe zugleich die Länge indirekter Unterketten und mögliche Ausweichreaktionen."
+        ],
+        "model": "Lieferkettengesetze verpflichten größere Unternehmen, Menschenrechts- und Umweltrisiken entlang ihrer Kette zu prüfen und Missstände bei Zulieferern abzustellen – das schafft Verbindlichkeit statt freiwilliger Werbesiegel und verbessert oft Arbeitssicherheit vor Ort. Grenzen bestehen jedoch bei tiefen, intransparenten Unterlieferanten (z. B. im Rohstoffhandel), bei fehlenden Kontrollmöglichkeiten im Ausland und bei der Gefahr, dass Firmen heikle Regionen einfach meiden statt dort Strukturen zu verbessern.",
+        "criteria": [
+          "Ich erläutere die Schutz- und Transparenzwirkung verbindlicher Sorgfaltspflichten.",
+          "Ich benenne reale Kontrollgrenzen bei mehrstufigen globalen Lieferketten.",
+          "Ich wäge Chancen und Risiken (z. B. Rückzug von Investoren) ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "globalisierung-differenziert-bewerten",
+    "lb": 2,
+    "title": "Globalisierung differenziert bewerten & regionaler Rückblick",
+    "period": "Geo11 LB 2 · Urteilsbildung & Bayern",
+    "intro": "Schafft Globalisierung vor allem Wohlstand oder eher neue Ungleichheit – und wie spürt ein mittelständischer Betrieb in Bayern diese Spannungsfelder täglich?",
+    "paragraphs": [
+      "Eine pauschale Einteilung in ‚Globalisierung ist gut‘ oder ‚Globalisierung ist schlecht‘ greift geographisch zu kurz. Befürworter verweisen auf den Rückgang extremer Einkommensarmut in Teilen Asiens, auf breitere Gütervielfalt, Technologietransfer und Wohlstandsgewinne in Exportländern wie Deutschland, deren Arbeitsmarkt und Wertschöpfung spürbar am Außenhandel hängen (vgl. verlinkte Daten des Statistischen Bundesamts).",
+      "Kritiker weisen dagegen auf wachsende innerstaatliche Ungleichheit, Druck auf Löhne in standardisierten Berufen, räumliche Abkopplung ganzer Regionen (fragmentierende Entwicklung) sowie auf ausgelagerte Umweltkosten und steigenden Ressourcenverbrauch hin. Selbst innerhalb derselben Region gibt es Gewinner und Verlierer.",
+      "Das zeigt der Blick in den Heimatraum: Ein bayerischer Mittelständler im Maschinenbau oder in der Automobilzulieferung (etwa in Schwaben, Oberbayern oder Franken) profitiert einerseits vom weltweiten Absatz seiner Spezialmaschinen. Andererseits steht er im Preiswettbewerb mit Anbietern aus Ostasien, leidet bei Störungen in Lieferketten für Chips oder Energiepreisschüben und muss sich im Wandel zu neuen Technologien behaupten."
+    ],
+    "workedExample": "Ein mittelständischer Werkzeugbauer in Mittelfranken exportiert 65 % seiner Präzisionsmaschinen weltweit und sichert so 180 gut bezahlte Facharbeitsplätze vor Ort. Fällt jedoch durch Zölle oder Seeblockaden ein Spezialbauteil aus Asien aus, stehen die Montagehallen trotz voller Auftragsbücher still.",
+    "takeaway": "Globalisierung erzeugt regional wie sozial Gewinne und Risiken zugleich – entscheidend sind faire Regeln, Diversifizierung und Qualifikation vor Ort.",
+    "sourceIds": ["lehrplan", "bpb-globalisierung", "destatis-aussenhandel", "bmz-agenda2030"],
+    "figures": ["globalisierung-chancen-risiken"],
+    "quiz": {
+      "question": "Was kennzeichnet eine geographisch differenzierte Sichtweise auf Globalisierungsprozesse?",
+      "answer": "Sie untersucht gezielt, welche Akteure, Räume und Bevölkerungsgruppen profitieren und wer Kosten oder Risiken trägt",
+      "wrong": [
+        "Sie lehnt jeden internationalen Handel grundsätzlich ab und fordert vollständige Autarkie",
+        "Sie misst Erfolg allein an steigenden Börsenkursen ohne Blick auf Löhne und Umwelt"
+      ],
+      "explanation": "Globalisierung wirkt räumlich und sozial ungleich; differenzierte Urteile trennen Maßstabsebenen, Gruppen und langfristige Nebenfolgen."
+    },
+    "transferCheck": {
+      "question": "Ein bayerisches Zulieferunternehmen bezieht Spezialmagnete bisher zu 95 % aus einem einzigen Land außerhalb der EU. Welche Strategie senkt das Risiko am wirksamsten?",
+      "answer": "Aufbau mehrerer Bezugsquellen in verschiedenen Regionen (Diversifizierung) und Stärkung des Rohstoffrecyclings",
+      "wrong": [
+        "Vollständige Abhängigkeit auf einen einzigen Großhändler im selben Land erhöhen",
+        "Alle Verträge ohne Ersatzlieferanten sofort beenden"
+      ],
+      "explanation": "Streuung von Lieferquellen und verstärktes Recycling (Kreislaufwirtschaft) reduzieren geopolitische Erpressbarkeit und Lieferausfälle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Auswirkungen der Globalisierung auf einen bayerischen Mittelständler einordnen",
+      "instruction": "Ordne die sechs Situationen aus dem Alltag eines mittelständischen Maschinenbauers als Chance oder Risiko/Herausforderung ein.",
+      "categories": ["Chance / Stärke durch Globalisierung", "Risiko / Herausforderung durch Globalisierung"],
+      "entries": [
+        { "text": "Spezialisierte Nischenprodukte finden weltweit kaufkräftige Abnehmer in Nordamerika und Asien", "target": 0, "feedback": "Internationale Märkte erlauben hohe Stückzahlen für hochspezialisierte Mittelständler." },
+        { "text": "Ausfall eines einzelnen Vorlieferanten in Übersee verzögert die Endabnahme beim Kunden", "target": 1, "feedback": "Einseitige Lieferketten machen selbst gut aufgestellte Betriebe verwundbar." },
+        { "text": "Zusammenarbeit mit Forschungspartnern und Tochterwerken erleichtert internationale Normung", "target": 0, "feedback": "Wissensaustausch und lokale Service-Standorte stärken die Kundennähe weltweit." },
+        { "text": "Staatlich subventionierte Konkurrenten bieten Standardmaschinen deutlich günstiger an", "target": 1, "feedback": "Preisdruck zwingt Betriebe in ständige Innovation oder Verlagerung einfacher Schritte." },
+        { "text": "Qualifizierte Fachkräfte aus dem In- und Ausland sichern dringend benötigtes Know-how vor Ort", "target": 0, "feedback": "Arbeitskräftemobilität und Ausbildung mindern den demographischen Fachkräfteengpass." },
+        { "text": "Neue Handelszölle und steigende Energiepreise schmälern die Gewinnmarge im Exportgeschäft", "target": 1, "feedback": "Geopolitische Spannungen verteuern grenzüberschreitende Absatzmärkte kurzfristig." }
+      ],
+      "conclusion": "Erfolgreiche Unternehmen verbinden regionale Fachkompetenz mit breiter Streuung von Absatz- und Beschaffungsmärkten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei typische Chancen und zwei Risiken, die ein mittelständisches Unternehmen in deiner Heimatregion durch die Globalisierung erlebt.",
+        "hints": [
+          "Denke bei Chancen an Exportmärkte und Zukauf spezialisierter Komponenten.",
+          "Berücksichtige bei Risiken Preisdruck, Fachkräfteengpässe und gestörte Lieferketten."
+        ],
+        "model": "Zu den Chancen zählen der Zugang zu weltweiten Absatzmärkten für hochwertige Spezialprodukte sowie der Einkauf spezialisierter Bauteile oder die Gewinnung internationaler Fachkräfte. Zu den Risiken gehören harter Preisdruck durch Konkurrenten mit niedrigeren Lohn- oder Energiekosten sowie Produktionsausfälle, wenn zentrale Vorprodukte wegen Krisen oder Zöllen nicht rechtzeitig eintreffen.",
+        "criteria": [
+          "Ich nenne zwei konkrete Chancen für einen regionalen Betrieb.",
+          "Ich benenne zwei nachvollziehbare Risiken.",
+          "Ich stelle beide Seiten sachlich auf Basis wirtschaftsgeographischer Mechanismen dar."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte das Urteil: „Globalisierung hat nur den Industriestaaten genutzt und den Schwellen- und Entwicklungsländern ausschließlich geschadet.“",
+        "hints": [
+          "Prüfe die Entwicklung großer Schwellenländer (z. B. Ostasien) gegenüber benachteiligten Räumen.",
+          "Berücksichtige dabei auch Verlierer innerhalb von Industriestaaten (z. B. alte Industrieregionen)."
+        ],
+        "model": "Dieses pauschale Urteil stimmt in beiden Richtungen nicht. Einerseits sind durch globale Arbeitsteilung und Exporte in einigen ehemaligen Entwicklungsländern – besonders in Ost- und Südostasien – hunderte Millionen Menschen aus extremer Armut aufgestiegen. Andererseits entstanden innerhalb von Industriestaaten auch Verliererregionen (z. B. Deindustrialisierung im US-Rust-Belt), während viele rohstoffabhängige oder abgekoppelte Regionen kaum profitieren. Gewinner und Verlierer verlaufen heute quer durch Staaten hindurch.",
+        "criteria": [
+          "Ich widerlege die Pauschalaussage anhand der differenzierten Entwicklung in Schwellenländern.",
+          "Ich benenne Verlierergruppen bzw. Strukturwandel auch in Industriestaaten.",
+          "Ich formuliere ein abgewogenes Raumurteil (Fragmentierung statt pauschaler Länderblöcke)."
+        ]
+      }
+    }
+  }
+]

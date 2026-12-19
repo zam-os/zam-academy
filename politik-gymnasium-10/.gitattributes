@@ -1,0 +1,3 @@
+# Keep fetched official sources byte-exact, including upstream spaces.
+tests/fixtures/curriculum-einstuendig.html -whitespace
+tests/fixtures/curriculum-zweistuendig.html -whitespace

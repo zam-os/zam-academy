@@ -284,8 +284,8 @@ test("the atlas omits untaught subjects instead of promising future packages", (
   );
   assert.equal(geography.total, 2);
   assert.equal(
-    geography.children.find((n) => n.school.id === "mittelschule").label,
-    "Geschichte/Politik/Geographie",
+    geography.children.find((n) => n.school.id === "mittelschule").pkg.app,
+    "geographie-mittelschule-10",
   );
   for (const gap of registry.kein_unterricht) {
     const subject = schoolSubject(trees, gap.grade, gap.fach);
@@ -373,7 +373,7 @@ test("second foreign languages are their own Gymnasium paths and leave the first
     const mark = row.children[grade - 3].children[0];
     assert.equal(mark.attrs.class, grade >= 6 && grade <= 9 ? "cell" : "na", `grade ${grade}`);
   }
-  for (const school of ["grundschule", "realschule", "mittelschule", "fosbos"]) {
+  for (const school of ["grundschule", "realschule", "mittelschule", "fos", "bos"]) {
     const { nodes } = matrix(registry, school);
     for (const fach of Object.keys(paths)) assert.equal(matrixRow(nodes, fach), undefined, `${fach} ${school}`);
     assert.ok(matrixRow(nodes, "englisch"), `englisch ${school}`);
@@ -445,6 +445,78 @@ test("Gymnasium geography omits grades 6, 8 and 9 and links grade 10 to its live
   assert.equal(grade10.pkg.app, "geographie-gymnasium-10");
 });
 
+test("FOS Politics and Society omits grade 11 and keeps grades 12 and 13", () => {
+  const trees = atlasTrees();
+  assert.ok(!schoolSubject(trees, 11, "pug")?.children.some((n) => n.school?.id === "fos"));
+  const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "pug");
+  assert.ok(
+    !world.children.some(
+      (n) => n.offerKey === "slot:fos:11:pug" || n.offerGroup?.includes("slot:fos:11:pug"),
+    ),
+  );
+  const { nodes } = matrix(registry, "fos");
+  const row = matrixRow(nodes, "pug");
+  const grade11 = row.children[11 - 3].children[0];
+  assert.equal(grade11.attrs.class, "na none");
+  assert.equal(grade11.attrs.href, "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1");
+  assert.ok(grade11.attrs["aria-label"].includes("kein Fach"));
+  for (const grade of [12, 13]) {
+    const cell = row.children[grade - 3].children[0];
+    assert.equal(cell.attrs.class, "cell");
+  }
+});
+
+test("FOS and BOS place History and Politics under the correct standalone and combined offers", () => {
+  const trees = atlasTrees();
+  const offer = (grade, subject, school) =>
+    schoolSubject(trees, grade, subject)?.children.find((node) => node.school?.id === school);
+  assert.equal(offer(11, "geschichte", "fos").pkg.app, "geschichte-fos-11");
+  assert.equal(offer(12, "geschichte", "fos"), undefined);
+  assert.equal(offer(12, "pug", "fos").combination, null);
+  assert.equal(offer(12, "pug", "fos").pkg.app, "politik-fos-12");
+  const fosHistory12 = matrixRow(matrix(registry, "fos").nodes, "geschichte").children[12 - 3].children[0];
+  assert.equal(fosHistory12.attrs.class, "na none");
+  assert.match(fosHistory12.attrs["aria-label"], /Politik und Gesellschaft/);
+  const world = trees.welt.children.flatMap((area) => area.children);
+  const history = world.find((subject) => subject.id === "geschichte");
+  assert.ok(!history.children.some((node) =>
+    node.offerKey === "slot:fos:12:geschichte" || node.offerGroup?.includes("slot:fos:12:geschichte")));
+
+  for (const [school, grade, group] of [["fos", 13, "gpug-fos"], ["bos", 12, "gpug-bos"], ["bos", 13, "gpug-bos"]]) {
+    const historyOffer = offer(grade, "geschichte", school);
+    const politicsOffer = offer(grade, "pug", school);
+    assert.equal(historyOffer.combination.id, group);
+    assert.equal(historyOffer.offerKey, politicsOffer.offerKey);
+    for (const subject of ["geschichte", "pug"]) {
+      assert.ok(world.find((node) => node.id === subject).children.some((node) =>
+        node.grade === grade && node.offerKey === historyOffer.offerKey));
+      const cell = matrixRow(matrix(registry, school).nodes, subject).children[grade - 3].children[0];
+      assert.match(cell.attrs["aria-label"], /Geschichte\/Politik und Gesellschaft/);
+    }
+  }
+  assert.equal(offer(12, "geschichte", "bos").pkg.app, "gpug-bos-12");
+});
+
+test("Geography is limited to Mittelschule, Realschule and Gymnasium and omitted at FOS and BOS", () => {
+  const subject = registry.faecher.find((f) => f.id === "geographie");
+  assert.deepEqual(subject.schools, ["mittelschule", "realschule", "gymnasium"]);
+  const trees = atlasTrees();
+  const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "geographie");
+  for (const [school, grades] of [["fos", [11, 12, 13]], ["bos", [12, 13]]]) {
+    assert.equal(matrixRow(matrix(registry, school).nodes, "geographie"), undefined);
+    for (const grade of grades) {
+      assert.ok(!schoolSubject(trees, grade, "geographie")?.children.some((n) => n.school?.id === school));
+      assert.ok(
+        !world.children.some(
+          (n) => n.offerKey === `slot:${school}:${grade}:geographie` || n.offerGroup?.includes(`slot:${school}:${grade}:geographie`),
+        ),
+      );
+    }
+  }
+  const grade11Gym = schoolSubject(trees, 11, "geographie").children.find((n) => n.school?.id === "gymnasium");
+  assert.equal(grade11Gym.pkg.app, "geographie-gymnasium-11");
+});
+
 test("GPG is reachable through all three paths in both lenses, including grades before the standalone subject starts", () => {
   const trees = atlasTrees();
   for (const grade of [5, 6, 7, 8, 9, 10]) {
@@ -492,7 +564,11 @@ test("GPG is reachable through all three paths in both lenses, including grades 
 });
 
 function withGpgPackage() {
-  const data = structuredClone(registry);
+  // Model the empty Grade 10 slot independently of the live Academy catalog.
+  const baseline = structuredClone(registry);
+  baseline.pakete = baseline.pakete.filter((p) =>
+    !(p.fach === "gpg" && p.grade === 10 && p.school === "mittelschule"),
+  );
   const p = {
     id: "gpg-mittelschule-10",
     app: "gpg-mittelschule-10",
@@ -506,13 +582,13 @@ function withGpgPackage() {
     gebiete: [],
     lang: ["de"],
   };
-  data.pakete.push(p);
-  return { data, p };
+  const data = { ...baseline, pakete: [...baseline.pakete, p] };
+  return { baseline, data, p };
 }
 
 test("one future GPG package replaces its shared placeholder and is counted once", () => {
-  const { data, p } = withGpgPackage();
-  const before = atlasTrees(),
+  const { baseline, data, p } = withGpgPackage();
+  const before = atlasTrees(baseline),
     after = atlasTrees(data);
   for (const path of ["geschichte", "pug", "geographie"]) {
     const node = schoolSubject(after, 10, path).children.find(
@@ -680,7 +756,7 @@ test("the coverage matrix exposes the same Informatics course in all three grade
 });
 
 test("the coverage matrix links all three paths to one future package and counts the offer once", () => {
-  const { data, p } = withGpgPackage(),
+  const { baseline, data, p } = withGpgPackage(),
     { nodes, visits } = matrix(data);
   const links = descendants(nodes.matrix).filter(
     (n) =>
@@ -700,14 +776,14 @@ test("the coverage matrix links all three paths to one future package and counts
   const caption = descendants(nodes.matrix)
     .find((n) => n.tag === "caption")
     .children.join("");
-  const before = descendants(matrix(registry).nodes.matrix)
+  const before = descendants(matrix(baseline).nodes.matrix)
     .find((n) => n.tag === "caption")
     .children.join("");
   const readyBefore = Number(before.match(/(\d+) von /)?.[1]);
   assert.ok(Number.isFinite(readyBefore));
   assert.ok(caption.includes(`${readyBefore + 1} von `));
   assert.equal(caption.replace(`${readyBefore + 1} von `, `${readyBefore} von `), before);
-  const planned = descendants(matrix(registry).nodes.matrix).filter((n) =>
+  const planned = descendants(matrix(baseline).nodes.matrix).filter((n) =>
     n.attrs["aria-label"]?.startsWith(
       "Geschichte/Politik/Geographie Klasse 10,",
     ),
@@ -919,7 +995,17 @@ test("package details place the opening link after the title and reset a previou
     assert.deepEqual(link.children, ["Paket öffnen →"]);
     if (node.pkg.grades?.length > 1) {
       const facts = descendants(panel).find((n) => n.attrs?.class === "facts");
-      assert.ok(descendants(facts).some((n) => n.tag === "dd" && n.children.includes("Klassen 6–8")));
+      // The atlas labels a multi-grade package with its own grade range.
+      const grades = node.pkg.grades;
+      const consecutive = grades.every((grade, index) => grade === grades[0] + index);
+      const label = `Klassen ${consecutive ? `${grades[0]}–${grades.at(-1)}` : grades.join(", ")}`;
+      // One literal case keeps the rule itself honest: this package has always
+      // shown this exact range.
+      if (node.pkg.app === "informatik-realschule-8") assert.equal(label, "Klassen 6–8");
+      assert.ok(
+        descendants(facts).some((n) => n.tag === "dd" && n.children.includes(label)),
+        `${node.pkg.app}: grade fact "${label}"`,
+      );
       assert.ok(descendants(panel).some((n) => n.tag === "p" && n.children.includes(node.pkg.desc)));
     }
     const facts = panel.children.find((c) => c.tag === "dl").children.flat(Infinity);

@@ -1,0 +1,795 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/deutsch/gueltig_ab_28_29",
+	"plan": "Deutsch 13, Berufsoberschule, ein Fachlehrplan für alle Ausbildungsrichtungen, gültig ab Schuljahr 2028/29",
+	"school_type": "bos",
+	"grade": 13,
+	"subject": "deutsch",
+	"checked": "2026-12-17",
+	"curriculum_sha256": "6277325eb4eec902afba6f1425710653c1b038b9a8b37c332d99c89edb04be5b",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Sprechen und Zuhören",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Lesen – mit Texten und weiteren Medien umgehen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Schreiben",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+			"hours": null
+		}
+	],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"position": 1,
+			"competence": "hören rhetorisch und inhaltlich anspruchsvollen mündlichen Beiträgen (z. B. Expertengespräche, Diskussionsrunden, Reden) aufmerksam zu, um auch unter Berücksichtigung nonverbaler und paraverbaler Signale Aussage, Intention sowie ggf. Argumentation zu erfassen und Wertschätzung auszudrücken. Sie geben mithilfe von strukturierten Mitschriften konstruktiv und differenziert Feedback.",
+			"lessons": [
+				"dbos13-anhoerung"
+			],
+			"status": "supported",
+			"evidence": "The hearing script separates claims, evidence and delivery. A partner reads it aloud and the group swaps roles to check the chair's feedback."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"position": 2,
+			"competence": "erfassen thematische Zusammenhänge, sprachliche Gestaltung und Aussageabsicht komplexer gesprochener literarischer und pragmatischer Texte sicher. Sie erläutern wesentliche, das Textverständnis vertiefende Aspekte und entwickeln eine eigene Position zum Gehörten.",
+			"lessons": [
+				"dbos13-vortrag"
+			],
+			"status": "supported",
+			"evidence": "Compare an original poem with an announcement about anonymity. A second reader supplies the voices for the listening exercise."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"position": 1,
+			"competence": "lesen bzw. tragen literarische und pragmatische Texte formgerecht und sinngestaltend vor und verdeutlichen damit Inhalt sowie Aussageabsicht, auch um Texte interpretatorisch zu erschließen. Sie reflektieren so im mündlichen Gestalten auch die ästhetische Dimension von Sprache.",
+			"lessons": [
+				"dbos13-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The performance notes contrast reading through a line break with pausing. The class performs and discusses both versions."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"position": 2,
+			"competence": "sprechen frei adressaten- sowie themengerecht (ggf. auch in Form einer Rede) und setzen einen differenzierten Fachwortschatz zielgerichtet ein.",
+			"lessons": [
+				"dbos13-referat"
+			],
+			"status": "supported",
+			"evidence": "Learners explain nonresponse to two audiences using cue cards. They deliver the explanation freely to a group."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"position": 3,
+			"competence": "referieren souverän und differenziert über komplexe Themen und Texte und unterstützen ihre Beiträge effektiv mit passenden Materialien und Medien.",
+			"lessons": [
+				"dbos13-referat"
+			],
+			"status": "supported",
+			"evidence": "A chart separates invitations, responses and missing observations. Learners present the graphic and check what listeners understood."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"position": 4,
+			"competence": "setzen im Vortrag sprachliche, nonverbale und paraverbale Mittel gezielt ein, um eine situationsangemessene Wirkung beim Publikum zu erzielen, z. B. Interesse wecken, Spannungsbogen herstellen, Emotionen hervorrufen, Komplexität reduzieren, Einprägsamkeit erhöhen, Akzente setzen.",
+			"lessons": [
+				"dbos13-referat"
+			],
+			"status": "supported",
+			"evidence": "The rehearsal script places a pause and a gesture at the change of denominator. An audience checks the effect."
+		},
+		{
+			"id": "1.3.1",
+			"lb": 1,
+			"section": "1.3",
+			"position": 1,
+			"competence": "handeln in der jeweiligen Gesprächssituation (z. B. Debatte, Diskussion, literarisches Gespräch) wertschätzend sowie verbal, paraverbal und nonverbal gewandt und reflektiert. Sie stellen Überlegungen und Standpunkte aspektreich, schlüssig sowie differenziert dar, indem sie ein breites Spektrum an kommunikativen Strategien anwenden.",
+			"lessons": [
+				"dbos13-moderation"
+			],
+			"status": "supported",
+			"evidence": "The council exercise separates personal argument from neutral facilitation. The group observes turn taking in a live debate."
+		},
+		{
+			"id": "1.3.2",
+			"lb": 1,
+			"section": "1.3",
+			"position": 2,
+			"competence": "planen und moderieren eigenständig Diskussionen bzw. Debatten auch zu anspruchsvollen Themen, agieren dabei situations-, partner- und sachgerecht und fassen Gesprächsergebnisse zusammen.",
+			"lessons": [
+				"dbos13-moderation"
+			],
+			"status": "supported",
+			"evidence": "A timed agenda and closing record distinguish proposals from decisions. Learners chair the discussion in class."
+		},
+		{
+			"id": "1.4.1",
+			"lb": 1,
+			"section": "1.4",
+			"position": 1,
+			"competence": "nutzen szenische Verfahren zur vertieften Interpretation literarischer Texte. Dabei wenden sie theatrale Techniken und Gestaltungsmittel bewusst an und reflektieren deren Wirkung auf das Publikum.",
+			"lessons": [
+				"dbos13-buehne"
+			],
+			"status": "supported",
+			"evidence": "A relationship diagram and stage directions turn the pen into a sign of authority. Performers and audience compare reactions in class."
+		},
+		{
+			"id": "1.4.2",
+			"lb": 1,
+			"section": "1.4",
+			"position": 2,
+			"competence": "setzen reflektiert unterschiedliche szenische Verfahren zur Deutung bzw. kreativen Aufbereitung von Themen ein.",
+			"lessons": [
+				"dbos13-buehne"
+			],
+			"status": "supported",
+			"evidence": "The scene is rewritten for a chorus and compared with a tableau. The group performs both interpretations."
+		},
+		{
+			"id": "2.1.1",
+			"lb": 2,
+			"section": "2.1",
+			"position": 1,
+			"competence": "wählen bei der Erschließung pragmatischer und literarischer Texte dem jeweiligen Leseziel und der Textdarbietung (analog oder digital) entsprechend selbständig passende Lesestrategien aus einem breiten Repertoire und nutzen diese souverän und reflektiert.",
+			"lessons": [
+				"dbos13-lesespuren"
+			],
+			"status": "implemented",
+			"evidence": "Compare a selective digital search with a close reading of an ambiguous word in context and check its immediate surroundings."
+		},
+		{
+			"id": "2.1.2",
+			"lb": 2,
+			"section": "2.1",
+			"position": 2,
+			"competence": "dokumentieren ihr Textverständnis zielgerichtet unter eigenständiger und kritischer Verwendung einer Vielzahl von wissenschaftlichen wie auch kreativen Formen, z. B. Exzerpte, Portfolios, Gliederungen, kreative Leseprodukte wie Filmbeitrag, Podcast.",
+			"lessons": [
+				"dbos13-lesespuren"
+			],
+			"status": "implemented",
+			"evidence": "The reading file pairs a located paraphrase with an audio plan and asks which aspects each form can document."
+		},
+		{
+			"id": "2.1.3",
+			"lb": 2,
+			"section": "2.1",
+			"position": 3,
+			"competence": "verfügen über ein breites Repertoire an auch umfangreichen Texten, Motiven sowie Themen und ermitteln auf dieser Basis beim Lesen diachrone und synchrone Zusammenhänge zwischen Texten und Themen.",
+			"lessons": [
+				"dbos13-aufbruch",
+				"dbos13-grenzen"
+			],
+			"status": "supported",
+			"evidence": "Compare two late eighteenth-century voices and follow the threshold motif through time. The wider reading portfolio is built in class."
+		},
+		{
+			"id": "2.1.4",
+			"lb": 2,
+			"section": "2.1",
+			"position": 4,
+			"competence": "reflektieren im Leseprozess eigene und fremde Verstehensentwürfe und Deutungshypothesen zu anspruchsvollen pragmatischen und literarischen Texten und setzen sich mit deren Mehrdeutigkeit auseinander.",
+			"lessons": [
+				"dbos13-lesespuren"
+			],
+			"status": "implemented",
+			"evidence": "The reader's marginal note competes with a historical reading of the adjective. The task tests both against the next action."
+		},
+		{
+			"id": "2.1.5",
+			"lb": 2,
+			"section": "2.1",
+			"position": 5,
+			"competence": "überwinden Verständnisprobleme u. a. durch das Heranziehen von Kontextwissen, z. B. zu geschichtlichen, gesellschaftlichen, ästhetischen bzw. poetologischen, gedanklichen oder biografischen Hintergründen.",
+			"lessons": [
+				"dbos13-lesespuren"
+			],
+			"status": "implemented",
+			"evidence": "A historical word gloss and a contrast from Gryphius resolve a misleading modern association."
+		},
+		{
+			"id": "2.2.1",
+			"lb": 2,
+			"section": "2.2",
+			"position": 1,
+			"competence": "erfahren Literatur als Möglichkeit der kritischen Auseinandersetzung mit anderen Zeiten, Gesellschaften, Kulturen oder Milieus und individuellen bzw. kulturellen Identitätsfindung, indem sie eigene Einstellungen, Verhaltensweisen sowie Wertvorstellungen reflektieren und sich mit Grundfragen menschlicher Existenz auseinandersetzen.",
+			"lessons": [
+				"dbos13-grenzen",
+				"dbos13-ganzschrift",
+				"dbos13-uebergabe"
+			],
+			"status": "supported",
+			"evidence": "A diary revision shifts responsibility for exclusion. The class checks the change of perspective against complete literary works. Learners retell a shift handover from a colleague’s perspective and use Kafka to reconsider a workplace judgement."
+		},
+		{
+			"id": "2.2.2",
+			"lb": 2,
+			"section": "2.2",
+			"position": 2,
+			"competence": "erkennen Literatur als Ausdruck der kreativen Schaffenskraft des Menschen mit eigenem ästhetischem Wert.",
+			"lessons": [
+				"dbos13-mondnacht"
+			],
+			"status": "implemented",
+			"evidence": "Changing the verb mood in a poetic appeal exposes how form creates an expectation rather than reporting a fact."
+		},
+		{
+			"id": "2.2.3",
+			"lb": 2,
+			"section": "2.2",
+			"position": 3,
+			"competence": "erschließen auf der Basis von bekannten Kategorien und Gestaltungsmitteln (v. a. Figurengestaltung, Figurenbeziehungen, Thema/Motiv, Gesprächsverhalten, Sprache, Erzähltechnik, dramaturgische Mittel, formale Gestaltungsmittel, Textgattung) epische, dramatische sowie lyrische Texte und nutzen ihre Ergebnisse für eine schlüssige Deutung. Sie beziehen ggf. historische, gesellschaftliche, poetologische bzw. ästhetische, philosophische oder biografische Hintergründe in ihre Untersuchungen ein und erkennen und vergleichen zentrale Themen sowie Motive.",
+			"lessons": [
+				"dbos13-mondnacht",
+				"dbos13-ganzschrift"
+			],
+			"status": "implemented",
+			"evidence": "A lyric comparison, a dramatic reversal and narrative access to Gregor's thoughts supply evidence for competing interpretations."
+		},
+		{
+			"id": "2.2.4",
+			"lb": 2,
+			"section": "2.2",
+			"position": 4,
+			"competence": "bewerten insbesondere die ästhetische Qualität von literarischen Texten auf der Grundlage inhaltlicher, formaler und sprachlicher Kriterien und überprüfen damit eigene sowie fremde Einschätzungen.",
+			"lessons": [
+				"dbos13-mondnacht"
+			],
+			"status": "implemented",
+			"evidence": "A response to a reader who prizes clarity weighs tension between formal closure and uncertain meaning."
+		},
+		{
+			"id": "2.2.5",
+			"lb": 2,
+			"section": "2.2",
+			"position": 5,
+			"competence": "erschließen und verstehen literarische Texte, indem sie zielgerichtet handlungs- und produktionsorientierte Verfahren nutzen (z. B. szenisches Interpretieren, Rollenspiel, Verfassen eigener literarischer Beiträge, mediale Bearbeitung, Gegentext) und ihr Ergebnis reflektieren.",
+			"lessons": [
+				"dbos13-grenzen",
+				"dbos13-uebergabe"
+			],
+			"status": "implemented",
+			"evidence": "A change of speaker in the doorway narrative identifies both what a countertext reveals and what it loses. Learners retell a shift handover from a colleague’s perspective and use Kafka to reconsider a workplace judgement."
+		},
+		{
+			"id": "2.2.6",
+			"lb": 2,
+			"section": "2.2",
+			"position": 6,
+			"competence": "begreifen anhand exemplarischer Texte aus unterschiedlichen Literaturepochen zentrale gesellschaftliche, geisteswissenschaftliche und ästhetische Entwicklungen vom 17. Jahrhundert bis heute (z. B. Wandel der Menschenbilder, Freiheit vs. Fremdbestimmung, Vernunft vs. Gefühl, Idealismus vs. Materialismus, Spannungsfeld Mensch und Natur, Individuum und Gesellschaft, technischer Fortschritt, Verhältnis der Kunst zur Wirklichkeit) und reflektieren deren Relevanz für ihre eigene Lebenswelt.",
+			"lessons": [
+				"dbos13-aufbruch",
+				"dbos13-mondnacht",
+				"dbos13-grenzen"
+			],
+			"status": "supported",
+			"evidence": "A sonnet, a parable, two hymns, a Romantic poem and modern threshold scenes trace agency over time. Class reading extends the comparison."
+		},
+		{
+			"id": "2.2.7",
+			"lb": 2,
+			"section": "2.2",
+			"position": 7,
+			"competence": "erweitern ihr Verständnis von Literatur durch die Auseinandersetzung mit einer dramatischen und mindestens einer weiteren Ganzschrift aus unterschiedlichen Literaturepochen bis zur Gegenwart, die auch poetologische bzw. ästhetische oder philosophische Fragestellungen thematisieren.",
+			"lessons": [
+				"dbos13-ganzschrift"
+			],
+			"status": "supported",
+			"evidence": "The reading log connects Lessing’s drama with Kafka’s novella through recognition and judgement. Both complete texts are read outside the app."
+		},
+		{
+			"id": "2.3.1",
+			"lb": 2,
+			"section": "2.3",
+			"position": 1,
+			"competence": "werten komplexe und gedanklich anspruchsvolle lineare, nichtlineare und multiple pragmatische Texte unter Berücksichtigung des Aussagewerts der Quellen zielgerichtet und differenziert aus und machen die Ergebnisse der Lektüre für den eigenen Erkenntnisprozess sowie für die Produktion eigener Texte nutzbar.",
+			"lessons": [
+				"dbos13-daten"
+			],
+			"status": "implemented",
+			"evidence": "A bar chart, a methods note and an advertising claim are weighed against one another before writing an information box."
+		},
+		{
+			"id": "2.3.2",
+			"lb": 2,
+			"section": "2.3",
+			"position": 2,
+			"competence": "analysieren pragmatische Texte im Hinblick auf Intention, Kernaussagen, Adressatenbezug und Gedankenstruktur und setzen sich kritisch mit darin zum Ausdruck gebrachten Weltsichten und deren argumentativer sowie sprachlicher Vermittlung auseinander, z. B. Bildlichkeit, Wortwahl, Narrative.",
+			"lessons": [
+				"dbos13-kommentar"
+			],
+			"status": "implemented",
+			"evidence": "The council commentary assigns roles through personification. Learners recover its hidden premise and challenge the implied choice."
+		},
+		{
+			"id": "2.3.3",
+			"lb": 2,
+			"section": "2.3",
+			"position": 3,
+			"competence": "reflektieren fundiert die sprachliche, inhaltliche bzw. gedankliche Gestaltung von pragmatischen Texten unter Berücksichtigung von Textsorte, medialer Form, Kontext bzw. Verfasserintention. Sie vergleichen kriteriengeleitet themengleiche Texte, setzen sich mit zentralen Aspekten kritisch auseinander und entwickeln so einen eigenen Standpunkt auf der Grundlage reflektierter Werthaltungen.",
+			"lessons": [
+				"dbos13-kommentar"
+			],
+			"status": "implemented",
+			"evidence": "Compare how a report and a commentary treat the delay. A reply weighs access against protection from noise."
+		},
+		{
+			"id": "2.4.1",
+			"lb": 2,
+			"section": "2.4",
+			"position": 1,
+			"competence": "nutzen moderne Medien sowie digitale Hilfsmittel (z. B. KI-Anwendungen) reflektiert, effizient und verantwortungsbewusst zum Informationsgewinn bei komplexen Themen oder Problemstellungen und greifen zielgerichtet auf Angebote von Hochschulen und anderen Institutionen zurück. Sie bewerten unter Berücksichtigung der Grenzen des gewählten Mediums bzw. Hilfsmittels verständig und problembewusst die Qualität der gewonnenen Informationen und bibliografieren die Quellen korrekt bzw. dokumentieren ihre Hilfsmittel transparent.",
+			"lessons": [
+				"dbos13-recherche"
+			],
+			"status": "supported",
+			"evidence": "A simulated false citation is checked against an extract. Learners locate and verify an actual study in a university catalogue outside the app."
+		},
+		{
+			"id": "2.4.2",
+			"lb": 2,
+			"section": "2.4",
+			"position": 2,
+			"competence": "analysieren Einfluss und Auswirkungen moderner Medien auf den Menschen und sein Weltverständnis, z. B. Data Bias, Einfluss einer zunehmenden KI-Nutzung auf Sprache und ästhetische Vorstellungen, Kreativität, Menschenbild.",
+			"lessons": [
+				"dbos13-daten"
+			],
+			"status": "implemented",
+			"evidence": "The corpus exercise distinguishes submissions from preferences and proposes a test for a possible feedback loop in writing tools."
+		},
+		{
+			"id": "2.4.3",
+			"lb": 2,
+			"section": "2.4",
+			"position": 3,
+			"competence": "gestalten adressatengerechte und zweckbestimmte Medienprodukte (z. B. Plakat, Multimedia-Präsentation, Filmdokumentation, Audio- oder Video-Podcast) zur überzeugenden und kreativen Vermittlung bzw. Umsetzung eigener Positionen, Interpretationen oder Ideen. Dabei setzen sie medienspezifische Gestaltungsmittel zielführend ein und reflektieren deren Wirkung auch unter ästhetischen Gesichtspunkten.",
+			"lessons": [
+				"dbos13-montage"
+			],
+			"status": "supported",
+			"evidence": "The storyboard exercise specifies audience, shot order, colour and closing text. Production and audience testing happen in class."
+		},
+		{
+			"id": "2.4.4",
+			"lb": 2,
+			"section": "2.4",
+			"position": 4,
+			"competence": "untersuchen Medienbeiträge (z. B. Filmszenen, gefilmte Theaterinszenierungen) im Hinblick auf medienspezifische Gestaltungsmittel und dahinterstehende Wirkungsabsichten. Dabei erkennen sie den ästhetischen Eigenwert von Texten unterschiedlicher medialer Form.",
+			"lessons": [
+				"dbos13-montage"
+			],
+			"status": "implemented",
+			"evidence": "Three illustrated shots and an offscreen sound invite an inference. Reordering the shots tests how editing creates suspicion."
+		},
+		{
+			"id": "3.1.1",
+			"lb": 3,
+			"section": "3.1",
+			"position": 1,
+			"competence": "nutzen selbst angefertigte Exzerpte und Mitschriften effektiv als Mittel der Durchdringung von komplexen Gedankengängen bei anspruchsvollen Texten oder Themen sowie als Grundlage zur eigenen Hypothesenbildung.",
+			"lessons": [
+				"dbos13-exzerpt"
+			],
+			"status": "implemented",
+			"evidence": "An excerpt and meeting notes suggest rival explanations for pedestrian counts and a comparison that could disprove one."
+		},
+		{
+			"id": "3.1.2",
+			"lb": 3,
+			"section": "3.1",
+			"position": 2,
+			"competence": "nutzen das eigenständige Schreiben gezielt, um komplexe Gedanken und Ideen zu entwickeln sowie ggf. auch kreativ auszudrücken, und reflektieren die Wechselwirkung zwischen Sprache, Ausdruck und persönlicher Entfaltung.",
+			"lessons": [
+				"dbos13-grenzen",
+				"dbos13-stimme",
+				"dbos13-uebergabe"
+			],
+			"status": "implemented",
+			"evidence": "A countertext and a rhythmic rewrite show how a change in expression can alter an emerging thought. Learners retell a shift handover from a colleague’s perspective and use Kafka to reconsider a workplace judgement."
+		},
+		{
+			"id": "3.1.3",
+			"lb": 3,
+			"section": "3.1",
+			"position": 3,
+			"competence": "nutzen das Schreiben zur Reflexion persönlicher Erfahrungen, Gefühle und Einstellungen, auch in der Auseinandersetzung mit fremden Gedanken, um ihre Haltungen, Werte und Wahrnehmungen einzuordnen und kritisch zu hinterfragen.",
+			"lessons": [
+				"dbos13-grenzen",
+				"dbos13-uebergabe"
+			],
+			"status": "implemented",
+			"evidence": "The diary task uses a fictional role to re-examine a first judgement about silence and responsibility. Learners retell a shift handover from a colleague’s perspective and use Kafka to reconsider a workplace judgement."
+		},
+		{
+			"id": "3.1.4",
+			"lb": 3,
+			"section": "3.1",
+			"position": 4,
+			"competence": "nutzen kooperative und kollaborative Formen des Schreibens zielführend und selbstorganisiert als Mittel zur Entwicklung von komplexen Gedankengängen bzw. Konzepten.",
+			"lessons": [
+				"dbos13-konferenz"
+			],
+			"status": "supported",
+			"evidence": "The writing conference assigns roles, criteria and a version log. Learners co-edit and rotate responsibilities in class."
+		},
+		{
+			"id": "3.1.5",
+			"lb": 3,
+			"section": "3.1",
+			"position": 5,
+			"competence": "nutzen geeignete KI-Anwendungen zielführend und selbstbestimmt als Hilfsmittel zur Erfassung komplexer Gedankengänge sowie Weiterentwicklung eigener Ideen und Schreibfähigkeiten. Dabei richten sie die jeweilige Anwendung effektiv auf eigene Bedürfnisse bzw. Anliegen aus und treten konstruktiv sowie kritisch mit dieser in Interaktion.",
+			"lessons": [
+				"dbos13-stimme"
+			],
+			"status": "supported",
+			"evidence": "A simulated style consultation narrows the request and questions the proposed revision. Actual tool use takes place in class."
+		},
+		{
+			"id": "3.2.1",
+			"lb": 3,
+			"section": "3.2",
+			"position": 1,
+			"competence": "entwickeln im Rahmen anspruchsvoller Schreibaufträge eine aufgabenadäquate und adressatengerechte eigene Zielsetzung ihrer Texte mit einer sinnvoll gewählten Schwerpunktsetzung, u. a. eigene Position, Deutungshypothese, Untersuchungsfrage.",
+			"lessons": [
+				"dbos13-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "The school conference brief defines a decision, readers and a constraint that shape the writer's objective."
+		},
+		{
+			"id": "3.2.2",
+			"lb": 3,
+			"section": "3.2",
+			"position": 2,
+			"competence": "nutzen selbstbestimmt und reflektiert unterschiedliche Methoden (z. B. Mindmap, Cluster) und Hilfsmittel (z. B. digitale Pinnwände, KI-Anwendungen) zur Stoffsammlung und Stoffordnung. Dabei werten sie eine große Bandbreite an unterschiedlichen Materialien insbesondere wissenschaftlicher Art (auch in nichtlinearer und ggf. multipler Form) im Hinblick auf die Verwendbarkeit in der eigenen Textproduktion kritisch aus.",
+			"lessons": [
+				"dbos13-daten",
+				"dbos13-exzerpt"
+			],
+			"status": "supported",
+			"evidence": "A source matrix contrasts sampling, purpose and relevance. Learners extend it to actual scientific materials in a library."
+		},
+		{
+			"id": "3.2.3",
+			"lb": 3,
+			"section": "3.2",
+			"position": 3,
+			"competence": "wählen routiniert aus einem breiten Repertoire an Schreibstrategien das zum Schreibauftrag und zur eigenen Arbeitsweise passende Vorgehen (z. B. assoziatives Schreiben, geplantes Schreiben, kollaboratives Schreiben, KI-gestütztes Schreiben) aus und reflektieren dieses eigenständig oder im Team.",
+			"lessons": [
+				"dbos13-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "The task switches from planned comparison to associative writing and explains the choice for a new audience."
+		},
+		{
+			"id": "3.2.4",
+			"lb": 3,
+			"section": "3.2",
+			"position": 4,
+			"competence": "strukturieren ihre Texte selbständig und sicher, um eine schlüssige und differenzierte Umsetzung der eigenen Zielsetzung zu erreichen, und dokumentieren dies durch ein geeignetes Gliederungssystem. Dabei problematisieren sie unterschiedliche Möglichkeiten der thematischen Entfaltung komplexer Sachverhalte und entscheiden sich reflektiert für ein Vorgehen.",
+			"lessons": [
+				"dbos13-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare ordering by proposal with ordering by criterion and develop a numbered hierarchy for a recommendation."
+		},
+		{
+			"id": "3.2.5",
+			"lb": 3,
+			"section": "3.2",
+			"position": 5,
+			"competence": "setzen bewusst und reflektiert eine Vielfalt an sprachlichen Strategien ein, um die Zielsetzung des eigenen Textes adressatengerecht zu unterstützen. Dabei entwickeln sie auch im kreativen Umgang mit Sprache ihren eigenen Stil weiter, indem sie sich zielgerichtet an Vorbildern orientieren oder bewusst davon abweichen. Sie verstehen den eigenen Text als sich entwickelndes schöpferisches Produkt von individuellem sprachlich-ästhetischem Wert, auch in Abgrenzung zu KI-basierten Lösungen.",
+			"lessons": [
+				"dbos13-essay",
+				"dbos13-stimme"
+			],
+			"status": "implemented",
+			"evidence": "The model essay returns to an opening image. A separate rewrite borrows a rhythm and deliberately breaks it to retain a personal voice."
+		},
+		{
+			"id": "3.2.6",
+			"lb": 3,
+			"section": "3.2",
+			"position": 6,
+			"competence": "arbeiten methodisch korrekt, indem sie fremde Aussagen belegen und unterschiedliche Formen des Zitierens souverän und abwechslungsreich im eigenen Text integrieren sowie Quellen und ggf. andere Hilfsmittel (z. B. KI-Anwendungen) gemäß wissenschaftlichen Standards angeben.",
+			"lessons": [
+				"dbos13-recherche"
+			],
+			"status": "implemented",
+			"evidence": "The fictional report supports a direct quotation, indirect speech, a bibliography entry and a separate tool-use record."
+		},
+		{
+			"id": "3.2.7",
+			"lb": 3,
+			"section": "3.2",
+			"position": 7,
+			"competence": "geben auf der Basis einer sicheren kriteriengeleiteten Beurteilung von Texten konstruktives Feedback.",
+			"lessons": [
+				"dbos13-konferenz"
+			],
+			"status": "implemented",
+			"evidence": "Writers identify a strength, pinpoint an unsupported generalisation and propose a change tied to evidence."
+		},
+		{
+			"id": "3.2.8",
+			"lb": 3,
+			"section": "3.2",
+			"position": 8,
+			"competence": "holen zu ihren Texten auch selbständig unterschiedliche Formen des gezielten Feedbacks (Lehrkraft, Peergroup, KI-Anwendungen) ein, erfassen dieses korrekt und leiten daraus differenzierte Überarbeitungsziele ab.",
+			"lessons": [
+				"dbos13-konferenz"
+			],
+			"status": "supported",
+			"evidence": "Peer, teacher and simulated tool comments are prioritised. Learners request additional targeted feedback on their own work in class."
+		},
+		{
+			"id": "3.2.9",
+			"lb": 3,
+			"section": "3.2",
+			"position": 9,
+			"competence": "überarbeiten eigenständig eigene und fremde, auch KI-generierte Texte, ggf. unter Berücksichtigung von Feedback.",
+			"lessons": [
+				"dbos13-konferenz"
+			],
+			"status": "implemented",
+			"evidence": "The revision limits a claim to the surveyed group, removes a non sequitur and checks a suggested synonym against the writing goal."
+		},
+		{
+			"id": "3.2.10",
+			"lb": 3,
+			"section": "3.2",
+			"position": 10,
+			"competence": "sind sich individueller Stärken und Schwächen bewusst und wählen zielgerichtet dazu passende Strategien zur Weiterentwicklung ihrer Schreibkompetenz.",
+			"lessons": [
+				"dbos13-konferenz",
+				"dbos13-korrektur"
+			],
+			"status": "supported",
+			"evidence": "A personal training plan separates claim scope, spelling and punctuation. Follow-up drafts and a delayed retest take place outside the app."
+		},
+		{
+			"id": "3.3.1",
+			"lb": 3,
+			"section": "3.3",
+			"position": 1,
+			"competence": "verfassen auf der Grundlage einer kritischen Auseinandersetzung mit (auch nichtlinearen oder ggf. multiplen) Materialien argumentative meinungsbildende und essayistisch-diskursive Texte zu anspruchsvollen gesellschaftlichen, kulturellen und philosophischen Fragestellungen in unterschiedlichen Formen, u. a. Essay. Dabei entwickeln sie unter Berücksichtigung unterschiedlicher Perspektiven einen differenzierten eigenen Standpunkt, stellen ihre Gedankengänge kohärent dar und nutzen sprachliche Strategien zielführend.",
+			"lessons": [
+				"dbos13-essay"
+			],
+			"status": "implemented",
+			"evidence": "A short essay on fairness combines an opening scene, survey interpretation, an objection and a return to the opening image."
+		},
+		{
+			"id": "3.3.2",
+			"lb": 3,
+			"section": "3.3",
+			"position": 2,
+			"competence": "informieren zum Schreibauftrag passend auf der Basis einer kritischen Auswertung anspruchsvoller (auch nichtlinearer oder ggf. multipler) Materialien über fachspezifische, philosophische, politische, gesellschaftliche und soziale Sachverhalte und stellen auch komplexe Problemstellungen präzise, adressatengerecht und nachvollziehbar dar.",
+			"lessons": [
+				"dbos13-daten"
+			],
+			"status": "implemented",
+			"evidence": "A youth jury receives a concise explanation of selection bias that distinguishes observations, possible effects and a proposed control."
+		},
+		{
+			"id": "3.3.3",
+			"lb": 3,
+			"section": "3.3",
+			"position": 3,
+			"competence": "informieren prägnant und mit zum Schreibauftrag passender Schwerpunktsetzung über Thema, Kernaussagen, Aufbau und Intention anspruchsvoller pragmatischer Texte zu gesellschaftlichen, sozialen, politischen, kulturellen oder philosophischen Themen.",
+			"lessons": [
+				"dbos13-kommentar"
+			],
+			"status": "implemented",
+			"evidence": "A three-sentence briefing condenses the subject, argumentative progression and aim of the council commentary."
+		},
+		{
+			"id": "3.3.4",
+			"lb": 3,
+			"section": "3.3",
+			"position": 4,
+			"competence": "analysieren anspruchsvolle pragmatische Texte im Hinblick auf den Zusammenhang zwischen Intention, Gedankenführung sowie wahrnehmungsprägenden und meinungsbildenden Wirkungsmechanismen von Sprache (z. B. Bildlichkeit, Narrative), um sich zu positionieren.",
+			"lessons": [
+				"dbos13-kommentar"
+			],
+			"status": "implemented",
+			"evidence": "A letter to the editor relates the image of a freezing future to the demand for a vote and develops a reply."
+		},
+		{
+			"id": "3.3.5",
+			"lb": 3,
+			"section": "3.3",
+			"position": 5,
+			"competence": "interpretieren – unter Einbezug von literarischem Vorwissen und falls gegeben Zusatzmaterialien (z. B. zu Entstehungskontext oder thematischen Hintergründen) – anspruchsvolle epische, dramatische und lyrische Texte, indem sie eigenständige Deutungshypothesen mit stimmiger Schwerpunktsetzung entwickeln und diese mit Bewusstsein für die Mehrdeutigkeit literarischer Texte argumentativ schlüssig darlegen.",
+			"lessons": [
+				"dbos13-mondnacht",
+				"dbos13-ganzschrift",
+				"dbos13-deutung"
+			],
+			"status": "implemented",
+			"evidence": "The interpretation workshop weighs trust against control across three genres and tests rival readings using a contextual note."
+		},
+		{
+			"id": "3.3.6",
+			"lb": 3,
+			"section": "3.3",
+			"position": 6,
+			"competence": "informieren als Grundlage für die Nachvollziehbarkeit der eigenen Interpretation angemessen abstrahiert und mit passender Schwerpunktsetzung über Inhalt, Struktur, thematische Aspekte und gattungsspezifische Gestaltungsmerkmale anspruchsvoller epischer, dramatischer sowie lyrischer Texte.",
+			"lessons": [
+				"dbos13-mondnacht",
+				"dbos13-ganzschrift",
+				"dbos13-deutung"
+			],
+			"status": "implemented",
+			"evidence": "Brief orientations distinguish a narrative turn, dramatic silence and a delayed poetic reversal before proceeding to interpretation."
+		},
+		{
+			"id": "3.3.7",
+			"lb": 3,
+			"section": "3.3",
+			"position": 7,
+			"competence": "analysieren in epischen, dramatischen sowie lyrischen Texten mit zur eigenen Interpretation passender Schwerpunktsetzung die Gestaltung von Figuren und ihre Beziehungen, thematische bzw. motivische Aspekte sowie epochen- und sozialgeschichtliche Zusammenhänge und berücksichtigen dabei sprachlich-stilistische, formale, erzähltechnische, kommunikationstheoretische sowie dramaturgische Aspekte, um zu einer differenzierten und tiefgreifenden Gesamtdeutung zu gelangen.",
+			"lessons": [
+				"dbos13-mondnacht",
+				"dbos13-ganzschrift",
+				"dbos13-deutung"
+			],
+			"status": "implemented",
+			"evidence": "A comparative anthology text connects narrative viewpoint, stage action and line breaks with the authority to grant access."
+		},
+		{
+			"id": "4.1.1",
+			"lb": 4,
+			"section": "4.1",
+			"position": 1,
+			"competence": "untersuchen und reflektieren ausgewählte Entwicklungen der deutschen Sprache. Sie nutzen die Kenntnis sprachphilosophischer Positionen zur differenzierten Auseinandersetzung mit sprachkritischen Fragestellungen, z. B. Möglichkeiten und Grenzen der kognitiven Funktion von Sprache.",
+			"lessons": [
+				"dbos13-denken"
+			],
+			"status": "implemented",
+			"evidence": "The changing meaning of friendship is examined through Humboldt and Wittgenstein and tested against a critical use of the same word."
+		},
+		{
+			"id": "4.1.2",
+			"lb": 4,
+			"section": "4.1",
+			"position": 2,
+			"competence": "analysieren die sprachliche Gestaltung anspruchsvoller digitaler, schriftlich-analoger und mündlicher Beiträge (z. B. Reden, Essays, Debatten, Podcasts) mit z. B. gesellschaftlich-politischer, philosophischer, ästhetisch-kultureller Stoßrichtung.",
+			"lessons": [
+				"dbos13-denken"
+			],
+			"status": "implemented",
+			"evidence": "Compare the imperative in a digital prompt, the address in a speech and the repeated verb in an essay."
+		},
+		{
+			"id": "4.1.3",
+			"lb": 4,
+			"section": "4.1",
+			"position": 3,
+			"competence": "analysieren, auch mithilfe eines reflektierten Einsatzes von Kommunikationsmodellen, eigenes und fremdes Gesprächsverhalten (z. B. in Film- bzw. Dramendialogen) im Hinblick auf Kommunikationsstrategien und ‑probleme. Sie berücksichtigen dabei auch die Situations- und Zeitgebundenheit der Gespräche.",
+			"lessons": [
+				"dbos13-dialog"
+			],
+			"status": "supported",
+			"evidence": "A workplace exchange tests indirect requests and peer pressure against the communication square. The group checks its own exchanges in class."
+		},
+		{
+			"id": "4.2.1",
+			"lb": 4,
+			"section": "4.2",
+			"position": 1,
+			"competence": "analysieren gedanklich anspruchsvolle Texte im Hinblick auf Textprozeduren bzw. Textkohärenz, um das Verständnis für die Funktion von Texten zu vertiefen und ihre Erkenntnisse bei der Textproduktion souverän anzuwenden.",
+			"lessons": [
+				"dbos13-kohaerenz"
+			],
+			"status": "implemented",
+			"evidence": "The archive report distinguishes concession, sequence and inference and rebuilds the argument for a council audience."
+		},
+		{
+			"id": "4.2.2",
+			"lb": 4,
+			"section": "4.2",
+			"position": 2,
+			"competence": "erfassen komplexe sprachliche Strukturen und Bedeutungen auf der Basis eines gesicherten Grammatikwissens und der Kenntnis semantischer Kategorien, um ein vertieftes Textverständnis zu erlangen sowie die eigene Textproduktion bewusst zu gestalten.",
+			"lessons": [
+				"dbos13-kohaerenz",
+				"dbos13-wortwahl"
+			],
+			"status": "implemented",
+			"evidence": "An ambiguous pronoun, a concessive clause and near synonyms illustrate the relation between syntax, meaning and register."
+		},
+		{
+			"id": "4.2.3",
+			"lb": 4,
+			"section": "4.2",
+			"position": 3,
+			"competence": "erweitern selbständig ihren aktiven und passiven Wortschatz und gelangen zu einem differenzierten Ausdrucksvermögen auch in Bezug auf Fachwortschatz bzw. wissenschaftliche Terminologie.",
+			"lessons": [
+				"dbos13-wortwahl"
+			],
+			"status": "supported",
+			"evidence": "A terminology card moves from definition to active use. Learners extend the glossary with their own literary and academic reading."
+		},
+		{
+			"id": "4.3.1",
+			"lb": 4,
+			"section": "4.3",
+			"position": 1,
+			"competence": "kennen den Wert orthografisch und grammatikalisch korrekten und stilistisch angemessenen Schreibens für die Vermittlung von Inhalten.",
+			"lessons": [
+				"dbos13-korrektur"
+			],
+			"status": "implemented",
+			"evidence": "The project report shows how marking both boundaries of a relative clause makes a nested statement easier to follow."
+		},
+		{
+			"id": "4.3.2",
+			"lb": 4,
+			"section": "4.3",
+			"position": 2,
+			"competence": "wenden ihr grammatikalisches und orthografisches Regelwissen sowie Rechtschreibstrategien bzw. Methoden der Fehleranalyse sicher und systematisch für die korrekte Gestaltung von Texten an.",
+			"lessons": [
+				"dbos13-korrektur"
+			],
+			"status": "implemented",
+			"evidence": "A substitution test and a clause analysis reveal the error left behind by a simulated correction."
+		},
+		{
+			"id": "4.3.3",
+			"lb": 4,
+			"section": "4.3",
+			"position": 3,
+			"competence": "verfassen ihre Texte stilistisch angemessen und reflektieren dabei die eigene Wortwahl und syntaktische Strukturen.",
+			"lessons": [
+				"dbos13-kohaerenz",
+				"dbos13-wortwahl"
+			],
+			"status": "implemented",
+			"evidence": "Two audience-specific revisions of the same research result explain the choice of vocabulary and sentence length."
+		},
+		{
+			"id": "4.3.4",
+			"lb": 4,
+			"section": "4.3",
+			"position": 4,
+			"competence": "nutzen gezielt auch KI-gestützte Anwendungen, um an individuellen Fehlerschwerpunkten zu arbeiten.",
+			"lessons": [
+				"dbos13-korrektur"
+			],
+			"status": "supported",
+			"evidence": "A constrained tutoring prompt and a control pair prepare a later check with a school-approved tool and the official spelling rules."
+		}
+	],
+	"optional_lessons": [],
+	"neighbours": [
+		{
+			"grade": 12,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/deutsch/gueltig_ab_27_28",
+			"sha256": "7ccc56e75a4ccffdc525329064dad1a8dc527936d06a126ba15d90a13144ca08",
+			"note": "Grade 12 introduces literary analysis, argument and revision. Grade 13 compares periods and evaluates competing interpretations."
+		}
+	]
+}

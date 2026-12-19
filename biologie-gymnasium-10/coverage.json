@@ -1,0 +1,351 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie",
+  "checked": "2026-12-05",
+  "curriculum_sha256": "652981d3bb678285257eb20cf2cacc3f3cd42545b86fa5b946637087f1cea3f4",
+  "school_type": "gymnasium",
+  "grade": 10,
+  "subject": "biologie",
+  "scope": "One Fachlehrplan applies to all Ausbildungsrichtungen in Grade 10. Lernbereich 1 accompanies the complete year and has no separate hours.",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "hours": null
+    },
+    {
+      "lb": 2,
+      "title": "Ökosystem Mensch",
+      "hours": 16
+    },
+    {
+      "lb": 3,
+      "title": "Stoff- und Energieumwandlung im Menschen",
+      "hours": 33
+    },
+    {
+      "lb": 4,
+      "title": "Vergangenheit und Zukunft des Menschen",
+      "hours": 7
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 1,
+      "competence": "leiten aus komplex strukturierten Alltags- und Naturphänomenen biologische Fragestellungen ab und planen hypothesengeleitet z. B. Beobachtungen und Experimente zu deren qualitativer und quantitativer Beantwortung.",
+      "lessons": [
+        "b10-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus Beobachtungen messbare Fragen ab, formuliert falsifizierbare Hypothesen und plant Variablenkontrolle."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 2,
+      "competence": "führen u. a. selbstgeplante naturwissenschaftliche Untersuchungen durch. Dabei nehmen sie die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten (auch mit digitalen Hilfsmitteln) selbständig vor.",
+      "lessons": [
+        "b10-erkenntnisweg",
+        "b10-untersuchung-daten"
+      ],
+      "status": "supported",
+      "evidence": "Die Untersuchung auswertet Rohdaten mit Tabellen, Mittelwert und Streuung; die reale Laborpraxis bleibt im Unterricht.",
+      "in_class": "Eigene Laboruntersuchungen mit realen Geräten, digitale Messung und die vollständige Protokollführung werden im Fachraum durchgeführt."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 3,
+      "competence": "beurteilen die Gültigkeit von erhobenen oder recherchierten Daten und finden in diesen Daten Trends, Strukturen und Beziehungen.",
+      "lessons": [
+        "b10-untersuchung-daten"
+      ],
+      "status": "implemented",
+      "evidence": "Messreihen werden mit Streuung, Stichprobe und Störgröße beurteilt, damit ein Trend nicht als unzulässiger Beweis erscheint."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 4,
+      "competence": "beschreiben Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs generierten Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab.",
+      "lessons": [
+        "b10-modell-grenzen"
+      ],
+      "status": "implemented",
+      "evidence": "Das Paket begrenzt naturwissenschaftliche Schlüsse auf geprüften Bereich, Bedingungen und die Qualität der Daten."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 5,
+      "competence": "beschreiben Wechselwirkungen und Stoffwechselprozesse (z. B. Enzymatik) mithilfe von Modellen. Sie entwickeln zu einem Sachverhalt alternative Modelle. Dabei erkennen sie Stärken und Schwächen einzelner Modelle und leiten daraus die Notwendigkeit ab, Modelle kritisch zu betrachten und weiterzuentwickeln.",
+      "lessons": [
+        "b10-modell-grenzen",
+        "b10-enzyme",
+        "b10-gasaustausch"
+      ],
+      "status": "implemented",
+      "evidence": "Enzym-, Gas- und Kreislaufmodelle verknüpfen Struktur und Ablauf; Alternativmodelle und Grenzen werden ausdrücklich verglichen."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 6,
+      "competence": "unterscheiden zwischen alltags- und fachsprachlichen Texten. Sie wählen mediale Informationsquellen begründet aus und entnehmen gezielt Inhalte zur adressaten- und situationsgerechten Beantwortung biologischer Fragestellungen.",
+      "lessons": [
+        "b10-quellen-sprache"
+      ],
+      "status": "supported",
+      "evidence": "Quellenprüfung trennt Autor, Datum, Methode, Aussagegrenze und adressatengerechte Fachsprache; die echte Webrecherche bleibt im Unterricht.",
+      "in_class": "Die eigenständige Literatur- und Fachquellenrecherche mit wissenschaftlicher Suchmaschine erfolgt im Unterricht und wird fachlich präsentiert."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 7,
+      "competence": "formulieren unter Nutzung fachwissenschaftlicher Erkenntnisse der Biologie systematisch und begründet Handlungsoptionen, wenden dabei Entscheidungsstrategien an und reflektieren über getroffene Entscheidungen.",
+      "lessons": [
+        "b10-quellen-sprache",
+        "b10-gesundheit-entscheiden"
+      ],
+      "status": "implemented",
+      "evidence": "Gesundheitsfälle werden mit biologischen Kriterien, belastbaren Quellen, Priorisierung und überprüfbarer Handlungsoption bearbeitet."
+    },
+    {
+      "lb": 1,
+      "section": "B10 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 8,
+      "competence": "beurteilen die Folgen von Maßnahmen und Verhaltensweisen für die eigene Gesundheit und die Gesundheit anderer, um auch unter Einbezug gesellschaftlicher Perspektiven bewusste wertorientierte Entscheidungen für die Gesunderhaltung treffen zu können (z. B. Impfungen).",
+      "lessons": [
+        "b10-gesundheit-entscheiden",
+        "b10-immunisierung",
+        "b10-gesundheitsvorsorge"
+      ],
+      "status": "implemented",
+      "evidence": "Impfung, Hygiene und Prävention werden nach individueller und gesellschaftlicher Wirkung abgewogen, ohne automatische Wertung der App."
+    },
+    {
+      "lb": 2,
+      "section": "B10 Lernbereich 2: Ökosystem Mensch",
+      "position": 9,
+      "competence": "beschreiben Wechselbeziehungen zwischen dem Menschen und anderen Lebewesen, die auf und im menschlichen Körper leben, um Maßnahmen und Verhaltensweisen für eine gesundheitsbewusste Lebensführung abzuleiten.",
+      "lessons": [
+        "b10-oekosystem-mensch"
+      ],
+      "status": "implemented",
+      "evidence": "Das Ökosystem-Modell erklärt Besiedlung, Symbiose, Parasitismus und gesundheitsbezogenes Verhalten am menschlichen Körper."
+    },
+    {
+      "lb": 2,
+      "section": "B10 Lernbereich 2: Ökosystem Mensch",
+      "position": 10,
+      "competence": "unterscheiden bakterielle und virale Infektionen, beschreiben an ausgewählten Beispielen deren Verlauf und beurteilen Möglichkeiten und Grenzen des Infektionsschutzes und der Therapie.",
+      "lessons": [
+        "b10-bakterien-viren"
+      ],
+      "status": "implemented",
+      "evidence": "Bakterien- und Virusaufbau, Vermehrung, Übertragung und Therapiegrenzen werden an zwei unterschiedlichen Infektionsfällen erläutert."
+    },
+    {
+      "lb": 2,
+      "section": "B10 Lernbereich 2: Ökosystem Mensch",
+      "position": 11,
+      "competence": "erläutern körpereigene unspezifische sowie spezifische Abwehrmechanismen zum Schutz vor Parasiten und Krankheitserregern und beschreiben Allergien als Fehlreaktionen des Immunsystems.",
+      "lessons": [
+        "b10-immunsystem-allergien"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion verbindet Haut- und Schleimbarrieren, Fresszellen, Antigene, Antikörper, Gedächtniszellen und Allergie."
+    },
+    {
+      "lb": 2,
+      "section": "B10 Lernbereich 2: Ökosystem Mensch",
+      "position": 12,
+      "competence": "erläutern das Prinzip der aktiven und passiven Immunisierung sowie die Notwendigkeit von vorbeugenden Schutzimpfungen, um in entsprechenden Lebenssituationen sachgerecht handeln zu können.",
+      "lessons": [
+        "b10-immunisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Aktive und passive Immunisierung werden nach Antigenquelle, Reaktionszeit, Gedächtnis und konkretem Schutzimpfungsfall verglichen."
+    },
+    {
+      "lb": 2,
+      "section": "B10 Lernbereich 2: Ökosystem Mensch",
+      "position": 13,
+      "competence": "beurteilen am Beispiel des Einsatzes von Antibiotika die Auswirkungen eines Eingriffes in die Biozönose des Ökosystems Mensch und erläutern die Risiken einer nichtsachgemäßen Verwendung.",
+      "lessons": [
+        "b10-antibiotika"
+      ],
+      "status": "implemented",
+      "evidence": "Selektionsdruck, Resistenzen und Eingriffe in das Mikrobiom werden über das Antibiotika-Modell und Rechenbeispiele erklärt."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.1 Biomoleküle als Energieträger und Baustoffe",
+      "position": 14,
+      "competence": "beschreiben den Menschen als offenes System, der für die Aufrechterhaltung seines Stoffwechsels und damit für sein Überleben Energieträger und Baustoffe zu sich nehmen muss.",
+      "lessons": [
+        "b10-offenes-system"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Stoff- und Energiefluss stellt Aufnahme, Umbau, ATP-Nutzung, Speicherung und Abgabe des offenen Systems dar."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.1 Biomoleküle als Energieträger und Baustoffe",
+      "position": 15,
+      "competence": "vergleichen ausgewählte Inhaltsstoffe von Nahrungsmitteln anhand des molekularen Baus, um sie den Makronährstoffgruppen (Kohlenhydrate, Fette, Proteine) zuzuordnen.",
+      "lessons": [
+        "b10-makronaehrstoffe"
+      ],
+      "status": "implemented",
+      "evidence": "Molekülmodelle und Zuordnungswerkstatt vergleichen Zucker, Fette und Aminosäureketten mit ihren Bausteinen und Funktionen."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.1 Biomoleküle als Energieträger und Baustoffe",
+      "position": 16,
+      "competence": "leiten aus der Bedeutung von Makronährstoffen und Mikronährstoffen (Vitamine und Mineralsalze) für den Körper und der Zusammensetzung von Nahrungsmitteln ein den Lebensumständen angepasstes, ausgewogenes Ernährungskonzept ab.",
+      "lessons": [
+        "b10-ernaehrung"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Lebensfall wird nach Energie, Baustoffen, Vitaminen, Mineralsalzen, Wasser, Vielfalt und fachlichen Empfehlungen geplant."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.2 Verdauung",
+      "position": 17,
+      "competence": "erläutern am Beispiel der Verdauung die allgemeine Wirkungsweise von Enzymen auf der Stoff- und der Teilchenebene, indem sie das Energiekonzept und das Schlüssel-Schloss-Modell auf enzymkatalysierte Reaktionen anwenden.",
+      "lessons": [
+        "b10-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Das Enzymlabor zeigt Schlüssel-Schloss-Passung, Aktivierungsenergie, Substratspezifität und Reaktionsgeschwindigkeit."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.2 Verdauung",
+      "position": 18,
+      "competence": "erläutern die Enzymausstattung des Menschen als Angepasstheit, indem sie die Beeinflussung der Enzymaktivität durch Außenfaktoren beschreiben.",
+      "lessons": [
+        "b10-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Temperatur, pH-Wert, Substratkonzentration und Denaturierung werden als Bedingungen der angepassten Enzymaktivität modelliert."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.2 Verdauung",
+      "position": 19,
+      "competence": "erklären das Zusammenwirken der Bestandteile des Verdauungssystems beim Transport des Nahrungsbreis und beim stufenweisen enzymatischen Abbau von Kohlenhydraten, Fetten und Proteinen zu resorbierbaren Teilchen.",
+      "lessons": [
+        "b10-verdauung"
+      ],
+      "status": "implemented",
+      "evidence": "Mund, Magen und Dünndarm werden über Transport, pH, Enzyme, Galle und resorbierbare Teilchen als System erklärt."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.2 Verdauung",
+      "position": 20,
+      "competence": "beschreiben den Aufbau der Dünndarmwand, um mithilfe des Struktur-Funktions-Konzepts die Resorption zu erläutern.",
+      "lessons": [
+        "b10-resorption"
+      ],
+      "status": "implemented",
+      "evidence": "Zotten, Mikrovilli, Kapillaren und Carriertransport verknüpfen Oberflächen- und Konzentrationsbedingungen mit Resorption."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.3 Gasaustausch und Atemgastransport im Blutkreislauf",
+      "position": 21,
+      "competence": "erklären den Gasaustausch durch Diffusion mithilfe des Struktur-Funktions-Konzepts.",
+      "lessons": [
+        "b10-gasaustausch"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Diffusionsmodell verändert Fläche, Gefälle und Diffusionsstrecke und erklärt Gasaustausch in Alveole und Gewebe."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.3 Gasaustausch und Atemgastransport im Blutkreislauf",
+      "position": 22,
+      "competence": "erläutern die Funktion des Herz-Kreislauf-Systems als Transportsystem zwischen der Umgebung und allen Zellen des menschlichen Körpers bei der Stoffaufnahme und ‑abgabe.",
+      "lessons": [
+        "b10-herz-kreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Das Herz-Kreislauf-Modell verfolgt Sauerstoff, Kohlenstoffdioxid und Nährstoffe durch Lungen- und Körperkreislauf."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.3 Gasaustausch und Atemgastransport im Blutkreislauf",
+      "position": 23,
+      "competence": "erklären die Bedeutung einer aktiven Gesundheitsvorsorge zur Vermeidung von Schädigungen und Erkrankungen der Lunge und des Herz-Kreislauf-Systems und erläutern medizinische Möglichkeiten ihrer Behandlung.",
+      "lessons": [
+        "b10-gesundheitsvorsorge"
+      ],
+      "status": "implemented",
+      "evidence": "Schädigung, Vorsorge, Bewegung, Erste Hilfe, Blut- und Organspende werden als biologisch und gesellschaftlich getrennte Bereiche erklärt."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.4 Energiebereitstellung durch Stoffwechselvorgänge",
+      "position": 24,
+      "competence": "beschreiben den Glucoseabbau als exotherme Redoxreaktion, in deren Verlauf die abgegebene Energie im Energieträger ATP gespeichert wird, und erläutern die Notwendigkeit dieses mobilen und universellen Energieträgers.",
+      "lessons": [
+        "b10-atp-zellatmung"
+      ],
+      "status": "implemented",
+      "evidence": "Glucoseoxidation, ATP-ADP-Umlauf und Arbeitsprozesse werden als Energieübertragung und nicht als Stoffgewinn erläutert."
+    },
+    {
+      "lb": 3,
+      "section": "B10 3.4 Energiebereitstellung durch Stoffwechselvorgänge",
+      "position": 25,
+      "competence": "vergleichen die Stoff- und Energiebilanz des aeroben und anaeroben Abbaus von Glucose in menschlichen Zellen, um die Bedeutung beider Stoffwechselwege für den menschlichen Organismus zu erläutern.",
+      "lessons": [
+        "b10-aerob-anaerob"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Belastungsmodell vergleicht hohe aerobe ATP-Bilanz, schnelle anaerobe ATP-Bereitstellung, Lactat und Trainingsanpassung."
+    },
+    {
+      "lb": 4,
+      "section": "B10 Lernbereich 4: Vergangenheit und Zukunft des Menschen",
+      "position": 26,
+      "competence": "skizzieren den Verlauf der Geschichte des Lebens, um zu verdeutlichen, dass der moderne Mensch eine erdgeschichtlich junge Art ist.",
+      "lessons": [
+        "b10-geschichte-des-lebens"
+      ],
+      "status": "implemented",
+      "evidence": "Eine geologische Zeitachse zeigt Prokaryoten, Eukaryoten, Vielzeller, Wirbeltiere, Primaten und das erdgeschichtlich junge Homo sapiens."
+    },
+    {
+      "lb": 4,
+      "section": "B10 Lernbereich 4: Vergangenheit und Zukunft des Menschen",
+      "position": 27,
+      "competence": "ordnen den modernen Menschen (Homo sapiens) unter Berücksichtigung anatomischer und molekularbiologischer Merkmale in das natürliche System ein.",
+      "lessons": [
+        "b10-mensch-im-natursystem"
+      ],
+      "status": "implemented",
+      "evidence": "Anatomie, DNA-Sequenzen und Proteine ordnen den modernen Menschen in Reich, Stamm, Klasse und Hominini ein."
+    },
+    {
+      "lb": 4,
+      "section": "B10 Lernbereich 4: Vergangenheit und Zukunft des Menschen",
+      "position": 28,
+      "competence": "leiten aus Merkmalen fossiler Funde Hypothesen zur biologischen Evolution des modernen Menschen ab, um die zeitliche Reihenfolge eines Evolutionsprozesses zu rekonstruieren, und analysieren die Bedeutung der kulturellen Evolution für den heutigen Menschen in seiner Umwelt.",
+      "lessons": [
+        "b10-humanevolution-kulturevolution"
+      ],
+      "status": "supported",
+      "evidence": "Fossilmerkmale, Datierung und kulturelle Evolution werden als historische Hypothesen rekonstruiert; echte Fossilien bleiben Unterrichtsgegenstand.",
+      "in_class": "Reale Fossilabgüsse, Datierungs- und Fundortmaterial sowie Diskussion konkurrierender Hypothesen werden mit der Lehrkraft im Unterricht analysiert."
+    }
+  ]
+}

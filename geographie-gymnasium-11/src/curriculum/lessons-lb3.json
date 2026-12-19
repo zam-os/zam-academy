@@ -1,0 +1,466 @@
+[
+  {
+    "id": "usa-naturraum-und-klima",
+    "lb": 3,
+    "title": "USA: Großlandschaften, Lage und Klima unter Reliefeinfluss",
+    "period": "Geo11 LB 3 · Naturraum USA",
+    "intro": "Warum regnen pazifische Westwinde an der US-Westküste ab, während dahinter Wüsten liegen – und weshalb prallen über den Great Plains Eiseskälte und Tropenluft ungebremst aufeinander?",
+    "paragraphs": [
+      "Die zusammenhängenden USA (ca. 25° N bis 49° N, ergänzt durch Alaska und Hawaii) gliedern sich in markante, überwiegend in Nord-Süd-Richtung verlaufende Großlandschaften: Im Westen ragen die jungen Faltengebirge der Kordilleren auf (Küstenketten, Sierra Nevada, Kaskaden und die bis über 4000 m hohen Rocky Mountains), die dazwischen trockene Hochbecken und Plateaus einschließen.",
+      "Östlich der Rocky Mountains dachen die weiten, leicht geneigten Great Plains in die fruchtbaren Central Lowlands und das riesige Flusssystem des Mississippi-Missouri ab. Den Ostrand begrenzen das deutlich ältere, stärker abgetragene Mittelgebirge der Appalachen sowie die breiten atlantischen und golfseitigen Küstenebenen.",
+      "Diese Nord-Süd-Anordnung steuert das Klima dramatisch: Im Westen zwingen Küstengebirge und Rockies feuchte Pazifikluft zum Aufsteigen und Abregnen (Steigungsregen im Luv) und erzeugen im Regenschatten (Lee) Trockenbecken wie das Great Basin sowie eine ausgeprägte Trockengrenze entlang etwa 100° W. Zugleich fehlt im Zentrum jedes West-Ost-Quergebirge wie die europäischen Alpen: Arktische Kaltluft aus Kanada und feuchtwarme Tropenluft vom Golf von Mexiko strömen ungehindert durch den mittleren Kontinent und verursachen schroffe Temperaturstürze und Starkwetterlagen."
+    ],
+    "workedExample": "Fährst du bei 40° N von West nach Ost, erlebst du an der Küste Nordkaliforniens feuchtes Luv-Klima (bis 1500 mm), im Großen Becken hinter der Sierra Nevada aride Verhältnisse (oft unter 250 mm), in den westlichen Great Plains halbtrockene Kurzgrasprärie (rund 400 mm) und nach den Appalachen an der Atlantikküste (etwa New Jersey) wieder feucht-gemäßigtes Klima (über 1100 mm).",
+    "takeaway": "Nord-Süd-streichende Gebirge schaffen in den USA scharfe Luv-Lee-Kontraste im Westen und einen freien Korridor für polare wie tropische Luftmassen in der Mitte.",
+    "sourceIds": ["lehrplan", "natural-earth", "nasa-climate", "bpb-usa"],
+    "figures": ["usa-naturraum-karte"],
+    "lab": "usa-relief-klima",
+    "quiz": {
+      "question": "Warum dringen arktische Kältewellen im Winter weit bis an die US-Golfküste nach Süden vor?",
+      "answer": "Weil alle großen Gebirgszüge Nord-Süd verlaufen und kein West-Ost-Riegel wie die Alpen die Luftmassen bremst",
+      "wrong": [
+        "Weil die Appalachen den gesamten Westen des Kontinents vollständig von Kanada trennen",
+        "Weil der warme Golfstrom kalte Luftmassen direkt aus Südamerika ansaugt"
+      ],
+      "explanation": "Ohne West-Ost-Quergebirge bildet das Tiefland zwischen Rockies und Appalachen eine offene Austauschbahn für polare und tropische Luft."
+    },
+    "transferCheck": {
+      "question": "Östlich von etwa 100° westlicher Länge nehmen die Niederschläge in den USA wieder deutlich zu. Welcher Faktor erklärt diese Feuchtigkeitsquelle?",
+      "answer": "Feuchtwarme Luftmassen vom Golf von Mexiko und vom Atlantik erreichen die östlichen Ebenen ungestört",
+      "wrong": [
+        "Vom Pazifik strömt trockene Föhnluft direkt bis nach Florida hinüber",
+        "Der Mississippi friert im Hochsommer vollständig zu und speichert Nebel"
+      ],
+      "explanation": "Während die Rockies pazifische Feuchte im Westen abschirmen, versorgt der Golf von Mexiko die östliche Hälfte Nordamerikas mit Niederschlag."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Großlandschaften der USA und ihre Klimarolle zuordnen",
+      "instruction": "Ordne die sechs Merkmale jeweils der passenden US-Großlandschaft zu.",
+      "categories": ["Westkordilleren & Becken", "Great Plains & Mississippi-Tiefland", "Appalachen & Ostküste"],
+      "entries": [
+        { "text": "Steigungsregen an der Westflanke und arider Regenschatten in den inneren Plateaus", "target": 0, "feedback": "Sierra Nevada, Kaskaden und Rockies fangen pazifische Feuchte bereits weit im Westen ab." },
+        { "text": "Ungehindertes Zusammentreffen polarer Kaltluft aus Nord und warmer Golfluft aus Süd", "target": 1, "feedback": "Das offene Tiefland dazwischen wirkt wie eine riesige Austauschdüse für Luftmassen." },
+        { "text": "Altes, abgetragenes Mittelgebirge mit Steinkohlevorkommen und abgemilderter Ozeannähe", "target": 2, "feedback": "Die Appalachen bildeten historisch die erste Barriere hinter der Atlantikküste." },
+        { "text": "Agrarische Trockengrenze um 100° W mit Übergang von Regenfeld- zu Bewässerungsbau", "target": 1, "feedback": "Westlich von 100° W sinkt der Jahresniederschlag oft unter die Grenze für sicheren Regenfeldbau." },
+        { "text": "Junge Gebirgsbildung am aktiven westlichen Plattenrand mit Höhen über 4000 m", "target": 0, "feedback": "Subduktion und Seitenverschiebung formen im Westen ein steiles Hochgebirgsrelief." },
+        { "text": "Breite, fruchtbare Küstenebenen vom Nordosten über die Südatlantik- bis zur Golfküste", "target": 2, "feedback": "Flache Küstentiefländer beherbergen dichte Städteketten und bedeutende Hafenräume." }
+      ],
+      "conclusion": "Der Bauplan Nordamerikas – steile Gebirge im Westen, weites Becken in der Mitte, altes Gebirge im Osten – erklärt Wetter und Landnutzung zugleich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die reliefbedingte Luftmassensteuerung in Nordamerika mit derjenigen in Mitteleuropa (Rolle der Alpen).",
+        "hints": [
+          "Nenne die Streichrichtung der Gebirge in beiden Kontinenten.",
+          "Erkläre die Folgen für Wintereinbrüche und Temperaturgegensätze."
+        ],
+        "model": "In Mitteleuropa verlaufen die Alpen grob in West-Ost-Richtung und wirken als Barriere, die kalte Polarluft bremst und mediterrane Räume abschirmt. In Nordamerika hingegen ziehen Rocky Mountains und Appalachen von Nord nach Süd; dadurch fehlt eine Quersperre, sodass arktische Kaltluft bis nach Texas vorstoßen und feuchtwarme Golfluft bis an die Großen Seen ziehen kann.",
+        "criteria": [
+          "Ich benenne die gegensätzlichen Streichrichtungen (Nord-Süd vs. West-Ost).",
+          "Ich erkläre die Sperrwirkung der Alpen im Vergleich zum offenen US-Korridor.",
+          "Ich nenne konkrete Wetterfolgen für die USA."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die wirtschaftliche Bedeutung der großen US-Flusssysteme (Mississippi-Missouri und Große Seen) im Reliefzusammenhang.",
+        "hints": [
+          "Denke an das geringe Gefälle im zentralen Tiefland und die Anbindung an den Golf von Mexiko.",
+          "Beziehe ein, welche Massengüter (Agrarprodukte, Rohstoffe) dort günstig verschifft werden."
+        ],
+        "model": "Weil das zentrale Tiefland zwischen Rockies und Appalachen flach nach Süden abfällt, bildet der schiffbare Mississippi zusammen mit Ohio, Missouri und der Verbindung zu den Großen Seen ein gewaltiges natürliches Verkehrsnetz. Agrargüter wie Mais und Soja sowie Kohle und Baustoffe lassen sich extrem kostengünstig per Schubverband bis zu den Tiefwasserhäfen am Golf von Mexiko transportieren – ein entscheidender Standortvorteil für Landwirtschaft und Industrie.",
+        "criteria": [
+          "Ich verknüpfe das geringe Gefälle der Ebenen mit der guten Schiffbarkeit.",
+          "Ich benenne die Anbindung ans Binnen- und Weltmeersystem (Große Seen / Golf).",
+          "Ich leite den wirtschaftlichen Kostenvorteil für Massengüter ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "usa-gunst-ungunst-vulnerabilitaet",
+    "lb": 3,
+    "title": "Naturräumliche Gunst- und Ungunstfaktoren in den USA",
+    "period": "Geo11 LB 3 · Naturgefahren & Vulnerabilität",
+    "intro": "Reiche Böden, Küstenhäfen und Rohstoffe treffen in den USA auf Tornados, Hurrikane, Dürren und Erdbeben – was macht einzelne Räume besonders verwundbar?",
+    "paragraphs": [
+      "Kaum ein Staat besitzt so vielseitige naturräumliche Gunstfaktoren wie die USA: riesige fruchtbare Steppenböden im Mittleren Westen, milde Küsten- und Sonnengürtellagen im Süden, bedeutende Kohle-, Erdgas- und Erdölvorkommen sowie naturgeschützte Tiefwasserhäfen an Atlantik, Golf und Pazifik.",
+      "Diesen Stärken stehen jedoch massive Ungunstfaktoren und Naturgefahren gegenüber. In der ‚Tornado Alley‘ der Plains treffen drei Luftmassen aufeinander: kalte trockene Luft aus dem Norden (Kanada), heiße trockene Absinkluft aus dem Südwesten bzw. den Rockies (Dryline) und feuchtwarme Luft vom Golf von Mexiko – gemeinsam lösen sie gewaltige Gewitter-Superzellen aus. An Golf- und Südatlantikküste wüten im Spätsommer und Herbst Hurrikane mit Sturmfluten und Starkregen.",
+      "Im Westen bedrohen tektonische Spannungen entlang der San-Andreas-Transformstörung in Kalifornien Millionenmetropolen durch Erdbeben, während mehrjährige Dürren und Hitzewellen die Waldbrandgefahr drastisch steigern. Wie verletzlich (vulnerabel) ein Raum ist, hängt aber nicht nur von der Naturgewalt ab, sondern auch von Besiedlungsdichte, Bauweise, Frühwarnsystemen, Versicherungsschutz und sozialer Absicherung der Bevölkerung."
+    ],
+    "workedExample": "Trifft ein Hurrikan auf eine flache Golfküstenstadt (z. B. New Orleans in Tieflage unter dem Meeresspiegel), verstärken versiegelte Flächen, abgesunkene Schutzdeiche und fehlende Evakuierungsmittel ärmerer Haushalte das Naturereignis zur sozialen Katastrophe.",
+    "takeaway": "Die USA verbinden reiche Naturgunst mit tektonischen und klimatischen Risiken; die reale Vulnerabilität hängt maßgeblich von Schutzbauten, Besiedlung und Vorsorge ab.",
+    "sourceIds": ["lehrplan", "usgs-hazards", "nasa-climate", "bpb-usa"],
+    "figures": ["usa-naturgefahren"],
+    "quiz": {
+      "question": "Welche beiden Hauptfaktoren lösen entlang der kalifornischen Pazifikküste schwere Erdbebengefahren aus?",
+      "answer": "Die horizontale Seitenverschiebung zwischen Pazifischer und Nordamerikanischer Platte an der San-Andreas-Verwerfung",
+      "wrong": [
+        "Das Auseinanderreißen des Atlantischen Mittelozeanischen Rückens vor Florida",
+        "Die Kollision des Mississippi-Deltas mit dem Appalachen-Mittelgebirge"
+      ],
+      "explanation": "An der San-Andreas-Transformstörung verhaken sich Pazifische und Nordamerikanische Platte und entladen angestaute Spannungen ruckartig."
+    },
+    "transferCheck": {
+      "question": "Warum führt eine Dürreperiode im trockenen US-Südwesten oft zu schärferen Nutzungskonflikten als im niederschlagsreichen Nordosten?",
+      "answer": "Weil begrenzte Fluss- und Grundwasserreserven gleichzeitig von Großstädten, Golfplätzen und intensiver Bewässerungslandwirtschaft beansprucht werden",
+      "wrong": [
+        "Weil im Südwesten gesetzlich keinerlei Landwirtschaft betrieben werden darf",
+        "Weil im Nordosten generell kein Trinkwasser durch Städte verbraucht wird"
+      ],
+      "explanation": "Im ohnehin ariden Südwesten wachsen Metropolen wie Phoenix oder Los Angeles auf knappem Wasserbudget aus Colorado River und Aquiferen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gunst- und Ungunstfaktoren regional zuordnen",
+      "instruction": "Ordne die sechs Raumfaktoren in den USA der passenden Region und Wirkung zu.",
+      "categories": ["Westen / Kalifornien (Tektonik & Dürre)", "Zentrum / Plains (Böden & Tornados)", "Süd-/Golfküste (Häfen, Energie & Hurrikane)"],
+      "entries": [
+        { "text": "Erdbebenrisiko entlang der Transformstörung bei gleichzeitiger Waldbrandgefahr durch Sommertrockenheit", "target": 0, "feedback": "Plattentektonik und sommerliche Trockenheit belasten den dicht besiedelten Westen." },
+        { "text": "Tiefgründige Prärieböden auf weiten Ebenen treffen auf saisonale Schwergewitter und Tornado-Korridore", "target": 1, "feedback": "Dieselbe Relief-Offenheit liefert fruchtbare Ebenen, begünstigt aber Luftmassenkollisionen." },
+        { "text": "Große Raffineriehäfen und Erdgaslager treffen auf Sturmfluten und Tropensturm-Bahnen", "target": 2, "feedback": "Warme Meerestemperaturen über dem Golf speisen Hurrikane mitten in Industrie- und Siedlungsküsten." },
+        { "text": "Knappe Stauseepegel am Colorado River verschärfen Verteilungskämpfe zwischen Stadt und Agrarsektor", "target": 0, "feedback": "Langfristige Trockenphasen senken Wasserkraft und Bewässerungsquoten im Südwesten." },
+        { "text": "Extreme Kälteeinbrüche im Winter und Hitzewellen im Sommer wegen fehlender Gebirgsbarriere", "target": 1, "feedback": "Kontinentale Lage und Nord-Süd-Offenheit verstärken saisonale Temperatursprünge." },
+        { "text": "Subtropische Wärme begünstigt Ganzjahrestourismus und Hafenlogistik entlang flacher Küstensäume", "target": 2, "feedback": "Klimatische Gunst zieht Neubürger und Investitionen an, erhöht aber die Zahl gefährdeter Gebäude." }
+      ],
+      "conclusion": "Gunst- und Ungunstfaktoren liegen in den USA räumlich eng beieinander – entscheidend bleibt das Risiko- und Wassermanagement."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen einem reinen Naturereignis und der räumlichen Vulnerabilität am Beispiel eines US-Hurrikans oder kalifornischer Waldbrände.",
+        "hints": [
+          "Trenne das physikalische Ereignis (Windgeschwindigkeit, Trockenheit) von gesellschaftlichen Bedingungen vor Ort.",
+          "Beziehe Bauweise, Siedlungslage und Reaktionsfähigkeit ein."
+        ],
+        "model": "Ein Hurrikan oder eine Hitzewelle ist zunächst ein natürliches Extremereignis. Zur Katastrophe und hohen Vulnerabilität führt es erst durch menschliche Faktoren: dichte Bebauung direkt in küstennahen Überschwemmungszonen oder am trockenen Waldrand, unzureichende Deiche, fehlende Brandschneisen, überalterte Stromnetze und soziale Unterschiede bei Flucht- und Versicherungsmöglichkeiten.",
+        "criteria": [
+          "Ich definiere das Naturereignis klar getrennt von menschlicher Verwundbarkeit.",
+          "Ich nenne konkrete räumliche und soziale Verstärker der Vulnerabilität.",
+          "Ich belege dies am gewählten US-Raumbeispiel."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte, warum Millionen Menschen weiterhin in hochgradig erdbeben-, sturm- oder dürregefährdete Regionen wie Kalifornien, Texas oder Florida ziehen.",
+        "hints": [
+          "Stelle den Naturrisiken die starken wirtschaftlichen und klimatischen Gunstfaktoren gegenüber.",
+          "Bedenke das Vertrauen auf Technik, Versicherungen und staatliche Katastrophenhilfe."
+        ],
+        "model": "Wirtschaftliche Zugkraft überlagert im Alltag oft abstrakte Langfristrisiken: High-Tech-Arbeitsplätze im Silicon Valley, milde Winter, Steuervorteile im Sun Belt, Energiearbeitsplätze am Golf und attraktive Küstenlandschaften wirken als tägliche Pull-Faktoren. Zudem verlassen sich Haushalte und Kommunen auf Schutzbauten, Klimaanlagen, Frühwarnsysteme und Katastrophenhilfen – bis Großereignisse oder steigende Versicherungsprämien die Grenzen dieser Anpassung aufzeigen.",
+        "criteria": [
+          "Ich benenne attraktive wirtschaftliche und klimatische Pull-Faktoren im Sun Belt.",
+          "Ich erkläre das subjektive Vertrauen in Technik und Versicherungen.",
+          "Ich zeige Grenzen und wachsende Kosten dieses Modells auf."
+        ]
+      }
+    }
+  },
+  {
+    "id": "usa-agrobusiness-und-oekologie",
+    "lb": 3,
+    "title": "US-Agrobusiness: Integration und ökologische Folgen",
+    "period": "Geo11 LB 3 · Landwirtschaft",
+    "intro": "Wie werden aus kleineren Familienhöfen hochautomatisierte Agrarkonzerne – und welchen Preis zahlen Grundwasser, Böden und Küstenmeere dafür?",
+    "paragraphs": [
+      "Die Landwirtschaft der USA ist weitgehend als industrialisiertes Agrobusiness organisiert: Hochmechanisierte Großbetriebe arbeiten eng mit Saatgutkonzernen, Futtermittelherstellern, Tiermastanlagen (Feedlots) und Supermarktketten zusammen. Man unterscheidet vertikale Integration – die vertragliche oder konzerneigene Verknüpfung aufeinanderfolgender Stufen vom Saatgut bis zum verpackten Fleisch – von horizontaler Integration, bei der sich Betriebe derselben Stufe zusammenschließen, um Marktmacht und Skaleneffekte zu steigern.",
+      "Die Produktionsleistung dieses Systems ist gewaltig und macht die USA zu einem führenden Agrarexporteur (etwa bei Mais, Soja, Weizen und Rindfleisch). Zugleich entstehen erhebliche ökologische Belastungen: Auf den großen Ackerflächen führen enge Monokulturen, schwere Maschinen und intensiver Einsatz von Kunstdünger und Pflanzenschutzmitteln zu Bodenerosion und Nitratbelastungen, die über den Mississippi im Golf von Mexiko sauerstoffarme ‚Todeszonen‘ auslösen.",
+      "Ein drängendes Langzeitproblem ist die Übernutzung fossilen Grundwassers im Ogallala-Aquifer unter den Great Plains: Durch großflächige Karussellberegnung (Center-Pivot) sinkt der Grundwasserspiegel in Teilen von Kansas und Texas schneller ab, als Niederschläge ihn je nachfüllen können."
+    ],
+    "workedExample": "Im Modell des Ogallala-Aquifers entnehmen alte Hochdruck-Sprinkler bei enger Mais-Monokultur deutlich mehr Wasser als die jährliche Neubildung von rund 20 mm; der Grundwasserspiegel fällt sichtbar, und die Bodenerosion steigt – während präzise Tröpfchen- bzw. Niederdrucksysteme plus Fruchtwechsel den Verlust bremsen.",
+    "takeaway": "Vertikale und horizontale Integration steigern die Erträge des US-Agrobusiness enorm, gefährden aber bei Übernutzung Böden, Grundwasser (Ogallala) und Gewässer.",
+    "sourceIds": ["lehrplan", "bpb-usa", "uba-wasser", "nasa-earth"],
+    "figures": ["agrobusiness-integration"],
+    "lab": "agrobusiness-wasser",
+    "quiz": {
+      "question": "Was versteht man im Agrobusiness unter ‚vertikaler Integration‘?",
+      "answer": "Die Bündelung oder enge vertragliche Steuerung aufeinanderfolgender Wertschöpfungsstufen vom Saatgut über Mast bis zur Vermarktung",
+      "wrong": [
+        "Den Anbau von Nutzpflanzen ausschließlich an steilen Gebirgshängen über 3000 m",
+        "Die staatliche Aufteilung großer Farmen in kleinteilige Selbstversorger-Gärten"
+      ],
+      "explanation": "Vertikale Integration verknüpft vor- und nachgelagerte Stufen der Nahrungskette aus einer Hand, während horizontale Integration gleichartige Betriebe bündelt."
+    },
+    "transferCheck": {
+      "question": "In den zentralen Great Plains fällt in vielen Landkreisen der Grundwasserspiegel unter runden Beregnungsfeldern Jahr für Jahr ab. Welche geographische Einschätzung trifft zu?",
+      "answer": "Das fossile Wasser des Ogallala-Aquifers wird schneller entnommen, als das halbtrockene Klima es erneuert",
+      "wrong": [
+        "Die Rocky Mountains leiten plötzlich das gesamte Mississippi-Wasser nach Westen um",
+        "Kreisrunde Bewässerungsfelder verdunsten weniger Wasser als unbewässerte Natursteppe"
+      ],
+      "explanation": "Der Ogallala-Aquifer speichert großenteils eiszeitliches Wasser; intensive Beregnung übersteigt die geringe natürliche Neubildung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Strukturen und Folgen des US-Agrobusiness einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils Integrationstyp oder ökologischer Auswirkung zu.",
+      "categories": ["Vertikale / Horizontale Integration", "Ökologische Folge (Wasser / Boden / Meer)", "Gegenmaßnahme (Nachhaltigkeit)"],
+      "entries": [
+        { "text": "Ein Konzern besitzt Futtermühle, Mastanlage (Feedlot), Schlachthof und Verpackungswerk", "target": 0, "feedback": "Steuerung aufeinanderfolgender Produktionsstufen aus einer Hand ist klassische vertikale Integration." },
+        { "text": "Mehrere benachbarte Getreidefarmen fusionieren zu einer Großgesellschaft für besseren Maschineneinsatz", "target": 0, "feedback": "Zusammenschlüsse auf derselben Stufe bilden horizontale Integration." },
+        { "text": "Nitratauswaschung über den Mississippi verursacht Algenblüten und Sauerstoffmangel im Golf von Mexiko", "target": 1, "feedback": "Nährstoffüberschüsse wandern über tausende Kilometer flussabwärts bis ins Meer." },
+        { "text": "Fossiles Grundwasser im Ogallala-Aquifer sinkt durch dauerhafte Mais-Beregnung drastisch ab", "target": 1, "feedback": "Überentnahme gefährdet künftige Ernten und Trinkwasser im Mittleren Westen." },
+        { "text": "Direktsaat ohne tiefes Pflügen (No-Till), Windschutzhecken und vielfältige Fruchtfolgen", "target": 2, "feedback": "Pflanzendecke und abwechslungsreiche Fruchtfolge mindern Wind- und Wassererosion." },
+        { "text": "Sensor-gestützte Niederdruck-Tropf- oder Unterflurbewässerung statt Verdunstungssprinkler", "target": 2, "feedback": "Präzise Wassergabe direkt an die Wurzel senkt die Wasserentnahme erheblich." }
+      ],
+      "conclusion": "Technische Effizienz im Agrobusiness schützt nur dann dauerhaft vor Knappheit, wenn Wasser- und Bodenhaushalt geschont werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen vertikaler und horizontaler Integration im US-Agrobusiness und nenne je ein konkretes Beispiel.",
+        "hints": [
+          "Denke bei vertikal an Stufen hintereinander (Vorleistung → Produktion → Verarbeitung).",
+          "Denke bei horizontal an Betriebe derselben Stufe nebeneinander."
+        ],
+        "model": "Bei horizontaler Integration schließen sich gleichartige Betriebe derselben Produktionsstufe zusammen – etwa wenn fünf Nachbarfarmen zu einem riesigen Getreidebetrieb fusionieren, um Mähdrescher und Einkauf günstiger zu nutzen. Bei vertikaler Integration kontrolliert ein Konzern aufeinanderfolgende Stufen der Kette, etwa vom Futtermittelwerk über das Mast-Feedlot bis zum Schlacht- und Verarbeitungsbetrieb, um Abläufe, Preise und Mengen zentral zu steuern.",
+        "criteria": [
+          "Ich definiere beide Integrationsformen sauber getrennt.",
+          "Ich liefere für beide je ein passendes Beispiel.",
+          "Ich nenne einen wirtschaftlichen Beweggrund (Skaleneffekte, Steuerungssicherheit)."
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere den Zielkonflikt zwischen hoher Exportproduktion im Mittleren Westen der USA und der Sicherung des Ogallala-Aquifers für künftige Generationen.",
+        "hints": [
+          "Welche Bedeutung haben billiges Futtergetreide und Exporte heute für Betriebe und Verbraucher?",
+          "Was droht regional, wenn der Grundwasserspiegel ungebremst weiter sinkt?"
+        ],
+        "model": "Kurzfristig sichern starke Entnahmen aus dem Ogallala-Aquifer hohe Mais- und Fleischerträge sowie Einkommen für ländliche Gemeinden. Weil das fossile Grundwasser in den halbtrockenen Plains jedoch kaum nachfließt, führt weiteres Abpumpen langfristig zur Versalzung, zu höheren Förderkosten und zum Trockenfallen vieler Brunnen – dann drohen Ernteeinbrüche und Abwanderung ganzer Dörfer. Ein Umstieg auf trockenheitsverträglichere Kulturen (wie Sorghum) und Wasserspartechnik wird deshalb unverzichtbar.",
+        "criteria": [
+          "Ich benenne den kurzfristigen wirtschaftlichen Nutzen intensiver Bewässerung.",
+          "Ich erkläre das langfristige Erschöpfungsrisiko des fossilen Aquifers.",
+          "Ich zeige konkrete Umsteuerungsansätze auf."
+        ]
+      }
+    }
+  },
+  {
+    "id": "usa-industrie-it-und-big-data",
+    "lb": 3,
+    "title": "Industriewandel, IT-Cluster und Big Data in der Gesellschaft",
+    "period": "Geo11 LB 3 · Wirtschaft & Digitalisierung",
+    "intro": "Wie verlagerte sich der wirtschaftliche Schwerpunkt vom alten Manufacturing Belt ins Silicon Valley – und welche globalen Folgen haben US-Techkonzerne und Big Data?",
+    "paragraphs": [
+      "Lange bildete der ‚Manufacturing Belt‘ im Nordosten (Stahl, Kohle, Automobilbau rund um Detroit, Pittsburgh und die Großen Seen) das industrielle Herz der USA. Automatisierung, schärfere internationale Konkurrenz und der Strukturwandel zur Dienstleistungs- und Wissensökonomie ließen Teile dieser Region zum ‚Rust Belt‘ mit Arbeitsplatzverlusten werden, während der Süden und Westen (‚Sun Belt‘) durch niedrigere Steuern, Forschungsuniversitäten und weiche Standortfaktoren wuchsen.",
+      "Ein weltweit prägendes Beispiel des tertiär-quartären Sektors ist das kalifornische Silicon Valley: Harte und weiche Standortkriterien wie Spitzenuniversitäten (z. B. Stanford, Berkeley), Risikokapital, enge informelle Netzwerke (Cluster), hochqualifizierte Fachkräfte aus aller Welt und Lebensqualität erzeugten globale Marktführer. Auf verschiedenen Maßstabsebenen hat diese IT-Wirtschaft enorme Wirkung: Global konzentrieren wenige Plattformkonzerne Marktmacht und Datenströme, während Hardware-Fertigung und Rechenzentren weltweit enorme Rohstoff-, Strom- und Wasserbedarfe auslösen; regional explodieren im Umland der Tech-Campusse die Mieten (Verdrängung).",
+      "Zugleich verändert Big Data – die automatisierte Auswertung riesiger, meist in Echtzeit gesammelter Datensätze – Wirtschaft und Gesellschaft tiefgreifend: Personalisierte Werbung, algorithmische Kredit- und Versicherungseinstufungen oder automatisierte Bewertungssysteme (Scoring) steuern Chancen von Menschen. Kritisch diskutiert werden Transparenz, Diskriminierungsrisiken in Trainingsdaten und der Verlust von Datenschutz."
+    ],
+    "workedExample": "Ein US-Plattformkonzern entwickelt seine KI-Modelle im hochbezahlten Forschungscluster Kalifornien (lokale Mietsteigerung und Fachkräftekonzentration), betreibt riesige Rechenzentren mit hohem Kühlwasser- und Strombedarf in halbtrockenen US-Bundesstaaten (regionale Ressourcenkonkurrenz) und setzt weltweit einheitliche Software-Standards durch (globale Marktmacht).",
+    "takeaway": "Der US-Wandel vom alten Industriekern hin zu IT-Clustern prägt weltweite Wertschöpfung, regionale Wohnungs- und Ressourcenmärkte sowie digitale Scoring-Prozesse.",
+    "sourceIds": ["lehrplan", "bpb-usa", "bpb-digitalisierung", "uba-energie"],
+    "figures": ["it-cluster-bigdata"],
+    "quiz": {
+      "question": "Welche Kombination von Standortfaktoren erklärt den Aufstieg des Silicon Valley zum führenden IT-Cluster am besten?",
+      "answer": "Spitzenuniversitäten, Risikokapital, enge Wissensnetzwerke (Cluster) und internationale Fachkräftezuwanderung",
+      "wrong": [
+        "Riesige Steinkohlenlager und direkte Nähe zu schwerindustriellen Hochöfen",
+        "Strenge Abschottung gegen jede Zuwanderung und Verbot privater Hochschulen"
+      ],
+      "explanation": "Wissensintensive Hochtechnologie benötigt Forschungseinrichtungen, Finanzierung für Neugründungen und den ständigen Austausch qualifizierter Talente."
+    },
+    "transferCheck": {
+      "question": "Welches gesellschaftliche Risiko entsteht, wenn Algorithmen auf Basis von Big Data automatisch über Jobbewerbungen, Kredite oder Sozialleistungen urteilen (Scoring)?",
+      "answer": "Bestehende Vorurteile in historischen Daten können intransparent fortgeschrieben werden und Betroffene pauschal benachteiligen",
+      "wrong": [
+        "Rechenzentren senken automatisch ihren gesamten Stromverbrauch auf null",
+        "Scoring-Verfahren machen jede berufliche Qualifikation dauerhaft unnötig"
+      ],
+      "explanation": "Ohne strenge Transparenz und Kontrolle können automatisierte Datenprofile Einzelne aufgrund von Postleitzahl, Kaufverhalten oder Herkunft diskriminieren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Standortfaktoren und Wirkungen der US-Wirtschaft zuordnen",
+      "instruction": "Ordne die sechs Aussagen jeweils der passenden wirtschafts- und gesellschaftsgeographischen Ebene zu.",
+      "categories": ["Industrie- und Clusterwandel", "Wirkung auf versch. Maßstabsebenen", "Big Data & Gesellschaft"],
+      "entries": [
+        { "text": "Niedergang älterer Stahl- und Autowerke im Rust Belt bei gleichzeitiger Dynamik im Sun Belt", "target": 0, "feedback": "Traditionelle harte Standortfaktoren verloren an Gewicht gegenüber Innovation und Kostenvorteilen." },
+        { "text": "Räumliche Bündelung von Start-ups, Venture-Capital-Fonds und Elite-Universitäten in Kalifornien", "target": 0, "feedback": "Agglomerationsvorteile im Cluster beschleunigen Neugründungen und Spezialisierung." },
+        { "text": "Globale Plattformmonopole prägen Zahlungs-, Werbe- und Arbeitsstandards weltweit", "target": 1, "feedback": "Auf globaler Maßstabsebene verschiebt sich wirtschaftliche Steuerungsmacht in wenige Zentren." },
+        { "text": "Extreme Wohnungsnot und hohe Lebenshaltungskosten verdrängen Geringverdiener aus der Bay Area", "target": 1, "feedback": "Auf lokaler Ebene führt der Boom der Tech-Eliten zu scharfer sozialer Polarisierung." },
+        { "text": "Automatisierte Scoring-Systeme berechnen anhand von Kauf- und Bewegungsdaten individuelle Risikowerte", "target": 2, "feedback": "Datenanalyse greift direkt in Alltagschancen bei Krediten, Versicherungen oder Bewerbungen ein." },
+        { "text": "Forderungen nach Erklärbarkeit von KI-Entscheidungen und strengem Datenschutz im Netz", "target": 2, "feedback": "Gesellschaftliche Kontrolle soll Missbrauch und Diskriminierung durch Big Data verhindern." }
+      ],
+      "conclusion": "Der Aufstieg der US-IT-Branche wirkt zugleich lokal auf Mieten und Wasser, national auf Regionen und global auf Daten- und Wirtschaftsregeln."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die wirtschaftlichen und sozialen Folgen der IT-Branche am Beispiel eines kalifornischen Clusters auf zwei verschiedenen Maßstabsebenen (lokal und global) dar.",
+        "hints": [
+          "Denke lokal an Einkommen, Mieten, Pendelverkehr und Verdrängung.",
+          "Denke global an Lieferketten für Hardware, digitale Plattformmacht und Datenströme."
+        ],
+        "model": "Auf lokaler Ebene zieht der Tech-Sektor gut bezahlte Fachkräfte ins Silicon Valley, steigert Steuereinnahmen und Forschungskraft, lässt aber Mieten und Immobilienpreise so stark steigen, dass Normalverdiener in ferne Vororte abgedrängt werden und Obdachlosigkeit wächst. Auf globaler Ebene bündeln diese Konzerne Marktmacht, steuern digitale Dienste in Milliarden Haushalten weltweit und lassen Rohstoffe sowie Hardware rund um den Globus fertigen.",
+        "criteria": [
+          "Ich unterscheide klar zwischen lokaler und globaler Maßstabsebene.",
+          "Ich nenne jeweils positive wie problematische Wirkungen (Wohlstand/Mieten, Innovation/Marktmacht).",
+          "Ich stelle die Verknüpfung zu globalen Produktionsketten her."
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere Chancen und Risiken von Big Data und automatisiertem Scoring für Bürgerinnen und Bürger in einer digitalisierten Gesellschaft.",
+        "hints": [
+          "Nenne zunächst konkrete Vorteile (z. B. Betrugserkennung, Medizin, Verkehrsfluss).",
+          "Beurteile danach Transparenzprobleme, Überwachungsdruck und Verzerrungen in Datensätzen."
+        ],
+        "model": "Big Data erleichtert unter anderem medizinische Früherkennung, präzise Unwetterwarnungen, optimierte Stromnetze und zügige Betrugserkennung im Zahlungsverkehr. Gefährlich wird automatisiertes Scoring jedoch, sobald undurchsichtige Algorithmen über Kreditvergabe, Wohnungssuche, Versicherungsbeiträge oder Jobbewerbungen entscheiden: Fehlerhafte oder verzerrte Daten können Menschen dauerhaft benachteiligen, und die Angst vor schlechter Bewertung erzeugt Anpassungsdruck im Alltag.",
+        "criteria": [
+          "Ich nenne belegte Vorteile datengestützter Auswertung.",
+          "Ich benenne konkrete gesellschaftliche Risiken (Intransparenz, Diskriminierung, Überwachungsdruck).",
+          "Ich begründe die Notwendigkeit klarer Regeln und Überprüfbarkeit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "usa-stadtmodell-und-global-city",
+    "lb": 3,
+    "title": "Nordamerikanisches Stadtmodell, Segregation und Global City",
+    "period": "Geo11 LB 3 · Stadtgeographie USA",
+    "intro": "Vom gläsernen Hochhauskern über die ‚Edge Cities‘ bis in die abgeschotteten Vorstädte – wie passt das Modell der US-Stadt zur heutigen Wirklichkeit?",
+    "paragraphs": [
+      "Während klassische Modelle der Chicagoer Schule das Wachstum US-amerikanischer Städte in Ringen, Sektoren oder frühen Kernen erklärten, beschreibt das aktuelle nordamerikanische Stadtmodell eine stark zersiedelte, polyzentrische Autostadt: Im Zentrum steht der Central Business District (CBD) mit Hochhäusern, Banken und Büros, umgeben von Übergangs- und älteren Wohnvierteln (teils mit Verfall, teils heute wieder gentrifiziert).",
+      "Weit draußen im Umland prägen ausgedehnte Suburbs mit Einfamilienhäusern, ‚Gated Communities‘ (bewachten Wohnanlagen) und selbstständige ‚Edge Cities‘ an Autobahnkreuzen das Stadtbild – dort ballen sich Einkaufszentren, Büroparks und Arbeitsplätze außerhalb des alten Zentrums. Zwischen Innenstadt und Suburbs zeigen sich scharfe Stadt-Land-Gegensätze sowie ethnische und soziale Segregation: Haushalte trennen sich nach Einkommen und Herkunft in deutlich getrennte Viertel.",
+      "Einige wenige US-Metropolen – allen voran New York (und in enger Vernetzung Chicago oder Los Angeles) – ragen als ‚Global Cities‘ (nach Saskia Sassen) heraus: Nicht allein ihre Einwohnerzahl macht sie dazu, sondern die Bündelung strategischer Steuerungsfunktionen, Börsen und wissensintensiver Unternehmensdienste (Advanced Producer Services wie Investmentbanken, Kanzleien, Wirtschaftsprüfer). Zugleich vertieft genau diese globale Elite die soziale Polarisierung vor Ort zwischen Spitzeneinkommen und Niedriglohn-Dienstleistungen."
+    ],
+    "workedExample": "Vergleichst du ein klassisches Stadtmodell mit dem Luftbild von Los Angeles oder Atlanta, bestätigen sich CBD, riesige Autobahnkreuze mit Edge Cities und getrennte Suburbs – Abweichungen zeigen jedoch wiederbelebte Innenstadtviertel (Reurbanisierung) und neue gemischte Knotenpunkte an Nahverkehrslinien.",
+    "takeaway": "Moderne US-Städte sind polyzentrisch zersiedelt und sozial stark segregiert; Global Cities wie New York verknüpfen weltweite Wirtschaftskontrolle mit wachsender sozialer Polarisierung vor Ort.",
+    "sourceIds": ["lehrplan", "bpb-usa", "census-usa"],
+    "figures": ["us-stadtmodell"],
+    "quiz": {
+      "question": "Was kennzeichnet eine ‚Global City‘ im Sinn der Stadtgeographie (nach Saskia Sassen) im Kern?",
+      "answer": "Sie bündelt Steuerungs- und Finanzfunktionen sowie hochspezialisierte Unternehmensdienste (APS) für die Weltwirtschaft",
+      "wrong": [
+        "Jede Stadt mit mindestens einer Million Einwohnern zählt automatisch ohne Wirtschaftsbezug als Global City",
+        "Sie besteht ausschließlich aus landwirtschaftlichen Betrieben und kleinen Wochenmärkten"
+      ],
+      "explanation": "Entscheidend für eine Global City ist nicht bloße Einwohnergröße (Megacity), sondern ihre strategische Steuerungsrolle durch Banken, Kanzleien und Konzernzentralen."
+    },
+    "transferCheck": {
+      "question": "Am Schnittpunkt zweier vielspuriger Highways außerhalb der Kernstadt entstehen ein großes Einkaufszentrum, vier Bürotürme und ein Technologiepark. Welcher Fachbegriff beschreibt diesen Typ im modernen US-Stadtmodell?",
+      "answer": "Edge City – ein eigenständiges sekundäres Wirtschafts- und Dienstleistungszentrum im suburbanen Raum",
+      "wrong": [
+        "Historische Altstadt mit mittelalterlicher Stadtmauer",
+        "Unerschlossene Nationalpark-Wildnis ohne Verkehrsanbindung"
+      ],
+      "explanation": "Edge Cities ziehen Arbeitsplätze und Einzelhandel aus der Kernstadt an Verkehrsknoten im Umland und machen die Metropole polyzentrisch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elemente der nordamerikanischen Stadt einordnen",
+      "instruction": "Ordne die sechs Raummerkmale jeweils dem passenden Teilbereich der US-Stadtstruktur zu.",
+      "categories": ["Kernstadt (CBD & Wandel)", "Suburbia, Edge Cities & Zersiedelung", "Segregation & Global-City-Polarisierung"],
+      "entries": [
+        { "text": "Hochhauscluster mit Finanzzentralen, Kanzleien und hohen Bodenpreisen im historischen Stadtkern", "target": 0, "feedback": "Der CBD bildet den kommerziellen und symbolischen Mittelpunkt." },
+        { "text": "Ausgedehnte Einfamilienhaus-Teppiche, Drive-in-Infrastruktur und Büroparks am Autobahnkreuz", "target": 1, "feedback": "Suburbanisierung und Edge Cities beruhen auf hohem Flächenverbrauch und Pkw-Abhängigkeit." },
+        { "text": "Umzäunte Gated Communities mit privatem Wachdienst neben benachteiligten Problemvierteln", "target": 2, "feedback": "Räumliche Abschottung verschärft soziale und ethnische Trennlinien." },
+        { "text": "Aufwertung innenstadtnaher Lagerhallen zu teuren Lofts für junge Akademiker (Gentrifizierung)", "target": 0, "feedback": "Aktuelle Reurbanisierung wertet Teile der früheren Transition Zone gezielt auf." },
+        { "text": "Schrumpfende Steuerbasis in ländlich-kleinstädtischen Regionen abseits der Metropolachsen", "target": 2, "feedback": "Starke Stadt-Land-Gegensätze vertiefen regionale Einkommens- und Versorgungslücken." },
+        { "text": "Täglicher Pendelverkehr zwischen Wohn-Suburb und Arbeitsplatz in einer peripheren Edge City", "target": 1, "feedback": "Polyzentrische Zentren verändern Pendelströme von der reinen Sternform zu Querverbindungen." }
+      ],
+      "conclusion": "Das moderne US-Stadtmodell verbindet polyzentrische Zersiedelung mit tiefen sozialen Gegensätzen und einzelnen globalen Steuerungszentren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe zwei wesentliche Merkmale des aktuellen nordamerikanischen Stadtmodells und prüfe an einem Punkt, wie sich ein Modell im Luftbild überprüfen lässt.",
+        "hints": [
+          "Nenne CBD, Suburbs/Edge Cities und Segregation.",
+          "Erkläre, woran man im Luftbild (Straßenraster, Flächenverbrauch, Zentren) Modell und Abweichung erkennt."
+        ],
+        "model": "Typisch für das aktuelle US-Stadtmodell sind die starke Suburbanisierung mit riesigen Einfamilienhaus-Rastern sowie polyzentrische Edge Cities an Autobahnknoten neben einem hochverdichteten CBD. Im Luftbild lässt sich das Modell gut überprüfen, indem man die Flächenausdehnung von Parkplätzen, Shopping-Malls und Ringautobahnen misst und schaut, ob der Innenstadtbereich tatsächlich verödet ist oder neue Wohnhochhäuser entstanden sind.",
+        "criteria": [
+          "Ich beschreibe mindestens zwei zentrale Elemente des modernen US-Stadtmodells.",
+          "Ich erkläre konkrete Prüfmerkmale für den Abgleich mit einem realen Luftbild.",
+          "Ich beachte mögliche Abweichungen zwischen Modell und Wirklichkeit."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre am Beispiel New York, warum Global Cities gleichzeitig Magneten für weltweiten Reichtum und Schauplätze scharfer sozialer Polarisierung sind.",
+        "hints": [
+          "Verbinde hochbezahlte APS-Arbeitsplätze (Finanzen, Beratung, Tech) mit deren Wirkung auf Mieten.",
+          "Zeige die Lage der oft gering entlohnten Serviceberufe auf, die die Stadt am Laufen halten."
+        ],
+        "model": "In einer Global City wie New York konzentrieren sich internationale Banken, Konzernzentralen und wissensintensive Unternehmensdienste, deren Spitzenverdiener enorme Summen für Wohnraum ausgeben können – das treibt Mieten und Lebenshaltungskosten massiv hoch. Gleichzeitig braucht genau diese Elite hunderttausende Arbeitskräfte in Gastronomie, Reinigung, Pflege, Bau und Lieferdiensten, deren niedrige Löhne oft kaum für eine Wohnung in der Stadt reichen – so wächst im selben Stadtraum neben Reichtum Armut und soziale Segregation.",
+        "criteria": [
+          "Ich begründe die Konzentration einkommensstarker Branchen (APS) in der Global City.",
+          "Ich erkläre den Anstieg von Mieten und Gentrifizierung.",
+          "Ich stelle den Zusammenhang zum großen Niedriglohnsektor her."
+        ]
+      }
+    }
+  },
+  {
+    "id": "usa-disparitaeten-migration-heimatraum",
+    "lb": 3,
+    "title": "Regionale Disparitäten, Migration und kulturelle Einflüsse",
+    "period": "Geo11 LB 3 · Bevölkerung & Kultur",
+    "intro": "Warum ziehen Millionen US-Bürger vom Norden in den Süden, wie verändert Zuwanderung die USA – und wo begegnet dir US-Kultur täglich in Bayern?",
+    "paragraphs": [
+      "Die Vereinigten Staaten zeichnen sich durch außerordentlich hohe räumliche Mobilität aus. Über Jahrzehnte hinweg verlagerten sich Bevölkerung und Arbeitsplätze im Zuge der Binnenmigration vom älteren industriellen ‚Frost Belt‘ im Nordosten in den wirtschaftlich dynamischeren, wärmeren ‚Sun Belt‘ (etwa nach Texas, Florida, Arizona oder North Carolina).",
+      "Gleichzeitig bleiben die USA das klassische Einwanderungsland: Zuwanderung – besonders aus Lateinamerika und Asien – verjüngt die Bevölkerung, verändert die sprachliche Vielfalt ganzer Bundesstaaten (etwa im Südwesten) und sichert Arbeitskräfte für Landwirtschaft, Bau, Pflege sowie Hightech-Forschung. Dem stehen teils große regionale und ethnische Disparitäten bei Einkommen, Lebenserwartung, Infrastruktur und Gesundheitszugang gegenüber – besonders zwischen boomenden Metropolküsten und strukturschwachen ländlichen Grafschaften.",
+      "Die starke globale Ausstrahlung der USA zeigt sich auch im bayerischen Heimatraum: Von Alltagssprache, Film, Musik und Sport bis zu digitalen Plattformen, Softwarestandards und Fast-Food-Ketten wirken US-kulturelle und wirtschaftliche Einflüsse direkt vor Ort. Zugleich zeigen regionale Kulturinitiativen, eigene Medien und lokale Gastronomie eine bewusste Mischung aus globaler Übernahme und heimischer Eigenständigkeit."
+    ],
+    "workedExample": "Zwischen 2010 und 2020 legten Bundesstaaten im Sun Belt wie Texas und Florida um über 14 % Einwohner zu, während einzelne alte Industriestandorte im Nordosten und abgelegene ländliche Counties Einwohner verloren und überalterten.",
+    "takeaway": "Hohe Binnenmobilität in den Sun Belt, anhaltende Einwanderung und starke Disparitäten zwischen Boom-Metropolen und Abwanderungsräumen prägen die USA – während ihre Kultur auch unseren Alltag beeinflusst.",
+    "sourceIds": ["lehrplan", "census-usa", "bpb-usa", "bpb-migration"],
+    "figures": ["usa-migration-disparitaeten"],
+    "quiz": {
+      "question": "Welche Richtung beschreibt die langfristig prägende Binnenmigration innerhalb der USA am zutreffendsten?",
+      "answer": "Vom älteren Industrie- und Kältegürtel im Nordosten (Frost Belt) in die Wachstumsstaaten des Südens und Westens (Sun Belt)",
+      "wrong": [
+        "Nahezu vollständig aus allen Großstädten in unerschlossene Gletschertäler Alaskas",
+        "Ausschließlich von der Pazifikküste zurück in verlassene Kohlezechen der Appalachen"
+      ],
+      "explanation": "Neue Industrieparks, niedrigere Lebenshaltungskosten und mildes Klima zogen Millionen Haushalte aus dem Nordosten in den Sun Belt."
+    },
+    "transferCheck": {
+      "question": "Warum bleiben regionale Disparitäten in den USA trotz sehr hoher gesamtwirtschaftlicher Leistungsfähigkeit oft stark ausgeprägt?",
+      "answer": "Boomende Wissenscluster und wohlhabende Vorstädte stehen deindustrialisierten Gebieten sowie dünn besiedelten ländlichen Räumen gegenüber",
+      "wrong": [
+        "Weil US-Bundesstaaten gesetzlich exakt identische Durchschnittslöhne erzwingen",
+        "Weil es in den gesamten USA außerhalb von New York keinerlei Städte oder Kliniken gibt"
+      ],
+      "explanation": "Wissensökonomie konzentriert hohe Einkommen räumlich stark, während ehemalige Bergbau-, Industrie- oder reine Agrargebiete oft zurückfallen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Migrations- und Kulturprozesse rund um die USA einordnen",
+      "instruction": "Ordne die sechs Befunde dem jeweils passenden Prozess zu.",
+      "categories": ["Binnenmigration (Frost → Sun Belt)", "Einwanderung & Disparitäten", "Kulturelle Prägung im Heimatraum"],
+      "entries": [
+        { "text": "Umzug junger Familien und Ruheständler von Ohio oder Michigan nach Texas und Arizona", "target": 0, "feedback": "Arbeitsplätze im Süden und wärmeres Klima lösen eine anhaltende Nord-Süd-Wanderung aus." },
+        { "text": "Zweisprachige Verwaltungsschilder und dynamisches Bevölkerungswachstum durch Zuwanderung im Südwesten", "target": 1, "feedback": "Internationale Migration verjüngt Altersstrukturen und prägt das Kulturleben vieler Bundesstaaten." },
+        { "text": "Alltägliche Nutzung von Anglizismen, US-Streamingplattformen und Social-Media-Apps in Bayern", "target": 2, "feedback": "US-Unternehmen und Popkultur setzen weltweit gewohnte Medienstandards bis in unseren Alltag." },
+        { "text": "Schließende Krankenhäuser und geringe Einkommen in strukturschwachen ländlichen Bezirken", "target": 1, "feedback": "Abseits der Metropolen verschärfen Abwanderung und geringe Steuerkraft die Versorgungslage." },
+        { "text": "Verlagerung neuer Zulieferwerke aus dem Nordosten in niedrig besteuerte Südstaaten", "target": 0, "feedback": "Industrieansiedlungen und niedrigere Auflagen ziehen Erwerbsmigranten in den Sun Belt." },
+        { "text": "Übernahme bestimmter Konsum- oder Festbräuche neben der Pflege bayerischer Traditionen", "target": 2, "feedback": "Globale Kultureinflüsse verbinden sich vor Ort oft selektiv mit regionalen Gewohnheiten." }
+      ],
+      "conclusion": "Wanderungen prägen nicht nur die Landkarte der USA, sondern wirken über Wirtschaft und Kultur weltweit fort."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an zwei Ursachen, warum die Staaten des Sun Belt seit Jahrzehnten deutlich stärker wachsen als alte Industrieregionen im Nordosten der USA.",
+        "hints": [
+          "Berücksichtige wirtschaftliche Faktoren (neue Branchen, Steuern, Grundstückspreise) und weiche Faktoren (Klima, Lebensqualität).",
+          "Zeige auch auf, welche Bevölkerungsgruppen besonders häufig umziehen."
+        ],
+        "model": "Erstens siedelten sich im Sun Belt (z. B. Texas, Florida, North Carolina) viele Unternehmen aus Luftfahrt, Energie, Handel und IT wegen niedrigerer Steuern, günstigerer Flächen und moderner Infrastruktur an – das schuf Millionen neuer Arbeitsplätze. Zweitens ziehen das ganzjährig mildere Klima sowie niedrigere Wohnkosten im Vergleich zu Metropolen des Nordostens sowohl junge Erwerbstätige als auch Ruheständler an.",
+        "criteria": [
+          "Ich nenne einen wirtschaftlichen Pull-Faktor für den Sun Belt.",
+          "Ich nenne einen klimatischen oder lebensqualitätsbezogenen Faktor.",
+          "Ich stelle die Kontrastentwicklung zum Nordosten (Frost/Rust Belt) dar."
+        ]
+      },
+      "2": {
+        "prompt": "Spiegle kulturelle Einflüsse der USA in deinem eigenen Heimatraum: Wo empfindest du diese als Bereicherung, und wo lohnt ein kritischer Blick?",
+        "hints": [
+          "Denke an digitale Plattformen, Musik, Sport oder Ernährung vor Ort.",
+          "Prüfe kulturelle Vielfalt vs. Marktmacht einzelner US-Plattformen."
+        ],
+        "model": "In unserem Alltag bereichern US-Einflüsse über weltweite Musik, Wissenschaftsaustausch, Basketball- oder Filmschaffen den kulturellen Horizont und erleichtern über englische Fachbegriffe internationale Verständigung. Kritisch lohnt sich der Blick dort, wo wenige US-Datenkonzerne den lokalen Werbe- und Nachrichtenmarkt verdrängen oder stark verarbeitete Fast-Food-Gewohnheiten gesunde regionale Angebote zurückdrängen.",
+        "criteria": [
+          "Ich nenne konkrete Beispiele für US-Einflüsse in meinem Alltag.",
+          "Ich begründe mindestens einen positiven Impuls.",
+          "Ich reflektiere kritisch über mögliche Abhängigkeiten oder Verdrängung vor Ort."
+        ]
+      }
+    }
+  }
+]

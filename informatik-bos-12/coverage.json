@@ -1,0 +1,2410 @@
+{
+  "schema": 1,
+  "checked": "2026-12-14",
+  "school_type": "bos",
+  "grade": 12,
+  "subject": "informatik",
+  "curriculum": {
+    "W": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/informatik/abu-s-w-gh",
+      "label": "Informatik 12 (Profilfach W, vertiefendes Wahlpflichtfach IW, erweiterndes Wahlpflichtfach S, ABU, GH)",
+      "snapshot": "tests/fixtures/curriculum-w.html.gz",
+      "curriculum_sha256": "97330d1959d9f96a9d259c54676248e4caaa288fc3e4450a0c3e38af9bfca5b7"
+    },
+    "T": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/informatik/wahl-t-iw",
+      "label": "Informatik 12 (vertiefendes Wahlpflichtfach T)",
+      "snapshot": "tests/fixtures/curriculum-t.html.gz",
+      "curriculum_sha256": "7e9609c12c5fe3ed47c3d85289e6d48786e8a9080b555cd5d922e000dcdfd387"
+    }
+  },
+  "areas": [
+    {
+      "track": "W",
+      "lb": "1",
+      "title": "Entwicklung relationaler Datenbanken",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "title": "Implementierung und Nutzung relationaler Datenbanken",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "title": "Datenmanagement in relationalen Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "title": "Gesellschaft und Informatik (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "title": "Technische Grundlagen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "title": "Netzwerke realisieren (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "title": "Visualisierung von Daten (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "title": "Grundlagen der Softwareentwicklung (optional)",
+      "hours": 24
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "title": "Prozedurale Programmierung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "title": "Objektorientierte Programmierung (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "title": "Gestaltung von IT-Anwendungen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "title": "Modellbildung und Simulation (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "title": "Objektorientierte Analyse (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "title": "ERP-Systeme – Finanzbuchhaltung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "title": "ERP-Systeme - Material- und Produktionswirtschaft (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "title": "IT-Projekt (optional)",
+      "hours": 24
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "title": "Grundlagen der Softwareentwicklung",
+      "hours": 24
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "title": "Entwicklung relationaler Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "title": "Implementierung und Nutzung relationaler Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "title": "Datenmanagement in relationalen Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "title": "Gesellschaft und Informatik (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "title": "Technische Grundlagen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "title": "Netzwerke realisieren (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "title": "Visualisierung von Daten (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "title": "Prozedurale Programmierung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "title": "Objektorientierte Programmierung (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "title": "Gestaltung von IT-Anwendungen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "title": "ERP-Systeme – Finanzbuchhaltung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "title": "ERP-Systeme – Material- und Produktionswirtschaft (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "title": "IT-Projekt (optional)",
+      "hours": 24
+    }
+  ],
+  "rows": [
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 1,
+      "competence": "identifizieren die grundlegenden Probleme der Datenverarbeitung in tabellarischen Listen, um die Notwendigkeit einer relationalen Datenbank abzuleiten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-listen-anomalien"
+      ],
+      "evidence": "Erklärung, 3-teiliges Schaubild, Redundanz- und Anomalie-Simulator sowie Rechen- und Fallaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 2,
+      "competence": "ermitteln anhand der Anforderungen unterschiedlicher Benutzergruppen die Ebenen der klassischen Datenbankarchitektur.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 3,
+      "competence": "analysieren konkrete Sachverhalte anhand von Anforderungsbeschreibungen und verschaffen sich einen Grobüberblick über den vorhandenen Datenbestand mithilfe von Skizzen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 4,
+      "competence": "strukturieren Daten nach ihrer Zusammengehörigkeit, setzen Datengruppen zueinander in Beziehung und erstellen grafische Datenmodelle gemäß den Anforderungen relationaler Datenbanken.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 5,
+      "competence": "nutzen gezielt Möglichkeiten zur Erhöhung der Datenintegrität, um die Fehleranfälligkeit zu reduzieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-normalformen"
+      ],
+      "evidence": "Normalformen 1–3 sowie Domänen-, Entitäts- und referenzielle Integrität im Normalisierungs-Prüfer und Fallaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 1,
+      "competence": "übertragen die entworfenen Datenbankmodelle in eine Datenbanksoftware, indem sie Tabellen und deren Beziehungen zueinander anlegen und Daten eingeben.",
+      "status": "supported",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ],
+      "evidence": "Die App vermittelt Tabellenerstellung, Schlüssel-Reihenfolge und SQL-Grundlagen; die praktische Eingabe im konkreten DBMS (z. B. LibreOffice Base/Access) erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 2,
+      "competence": "kombinieren Daten anforderungsorientiert anhand realistischer Fälle in Form von einfachen Abfragen, um zielgerichtet Informationen aus einer relationalen Datenbank zu gewinnen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ],
+      "evidence": "Interaktives SQL-SELECT/WHERE/ORDER-BY-Labor mit Parametern sowie Berechnungs- und Schlüsselwortaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 3,
+      "competence": "optimieren die Informationsgewinnung, indem sie komplexere Abfragen erstellen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-sql-join-aggregation"
+      ],
+      "evidence": "Interaktives JOIN-, GROUP-BY-, HAVING- und UPDATE-Aktionsabfrage-Labor sowie Fall- und Schlüsselwortaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 1,
+      "competence": "planen und implementieren ergonomische Benutzeroberflächen zur Datenverwaltung auf Grundlage erstellter Abfragen. Hierbei berücksichtigen sie auch die Navigation innerhalb der Datenbank.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-formulare-navigation"
+      ],
+      "evidence": "Die App trainiert Formularplanung (Haupt-/Unterformular, Kombinationsfeld, Navigation) im Entwerfer; die konkrete Umsetzung im Schul-DBMS erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 2,
+      "competence": "planen und implementieren anwendungsorientierte Druckausgaben (z. B. Rechnungen) in klar gegliederter, übersichtlicher Form auf Grundlage der erstellten Abfragen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ],
+      "evidence": "Die App vermittelt Berichtsgliederung (Kopf/Detail/Gruppenfuß) und Bruttoberechnung; das Gestalten realer Berichte erfolgt im Schul-DBMS."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 3,
+      "competence": "optimieren das Datenmanagement, indem sie die erstellten Lösungen und Lösungsstrategien anhand der Kriterien eines Praxiseinsatzes der Datenbank vergleichen. Die Lösungen bewerten sie kritisch und geben in wertschätzender Weise Rückmeldung.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ],
+      "evidence": "Die App schult Praxiskriterien und wertschätzendes Feedback an Fallbeispielen; der gegenseitige Austausch realer Datenbanklösungen bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 1,
+      "competence": "analysieren die Bedeutung der Informatik für die moderne Gesellschaft. Dazu stellen sie dar, wie verschiedenste Lebensbereiche – vom privaten Umfeld über den künftigen Arbeitsplatz bis zur Politik – von Informationstechnologien profitieren bzw. beeinflusst werden.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ],
+      "evidence": "Analyse von Privatleben, Arbeitsplatz und Politik sowie Netiquette-Kompass und Fallaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 2,
+      "competence": "beachten beim Erstellen von Dokumenten die Rechte Dritter, um Verletzungen des Urheber- bzw. Persönlichkeitsrechts zu vermeiden.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ],
+      "evidence": "Urheberrecht, CC-Lizenzen, Recht am eigenen Bild und Transport-/Ende-zu-Ende-Verschlüsselung im Prüfer und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 3,
+      "competence": "nutzen eine „Netiquette“ für den Austausch im digitalen Raum, um respektvoll und adressatengerecht zu kommunizieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ],
+      "evidence": "Analyse von Privatleben, Arbeitsplatz und Politik sowie Netiquette-Kompass und Fallaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 4,
+      "competence": "schützen ihre privaten Daten bei der Nutzung von Informationssystemen, um dem Zugriff Unbefugter vorzubeugen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ],
+      "evidence": "Urheberrecht, CC-Lizenzen, Recht am eigenen Bild und Transport-/Ende-zu-Ende-Verschlüsselung im Prüfer und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 1,
+      "competence": "nutzen ihre Kenntnisse über die wesentlichen Entwicklungsschritte in der Computertechnik, um aktuelle technologische Entwicklungen zu bewerten und Perspektiven für die künftige Entwicklung abzuleiten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ],
+      "evidence": "Meilensteine der Computertechnik und interaktiver Von-Neumann-/Befehlszyklus-Simulator mit Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 2,
+      "competence": "analysieren die grundlegende Architektur von Computeranlagen, konkretisieren die Funktionsweise der einzelnen Bestandteile und deren Kommunikation untereinander, um die Arbeitsabläufe in einer Computeranlage zu identifizieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ],
+      "evidence": "Meilensteine der Computertechnik und interaktiver Von-Neumann-/Befehlszyklus-Simulator mit Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 3,
+      "competence": "bauen einen Computer aus einzelnen Komponenten auf und installieren ein Betriebssystem, um das Zusammenspiel in Rechnersystemen zu veranschaulichen und Berührungsängste mit dem „Innenleben“ eines Computers zu reduzieren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ],
+      "evidence": "Die App bereitet Komponenten, EVA-Prinzip, BIOS/UEFI, Betriebssystem und Treiberdiagnose vor; der physische PC-Aufbau und die reale OS-Installation finden im Fachraum statt."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 1,
+      "competence": "analysieren aktuelle Netzwerkhardware nach technischen, wirtschaftlichen und ökologischen Kriterien und stellen ihre Funktionsweise in den grundlegenden Netzwerktopologien dar.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ],
+      "evidence": "Topologie- und Ausfall-Simulator (Bus, Stern, Baum, Masche), Hardwarevergleich (Hub/Switch/Router/WLAN/Server) und Berechnungsaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 2,
+      "competence": "begründen die Notwendigkeit von Schutzmaßnahmen in Netzwerken und bewerten unterschiedliche Maßnahmen nach Umsetzbarkeit und Wirksamkeit",
+      "status": "implemented",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Firewall, Proxy, statische IP, Rollenvergabe und Protokolle im Schutz- und Energieplaner mit Bewertungsaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 3,
+      "competence": "analysieren Systemanforderungen an Netzwerke und entwickeln auf kooperative und arbeitsteilige Weise fallbezogene Lösungsansätze.",
+      "status": "supported",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Die App trainiert Netzplanung, Energiebilanz (kWh) und Nachhaltigkeitsbewertung; kooperative arbeitsteilige Projektplanung realer Netze erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 4,
+      "competence": "planen den Aufbau eines einfachen Netzwerks und begründen und bewerten die jeweiligen Lösungsansätze im Hinblick auf Umsetzbarkeit und Nachhaltigkeit.",
+      "status": "supported",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Die App trainiert Netzplanung, Energiebilanz (kWh) und Nachhaltigkeitsbewertung; kooperative arbeitsteilige Projektplanung realer Netze erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 1,
+      "competence": "bereiten Daten unter Nutzung geeigneter Methoden für weitere Analysen auf.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ],
+      "evidence": "Datenpipeline (Filterung, Sortierung, Aggregation) und maßstäbliches Live-Histogramm mit Berechnungs- und Diagrammaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 2,
+      "competence": "visualisieren aufbereitete Daten, um Zusammenhänge darzustellen und zielgruppenorientierte Informationen zu generieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ],
+      "evidence": "Datenpipeline (Filterung, Sortierung, Aggregation) und maßstäbliches Live-Histogramm mit Berechnungs- und Diagrammaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 1,
+      "competence": "analysieren einfache Problemstellungen aus der Wirtschaft, Mathematik oder Technik und modellieren geeignete Lösungen mithilfe programmorientierter Darstellungen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ],
+      "evidence": "Interaktiver PAP-/Struktogramm-Umschalter an Zinseszins, quadratischer Gleichung und Bewegung sowie Rechenaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 2,
+      "competence": "verwenden Grundfunktionen und Kontrollstrukturen einer modernen Programmiersprache, um gegebene programmorientierte Darstellungen mittels eigener Programme zu implementieren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-se-datentypen-operatoren",
+        "inf12-se-verzweigungen-schleifen"
+      ],
+      "evidence": "Die App trainiert Datentypen, Operatoren, Verzweigungen und Schleifen im Tracer sowie Rechenaufgaben; das eigenständige Kompilieren in einer IDE ergänzt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 3,
+      "competence": "erstellen übersichtliche Programmtexte und dokumentieren zentrale Elemente ihrer Programme unter Verwendung von Kommentaren, um die Lesbarkeit und Wiederverwendbarkeit zu gewährleisten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ],
+      "evidence": "Lesbare Bezeichner, zweckorientierte Kommentare und Code-Qualität in Beispielen, Labor und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 4,
+      "competence": "testen die erstellten Programme unter Beachtung der zugrunde liegenden Problemstellung anhand von Testfällen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ],
+      "evidence": "Systematische Testfälle (Normal-, Grenz- und Fehlerfälle) im interaktiven Testprotokoll-Prüfer und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 1,
+      "competence": "zerlegen komplexe Problemstellungen aus der Wirtschaft, Mathematik oder Technik in geeignete Teilprobleme, um die Überschaubarkeit zu erhöhen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Top-down-Zerlegung in Teilfunktionen mit klaren Schnittstellen im Funktions- und Scope-Labor."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 2,
+      "competence": "implementieren diese Teilprobleme mittels selbst erstellter Funktionen in einer modernen Programmiersprache.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Die App schult Funktionen, Parameter, Rückgabewerte, Scope (lokal/global) und Verifikation; die Umsetzung eigener Quellcodedateien in einer IDE erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 3,
+      "competence": "fassen die Implementierungen der Teilprobleme in einem Programm zusammen und verifizieren die korrekte Lösung der ursprünglichen Problemstellung.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Die App schult Funktionen, Parameter, Rückgabewerte, Scope (lokal/global) und Verifikation; die Umsetzung eigener Quellcodedateien in einer IDE erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 1,
+      "competence": "verwenden Objekte vorgegebener Klassen zum Lösen einführender Aufgaben, um die einfache Abbildbarkeit der Realität in der objektorientierten Programmierung zu erkennen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 2,
+      "competence": "analysieren reale und abstrakte Objekte aus der Wirtschaft, Mathematik oder Technik und erstellen die zugehörigen Klassendiagramme.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 3,
+      "competence": "implementieren ausgehend von Klassendiagrammen eigene Klassen in einer objektorientierten Programmiersprache. Sie testen ihre Implementierung unter Verwendung instanziierter Objekte.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 4,
+      "competence": "leiten von vorgegebenen Basisklassen eigene Klassen ab, um die einfache Erweiterbarkeit unter dem Aspekt der Spezialisierung zu erfahren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ],
+      "evidence": "Die App vermittelt Klassenimplementierung, Objekt-Tests und Vererbung (Konto → Girokonto/Sparkonto); das Programmieren und Kompilieren in Java/C#/C++ erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 1,
+      "competence": "analysieren und beurteilen grafische Benutzeroberflächen (z. B. Internetseiten, Apps) im Hinblick auf die Nutzerfreundlichkeit und Barrierefreiheit für unterschiedliche Benutzergruppen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Live-WCAG-Kontrast- und Schriftgrößen-Labor sowie Aufgaben zu Softwareergonomie (ISO 9241-110) und Barrierefreiheit."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 2,
+      "competence": "nehmen in der Theorie Verbesserungen bei grafischen Benutzeroberflächen nach den Aspekten der Softwareergonomie und Barrierefreiheit vor, um zu einer nutzerfreundlichen Bedienung für alle Benutzergruppen zu gelangen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Live-WCAG-Kontrast- und Schriftgrößen-Labor sowie Aufgaben zu Softwareergonomie (ISO 9241-110) und Barrierefreiheit."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 3,
+      "competence": "optimieren das Erscheinungsbild von IT-Anwendungen gemäß den persönlichen Präferenzen, um ein komfortableres Arbeiten zu erreichen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Die App erklärt Vorlagen, Zoom und Grundeinstellungen; das Einrichten der eigenen Arbeitsumgebung erfolgt am Schul- oder Privatgerät."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 1,
+      "competence": "bilden einfache Vorgänge aus der Ökonomie, der Ökologie oder der Technik durch geeignete Modelle ab. Dazu beginnen sie mit der Analyse realer Systeme, erstellen geeignete Wortmodelle unter Beachtung der kausalen Zusammenhänge und konkretisieren diese schrittweise.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-mod-wirkungsplan-systeme"
+      ],
+      "evidence": "Wortmodell, Kausaldiagramm (+/−), Rückkopplungen und Flussdiagramm im interaktiven Baukasten und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 2,
+      "competence": "übertragen Modelle und Diagramme in eine Anwendungssoftware zur Modellbildung und führen die Simulation unter Variation der Parameter durch.",
+      "status": "supported",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ],
+      "evidence": "Das Simulations- und Graphen-Labor erlaubt Live-Parametervariation an 4 Modelltypen; der Einsatz einer schulischen Modellbildungssoftware ergänzt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 3,
+      "competence": "überprüfen, beurteilen und bewerten die erstellten Modelle und ihre Simulationsergebnisse im Vergleich zum realen Prozess bzw. System, um ihr Abstraktions- und Urteilsvermögen zu schärfen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ],
+      "evidence": "Kritischer Abgleich von Simulationsergebnissen mit realen Systemgrenzen in Labor und Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 1,
+      "competence": "analysieren einfache fachliche Aufgabenstellungen aus ihrem Lebensumfeld unter objektorientierten Gesichtspunkten, um Anforderungen an das zugehörige Softwaresystem zu ermitteln.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ooa-klassen-usecase"
+      ],
+      "evidence": "UML-Perspektiven-Umschalter für Use-Case-, Klassen- (mit Assoziationen) und Aktivitätsdiagramm plus Analyse-Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 2,
+      "competence": "leiten aus den ermittelten Anforderungen Objekte sowie deren Attribute, Methoden und Assoziationen ab. Sie stellen das Ergebnis in Form von Klassendiagrammen dar.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ooa-klassen-usecase"
+      ],
+      "evidence": "UML-Perspektiven-Umschalter für Use-Case-, Klassen- (mit Assoziationen) und Aktivitätsdiagramm plus Analyse-Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 3,
+      "competence": "erstellen dynamische Modelle in grafischer Form, um Strukturen und Abläufe in Bezug auf die Objekte sowie die beteiligten Akteure zu erfassen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ooa-klassen-usecase"
+      ],
+      "evidence": "UML-Perspektiven-Umschalter für Use-Case-, Klassen- (mit Assoziationen) und Aktivitätsdiagramm plus Analyse-Aufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 1,
+      "competence": "analysieren den Zusammenhang zwischen Geschäftsprozessen und Integrierter Unternehmenssoftware (IUS) und bewerten den betriebswirtschaftlichen Nutzen einer integrierten Datenhaltung.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ],
+      "evidence": "Vergleich Insellösung vs. integrierte ERP-Datenhaltung mit Mandanten- und Stammdaten-Explorer."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 2,
+      "competence": "implementieren Stammdaten in einen bestehenden Mandanten einer IUS, um diese in bestehende Geschäftsprozesse einzubinden.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ],
+      "evidence": "Die App vermittelt Aufbau und Rolle von Debitoren, Kreditoren und Artikeln im Mandanten; die reale Erfassung erfolgt in der Schul-ERP-Instanz."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 3,
+      "competence": "bearbeiten Geschäftsfälle unter Nutzung einer Integrierten Unternehmenssoftware. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-fibu-geschaeftsfaelle"
+      ],
+      "evidence": "Der ERP-Geschäftsfall- und T-Konten-Simulator trainiert Belegfluss, Soll-Haben-Buchung und OP-Auswertung; das Buchen im realen Schul-Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "position": 1,
+      "competence": "analysieren Geschäftsprozesse im Bereich der Beschaffungs-, Produktions- und Absatzwirtschaft. Hierbei vernetzen sie die Daten der Finanzbuchhaltung mit den Daten der Material- und Produktionswirtschaft.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ],
+      "evidence": "Stücklisten-, Ressourcen- und Prozess-Explorer für Beschaffung, Produktion, Absatz und FiBu-Vernetzung."
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "position": 2,
+      "competence": "implementieren unter Anleitung alle notwendigen Daten und Ressourcen in einen bestehenden Mandanten einer Integrierten Unternehmenssoftware (IUS), um bestehende Geschäftsprozesse auf individuelle Anforderungen anzupassen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ],
+      "evidence": "Die App bereitet Stücklisten, Maschinen/Ressourcen und Artikel im Mandanten auf; das Einpflegen in den realen Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "position": 3,
+      "competence": "bearbeiten selbständig produktionswirtschaftliche Geschäftsfälle mit einer IUS. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-mapro-geschaeftsfaelle"
+      ],
+      "evidence": "Der MRP-Nettobedarfs-Simulator und Rechenaufgaben trainieren Disposition und Nachkalkulation; die Bearbeitung im realen ERP-Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 1,
+      "competence": "erfassen Problemstellungen mit konkretem Bezug zur Ausbildungsrichtung und organisieren sich in Arbeitsgruppen, um selbständig in Form eines Projekts informationstechnische Lösungen zu erarbeiten.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-vorgehensmodelle"
+      ],
+      "evidence": "Die App trainiert Projektorganisation, Lasten-/Pflichtenheft, Gantt-Planung und Vorgehensmodelle; die reale Teamarbeit erfolgt im Klassenprojekt."
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 2,
+      "competence": "wenden die Methoden des Projektmanagements zielorientiert an und arbeiten strukturiert.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-vorgehensmodelle"
+      ],
+      "evidence": "Die App trainiert Projektorganisation, Lasten-/Pflichtenheft, Gantt-Planung und Vorgehensmodelle; die reale Teamarbeit erfolgt im Klassenprojekt."
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 3,
+      "competence": "setzen die iterative Vorgehensweise lösungsorientiert ein und dokumentieren und evaluieren ihre Bearbeitungsschritte.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-evaluation-praesentation"
+      ],
+      "evidence": "Das Iterations- und Evaluations-Labor bereitet Dokumentation, Soll-Ist-Prüfung, Präsentation und wertschätzende Reflexion vor; reale Umsetzung und Vortrag bleiben im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 4,
+      "competence": "präsentieren die Projektergebnisse und reflektieren die Bearbeitung kritisch, aber wertschätzend.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-evaluation-praesentation"
+      ],
+      "evidence": "Das Iterations- und Evaluations-Labor bereitet Dokumentation, Soll-Ist-Prüfung, Präsentation und wertschätzende Reflexion vor; reale Umsetzung und Vortrag bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 1,
+      "competence": "analysieren einfache Problemstellungen aus der Wirtschaft, Mathematik oder Technik und modellieren geeignete Lösungen mithilfe programmorientierter Darstellungen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ],
+      "evidence": "Interaktiver PAP-/Struktogramm-Umschalter an Zinseszins, quadratischer Gleichung und Bewegung sowie Rechenaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 2,
+      "competence": "verwenden Grundfunktionen und Kontrollstrukturen einer modernen Programmiersprache, um gegebene programmorientierte Darstellungen mittels eigener Programme zu implementieren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-se-datentypen-operatoren",
+        "inf12-se-verzweigungen-schleifen"
+      ],
+      "evidence": "Die App trainiert Datentypen, Operatoren, Verzweigungen und Schleifen im Tracer sowie Rechenaufgaben; das eigenständige Kompilieren in einer IDE ergänzt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 3,
+      "competence": "erstellen übersichtliche Programmtexte und dokumentieren zentrale Elemente ihrer Programme unter Verwendung von Kommentaren, um die Lesbarkeit und Wiederverwendbarkeit zu gewährleisten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ],
+      "evidence": "Lesbare Bezeichner, zweckorientierte Kommentare und Code-Qualität in Beispielen, Labor und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 4,
+      "competence": "testen die erstellten Programme unter Beachtung der zugrunde liegenden Problemstellung anhand von Testfällen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ],
+      "evidence": "Systematische Testfälle (Normal-, Grenz- und Fehlerfälle) im interaktiven Testprotokoll-Prüfer und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 1,
+      "competence": "identifizieren die grundlegenden Probleme der Datenverarbeitung in tabellarischen Listen, um die Notwendigkeit einer relationalen Datenbank abzuleiten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-listen-anomalien"
+      ],
+      "evidence": "Erklärung, 3-teiliges Schaubild, Redundanz- und Anomalie-Simulator sowie Rechen- und Fallaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 2,
+      "competence": "ermitteln anhand der Anforderungen unterschiedlicher Benutzergruppen die Ebenen der klassischen Datenbankarchitektur.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 3,
+      "competence": "analysieren konkrete Sachverhalte anhand von Anforderungsbeschreibungen und verschaffen sich einen Grobüberblick über den vorhandenen Datenbestand mithilfe von Skizzen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 4,
+      "competence": "strukturieren Daten nach ihrer Zusammengehörigkeit, setzen Datengruppen zueinander in Beziehung und erstellen grafische Datenmodelle gemäß den Anforderungen relationaler Datenbanken.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ],
+      "evidence": "Drei-Ebenen-Architektur, Anforderungsanalyse, ER-Kardinalitäten (1:1, 1:n, n:m) und Abbildungsregeln im Labor und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 5,
+      "competence": "nutzen gezielt Möglichkeiten zur Erhöhung der Datenintegrität, um die Fehleranfälligkeit zu reduzieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-db-normalformen"
+      ],
+      "evidence": "Normalformen 1–3 sowie Domänen-, Entitäts- und referenzielle Integrität im Normalisierungs-Prüfer und Fallaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 1,
+      "competence": "übertragen die entworfenen Datenbankmodelle in eine Datenbanksoftware, indem sie Tabellen und deren Beziehungen zueinander anlegen und Daten eingeben.",
+      "status": "supported",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ],
+      "evidence": "Die App vermittelt Tabellenerstellung, Schlüssel-Reihenfolge und SQL-Grundlagen; die praktische Eingabe im konkreten DBMS (z. B. LibreOffice Base/Access) erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 2,
+      "competence": "kombinieren Daten anforderungsorientiert anhand realistischer Fälle in Form von einfachen Abfragen, um zielgerichtet Informationen aus einer relationalen Datenbank zu gewinnen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ],
+      "evidence": "Interaktives SQL-SELECT/WHERE/ORDER-BY-Labor mit Parametern sowie Berechnungs- und Schlüsselwortaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 3,
+      "competence": "optimieren die Informationsgewinnung, indem sie komplexere Abfragen erstellen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-sql-join-aggregation"
+      ],
+      "evidence": "Interaktives JOIN-, GROUP-BY-, HAVING- und UPDATE-Aktionsabfrage-Labor sowie Fall- und Schlüsselwortaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 1,
+      "competence": "planen und implementieren ergonomische Benutzeroberflächen zur Datenverwaltung auf Grundlage erstellter Abfragen. Hierbei berücksichtigen sie auch die Navigation innerhalb der Datenbank.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-formulare-navigation"
+      ],
+      "evidence": "Die App trainiert Formularplanung (Haupt-/Unterformular, Kombinationsfeld, Navigation) im Entwerfer; die konkrete Umsetzung im Schul-DBMS erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 2,
+      "competence": "planen und implementieren anwendungsorientierte Druckausgaben (z. B. Rechnungen) in klar gegliederter, übersichtlicher Form auf Grundlage der erstellten Abfragen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ],
+      "evidence": "Die App vermittelt Berichtsgliederung (Kopf/Detail/Gruppenfuß) und Bruttoberechnung; das Gestalten realer Berichte erfolgt im Schul-DBMS."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 3,
+      "competence": "optimieren das Datenmanagement, indem sie die erstellten Lösungen und Lösungsstrategien anhand der Kriterien eines Praxiseinsatzes der Datenbank vergleichen. Die Lösungen bewerten sie kritisch und geben in wertschätzender Weise Rückmeldung.",
+      "status": "supported",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ],
+      "evidence": "Die App schult Praxiskriterien und wertschätzendes Feedback an Fallbeispielen; der gegenseitige Austausch realer Datenbanklösungen bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 1,
+      "competence": "analysieren die Bedeutung der Informatik für die moderne Gesellschaft. Dazu stellen sie dar, wie verschiedenste Lebensbereiche – vom privaten Umfeld über den künftigen Arbeitsplatz bis zur Politik – von Informationstechnologien profitieren bzw. beeinflusst werden.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ],
+      "evidence": "Analyse von Privatleben, Arbeitsplatz und Politik sowie Netiquette-Kompass und Fallaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 2,
+      "competence": "beachten beim Erstellen von Dokumenten die Rechte Dritter, um Verletzungen des Urheber- bzw. Persönlichkeitsrechts zu vermeiden.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ],
+      "evidence": "Urheberrecht, CC-Lizenzen, Recht am eigenen Bild und Transport-/Ende-zu-Ende-Verschlüsselung im Prüfer und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 3,
+      "competence": "nutzen eine „Netiquette“ für den Austausch im digitalen Raum, um respektvoll und adressatengerecht zu kommunizieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ],
+      "evidence": "Analyse von Privatleben, Arbeitsplatz und Politik sowie Netiquette-Kompass und Fallaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 4,
+      "competence": "schützen ihre privaten Daten bei der Nutzung von Informationssystemen, um dem Zugriff Unbefugter vorzubeugen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ],
+      "evidence": "Urheberrecht, CC-Lizenzen, Recht am eigenen Bild und Transport-/Ende-zu-Ende-Verschlüsselung im Prüfer und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 1,
+      "competence": "nutzen ihre Kenntnisse über die wesentlichen Entwicklungsschritte in der Computertechnik, um aktuelle technologische Entwicklungen zu bewerten und Perspektiven für die künftige Entwicklung abzuleiten.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ],
+      "evidence": "Meilensteine der Computertechnik und interaktiver Von-Neumann-/Befehlszyklus-Simulator mit Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 2,
+      "competence": "analysieren die grundlegende Architektur von Computeranlagen, konkretisieren die Funktionsweise der einzelnen Bestandteile und deren Kommunikation untereinander, um die Arbeitsabläufe in einer Computeranlage zu identifizieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ],
+      "evidence": "Meilensteine der Computertechnik und interaktiver Von-Neumann-/Befehlszyklus-Simulator mit Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 3,
+      "competence": "bauen einen Computer aus einzelnen Komponenten auf und installieren ein Betriebssystem, um das Zusammenspiel in Rechnersystemen zu veranschaulichen und Berührungsängste mit dem „Innenleben“ eines Computers zu reduzieren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ],
+      "evidence": "Die App bereitet Komponenten, EVA-Prinzip, BIOS/UEFI, Betriebssystem und Treiberdiagnose vor; der physische PC-Aufbau und die reale OS-Installation finden im Fachraum statt."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 1,
+      "competence": "analysieren aktuelle Netzwerkhardware nach technischen, wirtschaftlichen und ökologischen Kriterien und stellen ihre Funktionsweise in den grundlegenden Netzwerktopologien dar.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ],
+      "evidence": "Topologie- und Ausfall-Simulator (Bus, Stern, Baum, Masche), Hardwarevergleich (Hub/Switch/Router/WLAN/Server) und Berechnungsaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 2,
+      "competence": "begründen die Notwendigkeit von Schutzmaßnahmen in Netzwerken und bewerten unterschiedliche Maßnahmen nach Umsetzbarkeit und Wirksamkeit.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Firewall, Proxy, statische IP, Rollenvergabe und Protokolle im Schutz- und Energieplaner mit Bewertungsaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 3,
+      "competence": "analysieren Systemanforderungen an Netzwerke und entwickeln auf kooperative und arbeitsteilige Weise fallbezogene Lösungsansätze.",
+      "status": "supported",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Die App trainiert Netzplanung, Energiebilanz (kWh) und Nachhaltigkeitsbewertung; kooperative arbeitsteilige Projektplanung realer Netze erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 4,
+      "competence": "planen den Aufbau eines einfachen Netzwerks und begründen und bewerten die jeweiligen Lösungsansätze im Hinblick auf Umsetzbarkeit und Nachhaltigkeit.",
+      "status": "supported",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ],
+      "evidence": "Die App trainiert Netzplanung, Energiebilanz (kWh) und Nachhaltigkeitsbewertung; kooperative arbeitsteilige Projektplanung realer Netze erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 1,
+      "competence": "bereiten Daten unter Nutzung geeigneter Methoden für weitere Analysen auf.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ],
+      "evidence": "Datenpipeline (Filterung, Sortierung, Aggregation) und maßstäbliches Live-Histogramm mit Berechnungs- und Diagrammaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 2,
+      "competence": "visualisieren aufbereitete Daten, um Zusammenhänge darzustellen und zielgruppenorientierte Informationen zu generieren.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ],
+      "evidence": "Datenpipeline (Filterung, Sortierung, Aggregation) und maßstäbliches Live-Histogramm mit Berechnungs- und Diagrammaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 1,
+      "competence": "zerlegen komplexe Problemstellungen aus der Wirtschaft, Mathematik oder Technik in geeignete Teilprobleme, um die Überschaubarkeit zu erhöhen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Top-down-Zerlegung in Teilfunktionen mit klaren Schnittstellen im Funktions- und Scope-Labor."
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 2,
+      "competence": "implementieren diese Teilprobleme mittels selbst erstellter Funktionen in einer modernen Programmiersprache.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Die App schult Funktionen, Parameter, Rückgabewerte, Scope (lokal/global) und Verifikation; die Umsetzung eigener Quellcodedateien in einer IDE erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 3,
+      "competence": "fassen die Implementierungen der Teilprobleme in einem Programm zusammen und verifizieren die korrekte Lösung der ursprünglichen Problemstellung.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ],
+      "evidence": "Die App schult Funktionen, Parameter, Rückgabewerte, Scope (lokal/global) und Verifikation; die Umsetzung eigener Quellcodedateien in einer IDE erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 1,
+      "competence": "verwenden Objekte vorgegebener Klassen zum Lösen einführender Aufgaben, um die einfache Abbildbarkeit der Realität in der objektorientierten Programmierung zu erkennen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 2,
+      "competence": "analysieren reale und abstrakte Objekte aus der Wirtschaft, Mathematik oder Technik und erstellen die zugehörigen Klassendiagramme.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 3,
+      "competence": "implementieren ausgehend von Klassendiagrammen eigene Klassen in einer objektorientierten Programmiersprache. Sie testen ihre Implementierung unter Verwendung instanziierter Objekte.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ],
+      "evidence": "Objekt- und Kapselungs-Inspektor (Klasse Tank mit Instanzen), UML-Klassendiagramm und Fachaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 4,
+      "competence": "leiten von vorgegebenen Basisklassen eigene Klassen ab, um die einfache Erweiterbarkeit unter dem Aspekt der Spezialisierung zu erfahren.",
+      "status": "supported",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ],
+      "evidence": "Die App vermittelt Klassenimplementierung, Objekt-Tests und Vererbung (Konto → Girokonto/Sparkonto); das Programmieren und Kompilieren in Java/C#/C++ erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 1,
+      "competence": "analysieren und beurteilen grafische Benutzeroberflächen (z. B. Internetseiten, Apps) im Hinblick auf die Nutzerfreundlichkeit und Barrierefreiheit für unterschiedliche Benutzergruppen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Live-WCAG-Kontrast- und Schriftgrößen-Labor sowie Aufgaben zu Softwareergonomie (ISO 9241-110) und Barrierefreiheit."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 2,
+      "competence": "nehmen in der Theorie Verbesserungen bei grafischen Benutzeroberflächen nach den Aspekten der Softwareergonomie und Barrierefreiheit vor, um zu einer nutzerfreundlichen Bedienung für alle Benutzergruppen zu gelangen.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Live-WCAG-Kontrast- und Schriftgrößen-Labor sowie Aufgaben zu Softwareergonomie (ISO 9241-110) und Barrierefreiheit."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 3,
+      "competence": "optimieren das Erscheinungsbild von IT-Anwendungen gemäß den persönlichen Präferenzen, um ein komfortableres Arbeiten zu erreichen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ],
+      "evidence": "Die App erklärt Vorlagen, Zoom und Grundeinstellungen; das Einrichten der eigenen Arbeitsumgebung erfolgt am Schul- oder Privatgerät."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 1,
+      "competence": "analysieren den Zusammenhang zwischen Geschäftsprozessen und Integrierter Unternehmenssoftware (IUS) und bewerten den betriebswirtschaftlichen Nutzen einer integrierten Datenhaltung.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ],
+      "evidence": "Vergleich Insellösung vs. integrierte ERP-Datenhaltung mit Mandanten- und Stammdaten-Explorer."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 2,
+      "competence": "implementieren Stammdaten in einen bestehenden Mandanten einer IUS, um diese in bestehende Geschäftsprozesse einzubinden.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ],
+      "evidence": "Die App vermittelt Aufbau und Rolle von Debitoren, Kreditoren und Artikeln im Mandanten; die reale Erfassung erfolgt in der Schul-ERP-Instanz."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 3,
+      "competence": "bearbeiten Geschäftsfälle unter Nutzung einer Integrierten Unternehmenssoftware. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-fibu-geschaeftsfaelle"
+      ],
+      "evidence": "Der ERP-Geschäftsfall- und T-Konten-Simulator trainiert Belegfluss, Soll-Haben-Buchung und OP-Auswertung; das Buchen im realen Schul-Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 1,
+      "competence": "analysieren Geschäftsprozesse im Bereich der Beschaffungs-, Produktions- und Absatzwirtschaft. Hierbei vernetzen sie die Daten der Finanzbuchhaltung mit den Daten der Material- und Produktionswirtschaft.",
+      "status": "implemented",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ],
+      "evidence": "Stücklisten-, Ressourcen- und Prozess-Explorer für Beschaffung, Produktion, Absatz und FiBu-Vernetzung."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 2,
+      "competence": "implementieren unter Anleitung alle notwendigen Daten und Ressourcen in einen bestehenden Mandanten einer Integrierten Unternehmenssoftware (IUS), um bestehende Geschäftsprozesse auf individuelle Anforderungen anzupassen.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ],
+      "evidence": "Die App bereitet Stücklisten, Maschinen/Ressourcen und Artikel im Mandanten auf; das Einpflegen in den realen Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 3,
+      "competence": "bearbeiten selbständig produktionswirtschaftliche Geschäftsfälle mit einer IUS. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "status": "supported",
+      "lessons": [
+        "inf12-erp-mapro-geschaeftsfaelle"
+      ],
+      "evidence": "Der MRP-Nettobedarfs-Simulator und Rechenaufgaben trainieren Disposition und Nachkalkulation; die Bearbeitung im realen ERP-Mandanten erfolgt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 1,
+      "competence": "erfassen Problemstellungen mit konkretem Bezug zur Ausbildungsrichtung und organisieren sich in Arbeitsgruppen, um selbständig in Form eines Projekts informationstechnische Lösungen zu erarbeiten.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-vorgehensmodelle"
+      ],
+      "evidence": "Die App trainiert Projektorganisation, Lasten-/Pflichtenheft, Gantt-Planung und Vorgehensmodelle; die reale Teamarbeit erfolgt im Klassenprojekt."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 2,
+      "competence": "wenden die Methoden des Projektmanagements zielorientiert an und arbeiten strukturiert.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-vorgehensmodelle"
+      ],
+      "evidence": "Die App trainiert Projektorganisation, Lasten-/Pflichtenheft, Gantt-Planung und Vorgehensmodelle; die reale Teamarbeit erfolgt im Klassenprojekt."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 3,
+      "competence": "setzen die iterative Vorgehensweise lösungsorientiert ein und dokumentieren und evaluieren ihre Bearbeitungsschritte.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-evaluation-praesentation"
+      ],
+      "evidence": "Das Iterations- und Evaluations-Labor bereitet Dokumentation, Soll-Ist-Prüfung, Präsentation und wertschätzende Reflexion vor; reale Umsetzung und Vortrag bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 4,
+      "competence": "präsentieren die Projektergebnisse und reflektieren die Bearbeitung kritisch, aber wertschätzend.",
+      "status": "supported",
+      "lessons": [
+        "inf12-proj-evaluation-praesentation"
+      ],
+      "evidence": "Das Iterations- und Evaluations-Labor bereitet Dokumentation, Soll-Ist-Prüfung, Präsentation und wertschätzende Reflexion vor; reale Umsetzung und Vortrag bleiben im Unterricht."
+    }
+  ],
+  "contents": [
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 1,
+      "content": "Redundanz, Inkonsistenz, Anomalien",
+      "lessons": [
+        "inf12-db-listen-anomalien"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 2,
+      "content": "Aufbau einer relationalen Datenbank, Abbildungsregeln",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 3,
+      "content": "Entwicklungsschritte zur Erstellung einer relationalen Datenbank",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 4,
+      "content": "Datenanalyse: semantisches Modell, relationales Modell",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 5,
+      "content": "Normalformen 1–3",
+      "lessons": [
+        "inf12-db-normalformen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 6,
+      "content": "Integritätsbedingungen",
+      "lessons": [
+        "inf12-db-normalformen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 1,
+      "content": "Bedienungsmodalitäten einer Datenbanksoftware",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 2,
+      "content": "Abfragen mit Kriterien, Parametern, Formeln, Funktionen und Aktionen in einer standardisierten Abfragesprache",
+      "lessons": [
+        "inf12-sql-tabellen-select",
+        "inf12-sql-join-aggregation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 1,
+      "content": "grafische Benutzeroberflächen, z. B. Formulare mit Haupt- und Unterformularen",
+      "lessons": [
+        "inf12-db-formulare-navigation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 2,
+      "content": "Druckausgaben, z. B. Berichte",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 1,
+      "content": "Einfluss sozialer Netzwerke auf Gesellschaft und Politik",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 2,
+      "content": "deutsches Urheberrecht, Creative-Common -Lizenzen",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 3,
+      "content": "Persönlichkeitsrecht, Recht am eigenen Bild",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 4,
+      "content": "adressatengerechte Kommunikation im digitalen Raum; Netiquette",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 5,
+      "content": "Verschlüsselung im Internet",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 1,
+      "content": "Entwicklungsgeschichte der Computertechnik",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 2,
+      "content": "grundlegende Rechnerarchitekturen",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 3,
+      "content": "Hardwarekomponenten",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 4,
+      "content": "Systemsoftware (BIOS, Betriebssystem, Treibersoftware)",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 5,
+      "content": "EVA-Prinzip",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 1,
+      "content": "Topologien (Bus, Stern, Baum, Masche)",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 2,
+      "content": "strukturierte Verkabelung",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 3,
+      "content": "grundlegende Protokolle und deren Einsatz",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 4,
+      "content": "Firewall, Proxy, statische IP, Rollenvergabe",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 5,
+      "content": "Emissionen, Stromverbrauch",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 1,
+      "content": "Methoden der Datenanalyse, z. B. Filterung, Sortierung, Aggregation",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 2,
+      "content": "Datenvisualisierung, z. B. Histogramm",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 1,
+      "content": "anwendungsbezogene Problemstellungen, z. B. Zinseszins, quadratische Gleichungen, Bewegungsvorgänge",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 2,
+      "content": "programmorientierte Darstellung, z. B. Struktogramm, Programmablaufplan",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 3,
+      "content": "Datentypen (Einfache Datentypen, Arten, Zuweisung)",
+      "lessons": [
+        "inf12-se-datentypen-operatoren"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 4,
+      "content": "Grundfunktionen (Operationen auf Datentypen, Ein- und Ausgabe)",
+      "lessons": [
+        "inf12-se-datentypen-operatoren"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 5,
+      "content": "Kontrollstrukturen (Ein-, Zwei- und Mehrfach-Verzweigung, Zähler- und bedingungsgesteuerte Schleifen)",
+      "lessons": [
+        "inf12-se-verzweigungen-schleifen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 6,
+      "content": "Softwaretests (einfache Testfälle)",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 7,
+      "content": "Programmiersprachen, wie z. B. C, C++, Java, Python, JavaScript",
+      "lessons": [
+        "inf12-se-analyse-darstellung",
+        "inf12-se-datentypen-operatoren",
+        "inf12-se-verzweigungen-schleifen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 1,
+      "content": "Paradigmen der prozeduralen Programmierung",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 2,
+      "content": "Funktionen (bzw. auch Unterprogramme, Routinen oder Prozeduren)",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 3,
+      "content": "lokale und globale Variablen",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 4,
+      "content": "Programmiersprache, die den prozeduralen Ansatz unterstützt.",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 1,
+      "content": "Definition und Abgrenzung der Begriffe „Klasse“ und „Objekt“",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 2,
+      "content": "Aufbau von Objekten (Attribute, Methoden)",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 3,
+      "content": "Paradigmen der objektorientierten Programmierung (insbesondere Kapselung und einfachere Abbildung der Realität)",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 4,
+      "content": "UML Klassendiagramme",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 5,
+      "content": "Vererbung (Einschränkung auf Basisklasse und abgeleitete Klassen)",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 6,
+      "content": "objektorientierte Programmiersprache, z. B. C++, C#, Java, JavaScript",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 7,
+      "content": "praxisbezogene Klassen bzw. Objekte, z. B. Sparschwein, Tank, Kunde, Grafikobjekte",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 1,
+      "content": "Aufgaben und Regeln der Softwareergonomie",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 2,
+      "content": "Barrierefreiheit",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 3,
+      "content": "individuelle Gestaltung von IT-Anwendungen, z. B. Programm-Grundeinstellungen, Vorlagen, Startseiten von Internetpräsenzen",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 1,
+      "content": "Diagramme (Kausaldiagramm, Wortmodell, Wirkungsplan, Flussdiagramm)",
+      "lessons": [
+        "inf12-mod-wirkungsplan-systeme"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 2,
+      "content": "Modellgleichungen und analytische Lösungen (entsprechend dem Stand der Schüler im Bereich Mathematik)",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 3,
+      "content": "grundlegende Modelltypen, insbesondere der typische Verlauf ihrer Graphen",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 4,
+      "content": "Software zur Modellbildung",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 5,
+      "content": "Modelle, z. B. Verzinsung, Räuber-Beute-Modelle, freier Fall",
+      "lessons": [
+        "inf12-mod-simulation-bewertung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 1,
+      "content": "Objekte, Klassen, Attribute, Methoden, Assoziationen",
+      "lessons": [
+        "inf12-ooa-klassen-usecase"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 2,
+      "content": "Darstellung in Form von UML-Diagrammen, insbesondere Klassen-, Use-Case - und Aktivitätsdiagramme",
+      "lessons": [
+        "inf12-ooa-klassen-usecase"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten",
+        "inf12-erp-fibu-geschaeftsfaelle"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 2,
+      "content": "Anlegen von Debitoren, Kreditoren, Artikeln u. Ä.",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung",
+        "inf12-erp-mapro-geschaeftsfaelle"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "15",
+      "position": 2,
+      "content": "Anlegen von Stücklisten, Maschinen, Ressourcen, Artikeln o. Ä.",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 1,
+      "content": "Projektorganisation, z. B. Teambildung, Projektphasen, Zielformulierung",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 2,
+      "content": "Dokumentation, z. B. Lastenheft, Pflichtenheft, Gantt-Diagramm",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-evaluation-praesentation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "16",
+      "position": 3,
+      "content": "Vorgehensmodelle, z. B. Wasserfallmodell, V-Modell, Spiralmodell, Scrum",
+      "lessons": [
+        "inf12-proj-vorgehensmodelle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 1,
+      "content": "anwendungsbezogene Problemstellungen, z. B. Zinseszins, quadratische Gleichungen, Bewegungsvorgänge",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 2,
+      "content": "programmorientierte Darstellung, z. B. Struktogramm, Programmablaufplan",
+      "lessons": [
+        "inf12-se-analyse-darstellung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 3,
+      "content": "Datentypen (Einfache Datentypen, Arten, Zuweisung)",
+      "lessons": [
+        "inf12-se-datentypen-operatoren"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 4,
+      "content": "Grundfunktionen (Operationen auf Datentypen, Ein- und Ausgabe)",
+      "lessons": [
+        "inf12-se-datentypen-operatoren"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 5,
+      "content": "Kontrollstrukturen (Ein-, Zwei- und Mehrfach-Verzweigung, Zähler- und bedingungsgesteuerte Schleifen)",
+      "lessons": [
+        "inf12-se-verzweigungen-schleifen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 6,
+      "content": "Softwaretests (einfache Testfälle)",
+      "lessons": [
+        "inf12-se-doku-tests"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 7,
+      "content": "Programmiersprachen, wie z. B. C, C++, Java, Python, JavaScript",
+      "lessons": [
+        "inf12-se-analyse-darstellung",
+        "inf12-se-datentypen-operatoren",
+        "inf12-se-verzweigungen-schleifen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 1,
+      "content": "Redundanz, Inkonsistenz, Anomalien",
+      "lessons": [
+        "inf12-db-listen-anomalien"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 2,
+      "content": "Aufbau einer relationalen Datenbank, Abbildungsregeln",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 3,
+      "content": "Entwicklungsschritte zur Erstellung einer relationalen Datenbank",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 4,
+      "content": "Datenanalyse: semantisches Modell, relationales Modell",
+      "lessons": [
+        "inf12-db-architektur-er"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 5,
+      "content": "Normalformen 1–3",
+      "lessons": [
+        "inf12-db-normalformen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 6,
+      "content": "Integritätsbedingungen",
+      "lessons": [
+        "inf12-db-normalformen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 1,
+      "content": "Bedienungsmodalitäten einer Datenbanksoftware",
+      "lessons": [
+        "inf12-sql-tabellen-select"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 2,
+      "content": "Abfragen mit Kriterien, Parametern, Formeln, Funktionen und Aktionen in einer standardisierten Abfragesprache",
+      "lessons": [
+        "inf12-sql-tabellen-select",
+        "inf12-sql-join-aggregation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 1,
+      "content": "grafische Benutzeroberflächen, z. B. Formulare mit Haupt und Unterformularen",
+      "lessons": [
+        "inf12-db-formulare-navigation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 2,
+      "content": "Druckausgaben, z. B. Berichte",
+      "lessons": [
+        "inf12-db-berichte-optimierung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 1,
+      "content": "Einfluss sozialer Netzwerke auf Gesellschaft und Politik",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 2,
+      "content": "deutsches Urheberrecht, Creative-Common -Lizenzen",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 3,
+      "content": "Persönlichkeitsrecht, Recht am eigenen Bild",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 4,
+      "content": "adressatengerechte Kommunikation im digitalen Raum; Netiquette",
+      "lessons": [
+        "inf12-ges-soziale-netze"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 5,
+      "content": "Verschlüsselung im Internet",
+      "lessons": [
+        "inf12-ges-recht-datenschutz"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 1,
+      "content": "Entwicklungsgeschichte der Computertechnik",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 2,
+      "content": "grundlegende Rechnerarchitekturen",
+      "lessons": [
+        "inf12-tech-geschichte-architektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 3,
+      "content": "Hardwarekomponenten",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 4,
+      "content": "Systemsoftware (BIOS, Betriebssystem, Treibersoftware)",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 5,
+      "content": "EVA-Prinzip",
+      "lessons": [
+        "inf12-tech-hardware-systemsoftware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 1,
+      "content": "Topologien (Bus, Stern, Baum, Masche)",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 2,
+      "content": "strukturierte Verkabelung",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 3,
+      "content": "Hardware (LAN, WLAN), Router, Switch, Hub, Server",
+      "lessons": [
+        "inf12-netz-topologien-hardware"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 4,
+      "content": "grundlegende Protokolle und deren Einsatz",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 5,
+      "content": "Firewall, Proxy, statische IP, Rollenvergabe",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 6,
+      "content": "Emissionen, Stromverbrauch",
+      "lessons": [
+        "inf12-netz-schutz-nachhaltigkeit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 1,
+      "content": "Methoden der Datenanalyse, z. B. Filterung, Sortierung, Aggregation",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 2,
+      "content": "Datenvisualisierung, z. B. Histogramm",
+      "lessons": [
+        "inf12-vis-aufbereitung-diagramme"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 1,
+      "content": "Paradigmen der prozeduralen Programmierung",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 2,
+      "content": "Funktionen (bzw. auch Unterprogramme, Routinen oder Prozeduren)",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 3,
+      "content": "lokale und globale Variablen",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 4,
+      "content": "Programmiersprache, die den prozeduralen Ansatz unterstützt",
+      "lessons": [
+        "inf12-proz-zerlegung-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 1,
+      "content": "Definition und Abgrenzung der Begriffe „Klasse“ und „Objekt“",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 2,
+      "content": "Aufbau von Objekten (Attribute, Methoden)",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 3,
+      "content": "Paradigmen der objektorientierten Programmierung (insbesondere Kapselung und einfachere Abbildung der Realität)",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 4,
+      "content": "UML-Klassendiagramme",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 5,
+      "content": "Vererbung (Einschränkung auf Basisklasse und abgeleitete Klassen)",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 6,
+      "content": "objektorientierte Programmiersprache, z. B. C++, C#, Java, JavaScript",
+      "lessons": [
+        "inf12-oop-implementierung-vererbung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 7,
+      "content": "praxisbezogene Klassen bzw. Objekte, z. B. Sparschwein, Tank, Kunde, Grafikobjekte",
+      "lessons": [
+        "inf12-oop-klassen-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 1,
+      "content": "Aufgaben und Regeln der Softwareergonomie",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 2,
+      "content": "Barrierefreiheit",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 3,
+      "content": "individuelle Gestaltung von IT-Anwendungen, z. B. Programm-Grundeinstellungen, Vorlagen, Startseiten von Internetpräsenzen",
+      "lessons": [
+        "inf12-ui-ergonomie-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten",
+        "inf12-erp-fibu-geschaeftsfaelle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 2,
+      "content": "Anlegen von Debitoren, Kreditoren, Artikeln u. Ä.",
+      "lessons": [
+        "inf12-erp-fibu-stammdaten"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung",
+        "inf12-erp-mapro-geschaeftsfaelle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 2,
+      "content": "Anlegen von Stücklisten, Maschinen, Ressourcen, Artikeln o. Ä.",
+      "lessons": [
+        "inf12-erp-mapro-vernetzung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 1,
+      "content": "Projektorganisation, z. B. Teambildung, Projektphasen, Zielformulierung",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 2,
+      "content": "Dokumentation, z. B. Lastenheft, Pflichtenheft, Gantt-Diagramm",
+      "lessons": [
+        "inf12-proj-organisation-dokumentation",
+        "inf12-proj-evaluation-praesentation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 3,
+      "content": "Vorgehensmodelle, z. B. Wasserfallmodell, V-Modell, Spiralmodell, Scrum",
+      "lessons": [
+        "inf12-proj-vorgehensmodelle"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}

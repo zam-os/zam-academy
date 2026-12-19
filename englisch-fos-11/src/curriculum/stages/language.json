@@ -1,0 +1,883 @@
+[
+	{
+		"id": "efos11-vocabulary-precision",
+		"stage": "language",
+		"title": "Choose the word that fits",
+		"skill": "Wortschatz differenziert einsetzen: Bedeutungsunterschiede, Kollokationen, Register und False friends sicher unterscheiden und nach Absicht wählen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Differenzierter Wortschatz heißt nicht, möglichst viele Wörter zu kennen, sondern das passende Wort zu wählen. Paare wie look at und watch oder borrow und lend haben dieselbe Grundrichtung, aber eine andere Dauer, Funktion oder Rolle der handelnden Person. Genau diese Feinheit macht deinen Text sicher und intentionsadäquat.",
+			"Lege jedes Wortpaar in einen echten Kontextsatz und prüfe drei Fragen: Wie lange dauert die Handlung, wer handelt und in welchem Register steht der Satz? Danach schlägst du die feste Wendung im Wörterbuch nach und entscheidest dich bewusst. Diese Entscheidung nach Absicht ist das eigentliche Lernziel.",
+			"Typische Falle: Ein Wort passt, weil die Grundbedeutung stimmt. Häufig liegt der Fehler bei nahen Paaren wie sympathy und empathy, die im Englischen zwei Blickwinkel trennen: Mitleid hier, Einfühlung dort. Dazu kommen False Friends wie sympathisch, das im Englischen likeable heißt und nicht sympathetic."
+		],
+		"material": "Choosing a word is often harder than writing a long sentence. In our class we compared three pairs. First, we had to look at the weather forecast for a minute before the outdoor event, because a sudden storm would cancel it, and nobody wanted to watch the sky for hours. Then we learned that we could borrow the projector from the media room, but we could not lend it to another class at the same time. Finally, one group was full of sympathy for the students who could not hear a word in the reading room, while another group showed real empathy and offered to move the reading hour to a quieter time. Our teacher asked us which word fitted our intention, and the choice changed the tone of the sentence completely.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the difference between look at and watch in the text?",
+			"answer": "Look at means a quick check, watch means following something over a longer time.",
+			"wrong": [
+				"Both words mean exactly the same thing in every context.",
+				"Look at is only used for objects, never for information."
+			],
+			"explanation": "look at lenkt den Blick kurz auf etwas, watch begleitet einen Vorgang über längere Zeit; im Text steht die Minute gegen die Stunden."
+		},
+		"takeaway": "Wortwahl ist Absicht: gleiche Grundbedeutung, anderer Fokus. Prüfe immer Dauer, Rolle der Person, Register und typische Fehlvorstellung.",
+		"practice": [
+			{
+				"prompt": "We only ___ the forecast for a minute, so we did not follow the storm all evening. (kurz prüfen)",
+				"answers": [
+					"look at"
+				],
+				"feedback": "look at bedeutet einen kurzen Blick, watch wäre hier zu lang."
+			},
+			{
+				"prompt": "Could I ___ your projector for the event? (nehmen, um es später zurückzugeben)",
+				"answers": [
+					"borrow"
+				],
+				"feedback": "borrow nehmen, lend geben. Das Englische unterscheidet die Richtung klar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose the correct word for each intention in the text and explain your choice in one sentence each.",
+				"model": "For the forecast we chose look at, because we only checked it for a minute, while watch would mean watching the sky for hours. For the projector we chose borrow, because our class takes it and returns it later, whereas lend would give it away. For the reading room we chose empathy, because the second group understood the situation and offered a new time, while sympathy only means feeling sorry and keeps the tone distant.",
+				"criteria": [
+					"Für jede der drei Absichten wird genau ein Wort aus dem Material gewählt.",
+					"Die Begründung nennt den entscheidenden Unterschied zwischen den Wörtern.",
+					"Die Wirkung der Wortwahl auf den Ton des Satzes wird beschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an email to a supervisor at an internship and explain which words you use for your tasks and your motivation, and which false friend you avoided.",
+				"model": "I am writing to apply for the internship because I would like to work with a team and gain practical experience. In the last months I have learned to attend to details, so I will be able to follow the process closely and report on it. I will not write consequent, although the German word konsequent looks similar: consequent means following as a result, while consistent is the word for a steady approach in a formal situation.",
+				"criteria": [
+					"Jede Wortwahl wird mit einer Absicht oder einer Registerregel begründet.",
+					"Ein False Friend wird benannt und durch ein passendes englisches Wort ersetzt.",
+					"Der Ton der Mail passt zu einer formellen Anfrage an eine Person aus der Arbeitswelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welches Wort passt zur Absicht?",
+				"pieces": [
+					{
+						"id": "lookwatch",
+						"label": "look at / watch",
+						"note": "look at prüft kurz, watch folgt einem längeren Vorgang."
+					},
+					{
+						"id": "borrowlend",
+						"label": "borrow / lend",
+						"note": "borrow nimmt etwas, lend gibt es für eine Zeit weiter."
+					},
+					{
+						"id": "symemp",
+						"label": "sympathy/empathy",
+						"note": "sympathy ist Mitleid, empathy ist die Fähigkeit, die Lage des anderen zu verstehen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "borrowlend",
+					"label": "take, then return",
+					"explanation": "borrow und lend unterscheiden die Richtung, nicht die Sache."
+				},
+				{
+					"answer": "lookwatch",
+					"label": "a quick glance",
+					"explanation": "look at prüft kurz, watch begleitet einen längeren Vorgang."
+				},
+				{
+					"answer": "symemp",
+					"label": "feeling sorry for",
+					"explanation": "sympathy meint Mitleid, empathy meint Einfühlung in die Lage des anderen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-vocabulary-topics",
+		"stage": "language",
+		"title": "Grow your topic vocabulary",
+		"skill": "Thematischen Wortschatz mit Wortfamilien, festen Wendungen und eigenen Beispielsätzen aufbauen und für eigene Themen nutzen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Thematischer Wortschatz wächst nicht mit Listen, sondern mit Netzen. Ein Wortnetz verbindet ein Kernwort mit seiner Wortfamilie, mit festen Wendungen und mit deinem eigenen Beispielsatz. So kannst du über ein Thema sprechen, ohne jedes Wort einzeln gelernt zu haben.",
+			"Gehe in vier Schritten vor: Wähle ein Kernwort, sammle drei bis fünf Wörter aus der Wortfamilie, notiere zwei Kollokationen und schreibe zu jedem Wort einen Satz aus deinem eigenen Bereich. Prüfe dazu Aussprache und Wortart. Karteikarten und digitale Sammlungen helfen nur, wenn du die eigene Formulierung dazustellst.",
+			"Die typische Falle ist das reine Abschreiben. Eine Vokabelkarte ohne Beispielsatz und ohne Auswahlregel trainiert die Form, nicht den Gebrauch. Ebenso wenig bringt es, ein Wort nur in einer fremden Übersetzung zu sehen: Trage Wortart, Aussprache und einen eigenen Satz auf einer Karte zusammen."
+		],
+		"material": "Here is our word net for the topic work and free time. The core word is work, and it branches into worker, workload and workshop, because a learner needs not only the word for a job but also the words for pressure and for training. Free time branches in a different way: we added training, training ground and volunteering, because many young people spend their free time in a sport club or in a social project. From the two branches we collected collocations that help us speak: do a workshop, take on a job, apply for a place, be off duty. Each word went into our own example sentence, for example this one: The workshop was held in the training room, and the workload was planned by the volunteer team. We also marked the pronunciation, because workload and workshop are stressed on the first syllable.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a word net useful for a topic?",
+			"answer": "It links the core word to its family, its collocations and your own sentence.",
+			"wrong": [
+				"It saves time because you only have to learn one word per topic.",
+				"It replaces the need to check pronunciation and to write examples."
+			],
+			"explanation": "Ein Wortnetz verbindet Kernwort, Wortfamilie, feste Wendung und eigenen Satz, damit du das Thema produktiv beschreiben kannst."
+		},
+		"takeaway": "Themenwortschatz wächst über Wortfamilie, feste Wendung und eigenen Satz. Jedes neue Wort kommt mit Beispiel, Aussprache und Auswahlregel in dein Netz.",
+		"practice": [
+			{
+				"prompt": "The word job belongs to the topic of ___. (Arbeit und Beruf)",
+				"answers": [
+					"work"
+				],
+				"feedback": "Das Kernwort work bündelt das ganze Thema."
+			},
+			{
+				"prompt": "We ___ for the job last week. (bewerben)",
+				"answers": [
+					"applied"
+				],
+				"feedback": "apply for ist die feste Wendung für eine Bewerbung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build a word net for a topic from your school or your work experience, with a core word, at least three related words, one collocation and one example sentence.",
+				"model": "For the topic apprenticeship I use the core word training and the family trainee, trainer, training room. The collocation is start an apprenticeship, and the example sentence is this one: The trainee gets three days of training a week. I note that trainee is stressed on the first syllable.",
+				"criteria": [
+					"Das Netz nennt ein Kernwort, mindestens drei verwandte Wörter und eine feste Wendung.",
+					"Jedes neue Wort steht in einem eigenen Satz aus deinem Erfahrungsbereich.",
+					"Die Aussprache ist für mindestens ein schwieriges Wort notiert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short paragraph about your plans for work or free time next year, use at least four words from a word net with one collocation, and add one sentence about why the topic fits your experience.",
+				"model": "Next year I want to start an apprenticeship in the field of care work. The topic word training matters to me because I would like to work with a team and to be responsible for my own tasks. In my free time I volunteer at the sports club, where I take care of the equipment together with two other students.",
+				"criteria": [
+					"Der Absatz nutzt mindestens vier Wörter des Wortnetzes in passenden Wendungen.",
+					"Jedes fachliche Wort ist mit einer konkreten Situation aus deinem Bereich verbunden.",
+					"Die Begründung erklärt, warum das Thema zu deiner Erfahrung passt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welcher Teil trägt das Thema?",
+				"pieces": [
+					{
+						"id": "core",
+						"label": "work",
+						"note": "Das Kernwort bündelt das Thema Arbeit."
+					},
+					{
+						"id": "family",
+						"label": "worker, workload",
+						"note": "Die Wortfamilie zeigt, welche Wörter zusammengehören."
+					},
+					{
+						"id": "colloc",
+						"label": "apply for a job",
+						"note": "Die feste Wendung zeigt, wie das Wort im Satz steht."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "colloc",
+					"label": "in a fixed phrase",
+					"explanation": "Kollokationen machen die Wortwahl in der Produktion sicher."
+				},
+				{
+					"answer": "family",
+					"label": "same root words",
+					"explanation": "Die Wortfamilie zeigt Verwandtschaft und Varianten."
+				},
+				{
+					"answer": "core",
+					"label": "the topic itself",
+					"explanation": "Das Kernwort hält das Thema zusammen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-grammar-aspect",
+		"stage": "language",
+		"title": "Tense and aspect in context",
+		"skill": "Zeitformen und Aspekt im situativen Kontext anwenden und mit Bericht, Erzählung und Planung verbinden.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Zeit und Aspekt beantworten die Frage, was der Sprecher zeigen will: einen Zustand, eine laufende Handlung, ein Ergebnis oder einen Plan. Diese Strukturen hast du in Klasse 10 kennengelernt, jetzt kommt der situative Einsatz im Bericht, in der Erzählung und in der Planung. Der Zeitbezug entsteht aus der Kombination von Zeitform und Aspekt.",
+			"Prüfe zuerst, ob die Handlung abgeschlossen ist: Im Bericht über die Vergangenheit nimmst du dann das simple past und nicht das perfect. Läuft sie in einem bestimmten Moment, nimm das progressive. Ein perfect verbindet ein früheres Ereignis mit einem späteren Bezugspunkt, ein einfaches present oder future steht für feste Fakten und für Pläne. Im Bericht verbindest du diese Formen so, dass der Leser den Ablauf rekonstruieren kann.",
+			"Die typische Falle ist der Mischsatz: Wenn du im Bericht das perfect für eine laufende Handlung benutzt, wirkt die Aussage widersprüchlich. Ebenso unklar wird ein abgeschlossener Vorgang, wenn du ihn ins present perfect setzt, obwohl der Zeitpunkt genannt ist. Notiere zu jeder Form kurz, auf welchen Zeitpunkt sie sich bezieht."
+		],
+		"material": "Last Thursday our class spent the whole morning in the school library. While our teacher was explaining the task, some of us were still comparing notes from the previous week. By eleven in the morning we had collected all the books we needed, and the library assistant had printed our first list. We were packing the boxes when the head teacher came in and asked whether the reading corner was already ready. In the afternoon the project group was setting up a small exhibition, and it was much more work than we had expected. At four in the afternoon we were putting the last posters on the wall while two students were filming the result. Now the exhibition stands in the main hall, and we have learned that a plan is worth nothing without a deadline.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which tense reports the result of a completed action up to now?",
+			"answer": "The present perfect, for example we have learned that a plan is worth nothing without a deadline.",
+			"wrong": [
+				"The simple past, because it also points to the present.",
+				"The past continuous, because it describes the result."
+			],
+			"explanation": "Das present perfect verknüpft ein Ergebnis mit dem Sprechzeitpunkt, das simple past setzt die Handlung in die Vergangenheit ab."
+		},
+		"takeaway": "Die Form folgt der Absicht: Zustand, laufende Handlung, Ergebnis oder Plan. Abgeschlossene Handlungen im Bericht stehen im simple past, das perfect verbindet ein Ereignis mit einem Bezugspunkt.",
+		"practice": [
+			{
+				"prompt": "While we ___ the boxes, the teacher came in. (laufende Handlung in der Vergangenheit)",
+				"answers": [
+					"were packing"
+				],
+				"feedback": "Das past progressive zeigt die Handlung im Moment des Berichts."
+			},
+			{
+				"prompt": "By the end of the day, we ___ the last poster on the wall. (Ergebnis bis zu einem Zeitpunkt)",
+				"answers": [
+					"had put up"
+				],
+				"feedback": "Das past perfect bündelt den Stand bis zu einem Zeitpunkt in der Vergangenheit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite three sentences from the report so that the aspect becomes clear, and name the intention behind each form.",
+				"model": "First: While we were packing the boxes, the teacher came in, and the intention is to show what was running at that moment. Second: By eleven in the morning we had collected all the books, and the intention is to show the result of earlier work. Third: In the afternoon the project group was setting up the exhibition, and the intention is to show an activity in progress.",
+				"criteria": [
+					"Jeder der drei Sätze übernimmt eine klare Situation aus dem Bericht.",
+					"Die Zeitform passt zur genannten Absicht aus Vorgang, Ergebnis oder Plan.",
+					"Die Begründung benennt den Zeitpunkt, auf den die Form sich bezieht."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short report about an event of the past week at school or at work, using the simple past, the past progressive and the present perfect, and mark the intention of each form.",
+				"model": "On Monday our group was preparing the presentation while the teacher checked the slides. By Tuesday we had finished the first draft, and the projector worked. Now the slides are ready, and the group has learned to work with a fixed deadline. Simple past marks the finished actions, past progressive marks what was going on, and present perfect marks the result up to now.",
+				"criteria": [
+					"Der Bericht enthält je ein Beispiel für simple past, past progressive und present perfect.",
+					"Jede Form sitzt in einer Situation, die zu ihr passt.",
+					"Die Absicht der Form wird im Text oder in einem Kommentar benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Welche Form zeigt was?",
+				"pieces": [
+					{
+						"id": "ongoing",
+						"label": "was working",
+						"note": "Die laufende Handlung im Moment des Berichts."
+					},
+					{
+						"id": "result",
+						"label": "has finished",
+						"note": "Das Ergebnis bis zum Sprechzeitpunkt."
+					},
+					{
+						"id": "plan",
+						"label": "will start",
+						"note": "Der Plan für den nächsten Schritt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ongoing",
+					"label": "action right now",
+					"explanation": "Das progressive zeigt eine Handlung, die gerade läuft."
+				},
+				{
+					"answer": "plan",
+					"label": "the next step",
+					"explanation": "Der Plan steht in der Zukunft und kündigt den Ablauf an."
+				},
+				{
+					"answer": "result",
+					"label": "result so far",
+					"explanation": "Das perfect bündelt das Ergebnis bis zum jetzigen Zeitpunkt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-grammar-conditionals",
+		"stage": "language",
+		"title": "Conditions and consequences",
+		"skill": "Bedingungssätze einsetzen: reale Fälle, Hypothesen, unless und provided that in Ratschlag, Argumentation und Bewerbung.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Bedingungssätze zeigen, wie sicher eine Folge ist und ob sie überhaupt eintreten kann. Mit dem simple present im if-Teil beschreibst du eine reale Möglichkeit, mit dem past eine Hypothese und mit dem past perfect eine verpasste Gelegenheit. Unless oder provided that drücken Bedingungen ohne if aus. Diese Strukturen hast du in Klasse 10 geübt, neu ist ihre Wirkung in Argumentation und Bewerbung.",
+			"Gehe in drei Schritten vor: Bestimme zuerst, ob der Fall real oder hypothetisch ist. Wähle dann die Zeitform im if-Teil und die passenden Formen im Hauptsatz dazu. Prüfe zuletzt, ob die Folge wirklich logisch aus der Bedingung folgt und ob der Nebensatz die Bedeutung des Hauptsatzes verändert.",
+			"Die typische Falle ist die Mischform: if plus present mit would im Hauptsatz wirkt unsicher, weil der Nebensatz die Zukunft als Tatsache setzt. Auch die Wortstellung ist eine Falle: Im englischen Nebensatz steht das Hilfsverb direkt nach dem Subjekt und nicht am Satzende wie im Deutschen. Schreibe den Satz zuerst in der sicheren Form und verkürze ihn erst danach."
+		],
+		"material": "Here is some advice from a teacher for students who want to spend a year abroad. If you apply early, you usually get a place in a programme that fits your interests. If you wait until the last month, you will spend your time checking the few remaining options. Unless you book your flight in advance, the price can rise sharply. Provided that you write every week to a host family, you will learn much more than from a textbook. If you were living in a small town, you would soon miss the variety of a big city, and many students who went there say that they were not prepared for the first weeks. So if you want to use the time well, talk to students who have already been abroad.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does unless mean in a conditional sentence?",
+			"answer": "It means if not, for example unless you book your flight in advance.",
+			"wrong": [
+				"It means if and it introduces a real condition.",
+				"It is only used in sentences about the past."
+			],
+			"explanation": "unless steht im Nebensatz und ersetzt if not; der Hauptsatz bleibt in der Form, die zur Situation passt, also will, would oder ein Modalverb."
+		},
+		"takeaway": "Die Form folgt der Realität: present für reale Fälle, past für Hypothesen, past perfect für verpasste Gelegenheiten; unless heißt wenn nicht. Prüfe immer, ob die Folge logisch aus der Bedingung folgt.",
+		"practice": [
+			{
+				"prompt": "You will miss the deadline ___ you start earlier. (wenn nicht)",
+				"answers": [
+					"unless"
+				],
+				"feedback": "unless spart die Wendung if not im Nebensatz."
+			},
+			{
+				"prompt": "If you ___ me earlier, I could have helped you. (Vergangenheit, hypothetisch)",
+				"answers": [
+					"had asked"
+				],
+				"feedback": "Das past perfect im if-Teil steht für eine verpasste Möglichkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn three pieces of advice into conditionals of different types and explain for each sentence why you chose that form.",
+				"model": "If you check the deadline now, you still have time. If you had checked it last week, you would have had more options. Unless you ask for help, nobody notices the gap. Provided that you prepare a budget, the trip stays affordable.",
+				"criteria": [
+					"Die drei Sätze decken einen realen Fall, eine Hypothese und eine Form mit unless oder provided that ab.",
+					"Für jeden Satz wird begründet, warum gerade diese Zeitform zur Situation passt.",
+					"Die Wortstellung von Nebensatz und Hauptsatz ist korrekt und deutlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an email to the coordinator of an internship: explain what you would do if you were offered the placement and how you would proceed if the schedule changed.",
+				"model": "If I were offered the placement, I would start with the safety briefing and ask for the contact details of my mentor. If the schedule changed, I would ask for a new plan in writing. Provided that the company accepts part-time work during the examination period, I can combine both.",
+				"criteria": [
+					"Der Ton passt zu einer formellen Mail an eine Person aus der Arbeitswelt.",
+					"Die Bedingungen stehen in der zur Absicht passenden Form von real, hypothetisch oder unless.",
+					"Die genannten Handlungsschritte sind konkret und passen zum beschriebenen Fall."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Form passt zur Wirklichkeit?",
+				"pieces": [
+					{
+						"id": "real",
+						"label": "if + present",
+						"note": "Realer Fall: Wenn X passiert, passiert Y."
+					},
+					{
+						"id": "unreal",
+						"label": "if + past",
+						"note": "Hypothese: Wenn X passierte, würde Y passieren."
+					},
+					{
+						"id": "unless",
+						"label": "unless + present",
+						"note": "unless bedeutet wenn nicht und spart if."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "unreal",
+					"label": "a hypothesis",
+					"explanation": "Der if-Teil im past steht für eine unrealisierte Hypothese."
+				},
+				{
+					"answer": "unless",
+					"label": "if it does not",
+					"explanation": "unless ersetzt die Wendung if not im Nebensatz."
+				},
+				{
+					"answer": "real",
+					"label": "a real case",
+					"explanation": "Der if-Teil im present nennt eine reale Möglichkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-grammar-passive",
+		"stage": "language",
+		"title": "Describe processes with the passive",
+		"skill": "Passiv in allen Zeiten anwenden, Vorgänge mit by-Agens und unpersönlichen Formen in Sachtexten und Präsentationen beschreiben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-climate"
+		],
+		"paragraphs": [
+			"Das Passiv stellt den Vorgang in den Mittelpunkt und die handelnde Person in den Hintergrund. Es eignet sich für Prozessberichte, Fakten und Anweisungen, weil die Aussage nicht von einer einzelnen Person abhängt. Diese Form hast du in Klasse 10 verwendet, neu sind das Passiv in allen Zeiten und der gezielte Einsatz in Sachtexten und Präsentationen.",
+			"Im Passiv steht das Objekt vor der Verbform: The bottles are collected. Das Objekt ist wichtig, die Person kann entfallen. Wenn das Agens für die Information zählt, setzt du es mit by davor: The waste was measured by the project group. Für unpersönliche Aussagen nutzt du Formen wie It is hoped that oder It is said that. Achte darauf, dass by auch ein Maß nennen kann: reduced by a third ist kein Agens, sondern eine Mengenangabe.",
+			"Die typische Falle ist die by-Phrase ohne Notwendigkeit, denn mit by wird die Person unnötig betont und der Vorgang wieder in den Hintergrund gedrängt. Die zweite Falle ist die falsche Zeitform: is being für einen abgeschlossenen Vorgang klingt falsch, nimm dann has been oder was. Prüfe immer, ob das Objekt der sinnvollste Satzanfang ist."
+		],
+		"material": "Our school has started a project to reduce the waste in the canteen. First, the waste was measured for two weeks by a group of students. Then the results were discussed at the parent meeting, and a new system was introduced: reusable bottles were sold at the counter and disposable plates were no longer given out. Meanwhile, the old containers were collected and were taken to a recycling company. Next month, the data will be checked again, and a report will be presented to the school conference. It is hoped that the number of leftovers will be reduced by a third.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the passive voice put at the centre of a process report?",
+			"answer": "The action and its result, not the person who acts.",
+			"wrong": [
+				"The person who acts, because the by-phrase comes first.",
+				"The time of the action, which the passive always shows."
+			],
+			"explanation": "Das Passiv stellt den Vorgang in den Mittelpunkt, das Agens steht nur in der by-Phrase, wenn es wirklich zählt."
+		},
+		"takeaway": "Im Passiv steht der Vorgang im Mittelpunkt, das Agens nur in der by-Phrase. Nutze das Passiv für Prozesse und allgemein gültige Fakten.",
+		"practice": [
+			{
+				"prompt": "The bottles ___ collected every Friday. (Passiv, simple present)",
+				"answers": [
+					"are"
+				],
+				"feedback": "Im Passiv steht das Objekt vorn, danach folgt die Form von are oder is."
+			},
+			{
+				"prompt": "A new recycling system ___ introduced last year. (Passiv, simple past)",
+				"answers": [
+					"was"
+				],
+				"feedback": "Im simple past bildest du was oder were plus past participle."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Take five sentences from the report, write each one in the active voice with a subject of your choice, then turn it back into the passive and keep the tense; add a by-phrase where the agent matters.",
+				"model": "A group of students measured the waste for two weeks, so the waste was measured for two weeks by a group of students. The school introduced a new system, so a new system was introduced. The canteen sold reusable bottles at the counter, so reusable bottles were sold at the counter. The project group took the old containers to a recycling company, so the old containers were taken to a recycling company. The project group will present a report to the school conference, so a report will be presented to the school conference.",
+				"criteria": [
+					"Alle fünf Sätze stehen am Ende im Passiv und behalten die Zeitform der Vorlage.",
+					"Ein Satz nennt das Agens in der by-Phrase, die anderen bleiben ohne Person.",
+					"Die aktive Fassung zeigt, wer handelt, die passive Fassung rückt den Vorgang in den Mittelpunkt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Present a process from your school or your internship in a short passive paragraph and name the agent once, only where the information really needs it.",
+				"model": "Every Friday the tables are cleared after lunch. The leftovers are weighed and recorded. Next week the results will be discussed with the class, and a new plan will be tested. The waste is reduced by the canteen team together with the students.",
+				"criteria": [
+					"Der Ablauf ist in zusammenhängenden Sätzen im Passiv beschrieben.",
+					"Die Zeitformen sind konsequent an den Ablauf angepasst.",
+					"Der Agens wird nur dort genannt, wo er für die Information wichtig ist."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was steht im Mittelpunkt?",
+				"pieces": [
+					{
+						"id": "process",
+						"label": "the process",
+						"note": "Das Passiv stellt den Vorgang in den Mittelpunkt."
+					},
+					{
+						"id": "object",
+						"label": "the object first",
+						"note": "Das Objekt steht im Passiv vor der Verbform."
+					},
+					{
+						"id": "agent",
+						"label": "by + agent",
+						"note": "Die by-Phrase nennt die handelnde Person."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "object",
+					"label": "what is done",
+					"explanation": "Im Passiv steht das Objekt vor der Verbform."
+				},
+				{
+					"answer": "process",
+					"label": "what happens",
+					"explanation": "Das Passiv betont den Vorgang statt der handelnden Person."
+				},
+				{
+					"answer": "agent",
+					"label": "who does it",
+					"explanation": "Die by-Phrase macht das Agens sichtbar, wenn es zählt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-grammar-linking",
+		"stage": "language",
+		"title": "Connect ideas and mark emphasis",
+		"skill": "Sätze und Absätze mit Konnektoren verbinden und wichtige Elemente durch Umstellung und Fokus hervorheben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Konnektoren zeigen die Logik zwischen deinen Sätzen, und der Satzanfang kann zeigen, was wichtig ist. Grund, Folge, Gegensatz und Einschränkung brauchen jeweils ein eigenes Signal, damit der Leser deinen Argumentationsschritt erkennt. Diese Mittel hast du in Klasse 10 kennengelernt, jetzt verbindest du damit ganze Absätze.",
+			"Gehe satzweise vor: Benenne zuerst die Beziehung, wähle dann den passenden Konnektor und setze zuletzt die Hervorhebung. Für den Fokus stellst du das wichtige Element an den Anfang: A later start does not help, a long break at noon does. Das Satzende trägt danach die neue Information. Ein Komma trennt die Umstellung vom Rest, damit der Leser die Betonung bemerkt.",
+			"Die typische Falle ist der Konnektor ohne Logik, denn ein however ohne echten Gegensatz verwässert die Argumentation. Ebenso schädlich ist ein therefore, das aus einer schwachen Annahme eine sichere Schlussfolgerung macht. Prüfe jeden Konnektor, indem du ihn im Kopf durch ein Fragewort ersetzt: Warum, was folgt, was dagegen, unter welcher Bedingung."
+		],
+		"material": "Many students argue that lessons should start later because the first lessons are hardest to follow. Although a later start sounds simple, schools have to change the whole timetable, and bus routes would have to be rearranged. Furthermore, a later start does not automatically lead to better concentration, because a long break in the middle of the day can be used to sleep, so the benefit may disappear. On the other hand, many parents work early shifts, and longer journeys would make their day much harder. Therefore, the issue cannot be solved by one rule for everybody. As a result, schools should test different start times for one term and compare how students and families manage them before a decision is made.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which connector introduces a contrast between two ideas?",
+			"answer": "However, although or on the other hand.",
+			"wrong": [
+				"Because, since it explains the reason for the first idea.",
+				"Therefore, since it draws a conclusion from the first idea."
+			],
+			"explanation": "Kontrastive Konnektoren stehen zwischen zwei Sätzen, die sich widersprechen, therefore schließt die Argumentation ab."
+		},
+		"takeaway": "Konnektoren zeigen die Logik: Grund, Folge, Gegensatz, Einschränkung. Für die Hervorhebung stellst du das wichtige Element an den Satzanfang; das Satzende trägt die neue Information.",
+		"practice": [
+			{
+				"prompt": "The lessons start later ___ many students sleep longer in the morning. (Grund)",
+				"answers": [
+					"because"
+				],
+				"feedback": "because erklärt den Grund für die Aussage."
+			},
+			{
+				"prompt": "___ the plan sounds simple, it needs a lot of work. (Einschränkung)",
+				"answers": [
+					"although"
+				],
+				"feedback": "although schränkt die Aussage ein und leitet den Gegensatz ein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Name the logical relation in each sentence of the argument, then rewrite one sentence with the emphasised element at the front and explain what changes.",
+				"model": "The first sentence gives a reason, because it explains the claim. The second sentence limits the idea with although. The third sentence adds a consequence with furthermore. The fourth sentence marks a contrast with on the other hand. I would rewrite it as: On the other hand, longer journeys would make the day much harder for many parents who work early shifts. The journeys now stand at the front, so the reader notices the burden before the people, and the contrast stays in the sentence.",
+				"criteria": [
+					"Für jeden Satz wird die logische Beziehung mit einem Fachbegriff benannt.",
+					"Die umgestellte Fassung hebt genau ein Element hervor und bleibt verständlich.",
+					"Die Konnektorenlogik der Vorlage bleibt in der umgestellten Fassung erhalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a paragraph that argues for one change in your school, use at least four different connectors with different functions and put one element in the front of a sentence for emphasis.",
+				"model": "Although our school has many computers, lessons still use paper worksheets almost every day. Because the devices are rarely shared, a few students get less practice with digital documents. Furthermore, teachers lose time when every file has to be printed. Therefore, we suggest that the school provides a small set of shared devices for the first weeks of term.",
+				"criteria": [
+					"Der Absatz nutzt mindestens vier verschiedene Konnektoren mit unterschiedlicher Funktion.",
+					"Ein Element ist an den Satzanfang gestellt, um es hervorzuheben.",
+					"Die Argumentation endet mit einem nachvollziehbaren Vorschlag für die eigene Schule."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Beziehung steckt im Satz?",
+				"pieces": [
+					{
+						"id": "reason",
+						"label": "because",
+						"note": "Grund: because erklärt, warum etwas gilt."
+					},
+					{
+						"id": "contrast",
+						"label": "but / however",
+						"note": "Gegensatz: but und however leiten einen Wechsel ein."
+					},
+					{
+						"id": "limit",
+						"label": "although",
+						"note": "Einschränkung: although begrenzt eine Aussage."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "limit",
+					"label": "a restriction",
+					"explanation": "although schränkt die Aussage ein."
+				},
+				{
+					"answer": "reason",
+					"label": "why it happens",
+					"explanation": "because und since nennen den Grund für die Aussage."
+				},
+				{
+					"answer": "contrast",
+					"label": "a turn against",
+					"explanation": "but und however markieren einen Gegensatz."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-intonation-presenting",
+		"stage": "language",
+		"title": "Intonation for presenting",
+		"skill": "Betonung, Pausen und Satzbogen beim Referieren einsetzen und bekannte Intonationsmuster auf neue Formulierungen übertragen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Beim Referieren tragen Betonung, Pausen und Satzbogen die Bedeutung, die der Wortlaut allein nicht liefert. Du kannst denselben Satz sachlich, drängend oder unsicher klingen lassen, ohne ein Wort zu ändern. Diese Muster hast du in Klasse 10 gehört, jetzt setzt du sie bewusst beim wirkungsvollen Referieren ein.",
+			"Gehe in drei Schritten vor: Markiere in deinen Notizen die Inhaltswörter, die die Kernaussage tragen. Setze eine Pause dort, wo die Aussage kippt, und beende den Gedanken mit fallendem Ton. Sprich den Text dann zweimal, einmal mit vorgelesener Betonung und einmal mit deiner eigenen Betonung, und vergleiche die Wirkung.",
+			"Die typische Falle ist das gleichmäßige Sprechen, bei dem jedes Wort gleich stark klingt und der Zuhörer nicht weiß, was wichtig ist. Eine zweite Falle ist der übertriebene Ton, der ironisch wirkt, obwohl du etwas Ernstes sagen willst. Bleib bei der Betonung, die deine Aussage stützt, und trainiere mit der Stoppuhr."
+		],
+		"material": "Here is the way I present my project at school. First I say: The topic of our work is the WATER supply in our town. I stress the content words, because they carry the message. Then I pause for a moment and I change my tone: BUT there is one problem. The sentences are short, so I can breathe in the middle. And when I come to the end, I let my voice go down slowly: SO that is our plan for the next month. Every time I repeat this, the text sounds more natural, and my listeners know what is important.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Where should the stress fall in a presentation sentence?",
+			"answer": "On the content words, not on the grammatical words.",
+			"wrong": [
+				"On every long word, because long words are always stressed.",
+				"On the first word of every sentence, because that sounds friendly."
+			],
+			"explanation": "Die Betonung liegt auf den Inhaltswörtern, Pausen und Satzzeichen bestimmen den Satzbogen."
+		},
+		"takeaway": "Betonung setzt den Fokus, Pausen gliedern, der fallende Ton schließt einen Gedanken. Übertrage das Muster auf neue Formulierungen, statt abzulesen.",
+		"practice": [
+			{
+				"prompt": "In a presentation, put the stress on the ___ words. (Inhaltswörter)",
+				"answers": [
+					"content"
+				],
+				"feedback": "Die Inhaltswörter tragen die Information des Satzes."
+			},
+			{
+				"prompt": "A short ___ between two parts of a sentence gives the listener time. (Pause)",
+				"answers": [
+					"pause"
+				],
+				"feedback": "Die Pause gliedert den Satzbogen und setzt einen Akzent."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the short text aloud twice, mark the stressed content words in your notes and add one pause where the meaning of the message changes.",
+				"model": "Here is my version: The topic of our work is the WATER supply in our town. Pause. BUT there is one problem. The sentences are short, so I can breathe in the middle. And when I come to the end, I let my voice go down slowly.",
+				"criteria": [
+					"Alle Inhaltswörter der drei Kernsätze werden deutlich betont.",
+					"Mindestens eine Pause sitzt an der Stelle, an der die Aussage kippt.",
+					"Der Satzbogen steigt bei der Einleitung und fällt am Ende ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken introduction of three sentences for a topic from your school project or your internship, mark the stressed content words, use one contrast with a falling tone and write down how the stress steers the meaning.",
+				"model": "My notes say: Today I want to talk about the SHARING of devices in our school. BUT there is one problem: only a few students get access to them. So that is the plan for the next term.",
+				"criteria": [
+					"Die drei Sätze enthalten je einen klar markierten Fokus auf einem Inhaltswort.",
+					"Der Kontrastsatz fällt am Ende ab und der Schlusssatz schließt die Präsentation ab.",
+					"Die Notizen halten fest, wie die Betonung die Wirkung der Aussage steuert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was macht deinen Vortrag klar?",
+				"pieces": [
+					{
+						"id": "pause",
+						"label": "pause",
+						"note": "Die Pause gliedert den Vortrag und setzt einen Akzent."
+					},
+					{
+						"id": "stress",
+						"label": "stress",
+						"note": "Die Betonung setzt den Fokus auf ein Inhaltswort."
+					},
+					{
+						"id": "fall",
+						"label": "falling tone",
+						"note": "Der fallende Ton schließt einen Gedanken ab."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "stress",
+					"label": "the focus word",
+					"explanation": "Die Betonung setzt den inhaltlichen Fokus."
+				},
+				{
+					"answer": "fall",
+					"label": "the end",
+					"explanation": "Der fallende Ton beendet einen Abschnitt sicher."
+				},
+				{
+					"answer": "pause",
+					"label": "a break",
+					"explanation": "Die Pause trennt zwei Gedanken und setzt den Akzent."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "efos11-intonation-irony",
+		"stage": "language",
+		"title": "Read irony and emotion",
+		"skill": "Emotional markierte Sprache wie Ironie, Sarkasmus und Erstaunen erkennen, einordnen und angemessen reagieren.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Emotional markierte Sprache sagt oft mehr, als ihre Wörter buchstabieren. Ironie und Sarkasmus arbeiten mit dem Widerspruch zwischen Wortlaut und Situation, Übertreibung nutzt eine zu starke Formulierung, und ein Registerbruch kippt den gewohnten Ton. In Klasse 10 hast du Ähnliches mit Textsorten geübt, jetzt liest du die Absicht statt nur die Information.",
+			"Gehe in drei Schritten vor: Bestimme zuerst die Situation und den Anlass, nicht die Stimmung. Suche dann das Signal, also ein Wort, einen Tonfall oder einen Satzbau, das zur Absicht passt. Wähle zuletzt deine Reaktion: Bei Ironie passt eine nüchterne, freundliche Antwort, bei Sarkasmus eine sachliche Klarstellung.",
+			"Die typische Falle ist das Übernehmen der spitzen Formulierung, denn ein ironischer Kommentar verdient nicht automatisch eine freche Antwort. Ebenso häufig ist das Übersehen der Ironie in Texten, in denen die Situation nicht mitgeliefert wird. Frage dich deshalb immer, was der Sprecher mit den Worten meint und was er meint, obwohl er es nicht sagt."
+		],
+		"material": "Four sentences from a school newsletter and a group chat show how the tone changes the message. First: The timetable finally gives us a free Wednesday, which is fantastic, since half of us have exactly one free period. Here the words do not match the situation, so the sentence is sarcastic. Second: I have read the instructions twice, and I still have no idea what to do with the new form. The flat tone and the second sentence show that the speaker is angry. Third: Wow, the printer has been out of order for three days, and the queue in the corridor is amazing. Here the word amazing praises something negative, so it is ironic. Fourth: I did not expect that the deadline would move, but here we are. The phrase here we are is not a greeting, it shows surprise and a little resignation.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How can you recognise irony in writing?",
+			"answer": "The literal words contradict the situation or the tone shows the opposite.",
+			"wrong": [
+				"The sentence always contains a question mark.",
+				"The speaker always uses a very formal register."
+			],
+			"explanation": "Ironie entsteht aus dem Widerspruch zwischen Wortlaut und Situation oder aus einem trockenen Ton."
+		},
+		"takeaway": "Ironie liegt im Widerspruch zwischen Wortlaut und Situation. Achte auf Inhalt, Ton und Register, und antworte auf die Absicht, nicht auf die wörtliche Form.",
+		"practice": [
+			{
+				"prompt": "Sarcasm uses words that say the ___ of the speaker. (Meinung)",
+				"answers": [
+					"opposite"
+				],
+				"feedback": "Sarkasmus meint das Gegenteil der wörtlichen Worte."
+			},
+			{
+				"prompt": "An ___ remark praises what the speaker actually criticises.",
+				"answers": [
+					"ironic"
+				],
+				"feedback": "Ironische Bemerkungen loben, was sie kritisieren."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Match the four utterances to the feelings they express and give one linguistic clue for every decision.",
+				"model": "The first sentence is sarcastic, because the praise does not match the timetable. The second shows anger in the flat tone and in the repeated reading. The third is irony, because amazing praises a long queue. The fourth shows surprise with a little resignation.",
+				"criteria": [
+					"Jeder der vier Äußerungen wird genau eine Emotion zugeordnet.",
+					"Für jede Zuordnung wird ein sprachliches Signal wie Wortwahl, Ton oder Satzbau genannt.",
+					"Die Unterscheidung von Sarkasmus, Ironie und Übertreibung bleibt nachvollziehbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Reply in the group chat to two of the utterances and add one sentence for each reply in which you explain how you read the intention.",
+				"model": "To the printer comment I write: I can bring the forms on paper, so at least we do not lose the deadline. That is helpful and keeps the tone polite. To the timetable comment I write: One free period is still one period. I take the joke seriously without making fun of the writer.",
+				"criteria": [
+					"Deine Reaktion passt zur gelesenen Absicht und übertreibt die spitze Formulierung nicht.",
+					"Der Ton bleibt wertschätzend, auch wenn die Originalaussage spöttisch war.",
+					"Die Begründung benennt die gelesene Emotion und die eigene Reaktion darauf."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Woher erkennst du die Absicht?",
+				"pieces": [
+					{
+						"id": "register",
+						"label": "the register",
+						"note": "Ein Registerbruch wirkt ironisch oder abwertend."
+					},
+					{
+						"id": "tone",
+						"label": "the tone",
+						"note": "Der Tonfall trägt die zweite Bedeutung."
+					},
+					{
+						"id": "words",
+						"label": "the words",
+						"note": "Der Widerspruch zwischen Wortlaut und Situation."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "register",
+					"label": "a style break",
+					"explanation": "Ein Registerbruch kann Ironie markieren."
+				},
+				{
+					"answer": "words",
+					"label": "the opposite",
+					"explanation": "Ironie meint oft das Gegenteil des Wortlauts."
+				},
+				{
+					"answer": "tone",
+					"label": "how it sounds",
+					"explanation": "Der Tonfall verrät die Absicht des Sprechers."
+				}
+			]
+		}
+	}
+]

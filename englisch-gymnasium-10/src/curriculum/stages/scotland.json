@@ -1,0 +1,436 @@
+[
+	{
+		"id": "e10-scotland-map",
+		"stage": "scotland",
+		"title": "Scotland on the map",
+		"skill": "Schottlands Geographie einordnen: Highlands und Lowlands, die Hauptstadt Edinburgh, die größte Stadt Glasgow und den höchsten Berg Ben Nevis.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"visitscotland",
+			"nrs"
+		],
+		"paragraphs": [
+			"Schottland liegt im Norden der Insel Großbritannien. Man unterscheidet grob die Highlands im Norden und Nordwesten, die Central Lowlands in der Mitte und die Southern Uplands im Süden. Die meisten Menschen leben in den Central Lowlands, wo auch Glasgow und Edinburgh liegen.",
+			"Edinburgh ist die Hauptstadt und Sitz des Scottish Parliament. Glasgow ist die größte Stadt und liegt am River Clyde im Westen. Ben Nevis bei Fort William ist mit 1345 m der höchste Berg des Vereinigten Königreichs. Viele Inseln wie Skye, die Hebriden, Orkney und Shetland gehören zu Schottland.",
+			"Präge dir die relative Lage ein: Ben Nevis liegt nordwestlich davon in den Highlands, Glasgow im Westen und Edinburgh im Osten der Central Lowlands. Eine Lernskizze ist nicht maßstäblich, aber die Himmelsrichtungen stimmen."
+		],
+		"material": "Scotland is the northern part of Great Britain. The Highlands lie in the north and west, the Central Lowlands in the middle. Edinburgh, the capital, is on the east coast at the Firth of Forth. Glasgow, the largest city, is on the River Clyde in the west. Ben Nevis, near Fort William, is the highest mountain in the British Isles at 1345 metres. Islands such as Skye and the Hebrides lie off the west coast.",
+		"materialLabel": "Originaler geografischer Übungstext zu Schottland",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which city is the capital of Scotland?",
+			"answer": "Edinburgh",
+			"wrong": [
+				"Glasgow",
+				"Aberdeen"
+			],
+			"explanation": "Edinburgh ist die Hauptstadt und Sitz des Scottish Parliament. Glasgow ist die größte Stadt, aber nicht die Hauptstadt."
+		},
+		"takeaway": "Schottland: Highlands im Norden/Nordwesten, Central Lowlands in der Mitte. Edinburgh = Hauptstadt (Osten), Glasgow = größte Stadt (Westen), Ben Nevis = höchster Berg (1345 m, Nordwesten).",
+		"practice": [
+			{
+				"prompt": "The capital of Scotland is ___. (Stadt im Osten am Firth of Forth)",
+				"answers": [
+					"Edinburgh"
+				],
+				"feedback": "Edinburgh ist die Hauptstadt und liegt im Osten am Firth of Forth."
+			},
+			{
+				"prompt": "Ben Nevis is the highest ___ in the British Isles. (Nomen: Berg)",
+				"answers": [
+					"mountain"
+				],
+				"feedback": "Ben Nevis ist mit 1345 m der höchste Berg (mountain) des Vereinigten Königreichs."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe Scotland’s geography in 4 sentences: the three regions, the capital, the largest city and the highest mountain. Give their relative positions.",
+				"model": "Scotland has the Highlands in the north and west, the Central Lowlands in the middle and the Southern Uplands in the south. Edinburgh, the capital, is in the east. Glasgow, the largest city, is in the west on the River Clyde. Ben Nevis, the highest mountain, is in the north-west Highlands.",
+				"criteria": [
+					"Die drei Regionen sind genannt.",
+					"Hauptstadt und größte Stadt sind mit Lage angegeben.",
+					"Ben Nevis ist als höchster Berg eingeordnet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a five-day Scotland route for a visitor and explain why you chose each stop, using geography words (Highlands, Lowlands, coast, island).",
+				"model": "Day one and two in Edinburgh for the castle and parliament. Day three travel west to Glasgow for the city and the Clyde. Day four head north into the Highlands to Fort William and Ben Nevis. Day five visit the island of Skye for the coast and mountains. This route shows both the Lowlands cities and the wild Highlands.",
+				"criteria": [
+					"Die Route verbindet Lowlands und Highlands.",
+					"Geografische Begriffe werden korrekt verwendet.",
+					"Jeder Stopp ist kurz begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "scotland"
+			},
+			"goals": [
+				{
+					"answer": "edinburgh",
+					"label": "Wo tagt das Scottish Parliament?",
+					"explanation": "Das Scottish Parliament sitzt in Edinburgh, der Hauptstadt im Osten."
+				},
+				{
+					"answer": "ben-nevis",
+					"label": "Wo liegt der höchste Berg?",
+					"explanation": "Ben Nevis liegt im Nordwesten in den Highlands bei Fort William."
+				},
+				{
+					"answer": "glasgow",
+					"label": "Wo liegt die größte Stadt?",
+					"explanation": "Glasgow liegt im Westen der Central Lowlands am River Clyde."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-scotland-history",
+		"stage": "scotland",
+		"title": "From crowns to devolution",
+		"skill": "Schottlands Geschichte einordnen: Union der Kronen 1603, Act of Union 1707 und die Wiederherstellung des Scottish Parliament 1999.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"historic-env",
+			"scotland-org"
+		],
+		"paragraphs": [
+			"1603 erbte Jakob VI. von Schottland als Jakob I. auch den englischen Thron – die Union der Kronen. Beide Länder blieben aber getrennte Staaten mit eigenen Parlamenten. 1707 schuf der Act of Union das Königreich Großbritannien mit einem gemeinsamen Parlament in Westminster.",
+			"1746 endete mit der Schlacht von Culloden der letzte Jakobitenaufstand; danach wurden viele Highland-Traditionen unterdrückt. Im 20. Jahrhundert wuchs die Forderung nach mehr Selbstverwaltung. 1999 tagte das Scottish Parliament in Edinburgh erstmals wieder – ein wichtiger Schritt der Devolution.",
+			"Devolution bedeutet: Ein Landesteil erhält eigene gesetzgebende Befugnisse, bleibt aber Teil des Gesamtstaats. Schottland hat seit 1999 ein eigenes Parlament für viele innere Angelegenheiten, während Verteidigung und Außenpolitik in Westminster bleiben."
+		],
+		"material": "In 1603 James VI of Scotland became James I of England, uniting the crowns. In 1707 the Act of Union created the Kingdom of Great Britain with one parliament in Westminster. After the Jacobite defeat at Culloden in 1746, Highland traditions were suppressed. In 1999 the Scottish Parliament met again in Edinburgh, a key step of devolution.",
+		"materialLabel": "Originaler Übungstext zu Schottlands Geschichte (Jahreszahlen gesichert)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What did the Act of Union of 1707 create?",
+			"answer": "The Kingdom of Great Britain with one parliament in Westminster.",
+			"wrong": [
+				"An independent Scottish republic.",
+				"The Scottish Parliament in Edinburgh."
+			],
+			"explanation": "1707 vereinte England und Schottland zum Königreich Großbritannien mit einem Parlament in Westminster. Das Scottish Parliament in Edinburgh entstand erst 1999 wieder."
+		},
+		"takeaway": "1603 Union der Kronen, 1707 Act of Union (Großbritannien, Westminster), 1746 Culloden, 1999 Scottish Parliament wieder in Edinburgh (Devolution = eigene Befugnisse im Gesamtstaat).",
+		"practice": [
+			{
+				"prompt": "The Act of Union was passed in ___. (Jahreszahl)",
+				"answers": [
+					"1707"
+				],
+				"feedback": "1707 schuf der Act of Union das Königreich Großbritannien."
+			},
+			{
+				"prompt": "The Scottish Parliament met again in Edinburgh in ___. (Jahreszahl)",
+				"answers": [
+					"1999"
+				],
+				"feedback": "1999 tagte das Scottish Parliament erstmals wieder – ein Schritt der Devolution."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Put these events in order and add one sentence each: Union of the Crowns, Act of Union, Battle of Culloden, Scottish Parliament reconvened.",
+				"model": "1603 Union of the Crowns: James VI became James I of England. 1707 Act of Union: Great Britain was created with one parliament. 1746 Culloden: the last Jacobite rising ended. 1999 the Scottish Parliament met again in Edinburgh.",
+				"criteria": [
+					"Die vier Ereignisse stehen in der richtigen Reihenfolge.",
+					"Jedes Ereignis hat die korrekte Jahreszahl.",
+					"Ein Satz erklärt jedes Ereignis."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain devolution to an English friend in 4–5 sentences, using Scotland as the example and distinguishing it from independence.",
+				"model": "Devolution means a part of a country gets its own law-making powers but stays in the state. Scotland has had its own parliament since 1999 for things like health and education. Defence and foreign policy still belong to Westminster. So Scotland governs many internal matters itself, but it is not an independent country.",
+				"criteria": [
+					"Devolution ist korrekt erklärt.",
+					"Schottland seit 1999 ist als Beispiel genannt.",
+					"Der Unterschied zur Unabhängigkeit ist klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Union der Kronen, Act of Union, Devolution",
+				"pieces": [
+					{
+						"id": "c1603",
+						"label": "1603 Crowns",
+						"note": "1603 erbte Jakob VI. von Schottland auch den englischen Thron (Union der Kronen)."
+					},
+					{
+						"id": "c1707",
+						"label": "1707 Union",
+						"note": "1707 schuf der Act of Union das Königreich Großbritannien mit einem Parlament in Westminster."
+					},
+					{
+						"id": "c1999",
+						"label": "1999 Parliament",
+						"note": "1999 tagte das Scottish Parliament in Edinburgh erstmals wieder (Devolution)."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "c1603",
+					"label": "Wann wurden die Kronen vereint?",
+					"explanation": "1603 erbte Jakob VI. von Schottland als Jakob I. auch den englischen Thron."
+				},
+				{
+					"answer": "c1707",
+					"label": "Wann entstand Großbritannien mit einem Parlament?",
+					"explanation": "1707 schuf der Act of Union das Königreich Großbritannien mit einem Parlament in Westminster."
+				},
+				{
+					"answer": "c1999",
+					"label": "Wann tagte das Scottish Parliament wieder?",
+					"explanation": "1999 tagte das Scottish Parliament in Edinburgh erstmals wieder."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-scotland-parliament",
+		"stage": "scotland",
+		"title": "How Scotland is governed",
+		"skill": "Das politische System Schottlands einordnen: Devolution, das Scottish Parliament in Holyrood und die Aufteilung der Befugnisse mit Westminster.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"parliament-scot",
+			"gov-scot"
+		],
+		"paragraphs": [
+			"Schottland ist Teil des Vereinigten Königreichs, hat aber seit 1999 ein eigenes Parlament in Edinburgh (Holyrood). Es hat 129 Mitglieder (MSPs) und eine eigene Regierung unter einem First Minister. Das ist Devolution: eigene Befugnisse für innere Angelegenheiten.",
+			"Devolved matters sind zum Beispiel Gesundheit, Bildung, Landwirtschaft und Teile des Rechts. Reserved matters bleiben beim UK-Parlament in Westminster: Verteidigung, Außenpolitik, Währung und vieles mehr. Die beiden Ebenen teilen sich also die Gesetzgebung.",
+			"Prüfe bei einer Frage: Betrifft sie das tägliche Leben in Schottland (Schule, Gesundheit)? Dann entscheidet meist Holyrood. Betrifft sie den Gesamtstaat (Verteidigung, Außenpolitik)? Dann entscheidet Westminster."
+		],
+		"material": "The Scottish Parliament meets at Holyrood in Edinburgh. It has 129 members and a government led by the First Minister. Devolved matters include health, education and agriculture. Reserved matters such as defence and foreign policy stay with the UK Parliament in Westminster. This sharing of powers is called devolution.",
+		"materialLabel": "Originaler Übungstext zum politischen System Schottlands",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which matter is devolved to the Scottish Parliament?",
+			"answer": "Education",
+			"wrong": [
+				"Defence",
+				"Foreign policy"
+			],
+			"explanation": "Bildung ist eine devolved matter und wird in Holyrood entschieden. Verteidigung und Außenpolitik sind reserved matters in Westminster."
+		},
+		"takeaway": "Scottish Parliament (Holyrood, 129 MSPs, First Minister) entscheidet devolved matters (Gesundheit, Bildung). Westminster entscheidet reserved matters (Verteidigung, Außenpolitik). Das ist Devolution.",
+		"practice": [
+			{
+				"prompt": "The Scottish Parliament has ___ members. (Zahl)",
+				"answers": [
+					"129"
+				],
+				"feedback": "Das Scottish Parliament hat 129 Mitglieder (MSPs)."
+			},
+			{
+				"prompt": "Defence is a ___ matter decided in Westminster. (Begriff: vorbehalten)",
+				"answers": [
+					"reserved"
+				],
+				"feedback": "Reserved matters wie Verteidigung bleiben beim UK-Parlament in Westminster."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Sort these into devolved (Holyrood) or reserved (Westminster): health, defence, education, foreign policy, agriculture.",
+				"model": "Devolved: health, education, agriculture. Reserved: defence, foreign policy. Holyrood decides matters of daily Scottish life; Westminster decides matters of the whole UK.",
+				"criteria": [
+					"Health, education und agriculture sind als devolved eingeordnet.",
+					"Defence und foreign policy sind als reserved eingeordnet.",
+					"Die Zuordnung ist kurz begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare the Scottish Parliament with the Bavarian Landtag in 4–5 sentences: what is similar, what is different? Use the terms devolution and reserved matters.",
+				"model": "Both the Scottish Parliament and the Bavarian Landtag make laws for their own region. Scotland’s powers are devolved from the UK, while Bavaria is a federal state with its own constitution. Defence and foreign policy are reserved to Westminster, just as they belong to the German federal level. Scotland has a First Minister, Bavaria a Ministerpräsident.",
+				"criteria": [
+					"Ähnlichkeiten und Unterschiede sind benannt.",
+					"Devolution und reserved matters werden verwendet.",
+					"Der Vergleich mit Bayern ist sachlich korrekt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Holyrood oder Westminster? Wer entscheidet?",
+				"pieces": [
+					{
+						"id": "devolved",
+						"label": "Devolved",
+						"note": "Innere Angelegenheiten wie Gesundheit und Bildung entscheidet Holyrood."
+					},
+					{
+						"id": "reserved",
+						"label": "Reserved",
+						"note": "Gesamtstaatliche Angelegenheiten wie Verteidigung entscheidet Westminster."
+					},
+					{
+						"id": "firstminister",
+						"label": "First Minister",
+						"note": "Der First Minister leitet die schottische Regierung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "reserved",
+					"label": "Wer entscheidet über Verteidigung?",
+					"explanation": "Verteidigung ist eine reserved matter und wird in Westminster entschieden."
+				},
+				{
+					"answer": "devolved",
+					"label": "Wer entscheidet über Schulen?",
+					"explanation": "Bildung ist eine devolved matter und wird in Holyrood entschieden."
+				},
+				{
+					"answer": "firstminister",
+					"label": "Wer leitet die schottische Regierung?",
+					"explanation": "Der First Minister leitet die schottische Regierung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-scotland-society",
+		"stage": "scotland",
+		"title": "Beyond the stereotypes",
+		"skill": "Schottische Gesellschaft und Kultur einordnen, Stereotype kritisch hinterfragen und typische Wörter des schottischen Englischen sowie die Rolle des Gälischen erkennen.",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"gaidhlig",
+			"scotland-org"
+		],
+		"paragraphs": [
+			"Schottland wird oft auf Klischees reduziert: Kilts, Dudelsäcke, Braveheart und der sparsame Schotte. Diese Stereotype enthalten einen wahren Kern, verdecken aber ein modernes, vielfältiges Land mit eigener Politik, Kultur und Sprache. Wer sie unkritisch übernimmt, versteht die Gesellschaft nicht.",
+			"Gälisch (Gàidhlig) ist eine keltische Minderheitensprache, die vor allem in den Highlands und auf den Inseln gesprochen wird. Sie ist nicht mit Scottish English zu verwechseln. Schottisches Englisch hat eigene Wörter: wee (small), bonnie (pretty), loch (lake), ben (mountain), bairn (child), aye (yes).",
+			"Hinterfrage Stereotype, indem du fragst: Woher kommt das Bild, wer verbreitet es, und was zeigt die Wirklichkeit? Ein Kilt ist heute oft Festkleidung, kein Alltagsoutfit. Die Highland Games pflegen Tradition, aber Schottland ist zugleich modern und europäisch geprägt."
+		],
+		"material": "Many people picture Scotland through kilts, bagpipes and Braveheart. These stereotypes hide a modern, diverse country. Gaelic is a Celtic minority language spoken mainly in the Highlands and islands, not the same as Scottish English. Scottish English has its own words: wee means small, bonnie means pretty, a loch is a lake and a ben is a mountain. A bairn is a child and aye means yes.",
+		"materialLabel": "Originaler Übungstext zu schottischer Gesellschaft und Sprache",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the Scottish word wee mean?",
+			"answer": "small",
+			"wrong": [
+				"big",
+				"fast"
+			],
+			"explanation": "Wee bedeutet small oder little. Bonnie bedeutet pretty, aye bedeutet yes."
+		},
+		"takeaway": "Stereotype (Kilt, Braveheart) kritisch hinterfragen. Gälisch ist eine keltische Minderheitensprache, nicht Scottish English. Schottische Wörter: wee = small, bonnie = pretty, loch = lake, ben = mountain, bairn = child, aye = yes.",
+		"practice": [
+			{
+				"prompt": "A bonnie view means a ___ view. (Englische Bedeutung von bonnie)",
+				"answers": [
+					"pretty",
+					"beautiful",
+					"lovely"
+				],
+				"feedback": "Bonnie bedeutet pretty oder beautiful."
+			},
+			{
+				"prompt": "Gaelic is a Celtic minority ___ spoken in the Highlands. (Nomen: Sprache)",
+				"answers": [
+					"language"
+				],
+				"feedback": "Gälisch ist eine keltische Minderheitensprache (language)."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Render these Scottish words in neutral English: wee, bonnie, loch, ben, bairn, aye. Then write one sentence using two of them.",
+				"model": "wee = small, bonnie = pretty, loch = lake, ben = mountain, bairn = child, aye = yes. Sentence: The wee bairn looked at the bonnie loch below the ben.",
+				"criteria": [
+					"Alle sechs Wörter sind korrekt ins neutrale Englisch übertragen.",
+					"Ein eigener Satz verwendet mindestens zwei Wörter.",
+					"Die Bedeutung passt zum Kontext."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose one Scottish stereotype and question it in 4–5 sentences: where does the image come from, who spreads it, and what does reality show?",
+				"model": "The stereotype of the mean Scot comes from old jokes and films. It is spread by media that repeat the cliché. In reality Scotland has a strong tradition of community and public services. The kilt is mostly ceremonial dress today, not everyday clothing. Questioning the image shows a modern, diverse society.",
+				"criteria": [
+					"Ein Stereotyp ist benannt und hinterfragt.",
+					"Herkunft und Verbreitung des Bildes sind erklärt.",
+					"Die Wirklichkeit wird dem Klischee gegenübergestellt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Klischee, Wirklichkeit oder Sprache?",
+				"pieces": [
+					{
+						"id": "stereotype",
+						"label": "Stereotype",
+						"note": "Kilts, Braveheart und der sparsame Schotte sind verbreitete Klischees."
+					},
+					{
+						"id": "reality",
+						"label": "Modern reality",
+						"note": "Schottland ist ein modernes, vielfältiges Land mit eigener Politik und Kultur."
+					},
+					{
+						"id": "gaelic",
+						"label": "Gaelic language",
+						"note": "Gälisch ist eine keltische Minderheitensprache, nicht Scottish English."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "gaelic",
+					"label": "Was ist Gàidhlig?",
+					"explanation": "Gälisch ist eine keltische Minderheitensprache, die vor allem in den Highlands gesprochen wird."
+				},
+				{
+					"answer": "stereotype",
+					"label": "Kilts und Braveheart überall?",
+					"explanation": "Das ist ein Stereotyp, das ein modernes Land auf wenige Bilder reduziert."
+				},
+				{
+					"answer": "reality",
+					"label": "Ein modernes, vielfältiges Land",
+					"explanation": "Die Wirklichkeit zeigt ein modernes Schottland mit eigener Politik und Kultur."
+				}
+			]
+		}
+	}
+]

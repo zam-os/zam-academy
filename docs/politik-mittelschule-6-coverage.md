@@ -1,17 +1,21 @@
-# Politics and Society 6 Mittelschule coverage
+# GPG 6 Mittelschule coverage
 
-The package covers learning area 3 of the [Bavarian Grade 6 GPG curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/gpg/regelklasse), checked on 19 November 2026. The Grade 6 Regelklasse curriculum applies. The M-Zug begins in Grade 7. The official page gives no hours for the individual learning area. [The coverage matrix](../politik-mittelschule-6/coverage.json) records both expectations verbatim and connects each to concrete lesson evidence. The remaining Grade 6 GPG learning areas are outside this package.
+The [Grade 6 Regelklasse curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/gpg/regelklasse) specifies four learning areas and no individual hour allocations. The M track starts in Grade 7. On 18 December 2026 the live page and the pinned November snapshot returned the same 14 expectations after whitespace normalization. From the package directory, `node scripts/check-curriculum.mjs` verifies the fixture SHA-256 and compares every list entry in order with [coverage.json](../politik-mittelschule-6/coverage.json), including area and position.
 
-| Official expectation in summary | Evidence in the package |
-| --- | --- |
-| Compare life and power in castles and monasteries | Learners interpret features of a castle, classify monastery activities, compare a duke and an abbot, and distinguish religious authority from rights over land and courts. The education lesson compares access to learning at court, in a workshop and in a scriptorium. |
-| Describe the estate hierarchy and assess individual freedoms today | Learners interpret the three-estate model and its limits, compare town and country livelihoods, and explain the difference between a legal right and a practical barrier to using it. |
+| Area | Expectations | Lessons | Evidence and limits |
+| --- | ---: | ---: | --- |
+| Lebensraum Erde | 4 | 4 | Compare Lisbon and Istanbul, evaluate Alpine and Mediterranean tourism, trace the Andes and Amazon, distinguish Spanish motives from Indigenous experiences, and contrast hazards in Passau and Peru. |
+| Zeit und Wandel | 5 | 5 | Follow grain to a bakery, interpret a town plan, trace knowledge through translation, connect navigation to Atlantic exchange and assess the consequences of the Reformation. Checking a real townscape on a present-day map or on site remains a classroom task. |
+| Politik und Gesellschaft | 2 | 7 | Interpret castle and monastery life, compare powers of a duke and an abbot, examine education and livelihoods, and distinguish legal freedoms from practical barriers. |
+| Lebenswelt | 3 | 3 | Compare travel time and family support, distinguish local roles and practise a cycle parking proposal. The voluntary family interview, current local research and participation are outside the app. |
+
+The three rows requiring outside work are marked `supported`. The app provides a model town plan, open interview questions with a fictional alternative, and a rehearsal for a youth forum. It collects no addresses or interview records automatically.
 
 [Grade 5 GPG](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/5/gpg) introduces social hierarchy via ancient Egypt. The estates lesson reuses the skill of reading a model and introduces a different historical hierarchy. The [Grade 7 Regelklasse curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/gpg/regelklasse) addresses industrialisation, the social question and the First World War in learning area 3.
 
 ## Source checks
 
-The official page was fetched over HTTPS on the check date. The copy in the test fixtures is pinned with SHA-256. `node scripts/check-curriculum.mjs` verifies the hash and both quoted expectations.
+The Grade 5 map skills recur in the first lesson. Grade 7 moves on to Asia and Africa. The following source titles include the original LB 3 checks and the municipal law pages opened on 18 December 2026.
 
 | Source opened | Page title read | Use |
 | --- | --- | --- |
@@ -21,6 +25,13 @@ The official page was fetched over HTTPS on the check date. The copy in the test
 | [Deutsches Historisches Museum](https://www.dhm.de/bildung/ida/mittelalter/stand/) | Ist mein Leben vorbestimmt? - Die Ständegesellschaft des Mittelalters | Estate model, rights and social dependencies |
 | [Schloss Braunfels](https://www.museum.de/audioguide/411/29/DE) | Zünfte | Guild rules, entry and training |
 | [Gesetze im Internet](https://www.gesetze-im-internet.de/gg/BJNR000010949.html) | GG - Grundgesetz für die Bundesrepublik Deutschland | Equality before the law, religious freedom and occupational freedom, articles 3, 4 and 12 |
+| [Bavarian municipal code, Art. 29](https://www.gesetze-bayern.de/Content/Document/BayGO-29) | GO: Art. 29 Hauptorgane - Bürgerservice | Council and mayor |
+| [Art. 36](https://www.gesetze-bayern.de/Content/Document/BayGO-36) | GO: Art. 36 Vollzug der Beschlüsse des Gemeinderats - Bürgerservice | Chairing meetings and carrying out decisions |
+| [Art. 18a](https://www.gesetze-bayern.de/Content/Document/BayGO-18a) | GO: Art. 18a Bürgerbegehren und Bürgerentscheid - Bürgerservice | Petition and referendum |
+
+## Offline maps
+
+[Map paths](../politik-mittelschule-6/src/figures/maps.json) derive from [Natural Earth v5.1.1, 1:110m countries](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.1/geojson/ne_110m_admin_0_countries.geojson) (public domain). The SVGs use present-day outlines. The Europe window maps longitude and latitude to `((lon + 16) × 11.5, (60 − lat) × 16)`, the Americas to `((lon + 119) × 7.3, (26 − lat) × 7.3)`. The river, mountain and land-bridge overlays are schematic. The medieval street plan is fictional.
 
 ## Illustration
 
@@ -30,6 +41,8 @@ The official page was fetched over HTTPS on the check date. The copy in the test
 
 ## Existing cards and integration
 
-The bundled and legacy fixture inventories in [zam-os/zam at 1ff016c](https://github.com/zam-os/zam/tree/1ff016cfd7a0765c5338eb4248d0c14f3b92261c/tests/fixtures) contain no `de-by` cell for GPG in Mittelschule. Medieval history cells for Grade 7 Realschule and Gymnasium are outside the mapping. The mapping stays empty and the cell declares no transfers or retirements.
+The bundled and legacy fixture inventories in [zam-os/zam at 319bfa9](https://github.com/zam-os/zam/tree/319bfa93a435dd2597f159f533356bad2ec90718/tests/fixtures) contain no `de-by` cell for GPG in Mittelschule. Medieval history cells for Grade 7 Realschule and Gymnasium are outside the mapping. The mapping stays empty and the cell declares no transfers or retirements.
 
-The Academy atlas registers the package under GPG and shows the learning-area scope in its title and description. The cell binds to `gpg`, Grade 6, `lb3`. When integrating it into the ZAM bundle, check that curriculum import still offers the other Grade 6 GPG learning areas.
+## One package for Grade 6
+
+Grades 5, 8 and 9 have integrated GPG packages. Grade 7 has a politics package for LB 3. Grade 6 already used the atlas subject `gpg` and the published cell `zam-academy:politik-mittelschule-6`. Expanding this cell keeps one Grade 6 binding per lesson and preserves LB 3 URLs, IDs, slugs and local progress. The two tiers now have two curated distractors per item. The mapping remains proposal-only with no approval, replacements or retirements.

@@ -33,22 +33,25 @@ const decode = (s) =>
 			: (entities[e] ?? original),
 	);
 const normalize = (s) => s.replace(/\s+/g, " ").trim();
-const text = normalize(
-	decode(
-		raw
-			.toString("utf8")
-			.replace(/<(script|style|dialog)\b[^>]*>[\s\S]*?<\/\1>/gi, "")
-			.replace(/<img\b[^>]*\balt="([^"]*)"[^>]*>/gi, "$1")
-			.replace(/<[^>]*>/g, ""),
-	),
+// A substring check alone would miss a dropped, duplicated or shortened row.
+const page = raw.toString("utf8")
+	.replace(/<(script|style|dialog)\b[^>]*>[\s\S]*?<\/\1>/gi, "")
+	.replace(/<img\b[^>]*\balt="([^"]*)"[^>]*>/gi, "$1");
+const sections = page.matchAll(/Kompetenzerwartungen<\/h3>\s*<p>[^]*?<ul>([^]*?)<\/ul>/g);
+const expected = Array.from(sections).flatMap((section, index) =>
+	Array.from(section[1].matchAll(/<li>([^]*?)<\/li>/g), (item, i) => ({
+		lb: index + 1,
+		position: i + 1,
+		competence: normalize(decode(item[1].replace(/<[^>]*>/g, ""))),
+	})),
 );
-const missing = coverage.rows.filter(
-	(r) => !text.includes(normalize(r.competence)),
-);
+assert.equal(expected.length, 14);
 assert.deepEqual(
-	missing.map((r) => r.competence),
-	[],
+	coverage.rows.map(({ lb, position, competence }) => ({
+		lb, position, competence: normalize(competence),
+	})),
+	expected,
 );
 console.log(
-	`${coverage.rows.length} verbatim competence rows, ${missing.length} not found; curriculum SHA-256 matches.`,
+	`${expected.length} verbatim competence rows, 0 not found; curriculum SHA-256 matches.`,
 );

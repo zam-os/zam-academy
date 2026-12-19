@@ -1,0 +1,42 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "title": "Lebensraum Erde",
+      "shortTitle": "Lebensraum Erde",
+      "icon": "compass"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB · LehrplanPLUS GPG M10",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/gpg/mittlere-reife-klasse"
+    },
+    {
+      "id": "esa",
+      "label": "ESA · Heatwave across India (29. April 2022)",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2022/04/Heatwave_across_India"
+    },
+    {
+      "id": "worldbank",
+      "label": "Weltbank · Stadtbevölkerung in Indien",
+      "url": "https://data.worldbank.org/indicator/SP.URB.TOTL?locations=IN"
+    },
+    {
+      "id": "ipcc",
+      "label": "IPCC · Risiken und Anpassung in Städten (Kapitel 6)",
+      "url": "https://www.cambridge.org/core/books/climate-change-2022-impacts-adaptation-and-vulnerability/cities-settlements-and-key-infrastructure/F7F2254031F93B477EE4DD14277713C0"
+    },
+    {
+      "id": "delhi",
+      "label": "Delhi Disaster Management Authority · Heat Action Plan 2025",
+      "url": "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf"
+    },
+    {
+      "id": "delhi-aktuell",
+      "label": "Distrikt Central North (Delhi) · Mitteilungen zum Hitzeschutz",
+      "url": "https://dmcentralnorth.delhi.gov.in/delhi-heat-action-plan/"
+    }
+  ]
+}

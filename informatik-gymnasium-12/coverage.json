@@ -1,0 +1,2126 @@
+{
+  "checked": "2026-12-11",
+  "curriculum": {
+    "gA": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend",
+      "snapshot": "tests/fixtures/curriculum-grundlegend.html.gz",
+      "curriculum_sha256": "202dd8fa870f1ed842e05610d50fed61db4295b05f74a48e677e617ac919d80a"
+    },
+    "eA": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/erhoeht",
+      "snapshot": "tests/fixtures/curriculum-erhoeht.html.gz",
+      "curriculum_sha256": "62d7acbd977a49a0ec909185328d1987cad3bf77abbe2f1a1b09dd610632e1b7"
+    },
+    "spaet": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend-spaet",
+      "snapshot": "tests/fixtures/curriculum-grundlegend-spaet.html.gz",
+      "curriculum_sha256": "39955021706f45cf83adb989df98b0fcd55136ab86990dbc060a94b5d08e1452"
+    }
+  },
+  "areas": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "title": "Rekursion",
+      "hours": 8
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "title": "Listen",
+      "hours": 21
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "title": "Binärbäume",
+      "hours": 14
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "title": "Nebenläufige Prozesse",
+      "hours": 9
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "title": "Informationssicherheit",
+      "hours": 6
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "title": "Praktische Softwareentwicklung, Projekt",
+      "hours": 26
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "title": "Rekursion",
+      "hours": 8
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "title": "Listen",
+      "hours": 21
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "title": "Bäume",
+      "hours": 16
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "title": "Funktionsweise eines Rechners",
+      "hours": 26
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+      "hours": 23
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "title": "Informationssicherheit",
+      "hours": 6
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "title": "Praktische Softwareentwicklung, Projekt",
+      "hours": 40
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "title": "Objektorientierte Modellierung und Programmierung",
+      "hours": 37
+    },
+    {
+      "track": "spaet",
+      "lb": "2",
+      "title": "Rekursion",
+      "hours": 5
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "title": "Listen",
+      "hours": 11
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "title": "Graphen",
+      "hours": 10
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "title": "Informationssicherheit",
+      "hours": 6
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "title": "Praktische Softwareentwicklung, Projekt",
+      "hours": 15
+    }
+  ],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "competence": "analysieren rekursive Algorithmen und erläutern das Prinzip der Rekursion. Dabei vergleichen sie iterative und rekursive Algorithmen für geeignete Problemstellungen.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count. Writing and testing an independent recursive program remains practical work.",
+      "competence": "implementieren rekursive Algorithmen zur Lösung von Problemen und Aufgaben, wie z. B. Berechnung des ggT, Erzeugung selbstähnlicher Figuren, Türme von Hanoi.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter.",
+      "competence": "erläutern die Idee der Tiefensuche in Graphen, formulieren den zugehörigen Algorithmus und wenden diesen an konkreten Beispielen an.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter. Writing and testing a modified traversal in a programming environment remains practical work.",
+      "competence": "implementieren die Tiefensuche in Graphen und modifizieren den Algorithmus in geeigneter, vom Anwendungskontext abhängiger Weise, z. B. bei der Auswahl oder Bearbeitung aller erreichbaren Knoten mit bestimmten Eigenschaften.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-listen",
+        "inf12-kompositum"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases; Common list interface and sequence of calls and returns.",
+      "competence": "modellieren mithilfe einfach verketteter Listen lineare Datenstrukturen aus verschiedenen Situationen ihres Lebensumfeldes, z. B. eine Playlist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "competence": "entwickeln basierend auf ihrem Modell der einfach verketteten Liste Algorithmen zum Einfügen bzw. Löschen von Elementen an beliebiger Stelle sowie zum Durchlaufen der Liste, um z. B. Elemente zu suchen oder zu verändern. Dabei nutzen sie das Prinzip der Rekursion.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "competence": "erläutern die Kommunikation zwischen Objekten anhand gegebener Sequenzdiagramme, insbesondere zwischen den Objekten der Listenstruktur.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf12-listen",
+        "inf12-kompositum"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases; Common list interface and sequence of calls and returns. Implementing and testing a complete Java list remains practical work.",
+      "competence": "implementieren einfach verkettete Listen und die zugehörigen Algorithmen mithilfe einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf12-stapel-warteschlange"
+      ],
+      "evidence": "Stack and queue traces with head and tail decisions. Implementing and testing both data structures in Java remains practical work.",
+      "competence": "nutzen bei der Modellierung und Implementierung von alltagsnahen Anwendungssituationen die flexible Verwendbarkeit einfach verketteter Listen; dabei setzen sie insbesondere die Datenstrukturen Stapel und Warteschlange um.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "competence": "modellieren geordnete Binärbäume zu verschiedenen Problemstellungen ihres Erfahrungsbereiches (z. B. digitales Wörterbuch), in denen eine effiziente Datenhaltung wichtig ist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum und erkennen die Wiederverwendbarkeit eines Entwurfsmusters.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-suchbaum",
+        "inf12-traversierung"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine; Traversal traces and comparison counts for different tree shapes.",
+      "competence": "entwickeln rekursive Algorithmen zur Verwaltung der Daten, die in einem Binärbaum gespeichert sind, insbesondere zur Traversierung eines Binärbaums sowie zum Einfügen und Suchen in einem geordneten Binärbaum, und wenden diese Algorithmen an konkreten Beispielen an.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine. An independently adapted implementation remains practical work.",
+      "competence": "implementieren auf der Grundlage gegebener Modelle geordnete Binärbäume mithilfe einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "competence": "vergleichen und bewerten geordnete Binärbäume und einfach verkettete Listen hinsichtlich der Anzahl der Schlüsselvergleiche bei Suchanfragen. Dabei wird ihnen bewusst, dass die Effizienz einer Suche insbesondere von der Struktur des geordneten Binärbaums abhängig ist.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine. An independently adapted implementation remains practical work.",
+      "competence": "nutzen bei der Bearbeitung von alltagsnahen Anwendungssituationen (z. B. Speicherung und Verarbeitung von Personendaten) eine bereits implementierte Version eines geordneten Binärbaums und passen diese an die konkrete Aufgabenstellung an.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "competence": "analysieren parallele Abläufe an Alltagsbeispielen, insbesondere im Hinblick auf die Nutzung gemeinsamer Ressourcen, und begründen die Notwendigkeit der Synchronisation.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-deadlock"
+      ],
+      "evidence": "Read resource allocation edges and break the circular wait.",
+      "competence": "modellieren anhand einfacher Beispiele die Nutzung gemeinsamer Ressourcen in einem Betriebsmittelzuteilungsgraph (z. B. Verkehrssituationen, Lagerverwaltung mit mehreren Lieferanten, Steuerung von Roboteranlagen) und analysieren diesen hinsichtlich einer möglichen Verklemmungssituation; sie erläutern die Coffman-Bedingungen und entwickeln daraus mögliche Maßnahmen zur Verhinderung von Verklemmungen in Anwendungssituationen.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "competence": "modellieren nebenläufige Prozesse bzw. Teilprozesse (Threads) mit Sequenzdiagrammen.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "competence": "erläutern das Monitorkonzept als mögliche Strategie zur Synchronisation nebenläufiger Prozesse.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf12-puffer",
+        "inf12-monitor"
+      ],
+      "evidence": "Java monitor example with a bounded buffer and semaphore comparison; Lost updates and an example of a shared monitor. Writing and running real concurrent tasks remains practical work.",
+      "competence": "implementieren einfache Beispiele mit nebenläufigen (Teil-)Prozessen und synchronisieren diese.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "analysieren exemplarisch ein Informatiksystem (z. B. Smartphone-App, Smarthome-System, Informatiksystem eines Unternehmens) hinsichtlich der Umsetzung wichtiger Schutzziele der Informationssicherheit und bewerten das Erreichen dieser Ziele.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "beschreiben verschiedene Arten der Gefährdung eines Informatiksystems und analysieren ein mögliches Angriffsszenario.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "erläutern Maßnahmen, die die Informationssicherheit gewährleisten sollen. In diesem Kontext werden ihnen technische und wirtschaftliche Grenzen bewusst.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 4,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "erörtern verschiedene Perspektiven einer Fragestellung der Informationssicherheit, z. B. Offenlegung oder Nichtoffenlegung von Schwachstellen. Dabei berücksichtigen sie individuelle und gesellschaftliche Auswirkungen.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review. Writing and testing an independent interface and consulting its library documentation remain practical work.",
+      "competence": "nutzen Klassen aus einer Programmbibliothek und verwenden dabei die zugehörige Dokumentation.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review. Writing and testing an independent interface and consulting its library documentation remain practical work.",
+      "competence": "implementieren einfache grafische Benutzeroberflächen.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "competence": "erläutern die Grundidee des Architekturmusters Model-View-Controller.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 4,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory. Running a complete product test and refactoring its source remain practical work.",
+      "competence": "überprüfen die Funktionalität eines vorgegebenen Softwareprodukts mit unterschiedlichen Testverfahren, nutzen das Prinzip der Refaktorierung zur Verbesserung des Quelltexts und dokumentieren diesen.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 5,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "competence": "beschreiben anhand des Wasserfallmodells Phasen für den Ablauf von Softwareprojekten und vergleichen dieses mit einem Modell aus der agilen Softwareentwicklung.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 6,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions. Independent teamwork, repository integration and reflection remain practical work.",
+      "competence": "führen ein Softwareprojekt zu einer Aufgabenstellung aus der Praxis (z. B. Software zur Inventarverwaltung, einfaches Spiel, Software für eine Smarthome-Anwendung) gemäß einem Vorgehensmodell der Softwareentwicklung im Team eigenverantwortlich und arbeitsteilig unter Verwendung eines Versionsverwaltungssystems durch.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "competence": "analysieren rekursive Algorithmen und erläutern das Prinzip der Rekursion. Dabei vergleichen sie iterative und rekursive Algorithmen für geeignete Problemstellungen.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count. Writing and testing an independent recursive program remains practical work.",
+      "competence": "implementieren rekursive Algorithmen zur Lösung von Problemen und Aufgaben, wie z. B. Berechnung des ggT, Erzeugung selbstähnlicher Figuren, Türme von Hanoi.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter.",
+      "competence": "erläutern die Idee der Tiefensuche in Graphen, formulieren den zugehörigen Algorithmus und wenden diesen an konkreten Beispielen an.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter. Writing and testing a modified traversal in a programming environment remains practical work.",
+      "competence": "implementieren die Tiefensuche in Graphen und modifizieren den Algorithmus in geeigneter, vom Anwendungskontext abhängiger Weise, z. B. bei der Auswahl oder Bearbeitung aller erreichbaren Knoten mit bestimmten Eigenschaften.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-listen",
+        "inf12-kompositum"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases; Common list interface and sequence of calls and returns.",
+      "competence": "modellieren mithilfe einfach verketteter Listen lineare Datenstrukturen aus verschiedenen Situationen ihres Lebensumfeldes, z. B. eine Playlist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "competence": "entwickeln basierend auf ihrem Modell der einfach verketteten Liste Algorithmen zum Einfügen bzw. Löschen von Elementen an beliebiger Stelle sowie zum Durchlaufen der Liste, um z. B. Elemente zu suchen oder zu verändern. Dabei nutzen sie das Prinzip der Rekursion.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "competence": "erläutern die Kommunikation zwischen Objekten anhand gegebener Sequenzdiagramme, insbesondere zwischen den Objekten der Listenstruktur.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf12-listen",
+        "inf12-kompositum"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases; Common list interface and sequence of calls and returns. Implementing and testing a complete Java list remains practical work.",
+      "competence": "implementieren einfach verkettete Listen und die zugehörigen Algorithmen mithilfe einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf12-stapel-warteschlange"
+      ],
+      "evidence": "Stack and queue traces with head and tail decisions. Implementing and testing both data structures in Java remains practical work.",
+      "competence": "nutzen bei der Modellierung und Implementierung von alltagsnahen Anwendungssituationen die flexible Verwendbarkeit einfach verketteter Listen; dabei setzen sie insbesondere die Datenstrukturen Stapel und Warteschlange um.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "competence": "modellieren geordnete Binärbäume zu verschiedenen Problemstellungen ihres Erfahrungsbereiches (z. B. digitales Wörterbuch), in denen eine effiziente Datenhaltung wichtig ist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum und erkennen die Wiederverwendbarkeit eines Entwurfsmusters.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-suchbaum",
+        "inf12-traversierung"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine; Traversal traces and comparison counts for different tree shapes.",
+      "competence": "entwickeln rekursive Algorithmen zur Verwaltung der Daten, die in einem Binärbaum gespeichert sind, insbesondere zur Traversierung eines Binärbaums sowie zum Einfügen und Suchen in einem geordneten Binärbaum, und wenden diese Algorithmen an konkreten Beispielen an.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine. An independently adapted implementation remains practical work.",
+      "competence": "implementieren auf der Grundlage gegebener Modelle geordnete Binärbäume mithilfe einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "competence": "vergleichen und bewerten geordnete Binärbäume und einfach verkettete Listen hinsichtlich der Anzahl der Schlüsselvergleiche bei Suchanfragen. Dabei wird ihnen bewusst, dass die Effizienz einer Suche insbesondere von der Struktur des geordneten Binärbaums abhängig ist.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine. An independently adapted implementation remains practical work.",
+      "competence": "nutzen bei der Bearbeitung von alltagsnahen Anwendungssituationen (z. B. Speicherung und Verarbeitung von Personendaten) eine bereits implementierte Version eines geordneten Binärbaums und passen diese an die konkrete Aufgabenstellung an.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 6,
+      "lessons": [
+        "inf12-huffman"
+      ],
+      "evidence": "Build and decode the worked Huffman example.",
+      "competence": "erläutern an konkreten Beispielen, wie Bäume, die keine geordneten Binärbaume sind, zur Lösung praxisrelevanter Aufgaben verwendet werden, z. B. Huffman-Baum zur Umsetzung einer Textkompression, Quad-Tree zur Flächenindizierung oder Hash-Baum zur Sicherstellung der Integrität von Daten.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-von-neumann"
+      ],
+      "evidence": "Instruction fetch, CPU components and bus assignments.",
+      "competence": "beschreiben die wesentlichen Komponenten eines Computersystems und vergleichen dieses mit der Von-Neumann-Architektur. Dabei erkennen sie, dass die Von-Neumann-Architektur die Grundlage moderner Computersysteme bildet.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-zweierkomplement"
+      ],
+      "evidence": "Four-bit addition, carry and signed overflow cases.",
+      "competence": "erläutern die Erweiterung der Darstellung von natürlichen Zahlen im Binärsystem auf die Darstellung von ganzen Zahlen unter Verwendung des Zweierkomplements; dabei betrachten sie Zahlbereichsgrenzen für Binärzahlen mit fester Stellenzahl und führen Berechnungen mit Überlauf durch.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "competence": "beschreiben anhand gegebener Transistorschaltungen, wie elementare logische Funktionen (u. a. AND, OR, NOT) auf Hardwareebene in Form von Logikgattern realisiert werden können.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "competence": "erläutern, wie n-stellige logische Funktionen durch disjunktive Normalformen dargestellt werden können; für einfache Beispiele (u. a. Halbaddierer, Volladdierer) überführen sie disjunktive Normalformen in Schaltungen auf Basis von Logikgattern und simulieren diese mit geeigneter Software. So erhalten sie einen Einblick in den Ablauf von Rechenvorgängen auf Hardwareebene.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "competence": "modellieren geeignete Problemstellungen (z. B. sensorgesteuerte Aktionen) mithilfe logischer Funktionen und erläutern, dass deren Beschreibung in disjunktiver Normalform in der Regel nicht zur einfachsten Realisierung einer Schaltung führt.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 6,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "competence": "erläutern, wie sich jede logische Funktion nur durch die NAND-Funktion darstellen lässt, und beschreiben die dadurch entstehenden Möglichkeiten für die technische Realisierung von Hardwarekomponenten.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 7,
+      "lessons": [
+        "inf12-register"
+      ],
+      "evidence": "Register roles, addressing and instruction traces on a countdown.",
+      "competence": "erläutern den Aufbau und die Funktionsweise einer Registermaschine.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 8,
+      "lessons": [
+        "inf12-register"
+      ],
+      "evidence": "Register roles, addressing and instruction traces on a countdown.",
+      "competence": "erläutern die Abarbeitung eines Programms durch eine Registermaschine und beschreiben den zugrunde liegenden Algorithmus, z. B. in einer höheren Programmiersprache oder einem Struktogramm.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 9,
+      "lessons": [
+        "inf12-register"
+      ],
+      "evidence": "Register roles, addressing and instruction traces on a countdown. Writing and testing a previously unseen assembler program remains practical work.",
+      "competence": "setzen einfache Algorithmen in Assemblersprache um und testen diese Programme mithilfe einer Registermaschinensimulation.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases.",
+      "competence": "erläutern den Zweck sowie die Aufgaben eines Betriebssystems und beschreiben dessen prinzipiellen Aufbau anhand eines Schalenmodells.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases.",
+      "competence": "vergleichen die Anforderungen, die an Betriebssysteme in unterschiedlichen Einsatzszenarien (z. B. Einzel- und Mehrbenutzerbetrieb) gestellt werden.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases. Using the controls in a real operating system remains practical work.",
+      "competence": "nutzen und beschreiben Funktionen und Mechanismen von Betriebssystemen, die dem Schutz und der Sicherheit von elektronischen Geräten dienen, und erläutern, welche Sicherheitsrisiken mit Betriebssystemen verbunden sind. Dabei betrachten sie insbesondere die Rechteverwaltung in Betriebssystemen.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 4,
+      "lessons": [
+        "inf12-scheduling"
+      ],
+      "evidence": "Walk through FCFS, Round-Robin and SJF and compare priority trade-offs.",
+      "competence": "beschreiben und bewerten unterschiedliche Scheduling-Strategien, die von Betriebssystemen bei der Prozessverwaltung eingesetzt werden, um den zeitlichen Ablauf von Prozessen zu regeln.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 5,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "competence": "analysieren parallele Abläufe an Alltagsbeispielen, insbesondere im Hinblick auf die Nutzung gemeinsamer Ressourcen, und begründen die Notwendigkeit der Synchronisation.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 6,
+      "lessons": [
+        "inf12-deadlock"
+      ],
+      "evidence": "Read resource allocation edges and break the circular wait.",
+      "competence": "modellieren anhand einfacher Beispiele die Nutzung gemeinsamer Ressourcen in einem Betriebsmittelzuteilungsgraph (z. B. Verwaltung von Druckaufträgen, Verkehrssituationen, Lagerverwaltung mit mehreren Lieferanten, Steuerung von Roboteranlagen) und analysieren diesen hinsichtlich einer möglichen Verklemmungssituation; sie erläutern die Coffman-Bedingungen und entwickeln daraus mögliche Maßnahmen zur Verhinderung von Verklemmungen in Anwendungssituationen.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 7,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "competence": "modellieren nebenläufige Prozesse bzw. Teilprozesse (Threads) mit Sequenzdiagrammen.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 8,
+      "lessons": [
+        "inf12-monitor",
+        "inf12-puffer"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor; Java monitor example with a bounded buffer and semaphore comparison.",
+      "competence": "erläutern das Monitor- und das Semaphorkonzept als mögliche Strategien zur Synchronisation nebenläufiger Prozesse.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 9,
+      "lessons": [
+        "inf12-puffer",
+        "inf12-monitor"
+      ],
+      "evidence": "Java monitor example with a bounded buffer and semaphore comparison; Lost updates and an example of a shared monitor. Writing and running real concurrent tasks remains practical work.",
+      "competence": "implementieren Beispiele mit nebenläufigen (Teil-)Prozessen und synchronisieren diese.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "analysieren exemplarisch ein Informatiksystem (z. B. Smartphone-App, Smarthome-System, Informatiksystem eines Unternehmens) hinsichtlich der Umsetzung wichtiger Schutzziele der Informationssicherheit und bewerten das Erreichen dieser Ziele.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "beschreiben verschiedene Arten der Gefährdung eines Informatiksystems und analysieren ein mögliches Angriffsszenario.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "erläutern Maßnahmen, die die Informationssicherheit gewährleisten sollen. In diesem Kontext werden ihnen technische und wirtschaftliche Grenzen bewusst.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 4,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "erörtern verschiedene Perspektiven einer Fragestellung der Informationssicherheit, z. B. Offenlegung oder Nichtoffenlegung von Schwachstellen. Dabei berücksichtigen sie individuelle und gesellschaftliche Auswirkungen.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 1,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "competence": "beurteilen anhand ausgewählter Kriterien die Qualität eines Softwareprodukts.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 2,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "competence": "beurteilen die Gebrauchstauglichkeit eines Softwareprodukts hinsichtlich ausgewählter Prüfkriterien der Softwareergonomie.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 3,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review. Writing and testing an independent interface and consulting its library documentation remain practical work.",
+      "competence": "entwerfen und implementieren einfache grafische Benutzeroberflächen. Dabei berücksichtigen sie ausgewählte Prüfkriterien der Softwareergonomie.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 4,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "competence": "beurteilen das Wasserfallmodell und ein agiles Vorgehensmodell der Softwareentwicklung hinsichtlich ihres Beitrags zur Sicherstellung der Softwarequalität.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 5,
+      "lessons": [
+        "inf12-mvc",
+        "inf12-qualitaet",
+        "inf12-projekt"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review; Test levels and refactoring decisions in a library inventory; Project model, milestones, integration and demo-data decisions. Independent teamwork, repository integration and reflection remain practical work.",
+      "competence": "verwenden Entwurfs- bzw. Architekturmuster sowie Programmbibliotheken, dokumentieren und refaktorieren den Quellcode und führen unterschiedliche Tests zur Überprüfung der Funktionalität von Softwareprodukten durch.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 6,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions. Independent teamwork, repository integration and reflection remain practical work.",
+      "competence": "führen ein Softwareprojekt zu einer Aufgabenstellung aus der Praxis (z. B. Inventarverwaltung, einfaches Spiel, Kursverwaltung als Webanwendung) gemäß einem Vorgehensmodell der Softwareentwicklung im Team eigenverantwortlich und arbeitsteilig unter Verwendung eines Versionsverwaltungssystems durch. Dabei wenden sie produkt- und prozessorientierte Maßnahmen des Softwarequalitätsmanagements an, reflektieren ihren Arbeitsprozess und beachten Aspekte des Urheberrechts und Datenschutzes.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases.",
+      "competence": "analysieren Objekte hinsichtlich ihrer Attribute und Methoden, abstrahieren sie zu Klassen und stellen Objekte und Klassen grafisch dar.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases. Writing and running an independent Java class remains practical work.",
+      "competence": "deklarieren Klassen sowie die zugehörigen Attribute und Methoden in einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases. Writing and running an independent Java class remains practical work.",
+      "competence": "implementieren Methoden auf der Grundlage gegebener oder selbst entwickelter Algorithmen. Dabei übertragen sie ihre Kenntnisse über Variablen, Kontrollstrukturen und Funktionen auf eine objektorientierte Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf12-referenzen"
+      ],
+      "evidence": "Multiplicity, array references and message direction in the fleet example.",
+      "competence": "analysieren im Rahmen einfacher Beispiele aus der Praxis (etwa der Mitgliederverwaltung eines Vereins) Beziehungen zwischen Objekten verschiedener Klassen und modellieren sie in Objekt- und Klassendiagrammen.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 5,
+      "lessons": [
+        "inf12-referenzen"
+      ],
+      "evidence": "Multiplicity, array references and message direction in the fleet example. Writing and testing independent Java object associations remains practical work.",
+      "competence": "implementieren die im Klassendiagramm festgelegten Beziehungen durch Referenzen, um während der Laufzeit des Programms die Kommunikation zwischen den entsprechenden Objekten durch den Aufruf geeigneter Methoden zu ermöglichen. Dabei wenden sie insbesondere eine eindimensional indizierte Datenstruktur zur Speicherung und Verwaltung gleichartiger Referenzen an.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 6,
+      "lessons": [
+        "inf12-vererbung"
+      ],
+      "evidence": "Inheritance diagram conventions and dispatch with membership contributions.",
+      "competence": "modellieren durch Klassendiagramme Generalisierungshierarchien zu Strukturen aus ihrer Erfahrungswelt.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 7,
+      "lessons": [
+        "inf12-vererbung"
+      ],
+      "evidence": "Inheritance diagram conventions and dispatch with membership contributions. Writing an independently designed class hierarchy remains practical work.",
+      "competence": "implementieren mithilfe einer objektorientierten Sprache Generalisierungshierarchien, indem sie das Konzept der Vererbung anwenden; sie nutzen dabei die Möglichkeit, Methoden zu überschreiben, und erläutern dabei das Konzept des Polymorphismus zur Implementierung verschiedener Verhaltensweisen, z. B. zur spartenabhängigen Berechnung der Mitgliedsbeiträge eines Sportvereins.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "competence": "analysieren rekursive Algorithmen und erläutern das Prinzip der Rekursion. Dabei vergleichen sie iterative und rekursive Algorithmen für geeignete Problemstellungen.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count. Writing and testing an independent recursive program remains practical work.",
+      "competence": "implementieren rekursive Algorithmen zur Lösung von Problemen und Aufgaben, wie z. B. Berechnung des ggT, Erzeugung selbstähnlicher Figuren, Türme von Hanoi.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "competence": "modellieren mithilfe einfach verketteter Listen lineare Datenstrukturen aus verschiedenen Situationen ihres Lebensumfeldes, z. B. eine Playlist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "competence": "entwickeln für eine einfach verkettete Liste Algorithmen zum Einfügen bzw. Löschen von Elementen an beliebiger Stelle sowie zum Durchlaufen der Liste, um z. B. Elemente zu suchen oder zu verändern. Dabei nutzen sie das Prinzip der Rekursion.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases. Implementing and testing a complete Java list remains practical work.",
+      "competence": "implementieren einfach verkettete Listen und die zugehörigen Algorithmen mithilfe einer objektorientierten Programmiersprache.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-matrix"
+      ],
+      "evidence": "Directed route classification, matrix cells and representation code.",
+      "competence": "modellieren im Rahmen praktischer Fragestellungen vernetzte Strukturen als Graphen und klassifizieren diese anhand ihrer Eigenschaften.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-matrix"
+      ],
+      "evidence": "Directed route classification, matrix cells and representation code. Completing and testing a full graph implementation remains practical work.",
+      "competence": "implementieren unter Verwendung einer Adjazenzmatrix die Datenstruktur Graph.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter.",
+      "competence": "erläutern die Idee der Tiefensuche, formulieren den zugehörigen Algorithmus und wenden diesen an konkreten Beispielen an.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter. Writing and testing a modified traversal in a programming environment remains practical work.",
+      "competence": "implementieren den Tiefensuche-Algorithmus und modifizieren diesen in geeigneter, vom Anwendungskontext abhängiger Weise, z. B. bei der Auswahl oder Bearbeitung aller erreichbaren Knoten mit bestimmten Eigenschaften.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf12-dijkstra"
+      ],
+      "evidence": "Distance relaxation and path reconstruction on weighted routes.",
+      "competence": "analysieren und erläutern die Funktionsweise des Dijkstra-Algorithmus, wenden diesen an konkreten Beispielen an und erläutern dessen Alltagsrelevanz.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-datenschutz"
+      ],
+      "evidence": "Classify necessary data, rights and conflicting interests in example cases.",
+      "competence": "bewerten Regelungen zum Datenschutz im Spannungsfeld zwischen den Persönlichkeitsrechten des Einzelnen und wirtschaftlichen sowie öffentlichen Interessen, beispielsweise bei der polizeilichen Fahndung.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele",
+        "inf12-datenschutz"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision; Classify necessary data, rights and conflicting interests in example cases.",
+      "competence": "analysieren exemplarisch ein Informatiksystem (z. B. Smartphone-App, Smarthome-System, Informatiksystem eines Unternehmens) hinsichtlich der Umsetzung wichtiger Schutzziele der Informationssicherheit und bewerten das Erreichen dieser Ziele. Dabei wird ihnen der Zusammenhang zwischen den Schutzzielen und den datenschutzrechtlichen Vorgaben bewusst.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "competence": "beschreiben verschiedene Arten der Gefährdung eines Informatiksystems.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 4,
+      "lessons": [
+        "inf12-schutzziele",
+        "inf12-datenschutz"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision; Classify necessary data, rights and conflicting interests in example cases.",
+      "competence": "erläutern Maßnahmen, die die Informationssicherheit und den Schutz personenbezogener Daten gewährleisten sollen. In diesem Kontext werden ihnen technische und wirtschaftliche Grenzen bewusst.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review. Writing and testing an independent interface and consulting its library documentation remain practical work.",
+      "competence": "nutzen Klassen aus einer Programmbibliothek, z. B. zur Implementierung einer grafischen Benutzeroberfläche.",
+      "status": "supported"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "competence": "beschreiben anhand des Wasserfallmodells Phasen für den Ablauf von Softwareprojekten und vergleichen dieses mit einem Modell aus der agilen Softwareentwicklung.",
+      "status": "implemented"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions. Independent teamwork, repository integration and reflection remain practical work.",
+      "competence": "führen ein Softwareprojekt zu einer einfachen Aufgabenstellung aus der Praxis (z. B. Mitgliederverwaltung eines Vereins, einfaches Spiel) gemäß einem Vorgehensmodell der Softwareentwicklung im Team eigenverantwortlich und arbeitsteilig durch.",
+      "status": "supported"
+    }
+  ],
+  "contents": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "content": "Rekursion: rekursiver Aufruf, Abbruchbedingung, lineare und verzweigte Rekursion"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter.",
+      "content": "Tiefensuche"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "einfach verkettete Liste: rekursive Struktur, ausgewählte und soweit möglich rekursiv definierte Methoden, u. a. zum Einfügen, Entfernen und Suchen von Elementen sowie zur Bestimmung der Listenlänge"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "Trennung von Struktur und Daten bzw. Inhalt"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "content": "Entwurfsmuster Kompositum"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "content": "Sequenzdiagramm"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf12-stapel-warteschlange"
+      ],
+      "evidence": "Stack and queue traces with head and tail decisions.",
+      "content": "Grundprinzip von Stapel (LIFO) und Warteschlange (FIFO)"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Baum: Wurzel, Knoten, Kante, Blatt, Pfad, Höhe, Ebene"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "content": "Binärbaum; Spezialfälle: vollständig, balanciert, entartet"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "geordneter Binärbaum: Definition, Einfügen und Suchen von Elementen"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Trennung von Struktur und Daten bzw. Inhalt"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Entwurfsmuster Kompositum"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 6,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "content": "Traversierungsstrategien im Binärbaum: Preorder, Inorder, Postorder"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "content": "Nebenläufigkeit, Synchronisation, kritischer Abschnitt, wechselseitiger Ausschluss"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-deadlock"
+      ],
+      "evidence": "Read resource allocation edges and break the circular wait.",
+      "content": "Betriebsmittel, Betriebsmittelzuteilungsgraph, Verklemmung (Deadlock), Coffman-Bedingungen, ununterbrechbare Ressource"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-monitor",
+        "inf12-puffer"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor; Java monitor example with a bounded buffer and semaphore comparison.",
+      "content": "Monitorkonzept, leichtgewichtiger Prozess (Thread); Sequenzdiagramm"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-puffer",
+        "inf12-deadlock"
+      ],
+      "evidence": "Java monitor example with a bounded buffer and semaphore comparison; Read resource allocation edges and break the circular wait.",
+      "content": "Erzeuger-Verbraucher-Problem, Philosophenproblem"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "wichtige Schutzziele der Informationssicherheit: Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "Gefährdungskategorien: höhere Gewalt (z. B. Blitzeinschlag), organisatorische Mängel (z. B. unzureichende Regelungen), menschliche Fehlhandlungen (z. B. Preisgabe eines Passworts), technisches Versagen (z. B. Hardwareausfall), vorsätzliche Handlungen, z. B. Schadprogramme, DDoS"
+    },
+    {
+      "track": "gA",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinien, Passwortregel), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Bibliotheksklassen: z. B. für Listen, Elemente einer grafischen Benutzeroberfläche, Taktgeber, Methoden zur persistenten Datenspeicherung"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Grundidee des Architekturmusters Model-View-Controller (MVC)"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Grundlagen der Projektplanung: Zielsetzung, Arbeitsteilung, Schnittstellen, Meilensteine"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 4,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Wasserfallmodell: Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 5,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "agile Softwareentwicklung: agiles Manifest, agile Methoden (z. B. User Stories, Tasks, Project Board, Sprints, Retrospektive); iterativ inkrementelle Softwareentwicklung"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 6,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Testen: z. B. manuelles Überprüfen, automatisiertes Testen, Debuggen, Testen einzelner Komponenten"
+    },
+    {
+      "track": "gA",
+      "lb": "6",
+      "position": 7,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Refaktorierung: z. B. Erhöhung von Lesbarkeit und Verständlichkeit, Vermeidung von Redundanz, Erweiterbarkeit"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "content": "Rekursion: rekursiver Aufruf, Abbruchbedingung, lineare und verzweigte Rekursion"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-tiefensuche"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter.",
+      "content": "Tiefensuche"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "einfach verkettete Liste: rekursive Struktur, ausgewählte und soweit möglich rekursiv definierte Methoden, u. a. zum Einfügen, Entfernen und Suchen von Elementen sowie zur Bestimmung der Listenlänge"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "Trennung von Struktur und Daten bzw. Inhalt"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "content": "Entwurfsmuster Kompositum"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf12-kompositum"
+      ],
+      "evidence": "Common list interface and sequence of calls and returns.",
+      "content": "Sequenzdiagramm"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf12-stapel-warteschlange"
+      ],
+      "evidence": "Stack and queue traces with head and tail decisions.",
+      "content": "Grundprinzip von Stapel (LIFO) und Warteschlange (FIFO)"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Baum: Wurzel, Knoten, Kante, Blatt, Pfad, Höhe, Ebene"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "content": "Binärbaum; Spezialfälle: vollständig, balanciert, entartet"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "geordneter Binärbaum: Definition, Einfügen und Suchen von Elementen"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Trennung von Struktur und Daten bzw. Inhalt"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf12-suchbaum"
+      ],
+      "evidence": "Dictionary example, subtree invariants and Java insertion routine.",
+      "content": "Entwurfsmuster Kompositum"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 6,
+      "lessons": [
+        "inf12-traversierung"
+      ],
+      "evidence": "Traversal traces and comparison counts for different tree shapes.",
+      "content": "Traversierungsstrategien im Binärbaum: Preorder, Inorder, Postorder"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-von-neumann"
+      ],
+      "evidence": "Instruction fetch, CPU components and bus assignments.",
+      "content": "Von-Neumann-Modell als grundlegendes Modell für moderne Rechner: Prozessor (Rechenwerk, Steuerwerk), Speicher, Ein- und Ausgabeeinheit, Bussystem (Datenbus, Steuerbus, Adressbus)"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-zweierkomplement"
+      ],
+      "evidence": "Four-bit addition, carry and signed overflow cases.",
+      "content": "Zweierkomplement, Zahlenbereiche elementarer Datentypen, Übertrag, Überlauf"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "content": "Logikgatter: AND, OR, NOT, NAND; Halb- und Volladdierer"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-gatter"
+      ],
+      "evidence": "CMOS and NAND explanation, truth-table rules and adder experiments.",
+      "content": "Schaltbelegungstabellen, logische Funktionen, disjunktive Normalform"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf12-register"
+      ],
+      "evidence": "Register roles, addressing and instruction traces on a countdown.",
+      "content": "Registermaschine: Akkumulator, Befehlsregister, Befehlszähler, Statusregister, Befehlszyklus, direkte und indirekte Adressierung"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 6,
+      "lessons": [
+        "inf12-register"
+      ],
+      "evidence": "Register roles, addressing and instruction traces on a countdown.",
+      "content": "Kontrollstrukturen in Assemblersprache"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases.",
+      "content": "zentrale Aufgaben eines Betriebssystems: Prozessverwaltung, Speicherverwaltung, Geräte- und Dateiverwaltung, Benutzerverwaltung"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases.",
+      "content": "Betriebssystemkern (Kernel), Kernelmodus (Kernel-Mode), Benutzermodus (User-Mode), Dienst, Schnittstelle, Systemaufruf"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-betriebssystem"
+      ],
+      "evidence": "System boundary, access-right and account cases.",
+      "content": "Zugriffsrechte, Zugriffskontrolle, Authentifizierung"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 4,
+      "lessons": [
+        "inf12-scheduling"
+      ],
+      "evidence": "Walk through FCFS, Round-Robin and SJF and compare priority trade-offs.",
+      "content": "Prozess, Prozesszustände (bereit, aktiv, blockiert, beendet), aktives und passives Warten, Prozess-Scheduler, Schedulingstrategien (First Come First Served, Round-Robin, Shortest-Job-First, Prioritätsscheduling)"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 5,
+      "lessons": [
+        "inf12-monitor"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor.",
+      "content": "Nebenläufigkeit, Synchronisation, kritischer Abschnitt, wechselseitiger Ausschluss"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 6,
+      "lessons": [
+        "inf12-deadlock"
+      ],
+      "evidence": "Read resource allocation edges and break the circular wait.",
+      "content": "Betriebsmittel, Betriebsmittelzuteilungsgraph, Verklemmung (Deadlock), Coffman-Bedingungen, ununterbrechbare Ressource"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 7,
+      "lessons": [
+        "inf12-monitor",
+        "inf12-puffer"
+      ],
+      "evidence": "Lost updates and an example of a shared monitor; Java monitor example with a bounded buffer and semaphore comparison.",
+      "content": "Monitorkonzept, Semaphorkonzept; leichtgewichtiger Prozess (Thread); Sequenzdiagramm"
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "position": 8,
+      "lessons": [
+        "inf12-puffer",
+        "inf12-deadlock"
+      ],
+      "evidence": "Java monitor example with a bounded buffer and semaphore comparison; Read resource allocation edges and break the circular wait.",
+      "content": "Erzeuger-Verbraucher-Problem, Leser-Schreiber-Problem, Philosophenproblem"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "wichtige Schutzziele der Informationssicherheit: Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "Gefährdungskategorien: höhere Gewalt (z. B. Blitzeinschlag), organisatorische Mängel (z. B. unzureichende Regelungen), menschliche Fehlhandlungen (z. B. Preisgabe eines Passworts), technisches Versagen (z. B. Hardwareausfall), vorsätzliche Handlungen, z. B. Schadprogramme, DDoS"
+    },
+    {
+      "track": "eA",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinien, Passwortregel), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 1,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Merkmale der Softwarequalität: äußere bzw. nutzerbezogene (z. B. Funktionalität, Zuverlässigkeit, Effizienz, Benutzbarkeit) und innere bzw. entwicklerbezogene, z. B. Übertragbarkeit, Änderbarkeit"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 2,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Prüfkriterien der Softwareergonomie: z. B. Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit, Erwartungskonformität"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 3,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Bibliotheksklassen: z. B. für Listen, Elemente einer grafischen Benutzeroberfläche, Taktgeber, Methoden zur persistenten Datenspeicherung"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 4,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Entwurfs- bzw. Architekturmuster: Observer-Pattern, Model-View-Controller (MVC)"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 5,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Grundlagen der Projektplanung: Zielsetzung, Arbeitsteilung, Schnittstellen, Meilensteine"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 6,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Wasserfallmodell: Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 7,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "agile Softwareentwicklung: agiles Manifest, agile Methoden (z. B. User Stories, Tasks, Project Board, Sprints, Retrospektive); iterativ inkrementelle Softwareentwicklung"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 8,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Testen: z. B. manuelles Überprüfen, automatisiertes Testen, Debuggen, Durchführen von Integrationstests"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 9,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Refaktorierung: z. B. Erhöhung von Lesbarkeit und Verständlichkeit, Vermeidung von Redundanz, Erweiterbarkeit"
+    },
+    {
+      "track": "eA",
+      "lb": "7",
+      "position": 10,
+      "lessons": [
+        "inf12-qualitaet",
+        "inf12-projekt"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory; Project model, milestones, integration and demo-data decisions.",
+      "content": "Dokumentation: Projektdokumentation gemäß dem gewählten Vorgehensmodell, Dokumentation des Quellcodes"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases.",
+      "content": "objektorientierte Konzepte, u. a. Objekt, Klasse, Attribut, Attributwert, Methode"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases.",
+      "content": "Arten von Variablen: Parameter, lokale Variable und Attribut"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf12-klassen"
+      ],
+      "evidence": "Class and object diagrams in text, guarded lending method and state cases.",
+      "content": "Methoden: Methodenkopf, Methodenrumpf, Methodendefinition, Methodenaufruf, Übergabewert, Rückgabewert; Konstruktor als spezielle Methode; Standardmethoden zum Geben und Setzen von Attributwerten"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf12-referenzen"
+      ],
+      "evidence": "Multiplicity, array references and message direction in the fleet example.",
+      "content": "Umsetzung von Beziehungen unterschiedlicher Kardinalitäten mithilfe von Referenzen"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 5,
+      "lessons": [
+        "inf12-referenzen"
+      ],
+      "evidence": "Multiplicity, array references and message direction in the fleet example.",
+      "content": "Kommunikation zwischen Objekten durch Methodenaufrufe, Datenkapselung durch kontrollierten Zugriff auf die Attribute, Sequenzdiagramm"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 6,
+      "lessons": [
+        "inf12-referenzen"
+      ],
+      "evidence": "Multiplicity, array references and message direction in the fleet example.",
+      "content": "eindimensional indizierte Datenstruktur (Array/Feld): Index, Element, Länge"
+    },
+    {
+      "track": "spaet",
+      "lb": "1",
+      "position": 7,
+      "lessons": [
+        "inf12-vererbung"
+      ],
+      "evidence": "Inheritance diagram conventions and dispatch with membership contributions.",
+      "content": "Generalisierung und Spezialisierung: Ober- und Unterklasse, Vererbung von Attributen und Methoden an Unterklassen, Überschreiben von Methoden, Polymorphismus"
+    },
+    {
+      "track": "spaet",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf12-rekursion",
+        "inf12-verzweigung"
+      ],
+      "evidence": "Euclid call trace, stopping condition and loop comparison; Hanoi trace, worked recursive routine and call count.",
+      "content": "Rekursion: rekursiver Aufruf, Abbruchbedingung, lineare und verzweigte Rekursion"
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "einfach verkettete Liste: rekursive Struktur, ausgewählte und soweit möglich rekursiv definierte Methoden, u. a. zum Einfügen, Entfernen und Suchen von Elementen sowie zur Bestimmung der Listenlänge"
+    },
+    {
+      "track": "spaet",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf12-listen"
+      ],
+      "evidence": "Linked-list operation traces with a Java removal routine and index cases.",
+      "content": "Trennung von Struktur und Daten bzw. Inhalt"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf12-matrix"
+      ],
+      "evidence": "Directed route classification, matrix cells and representation code.",
+      "content": "Graph: Knoten, Kanten, Pfad, Erreichbarkeit von Knoten, Zyklus"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf12-matrix"
+      ],
+      "evidence": "Directed route classification, matrix cells and representation code.",
+      "content": "Eigenschaften von Graphen: gerichtet, (stark/schwach) zusammenhängend, bewertet/gewichtet, zyklenfrei"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf12-matrix"
+      ],
+      "evidence": "Directed route classification, matrix cells and representation code.",
+      "content": "Adjazenzmatrix"
+    },
+    {
+      "track": "spaet",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf12-tiefensuche",
+        "inf12-dijkstra"
+      ],
+      "evidence": "Recursive visit order, cycle marks and a separate output filter; Distance relaxation and path reconstruction on weighted routes.",
+      "content": "Tiefensuche, Dijkstra-Algorithmus"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 1,
+      "lessons": [
+        "inf12-datenschutz"
+      ],
+      "evidence": "Classify necessary data, rights and conflicting interests in example cases.",
+      "content": "Datenschutzgesetze: Zweck, Grundsätze (z. B. Verbotsprinzip mit Erlaubnisvorbehalt), Rechte von Betroffenen"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 2,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "wichtige Schutzziele der Informationssicherheit: Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 3,
+      "lessons": [
+        "inf12-schutzziele"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision.",
+      "content": "Gefährdungskategorien: höhere Gewalt (z. B. Blitzeinschlag), organisatorische Mängel (z. B. unzureichende Regelungen), menschliche Fehlhandlungen (z. B. Preisgabe eines Passworts), technisches Versagen (z. B. Hardwareausfall), vorsätzliche Handlungen, z. B. Schadprogramme, DDoS"
+    },
+    {
+      "track": "spaet",
+      "lb": "5",
+      "position": 4,
+      "lessons": [
+        "inf12-schutzziele",
+        "inf12-datenschutz"
+      ],
+      "evidence": "Library case with protective controls, consequences and a disclosure decision; Classify necessary data, rights and conflicting interests in example cases.",
+      "content": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinie, Passwortregel), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 1,
+      "lessons": [
+        "inf12-mvc"
+      ],
+      "evidence": "DOM event example, architectural roles and interface review.",
+      "content": "Bibliotheksklassen: z. B. für Listen, Elemente einer grafischen Benutzeroberfläche, Taktgeber, Methoden zur persistenten Datenspeicherung"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 2,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Grundlagen der Projektplanung: Zielsetzung, Arbeitsteilung, Schnittstellen, Meilensteine"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 3,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "Wasserfallmodell: Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 4,
+      "lessons": [
+        "inf12-projekt"
+      ],
+      "evidence": "Project model, milestones, integration and demo-data decisions.",
+      "content": "agile Softwareentwicklung: agiles Manifest, agile Methoden (z. B. User Stories, Tasks, Project Board, Sprints, Retrospektive); iterativ inkrementelle Softwareentwicklung"
+    },
+    {
+      "track": "spaet",
+      "lb": "6",
+      "position": 5,
+      "lessons": [
+        "inf12-qualitaet"
+      ],
+      "evidence": "Test levels and refactoring decisions in a library inventory.",
+      "content": "Testen: z. B. manuelles Überprüfen, automatisiertes Testen, Debuggen, Testen einzelner Komponenten"
+    }
+  ],
+  "optional_lessons": []
+}

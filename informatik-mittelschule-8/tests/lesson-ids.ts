@@ -1,0 +1,15 @@
+export const LESSON_IDS = [
+  "ms8-informationssysteme",
+  "ms8-berufsportal",
+  "ms8-datenschutz",
+  "ms8-big-data",
+  "ms8-tabellenblatt",
+  "ms8-formeln",
+  "ms8-relative-bezuege",
+  "ms8-absolute-bezuege",
+  "ms8-objekte-und-methoden",
+  "ms8-variablen-und-datentypen",
+  "ms8-eingabe-verarbeitung-ausgabe",
+  "ms8-schleifen-schachteln",
+  "ms8-programme-testen",
+] as const;

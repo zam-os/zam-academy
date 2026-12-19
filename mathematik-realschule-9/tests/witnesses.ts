@@ -29,6 +29,9 @@ export const LESSON_IDS = [
   "qf-5-linearfaktoren",
   "qf-6-parabel-gerade",
   "qf-7-extremwerte",
+  "dz-6-ergebnisraum",
+  "dz-7-laplace",
+  "dz-8-grosse-zahlen",
   "dz-1-baumdiagramm",
   "dz-2-gegenereignis",
   "dz-3-vierfeldertafel",
@@ -161,6 +164,21 @@ export const GOAL_WITNESSES: Record<string, Record<string, LabValues>> = {
     quadrat: { mode: 0, L: 20, x: 5 },
     mauer: { mode: 1, L: 24, x: 6 },
     sechsundneunzig: { mode: 0, L: 40, x: 8 },
+  },
+  "dz-6-ergebnisraum": {
+    einzeln: { sides: 6, event: 1, complement: 0 },
+    uebrig: { sides: 8, event: 1, complement: 1 },
+    grenze: { sides: 6, event: 2, complement: 1 },
+  },
+  "dz-7-laplace": {
+    halb: { rot: 3, blau: 3 },
+    drittel: { rot: 2, blau: 4 },
+    viertel: { rot: 6, blau: 2 },
+  },
+  "dz-8-grosse-zahlen": {
+    schaetzung: { sides: 6, estimate: 25, estimated: 1 },
+    kurz: { sides: 6, estimate: 25, estimated: 1, batch: 1 },
+    lang: { sides: 6, estimate: 25, estimated: 1, batch: 4 },
   },
   "dz-1-baumdiagramm": {
     sechzig: { rot: 3, blau: 2, mode: 1, event: 1 },

@@ -1,0 +1,716 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein",
+  "curriculum_sha256": "acc7d9a7fb45aee632af7a159ff1d300c1ee6ed426c6ef1af3f897fa84dd3e6b",
+  "checked": "2026-12-06",
+  "neighbours": [
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+      "fixture": "tests/fixtures/lehrplanplus-l10.html",
+      "sha256": "f044ae000702901dae6bd183acedb88837c72629ecd7a8fe2045f3446c6eaee5",
+      "boundary": "Grade 10 reads Cicero's court speeches, Pliny's letters, Catullus and Ovid's Ars amatoria, plus post-antique Latin (Einhard, Legenda aurea, Carmina Burana, Piccolomini). Grade 11 builds on rhetorical, metrical and syntactic analysis from Grade 10 without repeating Grade 10 works."
+    },
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/grundlegend",
+      "fixture": "tests/fixtures/lehrplanplus-l12-grundlegend.html",
+      "sha256": "8171cffafc5e95dd8bafcf75db1631ad1c2bdfe7037d4fa27069e310c0506083",
+      "boundary": "Grade 12 (grundlegendes Anforderungsniveau) reads Seneca's Epistulae morales, deeper philosophical works of Cicero (De finibus, De natura deorum, Tusculanae) and Roman satire (Horace/Juvenal). Seneca and satire belong to Grade 12 and are not taught here."
+    },
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/erhoeht",
+      "fixture": "tests/fixtures/lehrplanplus-l12-erhoeht.html",
+      "sha256": "2225b76369632901bd6f35b82f1226fd5c7ddbf0c56b6ac8560f0f79b0a4c682",
+      "boundary": "Grade 12 (erhoehtes Anforderungsniveau) adds Lucretius (De rerum natura) to Cicero, Seneca and satire; Lucretius is left to Grade 12."
+    }
+  ],
+  "areas": [
+    {
+      "lb": "1.1",
+      "title": "Politik in Krisenzeiten",
+      "hours": null
+    },
+    {
+      "lb": "1.2",
+      "title": "Mythos – Verwandlung und Spiel",
+      "hours": null
+    },
+    {
+      "lb": "1.3",
+      "title": "Denken – ein Schlüssel zur Welt",
+      "hours": null
+    },
+    {
+      "lb": "2.1",
+      "title": "Wortschatz",
+      "hours": null
+    },
+    {
+      "lb": "2.2",
+      "title": "Formen- und Satzlehre",
+      "hours": null
+    },
+    {
+      "lb": "3",
+      "title": "Methodik",
+      "hours": null
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "id": "L11-01",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Sallust, Catilina und Cicero, Orationes Philippicae in angemessenes Deutsch.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-sallust-catilina",
+        "l11-sallust-verfall",
+        "l11-sallust-stil",
+        "l11-sallust-caesar-cato",
+        "l11-catilina-vergleich",
+        "l11-cicero-phil-krise",
+        "l11-cicero-phil-tyrann",
+        "l11-cicero-phil-libertas",
+        "l11-cicero-phil-briefe",
+        "l11-politik-manipulation",
+        "l11-politik-rezeption"
+      ],
+      "evidence": "Guided and independent translation of original excerpts from Sallust's Bellum Catilinae and Cicero's Philippicae I–IV.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-02",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Sallusts Catilina und Ciceros Orationes Philippicae unter Berücksichtigung von Gattung und Zeitbezug heraus und belegen ihre Ergebnisse am lateinischen Text.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-sallust-catilina",
+        "l11-sallust-verfall",
+        "l11-sallust-stil",
+        "l11-sallust-caesar-cato",
+        "l11-catilina-vergleich",
+        "l11-cicero-phil-krise",
+        "l11-cicero-phil-tyrann",
+        "l11-cicero-phil-libertas",
+        "l11-cicero-phil-briefe",
+        "l11-politik-manipulation",
+        "l11-politik-rezeption"
+      ],
+      "evidence": "Each political reading lesson traces structure, line of thought, genre (monograph vs. deliberative/invective speech) and historical context on the Latin text.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-03",
+      "lb": "1.1",
+      "competence": "erkennen sprachliche und stilistische Gestaltungsmerkmale von Originaltexten aus Sallusts Catilina und Ciceros Orationes Philippicae, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l11-sallust-catilina",
+        "l11-sallust-stil",
+        "l11-sallust-caesar-cato",
+        "l11-catilina-vergleich",
+        "l11-cicero-phil-tyrann",
+        "l11-cicero-phil-libertas",
+        "l11-politik-manipulation"
+      ],
+      "evidence": "Stylistic devices (brevitas, inconcinnitas, antithesis, anaphora, climax, rhetorical question, historical infinitive) are identified and functionally explained.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-04",
+      "lb": "1.1",
+      "competence": "ordnen aufbauend auf ihren Kenntnissen zu zentralen Persönlichkeiten der späten römischen Republik Sallusts Catilina und Ciceros Orationes Philippicae sowie die in diesen Werken beschriebenen wichtigsten Ereignisse in einen historisch-politischen, sozial- und literaturgeschichtlichen Überblick ein und erkennen in der politischen Krise des 1. Jahrhunderts v. Chr. in Rom diejenigen Entwicklungen, die zum Ende der res publica libera führten.",
+      "lessons": [
+        "l11-sallust-verfall",
+        "l11-sallust-caesar-cato",
+        "l11-cicero-phil-krise",
+        "l11-cicero-phil-libertas",
+        "l11-politik-rezeption"
+      ],
+      "evidence": "Timelines and schematic maps trace the late-Republican crisis from 146 BC through Catiline (63 BC) to Caesar's assassination (44 BC) and the Mutina crisis (43 BC).",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-05",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe sowie deren Stellenwert in der römischen Gesellschaft und Politik, insbesondere im Zusammenhang mit der Darstellung von Personen und menschlichen Verhaltensweisen in Sallusts Catilina und Ciceros Orationes Philippicae, und vergleichen diese mit heutigen in der Politik anzutreffenden Wertmaßstäben.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-sallust-verfall",
+        "l11-sallust-caesar-cato",
+        "l11-cicero-phil-libertas"
+      ],
+      "evidence": "Roman political values (virtus, fides, libertas, dignitas, severitas, misericordia) are analyzed in context and compared with contemporary political standards.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-06",
+      "lb": "1.1",
+      "competence": "erkennen bei der Lektüre von Texten aus Sallusts Catilina und Ciceros Orationes Philippicae politische, soziale und ethische Problemstellungen, die ihnen aus ihrem eigenen Erfahrungshorizont bekannt sein können, und erörtern Aspekte des Verhältnisses von Individuum und Gesellschaft.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-sallust-caesar-cato",
+        "l11-cicero-phil-tyrann",
+        "l11-politik-manipulation"
+      ],
+      "evidence": "Level-2 tasks examine civic responsibility, resistance, emergency ethics and personal loyalty against the learner's own horizon.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-07",
+      "lb": "1.1",
+      "competence": "vergleichen Rezeptionsdokumente u. a. aus der Literatur und der Kunst mit den in Originaltexten aus Sallusts Catilina und Ciceros Orationes Philippicae vorgestellten Persönlichkeiten und Stoffen.",
+      "lessons": [
+        "l11-politik-rezeption"
+      ],
+      "evidence": "Gérôme's painting The Death of Caesar and Mark Antony's speech in Shakespeare's Julius Caesar (Act III, Scene 2) are analyzed as reception documents.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-08",
+      "lb": "1.1",
+      "competence": "tragen Originaltexte aus Sallusts Catilina und Ciceros Orationes Philippicae verständnisgeleitet vor.",
+      "lessons": [
+        "l11-cicero-phil-tyrann",
+        "l11-cicero-phil-libertas"
+      ],
+      "evidence": "Recitation criteria, pause structure and rhetorical emphasis guide oral delivery of Cicero's Philippics; the spoken performance is evaluated in class.",
+      "status": "supported"
+    },
+    {
+      "id": "L11-09",
+      "lb": "1.1",
+      "competence": "vergleichen Originaltexte aus Sallusts Catilina und Ciceros Orationes Philippicae mit aktuellen Formen politischer Meinungsbildung in einer zunehmend von Digitalisierung geprägten Welt und erörtern Möglichkeiten, durch sprachliche Mittel politische Willensbildung zu beeinflussen, sowie damit verbundene Gefahren politischer Manipulation.",
+      "lessons": [
+        "l11-politik-manipulation"
+      ],
+      "evidence": "Cicero's invective in Phil. 3 and Sallust's critique of factional rhetoric in Cat. 38 are compared with modern digital political communication and manipulation.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-10",
+      "lb": "1.1",
+      "competence": "untersuchen anhand ausgewählter Texte aus Sallusts Catilina die Darstellung der Krisenzeit der spätrömischen Republik, auch unter Berücksichtigung des Geschichtsbilds des Autors.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-sallust-verfall"
+      ],
+      "evidence": "Sallust's historiographical conception and moral decline model after 146 BC (loss of metus hostilis, avaritia, ambitio) are examined directly on Cat. 1, 4 and 10.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-11",
+      "lb": "1.1",
+      "competence": "erörtern ausgehend von Sallusts Catilina die Objektivitätsproblematik in historischen Darstellungen aus Antike und Gegenwart.",
+      "lessons": [
+        "l11-sallust-prooemium",
+        "l11-catilina-vergleich"
+      ],
+      "evidence": "Objectivity and bias in historical accounts are discussed starting from Sallust's claim to impartiality (Cat. 4,2) and modern media analogies.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-12",
+      "lb": "1.1",
+      "competence": "vergleichen ggf. geeignete Passagen aus Ciceros Reden gegen Catilina mit Sallusts Darstellung.",
+      "lessons": [
+        "l11-catilina-vergleich"
+      ],
+      "evidence": "Catiline's portrayal in Sallust's Cat. 20 is contrasted directly with Cicero's First Catilinarian (Cat. 1,1–2).",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-13",
+      "lb": "1.1",
+      "competence": "begründen Ciceros zentrale politische Rolle in der Krisenzeit der ausgehenden Republik und erläutern an seinem Beispiel, auch mit Blick auf die Gegenwart, Möglichkeiten und Grenzen politischen Wirkens.",
+      "lessons": [
+        "l11-cicero-phil-krise",
+        "l11-cicero-phil-tyrann",
+        "l11-politik-rezeption"
+      ],
+      "evidence": "Cicero's political leadership in 44–43 BC and the possibilities and fatal limits of rhetoric against armed force are evaluated.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-14",
+      "lb": "1.1",
+      "competence": "vergleichen ggf. geeignete Passagen aus Ciceros Briefen mit seinen Ausführungen in den Orationes Philippicae.",
+      "lessons": [
+        "l11-cicero-phil-briefe"
+      ],
+      "evidence": "Cicero's Fourth Philippic before the people is compared with his candid political letters to Trebonius (fam. 10,28) and Cassius (fam. 12,2).",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-15",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs in einer Auswahl aus Ovids Metamorphosen in angemessenes Deutsch.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-zeitalter",
+        "l11-ovid-daphne",
+        "l11-ovid-narziss",
+        "l11-ovid-pyramus",
+        "l11-ovid-daedalus",
+        "l11-ovid-orpheus",
+        "l11-ovid-pythagoras",
+        "l11-ovid-uebersetzungen",
+        "l11-ovid-rezeption"
+      ],
+      "evidence": "Guided translation of original excerpts from Ovid's Metamorphoses (Books 1, 3, 4, 8, 10 and 15).",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-16",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Ovids Metamorphosen unter Berücksichtigung von Gattung und Zeitbezug heraus und belegen ihre Ergebnisse am lateinischen Text.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-zeitalter",
+        "l11-ovid-daphne",
+        "l11-ovid-narziss",
+        "l11-ovid-pyramus",
+        "l11-ovid-daedalus",
+        "l11-ovid-orpheus",
+        "l11-ovid-pythagoras"
+      ],
+      "evidence": "Each Ovid lesson charts narrative structure, turning points, epic context and Augustan background on the Latin verses.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-17",
+      "lb": "1.2",
+      "competence": "erkennen sprachliche, stilistische und dichterische Gestaltungsmerkmale in Originaltexten aus Ovids Metamorphosen, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-daphne",
+        "l11-ovid-narziss",
+        "l11-ovid-pyramus",
+        "l11-ovid-daedalus",
+        "l11-ovid-orpheus",
+        "l11-ovid-hexameter"
+      ],
+      "evidence": "Poetic devices (paradox, chiasmus, polyptoton, apostrophe, enjambment, word painting of metamorphosis) are demonstrated and interpreted.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-18",
+      "lb": "1.2",
+      "competence": "analysieren auf der Grundlage ihrer Kenntnisse in Metrik und Prosodie selbständig daktylische Hexameter und beschreiben in Grundzügen die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-hexameter"
+      ],
+      "evidence": "Dactylic hexameters (Met. 1,1–4 and 8,183–184) are scanned foot by foot with caesuras, elision, fifth-foot dactyl and expressive meter.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-19",
+      "lb": "1.2",
+      "competence": "tragen lateinische Verse in korrekter Prosodie und Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l11-ovid-hexameter"
+      ],
+      "evidence": "Recitation instructions and rhythmic beat cues prepare metrically accurate reading of hexameters; oral recitation takes place in class.",
+      "status": "supported"
+    },
+    {
+      "id": "L11-20",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Übersetzungen eines Originaltextes aus Ovids Metamorphosen nach vorgegebenen Kriterien untereinander und mit dem Original und überprüfen kritisch die jeweiligen Übersetzungen.",
+      "lessons": [
+        "l11-ovid-daedalus",
+        "l11-ovid-uebersetzungen"
+      ],
+      "evidence": "Johann Heinrich Voß's classic hexameter translation of Daedalus (Met. 8) is compared line by line with the Latin original and learners' prose versions.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-21",
+      "lb": "1.2",
+      "competence": "beschreiben Ovids Metamorphosen hinsichtlich Gesamtanlage, Themenvielfalt und Kompositionstechniken.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-pyramus",
+        "l11-ovid-pythagoras"
+      ],
+      "evidence": "The 15-book carmen perpetuum architecture, framed inset narratives (Minyades / Pyramus and Thisbe) and thematic variety are mapped.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-22",
+      "lb": "1.2",
+      "competence": "nennen Vertreter und Merkmale der Gattung Epos, weisen Originaltexte aus Ovids Metamorphosen dieser Gattung zu und begründen ihre Entscheidung mithilfe des Originaltextes.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-pythagoras"
+      ],
+      "evidence": "Epic conventions (invocation of gods, hexameter, mythological sweep) are checked against Homer, Vergil and Ovid's proem and epilogue.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-23",
+      "lb": "1.2",
+      "competence": "erkennen in Ovids Metamorphosen ein dichterisches Werk der Weltliteratur, dessen Autor sich auch spielerisch-ironisch über Gattungstraditionen in der lateinischen Literatur hinwegsetzt.",
+      "lessons": [
+        "l11-ovid-prooemium",
+        "l11-ovid-daphne",
+        "l11-ovid-narziss"
+      ],
+      "evidence": "Ovid's playful irony toward epic dignity (Apollo mocked by Cupid, Narcissus's rhetorical paradox) is analyzed at the text.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-24",
+      "lb": "1.2",
+      "competence": "erläutern zentrale historische Ereignisse und Entwicklungen im Übergang von der Republik zur Kaiserzeit und stellen Bezüge zu Ovids Leben und Werk her.",
+      "lessons": [
+        "l11-ovid-zeitalter",
+        "l11-ovid-pythagoras"
+      ],
+      "evidence": "The transition from Republic to Augustan Principate and Ovid's biography (including exile in 8 AD) illuminate the Four Ages and Book 15.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-25",
+      "lb": "1.2",
+      "competence": "erkennen bei der Lektüre von Originaltexten aus Ovids Metamorphosen wichtige mythologische Gestalten und deren Schicksale wieder, erfassen den Mythos als Ausdruck menschlicher Grunderfahrungen und erörtern die dargestellten Verhaltensmuster vor dem Hintergrund ihrer eigenen Überzeugungen.",
+      "lessons": [
+        "l11-ovid-daphne",
+        "l11-ovid-narziss",
+        "l11-ovid-pyramus",
+        "l11-ovid-daedalus",
+        "l11-ovid-orpheus"
+      ],
+      "evidence": "Mythological figures (Daphne, Narcissus, Pyramus & Thisbe, Daedalus & Icarus, Orpheus) are interpreted as patterns of human desire, pride and grief.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-26",
+      "lb": "1.2",
+      "competence": "beschreiben an Rezeptionsdokumenten aus Literatur, Kunst und Musik den nachhaltigen Einfluss von Ovids Metamorphosen auf die europäische Kulturtradition bis in die Gegenwart.",
+      "lessons": [
+        "l11-ovid-daedalus",
+        "l11-ovid-orpheus",
+        "l11-ovid-rezeption"
+      ],
+      "evidence": "Landscape with the Fall of Icarus (circle of Pieter Bruegel the Elder, Brussels), Bernini/music reception of Orpheus (Monteverdi, Gluck) and modern retellings trace Ovid's impact.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-27",
+      "lb": "1.3",
+      "competence": "übersetzen Originaltexte zur Philosophie sowie zu bedeutenden Philosophen der Antike und ihren Lehren (u. a. zu Vorsokratikern, Sokrates, Diogenes) aus für das Thema des Lernbereichs geeigneten Werken (u. a. von Cicero, Erasmus von Rotterdam) in angemessenes Deutsch.",
+      "lessons": [
+        "l11-phil-anfang",
+        "l11-phil-sokrates",
+        "l11-phil-sokrates-tod",
+        "l11-phil-diogenes",
+        "l11-phil-schulen",
+        "l11-phil-cicero-vermittler",
+        "l11-phil-erasmus",
+        "l11-phil-rezeption"
+      ],
+      "evidence": "Original Latin texts on Greek and Roman philosophy from Cicero (Tusculanae 1 & 5, De natura deorum 1, De finibus 1) and Erasmus (Moriae encomium).",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-28",
+      "lb": "1.3",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten zur Philosophie sowie zu bedeutenden Philosophen der Antike und ihren Lehren heraus.",
+      "lessons": [
+        "l11-phil-anfang",
+        "l11-phil-sokrates",
+        "l11-phil-sokrates-tod",
+        "l11-phil-diogenes",
+        "l11-phil-schulen",
+        "l11-phil-cicero-vermittler",
+        "l11-phil-erasmus"
+      ],
+      "evidence": "Argument structure and central philosophical claims are traced step by step in each diagram and Level-1 task.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-29",
+      "lb": "1.3",
+      "competence": "erkennen sprachliche und stilistische Gestaltungsmerkmale von Originaltexten zur Philosophie und zu bedeutenden Philosophen der Antike, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l11-phil-sokrates",
+        "l11-phil-schulen",
+        "l11-phil-cicero-vermittler",
+        "l11-phil-erasmus"
+      ],
+      "evidence": "Rhetorical devices (tricolon, apostrophe to philosophy, antithesis, satirical irony in Erasmus) are linked to philosophical persuasion.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-30",
+      "lb": "1.3",
+      "competence": "ordnen Verfasser von Texten mit philosophiegeschichtlichen Themen, deren Werke sowie die zentralen Persönlichkeiten, Autoren und Schulen der griechisch-römischen Philosophie in einen geistesgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l11-phil-anfang",
+        "l11-phil-schulen"
+      ],
+      "evidence": "Pre-Socratics, Socrates, Cynics, Academy, Peripatos, Stoa and Garden of Epicurus are placed in an intellectual-historical overview.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-31",
+      "lb": "1.3",
+      "competence": "stellen Informationen zu Leben und Wirken einiger bedeutender antiker Philosophen zusammen und erfassen die Bedeutung der griechischen Philosophie in der antiken Welt und für das europäische Denken.",
+      "lessons": [
+        "l11-phil-anfang",
+        "l11-phil-sokrates",
+        "l11-phil-sokrates-tod",
+        "l11-phil-diogenes",
+        "l11-phil-erasmus"
+      ],
+      "evidence": "Biographical portraits of Thales, Pythagoras, Socrates and Diogenes explain the enduring role of Greek thought in Europe.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-32",
+      "lb": "1.3",
+      "competence": "erkennen in Cicero den entscheidenden Vermittler griechischer Philosophie in Rom und erfassen die Bedeutung der lateinischen Sprache bei der Vermittlung griechischen Gedankenguts.",
+      "lessons": [
+        "l11-phil-cicero-vermittler"
+      ],
+      "evidence": "Cicero's Tusculanae and De finibus show how Latin coined a philosophical vocabulary and transmitted Greek philosophy to Europe.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-33",
+      "lb": "1.3",
+      "competence": "erläutern zentrale Wertbegriffe im Zusammenhang mit der Darstellung von Leben und Denken einiger antiker Philosophen.",
+      "lessons": [
+        "l11-phil-sokrates",
+        "l11-phil-sokrates-tod",
+        "l11-phil-diogenes",
+        "l11-phil-schulen"
+      ],
+      "evidence": "Key values (sapientia, virtus, constantia, autarkeia, tranquillitas) are clarified at Cicero's anecdotes and reflections.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-34",
+      "lb": "1.3",
+      "competence": "erkennen bei der Lektüre von Texten zur Philosophie sowie zu bedeutenden Philosophen der Antike und deren Lehren Denkweisen und Lebenshaltungen, die sie mit denen ihres Erfahrungsbereichs vergleichen und kritisch überprüfen.",
+      "lessons": [
+        "l11-phil-sokrates-tod",
+        "l11-phil-diogenes",
+        "l11-phil-schulen",
+        "l11-phil-erasmus"
+      ],
+      "evidence": "Level-2 reflection tasks test Socratic questioning, Cynic minimalism and Erasmus's critique of ivory-tower wisdom against modern life.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-35",
+      "lb": "1.3",
+      "competence": "erkennen in Rezeptionsdokumenten, u. a. aus Literatur und Kunst, die in den Originaltexten zu bedeutenden Philosophen der Antike vorgestellten Persönlichkeiten wieder und analysieren die Darstellungen.",
+      "lessons": [
+        "l11-phil-sokrates-tod",
+        "l11-phil-rezeption"
+      ],
+      "evidence": "Jacques-Louis David's The Death of Socrates (1787) and Raphael's The School of Athens (1509–1511) are analyzed alongside Cicero's texts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-36",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gefestigten und nach wortkundlichen Prinzipien strukturierten Grundwortschatzes zu neu erworbenen Wörtern und Wendungen eines spezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l11-woerter-politik-mythos"
+      ],
+      "evidence": "Core reading vocabulary and cultural terms across politics, epic and philosophy are practiced with definitions and word-family links.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-37",
+      "lb": "2.1",
+      "competence": "erschließen auch mithilfe des Wörterbuchs selbständig die kontextspezifische Bedeutung von (mehrdeutigen) Wörtern.",
+      "lessons": [
+        "l11-woerter-kontext",
+        "l11-methode-woerterbuch"
+      ],
+      "evidence": "Polysemous words (res, ratio, animus, ars, modus) are disambiguated systematically using syntax and dictionary entries.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-38",
+      "lb": "2.1",
+      "competence": "erläutern weitere lateinische Wendungen in ihrer wörtlichen und übertragenen Bedeutung und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l11-woerter-wendungen"
+      ],
+      "evidence": "Latin idioms (in dubio esse, sub oculis, ad caelum ferre, in gratiam redire, rem publicam capessere) are contrasted literally and idiomatically.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-39",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre heraus und erläutern den Befund.",
+      "lessons": [
+        "l11-formen-besonderheiten"
+      ],
+      "evidence": "Reading-specific features (Sallustian archaisms -u-/-o-, historical infinitive, poetic -ere, Greek accusatives) are extracted from original lines.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-40",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l11-formen-besonderheiten",
+        "l11-methode-woerterbuch"
+      ],
+      "evidence": "Observed forms are classified into phonology, morphology and syntax and cross-referenced in the grammar overview.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-41",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvolleren Originaltexten.",
+      "lessons": [
+        "l11-satz-perioden"
+      ],
+      "evidence": "Complex periodic sentences (Cicero, Phil. 1,1; Sallust, Cat. 10,1) are broken down hierarchically in syntax diagrams.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-42",
+      "lb": "2.2",
+      "competence": "vergleichen den lateinischen und deutschen Sprachgebrauch, übersetzen im Bewusstsein der Unterschiede dieser beiden Sprachen komplexe Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l11-satz-sprachvergleich"
+      ],
+      "evidence": "Latin constructions (ablativus absolutus, participium coniunctum, relative connection, gerundive) are contrasted with idiomatic German.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-43",
+      "lb": "3",
+      "competence": "wenden ihre sprachlichen Kompetenzen bei der Analyse syntaktischer Strukturen selbständig in neuen Zusammenhängen an, sodass sie Originaltexte zunehmend sicher lesen, verstehen und übersetzen.",
+      "lessons": [
+        "l11-formen-besonderheiten",
+        "l11-satz-perioden",
+        "l11-methode-kursorisch"
+      ],
+      "evidence": "Syntactic analysis strategies are transferred independently to unfamiliar Sallust, Ovid and Cicero passages.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-44",
+      "lb": "3",
+      "competence": "nutzen selbständig bei der Arbeit mit Texten (z. B. zur Lösung von Übersetzungsproblemen) ein lateinisch-deutsches Schulwörterbuch sowie eine Grammatik und verwenden im kritischem Bewusstsein Online-Wörterbücher.",
+      "lessons": [
+        "l11-methode-woerterbuch"
+      ],
+      "evidence": "Step-by-step dictionary and grammar workflow includes critical evaluation of online lookup pitfalls.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-45",
+      "lb": "3",
+      "competence": "vergleichen eigene und fremde Übersetzungen literarischer Originaltexte untereinander und mit dem Original im Bewusstsein der Unterschiede von Ausgangs- und Zielsprache und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l11-ovid-uebersetzungen",
+        "l11-methode-uebersetzung-kreativ"
+      ],
+      "evidence": "Own prose translations are critically compared against published German versions and the Latin source.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-46",
+      "lb": "3",
+      "competence": "erfassen Inhalte von Originaltexten u. a. durch kursorisches Lesen.",
+      "lessons": [
+        "l11-methode-kursorisch"
+      ],
+      "evidence": "Skimming workflow (W-questions on Cicero's Phil. 4,3–4) builds global comprehension before detailed translation.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-47",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l11-ovid-uebersetzungen",
+        "l11-methode-uebersetzung-kreativ"
+      ],
+      "evidence": "Bilingual editions and translations are used purposefully to situate excerpts inside larger literary works.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-48",
+      "lb": "3",
+      "competence": "wenden Methoden zur Erschließung und Auswertung literarischer Werke selbständig an.",
+      "lessons": [
+        "l11-ovid-pyramus",
+        "l11-methode-kursorisch"
+      ],
+      "evidence": "Text-opening and structural analysis methods are applied systematically across genres.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-49",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, auch unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l11-politik-rezeption",
+        "l11-ovid-rezeption",
+        "l11-methode-uebersetzung-kreativ"
+      ],
+      "evidence": "Productive and creative reception tasks (rewriting speeches, staging a myth, updating an ancient dialogue) encourage digital presentation formats.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-50",
+      "lb": "3",
+      "competence": "ordnen und sichern ihre Wissensbestände im Zuge der Wiederholung ihrer Grundkenntnisse systematisch unter Nutzung geeigneter Hilfsmittel (u. a. Wortkunde, Grammatik) selbständig und eigenverantwortlich.",
+      "lessons": [
+        "l11-methode-woerterbuch"
+      ],
+      "evidence": "Structured self-study note cards and the app's Reference view consolidate vocabulary and grammar systematically.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-51",
+      "lb": "3",
+      "competence": "wählen für die Erschließung neuer Lerninhalte gezielt themenbezogene Informationen aus, nutzen dabei geeignete Arbeitsmittel und wenden Medien, auch digitale, sachgerecht an.",
+      "lessons": [
+        "l11-methode-wissenschaftswoche"
+      ],
+      "evidence": "Targeted source selection and criteria for digital and scholarly tools prepare the Wissenschaftswoche.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-52",
+      "lb": "3",
+      "competence": "nutzen zum Bewältigen auch fächerübergreifender Aufgabenstellungen selbständig verschiedene, auch digitale Fachmedien und Möglichkeiten der Informationsbeschaffung und überprüfen die Rechercheergebnisse kritisch.",
+      "lessons": [
+        "l11-methode-wissenschaftswoche"
+      ],
+      "evidence": "Critical verification of digital sources (provenance, primary citation, cross-checking) is practiced on interdisciplinary questions.",
+      "status": "implemented"
+    },
+    {
+      "id": "L11-53",
+      "lb": "3",
+      "competence": "wenden erlernte Präsentationstechniken (u. a. Visualisierung unter Nutzung geeigneter digitaler Medien) auch unter Einsatz ihrer rhetorischen Kenntnisse adressatenbezogen, fachadäquat und überzeugend an.",
+      "lessons": [
+        "l11-methode-wissenschaftswoche"
+      ],
+      "evidence": "Presentation planning with rhetorical structure and visual aids is practiced; live oral delivery takes place in class or the Wissenschaftswoche.",
+      "status": "supported"
+    },
+    {
+      "id": "L11-54",
+      "lb": "3",
+      "competence": "wenden bei der Durchführung eines Projekts, allein oder im Team, sinnvolle Methoden des Projektmanagements an und nutzen geeignete digitale Medien.",
+      "lessons": [
+        "l11-methode-wissenschaftswoche"
+      ],
+      "evidence": "Milestone planning and role checklists support independent or team project management; execution takes place in school.",
+      "status": "supported"
+    }
+  ]
+}

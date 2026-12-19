@@ -1,0 +1,1767 @@
+[
+  {
+    "id": "l11-sallust-prooemium",
+    "stage": "politik",
+    "title": "Sallust schreibt über die Krise",
+    "skill": "Das Geschichtsbild und den Wahrheitsanspruch des Proömiums erschließen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-05",
+      "L11-06",
+      "L11-10",
+      "L11-11"
+    ],
+    "paragraphs": [
+      "Gaius Sallustius Crispus (86–35 v. Chr.) zog sich nach der Rückkehr aus Africa Nova und einer Erpressungsklage 45 v. Chr. aus den Ämtern zurück; sein Geschichtswerk Bellum Catilinae schrieb er nach Caesars Tod ab 44 v. Chr. Darin begründet er in Rom die historische Monographie: Statt Jahr für Jahr alles aufzuzählen, greift er eine einzelne Krise heraus – die Verschwörung des Catilina im Jahr 63 v. Chr. Gleich im Proömium rechtfertigt er das Schreiben als ernsthafte Tat für den Staat, nicht als Müßiggang.",
+      "Der erste Teil des Auszugs (Cat. 1,1–4) unterscheidet Körper und Geist: Der Geist (animus) lenkt, der Körper (corpus) dient. Ruhm durch Reichtum und Schönheit ist flüchtig (fluxa atque fragilis), allein Leistung aus geistiger und charakterlicher Kraft (virtus) bleibt dauerhaft. Im vierten Kapitel betont Sallust, sein Geist sei frei von Hoffnung, Furcht und Parteilichkeit (a spe, metu, partibus rei publicae animus liber).",
+      "Achte beim Übersetzen auf die sprachliche Verdichtung: summa ope niti (Ablativ) heißt „sich mit höchstem Einsatz anstrengen“, carptim bedeutet „in Einzelabschnitten / ausgewählt“. Prüfe aber auch kritisch: Kann ein Politiker, der selbst unter Caesar Ämter bekleidete und Cicero eher zurücktreten lässt, wirklich völlig unparteiisch sein?"
+    ],
+    "material": "Omnis homines, qui sese student praestare ceteris animalibus, summa ope niti decet, ne vitam silentio transeant veluti pecora, quae natura prona atque ventri oboedientia finxit. Sed nostra omnis vis in animo et corpore sita est: animi imperio, corporis servitio magis utimur; alterum nobis cum dis, alterum cum beluis commune est. Quo mihi rectius videtur ingeni quam virium opibus gloriam quaerere et, quoniam vita ipsa, qua fruimur, brevis est, memoriam nostri quam maxume longam efficere. Nam divitiarum et formae gloria fluxa atque fragilis est, virtus clara aeternaque habetur.\n\nIgitur ubi animus ex multis miseriis atque periculis requievit et mihi reliquam aetatem a re publica procul habendam decrevi, non fuit consilium socordia atque desidia bonum otium conterere neque vero agrum colundo aut venando servilibus officiis, intentum aetatem agere; sed, a quo incepto studioque me ambitio mala detinuerat, eodem regressus statui res gestas populi Romani carptim, ut quaeque memoria digna videbantur, perscribere, eo magis, quod mihi a spe, metu, partibus rei publicae animus liber erat.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 1,1–4 und 4,1–2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Menschenbild zum Geschichtswerk",
+      "caption": "Wie Sallust im Proömium sein Schreiben rechtfertigt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Geist über Körper",
+          "badge": "animus · virtus",
+          "detail": "Der Mensch ragt durch den Geist hervor; allein geistige Leistung (virtus) stiftet bleibenden Ruhm."
+        },
+        {
+          "id": "part-2",
+          "label": "Abschied vom Amt",
+          "badge": "procul a re publica",
+          "detail": "Nach politischen Rückschlägen zieht sich Sallust aus der Tagespolitik zurück, will seine freie Zeit (otium) aber nicht verschwenden."
+        },
+        {
+          "id": "part-3",
+          "label": "Unabhängiger Blick",
+          "badge": "carptim · liber",
+          "detail": "Er wählt einzelne Episoden (carptim) und beansprucht Unabhängigkeit von Hoffnung, Furcht und Parteien."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Womit begründet Sallust in Cat. 4,2 seine besondere Eignung als Geschichtsschreiber?",
+      "answer": "Sein Geist sei frei von Hoffnung, Furcht und politischen Parteien.",
+      "wrong": [
+        "Er habe die Reden Catilinas selbst mitgeschrieben und veröffentlicht.",
+        "Als ehemaliger Konsul kenne er alle geheimen Senatsprotokolle auswendig."
+      ],
+      "explanation": "In Cat. 4,2 schreibt Sallust: mihi a spe, metu, partibus rei publicae animus liber erat.",
+      "hint": "Lies den letzten Satz des zweiten Abschnitts genau: Worauf bezieht sich animus liber erat?"
+    },
+    "takeaway": "Sallust verbindet ein moralisches Menschenbild (Geist vor Körper) mit dem Anspruch auf unparteiische Geschichtsschreibung in Einzeldarstellungen.",
+    "practice": [
+      {
+        "prompt": "Welcher zentrale Wertbegriff bleibt nach Sallust (Cat. 1,4) hell und ewig (clara aeternaque), während Reichtum und Schönheit vergehen?",
+        "answers": [
+          "virtus",
+          "die virtus"
+        ],
+        "hint": "Suche das letzte Subjekt im letzten Satz des ersten Absatzes.",
+        "feedback": "virtus bezeichnet bei Sallust geistig-moralische Tatkraft, die länger wirkt als Besitz."
+      },
+      {
+        "prompt": "Welches Adverb in Cat. 4,2 drückt aus, dass Sallust die Geschichte nicht fortlaufend, sondern in ausgewählten Ausschnitten beschreibt?",
+        "answers": [
+          "carptim"
+        ],
+        "hint": "Es steht unmittelbar nach populi Romani.",
+        "feedback": "carptim („stückweise / in Einzeldarstellungen“) kennzeichnet die historische Monographie."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cat. 1,1–4 (Omnis homines … habetur) und erkläre in zwei Sätzen, welche Aufgabe Sallust dem Menschen zuweist.",
+        "model": "Alle Menschen, die danach streben, die übrigen Lebewesen zu übertreffen, müssen sich mit aller Kraft bemühen, ihr Leben nicht schweigend zu verbringen wie das Vieh, das die Natur vornübergeneigt und dem Bauch gehorsam geschaffen hat. Doch unsere ganze Kraft liegt im Geist und im Körper: Wir bedienen uns eher der Herrschaft des Geistes, des Dienstes des Körpers; das eine ist uns mit den Göttern, das andere mit den Tieren gemeinsam. Deshalb erscheint es mir richtiger, Ruhm durch die Mittel des Geistes als der Körperkraft zu suchen und, da das Leben selbst, das wir genießen, kurz ist, das Andenken an uns möglichst dauerhaft zu machen. Denn der Ruhm von Reichtum und Schönheit ist flüchtig und zerbrechlich, Tatkraft aber gilt als strahlend und ewig. Sallust weist dem Menschen die Aufgabe zu, geistig tätig zu werden und bleibende Leistungen (virtus) zu schaffen, statt bloß körperlichen Bedürfnissen zu folgen.",
+        "criteria": [
+          "ne-Satz nach niti decet als Ziel- oder Inhaltssatz richtig wiedergegeben.",
+          "Gegensatz von animus und corpus sowie alterum … alterum sauber aufgelöst.",
+          "Rolle der virtus gegenüber flüchtigem Ruhm knapp zusammengefasst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Prüfe Sallusts Anspruch in Cat. 4,2 („frei von Hoffnung, Furcht und Parteien“) anhand der Frage nach historischer Objektivität heute: Warum bleibt eine völlig neutrale Darstellung kaum erreichbar, und woran erkennst du seriöse Geschichtsschreibung oder Berichterstattung trotzdem?",
+        "model": "Schon die Auswahl eines Themas (carptim) und moralische Bewertungen wie ambitio mala zeigen, dass Sallust nicht völlig neutral schreibt, sondern mit eigenem Standpunkt urteilt. Auch heutige Historikerinnen und Journalisten wählen Quellen aus und setzen Schwerpunkte. Seriöse Darstellungen erkennst du daran, dass sie ihre Quellen offenlegen, unterschiedliche Perspektiven trennen und zwischen belegbaren Fakten und eigener Wertung sichtbar unterscheiden.",
+        "criteria": [
+          "Sallusts Selbstanspruch kritisch am Text geprüft.",
+          "Übertragung auf Auswahl und Perspektivität heutiger Darstellungen.",
+          "Mindestens zwei Kriterien für verlässliche Prüfung genannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Leitprinzip im Menschenbild zu.",
+          "before": "animi imperio",
+          "after": "im Gegensatz zu corporis servitio",
+          "options": [
+            "Herrschaft des Geistes",
+            "Streben nach Reichtum",
+            "Rückzug auf den Ackerbau"
+          ],
+          "answer": "Herrschaft des Geistes",
+          "explanation": "Sallust ordnet den Geist den Göttern zu und stellt ihn über den Körper."
+        },
+        {
+          "label": "Deute die Methode des Werks.",
+          "before": "res gestas carptim perscribere",
+          "after": "",
+          "options": [
+            "ausgewählte Einzelereignisse darstellen",
+            "alle Konsulatsjahre lückenlos aufzählen",
+            "ein Gedicht über die Urzeit verfassen"
+          ],
+          "answer": "ausgewählte Einzelereignisse darstellen",
+          "explanation": "carptim meint die zugespitzte historische Monographie statt trockener Annalen."
+        },
+        {
+          "label": "Bestimme den Objektivitätsanspruch.",
+          "before": "a spe, metu, partibus animus liber",
+          "after": "",
+          "options": [
+            "Unabhängigkeit ohne Parteilichkeit",
+            "Zustimmung zur Verschwörung",
+            "Gehorsam gegenüber dem Senat"
+          ],
+          "answer": "Unabhängigkeit ohne Parteilichkeit",
+          "explanation": "Sallust beansprucht, ohne persönliche Furcht, Erwartung oder Parteibindung zu schreiben."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-sallust-catilina",
+    "stage": "politik",
+    "title": "Porträt des Catilina",
+    "skill": "Ein Charakterporträt sprachlich untersuchen und zwischen Anlage und Verdorbenheit trennen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03"
+    ],
+    "paragraphs": [
+      "Bevor Sallust die Handlung der Verschwörung erzählt, entwirft er im fünften Kapitel ein dichtes Psychogramm ihres Anführers Lucius Sergius Catilina. Aus vornehmer patrizischer Familie (nobili genere natus) stammend, besitzt Catilina außergewöhnliche Kräfte von Geist und Körper, doch sein Charakter ist von Grund auf verdorben (ingenio malo pravoque).",
+      "Die knappe Reihung (Asyndeton) malt einen widersprüchlichen Menschen: kühn, verschlagen, wandlungsfähig (audax, subdolus, varius), fähig zu jeder Verstellung (simulator ac dissimulator), gierig nach fremdem Gut und verschwenderisch mit dem eigenen (alieni adpetens, sui profusus). Sallust nutzt hier keinen ruhigen Redefluss, sondern schroffe Antithesen.",
+      "Im zweiten Absatz nennt der Historiker zwei äußere Triebfedern: Nach der Schreckensherrschaft Sullas (post dominationem L. Sullae) packt Catilina die Gier nach der Alleinherrschaft (lubido rei publicae capiundae). Schulden (inopia rei familiaris) und das Bewusstsein eigener Verbrechen (conscientia scelerum) treiben ihn zusätzlich an."
+    ],
+    "material": "L. Catilina, nobili genere natus, fuit magna vi et animi et corporis, sed ingenio malo pravoque. Huic ab adulescentia bella intestina, caedes, rapinae, discordia civilis grata fuere ibique iuventutem suam exercuit. Corpus patiens inediae, algoris, vigiliae supra quam cuiquam credibile est. Animus audax, subdolus, varius, cuius rei lubet simulator ac dissimulator, alieni adpetens, sui profusus, ardens in cupiditatibus; satis eloquentiae, sapientiae parum. Vastus animus inmoderata, incredibilia, nimis alta semper cupiebat. Hunc post dominationem L. Sullae lubido maxuma invaserat rei publicae capiundae; neque id quibus modis adsequeretur, dum sibi regnum pararet, quicquam pensi habebat.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 5,1–6 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Spannung im Charakter Catilinas",
+      "caption": "Wie Sallust enorme Begabung und moralischen Abgrund gegeneinander stellt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Außerordentliche Kraft",
+          "badge": "vis animi · corporis",
+          "detail": "Vornehme Herkunft, extreme Abhärtung gegen Hunger, Kälte und Schlafentzug sowie Beredsamkeit."
+        },
+        {
+          "id": "part-2",
+          "label": "Verdorbener Charakter",
+          "badge": "ingenium malum",
+          "detail": "Lust an Bürgerkrieg und Mord, fehlende Weisheit (sapientiae parum) und maßlose Machtgier (regnum)."
+        },
+        {
+          "id": "part-3",
+          "label": "Widerspruch im Stil",
+          "badge": "Antithese · Asyndeton",
+          "detail": "Kurze Antithesen ohne Bindewort (Asyndeton) und fehlende Hilfsverben (Ellipse) spiegeln innere Zerrissenheit."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet die knappe Antithese satis eloquentiae, sapientiae parum in Cat. 5,4?",
+      "answer": "Er besaß genügend Beredsamkeit, aber zu wenig Weisheit.",
+      "wrong": [
+        "Er schwieg lieber, als weise Reden vor dem Senat zu halten.",
+        "Seine Weisheit übertraf selbst die berühmtesten Redner Roms."
+      ],
+      "explanation": "satis („genug“) steht chiastisch neben parum („zu wenig“); beide ziehen den Genitiv (eloquentiae, sapientiae) nach sich.",
+      "hint": "Achte auf die gegensätzliche Stellung der Mengenangaben satis und parum."
+    },
+    "takeaway": "Sallust zeichnet Catilina nicht als flachen Bösewicht, sondern als hochbegabte, aber durch Machtgier und Maßlosigkeit zerstörerische Persönlichkeit.",
+    "practice": [
+      {
+        "prompt": "Wie lautet die lateinische Wendung in Cat. 5,4 für „gierig nach fremdem Gut“?",
+        "answers": [
+          "alieni adpetens",
+          "alieni appetens"
+        ],
+        "hint": "Suche das erste Glied der zweigliedrigen Antithese vor sui profusus.",
+        "feedback": "alieni adpetens (klassisch appetens) steht als Genitivus obiectivus direkt neben sui profusus."
+      },
+      {
+        "prompt": "Welcher Staatsmann hat durch seine vorausgehende Diktatur (dominationem) Catilinas Machtstreben befeuert? Nenne das Cognomen.",
+        "answers": [
+          "Sulla",
+          "Sullae"
+        ],
+        "hint": "Es steht in post dominationem L. …",
+        "feedback": "Sullas Diktatur zeigte ehrgeizigen Politikern, dass man die Republik gewaltsam an sich reißen konnte."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cat. 5,1–4 (L. Catilina … sapientiae parum) und benenne zwei Stilmittel aus Satz 4 mit ihrer Wirkung.",
+        "model": "Lucius Catilina, aus vornehmem Geschlecht stammend, besaß große Kraft sowohl des Geistes als auch des Körpers, aber einen schlechten und verdorbenen Charakter. Diesem waren von Jugend an innere Kriege, Mordtaten, Raubzüge und Zwietracht unter Bürgern willkommen, und darin übte er seine Jugend. Sein Körper war gegen Hunger, Kälte und Nachtwachen widerstandsfähiger, als es für irgendjemanden glaublich ist. Sein Geist war kühn, hinterlistig, wankelmütig, Heuchler und Verheimlicher jeder beliebigen Sache, gierig nach fremdem Gut, verschwenderisch mit dem eigenen, brennend in Begierden; an Beredsamkeit hatte er genug, an Weisheit zu wenig. In Satz 4 wirken Asyndeton und Antithese (alieni adpetens, sui profusus) zusammen: Die atemlose Aufzählung ohne Hilfsverb (Ellipse) verdichtet das Porträt zu schnellen, scharfen Schlägen.",
+        "criteria": [
+          "Ablativ der Beschaffenheit (ingenio malo pravoque) und Genitive nach Partizipien/Mengenwörtern korrekt wiedergegeben.",
+          "Zwei Stilmittel (z. B. Asyndeton, Antithese, Ellipse, Chiasmus) exakt belegt.",
+          "Wirkung auf das Charakterbild erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Warum ist es für Sallusts politische Analyse wichtig, dass Catilina nicht einfach schwach, sondern hochbegabt (magna vi animi et corporis) und vornehmer Herkunft war? Beziehe das auf politische Verführer allgemein.",
+        "model": "Wenn selbst ein fähiger Angehöriger der alten Führungselite (nobilitas) seine Gaben für Gewalt und Eigeninteresse einsetzt, ist nicht ein Einzelgänger das Problem, sondern die Krise der gesamten politischen Klasse. Gerade charismatische, redegewandte Persönlichkeiten ohne moralische Maßstäbe (satis eloquentiae, sapientiae parum) können Unzufriedene gefährlich anziehen.",
+        "criteria": [
+          "Verbindung zwischen Catilinas Begabung und der Krise der Nobilität hergestellt.",
+          "Den Gegensatz von eloquentia und sapientia gedeutet.",
+          "Einsicht auf politische Verführung übertragen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Trenne Heuchelei und Verheimlichung.",
+          "before": "simulator ac dissimulator",
+          "after": "",
+          "options": [
+            "vortäuschen und verbergen",
+            "anklagen und freisprechen",
+            "aufbauen und zerstören"
+          ],
+          "answer": "vortäuschen und verbergen",
+          "explanation": "simulare heißt, Nichtvorhandenes vorzutäuschen; dissimulare heißt, Vorhandenes zu verbergen."
+        },
+        {
+          "label": "Deute den Genitiv bei satis und parum.",
+          "before": "satis eloquentiae, sapientiae parum",
+          "after": "",
+          "options": [
+            "viel Redekunst, wenig Weisheit",
+            "kein Wort, viel Nachdenken",
+            "wenig Mut, genug Reichtum"
+          ],
+          "answer": "viel Redekunst, wenig Weisheit",
+          "explanation": "satis und parum bilden einen scharfen Gegensatz der Charaktermerkmale."
+        },
+        {
+          "label": "Erkenne das politische Vorbild der Gier.",
+          "before": "post dominationem L. Sullae",
+          "after": "",
+          "options": [
+            "Sullas Alleinherrschaft weckte den Wunsch nach dem regnum",
+            "Sulla schaffte das Königtum endgültig ab",
+            "Sulla übergab Catilina die Statthalterschaft"
+          ],
+          "answer": "Sullas Alleinherrschaft weckte den Wunsch nach dem regnum",
+          "explanation": "Seit Sulla erschien der Griff nach der Macht im Staat realisierbar."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-sallust-verfall",
+    "stage": "politik",
+    "title": "Der Wendepunkt 146 v. Chr.",
+    "skill": "Sallusts moralisches Dekadenzmodell und den Verlust der Werte nach Karthagos Fall analysieren",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-04",
+      "L11-05",
+      "L11-10"
+    ],
+    "paragraphs": [
+      "Wie konnte ein Gemeinwesen, das durch Einsatz (labor) und Gerechtigkeit (iustitia) groß wurde, in einen Bürgerkrieg taumeln? Sallust gibt im zehnten Kapitel eine klare Antwort und setzt einen genauen historischen Wendepunkt: das Jahr 146 v. Chr., als Rom seine große Rivalin Karthago vollständig zerstörte (Carthago, aemula imperi Romani, ab stirpe interiit).",
+      "Solange ein äußerer Gegner für Anspannung sorgte (in der Forschung nennt man das den metus hostilis, die Furcht vor dem Feind), hielten Mühe und Gefahren die Bürger zusammen. Mit dem ungehinderten Frieden aber kippten Ruhe und Reichtum (otium divitiaeque) in Last und Elend um. Aus der Siegerposition wuchs zuerst die Machtgier (cupido imperi), dann die Geldgier (cupido pecuniae).",
+      "Sallust beschreibt eine Kettenreaktion der Wertzerstörung: Habsucht (avaritia) untergräbt Treue und Verlässlichkeit (fides) sowie Anstand (probitas); Ehrgeiz (ambitio) zwingt viele zur Verstellung – etwas anderes im Herzen verschlossen zu halten, als man auf der Zunge führt (aliud clausum in pectore, aliud in lingua promptum habere)."
+    ],
+    "material": "Sed ubi labore atque iustitia res publica crevit, reges magni bello domiti, nationes ferae et populi ingentes vi subacti, Carthago, aemula imperi Romani, ab stirpe interiit, cuncta maria terraeque patebant, saevire fortuna ac miscere omnia coepit. Qui labores, pericula, dubias atque asperas res facile toleraverant, iis otium divitiaeque optanda alias, oneri miseriaeque fuere. Igitur primo imperi, deinde pecuniae cupido crevit: ea quasi materies omnium malorum fuere. Namque avaritia fidem, probitatem ceterasque artis bonas subvortit; pro his superbiam, crudelitatem, deos neglegere, omnia venalia habere edocuit. Ambitio multos mortalis falsos fieri subegit, aliud clausum in pectore, aliud in lingua promptum habere, amicitias inimicitiasque non ex re, sed ex commodo aestumare magisque voltum quam ingenium bonum habere.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 10,1–5 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Roms Weg in die Krise",
+      "caption": "Vom Aufstieg über das Schicksalsjahr 146 v. Chr. zum Verlust republikanischer Werte.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Aufstieg durch Einsatz",
+          "badge": "vor 146 v. Chr.",
+          "detail": "labor und iustitia sichern inneren Halt, solange Karthago als gefährliche Rivalin herausfordert."
+        },
+        {
+          "id": "part-2",
+          "label": "Fall Karthagos",
+          "badge": "146 v. Chr.",
+          "detail": "Mit der Zerstörung Karthagos fällt der äußere Druck weg; Reichtum und Macht (otium, divitiae) werden zur Gefahr."
+        },
+        {
+          "id": "part-3",
+          "label": "Verfall der Werte",
+          "badge": "avaritia · ambitio",
+          "detail": "Habsucht und falscher Ehrgeiz verdrängen fides und probitas; alles wird käuflich (omnia venalia)."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was ist nach Sallust (Cat. 10,3) die Wurzel aller weiteren Übel (materies omnium malorum)?",
+      "answer": "Die Gier nach Macht und anschließend nach Geld (imperi, deinde pecuniae cupido).",
+      "wrong": [
+        "Der Mangel an Soldaten und Kriegsflotten im Mittelmeer.",
+        "Die zu große Macht der Volkstribunen bereits vor den Punischen Kriegen."
+      ],
+      "explanation": "Sallust schreibt ausdrücklich: primo imperi, deinde pecuniae cupido crevit: ea quasi materies omnium malorum fuere.",
+      "hint": "Suche im Text die Wendung materies omnium malorum und prüfe, worauf sich ea bezieht."
+    },
+    "takeaway": "Sallust deutet die Krise der Republik moralisch: Nach dem Sieg über Karthago 146 v. Chr. zerstören avaritia und ambitio die verbindlichen Werte fides und probitas.",
+    "practice": [
+      {
+        "prompt": "Welches Hauptlaster zerstört nach Cat. 10,4 fides und probitas und macht alles käuflich?",
+        "answers": [
+          "avaritia",
+          "die avaritia"
+        ],
+        "hint": "Es leitet den Satz mit Namque ein.",
+        "feedback": "avaritia (Habsucht) ersetzt Rechtschaffenheit durch Hochmut, Grausamkeit und Käuflichkeit."
+      },
+      {
+        "prompt": "Wonach bewerten Menschen unter dem Einfluss der ambitio Freundschaften und Feindschaften (non ex re, sed ex …)? Nenne das lateinische Wort.",
+        "answers": [
+          "commodo",
+          "ex commodo"
+        ],
+        "hint": "Es bedeutet hier „Vorteil / Eigennutz“.",
+        "feedback": "ex commodo: Politische Beziehungen folgen nicht mehr der Sache, sondern bloßem Eigennutz."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cat. 10,3–5 (Igitur primo … bonum habere) und stelle den Wertwandel in einem Vorher-Nachher-Vergleich dar.",
+        "model": "Also wuchs zuerst die Gier nach Macht, dann nach Geld: Dies war gleichsam der Nährboden aller Übel. Denn die Habsucht stürzte Verlässlichkeit, Anstand und alle übrigen guten Eigenschaften um; stattdessen lehrte sie Hochmut, Grausamkeit, Missachtung der Götter und alles für käuflich zu halten. Der Ehrgeiz zwang viele Menschen, falsch zu werden, etwas anderes im Herzen verschlossen zu halten als auf der Zunge bereit zu haben, Freundschaften und Feindschaften nicht nach der Sache, sondern nach dem Vorteil zu bemessen und eher ein gutes Gesicht als einen guten Charakter zu haben. Vorher prägten Treue (fides) und Anstand (probitas) das Handeln; danach regieren Käuflichkeit, Heuchelei und Opportunismus.",
+        "criteria": [
+          "Die Abfolge imperi cupido und pecuniae cupido genau übersetzt.",
+          "Die Wirkung von avaritia und ambitio klar voneinander getrennt.",
+          "Gegenüberstellung alter und neuer Wertmaßstäbe formuliert."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Sallusts Begriffe fides und ambitio mit heutigen Erwartungen an Politikerinnen und Politiker: Wo begegnet uns heute die Spannung zwischen Überzeugung (pectus) und öffentlicher Inszenierung (voltus)?",
+        "model": "Sallust beschreibt mit dem Gegensatz zwischen innerer Haltung (ingenium, pectus) und äußerem Erscheinungsbild (voltus, lingua) ein zeitloses politisches Problem: Wer nur um Applaus oder Macht (ambitio) wirbt, passt Aussagen dem eigenen Vorteil (ex commodo) an. Auch heute erwarten Wählerinnen und Wähler Verlässlichkeit (fides) und Transparenz statt bloßer Imagepflege in sozialen Medien oder Talkshows.",
+        "criteria": [
+          "Lateinische Begriffe aus Cat. 10 aufgegriffen.",
+          "Bezug zu moderner politischer Kommunikation hergestellt.",
+          "Eigenes Urteil zu Verlässlichkeit und Inszenierung begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den Wendepunkt.",
+          "before": "Carthago ab stirpe interiit",
+          "after": "im Jahr 146 v. Chr.",
+          "options": [
+            "Wegfall des äußeren Gegners",
+            "Gründung der römischen Republik",
+            "Beginn der Alleinherrschaft Caesars"
+          ],
+          "answer": "Wegfall des äußeren Gegners",
+          "explanation": "Ohne den Druck durch Karthago verliert die Republik ihren äußeren Zusammenhalt."
+        },
+        {
+          "label": "Verbinde Laster und Folge.",
+          "before": "avaritia",
+          "after": "untergräbt die Verfassung",
+          "options": [
+            "stürzt fides und probitas um",
+            "fördert Fleiß und Gerechtigkeit",
+            "schützt die Tempel vor Raub"
+          ],
+          "answer": "stürzt fides und probitas um",
+          "explanation": "Habsucht macht Loyalität und Anstand zunichte und ersetzt sie durch Käuflichkeit."
+        },
+        {
+          "label": "Deute die Heuchelei der ambitio.",
+          "before": "magis voltum quam ingenium bonum habere",
+          "after": "",
+          "options": [
+            "mehr Wert auf die Miene als auf den Charakter legen",
+            "mehr für die Verteidigung als für den Frieden sorgen",
+            "mehr über Bücher als über Gesetze sprechen"
+          ],
+          "answer": "mehr Wert auf die Miene als auf den Charakter legen",
+          "explanation": "Äußerer Schein verdrängt innere Redlichkeit."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-sallust-stil",
+    "stage": "politik",
+    "title": "Brevitas und Inconcinnitas",
+    "skill": "Sallusts gedrängten Stil mit historischen Infinitiven und Archaisierungen als Gegenentwurf zu Cicero erkennen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03"
+    ],
+    "paragraphs": [
+      "Cicero baute seine Reden gern in ausgewogenen, symmetrischen Satzperioden (concinnitas). Sallust wählt das genaue Gegenteil: Seine Geschichtsschreibung prägen brevitas (äußerste gedankliche und sprachliche Kürze) und inconcinnitas (bewusste Asymmetrie, bei der aufeinanderfolgende Glieder unerwartet den Bau wechseln).",
+      "Zum Stil der brevitas gehören Ellipsen (Auslassung von esse oder verbindenden Wörtern) und knappe Asyndeta. In der Schilderung Sullas (Cat. 11,4) häufen sich zudem historische Infinitive ohne Personalendung: rapere omnes, omnes trahere, domum alius, alius agros cupere – sie lassen Raub und Gier wie atemlose Einzelbilder vorüberziehen.",
+      "Ein drittes Merkmal ist das archaisierende Kolorit: Sallust bevorzugt altertümliche Lautungen wie lubido statt libido, maxumus statt maximus, capiundae statt capiendae oder Endungen auf -ere statt -erunt. So verleiht er der Schilderung der untergehenden Republik den strengen Klang der Vorfahren."
+    ],
+    "material": "Sed postquam L. Sulla armis recepta re publica bonis initiis malos eventus habuit, rapere omnes, omnes trahere, domum alius, alius agros cupere, neque modum neque modestiam victores habere, foeda crudeliaque in civis facinora facere. Huc accedebat, quod L. Sulla exercitum, quem in Asia ductaverat, quo sibi fidum faceret, contra morem maiorum luxuriose nimisque liberaliter habuerat. Loca amoena, voluptaria facile in otio ferocis militum animos molliverant. Ibi primum insuevit exercitus populi Romani amare, potare, signa, tabulas pictas, vasa caelata mirari, ea privatim et publice rapere, delubra spoliare, sacra profanaque omnia polluere.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 11,4–6 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Sallusts Stil gegen Ciceros Perioden",
+      "caption": "Warum Sallust Symmetrie verweigert und Tempo erzwingt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Brevitas & Infinitive",
+          "badge": "rapere · trahere",
+          "detail": "Historische Infinitive und ausgelassene Hilfsverben beschleunigen das Erzähltempo."
+        },
+        {
+          "id": "part-2",
+          "label": "Inconcinnitas & Archaismen",
+          "badge": "alius … alius · lubido",
+          "detail": "Unerwartete Wechsel in der Wortstellung (Chiasmus: domum alius, alius agros) und altes -u- brechen Glätte."
+        },
+        {
+          "id": "part-3",
+          "label": "Gegenpol zu Cicero",
+          "badge": "keine concinnitas",
+          "detail": "Der schroffe, unruhige Satzbau bildet die moralische Zerrissenheit der Krisenzeit ab."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches stilistische Hauptmerkmal kennzeichnet Sallusts Prosa im Gegensatz zu Ciceros ausgewogenen Perioden (concinnitas)?",
+      "answer": "Brevitas (prägnante Kürze) und Inconcinnitas (bewusste Asymmetrie)",
+      "wrong": [
+        "Gleichförmig abgerundete Satzperioden mit vielen Bindewörtern",
+        "Durchgehende Reime am Ende jedes historischen Satzglieds"
+      ],
+      "explanation": "Sallust setzt brevitas (Kürze durch Ellipsen und Asyndeta) sowie inconcinnitas (asymmetrische Fügung) bewusst gegen ciceronische Glätte ein.",
+      "hint": "Suche die beiden lateinischen Leitbegriffe der Überschrift und Erklärung."
+    },
+    "takeaway": "Sallust macht seinen Stil zum Spiegel der Krise: Brevitas, Inconcinnitas, historische Infinitive und Archaismen brechen die gewohnte Harmonie auf.",
+    "practice": [
+      {
+        "prompt": "Wie heißt das Stilmittel der gekreuzten Wortstellung in domum alius, alius agros?",
+        "answers": [
+          "Chiasmus"
+        ],
+        "hint": "Objekt–Subjekt trifft auf Subjekt–Objekt.",
+        "feedback": "Der Chiasmus (AB–BA) spiegelt das ungeordnete Durcheinander der Plünderer."
+      },
+      {
+        "prompt": "Welche Verbform nutzt Sallust in rapere omnes, omnes trahere anstelle finiter Vergangenheitsformen?",
+        "answers": [
+          "historischer Infinitiv",
+          "historischen Infinitiv",
+          "Infinitivus historicus"
+        ],
+        "hint": "Ein Infinitiv Präsens Aktiv übernimmt die Erzählfunktion des Prädikats.",
+        "feedback": "Der historische Infinitiv reiht Vorgänge als hastige Momentaufnahmen aneinander."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cat. 11,4 (Sed postquam … facinora facere) und weise zwei Merkmale des sallustianischen Stils konkret nach.",
+        "model": "Doch nachdem Lucius Sulla die Republik mit Waffen zurückerobert und nach guten Anfängen schlechte Ergebnisse hervorgebracht hatte, raubten alle, schleppten alle fort, begehrte der eine ein Haus, der andere Äcker, kannten die Sieger weder Maß noch Bescheidenheit und begingen abscheuliche und grausame Verbrechen an Bürgern. Zwei Stilmerkmale sind die historischen Infinitive (rapere, trahere, cupere, habere, facere), die atemloses Tempo erzeugen, sowie Chiasmus und Asyndeton in domum alius, alius agros (gekreuzte Stellung ohne Bindewort, die das Chaos der Plünderung abbildet).",
+        "criteria": [
+          "Historische Infinitive als Vergangenheitstempus im Deutschen aufgelöst.",
+          "Zwei konkrete Stilmittel mit Textbeleg benannt.",
+          "Wirkung auf das geschilderte Geschehen erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Warum verzichtet Sallust bei der Schilderung von Sullas Soldaten in Asien (Cat. 11,6) bewusst auf wohlklingende Nebensätze und reiht stattdessen kurze Infinitive?",
+        "model": "Die bloße Reihung kurzer Infinitive (amare, potare, mirari, rapere, spoliare, polluere) steigert das Verhalten der Soldaten bis zum Tempelfrevel, ohne den Leser zur Ruhe kommen zu lassen. Die Sprache selbst wirkt wie ein ungebremster Kontrollverlust: Vom scheinbar harmlosen Genuss gleitet die Truppe unaufhaltsam in Raub und Entweihung ab.",
+        "criteria": [
+          "Aufbau der Klimax vom Genuss bis zum Sakrileg erkannt.",
+          "Zusammenhang zwischen knapper Reihung und Wirkungsabsicht dargelegt.",
+          "Bezug auf Cat. 11,6 mit Beispielen hergestellt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Bauprinzip zu.",
+          "before": "inconcinnitas",
+          "after": "im Satzbau",
+          "options": [
+            "bewusste Asymmetrie der Satzglieder",
+            "streng symmetrische Doppelperioden",
+            "Reimbindung am Satzende"
+          ],
+          "answer": "bewusste Asymmetrie der Satzglieder",
+          "explanation": "inconcinnitas vermeidet gleichförmige Symmetrie."
+        },
+        {
+          "label": "Bestimme die Infinitivreihe.",
+          "before": "rapere omnes, omnes trahere",
+          "after": "",
+          "options": [
+            "historische Infinitive für rasche Handlung",
+            "AcI nach einem Verb des Sagens",
+            "Aufforderung an die Soldaten"
+          ],
+          "answer": "historische Infinitive für rasche Handlung",
+          "explanation": "Historische Infinitive ersetzen das finite Prädikat in lebhaften Szenen."
+        },
+        {
+          "label": "Erkenne das archaisierende Lautbild.",
+          "before": "lubido, maxumus, voltus",
+          "after": "",
+          "options": [
+            "ältere Lautungen: u statt i (lubido, maxumus) und o statt u (voltus)",
+            "spätantike Schreibfehler ohne Absicht",
+            "griechische Lehnwörter der Dichtung"
+          ],
+          "answer": "ältere Lautungen: u statt i (lubido, maxumus) und o statt u (voltus)",
+          "explanation": "Sallust greift ältere Schreibungen auf: u statt späterem i (lubido, maxumus) und o statt späterem u (voltus für vultus)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-sallust-caesar-cato",
+    "stage": "politik",
+    "title": "Caesar und Cato im Senat",
+    "skill": "Das Rededuell und die berühmte Synkrisis (Cat. 54) zwischen Milde und Strenge bewerten",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03",
+      "L11-04",
+      "L11-05",
+      "L11-06"
+    ],
+    "paragraphs": [
+      "Am 5. Dezember 63 v. Chr. debattiert der Senat über das Schicksal der verhafteten Mitverschwörer Catilinas. Im Zentrum von Sallusts Werk stehen zwei Gegenreden: Gaius Iulius Caesar plädiert gegen die Todesstrafe und für lebenslange Haft mit Vermögensentzug, weil Gesetz und Besonnenheit über Rache stehen müssen. Marcus Porcius Cato fordert die sofortige Hinrichtung nach altem Recht, weil der Staat in höchster Lebensgefahr schwebe.",
+      "Unmittelbar danach stellt Sallust beide in einer kunstvollen Gegenüberstellung (Synkrisis, Cat. 54) einander gegenüber: an Herkunft, Alter, Beredsamkeit und Seelengröße gleich, aber von völlig gegensätzlicher Tugend. Caesar wird durch Milde und Freigebigkeit groß (mansuetudine et misericordia, dando, sublevando), Cato durch Strenge und Unbestechlichkeit (severitas, integritate vitae).",
+      "Die Schlussworte über Cato zählen zu den berühmtesten Sätzen Sallusts: esse quam videri bonus malebat – „er wollte lieber gut sein als gut scheinen“. Gleichzeitig bleibt die historische Zuspitzung spürbar: Für Sallust bricht die Republik auch deshalb auseinander, weil sich diese gegensätzlichen Tugenden nicht mehr in einem gemeinsamen Konsens verbinden."
+    ],
+    "material": "Igitur iis genus, aetas, eloquentia prope aequalia fuere, magnitudo animi par, item gloria, sed alia alii. Caesar beneficiis ac munificentia magnus habebatur, integritate vitae Cato. Ille mansuetudine et misericordia clarus factus, huic severitas dignitatem addiderat. Caesar dando, sublevando, ignoscundo, Cato nihil largiundo gloriam adeptus est. In altero miseris perfugium erat, in altero malis pernicies. Illius facilitas, huius constantia laudabatur. Postremo Caesar in animum induxerat laborare, vigilare; negotiis amicorum intentus sua neglegere, nihil denegare, quod dono dignum esset; sibi magnum imperium, exercitum, bellum novum exoptabat, ubi virtus enitescere posset. At Catoni studium modestiae, decoris, sed maxume severitatis erat; non divitiis cum divite neque factione cum factioso, sed cum strenuo virtute, cum modesto pudore, cum innocente abstinentia certabat; esse quam videri bonus malebat: ita, quo minus petebat gloriam, eo magis illum sequebatur.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 54,1–6 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Kernstelle aus Caesars Senatsrede (Sallust, Cat. 51,1–2) · Original",
+      "language": "la",
+      "text": "\"Omnis homines, patres conscripti, qui de rebus dubiis consultant, ab odio, amicitia, ira atque misericordia vacuos esse decet. Haud facile animus verum providet, ubi illa officiunt, neque quisquam omnium lubidini simul et usui paruit.\""
+    },
+    "sourceIds": [
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Synkrisis: Caesar gegen Cato",
+      "caption": "Zwei gleichrangige Persönlichkeiten mit entgegengesetztem Wertprofil.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Gaius Iulius Caesar",
+          "badge": "mansuetudo · facilitas",
+          "detail": "Erwirbt Ruhm durch Wohltaten, Verzeihen, Großzügigkeit und strebt nach Feldherrnruhm."
+        },
+        {
+          "id": "part-2",
+          "label": "Marcus Porcius Cato",
+          "badge": "severitas · integritas",
+          "detail": "Wahrt Würde durch Unbestechlichkeit, Selbstdisziplin und Sittlichkeit ohne Parteienkampf."
+        },
+        {
+          "id": "part-3",
+          "label": "Gemeinsamer Maßstab",
+          "badge": "magnitudo animi",
+          "detail": "Beide verkörpern Größe der Republik, zeigen aber entgegengesetzte Wege politischen Handelns."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was kennzeichnet Cato in Sallusts abschließendem Urteil (Cat. 54,6) im Verhältnis zum Ruhm?",
+      "answer": "Er wollte lieber gut sein als scheinen; gerade dadurch folgte ihm der Ruhm.",
+      "wrong": [
+        "Er suchte den Ruhm durch möglichst hohe Geldspenden an seine Freunde.",
+        "Er lehnte jede Tugend ab, wenn sie nicht vom Heer bestätigt wurde."
+      ],
+      "explanation": "esse quam videri bonus malebat: ita, quo minus petebat gloriam, eo magis illum sequebatur.",
+      "hint": "Schau auf den vorletzten und letzten Teilsatz in Cat. 54,6."
+    },
+    "takeaway": "In der Synkrisis (Cat. 54) stellt Sallust Caesar als tatkräftigen, milden Förderer und Cato als prinzipientreuen Wächter altrömischer Strenge gegeneinander.",
+    "practice": [
+      {
+        "prompt": "Welcher Wertbegriff gab Cato nach Cat. 54,2 Würde (dignitatem)?",
+        "answers": [
+          "severitas",
+          "die severitas"
+        ],
+        "hint": "Suche im zweiten Satz nach huic … dignitatem addiderat.",
+        "feedback": "severitas (Strenge / Unnachgiebigkeit) bildet den Gegenpol zu Caesars mansuetudo."
+      },
+      {
+        "prompt": "Von welchen vier Gefühlen müssen Ratgeber nach Caesar (Cat. 51,1) frei sein: Hass, Freundschaft, Zorn und …? Nenne das vierte lateinische Substantiv.",
+        "answers": [
+          "misericordia"
+        ],
+        "hint": "Es steht am Ende von ab odio, amicitia, ira atque …",
+        "feedback": "misericordia (Mitleid) trübt nach Caesar ebenso wie Hass oder Zorn den klaren Blick."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cat. 54,1–3 (Igitur iis … laudabatur) und arbeite drei Gegensätze zwischen Caesar und Cato am Text heraus.",
+        "model": "Beiden waren also Herkunft, Alter und Beredsamkeit beinahe gleich, die Größe des Geistes ebenbürtig, ebenso der Ruhm, doch jedem auf andere Weise. Caesar galt durch Wohltaten und Freigebigkeit als groß, Cato durch die Unbescholtenheit seines Lebens. Jener war durch Milde und Mitleid berühmt geworden, diesem hatte Strenge Würde verliehen. Caesar erlangte Ruhm durch Geben, Helfen und Verzeihen, Cato dadurch, dass er nichts verschenkte. Bei dem einen gab es eine Zuflucht für Unglückliche, bei dem anderen das Verderben für Schlechte. An jenem lobte man die Umgänglichkeit, an diesem die Standhaftigkeit. Drei Gegensätze: 1. beneficiis/dando vs. integritate/nihil largiundo, 2. mansuetudo/misericordia vs. severitas, 3. facilitas vs. constantia.",
+        "criteria": [
+          "Pronominalpaare ille/hic und alter/alter konsequent auf Caesar bzw. Cato bezogen.",
+          "Gerundien (dando, sublevando, ignoscundo, largiundo) sauber übersetzt.",
+          "Drei belegte Gegensatzpaare genannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Rechtsstaatlichkeit und Abwägungen in Notlagen: Prüfe Caesars Mahnung (Cat. 51,1) gegen das Drängen nach harter Bestrafung im Krisenfall. Welche Argumente sprechen in einer heutigen Demokratie eher für Caesars Prinzip, welche Grenzen sieht Cato (Cat. 52)?",
+        "model": "Caesars Grundsatz, bei Entscheidungen von Hass, Zorn und Parteirücksicht frei zu bleiben (Cat. 51,1) und bestehende Gesetze zu achten, schützt den Rechtsstaat vor Willkür und Rachejustiz – ein Maßstab, der heute in Verfassung und fairem Verfahren verankert ist. Cato hält dagegen, dass bei akuter Umsturzgefahr Abwarten den Untergang bedeuten kann; eine Demokratie muss daher rechtsstaatliche Garantien und wirksamen Schutz der Verfassung verantwortungsvoll abwägen.",
+        "criteria": [
+          "Caesars Rechtsprinzip präzise benannt.",
+          "Bedrohungslage der Republik (Cat. 52) einbezogen.",
+          "Eigene Abwägung auf den modernen Rechtsstaat bezogen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Tugend Caesar zu.",
+          "before": "Caesar clarus factus est",
+          "after": "",
+          "options": [
+            "mansuetudine et misericordia",
+            "severitate et abstinentia",
+            "inopia et desidia"
+          ],
+          "answer": "mansuetudine et misericordia",
+          "explanation": "Caesar wird über Milde, Mitleid und Freigebigkeit charakterisiert."
+        },
+        {
+          "label": "Ordne das Leitmotiv Cato zu.",
+          "before": "esse quam videri bonus malebat",
+          "after": "",
+          "options": [
+            "Lieber gut sein als scheinen",
+            "Lieber schnell handeln als beraten",
+            "Lieber schenken als strafen"
+          ],
+          "answer": "Lieber gut sein als scheinen",
+          "explanation": "Cato handelt aus innerer Überzeugung statt aus Geltungsdrang."
+        },
+        {
+          "label": "Deute Caesars Maßstab der Beratung.",
+          "before": "ab odio, amicitia, ira atque misericordia vacuos",
+          "after": "",
+          "options": [
+            "ohne Affekte sachlich entscheiden",
+            "Freunden stets Recht geben",
+            "Gegner im Zorn vernichten"
+          ],
+          "answer": "ohne Affekte sachlich entscheiden",
+          "explanation": "Starke Gefühle verstellen den klaren Blick auf das Gemeinwohl."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-catilina-vergleich",
+    "stage": "politik",
+    "title": "Catilina bei Sallust und Cicero",
+    "skill": "Ciceros erste Catilinaria mit Sallusts Darstellung der Verschwörung vergleichen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03",
+      "L11-11",
+      "L11-12"
+    ],
+    "paragraphs": [
+      "Am 8. November 63 v. Chr. tritt der Konsul Cicero im Senat direkt vor den anwesenden Catilina und schleudert ihm den berühmten Angriff entgegen: Quo usque tandem abutere, Catilina, patientia nostra? In fieberhaften rhetorischen Fragen und sechs Anaphern (nihil … nihil …) zeigt Cicero, dass die Verschwörung bereits durchschaut ist, und klagt die eigene Passivität an (O tempora, o mores!).",
+      "Zwanzig Jahre später lässt Sallust (Cat. 20,9) Catilina selbst zu seinen Anhängern genau dieselbe Frage aussprechen: Quae quousque tandem patiemini, o fortissumi viri? Bei Sallust aber dreht Catilina den Vorwurf um: Die Verschwörer seien die Unterdrückten, eine kleine Clique (pauci potentes) habe Macht, Ämter und Reichtum an sich gerissen.",
+      "Der Vergleich zeigt, wie Gattung und Zeitabstand das Bild verändern: Cicero spricht als bedrohter amtierender Konsul in Echtzeit, um den Senat zum Handeln zu zwingen; Sallust rekonstruiert aus historischer Distanz nicht nur das Verbrechen Catilinas, sondern legt über dessen Rede auch die soziale Ungleichheit in Rom offen."
+    ],
+    "material": "Quo usque tandem abutere, Catilina, patientia nostra? quam diu etiam furor iste tuus nos eludet? quem ad finem sese effrenata iactabit audacia? Nihilne te nocturnum praesidium Palati, nihil urbis vigiliae, nihil timor populi, nihil concursus bonorum omnium, nihil hic munitissimus habendi senatus locus, nihil horum ora voltusque moverunt? Patere tua consilia non sentis, constrictam iam horum omnium scientia teneri coniurationem tuam non vides? Quid proxima, quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consilii ceperis, quem nostrum ignorare arbitraris? O tempora, o mores! Senatus haec intellegit. Consul videt; hic tamen vivit.",
+    "materialLabel": "Cicero, In Catilinam 1,1–2 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Sallusts Echo in Catilinas Rede (Sallust, Cat. 20,7–9) · Original",
+      "language": "la",
+      "text": "\"Nam postquam res publica in paucorum potentium ius atque dicionem concessit, semper illis reges, tetrarchae vectigales esse, populi, nationes stipendia pendere; ceteri omnes, strenui, boni, nobiles atque ignobiles, vulgus fuimus, sine gratia, sine auctoritate, iis obnoxii, quibus, si res publica valeret, formidini essemus. Itaque omnis gratia, potentia, honos, divitiae apud illos sunt aut ubi illi volunt; nobis reliquere pericula, repulsas, iudicia, egestatem. Quae quousque tandem patiemini, o fortissumi viri?\""
+    },
+    "sourceIds": [
+      "cat1",
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Perspektiven auf dieselbe Verschwörung",
+      "caption": "Wie Rede in der Situation und historische Rückschau denselben Ruf unterschiedlich einsetzen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Cicero vor Ort (63 v. Chr.)",
+          "badge": "In Catilinam 1",
+          "detail": "Konsul Cicero greift Catilina direkt in der 2. Person an (abutere), um den Senat wachzurütteln."
+        },
+        {
+          "id": "part-2",
+          "label": "Sallust im Rückblick",
+          "badge": "Cat. 20",
+          "detail": "Sallust legt Catilina den Ruf quousque tandem selbst in den Mund und zeigt dessen soziale Propaganda."
+        },
+        {
+          "id": "part-3",
+          "label": "Gattung & Objektivität",
+          "badge": "Rede vs. Historie",
+          "detail": "Politische Rede will sofort wirken; Geschichtsschreibung sucht tieferliegende Ursachen, bleibt aber Deutung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Funktion hat die sechsfache Anapher nihil(ne) … nihil … am Beginn von Ciceros erster Catilinaria?",
+      "answer": "Sie führt Catilina eindringlich vor Augen, dass alle Gegenmaßnahmen ihm seine Isolation beweisen.",
+      "wrong": [
+        "Sie beruhigt den Senat damit, dass in Rom angeblich nichts geschehen sei.",
+        "Sie zählt alle Provinzen auf, die Catilina angeblich bereits erobert hat."
+      ],
+      "explanation": "Die Anapher hämmert sechs konkrete Warnzeichen auf Catilina ein und steigert die Spannung zur Frage moverunt.",
+      "hint": "Zähle die Dinge auf, die nach nihilne bzw. nihil genannt werden (Palatin, Nachtwachen, Volk, Senat)."
+    },
+    "takeaway": "Dasselbe Ereignis klingt bei Cicero und Sallust verschieden: Der Konsul mobilisiert im Moment der Gefahr, der Historiker analysiert soziale Spannungen – mit wörtlichem Anklang.",
+    "practice": [
+      {
+        "prompt": "Welcher berühmte Ausruf steht in Cicero, Cat. 1,2 zwischen der Aufdeckung des Plans und der Feststellung hic tamen vivit?",
+        "answers": [
+          "O tempora, o mores",
+          "O tempora o mores"
+        ],
+        "hint": "Vier Wörter über Zeiten und Sitten.",
+        "feedback": "O tempora, o mores! klagt die Empörung über die Untätigkeit des Staates."
+      },
+      {
+        "prompt": "Welchen lateinischen Ausdruck verwendet Sallusts Catilina (Cat. 20,7) für die kleine herrschende Clique?",
+        "answers": [
+          "paucorum potentium",
+          "pauci potentes"
+        ],
+        "hint": "Suche nach in … ius atque dicionem.",
+        "feedback": "pauci potentes (wenige Mächtige) ist ein Schlüsselbegriff der Kritik an der Oligarchie."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cicero, Cat. 1,1 (Quo usque tandem … non vides?) und erkläre, warum Cicero gerade hier mit rhetorischen Fragen beginnt.",
+        "model": "Wie lange denn noch, Catilina, wirst du unsere Geduld missbrauchen? Wie lange noch wird diese deine Raserei uns zum Narren halten? Bis zu welchem Ziel wird sich deine zügellose Frechheit brüsten? Haben dich weder die nächtliche Schutzwache des Palatins noch die Wachen der Stadt, weder die Furcht des Volkes noch das Zusammenströmen aller Rechtschaffenen, weder dieser bestens gesicherte Ort der Senatssitzung noch die Mienen und Blicke dieser Männer hier beeindruckt? Merkst du nicht, dass deine Pläne offenliegen, siehst du nicht, dass deine Verschwörung durch das Wissen all dieser hier bereits fest umklammert gehalten wird? Die rhetorischen Fragen lassen Catilina keine Ausflucht: Sie stellen vor dem gesamten Senat seine Entlarvung als unbestreitbare Tatsache hin.",
+        "criteria": [
+          "abutere als 2. Person Singular Futur (mit Ablativ patientia nostra) korrekt übersetzt.",
+          "Sechsfache anaphorische Reihe mit nihil genau wiedergegeben.",
+          "Funktion der rhetorischen Fragen für die Situation im Senat erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Catilinas Selbstdarstellung bei Sallust (Cat. 20,7–9) mit Ciceros Anklage (Cat. 1,1–2): Warum kann keine Seite allein als objektiver Tatsachenbericht gelten, und was gewinnt man durch den Abgleich beider Texte?",
+        "model": "Cicero argumentiert aus der Verteidigerrolle des Konsuls und dämonisiert Catilinas furor ohne soziale Ursachen zu nennen. Sallust dagegen erfindet eine geschliffene Rede Catilinas (fiktive direkte Rede der antiken Historiographie), in der er berechtigte Kritik an der Machtkonzentration bei wenigen Senatoren mit einem Umsturzaufruf mischt. Erst der Abgleich zeigt die Doppelstruktur: ein gefährlicher Putschversuch und zugleich eine tief gespaltene Gesellschaft.",
+        "criteria": [
+          "Rolle und Interesse Ciceros als Redner benannt.",
+          "Quellenwert und Gestaltungsfreiheit einer Historiker-Rede bei Sallust erkannt.",
+          "Gewinn des Quellenvergleichs für die historische Bewertung begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Redestrategie zu.",
+          "before": "Quo usque tandem abutere, Catilina",
+          "after": "",
+          "options": [
+            "direkte Konfrontation durch Fragen",
+            "ruhige Begrüßung eines Gastes",
+            "Sachbericht ohne Emotion"
+          ],
+          "answer": "direkte Konfrontation durch Fragen",
+          "explanation": "Cicero setzt den Gegner vor versammeltem Senat unter Druck."
+        },
+        {
+          "label": "Erkenne das literarische Echo.",
+          "before": "Quae quousque tandem patiemini",
+          "after": "bei Sallust",
+          "options": [
+            "Sallust kehrt Ciceros berühmten Ruf in Catilinas Rede um",
+            "Catilina zitiert ein Gesetz aus Athen",
+            "Sallust wörtlich aus einem Brief des Antonius kopiert"
+          ],
+          "answer": "Sallust kehrt Ciceros berühmten Ruf in Catilinas Rede um",
+          "explanation": "Das Echo zeigt Catilinas propagandistische Umkehrung der Rollen."
+        },
+        {
+          "label": "Bewerte den Quellenwert.",
+          "before": "Rede vs. Geschichtswerk",
+          "after": "",
+          "options": [
+            "Gattung und Absicht prägen das Urteil",
+            "nur Gedichte sind historisch objektiv",
+            "eine Prozessrede kennt keine eigenen Interessen"
+          ],
+          "answer": "Gattung und Absicht prägen das Urteil",
+          "explanation": "Redner wie Historiker deuten Fakten aus ihrer Perspektive."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-cicero-phil-krise",
+    "stage": "politik",
+    "title": "Nach den Iden des März",
+    "skill": "Die politische Lage Italiens 44–43 v. Chr. und Ciceros Weg in den Konflikt mit Antonius nachzeichnen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-04",
+      "L11-13"
+    ],
+    "paragraphs": [
+      "Am 15. März 44 v. Chr. (den Iden des März) ermorden Verschwörer um Brutus und Cassius den Diktator Caesar. Zwei Tage später ruft Konsul Marcus Antonius den Senat in den Tempel der Tellus. Dort setzt sich der altgediente Konsular Cicero für Versöhnung nach dem Vorbild Athens ein (oblivio sempiterna, Amnestie), und Antonius schafft zunächst das Amt des Diktators ab.",
+      "Doch bis Juni kippt die Lage: Antonius regiert am Senat vorbei mithilfe angeblicher Papiere Caesars und verliert im Herbst den Rückhalt in Italien. Während Octavian (der junge Erbe Caesars) in Kampanien Veteranen anwirbt, zieht Antonius nach Norditalien (Mutina), um Decimus Brutus die Provinz Gallia Cisalpina zu entreißen.",
+      "Die 1. Philippica vom 2. September 44 v. Chr. eröffnet Ciceros letzte große Redenserie (14 Reden bis April 43 v. Chr., benannt nach Demosthenes’ Reden gegen Philipp von Makedonien). Noch redet Cicero maßvoll und mahnt Antonius an den verheißungsvollen Anfang im Tellustempel."
+    ],
+    "material": "Antequam de republica, patres conscripti, dicam ea, quae dicenda hoc tempore arbitror, exponam vobis breviter consilium et profectionis et reversionis meae. Ego cum sperarem aliquando ad vestrum consilium auctoritatemque rem publicam esse revocatam, manendum mihi statuebam, quasi in vigilia quadam consulari ac senatoria. Nec vero usquam discedebam nec a re publica deiciebam oculos ex eo die, quo in aedem Telluris convocati sumus. In quo templo, quantum in me fuit, ieci fundamenta pacis Atheniensiumque renovavi vetus exemplum; Graecum etiam verbum usurpavi, quo tum in sedandis discordiis usa erat civitas illa, atque omnem memoriam discordiarum oblivione sempiterna delendam censui.\n\nPraeclara tum oratio M. Antoni, egregia etiam voluntas; pax denique per eum et per liberos eius cum praestantissimis civibus confirmata est.",
+    "materialLabel": "Cicero, Philippica 1,1–2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phil1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Schauplätze der Krise in Italien (44–43 v. Chr.)",
+      "caption": "Von Rom über Leucopetra zurück in die Zuspitzung zwischen Brundisium und Norditalien.",
+      "geography": {
+        "shape": "italia",
+        "water": "Mare Tyrrhenum · Mare Hadriaticum",
+        "region": "Italia 44–43 v. Chr."
+      },
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Rom · Tellustempel",
+          "badge": "Roma (März 44)",
+          "detail": "Am 17. März 44 v. Chr. legt Cicero den Grundstein für Amnestie und Frieden nach Caesars Tod."
+        },
+        {
+          "id": "part-2",
+          "label": "Leucopetra · Umkehr",
+          "badge": "Leucopetra (44)",
+          "detail": "Nach einer Station in Syrakus kehrt Cicero am Kap Leucopetra um, weil er dort von einer gemäßigteren Lage und der Senatssitzung am 1. September hört."
+        },
+        {
+          "id": "part-3",
+          "label": "Brundisium & Mutina",
+          "badge": "Nord & Süd (44–43)",
+          "detail": "Antonius verliert Legionen bei Brundisium und belagert Decimus Brutus im Norden (Mutina)."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Vorbild erneuert Cicero in der Senatssitzung im Tempel der Tellus (Phil. 1,1)?",
+      "answer": "Das Beispiel Athens, alle inneren Zwiste durch Amnestie dem Vergessen zu übergeben.",
+      "wrong": [
+        "Das Beispiel Karthagos, alle politischen Gegner aus der Stadt zu vertreiben.",
+        "Die Diktatur Sullas, um sofort neue Proskriptionen auszurufen."
+      ],
+      "explanation": "Atheniensiumque renovavi vetus exemplum … omnem memoriam discordiarum oblivione sempiterna delendam censui.",
+      "hint": "Welche griechische Stadt erwähnt Cicero neben Graecum verbum?"
+    },
+    "takeaway": "Nach Caesars Tod versucht Cicero zunächst Versöhnung (Amnestie); erst als Antonius den Senat übergeht, eröffnet die 1. Philippica den Kampf für die res publica.",
+    "practice": [
+      {
+        "prompt": "In welchem Tempel trat der Senat nach Caesars Ermordung zusammen? Nenne den lateinischen Namen (im Akkusativ nach in).",
+        "answers": [
+          "aedem Telluris",
+          "Telluris",
+          "Tempel der Tellus"
+        ],
+        "hint": "Suche nach ex eo die, quo in … convocati sumus.",
+        "feedback": "Im Tempel der Erdgöttin Tellus schlug Cicero am 17. März 44 v. Chr. die Amnestie vor."
+      },
+      {
+        "prompt": "Mit welchem Bild beschreibt Cicero in Phil. 1,1 seine Pflicht, in Rom auf seinem Posten zu bleiben (quasi in …)?",
+        "answers": [
+          "vigilia",
+          "Wache",
+          "einer Wache"
+        ],
+        "hint": "Es verbindet die beiden Adjektive consulari ac senatoria.",
+        "feedback": "vigilia (Wachposten) betont Ciceros Selbstverständnis als Hüter des Senats."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Phil. 1,1 (Antequam … censui) und erkläre, warum Cicero noch im Rückblick auf diesen Tag stolz verweist.",
+        "model": "Bevor ich, versammelte Väter, über die Lage des Staates das sage, was ich zu diesem Zeitpunkt für nötig halte, will ich euch kurz den Grund meiner Abreise und meiner Rückkehr darlegen. Weil ich hoffte, der Staat sei endlich zu eurer Beratung und Autorität zurückgerufen worden, beschloss ich dazubleiben, gewissermaßen auf einem konsularischen und senatorischen Wachposten. Und wirklich ging ich nirgendwo fort und wandte die Augen nicht vom Staat ab seit jenem Tag, an dem wir in den Tempel der Tellus zusammengerufen wurden. In diesem Tempel habe ich, soviel an mir lag, die Grundlagen des Friedens gelegt und das alte Beispiel der Athener erneuert; ich habe sogar ein griechisches Wort gebraucht, das jener Staat damals zur Beilegung von Zwistigkeiten verwendet hatte, und beantragt, jede Erinnerung an die Zerwürfnisse durch ewiges Vergessen zu tilgen. Cicero zeigt damit, dass nicht er den Konflikt gesucht hat, sondern er von Anfang an eine friedliche Rückkehr zur Senatsordnung anstrebte.",
+        "criteria": [
+          "Gerundiv dicenda und delendam korrekt wiedergegeben.",
+          "Sinn des griechischen Vorbilds (Amnestie / oblivio sempiterna) getroffen.",
+          "Politische Absicht des Rückblicks in zwei Sätzen benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Warum benannte Cicero seine Reden gegen Marcus Antonius nach dem griechischen Redner Demosthenes (Philippicae)? Prüfe Chancen und Grenzen dieses historischen Vergleichs.",
+        "model": "Demosthenes hatte im 4. Jahrhundert v. Chr. Athen vergeblich vor dem Machtstreben König Philipps II. von Makedonien gewarnt und die Verteidigung der Freiheit beschworen. Indem Cicero diese Rolle übernimmt, stilisiert er Antonius zum Tyrannen von außen und sich selbst zum letzten Verteidiger der republikanischen Freiheit. Die Grenze des Vergleichs liegt in der realen Machtlage: Sowohl Demosthenes als auch Cicero besaßen brillante Worte, unterlagen aber am Ende überlegenen Armeen.",
+        "criteria": [
+          "Bezug zu Demosthenes und Philipp II. erklärt.",
+          "Wirkungsabsicht der Stilisierung gegen Antonius dargelegt.",
+          "Grenzen politischer Redekunst gegenüber militärischer Macht benannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das politische Konzept zu.",
+          "before": "oblivio sempiterna",
+          "after": "nach dem 15. März 44 v. Chr.",
+          "options": [
+            "Amnestie zur Beruhigung der Bürgerkriegsparteien",
+            "Bestrafung aller Bürger durch Enteignung",
+            "Ausrufung eines neuen Diktators"
+          ],
+          "answer": "Amnestie zur Beruhigung der Bürgerkriegsparteien",
+          "explanation": "Die Amnestie (gr. amnestia) sollte den Bürgerkrieg vermeiden."
+        },
+        {
+          "label": "Deute Ciceros Rollenbild.",
+          "before": "in vigilia consulari ac senatoria",
+          "after": "",
+          "options": [
+            "Wachsamkeit und Pflichtgefühl für den Senat",
+            "Rückzug in ein Landhaus fern von Rom",
+            "Kommando über die Veteranen in Kampanien"
+          ],
+          "answer": "Wachsamkeit und Pflichtgefühl für den Senat",
+          "explanation": "Cicero versteht sich als Wachposten der Verfassung."
+        },
+        {
+          "label": "Beurteile die Tonlage der 1. Philippica.",
+          "before": "Praeclara tum oratio M. Antoni",
+          "after": "",
+          "options": [
+            "anerkennender Rückblick als Kontrast zum späteren Bruch",
+            "offene Kriegserklärung bereits für März 44",
+            "Verurteilung von Brutus und Cassius"
+          ],
+          "answer": "anerkennender Rückblick als Kontrast zum späteren Bruch",
+          "explanation": "Gerade weil Antonius gut begann, wirkt sein späterer Kursbruch umso schärfer."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-cicero-phil-tyrann",
+    "stage": "politik",
+    "title": "Ich fürchte deine Schwerter nicht",
+    "skill": "Die 2. Philippica als scharfe Invektive analysieren und verständnisgeleitet vortragen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03",
+      "L11-06",
+      "L11-08",
+      "L11-13"
+    ],
+    "paragraphs": [
+      "Auf Ciceros gemäßigte erste Rede reagierte Antonius am 19. September 44 v. Chr. mit wütenden Angriffen. Cicero antwortete schriftlich mit der 2. Philippica – einer vernichtenden politischen Streitschrift (Invektive), die niemals im Senat vorgetragen, aber als Flugschrift breit verbreitet wurde und Antonius moralisch wie politisch entlarven sollte.",
+      "Im großen Schlussappell (Phil. 2,118–119) stellt der über sechzigjährige Cicero seinen eigenen Lebensweg gegen den jüngeren Machthaber. Mit Chiasmus und Antithese prägt er einen seiner berühmtesten Sätze: Defendi rem publicam adulescens, non deseram senex; contempsi Catilinae gladios, non pertimescam tuos. Er bietet sein eigenes Leben an, wenn durch seinen Tod die Freiheit (libertas) der Bürgerschaft gerettet wird.",
+      "Dieser Text eignet sich besonders für den verständnisgeleiteten Vortrag: Setze vor Imperativen (Resipisce!) und nach dem Doppelpunkt deutliche Atempausen, hebe die Gegensatzpaare adulescens/senex und Catilinae/tuos stimmlich ab und lies den abschließenden Wunsch ruhig und entschlossen."
+    ],
+    "material": "Resipisce, quaeso, aliquando; quibus ortus sis, non quibuscum vivas, considera; mecum, ut voles, redi cum re publica in gratiam. Sed de te tu videris, ego de me ipse profitebor. Defendi rem publicam adulescens, non deseram senex; contempsi Catilinae gladios, non pertimescam tuos. Quin etiam corpus libenter optulerim, si repraesentari morte mea libertas civitatis potest, ut aliquando dolor populi Romani pariat, quod iam diu parturit. Etenim, si abhinc annos prope viginti hoc ipso in templo negavi posse mortem immaturam esse consulari, quanto verius non negabo seni! Mihi vero, patres conscripti, iam etiam optanda mors est perfuncto rebus iis, quas adeptus sum quasque gessi. Duo modo haec opto, unum ut moriens populum Romanum liberum relinquam (hoc mihi maius ad dis immortalibus dari nihil potest), alterum, ut ita cuique eveniat, ut de re publica quisque mereatur.",
+    "materialLabel": "Cicero, Philippica 2,118–119 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phil2",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Aufbau der Schlusssteigerung (Phil. 2,118–119)",
+      "caption": "Vom Appell an Antonius über die Selbstbehauptung bis zum Todesverzicht.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Appell zur Umkehr",
+          "badge": "Resipisce!",
+          "detail": "Cicero fordert Antonius auf, zu den Ahnen und in die Versöhnung mit dem Staat zurückzukehren."
+        },
+        {
+          "id": "part-2",
+          "label": "Persönliches Bekenntnis",
+          "badge": "adulescens · senex",
+          "detail": "Parallelismus und Antithese setzen das ganze politische Leben (63 gegen 44 v. Chr.) als Pfand ein."
+        },
+        {
+          "id": "part-3",
+          "label": "Letzter Wunsch",
+          "badge": "populum liberum",
+          "detail": "Für ein freies römisches Volk ist der eigene Tod willkommen; genau dies kostete Cicero 43 v. Chr. das Leben."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worauf verweist Cicero mit si abhinc annos prope viginti … negavi posse mortem immaturam esse consulari?",
+      "answer": "Auf seine 4. Catilinarische Rede im Jahr 63 v. Chr. während der Krise um Catilina.",
+      "wrong": [
+        "Auf das Ende des Zweiten Punischen Krieges vor zweihundert Jahren.",
+        "Auf seinen Rückzug in die Provinz Sizilien nach der ersten Gerichtsrede."
+      ],
+      "explanation": "Von 44 v. Chr. aus gerechnet sind „fast zwanzig Jahre zuvor“ das Konsulatsjahr 63 v. Chr. und die Abwehr Catilinas.",
+      "hint": "Rechne von 44 v. Chr. rund zwanzig Jahre zurück und erinnere dich an das zuvor genannte Catilinae gladios."
+    },
+    "takeaway": "In der 2. Philippica verdichtet Cicero seinen Kampf zur persönlichen Konfrontation auf Leben und Tod: Freiheit (libertas) zählt mehr als die eigene Sicherheit.",
+    "practice": [
+      {
+        "prompt": "Welcher Imperativ fordert Antonius zu Beginn des Auszugs auf, „endlich zur Vernunft zu kommen“?",
+        "answers": [
+          "Resipisce"
+        ],
+        "hint": "Das allererste Wort des Textes.",
+        "feedback": "Resipisce! (Komm zur Besinnung!) eröffnet eindringlich den Schlussappell."
+      },
+      {
+        "prompt": "Welches Adjektiv drückt am Schluss den obersten Wunsch Ciceros für das römische Volk aus (populum Romanum …)?",
+        "answers": [
+          "liberum",
+          "liber"
+        ],
+        "hint": "Es steht vor relinquam.",
+        "feedback": "populum Romanum liberum: Ein freies Volk ohne Gewaltherrschaft ist sein höchstes Ziel."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Phil. 2,118–119 bis zum Wort seni! und markiere an zwei konkreten Stellen Pausen und Betonungen für den Vortrag.",
+        "model": "Komm endlich, ich bitte dich, zur Besinnung; bedenke, von wem du abstammst, nicht mit wem du zusammenlebst; mit mir magst du es halten, wie du willst, mit dem Staat versöhne dich! Doch um dich magst du dich selbst kümmern, ich werde für meine Person mein Bekenntnis ablegen: Verteidigt habe ich die Republik als junger Mann, im Stich lassen werde ich sie nicht als Greis; verachtet habe ich die Schwerter Catilinas, fürchten werde ich die deinen nicht. Ja, ich möchte sogar mein Leben gern hingeben, wenn durch meinen Tod die Freiheit der Bürgerschaft augenblicklich hergestellt werden kann, damit endlich der Schmerz des römischen Volkes gebiert, womit er schon lange schwanger geht. Denn wenn ich vor fast zwanzig Jahren genau in diesem Tempel erklärt habe, der Tod könne für einen Konsular nicht zu früh kommen, mit wie viel größerem Recht werde ich es für einen Greis nicht bestreiten! Vortragsmarkierung: Pause nach „Resipisce“ und vor „ego“; scharfe Betonung auf „adulescens / senex“ und „Catilinae / tuos“.",
+        "criteria": [
+          "Parallelismus adulescens/senex und gladios Catilinae/tuos stilgerecht wiedergegeben.",
+          "Potenzialer Konjunktiv optulerim („ich möchte hingeben“) richtig gedeutet.",
+          "Zwei konkrete Vortragshinweise (Pausen/Betonung) am Text begründet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Cicero setzt sich mit der 2. Philippica tödlicher Gefahr aus (43 v. Chr. wird er auf Betreiben des Antonius ermordet). Beurteile aus der Sicht von Zivilcourage heute: Wann ist kompromisslose Konfrontation notwendig, wann verbaut sie politische Einigung?",
+        "model": "Gegen einen gewaltbereiten Machthaber, der rechtsstaatliche Verfahren aushebelt, kann kompromisslose Klarheit (Zivilcourage) nötig sein, um Mitbürger wachzurütteln und Prinzipien nicht preiszugeben. Gleichzeitig schneidet die schroffe Invektive (wie Antonius gegenüber in Phil. 2) jede Brücke zur Deeskalation ab: Wo kein eigener militärischer Schutz besteht, verlagert sich der Konflikt auf die reine Gewaltfrage, in der der Redner unterliegt.",
+        "criteria": [
+          "Ciceros historisches Dilemma (Wirkung vs. Risiko) erkannt.",
+          "Chancen kompromissloser Haltung benannt.",
+          "Grenzen und Risiken für politische Einigung abgewogen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Stilmittel zu.",
+          "before": "Defendi … adulescens, non deseram senex",
+          "after": "",
+          "options": [
+            "Parallelismus und Antithese",
+            "Gleichnis aus der Natur",
+            "Ellipse ohne jedes Verb"
+          ],
+          "answer": "Parallelismus und Antithese",
+          "explanation": "Gleich gebauter Satz mit kontrastierenden Altersstufen und Verben."
+        },
+        {
+          "label": "Deute den historischen Rückbezug.",
+          "before": "Catilinae gladios",
+          "after": "",
+          "options": [
+            "Ciceros Abwehr der Verschwörung 63 v. Chr.",
+            "ein Gefecht im Gallischen Krieg",
+            "der Tod des Pythagoras"
+          ],
+          "answer": "Ciceros Abwehr der Verschwörung 63 v. Chr.",
+          "explanation": "Cicero misst Antonius an seinem Triumph über Catilina."
+        },
+        {
+          "label": "Erkenne das Ziel des Vortrags.",
+          "before": "ut moriens populum Romanum liberum relinquam",
+          "after": "",
+          "options": [
+            "Freiheit über das eigene Leben stellen",
+            "Antonius zum neuen König erheben",
+            "den Senat auf Lebenszeit auflösen"
+          ],
+          "answer": "Freiheit über das eigene Leben stellen",
+          "explanation": "Cicero verknüpft sein Lebensende mit dem Fortbestand der Republik."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-cicero-phil-libertas",
+    "stage": "politik",
+    "title": "Freiheit statt Knechtschaft",
+    "skill": "Die Entscheidungsalternative libertas vs. servitus in Phil. 3 und 4 herausarbeiten und vortragen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03",
+      "L11-04",
+      "L11-05",
+      "L11-08"
+    ],
+    "paragraphs": [
+      "Am 20. Dezember 44 v. Chr. gelingt Cicero sein größter politischer Vorstoß nach Caesars Tod: In der 3. Philippica vor dem Senat und noch am selben Nachmittag in der 4. Philippica vor der Volksversammlung (contio) drängt er darauf, den Kampf gegen Antonius offiziell zu erklären und Decimus Brutus sowie Octavian zu unterstützen.",
+      "Die 3. Philippica (Phil. 3,35–36) spitzt die Lage auf ein Entweder-Oder ohne Ausweg zu: entehrende Knechtschaft (servitus, dedecus) oder römische Freiheit (libertas, decus). Cicero erinnert den Senat an die Würde Roms (principes orbis terrarum) und vergleicht sie mit edlen Gladiatoren, die ehrenvoll fallen wollen, statt schimpflich zu dienen.",
+      "Unmittelbar daran schließt ein Leitsatz: Nihil est detestabilius dedecore, nihil foedius servitute. Ad decus et ad libertatem nati sumus. Achte beim lauten Vorlesen auf die Doppelglieder mit Anapher und Parallelismus sowie auf den Kontrast zwischen den abwertenden Substantiven für Knechtschaft und dem stolzen Bekenntnis zur Freiheit."
+    ],
+    "material": "Quodsi iam, quod di omen avertant! fatum extremum rei publicae venit, quod gladiatores nobiles faciunt, ut honeste decumbant, faciamus nos principes orbis terrarum gentiumque omnium, ut cum dignitate potius cadamus quam cum ignominia serviamus. Nihil est detestabilius dedecore, nihil foedius servitute. Ad decus et ad libertatem nati sumus; aut haec teneamus aut cum dignitate moriamur. Nimium diu teximus, quid sentiremus; nunc iam apertum est; omnes patefaciunt, in utramque partem quid sentiant, quid velint.\n\nFrequentia vestrum incredibilis, Quirites, contioque tanta, quantam meminisse non videor, et alacritatem mihi summam defendendae rei publicae adfert et spem recuperandae. Quamquam animus mihi quidem numquam defuit, tempora defuerunt, quae simul ac primum aliquid lucis ostendere visa sunt, princeps vestrae libertatis defendendae fui.",
+    "materialLabel": "Cicero, Philippica 3,35–36 und 4,1 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phil3",
+      "phil4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Entweder-Oder zum Aufruf ans Volk",
+      "caption": "Wie Cicero am 20. Dezember 44 v. Chr. zuerst den Senat und dann die Volksversammlung überzeugt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Würde vor Schande",
+          "badge": "dignitas · decus",
+          "detail": "Senatoren als Führer der Welt sollen eher ehrenvoll fallen als schimpfliche Knechtschaft erdulden."
+        },
+        {
+          "id": "part-2",
+          "label": "Scharfe Alternative",
+          "badge": "aut … aut",
+          "detail": "Entweder Freiheit bewahren oder mit Würde sterben: libertas als Geburtsrecht Roms."
+        },
+        {
+          "id": "part-3",
+          "label": "Gang vor das Volk",
+          "badge": "Quirites (Phil. 4)",
+          "detail": "Vor der riesigen Volksversammlung sieht Cicero das erste Licht der Rettung (aliquid lucis)."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was unterscheidet das Publikum der 4. Philippica (Quirites, contio) von dem der 3. Philippica?",
+      "answer": "Die 3. Philippica richtet sich an den Senat, die 4. an die römische Volksversammlung.",
+      "wrong": [
+        "Die 4. Philippica ist ein Privatbrief an Decimus Brutus im Feldlager.",
+        "Die 3. Philippica wurde vor einem athenischen Gericht gehalten."
+      ],
+      "explanation": "Quirites („Quiriten / Mitbürger“) und contio bezeichnen ausdrücklich die Volksversammlung auf dem Forum.",
+      "hint": "Achte auf die Anrede Quirites und das Wort contio im zweiten Abschnitt."
+    },
+    "takeaway": "Mit dem Gegensatzpaar dignitas/libertas gegen ignominia/servitus macht Cicero am 20. Dezember 44 v. Chr. den Konflikt mit Antonius zur Existenzfrage der Republik.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Substantiv in Phil. 3,36 bildet den schärfsten Gegensatz zu servitus (Knechtschaft)?",
+        "answers": [
+          "libertas",
+          "libertatem",
+          "die libertas"
+        ],
+        "hint": "Es steht nach ad decus et ad …",
+        "feedback": "libertas (Freiheit) und decus (Ehre/Anstand) stehen direkt gegen servitus und dedecus."
+      },
+      {
+        "prompt": "Welches Wort im Auszug aus Phil. 4,1 bezeichnet das erste Hoffnungszeichen (aliquid … ostendere)?",
+        "answers": [
+          "lucis",
+          "lux",
+          "Licht"
+        ],
+        "hint": "Es ist der Genitiv von lux („Licht“).",
+        "feedback": "aliquid lucis (ein Schimmer von Licht) markiert den politischen Umschwung nach der Senatssitzung."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Phil. 3,36 (Nihil est … quid velint) und benenne zwei rhetorische Mittel sowie ein Kriterium für den sinngestaltenden Vortrag.",
+        "model": "Nichts ist abscheulicher als Schande, nichts schimpflicher als Knechtschaft. Zu Ehre und Freiheit sind wir geboren; entweder lasst uns daran festhalten oder mit Würde sterben! Allzu lange haben wir verborgen, was wir dachten; nun ist es schon offenkundig; alle legen nach beiden Seiten offen, was sie denken und was sie wollen. Rhetorische Mittel: Anapher + Parallelismus (Nihil est … nihil; Ad decus et ad libertatem; aut … aut). Vortragskriterium: Die beiden mit nihil eingeleiteten Satzglieder werden mit klarer Pause vor den Komparativen (detestabilius / foedius) und voller Stimme auf teneamus vs. moriamur gesprochen.",
+        "criteria": [
+          "Steigerungsformen mit Ablativus comparationis (dedecore, servitute) richtig übersetzt.",
+          "Anapher, Parallelismus oder Antithese exakt belegt.",
+          "Mindestens ein Vortragskriterium auf die Satzstruktur bezogen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Warum ist das Wort libertas für einen römischen Senator (Phil. 3) nicht gleichbedeutend mit heutiger allgemeiner Freiheit und Gleichheit? Prüfe Möglichkeiten und Grenzen dieses Wertbegriffs.",
+        "model": "In Rom meint libertas in erster Linie die Freiheit der Bürgerschaft (und besonders des Senats) von der Königsherrschaft oder Willkür eines Einzelnen (dominatio). Sie setzt aber weder das Ende der Sklaverei voraus noch politische Gleichheit zwischen Senatsadel und einfachem Volk. Dennoch bleibt der Gedanke, dass politische Macht an Gesetz, Rechenschaft und gemeinsame Beratung gebunden sein muss, ein Grundpfeiler auch moderner Demokratien.",
+        "criteria": [
+          "Römisches Verständnis von libertas als Freiheit von Alleinherrschaft geklärt.",
+          "Unterschiede zur modernen Demokratie (z. B. Sklaverei, Senatsadel) benannt.",
+          "Weiterwirkende Kernidee begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Wertpaare richtig.",
+          "before": "dedecus · servitus",
+          "after": "als Gegenpol",
+          "options": [
+            "decus · libertas",
+            "avaritia · ambitio",
+            "bellum · fuga"
+          ],
+          "answer": "decus · libertas",
+          "explanation": "Cicero setzt Ehre und Freiheit genau gegen Schande und Knechtschaft."
+        },
+        {
+          "label": "Bestimme den Hortativ.",
+          "before": "aut haec teneamus aut cum dignitate moriamur",
+          "after": "",
+          "options": [
+            "dringende Aufforderung an den Senat",
+            "Bericht über ein vergangenes Gesetz",
+            "Wunsch an die Götter um Reichtum"
+          ],
+          "answer": "dringende Aufforderung an den Senat",
+          "explanation": "Der Konjunktiv Präsens (1. Pers. Plural) appelliert unmittelbar an die Entschlossenheit."
+        },
+        {
+          "label": "Ordne die Rede dem Publikum zu.",
+          "before": "Quirites, contioque tanta",
+          "after": "",
+          "options": [
+            "Volksversammlung in Phil. 4",
+            "Gerichtsprozess um Verres",
+            "Brief an den Bruder Quintus"
+          ],
+          "answer": "Volksversammlung in Phil. 4",
+          "explanation": "Unmittelbar nach dem Senatsbeschluss tritt Cicero vor das Volk."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-cicero-phil-briefe",
+    "stage": "politik",
+    "title": "Rede auf dem Forum, Brief im Verborgenen",
+    "skill": "Ciceros öffentliche Argumentation in den Philippicae mit seinen Privatbriefen vergleichen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-14"
+    ],
+    "paragraphs": [
+      "In den Philippischen Reden zeigt sich Cicero nach außen optimistisch: Senat und Volk seien geeint, der Kampf gegen Antonius auf bestem Weg (Phil. 4,1–2). Doch derselbe Cicero schreibt gleichzeitig Privatbriefe an die Caesarmörder (Ad familiares 10,28 an Trebonius und 12,2 an Cassius), die ein viel nüchterneres, teils besorgtes Bild offenlegen.",
+      "An Trebonius, der Antonius am 15. März 44 v. Chr. beiseitegezogen und damit vor dem Tod bewahrt hatte, scherzt Cicero bitter über die Iden des März als „herrliches Gastmahl“ (pulcherrimas epulas): Hätte man ihn eingeladen, gäbe es keine „Reste“ – gemeint ist Antonius, den er offen als Pest bezeichnet! Im Satz darauf enthüllt er die Schwäche des Senats: Einige Konsulare seien feige (timidos), andere schlecht gesinnt (male sentientes).",
+      "Der direkte Vergleich zeigt den Unterschied zwischen öffentlicher Politik und vertrauter Kommunikation: Auf dem Forum muss der Redner Zuversicht erzeugen (animos erigere), um Mehrheiten zu gewinnen; im Brief an Verbündete rechnet er schonungslos mit Risiken, Personen und verpassten Chancen."
+    ],
+    "material": "Quam vellem ad illas pulcherrimas epulas me Idibus Martiis invitasses! reliquiarum nihil haberemus: at nunc cum iis tantum negotii est, ut vestrum illud divinum in rem publicam beneficium nonnullam habeat querelam.\n\nhabemus fortem senatum, consulares partim timidos, partim male sentientes; magnum damnum factum est in Servio; L. Caesar optime sentit, sed, quod avunculus est, non acerrimas dicit sententias; consules egregii, praeclarus D. Brutus, egregius puer Caesar",
+    "materialLabel": "Cicero, Ad familiares 10,28 (an Trebonius, Febr. 43 v. Chr.) · Original (Auszüge)",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Cicero vor dem Volk (Philippica 4,2) · Original",
+      "language": "la",
+      "text": "Num vero multo sum erectior, quod vos quoque illum hostem esse tanto consensu tantoque clamore adprobavistis. Neque enim, Quirites, fieri potest, ut non aut ii sint impii, qui contra consulem exercitus comparaverunt, aut ille hostis, contra quem iure arma sumpta sunt. Hanc igitur dubitationem, quamquam nulla erat, tamen ne qua posset esse, senatus hodierno die sustulit."
+    },
+    "sourceIds": [
+      "fam10",
+      "phil4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Öffentliche Rede gegen vertraulichen Brief",
+      "caption": "Wie sich Ton, Offenheit und Absicht zwischen Forum (Phil. 4) und Brief (fam. 10,28) verschieben.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Brief an Trebonius",
+          "badge": "fam. 10,28 (vertraulich)",
+          "detail": "Bitterer Witz über die Iden des März, ungeschminkte Kritik an feigen Senatoren und familiären Rücksichten."
+        },
+        {
+          "id": "part-2",
+          "label": "Rede vor dem Volk",
+          "badge": "Phil. 4,2 (öffentlich)",
+          "detail": "Betont Einmütigkeit (tanto consensu), räumt jeden Zweifel aus und stärkt die Entschlossenheit."
+        },
+        {
+          "id": "part-3",
+          "label": "Rolle der Gattung",
+          "badge": "Wirkung vs. Analyse",
+          "detail": "Die Rede mobilisiert, der Brief wägt nüchtern ab – beides zusammen zeigt politische Realität."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was meint Cicero im Brief an Trebonius (fam. 10,28) mit seiner sarkastischen Klage, er habe nicht an den pulcherrimae epulae der Iden des März teilgenommen?",
+      "answer": "Man hätte am 15. März 44 v. Chr. auch Antonius beseitigen sollen, statt ihn zu verschonen.",
+      "wrong": [
+        "Trebonius habe vergessen, ihm ein festliches Abendessen im Senat auszurichten.",
+        "Caesar sei bei einem religiösen Opfermahl versehentlich verletzt worden."
+      ],
+      "explanation": "Mit reliquiarum nihil haberemus spielt Cicero direkt darauf an, dass Antonius überlebte und nun den Staat bedroht.",
+      "hint": "Lies im Brief weiter, wen Cicero für das Weiterleben dieser „Reste“ (reliquiae) verantwortlich macht."
+    },
+    "takeaway": "Während Ciceros Philippicae vor Volk und Senat Zuversicht und Geschlossenheit beschwören, zeigen seine Briefe die echte Besorgnis über Schwächen im eigenen Lager.",
+    "practice": [
+      {
+        "prompt": "Mit welchem Adjektiv bezeichnet Cicero im Brief einen Teil der ehemaligen Konsuln als „furchtsam / feige“ (partim …)?",
+        "answers": [
+          "timidos",
+          "timidi"
+        ],
+        "hint": "Es steht vor partim male sentientes.",
+        "feedback": "consulares partim timidos: Hinter verschlossenen Türen verschweigt Cicero die Furcht im Senat nicht."
+      },
+      {
+        "prompt": "Wie nennt Cicero in Phil. 4,2 öffentlich das Verhalten des Senats, auf das er vor dem Volk baut (tanto …)?",
+        "answers": [
+          "consensu",
+          "consensus"
+        ],
+        "hint": "Suche vor tantoque clamore.",
+        "feedback": "tanto consensu (so große Einmütigkeit): Öffentlich unterstreicht Cicero den geschlossenen Rückhalt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den ersten Teil von fam. 10,28 (Quam vellem … habeat querelam) und erkläre den Kontrast zwischen diesem Briefauszug und Phil. 4,2.",
+        "model": "Wie sehr wünschte ich, du hättest mich an den Iden des März zu jenem herrlichen Gastmahl eingeladen! Wir hätten nichts von Resten übrig: Nun aber haben wir mit ihnen so viel Ärger, dass jene eure göttliche Wohltat für den Staat doch einigen Anlass zur Klage bietet. Kontrast zu Phil. 4,2: Vor dem Volk stellt Cicero das Handeln von Senat und Versammlung als einmütig, rechtmäßig und hoffnungsvoll dar; im Brief an Trebonius bedauert er sarkastisch die Halbherzigkeit der Tat und deckt Risse im Senat auf.",
+        "criteria": [
+          "Irrealis der Vergangenheit (vellem + invitasses / haberemus) korrekt übersetzt.",
+          "Metapher pulcherrimas epulas / reliquiarum politisch aufgelöst.",
+          "Unterschiedliche Zielrichtung von Brief und öffentlicher Rede verglichen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Beurteile die Aussagekraft privater Korrespondenz gegenüber öffentlichen Reden: Warum ist es für Historiker wertvoll, beide Textsorten zu besitzen, und was folgt daraus für das Lesen politischer Statements heute?",
+        "model": "Öffentliche Reden zeigen, welche Argumente eine Führungskraft nach außen für wirksam hält; Briefe hingegen verraten Zweifel, taktisches Kalkül und interne Konflikte. Erst zusammen entsteht ein realistisches Bild. Auch bei heutigen Politikern unterscheiden sich öffentliche Auftritte oder Social-Media-Posts stark von internen Strategiedokumenten – eine kritische Prüfung fragt deshalb immer nach Adressat und Zweck einer Äußerung.",
+        "criteria": [
+          "Erkenntniswert beider Textgattungen benannt.",
+          "Ciceros Beispiel aus 44–43 v. Chr. einbezogen.",
+          "Übertragung auf heutige politische Statements geleistet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Entschlüssle die Briefmetapher.",
+          "before": "pulcherrimae epulae Idibus Martiis",
+          "after": "",
+          "options": [
+            "Verschwörung gegen Caesar am 15. März",
+            "Einweihung eines neuen Tempels",
+            "Triumphzug über Gallien"
+          ],
+          "answer": "Verschwörung gegen Caesar am 15. März",
+          "explanation": "Cicero umschreibt das Attentat bitter-ironisch als Festmahl."
+        },
+        {
+          "label": "Vergleiche die Einschätzung des Senats.",
+          "before": "consulares partim timidos",
+          "after": "",
+          "options": [
+            "ehrliche Skepsis nur im Privatbrief",
+            "öffentliche Lobrede auf die Einigkeit",
+            "Anklage vor dem Volksgericht"
+          ],
+          "answer": "ehrliche Skepsis nur im Privatbrief",
+          "explanation": "Im Brief nennt Cicero Zögerer offen beim Namen."
+        },
+        {
+          "label": "Ordne das Redeziel in Phil. 4 zu.",
+          "before": "tanto consensu adprobavistis",
+          "after": "",
+          "options": [
+            "Zweifel beseitigen und Mehrheit mobilisieren",
+            "den Senat für aufgelöst erklären",
+            "Friedensverhandlungen mit Antonius einleiten"
+          ],
+          "answer": "Zweifel beseitigen und Mehrheit mobilisieren",
+          "explanation": "Vor dem Volk betont Cicero volle Einigkeit gegen Antonius."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-politik-manipulation",
+    "stage": "politik",
+    "title": "Sprache als politische Waffe",
+    "skill": "Möglichkeiten der Meinungsbildung und politischer Manipulation in Antike und digitaler Welt erörtern",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-03",
+      "L11-06",
+      "L11-09"
+    ],
+    "paragraphs": [
+      "Politische Reden informieren nicht nur – sie lenken Gefühle, werten Personen ab und vereinfachen Konflikte. In Phil. 3,4 stellt Cicero seinen politischen Feind Antonius durch grausame Szenen (Blut der in Brundisium hingerichteten Bürger spritzt seiner Frau ins Gesicht!) als bloßes Ungeheuer dar und nennt den erst neunzehnjährigen Octavian im Gegenzug einen fast göttlichen Retter (divina quadam mente).",
+      "Auch Sallust durchschaut diese Mechanismen in Cat. 38,3: Nach der Wiederherstellung des Volkstribunats agitierten Politiker mit hochtrabenden Schlagworten (honestis nominibus) – die einen gaben vor, die Rechte des Volkes (populi iura) zu schützen, die anderen die Autorität des Senats (senatus auctoritas). Unter dem Vorwand des Gemeinwohls (bonum publicum simulantes) kämpfte jeder nur um die eigene Macht.",
+      "Solche Strategien – Personalisierung, Moralisierung, Schüren von Angst und wohlklingende Etiketten – wirken in digitalen Medien durch kurze Clips, Empörungsalgorithmen und Filterblasen noch schneller. Wer politische Äußerungen prüft, trennt Belege von starken Wertwörtern."
+    ],
+    "material": "Quis enim est tam ignarus rerum, tam nihil de re publica cogitans, qui hoc non intellegat, si M. Antonius a Brundisio cum iis copiis, quas se habiturum putabat, Romam, ut minabatur, venire potuisset, nullum genus eum crudelitatis praeteriturum fuisse? quippe qui in hospitis tectis Brundisi fortissimos viros optimosque civis iugulari iusserit; quorum ante pedes eius morientium sanguine os uxoris respersum esse constabat.",
+    "materialLabel": "Cicero, Philippica 3,4 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Sallusts Analyse politischer Schlagworte (Cat. 38,3–4) · Original",
+      "language": "la",
+      "text": "Namque, uti paucis verum absolvam, post illa tempora quicumque rem publicam agitavere honestis nominibus, alii sicuti populi iura defenderent, pars quo senatus auctoritas maxuma foret, bonum publicum simulantes pro sua quisque potentia certabant. Neque illis modestia neque modus contentionis erat: utrique victoriam crudeliter exercebant."
+    },
+    "sourceIds": [
+      "phil3",
+      "sall",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Von der rhetorischen Lenkung zur Prüfung",
+      "caption": "Wie sprachliche Zuspitzung Gefühle steuert und wie du sie enttarnst.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Moralisches Etikett",
+          "badge": "bonum publicum",
+          "detail": "Eigeninteressen tarnen sich hinter „Volksrecht“ oder „Gemeinwohl“ (honestis nominibus)."
+        },
+        {
+          "id": "part-2",
+          "label": "Zuspitzung & Schock",
+          "badge": "Phil. 3,4 · Affekte",
+          "detail": "Rhetorische Fragen („Wer ist so unwissend…“) und Schockbilder machen Widerspruch sozial schwer."
+        },
+        {
+          "id": "part-3",
+          "label": "Digitale Prüfung",
+          "badge": "Fakt vs. Rahmung",
+          "detail": "Trenne überprüfbare Vorgänge von emotionalen Bildern, Unterstellungen und Schwarz-Weiß-Etiketten."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was entlarvt Sallust in Cat. 38,3 als gemeinsames Ziel beider politischer Lager?",
+      "answer": "Unter edlen Vorwänden (bonum publicum simulantes) kämpfte jeder nur für die eigene Macht.",
+      "wrong": [
+        "Beide Lager verzichteten freiwillig auf jedes Amt, um Frieden zu halten.",
+        "Nur die Volkstribunen benutzten Kampfbegriffe, während der Senat sachlich blieb."
+      ],
+      "explanation": "bonum publicum simulantes pro sua quisque potentia certabant benennt deutlich die Doppelmoral beider Seiten.",
+      "hint": "Lies das Partizip simulantes und das Ziel pro sua quisque potentia."
+    },
+    "takeaway": "Antike Redner und moderne digitale Kampagnen arbeiten mit ähnlichen Mitteln: Schockbilder, rhetorischer Druck und edle Schlagworte für Eigeninteressen.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Partizipialgefüge in Cat. 38,3 bedeutet „während sie das Gemeinwohl vortäuschten“?",
+        "answers": [
+          "bonum publicum simulantes"
+        ],
+        "hint": "Es steht direkt vor pro sua quisque potentia certabant.",
+        "feedback": "bonum publicum simulantes fasst die politische Täuschung durch wohlklingende Parolen zusammen."
+      },
+      {
+        "prompt": "Mit welcher unterstellenden Frage beginnt Cicero in Phil. 3,4 (Quis enim est tam …), um Widerspruch abzublocken?",
+        "answers": [
+          "ignarus rerum",
+          "tam ignarus rerum"
+        ],
+        "hint": "Die zwei Wörter nach tam bedeuten „unkundig der Lage“.",
+        "feedback": "Wer widerspricht, wird vorab als völlig unwissend oder gleichgültig abgestempelt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 38,3–4 (Namque … exercebant) und erkläre an einem Ausdruck aus Phil. 3,4, wie Sprache Hörer unter Druck setzt.",
+        "model": "Denn um mit wenigen Worten die Wahrheit kurz zusammenzufassen: Nach jenen Zeiten kämpften alle, die die Republik aufwühlten, unter ehrenhaften Namen – die einen, als ob sie die Rechte des Volkes verteidigten, ein Teil dafür, dass das Ansehen des Senats am größten sei –, indem sie das Gemeinwohl vortäuschten, jeweils für die eigene Macht. Und jene kannten weder Maß noch Grenze im Streit: Beide Seiten nutzten den Sieg grausam aus. Druckmittel in Phil. 3,4: Mit Quis enim est tam ignarus rerum stellt Cicero jeden Zweifler als naiv bloß, bevor er eine grausame Schockszene ohne gerichtlichen Beweis als feststehend (constabat) präsentiert.",
+        "criteria": [
+          "honestis nominibus und bonum publicum simulantes treffend übersetzt.",
+          "unpersönlich-verallgemeinerndes utrique genau wiedergegeben.",
+          "Manipulationsmechanismus aus Phil. 3,4 belegt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Ciceros Rhetorik in Phil. 3,4 und Sallusts Diagnose in Cat. 38,3 mit heutigen politischen Kurzvideos oder Posts: Welche Gefahr entsteht, wenn Emotion und Etiketten die Sachprüfung verdrängen?",
+        "model": "Wie in der Volksversammlung oder Flugschrift verbreiten sich heute polarisierende Schockbilder und Etiketten („Feind“, „Verrat“, „Gemeinwohl“) schneller als nüchterne Fakten. Algorithmen belohnen Empörung (wie Ciceros drastische Szene), während komplexe Gegenargumente untergehen. Die Gefahr liegt darin, dass politische Kompromisse unmöglich werden (neque modus contentionis) und Bürgerinnen und Bürger Meinungen übernehmen, ohne Belege, Gegenstimmen und Machtinteressen hinter den Schlagworten geprüft zu haben.",
+        "criteria": [
+          "Parallelen zwischen antiker Invektive/Parolen und digitaler Kommunikation gezeigt.",
+          "Konkrete Gefahr für demokratische Meinungsbildung begründet.",
+          "Gegenstrategie (Prüfung von Belegen und Interessen) formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Entlarve die Taktik in Phil. 3,4.",
+          "before": "Quis est tam ignarus rerum …",
+          "after": "",
+          "options": [
+            "Gegner vorab als unwissend abwerten",
+            "alle Seiten gleichberechtigt anhören",
+            "die Zahl der Legionen exakt berechnen"
+          ],
+          "answer": "Gegner vorab als unwissend abwerten",
+          "explanation": "Die Suggestivfrage schließt Widerspruch rhetorisch aus."
+        },
+        {
+          "label": "Deute die Kritik in Cat. 38,3.",
+          "before": "honestis nominibus",
+          "after": "",
+          "options": [
+            "edle Parolen als Tarnung für Machtkampf",
+            "gesetzlich geprüfte Ehrentitel",
+            "Namen berühmter Dichter"
+          ],
+          "answer": "edle Parolen als Tarnung für Machtkampf",
+          "explanation": "Volksrecht und Senatswürde dienen oft nur als Vorwand."
+        },
+        {
+          "label": "Wähle den Schutz gegen Manipulation.",
+          "before": "starke Affektbilder & Schlagworte",
+          "after": "prüfen",
+          "options": [
+            "Belege, Kontext und Absicht trennen",
+            "dem lautesten Redner sofort folgen",
+            "Gegenargumente ausblenden"
+          ],
+          "answer": "Belege, Kontext und Absicht trennen",
+          "explanation": "Quellenkritik schützt vor unbemerkter Steuerung."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-politik-rezeption",
+    "stage": "politik",
+    "title": "Nachwirkung: Caesar, Cicero und die Bühne",
+    "skill": "Das Ende der Republik und seine Verarbeitung bei Shakespeare und in der Historienmalerei des 19. Jahrhunderts vergleichen",
+    "bindings": [
+      "L11-01",
+      "L11-02",
+      "L11-04",
+      "L11-07",
+      "L11-13",
+      "L11-49"
+    ],
+    "paragraphs": [
+      "Weder Catilina noch Cicero beendeten die Bürgerkriege. In Sallusts Schlussszene (Cat. 61,4) fällt Catilina Anfang 62 v. Chr. bei Pistoria und wird weitab von den Seinen unter feindlichen Leichen gefunden – noch lebend, und im Tod den wilden Trotz bewahrend (ferociamque animi in voltu retinens). Fast zwanzig Jahre später, am 7. Dezember 43 v. Chr., wurde auch Cicero auf Betreiben von Antonius in den Proskriptionen des Zweiten Triumvirats ermordet.",
+      "Die Dramatik vom Fall der Republik wirkte über Jahrhunderte weiter. William Shakespeare (1599) stellt in seinem Drama Julius Caesar (Akt 3, Szene 2) ausgerechnet Marcus Antonius als genialen Manipulator auf die Rednerbühne: Mit dem leitmotivisch wiederholten Satz „For Brutus is an honourable man“ zerstört Antonius scheinbar höflich Brutus’ Ruf und dreht die aufgebrachte Menge.",
+      "Im 19. Jahrhundert malte Jean-Léon Gérôme das Historienbild The Death of Caesar (1859–1867): Statt heroischer Sieger zeigt das Bild den einsam am Boden liegenden Diktator, während die Verschwörer mit erhobenen Dolchen durch die leere Halle abziehen – genau wie in den Jahren 44–43 v. Chr., als mit dem Mord kein Frieden einkehrte, sondern ein neuer Bürgerkrieg begann."
+    ],
+    "material": "Catilina vero longe a suis inter hostium cadavera repertus est paululum etiam spirans ferociamque animi, quam habuerat vivus, in voltu retinens. Postremo ex omni copia neque in proelio neque in fuga quisquam civis ingenuus captus est: ita cuncti suae hostiumque vitae iuxta pepercerant. Neque tamen exercitus populi Romani laetam aut incruentam victoriam adeptus erat; nam strenuissumus quisque aut occiderat in proelio aut graviter volneratus discesserat.",
+    "materialLabel": "Sallust, De coniuratione Catilinae 61,4–7 · Original",
+    "materialLanguage": "la",
+    "art": "gerome-caesar",
+    "relatedText": {
+      "label": "William Shakespeare, Julius Caesar, Akt 3, Szene 2 · Antonius’ Leichenrede (Original)",
+      "language": "en",
+      "text": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\nThe evil that men do lives after them,\nThe good is oft interred with their bones;\nSo let it be with Caesar. The noble Brutus\nHath told you Caesar was ambitious;\nIf it were so, it was a grievous fault,\nAnd grievously hath Caesar answer'd it.\nHere, under leave of Brutus and the rest,—\nFor Brutus is an honourable man;\nSo are they all, all honourable men,—\nCome I to speak in Caesar's funeral."
+    },
+    "sourceIds": [
+      "sall",
+      "shakespeare",
+      "gerome",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Vom Ende der Republik zur europäischen Rezeption",
+      "caption": "Wie antike Konflikte in Drama und Malerei neu gedeutet werden.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Antike Krise (63–43 v. Chr.)",
+          "badge": "Sallust · Cicero",
+          "detail": "Bürgerkriege bei Pistoria und Mutina kosten Tausende das Leben; auch Cicero fällt der Gewalt zum Opfer."
+        },
+        {
+          "id": "part-2",
+          "label": "Bühnenrhetorik (1599)",
+          "badge": "Shakespeare",
+          "detail": "Shakespeare zeigt Antonius’ ironische Umkehrung durch das wiederholte Lob „honourable man“."
+        },
+        {
+          "id": "part-3",
+          "label": "Historienbild (1859–1867)",
+          "badge": "Jean-Léon Gérôme",
+          "detail": "Die leere Säulenhalle betont die politische Leere nach dem Attentat statt eines Triumphs."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was betont Sallust im letzten Satz des Auszugs (Cat. 61,7) über den Sieg des römischen Heeres?",
+      "answer": "Es war kein fröhlicher oder unblutiger Sieg, da gerade die Tapfersten gefallen oder verwundet waren.",
+      "wrong": [
+        "Fast alle Anhänger Catilinas ergaben sich kampflos gegen eine Geldzahlung.",
+        "Das römische Heer verlor bei der Schlacht von Pistoria keinen einzigen Mann."
+      ],
+      "explanation": "Neque tamen exercitus … laetam aut incruentam victoriam adeptus erat: Der Bürgerkrieg schlägt allen tiefe Wunden.",
+      "hint": "Übersetze laetam aut incruentam victoriam genau."
+    },
+    "takeaway": "Sallust endet ohne billigen Triumph; Shakespeare und Gérôme greifen das Thema von Macht, Rhetorik und leerer Gewalt nach dem Umsturz kritisch wieder auf.",
+    "practice": [
+      {
+        "prompt": "Welchen Zustand des sterbenden Catilina hebt Sallust in Cat. 61,4 hervor (… animi)?",
+        "answers": [
+          "ferociam",
+          "ferociamque",
+          "Trotz",
+          "Wildheit"
+        ],
+        "hint": "Das Substantiv vor animi in … in voltu retinens.",
+        "feedback": "ferociamque animi: Bis in den Tod bleibt Catilina ungebrochen und furchterregend."
+      },
+      {
+        "prompt": "Welches wiederholte englische Adjektiv nutzt Antonius bei Shakespeare ironisch zur Entwertung des Brutus?",
+        "answers": [
+          "honourable",
+          "honourable man"
+        ],
+        "hint": "Es steht in For Brutus is an … man.",
+        "feedback": "Durch mehrfache Wiederholung kippt „honourable man“ von Lob in beißende Ironie."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 61,4–7 und beschreibe anhand von Gérômes Gemälde, wie sowohl der Text als auch das Bild die Stimmung nach einem Bürgerkrieg oder Attentat einfangen.",
+        "model": "Catilina aber wurde weit entfernt von den Seinen unter den Leichen der Feinde gefunden, noch ein wenig atmend und die Wildheit des Geistes, die er lebend besessen hatte, im Gesicht bewahrend. Schließlich wurde aus dem ganzen Aufgebot weder im Kampf noch auf der Flucht irgendein freigeborener Bürger gefangen genommen: So sehr hatten alle ihr eigenes wie das Leben der Feinde gleich gering geschätzt. Doch hatte auch das Heer des römischen Volkes keinen fröhlichen oder unblutigen Sieg errungen; denn gerade die Tapfersten waren im Kampf gefallen oder schwer verwundet davongegangen. Bild und Text verzichten auf Triumphpose: Sallust blickt auf die gefallenen Mitbürger, Gérôme rückt die verlassene Halle und die Leere nach der Bluttat ins Zentrum.",
+        "criteria": [
+          "Partizipien spirans und retinens exakt auf Catilina bezogen.",
+          "Verlustbewusstsein in Cat. 61,7 genau wiedergegeben.",
+          "Parallele zur Stimmung von Gérômes Gemälde benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche das Bild des Marcus Antonius in Ciceros Philippicae mit dem Antonius bei Shakespeare: Wie erklärt sich der Unterschied, und welche Art von politischer Überzeugungskraft zeigt Shakespeare?",
+        "model": "Bei Cicero erscheint Antonius vor allem als brutaler, hemmungsloser Machtmensch ohne Respekt vor der Redekunst. Shakespeare dagegen macht Antonius zum Meister psychologischer Manipulation: Er greift Brutus zunächst nicht frontal an, sondern täuscht Loyalität vor („I come to bury Caesar, not to praise him“), weckt Zweifel durch konkrete Gegenbeispiele und wendet die Menge mit scheinbarem Lob gegen die Verschwörer. Entwerfe dazu als kreative Rezeption in drei Sätzen eine moderne Schlagzeile oder kurze Radiomeldung zu dieser Rede.",
+        "criteria": [
+          "Unterschied zwischen Ciceros Anklagebild und Shakespeares Redner-Figur erfasst.",
+          "Shakespeares ironische Strategie am Text belegt.",
+          "Kurzes kreatives Rezeptionsbeispiel entworfen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute Sallusts Schlussszene.",
+          "before": "neque laetam aut incruentam victoriam",
+          "after": "",
+          "options": [
+            "Trauer über den hohen Blutzoll im Bürgerkrieg",
+            "unbeschwerter Jubel des Heeres",
+            "völlige Versöhnung aller Parteien"
+          ],
+          "answer": "Trauer über den hohen Blutzoll im Bürgerkrieg",
+          "explanation": "Im Bürgerkrieg fallen Bürger gegen Bürger."
+        },
+        {
+          "label": "Analysiere Shakespeares Trick.",
+          "before": "For Brutus is an honourable man",
+          "after": "",
+          "options": [
+            "scheinbares Lob wird durch Kontrast zur Ironie",
+            "echte Verteidigung des Brutus vor Gericht",
+            "Rücktritt des Antonius vom Konsulat"
+          ],
+          "answer": "scheinbares Lob wird durch Kontrast zur Ironie",
+          "explanation": "Wiederholung gegen Fakten macht das Lob unglaubwürdig."
+        },
+        {
+          "label": "Verstehe Gérômes Bildaufbau.",
+          "before": "leere Senatsbänke hinter den Verschwörern",
+          "after": "",
+          "options": [
+            "Mord erzeugt Chaos und Leere statt Ordnung",
+            "der gesamte Senat feiert ein Fest",
+            "Caesar hält noch lebend eine Rede"
+          ],
+          "answer": "Mord erzeugt Chaos und Leere statt Ordnung",
+          "explanation": "Die verlassene Halle deutet den drohenden neuen Bürgerkrieg an."
+        }
+      ]
+    }
+  }
+]

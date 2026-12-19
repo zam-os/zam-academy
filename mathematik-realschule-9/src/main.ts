@@ -237,7 +237,7 @@ class MatheApp {
               <label class="track-select">
                 <span>Mein Zweig</span>
                 <select id="track-filter">
-                  <option value="alle" ${filter === "alle" ? "selected" : ""}>alle Lektionen</option>
+                  <option value="alle" ${filter === "alle" ? "selected" : ""}>beide Zweige</option>
                   <option value="I" ${filter === "I" ? "selected" : ""}>${TRACK_LONG_LABELS.I}</option>
                   <option value="II_III" ${filter === "II_III" ? "selected" : ""}>${TRACK_LONG_LABELS.II_III}</option>
                 </select>
@@ -293,6 +293,34 @@ class MatheApp {
     const stats = stageStats(this.progress, stage, filter);
     const progressLabel =
       stats.total === 0 ? "nicht in deinem Zweig" : `${stats.completed} / ${stats.total}`;
+    const renderRow = (lesson: Lesson): string => {
+      const complete = isLessonComplete(this.progress, lesson);
+      const transfer = isTransferDone(this.progress, lesson);
+      const isRelevant = relevant.has(lesson.id);
+      const quiz = isQuizDone(this.progress, lesson.id);
+      const goals = goalsReached(this.progress, lesson.id).length;
+      const solved1 = solvedCount(this.progress, lesson.id, 1);
+      return `
+      <li class="lesson-row ${complete ? "is-complete" : ""} ${isRelevant ? "" : "is-optional"} ${lesson.id === this.progress.activeLessonId ? "is-active" : ""}">
+        <button type="button" class="lesson-link" data-open-lesson="${lesson.id}">
+          <span class="lesson-state" aria-hidden="true">${complete ? "✅" : "○"}</span>
+          <span class="lesson-text">
+            <strong>${esc(lesson.title)}</strong>
+            <small>${esc(lesson.subtitle)}</small>
+          </span>
+          <span class="lesson-meta">
+            ${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")}
+            ${!isRelevant && !lesson.enrichment ? `<span class="chip chip-optional">Zusatz</span>` : ""}
+            <span class="chip ${quiz ? "is-done" : ""}" title="Schnellcheck">❓</span>
+            <span class="chip ${goals === lesson.lab.goals.length ? "is-done" : ""}" title="Laboraufträge">🔬 ${goals}/${lesson.lab.goals.length}</span>
+            <span class="chip ${solved1 >= lesson.requiredCorrect ? "is-done" : ""}" title="Aufgaben Level 1">🧮 ${Math.min(solved1, lesson.requiredCorrect)}/${lesson.requiredCorrect}</span>
+            ${transfer ? `<span class="chip is-done" title="Transfer gemeistert">🦅</span>` : ""}
+          </span>
+        </button>
+      </li>`;
+    };
+    const core = stage.lessons.filter((lesson) => !lesson.enrichment);
+    const enrichment = stage.lessons.filter((lesson) => lesson.enrichment);
     return `
       <section class="stage-card" style="--accent:${stage.accent}">
         <header class="stage-head">
@@ -306,36 +334,12 @@ class MatheApp {
             <div class="bar"><div style="width:${stats.percent}%"></div></div>
           </div>
         </header>
-        <ol class="lesson-list">
-          ${stage.lessons
-            .map((lesson) => {
-              const complete = isLessonComplete(this.progress, lesson);
-              const transfer = isTransferDone(this.progress, lesson);
-              const isRelevant = relevant.has(lesson.id);
-              const quiz = isQuizDone(this.progress, lesson.id);
-              const goals = goalsReached(this.progress, lesson.id).length;
-              const solved1 = solvedCount(this.progress, lesson.id, 1);
-              return `
-              <li class="lesson-row ${complete ? "is-complete" : ""} ${isRelevant ? "" : "is-optional"} ${lesson.id === this.progress.activeLessonId ? "is-active" : ""}">
-                <button type="button" class="lesson-link" data-open-lesson="${lesson.id}">
-                  <span class="lesson-state" aria-hidden="true">${complete ? "✅" : "○"}</span>
-                  <span class="lesson-text">
-                    <strong>${esc(lesson.title)}</strong>
-                    <small>${esc(lesson.subtitle)}</small>
-                  </span>
-                  <span class="lesson-meta">
-                    ${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")}
-                    ${!isRelevant && filter !== "alle" ? `<span class="chip chip-optional">Zusatz</span>` : ""}
-                    <span class="chip ${quiz ? "is-done" : ""}" title="Schnellcheck">❓</span>
-                    <span class="chip ${goals === lesson.lab.goals.length ? "is-done" : ""}" title="Laboraufträge">🔬 ${goals}/${lesson.lab.goals.length}</span>
-                    <span class="chip ${solved1 >= lesson.requiredCorrect ? "is-done" : ""}" title="Aufgaben Level 1">🧮 ${Math.min(solved1, lesson.requiredCorrect)}/${lesson.requiredCorrect}</span>
-                    ${transfer ? `<span class="chip is-done" title="Transfer gemeistert">🦅</span>` : ""}
-                  </span>
-                </button>
-              </li>`;
-            })
-            .join("")}
-        </ol>
+        <ol class="lesson-list">${core.map(renderRow).join("")}</ol>
+        ${enrichment.length ? `
+          <details class="stage-enrichment">
+            <summary>Zusatzlektionen (${enrichment.length})</summary>
+            <ol class="lesson-list">${enrichment.map(renderRow).join("")}</ol>
+          </details>` : ""}
       </section>
     `;
   }
@@ -353,13 +357,13 @@ class MatheApp {
     host.innerHTML = `
       <div class="lesson-grid" style="--accent:${stage.accent}">
         <section class="guide">
-          <div class="stage-pill">${stage.icon} Etappe ${stage.stageNumber} · Lektion ${lesson.stepNumber} von ${stage.lessons.length}</div>
+          <div class="stage-pill">${stage.icon} Etappe ${stage.stageNumber} · ${lesson.enrichment ? "Zusatzlektion" : `Lektion ${lesson.stepNumber} von ${relevantLessons(stage).length}`}</div>
           <h2 class="lesson-title">${esc(lesson.title)}</h2>
           <p class="lesson-subtitle">${esc(lesson.subtitle)}</p>
           <select id="lesson-select" class="lesson-select" aria-label="Lektion wählen">
             ${STAGES.map(
               (st) => `<optgroup label="Etappe ${st.stageNumber}: ${esc(st.title)}">${st.lessons
-                .map((l) => `<option value="${l.id}" ${l.id === lesson.id ? "selected" : ""}>${isLessonComplete(this.progress, l) ? "✓ " : ""}${esc(l.title)}</option>`)
+                .map((l) => `<option value="${l.id}" ${l.id === lesson.id ? "selected" : ""}>${isLessonComplete(this.progress, l) ? "✓ " : ""}${l.enrichment ? "Zusatz: " : ""}${esc(l.title)}</option>`)
                 .join("")}</optgroup>`,
             ).join("")}
           </select>
@@ -578,6 +582,10 @@ class MatheApp {
       if (param.type !== "range") continue;
       const output = container.querySelector<HTMLOutputElement>(`[data-output="${param.key}"]`);
       if (output) output.textContent = fmtUnit(values[param.key], param.unit, param.digits ?? 0);
+    }
+    for (const action of lab.actions ?? []) {
+      const button = container.querySelector<HTMLButtonElement>(`[data-action="${action.id}"]`);
+      if (button) button.disabled = action.available ? !action.available(values) : false;
     }
     const visual = container.querySelector<HTMLElement>("#lab-visual");
     if (visual) {
@@ -827,36 +835,44 @@ class MatheApp {
   // ─── View 3: Formelsammlung ─────────────────────────────────────────────
 
   private renderFormulas(host: HTMLElement): void {
+    const formulaTable = (lessons: Lesson[]): string => `
+      <table class="formula-table">
+        <thead><tr><th>Formel</th><th>Bedeutung</th><th>Lektion</th></tr></thead>
+        <tbody>
+          ${lessons
+            .flatMap((lesson) =>
+              lesson.formulas.map(
+                (formula) => `<tr>
+                  <td><strong>${esc(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
+                  <td>${esc(formula.quantities)}</td>
+                  <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${esc(lesson.title)}</button></td>
+                </tr>`,
+              ),
+            )
+            .join("")}
+        </tbody>
+      </table>`;
     host.innerHTML = `
       <div class="formulas">
         <section class="hero hero-compact">
           <div class="hero-copy">
             <h2>Formelsammlung Mathematik 9</h2>
-            <p>Alle Formeln der ${STAGES.reduce((n, stage) => n + stage.lessons.length, 0)} Lektionen mit der Bedeutung ihrer Buchstaben. Jede Zeile führt zur Lektion mit Labor und Aufgaben.</p>
+            <p>Formeln zum Lehrplan mit Links zu den passenden Lektionen. Die Formeln der Zusatzlektionen lassen sich separat aufklappen.</p>
           </div>
         </section>
-        ${STAGES.map(
-          (stage) => `
+        ${STAGES.map((stage) => {
+          const enrichment = stage.lessons.filter((lesson) => lesson.enrichment);
+          return `
           <section class="stage-card" style="--accent:${stage.accent}">
             <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><h3>Etappe ${stage.stageNumber}: ${esc(stage.title)}</h3><p class="muted">${esc(stage.lehrplanLabel)}</p></div></header>
-            <table class="formula-table">
-              <thead><tr><th>Formel</th><th>Bedeutung</th><th>Lektion</th></tr></thead>
-              <tbody>
-                ${stage.lessons
-                  .flatMap((lesson) =>
-                    lesson.formulas.map(
-                      (formula) => `<tr>
-                        <td><strong>${esc(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
-                        <td>${esc(formula.quantities)}</td>
-                        <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${esc(lesson.title)}</button></td>
-                      </tr>`,
-                    ),
-                  )
-                  .join("")}
-              </tbody>
-            </table>
-          </section>`,
-        ).join("")}
+            ${formulaTable(relevantLessons(stage))}
+            ${enrichment.length ? `
+              <details class="stage-enrichment">
+                <summary>Formeln der Zusatzlektionen</summary>
+                ${formulaTable(enrichment)}
+              </details>` : ""}
+          </section>`;
+        }).join("")}
       </div>
     `;
     host.querySelectorAll<HTMLElement>("[data-open-lesson]").forEach((element) => {
