@@ -6,7 +6,7 @@
     <title>ZAM Academy – Wissensatlas</title>
     <meta
       name="description"
-      content="ZAM Academy: Der Wissensatlas für Schulwissen und Weltwissen. Hineinzoomen, Lernpaket wählen, hands-on üben und mit ZAM behalten."
+      content="ZAM Academy: Der Wissensatlas für Schulwissen (Kl. 4–13) und Weltwissen – inklusive Ziel-Lernpfaden für das Erwachsenenleben. Hineinzoomen, Lernpaket wählen, hands-on üben und mit ZAM behalten."
     />
     <meta name="theme-color" content="#090a12" />
     <style>
@@ -202,10 +202,27 @@
         border: 1px solid var(--line-strong);
         background: rgba(255, 255, 255, 0.03);
         border-radius: 999px;
+        min-block-size: 2rem;
         padding: 0.28rem 0.85rem;
         cursor: pointer;
         font-size: 0.92rem;
         transition: 0.15s;
+      }
+      .chip-sep {
+        width: 1px;
+        height: 1.4rem;
+        background: var(--line-strong);
+        align-self: center;
+        margin: 0 0.2rem;
+      }
+      .chip.chip-adult {
+        border-color: rgba(242, 200, 121, 0.48);
+        background: rgba(242, 200, 121, 0.08);
+        color: #f6dca9;
+      }
+      .chip.chip-adult:hover:not(:disabled) {
+        border-color: var(--amber);
+        background: rgba(242, 200, 121, 0.2);
       }
       .chip:hover:not(:disabled) {
         border-color: var(--violet-bright);
@@ -448,9 +465,9 @@
       }
       /* Not implemented: grey, flat, quiet (still enterable, to see what is missing) */
       .disabled .hexfill {
-        fill: #14172a;
-        stroke: #2c3150;
-        stroke-width: 1.2;
+        fill: #15192e;
+        stroke: #3c436b;
+        stroke-width: 1.3;
         stroke-dasharray: none;
         filter: none;
       }
@@ -473,7 +490,10 @@
         font-family: var(--font);
       }
       .disabled .t {
-        fill: var(--off);
+        fill: #8d95b8;
+      }
+      .disabled.sel .t {
+        fill: var(--text);
       }
       .t.glyph {
         font-weight: 600;
@@ -531,9 +551,11 @@
         font-family: var(--font);
         pointer-events: none;
       }
-      .island.disabled .islandlabel,
+      .island.disabled .islandlabel {
+        fill: #98a0c4;
+      }
       .island.disabled .islandsub {
-        fill: var(--off);
+        fill: #7b83a4;
       }
       .island .halo {
         fill: rgba(138, 123, 243, 0.06);
@@ -542,7 +564,12 @@
       }
       .island.disabled .halo {
         fill: transparent;
-        stroke: rgba(120, 128, 170, 0.1);
+        stroke: rgba(120, 128, 170, 0.14);
+      }
+      .island.disabled:hover .halo,
+      .island.disabled:focus-visible .halo {
+        fill: rgba(150, 160, 210, 0.08);
+        stroke: rgba(169, 155, 255, 0.5);
       }
       .island:not(.disabled):hover .halo,
       .island:not(.disabled):focus-visible .halo {
@@ -550,6 +577,7 @@
         stroke: var(--violet-bright);
       }
       .island.mine .halo {
+        fill: rgba(242, 200, 121, 0.08);
         stroke: var(--amber);
         stroke-dasharray: none;
         stroke-width: 2;
@@ -934,6 +962,11 @@
         }
       }
       /* phones: the header keeps every link and drops the wordmark beside the logo */
+      @media (max-width: 600px) {
+        .chip-sep {
+          display: none;
+        }
+      }
       @media (max-width: 480px) {
         .nav .wrap {
           gap: 0.75rem;
@@ -996,8 +1029,8 @@
           <h1>Der <em>Wissensatlas</em> für Schule und Welt.</h1>
           <p class="lead">
             Jedes Thema ist ein Feld auf der Karte. Zoome von der Klassenstufe
-            über das Fach bis zum Lernpaket, übe hands-on im Labor und lass
-            ZAM das Gelernte mit Wiederholungen festhalten.
+            oder dem Lebensbereich bis zum Lernpaket, übe hands-on im Labor und
+            lass ZAM das Gelernte mit Wiederholungen festhalten.
           </p>
         </div>
         <div class="stats" id="stats" aria-label="Stand der Academy"></div>
@@ -1005,7 +1038,7 @@
 
       <section class="start" aria-label="Einstieg">
         <strong>Wo stehst du?</strong>
-        <div class="chips" id="klassenchips" role="group" aria-label="Klassenstufe wählen"></div>
+        <div class="chips" id="klassenchips" role="group" aria-label="Klassenstufe oder Erwachsenenleben wählen"></div>
         <span id="startnote" style="color: var(--muted); font-size: 0.9rem"></span>
       </section>
 
@@ -1020,12 +1053,12 @@
             <button type="button" data-mode="map" aria-pressed="true">Karte</button>
             <button type="button" data-mode="list" aria-pressed="false">Liste</button>
           </div>
-          <label class="toggle" id="plannedtoggle" hidden><input type="checkbox" id="showplanned" checked /> Noch fehlendes zeigen</label>
+          <label class="toggle" id="plannedtoggle" hidden><input type="checkbox" id="showplanned" checked /> Geplante Ziele zeigen</label>
           <span class="grow"></span>
-          <div class="search">
+          <search class="search">
             <input id="q" type="search" placeholder="Thema, Fach oder Paket suchen …" autocomplete="off" aria-label="Suchen" />
             <ul class="results" id="results" hidden></ul>
-          </div>
+          </search>
         </div>
         <nav class="crumbs" id="crumbs" aria-label="Ebene"></nav>
 
@@ -1049,8 +1082,8 @@
 
         <p class="legend" aria-label="Legende">
           <span><i></i> farbig: Lernpaket verfügbar</span>
-          <span id="plannedlegend" hidden><i class="g"></i> grau: noch nicht verfügbar, zum Nachsehen trotzdem anklickbar</span>
-          <span>Farbe = Fach · Kürzel = Schularten, die das Fach in dieser Klasse haben (hell: Paket verfügbar)</span>
+          <span id="plannedlegend" hidden><i class="g"></i> grau: geplante Ziel-Lernpfade, zum Nachsehen trotzdem anklickbar</span>
+          <span>Farbe = Fach / Themenfeld · Kürzel = Schularten, die das Fach in dieser Klasse haben (hell: Paket verfügbar)</span>
         </p>
       </section>
 
@@ -1078,7 +1111,7 @@
           </div>
           <div class="card">
             <h3>3 · Wissen verorten</h3>
-            <p>Der Atlas zeigt, wo ein Thema hingehört: nach Klasse und Fach in der Schulsicht, nach Wissensgebiet im Weltwissen.</p>
+            <p>Der Atlas zeigt, wo ein Thema hingehört: nach Klasse und Fach in der Schulsicht, nach Wissens- und Lebensbereich im Weltwissen.</p>
           </div>
         </div>
       </section>
@@ -1134,6 +1167,7 @@
       };
 
       let D;
+      const savedStart = store.get("klasse");
       const state = {
         lens: "schule",
         mode: "map",
@@ -1141,7 +1175,7 @@
         trees: {},
         focus: null,
         sel: null,
-        klasse: Number(store.get("klasse")) || null,
+        klasse: savedStart === "erwachsene" ? "erwachsene" : (Number(savedStart) || null),
         schulart: store.get("schulart") || "realschule",
       };
 
@@ -1152,12 +1186,14 @@
         if (combination) return { subject: combination.id, combination };
         const subject = D.faecher.find((f) => f.id === fach);
         // `schools` keeps a path such as "Englisch (2. Fremdsprache)" to the
-        // school types whose Lehrplan has it; without it a subject is taught
-        // at every school from `from` to `to`.
-        if (!subject || !offeredAt(subject, school) || grade < subject.from || grade > (subject.to ?? 13) || (D.kein_unterricht ?? []).some((entry) =>
+        // school types whose Lehrplan has it, or `[]` for pure world-knowledge
+        // topics outside school; without it a subject is taught at every school
+        // from `from` to `to`.
+        if (!subject || !isSchoolSubject(subject) || !offeredAt(subject, school) || subject.from == null || grade < subject.from || grade > (subject.to ?? 13) || (D.kein_unterricht ?? []).some((entry) =>
           entry.fach === fach && entry.grade === grade && entry.school === school)) return null;
         return { subject: fach, combination: null };
       }
+      const isSchoolSubject = (subject) => !subject.schools || subject.schools.length > 0;
       const offeredAt = (subject, school) => !subject.schools || subject.schools.includes(school);
 
       const packageGrades = (p) => p.grades ?? [p.grade];
@@ -1203,6 +1239,7 @@
           glyph: f.glyph,
           hue: f.hue,
           fach: f,
+          schoolSubject: isSchoolSubject(f),
           children,
         });
         const firstGrade = (f) => Math.min(f.from, ...(D.fachverbunde ?? [])
@@ -1234,7 +1271,7 @@
         for (let g = firstSchoolGrade(); g <= 13; g++) {
           const faecher = [];
           for (const f of D.faecher) {
-            if (firstGrade(f) > g) continue;
+            if (!isSchoolSubject(f) || firstGrade(f) > g) continue;
             const kids = gradeNodes(f, g);
             if (kids.length) faecher.push(fachNode(f, kids));
           }
@@ -1249,6 +1286,7 @@
           });
         }
         const over = D.faecher
+          .filter(isSchoolSubject)
           .map((f) => [f, D.pakete.filter((p) => p.fach === f.id && p.grade == null)])
           .filter(([, ps]) => ps.length)
           .map(([f, ps]) => fachNode(f, ps.map((p) => pkgNode(p, f))));
@@ -1260,25 +1298,37 @@
             .map((f) => {
               const kids = D.pakete.filter((p) => p.fach === f.id && p.grade == null).map((p) => pkgNode(p, f));
               const packagesSeen = new Set(kids.map((n) => n.id));
-              for (let g = firstGrade(f); g <= 13; g++) {
-                const nodes = gradeNodes(f, g, true);
-                const ordinary = nodes.filter((n) => n.planned && !n.combination);
-                kids.push(...nodes.filter((n) => {
-                  if (n.planned) return Boolean(n.combination);
-                  if (packagesSeen.has(n.id)) return false;
-                  packagesSeen.add(n.id);
-                  return true;
-                }));
-                // Keep the world lens compact: ordinary pending school offers
-                // share a grade marker; a combined subject keeps its own name.
-                if (ordinary.length) kids.push(ghost(`plan-k${g}`, `Klasse ${g}`, f, {
-                  grade: g, world: true, sub: ordinary.map((n) => n.school.short).join(" · "),
-                  offerGroup: ordinary.map((n) => n.offerKey),
+              if (isSchoolSubject(f)) {
+                for (let g = firstGrade(f); g <= 13; g++) {
+                  const nodes = gradeNodes(f, g, true);
+                  const ordinary = nodes.filter((n) => n.planned && !n.combination);
+                  kids.push(...nodes.filter((n) => {
+                    if (n.planned) return Boolean(n.combination);
+                    if (packagesSeen.has(n.id)) return false;
+                    packagesSeen.add(n.id);
+                    return true;
+                  }));
+                  // Keep the world lens compact: ordinary pending school offers
+                  // share a grade marker; a combined subject keeps its own name.
+                  if (ordinary.length) kids.push(ghost(`plan-k${g}`, `Klasse ${g}`, f, {
+                    grade: g, world: true, sub: ordinary.map((n) => n.school.short).join(" · "),
+                    offerGroup: ordinary.map((n) => n.offerKey),
+                  }));
+                }
+              }
+              for (const plan of (D.geplante_pakete ?? []).filter((z) => z.fach === f.id)) {
+                if (packagesSeen.has(plan.id)) continue;
+                kids.push(ghost(plan.id, plan.title, f, {
+                  world: true,
+                  plannedPkg: plan,
+                  sub: "Ziel · geplant",
+                  offerKey: `planned:${plan.id}`,
                 }));
               }
               return fachNode(f, kids);
             });
-          return { kind: "island", id: b.id, label: b.name, glyph: b.glyph, hue: faecher[0]?.hue ?? 250, children: faecher };
+          const adult = faecher.length > 0 && faecher.every((n) => !n.schoolSubject);
+          return { kind: "island", id: b.id, label: b.name, glyph: b.glyph, hue: faecher[0]?.hue ?? 250, adult, children: faecher };
         });
 
         const finish = (node, parent, path) => {
@@ -1385,8 +1435,9 @@
           const wo = `Unterricht ${joinDe(have.map((e) => `${e.school.wo}${e.combination ? ` als ${e.combination.name}` : ""}`))}`;
           return `${n.label}, ${wo}, ${enabled(n) ? `${n.live} von ${n.total} ${noun(n.total)} verfügbar` : "noch nicht verfügbar"}`;
         }
+        if (n.plannedPkg) return `${n.label}, geplanter Ziel-Lernpfad im Bereich ${n.fachName}`;
         if (!enabled(n)) return `${n.fachName ? n.fachName + " " : ""}${n.label}, noch nicht verfügbar`;
-        if (n.kind === "pkg") return `${n.label}, Lernpaket${n.school ? ` ${n.school.wo}` : ""}, ${n.pkg.lessons} Lektionen`;
+        if (n.kind === "pkg") return `${n.label}, Lernpaket${n.school ? ` ${n.school.wo}` : n.pkg.zielgruppe ? ` für ${n.pkg.zielgruppe}` : ""}, ${n.pkg.lessons} Lektionen`;
         return `${n.label}, ${n.live} von ${n.total} ${noun(n.total)} verfügbar`;
       };
       /* every node can be entered, also grey ones: they explain what is missing and why */
@@ -1432,7 +1483,11 @@
           lines.forEach((ln, i) =>
             shape.append(s("text", { class: "t", x: cx, y: y0 + fs * 1.5 + i * fs * 1.15, "font-size": fs, "font-weight": 600 }, ln)),
           );
-          const sub = n.planned ? (n.sub ?? (n.world ? `Klasse ${n.grade} · geplant` : "noch nicht verfügbar")) : n.pkg.grade == null ? "übergreifend" : `${n.pkg.lessons} Lektionen`;
+          const sub = n.planned
+            ? (n.sub ?? (n.world && n.grade != null ? `Klasse ${n.grade} · geplant` : "noch nicht verfügbar"))
+            : n.pkg.grade == null && !n.pkg.zielgruppe
+              ? "übergreifend"
+              : `${n.pkg.lessons} Lektionen`;
           shape.append(s("text", { class: "t sub", x: cx, y: cy + R * 0.62, "font-size": fs * 0.74 }, sub));
         } else {
           const lines = wrap(n.label, Math.max(8, Math.round(R / 5.2)));
@@ -1480,10 +1535,10 @@
           const cy = Math.floor(i / cols) * ch + maxR + 10;
           const n = c.isl;
           const on = enabled(n);
-          const mine = state.lens === "schule" && n.grade === state.klasse && on;
+          const mine = (state.lens === "schule" && n.grade === state.klasse && on) || (state.lens === "welt" && state.klasse === "erwachsene" && n.adult);
           const g = s("g", {
             class: `node island${on ? "" : " disabled"}${mine ? " mine" : ""}`,
-            "aria-label": on ? `${n.label}, ${n.live} von ${n.total} ${noun(n.total)} verfügbar` : `${n.label}, noch nicht verfügbar`,
+            "aria-label": on ? `${n.label}, ${n.live} von ${n.total} ${noun(n.total)} verfügbar` : n.adult ? `${n.label}, ${n.total} ${n.total === 1 ? "Ziel-Lernpfad" : "Ziel-Lernpfade"} geplant` : `${n.label}, noch nicht verfügbar`,
             ...interactive(n),
           });
           g.append(s("circle", { class: "halo", cx, cy, r: maxR + 8 }));
@@ -1500,9 +1555,9 @@
           g.append(shape);
           g.append(s("text", { class: "islandlabel", x: cx, y: cy + maxR + 30, "font-size": 21 }, n.label));
           g.append(
-            s("text", { class: "islandsub", x: cx, y: cy + maxR + 50, "font-size": 14 }, on ? `${n.live} von ${n.total} ${noun(n.total)}` : "noch nicht verfügbar"),
+            s("text", { class: "islandsub", x: cx, y: cy + maxR + 50, "font-size": 14 }, on ? `${n.live} von ${n.total} ${noun(n.total)}` : n.adult ? `${n.total} ${n.total === 1 ? "Ziel" : "Ziele"} geplant` : "noch nicht verfügbar"),
           );
-          if (mine) g.append(s("text", { class: "badge", x: cx, y: cy - maxR - 8, "font-size": 14 }, "★ Dein Jahrgang"));
+          if (mine) g.append(s("text", { class: "badge", x: cx, y: cy - maxR - 8, "font-size": 14 }, n.adult ? "★ Erwachsenenleben" : "★ Dein Jahrgang"));
           layer.append(g);
         });
       }
@@ -1529,14 +1584,22 @@
         else drawKids(layer, node);
         fit($("map"), layer);
         $("up").hidden = node.kind === "root";
+        const lensComplete = state.trees[state.lens].live === state.trees[state.lens].total;
+        $("plannedtoggle").hidden = $("plannedlegend").hidden = lensComplete;
         $("hint").textContent =
           node.kind === "root"
-            ? "Inseln zoomen hinein · graue sind noch nicht verfügbar"
+            ? lensComplete
+              ? "Inseln zoomen hinein · wähle eine Klassenstufe oder einen Bereich"
+              : "Inseln zoomen hinein · graue Felder sind geplante Ziele und anklickbar"
             : state.sel?.pkg
               ? "Markiertes Paket erneut anklicken zum Öffnen · Esc geht zurück"
               : node.kind === "island"
-                ? "Wähle ein Fach, auch graue zeigen, wo es unterrichtet wird · Esc geht zurück"
-                : "Wähle eine Schulart oder ein Lernpaket · Esc geht zurück";
+                ? node.adult
+                  ? "Wähle ein Themenfeld · auch geplante Ziele lassen sich öffnen · Esc geht zurück"
+                  : "Wähle ein Fach, auch graue zeigen, wo es unterrichtet wird · Esc geht zurück"
+                : node.schoolSubject === false
+                  ? "Wähle einen Lernpfad für Zielbild und Themen · Esc geht zurück"
+                  : "Wähle eine Schulart oder ein Lernpaket · Esc geht zurück";
         if (dir && !reduceMotion) {
           const o = animFrom || [50, 50];
           const m = $("map");
@@ -1638,20 +1701,24 @@
           const schule = n.id === "schule";
           p.append(
             h("p", { class: "kicker" }, schule ? "Schulsicht" : "Weltwissen"),
-            h("h2", {}, schule ? "Nach Klasse und Fach" : "Nach Wissensgebiet"),
+            h("h2", {}, schule ? "Nach Klasse und Fach" : "Nach Wissens- und Lebensbereich"),
             h("p", {}, schule
               ? "Jede Insel ist eine Klassenstufe des bayerischen LehrplanPLUS. Darin liegen die Fächer, darin die Lernpakete je Schulart."
-              : "Jede Insel ist ein Wissensbereich. Hier siehst du ein Fach über alle Klassenstufen hinweg."),
+              : "Jede Insel ist ein Wissens- oder Lebensbereich. Hier findest du Schulfächer über alle Klassenstufen hinweg sowie Lernpfade für das Erwachsenenleben."),
             h("ol", { class: "steps" },
-              h("li", {}, h("span", {}, h("b", {}, "Insel wählen. "), schule ? "Deine Klassenstufe." : "Deinen Wissensbereich.")),
-              h("li", {}, h("span", {}, h("b", {}, "Fach wählen. "), "Die Farbe zeigt das Fach.")),
-              h("li", {}, h("span", {}, h("b", {}, "Paket wählen. "), "Das Feld zeigt dir Inhalt und Umfang.")),
+              h("li", {}, h("span", {}, h("b", {}, "Insel wählen. "), schule ? "Deine Klassenstufe." : "Deinen Wissens- oder Lebensbereich.")),
+              h("li", {}, h("span", {}, h("b", {}, schule ? "Fach wählen. " : "Themenfeld wählen. "), schule ? "Die Farbe zeigt das Fach." : "Die Farbe zeigt das Fach oder Themenfeld.")),
+              h("li", {}, h("span", {}, h("b", {}, "Paket wählen. "), schule ? "Das Feld zeigt dir Inhalt und Umfang." : "Farbige Felder sind live, graue zeigen geplante Ziel-Lernpfade.")),
             ),
             progressBlock(n),
           );
           return;
         }
-        const kicker = { island: n.parent.id === "schule" ? "Klassenstufe" : "Wissensbereich", fach: "Fach", pkg: n.pkg ? "Lernpaket" : n.school ? "Schulart" : "Klasse" }[n.kind];
+        const kicker = {
+          island: n.parent.id === "schule" ? "Klassenstufe" : n.adult ? "Lebensbereich" : "Wissensbereich",
+          fach: n.schoolSubject === false ? "Themenfeld" : "Fach",
+          pkg: n.pkg ? "Lernpaket" : n.plannedPkg ? "Ziel-Lernpfad" : n.school ? "Schulart" : "Klasse",
+        }[n.kind];
         const crumbs = [];
         for (let a = n.parent; a && a.kind !== "root"; a = a.parent) crumbs.unshift(a.label);
         p.append(
@@ -1661,6 +1728,25 @@
           ),
         );
         if (n.kind === "pkg" && !n.pkg) {
+          if (n.plannedPkg) {
+            const g = n.plannedPkg;
+            p.append(h("h2", {}, g.title), h("p", {}, g.desc));
+            if (g.ergebnis) p.append(h("p", { class: "schoolnote" }, h("b", {}, "Zielbild: "), g.ergebnis));
+            p.append(
+              h("dl", { class: "facts" },
+                h("dt", {}, "Status"), h("dd", {}, "Geplanter Ziel-Lernpfad"),
+                g.zielgruppe ? [h("dt", {}, "Zielgruppe"), h("dd", {}, g.zielgruppe)] : null,
+                g.grundlage ? [h("dt", {}, "Grundlage"), h("dd", {}, g.grundlage)] : null,
+              ),
+            );
+            if (g.gebiete?.length) {
+              p.append(
+                h("p", { class: "kicker" }, "Geplante Themen"),
+                h("ul", { class: "tags" }, g.gebiete.map((t) => h("li", {}, t))),
+              );
+            }
+            return;
+          }
           const what = n.combination ? `${n.school.name} · Klasse ${n.grade}` : n.fachName ? `${n.fachName}${n.grade ? ` · Klasse ${n.grade}` : ""}` : n.label;
           p.append(h("h2", {}, n.label), h("p", { class: "kicker" }, what));
           if (n.combination) p.append(h("p", {}, n.combination.note));
@@ -1679,7 +1765,7 @@
               h("dt", {}, "Lektionen"), h("dd", {}, String(k.lessons)),
               h("dt", {}, "Karten"), h("dd", {}, `${k.cards} in ZAM`),
               k.school ? [h("dt", {}, "Schulart"), h("dd", {}, schulName(k.school))] : null,
-              h("dt", {}, "Jahrgang"), h("dd", {}, packageGradeLabel(k)),
+              k.zielgruppe ? [h("dt", {}, "Zielgruppe"), h("dd", {}, k.zielgruppe)] : [h("dt", {}, "Jahrgang"), h("dd", {}, packageGradeLabel(k))],
               k.zweige ? [h("dt", {}, "Zweige"), h("dd", {}, k.zweige)] : null,
               h("dt", {}, "Sprache"), h("dd", {}, k.lang.map((l) => l.toUpperCase()).join(" · ")),
             ),
@@ -1718,7 +1804,7 @@
         p.append(
           h("ul", { class: "tags", "aria-label": "Inhalt" },
             visible(n).map((c) => {
-              const state_ = c.planned ? " · noch nicht verfügbar" : "";
+              const state_ = c.planned ? (c.plannedPkg ? " · geplant" : " · noch nicht verfügbar") : "";
               const where = c.kind === "pkg" && !c.planned && c.school && n.kind === "fach" ? `${c.school.name} · ` : "";
               const txt = `${where}${c.label}${c.kind === "pkg" ? state_ : ` · ${c.live}/${c.total}`}`;
               return h("li", { class: enabled(c) ? "" : "off" },
@@ -1730,6 +1816,11 @@
           p.append(
             h("button", { class: "cta alt", type: "button", onclick: () => setKlasse(state.klasse === n.grade ? null : n.grade) },
               state.klasse === n.grade ? "★ Das ist mein Jahrgang" : "Als meinen Jahrgang merken"),
+          );
+        if (n.kind === "island" && state.lens === "welt" && n.adult)
+          p.append(
+            h("button", { class: "cta alt", type: "button", onclick: () => setKlasse(state.klasse === "erwachsene" ? null : "erwachsene") },
+              state.klasse === "erwachsene" ? "★ Fokus: Erwachsenenleben" : "Erwachsenenleben als Fokus merken"),
           );
       }
 
@@ -1774,10 +1865,39 @@
             }, `Klasse ${g}`),
           );
         }
+        const adultIslands = state.trees.welt.children.filter((i) => i.adult);
+        if (adultIslands.length) {
+          const adultLive = adultIslands.reduce((a, i) => a + i.live, 0);
+          const adultTotal = adultIslands.reduce((a, i) => a + i.total, 0);
+          c.append(
+            h("span", { class: "chip-sep", "aria-hidden": "true" }),
+            h("button", {
+              class: "chip chip-adult",
+              type: "button",
+              "aria-pressed": String(state.klasse === "erwachsene"),
+              onclick: () => {
+                state.klasse = "erwachsene";
+                store.set("klasse", "erwachsene");
+                if (!state.planned && adultLive === 0) {
+                  state.planned = true;
+                  $("showplanned").checked = true;
+                }
+                go([], "welt");
+                if (state.mode === "map") $("atlas").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+              },
+            }, "Erwachsenenleben"),
+          );
+          if (state.klasse === "erwachsene") {
+            $("startnote").textContent = adultLive
+              ? `Erwachsenenleben: ${adultLive} von ${adultTotal} Lernpfaden im Weltwissen verfügbar.`
+              : `Erwachsenenleben: ${adultTotal} Ziel-Lernpfade in ${adultIslands.length} Lebensbereichen im Weltwissen geplant.`;
+            return;
+          }
+        }
         const isl = state.trees.schule.children.find((i) => i.grade === state.klasse);
         $("startnote").textContent = isl
           ? `Klasse ${isl.grade}: ${isl.live} von ${isl.total} ${noun(isl.total)} verfügbar.`
-          : "Wähle deinen Jahrgang.";
+          : "Wähle deinen Jahrgang oder das Erwachsenenleben.";
       }
 
       /* ---------- list ---------- */
@@ -1787,14 +1907,15 @@
         const current = state.sel ?? state.focus;
         const currentAttrs = (n) => n === current ? { "aria-current": "location", ...(n.kind === "fach" ? { tabindex: -1 } : {}) } : {};
         for (const isl of visible(state.trees[state.lens])) {
-          const d = h("details", { class: enabled(isl) ? "" : "off", open: isl.id === current.path[0] || isl.grade === state.klasse || null });
-          d.append(h("summary", currentAttrs(isl), isl.label, h("small", {}, enabled(isl) ? `${isl.live}/${isl.total}` : "noch nicht verfügbar")));
+          const d = h("details", { class: enabled(isl) ? "" : "off", open: isl.id === current.path[0] || isl.grade === state.klasse || (state.klasse === "erwachsene" && isl.adult) || null });
+          d.append(h("summary", currentAttrs(isl), isl.label, h("small", {}, enabled(isl) ? `${isl.live}/${isl.total}` : isl.adult ? `${isl.total} ${isl.total === 1 ? "Ziel" : "Ziele"} geplant` : "noch nicht verfügbar")));
           const ul = h("ul");
           for (const f of visible(isl)) {
             ul.append(h("li", { class: `fach${enabled(f) ? "" : " off"}`, style: `--h:${f.hue}`, ...currentAttrs(f) }, f.label, h("small", { style: "font-weight:400" }, `${f.live}/${f.total}`)));
             for (const k of visible(f)) {
               const label = k.combination ? `${k.label} · ${k.school.name} · Klasse ${k.grade}` : k.label;
-              ul.append(h("li", { class: k.planned ? "planned" : "" }, k.planned ? `${label} (noch nicht verfügbar)` : [h("a", { href: `${k.pkg.app}/`, ...currentAttrs(k) }, label), k.school && !k.combination ? h("small", { style: "color:var(--muted);font-weight:400" }, ` · ${k.school.name}`) : null]));
+              const plannedText = k.plannedPkg ? `${label} (Ziel-Lernpfad · geplant)` : `${label} (noch nicht verfügbar)`;
+              ul.append(h("li", { class: k.planned ? "planned" : "" }, k.planned ? plannedText : [h("a", { href: `${k.pkg.app}/`, ...currentAttrs(k) }, label), k.school && !k.combination ? h("small", { style: "color:var(--muted);font-weight:400" }, ` · ${k.school.name}`) : null]));
             }
           }
           d.append(ul);
@@ -1834,7 +1955,7 @@
               ? state.lens === "schule" ? [n.grade] : n.pkg.grades
               : [];
             const gradeAliases = grades.map((g) => `${D.faecher.find((f) => f.id === n.pkg.fach)?.name ?? n.pkg.title} ${g} Klasse ${g}`);
-            const hay = [n.label, n.pkg?.desc, ...(n.pkg?.gebiete ?? []), ...aliases, ...gradeAliases].filter(Boolean).join(" ").toLowerCase();
+            const hay = [n.label, n.pkg?.desc, n.pkg?.zielgruppe, n.pkg?.ergebnis, ...(n.pkg?.gebiete ?? []), ...aliases, ...gradeAliases].filter(Boolean).join(" ").toLowerCase();
             if (hay.includes(q) && (!n.pkg || !seenPackages.has(n.pkg.id))) {
               hits.push(n);
               if (n.pkg) seenPackages.add(n.pkg.id);
@@ -1914,9 +2035,6 @@
         buildTrees();
         renderStats();
         renderMatrix();
-        // Grey fields get their switch and legend only while a package is missing.
-        const complete = state.trees.schule.live === state.trees.schule.total;
-        $("plannedtoggle").hidden = $("plannedlegend").hidden = complete;
         state.focus = state.trees.schule;
         document.querySelectorAll("[data-lens]").forEach((b) => b.addEventListener("click", () => go([], b.dataset.lens)));
         document.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));

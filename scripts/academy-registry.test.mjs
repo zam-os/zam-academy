@@ -296,12 +296,27 @@ test("the atlas omits untaught subjects instead of promising future packages", (
   }
 });
 
-test("a subject's `schools` names known school types that teach some of its grades", () => {
+test("a subject's `schools` names known school types that teach some of its grades, or `[]` for pure world-knowledge topics", () => {
   const schulen = new Map(registry.schulen.map((s) => [s.id, s]));
   for (const f of registry.faecher) {
     if (f.schools === undefined) continue;
-    assert.ok(Array.isArray(f.schools) && f.schools.length > 0, `${f.id}: schools`);
+    assert.ok(Array.isArray(f.schools), `${f.id}: schools`);
     assert.equal(new Set(f.schools).size, f.schools.length, `${f.id}: duplicate school`);
+    if (f.schools.length === 0) {
+      assert.equal(f.from, undefined, `${f.id}: non-school subject must not set from`);
+      assert.equal(f.to, undefined, `${f.id}: non-school subject must not set to`);
+      for (const p of pakete.filter((p) => p.fach === f.id)) {
+        assert.equal(p.school, null, `${p.id}: non-school subject package must have school null`);
+        assert.equal(p.grade, null, `${p.id}: non-school subject package must have grade null`);
+      }
+      for (const e of (registry.kein_unterricht ?? []).filter((e) => e.fach === f.id)) {
+        assert.fail(`${f.id} ${e.grade} ${e.school}: non-school subject cannot have timetable gaps`);
+      }
+      for (const g of registry.fachverbunde ?? []) {
+        assert.ok(!g.paths.includes(f.id), `${f.id}: non-school subject cannot join Fachverbund ${g.id}`);
+      }
+      continue;
+    }
     for (const id of f.schools) {
       const school = schulen.get(id);
       assert.ok(school, `${f.id}: unknown school ${id}`);
@@ -553,9 +568,17 @@ test("GPG is reachable through all three paths in both lenses, including grades 
     }
     assert.equal(new Set(offers).size, 1);
   }
-  assert.equal(trees.schule.live, pakete.length);
+  const nonSchoolSubjects = new Set(
+    registry.faecher.filter((f) => Array.isArray(f.schools) && f.schools.length === 0).map((f) => f.id),
+  );
+  const worldOnlyLive = pakete.filter((p) => nonSchoolSubjects.has(p.fach));
+  const worldOnlyOffers = new Set([
+    ...worldOnlyLive.map((p) => p.id),
+    ...(registry.geplante_pakete ?? []).map((p) => p.id),
+  ]);
+  assert.equal(trees.schule.live, pakete.length - worldOnlyLive.length);
   assert.equal(trees.welt.live, pakete.length);
-  assert.equal(trees.schule.total, trees.welt.total);
+  assert.equal(trees.schule.total + worldOnlyOffers.size, trees.welt.total);
   assert.ok(
     !schoolSubject(trees, 11, "geographie").children.some(
       (n) => n.school?.id === "mittelschule",
@@ -738,7 +761,7 @@ test("Realschule Informatics links Grades 6–8 to one canonical package in both
   const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "informatik");
   assert.equal(world.children.filter((n) => n.pkg === shared).length, 1);
   assert.equal(new Set(world.children.map((n) => n.id)).size, world.children.length);
-  assert.equal(trees.schule.live, pakete.length);
+  assert.equal(trees.schule.live, pakete.length - pakete.filter((p) => registry.faecher.find((f) => f.id === p.fach)?.schools?.length === 0).length);
   assert.equal(trees.welt.live, pakete.length);
 });
 
@@ -1050,4 +1073,211 @@ test("NT is reachable through all three science paths in both lenses and counts 
     }
     assert.equal(new Set(offers).size, 1);
   }
+});
+
+test("planned world-knowledge packages are well-formed, unique and free of retired draft labels", () => {
+  const APP_SLUG = /^[a-z0-9][a-z0-9-]{0,31}$/;
+  const faecher = new Map(registry.faecher.map((f) => [f.id, f]));
+  const liveIds = new Set(pakete.flatMap((p) => [p.id, p.app]));
+  const planned = registry.geplante_pakete ?? [];
+  assert.ok(planned.length >= 6, "expected the six adult learning goals");
+  const seen = new Set();
+  for (const g of planned) {
+    assert.match(g.id, APP_SLUG, `${g.id}: valid app slug`);
+    assert.ok(!seen.has(g.id), `${g.id}: duplicate planned id`);
+    seen.add(g.id);
+    assert.ok(!liveIds.has(g.id), `${g.id}: remove from geplante_pakete once live in pakete`);
+    const fach = faecher.get(g.fach);
+    assert.ok(fach, `${g.id}: unknown Fach ${g.fach}`);
+    assert.deepEqual(fach.schools, [], `${g.id}: planned goal belongs to a world-only Fach`);
+    assert.ok(g.title?.length > 4, `${g.id}: title`);
+    assert.ok(g.zielgruppe?.length > 3, `${g.id}: zielgruppe`);
+    assert.ok(g.desc?.length > 30, `${g.id}: desc`);
+    assert.ok(g.ergebnis?.length > 20, `${g.id}: ergebnis`);
+    assert.ok(g.grundlage?.length > 5, `${g.id}: grundlage`);
+    assert.ok(Array.isArray(g.gebiete) && g.gebiete.length >= 3, `${g.id}: gebiete`);
+    for (const text of [g.title, g.desc, g.ergebnis, ...g.gebiete]) {
+      assert.ok(!/Vorschau|Entwurf|Erprobung/i.test(text), `${g.id}: retired label in "${text}"`);
+    }
+  }
+});
+
+test("adult life areas live exclusively in Weltwissen and never enter Schulsicht or the school matrix", () => {
+  const trees = atlasTrees();
+  const adultAreas = ["lebensfuehrung", "gesundheit", "familie"];
+  const adultSubjects = [
+    "antrieb-erholung",
+    "klarheit-ordnung",
+    "ernaehrung",
+    "koerper-alltag",
+    "elternschaft",
+    "alternde-eltern",
+  ];
+  const expectedGoals = [
+    "traegheit-besiegen",
+    "meister-klarheit-ordnung",
+    "gesunde-ernaehrung",
+    "gesunder-koerper",
+    "super-eltern",
+    "alternde-eltern",
+  ];
+
+  const weltAdultIslands = trees.welt.children.filter((n) => n.adult);
+  assert.deepEqual(weltAdultIslands.map((n) => n.id), adultAreas);
+  const weltAdultSubjects = weltAdultIslands.flatMap((n) => n.children);
+  assert.deepEqual(weltAdultSubjects.map((n) => n.id), adultSubjects);
+  const weltAdultNodes = weltAdultSubjects.flatMap((n) => n.children);
+  assert.deepEqual(weltAdultNodes.map((n) => n.id), expectedGoals);
+  for (const node of weltAdultNodes) {
+    assert.equal(node.planned, true);
+    assert.ok(node.plannedPkg);
+    assert.equal(node.offerKey, `planned:${node.id}`);
+  }
+
+  // None of the adult topics appear anywhere in Schulsicht (grades 4–13 or Übergreifend).
+  const schoolSubjectIds = new Set(
+    trees.schule.children.flatMap((island) => island.children).map((f) => f.id),
+  );
+  for (const subjectId of adultSubjects) {
+    assert.ok(!schoolSubjectIds.has(subjectId), `${subjectId} must not appear in Schulsicht`);
+  }
+
+  // None of the adult topics get a row in any Bavarian school coverage matrix.
+  for (const school of registry.schulen) {
+    const { nodes } = matrix(registry, school.id);
+    for (const subjectId of adultSubjects) {
+      assert.equal(matrixRow(nodes, subjectId), undefined, `${subjectId} must not appear in ${school.id} matrix`);
+    }
+  }
+});
+
+test("planned adult goals render their goal details in the panel and never navigate to an app", () => {
+  const trees = atlasTrees();
+  const plannedNodes = trees.welt.children
+    .filter((n) => n.adult)
+    .flatMap((n) => n.children)
+    .flatMap((n) => n.children);
+  assert.equal(plannedNodes.length, 6);
+
+  const render = html.slice(
+    html.indexOf("function renderPanel()"),
+    html.indexOf("function renderStats()"),
+  );
+  const helpers = html.slice(modelStart, html.indexOf("function buildTrees()", modelStart));
+
+  for (const node of plannedNodes) {
+    const panel = element("aside");
+    const append = panel.append.bind(panel);
+    panel.append = (...children) => {
+      assert.ok(
+        children.every((child) => child !== null && child !== undefined),
+        "native append would display a literal null or undefined",
+      );
+      append(...children);
+    };
+    new Function("state", "$", "h", "schulName", `${helpers}; ${render}; renderPanel();`)(
+      { sel: node, lens: "welt" },
+      () => panel,
+      element,
+      (id) => registry.schulen.find((s) => s.id === id)?.name ?? "",
+    );
+    const all = descendants(panel);
+    assert.ok(all.some((n) => n.tag === "p" && n.children.includes("Ziel-Lernpfad")), node.id);
+    assert.ok(all.some((n) => n.tag === "h2" && n.children.includes(node.plannedPkg.title)), node.id);
+    assert.ok(all.some((n) => n.tag === "b" && n.children.includes("Zielbild: ")), node.id);
+    assert.ok(all.some((n) => n.tag === "dt" && n.children.includes("Zielgruppe")), node.id);
+    assert.ok(all.some((n) => n.tag === "dt" && n.children.includes("Grundlage")), node.id);
+    assert.ok(!all.some((n) => n.tag === "a" && n.attrs?.class === "cta"), node.id);
+
+    const opened = [];
+    const state = { lens: "welt", sel: null };
+    const location = { hash: "", assign: (url) => opened.push(url) };
+    const controls = packageControls(state, location)(node);
+    controls.onclick({});
+    assert.equal(location.hash, `#/welt/${node.path.join("/")}`);
+    state.sel = node;
+    controls.onclick({});
+    assert.equal(location.hash, `#/welt/${node.path.slice(0, -1).join("/")}`);
+    assert.deepEqual(opened, []);
+  }
+});
+
+test("a future live adult package replaces its planned goal in Weltwissen without touching Schulsicht", () => {
+  const baseline = structuredClone(registry);
+  const livePkg = {
+    id: "meister-klarheit-ordnung",
+    app: "meister-klarheit-ordnung",
+    version: "0.0",
+    title: "Meister der Klarheit und Ordnung",
+    fach: "klarheit-ordnung",
+    grade: null,
+    school: null,
+    zielgruppe: "Erwachsene",
+    lessons: 20,
+    cards: 48,
+    lang: ["de"],
+    gebiete: ["Rücksetz-Routinen", "Wäsche & Pflegesymbole", "Flecken & Formpflege"],
+    desc: "Lebensraum sauber halten und Kleidung fachgerecht pflegen.",
+  };
+  const data = { ...baseline, pakete: [...baseline.pakete, livePkg] };
+  const before = atlasTrees(baseline);
+  const after = atlasTrees(data);
+
+  // Schulsicht counts are completely untouched; Weltwissen replaces the planned slot 1-to-1.
+  assert.equal(after.schule.live, before.schule.live);
+  assert.equal(after.schule.total, before.schule.total);
+  assert.equal(after.welt.live, before.welt.live + 1);
+  assert.equal(after.welt.total, before.welt.total);
+
+  const fach = after.welt.children
+    .find((n) => n.id === "lebensfuehrung")
+    .children.find((n) => n.id === "klarheit-ordnung");
+  assert.equal(fach.children.length, 1);
+  const node = fach.children[0];
+  assert.equal(node.planned, false);
+  assert.equal(node.pkg, livePkg);
+  assert.deepEqual(node.path, ["lebensfuehrung", "klarheit-ordnung", "meister-klarheit-ordnung"]);
+
+  // Panel shows Zielgruppe instead of Jahrgang for live adult packages.
+  const panel = element("aside");
+  const render = html.slice(
+    html.indexOf("function renderPanel()"),
+    html.indexOf("function renderStats()"),
+  );
+  const helpers = html.slice(modelStart, html.indexOf("function buildTrees()", modelStart));
+  new Function("state", "$", "h", "schulName", `${helpers}; ${render}; renderPanel();`)(
+    { sel: node, lens: "welt" },
+    () => panel,
+    element,
+    (id) => registry.schulen.find((s) => s.id === id)?.name ?? "",
+  );
+  const facts = panel.children.find((c) => c.tag === "dl").children.flat(Infinity);
+  const zg = facts.findIndex((c) => c.tag === "dt" && c.children[0] === "Zielgruppe");
+  assert.ok(zg >= 0, "live adult package shows Zielgruppe");
+  assert.equal(facts[zg + 1].children[0], "Erwachsene");
+  assert.ok(!facts.some((c) => c.tag === "dt" && c.children[0] === "Jahrgang"));
+
+  // Search in Weltwissen finds the live adult package by topic.
+  const searchCode = html.slice(
+    html.indexOf("function search(q)"),
+    html.indexOf("/* ---------- coverage matrix"),
+  );
+  const results = element("ul");
+  const queryInput = { value: "Pflegesymbole" };
+  const visits = [];
+  new Function("D", "state", "$", "h", "enabled", "go", "query", `${searchCode}; search(query);`)(
+    data,
+    { lens: "welt", trees: after },
+    (id) => (id === "q" ? queryInput : results),
+    element,
+    (n) => n.live > 0,
+    (path) => visits.push(path),
+    queryInput.value,
+  );
+  const match = descendants(results).find(
+    (n) => n.tag === "button" && n.children.includes(livePkg.title),
+  );
+  assert.ok(match, "Weltwissen search finds live adult package");
+  match.attrs.onclick();
+  assert.deepEqual(visits, [["lebensfuehrung", "klarheit-ordnung", "meister-klarheit-ordnung"]]);
 });

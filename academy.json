@@ -14,7 +14,10 @@
     { "id": "naturwissenschaften", "name": "Naturwissenschaften", "glyph": "⚛" },
     { "id": "informatik", "name": "Informatik", "glyph": "</>" },
     { "id": "gesellschaft", "name": "Gesellschaft", "glyph": "⌛" },
-    { "id": "wirtschaft", "name": "Wirtschaft", "glyph": "€" }
+    { "id": "wirtschaft", "name": "Wirtschaft", "glyph": "€" },
+    { "id": "lebensfuehrung", "name": "Alltag & Lebensführung", "glyph": "◈" },
+    { "id": "gesundheit", "name": "Gesundheit & Energie", "glyph": "✚" },
+    { "id": "familie", "name": "Familie & Fürsorge", "glyph": "♡" }
   ],
   "faecher": [
     { "id": "deutsch", "name": "Deutsch", "bereich": "sprachen", "glyph": "Aa", "hue": 340, "from": 4 },
@@ -34,7 +37,13 @@
     { "id": "geographie", "name": "Geographie", "bereich": "gesellschaft", "glyph": "N↑", "hue": 76, "from": 5, "schools": ["mittelschule", "realschule", "gymnasium"] },
     { "id": "hsu", "name": "Heimat- und Sachunterricht", "bereich": "gesellschaft", "glyph": "HSU", "hue": 110, "from": 4, "to": 4 },
     { "id": "wirtschaft", "name": "Wirtschaft", "bereich": "wirtschaft", "glyph": "€", "hue": 296, "from": 7 },
-    { "id": "pug", "name": "Politik und Gesellschaft", "bereich": "gesellschaft", "glyph": "§", "hue": 205, "from": 8 }
+    { "id": "pug", "name": "Politik und Gesellschaft", "bereich": "gesellschaft", "glyph": "§", "hue": 205, "from": 8 },
+    { "id": "antrieb-erholung", "name": "Antrieb & Erholung", "bereich": "lebensfuehrung", "glyph": "↻", "hue": 38, "schools": [] },
+    { "id": "klarheit-ordnung", "name": "Klarheit & Ordnung", "bereich": "lebensfuehrung", "glyph": "⌂", "hue": 182, "schools": [] },
+    { "id": "ernaehrung", "name": "Ernährung", "bereich": "gesundheit", "glyph": "✦", "hue": 118, "schools": [] },
+    { "id": "koerper-alltag", "name": "Körper & Bewegung", "bereich": "gesundheit", "glyph": "✚", "hue": 152, "schools": [] },
+    { "id": "elternschaft", "name": "Elternschaft & Kinder", "bereich": "familie", "glyph": "♡", "hue": 332, "schools": [] },
+    { "id": "alternde-eltern", "name": "Alternde Eltern", "bereich": "familie", "glyph": "❖", "hue": 272, "schools": [] }
   ],
   "fachverbunde": [
     {
@@ -272,6 +281,103 @@
       "school": "fos",
       "note": "In Jahrgangsstufe 12 der Fachoberschule steht Politik und Gesellschaft auf dem Stundenplan. Geschichte ist das Fach der Jahrgangsstufe 11. In Jahrgangsstufe 13 gehören beide zum Kombifach.",
       "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
+    }
+  ],
+  "geplante_pakete": [
+    {
+      "id": "traegheit-besiegen",
+      "title": "Trägheit besiegen & echte Erholung",
+      "fach": "antrieb-erholung",
+      "zielgruppe": "Erwachsene",
+      "desc": "Den Teufelskreis aus Arbeitsmüdigkeit, Aufschieben und Scheinerholung (Doomscrolling, Serienmarathon, Computerspiele, Alkohol) erkennen und durch konkrete Startroutinen und echte Regeneration ersetzen.",
+      "ergebnis": "Mühsame Aufgaben werden kleiner und sofort startbar; der Feierabend gibt echte Energie zurück, statt sie abzuziehen.",
+      "grundlage": "Evidenzbasierte Verhaltens- & Erholungsforschung, DHS, BZgA / BIÖG",
+      "gebiete": [
+        "Teufelskreis der Erschöpfung",
+        "Startreibung senken & Aufschieben knacken",
+        "Scheinerholung erkennen & ersetzen",
+        "Wenn-Dann-Pläne & Gewohnheiten",
+        "Feierabend-Übergang & Wochenrhythmus"
+      ]
+    },
+    {
+      "id": "meister-klarheit-ordnung",
+      "title": "Meister der Klarheit und Ordnung",
+      "fach": "klarheit-ordnung",
+      "zielgruppe": "Erwachsene",
+      "desc": "Den eigenen Lebensraum mit wenig Zeit und Mühe dauerhaft sauber und frei von Unrat halten sowie Kleidung fachgerecht waschen, pflegen und lagern, damit sie in Form bleibt und nicht zu Lumpen verkommt.",
+      "ergebnis": "Spürbar weniger Zeitaufwand für Ordnung und Putzen; saubere, gepflegte Kleidung, die lange ihre Form behält.",
+      "grundlage": "ISO 3758 / GINETEX (Textilpflege), Verbraucherzentrale, Hauswirtschafts-Praxis",
+      "gebiete": [
+        "Ordnung als Fluss & feste Heimatplätze",
+        "Zonen & kurze Rücksetz-Routinen",
+        "Entrümpeln ohne Rückfall",
+        "Wäsche sortieren & Pflegesymbole",
+        "Waschmittel, Temperatur & Flecken",
+        "Trocknen, Formpflege & Lagerung"
+      ]
+    },
+    {
+      "id": "gesunde-ernaehrung",
+      "title": "Gesunde Ernährung",
+      "fach": "ernaehrung",
+      "zielgruppe": "Erwachsene & Familien",
+      "desc": "Gesunde Ernährung zuerst als zuverlässige eigene Energiequelle im Arbeitsalltag nutzen und mit Partner und Kindern alltagstauglich, genussvoll und ohne täglichen Kochstress umsetzen.",
+      "ergebnis": "Stabile Energie über den Tag, weniger Notlösungen am Abend und entspannte, ausgewogene Familienmahlzeiten.",
+      "grundlage": "DGE-Empfehlungen, Bundeszentrum für Ernährung (BZfE), Netzwerk Gesund ins Leben",
+      "gebiete": [
+        "Energie & Sättigung statt Mittagstief",
+        "Alltagsteller & Baukasten-Prinzip",
+        "Einkaufen & Etiketten durchschauen",
+        "Schnelle Feierabendküche & Vorrat",
+        "Familienküche & Kinderernährung"
+      ]
+    },
+    {
+      "id": "gesunder-koerper",
+      "title": "Gesunder Körper im Alltag",
+      "fach": "koerper-alltag",
+      "zielgruppe": "Erwachsene",
+      "desc": "Schlaf, Alltagsbewegung, Grundkraft und Rückengesundheit trotz Vollzeitjob und Familienverpflichtungen verlässlich erhalten, damit Körper und Belastbarkeit langfristig tragfähig bleiben.",
+      "ergebnis": "Erholsamerer Schlaf, realistische Bewegung ohne Fitnessstudio-Druck und ein belastbarer Rücken im Alltag.",
+      "grundlage": "WHO-Bewegungsleitlinien, DGSM (Schlafmedizin), BIÖG / BZgA",
+      "gebiete": [
+        "Schlafdruck, Rhythmus & Erholung",
+        "Alltagsbewegung statt Perfektionismus",
+        "Grundkraft, Haltung & Rückengesundheit",
+        "Belastungssteuerung & Vorsorge"
+      ]
+    },
+    {
+      "id": "super-eltern",
+      "title": "Super-Mom / Super-Dad",
+      "fach": "elternschaft",
+      "zielgruppe": "Eltern & Familien",
+      "desc": "Kindliche Entwicklung und altersgerechte Bedürfnisse im Blick behalten, entwicklungsfördernde Spiele und kostenlose Freizeitideen kennen sowie Gemeinschaft mit anderen Eltern und Familien aufbauen.",
+      "ergebnis": "Sichere Begleitung ohne teure Konsum-Events und echte Kinderfreundschaften sowie Eltern-Netzwerke außerhalb von Kita und Schule.",
+      "grundlage": "Nationales Zentrum Frühe Hilfen (NZFH), BZgA / BIÖG, SCHAU HIN!",
+      "gebiete": [
+        "Entwicklung & Bedürfnisse nach Alter",
+        "Entwicklungsfördernde Spiele & Alltag",
+        "Starke Freizeit ohne teure Events",
+        "Raus aus der Isolation: Familiengemeinschaft",
+        "Klare Grenzen, Medien & Eltern-Energie"
+      ]
+    },
+    {
+      "id": "alternde-eltern",
+      "title": "Fürsorge für alternde Eltern",
+      "fach": "alternde-eltern",
+      "zielgruppe": "Erwachsene",
+      "desc": "Alternde Eltern frühzeitig, respektvoll und gut organisiert begleiten — von ersten Veränderungen über Gespräche auf Augenhöhe und Vorsorge bis zu Pflegeleistungen, Entlastung und eigenen Grenzen.",
+      "ergebnis": "Rechtzeitige Vorsorge statt Krisen-Hektik, respektvolle Unterstützung der Eltern und Schutz der eigenen Belastbarkeit.",
+      "grundlage": "BMG (Pflegeleistungen), BMJ (Betreuungsrecht & Vorsorge), BAGSO, Pflegestützpunkte",
+      "gebiete": [
+        "Veränderungen früh & achtsam erkennen",
+        "Gespräche auf Augenhöhe führen",
+        "Vorsorgevollmacht, Verfügung & Notfallmappe",
+        "Pflegeleistungen, Beratung & eigene Grenzen"
+      ]
     }
   ],
   "pakete": [
