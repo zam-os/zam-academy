@@ -32,7 +32,10 @@ builds and the tests pass" is not the bar.
    not render the app; a PR once shipped a blank page with 13 green tests.
 4. **Follow the official curriculum, not memory.** Read the current
    LehrplanPLUS Fachlehrplan of the grade for every Zweig (section 1) and
-   build the lessons from its Kompetenzerwartungen.
+   build the lessons from its Kompetenzerwartungen. For non-school
+   adult-learning paths in `Weltwissen` (`world_subjects`), follow the
+   documented competence and primary-source standard in
+   `docs/erwachsenen-lernpfade.md`.
 5. **Cards live only in `<app>/cell.json`.** No card lists, exports or
    generator scripts that hold card text anywhere else.
 6. **Published identifiers are contracts.** After a cell's first publication
@@ -120,6 +123,12 @@ builds and the tests pass" is not the bar.
   "qualitativ", do not add formulas and calculation tasks for it.
 - Where a package has Zweige, every lesson names its `tracks` and a
   `lehrplan` label such as `M10 LB 1 (I) · M10 LB 1 (II/III): Trigonometrie`.
+- **Non-school adult-learning packages** live under `world_subjects` in
+  `academy.json` (never in `faecher`, so installed ZAM clients keep parsing
+  `academy.json` under schema 1). Instead of a LehrplanPLUS page, document
+  their competence framework and verified primary sources in `coverage.json`
+  and `docs/` as specified in `docs/erwachsenen-lernpfade.md`, and remove the
+  package's entry from `planned_packages` when adding it to `pakete`.
 
 ## 2. Build on the strongest existing package
 
