@@ -2,12 +2,111 @@
   "schema": 1,
   "checked": "2026-12-20",
   "curriculum": "docs/plans/2026-12-20-meister-klarheit-ordnung-konzept.md",
+  "source_audit": "docs/meister-klarheit-ordnung-quellen.md",
   "audience": "Erwachsene",
   "subject": "klarheit-ordnung",
   "stage": "Stufe 1 (LB 1 & LB 3)",
   "core_lessons": 8,
   "optional_lessons": [],
   "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 und LB 3). Weitere Etappen (LB 2, 4, 5, 6) folgen gestuft bei stabilen Lektions-IDs.",
+  "sources": [
+    {
+      "id": "mcmains-kastner-2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072218/",
+      "title": "Interactions of Top-Down and Bottom-Up Mechanisms in Human Visual Cortex - PMC",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "hagger-2016",
+      "url": "https://kops.uni-konstanz.de/handle/123456789/38961",
+      "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "gollwitzer-sheeran-2006",
+      "url": "https://kops.uni-konstanz.de/handle/123456789/10973",
+      "title": "Implementation intentions and goal achievement : a meta-analysis of effects and processes",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "sheeran-2025",
+      "url": "https://kops.uni-konstanz.de/handle/123456789/69905",
+      "title": "The when and how of planning : Meta-analysis of the scope and components of implementation intentions in 642 tests",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "gardner-lally-2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+      "title": "Making health habitual: the psychology of ‘habit-formation’ and general practice - PMC",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "uba-reinigung",
+      "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt",
+      "title": "Weniger ist mehr: umweltfreundlich reinigen | Umweltbundesamt",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "apa-hoarding",
+      "url": "https://www.psychiatry.org/patients-families/hoarding-disorder/what-is-hoarding-disorder",
+      "title": "Psychiatry.org - What is Hoarding Disorder?",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "callewaert-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4249026/",
+      "title": "Microbial Odor Profile of Polyester and Cotton Clothes after a Fitness Session - PMC",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "laitala-2018",
+      "url": "https://www.mdpi.com/2071-1050/10/7/2524",
+      "title": "Does Use Matter? Comparison of Environmental Impacts of Clothing Based on Fiber Type",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "din-iso3758",
+      "url": "https://doi.org/10.31030/3516077",
+      "title": "DIN EN ISO 3758 - 2024-04 - DIN Media",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "ginetex-de",
+      "url": "https://ginetex.de/pflegekennzeichnung/pflegesymbole/",
+      "title": "Pflegesymbole - GINETEX GERMANY",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "uba-waschen",
+      "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel",
+      "title": "Klimabewusstes Wäschewaschen entlastet die Umwelt und spart Kosten | Umweltbundesamt",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "warentest-fein",
+      "url": "https://www.test.de/Feinwaschmittel-im-Test-4494903-4494880/",
+      "title": "Wäsche waschen: Was, wie, womit – ein Ratgeber | Stiftung Warentest",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "forum-waschen",
+      "url": "https://www.forum-waschen.de/",
+      "title": "Home - Forum Waschen",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "bzga-hygiene",
+      "url": "https://www.infektionsschutz.de/hygienetipps/haushaltshygiene/",
+      "title": "Haushaltshygiene",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "napper-thompson-2016",
+      "url": "https://pearl.plymouth.ac.uk/bms-research/1144",
+      "title": "\"Release of synthetic microplastic plastic fibres from domestic washing\" by Imogen E. Napper and Richard C. Thompson",
+      "checked": "2026-12-20"
+    }
+  ],
   "rows": [
     {
       "lb": 1,
@@ -46,21 +145,21 @@
     },
     {
       "lb": 3,
-      "competence": "Du entschlüsselst alle fünf Gruppen von DIN EN ISO 3758 nach dem Obergrenzen-Prinzip und triffst zu einem festen Textiletikett die passende Wasch-, Bleich- und Trocknungs-Entscheidung.",
+      "competence": "Du entschlüsselst alle fünf Gruppen von DIN EN ISO 3758:2024-04 (inkl. Bügelstufen 120 / 160 / 210 °C) nach dem Obergrenzen-Prinzip und triffst zu einem festen Textiletikett die passende Wasch-, Bleich- und Trocknungs-Entscheidung.",
       "lessons": ["pflegeetikett-iso-3758"],
       "status": "implemented",
       "evidence": "Erklärung (Text-/Struktur-Notation ohne Markenbildzeichen), SVG-Schaubild, Schnellcheck, Etikett-Werkstatt, Kontrastfall auf Level 2"
     },
     {
       "lb": 3,
-      "competence": "Du wählst passend zu Farbe, Faser und Etikett zwischen Voll-, Color- und ausdrücklich für Wolle/Seide freigegebenem Waschmittel, bestimmst anhand einer Dosiertabelle die korrekte Menge und begründest den Verzicht auf unnötige Weich-/Hygienespüler.",
+      "competence": "Du wählst passend zu Farbe, Faser und Etikett zwischen Voll-, Color- und ausdrücklich für Wolle/Seide freigegebenem Waschmittel, bestimmst anhand einer Dosiertabelle die korrekte Menge (inkl. UBA-Füllgraden) und begründest den Verzicht auf unnötige Zusätze.",
       "lessons": ["waschmittel-dosierung"],
       "status": "implemented",
       "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 3 (Etikett-, Programm-, Dosier- & Trocknungs-Prüfstand mit Beispiel-Dosiertabelle und 3 erreichbaren Zielen), Schnellcheck, Fallwerkstatt, Level 1 & 2"
     },
     {
       "lb": 3,
-      "competence": "Du trennst Alltagswäsche (20–40 °C) von Hygienetextilien (60 °C mit Vollwaschpulver), berücksichtigst volle Trommeln und wendest die monatliche 60-°C-Maschinenpflege plus Flusensieb-/Tür-Trocknung an.",
+      "competence": "Du trennst bunte Alltagswäsche (20–30 °C) und Weißwäsche (40 °C) von Hygienetextilien (60 °C mit Vollwaschpulver), schützt Fasern mechanisch und wendest regelmäßige 60-°C-Maschinenpflege (BZgA/BIÖG: alle 2 Wochen bzw. jede 5. Wäsche; UBA-Minimum: 1× monatlich) an.",
       "lessons": ["sortieren-temperatur-maschine"],
       "status": "supported",
       "evidence": "App bietet Temperatur- & Maschinen-Schaubild, Schnellcheck, Kreislauf-Werkstatt und Transferfälle (Level 1 & 2); die praktische Einrichtung der Körbe und regelmäßige Maschinenpflege erfolgen im eigenen Haushalt."

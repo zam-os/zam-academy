@@ -4,27 +4,39 @@ import { esc } from "./workshop";
 /**
  * Renders a live-updated inline SVG bar/step graphic for every lesson workshop
  * so learners immediately see which cases are assigned, checked, and solved.
+ * For classify workshops, `displayOrder` maps visible position `i` to the
+ * underlying entry index so selecting the first visible case lights up "Fall 1".
  */
 export function renderWorkshopViz(
   lesson: Lesson,
   choices: readonly number[],
   checkedResults: readonly boolean[] | null,
+  displayOrder?: readonly number[],
 ): string {
   const total = lesson.workshop.entries.length;
+  const order =
+    lesson.workshop.kind === "classify" && displayOrder && displayOrder.length === total
+      ? displayOrder
+      : lesson.workshop.entries.map((_, i) => i);
+
   const filled =
     lesson.workshop.kind === "timeline"
       ? total
-      : choices.filter((value) => value >= 0).length;
+      : order.filter((entryIdx) => (choices[entryIdx] ?? -1) >= 0).length;
   const correct = checkedResults ? checkedResults.filter(Boolean).length : 0;
 
   const slotW = Math.floor(580 / Math.max(1, total));
   const startX = 55;
-  const slots = lesson.workshop.entries
-    .map((_, i) => {
-      const x = startX + i * slotW;
+  const slots = order
+    .map((entryIdx, pos) => {
+      const x = startX + pos * slotW;
       const w = slotW - 10;
-      const isFilled = lesson.workshop.kind === "timeline" || (choices[i] ?? -1) >= 0;
-      const isCorrect = checkedResults ? checkedResults[i] : null;
+      const isFilled = lesson.workshop.kind === "timeline" || (choices[entryIdx] ?? -1) >= 0;
+      const isCorrect = checkedResults
+        ? lesson.workshop.kind === "timeline"
+          ? checkedResults[pos]
+          : checkedResults[entryIdx]
+        : null;
       const cls =
         isCorrect === true
           ? "svg-ok-fill"
@@ -37,7 +49,7 @@ export function renderWorkshopViz(
         isCorrect === true ? "✓" : isCorrect === false ? "✕" : isFilled ? "●" : "○";
       return `<g>
         <rect x="${x}" y="38" width="${w}" height="34" rx="8" class="${cls}" opacity="${isCorrect === null ? (isFilled ? "0.35" : "1") : "0.28"}"/>
-        <text x="${x + w / 2}" y="59" text-anchor="middle" class="svg-small-strong">${lesson.workshop.kind === "timeline" ? `Schritt ${i + 1}` : `Fall ${i + 1}`} ${mark}</text>
+        <text x="${x + w / 2}" y="59" text-anchor="middle" class="svg-small-strong">${lesson.workshop.kind === "timeline" ? `Schritt ${pos + 1}` : `Fall ${pos + 1}`} ${mark}</text>
       </g>`;
     })
     .join("");

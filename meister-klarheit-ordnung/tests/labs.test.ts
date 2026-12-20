@@ -10,6 +10,7 @@ import {
   evaluateLaundryGoals,
   INITIAL_LAUNDRY_INPUT,
   LAUNDRY_ITEMS,
+  PROGRAM_CAPACITY_KG,
   targetDoseMl,
   type DetergentType,
   type DryingMode,
@@ -26,6 +27,8 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
     expect(daily.meanWaitDays).toBe(0.5);
     expect(daily.meanBacklog).toBe(3);
     expect(daily.peakBacklog).toBe(6);
+    expect(daily.isStationaryWeekly).toBe(true);
+    expect(daily.resetsPerWeek).toBe(7);
 
     expect(weekly.meanWaitDays).toBe(3.5);
     expect(weekly.meanBacklog).toBe(21);
@@ -33,7 +36,7 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
     expect(weekly.meanBacklog / daily.meanBacklog).toBe(7);
   });
 
-  it("models Day-3 skip accurately: c = 6 leaves 6 indefinitely; c = 8 clears to 0 by Day 6", () => {
+  it("models Day-3 skip accurately and aligns active 7-day time with days[] sum", () => {
     const stuck = simulateFlow({
       ...INITIAL_FLOW_INPUT,
       arrivalsPerDay: 6,
@@ -42,6 +45,10 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
     });
     expect(stuck.days.map((d) => d.endOfDay)).toEqual([0, 0, 6, 6, 6, 6, 6]);
     expect(stuck.day6EndBacklog).toBe(6);
+    expect(stuck.isStationaryWeekly).toBe(false);
+    expect(stuck.weeklyActiveMinutes).toBe(
+      stuck.days.reduce((sum, d) => sum + d.activeMinutes, 0),
+    );
 
     const recovered = simulateFlow({
       ...INITIAL_FLOW_INPUT,
@@ -51,6 +58,9 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
     });
     expect(recovered.days.map((d) => d.endOfDay)).toEqual([0, 0, 6, 4, 2, 0, 0]);
     expect(recovered.day6EndBacklog).toBe(0);
+    expect(recovered.weeklyActiveMinutes).toBe(
+      recovered.days.reduce((sum, d) => sum + d.activeMinutes, 0),
+    );
   });
 
   it("produces finite readouts and valid SVGs across the sampled parameter grid", () => {
@@ -79,7 +89,7 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
     }
   });
 
-  it("starts with zero goals reached and proves all 3 goals reachable via witnesses", () => {
+  it("starts with zero goals reached and proves all 3 goals reachable (including Goal 3 setup boundary)", () => {
     expect(evaluateFlowGoals(INITIAL_FLOW_INPUT).every((g) => !g.reached)).toBe(true);
 
     // Witness Goal 1: low-backlog
@@ -96,17 +106,24 @@ describe("Hauptlabor 1 · Flow, WIP & Skip-Day Simulator", () => {
       )?.reached,
     ).toBe(true);
 
-    // Witness Goal 3: balanced-setup (T = 2 -> L_max = 12, weeklyActiveMinutes = 42 + 7 = 49 <= 50)
+    // Witness Goal 3: balanced-setup (T = 2, setup = 2 -> L_max = 12, Ø weekly = 49 <= 50)
     expect(
-      evaluateFlowGoals({ ...INITIAL_FLOW_INPUT, resetIntervalDays: 2 }).find(
+      evaluateFlowGoals({ ...INITIAL_FLOW_INPUT, resetIntervalDays: 2, setupMinutes: 2 }).find(
         (g) => g.id === "balanced-setup",
       )?.reached,
     ).toBe(true);
+
+    // Setup < 2 explicitly stated in goal text must not satisfy Goal 3
+    expect(
+      evaluateFlowGoals({ ...INITIAL_FLOW_INPUT, resetIntervalDays: 2, setupMinutes: 1.5 }).find(
+        (g) => g.id === "balanced-setup",
+      )?.reached,
+    ).toBe(false);
   });
 });
 
 describe("Hauptlabor 3 · Care Label, Dosing & Drying Checker", () => {
-  it("enforces wool-approved detergent, load limits, softener rules and drying restrictions", () => {
+  it("enforces wool-approved detergent, load limits, softener rules and strict label-only drying", () => {
     // Generic delicate detergent without wool approval must fail on wool sweater
     const genericOnWool = evaluateLaundry({
       itemId: "wool-sweater",
@@ -136,6 +153,57 @@ describe("Hauptlabor 3 · Care Label, Dosing & Drying Checker", () => {
     });
     expect(softenerOnTowels.compatible).toBe(false);
     expect(softenerOnTowels.issues.some((m) => m.includes("Weichspüler"))).toBe(true);
+
+    // Sports shirt label says line drying only -> flat drying must fail both label & Goal 3
+    const sportSpec = LAUNDRY_ITEMS.find((i) => i.id === "poly-sport")!;
+    const sportFlat: LaundryLabInput = {
+      itemId: "poly-sport",
+      program: "gentle",
+      tempC: 30,
+      detergent: "color",
+      softener: false,
+      hardness: "medium",
+      loadKg: 2.5,
+      doseMl: targetDoseMl(sportSpec, "medium", 2.5),
+      drying: "flat",
+    };
+    expect(evaluateLaundry(sportFlat).dryingOk).toBe(false);
+    expect(
+      evaluateLaundryGoals(sportFlat).find((g) => g.id === "sport-no-softener")?.reached,
+    ).toBe(false);
+  });
+
+  it("ensures every allowed (item, program) pair has a valid passing load (including color-shirts + gentle)", () => {
+    for (const item of LAUNDRY_ITEMS) {
+      for (const program of item.allowedPrograms) {
+        const cap = Math.min(PROGRAM_CAPACITY_KG[program], item.maxLoadKg);
+        const ev = evaluateLaundry({
+          itemId: item.id,
+          program,
+          tempC: item.minRecommendedTempC,
+          detergent: item.allowedDetergents[0],
+          softener: false,
+          hardness: "medium",
+          loadKg: cap,
+          doseMl: targetDoseMl(item, "medium", cap),
+          drying: item.allowedDrying[0],
+        });
+        expect(ev.loadOk, `${item.id} + ${program} at ${cap} kg`).toBe(true);
+        expect(ev.compatible, `${item.id} + ${program} compatible`).toBe(true);
+        expect(ev.dryingOk, `${item.id} + ${program} drying`).toBe(true);
+        expect(ev.issues).toHaveLength(0);
+      }
+    }
+  });
+
+  it("uses current DIN EN ISO 3758:2024-04 ironing temperatures (120 / 160 / 210 °C)", () => {
+    const irons = LAUNDRY_ITEMS.map((i) => i.labelSummary.iron).join(" | ");
+    expect(irons).toContain("120 °C");
+    expect(irons).toContain("160 °C");
+    expect(irons).toContain("210 °C");
+    expect(irons).not.toContain("110 °C");
+    expect(irons).not.toContain("150 °C");
+    expect(irons).not.toContain("200 °C");
   });
 
   it("produces finite readouts and valid SVGs across sampled inputs", () => {
@@ -154,7 +222,7 @@ describe("Hauptlabor 3 · Care Label, Dosing & Drying Checker", () => {
             detergent,
             softener: false,
             hardness: hardnesses[0],
-            loadKg: 2,
+            loadKg: 1.5,
             doseMl: 45,
             drying: dryings[0],
           };
@@ -171,7 +239,7 @@ describe("Hauptlabor 3 · Care Label, Dosing & Drying Checker", () => {
   it("starts with zero goals reached and proves all 3 goals reachable via witnesses", () => {
     expect(evaluateLaundryGoals(INITIAL_LAUNDRY_INPUT).every((g) => !g.reached)).toBe(true);
 
-    // Witness Goal 1: save-wool
+    // Witness Goal 1: save-wool (1.5 kg = ~1/5 of 7 kg drum)
     const woolSpec = LAUNDRY_ITEMS.find((i) => i.id === "wool-sweater")!;
     const woolWitness: LaundryLabInput = {
       itemId: "wool-sweater",

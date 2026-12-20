@@ -39,16 +39,17 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
       wash: "Woll-/Kaltwäsche max. 30 °C, sehr schonend",
       bleach: "Nicht bleichen",
       dry: "Kein Trockner · liegend trocknen",
-      iron: "Max. 110 °C, kein Dampfstoß",
+      iron: "Max. 120 °C (1 Punkt), kein Dampfstoß",
       decisiveKey: "dry",
-      decisiveNote: "Entscheidend: Proteinfaser (Wollwaschmittel nötig, max. 30 °C, liegend trocknen).",
+      decisiveNote:
+        "Entscheidend: Proteinfaser (Wollwaschmittel nötig, max. 30 °C, kleine Wollbeladung ca. 1/5, liegend trocknen).",
     },
     allowedPrograms: ["wool"],
     maxTempC: 30,
     minRecommendedTempC: 20,
     allowedDetergents: ["wool-approved"],
     allowSoftener: false,
-    maxLoadKg: 2,
+    maxLoadKg: 1.5,
     minEfficientLoadKg: 1,
     allowedDrying: ["flat"],
   },
@@ -58,12 +59,13 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
     fiber: "95 % Baumwolle, 5 % Elastan",
     soil: "normal",
     labelSummary: {
-      wash: "Normalwäsche max. 40 °C",
+      wash: "Normalwäsche max. 40 °C (Alltag 20–30 °C)",
       bleach: "Nicht bleichen",
       dry: "Leine oder Schontrocknen (1 Punkt)",
-      iron: "Max. 150 °C (auf links)",
+      iron: "Max. 160 °C (2 Punkte, auf links)",
       decisiveKey: "bleach",
-      decisiveNote: "Entscheidend: Nicht bleichen — Colorwaschmittel ohne Sauerstoffbleiche/Aufheller.",
+      decisiveNote:
+        "Entscheidend: Nicht bleichen — Colorwaschmittel ohne Sauerstoffbleiche und optische Aufheller wählen.",
     },
     allowedPrograms: ["normal", "gentle"],
     maxTempC: 40,
@@ -72,7 +74,7 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
     allowSoftener: false,
     maxLoadKg: 7,
     minEfficientLoadKg: 5,
-    allowedDrying: ["line", "flat", "tumble-low"],
+    allowedDrying: ["line", "tumble-low"],
   },
   {
     id: "white-towels",
@@ -83,9 +85,10 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
       wash: "Normalwäsche max. 60 °C",
       bleach: "Sauerstoffbleiche erlaubt",
       dry: "Leine oder Trockner normal",
-      iron: "Max. 200 °C",
+      iron: "Max. 210 °C (3 Punkte)",
       decisiveKey: "wash",
-      decisiveNote: "Entscheidend: Hygienewäsche bei 60 °C mit bleichmittelhaltigem Vollwaschpulver, ohne Weichspüler.",
+      decisiveNote:
+        "Entscheidend: Hygienewäsche bei 60 °C mit bleichmittelhaltigem Vollwaschpulver, volle Trommel, ohne Weichspüler.",
     },
     allowedPrograms: ["normal"],
     maxTempC: 60,
@@ -105,9 +108,10 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
       wash: "Pflegeleicht max. 30 °C",
       bleach: "Nicht bleichen",
       dry: "Kein Trockner · auf der Leine trocknen",
-      iron: "Nicht heiß bügeln (max. 110 °C)",
+      iron: "Nicht heiß bügeln (max. 120 °C / 1 Punkt)",
       decisiveKey: "dry",
-      decisiveNote: "Entscheidend: max. 30 °C Pflegeleicht, kein Weichspüler, kein Trockner (schützt Elastan & Funktion).",
+      decisiveNote:
+        "Entscheidend: max. 30 °C Pflegeleicht, kein Weichspüler, kein Trockner — an der Leine trocknen.",
     },
     allowedPrograms: ["gentle"],
     maxTempC: 30,
@@ -116,14 +120,18 @@ export const LAUNDRY_ITEMS: readonly LaundryItemSpec[] = [
     allowSoftener: false,
     maxLoadKg: 3.5,
     minEfficientLoadKg: 2,
-    allowedDrying: ["line", "flat"],
+    allowedDrying: ["line"],
   },
 ];
 
+/**
+ * Program capacities for a 7 kg machine aligned with UBA fill ratios:
+ * Normal = full (7 kg), Pflegeleicht = 1/2 (3.5 kg), Wolle = ~1/5 (1.5 kg on 0.5 kg steps).
+ */
 export const PROGRAM_CAPACITY_KG: Readonly<Record<WashProgram, number>> = {
   normal: 7,
   gentle: 3.5,
-  wool: 2,
+  wool: 1.5,
 };
 
 /** Example dosing table in ml for standard 4–5 kg load (normal vs. heavy soil). */
@@ -148,6 +156,8 @@ export interface LaundryLabInput {
 export interface LaundryEvaluation {
   readonly item: LaundryItemSpec;
   readonly programCapacityKg: number;
+  readonly effectiveMaxLoadKg: number;
+  readonly effectiveMinLoadKg: number;
   readonly recommendedDoseMl: number;
   readonly doseMinOkMl: number;
   readonly doseMaxOkMl: number;
@@ -193,6 +203,11 @@ export function targetDoseMl(
 export function evaluateLaundry(input: LaundryLabInput): LaundryEvaluation {
   const item = findLaundryItem(input.itemId);
   const programCapacityKg = PROGRAM_CAPACITY_KG[input.program];
+  const effectiveMaxLoadKg = Math.min(programCapacityKg, item.maxLoadKg);
+  const effectiveMinLoadKg =
+    effectiveMaxLoadKg >= item.maxLoadKg
+      ? item.minEfficientLoadKg
+      : Math.min(item.minEfficientLoadKg, Math.max(1, Math.floor(effectiveMaxLoadKg * 0.7 * 2) / 2));
   const loadKg = Number.isFinite(input.loadKg) ? Math.max(0.5, Math.min(8, input.loadKg)) : 1;
   const doseMl = Number.isFinite(input.doseMl) ? Math.max(10, Math.min(160, input.doseMl)) : 40;
 
@@ -223,7 +238,7 @@ export function evaluateLaundry(input: LaundryLabInput): LaundryEvaluation {
   if (!item.allowedDetergents.includes(input.detergent)) {
     if (item.id === "wool-sweater" && input.detergent === "delicate-generic") {
       issues.push(
-        "Allgemeines Feinwaschmittel ohne ausdrückliche Wollfreigabe ist riskant: viele Feinwaschmittel warnen selbst vor Wolle und Seide.",
+        "Allgemeines Feinwaschmittel ohne ausdrückliche Wollfreigabe ist riskant: Laut Stiftung Warentest (26. Juni 2024) warnen die meisten Feinwaschmittel selbst vor Wolle und Seide.",
       );
     } else if (item.id === "white-towels") {
       issues.push(
@@ -238,21 +253,21 @@ export function evaluateLaundry(input: LaundryLabInput): LaundryEvaluation {
   if (input.softener && !item.allowSoftener) {
     issues.push(
       item.id === "white-towels"
-        ? "Weichspüler legt sich auf Frottee, mindert die Saugfähigkeit und belastet Gewässer unnötig."
-        : "Weichspüler ist unnötig und kann Funktions- bzw. Wollfasern verkleben sowie Biofilme fördern.",
+        ? "Auf Weichspüler rät das UBA zu verzichten — er legt sich zudem auf Frottee und mindert die Saugfähigkeit."
+        : "Auf Weichspüler rät das UBA zu verzichten — er verklebt Funktions- bzw. Wollfasern und ist unnötig.",
     );
   }
 
   let loadOk = true;
-  if (loadKg > programCapacityKg || loadKg > item.maxLoadKg) {
+  if (loadKg > effectiveMaxLoadKg) {
     loadOk = false;
     issues.push(
-      `Beladung ${loadKg.toFixed(1).replace(".", ",")} kg überschreitet die Programmkapazität (max. ${Math.min(programCapacityKg, item.maxLoadKg).toFixed(1).replace(".", ",")} kg).`,
+      `Beladung ${loadKg.toFixed(1).replace(".", ",")} kg überschreitet die Programmkapazität (max. ${effectiveMaxLoadKg.toFixed(1).replace(".", ",")} kg).`,
     );
-  } else if (loadKg < item.minEfficientLoadKg) {
+  } else if (loadKg < effectiveMinLoadKg) {
     loadOk = false;
     issues.push(
-      `Trommel stark unterbeladen (${loadKg.toFixed(1).replace(".", ",")} kg): sammle bis mindestens ${item.minEfficientLoadKg.toFixed(1).replace(".", ",")} kg für effizientes Waschen.`,
+      `Trommel stark unterbeladen (${loadKg.toFixed(1).replace(".", ",")} kg): sammle für dieses Programm bis mindestens ${effectiveMinLoadKg.toFixed(1).replace(".", ",")} kg.`,
     );
   }
 
@@ -271,7 +286,7 @@ export function evaluateLaundry(input: LaundryLabInput): LaundryEvaluation {
     );
   } else if (doseStatus === "over") {
     notes.push(
-      `Überdosiert (${doseMl} ml statt ca. ${recommendedDoseMl} ml): Tensidrückstände in der Faser und unnötige Gewässerbelastung.`,
+      `Überdosiert (${doseMl} ml statt ca. ${recommendedDoseMl} ml): laut UBA kein besseres Waschergebnis, nur höhere Kosten und unnötige Gewässerbelastung.`,
     );
   } else {
     notes.push(
@@ -290,6 +305,8 @@ export function evaluateLaundry(input: LaundryLabInput): LaundryEvaluation {
   return {
     item,
     programCapacityKg,
+    effectiveMaxLoadKg,
+    effectiveMinLoadKg,
     recommendedDoseMl,
     doseMinOkMl,
     doseMaxOkMl,
@@ -311,16 +328,19 @@ export function evaluateLaundryGoals(input: LaundryLabInput): readonly LabGoalSt
   return [
     {
       id: "save-wool",
-      label: "Wollpullover schützen: Wollprogramm (≤ 30 °C), ausdrückliches Wollwaschmittel, max. 2 kg, passende Dosierung, kein Weichspüler und liegend trocknen.",
+      label:
+        "Wollpullover schützen: Wollprogramm (≤ 30 °C), ausdrückliches Wollwaschmittel, kleine Wollbeladung (max. 1,5 kg ≈ 1/5 Trommel), passende Dosierung, kein Weichspüler und liegend trocknen.",
       reached:
         input.itemId === "wool-sweater" &&
+        input.drying === "flat" &&
         ev.compatible &&
         ev.dryingOk &&
         ev.doseStatus === "ok",
     },
     {
       id: "hygiene-hard",
-      label: "Hygienewäsche bei hartem Wasser: weiße Handtücher bei 60 °C mit Vollwaschpulver, voller Beladung (≥ 5 kg), passender Hartwasser-Dosierung und ohne Weichspüler einstellen.",
+      label:
+        "Hygienewäsche bei hartem Wasser: weiße Handtücher bei 60 °C mit Vollwaschpulver, voller Beladung (≥ 5 kg), passender Hartwasser-Dosierung und ohne Weichspüler einstellen.",
       reached:
         input.itemId === "white-towels" &&
         input.hardness === "hard" &&
@@ -330,9 +350,11 @@ export function evaluateLaundryGoals(input: LaundryLabInput): readonly LabGoalSt
     },
     {
       id: "sport-no-softener",
-      label: "Laufshirt geruchsfrei & formstabil: Polyester-Laufshirt bei ≤ 30 °C Pflegeleicht, ohne Bleichmittel und Weichspüler, max. 3,5 kg, passend dosiert und an der Leine trocknen.",
+      label:
+        "Laufshirt geruchsfrei & formstabil: Polyester-Laufshirt bei ≤ 30 °C Pflegeleicht, ohne Bleichmittel und Weichspüler, max. 3,5 kg, passend dosiert und an der Leine trocknen.",
       reached:
         input.itemId === "poly-sport" &&
+        input.drying === "line" &&
         ev.compatible &&
         ev.dryingOk &&
         ev.doseStatus === "ok",

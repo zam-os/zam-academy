@@ -10,12 +10,18 @@ import { renderFigure } from "./figures";
 import { svgIcon } from "./figures/icons";
 import { bindLab, labHtml } from "./labs";
 import type { Lesson } from "./model/types";
+import { type FlowLabInput, INITIAL_FLOW_INPUT } from "./models/flow-lab";
+import { INITIAL_LAUNDRY_INPUT, type LaundryLabInput } from "./models/laundry-lab";
 import {
   completion,
   freshProgress,
+  hasExternalReset,
   isComplete,
   loadProgress,
+  RESET_EPOCH_KEY,
+  resetStoredProgress,
   saveProgress,
+  STORAGE_KEY,
   THEME_KEY,
   writingKey,
 } from "./storage/progress";
@@ -36,6 +42,8 @@ const initial = loadProgress();
 let progress = initial.progress;
 let persistent = initial.persistent;
 let view: "path" | "lesson" | "reference" = "path";
+let flowLabState: FlowLabInput = { ...INITIAL_FLOW_INPUT };
+let laundryLabState: LaundryLabInput = { ...INITIAL_LAUNDRY_INPUT };
 
 const main = document.querySelector<HTMLElement>("#main")!;
 const orders = new Map<string, number[]>();
@@ -47,8 +55,37 @@ const comparisons = new Map<string, string>();
 const rubricChecks = new Map<string, boolean[]>();
 const figureParts = new Map<string, number>();
 
-function persist(): void {
-  persistent = saveProgress(progress);
+function clearTransientUiState(): void {
+  orders.clear();
+  assignments.clear();
+  checkedResults.clear();
+  quizSelections.clear();
+  quizFeedbackText.clear();
+  comparisons.clear();
+  rubricChecks.clear();
+  figureParts.clear();
+  flowLabState = { ...INITIAL_FLOW_INPUT };
+  laundryLabState = { ...INITIAL_LAUNDRY_INPUT };
+}
+
+function handleExternalReset(notify = true): void {
+  const reloaded = loadProgress();
+  progress = reloaded.progress;
+  persistent = reloaded.persistent;
+  clearTransientUiState();
+  render();
+  if (notify) {
+    showToast("Lernstand und Texte wurden in einem anderen Tab gelöscht.", "info");
+  }
+}
+
+function persist(): boolean {
+  const res = saveProgress(progress);
+  persistent = res.persistent;
+  if (res.staleReset) {
+    handleExternalReset(true);
+    return false;
+  }
   const note = document.getElementById("storage-note");
   if (note) {
     note.textContent = persistent
@@ -56,6 +93,7 @@ function persist(): void {
       : "Speichern ist in diesem Browser gerade gesperrt. Dein Fortschritt bleibt nur bis zum Schließen erhalten.";
   }
   updateHeaderProgress();
+  return true;
 }
 
 function updateHeaderProgress(): void {
@@ -93,10 +131,14 @@ function setUrl(): void {
 
 function openLesson(id: string): void {
   if (!findLesson(id)) return;
+  if (hasExternalReset()) {
+    handleExternalReset(true);
+    return;
+  }
   progress.activeLessonId = id;
   view = "lesson";
   setUrl();
-  persist();
+  if (!persist()) return;
   render();
   window.scrollTo({ top: 0, behavior: "instant" });
   main.focus({ preventScroll: true });
@@ -176,7 +218,7 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall. Die interaktiven Labore in LB 1 und LB 3 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die interaktiven Labore in LB 1 und LB 3 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
       <p class="small">Hinweis zum Ausbau: Weitere Etappen (LB 2 Raumklima &amp; Chemiesicherheit, LB 4 Flecken &amp; Form, LB 5 Papier &amp; Digitale Ordnung, LB 6 Mental Load) folgen in den nächsten Ausbaustufen bei stabilen Lektions-IDs. Fortschritt und eigene Texte bleiben nur lokal in diesem Browserprofil.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
@@ -199,10 +241,18 @@ function getWorkshopChoices(lesson: Lesson): number[] {
   return assigned;
 }
 
+function classifyDisplayOrder(lesson: Lesson): number[] {
+  return shuffle(
+    lesson.workshop.entries.map((_, idx) => idx),
+    `${lesson.id}:work`,
+  );
+}
+
 function renderWorkshop(lesson: Lesson): string {
   const work = lesson.workshop;
   const choices = getWorkshopChoices(lesson);
   const results = checkedResults.get(lesson.id) ?? null;
+  const displayOrder = work.kind === "classify" ? classifyDisplayOrder(lesson) : undefined;
 
   const body =
     work.kind === "timeline"
@@ -222,17 +272,15 @@ function renderWorkshop(lesson: Lesson): string {
             </li>`;
           })
           .join("")}</ol>`
-      : `<div>${shuffle(
-          work.entries.map((entry, idx) => ({ entry, idx })),
-          `${lesson.id}:work`,
-        )
-          .map(({ entry, idx }) => {
+      : `<div>${(displayOrder ?? [])
+          .map((idx, pos) => {
+            const entry = work.entries[idx];
             const val = choices[idx] ?? -1;
             const fb = results
               ? `<p class="case-feedback">${results[idx] ? "✓ Richtig." : "✕ Noch einmal prüfen."} ${esc(entry.feedback)}</p>`
               : "";
             return `<div class="work-row">
-              <div><label for="case-${idx}">${esc(entry.text)}</label>${fb}</div>
+              <div><label for="case-${idx}"><strong>Fall ${pos + 1}:</strong> ${esc(entry.text)}</label>${fb}</div>
               <select id="case-${idx}" data-case="${idx}">
                 <option value="-1" ${val === -1 ? "selected" : ""}>Zuordnung wählen</option>
                 ${(work.categories ?? []).map((cat, cIdx) => `<option value="${cIdx}" ${val === cIdx ? "selected" : ""}>${esc(cat)}</option>`).join("")}
@@ -243,18 +291,18 @@ function renderWorkshop(lesson: Lesson): string {
 
   const statusMsg = results
     ? results.every(Boolean)
-      ? `<p class="feedback ok" role="status">Alle Fälle richtig gelöst.</p>`
-      : `<p class="feedback warn" role="status">Mindestens ein Eintrag passt noch nicht — prüfe die Hinweise oben.</p>`
-    : `<p class="small" role="status">Ordne alle Einträge zu und klicke auf „Werkstatt prüfen“.</p>`;
+      ? `<p id="workshop-status" class="feedback ok" role="status">Alle Fälle richtig gelöst.</p>`
+      : `<p id="workshop-status" class="feedback warn" role="status">Mindestens ein Eintrag passt noch nicht — prüfe die Hinweise oben.</p>`
+    : `<p id="workshop-status" class="small" role="status">Ordne alle Einträge zu und klicke auf „Werkstatt prüfen“.</p>`;
 
-  return `<section class="panel" aria-labelledby="workshop-heading">
+  return `<section class="panel" id="workshop-panel" aria-labelledby="workshop-heading">
     <div class="panel-heading">
       <span class="eyebrow eyebrow-icon">${svgIcon("layers", 14)} 02 · WERKSTATT</span>
       <span class="done-mark">${progress.workshopDone.includes(lesson.id) ? "✓ Gelöst" : ""}</span>
     </div>
     <h2 id="workshop-heading">${esc(work.title)}</h2>
     <p>${esc(work.instruction)}</p>
-    ${renderWorkshopViz(lesson, choices, results)}
+    ${renderWorkshopViz(lesson, choices, results, displayOrder)}
     ${body}
     <div class="self-actions">
       <button type="button" class="button accent" id="check-workshop">Werkstatt prüfen</button>
@@ -327,6 +375,7 @@ function renderLesson(): string {
   const selectedQuiz = quizSelections.get(lesson.id);
   const qfb = quizFeedbackText.get(lesson.id);
   const figSel = figureParts.get(lesson.figureId) ?? 0;
+  const l2Done = progress.writingDone.includes(writingKey(lesson.id, 2));
 
   return `<article data-lb="${lesson.lb}">
     <div class="lesson-top">
@@ -345,6 +394,7 @@ function renderLesson(): string {
         <span class="${progress.quizDone.includes(lesson.id) ? "done" : ""}">${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</span>
         <span class="${progress.workshopDone.includes(lesson.id) ? "done" : ""}">${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt</span>
         <span class="${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "done" : ""}">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 begründet</span>
+        <span class="${l2Done ? "done" : ""}">${l2Done ? "✓" : "○"} Level 2 Transfer (optional)</span>
       </div>
     </header>
 
@@ -358,7 +408,7 @@ function renderLesson(): string {
     </section>
 
     ${renderFigure(lesson.figureId, figSel)}
-    ${lesson.lab ? labHtml(lesson.lab) : ""}
+    ${lesson.lab ? labHtml(lesson.lab, flowLabState, laundryLabState) : ""}
 
     <section class="panel" aria-labelledby="quiz-heading">
       <div class="panel-heading">
@@ -490,16 +540,9 @@ function showResetModal(): void {
     </div>`,
   );
   modal.querySelector("#confirm-reset")?.addEventListener("click", () => {
+    resetStoredProgress();
     progress = freshProgress();
-    orders.clear();
-    assignments.clear();
-    checkedResults.clear();
-    quizSelections.clear();
-    quizFeedbackText.clear();
-    comparisons.clear();
-    rubricChecks.clear();
-    figureParts.clear();
-    persist();
+    clearTransientUiState();
     modal.remove();
     render();
     showToast("Lernstand und eigene Texte wurden gelöscht.", "info");
@@ -508,15 +551,21 @@ function showResetModal(): void {
 
 function bindLessonEvents(): void {
   const lesson = findLesson(progress.activeLessonId) ?? LESSONS[0];
+  const displayOrder =
+    lesson.workshop.kind === "classify" ? classifyDisplayOrder(lesson) : undefined;
 
   main.querySelector("#back-to-path")?.addEventListener("click", () => switchView("path"));
   main.querySelector("#finish-to-path")?.addEventListener("click", () => switchView("path"));
 
   main.querySelectorAll<HTMLButtonElement>("[data-level]").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (hasExternalReset()) {
+        handleExternalReset(true);
+        return;
+      }
       progress.level = btn.dataset.level === "2" ? 2 : 1;
       setUrl();
-      persist();
+      if (!persist()) return;
       render();
     });
   });
@@ -545,7 +594,18 @@ function bindLessonEvents(): void {
   };
   bindFigureControls();
 
-  if (lesson.lab) bindLab(lesson.lab, main);
+  if (lesson.lab) {
+    bindLab(
+      lesson.lab,
+      main,
+      (nextFlow) => {
+        flowLabState = nextFlow;
+      },
+      (nextLaundry) => {
+        laundryLabState = nextLaundry;
+      },
+    );
+  }
 
   // Quiz
   main.querySelector<HTMLFormElement>("#quiz-form")?.addEventListener("submit", (e) => {
@@ -561,7 +621,7 @@ function bindLessonEvents(): void {
     const ok = val === 0;
     if (ok) {
       addOnce(progress.quizDone, lesson.id);
-      persist();
+      if (!persist()) return;
     }
     quizFeedbackText.set(lesson.id, {
       ok,
@@ -576,8 +636,17 @@ function bindLessonEvents(): void {
       const choices = getWorkshopChoices(lesson);
       choices[Number(sel.dataset.case)] = Number(sel.value);
       checkedResults.delete(lesson.id);
-      const viz = main.querySelector(".workshop-viz");
-      if (viz) viz.outerHTML = renderWorkshopViz(lesson, choices, null);
+      const panel = main.querySelector("#workshop-panel");
+      if (panel) {
+        panel.querySelectorAll(".case-feedback").forEach((el) => el.remove());
+        const status = panel.querySelector("#workshop-status");
+        if (status) {
+          status.className = "small";
+          status.textContent = "Auswahl geändert — klicke erneut auf „Werkstatt prüfen“.";
+        }
+        const viz = panel.querySelector(".workshop-viz");
+        if (viz) viz.outerHTML = renderWorkshopViz(lesson, choices, null, displayOrder);
+      }
     });
   });
 
@@ -601,7 +670,7 @@ function bindLessonEvents(): void {
     checkedResults.set(lesson.id, res);
     if (res.every(Boolean)) {
       addOnce(progress.workshopDone, lesson.id);
-      persist();
+      if (!persist()) return;
       showToast("Werkstatt abgeschlossen.", "success");
     }
     render();
@@ -611,6 +680,10 @@ function bindLessonEvents(): void {
   const key = writingKey(lesson.id, progress.level);
   main.querySelector<HTMLTextAreaElement>("#draft")?.addEventListener("input", (e) => {
     const value = (e.target as HTMLTextAreaElement).value;
+    if (hasExternalReset()) {
+      handleExternalReset(true);
+      return;
+    }
     progress.drafts[key] = value;
     progress.writingDone = progress.writingDone.filter((item) => item !== key);
     comparisons.delete(key);
@@ -649,7 +722,7 @@ function bindLessonEvents(): void {
     const arr = rubricChecks.get(key) ?? [false, false, false];
     if (!canAcceptSelfAssessment(progress.drafts[key] ?? "", arr)) return;
     addOnce(progress.writingDone, key);
-    persist();
+    if (!persist()) return;
     showToast("Eigene Einschätzung gespeichert.", "success");
     render();
   });
@@ -704,11 +777,20 @@ document.getElementById("theme")?.addEventListener("click", () => {
   } catch {}
 });
 
+window.addEventListener("storage", (e) => {
+  if (e.key === RESET_EPOCH_KEY || (e.key === STORAGE_KEY && e.newValue === null)) {
+    handleExternalReset(true);
+  } else if (e.key === STORAGE_KEY && e.newValue !== null) {
+    const reloaded = loadProgress();
+    progress = reloaded.progress;
+    render();
+  }
+});
+
 window.addEventListener("hashchange", () => {
   applyDeepLink();
   render();
 });
 
 applyDeepLink();
-persist();
 render();

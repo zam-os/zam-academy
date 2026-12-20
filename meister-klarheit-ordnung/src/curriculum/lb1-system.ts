@@ -95,13 +95,13 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["destatis-zve", "uba-reinigung"],
+    sourceIds: ["mcmains-kastner-2011", "hagger-2016"],
   },
 
   {
     id: "fluss-und-wip",
     lb: 1,
-    title: "Ordnung als Fluss (L = λ · T / 2), 5S und Sicherheitsgrenzen",
+    title: "Ordnung als Fluss (Little’s Law), 5S und Sicherheitsgrenzen",
     subtitle: "Little’s Law · WIP-Limits · Batching · Kindersicherheit",
     intro:
       "Wer nur am Wochenende aufräumt, kämpft gegen ein einfaches Gesetz der Warteschlangentheorie. Wenn du Durchlaufzeit, Behältergrenzen, volle Maschinen und Sicherheitsregeln sauber trennst, bleiben Flächen dauerhaft frei.",
@@ -124,7 +124,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         "Der Bestand bleibt gleich, weil über sieben Tage insgesamt 42 Teile anfallen.",
       ],
       explanation:
-        "Little’s Law (L = λ · T / 2) beschreibt den Bestand im System, nicht die Gesamtmenge der Ankünfte und nicht ohne Weiteres die Rüstzeit.",
+        "Little’s Law lautet allgemein L = λ · W; bei periodischem Reset alle T Tage gilt W = T / 2 und damit L = λ · T / 2. Das Gesetz beschreibt den Bestand im System, nicht die Gesamtmenge der Ankünfte und nicht ohne Weiteres die Rüstzeit.",
     },
     workshop: {
       kind: "classify",
@@ -197,7 +197,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["destatis-zve", "uba-reinigung", "uba-waschen"],
+    sourceIds: ["uba-reinigung", "uba-waschen", "gardner-lally-2012"],
   },
 
   {
@@ -209,7 +209,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
       "Gute Systeme beweisen sich nicht an sonnigen Samstagen, sondern an einem grauen Dienstag nach Überstunden. Mit einem klaren Auslöser, einer 3-Minuten-Minimalstufe und ruhigem Wiederanknüpfen bricht deine Ordnung nicht mehr weg.",
     paragraphs: [
       "Vage Vorsätze wie „Ich will abends ordentlicher sein“ verpuffen im Alltag regelmäßig. Deutlich wirksamer sind Wenn-Dann-Pläne (Implementation Intentions): Du koppelst eine konkrete Handlung an ein festes Alltagsereignis, etwa „Wenn abends die Spülmaschine eingeschaltet wird, stelle ich den Timer auf 12 Minuten und setze Küche, Tisch und Flur zurück“. Meta-Analysen bestätigen mittlere bis deutliche Effekte solcher Pläne auf die Zielerreichung (Gollwitzer & Sheeran: d = 0,65 in 94 Tests; Sheeran, Listrom & Gollwitzer 2025: d = 0,27 bis 0,66 über 642 Tests).",
-      "Entscheidend für realistische Erwartungen ist der Blick auf die Gewohnheitsforschung: In der bekannten Feldstudie von Lally et al. (Tabelle 2) lag der Median bis zum Erreichen von 95 % der individuellen Automatizitäts-Asymptote bei 66 Tagen (modelliert aus 84 Beobachtungstagen bei 39 Teilnehmenden mit guter Kurvenanpassung für Alltagsroutinen; Spannweite 18 bis 254 Tage). Zwei Lehren sind Gold wert: Erstens gibt es keine magische „21-Tage-Grenze“. Zweitens zerstört ein einzelner ausgelassener Tag den Fortschritt nicht wesentlich — solange du am nächsten Auslöser ruhig wieder anknüpfst.",
+      "Entscheidend für realistische Erwartungen ist der Blick auf die Gewohnheitsforschung: In der bekannten Feldstudie von Lally et al. (2010; praxisnah zusammengefasst von Gardner, Lally & Wardle, 2012) lag der Median bis zum Erreichen von 95 % der individuellen Automatizitäts-Asymptote bei 66 Tagen (modelliert aus 84 Beobachtungstagen bei 39 Teilnehmenden mit guter Kurvenanpassung für Alltagsroutinen; Spannweite 18 bis 254 Tage). Zwei Lehren sind Gold wert: Erstens gibt es keine magische „21-Tage-Grenze“. Zweitens zerstört ein einzelner ausgelassener Tag den Fortschritt nicht wesentlich — solange du am nächsten Auslöser ruhig wieder anknüpfst.",
       "Damit aus einem schlechten Tag keine Abwärtsspirale wird, steht allen Lernenden der 3-Minuten-Niedrigenergie-Modus offen (benannt nach Zeit und Energie, nicht nach einer Diagnose): Wenn du krank, erschöpft oder spät dran bist, schützt du nur drei Kernpunkte — offener Müll weg, Geschirr in die Spüle oder Maschine, saubere Kleidung für morgen bereitlegen. Alles andere wartet ohne Schuldgefühl auf einen normalen Tag.",
     ],
     takeaway:
@@ -234,25 +234,25 @@ export const LB1_LESSONS: readonly Lesson[] = [
         "Sortiere die vier Schritte des abendlichen Resets so, dass die wichtigsten Hygiene- und Funktionsflächen zuerst frei werden und keine Reibung entsteht.",
       entries: [
         {
-          text: "1. Auslöser nutzen (z. B. Abendessen beendet) und sichtbaren Müll sowie Verpackungen direkt entsorgen.",
+          text: "Auslöser nutzen (z. B. Abendessen beendet) und sichtbaren Müll sowie Verpackungen direkt entsorgen.",
           target: 0,
           feedback:
             "Müll und Verpackungen sofort zu entfernen schafft Raum und verhindert Gerüche.",
         },
         {
-          text: "2. Geschirr in die Spülmaschine räumen und die Küchen-Arbeitsfläche feucht abwischen.",
+          text: "Geschirr in die Spülmaschine räumen und die Küchen-Arbeitsfläche feucht abwischen.",
           target: 1,
           feedback:
             "Eine freie, saubere Küche sichert Hygiene und einen reibungslosen Start am nächsten Morgen.",
         },
         {
-          text: "3. Esstisch und Flur-Eingang in ihre festen Heimatplätze zurücksetzen (Postkorb, Schlüssel, Schuhe).",
+          text: "Esstisch und Flur-Eingang in ihre festen Heimatplätze zurücksetzen (Postkorb, Schlüssel, Schuhe).",
           target: 2,
           feedback:
             "Das räumt die wichtigsten Sichtachsen im Wohn- und Eingangsbereich frei.",
         },
         {
-          text: "4. Kleidung für den nächsten Morgen kurz prüfen und bereitlegen (oder im 3-Minuten-Modus direkt nach Schritt 2 erledigen).",
+          text: "Kleidung für den nächsten Morgen kurz prüfen und bereitlegen (oder im 3-Minuten-Modus direkt nach dem Geschirr erledigen).",
           target: 3,
           feedback:
             "So entfällt morgendlicher Such- und Entscheidungsstress.",
@@ -266,7 +266,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         hints: [
           "Benenne einen präzisen täglichen Auslöser (Wann/Wo?).",
           "Nenne 2–3 konkrete Handgriffe für die 12-Minuten-Version.",
-          "Streicht die 3-Minuten-Version konsequent auf den unverzichtbaren Kern zusammen?",
+          "Ist die 3-Minuten-Version konsequent auf den unverzichtbaren Kern zusammengestrichen?",
         ],
         model:
           "Normaltag (12 min): Wenn ich abends nach dem Essen meinen Teller in die Küche trage, stelle ich einen 12-Minuten-Timer, räume Geschirr ein, wische die Arbeitsfläche frei und lege Post sowie Schlüssel in den Flurkorb. Niedrigenergie-Tag (3 min): Wenn ich erst nach 21 Uhr erschöpft heimkomme, entsorge ich nur Essensreste/Müll, stelle benutztes Geschirr in die Maschine und lege ein frisches Oberteil für morgen bereit.",
@@ -293,7 +293,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["destatis-zve"],
+    sourceIds: ["gollwitzer-sheeran-2006", "sheeran-2025", "gardner-lally-2012"],
   },
 
   {
@@ -304,7 +304,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
     intro:
       "Aufräumen allein hilft kaum, wenn mehr Dinge in die Wohnung fließen als sie verlassen. Mit klaren Entscheidungskriterien, einer einfachen Zufluss-Bremse und ehrlichen Grenzen wird dein Lebensraum dauerhaft leichter.",
     paragraphs: [
-      "In Little’s Law (L = λ · T / 2) gibt es neben der kürzeren Verweildauer eine zweite starke Stellschraube: die Ankunftsrate λ. Viele Haushalte entrümpeln einmal pro Jahr mühsam mehrere Kisten, lassen aber jede Woche Werbepost, Gratisbeigaben, Spontankäufe und unpassende Schnäppchen ungefiltert herein. Zwei schlichte Regeln bremsen den Zufluss direkt an der Haustür: ein „Keine Werbung“-Hinweis am Briefkasten, eine 48-Stunden-Pause vor nicht notwendigen Käufen und das Prinzip Ein-Rein-Ein-Raus für volle Kategorien (Kleidung, Tassen, Kabel).",
+      "In Little’s Law (L = λ · W, bei periodischem Reset alle T Tage L = λ · T / 2) gibt es neben der kürzeren Verweildauer eine zweite starke Stellschraube: die Ankunftsrate λ. Viele Haushalte entrümpeln einmal pro Jahr mühsam mehrere Kisten, lassen aber jede Woche Werbepost, Gratisbeigaben, Spontankäufe und unpassende Schnäppchen ungefiltert herein. Drei schlichte Regeln bremsen den Zufluss direkt an der Haustür: ein „Keine Werbung“-Hinweis am Briefkasten, eine 48-Stunden-Pause vor nicht notwendigen Käufen und das Prinzip Ein-Rein-Ein-Raus für volle Kategorien (Kleidung, Tassen, Kabel).",
       "Beim Aussortieren blockiert oft die Sunk-Cost-Falle: „Das Gerät war teuer, das kann ich nicht weggeben.“ Wirtschaftlich ist dieses Geld aber bereits ausgegeben — der Gegenstand zahlt dir nichts zurück, indem er Platz, Reinigungszeit und Aufmerksamkeit bindet. Sachliche Fragen lösen Schuldgefühle ab: Habe ich es in den letzten 12 Monaten genutzt? Passt es zu meinem heutigen Leben? Hält es den Alltag funktional — oder bindet es nur Pflegezeit?",
       "Gleichzeitig gehört eine faire, menschliche Grenze zu diesem Thema: Gelegentliche Überforderung kennt fast jeder Erwachsene. Wenn es dir jedoch anhaltend sehr schwerfällt, Dinge wegzugeben, und du deshalb etwa deine Küche, deinen Esstisch oder dein Bett kaum noch wie vorgesehen nutzen kannst, kannst du dir frühzeitig Unterstützung holen — lange bevor eine Wohnung gesundheitsgefährdend wird (APA). Deine Hausarztpraxis oder eine psychotherapeutische Sprechstunde ist dafür eine mögliche erste Anlaufstelle.",
     ],
@@ -395,6 +395,6 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["apa-hoarding", "destatis-zve"],
+    sourceIds: ["apa-hoarding", "mcmains-kastner-2011"],
   },
 ];

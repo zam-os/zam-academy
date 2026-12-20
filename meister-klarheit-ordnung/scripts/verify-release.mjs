@@ -12,7 +12,7 @@ const html = readFileSync(join(root, "dist/index.html"));
 assert.deepEqual(execFileSync("unzip", ["-p", zip, `${name}/${name}.html`]), html);
 assert.doesNotMatch(
   html.toString(),
-  /<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet["']|@import\s|<img[^>]+src=["']https?:/i,
+  /<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet["']|@import\s|<img[^>]+src=["']https?:|<iframe\b|<video\b|url\(\s*["']?https?:/i,
 );
 const entries = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" }).trim().split("\n");
 for (const file of [

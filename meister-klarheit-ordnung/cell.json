@@ -13,9 +13,29 @@
       "label": "ZAM Academy · Meister der Klarheit und Ordnung"
     },
     {
-      "uri": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel",
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072218/",
       "checked": "2026-12-20",
-      "label": "Umweltbundesamt · Klimabewusstes Wäschewaschen"
+      "label": "McMains & Kastner (2011) · Human Visual Cortex (PMC)"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/handle/123456789/38961",
+      "checked": "2026-12-20",
+      "label": "Hagger et al. (2016) · Ego-Depletion Multilab Replication (KOPS)"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/handle/123456789/10973",
+      "checked": "2026-12-20",
+      "label": "Gollwitzer & Sheeran (2006) · Implementation Intentions (KOPS)"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/handle/123456789/69905",
+      "checked": "2026-12-20",
+      "label": "Sheeran, Listrom & Gollwitzer (2025) · Implementation Intentions (KOPS)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+      "checked": "2026-12-20",
+      "label": "Gardner, Lally & Wardle (2012) · Making Health Habitual (PMC)"
     },
     {
       "uri": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt",
@@ -23,15 +43,60 @@
       "label": "Umweltbundesamt · Umweltfreundlich reinigen"
     },
     {
+      "uri": "https://www.psychiatry.org/patients-families/hoarding-disorder/what-is-hoarding-disorder",
+      "checked": "2026-12-20",
+      "label": "APA · What is Hoarding Disorder?"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4249026/",
+      "checked": "2026-12-20",
+      "label": "Callewaert et al. (2014) · Microbial Odor Profile of Polyester and Cotton (PMC)"
+    },
+    {
+      "uri": "https://www.mdpi.com/2071-1050/10/7/2524",
+      "checked": "2026-12-20",
+      "label": "Laitala, Klepp & Henry (2018) · Environmental Impacts of Clothing by Fiber Type"
+    },
+    {
+      "uri": "https://doi.org/10.31030/3516077",
+      "checked": "2026-12-20",
+      "label": "DIN EN ISO 3758:2024-04 · Pflegekennzeichnungs-Code mit Symbolen"
+    },
+    {
       "uri": "https://ginetex.de/pflegekennzeichnung/pflegesymbole/",
       "checked": "2026-12-20",
-      "label": "GINETEX Germany · Pflegesymbole nach DIN EN ISO 3758"
+      "label": "GINETEX Germany · Pflegesymbole (120 / 160 / 210 °C)"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel",
+      "checked": "2026-12-20",
+      "label": "Umweltbundesamt · Klimabewusstes Wäschewaschen"
+    },
+    {
+      "uri": "https://www.test.de/Feinwaschmittel-im-Test-4494903-4494880/",
+      "checked": "2026-12-20",
+      "label": "Stiftung Warentest (26.06.2024) · Feinwaschmittel-Test"
+    },
+    {
+      "uri": "https://www.infektionsschutz.de/hygienetipps/haushaltshygiene/",
+      "checked": "2026-12-20",
+      "label": "BZgA / BIÖG · Haushaltshygiene"
+    },
+    {
+      "uri": "https://www.forum-waschen.de/",
+      "checked": "2026-12-20",
+      "label": "Forum Waschen · Nachhaltiges Waschen und Reinigen"
+    },
+    {
+      "uri": "https://pearl.plymouth.ac.uk/bms-research/1144",
+      "checked": "2026-12-20",
+      "label": "Napper & Thompson (2016) · Synthetic Microplastic Fibres (PEARL)"
     }
   ],
   "atoms": [
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XG",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XG",
+      "id": "01MAAN06QDZVDM5QMNM8DD55ED",
+      "atom_uri": "urn:zam:atom:01MAAN06QDZVDM5QMNM8DD55ED",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-visuelle-ruhe",
       "title": "Visuelle Ruhe, kognitive Auslagerung und Umgebungsreibung",
@@ -50,7 +115,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XR",
+          "id": "01MAAN06QD3MM0A4652XYB0ESM",
           "slug": "mko-visuelle-ruhe-reizkonkurrenz",
           "language": "de",
           "tier": "tier1_fast",
@@ -80,7 +145,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XS",
+          "id": "01MAAN06QDHQ61M2XRS1YJFPFT",
           "slug": "mko-visuelle-ruhe-offloading",
           "language": "de",
           "tier": "tier1_fast",
@@ -110,7 +175,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XT",
+          "id": "01MAAN06QDGH4JBTTF9PNW53WT",
           "slug": "mko-visuelle-ruhe-reibung",
           "language": "de",
           "tier": "tier2_recall",
@@ -132,7 +197,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XV",
+          "id": "01MAAN06QDD9FRGMPYRCEVTE20",
           "slug": "mko-visuelle-ruhe-homeoffice",
           "language": "de",
           "tier": "tier2_recall",
@@ -156,8 +221,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XH",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XH",
+      "id": "01MAAN06QD6BTRSWMTY2DNKNG1",
+      "atom_uri": "urn:zam:atom:01MAAN06QD6BTRSWMTY2DNKNG1",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-fluss-und-wip",
       "title": "Ordnung als Fluss, WIP-Limits, Batching und Sicherheitsgrenze",
@@ -167,7 +232,7 @@
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=fluss-und-wip",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XG",
+          "atom_id": "01MAAN06QDZVDM5QMNM8DD55ED",
           "type": "hard",
           "rationale": "Flusssteuerung und WIP-Limits bauen auf visueller Ruhe und niedriger Startreibung auf."
         }
@@ -182,7 +247,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XW",
+          "id": "01MAAN06QD2J1QCE5R9A6B36GN",
           "slug": "mko-fluss-bestand",
           "language": "de",
           "tier": "tier1_fast",
@@ -191,7 +256,7 @@
           "concept": "Der mittlere sichtbare Bestand sinkt um den Faktor 7 von 21 auf 3 Teile.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=fluss-und-wip",
           "materiality": "material",
-          "sample_solution": "Nach Little’s Law (L = λ · T / 2) sinkt der mittlere Rückstau proportional zum Intervall T, während aktive Zeit zusätzlich von Rüstzeiten abhängt.",
+          "sample_solution": "Nach Little’s Law (L = λ · W, bei periodischem Reset W = T / 2 → L = λ · T / 2) sinkt der mittlere Rückstau proportional zum Intervall T, während die aktive Zeit zusätzlich von Rüstzeiten abhängt.",
           "choice_distractors": [
             {
               "text": "Die reine Arbeitszeit fällt ohne Rüstkosten immer um exakt 85 Prozent.",
@@ -212,7 +277,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XX",
+          "id": "01MAAN06QDTJ1Z56FZ2XNCTWBE",
           "slug": "mko-fluss-kindersicherheit",
           "language": "de",
           "tier": "tier1_fast",
@@ -242,7 +307,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XY",
+          "id": "01MAAN06QD6H1XQ5SHWSCMSW7J",
           "slug": "mko-fluss-ausfalltag",
           "language": "de",
           "tier": "tier2_recall",
@@ -264,7 +329,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5XZ",
+          "id": "01MAAN06QDAGN1KHYFD5GSBY8X",
           "slug": "mko-fluss-batching",
           "language": "de",
           "tier": "tier2_recall",
@@ -288,8 +353,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XJ",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XJ",
+      "id": "01MAAN06QDHZ4FYK8CYYKEX46V",
+      "atom_uri": "urn:zam:atom:01MAAN06QDHZ4FYK8CYYKEX46V",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-tagesreset-notfall",
       "title": "12-Minuten-Tagesreset, 3-Minuten-Modus und Wiederanknüpfen",
@@ -299,7 +364,7 @@
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=tagesreset-notfall",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XH",
+          "atom_id": "01MAAN06QD6BTRSWMTY2DNKNG1",
           "type": "hard",
           "rationale": "Kurze Resets und Ausfalltag-Strategien setzen das Flussprinzip aus dem vorigen Atom um."
         }
@@ -314,7 +379,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y0",
+          "id": "01MAAN06QDA778V76KV9908GM0",
           "slug": "mko-reset-wenndann",
           "language": "de",
           "tier": "tier1_fast",
@@ -344,37 +409,37 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y1",
+          "id": "01MAAN06QD8XDNF140R99VGWTB",
           "slug": "mko-reset-notfallmodus",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 3,
-          "question": "Du kommst spät und völlig erschöpft heim. Was sichert der 3-Minuten-Niedrigenergie-Modus?",
-          "concept": "Müll entfernen, Geschirr in Spüle oder Maschine stellen, Kleidung für morgen bereitlegen.",
+          "question": "Welches Ziel verfolgt der 3-Minuten-Niedrigenergie-Modus an völlig erschöpften Tagen?",
+          "concept": "Er schützt nur den Hygiene- und Morgen-Kern, damit die Routine nicht ganz abbricht.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=tagesreset-notfall",
           "materiality": "material",
-          "sample_solution": "Die Minimalstufe hält Hygiene und den nächsten Morgen stabil, ohne die Routine ganz abzubrechen.",
+          "sample_solution": "Nur Müll weg, Geschirr in Spüle oder Maschine und Kleidung für morgen bereitlegen — ohne Perfektionsdruck und ohne Komplettabbruch.",
           "choice_distractors": [
             {
-              "text": "Alles komplett liegen lassen und erst am Wochenende einen Großputz starten.",
+              "text": "Er verschiebt sämtliche Hausarbeit gesammelt auf einen dreistündigen Wochenend-Großputz.",
               "reason": "Fördert das Alles-oder-Nichts-Muster und starken Rückstau."
             },
             {
-              "text": "Zuerst Dekoration abstauben und Schubladen neu falten.",
+              "text": "Er ordnet zuerst Dekoration und Schränke, bevor Küche und Müll versorgt werden.",
               "reason": "Bindet knappe Energie an Nebensachen statt an Hygiene und Morgenstart."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Müll entfernen, Geschirr in Spüle oder Maschine stellen, Kleidung für morgen bereitlegen.",
-              "Alle Schränke sortieren und Böden wischen, damit keine Ausnahme entsteht."
+              "Er schützt nur den Hygiene- und Morgen-Kern, damit die Routine nicht ganz abbricht.",
+              "Er verlangt an müden Tagen denselben vollen Putzumfang wie am Wochenende."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y2",
+          "id": "01MAAN06QD922AYT701RYS4EN1",
           "slug": "mko-reset-aussetzer",
           "language": "de",
           "tier": "tier2_recall",
@@ -396,7 +461,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y3",
+          "id": "01MAAN06QD41DM3M5THTBSXF7B",
           "slug": "mko-reset-reihenfolge",
           "language": "de",
           "tier": "tier2_recall",
@@ -420,8 +485,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XK",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XK",
+      "id": "01MAAN06QD9VVR8SZ415M091RZ",
+      "atom_uri": "urn:zam:atom:01MAAN06QD9VVR8SZ415M091RZ",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-entruempeln-zufluss",
       "title": "Entrümpeln ohne Schuldgefühl, Zufluss-Filter und frühe Hilfegrenze",
@@ -431,9 +496,9 @@
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=entruempeln-zufluss",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XH",
+          "atom_id": "01MAAN06QD6BTRSWMTY2DNKNG1",
           "type": "hard",
-          "rationale": "Kurze Resets und Ausfalltag-Strategien setzen das Flussprinzip aus dem vorigen Atom um."
+          "rationale": "Zufluss-Kontrolle senkt die Ankunftsrate λ und ergänzt damit das Flussprinzip aus dem vorigen Atom."
         }
       ],
       "curricula": [
@@ -446,7 +511,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y4",
+          "id": "01MAAN06QD2CZRSJTQQYRCCVWC",
           "slug": "mko-zufluss-sunkcost",
           "language": "de",
           "tier": "tier1_fast",
@@ -476,37 +541,37 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y5",
+          "id": "01MAAN06QD522RNYA5Z0F413WF",
           "slug": "mko-zufluss-filter",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 3,
-          "question": "Wie bremst du den Zustrom neuer Dinge (λ) dauerhaft schon vor der Wohnungstür?",
-          "concept": "48-Stunden-Pause vor Spontankäufen, Werbepost abbestellen und Ein-Rein-Ein-Raus nutzen.",
+          "question": "Wie wirkt eine 48-Stunden-Pause vor nicht notwendigen Käufen im Ordnungs-System?",
+          "concept": "Sie bremst die Ankunftsrate λ vor der Haustür und verhindert Spontankäufe.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=entruempeln-zufluss",
           "materiality": "material",
-          "sample_solution": "Zufluss-Kontrolle verhindert, dass aussortierte Schränke innerhalb weniger Monate wieder überquellen.",
+          "sample_solution": "Zusammen mit Ein-Rein-Ein-Raus und Werbepost-Stopp verhindert sie, dass aussortierte Schränke bald wieder überquellen.",
           "choice_distractors": [
             {
-              "text": "Jedes Rabattangebot sofort bestellen und einmal jährlich alles im Keller lagern.",
-              "reason": "Steigert λ und verschiebt den Überbestand lediglich aus dem Blickfeld."
+              "text": "Sie ersetzt jedes Sortieren, weil Gegenstände nach zwei Tagen von selbst verschwinden.",
+              "reason": "Verwechselt Zufluss-Bremse mit Bestandsabbau."
             },
             {
-              "text": "Ohne Zufluss-Regel jedes Quartal ein ganzes Wochenende durchgängig entrümpeln.",
-              "reason": "Bekämpft nur das Symptom, nicht die fortlaufende Eingangsrate."
+              "text": "Sie erhöht die Ankunftsrate λ, indem Rabattkäufe lediglich auf das Wochenende verlagert werden.",
+              "reason": "Verkennt den Abkühlungseffekt gegen Impulskäufe."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "48-Stunden-Pause vor Spontankäufen, Werbepost abbestellen und Ein-Rein-Ein-Raus nutzen.",
-              "Regelmäßig größere Aufbewahrungsboxen kaufen, sobald Regale voll werden."
+              "Sie bremst die Ankunftsrate λ vor der Haustür und verhindert Spontankäufe.",
+              "Sie vergrößert den Stauraum im Schrank, ohne den Zufluss neuer Dinge zu senken."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y6",
+          "id": "01MAAN06QDPKN8XT8KHHKS9EZC",
           "slug": "mko-zufluss-hilfe",
           "language": "de",
           "tier": "tier2_recall",
@@ -528,7 +593,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y7",
+          "id": "01MAAN06QDP0E4VR5KRAP68HWC",
           "slug": "mko-zufluss-kriterien",
           "language": "de",
           "tier": "tier2_recall",
@@ -552,8 +617,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XM",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XM",
+      "id": "01MAAN06QDBSWEQMMWVJBGRHB9",
+      "atom_uri": "urn:zam:atom:01MAAN06QDBSWEQMMWVJBGRHB9",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-faserkunde-alltag",
       "title": "Faserkunde: Zellulose, Proteinfasern und Synthetik/Elastan",
@@ -572,7 +637,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y8",
+          "id": "01MAAN06QDS8HE1829P97V02KT",
           "slug": "mko-faser-verfilzen",
           "language": "de",
           "tier": "tier1_fast",
@@ -602,7 +667,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5Y9",
+          "id": "01MAAN06QDW6YNWPX713C2QXMF",
           "slug": "mko-faser-polyester-geruch",
           "language": "de",
           "tier": "tier1_fast",
@@ -611,7 +676,7 @@
           "concept": "Auf Polyester reichern sich selektiv stark geruchsbildende Micrococcus-Bakterien an.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=faserkunde-alltag",
           "materiality": "material",
-          "sample_solution": "Nach Callewaert et al. (2014) hilft schnelles Trocknen/Lüften nach dem Sport und Waschen ohne Weichspüler.",
+          "sample_solution": "Callewaert et al. (2014) wiesen die bevorzugte Micrococcus-Besiedlung auf Polyester gegenüber Baumwolle nach; in der Alltagspflege helfen schnelles Lüften/Trocknen und Verzicht auf Weichspüler.",
           "choice_distractors": [
             {
               "text": "Polyester löst sich bei 30 °C chemisch auf und setzt Duftstoffe frei.",
@@ -632,7 +697,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YA",
+          "id": "01MAAN06QDQJ0FF81T9KMHVPQ1",
           "slug": "mko-faser-elastan-hitze",
           "language": "de",
           "tier": "tier2_recall",
@@ -654,7 +719,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YB",
+          "id": "01MAAN06QDD3N3DCC226QNF79G",
           "slug": "mko-faser-viskose",
           "language": "de",
           "tier": "tier2_recall",
@@ -678,8 +743,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XN",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XN",
+      "id": "01MAAN06QDW2ARX944TFWF39QK",
+      "atom_uri": "urn:zam:atom:01MAAN06QDW2ARX944TFWF39QK",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-pflegeetikett-iso-3758",
       "title": "DIN EN ISO 3758 lesen: 5 Gruppen, Obergrenze und Trocknen",
@@ -689,7 +754,7 @@
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=pflegeetikett-iso-3758",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XM",
+          "atom_id": "01MAAN06QDBSWEQMMWVJBGRHB9",
           "type": "hard",
           "rationale": "Pflegeangaben nach DIN EN ISO 3758 schützen die Eigenschaften der drei Faserklassen."
         }
@@ -704,7 +769,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YC",
+          "id": "01MAAN06QDGN9YF8XD4K7HNYE4",
           "slug": "mko-iso-obergrenze",
           "language": "de",
           "tier": "tier1_fast",
@@ -734,7 +799,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YD",
+          "id": "01MAAN06QDEQZTWH8Q5AQCTBH9",
           "slug": "mko-iso-bleichverbot",
           "language": "de",
           "tier": "tier1_fast",
@@ -764,7 +829,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YE",
+          "id": "01MAAN06QDGPQS6KYP6PANK0N6",
           "slug": "mko-iso-unterstriche",
           "language": "de",
           "tier": "tier2_recall",
@@ -786,7 +851,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YF",
+          "id": "01MAAN06QD853JF4ZXBEG3DAKY",
           "slug": "mko-iso-liegend",
           "language": "de",
           "tier": "tier2_recall",
@@ -810,8 +875,8 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XP",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XP",
+      "id": "01MAAN06QDE5GG8HWJBXSQVQM6",
+      "atom_uri": "urn:zam:atom:01MAAN06QDE5GG8HWJBXSQVQM6",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-waschmittel-dosierung",
       "title": "Waschmittel-Typen, Wollfreigabe und Dosierung nach Wasserhärte",
@@ -821,12 +886,12 @@
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=waschmittel-dosierung",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XM",
+          "atom_id": "01MAAN06QDBSWEQMMWVJBGRHB9",
           "type": "hard",
           "rationale": "Die Wahl des Waschmittels hängt direkt von Zellulose-, Protein- und Synthetikfasern ab."
         },
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XN",
+          "atom_id": "01MAAN06QDW2ARX944TFWF39QK",
           "type": "hard",
           "rationale": "Bleich- und Programmangaben aus dem Etikett bestimmen Waschmittel und Beladung."
         }
@@ -841,7 +906,7 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YG",
+          "id": "01MAAN06QD5XZHWPTT8WRYJM3E",
           "slug": "mko-waschmittel-wolle",
           "language": "de",
           "tier": "tier1_fast",
@@ -871,7 +936,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YH",
+          "id": "01MAAN06QDCHM2PJZPPDFW710H",
           "slug": "mko-waschmittel-voll-vs-color",
           "language": "de",
           "tier": "tier1_fast",
@@ -901,7 +966,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YJ",
+          "id": "01MAAN06QD24F5Y9ZRPY4JYVE0",
           "slug": "mko-waschmittel-haerte",
           "language": "de",
           "tier": "tier2_recall",
@@ -923,7 +988,7 @@
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YK",
+          "id": "01MAAN06QD783XQMHSJPP04916",
           "slug": "mko-waschmittel-weichspueler",
           "language": "de",
           "tier": "tier2_recall",
@@ -932,7 +997,7 @@
           "concept": "Er legt sich auf die Fasern, mindert Saugfähigkeit bzw. Atmungsaktivität und belastet Gewässer.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=waschmittel-dosierung",
           "materiality": "material",
-          "sample_solution": "Zudem fördern Weichspülerrückstände langfristig Biofilme und Geruch in der Maschine (UBA).",
+          "sample_solution": "Das UBA rät zum Verzicht auf Weichspüler; bei Frottee und Funktionstextilien mindern Rückstände zudem Saugfähigkeit und Feuchtigkeitsabtransport.",
           "choice_distractors": [
             {
               "text": "Er bleicht weiße Handtücher stärker aus als Vollwaschpulver mit Sauerstoffbleiche.",
@@ -947,18 +1012,18 @@
       ]
     },
     {
-      "id": "01MAAJEXYPRYVWTQVD5ZW7X5XQ",
-      "atom_uri": "urn:zam:atom:01MAAJEXYPRYVWTQVD5ZW7X5XQ",
+      "id": "01MAAN06QDXR9Y04QED90BB5D7",
+      "atom_uri": "urn:zam:atom:01MAAN06QDXR9Y04QED90BB5D7",
       "namespace": "zam-academy-meister-klarheit-ordnung",
       "slug": "mko-sortieren-temperatur-maschine",
-      "title": "Temperatur-Strategie (20–40 °C vs. 60 °C) und Maschinenpflege",
+      "title": "Temperatur-Strategie (20–30 / 40 vs. 60 °C) und Maschinenpflege",
       "domain": "lebensfuehrung/textilpflege",
       "reduction": "conceptual",
       "typical_age_min": 18,
       "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sortieren-temperatur-maschine",
       "prerequisites": [
         {
-          "atom_id": "01MAAJEXYPRYVWTQVD5ZW7X5XP",
+          "atom_id": "01MAAN06QDE5GG8HWJBXSQVQM6",
           "type": "hard",
           "rationale": "Die Temperatur- und Maschinenstrategie nutzt die zuvor gelernte Waschmittel- und Beladungslogik."
         }
@@ -973,19 +1038,19 @@
       ],
       "practice_items": [
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YM",
+          "id": "01MAAN06QDARM0A8S7PAX437DK",
           "slug": "mko-temp-alltag",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Warum empfiehlt das UBA für normale Alltagskleidung meist 20 bis 40 °C bei voller Trommel?",
+          "question": "Warum empfiehlt das UBA für normale Buntwäsche meist 20 bis 30 °C bei voller Trommel?",
           "concept": "Das Aufheizen verbraucht den meisten Strom, und kühlere Wäsche schont Farben und Fasern.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sortieren-temperatur-maschine",
           "materiality": "material",
-          "sample_solution": "Laitala et al. (2011) belegen zudem weniger Farb- und Festigkeitsverlust gegenüber 60 °C.",
+          "sample_solution": "Laut UBA wird normale Buntwäsche meist bei 20 bis 30 °C sauber (Weißwäsche bei 40 °C); Laitala et al. (2011; 2018) belegen zudem weniger Farb- und Festigkeitsverlust gegenüber 60 °C.",
           "choice_distractors": [
             {
-              "text": "Weil 20 bis 40 °C auch ohne Vollwaschpulver alle Keime in Putztüchern abtöten.",
+              "text": "Weil 20 bis 30 °C auch ohne Vollwaschpulver alle Keime in Putztüchern abtöten.",
               "reason": "Verwechselt Alltagskleidung mit 60-°C-Hygienewäsche."
             },
             {
@@ -1003,7 +1068,7 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YN",
+          "id": "01MAAN06QD8STA5QAWZST1ZXF2",
           "slug": "mko-temp-hygiene",
           "language": "de",
           "tier": "tier1_fast",
@@ -1012,7 +1077,7 @@
           "concept": "Bei 60 °C mit Vollwaschpulver waschen, ohne Hygienespüler.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sortieren-temperatur-maschine",
           "materiality": "material",
-          "sample_solution": "Laut UBA und BZgA/BIÖG genügen 60 °C mit bleichmittelhaltigem Vollwaschpulver; chemische Hygienespüler sind im gesunden Normalhaushalt überflüssig.",
+          "sample_solution": "Laut BZgA/BIÖG genügen 60 °C mit bleichmittelhaltigem Vollwaschpulver; zusätzliche chemische Hygienespüler sind im gesunden Haushalt nicht notwendig.",
           "choice_distractors": [
             {
               "text": "Bei 95 °C im Kochprogramm mit reichlich Weichspüler waschen.",
@@ -1033,29 +1098,29 @@
           }
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YP",
+          "id": "01MAAN06QDX5X3579TRTVW1QRZ",
           "slug": "mko-temp-maschinenpflege",
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Welche zwei Gewohnheiten verhindern Biofilm und Muffelgeruch in der Waschmaschine zuverlässig?",
-          "concept": "Einmal monatlich bei 60 °C mit Vollwaschpulver waschen und Tür sowie Fach offen trocknen lassen.",
+          "question": "Wie oft und womit sollte die Waschmaschine gegen Keimwachstum und Biofilm heiß laufen?",
+          "concept": "Alle zwei Wochen bis mindestens einmal monatlich bei 60 °C mit Vollwaschpulver.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sortieren-temperatur-maschine",
           "materiality": "material",
-          "sample_solution": "Dazu regelmäßig Flusensieb und Gummidichtung prüfen — so bleibt auch 30-°C-Alltagswäsche dauerhaft frisch.",
+          "sample_solution": "Die BZgA/BIÖG empfiehlt etwa alle zwei Wochen bzw. nach jeder fünften Wäsche 60 °C mit bleichmittelhaltigem Vollwaschmittel, das UBA mindestens einmal monatlich 60 °C; dazu Tür und Einspülfach offen trocknen lassen.",
           "choice_distractors": [
             {
-              "text": "Die Tür nach jedem Gang fest schließen und dauerhaft nur kalt flüssig waschen.",
-              "reason": "Fördert genau das feuchte Milieu für Biofilme und Schimmel."
+              "text": "Höchstens einmal im Jahr kalt mit Flüssigwaschmittel und geschlossener Tür.",
+              "reason": "Fördert das feuchte Milieu für Biofilme und unangenehme Gerüche."
             },
             {
-              "text": "Wöchentlich Weichspüler in das Vorwaschfach geben und das Flusensieb zulassen.",
-              "reason": "Erhöht Rückstände und vernachlässigt die mechanische Pflege."
+              "text": "Jede Woche bei 20 °C mit reichlich Weichspüler im Vorwaschfach.",
+              "reason": "Verfehlt sowohl die 60-°C-Temperatur als auch bleichmittelhaltiges Pulver."
             }
           ]
         },
         {
-          "id": "01MAAJEXYPRYVWTQVD5ZW7X5YQ",
+          "id": "01MAAN06QDETPRMARZ2F46AMPK",
           "slug": "mko-temp-beladung-programm",
           "language": "de",
           "tier": "tier2_recall",
@@ -1064,7 +1129,7 @@
           "concept": "Schonprogramme haben deutlich kleinere Maximalbeladungen für sanfte Mechanik.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sortieren-temperatur-maschine",
           "materiality": "material",
-          "sample_solution": "Pflegeleicht fasst meist ca. 3,5 kg und Wolle höchstens 2 kg; Überladung verstärkt Reibung, Knitter und Faserverschleiß.",
+          "sample_solution": "Das UBA nennt für Pflegeleicht die Hälfte, für Feinwäsche ein Viertel und für Wolle ein Fünftel der maximalen Füllmenge; Überladung verstärkt Reibung, Knitter und Faserverschleiß.",
           "choice_distractors": [
             {
               "text": "Das Wollprogramm verbraucht voll beladen weniger Wasser und schont Fasern stärker.",

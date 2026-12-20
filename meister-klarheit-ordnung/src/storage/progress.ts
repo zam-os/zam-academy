@@ -3,7 +3,14 @@ import type { Level } from "../model/types";
 import { canReviewDraft } from "../workshop";
 
 export const STORAGE_KEY = "meister_klarheit_ordnung_progress_v1";
+export const RESET_EPOCH_KEY = "meister_klarheit_ordnung_reset_epoch_v1";
 export const THEME_KEY = "meister_klarheit_ordnung_theme";
+
+export interface StorageLike {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
+}
 
 export interface Progress {
   activeLessonId: string;
@@ -12,6 +19,11 @@ export interface Progress {
   workshopDone: string[];
   writingDone: string[];
   drafts: Record<string, string>;
+}
+
+export interface SaveResult {
+  readonly persistent: boolean;
+  readonly staleReset: boolean;
 }
 
 export const writingKey = (id: string, level: Level): string => `${id}:${level}`;
@@ -76,22 +88,93 @@ export function parseProgress(raw: string | null): Progress {
   }
 }
 
-export function loadProgress(): { progress: Progress; persistent: boolean } {
-  try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    return { progress: parseProgress(raw), persistent: true };
-  } catch {
-    return { progress: freshProgress(), persistent: false };
-  }
+function readEpoch(storage: StorageLike): number {
+  const raw = storage.getItem(RESET_EPOCH_KEY);
+  const num = Number.parseInt(raw ?? "0", 10);
+  return Number.isFinite(num) && num >= 0 ? num : 0;
 }
 
-export function saveProgress(progress: Progress): boolean {
-  try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
-    return true;
-  } catch {
-    return false;
-  }
+/**
+ * Per-tab progress store guarded by a shared reset epoch in localStorage.
+ * If another tab resets progress, stale tabs refuse to write their old
+ * in-memory snapshot back to storage so deleted drafts can never reappear.
+ */
+export function createProgressStore(getStorage: () => StorageLike | null) {
+  let knownEpoch = 0;
+
+  return {
+    load(): { progress: Progress; persistent: boolean } {
+      try {
+        const storage = getStorage();
+        if (!storage) return { progress: freshProgress(), persistent: false };
+        knownEpoch = readEpoch(storage);
+        const raw = storage.getItem(STORAGE_KEY);
+        return { progress: parseProgress(raw), persistent: true };
+      } catch {
+        return { progress: freshProgress(), persistent: false };
+      }
+    },
+
+    save(progress: Progress): SaveResult {
+      try {
+        const storage = getStorage();
+        if (!storage) return { persistent: false, staleReset: false };
+        const currentEpoch = readEpoch(storage);
+        if (currentEpoch !== knownEpoch) {
+          knownEpoch = currentEpoch;
+          return { persistent: true, staleReset: true };
+        }
+        storage.setItem(STORAGE_KEY, JSON.stringify(progress));
+        return { persistent: true, staleReset: false };
+      } catch {
+        return { persistent: false, staleReset: false };
+      }
+    },
+
+    reset(): boolean {
+      try {
+        const storage = getStorage();
+        if (!storage) return false;
+        const nextEpoch = readEpoch(storage) + 1;
+        storage.removeItem(STORAGE_KEY);
+        storage.setItem(RESET_EPOCH_KEY, String(nextEpoch));
+        knownEpoch = nextEpoch;
+        return true;
+      } catch {
+        return false;
+      }
+    },
+
+    hasExternalReset(): boolean {
+      try {
+        const storage = getStorage();
+        if (!storage) return false;
+        return readEpoch(storage) !== knownEpoch;
+      } catch {
+        return false;
+      }
+    },
+  };
+}
+
+const browserStore = createProgressStore(() =>
+  typeof window !== "undefined" ? window.localStorage : null,
+);
+
+export function loadProgress(): { progress: Progress; persistent: boolean } {
+  return browserStore.load();
+}
+
+export function saveProgress(progress: Progress): SaveResult {
+  return browserStore.save(progress);
+}
+
+export function resetStoredProgress(): boolean {
+  return browserStore.reset();
+}
+
+export function hasExternalReset(): boolean {
+  return browserStore.hasExternalReset();
 }
 
 export function isComplete(progress: Progress, lessonId: string): boolean {

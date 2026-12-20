@@ -37,8 +37,8 @@ function renderGoals(goals: readonly { id: string; label: string; reached: boole
 export function renderFlowSvg(input: FlowLabInput): string {
   const res = simulateFlow(input);
   const maxVal = Math.max(12, res.peakBacklog, input.arrivalsPerDay * 2);
-  const chartTop = 28;
-  const chartBottom = 176;
+  const chartTop = 44;
+  const chartBottom = 188;
   const chartH = chartBottom - chartTop;
   const left = 52;
   const stepX = 88;
@@ -66,8 +66,11 @@ export function renderFlowSvg(input: FlowLabInput): string {
 
   const meanY = yOf(res.meanBacklog);
 
-  return `<svg class="lab-svg" viewBox="0 0 690 226" role="img" aria-label="7-Tage-Verlauf von Tages-Spitzenbestand und Endbestand im Haushalt">
-    <rect x="0" y="0" width="690" height="226" rx="12" class="svg-canvas"/>
+  return `<svg class="lab-svg" viewBox="0 0 690 236" role="img" aria-label="7-Tage-Verlauf von Tages-Spitzenbestand und Endbestand im Haushalt">
+    <rect x="0" y="0" width="690" height="236" rx="12" class="svg-canvas"/>
+    <!-- Dedicated non-overlapping top header strip for legend & mean line -->
+    <line x1="52" y1="20" x2="78" y2="20" class="svg-mean-line"/>
+    <text x="86" y="24" class="svg-small-strong">Ø Bestand L = ${fmt(res.meanBacklog)} Teile (gestrichelte Linie)</text>
     ${gridSteps
       .map((val) => {
         const y = yOf(val);
@@ -76,83 +79,93 @@ export function renderFlowSvg(input: FlowLabInput): string {
       })
       .join("")}
     <line x1="${left}" y1="${meanY.toFixed(1)}" x2="670" y2="${meanY.toFixed(1)}" class="svg-mean-line"/>
-    <text x="668" y="${Math.max(18, meanY - 6).toFixed(1)}" text-anchor="end" class="svg-small-strong">Ø Bestand L = ${fmt(res.meanBacklog)} Teile</text>
     ${bars}
   </svg>`;
 }
 
+/**
+ * Compact, high-legibility SVG meters for Hauptlabor 3.
+ * Paired beside the readable HTML care-label card in `.laundry-board` so mobile
+ * (390 px) stacks cleanly with crisp typography instead of shrinking text to 5 px.
+ */
 export function renderLaundrySvg(input: LaundryLabInput): string {
   const ev = evaluateLaundry(input);
-  const maxKg = Math.max(ev.programCapacityKg, ev.item.maxLoadKg, input.loadKg, 2);
+  const maxKg = Math.max(ev.effectiveMaxLoadKg, input.loadKg, 2);
   const loadPct = Math.min(100, Math.round((input.loadKg / maxKg) * 100));
-  const capPct = Math.min(100, Math.round((Math.min(ev.programCapacityKg, ev.item.maxLoadKg) / maxKg) * 100));
+  const capPct = Math.min(100, Math.round((ev.effectiveMaxLoadKg / maxKg) * 100));
   const doseScale = 160;
-  const barX = 464;
-  const barW = 264;
+  const barX = 24;
+  const barW = 312;
   const doseX = (v: number) => barX + Math.min(1, v / doseScale) * barW;
 
   const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
 
-  return `<svg class="lab-svg" viewBox="0 0 760 238" role="img" aria-label="Prüfstand für Textilverträglichkeit, Trommelbeladung, Dosierung und Trocknung">
-    <rect x="0" y="0" width="760" height="238" rx="12" class="svg-canvas"/>
-    <!-- Left: Fixed care label summary (text notation, no trademarked logos) -->
-    <rect x="16" y="16" width="416" height="206" rx="10" class="svg-card" data-card="left"/>
-    <text x="30" y="40" class="svg-card-title">Etikett: ${esc(ev.item.name)}</text>
-    <text x="30" y="59" class="svg-sub-tiny">${esc(ev.item.fiber)}</text>
-    <rect x="28" y="70" width="392" height="28" rx="6" class="${ev.item.labelSummary.decisiveKey === "wash" ? "svg-highlight-row" : "svg-row-soft"}"/>
-    <text x="38" y="88" class="svg-tiny">1 · Waschen: ${esc(ev.item.labelSummary.wash)}</text>
-    <rect x="28" y="104" width="392" height="28" rx="6" class="${ev.item.labelSummary.decisiveKey === "bleach" ? "svg-highlight-row" : "svg-row-soft"}"/>
-    <text x="38" y="122" class="svg-tiny">2 · Bleichen: ${esc(ev.item.labelSummary.bleach)}</text>
-    <rect x="28" y="138" width="392" height="28" rx="6" class="${ev.item.labelSummary.decisiveKey === "dry" ? "svg-highlight-row" : "svg-row-soft"}"/>
-    <text x="38" y="156" class="svg-tiny">3 · Trocknen: ${esc(ev.item.labelSummary.dry)}</text>
-    <rect x="28" y="172" width="392" height="28" rx="6" class="svg-row-soft"/>
-    <text x="38" y="190" class="svg-tiny">4 · Bügeln: ${esc(ev.item.labelSummary.iron)}</text>
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 212" role="img" aria-label="Live-Prüfstand für Beladung, Dosierung und Trocknung">
+    <rect x="0" y="0" width="360" height="212" rx="12" class="svg-card" data-card="right"/>
+    <text x="24" y="32" class="svg-card-title">Live-Prüfung (Verträglichkeit &amp; Dosis)</text>
 
-    <!-- Right: Drum load & dosing meters + 3 status pills -->
-    <rect x="448" y="16" width="296" height="206" rx="10" class="svg-card" data-card="right"/>
-    <text x="464" y="40" class="svg-card-title">Live-Prüfung (Verträglichkeit &amp; Dosis)</text>
+    <text x="24" y="62" class="svg-tiny">Beladung: ${fmt(input.loadKg)} kg (Ziel: ${fmt(ev.effectiveMinLoadKg)}–${fmt(ev.effectiveMaxLoadKg)} kg)</text>
+    <rect x="${barX}" y="72" width="${barW}" height="15" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="72" width="${Math.round((barW * loadPct) / 100)}" height="15" rx="7" class="${ev.loadOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${barX + Math.round((barW * capPct) / 100)}" y1="67" x2="${barX + Math.round((barW * capPct) / 100)}" y2="92" stroke="currentColor" stroke-width="2"/>
 
-    <text x="464" y="68" class="svg-tiny">Beladung: ${fmt(input.loadKg)} kg (Limit: ${fmt(Math.min(ev.programCapacityKg, ev.item.maxLoadKg))} kg)</text>
-    <rect x="${barX}" y="76" width="${barW}" height="14" rx="7" class="svg-track"/>
-    <rect x="${barX}" y="76" width="${Math.round((barW * loadPct) / 100)}" height="14" rx="7" class="${ev.loadOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
-    <line x1="${barX + Math.round((barW * capPct) / 100)}" y1="71" x2="${barX + Math.round((barW * capPct) / 100)}" y2="95" stroke="currentColor" stroke-width="2"/>
+    <text x="24" y="118" class="svg-tiny">Dosierung: ${input.doseMl} ml (Ziel: ${ev.doseMinOkMl}–${ev.doseMaxOkMl} ml)</text>
+    <rect x="${barX}" y="128" width="${barW}" height="15" rx="7" class="svg-track"/>
+    <rect x="${doseX(ev.doseMinOkMl).toFixed(1)}" y="128" width="${Math.max(8, doseX(ev.doseMaxOkMl) - doseX(ev.doseMinOkMl)).toFixed(1)}" height="15" rx="4" class="svg-ok-fill" opacity="0.38"/>
+    <circle cx="${doseX(input.doseMl).toFixed(1)}" cy="135.5" r="7.5" class="${ev.doseStatus === "ok" ? "svg-ok-fill" : "svg-warn-fill"}"/>
 
-    <text x="464" y="120" class="svg-tiny">Dosierung: ${input.doseMl} ml (Ziel: ${ev.doseMinOkMl}–${ev.doseMaxOkMl} ml)</text>
-    <rect x="${barX}" y="128" width="${barW}" height="14" rx="7" class="svg-track"/>
-    <rect x="${doseX(ev.doseMinOkMl).toFixed(1)}" y="128" width="${Math.max(8, doseX(ev.doseMaxOkMl) - doseX(ev.doseMinOkMl)).toFixed(1)}" height="14" rx="4" class="svg-ok-fill" opacity="0.38"/>
-    <circle cx="${doseX(input.doseMl).toFixed(1)}" cy="135" r="7" class="${ev.doseStatus === "ok" ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <rect x="24" y="162" width="96" height="34" rx="7" class="${badgeCol(ev.compatible)}" opacity="0.22"/>
+    <text x="72" y="183" text-anchor="middle" class="svg-tiny">${ev.compatible ? "✓ Waschen" : "✕ Waschen"}</text>
 
-    <rect x="464" y="164" width="82" height="34" rx="7" class="${badgeCol(ev.compatible)}" opacity="0.22"/>
-    <text x="505" y="185" text-anchor="middle" class="svg-tiny">${ev.compatible ? "✓ Waschen" : "✕ Waschen"}</text>
+    <rect x="132" y="162" width="96" height="34" rx="7" class="${badgeCol(ev.doseStatus === "ok")}" opacity="0.22"/>
+    <text x="180" y="183" text-anchor="middle" class="svg-tiny">${ev.doseStatus === "ok" ? "✓ Dosis" : "✕ Dosis"}</text>
 
-    <rect x="555" y="164" width="82" height="34" rx="7" class="${badgeCol(ev.doseStatus === "ok")}" opacity="0.22"/>
-    <text x="596" y="185" text-anchor="middle" class="svg-tiny">${ev.doseStatus === "ok" ? "✓ Dosis" : "✕ Dosis"}</text>
-
-    <rect x="646" y="164" width="82" height="34" rx="7" class="${badgeCol(ev.dryingOk)}" opacity="0.22"/>
-    <text x="687" y="185" text-anchor="middle" class="svg-tiny">${ev.dryingOk ? "✓ Trocknen" : "✕ Trocknen"}</text>
+    <rect x="240" y="162" width="96" height="34" rx="7" class="${badgeCol(ev.dryingOk)}" opacity="0.22"/>
+    <text x="288" y="183" text-anchor="middle" class="svg-tiny">${ev.dryingOk ? "✓ Trocknen" : "✕ Trocknen"}</text>
   </svg>`;
 }
 
-export function labHtml(kind: LabKind): string {
+function renderLaundryLabelCard(input: LaundryLabInput): string {
+  const ev = evaluateLaundry(input);
+  const k = ev.item.labelSummary.decisiveKey;
+  return `<div class="laundry-label-card" aria-label="Festes Pflegeetikett für ${esc(ev.item.name)}">
+    <div class="laundry-label-head">
+      <strong>Etikett: ${esc(ev.item.name)}</strong>
+      <small>${esc(ev.item.fiber)}</small>
+    </div>
+    <ul class="laundry-label-rows">
+      <li class="${k === "wash" ? "is-decisive" : ""}"><strong>1 · Waschen:</strong> ${esc(ev.item.labelSummary.wash)}</li>
+      <li class="${k === "bleach" ? "is-decisive" : ""}"><strong>2 · Bleichen:</strong> ${esc(ev.item.labelSummary.bleach)}</li>
+      <li class="${k === "dry" ? "is-decisive" : ""}"><strong>3 · Trocknen:</strong> ${esc(ev.item.labelSummary.dry)}</li>
+      <li><strong>4 · Bügeln:</strong> ${esc(ev.item.labelSummary.iron)}</li>
+    </ul>
+  </div>`;
+}
+
+export function labHtml(
+  kind: LabKind,
+  flowState: FlowLabInput = INITIAL_FLOW_INPUT,
+  laundryState: LaundryLabInput = INITIAL_LAUNDRY_INPUT,
+): string {
   if (kind === "flow") {
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 1 · FLUSS &amp; AUSFALLTAG</span></div>
       <h2 id="lab-heading">Fluss-, WIP- &amp; Ausfalltag-Simulator (Alex &amp; Sam)</h2>
-      <p>Trenne <strong>Intervall T</strong>, <strong>mittlere Wartezeit W = T / 2</strong>, <strong>Bestand L</strong> und <strong>aktive Wochenminuten</strong> (inklusive Rüstzeit). Teste im Ausfalltag-Modus, wie viel Kapazitätspuffer nötig ist, damit ein verpasster Tag wieder auf 0 abgebaut wird.</p>
+      <p>Trenne <strong>Intervall T</strong>, <strong>mittlere Wartezeit W = T / 2</strong>, <strong>Bestand L</strong> und <strong>Ø Wochenzeit</strong> (inklusive Rüstzeit). Teste im Ausfalltag-Modus, wie viel Kapazitätspuffer nötig ist, damit ein verpasster Tag wieder auf 0 abgebaut wird.</p>
       <div class="lab-controls">
-        <label for="flow-arrivals">Täglicher Zugang λ: <strong id="flow-arrivals-val">${INITIAL_FLOW_INPUT.arrivalsPerDay} Teile/Tag</strong>
-          <input id="flow-arrivals" type="range" min="2" max="12" step="1" value="${INITIAL_FLOW_INPUT.arrivalsPerDay}" aria-valuetext="${INITIAL_FLOW_INPUT.arrivalsPerDay} Teile pro Tag" />
+        <label for="flow-arrivals">Täglicher Zugang λ: <strong id="flow-arrivals-val">${flowState.arrivalsPerDay} Teile/Tag</strong>
+          <input id="flow-arrivals" type="range" min="2" max="12" step="1" value="${flowState.arrivalsPerDay}" aria-valuetext="${flowState.arrivalsPerDay} Teile pro Tag" />
         </label>
-        <label for="flow-interval">Rücksetz-Intervall T: <strong id="flow-interval-val">${INITIAL_FLOW_INPUT.resetIntervalDays} Tage</strong>
-          <input id="flow-interval" type="range" min="1" max="7" step="1" value="${INITIAL_FLOW_INPUT.resetIntervalDays}" aria-valuetext="${INITIAL_FLOW_INPUT.resetIntervalDays} Tage" />
+        <label for="flow-interval">Rücksetz-Intervall T: <strong id="flow-interval-val">${flowState.resetIntervalDays} ${flowState.resetIntervalDays === 1 ? "Tag" : "Tage"}</strong>
+          <input id="flow-interval" type="range" min="1" max="7" step="1" value="${flowState.resetIntervalDays}" aria-valuetext="${flowState.resetIntervalDays} Tage" />
         </label>
-        <label for="flow-setup">Rüstzeit pro Reset: <strong id="flow-setup-val">${fmt(INITIAL_FLOW_INPUT.setupMinutes)} min</strong>
-          <input id="flow-setup" type="range" min="1" max="5" step="0.5" value="${INITIAL_FLOW_INPUT.setupMinutes}" aria-valuetext="${fmt(INITIAL_FLOW_INPUT.setupMinutes)} Minuten" />
+        <label for="flow-setup">Rüstzeit pro Reset: <strong id="flow-setup-val">${fmt(flowState.setupMinutes)} min</strong>
+          <input id="flow-setup" type="range" min="1" max="5" step="0.5" value="${flowState.setupMinutes}" aria-valuetext="${fmt(flowState.setupMinutes)} Minuten" />
         </label>
-        <label for="flow-cap">Tageskapazität c (bei Ausfalltag): <strong id="flow-cap-val">${INITIAL_FLOW_INPUT.dailyCapacity} Teile/Tag</strong>
-          <input id="flow-cap" type="range" min="2" max="14" step="1" value="${INITIAL_FLOW_INPUT.dailyCapacity}" aria-valuetext="${INITIAL_FLOW_INPUT.dailyCapacity} Teile pro Tag" />
+        <label for="flow-cap">Tageskapazität c (bei Ausfalltag): <strong id="flow-cap-val">${flowState.dailyCapacity} Teile/Tag</strong>
+          <input id="flow-cap" type="range" min="2" max="14" step="1" value="${flowState.dailyCapacity}" aria-valuetext="${flowState.dailyCapacity} Teile pro Tag" />
         </label>
-        <label class="lab-toggle"><input id="flow-skip" type="checkbox" ${INITIAL_FLOW_INPUT.skipDay3 ? "checked" : ""} /> <span>Ausfalltag-Modus (Tag 3 übersprungen, täglicher Reset sonst)</span></label>
+        <label class="lab-toggle"><input id="flow-skip" type="checkbox" ${flowState.skipDay3 ? "checked" : ""} /> <span>Ausfalltag-Modus (Tag 3 übersprungen, täglicher Reset sonst)</span></label>
       </div>
       <div id="lab-output" aria-live="polite"></div>
     </section>`;
@@ -164,53 +177,53 @@ export function labHtml(kind: LabKind): string {
     <p>Wähle einen festen Wäscheposten aus dem Haushalt von Alex &amp; Sam, lies die hervorgehobene Einschränkung im Etikett und stelle Programm, Temperatur, Waschmittel, Beladung, Dosierung und Trocknung widerspruchsfrei ein.</p>
     <div class="lab-controls">
       <label for="laundry-item">Wäscheposten (festes Etikett)
-        <select id="laundry-item">${LAUNDRY_ITEMS.map((item) => `<option value="${item.id}" ${item.id === INITIAL_LAUNDRY_INPUT.itemId ? "selected" : ""}>${esc(item.name)}</option>`).join("")}</select>
+        <select id="laundry-item">${LAUNDRY_ITEMS.map((item) => `<option value="${item.id}" ${item.id === laundryState.itemId ? "selected" : ""}>${esc(item.name)}</option>`).join("")}</select>
       </label>
-      <label for="laundry-program">Waschprogramm (Kapazität)
+      <label for="laundry-program">Waschprogramm (Kapazität im 7-kg-Gerät)
         <select id="laundry-program">
-          <option value="normal" selected>Normal / Baumwolle (max. ${fmt(PROGRAM_CAPACITY_KG.normal)} kg)</option>
-          <option value="gentle">Pflegeleicht (max. ${fmt(PROGRAM_CAPACITY_KG.gentle)} kg)</option>
-          <option value="wool">Wolle / Kalt-Schonprogramm (max. ${fmt(PROGRAM_CAPACITY_KG.wool)} kg)</option>
+          <option value="normal" ${laundryState.program === "normal" ? "selected" : ""}>Normal / Baumwolle (max. ${fmt(PROGRAM_CAPACITY_KG.normal)} kg)</option>
+          <option value="gentle" ${laundryState.program === "gentle" ? "selected" : ""}>Pflegeleicht · 1/2 (max. ${fmt(PROGRAM_CAPACITY_KG.gentle)} kg)</option>
+          <option value="wool" ${laundryState.program === "wool" ? "selected" : ""}>Wolle · ~1/5 (max. ${fmt(PROGRAM_CAPACITY_KG.wool)} kg)</option>
         </select>
       </label>
       <label for="laundry-temp">Temperatur
         <select id="laundry-temp">
-          <option value="20">20 °C</option>
-          <option value="30">30 °C</option>
-          <option value="40" selected>40 °C</option>
-          <option value="60">60 °C</option>
+          <option value="20" ${laundryState.tempC === 20 ? "selected" : ""}>20 °C</option>
+          <option value="30" ${laundryState.tempC === 30 ? "selected" : ""}>30 °C</option>
+          <option value="40" ${laundryState.tempC === 40 ? "selected" : ""}>40 °C</option>
+          <option value="60" ${laundryState.tempC === 60 ? "selected" : ""}>60 °C</option>
         </select>
       </label>
       <label for="laundry-detergent">Waschmitteltyp
         <select id="laundry-detergent">
-          <option value="universal">Vollwaschpulver (mit Bleiche)</option>
-          <option value="color">Colorwaschmittel (ohne Bleiche)</option>
-          <option value="delicate-generic" selected>Feinwaschmittel (ohne Wollfreigabe)</option>
-          <option value="wool-approved">Wollwaschmittel (für Wolle &amp; Seide)</option>
+          <option value="universal" ${laundryState.detergent === "universal" ? "selected" : ""}>Vollwaschpulver (mit Bleiche)</option>
+          <option value="color" ${laundryState.detergent === "color" ? "selected" : ""}>Colorwaschmittel (ohne Bleiche)</option>
+          <option value="delicate-generic" ${laundryState.detergent === "delicate-generic" ? "selected" : ""}>Feinwaschmittel (ohne Wollfreigabe)</option>
+          <option value="wool-approved" ${laundryState.detergent === "wool-approved" ? "selected" : ""}>Wollwaschmittel (für Wolle &amp; Seide)</option>
         </select>
       </label>
       <label for="laundry-hardness">Wasserhärte am Wohnort
         <select id="laundry-hardness">
-          <option value="soft">weich (&lt; 8,4 °dH)</option>
-          <option value="medium" selected>mittel (8,4–14 °dH)</option>
-          <option value="hard">hart (&gt; 14 °dH)</option>
+          <option value="soft" ${laundryState.hardness === "soft" ? "selected" : ""}>weich (&lt; 8,4 °dH)</option>
+          <option value="medium" ${laundryState.hardness === "medium" ? "selected" : ""}>mittel (8,4–14 °dH)</option>
+          <option value="hard" ${laundryState.hardness === "hard" ? "selected" : ""}>hart (&gt; 14 °dH)</option>
         </select>
       </label>
       <label for="laundry-drying">Trocknungsart
         <select id="laundry-drying">
-          <option value="line">Leine / Bügel (Lufttrocknen)</option>
-          <option value="flat">Liegend auf Handtuch trocknen</option>
-          <option value="tumble-low">Trockner · Schontrocknen (1 Punkt)</option>
-          <option value="tumble-normal" selected>Trockner · Normal (2 Punkte)</option>
+          <option value="line" ${laundryState.drying === "line" ? "selected" : ""}>Leine / Bügel (Lufttrocknen)</option>
+          <option value="flat" ${laundryState.drying === "flat" ? "selected" : ""}>Liegend auf Handtuch trocknen</option>
+          <option value="tumble-low" ${laundryState.drying === "tumble-low" ? "selected" : ""}>Trockner · Schontrocknen (1 Punkt)</option>
+          <option value="tumble-normal" ${laundryState.drying === "tumble-normal" ? "selected" : ""}>Trockner · Normal (2 Punkte)</option>
         </select>
       </label>
-      <label for="laundry-load">Tatsächliche Beladung: <strong id="laundry-load-val">${fmt(INITIAL_LAUNDRY_INPUT.loadKg)} kg</strong>
-        <input id="laundry-load" type="range" min="1" max="7" step="0.5" value="${INITIAL_LAUNDRY_INPUT.loadKg}" aria-valuetext="${fmt(INITIAL_LAUNDRY_INPUT.loadKg)} Kilogramm" />
+      <label for="laundry-load">Tatsächliche Beladung: <strong id="laundry-load-val">${fmt(laundryState.loadKg)} kg</strong>
+        <input id="laundry-load" type="range" min="1" max="7" step="0.5" value="${laundryState.loadKg}" aria-valuetext="${fmt(laundryState.loadKg)} Kilogramm" />
       </label>
-      <label for="laundry-dose">Dosierung: <strong id="laundry-dose-val">${INITIAL_LAUNDRY_INPUT.doseMl} ml</strong>
-        <input id="laundry-dose" type="range" min="20" max="150" step="5" value="${INITIAL_LAUNDRY_INPUT.doseMl}" aria-valuetext="${INITIAL_LAUNDRY_INPUT.doseMl} Milliliter" />
+      <label for="laundry-dose">Dosierung: <strong id="laundry-dose-val">${laundryState.doseMl} ml</strong>
+        <input id="laundry-dose" type="range" min="20" max="150" step="5" value="${laundryState.doseMl}" aria-valuetext="${laundryState.doseMl} Milliliter" />
       </label>
-      <label class="lab-toggle"><input id="laundry-softener" type="checkbox" ${INITIAL_LAUNDRY_INPUT.softener ? "checked" : ""} /> <span>Weichspüler zusätzlich einfüllen</span></label>
+      <label class="lab-toggle"><input id="laundry-softener" type="checkbox" ${laundryState.softener ? "checked" : ""} /> <span>Weichspüler zusätzlich einfüllen</span></label>
     </div>
     <details class="dose-table-details"><summary>Beispiel-Dosiertabelle anzeigen (Basis 4–5 kg · ≤ 2,5 kg: × 0,65 · ≥ 6 kg: + 20 ml)</summary>
       <div class="table-scroll">
@@ -223,12 +236,18 @@ export function labHtml(kind: LabKind): string {
           </tbody>
         </table>
       </div>
+      <p class="small">Hinweis: Dies sind Beispielwerte für den Prüfstand — im Alltag gilt stets die Dosiertabelle auf deiner eigenen Waschmittelpackung.</p>
     </details>
     <div id="lab-output" aria-live="polite"></div>
   </section>`;
 }
 
-export function bindLab(kind: LabKind, root: HTMLElement): void {
+export function bindLab(
+  kind: LabKind,
+  root: HTMLElement,
+  onFlowChange?: (next: FlowLabInput) => void,
+  onLaundryChange?: (next: LaundryLabInput) => void,
+): void {
   const out = root.querySelector<HTMLElement>("#lab-output");
   if (!out) return;
 
@@ -256,6 +275,7 @@ export function bindLab(kind: LabKind, root: HTMLElement): void {
         setupMinutes: Number(setup.value),
         minutesPerItem: 1,
       };
+      onFlowChange?.(state);
       interval.disabled = state.skipDay3;
       cap.disabled = !state.skipDay3;
 
@@ -270,12 +290,19 @@ export function bindLab(kind: LabKind, root: HTMLElement): void {
 
       const res = simulateFlow(state);
       const goals = evaluateFlowGoals(state);
+      const weeklyTitle = res.isStationaryWeekly
+        ? "Ø Wochenzeit (Langzeitmittel)"
+        : "Aktive 7-Tage-Zeit";
+      const resetUnit = res.resetsPerWeek === 1 ? "Reset" : "Resets";
+      const weeklySub = res.isStationaryWeekly
+        ? `${fmt(res.resetsPerWeek)} ${resetUnit}/Wo. · ${fmt(res.weeklySetupMinutes)} min Rüstzeit`
+        : `${res.resetsPerWeek} ${resetUnit} in 7 d · ${fmt(res.weeklySetupMinutes)} min Rüstzeit`;
       out.innerHTML = `${renderFlowSvg(state)}
         <div class="lab-metrics">
           <div><span>Mittlere Wartezeit W</span><strong>${fmt(res.meanWaitDays)} d</strong></div>
           <div><span>Mittlerer Bestand L</span><strong>${fmt(res.meanBacklog)} Teile</strong></div>
-          <div><span>Spitzenbestand L_max</span><strong>${res.peakBacklog} Teile</strong></div>
-          <div><span>Aktive Wochenzeit</span><strong>${fmt(res.weeklyActiveMinutes)} min</strong><small>(davon ${fmt(res.weeklySetupMinutes)} min Rüstzeit)</small></div>
+          <div><span>Spitzenbestand L<sub>max</sub></span><strong>${res.peakBacklog} Teile</strong></div>
+          <div><span>${weeklyTitle}</span><strong>${fmt(res.weeklyActiveMinutes)} min</strong><small>(${weeklySub})</small></div>
         </div>
         <p class="small">${esc(res.batchingNote)}</p>
         ${renderGoals(goals)}`;
@@ -311,6 +338,7 @@ export function bindLab(kind: LabKind, root: HTMLElement): void {
       doseMl: Number(doseEl.value),
       drying: dryEl.value as DryingMode,
     };
+    onLaundryChange?.(state);
 
     root.querySelector("#laundry-load-val")!.textContent = `${fmt(state.loadKg)} kg`;
     loadEl.setAttribute("aria-valuetext", `${fmt(state.loadKg)} Kilogramm`);
@@ -319,7 +347,10 @@ export function bindLab(kind: LabKind, root: HTMLElement): void {
 
     const ev = evaluateLaundry(state);
     const goals = evaluateLaundryGoals(state);
-    out.innerHTML = `${renderLaundrySvg(state)}
+    out.innerHTML = `<div class="laundry-board">
+        ${renderLaundryLabelCard(state)}
+        ${renderLaundrySvg(state)}
+      </div>
       <p class="lab-decisive"><strong>${esc(ev.item.labelSummary.decisiveNote)}</strong></p>
       ${
         ev.issues.length

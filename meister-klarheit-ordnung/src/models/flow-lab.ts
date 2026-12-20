@@ -21,6 +21,8 @@ export interface FlowLabResult {
   readonly meanWaitDays: number;
   readonly meanBacklog: number;
   readonly peakBacklog: number;
+  readonly resetsPerWeek: number;
+  readonly isStationaryWeekly: boolean;
   readonly weeklyActiveMinutes: number;
   readonly weeklySetupMinutes: number;
   readonly day6EndBacklog: number;
@@ -68,8 +70,9 @@ export function normalizeFlowInput(raw: FlowLabInput): FlowLabInput {
 
 /**
  * Computes backlog and active-time dynamics from Little's Law (W = T / 2 for
- * uniform arrivals cleared every T days) or a 7-day daily-reset schedule with
- * a skipped Day 3 (remaining = max(0, previous + arrivals - capacity)).
+ * uniform arrivals cleared every T days -> stationary weekly mean 7/T resets)
+ * or a 7-day daily-reset schedule with a skipped Day 3
+ * (remaining = max(0, previous + arrivals - capacity)).
  */
 export function simulateFlow(rawInput: FlowLabInput): FlowLabResult {
   const input = normalizeFlowInput(rawInput);
@@ -116,6 +119,8 @@ export function simulateFlow(rawInput: FlowLabInput): FlowLabResult {
       meanWaitDays,
       meanBacklog,
       peakBacklog,
+      resetsPerWeek,
+      isStationaryWeekly: true,
       weeklyActiveMinutes,
       weeklySetupMinutes,
       day6EndBacklog: days[5].endOfDay,
@@ -124,11 +129,12 @@ export function simulateFlow(rawInput: FlowLabInput): FlowLabResult {
     };
   }
 
-  // Skip-day mode (Level 2): daily reset attempted every day except Day 3.
+  // Skip-day mode: daily reset attempted every day except Day 3.
   const days: FlowDayPoint[] = [];
   let remaining = 0;
   let totalMinutes = 0;
   let totalSetup = 0;
+  let activeResetDays = 0;
   let peakBacklog = 0;
   let sumMidDay = 0;
 
@@ -140,6 +146,7 @@ export function simulateFlow(rawInput: FlowLabInput): FlowLabResult {
     const cleared = Math.min(before, cap);
     const endOfDay = Math.max(0, before - cap);
     const setup = !skipped && cleared > 0 ? setupMinutes : 0;
+    if (setup > 0) activeResetDays += 1;
     const activeMinutes = setup + cleared * minutesPerItem;
 
     peakBacklog = Math.max(peakBacklog, before);
@@ -173,6 +180,8 @@ export function simulateFlow(rawInput: FlowLabInput): FlowLabResult {
     meanWaitDays,
     meanBacklog,
     peakBacklog,
+    resetsPerWeek: activeResetDays,
+    isStationaryWeekly: false,
     weeklyActiveMinutes: totalMinutes,
     weeklySetupMinutes: totalSetup,
     day6EndBacklog,
@@ -187,17 +196,20 @@ export function evaluateFlowGoals(rawInput: FlowLabInput): readonly LabGoalStatu
   return [
     {
       id: "low-backlog",
-      label: "Stau begrenzen: ohne Ausfalltag bei mindestens 6 Teilen/Tag den mittleren Bestand L auf höchstens 6 Teile senken.",
+      label:
+        "Stau begrenzen: ohne Ausfalltag bei mindestens 6 Teilen/Tag den mittleren Bestand L auf höchstens 6 Teile senken.",
       reached: !input.skipDay3 && input.arrivalsPerDay >= 6 && res.meanBacklog <= 6,
     },
     {
       id: "skip-recovery",
-      label: "Ausfalltag auffangen: Ausfalltag (Tag 3) bei mindestens 6 Teilen/Tag aktivieren und den Endbestand an Tag 6 wieder auf 0 bringen.",
+      label:
+        "Ausfalltag auffangen: Ausfalltag (Tag 3) bei mindestens 6 Teilen/Tag aktivieren und den Endbestand an Tag 6 wieder auf 0 bringen.",
       reached: input.skipDay3 && input.arrivalsPerDay >= 6 && res.day6EndBacklog === 0,
     },
     {
       id: "balanced-setup",
-      label: "Rüstzeit & Spitze ausbalancieren: ohne Ausfalltag bei 6 Teilen/Tag den Spitzenbestand unter 13 Teile UND die Wochenzeit auf höchstens 50 min halten.",
+      label:
+        "Rüstzeit & Spitze ausbalancieren: ohne Ausfalltag bei 6 Teilen/Tag und mindestens 2 min Rüstzeit den Spitzenbestand auf höchstens 12 Teile UND die Ø Wochenzeit auf höchstens 50 min halten.",
       reached:
         !input.skipDay3 &&
         input.arrivalsPerDay === 6 &&

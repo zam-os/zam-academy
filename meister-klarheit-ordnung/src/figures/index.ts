@@ -97,7 +97,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
 
   "fluss-und-wip": {
     id: "fluss-und-wip",
-    title: "Flussprinzip (L = λ · T / 2), WIP-Limit & Sicherheitsgrenze",
+    title: "Flussprinzip (Little’s Law), WIP-Limit & Sicherheitsgrenze",
     caption: "Klicke einen Baustein an, um den Zusammenhang von Durchlaufzeit, Behältergrenze und Kindersicherheit zu prüfen.",
     ariaLabel:
       "Dreiteiliges Schaubild zum Flussprinzip: kurzes Intervall senkt Bestand, Behälter als WIP-Limit und Kindersicherheit vor Griffnähe.",
@@ -105,7 +105,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "intervall",
         label: "1 · Intervall T",
-        subtitle: "Mittlerer Bestand L = λ · T / 2",
+        subtitle: "Periodischer Reset: L = λ · W = λ · T / 2",
         detail:
           "Kommen täglich 6 Teile hinzu, beträgt der mittlere Bestand bei täglichem Reset (T = 1) 3 Teile (Spitze 6), bei wöchentlichem Großputz (T = 7) dagegen 21 Teile (Spitze 42) — der 7-fache Stau.",
       },
@@ -191,7 +191,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Wiederanknüpfen",
         subtitle: "Ein Aussetzer zerstört nichts",
         detail:
-          "Lally et al. zeigten in ihrer Modellierung (Median 66 Tage bis 95 % der Asymptote bei 39 Teilnehmenden): Ein einzelner ausgelassener Tag macht die Gewohnheit nicht zunichte — entscheidend ist das ruhige Weitermachen am Folgetag.",
+          "Lally et al. (2010; zusammengefasst von Gardner, Lally & Wardle, 2012) zeigten in ihrer Modellierung (Median 66 Tage bis 95 % der Asymptote bei 39 Teilnehmenden): Ein einzelner ausgelassener Tag macht die Gewohnheit nicht zunichte — entscheidend ist das ruhige Weitermachen am Folgetag.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["tagesreset-notfall"].ariaLabel)}">
@@ -251,7 +251,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Klare Kriterien",
         subtitle: "Nutzen heute statt Sunk Costs",
         detail:
-          "Das Geld für einen Fehlkauf ist bereits ausgegeben (Sunk-Cost-Falle). Objektive Fragen helfen: Im letzten Jahr genutzt? Passt es mir heute? Ersetzt es etwas Defektes? Ist es frei von Risiko?",
+          "Das Geld für einen Fehlkauf ist bereits ausgegeben (Sunk-Cost-Falle). Die drei sachlichen Fragen aus der Lektion helfen: Habe ich es in den letzten 12 Monaten genutzt? Passt es zu meinem heutigen Leben? Hält es den Alltag funktional — oder bindet es nur Pflegezeit?",
       },
       {
         id: "grenze",
@@ -378,10 +378,10 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       },
       {
         id: "trocknen",
-        label: "3 · Bleichen & Trocknen",
+        label: "3 · Bleichen, Trocknen & Bügeln",
         subtitle: "Die teuersten Fehlentscheidungen",
         detail:
-          "Ein Bleichverbot verbietet auch Sauerstoffbleiche (kein Vollwaschpulver!); zwei Schräglinien erlauben Sauerstoffbleiche ohne Chlor. Beim Trocknen entscheidet das Etikett über Trockner (1 vs. 2 Punkte), Leine oder Liegendtrocknen.",
+          "Ein Bleichverbot verbietet auch Sauerstoffbleiche (kein Vollwaschpulver!); zwei Schräglinien erlauben Sauerstoffbleiche ohne Chlor. Beim Trocknen entscheidet das Etikett über Trockner (1 vs. 2 Punkte), Leine oder Liegendtrocknen; beim Bügeln gelten nach DIN EN ISO 3758:2024-04 maximal 120 / 160 / 210 °C (1 / 2 / 3 Punkte).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["pflegeetikett-iso-3758"].ariaLabel)}">
@@ -433,21 +433,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Vollwaschpulver",
         subtitle: "Sauerstoffbleiche + Aufheller",
         detail:
-          "Enthält Sauerstoffbleiche und optische Aufheller: optimal für weiße Baumwolle, 60-°C-Hygienewäsche (Handtücher, Bettwäsche, Putztücher) und monatliche Maschinenpflege — bleicht aber Buntwäsche aus.",
+          "Enthält Sauerstoffbleiche und optische Aufheller: optimal für weiße Baumwolle, 60-°C-Hygienewäsche (Handtücher, Bettwäsche, Putztücher) und regelmäßige Maschinenpflege — bleicht aber Buntwäsche aus.",
       },
       {
         id: "color",
         label: "2 · Colorwaschmittel",
         subtitle: "Ohne Bleiche, farbschonend",
         detail:
-          "Verzichtet auf Bleichmittel und optische Aufheller und schützt bunte Alltagskleidung bereits bei 20–40 °C. Viele Color- und Vollwaschmittel enthalten produktabhängig Proteasen — daher nicht für Wolle/Seide!",
+          "Verzichtet auf Bleichmittel und optische Aufheller und schützt bunte Alltagskleidung laut UBA meist schon bei 20–30 °C. Viele Color- und Vollwaschmittel enthalten produktabhängig Proteasen — daher nicht für Wolle/Seide!",
       },
       {
         id: "wolle",
         label: "3 · Woll-Freigabe & Dosis",
         subtitle: "Nicht jedes Feinwaschmittel!",
         detail:
-          "Laut Stiftung Warentest warnen die meisten Feinwaschmittel selbst vor Wolle und Seide. Nutze ein Wollwaschmittel oder ein ausdrücklich für Wolle/Seide freigegebenes Produkt — und dosiere exakt nach Wasserhärte, Verschmutzung und Beladung.",
+          "Laut Stiftung Warentest (26. Juni 2024) warnen die meisten Feinwaschmittel selbst vor Wolle und Seide. Nutze ein Wollwaschmittel oder ein ausdrücklich für Wolle/Seide freigegebenes Produkt — und dosiere exakt nach Packungstabelle (Wasserhärte, Verschmutzung, Beladung).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["waschmittel-dosierung"].ariaLabel)}">
@@ -485,42 +485,42 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
 
   "sortieren-temperatur-maschine": {
     id: "sortieren-temperatur-maschine",
-    title: "Temperatur-Strategie & monatliche Maschinenpflege",
+    title: "Temperatur-Strategie & regelmäßige 60-°C-Maschinenpflege",
     caption: "Wähle eine Stufe, um Alltagswäsche, 60-°C-Hygienewäsche und Biofilm-Schutz zu unterscheiden.",
     ariaLabel:
-      "Dreiteiliges Schaubild zur Temperatur- und Maschinenstrategie: 20 bis 40 Grad für Alltagskleidung, 60 Grad mit Pulver für Hygiene und monatliche Pflege.",
+      "Dreiteiliges Schaubild zur Temperatur- und Maschinenstrategie: 20 bis 30 Grad für bunte Alltagskleidung, 60 Grad mit Pulver für Hygiene und regelmäßige Pflege.",
     parts: [
       {
         id: "alltag",
-        label: "1 · 20–40 °C Alltag",
+        label: "1 · 20–30 / 40 °C Alltag",
         subtitle: "Farbe, Faser & Strom schonen",
         detail:
-          "Laitala et al. (2011) zeigen weniger Farb- und Festigkeitsverlust bei kühlerem Waschen; zudem macht das Aufheizen den größten Anteil des Stromverbrauchs aus (UBA). Volle Trommel nutzen!",
+          "Laut UBA wird normale Buntwäsche meist bei 20–30 °C sauber (Weißwäsche bei 40 °C), und das Aufheizen verbraucht den meisten Strom. Laitala et al. (2011; 2018) zeigen geringeren Farb- und Festigkeitsverlust bei kühlerem Waschen.",
       },
       {
         id: "hygiene",
         label: "2 · 60 °C Hygiene",
         subtitle: "Pulver statt Hygienespüler",
         detail:
-          "Handtücher, Bettwäsche, Unterwäsche und Spültücher bei 60 °C mit bleichmittelhaltigem Vollwaschpulver waschen. Chemische Hygienespüler sind im gesunden Haushalt überflüssig (UBA; BZgA/BIÖG).",
+          "Handtücher, Bettwäsche, Unterwäsche und Spültücher bei 60 °C mit bleichmittelhaltigem Vollwaschpulver waschen. Zusätzliche chemische Hygienespüler sind im gesunden Haushalt laut BZgA/BIÖG nicht notwendig.",
       },
       {
         id: "maschine",
         label: "3 · Maschinenpflege",
-        subtitle: "1×/Monat 60 °C + offen trocknen",
+        subtitle: "Alle 2 Wo. / mind. 1× Monat 60 °C",
         detail:
-          "Wer dauerhaft nur kalt und flüssig wäscht, züchtet Biofilm und Muffelgeruch in der Maschine. Einmal im Monat 60 °C mit Vollwaschpulver, nach jedem Waschgang Tür und Einspülfach offen trocknen lassen, Flusensieb prüfen.",
+          "Gegen Keimwachstum und Biofilm empfiehlt die BZgA/BIÖG etwa alle zwei Wochen bzw. nach jeder fünften Wäsche 60 °C mit bleichmittelhaltigem Vollwaschmittel (UBA-Minimum: 1× monatlich 60 °C). Danach Tür und Einspülfach offen trocknen lassen.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["sortieren-temperatur-maschine"].ariaLabel)}">
       <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
-      <g ${hotspot("sortieren-temperatur-maschine", 0, sel, "1. 20 bis 40 Grad für Alltagskleidung", "tone-a")}>
+      <g ${hotspot("sortieren-temperatur-maschine", 0, sel, "1. 20 bis 30 Grad für bunte Alltagskleidung", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
         <circle cx="129" cy="110" r="36" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="2.4"/>
         <text x="129" y="116" text-anchor="middle" class="svg-big-num">30 °C</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Alltagswäsche</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">20–40 °C · volle Trommel</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Bunt 20–30 °C · Weiß 40 °C</text>
       </g>
       <g ${hotspot("sortieren-temperatur-maschine", 1, sel, "2. 60 Grad Hygienewäsche mit Vollwaschpulver", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -530,14 +530,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="360" y="182" text-anchor="middle" class="svg-label">Hygienewäsche</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Hand-, Putz- &amp; Bettwäsche</text>
       </g>
-      <g ${hotspot("sortieren-temperatur-maschine", 2, sel, "3. Monatliche Maschinenpflege und Trocknung", "tone-c")}>
+      <g ${hotspot("sortieren-temperatur-maschine", 2, sel, "3. Regelmäßige Maschinenpflege und Trocknung", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="546" y="72" width="90" height="78" rx="10" fill="none" stroke="var(--viz-c)" stroke-width="2.4"/>
         <circle cx="591" cy="116" r="22" fill="var(--viz-c)" opacity="0.2" stroke="var(--viz-c)" stroke-width="2"/>
         <rect x="556" y="80" width="24" height="8" rx="2" fill="var(--viz-c)"/>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Maschinenpflege</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">1×/Monat 60 °C · Tür offen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Alle 2 Wo. / 1× Mon. · Tür offen</text>
       </g>
     </svg>`,
   },

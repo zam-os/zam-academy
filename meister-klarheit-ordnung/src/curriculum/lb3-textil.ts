@@ -11,7 +11,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
     paragraphs: [
       "Fast alle Alltagstextilien lassen sich drei Faserklassen zuordnen. Erstens: Zellulosefasern aus Pflanzen wie Baumwolle, Leinen sowie regenerierte Zellulose (Viskose, Lyocell). Baumwolle und Leinen sind vergleichsweise robust und vertragen als Handtücher oder Bettwäsche auch 60 °C. Viskose hingegen verliert im nassen Zustand deutlich an Reißfestigkeit und neigt zu Verzug, weshalb sie niedrige Schleuderdrehzahlen und schonendes Trocknen braucht.",
       "Zweitens: Proteinfasern tierischen Ursprungs — vor allem Wolle (Keratin) und Seide (Fibroin). Wollfasern besitzen eine feine Schuppenschicht. Treffen Wärme, stärkere Alkalität und kräftige Trommelbewegung zusammen, verhaken sich diese Schuppen irreversibel: Der Pullover verfilzt und läuft stark ein. Zudem greifen eiweißspaltende Enzyme (Proteasen), die in vielen — je nach Produkt — Universal- und Colorwaschmitteln stecken, das Faserprotein direkt an.",
-      "Drittens: Synthetik- und Elastanfasern wie Polyester, Polyamid und Elastan. Sie trocknen schnell und knittern wenig, reagieren aber empfindlich auf hohe Trockner- und Bügelhitze (Elastan bricht → Bündchen und Jeans leiern aus). Eine spannende mikrobiologische Erkenntnis erklärt zudem das Rätsel riechender Sportshirts: Callewaert et al. (2014) wiesen nach, dass sich nach dem Training auf Polyester selektiv stark geruchsbildende Micrococcus-Bakterien anreichern, während Baumwolle deutlich weniger Geruch entwickelt. Sofortiges Auslüften/Trocknen nach dem Tragen und Waschen ohne Weichspüler halten Synthetik spürbar frischer.",
+      "Drittens: Synthetik- und Elastanfasern wie Polyester, Polyamid und Elastan. Sie trocknen schnell und knittern wenig, reagieren aber empfindlich auf hohe Trockner- und Bügelhitze (Elastan bricht → Bündchen und Jeans leiern aus). Eine mikrobiologische Studie erklärt zudem das Rätsel riechender Sportshirts: Callewaert et al. (2014) wiesen nach, dass sich nach dem Training auf Polyester selektiv stark geruchsbildende Micrococcus-Bakterien anreichern, während Baumwolle deutlich weniger Geruch entwickelt. Als praktische Pflegekonsequenz helfen sofortiges Auslüften/Trocknen nach dem Tragen sowie Waschen ohne Weichspüler, um Synthetik frischer zu halten.",
     ],
     takeaway:
       "Behandle jede Faser nach ihrer Physik: Baumwolle robust, Viskose nass schonend, Wolle/Seide kühl und proteasefrei ohne starke Mechanik, Synthetik/Elastan ohne große Hitze und ohne Weichspüler.",
@@ -99,20 +99,20 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["uba-waschen", "forum-waschen"],
+    sourceIds: ["callewaert-2014", "laitala-2018", "uba-waschen"],
   },
 
   {
     id: "pflegeetikett-iso-3758",
     lb: 3,
     title: "DIN EN ISO 3758 sicher lesen (inkl. Trocknungs-Entscheidung)",
-    subtitle: "5 Gruppen · Obergrenzen-Prinzip · Bleichen & Trocknen",
+    subtitle: "5 Gruppen · Obergrenzen-Prinzip · Bleichen, Trocknen & Bügeln",
     intro:
       "Das Pflegeetikett im Kragen oder an der Seitennaht ist keine unverbindliche Empfehlung, sondern ein international genormter Schutzvertrag für dein Kleidungsstück. Wer seine fünf Gruppen und das Obergrenzen-Prinzip versteht, vermeidet kostspielige Fehlgriffe.",
     paragraphs: [
-      "Die Norm DIN EN ISO 3758:2024-04 (international verwaltet von GINETEX) legt fünf Pflegebereiche in immer derselben Reihenfolge von links nach rechts fest: 1. Waschen (Bottich), 2. Bleichen (Dreieck), 3. Trocknen (Quadrat), 4. Bügeln (Bügeleisen) und 5. Professionelle Textilpflege (Kreis). In diesem Lernpaket beschreiben wir die Logik gezielt in klarer Text- und Strukturform, ohne markenrechtlich geschützte GINETEX-Bildzeichen unlizenziert nachzuzeichnen.",
+      "Die Norm DIN EN ISO 3758:2024-04 (herausgegeben von ISO/CEN/DIN; die Pflegesymbole sind international geschützte Marken von GINETEX) legt fünf Pflegebereiche in immer derselben Reihenfolge von links nach rechts fest: 1. Waschen (Bottich), 2. Bleichen (Dreieck), 3. Trocknen (Quadrat), 4. Bügeln (Bügeleisen) und 5. Professionelle Textilpflege (Kreis). In diesem Lernpaket beschreiben wir die Logik gezielt in klarer Text- und Strukturform, ohne markenrechtlich geschützte GINETEX-Bildzeichen unlizenziert nachzuzeichnen.",
       "Die wichtigste Grundregel heißt Obergrenzen-Prinzip: Jede Angabe nennt die schärfste Behandlung, die das Textil ohne dauerhaften Schaden übersteht. Steht beim Waschen 40 °C, sind 30 °C oder 20 °C immer zulässig. Ein Strich unter der Waschvorgabe verlangt ein schonenderes Programm (Pflegeleicht, reduzierte Beladung und Mechanik), zwei Striche ein besonders schonendes Programm (Wolle/Fein). Ein Kreuz über einem Zeichen bedeutet ein striktes Verbot.",
-      "Besonders teuer sind Fehler bei Bleichen und Trocknen: Ein durchgestrichenes Bleichdreieck verbietet jede Bleiche — also auch die Sauerstoffbleiche in Vollwaschpulver; nur ein leeres Dreieck (alle Bleichen) oder zwei schräge Linien (ausschließlich Sauerstoffbleiche) erlauben sie. Beim Trocknen unterscheidet das Quadrat zwischen Trockner (1 Punkt = niedrige Temperatur/Schontrocknen, 2 Punkte = normal) und natürlichem Trocknen (Leine, Tropfnass oder waagerechter Strich für Liegendtrocknen bei Strick und Wolle).",
+      "Besonders teuer sind Fehler bei Bleichen, Trocknen und Bügeln: Ein durchgestrichenes Bleichdreieck verbietet jede Bleiche — also auch die Sauerstoffbleiche in Vollwaschpulver; nur ein leeres Dreieck (alle Bleichen) oder zwei schräge Linien (ausschließlich Sauerstoffbleiche) erlauben sie. Beim Trocknen unterscheidet das Quadrat zwischen Trockner (1 Punkt = niedrige Temperatur/Schontrocknen, 2 Punkte = normal) und natürlichem Trocknen (Leine, Tropfnass oder waagerechter Strich für Liegendtrocknen bei Strick und Wolle). Beim Bügeln gelten nach der aktuellen Fassung DIN EN ISO 3758:2024-04 (GINETEX) für die Höchsttemperatur der Bügeleisensohle: 1 Punkt = maximal 120 °C, 2 Punkte = maximal 160 °C, 3 Punkte = maximal 210 °C (durchgestrichen = nicht bügeln).",
     ],
     takeaway:
       "Lies das Pflegeetikett von links nach rechts (Waschen, Bleichen, Trocknen, Bügeln, Profipflege) nach dem Obergrenzen-Prinzip — und prüfe vor jedem Waschgang gezielt die strengste Einschränkung bei Bleichen und Trocknen.",
@@ -137,7 +137,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
       categories: [
         "Schonprogramm & wenig Mechanik",
         "Kein Vollwaschpulver (Bleichverbot)",
-        "Liegend trocknen (nicht hängen/trocknen)",
+        "Liegend trocknen (nicht hängen, kein Trockner)",
         "Keine Nasswäsche zu Hause",
       ],
       entries: [
@@ -177,11 +177,11 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Wie wird der Pullover nach dem Waschen getrocknet und ggf. gebügelt?",
         ],
         model:
-          "Der Pullover kommt bei maximal 30 °C (auch 20 °C ist erlaubt) ins Pflegeleicht-Programm mit reduzierter Beladung und moderater Schleuderdrehzahl. Wegen des Bleichverbots nutze ich Colorwaschmittel ohne Sauerstoffbleiche. Nach dem Waschen kommt er nicht in den Trockner, sondern wird vorsichtig in Form gezogen und liegend auf einem Handtuch getrocknet; falls nötig, nur niedrig bis maximal 110 °C bügeln.",
+          "Der Pullover kommt bei maximal 30 °C (auch 20 °C ist erlaubt) ins Pflegeleicht-Programm mit reduzierter Beladung und moderater Schleuderdrehzahl. Wegen des Bleichverbots nutze ich Colorwaschmittel ohne Sauerstoffbleiche. Nach dem Waschen kommt er nicht in den Trockner, sondern wird vorsichtig in Form gezogen und liegend auf einem Handtuch getrocknet; falls nötig, nur niedrig bis maximal 120 °C bügeln (1 Punkt nach aktueller DIN EN ISO 3758:2024-04).",
         criteria: [
           "Du übersetzt Temperatur und Unterstrich korrekt in Pflegeleicht ≤ 30 °C.",
           "Du schließt Bleichmittel/Vollwaschpulver korrekt aus.",
-          "Du leitest Liegendtrocknen (kein Trockner) und max. 110 °C Bügeln ab.",
+          "Du leitest Liegendtrocknen (kein Trockner) und max. 120 °C Bügeln (1 Punkt) ab.",
         ],
       },
       2: {
@@ -201,7 +201,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["ginetex-de", "uba-waschen"],
+    sourceIds: ["din-iso3758", "ginetex-de", "uba-waschen"],
   },
 
   {
@@ -212,9 +212,9 @@ export const LB3_LESSONS: readonly Lesson[] = [
     intro:
       "Drei durchdachte Waschmittel genügen für fast jeden Haushalt — aber kleine Verwechslungen kosten Farbe, Form oder Geld. Im Prüfstand übst du das Zusammenspiel aus Etikett, Waschmitteltyp, Wasserhärte, Beladung und Trocknung.",
     paragraphs: [
-      "Die Basisausstattung im Haushalt besteht aus drei klar getrennten Typen: Erstens Vollwaschpulver mit Sauerstoffbleiche und optischen Aufhellern — stark bei weißer Baumwolle, 60-°C-Hygienewäsche und monatlicher Maschinenpflege, aber farbzerstörend bei dunkler oder bunter Kleidung. Zweitens Colorwaschmittel ohne Bleiche und ohne optische Aufheller — der Standard für farbige Alltagskleidung bei 20 bis 40 °C.",
-      "Drittens ein Waschmittel für Wolle und Seide — und hier lauert ein weitverbreiteter Irrtum: „Feinwaschmittel“ ist nicht automatisch sicher für Proteinfasern! Tests der Stiftung Warentest zeigen, dass die meisten getesteten Feinwaschmittel selbst vor Wolle und Seide warnen; zudem ist der Gehalt an eiweißspaltenden Proteasen bei Voll- und Colorwaschmitteln produktabhängig. Prüfe deshalb immer das Etikett und nutze für Wolle oder Seide ausschließlich ein Wollwaschmittel oder ein ausdrücklich für Wolle und Seide freigegebenes Produkt.",
-      "Für die richtige Dosierung zählen drei Werte aus der Packungstabelle: Wasserhärte (weich, mittel, hart — beim Wasserversorger nachschlagbar), Verschmutzungsgrad und tatsächliche Beladung. Beachte die unterschiedlichen Programmkapazitäten (UBA): Normalprogramme fassen oft 6 bis 7 kg, Pflegeleicht etwa die Hälfte (ca. 3,5 kg) und Wollprogramme meist höchstens 2 kg. Überdosierung lagert Rückstände in der Faser ab und belastet Gewässer; Weichspüler und chemische Hygienespüler sind im gesunden Normalhaushalt laut UBA und BZgA/BIÖG überflüssig.",
+      "Die Basisausstattung im Haushalt besteht aus drei klar getrennten Typen: Erstens Vollwaschpulver mit Sauerstoffbleiche und optischen Aufhellern — stark bei weißer Baumwolle, 60-°C-Hygienewäsche und regelmäßiger Maschinenpflege, aber farbzerstörend bei dunkler oder bunter Kleidung. Zweitens Colorwaschmittel ohne Bleiche und ohne optische Aufheller — der Standard für leicht und normal verschmutzte Buntwäsche (meist 20 bis 30 °C laut UBA).",
+      "Drittens ein Waschmittel für Wolle und Seide — und hier lauert ein weitverbreiteter Irrtum: „Feinwaschmittel“ ist nicht automatisch sicher für Proteinfasern! Tests der Stiftung Warentest (26. Juni 2024) zeigen, dass die meisten getesteten Feinwaschmittel selbst vor Wolle und Seide warnen; zudem ist der Gehalt an eiweißspaltenden Proteasen bei Voll- und Colorwaschmitteln produktabhängig. Prüfe deshalb immer das Etikett und nutze für Wolle oder Seide ausschließlich ein Wollwaschmittel oder ein ausdrücklich für Wolle und Seide freigegebenes Produkt.",
+      "Für die richtige Dosierung zählen drei Werte aus der Packungstabelle (maßgeblich ist im Alltag immer die Tabelle auf deiner eigenen Waschmittelpackung): Wasserhärte (weich, mittel, hart — beim Wasserversorger nachschlagbar), Verschmutzungsgrad und tatsächliche Beladung. Beachte die unterschiedlichen Programmkapazitäten laut UBA: Normalprogramme voll beladen (z. B. 6 bis 7 kg), Pflegeleicht nur zur Hälfte (ca. 3,5 kg), Feinwäsche zu einem Viertel und Wollwäsche zu einem Fünftel der maximalen Füllmenge (bei einer 7-kg-Maschine etwa 1,4 bis 1,5 kg). Überdosierung bringt laut UBA kein besseres Waschergebnis, sondern nur höhere Kosten und eine größere Umweltbelastung (und kann Rückstände in der Kleidung hinterlassen). Auf Weichspüler rät das UBA zu verzichten; zusätzliche chemische Hygienespüler sind im gesunden Haushalt laut BZgA/BIÖG nicht notwendig.",
     ],
     takeaway:
       "Wähle Vollwaschpulver für Weißes/Hygiene, Colorwaschmittel für Buntes und ein ausdrücklich für Wolle/Seide freigegebenes Mittel für Proteinfasern — dosiere exakt nach Wasserhärte, Verschmutzung und Beladung und spare dir Weichspüler.",
@@ -239,7 +239,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         "Ordne jeden Waschfall dem passenden Waschmitteltyp zu (oder erkenne die Fehlerquelle).",
       categories: [
         "Vollwaschpulver (60 °C Hygiene/Weiß)",
-        "Colorwaschmittel (20–40 °C Bunt)",
+        "Colorwaschmittel (20–30 °C Bunt)",
         "Ausdrückliches Wollwaschmittel",
         "Dosier- oder Zusatzfehler vermeiden",
       ],
@@ -254,10 +254,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
           text: "Gemischte dunkle und farbige Baumwoll-T-Shirts aus dem Büroalltag.",
           target: 1,
           feedback:
-            "Colorwaschmittel ohne Bleiche und Aufheller erhält die Farben schon bei 30 °C.",
+            "Colorwaschmittel ohne Bleiche und Aufheller erhält die Farben schon bei 20 bis 30 °C.",
         },
         {
-          text: "Ein feiner Seidenschal und ein Merino-Pullover im 30-°C-Wollprogramm (max. 2 kg).",
+          text: "Ein feiner Seidenschal und ein Merino-Pullover im 30-°C-Wollprogramm (ca. 1/5 Beladung).",
           target: 2,
           feedback:
             "Proteinfasern erfordern ein Wollwaschmittel oder ein ausdrücklich für Wolle/Seide freigegebenes Produkt.",
@@ -266,21 +266,21 @@ export const LB3_LESSONS: readonly Lesson[] = [
           text: "In einer Region mit weichem Wasser schüttet Alex „zur Sicherheit“ die Hartwasser-Dosis plus Weichspüler in die Trommel.",
           target: 3,
           feedback:
-            "Überdosierung bringt kein besseres Waschergebnis, belastet Gewässer und hinterlässt Rückstände; Weichspüler ist verzichtbar.",
+            "Überdosierung bringt laut UBA kein besseres Waschergebnis, sondern nur höhere Kosten und eine größere Umweltbelastung; Weichspüler ist verzichtbar.",
         },
       ],
     },
     tasks: {
       1: {
         prompt:
-          "Stelle im Prüfstand oben den Merino-Wollpullover und die weißen Handtücher bei hartem Wasser korrekt ein. Erkläre anschließend mit eigenen Worten, warum beide Posten unterschiedliche Waschmittel, Beladungen und Trocknungsarten brauchen.",
+          "Stelle im Prüfstand oben den Merino-Wollpullover und die weißen Handtücher anhand der Beispiel-Dosiertabelle bei hartem Wasser korrekt ein (im Alltag gilt stets die Tabelle auf deiner Waschmittelpackung). Erkläre anschließend mit eigenen Worten, warum beide Posten unterschiedliche Waschmittel, Beladungen und Trocknungsarten brauchen.",
         hints: [
           "Vergleiche Proteinfaser (Wolle) mit Baumwoll-Frottee (Hygienewäsche).",
-          "Nenne Programmkapazität (max. 2 kg vs. volle Trommel) und die Bedeutung der Wasserhärte.",
+          "Nenne Programmkapazität (1/5 Füllmenge ≈ max. 1,5 kg bei 7-kg-Gerät vs. volle Trommel) und die Bedeutung der Wasserhärte.",
           "Erkläre den Unterschied beim Trocknen (liegend vs. Leine/Trockner).",
         ],
         model:
-          "Der Wollpullover besteht aus empfindlichen Keratinfasern und benötigt das Wollprogramm (≤ 30 °C, höchstens 2 kg Beladung), ein ausdrücklich für Wolle freigegebenes Waschmittel in angepasster kleiner Dosis sowie Liegendtrocknen, damit er weder verfilzt noch ausleiert. Die weißen Handtücher hingegen sind robuste Baumwoll-Hygienewäsche: Sie brauchen eine volle Normaltrommel (5–7 kg), 60 °C, Vollwaschpulver mit Sauerstoffbleiche (höher dosiert bei hartem Wasser), keinen Weichspüler und dürfen auf die Leine oder in den Trockner.",
+          "Der Wollpullover besteht aus empfindlichen Keratinfasern und benötigt das Wollprogramm (≤ 30 °C, kleine Beladung von etwa 1/5 der Trommel bzw. max. 1,5 kg im Prüfstand), ein ausdrücklich für Wolle freigegebenes Waschmittel in angepasster kleiner Dosis sowie Liegendtrocknen, damit er weder verfilzt noch ausleiert. Die weißen Handtücher hingegen sind robuste Baumwoll-Hygienewäsche: Sie brauchen eine volle Normaltrommel (5–7 kg), 60 °C, Vollwaschpulver mit Sauerstoffbleiche (höher dosiert nach der Hartwasser-Spalte der Packungstabelle), keinen Weichspüler und dürfen auf die Leine oder in den Trockner.",
         criteria: [
           "Du begründest die unterschiedlichen Waschmittel (ausdrückliches Wollwaschmittel vs. Vollwaschpulver).",
           "Du berücksichtigst die unterschiedliche Programmkapazität und die Wasserhärte-Dosierung.",
@@ -310,29 +310,29 @@ export const LB3_LESSONS: readonly Lesson[] = [
   {
     id: "sortieren-temperatur-maschine",
     lb: 3,
-    title: "Sortieren, 20–40/60-°C-Strategie und Maschinenpflege",
+    title: "Sortieren, 20–30/40/60-°C-Strategie und Maschinenpflege",
     subtitle: "Kühler Alltag · 60-°C-Hygiene · Biofilm-Schutz",
     intro:
       "Ein gutes Wäschesystem spart nicht nur Arbeit beim Sortieren, sondern schützt Fasern, Stromrechnung und Waschmaschine gleichzeitig. Entscheidend ist die klare Zweiteilung zwischen kühler Alltagswäsche und regelmäßiger 60-°C-Hygiene.",
     paragraphs: [
-      "Mit drei vorsortierten Körben — Bunt/Dunkel (20–40 °C), Weiß/Hygiene (60 °C) und Empfindliches/Wolle — entfällt das lästige Durchwühlen vor dem Waschgang. Für normale Alltagskleidung genügen dank moderner Waschmittel 20 bis 40 °C völlig: Das Aufheizen des Wassers verursacht den größten Anteil des Stromverbrauchs (UBA), und Waschstudien belegen, dass niedrigere Temperaturen gegenüber 60 °C Farb- und Festigkeitsverluste deutlich verringern (Laitala, Boks & Klepp, 2011). Zur Mikrofaserfreisetzung aus Synthetik zeigen Napper & Thompson (2016) vor allem einen starken Einfluss der Stoffart sowie komplexe Wechselwirkungen von Temperatur, Waschmittel und Weichspüler — volle Trommeln und maßvolles Waschen ohne Weichspüler bleiben daher der verlässlichste Schutz.",
-      "Eine klare Ausnahme gilt für Hygienetextilien: Handtücher, Waschlappen, Unterwäsche, Bettwäsche sowie Spül- und Putztücher gehören regelmäßig bei 60 °C mit bleichmittelhaltigem Vollwaschpulver in die Maschine (UBA; BZgA/BIÖG). Chemische Hygienespüler sind im gesunden Privathaushalt nicht nötig; bei ansteckenden Magen-Darm-Infektionen im Haushalt gelten besondere Hygieneregeln nach BZgA/BIÖG.",
-      "Schließlich braucht die Waschmaschine selbst einen kleinen Wartungsanker, damit frisch gewaschene Kleidung niemals muffig riecht: Wer monatelang nur bei 30 °C mit Flüssigwaschmittel wäscht, fördert Biofilme und Schimmel in Dichtungen und Leitungen. Das UBA empfiehlt daher mindestens einmal im Monat einen 60-°C-Waschgang mit pulverförmigem Vollwaschmittel (z. B. mit Handtüchern oder Bettwäsche), nach jedem Waschgang Tür und Einspülfach zum Austrocknen offen zu lassen und regelmäßig das Flusensieb sowie die Gummidichtung zu prüfen.",
+      "Mit drei vorsortierten Körben — Bunt/Dunkel (20–30 °C), Weiß/Hygiene (40 °C Alltag / 60 °C Hygiene) und Empfindliches/Wolle — entfällt das lästige Durchwühlen vor dem Waschgang. Laut UBA wird leicht und normal verschmutzte Buntwäsche meist schon bei 20 bis 30 °C sauber, Weißwäsche in der Regel bereits bei 40 °C; das Aufheizen des Wassers verursacht den größten Anteil des Stromverbrauchs. Waschstudien belegen zudem, dass niedrigere Temperaturen gegenüber 60 °C Farb- und Festigkeitsverluste verringern (Laitala, Boks & Klepp, 2011; Laitala, Klepp & Henry, 2018). Zur Mikrofaserfreisetzung aus Synthetik zeigten Napper & Thompson (2016) einen starken Einfluss der Stoffart sowie komplexe Wechselwirkungen von Waschmittel, Weichspüler und Temperatur — bei Polyester-Baumwoll-Mischgewebe setzten Bio-Waschmittel und Weichspüler tendenziell mehr Fasern frei, ohne einfachen Einheitstrend über alle Stoffe. Für langlebige Kleidung helfen im Alltag vor allem mechanischer Schutz (Reißverschlüsse schließen, auf links drehen, Wäschenetz für Feines, maßvolle Schleuderdrehzahl und Lufttrocknen) sowie das Vermeiden unnötiger Waschgänge.",
+      "Eine klare Ausnahme gilt für Hygienetextilien: Handtücher, Waschlappen, Unterwäsche, Bettwäsche sowie Spül- und Putztücher gehören regelmäßig bei 60 °C mit bleichmittelhaltigem Vollwaschpulver in die Maschine (BZgA/BIÖG). Zusätzliche chemische Hygienespüler sind im gesunden Privathaushalt laut BZgA/BIÖG nicht notwendig; bei ansteckenden Magen-Darm-Infektionen im Haushalt gelten besondere Hygieneregeln nach BZgA/BIÖG.",
+      "Schließlich braucht die Waschmaschine selbst einen festen Wartungsanker, damit frisch gewaschene Kleidung nicht muffig riecht: Wer dauerhaft nur kühl und flüssig wäscht, fördert Keimwachstum und Biofilme. Das UBA empfiehlt mindestens einmal im Monat einen 60-°C-Waschgang zur Vermeidung von Keimwachstum; die BZgA/BIÖG empfiehlt strenger nach etwa jeder fünften Wäsche oder alle zwei Wochen einen 60-°C-Waschgang mit bleichmittelhaltigem Vollwaschmittel (z. B. einfach mit Handtüchern oder Bettwäsche). Als bewährte Haushaltspraxis helfen zudem das Offenlassen von Tür und Einspülfach zum Austrocknen nach jedem Waschgang sowie die regelmäßige Kontrolle von Gummidichtung und Flusensieb.",
     ],
     takeaway:
-      "Sortiere vorab in drei Körbe: Alltagskleidung voll beladen bei 20–40 °C schont Farbe, Faser und Strom; Hygienetextilien sowie die monatliche Maschinenpflege laufen bei 60 °C mit Vollwaschpulver — danach Tür und Fach offen trocknen lassen.",
+      "Sortiere vorab in drei Körbe: Buntwäsche voll beladen bei 20–30 °C (Weißwäsche bei 40 °C) schont Farbe, Faser und Strom; Hygienetextilien sowie die regelmäßige Maschinenpflege (alle 2 Wochen bzw. jede 5. Wäsche nach BZgA/BIÖG, mindestens 1× monatlich nach UBA) laufen bei 60 °C mit Vollwaschpulver — danach Tür und Fach offen trocknen lassen.",
     figureId: "sortieren-temperatur-maschine",
     quiz: {
       question:
         "Warum riecht eine Waschmaschine nach mehreren Monaten reiner 30-°C-Flüssigwäsche oft muffig — und was schafft wirksam Abhilfe?",
       answer:
-        "Ohne Hitze und Sauerstoffbleiche bilden sich Biofilme und Schimmel; ein monatlicher 60-°C-Waschgang mit Vollwaschpulver plus offene Tür/Einspülfach beugt wirksam vor.",
+        "Ohne Hitze und Sauerstoffbleiche bilden sich Biofilme; regelmäßige 60-°C-Waschgänge mit Vollwaschpulver (alle 2 Wochen bzw. jede 5. Wäsche, mind. 1×/Monat) plus offene Tür/Einspülfach beugen vor.",
       wrong: [
         "Weil Flüssigwaschmittel zu viel Sauerstoffbleiche enthält; Abhilfe schafft dauerhaftes 20-°C-Waschen mit Hygienespüler.",
         "Weil die Trommel nach dem Waschen sofort luftdicht verschlossen werden muss, damit die Dichtung feucht bleibt.",
       ],
       explanation:
-        "Das UBA empfiehlt einmal monatlich 60 °C mit pulverförmigem Vollwaschmittel sowie das vollständige Austrocknen von Trommel und Einspülfach.",
+        "Das UBA empfiehlt mindestens einmal monatlich 60 °C gegen Keimwachstum; die BZgA/BIÖG empfiehlt nach etwa jeder fünften Wäsche oder alle zwei Wochen 60 °C mit bleichmittelhaltigem Vollwaschmittel. Offenes Austrocknen von Tür und Einspülfach unterstützt diesen Schutz.",
     },
     workshop: {
       kind: "timeline",
@@ -341,28 +341,28 @@ export const LB3_LESSONS: readonly Lesson[] = [
         "Bringe die vier Schritte vom Ausziehen bis zur gepflegten Maschine in die sinnvollste Reihenfolge.",
       entries: [
         {
-          text: "1. Beim Ausziehen direkt nach Temperatur/Faser in 3 Körbe vorsortieren (feuchte Sportsachen erst kurz trocknen lassen).",
+          text: "Beim Ausziehen direkt nach Temperatur und Faser in 3 Körbe vorsortieren (feuchte Sportsachen erst kurz trocknen lassen).",
           target: 0,
           feedback:
             "Vorsortieren spart spätere Suchzeit und verhindert Geruchsbildung durch feucht gestapelte Textilien.",
         },
         {
-          text: "2. Erst starten, wenn die passende Beladung erreicht ist (voll bei Baumwolle, kleiner bei Pflegeleicht/Wolle), und nach Wasserhärte dosieren.",
+          text: "Erst starten, wenn die passende Beladung erreicht ist (voll bei Baumwolle, kleiner bei Pflegeleicht/Wolle), Reißverschlüsse schließen und nach Wasserhärte dosieren.",
           target: 1,
           feedback:
-            "Volle Trommeln bei Normalprogrammen sparen Energie und vermeiden unnötige Waschgänge.",
+            "Volle Trommeln bei Normalprogrammen sparen Energie, und geschlossene Reißverschlüsse schützen Fasern mechanisch.",
         },
         {
-          text: "3. Alltagswäsche bei 20–40 °C mit Colorwaschmittel waschen; Hygienetextilien (und 1×/Monat zur Maschinenpflege) bei 60 °C mit Vollwaschpulver.",
+          text: "Bunte Alltagswäsche bei 20–30 °C mit Colorwaschmittel waschen; Hygienetextilien und Maschinenpflege (mind. alle 2 Wochen bzw. 1×/Monat) bei 60 °C mit Vollwaschpulver.",
           target: 2,
           feedback:
             "Verbindet Faser- und Farbschutz mit zuverlässiger Haushalts- und Maschinenhygiene.",
         },
         {
-          text: "4. Wäsche direkt nach Programmende entnehmen und passend trocknen; danach Maschinentür und Einspülfach zum Austrocknen offen lassen.",
+          text: "Wäsche direkt nach Programmende entnehmen und passend trocknen; danach Maschinentür und Einspülfach zum Austrocknen offen lassen.",
           target: 3,
           feedback:
-            "Verhindert Knitterfalten, Muffelgeruch und Biofilmwachstum in der Maschine.",
+            "Verhindert Knitterfalten, Muffelgeruch und Feuchtigkeitsstau in der Maschine.",
         },
       ],
     },
@@ -372,34 +372,34 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Im Haushalt von Alex & Sam gibt es bisher nur einen großen Wäschekorb, alles wird bei 40 °C mit Flüssigwaschmittel gewaschen, und die Maschine riecht inzwischen unangenehm. Entwickle ein einfaches 3-Korb- und Temperaturkonzept inklusive Maschinenpflege.",
         hints: [
           "Welche drei Körbe vereinfachen das Vorsortieren am stärksten?",
-          "Welche Textilien bekommen 20–30 °C, welche 60 °C mit Vollwaschpulver?",
-          "Welche zwei Pflegegewohnheiten beseitigen und verhindern den Maschinengeruch?",
+          "Welche Textilien bekommen 20–30 °C (bzw. 40 °C Weiß), welche 60 °C mit Vollwaschpulver?",
+          "Welcher 60-°C-Pflegetakt (BZgA/UBA) und welche Trocknungsgewohnheit verhindern Maschinengeruch?",
         ],
         model:
-          "Ich teile die Wäsche direkt in drei Körbe: Bunt/Dunkel für 30 °C mit Colorwaschmittel (schont Farben, Fasern und Strom), Weiß/Hygiene (Handtücher, Bettwäsche, Putztücher) für 60 °C mit pulverförmigem Vollwaschpulver sowie Wolle/Empfindliches. Zusätzlich laufen mindestens einmal im Monat 60 °C mit Vollwaschpulver zur Biofilm-Vorbeugung, und nach jedem Waschgang bleiben Tür und Einspülfach offen stehen; Flusensieb und Dichtung werden regelmäßig kontrolliert.",
+          "Ich teile die Wäsche direkt in drei Körbe: Bunt/Dunkel für 20–30 °C mit Colorwaschmittel (schont Farben, Fasern und Strom), Weiß/Hygiene (Handtücher, Bettwäsche, Putztücher) für 60 °C mit bleichmittelhaltigem Vollwaschpulver sowie Wolle/Empfindliches. Für die Maschine laufen alle zwei Wochen bzw. nach etwa jeder fünften Wäsche (BZgA/BIÖG; mindestens 1×/Monat nach UBA) 60 °C mit Vollwaschpulver, und nach jedem Waschgang bleiben Tür und Einspülfach offen stehen; Flusensieb und Dichtung werden regelmäßig kontrolliert.",
         criteria: [
-          "Du trennst Alltagswäsche (20–40 °C) sauber von Hygienewäsche (60 °C mit Vollwaschpulver).",
+          "Du trennst bunte Alltagswäsche (20–30 °C) sauber von Hygienewäsche (60 °C mit Vollwaschpulver).",
           "Du löst das Sortierproblem durch feste Vorsortier-Körbe.",
-          "Du nennst monatliches 60-°C-Pulverwaschen und Offenlassen von Tür/Fach gegen Biofilm.",
+          "Du nennst regelmäßiges 60-°C-Pulverwaschen (alle 2 Wochen bzw. mind. 1×/Monat) und Offenlassen von Tür/Fach gegen Biofilm.",
         ],
       },
       2: {
         prompt:
           "Transferfall: In der Werbung sieht Sam einen teuren „Hygienespüler ab 20 °C“ und überlegt, künftig auch alle Handtücher, Putzlappen und Bettwäsche kalt mit Hygienespüler zu waschen, um Strom zu sparen. Bewerte diesen Plan anhand von UBA- und BZgA-Empfehlungen und begründe eine bessere Alternative.",
         hints: [
-          "Wie bewerten UBA und BZgA/BIÖG chemische Hygienespüler im gesunden Normalhaushalt?",
+          "Wie bewertet die BZgA/BIÖG zusätzliche chemische Hygienespüler im gesunden Normalhaushalt?",
           "Was passiert langfristig mit der Waschmaschine, wenn nie bei 60 °C mit Vollwaschpulver gewaschen wird?",
-          "Wo liegt das echte Stromsparpotenzial beim Waschen statt bei den Hygienetextilien?",
+          "Wo liegt laut UBA das echte Stromsparpotenzial beim Waschen statt bei den Hygienetextilien?",
         ],
         model:
-          "Im gesunden Privathaushalt raten UBA und BZgA/BIÖG von chemischen Hygienespülern ab: Sie belasten Gewässer unnötig und können Resistenzen bzw. Hautreizungen begünstigen. Außerdem braucht die Waschmaschine selbst regelmäßig 60 °C mit bleichmittelhaltigem Vollwaschpulver, um Biofilm und Geruch vorzubeugen. Sinnvoller ist es, Strom dort zu sparen, wo der größte Anteil anfällt — bei voller Beladung und 20–30 °C für normale Alltagskleidung — und Handtücher, Bettwäsche sowie Putztücher gezielt bei 60 °C mit Vollwaschpulver zu waschen.",
+          "Laut BZgA/BIÖG sind zusätzliche chemische Hygienespüler im gesunden Privathaushalt nicht notwendig — für Hygienetextilien genügt ein 60-°C-Waschgang mit bleichmittelhaltigem Vollwaschpulver. Zudem braucht die Waschmaschine selbst regelmäßig 60 °C gegen Keimwachstum und Biofilm (UBA: mindestens 1×/Monat; BZgA/BIÖG: etwa alle zwei Wochen bzw. nach jeder fünften Wäsche mit Vollwaschmittel). Sinnvoller ist es laut UBA, Strom bei der großen Menge normaler Buntwäsche zu sparen: volle Trommel und 20–30 °C statt unnötig heißer Waschgänge, während Handtücher, Bettwäsche und Putztücher bei 60 °C mit Vollwaschpulver laufen.",
         criteria: [
-          "Du lehnst pauschale Hygienespüler im Normalhaushalt mit fachlicher Begründung (UBA/BZgA) ab.",
-          "Du berücksichtigst den Biofilm-Schutz der Waschmaschine durch 60 °C mit Vollwaschpulver.",
-          "Du zeigst den wirksameren Stromsparhebel (volle Trommel + 20–30 °C bei Alltagskleidung).",
+          "Du stützt dich korrekt auf BZgA/BIÖG: Zusätzliche Hygienespüler sind im gesunden Haushalt nicht notwendig.",
+          "Du berücksichtigst den Biofilm-Schutz der Waschmaschine durch regelmäßige 60-°C-Waschgänge mit Vollwaschpulver.",
+          "Du zeigst den wirksameren Stromsparhebel nach UBA (volle Trommel + 20–30 °C bei Buntwäsche).",
         ],
       },
     },
-    sourceIds: ["uba-waschen", "bzga-hygiene", "forum-waschen"],
+    sourceIds: ["uba-waschen", "bzga-hygiene", "napper-thompson-2016", "laitala-2018"],
   },
 ];
