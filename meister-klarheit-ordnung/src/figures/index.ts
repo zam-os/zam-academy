@@ -1,0 +1,567 @@
+import { esc } from "../workshop";
+
+export interface FigurePart {
+  readonly id: string;
+  readonly label: string;
+  readonly subtitle: string;
+  readonly detail: string;
+}
+
+export interface FigureDef {
+  readonly id: string;
+  readonly title: string;
+  readonly caption: string;
+  readonly ariaLabel: string;
+  readonly parts: readonly [FigurePart, FigurePart, FigurePart];
+  readonly renderSvg: (selectedIndex: number) => string;
+}
+
+function hotspot(figId: string, index: number, sel: number, label: string, tone: string): string {
+  const active = index === sel;
+  return `class="svg-hotspot ${tone}${active ? " is-selected" : ""}" role="button" tabindex="0" aria-pressed="${active}" aria-label="${esc(label)}" data-figure="${figId}" data-part="${index}"`;
+}
+
+function badge(cx: number, cy: number, num: number, fill: string): string {
+  return `<circle cx="${cx}" cy="${cy}" r="13" fill="${fill}"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" class="svg-badge-num">${num}</text>`;
+}
+
+export const FIGURES: Readonly<Record<string, FigureDef>> = {
+  "visuelle-ruhe": {
+    id: "visuelle-ruhe",
+    title: "Drei Hebel im Raum statt abendlicher Willenskraft",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur visuellen Ruhe: Reizkonkurrenz senken, kognitive Auslagerung nutzen und Startreibung gestalten.",
+    parts: [
+      {
+        id: "reize",
+        label: "1 · Visuelle Ruhe",
+        subtitle: "Flächen frei halten",
+        detail:
+          "Mehrere sichtbare Objekte konkurrieren im visuellen Kortex um Aufmerksamkeit (McMains & Kastner). Freie Tische und Arbeitsflächen senken die Grundunruhe sofort.",
+      },
+      {
+        id: "offloading",
+        label: "2 · Auslagerung",
+        subtitle: "Kopf entlasten",
+        detail:
+          "Feste Ablagen und sichtbare Checkpunkte lagern Erinnerungsarbeit aus dem Arbeitsgedächtnis in den Raum aus (Cognitive Offloading nach Risko & Gilbert).",
+      },
+      {
+        id: "reibung",
+        label: "3 · Reibungsdesign",
+        subtitle: "Gutes leicht machen",
+        detail:
+          "Da Willenskraft nach einem langen Arbeitstag unzuverlässig ist, gewinnt das Umfeld: Gute Handgriffe brauchen einen Griff, störende Ablenkungen mehr Hürde.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["visuelle-ruhe"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("visuelle-ruhe", 0, sel, "1. Visuelle Ruhe: Flächen frei halten", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="52" y="96" width="154" height="12" rx="4" class="svg-accent-soft"/>
+        <rect x="64" y="108" width="12" height="44" rx="3" class="svg-muted-fill"/>
+        <rect x="182" y="108" width="12" height="44" rx="3" class="svg-muted-fill"/>
+        <rect x="74" y="76" width="38" height="16" rx="4" fill="var(--viz-a)" opacity="0.28"/>
+        <circle cx="152" cy="84" r="9" fill="var(--viz-a)"/>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Visuelle Ruhe</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Weniger Reizkonkurrenz</text>
+      </g>
+      <g ${hotspot("visuelle-ruhe", 1, sel, "2. Auslagerung: Kopf entlasten", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="292" y="78" width="58" height="62" rx="8" fill="none" stroke="var(--viz-b)" stroke-width="2.4"/>
+        <line x1="304" y1="98" x2="338" y2="98" stroke="var(--viz-b)" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="304" y1="114" x2="332" y2="114" stroke="var(--viz-b)" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M358 109 H384 M376 101 L386 109 L376 117" fill="none" stroke="var(--viz-b)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="394" y="84" width="44" height="50" rx="8" fill="var(--viz-b)" opacity="0.22" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="416" y="114" text-anchor="middle" class="svg-small-strong">ORT</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Auslagerung</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Feste Ablage statt Merken</text>
+      </g>
+      <g ${hotspot("visuelle-ruhe", 2, sel, "3. Reibungsdesign: Gutes leicht machen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="518" y="82" width="146" height="22" rx="6" class="svg-track"/>
+        <rect x="518" y="82" width="42" height="22" rx="6" fill="var(--viz-c)"/>
+        <text x="568" y="97" class="svg-tiny">1 Griff: Rückgabe</text>
+        <rect x="518" y="118" width="146" height="22" rx="6" class="svg-track"/>
+        <rect x="518" y="118" width="118" height="22" rx="6" class="svg-warn-fill" opacity="0.55"/>
+        <text x="526" y="133" class="svg-tiny">Hohe Hürde: Ablenkung</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Reibungsdesign</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Startschwelle steuern</text>
+      </g>
+    </svg>`,
+  },
+
+  "fluss-und-wip": {
+    id: "fluss-und-wip",
+    title: "Flussprinzip (L = λ · T / 2), WIP-Limit & Sicherheitsgrenze",
+    caption: "Klicke einen Baustein an, um den Zusammenhang von Durchlaufzeit, Behältergrenze und Kindersicherheit zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Flussprinzip: kurzes Intervall senkt Bestand, Behälter als WIP-Limit und Kindersicherheit vor Griffnähe.",
+    parts: [
+      {
+        id: "intervall",
+        label: "1 · Intervall T",
+        subtitle: "Mittlerer Bestand L = λ · T / 2",
+        detail:
+          "Kommen täglich 6 Teile hinzu, beträgt der mittlere Bestand bei täglichem Reset (T = 1) 3 Teile (Spitze 6), bei wöchentlichem Großputz (T = 7) dagegen 21 Teile (Spitze 42) — der 7-fache Stau.",
+      },
+      {
+        id: "wip",
+        label: "2 · WIP-Limit & Batch",
+        subtitle: "Vorsortieren vs. volle Maschine",
+        detail:
+          "Sichtbare Körbe begrenzen den Bestand (WIP-Limit). Für Wasch- und Spülmaschine gilt der Zielkonflikt: sofort vorsortieren für freie Flächen, aber erst bei voller Beladung starten.",
+      },
+      {
+        id: "sicherheit",
+        label: "3 · Sicherheitsgrenze",
+        subtitle: "Kindersicherheit vor Griffnähe",
+        detail:
+          "Point-of-Use spart Wege (z. B. Tücher neben der Spüle). Für Reinigungsmittel gilt jedoch zwingend die UBA-Sicherheitsregel: immer kindersicher außer Reichweite lagern, auch wenn es einen Schritt mehr kostet.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["fluss-und-wip"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("fluss-und-wip", 0, sel, "1. Intervall T: Mittlerer Bestand L = λ · T / 2", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="64" y="132" width="38" height="20" rx="4" fill="var(--viz-a)"/>
+        <text x="83" y="126" text-anchor="middle" class="svg-tiny">L = 3</text>
+        <text x="83" y="164" text-anchor="middle" class="svg-tiny">T = 1 d</text>
+        <rect x="136" y="72" width="38" height="80" rx="4" fill="var(--viz-a)" opacity="0.45"/>
+        <text x="155" y="66" text-anchor="middle" class="svg-tiny">L = 21</text>
+        <text x="155" y="164" text-anchor="middle" class="svg-tiny">T = 7 d</text>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Intervall T</text>
+        <text x="129" y="206" text-anchor="middle" class="svg-sub">7× kleinerer Rückstau</text>
+      </g>
+      <g ${hotspot("fluss-und-wip", 1, sel, "2. WIP-Limit und Batching", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="284" y="88" width="60" height="58" rx="8" fill="none" stroke="var(--viz-b)" stroke-width="2.4"/>
+        <rect x="292" y="112" width="44" height="26" rx="4" fill="var(--viz-b)" opacity="0.35"/>
+        <line x1="284" y1="102" x2="344" y2="102" stroke="var(--viz-b)" stroke-dasharray="4 3" stroke-width="1.8"/>
+        <path d="M352 118 H374" stroke="var(--viz-b)" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="408" cy="117" r="28" fill="none" stroke="var(--viz-b)" stroke-width="2.4"/>
+        <circle cx="408" cy="117" r="16" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="408" y="121" text-anchor="middle" class="svg-tiny">voll</text>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">WIP &amp; Batch</text>
+        <text x="360" y="206" text-anchor="middle" class="svg-sub">Vorsortiert sammeln</text>
+      </g>
+      <g ${hotspot("fluss-und-wip", 2, sel, "3. Sicherheitsgrenze: Kindersicherheit vor Griffnähe", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="526" y="66" width="130" height="32" rx="6" fill="var(--viz-c)" opacity="0.22" stroke="var(--viz-c)" stroke-width="2"/>
+        <text x="591" y="86" text-anchor="middle" class="svg-small-strong">Oben: Reiniger</text>
+        <line x1="516" y1="112" x2="666" y2="112" stroke="var(--viz-c)" stroke-dasharray="5 4" stroke-width="1.8"/>
+        <rect x="526" y="124" width="130" height="30" rx="6" class="svg-track"/>
+        <text x="591" y="143" text-anchor="middle" class="svg-tiny">Unten: nur Tücher</text>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Sicherheitsgrenze</text>
+        <text x="591" y="206" text-anchor="middle" class="svg-sub">Schutz vor Griffnähe</text>
+      </g>
+    </svg>`,
+  },
+
+  "tagesreset-notfall": {
+    id: "tagesreset-notfall",
+    title: "Wenn-Dann-Reset, 3-Minuten-Modus & Wiederanknüpfen",
+    caption: "Wähle einen Baustein, um die drei Säulen robuster Alltagsroutinen zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Tagesreset und Niedrigenergie-Modus: Wenn-Dann-Auslöser, 3-Minuten-Minimalmodus und Wiederanknüpfen nach Aussetzern.",
+    parts: [
+      {
+        id: "wenndann",
+        label: "1 · Wenn-Dann-Anker",
+        subtitle: "Konkreter Auslöser (d = 0,27–0,66)",
+        detail:
+          "Statt „Ich räume öfter auf“ koppelt ein Wenn-Dann-Plan die Handlung an ein tägliches Ereignis: „Wenn die Spülmaschine läuft, räume ich die Arbeitsfläche frei“ (Gollwitzer & Sheeran; Sheeran et al. 2025).",
+      },
+      {
+        id: "notfall",
+        label: "2 · 3-Minuten-Modus",
+        subtitle: "Für wenig Zeit oder Energie",
+        detail:
+          "An erschöpften Tagen gilt für alle die schrittarme Minimalversion: nur Müll weg, Geschirr in die Spüle/Maschine, frische Grundkleidung für morgen bereitlegen. Keine Perfektion, kein Abbruch.",
+      },
+      {
+        id: "wieder",
+        label: "3 · Wiederanknüpfen",
+        subtitle: "Ein Aussetzer zerstört nichts",
+        detail:
+          "Lally et al. zeigten in ihrer Modellierung (Median 66 Tage bis 95 % der Asymptote bei 39 Teilnehmenden): Ein einzelner ausgelassener Tag macht die Gewohnheit nicht zunichte — entscheidend ist das ruhige Weitermachen am Folgetag.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["tagesreset-notfall"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("tagesreset-notfall", 0, sel, "1. Wenn-Dann-Anker", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="44" y="84" width="72" height="36" rx="8" fill="var(--viz-a)" opacity="0.22" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="80" y="106" text-anchor="middle" class="svg-small-strong">WENN</text>
+        <path d="M120 102 H138 M132 95 L140 102 L132 109" fill="none" stroke="var(--viz-a)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="144" y="84" width="72" height="36" rx="8" fill="var(--viz-a)"/>
+        <text x="180" y="106" text-anchor="middle" class="svg-badge-num">DANN</text>
+        <text x="129" y="148" text-anchor="middle" class="svg-tiny">Auslöser → 12-Min-Reset</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Wenn-Dann-Anker</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Statt vager Vorsätze</text>
+      </g>
+      <g ${hotspot("tagesreset-notfall", 1, sel, "2. 3-Minuten-Modus für Tage mit wenig Energie", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="292" y="82" width="136" height="22" rx="6" class="svg-track"/>
+        <rect x="292" y="82" width="136" height="22" rx="6" fill="var(--viz-b)" opacity="0.35"/>
+        <text x="360" y="97" text-anchor="middle" class="svg-tiny">Normaltag: 12 min</text>
+        <rect x="292" y="116" width="136" height="22" rx="6" class="svg-track"/>
+        <rect x="292" y="116" width="38" height="22" rx="6" fill="var(--viz-b)"/>
+        <text x="378" y="131" text-anchor="middle" class="svg-tiny">3 min Minimum</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">3-Minuten-Modus</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Hält den Kern stabil</text>
+      </g>
+      <g ${hotspot("tagesreset-notfall", 2, sel, "3. Wiederanknüpfen nach Aussetzer", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <path d="M518 144 Q556 102 586 104 L598 118 Q624 88 666 82" fill="none" stroke="var(--viz-c)" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="598" cy="118" r="5" class="svg-warn-fill"/>
+        <text x="598" y="138" text-anchor="middle" class="svg-tiny">1 Aussetzer</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Wiederanknüpfen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Kein „Alles verloren“</text>
+      </g>
+    </svg>`,
+  },
+
+  "entruempeln-zufluss": {
+    id: "entruempeln-zufluss",
+    title: "Zufluss bremsen, klar entscheiden & früh Hilfe annehmen",
+    caption: "Wähle einen Bereich, um Zufluss-Filter, Entscheidungskriterien und Unterstützungsgrenzen zu erkunden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Entrümpeln und Zufluss-Kontrolle: Zufluss an der Tür filtern, objektive Fragen statt Schuldgefühl und früh Unterstützung holen.",
+    parts: [
+      {
+        id: "zufluss",
+        label: "1 · Zufluss-Filter",
+        subtitle: "λ vor der Haustür senken",
+        detail:
+          "Wer nur aussortiert, aber unverändert neue Werbepost, Gratisbeigaben und Spontankäufe hereinlässt, füllt den Bestand sofort wieder auf. Ein-Rein-Ein-Raus und eine 48-Stunden-Kaufpause bremsen λ direkt.",
+      },
+      {
+        id: "kriterien",
+        label: "2 · Klare Kriterien",
+        subtitle: "Nutzen heute statt Sunk Costs",
+        detail:
+          "Das Geld für einen Fehlkauf ist bereits ausgegeben (Sunk-Cost-Falle). Objektive Fragen helfen: Im letzten Jahr genutzt? Passt es mir heute? Ersetzt es etwas Defektes? Ist es frei von Risiko?",
+      },
+      {
+        id: "grenze",
+        label: "3 · Frühe Hilfe",
+        subtitle: "Nicht-Therapie-Grenze achten",
+        detail:
+          "Wenn es dir sehr schwerfällt, Dinge wegzugeben, und du deshalb etwa deine Küche oder deinen Esstisch kaum noch nutzen kannst, kannst du dir frühzeitig Unterstützung holen — z. B. über deine Hausarztpraxis (APA).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["entruempeln-zufluss"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("entruempeln-zufluss", 0, sel, "1. Zufluss-Filter vor der Haustür", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <polygon points="78,76 180,76 146,120 146,148 112,148 112,120" fill="var(--viz-a)" opacity="0.24" stroke="var(--viz-a)" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="129" y="99" text-anchor="middle" class="svg-tiny">48-h-Filter</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Zufluss-Filter</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Weniger Neues herein</text>
+      </g>
+      <g ${hotspot("entruempeln-zufluss", 1, sel, "2. Klare Entscheidungskriterien", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="282" y="84" width="46" height="58" rx="7" fill="var(--viz-b)" opacity="0.26" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="305" y="117" text-anchor="middle" class="svg-tiny">Behalten</text>
+        <rect x="337" y="84" width="46" height="58" rx="7" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="360" y="117" text-anchor="middle" class="svg-tiny">Spenden</text>
+        <rect x="392" y="84" width="46" height="58" rx="7" class="svg-track" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="415" y="117" text-anchor="middle" class="svg-tiny">Entsorg.</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Klare Kriterien</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Heutiger Nutzen zählt</text>
+      </g>
+      <g ${hotspot("entruempeln-zufluss", 2, sel, "3. Frühe Unterstützung holen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <circle cx="591" cy="112" r="34" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
+        <path d="M591 96 V128 M575 112 H607" stroke="var(--viz-c)" stroke-width="4" stroke-linecap="round"/>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Frühe Hilfe</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Hausarztpraxis als Start</text>
+      </g>
+    </svg>`,
+  },
+
+  "faserkunde-alltag": {
+    id: "faserkunde-alltag",
+    title: "Die drei großen Faserklassen im Kleiderschrank",
+    caption: "Wähle eine Faserklasse, um Aufbau, Empfindlichkeit und typische Pflegefehler zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Faserkunde: Zellulosefasern, Proteinfasern und Synthetik mit Elastan.",
+    parts: [
+      {
+        id: "zellulose",
+        label: "1 · Zellulosefasern",
+        subtitle: "Baumwolle, Leinen, Viskose",
+        detail:
+          "Pflanzliche Fasern sind bei Baumwolle/Leinen robust und hitzebeständiger (60 °C bei Handtüchern). Viskose verliert jedoch nass an Festigkeit und verzieht sich bei starkem Schleudern oder Aufhängen.",
+      },
+      {
+        id: "protein",
+        label: "2 · Proteinfasern",
+        subtitle: "Wolle (Keratin) & Seide",
+        detail:
+          "Keratinschuppen verhaken bei Hitze, Alkali und starker Trommelmechanik (Verfilzen). Viele Universal- und Colorwaschmittel enthalten Proteasen, die Proteinfasern chemisch angreifen.",
+      },
+      {
+        id: "synthetik",
+        label: "3 · Synthetik & Elastan",
+        subtitle: "Polyester, Polyamid, Elastan",
+        detail:
+          "Hohe Trockner- oder Bügelhitze zerstört Elastan (Bündchen leiern aus). Auf Polyester reichern sich nach Sport gezielt geruchsbildende Micrococcus-Bakterien an (Callewaert et al. 2014) — rasch trocknen & ohne Weichspüler waschen!",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["faserkunde-alltag"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("faserkunde-alltag", 0, sel, "1. Zellulosefasern: Baumwolle, Leinen, Viskose", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <path d="M62 114 C86 86, 114 86, 132 114 C150 142, 178 142, 198 114" fill="none" stroke="var(--viz-a)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M62 128 C86 100, 114 100, 132 128 C150 156, 178 156, 198 128" fill="none" stroke="var(--viz-a)" stroke-width="2.5" opacity="0.55" stroke-linecap="round"/>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Zellulose</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Baumwolle · Leinen · Viskose</text>
+      </g>
+      <g ${hotspot("faserkunde-alltag", 1, sel, "2. Proteinfasern: Wolle und Seide", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="292" y="96" width="136" height="32" rx="16" fill="var(--viz-b)" opacity="0.2" stroke="var(--viz-b)" stroke-width="2.2"/>
+        <path d="M312 97 L324 112 L312 127 M342 97 L354 112 L342 127 M372 97 L384 112 L372 127 M402 97 L414 112 L402 127" fill="none" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="360" y="150" text-anchor="middle" class="svg-tiny">Keratinschuppen</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Proteinfasern</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Wolle &amp; Seide (empfindlich)</text>
+      </g>
+      <g ${hotspot("faserkunde-alltag", 2, sel, "3. Synthetik und Elastan", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <line x1="518" y1="98" x2="664" y2="98" stroke="var(--viz-c)" stroke-width="4" stroke-linecap="round"/>
+        <line x1="518" y1="114" x2="664" y2="114" stroke="var(--viz-c)" stroke-width="4" opacity="0.65" stroke-linecap="round"/>
+        <path d="M518 134 Q532 122 546 134 T574 134 T602 134 T630 134 T664 134" fill="none" stroke="var(--viz-c)" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="591" y="154" text-anchor="middle" class="svg-tiny">glatt + hitzeempfindlich</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Synthetik &amp; Elastan</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Ohne Weichspüler &amp; Hitze</text>
+      </g>
+    </svg>`,
+  },
+
+  "pflegeetikett-iso-3758": {
+    id: "pflegeetikett-iso-3758",
+    title: "Pflegeetikett nach DIN EN ISO 3758:2024-04 — Logik & Obergrenzen",
+    caption: "Schematische Text- und Strukturdarstellung (ohne Nachzeichnung geschützter GINETEX-Markenbildzeichen). Wähle einen Bereich.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Logik von DIN EN ISO 3758: fünf feste Gruppen, Obergrenzen-Prinzip und Trocknungs-Entscheidung.",
+    parts: [
+      {
+        id: "gruppen",
+        label: "1 · Fünf feste Gruppen",
+        subtitle: "Immer von links nach rechts",
+        detail:
+          "DIN EN ISO 3758 ordnet fünf Pflegebereiche in verbindlicher Reihenfolge: 1. Waschen · 2. Bleichen · 3. Trocknen · 4. Bügeln · 5. Professionelle Textilpflege.",
+      },
+      {
+        id: "obergrenze",
+        label: "2 · Obergrenzen-Prinzip",
+        subtitle: "Milder ist immer erlaubt",
+        detail:
+          "Jede Angabe nennt die schärfste schadlos zulässige Behandlung. Steht 40 °C im Etikett, sind 30 °C oder 20 °C immer sicher. Unterstriche fordern reduzierte Mechanik (1 = Pflegeleicht, 2 = sehr schonend/Wolle).",
+      },
+      {
+        id: "trocknen",
+        label: "3 · Bleichen & Trocknen",
+        subtitle: "Die teuersten Fehlentscheidungen",
+        detail:
+          "Ein Bleichverbot verbietet auch Sauerstoffbleiche (kein Vollwaschpulver!); zwei Schräglinien erlauben Sauerstoffbleiche ohne Chlor. Beim Trocknen entscheidet das Etikett über Trockner (1 vs. 2 Punkte), Leine oder Liegendtrocknen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["pflegeetikett-iso-3758"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("pflegeetikett-iso-3758", 0, sel, "1. Fünf feste Gruppen in Reihenfolge", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="84" width="174" height="66" rx="8" fill="var(--viz-a)" opacity="0.14" stroke="var(--viz-a)" stroke-width="1.8"/>
+        <text x="129" y="106" text-anchor="middle" class="svg-tiny">1 Waschen · 2 Bleichen</text>
+        <text x="129" y="124" text-anchor="middle" class="svg-tiny">3 Trocknen · 4 Bügeln</text>
+        <text x="129" y="142" text-anchor="middle" class="svg-tiny">5 Prof. Textilpflege</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">5 feste Gruppen</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Feste Lesereihenfolge</text>
+      </g>
+      <g ${hotspot("pflegeetikett-iso-3758", 1, sel, "2. Obergrenzen-Prinzip: Milder ist immer erlaubt", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="284" y="84" width="152" height="22" rx="5" class="svg-track"/>
+        <rect x="284" y="84" width="108" height="22" rx="5" fill="var(--viz-b)" opacity="0.35"/>
+        <line x1="392" y1="78" x2="392" y2="112" stroke="var(--viz-b)" stroke-width="2.4"/>
+        <text x="338" y="99" text-anchor="middle" class="svg-tiny">≤ 40 °C ok</text>
+        <text x="415" y="99" text-anchor="middle" class="svg-tiny">60 °C ✕</text>
+        <text x="360" y="138" text-anchor="middle" class="svg-tiny">Unterstriche = weniger Mechanik</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Obergrenze</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Schonender geht immer</text>
+      </g>
+      <g ${hotspot("pflegeetikett-iso-3758", 2, sel, "3. Bleichen und Trocknen prüfen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="514" y="82" width="154" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <text x="591" y="100" text-anchor="middle" class="svg-tiny">Bleichen: Nein / O₂ / Alle</text>
+        <rect x="514" y="118" width="154" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <text x="591" y="136" text-anchor="middle" class="svg-tiny">Trocknen: Liegend / Leine / T.</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Bleichen &amp; Trocknen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Form &amp; Farbe bewahren</text>
+      </g>
+    </svg>`,
+  },
+
+  "waschmittel-dosierung": {
+    id: "waschmittel-dosierung",
+    title: "Drei Waschmittel-Typen & Dosierlogik nach Wasserhärte",
+    caption: "Wähle eine Karte, um Wirkstoffe, Woll-Warnung und Dosierfaktoren zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Waschmittel und Dosierung: Vollwaschpulver, Colorwaschmittel und ausdrückliches Wollwaschmittel.",
+    parts: [
+      {
+        id: "voll",
+        label: "1 · Vollwaschpulver",
+        subtitle: "Sauerstoffbleiche + Aufheller",
+        detail:
+          "Enthält Sauerstoffbleiche und optische Aufheller: optimal für weiße Baumwolle, 60-°C-Hygienewäsche (Handtücher, Bettwäsche, Putztücher) und monatliche Maschinenpflege — bleicht aber Buntwäsche aus.",
+      },
+      {
+        id: "color",
+        label: "2 · Colorwaschmittel",
+        subtitle: "Ohne Bleiche, farbschonend",
+        detail:
+          "Verzichtet auf Bleichmittel und optische Aufheller und schützt bunte Alltagskleidung bereits bei 20–40 °C. Viele Color- und Vollwaschmittel enthalten produktabhängig Proteasen — daher nicht für Wolle/Seide!",
+      },
+      {
+        id: "wolle",
+        label: "3 · Woll-Freigabe & Dosis",
+        subtitle: "Nicht jedes Feinwaschmittel!",
+        detail:
+          "Laut Stiftung Warentest warnen die meisten Feinwaschmittel selbst vor Wolle und Seide. Nutze ein Wollwaschmittel oder ein ausdrücklich für Wolle/Seide freigegebenes Produkt — und dosiere exakt nach Wasserhärte, Verschmutzung und Beladung.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["waschmittel-dosierung"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("waschmittel-dosierung", 0, sel, "1. Vollwaschpulver mit Sauerstoffbleiche", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="86" y="72" width="86" height="78" rx="8" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="2.2"/>
+        <text x="129" y="106" text-anchor="middle" class="svg-small-strong">VOLL</text>
+        <text x="129" y="126" text-anchor="middle" class="svg-tiny">O₂-Bleiche · 60 °C</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Vollwaschpulver</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Weißes &amp; Hygienewäsche</text>
+      </g>
+      <g ${hotspot("waschmittel-dosierung", 1, sel, "2. Colorwaschmittel ohne Bleiche", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="317" y="72" width="86" height="78" rx="8" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="2.2"/>
+        <text x="360" y="106" text-anchor="middle" class="svg-small-strong">COLOR</text>
+        <text x="360" y="126" text-anchor="middle" class="svg-tiny">ohne Bleiche · 30 °C</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Colorwaschmittel</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Bunte Alltagskleidung</text>
+      </g>
+      <g ${hotspot("waschmittel-dosierung", 2, sel, "3. Ausdrückliches Wollwaschmittel und Wasserhärte-Dosierung", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="548" y="72" width="86" height="78" rx="8" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
+        <text x="591" y="104" text-anchor="middle" class="svg-small-strong">WOLLE</text>
+        <text x="591" y="122" text-anchor="middle" class="svg-tiny">Etikett prüfen!</text>
+        <text x="591" y="138" text-anchor="middle" class="svg-tiny">Härte + Beladung</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Wolle &amp; Dosierung</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Freigabe + Härtebereich</text>
+      </g>
+    </svg>`,
+  },
+
+  "sortieren-temperatur-maschine": {
+    id: "sortieren-temperatur-maschine",
+    title: "Temperatur-Strategie & monatliche Maschinenpflege",
+    caption: "Wähle eine Stufe, um Alltagswäsche, 60-°C-Hygienewäsche und Biofilm-Schutz zu unterscheiden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Temperatur- und Maschinenstrategie: 20 bis 40 Grad für Alltagskleidung, 60 Grad mit Pulver für Hygiene und monatliche Pflege.",
+    parts: [
+      {
+        id: "alltag",
+        label: "1 · 20–40 °C Alltag",
+        subtitle: "Farbe, Faser & Strom schonen",
+        detail:
+          "Laitala et al. (2011) zeigen weniger Farb- und Festigkeitsverlust bei kühlerem Waschen; zudem macht das Aufheizen den größten Anteil des Stromverbrauchs aus (UBA). Volle Trommel nutzen!",
+      },
+      {
+        id: "hygiene",
+        label: "2 · 60 °C Hygiene",
+        subtitle: "Pulver statt Hygienespüler",
+        detail:
+          "Handtücher, Bettwäsche, Unterwäsche und Spültücher bei 60 °C mit bleichmittelhaltigem Vollwaschpulver waschen. Chemische Hygienespüler sind im gesunden Haushalt überflüssig (UBA; BZgA/BIÖG).",
+      },
+      {
+        id: "maschine",
+        label: "3 · Maschinenpflege",
+        subtitle: "1×/Monat 60 °C + offen trocknen",
+        detail:
+          "Wer dauerhaft nur kalt und flüssig wäscht, züchtet Biofilm und Muffelgeruch in der Maschine. Einmal im Monat 60 °C mit Vollwaschpulver, nach jedem Waschgang Tür und Einspülfach offen trocknen lassen, Flusensieb prüfen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["sortieren-temperatur-maschine"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("sortieren-temperatur-maschine", 0, sel, "1. 20 bis 40 Grad für Alltagskleidung", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <circle cx="129" cy="110" r="36" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="2.4"/>
+        <text x="129" y="116" text-anchor="middle" class="svg-big-num">30 °C</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Alltagswäsche</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">20–40 °C · volle Trommel</text>
+      </g>
+      <g ${hotspot("sortieren-temperatur-maschine", 1, sel, "2. 60 Grad Hygienewäsche mit Vollwaschpulver", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <circle cx="360" cy="110" r="36" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="2.4"/>
+        <text x="360" y="116" text-anchor="middle" class="svg-big-num">60 °C</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Hygienewäsche</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Hand-, Putz- &amp; Bettwäsche</text>
+      </g>
+      <g ${hotspot("sortieren-temperatur-maschine", 2, sel, "3. Monatliche Maschinenpflege und Trocknung", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="546" y="72" width="90" height="78" rx="10" fill="none" stroke="var(--viz-c)" stroke-width="2.4"/>
+        <circle cx="591" cy="116" r="22" fill="var(--viz-c)" opacity="0.2" stroke="var(--viz-c)" stroke-width="2"/>
+        <rect x="556" y="80" width="24" height="8" rx="2" fill="var(--viz-c)"/>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Maschinenpflege</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">1×/Monat 60 °C · Tür offen</text>
+      </g>
+    </svg>`,
+  },
+};
+
+export function renderFigure(figureId: string, selectedIndex: number): string {
+  const fig = FIGURES[figureId];
+  if (!fig) return "";
+  const idx = Math.max(0, Math.min(fig.parts.length - 1, selectedIndex));
+  const part = fig.parts[idx];
+  return `<section class="panel figure-panel" aria-labelledby="fig-${fig.id}">
+    <div class="panel-heading"><span class="eyebrow">SCHAUBILD · ENTDECKEN</span></div>
+    <h2 id="fig-${fig.id}">${esc(fig.title)}</h2>
+    <p class="small">${esc(fig.caption)}</p>
+    <div class="figure-frame">${fig.renderSvg(idx)}</div>
+    <div class="figure-tabs" role="group" aria-label="Bereiche des Schaubilds">${fig.parts
+      .map(
+        (p, i) =>
+          `<button type="button" class="figure-tab${i === idx ? " active" : ""}" data-figure="${fig.id}" data-part="${i}" aria-pressed="${i === idx}">${esc(p.label)}</button>`,
+      )
+      .join("")}</div>
+    <div class="figure-detail" role="status" aria-live="polite">
+      <strong>${esc(part.label)} — ${esc(part.subtitle)}</strong>
+      <p>${esc(part.detail)}</p>
+    </div>
+  </section>`;
+}

@@ -1,0 +1,74 @@
+export type Level = 1 | 2;
+export type LabKind = "flow" | "laundry";
+export type IconName =
+  | "compass"
+  | "shirt"
+  | "check"
+  | "circle"
+  | "pen"
+  | "info"
+  | "shield"
+  | "spark"
+  | "lab"
+  | "book"
+  | "layers"
+  | "alert";
+
+export interface Stage {
+  readonly lb: 1 | 3;
+  readonly topicCode: string;
+  readonly title: string;
+  readonly shortTitle: string;
+  readonly subtitle: string;
+  readonly icon: IconName;
+}
+
+export interface Quiz {
+  readonly question: string;
+  readonly answer: string;
+  readonly wrong: readonly [string, string];
+  readonly explanation: string;
+}
+
+export interface WorkshopEntry {
+  readonly text: string;
+  readonly target: number;
+  readonly feedback: string;
+}
+
+export interface Workshop {
+  readonly kind: "classify" | "timeline";
+  readonly title: string;
+  readonly instruction: string;
+  readonly categories?: readonly string[];
+  readonly entries: readonly WorkshopEntry[];
+}
+
+export interface WritingTask {
+  readonly prompt: string;
+  readonly hints: readonly [string, string, string];
+  readonly model: string;
+  readonly criteria: readonly [string, string, string];
+}
+
+export interface SourceRef {
+  readonly id: string;
+  readonly label: string;
+  readonly url: string;
+}
+
+export interface Lesson {
+  readonly id: string;
+  readonly lb: 1 | 3;
+  readonly title: string;
+  readonly subtitle: string;
+  readonly intro: string;
+  readonly paragraphs: readonly string[];
+  readonly takeaway: string;
+  readonly figureId: string;
+  readonly lab?: LabKind;
+  readonly quiz: Quiz;
+  readonly workshop: Workshop;
+  readonly tasks: Readonly<Record<Level, WritingTask>>;
+  readonly sourceIds: readonly string[];
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "checked": "2026-12-20",
+  "curriculum": "docs/plans/2026-12-20-meister-klarheit-ordnung-konzept.md",
+  "audience": "Erwachsene",
+  "subject": "klarheit-ordnung",
+  "stage": "Stufe 1 (LB 1 & LB 3)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 und LB 3). Weitere Etappen (LB 2, 4, 5, 6) folgen gestuft bei stabilen Lektions-IDs.",
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du erklärst die Wirkung visueller Reizkonkurrenz und kognitiver Auslagerung und wählst Umgebungs- statt Willenskraft-Hebel für erschöpfte Feierabende.",
+      "lessons": ["visuelle-ruhe"],
+      "status": "implemented",
+      "evidence": "Erklärung, interaktives 3-teiliges SVG-Schaubild, Schnellcheck, Reibungs-Fallwerkstatt mit Live-SVG, Begründung auf Level 1 und Transfer auf Level 2"
+    },
+    {
+      "lb": 1,
+      "competence": "Du wendest feste Heimatplätze, WIP-Limits und den Unterschied zwischen sofortigem Vorsortieren und voller Maschinenbeladung auf Haushaltsengpässe an — und stellst kindersichere Lagerung von Reinigern vor Griffnähe.",
+      "lessons": ["fluss-und-wip"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 1 (Fluss-, WIP- & Ausfalltag-Simulator mit 3 erreichbaren Zielen), Schnellcheck, Fallwerkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 1,
+      "competence": "Du formulierst auslösergekoppelte Wenn-Dann-Resets, wählst für Tage mit wenig Zeit/Energie den 3-Minuten-Minimalmodus und setzt Routinen nach einem Aussetzer sachlich fort.",
+      "lessons": ["tagesreset-notfall"],
+      "status": "supported",
+      "evidence": "App bietet Wenn-Dann-Beispiele, Reihenfolge-Werkstatt, Schnellcheck und 3-Minuten-Planung (Level 1 & 2); die dauerhafte Umsetzung im eigenen Haushalt findet offline im Alltag statt."
+    },
+    {
+      "lb": 1,
+      "competence": "Du wendest klare Entscheidungsregeln für Überbestand und Zufluss-Filter an und erkennst, wann bei starker Trennungsschwierigkeit frühzeitig externe Unterstützung (z. B. Hausarztpraxis) sinnvoll ist.",
+      "lessons": ["entruempeln-zufluss"],
+      "status": "supported",
+      "evidence": "App vermittelt Sunk-Cost-Korrektur, Zufluss-Triage, Schnellcheck, Begründungs- & Gesprächsfälle (Level 1 & 2) und frühe Hilfehinweise; das tatsächliche Entrümpeln erfolgt im eigenen Haushalt."
+    },
+    {
+      "lb": 3,
+      "competence": "Du ordnest Alltagstextilien ihrer Faserklasse zu und erklärst typische Schadens- und Geruchsmechanismen (Keratin-Verfilzung, Viskose-Nassverzug, Elastan-Hitze, Micrococcus-Geruch auf Polyester).",
+      "lessons": ["faserkunde-alltag"],
+      "status": "implemented",
+      "evidence": "Erklärung, interaktives Faser-SVG-Schaubild, Schnellcheck, Diagnose-Fallwerkstatt mit Live-SVG, Level 1 & 2"
+    },
+    {
+      "lb": 3,
+      "competence": "Du entschlüsselst alle fünf Gruppen von DIN EN ISO 3758 nach dem Obergrenzen-Prinzip und triffst zu einem festen Textiletikett die passende Wasch-, Bleich- und Trocknungs-Entscheidung.",
+      "lessons": ["pflegeetikett-iso-3758"],
+      "status": "implemented",
+      "evidence": "Erklärung (Text-/Struktur-Notation ohne Markenbildzeichen), SVG-Schaubild, Schnellcheck, Etikett-Werkstatt, Kontrastfall auf Level 2"
+    },
+    {
+      "lb": 3,
+      "competence": "Du wählst passend zu Farbe, Faser und Etikett zwischen Voll-, Color- und ausdrücklich für Wolle/Seide freigegebenem Waschmittel, bestimmst anhand einer Dosiertabelle die korrekte Menge und begründest den Verzicht auf unnötige Weich-/Hygienespüler.",
+      "lessons": ["waschmittel-dosierung"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 3 (Etikett-, Programm-, Dosier- & Trocknungs-Prüfstand mit Beispiel-Dosiertabelle und 3 erreichbaren Zielen), Schnellcheck, Fallwerkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 3,
+      "competence": "Du trennst Alltagswäsche (20–40 °C) von Hygienetextilien (60 °C mit Vollwaschpulver), berücksichtigst volle Trommeln und wendest die monatliche 60-°C-Maschinenpflege plus Flusensieb-/Tür-Trocknung an.",
+      "lessons": ["sortieren-temperatur-maschine"],
+      "status": "supported",
+      "evidence": "App bietet Temperatur- & Maschinen-Schaubild, Schnellcheck, Kreislauf-Werkstatt und Transferfälle (Level 1 & 2); die praktische Einrichtung der Körbe und regelmäßige Maschinenpflege erfolgen im eigenen Haushalt."
+    }
+  ]
+}

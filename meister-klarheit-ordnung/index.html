@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const theme = localStorage.getItem("meister_klarheit_ordnung_theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <title>Meister der Klarheit und Ordnung · ZAM Academy</title>
+    <meta
+      name="description"
+      content="Erwachsenen-Lernpfad im Weltwissen (Stufe 1): Ordnung als System (Fluss, 5S, Reibung) und Textil- & Waschmeisterschaft nach DIN EN ISO 3758."
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <a class="skip-link" href="#main">Zum Lerninhalt</a>
+      <header class="header">
+        <a href="#" id="home" class="brand">
+          <span class="brand-mark" aria-hidden="true">⌂</span>
+          <span>
+            Klarheit &amp; Ordnung
+            <small>ZAM Academy · Weltwissen · Stufe 1 (LB 1 &amp; LB 3)</small>
+          </span>
+        </a>
+        <nav aria-label="Hauptnavigation">
+          <button type="button" data-view="path">Lernpfad</button>
+          <button type="button" data-view="lesson">Lektion</button>
+          <button type="button" data-view="reference">Nachschlagen</button>
+        </nav>
+        <div class="header-actions">
+          <button type="button" id="zam" class="button accent">In ZAM festigen</button>
+          <button type="button" id="theme" class="icon-button" aria-label="Farbschema umschalten">
+            <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" fill="none" />
+              <path d="M12 3a9 9 0 0 0 0 18V3Z" fill="currentColor" />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <div class="progress-strip">
+        <span id="progress-label"></span>
+        <progress id="progress" max="100" value="0" aria-label="Fortschritt der Kernlektionen"></progress>
+      </div>
+      <main id="main" tabindex="-1"></main>
+      <footer>
+        <a href="https://academy.zam-os.org/" class="zam-home-link">← ZAM Academy <span class="zam-version" title="Noch nicht von einer Lehrkraft geprüft">· Version&nbsp;0.0 · Lehrkraftprüfung&nbsp;offen</span></a>
+        <span>Weltwissen · Erwachsenen-Lernpfad · Stufe 1 (Etappen 1 &amp; 3)</span>
+        <span>Keine Konten und kein Tracking. Fortschritt und eigene Texte bleiben in diesem Browser. <a href="https://github.com/zam-os/zam-academy" target="_blank" rel="noopener">Quelltext</a></span>
+        <span id="storage-note" role="status"></span>
+      </footer>
+    </div>
+    <div id="toast-stack" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
