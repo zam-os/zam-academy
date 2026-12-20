@@ -1,6 +1,6 @@
 # Shared knowledge across learning paths: the Academy side
 
-**Status:** Draft for decision, revised 2026-12-19. The
+**Status:** Draft for decision, revised 2026-12-20. The
 learning-path model and ZAM's decisions are now ADR 2026-12-03 in zam-os/zam
 (`docs/adr/2026-12-03-learning-paths-and-shared-knowledge.md`, proposed in
 [zam-os/zam PR 504](https://github.com/zam-os/zam/pull/504)). This document
@@ -86,8 +86,10 @@ ZAM ranks verified lessons by the learner's latest active full-package
 choice. Installation, updates, repairs and bonus cards do not promote
 a package. With no active match the item's own link takes priority,
 then a verified owner lesson, then a verified candidate in stable
-catalog order. Leaving changes link priority. Card pauses require a
-separate decision.
+catalog order. A learner can deliberately make an earlier package
+current again with „Mit diesem Paket weiterlernen“. Leaving changes
+link priority. Thomas confirmed on 2026-12-20 that card pauses remain
+deferred.
 
 ## Evidence
 
@@ -204,8 +206,11 @@ all tracks.
 
 ### Proposed data for a trial
 
-Use English fields and compact identifiers. Store validity as a list on
-each package and annual evidence by scope in a separate detailed report.
+Use English fields and compact identifiers. In `academy.json` keep
+only the current validity ranges for the scopes each package serves.
+Use the combined subject ID in both `curriculum` and `curriculum_checks`.
+For example, `nt` and `gpg` keep their IDs even when the learner finds
+them through a component subject. Navigation paths never split a scope.
 The following example is hypothetical. Only track I changes for
 Mathematik 8 Realschule. The older app remains current for II/III.
 
@@ -220,7 +225,12 @@ Mathematik 8 Realschule. The older app remains current for II/III.
 }
 ```
 
-Example annual results for that provider and year in the index fixture.
+Store each provider's annual results in one file per school year from
+the first trial. The following fixture belongs in `curriculum/2027-28.json`.
+Keep `school_year`, `curriculum_checks` and historical evidence out of
+`academy.json`. Fetch only the selected year's file on demand from the
+same trusted origin. Cache by provider and year. If no verified file is
+available for that year, display an unchecked year.
 
 ```json
 {
@@ -240,12 +250,11 @@ Example annual results for that provider and year in the index fixture.
   cannot establish that the next year's check happened. Detect overlaps
   after expanding combined tracks and grades within a package lineage.
   A verified change may lack both a predecessor and a successor.
-- Use canonical machine IDs. Map `R` and `regelklasse`, `M` and
-  `mittlere-reife-klasse` explicitly. Expand Realschule groups such as
-  `II_III` against the relevant plan. Resolve `III` versus `IIIa`
-  with a reviewed subject-specific mapping. Never parse display text
-  in `zweige` as the key. An absent track means a common plan only
-  where the source establishes one.
+- Resolve each track in a reviewed registry keyed by provider, school
+  type, subject and raw code, narrowed by grade where needed. Keep
+  codes case-sensitive. A missing code denotes a common plan only where
+  the source establishes one. An unknown code needs review. Never infer
+  a code from the display text in `zweige`.
 - Distinguish „Lehrplan geprüft“, „noch nicht geprüft“ and a confirmed
   change with „Noch kein angepasstes Lernpaket“. A missing check for
   the target year is unverified. A missing successor is only asserted
@@ -255,12 +264,30 @@ Example annual results for that provider and year in the index fixture.
 - Default the view to the Bavarian school year on 1 August. Show
   per-scope results in the web atlas and ZAM picker, with a year switch
   that only changes the view. A frozen app can name its start version
-  and link to the current index. Read end dates and successors from
-  that index so frozen pages do not become misleading.
+  and link to the current index. Read end dates from that index and
+  the successor for a selected year from its annual file.
 - Validate `academy.json` against the 512 KiB client limit in CI.
   Keep evidence and detailed diffs out of the index. Test old readers,
   offline data, partial results and the July/August boundary. Trial
   fixtures precede any production schema change.
+
+### Track registry for the trial
+
+The following inventory comes from the curriculum bindings at
+`6f9cc1a4`. Register each observed subject and code pair independently.
+The inventory does not imply that a code applies to every subject.
+
+| School | Keys and checks |
+| --- | --- |
+| Mittelschule | Map `regelklasse` to `R` and `mittlere-reife-klasse` to `M` for the documented subjects. |
+| Realschule | Keep `I`, `II`, `III`, `IIIa` and `II_III` distinct. Expand groups only against the reviewed subject plan. |
+| FOS and BOS | Scope `T`, `ABU`, `GH`, `S`, `W`, `IW`, `NT`, `G`, `A`, `AHR` and `F` to each school and subject. A French course level and a vocational specialisation are separate dimensions. |
+| Gymnasium | Distinguish levels `eA` and `gA` from branches `NTG`, `HG`, `SG`, `MuG`, `WWG` and `SWG`. Keep `spaet` and `einfuehrungsklasse` scoped to their subjects. |
+
+Test `fos/informatik/G` (Gestaltung in `informatik-fos-12`) against
+`fos/franzoesisch/G` (Grundkurs in `franzoesisch-fos-11`). Selecting
+either one must never confirm the other. CI checks the registry against
+all observed bindings and rejects ambiguous aliases.
 
 ### When a curriculum really changes
 
@@ -281,13 +308,22 @@ clients. The curriculum display can ship independently.
 ## Part C. Whole atoms only after a compatibility trial
 
 Exercise `uses_atoms` in isolated fixtures with a purpose-built pair.
-Specify `owner_tile_id`, exact version and SHA-256, `atom_id`, one
+Specify `owner_tile_id`, `min_owner_version`, `atom_id`, `atom_sha256`, one
 local lesson covering **every** item and the consuming tile's own
 `curricula`. Requiring the complete set excludes the K001 example
 above. Do not copy IDs, item bodies or owner edges into the consumer.
 Keep owner files in their own folders. Cross-academy references are
 out of scope.
 
+- Accept an installed owner at or above the minimum version only when
+  the reviewed atom's digest still matches. Compute SHA-256 over the
+  canonical JSON (RFC 8785) of the complete published atom, including
+  every practice item and prerequisite. Exclude tile metadata and other
+  atoms. Verify the owner file itself against its catalog digest on
+  install and retain the verified atom digest with that version. A
+  change elsewhere in the owner can pass without republishing the
+  consumer. If the referenced material changes, require fresh review
+  and a new binding. Never downgrade the owner.
 - Require a trusted compatible owner already installed in the same
   library. Reject a missing, stale or inaccessible owner before writes.
   A curator installs a team owner explicitly. Agents use cached data.
@@ -321,7 +357,7 @@ Each row can occupy a week. Keep the current catalog available throughout.
 
 | Stage | What to verify before continuing | How to stop |
 | --- | --- | --- |
-| 1. Reliable update | Realschule 9 adds nine cards to 108 on update or repair, then zero on retry. Fresh enrolment gets 117. Existing reviews survive. | Keep published cells unchanged. |
+| 1. Reliable update | Realschule 9 adds nine cards to 108 on update or repair, then zero on retry. Fresh enrolment gets 117. A release bundling the update preserves the held package and its reviews. | Keep published cells unchanged. |
 | 2. Explicit choices | Full enrolment records one choice. Updates, retries and individual cards leave the order alone. | Keep the current reads. |
 | 3. One item link | Check K001, K005, UML and two different learners in the viewer. | Disable the viewer pilot. |
 | 4. Curriculum display | Check one changed track, an unchecked year and a missing successor. | Hide status and retain the existing catalog. |
@@ -354,3 +390,5 @@ installs and card pauses need separate decisions.
   Academy's migration steps and three open decisions.
 - 2026-12-19 — Revised after review. Split item links, curriculum display
   and whole-atom references into independently testable stages.
+- 2026-12-20 — Scoped track codes by subject, kept annual checks outside
+  the index and defined compatibility for a newer installed owner.
