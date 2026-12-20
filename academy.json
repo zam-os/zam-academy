@@ -303,23 +303,6 @@
       ]
     },
     {
-      "id": "meister-klarheit-ordnung",
-      "title": "Meister der Klarheit und Ordnung",
-      "subject": "klarheit-ordnung",
-      "audience": "Erwachsene",
-      "desc": "Den eigenen Lebensraum mit wenig Zeit und Mühe dauerhaft sauber und frei von Unrat halten sowie Kleidung fachgerecht waschen, pflegen und lagern, damit sie in Form bleibt und nicht zu Lumpen verkommt.",
-      "outcome": "Spürbar weniger Zeitaufwand für Ordnung und Putzen; saubere, gepflegte Kleidung, die lange ihre Form behält.",
-      "basis": "ISO 3758 / GINETEX (Textilpflege), Verbraucherzentrale, Hauswirtschafts-Praxis",
-      "topics": [
-        "Ordnung als Fluss & feste Heimatplätze",
-        "Zonen & kurze Rücksetz-Routinen",
-        "Entrümpeln ohne Rückfall",
-        "Wäsche sortieren & Pflegesymbole",
-        "Waschmittel, Temperatur & Flecken",
-        "Trocknen, Formpflege & Lagerung"
-      ]
-    },
-    {
       "id": "gesunde-ernaehrung",
       "title": "Gesunde Ernährung",
       "subject": "ernaehrung",
@@ -5966,6 +5949,26 @@
         "Gesellschaft, Wirtschaft und Frankophonie"
       ],
       "desc": "Französisch in der 13. Klasse der Fachoberschule nach allen vier offiziellen LehrplanPLUS-FOS-13-Plänen (Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13): 68 Lektionen mit Kommunikation, vollständiger FOS-13-Grammatik (Steigerung, Zeiten, y/en, COD-Angleichung, Passiv, gérondif, participe présent, mise en relief, indirekte Rede mit Zeitverschiebung), Wortschatz, Branchen, Werbung, globaler Wirtschaft, Kolonialisierung/Maghreb, Geschichte und Kultur, Sprachreflexion sowie Lernstrategien. Jede Lektion verbindet interaktives Schaubild, Werkstatt, Textfall, Schnellcheck und zwei Schreibniveaus mit 136 ZAM-Karten."
+    },
+    {
+      "id": "meister-klarheit-ordnung",
+      "app": "meister-klarheit-ordnung",
+      "version": "0.0",
+      "title": "Meister der Klarheit und Ordnung",
+      "fach": "klarheit-ordnung",
+      "grade": null,
+      "school": null,
+      "audience": "Erwachsene",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Klarheit als System: Visuelle Ruhe, Fluss und Reibung",
+        "Textil- & Waschmeisterschaft: Fasern, ISO 3758, Waschchemie und Trocknen"
+      ],
+      "desc": "Erwachsenen-Lernpfad im Weltwissen (Stufe 1: Lernbereiche 1 und 3): Ordnung als Fluss (Little’s Law, 5S, WIP-Limits, 12-Minuten-Tagesreset, 3-Minuten-Niedrigenergie-Modus, Zufluss-Kontrolle) und Textil- & Waschmeisterschaft nach DIN EN ISO 3758:2024-04 (Faserkunde, Waschmittel-Chemie, Wasserhärte-Dosierung, Trocknen und Maschinenpflege). 8 Lektionen mit interaktiven SVG-Schaubildern, zwei Prüfstands-Laboren, Fallwerkstätten auf zwei Stufen und 32 ZAM-Karten."
     }
   ]
 }
