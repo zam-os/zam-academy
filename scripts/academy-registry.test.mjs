@@ -51,6 +51,7 @@ test("every published app with a cell is registered in academy.json, and vice ve
 test("registry references known subjects and schools and unique ids", () => {
   const faecher = new Set([
     ...registry.faecher.map((f) => f.id),
+    ...(registry.world_subjects ?? []).map((s) => s.id),
     ...(registry.fachverbunde ?? []).map((g) => g.id),
   ]);
   const schulen = new Set(registry.schulen.map((s) => s.id));
@@ -296,27 +297,12 @@ test("the atlas omits untaught subjects instead of promising future packages", (
   }
 });
 
-test("a subject's `schools` names known school types that teach some of its grades, or `[]` for pure world-knowledge topics", () => {
+test("a subject's `schools` names known school types that teach some of its grades", () => {
   const schulen = new Map(registry.schulen.map((s) => [s.id, s]));
   for (const f of registry.faecher) {
     if (f.schools === undefined) continue;
-    assert.ok(Array.isArray(f.schools), `${f.id}: schools`);
+    assert.ok(Array.isArray(f.schools) && f.schools.length > 0, `${f.id}: schools`);
     assert.equal(new Set(f.schools).size, f.schools.length, `${f.id}: duplicate school`);
-    if (f.schools.length === 0) {
-      assert.equal(f.from, undefined, `${f.id}: non-school subject must not set from`);
-      assert.equal(f.to, undefined, `${f.id}: non-school subject must not set to`);
-      for (const p of pakete.filter((p) => p.fach === f.id)) {
-        assert.equal(p.school, null, `${p.id}: non-school subject package must have school null`);
-        assert.equal(p.grade, null, `${p.id}: non-school subject package must have grade null`);
-      }
-      for (const e of (registry.kein_unterricht ?? []).filter((e) => e.fach === f.id)) {
-        assert.fail(`${f.id} ${e.grade} ${e.school}: non-school subject cannot have timetable gaps`);
-      }
-      for (const g of registry.fachverbunde ?? []) {
-        assert.ok(!g.paths.includes(f.id), `${f.id}: non-school subject cannot join Fachverbund ${g.id}`);
-      }
-      continue;
-    }
     for (const id of f.schools) {
       const school = schulen.get(id);
       assert.ok(school, `${f.id}: unknown school ${id}`);
@@ -568,13 +554,11 @@ test("GPG is reachable through all three paths in both lenses, including grades 
     }
     assert.equal(new Set(offers).size, 1);
   }
-  const nonSchoolSubjects = new Set(
-    registry.faecher.filter((f) => Array.isArray(f.schools) && f.schools.length === 0).map((f) => f.id),
-  );
-  const worldOnlyLive = pakete.filter((p) => nonSchoolSubjects.has(p.fach));
+  const worldSubjectIds = new Set((registry.world_subjects ?? []).map((s) => s.id));
+  const worldOnlyLive = pakete.filter((p) => worldSubjectIds.has(p.fach));
   const worldOnlyOffers = new Set([
     ...worldOnlyLive.map((p) => p.id),
-    ...(registry.geplante_pakete ?? []).map((p) => p.id),
+    ...(registry.planned_packages ?? []).map((p) => p.id),
   ]);
   assert.equal(trees.schule.live, pakete.length - worldOnlyLive.length);
   assert.equal(trees.welt.live, pakete.length);
@@ -761,7 +745,8 @@ test("Realschule Informatics links Grades 6–8 to one canonical package in both
   const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "informatik");
   assert.equal(world.children.filter((n) => n.pkg === shared).length, 1);
   assert.equal(new Set(world.children.map((n) => n.id)).size, world.children.length);
-  assert.equal(trees.schule.live, pakete.length - pakete.filter((p) => registry.faecher.find((f) => f.id === p.fach)?.schools?.length === 0).length);
+  const worldSubjectIds = new Set((registry.world_subjects ?? []).map((s) => s.id));
+  assert.equal(trees.schule.live, pakete.length - pakete.filter((p) => worldSubjectIds.has(p.fach)).length);
   assert.equal(trees.welt.live, pakete.length);
 });
 
@@ -1075,91 +1060,230 @@ test("NT is reachable through all three science paths in both lenses and counts 
   }
 });
 
-test("planned world-knowledge packages are well-formed, unique and free of retired draft labels", () => {
+// Mirrors parseAcademyIndex in zam-os/zam/src/kernel/library/academy-catalog.ts
+// (schema 1) so academy.json stays compatible with installed ZAM clients.
+function assertZamSchema1Compatible(data) {
+  const ZAM_SLUG = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+  const gradeInt = (value, label) => {
+    assert.ok(
+      typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 13,
+      `${label}: invalid grade ${JSON.stringify(value)}`,
+    );
+  };
+  assert.equal(data.schema, 1, "schema must be 1");
+  assert.ok(Array.isArray(data.schulen) && data.schulen.length > 0, "schulen");
+  assert.ok(Array.isArray(data.bereiche) && data.bereiche.length > 0, "bereiche");
+  assert.ok(Array.isArray(data.faecher) && data.faecher.length > 0, "faecher");
+  assert.ok(Array.isArray(data.pakete), "pakete");
+
+  const seenSchools = new Set();
+  for (const [i, s] of data.schulen.entries()) {
+    assert.match(String(s.id), ZAM_SLUG, `schule ${i}: id`);
+    assert.ok(!seenSchools.has(s.id), `schule ${i}: duplicate ${s.id}`);
+    seenSchools.add(s.id);
+    assert.ok(typeof s.name === "string" && s.name.trim(), `schule ${i}: name`);
+    gradeInt(s.from, `schule ${i}: from`);
+    gradeInt(s.to, `schule ${i}: to`);
+  }
+
+  const seenAreas = new Set();
+  for (const [i, b] of data.bereiche.entries()) {
+    assert.match(String(b.id), ZAM_SLUG, `bereich ${i}: id`);
+    assert.ok(!seenAreas.has(b.id), `bereich ${i}: duplicate ${b.id}`);
+    seenAreas.add(b.id);
+    assert.ok(typeof b.name === "string" && b.name.trim(), `bereich ${i}: name`);
+  }
+
+  const seenFaecher = new Set();
+  for (const [i, f] of data.faecher.entries()) {
+    assert.match(String(f.id), ZAM_SLUG, `fach ${i}: id`);
+    assert.ok(!seenFaecher.has(f.id), `fach ${i}: duplicate ${f.id}`);
+    seenFaecher.add(f.id);
+    assert.ok(typeof f.name === "string" && f.name.trim(), `fach ${i}: name`);
+    assert.match(String(f.bereich), ZAM_SLUG, `fach ${i}: bereich`);
+    assert.ok(typeof f.hue === "number" && Number.isFinite(f.hue), `fach ${i}: hue`);
+    // Installed ZAM clients reject the entire academy.json if any faecher entry lacks a valid from.
+    gradeInt(f.from, `fach ${i} (${f.id}): from`);
+    if (f.to !== undefined) gradeInt(f.to, `fach ${i} (${f.id}): to`);
+  }
+
+  const seenApps = new Set();
+  for (const [i, p] of data.pakete.entries()) {
+    assert.match(String(p.id), ZAM_SLUG, `package ${i}: id`);
+    assert.match(String(p.app), ZAM_SLUG, `package ${i}: app`);
+    assert.ok(!seenApps.has(p.app), `package ${i}: duplicate app ${p.app}`);
+    seenApps.add(p.app);
+    assert.match(String(p.fach), ZAM_SLUG, `package ${i}: fach`);
+    if (p.grade !== null && p.grade !== undefined) gradeInt(p.grade, `package ${i}: grade`);
+    if (p.grades !== undefined) {
+      assert.ok(Array.isArray(p.grades), `package ${i}: grades`);
+      for (const g of p.grades) gradeInt(g, `package ${i}: grades`);
+    }
+    if (p.school !== null && p.school !== undefined) assert.match(String(p.school), ZAM_SLUG, `package ${i}: school`);
+  }
+}
+
+const ADULT_AREAS = ["lebensfuehrung", "gesundheit", "familie"];
+const ADULT_SUBJECTS = [
+  "antrieb-erholung",
+  "klarheit-ordnung",
+  "ernaehrung",
+  "koerper-alltag",
+  "elternschaft",
+  "alternde-eltern",
+];
+const ADULT_GOALS = [
+  "traegheit-besiegen",
+  "meister-klarheit-ordnung",
+  "gesunde-ernaehrung",
+  "gesunder-koerper",
+  "super-eltern",
+  "alternde-eltern",
+];
+
+function assertAdultRegistryValid(data) {
   const APP_SLUG = /^[a-z0-9][a-z0-9-]{0,31}$/;
-  const faecher = new Map(registry.faecher.map((f) => [f.id, f]));
-  const liveIds = new Set(pakete.flatMap((p) => [p.id, p.app]));
-  const planned = registry.geplante_pakete ?? [];
-  assert.ok(planned.length >= 6, "expected the six adult learning goals");
-  const seen = new Set();
+  const bereiche = new Set(data.bereiche.map((b) => b.id));
+  const schoolSubjects = new Set(data.faecher.map((f) => f.id));
+  const combinedSubjects = new Set((data.fachverbunde ?? []).map((g) => g.id));
+  const worldList = data.world_subjects ?? [];
+  const worldMap = new Map();
+
+  for (const s of worldList) {
+    assert.match(s.id, APP_SLUG, `${s.id}: valid world_subjects id`);
+    assert.ok(!worldMap.has(s.id), `${s.id}: duplicate world_subjects id`);
+    assert.ok(!schoolSubjects.has(s.id) && !combinedSubjects.has(s.id), `${s.id}: collides with school subject`);
+    assert.ok(bereiche.has(s.area), `${s.id}: unknown area ${s.area}`);
+    assert.ok(typeof s.name === "string" && s.name.trim(), `${s.id}: name`);
+    assert.ok(typeof s.glyph === "string" && s.glyph.trim(), `${s.id}: glyph`);
+    assert.ok(typeof s.hue === "number" && Number.isFinite(s.hue), `${s.id}: hue`);
+    assert.equal(s.from, undefined, `${s.id}: world_subjects entry must not set from`);
+    assert.equal(s.to, undefined, `${s.id}: world_subjects entry must not set to`);
+    assert.equal(s.schools, undefined, `${s.id}: world_subjects entry must not set schools`);
+    worldMap.set(s.id, s);
+  }
+  for (const e of data.kein_unterricht ?? []) {
+    assert.ok(!worldMap.has(e.fach), `${e.fach}: world subject cannot have school timetable gaps`);
+  }
+  for (const g of data.fachverbunde ?? []) {
+    for (const p of g.paths) assert.ok(!worldMap.has(p), `${p}: world subject cannot join Fachverbund ${g.id}`);
+  }
+
+  const livePackages = data.pakete;
+  const liveIds = new Set(livePackages.flatMap((p) => [p.id, p.app]));
+  for (const p of livePackages.filter((entry) => worldMap.has(entry.fach))) {
+    assert.equal(p.school, null, `${p.id}: world-subject package must have school null`);
+    assert.equal(p.grade, null, `${p.id}: world-subject package must have grade null`);
+  }
+
+  const planned = data.planned_packages ?? [];
+  const seenPlanned = new Set();
   for (const g of planned) {
     assert.match(g.id, APP_SLUG, `${g.id}: valid app slug`);
-    assert.ok(!seen.has(g.id), `${g.id}: duplicate planned id`);
-    seen.add(g.id);
-    assert.ok(!liveIds.has(g.id), `${g.id}: remove from geplante_pakete once live in pakete`);
-    const fach = faecher.get(g.fach);
-    assert.ok(fach, `${g.id}: unknown Fach ${g.fach}`);
-    assert.deepEqual(fach.schools, [], `${g.id}: planned goal belongs to a world-only Fach`);
+    assert.ok(!seenPlanned.has(g.id), `${g.id}: duplicate planned id`);
+    seenPlanned.add(g.id);
+    assert.ok(!liveIds.has(g.id), `${g.id}: remove from planned_packages once live in pakete`);
+    assert.ok(worldMap.has(g.subject), `${g.id}: unknown world subject ${g.subject}`);
     assert.ok(g.title?.length > 4, `${g.id}: title`);
-    assert.ok(g.zielgruppe?.length > 3, `${g.id}: zielgruppe`);
+    assert.ok(g.audience?.length > 3, `${g.id}: audience`);
     assert.ok(g.desc?.length > 30, `${g.id}: desc`);
-    assert.ok(g.ergebnis?.length > 20, `${g.id}: ergebnis`);
-    assert.ok(g.grundlage?.length > 5, `${g.id}: grundlage`);
-    assert.ok(Array.isArray(g.gebiete) && g.gebiete.length >= 3, `${g.id}: gebiete`);
-    for (const text of [g.title, g.desc, g.ergebnis, ...g.gebiete]) {
+    assert.ok(g.outcome?.length > 20, `${g.id}: outcome`);
+    assert.ok(g.basis?.length > 5, `${g.id}: basis`);
+    assert.ok(Array.isArray(g.topics) && g.topics.length >= 3, `${g.id}: topics`);
+    for (const text of [g.title, g.desc, g.outcome, ...g.topics]) {
       assert.ok(!/Vorschau|Entwurf|Erprobung/i.test(text), `${g.id}: retired label in "${text}"`);
     }
   }
-});
 
-test("adult life areas live exclusively in Weltwissen and never enter Schulsicht or the school matrix", () => {
-  const trees = atlasTrees();
-  const adultAreas = ["lebensfuehrung", "gesundheit", "familie"];
-  const adultSubjects = [
-    "antrieb-erholung",
-    "klarheit-ordnung",
-    "ernaehrung",
-    "koerper-alltag",
-    "elternschaft",
-    "alternde-eltern",
-  ];
-  const expectedGoals = [
-    "traegheit-besiegen",
-    "meister-klarheit-ordnung",
-    "gesunde-ernaehrung",
-    "gesunder-koerper",
-    "super-eltern",
-    "alternde-eltern",
-  ];
-
-  const weltAdultIslands = trees.welt.children.filter((n) => n.adult);
-  assert.deepEqual(weltAdultIslands.map((n) => n.id), adultAreas);
-  const weltAdultSubjects = weltAdultIslands.flatMap((n) => n.children);
-  assert.deepEqual(weltAdultSubjects.map((n) => n.id), adultSubjects);
-  const weltAdultNodes = weltAdultSubjects.flatMap((n) => n.children);
-  assert.deepEqual(weltAdultNodes.map((n) => n.id), expectedGoals);
-  for (const node of weltAdultNodes) {
-    assert.equal(node.planned, true);
-    assert.ok(node.plannedPkg);
-    assert.equal(node.offerKey, `planned:${node.id}`);
+  // All six canonical adult goals are accounted for across planned + published entries.
+  const adultPresent = new Set([
+    ...planned.map((g) => g.id),
+    ...livePackages.filter((p) => worldMap.has(p.fach)).map((p) => p.id),
+  ]);
+  for (const id of ADULT_GOALS) {
+    assert.ok(adultPresent.has(id), `${id}: expected in planned_packages or live pakete`);
   }
 
-  // None of the adult topics appear anywhere in Schulsicht (grades 4–13 or Übergreifend).
+  const trees = atlasTrees(data);
+  const weltAdultIslands = trees.welt.children.filter((n) => n.adult);
+  assert.deepEqual(weltAdultIslands.map((n) => n.id), ADULT_AREAS);
+  const weltAdultSubjects = weltAdultIslands.flatMap((n) => n.children);
+  assert.deepEqual(weltAdultSubjects.map((n) => n.id), ADULT_SUBJECTS);
+  const weltAdultNodes = weltAdultSubjects.flatMap((n) => n.children);
+  for (const id of ADULT_GOALS) {
+    const node = weltAdultNodes.find((n) => n.id === id);
+    assert.ok(node, `${id}: reachable in Weltwissen`);
+    if (liveIds.has(id)) {
+      assert.equal(node.planned, false, `${id}: live node`);
+      assert.ok(node.pkg, `${id}: live pkg`);
+      assert.equal(node.offerKey, `package:${id}`);
+    } else {
+      assert.equal(node.planned, true, `${id}: planned node`);
+      assert.ok(node.plannedPkg, `${id}: plannedPkg`);
+      assert.equal(node.offerKey, `planned:${id}`);
+    }
+  }
+
+  // None of the adult topics appear anywhere in Schulsicht or any school coverage matrix.
   const schoolSubjectIds = new Set(
     trees.schule.children.flatMap((island) => island.children).map((f) => f.id),
   );
-  for (const subjectId of adultSubjects) {
+  for (const subjectId of ADULT_SUBJECTS) {
     assert.ok(!schoolSubjectIds.has(subjectId), `${subjectId} must not appear in Schulsicht`);
   }
-
-  // None of the adult topics get a row in any Bavarian school coverage matrix.
-  for (const school of registry.schulen) {
-    const { nodes } = matrix(registry, school.id);
-    for (const subjectId of adultSubjects) {
+  for (const school of data.schulen) {
+    const { nodes } = matrix(data, school.id);
+    for (const subjectId of ADULT_SUBJECTS) {
       assert.equal(matrixRow(nodes, subjectId), undefined, `${subjectId} must not appear in ${school.id} matrix`);
     }
   }
+}
+
+test("academy.json passes ZAM schema-1 parseAcademyIndex compatibility rules", () => {
+  assertZamSchema1Compatible(registry);
 });
 
-test("planned adult goals render their goal details in the panel and never navigate to an app", () => {
+test("adult life areas and planned goals are valid, Weltwissen-only and excluded from Schulsicht and school matrices", () => {
+  assertAdultRegistryValid(registry);
+});
+
+test("planned adult goals render in the detail panel, expand in the list view, and appear in Weltwissen search", () => {
   const trees = atlasTrees();
-  const plannedNodes = trees.welt.children
+  let plannedNodes = trees.welt.children
     .filter((n) => n.adult)
     .flatMap((n) => n.children)
-    .flatMap((n) => n.children);
-  assert.equal(plannedNodes.length, 6);
+    .flatMap((n) => n.children)
+    .filter((n) => n.planned && n.plannedPkg);
 
-  const render = html.slice(
+  // Even after all six packages are published, keep testing planned-goal rendering via a fixture.
+  let fixtureData = registry;
+  let fixtureTrees = trees;
+  if (plannedNodes.length === 0) {
+    fixtureData = structuredClone(registry);
+    fixtureData.pakete = fixtureData.pakete.filter((p) => p.id !== "meister-klarheit-ordnung");
+    fixtureData.planned_packages = [
+      ...(fixtureData.planned_packages ?? []),
+      {
+        id: "meister-klarheit-ordnung",
+        title: "Meister der Klarheit und Ordnung",
+        subject: "klarheit-ordnung",
+        audience: "Erwachsene",
+        desc: "Lebensraum sauber halten und Kleidung fachgerecht pflegen und lagern.",
+        outcome: "Weniger Zeitaufwand für Ordnung und länger tragbare Kleidung.",
+        basis: "ISO 3758 / GINETEX",
+        topics: ["Zonen & Routinen", "Wäsche & Pflegesymbole", "Flecken & Formpflege"],
+      },
+    ];
+    fixtureTrees = atlasTrees(fixtureData);
+    plannedNodes = fixtureTrees.welt.children
+      .filter((n) => n.adult)
+      .flatMap((n) => n.children)
+      .flatMap((n) => n.children)
+      .filter((n) => n.planned && n.plannedPkg);
+  }
+  assert.ok(plannedNodes.length > 0);
+
+  const renderPanelCode = html.slice(
     html.indexOf("function renderPanel()"),
     html.indexOf("function renderStats()"),
   );
@@ -1175,11 +1299,11 @@ test("planned adult goals render their goal details in the panel and never navig
       );
       append(...children);
     };
-    new Function("state", "$", "h", "schulName", `${helpers}; ${render}; renderPanel();`)(
+    new Function("state", "$", "h", "schulName", `${helpers}; ${renderPanelCode}; renderPanel();`)(
       { sel: node, lens: "welt" },
       () => panel,
       element,
-      (id) => registry.schulen.find((s) => s.id === id)?.name ?? "",
+      (id) => fixtureData.schulen.find((s) => s.id === id)?.name ?? "",
     );
     const all = descendants(panel);
     assert.ok(all.some((n) => n.tag === "p" && n.children.includes("Ziel-Lernpfad")), node.id);
@@ -1200,10 +1324,103 @@ test("planned adult goals render their goal details in the panel and never navig
     assert.equal(location.hash, `#/welt/${node.path.slice(0, -1).join("/")}`);
     assert.deepEqual(opened, []);
   }
+
+  // List view renders every planned adult goal as an interactive <details> disclosure, not plain text.
+  const listCode = html.slice(
+    html.indexOf("function renderList()"),
+    html.indexOf("function revealListTarget()"),
+  );
+  const outline = element("div");
+  const modeChanges = [];
+  const mapVisits = [];
+  new Function("state", "$", "h", "visible", "enabled", "setMode", "go", `${listCode}; renderList();`)(
+    { lens: "welt", focus: fixtureTrees.welt, sel: plannedNodes[0], klasse: "adults", planned: true, trees: fixtureTrees },
+    () => outline,
+    element,
+    (n) => n.children,
+    (n) => n.live > 0,
+    (m) => modeChanges.push(m),
+    (path) => mapVisits.push(path),
+  );
+  const goalDisclosures = descendants(outline).filter(
+    (n) => n.tag === "details" && n.attrs?.class === "goal-details",
+  );
+  assert.equal(goalDisclosures.length, plannedNodes.length);
+  assert.equal(goalDisclosures[0].attrs.open, true, "currently selected planned goal starts expanded in list");
+  const mapBtn = descendants(goalDisclosures[0]).find(
+    (n) => n.tag === "button" && n.attrs?.class === "goal-map-btn",
+  );
+  assert.ok(mapBtn, "planned goal in list offers button to view on map");
+  mapBtn.attrs.onclick();
+  assert.deepEqual(modeChanges, ["map"]);
+  assert.deepEqual(mapVisits, [plannedNodes[0].path]);
+
+  // Search in Weltwissen finds planned goals when planned items are shown, and hides them when unchecked.
+  const searchCode = html.slice(
+    html.indexOf("function search(q)"),
+    html.indexOf("/* ---------- coverage matrix"),
+  );
+  const firstGoal = plannedNodes[0];
+  const sampleQuery = firstGoal.plannedPkg.topics[0];
+  const resultsOn = element("ul");
+  const queryInput = { value: sampleQuery };
+  const searchVisits = [];
+  new Function("D", "state", "$", "h", "enabled", "go", "query", `${searchCode}; search(query);`)(
+    fixtureData,
+    { lens: "welt", planned: true, trees: fixtureTrees },
+    (id) => (id === "q" ? queryInput : resultsOn),
+    element,
+    (n) => n.live > 0,
+    (path) => searchVisits.push(path),
+    sampleQuery,
+  );
+  const hit = descendants(resultsOn).find(
+    (n) => n.tag === "button" && n.children.includes(firstGoal.label),
+  );
+  assert.ok(hit, `Weltwissen search finds planned goal via "${sampleQuery}"`);
+  assert.ok(
+    descendants(hit).some((n) => n.tag === "small" && n.children[0].includes("geplant")),
+    "planned search hit clearly marks planned status",
+  );
+  hit.attrs.onclick();
+  assert.deepEqual(searchVisits, [firstGoal.path]);
+
+  const resultsOff = element("ul");
+  new Function("D", "state", "$", "h", "enabled", "go", "query", `${searchCode}; search(query);`)(
+    fixtureData,
+    { lens: "welt", planned: false, trees: fixtureTrees },
+    (id) => (id === "q" ? { value: sampleQuery } : resultsOff),
+    element,
+    (n) => n.live > 0,
+    () => {},
+    sampleQuery,
+  );
+  assert.ok(
+    !descendants(resultsOff).some((n) => n.tag === "button" && n.children.includes(firstGoal.label)),
+    "planned goals stay hidden from search when planned toggle is off",
+  );
 });
 
-test("a future live adult package replaces its planned goal in Weltwissen without touching Schulsicht", () => {
+test("first publication lifecycle moves a planned adult package to pakete cleanly and keeps ZAM compatibility", () => {
+  // Independent baseline fixture: ensure meister-klarheit-ordnung starts as planned, not live.
   const baseline = structuredClone(registry);
+  baseline.pakete = baseline.pakete.filter((p) => p.id !== "meister-klarheit-ordnung");
+  if (!(baseline.planned_packages ?? []).some((g) => g.id === "meister-klarheit-ordnung")) {
+    baseline.planned_packages = [
+      ...(baseline.planned_packages ?? []),
+      {
+        id: "meister-klarheit-ordnung",
+        title: "Meister der Klarheit und Ordnung",
+        subject: "klarheit-ordnung",
+        audience: "Erwachsene",
+        desc: "Den eigenen Lebensraum dauerhaft sauber halten und Kleidung fachgerecht pflegen.",
+        outcome: "Weniger Zeitaufwand für Ordnung und länger tragbare Kleidung.",
+        basis: "ISO 3758 / GINETEX",
+        topics: ["Rücksetz-Routinen", "Wäsche & Pflegesymbole", "Flecken & Formpflege"],
+      },
+    ];
+  }
+
   const livePkg = {
     id: "meister-klarheit-ordnung",
     app: "meister-klarheit-ordnung",
@@ -1212,22 +1429,40 @@ test("a future live adult package replaces its planned goal in Weltwissen withou
     fach: "klarheit-ordnung",
     grade: null,
     school: null,
-    zielgruppe: "Erwachsene",
+    audience: "Erwachsene",
     lessons: 20,
     cards: 48,
     lang: ["de"],
     gebiete: ["Rücksetz-Routinen", "Wäsche & Pflegesymbole", "Flecken & Formpflege"],
     desc: "Lebensraum sauber halten und Kleidung fachgerecht pflegen.",
   };
-  const data = { ...baseline, pakete: [...baseline.pakete, livePkg] };
-  const before = atlasTrees(baseline);
-  const after = atlasTrees(data);
 
-  // Schulsicht counts are completely untouched; Weltwissen replaces the planned slot 1-to-1.
+  // Documented publication: remove from planned_packages and register in pakete.
+  const published = {
+    ...structuredClone(baseline),
+    planned_packages: baseline.planned_packages.filter((g) => g.id !== livePkg.id),
+    pakete: [...baseline.pakete, livePkg],
+  };
+
+  assertZamSchema1Compatible(published);
+  assertAdultRegistryValid(published);
+
+  const before = atlasTrees(baseline);
+  const after = atlasTrees(published);
   assert.equal(after.schule.live, before.schule.live);
   assert.equal(after.schule.total, before.schule.total);
   assert.equal(after.welt.live, before.welt.live + 1);
   assert.equal(after.welt.total, before.welt.total);
+
+  // Defensive deduplication: if an id transiently exists in both arrays, buildTrees still counts it once.
+  const overlapping = { ...structuredClone(baseline), pakete: [...baseline.pakete, livePkg] };
+  const deduped = atlasTrees(overlapping);
+  assert.equal(deduped.welt.live, before.welt.live + 1);
+  assert.equal(deduped.welt.total, before.welt.total);
+  assert.equal(
+    deduped.welt.children.find((n) => n.id === "lebensfuehrung").children.find((n) => n.id === "klarheit-ordnung").children.length,
+    1,
+  );
 
   const fach = after.welt.children
     .find((n) => n.id === "lebensfuehrung")
@@ -1249,7 +1484,7 @@ test("a future live adult package replaces its planned goal in Weltwissen withou
     { sel: node, lens: "welt" },
     () => panel,
     element,
-    (id) => registry.schulen.find((s) => s.id === id)?.name ?? "",
+    (id) => published.schulen.find((s) => s.id === id)?.name ?? "",
   );
   const facts = panel.children.find((c) => c.tag === "dl").children.flat(Infinity);
   const zg = facts.findIndex((c) => c.tag === "dt" && c.children[0] === "Zielgruppe");
@@ -1257,7 +1492,7 @@ test("a future live adult package replaces its planned goal in Weltwissen withou
   assert.equal(facts[zg + 1].children[0], "Erwachsene");
   assert.ok(!facts.some((c) => c.tag === "dt" && c.children[0] === "Jahrgang"));
 
-  // Search in Weltwissen finds the live adult package by topic.
+  // Search in Weltwissen finds the live adult package by topic without a "geplant" marker.
   const searchCode = html.slice(
     html.indexOf("function search(q)"),
     html.indexOf("/* ---------- coverage matrix"),
@@ -1266,8 +1501,8 @@ test("a future live adult package replaces its planned goal in Weltwissen withou
   const queryInput = { value: "Pflegesymbole" };
   const visits = [];
   new Function("D", "state", "$", "h", "enabled", "go", "query", `${searchCode}; search(query);`)(
-    data,
-    { lens: "welt", trees: after },
+    published,
+    { lens: "welt", planned: true, trees: after },
     (id) => (id === "q" ? queryInput : results),
     element,
     (n) => n.live > 0,
@@ -1278,6 +1513,7 @@ test("a future live adult package replaces its planned goal in Weltwissen withou
     (n) => n.tag === "button" && n.children.includes(livePkg.title),
   );
   assert.ok(match, "Weltwissen search finds live adult package");
+  assert.ok(!descendants(match).some((n) => n.tag === "small" && n.children[0].includes("geplant")));
   match.attrs.onclick();
   assert.deepEqual(visits, [["lebensfuehrung", "klarheit-ordnung", "meister-klarheit-ordnung"]]);
 });

@@ -58,36 +58,34 @@ flowchart LR
 
 Das Weltwissen (`lens: "welt"`) erweitert die sechs schulnahen Bereiche (`sprachen`, `mathematik`, `naturwissenschaften`, `informatik`, `gesellschaft`, `wirtschaft`) um drei Lebensbereiche:
 
-| Bereich-ID | Name im Atlas | Glyphe | Enthaltene Themenfelder (`faecher`) |
+| Bereich-ID | Name im Atlas | Glyphe | Enthaltene Themenfelder (`world_subjects`) |
 | --- | --- | --- | --- |
 | `lebensfuehrung` | Alltag & Lebensführung | `◈` | `antrieb-erholung`, `klarheit-ordnung` |
 | `gesundheit` | Gesundheit & Energie | `✚` | `ernaehrung`, `koerper-alltag` |
 | `familie` | Familie & Fürsorge | `♡` | `elternschaft`, `alternde-eltern` |
 
-### 2.2 Weltwissen-Themenfelder mit `"schools": []`
+### 2.2 Weltwissen-Themenfelder in `world_subjects` (ZAM-Schema-1-kompatibel)
 
-Bereits mit dem Modell der zweiten Fremdsprache (`docs/zweite-fremdsprache-atlas.md`) steuert das optionale Feld `schools` in `faecher`, an welchen bayerischen Schularten ein Fach unterrichtet wird. Für reine Weltwissen-Themenfelder gilt:
+Bestehende ZAM-Clients parsen `academy.json` mit `parseAcademyIndex` (`zam-os/zam`, Schema 1) und verlangen für jeden Eintrag in `faecher` eine ganzzahlige Klassenstufe `from` (1–13). Reine Weltwissen-Themenfelder außerhalb der Schule dürfen deshalb **nicht** ohne `from` in `faecher` stehen. Nach der Regel für neue Bezeichner (`docs/2026-12-03-shared-knowledge-learning-paths.md`: englische Feldnamen für alle neuen Schlüssel) liegen sie im eigenen Top-Level-Array **`world_subjects`**:
 
 ```json
 {
   "id": "klarheit-ordnung",
   "name": "Klarheit & Ordnung",
-  "bereich": "lebensfuehrung",
+  "area": "lebensfuehrung",
   "glyph": "⌂",
-  "hue": 182,
-  "schools": []
+  "hue": 182
 }
 ```
 
-Semantik von `"schools": []` (ohne `from` / `to`):
+Semantik von `world_subjects`:
 
-- `isSchoolSubject(fach)` ist `false`.
-- `offeredAt(fach, school)` und `curriculumSlot(...)` liefern für jede bayerische Schulart `false` bzw. `null`.
-- Die Themenfelder erscheinen **nicht** in der `Schulsicht` (weder in den Klassen 4–13 noch unter `Übergreifend`) und **nicht** in der bayerischen Abdeckungsmatrix.
-- Sie erscheinen ausschließlich im `Weltwissen` unter ihrem `bereich`.
-- In `kein_unterricht` und `fachverbunde` dürfen nur schulische Fächer (`schools` nicht leer) vorkommen.
+- Bestehende ZAM-Clients ignorieren `world_subjects` und `planned_packages` schadlos; `faecher` bleibt vollständig schulisch und zu Schema 1 kompatibel.
+- Im Atlas (`index.html`) werden `faecher` und `world_subjects` ausschließlich innerhalb von `Weltwissen` zusammengeführt (`area` verweist auf `bereiche[].id`).
+- Einträge aus `world_subjects` haben kein `from`, `to` oder `schools`, erscheinen **nicht** in der `Schulsicht` (weder in den Klassen 4–13 noch unter `Übergreifend`) und **nicht** in der bayerischen Abdeckungsmatrix.
+- In `kein_unterricht` und `fachverbunde` dürfen nur schulische Fächer aus `faecher` vorkommen.
 
-| Themenfeld-ID | Name | Bereich | Glyphe | Hue | Ziel-Paket-ID (`app`) |
+| Themenfeld-ID | Name | Bereich (`area`) | Glyphe | Hue | Ziel-Paket-ID (`app`) |
 | --- | --- | --- | --- | --- | --- |
 | `antrieb-erholung` | Antrieb & Erholung | `lebensfuehrung` | `↻` | `38` | `traegheit-besiegen` |
 | `klarheit-ordnung` | Klarheit & Ordnung | `lebensfuehrung` | `⌂` | `182` | `meister-klarheit-ordnung` |
@@ -98,37 +96,39 @@ Semantik von `"schools": []` (ohne `from` / `to`):
 
 Alle sechs künftigen Paket-IDs erfüllen die Katalog-Konvention `/^[a-z0-9][a-z0-9-]{0,31}$/` aus `scripts/build-catalog.mjs`.
 
-### 2.3 Geplante Ziel-Lernpfade (`geplante_pakete`)
+### 2.3 Geplante Ziel-Lernpfade (`planned_packages`)
 
-Schulische Platzhalter entstehen automatisch aus dem Kreuzprodukt von `faecher` × `schulen` × Klassenstufen. Reine Weltwissen-Pakete haben keine Klassen- oder Schulart-Raster; sie werden daher explizit im Top-Level-Array `geplante_pakete` in `academy.json` geführt:
+Schulische Platzhalter entstehen automatisch aus dem Kreuzprodukt von `faecher` × `schulen` × Klassenstufen. Reine Weltwissen-Pakete haben keine Klassen- oder Schulart-Raster; sie werden daher explizit im Top-Level-Array `planned_packages` in `academy.json` mit englischen Feldnamen geführt:
 
 ```json
 {
   "id": "meister-klarheit-ordnung",
   "title": "Meister der Klarheit und Ordnung",
-  "fach": "klarheit-ordnung",
-  "zielgruppe": "Erwachsene",
+  "subject": "klarheit-ordnung",
+  "audience": "Erwachsene",
   "desc": "...",
-  "ergebnis": "...",
-  "grundlage": "ISO 3758 (Textilpflege), Verbraucherzentrale, Hauswirtschafts-Praxis",
-  "gebiete": ["..."]
+  "outcome": "...",
+  "basis": "ISO 3758 / GINETEX (Textilpflege), Verbraucherzentrale, Hauswirtschafts-Praxis",
+  "topics": ["..."]
 }
 ```
 
 Lebenszyklus-Regeln:
 
-1. Solange ein Lernpaket noch nicht umgesetzt ist, erzeugt sein Eintrag in `geplante_pakete` im `Weltwissen` eine anklickbare graue Ziel-Kachel (`offerKey: "planned:<id>"`), deren Seitenleiste Zielbild, Zielgruppe, Fachgrundlage und geplante Themen zeigt.
-2. Sobald das Paket umgesetzt und in `pakete` registriert wird (`school: null`, `grade: null`, mit optionalem Feld `zielgruppe`), wird der entsprechende Eintrag aus `geplante_pakete` entfernt — zusätzlich unterdrückt `buildTrees()` jeden geplanten Eintrag, dessen `id` bereits live in `pakete` existiert, sodass ein Angebot niemals doppelt gezählt wird.
+1. Solange ein Lernpaket noch nicht umgesetzt ist, erzeugt sein Eintrag in `planned_packages` im `Weltwissen` eine anklickbare graue Ziel-Kachel (`offerKey: "planned:<id>"`), deren Seitenleiste Zielbild (`outcome`), Zielgruppe (`audience`), Fachgrundlage (`basis`) und geplante Themen (`topics`) zeigt.
+2. Sobald das Paket umgesetzt und in `pakete` registriert wird (`school: null`, `grade: null`, mit optionalem Feld `audience`), wird der entsprechende Eintrag aus `planned_packages` entfernt — zusätzlich unterdrückt `buildTrees()` jeden geplanten Eintrag, dessen `id` bereits live in `pakete` existiert, sodass ein Angebot niemals doppelt gezählt wird.
 3. Zähl-Invariante im Atlas:
    - `trees.schule.live` und `trees.schule.total` zählen ausschließlich schulische Angebote (Klassen 4–13 sowie jahrgangsübergreifende Schulfach-Pakete wie `uml`, `algorithmen`, `datennetze`).
    - `trees.welt.live` zählt alle veröffentlichten Pakete (`pakete.length`).
-   - `trees.welt.total` zählt alle schulischen Angebote **plus** die eindeutigen Weltwissen-Lebenspraxis-Angebote (`geplante_pakete` + live Pakete in `schools: []`-Themenfeldern).
+   - `trees.welt.total` zählt alle schulischen Angebote **plus** die eindeutigen Weltwissen-Lebenspraxis-Angebote (`planned_packages` + live Pakete in `world_subjects`).
 
 ### 2.4 Einstieg & Darstellung in `index.html`
 
 - Die Einstiegsleiste **„Wo stehst du?“** behält die Jahrgangs-Chips `Klasse 4` bis `Klasse 13` und ergänzt dahinter den Chip **„Erwachsenenleben“**.
 - Ein Klick auf **„Erwachsenenleben“** wechselt direkt ins `Weltwissen`, aktiviert bei Bedarf „Geplante Ziele zeigen“ (solange noch kein Erwachsenenpaket live ist), hebt die drei Lebensbereichs-Inseln mit dem Marker `★ Erwachsenenleben` hervor und zeigt den aktuellen Umsetzungsstand in der Hinweiszeile.
-- Live-Pakete mit `zielgruppe` zeigen im Detailpanel das Feld **Zielgruppe** statt **Jahrgang** und auf ihrer Hex-Kachel die Lektionszahl statt „übergreifend“.
+- Auf schmalen Displays (`< 560 px` Kartenbreite) ordnet der Atlas die Inseln im 3-Spalten-Raster mit umbrochenen Beschriftungen an, damit Schriftgröße und Tippflächen auf dem Smartphone gut nutzbar bleiben.
+- In der **Listenansicht** sind geplante Ziel-Lernpfade als eigene tastaturbedienbare `<details>`-Elemente aufklappbar (inklusive Zielbild, Zielgruppe, Grundlage, geplanten Themen und Sprung zur Karte); in der **Suche** erscheinen sie im `Weltwissen`, solange „Geplante Ziele zeigen“ aktiv ist (nach verfügbaren Paketen gereiht).
+- Live-Pakete mit `audience` zeigen im Detailpanel das Feld **Zielgruppe** statt **Jahrgang** und auf ihrer Hex-Kachel die Lektionszahl statt „übergreifend“.
 
 ---
 
@@ -160,7 +160,8 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 - **Bereich / Themenfeld:** Alltag & Lebensführung › Antrieb & Erholung (`antrieb-erholung`)
 - **Zielgruppe:** Erwachsene
 - **Zielbild:** Den Teufelskreis aus Arbeitsmüdigkeit, Aufschieben und Scheinerholung (Doomscrolling, Serienmarathon, Gaming, Alkohol) durchschauen, Startreibung für ungeliebte Aufgaben drastisch senken und echte Erholung in den Feierabend einbauen.
-- **Fachgrundlage:** Evidenzbasierte Verhaltenspsychologie (Implementation Intentions nach Gollwitzer, Reibungs- und Gewohnheitsarchitektur, Selbstregulation), Deutsche Hauptstelle für Suchtfragen (DHS) & BZgA/BIÖG zum risikoarmen Umgang mit Alkohol und Medien, arbeitspsychologische Erholungsforschung (Detachment, aktive vs. passive Erholung).
+- **Fachgrundlage:** Evidenzbasierte Verhaltenspsychologie (Implementation Intentions nach Gollwitzer, Reibungs- und Gewohnheitsarchitektur, Selbstregulation), aktuelle Empfehlungen der Deutschen Hauptstelle für Suchtfragen (DHS: kein risikofreier Alkoholkonsum) sowie BZgA / BIÖG zu Alkohol und Mediennutzung, arbeitspsychologische Erholungsforschung (Detachment, aktive vs. passive Erholung).
+- **Einordnung:** Serien, Spiele oder soziale Medien sind nicht pauschal schlecht — problematisch werden sie dort, wo sie bei Erschöpfung automatisch echte Regeneration verdrängen. Ebenso können Erschöpfung und Aufschieben sehr unterschiedliche Ursachen haben (von Überlastung bis zu medizinischen Faktoren); das Paket vermittelt praktische Selbstregulations-Werkzeuge und benennt nüchtern Anlaufstellen, wo professionelle Hilfe sinnvoll ist.
 - **Geplante Etappen (ca. 16–20 Lektionen):**
   1. **Der Teufelskreis der Erschöpfung:** Warum Müdigkeit nach der Arbeit zu passivem Konsum statt echter Erholung zieht; Unterscheidung zwischen Betäubung/Ablenkung und echter Regeneration.
   2. **Trägheit und Aufschieben verstehen:** Emotionale Abwehr statt „Faulheit“; Startreibung minimieren, 2- und 5-Minuten-Einstieg, große Aufgaben in konkrete erste Handgriffe zerlegen.
@@ -258,7 +259,7 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 - **Bereich / Themenfeld:** Familie & Fürsorge › Alternde Eltern (`alternde-eltern`)
 - **Zielgruppe:** Erwachsene
 - **Zielbild:** Alternde Eltern frühzeitig, respektvoll und gut organisiert begleiten — ohne erst in der akuten Krise überfordert zu sein und ohne dabei die eigene Gesundheit und die eigene Kernfamilie aufzureiben.
-- **Fachgrundlage:** Bundesministerium für Gesundheit (BMG — Pflegeleistungen & Pflegegrade), Bundesministerium der Justiz (BMJ — Betreuungsrecht, Vorsorgevollmacht, Patientenverfügung), Bundesarbeitsgemeinschaft der Seniorenorganisationen (BAGSO), kommunale Pflegestützpunkte.
+- **Fachgrundlage:** Bundesministerium für Gesundheit (BMG — Pflegeleistungen & Pflegegrade), Bundesministerium der Justiz und für Verbraucherschutz (BMJV — Betreuungsrecht, Vorsorgevollmacht, Patientenverfügung), Bundesarbeitsgemeinschaft der Seniorenorganisationen (BAGSO), kommunale Pflegestützpunkte.
 - **Geplante Etappen (ca. 14–16 Lektionen):**
   1. **Veränderungen früh und achtsam erkennen:** Zwischen normalem Altern und Unterstützungsbedarf unterscheiden (Mobilität, Sturzrisiko, Ernährung/Trinken, Medikation, Hör-/Sehverlust, soziale Vereinsamung); Autonomie so lange wie möglich bewahren.
   2. **Gespräche auf Augenhöhe führen:** Den sensiblen Rollenwechsel zwischen erwachsenem Kind und Eltern meistern; schwierige Themen (Hilfe im Haushalt, Wohnsicherheit, Autofahren, Vorsorge) ohne Bevormundung ansprechen.
@@ -274,7 +275,7 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 
 ## 5. Empfohlene Umsetzungsreihenfolge
 
-Nach dieser Atlas-Erweiterung empfiehlt sich der schrittweise Aufbau Paket für Paket (je Paket ein eigener sauberer PR nach `AGENTS.md`):
+Nach dieser Atlas-Erweiterung empfiehlt sich der schrittweise Aufbau Paket für Paket (je Paket ein eigener sauberer PR nach `AGENTS.md`). Für das erste Paket ist ein fokussierter, fachlich gut prüfbarer Kern (z. B. 1–2 Etappen mit vollständigem Labor-, Aufgaben- und ZAM-Kartenzyklus) sinnvoll, bevor der volle Umfang ausgebaut wird:
 
 1. **`meister-klarheit-ordnung`** — konkret, unmittelbar alltagsnützlich, exzellente Labore (Pflegeetiketten, Flecken, Tagesreset) → dient gleichzeitig als Referenz-Template für die übrigen Erwachsenen-Pakete.
 2. **`gesunde-ernaehrung`** — direkter Energiehebel für Einzelpersonen und Familien.
