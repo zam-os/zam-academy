@@ -1574,11 +1574,23 @@
         return g;
       }
 
+      const NARROW_STAGE = 720;
       let lastRootNarrow = null;
+      function stageWidth() {
+        const w = $("stage")?.clientWidth || 0;
+        if (w > 0) return w;
+        // While the map is hidden (list mode or pre-layout), estimate from the
+        // visible outline or viewport rather than defaulting to a wide desktop.
+        const ow = $("outline")?.clientWidth || 0;
+        if (ow > 0) return ow < 980 ? ow : Math.max(0, ow - 352);
+        const vw = typeof innerWidth === "number" ? innerWidth : 900;
+        return vw <= 980 ? Math.max(0, vw - 32) : Math.max(0, Math.min(vw, 1240) - 416);
+      }
+      const isNarrowStage = () => stageWidth() < NARROW_STAGE;
+
       function drawRoot(layer, node) {
         const mini = 15;
-        const stageWidth = $("stage")?.clientWidth || 900;
-        const narrow = stageWidth < 560;
+        const narrow = isNarrowStage();
         lastRootNarrow = narrow;
         const clusters = visible(node).map((isl) => {
           const kids = visible(isl);
@@ -1594,11 +1606,12 @@
         const labelStep = narrow ? 22 : 24;
         const maxLines = Math.max(...clusters.map((c) => c.labelLines.length));
         const cw = Math.max(maxR * 2 + (narrow ? 28 : 34), longest * (narrow ? 10 : 11) + (narrow ? 18 : 24));
-        const ch = maxR * 2 + 72 + (maxLines - 1) * labelStep + (narrow ? 26 : 0);
+        // Reserve vertical room for bottom labels plus the top focus badge on the next row.
+        const ch = maxR * 2 + 100 + (maxLines - 1) * labelStep;
         clusters.forEach((c, i) => {
           const rowLen = Math.min(cols, clusters.length - Math.floor(i / cols) * cols);
           const cx = (i % cols) * cw + cw / 2 - (rowLen * cw) / 2 + (cols * cw) / 2;
-          const cy = Math.floor(i / cols) * ch + maxR + 10;
+          const cy = Math.floor(i / cols) * ch + maxR + 24;
           const n = c.isl;
           const on = enabled(n);
           const mine = (state.lens === "schule" && n.grade === state.klasse && on) || (state.lens === "welt" && state.klasse === "adults" && n.adult);
@@ -1639,7 +1652,7 @@
 
       function fit(svg, layer) {
         const b = layer.getBBox();
-        const narrow = ($("stage")?.clientWidth || 900) < 560;
+        const narrow = isNarrowStage();
         const pad = narrow ? 36 : 120;
         const w = Math.max(b.width + pad, narrow ? 320 : 560);
         const hh = Math.max(b.height + pad, narrow ? 320 : 380);
@@ -1687,6 +1700,11 @@
         renderPanel();
         renderStart();
         document.querySelectorAll("[data-lens]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lens === state.lens)));
+        if (state.pendingMapFocus && state.mode === "map" && state.sel?.path.join("/") === state.pendingMapFocus) {
+          state.pendingMapFocus = null;
+          $("atlas").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+          $("layer").querySelector(".node.sel")?.focus({ preventScroll: true });
+        }
       }
 
       /* ---------- navigation ---------- */
@@ -1999,7 +2017,15 @@
                       g.basis ? [h("dt", {}, "Grundlage"), h("dd", {}, g.basis)] : null,
                     ),
                     g.topics?.length ? h("ul", { class: "tags goal-topics", "aria-label": "Geplante Themen" }, g.topics.map((t) => h("li", {}, t))) : null,
-                    h("button", { type: "button", class: "goal-map-btn", onclick: () => { setMode("map"); go(k.path); } }, "Auf der Karte anzeigen"),
+                    h("button", {
+                      type: "button",
+                      class: "goal-map-btn",
+                      onclick: () => {
+                        state.pendingMapFocus = k.path.join("/");
+                        setMode("map");
+                        go(k.path);
+                      },
+                    }, "Auf der Karte anzeigen"),
                   ),
                 );
                 ul.append(h("li", { class: "planned goal-item" }, gd));
@@ -2023,9 +2049,12 @@
         $("crumbs").hidden = m !== "map";
         $("outline").hidden = m !== "list";
         document.querySelectorAll("[data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === m)));
-        // Navigation in the list may have laid out the SVG while hidden.
-        // Measure again after showing it so switching back cannot crop nodes.
-        if (m === "map") fit($("map"), $("layer"));
+        // Navigation or resizing in list mode may have laid out the SVG while
+        // hidden; rebuild the root if the width class changed, then re-fit.
+        if (m === "map") {
+          if (state.focus?.kind === "root" && isNarrowStage() !== lastRootNarrow) render(0);
+          fit($("map"), $("layer"));
+        }
       }
 
       /* ---------- search (live packages + planned world goals when visible) ---------- */
@@ -2138,6 +2167,7 @@
         $("showplanned").addEventListener("change", (e) => {
           state.planned = e.target.checked;
           applyHash();
+          if (!$("results").hidden && $("q").value.trim()) search($("q").value);
         });
         $("up").addEventListener("click", up);
         $("q").addEventListener("input", (e) => search(e.target.value));
@@ -2150,11 +2180,12 @@
           up();
         });
         addEventListener("hashchange", () => applyHash(true));
-        addEventListener("resize", () => {
+        const syncRootWidth = () => {
           if (state.mode !== "map" || state.focus?.kind !== "root") return;
-          const narrow = ($("stage")?.clientWidth || 900) < 560;
-          if (narrow !== lastRootNarrow) render(0);
-        });
+          if (isNarrowStage() !== lastRootNarrow) render(0);
+        };
+        addEventListener("resize", syncRootWidth);
+        if (typeof ResizeObserver === "function") new ResizeObserver(syncRootWidth).observe($("stage"));
         applyHash();
       }
       boot();

@@ -1063,7 +1063,7 @@ test("NT is reachable through all three science paths in both lenses and counts 
 // Mirrors parseAcademyIndex in zam-os/zam/src/kernel/library/academy-catalog.ts
 // (schema 1) so academy.json stays compatible with installed ZAM clients.
 function assertZamSchema1Compatible(data) {
-  const ZAM_SLUG = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+  const ZAM_SLUG = /^[a-z0-9][a-z0-9-]{0,80}$/;
   const gradeInt = (value, label) => {
     assert.ok(
       typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 13,
@@ -1105,6 +1105,19 @@ function assertZamSchema1Compatible(data) {
     // Installed ZAM clients reject the entire academy.json if any faecher entry lacks a valid from.
     gradeInt(f.from, `fach ${i} (${f.id}): from`);
     if (f.to !== undefined) gradeInt(f.to, `fach ${i} (${f.id}): to`);
+  }
+
+  if (data.fachverbunde !== undefined) {
+    assert.ok(Array.isArray(data.fachverbunde), "fachverbunde must be an array");
+    for (const [i, g] of data.fachverbunde.entries()) {
+      assert.match(String(g.id), ZAM_SLUG, `fachverbund ${i}: id`);
+      assert.ok(typeof g.name === "string" && g.name.trim(), `fachverbund ${i}: name`);
+      assert.match(String(g.school), ZAM_SLUG, `fachverbund ${i}: school`);
+      assert.ok(Array.isArray(g.grades), `fachverbund ${i}: grades must be an array`);
+      for (const gr of g.grades) gradeInt(gr, `fachverbund ${i}: grade`);
+      assert.ok(Array.isArray(g.paths), `fachverbund ${i}: paths must be an array`);
+      for (const path of g.paths) assert.match(String(path), ZAM_SLUG, `fachverbund ${i}: path`);
+    }
   }
 
   const seenApps = new Set();
@@ -1516,4 +1529,45 @@ test("first publication lifecycle moves a planned adult package to pakete cleanl
   assert.ok(!descendants(match).some((n) => n.tag === "small" && n.children[0].includes("geplant")));
   match.attrs.onclick();
   assert.deepEqual(visits, [["lebensfuehrung", "klarheit-ordnung", "meister-klarheit-ordnung"]]);
+});
+
+test("returning from list mode redraws the root map when the stage width class changed", () => {
+  const widthHelpers = html.slice(
+    html.indexOf("const NARROW_STAGE ="),
+    html.indexOf("function drawRoot("),
+  );
+  const setModeCode = html.slice(
+    html.indexOf("function setMode(m)"),
+    html.indexOf("/* ---------- search"),
+  );
+  // Simulate: rendered wide while hidden (lastRootNarrow = false), now returning to map at 356 px.
+  const nodes = {
+    board: { hidden: true },
+    crumbs: {},
+    outline: { clientWidth: 356 },
+    stage: { clientWidth: 0 },
+    map: {},
+    layer: {},
+  };
+  let rendered = 0;
+  let fitted = 0;
+  new Function("state", "$", "document", "fit", "render", `${widthHelpers}; lastRootNarrow = false; ${setModeCode}; setMode("map");`)(
+    { focus: { kind: "root" } },
+    (id) => {
+      // Once board is unhidden, stage reports the real mobile width (356 px).
+      if (id === "stage" && !nodes.board.hidden) return { clientWidth: 356 };
+      return nodes[id];
+    },
+    { querySelectorAll: () => [] },
+    () => {
+      assert.equal(rendered, 1, "root must redraw before fit when width class changed");
+      fitted += 1;
+    },
+    () => {
+      assert.equal(nodes.board.hidden, false, "board must be visible before redrawing root");
+      rendered += 1;
+    },
+  );
+  assert.equal(rendered, 1);
+  assert.equal(fitted, 1);
 });

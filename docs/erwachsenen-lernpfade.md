@@ -1,6 +1,6 @@
 # Erwachsenen-Lernpfade im Weltwissen-Atlas
 
-**Stand:** 2026-12-20  
+**Stand:** 2026-12-20
 **Entscheidungsgrundlage:** Thomas am 2026-12-20 im Branch `zam_academy_adult_learning`:
 
 - Neue Bereiche direkt innerhalb von **Weltwissen** (`lens: "welt"`), ohne eigene dritte Atlas-Sicht und sauber getrennt von der bayerischen Schul-Abdeckungsmatrix.
@@ -126,7 +126,7 @@ Lebenszyklus-Regeln:
 
 - Die Einstiegsleiste **„Wo stehst du?“** behält die Jahrgangs-Chips `Klasse 4` bis `Klasse 13` und ergänzt dahinter den Chip **„Erwachsenenleben“**.
 - Ein Klick auf **„Erwachsenenleben“** wechselt direkt ins `Weltwissen`, aktiviert bei Bedarf „Geplante Ziele zeigen“ (solange noch kein Erwachsenenpaket live ist), hebt die drei Lebensbereichs-Inseln mit dem Marker `★ Erwachsenenleben` hervor und zeigt den aktuellen Umsetzungsstand in der Hinweiszeile.
-- Auf schmalen Displays (`< 560 px` Kartenbreite) ordnet der Atlas die Inseln im 3-Spalten-Raster mit umbrochenen Beschriftungen an, damit Schriftgröße und Tippflächen auf dem Smartphone gut nutzbar bleiben.
+- Auf schmalen und mittleren Displays (`< 720 px` Kartenbreite) ordnet der Atlas die Inseln im 3-Spalten-Raster mit umbrochenen Beschriftungen an und baut das Raster auch beim Wechsel aus der Listenansicht oder nach einem Resize zuverlässig neu auf, damit Schriftgröße und Tippflächen auf Smartphone und Tablet gut nutzbar bleiben.
 - In der **Listenansicht** sind geplante Ziel-Lernpfade als eigene tastaturbedienbare `<details>`-Elemente aufklappbar (inklusive Zielbild, Zielgruppe, Grundlage, geplanten Themen und Sprung zur Karte); in der **Suche** erscheinen sie im `Weltwissen`, solange „Geplante Ziele zeigen“ aktiv ist (nach verfügbaren Paketen gereiht).
 - Live-Pakete mit `audience` zeigen im Detailpanel das Feld **Zielgruppe** statt **Jahrgang** und auf ihrer Hex-Kachel die Lektionszahl statt „übergreifend“.
 
