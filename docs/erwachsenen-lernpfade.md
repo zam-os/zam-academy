@@ -179,6 +179,7 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 
 - **Bereich / Themenfeld:** Alltag & Lebensführung › Klarheit & Ordnung (`klarheit-ordnung`)
 - **Zielgruppe:** Erwachsene
+- **Vertiefter Konzept- und Auswahlplan:** [Wissenschaftliche Grundlegung, Horizontweitung, Wirksamkeitsmodell & Stoffauswahlplan](plans/2026-12-20-meister-klarheit-ordnung-konzept.md)
 - **Zielbild:** Den eigenen Lebensraum mit deutlich weniger Zeit und Mühe dauerhaft frei von Unrat und Unordnung halten; Kleidung fachgerecht waschen, pflegen und lagern, sodass sie sauber bleibt, ihre Form hält und nicht zu Lumpen verkommt.
 - **Fachgrundlage:** Textilpflegekennzeichnung nach ISO 3758 / GINETEX, Verbraucherzentrale & Umweltbundesamt (Waschmittel, Dosierung, Haushaltshygiene), bewährte Hauswirtschafts- und Ordnungsprinzipien.
 - **Geplante Etappen (ca. 18–22 Lektionen):**
