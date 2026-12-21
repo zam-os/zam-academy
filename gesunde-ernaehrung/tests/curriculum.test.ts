@@ -111,7 +111,7 @@ describe("curriculum & German learner-text conventions", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(45);
+    expect(SOURCES.length).toBe(52);
     expect(TERMS.length).toBeGreaterThanOrEqual(18);
   });
 
@@ -161,7 +161,15 @@ describe("curriculum & German learner-text conventions", () => {
     expect(joined).toContain("70 °C");
     expect(joined).toContain("60 °C");
     expect(joined).toContain("180 °C");
+    expect(joined).toContain("120 °C");
+    expect(joined).toContain("Autoinjektor");
+    expect(joined).toContain("12. Schwangerschaftswoche");
+    expect(joined).toContain("15 g");
+    expect(joined).toContain("10 bis 60 °C");
+    expect(joined).toContain("5 bis 60 °C");
     expect(joined).toContain("Vergolden statt verkohlen");
+    expect(joined).not.toContain("4 × 3");
+    expect(joined).not.toContain("Wegwurfpflicht");
   });
 
   it("formats German decimals with comma and real minus sign", () => {

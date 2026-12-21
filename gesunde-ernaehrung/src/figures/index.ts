@@ -586,23 +586,23 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "jod-vitd",
         label: "1 · Jod & Vitamin D",
-        subtitle: "Jod 150 µg · Vit. D 20 µg Schätzwert",
+        subtitle: "Jod 150 µg · Vit. D 20 µg (BfR max. 20 µg)",
         detail:
-          "DGE (2025): 150 µg Jod/Tag für Erwachsene (einfachster Hebel: sparsam jodiertes Speisesalz statt unjodiertem Meersalz). 20 µg (800 IE) Vitamin D sind ein Schätzwert bei fehlender Eigenbildung — keine pauschale Hochdosis-Empfehlung.",
+          "DGE (2025): 150 µg Jod/Tag für Erwachsene (Hebel: sparsam jodiertes Speisesalz; Vorsicht vor Algen-NEM laut DGE FAQ Jod). Vitamin D: 20 µg sind ein Schätzwert; Präparate empfiehlt die DGE nur bei nachgewiesener Unterversorgung UND wenn Kost/Sonne nicht reichen (BfR-PI 27/2023: max. 20 µg/Tag, keine 100-µg-Hochdosis).",
       },
       {
-        id: "folat-ss",
-        label: "2 · Folat (400 / 800 µg)",
-        subtitle: "Frühstart vs. Spätstart · Jod-Vorbehalt",
+        id: "folsaeure-ss",
+        label: "2 · Folsäure (400 / 800 µg)",
+        subtitle: "Bis Ende 12. SSW · Jod separat",
         detail:
-          "Netzwerk Gesund ins Leben: Bei Kinderwunsch ≥ 4 Wochen vor Konzeption 400 µg Folsäure/Tag, bei Spätstart (< 4 Wochen) 800 µg/Tag. Zusätzlich 100–150 µg Jod in der Schwangerschaft — bei Schilddrüsenerkrankung zwingend vorher ärztlich abklären!",
+          "Netzwerk Gesund ins Leben (2026): 400 µg Folsäure/Tag (≥ 4 Wochen vor Konzeption) bzw. 800 µg bei Spätstart — jeweils sofort bis Ende 12. SSW ohne Arzt-Aufschub. Jod (100–150 µg/Tag) gilt über die gesamte Schwangerschaft und Stillzeit — bei Schilddrüsenerkrankung zwingend erst nach Arztrücksprache!",
       },
       {
         id: "eisen-bfr",
         label: "3 · Eisen & BfR-Schutz",
-        subtitle: "Vitamin C hilft · Kaffee hemmt · kein blindes NEM",
+        subtitle: "Vitamin C hilft · kein Kaffee zur Mahlzeit",
         detail:
-          "DGE-Eisen: 11 mg (Männer), 16 mg (prämenopausale) / 14 mg (postmenopausale Frauen). Vitamin C (Paprika/Beeren) verbessert pflanzliches Eisen, Kaffee direkt dazu hemmt es. BfR warnt vor blinden Hochdosis-NEM.",
+          "DGE-Eisen: 11 mg (Männer), 16 mg (prämenopausale) / 14 mg (postmenopausale Frauen). Vitamin C (Paprika/Beeren) fördert pflanzliches Eisen; laut DGE FAQ Eisen während sowie kurz vor/nach Mahlzeiten keinen Kaffee oder schwarzen Tee trinken. BfR FAQ Eisen: kein Eisen-NEM ohne Mangel.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["mikronaehrstoffe-alltag"].ariaLabel)}">
@@ -613,21 +613,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Jod 150 µg → Jodsalz</text>
         <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
-        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Vit. D: 20 µg Schätzwert</text>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Vit. D: max. 20 µg (BfR)</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Jod &amp; Vitamin D</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">DGE 2025 · ohne Hype</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">DGE 2025 · BfR-PI 27/2023</text>
       </g>
-      <g ${hotspot("mikronaehrstoffe-alltag", 1, sel, "2. Folsäure 400 vs. 800 Mikrogramm und Jod-Vorbehalt", "tone-b")}>
+      <g ${hotspot("mikronaehrstoffe-alltag", 1, sel, "2. Folsäure 400 vs. 800 Mikrogramm bis Ende 12. SSW und Jod-Vorbehalt", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="269" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="360" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">≥ 4 Wo. vorher: 400 µg</text>
+        <text x="360" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">≥ 4 Wo.: 400 µg Folsäure</text>
         <rect x="269" y="106" width="182" height="24" rx="6" fill="var(--viz-b)" opacity="0.24"/>
-        <text x="360" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Spätstart: 800 µg Folat</text>
+        <text x="360" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Spätstart: 800 µg Folsäure</text>
         <rect x="269" y="136" width="182" height="24" rx="6" class="svg-warn-fill" opacity="0.2"/>
         <text x="360" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Jod + Schilddrüse → Arzt!</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Folsäure &amp; Jod</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Netzwerk Gesund ins Leben</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">12. SSW · Schwang./Stillzeit</text>
       </g>
       <g ${hotspot("mikronaehrstoffe-alltag", 2, sel, "3. Pflanzliches Eisen mit Vitamin C und BfR-Überdosierungsschutz", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -635,7 +635,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="500" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Linsen + Vitamin C (✓)</text>
         <rect x="500" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kaffee direkt / Hochdosis (✕)</text>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kaffee/Tee zur Mahlzeit (✕)</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Eisen &amp; BfR-Schutz</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">11 / 16 / 14 mg · kein blindes NEM</text>
       </g>
@@ -647,28 +647,28 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     title: "DGE Vegan (2024) & Diät-Trends im nüchternen RCT-Check",
     caption: "Wähle eine Station, um B12-Pflicht, DIETFITS/Liu-Studien und heimische Alternativen zu prüfen.",
     ariaLabel:
-      "Dreiteiliges Schaubild zu Kostformen und Diät-Trends: DGE Neubewertung Vegan 2024 mit B12-Pflicht, Langzeit-RCTs zu Low-Carb/Low-Fat und Intervallfasten sowie heimische Basics statt teurer Superfoods.",
+      "Dreiteiliges Schaubild zu Kostformen und Diät-Trends: DGE Neubewertung Vegan 2024 mit B12-Pflicht, Langzeit-RCTs bei Übergewicht und Adipositas sowie heimische Basics statt teurer Superfoods.",
     parts: [
       {
         id: "vegan-dge",
         label: "1 · DGE Vegan (2024)",
-        subtitle: "B12-Pflicht · vulnerable Gruppen differenziert",
+        subtitle: "B12-Präparat nötig · 4,0 µg = Gesamtzufuhr",
         detail:
-          "Gut geplante vegane Kost ist für gesunde Erwachsene laut DGE 2024 möglich — aber nur mit dauerhaftem Vitamin-B12-Präparat (4,0 µg/Tag Schätzwert) und ärztlicher Kontrolle. Für Schwangere, Stillende, Kinder, Jugendliche und Ältere: weder Empfehlung für noch gegen.",
+          "Gut geplante vegane Kost ist für gesunde Erwachsene laut DGE 2024 möglich — aber nur mit dauerhaftem Vitamin-B12-Präparat und ärztlicher Kontrolle (4,0 µg/Tag ist der Gesamtzufuhr-Schätzwert, keine pauschale Tablettendosis). Für vulnerable Gruppen: weder Empfehlung für noch gegen.",
       },
       {
         id: "rct-trends",
         label: "2 · Diät-RCTs",
-        subtitle: "DIETFITS (2018) & Liu (2022)",
+        subtitle: "Übergewicht/Adipositas · DIETFITS & Liu",
         detail:
-          "Weder Low-Carb vs. Low-Fat (Gardner et al., 2018; Sacks et al., 2009) noch 8-Stunden-Intervallfasten gegenüber gleicher Kalorienreduktion (Liu et al., 2022) zeigten einen pauschalen Stoffwechsel-Wundereffekt — Qualität und Durchhaltbarkeit entscheiden.",
+          "Bei Erwachsenen mit Übergewicht/Adipositas zeigten gesundes Low-Fat vs. Low-Carb (Gardner 2018; Sacks 2009) keinen Makro-Vorteil; in Liu et al. (2022) nahmen beide kalorienreduzierten Gruppen ähnlich (~6–8 kg) ab — ohne Zusatzvorteil von 8-h-TRE.",
       },
       {
         id: "heimisch",
         label: "3 · Heimisch statt Hype",
-        subtitle: "Leinsamen, Hafer, Walnüsse & Beeren",
+        subtitle: "Leinsamen (≤ 15 g/Mahlz.), Hafer & Beeren",
         detail:
-          "Statt teurer Import-„Superfoods“ (Chiasamen, Goji, Matcha) bieten Leinsamen, Hafer, Walnüsse, Grünkohl und heimische Beeren hohe Nährstoffdichte zum fairen Alltagspreis.",
+          "Heimische Basics wie Hafer, Walnüsse, Grünkohl, geschrotete Leinsamen (DGE: max. 15 g/Mahlzeit bzw. 20 g/Tag) und heimische Beeren (TK-Beeren laut BfR vor Verzehr vollständig erhitzen) tragen den Alltag ohne teures Superfood-Marketing.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["kostformen-vegan-trends"].ariaLabel)}">
@@ -677,64 +677,64 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
         <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Erw.: möglich + B12-Pflicht</text>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Erw.: möglich + B12-Präparat</text>
         <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
         <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Vulnerable: weder für/gegen</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">DGE Vegan 2024</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">4,0 µg B12 · kein Sauerkraut</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">4,0 µg Zufuhr · kein Sauerkraut</text>
       </g>
-      <g ${hotspot("kostformen-vegan-trends", 1, sel, "2. Langzeit-RCTs zu Low-Carb, Low-Fat und Intervallfasten", "tone-b")}>
+      <g ${hotspot("kostformen-vegan-trends", 1, sel, "2. Langzeit-RCTs bei Übergewicht und Adipositas", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="269" y="78" width="182" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
         <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Low-Fat ≈ Low-Carb (JAMA)</text>
         <rect x="269" y="116" width="182" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
-        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">TRE 16:8 ≈ Alltag (NEJM)</text>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">TRE ≈ Kalorienred. (NEJM)</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Evidenz statt Dogma</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Qualität &amp; Durchhaltbarkeit</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Übergewicht/Adipositas-RCTs</text>
       </g>
       <g ${hotspot("kostformen-vegan-trends", 2, sel, "3. Heimische Basics statt teurer Import-Superfoods", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="500" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Leinsamen statt Chia</text>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Leinsamen ≤ 15 g/Mahlzeit</text>
         <rect x="500" y="106" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">TK-Beeren statt Goji</text>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">TK-Beeren (BfR: erhitzt)</text>
         <rect x="500" y="136" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Hafer, Kohl &amp; Walnüsse</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Heimische Champions</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">Nährstoffdicht &amp; bezahlbar</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Alltagsstark ohne Hype</text>
       </g>
     </svg>`,
   },
 
   "grenzen-essstoerungen-allergien": {
     id: "grenzen-essstoerungen-allergien",
-    title: "Klare Grenzen: Alltagswissen vs. Arzt / Beratung vs. Notruf 112",
-    caption: "Klicke eine Stufe an, um Warnzeichen, SGB-V-Wege und den Notfall sauber zu trennen.",
+    title: "Klare Grenzen: Alltagswissen vs. Arzt / Beratung vs. Anaphylaxie-Notfall",
+    caption: "Klicke eine Stufe an, um Warnzeichen, SGB-V-Wege und die DAAB-Notfallreihenfolge sauber zu trennen.",
     ariaLabel:
-      "Dreiteiliges Triage-Schaubild zu klinischen Grenzen: Prävention nach Paragraf 20 SGB V, ärztliche Diagnostik und Therapie nach Paragraf 43 SGB V sowie BIÖG Essstörungen, und Notruf 112 bei Anaphylaxie.",
+      "Dreiteiliges Triage-Schaubild zu klinischen Grenzen: Prävention nach Paragraf 20 SGB V, ärztliche Diagnostik und Therapie nach Paragraf 43 SGB V sowie BIÖG Essstörungen, und DAAB-Anaphylaxie-Notfallplan mit Autoinjektor zuerst und Notruf 112.",
     parts: [
       {
         id: "praevention",
         label: "1 · Prävention (§ 20)",
         subtitle: "Gesunde Alltags-Kurse & Zertifikate",
         detail:
-          "§ 20 SGB V unterstützt Präventionskurse für grundsätzlich Gesunde. Weil „Ernährungsberater“ ungeschützt ist, prüfe anerkannte Zertifikate: DGE, VDD, VDOE, VFED oder QUETHEB.",
+          "§ 20 SGB V unterstützt Präventionskurse für grundsätzlich Gesunde. Verlässliche Qualität zeigen die von Krankenkassen anerkannten Zertifikate: DGE, VDD, VDOE, VFED oder QUETHEB.",
       },
       {
         id: "therapie-bioeg",
         label: "2 · Arzt, § 43 & BIÖG",
         subtitle: "Keine Eigendiagnose · anonyme Hilfe",
         detail:
-          "Bei Zöliakie-Verdacht kein Gluten vor der ärztlichen Diagnostik streichen! Bei Erkrankungen ist § 43 SGB V die Basis für ambulante Ernährungstherapie (Kann-Leistung). Bei Essstörungs-Warnzeichen hilft essstoerungen.bioeg.de.",
+          "DZG-Regel bei Zöliakie-Verdacht: bis zum Abschluss der ärztlichen Diagnostik unverändert weiter Gluten essen! Bei Erkrankungen ist § 43 SGB V die Basis für ambulante Ernährungstherapie (Kann-Leistung). Bei Essstörungen hilft essstoerungen.bioeg.de.",
       },
       {
         id: "notruf-112",
-        label: "3 · Akut: Notruf 112",
-        subtitle: "Anaphylaxie sofort behandeln",
+        label: "3 · Anaphylaxie (DAAB)",
+        subtitle: "1. Autoinjektor → 2. Lagern → 3. 112",
         detail:
-          "Bei Anzeichen einer schweren allergischen Reaktion (Atemnot, Schwellung in Mund/Rachen/Gesicht, Kreislaufabfall) sofort 112 wählen und vorhandenen Adrenalin-Autoinjektor nach Notfallplan einsetzen.",
+          "Nach dem DAAB-Anaphylaxie-Notfallplan bei Atemnot, Rachenschwellung oder Kreislaufabfall: Vorhandenen Adrenalin-Autoinjektor sofort als Erstes anwenden, richtig lagern, dann Notruf 112 wählen. Ohne Autoinjektor sofort 112!",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["grenzen-essstoerungen-allergien"].ariaLabel)}">
@@ -755,51 +755,52 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="269" y="76" width="182" height="24" rx="6" fill="var(--viz-b)" opacity="0.24"/>
         <text x="360" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">§ 43 SGB V (Kann-Leistung)</text>
         <rect x="269" y="106" width="182" height="24" rx="6" class="svg-warn-fill" opacity="0.2"/>
-        <text x="360" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kein Glutenstopp vor Test!</text>
+        <text x="360" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">DZG: Gluten vor Test weiter!</text>
         <rect x="269" y="136" width="182" height="24" rx="6" fill="var(--viz-b)" opacity="0.2"/>
         <text x="360" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">BIÖG: essstoerungen.bioeg.de</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Arzt &amp; Fachstelle</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Diagnostik &amp; Essstörungen</text>
       </g>
-      <g ${hotspot("grenzen-essstoerungen-allergien", 2, sel, "3. Notruf 112 bei Verdacht auf schwere allergische Reaktion", "tone-c")}>
+      <g ${hotspot("grenzen-essstoerungen-allergien", 2, sel, "3. DAAB Anaphylaxie-Notfallplan: Autoinjektor zuerst, dann lagern und Notruf 112", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="526" y="78" width="130" height="44" rx="10" class="svg-warn-fill" opacity="0.28" stroke="var(--warn)" stroke-width="2"/>
-        <text x="591" y="107" text-anchor="middle" class="svg-label">Notruf 112</text>
-        <text x="591" y="144" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Atemnot · Schwellung · Schock</text>
+        <rect x="500" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.28" stroke="var(--warn)" stroke-width="1.6"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="700">1. Autoinjektor → Lagern</text>
+        <rect x="500" y="114" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="591" y="132" text-anchor="middle" class="svg-sub-tiny" font-weight="700">2. Notruf 112 (ohne Pen: 112!)</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Anaphylaxie-Notfall</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">Sofort handeln · Notfallplan</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">DAAB-Notfallplan</text>
       </g>
     </svg>`,
   },
 
   "basisvorrat-komponenten": {
     id: "basisvorrat-komponenten",
-    title: "12-Teile-Basisvorrat (4 × 3) & zwei Wochenkomponenten",
+    title: "12-Teile-Basisvorrat (4 · 3) & zwei Wochenkomponenten",
     caption: "Entdecke, wie zwölf drehbare Basics und zwei Grundkomponenten den ganzen Werktag tragen.",
     ariaLabel:
       "Dreiteiliges Schaubild zum Basisvorrat: vier Gruppen mit zwölf Grundzutaten, zwei flexible Komponenten statt starrer Tupper-Boxen und sichere BfR-Kühlfrist von zwei bis drei Tagen.",
     parts: [
       {
         id: "vorrat",
-        label: "1 · 4 × 3 Basisvorrat",
+        label: "1 · 4 · 3 Basisvorrat",
         subtitle: "12 immer nutzbare Grundbausteine",
         detail:
-          "Je 3 Bausteine aus Vollkorn/Stärke (Hafer, Vollkornbrot/-pasta, Kartoffeln), Eiweiß (Linsen/Bohnen im Glas, Quark/Joghurt, Eier), Gemüse (TK-Naturgemüse, passierte Tomaten, Zwiebeln/Karotten) und Fette/Würze (Raps-/Olivenöl, Nüsse, Jodsalz).",
+          "Je 3 Bausteine aus Vollkorn/Stärke (Hafer, Vollkornbrot/-pasta, Kartoffeln), Eiweiß (vorgegarte Linsen/Bohnen im Glas, Quark/Joghurt, Eier), Gemüse (TK-Naturgemüse, passierte Tomaten, Zwiebeln/Karotten) und Fette/Würze (Raps-/Olivenöl, Nüsse, Jodsalz).",
       },
       {
         id: "komponenten",
         label: "2 · 2 Komponenten",
         subtitle: "Abwechslung statt 5 gleicher Boxen",
         detail:
-          "Bereite 1–2× pro Woche nur zwei neutrale Grundbausteine vor (z. B. Ofengemüse + Getreide/Hülsenfrüchte) und kombiniere sie unter der Woche mit frischen Toppings zu immer neuen 10-Minuten-Gerichten.",
+          "Bereite 1–2× pro Woche nur zwei neutrale Grundbausteine vor (z. B. Ofengemüse + Getreide/Hülsenfrüchte) und kombiniere sie unter der Woche mit frischen Toppings — unsere praxisnahe Alltagsempfehlung für knappe Abende.",
       },
       {
         id: "kuehlfrist",
         label: "3 · 2–3 Tage sicher",
-        subtitle: "Flach auf < 7 °C kühlen (BfR)",
+        subtitle: "WHO ≤ 2 h RT · BfR flach < 7 °C",
         detail:
-          "Kühle vorgegarte Komponenten rasch in flachen Schalen auf unter +7 °C ab (WHO: max. 2 h Raumtemperatur) und verbrauche sie sicher innerhalb von 2 bis 3 Tagen.",
+          "Gekochte Komponenten laut WHO max. 2 h bei Raumtemperatur stehen lassen, nach BfR in flachen Schalen auf unter +7 °C kühlen und binnen 2 bis 3 Tagen essen. (Monsivais 2014 & Mills 2017 sind Beobachtungsstudien.)",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["basisvorrat-komponenten"].ariaLabel)}">
@@ -816,7 +817,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="132" y="116" width="88" height="34" rx="6" fill="var(--viz-c)" opacity="0.22"/>
         <text x="176" y="137" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Öl/Würze (3)</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">12-Teile-Vorrat</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">4 × 3 drehbare Basics</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">4 · 3 drehbare Basics</text>
       </g>
       <g ${hotspot("basisvorrat-komponenten", 1, sel, "2. Zwei modulare Wochenkomponenten für abwechslungsreiche Gerichte", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -834,11 +835,11 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="500" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Flach kühlen: &lt; 7 °C</text>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">≤ 2 h RT · flach &lt; 7 °C</text>
         <rect x="500" y="116" width="182" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Verbrauch: 2–3 Tage (BfR)</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Sicher &amp; ehrlich</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">Beobachtung: Mills 2017</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Beobachtung: Mills / Monsivais</text>
       </g>
     </svg>`,
   },
@@ -848,26 +849,26 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     title: "Zwei Geschwindigkeiten am Feierabend schlagen den Lieferdienst",
     caption: "Klicke einen Modus an, um Zeitbedarf, Bausteine und Sicherheit zu vergleichen.",
     ariaLabel:
-      "Dreiteiliges Schaubild zur Feierabendküche: 5 bis 10 Minuten Low-Energy-Abendessen ohne Herd, 15 bis 25 Minuten Parallel-Pfanne aus dem Basisvorrat und direkter Vergleich gegen den 35-Minuten-Lieferdienst.",
+      "Dreiteiliges Schaubild zur Feierabendküche: 5 bis 10 Minuten Low-Energy-Abendessen ohne Herd, 15 bis 20 Minuten Parallel-Pfanne aus dem Basisvorrat und direkter Vergleich gegen den 35-Minuten-Lieferdienst.",
     parts: [
       {
         id: "low-energy",
         label: "1 · 5–10 Min. Low-Energy",
         subtitle: "Ohne Herd · Akku leer",
         detail:
-          "Echtes Roggen-Vollkornbrot (≥ 90 % Vollkorn) + Kräuterquark/Hummus/Ei + Rohkost-Teller + Nüsse: alle 3 Bausteine in ~6 Minuten, hygienisch direkt aus dem Kühlschrank.",
+          "Echtes Roggen-Vollkornbrot (≥ 90 % Vollkorn) + Kräuterquark/Hummus/Ei oder abgespülte vorgegarte Linsen aus dem Glas (BZfE) + Rohkost-Teller + Nüsse: alle 3 Bausteine in ~6–9 Minuten.",
       },
       {
         id: "normal-warm",
-        label: "2 · 15–25 Min. Warm",
+        label: "2 · 15–20 Min. Warm",
         subtitle: "Parallel-Pfanne · ≥ 70 °C",
         detail:
-          "Vollkornpasta oder vorgekochte Kartoffeln garen parallel zu TK-Naturgemüse, Linsen im Glas und passierten Tomaten — alles mindestens 2 Minuten auf ≥ 70 °C durcherhitzt.",
+          "Vollkornpasta oder vorgekochte Kartoffeln garen parallel zu TK-Naturgemüse, Linsen im Glas und passierten Tomaten — alles (insbesondere TK-Gemüse) mindestens 2 Minuten auf ≥ 70 °C durcherhitzt.",
       },
       {
         id: "vs-lieferdienst",
         label: "3 · Schlägt Lieferdienst",
-        subtitle: "Schneller, günstiger & sättigender",
+        subtitle: "6–20 Min. · günstiger & sättigender",
         detail:
           "Während eine Lieferbestellung oft 30–45 Minuten dauert und deutlich mehr kostet, steht dein kompletter Drei-Bausteine-Teller in 6 bis 20 Minuten auf dem Tisch.",
       },
@@ -877,23 +878,23 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("feierabend-low-energy", 0, sel, "1. Fünf bis zehn Minuten Low-Energy-Abendessen ohne Herd", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <text x="46" y="92" class="svg-sub-tiny">Dauer: ~6 Min. (ohne Herd)</text>
+        <text x="46" y="92" class="svg-sub-tiny">Dauer: ~6–9 Min. (kalt)</text>
         <rect x="46" y="98" width="166" height="13" rx="6" class="svg-track"/>
-        <rect x="46" y="98" width="38" height="13" rx="6" class="svg-ok-fill"/>
+        <rect x="46" y="98" width="42" height="13" rx="6" class="svg-ok-fill"/>
         <rect x="38" y="122" width="182" height="26" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="129" y="139" text-anchor="middle" class="svg-sub-tiny" font-weight="600">VK-Brot · Quark · Rohkost</text>
+        <text x="129" y="139" text-anchor="middle" class="svg-sub-tiny" font-weight="600">VK-Brot · Quark/Linsen · Rohkost</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">5–10 Min. Low-Energy</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Akku leer → direkt sicher</text>
       </g>
-      <g ${hotspot("feierabend-low-energy", 1, sel, "2. Fünfzehn bis fünfundzwanzig Minuten Parallel-Pfanne", "tone-b")}>
+      <g ${hotspot("feierabend-low-energy", 1, sel, "2. Fünfzehn bis zwanzig Minuten Parallel-Pfanne", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <text x="277" y="92" class="svg-sub-tiny">Dauer: ~16 Min. (parallel)</text>
+        <text x="277" y="92" class="svg-sub-tiny">Dauer: ~15–20 Min. (warm)</text>
         <rect x="277" y="98" width="166" height="13" rx="6" class="svg-track"/>
-        <rect x="277" y="98" width="96" height="13" rx="6" fill="var(--viz-b)"/>
+        <rect x="277" y="98" width="95" height="13" rx="6" fill="var(--viz-b)"/>
         <rect x="269" y="122" width="182" height="26" rx="6" fill="var(--viz-b)" opacity="0.22"/>
         <text x="360" y="139" text-anchor="middle" class="svg-sub-tiny" font-weight="600">VK-Pasta · TK-Gemüse · Linsen</text>
-        <text x="360" y="182" text-anchor="middle" class="svg-label">15–25 Min. Warm</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">15–20 Min. Warm</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">≥ 70 °C (2 Min.) · 1 Pfanne</text>
       </g>
       <g ${hotspot("feierabend-low-energy", 2, sel, "3. Zeitvergleich gegen Lieferdienst", "tone-c")}>
@@ -902,11 +903,11 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="508" y="88" class="svg-sub-tiny">Lieferdienst: ~35 Min.</text>
         <rect x="508" y="94" width="166" height="13" rx="6" class="svg-track"/>
         <rect x="508" y="94" width="166" height="13" rx="6" class="svg-warn-fill" opacity="0.75"/>
-        <text x="508" y="126" class="svg-sub-tiny">Eigene Modi: 6–18 Min.</text>
+        <text x="508" y="126" class="svg-sub-tiny">Eigene Modi: 6–20 Min.</text>
         <rect x="508" y="132" width="166" height="13" rx="6" class="svg-track"/>
-        <rect x="508" y="132" width="76" height="13" rx="6" class="svg-ok-fill"/>
+        <rect x="508" y="132" width="85" height="13" rx="6" class="svg-ok-fill"/>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Schlägt Lieferdienst</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">3/3 Bausteine · halbe Zeit</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">3/3 Bausteine · deutlich schneller</text>
       </g>
     </svg>`,
   },
@@ -916,28 +917,28 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     title: "Temperatur-Schutzschild nach BfR & WHO (Five Keys)",
     caption: "Wähle eine Zone aus, um die exakten Grad- und Zeitgrenzen sicher einzuprägen.",
     ariaLabel:
-      "Dreiteiliges Schaubild zur Küchensicherheit: Durchgaren und Aufwärmen ab 70 Grad für 2 Minuten sowie Heißhalten ab 60 Grad, Gefahrenzone zwischen 7 und 60 Grad mit WHO-2-Stunden-Grenze, sowie flaches Kühlen unter 7 Grad und MHD vs. Verbrauchsdatum.",
+      "Dreiteiliges Schaubild zur Küchensicherheit: Durchgaren und Aufwärmen ab 70 Grad für 2 Minuten sowie Heißhalten ab 60 Grad, Gefahrenzone 10 bis 60 Grad BfR bzw. 5 bis 60 Grad WHO mit 2-Stunden-Grenze, sowie flaches Kühlen unter 7 Grad und MHD vs. Verbrauchsdatum.",
     parts: [
       {
         id: "heiss-70-60",
         label: "1 · ≥ 70 °C / ≥ 60 °C",
         subtitle: "Durchgaren (2 Min.) & Heißhalten",
         detail:
-          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen. Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
+          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste sowie TK-Gemüse & TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen. Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
       },
       {
         id: "gefahrenzone",
         label: "2 · Gefahrenzone",
-        subtitle: "7–60 °C · WHO max. 2 Stunden",
+        subtitle: "10–60 °C (BfR) · 5–60 °C (WHO)",
         detail:
-          "Unter 60 °C bis über 7 °C vermehren sich Keime (auch Sporenbildner in Reis/Pasta) rasch. WHO Five Keys: Gekochtes höchstens 2 Stunden bei Raumtemperatur stehen lassen — niemals über Nacht auf dem Herd!",
+          "In der Gefahrenzone vermehren sich Bakterien rasch und Sporenbildner (z. B. Bacillus cereus in Reis/Pasta) können hitzestabile Toxine bilden. WHO Five Keys: Gekochtes höchstens 2 Stunden bei Raumtemperatur stehen lassen — nie über Nacht auf dem Herd!",
       },
       {
         id: "kalt-mhd",
         label: "3 · < 7 °C & Daten",
         subtitle: "Flach kühlen · 2–3 Tage · Verbrauchsdatum",
         detail:
-          "BfR: Reste in flachen Schalen rasch auf < 7 °C kühlen (Kühlschrank besser < 5 °C) und binnen 2–3 Tagen essen. BZfE: MHD = Qualitätsdatum (Sinnesprüfung), Verbrauchsdatum = harte Sicherheitsgrenze!",
+          "BfR: Reste in flachen Schalen binnen weniger Stunden auf < 7 °C kühlen (Kühlschrank besser < 5 °C) und binnen 2–3 Tagen essen. BZfE: MHD = Qualitätsdatum (Sinnesprüfung), Verbrauchsdatum = abgelaufene Ware gehört in den Müll!",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["gar-kuehl-sicherheit"].ariaLabel)}">
@@ -952,11 +953,11 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="129" y="182" text-anchor="middle" class="svg-label">Hitze-Schutz</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">BfR-Gar- &amp; Aufwärmregel</text>
       </g>
-      <g ${hotspot("gar-kuehl-sicherheit", 1, sel, "2. Gefahrenzone zwischen 7 und 60 Grad mit WHO-2-Stunden-Grenze", "tone-b")}>
+      <g ${hotspot("gar-kuehl-sicherheit", 1, sel, "2. Gefahrenzone 10 bis 60 Grad BfR beziehungsweise 5 bis 60 Grad WHO", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="269" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.26"/>
-        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="700">7 °C bis 60 °C = Risiko!</text>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="700">10–60 °C (BfR) · 5–60 (WHO)</text>
         <rect x="269" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
         <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">WHO: max. 2 h Raumtemp.</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Gefahrenzone meiden</text>
@@ -982,21 +983,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     title: "Vitaminschonend dünsten, „Vergolden statt verkohlen“ & Reste-Küche",
     caption: "Klicke einen Baustein an, um Garverlust, Acrylamid-Grenze und sichere Resteverwertung zu verbinden.",
     ariaLabel:
-      "Dreiteiliges Schaubild zu Gartechnik und Acrylamid: kurzes Dünsten statt Auskochen, BfR-Regel Vergolden statt verkohlen unter 180 Grad und sichere Resteverwertung binnen 2 bis 3 Tagen.",
+      "Dreiteiliges Schaubild zu Gartechnik und Acrylamid: kurzes Dünsten statt Auskochen und vollständiges Durcherhitzen von TK-Gemüse, BfR-Regel Vergolden statt verkohlen ab 120 Grad mit Sprung ab 170 bis 180 Grad und sichere Resteverwertung binnen 2 bis 3 Tagen.",
     parts: [
       {
         id: "duensten",
         label: "1 · Dünsten & TK",
-        subtitle: "Wenig Wasser · kurz garen",
+        subtitle: "Wenig Wasser · TK vollständig ≥ 70 °C",
         detail:
-          "Vitamin C und Folat sind wasserlöslich und hitzeempfindlich. Kurzes Dünsten mit Deckel, Dämpfen, Eintöpfe und direkt gegartes TK-Naturgemüse bewahren deutlich mehr Vitamine als langes Kochen in viel Wasser.",
+          "Folat (DGE FAQ Folat) und Vitamin C sind wasserlöslich und hitzeempfindlich. Kurzes Dünsten mit Deckel oder Dämpfen erhält deutlich mehr als Auskochen — und TK-Naturgemüse wird laut BfR vollständig auf ≥ 70 °C (2 Min.) durcherhitzt.",
       },
       {
         id: "acrylamid",
         label: "2 · ≤ 180 °C (BfR)",
-        subtitle: "„Vergolden statt verkohlen“",
+        subtitle: "Ab ~120 °C · Sprung ab 170–180 °C",
         detail:
-          "Ab 170–180 °C steigt die Acrylamidbildung bei stärkereichen Speisen (Kartoffeln, Toast, Gebäck) sprunghaft an (BfR 2024). Möglichst ≤ 180 °C, nur goldgelb bräunen und verkohlte Stellen entfernen.",
+          "Acrylamid bildet sich beim trockenen Erhitzen stärkereicher Speisen ab ca. 120 °C und steigt ab 170–180 °C sprunghaft an (BfR 2024). Möglichst ≤ 180 °C, nur goldgelb bräunen und verkohlte Stellen entfernen.",
       },
       {
         id: "reste",
@@ -1008,15 +1009,15 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["naehrstoffschonung-acrylamid"].ariaLabel)}">
       <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
-      <g ${hotspot("naehrstoffschonung-acrylamid", 0, sel, "1. Kurzes Dünsten und Tiefkühl-Naturgemüse für Vitamine", "tone-a")}>
+      <g ${hotspot("naehrstoffschonung-acrylamid", 0, sel, "1. Kurzes Dünsten und vollständig durcherhitztes Tiefkühl-Naturgemüse", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
         <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Dünsten / Dämpfen / TK</text>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Dünsten · TK ≥ 70 °C</text>
         <rect x="38" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
         <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ 25 Min. in viel Wasser</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Vitaminschutz</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">Vitamin C &amp; Folat erhalten</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Folat &amp; Vitamin C erhalten</text>
       </g>
       <g ${hotspot("naehrstoffschonung-acrylamid", 1, sel, "2. BfR Acrylamid-Regel Vergolden statt verkohlen unter 180 Grad", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -1024,7 +1025,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="277" y="88" class="svg-sub-tiny">Goldgelb (≤ 180 °C)</text>
         <rect x="277" y="94" width="166" height="13" rx="6" class="svg-track"/>
         <rect x="277" y="94" width="96" height="13" rx="6" class="svg-ok-fill"/>
-        <text x="277" y="126" class="svg-sub-tiny">Tiefbraun (&gt; 180 °C: Sprung!)</text>
+        <text x="277" y="126" class="svg-sub-tiny">&gt; 180 °C (ab ~120 °C Start)</text>
         <rect x="277" y="132" width="166" height="13" rx="6" class="svg-track"/>
         <rect x="277" y="132" width="166" height="13" rx="6" class="svg-warn-fill"/>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Acrylamid senken</text>

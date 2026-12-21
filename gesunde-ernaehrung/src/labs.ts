@@ -435,15 +435,15 @@ export function renderKitchenSvg(input: KitchenLabInput): string {
     ${balW > 0 ? `<rect x="${barX}" y="102" width="${balW}" height="15" rx="7" class="${ev.balanceCount === 3 ? "svg-ok-fill" : "svg-viz-active"}"/>` : ""}
 
     <rect x="${barX}" y="142" width="186" height="34" rx="8" class="${ev.thermalSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
-    <text x="${barX + 93}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.thermalSafe ? (ev.requiresHeating ? "✓ ≥ 70 °C (2 Min.)" : "✓ Kalt sicher") : "✕ Gefahrenzone (&lt; 70 °C)"}</text>
+    <text x="${barX + 93}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.thermalSafe ? (ev.isWarmMeal ? "✓ ≥ 70 °C (2 Min.)" : "✓ Kalt sicher") : ev.thermalConflict ? "✕ Garschritt prüfen" : "✕ Gefahrenzone (&lt; 70 °C)"}</text>
 
     <rect x="${barX + 198}" y="142" width="186" height="34" rx="8" class="${ev.coolingSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
-    <text x="${barX + 291}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.coolingSafe ? "✓ Rasch &lt; 7 °C (≤ 2 h)" : "✕ Herd über Nacht!"}</text>
+    <text x="${barX + 291}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.coolingSafe ? "✓ ≤ 2 h RT · flach &lt; 7 °C" : "✕ Herd über Nacht!"}</text>
 
     <rect x="${barX + 396}" y="142" width="184" height="34" rx="8" class="${ev.fitsTimeBudget && ev.balanceCount === 3 ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
     <text x="${barX + 488}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.fitsTimeBudget && ev.balanceCount === 3 ? "✓ Schlägt Lieferdienst" : "○ Zeit/Bausteine prüfen"}</text>
 
-    <text x="${barX}" y="200" class="svg-sub-tiny">BfR/WHO: ≥ 70 °C (2 Min.) · Heißhalten ≥ 60 °C · Kühlen &lt; 7 °C (max. 2 h Raumtemp.) · Reste 2–3 Tage</text>
+    <text x="${barX}" y="200" class="svg-sub-tiny">BfR: ≥ 70 °C (2 Min.) · Heißhalten ≥ 60 °C · flach &lt; 7 °C (2–3 Tage) · WHO: max. 2 h Raumtemperatur</text>
   </svg>`;
 }
 
@@ -549,21 +549,22 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     const m = states.micronutrients;
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 2 · FIKTIVER MIKRONÄHRSTOFF- &amp; KOSTFORM-PRÜFSTAND</span></div>
-      <h2 id="lab-heading">6 fiktive Haushaltsprofile (Alex &amp; Sam) — Alltagskost, Supplement oder Arzt?</h2>
-      <p>Prüfe sechs realistische, rein fiktive Profile ohne Eigendiagnose: Wo genügt der Alltagsteller (Jodsalz, Vitamin C + Eisen), wo empfehlen DGE bzw. Netzwerk Gesund ins Leben gezielte Supplemente (B12, Folsäure 400 vs. 800 µg), und wo ist ärztliche Rücksprache nötig (Schilddrüse, Vitamin D)?</p>
+      <h2 id="lab-heading">7 fiktive Haushaltsprofile (Alex &amp; Sam) — Alltagskost, Supplement oder Arzt?</h2>
+      <p>Prüfe sieben realistische, rein fiktive Profile ohne Eigendiagnose: Wo genügt der Alltagsteller (Jodsalz, Vitamin C + Eisen), wo empfehlen DGE bzw. Netzwerk Gesund ins Leben sofort gezielte Supplemente (B12, Folsäure 400 vs. 800 µg bis Ende 12. SSW), und wo ist vorher ärztliche Rücksprache nötig (Jod bei Schilddrüsenerkrankung, Vitamin D)?</p>
       <div class="lab-controls">
-        <label for="mn-profile" class="lab-span-full">Fiktives Haushaltsprofil (6 Fälle)
+        <label for="mn-profile" class="lab-span-full">Fiktives Haushaltsprofil (7 Fälle)
           <select id="mn-profile">${MICRONUTRIENT_PROFILES.map((p) => `<option value="${p.id}" ${p.id === m.profileId ? "selected" : ""}>${esc(p.title)}</option>`).join("")}</select>
         </label>
         <label for="mn-action" class="lab-span-full">1. Welche konkrete Maßnahme passt fachlich?
           <select id="mn-action">
             <option value="none" ${m.action === "none" ? "selected" : ""}>Maßnahme wählen</option>
-            <option value="b12-daily" ${m.action === "b12-daily" ? "selected" : ""}>Dauerhaftes Vitamin-B12-Präparat einnehmen + regelmäßige ärztliche Kontrolle (DGE 2024)</option>
-            <option value="folate-400" ${m.action === "folate-400" ? "selected" : ""}>400 µg Folsäure/Tag (zusätzlich zur Kost, ab ≥ 4 Wochen vor Konzeption bis Ende 1. Trimester)</option>
-            <option value="folate-800-iodine" ${m.action === "folate-800-iodine" ? "selected" : ""}>800 µg Folsäure/Tag (Spätstart) + 100–150 µg Jod nach ärztlicher Rücksprache bei Schilddrüsenerkrankung</option>
-            <option value="iodized-salt-food" ${m.action === "iodized-salt-food" ? "selected" : ""}>Auf sparsam dosiertes jodiertes Speisesalz umsteigen + Milchprodukte/Seefisch nutzen (DGE 150 µg/Tag)</option>
-            <option value="vitd-evidence-check" ${m.action === "vitd-evidence-check" ? "selected" : ""}>20 µg als Schätzwert bei fehlender Eigenbildung einordnen — bei Verdacht ärztlich abklären statt blinder Hochdosis</option>
-            <option value="vitc-separate-coffee" ${m.action === "vitc-separate-coffee" ? "selected" : ""}>Pflanzliches Eisen mit Vitamin C (Paprika/Beeren) kombinieren und Kaffee zeitlich versetzt trinken</option>
+            <option value="b12-daily" ${m.action === "b12-daily" ? "selected" : ""}>Dauerhaftes Vitamin-B12-Präparat einnehmen + regelmäßige ärztliche Kontrolle</option>
+            <option value="folate-400" ${m.action === "folate-400" ? "selected" : ""}>400 µg Folsäure/Tag zusätzlich zur Kost bis Ende der 12. SSW</option>
+            <option value="folate-800" ${m.action === "folate-800" ? "selected" : ""}>800 µg Folsäure/Tag sofort beginnen bis Ende der 12. SSW (ohne Arzt-Aufschub)</option>
+            <option value="iodine-thyroid-check" ${m.action === "iodine-thyroid-check" ? "selected" : ""}>100–150 µg Jod/Tag (gesamte Schwangerschaft &amp; Stillzeit) erst nach ärztlicher Rücksprache</option>
+            <option value="iodized-salt-food" ${m.action === "iodized-salt-food" ? "selected" : ""}>Auf sparsam dosiertes jodiertes Speisesalz umsteigen + Milchprodukte/Seefisch nutzen</option>
+            <option value="vitd-evidence-check" ${m.action === "vitd-evidence-check" ? "selected" : ""}>Sonne/Kost prüfen; Präparat (BfR: max. 20 µg/Tag) nur bei nachgewiesener, sonst nicht behebbarer Unterversorgung</option>
+            <option value="vitc-separate-coffee" ${m.action === "vitc-separate-coffee" ? "selected" : ""}>Pflanzliches Eisen mit Vitamin C kombinieren und Kaffee/Tee nicht zur Mahlzeit trinken</option>
             <option value="blind-megadose" ${m.action === "blind-megadose" ? "selected" : ""}>Vorsorglich hochdosierte Kombipillen / 100 µg Vitamin D / Algen-Jod auf Verdacht einnehmen</option>
           </select>
         </label>
@@ -621,7 +622,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           <select id="kt-prot">
             <option value="none" ${k.proteinComponent === "none" ? "selected" : ""}>Kein Eiweiß-Baustein</option>
             <option value="quark-hummus" ${k.proteinComponent === "quark-hummus" ? "selected" : ""}>Kräuterquark / Hummus / hartgekochtes Ei (~2 Min.)</option>
-            <option value="jar-lentils" ${k.proteinComponent === "jar-lentils" ? "selected" : ""}>Gekochte Linsen oder Kichererbsen aus dem Glas (~6 Min.)</option>
+            <option value="jar-lentils" ${k.proteinComponent === "jar-lentils" ? "selected" : ""}>Vorgegarte Linsen / Kichererbsen aus dem Glas (kalt oder warm · ~6 Min.)</option>
             <option value="fresh-poultry" ${k.proteinComponent === "fresh-poultry" ? "selected" : ""}>Frisches Geflügel anbraten &amp; durchgaren (~18 Min.)</option>
           </select>
         </label>
@@ -629,13 +630,13 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           <select id="kt-thermal">
             <option value="lukewarm-50" ${k.thermalStep === "lukewarm-50" ? "selected" : ""}>Nur kurz lauwarm (~50 °C) erwärmen</option>
             <option value="reheat-70-2min" ${k.thermalStep === "reheat-70-2min" ? "selected" : ""}>Durchgaren / Aufwärmen: ≥ 70 °C für ≥ 2 Min. an allen Stellen</option>
-            <option value="cold-assembly" ${k.thermalStep === "cold-assembly" ? "selected" : ""}>Kalte Zusammenstellung (direkt aus dem Kühlschrank)</option>
+            <option value="cold-assembly" ${k.thermalStep === "cold-assembly" ? "selected" : ""}>Kalte Zusammenstellung (direkt aus dem Kühlschrank / Glas)</option>
           </select>
         </label>
         <label for="kt-cool" class="lab-span-full">Umgang mit Resten (BfR &amp; WHO Five Keys)
           <select id="kt-cool">
             <option value="counter-overnight" ${k.leftoversPlan === "counter-overnight" ? "selected" : ""}>Topf über Nacht auf dem Herd stehen lassen und morgen einräumen</option>
-            <option value="cool-fast-shallow" ${k.leftoversPlan === "cool-fast-shallow" ? "selected" : ""}>In flachen Schalen rasch auf &lt; 7 °C kühlen (WHO: max. 2 h Raumtemp.), in 2–3 Tagen essen</option>
+            <option value="cool-fast-shallow" ${k.leftoversPlan === "cool-fast-shallow" ? "selected" : ""}>WHO: max. 2 h Raumtemp. · BfR: flach rasch auf &lt; 7 °C kühlen &amp; in 2–3 Tagen essen</option>
           </select>
         </label>
       </div>
@@ -758,10 +759,13 @@ export function renderLabOutput(kind: LabKind, states: AllLabStates): string {
   if (kind === "micronutrients") {
     const m = states.micronutrients;
     const ev = evaluateMicronutrients(m);
+    const metaText = ev.allOk
+      ? `${ev.profile.nutrientFocus} · ${ev.profile.referenceAnchor}`
+      : ev.profile.topicTag;
     return `<div class="pair-cards" style="grid-template-columns: 1fr;">
         <div class="pair-card">
           <div class="pair-card-head">
-            <div><strong>${esc(ev.profile.title)}</strong><div class="pair-meta">${esc(ev.profile.nutrientFocus)} · ${esc(ev.profile.referenceAnchor)}</div></div>
+            <div><strong>${esc(ev.profile.title)}</strong><div class="pair-meta">${esc(metaText)}</div></div>
           </div>
           <p class="pair-ingredients">${esc(ev.profile.context)}</p>
         </div>
@@ -778,8 +782,8 @@ export function renderLabOutput(kind: LabKind, states: AllLabStates): string {
       <div class="lab-metrics">
         <div><span>Dauer</span><strong>~${ev.estimatedMinutes} Min.</strong><small>Budget ≤ ${k.timeBudgetMin} Min.</small></div>
         <div><span>Bausteine</span><strong>${ev.balanceCount} / 3</strong><small>Gemüse · VK · Eiweiß</small></div>
-        <div><span>Thermik (BfR)</span><strong>${ev.thermalSafe ? "Sicher" : "Unsicher"}</strong><small>${ev.requiresHeating ? "≥ 70 °C / 2 Min." : "Kalt-Küche"}</small></div>
-        <div><span>Reste-Kühlung</span><strong>${ev.coolingSafe ? "&lt; 7 °C" : "Risiko"}</strong><small>WHO max. 2 h</small></div>
+        <div><span>Thermik (BfR)</span><strong>${ev.thermalSafe ? "Sicher" : "Unsicher"}</strong><small>${ev.isWarmMeal ? "≥ 70 °C / 2 Min." : ev.thermalSafe ? "Kalt-Küche" : ev.thermalConflict ? "Garschritt prüfen" : "Gefahrenzone"}</small></div>
+        <div><span>Reste-Kühlung</span><strong>${ev.coolingSafe ? "&lt; 7 °C" : "Risiko"}</strong><small>WHO ≤ 2 h RT · BfR flach</small></div>
       </div>
       <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.summary)}</p>
       ${renderGoals(evaluateKitchenGoals(k))}`;

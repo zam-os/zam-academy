@@ -16,7 +16,7 @@ export const STAGES: readonly Stage[] = [
     topicCode: "etappe-2",
     title: "Kritische Mikronährstoffe, Kostformen & Grenzen",
     shortTitle: "Mikronährstoffe & Grenzen",
-    subtitle: "Jod (150 µg), Vitamin D (20 µg), Folat (400/800 µg), Eisen, DGE Vegan 2024, Diät-Check & §§ 20, 43 SGB V",
+    subtitle: "Jod (150 µg), Vitamin D (20 µg), Folsäure (400/800 µg), Eisen, DGE Vegan 2024, Diät-Check & §§ 20, 43 SGB V",
     icon: "shield",
   },
   {
@@ -263,6 +263,41 @@ export const SOURCES: readonly SourceRef[] = [
     label: "BZfE: Haltbarkeit von Lebensmitteln (MHD, Verbrauchsdatum & Reste-Sicherheit)",
     url: "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
   },
+  {
+    id: "bfr-vitd-2023",
+    label: "BfR (Presseinformation 27/2023): Hochdosierte Vitamin-D-NEM (≥ 100 µg/Tag riskant; max. 20 µg/Tag bei Ergänzung)",
+    url: "https://www.bfr.bund.de/presseinformation/hochdosierte-nahrungsergaenzungsmittel-mit-vitamin-d-koennen-langfristig-die-gesundheit-beeintraechtigen-1/",
+  },
+  {
+    id: "bfr-eisen-nem",
+    label: "BfR: Fragen und Antworten zu Eisen in Lebensmitteln (Risiko dauerhaft hoher Zufuhr / unkontrollierter Eisen-NEM)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-eisen-in-lebensmitteln/",
+  },
+  {
+    id: "dge-eisen-faq",
+    label: "DGE: FAQ Eisen (Vitamin C fördert; Kaffee/schwarzer Tee während sowie kurz vor/nach Mahlzeiten meiden)",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/eisen/",
+  },
+  {
+    id: "dge-intervallfasten",
+    label: "DGE: Intervallfasten (Einordnung, fehlende Lebensmittelauswahl & offene Risiken)",
+    url: "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+  },
+  {
+    id: "daab-anaphylaxie",
+    label: "DAAB: Anaphylaxie-Notfallplan (1. Adrenalin-Autoinjektor sofort, 2. Lagerung, 3. Notruf 112; PDF)",
+    url: "https://www.daab.de/fileadmin/images/Anaphylaxie/paedadogisches_Material/Anaphylaxie-Notfallplan.pdf",
+  },
+  {
+    id: "dzg-zoeliakie",
+    label: "Deutsche Zöliakie-Gesellschaft (DZG): Wie wird die Diagnose gestellt? (unverändert Gluten essen bis Diagnoseabschluss)",
+    url: "https://www.dzg-online.de/wie-wird-die-diagnose-gestellt",
+  },
+  {
+    id: "bzfe-huelsenfruechte",
+    label: "BZfE: How-to Hülsenfrüchte (vorgegarte Hülsenfrüchte aus Glas/Dose direkt verzehrbar)",
+    url: "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
+  },
 ];
 
 export const TERMS: readonly [string, string][] = [
@@ -316,11 +351,11 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Folsäure (400 vs. 800 µg)",
-    "Zusätzlich zu einer folatreichen Kost empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption bis Ende 1. Trimester 400 µg Folsäure/Tag — bei späterem Beginn (unter 4 Wochen vor Konzeption) 800 µg/Tag.",
+    "Zusätzlich zu einer folatreichen Kost (300 µg Folat-Äquivalente/Tag) empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption 400 µg Folsäure/Tag — bei späterem Beginn (< 4 Wochen vor Konzeption) sofort 800 µg/Tag, jeweils bis zum Ende der 12. Schwangerschaftswoche (Jod: 100–150 µg/Tag während der gesamten Schwangerschaft und Stillzeit, bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
   ],
   [
     "Vitamin-D-Schätzwert (20 µg / 800 IE)",
-    "Der DGE-Wert von 20 µg (800 IE) Vitamin D pro Tag gilt als Schätzwert für eine angemessene Zufuhr bei fehlender körpereigener Bildung — keine pauschale Empfehlung für blinde Hochdosis-Präparate (BfR).",
+    "Der DGE-Wert von 20 µg (800 IE) Vitamin D pro Tag ist ein Schätzwert bei fehlender Eigenbildung. Ein Präparat empfiehlt die DGE nur bei nachgewiesener unzureichender Versorgung UND wenn weder Ernährung noch Sonnenbestrahlung ausreichen; das BfR (PI 27/2023) warnt vor hochdosierten Präparaten (≥ 100 µg/Tag) und nennt bei Ergänzung höchstens 20 µg/Tag.",
   ],
   [
     "Prävention (§ 20 SGB V) vs. Therapie (§ 43 SGB V)",
@@ -328,14 +363,14 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Durchgaren & Heißhalten (BfR)",
-    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
+    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste sowie TK-Gemüse und TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
   ],
   [
     "Rasch-Kühlen (BfR) & 2-Stunden-Regel (WHO)",
-    "Gekochte Speisen laut WHO höchstens 2 Stunden bei Raumtemperatur stehen lassen und laut BfR in flachen Schalen rasch auf unter +7 °C abkühlen (Kühlschrank max. +7 °C, besser < +5 °C; Reste binnen 2 bis 3 Tagen verbrauchen).",
+    "Gekochte Speisen laut WHO höchstens 2 Stunden bei Raumtemperatur stehen lassen (WHO-Gefahrenzone 5–60 °C) und laut BfR (Gefahrenzone 10–60 °C) in flachen Schalen binnen weniger Stunden auf unter +7 °C abkühlen (Kühlschrank max. +7 °C, besser < +5 °C; Reste binnen 2 bis 3 Tagen verbrauchen).",
   ],
   [
     "Acrylamid („Vergolden statt verkohlen“)",
-    "Prozesskontaminant beim starken trockenen Erhitzen stärkereicher Lebensmittel (Kartoffeln, Toast, Gebäck). Laut BfR steigt die Bildung ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und stark gebräunte Stellen entfernen.",
+    "Prozesskontaminant beim trockenen Erhitzen stärkereicher Lebensmittel (Kartoffeln, Toast, Gebäck). Laut BfR beginnt die Bildung ab ca. 120 °C und steigt ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und stark gebräunte Stellen entfernen.",
   ],
 ];

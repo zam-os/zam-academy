@@ -236,6 +236,41 @@
       "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
       "checked": "2026-12-21",
       "label": "BZfE · Haltbarkeit von Lebensmitteln"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/presseinformation/hochdosierte-nahrungsergaenzungsmittel-mit-vitamin-d-koennen-langfristig-die-gesundheit-beeintraechtigen-1/",
+      "checked": "2026-12-21",
+      "label": "BfR (PI 27/2023) · Hochdosierte Vitamin-D-NEM"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-eisen-in-lebensmitteln/",
+      "checked": "2026-12-21",
+      "label": "BfR · Fragen und Antworten zu Eisen in Lebensmitteln"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/eisen/",
+      "checked": "2026-12-21",
+      "label": "DGE · FAQ Eisen"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+      "checked": "2026-12-21",
+      "label": "DGE · Intervallfasten"
+    },
+    {
+      "uri": "https://www.daab.de/fileadmin/images/Anaphylaxie/paedadogisches_Material/Anaphylaxie-Notfallplan.pdf",
+      "checked": "2026-12-21",
+      "label": "DAAB · Anaphylaxie-Notfallplan (PDF)"
+    },
+    {
+      "uri": "https://www.dzg-online.de/wie-wird-die-diagnose-gestellt",
+      "checked": "2026-12-21",
+      "label": "DZG · Zöliakie-Diagnostik (weiter Gluten essen)"
+    },
+    {
+      "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
+      "checked": "2026-12-21",
+      "label": "BZfE · How-to Hülsenfrüchte"
     }
   ],
   "atoms": [
@@ -1311,7 +1346,7 @@
           "concept": "Der DGE-Referenzwert liegt bei 150 µg Jod pro Tag; im Alltag hilft sparsam dosiertes jodiertes Speisesalz plus Milchprodukte oder Seefisch.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; der Wechsel auf sparsam genutztes Jodsalz deckt den Bedarf sicherer als stark schwankende Algen-Kapseln.",
+          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; in Schwangerschaft und Stillzeit werden zusätzlich 100 bis 150 µg Jod/Tag empfohlen, bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
           "choice_distractors": [
             {
               "text": "Unjodiertes Meersalz und Himalaya-Salz enthalten von Natur aus genug Jod, sodass jodiertes Speisesalz im Alltag überflüssig ist.",
@@ -1337,26 +1372,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche Folsäure- und Jod-Empfehlung gibt das Netzwerk Gesund ins Leben bei Kinderwunsch und Schwangerschaft inklusive Spätstart?",
-          "concept": "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption, 800 µg bei Spätstart sowie 100 bis 150 µg Jod nach Arztrücksprache bei Schilddrüsenerkrankung.",
+          "question": "Welche Folsäure-Dosis und Dauer empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch und beim Spätstart nach positivem Test?",
+          "concept": "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption oder 800 µg bei Spätstart, jeweils sofort bis zum Ende der 12. Schwangerschaftswoche.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Folsäure wird mindestens bis Ende des 1. Schwangerschaftsdrittels ergänzt; bei bekannten Schilddrüsenerkrankungen gehört Jod zwingend in ärztliche Abstimmung.",
+          "sample_solution": "Weil sich das Neuralrohr bereits ca. 4 Wochen nach der Konzeption schließt, startet man 800 µg Folsäure bei Spätstart sofort ohne Arzt-Aufschub. Nur ein zusätzliches Jod-Supplement erfordert bei Schilddrüsenerkrankung vorherige Arztrücksprache.",
           "choice_distractors": [
             {
-              "text": "Folsäure startet erst nach dem positiven Test mit 200 µg täglich, und Jod darf bei jeder Schilddrüsenerkrankung ohne ärztliche Rücksprache ergänzt werden.",
-              "reason": "Verkennt sowohl das frühe Neuralrohr-Zeitfenster als auch den zwingenden Schilddrüsen-Vorbehalt bei Jod."
+              "text": "Bei einem späteren Beginn nach positivem Test wartet man mit Folsäure erst mehrere Wochen auf einen Facharzttermin und nimmt danach höchstens 200 µg.",
+              "reason": "Versäumt das kurze Zeitfenster bis zum Neuralrohrverschluss etwa 4 Wochen nach der Konzeption."
             },
             {
-              "text": "Bei einem späteren Beginn nach dem positiven Schwangerschaftstest ist Folsäure wirkungslos und wird deshalb laut Leitlinie komplett weggelassen.",
-              "reason": "Fehlschluss zum Spätstart: Gerade beim Spätstart empfiehlt das Netzwerk Gesund ins Leben 800 µg Folsäure täglich."
+              "text": "Nach einem positiven Schwangerschaftstest bringt Folsäure keinen Nutzen mehr und wird deshalb laut Leitlinie vollständig weggelassen.",
+              "reason": "Fehlschluss zum Spätstart: Gerade bei Spätstart empfiehlt das Netzwerk Gesund ins Leben sofort 800 µg Folsäure täglich bis Ende 12. SSW."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption, 800 µg bei Spätstart sowie 100 bis 150 µg Jod nach Arztrücksprache bei Schilddrüsenerkrankung.",
-              "Folsäure beträgt immer unverändert 400 µg, und Jod erfordert bei Schilddrüsenerkrankungen keine Rücksprache."
+              "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption oder 800 µg bei Spätstart, jeweils sofort bis zum Ende der 12. Schwangerschaftswoche.",
+              "Bei Spätstart genügen stets 400 µg Folsäure erst nach vorheriger mehrwöchiger Facharzt-Abklärung."
             ],
             "correct_index": 0
           }
@@ -1367,15 +1402,15 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Wie ordnen DGE und BfR den Wert von 20 µg Vitamin D pro Tag im Vergleich zu blinden Hochdosis-Tropfen richtig ein?",
-          "concept": "20 µg Vitamin D sind der DGE-Schätzwert bei fehlender Eigenbildung; blinde Hochdosis-Präparate ohne ärztliche Abklärung bergen laut BfR Überdosierungsrisiken.",
+          "question": "Wann empfiehlt die DGE ein Vitamin-D-Präparat, und welche Dosierungsgrenze nennt das BfR in Presseinformation 27/2023?",
+          "concept": "Nur bei nachgewiesener unzureichender Versorgung, die weder Kost noch Sonne beheben; das BfR rät bei Ergänzung zu höchstens 20 µg täglich statt 100 µg.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Ein Präparat empfiehlt die DGE erst, wenn die Versorgung über Sonne und Ernährung nicht ausreicht oder ärztlich festgestellt wird.",
+          "sample_solution": "Laut DGE FAQ Vitamin D (Frage 12) müssen beide Bedingungen erfüllt sein; laut BfR-PI 27/2023 sind 100 µg täglich nicht nötig und bergen langfristige Gesundheitsrisiken.",
           "choice_distractors": [
             {
               "text": "Die DGE empfiehlt allen gesunden Erwachsenen im Winter pauschal 100 µg Vitamin D täglich als vorbeugende Hochdosis ohne Laborkontrolle.",
-              "reason": "Verwechselt den moderaten 20-µg-Schätzwert mit riskanter Selbstmedikation in hoher Dosierung."
+              "reason": "Verwechselt den 20-µg-Schätzwert mit riskanter Selbstmedikation in hoher Dosierung."
             },
             {
               "text": "Vitamin D ist ein wasserlösliches Vitamin, dessen Überschuss der Körper in beliebiger Menge folgenlos über den Urin ausscheidet.",
@@ -1389,11 +1424,11 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Wie verbesserst du die Aufnahme von pflanzlichem Eisen aus Linsen oder Hafer im Alltag ohne vorsorgliche Eisentabletten?",
-          "concept": "Pflanzliches Eisen zusammen mit Vitamin C aus Paprika oder Beeren essen und Kaffee sowie schwarzen oder grünen Tee zeitlich versetzt trinken.",
+          "question": "Wie verbesserst du die Aufnahme von pflanzlichem Eisen aus Linsen oder Hafer laut DGE FAQ Eisen ohne vorsorgliche Eisentabletten?",
+          "concept": "Pflanzliches Eisen mit Vitamin C aus Paprika oder Beeren kombinieren und während sowie kurz vor oder nach Mahlzeiten keinen Kaffee oder schwarzen Tee trinken.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Polyphenole aus Kaffee und Tee hemmen Nicht-Hämeisen, während Vitamin C die Aufnahme steigert; Eisentabletten gehören nur in ärztlich abgeklärte Mangelbefunde.",
+          "sample_solution": "Polyphenole in Kaffee und schwarzem Tee hemmen Nicht-Hämeisen, während Vitamin C die Aufnahme fördert; vor unkontrollierten Eisen-NEM ohne Mangel rät das BfR (FAQ Eisen) ab.",
           "choice_distractors": [
             {
               "text": "Starken schwarzen Kaffee direkt zum Linsengericht trinken und vorsorglich täglich hochdosierte Eisentabletten ohne Blutbefund einnehmen.",
@@ -1438,26 +1473,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Unter welcher unverzichtbaren Bedingung stuft die DGE 2024 eine gut geplante vegane Ernährung für gesunde Erwachsene als möglich ein?",
-          "concept": "Vitamin B12 muss dauerhaft über ein Präparat ergänzt und ärztlich überprüft werden, weil pflanzliche oder fermentierte Speisen es nicht verlässlich liefern.",
+          "question": "Was bedeutet der DGE-Wert von 4,0 µg Vitamin B12 pro Tag bei veganer Ernährung, und ersetzt er eine individuelle Präparat-Auswahl?",
+          "concept": "4,0 µg pro Tag ist der Schätzwert für die tägliche Gesamtzufuhr Erwachsener und ausdrücklich keine pauschale Tablettendosis für ein B12-Präparat.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
           "materiality": "material",
-          "sample_solution": "Der DGE-Schätzwert für Erwachsene beträgt 4,0 µg Vitamin B12 pro Tag; Sauerkraut, Bierhefe oder Algen ersetzen ein B12-Präparat nicht.",
+          "sample_solution": "Die DGE nennt wegen begrenzter Aufnahme pro Einzeldosis keine universelle Supplement-Dosis: Bei veganer Kost ist ein passendes B12-Präparat dauerhaft nötig und regelmäßig ärztlich zu prüfen.",
           "choice_distractors": [
             {
-              "text": "Wer regelmäßig Sauerkraut, Kimchi und ungewaschenes Biogemüse isst, deckt seinen Vitamin-B12-Bedarf ohne Präparat zuverlässig ab.",
-              "reason": "Gefährlicher Mythos: Fermentierte Pflanzen enthalten kein verlässlich bioverfügbares Vitamin B12."
+              "text": "4,0 µg pro Tag gilt als exakte Pflicht-Tablettendosis für jeden veganen Menschen, weshalb ärztliche Kontrollen vollständig überflüssig werden.",
+              "reason": "Verwechselt den allgemeinen Zufuhr-Schätzwert mit einer pauschalen Supplement-Dosierung."
             },
             {
-              "text": "Vitamin B12 muss bei veganer Ernährung nur in den ersten vier Wochen ergänzt werden, weil der Körper es danach selbst bildet.",
-              "reason": "Verkennt, dass die B12-Speicher über Jahre abnehmen und der Mensch kein eigenes nutzbares B12 herstellt."
+              "text": "Wer regelmäßig Sauerkraut, Bierhefe und ungewaschenes Biogemüse isst, erreicht die 4,0 µg Vitamin B12 verlässlich ganz ohne Präparat.",
+              "reason": "Gefährlicher Mythos: Fermentierte Pflanzen liefern kein verlässlich bioverfügbares Vitamin B12."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Vitamin B12 muss dauerhaft über ein Präparat ergänzt und ärztlich überprüft werden, weil pflanzliche oder fermentierte Speisen es nicht verlässlich liefern.",
-              "Fermentiertes Gemüse wie Sauerkraut deckt den Vitamin-B12-Bedarf bei veganer Kost ohne Präparat verlässlich."
+              "4,0 µg pro Tag ist der Schätzwert für die tägliche Gesamtzufuhr Erwachsener und ausdrücklich keine pauschale Tablettendosis für ein B12-Präparat.",
+              "4,0 µg pro Tag ist eine verbindliche Einheits-Tablettendosis der DGE für alle veganen Erwachsenen."
             ],
             "correct_index": 0
           }
@@ -1498,15 +1533,15 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Welches zentrale Ergebnis zeigten die großen Langzeit-RCTs DIETFITS von Gardner et al. 2018 und Sacks et al. 2009 zum Vergleich Low-Carb gegen Low-Fat?",
-          "concept": "Zwischen gesundem Low-Fat und gesundem Low-Carb gab es keinen signifikanten Gewichtsunterschied; entscheidend waren Lebensmittelqualität und dauerhafte Umsetzbarkeit.",
+          "question": "Welches Ergebnis zeigten die Langzeit-RCTs DIETFITS von Gardner et al. 2018 und Sacks et al. 2009 bei Erwachsenen mit Übergewicht oder Adipositas?",
+          "concept": "Energiereduzierte Kostformen mit verschiedenen Makronährstoff-Schwerpunkten führten ohne signifikanten Unterschied zu vergleichbarem Gewichtsverlust.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
           "materiality": "material",
-          "sample_solution": "In DIETFITS sagten weder Genotyp noch Insulinsekretion vorher, welche Diät besser wirkte — unverarbeitete Lebensmittelqualität und Durchhaltbarkeit tragen langfristig.",
+          "sample_solution": "In DIETFITS betonten beide Gruppen unverarbeitete Lebensmittel und weder Genotyp noch Insulinsekretion sagten das Ergebnis voraus; Sacks zeigte mit ähnlichen Lebensmitteln über zwei Jahre vergleichbare Effekte unabhängig vom Makro-Schwerpunkt.",
           "choice_distractors": [
             {
-              "text": "Strenges Low-Carb führte bei allen Personen unabhängig von der Lebensmittelqualität zu doppelt so starker Abnahme wie fettarme Kost.",
-              "reason": "Widerspricht direkt dem Null-Unterschied zwischen gesundem Low-Fat und gesundem Low-Carb in DIETFITS."
+              "text": "Strenges Low-Carb führte bei allen Personen mit Übergewicht zu doppelt so starker Abnahme wie eine fettarme energiereduzierte Kost.",
+              "reason": "Widerspricht direkt dem fehlenden signifikanten Unterschied zwischen den Makro-Gruppen in beiden RCTs."
             },
             {
               "text": "Erst ein teurer Gentest entscheidet laut DIETFITS zuverlässig, ob ein Mensch Kohlenhydrate oder Fette biologisch verträgt.",
@@ -1520,19 +1555,19 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Wie ordnest du 16:8-Intervallfasten nach Liu et al. 2022 und teure Import-Superfoods evidenzbasiert im Alltag ein?",
-          "concept": "Zeitlich begrenztes Essen zeigte gegenüber gleicher Kalorienreduktion keinen Zusatzvorteil, und heimische Leinsamen, Hafer und Beeren ersetzen teure Import-Superfoods mühelos.",
+          "question": "Wie ordnest du zeitlich begrenztes Essen nach Liu et al. 2022 sowie geschrotete Leinsamen und TK-Beeren im Alltag richtig ein?",
+          "concept": "Ein 8-Stunden-Essfenster brachte bei täglicher Kalorienreduktion keinen Zusatzvorteil; bei Leinsamen gelten max. 15 g pro Mahlzeit und TK-Beeren werden erhitzt.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
           "materiality": "material",
-          "sample_solution": "Intervallfasten ist allenfalls eine praktische Mahlzeitenstruktur für gesunde Erwachsene, aber kein Stoffwechsel-Wunder und ungeeignet bei Schwangerschaft oder Essstörungen.",
+          "sample_solution": "In Liu et al. 2022 nahmen beide kalorienreduzierten Gruppen bei Adipositas ~6–8 kg ab; laut DGE gelten max. 15 g geschrotete Leinsamen je Mahlzeit bzw. 20 g/Tag, und TK-Beeren sollten laut BfR vollständig erhitzt werden.",
           "choice_distractors": [
             {
               "text": "Ein 8-Stunden-Essfenster verdoppelt den Grundumsatz unabhängig von der Essensmenge und ist in der Schwangerschaft besonders ratsam.",
-              "reason": "Überschätzt zeitlich begrenztes Essen entgegen Liu et al. 2022 und missachtet klare Kontraindikationen."
+              "reason": "Überschätzt zeitlich begrenztes Essen entgegen Liu et al. 2022 und missachtet klare Grenzen."
             },
             {
-              "text": "Ohne teure importierte Gojibeeren und Chiasamen lässt sich eine hohe Nährstoffdichte mit heimischen Lebensmitteln nicht erreichen.",
-              "reason": "Verwechselt Superfood-Marketing mit tatsächlicher Nährstoffdichte heimischer Grundlebensmittel."
+              "text": "Geschrotete Leinsamen lassen sich in beliebiger Menge essen und tiefgekühlte Beeren sollten laut BfR grundsätzlich roh verzehrt werden.",
+              "reason": "Ignoriert sowohl die DGE-Obergrenze für Leinsamen als auch die BfR-Erhitzungsempfehlung für TK-Beeren."
             }
           ]
         }
@@ -1599,26 +1634,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Warum darfst du bei Verdacht auf Zöliakie Gluten nicht eigenmächtig vor der ärztlichen Untersuchung weglassen?",
-          "concept": "Eine vorzeitige glutenfreie Ernährung verfälscht ärztliche Antikörpertests und Dünndarmbefunde und erschwert eine sichere Zöliakie-Diagnose.",
+          "question": "Welche diagnostische Regel nennt die Deutsche Zöliakie-Gesellschaft für die Zeit bis zum Abschluss der ärztlichen Zöliakie-Abklärung?",
+          "concept": "Bis Antikörpertest und Dünndarmbiopsie komplett abgeschlossen sind, unverändert weiter Gluten essen, weil sich Befunde sonst zurückbilden.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
           "materiality": "material",
-          "sample_solution": "Erst nach gesicherter ärztlicher Diagnostik folgt eine gezielte Ernährungsumstellung mit zertifizierter Ernährungstherapie nach § 43 SGB V.",
+          "sample_solution": "Laut DZG bilden sich unter glutenreduzierter Kost Antikörperwerte und Schleimhautveränderungen zurück und verzögern oder verfälschen die sichere Diagnose.",
           "choice_distractors": [
             {
-              "text": "Ein eigenständiger Verzicht auf Gluten für ein halbes Jahr macht ärztliche Antikörpertests deutlich empfindlicher und eindeutiger.",
-              "reason": "Kehrt die medizinische Diagnostikregel ins Gegenteil um: Ohne Gluten bilden sich Antikörper zurück."
+              "text": "Vor dem ersten Arzttermin mindestens ein halbes Jahr strikt glutenfrei essen, damit die Antikörperwerte im Blut besonders eindeutig ausfallen.",
+              "reason": "Kehrt die medizinische Diagnostikregel ins Gegenteil um: Ohne Gluten bilden sich Zöliakie-Antikörper zurück."
             },
             {
-              "text": "Ein günstiger IgG-Selbsttest aus dem Internet ersetzt die ärztliche Zöliakie-Abklärung vollständig und ohne Fehlerrisiko.",
+              "text": "Ein frei gekaufter Online-Selbsttest macht ärztliche Antikörpertests und eine Dünndarmbiopsie bei Zöliakie-Verdacht vollständig überflüssig.",
               "reason": "Verwechselt unvalidierte Selbsttests mit leitliniengerechter ärztlicher Diagnostik."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Eine vorzeitige glutenfreie Ernährung verfälscht ärztliche Antikörpertests und Dünndarmbefunde und erschwert eine sichere Zöliakie-Diagnose.",
-              "Vor dem Arzttermin sollte Gluten möglichst monatelang komplett gestrichen werden, um die Diagnose zu sichern."
+              "Bis Antikörpertest und Dünndarmbiopsie komplett abgeschlossen sind, unverändert weiter Gluten essen, weil sich Befunde sonst zurückbilden.",
+              "Vor der ärztlichen Zöliakie-Untersuchung Gluten möglichst monatelang komplett weglassen."
             ],
             "correct_index": 0
           }
@@ -1629,18 +1664,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Wie handelst du sofort, wenn nach dem Essen Warnzeichen einer schweren allergischen Reaktion wie Atemnot, Rachenschwellung oder Kreislaufabfall auftreten?",
-          "concept": "Sofort den Notruf 112 wählen und einen vorhandenen ärztlich verordneten Adrenalin-Autoinjektor gemäß Notfallplan einsetzen.",
+          "question": "In welcher Reihenfolge handelst du nach dem DAAB-Anaphylaxie-Notfallplan bei Atemnot, Rachenschwellung oder Kreislaufabfall?",
+          "concept": "Vorhandenen Adrenalin-Autoinjektor sofort als Erstes anwenden, richtig lagern und dann Notruf 112 wählen; ohne Autoinjektor sofort 112.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
           "materiality": "material",
-          "sample_solution": "Anaphylaxie ist ein lebensbedrohlicher Notfall — niemals abwarten, ob die Beschwerden von selbst abklingen.",
+          "sample_solution": "Im DAAB-Notfallplan steht bei Atemnot oder Kreislaufabfall der vorhandene Adrenalin-Autoinjektor an Stelle 1, gefolgt von Lagerung und Notruf 112.",
           "choice_distractors": [
             {
-              "text": "Zunächst eine Stunde abwarten, warmen Kräutertee trinken und erst am nächsten Werktag die Hausarztpraxis anrufen.",
+              "text": "Zunächst eine Stunde abwarten, warmen Kräutertee trinken und den vorhandenen Adrenalin-Autoinjektor erst im Krankenhaus einsetzen lassen.",
               "reason": "Lebensgefährliche Verzögerung bei einem akuten anaphylaktischen Notfall."
             },
             {
-              "text": "Eine zweite kleine Portion desselben Lebensmittels probieren, um sicherzugehen, dass wirklich eine Allergie vorliegt.",
+              "text": "Eine zweite kleine Portion desselben Lebensmittels probieren, um vor dem Notruf sicherzugehen, dass wirklich eine Allergie vorliegt.",
               "reason": "Erneute Allergenexposition kann eine lebensbedrohliche Reaktion massiv verschlimmern."
             }
           ]
@@ -1651,18 +1686,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Woran erkennst du, dass gesundes Essverhalten in Richtung einer Essstörung kippt, und welche seriöse erste Anlaufstelle hilft?",
-          "concept": "Verbotslisten, Zwangskontrolle, Essanfälle oder Rückzug brauchen Arztpraxis und BIÖG-Portal essstoerungen.bioeg.de statt neuer Diätregeln.",
+          "question": "Welche von Krankenkassen anerkannten Zertifikate weisen qualifizierte Ernährungsberatung aus, und wann greift stattdessen Hilfe bei Essstörungen?",
+          "concept": "DGE, VDD, VDOE, VFED oder QUETHEB stehen für anerkannte Fachberatung; bei Verbotslisten, Zwangskontrolle oder Rückzug helfen Arztpraxis und essstoerungen.bioeg.de.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
           "materiality": "material",
-          "sample_solution": "Das BIÖG-Informationsportal unterstützt Betroffene und Angehörige anonym bei Beratung und Fachstellensuche.",
+          "sample_solution": "Bei Essstörungs-Warnzeichen verschärfen neue Diätregeln das Problem — das BIÖG-Portal bietet anonyme Beratung und wohnortnahe Fachstellen.",
           "choice_distractors": [
             {
-              "text": "Strengere Kalorien-Apps, tägliches Wiegen und engere Verbotslisten stellen die innere Kontrolle meist rasch und zuverlässig wieder her.",
-              "reason": "Verschärft Zwang und Kontrollverhalten statt professionelle Hilfe einzubinden."
+              "text": "Jeder beliebige Online-Fitnesskurs ohne Zertifikat gilt als Kassen-Therapie, und bei starren Verbotslisten helfen noch strengere Kalorien-Apps.",
+              "reason": "Ignoriert anerkannte Kassen-Zertifikate und verschärft bei Essstörungen den Kontrollzwang."
             },
             {
-              "text": "Solange jemand hauptsächlich vermeintlich gesundes Essen auswählt, liegt per Definition keine behandlungsbedürftige Essstörung vor.",
+              "text": "Solange jemand hauptsächlich vermeintlich gesundes Essen auswählt, kann weder eine behandlungsbedürftige Essstörung noch Beratungsbedarf vorliegen.",
               "reason": "Übergeht zwanghafte Fixierung auf vermeintlich reine Ernährung und sozialen Rückzug."
             }
           ]
@@ -1700,7 +1735,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche vier Gruppen deckt ein alltagstauglicher 12-Teile-Basisvorrat nach dem 4-mal-3-Prinzip ab?",
+          "question": "Welche vier Gruppen deckt ein alltagstauglicher 12-Teile-Basisvorrat nach dem 4 · 3-Prinzip ab?",
           "concept": "Vollkorn und Stärke, haltbares sowie frisches Eiweiß, Tiefkühl- und Basisgemüse mit Tomaten sowie gute Pflanzenöle, Nüsse und Jodsalz.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
           "materiality": "material",
@@ -1782,18 +1817,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Wie ordnest du die großen Studien zum Selbstkochen wie Mills et al. 2017 und Monsivais et al. 2014 methodisch ehrlich ein?",
-          "concept": "Es sind Beobachtungsstudien, die Zusammenhänge zwischen häufigerem Selbstkochen und besserer Ernährungsqualität zeigen, aber keinen Kausalbeweis für stundenlanges Kochen liefern.",
+          "question": "Wie ordnest du die Kochstudien von Mills et al. 2017 und Monsivais et al. 2014 gegenüber unserer 10-bis-20-Minuten-Alltagsempfehlung ehrlich ein?",
+          "concept": "Es sind Beobachtungsstudien, wobei mehr Kochzeit bei Monsivais mit besserer Qualität einherging; der 10-bis-20-Minuten-Basisvorrat ist unsere praxisnahe Einstiegsempfehlung.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
           "materiality": "material",
-          "sample_solution": "Praktisch entscheidend ist die bessere Zutatenqualität, die mit einem 12-Teile-Basisvorrat auch in 10 bis 20 Minuten gelingt.",
+          "sample_solution": "Monsivais 2014 sah unter 1 Stunde täglicher Kochzeit häufiger Fast Food; unser 12-Teile-Vorrat und Komponenten-Prep bündeln Vorbereitung praktisch für knappe Werktage.",
           "choice_distractors": [
             {
-              "text": "Randomisierte klinische Studien beweisen, dass erst ab genau 60 Minuten täglicher Kochzeit ein messbarer Gesundheitseffekt eintritt.",
-              "reason": "Verwechselt beobachtende Querschnittsdaten mit einem kausalen Zeit-Dogma."
+              "text": "Monsivais 2014 bewies in einer randomisierten Studie, dass exakt 10 Minuten tägliches Kochen die höchste Ernährungsqualität liefert.",
+              "reason": "Verdreht den beobachtenden Befund von Monsivais 2014, bei dem mehr Kochzeit mit höherer Qualität verbunden war."
             },
             {
-              "text": "Die Studien zeigen, dass selbst gekochte Mahlzeiten keinen Zusammenhang mit Obst-, Gemüse- oder Nährstoffqualität aufweisen.",
+              "text": "Die Beobachtungsstudien fanden gar keinen Zusammenhang zwischen regelmäßigem Selbstkochen zu Hause und der allgemeinen Lebensmittelqualität.",
               "reason": "Widerspricht den konsistenten positiven Zusammenhängen in den beobachtenden Studien."
             }
           ]
@@ -1862,10 +1897,10 @@
           "tier": "tier1_fast",
           "bloom_level": 3,
           "question": "Wie sieht ein vollständiges, lebensmittelsicheres 5-bis-10-Minuten-Low-Energy-Abendessen ganz ohne Herd aus?",
-          "concept": "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder hartgekochtem Ei sowie ein bunter Rohkost-Teller und eine kleine Handvoll Nüsse.",
+          "concept": "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder vorgegarten Linsen aus dem Glas sowie ein bunter Rohkost-Teller und Nüsse.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
           "materiality": "material",
-          "sample_solution": "In rund 6 Minuten deckt diese kalte Platte Gemüse, Vollkorn und Eiweiß komplett ab und kommt hygienisch sicher direkt aus dem Kühlschrank.",
+          "sample_solution": "In 6 bis 9 Minuten deckt diese kalte Platte Gemüse, Vollkorn und Eiweiß komplett ab; vorgegarte Hülsenfrüchte aus dem Glas sind laut BZfE direkt kalt verzehrbar.",
           "choice_distractors": [
             {
               "text": "Drei Scheiben heller Weißbrot-Toast mit Butter und süßem Aufstrich ohne Gemüse- oder Eiweiß-Baustein.",
@@ -1879,7 +1914,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder hartgekochtem Ei sowie ein bunter Rohkost-Teller und eine kleine Handvoll Nüsse.",
+              "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder vorgegarten Linsen aus dem Glas sowie ein bunter Rohkost-Teller und Nüsse.",
               "Heller Toast mit süßem Aufstrich als schnellstes vollständiges Abendessen."
             ],
             "correct_index": 0
@@ -1917,7 +1952,7 @@
           "concept": "Trennhygiene und sicheres Durchgaren auf mindestens 70 °C für zwei Minuten sprengen 10 Minuten und bergen unter Zeitdruck Keimrisiko.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
           "materiality": "material",
-          "sample_solution": "Im 10-Minuten-Budget sind Quark, Hummus, hartgekochte Eier oder vollständig auf ≥ 70 °C erhitzte Linsen aus dem Glas sicherer und schneller.",
+          "sample_solution": "Im 10-Minuten-Budget sind Quark, Hummus, hartgekochte Eier oder direkt kalt verzehrbare vorgegarte Linsen aus dem Glas (BZfE) schneller und sicherer.",
           "choice_distractors": [
             {
               "text": "Rohes Geflügel darf im abendlichen Zeitdruck auch rosa im Kern bleiben, solange die Oberfläche zuvor kurz heiß angebraten wurde.",
@@ -2023,10 +2058,10 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Wie gehst du nach WHO Five Keys und BfR richtig mit einem großen Topf gekochtem Reis oder Eintopf für die nächsten Tage um?",
-          "concept": "Höchstens zwei Stunden bei Raumtemperatur stehen lassen, in flache Schalen umfüllen, rasch auf unter 7 °C kühlen und binnen zwei bis drei Tagen verbrauchen.",
+          "concept": "WHO: höchstens zwei Stunden bei Raumtemperatur stehen lassen; BfR: flach binnen weniger Stunden auf unter 7 °C kühlen und in zwei bis drei Tagen essen.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
           "materiality": "material",
-          "sample_solution": "Niemals über Nacht auf dem Herd lassen: Sporenbildner wie Bacillus cereus können in warmem Reis hitzestabile Toxine bilden.",
+          "sample_solution": "Niemals über Nacht auf dem Herd lassen: In der Gefahrenzone (10–60 °C BfR / 5–60 °C WHO) vermehren sich Bakterien wie Bacillus cereus und können hitzestabile Toxine bilden.",
           "choice_distractors": [
             {
               "text": "Den geschlossenen großen Topf über Nacht auf dem Herd vollständig auskühlen lassen und erst am nächsten Mittag kühlen.",
@@ -2045,7 +2080,7 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Worin liegt nach BZfE der entscheidende Unterschied zwischen Mindesthaltbarkeitsdatum und Verbrauchsdatum?",
-          "concept": "Das Mindesthaltbarkeitsdatum ist ein Qualitätsdatum mit Sinnesprüfung danach, während das Verbrauchsdatum eine harte Sicherheitsgrenze mit Wegwurfpflicht nach Ablauf markiert.",
+          "concept": "Das Mindesthaltbarkeitsdatum ist ein Qualitätsdatum mit Sinnesprüfung danach, während Ware nach Ablauf des Verbrauchsdatums in den Müll gehört.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
           "materiality": "material",
           "sample_solution": "Joghurt oder Linsen nach MHD prüfst du mit Augen, Nase und Geschmack; Hackfleisch oder frisches Geflügel nach Verbrauchsdatum darf nicht mehr gegessen werden.",
@@ -2093,26 +2128,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche Garmethode schützt wasserlösliche Vitamine wie Vitamin C und Folat in Gemüse im Alltag deutlich besser als langes Auskochen?",
-          "concept": "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel, Dämpfen, Eintöpfe oder direkt aus dem Gefrierfach gegartes Tiefkühl-Naturgemüse.",
+          "question": "Welche Garmethode schützt wasserlösliche Vitamine wie Folat und Vitamin C, und was verlangt das BfR bei Tiefkühl-Naturgemüse?",
+          "concept": "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel schont Vitamine, und Tiefkühl-Naturgemüse wird laut BfR vollständig auf mindestens 70 °C durcherhitzt.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
           "materiality": "material",
-          "sample_solution": "Feines Zerkleinern und langes Kochen in viel Wasser schwemmen wasserlösliche Vitamine aus, die beim Abgießen verloren gehen.",
+          "sample_solution": "Laut DGE FAQ Folat schwemmt langes Kochen in viel Wasser Folat aus; gleichzeitig empfiehlt das BfR, Tiefkühlgemüse und Tiefkühlbeeren vor dem Verzehr intensiv und vollständig zu erhitzen.",
           "choice_distractors": [
             {
               "text": "Gemüse sehr fein würfeln, zwanzig Minuten in viel sprudelndem Wasser kochen und das gesamte Kochwasser danach weggießen.",
-              "reason": "Maximiert den Verlust wasserlöslicher und hitzeempfindlicher Vitamine."
+              "reason": "Maximiert den Verlust wasserlöslicher und hitzeempfindlicher Vitamine wie Folat und Vitamin C."
             },
             {
-              "text": "Tiefkühl-Naturgemüse stundenlang bei Zimmertemperatur auftauen lassen und anschließend gründlich auswaschen und auskochen.",
-              "reason": "Verursacht unnötigen Vitaminverlust und verschlechtert Textur sowie Hygiene."
+              "text": "Tiefkühl-Naturgemüse und Tiefkühlbeeren nur kurz bei Zimmertemperatur auftauen lassen und anschließend ganz ohne Erhitzen essen.",
+              "reason": "Missachtet den BfR-Hinweis, dass TK-Gemüse und TK-Beeren vor dem Verzehr vollständig erhitzt werden sollten."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel, Dämpfen, Eintöpfe oder direkt aus dem Gefrierfach gegartes Tiefkühl-Naturgemüse.",
-              "Gemüse lange in reichlich Wasser auskochen und das Kochwasser abgießen."
+              "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel schont Vitamine, und Tiefkühl-Naturgemüse wird laut BfR vollständig auf mindestens 70 °C durcherhitzt.",
+              "Gemüse lange in reichlich Wasser auskochen und Tiefkühlgemüse nur kalt auftauen."
             ],
             "correct_index": 0
           }
@@ -2153,15 +2188,15 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Ab welcher Temperatur steigt die Acrylamidbildung in stärkereichen Lebensmitteln laut BfR sprunghaft an, und was tust du bei verbrannten Stellen?",
-          "concept": "Ab 170 bis 180 °C steigt die Acrylamidbildung sprunghaft an; stark gebräunte oder verkohlte Ränder werden konsequent abgeschnitten und nicht mitgegessen.",
+          "question": "Ab welcher Temperatur beginnt laut BfR die Acrylamidbildung in stärkereichen Lebensmitteln, wann steigt sie sprunghaft an und was gilt für verbrannte Stellen?",
+          "concept": "Die Bildung beginnt ab etwa 120 °C und steigt ab 170 bis 180 °C sprunghaft an; stark gebräunte oder verkohlte Ränder werden konsequent entfernt.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
           "materiality": "material",
           "sample_solution": "Da Acrylamid im Tierversuch erbgutschädigend und krebserregend wirkt, gilt im Alltag das Minimierungsprinzip durch schonende goldgelbe Bräunung.",
           "choice_distractors": [
             {
-              "text": "Acrylamid entsteht erst ab 300 °C in Industrieöfen, weshalb dunkel verbrannte Toast-Kanten zu Hause unbedenklich sind.",
-              "reason": "Unterschätzt die reale 170-bis-180-°C-Schwelle in normalen Haushaltsbacköfen und Toastern."
+              "text": "Acrylamid entsteht erst ab 300 °C in Industrieöfen, weshalb dunkel verbrannte Toast-Kanten zu Hause völlig unbedenklich sind.",
+              "reason": "Unterschätzt den Beginn ab ca. 120 °C und den sprunghaften Anstieg ab 170–180 °C in Haushaltsgeräten."
             },
             {
               "text": "Stark verkohlte Stellen lassen sich mit etwas Öl oder Butter einfach geschmacklich überdecken und problemlos mitessen.",
