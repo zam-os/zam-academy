@@ -12,12 +12,28 @@ export const STAGES: readonly Stage[] = [
     icon: "leaf",
   },
   {
+    lb: 2,
+    topicCode: "etappe-2",
+    title: "Kritische Mikronährstoffe, Kostformen & Grenzen",
+    shortTitle: "Mikronährstoffe & Grenzen",
+    subtitle: "Jod (150 µg), Vitamin D (20 µg), Folat (400/800 µg), Eisen, DGE Vegan 2024, Diät-Check & §§ 20, 43 SGB V",
+    icon: "shield",
+  },
+  {
     lb: 3,
     topicCode: "etappe-3",
     title: "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz",
     shortTitle: "Einkauf, Etiketten & Budget",
     subtitle: "EU-LMIV & Health Claims, Big 7 & Nutri-Score (§ 4a LMIDV), Grundpreis (§§ 4, 5 PAngV) & Abend-Defaults",
     icon: "cart",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Schnelle Feierabendküche, Vorrat & Küchensicherheit",
+    shortTitle: "Feierabendküche & Sicherheit",
+    subtitle: "12-Teile-Basisvorrat, 15–25-/5–10-Min.-Küche, BfR/WHO Gar- & Kühlregeln (≥ 70 °C / < 7 °C / 2 h) & Acrylamid",
+    icon: "layers",
   },
 ];
 
@@ -177,6 +193,76 @@ export const SOURCES: readonly SourceRef[] = [
     label: "§ 5 PAngV: Mengeneinheiten (1 kg / 1 l) und Abtropfgewicht",
     url: "https://www.gesetze-im-internet.de/pangv_2022/__5.html",
   },
+  {
+    id: "dge-jod",
+    label: "DGE (2025): FAQ Jod (Referenzwerte: 150 µg Erwachsene, 220 µg Schwangere, 230 µg Stillende)",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/jod/",
+  },
+  {
+    id: "dge-vitd",
+    label: "DGE (2025): FAQ Vitamin D (20 µg / 800 IE Schätzwert bei fehlender Eigenbildung)",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/",
+  },
+  {
+    id: "dge-folat",
+    label: "DGE (2025): FAQ Folat (300 µg Folat-Äquivalente für Erwachsene)",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/folat/",
+  },
+  {
+    id: "dge-eisen",
+    label: "DGE: Referenzwerte Eisen (11 mg Männer, 16 mg prämenopausale / 14 mg postmenopausale Frauen, 27 mg Schwangere)",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/eisen/",
+  },
+  {
+    id: "dge-b12",
+    label: "DGE: FAQ Vitamin B₁₂ (Schätzwert 4,0 µg/Tag; Supplementierungspflicht bei veganer Kost)",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-b12/",
+  },
+  {
+    id: "gil-folsaeure",
+    label: "Netzwerk Gesund ins Leben: Supplement Folsäure (400 µg ab ≥ 4 Wochen vor Konzeption; 800 µg bei Spätstart)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-folsaeure/",
+  },
+  {
+    id: "gil-jod",
+    label: "Netzwerk Gesund ins Leben: Supplement Jod in der Schwangerschaft (100–150 µg; Arztrücksprache bei Schilddrüsenerkrankung)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-jod/",
+  },
+  {
+    id: "bfr-nem",
+    label: "BfR: Gesundheitliche Bewertung von Nahrungsergänzungsmitteln (Risiken von Überdosierungen)",
+    url: "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/gesundheitliche-risikobewertung-spezieller-lebensmittelgruppen/gesundheitliche-bewertung-von-nahrungsergaenzungsmitteln/",
+  },
+  {
+    id: "sgb5-20",
+    label: "§ 20 SGB V: Primäre Prävention und Gesundheitsförderung (Präventionskurse)",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+  },
+  {
+    id: "bfr-infektionen",
+    label: "BfR (2024): Lebensmittelinfektionen im Privathaushalt (≥ 70 °C für ≥ 2 Min.; Heißhalten ≥ 60 °C)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/",
+  },
+  {
+    id: "bfr-kuehlen",
+    label: "BfR: Korrektes Kühlen von Lebensmitteln im Privathaushalt (flach < 7 °C, Kühlschrank < 5–7 °C, Reste 2–3 Tage)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+  },
+  {
+    id: "bfr-acrylamid",
+    label: "BfR (2024): Fragen und Antworten zu Acrylamid („Vergolden statt verkohlen“, ≤ 180 °C)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-acrylamid-in-lebensmitteln/",
+  },
+  {
+    id: "who-five-keys",
+    label: "WHO: Five Keys to Safer Food (max. 2 Stunden bei Raumtemperatur, PDF)",
+    url: "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+  },
+  {
+    id: "bzfe-haltbarkeit",
+    label: "BZfE: Haltbarkeit von Lebensmitteln (MHD, Verbrauchsdatum & Reste-Sicherheit)",
+    url: "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+  },
 ];
 
 export const TERMS: readonly [string, string][] = [
@@ -227,5 +313,29 @@ export const TERMS: readonly [string, string][] = [
   [
     "Abend-Default",
     "Vorab festgelegte, griffbereite 5-bis-10-Minuten-Standardmahlzeit (z. B. Vollkornbrot + Quark/Hummus + Rohkost oder Linsensuppe), die am erschöpften Feierabend Reflex-Bestellungen ersetzt.",
+  ],
+  [
+    "Folsäure (400 vs. 800 µg)",
+    "Zusätzlich zu einer folatreichen Kost empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption bis Ende 1. Trimester 400 µg Folsäure/Tag — bei späterem Beginn (unter 4 Wochen vor Konzeption) 800 µg/Tag.",
+  ],
+  [
+    "Vitamin-D-Schätzwert (20 µg / 800 IE)",
+    "Der DGE-Wert von 20 µg (800 IE) Vitamin D pro Tag gilt als Schätzwert für eine angemessene Zufuhr bei fehlender körpereigener Bildung — keine pauschale Empfehlung für blinde Hochdosis-Präparate (BfR).",
+  ],
+  [
+    "Prävention (§ 20 SGB V) vs. Therapie (§ 43 SGB V)",
+    "§ 20 SGB V regelt Präventionskurse für gesunde Versicherte; § 43 SGB V (Ergänzende Leistungen zur Rehabilitation) ist die gesetzliche Grundlage für ärztlich empfohlene ambulante Ernährungstherapie bei Erkrankungen als Kann-Leistung der Krankenkassen.",
+  ],
+  [
+    "Durchgaren & Heißhalten (BfR)",
+    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
+  ],
+  [
+    "Rasch-Kühlen (BfR) & 2-Stunden-Regel (WHO)",
+    "Gekochte Speisen laut WHO höchstens 2 Stunden bei Raumtemperatur stehen lassen und laut BfR in flachen Schalen rasch auf unter +7 °C abkühlen (Kühlschrank max. +7 °C, besser < +5 °C; Reste binnen 2 bis 3 Tagen verbrauchen).",
+  ],
+  [
+    "Acrylamid („Vergolden statt verkohlen“)",
+    "Prozesskontaminant beim starken trockenen Erhitzen stärkereicher Lebensmittel (Kartoffeln, Toast, Gebäck). Laut BfR steigt die Bildung ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und stark gebräunte Stellen entfernen.",
   ],
 ];

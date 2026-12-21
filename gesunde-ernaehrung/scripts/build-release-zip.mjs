@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · GESUNDE ERNAEHRUNG (WELTWISSEN · STUFE 1 · LB 1 & LB 3)
+ZAM ACADEMY · GESUNDE ERNAEHRUNG (WELTWISSEN · STUFE 2 · LB 1–LB 4)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,16 +77,19 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Stufe 1 (8 Kernlektionen in LB 1 & LB 3, 4 Hauptlabore):
+Stufe 2 (15 Kernlektionen in LB 1–LB 4, 6 Hauptlabore):
 - Lernbereich 1: Energie, Saettigung & Fluessigkeit (4 Lektionen +
   Getraenke-/Koffein-/Schlaf-Simulator & Alltagsteller-Baukasten)
+- Lernbereich 2: Kritische Mikronaehrstoffe, Kostformen & Grenzen
+  (3 Lektionen + Mikronaehrstoff-/Kostform-Pruefstand, DGE Vegan 2024,
+  SS 20/43 SGB V, BIOeG & Notruf 112)
 - Lernbereich 3: Einkaufen, Etiketten-Detektiv & Budget-Kompetenz
   (4 Lektionen + Etiketten-/Nutri-Score-Detektiv & Grundpreis-/Budget-Pruefstand)
-- Verbindliche Sicherheits-Leitplanken fuer Schwangerschaft, Kleinkinder,
-  Vitamin B12 und klinische Grenzen (BIÖG, Notruf 112) sind direkt enthalten.
+- Lernbereich 4: Schnelle Feierabendkueche, Vorrat & Kuechensicherheit
+  (4 Lektionen + Feierabend-/Komponenten-Baukasten, BfR/WHO >= 70 C / < 7 C / 2 h & Acrylamid)
 
 Behalten mit ZAM: Die Zelle "Gesunde Ernaehrung (ZAM Academy)"
-(32 atomare Karten in Stufe 1) ist im Academy-Katalog verfuegbar.
+(60 atomare Karten in Stufe 2) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

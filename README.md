@@ -260,7 +260,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Politik und Gesellschaft 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/politik-gymnasium-12-coverage.md)) | [`politik-gymnasium-12/`](politik-gymnasium-12/) | Built by Pages on merge | `zam-academy:politik-gymnasium-12` |
 | Politik und Gesellschaft 13 Gymnasium (Bavarian LehrplanPLUS, basic and advanced courses, [coverage](docs/politik-gymnasium-13-coverage.md)) | [`politik-gymnasium-13/`](politik-gymnasium-13/) | Built by Pages on merge | `zam-academy:politik-gymnasium-13` |
 | Meister der Klarheit und Ordnung (Weltwissen, Erwachsenen-Lernpfad, Vollausbau LB 1–6; [Konzept](docs/plans/2026-12-20-meister-klarheit-ordnung-konzept.md)) | [`meister-klarheit-ordnung/`](meister-klarheit-ordnung/) | Built by Pages on merge | `zam-academy:meister-klarheit-ordnung` |
-| Gesunde Ernährung (Weltwissen, Erwachsenen-Lernpfad, Stufe 1 LB 1 & LB 3; [Konzept](docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md)) | [`gesunde-ernaehrung/`](gesunde-ernaehrung/) | Built by Pages on merge | `zam-academy:gesunde-ernaehrung` |
+| Gesunde Ernährung (Weltwissen, Erwachsenen-Lernpfad, Stufe 2 LB 1–LB 4; [Konzept](docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md)) | [`gesunde-ernaehrung/`](gesunde-ernaehrung/) | Built by Pages on merge | `zam-academy:gesunde-ernaehrung` |
 
 ## How an app and its ZAM cell fit together
 
@@ -405,7 +405,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 12 English, Berufsoberschule: cd englisch-bos-12 (dev server on :5404)
 # Grade 13 English, Berufsoberschule: cd englisch-bos-13 (dev server on :5430)
 # Meister der Klarheit und Ordnung (Erwachsene, LB 1–6): cd meister-klarheit-ordnung (dev server on :5431)
-# Gesunde Ernährung (Erwachsene & Familien, Stufe 1 · LB 1 & LB 3): cd gesunde-ernaehrung (dev server on :5432)
+# Gesunde Ernährung (Erwachsene & Familien, Stufe 2 · LB 1–LB 4): cd gesunde-ernaehrung (dev server on :5432)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
