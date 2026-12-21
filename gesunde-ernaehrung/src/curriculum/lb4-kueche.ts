@@ -226,10 +226,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Im Kühlschrank selbst empfiehlt das BfR eine Temperatur von maximal +7 °C (besser unter +5 °C) und den Verbrauch gekühlter gekochter Reste innerhalb von 2 bis 3 Tagen — vor dem Verzehr nochmals vollständig auf ≥ 70 °C (≥ 2 Min.) durcherhitzen. Für eingekaufte Ware ergänzt das BZfE die klare Datums-Regel: Das Mindesthaltbarkeitsdatum (MHD) ist ein Qualitätsdatum (nach Ablauf oft noch gut — ansehen, riechen, probieren!), während das Verbrauchsdatum („zu verbrauchen bis“ auf Hackfleisch, frischem Geflügel oder Fisch) eine harte Sicherheitsgrenze ist — nach Ablauf gehören diese Lebensmittel in den Müll und dürfen nicht mehr gegessen werden.",
     ],
     takeaway:
-      "Merke die klaren Schutzgrenzen: ≥ 70 °C für ≥ 2 Min. durchgaren/aufwärmen (inkl. TK-Gemüse & TK-Beeren), ≥ 60 °C heiß halten ODER höchstens 2 Stunden bei Raumtemperatur stehen lassen (WHO) und in flachen Schalen rasch auf < 7 °C kühlen (BfR, Reste 2–3 Tage) — und Verbrauchsdatum niemals überschreiten.",
+      "Merke die klaren Schutzgrenzen: ≥ 70 °C für ≥ 2 Min. durchgaren/aufwärmen (TK-Beeren laut BfR auf etwa 90 °C), ≥ 60 °C heiß halten ODER höchstens 2 Stunden bei Raumtemperatur stehen lassen (WHO) und in flachen Schalen rasch auf < 7 °C kühlen (BfR, Reste 2–3 Tage) — und Verbrauchsdatum niemals überschreiten.",
     safetyNote: {
       title: "Verbindliche BfR-/WHO-Küchensicherheit",
-      body: "Durchgaren & Aufwärmen: ≥ 70 °C für ≥ 2 Min. an allen Stellen (auch für rohe Sprossen, TK-Gemüse & TK-Beeren). Heißhalten: ≥ 60 °C (Gefahrenzone: 10–60 °C BfR / 5–60 °C WHO). Reste-Kühlung: höchstens 2 Stunden bei Raumtemperatur (WHO), flach abfüllen und binnen weniger Stunden auf < 7 °C kühlen (Kühlschrank besser < 5 °C), binnen 2–3 Tagen verbrauchen (BfR). Rohes Geflügel/Fleisch strikt trennen; abgelaufenes Verbrauchsdatum niemals essen.",
+      body: "Durchgaren & Aufwärmen: ≥ 70 °C für ≥ 2 Min. an allen Stellen (auch für rohe Sprossen & TK-Gemüse; TK-Beeren laut BfR wegen hitzeresistenter Viren auf etwa 90 °C aufkochen). Heißhalten: ≥ 60 °C (Gefahrenzone: 10–60 °C BfR / 5–60 °C WHO). Reste-Kühlung: höchstens 2 Stunden bei Raumtemperatur (WHO), flach abfüllen und binnen weniger Stunden auf < 7 °C kühlen (Kühlschrank besser < 5 °C), binnen 2–3 Tagen verbrauchen (BfR). Rohes Geflügel/Fleisch strikt trennen; abgelaufenes Verbrauchsdatum niemals essen.",
     },
     figureId: "gar-kuehl-sicherheit",
     quiz: {
@@ -315,7 +315,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
     },
-    sourceIds: ["bfr-infektionen", "bfr-kuehlen", "who-five-keys", "bzfe-haltbarkeit"],
+    sourceIds: ["bfr-infektionen", "bfr-vorkochen", "bfr-kuehlen", "who-five-keys", "bzfe-haltbarkeit"],
   },
   {
     id: "naehrstoffschonung-acrylamid",
@@ -325,7 +325,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
     intro:
       "Wie du garst, entscheidet nicht nur über den Geschmack: Schonendes Dünsten bewahrt Vitamine, und goldgelbes statt verkohltes Bräunen senkt Acrylamid drastisch.",
     paragraphs: [
-      "Viele hitze- und wasserempfindliche Nährstoffe — allen voran Folat (DGE FAQ Folat) und Vitamin C — gehen vor allem verloren, wenn Gemüse fein geschnitten lange in viel sprudelndem Wasser liegt und das Kochwasser anschließend abgegossen wird. Mit wenigen Handgriffen bleibt deutlich mehr im Essen: Gemüse erst kurz vor dem Garen waschen und schneiden, mit wenig Wasser bei geschlossenem Deckel dünsten oder dämpfen (statt auszukochen), oder gleich in Suppen und Eintöpfen verarbeiten, bei denen die Brühe mitgegessen wird. Auch ungesüßtes, ungewürztes Tiefkühl-Naturgemüse spart im Alltag Schneidezeit — wichtig nach BfR: Tiefkühlgemüse und Tiefkühlbeeren vor dem Verzehr stets intensiv und vollständig auf mindestens 70 °C (mindestens 2 Minuten) durcherhitzen, z. B. im geschlossenen Topf mit wenig Wasser gedünstet.",
+      "Viele hitze- und wasserempfindliche Nährstoffe — allen voran Folat (DGE FAQ Folat) und Vitamin C — gehen vor allem verloren, wenn Gemüse fein geschnitten lange in viel sprudelndem Wasser liegt und das Kochwasser anschließend abgegossen wird. Mit wenigen Handgriffen bleibt deutlich mehr im Essen: Gemüse erst kurz vor dem Garen waschen und schneiden, mit wenig Wasser bei geschlossenem Deckel dünsten oder dämpfen (statt auszukochen), oder gleich in Suppen und Eintöpfen verarbeiten, bei denen die Brühe mitgegessen wird. Auch ungesüßtes, ungewürztes Tiefkühl-Naturgemüse spart im Alltag Schneidezeit — wichtig nach BfR: Tiefkühlgemüse vor dem Verzehr vollständig auf mindestens 70 °C (mindestens 2 Minuten) durcherhitzen, Tiefkühlbeeren wegen hitzeresistenter Viren sogar auf etwa 90 °C (kurz aufkochen).",
       "Beim starken trockenen Erhitzen stärkereicher Lebensmittel — etwa Kartoffelspalten, Pommes frites, Bratkartoffeln, Toast oder Gebäck — entsteht aus natürlichen Inhaltsstoffen (Asparagin und reduzierenden Zuckern) der Prozesskontaminant Acrylamid, der im Tierversuch erbgutschädigend und krebserregend wirkt. Laut Bundesinstitut für Risikobewertung (BfR, 2024) beginnt die Acrylamidbildung bereits ab etwa 120 °C und steigt ab 170 bis 180 °C sprunghaft an. Die griffige BfR-Schutzregel lautet „Vergolden statt verkohlen“: stärkereiche Speisen möglichst nicht über 180 °C und nicht länger als nötig erhitzen, nur goldgelb bräunen und stark gebräunte oder verkohlte Stellen konsequent entfernen.",
       "Eine kluge Alltagsküche verbindet diese Gartechnik mit sicherer Resteverwertung statt Wegwerf-Reflex: Gekühlt gelagertes Ofengemüse oder gekochte Kartoffeln (unter +7 °C, innerhalb von 2 bis 3 Tagen) verwandeln sich in 10 Minuten in eine Gemüse-Ei-Pfanne, eine cremige Suppe oder ein warmes Vollkorn-Sandwich — vor dem Servieren an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen. So schützt du Gesundheit, Budget und Ressourcen gleichzeitig.",
     ],
@@ -333,7 +333,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Dünste Gemüse schonend mit wenig Wasser (DGE FAQ Folat; TK-Gemüse laut BfR vollständig auf ≥ 70 °C durcherhitzen), beachte die BfR-Acrylamid-Regel „Vergolden statt verkohlen“ (Bildung ab ~120 °C, Sprung ab 170–180 °C → möglichst ≤ 180 °C) und verwerte gekühlte Reste binnen 2–3 Tagen.",
     safetyNote: {
       title: "BfR-Acrylamid-, TK- & Reste-Leitplanke",
-      body: "Acrylamid bildet sich beim trockenen Erhitzen stärkereicher Lebensmittel ab ca. 120 °C und steigt ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und verkohlte Stellen entfernen (BfR). Tiefkühlgemüse und TK-Beeren vor dem Verzehr stets intensiv und vollständig durcherhitzen (≥ 70 °C / 2 Min.; BfR). Gekühlte Reste (< 7 °C) binnen 2–3 Tagen auf ≥ 70 °C (2 Min.) erhitzen; abgelaufenes Verbrauchsdatum niemals essen.",
+      body: "Acrylamid bildet sich beim trockenen Erhitzen stärkereicher Lebensmittel ab ca. 120 °C und steigt ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und verkohlte Stellen entfernen (BfR). Tiefkühlgemüse vollständig auf ≥ 70 °C (2 Min.) und TK-Beeren auf etwa 90 °C durcherhitzen (BfR). Gekühlte Reste (< 7 °C) binnen 2–3 Tagen auf ≥ 70 °C (2 Min.) erhitzen; abgelaufenes Verbrauchsdatum niemals essen.",
     },
     figureId: "naehrstoffschonung-acrylamid",
     quiz: {

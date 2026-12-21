@@ -9,28 +9,28 @@ export const LB2_LESSONS: readonly Lesson[] = [
     intro:
       "Die meisten Erwachsenen brauchen keinen teuren Multivitamin-Cocktail — aber drei bis vier echte Engpässe im deutschen Alltag verdienen klares, sauberes Handeln.",
     paragraphs: [
-      "Bei der Jodversorgung nennt die DGE (2025 aktualisiert) für Jugendliche ab 13 Jahren und Erwachsene einen Referenzwert von 150 µg Jod pro Tag (Schwangere 220 µg, Stillende 230 µg). Weil viele Haushalte auf unjodiertes Meersalz umsteigen oder wenig Seefisch essen, zählt Jod in Deutschland weiterhin zu den wichtigsten Engpass-Nährstoffen. Der einfachste sichere Alltagshebel ohne Tabletten ist der konsequente Einsatz von sparsam dosiertem jodiertem (und fluoridiertem) Speisesalz, kombiniert mit Milchprodukten und gelegentlichem Seefisch — statt hochdosierter Algenpräparate, vor deren stark schwankendem Jodgehalt die DGE (FAQ Jod, Frage 20) unter Verweis auf das BfR warnt. Während der gesamten Schwangerschaft und Stillzeit empfehlen Netzwerk Gesund ins Leben und DGE zusätzlich zur ausgewogenen Ernährung ein Supplement mit 100 bis 150 µg Jod pro Tag — bei bestehenden Schilddrüsenerkrankungen jedoch zwingend erst nach vorheriger ärztlicher Rücksprache.",
+      "Bei der Jodversorgung nennt die DGE (2025 aktualisiert) für Jugendliche ab 13 Jahren und Erwachsene einen Referenzwert von 150 µg Jod pro Tag (Schwangere 220 µg, Stillende 230 µg). Weil viele Haushalte auf unjodiertes Meersalz umsteigen oder wenig Seefisch essen, zählt Jod in Deutschland weiterhin zu den wichtigsten Engpass-Nährstoffen. Der einfachste sichere Alltagshebel ohne Tabletten ist der konsequente Einsatz von sparsam dosiertem jodiertem (und fluoridiertem) Speisesalz, kombiniert mit Milchprodukten und gelegentlichem Seefisch — statt hochdosierter Algenpräparate, vor deren stark schwankendem Jodgehalt die DGE (FAQ Jod, Frage 20) unter Verweis auf das BfR warnt. In der Schwangerschaft empfiehlt das Netzwerk Gesund ins Leben zusätzlich 100 bis 150 µg Jod pro Tag und in der Stillzeit 100 µg/Tag (die DGE nennt in der FAQ Jod für Schwangere und Stillende 100 [bis 150] µg) — bei bestehenden Schilddrüsenerkrankungen jedoch zwingend erst nach vorheriger ärztlicher Rücksprache.",
       "Auch bei Folat, Folsäure und Vitamin D lohnt der genaue Blick in die Quellen: Erwachsene benötigen laut DGE 300 µg Folat-Äquivalente pro Tag (reichlich in grünem Blattgemüse, Hülsenfrüchten und Vollkorn). Bei Kinderwunsch empfiehlt das Netzwerk Gesund ins Leben (Alaze-Hagemann et al., 2026) zusätzlich 400 µg Folsäure pro Tag ab mindestens 4 Wochen vor der Konzeption bis zum Ende der 12. Schwangerschaftswoche; beginnt die Einnahme erst später (< 4 Wochen vor Konzeption), sind es 800 µg Folsäure pro Tag bis zum Ende der 12. SSW — sofort zu starten ohne Arzt-Wartezeit, weil sich das Neuralrohr bereits etwa 4 Wochen nach der Konzeption schließt. Bei Vitamin D nennt die DGE 20 µg (800 IE) pro Tag als Schätzwert bei fehlender Eigenbildung. Ein Vitamin-D-Präparat empfiehlt die DGE (FAQ Frage 12) nur dann, wenn eine unzureichende Versorgung nachgewiesen ist UND weder über die Ernährung noch über Sonnenbestrahlung behoben werden kann. Laut BfR-Presseinformation 27/2023 sind hochdosierte Präparate mit 100 µg (4 000 IE) oder mehr pro Tag nicht nötig und können langfristig die Gesundheit beeinträchtigen — wer ergänzt, sollte auf höchstens 20 µg pro Tagesdosis zurückgreifen.",
       "Beim Eisen gelten nach DGE-Referenzwerten 11 mg pro Tag für Männer, 16 mg für prämenopausale Frauen, 14 mg für postmenopausale Frauen, 27 mg für Schwangere und 16 mg für Stillende. Pflanzliches Nicht-Hämeisen aus Linsen, Hafer, Vollkorn und Kürbiskernen wird besser aufgenommen, wenn gleichzeitig Vitamin C (z. B. Paprika, Zitronensaft, Beeren) auf dem Teller liegt — während Polyphenole in Kaffee und schwarzem Tee die Aufnahme hemmen. Laut DGE FAQ Eisen wird deshalb empfohlen, während sowie kurz vor oder nach den Mahlzeiten keinen Kaffee oder schwarzen Tee zu trinken. Vor unkontrollierten Eisen-Nahrungsergänzungsmitteln ohne ärztlich festgestellten Mangel rät das BfR (FAQ Eisen) ausdrücklich ab, weil eine dauerhaft hohe Eisenzufuhr gesundheitliche Risiken erhöhen kann.",
     ],
     takeaway:
-      "Löse Alltagsengpässe gezielt am Teller (Jodsalz statt unjodiertem Meersalz, Eisen + Vitamin C ohne Kaffee/Tee zur Mahlzeit), nutze Folsäure sofort gezielt (400 vs. 800 µg bis Ende 12. SSW) sowie Jod (100–150 µg in Schwangerschaft & Stillzeit, bei Schilddrüse erst nach Arztrücksprache) und meide blinde Hochdosis-NEM (BfR: Vitamin D max. 20 µg/Tag, kein Eisen auf Verdacht).",
+      "Löse Alltagsengpässe gezielt am Teller (Jodsalz statt unjodiertem Meersalz, Eisen + Vitamin C ohne Kaffee/Tee zur Mahlzeit), nutze Folsäure sofort gezielt (400 vs. 800 µg bis Ende 12. SSW) sowie Jod (Schwangerschaft 100–150 µg / Stillzeit 100 µg nach GIL, bei Schilddrüse erst nach Arztrücksprache) und meide blinde Hochdosis-NEM (BfR: Vitamin D max. 20 µg/Tag, kein Eisen auf Verdacht).",
     safetyNote: {
       title: "BfR- & Schwangerschafts-Leitplanke (Mikronährstoffe)",
-      body: "Keine blinden Hochdosis-NEM (BfR-PI 27/2023: keine 100-µg-Vitamin-D-Präparate, bei Ergänzung höchstens 20 µg/Tag; BfR FAQ Eisen: kein Eisen ohne Mangelbefund; DGE FAQ Jod: Vorsicht bei Algenpräparaten). Bei Folsäure-Spätstart (< 4 Wochen vor Konzeption) sofort 800 µg Folsäure/Tag bis Ende 12. SSW einnehmen; nur vor einer zusätzlichen Jod-Einnahme (100–150 µg in Schwangerschaft & Stillzeit) ist bei Schilddrüsenerkrankung vorher zwingend ärztliche Rücksprache nötig.",
+      body: "Keine blinden Hochdosis-NEM (BfR-PI 27/2023: keine 100-µg-Vitamin-D-Präparate, bei Ergänzung höchstens 20 µg/Tag; BfR FAQ Eisen: kein Eisen ohne Mangelbefund; DGE FAQ Jod: Vorsicht bei Algenpräparaten). Bei Folsäure-Spätstart (< 4 Wochen vor Konzeption) sofort 800 µg Folsäure/Tag bis Ende 12. SSW einnehmen; nur vor einer zusätzlichen Jod-Einnahme (100–150 µg in Schwangerschaft bzw. 100 µg in Stillzeit nach GIL) ist bei Schilddrüsenerkrankung vorher zwingend ärztliche Rücksprache nötig.",
     },
     figureId: "mikronaehrstoffe-alltag",
     quiz: {
       question:
         "Nach einem positiven Schwangerschaftstest stellt sich heraus, dass vor der Empfängnis noch keine Folsäure eingenommen wurde; außerdem ist eine Schilddrüsenerkrankung bekannt. Welche Empfehlung trennt beide Stoffe nach Netzwerk Gesund ins Leben exakt richtig?",
       answer:
-        "800 µg Folsäure/Tag sofort als gezieltes Supplement bis Ende der 12. SSW beginnen; bei dem zusätzlichen Jod-Supplement (sonst 100–150 µg/Tag in Schwangerschaft und Stillzeit) wegen der Schilddrüsenerkrankung zuvor ärztliche Rücksprache halten.",
+        "800 µg Folsäure/Tag sofort als gezieltes Supplement bis Ende der 12. SSW beginnen; bei dem zusätzlichen Jod-Supplement (sonst 100–150 µg/Tag in der Schwangerschaft, 100 µg/Tag in der Stillzeit) wegen der Schilddrüsenerkrankung zuvor ärztliche Rücksprache halten.",
       wrong: [
         "Sowohl mit der Folsäure als auch mit Jod mehrere Wochen bis zum nächsten Facharzttermin warten und danach pauschal 400 µg Folsäure plus Algen-Jod nehmen.",
         "Nach positivem Test ist Folsäure nutzlos und sollte vollständig abgesetzt werden.",
       ],
       explanation:
-        "Das Neuralrohr schließt sich bereits ca. 4 Wochen nach der Konzeption — die 800 µg Folsäure (Spätstart, bis Ende 12. SSW) empfiehlt das Netzwerk Gesund ins Leben daher sofort ohne Arzt-Vorbehalt. Ausschließlich das Jod-Supplement (100–150 µg/Tag in Schwangerschaft und Stillzeit) steht bei Schilddrüsenerkrankungen unter ärztlichem Vorbehalt.",
+        "Das Neuralrohr schließt sich bereits ca. 4 Wochen nach der Konzeption — die 800 µg Folsäure (Spätstart, bis Ende 12. SSW) empfiehlt das Netzwerk Gesund ins Leben daher sofort ohne Arzt-Vorbehalt. Ausschließlich das Jod-Supplement (100–150 µg/Tag in der Schwangerschaft bzw. 100 µg/Tag in der Stillzeit nach GIL) steht bei Schilddrüsenerkrankungen unter ärztlichem Vorbehalt.",
     },
     workshop: {
       kind: "classify",
@@ -92,14 +92,14 @@ export const LB2_LESSONS: readonly Lesson[] = [
         hints: [
           "Nenne beide DGE-Bedingungen für ein Vitamin-D-Präparat (nachgewiesene Unterversorgung UND weder durch Kost noch Sonne behebbar) sowie das BfR-Limit (max. 20 µg/Tag; 100 µg riskant).",
           "Trenne Folsäure-Spätstart (800 µg sofort bis Ende 12. SSW, da sich das Neuralrohr ~4 Wochen nach Konzeption schließt) sauber vom Jod-Vorbehalt.",
-          "Nenne die ärztliche Rücksprache speziell für Jod (100–150 µg/Tag in Schwangerschaft und Stillzeit) bei Schilddrüsenerkrankung.",
+          "Nenne die ärztliche Rücksprache speziell für Jod (100–150 µg/Tag in der Schwangerschaft, 100 µg/Tag in der Stillzeit) bei Schilddrüsenerkrankung.",
         ],
         model:
-          "Beide Aussagen sind fachlich falsch. Erstens sind 20 µg (800 IE) Vitamin D pro Tag laut DGE ein Schätzwert bei fehlender Eigenbildung; ein Präparat empfiehlt die DGE (FAQ Frage 12) nur, wenn eine unzureichende Versorgung nachgewiesen ist UND weder über Ernährung noch über Sonnenbestrahlung behoben werden kann. Laut BfR-Presseinformation 27/2023 sind 100 µg/Tag nicht nötig und langfristig riskant — bei Ergänzung rät das BfR zu höchstens 20 µg/Tag. Zweitens müssen Folsäure und Jod sauber getrennt werden: Bei Spätstart (< 4 Wochen vor Konzeption) sollten 800 µg Folsäure/Tag bis Ende der 12. SSW sofort ohne Wartezeit begonnen werden, weil sich das Neuralrohr schon rund 4 Wochen nach der Konzeption schließt. Nur das zusätzliche Jod-Supplement (sonst 100–150 µg/Tag in Schwangerschaft und Stillzeit) erfordert bei bekannter Schilddrüsenerkrankung vorher ärztliche Rücksprache.",
+          "Beide Aussagen sind fachlich falsch. Erstens sind 20 µg (800 IE) Vitamin D pro Tag laut DGE ein Schätzwert bei fehlender Eigenbildung; ein Präparat empfiehlt die DGE (FAQ Frage 12) nur, wenn eine unzureichende Versorgung nachgewiesen ist UND weder über Ernährung noch über Sonnenbestrahlung behoben werden kann. Laut BfR-Presseinformation 27/2023 sind 100 µg/Tag nicht nötig und langfristig riskant — bei Ergänzung rät das BfR zu höchstens 20 µg/Tag. Zweitens müssen Folsäure und Jod sauber getrennt werden: Bei Spätstart (< 4 Wochen vor Konzeption) sollten 800 µg Folsäure/Tag bis Ende der 12. SSW sofort ohne Wartezeit begonnen werden, weil sich das Neuralrohr schon rund 4 Wochen nach der Konzeption schließt. Nur das zusätzliche Jod-Supplement (sonst 100–150 µg/Tag in der Schwangerschaft bzw. 100 µg/Tag in der Stillzeit nach Gesund ins Leben) erfordert bei bekannter Schilddrüsenerkrankung vorher ärztliche Rücksprache.",
         criteria: [
           "Du nennst beide DGE-Bedingungen für Vitamin D (nachgewiesene Unterversorgung UND nicht über Kost/Sonne behebbar) sowie die BfR-Grenze (max. 20 µg/Tag, 100 µg riskant).",
           "Du trennst den sofortigen Folsäure-Spätstart (800 µg bis Ende 12. SSW) klar vom ärztlichen Jod-Vorbehalt.",
-          "Du nennst Jod (100–150 µg/Tag) für Schwangerschaft und Stillzeit mit Rücksprache bei Schilddrüsenerkrankung.",
+          "Du nennst Jod (Schwangerschaft 100–150 µg / Stillzeit 100 µg) mit Rücksprache bei Schilddrüsenerkrankung.",
         ],
       },
     },
@@ -112,6 +112,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
       "dge-speisesalz",
       "gil-folsaeure",
       "gil-jod",
+      "gil-stillzeit-jod",
       "bfr-nem",
       "bfr-vitd-2023",
       "bfr-eisen-nem",
@@ -136,7 +137,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
       "Bei Übergewicht/Adipositas zeigten DIETFITS (2018), Sacks (2009) und Liu (2022) keinen pauschalen Makro- oder Fasten-Wundereffekt gegenüber vergleichbarer Energiereduktion; gut geplante vegane Kost ist laut DGE 2024 für gesunde Erwachsene mit dauerhaftem B12-Präparat möglich (4,0 µg/Tag = Gesamtzufuhr-Schätzwert, keine pauschale Tablettendosis; vulnerable Gruppen: weder für noch gegen).",
     safetyNote: {
       title: "DGE-Leitplanke Vegan (2024), Leinsamen & Fasten-Grenze",
-      body: "Bei veganer Ernährung ist ein dauerhaftes Vitamin-B12-Präparat plus regelmäßige ärztliche Kontrolle unverzichtbar (4,0 µg/Tag ist der Gesamtzufuhr-Schätzwert, keine pauschale Tablettendosis). Für Schwangere, Stillende, Kinder, Jugendliche und ältere Menschen gibt die DGE 2024 weder eine Empfehlung für noch gegen vegane Kost. Geschrotete Leinsamen: max. 15 g/Mahlzeit bzw. 20 g/Tag (DGE); TK-Beeren vor dem Verzehr vollständig erhitzen (BfR). Intervallfasten ersetzt keine gute Lebensmittelauswahl (DGE) und ist bei Schwangerschaft, Stillzeit, Untergewicht oder Essstörungen ungeeignet.",
+      body: "Bei veganer Ernährung ist ein dauerhaftes Vitamin-B12-Präparat plus regelmäßige ärztliche Kontrolle unverzichtbar (4,0 µg/Tag ist der Gesamtzufuhr-Schätzwert, keine pauschale Tablettendosis). Für Schwangere, Stillende, Kinder, Jugendliche und ältere Menschen gibt die DGE 2024 weder eine Empfehlung für noch gegen vegane Kost. Geschrotete Leinsamen: max. 15 g/Mahlzeit bzw. 20 g/Tag (DGE); TK-Beeren vor dem Verzehr auf etwa 90 °C erhitzen (BfR). Intervallfasten ersetzt keine gute Lebensmittelauswahl (DGE) und ist bei Schwangerschaft, Stillzeit, Untergewicht oder Essstörungen ungeeignet.",
     },
     figureId: "kostformen-vegan-trends",
     lab: "micronutrients",

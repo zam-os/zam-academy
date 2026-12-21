@@ -18,7 +18,9 @@ export type ParentResponseId =
   | "structured-meal-pauses"
   | "pressure-three-bites"
   | "bribe-with-sweets"
-  | "cook-extra-meal";
+  | "cook-extra-meal"
+  | "allow-tablet-distraction"
+  | "allow-afternoon-grazing";
 
 export type ResponsibilityLane =
   | "unchecked"
@@ -41,7 +43,12 @@ export interface FamilyConflict {
   readonly context: string;
   readonly expectedResponse: Exclude<
     ParentResponseId,
-    "none" | "pressure-three-bites" | "bribe-with-sweets" | "cook-extra-meal"
+    | "none"
+    | "pressure-three-bites"
+    | "bribe-with-sweets"
+    | "cook-extra-meal"
+    | "allow-tablet-distraction"
+    | "allow-afternoon-grazing"
   >;
   readonly expectedLane: Exclude<ResponsibilityLane, "unchecked" | "parents-control-amount">;
   readonly evidenceAnchor: string;
@@ -57,9 +64,9 @@ export const FAMILY_CONFLICTS: readonly FamilyConflict[] = [
       "Auf dem Familientisch stehen Vollkornnudeln, milde Linsensoße und gedünsteter Brokkoli. Das 3-jährige Kind schiebt den Brokkoli sofort weg und ruft: „Bäh, grün!“",
     expectedResponse: "neutral-mere-exposure",
     expectedLane: "child-whether-how-much",
-    evidenceAnchor: "Wardle 2003 · Nekitsing 2018 (n = 4 017) · Netzwerk Gesund ins Leben",
+    evidenceAnchor: "Nekitsing 2018 (n = 4 017) · Wardle 2003 · Netzwerk Gesund ins Leben",
     explanation:
-      "Zwischen 2 und 6 Jahren erreicht die Neophobie (Misstrauen gegenüber Neuem) ihren Höhepunkt. Laut Netzwerk Gesund ins Leben und Metaanalysen (Nekitsing 2018; Wardle 2003) hilft wiederholtes, druckfreies Anbieten in purer Form (oft 8–10+ Kontakte), während Druck nachweislich Ablehnung und negativen Affekt verstärkt (Galloway 2006). Ob das Kind heute probiert, liegt in der Kind-Bahn.",
+      "Zwischen 2 und 6 Jahren erreicht die Neophobie (Vorsicht gegenüber Neuem) ihren Höhepunkt. Laut Netzwerk Gesund ins Leben (moderate Evidenz) und der Metaanalyse von Nekitsing et al. (2018; 30 Studien / 44 Interventionsarme) steigert wiederholtes, druckfreies Anbieten und Probieren (oft 8–10 oder mehr Probierversuche) die Akzeptanz, während Aufess-Druck in Experimenten (Galloway 2006) in der Situation mehr Abwehr und weniger Verzehr auslöste. Ob das Kind heute probiert, liegt in der Kind-Bahn.",
   },
   {
     id: "dessert-bargain",
@@ -71,7 +78,7 @@ export const FAMILY_CONFLICTS: readonly FamilyConflict[] = [
     expectedLane: "parents-what-when-where",
     evidenceAnchor: "Birch et al. 1984 (Konzept-Übertragung) · Netzwerk Gesund ins Leben",
     explanation:
-      "Im klassischen Experiment von Birch et al. (1984) mit ungewohnten Getränken im Vorschulalter senkte eine „Wenn-dann“-Belohnung die Beliebtheit des „Mittel-zum-Zweck“-Lebensmittels — dieses Prinzip wird in den Handlungsempfehlungen (Netzwerk Gesund ins Leben) auf Gemüse/Nachtisch übertragen: Essen weder zur Belohnung noch zur Bestrafung nutzen! Ob und wann es ein kleines Dessert gibt, entscheiden Eltern neutral im Angebot (Eltern-Bahn Was/Wann).",
+      "Im klassischen Experiment von Birch et al. (1984) mit ungewohnten Getränken im Vorschulalter senkte eine „Wenn-dann“-Belohnung die Beliebtheit der als Pflicht eingesetzten Speise. Auch wenn das Netzwerk Gesund ins Leben die Studienlage insgesamt als heterogen einstuft, empfiehlt es klar: Essen weder zur Belohnung noch zur Bestrafung nutzen! Ob und wann es ein kleines Dessert gibt, entscheiden Eltern neutral im Angebot (Eltern-Bahn Was/Wann).",
   },
   {
     id: "barely-eats-today",
@@ -83,7 +90,7 @@ export const FAMILY_CONFLICTS: readonly FamilyConflict[] = [
     expectedLane: "child-whether-how-much",
     evidenceAnchor: "Satter 1986/1990 (sDOR) · Netzwerk Gesund ins Leben (Hunger & Sättigung)",
     explanation:
-      "Gesunde Kleinkinder regulieren ihre Energieaufnahme über Tage hinweg erstaunlich präzise. Laut Netzwerk Gesund ins Leben genügt 1–2× freundliches Ermutigen ohne Tricks oder Spiele; lehnt das Kind weiter ab, respektieren Eltern das Sättigungssignal, beenden die Mahlzeit ruhig und schieben keine Extraspeisen als Ersatz nach. Ob und wie viel gegessen wird, gehört in die Kind-Bahn.",
+      "Gesunde Kleinkinder regulieren ihre Energieaufnahme über Tage hinweg erstaunlich verlässlich. Laut Netzwerk Gesund ins Leben genügt 1–2× freundliches Ermutigen ohne Tricks oder Spiele; lehnt das Kind weiter ab, respektieren Eltern das Sättigungssignal, beenden die Mahlzeit ruhig und schieben keine Extraspeisen als Ersatz nach. Ob und wie viel gegessen wird, gehört in die Kind-Bahn.",
   },
   {
     id: "short-order-cook",
@@ -107,7 +114,7 @@ export const FAMILY_CONFLICTS: readonly FamilyConflict[] = [
     expectedLane: "parents-what-when-where",
     evidenceAnchor: "Netzwerk Gesund ins Leben (Gemeinsame Mahlzeiten) · Dallacker 2019",
     explanation:
-      "Bildschirmmedien lenken von den eigenen Hunger- und Sättigungssignalen ab und verdrängen das soziale Vorbild am Tisch. Laut Netzwerk Gesund ins Leben und der Metaanalyse von Dallacker et al. (2019 — überwiegend Beobachtungsstudien) hängen ausgeschaltete Bildschirme, ruhige Atmosphäre und positives Vorbild positiv mit der Ernährungsqualität zusammen. Das „Wo und Wie“ gestalten die Eltern.",
+      "Bildschirmmedien lenken von den eigenen Hunger- und Sättigungssignalen ab und verdrängen das soziale Vorbild am Tisch. Laut Netzwerk Gesund ins Leben und der Metaanalyse von Dallacker et al. (2019 — überwiegend Beobachtungsstudien, kleine Effektstärke) hängen ausgeschaltete Bildschirme, ruhige Atmosphäre und positives Vorbild positiv mit der Ernährungsqualität zusammen. Das „Wo und Wie“ gestalten die Eltern.",
   },
   {
     id: "grazing-between-meals",
@@ -159,9 +166,12 @@ export function evaluateFamilyTable(input: FamilyTableLabInput): FamilyTableEval
   const isPressure = input.response === "pressure-three-bites";
   const isBribe = input.response === "bribe-with-sweets";
   const isExtraCook = input.response === "cook-extra-meal";
+  const isTablet = input.response === "allow-tablet-distraction";
+  const isGrazing = input.response === "allow-afternoon-grazing";
   const breaksLane = input.laneCheck === "parents-control-amount";
 
-  const counterproductive = isPressure || isBribe || isExtraCook || breaksLane;
+  const counterproductive =
+    isPressure || isBribe || isExtraCook || isTablet || isGrazing || breaksLane;
   const responseOk = !counterproductive && input.response === conflict.expectedResponse;
   const laneOk = !breaksLane && input.laneCheck === conflict.expectedLane;
   const allOk = responseOk && laneOk && !counterproductive;
@@ -171,38 +181,42 @@ export function evaluateFamilyTable(input: FamilyTableLabInput): FamilyTableEval
       ? { label: "Druckfreiheit", stateText: "Belastet (Druck/Handel)", level: "risk" }
       : input.response === "none"
         ? { label: "Druckfreiheit", stateText: "Noch offen", level: "mixed" }
-        : isExtraCook
+        : isExtraCook || isTablet || isGrazing
           ? { label: "Druckfreiheit", stateText: "Kurzfristig ruhig", level: "mixed" }
           : { label: "Druckfreiheit", stateText: "Hoch · entspannt", level: "good" };
 
-  const splitInd: QualitativeIndicator = breaksLane || isPressure || isBribe
-    ? { label: "Verantwortungsteilung", stateText: "Durchbrochen", level: "risk" }
-    : isExtraCook
-      ? { label: "Verantwortungsteilung", stateText: "Eltern-Bahn aufgegeben", level: "risk" }
-      : laneOk && responseOk
-        ? { label: "Verantwortungsteilung", stateText: "Klar (sDOR)", level: "good" }
-        : { label: "Verantwortungsteilung", stateText: "Zuordnung prüfen", level: "mixed" };
+  const splitInd: QualitativeIndicator =
+    breaksLane || isPressure || isBribe
+      ? { label: "Verantwortungsteilung", stateText: "Durchbrochen", level: "risk" }
+      : isExtraCook || isTablet || isGrazing
+        ? { label: "Verantwortungsteilung", stateText: "Eltern-Bahn geschwächt", level: "risk" }
+        : allOk
+          ? { label: "Verantwortungsteilung", stateText: "Klar (sDOR)", level: "good" }
+          : { label: "Verantwortungsteilung", stateText: "Zuordnung prüfen", level: "mixed" };
 
-  const exposureInd: QualitativeIndicator = isPressure || isBribe
-    ? { label: "Probierchance", stateText: "Blockiert (Reaktanz)", level: "risk" }
-    : isExtraCook
-      ? { label: "Probierchance", stateText: "Umgehung per Extrawurst", level: "risk" }
-      : responseOk
-        ? { label: "Probierchance", stateText: "Offen · langfristig", level: "good" }
-        : { label: "Probierchance", stateText: "Unklar", level: "mixed" };
+  const exposureInd: QualitativeIndicator =
+    isPressure || isBribe
+      ? { label: "Probierchance", stateText: "Blockiert (Abwehr)", level: "risk" }
+      : isExtraCook || isTablet || isGrazing
+        ? { label: "Probierchance", stateText: "Geschwächt (Ablenkung/Ersatz)", level: "risk" }
+        : responseOk
+          ? { label: "Probierchance", stateText: "Offen · druckfrei", level: "good" }
+          : { label: "Probierchance", stateText: "Unklar", level: "mixed" };
 
   const reliefInd: QualitativeIndicator = isExtraCook
     ? { label: "Eltern-Entlastung", stateText: "Erschöpfend (Doppelkoch)", level: "risk" }
     : isPressure || isBribe
       ? { label: "Eltern-Entlastung", stateText: "Machtkampf am Tisch", level: "risk" }
-      : allOk
-        ? { label: "Eltern-Entlastung", stateText: "Entlastend & planbar", level: "good" }
-        : { label: "Eltern-Entlastung", stateText: "In Prüfung", level: "mixed" };
+      : isTablet || isGrazing
+        ? { label: "Eltern-Entlastung", stateText: "Verzögert Konflikt nur", level: "risk" }
+        : allOk
+          ? { label: "Eltern-Entlastung", stateText: "Entlastend & planbar", level: "good" }
+          : { label: "Eltern-Entlastung", stateText: "In Prüfung", level: "mixed" };
 
   const hints: string[] = [];
   if (isPressure) {
     hints.push(
-      "DRUCK-WARNUNG (Galloway et al., 2006): „Anstands-Bissen“ oder Aufess-Druck erhöhen nachweislich Widerstand und negativen Affekt und senken den freiwilligen Verzehr — das durchbricht die Kind-Bahn!",
+      "DRUCK-WARNUNG (Galloway et al., 2006 / Gesund ins Leben): Aufess-Druck löste im Experiment mehr negative Kommentare und geringeren Verzehr aus und durchbricht die Kind-Bahn!",
     );
   }
   if (isBribe) {
@@ -213,6 +227,16 @@ export function evaluateFamilyTable(input: FamilyTableLabInput): FamilyTableEval
   if (isExtraCook) {
     hints.push(
       "KURZBESTELL-WARNUNG (Netzwerk Gesund ins Leben / Satter): Sofort ein Extra-Gericht zu kochen, gibt die Eltern-Bahn („Was“) auf, erschöpft Eltern dauerhaft und verhindert Gewöhnung an die Familienkost.",
+    );
+  }
+  if (isTablet) {
+    hints.push(
+      "BILDSCHIRM-WARNUNG (Netzwerk Gesund ins Leben): Bildschirmmedien beim Essen lenken von Hunger- und Sättigungssignalen ab und verdrängen das soziale Vorbild am Tisch.",
+    );
+  }
+  if (isGrazing) {
+    hints.push(
+      "RHYTHMUS-WARNUNG (Netzwerk Gesund ins Leben): Dauer-Snacking und Kakao zwischen den Mahlzeiten dämpfen den Appetit am Familientisch und belasten die Milchzähne — 2–3 h Essenspausen (nur Wasser/ungesüßter Tee) helfen!",
     );
   }
   if (breaksLane) {
@@ -256,21 +280,20 @@ export function evaluateFamilyTableGoals(input: FamilyTableLabInput): readonly L
     {
       id: "pressure-free-exposure",
       label:
-        "Druckfreiheit & Mere Exposure: Konflikt 1 („Brokkoli abgelehnt“) oder Konflikt 2 („Nachtisch-Verhandlung“) ohne Essensdruck und Belohnungshandel lösen",
+        "Neophobie & Nachtisch-Konflikt: Konflikt 1 („Brokkoli abgelehnt“) oder Konflikt 2 („Nachtisch-Verhandlung“) stimmig lösen",
       reached:
         (ev.conflict.id === "broccoli-refused" || ev.conflict.id === "dessert-bargain") &&
         ev.allOk,
     },
     {
       id: "protect-satiety-lane",
-      label:
-        "Kind-Bahn schützen: Konflikt 3 („Kind isst heute kaum“) ruhig ohne Tricks oder Ersatzessen lösen und der Kind-Bahn (Ob & Wie viel) zuordnen",
+      label: "Schwankender Kinder-Appetit: Konflikt 3 („Kind isst heute kaum“) stimmig lösen",
       reached: ev.conflict.id === "barely-eats-today" && ev.allOk,
     },
     {
       id: "parent-lane-structure",
       label:
-        "Eltern-Bahn stärken (Was, Wann, Wo): Konflikt 4 („Baukasten statt Extrawurst“), Konflikt 5 („Bildschirm aus“) oder Konflikt 6 („Essenspausen“) sauber lösen",
+        "Alltagsstruktur am Familientisch: Konflikt 4 („Drei Wünsche“), Konflikt 5 („Tablet beim Essen“) oder Konflikt 6 („Dauer-Snacking“) stimmig lösen",
       reached:
         (ev.conflict.id === "short-order-cook" ||
           ev.conflict.id === "tablet-at-table" ||

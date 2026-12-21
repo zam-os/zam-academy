@@ -476,25 +476,25 @@ export function renderChildSafetySvg(input: ChildSafetyLabInput): string {
   const barX = 28;
   const barW = 580;
 
+  const isUnchecked = input.verdict === "unchecked" && input.action === "none";
   const verdictPct = input.verdict === "unchecked" ? 0 : ev.verdictOk ? 1 : 0.25;
   const actionPct = input.action === "none" ? 0 : ev.actionOk ? 1 : 0.25;
-  const safetyPct =
-    input.verdict === "unchecked" && input.action === "none" ? 0.5 : ev.safetyViolated ? 0.14 : 1;
+  const safetyPct = ev.allOk ? 1 : ev.safetyViolated ? 0.14 : isUnchecked ? 0.5 : 0.45;
 
   const verdCls = ev.verdictOk ? "svg-ok-fill" : "svg-warn-fill";
   const actCls = ev.actionOk ? "svg-ok-fill" : "svg-warn-fill";
-  const safCls =
-    input.verdict === "unchecked" && input.action === "none"
-      ? "svg-viz-active"
-      : ev.safetyViolated
-        ? "svg-warn-fill"
-        : "svg-ok-fill";
-  const safLabel =
-    input.verdict === "unchecked" && input.action === "none"
-      ? "○ Fall noch ungeprüft"
-      : ev.safetyViolated
-        ? "✕ Akute Sicherheitswarnung"
-        : "✓ Schutzregel gewahrt";
+  const safCls = ev.allOk
+    ? "svg-ok-fill"
+    : ev.safetyViolated
+      ? "svg-warn-fill"
+      : "svg-viz-active";
+  const safLabel = ev.allOk
+    ? "✓ Schutzregel gewahrt"
+    : ev.safetyViolated
+      ? "✕ Akute Sicherheitswarnung"
+      : isUnchecked
+        ? "○ Fall noch ungeprüft"
+        : "○ Noch nicht geschützt";
 
   return `<svg class="lab-svg" viewBox="0 0 660 222" role="img" aria-label="Live-Prüfstand für Alters- und Lebensmittelsicherheit im Alter von 0 bis 6 Jahren">
     <rect x="0" y="0" width="660" height="222" rx="12" class="svg-canvas"/>
@@ -519,7 +519,7 @@ export function renderChildSafetySvg(input: ChildSafetyLabInput): string {
     <rect x="${barX + 396}" y="166" width="184" height="32" rx="8" class="${safCls}" opacity="0.22"/>
     <text x="${barX + 488}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${safLabel}</text>
 
-    <text x="${barX}" y="213" class="svg-sub-tiny">Leitplanken: kein Honig &lt; 1 J. · Nüsse gemahlen/Mus · rohe Karotte fein gerieben/gegart · Trauben längs geviertelt</text>
+    <text x="${barX}" y="213" class="svg-sub-tiny">Prüfbereiche: Botulismus · Aspiration (Nüsse, Rohkost, runde Früchte) · Infektionen · Salz &amp; Zahnschutz</text>
   </svg>`;
 }
 
@@ -537,13 +537,14 @@ export function renderFamilyTableSvg(input: FamilyTableLabInput): string {
     { x: 340, y: 122, ind: ev.indicators[3] },
   ];
 
-  const laneText =
-    input.laneCheck === "unchecked"
-      ? "Verantwortungsteilung nach Satter (sDOR): Eltern-Bahn vs. Kind-Bahn zuordnen"
-      : input.laneCheck === "parents-control-amount"
-        ? "✕ Konflikt: Ob & Wie viel gehört in die Kind-Bahn — nicht unter Eltern-Kontrolle"
+  const laneText = ev.counterproductive
+    ? "✕ Konflikt: Reaktion oder Rollenverständnis durchbricht die Verantwortungsteilung"
+    : ev.allOk
+      ? "✓ Verantwortungsteilung & Reaktion stimmig: Eltern (Was, Wann, Wo) · Kind (Ob, Wie viel)"
+      : input.laneCheck === "unchecked"
+        ? "Verantwortungsteilung nach Satter (sDOR): Eltern-Bahn vs. Kind-Bahn zuordnen"
         : ev.laneOk
-          ? "✓ Verantwortungsteilung sauber erkannt: Eltern (Was, Wann, Wo) · Kind (Ob, Wie viel)"
+          ? "✓ Fokus-Bahn richtig zugeordnet — nun passende Eltern-Reaktion wählen"
           : "○ Prüfe den Schwerpunkt dieses Konflikts: Eltern-Bahn oder Kind-Bahn?";
 
   return `<svg class="lab-svg" viewBox="0 0 660 226" role="img" aria-label="Qualitative Auswirkung auf Druckfreiheit, Verantwortungsteilung, Probierchance und Eltern-Entlastung am Familientisch">
@@ -678,7 +679,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="b12-daily" ${m.action === "b12-daily" ? "selected" : ""}>Dauerhaftes Vitamin-B12-Präparat einnehmen + regelmäßige ärztliche Kontrolle</option>
             <option value="folate-400" ${m.action === "folate-400" ? "selected" : ""}>400 µg Folsäure/Tag zusätzlich zur Kost bis Ende der 12. SSW</option>
             <option value="folate-800" ${m.action === "folate-800" ? "selected" : ""}>800 µg Folsäure/Tag sofort beginnen bis Ende der 12. SSW (ohne Arzt-Aufschub)</option>
-            <option value="iodine-thyroid-check" ${m.action === "iodine-thyroid-check" ? "selected" : ""}>100–150 µg Jod/Tag (gesamte Schwangerschaft &amp; Stillzeit) erst nach ärztlicher Rücksprache</option>
+            <option value="iodine-thyroid-check" ${m.action === "iodine-thyroid-check" ? "selected" : ""}>Jod-Supplement (Schwangerschaft 100–150 µg / Stillzeit 100 µg/Tag) erst nach ärztlicher Rücksprache</option>
             <option value="iodized-salt-food" ${m.action === "iodized-salt-food" ? "selected" : ""}>Auf sparsam dosiertes jodiertes Speisesalz umsteigen + Milchprodukte/Seefisch nutzen</option>
             <option value="vitd-evidence-check" ${m.action === "vitd-evidence-check" ? "selected" : ""}>Sonne/Kost prüfen; Präparat (BfR: max. 20 µg/Tag) nur bei nachgewiesener, sonst nicht behebbarer Unterversorgung</option>
             <option value="vitc-separate-coffee" ${m.action === "vitc-separate-coffee" ? "selected" : ""}>Pflanzliches Eisen mit Vitamin C kombinieren und Kaffee/Tee nicht zur Mahlzeit trinken</option>
@@ -783,12 +784,13 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           <select id="cs-action">
             <option value="none" ${cs.action === "none" ? "selected" : ""}>Schutzregel wählen</option>
             <option value="avoid-honey-under-1" ${cs.action === "avoid-honey-under-1" ? "selected" : ""}>Kein Honig im gesamten 1. Lebensjahr (BfR: Säuglingsbotulismus-Schutz)</option>
-            <option value="grind-nuts-or-smooth-butter" ${cs.action === "grind-nuts-or-smooth-butter" ? "selected" : ""}>Keine Nüsse im Ganzen oder in Stücken — nur fein gemahlen eingerührt oder als glattes Mus</option>
+            <option value="grind-nuts-or-smooth-butter" ${cs.action === "grind-nuts-or-smooth-butter" ? "selected" : ""}>Keine Nüsse im Ganzen oder in Stücken — nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt</option>
             <option value="grate-fine-or-cook-soft" ${cs.action === "grate-fine-or-cook-soft" ? "selected" : ""}>Hartes rohes Wurzelgemüse (Karotte) fein reiben oder weich garen (nicht als harte Stücke/Viertel!)</option>
-            <option value="quarter-lengthwise" ${cs.action === "quarter-lengthwise" ? "selected" : ""}>Glatte, weiche runde Früchte (Trauben/Kirschtomaten) stets längs vierteln</option>
-            <option value="cook-through-70c-no-raw-animal" ${cs.action === "cook-through-70c-no-raw-animal" ? "selected" : ""}>Keine rohen tierischen Produkte / ungekochten TK-Beeren — vollständig durcherhitzen (≥ 70 °C / ≥ 2 Min.)</option>
+            <option value="quarter-lengthwise" ${cs.action === "quarter-lengthwise" ? "selected" : ""}>Glatte, weiche runde Früchte (Trauben/Kirschtomaten) für Kleinkinder längs vierteln (Babys: meiden)</option>
+            <option value="cook-through-70c-no-raw-animal" ${cs.action === "cook-through-70c-no-raw-animal" ? "selected" : ""}>Tierische Speisen (Ei, Fleisch, Fisch) vollständig auf ≥ 70 °C für ≥ 2 Min. durchgaren (Eigelb &amp; Eiweiß fest)</option>
+            <option value="heat-berries-90c" ${cs.action === "heat-berries-90c" ? "selected" : ""}>Tiefkühlbeeren vor dem Verzehr gründlich auf ca. 90 °C (kurz aufkochen) erhitzen &amp; abkühlen lassen (BfR)</option>
             <option value="separate-before-salting" ${cs.action === "separate-before-salting" ? "selected" : ""}>Basis salzarm kochen, Kinderportion vor dem Salzen abnehmen (1–3 J.: ~1 g Salz/Tag)</option>
-            <option value="offer-whole-pieces-and-cup" ${cs.action === "offer-whole-pieces-and-cup" ? "selected" : ""}>Kein Dauernuckeln am Quetschbeutel — weiche Obststücke zum Kauen &amp; Wasser im Becher anbieten</option>
+            <option value="offer-whole-pieces-and-cup" ${cs.action === "offer-whole-pieces-and-cup" ? "selected" : ""}>Kein Dauernuckeln am Quetschbeutel — in ruhiger Sitzpause weiche Obststücke zum Kauen &amp; Wasser im Becher anbieten</option>
             <option value="serve-as-prepared" ${cs.action === "serve-as-prepared" ? "selected" : ""}>Unverändert servieren: Zubereitung erfüllt bereits alle altersgerechten Sicherheitsregeln</option>
           </select>
         </label>
@@ -816,9 +818,11 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="deconstructed-safe-food" ${ft.response === "deconstructed-safe-food" ? "selected" : ""}>Ein Baukasten-Essen für alle (getrennte Schüsseln + mind. 1 vertraute Komponente) statt Extrawurst kochen</option>
             <option value="screen-free-calm-routine" ${ft.response === "screen-free-calm-routine" ? "selected" : ""}>Bildschirm aus, kurze ruhige Tischzeit, Vorbild leben &amp; selbstständiges Essen unterstützen</option>
             <option value="structured-meal-pauses" ${ft.response === "structured-meal-pauses" ? "selected" : ""}>Fester Mahlzeitenrhythmus (z. B. 3 Haupt- + 2 kleine Zwischenmahlzeiten) mit 2–3 h Essenspause (nur Wasser/Tee)</option>
-            <option value="pressure-three-bites" ${ft.response === "pressure-three-bites" ? "selected" : ""}>Essensdruck: „Mindestens drei Anstands-Bissen, sonst bleibst du sitzen!“</option>
+            <option value="pressure-three-bites" ${ft.response === "pressure-three-bites" ? "selected" : ""}>Essensdruck: „Der Teller wird aufgegessen, sonst bleibst du sitzen!“</option>
             <option value="bribe-with-sweets" ${ft.response === "bribe-with-sweets" ? "selected" : ""}>Belohnungshandel: „Erst die Erbsen aufessen, dann bekommst du Eis!“</option>
             <option value="cook-extra-meal" ${ft.response === "cook-extra-meal" ? "selected" : ""}>Kurzbestell-Küche: Sofort extra Nudeln mit Ketchup als Ersatz kochen</option>
+            <option value="allow-tablet-distraction" ${ft.response === "allow-tablet-distraction" ? "selected" : ""}>Bildschirm am Tisch: Kurze Serie auf dem Tablet laufen lassen, damit das Kind ruhig isst</option>
+            <option value="allow-afternoon-grazing" ${ft.response === "allow-afternoon-grazing" ? "selected" : ""}>Dauer-Snacking erlauben: Nachmittags durchgehend Kekse, Salzstangen &amp; Kakao anbieten</option>
           </select>
         </label>
         <label for="ft-lane" class="lab-span-full">2. Welche Bahn der Verantwortungsteilung (Satter sDOR) steht hier im Fokus?

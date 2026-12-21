@@ -423,6 +423,48 @@
       "url": "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
       "title": "Division of Responsibility | Ellyn Satter Institute",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-vorkochen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/",
+      "title": "Vorkochen für mehrere Tage: Was ist zu beachten? - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-stillzeit-jod",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/",
+      "title": "Nährstoffsupplemente in der Stillzeit- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-kleinkind-tabu",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+      "title": "Gibt es Lebensmittel, die für Kleinkinder tabu sind?- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "nhs-preparing-food",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+      "title": "Preparing food safely for babies - Best Start in Life - NHS",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gesundheit-gv-erstehilfe",
+      "url": "https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html",
+      "title": "Erste Hilfe & Wiederbelebung bei Kindern | Gesundheitsportal",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bioeg-erstehilfe-kurse",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+      "title": "Erste Hilfe will geübt sein | kindergesundheit-info.de",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "vz-nrw-kinder",
+      "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725",
+      "title": "Kinderlebensmittel: Extrawurst für den Nachwuchs? | Verbraucherzentrale NRW",
+      "checked": "2026-12-21"
     }
   ],
   "rows": [
@@ -464,7 +506,7 @@
     },
     {
       "lb": 2,
-      "competence": "Du ordnest reale Engpässe (Jod 150 µg/Tag über jodiertes Salz/Seefisch + 100–150 µg in Schwangerschaft und Stillzeit nach Arztrücksprache bei Schilddrüsenerkrankung; Vitamin D 20 µg als Schätzwert und Präparat nur bei nachgewiesener, durch Kost/Sonne nicht behebbarer Unterversorgung, BfR max. 20 µg/Tag; Folsäure 400 µg ≥ 4 Wochen vor Konzeption vs. 800 µg sofort bei Spätstart bis Ende 12. SSW; Eisen 11/16/14 mg + Vitamin C ohne Kaffee/Tee zur Mahlzeit) korrekt ein und grenzt blinde Hochdosis-NEM ab (BfR).",
+      "competence": "Du ordnest reale Engpässe (Jod 150 µg/Tag über jodiertes Salz/Seefisch + 100–150 µg in Schwangerschaft und 100 µg in Stillzeit nach GIL [DGE FAQ Jod: 100 bis 150 µg] nach Arztrücksprache bei Schilddrüsenerkrankung; Vitamin D 20 µg als Schätzwert und Präparat nur bei nachgewiesener, durch Kost/Sonne nicht behebbarer Unterversorgung, BfR max. 20 µg/Tag; Folsäure 400 µg ≥ 4 Wochen vor Konzeption vs. 800 µg sofort bei Spätstart bis Ende 12. SSW; Eisen 11/16/14 mg + Vitamin C ohne Kaffee/Tee zur Mahlzeit) korrekt ein und grenzt blinde Hochdosis-NEM ab (BfR).",
       "lessons": [
         "mikronaehrstoffe-alltag"
       ],
@@ -545,7 +587,7 @@
     },
     {
       "lb": 4,
-      "competence": "Du wendest die BfR-Regeln (Durchgaren/Aufwärmen ≥ 70 °C für ≥ 2 Min. an allen Stellen inkl. TK-Gemüse & TK-Beeren; Gefahrenzone 10–60 °C; heiß halten ≥ 60 °C oder binnen weniger Stunden in flachen Schalen auf < 7 °C abkühlen; Reste in 2–3 Tagen verbrauchen), die WHO-Raumtemperatur-Obergrenze (max. 2 h; Gefahrenzone 5–60 °C) sowie die Unterscheidung MHD vs. Verbrauchsdatum (BZfE) sicher auf Küchenfälle an.",
+      "competence": "Du wendest die BfR-Regeln (Durchgaren/Aufwärmen ≥ 70 °C für ≥ 2 Min. an allen Stellen inkl. TK-Gemüse; TK-Beeren wegen hitzeresistenter Viren auf etwa 90 °C; Gefahrenzone 10–60 °C; heiß halten ≥ 60 °C oder binnen weniger Stunden in flachen Schalen auf < 7 °C abkühlen; Reste in 2–3 Tagen verbrauchen), die WHO-Raumtemperatur-Obergrenze (max. 2 h; Gefahrenzone 5–60 °C) sowie die Unterscheidung MHD vs. Verbrauchsdatum (BZfE) sicher auf Küchenfälle an.",
       "lessons": [
         "gar-kuehl-sicherheit"
       ],
@@ -563,7 +605,7 @@
     },
     {
       "lb": 5,
-      "competence": "Du wendest die Empfehlungen des Netzwerks Gesund ins Leben für vor und in der Schwangerschaft (0 g Alkohol ab Kinderwunsch, ≤ 200 mg Koffein & keine Energy-Drinks, Folsäure 400 vs. 800 µg bis Ende 12. SSW, Jod 100–150 µg mit Schilddrüsen-Vorbehalt, keine rohen tierischen Lebensmittel, Eier nur fest, TK-Beeren & Sprossen stark erhitzen; Alaze-Hagemann 2026) sowie den Beikoststart (Beginn 5.–7. Monat / 17–26 Wochen nach Reifezeichen, Weiterstillen, kein verzögertes Allergen-Meiden, ab 3. Brei Leitungswasser aus Becher/Tasse; Abou-Dakn 2024) auf fiktive Familienfälle an.",
+      "competence": "Du wendest die Empfehlungen des Netzwerks Gesund ins Leben für vor und in der Schwangerschaft sowie Stillzeit (0 g Alkohol ab Kinderwunsch, ≤ 200 mg Koffein & keine Energy-Drinks, Folsäure 400 vs. 800 µg bis Ende 12. SSW, Jod 100–150 µg Schwangerschaft / 100 µg Stillzeit mit Schilddrüsen-Vorbehalt, keine rohen tierischen Produkte, kein geräucherter Fisch/Weichkäse mit Schmiere/Blauschimmelkäse, bodennahes Obst/Gemüse gründlich waschen oder schälen, Eier nur fest, TK-Beeren ~90 °C nach BfR; Alaze-Hagemann 2026) sowie den Beikoststart (Beginn 5.–7. Monat / 17–26 Wochen nach Reifezeichen, Weiterstillen, kein verzögertes Allergen-Meiden, Abraten von rein veganer Säuglingskost, ~50 µg Jod bei nur selbst gekochtem Brei, ab 3. Brei Leitungswasser aus Becher/Tasse; Abou-Dakn 2024) auf fiktive Familienfälle an.",
       "lessons": [
         "schwangerschaft-beikost"
       ],
@@ -572,16 +614,16 @@
     },
     {
       "lb": 5,
-      "competence": "Du wendest alle akuten Schutzregeln im 1.–4. Lebensjahr exakt nach Altersgruppe und Textur an: kein Honig < 1 J. (BfR Botulismus); keine Nüsse/Mandeln im Ganzen oder in Stücken für Kleinkinder (nur fein gemahlen oder als glattes Mus; Netzwerk Gesund ins Leben / BfR); harte rohe Wurzelgemüse (Karotten) fein gerieben oder weich gegart statt als harte Viertel (BIÖG); weiche runde Früchte (Trauben/Kirschtomaten) längs geviertelt; keine rohen tierischen Lebensmittel oder unerhitzten TK-Beeren (≥ 70 °C / 2 Min.); Kinderportion vor dem Salzen abnehmen (~1 g Salz/Tag für 1–3 J.).",
+      "competence": "Du wendest alle akuten Schutzregeln im 1.–4. Lebensjahr exakt nach Altersgruppe und Textur an: kein Honig < 1 J. (BfR Botulismus); keine Nüsse/Mandeln im Ganzen oder in Stücken (nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt; Gesund ins Leben / BfR); harte rohe Wurzelgemüse (Karotten) fein gerieben oder weich gegart (Gesund ins Leben / BIÖG); glatte runde Früchte (Trauben/Kirschtomaten) bei Babys meiden (BIÖG) und für Kleinkinder längs vierteln & entkernen (NHS); tierische Speisen ≥ 70 °C (2 Min.), Tiefkühlbeeren auf etwa 90 °C (BfR); Kinderportion vor dem Salzen abnehmen (~1 g Salz/Tag für 1–3 J.) sowie altersgetrennte Erste Hilfe bei Verschlucken (112, 5 Rückenschläge + 5 Bruststöße < 1 J. bzw. 5 Bauchstöße ≥ 1 J.).",
       "lessons": [
         "sicherheit-kleinkind-essen"
       ],
       "status": "supported",
-      "evidence": "Erklärung inkl. 112-Notfall-Leitplanke, 3-teiliges Sicherheits-Schaubild, Hauptlabor 5 (Alters- & Lebensmittelsicherheits-Prüfstand 0–6 Jahre mit 10 fiktiven Fällen ohne Spoiler, strengen Botulismus-/Aspirations-/Karotten-Viertel-/Infektions-Sicherheitsinvarianten und 3 erreichbaren Zielen), Schnellcheck, Gefahren-Triage-Werkstatt, Level 1 & 2; die reale Zubereitung erfolgt zu Hause."
+      "evidence": "Erklärung inkl. 112- & altersgetrennter Erste-Hilfe-Leitplanke (Gesundheitsportal / BIÖG), 3-teiliges Sicherheits-Schaubild, Hauptlabor 5 (Alters- & Lebensmittelsicherheits-Prüfstand 0–6 Jahre mit 10 fiktiven Fällen ohne Spoiler, getrennter ~90-°C-TK-Beeren-Regel, strengen Botulismus-/Aspirations-/Infektions-Sicherheitsinvarianten und 3 spoilerfreien Zielen), Schnellcheck, Gefahren-Triage-Werkstatt, Level 1 & 2; die reale Zubereitung erfolgt zu Hause."
     },
     {
       "lb": 5,
-      "competence": "Du bewertest Kindergetränke (Leitungswasser/ungesüßter Tee aus Becher/Tasse; D-A-CH Richtwert 1–< 4 J.: 820 ml/Tag), Karies-, Säure- und Motorik-Risiken von Quetschbeuteln (Netzwerk Gesund ins Leben 2023) sowie „Kinderlebensmittel“-Marketing (Verbraucherzentrale Marktcheck 2025) und stellst alltagstaugliche 4-Bausteine-Brotdosen (BIÖG) zusammen.",
+      "competence": "Du bewertest Kindergetränke (Leitungswasser/ungesüßter Tee aus Becher/Tasse; D-A-CH Richtwert 1–< 4 J.: 820 ml/Tag), Karies-, Säure- und Kau-Risiken von Fruchtpüree-Quetschbeuteln (Netzwerk Gesund ins Leben 2023) sowie „Kinderlebensmittel“-Marketing (Marktcheck 2025: 152 Produkte gegen WHO-Nährwertprofil; VZ NRW: häufig auch teurer) und stellst alltagstaugliche Brotdosen nach dem didaktischen 4-Bausteine-Schema (auf Basis von BIÖG & Gesund ins Leben) zusammen.",
       "lessons": [
         "getraenke-quetschies-brotdose"
       ],
@@ -590,7 +632,7 @@
     },
     {
       "lb": 6,
-      "competence": "Du wendest die Verantwortungsteilung (Satter 1986/1990; Lohse & Mitchell 2021; Black & Aboud 2011; Netzwerk Gesund ins Leben) — Eltern bestimmen Was, Wann, Wo; das gesunde Kind bestimmt Ob und Wie viel — auf Alltagsszenen an, schützt kindliche Hunger- und Sättigungssignale (kleine Erstportion, max. 1–2× freundlich ermutigen ohne Tricks, kein Ersatzessen) und benennst kinderärztliche Abklärungsgrenzen.",
+      "competence": "Du wendest die Verantwortungsteilung (Satter 1986/1990; Fragebogen zur elterlichen Umsetzung: Lohse & Mitchell 2021; Black & Aboud 2011; Netzwerk Gesund ins Leben) — Eltern bestimmen Was, Wann, Wo; das gesunde Kind bestimmt Ob und Wie viel — auf Alltagsszenen an, schützt kindliche Hunger- und Sättigungssignale (kleine Erstportion, max. 1–2× freundlich ermutigen ohne Tricks, kein Ersatzessen) und benennst kinderärztliche Abklärungsgrenzen.",
       "lessons": [
         "verantwortungsteilung-satter"
       ],
@@ -599,12 +641,12 @@
     },
     {
       "lb": 6,
-      "competence": "Du begründest empirisch, warum Essensdruck (Galloway 2006) und instrumenteller Belohnungshandel (Birch 1984 mit fairer Einordnung der Übertragung auf Gemüse/Nachtisch; Netzwerk Gesund ins Leben) problematisch sind und wiederholtes, druckfreies Probieren in purer Form (Mere Exposure, oft 8–10+ Kontakte; Wardle 2003; Nekitsing 2018: n = 4 017) in der Neophobie-Phase (2–6 Jahre) wirksamer ist.",
+      "competence": "Du ordnest Aufess-Druck (Galloway 2006: mehr negative Kommentare und geringerer Verzehr in der Versuchssituation) und instrumentellen Belohnungshandel (Birch 1984; Gesamtevidenz laut Netzwerk Gesund ins Leben heterogen und niedrig) sachlich ein und begründest wiederholtes, druckfreies Anbieten und Probieren in purer Form (Mere Exposure, oft 8–10+ Probierversuche; Nekitsing 2018: 30 Studien / 44 Arme, n = 4 017; moderate Evidenz laut Gesund ins Leben; ergänzend Wardle 2003 an 49 Grundschulkindern) in der Neophobie-Phase (2–6 Jahre).",
       "lessons": [
         "picky-eating-ohne-druck"
       ],
       "status": "supported",
-      "evidence": "Erklärung inkl. ARFID-/Kinderarzt-Leitplanke und Primärstudien-Nachweis, 3-teiliges Strategien-Schaubild, Hauptlabor 6 (Familien-Esstisch- & Reaktions-Prüfstand mit 6 realistischen Alex-&-Sam-Konflikten ohne Spoiler und bewusst ohne künstlichen „Eltern-Score“, 4 qualitativen Live-SVG-Indikatoren, Druck-/Belohnungshandel-/Kurzbestell-Invarianten und 3 erreichbaren Zielen), Schnellcheck, Reaktions-Werkstatt, Level 1 & 2; die familiäre Umsetzung erfolgt zu Hause."
+      "evidence": "Erklärung inkl. ARFID-/Kinderarzt-Leitplanke und präziser Evidenzeinordnung, 3-teiliges Strategien-Schaubild, Hauptlabor 6 (Familien-Esstisch- & Reaktions-Prüfstand mit 6 realistischen Alex-&-Sam-Konflikten ohne Spoiler und bewusst ohne künstlichen „Eltern-Score“, 4 qualitativen Live-SVG-Indikatoren, Druck-/Belohnungshandel-/Kurzbestell-/Bildschirm-/Dauer-Snacking-Invarianten und 3 spoilerfreien Zielen), Schnellcheck, Reaktions-Werkstatt, Level 1 & 2; die familiäre Umsetzung erfolgt zu Hause."
     },
     {
       "lb": 6,
@@ -617,7 +659,7 @@
     },
     {
       "lb": 6,
-      "competence": "Du überträgst praxisnahe Qualitätsmerkmale gemeinsamer Mahlzeiten (3 Haupt- + 2 kleine Zwischenmahlzeiten, 2–3 h Essenspausen mit nur Wasser/ungesüßtem Tee, Bildschirm aus, positive Atmosphäre, Vorbild; Dallacker 2018/2019 & Yee 2017 ehrlich als überwiegend beobachtend eingeordnet) in einen realistischen Wochenrhythmus mit 2 Komponenten-Ankern, 2 Abend-Defaults und gelassenem Umgang mit Ausnahmen.",
+      "competence": "Du überträgst praxisnahe Qualitätsmerkmale gemeinsamer Mahlzeiten (3 Haupt- + 2 kleine Zwischenmahlzeiten, 2–3 h Essenspausen mit nur Wasser/ungesüßtem Tee, Bildschirm aus, positive Atmosphäre, Vorbild; Dallacker 2018/2019 mit kleiner Effektstärke sowie Yee 2017 zu elterlichen Praktiken ehrlich als überwiegend beobachtend eingeordnet) in einen realistischen Wochenrhythmus mit 2 Komponenten-Ankern, 2 Abend-Defaults und gelassenem Umgang mit Ausnahmen.",
       "lessons": [
         "familien-wochenrhythmus"
       ],

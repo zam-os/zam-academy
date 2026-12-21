@@ -127,7 +127,7 @@ describe("curriculum & German learner-text conventions", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(69);
+    expect(SOURCES.length).toBe(76);
     expect(TERMS.length).toBeGreaterThanOrEqual(24);
   });
 
@@ -187,17 +187,30 @@ describe("curriculum & German learner-text conventions", () => {
     expect(joined).toContain("Clostridium botulinum");
     expect(joined).toContain("fein gerieben");
     expect(joined).toContain("längs geviertelt");
+    expect(joined).toContain("90 °C");
+    expect(joined).toContain("Rückenschläge");
+    expect(joined).toContain("Bruststöße");
+    expect(joined).toContain("Bauchstöße");
+    expect(joined).toContain("Erste Hilfe am Kind");
+    expect(joined).toContain("Blauschimmelkäse");
+    expect(joined).toContain("50 µg Jod");
+    expect(joined).toContain("100 µg Jod/Tag");
     expect(joined).toContain("820 ml");
     expect(joined).toContain("Quetschbeutel");
     expect(joined).toContain("Verantwortungsteilung");
     expect(joined).toContain("Galloway");
     expect(joined).toContain("Birch");
     expect(joined).toContain("Nekitsing");
+    expect(joined).toContain("30 Studien");
+    expect(joined).toContain("44 Interventionsarmen");
     expect(joined).toContain("4 017");
     expect(joined).toContain("Dallacker");
     expect(joined).not.toContain("4 × 3");
     expect(joined).not.toContain("Wegwurfpflicht");
     expect(joined).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
+    // Regression guard: Marktcheck Kinderlebensmittel 2025 must not be cited for Grundpreis
+    const brotdoseLesson = findLesson("getraenke-quetschies-brotdose")!;
+    expect(brotdoseLesson.paragraphs.join(" ")).not.toContain("Grundpreis");
   });
 
   it("formats German decimals with comma and real minus sign", () => {

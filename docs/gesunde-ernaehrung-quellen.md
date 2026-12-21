@@ -4,7 +4,7 @@ Dokumentation nach [`AGENTS.md`](../AGENTS.md) (§ 1, § 3, § 6, § 7) und [`do
 
 ## 1. Geprüfte klickbare Primärquellen in der App (`src/curriculum/sources.ts` & `coverage.json`)
 
-Alle **69** in der App verlinkten Quellen (31 aus Stufe 1 + 21 für Stufe 2 + 17 für Stufe 3: Netzwerk Gesund ins Leben Schwangerschaft/Stillzeit/Beikost/Kleinkind/Quetschbeutel/Hunger & Sättigung/Vielfalt/Gemeinsame Mahlzeiten, BfR Botulismus, BIÖG kindergesundheit-info.de und Ellyn Satter Institute sDOR) wurden am **2026-12-21** live per `curl -sSL -A "Mozilla/5.0"` geöffnet und auf **direktes HTTP 200 (0 Redirects)** sowie den tatsächlichen HTML-`<title>` bzw. PDF-Inhalt geprüft:
+Alle **76** in der App verlinkten Quellen (31 aus Stufe 1 + 21 für Stufe 2 + 24 für Stufe 3 inkl. BfR Vorkochen ~90 °C für Tiefkühlbeeren, Netzwerk Gesund ins Leben Stillzeit-Jod 100 µg & Tabu-Lebensmittel, NHS Preparing food safely, Gesundheitsportal Erste Hilfe am Kind, BIÖG Erste-Hilfe-Kurse & Verbraucherzentrale NRW) wurden am **2026-12-21** live per `curl -sSL -A "Mozilla/5.0"` geöffnet und auf **direktes HTTP 200 (0 Redirects)** sowie den tatsächlichen HTML-`<title>` bzw. PDF-Inhalt geprüft:
 
 | ID | URL | HTTP | Geprüfter Seitentitel / Dateityp | Einsatz in Lektionen |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Alle **69** in der App verlinkten Quellen (31 aus Stufe 1 + 21 für Stufe 2 + 17
 | `lmidv-4a` | https://www.gesetze-im-internet.de/lmidv/__4a.html | 200 | § 4a LMIDV - Einzelnorm | `naehrwerttabelle-nutriscore` |
 | `pangv-4` | https://www.gesetze-im-internet.de/pangv_2022/__4.html | 200 | § 4 PAngV - Einzelnorm | `budget-naehrstoffdichte`, `einkaufs-umgebungsdesign` |
 | `pangv-5` | https://www.gesetze-im-internet.de/pangv_2022/__5.html | 200 | § 5 PAngV - Einzelnorm | `budget-naehrstoffdichte` |
-| `dge-jod` | https://www.dge.de/gesunde-ernaehrung/faq/jod/ | 200 | FAQ Jod \| DGE | `mikronaehrstoffe-alltag` |
+| `dge-jod` | https://www.dge.de/gesunde-ernaehrung/faq/jod/ | 200 | FAQ Jod \| DGE | `mikronaehrstoffe-alltag`, `schwangerschaft-beikost` |
 | `dge-vitd` | https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/ | 200 | FAQ Vitamin D \| DGE | `mikronaehrstoffe-alltag` |
 | `dge-folat` | https://www.dge.de/gesunde-ernaehrung/faq/folat/ | 200 | FAQ Folat \| DGE | `mikronaehrstoffe-alltag`, `naehrstoffschonung-acrylamid` |
 | `dge-eisen` | https://www.dge.de/wissenschaft/referenzwerte/eisen/ | 200 | Eisen \| DGE | `mikronaehrstoffe-alltag` |
@@ -77,6 +77,13 @@ Alle **69** in der App verlinkten Quellen (31 aus Stufe 1 + 21 für Stufe 2 + 17
 | `bioeg-kinderernaehrung` | https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/gesunde-kinderernaehrung/ | 200 | Gesunde Kinderernährung \| kindergesundheit-info.de | `getraenke-quetschies-brotdose`, `verantwortungsteilung-satter`, `familien-wochenrhythmus` |
 | `bioeg-kita` | https://www.kindergesundheit-info.de/themen/ernaehrung/essen-ausser-haus/kita/ | 200 | Ernährung in der Kita \| kindergesundheit-info.de | `getraenke-quetschies-brotdose` |
 | `satter-sdor` | https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/ | 200 | Division of Responsibility \| Ellyn Satter Institute | `verantwortungsteilung-satter`, `picky-eating-ohne-druck`, `baukasten-familienessen` |
+| `bfr-vorkochen` | https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/ | 200 | Vorkochen für mehrere Tage: Was ist zu beachten? - BfR | `gar-kuehl-sicherheit`, `schwangerschaft-beikost`, `sicherheit-kleinkind-essen` |
+| `gil-stillzeit-jod` | https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/ | 200 | Nährstoffsupplemente in der Stillzeit- Netzwerk Gesund ins Leben | `mikronaehrstoffe-alltag`, `schwangerschaft-beikost` |
+| `gil-kleinkind-tabu` | https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/ | 200 | Gibt es Lebensmittel, die für Kleinkinder tabu sind?- Netzwerk Gesund ins Leben | `sicherheit-kleinkind-essen` |
+| `nhs-preparing-food` | https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/ | 200 | Preparing food safely for babies - Best Start in Life - NHS | `sicherheit-kleinkind-essen` |
+| `gesundheit-gv-erstehilfe` | https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html | 200 | Erste Hilfe & Wiederbelebung bei Kindern \| Gesundheitsportal | `sicherheit-kleinkind-essen` |
+| `bioeg-erstehilfe-kurse` | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/ | 200 | Erste Hilfe will geübt sein \| kindergesundheit-info.de | `sicherheit-kleinkind-essen` |
+| `vz-nrw-kinder` | https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725 | 200 | Kinderlebensmittel: Extrawurst für den Nachwuchs? \| Verbraucherzentrale NRW | `getraenke-quetschies-brotdose` |
 
 ## 2. Weitere in den Lektionen zitierte Facharbeiten (CrossRef/PubMed geprüft, als Textzitat in der App)
 
@@ -103,7 +110,7 @@ Die folgenden 34 Facharbeiten (13 aus Stufe 1 + 7 aus Stufe 2 + 14 aus Stufe 3) 
 - **Monsivais, P., Aggarwal, A., & Drewnowski, A. (2014):** *Time Spent on Home Food Preparation and Indicators of Healthy Eating (observational).* AJPM, 47(6), 796–802 (`10.1016/j.amepre.2014.07.033`).
 - **Wolfson, J. A., & Bleich, S. N. (2015, online 2014):** *Is cooking at home associated with better diet quality or weight-loss intention? (observational).* Public Health Nutrition, 18(8), 1397–1406 (`10.1017/s1368980014001943`).
 - **Abou-Dakn, M. et al. (2024):** *Ernährung und Bewegung von Säuglingen und stillenden Frauen 2024.* Monatsschrift Kinderheilkunde, 173(S1), 69–93 (`10.1007/s00112-024-02014-7`).
-- **Abou-Dakn, M. et al. (2022):** *Ernährung und Bewegung im Kleinkindalter.* Monatsschrift Kinderheilkunde, 171, 7–27 (`10.1007/s00112-022-01519-3`).
+- **Abou-Dakn, M. et al. (2022):** *Ernährung und Bewegung im Kleinkindalter.* Monatsschrift Kinderheilkunde, 171(S1), 7–27 (`10.1007/s00112-022-01519-3`).
 - **De Cosmi, V., Scaglioni, S., & Agostoni, C. (2017):** *Early Taste Experiences and Later Food Choices.* Nutrients, 9(2), 107 (`10.3390/nu9020107`).
 - **Satter, E. M. (1986):** *The feeding relationship.* Journal of the American Dietetic Association, 86(3), 352–356 (`10.1016/s0002-8223(21)03940-7`).
 - **Satter, E. (1990):** *The feeding relationship: Problems and interventions.* The Journal of Pediatrics, 117(2), S181–S189 (`10.1016/s0022-3476(05)80017-4`).

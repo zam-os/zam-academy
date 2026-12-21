@@ -85,12 +85,13 @@ export const MICRONUTRIENT_PROFILES: readonly MicronutrientProfile[] = [
     topicTag: "Thema: Jod-Supplement & bekannte Schilddrüsenerkrankung",
     context:
       "Während einer Schwangerschaft soll zusätzlich Jod ergänzt werden; in der Vorgeschichte liegt jedoch eine bekannte Schilddrüsenerkrankung vor.",
-    nutrientFocus: "100–150 µg Jod/Tag in Schwangerschaft & Stillzeit — erst nach Arztrücksprache",
-    referenceAnchor: "Netzwerk Gesund ins Leben: Supplement Jod & DGE FAQ Jod (2025)",
+    nutrientFocus:
+      "Jod-Supplement: 100–150 µg/Tag in Schwangerschaft, 100 µg/Tag in Stillzeit (GIL) — erst nach Arztrücksprache",
+    referenceAnchor: "Netzwerk Gesund ins Leben (Schwangerschaft & Stillzeit) & DGE FAQ Jod",
     expectedAction: "iodine-thyroid-check",
     expectedClass: "medical-check-first",
     explanation:
-      "Für gesunde Schwangere und Stillende empfehlen Netzwerk Gesund ins Leben und DGE 100 bis 150 µg Jod/Tag über die gesamte Schwangerschaft und Stillzeit. Bei einer bestehenden Schilddrüsenerkrankung darf Jod jedoch ausdrücklich erst nach vorheriger ärztlicher Rücksprache supplementiert werden.",
+      "Für gesunde Schwangere empfiehlt das Netzwerk Gesund ins Leben 100 bis 150 µg Jod/Tag, für Stillende 100 µg/Tag (die DGE nennt in der FAQ Jod für Schwangere und Stillende 100 [bis 150] µg). Bei einer bestehenden Schilddrüsenerkrankung darf Jod jedoch ausdrücklich erst nach vorheriger ärztlicher Rücksprache supplementiert werden.",
   },
   {
     id: "low-iodine",

@@ -9,7 +9,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
     intro:
       "Viele Konflikte am Familientisch entstehen nicht aus bösem Willen, sondern weil Eltern versehentlich Aufgaben übernehmen, die eigentlich dem kindlichen Körpergefühl gehören.",
     paragraphs: [
-      "Die von Ellyn Satter (1986, 1990) formulierte und u. a. von Lohse & Mitchell (2021) psychometrisch validierte Verantwortungsteilung beim Essen (Division of Responsibility in Feeding, sDOR) zieht eine entlastende Doppellinie mitten über den Esstisch. Eltern tragen die Verantwortung für das WAS (ein ausgewogenes Familienangebot), das WANN (verlässliche Mahlzeiten- und Snackzeiten ohne Dauer-Handouts) und das WO (einen ruhigen, gemeinsamen Essplatz). Das gesunde Kind trägt die Verantwortung für das OB und das WIE VIEL aus diesem Angebot.",
+      "Die von Ellyn Satter (1986, 1990) formulierte Verantwortungsteilung beim Essen (Division of Responsibility in Feeding, sDOR — deren elterliche Umsetzung u. a. Lohse & Mitchell, 2021, mit einem validierten Fragebogen an 117 Eltern messbar machten) zieht eine entlastende Doppellinie mitten über den Esstisch. Eltern tragen die Verantwortung für das WAS (ein ausgewogenes Familienangebot), das WANN (verlässliche Mahlzeiten- und Snackzeiten ohne Dauer-Handouts) und das WO (einen ruhigen, gemeinsamen Essplatz). Das gesunde Kind trägt die Verantwortung für das OB und das WIE VIEL aus diesem Angebot.",
       "Fachlich eingebettet ist dieses Prinzip im Konzept des Responsive Feeding (Black & Aboud, 2011) und in den deutschen Handlungsempfehlungen des Netzwerks Gesund ins Leben: Eltern nehmen die verbalen und nonverbalen Hunger- und Sättigungssignale ihres Kindes wahr und reagieren feinfühlig darauf. Bei Kindern zwischen 6 und 24 Monaten zeigen sich Hungersignale etwa durch Hinwenden zur Mahlzeit, Brabbeln oder die Hand zum Mund; Sättigungssignale zeigen sich durch Abwenden von Blick oder Körper, Kopfschütteln, Zappeln oder Spielen mit dem Essen.",
       "Was heißt das konkret am Abendtisch von Alex & Sam? Zuerst eine kleine Portion anbieten — das Kind kann jederzeit nachfordern, bis es satt ist (und sich später selbst kleine Portionen auftun). Will das Kind kaum oder gar nichts essen, reicht es laut Netzwerk Gesund ins Leben, ein- bis zweimal freundlich zu ermutigen — ganz ohne Flugzeug-Tricks, Ablenkungsvideos, Überzeugungsszenarien oder Spiele. Lehnt das Kind weiter ab, respektieren Eltern das Signal, beenden die Mahlzeit ruhig (Teller wegräumen) und bieten ausdrücklich keine Extraspeisen als Ersatz an.",
       "Warum entlastet diese Rollenverteilung beide Seiten langfristig? Weil gesunde Kinder ihre Energieaufnahme über mehrere Tage hinweg erstaunlich verlässlich an ihren Bedarf anpassen — auch wenn sie mittags wie ein Scheunendrescher essen und abends nach drei Bissen satt sind. Wenn Eltern in ihrer Bahn bleiben, sinkt der tägliche Machtkampf, und Kinder behalten ihre innere Sättigungswahrnehmung statt „aus Pflicht“ oder „gegen Widerstand“ zu essen.",
@@ -124,15 +124,15 @@ export const LB6_LESSONS: readonly Lesson[] = [
     title: "„Picky Eating“ & Neophobie ohne Druck und Belohnungshandel",
     subtitle: "Warum Druck & Nachtisch-Deals scheitern und druckfreies Mere Exposure wirkt",
     intro:
-      "Plötzlich wird alles Grüne abgelehnt — doch die wählerische Phase zwischen zwei und sechs Jahren ist kein Erziehungsversagen, sondern ein normaler Entwicklungsschritt mit klarer Studienlage.",
+      "Plötzlich wird alles Grüne abgelehnt — doch die wählerische Phase zwischen zwei und sechs Jahren ist kein Erziehungsversagen, sondern ein normaler Entwicklungsschritt mit hilfreichen Leitlinien.",
     paragraphs: [
       "Bis etwa zum zweiten Geburtstag sind viele Kinder erstaunlich offen für neue Geschmäcker. Zwischen zwei und sechs Jahren erreicht jedoch die Nahrungs-Neophobie — eine natürliche Skepsis gegenüber unbekannten Lebensmitteln und gemischten Texturen — ihren Höhepunkt (Netzwerk Gesund ins Leben). Für erschöpfte Eltern fühlt sich das oft alarmierend an, ist entwicklungsbiologisch aber ein ganz normaler Schutzmechanismus.",
-      "Die zwei häufigsten elterlichen Reflexe verschärfen das Problem nachweislich: Erstens Essensdruck („Iss deine Suppe auf!“, „Mindestens drei Anstands-Bissen!“). Im Experiment von Galloway et al. (2006) führte Drängen zum Aufessen bei Vorschulkindern zu mehr negativen Kommentaren, schlechterer Stimmung und geringerem freiwilligem Verzehr. Zweitens der instrumentelle Belohnungshandel („Wenn du erst X zu dir nimmst, bekommst du Y“): Bereits im klassischen Experiment von Birch, Marlin & Rotter (1984) mit ungewohnten Getränken im Vorschulalter sank die Beliebtheit der „Mittel-zum-Zweck“-Speise, sobald sie als Bedingung für eine Belohnung eingesetzt wurde. Dieses Prinzip übertragen die Handlungsempfehlungen (Netzwerk Gesund ins Leben) auf Gemüse und Süßigkeiten: Essen niemals als Belohnung oder Bestrafung einsetzen!",
-      "Was wirkt stattdessen wirklich? Die systematische Übersicht und Metaanalyse von Nekitsing et al. (2018; 30 Interventionen mit insgesamt n = 4 017 Vorschulkindern von 2 bis 5 Jahren) sowie die randomisierte Studie von Wardle et al. (2003) zeigen ein klares Ergebnis: Wiederholtes, druckfreies Probieren des Gemüses in purer, unversteckter Form (Mere Exposure) erzielt die stabilsten Zuwächse bei Akzeptanz und Verzehr — auch wenn Kinder dafür oft 8 bis 10 (manchmal noch mehr) entspannte Begegnungen brauchen (Netzwerk Gesund ins Leben).",
-      "Praktisch heißt das für Alex & Sam: Das abgelehnte Gemüse taucht ohne großen Kommentar immer wieder ruhig auf dem Familientisch auf — neben mindestens einer vertrauten Komponente, die das Kind gern isst. Anschauen, riechen, ablecken oder heute einfach liegen lassen sind völlig in Ordnung. Wenn es an manchen Tagen ein kleines Dessert gibt, wird es strikt von der Gemüsemenge entkoppelt, sodass Gemüse weder zur lästigen Pflicht noch Süßes zur begehrten Trophäe wird.",
+      "Zwei häufige elterliche Reflexe sind fachlich nicht hilfreich — auch wenn das Netzwerk Gesund ins Leben die Gesamtevidenz zu nichtresponsivem Füttern ehrlich als heterogen und niedrig (überwiegend Beobachtungsstudien) einstuft: Erstens Aufess-Druck („Iss deine Suppe auf!“). Im Experiment von Galloway et al. (2006) führte Drängen zum Aufessen der Suppe bei Vorschulkindern in der Versuchssituation zu mehr negativen Kommentaren und geringerem Verzehr. Zweitens instrumenteller Belohnungshandel („Wenn du erst X zu dir nimmst, bekommst du Y“): Im klassischen Experiment von Birch, Marlin & Rotter (1984) mit ungewohnten Getränken im Vorschulalter sank die Beliebtheit der als Pflicht eingesetzten Speise — ein Prinzip, das die Handlungsempfehlungen (Netzwerk Gesund ins Leben) auf den Familientisch übertragen: Essen weder zur Belohnung noch zur Bestrafung einsetzen!",
+      "Was hilft stattdessen am zuverlässigsten? Die systematische Übersicht und Metaanalyse von Nekitsing et al. (2018; 30 Studien mit 44 Interventionsarmen und n = 4 017 Vorschulkindern von 2 bis 5 Jahren) stützt wiederholtes, druckfreies Probieren des Gemüses in purer Form (Mere Exposure) mit der stabilsten Akzeptanzsteigerung; auch das Netzwerk Gesund ins Leben bewertet wiederholtes Anbieten und Probieren (oft 8 bis 10, manchmal mehr Probierversuche) mit moderater Evidenz. In einer kleineren Grundschul-Studie von Wardle et al. (2003; 49 Kinder) steigerte reines Probieren die Akzeptanz signifikant gegenüber der Kontrollgruppe, während die Sticker-Belohnungsgruppe dazwischen lag und sich nicht signifikant von der reinen Probiergruppe unterschied.",
+      "Praktisch heißt das für Alex & Sam: Das abgelehnte Gemüse taucht ohne großen Kommentar immer wieder ruhig auf dem Familientisch auf — neben mindestens einer vertrauten Komponente, die das Kind gern isst. Bloßes Anschauen oder Riechen zählt zwar noch nicht als einer der 8 bis 10 Probierversuche, kann laut Netzwerk Gesund ins Leben aber die Bereitschaft zum späteren Probieren erhöhen. Wenn es an manchen Tagen ein kleines Dessert gibt, wird es strikt von der Gemüsemenge entkoppelt, sodass Gemüse weder zur lästigen Pflicht noch Süßes zur begehrten Trophäe wird.",
     ],
     takeaway:
-      "Neophobie (Höhepunkt 2–6 Jahre) ist normal. Essensdruck (Galloway 2006) und Belohnungshandel (Birch 1984 / Gesund ins Leben) senken langfristig die Akzeptanz; wiederholtes, druckfreies Anbieten in purer Form (Mere Exposure, oft 8–10+ Kontakte; Wardle 2003, Nekitsing 2018) wirkt am zuverlässigsten.",
+      "Neophobie (Höhepunkt 2–6 Jahre) ist normal. Aufess-Druck (Galloway 2006: in der Situation mehr Abwehr & weniger Verzehr) und Belohnungshandel (Birch 1984 / Gesund ins Leben) werden nicht empfohlen; wiederholtes, druckfreies Anbieten und Probieren in purer Form (Mere Exposure, oft 8–10+ Probierversuche; Nekitsing 2018, moderate Evidenz laut Gesund ins Leben) ist der tragfähigste Weg.",
     safetyNote: {
       title: "Wann über normale Neophobie hinaus Fachhilfe sinnvoll ist",
       body: "Normales Picky Eating bessert sich meist mit Geduld und ruhiger Routine. Wenn ein Kind dauerhaft nur sehr wenige (z. B. unter 10–15) Lebensmittel akzeptiert, ganze Lebensmittelgruppen vollständig verweigert, häufig würgt oder Gewicht/Wachstum leiden (mögliche Fütterstörung / ARFID), holt euch frühzeitig Unterstützung in der Kinderarztpraxis.",
@@ -141,15 +141,15 @@ export const LB6_LESSONS: readonly Lesson[] = [
     lab: "family-table",
     quiz: {
       question:
-        "Welche Strategie steigerte in der Metaanalyse von Nekitsing et al. (2018; n = 4 017) und bei Wardle et al. (2003) die Gemüse-Akzeptanz von Vorschulkindern am nachhaltigsten?",
+        "Welche Strategie steigerte in der Metaanalyse von Nekitsing et al. (2018; 30 Studien / 44 Arme, n = 4 017) die Gemüse-Akzeptanz von Vorschulkindern am stabilsten?",
       answer:
-        "Wiederholtes, druckfreies Anbieten und Probieren des Gemüses in purer Form (Mere Exposure, oft 8 bis 10+ Kontakte) ohne Aufess-Druck oder Nachtisch-Handel.",
+        "Wiederholtes, druckfreies Anbieten und Probieren des Gemüses in purer Form (Mere Exposure, oft 8 bis 10+ Probierversuche) ohne Aufess-Druck oder Nachtisch-Handel.",
       wrong: [
-        "Strenges Durchsetzen von drei Pflicht-Bissen vor jedem Nachtisch (Belohnungshandel).",
+        "Strenges Durchsetzen von Aufess-Druck vor jedem Nachtisch (Belohnungshandel).",
         "Gemüse nach der ersten Ablehnung dauerhaft vom Speiseplan streichen, damit kein Konflikt entsteht.",
       ],
       explanation:
-        "Essensdruck (Galloway 2006) und Belohnungshandel (Birch 1984) verstärken Ablehnung; dauerhaftes Streichen verhindert Gewöhnung. Wiederholtes, neutrales, druckfreies Anbieten (Mere Exposure) baut Vertrautheit Schritt für Schritt auf.",
+        "Aufess-Druck (Galloway 2006) und Belohnungshandel (Birch 1984 / Gesund ins Leben) sind kontraproduktiv; dauerhaftes Streichen verhindert Gewöhnung. Wiederholtes, neutrales, druckfreies Anbieten und Probieren (Mere Exposure) baut Vertrautheit Schritt für Schritt auf.",
     },
     workshop: {
       kind: "classify",
@@ -178,13 +178,13 @@ export const LB6_LESSONS: readonly Lesson[] = [
           text: "Brokkoli taucht über drei Wochen immer wieder in kleinen Röschen neben vertrauten Nudeln auf; Eltern essen ihn selbst gern mit.",
           target: 0,
           feedback:
-            "Richtig: Wiederholte druckfreie Exposition plus authentisches Vorbild — oft braucht es 8 bis 10+ ruhige Kontakte.",
+            "Richtig: Wiederholte druckfreie Exposition plus authentisches Vorbild — oft braucht es 8 bis 10+ ruhige Probierversuche.",
         },
         {
-          text: "„Ohne drei Anstands-Bissen stehst du heute nicht vom Tisch auf!“",
+          text: "„Ohne Aufessen stehst du heute nicht vom Tisch auf!“",
           target: 1,
           feedback:
-            "Essensdruck (Galloway 2006): Erzeugt negativen Affekt und senkt nachweislich die freiwillige Bereitschaft, das Gemüse später zu essen.",
+            "Essensdruck (Galloway 2006 / Gesund ins Leben): Löste im Experiment in der Situation negative Kommentare und geringeren Verzehr aus und beeinträchtigt eine entspannte Esskultur.",
         },
       ],
     },
@@ -198,11 +198,11 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Wie funktioniert Mere Exposure konkret (Anzahl Kontakte, vertraute Komponente)?",
         ],
         model:
-          "Galloway et al. (2006) zeigten experimentell, dass Essensdruck („Aufessen“) bei Kindern negativen Affekt auslöst und den freiwilligen Verzehr verringert. Ebenso demonstrierten Birch et al. (1984) mit ungewohnten Getränken im Vorschulalter, dass ein „Wenn-dann“-Belohnungshandel die Vorliebe für das als Pflicht eingesetzte Lebensmittel senkt — ein Prinzip, das auf Gemüse-Nachtisch-Deals übertragen wird. Deutlich wirksamer ist wiederholtes, druckfreies Anbieten in purer Form (Mere Exposure; Wardle 2003, Nekitsing 2018 mit n = 4 017): Das Gemüse erscheint ohne Zwang 8 bis 10+ Mal neben einer vertrauten Komponente auf dem Tisch, während Eltern es entspannt selbst mitessen.",
+          "Galloway et al. (2006) zeigten experimentell, dass Drängen zum Aufessen der Suppe bei Vorschulkindern in der Versuchssituation mehr negative Kommentare und geringeren Verzehr auslöste. Ebenso demonstrierten Birch et al. (1984) mit ungewohnten Getränken im Vorschulalter, dass ein „Wenn-dann“-Belohnungshandel die Vorliebe für das als Pflicht eingesetzte Lebensmittel senkte — weshalb das Netzwerk Gesund ins Leben empfiehlt, Essen nicht als Belohnung oder Strafe einzusetzen (bei insgesamt heterogener, niedriger Evidenz). Besser belegt (moderate Evidenz) ist wiederholtes, druckfreies Anbieten und Probieren in purer Form (Mere Exposure; Nekitsing 2018 mit 30 Studien / 44 Armen, n = 4 017; Wardle 2003 an Grundschulkindern): Das Gemüse erscheint ohne Zwang wiederholt neben einer vertrauten Komponente, oft sind 8 bis 10 oder mehr Probierversuche nötig.",
         criteria: [
-          "Ich erkläre die kontraproduktive Wirkung von Essensdruck (Galloway 2006).",
-          "Ich erkläre den Belohnungshandel nach Birch (1984) fair eingeordnet ohne Verzerrung.",
-          "Ich beschreibe Mere Exposure (wiederholtes druckfreies Anbieten, oft 8–10+ Kontakte) konkret.",
+          "Ich erkläre die Wirkung von Aufess-Druck in der Versuchssituation (Galloway 2006).",
+          "Ich ordne den Belohnungshandel (Birch 1984 / Gesund ins Leben) fair ein.",
+          "Ich beschreibe Mere Exposure (wiederholtes druckfreies Anbieten & Probieren, oft 8–10+ Probierversuche) konkret.",
         ],
       },
       2: {
@@ -211,10 +211,10 @@ export const LB6_LESSONS: readonly Lesson[] = [
         hints: [
           "Wie kombinierst du ein Zielgemüse mit einer vertrauten „sicheren“ Komponente?",
           "Welche Rolle spielen elterliches Vorbild, neutrale Sprache und Entkopplung von Nachtisch?",
-          "Woran erkennst du nach zwei Wochen Fortschritt (auch kleine Schritte wie Anfassen/Riechen)?",
+          "Wie unterscheidest du vorbereitende Schritte (Anschauen/Riechen) von den eigentlichen 8–10 Probierversuchen?",
         ],
         model:
-          "Alex & Sam wählen für zwei Wochen ein alltagstaugliches grünes Gemüse (z. B. gedünstete Brokkoliröschen oder Erbsen) und stellen es drei- bis viermal pro Woche in einer eigenen kleinen Schüssel neben vertrauten Familienkomponenten (Nudeln, Kartoffeln, Naturjoghurt-Dip) auf den Tisch. Sie essen es selbst sichtbar mit, kommentieren die Ablehnung neutral („Bleibt einfach da, falls du mal schauen willst“) und knüpfen keinen Nachtisch an Probiermengen. Auch kleine Annäherungen — auf den Teller legen, riechen oder ein winziges Stück anlecken — gelten als normale Schritte der 8 bis 10+ Probierkontakte, ohne dass jemand ein Extra-Gericht kochen muss.",
+          "Alex & Sam wählen für zwei Wochen ein alltagstaugliches grünes Gemüse (z. B. gedünstete Brokkoliröschen oder Erbsen) und stellen es drei- bis viermal pro Woche in einer eigenen kleinen Schüssel neben vertrauten Familienkomponenten (Nudeln, Kartoffeln, Naturjoghurt-Dip) auf den Tisch. Sie essen es selbst sichtbar mit, kommentieren die Ablehnung neutral („Bleibt einfach da, falls du mal schauen willst“) und knüpfen keinen Nachtisch an Probiermengen. Erstes Anschauen oder Riechen zählt zwar noch nicht als eigentlicher Probierversuch, baut aber Vertrautheit auf, bis über mehrere Wochen die oft 8 bis 10+ echten Probierversuche gelingen — ganz ohne Extra-Gericht.",
         criteria: [
           "Ich biete das Gemüse unversteckt und mehrfach neben vertrauten Komponenten an.",
           "Ich schließe Druck, Nachtisch-Handel und Extra-Kochen ausdrücklich aus.",
@@ -356,7 +356,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Niemand schafft sieben makellose Drei-Gänge-Familienabende pro Woche — entscheidend sind nicht Perfektion, sondern verlässliche Anker, ruhige Rahmenbedingungen und ein gelassener Umgang mit Ausnahmen.",
     paragraphs: [
       "Was zeichnet gute Familienmahlzeiten laut Netzwerk Gesund ins Leben aus? Ein regelmäßiger Rhythmus (z. B. 3 Hauptmahlzeiten und 2 kleinere Zwischenmahlzeiten) im Wechsel mit 2 bis 3 Stunden essensfreien Pausen, in denen es außer Wasser oder ungesüßtem Tee auch keine Milch oder Snacks gibt. Wenn alle gemeinsam am Tisch sitzen, zählen Zeit, Ruhe, freundliche Atmosphäre, ausgeschaltete Bildschirmmedien und das Unterstützen selbstständigen Essens.",
-      "Die Forschung zeigt dazu ein erfreuliches, aber realistisch einzuordnendes Bild: In den großen Metaanalysen von Dallacker, Hertwig & Mata (2018 zur Häufigkeit gemeinsamer Familienmahlzeiten; 2019 zu Qualitätsmerkmalen wie Bildschirm aus, positive Stimmung, elterliches Vorbild und Kinder-Einbezug) sowie bei Yee, Lwin & Ho (2017) zeigten sich signifikante positive Zusammenhänge mit Obst-/Gemüseverzehr und Ernährungsqualität. Wichtig für intellektuelle Ehrlichkeit (und gegen elterliches Schuldgefühl): Diese Metaanalysen basieren ganz überwiegend auf Beobachtungsstudien mit kleiner bis moderater Effektstärke — sie belegen hilfreiche Alltagsfaktoren, aber kein „Alles-oder-nichts“-Urteil über Familien mit Schichtdienst oder langen Pendelwegen.",
+      "Die Forschung zeigt dazu ein erfreuliches, aber realistisch einzuordnendes Bild: In den großen Metaanalysen von Dallacker, Hertwig & Mata (2018 zur Häufigkeit gemeinsamer Familienmahlzeiten; 2019 zu Qualitätsmerkmalen wie Bildschirm aus, positive Stimmung, elterliches Vorbild und Kinder-Einbezug) zeigten sich signifikante positive Zusammenhänge mit Obst-/Gemüseverzehr und Ernährungsqualität — ergänzt durch die Metaanalyse von Yee, Lwin & Ho (2017) zu elterlichen Praktiken wie Vorbildwirkung und häuslicher Verfügbarkeit. Wichtig für intellektuelle Ehrlichkeit (und gegen elterliches Schuldgefühl): Diese Metaanalysen basieren ganz überwiegend auf Beobachtungsstudien mit kleiner Effektstärke — sie belegen hilfreiche Alltagsfaktoren, aber kein „Alles-oder-nichts“-Urteil über Familien mit Schichtdienst oder langen Pendelwegen.",
       "Wie übersetzen Alex & Sam das gesamte Lernpaket (LB 1 bis LB 6) in eine entspannte Arbeitswoche ohne Burnout? Statt täglicher Großprojekte trägt ein schlankes 3-Säulen-System: Erstens ein fester Wocheneinkauf nach Basisliste mit Grundpreis-Brille (§§ 4, 5 PAngV) und 12-Teile-Basisvorrat (LB 3 & LB 4). Zweitens nur ZWEI modulare Komponenten-Anker pro Woche (z. B. sonntags ein Blech Ofengemüse + Getreide/Kartoffeln, mittwochs eine große Basis-Soße oder Linsensuppe — sicher flach gekühlt < 7 °C und binnen 2–3 Tagen verbraucht). Drittens zwei griffbereite 5–10-Minuten-Abend-Defaults (z. B. Vollkorn-Baukasten-Brotzeit oder Linsen-Pfanne) für besonders erschöpfte Tage.",
       "Und der vielleicht wichtigste Schutz gegen Perfektionsdruck: Ausnahmen — ein Pizza-Freitag, ein Kita-Geburtstag oder ein Krankentag mit Zwieback — zerstören keine gesunde Esskultur. Langfristig zählt der ruhige Durchschnitt über Wochen und Monate, nicht der perfekte einzelne Dienstagabend.",
     ],
@@ -417,7 +417,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Welcher Studientyp liegt den Metaanalysen von Dallacker (2018/2019) überwiegend zugrunde?",
         ],
         model:
-          "Laut Netzwerk Gesund ins Leben strukturieren regelmäßige Mahlzeiten (z. B. 3 Haupt- und 2 kleine Zwischenmahlzeiten) mit 2 bis 3 Stunden essensfreien Pausen (dazwischen nur Wasser oder ungesüßter Tee, keine Milch oder Snacks) den Tag. Am Tisch selbst fördern Zeit, Ruhe, eine freundliche Atmosphäre, ausgeschaltete Bildschirmmedien, elterliches Vorbild und kindliches Mitmachen eine gute Esskultur. Da die Metaanalysen von Dallacker et al. (2018/2019) überwiegend auf Beobachtungsstudien mit kleiner bis moderater Effektstärke beruhen, sind diese Merkmale wertvolle Alltags-Orientierungen — aber ausdrücklich kein Grund für Schuldgefühle, wenn einzelne Werktage unperfekt laufen.",
+          "Laut Netzwerk Gesund ins Leben strukturieren regelmäßige Mahlzeiten (z. B. 3 Haupt- und 2 kleine Zwischenmahlzeiten) mit 2 bis 3 Stunden essensfreien Pausen (dazwischen nur Wasser oder ungesüßter Tee, keine Milch oder Snacks) den Tag. Am Tisch selbst fördern Zeit, Ruhe, eine freundliche Atmosphäre, ausgeschaltete Bildschirmmedien, elterliches Vorbild und kindliches Mitmachen eine gute Esskultur. Da die Metaanalysen von Dallacker et al. (2018/2019) überwiegend auf Beobachtungsstudien mit kleiner Effektstärke beruhen, sind diese Merkmale wertvolle Alltags-Orientierungen — aber ausdrücklich kein Grund für Schuldgefühle, wenn einzelne Werktage unperfekt laufen.",
         criteria: [
           "Ich nenne Rhythmus, 2–3 h Essenspausen (nur Wasser/ungesüßter Tee) und bildschirmfreie, ruhige Atmosphäre.",
           "Ich ordne die Metaanalysen (Dallacker 2018/2019) ehrlich als überwiegend beobachtend ein.",

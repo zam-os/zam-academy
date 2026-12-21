@@ -595,7 +595,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Folsäure (400 / 800 µg)",
         subtitle: "Bis Ende 12. SSW · Jod separat",
         detail:
-          "Netzwerk Gesund ins Leben (2026): 400 µg Folsäure/Tag (≥ 4 Wochen vor Konzeption) bzw. 800 µg bei Spätstart — jeweils sofort bis Ende 12. SSW ohne Arzt-Aufschub. Jod (100–150 µg/Tag) gilt über die gesamte Schwangerschaft und Stillzeit — bei Schilddrüsenerkrankung zwingend erst nach Arztrücksprache!",
+          "Netzwerk Gesund ins Leben (2026): 400 µg Folsäure/Tag (≥ 4 Wochen vor Konzeption) bzw. 800 µg bei Spätstart — jeweils sofort bis Ende 12. SSW ohne Arzt-Aufschub. Jod: 100–150 µg/Tag in der Schwangerschaft, 100 µg/Tag in der Stillzeit (DGE FAQ Jod: 100 [bis 150] µg) — bei Schilddrüsenerkrankung zwingend erst nach Arztrücksprache!",
       },
       {
         id: "eisen-bfr",
@@ -668,7 +668,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Heimisch statt Hype",
         subtitle: "Leinsamen (≤ 15 g/Mahlz.), Hafer & Beeren",
         detail:
-          "Heimische Basics wie Hafer, Walnüsse, Grünkohl, geschrotete Leinsamen (DGE: max. 15 g/Mahlzeit bzw. 20 g/Tag) und heimische Beeren (TK-Beeren laut BfR vor Verzehr vollständig erhitzen) tragen den Alltag ohne teures Superfood-Marketing.",
+          "Heimische Basics wie Hafer, Walnüsse, Grünkohl, geschrotete Leinsamen (DGE: max. 15 g/Mahlzeit bzw. 20 g/Tag) und heimische Beeren (TK-Beeren laut BfR vor Verzehr auf etwa 90 °C erhitzen) tragen den Alltag ohne teures Superfood-Marketing.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["kostformen-vegan-trends"].ariaLabel)}">
@@ -924,7 +924,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · ≥ 70 °C / ≥ 60 °C",
         subtitle: "Durchgaren (2 Min.) & Heißhalten",
         detail:
-          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste sowie TK-Gemüse & TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen. Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
+          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste sowie TK-Gemüse) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; Tiefkühlbeeren sogar auf etwa 90 °C (hitzeresistente Viren). Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
       },
       {
         id: "gefahrenzone",
@@ -1056,21 +1056,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Schwangerschaft",
         subtitle: "0 g Alkohol · ≤ 200 mg Koffein · Folsäure & Jod",
         detail:
-          "Netzwerk Gesund ins Leben (2026): strikt 0 g Alkohol ab Kinderwunsch, ≤ 200 mg Koffein/Tag, 400 µg Folsäure (≥ 4 Wo. vor Konzeption) bzw. 800 µg bei Spätstart bis Ende 12. SSW sowie 100–150 µg Jod/Tag (bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
+          "Netzwerk Gesund ins Leben (2026): strikt 0 g Alkohol ab Kinderwunsch, ≤ 200 mg Koffein/Tag, 400 µg Folsäure (≥ 4 Wo. vor Konzeption) bzw. 800 µg bei Spätstart bis Ende 12. SSW sowie Jod (Schwangerschaft 100–150 µg, Stillzeit 100 µg; bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
       },
       {
         id: "infekt-ss",
         label: "2 · Infektionsschutz",
         subtitle: "Listeriose & Toxoplasmose meiden",
         detail:
-          "Keine rohen tierischen Produkte (Rohmilch/-Weichkäse, Rohwurst, rohes Fleisch, roher Fisch), Eier nur mit festem Eigelb und Eiweiß, Tiefkühlbeeren und rohe Sprossen stark erhitzen.",
+          "Keine rohen tierischen Produkte, kein geräucherter Fisch, kein Weichkäse mit Schmiere oder Blauschimmelkäse; bodennahes Obst/Gemüse gründlich waschen oder schälen, Eier nur fest, TK-Beeren laut BfR auf etwa 90 °C erhitzen.",
       },
       {
         id: "beikost",
         label: "3 · Beikost & Wasser",
         subtitle: "Beginn 5.–7. Monat (17–26 Wo.)",
         detail:
-          "Reifezeichen (Kopf halten, gestützt sitzen, nachlassender Zungenstoßreflex, Interesse), Weiterstillen empfohlen, häufige Allergene nicht verzögern und spätestens ab 3. Brei Leitungswasser aus dem Becher.",
+          "Reifezeichen (Kopf halten, gestützt sitzen, nachlassender Zungenstoßreflex, Interesse), Weiterstillen empfohlen, häufige Allergene nicht verzögern, bei nur selbst gekochtem Brei ~50 µg Jod/Tag beachten und spätestens ab 3. Brei Leitungswasser aus dem Becher.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["schwangerschaft-beikost"].ariaLabel)}">
@@ -1083,7 +1083,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="38" y="106" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
         <text x="129" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Folsäure: 400 / 800 µg</text>
         <rect x="38" y="136" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
-        <text x="129" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Jod: 100–150 µg (Arzt?)</text>
+        <text x="129" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Jod: 100–150 / 100 µg</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Schwangerschaft</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Gesund ins Leben (2026)</text>
       </g>
@@ -1091,9 +1091,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="269" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Rohmilch · Rohwurst</text>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Roh · Räucherfisch · Schmiere</text>
         <rect x="269" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Ei fest · TK-Beeren heiß</text>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Ei fest · TK-Beeren ~90 °C</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Infektionsschutz</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Listeriose &amp; Toxoplasmose</text>
       </g>
@@ -1131,14 +1131,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Textur & Schnitt",
         subtitle: "Nüsse · Karotten · Trauben",
         detail:
-          "Nüsse/Mandeln NIE ganz oder gehackt (nur fein gemahlen/glattes Mus). Harte rohe Karotten fein reiben oder weich garen (nicht als harte Viertel!). Glatte runde Trauben/Kirschtomaten längs vierteln.",
+          "Nüsse/Mandeln NIE ganz oder gehackt (nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt). Harte rohe Karotten fein reiben oder weich garen (Gesund ins Leben / BIÖG). Glatte runde Trauben/Kirschtomaten bei Babys meiden (BIÖG) und für Kleinkinder längs vierteln (NHS).",
       },
       {
         id: "infekt-salz",
         label: "3 · Rohkost & Salz",
-        subtitle: "≥ 70 °C · ~1 g Salz/Tag",
+        subtitle: "≥ 70 °C · TK-Beeren ~90 °C",
         detail:
-          "Keine rohen tierischen Produkte (Rohwurst, Rohmilch, weiche Eier) und TK-Beeren vollständig durcherhitzen (≥ 70 °C / 2 Min.). Kinderportion vor dem Salzen abnehmen (DGE 1–3 J.: ~1 g Salz/Tag).",
+          "Keine rohen tierischen Produkte (Rohwurst, Rohmilch, weiche Eier → tierische Speisen ≥ 70 °C / 2 Min.), Tiefkühlbeeren laut BfR auf etwa 90 °C erhitzen. Kinderportion vor dem Salzen abnehmen (DGE 1–3 J.: ~1 g Salz/Tag).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["sicherheit-kleinkind-essen"].ariaLabel)}">
@@ -1163,17 +1163,17 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="269" y="136" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
         <text x="360" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Trauben: längs vierteln</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Aspirationsschutz</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">BfR · BIÖG · &lt; 4 Jahre</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">BfR · GIL · BIÖG · NHS</text>
       </g>
-      <g ${hotspot("sicherheit-kleinkind-essen", 2, sel, "3. Keine rohen Tierprodukte und Kinderportion vor dem Salzen abnehmen", "tone-c")}>
+      <g ${hotspot("sicherheit-kleinkind-essen", 2, sel, "3. Keine rohen Tierprodukte, TK-Beeren auf 90 Grad und Kinderportion vor dem Salzen abnehmen", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="500" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Rohwurst · weiches Ei</text>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Tier ≥ 70 °C · Beeren ~90 °C</text>
         <rect x="500" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Vor Salzen abnehmen</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Hygiene &amp; Salz</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">≥ 70 °C · ~1 g Salz (1–3 J.)</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">BfR · ~1 g Salz (1–3 J.)</text>
       </g>
     </svg>`,
   },
@@ -1197,14 +1197,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Quetschbeutel-Falle",
         subtitle: "Karies · Säuren · kein Kauen",
         detail:
-          "Selbst „100 % Frucht“ im Quetschbeutel verleitet zum Dauernuckeln von Fruchtzucker und Säuren (Netzwerk Gesund ins Leben 2023) und umgeht das für Speichelfluss und Mundmotorik wichtige Kauen.",
+          "Selbst „100 % Frucht“-Fruchtpüree im Quetschbeutel verleitet zum Dauernuckeln von Fruchtzucker und Säuren (Netzwerk Gesund ins Leben 2023) und umgeht das den zahnschützenden Speichelfluss anregende Kauen.",
       },
       {
         id: "brotdose",
         label: "3 · 4-Fächer-Brotdose",
-        subtitle: "Ohne teure Comic-Snacks",
+        subtitle: "Didaktisches 4-Bausteine-Schema",
         detail:
-          "1. Vollkornbasis + 2. milder Eiweiß-Belag/Dip + 3. buntes, altersgerecht geschnittenes Gemüse/Obst zum Kauen + 4. Wasser. Spezielle „Kinderlebensmittel“ sind unnötig (VZ Marktcheck 2025).",
+          "Auf Basis von BIÖG & Gesund ins Leben: 1. Vollkornbasis + 2. milder Eiweiß-Belag/Dip + 3. buntes, altersgerecht geschnittenes Gemüse/Obst zum Kauen + 4. Wasser. Spezielle „Kinderlebensmittel“ sind unnötig (VZ Marktcheck 2025 / VZ NRW).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["getraenke-quetschies-brotdose"].ariaLabel)}">
@@ -1322,21 +1322,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Essensdruck (✕)",
         subtitle: "Galloway et al. (2006)",
         detail:
-          "„Iss auf!“ oder „Drei Pflicht-Bissen“ erzeugten im Experiment mehr negativen Affekt und senkten den freiwilligen Verzehr — kurzfristiger Zwang erzeugt langfristige Abwehr.",
+          "„Iss deine Suppe auf!“ löste im Experiment bei Vorschulkindern in der Versuchssituation mehr negative Kommentare und geringeren Verzehr aus.",
       },
       {
         id: "handel",
         label: "2 · Belohnungshandel (✕)",
         subtitle: "Birch et al. (1984) · GIL",
         detail:
-          "Im Vorschul-Experiment von Birch (1984) mit ungewohnten Getränken senkte eine „Wenn-dann“-Belohnung die Beliebtheit der Pflicht-Speise — übertragen auf Gemüse/Nachtisch gilt: Essen nie als Belohnung oder Strafe!",
+          "Im Vorschul-Experiment von Birch (1984) mit ungewohnten Getränken senkte eine „Wenn-dann“-Belohnung die Beliebtheit der Pflicht-Speise — Gesund ins Leben rät klar: Essen nie als Belohnung oder Strafe!",
       },
       {
         id: "exposure",
         label: "3 · Mere Exposure (✓)",
-        subtitle: "Wardle 2003 · Nekitsing 2018",
+        subtitle: "Nekitsing 2018 · Gesund ins Leben",
         detail:
-          "Wiederholtes, druckfreies Anbieten in purer Form (oft 8–10+ Kontakte; Nekitsing 2018: n = 4 017) neben einer vertrauten Komponente steigert die Akzeptanz am nachhaltigsten.",
+          "Wiederholtes, druckfreies Anbieten und Probieren in purer Form (oft 8–10+ Probierversuche; Nekitsing 2018: 30 Studien / 44 Arme, n = 4 017; moderate Evidenz laut Gesund ins Leben) baut Akzeptanz auf.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["picky-eating-ohne-druck"].ariaLabel)}">
@@ -1345,9 +1345,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
         <rect x="38" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ „3 Anstands-Bissen!“</text>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ „Iss deine Suppe auf!“</text>
         <rect x="38" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Mehr Abwehr · weniger Lust</text>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Mehr Abwehr · weniger gegessen</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Essensdruck</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Galloway et al. (2006)</text>
       </g>
@@ -1361,11 +1361,11 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="360" y="182" text-anchor="middle" class="svg-label">Belohnungshandel</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Birch 1984 · Gesund ins Leben</text>
       </g>
-      <g ${hotspot("picky-eating-ohne-druck", 2, sel, "3. Wirksames druckfreies Mere Exposure nach Wardle und Nekitsing", "tone-c")}>
+      <g ${hotspot("picky-eating-ohne-druck", 2, sel, "3. Wirksames druckfreies Mere Exposure nach Nekitsing 2018", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="500" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ 8–10+ Kontakte pur</text>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ 8–10+ Probierversuche</text>
         <rect x="500" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Druckfrei + Vorbild</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Mere Exposure</text>
@@ -1409,7 +1409,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
         <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">1. Kind-Portion abnehmen</text>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">1. Kinderportion abnehmen</text>
         <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.18"/>
         <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">2. Erw. am Teller salzen</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Ein Topf · salzarm</text>
@@ -1419,7 +1419,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="269" y="76" width="86" height="36" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="312" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Basis (safe)</text>
+        <text x="312" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Basis (vertraut)</text>
         <rect x="365" y="76" width="86" height="36" rx="7" fill="var(--viz-b)" opacity="0.2"/>
         <text x="408" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Gemüse</text>
         <rect x="269" y="118" width="86" height="36" rx="7" fill="var(--viz-b)" opacity="0.2"/>

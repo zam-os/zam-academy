@@ -356,6 +356,41 @@
       "uri": "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
       "checked": "2026-12-21",
       "label": "Ellyn Satter Institute · Satter Division of Responsibility in Feeding (sDOR)"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/",
+      "checked": "2026-12-21",
+      "label": "BfR · Vorkochen für mehrere Tage (~90 °C für Tiefkühlbeeren)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Nährstoffsupplemente in der Stillzeit (100 µg Jod/Tag)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Tabu-Lebensmittel für Kleinkinder (zerkleinern, reiben, pürieren)"
+    },
+    {
+      "uri": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+      "checked": "2026-12-21",
+      "label": "NHS · Preparing food safely for babies (Trauben & Kirschtomaten längs vierteln)"
+    },
+    {
+      "uri": "https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html",
+      "checked": "2026-12-21",
+      "label": "Gesundheitsportal Österreich · Erste Hilfe & Wiederbelebung bei Kindern"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+      "checked": "2026-12-21",
+      "label": "BIÖG · Erste Hilfe am Kind"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725",
+      "checked": "2026-12-21",
+      "label": "Verbraucherzentrale NRW · Kinderlebensmittel"
     }
   ],
   "atoms": [
@@ -1431,7 +1466,7 @@
           "concept": "Der DGE-Referenzwert liegt bei 150 µg Jod pro Tag; im Alltag hilft sparsam dosiertes jodiertes Speisesalz plus Milchprodukte oder Seefisch.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; in Schwangerschaft und Stillzeit werden zusätzlich 100 bis 150 µg Jod/Tag empfohlen, bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
+          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; laut Netzwerk Gesund ins Leben werden in der Schwangerschaft 100 bis 150 µg Jod/Tag und in der Stillzeit 100 µg/Tag empfohlen (DGE FAQ Jod: 100 bis 150 µg), bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
           "choice_distractors": [
             {
               "text": "Unjodiertes Meersalz und Himalaya-Salz enthalten von Natur aus genug Jod, sodass jodiertes Speisesalz im Alltag überflüssig ist.",
@@ -2345,24 +2380,24 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Welche Lebensmittel meiden Schwangere gegen Listeriose und Toxoplasmose, und was gilt für Eier und Tiefkühlbeeren?",
-          "concept": "Schwangere meiden alle rohen tierischen Lebensmittel, essen Eier nur mit festem Eigelb und Eiweiß und erhitzen Tiefkühlbeeren sowie Sprossen stark.",
+          "concept": "Schwangere meiden rohe tierische Lebensmittel, Räucherfisch sowie Schmiere- oder Blauschimmelkäse, waschen bodennahes Gemüse gründlich, garen Eier fest und erhitzen TK-Beeren auf etwa 90 °C.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
           "materiality": "material",
-          "sample_solution": "Laut Netzwerk Gesund ins Leben schützen das Meiden roher tierischer Produkte sowie vollständiges Durcherhitzen von Eiern, Tiefkühlbeeren und Sprossen vor Listeriose, Toxoplasmose, Salmonellen und Noroviren.",
+          "sample_solution": "Laut Netzwerk Gesund ins Leben und BfR schützen diese Regeln gezielt vor Listeriose, Toxoplasmose, Salmonellen sowie hitzeresistenten Viren wie Noroviren in Tiefkühlbeeren.",
           "choice_distractors": [
             {
-              "text": "Schwangere dürfen Rohwurst und Rohmilch-Weichkäse täglich essen, solange alle Produkte aus biologischer Landwirtschaft stammen und gekühlt waren.",
+              "text": "Schwangere dürfen geräucherten Lachs, Gorgonzola, Rohwurst und ungewaschenen Feldsalat täglich essen, solange alle Zutaten aus biologischer Landwirtschaft stammen und gekühlt waren.",
               "reason": "Verkennt, dass auch gekühlte Bio-Rohmilch- oder Rohwurstprodukte Listerien oder Toxoplasmen enthalten können."
             },
             {
-              "text": "Nur rohes Fleisch stellt in der Schwangerschaft ein Infektionsrisiko dar, während weiche Eier, rohe Sprossen und ungekochte Tiefkühlbeeren sicher bleiben.",
+              "text": "Nur rohes Fleisch stellt in der Schwangerschaft ein Infektionsrisiko dar, während weiche Eier, Blauschimmelkäse, rohe Sprossen und nur kurz aufgetaute Tiefkühlbeeren unbedenklich bleiben.",
               "reason": "Unterschätzt Salmonellen in nicht durcherhitzten Eiern sowie Noroviren und Bakterien auf Tiefkühlbeeren und Sprossen."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Schwangere meiden alle rohen tierischen Lebensmittel, essen Eier nur mit festem Eigelb und Eiweiß und erhitzen Tiefkühlbeeren sowie Sprossen stark.",
+              "Schwangere meiden rohe tierische Lebensmittel, Räucherfisch sowie Schmiere- oder Blauschimmelkäse, waschen bodennahes Gemüse gründlich, garen Eier fest und erhitzen TK-Beeren auf etwa 90 °C.",
               "Weiche Frühstückseier, Rohmilch-Weichkäse und aufgetaute Tiefkühlbeeren sind in der Schwangerschaft unbedenklich."
             ],
             "correct_index": 0
@@ -2510,24 +2545,24 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Wie unterscheidet sich der sichere Aspirationsschutz bei harten rohen Karotten von dem bei weichen Weintrauben für ein zweijähriges Kind?",
-          "concept": "Harte rohe Karotten gehören fein gerieben oder weich gegart statt als harte Viertel, während weiche runde Weintrauben und Kirschtomaten längs geviertelt werden.",
+          "concept": "Harte rohe Karotten werden für Kleinkinder fein gerieben oder weich gegart, während glatte runde Weintrauben bei Babys gemieden und für Kleinkinder längs geviertelt sowie entkernt werden.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
           "materiality": "material",
-          "sample_solution": "Laut BIÖG, BfR und Netzwerk Gesund ins Leben können harte rohe Karottenstücke beim Abbeißen leicht aspiriert werden; weiche runde Früchte verlieren durch Längsvierteln ihre Pfropfenform.",
+          "sample_solution": "Netzwerk Gesund ins Leben und BIÖG warnen vor harten rohen Karottenstücken und runden Früchten; bei Babys rät das BIÖG zum Meiden glatter runder Früchte, für Kleinkinder empfiehlt der NHS längs vierteln und entkernen.",
           "choice_distractors": [
             {
-              "text": "Harte rohe Karotten werden durch grobes Längsvierteln völlig sicher, während weiche kernlose Weintrauben für Kleinkinder immer im Ganzen serviert werden dürfen.",
+              "text": "Harte rohe Karotten werden durch grobes Längsvierteln völlig sicher, während glatte kernlose Weintrauben schon für acht Monate alte Babys problemlos im Ganzen serviert werden dürfen.",
               "reason": "Kehrt beide Texturregeln gefährlich um und schafft doppelte Aspirationsgefahr in der Luftröhre."
             },
             {
-              "text": "Sowohl rohe Karottenstücke als auch ganze Kirschtomaten trainieren ab dem ersten Geburtstag gefahrlos das Abbeißen und brauchen keine besondere Schnittform.",
+              "text": "Sowohl rohe Karotten-Viertel als auch ganze Kirschtomaten trainieren ab dem ersten Geburtstag gefahrlos das Abbeißen und brauchen laut Empfehlungen keine besondere Vorbereitung.",
               "reason": "Ignoriert die laut BfR besonders hohe Aspirationsgefahr fester Gemüsestücke und glatter runder Früchte unter vier Jahren."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Harte rohe Karotten gehören fein gerieben oder weich gegart statt als harte Viertel, während weiche runde Weintrauben und Kirschtomaten längs geviertelt werden.",
+              "Harte rohe Karotten werden für Kleinkinder fein gerieben oder weich gegart, während glatte runde Weintrauben bei Babys gemieden und für Kleinkinder längs geviertelt sowie entkernt werden.",
               "Sowohl rohe Karotten als auch ganze Weintrauben sind ab zwei Jahren als harte Viertel-Sticks zum Knabbern völlig unbedenklich."
             ],
             "correct_index": 0
@@ -2540,17 +2575,17 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Welche tierischen Produkte und Tiefkühlzutaten sollen Kleinkinder laut Netzwerk Gesund ins Leben nicht unerhitzt essen, und welche Garregel schützt sie?",
-          "concept": "Rohes Fleisch, Rohwurst, roher Fisch, Rohmilchkäse, rohe oder weiche Eier sowie Tiefkühlbeeren und Sprossen bleiben unerhitzt tabu und werden vollständig auf mindestens 70 °C gegart.",
+          "concept": "Rohe tierische Produkte bleiben für Kleinkinder tabu, tierische Speisen werden zwei Minuten auf mindestens 70 °C gegart und Tiefkühlbeeren laut BfR auf etwa 90 °C erhitzt.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
           "materiality": "material",
-          "sample_solution": "Die kindliche Immunabwehr ist noch nicht voll ausgereift; Durcherhitzen auf mindestens 70 °C für wenigstens zwei Minuten an allen Stellen schützt vor Salmonellen, Campylobacter, EHEC und Noroviren.",
+          "sample_solution": "Die kindliche Immunabwehr reift noch; für Fleisch, Fisch und Eier gelten mindestens 70 °C für zwei Minuten, während das BfR für Tiefkühlbeeren wegen hitzeresistenter Viren wie Noroviren etwa 90 °C empfiehlt.",
           "choice_distractors": [
             {
-              "text": "Streichfähige Zwiebelmettwurst, weichgekochte Frühstückseier und nur kalt aufgetaute Tiefkühl-Himbeeren stärken bei Kleinkindern ab einem Jahr das Immunsystem sicher.",
+              "text": "Streichfähige Zwiebelmettwurst, weichgekochte Frühstückseier und nur auf etwa 50 °C angewärmte Tiefkühl-Himbeeren sind für Kleinkinder ab einem Jahr vollständig keimfrei.",
               "reason": "Verwechselt schwere Lebensmittelinfektionen wie EHEC, Salmonellen oder Noroviren mit harmlosem Immuntraining."
             },
             {
-              "text": "Nur roher Seefisch muss für Kleinkinder gemieden werden, während Rohmilch vom Bauernhof und leicht angewärmte Tiefkühlbeeren jederzeit gefahrlos verzehrt werden können.",
+              "text": "Für Tiefkühlbeeren genügt kurzes Auftauen bei Raumtemperatur oder leichtes Erwärmen auf 60 °C, und Rohmilchkäse vom Bauernhof stärkt bei Kleinkindern sicher die Abwehr.",
               "reason": "Übersieht EHEC- und Campylobacter-Risiken in Rohmilch sowie virale Risiken in nicht durcherhitzten Tiefkühlbeeren."
             }
           ]
@@ -2562,10 +2597,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Welche Altersgruppe trägt laut BfR das höchste Risiko für Aspirationsunfälle durch Nüsse, und wie bleiben Nüsse dennoch sicher auf dem Familientisch?",
-          "concept": "Kinder unter vier Jahren tragen das höchste Aspirationsrisiko durch ganze oder gehackte Nüsse, weshalb Nüsse für sie ausschließlich fein gemahlen oder als glattes Mus serviert werden.",
+          "concept": "Kinder unter vier Jahren tragen das höchste Aspirationsrisiko durch ganze oder gehackte Nüsse, weshalb Nüsse nur fein gemahlen eingerührt oder als glattes Mus dünn aufgestrichen werden.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
           "materiality": "material",
-          "sample_solution": "Laut BfR-Presseinformation 37/2009 gelangen Erdnüsse und andere Nüsse bei Kleinkindern signifikant häufiger in die Atemwege als Spielzeugkleinteile; gemahlen oder als glattes Mus bleiben ihre guten Fette sicher nutzbar.",
+          "sample_solution": "Laut BfR-Presseinformation 37/2009 gelangen Erdnüsse und Nüsse häufiger in die Atemwege als Spielzeugkleinteile; fein gemahlen oder dünn aufgestrichen beziehungsweise eingerührt bleiben ihre guten Fette sicher nutzbar.",
           "choice_distractors": [
             {
               "text": "Sobald die ersten Schneidezähne mit zwölf Monaten sichtbar sind, können Kleinkinder grob gehackte Erdnüsse und ganze Mandeln gefahrlos über dem Essen mitessen.",
@@ -2641,24 +2676,24 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Warum rät das Netzwerk Gesund ins Leben im Alltag von Obst-Quetschbeuteln ab, selbst wenn kein Zucker zugesetzt ist?",
-          "concept": "Quetschbeutel liefern konzentrierten Fruchtzucker plus Säuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das für Speichelfluss und Mundmotorik wichtige Kauen.",
+          "concept": "Quetschbeutel mit Fruchtpüree enthalten Zucker plus Fruchtsäuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
           "materiality": "material",
-          "sample_solution": "Auch reines Fruchtpüree umspült beim Aussaugen lange die Zähne und reduziert die zahnschützende Speichelbildung durch Kauen; besser sind altersgerechte Obststücke.",
+          "sample_solution": "Auch reines Fruchtpüree umspült beim Aussaugen lange die Milchzähne und erhöht Karies- sowie Erosionsrisiken; besser sind altersgerechte Obststücke in einer ruhigen Sitzpause.",
           "choice_distractors": [
             {
-              "text": "Quetschbeutel sind nur dann problematisch, wenn weißer Kristallzucker zugesetzt wurde, während reine Bio-Fruchtpürees die Milchzähne genauso schützen wie frische Apfelspalten.",
+              "text": "Quetschbeutel sind nur dann problematisch, wenn weißer Kristallzucker zugesetzt wurde, während reine Bio-Fruchtpürees die Milchzähne genauso schützen wie frische gekaute Obststücke.",
               "reason": "Verkennt, dass auch natürlicher Fruchtzucker und Fruchtsäuren im Saugbeutel Karies und Zahnschmelzerosion fördern."
             },
             {
-              "text": "Das Aussaugen weicher Quetschbeutel trainiert die kindliche Mundmotorik und den Speichelfluss wesentlich besser als das mühsame Kauen von frischem Gemüse oder Obst.",
+              "text": "Das Aussaugen weicher Quetschbeutel regt den zahnschützenden Speichelfluss wesentlich stärker an als das gründliche Kauen von altersgerechten Obst- und Gemüsestücken.",
               "reason": "Kehrt den physiologischen Effekt des Kauens für Speichelfluss, Sättigung und Mundmotorik ins Gegenteil um."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Quetschbeutel liefern konzentrierten Fruchtzucker plus Säuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das für Speichelfluss und Mundmotorik wichtige Kauen.",
+              "Quetschbeutel mit Fruchtpüree enthalten Zucker plus Fruchtsäuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
               "Quetschbeutel ohne Zuckerzusatz sind zahnmedizinisch identisch mit frischen gekauten Obststücken."
             ],
             "correct_index": 0
@@ -2670,15 +2705,15 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Aus welchen vier schlichten Bausteinen besteht eine alltagstaugliche Kita- oder Schul-Brotdose nach BIÖG ohne teure Kinder-Snacks?",
+          "question": "Aus welchen vier schlichten Bausteinen besteht eine alltagstaugliche Kita- oder Schul-Brotdose auf Basis von BIÖG und Netzwerk Gesund ins Leben?",
           "concept": "Eine Vollkornbasis, ein milder Eiweiß-Belag oder Dip, buntes altersgerecht geschnittenes Gemüse und Obst zum Kauen sowie klares Wasser im Becher oder der Trinkflasche.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
           "materiality": "material",
-          "sample_solution": "Vollkornbrot mit Hummus oder Frischkäse, Paprika und längs geviertelten Trauben plus Wasser sättigen anhaltend, schützen die Zähne und sparen gegenüber Comic-Snacks spürbar Geld.",
+          "sample_solution": "Das praxisnahe Vier-Bausteine-Schema aus Vollkornbrot mit Hummus oder Frischkäse, Paprika und längs geviertelten Trauben plus Wasser sättigt anhaltend und schützt die Zähne.",
           "choice_distractors": [
             {
               "text": "Ein helles Milchbrötchen, ein bunter Kinder-Knusperriegel, ein fruchtiger Quetschbeutel für die Pause und ein kleines Trinkpäckchen mit Fruchtnektar.",
-              "reason": "Kombiniert schnell resorbierbare Zucker, wenig Ballaststoffe und hohes Kariesrisiko bei hohem Grundpreis."
+              "reason": "Kombiniert schnell resorbierbare Zucker, wenig Ballaststoffe und hohes Kariesrisiko statt nährstoffdichter Basics."
             },
             {
               "text": "Ausschließlich rohe, harte Karotten-Sticks und ganze Erdnüsse mit ungesüßtem Mineralwasser ohne sättigende Vollkorn- oder Eiweißkomponente.",
@@ -2693,18 +2728,18 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Sind spezielle Kinderlebensmittel für gesunde Kleinkinder nötig, und was zeigte der Marktcheck Kinderlebensmittel 2025 der Verbraucherzentrale?",
-          "concept": "Gesunde Kleinkinder brauchen laut Netzwerk Gesund ins Leben keine speziellen Kinderlebensmittel; viele Comic-Produkte enthalten laut Marktcheck viel Zucker oder Fett bei hohem Grundpreis.",
+          "concept": "Gesunde Kleinkinder brauchen laut Netzwerk Gesund ins Leben keine speziellen Kinderlebensmittel; im Marktcheck 2025 verfehlten fast alle 152 geprüften Produkte das WHO-Nährwertprofil.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
           "materiality": "material",
-          "sample_solution": "Normale, sparsam gewürzte Grundlebensmittel wie Vollkornbrot, Naturjoghurt, Haferflocken, Gemüse und Obst erfüllen den Bedarf günstiger und nährstoffdichter.",
+          "sample_solution": "Im Marktcheck Kinderlebensmittel 2025 der Verbraucherzentrale Baden-Württemberg erfüllten 2024 nur 2 von 152 Produkten mit Kinderoptik die WHO-Kriterien; laut Verbraucherzentrale NRW sind solche Produkte zudem häufig teurer als normale Basics.",
           "choice_distractors": [
             {
-              "text": "Spezielle Kinderriegel und Kinder-Milchgetränke sind für Kleinkinder gesetzlich vorgeschrieben, weil normale Grundlebensmittel den Vitaminbedarf sonst nicht decken.",
+              "text": "Spezielle Kinderlebensmittel mit Comic-Figuren sind für Kleinkinder fachlich unverzichtbar, weil normale Grundlebensmittel den Nährstoffbedarf sonst nicht zuverlässig abdecken.",
               "reason": "Übernimmt Marketing-Versprechen, obwohl das Netzwerk Gesund ins Leben spezielle Kinderprodukte ausdrücklich als unnötig einstuft."
             },
             {
-              "text": "Im Marktcheck 2025 erwiesen sich Produkte mit Comic-Figuren im Schnitt als deutlich zuckerärmer und pro Kilogramm günstiger als normale Vollkorn- und Naturprodukte.",
-              "reason": "Widerspricht dem tatsächlichen Befund hoher Zucker-/Fettgehalte und höherer Grundpreise bei vielen Kinder-Snacks."
+              "text": "Im Marktcheck 2025 erfüllten fast alle 152 Produkte mit Kinderoptik aus Kategorien wie Keksen und Milchgetränken mühelos die strengen WHO-Kriterien für Zucker, Fett und Salz.",
+              "reason": "Kehrt das tatsächliche Ergebnis des Marktchecks Kinderlebensmittel 2025 ins Gegenteil um."
             }
           ]
         }
@@ -2902,25 +2937,25 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche Wirkung hatte Essensdruck wie Aufessen oder Pflicht-Bissen im Experiment von Galloway et al. auf Vorschulkinder?",
-          "concept": "Essensdruck löste mehr negative Kommentare und Abwehr aus und senkte den freiwilligen Verzehr statt die Lust auf das Essen zu steigern.",
+          "question": "Welche Wirkung hatte Aufess-Druck im Experiment von Galloway et al. aus dem Jahr 2006 bei Vorschulkindern?",
+          "concept": "Aufess-Druck löste in der Versuchssituation mehr negative Kommentare aus und senkte den Verzehr statt die Bereitschaft zum Essen zu steigern.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
           "materiality": "material",
-          "sample_solution": "Galloway et al. zeigten experimentell, dass Drängen zum Aufessen Reaktanz und negativen Affekt erzeugt und langfristig kontraproduktiv wirkt.",
+          "sample_solution": "Galloway et al. zeigten in der Versuchssituation, dass Drängen zum Aufessen der Suppe negativen Affekt und geringere Aufnahme begünstigte; das Netzwerk Gesund ins Leben rät deshalb von Druck ab.",
           "choice_distractors": [
             {
-              "text": "Drei verpflichtende Probier-Bissen pro Mahlzeit verdoppelten in der Studie dauerhaft die Beliebtheit neuer Suppen und beruhigten die Tischstimmung spürbar.",
+              "text": "Freundliches, aber konsequentes Drängen zum Aufessen verdoppelte im Experiment den Suppenverzehr und sorgte bei den Kindern für sichtbar bessere Stimmung.",
               "reason": "Behauptet das genaue Gegenteil der experimentell beobachteten Reaktanz und geringeren Aufnahme."
             },
             {
-              "text": "Essensdruck zeigte im Experiment keinerlei Einfluss auf Stimmung oder Verzehr, solange Eltern dabei nicht laut wurden sondern ruhig nachhakten.",
+              "text": "Aufess-Druck zeigte im Experiment keinerlei Einfluss auf Verzehr oder kindliche Kommentare, solange Eltern dabei ruhig und ohne laute Stimme blieben.",
               "reason": "Unterschätzt, dass bereits moderates Drängen den freiwilligen Verzehr und die emotionale Bewertung verschlechterte."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Essensdruck löste mehr negative Kommentare und Abwehr aus und senkte den freiwilligen Verzehr statt die Lust auf das Essen zu steigern.",
+              "Aufess-Druck löste in der Versuchssituation mehr negative Kommentare aus und senkte den Verzehr statt die Bereitschaft zum Essen zu steigern.",
               "Freundlicher, aber konsequenter Aufess-Druck erhöhte im Experiment dauerhaft die Freude und den freiwilligen Verzehr."
             ],
             "correct_index": 0
@@ -2954,18 +2989,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Welche Strategie steigerte bei Wardle et al. und in der Metaanalyse von Nekitsing et al. mit über 4 000 Vorschulkindern die Gemüse-Akzeptanz am stärksten?",
-          "concept": "Wiederholtes, druckfreies Anbieten und Probieren des Gemüses in purer Form, oft acht bis zehn oder mehr Kontakte neben einer vertrauten Komponente, wirkt am stabilsten.",
+          "question": "Welche Strategie steigerte in der Metaanalyse von Nekitsing et al. mit 30 Studien und über 4 000 Vorschulkindern die Gemüse-Akzeptanz am stabilsten?",
+          "concept": "Wiederholtes, druckfreies Anbieten und Probieren des Gemüses in purer Form, oft acht bis zehn oder mehr Probierversuche neben einer vertrauten Komponente, wirkt am stabilsten.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
           "materiality": "material",
-          "sample_solution": "Die Metaanalyse von Nekitsing et al. und die RCT von Wardle et al. stützen schlichtes, entspanntes Mere Exposure weit stärker als Belohnungsprogramme oder Verstecken.",
+          "sample_solution": "Die Metaanalyse von Nekitsing et al. (30 Studien, 44 Interventionsarme, n = 4 017) sowie das Netzwerk Gesund ins Leben (moderate Evidenz) stützen wiederholtes druckfreies Probieren; in der Grundschul-Studie von Wardle et al. (49 Kinder) lag die Sticker-Belohnungsgruppe dazwischen ohne signifikanten Unterschied zur reinen Probiergruppe.",
           "choice_distractors": [
             {
               "text": "Unbeliebtes Gemüse nach zweimaliger Ablehnung ein Jahr lang vollständig vom Tisch nehmen oder ausschließlich heimlich püriert in süßen Soßen verstecken.",
               "reason": "Verhindert genau jene sichtbare, wiederholte Gewöhnung an Geschmack und Textur, die Akzeptanz aufbaut."
             },
             {
-              "text": "Gemüse nur gemeinsam mit einer klaren Süßigkeiten-Prämie anbieten und nach drei erfolglosen Tagen direkt auf spezielle Kinder-Vitaminsäfte umsteigen.",
+              "text": "Gemüse nur gemeinsam mit einer Süßigkeiten-Prämie anbieten und nach drei erfolglosen Tagen direkt auf spezielle Kinder-Vitaminsäfte umsteigen.",
               "reason": "Kombiniert kontraproduktiven Belohnungshandel mit zu frühem Aufgeben vor den typischen acht bis zehn Kontakten."
             }
           ]
@@ -3214,7 +3249,7 @@
             },
             {
               "text": "Die Metaanalysen fanden überhaupt keinen statistischen Zusammenhang zwischen Tischqualität, ausgeschalteten Bildschirmen und der Ernährungsqualität von Kindern.",
-              "reason": "Leugnet die tatsächlich gefundenen, wenn auch moderaten positiven Zusammenhänge in Dallacker et al."
+              "reason": "Leugnet die tatsächlich gefundenen, wenn auch kleinen positiven Zusammenhänge in Dallacker et al."
             }
           ]
         },

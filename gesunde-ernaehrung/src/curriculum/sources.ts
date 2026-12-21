@@ -399,6 +399,41 @@ export const SOURCES: readonly SourceRef[] = [
     label: "Ellyn Satter Institute: The Satter Division of Responsibility in Feeding (sDOR)",
     url: "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
   },
+  {
+    id: "bfr-vorkochen",
+    label: "BfR: Vorkochen für mehrere Tage (Tiefkühlbeeren auf etwa 90 °C erhitzen gegen hitzeresistente Viren)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/",
+  },
+  {
+    id: "gil-stillzeit-jod",
+    label: "Netzwerk Gesund ins Leben: Nährstoffsupplemente in der Stillzeit (100 µg Jod/Tag; Schilddrüse ärztlich prüfen)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/",
+  },
+  {
+    id: "gil-kleinkind-tabu",
+    label: "Netzwerk Gesund ins Leben (Nachgefragt): Tabu-Lebensmittel für Kleinkinder (Nüsse/Möhren zerkleinern, reiben oder pürieren)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+  },
+  {
+    id: "nhs-preparing-food",
+    label: "NHS: Preparing food safely for babies (kleine runde Früchte wie Trauben & Kirschtomaten längs vierteln, Kerne entfernen)",
+    url: "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+  },
+  {
+    id: "gesundheit-gv-erstehilfe",
+    label: "Gesundheitsportal Österreich (gesundheit.gv.at): Erste Hilfe & Wiederbelebung bei Kindern (Fremdkörper: 5 Rückenschläge + 5 Brust-/Bauchstöße)",
+    url: "https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html",
+  },
+  {
+    id: "bioeg-erstehilfe-kurse",
+    label: "BIÖG (kindergesundheit-info.de): Erste Hilfe will geübt sein (Kurse „Erste Hilfe am Kind“ & DRK-Hinweise)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+  },
+  {
+    id: "vz-nrw-kinder",
+    label: "Verbraucherzentrale NRW: Kinderlebensmittel – Extrawurst für den Nachwuchs? (Zucker/Fett/Zusatzstoffe & häufig teurer)",
+    url: "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725",
+  },
 ];
 
 export const TERMS: readonly [string, string][] = [
@@ -452,7 +487,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Folsäure (400 vs. 800 µg)",
-    "Zusätzlich zu einer folatreichen Kost (300 µg Folat-Äquivalente/Tag) empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption 400 µg Folsäure/Tag — bei späterem Beginn (< 4 Wochen vor Konzeption) sofort 800 µg/Tag, jeweils bis zum Ende der 12. Schwangerschaftswoche (Jod: 100–150 µg/Tag während der gesamten Schwangerschaft und Stillzeit, bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
+    "Zusätzlich zu einer folatreichen Kost (300 µg Folat-Äquivalente/Tag) empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption 400 µg Folsäure/Tag — bei späterem Beginn (< 4 Wochen vor Konzeption) sofort 800 µg/Tag, jeweils bis zum Ende der 12. Schwangerschaftswoche (Jod: 100–150 µg/Tag in der Schwangerschaft und 100 µg/Tag in der Stillzeit laut Gesund ins Leben bzw. 100 [bis 150] µg laut DGE FAQ Jod; bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
   ],
   [
     "Vitamin-D-Schätzwert (20 µg / 800 IE)",
@@ -464,7 +499,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Durchgaren & Heißhalten (BfR)",
-    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste sowie TK-Gemüse und TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
+    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste sowie TK-Gemüse) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; Tiefkühlbeeren laut BfR wegen hitzeresistenter Viren sogar auf etwa 90 °C (kurz aufkochen). Zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
   ],
   [
     "Rasch-Kühlen (BfR) & 2-Stunden-Regel (WHO)",
@@ -484,11 +519,11 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Aspirationsschutz (Kleinkinder)",
-    "Schutz vor dem Einatmen fester Speisen in die Luftröhre (höchstes Risiko unter 4 Jahren): Nüsse/Mandeln nie im Ganzen oder in Stücken (nur fein gemahlen oder als glattes Mus), hartes rohes Wurzelgemüse wie Karotten fein gerieben oder weich gegart, glatte runde Früchte wie Trauben oder Kirschtomaten längs geviertelt.",
+    "Schutz vor dem Einatmen fester Speisen in die Luftröhre (höchstes Risiko unter 4 Jahren): Nüsse/Mandeln nie im Ganzen oder in Stücken (nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt), hartes rohes Wurzelgemüse wie Karotten fein gerieben oder weich gegart (Gesund ins Leben / BIÖG), glatte runde Früchte wie Trauben oder Kirschtomaten bei Babys meiden (BIÖG) und für Kleinkinder längs vierteln (NHS).",
   ],
   [
     "Quetschbeutel-Risiken",
-    "Obstpürees aus Quetschbeuteln liefern konzentrierten Fruchtzucker plus Fruchtsäuren, umgehen das Kauen (weniger Speichelfluss und Mundmotorik-Training) und verleiten laut Netzwerk Gesund ins Leben wie Saugflaschen zum Dauernuckeln mit erhöhtem Kariesrisiko.",
+    "Obstpürees aus Quetschbeuteln liefern Fruchtzucker plus Fruchtsäuren, verleiten laut Netzwerk Gesund ins Leben (2023) wie Saugflaschen zum Dauernuckeln mit erhöhtem Karies- und Erosionsrisiko und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
   ],
   [
     "Verantwortungsteilung nach Satter (sDOR)",
@@ -496,6 +531,6 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Neophobie & Mere Exposure",
-    "Entwicklungsnormale Vorsicht gegenüber neuen Lebensmitteln (Höhepunkt zwischen 2 und 6 Jahren). Wiederholtes, druckfreies Anbieten in purer Form (oft 8–10+ Kontakte; Wardle 2003, Nekitsing 2018) fördert die Akzeptanz weit wirksamer als Druck oder Nachtisch-Handel.",
+    "Entwicklungsnormale Vorsicht gegenüber neuen Lebensmitteln (Höhepunkt zwischen 2 und 6 Jahren). Wiederholtes, druckfreies Anbieten und Probieren in purer Form (oft 8–10 oder mehr Probierversuche; moderate Evidenz laut Gesund ins Leben & Nekitsing 2018) baut Akzeptanz auf, während Druck in der Situation Abwehr fördert.",
   ],
 ];

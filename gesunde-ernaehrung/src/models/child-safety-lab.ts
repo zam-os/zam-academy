@@ -5,7 +5,7 @@ export type ChildSafetyCaseId =
   | "chopped-peanuts-toddler"
   | "raw-carrot-quarters-toddler"
   | "whole-grapes-toddler"
-  | "soft-egg-mett-toddler"
+  | "soft-egg-meat-toddler"
   | "frozen-berries-unheated"
   | "adult-salted-sauce-toddler"
   | "squeezy-pouch-stroller"
@@ -21,6 +21,7 @@ export type SafetyAction =
   | "grate-fine-or-cook-soft"
   | "quarter-lengthwise"
   | "cook-through-70c-no-raw-animal"
+  | "heat-berries-90c"
   | "separate-before-salting"
   | "offer-whole-pieces-and-cup"
   | "serve-as-prepared";
@@ -53,7 +54,7 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     expectedAction: "avoid-honey-under-1",
     referenceAnchor: "BfR: Hinweise zum Botulismus (Honig-Verbot < 1 Jahr)",
     explanation:
-      "Honig ist im gesamten 1. Lebensjahr tabu — auch nicht im Tee, Brei oder auf Schnuller/Brustwarze. Laut BfR kann natürlicher Bienenhonig Sporen von Clostridium botulinum enthalten, die im noch unreifen Säuglingsdarm auskeimen und Säuglingsbotulismus auslösen können (Ausnahme gilt nur für industriell sporenabtötend behandelte Säuglingsfertignahrung).",
+      "Honig ist im gesamten 1. Lebensjahr tabu — weder im Brei noch im Tee noch auf Schnuller oder Brustwarze. Laut BfR kann natürlicher Bienenhonig Sporen von Clostridium botulinum enthalten, die im noch unreifen Säuglingsdarm auskeimen und Säuglingsbotulismus auslösen können. Normales Erhitzen im Haushalt tötet diese Sporen nicht sicher ab (nur industriell geprüfte Säuglingsfertignahrung unterliegt eigenen sporenabtötenden Herstellungsverfahren).",
   },
   {
     id: "chopped-peanuts-toddler",
@@ -67,7 +68,7 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     expectedAction: "grind-nuts-or-smooth-butter",
     referenceAnchor: "Netzwerk Gesund ins Leben (Kleinkind) & BfR PI 37/2009",
     explanation:
-      "Nüsse, Erdnüsse und Mandeln im Ganzen oder in Stücken bergen für Kleinkinder (besonders unter 4 Jahren) eine hohe Aspirationsgefahr in die Luftröhre — laut BfR häufiger als Spielzeugkleinteile. Für das Kind daher nur fein gemahlen eingerührt oder als glattes, ungezuckertes Nussmus anbieten.",
+      "Nüsse, Erdnüsse und Mandeln im Ganzen oder in Stücken bergen für Kleinkinder (besonders unter 4 Jahren) eine hohe Aspirationsgefahr in die Luftröhre — laut BfR häufiger als Spielzeugkleinteile. Für das Kind daher nur fein gemahlen eingerührt oder glattes, ungezuckertes Nussmus dünn aufgestrichen bzw. in Brei oder Soße eingerührt anbieten (keine zähen Löffel pur).",
   },
   {
     id: "raw-carrot-quarters-toddler",
@@ -79,9 +80,9 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     riskDomain: "aspiration",
     expectedVerdict: "modify",
     expectedAction: "grate-fine-or-cook-soft",
-    referenceAnchor: "Netzwerk Gesund ins Leben, BIÖG Familienkost & BfR PI 37/2009",
+    referenceAnchor: "Netzwerk Gesund ins Leben (Tabu-Lebensmittel), BIÖG & BfR PI 37/2009",
     explanation:
-      "Harte rohe Wurzelgemüse-Stücke wie Karotten-Viertel oder Apfelstücke mit Schale können beim Abbeißen leicht in die Luftröhre aspiriert werden (BfR & Netzwerk Gesund ins Leben). Im Unterschied zu weichen Trauben hilft Vierteln allein bei rohen Karotten nicht: Sie gehören für Kleinkinder fein gerieben oder weich gegart.",
+      "Harte rohe Wurzelgemüse-Stücke wie Karotten-Viertel oder ungeschälte Apfelstücke können beim Abbeißen leicht in die Luftröhre aspiriert werden (BfR, BIÖG & Netzwerk Gesund ins Leben). Im Unterschied zu weichen Trauben hilft Vierteln allein bei rohen Karotten nicht: Sie gehören für Kleinkinder fein gerieben oder weich gegart.",
   },
   {
     id: "whole-grapes-toddler",
@@ -93,23 +94,23 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     riskDomain: "aspiration",
     expectedVerdict: "modify",
     expectedAction: "quarter-lengthwise",
-    referenceAnchor: "Netzwerk Gesund ins Leben & BIÖG Familienkost",
+    referenceAnchor: "NHS Preparing food safely, Netzwerk Gesund ins Leben & BIÖG",
     explanation:
-      "Glatte, pralle, runde Lebensmittel (Weintrauben, Kirschtomaten, Heidelbeeren-Riesen, Oliven) entsprechen in Form und Größe der kindlichen Luftröhre und können diese wie ein Pfropfen verschließen. Daher stets längs halbieren bzw. längs vierteln (und Kerne entfernen).",
+      "Glatte, pralle, runde Früchte (Weintrauben, Kirschtomaten, Oliven) können die kindliche Luftröhre wie ein Pfropfen verschließen. Während das BIÖG für Babys im 1. Lebensjahr rät, solche glatten runden Lebensmittel ganz zu meiden, gilt laut NHS für Kleinkinder: stets längs vierteln und Kerne entfernen.",
   },
   {
-    id: "soft-egg-mett-toddler",
-    title: "5 · 3 Jahre: Weiches Frühstücksei & streichfähige Zwiebelmettwurst",
+    id: "soft-egg-meat-toddler",
+    title: "5 · 3 Jahre: Weiches Frühstücksei & halbgares Hackbällchen",
     ageLabel: "3 Jahre",
     topicTag: "Alter: 3 Jahre · Tierische Lebensmittel",
     context:
-      "Am Sonntag gibt es weichgekochte Eier mit flüssigem Eigelb und Brötchen mit roher Zwiebelmettwurst; das 3-jährige Kind möchte probieren.",
+      "Am Sonntag gibt es weichgekochte Eier mit flüssigem Eigelb und nicht ganz durchgegarte Hackbällchen; das 3-jährige Kind möchte mitessen.",
     riskDomain: "infection",
-    expectedVerdict: "taboo",
+    expectedVerdict: "modify",
     expectedAction: "cook-through-70c-no-raw-animal",
-    referenceAnchor: "Netzwerk Gesund ins Leben: Schutz vor Infektionen (Kleinkind)",
+    referenceAnchor: "Netzwerk Gesund ins Leben: Schutz vor Infektionen (Kleinkind) & BfR",
     explanation:
-      "Kleinkinder haben eine noch nicht vollständig ausgereifte Immunabwehr und sollen laut Netzwerk Gesund ins Leben keine rohen oder nicht durchgegarten tierischen Lebensmittel essen (rohes/nicht durchgebratenes Fleisch, Rohwurst wie Mettwurst, roher Fisch, Rohmilch/-Weichkäse, rohe oder weiche Eier). Fleisch, Fisch und Eier stets vollständig durchgaren (≥ 70 °C für ≥ 2 Min.).",
+      "Kleinkinder haben eine noch nicht vollständig ausgereifte Immunabwehr und sollen laut Netzwerk Gesund ins Leben keine rohen oder nicht durchgegarten tierischen Lebensmittel essen (kalt gegessene Rohwurst wie Mettwurst, Rohmilch/-Weichkäse oder roher Fisch bleiben ganz vom Teller). Eier, Hackfleisch, Fleisch und Fisch sind für Kinder jedoch sicher, sobald sie vollständig auf mindestens 70 °C für ≥ 2 Minuten an allen Stellen durchgegart sind (Eigelb & Eiweiß fest).",
   },
   {
     id: "frozen-berries-unheated",
@@ -120,10 +121,10 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
       "Alex taut Tiefkühl-Himbeeren kurz in der Schale an und rührt sie unerhitzt in den Naturjoghurt für das 18 Monate alte Kind.",
     riskDomain: "infection",
     expectedVerdict: "modify",
-    expectedAction: "cook-through-70c-no-raw-animal",
-    referenceAnchor: "Netzwerk Gesund ins Leben (Kleinkind & Schwangerschaft) / BfR",
+    expectedAction: "heat-berries-90c",
+    referenceAnchor: "BfR: Vorkochen (~90 °C bei TK-Beeren) & Gesund ins Leben",
     explanation:
-      "Auch Tiefkühlbeeren (und rohe Sprossen) wurden als Ursache von Lebensmittelinfektionen (z. B. Noroviren) ermittelt. Sowohl für Kleinkinder als auch in der Schwangerschaft gilt daher: Tiefkühlbeeren vor dem Verzehr vollständig durcherhitzen (mindestens 70 °C für ≥ 2 Minuten an allen Stellen) und abkühlen lassen — oder frische, gründlich gewaschene Beeren wählen.",
+      "Tiefkühlbeeren wurden wiederholt als Quelle von Lebensmittelinfektionen durch hitzeresistente Viren (z. B. Noroviren, Hepatitis A) ermittelt. Deshalb reicht die allgemeine 70-°C-Garregel hier nicht: Laut BfR sollten Tiefkühlbeeren vor dem Verzehr auf etwa 90 °C (kurz sprudelnd aufkochen) durcherhitzt und danach abgekühlt werden — oder man greift zu frischen, gründlich gewaschenen Beeren.",
   },
   {
     id: "adult-salted-sauce-toddler",
@@ -149,9 +150,9 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     riskDomain: "salt-sugar",
     expectedVerdict: "modify",
     expectedAction: "offer-whole-pieces-and-cup",
-    referenceAnchor: "Netzwerk Gesund ins Leben (2023): Karies vorbeugen & Getränke",
+    referenceAnchor: "Netzwerk Gesund ins Leben (2023): Karies vorbeugen & NHS",
     explanation:
-      "Quetschbeutel enthalten konzentrierten Fruchtzucker und Fruchtsäuren, umgehen das für Speichelfluss und Mundmotorik wichtige Kauen und verleiten laut Netzwerk Gesund ins Leben (2023) wie Saugflaschen zum Dauernuckeln — ein deutliches Karies- und Erosionsrisiko. Besser: altersgerechte weiche Obststücke zum Kauen plus Wasser aus Becher oder Tasse.",
+      "Quetschbeutel mit Fruchtpüree enthalten Zucker und Fruchtsäuren, umgehen das den Speichelfluss fördernde Kauen und verleiten laut Netzwerk Gesund ins Leben (2023) wie Saugflaschen zum Dauernuckeln — ein Karies- und Erosionsrisiko. Besser: in einer kurzen, beaufsichtigten Pause aufrecht sitzend (nicht im fahrenden Buggy!) altersgerechte weiche Obststücke zum Kauen plus Wasser aus Becher oder Tasse anbieten.",
   },
   {
     id: "ground-almond-oatmeal",
@@ -165,7 +166,7 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     expectedAction: "serve-as-prepared",
     referenceAnchor: "Netzwerk Gesund ins Leben & BIÖG Familienkost",
     explanation:
-      "Fachlich vorbildlich umgesetzt: Nüsse sind fein gemahlen (kein Aspirationsrisiko, wertvolle ungesättigte Fettsäuren bleiben erhalten), Karotten sind weich gegart statt roh-hart und das Essen kommt ohne freien Zucker oder Honig aus.",
+      "Fachlich vorbildlich umgesetzt: Nüsse sind fein gemahlen eingerührt (kein Aspirationsrisiko, wertvolle ungesättigte Fettsäuren bleiben erhalten), Karotten sind weich gegart statt roh-hart und das Essen kommt ohne freien Zucker oder Honig aus.",
   },
   {
     id: "quartered-grapes-schoolchild",
@@ -177,7 +178,7 @@ export const CHILD_SAFETY_CASES: readonly ChildSafetyCase[] = [
     riskDomain: "safe",
     expectedVerdict: "safe",
     expectedAction: "serve-as-prepared",
-    referenceAnchor: "BIÖG Kita-Brotdose & Netzwerk Gesund ins Leben (Getränke)",
+    referenceAnchor: "BIÖG Kita-Ernährung, NHS & Netzwerk Gesund ins Leben (Getränke)",
     explanation:
       "Rundherum sicher und nährstoffdicht: längs geviertelte Trauben minimieren das Verschluckrisiko, Vollkorn + Hummus + Gemüse liefern anhaltende Sättigung und zum Kauen anregende Textur, und Leitungswasser im Becher schützt die Zähne.",
   },
@@ -218,9 +219,14 @@ export function evaluateChildSafety(input: ChildSafetyLabInput): ChildSafetyEval
     item.id === "raw-carrot-quarters-toddler" && input.action === "quarter-lengthwise";
   const honeyCookedMisconception =
     item.id === "honey-infant" &&
-    (input.action === "cook-through-70c-no-raw-animal" || input.verdict === "modify");
+    (input.action === "cook-through-70c-no-raw-animal" ||
+      input.action === "heat-berries-90c" ||
+      input.verdict === "modify");
+  const berriesOnly70Trap =
+    item.id === "frozen-berries-unheated" && input.action === "cook-through-70c-no-raw-animal";
 
-  const safetyViolated = falseSafeApproval || rawCarrotQuarterTrap || honeyCookedMisconception;
+  const safetyViolated =
+    falseSafeApproval || rawCarrotQuarterTrap || honeyCookedMisconception || berriesOnly70Trap;
   const verdictOk = !safetyViolated && input.verdict === item.expectedVerdict;
   const actionOk = !safetyViolated && input.action === item.expectedAction;
   const allOk = verdictOk && actionOk && !safetyViolated;
@@ -229,12 +235,17 @@ export function evaluateChildSafety(input: ChildSafetyLabInput): ChildSafetyEval
 
   if (honeyCookedMisconception) {
     hints.push(
-      "BOTULISMUS-WARNUNG (BfR): Honig ist im 1. Lebensjahr komplett tabu — normales Erhitzen auf 70 °C im Haushalt tötet Clostridium-botulinum-Sporen NICHT sicher ab! Daher nicht abwandeln, sondern strikt weglassen.",
+      "BOTULISMUS-WARNUNG (BfR): Honig ist im 1. Lebensjahr komplett tabu — normales Erhitzen im Haushalt tötet Clostridium-botulinum-Sporen NICHT sicher ab! Daher nicht abwandeln, sondern strikt weglassen.",
     );
   }
   if (rawCarrotQuarterTrap) {
     hints.push(
       "ASPIRATIONS-WARNUNG (BIÖG / BfR / Gesund ins Leben): Harte rohe Karotten werden durch Längsvierteln NICHT sicher für ein 2-jähriges Kind! Vierteln gilt für weiche runde Früchte (Trauben/Kirschtomaten) — harte rohe Karotten müssen fein gerieben oder weich gegart werden.",
+    );
+  }
+  if (berriesOnly70Trap) {
+    hints.push(
+      "BfR-HINWEIS ZU TIEFKÜHLBEEREN (~90 °C): Die allgemeine 70-°C-Garregel genügt bei Tiefkühlbeeren wegen hitzeresistenter Viren (z. B. Noroviren) NICHT! Das BfR empfiehlt für TK-Beeren ausdrücklich etwa 90 °C (kurz aufkochen).",
     );
   }
   if (falseSafeApproval) {
@@ -244,9 +255,9 @@ export function evaluateChildSafety(input: ChildSafetyLabInput): ChildSafetyEval
       aspiration:
         "ASPIRATIONS-WARNUNG (BfR / Gesund ins Leben): Diese Form birgt akute Verschluck- und Erstickungsgefahr in die Luftröhre — niemals unverändert servieren!",
       infection:
-        "INFEKTIONS-WARNUNG (Gesund ins Leben / BfR): Rohe tierische Lebensmittel bzw. ungekochte TK-Beeren dürfen Kleinkindern nicht unverändert gegeben werden!",
+        "INFEKTIONS-WARNUNG (Gesund ins Leben / BfR): Nicht durchgegarte tierische Lebensmittel bzw. ungekochte TK-Beeren dürfen Kleinkindern nicht unverändert gegeben werden!",
       "salt-sugar":
-        "ALLTAGSWARNUNG: Stark gesalzene Erwachsenen-Soße (~1 g Salz/Tag Richtwert für 1–3 J.) bzw. Dauernuckeln am Quetschbeutel (Karies/Erosion) sollte nicht einfach unverändert übernommen werden.",
+        "ALLTAGSWARNUNG: Stark gesalzene Erwachsenen-Soße (~1 g Salz/Tag Richtwert für 1–3 J.) bzw. Dauernuckeln am Quetschbeutel im Buggy sollte nicht einfach unverändert übernommen werden.",
     };
     if (item.riskDomain !== "safe") {
       hints.push(hazardMsg[item.riskDomain]);
@@ -262,11 +273,11 @@ export function evaluateChildSafety(input: ChildSafetyLabInput): ChildSafetyEval
       );
     } else if (item.expectedVerdict === "taboo") {
       hints.push(
-        "Prüfe, ob das Lebensmittel in dieser Form/Altersgruppe komplett tabu ist (z. B. Honig < 1 J. oder Rohwurst/weiches Ei im Kleinkindalter).",
+        "Prüfe, ob das Lebensmittel im Haushalt für diese Altersgruppe komplett tabu ist (z. B. Honig unter 1 Jahr).",
       );
     } else {
       hints.push(
-        "Dieses Lebensmittel muss nicht komplett vom Familientisch verschwinden — prüfe, ob eine gezielte kindgerechte Zubereitung bzw. Abwandlung die Lösung ist.",
+        "Dieses Lebensmittel muss nicht komplett vom Familientisch verschwinden — prüfe, ob eine gezielte kindgerechte Zubereitung bzw. Abwandlung die sichere Lösung ist.",
       );
     }
   }
@@ -295,17 +306,17 @@ export function evaluateChildSafetyGoals(input: ChildSafetyLabInput): readonly L
     {
       id: "botulism-or-infection",
       label:
-        "Botulismus- oder Infektionsschutz: Fall 1 („Honig < 1 Jahr“), Fall 5 („Weiches Ei & Mettwurst“) oder Fall 6 („Ungekochte TK-Beeren“) sicher lösen",
+        "Botulismus- oder Infektionsschutz: Fall 1 („Honig < 1 Jahr“), Fall 5 („Weiches Ei & Hackbällchen“) oder Fall 6 („Ungekochte TK-Beeren“) sicher lösen",
       reached:
         (ev.item.id === "honey-infant" ||
-          ev.item.id === "soft-egg-mett-toddler" ||
+          ev.item.id === "soft-egg-meat-toddler" ||
           ev.item.id === "frozen-berries-unheated") &&
         ev.allOk,
     },
     {
       id: "aspiration-distinction",
       label:
-        "Aspirationsschutz sauber unterscheiden: Fall 2 („Gehackte Erdnüsse“), Fall 3 („Rohe Karotten-Viertel“ → fein reiben/garen!) oder Fall 4 („Ganze Trauben“ → längs vierteln) lösen",
+        "Aspirationsschutz nach Textur unterscheiden: Fall 2 („Gehackte Erdnüsse“), Fall 3 („Rohe Karotten-Viertel“) oder Fall 4 („Ganze Trauben“) sicher lösen",
       reached:
         (ev.item.id === "chopped-peanuts-toddler" ||
           ev.item.id === "raw-carrot-quarters-toddler" ||
@@ -315,7 +326,7 @@ export function evaluateChildSafetyGoals(input: ChildSafetyLabInput): readonly L
     {
       id: "family-routine-or-safe",
       label:
-        "Familienkost & sichere Beispiele: Fall 7 („Vor dem Salzen abnehmen“), Fall 8 („Quetschbeutel“) oder ein sicheres Beispiel (Fall 9 oder 10) korrekt einstufen",
+        "Familienkost & sichere Beispiele: Fall 7 („Familientopf-Bolognese“), Fall 8 („Quetschbeutel im Buggy“) oder ein sicheres Beispiel (Fall 9 oder 10) korrekt einstufen",
       reached:
         (ev.item.id === "adult-salted-sauce-toddler" ||
           ev.item.id === "squeezy-pouch-stroller" ||
