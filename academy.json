@@ -303,22 +303,6 @@
       ]
     },
     {
-      "id": "gesunde-ernaehrung",
-      "title": "Gesunde Ernährung",
-      "subject": "ernaehrung",
-      "audience": "Erwachsene & Familien",
-      "desc": "Gesunde Ernährung zuerst als zuverlässige eigene Energiequelle im Arbeitsalltag nutzen und mit Partner und Kindern alltagstauglich, genussvoll und ohne täglichen Kochstress umsetzen.",
-      "outcome": "Stabilere Energie über den Tag, weniger Notlösungen am Abend und entspannte, ausgewogene Familienmahlzeiten.",
-      "basis": "DGE-Empfehlungen, Bundeszentrum für Ernährung (BZfE), Netzwerk Gesund ins Leben",
-      "topics": [
-        "Energie & Sättigung statt Mittagstief",
-        "Alltagsteller & Baukasten-Prinzip",
-        "Einkaufen & Etiketten durchschauen",
-        "Schnelle Feierabendküche & Vorrat",
-        "Familienküche & Kinderernährung"
-      ]
-    },
-    {
       "id": "gesunder-koerper",
       "title": "Gesunder Körper im Alltag",
       "subject": "koerper-alltag",
@@ -5973,6 +5957,26 @@
         "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität"
       ],
       "desc": "Erwachsenen-Lernpfad im Weltwissen (Vollausbau LB 1 bis LB 6): Ordnung als Fluss (Little’s Law, 5S, WIP-Limits, 12-Minuten-Tagesreset, Zufluss-Kontrolle), Raumklima/Stoßlüften, 4 UBA-Grundmittel, chemische Gefahrensicherheit & gezielte Hygiene, Textil- & Waschmeisterschaft nach DIN EN ISO 3758:2024-04, 12-Fälle-Flecken-Triage & Garderobe, Postfluss, deutsche Aufbewahrungsfristen (§ 14b UStG, BGB, VZ) & digitale Resilienz (BSI, 3-2-1, Passkeys) sowie 4-Phasen-Mental-Load, Küche/FIFO (BZfE) und Langzeit-Rhythmus. 22 Lektionen mit interaktiven SVG-Schaubildern, acht Hauptlaboren, Fallwerkstätten auf zwei Stufen und 88 ZAM-Karten."
+    },
+    {
+      "id": "gesunde-ernaehrung",
+      "app": "gesunde-ernaehrung",
+      "version": "0.0",
+      "title": "Gesunde Ernährung",
+      "fach": "ernaehrung",
+      "grade": null,
+      "school": null,
+      "audience": "Erwachsene & Familien",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Energie, Sättigung & Flüssigkeit",
+        "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz"
+      ],
+      "desc": "Erwachsenen-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3): Sättigungsarchitektur & Energiedichte (≥ 30 g Ballaststoffe/Tag), Wasser, freie Zucker ohne Süßstoff-Ersatz (WHO 2023), dosis- und zeitabhängiges Koffein-Schlafmodell (Gardiner 2023/2025) & Alkohol (DGE 2024), Ultra-Processed Foods differenziert von klugen Alltags-Basics, Alltagsteller nach DGE 2024 (Pflanzenöle, ≤ 300 g Fleisch/Wurst, ≤ 6 g Salz), EU-LMIV & Health Claims (VO (EG) Nr. 1924/2006), Big 7 pro 100 g/ml & freiwilliger Nutri-Score (§ 4a LMIDV), Grundpreis & Abtropfgewicht (§§ 4, 5 PAngV) sowie Abend-Defaults — inklusive verbindlicher Sicherheits-Leitplanken für Schwangerschaft, Kleinkinder, Vitamin B12 und klinische Grenzen (BIÖG, Notruf 112). 8 Lektionen mit interaktiven SVG-Schaubildern, vier Hauptlaboren, Fallwerkstätten auf zwei Stufen und 32 ZAM-Karten."
     }
   ]
 }

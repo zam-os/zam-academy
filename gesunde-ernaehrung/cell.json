@@ -1,0 +1,1185 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:gesunde-ernaehrung",
+  "version": "2026.12.1",
+  "title": "Gesunde Ernährung (ZAM Academy)",
+  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3): 8 Kernlektionen zu Energie, Sättigung & Flüssigkeit (DGE 2024, WHO, Koffein-Schlafmodell, UPF differenziert, Alltagsteller) sowie Einkaufen, Etiketten-Detektiv & Budget-Kompetenz (EU-LMIV, VO (EG) Nr. 1924/2006, § 4a LMIDV, §§ 4, 5 PAngV, Abend-Defaults) mit 32 atomaren Entscheidungs- und Sicherheitskarten.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-21T13:30:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/gesunde-ernaehrung/",
+      "checked": "2026-12-21",
+      "label": "ZAM Academy · Gesunde Ernährung (Stufe 1)"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "checked": "2026-12-21",
+      "label": "DGE (2024) · Gut essen und trinken – die DGE-Empfehlungen"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-ernaehrungskreis/",
+      "checked": "2026-12-21",
+      "label": "DGE (2024) · DGE-Ernährungskreis"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/",
+      "checked": "2026-12-21",
+      "label": "DGE (2025) · FAQ Ballaststoffe"
+    },
+    {
+      "uri": "https://www.dge.de/wissenschaft/referenzwerte/wasser/",
+      "checked": "2026-12-21",
+      "label": "DGE · Referenzwerte Wasser"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/alkohol/",
+      "checked": "2026-12-21",
+      "label": "DGE (August 2024) · FAQ & Positionspapier Alkohol"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/",
+      "checked": "2026-12-21",
+      "label": "DGE · FAQ Speisesalz"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/faqs-vegane-ernaehrung/",
+      "checked": "2026-12-21",
+      "label": "DGE (2024) · FAQ zur veganen Ernährung"
+    },
+    {
+      "uri": "https://www.dge.de/ernaehrungsberatung/",
+      "checked": "2026-12-21",
+      "label": "DGE · Qualifizierte Ernährungsberatung"
+    },
+    {
+      "uri": "https://www.bzfe.de/essen-und-gesundheit/ernaehrungspyramide",
+      "checked": "2026-12-21",
+      "label": "BZfE · Die Ernährungspyramide"
+    },
+    {
+      "uri": "https://www.bzfe.de/kueche-und-alltag/einkaufen/nutri-score",
+      "checked": "2026-12-21",
+      "label": "BZfE · Nutri-Score"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "checked": "2026-12-21",
+      "label": "WHO · Healthy diet Fact Sheet"
+    },
+    {
+      "uri": "https://www.who.int/publications/i/item/9789241549028",
+      "checked": "2026-12-21",
+      "label": "WHO (2015) · Guideline: sugars intake for adults and children"
+    },
+    {
+      "uri": "https://www.who.int/publications/i/item/9789240073616",
+      "checked": "2026-12-21",
+      "label": "WHO (2023) · Use of non-sugar sweeteners"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+      "checked": "2026-12-21",
+      "label": "WHO · Sodium reduction Fact Sheet"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/weitere-gesundheitsaspekte/koffein-in-der-schwangerschaft/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Koffein in der Schwangerschaft"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/weitere-gesundheitsaspekte/alkohol-vor-und-in-der-schwangerschaft/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Alkohol vor und in der Schwangerschaft"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/ernaehrungsweise/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Ernährungsweise Kleinkinder"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/presseinformation/erstickungsgefahr-von-kleinkindern-durch-nuesse/",
+      "checked": "2026-12-21",
+      "label": "BfR · Erstickungsgefahr von Kleinkindern durch Nüsse"
+    },
+    {
+      "uri": "https://essstoerungen.bioeg.de/",
+      "checked": "2026-12-21",
+      "label": "BIÖG · Essstörungen – Information, Beratung & Hilfe"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__43.html",
+      "checked": "2026-12-21",
+      "label": "§ 43 SGB V · Ergänzende Leistungen zur Rehabilitation"
+    },
+    {
+      "uri": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/04_AntragstellerUnternehmen/01_HealthClaims/lm_healthClaims_node.html",
+      "checked": "2026-12-21",
+      "label": "BVL · Gesundheitsbezogene Aussagen – Health Claims"
+    },
+    {
+      "uri": "https://www.lebensmittelklarheit.de/fragen-antworten/ananas-im-eigenen-saft-ohne-zuckerzusatz",
+      "checked": "2026-12-21",
+      "label": "Lebensmittelklarheit · Ohne Zuckerzusatz"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/sites/default/files/2025-03/marktcheck-kinderlebensmittel-2025.pdf",
+      "checked": "2026-12-21",
+      "label": "Verbraucherzentralen (März 2025) · Marktcheck Kinderlebensmittel 2025"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lmidv/__4a.html",
+      "checked": "2026-12-21",
+      "label": "§ 4a LMIDV · Erweiterte Nährwertkennzeichnung (Nutri-Score)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pangv_2022/__4.html",
+      "checked": "2026-12-21",
+      "label": "§ 4 PAngV · Grundpreisangabe"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pangv_2022/__5.html",
+      "checked": "2026-12-21",
+      "label": "§ 5 PAngV · Mengeneinheiten und Abtropfgewicht"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MACCG3DTWZCBNRTMY6WW20EJ",
+      "atom_uri": "urn:zam:atom:01MACCG3DTWZCBNRTMY6WW20EJ",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-energie-saettigung-alltag",
+      "title": "Sättigungsarchitektur, Energiedichte und Ballaststoffe im Alltag",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=energie-saettigung-alltag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-1",
+          "topic_title": "Energie, Sättigung & Flüssigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DTS26JNCTT0WHFCAPZ",
+          "slug": "ge-saettigung-energiedichte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum sättigt ein großer Linsen-Gemüse-Eintopf länger als ein energiedichter Weißmehl-Snack mit gleich vielen Kalorien?",
+          "concept": "Sättigung reagiert stark auf Wasservolumen, Gewicht und Ballaststoffe der Mahlzeit.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=energie-saettigung-alltag",
+          "materiality": "material",
+          "sample_solution": "Menschen essen eher ein stabiles Volumen als eine exakte Kalorienzahl; niedrige Energiedichte füllt den Magen nachhaltiger.",
+          "choice_distractors": [
+            {
+              "text": "Warme Speisen enthalten keine verwertbaren Kohlenhydrate und verzögern den Stoffwechsel vollständig.",
+              "reason": "Verwechselt Volumen- und Ballaststoffsättigung mit einem falschen Stoffwechsel-Mythos."
+            },
+            {
+              "text": "Die Kalorienmenge allein entscheidet ohne Einfluss von Volumen oder Kaukonsistenz über das Sattgefühl.",
+              "reason": "Ignoriert den gut belegten Energiedichte-Effekt aus Humanstudien."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sättigung reagiert stark auf Wasservolumen, Gewicht und Ballaststoffe der Mahlzeit.",
+              "Nur die exakte Kalorienzahl bestimmt die Sättigung unabhängig vom Essensvolumen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTHRXYHGYN3K7Z32P9",
+          "slug": "ge-saettigung-ballaststoffe-dge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen täglichen Richtwert nennt die DGE für Ballaststoffe bei Erwachsenen?",
+          "concept": "Mindestens 30 g Ballaststoffe pro Tag aus Vollkorn, Hülsenfrüchten, Gemüse und Obst.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=energie-saettigung-alltag",
+          "materiality": "material",
+          "sample_solution": "Die DGE empfiehlt Erwachsenen mindestens 30 g Ballaststoffe täglich für stabile Sättigung und langfristigen Gefäß- und Darmschutz.",
+          "choice_distractors": [
+            {
+              "text": "Höchstens ein kleines Stück Obst am Tag, um Ballaststoffe gering zu halten.",
+              "reason": "Kehrt die Schutzempfehlung der DGE ins Gegenteil um."
+            },
+            {
+              "text": "Ballaststoffe sind nur über isolierte Pulver aus der Apotheke wirksam.",
+              "reason": "Übersieht vollwertige Grundlebensmittel wie Hafer, Vollkornbrot, Linsen und Gemüse."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens 30 g Ballaststoffe pro Tag aus Vollkorn, Hülsenfrüchten, Gemüse und Obst.",
+              "Ballaststoffe sollten bei Erwachsenen möglichst ganz aus dem Speiseplan gestrichen werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DT4D9ZYRTWP85DT7BC",
+          "slug": "ge-saettigung-blutzucker-cgm",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein gesunder Kollege will wegen sichtbarer Kurven auf einem Blutzucker-Sensor ganz auf Äpfel und Haferflocken verzichten. Wie ordnest du das ein?",
+          "concept": "Normale Blutzuckeranstiege nach Obst und Vollkorn sind bei Gesunden physiologisch; Vollkorn und Obst senken langfristig Risiken.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=energie-saettigung-alltag",
+          "materiality": "material",
+          "sample_solution": "Bei Gesunden ist ein vorübergehender Anstieg nach Obst oder Hafer normal; sinnvoller als Verzicht ist die Kombination mit Eiweiß und etwas Pflanzenfett.",
+          "choice_distractors": [
+            {
+              "text": "Jeder messbare Anstieg nach Obst beweist eine beginnende Zuckerkrankheit und verlangt strengen Obstverzicht.",
+              "reason": "Pathologisiert normale Stoffwechselreaktionen gesunder Erwachsener."
+            },
+            {
+              "text": "Ohne täglichen Blutzucker-Sensor lässt sich im Alltag keine ausgewogene Mahlzeit zusammenstellen.",
+              "reason": "Ersetzt alltagstaugliche Mahlzeiten-Kombination durch unnötigen Kontrollzwang."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT7N84RE7H6F38GCN8",
+          "slug": "ge-saettigung-grenze-bioeg",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wann endet eigenständige Ernährungsumstellung und welche seriöse Anlaufstelle hilft bei Warnzeichen für eine Essstörung?",
+          "concept": "Bei zwanghaftem Kontrollieren, Essanfällen oder starker Gewichtsfurcht ärztliche Hilfe und das BIÖG-Portal Essstörungen nutzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=energie-saettigung-alltag",
+          "materiality": "material",
+          "sample_solution": "Alltagswissen ersetzt keine Diagnostik oder Therapie; frühe Anlaufstellen sind die Hausarztpraxis und das anonyme BIÖG-Informationsportal Essstörungen.",
+          "choice_distractors": [
+            {
+              "text": "Warnzeichen lassen sich am besten durch strengeres Kalorienzählen und eine strengere Diät-App lösen.",
+              "reason": "Verschärft Kontrollzwang statt frühzeitig fachliche Hilfe hinzuzuziehen."
+            },
+            {
+              "text": "Fachliche Beratung ist erst sinnvoll, wenn ein Notarzt gerufen werden muss.",
+              "reason": "Versäumt die frühzeitige und niedrigschwellige Unterstützung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DTT20AM79484WQNE6W",
+      "atom_uri": "urn:zam:atom:01MACCG3DTT20AM79484WQNE6W",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-trinken-koffein-alkohol",
+      "title": "Wasser, freie Zucker, Süßstoffe, Koffein-Timing und Alkohol",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=trinken-koffein-alkohol",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-1",
+          "topic_title": "Energie, Sättigung & Flüssigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DT6WSG8FZXXD4E3E5B",
+          "slug": "ge-trinken-who-zucker-suessstoffe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie empfiehlt die WHO den Umgang mit freien Zuckern und Süßstoffen im Getränkealltag?",
+          "concept": "Freie Zucker unter 10 % der Energie halten, besser unter 5 %, und nicht pauschal durch Süßstoffe ersetzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=trinken-koffein-alkohol",
+          "materiality": "material",
+          "sample_solution": "Bei 2 000 kcal entsprechen 10 % etwa 50 g und 5 % etwa 25 g freiem Zucker; laut WHO 2023 gelingt die Entwöhnung besser über Wasser und ungesüßten Tee als über Süßstoff-Getränke.",
+          "choice_distractors": [
+            {
+              "text": "Limonaden vollständig durch mehrere Liter Süßstoff-Getränke ersetzen, um dauerhaft Gewicht zu steuern.",
+              "reason": "Widerspricht der WHO-Leitlinie von 2023 zu Non-Sugar Sweeteners."
+            },
+            {
+              "text": "Flüssiger Zucker aus Saft und Cola zählt nicht zu den freien Zuckern, weil er schnell verdaut wird.",
+              "reason": "Übersieht, dass gezuckerte Getränke und Säfte eine Hauptquelle freier Zucker ohne Sättigung sind."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie Zucker unter 10 % der Energie halten, besser unter 5 %, und nicht pauschal durch Süßstoffe ersetzen.",
+              "Freie Zucker in Getränken am besten dauerhaft vollständig durch Süßstoff-Limonaden ersetzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTFSPPW4TKQV78QDVT",
+          "slug": "ge-trinken-dge-alkohol-2024",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist die Kernaussage des aktualisierten DGE-Positionspapiers zu Alkohol vom August 2024?",
+          "concept": "Es gibt keinen gesundheitlich risikofreien Alkoholkonsum; möglichst gar keinen Alkohol trinken.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=trinken-koffein-alkohol",
+          "materiality": "material",
+          "sample_solution": "Die DGE hat frühere Tagesgrenzen aufgehoben; nur 0 g ist risikofrei, und erst unter 27 g Alkohol pro Woche gilt bei gesunden, nicht schwangeren Erwachsenen als risikoarm.",
+          "choice_distractors": [
+            {
+              "text": "Ein tägliches Glas Rotwein schützt gesunde Erwachsene nachweislich vor Herz-Kreislauf-Erkrankungen.",
+              "reason": "Beruft sich auf einen überholten Alltagsmythos statt auf das DGE-Positionspapier 2024."
+            },
+            {
+              "text": "Alkoholkonsum belastet den Körper erst ab mehreren Flaschen pro Abend spürbar.",
+              "reason": "Unterschätzt sowohl Gesundheitsrisiken als auch die Schlafstörung durch Feierabend-Alkohol."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es gibt keinen gesundheitlich risikofreien Alkoholkonsum; möglichst gar keinen Alkohol trinken.",
+              "Bis zu zwei Gläser Bier oder Wein täglich gelten laut DGE 2024 als gesundheitsfördernd."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DT86B8XSCT0JDSNXZ7",
+          "slug": "ge-trinken-koffein-dosis-timing",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie wirken Dosis und Zeitpunkt von Koffein auf den Schlaf, und wie ordnest du den Wert 8,8 Stunden ein?",
+          "concept": "8,8 h ist ein Modellwert für 107 mg; 400 mg stören den Schlaf sogar 12 h vorher.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=trinken-koffein-alkohol",
+          "materiality": "material",
+          "sample_solution": "Während 100 mg in einer neueren Crossover-Studie bis 4 Stunden vor dem Schlaf im Mittel moderat blieben, beeinträchtigten 400 mg selbst 12 Stunden vorher Einschlafen und Schlafarchitektur — Abstand und Dosis zählen gemeinsam.",
+          "choice_distractors": [
+            {
+              "text": "Die Koffeinmenge spielt kaum eine Rolle, solange man vor dem Abendessen aufhört.",
+              "reason": "Ignoriert den starken Dosisunterschied zwischen einer Tasse Kaffee und hochdosierten 400 mg."
+            },
+            {
+              "text": "Koffein baut sich bei jedem Menschen immer nach genau zwei Stunden komplett ab.",
+              "reason": "Unterschätzt die lange Verweildauer und schlaffragmentierende Wirkung deutlich."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DTV3A7GCD4A3G5R0FV",
+          "slug": "ge-trinken-schwangerschaft-grenzen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Schutzgrenzen für Alkohol und Koffein gelten laut Netzwerk Gesund ins Leben bei Kinderwunsch und Schwangerschaft?",
+          "concept": "Strikt kein Alkohol ab Kinderwunsch und höchstens 200 mg Koffein über den Tag verteilt in der Schwangerschaft.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=trinken-koffein-alkohol",
+          "materiality": "material",
+          "sample_solution": "Da es keine sichere Alkoholmenge fürs ungeborene Kind gibt, gilt ab Kinderwunsch strikt 0 g Alkohol; die EFSA-Obergrenze für Koffein in der Schwangerschaft liegt bei 200 mg täglich aus allen Quellen.",
+          "choice_distractors": [
+            {
+              "text": "Kleine Mengen Alkohol sind im ersten Drittel unbedenklich, solange genug Wasser getrunken wird.",
+              "reason": "Gefährlicher Irrtum: Pränatale Alkoholexposition birgt Risiken bereits ab Beginn der Schwangerschaft."
+            },
+            {
+              "text": "Koffein aus Tee, Cola und Schokolade zählt nicht zur täglichen Schwangerschaftsgrenze.",
+              "reason": "Vergisst, dass die 200-mg-Obergrenze für alle koffeinhaltigen Quellen zusammen gilt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DTXWPQ5X8EZX6TM36A",
+      "atom_uri": "urn:zam:atom:01MACCG3DTXWPQ5X8EZX6TM36A",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-upf-verarbeitungsgrad",
+      "title": "Ultra-Processed Foods differenziert von sinnvollen Alltags-Basics trennen",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=upf-verarbeitungsgrad",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DTWZCBNRTMY6WW20EJ",
+          "rationale": "Die Mehraufnahme bei hochverarbeiteten Produkten baut direkt auf Energiedichte und Sättigungsarchitektur auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-1",
+          "topic_title": "Energie, Sättigung & Flüssigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DT7NM09DNZ2HVEA1FZ",
+          "slug": "ge-upf-hall-mechanismus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche beiden Eigenschaften treiben laut Forschung die Mehraufnahme bei vielen hochverarbeiteten Snacks besonders stark an?",
+          "concept": "Hohe Energiedichte und weiche Texturen, die eine hohe Essgeschwindigkeit begünstigen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=upf-verarbeitungsgrad",
+          "materiality": "material",
+          "sample_solution": "In Hall et al. und Forde et al. aßen Teilnehmende weiche, energiedichte UPF deutlich schneller und nahmen im Schnitt rund 508 kcal pro Tag mehr auf.",
+          "choice_distractors": [
+            {
+              "text": "Harte, faserreiche Texturen, die langes Kauen erfordern und dadurch hungrig machen.",
+              "reason": "Kehrt den Zusammenhang zwischen Kaukonsistenz und Sättigung um."
+            },
+            {
+              "text": "Das bloße Einfrieren von frischem Gemüse macht Lebensmittel zu Überessens-Treibern.",
+              "reason": "Verwechselt schockgefrostete Basics mit energiedichten hochverarbeiteten Snacks."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hohe Energiedichte und weiche Texturen, die eine hohe Essgeschwindigkeit begünstigen.",
+              "Vor allem das Tiefkühlen von purem Gemüse ohne weitere Zusätze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTQ1AKWRKC6EDEACYR",
+          "slug": "ge-upf-kluge-basics",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche verarbeiteten Produkte sind trotz industrieller Haltbarmachung wertvolle Helfer im Berufsalltag?",
+          "concept": "Tiefkühl-Naturgemüse, passierte Tomaten, gekochte Hülsenfrüchte im Glas, Naturjoghurt und echtes Vollkornbrot.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=upf-verarbeitungsgrad",
+          "materiality": "material",
+          "sample_solution": "Diese Basics sparen am Feierabend Vorbereitungszeit, behalten hohe Nährstoff- und Ballaststoffdichte und kommen mit kurzer, klarer Zutatenliste aus.",
+          "choice_distractors": [
+            {
+              "text": "Weiche Schokoriegel, gesüßte Flakes und salzige Instant-Nudelsuppen mit langen Zusatzstofflisten.",
+              "reason": "Nennt typische energiedichte UPF-Snacks statt nährstoffdichter Alltags-Basics."
+            },
+            {
+              "text": "Gar keine verarbeiteten Produkte, weil jede Verarbeitung alle Nährstoffe zerstört.",
+              "reason": "Verbreitet eine unrealistische Verarbeitungs-Panik, die im Vollzeitalltag scheitert."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tiefkühl-Naturgemüse, passierte Tomaten, gekochte Hülsenfrüchte im Glas, Naturjoghurt und echtes Vollkornbrot.",
+              "Ausschließlich roh geerntete Zutaten, niemals Tiefkühlgemüse oder Hülsenfrüchte aus dem Glas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTDXEARYX5VQJ2SYPB",
+          "slug": "ge-upf-evidenz-differenziert",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie ordnest du die Studienlage zu Ultra-Processed Foods nüchtern zwischen stationärer RCT und großen Beobachtungsstudien ein?",
+          "concept": "Stationäre RCT zeigt Mehraufnahme bei weichen UPF; Beobachtungsdaten haben meist niedrige GRADE-Evidenz.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=upf-verarbeitungsgrad",
+          "materiality": "material",
+          "sample_solution": "Man braucht weder Verharmlosung noch Panik: Energiedichte Fertigsnacks klar reduzieren, aber nützliche Basics mit kurzer Zutatenliste ohne schlechtes Gewissen nutzen.",
+          "choice_distractors": [
+            {
+              "text": "Beobachtungsstudien beweisen zweifelsfrei, dass jede Konserve und jedes Brot unmittelbar schädlich wirken.",
+              "reason": "Überdehnt Beobachtungsdaten und ignoriert die niedrige GRADE-Einstufung sowie Produktunterschiede."
+            },
+            {
+              "text": "Weil Beobachtungsstudien methodische Grenzen haben, spielt die Produktwahl im Supermarkt gar keine Rolle.",
+              "reason": "Ignoriert die klaren experimentellen Befunde zu Energiedichte und Essgeschwindigkeit."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT99D9BY7PH6NXJS03",
+          "slug": "ge-upf-fertigprodukt-pruefen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie unterscheidest du im Regal rasch ein brauchbares schnelles Fertiggericht von einem problematischen UPF-Produkt?",
+          "concept": "An erkennbaren Grundzutaten, viel Ballaststoffen, moderatem Salz und echter Kaukonsistenz.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=upf-verarbeitungsgrad",
+          "materiality": "material",
+          "sample_solution": "Ein mild gesalzener Linsen-Gemüse-Eintopf mit 4,5 g Ballaststoffen pro 100 ml ist eine ganz andere Kategorie als eine cremige Tütensuppe mit doppeltem Salzgehalt.",
+          "choice_distractors": [
+            {
+              "text": "Am niedrigsten Kalorienwert auf der kleinsten angegebenen Portionsgröße der Vorderseite.",
+              "reason": "Fällt auf Portions-Tricks herein statt Zutatenliste und Nährstoffdichte zu prüfen."
+            },
+            {
+              "text": "Allein daran, ob das Produkt im Glas statt in einer Kunststoff- oder Dosenverpackung steht.",
+              "reason": "Verwechselt das Verpackungsmaterial mit dem tatsächlichen Rezept und Nährwertprofil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DT626NGARVB1BBNX3B",
+      "atom_uri": "urn:zam:atom:01MACCG3DT626NGARVB1BBNX3B",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-alltagsteller-makros",
+      "title": "Alltagsteller nach DGE 2024: Fettqualität, Fleischgrenze, Salz und Leitplanken",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=alltagsteller-makros",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DTWZCBNRTMY6WW20EJ",
+          "rationale": "Der Alltagsteller übersetzt Ballaststoff- und Sättigungsprinzipien in konkrete Lebensmittelgruppen nach DGE 2024."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-1",
+          "topic_title": "Energie, Sättigung & Flüssigkeit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DT4RA9M553BDR4SAX6",
+          "slug": "ge-teller-dge-fleisch-salz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Obergrenzen nennt die DGE 2024 für Fleisch und Wurst pro Woche sowie für Speisesalz pro Tag?",
+          "concept": "Maximal 300 g Fleisch und Wurst pro Woche und bis zu 6 g Speisesalz pro Tag.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=alltagsteller-makros",
+          "materiality": "material",
+          "sample_solution": "Die DGE begrenzt Fleisch/Wurst auf höchstens 300 g/Woche und nennt 6 g Salz/Tag als Orientierungswert; die WHO empfiehlt unter 5 g Salz täglich.",
+          "choice_distractors": [
+            {
+              "text": "Mindestens zweimal täglich Wurst und großzügiges Nachsalzen mit unjodiertem Meersalz.",
+              "reason": "Verfehlt beide DGE-Grenzen deutlich und übersieht die Jodversorgung."
+            },
+            {
+              "text": "Die DGE macht keine Mengenangaben zu Wurst oder Salz, solange genug Obst gegessen wird.",
+              "reason": "Ignoriert zwei der stärksten kardiometabolischen Risikofaktoren im Alltag."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Maximal 300 g Fleisch und Wurst pro Woche und bis zu 6 g Speisesalz pro Tag.",
+              "Bis zu ein Kilogramm Fleisch und Wurst pro Woche sind im DGE-Leitbild 2024 empfohlen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTCCE8JX38JJQ7HGQF",
+          "slug": "ge-teller-fettqualitaet",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Fettstrategie schützt das Herz-Kreislauf-System nach Cochrane-Evidenz und DGE 2024 am besten?",
+          "concept": "Gesättigte Fette gezielt durch pflanzliche Öle wie Raps-, Oliven- oder Walnussöl sowie Nüsse ersetzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=alltagsteller-makros",
+          "materiality": "material",
+          "sample_solution": "Nicht radikaler Fettverzicht, sondern der Austausch gesättigter Fette gegen mehrfach und einfach ungesättigte Pflanzenfette senkt kardiovaskuläre Risiken.",
+          "choice_distractors": [
+            {
+              "text": "Möglichst alle pflanzlichen Öle und Nüsse streichen und fettfrei kochen.",
+              "reason": "Verwechselt Fettqualität mit überholtem pauschalen Fettverzicht."
+            },
+            {
+              "text": "Vorwiegend Kokosfett und Butter als Hauptfette nutzen, weil sie pflanzlich oder traditionell sind.",
+              "reason": "Beide enthalten sehr hohe Anteile gesättigter Fettsäuren."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesättigte Fette gezielt durch pflanzliche Öle wie Raps-, Oliven- oder Walnussöl sowie Nüsse ersetzen.",
+              "Alle Pflanzenöle vollständig streichen und nur noch fettfrei kochen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DT8S60WGHTQHWB0XVE",
+          "slug": "ge-teller-kleinkind-nuesse",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie dürfen Nüsse und Mandeln angeboten werden, wenn Kleinkinder am Familientisch mitessen?",
+          "concept": "Weder ganz noch in Stücken, sondern nur fein gemahlen eingerührt oder als glattes Mus.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=alltagsteller-makros",
+          "materiality": "material",
+          "sample_solution": "Laut Netzwerk Gesund ins Leben und BfR bergen Nüsse im Ganzen oder in Stücken eine akute Aspirationsgefahr für die Luftröhre von Kleinkindern.",
+          "choice_distractors": [
+            {
+              "text": "Grob gehackte Erdnüsse oder Mandelstifte sind für Zweijährige bereits sicher genug.",
+              "reason": "Gefährlicher Irrtum: Auch Nussteile und gehackte Stücke können leicht aspiriert werden."
+            },
+            {
+              "text": "Ganze Nüsse sind sicher, sobald ein Kleinkind sitzt und erste Schneidezähne hat.",
+              "reason": "Unterschätzt das noch eingeschränkte Kauvermögen ohne Backenzähne."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT17NZNRJ86W8W1PEP",
+          "slug": "ge-teller-vegan-b12-pflicht",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche zwingende Ergänzung nennt die DGE-Neubewertung 2024 für gesunde Erwachsene mit rein pflanzlicher Kost?",
+          "concept": "Eine gut geplante vegane Ernährung erfordert zwingend die dauerhafte Einnahme eines Vitamin-B12-Präparats.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=alltagsteller-makros",
+          "materiality": "material",
+          "sample_solution": "Nach der aktualisierten DGE-Position 2024 kann eine gut geplante vegane Kost für gesunde Erwachsene gesundheitsfördernd sein, setzt aber Vitamin B12 als Supplement zwingend voraus.",
+          "choice_distractors": [
+            {
+              "text": "Sauerkraut und ungewaschenes Gemüse decken den Vitamin-B12-Bedarf zuverlässig ab.",
+              "reason": "Verbreiteter Mythos ohne verlässliche bioverfügbare Vitamin-B12-Versorgung."
+            },
+            {
+              "text": "Bei abwechslungsreicher veganer Mischküche ist Vitamin B12 erst nach zehn Jahren relevant.",
+              "reason": "Riskiert schleichende, schwere Mangelerscheinungen bei fehlender Supplementierung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DT2EBR2B72A8HMZ9BN",
+      "atom_uri": "urn:zam:atom:01MACCG3DT2EBR2B72A8HMZ9BN",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-zutatenliste-lmiv",
+      "title": "Zutatenliste, QUID, Health-Claims-Regel und Kinder-Marketing prüfen",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=zutatenliste-lmiv",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-3",
+          "topic_title": "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DTJQ2DA76WXRQR1JM6",
+          "slug": "ge-lmiv-reihenfolge-quid",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verraten Reihenfolge und Prozentangabe QUID in einer EU-LMIV-Zutatenliste auf einen Blick?",
+          "concept": "Zutaten stehen in absteigender Gewichtsreihenfolge und QUID nennt den echten Anteil beworbener Zutaten.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=zutatenliste-lmiv",
+          "materiality": "material",
+          "sample_solution": "Steht Zucker vor der beworbenen Frucht oder Weizenmehl Type 550 vor Malzextrakt, entlarvt die Rückseite das Front-Versprechen sofort.",
+          "choice_distractors": [
+            {
+              "text": "Hersteller ordnen die Zutaten frei nach Werbewirksamkeit von gesund nach ungesund.",
+              "reason": "Verkennt die gesetzliche Pflicht zur absteigenden Gewichtsreihenfolge."
+            },
+            {
+              "text": "Die Prozentangabe hinter einer Zutat zeigt immer den Anteil am täglichen Vitaminbedarf.",
+              "reason": "Verwechselt QUID-Gewichtsanteil mit Nährstoff-Referenzwerten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zutaten stehen in absteigender Gewichtsreihenfolge und QUID nennt den echten Anteil beworbener Zutaten.",
+              "Zutaten dürfen auf Verpackungen alphabetisch oder nach Werbe-Wichtigkeit sortiert werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTEW4E4HSYDXPQJVGQ",
+          "slug": "ge-claim-ohne-zuckerzusatz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet die Angabe „ohne Zuckerzusatz“ nach der Health-Claims-Verordnung (EG) Nr. 1924/2006?",
+          "concept": "Kein Zucker und keine süßenden Zutaten zugesetzt, aber nicht zuckerfrei — natürlicher Fruchtzucker zählt weiter mit.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=zutatenliste-lmiv",
+          "materiality": "material",
+          "sample_solution": "Ein Direktsaft oder Dattelriegel darf „ohne Zuckerzusatz“ tragen, wenn nichts zum Süßen zugesetzt wurde, liefert aber dennoch viel von Natur aus enthaltenen Zucker.",
+          "choice_distractors": [
+            {
+              "text": "Das Produkt enthält praktisch gar keinen Zucker und ersetzt Wasser uneingeschränkt.",
+              "reason": "Verwechselt „ohne Zuckerzusatz“ mit „zuckerfrei“."
+            },
+            {
+              "text": "Hersteller dürfen beliebig viel Honig oder süßendes Fruchtsaftkonzentrat zusetzen und den Claim nutzen.",
+              "reason": "Widerspricht dem Anhang der VO (EG) Nr. 1924/2006."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kein Zucker und keine süßenden Zutaten zugesetzt, aber nicht zuckerfrei — natürlicher Fruchtzucker zählt weiter mit.",
+              "Die Angabe garantiert, dass das Produkt insgesamt weniger als 0,5 g Zucker pro 100 g enthält."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTYPCH2BV7Y2J2CAKN",
+          "slug": "ge-lmiv-kinderlebensmittel",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum verdienen Produkte mit Comic-Figuren und „Extra Milch/Calcium für Kinder“ einen besonders kritischen Blick auf die Rückseite?",
+          "concept": "Kinderlebensmittel sind rechtlich keine geschützte Qualitätskategorie und oft zucker- und fettreiche Süßwaren.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=zutatenliste-lmiv",
+          "materiality": "material",
+          "sample_solution": "Wie der Verbraucherzentralen-Marktcheck März 2025 belegt, stehen bei beworbenen Kinder-Riegeln und Cerealien häufig Zucker und Palmöl ganz vorn.",
+          "choice_distractors": [
+            {
+              "text": "Der Begriff Kinderlebensmittel garantiert gesetzlich strengere Zucker-Obergrenzen als bei normaler Ware.",
+              "reason": "Verwechselt normale Supermarkt-Snacks mit streng regulierter Säuglings- und Kleinkindnahrung."
+            },
+            {
+              "text": "Zugesetztes Calcium oder Vitamine neutralisieren einen hohen Zuckergehalt ernährungsphysiologisch.",
+              "reason": "Fällt auf typisches Nährstoff-Anreicherungs-Marketing herein."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT66HBWASXDGNP7825",
+          "slug": "ge-lmiv-allergene-zoeliakie-112",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche Sicherheitsgrenzen gelten beim Verdacht auf Zöliakie oder auf eine akute schwere allergische Reaktion?",
+          "concept": "Kein eigenmächtiges Streichen von Gluten vor Zöliakie-Diagnostik und bei Verdacht auf Anaphylaxie sofort Notruf 112 wählen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=zutatenliste-lmiv",
+          "materiality": "material",
+          "sample_solution": "Die 14 hervorgehobenen Allergene helfen nach gesicherter Diagnose; eigenmächtiger Glutenverzicht verfälscht Antikörpertests, und Anaphylaxie ist ein akuter Notfall.",
+          "choice_distractors": [
+            {
+              "text": "Vor dem Arzttermin zunächst einige Monate komplett glutenfrei essen, um das Ergebnis eindeutig zu machen.",
+              "reason": "Führt genau zu falsch-negativen Zöliakie-Tests."
+            },
+            {
+              "text": "Bei plötzlich geschwollenen Lippen und Atemnot erst abwarten und am nächsten Tag eine Ernährungsberatung anrufen.",
+              "reason": "Verkennt die Lebensgefahr einer akuten Anaphylaxie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DTYYN0D7ACK45SR5G8",
+      "atom_uri": "urn:zam:atom:01MACCG3DTYYN0D7ACK45SR5G8",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-naehrwerttabelle-nutriscore",
+      "title": "Big 7 pro 100 g/ml und freiwilliger Nutri-Score nach Kategorie",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrwerttabelle-nutriscore",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DT2EBR2B72A8HMZ9BN",
+          "rationale": "Nährwerttabelle und Nutri-Score ergänzen die zuvor gelernte LMIV-Zutatenliste und Health-Claims-Prüfung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-3",
+          "topic_title": "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DTQDN5CB1B63TPHSPT",
+          "slug": "ge-big7-100g-spalte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum solltest du in der Nährwerttabelle immer die Spalte pro 100 g oder 100 ml statt der Hersteller-Portion vergleichen?",
+          "concept": "Unrealistisch kleine Hersteller-Portionen lassen Zucker, Fett und Salz optisch harmlos wirken; 100 g macht Produkte vergleichbar.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrwerttabelle-nutriscore",
+          "materiality": "material",
+          "sample_solution": "Ein Knuspermüsli mit 7,2 g Zucker auf eine 30-g-Portion enthält pro 100 g tatsächlich 24 g Zucker — erst die 100-g-Pflichtspalte entlarvt den Unterschied.",
+          "choice_distractors": [
+            {
+              "text": "Die Hersteller-Portion ist gesetzlich für alle Marken exakt auf dieselbe Grammzahl normiert.",
+              "reason": "Hersteller wählen Portionsgrößen frei, wodurch kleine Portionen hohe Werte kaschieren."
+            },
+            {
+              "text": "In der 100-g-Spalte werden Ballaststoffe und Eiweiß weggelassen, sodass sie einfacher aussieht.",
+              "reason": "Verkennt den tatsächlichen Zweck der normierten Bezugsgröße."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unrealistisch kleine Hersteller-Portionen lassen Zucker, Fett und Salz optisch harmlos wirken; 100 g macht Produkte vergleichbar.",
+              "Hersteller-Portionen sind immer verlässlicher als die 100-g-Spalte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTNF0Z51HV1E6AJS2G",
+          "slug": "ge-nutriscore-kategorie-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie wendest du den freiwilligen Nutri-Score nach § 4a LMIDV im Supermarkt richtig an?",
+          "concept": "Ausschließlich zum schnellen Vergleich ähnlicher Produkte innerhalb derselben Produktkategorie.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrwerttabelle-nutriscore",
+          "materiality": "material",
+          "sample_solution": "Der Nutri-Score hilft zwischen Müsli A und Müsli B oder TK-Gemüse A und B, aber niemals zwischen einem Fertigprodukt und nativem Rapsöl.",
+          "choice_distractors": [
+            {
+              "text": "Quer über alle Regale hinweg, um etwa Tiefkühl-Pommes direkt mit nativem Olivenöl zu vergleichen.",
+              "reason": "Verstößt gegen die wichtigste Anwendungsregel des Nutri-Scores."
+            },
+            {
+              "text": "Als gesetzliche Pflichtangabe, ohne die ein Lebensmittel nicht verkauft werden darf.",
+              "reason": "Verwechselt die freiwillige Kennzeichnung nach § 4a LMIDV mit LMIV-Pflichtangaben."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausschließlich zum schnellen Vergleich ähnlicher Produkte innerhalb derselben Produktkategorie.",
+              "Zum direkten Vergleich beliebiger Warengruppen wie Öl gegen Frühstücksflocken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTGC8K09JVP30HNRKV",
+          "slug": "ge-big7-dunkles-brot-check",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Woran erkennst du im Laden sicher, ob ein dunkles Körnerbrot echtes Vollkornbrot oder gefärbtes Weißmehl ist?",
+          "concept": "An Vollkornmehl oder Vollkornschrot an Platz 1 statt Weizenmehl mit Malzextrakt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrwerttabelle-nutriscore",
+          "materiality": "material",
+          "sample_solution": "Dunkle Farbe stammt oft von Gerstenmalzextrakt; erst Vollkorn an Platz 1 und hohe Ballaststoffe pro 100 g belegen echtes Vollkorn.",
+          "choice_distractors": [
+            {
+              "text": "An einer möglichst dunklen Krume und einzelnen Sonnenblumenkernen auf der Kruste.",
+              "reason": "Fällt auf kosmetische Färbung durch Malzextrakt herein."
+            },
+            {
+              "text": "An klangvollen Sortennamen wie Vital-, Fitness- oder Kraftbrot am Bäckerregal.",
+              "reason": "Fantasienamen ersetzen keine gesetzliche Vollkorn-Definition."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT58PWTVA16TPXM3MH",
+          "slug": "ge-nutriscore-grenzen-alltag",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche wichtigen Informationen fehlen dem Nutri-Score, sodass die Zutatenliste unverzichtbar bleibt?",
+          "concept": "Allergene, konkrete Einzelzutaten wie Süßstoffe oder echte Vollkorn-Anteile sowie Produkte ohne freiwilliges Label.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrwerttabelle-nutriscore",
+          "materiality": "material",
+          "sample_solution": "Der Nutri-Score beschleunigt die Vorauswahl in einer Kategorie, aber nur die Zutatenliste prüft Allergene, Zutatenqualität und Produkte ohne freiwilligen Aufdruck.",
+          "choice_distractors": [
+            {
+              "text": "Der Nutri-Score listet alle 14 Allergene einzeln auf, lässt aber den Energiegehalt aus.",
+              "reason": "Verwechselt Pflicht-Allergenkennzeichnung mit dem aggregierten Nutri-Score-Buchstaben."
+            },
+            {
+              "text": "Ein Produkt ohne Nutri-Score hat automatisch die schlechteste Note E.",
+              "reason": "Übersieht, dass die Teilnahme am Nutri-Score nach § 4a LMIDV freiwillig ist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DTEVJ3TR1JTWRC6NZH",
+      "atom_uri": "urn:zam:atom:01MACCG3DTEVJ3TR1JTWRC6NZH",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-budget-naehrstoffdichte",
+      "title": "Budgetbewusstes Einkaufen mit Grundpreis (§§ 4, 5 PAngV) und Nährstoff-Champions",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=budget-naehrstoffdichte",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DT626NGARVB1BBNX3B",
+          "rationale": "Preis-Nährstoff-Champions setzen die DGE-2024-Lebensmittelgruppen wirtschaftlich im Wocheneinkauf um."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-3",
+          "topic_title": "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DTH9W9A2QMEN8Q83DD",
+          "slug": "ge-budget-grundpreis-abtropf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie machen §§ 4 und 5 PAngV kleine Snackpackungen und Konserven am Regal fair vergleichbar?",
+          "concept": "Durch den verpflichtenden Grundpreis je 1 kg oder 1 l, bei Konserven mit Aufguss bezogen auf das Abtropfgewicht.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=budget-naehrstoffdichte",
+          "materiality": "material",
+          "sample_solution": "§ 4 PAngV schreibt den Grundpreis vor und § 5 PAngV regelt die Einheiten sowie das Abtropfgewicht — so fallen teure Mini-Becher sofort auf.",
+          "choice_distractors": [
+            {
+              "text": "Durch einen gesetzlich einheitlichen Stückpreis für alle Packungsgrößen derselben Warengruppe.",
+              "reason": "Verwechselt Grundpreis pro Mengeneinheit mit staatlicher Preisbindung."
+            },
+            {
+              "text": "Konserven werden immer inklusive Blechdose und Aufgusswasser berechnet.",
+              "reason": "Übersieht die Abtropfgewicht-Regel in § 5 PAngV."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch den verpflichtenden Grundpreis je 1 kg oder 1 l, bei Konserven mit Aufguss bezogen auf das Abtropfgewicht.",
+              "Durch einen freiwilligen Stückpreis ohne Umrechnung auf Kilogramm oder Abtropfgewicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DT5HPAS6ZT1RTFH9CM",
+          "slug": "ge-budget-champions",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Alltagslebensmittel bieten im deutschen Supermarkt besonders hohe Nährstoffdichte pro Euro?",
+          "concept": "Haferflocken, Hülsenfrüchte, TK-Naturgemüse, Saisonware, Naturjoghurt und Kartoffeln.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=budget-naehrstoffdichte",
+          "materiality": "material",
+          "sample_solution": "Diese Basics kosten pro Kilogramm nur einen Bruchteil von Fitness-Riegeln, Protein-Bechern oder vorgeschnittenen Salat-Bowls.",
+          "choice_distractors": [
+            {
+              "text": "Vorgeschnittene Salat-Bowls, kleine Protein-Puddings und importierte Superfood-Riegel.",
+              "reason": "Zählt hochpreisige Convenience- und Marketingprodukte mit schlechter Dichte pro Euro auf."
+            },
+            {
+              "text": "Exotische Nahrungsergänzungspulver, weil sie Obst und Gemüse im Budget gut ersetzen.",
+              "reason": "Ersetzt günstige vollwertige Grundlebensmittel durch teure Supplemente."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Haferflocken, Hülsenfrüchte, TK-Naturgemüse, Saisonware, Naturjoghurt und Kartoffeln.",
+              "Vor allem vorgeschnittene Fitness-Bowls, kleine Protein-Becher und Superfood-Riegel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DT2ZQMHHDMVFWQV9GZ",
+          "slug": "ge-budget-rao-differenzierung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wo liegen laut Preis-Forschung die größten Kostenunterschiede gesunder Ernährung — und wie entlastet das DGE-Muster das Budget?",
+          "concept": "Die größten Aufschläge entstehen bei Fleisch und tierischem Protein, während Getreide, Milchprodukte und Öle preislich fast gleichauf liegen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=budget-naehrstoffdichte",
+          "materiality": "material",
+          "sample_solution": "Wer weniger teure Wurst und Fertigsnacks kauft und stattdessen mehr Hülsenfrüchte, Hafer, Kartoffeln und TK-Naturgemüse einsetzt, spart oft sogar Geld.",
+          "choice_distractors": [
+            {
+              "text": "Gesundes Essen ist in jeder einzelnen Warengruppe mindestens dreimal teurer und mit normalem Budget unmöglich.",
+              "reason": "Ignoriert die Warengruppen-Unterschiede und günstige Nährstoff-Champions."
+            },
+            {
+              "text": "Es gibt nirgendwo reale Preisunterschiede, weshalb knappe Budgets im Einkauf keine Strategie brauchen.",
+              "reason": "Redet reale Kostenaufschläge bei Fleisch und Convenience klein."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT76CH7DB2ZZ12NE6C",
+          "slug": "ge-budget-lockpackung-entlarven",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum täuscht ein 200-g-Protein-Becher für 1,69 € im Vergleich zu einem 1-kg-Eimer Naturjoghurt für 1,99 €?",
+          "concept": "Beim kleinen Stückpreis wirkt der Becher günstiger, kostet aber am Grundpreis gemessen mehr als das Vierfache pro Kilogramm.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=budget-naehrstoffdichte",
+          "materiality": "material",
+          "sample_solution": "8,45 €/kg gegenüber 1,99 €/kg zeigt am Grundpreis nach § 4 PAngV sofort den wahren Aufschlag; mit TK-Beeren bleibt Naturjoghurt weit günstiger und zuckerärmer.",
+          "choice_distractors": [
+            {
+              "text": "Kleinere Becher haben immer einen niedrigeren Kilopreis, weil weniger Verpackung anfällt.",
+              "reason": "Kehrt die tatsächliche Preis- und Verpackungsstruktur um."
+            },
+            {
+              "text": "Der 1-kg-Eimer ist nur deshalb günstiger, weil Naturjoghurt kaum Eiweiß liefert.",
+              "reason": "Naturjoghurt und Magerquark liefern solides Eiweiß ohne Marken-Aufschlag."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACCG3DTQ8QZPG1S6W6XDNQ6",
+      "atom_uri": "urn:zam:atom:01MACCG3DTQ8QZPG1S6W6XDNQ6",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-einkaufs-umgebungsdesign",
+      "title": "Essumgebung, Portionsgrößeneffekt und 18:30-Uhr-Abend-Defaults",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=einkaufs-umgebungsdesign",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DTWZCBNRTMY6WW20EJ",
+          "rationale": "Abend-Defaults setzen Sättigungsarchitektur direkt für erschöpfte Werktage um."
+        },
+        {
+          "atom_id": "01MACCG3DTEVJ3TR1JTWRC6NZH",
+          "rationale": "Das Umgebungsdesign verbindet günstigen Großpackungs-Einkauf mit klugem Portionsschutz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-3",
+          "topic_title": "Einkaufen, Etiketten-Detektiv & Budget-Kompetenz"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACCG3DTZCWSQ726088Y1JM7",
+          "slug": "ge-umgebung-portionsgroesse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt das Cochrane-Review von Hollands et al. (2015) zur Größe von Portionen, Packungen und Geschirr?",
+          "concept": "Größere Portionen, Packungen und Teller erhöhen den tatsächlichen Verzehr konsistent und weitgehend unbewusst.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=einkaufs-umgebungsdesign",
+          "materiality": "material",
+          "sample_solution": "Deshalb hilft es, Snacks nicht aus offenen Großpackungen zu essen, sondern bewusst in eine kleine Schale abzufüllen.",
+          "choice_distractors": [
+            {
+              "text": "Große Teller und Großpackungen führen im Experiment zuverlässig zu kleineren gegessenen Mengen.",
+              "reason": "Kehrt den nachgewiesenen Portionsgrößeneffekt um."
+            },
+            {
+              "text": "Nur die eigene Willenskraft entscheidet; Packungsgröße hat experimentell keinen messbaren Einfluss.",
+              "reason": "Widerspricht dem Cochrane-Befund aus zahlreichen Interventionsstudien."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Größere Portionen, Packungen und Teller erhöhen den tatsächlichen Verzehr konsistent und weitgehend unbewusst.",
+              "Packungs- und Tellergröße haben keinen Einfluss darauf, wie viel Menschen essen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTB2H3NE320G83YJEA",
+          "slug": "ge-umgebung-abend-defaults",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie entschärfst du die 18:30-Uhr-Erschöpfungsfalle wirksamer als durch bloße abendliche Disziplin?",
+          "concept": "Satt mit Standardliste einkaufen und zwei griffbereite 5-bis-10-Minuten-Abend-Defaults sichtbar bereithalten.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=einkaufs-umgebungsdesign",
+          "materiality": "material",
+          "sample_solution": "Stehen Vollkornbrot, Hummus/Quark, Paprika oder TK-Gemüse plus Linsen auf Augenhöhe bereit, schlagen sie Lieferdienst und Tiefkühlpizza zeitlich klar.",
+          "choice_distractors": [
+            {
+              "text": "Nach Feierabend hungrig ohne Liste einkaufen und sich jeden Abend aufwendige neue Rezepte überlegen.",
+              "reason": "Erhöht Entscheidungsreibung und begünstigt Impulskäufe genau im Energietief."
+            },
+            {
+              "text": "Alle schnellen Grundvorräte abschaffen, damit man gezwungen ist, täglich frisch von Grund auf zu kochen.",
+              "reason": "Führt an erschöpften Werktagen direkt zum Reflex-Lieferdienst."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Satt mit Standardliste einkaufen und zwei griffbereite 5-bis-10-Minuten-Abend-Defaults sichtbar bereithalten.",
+              "Abends ausgehungert spontan einkaufen und auf eiserne Disziplin vertrauen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACCG3DTTMAHAY8H0TS3N9ET",
+          "slug": "ge-umgebung-grosspackung-kompromiss",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbindest du den günstigen Grundpreis einer Großpackung Nüsse oder Trockenobst mit Schutz vor unbewusstem Überessen?",
+          "concept": "Großpackung günstig einkaufen, verschlossen außer Sicht lagern und vor dem Essen eine kleine Schale abfüllen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=einkaufs-umgebungsdesign",
+          "materiality": "material",
+          "sample_solution": "So nutzt du den Kilopreis-Vorteil nach § 4 PAngV und entschärfst gleichzeitig den Packungsgrößeneffekt nach Hollands et al. ohne Verbot.",
+          "choice_distractors": [
+            {
+              "text": "Die geöffnete Großpackung direkt neben den Fernseher stellen und versuchen, nach zehn Nüssen aufzuhören.",
+              "reason": "Löst trotz guter Vorsätze genau den Packungsgrößeneffekt aus."
+            },
+            {
+              "text": "Grundsätzlich nur die teuersten Mini-Portionsbeutel kaufen und den Grundpreis ignorieren.",
+              "reason": "Verschenkt unnötig Budget, obwohl einfaches Umfüllen denselben Portionsschutz leistet."
+            }
+          ]
+        },
+        {
+          "id": "01MACCG3DT742VEJSM6S9W03HP",
+          "slug": "ge-umgebung-sichtbarkeit-kueche",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie nutzt du Sichtbarkeit in Küche und Kühlschrank gezielt, ohne Verbote oder Schuldgefühle aufzubauen?",
+          "concept": "Obst, Rohkost und schnelle Basis-Zutaten auf Augenhöhe platzieren, Süßigkeiten und Chips aus dem direkten Sichtfeld räumen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=einkaufs-umgebungsdesign",
+          "materiality": "material",
+          "sample_solution": "Die Umgebung macht die energiegebende Wahl zum leichtesten Griff, während Snacks bei bewusster Lust weiterhin ohne Tabu erreichbar bleiben.",
+          "choice_distractors": [
+            {
+              "text": "Süßigkeiten sichtbar auf den Esstisch stellen, um die eigene Selbstbeherrschung täglich zu trainieren.",
+              "reason": "Erzeugt unnötigen Dauerreiz am erschöpften Feierabend."
+            },
+            {
+              "text": "Gemüse und Obst ganz hinten im untersten Fach verstecken, damit sie länger unangetastet bleiben.",
+              "reason": "Führt zu weniger Gemüseverzehr und mehr Lebensmittelabfällen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

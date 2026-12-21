@@ -1,0 +1,707 @@
+import type { LabKind } from "./model/types";
+import {
+  BUDGET_LIMIT_EURO,
+  BUDGET_SLOTS,
+  type BudgetLabInput,
+  type BudgetSlotId,
+  evaluateBudget,
+  evaluateBudgetGoals,
+  INITIAL_BUDGET_INPUT,
+  type SlotOptionKey,
+  unitPriceEuroPerKg,
+} from "./models/budget-lab";
+import {
+  type CaffeineDoseMg,
+  type DrinksLabInput,
+  evaluateDrinks,
+  evaluateDrinksGoals,
+  INITIAL_DRINKS_INPUT,
+} from "./models/drinks-lab";
+import {
+  type ClaimVerdict,
+  type CompareBasis,
+  displayedNutrient,
+  evaluateLabel,
+  evaluateLabelGoals,
+  INITIAL_LABEL_INPUT,
+  type LabelLabInput,
+  PRODUCT_PAIRS,
+  type ProductPick,
+} from "./models/label-lab";
+import {
+  type DietMode,
+  evaluatePlate,
+  evaluatePlateGoals,
+  type FatChoice,
+  type GrainChoice,
+  INITIAL_PLATE_INPUT,
+  type NutForm,
+  type PlateLabInput,
+  type ProteinChoice,
+} from "./models/plate-lab";
+import { esc, fmt } from "./workshop";
+
+export interface AllLabStates {
+  drinks: DrinksLabInput;
+  plate: PlateLabInput;
+  label: LabelLabInput;
+  budget: BudgetLabInput;
+}
+
+export function initialLabStates(): AllLabStates {
+  return {
+    drinks: { ...INITIAL_DRINKS_INPUT },
+    plate: { ...INITIAL_PLATE_INPUT },
+    label: { ...INITIAL_LABEL_INPUT },
+    budget: {
+      compareByUnitPrice: INITIAL_BUDGET_INPUT.compareByUnitPrice,
+      choices: { ...INITIAL_BUDGET_INPUT.choices },
+    },
+  };
+}
+
+function renderGoals(goals: readonly { id: string; label: string; reached: boolean }[]): string {
+  return `<div class="lab-goals" aria-live="polite">
+    <h3>3 Labor-Ziele zum Ausprobieren</h3>
+    <ul>${goals
+      .map(
+        (g) =>
+          `<li class="${g.reached ? "goal-done" : ""}"><span class="goal-mark" aria-hidden="true">${g.reached ? "✓" : "○"}</span><span>${esc(g.label)}</span></li>`,
+      )
+      .join("")}</ul>
+  </div>`;
+}
+
+function syncRangeSliders(root: ParentNode): void {
+  root.querySelectorAll<HTMLInputElement>('input[type="range"]').forEach((slider) => {
+    slider.style.setProperty("--attr-min", slider.min || "0");
+    slider.style.setProperty("--attr-max", slider.max || "100");
+    slider.style.setProperty("--control-value", slider.value);
+  });
+}
+
+export function renderDrinksSvg(input: DrinksLabInput): string {
+  const ev = evaluateDrinks(input);
+  const barX = 28;
+  const barW = 580;
+
+  const sugarMax = 125;
+  const sugarW = Math.round((Math.min(sugarMax, ev.freeSugarGrams) / sugarMax) * barW);
+  const x25 = barX + Math.round((25 / sugarMax) * barW);
+  const x50 = barX + Math.round((50 / sugarMax) * barW);
+  const sugarCls =
+    ev.whoSugarStatus === "optimal"
+      ? "svg-ok-fill"
+      : ev.whoSugarStatus === "limit"
+        ? "svg-viz-active"
+        : "svg-warn-fill";
+
+  const waterMax = 3.0;
+  const waterW = Math.round((Math.min(waterMax, input.waterLiters) / waterMax) * barW);
+  const xWaterTarget = barX + Math.round((1.5 / waterMax) * barW);
+
+  const hoursMax = 14;
+  const hoursW = Math.round((Math.min(hoursMax, input.caffeineHoursBeforeBed) / hoursMax) * barW);
+  const x88 = barX + Math.round((8.8 / hoursMax) * barW);
+  const x12 = barX + Math.round((12 / hoursMax) * barW);
+  const cafCls =
+    ev.caffeineSleepRisk === "none" || ev.caffeineSleepRisk === "low"
+      ? "svg-ok-fill"
+      : ev.caffeineSleepRisk === "moderate"
+        ? "svg-viz-active"
+        : "svg-warn-fill";
+
+  const pregBadgeCls = ev.pregnancySafe ? "svg-ok-fill" : "svg-warn-fill";
+  const alcCls =
+    ev.alcoholStatus === "zero"
+      ? "svg-ok-fill"
+      : ev.alcoholStatus === "low-risk"
+        ? "svg-viz-active"
+        : "svg-warn-fill";
+
+  return `<svg class="lab-svg" viewBox="0 0 660 250" role="img" aria-label="Live-Grafik für Wasser, freie Zucker gegen WHO-Grenzen, Koffein-Abstand zum Schlaf und Alkoholgrenze">
+    <rect x="0" y="0" width="660" height="250" rx="12" class="svg-canvas"/>
+    <text x="${barX}" y="26" class="svg-small-strong">Wasser &amp; ungesüßter Tee: ${fmt(input.waterLiters, 2)} l (DGE-Richtwert: ≥ 1,5 l)</text>
+    <rect x="${barX}" y="34" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="34" width="${waterW}" height="14" rx="7" class="${ev.waterOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${xWaterTarget}" y1="30" x2="${xWaterTarget}" y2="52" stroke="currentColor" stroke-width="2"/>
+    <text x="${xWaterTarget}" y="65" text-anchor="middle" class="svg-sub-tiny">1,5 l DGE</text>
+
+    <text x="${barX}" y="88" class="svg-small-strong">Freie Zucker aus Getränken: ${ev.freeSugarGrams} g (WHO &lt; 5 %: 25 g · &lt; 10 %: 50 g)</text>
+    <rect x="${barX}" y="96" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="96" width="${sugarW}" height="14" rx="7" class="${sugarCls}"/>
+    <line x1="${x25}" y1="92" x2="${x25}" y2="114" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <text x="${x25}" y="127" text-anchor="middle" class="svg-sub-tiny">25 g</text>
+    <line x1="${x50}" y1="92" x2="${x50}" y2="114" stroke="currentColor" stroke-width="2"/>
+    <text x="${x50}" y="127" text-anchor="middle" class="svg-sub-tiny">50 g WHO</text>
+
+    <text x="${barX}" y="150" class="svg-small-strong">Koffein-Abstand (${input.caffeineDoseMg} mg): ${input.caffeineHoursBeforeBed} h vor Schlaf (8,8-h-Modell · 12-h-400-mg-Zone)</text>
+    <rect x="${barX}" y="158" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="158" width="${input.caffeineDoseMg === 0 ? barW : hoursW}" height="14" rx="7" class="${cafCls}"/>
+    <line x1="${x88}" y1="154" x2="${x88}" y2="176" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <text x="${x88}" y="189" text-anchor="middle" class="svg-sub-tiny">8,8 h</text>
+    <line x1="${x12}" y1="154" x2="${x12}" y2="176" stroke="currentColor" stroke-width="2"/>
+    <text x="${x12}" y="189" text-anchor="middle" class="svg-sub-tiny">12 h (400 mg)</text>
+
+    <rect x="${barX}" y="204" width="186" height="32" rx="8" class="${ev.sweetenerFree ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 93}" y="224" text-anchor="middle" class="svg-tiny">${ev.sweetenerFree ? "✓ 0 Süßstoff-Gläser" : `● ${input.sweetenerServings}× Süßstoff (WHO 2023)`}</text>
+
+    <rect x="${barX + 198}" y="204" width="186" height="32" rx="8" class="${alcCls}" opacity="0.22"/>
+    <text x="${barX + 291}" y="224" text-anchor="middle" class="svg-tiny">${ev.alcoholStatus === "zero" ? "✓ 0 g Alkohol (risikofrei)" : ev.alcoholStatus === "low-risk" ? `● ${input.alcoholGramsWeek} g/Wo. (&lt; 27 g)` : `✕ ${input.alcoholGramsWeek} g/Wo. Alkohol`}</text>
+
+    <rect x="${barX + 396}" y="204" width="184" height="32" rx="8" class="${pregBadgeCls}" opacity="0.22"/>
+    <text x="${barX + 488}" y="224" text-anchor="middle" class="svg-tiny">${!input.pregnantOrTrying ? "Alltagsmodus aktiv" : ev.pregnancySafe ? "✓ SS-Leitplanke ok" : "✕ SS-Grenze verletzt!"}</text>
+  </svg>`;
+}
+
+export function renderPlateSvg(input: PlateLabInput): string {
+  const ev = evaluatePlate(input);
+  const barX = 24;
+  const barW = 312;
+
+  const fiberPct = Math.min(1, ev.estimatedFiberGrams / 45);
+  const fiber30X = barX + Math.round((30 / 45) * barW);
+  const meatPct = Math.min(1, ev.effectiveMeatGrams / 900);
+  const meat300X = barX + Math.round((300 / 900) * barW);
+  const saltPct = Math.min(1, input.dailySaltGrams / 12);
+  const salt6X = barX + Math.round((6 / 12) * barW);
+
+  const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 248" role="img" aria-label="Live-Prüfstand für Ballaststoffe, Fleischgrenze, Salz und Sicherheits-Leitplanken nach DGE 2024">
+    <rect x="0" y="0" width="360" height="248" rx="12" class="svg-card"/>
+    <text x="24" y="28" class="svg-card-title">DGE-2024-Live-Balance</text>
+
+    <text x="24" y="54" class="svg-tiny">Ballaststoffe (Schätzung): ${ev.estimatedFiberGrams} g (Ziel: ≥ 30 g)</text>
+    <rect x="${barX}" y="62" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="62" width="${Math.round(barW * fiberPct)}" height="14" rx="7" class="${ev.fiberOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${fiber30X}" y1="58" x2="${fiber30X}" y2="80" stroke="currentColor" stroke-width="2"/>
+    <text x="${fiber30X}" y="92" text-anchor="middle" class="svg-sub-tiny">30 g</text>
+
+    <text x="24" y="114" class="svg-tiny">Fleisch &amp; Wurst/Woche: ${ev.effectiveMeatGrams} g (DGE: ≤ 300 g)</text>
+    <rect x="${barX}" y="122" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="122" width="${Math.round(barW * meatPct)}" height="14" rx="7" class="${ev.meatOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${meat300X}" y1="118" x2="${meat300X}" y2="140" stroke="currentColor" stroke-width="2"/>
+    <text x="${meat300X}" y="152" text-anchor="middle" class="svg-sub-tiny">300 g</text>
+
+    <text x="24" y="172" class="svg-tiny">Salz pro Tag: ${fmt(input.dailySaltGrams)} g (DGE ≤ 6 g · WHO &lt; 5 g)</text>
+    <rect x="${barX}" y="180" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="180" width="${Math.round(barW * saltPct)}" height="14" rx="7" class="${ev.saltStatus === "high" ? "svg-warn-fill" : "svg-ok-fill"}"/>
+    <line x1="${salt6X}" y1="176" x2="${salt6X}" y2="198" stroke="currentColor" stroke-width="2"/>
+
+    <rect x="24" y="206" width="96" height="30" rx="7" class="${badgeCol(ev.fatQualityOk)}" opacity="0.22"/>
+    <text x="72" y="225" text-anchor="middle" class="svg-tiny">${ev.fatQualityOk ? "✓ Öl/Nüsse" : "✕ Fett"}</text>
+
+    <rect x="132" y="206" width="96" height="30" rx="7" class="${badgeCol(ev.toddlerNutSafe)}" opacity="0.22"/>
+    <text x="180" y="225" text-anchor="middle" class="svg-tiny">${ev.toddlerNutSafe ? "✓ Kleinkind" : "✕ Nuss-Gefahr"}</text>
+
+    <rect x="240" y="206" width="96" height="30" rx="7" class="${ev.b12NoticeActive ? "svg-viz-active" : "svg-ok-fill"}" opacity="0.22"/>
+    <text x="288" y="225" text-anchor="middle" class="svg-tiny">${ev.b12NoticeActive ? "● B12 Pflicht" : "✓ Kostform"}</text>
+  </svg>`;
+}
+
+export function renderLabelSvg(input: LabelLabInput): string {
+  const ev = evaluateLabel(input);
+  const { productA: a, productB: b, unit } = ev.pair;
+  const basisLabel =
+    input.compareBasis === "per100" ? `pro 100 ${unit} (fair normiert)` : "pro Hersteller-Portion (Achtung Trick!)";
+
+  const metrics = [
+    {
+      name: "Zucker",
+      va: displayedNutrient(a.sugarPer100, a.portionGrams, input.compareBasis),
+      vb: displayedNutrient(b.sugarPer100, b.portionGrams, input.compareBasis),
+      max: 45,
+      invert: true,
+    },
+    {
+      name: "Gesättigte Fette",
+      va: displayedNutrient(a.satFatPer100, a.portionGrams, input.compareBasis),
+      vb: displayedNutrient(b.satFatPer100, b.portionGrams, input.compareBasis),
+      max: 16,
+      invert: true,
+    },
+    {
+      name: "Salz",
+      va: displayedNutrient(a.saltPer100, a.portionGrams, input.compareBasis),
+      vb: displayedNutrient(b.saltPer100, b.portionGrams, input.compareBasis),
+      max: 2.0,
+      invert: true,
+    },
+    {
+      name: "Ballaststoffe",
+      va: displayedNutrient(a.fiberPer100, a.portionGrams, input.compareBasis),
+      vb: displayedNutrient(b.fiberPer100, b.portionGrams, input.compareBasis),
+      max: 12,
+      invert: false,
+    },
+  ];
+
+  const barX = 148;
+  const barW = 410;
+  const rows = metrics
+    .map((m, i) => {
+      const y = 52 + i * 44;
+      const wa = Math.max(3, Math.round((Math.min(m.max, m.va) / m.max) * barW));
+      const wb = Math.max(3, Math.round((Math.min(m.max, m.vb) / m.max) * barW));
+      const clsA = m.invert ? (m.va > m.vb ? "svg-warn-fill" : "svg-ok-fill") : m.va >= m.vb ? "svg-ok-fill" : "svg-warn-fill";
+      const clsB = m.invert ? (m.vb > m.va ? "svg-warn-fill" : "svg-ok-fill") : m.vb >= m.va ? "svg-ok-fill" : "svg-warn-fill";
+      return `<g>
+        <text x="20" y="${y + 12}" class="svg-small-strong">${esc(m.name)}</text>
+        <text x="140" y="${y + 8}" text-anchor="end" class="svg-sub-tiny">A</text>
+        <rect x="${barX}" y="${y - 2}" width="${barW}" height="11" rx="5" class="svg-track"/>
+        <rect x="${barX}" y="${y - 2}" width="${wa}" height="11" rx="5" class="${clsA}"/>
+        <text x="${barX + barW + 8}" y="${y + 8}" class="svg-tiny">${fmt(m.va, 2)} g</text>
+
+        <text x="140" y="${y + 24}" text-anchor="end" class="svg-sub-tiny">B</text>
+        <rect x="${barX}" y="${y + 14}" width="${barW}" height="11" rx="5" class="svg-track"/>
+        <rect x="${barX}" y="${y + 14}" width="${wb}" height="11" rx="5" class="${clsB}"/>
+        <text x="${barX + barW + 8}" y="${y + 24}" class="svg-tiny">${fmt(m.vb, 2)} g</text>
+      </g>`;
+    })
+    .join("");
+
+  return `<svg class="lab-svg" viewBox="0 0 660 236" role="img" aria-label="Maßstäblicher Nährwertvergleich zwischen Produkt A und Produkt B (${esc(basisLabel)})">
+    <rect x="0" y="0" width="660" height="236" rx="12" class="svg-canvas"/>
+    <text x="20" y="28" class="svg-card-title">Big-7-Vergleich (${esc(basisLabel)})</text>
+    ${rows}
+  </svg>`;
+}
+
+export function renderBudgetSvg(input: BudgetLabInput): string {
+  const ev = evaluateBudget(input);
+  const barX = 28;
+  const barW = 580;
+
+  const costMax = 85;
+  const costW = Math.round((Math.min(costMax, ev.totalEuro) / costMax) * barW);
+  const x60 = barX + Math.round((BUDGET_LIMIT_EURO / costMax) * barW);
+
+  const densityW = Math.round((ev.nutrientDensityPct / 100) * barW);
+  const x85 = barX + Math.round(0.85 * barW);
+
+  return `<svg class="lab-svg" viewBox="0 0 660 198" role="img" aria-label="Maßstäblicher Vergleich von Wochenkosten gegen 60-Euro-Budget und Nährstoffdichte">
+    <rect x="0" y="0" width="660" height="198" rx="12" class="svg-canvas"/>
+    <text x="${barX}" y="28" class="svg-small-strong">Wochenkosten (Alex &amp; Sam): ${fmt(ev.totalEuro, 2)} € (Ziel: ≤ 60,00 € · Ersparnis: ${fmt(ev.savingsEuro, 2)} €)</text>
+    <rect x="${barX}" y="38" width="${barW}" height="16" rx="8" class="svg-track"/>
+    <rect x="${barX}" y="38" width="${costW}" height="16" rx="8" class="${ev.budgetOk ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${x60}" y1="33" x2="${x60}" y2="59" stroke="currentColor" stroke-width="2"/>
+    <text x="${x60}" y="73" text-anchor="middle" class="svg-sub-tiny">60 € Budget</text>
+
+    <text x="${barX}" y="98" class="svg-small-strong">Nährstoffdichte im Wochenkorb: ${ev.nutrientDensityPct} % (Ziel: ≥ 85 %)</text>
+    <rect x="${barX}" y="108" width="${barW}" height="16" rx="8" class="svg-track"/>
+    <rect x="${barX}" y="108" width="${densityW}" height="16" rx="8" class="${ev.nutrientDensityPct >= 85 ? "svg-ok-fill" : "svg-viz-active"}"/>
+    <line x1="${x85}" y1="103" x2="${x85}" y2="129" stroke="currentColor" stroke-width="2"/>
+    <text x="${x85}" y="143" text-anchor="middle" class="svg-sub-tiny">85 % Ziel</text>
+
+    <rect x="${barX}" y="156" width="186" height="28" rx="7" class="${input.compareByUnitPrice ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 93}" y="174" text-anchor="middle" class="svg-tiny">${input.compareByUnitPrice ? "✓ Grundpreis aktiv" : "○ Grundpreis aus"}</text>
+
+    <rect x="${barX + 198}" y="156" width="186" height="28" rx="7" class="svg-viz-active" opacity="0.2"/>
+    <text x="${barX + 291}" y="174" text-anchor="middle" class="svg-tiny">Ø ${fmt(ev.avgUnitPricePerKg, 2)} €/kg · ${fmt(ev.totalWeightKg, 2)} kg</text>
+
+    <rect x="${barX + 396}" y="156" width="184" height="28" rx="7" class="${ev.budgetOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 488}" y="174" text-anchor="middle" class="svg-tiny">${ev.championsPicked} / ${BUDGET_SLOTS.length} Champions</text>
+  </svg>`;
+}
+
+export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()): string {
+  if (kind === "drinks") {
+    const d = states.drinks;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 1A · GETRÄNKE, KOFFEIN &amp; SCHLAFSCHUTZ</span></div>
+      <h2 id="lab-heading">Getränke-, Zucker-, Koffein- &amp; Schlaf-Simulator (Alex &amp; Sam)</h2>
+      <p>Teste, wie <strong>Wasser</strong>, <strong>Zuckergetränke</strong>, <strong>Süßstoffe (WHO 2023)</strong>, <strong>Koffein-Dosis und Abstand zum Schlaf (Gardiner 2023/2025)</strong> sowie <strong>Alkohol (DGE 2024)</strong> zusammenwirken — inklusive der <strong>Schwangerschafts-Leitplanke</strong> (0 g Alkohol, ≤ 200 mg Koffein).</p>
+      <div class="lab-controls">
+        <label for="dr-water">Wasser / ungesüßter Tee: <strong id="dr-water-val">${fmt(d.waterLiters, 2)} l/Tag</strong>
+          <input id="dr-water" type="range" min="0.5" max="3" step="0.25" value="${d.waterLiters}" aria-valuetext="${fmt(d.waterLiters, 2)} Liter pro Tag" />
+        </label>
+        <label for="dr-sugar">Zuckergetränke (Gläser à 250 ml / 25 g Zucker): <strong id="dr-sugar-val">${d.sugaryDrinkServings} Gläser (${d.sugaryDrinkServings * 25} g)</strong>
+          <input id="dr-sugar" type="range" min="0" max="5" step="1" value="${d.sugaryDrinkServings}" aria-valuetext="${d.sugaryDrinkServings} Gläser Zuckergetränke" />
+        </label>
+        <label for="dr-sweet">Süßstoff-Getränke (Zero/Light-Gläser): <strong id="dr-sweet-val">${d.sweetenerServings} Gläser</strong>
+          <input id="dr-sweet" type="range" min="0" max="4" step="1" value="${d.sweetenerServings}" aria-valuetext="${d.sweetenerServings} Gläser Süßstoff-Getränke" />
+        </label>
+        <label for="dr-caf-dose">Koffein-Tagesdosis
+          <select id="dr-caf-dose">
+            <option value="0" ${d.caffeineDoseMg === 0 ? "selected" : ""}>0 mg (koffeinfrei)</option>
+            <option value="100" ${d.caffeineDoseMg === 100 ? "selected" : ""}>100 mg (~1 Tasse Filterkaffee)</option>
+            <option value="200" ${d.caffeineDoseMg === 200 ? "selected" : ""}>200 mg (~2 Tassen · EFSA-Schwangerschaftsgrenze)</option>
+            <option value="400" ${d.caffeineDoseMg === 400 ? "selected" : ""}>400 mg (starker Kaffee-/Energy-Mix)</option>
+          </select>
+        </label>
+        <label for="dr-caf-hours">Abstand letztes Koffein bis Bettzeit: <strong id="dr-caf-hours-val">${d.caffeineHoursBeforeBed} h</strong>
+          <input id="dr-caf-hours" type="range" min="2" max="14" step="1" value="${d.caffeineHoursBeforeBed}" aria-valuetext="${d.caffeineHoursBeforeBed} Stunden Abstand vor dem Schlafen" />
+        </label>
+        <label for="dr-alc">Alkohol pro Woche (reiner Alkohol): <strong id="dr-alc-val">${d.alcoholGramsWeek} g/Woche</strong>
+          <input id="dr-alc" type="range" min="0" max="80" step="10" value="${d.alcoholGramsWeek}" aria-valuetext="${d.alcoholGramsWeek} Gramm reiner Alkohol pro Woche" />
+        </label>
+        <label class="lab-toggle"><input id="dr-preg" type="checkbox" ${d.pregnantOrTrying ? "checked" : ""} /> <span>Kinderwunsch / Schwangerschaft aktivieren (Stufe-1-Leitplanke: strikt 0 g Alkohol &amp; ≤ 200 mg Koffein/Tag)</span></label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "plate") {
+    const p = states.plate;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 1B · ALLTAGSTELLER NACH DGE 2024</span></div>
+      <h2 id="lab-heading">Alltagsteller- &amp; Nährstoffbalance-Baukasten (Alex &amp; Sam)</h2>
+      <p>Stelle einen realistischen Alltagstag ohne Kalorienzählen zusammen und beobachte <strong>Ballaststoffe (≥ 30 g)</strong>, <strong>Fettqualität</strong>, <strong>Fleischgrenze (≤ 300 g/Woche)</strong>, <strong>Salz (≤ 6 g/Tag)</strong> sowie die <strong>Stufe-1-Leitplanken</strong> (Kleinkind-Nussschutz &amp; B12 bei veganer Kost).</p>
+      <div class="lab-controls">
+        <label for="pl-veg">Gemüse &amp; Obst pro Tag: <strong id="pl-veg-val">${p.vegPortions} Portionen</strong>
+          <input id="pl-veg" type="range" min="0" max="6" step="1" value="${p.vegPortions}" aria-valuetext="${p.vegPortions} Portionen Gemüse und Obst" />
+        </label>
+        <label for="pl-grain">Getreide-Basis
+          <select id="pl-grain">
+            <option value="white" ${p.grainChoice === "white" ? "selected" : ""}>Überwiegend Weißmehl (Brötchen, helle Pasta)</option>
+            <option value="mixed" ${p.grainChoice === "mixed" ? "selected" : ""}>Gemischt (teils Vollkorn, teils hell)</option>
+            <option value="wholegrain" ${p.grainChoice === "wholegrain" ? "selected" : ""}>Konsequent Vollkorn (Hafer, Vollkornbrot/-pasta)</option>
+          </select>
+        </label>
+        <label for="pl-prot">Haupt-Eiweißquelle des Tages
+          <select id="pl-prot">
+            <option value="sausage" ${p.proteinChoice === "sausage" ? "selected" : ""}>Wurst / Salami / Fleischkäse</option>
+            <option value="poultry" ${p.proteinChoice === "poultry" ? "selected" : ""}>Mageres Geflügel / Ei / Quark</option>
+            <option value="legumes" ${p.proteinChoice === "legumes" ? "selected" : ""}>Hülsenfrüchte (Linsen, Bohnen, Kichererbsen)</option>
+            <option value="fish" ${p.proteinChoice === "fish" ? "selected" : ""}>Fisch (1–2× pro Woche laut DGE)</option>
+          </select>
+        </label>
+        <label for="pl-fat">Haupt-Fettquelle
+          <select id="pl-fat">
+            <option value="butter" ${p.fatChoice === "butter" ? "selected" : ""}>Butter / Kokosfett / Sahne</option>
+            <option value="rapeseed-olive" ${p.fatChoice === "rapeseed-olive" ? "selected" : ""}>Raps-, Oliven-, Walnuss- oder Leinöl</option>
+            <option value="nuts-seeds" ${p.fatChoice === "nuts-seeds" ? "selected" : ""}>Nüsse &amp; Samen + Pflanzenöl</option>
+          </select>
+        </label>
+        <label for="pl-meat">Fleisch &amp; Wurst pro Woche: <strong id="pl-meat-val">${p.weeklyMeatGrams} g/Woche</strong>
+          <input id="pl-meat" type="range" min="0" max="900" step="50" value="${p.weeklyMeatGrams}" aria-valuetext="${p.weeklyMeatGrams} Gramm Fleisch und Wurst pro Woche" />
+        </label>
+        <label for="pl-salt">Tages-Salz (inkl. Brot, Wurst, Fertigware): <strong id="pl-salt-val">${fmt(p.dailySaltGrams)} g/Tag</strong>
+          <input id="pl-salt" type="range" min="3" max="12" step="0.5" value="${p.dailySaltGrams}" aria-valuetext="${fmt(p.dailySaltGrams)} Gramm Salz pro Tag" />
+        </label>
+        <label for="pl-diet">Kostform
+          <select id="pl-diet">
+            <option value="mixed" ${p.dietMode === "mixed" ? "selected" : ""}>Pflanzenbetonte Mischkost</option>
+            <option value="vegetarian" ${p.dietMode === "vegetarian" ? "selected" : ""}>Vegetarisch</option>
+            <option value="vegan" ${p.dietMode === "vegan" ? "selected" : ""}>Vegan (DGE 2024: B12-Pflicht)</option>
+          </select>
+        </label>
+        <label for="pl-nutform">Nuss-Zubereitung (relevant bei Kleinkind am Tisch)
+          <select id="pl-nutform">
+            <option value="whole-or-chopped" ${p.nutForm === "whole-or-chopped" ? "selected" : ""}>Im Ganzen oder gehackt in Stücken</option>
+            <option value="ground-or-butter" ${p.nutForm === "ground-or-butter" ? "selected" : ""}>Fein gemahlen eingerührt oder als glattes Mus</option>
+          </select>
+        </label>
+        <label class="lab-toggle"><input id="pl-toddler" type="checkbox" ${p.toddlerAtTable ? "checked" : ""} /> <span>Kleinkind (1–3 Jahre) isst am Tisch mit (Stufe-1-Leitplanke: keine Nüsse im Ganzen oder in Stücken!)</span></label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "label") {
+    const l = states.label;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 3A · SUPERMARKT-ETIKETTEN- &amp; NUTRI-SCORE-DETEKTIV</span></div>
+      <h2 id="lab-heading">8 Produktpaare im Big-7- &amp; Health-Claims-Check (Alex &amp; Sam)</h2>
+      <p>Wähle eines von <strong>8 realistischen Produktpaaren</strong> aus derselben Kategorie, wechsle vom Portions-Trick auf den <strong>100-g/ml-Vergleich</strong>, wähle das nährstoffdichtere Produkt und ordne das Werbeversprechen rechtlich sauber ein.</p>
+      <div class="lab-controls">
+        <label for="lb-pair" class="lab-span-full">Produktpaar (8 Supermarkt-Fälle aus derselben Kategorie)
+          <select id="lb-pair">${PRODUCT_PAIRS.map((p) => `<option value="${p.id}" ${p.id === l.pairId ? "selected" : ""}>${esc(p.category)}: ${esc(p.title)}</option>`).join("")}</select>
+        </label>
+        <label for="lb-basis">1. Vergleichsbasis (Big 7)
+          <select id="lb-basis">
+            <option value="portion" ${l.compareBasis === "portion" ? "selected" : ""}>Pro Hersteller-Portion (Vorsicht Portions-Trick!)</option>
+            <option value="per100" ${l.compareBasis === "per100" ? "selected" : ""}>Pro 100 g / 100 ml (normierte Pflichtspalte)</option>
+          </select>
+        </label>
+        <label for="lb-pick">2. Welche Wahl ist alltagstauglicher?
+          <select id="lb-pick">
+            <option value="none" ${l.selectedProduct === "none" ? "selected" : ""}>Bitte Produkt A oder B wählen</option>
+            <option value="a" ${l.selectedProduct === "a" ? "selected" : ""}>Produkt A</option>
+            <option value="b" ${l.selectedProduct === "b" ? "selected" : ""}>Produkt B</option>
+          </select>
+        </label>
+        <label for="lb-verdict" class="lab-span-full">3. Einordnung des Front-Versprechens (LMIV &amp; VO (EG) Nr. 1924/2006)
+          <select id="lb-verdict">
+            <option value="unchecked" ${l.claimVerdict === "unchecked" ? "selected" : ""}>Einordnung wählen</option>
+            <option value="sugar-free" ${l.claimVerdict === "sugar-free" ? "selected" : ""}>Das Versprechen garantiert praktisch zuckerfreie Ware (≤ 0,5 g/100 g)</option>
+            <option value="natural-sugar" ${l.claimVerdict === "natural-sugar" ? "selected" : ""}>„Ohne Zuckerzusatz“ ≠ zuckerfrei: von Natur aus enthaltener Fruchtzucker zählt weiter voll mit</option>
+            <option value="marketing-trap" ${l.claimVerdict === "marketing-trap" ? "selected" : ""}>Marketing-/Portions-Trick: Zutatenliste (QUID) und 100-g-Werte entlarven das Front-Versprechen</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  const b = states.budget;
+  return `<section class="panel lab" aria-labelledby="lab-heading">
+    <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 3B · GRUNDPREIS- (§§ 4, 5 PAngV) &amp; BUDGET-WARENKORB</span></div>
+    <h2 id="lab-heading">60-€-Wochenkorb-Prüfstand (Alex &amp; Sam)</h2>
+    <p>Startpunkt ist ein typischer Marken- und Bequemlichkeits-Einkauf (<strong>78,40 €</strong>). Schalte die <strong>Grundpreis-Brille (§§ 4, 5 PAngV: €/kg inkl. Abtropfgewicht)</strong> ein und tausche teure Lockpackungen gegen echte Preis-Nährstoff-Champions.</p>
+    <div class="lab-controls">
+      <label class="lab-toggle"><input id="bg-unit" type="checkbox" ${b.compareByUnitPrice ? "checked" : ""} /> <span>Grundpreis-Brille (§§ 4, 5 PAngV: €/kg inkl. Abtropfgewicht bei Konserven) am Regal einblenden</span></label>
+    </div>
+    <div class="budget-grid">${BUDGET_SLOTS.map((slot) => {
+      const cur = b.choices[slot.id];
+      const opt = cur === "champion" ? slot.champion : slot.brand;
+      const upBrand = unitPriceEuroPerKg(slot.brand);
+      const upChamp = unitPriceEuroPerKg(slot.champion);
+      return `<div class="budget-slot">
+        <div class="budget-slot-head">
+          <strong>${esc(slot.title)}</strong>
+          <small>${fmt(opt.priceEuro, 2)} €</small>
+        </div>
+        <select data-budget-slot="${slot.id}" aria-label="${esc(slot.title)}">
+          <option value="brand" ${cur === "brand" ? "selected" : ""}>${esc(slot.brand.label)} (${fmt(slot.brand.priceEuro, 2)} €)</option>
+          <option value="champion" ${cur === "champion" ? "selected" : ""}>${esc(slot.champion.label)} (${fmt(slot.champion.priceEuro, 2)} €)</option>
+        </select>
+        <p class="budget-unit-note" data-unit-note="${slot.id}">${
+          b.compareByUnitPrice
+            ? `Grundpreis: ${fmt(upBrand, 2)} €/kg vs. ${fmt(upChamp, 2)} €/kg${opt.drainedWeightNote ? ` · ${opt.drainedWeightNote}` : ""}`
+            : `${opt.packDesc} (Grundpreis-Brille einschalten zum Vergleichen)`
+        }</p>
+      </div>`;
+    }).join("")}</div>
+    <div id="lab-output" aria-live="polite"></div>
+  </section>`;
+}
+
+export function renderLabOutput(kind: LabKind, states: AllLabStates): string {
+  if (kind === "drinks") {
+    const d = states.drinks;
+    const ev = evaluateDrinks(d);
+    const riskText =
+      ev.caffeineSleepRisk === "none"
+        ? "Kein Risiko"
+        : ev.caffeineSleepRisk === "low"
+          ? "Niedrig"
+          : ev.caffeineSleepRisk === "moderate"
+            ? "Mittel (prüfen)"
+            : "Hoch";
+    return `${renderDrinksSvg(d)}
+      <div class="lab-metrics">
+        <div><span>Wasser</span><strong>${fmt(d.waterLiters, 2)} l</strong><small>DGE ≥ 1,5 l</small></div>
+        <div><span>Freie Zucker</span><strong>${ev.freeSugarGrams} g</strong><small>WHO ≤ 25 / 50 g</small></div>
+        <div><span>Koffein-Schlaf</span><strong>${riskText}</strong><small>${d.caffeineDoseMg} mg · ${d.caffeineHoursBeforeBed} h</small></div>
+        <div><span>Alkohol/Woche</span><strong>${d.alcoholGramsWeek} g</strong><small>${d.pregnantOrTrying ? "SS: strikt 0 g" : "DGE: 0 g risikofrei"}</small></div>
+      </div>
+      <p class="lab-decisive"><strong>Koffein-Einordnung:</strong> ${esc(ev.caffeineNote)}</p>
+      <p class="feedback ${ev.pregnancySafe && ev.waterOk && ev.whoSugarStatus === "optimal" && ev.sweetenerFree ? "ok" : "warn"}">${esc(ev.summary)}</p>
+      ${renderGoals(evaluateDrinksGoals(d))}`;
+  }
+
+  if (kind === "plate") {
+    const p = states.plate;
+    const ev = evaluatePlate(p);
+    return `<div class="laundry-board">
+        <div>
+          <div class="lab-metrics" style="grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 0;">
+            <div><span>Gemüse &amp; Obst</span><strong>${p.vegPortions} Port.</strong><small>DGE ≥ 5 / Tag</small></div>
+            <div><span>Ballaststoffe</span><strong>~${ev.estimatedFiberGrams} g</strong><small>DGE ≥ 30 g / Tag</small></div>
+            <div><span>Fleisch/Wurst</span><strong>${ev.effectiveMeatGrams} g/Wo.</strong><small>DGE ≤ 300 g</small></div>
+            <div><span>Salz / Tag</span><strong>${fmt(p.dailySaltGrams)} g</strong><small>DGE ≤ 6 g · WHO &lt; 5 g</small></div>
+          </div>
+          <p class="feedback ${ev.toddlerNutSafe && ev.fiberOk && ev.fatQualityOk && ev.meatOk && ev.saltStatus !== "high" ? "ok" : "warn"}">${esc(ev.summary)}</p>
+        </div>
+        ${renderPlateSvg(p)}
+      </div>
+      ${renderGoals(evaluatePlateGoals(p))}`;
+  }
+
+  if (kind === "label") {
+    const l = states.label;
+    const ev = evaluateLabel(l);
+    const { productA: a, productB: b, unit } = ev.pair;
+    return `<div class="pair-cards">
+        <div class="pair-card ${l.selectedProduct === "a" ? "is-picked" : ""}">
+          <div class="pair-card-head">
+            <div><strong>Produkt A: ${esc(a.name)}</strong><div class="pair-meta">${esc(a.claim)} · Portion: ${esc(a.portionLabel)}</div></div>
+            <span class="nutri-pill nutri-${a.nutriScore}" title="Freiwilliger Nutri-Score (§ 4a LMIDV)">${a.nutriScore}</span>
+          </div>
+          <p class="pair-ingredients"><strong>Zutaten:</strong> ${esc(a.ingredients)}</p>
+        </div>
+        <div class="pair-card ${l.selectedProduct === "b" ? "is-picked" : ""}">
+          <div class="pair-card-head">
+            <div><strong>Produkt B: ${esc(b.name)}</strong><div class="pair-meta">${esc(b.claim)} · Portion: ${esc(b.portionLabel)}</div></div>
+            <span class="nutri-pill nutri-${b.nutriScore}" title="Freiwilliger Nutri-Score (§ 4a LMIDV)">${b.nutriScore}</span>
+          </div>
+          <p class="pair-ingredients"><strong>Zutaten:</strong> ${esc(b.ingredients)}</p>
+        </div>
+      </div>
+      ${renderLabelSvg(l)}
+      <p class="small">Hinweis: Freiwilliger Nutri-Score (§ 4a LMIDV) gilt hier fair innerhalb derselben Kategorie „${esc(ev.pair.category)}“; normierte Pflichtspalte der LMIV ist „pro 100 ${unit}“.</p>
+      <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.feedback)}</p>
+      ${renderGoals(evaluateLabelGoals(l))}`;
+  }
+
+  const b = states.budget;
+  const ev = evaluateBudget(b);
+  return `${renderBudgetSvg(b)}
+    <div class="lab-metrics">
+      <div><span>Wochenkorb</span><strong>${fmt(ev.totalEuro, 2)} €</strong><small>Ziel ≤ 60,00 €</small></div>
+      <div><span>Ersparnis</span><strong>${fmt(ev.savingsEuro, 2)} €</strong><small>gegen 78,40 € Start</small></div>
+      <div><span>Ø Grundpreis</span><strong>${fmt(ev.avgUnitPricePerKg, 2)} €/kg</strong><small>${fmt(ev.totalWeightKg, 2)} kg Ware</small></div>
+      <div><span>Nährstoffdichte</span><strong>${ev.nutrientDensityPct} %</strong><small>Ziel ≥ 85 %</small></div>
+    </div>
+    <p class="feedback ${ev.budgetOk && ev.nutrientDensityPct >= 85 && b.compareByUnitPrice ? "ok" : "warn"}">${esc(ev.summary)}</p>
+    ${renderGoals(evaluateBudgetGoals(b))}`;
+}
+
+export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates): void {
+  const output = root.querySelector<HTMLElement>("#lab-output");
+  if (!output) return;
+
+  const paint = () => {
+    syncRangeSliders(root);
+    output.innerHTML = renderLabOutput(kind, states);
+  };
+
+  if (kind === "drinks") {
+    const water = root.querySelector<HTMLInputElement>("#dr-water");
+    const sugar = root.querySelector<HTMLInputElement>("#dr-sugar");
+    const sweet = root.querySelector<HTMLInputElement>("#dr-sweet");
+    const cafDose = root.querySelector<HTMLSelectElement>("#dr-caf-dose");
+    const cafHours = root.querySelector<HTMLInputElement>("#dr-caf-hours");
+    const alc = root.querySelector<HTMLInputElement>("#dr-alc");
+    const preg = root.querySelector<HTMLInputElement>("#dr-preg");
+
+    const update = () => {
+      const next: DrinksLabInput = {
+        waterLiters: Number(water?.value ?? 1),
+        sugaryDrinkServings: Number(sugar?.value ?? 2),
+        sweetenerServings: Number(sweet?.value ?? 0),
+        caffeineDoseMg: Number(cafDose?.value ?? 200) as CaffeineDoseMg,
+        caffeineHoursBeforeBed: Number(cafHours?.value ?? 5),
+        alcoholGramsWeek: Number(alc?.value ?? 40),
+        pregnantOrTrying: Boolean(preg?.checked),
+      };
+      states.drinks = next;
+      const wVal = root.querySelector("#dr-water-val");
+      if (wVal) wVal.textContent = `${fmt(next.waterLiters, 2)} l/Tag`;
+      if (water) water.setAttribute("aria-valuetext", `${fmt(next.waterLiters, 2)} Liter pro Tag`);
+      const sVal = root.querySelector("#dr-sugar-val");
+      if (sVal) sVal.textContent = `${next.sugaryDrinkServings} Gläser (${next.sugaryDrinkServings * 25} g)`;
+      if (sugar) sugar.setAttribute("aria-valuetext", `${next.sugaryDrinkServings} Gläser Zuckergetränke`);
+      const swVal = root.querySelector("#dr-sweet-val");
+      if (swVal) swVal.textContent = `${next.sweetenerServings} Gläser`;
+      if (sweet) sweet.setAttribute("aria-valuetext", `${next.sweetenerServings} Gläser Süßstoff-Getränke`);
+      const hVal = root.querySelector("#dr-caf-hours-val");
+      if (hVal) hVal.textContent = `${next.caffeineHoursBeforeBed} h`;
+      if (cafHours) cafHours.setAttribute("aria-valuetext", `${next.caffeineHoursBeforeBed} Stunden Abstand`);
+      const aVal = root.querySelector("#dr-alc-val");
+      if (aVal) aVal.textContent = `${next.alcoholGramsWeek} g/Woche`;
+      if (alc) alc.setAttribute("aria-valuetext", `${next.alcoholGramsWeek} Gramm reiner Alkohol pro Woche`);
+      paint();
+    };
+
+    [water, sugar, sweet, cafHours, alc].forEach((el) => el?.addEventListener("input", update));
+    [cafDose, preg].forEach((el) => el?.addEventListener("change", update));
+    paint();
+    return;
+  }
+
+  if (kind === "plate") {
+    const veg = root.querySelector<HTMLInputElement>("#pl-veg");
+    const grain = root.querySelector<HTMLSelectElement>("#pl-grain");
+    const prot = root.querySelector<HTMLSelectElement>("#pl-prot");
+    const fat = root.querySelector<HTMLSelectElement>("#pl-fat");
+    const meat = root.querySelector<HTMLInputElement>("#pl-meat");
+    const salt = root.querySelector<HTMLInputElement>("#pl-salt");
+    const diet = root.querySelector<HTMLSelectElement>("#pl-diet");
+    const nutForm = root.querySelector<HTMLSelectElement>("#pl-nutform");
+    const toddler = root.querySelector<HTMLInputElement>("#pl-toddler");
+
+    const update = () => {
+      const next: PlateLabInput = {
+        vegPortions: Number(veg?.value ?? 2),
+        grainChoice: (grain?.value ?? "white") as GrainChoice,
+        proteinChoice: (prot?.value ?? "sausage") as ProteinChoice,
+        fatChoice: (fat?.value ?? "butter") as FatChoice,
+        weeklyMeatGrams: Number(meat?.value ?? 600),
+        dailySaltGrams: Number(salt?.value ?? 9),
+        dietMode: (diet?.value ?? "mixed") as DietMode,
+        nutForm: (nutForm?.value ?? "whole-or-chopped") as NutForm,
+        toddlerAtTable: Boolean(toddler?.checked),
+      };
+      states.plate = next;
+      const vVal = root.querySelector("#pl-veg-val");
+      if (vVal) vVal.textContent = `${next.vegPortions} Portionen`;
+      if (veg) veg.setAttribute("aria-valuetext", `${next.vegPortions} Portionen Gemüse und Obst`);
+      const mVal = root.querySelector("#pl-meat-val");
+      if (mVal) mVal.textContent = `${next.weeklyMeatGrams} g/Woche`;
+      if (meat) meat.setAttribute("aria-valuetext", `${next.weeklyMeatGrams} Gramm Fleisch und Wurst pro Woche`);
+      const saVal = root.querySelector("#pl-salt-val");
+      if (saVal) saVal.textContent = `${fmt(next.dailySaltGrams)} g/Tag`;
+      if (salt) salt.setAttribute("aria-valuetext", `${fmt(next.dailySaltGrams)} Gramm Salz pro Tag`);
+      paint();
+    };
+
+    [veg, meat, salt].forEach((el) => el?.addEventListener("input", update));
+    [grain, prot, fat, diet, nutForm, toddler].forEach((el) => el?.addEventListener("change", update));
+    paint();
+    return;
+  }
+
+  if (kind === "label") {
+    const pair = root.querySelector<HTMLSelectElement>("#lb-pair");
+    const basis = root.querySelector<HTMLSelectElement>("#lb-basis");
+    const pick = root.querySelector<HTMLSelectElement>("#lb-pick");
+    const verdict = root.querySelector<HTMLSelectElement>("#lb-verdict");
+
+    const update = (resetPick: boolean) => {
+      if (resetPick) {
+        if (pick) pick.value = "none";
+        if (verdict) verdict.value = "unchecked";
+      }
+      states.label = {
+        pairId: pair?.value ?? "muesli",
+        compareBasis: (basis?.value ?? "portion") as CompareBasis,
+        selectedProduct: (pick?.value ?? "none") as ProductPick,
+        claimVerdict: (verdict?.value ?? "unchecked") as ClaimVerdict,
+      };
+      paint();
+    };
+
+    pair?.addEventListener("change", () => update(true));
+    [basis, pick, verdict].forEach((el) => el?.addEventListener("change", () => update(false)));
+    paint();
+    return;
+  }
+
+  // Budget lab
+  const unitToggle = root.querySelector<HTMLInputElement>("#bg-unit");
+  const slotSelects = root.querySelectorAll<HTMLSelectElement>("[data-budget-slot]");
+
+  const updateBudget = () => {
+    const nextChoices = { ...states.budget.choices };
+    slotSelects.forEach((sel) => {
+      const slotId = sel.dataset.budgetSlot as BudgetSlotId;
+      nextChoices[slotId] = (sel.value === "champion" ? "champion" : "brand") as SlotOptionKey;
+    });
+    const compare = Boolean(unitToggle?.checked);
+    states.budget = {
+      compareByUnitPrice: compare,
+      choices: nextChoices,
+    };
+    for (const slot of BUDGET_SLOTS) {
+      const opt = nextChoices[slot.id] === "champion" ? slot.champion : slot.brand;
+      const note = root.querySelector(`[data-unit-note="${slot.id}"]`);
+      const priceEl = note?.parentElement?.querySelector(".budget-slot-head small");
+      if (priceEl) priceEl.textContent = `${fmt(opt.priceEuro, 2)} €`;
+      if (note) {
+        const upBrand = unitPriceEuroPerKg(slot.brand);
+        const upChamp = unitPriceEuroPerKg(slot.champion);
+        note.textContent = compare
+          ? `Grundpreis: ${fmt(upBrand, 2)} €/kg vs. ${fmt(upChamp, 2)} €/kg${opt.drainedWeightNote ? ` · ${opt.drainedWeightNote}` : ""}`
+          : `${opt.packDesc} (Grundpreis-Brille einschalten zum Vergleichen)`;
+      }
+    }
+    paint();
+  };
+
+  unitToggle?.addEventListener("change", updateBudget);
+  slotSelects.forEach((sel) => sel.addEventListener("change", updateBudget));
+  paint();
+}
