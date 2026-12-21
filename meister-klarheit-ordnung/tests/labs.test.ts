@@ -739,18 +739,93 @@ describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
   it("provides 10 cases and proves every case has a clean passing solution", () => {
     expect(DOC_CASES).toHaveLength(10);
     for (const c of DOC_CASES) {
-      const ev = evaluateDocs({
-        caseId: c.id,
-        basis: c.allowedBases[0],
-        duration: c.allowedDurations[0],
-        filing: c.allowedFilings[0],
-      });
-      expect(ev.allOk, `Doc case ${c.id} should pass`).toBe(true);
-      expect(ev.issues).toHaveLength(0);
+      for (const pair of c.allowedPairs) {
+        const ev = evaluateDocs({
+          caseId: c.id,
+          basis: pair.basis,
+          duration: pair.duration,
+          filing: c.allowedFilings[0],
+        });
+        expect(ev.allOk, `Doc case ${c.id} pair ${pair.basis}+${pair.duration} should pass`).toBe(
+          true,
+        );
+        expect(ev.issues).toHaveLength(0);
+      }
     }
   });
 
-  it("explains every failing combination across all 1500 settings with independent badges and valid SVGs", () => {
+  it("validates basis+duration as strict pairs (rejects BGB+6 on Case 4, accepts both pairs on Case 3)", () => {
+    // Case 4 (Werkvertrag Bauwerk § 634a BGB): BGB + 6 Jahre MUST FAIL, BGB + 5 Jahre MUST PASS
+    const badCase4 = evaluateDocs({
+      caseId: "dach-bauwerk",
+      basis: "bgb-frist",
+      duration: "6-jahre",
+      filing: "garantie-objekt",
+    });
+    expect(badCase4.allOk).toBe(false);
+    expect(badCase4.pairOk).toBe(false);
+    expect(badCase4.durationOk).toBe(false);
+    expect(
+      evaluateDocsGoals({
+        caseId: "dach-bauwerk",
+        basis: "bgb-frist",
+        duration: "6-jahre",
+        filing: "garantie-objekt",
+      }).find((g) => g.id === "owner-vs-private-contrast")?.reached,
+    ).toBe(false);
+
+    const goodCase4 = evaluateDocs({
+      caseId: "dach-bauwerk",
+      basis: "bgb-frist",
+      duration: "5-jahre",
+      filing: "garantie-objekt",
+    });
+    expect(goodCase4.allOk).toBe(true);
+    expect(
+      evaluateDocsGoals({
+        caseId: "dach-bauwerk",
+        basis: "bgb-frist",
+        duration: "5-jahre",
+        filing: "garantie-objekt",
+      }).find((g) => g.id === "owner-vs-private-contrast")?.reached,
+    ).toBe(true);
+
+    // Case 3 (Notebook): accepts (bgb-frist, 2-jahre) AND (vz-empfehlung, dauerhaft), rejects crossed pairs
+    expect(
+      evaluateDocs({
+        caseId: "kassenbon-laptop",
+        basis: "bgb-frist",
+        duration: "2-jahre",
+        filing: "garantie-objekt",
+      }).allOk,
+    ).toBe(true);
+    expect(
+      evaluateDocs({
+        caseId: "kassenbon-laptop",
+        basis: "vz-empfehlung",
+        duration: "dauerhaft",
+        filing: "garantie-objekt",
+      }).allOk,
+    ).toBe(true);
+    expect(
+      evaluateDocs({
+        caseId: "kassenbon-laptop",
+        basis: "bgb-frist",
+        duration: "dauerhaft",
+        filing: "garantie-objekt",
+      }).allOk,
+    ).toBe(false);
+    expect(
+      evaluateDocs({
+        caseId: "kassenbon-laptop",
+        basis: "vz-empfehlung",
+        duration: "2-jahre",
+        filing: "garantie-objekt",
+      }).allOk,
+    ).toBe(false);
+  });
+
+  it("explains every failing combination across all 1500 settings with pairwise accuracy and valid SVGs", () => {
     const bases: DocLegalBasis[] = [
       "ustg-pflicht",
       "bgb-frist",
@@ -758,7 +833,14 @@ describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
       "lebensdokument",
       "keine-frist",
     ];
-    const durations: DocDuration[] = ["sofort", "2-jahre", "3-jahre", "5-jahre", "6-jahre", "dauerhaft"];
+    const durations: DocDuration[] = [
+      "sofort",
+      "2-jahre",
+      "3-jahre",
+      "5-jahre",
+      "6-jahre",
+      "dauerhaft",
+    ];
     const filings: DocFiling[] = [
       "jahresordner",
       "garantie-objekt",
@@ -771,9 +853,12 @@ describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
         for (const duration of durations) {
           for (const filing of filings) {
             const ev = evaluateDocs({ caseId: c.id, basis, duration, filing });
-            expect(ev.basisOk).toBe(c.allowedBases.includes(basis));
-            expect(ev.durationOk).toBe(c.allowedDurations.includes(duration));
+            const expectedPair = c.allowedPairs.some(
+              (p) => p.basis === basis && p.duration === duration,
+            );
+            expect(ev.pairOk).toBe(expectedPair);
             expect(ev.filingOk).toBe(c.allowedFilings.includes(filing));
+            expect(ev.allOk).toBe(expectedPair && c.allowedFilings.includes(filing));
             if (!ev.allOk) {
               expect(ev.issues.length).toBeGreaterThan(0);
             }
@@ -783,11 +868,12 @@ describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
       }
       const svg = renderDocsSvg({
         caseId: c.id,
-        basis: c.allowedBases[0],
-        duration: c.allowedDurations[0],
+        basis: c.allowedPairs[0].basis,
+        duration: c.allowedPairs[0].duration,
         filing: c.allowedFilings[0],
       });
       expect(svg).toContain("<svg");
+      expect(svg).toContain("STIMMIG ZUGEORDNET");
       expect(svg).not.toContain("NaN");
     }
   });
@@ -825,10 +911,10 @@ describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
 });
 
 describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
-  it("evaluates all 4 threat scenarios independently across all 108 combinations and renders valid SVGs", () => {
+  it("evaluates all 4 threat scenarios independently across all 144 combinations (incl. TOTP vs. Passkeys) and renders valid SVGs", () => {
     const backups: BackupStrategy[] = ["none", "local-usb-attached", "cloud-sync-only", "3-2-1-offline"];
     const pws: PasswordStrategy[] = ["reuse", "weak-list", "manager-unique"];
-    const auths: AuthStrategy[] = ["password-only", "sms-2fa", "app-2fa-passkeys"];
+    const auths: AuthStrategy[] = ["password-only", "sms-2fa", "totp-app", "passkeys"];
     const recs: RecoveryStrategy[] = ["none", "same-device", "separate-offline"];
 
     for (const backup of backups) {
@@ -838,7 +924,7 @@ describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
             const ev = evaluateResilience({ backup, passwords, auth, recovery });
             expect(ev.hardwareSafe).toBe(backup !== "none");
             expect(ev.ransomwareSafe).toBe(backup === "3-2-1-offline");
-            expect(ev.phishingSafe).toBe(passwords === "manager-unique" && auth === "app-2fa-passkeys");
+            expect(ev.phishingSafe).toBe(passwords === "manager-unique" && auth === "passkeys");
             expect(ev.deviceLossSafe).toBe(recovery === "separate-offline");
             if (!ev.allSafe) expect(ev.issues.length).toBeGreaterThan(0);
             expect(new Set(ev.issues).size).toBe(ev.issues.length);
@@ -849,6 +935,24 @@ describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
         }
       }
     }
+
+    // Explicitly verify BSI 2FA distinction: TOTP alone is NOT real-time phishing resistant
+    const totpCheck = evaluateResilience({
+      backup: "3-2-1-offline",
+      passwords: "manager-unique",
+      auth: "totp-app",
+      recovery: "separate-offline",
+    });
+    expect(totpCheck.phishingSafe).toBe(false);
+    expect(totpCheck.singlePointsOfFailure).toBe(1);
+    expect(
+      evaluateResilienceGoals({
+        backup: "3-2-1-offline",
+        passwords: "manager-unique",
+        auth: "totp-app",
+        recovery: "separate-offline",
+      }).find((g) => g.id === "phishing-defense")?.reached,
+    ).toBe(false);
   });
 
   it("starts with zero goals reached and proves all 3 resilience goals reachable", () => {
@@ -865,7 +969,7 @@ describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
       evaluateResilienceGoals({
         ...INITIAL_RESILIENCE_INPUT,
         passwords: "manager-unique",
-        auth: "app-2fa-passkeys",
+        auth: "passkeys",
       }).find((g) => g.id === "phishing-defense")?.reached,
     ).toBe(true);
 
@@ -873,7 +977,7 @@ describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
       evaluateResilienceGoals({
         backup: "3-2-1-offline",
         passwords: "manager-unique",
-        auth: "app-2fa-passkeys",
+        auth: "passkeys",
         recovery: "separate-offline",
       }).find((g) => g.id === "no-spof-complete")?.reached,
     ).toBe(true);
@@ -881,8 +985,9 @@ describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
 });
 
 describe("Hauptlabor 6 · 4-Phase Mental Load & Absence Resilience Diagram", () => {
-  it("exposes split chains and uncovered gaps during absence without inventing any stress score", () => {
+  it("exposes split chains and uncovered gaps across all 4 cognitive phases AND execution without inventing any stress score", () => {
     const start = evaluateMentalLoad(INITIAL_MENTALLOAD_INPUT);
+    expect(start.samCognitiveCount).toBe(16);
     expect(start.splitChainsCount).toBe(2);
     expect(start.uncoveredCount).toBe(0);
 
@@ -890,8 +995,145 @@ describe("Hauptlabor 6 · 4-Phase Mental Load & Absence Resilience Diagram", () 
     expect(samAway.uncoveredCount).toBe(4);
     const svg = renderMentalLoadSvg({ ...INITIAL_MENTALLOAD_INPUT, absence: "sam-away" });
     expect(svg).toContain("<svg");
-    expect(svg).toContain("Lücke!");
+    expect(svg).toContain("✕ Lücke");
     expect(svg).not.toContain("NaN");
+
+    // Execution absence check: Alex executes 2 chains in initial state → 2 uncovered gaps when Alex is away!
+    const alexAway = evaluateMentalLoad({ ...INITIAL_MENTALLOAD_INPUT, absence: "alex-away" });
+    expect(alexAway.uncoveredCount).toBe(2);
+
+    // Regression: "shared" execution while cognitive phases stay solely on Sam MUST stay split!
+    const sharedExecTrap: MentalLoadLabInput = {
+      absence: "none",
+      chains: {
+        laundry: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "shared",
+          hasChecklist: false,
+        },
+        appointments: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "sam",
+          hasChecklist: false,
+        },
+        groceries: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: false,
+        },
+        bills: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: false,
+        },
+      },
+    };
+    expect(evaluateMentalLoad(sharedExecTrap).splitChainsCount).toBe(1);
+    expect(
+      evaluateMentalLoadGoals(sharedExecTrap).find((g) => g.id === "close-split-chains")?.reached,
+    ).toBe(false);
+
+    // Regression: Sam executes alone while planning is "shared" & no checklist → uncovered under sam-away!
+    const sharedPlanSoleExecAway: MentalLoadLabInput = {
+      absence: "sam-away",
+      chains: {
+        laundry: {
+          anticipate: "shared",
+          identify: "shared",
+          decide: "shared",
+          monitor: "shared",
+          execute: "sam",
+          hasChecklist: false,
+        },
+        appointments: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: true,
+        },
+        groceries: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: true,
+        },
+        bills: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "sam",
+          hasChecklist: true,
+        },
+      },
+    };
+    const execGap = evaluateMentalLoad(sharedPlanSoleExecAway);
+    expect(execGap.uncoveredCount).toBe(1);
+    expect(execGap.diagnoses[0].affectedPhasesInAbsence).toEqual(["Ausführen"]);
+    expect(
+      evaluateMentalLoadGoals(sharedPlanSoleExecAway).find((g) => g.id === "resilient-handoff")
+        ?.reached,
+    ).toBe(false);
+
+    // Regression: identify or decide left solely on Sam while other phases are Alex MUST be detected as split AND uncovered!
+    const hiddenIdentifyDecide: MentalLoadLabInput = {
+      absence: "sam-away",
+      chains: {
+        laundry: {
+          anticipate: "alex",
+          identify: "sam",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: false,
+        },
+        appointments: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "sam",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: false,
+        },
+        groceries: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: true,
+        },
+        bills: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "sam",
+          hasChecklist: true,
+        },
+      },
+    };
+    const hiddenEv = evaluateMentalLoad(hiddenIdentifyDecide);
+    expect(hiddenEv.splitChainsCount).toBe(2);
+    expect(hiddenEv.uncoveredCount).toBe(2);
+    expect(hiddenEv.diagnoses[0].affectedPhasesInAbsence).toEqual(["Identifizieren"]);
+    expect(hiddenEv.diagnoses[1].affectedPhasesInAbsence).toEqual(["Entscheiden"]);
   });
 
   it("starts with zero goals reached and proves all 3 mental-load goals reachable", () => {
@@ -905,16 +1147,52 @@ describe("Hauptlabor 6 · 4-Phase Mental Load & Absence Resilience Diagram", () 
       }).find((g) => g.id === "expose-absence-gap")?.reached,
     ).toBe(true);
 
-    // Goal 2 & 3: closed whole chains + checklists under active absence stress test
+    // Goal 2 & 3: closed 5-slot chains + checklists under active absence stress test
     const resilient: MentalLoadLabInput = {
       absence: "sam-away",
       chains: {
-        laundry: { anticipate: "alex", monitor: "alex", execute: "alex", hasChecklist: true },
-        appointments: { anticipate: "sam", monitor: "sam", execute: "sam", hasChecklist: true },
-        groceries: { anticipate: "alex", monitor: "alex", execute: "alex", hasChecklist: true },
-        bills: { anticipate: "sam", monitor: "sam", execute: "sam", hasChecklist: true },
+        laundry: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: true,
+        },
+        appointments: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "sam",
+          hasChecklist: true,
+        },
+        groceries: {
+          anticipate: "alex",
+          identify: "alex",
+          decide: "alex",
+          monitor: "alex",
+          execute: "alex",
+          hasChecklist: true,
+        },
+        bills: {
+          anticipate: "sam",
+          identify: "sam",
+          decide: "sam",
+          monitor: "sam",
+          execute: "sam",
+          hasChecklist: true,
+        },
       },
     };
+    const ev = evaluateMentalLoad(resilient);
+    expect(ev.splitChainsCount).toBe(0);
+    expect(ev.uncoveredCount).toBe(0);
+    expect(ev.backupCoveredCount).toBe(2);
+    const svg = renderMentalLoadSvg(resilient);
+    expect(svg).toContain("↻ Vertretung");
+    expect(svg).toContain("✓ Stabil");
+
     const goals = evaluateMentalLoadGoals(resilient);
     expect(goals.find((g) => g.id === "close-split-chains")?.reached).toBe(true);
     expect(goals.find((g) => g.id === "resilient-handoff")?.reached).toBe(true);

@@ -79,7 +79,13 @@
     {
       "id": "bfr-vergiftung",
       "url": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
-      "title": "BfR (2023): Risiko Vergiftungsunfälle bei Kindern (PDF, 1365 KB)",
+      "title": "BfR (2017): Risiko Vergiftungsunfälle bei Kindern (PDF, 1365 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-kuehlen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "title": "Korrektes Kühlen von Lebensmitteln im Privathaushalt - BfR",
       "checked": "2026-12-21"
     },
     {
@@ -173,9 +179,27 @@
       "checked": "2026-12-21"
     },
     {
+      "id": "bgb-199",
+      "url": "https://www.gesetze-im-internet.de/bgb/__199.html",
+      "title": "§ 199 BGB - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
       "id": "bgb-438",
       "url": "https://www.gesetze-im-internet.de/bgb/__438.html",
       "title": "§ 438 BGB - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bgb-634a",
+      "url": "https://www.gesetze-im-internet.de/bgb/__634a.html",
+      "title": "§ 634a BGB - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bmf-erechnung",
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+      "title": "Bundesfinanzministerium - Fragen und Antworten zur Einführung der obligatorischen (verpflichtenden) E-Rechnung zum 1. Januar 2025",
       "checked": "2026-12-21"
     },
     {
@@ -197,9 +221,21 @@
       "checked": "2026-12-21"
     },
     {
+      "id": "bsi-backup-praxis",
+      "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/Datensicherung-wie-geht-das/datensicherung-wie-geht-das_node.html",
+      "title": "BSI - Datensicherung - wie geht das?",
+      "checked": "2026-12-21"
+    },
+    {
       "id": "bsi-passwoerter",
       "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
       "title": "BSI - Sichere Passwörter erstellen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bsi-2fa-bewertung",
+      "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html",
+      "title": "BSI - Vergleich gängiger Verfahren der 2FA",
       "checked": "2026-12-21"
     },
     {
@@ -348,10 +384,10 @@
     },
     {
       "lb": 5,
-      "competence": "Du trennst gesetzliche Pflicht (§ 14b UStG), Verjährung/Gewährleistung (§§ 195, 438 BGB) und Verbraucherzentrale-Empfehlungen (inkl. Eigentümer/Vermieter 6 Jahre, dauerhaft aufbewahrte Urkunden) und grenzt die allgemeine Ablage sauber von der Vorsorgemappe („Alternde Eltern“) ab.",
+      "competence": "Du trennst gesetzliche Pflicht (§ 14b UStG: 2 J. privat vs. 8 J. Unternehmer inkl. Vermieter), Kauf- und Werkvertrags-Verjährung (§§ 195, 199, 438, 634a BGB) sowie Verbraucherzentrale-Empfehlungen (inkl. 6 J. selbst nutzende Eigentümer, 30 J. Zeugnisse, Personenstand dauerhaft) und grenzt die allgemeine Ablage von der Vorsorgemappe (geplanter Pfad „Alternde Eltern“) ab.",
       "lessons": ["aufbewahrungsfristen"],
       "status": "implemented",
-      "evidence": "Erklärung, 3-Säulen-SVG, Hauptlabor 5a (10-Fälle-Dokumenten- & Fristen-Triage inkl. Kontrastfällen mit 3 erreichbaren Zielen), Schnellcheck, Fristen-Werkstatt, Level 1 & 2"
+      "evidence": "Erklärung, 3-Säulen-SVG, Hauptlabor 5a (10-Fälle-Dokumenten- & Fristen-Triage mit Paar-Prüfung und 3 erreichbaren Zielen), Schnellcheck, Fristen-Werkstatt, Level 1 & 2"
     },
     {
       "lb": 5,
@@ -362,28 +398,28 @@
     },
     {
       "lb": 5,
-      "competence": "Du prüfst eine fiktive Gerätesicherung auf Single Points of Failure (Defekt, Ransomware, Phishing, Handy-Diebstahl) und wendest externe/vom Netz getrennte Backups (3-2-1 inkl. Offline-Kopie), Passwortmanager, 2FA, Passkeys und getrennte Wiederherstellungscodes nach BSI korrekt an.",
+      "competence": "Du prüfst eine fiktive Gerätesicherung auf Single Points of Failure (SSD-Defekt, Ransomware, Echtzeit-Phishing, Handy-Verlust) und unterscheidest räumlich/netzgetrennte Backups (BSI / 3-2-1), Passwortmanager, TOTP vs. phishingresistente Passkeys (BSI-2FA-Bewertung) und getrennte Wiederherstellung.",
       "lessons": ["digitale-resilienz"],
       "status": "implemented",
-      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 5b (fiktiver 4-Szenarien-Resilienz-Prüfstand mit 3 erreichbaren Zielen, ohne Speicherung eigener Sicherheitsdaten), Schnellcheck, Resilienz-Werkstatt, Level 1 & 2"
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 5b (fiktiver 4-Szenarien-Resilienz-Prüfstand mit separater TOTP-/Passkeys-Bewertung und 3 erreichbaren Zielen, ohne Speicherung eigener Sicherheitsdaten), Schnellcheck, Resilienz-Werkstatt, Level 1 & 2"
     },
     {
       "lb": 6,
-      "competence": "Du ordnest Haushaltsaufgaben den vier Phasen kognitiver Hausarbeit (Antizipieren, Identifizieren, Entscheiden, Überwachen nach Daminger 2019) zu, entdeckst unbesetzte Erinnerungslücken bei Abwesenheit einer Person und formulierst ganze, vertretungsfähige Verantwortungsketten.",
+      "competence": "Du ordnest Haushaltsaufgaben allen vier Phasen kognitiver Hausarbeit (Antizipieren, Identifizieren, Entscheiden, Überwachen nach Daminger 2019) plus Ausführung zu, entdeckst unvorbereitete Lücken bei Abwesenheit einer Person und formulierst ganze, vertretungsfähige Verantwortungsketten.",
       "lessons": ["mental-load-sichtbar"],
       "status": "implemented",
-      "evidence": "Erklärung, 4-Phasen-SVG, Hauptlabor 6 (4-Phasen-Verantwortungs- & Ausfall-Diagramm am Beispiel Alex & Sam ohne künstlichen Stress-Score, mit 3 erreichbaren Zielen), Schnellcheck, Phasen-Werkstatt, Level 1 & 2"
+      "evidence": "Erklärung, 4-Phasen-SVG, Hauptlabor 6 (vollständiges 4-Phasen- + Ausführungs-Diagramm am Beispiel Alex & Sam mit Ausfall-Stresstest und Checklisten-Vertretung, ohne künstlichen Stress-Score, 3 erreichbare Ziele), Schnellcheck, Phasen-Werkstatt, Level 1 & 2"
     },
     {
       "lb": 6,
-      "competence": "Du hältst Küchenflächen frei, wendest FIFO mit der BZfE-Datums-Ausnahme (Verbrauchsdatum schlägt Kaufdatum!) an und gestaltest reizarme Schlaf-/Arbeits- und kindgerechte Rückgabezonen mit sicherer Chemie-Trennung.",
+      "competence": "Du hältst Küchenflächen frei, verbindest das BZfE-Verbrauchsdatum (Vorrang beim Kochen) mit der sicheren BfR-Kaltzone für rohes Fleisch/Geflügel (abgedeckt im untersten Fach bzw. 0-°C-Fach) und gestaltest reizarme Ruhe- sowie kindgerechte Familienzonen mit sicherer Chemie-Trennung.",
       "lessons": ["zonen-kueche-familie"],
       "status": "implemented",
-      "evidence": "Erklärung (UBA 2024, BZfE, BfR), Zonen-SVG, Schnellcheck, Zonen- & Datums-Werkstatt, Level 1 & 2"
+      "evidence": "Erklärung (UBA 2024, BZfE, BfR Kühlen & Vergiftungsprävention), Zonen-SVG, Schnellcheck, Zonen- & Datums-Werkstatt, Level 1 & 2"
     },
     {
       "lb": 6,
-      "competence": "Du verbindest tägliche, wöchentliche, monatliche und halbjährliche Wartungsanker (Post, Wäsche, Kühlschrank, 60-°C-Maschinenpflege, Offline-Backup, Saisoncheck) mit sachlicher Rückfall-Korrektur über Fresh-Start-Anker.",
+      "competence": "Du verbindest tägliche, wöchentliche (30–45 min), monatliche und halbjährliche Wartungsanker (Post, Wäsche, Kühlschrank, 60-°C-Maschinenpflege nach BZgA/BIÖG, monatliches Offline-Backup, Saisoncheck) mit sachlicher Rückfall-Korrektur über Fresh-Start-Anker.",
       "lessons": ["wochen-quartals-rhythmus"],
       "status": "supported",
       "evidence": "App bietet 3-Ebenen-SVG, Schnellcheck, Rhythmus-Reihenfolge-Werkstatt und Wiedereinstiegs-Planung (Level 1 & 2); die langfristige Umsetzung erfolgt offline im eigenen Haushalt."

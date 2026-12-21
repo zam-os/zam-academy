@@ -123,8 +123,14 @@ export const SOURCES: readonly SourceRef[] = [
   {
     id: "bfr-vergiftung",
     label:
-      "Bundesinstitut für Risikobewertung (BfR, 2023): Risiko Vergiftungsunfälle bei Kindern (PDF)",
+      "Bundesinstitut für Risikobewertung (BfR, 2017): Risiko Vergiftungsunfälle bei Kindern (PDF)",
     url: "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
+  },
+  {
+    id: "bfr-kuehlen",
+    label:
+      "Bundesinstitut für Risikobewertung (BfR): Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
   },
   {
     id: "bfr-lebensmittel",
@@ -212,9 +218,24 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesetze-im-internet.de/bgb/__195.html",
   },
   {
+    id: "bgb-199",
+    label: "Bürgerliches Gesetzbuch (§ 199 BGB): Beginn der regelmäßigen Verjährungsfrist (Schluss des Jahres)",
+    url: "https://www.gesetze-im-internet.de/bgb/__199.html",
+  },
+  {
     id: "bgb-438",
-    label: "Bürgerliches Gesetzbuch (§ 438 BGB): Verjährung der Mängelansprüche (2 / 5 Jahre)",
+    label: "Bürgerliches Gesetzbuch (§ 438 BGB): Verjährung der Mängelansprüche im Kaufrecht (2 / 5 Jahre)",
     url: "https://www.gesetze-im-internet.de/bgb/__438.html",
+  },
+  {
+    id: "bgb-634a",
+    label: "Bürgerliches Gesetzbuch (§ 634a BGB): Verjährung der Mängelansprüche im Werkvertragsrecht (2 / 5 Jahre ab Abnahme)",
+    url: "https://www.gesetze-im-internet.de/bgb/__634a.html",
+  },
+  {
+    id: "bmf-erechnung",
+    label: "Bundesfinanzministerium (BMF): Fragen und Antworten zur E-Rechnung (Vermieter § 2 UStG & 8-Jahres-Pflicht § 14b UStG)",
+    url: "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
   },
   {
     id: "vz-aufbewahrung",
@@ -232,9 +253,19 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html",
   },
   {
+    id: "bsi-backup-praxis",
+    label: "BSI: Datensicherung – wie geht das? (räumlich getrennte Aufbewahrung & Sicherungsturnus)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/Datensicherung-wie-geht-das/datensicherung-wie-geht-das_node.html",
+  },
+  {
     id: "bsi-passwoerter",
     label: "BSI: Sichere Passwörter erstellen (Passwortmanager & Zwei-Faktor-Authentisierung)",
     url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
+  },
+  {
+    id: "bsi-2fa-bewertung",
+    label: "BSI: Vergleich gängiger Verfahren der 2FA (Echtzeit-Phishing bei TOTP/SMS vs. Passkeys & Wiederherstellung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html",
   },
   {
     id: "bsi-passkeys",
@@ -330,18 +361,18 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "3-Säulen-Fristenmodell (§ 14b UStG · BGB · VZ)",
-    "Trennung von gesetzlicher Pflicht (2 Jahre Handwerkerrechnung am Grundstück), zivilrechtlicher Verjährung/Gewährleistung (2, 3 bzw. 5 Jahre) und Verbraucherzentrale-Empfehlungen (z. B. 6 Jahre Eigentümer, Urkunden dauerhaft).",
+    "Trennung von gesetzlicher Pflicht (2 Jahre privat nach § 14b Abs. 1 Satz 5 UStG; 8 Jahre für Unternehmer inkl. Vermieter nach Satz 1), zivilrechtlicher Verjährung (§§ 195/199 BGB 3 J. ab Jahresende; § 438 Kauf / § 634a Werkvertrag 2 bzw. 5 Jahre) und VZ-Empfehlungen.",
   ],
   [
     "3-2-1-Backup & Passkeys",
-    "3 Kopien, 2 Medien, 1 externer Ort plus vom Netz getrennte Offline-Kopie gegen Ransomware; Passwortmanager, 2FA und phishingresistente Passkeys mit getrennt verwahrtem Wiederherstellungsweg (BSI).",
+    "3 Kopien, 2 Medien, 1 externer Ort plus vom Netz getrennte Offline-Kopie gegen Ransomware; Passwortmanager, 2FA und gegen Echtzeit-Phishing resistente Passkeys (BSI) mit getrennt gesichertem Wiederherstellungsweg.",
   ],
   [
     "Kognitive Hausarbeit (Mental Load · 4 Phasen)",
     "Antizipieren, Identifizieren, Entscheiden und Überwachen (Daminger, 2019): unsichtbare Planungs- und Kontrollarbeit, die getrennt von der sichtbaren Ausführung liegt.",
   ],
   [
-    "FIFO mit Datums-Ausnahme (BZfE)",
-    "Ältere Vorräte nach vorn — außer ein später gekauftes Produkt hat ein früheres Verbrauchsdatum („zu verbrauchen bis“): Verbrauchsdatum schlägt immer das Kaufdatum!",
+    "FIFO mit Datums-Ausnahme & Kaltzone (BZfE / BfR)",
+    "Ältere Vorräte zuerst aufbrauchen — außer ein Produkt hat ein früheres Verbrauchsdatum („zu verbrauchen bis“): Verbrauchsdatum schlägt beim Verzehr das Kaufdatum; rohes Fleisch, Geflügel und Fisch bleiben abgedeckt im untersten Fach über dem Gemüsefach bzw. 0-°C-Fach (BfR).",
   ],
 ];

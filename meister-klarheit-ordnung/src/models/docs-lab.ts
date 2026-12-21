@@ -16,119 +16,131 @@ export type DocFiling =
   | "vorsorgemappe"
   | "papierkorb";
 
+export interface DocBasisDurationPair {
+  readonly basis: DocLegalBasis;
+  readonly duration: DocDuration;
+}
+
 export interface DocCaseSpec {
   readonly id: string;
   readonly title: string;
   readonly roleContext: string;
   readonly summary: string;
-  readonly allowedBases: readonly DocLegalBasis[];
-  readonly allowedDurations: readonly DocDuration[];
+  readonly allowedPairs: readonly DocBasisDurationPair[];
   readonly allowedFilings: readonly DocFiling[];
   readonly ruleNote: string;
 }
 
 /**
  * 10 fictional documents from the Alex & Sam household contrasting
- * statutory retention (§ 14b UStG), civil limitation/warranty (§§ 195, 438 BGB),
- * Verbraucherzentrale recommendations, permanent records, and the boundary
- * to the care/power-of-attorney binder ("alternde-eltern").
+ * statutory retention (§ 14b UStG), civil limitation/warranty
+ * (§§ 195, 199, 438, 634a BGB), Verbraucherzentrale recommendations,
+ * permanent records, and the boundary to the separate care/power-of-attorney
+ * binder (planned sister path "alternde-eltern").
+ *
+ * Basis and duration are always validated as matching pairs (`allowedPairs`)
+ * so a statutory citation cannot be combined with an unrelated recommendation duration.
  */
 export const DOC_CASES: readonly DocCaseSpec[] = [
   {
     id: "handwerker-mieter",
     title: "1 · Handwerkerrechnung Bad-Reparatur (Privatperson / Mieter)",
-    roleContext: "Alex & Sam privat (Leistung am Grundstück/Wohnung)",
+    roleContext: "Alex & Sam privat (nichtunternehmerische Leistung am Grundstück)",
     summary: "Steuerpflichtige Handwerkerrechnung über 420 € für den Austausch einer Armatur.",
-    allowedBases: ["ustg-pflicht"],
-    allowedDurations: ["2-jahre"],
+    allowedPairs: [{ basis: "ustg-pflicht", duration: "2-jahre" }],
     allowedFilings: ["jahresordner", "garantie-objekt"],
     ruleNote:
-      "§ 14b Abs. 1 Satz 5 UStG verpflichtet Privatpersonen bei Leistungen im Zusammenhang mit einem Grundstück zu 2 Jahren Aufbewahrung ab Schluss des Kalenderjahres der Rechnungsstellung.",
+      "§ 14b Abs. 1 Satz 5 UStG verpflichtet Privatpersonen im nichtunternehmerischen Bereich bei Leistungen im Zusammenhang mit einem Grundstück zu 2 Jahren Aufbewahrung ab Schluss des Kalenderjahres der Rechnungsstellung.",
   },
   {
     id: "handwerker-eigentuemer",
-    title: "2 · Handwerkerrechnung Heizungswartung (Kontrastfall: Eigentümer / Vermieter)",
-    roleContext: "Fiktiver Kontrastfall: Eigentümerin / privater Vermieter",
-    summary: "Rechnung über eine größere Instandsetzung an einer vermieteten Eigentumswohnung.",
-    allowedBases: ["vz-empfehlung"],
-    allowedDurations: ["6-jahre"],
+    title: "2 · Handwerkerrechnung Badsanierung (Kontrastfall: selbst bewohnte Eigentumswohnung)",
+    roleContext: "Fiktiver Kontrastfall: selbst nutzende Eigentümerin (nicht vermietet)",
+    summary:
+      "Rechnung über eine private Badsanierung in der selbst bewohnten Eigentumswohnung (keine Vermietung).",
+    allowedPairs: [{ basis: "vz-empfehlung", duration: "6-jahre" }],
     allowedFilings: ["garantie-objekt", "jahresordner"],
     ruleNote:
-      "Über die 2-jährige gesetzliche UStG-Pflicht hinaus empfiehlt die Verbraucherzentrale Eigentümerinnen und privaten Vermietern, Handwerker- und Dienstleistungsrechnungen 6 Jahre aufzubewahren.",
+      "Über die 2-jährige gesetzliche Pflicht für Privatpersonen (§ 14b Abs. 1 Satz 5 UStG) hinaus empfiehlt die Verbraucherzentrale selbst nutzenden Eigentümerinnen 6 Jahre Aufbewahrung. Achtung für Vermieter: Dauerhafte Wohnungsvermietung gilt umsatzsteuerlich als unternehmerische Tätigkeit (§ 2 UStG; BMF FAQ E-Rechnung) — dort gilt die 8-jährige gesetzliche Pflicht nach § 14b Abs. 1 Satz 1 UStG (nicht nach 6 Jahren vernichten!).",
   },
   {
     id: "kassenbon-laptop",
     title: "3 · Kaufbeleg & Rechnung für neues Arbeits-Notebook",
-    roleContext: "Kaufvertrag privat (Verbrauchsgüterkauf)",
+    roleContext: "Kaufvertrag privat (Verbrauchsgüterkauf, § 438 BGB)",
     summary: "Rechnung über 980 € mit Seriennummer und Kaufdatum für Gewährleistung und Hausrat.",
-    allowedBases: ["bgb-frist", "vz-empfehlung"],
-    allowedDurations: ["2-jahre"],
+    allowedPairs: [
+      { basis: "bgb-frist", duration: "2-jahre" },
+      { basis: "vz-empfehlung", duration: "dauerhaft" },
+    ],
     allowedFilings: ["garantie-objekt"],
     ruleNote:
-      "Mängelansprüche im Kaufrecht verjähren regelmäßig nach 2 Jahren ab Ablieferung (§ 438 Abs. 1 Nr. 3 BGB); für hochwertige Hausrat-Gegenstände empfiehlt die VZ den Beleg auch länger als Wertnachweis.",
+      "Mängelansprüche im Kaufrecht verjähren regelmäßig nach 2 Jahren ab Ablieferung (§ 438 Abs. 1 Nr. 3 BGB). Alternativ empfiehlt die Verbraucherzentrale, Belege zu größeren Anschaffungen dauerhaft für die gesamte Besitzdauer als Wertnachweis aufzubewahren.",
   },
   {
     id: "dach-bauwerk",
-    title: "4 · Rechnung für Dach-Abdichtung an einem Bauwerk (Kontrastfall: 5 Jahre)",
-    roleContext: "Arbeiten / Baumaterial für ein Bauwerk",
-    summary: "Abnahmeprotokoll und Rechnung für die komplette Erneuerung der Dachabdichtung.",
-    allowedBases: ["bgb-frist"],
-    allowedDurations: ["5-jahre", "6-jahre"],
+    title: "4 · Rechnung & Abnahmeprotokoll Dach-Abdichtung (Kontrastfall: Werkvertrag Bauwerk)",
+    roleContext: "Werkvertrag an einem Bauwerk (§ 634a Abs. 1 Nr. 2, Abs. 2 BGB)",
+    summary: "Abnahmeprotokoll und Handwerkerrechnung für die komplette Erneuerung der Dachabdichtung.",
+    allowedPairs: [{ basis: "bgb-frist", duration: "5-jahre" }],
     allowedFilings: ["garantie-objekt"],
     ruleNote:
-      "Bei Bauwerken beträgt die Verjährungsfrist für Mängelansprüche 5 Jahre (§ 438 Abs. 1 Nr. 2 BGB; für Eigentümer empfiehlt die VZ bei Handwerkerrechnungen sogar 6 Jahre).",
+      "Die Erneuerung einer Dachabdichtung ist ein Werkvertrag an einem Bauwerk: Mängelansprüche verjähren nach § 634a Abs. 1 Nr. 2 BGB in 5 Jahren — die Frist beginnt nach § 634a Abs. 2 BGB erst mit der Abnahme (§ 438 BGB regelt dagegen Kaufverträge).",
   },
   {
     id: "kontoauszuege-privat",
     title: "5 · Private Kontoauszüge & Überweisungsbelege (Miete, Strom)",
-    roleContext: "Laufender Privathaushalt Alex & Sam",
+    roleContext: "Laufender Privathaushalt Alex & Sam (§§ 195, 199 Abs. 1 BGB)",
     summary: "Digitale oder gedruckte Kontoauszüge als Zahlungsnachweis für wiederkehrende Kosten.",
-    allowedBases: ["vz-empfehlung", "bgb-frist"],
-    allowedDurations: ["3-jahre"],
+    allowedPairs: [
+      { basis: "vz-empfehlung", duration: "3-jahre" },
+      { basis: "bgb-frist", duration: "3-jahre" },
+    ],
     allowedFilings: ["jahresordner"],
     ruleNote:
-      "Die Verbraucherzentrale empfiehlt für private Kontoauszüge mindestens 3 Jahre analog zur regelmäßigen Verjährungsfrist (§ 195 BGB).",
+      "Die Verbraucherzentrale empfiehlt für private Kontoauszüge mindestens 3 Jahre analog zur regelmäßigen Verjährungsfrist (§ 195 BGB). Wichtig: Die Frist beginnt nach § 199 Abs. 1 BGB erst mit dem Schluss des Jahres, in dem der Anspruch entstanden ist.",
   },
   {
     id: "mietvertrag-auszug",
     title: "6 · Alter Mietvertrag, Übergabeprotokoll & Kautionsnachweis (nach Auszug)",
-    roleContext: "Beendetes Mietverhältnis",
+    roleContext: "Beendetes Mietverhältnis (§§ 195, 199 BGB / VZ)",
     summary: "Mietvertrag, Auszugsprotokoll und letzte Nebenkostenabrechnung der früheren Wohnung.",
-    allowedBases: ["vz-empfehlung", "bgb-frist"],
-    allowedDurations: ["3-jahre"],
+    allowedPairs: [
+      { basis: "vz-empfehlung", duration: "3-jahre" },
+      { basis: "bgb-frist", duration: "3-jahre" },
+    ],
     allowedFilings: ["jahresordner", "garantie-objekt"],
     ruleNote:
-      "Mietverträge, Übergabeprotokolle, Nebenkostenabrechnungen und Kautionsnachweise laut Verbraucherzentrale noch 3 Jahre nach Mietende bzw. Auszug aufbewahren.",
+      "Mietverträge, Übergabeprotokolle, Nebenkostenabrechnungen und Kautionsnachweise laut Verbraucherzentrale noch 3 Jahre nach Mietende bzw. Auszug aufbewahren (regelmäßige Verjährungsfrist §§ 195, 199 Abs. 1 BGB ab Jahresende).",
   },
   {
     id: "geburtsurkunde-zeugnis",
-    title: "7 · Geburtsurkunde, Heiratsurkunde & Abschlusszeugnisse",
-    roleContext: "Personenstands- und Qualifikationsdokumente",
-    summary: "Amtliche Originale für Behörden, Bewerbungen und Familienangelegenheiten.",
-    allowedBases: ["lebensdokument"],
-    allowedDurations: ["dauerhaft"],
+    title: "7 · Geburtsurkunde, Heiratsurkunde & Personenstands-Originale",
+    roleContext: "Abstammungs- und Identitätsdokumente (Verbraucherzentrale)",
+    summary: "Amtliche Originale zu Geburt, Heirat oder Namensänderung für Behörden und Familie.",
+    allowedPairs: [{ basis: "lebensdokument", duration: "dauerhaft" }],
     allowedFilings: ["lebensordner"],
     ruleNote:
-      "Urkunden, Zeugnisse und Sozialversicherungs-/Rentenunterlagen gehören dauerhaft (lebenslang) gut geschützt in den zentralen Lebensordner (Verbraucherzentrale).",
+      "Geburts-, Adoptions-, Heirats- und Namensänderungsurkunden sowie Erbscheine gehören laut Verbraucherzentrale dauerhaft in den Lebensordner (Hinweis: für Abschlusszeugnisse nennt die VZ mindestens 30 Jahre — in der Praxis liegen sie meist dauerhaft mit im Lebensordner).",
   },
   {
     id: "renten-nachweise",
     title: "8 · Jährliche Lohnsteuerbescheinigungen & Rentenversicherungs-Nachweise",
-    roleContext: "Altersvorsorge & Rentenklärung",
+    roleContext: "Altersvorsorge & Rentenklärung (Verbraucherzentrale)",
     summary: "Meldungen zur Sozialversicherung und Jahres-Lohnsteuerbescheinigungen.",
-    allowedBases: ["lebensdokument", "vz-empfehlung"],
-    allowedDurations: ["dauerhaft"],
+    allowedPairs: [
+      { basis: "lebensdokument", duration: "dauerhaft" },
+      { basis: "vz-empfehlung", duration: "dauerhaft" },
+    ],
     allowedFilings: ["lebensordner"],
     ruleNote:
-      "Jährliche Lohnsteuerbescheinigungen und Renten-/Sozialversicherungsnachweise laut Verbraucherzentrale dauerhaft bzw. mindestens bis zum Renteneintritt aufbewahren.",
+      "Sozialversicherungsausweis, Rentenmeldungen, Arbeitsverträge und jährliche Lohnsteuerbescheinigungen laut Verbraucherzentrale dauerhaft bzw. mindestens bis zum Renteneintritt sicher aufbewahren.",
   },
   {
     id: "werbeflyer-katalog",
     title: "9 · Möbelkatalog, Supermarkt-Prospekt & abgelaufener Gutschein",
     roleContext: "Unerwünschte Briefkasten-Post",
     summary: "Ungefragte Werbepost ohne Vertrag, Rechnung oder Frist.",
-    allowedBases: ["keine-frist"],
-    allowedDurations: ["sofort"],
+    allowedPairs: [{ basis: "keine-frist", duration: "sofort" }],
     allowedFilings: ["papierkorb"],
     ruleNote:
       "Ohne Vertrag, Rechnung oder Rechtswirkung direkt an der Tür bzw. am Posteingang ins Altpapier — so wächst erst gar kein Papierstapel.",
@@ -136,13 +148,12 @@ export const DOC_CASES: readonly DocCaseSpec[] = [
   {
     id: "vorsorgevollmacht-eltern",
     title: "10 · Vorsorgevollmacht & Patientenverfügung (Abgrenzung zur Vorsorgemappe)",
-    roleContext: "Notfall- & Vertretungsdokumente (Brücke zu „Alternde Eltern“)",
+    roleContext: "Notfall- & Vertretungsdokumente (Brücke zum geplanten Pfad „Alternde Eltern“)",
     summary: "Unterzeichnete Vorsorgevollmacht und Patientenverfügung für medizinische/rechtliche Notfälle.",
-    allowedBases: ["lebensdokument"],
-    allowedDurations: ["dauerhaft"],
+    allowedPairs: [{ basis: "lebensdokument", duration: "dauerhaft" }],
     allowedFilings: ["vorsorgemappe"],
     ruleNote:
-      "Dauerhaft aufbewahren, aber klar getrennt vom Alltags-Jahresordner in einer für Vertrauenspersonen auffindbaren Vorsorgemappe ablegen (Vertiefung im Lernpfad „Alternde Eltern“).",
+      "Dauerhaft aufbewahren (Verbraucherzentrale), aber klar getrennt vom Alltags-Jahresordner in einer für Vertrauenspersonen auffindbaren Vorsorgemappe ablegen (Vertiefung im geplanten Schwester-Lernpfad „Alternde Eltern“).",
   },
 ];
 
@@ -157,6 +168,7 @@ export interface DocsLabResult {
   readonly docCase: DocCaseSpec;
   readonly basisOk: boolean;
   readonly durationOk: boolean;
+  readonly pairOk: boolean;
   readonly filingOk: boolean;
   readonly allOk: boolean;
   readonly issues: readonly string[];
@@ -179,8 +191,15 @@ export function evaluateDocs(input: DocsLabInput): DocsLabResult {
   const issues: string[] = [];
   const notes: string[] = [];
 
-  const basisOk = c.allowedBases.includes(input.basis);
-  const durationOk = c.allowedDurations.includes(input.duration);
+  const allowedBases = c.allowedPairs.map((p) => p.basis);
+  const allowedDurations = c.allowedPairs.map((p) => p.duration);
+
+  const basisOk = allowedBases.includes(input.basis);
+  const pairOk = c.allowedPairs.some(
+    (p) => p.basis === input.basis && p.duration === input.duration,
+  );
+  // When basis is valid, duration must match THAT basis as a pair; otherwise show whether duration fits any valid rule
+  const durationOk = basisOk ? pairOk : allowedDurations.includes(input.duration);
   const filingOk = c.allowedFilings.includes(input.filing);
 
   if (!basisOk) {
@@ -190,51 +209,59 @@ export function evaluateDocs(input: DocsLabInput): DocsLabResult {
       );
     } else if (c.id === "handwerker-eigentuemer") {
       issues.push(
-        "Für Eigentümer und private Vermieter geht die 6-Jahres-Frist über § 14b UStG (2 Jahre) hinaus — sie ist eine wichtige Praxisempfehlung der Verbraucherzentrale.",
+        "Bei der selbst bewohnten Eigentumswohnung geht die 6-Jahres-Frist über § 14b Abs. 1 Satz 5 UStG (2 Jahre) hinaus — sie ist eine Praxisempfehlung der Verbraucherzentrale. (Hinweis: Für Vermieter gelten 8 Jahre gesetzliche Pflicht nach § 14b Abs. 1 Satz 1 UStG.)",
       );
-    } else if (c.allowedBases.includes("lebensdokument")) {
+    } else if (c.id === "dach-bauwerk") {
+      issues.push(
+        "Die Dachabdichtung ist ein Werkvertrag an einem Bauwerk: Maßgeblich ist die 5-jährige zivilrechtliche Verjährungsfrist nach § 634a Abs. 1 Nr. 2 BGB ab Abnahme.",
+      );
+    } else if (allowedBases.includes("lebensdokument")) {
       issues.push(
         "Dieses Dokument ist ein dauerhaft wichtiges Lebens- bzw. Vorsorgedokument — keine kurzfristige Verjährungs- oder Werbepost.",
       );
-    } else if (c.allowedBases.includes("keine-frist")) {
+    } else if (allowedBases.includes("keine-frist")) {
       issues.push(
         "Werbepost und alte Kataloge haben weder gesetzliche Pflicht noch Verjährungsfrist — sofort aussortieren!",
       );
     } else {
       issues.push(
-        "Trenne sauber zwischen gesetzlicher Pflicht (§ 14b UStG), zivilrechtlicher Verjährung/Gewährleistung (§§ 195, 438 BGB) und Verbraucherzentrale-Empfehlung.",
+        "Trenne sauber zwischen gesetzlicher Pflicht (§ 14b UStG), zivilrechtlicher Verjährung/Gewährleistung (§§ 195, 199, 438, 634a BGB) und Verbraucherzentrale-Empfehlung.",
       );
     }
   }
 
   if (!durationOk) {
-    if (input.duration === "sofort" && !c.allowedDurations.includes("sofort")) {
+    if (input.duration === "sofort" && !allowedDurations.includes("sofort")) {
       issues.push(
         "Vorsicht — nicht sofort wegwerfen! Dieses Dokument trägt eine konkrete Aufbewahrungspflicht, Gewährleistungs- oder Nachweisfrist.",
       );
+    } else if (c.id === "kassenbon-laptop" && basisOk && !pairOk) {
+      issues.push(
+        "Grundlage und Frist passen nicht als Paar zusammen: Für die BGB-Kaufgewährleistung (§ 438 BGB) gelten 2 Jahre ab Ablieferung; die VZ-Empfehlung für größere Anschaffungen lautet dauerhaft für die Besitzdauer.",
+      );
     } else if (c.id === "handwerker-mieter") {
       issues.push(
-        "Nach § 14b UStG beträgt die gesetzliche Mindestfrist für Privatpersonen genau 2 Jahre (ab Schluss des Kalenderjahres der Rechnungsstellung).",
+        "Nach § 14b Abs. 1 Satz 5 UStG beträgt die gesetzliche Mindestfrist für Privatpersonen genau 2 Jahre (ab Schluss des Kalenderjahres der Rechnungsstellung).",
       );
     } else if (c.id === "handwerker-eigentuemer") {
       issues.push(
-        "Für Eigentümer und private Vermieter empfiehlt die Verbraucherzentrale bei Handwerkerrechnungen 6 Jahre (nicht nur 2 Jahre).",
+        "Für selbst nutzende Eigentümerinnen empfiehlt die Verbraucherzentrale bei Handwerkerrechnungen 6 Jahre (über die 2-jährige Privat-Mindestpflicht hinaus).",
       );
     } else if (c.id === "dach-bauwerk") {
       issues.push(
-        "Bei Bauwerken beträgt die zivilrechtliche Mängelverjährung 5 Jahre (§ 438 Abs. 1 Nr. 2 BGB; Eigentümer-Empfehlung der VZ: 6 Jahre) — 2 Jahre wären zu kurz!",
+        "Im Werkvertragsrecht beträgt die Verjährungsfrist für Mängelansprüche an einem Bauwerk genau 5 Jahre ab Abnahme (§ 634a Abs. 1 Nr. 2, Abs. 2 BGB) — weder 2 Jahre noch 6 Jahre passen zu dieser BGB-Norm!",
       );
-    } else if (c.allowedDurations.includes("dauerhaft")) {
+    } else if (allowedDurations.includes("dauerhaft") && !allowedDurations.includes("2-jahre")) {
       issues.push(
-        "Urkunden, Rentennachweise und Vorsorgedokumente werden dauerhaft (lebenslang) aufbewahrt — eine befristete Vernichtung nach 2–6 Jahren riskiert unersetzliche Nachweise.",
+        "Personenstandsurkunden, Rentennachweise und Vorsorgedokumente werden dauerhaft aufbewahrt — eine befristete Vernichtung nach 2–6 Jahren riskiert unersetzliche Nachweise.",
       );
-    } else if (c.allowedDurations.includes("3-jahre")) {
+    } else if (allowedDurations.includes("3-jahre")) {
       issues.push(
-        "Orientierung an der regelmäßigen Verjährungsfrist (§ 195 BGB) bzw. VZ-Empfehlung: mindestens 3 Jahre aufbewahren.",
+        "Orientierung an der regelmäßigen Verjährungsfrist (§§ 195, 199 Abs. 1 BGB ab Jahresende) bzw. VZ-Empfehlung: mindestens 3 Jahre aufbewahren.",
       );
-    } else if (c.allowedDurations.includes("2-jahre")) {
+    } else if (allowedDurations.includes("2-jahre")) {
       issues.push(
-        "Für reguläre Kauf-Mängelansprüche (§ 438 Abs. 1 Nr. 3 BGB) gilt die 2-Jahres-Mindestfrist ab Ablieferung.",
+        "Für reguläre Kauf-Mängelansprüche (§ 438 Abs. 1 Nr. 3 BGB) gilt die 2-Jahres-Mindestfrist ab Ablieferung (oder als VZ-Empfehlung für wertvolle Anschaffungen dauerhaft für die Besitzdauer).",
       );
     } else {
       issues.push("Werbepost braucht keine Aufbewahrungsfrist — sofort entsorgen.");
@@ -248,13 +275,16 @@ export function evaluateDocs(input: DocsLabInput): DocsLabResult {
       );
     } else if (c.id === "vorsorgevollmacht-eltern") {
       issues.push(
-        "Abgrenzung beachten: Vorsorgevollmacht und Patientenverfügung gehören separat und auffindbar in die Vorsorgemappe (Thema „Alternde Eltern“), nicht versteckt im Alltagsordner.",
+        "Abgrenzung beachten: Vorsorgevollmacht und Patientenverfügung gehören separat und auffindbar in die Vorsorgemappe (geplanter Pfad „Alternde Eltern“), nicht versteckt im Alltagsordner.",
       );
     } else if (c.allowedFilings.includes("lebensordner")) {
       issues.push(
-        "Originale wie Urkunden, Zeugnisse und Rentennachweise gehören sicher in den dauerhaften Lebensordner (getrennt von befristeten Jahresbelegen).",
+        "Originale wie Personenstandsurkunden und Rentennachweise gehören sicher in den dauerhaften Lebensordner (getrennt von befristeten Jahresbelegen).",
       );
-    } else if (c.allowedFilings.includes("garantie-objekt") && !c.allowedFilings.includes("jahresordner")) {
+    } else if (
+      c.allowedFilings.includes("garantie-objekt") &&
+      !c.allowedFilings.includes("jahresordner")
+    ) {
       issues.push(
         "Kauf-, Garantie- und Bauwerksbelege am besten gebündelt in der Garantie-/Objektmappe ablegen, damit sie bei Reklamation oder Hausrat-Schaden sofort griffbereit sind.",
       );
@@ -269,15 +299,16 @@ export function evaluateDocs(input: DocsLabInput): DocsLabResult {
     }
   }
 
-  const allOk = basisOk && durationOk && filingOk;
+  const allOk = pairOk && filingOk;
   if (allOk) {
-    notes.push("Sauber eingeordnet: Rechtsgrundlage, Mindestfrist und Ablageort passen exakt zusammen.");
+    notes.push("Stimmig zugeordnet: Grundlage, passende Frist und Ablageort greifen sauber ineinander.");
   }
 
   return {
     docCase: c,
     basisOk,
     durationOk,
+    pairOk,
     filingOk,
     allOk,
     issues,
@@ -301,7 +332,7 @@ export function evaluateDocsGoals(input: DocsLabInput): readonly LabGoalStatus[]
     {
       id: "owner-vs-private-contrast",
       label:
-        "Kontrastfall Eigentümer/Bauwerk lösen: Fall 2 (Eigentümer/Vermieter, 6 Jahre VZ) oder Fall 4 (Bauwerk, 5 Jahre § 438 BGB) vollständig korrekt ablegen.",
+        "Kontrastfall Eigentum/Bauwerk lösen: Fall 2 (selbst bewohnte Eigentumswohnung, 6 Jahre VZ) oder Fall 4 (Werkvertrag Bauwerk, 5 Jahre § 634a BGB) als stimmiges Paar ablegen.",
       reached:
         (input.caseId === "handwerker-eigentuemer" || input.caseId === "dach-bauwerk") &&
         ev.allOk,

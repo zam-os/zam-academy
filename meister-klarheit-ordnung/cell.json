@@ -120,7 +120,12 @@
     {
       "uri": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
       "checked": "2026-12-21",
-      "label": "BfR (2023) · Risiko Vergiftungsunfälle bei Kindern"
+      "label": "BfR (2017) · Risiko Vergiftungsunfälle bei Kindern"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "checked": "2026-12-21",
+      "label": "BfR · Korrektes Kühlen von Lebensmitteln im Privathaushalt"
     },
     {
       "uri": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
@@ -148,9 +153,24 @@
       "label": "§ 195 BGB · Regelmäßige Verjährungsfrist (3 Jahre)"
     },
     {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__199.html",
+      "checked": "2026-12-21",
+      "label": "§ 199 BGB · Beginn der regelmäßigen Verjährungsfrist (Schluss des Jahres)"
+    },
+    {
       "uri": "https://www.gesetze-im-internet.de/bgb/__438.html",
       "checked": "2026-12-21",
-      "label": "§ 438 BGB · Verjährung der Mängelansprüche (2 / 5 Jahre)"
+      "label": "§ 438 BGB · Verjährung der Mängelansprüche im Kaufrecht (2 / 5 Jahre)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__634a.html",
+      "checked": "2026-12-21",
+      "label": "§ 634a BGB · Verjährung der Mängelansprüche im Werkvertragsrecht (2 / 5 Jahre ab Abnahme)"
+    },
+    {
+      "uri": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+      "checked": "2026-12-21",
+      "label": "BMF · FAQ E-Rechnung (Vermieter § 2 UStG & 8-Jahres-Pflicht § 14b UStG)"
     },
     {
       "uri": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296",
@@ -168,9 +188,19 @@
       "label": "BSI · Datensicherung und Datenverlust"
     },
     {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/Datensicherung-wie-geht-das/datensicherung-wie-geht-das_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Datensicherung – wie geht das? (räumliche Trennung & Turnus)"
+    },
+    {
       "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
       "checked": "2026-12-21",
       "label": "BSI · Sichere Passwörter erstellen (Passwortmanager & 2FA)"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Vergleich gängiger Verfahren der 2FA (TOTP/SMS vs. Passkeys)"
     },
     {
       "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html",
@@ -2204,19 +2234,19 @@
           "sample_solution": "Ein einziger sichtbarer Eingang begrenzt den Bestand (WIP-Limit) und stellt sicher, dass kein Schreiben übersehen wird.",
           "choice_distractors": [
             {
-              "text": "Alle Briefe ungeöffnet in vier verschiedenen Schubladen nach Raumfarbe verteilen.",
-              "reason": "Erzeugt verdeckte Mehrfach-Eingänge, in denen Fristen verloren gehen."
+              "text": "Briefe je nach Thema getrennt im Flur, in der Küche und im Arbeitszimmer ablegen.",
+              "reason": "Erzeugt verdeckte Mehrfach-Eingänge, in denen Fristen leicht untergehen."
             },
             {
-              "text": "Jeden Werbeflyer einzeln lochen und erst am Jahresende gemeinsam öffnen.",
-              "reason": "Bläht den Papierstapel unnötig auf und verzögert wichtige Fristen."
+              "text": "Jeden eingehenden Brief samt Beilagen noch ungeprüft im Flur vollständig abheften.",
+              "reason": "Erhöht die Reibung im Alltag und verhindert eine schnelle Frist-Triage."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
               "Werbung direkt am Briefkasten aussortieren und echte Post in genau einer sichtbaren Postschale sammeln.",
-              "Alle ungeöffneten Briefe und Prospekte gemischt auf drei Tische in der Wohnung verteilen."
+              "Ungeöffnete Post nach Zimmern getrennt an mehreren Stellen ablegen und erst am Monatsende sichten."
             ],
             "correct_index": 0
           }
@@ -2234,19 +2264,19 @@
           "sample_solution": "Drohen Mahn-, Kündigungs- oder Behördenfristen, wird sofort gehandelt oder terminiert; alles andere wartet entspannt auf das Wochen-Review.",
           "choice_distractors": [
             {
-              "text": "Wie dick ist der Umschlag und welche Farbe hat das Papier des Absenders?",
-              "reason": "Bewertet Äußerlichkeiten statt realer Konsequenz und Frist."
+              "text": "In welcher chronologischen Eingangsreihenfolge lagen die Briefe im Briefkasten?",
+              "reason": "Priorisiert zufällige Eingangszeiten statt echter Frist-Konsequenzen."
             },
             {
-              "text": "Habe ich gerade Lust, heute alle älteren Aktenordner im Regal komplett neu zu sortieren?",
-              "reason": "Koppelt wichtige Fristen an Stimmung statt an klare Konsequenzen."
+              "text": "Habe ich heute Abend noch genug Zeit, alle älteren Ordner gleich mit zu sortieren?",
+              "reason": "Koppelt wichtige Fristen an Tagesenergie statt an klare Konsequenzen."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
               "Was passiert konkret, wenn ich mit diesem Schreiben oder dieser Aufgabe bis Sonntag warte?",
-              "Welcher Brief sieht heute besonders bunt aus und liegt zufällig ganz oben auf dem Stapel?"
+              "Welches Schreiben liegt zufällig ganz oben und lässt sich heute am bequemsten abheften?"
             ],
             "correct_index": 0
           }
@@ -2283,7 +2313,7 @@
           "concept": "Sofort am Briefkasten oder an der Wohnungstür direkt ins Altpapier, bevor sie die Postschale erreichen.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
           "materiality": "material",
-          "sample_solution": "Zufluss-Kontrolle am Eingang halbiert den sichtbaren Papierberg, ohne spätere Sortierzeit zu kosten.",
+          "sample_solution": "Zufluss-Kontrolle am Eingang reduziert den sichtbaren Papierstapel spürbar, ohne spätere Sortierzeit zu kosten.",
           "choice_distractors": [
             {
               "text": "Erst nach drei Jahren gemeinsam mit privaten Kontoauszügen im Jahresordner.",
@@ -2329,26 +2359,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Du lässt als Privatperson dein Bad reparieren. Wie lange gilt die gesetzliche Pflicht für die Handwerkerrechnung nach § 14b UStG?",
-          "concept": "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung; Eigentümer sollten laut VZ 6 Jahre behalten.",
+          "question": "Du lässt als Privatperson dein Bad reparieren. Wie lange gilt die gesetzliche Pflicht für die Handwerkerrechnung nach § 14b Abs. 1 Satz 5 UStG?",
+          "concept": "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung für Privatpersonen im nichtunternehmerischen Bereich.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
           "materiality": "material",
-          "sample_solution": "§ 14b Abs. 1 Satz 5 UStG verpflichtet Privatpersonen bei Grundstücksleistungen zu 2 Jahren; die Verbraucherzentrale empfiehlt Eigentümern und privaten Vermietern 6 Jahre.",
+          "sample_solution": "§ 14b Abs. 1 Satz 5 UStG verpflichtet Privatpersonen bei Grundstücksleistungen zu 2 Jahren ab Schluss des Kalenderjahres. (Abgrenzung: Selbst nutzenden Eigentümern empfiehlt die VZ 6 Jahre; Vermieter gelten nach § 2 UStG / BMF als Unternehmer mit 8 Jahren Pflicht nach Satz 1.)",
           "choice_distractors": [
             {
-              "text": "Privatpersonen haben keine Pflicht und dürfen Handwerkerrechnungen nach Zahlung sofort wegwerfen.",
+              "text": "Privatpersonen haben im UStG gar keine Pflicht und dürfen Handwerkerrechnungen nach Zahlung sofort entsorgen.",
               "reason": "Übergeht die ausdrückliche gesetzliche Pflicht in § 14b Abs. 1 Satz 5 UStG."
             },
             {
-              "text": "Alle privaten Rechnungen unterliegen pauschal einer gesetzlichen Pflicht von genau dreißig Jahren.",
-              "reason": "Verwechselt allgemeine private Belege mit außergewöhnlichen Langzeitfristen."
+              "text": "Gesetzlich genau sechs Jahre ab Rechnungsdatum für Mieterinnen, Eigentümer und Vermieter gleichermaßen.",
+              "reason": "Verwechselt die VZ-Empfehlung für selbst nutzende Eigentümer mit der gesetzlichen 2- bzw. 8-Jahres-Pflicht."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung; Eigentümer sollten laut VZ 6 Jahre behalten.",
-              "Privatpersonen müssen Handwerkerrechnungen rund um ein Grundstück gesetzlich gar nicht aufbewahren."
+              "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung für Privatpersonen im nichtunternehmerischen Bereich.",
+              "Drei Jahre ab dem Tag der Überweisung für alle privaten Haushalts- und Mietrechnungen."
             ],
             "correct_index": 0
           }
@@ -2359,26 +2389,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche zwei Verjährungsfristen für Mängelansprüche unterscheidet § 438 BGB bei normalen Käufen gegenüber Bauwerken?",
-          "concept": "Regelmäßig zwei Jahre ab Ablieferung bei normalen Käufen und fünf Jahre bei Bauwerken.",
+          "question": "Welche zwei Verjährungsfristen für Mängelansprüche unterscheidet das BGB im Kaufrecht (§ 438) und Werkvertragsrecht (§ 634a) bei normalen Sachen gegenüber Bauwerken?",
+          "concept": "Regelmäßig zwei Jahre bei beweglichen Sachen und fünf Jahre bei einem Bauwerk.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
           "materiality": "material",
-          "sample_solution": "Kaufbelege sollten daher mindestens 2 Jahre (für wertvolle Hausrat-Gegenstände gern länger) und Bauwerks-Unterlagen mindestens 5 Jahre aufbewahrt werden.",
+          "sample_solution": "Im Kaufrecht (§ 438 BGB) ab Ablieferung, im Werkvertragsrecht für Handwerker- und Bauarbeiten (§ 634a Abs. 1 Nr. 1–2, Abs. 2 BGB) ab Abnahme; Belege zu größeren Hausrat-Anschaffungen empfiehlt die VZ sogar für die gesamte Besitzdauer.",
           "choice_distractors": [
             {
-              "text": "Regelmäßig sechs Monate bei normalen Käufen und zwölf Monate bei großen Bauwerken.",
-              "reason": "Unterschätzt beide gesetzlichen Gewährleistungsfristen nach § 438 BGB deutlich."
+              "text": "Regelmäßig ein Jahr bei beweglichen Sachen und drei Jahre bei einem Bauwerk.",
+              "reason": "Unterschätzt beide zivilrechtlichen Mängelverjährungsfristen im BGB."
             },
             {
-              "text": "Einheitlich ein Jahr für alle Gegenstände unabhängig davon, ob es ein Bauwerk ist.",
-              "reason": "Ignoriert die wichtige 5-Jahres-Frist bei Bauwerken."
+              "text": "Einheitlich drei Jahre ab Jahresende für jeden Kauf- und Bauwerks-Werkvertrag.",
+              "reason": "Verwechselt die regelmäßige Verjährungsfrist (§ 195 BGB) mit §§ 438 und 634a BGB."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Regelmäßig zwei Jahre ab Ablieferung bei normalen Käufen und fünf Jahre bei Bauwerken.",
-              "Einheitlich genau ein Jahr für alle Kaufverträge und für sämtliche Bauwerke."
+              "Regelmäßig zwei Jahre bei beweglichen Sachen und fünf Jahre bei einem Bauwerk.",
+              "Einheitlich drei Jahre für alle Kauf- und Werkverträge unabhängig von Bauwerken."
             ],
             "correct_index": 0
           }
@@ -2390,10 +2420,10 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Wie lange empfiehlt die Verbraucherzentrale private Kontoauszüge sowie alte Mietverträge und Übergabeprotokolle nach Auszug zu behalten?",
-          "concept": "Mindestens drei Jahre analog zur regelmäßigen Verjährungsfrist nach § 195 BGB.",
+          "concept": "Mindestens drei Jahre ab Schluss des Jahres analog zur regelmäßigen Verjährungsfrist nach §§ 195 und 199 BGB.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
           "materiality": "material",
-          "sample_solution": "Private Kontoauszüge 3 Jahre sowie Mietvertrag, Übergabeprotokoll, Nebenkostenabrechnung und Kautionsnachweis noch 3 Jahre nach Mietende aufbewahren.",
+          "sample_solution": "Die 3-jährige regelmäßige Verjährungsfrist beginnt nach § 199 Abs. 1 BGB erst mit dem Schluss des Jahres; Mietvertrag, Übergabeprotokoll, Nebenkostenabrechnung und Kautionsnachweis empfiehlt die VZ noch 3 Jahre nach Mietende.",
           "choice_distractors": [
             {
               "text": "Höchstens vier Wochen nach der Überweisung oder direkt bis zum Tag der Schlüsselübergabe.",
@@ -2411,11 +2441,11 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Welche Dokumente gehören dauerhaft in den Lebensordner — und wie grenzt du Vorsorgevollmachten sauber davon ab?",
-          "concept": "Urkunden, Zeugnisse und Rentennachweise dauerhaft in den Lebensordner; Vollmachten separat in die Vorsorgemappe.",
+          "question": "Welche Dokumente gehören laut Verbraucherzentrale dauerhaft in den Lebensordner — und wie grenzt du Vorsorgevollmachten sauber davon ab?",
+          "concept": "Personenstandsurkunden und Rentennachweise dauerhaft in den Lebensordner; Vollmachten separat in die Vorsorgemappe.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
           "materiality": "material",
-          "sample_solution": "Geburts-/Heiratsurkunden, Zeugnisse und Rentennachweise bleiben lebenslang im Lebensordner; Vorsorgevollmacht und Patientenverfügung liegen auffindbar in der separaten Vorsorgemappe.",
+          "sample_solution": "Geburts-/Heiratsurkunden, Erbscheine, Sozialversicherungs- und Rentennachweise bleiben laut VZ dauerhaft im Lebensordner (für Abschlusszeugnisse nennt die VZ mindestens 30 Jahre, in der Praxis bleiben sie meist ebenfalls dauerhaft); Vorsorgevollmacht und Patientenverfügung liegen auffindbar in der separaten Vorsorgemappe.",
           "choice_distractors": [
             {
               "text": "Urkunden und Vollmachten gemeinsam nach zwei Jahren zusammen mit Werbepost entsorgen.",
@@ -2468,19 +2498,19 @@
           "sample_solution": "Priorisiere statt nach Absendertyp immer nach Konsequenz und Frist: BBK-Warn-App NINA und echte Notfallkontakte bleiben aktiv, Dauer-Rauschen bleibt stumm.",
           "choice_distractors": [
             {
-              "text": "Die Warn-App NINA verschickt amtliche Warnungen ausschließlich per Papierpost.",
-              "reason": "Verkennt die Funktion von NINA als sofortige mobile Bevölkerungsschutz-App."
+              "text": "Die Warn-App NINA sendet amtliche Gefahrenmeldungen grundsätzlich nur als abendliche Zusammenfassung.",
+              "reason": "Verkennt die Funktion von NINA als zeitkritische Echtzeit-Warn-App des BBK."
             },
             {
-              "text": "Gruppenchats lösen im Gegensatz zu Warn-Apps grundsätzlich keinerlei Unterbrechungsstress aus.",
-              "reason": "Ignoriert experimentelle Befunde zu Unterbrechungen und Push-Reizen."
+              "text": "Nachrichten von bekannten Kontakten unterbrechen die Konzentration deutlich weniger als Systemmeldungen.",
+              "reason": "Ignoriert experimentelle Befunde zu Unterbrechungsstress durch häufige Chat-Pushes."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
               "Sie schaltet amtliche Warn-Apps wie NINA stumm und lässt belanglose Gruppenchats weiter unterbrechen.",
-              "Automatische Warn-Apps wie NINA senden ohnehin erst nach sieben Tagen eine Zusammenfassung."
+              "Nachrichten von menschlichen Kontakten haben immer höhere Dringlichkeit als amtliche App-Warnungen."
             ],
             "correct_index": 0
           }
@@ -2522,10 +2552,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Was unterscheidet die empirische Evidenz zu aktiven Push-Unterbrechungen von der bloßen passiven Präsenz eines lautlosen Handys?",
-          "concept": "Aktive Unterbrechungen erhöhen Stress und Unaufmerksamkeit klar; bloße passive Präsenz zeigt keinen robusten Gesamteffekt.",
+          "concept": "Aktive Push-Unterbrechungen belasten klar; bloße passive Präsenz zeigt nur beim Arbeitsgedächtnis einen kleinen negativen Effekt.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
           "materiality": "material",
-          "sample_solution": "Mark et al. (2008) und Kushlev et al. (2016) zeigen klare Belastungen durch aktive Unterbrechungen/Pushes, während Parry (2024) den reinen Brain-Drain-Effekt stark relativiert.",
+          "sample_solution": "Mark et al. (2008) und Kushlev et al. (2016) zeigen deutliche Effekte aktiver Unterbrechungen/Pushes; Parry (2024; k = 56) fand für passive Handy-Präsenz über die meisten Bereiche keinen robusten Gesamteffekt, jedoch einen kleinen negativen Effekt auf die Arbeitsgedächtniskapazität.",
           "choice_distractors": [
             {
               "text": "Häufige Push-Banner fördern tiefe Konzentration, während lautlose Smartphones das Denken blockieren.",
@@ -2623,26 +2653,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welche Kombination empfiehlt das BSI gegen Passwort-Leaks und Phishing bei wichtigen Online-Konten?",
-          "concept": "Einmalige lange Passwörter im Passwortmanager kombiniert mit 2FA oder phishingresistenten Passkeys.",
+          "question": "Welche Kombination schützt wichtige Online-Konten laut BSI-2FA-Bewertung sowohl gegen Passwort-Leaks als auch gegen Echtzeit-Phishing?",
+          "concept": "Einmalige lange Passwörter im Passwortmanager kombiniert mit phishingresistenten Passkeys.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
           "materiality": "material",
-          "sample_solution": "Einmalige Passwörter stoppen Credential Stuffing nach Datenlecks; 2FA-Apps und besonders FIDO-Passkeys bieten hohen Schutz vor Phishing (BSI).",
+          "sample_solution": "Einmalige Passwörter stoppen Credential Stuffing nach Datenlecks; laut BSI („Vergleich gängiger Verfahren der 2FA“) schützen SMS-TAN und TOTP-Apps nicht gegen Echtzeit-Phishing — erst Passkeys sind gegen übliche Phishing-Angriffe resistent.",
           "choice_distractors": [
             {
-              "text": "Dasselbe kurze Lieblingspasswort für alle Dienste ohne zweiten Faktor verwenden.",
-              "reason": "Macht sämtliche Konten nach einem einzigen fremden Datenleck angreifbar."
+              "text": "Einmalige Passwörter kombiniert mit SMS-TAN oder TOTP-App als angeblich vollständigem Echtzeit-Phishingschutz.",
+              "reason": "Übersieht die BSI-Bewertung, dass SMS-TAN und TOTP über Echtzeit-Proxies abgefangen werden können."
             },
             {
-              "text": "Alle Zugangsdaten ungeschützt als öffentliche Notiz teilen und auf 2FA verzichten.",
-              "reason": "Entfernt jede wirksame Barriere gegen Kontoübernahmen."
+              "text": "Dasselbe lange Lieblingspasswort mit regelmäßigem Wechsel alle 90 Tage ganz ohne zweiten Faktor.",
+              "reason": "Macht alle Konten nach einem einzelnen Datenleck angreifbar."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Einmalige lange Passwörter im Passwortmanager kombiniert mit 2FA oder phishingresistenten Passkeys.",
-              "Ein einheitliches kurzes Passwort für alle Konten ganz ohne Zwei-Faktor-Schutz."
+              "Einmalige lange Passwörter im Passwortmanager kombiniert mit phishingresistenten Passkeys.",
+              "SMS-TAN oder Authenticator-App allein bieten denselben Echtzeit-Phishingschutz wie Passkeys."
             ],
             "correct_index": 0
           }
@@ -2657,15 +2687,15 @@
           "concept": "Bei Verlust oder Diebstahl des Smartphones verschwinden Zugang und Wiederherstellungscode gleichzeitig.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
           "materiality": "material",
-          "sample_solution": "Das BSI empfiehlt, Geräteverlust vorab mitzudenken: Wiederherstellungscodes getrennt und offline verwahren, ein Zweitgerät nutzen oder einen zweiten FIDO2-Stick hinterlegen.",
+          "sample_solution": "Das BSI rät bei Passkeys zu lokalen/Cloud-Backups oder einem zweiten FIDO2-Stick sowie zu sicheren Wiederherstellungsmechanismen; als bewährte Praxisregel gehören ausgedruckte Notfallcodes zusätzlich getrennt und offline verwahrt.",
           "choice_distractors": [
             {
-              "text": "Screenshots verbrauchen auf modernen Smartphones zu viel Speicherplatz für PDF-Dateien.",
-              "reason": "Verfehlt das eigentliche Risiko der gleichzeitigen Kontosperre bei Diebstahl."
+              "text": "Screenshots von Wiederherstellungscodes verlieren nach dreißig Tagen automatisch ihre Gültigkeit.",
+              "reason": "Verfehlt das eigentliche Risiko der gleichzeitigen Kontosperre bei Geräteverlust."
             },
             {
-              "text": "Wiederherstellungscodes funktionieren grundsätzlich nur dann, wenn sie im Handy-Fotoalbum liegen.",
-              "reason": "Kehrt die Sicherheitsregel der getrennten Offline-Aufbewahrung um."
+              "text": "Eine einfache E-Mail-Wiederherstellung ersetzt einen verlorenen zweiten Faktor immer genauso sicher.",
+              "reason": "Übersieht die BSI-Warnung vor schwachen einstufigen Wiederherstellungsmechanismen."
             }
           ]
         },
@@ -2679,15 +2709,15 @@
           "concept": "Drei Kopien der Daten auf zwei verschiedenen Medien, davon eine an einem externen, räumlich getrennten Ort.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
           "materiality": "material",
-          "sample_solution": "Das BSI empfiehlt privat regelmäßige, externe und räumlich getrennte Sicherungen; die 3-2-1-Regel konkretisiert dies (u. a. dokumentiert in den Hilfsmitteln zu BSI-Standard 200-4 BCM).",
+          "sample_solution": "Das BSI empfiehlt privat regelmäßige, externe und räumlich getrennte Sicherungen („Datensicherung – wie geht das?“); die 3-2-1-Regel konkretisiert dies (u. a. dokumentiert in den Hilfsmitteln zu BSI-Standard 200-4 BCM).",
           "choice_distractors": [
             {
-              "text": "Drei Passwörter, zwei Bildschirme und ein dauerhaft angeschlossener USB-Stick im Laptop.",
-              "reason": "Verwechselt die Datensicherungs-Regel mit beliebiger Hardware-Ausstattung."
+              "text": "Drei verschiedene Cloud-Sync-Ordner auf demselben Laptop ohne externe Offline-Festplatte.",
+              "reason": "Bietet weder echte Medienvielfalt noch Schutz gegen synchronisierte Ransomware."
             },
             {
-              "text": "Drei Stunden Wartezeit, zwei Antivirenprogramme und ein einzelner lokaler Ordner.",
-              "reason": "Bietet weder Medienvielfalt noch räumliche Trennung bei Brand oder Diebstahl."
+              "text": "Zwei lokale Ordner auf derselben Festplatte und eine dauerhaft angesteckte USB-Platte daneben.",
+              "reason": "Fehlt die räumliche Trennung und die Trennung vom Netz gegen Ransomware."
             }
           ]
         }
@@ -2786,10 +2816,10 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Welche nüchterne Frage deckt verborgene Mental-Load-Lücken in Partnerschaft, Familie oder WG ohne Schuldzuweisungen auf?",
-          "concept": "Welche laufenden Planungs- und Überwachungsschritte bleiben liegen, wenn eine Person eine Woche ausfällt?",
+          "concept": "Welche Planungs- und Ausführungsschritte bleiben liegen, wenn eine Person eine Woche ausfällt?",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
           "materiality": "material",
-          "sample_solution": "Der Ausfall-Stresstest macht konkrete Lücken objektiv sichtbar und zeigt, wo eine kurze Übergabe-Checkliste am Wochenboard fehlt.",
+          "sample_solution": "Der Ausfall-Stresstest prüft alle vier kognitiven Phasen und die Ausführung objektiv und zeigt, wo eine kurze Übergabe-Checkliste für vorübergehende Vertretung fehlt.",
           "choice_distractors": [
             {
               "text": "Wer hat im letzten Jahr insgesamt öfter über Unordnung im Flur gesprochen?",
@@ -2862,26 +2892,26 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 3,
-          "question": "Im Kühlschrank steht älterer Joghurt (MHD in 10 Tagen) neben heute gekauftem Geflügel (Verbrauchsdatum morgen). Was gehört nach vorn?",
-          "concept": "Das Geflügel mit Verbrauchsdatum morgen, denn das Verbrauchsdatum schlägt immer das Kaufdatum.",
+          "question": "Im Kühlschrank liegt älterer Joghurt (MHD in 10 Tagen) neben heute gekauftem rohem Geflügel (Verbrauchsdatum morgen). Was wird zuerst verbraucht und wo lagert das rohe Geflügel sicher?",
+          "concept": "Das Geflügel zuerst verbrauchen, aber abgedeckt im untersten Kaltfach über dem Gemüsefach oder im 0-°C-Fach lagern.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
           "materiality": "material",
-          "sample_solution": "Empfindliche Lebensmittel mit Verbrauchsdatum („zu verbrauchen bis“) dürfen laut BZfE nach Ablauf nicht mehr gegessen werden — sie stehen stets vor der normalen FIFO-Reihenfolge.",
+          "sample_solution": "Das Verbrauchsdatum entscheidet beim Kochen vor dem Kaufdatum (BZfE); als sicherer Lagerort für rohes Fleisch, Geflügel und Fisch gilt laut BfR jedoch das kälteste unterste Fach (über dem Gemüsefach) bzw. 0-°C-Fach, abgedeckt gegen Abtropfen.",
           "choice_distractors": [
             {
-              "text": "Streng der älter gekaufte Joghurt, denn Kaufdatum darf beim FIFO niemals geändert werden.",
-              "reason": "Missachtet die lebensmittelhygienische Ausnahme beim Verbrauchsdatum."
+              "text": "Das rohe Geflügel offen nach vorn ins Zuerst-verbrauchen-Fach auf Augenhöhe über andere Speisen legen.",
+              "reason": "Missachtet die BfR-Kühlregel gegen Abtropfen von Fleischsaft und zu warme obere Fächer."
             },
             {
-              "text": "Beide Produkte sind gleich zu behandeln, denn MHD und Verbrauchsdatum bedeuten dasselbe.",
-              "reason": "Verwechselt Qualitätsgarantie (MHD) mit strikter Gesundheitsgrenze (Verbrauchsdatum)."
+              "text": "Immer streng den älter gekauften Joghurt zuerst essen, weil FIFO immer nach dem Kaufdatum sortiert.",
+              "reason": "Missachtet die lebensmittelhygienische Ausnahme beim Verbrauchsdatum (BZfE)."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Das Geflügel mit Verbrauchsdatum morgen, denn das Verbrauchsdatum schlägt immer das Kaufdatum.",
-              "Immer streng das zuerst gekaufte Produkt, selbst wenn ein anderes morgen sein Verbrauchsdatum erreicht."
+              "Das Geflügel zuerst verbrauchen, aber abgedeckt im untersten Kaltfach über dem Gemüsefach oder im 0-°C-Fach lagern.",
+              "Das rohe Geflügel nach vorn auf Augenhöhe ins Zuerst-verbrauchen-Fach über offene Reste stellen."
             ],
             "correct_index": 0
           }
@@ -2896,7 +2926,7 @@
           "concept": "Nicht blind wegwerfen, sondern mit Augen, Nase und Zunge auf einwandfreie Qualität prüfen.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
           "materiality": "material",
-          "sample_solution": "Das MHD garantiert die Herstellerqualität bis zum Datum; danach sind viele Produkte noch gut genießbar — das spart einen großen Teil der 56,7 kg/Kopf Haushaltsabfälle (UBA 2024).",
+          "sample_solution": "Das MHD garantiert die Herstellerqualität bis zum Datum; danach sind viele Produkte noch einwandfrei genießbar (BZfE). Im Privathaushalt fielen laut UBA 2024 insgesamt 56,7 kg Lebensmittelabfälle pro Kopf an.",
           "choice_distractors": [
             {
               "text": "Sofort ungeöffnet in den Restmüll werfen, sobald das MHD um einen Tag überschritten ist.",
@@ -2926,7 +2956,7 @@
           "concept": "Laptop, Unterlagen und Kabel am Feierabend in eine geschlossene Box oder Schublade wegpacken.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
           "materiality": "material",
-          "sample_solution": "Klare visuelle Grenzen reduzieren abendliche Reizkonkurrenz durch offene Arbeitsstapel neben dem Bett (McMains & Kastner, 2011).",
+          "sample_solution": "Als pragmatische Alltagsübertragung visueller Reizruhe verschwinden offene Arbeitsstapel abends aus dem Blickfeld des Schlafbereichs.",
           "choice_distractors": [
             {
               "text": "Offene Steuerunterlagen und blinkende Arbeitsgeräte direkt auf dem Nachttisch bereitlegen.",
@@ -2948,7 +2978,7 @@
           "concept": "Spielzeug in niedrige offene Bild-Kisten auf Augenhöhe; Reiniger und Medikamente strikt hoch oder verschlossen lagern.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
           "materiality": "material",
-          "sample_solution": "Niedrige Reibung gilt für ungefährliche Kinderdinge; für Reinigungsmittel und Medikamente hat die Kindersicherheit nach BfR (2023) absoluten Vorrang.",
+          "sample_solution": "Niedrige Reibung gilt für ungefährliche Kinderdinge; für Reinigungsmittel und Medikamente hat die Kindersicherheit nach BfR (2017) absoluten Vorrang.",
           "choice_distractors": [
             {
               "text": "Sowohl Spielzeug als auch WC-Reiniger auf Kinderhöhe griffbereit nebeneinander aufbewahren.",
@@ -3000,25 +3030,25 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Welche drei Zeitebenen bündeln die Routinen aus LB 1 bis LB 6 ohne wöchentliches Großputz-Drama?",
-          "concept": "Tagesreset, wöchentlicher 30-Minuten-Anker sowie Monats-, Quartals- und Saison-Checks.",
+          "concept": "Tagesreset, wöchentlicher 30- bis 45-Minuten-Anker sowie Monats- und Saison-Checks.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
           "materiality": "material",
-          "sample_solution": "Täglich Flächen/Luft/Körbe, wöchentlich Post/60-°C-Lappen/Kühlschrank/Update, monatlich bis halbjährlich 60-°C-Maschine, Offline-Backup, Saison-Wolle und Fristen.",
+          "sample_solution": "Täglich Flächen/Luft/Körbe, wöchentlich Post/60-°C-Lappen/Kühlschrank/Update, zweiwöchentlich bis monatlich 60-°C-Maschine (BZgA/BIÖG) und monatliches Offline-Backup (BSI), halbjährlich Saison-Wolle und jährlich Fristen.",
           "choice_distractors": [
             {
-              "text": "Ein einziger zwölfstündiger Gewaltputz pro Jahr ganz ohne tägliche oder wöchentliche Anker.",
+              "text": "Ein einziger zwölfstündiger Gewaltputz pro Quartal ganz ohne tägliche oder wöchentliche Anker.",
               "reason": "Lässt Bestände, Fristen und Hygiene monatelang unkontrolliert anwachsen."
             },
             {
-              "text": "Jeden einzelnen Tag alle Aktenordner, Backups und Sommerkleider komplett neu sortieren.",
+              "text": "Jeden einzelnen Tag alle Aktenordner, Backups und Saisonkleidung komplett durcharbeiten.",
               "reason": "Überlastet den Alltag mit seltenen Wartungsaufgaben auf Tagesebene."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Tagesreset, wöchentlicher 30-Minuten-Anker sowie Monats-, Quartals- und Saison-Checks.",
-              "Einmal jährlich ein zwölfstündiger Großputz ganz ohne Tages- und Wochenanker."
+              "Tagesreset, wöchentlicher 30- bis 45-Minuten-Anker sowie Monats- und Saison-Checks.",
+              "Einmal pro Quartal ein zwölfstündiger Großputz ganz ohne Tages- und Wochenanker."
             ],
             "correct_index": 0
           }

@@ -711,7 +711,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Notfall & Schutz",
         subtitle: "Sofort raus · nicht zurück · 112 / GIZ",
         detail:
-          "Reiniger niemals umfüllen (BfR, 2023). Bei Reizgas sofort hinaus, Gas nicht einatmen, nicht zurückgehen (Tür schließen, nur sicher von außen lüften). Bei Augenkontakt sofort unter fließendem Wasser spülen; bei Atemnot/Beschwerden 112, sonst GIZ anrufen, Originalflasche bereithalten.",
+          "Reiniger niemals umfüllen (BfR, 2017). Bei Reizgas sofort hinaus, Gas nicht einatmen, nicht zurückgehen (Tür schließen, nur sicher von außen lüften). Bei Augenkontakt sofort unter fließendem Wasser spülen; bei Atemnot/Beschwerden 112, sonst GIZ anrufen, Originalflasche bereithalten.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["chemie-sicherheit"].ariaLabel)}">
@@ -1079,23 +1079,23 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "gesetz",
         label: "1 · Gesetz (§ 14b UStG)",
-        subtitle: "2 Jahre Handwerker am Grundstück",
+        subtitle: "2 J. privat · 8 J. Vermieter",
         detail:
-          "Echte gesetzliche Pflicht für Privatpersonen: Handwerkerrechnungen rund um ein Grundstück 2 Jahre ab Schluss des Kalenderjahres aufbewahren (§ 14b Abs. 1 Satz 5 UStG).",
+          "Privatpersonen bewahren Grundstücks-Handwerkerrechnungen 2 Jahre ab Schluss des Kalenderjahres auf (§ 14b Abs. 1 Satz 5 UStG). Achtung: Dauerhafte Wohnungsvermietung gilt als unternehmerisch (§ 2 UStG; BMF) → 8 Jahre Pflicht nach Satz 1!",
       },
       {
         id: "bgb-vz",
         label: "2 · BGB & VZ-Praxis",
-        subtitle: "2 / 3 / 5 / 6 Jahre je Fall",
+        subtitle: "Kauf § 438 · Werk § 634a",
         detail:
-          "Kauf-Mängel 2 J., Bauwerke 5 J. (§ 438 BGB), regelmäßige Verjährung 3 J. (§ 195 BGB). VZ empfiehlt: Kontoauszüge & Mietende 3 J., Eigentümer-Handwerker 6 J., Steuerbescheide ≥ 10 J.",
+          "Kauf 2 J. (§ 438), Bauwerk-Werkvertrag 5 J. ab Abnahme (§ 634a), regelmäßige Verjährung 3 J. ab Jahresende (§§ 195, 199 BGB). VZ empfiehlt: Kontoauszüge/Mietende 3 J., selbst nutzende Eigentümer 6 J., Steuerbescheide ≥ 10 J.",
       },
       {
         id: "lebensordner",
         label: "3 · Dauerhaft & Vorsorge",
         subtitle: "Lebensordner ≠ Vorsorgemappe",
         detail:
-          "Urkunden, Zeugnisse und Rentennachweise bleiben dauerhaft im Lebensordner. Vollmachten und Patientenverfügung liegen separat und auffindbar in der Vorsorgemappe („Alternde Eltern“).",
+          "Personenstandsurkunden und Rentennachweise bleiben dauerhaft im Lebensordner (VZ; Zeugnisse mind. 30 Jahre, praktisch meist dauerhaft). Vollmachten liegen separat in der Vorsorgemappe (geplanter Pfad „Alternde Eltern“).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["aufbewahrungsfristen"].ariaLabel)}">
@@ -1103,23 +1103,23 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("aufbewahrungsfristen", 0, sel, "1. Gesetzliche Pflicht Paragraph 14b UStG", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="52" y="80" width="154" height="58" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
-        <text x="129" y="104" text-anchor="middle" class="svg-small-strong">§ 14b UStG</text>
-        <text x="129" y="124" text-anchor="middle" class="svg-sub-tiny">2 J. Handwerker (privat)</text>
+        <rect x="46" y="78" width="166" height="60" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="129" y="102" text-anchor="middle" class="svg-small-strong">§ 14b UStG</text>
+        <text x="129" y="122" text-anchor="middle" class="svg-sub-tiny">2 J. privat · 8 J. Vermieter</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Gesetzliche Pflicht</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Ab Jahresende der Rechnung</text>
       </g>
       <g ${hotspot("aufbewahrungsfristen", 1, sel, "2. BGB-Fristen und Verbraucherzentrale-Empfehlungen", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="276" y="74" width="168" height="22" rx="5" class="svg-row-soft"/>
-        <text x="360" y="89" text-anchor="middle" class="svg-sub-tiny">2 J. Kauf · 5 J. Bauwerk (BGB)</text>
-        <rect x="276" y="102" width="168" height="22" rx="5" class="svg-row-soft"/>
-        <text x="360" y="117" text-anchor="middle" class="svg-sub-tiny">3 J. Konto &amp; Mietende (VZ)</text>
-        <rect x="276" y="130" width="168" height="22" rx="5" class="svg-row-soft"/>
-        <text x="360" y="145" text-anchor="middle" class="svg-sub-tiny">6 J. Eigentümer/Vermieter</text>
+        <rect x="268" y="74" width="184" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="89" text-anchor="middle" class="svg-sub-tiny">2 J. Kauf § 438 · 5 J. Bau § 634a</text>
+        <rect x="268" y="102" width="184" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="117" text-anchor="middle" class="svg-sub-tiny">3 J. ab Jahresende (§§ 195, 199)</text>
+        <rect x="268" y="130" width="184" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="145" text-anchor="middle" class="svg-sub-tiny">6 J. selbst gen. Eigentum (VZ)</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">BGB &amp; VZ-Praxis</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Fristen sauber trennen</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Norm &amp; Frist als Paar trennen</text>
       </g>
       <g ${hotspot("aufbewahrungsfristen", 2, sel, "3. Dauerhafter Lebensordner und separate Vorsorgemappe", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -1214,16 +1214,16 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "konten",
         label: "2 · Manager & Passkeys",
-        subtitle: "Einmalige Passwörter + 2FA (BSI)",
+        subtitle: "Passkeys phishingresistent (BSI)",
         detail:
-          "Passwortmanager für lange, einmalige Passwörter plus 2FA-App oder phishingresistente Passkeys (BSI) stoppen Datenleck-Missbrauch und Phishing.",
+          "Passwortmanager für einmalige Passwörter plus 2FA: Laut BSI-2FA-Bewertung schützen TOTP-Apps und SMS-TAN bei Passwortlecks, aber nicht gegen Echtzeit-Phishing — erst Passkeys (FIDO2) sind phishingresistent.",
       },
       {
         id: "recovery",
         label: "3 · Getrennte Recovery",
         subtitle: "Kein Single Point of Failure",
         detail:
-          "Wiederherstellungscodes, Zweitgerät oder zweiter FIDO2-Stick getrennt vom Smartphone verwahren (BSI Passkeys) — damit ein Handy-Diebstahl dich niemals aussperrt.",
+          "Geräteverlust vorab mitdenken: lokale/Cloud-Backups oder zweiter FIDO2-Stick (BSI Passkeys) plus getrennt und offline verwahrte Wiederherstellungscodes als Praxisregel.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["digitale-resilienz"].ariaLabel)}">
@@ -1237,22 +1237,22 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="129" y="182" text-anchor="middle" class="svg-label">Backup-Regel</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Räumlich &amp; netzgetrennt</text>
       </g>
-      <g ${hotspot("digitale-resilienz", 1, sel, "2. Passwortmanager, 2FA und Passkeys", "tone-b")}>
+      <g ${hotspot("digitale-resilienz", 1, sel, "2. Passwortmanager und phishingresistente Passkeys", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="273" y="78" width="174" height="26" rx="6" class="svg-row-soft"/>
         <text x="360" y="95" text-anchor="middle" class="svg-sub-tiny">Passwortmanager (1× je Konto)</text>
         <rect x="273" y="112" width="174" height="26" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.6"/>
-        <text x="360" y="129" text-anchor="middle" class="svg-tiny" font-weight="700">2FA-App &amp; Passkeys</text>
+        <text x="360" y="129" text-anchor="middle" class="svg-tiny" font-weight="700">Passkeys (FIDO2)</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Kontenschutz</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Phishingresistent (BSI)</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Passkeys phishingresistent (BSI)</text>
       </g>
       <g ${hotspot("digitale-resilienz", 2, sel, "3. Getrennte Notfall-Wiederherstellung", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="512" y="80" width="158" height="58" rx="10" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.8"/>
-        <text x="591" y="104" text-anchor="middle" class="svg-tiny" font-weight="700">Notfallcodes offline</text>
-        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">oder 2. Gerät / FIDO2-Stick</text>
+        <rect x="504" y="80" width="174" height="58" rx="10" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.8"/>
+        <text x="591" y="104" text-anchor="middle" class="svg-tiny" font-weight="700">2. FIDO2-Stick / Backup</text>
+        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">+ Notfallcodes offline</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Wiederherstellung</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Sicher bei Handyverlust</text>
       </g>
@@ -1283,9 +1283,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "ausfall",
         label: "3 · Ausfall-Stresstest",
-        subtitle: "Checkliste für Vertretung",
+        subtitle: "Vertretung per Checkliste",
         detail:
-          "Frage nüchtern: „Was bleibt liegen, wenn eine Person eine Woche unterwegs ist?“ Eine 4-Zeilen-Checkliste am Wochenboard schließt jede Vertretungslücke ohne Schuldzuweisung.",
+          "Frage nüchtern: „Welche Planungs- und Ausführungsschritte bleiben liegen, wenn eine Person eine Woche ausfällt?“ Eine kurze Übergabe-Checkliste macht die vorübergehende Vertretung ohne Schuldzuweisung möglich.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["mental-load-sichtbar"].ariaLabel)}">
@@ -1335,37 +1335,37 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     parts: [
       {
         id: "kueche-fifo",
-        label: "1 · FIFO + BZfE-Datum",
-        subtitle: "Verbrauchsdatum schlägt Kaufdatum",
+        label: "1 · BZfE-Datum + Kaltzone",
+        subtitle: "Zuerst kochen · Roh unten (BfR)",
         detail:
-          "Im Privathaushalt entstehen 56,7 kg/Kopf Lebensmittelabfälle (UBA 2024). „Zuerst-verbrauchen“-Fach + FIFO helfen — aber nach BZfE schlägt ein früheres Verbrauchsdatum („zu verbrauchen bis“) immer das Kaufdatum!",
+          "Im Privathaushalt entstehen 56,7 kg/Kopf Lebensmittelabfälle (UBA 2024). Nach BZfE hat ein früheres Verbrauchsdatum beim Verzehr Vorrang vor dem Kaufdatum — rohes Fleisch/Geflügel lagert laut BfR aber stets abgedeckt im untersten Fach (über dem Gemüsefach) bzw. im 0-°C-Fach!",
       },
       {
         id: "ruhezone",
         label: "2 · Reizarme Ruhe",
         subtitle: "Arbeit abends wegpacken",
         detail:
-          "Homeoffice-Unterlagen wandern abends in eine geschlossene Box statt neben das Bett; die abends freie Küchenfläche senkt die Reibung für gesundes Kochen am nächsten Tag.",
+          "Als pragmatische Übertragung visueller Reizruhe wandern Homeoffice-Unterlagen abends in eine geschlossene Box statt neben das Bett; die abends freie Küchenfläche senkt die Koch-Reibung am nächsten Tag.",
       },
       {
         id: "familie",
         label: "3 · Kinder & Schutz",
         subtitle: "Spielzeug tief · Chemie hoch",
         detail:
-          "Offene niedrige Bild-Kisten laden Kinder zum Mitaufräumen ein — während Reinigungsmittel und Medikamente strikt hoch oder verschlossen außer Reichweite bleiben (BfR, 2023).",
+          "Offene niedrige Bild-Kisten laden Kinder zum Mitaufräumen ein — während Reinigungsmittel und Medikamente strikt hoch oder verschlossen außer Reichweite bleiben (BfR, 2017).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["zonen-kueche-familie"].ariaLabel)}">
       <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
-      <g ${hotspot("zonen-kueche-familie", 0, sel, "1. Kühlschrank FIFO mit BZfE-Verbrauchsdatum", "tone-a")}>
+      <g ${hotspot("zonen-kueche-familie", 0, sel, "1. BZfE-Verbrauchsdatum und sichere BfR-Kaltzone", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="46" y="76" width="166" height="28" rx="7" class="svg-warn-fill" opacity="0.22" stroke="var(--warn)" stroke-width="1.5"/>
-        <text x="129" y="94" text-anchor="middle" class="svg-sub-tiny" font-weight="700">1. Verbrauchsdatum (strikt)</text>
-        <rect x="46" y="112" width="166" height="28" rx="7" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.5"/>
-        <text x="129" y="130" text-anchor="middle" class="svg-sub-tiny">2. MHD → Sinnescheck</text>
-        <text x="129" y="182" text-anchor="middle" class="svg-label">Küche &amp; Vorrat</text>
-        <text x="129" y="201" text-anchor="middle" class="svg-sub">56,7 kg/Kopf senken (UBA)</text>
+        <rect x="38" y="76" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22" stroke="var(--warn)" stroke-width="1.5"/>
+        <text x="129" y="94" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Verbrauchsdatum zuerst essen</text>
+        <rect x="38" y="112" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.5"/>
+        <text x="129" y="130" text-anchor="middle" class="svg-sub-tiny">Rohfleisch unten · MHD prüfen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Küche &amp; Kaltzone</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">BZfE + BfR sauber vereint</text>
       </g>
       <g ${hotspot("zonen-kueche-familie", 1, sel, "2. Reizarme Trennung von Arbeit und Erholung", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -1405,17 +1405,17 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       },
       {
         id: "woechentlich",
-        label: "2 · Wöchentlich (30 min)",
+        label: "2 · Wöchentlich (30–45 min)",
         subtitle: "Post, 60 °C, Kühlschrank, Update",
         detail:
-          "Ein fester Wochenanker deckt die eine Postschale, 60-°C-Lappen/Handtücher, das „Zuerst-verbrauchen“-Fach und das 10-Minuten-Wochenupdate ab.",
+          "Ein fester 30–45-Minuten-Wochenanker deckt die eine Postschale, 60-°C-Lappen/Handtücher, Kühlschrank-Check und das 10-Minuten-Wochenupdate ab.",
       },
       {
         id: "langfristig",
-        label: "3 · Monat / Quartal / Neustart",
-        subtitle: "Maschine, Backup, Saison & Fresh Start",
+        label: "3 · Monat / Saison / Neustart",
+        subtitle: "Maschine, Monats-Backup & Fresh Start",
         detail:
-          "60-°C-Maschinenpflege (monatlich), Offline-Backup (quartalsweise), Saison-Wolle (halbjährlich) — und nach Krankheit ruhig über Fresh-Start-Anker neu einsetzen (Dai et al., 2014).",
+          "60-°C-Maschinenpflege (BZgA/BIÖG: ca. alle 2 Wochen / jede 5. Wäsche), mindestens monatliches Offline-Backup (BSI), halbjährlich Saison-Wolle — und nach Krankheit ruhig über Fresh-Start-Anker neu einsetzen (Dai et al., 2014).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["wochen-quartals-rhythmus"].ariaLabel)}">
@@ -1443,7 +1443,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="501" y="76" width="180" height="26" rx="6" class="svg-row-soft"/>
-        <text x="591" y="93" text-anchor="middle" class="svg-sub-tiny">60 °C Maschine · Offline-Backup</text>
+        <text x="591" y="93" text-anchor="middle" class="svg-sub-tiny">60 °C Maschine · Monats-Backup</text>
         <rect x="501" y="110" width="180" height="26" rx="6" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="127" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Fresh Start statt Drama</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Langzeit-Stabil</text>

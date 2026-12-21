@@ -311,8 +311,8 @@ export function renderDocsSvg(input: DocsLabInput): string {
     <text x="24" y="32" class="svg-card-title">Live-Fristenprüfung (DE)</text>
 
     <rect x="24" y="50" width="312" height="54" rx="10" class="${ev.allOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.18"/>
-    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.allOk ? "RECHTSSICHER ABGELEGT" : "FRIST ODER ABLAGE PRÜFEN"}</text>
-    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.allOk ? "Grundlage, Mindestfrist und Ordner stimmen überein" : "§ 14b UStG, BGB-Frist und VZ-Empfehlung sauber trennen"}</text>
+    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.allOk ? "STIMMIG ZUGEORDNET" : "FRIST ODER ABLAGE PRÜFEN"}</text>
+    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.allOk ? "Grundlage, passende Frist und Ordner greifen zusammen" : "§ 14b UStG, BGB (§§ 195, 438, 634a) &amp; VZ als Paar trennen"}</text>
 
     <rect x="24" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.basisOk)}" opacity="0.2"/>
     <text x="72" y="150" text-anchor="middle" class="svg-big-num">${ev.basisOk ? "✓" : "✕"}</text>
@@ -365,47 +365,44 @@ export function renderMentalLoadSvg(input: MentalLoadLabInput): string {
   const rows = ev.diagnoses
     .map((d, idx) => {
       const a = input.chains[d.spec.id];
-      const y = 78 + idx * 42;
-      const statusFill = d.uncoveredInAbsence
-        ? "svg-warn-fill"
-        : d.splitResponsibility
-          ? "svg-viz-active"
-          : "svg-ok-fill";
-      const statusText = d.uncoveredInAbsence
-        ? "✕ Lücke!"
-        : d.splitResponsibility
-          ? "● Gespalten"
-          : "✓ Stabil";
+      const y = 66 + idx * 62;
+      const statusFill =
+        d.status === "uncovered"
+          ? "svg-warn-fill"
+          : d.status === "split" || d.status === "backup-covered"
+            ? "svg-viz-active"
+            : "svg-ok-fill";
+      const badgeShort =
+        d.status === "uncovered"
+          ? "✕ Lücke"
+          : d.status === "split"
+            ? "● Gespalten"
+            : d.status === "backup-covered"
+              ? "↻ Vertretung"
+              : "✓ Stabil";
+      const cogLine = `Kopf (4): ${ownerShort(a.anticipate)} · ${ownerShort(a.identify)} · ${ownerShort(a.decide)} · ${ownerShort(a.monitor)}`;
+      const exeLine = `Tun: ${ownerShort(a.execute)} · ${a.hasChecklist ? "✓ Liste" : "keine Liste"}`;
       return `<g>
-        <rect x="20" y="${y}" width="650" height="34" rx="7" class="svg-row-soft"/>
-        <text x="32" y="${y + 21}" class="svg-tiny" font-weight="700">${esc(d.spec.title)}</text>
-        <text x="225" y="${y + 21}" text-anchor="middle" class="svg-sub-tiny">${ownerShort(a.anticipate)}</text>
-        <text x="315" y="${y + 21}" text-anchor="middle" class="svg-sub-tiny">${ownerShort(a.monitor)}</text>
-        <text x="405" y="${y + 21}" text-anchor="middle" class="svg-sub-tiny">${ownerShort(a.execute)}</text>
-        <text x="495" y="${y + 21}" text-anchor="middle" class="svg-sub-tiny">${a.hasChecklist ? "✓ Liste" : "—"}</text>
-        <rect x="548" y="${y + 5}" width="112" height="24" rx="6" class="${statusFill}" opacity="0.24"/>
-        <text x="604" y="${y + 21}" text-anchor="middle" class="svg-sub-tiny" font-weight="700">${statusText}</text>
+        <rect x="14" y="${y}" width="432" height="54" rx="9" class="svg-card"/>
+        <text x="26" y="${y + 21}" class="svg-card-title">${esc(d.spec.title)}</text>
+        <rect x="330" y="${y + 7}" width="106" height="22" rx="6" class="${statusFill}" opacity="0.24"/>
+        <text x="383" y="${y + 22}" text-anchor="middle" class="svg-tiny" font-weight="700">${badgeShort}</text>
+        <text x="26" y="${y + 42}" class="svg-sub-tiny">${cogLine}  |  ${exeLine}</text>
       </g>`;
     })
     .join("");
 
   const absenceLabel =
     input.absence === "sam-away"
-      ? "Stresstest aktiv: Sam 1 Woche unterwegs"
+      ? "Stresstest: Sam 1 Woche unterwegs"
       : input.absence === "alex-away"
-        ? "Stresstest aktiv: Alex 1 Woche unterwegs"
+        ? "Stresstest: Alex 1 Woche unterwegs"
         : "Normalwoche (beide anwesend)";
 
-  return `<svg class="lab-svg" viewBox="0 0 690 258" role="img" aria-label="4-Phasen-Verantwortungs- und Ausfall-Diagramm für Alex und Sam ohne künstlichen Stress-Score">
-    <rect x="0" y="0" width="690" height="258" rx="12" class="svg-canvas"/>
-    <text x="20" y="28" class="svg-card-title">4-Phasen-Verantwortung &amp; Vertretungs-Check (${esc(absenceLabel)})</text>
-    <text x="20" y="48" class="svg-sub-tiny">Kognitive Phasen (Antizipieren + Überwachen): Sam ${ev.samCognitiveCount} · Alex ${ev.alexCognitiveCount} · Geteilt ${ev.sharedCognitiveCount} · Gespaltene Ketten: ${ev.splitChainsCount} · Ausfall-Lücken: ${ev.uncoveredCount}</text>
-    <text x="32" y="68" class="svg-sub-tiny" font-weight="700">Alltagskette</text>
-    <text x="225" y="68" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Antizipieren</text>
-    <text x="315" y="68" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Überwachen</text>
-    <text x="405" y="68" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Ausführen</text>
-    <text x="495" y="68" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Übergabe</text>
-    <text x="604" y="68" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Status</text>
+  return `<svg class="lab-svg" viewBox="0 0 460 322" role="img" aria-label="4-Phasen-Verantwortungs- und Ausfall-Diagramm (Antizipieren, Identifizieren, Entscheiden, Überwachen und Ausführen) für Alex und Sam ohne künstlichen Stress-Score">
+    <rect x="0" y="0" width="460" height="322" rx="12" class="svg-canvas"/>
+    <text x="16" y="26" class="svg-card-title">4-Phasen-Check (${esc(absenceLabel)})</text>
+    <text x="16" y="47" class="svg-sub-tiny">Kopfarbeit (16 Phasen): Sam ${ev.samCognitiveCount} · Alex ${ev.alexCognitiveCount} · Beide ${ev.sharedCognitiveCount} · Gespalten: ${ev.splitChainsCount} · Lücken: ${ev.uncoveredCount}</text>
     ${rows}
   </svg>`;
 }
@@ -573,15 +570,15 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 5A · DOKUMENTEN- &amp; FRISTEN-TRIAGE</span></div>
       <h2 id="lab-heading">Fristen- &amp; Ablage-Prüfstand für Deutschland (Alex &amp; Sam)</h2>
-      <p>Wähle eines von <strong>10 fiktiven Dokumenten</strong> aus dem Haushalt von Alex &amp; Sam und trenne sauber <strong>Rechtsgrundlage</strong> (§ 14b UStG, §§ 195/438 BGB, Verbraucherzentrale), <strong>Mindestfrist</strong> und <strong>Ablageort</strong> (inkl. Abgrenzung zur Vorsorgemappe).</p>
+      <p>Wähle eines von <strong>10 fiktiven Dokumenten</strong> aus dem Haushalt von Alex &amp; Sam und ordne <strong>Rechtsgrundlage</strong> (§ 14b UStG, §§ 195/199/438/634a BGB, Verbraucherzentrale), <strong>passende Mindestfrist</strong> (als stimmiges Paar!) und <strong>Ablageort</strong> zu (Orientierung im Lernpaket, keine individuelle Rechts- oder Steuerberatung).</p>
       <div class="lab-controls">
         <label for="docs-case" class="lab-span-full">Fiktives Dokument (10 Fälle inkl. Kontrastpaare)
           <select id="docs-case">${DOC_CASES.map((c) => `<option value="${c.id}" ${c.id === d.caseId ? "selected" : ""}>${esc(c.title)}</option>`).join("")}</select>
         </label>
         <label for="docs-basis">1. Rechtsgrundlage / Kategorie
           <select id="docs-basis">
-            <option value="ustg-pflicht" ${d.basis === "ustg-pflicht" ? "selected" : ""}>Gesetzliche Pflicht (§ 14b UStG · Grundstück)</option>
-            <option value="bgb-frist" ${d.basis === "bgb-frist" ? "selected" : ""}>Zivilrechtliche Verjährung / Gewährleistung (§§ 195, 438 BGB)</option>
+            <option value="ustg-pflicht" ${d.basis === "ustg-pflicht" ? "selected" : ""}>Gesetzliche Pflicht (§ 14b UStG · Privat / Grundstück)</option>
+            <option value="bgb-frist" ${d.basis === "bgb-frist" ? "selected" : ""}>Zivilrechtliche Verjährung / Gewährleistung (§§ 195, 199, 438, 634a BGB)</option>
             <option value="vz-empfehlung" ${d.basis === "vz-empfehlung" ? "selected" : ""}>Praxisempfehlung der Verbraucherzentrale</option>
             <option value="lebensdokument" ${d.basis === "lebensdokument" ? "selected" : ""}>Dauerhaftes Lebens- oder Vorsorgedokument</option>
             <option value="keine-frist" ${d.basis === "keine-frist" ? "selected" : ""}>Keine Rechtswirkung / Werbepost</option>
@@ -591,10 +588,10 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           <select id="docs-duration">
             <option value="sofort" ${d.duration === "sofort" ? "selected" : ""}>Sofort aussortieren (0 Jahre)</option>
             <option value="2-jahre" ${d.duration === "2-jahre" ? "selected" : ""}>Mindestens 2 Jahre</option>
-            <option value="3-jahre" ${d.duration === "3-jahre" ? "selected" : ""}>Mindestens 3 Jahre (bzw. 3 J. nach Auszug)</option>
-            <option value="5-jahre" ${d.duration === "5-jahre" ? "selected" : ""}>Mindestens 5 Jahre (Bauwerk § 438 BGB)</option>
-            <option value="6-jahre" ${d.duration === "6-jahre" ? "selected" : ""}>Mindestens 6 Jahre (Eigentümer / Vermieter VZ)</option>
-            <option value="dauerhaft" ${d.duration === "dauerhaft" ? "selected" : ""}>Dauerhaft / lebenslang aufbewahren</option>
+            <option value="3-jahre" ${d.duration === "3-jahre" ? "selected" : ""}>Mindestens 3 Jahre (ab Jahresende § 199 BGB / nach Auszug)</option>
+            <option value="5-jahre" ${d.duration === "5-jahre" ? "selected" : ""}>Mindestens 5 Jahre (Bauwerk § 634a / § 438 BGB)</option>
+            <option value="6-jahre" ${d.duration === "6-jahre" ? "selected" : ""}>Mindestens 6 Jahre (selbst nutzende Eigentümer · VZ)</option>
+            <option value="dauerhaft" ${d.duration === "dauerhaft" ? "selected" : ""}>Dauerhaft / Besitzdauer aufbewahren</option>
           </select>
         </label>
         <label for="docs-filing" class="lab-span-full">3. Ablageort / Umgang
@@ -602,7 +599,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="jahresordner" ${d.filing === "jahresordner" ? "selected" : ""}>Laufender Jahres- &amp; Fristenordner (nach Ablauf schreddern)</option>
             <option value="garantie-objekt" ${d.filing === "garantie-objekt" ? "selected" : ""}>Garantie- &amp; Objektmappe (Hausrat / Bauwerk)</option>
             <option value="lebensordner" ${d.filing === "lebensordner" ? "selected" : ""}>Dauerhafter Lebensordner (Originale &amp; Rente)</option>
-            <option value="vorsorgemappe" ${d.filing === "vorsorgemappe" ? "selected" : ""}>Separate, auffindbare Vorsorgemappe (Brücke „Alternde Eltern“)</option>
+            <option value="vorsorgemappe" ${d.filing === "vorsorgemappe" ? "selected" : ""}>Separate, auffindbare Vorsorgemappe (geplanter Pfad „Alternde Eltern“)</option>
             <option value="papierkorb" ${d.filing === "papierkorb" ? "selected" : ""}>Direkt am Briefkasten ins Altpapier</option>
           </select>
         </label>
@@ -616,7 +613,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 5B · FIKTIVER GERÄTESICHERUNGS- &amp; VERLUST-CHECK</span></div>
       <h2 id="lab-heading">Resilienz- &amp; Single-Point-of-Failure-Prüfstand (Alex &amp; Sam)</h2>
-      <p>Prüfe am <strong>fiktiven Gerätesetup von Alex &amp; Sam</strong> (keine Eingabe eigener Passwörter oder privater Sicherheitslücken!), ob Daten und Konten gegen SSD-Defekt, Ransomware, Phishing und Smartphone-Diebstahl abgesichert sind.</p>
+      <p>Prüfe am <strong>fiktiven Gerätesetup von Alex &amp; Sam</strong> (keine Eingabe eigener Passwörter oder privater Sicherheitslücken!), ob Daten und Konten gegen SSD-Defekt, Ransomware, Echtzeit-Phishing (BSI-2FA-Bewertung) und Smartphone-Verlust abgesichert sind.</p>
       <div class="lab-controls">
         <label for="res-backup">1. Datensicherung (Backup-Konzept)
           <select id="res-backup">
@@ -633,18 +630,19 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="manager-unique" ${r.passwords === "manager-unique" ? "selected" : ""}>Passwortmanager mit langen, einmaligen Passwörtern (BSI)</option>
           </select>
         </label>
-        <label for="res-auth">3. Anmeldung &amp; Zweiter Faktor
+        <label for="res-auth">3. Anmeldung &amp; Zweiter Faktor (BSI-2FA-Bewertung)
           <select id="res-auth">
             <option value="password-only" ${r.auth === "password-only" ? "selected" : ""}>Nur Passwort ohne zweiten Faktor</option>
-            <option value="sms-2fa" ${r.auth === "sms-2fa" ? "selected" : ""}>Nur SMS-Code als zweiter Faktor</option>
-            <option value="app-2fa-passkeys" ${r.auth === "app-2fa-passkeys" ? "selected" : ""}>Authenticator-App (2FA) &amp; phishingresistente Passkeys (BSI)</option>
+            <option value="sms-2fa" ${r.auth === "sms-2fa" ? "selected" : ""}>SMS-TAN (nicht echtzeit-phishingresistent · BSI)</option>
+            <option value="totp-app" ${r.auth === "totp-app" ? "selected" : ""}>Authenticator-App / TOTP (gut bei Leak, nicht gegen Echtzeit-Phishing · BSI)</option>
+            <option value="passkeys" ${r.auth === "passkeys" ? "selected" : ""}>Passkeys / FIDO2 (phishingresistent gegen Echtzeit-Phishing · BSI)</option>
           </select>
         </label>
         <label for="res-rec">4. Wiederherstellung bei Smartphone-Verlust
           <select id="res-rec">
-            <option value="none" ${r.recovery === "none" ? "selected" : ""}>Keine Notfallcodes / kein Zweitgerät hinterlegt</option>
+            <option value="none" ${r.recovery === "none" ? "selected" : ""}>Keine Notfallcodes / kein Backup hinterlegt</option>
             <option value="same-device" ${r.recovery === "same-device" ? "selected" : ""}>Notfallcodes als Screenshot auf demselben Smartphone</option>
-            <option value="separate-offline" ${r.recovery === "separate-offline" ? "selected" : ""}>Getrennt &amp; offline verwahrt (bzw. Zweitgerät / 2. FIDO2-Stick)</option>
+            <option value="separate-offline" ${r.recovery === "separate-offline" ? "selected" : ""}>Getrennt gesichert (2. FIDO2-Stick / Backup laut BSI + Offline-Codes)</option>
           </select>
         </label>
       </div>
@@ -662,7 +660,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 6 · 4-PHASEN-VERANTWORTUNGS- &amp; AUSFALL-DIAGRAMM</span></div>
       <h2 id="lab-heading">Mental-Load- &amp; Vertretungs-Prüfstand (Beispielhaushalt Alex &amp; Sam)</h2>
-      <p>Im Ausgangsfall teilen Alex &amp; Sam die sichtbare Ausführung 50/50 — doch das unsichtbare <strong>Antizipieren</strong> und <strong>Überwachen</strong> (Daminger, 2019) liegt geballt bei Sam. Schalte den <strong>Ausfall-Stresstest</strong> ein, entdecke unbesetzte Lücken und baue ganze, vertretungsfähige Ketten (ohne künstlichen Stress-Score).</p>
+      <p>Im Ausgangsfall teilen Alex &amp; Sam die sichtbare Ausführung 50/50 — doch alle vier unsichtbaren Kopfarbeits-Phasen nach Daminger (2019) (<strong>Antizipieren, Identifizieren, Entscheiden, Überwachen</strong>) liegen geballt bei Sam. Schalte den <strong>Ausfall-Stresstest</strong> ein (prüft alle 4 Phasen <em>und</em> die Ausführung) und baue geschlossene, vertretungsfähige Ketten — ganz ohne künstlichen Stress-Score.</p>
       <div class="lab-controls">
         <label for="ml-absence" class="lab-span-full">Ausfall-Stresstest (Vertretungsszenario)
           <select id="ml-absence">
@@ -676,15 +674,22 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
         const a = ml.chains[spec.id];
         return `<fieldset class="ml-chain-card">
           <legend>${esc(spec.title)}</legend>
+          <div class="ml-chain-status-row"><span class="ml-chain-badge" id="ml-${spec.id}-badge">Status</span></div>
           <p class="small">${esc(spec.cognitiveExample)}</p>
           <div class="ml-chain-fields">
-            <label for="ml-${spec.id}-ant">Antizipieren
+            <label for="ml-${spec.id}-ant">1 · Antizipieren
               <select id="ml-${spec.id}-ant" data-ml-chain="${spec.id}" data-ml-field="anticipate">${ownerOpts(a.anticipate)}</select>
             </label>
-            <label for="ml-${spec.id}-mon">Überwachen
+            <label for="ml-${spec.id}-id">2 · Identifizieren
+              <select id="ml-${spec.id}-id" data-ml-chain="${spec.id}" data-ml-field="identify">${ownerOpts(a.identify)}</select>
+            </label>
+            <label for="ml-${spec.id}-dec">3 · Entscheiden
+              <select id="ml-${spec.id}-dec" data-ml-chain="${spec.id}" data-ml-field="decide">${ownerOpts(a.decide)}</select>
+            </label>
+            <label for="ml-${spec.id}-mon">4 · Überwachen
               <select id="ml-${spec.id}-mon" data-ml-chain="${spec.id}" data-ml-field="monitor">${ownerOpts(a.monitor)}</select>
             </label>
-            <label for="ml-${spec.id}-exe">Ausführen
+            <label for="ml-${spec.id}-exe" class="ml-exec-field">Ausführen (sichtbar)
               <select id="ml-${spec.id}-exe" data-ml-chain="${spec.id}" data-ml-field="execute">${ownerOpts(a.execute)}</select>
             </label>
           </div>
@@ -1054,10 +1059,10 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
               <small>BSI-Verbraucherschutz · 3-2-1-Praxis &amp; Passkeys</small>
             </div>
             <ul class="laundry-label-rows">
-              <li class="${!ev.hardwareSafe ? "is-decisive" : ""}"><strong>SSD-Defekt / Diebstahl:</strong> ${ev.hardwareSafe ? "Gesichert" : "Totalverlust droht"}</li>
+              <li class="${!ev.hardwareSafe ? "is-decisive" : ""}"><strong>SSD-Defekt (Hardware):</strong> ${ev.hardwareSafe ? "Kopie vorhanden" : "Totalverlust droht"}</li>
               <li class="${!ev.ransomwareSafe ? "is-decisive" : ""}"><strong>Ransomware / Sync-Löschung:</strong> ${ev.ransomwareSafe ? "Offline-Kopie schützt" : "Keine vom Netz getrennte Kopie"}</li>
-              <li class="${!ev.phishingSafe ? "is-decisive" : ""}"><strong>Phishing / Datenleck:</strong> ${ev.phishingSafe ? "Manager + 2FA/Passkeys" : "Konto angreifbar"}</li>
-              <li class="${!ev.deviceLossSafe ? "is-decisive" : ""}"><strong>Handy-Diebstahl:</strong> ${ev.deviceLossSafe ? "Getrennte Wiederherstellung" : "Kontosperre droht"}</li>
+              <li class="${!ev.phishingSafe ? "is-decisive" : ""}"><strong>Echtzeit-Phishing / Leak:</strong> ${ev.phishingSafe ? "Manager + Passkeys (BSI)" : "Konto gegen Echtzeit-Phishing/Leak angreifbar"}</li>
+              <li class="${!ev.deviceLossSafe ? "is-decisive" : ""}"><strong>Handy-Verlust:</strong> ${ev.deviceLossSafe ? "Getrennt gesichert" : "Kontosperre droht"}</li>
             </ul>
           </div>
           ${renderResilienceSvg(state)}
@@ -1089,7 +1094,13 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       };
       controls.forEach((ctrl) => {
         const cid = ctrl.dataset.mlChain as MentalLoadChainSpec["id"];
-        const field = ctrl.dataset.mlField as "anticipate" | "monitor" | "execute" | "hasChecklist";
+        const field = ctrl.dataset.mlField as
+          | "anticipate"
+          | "identify"
+          | "decide"
+          | "monitor"
+          | "execute"
+          | "hasChecklist";
         if (field === "hasChecklist") {
           chains[cid] = { ...chains[cid], hasChecklist: (ctrl as HTMLInputElement).checked };
         } else {
@@ -1103,8 +1114,20 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       states.mentalload = state;
       const ev = evaluateMentalLoad(state);
       const goals = evaluateMentalLoadGoals(state);
+
+      for (const d of ev.diagnoses) {
+        const badge = root.querySelector<HTMLElement>(`#ml-${d.spec.id}-badge`);
+        if (badge) {
+          badge.textContent = d.statusLabel;
+          badge.className = `ml-chain-badge is-${d.status}`;
+        }
+      }
+
       const gapIssues = ev.diagnoses
-        .filter((d) => d.uncoveredReason)
+        .filter((d) => d.uncoveredInAbsence && d.uncoveredReason)
+        .map((d) => `${d.spec.title}: ${d.uncoveredReason}`);
+      const backupNotes = ev.diagnoses
+        .filter((d) => d.backupCoveredInAbsence && d.uncoveredReason)
         .map((d) => `${d.spec.title}: ${d.uncoveredReason}`);
 
       out.innerHTML = `${renderMentalLoadSvg(state)}
@@ -1112,6 +1135,11 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
         ${
           gapIssues.length
             ? `<ul class="lab-issues">${gapIssues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : ""
+        }
+        ${
+          backupNotes.length
+            ? `<p class="small"><strong>Aktive Vertretung per Checkliste:</strong> ${backupNotes.map((m) => esc(m)).join(" · ")}</p>`
             : ""
         }
         ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
