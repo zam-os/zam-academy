@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · GESUNDE ERNAEHRUNG (WELTWISSEN · STUFE 2 · LB 1–LB 4)
+ZAM ACADEMY · GESUNDE ERNAEHRUNG (WELTWISSEN · VOLLAUSBAU · LB 1–LB 6)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Stufe 2 (15 Kernlektionen in LB 1–LB 4, 6 Hauptlabore):
+Vollausbau (22 Kernlektionen in LB 1–LB 6, 8 Hauptlabore):
 - Lernbereich 1: Energie, Saettigung & Fluessigkeit (4 Lektionen +
   Getraenke-/Koffein-/Schlaf-Simulator & Alltagsteller-Baukasten)
 - Lernbereich 2: Kritische Mikronaehrstoffe, Kostformen & Grenzen
@@ -87,9 +87,15 @@ Stufe 2 (15 Kernlektionen in LB 1–LB 4, 6 Hauptlabore):
   (4 Lektionen + Etiketten-/Nutri-Score-Detektiv & Grundpreis-/Budget-Pruefstand)
 - Lernbereich 4: Schnelle Feierabendkueche, Vorrat & Kuechensicherheit
   (4 Lektionen + Feierabend-/Komponenten-Baukasten, BfR/WHO >= 70 C / < 7 C / 2 h & Acrylamid)
+- Lernbereich 5: Fruehe Kindheit, 1 000 Tage & kindgerechte Sicherheit
+  (3 Lektionen + Alters- & Lebensmittelsicherheits-Pruefstand 0–6 Jahre:
+  Schwangerschaft/Beikost, Honig < 1 J., Nuesse/Karotten/Trauben, Quetschies & Brotdose)
+- Lernbereich 6: Familienkueche, Responsive Feeding & Esskultur ohne Machtkampf
+  (4 Lektionen + Familien-Esstisch-Pruefstand ohne kuenstlichen Eltern-Score:
+  Satter sDOR, druckfreies Mere Exposure, Baukasten-Essen & 2-Anker-Woche)
 
 Behalten mit ZAM: Die Zelle "Gesunde Ernaehrung (ZAM Academy)"
-(60 atomare Karten in Stufe 2) ist im Academy-Katalog verfuegbar.
+(88 atomare Karten in 22 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

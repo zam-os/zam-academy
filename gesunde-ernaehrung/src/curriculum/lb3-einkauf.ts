@@ -16,7 +16,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
     takeaway:
       "Lies Zutatenliste (absteigendes Gewicht, QUID, Verkehrsbezeichnung „Vollkornbrot“ ≥ 90 %): „Ohne Zuckerzusatz“ (VO (EG) Nr. 1924/2006) heißt nicht zuckerfrei, und „Kinderlebensmittel“ sind kein geschütztes Qualitätssiegel.",
     safetyNote: {
-      title: "Allergie- & Zöliakie-Leitplanke (Stufe 1)",
+      title: "Allergie- & Zöliakie-Leitplanke",
       body: "Die hervorgehobenen 14 LMIV-Allergene (glutenhaltiges Getreide stets namentlich wie WEIZEN, ROGGEN, GERSTE, HAFER) unterstützen Betroffene im Einkauf, ersetzen aber keine ärztliche Diagnose. Streiche bei Verdacht auf Zöliakie oder Allergien keine Lebensmittelgruppen (wie Gluten) eigenmächtig vor der Diagnostik — und wähle bei Verdacht auf eine schwere allergische Reaktion (Anaphylaxie) sofort den Notruf 112.",
     },
     figureId: "zutatenliste-lmiv",

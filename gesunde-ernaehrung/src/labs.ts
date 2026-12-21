@@ -12,12 +12,32 @@ import {
   unitPriceEuroPerKg,
 } from "./models/budget-lab";
 import {
+  CHILD_SAFETY_CASES,
+  type ChildSafetyCaseId,
+  type ChildSafetyLabInput,
+  evaluateChildSafety,
+  evaluateChildSafetyGoals,
+  INITIAL_CHILD_SAFETY_INPUT,
+  type SafetyAction,
+  type SafetyVerdict,
+} from "./models/child-safety-lab";
+import {
   type CaffeineDoseMg,
   type DrinksLabInput,
   evaluateDrinks,
   evaluateDrinksGoals,
   INITIAL_DRINKS_INPUT,
 } from "./models/drinks-lab";
+import {
+  evaluateFamilyTable,
+  evaluateFamilyTableGoals,
+  FAMILY_CONFLICTS,
+  type FamilyConflictId,
+  type FamilyTableLabInput,
+  INITIAL_FAMILY_TABLE_INPUT,
+  type ParentResponseId,
+  type ResponsibilityLane,
+} from "./models/family-table-lab";
 import {
   type CarbComponent,
   evaluateKitchen,
@@ -72,6 +92,8 @@ export interface AllLabStates {
   label: LabelLabInput;
   budget: BudgetLabInput;
   kitchen: KitchenLabInput;
+  childSafety: ChildSafetyLabInput;
+  familyTable: FamilyTableLabInput;
 }
 
 export function initialLabStates(): AllLabStates {
@@ -85,6 +107,8 @@ export function initialLabStates(): AllLabStates {
       choices: { ...INITIAL_BUDGET_INPUT.choices },
     },
     kitchen: { ...INITIAL_KITCHEN_INPUT },
+    childSafety: { ...INITIAL_CHILD_SAFETY_INPUT },
+    familyTable: { ...INITIAL_FAMILY_TABLE_INPUT },
   };
 }
 
@@ -447,6 +471,99 @@ export function renderKitchenSvg(input: KitchenLabInput): string {
   </svg>`;
 }
 
+export function renderChildSafetySvg(input: ChildSafetyLabInput): string {
+  const ev = evaluateChildSafety(input);
+  const barX = 28;
+  const barW = 580;
+
+  const verdictPct = input.verdict === "unchecked" ? 0 : ev.verdictOk ? 1 : 0.25;
+  const actionPct = input.action === "none" ? 0 : ev.actionOk ? 1 : 0.25;
+  const safetyPct =
+    input.verdict === "unchecked" && input.action === "none" ? 0.5 : ev.safetyViolated ? 0.14 : 1;
+
+  const verdCls = ev.verdictOk ? "svg-ok-fill" : "svg-warn-fill";
+  const actCls = ev.actionOk ? "svg-ok-fill" : "svg-warn-fill";
+  const safCls =
+    input.verdict === "unchecked" && input.action === "none"
+      ? "svg-viz-active"
+      : ev.safetyViolated
+        ? "svg-warn-fill"
+        : "svg-ok-fill";
+  const safLabel =
+    input.verdict === "unchecked" && input.action === "none"
+      ? "○ Fall noch ungeprüft"
+      : ev.safetyViolated
+        ? "✕ Akute Sicherheitswarnung"
+        : "✓ Schutzregel gewahrt";
+
+  return `<svg class="lab-svg" viewBox="0 0 660 222" role="img" aria-label="Live-Prüfstand für Alters- und Lebensmittelsicherheit im Alter von 0 bis 6 Jahren">
+    <rect x="0" y="0" width="660" height="222" rx="12" class="svg-canvas"/>
+    <text x="${barX}" y="26" class="svg-small-strong">1. Sicherheits-Einstufung (${esc(ev.item.ageLabel)}): Tabu vs. abwandeln vs. sicher</text>
+    <rect x="${barX}" y="34" width="${barW}" height="14" rx="7" class="svg-track"/>
+    ${verdictPct > 0 ? `<rect x="${barX}" y="34" width="${Math.round(barW * verdictPct)}" height="14" rx="7" class="${verdCls}"/>` : ""}
+
+    <text x="${barX}" y="76" class="svg-small-strong">2. Konkrete Schutz- oder Zubereitungsregel (Textur, Hitze, Salz/Zucker)</text>
+    <rect x="${barX}" y="84" width="${barW}" height="14" rx="7" class="svg-track"/>
+    ${actionPct > 0 ? `<rect x="${barX}" y="84" width="${Math.round(barW * actionPct)}" height="14" rx="7" class="${actCls}"/>` : ""}
+
+    <text x="${barX}" y="126" class="svg-small-strong">3. Akuter Kinderschutz (Botulismus, Aspiration, Infektionen)</text>
+    <rect x="${barX}" y="134" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="134" width="${Math.round(barW * safetyPct)}" height="14" rx="7" class="${safCls}"/>
+
+    <rect x="${barX}" y="166" width="186" height="32" rx="8" class="${ev.verdictOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 93}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.verdictOk ? "✓ Einstufung stimmt" : "○ Einstufung prüfen"}</text>
+
+    <rect x="${barX + 198}" y="166" width="186" height="32" rx="8" class="${ev.actionOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 291}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.actionOk ? "✓ Regel passend" : "○ Regel prüfen"}</text>
+
+    <rect x="${barX + 396}" y="166" width="184" height="32" rx="8" class="${safCls}" opacity="0.22"/>
+    <text x="${barX + 488}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${safLabel}</text>
+
+    <text x="${barX}" y="213" class="svg-sub-tiny">Leitplanken: kein Honig &lt; 1 J. · Nüsse gemahlen/Mus · rohe Karotte fein gerieben/gegart · Trauben längs geviertelt</text>
+  </svg>`;
+}
+
+export function renderFamilyTableSvg(input: FamilyTableLabInput): string {
+  const ev = evaluateFamilyTable(input);
+  const colCls = (lvl: "good" | "mixed" | "risk") =>
+    lvl === "good" ? "svg-ok-fill" : lvl === "mixed" ? "svg-viz-active" : "svg-warn-fill";
+  const mark = (lvl: "good" | "mixed" | "risk") =>
+    lvl === "good" ? "✓" : lvl === "mixed" ? "○" : "✕";
+
+  const cards = [
+    { x: 24, y: 46, ind: ev.indicators[0] },
+    { x: 340, y: 46, ind: ev.indicators[1] },
+    { x: 24, y: 122, ind: ev.indicators[2] },
+    { x: 340, y: 122, ind: ev.indicators[3] },
+  ];
+
+  const laneText =
+    input.laneCheck === "unchecked"
+      ? "Verantwortungsteilung nach Satter (sDOR): Eltern-Bahn vs. Kind-Bahn zuordnen"
+      : input.laneCheck === "parents-control-amount"
+        ? "✕ Konflikt: Ob & Wie viel gehört in die Kind-Bahn — nicht unter Eltern-Kontrolle"
+        : ev.laneOk
+          ? "✓ Verantwortungsteilung sauber erkannt: Eltern (Was, Wann, Wo) · Kind (Ob, Wie viel)"
+          : "○ Prüfe den Schwerpunkt dieses Konflikts: Eltern-Bahn oder Kind-Bahn?";
+
+  return `<svg class="lab-svg" viewBox="0 0 660 226" role="img" aria-label="Qualitative Auswirkung auf Druckfreiheit, Verantwortungsteilung, Probierchance und Eltern-Entlastung am Familientisch">
+    <rect x="0" y="0" width="660" height="226" rx="12" class="svg-canvas"/>
+    <text x="24" y="28" class="svg-small-strong">Qualitative Wirkung am Familientisch (bewusst ohne künstlichen „Eltern-Score“)</text>
+    ${cards
+      .map(
+        ({ x, y, ind }) => `<g>
+      <rect x="${x}" y="${y}" width="296" height="62" rx="10" class="svg-card"/>
+      <rect x="${x + 12}" y="${y + 12}" width="10" height="38" rx="5" class="${colCls(ind.level)}"/>
+      <text x="${x + 32}" y="${y + 27}" class="svg-small-strong">${esc(ind.label)}</text>
+      <text x="${x + 32}" y="${y + 47}" class="svg-sub-tiny">${mark(ind.level)} ${esc(ind.stateText)}</text>
+    </g>`,
+      )
+      .join("")}
+    <rect x="24" y="194" width="612" height="24" rx="6" class="${ev.allOk ? "svg-ok-fill" : ev.counterproductive ? "svg-warn-fill" : "svg-viz-active"}" opacity="0.22"/>
+    <text x="330" y="210" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${esc(laneText)}</text>
+  </svg>`;
+}
+
 export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()): string {
   if (kind === "drinks") {
     const d = states.drinks;
@@ -491,7 +608,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 1B · ALLTAGSTELLER NACH DGE 2024</span></div>
       <h2 id="lab-heading">Alltagsteller- &amp; Nährstoffbalance-Baukasten (Alex &amp; Sam)</h2>
-      <p>Stelle einen stimmigen Alltagstag ohne Kalorienzählen zusammen und beobachte <strong>Ballaststoffe (≥ 30 g)</strong>, <strong>Fettqualität</strong>, <strong>Fleischgrenze (≤ 300 g/Woche)</strong>, <strong>Erwachsenen-Salz (≤ 6 g/Tag)</strong> sowie die <strong>Stufe-1-Leitplanken</strong> (Kleinkind-Nussschutz, Kinderportion vor dem Salzen abnehmen &amp; B12 bei veganer Kost).</p>
+      <p>Stelle einen stimmigen Alltagstag ohne Kalorienzählen zusammen und beobachte <strong>Ballaststoffe (≥ 30 g)</strong>, <strong>Fettqualität</strong>, <strong>Fleischgrenze (≤ 300 g/Woche)</strong>, <strong>Erwachsenen-Salz (≤ 6 g/Tag)</strong> sowie die <strong>Sicherheits-Leitplanken</strong> (Kleinkind-Nussschutz, Kinderportion vor dem Salzen abnehmen &amp; B12 bei veganer Kost).</p>
       <div class="lab-controls">
         <label for="pl-veg">Gemüse &amp; Obst pro Tag: <strong id="pl-veg-val">${p.vegPortions} Portionen</strong>
           <input id="pl-veg" type="range" min="0" max="6" step="1" value="${p.vegPortions}" aria-valuetext="${p.vegPortions} Portionen Gemüse und Obst" />
@@ -644,6 +761,79 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     </section>`;
   }
 
+  if (kind === "child-safety") {
+    const cs = states.childSafety;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 5 · ALTERS- &amp; LEBENSMITTELSICHERHEITS-PRÜFSTAND (0–6 JAHRE)</span></div>
+      <h2 id="lab-heading">10 fiktive Familienfälle (Alex &amp; Sam) — sicher, abwandeln oder tabu?</h2>
+      <p>Prüfe zehn typische Alltagssituationen vom 9 Monate alten Baby bis zum 5-jährigen Kita-Kind auf <strong>Botulismus (Honig &lt; 1 J.)</strong>, <strong>Aspirationsgefahr (Nüsse, rohe Karotten, runde Früchte)</strong>, <strong>Infektionsschutz (rohe Tierprodukte &amp; TK-Beeren)</strong> sowie <strong>Salz und Quetschbeutel</strong>. Achte genau auf den Unterschied zwischen weichen Früchten und hartem rohem Wurzelgemüse — und erkenne auch die beiden bereits sicher zubereiteten Beispiele!</p>
+      <div class="lab-controls">
+        <label for="cs-case" class="lab-span-full">Fiktive Alltagssituation (10 Fälle · 0–6 Jahre)
+          <select id="cs-case">${CHILD_SAFETY_CASES.map((c) => `<option value="${c.id}" ${c.id === cs.caseId ? "selected" : ""}>${esc(c.title)}</option>`).join("")}</select>
+        </label>
+        <label for="cs-verdict" class="lab-span-full">1. Sicherheits-Einstufung für dieses Kind
+          <select id="cs-verdict">
+            <option value="unchecked" ${cs.verdict === "unchecked" ? "selected" : ""}>Einstufung wählen</option>
+            <option value="taboo" ${cs.verdict === "taboo" ? "selected" : ""}>Tabu in diesem Alter / in dieser Form — vollständig weglassen</option>
+            <option value="modify" ${cs.verdict === "modify" ? "selected" : ""}>So unsicher — aber mit gezielter kindgerechter Abwandlung sicher nutzbar</option>
+            <option value="safe" ${cs.verdict === "safe" ? "selected" : ""}>Altersgerecht &amp; sicher — kann unverändert serviert werden</option>
+          </select>
+        </label>
+        <label for="cs-action" class="lab-span-full">2. Welche konkrete Schutz- oder Zubereitungsregel greift?
+          <select id="cs-action">
+            <option value="none" ${cs.action === "none" ? "selected" : ""}>Schutzregel wählen</option>
+            <option value="avoid-honey-under-1" ${cs.action === "avoid-honey-under-1" ? "selected" : ""}>Kein Honig im gesamten 1. Lebensjahr (BfR: Säuglingsbotulismus-Schutz)</option>
+            <option value="grind-nuts-or-smooth-butter" ${cs.action === "grind-nuts-or-smooth-butter" ? "selected" : ""}>Keine Nüsse im Ganzen oder in Stücken — nur fein gemahlen eingerührt oder als glattes Mus</option>
+            <option value="grate-fine-or-cook-soft" ${cs.action === "grate-fine-or-cook-soft" ? "selected" : ""}>Hartes rohes Wurzelgemüse (Karotte) fein reiben oder weich garen (nicht als harte Stücke/Viertel!)</option>
+            <option value="quarter-lengthwise" ${cs.action === "quarter-lengthwise" ? "selected" : ""}>Glatte, weiche runde Früchte (Trauben/Kirschtomaten) stets längs vierteln</option>
+            <option value="cook-through-70c-no-raw-animal" ${cs.action === "cook-through-70c-no-raw-animal" ? "selected" : ""}>Keine rohen tierischen Produkte / ungekochten TK-Beeren — vollständig durcherhitzen (≥ 70 °C / ≥ 2 Min.)</option>
+            <option value="separate-before-salting" ${cs.action === "separate-before-salting" ? "selected" : ""}>Basis salzarm kochen, Kinderportion vor dem Salzen abnehmen (1–3 J.: ~1 g Salz/Tag)</option>
+            <option value="offer-whole-pieces-and-cup" ${cs.action === "offer-whole-pieces-and-cup" ? "selected" : ""}>Kein Dauernuckeln am Quetschbeutel — weiche Obststücke zum Kauen &amp; Wasser im Becher anbieten</option>
+            <option value="serve-as-prepared" ${cs.action === "serve-as-prepared" ? "selected" : ""}>Unverändert servieren: Zubereitung erfüllt bereits alle altersgerechten Sicherheitsregeln</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "family-table") {
+    const ft = states.familyTable;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 6 · FAMILIEN-ESSTISCH- &amp; REAKTIONS-PRÜFSTAND (ALEX &amp; SAM)</span></div>
+      <h2 id="lab-heading">6 realistische Tischkonflikte — Responsive Feeding statt Machtkampf</h2>
+      <p>Erprobe sechs typische Alltagskonflikte am Familientisch und beobachte die <strong>qualitative Auswirkung</strong> auf <strong>Druckfreiheit</strong>, <strong>Verantwortungsteilung (Satter sDOR)</strong>, <strong>Probierchance</strong> und <strong>Eltern-Entlastung</strong> — bewusst <em>ohne</em> künstlichen „Eltern-Score“ oder Schulnote.</p>
+      <div class="lab-controls">
+        <label for="ft-conflict" class="lab-span-full">Fiktive Tischsituation (6 Fälle · Alex &amp; Sam)
+          <select id="ft-conflict">${FAMILY_CONFLICTS.map((c) => `<option value="${c.id}" ${c.id === ft.conflictId ? "selected" : ""}>${esc(c.title)}</option>`).join("")}</select>
+        </label>
+        <label for="ft-response" class="lab-span-full">1. Wie reagieren Alex &amp; Sam am Tisch?
+          <select id="ft-response">
+            <option value="none" ${ft.response === "none" ? "selected" : ""}>Reaktion wählen</option>
+            <option value="neutral-mere-exposure" ${ft.response === "neutral-mere-exposure" ? "selected" : ""}>Gelassen bleiben, Ablehnung akzeptieren, vertraute Komponente bleibt stehen &amp; Gemüse ohne Druck erneut anbieten</option>
+            <option value="no-bribe-equal-dessert" ${ft.response === "no-bribe-equal-dessert" ? "selected" : ""}>Kein „Wenn-dann“-Handel: Gemüse &amp; Nachtisch strikt entkoppeln (Essen nie als Belohnung/Strafe)</option>
+            <option value="respect-satiety-end-calmly" ${ft.response === "respect-satiety-end-calmly" ? "selected" : ""}>Max. 1–2× freundlich ermutigen, Sättigungssignal respektieren, Mahlzeit ruhig beenden &amp; kein Ersatzessen</option>
+            <option value="deconstructed-safe-food" ${ft.response === "deconstructed-safe-food" ? "selected" : ""}>Ein Baukasten-Essen für alle (getrennte Schüsseln + mind. 1 vertraute Komponente) statt Extrawurst kochen</option>
+            <option value="screen-free-calm-routine" ${ft.response === "screen-free-calm-routine" ? "selected" : ""}>Bildschirm aus, kurze ruhige Tischzeit, Vorbild leben &amp; selbstständiges Essen unterstützen</option>
+            <option value="structured-meal-pauses" ${ft.response === "structured-meal-pauses" ? "selected" : ""}>Fester Mahlzeitenrhythmus (z. B. 3 Haupt- + 2 kleine Zwischenmahlzeiten) mit 2–3 h Essenspause (nur Wasser/Tee)</option>
+            <option value="pressure-three-bites" ${ft.response === "pressure-three-bites" ? "selected" : ""}>Essensdruck: „Mindestens drei Anstands-Bissen, sonst bleibst du sitzen!“</option>
+            <option value="bribe-with-sweets" ${ft.response === "bribe-with-sweets" ? "selected" : ""}>Belohnungshandel: „Erst die Erbsen aufessen, dann bekommst du Eis!“</option>
+            <option value="cook-extra-meal" ${ft.response === "cook-extra-meal" ? "selected" : ""}>Kurzbestell-Küche: Sofort extra Nudeln mit Ketchup als Ersatz kochen</option>
+          </select>
+        </label>
+        <label for="ft-lane" class="lab-span-full">2. Welche Bahn der Verantwortungsteilung (Satter sDOR) steht hier im Fokus?
+          <select id="ft-lane">
+            <option value="unchecked" ${ft.laneCheck === "unchecked" ? "selected" : ""}>Verantwortung zuordnen</option>
+            <option value="parents-what-when-where" ${ft.laneCheck === "parents-what-when-where" ? "selected" : ""}>Eltern-Bahn (Was, Wann, Wo): Auswahl, Rhythmus, Baukasten &amp; ruhige Tischumgebung gestalten</option>
+            <option value="child-whether-how-much" ${ft.laneCheck === "child-whether-how-much" ? "selected" : ""}>Kind-Bahn (Ob &amp; Wie viel): Appetit, Sättigung und Probier-Tempo beim Kind belassen</option>
+            <option value="parents-control-amount" ${ft.laneCheck === "parents-control-amount" ? "selected" : ""}>Eltern steuern zusätzlich, ob und wie viel das Kind isst</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
   if (kind === "label") {
     const l = states.label;
     return `<section class="panel lab" aria-labelledby="lab-heading">
@@ -787,6 +977,40 @@ export function renderLabOutput(kind: LabKind, states: AllLabStates): string {
       </div>
       <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.summary)}</p>
       ${renderGoals(evaluateKitchenGoals(k))}`;
+  }
+
+  if (kind === "child-safety") {
+    const cs = states.childSafety;
+    const ev = evaluateChildSafety(cs);
+    const metaText = ev.allOk ? `${ev.item.ageLabel} · ${ev.item.referenceAnchor}` : ev.item.topicTag;
+    return `<div class="pair-cards" style="grid-template-columns: 1fr;">
+        <div class="pair-card">
+          <div class="pair-card-head">
+            <div><strong>${esc(ev.item.title)}</strong><div class="pair-meta">${esc(metaText)}</div></div>
+          </div>
+          <p class="pair-ingredients">${esc(ev.item.context)}</p>
+        </div>
+      </div>
+      ${renderChildSafetySvg(cs)}
+      <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.feedback)}</p>
+      ${renderGoals(evaluateChildSafetyGoals(cs))}`;
+  }
+
+  if (kind === "family-table") {
+    const ft = states.familyTable;
+    const ev = evaluateFamilyTable(ft);
+    const metaText = ev.allOk ? ev.conflict.evidenceAnchor : ev.conflict.topicTag;
+    return `<div class="pair-cards" style="grid-template-columns: 1fr;">
+        <div class="pair-card">
+          <div class="pair-card-head">
+            <div><strong>${esc(ev.conflict.title)}</strong><div class="pair-meta">${esc(metaText)}</div></div>
+          </div>
+          <p class="pair-ingredients">${esc(ev.conflict.context)}</p>
+        </div>
+      </div>
+      ${renderFamilyTableSvg(ft)}
+      <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.feedback)}</p>
+      ${renderGoals(evaluateFamilyTableGoals(ft))}`;
   }
 
   if (kind === "label") {
@@ -1005,6 +1229,54 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
     [budget, energy, veg, carb, prot, thermal, cool].forEach((el) =>
       el?.addEventListener("change", update),
     );
+    paint();
+    return;
+  }
+
+  if (kind === "child-safety") {
+    const caseSel = root.querySelector<HTMLSelectElement>("#cs-case");
+    const verdictSel = root.querySelector<HTMLSelectElement>("#cs-verdict");
+    const actionSel = root.querySelector<HTMLSelectElement>("#cs-action");
+
+    const update = (resetChoice: boolean) => {
+      if (resetChoice) {
+        if (verdictSel) verdictSel.value = "unchecked";
+        if (actionSel) actionSel.value = "none";
+      }
+      states.childSafety = {
+        caseId: (caseSel?.value ?? "honey-infant") as ChildSafetyCaseId,
+        verdict: (verdictSel?.value ?? "unchecked") as SafetyVerdict,
+        action: (actionSel?.value ?? "none") as SafetyAction,
+      };
+      paint();
+    };
+
+    caseSel?.addEventListener("change", () => update(true));
+    [verdictSel, actionSel].forEach((el) => el?.addEventListener("change", () => update(false)));
+    paint();
+    return;
+  }
+
+  if (kind === "family-table") {
+    const conflictSel = root.querySelector<HTMLSelectElement>("#ft-conflict");
+    const responseSel = root.querySelector<HTMLSelectElement>("#ft-response");
+    const laneSel = root.querySelector<HTMLSelectElement>("#ft-lane");
+
+    const update = (resetChoice: boolean) => {
+      if (resetChoice) {
+        if (responseSel) responseSel.value = "none";
+        if (laneSel) laneSel.value = "unchecked";
+      }
+      states.familyTable = {
+        conflictId: (conflictSel?.value ?? "broccoli-refused") as FamilyConflictId,
+        response: (responseSel?.value ?? "none") as ParentResponseId,
+        laneCheck: (laneSel?.value ?? "unchecked") as ResponsibilityLane,
+      };
+      paint();
+    };
+
+    conflictSel?.addEventListener("change", () => update(true));
+    [responseSel, laneSel].forEach((el) => el?.addEventListener("change", () => update(false)));
     paint();
     return;
   }

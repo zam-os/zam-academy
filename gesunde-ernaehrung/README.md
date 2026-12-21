@@ -1,12 +1,12 @@
 # Gesunde Ernährung (`gesunde-ernaehrung`)
 
-Erwachsenen-Lernpfad im Weltwissen-Atlas der ZAM Academy (**Gesundheit & Energie › Ernährung** · **Stufe 2: LB 1–LB 4**, 15 Kernlektionen, 6 interaktive Hauptlabore, 60 ZAM-Karten).
+Erwachsenen- und Familien-Lernpfad im Weltwissen-Atlas der ZAM Academy (**Gesundheit & Energie › Ernährung** · **Vollausbau: LB 1–LB 6**, 22 Kernlektionen, 8 interaktive Hauptlabore, 88 ZAM-Karten).
 
 - **Wissenschaftliche Grundlegung & Auswahlplan:** [`docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md`](../docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md)
 - **Geprüfte Primärquellen:** [`docs/gesunde-ernaehrung-quellen.md`](../docs/gesunde-ernaehrung-quellen.md) & [`coverage.json`](coverage.json)
-- **ZAM-Zelle:** `zam-academy:gesunde-ernaehrung` ([`cell.json`](cell.json) · 15 Atome, 60 Karten, `typical_age_min: 18`)
+- **ZAM-Zelle:** `zam-academy:gesunde-ernaehrung` ([`cell.json`](cell.json) · 22 Atome, 88 Karten, `typical_age_min: 18`)
 
-## Inhalte in Stufe 2 (`v0.1`)
+## Inhalte im Vollausbau (`v0.2`)
 
 - **Lernbereich 1 — Energie, Sättigung & Flüssigkeit (4 Lektionen · `--stage-hue: 142`):**
   1. `energie-saettigung-alltag` — Sättigungsarchitektur, Energiedichte & Ballaststoffe (≥ 30 g/Tag) inkl. BIÖG-Leitplanke
@@ -27,8 +27,15 @@ Erwachsenen-Lernpfad im Weltwissen-Atlas der ZAM Academy (**Gesundheit & Energie
   13. `feierabend-low-energy` — 15–25-Minuten-Parallelküche & 5–10-Minuten-Low-Energy-Abendessen statt Lieferdienst-Reflex (**Hauptlabor 4 · Feierabend- & BfR-Baukasten**)
   14. `gar-kuehl-sicherheit` — Durchgaren/Aufwärmen ≥ 70 °C (2 Min.), Heißhalten ≥ 60 °C, flaches Rasch-Kühlen < 7 °C (WHO: max. 2 h Raumtemperatur), 2–3-Tage-Regel & MHD vs. Verbrauchsdatum (BfR, WHO, BZfE)
   15. `naehrstoffschonung-acrylamid` — Vitaminschonendes Dünsten & TK-Naturgemüse, BfR-Acrylamid-Regel „Vergolden statt verkohlen“ (≤ 180 °C) & sichere Resteverwertung
-
-Stufe 3 (LB 5 1 000 Tage/Kleinkind-Sicherheit & LB 6 Familienküche/Responsive Feeding) baut im nächsten Ausbauschritt nahtlos auf diesen stabilen semantischen Lektions-IDs auf.
+- **Lernbereich 5 — Frühe Kindheit, 1 000 Tage & kindgerechte Sicherheit (3 Lektionen · `--stage-hue: 312`):**
+  16. `schwangerschaft-beikost` — Schwangerschaft (0 g Alkohol, ≤ 200 mg Koffein, Folsäure 400/800 µg, Jod 100–150 µg, Schutz vor Listeriose & Toxoplasmose; Alaze-Hagemann 2026) & Beikoststart (5.–7. Mon. / 17–26 Wo., Reifezeichen, Weiterstillen, kein verzögertes Allergen-Meiden, ab 3. Brei Leitungswasser aus dem Becher; Abou-Dakn 2024)
+  17. `sicherheit-kleinkind-essen` — Akute Lebensmittelsicherheit 0–6 Jahre: kein Honig < 1 J. (BfR Botulismus), Nüsse nur fein gemahlen/glattes Mus, harte rohe Karotten fein gerieben/weich gegart, Trauben längs geviertelt, keine rohen Tierprodukte/ungekochten TK-Beeren & Kinderportion vor dem Salzen abnehmen (**Hauptlabor 5 · 10 Familienfälle 0–6 Jahre**)
+  18. `getraenke-quetschies-brotdose` — Kindergetränke (820 ml Wasser 1–< 4 J. aus Becher/Tasse), Quetschbeutel-Kritik (Karies, Säuren, Dauernuckeln, fehlendes Kauen; Gesund ins Leben 2023), „Kinderlebensmittel“-Check (VZ 2025) & 4-Bausteine-Kita-Brotdose (BIÖG)
+- **Lernbereich 6 — Familienküche, Responsive Feeding & Esskultur ohne Machtkampf (4 Lektionen · `--stage-hue: 174`):**
+  19. `verantwortungsteilung-satter` — Responsive Feeding & Verantwortungsteilung nach Satter (sDOR: Eltern Was/Wann/Wo vs. Kind Ob/Wie viel; Satter 1986/1990, Lohse & Mitchell 2021, Black & Aboud 2011) inkl. kinderärztlicher Abklärungsgrenze
+  20. `picky-eating-ohne-druck` — Neophobie (Höhepunkt 2–6 J.), warum Essensdruck (Galloway 2006) & Belohnungshandel (Birch 1984 / Gesund ins Leben) schaden und druckfreies *Mere Exposure* (8–10+ Kontakte; Wardle 2003, Nekitsing 2018) wirkt (**Hauptlabor 6 · 6 Tischkonflikte ohne künstlichen „Eltern-Score“**)
+  21. `baukasten-familienessen` — Ein Essen für alle: Baukasten-Gerichte (*Deconstructed Meals*) mit mindestens einer vertrauten Komponente, Kinderportion vor dem Salzen abnehmen & altersgerechtes Einbeziehen
+  22. `familien-wochenrhythmus` — Qualitätsmerkmale gemeinsamer Mahlzeiten (3 Haupt- + 2 kleine Snacks, 2–3 h Essenspausen mit nur Wasser/Tee, Bildschirme aus; Dallacker 2018/2019 & Yee 2017 ehrlich als überwiegend beobachtend eingeordnet), 2 Komponenten-Anker, 2 Abend-Defaults & Gelassenheit bei Ausnahmen
 
 ## Lokale Entwicklung & Prüfung
 

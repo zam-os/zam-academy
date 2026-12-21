@@ -41,17 +41,33 @@ const PINNED_IDS = [
   "feierabend-low-energy",
   "gar-kuehl-sicherheit",
   "naehrstoffschonung-acrylamid",
+  "schwangerschaft-beikost",
+  "sicherheit-kleinkind-essen",
+  "getraenke-quetschies-brotdose",
+  "verantwortungsteilung-satter",
+  "picky-eating-ohne-druck",
+  "baukasten-familienessen",
+  "familien-wochenrhythmus",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 15 semantic lesson IDs for Stufe 2 (LB 1–LB 4) and attaches all 6 flagship labs", () => {
+  it("pins all 22 semantic lesson IDs for Vollausbau (LB 1–LB 6) and attaches all 8 flagship labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(15);
-    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4]);
+    expect(CORE_LESSONS).toHaveLength(22);
+    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4, 5, 6]);
     const labs = LESSONS.map((l) => l.lab).filter(Boolean);
-    expect(labs).toEqual(["drinks", "plate", "micronutrients", "label", "budget", "kitchen"]);
+    expect(labs).toEqual([
+      "drinks",
+      "plate",
+      "micronutrients",
+      "label",
+      "budget",
+      "kitchen",
+      "child-safety",
+      "family-table",
+    ]);
   });
 
   it("ensures every lesson has figure, quiz, workshop, two distinct task levels and valid sources", () => {
@@ -111,11 +127,11 @@ describe("curriculum & German learner-text conventions", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(52);
-    expect(TERMS.length).toBeGreaterThanOrEqual(18);
+    expect(SOURCES.length).toBe(69);
+    expect(TERMS.length).toBeGreaterThanOrEqual(24);
   });
 
-  it("includes all mandatory Stufe-1 and Stufe-2 safety guardrails and follows German prose rules (including hints)", () => {
+  it("includes all mandatory Stufe-1, Stufe-2 and Stufe-3 safety guardrails and follows German prose rules (including hints)", () => {
     const allTexts: string[] = [];
     for (const l of LESSONS) {
       allTexts.push(
@@ -168,8 +184,20 @@ describe("curriculum & German learner-text conventions", () => {
     expect(joined).toContain("10 bis 60 °C");
     expect(joined).toContain("5 bis 60 °C");
     expect(joined).toContain("Vergolden statt verkohlen");
+    expect(joined).toContain("Clostridium botulinum");
+    expect(joined).toContain("fein gerieben");
+    expect(joined).toContain("längs geviertelt");
+    expect(joined).toContain("820 ml");
+    expect(joined).toContain("Quetschbeutel");
+    expect(joined).toContain("Verantwortungsteilung");
+    expect(joined).toContain("Galloway");
+    expect(joined).toContain("Birch");
+    expect(joined).toContain("Nekitsing");
+    expect(joined).toContain("4 017");
+    expect(joined).toContain("Dallacker");
     expect(joined).not.toContain("4 × 3");
     expect(joined).not.toContain("Wegwurfpflicht");
+    expect(joined).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
   });
 
   it("formats German decimals with comma and real minus sign", () => {
@@ -202,10 +230,10 @@ describe("coverage.json & cell.json contracts", () => {
 
   it("validates cell.json atoms, independent random ULIDs, prerequisites, tier2 solutions and distractors", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.2");
+    expect(cell.version).toBe("2026.12.3");
     expect(cell.atoms).toHaveLength(LESSONS.length);
     const totalCards = cell.atoms.reduce((sum, atom) => sum + atom.practice_items.length, 0);
-    expect(totalCards).toBe(60);
+    expect(totalCards).toBe(88);
 
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const seenIds = new Set<string>();
@@ -220,7 +248,7 @@ describe("coverage.json & cell.json contracts", () => {
       expect(atom.typical_age_min).toBe(18);
       expect(atom.curricula[0]?.provider).toBe("zam-academy");
       expect(atom.curricula[0]?.subject).toBe("gesunde-ernaehrung");
-      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4"]).toContain(
+      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4", "etappe-5", "etappe-6"]).toContain(
         atom.curricula[0]?.topic_code,
       );
       expect(atom.practice_items.length).toBe(4);
@@ -251,9 +279,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     }
 
-    // All 75 ULIDs (15 atoms + 60 cards) must carry independent random entropy
-    expect(seenIds.size).toBe(75);
-    expect(entropyPrefixes.size).toBe(75);
+    // All 110 ULIDs (22 atoms + 88 cards) must carry independent random entropy
+    expect(seenIds.size).toBe(110);
+    expect(entropyPrefixes.size).toBe(110);
 
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);

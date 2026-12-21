@@ -1,5 +1,13 @@
 export type Level = 1 | 2;
-export type LabKind = "drinks" | "plate" | "micronutrients" | "label" | "budget" | "kitchen";
+export type LabKind =
+  | "drinks"
+  | "plate"
+  | "micronutrients"
+  | "label"
+  | "budget"
+  | "kitchen"
+  | "child-safety"
+  | "family-table";
 export type IconName =
   | "leaf"
   | "drop"
@@ -15,10 +23,12 @@ export type IconName =
   | "lab"
   | "book"
   | "layers"
-  | "alert";
+  | "alert"
+  | "heart"
+  | "users";
 
 export interface Stage {
-  readonly lb: 1 | 2 | 3 | 4;
+  readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
   readonly topicCode: string;
   readonly title: string;
   readonly shortTitle: string;
@@ -67,7 +77,7 @@ export interface SafetyNote {
 
 export interface Lesson {
   readonly id: string;
-  readonly lb: 1 | 2 | 3 | 4;
+  readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
   readonly title: string;
   readonly subtitle: string;
   readonly intro: string;
