@@ -177,6 +177,34 @@ export function hasExternalReset(): boolean {
   return browserStore.hasExternalReset();
 }
 
+/**
+ * Merges shared progress written by another tab without overriding the
+ * current tab's active lesson, level, or a draft currently being edited.
+ */
+export function mergeExternalProgress(
+  local: Progress,
+  incoming: Progress,
+  focusedDraftKey: string | null = null,
+): Progress {
+  const drafts: Record<string, string> = { ...local.drafts };
+  for (const [key, value] of Object.entries(incoming.drafts)) {
+    if (key !== focusedDraftKey) {
+      drafts[key] = value;
+    }
+  }
+  const mergedWriting = [...new Set([...local.writingDone, ...incoming.writingDone])].filter((key) =>
+    canReviewDraft(drafts[key] ?? ""),
+  );
+  return {
+    activeLessonId: local.activeLessonId,
+    level: local.level,
+    quizDone: [...new Set([...local.quizDone, ...incoming.quizDone])],
+    workshopDone: [...new Set([...local.workshopDone, ...incoming.workshopDone])],
+    writingDone: mergedWriting,
+    drafts,
+  };
+}
+
 export function isComplete(progress: Progress, lessonId: string): boolean {
   const lesson = findLesson(lessonId);
   if (!lesson) return false;

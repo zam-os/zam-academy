@@ -16,6 +16,7 @@ import {
   hasExternalReset,
   isComplete,
   loadProgress,
+  mergeExternalProgress,
   RESET_EPOCH_KEY,
   resetStoredProgress,
   saveProgress,
@@ -465,6 +466,12 @@ function renderLesson(): string {
             : "";
         })
         .join("")}</ul>
+      ${
+        lesson.studyCitations && lesson.studyCitations.length > 0
+          ? `<p class="small"><strong>Zitierte Fachstudien (Auswahl):</strong></p>
+             <ul class="source-list">${lesson.studyCitations.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
+          : ""
+      }
       <p class="small">Stand der Quellenprüfung: ${EDITORIAL_DATE}. Alle Fallgeschichten (Alex &amp; Sam) sind eigens verfasste Lernbeispiele.</p>
     </details>
 
@@ -813,8 +820,17 @@ window.addEventListener("storage", (e) => {
     handleExternalReset(true);
   } else if (e.key === STORAGE_KEY && e.newValue !== null) {
     const reloaded = loadProgress();
-    progress = reloaded.progress;
-    render();
+    const activeEl = document.activeElement;
+    const isEditingDraft = activeEl instanceof HTMLTextAreaElement && activeEl.id === "draft";
+    const focusedDraftKey = isEditingDraft
+      ? writingKey(progress.activeLessonId, progress.level)
+      : null;
+    progress = mergeExternalProgress(progress, reloaded.progress, focusedDraftKey);
+    if (isEditingDraft) {
+      updateHeaderProgress();
+    } else {
+      render();
+    }
   }
 });
 

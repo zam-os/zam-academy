@@ -53,6 +53,11 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/",
   },
   {
+    id: "dge-natrium",
+    label: "DGE: Referenzwerte Natrium (Kleinkinder 1–3 Jahre: 400 mg Natrium ≈ 1 g Salz/Tag)",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/natrium/",
+  },
+  {
     id: "dge-vegan",
     label: "DGE (2024): FAQ zur veganen Ernährung (Vitamin-B12-Pflicht)",
     url: "https://www.dge.de/gesunde-ernaehrung/faq/faqs-vegane-ernaehrung/",
@@ -69,7 +74,7 @@ export const SOURCES: readonly SourceRef[] = [
   },
   {
     id: "bzfe-nutriscore",
-    label: "BZfE: Nutri-Score – Vergleich innerhalb derselben Produktkategorie",
+    label: "BZfE: Nutri-Score – Vergleich nach Produktkategorie oder Verzehrsanlass",
     url: "https://www.bzfe.de/kueche-und-alltag/einkaufen/nutri-score",
   },
   {
@@ -89,12 +94,12 @@ export const SOURCES: readonly SourceRef[] = [
   },
   {
     id: "who-sodium",
-    label: "WHO: Sodium reduction – Fact Sheet (< 5 g Salz/Tag)",
+    label: "WHO: Sodium reduction – Fact Sheet (< 5 g Salz/Tag für Erwachsene)",
     url: "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
   },
   {
     id: "gil-koffein",
-    label: "Netzwerk Gesund ins Leben: Koffein in der Schwangerschaft (≤ 200 mg/Tag)",
+    label: "Netzwerk Gesund ins Leben: Koffein in der Schwangerschaft (≤ 200 mg/Tag, keine Energy-Drinks)",
     url: "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/weitere-gesundheitsaspekte/koffein-in-der-schwangerschaft/",
   },
   {
@@ -113,19 +118,39 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.bfr.bund.de/presseinformation/erstickungsgefahr-von-kleinkindern-durch-nuesse/",
   },
   {
+    id: "bfr-kraeutertee",
+    label: "BfR: Kräuter- und Früchtetees unbedingt mit kochendem Wasser aufgießen",
+    url: "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/",
+  },
+  {
     id: "bioeg-essstoerungen",
     label: "BIÖG: Essstörungen – Information, Beratung & Hilfe",
     url: "https://essstoerungen.bioeg.de/",
   },
   {
     id: "sgb5-43",
-    label: "§ 43 SGB V: Ergänzende Leistungen zur Rehabilitation (Ernährungstherapie)",
+    label: "§ 43 SGB V: Ergänzende Leistungen zur Rehabilitation (gesetzliche Grundlage ambulanter Ernährungstherapie)",
     url: "https://www.gesetze-im-internet.de/sgb_5/__43.html",
   },
   {
-    id: "bvl-health-claims",
-    label: "BVL: Gesundheitsbezogene Aussagen – Health Claims (VO (EG) Nr. 1924/2006)",
-    url: "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/04_AntragstellerUnternehmen/01_HealthClaims/lm_healthClaims_node.html",
+    id: "bmleh-health-claims",
+    label: "BMLEH: Nährwert- und gesundheitsbezogene Angaben – Health Claims (VO (EG) Nr. 1924/2006)",
+    url: "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/naehrwertinformationen-health-claims.html",
+  },
+  {
+    id: "bmleh-allergene",
+    label: "BMLEH: Allergenkennzeichnung ist Pflicht (14 Hauptallergene, Getreide namentlich)",
+    url: "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/allergenkennzeichnung.html",
+  },
+  {
+    id: "bmleh-leitsaetze",
+    label: "BMLEH / Deutsches Lebensmittelbuch: Leitsätze gesamt (u. a. Brot & Kleingebäck: Vollkornbrot ≥ 90 %, PDF)",
+    url: "https://www.bmleh.de/SharedDocs/Downloads/DE/_Ernaehrung/Lebensmittel-Kennzeichnung/leitsatze-gesamt.pdf?__blob=publicationFile&v=2",
+  },
+  {
+    id: "frsaftv-3",
+    label: "§ 3 FrSaftErfrischGetrV: Abs. 6 & 7 („kein Zucker zugesetzt“ bei Nektar vs. Fruchtsaft-Hinweis)",
+    url: "https://www.gesetze-im-internet.de/frsaftv_2004/__3.html",
   },
   {
     id: "lebensmittelklarheit-zucker",
@@ -134,7 +159,7 @@ export const SOURCES: readonly SourceRef[] = [
   },
   {
     id: "vz-kinderlebensmittel",
-    label: "Verbraucherzentralen (März 2025): Marktcheck Kinderlebensmittel 2025 (PDF)",
+    label: "Verbraucherzentrale Baden-Württemberg e. V. (März 2025): Marktcheck Kinderlebensmittel 2025 (PDF)",
     url: "https://www.verbraucherzentrale.de/sites/default/files/2025-03/marktcheck-kinderlebensmittel-2025.pdf",
   },
   {
@@ -165,7 +190,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Freie Zucker (WHO)",
-    "Alle zugesetzten Mono- und Disaccharide sowie Zucker in Honig, Sirupen, Fruchtsäften und Fruchtsaftkonzentraten. WHO-Ziel: unter 10 % der Gesamtenergie (~50 g bei 2 000 kcal), bedingt unter 5 % (~25 g) — ohne pauschalen Ersatz durch Süßstoffe.",
+    "Alle zugesetzten Mono- und Disaccharide sowie Zucker in Honig, Sirupen, Fruchtsäften und Fruchtsaftkonzentraten. WHO-Ziel: unter 10 % der Gesamtenergie (< 50 g bei 2 000 kcal), bedingt unter 5 % (< 25 g) — ohne pauschalen Ersatz durch Süßstoffe.",
   ],
   [
     "Ultra-Processed Foods (UPF)",
@@ -173,11 +198,11 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Koffein-Schlafmodell",
-    "Dosis- und zeitabhängiger Zusammenhang zwischen Koffein und Schlaf: Meta-analytischer Modellwert ca. 8,8 Stunden für 107 mg Kaffee (Gardiner 2023), in der Crossover-RCT (Gardiner 2025) bei 100 mg bis 4 h moderat, bei 400 mg dagegen noch 12 h vor dem Schlaf schlaffragmentierend.",
+    "Dosis- und zeitabhängiger Zusammenhang zwischen Koffein und Schlaf: Meta-analytische Modellwerte ca. 8,8 Stunden für 107 mg und 13,2 Stunden für 217,5 mg (Gardiner 2023). In der Crossover-RCT (Gardiner 2025) zeigte eine 100-mg-Einzeldosis bis 4 h vor dem Schlaf keinen signifikanten Effekt; eine 400-mg-Einzeldosis beeinträchtigte innerhalb von 12 h Einschlafen und Schlafarchitektur und innerhalb von 8 h zusätzlich die Schlaffragmentierung.",
   ],
   [
     "EU-LMIV & „Big 7“",
-    "Verordnung (EU) Nr. 1169/2011: Pflichtangaben sind u. a. die Zutatenliste in absteigender Gewichtsreihenfolge, 14 hervorgehobene Allergene, QUID-Prozentangaben und die 7 Pflicht-Nährwerte pro 100 g oder 100 ml.",
+    "Verordnung (EU) Nr. 1169/2011: Pflichtangaben sind u. a. die Zutatenliste in absteigender Gewichtsreihenfolge, 14 hervorgehobene Allergene (glutenhaltiges Getreide namentlich wie WEIZEN, ROGGEN, GERSTE, HAFER), QUID-Prozentangaben und die 7 Pflicht-Nährwerte pro 100 g oder 100 ml (Ballaststoffe sind nach Art. 30 LMIV freiwillig).",
   ],
   [
     "QUID-Kennzeichnung",
@@ -185,11 +210,11 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "„Ohne Zuckerzusatz“ (VO (EG) Nr. 1924/2006)",
-    "Nährwertbezogene Angabe der Health-Claims-Verordnung: Kein zugesetzter Zucker und keine zum Süßen zugesetzten Lebensmittel (z. B. Sirup, Honig). Bedeutet ausdrücklich NICHT zuckerfrei — von Natur aus enthaltener Zucker zählt voll mit.",
+    "Nährwertbezogene Angabe der Health-Claims-Verordnung: Kein zugesetzter Zucker und keine zum Süßen zugesetzten Lebensmittel (z. B. Sirup, Honig). Bedeutet ausdrücklich NICHT zuckerfrei — natürlicher Zucker zählt voll mit. Wichtig nach § 3 Abs. 6/7 FrSaftErfrischGetrV: Bei Fruchtnektar oder Fruchtmus zulässig, bei reinem Fruchtsaft hingegen gilt wegen des Zuckerungsverbots nur „Fruchtsäfte enthalten nur von Natur aus vorkommende Zucker“.",
   ],
   [
     "Nutri-Score (§ 4a LMIDV)",
-    "Freiwillige fünfstufige Nährwert-Orientierung (A bis E) für den schnellen Vergleich innerhalb derselben Produktkategorie (z. B. Müsli vs. Müsli, nicht Müsli vs. Olivenöl).",
+    "Freiwillige fünfstufige Nährwert-Orientierung (A bis E; Rechtsgrundlage § 4a LMIDV, geschärfter Algorithmus ab 2024). Laut BZfE dient er dem Vergleich innerhalb derselben Produktkategorie oder für denselben Verzehrsanlass (z. B. Müsli vs. Müsli oder Schokoriegel vs. Nüsse als Snack).",
   ],
   [
     "Grundpreis (§§ 4, 5 PAngV)",
@@ -197,7 +222,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Portionsgrößeneffekt",
-    "Gut belegter Verhaltenseffekt (Hollands et al., 2015 Cochrane): Größere Packungen, Teller und Portionen führen unbewusst zu spürbar höherem Verzehr.",
+    "Experimentell gut belegter Verhaltenseffekt (Hollands et al., 2015 Cochrane): Größere Packungen, Teller und Portionen erhöhen Auswahl und tatsächlichen Verzehr konsistent.",
   ],
   [
     "Abend-Default",

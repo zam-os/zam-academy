@@ -80,4 +80,5 @@ export interface Lesson {
   readonly workshop: Workshop;
   readonly tasks: Readonly<Record<Level, WritingTask>>;
   readonly sourceIds: readonly string[];
+  readonly studyCitations?: readonly string[];
 }

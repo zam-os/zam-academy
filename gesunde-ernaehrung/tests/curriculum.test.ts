@@ -39,13 +39,15 @@ const PINNED_IDS = [
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 8 semantic lesson IDs for Stufe 1 (LB 1 & LB 3)", () => {
+  it("pins all 8 semantic lesson IDs for Stufe 1 (LB 1 & LB 3) and attaches all 4 flagship labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
     expect(CORE_LESSONS).toHaveLength(8);
     expect(STAGES.map((s) => s.lb)).toEqual([1, 3]);
+    const labs = LESSONS.map((l) => l.lab).filter(Boolean);
+    expect(labs).toEqual(["drinks", "plate", "label", "budget"]);
   });
 
-  it("ensures every lesson has figure, quiz, workshop, two task levels and valid sources", () => {
+  it("ensures every lesson has figure, quiz, workshop, two distinct task levels and valid sources", () => {
     const sourceIds = new Set(SOURCES.map((s) => s.id));
     const usedSources = new Set<string>();
     for (const lesson of LESSONS) {
@@ -92,6 +94,8 @@ describe("curriculum & German learner-text conventions", () => {
         expect(task.criteria).toHaveLength(3);
         expect(task.model.length).toBeGreaterThan(40);
       }
+      expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
+      expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
 
       expect(lesson.sourceIds.length).toBeGreaterThanOrEqual(1);
       for (const sid of lesson.sourceIds) {
@@ -103,7 +107,7 @@ describe("curriculum & German learner-text conventions", () => {
     expect(TERMS.length).toBeGreaterThanOrEqual(12);
   });
 
-  it("includes all mandatory Stufe-1 safety guardrails and follows German prose rules", () => {
+  it("includes all mandatory Stufe-1 safety guardrails and follows German prose rules (including hints)", () => {
     const allTexts: string[] = [];
     for (const l of LESSONS) {
       allTexts.push(
@@ -122,9 +126,11 @@ describe("curriculum & German learner-text conventions", () => {
         l.workshop.instruction,
         ...l.workshop.entries.flatMap((e) => [e.text, e.feedback]),
         l.tasks[1].prompt,
+        ...l.tasks[1].hints,
         l.tasks[1].model,
         ...l.tasks[1].criteria,
         l.tasks[2].prompt,
+        ...l.tasks[2].hints,
         l.tasks[2].model,
         ...l.tasks[2].criteria,
       );
@@ -132,11 +138,14 @@ describe("curriculum & German learner-text conventions", () => {
     const joined = allTexts.join("\n");
     expect(joined).not.toMatch(/\bpreview\b|Vorschau/i);
     expect(joined).not.toMatch(/\d\.\d/);
+    expect(joined).not.toMatch(/(?:^|\s)-\d/);
     expect(joined).toContain("essstoerungen.bioeg.de");
     expect(joined).toContain("200 mg Koffein");
+    expect(joined).toContain("Energy-Drinks");
     expect(joined).toContain("Vitamin-B12-Präparat");
-    expect(joined).toContain("weder im Ganzen noch in Stücken");
+    expect(joined).toContain("400 mg Natrium");
     expect(joined).toContain("112");
+    expect(joined).toContain("Verbraucherzentrale Baden-Württemberg");
   });
 
   it("formats German decimals with comma and real minus sign", () => {

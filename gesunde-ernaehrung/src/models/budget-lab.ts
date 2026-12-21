@@ -9,6 +9,7 @@ export interface BudgetOptionSpec {
   readonly priceEuro: number;
   readonly weightKg: number;
   readonly drainedWeightNote?: string;
+  /** Illustrative 0–100 pedagogical score per slot (whole foods & low added sugar/salt score highest). */
   readonly nutrientScore: number;
 }
 
@@ -21,6 +22,10 @@ export interface BudgetSlotSpec {
 
 export const BUDGET_LIMIT_EURO = 60.0;
 
+/**
+ * Fictional 2026 example weekly basket for the Alex & Sam household (illustrative retail prices).
+ * Prices illustrate §§ 4, 5 PAngV unit-price comparisons (€/kg incl. drained weight for canned goods).
+ */
 export const BUDGET_SLOTS: readonly BudgetSlotSpec[] = [
   {
     id: "breakfast",
@@ -146,8 +151,10 @@ export interface BudgetEvaluation {
   readonly budgetOk: boolean;
   readonly totalWeightKg: number;
   readonly avgUnitPricePerKg: number;
+  /** Illustrative 0–100 pedagogical average across the 6 basket slots (unweighted by kg/€). */
   readonly nutrientDensityPct: number;
   readonly championsPicked: number;
+  readonly allOk: boolean;
   readonly summary: string;
 }
 
@@ -165,6 +172,10 @@ export const INITIAL_BUDGET_INPUT: BudgetLabInput = {
 
 export function unitPriceEuroPerKg(opt: BudgetOptionSpec): number {
   return Math.round((opt.priceEuro / opt.weightKg) * 100) / 100;
+}
+
+export function fmtEuro(amount: number): string {
+  return `${amount.toFixed(2).replace(".", ",")} €`.replace(/^-/, "−");
 }
 
 export function evaluateBudget(input: BudgetLabInput): BudgetEvaluation {
@@ -190,19 +201,20 @@ export function evaluateBudget(input: BudgetLabInput): BudgetEvaluation {
   const budgetOk = totalEuro <= BUDGET_LIMIT_EURO;
   const avgUnitPricePerKg = Math.round((totalEuro / totalWeightKg) * 100) / 100;
   const nutrientDensityPct = Math.round(nutrientSum / BUDGET_SLOTS.length);
+  const allOk = input.compareByUnitPrice && budgetOk && nutrientDensityPct >= 85;
 
   let summary: string;
   if (!input.compareByUnitPrice) {
     summary =
       "Schalte die Grundpreis-Brille (§§ 4, 5 PAngV: €/kg inkl. Abtropfgewicht) ein — kleine Packungen und Fitness-Riegel wirken beim Stückpreis günstig, kosten pro Kilogramm aber oft das Drei- bis Vierfache.";
   } else if (!budgetOk) {
-    summary = `Der Wochenkorb liegt mit ${totalEuro.toFixed(2).replace(".", ",")} € noch über dem 60-€-Ziel. Tausche teure Lockpackungen anhand des Grundpreises gegen Vollkorn-, TK- und Hülsenfrüchte-Champions.`;
+    summary = `Der fiktive Beispielkorb liegt mit ${fmtEuro(totalEuro)} noch über dem 60,00-€-Ziel. Tausche teure Lockpackungen anhand des Grundpreises gegen Vollkorn-, TK- und Hülsenfrüchte-Champions.`;
   } else if (nutrientDensityPct < 85) {
     summary =
-      "Das 60-€-Budget passt bereits! Mit noch ein bis zwei weiteren Preis-Nährstoff-Champions steigt auch die Nährstoffdichte auf über 85 %.";
+      "Das 60,00-€-Budget passt bereits! Mit noch ein bis zwei weiteren Preis-Nährstoff-Champions steigt auch der illustrative Nährstoff-Lernscore auf mindestens 85 von 100 Punkten.";
   } else {
     summary =
-      "Starke Haushaltsökonomie: unter 60 € für eine volle Woche, deutlich mehr echte Lebensmittelmasse (kg) und über 85 % Nährstoffdichte ohne Marken- oder Superfood-Aufschlag.";
+      "Starke Haushaltsökonomie im Beispielkorb: unter 60,00 € für eine Woche, deutlich mehr echte Lebensmittelmasse (kg) und mindestens 85/100 Punkte im illustrativen Nährstoff-Lernscore.";
   }
 
   return {
@@ -214,6 +226,7 @@ export function evaluateBudget(input: BudgetLabInput): BudgetEvaluation {
     avgUnitPricePerKg,
     nutrientDensityPct,
     championsPicked,
+    allOk,
     summary,
   };
 }
@@ -230,13 +243,13 @@ export function evaluateBudgetGoals(input: BudgetLabInput): readonly LabGoal[] {
     {
       id: "under-60-budget",
       label:
-        "60-€-Wochenbudget einhalten: Den fiktiven Wochenkorb für Alex & Sam auf höchstens 60,00 € senken",
+        "60,00-€-Wochenbudget einhalten: Den fiktiven Beispielkorb für Alex & Sam auf höchstens 60,00 € senken",
       reached: ev.budgetOk,
     },
     {
       id: "high-density-per-euro",
       label:
-        "Maximale Nährstoffdichte pro Euro: Grundpreis-Brille aktiv, Budget ≤ 60 € und Nährstoffdichte ≥ 85 % erreichen (inkl. Hülsenfrüchte & TK-/Saisongemüse)",
+        "Hoher Lernscore pro Euro: Grundpreis-Brille aktiv, Budget ≤ 60,00 € und illustrativer Nährstoff-Lernscore ≥ 85/100 (inkl. Hülsenfrüchte & TK-/Saisongemüse)",
       reached:
         input.compareByUnitPrice &&
         ev.budgetOk &&

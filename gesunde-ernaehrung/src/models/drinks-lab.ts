@@ -19,6 +19,7 @@ export interface DrinksEvaluation {
   readonly caffeineNote: string;
   readonly alcoholStatus: "zero" | "low-risk" | "elevated" | "pregnancy-unsafe";
   readonly pregnancySafe: boolean;
+  readonly allOk: boolean;
   readonly summary: string;
 }
 
@@ -45,60 +46,67 @@ export const INITIAL_DRINKS_INPUT: DrinksLabInput = {
  * Evidence anchors:
  * - DGE: ~1.5 l/day unsweetened drinks; alcohol Aug 2024: 0 g risk-free, < 27 g/week low-risk
  *   for healthy non-pregnant/non-lactating adults.
- * - WHO (2015 / 2023): free sugars < 10 % (~50 g) / conditional < 5 % (~25 g) of 2 000 kcal,
+ * - WHO (2015 / 2023): free sugars strictly < 10 % (< 50 g at 2 000 kcal) / conditional < 5 % (< 25 g),
  *   without substituting non-sugar sweeteners for weight control or NCD prevention.
- * - Gardiner et al. (2023): meta-analytic model estimate ~8.8 h for 107 mg coffee (≥ 13.2 h high dose).
- * - Gardiner et al. (2025, SLEEP): crossover RCT (n = 23 men) found no significant effect for 100 mg
- *   up to 4 h before bed, whereas 400 mg impaired sleep even 12 h before bed.
- * - Netzwerk Gesund ins Leben / Alaze-Hagemann et al. (2026): pregnancy/trying = 0 g alcohol, ≤ 200 mg caffeine/day.
+ * - Gardiner et al. (2023): meta-analytic model estimate ~8.8 h for 107 mg coffee and ≥ 13.2 h for 217.5 mg.
+ * - Gardiner et al. (2025, SLEEP): crossover RCT (n = 23 men) found no significant effect for a 100 mg
+ *   single dose up to 4 h before bed, whereas a 400 mg single dose impaired sleep initiation and architecture
+ *   within 12 h and significantly increased sleep fragmentation within 8 h.
+ * - Netzwerk Gesund ins Leben / BfR: 0 g alcohol already from Kinderwunsch & throughout pregnancy;
+ *   in pregnancy ≤ 200 mg caffeine/day total and avoid energy drinks.
  */
 export function evaluateDrinks(input: DrinksLabInput): DrinksEvaluation {
   const waterOk = input.waterLiters >= 1.5;
   const freeSugarGrams = Math.max(0, Math.round(input.sugaryDrinkServings * 25));
+  // WHO (2015): strict inequality (< 5 % / < 10 % of 2 000 kcal → < 25 g / < 50 g).
   const whoSugarStatus: DrinksEvaluation["whoSugarStatus"] =
-    freeSugarGrams <= 25 ? "optimal" : freeSugarGrams <= 50 ? "limit" : "excess";
+    freeSugarGrams < 25 ? "optimal" : freeSugarGrams < 50 ? "limit" : "excess";
   const sweetenerFree = input.sweetenerServings === 0;
 
   let caffeineSleepRisk: DrinksEvaluation["caffeineSleepRisk"] = "none";
-  let caffeineNote = "Kein Koffein — kein koffeinbedingter Schlafverlust.";
+  let caffeineNote = "Kein Koffein (0 mg) — kein koffeinbedingter Schlafverlust.";
 
   if (input.caffeineDoseMg === 100) {
     if (input.caffeineHoursBeforeBed >= 9) {
       caffeineSleepRisk = "low";
       caffeineNote =
-        "100 mg (ca. 1 Tasse Kaffee) mit ≥ 9 h Abstand: über dem meta-analytischen 8,8-h-Modell-Schätzwert (Gardiner 2023).";
+        "100 mg Einzeldosis (~1 Tasse Kaffee) mit ≥ 9 h Abstand: über dem meta-analytischen 8,8-h-Schätzwert für 107 mg (Gardiner 2023).";
     } else if (input.caffeineHoursBeforeBed >= 4) {
       caffeineSleepRisk = "moderate";
       caffeineNote =
-        "Unter dem 8,8-h-Modell-Schätzwert (Gardiner 2023), aber 100 mg zeigten in der Crossover-RCT (Gardiner 2025) bis 4 h vor dem Schlaf im Mittel keinen signifikanten Effekt — individuell prüfen.";
+        "Unter dem meta-analytischen 8,8-h-Schätzwert (Gardiner 2023); in der Crossover-RCT (Gardiner 2025) zeigte eine 100-mg-Einzeldosis allerdings bis 4 h vor dem Schlaf keinen signifikanten Effekt — individuell beobachten.";
     } else {
       caffeineSleepRisk = "high";
       caffeineNote =
-        "Sehr spät (< 4 h vor dem Schlaf): selbst moderate Koffeindosen können individuell das Einschlafen verzögern.";
+        "Sehr spät (< 4 h vor dem Schlaf): selbst 100 mg können individuell das Einschlafen verzögern.";
     }
   } else if (input.caffeineDoseMg === 200) {
-    if (input.caffeineHoursBeforeBed >= 10) {
+    if (input.caffeineHoursBeforeBed >= 13) {
       caffeineSleepRisk = "low";
       caffeineNote =
-        "200 mg (ca. 2 Tassen Kaffee) früh am Tag (≥ 10 h Abstand): deutlich geringeres Schlafrisiko als am späten Nachmittag.";
-    } else if (input.caffeineHoursBeforeBed >= 6) {
+        "200 mg (~2 Tassen Kaffee) sehr früh am Tag (≥ 13 h Abstand): im Bereich des meta-analytischen 13,2-h-Schätzwerts für 217,5 mg (Gardiner 2023).";
+    } else if (input.caffeineHoursBeforeBed >= 8) {
       caffeineSleepRisk = "moderate";
       caffeineNote =
-        "200 mg am Nachmittag (6–9 h vor dem Schlaf): kann je nach individueller Empfindlichkeit Schlafdauer und Tiefschlaf verkürzen.";
+        "200 mg innerhalb von 8–12 h vor dem Schlaf: unter dem meta-analytischen 13,2-h-Richtwert für ~218 mg (Gardiner 2023) — Schlafdauer und Tiefschlaf können verkürzt werden.";
     } else {
       caffeineSleepRisk = "high";
       caffeineNote =
-        "200 mg weniger als 6 h vor dem Schlafen: hohes Risiko für späteres Einschlafen und unruhigere Nacht.";
+        "200 mg weniger als 8 h vor dem Schlafen: hohes Risiko für späteres Einschlafen und verkürzten Tiefschlaf.";
     }
   } else if (input.caffeineDoseMg === 400) {
     if (input.caffeineHoursBeforeBed >= 13) {
       caffeineSleepRisk = "low";
       caffeineNote =
-        "Hohe Dosis (400 mg), aber sehr früh (≥ 13 h Abstand): außerhalb des 12-h-Effektfensters der Crossover-RCT (Gardiner 2025).";
+        "Hohe Einzeldosis (400 mg), aber sehr früh (≥ 13 h Abstand): außerhalb des 12-h-Fensters der Crossover-RCT (Gardiner 2025).";
+    } else if (input.caffeineHoursBeforeBed > 8) {
+      caffeineSleepRisk = "high";
+      caffeineNote =
+        "Hohe Einzeldosis (400 mg) innerhalb von 12 h vor dem Schlaf: in der Crossover-RCT (Gardiner 2025) waren Einschlafen und Schlafarchitektur beeinträchtigt (stärkere Schlaffragmentierung ab ≤ 8 h).";
     } else {
       caffeineSleepRisk = "high";
       caffeineNote =
-        "Hohe Dosis (400 mg) innerhalb von 12 h vor dem Schlaf: in der Crossover-RCT (Gardiner 2025) selbst 12 h vorher signifikant schlaffragmentierend.";
+        "Hohe Einzeldosis (400 mg) innerhalb von 8 h vor dem Schlaf: in der Crossover-RCT (Gardiner 2025) waren Einschlafen, Schlafarchitektur und Schlaffragmentierung signifikant verschlechtert.";
     }
   }
 
@@ -116,10 +124,13 @@ export function evaluateDrinks(input: DrinksLabInput): DrinksEvaluation {
     alcoholStatus = "elevated";
   }
 
+  const caffeineOk = caffeineSleepRisk === "none" || caffeineSleepRisk === "low";
+  const alcoholOk = alcoholStatus === "zero" || alcoholStatus === "low-risk";
+
   const notes: string[] = [];
   if (!pregnancySafe) {
     notes.push(
-      "SICHERHEITS-LEITPLANKE SCHWANGERSCHAFT / KINDERWUNSCH: Strikt 0 g Alkohol und höchstens 200 mg Koffein pro Tag (Netzwerk Gesund ins Leben).",
+      "SICHERHEITS-LEITPLANKE: Alkohol strikt 0 g (bereits ab Kinderwunsch und in der Schwangerschaft); in der Schwangerschaft höchstens 200 mg Koffein/Tag und auf Energy-Drinks ganz verzichten (Netzwerk Gesund ins Leben / BfR).",
     );
   }
   if (!waterOk) {
@@ -127,11 +138,11 @@ export function evaluateDrinks(input: DrinksLabInput): DrinksEvaluation {
   }
   if (whoSugarStatus === "excess") {
     notes.push(
-      `Freie Zucker aus Getränken (${freeSugarGrams} g) überschreiten bereits allein die WHO-10-%-Grenze (~50 g bei 2 000 kcal).`,
+      `Freie Zucker aus Getränken (${freeSugarGrams} g) erreichen oder überschreiten bereits allein die WHO-10-%-Grenze (unter 50 g bei 2 000 kcal).`,
     );
   } else if (whoSugarStatus === "limit") {
     notes.push(
-      `Freie Zucker (${freeSugarGrams} g) liegen im WHO-10-%-Rahmen, aber über dem bedingten 5-%-Ziel (~25 g).`,
+      `Freie Zucker (${freeSugarGrams} g) liegen unter 50 g (< 10 %), erreichen aber bereits die bedingte WHO-5-%-Grenze (unter 25 g).`,
     );
   }
   if (!sweetenerFree) {
@@ -139,14 +150,30 @@ export function evaluateDrinks(input: DrinksLabInput): DrinksEvaluation {
       "WHO (2023): Freie Zucker nicht pauschal durch Süßstoffe ersetzen — besser schrittweise an ungesüßtes Wasser oder Tee gewöhnen.",
     );
   }
+  if (caffeineSleepRisk === "high") {
+    notes.push(`Koffein-Timing kritisch: ${caffeineNote}`);
+  } else if (caffeineSleepRisk === "moderate") {
+    notes.push(`Koffein-Timing beachten: ${caffeineNote}`);
+  }
   if (alcoholStatus === "elevated") {
     notes.push(
       "DGE (2024): Es gibt keinen risikofreien Alkoholkonsum; erst Mengen unter 27 g/Woche gelten für gesunde, nicht schwangere Erwachsene als risikoarm.",
     );
   }
-  if (notes.length === 0) {
+
+  const allOk =
+    waterOk &&
+    whoSugarStatus === "optimal" &&
+    sweetenerFree &&
+    caffeineOk &&
+    alcoholOk &&
+    pregnancySafe;
+
+  if (allOk) {
     notes.push(
-      "Starkes Alltagsprofil: genug Wasser, wenig freie Zucker ohne Süßstoff-Ersatz, schlafschonendes Koffein-Timing und eingehaltene Sicherheitsgrenzen.",
+      alcoholStatus === "zero"
+        ? "Starkes Alltagsprofil: genug Wasser, unter 25 g freie Zucker ohne Süßstoff-Ersatz, schlafschonendes Koffein-Timing, 0 g Alkohol und eingehaltene Sicherheitsgrenzen."
+        : "Gutes Alltagsprofil im risikoarmen Bereich (< 27 g Alkohol/Woche) — komplett risikofrei ist laut DGE (2024) jedoch nur 0 g Alkohol.",
     );
   }
 
@@ -159,6 +186,7 @@ export function evaluateDrinks(input: DrinksLabInput): DrinksEvaluation {
     caffeineNote,
     alcoholStatus,
     pregnancySafe,
+    allOk,
     summary: notes.join(" "),
   };
 }
@@ -169,13 +197,13 @@ export function evaluateDrinksGoals(input: DrinksLabInput): readonly LabGoal[] {
     {
       id: "hydration-sugar-clean",
       label:
-        "Zucker- & Wasser-Basis (DGE & WHO): ≥ 1,5 l Wasser, ≤ 25 g freie Zucker (WHO < 5 %) und 0 Süßstoff-Gläser (WHO 2023)",
+        "Zucker- & Wasser-Basis (DGE & WHO): ≥ 1,5 l Wasser, unter 25 g freie Zucker (WHO < 5 %) und 0 Süßstoff-Gläser (WHO 2023)",
       reached: ev.waterOk && ev.whoSugarStatus === "optimal" && ev.sweetenerFree,
     },
     {
       id: "sleep-and-alcohol",
       label:
-        "Schlaf- & Alkohol-Schutz: Koffein-Schlafrisiko niedrig/kein (dosis- & zeitabhängig) und Alkohol 0 g oder < 27 g/Woche (bei Schwangerschaft strikt 0 g)",
+        "Schlaf- & Alkohol-Schutz: Koffein-Schlafrisiko niedrig/kein (dosis- & zeitabhängig, bei 200 mg ≥ 13 h) und Alkohol 0 g oder < 27 g/Woche (in Schwangerschaft/ab Kinderwunsch strikt 0 g)",
       reached:
         (ev.caffeineSleepRisk === "none" || ev.caffeineSleepRisk === "low") &&
         (ev.alcoholStatus === "zero" || ev.alcoholStatus === "low-risk") &&
@@ -184,7 +212,7 @@ export function evaluateDrinksGoals(input: DrinksLabInput): readonly LabGoal[] {
     {
       id: "pregnancy-guardrail",
       label:
-        "Schwangerschafts-Leitplanke prüfen: Modus „Kinderwunsch / Schwangerschaft“ aktivieren und 0 g Alkohol sowie ≤ 200 mg Koffein sicher einstellen",
+        "Schwangerschafts-Leitplanke prüfen: Schwangerschafts-Modus aktivieren und 0 g Alkohol (ab Kinderwunsch) sowie ≤ 200 mg Koffein/Tag schlafschonend einstellen",
       reached:
         input.pregnantOrTrying &&
         ev.pregnancySafe &&

@@ -3,6 +3,8 @@ import { LESSONS } from "../src/curriculum";
 import {
   completion,
   createProgressStore,
+  freshProgress,
+  mergeExternalProgress,
   STORAGE_KEY,
   type StorageLike,
   writingKey,
@@ -22,7 +24,7 @@ function memoryStorage(): StorageLike & { dump(): Record<string, string> } {
   };
 }
 
-describe("two-tab privacy reset isolation", () => {
+describe("two-tab privacy reset isolation & tab-local navigation", () => {
   it("prevents a second open tab from restoring deleted drafts and completions after reset", () => {
     const shared = memoryStorage();
     const tab1 = createProgressStore(() => shared);
@@ -69,5 +71,42 @@ describe("two-tab privacy reset isolation", () => {
     freshTab2.quizDone.push(LESSONS[0].id);
     expect(tab2.save(freshTab2)).toEqual({ persistent: true, staleReset: false });
     expect(createProgressStore(() => shared).load().progress.quizDone).toEqual([LESSONS[0].id]);
+  });
+
+  it("merges shared progress from another tab without overriding active lesson, level or focused draft", () => {
+    const drinksId = "trinken-koffein-alkohol";
+    const labelId = "naehrwerttabelle-nutriscore";
+    const local = {
+      ...freshProgress(),
+      activeLessonId: drinksId,
+      level: 1 as const,
+      quizDone: [drinksId],
+      drafts: { [writingKey(drinksId, 1)]: "Mein laufender Entwurf im aktiven Tab A mit genug Text." },
+    };
+    const incoming = {
+      ...freshProgress(),
+      activeLessonId: labelId,
+      level: 2 as const,
+      quizDone: [labelId],
+      workshopDone: [labelId],
+      drafts: {
+        [writingKey(drinksId, 1)]: "Älterer Stand aus Tab B, der nicht überschreiben darf.",
+        [writingKey(labelId, 1)]: "Abgeschlossener Text aus Tab B zur Etiketten-Lektion.",
+      },
+      writingDone: [writingKey(labelId, 1)],
+    };
+
+    const merged = mergeExternalProgress(local, incoming, writingKey(drinksId, 1));
+    expect(merged.activeLessonId).toBe(drinksId);
+    expect(merged.level).toBe(1);
+    expect(merged.quizDone).toEqual([drinksId, labelId]);
+    expect(merged.workshopDone).toEqual([labelId]);
+    expect(merged.drafts[writingKey(drinksId, 1)]).toBe(
+      "Mein laufender Entwurf im aktiven Tab A mit genug Text.",
+    );
+    expect(merged.drafts[writingKey(labelId, 1)]).toBe(
+      "Abgeschlossener Text aus Tab B zur Etiketten-Lektion.",
+    );
+    expect(merged.writingDone).toEqual([writingKey(labelId, 1)]);
   });
 });

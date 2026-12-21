@@ -45,7 +45,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Ballaststoffe",
         subtitle: "DGE-Richtwert: ≥ 30 g pro Tag",
         detail:
-          "Echtes Vollkorn, Hülsenfrüchte, Gemüse und Nüsse senken laut Reynolds et al. (2019) kardiometabolische Risiken um 15–30 % und verlängern die Sättigung deutlich.",
+          "Hohe Ballaststoffzufuhr aus Vollkorn, Hülsenfrüchten und Gemüse ging laut Reynolds et al. (2019) mit 15–30 % geringerer Mortalität und seltenerem Typ-2-Diabetes einher.",
       },
       {
         id: "kombi",
@@ -60,12 +60,12 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("energie-saettigung-alltag", 0, sel, "1. Energiedichte: Mehr Volumen bei gleichen Kalorien", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="60" y="122" width="46" height="32" rx="6" class="svg-warn-fill" opacity="0.5"/>
-        <text x="83" y="114" text-anchor="middle" class="svg-sub-tiny">Snack</text>
-        <text x="83" y="142" text-anchor="middle" class="svg-sub-tiny">klein</text>
-        <rect x="142" y="74" width="54" height="80" rx="6" fill="var(--viz-a)" opacity="0.35" stroke="var(--viz-a)" stroke-width="2"/>
+        <rect x="56" y="122" width="52" height="32" rx="6" class="svg-warn-fill" opacity="0.5"/>
+        <text x="82" y="114" text-anchor="middle" class="svg-sub-tiny">Snack</text>
+        <text x="82" y="142" text-anchor="middle" class="svg-sub-tiny">klein</text>
+        <rect x="136" y="74" width="66" height="80" rx="6" fill="var(--viz-a)" opacity="0.35" stroke="var(--viz-a)" stroke-width="2"/>
         <text x="169" y="66" text-anchor="middle" class="svg-sub-tiny">Eintopf</text>
-        <text x="169" y="118" text-anchor="middle" class="svg-small-strong">~500 kcal</text>
+        <text x="169" y="118" text-anchor="middle" class="svg-tiny">~500 kcal</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Energiedichte</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Volumen schlägt Mini-Snack</text>
       </g>
@@ -84,12 +84,12 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("energie-saettigung-alltag", 2, sel, "3. Kluge Kombination statt Kalorienzählen", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="508" y="76" width="166" height="24" rx="6" fill="var(--viz-a)" opacity="0.22"/>
-        <text x="591" y="92" text-anchor="middle" class="svg-tiny">Gemüse + Vollkorn</text>
-        <rect x="508" y="106" width="166" height="24" rx="6" fill="var(--viz-c)" opacity="0.22"/>
-        <text x="591" y="122" text-anchor="middle" class="svg-tiny">Eiweiß (Linsen / Quark / Ei)</text>
-        <rect x="508" y="136" width="166" height="24" rx="6" fill="var(--viz-b)" opacity="0.22"/>
-        <text x="591" y="152" text-anchor="middle" class="svg-tiny">Pflanzenöl / Nüsse</text>
+        <rect x="502" y="76" width="178" height="24" rx="6" fill="var(--viz-a)" opacity="0.22"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny">Gemüse + Vollkorn</text>
+        <rect x="502" y="106" width="178" height="24" rx="6" fill="var(--viz-c)" opacity="0.22"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny">Eiweiß (Linsen / Quark / Ei)</text>
+        <rect x="502" y="136" width="178" height="24" rx="6" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny">Pflanzenöl / Nüsse</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Ohne Mess-Zwang</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Ruhige Energie bis abends</text>
       </g>
@@ -108,21 +108,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Wasser & Zucker",
         subtitle: "1,5 l Wasser · WHO < 50 g / < 25 g",
         detail:
-          "Die DGE empfiehlt rund 1,5 l Wasser oder ungesüßten Tee. Die WHO begrenzt freie Zucker auf unter 10 % (~50 g) bzw. bedingt unter 5 % (~25 g) — ausdrücklich ohne pauschalen Ersatz durch Süßstoffe (WHO 2023).",
+          "Die DGE empfiehlt rund 1,5 l Wasser oder ungesüßten Tee. Die WHO begrenzt freie Zucker auf unter 10 % (< 50 g) bzw. bedingt unter 5 % (< 25 g) — ausdrücklich ohne pauschalen Ersatz durch Süßstoffe (WHO 2023).",
       },
       {
         id: "koffein",
         label: "2 · Koffein-Modell",
         subtitle: "Dosis & Zeit gemeinsam betrachten",
         detail:
-          "Gardiner et al. (2023) schätzen 8,8 h Abstand für 107 mg Kaffee (meta-analytischer Modellwert). Die Crossover-RCT (Gardiner et al., 2025) zeigt die Dosis-Spanne: 100 mg bis 4 h moderat, 400 mg noch 12 h vorher schlafstörend. Schwangere: ≤ 200 mg/Tag.",
+          "Gardiner et al. (2023) schätzen 8,8 h für 107 mg und 13,2 h für 217,5 mg. In der Crossover-RCT (Gardiner et al., 2025) zeigte eine 100-mg-Einzeldosis bis 4 h keinen signifikanten Effekt; 400 mg beeinträchtigten innerhalb von 12 h Einschlafen/Architektur (Fragmentierung ab ≤ 8 h). Schwangerschaft: ≤ 200 mg/Tag, keine Energy-Drinks.",
       },
       {
         id: "alkohol",
         label: "3 · Alkohol (DGE 2024)",
         subtitle: "0 g risikofrei · Kinderwunsch: 0 g",
         detail:
-          "Laut DGE-Positionspapier (August 2024) gibt es keinen risikofreien Alkoholkonsum (< 27 g/Woche risikoarm nur für gesunde, nicht schwangere Erwachsene). Bei Kinderwunsch und Schwangerschaft gilt strikt 0 g.",
+          "Laut DGE-Positionspapier (August 2024) gibt es keinen risikofreien Alkoholkonsum (< 27 g/Woche risikoarm nur für gesunde, nicht schwangere Erwachsene). Bereits ab Kinderwunsch und in der Schwangerschaft gilt strikt 0 g.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["trinken-koffein-alkohol"].ariaLabel)}">
@@ -130,35 +130,35 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("trinken-koffein-alkohol", 0, sel, "1. Wasser und freie Zucker ohne Süßstoff-Ersatz", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <text x="48" y="92" class="svg-sub-tiny">WHO < 5 % (25 g) vs. < 10 % (50 g)</text>
+        <text x="48" y="92" class="svg-sub-tiny">WHO &lt; 5 % (25 g) · &lt; 10 % (50 g)</text>
         <rect x="48" y="100" width="162" height="16" rx="7" class="svg-track"/>
         <rect x="48" y="100" width="81" height="16" rx="7" class="svg-ok-fill"/>
         <line x1="129" y1="95" x2="129" y2="120" stroke="currentColor" stroke-width="1.6"/>
-        <text x="88" y="136" text-anchor="middle" class="svg-sub-tiny">25 g</text>
-        <text x="195" y="136" text-anchor="middle" class="svg-sub-tiny">50 g</text>
-        <text x="129" y="156" text-anchor="middle" class="svg-tiny">~1,5 l Wasser · keine Süßstoffe</text>
+        <text x="129" y="135" text-anchor="middle" class="svg-sub-tiny">25 g</text>
+        <text x="210" y="135" text-anchor="end" class="svg-sub-tiny">50 g</text>
+        <text x="129" y="156" text-anchor="middle" class="svg-sub-tiny">~1,5 l Wasser · keine Süßstoffe</text>
         <text x="129" y="184" text-anchor="middle" class="svg-label">Wasser &amp; Zucker</text>
         <text x="129" y="202" text-anchor="middle" class="svg-sub">DGE &amp; WHO 2015 / 2023</text>
       </g>
       <g ${hotspot("trinken-koffein-alkohol", 1, sel, "2. Dosis- und zeitabhängiges Koffein-Schlafmodell", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <text x="278" y="92" class="svg-sub-tiny">107 mg Modell: ~8,8 h (Gardiner 23)</text>
-        <rect x="278" y="98" width="164" height="14" rx="7" class="svg-track"/>
-        <rect x="278" y="98" width="108" height="14" rx="7" fill="var(--viz-b)"/>
-        <text x="278" y="130" class="svg-sub-tiny">400 mg RCT: ≥ 12 h (Gardiner 25)</text>
-        <rect x="278" y="136" width="164" height="14" rx="7" class="svg-track"/>
-        <rect x="278" y="136" width="150" height="14" rx="7" class="svg-warn-fill" opacity="0.8"/>
+        <text x="276" y="92" class="svg-sub-tiny">107 mg: ~8,8 h · 218 mg: 13,2 h</text>
+        <rect x="276" y="98" width="168" height="14" rx="7" class="svg-track"/>
+        <rect x="276" y="98" width="110" height="14" rx="7" fill="var(--viz-b)"/>
+        <text x="276" y="130" class="svg-sub-tiny">400 mg RCT: ≤ 12 h Architektur</text>
+        <rect x="276" y="136" width="168" height="14" rx="7" class="svg-track"/>
+        <rect x="276" y="136" width="154" height="14" rx="7" class="svg-warn-fill" opacity="0.8"/>
         <text x="360" y="184" text-anchor="middle" class="svg-label">Koffein-Timing</text>
-        <text x="360" y="202" text-anchor="middle" class="svg-sub">Schwangerschaft: ≤ 200 mg/Tag</text>
+        <text x="360" y="202" text-anchor="middle" class="svg-sub">Schwanger: ≤ 200 mg/Tag</text>
       </g>
       <g ${hotspot("trinken-koffein-alkohol", 2, sel, "3. Alkohol nach DGE 2024: 0 Gramm risikofrei", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="514" y="78" width="154" height="32" rx="8" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="98" text-anchor="middle" class="svg-small-strong">0 g = einzig risikofrei</text>
-        <rect x="514" y="118" width="154" height="32" rx="8" class="svg-warn-fill" opacity="0.2"/>
-        <text x="591" y="138" text-anchor="middle" class="svg-tiny">Kinderwunsch/SS: strikt 0 g</text>
+        <rect x="502" y="78" width="178" height="30" rx="8" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="97" text-anchor="middle" class="svg-sub-tiny" font-weight="700">0 g = einzig risikofrei</text>
+        <rect x="502" y="116" width="178" height="30" rx="8" class="svg-warn-fill" opacity="0.2"/>
+        <text x="591" y="135" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kinderwunsch/SS: strikt 0 g</text>
         <text x="591" y="184" text-anchor="middle" class="svg-label">Alkohol (DGE 2024)</text>
         <text x="591" y="202" text-anchor="middle" class="svg-sub">Risikoarm erst &lt; 27 g/Woche</text>
       </g>
@@ -170,21 +170,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
     title: "Verarbeitungsgrad differenziert statt pauschaler Panik",
     caption: "Entdecke, warum Textur und Essgeschwindigkeit den Unterschied machen.",
     ariaLabel:
-      "Dreiteiliges Schaubild zu Ultra-Processed Foods: Hall-Studie +508 kcal pro Tag, Textur und Essgeschwindigkeit sowie sinnvolle verarbeitete Alltags-Basics.",
+      "Dreiteiliges Schaubild zu Ultra-Processed Foods: Hall-Studie mit plus 508 kcal pro Tag auf gleicher Kalorienskala, Textur und Essgeschwindigkeit sowie sinnvolle verarbeitete Alltags-Basics.",
     parts: [
       {
         id: "hall",
         label: "1 · Hall-RCT (2019)",
         subtitle: "+508 kcal/Tag bei gleichen Makros",
         detail:
-          "In der stationären Crossover-RCT von Hall et al. (2019, n = 20) nahmen Erwachsene unter hochverarbeiteter Kost ad libitum +508 kcal/Tag mehr auf und legten +0,9 kg in 2 Wochen zu — trotz gematchter Makronährstoffe.",
+          "In der stationären Crossover-RCT von Hall et al. (2019, n = 20) nahmen Erwachsene unter hochverarbeiteter Kost ad libitum +508 kcal/Tag mehr auf (~2 980 vs. ~2 470 kcal/Tag) und legten +0,9 kg zu (vs. −0,9 kg unverarbeitet).",
       },
       {
         id: "textur",
         label: "2 · Textur & Tempo",
-        subtitle: "Weich + energiedicht = schnell überessen",
+        subtitle: "Weich + energiedicht = schneller gegessen",
         detail:
-          "Forde et al. (2020) zeigen: Weiche, stark aromatisierte Snacks lassen sich extrem schnell essen, bevor Sättigungssignale greifen. Gleichzeitig stuft Lane et al. (2024) Beobachtungsdaten nach GRADE als meist niedrig ein.",
+          "Forde et al. (2020; 327 Lebensmittel) verbinden weiche Textur und hohe Energiedichte mit schnellerer Essgeschwindigkeit (bei weiterem Forschungsbedarf zu kausalen Mechanismen). Lane et al. (2024) stufen UPF-Beobachtungsdaten nach GRADE meist als niedrig ein.",
       },
       {
         id: "basics",
@@ -199,34 +199,35 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("upf-verarbeitungsgrad", 0, sel, "1. Hall-RCT 2019: Plus 508 Kilokalorien pro Tag", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="64" y="96" width="42" height="56" rx="5" class="svg-ok-fill" opacity="0.7"/>
-        <text x="85" y="90" text-anchor="middle" class="svg-sub-tiny">−0,9 kg</text>
-        <text x="85" y="164" text-anchor="middle" class="svg-sub-tiny">Unverarb.</text>
-        <rect x="140" y="72" width="42" height="80" rx="5" class="svg-warn-fill" opacity="0.75"/>
-        <text x="161" y="66" text-anchor="middle" class="svg-sub-tiny">+508 kcal</text>
-        <text x="161" y="164" text-anchor="middle" class="svg-sub-tiny">UPF</text>
+        <text x="148" y="58" text-anchor="middle" class="svg-sub-tiny">Ad libitum (kcal/Tag)</text>
+        <rect x="64" y="102" width="44" height="50" rx="5" class="svg-ok-fill" opacity="0.7"/>
+        <text x="86" y="96" text-anchor="middle" class="svg-sub-tiny">~2 470</text>
+        <text x="86" y="166" text-anchor="middle" class="svg-sub-tiny">Unverarb.</text>
+        <rect x="144" y="90" width="44" height="62" rx="5" class="svg-warn-fill" opacity="0.75"/>
+        <text x="166" y="84" text-anchor="middle" class="svg-sub-tiny">+508 kcal</text>
+        <text x="166" y="166" text-anchor="middle" class="svg-sub-tiny">UPF</text>
         <text x="129" y="188" text-anchor="middle" class="svg-label">Hall et al. (2019)</text>
-        <text x="129" y="206" text-anchor="middle" class="svg-sub">Crossover-RCT · n = 20</text>
+        <text x="129" y="206" text-anchor="middle" class="svg-sub">−0,9 kg vs. +0,9 kg · n = 20</text>
       </g>
       <g ${hotspot("upf-verarbeitungsgrad", 1, sel, "2. Textur und Essgeschwindigkeit", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="280" y="84" width="160" height="26" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="360" y="101" text-anchor="middle" class="svg-tiny">Weich + energiedicht → schnell</text>
-        <rect x="280" y="120" width="160" height="26" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="360" y="137" text-anchor="middle" class="svg-tiny">Bissfest + Ballaststoffe → ruhig</text>
+        <rect x="269" y="84" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="102" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Weich + dicht → schnell</text>
+        <rect x="269" y="120" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="138" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Bissfest + Fasern → ruhig</text>
         <text x="360" y="188" text-anchor="middle" class="svg-label">Essgeschwindigkeit</text>
         <text x="360" y="206" text-anchor="middle" class="svg-sub">Forde et al. (2020) · GRADE</text>
       </g>
       <g ${hotspot("upf-verarbeitungsgrad", 2, sel, "3. Sinnvoll verarbeitete Alltags-Basics", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="508" y="76" width="166" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
-        <text x="591" y="92" text-anchor="middle" class="svg-tiny">TK-Naturgemüse (100 %)</text>
-        <rect x="508" y="106" width="166" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
-        <text x="591" y="122" text-anchor="middle" class="svg-tiny">Linsen &amp; Bohnen im Glas</text>
-        <rect x="508" y="136" width="166" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
-        <text x="591" y="152" text-anchor="middle" class="svg-tiny">Naturjoghurt &amp; Vollkornbrot</text>
+        <rect x="502" y="76" width="178" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny">TK-Naturgemüse (100 %)</text>
+        <rect x="502" y="106" width="178" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny">Linsen &amp; Bohnen im Glas</text>
+        <rect x="502" y="136" width="178" height="24" rx="6" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny">Naturjoghurt &amp; Vollkornbrot</text>
         <text x="591" y="188" text-anchor="middle" class="svg-label">Kluge Basics nutzen</text>
         <text x="591" y="206" text-anchor="middle" class="svg-sub">Alltagshelfer statt Panik</text>
       </g>
@@ -245,21 +246,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Pflanzliche Basis",
         subtitle: "≥ 5 Portionen · Vollkorn · Hülsenfrüchte",
         detail:
-          "Mindestens 5 Portionen Gemüse/Obst täglich, konsequent Vollkorn (≥ 30 g Ballaststoffe), mindestens 1×/Woche Hülsenfrüchte und täglich eine kleine Handvoll Nüsse (für Kleinkinder nur gemahlen/Mus!).",
+          "Mindestens 5 Portionen Gemüse/Obst täglich, konsequent Vollkorn (≥ 30 g Ballaststoffe), mindestens 1×/Woche Hülsenfrüchte und täglich eine kleine Handvoll Nüsse (für Kleinkinder laut Netzwerk Gesund ins Leben nur gemahlen/Mus).",
       },
       {
         id: "fett-fleisch",
         label: "2 · Fett & Fleisch",
         subtitle: "Pflanzenöle · ≤ 300 g Fleisch/Wurst",
         detail:
-          "Pflanzliche Öle (Raps-, Oliven-, Walnuss-, Leinöl) schützen laut Hooper (2020) und PREDIMED (2018; HR 0,69/0,72) das Herz-Kreislauf-System. Fleisch und Wurst begrenzt die DGE 2024 auf höchstens 300 g/Woche.",
+          "Mehrfach ungesättigte Pflanzenfette (Hooper 2020) sowie Olivenöl/Nüsse (PREDIMED 2018; HR 0,69/0,72) schützen das Herz-Kreislauf-System. Fleisch und Wurst begrenzt die DGE 2024 auf höchstens 300 g/Woche.",
       },
       {
         id: "salz-b12",
         label: "3 · Salz & Kostform",
-        subtitle: "≤ 6 g Salz (WHO < 5 g) · Vegan = B12",
+        subtitle: "Erw. ≤ 6 g · Kind ~1 g · Vegan = B12",
         detail:
-          "DEGS1-Alltag in Deutschland: 8,4 g (Frauen) bzw. 10,0 g (Männer) Salz/Tag — Ziel ≤ 6 g (jodiert & fluoridiert). Bei veganer Kost ist laut DGE 2024 zwingend Vitamin B12 nötig.",
+          "DEGS1-Alltag: 8,4 g (Frauen) bzw. 10,0 g (Männer) — Erwachsenen-Ziel ≤ 6 g (WHO < 5 g); für Kleinkinder (1–3 J.) nennt die DGE ~1 g Salz (Kinderportion vor dem Salzen abnehmen). Vegane Kost: zwingend Vitamin B12.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["alltagsteller-makros"].ariaLabel)}">
@@ -280,10 +281,10 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("alltagsteller-makros", 1, sel, "2. Gute Pflanzenöle und maximal 300 Gramm Fleisch pro Woche", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="270" y="80" width="180" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="360" y="98" text-anchor="middle" class="svg-tiny">Raps-, Oliven-, Walnussöl</text>
-        <rect x="270" y="118" width="180" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
-        <text x="360" y="136" text-anchor="middle" class="svg-tiny">≤ 300 g Fleisch/Wurst/Wo.</text>
+        <rect x="269" y="80" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Raps-, Oliven-, Walnussöl</text>
+        <rect x="269" y="118" width="182" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="136" text-anchor="middle" class="svg-sub-tiny" font-weight="700">≤ 300 g Fleisch/Wurst/Wo.</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Fett &amp; Fleisch</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">DGE 2024 · PREDIMED</text>
       </g>
@@ -293,10 +294,10 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="510" y="88" class="svg-sub-tiny">DEGS1 Ø Männer: 10,0 g/Tag</text>
         <rect x="510" y="94" width="160" height="12" rx="6" class="svg-track"/>
         <rect x="510" y="94" width="160" height="12" rx="6" class="svg-warn-fill" opacity="0.7"/>
-        <text x="510" y="124" class="svg-sub-tiny">DGE-Ziel: ≤ 6 g (WHO &lt; 5 g)</text>
+        <text x="510" y="124" class="svg-sub-tiny">Erw.-Ziel: ≤ 6 g (Kind ~1 g)</text>
         <rect x="510" y="130" width="160" height="12" rx="6" class="svg-track"/>
         <rect x="510" y="130" width="96" height="12" rx="6" class="svg-ok-fill"/>
-        <text x="591" y="160" text-anchor="middle" class="svg-sub-tiny">Vegan: B12 Pflicht · Kind: gemahlen</text>
+        <text x="591" y="160" text-anchor="middle" class="svg-sub-tiny">Vegan: B12 · Kind: gemahlen</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Salz &amp; Leitplanken</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Sparsam Jodsalz nutzen</text>
       </g>
@@ -313,23 +314,23 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "lmiv",
         label: "1 · LMIV-Reihenfolge",
-        subtitle: "Absteigendes Gewicht · QUID · 14 Allergene",
+        subtitle: "Gewicht · QUID · 14 Allergene",
         detail:
-          "Die ersten drei Zutaten zeigen das echte Rezept. QUID nennt den Prozentanteil beworbener Zutaten (z. B. 6 % Erdbeeren), und 14 Allergene sind fett oder in Großbuchstaben hervorgehoben.",
+          "Die ersten drei Zutaten zeigen das echte Rezept; bei Brot gilt „Vollkornbrot“ erst ab 90 % Vollkorngetreide (Leitsätze). QUID nennt den Prozentanteil beworbener Zutaten (z. B. 6 % Erdbeeren), und glutenhaltiges Getreide steht namentlich hervorgehoben (WEIZEN, ROGGEN, GERSTE, HAFER).",
       },
       {
         id: "claims",
         label: "2 · Health Claims",
         subtitle: "„Ohne Zuckerzusatz“ ≠ zuckerfrei",
         detail:
-          "Geregelt in VO (EG) Nr. 1924/2006 (nicht LMIV): kein zugesetzter Zucker und keine süßenden Zusätze erlaubt — aber natürlicher Zucker aus Frucht/Saft zählt weiter voll mit („enthält von Natur aus Zucker“).",
+          "Geregelt in VO (EG) Nr. 1924/2006: kein zugesetzter Zucker und keine süßenden Zusätze — aber natürlicher Zucker zählt weiter voll mit. Nach § 3 Abs. 6/7 FrSaftErfrischGetrV gilt „ohne Zuckerzusatz“ für Nektar/Mus; für reinen Fruchtsaft gilt „Fruchtsäfte enthalten nur von Natur aus vorkommende Zucker“.",
       },
       {
         id: "kinder",
         label: "3 · Kinder-Marketing",
         subtitle: "Keine geschützte Qualitätskategorie",
         detail:
-          "Der Verbraucherzentralen-Marktcheck (März 2025) zeigt: „Kinder“-Riegel und -Snacks haben trotz Comic-Optik und Vitamin-Claims oft Zucker an Platz 1.",
+          "Der Marktcheck der Verbraucherzentrale Baden-Württemberg e. V. (März 2025) zeigt: Produkte mit Comic-Figuren (Süßwaren, Schokolade, Cerealien) enthalten überwiegend viel Zucker und oft auch viel Fett.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["zutatenliste-lmiv"].ariaLabel)}">
@@ -337,65 +338,65 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("zutatenliste-lmiv", 0, sel, "1. LMIV-Zutatenliste: absteigendes Gewicht und QUID", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="48" y="76" width="162" height="22" rx="5" fill="var(--viz-a)" opacity="0.32"/>
-        <text x="56" y="91" class="svg-tiny">1. Hauptzutat (größter Anteil)</text>
-        <rect x="48" y="104" width="122" height="22" rx="5" fill="var(--viz-a)" opacity="0.2"/>
-        <text x="56" y="119" class="svg-tiny">2. Zucker / Fett?</text>
-        <rect x="48" y="132" width="90" height="22" rx="5" class="svg-track"/>
-        <text x="56" y="147" class="svg-tiny">3. QUID (6 %)</text>
+        <rect x="38" y="76" width="182" height="22" rx="5" fill="var(--viz-a)" opacity="0.32"/>
+        <text x="46" y="91" class="svg-sub-tiny" font-weight="600">1. Hauptzutat (größter Anteil)</text>
+        <rect x="38" y="104" width="142" height="22" rx="5" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="46" y="119" class="svg-sub-tiny" font-weight="600">2. Zucker / Fett?</text>
+        <rect x="38" y="132" width="110" height="22" rx="5" class="svg-track"/>
+        <text x="46" y="147" class="svg-sub-tiny" font-weight="600">3. QUID (6 %)</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Zutaten &amp; QUID</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">EU-LMIV · 14 Allergene</text>
       </g>
       <g ${hotspot("zutatenliste-lmiv", 1, sel, "2. Health Claims: Ohne Zuckerzusatz ist nicht zuckerfrei", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="278" y="78" width="164" height="32" rx="7" fill="var(--viz-b)" opacity="0.22"/>
-        <text x="360" y="98" text-anchor="middle" class="svg-small-strong">„Ohne Zuckerzusatz“</text>
-        <text x="360" y="128" text-anchor="middle" class="svg-tiny">≠ zuckerfrei (≤ 0,5 g/100 g)</text>
+        <rect x="269" y="78" width="182" height="30" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="97" text-anchor="middle" class="svg-tiny">„Ohne Zuckerzusatz“</text>
+        <text x="360" y="128" text-anchor="middle" class="svg-sub-tiny" font-weight="600">≠ zuckerfrei (≤ 0,5 g/100 g)</text>
         <text x="360" y="148" text-anchor="middle" class="svg-sub-tiny">Fruchtzucker zählt weiter mit!</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">VO (EG) 1924/2006</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Health-Claims-Verordnung</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Nektar/Mus · § 3 FrSaftV</text>
       </g>
       <g ${hotspot("zutatenliste-lmiv", 2, sel, "3. Kinderlebensmittel-Marketing kritisch prüfen", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="510" y="78" width="162" height="30" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="591" y="97" text-anchor="middle" class="svg-tiny">Front: „Extra Milch &amp; Spaß“</text>
-        <rect x="510" y="116" width="162" height="30" rx="7" class="svg-row-soft"/>
-        <text x="591" y="135" text-anchor="middle" class="svg-small-strong">Rückseite: 41 g Zucker/100 g</text>
+        <rect x="500" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Front: Comic &amp; Kinder-Optik</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" class="svg-row-soft"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Rückseite: 41 g Zucker/100 g</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Kinder-Marketing</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">VZ Marktcheck März 2025</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">VZ BW Marktcheck 2025</text>
       </g>
     </svg>`,
   },
 
   "naehrwerttabelle-nutriscore": {
     id: "naehrwerttabelle-nutriscore",
-    title: "100-g-Normierung und Nutri-Score innerhalb derselben Kategorie",
+    title: "100-g-Normierung und Nutri-Score nach Kategorie oder Anlass",
     caption: "Klicke einen Bereich an, um den Portions-Trick und die Nutri-Score-Regel zu vergleichen.",
     ariaLabel:
-      "Dreiteiliges Schaubild zur Nährwerttabelle: Portions-Trick vs. 100-Gramm-Spalte, freiwilliger Nutri-Score nach Paragraf 4a LMIDV und Kategorie-Regel.",
+      "Dreiteiliges Schaubild zur Nährwerttabelle: Portions-Trick vs. 100-Gramm-Spalte, freiwilliger Nutri-Score nach Paragraf 4a LMIDV und BZfE-Vergleichsregel.",
     parts: [
       {
         id: "big7",
         label: "1 · Big 7 pro 100 g",
         subtitle: "Portions-Tricks ausschalten",
         detail:
-          "30 g Müsli auf der Front halbiert optisch alle Werte: 7,2 g Zucker pro Portion sind 24 g pro 100 g! Die normierte 100-g/ml-Spalte entlarvt solche Tricks sofort.",
+          "30 g Müsli auf der Front verkleinern optisch alle Werte: 7,2 g Zucker pro Portion sind 24 g pro 100 g! Die normierte 100-g/ml-Spalte entlarvt solche Tricks sofort.",
       },
       {
         id: "nutriscore",
         label: "2 · Nutri-Score (§ 4a LMIDV)",
         subtitle: "Freiwillig · seit 2024 geschärft",
         detail:
-          "Der Nutri-Score ist in Deutschland freiwillig (§ 4a LMIDV). Seit 2024 bewertet der aktualisierte Algorithmus Zucker, Salz, rotes Fleisch und Ballaststoffe noch strenger (Julia et al., 2025).",
+          "Der Nutri-Score ist in Deutschland nach § 4a LMIDV freiwillig. Seit 2024 bewertet der aktualisierte Algorithmus Zucker, Salz, rotes Fleisch und Ballaststoffe noch strenger (Julia et al., 2025).",
       },
       {
         id: "kategorie",
-        label: "3 · Kategorie-Regel",
-        subtitle: "Nur Gleiches mit Gleichem",
+        label: "3 · Vergleichsregel (BZfE)",
+        subtitle: "Gleiche Kategorie oder gleicher Anlass",
         detail:
-          "Vergleiche Müsli A mit Müsli B oder TK-Gemüse A mit B — niemals Müsli mit Olivenöl. Ein kurzer Kontrollblick auf die Zutatenliste sichert Allergene und Vollkornanteil ab.",
+          "Vergleiche laut BZfE ähnliche Produkte derselben Kategorie (Müsli A vs. B) oder für denselben Verzehrsanlass (Schokoriegel vs. Nüsse als Snack) — nicht Müsli gegen Olivenöl.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["naehrwerttabelle-nutriscore"].ariaLabel)}">
@@ -428,14 +429,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="360" y="182" text-anchor="middle" class="svg-label">Nutri-Score (freiwillig)</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">§ 4a LMIDV · Update 2024</text>
       </g>
-      <g ${hotspot("naehrwerttabelle-nutriscore", 2, sel, "3. Nur innerhalb derselben Produktkategorie vergleichen", "tone-c")}>
+      <g ${hotspot("naehrwerttabelle-nutriscore", 2, sel, "3. Vergleichsregel nach Produktkategorie oder Verzehrsanlass", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="508" y="78" width="166" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="96" text-anchor="middle" class="svg-tiny">✓ Müsli A vs. Müsli B</text>
-        <rect x="508" y="116" width="166" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
-        <text x="591" y="134" text-anchor="middle" class="svg-tiny">✕ Müsli vs. Olivenöl</text>
-        <text x="591" y="182" text-anchor="middle" class="svg-label">Kategorie-Regel</text>
+        <rect x="502" y="78" width="178" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Müsli A vs. Müsli B</text>
+        <rect x="502" y="116" width="178" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Müsli vs. Olivenöl</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Kategorie / Anlass</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">BZfE · Julia et al. (2025)</text>
       </g>
     </svg>`,
@@ -444,7 +445,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
   "budget-naehrstoffdichte": {
     id: "budget-naehrstoffdichte",
     title: "Grundpreis (§§ 4, 5 PAngV) & Preis-Nährstoff-Champions",
-    caption: "Entdecke, warum Stückpreise täuschen und wie ein 60-€-Wochenkorb gelingt.",
+    caption: "Entdecke, warum Stückpreise täuschen und wie ein 60,00-€-Wochenkorb gelingt.",
     ariaLabel:
       "Dreiteiliges Schaubild zur Budget-Kompetenz: Grundpreis nach Paragraf 4 und 5 PAngV, Abtropfgewicht bei Konserven und günstige Nährstoff-Champions.",
     parts: [
@@ -465,9 +466,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "champions",
         label: "3 · Champions & Rao",
-        subtitle: "Hohe Nährstoffdichte pro Euro",
+        subtitle: "Hohe Qualität pro Euro",
         detail:
-          "Rao et al. (2013) zeigen reale Aufschläge vor allem bei Fleisch (+0,29 USD/Portion), kaum bei Getreide und Milchprodukten. Hafer, Linsen, TK-Naturgemüse, Saisonware und Vollkornbrot liefern maximale Dichte pro Euro.",
+          "Rao et al. (2013) fanden im Schnitt +1,48 USD/Tag für die gesündesten Muster (größter Aufschlag innerhalb Fleisch/Protein mit +0,29 USD/Portion; minimal bei Getreide und Milch). Hafer, Linsen, TK-Naturgemüse, Saisonware und Vollkornbrot entlasten das Budget spürbar.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["budget-naehrstoffdichte"].ariaLabel)}">
@@ -491,21 +492,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="306" y="78" width="108" height="24" rx="4" class="svg-track"/>
         <text x="360" y="94" text-anchor="middle" class="svg-sub-tiny">Wasser (160 g)</text>
         <rect x="306" y="106" width="108" height="42" rx="4" fill="var(--viz-b)" opacity="0.32"/>
-        <text x="360" y="131" text-anchor="middle" class="svg-small-strong">240 g Abtropf</text>
+        <text x="360" y="131" text-anchor="middle" class="svg-tiny">240 g Abtropf</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Abtropfgewicht</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Einheiten nach § 5 PAngV</text>
       </g>
       <g ${hotspot("budget-naehrstoffdichte", 2, sel, "3. Preis-Nährstoff-Champions im Wocheneinkauf", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="508" y="76" width="166" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="92" text-anchor="middle" class="svg-tiny">Hafer · Linsen · Kartoffeln</text>
-        <rect x="508" y="106" width="166" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
-        <text x="591" y="122" text-anchor="middle" class="svg-tiny">TK-Natur- &amp; Saisongemüse</text>
-        <rect x="508" y="136" width="166" height="24" rx="6" fill="var(--viz-c)" opacity="0.2"/>
-        <text x="591" y="152" text-anchor="middle" class="svg-tiny">Weniger Wurst → Budget frei</text>
-        <text x="591" y="182" text-anchor="middle" class="svg-label">Dichte pro Euro</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">Rao et al. (2013) · 60-€-Ziel</text>
+        <rect x="502" y="76" width="178" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Hafer · Linsen · Kartoffeln</text>
+        <rect x="502" y="106" width="178" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">TK-Natur- &amp; Saisongemüse</text>
+        <rect x="502" y="136" width="178" height="24" rx="6" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Grundpreis → Budget frei</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Qualität pro Euro</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Rao (+1,48 $/Tag) · 60-€-Ziel</text>
       </g>
     </svg>`,
   },
@@ -522,7 +523,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Satt & Liste",
         subtitle: "Entscheidung vor dem Laden",
         detail:
-          "Wer ausgehungert um 18:30 Uhr ohne Liste einkauft, füllt den Korb nach akutem Blutzucker-Impuls. Eine feste Basisliste nach einer Mahlzeit schützt Budget und Vorrat.",
+          "Wer ausgehungert um 18:30 Uhr ohne Liste einkauft, füllt den Korb nach akutem Hunger-Impuls. Eine feste Basisliste nach einer Mahlzeit schützt Budget und Vorrat.",
       },
       {
         id: "defaults",
@@ -544,19 +545,19 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("einkaufs-umgebungsdesign", 0, sel, "1. Satt mit Standardliste einkaufen", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="66" y="74" width="126" height="78" rx="8" fill="none" stroke="var(--viz-a)" stroke-width="2.2"/>
-        <text x="80" y="96" class="svg-tiny">✓ Gemüse &amp; Obst</text>
-        <text x="80" y="116" class="svg-tiny">✓ Vollkorn &amp; Hafer</text>
-        <text x="80" y="136" class="svg-tiny">✓ Linsen &amp; Joghurt</text>
+        <rect x="58" y="74" width="142" height="78" rx="8" fill="none" stroke="var(--viz-a)" stroke-width="2.2"/>
+        <text x="72" y="96" class="svg-sub-tiny" font-weight="600">✓ Gemüse &amp; Obst</text>
+        <text x="72" y="116" class="svg-sub-tiny" font-weight="600">✓ Vollkorn &amp; Hafer</text>
+        <text x="72" y="136" class="svg-sub-tiny" font-weight="600">✓ Linsen &amp; Joghurt</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Satt + Standardliste</text>
         <text x="129" y="201" text-anchor="middle" class="svg-sub">Weniger Impulskäufe</text>
       </g>
       <g ${hotspot("einkaufs-umgebungsdesign", 1, sel, "2. Zwei griffbereite 10-Minuten-Abend-Defaults", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="280" y="78" width="160" height="30" rx="7" class="svg-ok-fill" opacity="0.24"/>
-        <text x="360" y="97" text-anchor="middle" class="svg-tiny">Augenhöhe: Default 1 &amp; 2</text>
-        <rect x="280" y="118" width="160" height="30" rx="7" class="svg-track"/>
+        <rect x="271" y="78" width="178" height="30" rx="7" class="svg-ok-fill" opacity="0.24"/>
+        <text x="360" y="97" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Augenhöhe: Default 1 &amp; 2</text>
+        <rect x="271" y="118" width="178" height="30" rx="7" class="svg-track"/>
         <text x="360" y="137" text-anchor="middle" class="svg-sub-tiny">Hinten oben: Snacks</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">18:30-Uhr-Defaults</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Schneller als Lieferdienst</text>
@@ -568,7 +569,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="544" y="118" text-anchor="middle" class="svg-sub-tiny">Tüte</text>
         <path d="M582 114 H606 M598 106 L608 114 L598 122" fill="none" stroke="var(--viz-c)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M616 106 H670 A27 27 0 0 1 616 106 Z" fill="var(--viz-c)" opacity="0.35" stroke="var(--viz-c)" stroke-width="2"/>
-        <text x="643" y="144" text-anchor="middle" class="svg-tiny">Schale</text>
+        <text x="643" y="144" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Schale</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Portionsschutz</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Hollands et al. (2015)</text>
       </g>
