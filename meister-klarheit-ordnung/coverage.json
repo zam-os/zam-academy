@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "curriculum": "docs/plans/2026-12-20-meister-klarheit-ordnung-konzept.md",
   "source_audit": "docs/meister-klarheit-ordnung-quellen.md",
   "audience": "Erwachsene",
   "subject": "klarheit-ordnung",
-  "stage": "Stufe 1 (LB 1 & LB 3)",
-  "core_lessons": 8,
+  "stage": "Stufen 1 & 2 (LB 1–4)",
+  "core_lessons": 15,
   "optional_lessons": [],
-  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 und LB 3). Weitere Etappen (LB 2, 4, 5, 6) folgen gestuft bei stabilen Lektions-IDs.",
+  "scope_note": "Stufen 1 und 2 der abgestimmten Variante B (15 Kernlektionen in LB 1 bis LB 4 mit 5 Hauptlaboren und 60 ZAM-Karten). Stufe 3 (LB 5 & LB 6, +7 Lektionen) folgt bei stabilen Lektions-IDs.",
   "sources": [
     {
       "id": "mcmains-kastner-2011",
@@ -44,7 +44,55 @@
       "id": "uba-reinigung",
       "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt",
       "title": "Weniger ist mehr: umweltfreundlich reinigen | Umweltbundesamt",
-      "checked": "2026-12-20"
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "uba-lueften",
+      "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur",
+      "title": "Wie lüfte ich richtig? – Tipps und Tricks zur Schimmelvermeidung | Umweltbundesamt",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "uba-schimmel-pdf",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf",
+      "title": "UBA Schimmelleitfaden 2024 (PDF, 8619 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-dampness",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "title": "WHO guidelines for indoor air quality : dampness and mould",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "allen-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892924/",
+      "title": "Associations of Cognitive Function Scores with Carbon Dioxide, Ventilation, and Volatile Organic Compound Exposures in Office Workers - PMC",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "uba-inhaltsstoffe",
+      "url": "https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel/inhaltsstoffe",
+      "title": "Inhaltsstoffe | Umweltbundesamt",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-vergiftung",
+      "url": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
+      "title": "BfR (2023): Risiko Vergiftungsunfälle bei Kindern (PDF, 1365 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-lebensmittel",
+      "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
+      "title": "BfR (2020): Schutz vor Lebensmittelinfektionen im Privathaushalt (PDF, 369 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "cardinale-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517580/",
+      "title": "Microbiome analysis and confocal microscopy of used kitchen sponges reveal massive colonization by Acinetobacter, Moraxella and Chryseobacterium species - PMC",
+      "checked": "2026-12-21"
     },
     {
       "id": "apa-hoarding",
@@ -105,6 +153,12 @@
       "url": "https://pearl.plymouth.ac.uk/bms-research/1144",
       "title": "\"Release of synthetic microplastic plastic fibres from domestic washing\" by Imogen E. Napper and Richard C. Thompson",
       "checked": "2026-12-20"
+    },
+    {
+      "id": "uba-motten",
+      "url": "https://www.umweltbundesamt.de/kleidermotte",
+      "title": "Kleidermotten | Umweltbundesamt",
+      "checked": "2026-12-21"
     }
   ],
   "rows": [
@@ -137,6 +191,34 @@
       "evidence": "App vermittelt Sunk-Cost-Korrektur, Zufluss-Triage, Schnellcheck, Begründungs- & Gesprächsfälle (Level 1 & 2) und frühe Hilfehinweise; das tatsächliche Entrümpeln erfolgt im eigenen Haushalt."
     },
     {
+      "lb": 2,
+      "competence": "Du begründest bauphysikalisch, warum Stoßlüften Kippfenstern überlegen ist, steuerst Feuchtelasten (inkl. Wäschetrocknen) unter die 80-%-Wandgrenze und ordnest verbrauchte Raumluft als Gesundheits- und Konzentrationsfaktor ein.",
+      "lessons": ["raumklima-schimmel"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 2a (Feuchte-, Taupunkt- & Lüftungs-Simulator nach Magnus-Formel mit 3 erreichbaren Zielen), Schnellcheck, Fallwerkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 2,
+      "competence": "Du kompensierst mildere Chemie oder niedrigere Temperatur gezielt über Zeit und Mechanik (Sinnerscher Kreis) und ordnest die 4 UBA-Grundmittel materialschonend passenden Oberflächen zu (Säure ≠ Marmor).",
+      "lessons": ["sinner-ph-reiniger"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild (Sinnerscher Kreis, 4 UBA-Grundmittel, pH-Kompass), Schnellcheck, Mittel-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 2,
+      "competence": "Du erkennst gefährliche Reiniger-Kombinationen (Chlor + Säure → Cl₂, Chlor + Ammoniak → Chloramine) einschließlich Rückstands-Verschleppung im Schwamm/Becken, stoppst rechtzeitig und kennst die Notfallkette (Raum verlassen, lüften, 112 / Giftinformationszentrum).",
+      "lessons": ["chemie-sicherheit"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 2b (Reiniger- & Rückstands-Prüfstand mit Sicherheitsinvariante und 3 erreichbaren Zielen), Schnellcheck, Gefahren-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 2,
+      "competence": "Du unterscheidest kritische Übertragungsknoten (Hände, rohes Fleisch, feuchte Spüllappen/Schwämme, Sanitär) von unkritischen Flächen und wendest Wechsel-, Trennungs- und 60-°C-Regeln gegen Keimverschleppung an.",
+      "lessons": ["gezielte-hygiene"],
+      "status": "implemented",
+      "evidence": "Erklärung (Targeted Hygiene, Cardinale 2017, BfR/BZgA), SVG-Schaubild, Schnellcheck, Risiko-Knoten-Werkstatt, Level 1 & 2"
+    },
+    {
       "lb": 3,
       "competence": "Du ordnest Alltagstextilien ihrer Faserklasse zu und erklärst typische Schadens- und Geruchsmechanismen (Keratin-Verfilzung, Viskose-Nassverzug, Elastan-Hitze, Micrococcus-Geruch auf Polyester).",
       "lessons": ["faserkunde-alltag"],
@@ -163,6 +245,27 @@
       "lessons": ["sortieren-temperatur-maschine"],
       "status": "supported",
       "evidence": "App bietet Temperatur- & Maschinen-Schaubild, Schnellcheck, Kreislauf-Werkstatt und Transferfälle (Level 1 & 2); die praktische Einrichtung der Körbe und regelmäßige Maschinenpflege erfolgen im eigenen Haushalt."
+    },
+    {
+      "lb": 4,
+      "competence": "Du prüfst vor jeder Fleckenbehandlung zuerst das Pflegeetikett (nass behandelbar? Bleichverbot? Proteinfaser?), wählst für Eiweiß-, Fett- und Tanninflecken den sicheren Erstschritt ohne Reiben und prüfst vor Trockner- oder Bügelhitze.",
+      "lessons": ["flecken-triage"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 4 (12-Fälle-Flecken-Triage inkl. Kontrastpaaren und 3 erreichbaren Zielen), Schnellcheck, Erstmaßnahmen-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 4,
+      "competence": "Du verhinderst Löcher, Pilling, Ausleiern und Kleidermottenbefall durch mechanischen Waschschutz (Reißverschlüsse, auf links, Wäschenetz), Lüften statt Überwaschen, formstabiles Trocknen/Bügeln (120/160/210 °C) und saubere Lagerung von Wolle (UBA).",
+      "lessons": ["mechanik-trocknen-lagern"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Schnellcheck, Form- & Mottenschutz-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 4,
+      "competence": "Du erkennst, wie überfüllte Kleiderschränke Einräum-Reibung und Wäschestau erzeugen, und strukturierst einen luftigen Saison-Kern (20–30 % Luft) mit Lüfthaken-WIP-Limit und schnellem Rücklauf vom Wäscheständer.",
+      "lessons": ["garderoben-workflow"],
+      "status": "supported",
+      "evidence": "App bietet Garderoben-SVG, Schnellcheck, Kreislauf-Werkstatt und Transferfälle (Level 1 & 2); das reale Aussortieren und Einrichten des eigenen Schranks findet offline im Haushalt statt."
     }
   ]
 }

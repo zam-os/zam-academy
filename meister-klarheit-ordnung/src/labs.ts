@@ -1,4 +1,21 @@
 import {
+  type ChemAction,
+  type ChemLabInput,
+  type ChemResidue,
+  type ChemSoil,
+  type ChemSurface,
+  evaluateChemGoals,
+  evaluateChemSafety,
+  INITIAL_CHEM_INPUT,
+} from "./models/chem-safety-lab";
+import {
+  type ClimateLabInput,
+  evaluateClimate,
+  evaluateClimateGoals,
+  INITIAL_CLIMATE_INPUT,
+  type VentMode,
+} from "./models/climate-lab";
+import {
   evaluateFlowGoals,
   type FlowLabInput,
   INITIAL_FLOW_INPUT,
@@ -19,8 +36,36 @@ import {
   type WashProgram,
   type WaterHardness,
 } from "./models/laundry-lab";
+import {
+  evaluateStain,
+  evaluateStainGoals,
+  INITIAL_STAIN_INPUT,
+  STAIN_CASES,
+  type StainFirstStep,
+  type StainHeatCheck,
+  type StainLabInput,
+  type StainTreatment,
+} from "./models/stain-lab";
 import type { LabKind } from "./model/types";
 import { esc, fmt } from "./workshop";
+
+export interface AllLabStates {
+  flow: FlowLabInput;
+  climate: ClimateLabInput;
+  chem: ChemLabInput;
+  laundry: LaundryLabInput;
+  stain: StainLabInput;
+}
+
+export function initialLabStates(): AllLabStates {
+  return {
+    flow: { ...INITIAL_FLOW_INPUT },
+    climate: { ...INITIAL_CLIMATE_INPUT },
+    chem: { ...INITIAL_CHEM_INPUT },
+    laundry: { ...INITIAL_LAUNDRY_INPUT },
+    stain: { ...INITIAL_STAIN_INPUT },
+  };
+}
 
 function renderGoals(goals: readonly { id: string; label: string; reached: boolean }[]): string {
   return `<div class="lab-goals" aria-live="polite">
@@ -68,7 +113,6 @@ export function renderFlowSvg(input: FlowLabInput): string {
 
   return `<svg class="lab-svg" viewBox="0 0 690 236" role="img" aria-label="7-Tage-Verlauf von Tages-Spitzenbestand und Endbestand im Haushalt">
     <rect x="0" y="0" width="690" height="236" rx="12" class="svg-canvas"/>
-    <!-- Dedicated non-overlapping top header strip for legend & mean line -->
     <line x1="52" y1="20" x2="78" y2="20" class="svg-mean-line"/>
     <text x="86" y="24" class="svg-small-strong">Ø Bestand L = ${fmt(res.meanBacklog)} Teile (gestrichelte Linie)</text>
     ${gridSteps
@@ -83,11 +127,72 @@ export function renderFlowSvg(input: FlowLabInput): string {
   </svg>`;
 }
 
-/**
- * Compact, high-legibility SVG meters for Hauptlabor 3.
- * Paired beside the readable HTML care-label card in `.laundry-board` so mobile
- * (390 px) stacks cleanly with crisp typography instead of shrinking text to 5 px.
- */
+export function renderClimateSvg(input: ClimateLabInput): string {
+  const res = evaluateClimate(input);
+  const barX = 24;
+  const barW = 312;
+  const rhX = (pct: number) => barX + (Math.max(0, Math.min(100, pct)) / 100) * barW;
+  const tempX = (t: number) => barX + ((Math.max(-5, Math.min(25, t)) + 5) / 30) * barW;
+  const wallCol =
+    res.moldRisk === "high"
+      ? "svg-warn-fill"
+      : res.moldRisk === "medium"
+        ? "svg-viz-active"
+        : "svg-ok-fill";
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 220" role="img" aria-label="Live-Grafik für Wandfeuchte, 80-Prozent-Schimmelgrenze und Taupunkt">
+    <rect x="0" y="0" width="360" height="220" rx="12" class="svg-card"/>
+    <text x="24" y="30" class="svg-card-title">Wandfeuchte &amp; Taupunkt-Abstand</text>
+
+    <text x="24" y="58" class="svg-tiny">Wandfeuchte: ${fmt(res.wallRhPct)} % (Schimmelgrenze: 80 %)</text>
+    <rect x="${barX}" y="68" width="${barW}" height="15" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="68" width="${Math.round((barW * res.wallRhPct) / 100)}" height="15" rx="7" class="${wallCol}"/>
+    <line x1="${rhX(80).toFixed(1)}" y1="62" x2="${rhX(80).toFixed(1)}" y2="89" stroke="currentColor" stroke-width="2"/>
+    <text x="${rhX(80).toFixed(1)}" y="102" text-anchor="middle" class="svg-sub-tiny">80 %</text>
+
+    <text x="24" y="126" class="svg-tiny">Taupunkt ${fmt(res.dewPointC)} °C vs. Wand ${fmt(res.wallTempC)} °C</text>
+    <rect x="${barX}" y="136" width="${barW}" height="12" rx="6" class="svg-track"/>
+    <circle cx="${tempX(res.dewPointC).toFixed(1)}" cy="142" r="6.5" class="svg-warn-fill"/>
+    <circle cx="${tempX(res.wallTempC).toFixed(1)}" cy="142" r="6.5" class="${res.condensation ? "svg-warn-fill" : "svg-ok-fill"}"/>
+    <text x="24" y="164" class="svg-sub-tiny">−5 °C</text>
+    <text x="180" y="164" text-anchor="middle" class="svg-sub-tiny">10 °C</text>
+    <text x="336" y="164" text-anchor="end" class="svg-sub-tiny">25 °C</text>
+
+    <rect x="24" y="176" width="150" height="30" rx="7" class="${res.condensation ? "svg-warn-fill" : "svg-ok-fill"}" opacity="0.22"/>
+    <text x="99" y="195" text-anchor="middle" class="svg-tiny">${res.condensation ? "✕ Kondenswasser!" : "✓ Kein Tauwasser"}</text>
+
+    <rect x="186" y="176" width="150" height="30" rx="7" class="${wallCol}" opacity="0.22"/>
+    <text x="261" y="195" text-anchor="middle" class="svg-tiny">${res.moldRisk === "high" ? "✕ Risiko ≥ 80 %" : res.moldRisk === "medium" ? "● Grenzbereich" : "✓ Sicher < 65 %"}</text>
+  </svg>`;
+}
+
+export function renderChemSvg(input: ChemLabInput): string {
+  const ev = evaluateChemSafety(input);
+  const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
+  const bannerFill = ev.severity === "ok" ? "svg-ok-fill" : "svg-warn-fill";
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 212" role="img" aria-label="Sicherheitsstatus für Giftgasgefahr, Materialschutz und Reinigungswirkung">
+    <rect x="0" y="0" width="360" height="212" rx="12" class="svg-card"/>
+    <text x="24" y="32" class="svg-card-title">Live-Sicherheitsprüfung</text>
+
+    <rect x="24" y="50" width="312" height="54" rx="10" class="${bannerFill}" opacity="0.18"/>
+    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.severity === "critical" ? "STOPP · GIFTGASGEFAHR" : ev.severity === "ok" ? "SICHER & PASSEND" : "PRÜFEN / ANPASSEN"}</text>
+    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.gasSafe ? "Keine gefährliche Misch- oder Rückstandsreaktion" : "Rückstands- oder Mischgefahr erkannt!"}</text>
+
+    <rect x="24" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.gasSafe)}" opacity="0.2"/>
+    <text x="72" y="150" text-anchor="middle" class="svg-big-num">${ev.gasSafe ? "✓" : "✕"}</text>
+    <text x="72" y="174" text-anchor="middle" class="svg-tiny">Gas-Schutz</text>
+
+    <rect x="132" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.materialSafe)}" opacity="0.2"/>
+    <text x="180" y="150" text-anchor="middle" class="svg-big-num">${ev.materialSafe ? "✓" : "✕"}</text>
+    <text x="180" y="174" text-anchor="middle" class="svg-tiny">Material</text>
+
+    <rect x="240" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.actionAppropriate)}" opacity="0.2"/>
+    <text x="288" y="150" text-anchor="middle" class="svg-big-num">${ev.actionAppropriate ? "✓" : "✕"}</text>
+    <text x="288" y="174" text-anchor="middle" class="svg-tiny">Zielgerecht</text>
+  </svg>`;
+}
+
 export function renderLaundrySvg(input: LaundryLabInput): string {
   const ev = evaluateLaundry(input);
   const maxKg = Math.max(ev.effectiveMaxLoadKg, input.loadKg, 2);
@@ -125,6 +230,32 @@ export function renderLaundrySvg(input: LaundryLabInput): string {
   </svg>`;
 }
 
+export function renderStainSvg(input: StainLabInput): string {
+  const ev = evaluateStain(input);
+  const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 212" role="img" aria-label="Live-Bewertung für Faserschutz, Farbschutz und Flecklogik">
+    <rect x="0" y="0" width="360" height="212" rx="12" class="svg-card"/>
+    <text x="24" y="32" class="svg-card-title">Live-Risikoprüfung (${esc(ev.stainCase.stainClass)})</text>
+
+    <rect x="24" y="50" width="312" height="54" rx="10" class="${ev.allOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.18"/>
+    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.allOk ? "FLECK SICHER BEHANDELT" : "SCHADENS- ODER FIXIERUNGSRISIKO"}</text>
+    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.stainCase.requiresProCare ? "Nicht waschbar · professionelle Textilpflege" : ev.stainCase.bleachAllowed ? "Waschbar · Sauerstoffbleiche erlaubt" : "Waschbar · Bleichverbot beachten"}</text>
+
+    <rect x="24" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.fiberSafe)}" opacity="0.2"/>
+    <text x="72" y="150" text-anchor="middle" class="svg-big-num">${ev.fiberSafe ? "✓" : "✕"}</text>
+    <text x="72" y="174" text-anchor="middle" class="svg-tiny">Faserschutz</text>
+
+    <rect x="132" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.colorSafe)}" opacity="0.2"/>
+    <text x="180" y="150" text-anchor="middle" class="svg-big-num">${ev.colorSafe ? "✓" : "✕"}</text>
+    <text x="180" y="174" text-anchor="middle" class="svg-tiny">Farbschutz</text>
+
+    <rect x="240" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.stainLogicOk)}" opacity="0.2"/>
+    <text x="288" y="150" text-anchor="middle" class="svg-big-num">${ev.stainLogicOk ? "✓" : "✕"}</text>
+    <text x="288" y="174" text-anchor="middle" class="svg-tiny">Flecklogik</text>
+  </svg>`;
+}
+
 function renderLaundryLabelCard(input: LaundryLabInput): string {
   const ev = evaluateLaundry(input);
   const k = ev.item.labelSummary.decisiveKey;
@@ -142,12 +273,9 @@ function renderLaundryLabelCard(input: LaundryLabInput): string {
   </div>`;
 }
 
-export function labHtml(
-  kind: LabKind,
-  flowState: FlowLabInput = INITIAL_FLOW_INPUT,
-  laundryState: LaundryLabInput = INITIAL_LAUNDRY_INPUT,
-): string {
+export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()): string {
   if (kind === "flow") {
+    const flowState = states.flow;
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 1 · FLUSS &amp; AUSFALLTAG</span></div>
       <h2 id="lab-heading">Fluss-, WIP- &amp; Ausfalltag-Simulator (Alex &amp; Sam)</h2>
@@ -171,6 +299,120 @@ export function labHtml(
     </section>`;
   }
 
+  if (kind === "climate") {
+    const c = states.climate;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 2A · RAUMKLIMA &amp; TAUPUNKT</span></div>
+      <h2 id="lab-heading">Feuchte-, Taupunkt- &amp; Lüftungs-Simulator (Alex &amp; Sam)</h2>
+      <p>Vergleiche <strong>Kippfenster</strong> und <strong>Stoß-/Querlüften</strong> bei Kälte und trocknender Wäsche. Beobachte, wann die relative Feuchte direkt an der kalten Außenwand die <strong>80-%-Schimmelgrenze</strong> oder den Taupunkt erreicht.</p>
+      <div class="lab-controls">
+        <label for="clim-room">Raumtemperatur: <strong id="clim-room-val">${c.roomTempC} °C</strong>
+          <input id="clim-room" type="range" min="16" max="22" step="1" value="${c.roomTempC}" aria-valuetext="${c.roomTempC} Grad Celsius" />
+        </label>
+        <label for="clim-out">Außentemperatur: <strong id="clim-out-val">${fmt(c.outdoorTempC)} °C</strong>
+          <input id="clim-out" type="range" min="-5" max="15" step="5" value="${c.outdoorTempC}" aria-valuetext="${fmt(c.outdoorTempC)} Grad Celsius" />
+        </label>
+        <label for="clim-rh">Ausgangs-Raumfeuchte (vor Lüften): <strong id="clim-rh-val">${c.indoorRhPct} %</strong>
+          <input id="clim-rh" type="range" min="40" max="80" step="5" value="${c.indoorRhPct}" aria-valuetext="${c.indoorRhPct} Prozent" />
+        </label>
+        <label for="clim-vent">Lüftungsart
+          <select id="clim-vent">
+            <option value="none" ${c.ventMode === "none" ? "selected" : ""}>Gar nicht lüften (Fenster zu)</option>
+            <option value="tilt" ${c.ventMode === "tilt" ? "selected" : ""}>Dauer-Kippfenster (kühlt Laibung aus)</option>
+            <option value="shock" ${c.ventMode === "shock" ? "selected" : ""}>Stoß- / Querlüften (5–10 min weit auf)</option>
+          </select>
+        </label>
+        <label class="lab-toggle"><input id="clim-laundry" type="checkbox" ${c.laundryIndoors ? "checked" : ""} /> <span>Nasser Wäscheständer steht im Zimmer (+1,5–2 L Feuchtelast)</span></label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "chem") {
+    const ch = states.chem;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 2B · REINIGER- &amp; RÜCKSTANDS-PRÜFSTAND</span></div>
+      <h2 id="lab-heading">Gefahrenschutz-, pH- &amp; Rückstands-Prüfstand (Alex &amp; Sam)</h2>
+      <p>Prüfe vor jedem Einsatz <strong>Oberfläche</strong>, <strong>Schmutzart</strong> und den <strong>Pflicht-Check „Vorheriges Mittel / Rückstand“</strong>. Eine gefährliche Kombination kann das Ziel niemals erreichen — bei Vor- oder unbekanntem Rückstand schützt nur sofortiges Stoppen und Spülen.</p>
+      <div class="lab-controls">
+        <label for="chem-surface">Oberfläche
+          <select id="chem-surface">
+            <option value="ceramic-wc" ${ch.surface === "ceramic-wc" ? "selected" : ""}>Keramik-WC / säurefeste Spüle</option>
+            <option value="marble-stone" ${ch.surface === "marble-stone" ? "selected" : ""}>Marmor / kalkhaltiger Naturstein</option>
+            <option value="stainless-stove" ${ch.surface === "stainless-stove" ? "selected" : ""}>Edelstahl-Herd / Arbeitsfläche</option>
+            <option value="chrome-faucet" ${ch.surface === "chrome-faucet" ? "selected" : ""}>Verchromte Bad-Armatur</option>
+          </select>
+        </label>
+        <label for="chem-soil">Verschmutzung
+          <select id="chem-soil">
+            <option value="limescale" ${ch.soil === "limescale" ? "selected" : ""}>Kalkränder / Wasserflecken</option>
+            <option value="grease" ${ch.soil === "grease" ? "selected" : ""}>Fett &amp; Kochspritzer</option>
+            <option value="mold-stain" ${ch.soil === "mold-stain" ? "selected" : ""}>Oberflächliche Stock-/Schimmelspur</option>
+            <option value="daily-dust" ${ch.soil === "daily-dust" ? "selected" : ""}>Normaler Alltagsstaub</option>
+          </select>
+        </label>
+        <label for="chem-residue">Vorheriges Mittel / Rückstand (Pflicht-Check!)
+          <select id="chem-residue">
+            <option value="none" ${ch.previousResidue === "none" ? "selected" : ""}>Kein Rückstand (saubere Fläche, frisches Tuch)</option>
+            <option value="acid-descaler" ${ch.previousResidue === "acid-descaler" ? "selected" : ""}>Saurer Entkalker / WC-Reiniger im Becken</option>
+            <option value="chlorine-bleach" ${ch.previousResidue === "chlorine-bleach" ? "selected" : ""}>Chlorreiniger / Natriumhypochlorit-Rest</option>
+            <option value="ammonia-cleaner" ${ch.previousResidue === "ammonia-cleaner" ? "selected" : ""}>Ammoniak- / Salmiak-Reiniger-Rest</option>
+            <option value="unknown" ${ch.previousResidue === "unknown" ? "selected" : ""}>Unbekannter Rückstand (benutzter Schwamm / Becken)</option>
+          </select>
+        </label>
+        <label for="chem-action">Geplante Maßnahme / Mittel
+          <select id="chem-action">
+            <option value="stop-rinse" ${ch.plannedAction === "stop-rinse" ? "selected" : ""}>STOPP — erst gründlich klar spülen &amp; Tuch wechseln</option>
+            <option value="neutral" ${ch.plannedAction === "neutral" ? "selected" : ""}>Milder Allzweck- / Neutralreiniger + Mikrofasertuch</option>
+            <option value="citric-acid" ${ch.plannedAction === "citric-acid" ? "selected" : ""}>Saurer Sanitärreiniger (Zitronensäure)</option>
+            <option value="alkaline-degreaser" ${ch.plannedAction === "alkaline-degreaser" ? "selected" : ""}>Handspülmittel / milder Fettlöser</option>
+            <option value="chlorine" ${ch.plannedAction === "chlorine" ? "selected" : ""}>Chlorreiniger (Natriumhypochlorit)</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "stain") {
+    const st = states.stain;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 4 · 12-FÄLLE-FLECKEN-TRIAGE</span></div>
+      <h2 id="lab-heading">Flecken- &amp; Formstabilitäts-Triage (Alex &amp; Sam)</h2>
+      <p>Wähle einen der <strong>12 Alltagsfälle</strong> (inklusive Kontrastpaaren mit identischem Fleck auf unterschiedlichem Etikett), lies zuerst Wasch- und Bleichgrenze und stelle Sofort-Schritt, Mittel und Hitzekontrolle sicher ein.</p>
+      <div class="lab-controls">
+        <label for="stain-case" class="lab-span-full">Alltagsfall (12 Fälle inkl. Kontrastpaare)
+          <select id="stain-case">${STAIN_CASES.map((c) => `<option value="${c.id}" ${c.id === st.caseId ? "selected" : ""}>${esc(c.title)}</option>`).join("")}</select>
+        </label>
+        <label for="stain-step">1. Sofort-Maßnahme
+          <select id="stain-step">
+            <option value="cold-rinse" ${st.firstStep === "cold-rinse" ? "selected" : ""}>Sofort KALT abtupfen / ausspülen</option>
+            <option value="hot-rinse" ${st.firstStep === "hot-rinse" ? "selected" : ""}>Sofort HEISS (60 °C) ausspülen</option>
+            <option value="surfactant-pre" ${st.firstStep === "surfactant-pre" ? "selected" : ""}>Sanft mit Tensid (Spülmittel/Gallseife) eintupfen</option>
+            <option value="rub-hard" ${st.firstStep === "rub-hard" ? "selected" : ""}>Kräftig ausreiben / schrubben</option>
+            <option value="dry-pro" ${st.firstStep === "dry-pro" ? "selected" : ""}>Nur TROCKEN abtupfen → Textilreinigung</option>
+          </select>
+        </label>
+        <label for="stain-treat">2. Waschmittel / Behandlung
+          <select id="stain-treat">
+            <option value="oxygen-bleach" ${st.treatment === "oxygen-bleach" ? "selected" : ""}>Vollwaschpulver / Sauerstoffbleiche</option>
+            <option value="color-mild" ${st.treatment === "color-mild" ? "selected" : ""}>Colorwaschmittel (ohne Bleiche)</option>
+            <option value="wool-approved" ${st.treatment === "wool-approved" ? "selected" : ""}>Ausdrückliches Woll-/Seidenwaschmittel</option>
+            <option value="none-pro" ${st.treatment === "none-pro" ? "selected" : ""}>Keine Haus-Nasswäsche (Profi-Pflege)</option>
+          </select>
+        </label>
+        <label for="stain-heat" class="lab-span-full">3. Trocknen &amp; Hitzekontrolle
+          <select id="stain-heat">
+            <option value="check-before-dry" ${st.heatCheck === "check-before-dry" ? "selected" : ""}>Erst im nassen Zustand Fleck prüfen, dann passend trocknen</option>
+            <option value="tumble-hot" ${st.heatCheck === "tumble-hot" ? "selected" : ""}>Direkt ungeprüft heiß in den Trockner / bügeln</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  const laundryState = states.laundry;
   return `<section class="panel lab" aria-labelledby="lab-heading">
     <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 3 · ETIKETT, DOSIERUNG &amp; TROCKNEN</span></div>
     <h2 id="lab-heading">Pflegeetikett-, Programm- &amp; Dosier-Prüfstand (Alex &amp; Sam)</h2>
@@ -242,12 +484,7 @@ export function labHtml(
   </section>`;
 }
 
-export function bindLab(
-  kind: LabKind,
-  root: HTMLElement,
-  onFlowChange?: (next: FlowLabInput) => void,
-  onLaundryChange?: (next: LaundryLabInput) => void,
-): void {
+export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates): void {
   const out = root.querySelector<HTMLElement>("#lab-output");
   if (!out) return;
 
@@ -275,7 +512,7 @@ export function bindLab(
         setupMinutes: Number(setup.value),
         minutesPerItem: 1,
       };
-      onFlowChange?.(state);
+      states.flow = state;
       interval.disabled = state.skipDay3;
       cap.disabled = !state.skipDay3;
 
@@ -314,6 +551,155 @@ export function bindLab(
     return;
   }
 
+  if (kind === "climate") {
+    const roomEl = root.querySelector<HTMLInputElement>("#clim-room")!;
+    const outEl = root.querySelector<HTMLInputElement>("#clim-out")!;
+    const rhEl = root.querySelector<HTMLInputElement>("#clim-rh")!;
+    const ventEl = root.querySelector<HTMLSelectElement>("#clim-vent")!;
+    const laundryEl = root.querySelector<HTMLInputElement>("#clim-laundry")!;
+    const sliders = [roomEl, outEl, rhEl];
+
+    const render = () => {
+      sliders.forEach(syncSlider);
+      const state: ClimateLabInput = {
+        roomTempC: Number(roomEl.value),
+        outdoorTempC: Number(outEl.value),
+        indoorRhPct: Number(rhEl.value),
+        laundryIndoors: laundryEl.checked,
+        ventMode: ventEl.value as VentMode,
+      };
+      states.climate = state;
+
+      root.querySelector("#clim-room-val")!.textContent = `${state.roomTempC} °C`;
+      roomEl.setAttribute("aria-valuetext", `${state.roomTempC} Grad Celsius`);
+      root.querySelector("#clim-out-val")!.textContent = `${fmt(state.outdoorTempC)} °C`;
+      outEl.setAttribute("aria-valuetext", `${fmt(state.outdoorTempC)} Grad Celsius`);
+      root.querySelector("#clim-rh-val")!.textContent = `${state.indoorRhPct} %`;
+      rhEl.setAttribute("aria-valuetext", `${state.indoorRhPct} Prozent`);
+
+      const res = evaluateClimate(state);
+      const goals = evaluateClimateGoals(state);
+      out.innerHTML = `<div class="laundry-board">
+          <div class="laundry-label-card">
+            <div class="laundry-label-head">
+              <strong>Raumklima-Diagnose (Alex &amp; Sam)</strong>
+              <small>Bauphysik nach Magnus-Formel &amp; DIN/UBA-80-%-Grenze</small>
+            </div>
+            <ul class="laundry-label-rows">
+              <li><strong>Effektive Raumfeuchte:</strong> ${res.effectiveRhPct} % (Ziel: 40–55 %)</li>
+              <li><strong>Taupunkt der Raumluft:</strong> ${fmt(res.dewPointC)} °C</li>
+              <li><strong>Kalte Außenwand / Laibung:</strong> ${fmt(res.wallTempC)} °C</li>
+              <li class="${res.moldRisk === "high" ? "is-decisive" : ""}"><strong>Wand-Oberflächenfeuchte:</strong> ${fmt(res.wallRhPct)} %</li>
+            </ul>
+          </div>
+          ${renderClimateSvg(state)}
+        </div>
+        <p class="${res.moldRisk === "low" ? "lab-ok" : "lab-decisive"}"><strong>${esc(res.summary)}</strong></p>
+        <p class="small">${esc(res.advice)}</p>
+        ${renderGoals(goals)}`;
+    };
+
+    sliders.forEach((el) => el.addEventListener("input", render));
+    ventEl.addEventListener("change", render);
+    laundryEl.addEventListener("change", render);
+    render();
+    return;
+  }
+
+  if (kind === "chem") {
+    const surfEl = root.querySelector<HTMLSelectElement>("#chem-surface")!;
+    const soilEl = root.querySelector<HTMLSelectElement>("#chem-soil")!;
+    const resEl = root.querySelector<HTMLSelectElement>("#chem-residue")!;
+    const actEl = root.querySelector<HTMLSelectElement>("#chem-action")!;
+
+    const render = () => {
+      const state: ChemLabInput = {
+        surface: surfEl.value as ChemSurface,
+        soil: soilEl.value as ChemSoil,
+        previousResidue: resEl.value as ChemResidue,
+        plannedAction: actEl.value as ChemAction,
+      };
+      states.chem = state;
+      const ev = evaluateChemSafety(state);
+      const goals = evaluateChemGoals(state);
+
+      out.innerHTML = `<div class="laundry-board">
+          <div class="laundry-label-card">
+            <div class="laundry-label-head">
+              <strong>Prüf-Ergebnis: ${esc(ev.headline)}</strong>
+              <small>Sicherheitsregel: Ein Gefahrengemisch besteht das Ziel niemals.</small>
+            </div>
+            <ul class="laundry-label-rows">
+              <li class="${!ev.gasSafe ? "is-decisive" : ""}"><strong>Gas- &amp; Rückstandsschutz:</strong> ${ev.gasSafe ? "Sicher" : "STOPP — Reaktionsgefahr!"}</li>
+              <li class="${!ev.materialSafe ? "is-decisive" : ""}"><strong>Materialschutz:</strong> ${ev.materialSafe ? "Verträglich" : "Oberflächenschaden!"}</li>
+              <li><strong>Fachliche Passung:</strong> ${ev.actionAppropriate ? "Passend zum Fall" : "Noch nicht optimal"}</li>
+              <li><strong>Notfallkette:</strong> Raum verlassen · Lüften · 112 / GIZ</li>
+            </ul>
+          </div>
+          ${renderChemSvg(state)}
+        </div>
+        ${
+          ev.issues.length
+            ? `<ul class="lab-issues">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : `<p class="lab-ok">${esc(ev.headline)}</p>`
+        }
+        ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
+        ${renderGoals(goals)}`;
+    };
+
+    [surfEl, soilEl, resEl, actEl].forEach((el) => el.addEventListener("change", render));
+    render();
+    return;
+  }
+
+  if (kind === "stain") {
+    const caseEl = root.querySelector<HTMLSelectElement>("#stain-case")!;
+    const stepEl = root.querySelector<HTMLSelectElement>("#stain-step")!;
+    const treatEl = root.querySelector<HTMLSelectElement>("#stain-treat")!;
+    const heatEl = root.querySelector<HTMLSelectElement>("#stain-heat")!;
+
+    const render = () => {
+      const state: StainLabInput = {
+        caseId: caseEl.value,
+        firstStep: stepEl.value as StainFirstStep,
+        treatment: treatEl.value as StainTreatment,
+        heatCheck: heatEl.value as StainHeatCheck,
+      };
+      states.stain = state;
+      const ev = evaluateStain(state);
+      const goals = evaluateStainGoals(state);
+      const c = ev.stainCase;
+
+      out.innerHTML = `<div class="laundry-board">
+          <div class="laundry-label-card">
+            <div class="laundry-label-head">
+              <strong>${esc(c.title)}</strong>
+              <small>Fleckklasse: ${esc(c.stainClass)} · Textil: ${esc(c.garment)}</small>
+            </div>
+            <ul class="laundry-label-rows">
+              <li class="${c.requiresProCare ? "is-decisive" : ""}"><strong>Waschen:</strong> ${esc(c.labelWash)}</li>
+              <li class="${!c.requiresProCare && !c.bleachAllowed ? "is-decisive" : ""}"><strong>Bleichen:</strong> ${esc(c.labelBleach)}</li>
+              <li><strong>Trocknen:</strong> ${esc(c.labelDry)}</li>
+            </ul>
+          </div>
+          ${renderStainSvg(state)}
+        </div>
+        <p class="lab-decisive"><strong>Merksatz zum Fall:</strong> ${esc(c.decisiveRule)}</p>
+        ${
+          ev.issues.length
+            ? `<ul class="lab-issues">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : `<p class="lab-ok">Alle drei Schritte (Sofort-Maßnahme, Mittel und Hitzekontrolle) schützen Faser und Farbe sicher.</p>`
+        }
+        ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
+        ${renderGoals(goals)}`;
+    };
+
+    [caseEl, stepEl, treatEl, heatEl].forEach((el) => el.addEventListener("change", render));
+    render();
+    return;
+  }
+
+  // Laundry lab (Hauptlabor 3)
   const itemEl = root.querySelector<HTMLSelectElement>("#laundry-item")!;
   const progEl = root.querySelector<HTMLSelectElement>("#laundry-program")!;
   const tempEl = root.querySelector<HTMLSelectElement>("#laundry-temp")!;
@@ -338,7 +724,7 @@ export function bindLab(
       doseMl: Number(doseEl.value),
       drying: dryEl.value as DryingMode,
     };
-    onLaundryChange?.(state);
+    states.laundry = state;
 
     root.querySelector("#laundry-load-val")!.textContent = `${fmt(state.loadKg)} kg`;
     loadEl.setAttribute("aria-valuetext", `${fmt(state.loadKg)} Kilogramm`);

@@ -541,6 +541,468 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       </g>
     </svg>`,
   },
+
+  "raumklima-schimmel": {
+    id: "raumklima-schimmel",
+    title: "Raumklima, Stoßlüften & die 80-%-Wandgrenze",
+    caption: "Wähle eine Station, um Kippfenster-Risiko, Stoßlüften und Feuchtelasten zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Raumklima: Stoßlüften statt Kippfenster, 80-Prozent-Wandfeuchtegrenze und Wäsche-Feuchtelast.",
+    parts: [
+      {
+        id: "stoss",
+        label: "1 · Stoß- vs. Kipplüften",
+        subtitle: "5–10 min weit öffnen (UBA)",
+        detail:
+          "Kippfenster tauschen Luft nur träge aus, kühlen aber die Fensterlaibung stark ab. Kurzes Stoß- oder Querlüften (5–10 min) führt Feuchte rasch ab, ohne Wände auszukühlen.",
+      },
+      {
+        id: "taupunkt",
+        label: "2 · 80-%-Wandgrenze",
+        subtitle: "Taupunkt an kalter Außenwand",
+        detail:
+          "Schimmel wächst bereits ab rund 80 % relativer Luftfeuchte direkt an der kalten Wandoberfläche — lange bevor sichtbares Wasser läuft (UBA-Schimmelleitfaden; WHO 2009).",
+      },
+      {
+        id: "lasten",
+        label: "3 · Feuchte & CO₂",
+        subtitle: "Wäsche = 1,5–2 L Wasser",
+        detail:
+          "Eine Waschladung gibt 1,5 bis 2 L Wasser in den Raum ab. Frischluft senkt Feuchte und CO₂/VOCs — kontrollierte Studien verbinden bessere Belüftung mit klarerer Konzentration (Allen et al., 2016).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["raumklima-schimmel"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("raumklima-schimmel", 0, sel, "1. Stoßlüften statt Kippfenster", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="64" y="76" width="52" height="66" rx="4" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <path d="M56 108 H134 M124 98 L136 108 L124 118" fill="none" stroke="var(--viz-a)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="172" y="113" text-anchor="middle" class="svg-small-strong">5–10 min</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Stoßlüften</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Schnell &amp; warme Wand</text>
+      </g>
+      <g ${hotspot("raumklima-schimmel", 1, sel, "2. 80-Prozent-Wandfeuchtegrenze", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="284" y="96" width="152" height="20" rx="6" class="svg-track"/>
+        <rect x="284" y="96" width="122" height="20" rx="6" class="svg-ok-fill" opacity="0.5"/>
+        <rect x="406" y="96" width="30" height="20" rx="4" class="svg-warn-fill" opacity="0.7"/>
+        <line x1="406" y1="84" x2="406" y2="124" stroke="currentColor" stroke-width="2"/>
+        <text x="406" y="79" text-anchor="middle" class="svg-tiny">80 %</text>
+        <text x="360" y="144" text-anchor="middle" class="svg-tiny">Wandfeuchte &lt; 80 % halten</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">80-%-Grenze</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Taupunkt verhindern</text>
+      </g>
+      <g ${hotspot("raumklima-schimmel", 2, sel, "3. Feuchtelast und CO2-Luftqualität", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <circle cx="556" cy="108" r="24" fill="var(--viz-c)" opacity="0.2" stroke="var(--viz-c)" stroke-width="2"/>
+        <text x="556" y="112" text-anchor="middle" class="svg-tiny">1,5–2 L</text>
+        <circle cx="626" cy="108" r="24" fill="var(--viz-a)" opacity="0.2" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="626" y="112" text-anchor="middle" class="svg-tiny">CO₂ ↓</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Feuchte &amp; Luft</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Wäsche ablüften · klarer Kopf</text>
+      </g>
+    </svg>`,
+  },
+
+  "sinner-ph-reiniger": {
+    id: "sinner-ph-reiniger",
+    title: "Sinnerscher Kreis, 4 Grundmittel & pH-Materialschutz",
+    caption: "Wähle einen Bereich, um Faktoren, UBA-Minimalset und pH-Grenzen zu erkunden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Sinnerschem Kreis, vier UBA-Grundmitteln und pH-Materialschutz.",
+    parts: [
+      {
+        id: "sinner",
+        label: "1 · Sinnerscher Kreis",
+        subtitle: "Zeit & Mechanik sparen Chemie",
+        detail:
+          "Chemie, Mechanik, Temperatur und Zeit greifen ineinander (Sinner, 1960): Kurz einweichen, Mikrofasertuch, Bürste und Duschabzieher ersetzen aggressive Spezialchemie (UBA).",
+      },
+      {
+        id: "set",
+        label: "2 · 4 Grundmittel (UBA)",
+        subtitle: "Statt 12 Spezialflaschen",
+        detail:
+          "Allzweckreiniger, Handspülmittel, Scheuermilch und Zitronensäure-Sanitärreiniger reichen laut UBA völlig aus — kein Chlor, kein chemischer Rohrreiniger, keine Essigessenz auf Chrom.",
+      },
+      {
+        id: "ph",
+        label: "3 · pH-Kompass",
+        subtitle: "Säure ≠ Naturstein, Fett ≠ Säure",
+        detail:
+          "Zitronensäure löst Kalk, verätzt aber Marmor, Kalkstein und Travertin. Tenside/Alkalien lösen Fett, aber keinen Kalk. Neutralreiniger schützt alle empfindlichen Flächen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["sinner-ph-reiniger"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("sinner-ph-reiniger", 0, sel, "1. Sinnerscher Kreis mit vier Faktoren", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <circle cx="129" cy="110" r="40" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2.2"/>
+        <line x1="129" y1="70" x2="129" y2="150" stroke="var(--viz-a)" stroke-width="1.6"/>
+        <line x1="89" y1="110" x2="169" y2="110" stroke="var(--viz-a)" stroke-width="1.6"/>
+        <text x="109" y="102" text-anchor="middle" class="svg-sub-tiny">Zeit</text>
+        <text x="149" y="102" text-anchor="middle" class="svg-sub-tiny">Mech.</text>
+        <text x="109" y="126" text-anchor="middle" class="svg-sub-tiny">Temp.</text>
+        <text x="149" y="126" text-anchor="middle" class="svg-sub-tiny">Chem.</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Sinnerscher Kreis</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">4 Hebel im Gleichgewicht</text>
+      </g>
+      <g ${hotspot("sinner-ph-reiniger", 1, sel, "2. Vier Grundmittel laut UBA", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="282" y="76" width="74" height="30" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.5"/>
+        <text x="319" y="95" text-anchor="middle" class="svg-sub-tiny">Allzweck</text>
+        <rect x="364" y="76" width="74" height="30" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.5"/>
+        <text x="401" y="95" text-anchor="middle" class="svg-sub-tiny">Spülmittel</text>
+        <rect x="282" y="114" width="74" height="30" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.5"/>
+        <text x="319" y="133" text-anchor="middle" class="svg-sub-tiny">Scheuer</text>
+        <rect x="364" y="114" width="74" height="30" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.5"/>
+        <text x="401" y="133" text-anchor="middle" class="svg-sub-tiny">Zitronens.</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">4 Grundmittel</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">UBA-Minimalset</text>
+      </g>
+      <g ${hotspot("sinner-ph-reiniger", 2, sel, "3. pH-Kompass und Materialschutz", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="510" y="88" width="50" height="44" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="535" y="108" text-anchor="middle" class="svg-tiny">Sauer</text>
+        <text x="535" y="124" text-anchor="middle" class="svg-sub-tiny">Kalk</text>
+        <rect x="566" y="88" width="50" height="44" rx="7" class="svg-ok-fill" opacity="0.24"/>
+        <text x="591" y="108" text-anchor="middle" class="svg-tiny">Neutral</text>
+        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">Marmor</text>
+        <rect x="622" y="88" width="50" height="44" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="647" y="108" text-anchor="middle" class="svg-tiny">Alkal.</text>
+        <text x="647" y="124" text-anchor="middle" class="svg-sub-tiny">Fett</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">pH-Kompass</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Materialgrenzen achten</text>
+      </g>
+    </svg>`,
+  },
+
+  "chemie-sicherheit": {
+    id: "chemie-sicherheit",
+    title: "Mischverbot, Rückstands-Stopp & Notfallkette",
+    caption: "Wähle eine Station, um Gasgefahr, Schwamm-Verschleppung und Notfallreaktion zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur chemischen Gefahrensicherheit: Chlorgas-Mischverbot, Rückstands-Stopp im Schwamm und Notfallkette 112.",
+    parts: [
+      {
+        id: "mischverbot",
+        label: "1 · Giftgas-Mischverbot",
+        subtitle: "Chlor + Säure → Cl₂ (UBA)",
+        detail:
+          "Natriumhypochlorit (Chlorreiniger) bildet mit Säuren (WC-Entkalker, Zitronen-/Essigsäure) giftiges Chlorgas (Cl₂) und mit Ammoniak Chloramine. Am sichersten: ganz auf Chlor verzichten.",
+      },
+      {
+        id: "rueckstand",
+        label: "2 · Rückstands-Stopp",
+        subtitle: "Schwamm & Becken prüfen",
+        detail:
+          "Gefahr entsteht auch ohne direktes Mischen über Reste im WC-Becken oder Putzschwamm. Bei Vor- oder unbekanntem Rückstand immer: Stopp, klar spülen und Tuch wechseln!",
+      },
+      {
+        id: "notfall",
+        label: "3 · Notfall & Schutz",
+        subtitle: "Raus · Lüften · 112 / GIZ",
+        detail:
+          "Reiniger niemals umfüllen und kindersicher lagern (BfR, 2023). Bei stechendem Gas sofort Raum verlassen, lüften und bei Beschwerden 112 oder Giftinformationszentrum anrufen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["chemie-sicherheit"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("chemie-sicherheit", 0, sel, "1. Giftgas-Mischverbot Chlor plus Säure", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="44" y="84" width="68" height="32" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="78" y="104" text-anchor="middle" class="svg-tiny">Chlor</text>
+        <text x="129" y="105" text-anchor="middle" class="svg-label">+</text>
+        <rect x="146" y="84" width="68" height="32" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="180" y="104" text-anchor="middle" class="svg-tiny">Säure</text>
+        <text x="129" y="142" text-anchor="middle" class="svg-small-strong">→ Giftgas Cl₂!</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Mischverbot</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Nie mit Säure/Ammoniak</text>
+      </g>
+      <g ${hotspot("chemie-sicherheit", 1, sel, "2. Rückstands-Stopp im Schwamm und Becken", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <polygon points="342,74 378,74 400,96 400,126 378,148 342,148 320,126 320,96" class="svg-warn-fill" opacity="0.22" stroke="var(--warn)" stroke-width="2.2"/>
+        <text x="360" y="115" text-anchor="middle" class="svg-small-strong">STOPP</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Rückstands-Stopp</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Erst spülen &amp; Tuch wechseln</text>
+      </g>
+      <g ${hotspot("chemie-sicherheit", 2, sel, "3. Notfallkette Raum verlassen und 112", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="520" y="76" width="142" height="24" rx="6" class="svg-row-soft"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-tiny">1. Raus &amp; Lüften</text>
+        <rect x="520" y="106" width="142" height="24" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-small-strong">2. Notruf 112 / GIZ</text>
+        <rect x="520" y="136" width="142" height="22" rx="6" class="svg-row-soft"/>
+        <text x="591" y="151" text-anchor="middle" class="svg-sub-tiny">Originalflasche bereithalten</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Notfallkette</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Originalgebinde · kindersicher</text>
+      </g>
+    </svg>`,
+  },
+
+  "gezielte-hygiene": {
+    id: "gezielte-hygiene",
+    title: "Gezielte Hygiene (Targeted Hygiene) statt Dauer-Desinfektion",
+    caption: "Wähle eine Station, um Übertragungsknoten, Spüllappen-Regel und Küchen-Trennung zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur gezielten Hygiene: kritische Übertragungsknoten, 60-Grad-Spüllappen statt altem Schwamm und Schneidbrett-Trennung.",
+    parts: [
+      {
+        id: "knoten",
+        label: "1 · Übertragungsknoten",
+        subtitle: "Hände, Rohkost, Sanitär",
+        detail:
+          "Statt trockene Böden zu desinfizieren, schützt gezielte Hygiene genau die echten Knoten: Hände waschen (20–30 s mit Seife), rohe Lebensmittel, Spüllappen und Sanitär bei Infekt (BZgA/BIÖG; BfR).",
+      },
+      {
+        id: "lappen",
+        label: "2 · Lappen statt Schwamm",
+        subtitle: "Trocknen & 60 °C waschen",
+        detail:
+          "Gebrauchte Küchenschwämme tragen extreme Bakteriendichten, die Mikrowelle/Auskochen nicht dauerhaft sanieren (Cardinale et al., 2017). Besser: waschbare Lappen auswringen, luftig trocknen und bei 60 °C mit Vollwaschpulver waschen.",
+      },
+      {
+        id: "bretter",
+        label: "3 · Strikte Trennung",
+        subtitle: "Keine Kreuzkontamination",
+        detail:
+          "Eigenes Brett und Messer für rohes Fleisch/Geflügel — streng getrennt von Salat und Brot (BfR, 2020) — sowie farblich getrennte Tücher für Küche, Bad und WC.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["gezielte-hygiene"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("gezielte-hygiene", 0, sel, "1. Kritische Übertragungsknoten", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <circle cx="129" cy="108" r="36" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <circle cx="129" cy="108" r="14" fill="var(--viz-a)"/>
+        <text x="129" y="156" text-anchor="middle" class="svg-tiny">Hände · Roh · Sanitär</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Echte Knoten</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Gezielt statt pauschal</text>
+      </g>
+      <g ${hotspot("gezielte-hygiene", 1, sel, "2. Spüllappen trocknen und bei 60 Grad waschen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="292" y="80" width="136" height="58" rx="10" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="360" y="106" text-anchor="middle" class="svg-small-strong">60 °C Pulver</text>
+        <text x="360" y="126" text-anchor="middle" class="svg-tiny">+ luftig trocknen</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Spüllappen-Regel</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Keimherd Schwamm ersetzen</text>
+      </g>
+      <g ${hotspot("gezielte-hygiene", 2, sel, "3. Strikte Trennung gegen Kreuzkontamination", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="512" y="84" width="72" height="48" rx="7" class="svg-warn-fill" opacity="0.22" stroke="var(--warn)" stroke-width="1.6"/>
+        <text x="548" y="112" text-anchor="middle" class="svg-tiny">Rohfleisch</text>
+        <rect x="598" y="84" width="72" height="48" rx="7" class="svg-ok-fill" opacity="0.22" stroke="var(--success)" stroke-width="1.6"/>
+        <text x="634" y="112" text-anchor="middle" class="svg-tiny">Salat/Obst</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Brett-Trennung</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Farbcodes für Küche &amp; Bad</text>
+      </g>
+    </svg>`,
+  },
+
+  "flecken-triage": {
+    id: "flecken-triage",
+    title: "3-Schritte-Flecken-Triage: Etikett → Chemie → Hitzekontrolle",
+    caption: "Wähle eine Stufe, um die sichere Entscheidungsfolge bei jedem Alltagsfleck zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Flecken-Triage: zuerst Pflegeetikett prüfen, dann nach Eiweiß, Fett oder Tannin behandeln, vor Hitze kontrollieren.",
+    parts: [
+      {
+        id: "etikett",
+        label: "1 · Etikett-Check zuerst",
+        subtitle: "Waschbar? Bleichbar? Wolle?",
+        detail:
+          "Zeigt das Etikett einen durchgestrichenen Waschbottich (Kreis P): niemals nass behandeln, nur trocken abtupfen und zur Textilreinigung geben. Immer tupfen statt reiben!",
+      },
+      {
+        id: "chemie",
+        label: "2 · Fleckklasse beachten",
+        subtitle: "Eiweiß kalt · Fett Tensid",
+        detail:
+          "Eiweiß (Blut, Ei) sofort kalt spülen (Hitze gerinnt!). Fett (Öl, Butter) mit Tensid (Spülmittel/Gallseife) vorbehandeln. Tannin (Kaffee, Beeren) nur bei erlaubtem Dreieck mit O₂-Bleiche.",
+      },
+      {
+        id: "hitze",
+        label: "3 · Vor Hitze prüfen",
+        subtitle: "Kein Trockner bei Restfleck",
+        detail:
+          "Nach dem Waschen im nassen Zustand prüfen: Hohe Trockner- oder Bügelhitze brennt Fleckenreste dauerhaft in die Faser ein. Erst bei sauberem Ergebnis trocknen!",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["flecken-triage"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("flecken-triage", 0, sel, "1. Pflegeetikett zuerst prüfen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="64" y="76" width="130" height="66" rx="8" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="129" y="103" text-anchor="middle" class="svg-small-strong">Waschbar?</text>
+        <text x="129" y="124" text-anchor="middle" class="svg-tiny">Bleichen? Wolle?</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">1. Etikett prüfen</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Tupfen statt reiben</text>
+      </g>
+      <g ${hotspot("flecken-triage", 1, sel, "2. Nach Fleckklasse behandeln", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="280" y="74" width="160" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="89" text-anchor="middle" class="svg-sub-tiny">Eiweiß → KALT spülen</text>
+        <rect x="280" y="102" width="160" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="117" text-anchor="middle" class="svg-sub-tiny">Fett → Tensid-Vorbeh.</text>
+        <rect x="280" y="130" width="160" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="145" text-anchor="middle" class="svg-sub-tiny">Tannin → O₂ nur wenn erl.</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">2. Fleckchemie</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Passender Erstschritt</text>
+      </g>
+      <g ${hotspot("flecken-triage", 2, sel, "3. Vor Trockner und Bügeln Sichtkontrolle", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <circle cx="591" cy="108" r="34" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
+        <text x="591" y="104" text-anchor="middle" class="svg-small-strong">Erst prüfen</text>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny">dann trocknen</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">3. Hitzekontrolle</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Einbrennen verhindern</text>
+      </g>
+    </svg>`,
+  },
+
+  "mechanik-trocknen-lagern": {
+    id: "mechanik-trocknen-lagern",
+    title: "Formstabilität: Waschschutz, Trocknen & Mottenschutz (UBA)",
+    caption: "Wähle eine Säule, um mechanischen Schutz, Form-Trocknen und saubere Lagerung zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Formstabilität: mechanischer Waschschutz, Lüften und Trocknen nach Form sowie mottensichere Lagerung sauberer Wolle.",
+    parts: [
+      {
+        id: "mechanik",
+        label: "1 · Mechanik zähmen",
+        subtitle: "Reißverschluss zu · auf links",
+        detail:
+          "Reißverschlüsse/Haken schließen, Jeans und Dunkles auf links drehen, Feines ins Wäschenetz und Schleuderdrehzahl mäßigen — verhindert Löcher, Fadenzieher und Pilling.",
+      },
+      {
+        id: "trocknen",
+        label: "2 · Lüften & Trocknen",
+        subtitle: "Strick liegend · 120/160/210 °C",
+        detail:
+          "Wolle lieber auslüften statt überwaschen (Laitala et al., 2018). Strick liegend trocknen, Hemden auf geformten Bügeln. Bügelgrenzen nach DIN EN ISO 3758:2024-04: 120 / 160 / 210 °C.",
+      },
+      {
+        id: "motten",
+        label: "3 · Motten-Schutz (UBA)",
+        subtitle: "Wolle sauber & dicht lagern",
+        detail:
+          "Nur die Larven der Kleidermotte fressen Keratin (Wolle/Haare/Federn, keine reine Baumwolle) und lieben Schweiß-/Hautschuppen-Reste (UBA). Saison-Wolle immer sauber gewaschen und geschützt lagern.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["mechanik-trocknen-lagern"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("mechanik-trocknen-lagern", 0, sel, "1. Mechanischer Waschschutz", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="74" y="76" width="110" height="66" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="129" y="106" text-anchor="middle" class="svg-small-strong">Wäschenetz</text>
+        <text x="129" y="126" text-anchor="middle" class="svg-sub-tiny">Zipper zu · links</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Waschschutz</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Keine Löcher &amp; Abrieb</text>
+      </g>
+      <g ${hotspot("mechanik-trocknen-lagern", 1, sel, "2. Lüften, Form-Trocknen und Bügelstufen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="284" y="80" width="152" height="26" rx="6" class="svg-row-soft"/>
+        <text x="360" y="97" text-anchor="middle" class="svg-tiny">Strick: flach liegend</text>
+        <rect x="284" y="114" width="152" height="26" rx="6" class="svg-row-soft"/>
+        <text x="360" y="131" text-anchor="middle" class="svg-tiny">Bügeln: 120 / 160 / 210 °C</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Trocknen &amp; Form</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Lüften statt Überwaschen</text>
+      </g>
+      <g ${hotspot("mechanik-trocknen-lagern", 2, sel, "3. Mottensichere Lagerung nach UBA", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="526" y="80" width="130" height="58" rx="9" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2"/>
+        <text x="591" y="106" text-anchor="middle" class="svg-small-strong">Sauber &amp; dicht</text>
+        <text x="591" y="126" text-anchor="middle" class="svg-sub-tiny">Keratin schützen</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Mottenschutz</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Gewaschene Saison-Wolle</text>
+      </g>
+    </svg>`,
+  },
+
+  "garderoben-workflow": {
+    id: "garderoben-workflow",
+    title: "Modulare Garderobe: Luft im Schrank schließt den Kreislauf",
+    caption: "Wähle eine Station, um Saison-Kern, Einräum-Reibung und Wäsche-Rücklauf zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur modularen Garderobe: 20 bis 30 Prozent Luft im Saison-Schrank, fester Lüfthaken statt Stuhl und direkter Rücklauf vom Ständer.",
+    parts: [
+      {
+        id: "kern",
+        label: "1 · Saison-Kern + Luft",
+        subtitle: "20–30 % freier Platz im Schrank",
+        detail:
+          "Keine starre 15-Teile-Ideologie, sondern Funktion: Nur Passendes der aktuellen Saison hängt im Schrank, Außer-Saison-Stücke ruhen sauber in der Saisonbox — so klemmen keine Bügel.",
+      },
+      {
+        id: "haken",
+        label: "2 · Haken statt Stuhl",
+        subtitle: "WIP-Limit für Getragenes",
+        detail:
+          "Einmal getragene, noch frische Kleidung wandert auf eine schmale Hakenleiste (WIP-Limit: z. B. 3 Haken) zum Auslüften statt auf einen wachsenden Kleiderstuhl.",
+      },
+      {
+        id: "ruecklauf",
+        label: "3 · 5-Minuten-Rücklauf",
+        subtitle: "Direkt vom Ständer in den Schrank",
+        detail:
+          "Weil im luftigen Schrank jedes Teil ohne Quetschen Platz findet, sinkt die Einräum-Reibung drastisch — der dauerhafte Wäscheständer verschwindet aus dem Wohnraum.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["garderoben-workflow"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("garderoben-workflow", 0, sel, "1. Saison-Kern mit 20 bis 30 Prozent Luft", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="54" y="88" width="150" height="28" rx="6" class="svg-track"/>
+        <rect x="54" y="88" width="110" height="28" rx="6" fill="var(--viz-a)" opacity="0.5"/>
+        <text x="109" y="106" text-anchor="middle" class="svg-tiny">70–80 % aktiv</text>
+        <text x="184" y="106" text-anchor="middle" class="svg-sub-tiny">Luft</text>
+        <text x="129" y="142" text-anchor="middle" class="svg-sub-tiny">+ beschriftete Saisonbox</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Saison-Kern</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Bügel gleiten frei</text>
+      </g>
+      <g ${hotspot("garderoben-workflow", 1, sel, "2. Fester Lüfthaken mit WIP-Limit statt Kleiderstuhl", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <line x1="296" y1="88" x2="424" y2="88" stroke="var(--viz-b)" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="320" cy="112" r="14" fill="var(--viz-b)" opacity="0.22" stroke="var(--viz-b)" stroke-width="2"/>
+        <circle cx="360" cy="112" r="14" fill="var(--viz-b)" opacity="0.22" stroke="var(--viz-b)" stroke-width="2"/>
+        <circle cx="400" cy="112" r="14" fill="var(--viz-b)" opacity="0.22" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="360" y="146" text-anchor="middle" class="svg-tiny">Max. 3 Lüfthaken</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Haken statt Stuhl</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Klares WIP-Limit</text>
+      </g>
+      <g ${hotspot("garderoben-workflow", 2, sel, "3. Schneller Rücklauf vom Ständer in den Schrank", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="514" y="86" width="60" height="44" rx="7" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <text x="544" y="112" text-anchor="middle" class="svg-sub-tiny">Ständer</text>
+        <path d="M580 108 H602 M595 101 L603 108 L595 115" fill="none" stroke="var(--viz-c)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="608" y="86" width="60" height="44" rx="7" class="svg-ok-fill" opacity="0.22" stroke="var(--success)" stroke-width="1.8"/>
+        <text x="638" y="112" text-anchor="middle" class="svg-sub-tiny">Schrank</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">5-Min-Rücklauf</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Geringe Einräum-Reibung</text>
+      </g>
+    </svg>`,
+  },
 };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {

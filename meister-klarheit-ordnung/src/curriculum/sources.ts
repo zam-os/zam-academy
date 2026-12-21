@@ -1,6 +1,6 @@
 import type { SourceRef, Stage } from "../model/types";
 
-export const EDITORIAL_DATE = "2026-12-20";
+export const EDITORIAL_DATE = "2026-12-21";
 
 export const STAGES: readonly Stage[] = [
   {
@@ -8,16 +8,32 @@ export const STAGES: readonly Stage[] = [
     topicCode: "etappe-1",
     title: "Klarheit als System: Visuelle Ruhe, Fluss und Reibung",
     shortTitle: "Klarheit als System",
-    subtitle: "Stufe 1 · 4 Lektionen · Fluss- & Ausfalltag-Labor",
+    subtitle: "4 Lektionen · Fluss- & Ausfalltag-Labor",
     icon: "compass",
+  },
+  {
+    lb: 2,
+    topicCode: "etappe-2",
+    title: "Gesunder Lebensraum: Raumklima, Hygiene und sichere Reinigungschemie",
+    shortTitle: "Raumklima & Hygiene",
+    subtitle: "4 Lektionen · Klima- & Chemie-Prüfstände",
+    icon: "leaf",
   },
   {
     lb: 3,
     topicCode: "etappe-3",
     title: "Textil- & Waschmeisterschaft: Fasern, ISO 3758, Waschchemie und Trocknen",
     shortTitle: "Textil- & Waschmeisterschaft",
-    subtitle: "Stufe 1 · 4 Lektionen · Etikett- & Dosier-Prüfstand",
+    subtitle: "4 Lektionen · Etikett- & Dosier-Prüfstand",
     icon: "shirt",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Kleidung dauerhaft in Form halten: Flecken, Pflege und Garderobe",
+    shortTitle: "Flecken, Form & Garderobe",
+    subtitle: "3 Lektionen · 12-Fälle-Flecken-Triage",
+    icon: "hanger",
   },
 ];
 
@@ -55,8 +71,56 @@ export const SOURCES: readonly SourceRef[] = [
   {
     id: "uba-reinigung",
     label:
-      "Umweltbundesamt (UBA): Weniger ist mehr – umweltfreundlich reinigen (inkl. kindersicherer Aufbewahrung)",
+      "Umweltbundesamt (UBA): Weniger ist mehr – umweltfreundlich reinigen (4 Grundmittel, Mechanik, Kindersicherheit)",
     url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt",
+  },
+  {
+    id: "uba-lueften",
+    label:
+      "Umweltbundesamt (UBA): Wie lüfte ich richtig? – Tipps und Tricks zur Schimmelvermeidung",
+    url: "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur",
+  },
+  {
+    id: "uba-schimmel-pdf",
+    label:
+      "Umweltbundesamt (UBA, 2024): Leitfaden zur Vorbeugung, Erfassung und Sanierung von Schimmelbefall in Gebäuden (PDF)",
+    url: "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf",
+  },
+  {
+    id: "who-dampness",
+    label:
+      "World Health Organization (WHO, 2009): WHO guidelines for indoor air quality: dampness and mould",
+    url: "https://www.who.int/publications/i/item/9789289041683",
+  },
+  {
+    id: "allen-2016",
+    label:
+      "Allen et al. (2016): Associations of Cognitive Function Scores with Carbon Dioxide, Ventilation, and VOC Exposures (EHP, PMC)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892924/",
+  },
+  {
+    id: "uba-inhaltsstoffe",
+    label:
+      "Umweltbundesamt (UBA): Inhaltsstoffe in Wasch- und Reinigungsmitteln (Alkalien, Säuren, Natriumhypochlorit / Chlorgas)",
+    url: "https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel/inhaltsstoffe",
+  },
+  {
+    id: "bfr-vergiftung",
+    label:
+      "Bundesinstitut für Risikobewertung (BfR, 2023): Risiko Vergiftungsunfälle bei Kindern (PDF)",
+    url: "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
+  },
+  {
+    id: "bfr-lebensmittel",
+    label:
+      "Bundesinstitut für Risikobewertung (BfR, 2020): Verbrauchertipps – Schutz vor Lebensmittelinfektionen im Privathaushalt (PDF)",
+    url: "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
+  },
+  {
+    id: "cardinale-2017",
+    label:
+      "Cardinale et al. (2017): Microbiome analysis and confocal microscopy of used kitchen sponges (Scientific Reports, PMC)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517580/",
   },
   {
     id: "apa-hoarding",
@@ -96,7 +160,7 @@ export const SOURCES: readonly SourceRef[] = [
   {
     id: "warentest-fein",
     label:
-      "Stiftung Warentest (26.06.2024): Wäsche waschen – Was, wie, womit (Feinwaschmittel-Test)",
+      "Stiftung Warentest (26. Juni 2024): Wäsche waschen – Was, wie, womit (Feinwaschmittel-Test)",
     url: "https://www.test.de/Feinwaschmittel-im-Test-4494903-4494880/",
   },
   {
@@ -114,6 +178,12 @@ export const SOURCES: readonly SourceRef[] = [
     label:
       "Napper & Thompson (2016): Release of synthetic microplastic plastic fibres from domestic washing machines (PEARL, University of Plymouth)",
     url: "https://pearl.plymouth.ac.uk/bms-research/1144",
+  },
+  {
+    id: "uba-motten",
+    label:
+      "Umweltbundesamt (UBA): Kleidermotten (Biologie, Schadpotential und Vorbeugung)",
+    url: "https://www.umweltbundesamt.de/kleidermotte",
   },
 ];
 
@@ -147,15 +217,35 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Fehlschluss, ungenutzte Gegenstände nur deshalb zu behalten, weil sie früher Geld gekostet haben — obwohl das Geld bereits ausgegeben ist.",
   ],
   [
+    "Taupunkt & 80-%-Wandgrenze",
+    "Temperatur, bei der Luft wassergesättigt ist und Kondenswasser ausfällt. Schimmel wächst an kalten Außenwänden bereits ab rund 80 % relativer Luftfeuchte direkt an der Wandoberfläche.",
+  ],
+  [
+    "Sinnerscher Kreis (1960)",
+    "Zusammenspiel von Chemie, Mechanik, Temperatur und Zeit bei der Reinigung: Einweichzeit und gute Werkzeuge (Mikrofaser, Bürste, Abzieher) sparen scharfe Chemie.",
+  ],
+  [
+    "Chlorgas- & Rückstands-Stopp",
+    "Natriumhypochlorit (Chlorreiniger) bildet mit Säuren giftiges Chlorgas (Cl₂) und mit Ammoniak Chloramine — auch über Rückstände im Schwamm oder Becken. Bei unklarem Rückstand: Stopp und spülen!",
+  ],
+  [
+    "Gezielte Hygiene (Targeted Hygiene)",
+    "Risikobasierte Hygiene an realen Übertragungsknoten (Hände, rohes Fleisch, feuchte Spüllappen, Sanitär) statt pauschaler Desinfektionsmittel auf trockenen Wohnflächen.",
+  ],
+  [
     "Proteinfaser (Wolle & Seide)",
-    "Tierische Faser aus Keratin bzw. Fibroin; reagiert empfindlich auf Wärme, Alkali, starke Trommelmechanik und eiweißspaltende Proteasen.",
+    "Tierische Faser aus Keratin bzw. Fibroin; reagiert empfindlich auf Wärme, Alkali, starke Trommelmechanik und eiweißspaltende Proteasen — und ist Hauptnahrung von Kleidermottenlarven.",
   ],
   [
     "Obergrenzen-Prinzip (DIN EN ISO 3758:2024-04)",
-    "Pflegeangaben nennen immer die schärfste schadlos zulässige Behandlung; eine mildere Pflege (z. B. 30 °C statt 40 °C) ist stets sicher. Aktuelle Bügelgrenzen: 120 / 160 / 210 °C.",
+    "Pflegeangaben nennen immer die schärfste schadlos zulässige Behandlung; eine mildere Pflege ist stets sicher. Aktuelle Bügelgrenzen: 120 / 160 / 210 °C.",
   ],
   [
     "Vollwaschpulver vs. Colorwaschmittel",
     "Vollwaschpulver enthält Sauerstoffbleiche und optische Aufheller (für Weißes & 60-°C-Hygienewäsche); Colorwaschmittel verzichtet darauf zum Farbschutz.",
+  ],
+  [
+    "Eiweiß- vs. Fett- vs. Tanninfleck",
+    "Eiweiß (Blut, Ei) immer zuerst kalt spülen (Wärme fixiert!); Fett mit Tensiden vorbehandeln; Tannin (Kaffee, Beeren) nur bei erlaubtem Bleichdreieck mit Sauerstoffbleiche behandeln.",
   ],
 ];

@@ -354,8 +354,16 @@ main {
   --stage-hue: 184;
 }
 
+[data-lb="2"] {
+  --stage-hue: 146;
+}
+
 [data-lb="3"] {
   --stage-hue: 230;
+}
+
+[data-lb="4"] {
+  --stage-hue: 34;
 }
 
 [data-lb] {
@@ -866,6 +874,10 @@ main {
   background: var(--soft);
   border: 1px solid var(--line);
   cursor: pointer;
+}
+
+.lab-span-full {
+  grid-column: 1 / -1;
 }
 
 input[type="checkbox"],
