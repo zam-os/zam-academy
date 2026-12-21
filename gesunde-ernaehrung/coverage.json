@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "checked": "2026-12-21",
+  "curriculum": "docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md",
+  "source_audit": "docs/gesunde-ernaehrung-quellen.md",
+  "audience": "Erwachsene & Familien",
+  "subject": "ernaehrung",
+  "stage": "Stufe 1 (LB 1 & LB 3)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 und LB 3 mit 4 interaktiven Hauptlaboren, 32 ZAM-Karten und verbindlichen Sicherheits-Leitplanken für Kinderwunsch/Schwangerschaft, Kleinkinder, Vitamin B12 und klinische Grenzen). Stufe 2 (LB 2 & LB 4) und Stufe 3 (LB 5 & LB 6) folgen in weiteren PRs.",
+  "sources": [
+    {
+      "id": "dge-empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-kreis",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-ernaehrungskreis/",
+      "title": "DGE-Ernährungskreis | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-ballaststoffe",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/",
+      "title": "FAQ Ballaststoffe | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-wasser",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/wasser/",
+      "title": "Wasser | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-alkohol",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/alkohol/",
+      "title": "FAQ Alkohol | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-speisesalz",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/",
+      "title": "FAQ Speisesalz | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-natrium",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/natrium/",
+      "title": "Natrium | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-vegan",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/faqs-vegane-ernaehrung/",
+      "title": "FAQ zur veganen Ernährung | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-beratung",
+      "url": "https://www.dge.de/ernaehrungsberatung/",
+      "title": "Suche Ernährungsberater*in | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bzfe-pyramide",
+      "url": "https://www.bzfe.de/essen-und-gesundheit/ernaehrungspyramide",
+      "title": "Die Ernährungspyramide | Bundeszentrum für Ernährung (BZfE)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bzfe-nutriscore",
+      "url": "https://www.bzfe.de/kueche-und-alltag/einkaufen/nutri-score",
+      "title": "Nutri-Score | Bundeszentrum für Ernährung (BZfE)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-healthy-diet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "title": "Healthy diet",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-sugars",
+      "url": "https://www.who.int/publications/i/item/9789241549028",
+      "title": "Guideline: sugars intake for adults and children",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-nss",
+      "url": "https://www.who.int/publications/i/item/9789240073616",
+      "title": "Use of non-sugar sweeteners: WHO guideline",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-sodium",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+      "title": "Sodium reduction",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-koffein",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/weitere-gesundheitsaspekte/koffein-in-der-schwangerschaft/",
+      "title": "Koffein in der Schwangerschaft- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-alkohol",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/weitere-gesundheitsaspekte/alkohol-vor-und-in-der-schwangerschaft/",
+      "title": "Alkohol vor und in der Schwangerschaft- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-kleinkind",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/ernaehrungsweise/",
+      "title": "Ernährungsweise- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-nuesse",
+      "url": "https://www.bfr.bund.de/presseinformation/erstickungsgefahr-von-kleinkindern-durch-nuesse/",
+      "title": "Erstickungsgefahr von Kleinkindern durch Nüsse - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-kraeutertee",
+      "url": "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/",
+      "title": "Kräutertees unbedingt mit kochendem Wasser aufgießen - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bioeg-essstoerungen",
+      "url": "https://essstoerungen.bioeg.de/",
+      "title": "Essstörungen Startseite: BIÖG Essstörungen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "sgb5-43",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__43.html",
+      "title": "§ 43 SGB 5 - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bmleh-health-claims",
+      "url": "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/naehrwertinformationen-health-claims.html",
+      "title": "BMLEH - Pflichtangaben - Nährwert- und gesundheitsbezogene Angaben bei Lebensmitteln – die Health Claims-Verordnung",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bmleh-allergene",
+      "url": "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/allergenkennzeichnung.html",
+      "title": "BMLEH - Pflichtangaben - Allergenkennzeichnung ist Pflicht",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bmleh-leitsaetze",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/_Ernaehrung/Lebensmittel-Kennzeichnung/leitsatze-gesamt.pdf?__blob=publicationFile&v=2",
+      "title": "BMLEH / DLMBK: Leitsätze des Deutschen Lebensmittelbuchs gesamt (PDF)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "frsaftv-3",
+      "url": "https://www.gesetze-im-internet.de/frsaftv_2004/__3.html",
+      "title": "§ 3 FrSaftErfrischGetrV - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "lebensmittelklarheit-zucker",
+      "url": "https://www.lebensmittelklarheit.de/fragen-antworten/ananas-im-eigenen-saft-ohne-zuckerzusatz",
+      "title": "Ananas im eigenen Saft ohne Zuckerzusatz | Lebensmittelklarheit",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "vz-kinderlebensmittel",
+      "url": "https://www.verbraucherzentrale.de/sites/default/files/2025-03/marktcheck-kinderlebensmittel-2025.pdf",
+      "title": "Verbraucherzentrale Baden-Württemberg e. V. (März 2025): Marktcheck Kinderlebensmittel 2025 (PDF, 2418 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "lmidv-4a",
+      "url": "https://www.gesetze-im-internet.de/lmidv/__4a.html",
+      "title": "§ 4a LMIDV - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "pangv-4",
+      "url": "https://www.gesetze-im-internet.de/pangv_2022/__4.html",
+      "title": "§ 4 PAngV - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "pangv-5",
+      "url": "https://www.gesetze-im-internet.de/pangv_2022/__5.html",
+      "title": "§ 5 PAngV - Einzelnorm",
+      "checked": "2026-12-21"
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du erklärst die Wirkung von Energiedichte, Volumen, Protein und Ballaststoffen (Reynolds 2019; Rolls 2009) auf Sättigung und wählst kombinierte Mahlzeiten statt Kalorienzählen oder CGM-Hype — inkl. Abgrenzung zur klinischen Grenze.",
+      "lessons": ["energie-saettigung-alltag"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. BIÖG-Leitplanke und Literaturverweis (Rolls 2009; Reynolds 2019), interaktives 3-teiliges SVG-Schaubild, Schnellcheck, Sättigungs-Werkstatt mit Live-SVG, Begründung auf Level 1 & Transfer auf Level 2; die eigene Mahlzeitenumsetzung erfolgt im Alltag."
+    },
+    {
+      "lb": 1,
+      "competence": "Du wendest DGE-Trinkrichtwert (~1,5 l), WHO-Grenzen für freie Zucker (< 10 % / bedingt < 5 %) ohne Süßstoff-Ersatz (WHO 2023), dosis-/zeitabhängiges Koffein-Schlafmodell (Gardiner 2023/2025) sowie DGE-Alkohol- (0 g risikofrei) und Schwangerschaftsgrenzen (0 g Alkohol ab Kinderwunsch; in der Schwangerschaft ≤ 200 mg Koffein & keine Energy-Drinks) auf Alltagsszenarien an.",
+      "lessons": ["trinken-koffein-alkohol"],
+      "status": "implemented",
+      "evidence": "Erklärung mit Schwangerschafts-/Kinderwunsch-Leitplanke, SVG-Schaubild, Hauptlabor 1a (Getränke-, Zucker-, Koffein- & Schlaf-Simulator mit 3 erreichbaren Zielen, strikten WHO-Grenzen und Sicherheitsinvariante), Schnellcheck, Werkstatt, Level 1 & 2."
+    },
+    {
+      "lb": 1,
+      "competence": "Du erklärst die Mechanismen von UPF-Mehraufnahme (Hall 2019: +508 kcal/Tag; Essgeschwindigkeit/Textur nach Forde 2020; GRADE-Grenzen nach Lane 2024) und unterscheidest energiedichte Snacks sauber von sinnvollen verarbeiteten Alltags-Basics (TK-Gemüse, Hülsenfrüchte im Glas, Vollkornbrot).",
+      "lessons": ["upf-verarbeitungsgrad"],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Primärstudien-Nachweis, interaktives 3-teiliges UPF-Schaubild (gleiche kcal-Skala), Schnellcheck, 5-Fälle-Verarbeitungs-Kompass mit Live-SVG, Begründung auf Level 1 & Transfer auf Level 2."
+    },
+    {
+      "lb": 1,
+      "competence": "Du stellst alltagstaugliche Mahlzeiten nach DGE 2024 (≥ 5 Portionen Obst/Gemüse, ≥ 30 g Ballaststoffe, Hülsenfrüchte, pflanzliche Öle, ≤ 300 g Fleisch/Wurst pro Woche, Erwachsenen-Salz ≤ 6 g DGE / < 5 g WHO) zusammen — inkl. Stufe-1-Hinweis zu B12 bei veganer Kost, Kinderportion vor dem Salzen (~1 g Salz für 1–3 J.) und gemahlenen Nüssen für Kleinkinder.",
+      "lessons": ["alltagsteller-makros"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Kleinkind-Nuss-, Kleinkind-Salz- & B12-Leitplanken, SVG-Schaubild, Hauptlabor 1b (Alltagsteller-Baukasten mit 3 erreichbaren Zielen, Kostform-Konsistenzprüfung und Kleinkind-Sicherheitsinvarianten), Schnellcheck, Werkstatt, Level 1 & 2; das reale Kochen findet zu Hause statt."
+    },
+    {
+      "lb": 3,
+      "competence": "Du wertest LMIV-Pflichtangaben (absteigende Gewichtsreihenfolge, Zucker-Aufsplitten, Verkehrsbezeichnung „Vollkornbrot“ ≥ 90 %, QUID, 14 hervorgehobene Allergene mit namentlicher Getreideart) sowie die Health-Claims-Regel „ohne Zuckerzusatz“ (VO (EG) Nr. 1924/2006 & § 3 Abs. 6/7 FrSaftErfrischGetrV) und „Kinderlebensmittel“-Marketing (Marktcheck Verbraucherzentrale Baden-Württemberg 2025) kritisch aus.",
+      "lessons": ["zutatenliste-lmiv"],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Allergie-/Zöliakie-/112-Leitplanke, 3-teiliges Kennzeichnungs-Schaubild, Schnellcheck, Etiketten-Scanner-Werkstatt mit Live-SVG, Level 1 & 2."
+    },
+    {
+      "lb": 3,
+      "competence": "Du entlarvst geschönte Portionsgrößen über den 100-g/ml-Vergleich („Big 7“ + freiwillige Ballaststoffe) und wendest den freiwilligen Nutri-Score (§ 4a LMIDV; ab 2024 geschärfter Algorithmus; Julia et al., 2025) nach BZfE-Regel auf Produkte derselben Kategorie oder desselben Verzehrsanlasses an.",
+      "lessons": ["naehrwerttabelle-nutriscore"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 3a (Supermarkt-Etiketten- & Nutri-Score-Detektiv mit 8 alltagsnahen Produktpaaren, exakter 2024-Nutri-Score-Nachrechnung, gemischten A/B-Siegern und 3 erreichbaren Zielen), Schnellcheck, Vergleichs-Werkstatt, Level 1 & 2."
+    },
+    {
+      "lb": 3,
+      "competence": "Du nutzt die Grundpreisangabe (€/kg bzw. €/l, Abtropfgewicht nach §§ 4, 5 PAngV) und realistische Preis-Nährstoff-Champions (Hafer, Hülsenfrüchte, TK-/Saisongemüse, Naturjoghurt; Einordnung nach Rao 2013: +1,48 USD/Tag gesamt), um mit normalem Budget nährstoffdicht einzukaufen.",
+      "lessons": ["budget-naehrstoffdichte"],
+      "status": "supported",
+      "evidence": "Erklärung, 3-teiliges Grundpreis-Schaubild, Hauptlabor 3b (fiktiver 60,00-€-Beispielkorb mit §§ 4, 5 PAngV Grundpreis-Brille, illustrativem 6-Posten-Lernscore und 3 erreichbaren Zielen), Schnellcheck, Preis-Werkstatt, Level 1 & 2; der reale Wocheneinkauf erfolgt im Supermarkt."
+    },
+    {
+      "lb": 3,
+      "competence": "Du überträgst den Portions- und Packungsgrößeneffekt (Hollands 2015) auf Einkaufsliste, Vorratssichtbarkeit und erreichbare Abend-Defaults gegen die 18:30-Uhr-Erschöpfungsfalle.",
+      "lessons": ["einkaufs-umgebungsdesign"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Primärstudien-Nachweis, 3-teiliges Umgebungsdesign-Schaubild, Schnellcheck, 4-Schritte-Reihenfolge-Werkstatt mit Live-SVG, Level 1 & 2; die reale Gestaltung der eigenen Küche erfolgt zu Hause."
+    }
+  ]
+}
