@@ -144,9 +144,11 @@ export function renderClimateSvg(input: ClimateLabInput): string {
     <rect x="0" y="0" width="360" height="220" rx="12" class="svg-card"/>
     <text x="24" y="30" class="svg-card-title">Wandfeuchte &amp; Taupunkt-Abstand</text>
 
-    <text x="24" y="58" class="svg-tiny">Wandfeuchte: ${fmt(res.wallRhPct)} % (Schimmelgrenze: 80 %)</text>
+    <text x="24" y="58" class="svg-tiny">Wandfeuchte: ${fmt(res.wallRhPct)} % (UBA: 70–80 %)</text>
     <rect x="${barX}" y="68" width="${barW}" height="15" rx="7" class="svg-track"/>
     <rect x="${barX}" y="68" width="${Math.round((barW * res.wallRhPct) / 100)}" height="15" rx="7" class="${wallCol}"/>
+    <line x1="${rhX(70).toFixed(1)}" y1="64" x2="${rhX(70).toFixed(1)}" y2="87" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <text x="${rhX(70).toFixed(1)}" y="102" text-anchor="middle" class="svg-sub-tiny">70 %</text>
     <line x1="${rhX(80).toFixed(1)}" y1="62" x2="${rhX(80).toFixed(1)}" y2="89" stroke="currentColor" stroke-width="2"/>
     <text x="${rhX(80).toFixed(1)}" y="102" text-anchor="middle" class="svg-sub-tiny">80 %</text>
 
@@ -162,7 +164,7 @@ export function renderClimateSvg(input: ClimateLabInput): string {
     <text x="99" y="195" text-anchor="middle" class="svg-tiny">${res.condensation ? "✕ Kondenswasser!" : "✓ Kein Tauwasser"}</text>
 
     <rect x="186" y="176" width="150" height="30" rx="7" class="${wallCol}" opacity="0.22"/>
-    <text x="261" y="195" text-anchor="middle" class="svg-tiny">${res.moldRisk === "high" ? "✕ Risiko ≥ 80 %" : res.moldRisk === "medium" ? "● Grenzbereich" : "✓ Sicher < 65 %"}</text>
+    <text x="261" y="195" text-anchor="middle" class="svg-tiny">${res.moldRisk === "high" ? "✕ Risiko ≥ 80 %" : res.moldRisk === "medium" ? "● 70–79,9 % UBA" : "✓ Sicher < 70 %"}</text>
   </svg>`;
 }
 
@@ -176,8 +178,8 @@ export function renderChemSvg(input: ChemLabInput): string {
     <text x="24" y="32" class="svg-card-title">Live-Sicherheitsprüfung</text>
 
     <rect x="24" y="50" width="312" height="54" rx="10" class="${bannerFill}" opacity="0.18"/>
-    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.severity === "critical" ? "STOPP · GIFTGASGEFAHR" : ev.severity === "ok" ? "SICHER & PASSEND" : "PRÜFEN / ANPASSEN"}</text>
-    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.gasSafe ? "Keine gefährliche Misch- oder Rückstandsreaktion" : "Rückstands- oder Mischgefahr erkannt!"}</text>
+    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.severity === "critical" ? "STOPP · GIFTGASGEFAHR" : !ev.gasSafe ? "STOPP · RÜCKSTANDSVERBOT" : ev.severity === "ok" ? "SICHER & PASSEND" : "PRÜFEN / ANPASSEN"}</text>
+    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.severity === "critical" ? "Akute Giftgasgefahr (Cl₂ / Chloramine)!" : !ev.gasSafe ? "Vor Mittelwechsel erst gründlich klar spülen!" : "Keine gefährliche Misch- oder Rückstandsreaktion"}</text>
 
     <rect x="24" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.gasSafe)}" opacity="0.2"/>
     <text x="72" y="150" text-anchor="middle" class="svg-big-num">${ev.gasSafe ? "✓" : "✕"}</text>
@@ -304,7 +306,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
     return `<section class="panel lab" aria-labelledby="lab-heading">
       <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 2A · RAUMKLIMA &amp; TAUPUNKT</span></div>
       <h2 id="lab-heading">Feuchte-, Taupunkt- &amp; Lüftungs-Simulator (Alex &amp; Sam)</h2>
-      <p>Vergleiche <strong>Kippfenster</strong> und <strong>Stoß-/Querlüften</strong> bei Kälte und trocknender Wäsche. Beobachte, wann die relative Feuchte direkt an der kalten Außenwand die <strong>80-%-Schimmelgrenze</strong> oder den Taupunkt erreicht.</p>
+      <p>Vergleiche <strong>Gar nicht lüften</strong>, <strong>Kippfenster</strong> und <strong>Stoß-/Querlüften</strong> bei Kälte und trocknender Wäsche. Beobachte, wann die Wandfeuchte den <strong>UBA-Schimmelbereich (70–80 %)</strong> oder den Taupunkt (100 % = Tauwasser) erreicht. <em>Vereinfachtes didaktisches Bauphysik-Modell mit Beispiel-Faktor f<sub>Rsi</sub> = 0,76.</em></p>
       <div class="lab-controls">
         <label for="clim-room">Raumtemperatur: <strong id="clim-room-val">${c.roomTempC} °C</strong>
           <input id="clim-room" type="range" min="16" max="22" step="1" value="${c.roomTempC}" aria-valuetext="${c.roomTempC} Grad Celsius" />
@@ -322,7 +324,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="shock" ${c.ventMode === "shock" ? "selected" : ""}>Stoß- / Querlüften (5–10 min weit auf)</option>
           </select>
         </label>
-        <label class="lab-toggle"><input id="clim-laundry" type="checkbox" ${c.laundryIndoors ? "checked" : ""} /> <span>Nasser Wäscheständer steht im Zimmer (+1,5–2 L Feuchtelast)</span></label>
+        <label class="lab-toggle"><input id="clim-laundry" type="checkbox" ${c.laundryIndoors ? "checked" : ""} /> <span>Nasser Wäscheständer im Zimmer (UBA: 50–200 g/h · Faustwert ~1,5–2 L/Ladung)</span></label>
       </div>
       <div id="lab-output" aria-live="polite"></div>
     </section>`;
@@ -366,6 +368,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="neutral" ${ch.plannedAction === "neutral" ? "selected" : ""}>Milder Allzweck- / Neutralreiniger + Mikrofasertuch</option>
             <option value="citric-acid" ${ch.plannedAction === "citric-acid" ? "selected" : ""}>Saurer Sanitärreiniger (Zitronensäure)</option>
             <option value="alkaline-degreaser" ${ch.plannedAction === "alkaline-degreaser" ? "selected" : ""}>Handspülmittel / milder Fettlöser</option>
+            <option value="ammonia-glass" ${ch.plannedAction === "ammonia-glass" ? "selected" : ""}>Ammoniakhaltiger Glas-/Fettlöser (Salmiak)</option>
             <option value="chlorine" ${ch.plannedAction === "chlorine" ? "selected" : ""}>Chlorreiniger (Natriumhypochlorit)</option>
           </select>
         </label>
@@ -388,7 +391,7 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           <select id="stain-step">
             <option value="cold-rinse" ${st.firstStep === "cold-rinse" ? "selected" : ""}>Sofort KALT abtupfen / ausspülen</option>
             <option value="hot-rinse" ${st.firstStep === "hot-rinse" ? "selected" : ""}>Sofort HEISS (60 °C) ausspülen</option>
-            <option value="surfactant-pre" ${st.firstStep === "surfactant-pre" ? "selected" : ""}>Sanft mit Tensid (Spülmittel/Gallseife) eintupfen</option>
+            <option value="surfactant-pre" ${st.firstStep === "surfactant-pre" ? "selected" : ""}>Sanft mit geeignetem Tensid/Spezialmittel eintupfen</option>
             <option value="rub-hard" ${st.firstStep === "rub-hard" ? "selected" : ""}>Kräftig ausreiben / schrubben</option>
             <option value="dry-pro" ${st.firstStep === "dry-pro" ? "selected" : ""}>Nur TROCKEN abtupfen → Textilreinigung</option>
           </select>
@@ -401,9 +404,10 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
             <option value="none-pro" ${st.treatment === "none-pro" ? "selected" : ""}>Keine Haus-Nasswäsche (Profi-Pflege)</option>
           </select>
         </label>
-        <label for="stain-heat" class="lab-span-full">3. Trocknen &amp; Hitzekontrolle
+        <label for="stain-heat" class="lab-span-full">3. Trocknen / Übergabe &amp; Hitzekontrolle
           <select id="stain-heat">
-            <option value="check-before-dry" ${st.heatCheck === "check-before-dry" ? "selected" : ""}>Erst im nassen Zustand Fleck prüfen, dann passend trocknen</option>
+            <option value="check-before-dry" ${st.heatCheck === "check-before-dry" ? "selected" : ""}>Nach dem Waschen im nassen Zustand Fleck prüfen, dann passend trocknen</option>
+            <option value="pro-handoff" ${st.heatCheck === "pro-handoff" ? "selected" : ""}>Trocken &amp; ohne Hitze an die Textilreinigung übergeben (Fleckart nennen)</option>
             <option value="tumble-hot" ${st.heatCheck === "tumble-hot" ? "selected" : ""}>Direkt ungeprüft heiß in den Trockner / bügeln</option>
           </select>
         </label>
@@ -583,7 +587,7 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
           <div class="laundry-label-card">
             <div class="laundry-label-head">
               <strong>Raumklima-Diagnose (Alex &amp; Sam)</strong>
-              <small>Bauphysik nach Magnus-Formel &amp; DIN/UBA-80-%-Grenze</small>
+              <small>Vereinfachtes Modell · Magnus-Formel &amp; UBA-Zone 70–80 %</small>
             </div>
             <ul class="laundry-label-rows">
               <li><strong>Effektive Raumfeuchte:</strong> ${res.effectiveRhPct} % (Ziel: 40–55 %)</li>
@@ -630,10 +634,10 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
               <small>Sicherheitsregel: Ein Gefahrengemisch besteht das Ziel niemals.</small>
             </div>
             <ul class="laundry-label-rows">
-              <li class="${!ev.gasSafe ? "is-decisive" : ""}"><strong>Gas- &amp; Rückstandsschutz:</strong> ${ev.gasSafe ? "Sicher" : "STOPP — Reaktionsgefahr!"}</li>
+              <li class="${!ev.gasSafe ? "is-decisive" : ""}"><strong>Gas- &amp; Rückstandsschutz:</strong> ${ev.severity === "critical" ? "STOPP — Akute Giftgasgefahr!" : !ev.gasSafe ? "STOPP — Erst klar spülen!" : "Sicher"}</li>
               <li class="${!ev.materialSafe ? "is-decisive" : ""}"><strong>Materialschutz:</strong> ${ev.materialSafe ? "Verträglich" : "Oberflächenschaden!"}</li>
               <li><strong>Fachliche Passung:</strong> ${ev.actionAppropriate ? "Passend zum Fall" : "Noch nicht optimal"}</li>
-              <li><strong>Notfallkette:</strong> Raum verlassen · Lüften · 112 / GIZ</li>
+              <li><strong>Notfallkette:</strong> Sofort hinaus (nicht zurück!) · Tür zu · Auge sofort spülen · 112 / GIZ</li>
             </ul>
           </div>
           ${renderChemSvg(state)}

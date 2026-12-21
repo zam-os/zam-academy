@@ -160,41 +160,64 @@ describe("Hauptlabor 2a · Climate, Dew-Point & Ventilation Simulator", () => {
     expect(start.wallRhPct).toBeGreaterThanOrEqual(80);
   });
 
-  it("produces finite readouts and valid SVGs across sampled parameter grid", () => {
+  it("enforces physical condensation boundary and strict ventilation ordering across all 630 settings", () => {
     const vents: VentMode[] = ["none", "tilt", "shock"];
-    for (const roomTempC of [16, 19, 22]) {
-      for (const outdoorTempC of [-5, 0, 5, 15]) {
-        for (const indoorRhPct of [40, 60, 80]) {
+    for (let roomTempC = 16; roomTempC <= 22; roomTempC++) {
+      for (const outdoorTempC of [-5, 0, 5, 10, 15]) {
+        for (let indoorRhPct = 40; indoorRhPct <= 80; indoorRhPct += 5) {
           for (const laundryIndoors of [false, true]) {
+            const byVent = Object.fromEntries(
+              vents.map((ventMode) => [
+                ventMode,
+                evaluateClimate({ roomTempC, outdoorTempC, indoorRhPct, laundryIndoors, ventMode }),
+              ]),
+            ) as Record<VentMode, ReturnType<typeof evaluateClimate>>;
+
+            // Shock ventilation is never worse than tilt, and tilt is never worse than no ventilation
+            expect(byVent.shock.wallRhPct).toBeLessThanOrEqual(byVent.tilt.wallRhPct);
+            expect(byVent.tilt.wallRhPct).toBeLessThanOrEqual(byVent.none.wallRhPct);
+
             for (const ventMode of vents) {
-              const input = { roomTempC, outdoorTempC, indoorRhPct, laundryIndoors, ventMode };
-              const res = evaluateClimate(input);
+              const res = byVent[ventMode];
               expect(Number.isFinite(res.dewPointC)).toBe(true);
               expect(Number.isFinite(res.wallTempC)).toBe(true);
               expect(Number.isFinite(res.wallRhPct)).toBe(true);
-              const svg = renderClimateSvg(input);
-              expect(svg).toContain("<svg");
-              expect(svg).not.toContain("NaN");
+              if (res.wallTempC > res.dewPointC) {
+                expect(res.condensation).toBe(false);
+              }
+              if (res.condensation) {
+                expect(res.wallTempC).toBeLessThanOrEqual(res.dewPointC);
+              }
             }
           }
         }
       }
+    }
+
+    // SVG smoke check across representative settings
+    for (const ventMode of vents) {
+      const svg = renderClimateSvg({ ...INITIAL_CLIMATE_INPUT, ventMode });
+      expect(svg).toContain("<svg");
+      expect(svg).not.toContain("NaN");
     }
   });
 
   it("starts with zero goals reached and proves all 3 climate goals reachable via witnesses", () => {
     expect(evaluateClimateGoals(INITIAL_CLIMATE_INPUT).every((g) => !g.reached)).toBe(true);
 
-    // Witness Goal 1: stop-condensation
-    expect(
-      evaluateClimateGoals({
-        roomTempC: 20,
-        outdoorTempC: 0,
-        indoorRhPct: 65,
-        laundryIndoors: true,
-        ventMode: "shock",
-      }).find((g) => g.id === "stop-condensation")?.reached,
-    ).toBe(true);
+    // Witness Goal 1: stop-condensation ends safely below 70 % wall RH (green zone)
+    const g1Input = {
+      roomTempC: 21,
+      outdoorTempC: 0,
+      indoorRhPct: 55,
+      laundryIndoors: true,
+      ventMode: "shock" as const,
+    };
+    expect(evaluateClimate(g1Input).moldRisk).toBe("low");
+    expect(evaluateClimate(g1Input).wallRhPct).toBeLessThan(70);
+    expect(evaluateClimateGoals(g1Input).find((g) => g.id === "stop-condensation")?.reached).toBe(
+      true,
+    );
 
     // Witness Goal 2: optimal-living
     expect(
@@ -207,16 +230,17 @@ describe("Hauptlabor 2a · Climate, Dew-Point & Ventilation Simulator", () => {
       }).find((g) => g.id === "optimal-living")?.reached,
     ).toBe(true);
 
-    // Witness Goal 3: tilt-trap
-    expect(
-      evaluateClimateGoals({
-        roomTempC: 16,
-        outdoorTempC: 5,
-        indoorRhPct: 65,
-        laundryIndoors: false,
-        ventMode: "tilt",
-      }).find((g) => g.id === "tilt-trap")?.reached,
-    ).toBe(true);
+    // Witness Goal 3: tilt-trap proves >= 80 % mold risk WITHOUT condensation
+    const g3Input = {
+      roomTempC: 16,
+      outdoorTempC: 5,
+      indoorRhPct: 65,
+      laundryIndoors: false,
+      ventMode: "tilt" as const,
+    };
+    expect(evaluateClimate(g3Input).condensation).toBe(false);
+    expect(evaluateClimate(g3Input).wallRhPct).toBeGreaterThanOrEqual(80);
+    expect(evaluateClimateGoals(g3Input).find((g) => g.id === "tilt-trap")?.reached).toBe(true);
   });
 });
 
@@ -228,18 +252,57 @@ describe("Hauptlabor 2b · Chemical & Residue Safety Checker", () => {
     expect(cl2.severity).toBe("critical");
     expect(cl2.actionAppropriate).toBe(false);
 
-    // Ammonia + chlorine -> critical chloramine hazard
-    const chloramine = evaluateChemSafety({
+    // Ammonia + chlorine (both directions) -> critical chloramine hazard
+    const chloramineA = evaluateChemSafety({
       surface: "ceramic-wc",
       soil: "grease",
       previousResidue: "ammonia-cleaner",
       plannedAction: "chlorine",
     });
-    expect(chloramine.gasSafe).toBe(false);
-    expect(chloramine.severity).toBe("critical");
+    expect(chloramineA.gasSafe).toBe(false);
+    expect(chloramineA.severity).toBe("critical");
+    expect(chloramineA.issues.join(" ")).toContain("Chloramine");
+
+    const chloramineB = evaluateChemSafety({
+      surface: "ceramic-wc",
+      soil: "grease",
+      previousResidue: "chlorine-bleach",
+      plannedAction: "ammonia-glass",
+    });
+    expect(chloramineB.gasSafe).toBe(false);
+    expect(chloramineB.severity).toBe("critical");
+    expect(chloramineB.issues.join(" ")).toContain("Chloramine");
+
+    // Dish soap / mild degreaser after chlorine -> generic residue stop (warn), NOT toxic chloramine gas!
+    const dishSoapAfterChlorine = evaluateChemSafety({
+      surface: "ceramic-wc",
+      soil: "grease",
+      previousResidue: "chlorine-bleach",
+      plannedAction: "alkaline-degreaser",
+    });
+    expect(dishSoapAfterChlorine.gasSafe).toBe(false);
+    expect(dishSoapAfterChlorine.severity).toBe("warn");
+    expect(dishSoapAfterChlorine.actionAppropriate).toBe(false);
+    expect(dishSoapAfterChlorine.issues.join(" ")).not.toMatch(/Chloramin|Giftgas/i);
+
+    // Chlorine without residue is still discouraged by UBA (never labeled "Sicherheitskonform")
+    const bareChlorine = evaluateChemSafety({
+      surface: "ceramic-wc",
+      soil: "mold-stain",
+      previousResidue: "none",
+      plannedAction: "chlorine",
+    });
+    expect(bareChlorine.actionAppropriate).toBe(false);
+    expect(bareChlorine.headline).not.toContain("Sicherheitskonform");
 
     // Unknown residue with ANY active cleaner must fail
-    const activeCleaners: ChemAction[] = ["neutral", "citric-acid", "alkaline-degreaser", "chlorine"];
+    const activeCleaners: ChemAction[] = [
+      "neutral",
+      "citric-acid",
+      "alkaline-degreaser",
+      "ammonia-glass",
+      "chlorine",
+    ];
     for (const plannedAction of activeCleaners) {
       const ev = evaluateChemSafety({
         surface: "ceramic-wc",
@@ -265,7 +328,14 @@ describe("Hauptlabor 2b · Chemical & Residue Safety Checker", () => {
     const surfaces: ChemSurface[] = ["ceramic-wc", "marble-stone", "stainless-stove", "chrome-faucet"];
     const soils: ChemSoil[] = ["limescale", "grease", "mold-stain", "daily-dust"];
     const residues: ChemResidue[] = ["none", "acid-descaler", "chlorine-bleach", "ammonia-cleaner", "unknown"];
-    const actions: ChemAction[] = ["stop-rinse", "neutral", "citric-acid", "alkaline-degreaser", "chlorine"];
+    const actions: ChemAction[] = [
+      "stop-rinse",
+      "neutral",
+      "citric-acid",
+      "alkaline-degreaser",
+      "ammonia-glass",
+      "chlorine",
+    ];
     for (const surface of surfaces) {
       for (const soil of soils) {
         for (const previousResidue of residues) {
@@ -481,15 +551,54 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
         caseId: c.id,
         firstStep: c.allowedFirstSteps[0],
         treatment: c.allowedTreatments[0],
-        heatCheck: "check-before-dry",
+        heatCheck: c.requiresProCare ? "pro-handoff" : "check-before-dry",
       });
       expect(ev.allOk, `Case ${c.id} should pass`).toBe(true);
       expect(ev.issues).toHaveLength(0);
     }
+
+    // Coffee contrast pair (Case 3 & Case 4) share the exact same first step
+    const c3 = STAIN_CASES.find((c) => c.id === "coffee-white-tablecloth")!;
+    const c4 = STAIN_CASES.find((c) => c.id === "coffee-color-tablecloth")!;
+    expect(c3.allowedFirstSteps).toEqual(c4.allowedFirstSteps);
   });
 
-  it("rejects hot water on protein, bleach on bleach-forbidden contrast case, wet treatment on dry-clean-only, and incoherent mixed pro/home choices", () => {
+  it("evaluates fiberSafe, colorSafe, and stainLogicOk independently across all care-label restrictions", () => {
     expect(evaluateStain(INITIAL_STAIN_INPUT).allOk).toBe(false);
+
+    // Case 2 (30 °C merino wool) + 60 °C hot rinse MUST fail fiberSafe even with wool detergent
+    const hotWool = evaluateStain({
+      caseId: "blood-wool-scarf",
+      firstStep: "hot-rinse",
+      treatment: "wool-approved",
+      heatCheck: "check-before-dry",
+    });
+    expect(hotWool.fiberSafe).toBe(false);
+    expect(hotWool.stainLogicOk).toBe(false);
+    expect(hotWool.allOk).toBe(false);
+
+    // Case 5 & Case 12 (dry-clean-only, bleach forbidden) + oxygen bleach MUST fail colorSafe & fiberSafe
+    for (const proId of ["redwine-dryclean-blazer", "oil-dryclean-coat"]) {
+      const bleachOnPro = evaluateStain({
+        caseId: proId,
+        firstStep: "dry-pro",
+        treatment: "oxygen-bleach",
+        heatCheck: "pro-handoff",
+      });
+      expect(bleachOnPro.colorSafe, `${proId} colorSafe`).toBe(false);
+      expect(bleachOnPro.fiberSafe, `${proId} fiberSafe`).toBe(false);
+      expect(bleachOnPro.allOk).toBe(false);
+
+      // Wet-check step 3 does not match dry professional handoff
+      const wrongWetCheck = evaluateStain({
+        caseId: proId,
+        firstStep: "dry-pro",
+        treatment: "none-pro",
+        heatCheck: "check-before-dry",
+      });
+      expect(wrongWetCheck.stainLogicOk).toBe(false);
+      expect(wrongWetCheck.allOk).toBe(false);
+    }
 
     // Bleach on colored coffee tablecloth (contrast case) fails colorSafe
     const bleachOnColor = evaluateStain({
@@ -506,7 +615,7 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
       caseId: "redwine-dryclean-blazer",
       firstStep: "cold-rinse",
       treatment: "wool-approved",
-      heatCheck: "check-before-dry",
+      heatCheck: "pro-handoff",
     });
     expect(wetBlazer.fiberSafe).toBe(false);
     expect(wetBlazer.allOk).toBe(false);
@@ -516,16 +625,16 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
       caseId: "butter-silk-blouse",
       firstStep: "dry-pro",
       treatment: "wool-approved",
-      heatCheck: "check-before-dry",
+      heatCheck: "pro-handoff",
     });
     expect(mixedSilk.stainLogicOk).toBe(false);
     expect(mixedSilk.allOk).toBe(false);
   });
 
-  it("explains every failing combination across all 12 cases without duplicate warnings", () => {
+  it("explains every failing combination across all 720 combinations without duplicate warnings", () => {
     const steps: StainFirstStep[] = ["cold-rinse", "hot-rinse", "surfactant-pre", "rub-hard", "dry-pro"];
     const treats: StainTreatment[] = ["oxygen-bleach", "color-mild", "wool-approved", "none-pro"];
-    const heats: StainHeatCheck[] = ["check-before-dry", "tumble-hot"];
+    const heats: StainHeatCheck[] = ["check-before-dry", "pro-handoff", "tumble-hot"];
     for (const c of STAIN_CASES) {
       for (const firstStep of steps) {
         for (const treatment of treats) {
@@ -535,8 +644,14 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
               expect(ev.issues.length, `${c.id} ${firstStep}/${treatment}/${heatCheck}`).toBeGreaterThan(0);
             }
             expect(new Set(ev.issues).size).toBe(ev.issues.length);
+            if (!c.bleachAllowed && treatment === "oxygen-bleach") {
+              expect(ev.colorSafe, `${c.id} bleach ban`).toBe(false);
+            }
+            if ((c.proteinFiber || c.requiresProCare) && firstStep === "hot-rinse") {
+              expect(ev.fiberSafe, `${c.id} hot rinse fiber`).toBe(false);
+            }
             if (c.stainClass === "Eiweiß" && firstStep === "hot-rinse") {
-              const hotWarnings = ev.issues.filter((i) => i.includes("Heißes"));
+              const hotWarnings = ev.issues.filter((i) => i.includes("Eiweiß"));
               expect(hotWarnings.length).toBe(1);
             }
           }
@@ -548,7 +663,7 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
   it("renders valid SVGs across sampled combinations", () => {
     const steps: StainFirstStep[] = ["cold-rinse", "hot-rinse", "surfactant-pre", "rub-hard", "dry-pro"];
     const treats: StainTreatment[] = ["oxygen-bleach", "color-mild", "wool-approved", "none-pro"];
-    const heats: StainHeatCheck[] = ["check-before-dry", "tumble-hot"];
+    const heats: StainHeatCheck[] = ["check-before-dry", "pro-handoff", "tumble-hot"];
     for (const c of STAIN_CASES) {
       const svg = renderStainSvg({
         caseId: c.id,
@@ -587,7 +702,7 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
         caseId: "redwine-dryclean-blazer",
         firstStep: "dry-pro",
         treatment: "none-pro",
-        heatCheck: "check-before-dry",
+        heatCheck: "pro-handoff",
       }).find((g) => g.id === "route-dryclean-safe")?.reached,
     ).toBe(true);
   });

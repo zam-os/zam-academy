@@ -544,7 +544,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
 
   "raumklima-schimmel": {
     id: "raumklima-schimmel",
-    title: "Raumklima, Stoßlüften & die 80-%-Wandgrenze",
+    title: "Raumklima, Stoßlüften & UBA-Zone 70–80 %",
     caption: "Wähle eine Station, um Kippfenster-Risiko, Stoßlüften und Feuchtelasten zu vergleichen.",
     ariaLabel:
       "Dreiteiliges Schaubild zum Raumklima: Stoßlüften statt Kippfenster, 80-Prozent-Wandfeuchtegrenze und Wäsche-Feuchtelast.",
@@ -558,17 +558,17 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       },
       {
         id: "taupunkt",
-        label: "2 · 80-%-Wandgrenze",
-        subtitle: "Taupunkt an kalter Außenwand",
+        label: "2 · UBA-Zone 70–80 %",
+        subtitle: "Wandfeuchte vs. Taupunkt (100 %)",
         detail:
-          "Schimmel wächst bereits ab rund 80 % relativer Luftfeuchte direkt an der kalten Wandoberfläche — lange bevor sichtbares Wasser läuft (UBA-Schimmelleitfaden; WHO 2009).",
+          "Schimmel wächst laut UBA-Schimmelleitfaden bereits ab 70 bis 80 % relativer Luftfeuchte direkt an der kalten Wandoberfläche (ab 80 % für viele Arten) — lange bevor bei 100 % sichtbares Tauwasser entsteht (WHO 2009).",
       },
       {
         id: "lasten",
         label: "3 · Feuchte & CO₂",
-        subtitle: "Wäsche = 1,5–2 L Wasser",
+        subtitle: "Wäsche = 50–200 g/h (UBA)",
         detail:
-          "Eine Waschladung gibt 1,5 bis 2 L Wasser in den Raum ab. Frischluft senkt Feuchte und CO₂/VOCs — kontrollierte Studien verbinden bessere Belüftung mit klarerer Konzentration (Allen et al., 2016).",
+          "Geschleuderte Wäsche gibt laut UBA 50 bis 200 g/h Wasser ab (Faustwert ~1,5–2 L je Ladung). Frischluft senkt Feuchte und Gerüche; kontrollierte Studien deuten zudem auf Konzentrationsvorteile hin (Allen et al., 2016).",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["raumklima-schimmel"].ariaLabel)}">
@@ -586,19 +586,21 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="284" y="96" width="152" height="20" rx="6" class="svg-track"/>
-        <rect x="284" y="96" width="122" height="20" rx="6" class="svg-ok-fill" opacity="0.5"/>
+        <rect x="284" y="96" width="106" height="20" rx="6" class="svg-ok-fill" opacity="0.5"/>
+        <rect x="390" y="96" width="16" height="20" rx="2" class="svg-viz-active" opacity="0.55"/>
         <rect x="406" y="96" width="30" height="20" rx="4" class="svg-warn-fill" opacity="0.7"/>
+        <line x1="390" y1="88" x2="390" y2="122" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2"/>
         <line x1="406" y1="84" x2="406" y2="124" stroke="currentColor" stroke-width="2"/>
-        <text x="406" y="79" text-anchor="middle" class="svg-tiny">80 %</text>
-        <text x="360" y="144" text-anchor="middle" class="svg-tiny">Wandfeuchte &lt; 80 % halten</text>
-        <text x="360" y="182" text-anchor="middle" class="svg-label">80-%-Grenze</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Taupunkt verhindern</text>
+        <text x="398" y="79" text-anchor="middle" class="svg-tiny">70–80 %</text>
+        <text x="360" y="144" text-anchor="middle" class="svg-tiny">Wandfeuchte &lt; 70 % halten</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">UBA-Zone 70–80 %</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Tauwasser erst ab 100 %</text>
       </g>
       <g ${hotspot("raumklima-schimmel", 2, sel, "3. Feuchtelast und CO2-Luftqualität", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
         <circle cx="556" cy="108" r="24" fill="var(--viz-c)" opacity="0.2" stroke="var(--viz-c)" stroke-width="2"/>
-        <text x="556" y="112" text-anchor="middle" class="svg-tiny">1,5–2 L</text>
+        <text x="556" y="112" text-anchor="middle" class="svg-sub-tiny">~1,5–2 L</text>
         <circle cx="626" cy="108" r="24" fill="var(--viz-a)" opacity="0.2" stroke="var(--viz-a)" stroke-width="2"/>
         <text x="626" y="112" text-anchor="middle" class="svg-tiny">CO₂ ↓</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Feuchte &amp; Luft</text>
@@ -707,9 +709,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "notfall",
         label: "3 · Notfall & Schutz",
-        subtitle: "Raus · Lüften · 112 / GIZ",
+        subtitle: "Sofort raus · nicht zurück · 112 / GIZ",
         detail:
-          "Reiniger niemals umfüllen und kindersicher lagern (BfR, 2023). Bei stechendem Gas sofort Raum verlassen, lüften und bei Beschwerden 112 oder Giftinformationszentrum anrufen.",
+          "Reiniger niemals umfüllen (BfR, 2023). Bei Reizgas sofort hinaus, Gas nicht einatmen, nicht zurückgehen (Tür schließen, nur sicher von außen lüften). Bei Augenkontakt sofort unter fließendem Wasser spülen; bei Atemnot/Beschwerden 112, sonst GIZ anrufen, Originalflasche bereithalten.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["chemie-sicherheit"].ariaLabel)}">
@@ -737,12 +739,12 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("chemie-sicherheit", 2, sel, "3. Notfallkette Raum verlassen und 112", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="520" y="76" width="142" height="24" rx="6" class="svg-row-soft"/>
-        <text x="591" y="92" text-anchor="middle" class="svg-tiny">1. Raus &amp; Lüften</text>
-        <rect x="520" y="106" width="142" height="24" rx="6" class="svg-warn-fill" opacity="0.22"/>
-        <text x="591" y="122" text-anchor="middle" class="svg-small-strong">2. Notruf 112 / GIZ</text>
-        <rect x="520" y="136" width="142" height="22" rx="6" class="svg-row-soft"/>
-        <text x="591" y="151" text-anchor="middle" class="svg-sub-tiny">Originalflasche bereithalten</text>
+        <rect x="504" y="76" width="174" height="24" rx="6" class="svg-row-soft"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny">1. Sofort raus · nicht zurück</text>
+        <rect x="504" y="106" width="174" height="24" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-tiny" font-weight="700">2. 112 / GIZ · Auge spülen</text>
+        <rect x="504" y="136" width="174" height="22" rx="6" class="svg-row-soft"/>
+        <text x="591" y="151" text-anchor="middle" class="svg-sub-tiny">Tür zu · Originalflasche parat</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Notfallkette</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Originalgebinde · kindersicher</text>
       </g>
@@ -768,7 +770,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Lappen statt Schwamm",
         subtitle: "Trocknen & 60 °C waschen",
         detail:
-          "Gebrauchte Küchenschwämme tragen extreme Bakteriendichten, die Mikrowelle/Auskochen nicht dauerhaft sanieren (Cardinale et al., 2017). Besser: waschbare Lappen auswringen, luftig trocknen und bei 60 °C mit Vollwaschpulver waschen.",
+          "In gebrauchten Küchenschwämmen fanden Cardinale et al. (2017) extreme Bakteriendichten; selbstberichtete Reinigung per Mikrowelle/Auskochen senkte die Gesamtkeimzahl nicht zuverlässig. Nach BfR/BIÖG besser: waschbare Lappen auswringen, luftig trocknen und bei 60 °C mit Vollwaschpulver waschen.",
       },
       {
         id: "bretter",
@@ -866,9 +868,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("flecken-triage", 2, sel, "3. Vor Trockner und Bügeln Sichtkontrolle", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <circle cx="591" cy="108" r="34" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
+        <rect x="516" y="78" width="150" height="60" rx="12" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
         <text x="591" y="104" text-anchor="middle" class="svg-small-strong">Erst prüfen</text>
-        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny">dann trocknen</text>
+        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">dann trocknen</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">3. Hitzekontrolle</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Einbrennen verhindern</text>
       </g>

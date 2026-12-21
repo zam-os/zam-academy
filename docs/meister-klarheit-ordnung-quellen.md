@@ -4,7 +4,7 @@ Dokumentation nach [`AGENTS.md`](../AGENTS.md) (§ 1, § 3, § 7) und [`docs/erw
 
 ## 1. Geprüfte klickbare Primärquellen in der App (`src/curriculum/sources.ts` & `coverage.json`)
 
-Alle **25** in der App verlinkten Quellen wurden am **2026-12-20** bzw. **2026-12-21** per `curl -sL -A "Mozilla/5.0"` / `fetch` geöffnet und auf **HTTP 200** sowie den tatsächlichen HTML-`<title>` bzw. verifizierten PDF-Download geprüft (keine 403-Seiten, keine Startseiten-Redirects).
+Alle **25** in der App verlinkten Quellen wurden am **2026-12-20** bzw. **2026-12-21** per `curl -sL -A "Mozilla/5.0"` / `fetch` geöffnet und auf **HTTP 200** sowie den tatsächlichen HTML-`<title>` bzw. verifizierten PDF-Download geprüft (keine 403-Seiten, keine Startseiten-Redirects). Hinweis zu PMC-Links (`mcmains-kastner-2011`, `gardner-lally-2012`, `callewaert-2014`, `allen-2016`, `cardinale-2017`): `pmc.ncbi.nlm.nih.gov` liefert bei automatisierten oder gehäuften `curl`-Abrufen teils eine temporäre Browser-/reCAPTCHA-Prüfseite (ebenfalls HTTP 200); die exakten Artikel-Titel und Volltexte wurden jeweils bei ungedrosseltem Zugriff bzw. über PubMed/DOI-Metadaten abgeglichen.
 
 | ID | URL | HTTP | Geprüfter Seitentitel / Dateityp | Einsatz in Lektionen |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,6 @@ Die folgenden Standardwerke werden im Lektionstext namentlich zitiert und sind i
 - **Bloomfield, S. F. (2003) & Bloomfield et al. (2016):** *Home hygiene: a risk approach* (`10.1078/1438-4639-00193`) und *Time to abandon the hygiene hypothesis… and the role of targeted hygiene* (`10.1177/1757913916650225`).
 - **Laitala, K., Boks, C., & Klepp, I. G. (2011):** *Potential for environmental improvements in laundering*. IJCS, 35(2), 254–264 (`10.1111/j.1470-6431.2010.00968.x`; in der App flankiert durch Laitala, Klepp & Henry 2018, Open Access).
 - **Chernev, A., Böckenholt, U., & Goodman, J. (2015):** *Choice overload: A conceptual review and meta-analysis*. J. Consum. Psychol., 25(2), 333–358 (`10.1016/j.jcps.2014.08.002`).
-- **Howlett, N., Pine, K., Orakçıoğlu, I., & Fletcher, B. (2013):** *The influence of clothing on first impressions*. J. Fashion Marketing and Management, 17(1), 38–48 (`10.1108/13612021311305128`).
 
 ## 3. Abgleich bestehender ZAM-Zellen (`de-by`) & Stabilität der Stufe-1-IDs
 

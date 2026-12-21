@@ -706,7 +706,7 @@
             "type": "binary_choice",
             "options": [
               "Es tauscht feuchte Luft schnell aus, ohne die Fensterlaibung stark auszukühlen.",
-              "Weil gekippte Fenster im Winter überhaupt keine Außenluft ins Zimmer lassen."
+              "Gekippte Fenster lassen im Winter überhaupt keine Außenluft ins Zimmer."
             ],
             "correct_index": 0
           }
@@ -717,15 +717,15 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Ab welcher relativen Luftfeuchte direkt an der kalten Wandoberfläche droht bereits Schimmelwachstum?",
-          "concept": "Bereits ab etwa 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
+          "question": "Ab welcher relativen Luftfeuchte direkt an der kalten Wandoberfläche droht laut UBA bereits Schimmelwachstum?",
+          "concept": "Bereits ab etwa 70 bis 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
           "materiality": "material",
-          "sample_solution": "Schimmel braucht kein sichtbares Kondenswasser; laut UBA-Schimmelleitfaden genügt eine dauerhaft erhöhte Oberflächenfeuchte ab rund 80 %.",
+          "sample_solution": "Schimmel braucht kein sichtbares Tauwasser (100 %): Laut UBA-Schimmelleitfaden genügt längerfristig eine Oberflächenfeuchte von 70 bis 80 % (ab 80 % für viele Arten erfüllt; sicher kein Wachstum erst unter ca. 70 %).",
           "choice_distractors": [
             {
-              "text": "Erst ab exakt 100 Prozent Luftfeuchte bei Raumtemperaturen über 25 Grad.",
-              "reason": "Unterschätzt Schimmelwachstum deutlich unterhalb sichtbarer Kondensation."
+              "text": "Erst ab exakt 100 Prozent Luftfeuchte bei sichtbaren Wassertropfen an der Wand.",
+              "reason": "Verwechselt die Schimmelzone (70–80 %) mit sichtbarer Tauwasserbildung (100 %)."
             },
             {
               "text": "Schon ab 35 Prozent Luftfeuchte in normal beheizten trockenen Wohnräumen.",
@@ -735,7 +735,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Bereits ab etwa 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
+              "Bereits ab etwa 70 bis 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
               "Erst wenn sichtbare Wassertropfen mehrere Tage die Wand herunterlaufen."
             ],
             "correct_index": 0
@@ -747,11 +747,11 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Du trocknest im Winter Wäsche im Wohnzimmer. Welche zwei Maßnahmen halten die Wandfeuchte unter der Schimmelgrenze?",
+          "question": "Du trocknest im Winter Wäsche im Wohnzimmer. Welche drei Maßnahmen halten die Wandfeuchte unter der Schimmelgrenze?",
           "concept": "Zimmertür geschlossen halten, ausreichend heizen und deutlich häufiger kurz stoßlüften.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
           "materiality": "material",
-          "sample_solution": "Eine Waschladung gibt 1,5 bis 2 Liter Wasser an die Raumluft ab — ohne kräftiges Stoßlüften und Heizen steigt die Feuchte an kalten Außenwänden rasch über 80 %.",
+          "sample_solution": "Geschleuderte Wäsche gibt laut UBA 50 bis 200 g/h Wasser ab (Faustwert ~1,5–2 Liter je Ladung) — ohne geschlossene Tür, Heizen und häufiges Stoßlüften steigt die Wandfeuchte rasch in die 70–80-%-Schimmelzone.",
           "choice_distractors": [
             {
               "text": "Heizung ganz abdrehen und das Fenster mehrere Stunden lang auf Kipp stellen.",
@@ -825,7 +825,7 @@
             },
             {
               "text": "Indem du ausschließlich unverdünnte Essigessenz und Orangenöl einsetzt.",
-              "reason": "Beide DIY-Mittel rät das UBA wegen Ätz- bzw. Allergierisiko ab."
+              "reason": "Von beiden DIY-Mitteln rät das UBA wegen Ätz- bzw. Allergierisiko ab."
             }
           ],
           "fast_check": {
@@ -862,7 +862,7 @@
             "type": "binary_choice",
             "options": [
               "Säuren lösen den Kalk im Naturstein auf und verätzen die Oberfläche dauerhaft matt.",
-              "Weil Naturstein nur durch hochkonzentrierte Essigessenz glänzend bleibt."
+              "Naturstein bleibt nur durch hochkonzentrierte Essigessenz dauerhaft glänzend."
             ],
             "correct_index": 0
           }
@@ -1006,17 +1006,17 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Nach versehentlichem Mischen im Bad steigt stechender Geruch auf und löst Husten aus. Wie lautet die richtige Notfallkette?",
-          "concept": "Sofort den Raum verlassen, lüften und bei Beschwerden 112 oder das Giftinformationszentrum rufen.",
+          "concept": "Sofort hinaus, nicht zurückgehen, Tür zu; bei Atemnot 112, sonst GIZ anrufen.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
           "materiality": "material",
-          "sample_solution": "Niemals im Raum bleiben, um nachzuspülen; Originalverpackungen der beteiligten Mittel für den Notruf bzw. das Giftinformationszentrum bereithalten.",
+          "sample_solution": "Gas nicht einatmen, Raum sofort verlassen, Tür schließen und nur sicher von außen lüften. Bei Atemnot oder Augenkontakt (Auge sofort mindestens 10–15 Minuten unter fließendem Wasser spülen!) sofort 112 wählen; zur Einschätzung das Giftinformationszentrum (GIZ) anrufen, Originalverpackungen bereithalten, kein Erbrechen auslösen.",
           "choice_distractors": [
             {
-              "text": "Im Bad bleiben, tief durchatmen und das Becken mit heißem Wasser weiter auswischen.",
+              "text": "Im Bad bleiben, Fenster kippen und das Becken mit heißem Wasser weiter auswischen.",
               "reason": "Erhöht die gefährliche Gasaufnahme in den Atemwegen."
             },
             {
-              "text": "Die Tür schließen, eine Stunde abwarten und bei Husten erst am nächsten Tag handeln.",
+              "text": "Die Tür schließen, eine Stunde abwarten und bei Husten erst später anrufen.",
               "reason": "Verzögert lebenswichtige Hilfe bei Reizgas-Exposition."
             }
           ]
@@ -1034,11 +1034,11 @@
           "sample_solution": "Das BfR empfiehlt, Reiniger ausschließlich in der beschrifteten Originalverpackung kindersicher außer Reichweite aufzubewahren.",
           "choice_distractors": [
             {
-              "text": "Weil Kunststoff-Getränkeflaschen die Reinigungswirkung von Tensiden halbieren.",
+              "text": "Wegen der raschen Zersetzung von Tensiden in Kunststoff-Getränkeflaschen.",
               "reason": "Verkennt die schwere Vergiftungsgefahr durch Verwechslung."
             },
             {
-              "text": "Weil sich Reiniger nur in Glasflaschen dauerhaft haltbar lagern lassen.",
+              "text": "Wegen fehlender Haltbarkeit von Reinigern außerhalb schwerer Glasflaschen.",
               "reason": "Nennt eine unzutreffende Lagerregel statt des Verwechslungsschutzes."
             }
           ]
@@ -1081,7 +1081,7 @@
           "concept": "Waschbare Spüllappen gut trocknen und regelmäßig bei 60 °C mit Vollwaschpulver waschen.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
           "materiality": "material",
-          "sample_solution": "Cardinale et al. (2017) zeigten enorme Bakteriendichten in gebrauchten Küchenschwämmen, die Mikrowelle/Auskochen nicht dauerhaft sanieren; trockene, bei 60 °C gewaschene Lappen (BfR/BZgA) sind überlegen.",
+          "sample_solution": "In der Beobachtungsstudie von Cardinale et al. (2017) zeigten selbstberichtet gereinigte Schwämme keine geringere Gesamtkeimzahl; BfR und BZgA/BIÖG empfehlen daher trocknende Lappen mit regelmäßiger 60-°C-Vollwaschpulver-Wäsche.",
           "choice_distractors": [
             {
               "text": "Den Schwamm luftdicht in einer feuchten Box neben der Spüle aufbewahren.",
@@ -1137,11 +1137,11 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 3,
-          "question": "Wie verhinderst du beim Kochen zuverlässig eine Kreuzkontamination zwischen rohem Geflügel und frischem Salat?",
-          "concept": "Getrennte Schneidbretter und Messer nutzen und Hände sowie Geräte sofort heiß mit Spülmittel reinigen.",
+          "question": "Wie reduzierst du beim Kochen das Risiko einer Kreuzkontamination zwischen rohem Geflügel und frischem Salat?",
+          "concept": "Bretter und Messer trennen, Hände mit Seife waschen, Geräte heiß mit Spülmittel reinigen.",
           "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
           "materiality": "material",
-          "sample_solution": "Das BfR empfiehlt strikte Trennung von rohen tierischen Lebensmitteln und roh verzehrten Speisen sowie gründliches Händewaschen dazwischen.",
+          "sample_solution": "Das BfR empfiehlt strikt getrennte Bretter/Messer für rohes Fleisch und Rohkost, gründliches Händewaschen mit Seife unter fließendem Wasser sowie sofortiges Reinigen von Brettern und Messern mit heißem Wasser und Spülmittel.",
           "choice_distractors": [
             {
               "text": "Dasselbe Schneidbrett kurz mit einem trockenen Geschirrtuch abwischen und weiterverwenden.",
@@ -2012,11 +2012,11 @@
           "sample_solution": "Wenn jedes Stück ohne Quetschen Platz findet, wandert trockene Wäsche in unter fünf Minuten direkt vom Ständer in den Schrank statt auf Zwischenstapel.",
           "choice_distractors": [
             {
-              "text": "Weil nur ein randvoller Schrank verhindert, dass frisch gefaltete Hemden verknittern.",
+              "text": "Ein randvoller Schrank presst gefaltete Hemden glatt und verhindert Knitter vollständig.",
               "reason": "Überstopfte Schränke verursachen gerade Knitter und Einräum-Reibung."
             },
             {
-              "text": "Weil leerer Platz im Schrank jede Vorsortierung vor dem Waschen überflüssig macht.",
+              "text": "Leerer Platz im Schrank macht jede Vorsortierung vor dem Waschen dauerhaft überflüssig.",
               "reason": "Ersetzt nicht die 3 Vorsortier-Körbe am Ausziehort."
             }
           ],
@@ -2024,7 +2024,7 @@
             "type": "binary_choice",
             "options": [
               "Bügel und Fächer klemmen nicht, sodass Einräumen vom Ständer kaum noch Reibung erzeugt.",
-              "Weil Kleidung im freien Schrank automatisch selbstständig trocknet."
+              "Kleidung trocknet im freien Schrank automatisch ohne vorheriges Aufhängen."
             ],
             "correct_index": 0
           }
@@ -2094,11 +2094,11 @@
           "sample_solution": "Entscheidend ist keine starre Stückzahl, sondern ein passender, kombinierbarer Saison-Kern mit geringer Einräum-Reibung und gut gepflegten Grundteilen.",
           "choice_distractors": [
             {
-              "text": "Weil man mindestens 150 Kleidungsstücke braucht, um Waschmaschinen voll zu beladen.",
+              "text": "Man braucht mindestens 150 Kleidungsstücke, um Waschmaschinen überhaupt voll zu beladen.",
               "reason": "Überzieht ins andere Extrem überfüllter Kleiderschränke."
             },
             {
-              "text": "Weil Kleidungsstücke erst dann lange halten, wenn sie nie in der Saisonbox ruhen.",
+              "text": "Kleidungsstücke halten nur dann lange, wenn sie das ganze Jahr offen im Schrank hängen.",
               "reason": "Verkennt den Nutzen sauberer saisonaler Lagerung."
             }
           ]

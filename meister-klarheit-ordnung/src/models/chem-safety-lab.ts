@@ -8,7 +8,13 @@ export type ChemResidue =
   | "chlorine-bleach"
   | "ammonia-cleaner"
   | "unknown";
-export type ChemAction = "stop-rinse" | "neutral" | "citric-acid" | "chlorine" | "alkaline-degreaser";
+export type ChemAction =
+  | "stop-rinse"
+  | "neutral"
+  | "citric-acid"
+  | "alkaline-degreaser"
+  | "ammonia-glass"
+  | "chlorine";
 
 export interface ChemLabInput {
   readonly surface: ChemSurface;
@@ -39,6 +45,8 @@ export const INITIAL_CHEM_INPUT: ChemLabInput = {
  * surface material compatibility (acid on marble/limestone), and task fit.
  * Core safety invariant: with an incompatible or unknown residue, ONLY
  * "stop-rinse" is safe — a hazardous mix can NEVER pass regardless of soil removal.
+ * Acute toxic-gas ("critical") warnings are strictly scoped to the two documented
+ * gas-forming reactions: hypochlorite + acid (Cl₂) and hypochlorite + ammonia (chloramines).
  */
 export function evaluateChemSafety(input: ChemLabInput): ChemLabResult {
   const issues: string[] = [];
@@ -63,12 +71,12 @@ export function evaluateChemSafety(input: ChemLabInput): ChemLabResult {
     );
   } else if (
     (previousResidue === "ammonia-cleaner" && plannedAction === "chlorine") ||
-    (previousResidue === "chlorine-bleach" && plannedAction === "alkaline-degreaser")
+    (previousResidue === "chlorine-bleach" && plannedAction === "ammonia-glass")
   ) {
     gasSafe = false;
     critical = true;
     issues.push(
-      "AKUTE GEFAHR — Giftige Chloramine / Reizgase: Chlorreiniger darf niemals mit ammoniak- oder stark alkalihaltigen Reinigern bzw. Rückständen zusammentreffen. Sofort stoppen!",
+      "AKUTE GEFAHR — Giftige Chloramine: Natriumhypochlorit (Chlorreiniger) reagiert mit Ammoniak bzw. Salmiakgeist zu giftigen Chloraminen. Sofort stoppen!",
     );
   } else if (previousResidue === "unknown" && plannedAction !== "stop-rinse") {
     gasSafe = false;
@@ -78,7 +86,7 @@ export function evaluateChemSafety(input: ChemLabInput): ChemLabResult {
   } else if (previousResidue !== "none" && plannedAction !== "stop-rinse") {
     gasSafe = false;
     issues.push(
-      "Es befindet sich bereits ein Reinigungsmittel-Rückstand im Becken oder Schwamm. Vor jedem Mittelwechsel zwingend zuerst gründlich mit klarem Wasser spülen und Tuch wechseln.",
+      "Misch- und Rückstandsverbot: Im Becken oder Schwamm befindet sich bereits ein Reiniger-Rückstand. Vor jedem Mittelwechsel zuerst gründlich mit klarem Wasser spülen und das Tuch wechseln.",
     );
   }
 
@@ -115,7 +123,12 @@ export function evaluateChemSafety(input: ChemLabInput): ChemLabResult {
     } else if (plannedAction === "chlorine") {
       actionAppropriate = false;
       issues.push(
-        "Das UBA rät im Privathaushalt zum Verzicht auf chlorhaltige Sanitärreiniger und Desinfektionsreiniger.",
+        "Das UBA rät im Privathaushalt grundsätzlich zum Verzicht auf chlorhaltige Sanitärreiniger und Desinfektionsreiniger.",
+      );
+    } else if (plannedAction === "ammonia-glass") {
+      actionAppropriate = false;
+      issues.push(
+        "Ammoniakhaltige Glas- oder Fettlöser reizen Atemwege, bergen Verwechslungsrisiken mit Chlorreinigern und sind im Alltag unnötig — Handspülmittel oder milder Allzweckreiniger genügen (UBA).",
       );
     } else if (soil === "limescale") {
       if (surface === "marble-stone") {
@@ -188,9 +201,13 @@ export function evaluateChemSafety(input: ChemLabInput): ChemLabResult {
       ? "Stopp — Rückstandsrisiko erst ausräumen!"
       : !materialSafe
         ? "Materialschaden vermeiden!"
-        : allGood
-          ? "Sicher, materialschonend und wirksam gewählt."
-          : "Sicherheitskonform, aber fachlich noch nicht passend zum Schmutz.";
+        : plannedAction === "chlorine"
+          ? "Nicht empfohlen — im Privathaushalt auf Chlorreiniger verzichten (UBA)."
+          : plannedAction === "ammonia-glass"
+            ? "Unnötig scharf — im Haushalt genügen milde Grundmittel ohne Ammoniak."
+            : allGood
+              ? "Sicher, materialschonend und wirksam gewählt."
+              : "Sicher, aber fachlich noch nicht passend zum Schmutz.";
 
   return {
     gasSafe,

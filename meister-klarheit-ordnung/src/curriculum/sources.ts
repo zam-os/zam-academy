@@ -217,8 +217,8 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Fehlschluss, ungenutzte Gegenstände nur deshalb zu behalten, weil sie früher Geld gekostet haben — obwohl das Geld bereits ausgegeben ist.",
   ],
   [
-    "Taupunkt & 80-%-Wandgrenze",
-    "Temperatur, bei der Luft wassergesättigt ist und Kondenswasser ausfällt. Schimmel wächst an kalten Außenwänden bereits ab rund 80 % relativer Luftfeuchte direkt an der Wandoberfläche.",
+    "Taupunkt & UBA-Schimmelzone (70–80 %)",
+    "Temperatur, bei der Luft wassergesättigt (100 %) ist und flüssiges Kondenswasser ausfällt. Laut UBA-Schimmelleitfaden kann Schimmel an kalten Wänden bereits ab 70 bis 80 % Oberflächenfeuchte wachsen (ab 80 % für viele Arten erfüllt).",
   ],
   [
     "Sinnerscher Kreis (1960)",

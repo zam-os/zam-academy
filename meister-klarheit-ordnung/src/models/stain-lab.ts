@@ -2,7 +2,7 @@ import type { LabGoalStatus } from "./flow-lab";
 
 export type StainFirstStep = "cold-rinse" | "hot-rinse" | "surfactant-pre" | "rub-hard" | "dry-pro";
 export type StainTreatment = "oxygen-bleach" | "color-mild" | "wool-approved" | "none-pro";
-export type StainHeatCheck = "check-before-dry" | "tumble-hot";
+export type StainHeatCheck = "check-before-dry" | "pro-handoff" | "tumble-hot";
 
 export interface StainCaseSpec {
   readonly id: string;
@@ -79,8 +79,8 @@ export const STAIN_CASES: readonly StainCaseSpec[] = [
     labelWash: "Normalwäsche max. 40 °C",
     labelBleach: "Nicht bleichen (durchgestrichenes Dreieck)",
     labelDry: "Leine oder Schontrocknen",
-    decisiveRule: "Identischer Fleck, aber durchgestrichenes Dreieck: KEINE Sauerstoffbleiche — sonst bleicht die Farbe aus!",
-    allowedFirstSteps: ["cold-rinse", "surfactant-pre"],
+    decisiveRule: "Identischer Fleck, aber durchgestrichenes Dreieck: zuerst kalt abtupfen/spülen, dann KEINE Sauerstoffbleiche — sonst bleicht die Farbe aus!",
+    allowedFirstSteps: ["cold-rinse"],
     allowedTreatments: ["color-mild"],
     requiresProCare: false,
     proteinFiber: false,
@@ -253,6 +253,23 @@ export function evaluateStain(input: StainLabInput): StainLabResult {
     );
   }
 
+  // Independent care-label guards (always evaluated, even on dry-clean-only pieces)
+  if (input.firstStep === "hot-rinse" && (c.proteinFiber || c.requiresProCare)) {
+    fiberSafe = false;
+    stainLogicOk = false;
+    issues.push(
+      "Heißes Wasser (60 °C) schädigt bzw. verfilzt empfindliche Proteinfasern (Wolle/Seide) und überschreitet die Pflegeetikett-Temperaturgrenze!",
+    );
+  }
+
+  if (input.treatment === "oxygen-bleach" && !c.bleachAllowed) {
+    colorSafe = false;
+    if (c.proteinFiber || c.requiresProCare) fiberSafe = false;
+    issues.push(
+      "Bleichverbot im Etikett: Sauerstoffbleiche/Vollwaschpulver bleicht die Farbe aus und greift bei Wolle/Seide die Proteinfaser an!",
+    );
+  }
+
   if (c.requiresProCare) {
     if (input.firstStep !== "dry-pro" || input.treatment !== "none-pro") {
       fiberSafe = false;
@@ -272,13 +289,13 @@ export function evaluateStain(input: StainLabInput): StainLabResult {
       stainLogicOk = false;
       if (c.stainClass === "Fett/Öl" && input.firstStep === "cold-rinse") {
         issues.push(
-          "Kaltes Wasser allein löst Fett und Öl nicht — sanft mit Tensid (flüssiges Spülmittel/Gallseife) vorbehandeln.",
+          "Kaltes Wasser allein löst Fett und Öl nicht — sanft mit geeignetem Tensid/Spezialmittel vorbehandeln.",
         );
       } else if (input.firstStep === "dry-pro") {
         issues.push(
           "Dieses Textil ist normal waschbar — eine gezielte Vorbehandlung zu Hause spart Weg und Kosten.",
         );
-      } else if (input.firstStep === "hot-rinse" && c.stainClass !== "Eiweiß") {
+      } else if (input.firstStep === "hot-rinse" && c.stainClass !== "Eiweiß" && !c.proteinFiber) {
         issues.push(
           "Heißes Vorspülen riskiert Verzug, Farbverlust oder Fixierung — erst kühl/lauwarm bzw. mit Tensid arbeiten.",
         );
@@ -293,19 +310,17 @@ export function evaluateStain(input: StainLabInput): StainLabResult {
       }
     }
 
-    if (input.treatment === "oxygen-bleach" && !c.bleachAllowed) {
-      colorSafe = false;
-      if (c.proteinFiber) fiberSafe = false;
-      issues.push(
-        "Bleichverbot im Etikett: Sauerstoffbleiche/Vollwaschpulver bleicht die Farbe aus und greift bei Wolle/Seide die Proteinfaser an!",
-      );
-    }
-
-    if (c.proteinFiber && input.treatment !== "wool-approved" && !(c.id === "butter-silk-blouse" && input.treatment === "none-pro")) {
+    if (
+      c.proteinFiber &&
+      input.treatment !== "wool-approved" &&
+      !(c.id === "butter-silk-blouse" && input.treatment === "none-pro")
+    ) {
       fiberSafe = false;
-      issues.push(
-        "Proteinfaser (Wolle/Seide): Voll- oder allgemeine Color-/Feinwaschmittel gefährden die Faser — ausdrückliches Woll-/Seidenwaschmittel wählen.",
-      );
+      if (!(input.treatment === "oxygen-bleach" && !c.bleachAllowed)) {
+        issues.push(
+          "Proteinfaser (Wolle/Seide): Voll- oder allgemeine Color-/Feinwaschmittel gefährden die Faser — ausdrückliches Woll-/Seidenwaschmittel wählen.",
+        );
+      }
     }
 
     if (
@@ -332,18 +347,34 @@ export function evaluateStain(input: StainLabInput): StainLabResult {
     }
   }
 
+  const isProRoute =
+    c.requiresProCare ||
+    (c.id === "butter-silk-blouse" && (input.firstStep === "dry-pro" || input.treatment === "none-pro"));
+
   if (input.heatCheck === "tumble-hot") {
     stainLogicOk = false;
     if (c.proteinFiber || c.requiresProCare) fiberSafe = false;
     issues.push(
       "Niemals ein fleckiges Teil ungeprüft heiß trocknen oder bügeln: Hitze fixiert verbliebene Flecken dauerhaft (und schädigt Wolle/Seide/Elastan)!",
     );
+  } else if (isProRoute && input.heatCheck !== "pro-handoff") {
+    stainLogicOk = false;
+    issues.push(
+      "Auf dem Profi-Pflegeweg wird nicht nass zu Hause gewaschen — das Stück trocken und ohne Hitze mit Hinweis auf die Fleckart in die Textilreinigung geben.",
+    );
+  } else if (!isProRoute && input.heatCheck === "pro-handoff") {
+    stainLogicOk = false;
+    issues.push(
+      "Auf dem Haus-Waschweg das Textil nach dem Waschen im nassen Zustand kontrollieren, bevor es getrocknet wird.",
+    );
   }
 
   const allOk = fiberSafe && colorSafe && stainLogicOk;
   if (allOk) {
     notes.push(
-      "Stark gelöst: Etikett vorab geprüft, Fleckenchemie beachtet und erst nach erfolgreicher Fleckkontrolle trocknen.",
+      input.heatCheck === "pro-handoff"
+        ? "Stark gelöst: Etikett beachtet, nur trocken abgetupft und ohne Hitze mit Fleckhinweis an die Textilreinigung übergeben."
+        : "Stark gelöst: Etikett vorab geprüft, Fleckenchemie beachtet und erst nach erfolgreicher Fleckkontrolle trocknen.",
     );
   }
 
@@ -378,16 +409,18 @@ export function evaluateStainGoals(input: StainLabInput): readonly LabGoalStatus
       reached:
         input.caseId === "coffee-color-tablecloth" &&
         input.treatment === "color-mild" &&
+        input.heatCheck === "check-before-dry" &&
         ev.allOk,
     },
     {
       id: "route-dryclean-safe",
       label:
-        "Nicht-waschbares Textil schützen: Bei Fall 5 oder 12 (Waschbottich durchgestrichen) auf Haus-Nasswäsche verzichten und trocken zur professionellen Pflege leiten.",
+        "Nicht-waschbares Textil schützen: Bei Fall 5 oder 12 (Waschbottich durchgestrichen) auf Haus-Nasswäsche verzichten und trocken sowie ohne Hitze an die Textilreinigung übergeben.",
       reached:
         (input.caseId === "redwine-dryclean-blazer" || input.caseId === "oil-dryclean-coat") &&
         input.firstStep === "dry-pro" &&
         input.treatment === "none-pro" &&
+        input.heatCheck === "pro-handoff" &&
         ev.allOk,
     },
   ];
