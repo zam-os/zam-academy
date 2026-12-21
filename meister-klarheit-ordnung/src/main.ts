@@ -8,10 +8,8 @@ import {
 } from "./curriculum";
 import { renderFigure } from "./figures";
 import { svgIcon } from "./figures/icons";
-import { bindLab, labHtml } from "./labs";
+import { type AllLabStates, bindLab, initialLabStates, labHtml } from "./labs";
 import type { Lesson } from "./model/types";
-import { type FlowLabInput, INITIAL_FLOW_INPUT } from "./models/flow-lab";
-import { INITIAL_LAUNDRY_INPUT, type LaundryLabInput } from "./models/laundry-lab";
 import {
   completion,
   freshProgress,
@@ -42,8 +40,7 @@ const initial = loadProgress();
 let progress = initial.progress;
 let persistent = initial.persistent;
 let view: "path" | "lesson" | "reference" = "path";
-let flowLabState: FlowLabInput = { ...INITIAL_FLOW_INPUT };
-let laundryLabState: LaundryLabInput = { ...INITIAL_LAUNDRY_INPUT };
+let labStates: AllLabStates = initialLabStates();
 
 const main = document.querySelector<HTMLElement>("#main")!;
 const orders = new Map<string, number[]>();
@@ -64,8 +61,7 @@ function clearTransientUiState(): void {
   comparisons.clear();
   rubricChecks.clear();
   figureParts.clear();
-  flowLabState = { ...INITIAL_FLOW_INPUT };
-  laundryLabState = { ...INITIAL_LAUNDRY_INPUT };
+  labStates = initialLabStates();
 }
 
 function handleExternalReset(notify = true): void {
@@ -153,20 +149,27 @@ function switchView(next: typeof view): void {
 }
 
 function heroBannerSvg(): string {
-  return `<svg class="hero-svg" viewBox="0 0 340 190" role="img" aria-label="Schema der zwei Etappen in Stufe 1: Klarheit als System und Textil- & Waschmeisterschaft">
-    <rect x="0" y="0" width="340" height="190" rx="14" class="svg-canvas"/>
-    <rect x="18" y="24" width="142" height="142" rx="12" class="svg-card" stroke="var(--viz-a)" stroke-width="2"/>
-    <circle cx="89" cy="68" r="24" fill="var(--viz-a)" opacity="0.18"/>
-    <text x="89" y="75" text-anchor="middle" class="svg-big-num">LB 1</text>
-    <text x="89" y="116" text-anchor="middle" class="svg-label">Klarheit</text>
-    <text x="89" y="135" text-anchor="middle" class="svg-sub">Fluss · 5S · Reset</text>
-    <text x="89" y="152" text-anchor="middle" class="svg-sub-tiny">4 Lektionen + Labor</text>
-    <rect x="180" y="24" width="142" height="142" rx="12" class="svg-card" stroke="var(--viz-b)" stroke-width="2"/>
-    <circle cx="251" cy="68" r="24" fill="var(--viz-b)" opacity="0.18"/>
-    <text x="251" y="75" text-anchor="middle" class="svg-big-num">LB 3</text>
-    <text x="251" y="116" text-anchor="middle" class="svg-label">Textilpflege</text>
-    <text x="251" y="135" text-anchor="middle" class="svg-sub">Fasern · ISO · Dosis</text>
-    <text x="251" y="152" text-anchor="middle" class="svg-sub-tiny">4 Lektionen + Labor</text>
+  return `<svg class="hero-svg" viewBox="0 0 360 220" role="img" aria-label="Schema der vier Etappen in Stufe 2: Klarheit als System, Raumklima und Hygiene, Textil- und Waschmeisterschaft sowie Flecken, Form und Garderobe">
+    <rect x="0" y="0" width="360" height="220" rx="14" class="svg-canvas"/>
+    <rect x="14" y="14" width="160" height="90" rx="11" class="svg-card" stroke="hsl(184 65% 38%)" stroke-width="2"/>
+    <text x="28" y="38" class="svg-small-strong">LB 1 · Klarheit</text>
+    <text x="28" y="58" class="svg-sub-tiny">Fluss · 5S · 12-Min-Reset</text>
+    <text x="28" y="84" class="svg-tiny">4 Lektionen + Labor 1</text>
+
+    <rect x="186" y="14" width="160" height="90" rx="11" class="svg-card" stroke="hsl(146 60% 36%)" stroke-width="2"/>
+    <text x="200" y="38" class="svg-small-strong">LB 2 · Lebensraum</text>
+    <text x="200" y="58" class="svg-sub-tiny">Klima · Chemie · Hygiene</text>
+    <text x="200" y="84" class="svg-tiny">4 Lektionen + 2 Labore</text>
+
+    <rect x="14" y="116" width="160" height="90" rx="11" class="svg-card" stroke="hsl(230 65% 46%)" stroke-width="2"/>
+    <text x="28" y="140" class="svg-small-strong">LB 3 · Textilpflege</text>
+    <text x="28" y="160" class="svg-sub-tiny">Fasern · ISO 3758 · Dosis</text>
+    <text x="28" y="186" class="svg-tiny">4 Lektionen + Labor 3</text>
+
+    <rect x="186" y="116" width="160" height="90" rx="11" class="svg-card" stroke="hsl(34 74% 40%)" stroke-width="2"/>
+    <text x="200" y="140" class="svg-small-strong">LB 4 · Form &amp; Flecken</text>
+    <text x="200" y="160" class="svg-sub-tiny">Triage · Motten · Schrank</text>
+    <text x="200" y="186" class="svg-tiny">3 Lektionen + Labor 4</text>
   </svg>`;
 }
 
@@ -184,7 +187,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · ALLTAG &amp; LEBENSFÜHRUNG</span>
         <h1>Meister der Klarheit und Ordnung</h1>
-        <p>Stufe 1 startet mit den beiden Kern-Etappen für einen ruhigen Lebensraum und gepflegte, formstabile Kleidung: <strong>LB 1 (Klarheit als System)</strong> und <strong>LB 3 (Textil- &amp; Waschmeisterschaft)</strong> am wiederkehrenden Beispielhaushalt von Alex &amp; Sam.</p>
+        <p>Vier praxisnahe Etappen für einen gesunden, ruhigen Lebensraum und langlebige, formstabile Kleidung: <strong>LB 1 (Klarheit als System)</strong>, <strong>LB 2 (Raumklima, Hygiene &amp; sichere Chemie)</strong>, <strong>LB 3 (Textil- &amp; Waschmeisterschaft)</strong> und <strong>LB 4 (Flecken, Form &amp; Garderobe)</strong> am Beispielhaushalt von Alex &amp; Sam.</p>
         <div class="self-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe &amp; Quellen</button>
@@ -218,8 +221,8 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die interaktiven Labore in LB 1 und LB 3 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
-      <p class="small">Hinweis zum Ausbau: Weitere Etappen (LB 2 Raumklima &amp; Chemiesicherheit, LB 4 Flecken &amp; Form, LB 5 Papier &amp; Digitale Ordnung, LB 6 Mental Load) folgen in den nächsten Ausbaustufen bei stabilen Lektions-IDs. Fortschritt und eigene Texte bleiben nur lokal in diesem Browserprofil.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die fünf interaktiven Labore in LB 1 bis LB 4 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p class="small">Hinweis zum Ausbau: Stufe 3 (LB 5 Papier, Fristen &amp; Digitale Resilienz sowie LB 6 Gemeinsame Ordnung &amp; Mental Load) folgt im nächsten Ausbauschritt bei stabilen Lektions-IDs. Fortschritt und eigene Texte bleiben nur lokal in diesem Browserprofil.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -408,7 +411,7 @@ function renderLesson(): string {
     </section>
 
     ${renderFigure(lesson.figureId, figSel)}
-    ${lesson.lab ? labHtml(lesson.lab, flowLabState, laundryLabState) : ""}
+    ${lesson.lab ? labHtml(lesson.lab, labStates) : ""}
 
     <section class="panel" aria-labelledby="quiz-heading">
       <div class="panel-heading">
@@ -479,7 +482,7 @@ function renderReference(): string {
       <p>Dieses Lernpaket vermittelt praxisnahes Alltagswissen, ersetzt aber keine medizinische, psychotherapeutische oder rechtliche Beratung. Bei anhaltender starker Erschöpfung oder Trennungsschwierigkeiten wende dich frühzeitig an deine Hausarztpraxis oder eine Beratungsstelle.</p>
     </section>
     <section class="panel">
-      <h2>Quellenbasis (Stufe 1)</h2>
+      <h2>Quellenbasis (Stufen 1 &amp; 2)</h2>
       <p class="small">Die App und alle Übungen laufen vollständig offline. Verlinkte Quellen öffnen sich erst bei Klick im Browser.</p>
       <ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>
     </section>
@@ -512,7 +515,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const modal = openModal(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus Stufe 1 mit 32 Wiederholungskarten. Jede Karte verlinkt direkt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus LB 1 bis LB 4 mit 60 Wiederholungskarten (15 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <div class="self-actions">
       <button type="button" class="button accent" id="copy-zam">Satz kopieren</button>
@@ -595,16 +598,7 @@ function bindLessonEvents(): void {
   bindFigureControls();
 
   if (lesson.lab) {
-    bindLab(
-      lesson.lab,
-      main,
-      (nextFlow) => {
-        flowLabState = nextFlow;
-      },
-      (nextLaundry) => {
-        laundryLabState = nextLaundry;
-      },
-    );
+    bindLab(lesson.lab, main, labStates);
   }
 
   // Quiz

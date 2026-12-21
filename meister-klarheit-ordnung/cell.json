@@ -1,11 +1,11 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:meister-klarheit-ordnung",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Meister der Klarheit und Ordnung (ZAM Academy)",
-  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufe 1): 8 Kernlektionen in Lernbereich 1 (Klarheit als System: visuelle Ruhe, Fluss, 5S, Tagesreset, Zufluss-Kontrolle) und Lernbereich 3 (Textil- & Waschmeisterschaft nach DIN EN ISO 3758) mit 32 atomaren Entscheidungs- und Regelkarten.",
+  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufen 1 & 2): 15 Kernlektionen in LB 1 (Klarheit als System), LB 2 (Raumklima, Hygiene & sichere Reinigungschemie), LB 3 (Textil- & Waschmeisterschaft nach DIN EN ISO 3758) und LB 4 (Flecken-Triage, Formpflege & Garderobe) mit 60 atomaren Entscheidungs- und Regelkarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-20T21:00:00Z",
+  "published_at": "2026-12-21T07:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/meister-klarheit-ordnung/",
@@ -91,6 +91,51 @@
       "uri": "https://pearl.plymouth.ac.uk/bms-research/1144",
       "checked": "2026-12-20",
       "label": "Napper & Thompson (2016) · Synthetic Microplastic Fibres (PEARL)"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur",
+      "checked": "2026-12-21",
+      "label": "Umweltbundesamt · Wie lüfte ich richtig?"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/system/files/medien/4031/publikationen/240513_uba_fb_schimmelleitfaden_0.pdf",
+      "checked": "2026-12-21",
+      "label": "Umweltbundesamt (2024) · Schimmelleitfaden"
+    },
+    {
+      "uri": "https://www.who.int/publications/i/item/9789289041683",
+      "checked": "2026-12-21",
+      "label": "WHO (2009) · Indoor Air Quality: Dampness and Mould"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892924/",
+      "checked": "2026-12-21",
+      "label": "Allen et al. (2016) · CO₂, Ventilation and Cognitive Function (PMC)"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/chemikalien/wasch-reinigungsmittel/inhaltsstoffe",
+      "checked": "2026-12-21",
+      "label": "Umweltbundesamt · Inhaltsstoffe in Wasch- und Reinigungsmitteln"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
+      "checked": "2026-12-21",
+      "label": "BfR (2023) · Risiko Vergiftungsunfälle bei Kindern"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
+      "checked": "2026-12-21",
+      "label": "BfR (2020) · Schutz vor Lebensmittelinfektionen im Privathaushalt"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517580/",
+      "checked": "2026-12-21",
+      "label": "Cardinale et al. (2017) · Microbiome of Used Kitchen Sponges (PMC)"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/kleidermotte",
+      "checked": "2026-12-21",
+      "label": "Umweltbundesamt · Kleidermotten"
     }
   ],
   "atoms": [
@@ -611,6 +656,522 @@
             {
               "text": "War das Stück beim Kauf einmal besonders modern oder teuer?",
               "reason": "Verankert die Entscheidung in vergangenen Kosten statt aktuellem Nutzen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAE9566BJ2F2F8Y1E8X6",
+      "atom_uri": "urn:zam:atom:01MABMJAE9566BJ2F2F8Y1E8X6",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-raumklima-schimmel",
+      "title": "Raumklima, Stoßlüften, Taupunkt und Schimmelprävention",
+      "domain": "lebensfuehrung/lebensraum",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-2",
+          "topic_title": "Gesunder Lebensraum: Raumklima, Hygiene und sichere Reinigungschemie"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEANZK8RKDZFPT26SX2",
+          "slug": "mko-klima-stosslueften",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist kurzes Stoßlüften im Winter besser als dauerhaftes Kipplüften?",
+          "concept": "Es tauscht feuchte Luft schnell aus, ohne die Fensterlaibung stark auszukühlen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
+          "materiality": "material",
+          "sample_solution": "Gekippte Fenster kühlen die Wand rund um das Fenster aus, sodass dort rasch Kondenswasser und Schimmel entstehen (UBA).",
+          "choice_distractors": [
+            {
+              "text": "Es hält die Raumluft konstant warm und speichert alle Feuchtigkeit im Zimmer.",
+              "reason": "Verkennt den Zweck des schnellen Feuchteabtransports."
+            },
+            {
+              "text": "Es erwärmt die kalte Außenwand direkt über den Taupunkt der Sommerluft.",
+              "reason": "Verwechselt Luftaustausch mit aktiver Wandheizung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es tauscht feuchte Luft schnell aus, ohne die Fensterlaibung stark auszukühlen.",
+              "Gekippte Fenster lassen im Winter überhaupt keine Außenluft ins Zimmer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEA3XPV1DQRK6NX9D25",
+          "slug": "mko-klima-wandgrenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ab welcher relativen Luftfeuchte direkt an der kalten Wandoberfläche droht laut UBA bereits Schimmelwachstum?",
+          "concept": "Bereits ab etwa 70 bis 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
+          "materiality": "material",
+          "sample_solution": "Schimmel braucht kein sichtbares Tauwasser (100 %): Laut UBA-Schimmelleitfaden genügt längerfristig eine Oberflächenfeuchte von 70 bis 80 % (ab 80 % für viele Arten erfüllt; sicher kein Wachstum erst unter ca. 70 %).",
+          "choice_distractors": [
+            {
+              "text": "Erst ab exakt 100 Prozent Luftfeuchte bei sichtbaren Wassertropfen an der Wand.",
+              "reason": "Verwechselt die Schimmelzone (70–80 %) mit sichtbarer Tauwasserbildung (100 %)."
+            },
+            {
+              "text": "Schon ab 35 Prozent Luftfeuchte in normal beheizten trockenen Wohnräumen.",
+              "reason": "Verwechselt trockene Winterluft mit kritischer Wandfeuchte."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bereits ab etwa 70 bis 80 Prozent relativer Luftfeuchte an der Wandoberfläche.",
+              "Erst wenn sichtbare Wassertropfen mehrere Tage die Wand herunterlaufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAM09AETYV8PR7BQSH",
+          "slug": "mko-klima-waeschefeuchte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du trocknest im Winter Wäsche im Wohnzimmer. Welche drei Maßnahmen halten die Wandfeuchte unter der Schimmelgrenze?",
+          "concept": "Zimmertür geschlossen halten, ausreichend heizen und deutlich häufiger kurz stoßlüften.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
+          "materiality": "material",
+          "sample_solution": "Geschleuderte Wäsche gibt laut UBA 50 bis 200 g/h Wasser ab (Faustwert ~1,5–2 Liter je Ladung) — ohne geschlossene Tür, Heizen und häufiges Stoßlüften steigt die Wandfeuchte rasch in die 70–80-%-Schimmelzone.",
+          "choice_distractors": [
+            {
+              "text": "Heizung ganz abdrehen und das Fenster mehrere Stunden lang auf Kipp stellen.",
+              "reason": "Kombiniert kühle Raumluft mit ausgekühlter Fensterlaibung."
+            },
+            {
+              "text": "Alle Türen zu kühlen Schlafzimmern weit öffnen und überhaupt nicht lüften.",
+              "reason": "Verteilt die feuchte Luft in kalte Nebenräume, wo sie kondensiert."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEAAAMPJWDDX6MTQ9BN",
+          "slug": "mko-klima-tuer-kalt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum solltest du ein 15 °C kaltes Schlafzimmer im Winter nicht über eine offene Tür vom 21 °C warmen Wohnzimmer mitheizen?",
+          "concept": "Warme Luft kühlt dort ab und ihre relative Feuchte steigt an kalten Wänden stark an.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=raumklima-schimmel",
+          "materiality": "material",
+          "sample_solution": "Warme Wohnzimmerluft trägt viel absoluten Wasserdampf; beim Abkühlen im kälteren Zimmer überschreitet die relative Feuchte an Außenwänden leicht 80 %.",
+          "choice_distractors": [
+            {
+              "text": "Warme Luft verliert beim Durchströmen der Tür sofort ihren gesamten Wasserdampf.",
+              "reason": "Kehrt die physikalische Taupunkt-Beziehung um."
+            },
+            {
+              "text": "Offene Türen erhöhen die Oberflächentemperatur der Außenwand im Schlafzimmer sofort.",
+              "reason": "Überschätzt die Erwärmung gegenüber der zugeführten Feuchtelast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEAXFVBFAMBSX0Z8YW4",
+      "atom_uri": "urn:zam:atom:01MABMJAEAXFVBFAMBSX0Z8YW4",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-sinner-ph-reiniger",
+      "title": "Sinnerscher Kreis, 4 UBA-Grundmittel und pH-Materialschutz",
+      "domain": "lebensfuehrung/lebensraum",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sinner-ph-reiniger",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-2",
+          "topic_title": "Gesunder Lebensraum: Raumklima, Hygiene und sichere Reinigungschemie"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEABR05307GRHNMECGG",
+          "slug": "mko-sinner-ausgleich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kannst du nach dem Sinnerschen Kreis scharfe Reinigungschemie gezielt einsparen?",
+          "concept": "Durch längere Einwirkzeit und passende mechanische Hilfsmittel wie Bürste oder Mikrofasertuch.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sinner-ph-reiniger",
+          "materiality": "material",
+          "sample_solution": "Einweichen, Mikrofasertücher, Bürsten und ein Duschabzieher ersetzen laut UBA aggressive Spezialreiniger.",
+          "choice_distractors": [
+            {
+              "text": "Durch vollständigen Verzicht auf Wasser, Einwirkzeit und jedes Putztuch.",
+              "reason": "Entfernt gerade die kompensierenden Faktoren Zeit und Mechanik."
+            },
+            {
+              "text": "Indem du ausschließlich unverdünnte Essigessenz und Orangenöl einsetzt.",
+              "reason": "Von beiden DIY-Mitteln rät das UBA wegen Ätz- bzw. Allergierisiko ab."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch längere Einwirkzeit und passende mechanische Hilfsmittel wie Bürste oder Mikrofasertuch.",
+              "Indem du die Einwirkzeit streichst und stattdessen drei Reiniger kombinierst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAGKKDX33E3FT7SY4N",
+          "slug": "mko-sinner-marmor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Warum darfst du Kalkränder auf Marmor, Travertin oder Kalkstein niemals mit Zitronensäure oder Essig entfernen?",
+          "concept": "Säuren lösen den Kalk im Naturstein auf und verätzen die Oberfläche dauerhaft matt.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sinner-ph-reiniger",
+          "materiality": "material",
+          "sample_solution": "Kalkhaltige Natursteine dürfen nur mit klarem Wasser oder mildem Neutralreiniger gereinigt werden; direktes Trockenwischen beugt Kalk vor.",
+          "choice_distractors": [
+            {
+              "text": "Säuren bilden auf Marmor eine wasserfeste Schutzschicht gegen künftigen Kalk.",
+              "reason": "Verkennt die chemische Auflösung von Calciumcarbonat durch Säure."
+            },
+            {
+              "text": "Säuren entfernen auf Marmor ausschließlich Fett, aber niemals Kalkablagerungen.",
+              "reason": "Verwechselt die Wirkung von Säuren und Alkalien/Tensiden."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Säuren lösen den Kalk im Naturstein auf und verätzen die Oberfläche dauerhaft matt.",
+              "Naturstein bleibt nur durch hochkonzentrierte Essigessenz dauerhaft glänzend."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAEMA39WGK9CRS1YF0",
+          "slug": "mko-sinner-uba-set",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche vier Grundmittel genügen laut UBA für Küche und Bad statt eines vollen Putzschranks?",
+          "concept": "Allzweckreiniger, Handspülmittel, Scheuermilch und ein Zitronensäure-Sanitärreiniger.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sinner-ph-reiniger",
+          "materiality": "material",
+          "sample_solution": "Das UBA empfiehlt diese vier Mittel (bevorzugt mit Blauem Engel oder EU-Umweltzeichen) und rät von Chlor-, Desinfektions- und chemischen Rohrreinigern ab.",
+          "choice_distractors": [
+            {
+              "text": "Chlorbleiche, Essigessenz, chemischer Rohrreiniger und parfümiertes Orangenöl.",
+              "reason": "Enthält exakt die Mittel, von denen das UBA abrät."
+            },
+            {
+              "text": "Desinfektionsspray, Salzsäure, Vollwaschpulver und flüssiger Weichspüler.",
+              "reason": "Vermischt ungeeignete und riskante Produkte statt des 4-Mittel-Sets."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEAWM7MF5GAYSETS3W0",
+          "slug": "mko-sinner-fett-vs-kalk",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Auf der Dunstabzugshaube klebt hartnäckiges Kochfett. Warum hilft Zitronensäure hier kaum, Handspülmittel dagegen schon?",
+          "concept": "Säuren lösen mineralischen Kalk, während Tenside im Handspülmittel Fette und Öle emulgieren.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=sinner-ph-reiniger",
+          "materiality": "material",
+          "sample_solution": "Nach dem pH-Kompass wirken Säuren gegen Kalk und Tenside/Alkalien gegen Fette und Öle (UBA Inhaltsstoffe).",
+          "choice_distractors": [
+            {
+              "text": "Handspülmittel enthält starke Salzsäure, die Fett sofort chemisch verkohlt.",
+              "reason": "Verwechselt milde Fett-Tenside mit ätzenden anorganischen Säuren."
+            },
+            {
+              "text": "Zitronensäure wirkt nur bei eiskaltem Wasser und verliert auf Metall jede Wirkung.",
+              "reason": "Nennt eine falsche Temperaturregel statt der chemischen Stoffklasse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEAHJYMF0QN1NAS6S08",
+      "atom_uri": "urn:zam:atom:01MABMJAEAHJYMF0QN1NAS6S08",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-chemie-sicherheit",
+      "title": "Chemische Gefahrensicherheit, Rückstands-Stopp und Notfallkette",
+      "domain": "lebensfuehrung/lebensraum",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
+      "prerequisites": [
+        {
+          "atom_id": "01MABMJAEAXFVBFAMBSX0Z8YW4",
+          "type": "hard",
+          "rationale": "Sichere Gefahrengrenzen bauen auf dem pH-Kompass aus sauren und alkalischen Reinigern auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-2",
+          "topic_title": "Gesunder Lebensraum: Raumklima, Hygiene und sichere Reinigungschemie"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEAPXSG9QQ5QWETR5V5",
+          "slug": "mko-chemie-chlorgas",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches gefährliche Gas entsteht, wenn Natriumhypochlorit aus Chlorreinigern mit einem sauren WC-Reiniger zusammentrifft?",
+          "concept": "Giftiges Chlorgas, das Atemwege und Lunge schwer verätzen kann.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Das UBA warnt ausdrücklich vor der Reaktion von Natriumhypochlorit mit sauren Reinigern zu Chlorgas (Cl₂); mit Ammoniak entstehen zudem giftige Chloramine.",
+          "choice_distractors": [
+            {
+              "text": "Geruchloser Sauerstoff, der die Raumluft im Bad spürbar verbessert.",
+              "reason": "Verwechselt giftiges Chlorgas mit harmlosem Luftsauerstoff."
+            },
+            {
+              "text": "Reiner Stickstoff, der nur auf Marmor leichte Flecken hinterlässt.",
+              "reason": "Unterschätzt die akute Gesundheitsgefahr für Atemwege und Lunge."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Giftiges Chlorgas, das Atemwege und Lunge schwer verätzen kann.",
+              "Harmloser Wasserdampf, der lediglich die Kalklösung beschleunigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAN0BZMZAT66TZ9YY2",
+          "slug": "mko-chemie-rueckstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Im WC-Becken oder Putzschwamm ist ein unbekannter Reiniger-Rückstand. Was ist die einzig sichere Erstentscheidung?",
+          "concept": "Stopp, kein weiteres Mittel auftragen, erst gründlich klar spülen und ein frisches Tuch nehmen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Auch Rückstände im Schwamm oder Becken können mit einem zweiten Mittel gefährliche Gase freisetzen — Sicherheit geht immer vor Reinigungsleistung.",
+          "choice_distractors": [
+            {
+              "text": "Sofort Essigessenz darüber gießen, um jeden unbekannten Rückstand zu neutralisieren.",
+              "reason": "Säure auf unbekanntem Chlorrest erzeugt sofort giftiges Chlorgas."
+            },
+            {
+              "text": "Dasselbe Tuch kurz ausschütteln und direkt ein stärkeres Bleichgel anwenden.",
+              "reason": "Verschleppt den Rückstand unmittelbar in das nächste Mittel."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stopp, kein weiteres Mittel auftragen, erst gründlich klar spülen und ein frisches Tuch nehmen.",
+              "Einen zweiten Reiniger sparsam nachgießen und anschließend rasch wegschrubben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEA6Y7SFA6FT69YJV43",
+          "slug": "mko-chemie-notfall",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Nach versehentlichem Mischen im Bad steigt stechender Geruch auf und löst Husten aus. Wie lautet die richtige Notfallkette?",
+          "concept": "Sofort hinaus, nicht zurückgehen, Tür zu; bei Atemnot 112, sonst GIZ anrufen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Gas nicht einatmen, Raum sofort verlassen, Tür schließen und nur sicher von außen lüften. Bei Atemnot oder Augenkontakt (Auge sofort mindestens 10–15 Minuten unter fließendem Wasser spülen!) sofort 112 wählen; zur Einschätzung das Giftinformationszentrum (GIZ) anrufen, Originalverpackungen bereithalten, kein Erbrechen auslösen.",
+          "choice_distractors": [
+            {
+              "text": "Im Bad bleiben, Fenster kippen und das Becken mit heißem Wasser weiter auswischen.",
+              "reason": "Erhöht die gefährliche Gasaufnahme in den Atemwegen."
+            },
+            {
+              "text": "Die Tür schließen, eine Stunde abwarten und bei Husten erst später anrufen.",
+              "reason": "Verzögert lebenswichtige Hilfe bei Reizgas-Exposition."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEAPV3K014A8Y0CQ694",
+          "slug": "mko-chemie-umfuellen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum dürfen flüssige Haushaltsreiniger laut BfR niemals in leere Getränkeflaschen umgefüllt werden?",
+          "concept": "Wegen akuter Verwechslungs- und Vergiftungsgefahr besonders für Kinder und Gäste.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=chemie-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Das BfR empfiehlt, Reiniger ausschließlich in der beschrifteten Originalverpackung kindersicher außer Reichweite aufzubewahren.",
+          "choice_distractors": [
+            {
+              "text": "Wegen der raschen Zersetzung von Tensiden in Kunststoff-Getränkeflaschen.",
+              "reason": "Verkennt die schwere Vergiftungsgefahr durch Verwechslung."
+            },
+            {
+              "text": "Wegen fehlender Haltbarkeit von Reinigern außerhalb schwerer Glasflaschen.",
+              "reason": "Nennt eine unzutreffende Lagerregel statt des Verwechslungsschutzes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEABM1F8T2EEH5BRYPK",
+      "atom_uri": "urn:zam:atom:01MABMJAEABM1F8T2EEH5BRYPK",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-gezielte-hygiene",
+      "title": "Gezielte Hygiene (Targeted Hygiene) in Küche und Bad",
+      "domain": "lebensfuehrung/lebensraum",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDXR9Y04QED90BB5D7",
+          "type": "hard",
+          "rationale": "Gezielte Spüllappen- und Infekthygiene nutzt die 60-°C-Vollwaschpulver-Strategie."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-2",
+          "topic_title": "Gesunder Lebensraum: Raumklima, Hygiene und sichere Reinigungschemie"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEA9AHSZBQ7QXBJ15JX",
+          "slug": "mko-hygiene-schwamm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Lösung schlägt das Auskochen oder Erhitzen alter Küchenschwämme in der Mikrowelle hygienisch deutlich?",
+          "concept": "Waschbare Spüllappen gut trocknen und regelmäßig bei 60 °C mit Vollwaschpulver waschen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
+          "materiality": "material",
+          "sample_solution": "In der Beobachtungsstudie von Cardinale et al. (2017) zeigten selbstberichtet gereinigte Schwämme keine geringere Gesamtkeimzahl; BfR und BZgA/BIÖG empfehlen daher trocknende Lappen mit regelmäßiger 60-°C-Vollwaschpulver-Wäsche.",
+          "choice_distractors": [
+            {
+              "text": "Den Schwamm luftdicht in einer feuchten Box neben der Spüle aufbewahren.",
+              "reason": "Schafft genau das feuchte Milieu für massives Bakterienwachstum."
+            },
+            {
+              "text": "Einmal monatlich Desinfektionsspray auf den trockenen Küchenboden sprühen.",
+              "reason": "Verfehlt den eigentlichen Keimknoten Spüllappen vollständig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Waschbare Spüllappen gut trocknen und regelmäßig bei 60 °C mit Vollwaschpulver waschen.",
+              "Denselben feuchten Schwamm monatelang liegen lassen und gelegentlich kalt ausspülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAQVQ7RMRVJZC2T7PN",
+          "slug": "mko-hygiene-targeted",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist das Grundprinzip der gezielten Hygiene (Targeted Hygiene) im normalen Privathaushalt?",
+          "concept": "Keime gezielt an echten Übertragungsknoten stoppen statt trockene Wohnflächen zu desinfizieren.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
+          "materiality": "material",
+          "sample_solution": "Händewaschen, Trennung roher Lebensmittel, saubere Spüllappen und Sanitär bei Krankheit schützen wirksam; Desinfektionsmittel auf Böden sind laut UBA und BZgA/BIÖG überflüssig.",
+          "choice_distractors": [
+            {
+              "text": "Auf Händewaschen verzichten, solange das Wohnzimmer täglich desinfiziert wird.",
+              "reason": "Kehrt die Bedeutung des wichtigsten Übertragungsknotens um."
+            },
+            {
+              "text": "Hygieneregeln erst dann beachten, wenn ein Krankenhausaufenthalt bevorsteht.",
+              "reason": "Vernachlässigt einfache Alltagsknoten wie Rohfleisch und Spüllappen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keime gezielt an echten Übertragungsknoten stoppen statt trockene Wohnflächen zu desinfizieren.",
+              "Alle Möbel, Böden und Türen wöchentlich mit chemischen Desinfektionsmitteln behandeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAP896TX7Z569W1TCV",
+          "slug": "mko-hygiene-kreuzkontamination",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie reduzierst du beim Kochen das Risiko einer Kreuzkontamination zwischen rohem Geflügel und frischem Salat?",
+          "concept": "Bretter und Messer trennen, Hände mit Seife waschen, Geräte heiß mit Spülmittel reinigen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
+          "materiality": "material",
+          "sample_solution": "Das BfR empfiehlt strikt getrennte Bretter/Messer für rohes Fleisch und Rohkost, gründliches Händewaschen mit Seife unter fließendem Wasser sowie sofortiges Reinigen von Brettern und Messern mit heißem Wasser und Spülmittel.",
+          "choice_distractors": [
+            {
+              "text": "Dasselbe Schneidbrett kurz mit einem trockenen Geschirrtuch abwischen und weiterverwenden.",
+              "reason": "Überträgt Keime direkt vom Brett und über das Tuch auf den Salat."
+            },
+            {
+              "text": "Rohes Geflügel erst unter kaltem Wasser abspülen, damit Keime im ganzen Becken verteilt werden.",
+              "reason": "Spritzwasser verbreitet Keime über Spüle und Arbeitsfläche."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEA98SM6MTWVZX6E0SQ",
+          "slug": "mko-hygiene-infekt-tuecher",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Im Haushalt tritt ein ansteckender Magen-Darm-Infekt auf. Worauf achtest du bei Handtüchern, WC-Flächen und Wäsche?",
+          "concept": "Eigene Handtücher, getrennte Tücher für WC-Flächen und 60-°C-Wäsche mit Vollwaschpulver.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=gezielte-hygiene",
+          "materiality": "material",
+          "sample_solution": "Bei akuten Infekten empfiehlt die BZgA/BIÖG konsequentes Händewaschen, getrennte Handtücher, strikt getrennte WC-Tücher und mindestens 60 °C mit bleichmittelhaltigem Vollwaschpulver.",
+          "choice_distractors": [
+            {
+              "text": "Gemeinsame Handtücher weiter nutzen und alles bei 20 °C im Kurzprogramm waschen.",
+              "reason": "Fördert Schmierinfektionen im Haushalt."
+            },
+            {
+              "text": "Mit dem gereinigten WC-Lappen direkt danach den Esstisch in der Küche abwischen.",
+              "reason": "Bricht die strikte Zonentrennung zwischen Sanitär und Küche."
             }
           ]
         }
@@ -1138,6 +1699,407 @@
             {
               "text": "Die Maschine heizt bei voller Trommel im Wollprogramm automatisch auf 60 °C hoch.",
               "reason": "Die Programmbeladung ändert nicht die gewählte Temperatur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEAP5DHGBFWV21E5E4R",
+      "atom_uri": "urn:zam:atom:01MABMJAEAP5DHGBFWV21E5E4R",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-flecken-triage",
+      "title": "Flecken-Triage nach Stoffklasse, Pflegeetikett und Hitzekontrolle",
+      "domain": "lebensfuehrung/textilpflege",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=flecken-triage",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDW2ARX944TFWF39QK",
+          "type": "hard",
+          "rationale": "Jede Flecken-Triage beginnt zwingend mit dem Wasch- und Bleich-Check am Pflegeetikett."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-4",
+          "topic_title": "Kleidung dauerhaft in Form halten: Flecken, Pflege und Garderobe"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEAWD50QX77YKZD2WDR",
+          "slug": "mko-fleck-blut-kalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Frischer Blutfleck auf einem waschbaren Baumwollhemd: Mit welcher Wassertemperatur beginnst du — und warum?",
+          "concept": "Sofort kalt ausspülen, weil Wärme Eiweiß gerinnen lässt und dauerhaft fixiert.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=flecken-triage",
+          "materiality": "material",
+          "sample_solution": "Eiweißflecken (Blut, Ei, Milch) dürfen erst kalt ausgespült werden; warmes Wasser denaturiert die Proteine und brennt den Fleck in die Faser.",
+          "choice_distractors": [
+            {
+              "text": "Erst heiß trocknen und den trockenen Fleck danach kräftig ausreiben.",
+              "reason": "Hitze fixiert Eiweiß und Reiben zerstört die Faserstruktur."
+            },
+            {
+              "text": "Ohne Ausspülen sofort mit heißem Dampfbügeleisen bei 210 °C vorbehandeln.",
+              "reason": "Brennt den Eiweißfleck irreversibel ins Gewebe ein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort kalt ausspülen, weil Wärme Eiweiß gerinnen lässt und dauerhaft fixiert.",
+              "Sofort möglichst heiß bei 60 °C ausspülen, damit das Blut schnell zerfällt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAKNVC48VC350MGVPY",
+          "slug": "mko-fleck-nicht-waschen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Auf einem gefütterten Woll-Blazer mit durchgestrichenem Waschbottich landet Rotwein. Wie handelst du sofort?",
+          "concept": "Nur vorsichtig trocken abtupfen und ohne Haus-Nassbehandlung in die Textilreinigung geben.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=flecken-triage",
+          "materiality": "material",
+          "sample_solution": "Ein durchgestrichener Waschbottich verbietet jede Nassbehandlung zu Hause, weil Futter und Oberstoff sonst irreversibel verziehen.",
+          "choice_distractors": [
+            {
+              "text": "Den Blazer sofort bei 40 °C mit Sauerstoffbleiche in der Maschine vorwaschen.",
+              "reason": "Ignoriert Waschverbot und zerstört Wolle sowie Passform."
+            },
+            {
+              "text": "Salz mit heißem Wasser einreiben und den Blazer auf der Heizung trocknen.",
+              "reason": "Verursacht Wasserränder, Verzug und Faseraufrauung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur vorsichtig trocken abtupfen und ohne Haus-Nassbehandlung in die Textilreinigung geben.",
+              "Kräftig mit Wasser und Fleckensalz ausreiben, bis nichts mehr zu sehen ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAMMGPVQ0MC8Q6YYR7",
+          "slug": "mko-fleck-fett-tensid",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum reicht kaltes Wasser allein bei einem frischen Olivenölfleck auf Baumwolle nicht aus — und was hilft vor dem Waschen?",
+          "concept": "Wasser löst kein Fett; eine sanfte Vorbehandlung mit Tensiden wie Spülmittel oder Gallseife löst das Öl.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=flecken-triage",
+          "materiality": "material",
+          "sample_solution": "Einen Tropfen flüssiges Spülmittel oder Gallseife sanft eintupfen (nicht kräftig reiben), kurz einwirken lassen und dann nach Etikett waschen.",
+          "choice_distractors": [
+            {
+              "text": "Fettflecken verschwinden am sichersten durch langes Trocknen im heißen Wäschetrockner.",
+              "reason": "Hitze backt Ölrückstände tiefer in das Gewebe ein."
+            },
+            {
+              "text": "Kaltes Wasser reicht immer aus, solange man das Gewebe kräftig gegeneinander reibt.",
+              "reason": "Wasser emulgiert kein Öl und Reiben beschädigt die Faser."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEA43TZ32EF05X55H2Z",
+          "slug": "mko-fleck-hitzekontrolle",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum solltest du ein fleckiges Kleidungsstück nach dem Waschen immer vor dem Trockner oder Bügeln kontrollieren?",
+          "concept": "Hohe Trockner- oder Bügelhitze brennt verbliebene Fleckenreste dauerhaft in die Faser ein.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=flecken-triage",
+          "materiality": "material",
+          "sample_solution": "Ist der Fleck im nassen Zustand noch sichtbar, lässt sich die schonende Behandlung wiederholen — nach dem Heißtrocknen ist er oft nicht mehr entfernbar.",
+          "choice_distractors": [
+            {
+              "text": "Hohe Trocknerhitze bleicht verbliebene Flecken zuverlässig ohne Waschmittel aus.",
+              "reason": "Kehrt die thermische Fixierung von Flecken um."
+            },
+            {
+              "text": "Nasse Kleidung darf grundsätzlich nie vor dem Trocknen angesehen werden.",
+              "reason": "Verzichtet auf die entscheidende Sichtkontrolle vor Hitzeeinwirkung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEAM8AKFNPST45M9KAW",
+      "atom_uri": "urn:zam:atom:01MABMJAEAM8AKFNPST45M9KAW",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-mechanik-trocknen-lagern",
+      "title": "Mechanischer Waschschutz, Form-Trocknen und Mottenschutz",
+      "domain": "lebensfuehrung/textilpflege",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mechanik-trocknen-lagern",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDBSWEQMMWVJBGRHB9",
+          "type": "hard",
+          "rationale": "Waschvorbereitung, Lüften und Mottenschutz richten sich nach Faserart und Keratinanteil."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-4",
+          "topic_title": "Kleidung dauerhaft in Form halten: Flecken, Pflege und Garderobe"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEACV5417Q2JWNFF5JH",
+          "slug": "mko-form-waschschutz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Welche Vorbereitung vor dem Waschen verhindert kleine Löcher in T-Shirts und Abrieb an dunklen Jeans?",
+          "concept": "Reißverschlüsse und Haken schließen, Dunkles auf links drehen und Feines ins Wäschenetz legen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mechanik-trocknen-lagern",
+          "materiality": "material",
+          "sample_solution": "Offene Metallzähne schlagen Löcher in dünne Stoffe; auf links drehen schützt Farben und Drucke vor Trommelreibung.",
+          "choice_distractors": [
+            {
+              "text": "Knöpfe fest zuknöpfen und offene Haken lose mit feinem Strick zusammen waschen.",
+              "reason": "Geschlossene Knöpfe reißen aus und offene Haken ziehen Fäden."
+            },
+            {
+              "text": "Dunkle Jeans mit doppelter Dosis Vollwaschpulver immer rechts herum waschen.",
+              "reason": "Bleiche und direkte Außenreibung lassen dunkle Jeans rasch altern."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reißverschlüsse und Haken schließen, Dunkles auf links drehen und Feines ins Wäschenetz legen.",
+              "Alle Reißverschlüsse weit öffnen und die höchste Schleuderdrehzahl wählen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEA9YZ0482F13CC3ANC",
+          "slug": "mko-form-motten-uba",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Textilien greifen Kleidermottenlarven laut UBA an — und was zieht sie besonders an?",
+          "concept": "Keratinhaltige Fasern wie Wolle, besonders wenn Schweiß oder Hautschuppen daran haften.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mechanik-trocknen-lagern",
+          "materiality": "material",
+          "sample_solution": "Laut UBA verursachen nur die Larven Schäden an Keratin (Wolle, Haare, Federn; nicht reine Baumwolle) — Saison-Wolle daher stets sauber gewaschen und dicht verpackt lagern.",
+          "choice_distractors": [
+            {
+              "text": "Erwachsene Motten fressen vor allem nasse Polyester-Sportshirts auf der Leine.",
+              "reason": "Erwachsene Falter fressen nicht und Polyester enthält kein Keratin."
+            },
+            {
+              "text": "Mottenlarven meiden getragene Wolle und befallen nur unbehandeltes Leinen.",
+              "reason": "Kehrt die Keratin- und Geruchspräferenz der Larven um."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keratinhaltige Fasern wie Wolle, besonders wenn Schweiß oder Hautschuppen daran haften.",
+              "Ausschließlich frisch gewaschene reine Baumwolle in dicht verschlossenen Beuteln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEA4SNVV7PQB24SY2QP",
+          "slug": "mko-form-buegelstufen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Höchsttemperaturen der Bügeleisensohle gelten nach aktueller DIN EN ISO 3758:2024-04 für einen, zwei und drei Punkte?",
+          "concept": "Ein Punkt maximal 120 °C, zwei Punkte maximal 160 °C, drei Punkte maximal 210 °C.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mechanik-trocknen-lagern",
+          "materiality": "material",
+          "sample_solution": "Die aktuelle Normfassung (GINETEX) nennt 120 / 160 / 210 °C als Sohlen-Höchsttemperaturen; ein durchgestrichenes Bügeleisen verbietet das Bügeln ganz.",
+          "choice_distractors": [
+            {
+              "text": "Ein Punkt maximal 60 °C, zwei Punkte maximal 90 °C, drei Punkte maximal 120 °C.",
+              "reason": "Verwechselt Wasch- mit Bügeleisensohlen-Temperaturen."
+            },
+            {
+              "text": "Ein Punkt maximal 180 °C, zwei Punkte maximal 240 °C, drei Punkte maximal 300 °C.",
+              "reason": "Deutlich zu hoch und gefährlich für Synthetik und Proteinfasern."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEA8B3T1H45SQ245EY7",
+          "slug": "mko-form-lueften-wolle",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein Wollpullover wurde einen Bürotag lang getragen und hat keinen Fleck. Warum ist Auslüften besser als sofortiges Waschen?",
+          "concept": "Wolle baut Gerüche an der Luft gut ab, und selteneres Waschen schützt Form und Faser.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mechanik-trocknen-lagern",
+          "materiality": "material",
+          "sample_solution": "Laitala et al. (2018) zeigen, dass Wolle deutlich seltener gewaschen werden muss als Synthetik — jeder unnötige Waschgang erhöht Pilling und Verschleiß.",
+          "choice_distractors": [
+            {
+              "text": "Wolle muss nach jedem Tragen sofort bei 60 °C gewaschen werden, sonst verfilzt sie.",
+              "reason": "Gerade unnötige heiße Waschgänge lassen Wolle verfilzen."
+            },
+            {
+              "text": "Auslüften zerstört die Keratinschuppen schneller als häufiges Schleudern.",
+              "reason": "Kehrt den mechanischen Verschleiß von Waschgängen um."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABMJAEA7CS0K043MPMRXDQZ",
+      "atom_uri": "urn:zam:atom:01MABMJAEA7CS0K043MPMRXDQZ",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-garderoben-workflow",
+      "title": "Modulare Garderobe, Einräum-Reibung und geschlossener Wäsche-Kreislauf",
+      "domain": "lebensfuehrung/textilpflege",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=garderoben-workflow",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QD9VVR8SZ415M091RZ",
+          "type": "hard",
+          "rationale": "Saison-Kern und freier Platz im Schrank wenden Zufluss-Kontrolle auf Kleidung an."
+        },
+        {
+          "atom_id": "01MABMJAEAM8AKFNPST45M9KAW",
+          "type": "hard",
+          "rationale": "Der geschlossene Kreislauf verbindet formstabiles Trocknen und mottensichere Saisonboxen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-4",
+          "topic_title": "Kleidung dauerhaft in Form halten: Flecken, Pflege und Garderobe"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABMJAEAT1GJ310PH293T5SC",
+          "slug": "mko-garderobe-luft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum helfen 20 bis 30 Prozent freier Platz im aktiven Saison-Schrank direkt gegen den „Wäschestuhl“?",
+          "concept": "Bügel und Fächer klemmen nicht, sodass Einräumen vom Ständer kaum noch Reibung erzeugt.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=garderoben-workflow",
+          "materiality": "material",
+          "sample_solution": "Wenn jedes Stück ohne Quetschen Platz findet, wandert trockene Wäsche in unter fünf Minuten direkt vom Ständer in den Schrank statt auf Zwischenstapel.",
+          "choice_distractors": [
+            {
+              "text": "Ein randvoller Schrank presst gefaltete Hemden glatt und verhindert Knitter vollständig.",
+              "reason": "Überstopfte Schränke verursachen gerade Knitter und Einräum-Reibung."
+            },
+            {
+              "text": "Leerer Platz im Schrank macht jede Vorsortierung vor dem Waschen dauerhaft überflüssig.",
+              "reason": "Ersetzt nicht die 3 Vorsortier-Körbe am Ausziehort."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bügel und Fächer klemmen nicht, sodass Einräumen vom Ständer kaum noch Reibung erzeugt.",
+              "Kleidung trocknet im freien Schrank automatisch ohne vorheriges Aufhängen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAKHPFRCSY8SACH5A9",
+          "slug": "mko-garderobe-haken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Wohin gehört einmal getragene, noch frische Kleidung wie ein Wollpullover statt auf einen wachsenden Kleiderstuhl?",
+          "concept": "Auf eine feste Lüfthaken-Leiste mit kleinem WIP-Limit statt auf einen Stuhl-Stapel.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=garderoben-workflow",
+          "materiality": "material",
+          "sample_solution": "Zwei bis drei feste Haken lassen die Kleidung auslüften, halten sie knitterfrei und begrenzen den Bestand sichtbar.",
+          "choice_distractors": [
+            {
+              "text": "Ungesichtet zurück zwischen verschwitzte Sportsachen auf dem Boden stapeln.",
+              "reason": "Überträgt Geruch und Feuchtigkeit auf saubere Oberbekleidung."
+            },
+            {
+              "text": "Sofort ohne Fleck bei 60 °C waschen, damit abends nichts mehr im Zimmer hängt.",
+              "reason": "Führt zu unnötigem Faserverschleiß und Energieverbrauch."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf eine feste Lüfthaken-Leiste mit kleinem WIP-Limit statt auf einen Stuhl-Stapel.",
+              "Direkt zerknüllt ganz unten in den geschlossenen Schmutzwäsche-Korb."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABMJAEAPBKXN91MTWEP30CZ",
+          "slug": "mko-garderobe-saisonbox",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie trennst du Winter- und Sommerkleidung, damit der Schrank luftig bleibt und Wolle schadlos überdauert?",
+          "concept": "Außer-Saison-Teile sauber gewaschen, trocken und beschriftet in eine geschützte Saisonbox lagern.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=garderoben-workflow",
+          "materiality": "material",
+          "sample_solution": "So bleiben im Schrank nur passende Stücke der aktuellen Saison (20–30 % Luft), und gewaschene Wolle ist in der dichten Box zugleich vor Kleidermottenlarven geschützt.",
+          "choice_distractors": [
+            {
+              "text": "Ungewaschene Winterpullover ganz hinten in den vollen Schrank pressen.",
+              "reason": "Erhöht Einräum-Reibung und lockt Kleidermottenlarven an."
+            },
+            {
+              "text": "Am Saisonende jedes Jahr alle Winterstücke weggeben und im Herbst neu kaufen.",
+              "reason": "Widerspricht langlebiger, ressourcenschonender Garderobenpflege."
+            }
+          ]
+        },
+        {
+          "id": "01MABMJAEAEGEE3RJFNT2HJTZN",
+          "slug": "mko-garderobe-kein-zwang",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum ist eine starre Minimalismus-Grenze wie 15 Kleidungsstücke im Jahr für viele Erwachsene kontraproduktiv?",
+          "concept": "Bei wechselndem Wetter, Beruf und Sport führt künstlicher Mangel sogar zu mehr halbvollen Waschgängen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=garderoben-workflow",
+          "materiality": "material",
+          "sample_solution": "Entscheidend ist keine starre Stückzahl, sondern ein passender, kombinierbarer Saison-Kern mit geringer Einräum-Reibung und gut gepflegten Grundteilen.",
+          "choice_distractors": [
+            {
+              "text": "Man braucht mindestens 150 Kleidungsstücke, um Waschmaschinen überhaupt voll zu beladen.",
+              "reason": "Überzieht ins andere Extrem überfüllter Kleiderschränke."
+            },
+            {
+              "text": "Kleidungsstücke halten nur dann lange, wenn sie das ganze Jahr offen im Schrank hängen.",
+              "reason": "Verkennt den Nutzen sauberer saisonaler Lagerung."
             }
           ]
         }

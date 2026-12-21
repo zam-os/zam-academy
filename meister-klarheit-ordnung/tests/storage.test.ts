@@ -40,13 +40,13 @@ describe("two-tab privacy reset isolation", () => {
       }
     }
     expect(tab1.save(state1)).toEqual({ persistent: true, staleReset: false });
-    expect(completion(state1).completed).toBe(8);
-    expect(Object.keys(state1.drafts)).toHaveLength(16);
+    expect(completion(state1).completed).toBe(LESSONS.length);
+    expect(Object.keys(state1.drafts)).toHaveLength(LESSONS.length * 2);
 
     // Tab 2 opens and holds the full snapshot in memory
     const state2 = tab2.load().progress;
-    expect(completion(state2).completed).toBe(8);
-    expect(Object.keys(state2.drafts)).toHaveLength(16);
+    expect(completion(state2).completed).toBe(LESSONS.length);
+    expect(Object.keys(state2.drafts)).toHaveLength(LESSONS.length * 2);
 
     // Tab 1 clicks "Alles löschen"
     expect(tab1.reset()).toBe(true);

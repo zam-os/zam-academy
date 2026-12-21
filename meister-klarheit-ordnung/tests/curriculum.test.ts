@@ -30,19 +30,26 @@ const PINNED_IDS = [
   "fluss-und-wip",
   "tagesreset-notfall",
   "entruempeln-zufluss",
+  "raumklima-schimmel",
+  "sinner-ph-reiniger",
+  "chemie-sicherheit",
+  "gezielte-hygiene",
   "faserkunde-alltag",
   "pflegeetikett-iso-3758",
   "waschmittel-dosierung",
   "sortieren-temperatur-maschine",
+  "flecken-triage",
+  "mechanik-trocknen-lagern",
+  "garderoben-workflow",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 8 semantic lesson IDs for Stufe 1", () => {
+  it("pins all 15 semantic lesson IDs across LB 1 to LB 4 (Stufen 1 & 2)", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(8);
-    expect(STAGES.map((s) => s.lb)).toEqual([1, 3]);
+    expect(CORE_LESSONS).toHaveLength(15);
+    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4]);
   });
 
   it("ensures every lesson has figure, quiz, workshop, two task levels and valid sources", () => {
@@ -60,7 +67,6 @@ describe("curriculum & German learner-text conventions", () => {
 
       expect(lesson.workshop.entries.length).toBeGreaterThanOrEqual(4);
       if (lesson.workshop.kind === "timeline") {
-        // Timeline entries must never leak answer numbers like "1. ..."
         for (const entry of lesson.workshop.entries) {
           expect(entry.text).not.toMatch(/^\d+\./);
         }
@@ -79,7 +85,6 @@ describe("curriculum & German learner-text conventions", () => {
           lesson.workshop.entries.map((_, i) => i),
           `${lesson.id}:work`,
         );
-        // Selecting only the first displayed case must highlight "Fall 1 ●"
         const firstOnly = lesson.workshop.entries.map(() => -1);
         firstOnly[displayOrder[0]] = 0;
         const svg = renderWorkshopViz(lesson, firstOnly, null, displayOrder);
@@ -102,7 +107,7 @@ describe("curriculum & German learner-text conventions", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(TERMS.length).toBeGreaterThanOrEqual(8);
+    expect(TERMS.length).toBeGreaterThanOrEqual(12);
   });
 
   it("avoids retired words, outdated ISO 3758 ironing temps, and decimal points in German prose", () => {
@@ -170,7 +175,7 @@ describe("coverage.json & cell.json contracts", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(LESSONS.length);
     const totalCards = cell.atoms.reduce((sum, atom) => sum + atom.practice_items.length, 0);
-    expect(totalCards).toBe(32);
+    expect(totalCards).toBe(60);
 
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const seenIds = new Set<string>();
@@ -185,7 +190,9 @@ describe("coverage.json & cell.json contracts", () => {
       expect(atom.typical_age_min).toBe(18);
       expect(atom.curricula[0]?.provider).toBe("zam-academy");
       expect(atom.curricula[0]?.subject).toBe("meister-klarheit-ordnung");
-      expect(["etappe-1", "etappe-3"]).toContain(atom.curricula[0]?.topic_code);
+      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4"]).toContain(
+        atom.curricula[0]?.topic_code,
+      );
       expect(atom.practice_items.length).toBeGreaterThanOrEqual(2);
       expect(atom.practice_items.length).toBeLessThanOrEqual(4);
       atomLinks.add(atom.source_link);
@@ -215,9 +222,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     }
 
-    // All 40 ULIDs must carry independent random entropy (not monotonic increments)
-    expect(seenIds.size).toBe(40);
-    expect(entropyPrefixes.size).toBe(40);
+    // All 75 ULIDs (15 atoms + 60 cards) must carry independent random entropy
+    expect(seenIds.size).toBe(75);
+    expect(entropyPrefixes.size).toBe(75);
 
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);
@@ -233,8 +240,8 @@ describe("storage, deep links & workshop helpers", () => {
   });
 
   it("parses valid deep links and ignores malformed values", () => {
-    expect(parseTrainingDeepLink("#lesson=fluss-und-wip&level=2")).toEqual({
-      lessonId: "fluss-und-wip",
+    expect(parseTrainingDeepLink("#lesson=chemie-sicherheit&level=2")).toEqual({
+      lessonId: "chemie-sicherheit",
       level: 2,
     });
     expect(parseTrainingDeepLink("#view=reference")).toEqual({ view: "reference" });

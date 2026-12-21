@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · MEISTER DER KLARHEIT UND ORDNUNG (WELTWISSEN · STUFE 1)
+ZAM ACADEMY · MEISTER DER KLARHEIT UND ORDNUNG (WELTWISSEN · STUFEN 1 & 2)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,13 +77,15 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Umfang dieser Stufe 1:
+Umfang der Stufen 1 und 2 (15 Kernlektionen, 5 Hauptlabore):
 - Lernbereich 1: Klarheit als System (4 Lektionen + Fluss- & Ausfalltag-Labor)
+- Lernbereich 2: Raumklima, Hygiene & sichere Reinigungschemie (4 Lektionen + Raumklima- & Chemie-Labor)
 - Lernbereich 3: Textil- & Waschmeisterschaft (4 Lektionen + Pflegeetikett- & Dosier-Labor)
+- Lernbereich 4: Flecken, Form & Garderobe (3 Lektionen + 12-Faelle-Flecken-Triage)
 
 Behalten mit ZAM: Die Zelle "Meister der Klarheit und Ordnung (ZAM Academy)"
-ist im Academy-Katalog verfuegbar. Jede Karte fuehrt direkt zur passenden
-Lektion.
+(60 atomare Karten) ist im Academy-Katalog verfuegbar. Jede Karte fuehrt
+direkt zur passenden Lektion.
 ========================================================================
 `;
 writeFileSync(join(bundleDir, "README-START.txt"), readmeTxt, "utf8");
