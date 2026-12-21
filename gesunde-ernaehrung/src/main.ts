@@ -150,7 +150,7 @@ function switchView(next: typeof view): void {
 }
 
 function heroBannerSvg(): string {
-  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über Stufe 2 (Lernbereich 1 bis 4 aktiv: Energie, Mikronährstoffe und Grenzen, Einkauf und Budget sowie Feierabendküche und BfR-Sicherheit) und den geplanten Ausbau in Stufe 3">
+  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über den Vollausbau (Lernbereich 1 bis 6 aktiv: Energie, Mikronährstoffe und Grenzen, Einkauf und Budget, Alltagsküche und BfR-Sicherheit, 1 000 Tage und Kindersicherheit sowie Familientisch und Responsive Feeding)">
     <rect x="0" y="0" width="388" height="276" rx="14" class="svg-canvas"/>
     <rect x="12" y="12" width="176" height="78" rx="10" class="svg-card" stroke="hsl(142 62% 36%)" stroke-width="2.4"/>
     <text x="24" y="34" class="svg-small-strong">LB 1 · Energie</text>
@@ -172,15 +172,15 @@ function heroBannerSvg(): string {
     <text x="212" y="142" class="svg-sub-tiny">15-Min.-Küche · BfR-Schutz</text>
     <text x="212" y="162" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 1 Labor</text>
 
-    <rect x="12" y="188" width="176" height="74" rx="10" class="svg-card" opacity="0.72"/>
+    <rect x="12" y="188" width="176" height="74" rx="10" class="svg-card" stroke="hsl(312 66% 42%)" stroke-width="2.4"/>
     <text x="24" y="210" class="svg-small-strong">LB 5 · 1 000 Tage</text>
     <text x="24" y="228" class="svg-sub-tiny">Beikost · Honig · Nüsse</text>
-    <text x="24" y="248" class="svg-sub-tiny">Geplant · Stufe 3</text>
+    <text x="24" y="248" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 3 Lekt. + 1 Labor</text>
 
-    <rect x="200" y="188" width="176" height="74" rx="10" class="svg-card" opacity="0.72"/>
+    <rect x="200" y="188" width="176" height="74" rx="10" class="svg-card" stroke="hsl(174 68% 36%)" stroke-width="2.4"/>
     <text x="212" y="210" class="svg-small-strong">LB 6 · Familientisch</text>
     <text x="212" y="228" class="svg-sub-tiny">Satter · Picky Eating · Takt</text>
-    <text x="212" y="248" class="svg-sub-tiny">Geplant · Stufe 3</text>
+    <text x="212" y="248" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 1 Labor</text>
   </svg>`;
 }
 
@@ -198,7 +198,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · GESUNDHEIT &amp; ENERGIE</span>
         <h1>Gesunde Ernährung</h1>
-        <p>Gesunde Ernährung zuerst als zuverlässige eigene Energiequelle im Arbeitsalltag — ohne Diätzwang und Kalorienzählen: <strong>Stufe 2 (LB 1–LB 4 · 15 Kernlektionen · 6 interaktive Hauptlabore)</strong> am fiktiven Beispielhaushalt von Alex &amp; Sam, inklusive Mikronährstoff- &amp; Kostform-Prüfstand, klinischer Grenzen (§§ 20, 43 SGB V, BIÖG, 112), 15-Minuten-/Low-Energy-Küche und verbindlicher BfR-/WHO-Küchensicherheit.</p>
+        <p>Gesunde Ernährung zuerst als zuverlässige eigene Energiequelle im Arbeitsalltag und nahtlos weiter in der sicheren, entspannten Familienküche — ohne Diätzwang und Kalorienzählen: <strong>Vollausbau (LB 1–LB 6 · 22 Kernlektionen · 8 interaktive Hauptlabore)</strong> am fiktiven Beispielhaushalt von Alex &amp; Sam, von DGE 2024, Mikronährstoffen, LMIV/Budget und BfR-Küchensicherheit bis zu den ersten 1 000 Tagen, kindgerechter Sicherheit und Responsive Feeding ohne Machtkampf.</p>
         <div class="self-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe &amp; Quellen</button>
@@ -232,8 +232,8 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die sechs Hauptlabore in LB 1 bis LB 4 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
-      <p class="small">Stufe 2 (15 Kernlektionen in LB 1–LB 4): Stufe 3 (LB 5 1 000 Tage/Kleinkind-Sicherheit &amp; LB 6 Familienküche/Responsive Feeding) folgt im nächsten Ausbauschritt. Alle Übungen arbeiten mit fiktiven Beispielen (Alex &amp; Sam); es werden keine persönlichen Körper- oder Gesundheitsdaten erhoben.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die acht Hauptlabore in LB 1 bis LB 6 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p class="small">Vollausbau (22 Kernlektionen in LB 1–LB 6 · 8 Hauptlabore · 88 ZAM-Karten): Alle Übungen arbeiten mit fiktiven Beispielen (Alex &amp; Sam mit Säugling, Kleinkind und Kita-/Grundschulkind); es werden keine persönlichen Körper-, Gewichts- oder Gesundheitsdaten erhoben.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -505,10 +505,10 @@ function renderReference(): string {
       <h2 class="eyebrow-icon">${svgIcon("shield", 18)} Datenschutz, Sicherheit &amp; klinische Grenzen</h2>
       <p>Fortschritt und eigene Texte speichert die App ausschließlich lokal in diesem Browserprofil (<code>localStorage</code>). Sie erhebt weder Körpermaße noch persönliche Ernährungs- oder Gesundheitsdaten. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket vermittelt evidenzbasiertes Alltagswissen und ersetzt keine ärztliche Diagnostik oder Ernährungstherapie (§ 43 SGB V). Bei Verdacht auf Essstörungen findest du anonyme Hilfe beim <a href="https://essstoerungen.bioeg.de/" target="_blank" rel="noopener noreferrer">BIÖG-Informationsportal Essstörungen</a>; bei Verdacht auf eine schwere allergische Reaktion (Anaphylaxie) wähle sofort den Notruf <strong>112</strong>.</p>
-      <p class="small">Hinweis zum Stufenausbau: Stufe 2 deckt den gesamten Erwachsenen-Kern (LB 1–LB 4) vollständig ab. Die vertieften Familien- und Kinder-Lektionen zu 1 000 Tagen/Kleinkind-Sicherheit und Familien-Esstisch folgen in Stufe 3 (LB 5 &amp; LB 6).</p>
+      <p class="small">Vollausbau (LB 1–LB 6 · 22 Kernlektionen · 8 Hauptlabore): Bei Sorgen um kindliches Wachstum, Gedeihen oder anhaltende Nahrungsverweigerung gilt die Verantwortungsteilung ausdrücklich neben — nie statt — kinderärztlicher Begleitung.</p>
     </section>
     <section class="panel">
-      <h2>Quellenbasis (Stufe 2 · LB 1–LB 4)</h2>
+      <h2>Quellenbasis (Vollausbau · LB 1–LB 6)</h2>
       <p class="small">Die App und alle Übungen laufen vollständig offline. Verlinkte Quellen öffnen sich erst bei Klick im Browser.</p>
       <ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>
     </section>
@@ -559,7 +559,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus Stufe 2 (LB 1–LB 4) mit 60 atomaren Wiederholungskarten (15 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus allen sechs Lernbereichen (LB 1–LB 6) mit 88 atomaren Wiederholungskarten (22 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>

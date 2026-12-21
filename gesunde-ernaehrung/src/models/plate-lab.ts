@@ -124,7 +124,7 @@ export function evaluatePlate(input: PlateLabInput): PlateEvaluation {
   }
   if (b12NoticeActive) {
     notes.push(
-      "DGE-Leitplanke Vegan (2024): Eine gut geplante vegane Kost für gesunde Erwachsene erfordert zwingend ein Vitamin-B12-Präparat (Vertiefung in Stufe 2 · LB 2).",
+      "DGE-Leitplanke Vegan (2024): Eine gut geplante vegane Kost für gesunde Erwachsene erfordert zwingend ein Vitamin-B12-Präparat (Vertiefung in LB 2).",
     );
   }
   if (!vegOk) {

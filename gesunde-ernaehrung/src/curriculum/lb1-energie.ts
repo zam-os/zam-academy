@@ -16,7 +16,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
     takeaway:
       "Stabile Alltagsenergie entsteht durch niedrige Energiedichte, echtes Vollkorn (Ziel ≥ 30 g Ballaststoffe/Tag) und Eiweiß — nicht durch Kalorienzählen oder Angst vor normalem Blutzucker nach Obst.",
     safetyNote: {
-      title: "Klinisch-ethische Leitplanke (Stufe 1)",
+      title: "Klinisch-ethische Leitplanke",
       body: "Dieses Lernpaket vermittelt Alltagswissen ohne Körpergewichts- oder Kalorien-Tracking und ersetzt keine ärztliche Diagnostik. Bei zwanghaftem Kontrollieren von Essen, Essanfällen oder starker Angst vor Gewichtszunahme wende dich an deine Hausarztpraxis oder das BIÖG-Informationsportal Essstörungen (essstoerungen.bioeg.de).",
     },
     figureId: "energie-saettigung-alltag",
@@ -132,7 +132,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
     takeaway:
       "Rund 1,5 l Wasser/ungesüßter Tee, freie Zucker unter 50 g (besser unter 25 g) ohne Süßstoff-Ersatz, Koffein dosis- und zeitbewusst nutzen und Alkohol möglichst auf 0 g senken.",
     safetyNote: {
-      title: "Sicherheits-Leitplanke Kinderwunsch & Schwangerschaft (Stufe 1)",
+      title: "Sicherheits-Leitplanke Kinderwunsch & Schwangerschaft",
       body: "Bereits ab Kinderwunsch und während der gesamten Schwangerschaft gilt laut Netzwerk Gesund ins Leben strikt 0 g Alkohol. In der Schwangerschaft gilt zudem eine Höchstmenge von 200 mg Koffein über den gesamten Tag verteilt (etwa zwei Tassen Filterkaffee à 200 ml) sowie die BfR-Empfehlung, ganz auf Energy-Drinks zu verzichten.",
     },
     figureId: "trinken-koffein-alkohol",
@@ -359,8 +359,8 @@ export const LB1_LESSONS: readonly Lesson[] = [
     takeaway:
       "Halber Teller Gemüse/Obst, echtes Vollkorn, pflanzliche Öle und Hülsenfrüchte, höchstens 300 g Fleisch/Wurst pro Woche und gezielt Salz reduzieren (Erwachsene ≤ 6 g/Tag, WHO < 5 g).",
     safetyNote: {
-      title: "Sicherheits-Leitplanken Kleinkinder & vegane Kost (Stufe 1)",
-      body: "Essen Kleinkinder (1–3 Jahre) am Familientisch mit, besteht durch ganze oder gehackte Nüsse und Mandeln Erstickungs-/Aspirationsgefahr (BfR) — laut Netzwerk Gesund ins Leben nur fein gemahlen in Speisen eingerührt oder als glattes Mus geben. Außerdem gilt der 6-g-Salzwert nur für Erwachsene (DGE-Referenzwert 1–3 Jahre: 400 mg Natrium ≈ 1 g Salz/Tag): Kinderportion vor dem Salzen abnehmen. Bei veganer Kost ist laut DGE 2024 zwingend ein Vitamin-B12-Präparat nötig (Vertiefung in Stufe 2 & 3).",
+      title: "Sicherheits-Leitplanken Kleinkinder & vegane Kost",
+      body: "Essen Kleinkinder (1–3 Jahre) am Familientisch mit, besteht durch ganze oder gehackte Nüsse und Mandeln Erstickungs-/Aspirationsgefahr (BfR) — laut Netzwerk Gesund ins Leben nur fein gemahlen in Speisen eingerührt oder als glattes Mus geben. Außerdem gilt der 6-g-Salzwert nur für Erwachsene (DGE-Referenzwert 1–3 Jahre: 400 mg Natrium ≈ 1 g Salz/Tag): Kinderportion vor dem Salzen abnehmen. Bei veganer Kost ist laut DGE 2024 zwingend ein Vitamin-B12-Präparat nötig (Vertiefung in LB 2 & LB 5).",
     },
     figureId: "alltagsteller-makros",
     lab: "plate",

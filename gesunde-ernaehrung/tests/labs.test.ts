@@ -3,13 +3,31 @@ import {
   initialLabStates,
   labHtml,
   renderBudgetSvg,
+  renderChildSafetySvg,
   renderDrinksSvg,
+  renderFamilyTableSvg,
   renderKitchenSvg,
   renderLabOutput,
   renderLabelSvg,
   renderMicronutrientsSvg,
   renderPlateSvg,
 } from "../src/labs";
+import {
+  CHILD_SAFETY_CASES,
+  type ChildSafetyLabInput,
+  evaluateChildSafety,
+  evaluateChildSafetyGoals,
+  INITIAL_CHILD_SAFETY_INPUT,
+  type SafetyAction,
+  type SafetyVerdict,
+} from "../src/models/child-safety-lab";
+import {
+  evaluateFamilyTable,
+  evaluateFamilyTableGoals,
+  FAMILY_CONFLICTS,
+  type FamilyTableLabInput,
+  INITIAL_FAMILY_TABLE_INPUT,
+} from "../src/models/family-table-lab";
 import {
   evaluateKitchen,
   evaluateKitchenGoals,
@@ -530,9 +548,18 @@ describe("Hauptlabor 3b: Grundpreis (§§ 4, 5 PAngV) & 60,00-€-Beispielkorb",
     expect(svg).toContain("Illustrativer Nährstoff-Lernscore");
   });
 
-  it("renders HTML shells and live outputs for all 6 flagship labs without legacy class names", () => {
+  it("renders HTML shells and live outputs for all 8 flagship labs without legacy class names", () => {
     const states = initialLabStates();
-    for (const kind of ["drinks", "plate", "micronutrients", "label", "budget", "kitchen"] as const) {
+    for (const kind of [
+      "drinks",
+      "plate",
+      "micronutrients",
+      "label",
+      "budget",
+      "kitchen",
+      "child-safety",
+      "family-table",
+    ] as const) {
       const shell = labHtml(kind, states);
       const out = renderLabOutput(kind, states);
       expect(shell).toContain('id="lab-output"');
@@ -815,5 +842,267 @@ describe("Hauptlabor 4: Feierabend- & Komponenten-Baukasten + BfR-Sicherheit", (
     const svg = renderKitchenSvg(w3);
     expect(svg).toContain("✓ ≥ 70 °C (2 Min.)");
     expect(svg).toContain("✓ ≤ 2 h RT · flach &lt; 7 °C");
+  });
+});
+
+describe("Hauptlabor 5: Alters- & Lebensmittelsicherheits-Prüfstand (0–6 Jahre)", () => {
+  it("provides 10 distinct cases, reaches no goal at start, and shows no spoilers in cards, goals or SVG footer", () => {
+    expect(CHILD_SAFETY_CASES).toHaveLength(10);
+    const goals = evaluateChildSafetyGoals(INITIAL_CHILD_SAFETY_INPUT);
+    expect(goals).toHaveLength(3);
+    expect(goals.every((g) => !g.reached)).toBe(true);
+    // Goal labels must not reveal solutions before solving
+    for (const g of goals) {
+      expect(g.label).not.toContain("fein reiben");
+      expect(g.label).not.toContain("längs vierteln");
+    }
+
+    const states = initialLabStates();
+    for (const item of CHILD_SAFETY_CASES) {
+      states.childSafety = { caseId: item.id, verdict: "unchecked", action: "none" };
+      const html = renderLabOutput("child-safety", states);
+      expect(html).toContain(item.topicTag.replace(/&/g, "&amp;"));
+      expect(html).not.toContain(item.referenceAnchor.replace(/&/g, "&amp;"));
+      expect(html).not.toContain("✓ Schutzregel gewahrt");
+      expect(html).not.toContain("rohe Karotte fein gerieben");
+    }
+    expect(labHtml("child-safety", initialLabStates())).toContain("HAUPTLABOR 5");
+  });
+
+  it("never renders green '✓ Schutzregel gewahrt' for ANY unsolved combination across all 10 cases × all verdicts × all actions", () => {
+    const allVerdicts: SafetyVerdict[] = ["unchecked", "taboo", "modify", "safe"];
+    const allActions: SafetyAction[] = [
+      "none",
+      "avoid-honey-under-1",
+      "grind-nuts-or-smooth-butter",
+      "grate-fine-or-cook-soft",
+      "quarter-lengthwise",
+      "cook-through-70c-no-raw-animal",
+      "heat-berries-90c",
+      "separate-before-salting",
+      "offer-whole-pieces-and-cup",
+      "serve-as-prepared",
+    ];
+    for (const item of CHILD_SAFETY_CASES) {
+      for (const verdict of allVerdicts) {
+        for (const action of allActions) {
+          const input: ChildSafetyLabInput = { caseId: item.id, verdict, action };
+          const ev = evaluateChildSafety(input);
+          const svg = renderChildSafetySvg(input);
+          if (ev.allOk) {
+            expect(svg).toContain("✓ Schutzregel gewahrt");
+          } else {
+            expect(svg).not.toContain("✓ Schutzregel gewahrt");
+          }
+        }
+      }
+    }
+  });
+
+  it("strictly blocks honey < 1 yr, whole/chopped nuts, hard raw carrot quarters, 70 °C on frozen berries, and false safe approvals", () => {
+    // No taboo/modify case may ever be approved as safe
+    for (const item of CHILD_SAFETY_CASES) {
+      if (item.expectedVerdict === "safe") continue;
+      const badSafe: ChildSafetyLabInput = {
+        caseId: item.id,
+        verdict: "safe",
+        action: "serve-as-prepared",
+      };
+      const ev = evaluateChildSafety(badSafe);
+      expect(ev.safetyViolated).toBe(true);
+      expect(ev.allOk).toBe(false);
+      expect(evaluateChildSafetyGoals(badSafe).every((g) => !g.reached)).toBe(true);
+    }
+
+    // Hard raw carrot quarters must NEVER pass by choosing quarter-lengthwise (that is for soft grapes!)
+    const carrotQuarterTrap: ChildSafetyLabInput = {
+      caseId: "raw-carrot-quarters-toddler",
+      verdict: "modify",
+      action: "quarter-lengthwise",
+    };
+    const evCarrot = evaluateChildSafety(carrotQuarterTrap);
+    expect(evCarrot.safetyViolated).toBe(true);
+    expect(evCarrot.allOk).toBe(false);
+    expect(evCarrot.feedback).toContain("fein gerieben oder weich gegart");
+
+    // Honey < 1 yr must NEVER pass by trying to heat/modify it at home
+    for (const badHeat of ["cook-through-70c-no-raw-animal", "heat-berries-90c"] as const) {
+      const honeyModifyTrap: ChildSafetyLabInput = {
+        caseId: "honey-infant",
+        verdict: "modify",
+        action: badHeat,
+      };
+      const evHoney = evaluateChildSafety(honeyModifyTrap);
+      expect(evHoney.safetyViolated).toBe(true);
+      expect(evHoney.allOk).toBe(false);
+      expect(evHoney.feedback).toContain("Clostridium-botulinum-Sporen");
+    }
+
+    // Frozen berries (case 6) MUST reject generic 70 °C action and require ~90 °C per BfR!
+    const berries70Trap: ChildSafetyLabInput = {
+      caseId: "frozen-berries-unheated",
+      verdict: "modify",
+      action: "cook-through-70c-no-raw-animal",
+    };
+    const evBerries70 = evaluateChildSafety(berries70Trap);
+    expect(evBerries70.safetyViolated).toBe(true);
+    expect(evBerries70.allOk).toBe(false);
+    expect(evBerries70.feedback).toContain("90 °C");
+    expect(evaluateChildSafetyGoals(berries70Trap).every((g) => !g.reached)).toBe(true);
+
+    // Case 5 (soft egg & meat) must accept modify + cook-through-70c-no-raw-animal cleanly
+    const softEggSolved: ChildSafetyLabInput = {
+      caseId: "soft-egg-meat-toddler",
+      verdict: "modify",
+      action: "cook-through-70c-no-raw-animal",
+    };
+    expect(evaluateChildSafety(softEggSolved).allOk).toBe(true);
+
+    // Regression guard from inline PR review: wrong mismatched rule must not show green safety status
+    const mismatched: ChildSafetyLabInput = {
+      caseId: "soft-egg-meat-toddler",
+      verdict: "modify",
+      action: "avoid-honey-under-1",
+    };
+    expect(evaluateChildSafety(mismatched).allOk).toBe(false);
+    expect(renderChildSafetySvg(mismatched)).toContain("○ Noch nicht geschützt");
+    expect(renderChildSafetySvg(mismatched)).not.toContain("✓ Schutzregel gewahrt");
+  });
+
+  it("solves all 10 cases cleanly (including 90 °C berries & 2 safe examples) and proves 3 independent goal witnesses", () => {
+    for (const item of CHILD_SAFETY_CASES) {
+      const solved: ChildSafetyLabInput = {
+        caseId: item.id,
+        verdict: item.expectedVerdict,
+        action: item.expectedAction,
+      };
+      const ev = evaluateChildSafety(solved);
+      expect(ev.safetyViolated).toBe(false);
+      expect(ev.allOk).toBe(true);
+      expect(renderChildSafetySvg(solved)).toContain("✓ Schutzregel gewahrt");
+    }
+
+    // Witness 1: Goal 1 only (frozen berries heated to ~90 °C)
+    const w1: ChildSafetyLabInput = {
+      caseId: "frozen-berries-unheated",
+      verdict: "modify",
+      action: "heat-berries-90c",
+    };
+    expect(evaluateChildSafetyGoals(w1).map((g) => g.reached)).toEqual([true, false, false]);
+
+    // Witness 2: Goal 2 only (raw carrot -> grate fine or cook soft)
+    const w2: ChildSafetyLabInput = {
+      caseId: "raw-carrot-quarters-toddler",
+      verdict: "modify",
+      action: "grate-fine-or-cook-soft",
+    };
+    expect(evaluateChildSafetyGoals(w2).map((g) => g.reached)).toEqual([false, true, false]);
+
+    // Witness 3: Goal 3 only (safe ground almonds & soft cooked carrots)
+    const w3: ChildSafetyLabInput = {
+      caseId: "ground-almond-oatmeal",
+      verdict: "safe",
+      action: "serve-as-prepared",
+    };
+    expect(evaluateChildSafetyGoals(w3).map((g) => g.reached)).toEqual([false, false, true]);
+  });
+});
+
+describe("Hauptlabor 6: Familien-Esstisch- & Reaktions-Prüfstand (Alex & Sam)", () => {
+  it("provides 6 realistic conflicts, reaches no goal at start, hides spoilers in cards & goals, and omits any numeric parent score", () => {
+    expect(FAMILY_CONFLICTS).toHaveLength(6);
+    const goals = evaluateFamilyTableGoals(INITIAL_FAMILY_TABLE_INPUT);
+    expect(goals).toHaveLength(3);
+    expect(goals.every((g) => !g.reached)).toBe(true);
+    // Goal labels must not spoil lane assignments or responses before solving
+    for (const g of goals) {
+      expect(g.label).not.toContain("Kind-Bahn");
+      expect(g.label).not.toContain("Eltern-Bahn");
+      expect(g.label).not.toContain("Baukasten");
+    }
+
+    const states = initialLabStates();
+    for (const c of FAMILY_CONFLICTS) {
+      states.familyTable = { conflictId: c.id, response: "none", laneCheck: "unchecked" };
+      const html = renderLabOutput("family-table", states);
+      expect(html).toContain(c.topicTag.replace(/&/g, "&amp;"));
+      expect(html).not.toContain(c.evidenceAnchor.replace(/&/g, "&amp;"));
+      // Qualitative feedback only — NO artificial numeric "Eltern-Score"
+      expect(html).not.toMatch(/\d+\s*\/\s*100/);
+    }
+    expect(labHtml("family-table", initialLabStates())).toContain("HAUPTLABOR 6");
+  });
+
+  it("rejects pressure, bribery, short-order cooking, tablet distraction, afternoon grazing, and never contradicts itself in the SVG footer", () => {
+    for (const badResponse of [
+      "pressure-three-bites",
+      "bribe-with-sweets",
+      "cook-extra-meal",
+      "allow-tablet-distraction",
+      "allow-afternoon-grazing",
+    ] as const) {
+      const input: FamilyTableLabInput = {
+        conflictId: "dessert-bargain",
+        response: badResponse,
+        laneCheck: "parents-what-when-where",
+      };
+      const ev = evaluateFamilyTable(input);
+      expect(ev.counterproductive).toBe(true);
+      expect(ev.allOk).toBe(false);
+      expect(evaluateFamilyTableGoals(input).every((g) => !g.reached)).toBe(true);
+      // Regression guard: SVG footer must NEVER claim "✓ Verantwortungsteilung" when response is counterproductive!
+      const svg = renderFamilyTableSvg(input);
+      expect(svg).toContain("✕ Konflikt");
+      expect(svg).not.toContain("✓ Verantwortungsteilung");
+    }
+
+    const brokenLane: FamilyTableLabInput = {
+      conflictId: "barely-eats-today",
+      response: "respect-satiety-end-calmly",
+      laneCheck: "parents-control-amount",
+    };
+    const evLane = evaluateFamilyTable(brokenLane);
+    expect(evLane.counterproductive).toBe(true);
+    expect(evLane.allOk).toBe(false);
+    expect(evLane.indicators[1].level).toBe("risk");
+  });
+
+  it("solves all 6 conflicts cleanly and proves 3 independent goal witnesses", () => {
+    for (const c of FAMILY_CONFLICTS) {
+      const solved: FamilyTableLabInput = {
+        conflictId: c.id,
+        response: c.expectedResponse,
+        laneCheck: c.expectedLane,
+      };
+      const ev = evaluateFamilyTable(solved);
+      expect(ev.counterproductive).toBe(false);
+      expect(ev.allOk).toBe(true);
+      expect(ev.indicators.every((i) => i.level === "good")).toBe(true);
+      expect(renderFamilyTableSvg(solved)).toContain("✓ Verantwortungsteilung &amp; Reaktion stimmig");
+    }
+
+    // Witness 1: Goal 1 only (broccoli refused -> neutral mere exposure + child lane)
+    const w1: FamilyTableLabInput = {
+      conflictId: "broccoli-refused",
+      response: "neutral-mere-exposure",
+      laneCheck: "child-whether-how-much",
+    };
+    expect(evaluateFamilyTableGoals(w1).map((g) => g.reached)).toEqual([true, false, false]);
+
+    // Witness 2: Goal 2 only (barely eats today -> respect satiety + child lane)
+    const w2: FamilyTableLabInput = {
+      conflictId: "barely-eats-today",
+      response: "respect-satiety-end-calmly",
+      laneCheck: "child-whether-how-much",
+    };
+    expect(evaluateFamilyTableGoals(w2).map((g) => g.reached)).toEqual([false, true, false]);
+
+    // Witness 3: Goal 3 only (tablet at table -> screen-free calm routine + parent lane)
+    const w3: FamilyTableLabInput = {
+      conflictId: "tablet-at-table",
+      response: "screen-free-calm-routine",
+      laneCheck: "parents-what-when-where",
+    };
+    expect(evaluateFamilyTableGoals(w3).map((g) => g.reached)).toEqual([false, false, true]);
   });
 });

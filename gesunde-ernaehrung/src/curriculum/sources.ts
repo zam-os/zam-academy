@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "12-Teile-Basisvorrat, 15–25-/5–10-Min.-Küche, BfR/WHO Gar- & Kühlregeln (≥ 70 °C / < 7 °C / 2 h) & Acrylamid",
     icon: "layers",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Frühe Kindheit, 1 000 Tage & kindgerechte Sicherheit",
+    shortTitle: "1 000 Tage & Kindersicherheit",
+    subtitle: "Schwangerschaft, Stillzeit & Beikost (5.–7. Mon.), Honig-/Nuss-/Karotten-/Infektionsschutz, Quetschies & Brotdose",
+    icon: "heart",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf",
+    shortTitle: "Familienküche & Esskultur",
+    subtitle: "Satter-Verantwortungsteilung (sDOR), druckfreies Picky Eating (Mere Exposure), Baukasten-Essen & Wochenrhythmus",
+    icon: "users",
+  },
 ];
 
 export const SOURCES: readonly SourceRef[] = [
@@ -298,6 +314,126 @@ export const SOURCES: readonly SourceRef[] = [
     label: "BZfE: How-to Hülsenfrüchte (vorgegarte Hülsenfrüchte aus Glas/Dose direkt verzehrbar)",
     url: "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
   },
+  {
+    id: "gil-schwangerschaft",
+    label: "Netzwerk Gesund ins Leben (2026): Handlungsempfehlungen vor und in der Schwangerschaft (Alaze-Hagemann et al.)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/",
+  },
+  {
+    id: "gil-ss-infektionen",
+    label: "Netzwerk Gesund ins Leben: Schutz vor Infektionen durch Lebensmittel in der Schwangerschaft (Listeriose & Toxoplasmose)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/schutz-vor-infektionen-durch-lebensmittel-in-der-schwangerschaft/",
+  },
+  {
+    id: "gil-stillzeit",
+    label: "Netzwerk Gesund ins Leben: Handlungsempfehlungen Stillzeit & 1. Lebensjahr (Teilaktualisierung 2024)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/gesund-leben-in-der-stillzeit/handlungsempfehlungen/",
+  },
+  {
+    id: "gil-beikost",
+    label: "Netzwerk Gesund ins Leben: Beikosteinführung (Beginn 5.–7. Monat / 17–26 Wochen, Reifezeichen, Weiterstillen)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/beikosteinfuehrung/",
+  },
+  {
+    id: "gil-beikost-auswahl",
+    label: "Netzwerk Gesund ins Leben: Abfolge und Auswahl der Beikost (Eisen, Fisch, kein Meiden häufiger Allergene, Aspirationsschutz)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/abfolge-und-auswahl-der-beikost/",
+  },
+  {
+    id: "gil-beikost-getraenke",
+    label: "Netzwerk Gesund ins Leben: Getränke im 1. Lebensjahr (ab 3. Brei Leitungswasser aus Becher/Tasse, kein Dauernuckeln)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/getraenke-ergaenzende-fluessigkeitszufuhr/",
+  },
+  {
+    id: "gil-infektionen-kleinkind",
+    label: "Netzwerk Gesund ins Leben: Schutz vor Infektionen und Intoxikationen durch Lebensmittel im Kleinkindalter",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+  },
+  {
+    id: "gil-kleinkind-getraenke",
+    label: "Netzwerk Gesund ins Leben: Getränke für Kleinkinder (820 ml Richtwert 1–< 4 J., Wasser/ungesüßter Tee, Zahnschutz)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/getraenke/",
+  },
+  {
+    id: "gil-quetschies",
+    label: "Netzwerk Gesund ins Leben (2023): Karies bei Kleinkindern vorbeugen (Quetschbeutel, Kauen, Essenspausen)",
+    url: "https://www.gesund-ins-leben.de/netzwerk-gesund-ins-leben/aktuelle-meldungen/meldungen-2023/karies-bei-kleinkindern-vorbeugen-aber-wie/",
+  },
+  {
+    id: "gil-hunger-saettigung",
+    label: "Netzwerk Gesund ins Leben: Beachtung von Hunger und Sättigung (Responsive Feeding, kein Druck/Belohnungshandel)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/beachtung-von-hunger-und-saettigung/",
+  },
+  {
+    id: "gil-vielfalt",
+    label: "Netzwerk Gesund ins Leben: Erweiterung der Lebensmittelvielfalt (Neophobie 2–6 Jahre, 8–10+ Probierversuche ohne Zwang)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/erweiterung-der-lebensmittelvielfalt/",
+  },
+  {
+    id: "gil-gemeinsame-mahlzeiten",
+    label: "Netzwerk Gesund ins Leben: Gemeinsame Mahlzeiten (Rhythmus, 2–3 h Essenspausen, Bildschirme aus, Atmosphäre)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/gemeinsame-mahlzeiten/",
+  },
+  {
+    id: "bfr-botulismus",
+    label: "BfR: Hinweise für Verbraucher zum Botulismus durch Lebensmittel (kein Honig für Säuglinge < 1 Jahr, PDF)",
+    url: "https://www.bfr.bund.de/cm/350/hinweise_fuer_verbraucher_zum_botulismus_durch_lebensmittel.pdf",
+  },
+  {
+    id: "bioeg-familienkost",
+    label: "BIÖG (kindergesundheit-info.de): Essen wie die „Großen“ – Familienkost (Kinderportion vor dem Salzen, Aspirationsschutz)",
+    url: "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/familienkost/",
+  },
+  {
+    id: "bioeg-kinderernaehrung",
+    label: "BIÖG (kindergesundheit-info.de): Gesunde Kinderernährung (1–6 Jahre)",
+    url: "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/gesunde-kinderernaehrung/",
+  },
+  {
+    id: "bioeg-kita",
+    label: "BIÖG (kindergesundheit-info.de): Ernährung in der Kita & gesunde Brotdose",
+    url: "https://www.kindergesundheit-info.de/themen/ernaehrung/essen-ausser-haus/kita/",
+  },
+  {
+    id: "satter-sdor",
+    label: "Ellyn Satter Institute: The Satter Division of Responsibility in Feeding (sDOR)",
+    url: "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
+  },
+  {
+    id: "bfr-vorkochen",
+    label: "BfR: Vorkochen für mehrere Tage (Tiefkühlbeeren auf etwa 90 °C erhitzen gegen hitzeresistente Viren)",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/",
+  },
+  {
+    id: "gil-stillzeit-jod",
+    label: "Netzwerk Gesund ins Leben: Nährstoffsupplemente in der Stillzeit (100 µg Jod/Tag; Schilddrüse ärztlich prüfen)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/",
+  },
+  {
+    id: "gil-kleinkind-tabu",
+    label: "Netzwerk Gesund ins Leben (Nachgefragt): Tabu-Lebensmittel für Kleinkinder (Nüsse/Möhren zerkleinern, reiben oder pürieren)",
+    url: "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+  },
+  {
+    id: "nhs-preparing-food",
+    label: "NHS: Preparing food safely for babies (kleine runde Früchte wie Trauben & Kirschtomaten längs vierteln, Kerne entfernen)",
+    url: "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+  },
+  {
+    id: "gesundheit-gv-erstehilfe",
+    label: "Gesundheitsportal Österreich (gesundheit.gv.at): Erste Hilfe & Wiederbelebung bei Kindern (Fremdkörper: 5 Rückenschläge + 5 Brust-/Bauchstöße)",
+    url: "https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html",
+  },
+  {
+    id: "bioeg-erstehilfe-kurse",
+    label: "BIÖG (kindergesundheit-info.de): Erste Hilfe will geübt sein (Kurse „Erste Hilfe am Kind“ & DRK-Hinweise)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+  },
+  {
+    id: "vz-nrw-kinder",
+    label: "Verbraucherzentrale NRW: Kinderlebensmittel – Extrawurst für den Nachwuchs? (Zucker/Fett/Zusatzstoffe & häufig teurer)",
+    url: "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725",
+  },
 ];
 
 export const TERMS: readonly [string, string][] = [
@@ -351,7 +487,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Folsäure (400 vs. 800 µg)",
-    "Zusätzlich zu einer folatreichen Kost (300 µg Folat-Äquivalente/Tag) empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption 400 µg Folsäure/Tag — bei späterem Beginn (< 4 Wochen vor Konzeption) sofort 800 µg/Tag, jeweils bis zum Ende der 12. Schwangerschaftswoche (Jod: 100–150 µg/Tag während der gesamten Schwangerschaft und Stillzeit, bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
+    "Zusätzlich zu einer folatreichen Kost (300 µg Folat-Äquivalente/Tag) empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch mindestens 4 Wochen vor Konzeption 400 µg Folsäure/Tag — bei späterem Beginn (< 4 Wochen vor Konzeption) sofort 800 µg/Tag, jeweils bis zum Ende der 12. Schwangerschaftswoche (Jod: 100–150 µg/Tag in der Schwangerschaft und 100 µg/Tag in der Stillzeit laut Gesund ins Leben bzw. 100 [bis 150] µg laut DGE FAQ Jod; bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
   ],
   [
     "Vitamin-D-Schätzwert (20 µg / 800 IE)",
@@ -363,7 +499,7 @@ export const TERMS: readonly [string, string][] = [
   ],
   [
     "Durchgaren & Heißhalten (BfR)",
-    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste sowie TK-Gemüse und TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
+    "Empfindliche Speisen (Geflügel, Hackfleisch, Eierspeisen, Reste sowie TK-Gemüse) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; Tiefkühlbeeren laut BfR wegen hitzeresistenter Viren sogar auf etwa 90 °C (kurz aufkochen). Zubereitete Speisen entweder bei ≥ 60 °C heiß halten oder rasch kühlen.",
   ],
   [
     "Rasch-Kühlen (BfR) & 2-Stunden-Regel (WHO)",
@@ -372,5 +508,29 @@ export const TERMS: readonly [string, string][] = [
   [
     "Acrylamid („Vergolden statt verkohlen“)",
     "Prozesskontaminant beim trockenen Erhitzen stärkereicher Lebensmittel (Kartoffeln, Toast, Gebäck). Laut BfR beginnt die Bildung ab ca. 120 °C und steigt ab 170–180 °C sprunghaft an: möglichst ≤ 180 °C, nur goldgelb bräunen und stark gebräunte Stellen entfernen.",
+  ],
+  [
+    "Erste 1 000 Tage & Beikost-Zeitfenster",
+    "Zeitraum von der Empfängnis bis zum 2. Geburtstag. Für reif geborene Säuglinge empfiehlt das Netzwerk Gesund ins Leben die Beikosteinführung frühestens mit Beginn des 5. (17 Wochen) und spätestens mit Beginn des 7. Lebensmonats (26 Wochen) anhand der Reifezeichen — bei gleichzeitigem Weiterstillen.",
+  ],
+  [
+    "Säuglingsbotulismus (Honig < 1 Jahr)",
+    "Seltene, aber lebensbedrohliche Vergiftung durch Sporen von Clostridium botulinum im noch unreifen Säuglingsdarm. Laut BfR darf normaler Honig im gesamten 1. Lebensjahr nicht gegeben werden — weder im Brei noch im Tee noch auf Schnuller oder Brustwarze.",
+  ],
+  [
+    "Aspirationsschutz (Kleinkinder)",
+    "Schutz vor dem Einatmen fester Speisen in die Luftröhre (höchstes Risiko unter 4 Jahren): Nüsse/Mandeln nie im Ganzen oder in Stücken (nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt), hartes rohes Wurzelgemüse wie Karotten fein gerieben oder weich gegart (Gesund ins Leben / BIÖG), glatte runde Früchte wie Trauben oder Kirschtomaten bei Babys meiden (BIÖG) und für Kleinkinder längs vierteln (NHS).",
+  ],
+  [
+    "Quetschbeutel-Risiken",
+    "Obstpürees aus Quetschbeuteln liefern Fruchtzucker plus Fruchtsäuren, verleiten laut Netzwerk Gesund ins Leben (2023) wie Saugflaschen zum Dauernuckeln mit erhöhtem Karies- und Erosionsrisiko und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
+  ],
+  [
+    "Verantwortungsteilung nach Satter (sDOR)",
+    "Klare Rollenaufteilung am Familientisch (Satter 1986/1990; Netzwerk Gesund ins Leben): Eltern bestimmen Was, Wann und Wo gegessen wird; das gesunde Kind bestimmt selbst, Ob und Wie viel es vom Angebot isst.",
+  ],
+  [
+    "Neophobie & Mere Exposure",
+    "Entwicklungsnormale Vorsicht gegenüber neuen Lebensmitteln (Höhepunkt zwischen 2 und 6 Jahren). Wiederholtes, druckfreies Anbieten und Probieren in purer Form (oft 8–10 oder mehr Probierversuche; moderate Evidenz laut Gesund ins Leben & Nekitsing 2018) baut Akzeptanz auf, während Druck in der Situation Abwehr fördert.",
   ],
 ];

@@ -595,7 +595,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Folsäure (400 / 800 µg)",
         subtitle: "Bis Ende 12. SSW · Jod separat",
         detail:
-          "Netzwerk Gesund ins Leben (2026): 400 µg Folsäure/Tag (≥ 4 Wochen vor Konzeption) bzw. 800 µg bei Spätstart — jeweils sofort bis Ende 12. SSW ohne Arzt-Aufschub. Jod (100–150 µg/Tag) gilt über die gesamte Schwangerschaft und Stillzeit — bei Schilddrüsenerkrankung zwingend erst nach Arztrücksprache!",
+          "Netzwerk Gesund ins Leben (2026): 400 µg Folsäure/Tag (≥ 4 Wochen vor Konzeption) bzw. 800 µg bei Spätstart — jeweils sofort bis Ende 12. SSW ohne Arzt-Aufschub. Jod: 100–150 µg/Tag in der Schwangerschaft, 100 µg/Tag in der Stillzeit (DGE FAQ Jod: 100 [bis 150] µg) — bei Schilddrüsenerkrankung zwingend erst nach Arztrücksprache!",
       },
       {
         id: "eisen-bfr",
@@ -668,7 +668,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Heimisch statt Hype",
         subtitle: "Leinsamen (≤ 15 g/Mahlz.), Hafer & Beeren",
         detail:
-          "Heimische Basics wie Hafer, Walnüsse, Grünkohl, geschrotete Leinsamen (DGE: max. 15 g/Mahlzeit bzw. 20 g/Tag) und heimische Beeren (TK-Beeren laut BfR vor Verzehr vollständig erhitzen) tragen den Alltag ohne teures Superfood-Marketing.",
+          "Heimische Basics wie Hafer, Walnüsse, Grünkohl, geschrotete Leinsamen (DGE: max. 15 g/Mahlzeit bzw. 20 g/Tag) und heimische Beeren (TK-Beeren laut BfR vor Verzehr auf etwa 90 °C erhitzen) tragen den Alltag ohne teures Superfood-Marketing.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["kostformen-vegan-trends"].ariaLabel)}">
@@ -924,7 +924,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · ≥ 70 °C / ≥ 60 °C",
         subtitle: "Durchgaren (2 Min.) & Heißhalten",
         detail:
-          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste sowie TK-Gemüse & TK-Beeren) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen. Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
+          "BfR: Empfindliche Speisen (Geflügel, Hackfleisch, Ei, Reste sowie TK-Gemüse) an allen Stellen mindestens 2 Minuten auf ≥ 70 °C erhitzen; Tiefkühlbeeren sogar auf etwa 90 °C (hitzeresistente Viren). Heißhalten nur durchgehend bei ≥ 60 °C an allen Stellen.",
       },
       {
         id: "gefahrenzone",
@@ -1040,6 +1040,468 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">2–3 Tage · ≥ 70 °C (2 Min.)</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Reste nutzen</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Spart Geld &amp; Lebensmittel</text>
+      </g>
+    </svg>`,
+  },
+
+  "schwangerschaft-beikost": {
+    id: "schwangerschaft-beikost",
+    title: "Die ersten 1 000 Tage: Schwangerschaft, Stillzeit & Beikoststart",
+    caption: "Klicke eine Phase an, um die Kernanker des Netzwerks Gesund ins Leben zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu den ersten 1 000 Tagen: Schutzregeln vor und in der Schwangerschaft, Infektionsschutz gegen Listeriose und Toxoplasmose sowie Beikoststart im 5. bis 7. Monat nach Reifezeichen.",
+    parts: [
+      {
+        id: "ss-anker",
+        label: "1 · Schwangerschaft",
+        subtitle: "0 g Alkohol · ≤ 200 mg Koffein · Folsäure & Jod",
+        detail:
+          "Netzwerk Gesund ins Leben (2026): strikt 0 g Alkohol ab Kinderwunsch, ≤ 200 mg Koffein/Tag, 400 µg Folsäure (≥ 4 Wo. vor Konzeption) bzw. 800 µg bei Spätstart bis Ende 12. SSW sowie Jod (Schwangerschaft 100–150 µg, Stillzeit 100 µg; bei Schilddrüsenerkrankung erst nach Arztrücksprache).",
+      },
+      {
+        id: "infekt-ss",
+        label: "2 · Infektionsschutz",
+        subtitle: "Listeriose & Toxoplasmose meiden",
+        detail:
+          "Keine rohen tierischen Produkte, kein geräucherter Fisch, kein Weichkäse mit Schmiere oder Blauschimmelkäse; bodennahes Obst/Gemüse gründlich waschen oder schälen, Eier nur fest, TK-Beeren laut BfR auf etwa 90 °C erhitzen.",
+      },
+      {
+        id: "beikost",
+        label: "3 · Beikost & Wasser",
+        subtitle: "Beginn 5.–7. Monat (17–26 Wo.)",
+        detail:
+          "Reifezeichen (Kopf halten, gestützt sitzen, nachlassender Zungenstoßreflex, Interesse), Weiterstillen empfohlen, häufige Allergene nicht verzögern, bei nur selbst gekochtem Brei ~50 µg Jod/Tag beachten und spätestens ab 3. Brei Leitungswasser aus dem Becher.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["schwangerschaft-beikost"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("schwangerschaft-beikost", 0, sel, "1. Schutzregeln vor und in der Schwangerschaft", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">0 g Alkohol · ≤ 200 mg Kof.</text>
+        <rect x="38" y="106" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Folsäure: 400 / 800 µg</text>
+        <rect x="38" y="136" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Jod: 100–150 / 100 µg</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Schwangerschaft</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Gesund ins Leben (2026)</text>
+      </g>
+      <g ${hotspot("schwangerschaft-beikost", 1, sel, "2. Schutz vor Listeriose und Toxoplasmose", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Roh · Räucherfisch · Schmiere</text>
+        <rect x="269" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Ei fest · TK-Beeren ~90 °C</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Infektionsschutz</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Listeriose &amp; Toxoplasmose</text>
+      </g>
+      <g ${hotspot("schwangerschaft-beikost", 2, sel, "3. Beikoststart im 5. bis 7. Lebensmonat nach Reifezeichen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">5.–7. Mon. (17–26 Wo.)</text>
+        <rect x="500" y="106" width="182" height="24" rx="6" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Weiterstillen · Reifezeichen</text>
+        <rect x="500" y="136" width="182" height="24" rx="6" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Ab 3. Brei: Wasser/Becher</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Beikost &amp; Stillen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Abou-Dakn et al. (2024)</text>
+      </g>
+    </svg>`,
+  },
+
+  "sicherheit-kleinkind-essen": {
+    id: "sicherheit-kleinkind-essen",
+    title: "Akute Lebensmittelsicherheit im 1.–4. Lebensjahr",
+    caption: "Klicke einen Schutzbereich an, um Botulismus-, Aspirations- und Infektionsregeln sauber zu trennen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Kleinkindsicherheit: kein Honig im 1. Lebensjahr gegen Botulismus, exakter Aspirationsschutz für Nüsse, Karotten und Trauben sowie Verzicht auf rohe tierische Produkte und salzarme Kinderportion.",
+    parts: [
+      {
+        id: "botulismus",
+        label: "1 · Honig < 1 Jahr tabu",
+        subtitle: "BfR: Säuglingsbotulismus",
+        detail:
+          "Natürlicher Bienenhonig kann Sporen von Clostridium botulinum enthalten — im 1. Lebensjahr strikt weglassen (auch nicht auf Schnuller/Brustwarze oder im Tee; normales Erwärmen tötet Sporen nicht ab).",
+      },
+      {
+        id: "aspiration",
+        label: "2 · Textur & Schnitt",
+        subtitle: "Nüsse · Karotten · Trauben",
+        detail:
+          "Nüsse/Mandeln NIE ganz oder gehackt (nur fein gemahlen eingerührt oder glattes Mus dünn aufgestrichen/eingerührt). Harte rohe Karotten fein reiben oder weich garen (Gesund ins Leben / BIÖG). Glatte runde Trauben/Kirschtomaten bei Babys meiden (BIÖG) und für Kleinkinder längs vierteln (NHS).",
+      },
+      {
+        id: "infekt-salz",
+        label: "3 · Rohkost & Salz",
+        subtitle: "≥ 70 °C · TK-Beeren ~90 °C",
+        detail:
+          "Keine rohen tierischen Produkte (Rohwurst, Rohmilch, weiche Eier → tierische Speisen ≥ 70 °C / 2 Min.), Tiefkühlbeeren laut BfR auf etwa 90 °C erhitzen. Kinderportion vor dem Salzen abnehmen (DGE 1–3 J.: ~1 g Salz/Tag).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["sicherheit-kleinkind-essen"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("sicherheit-kleinkind-essen", 0, sel, "1. Striktes Honig-Verbot im 1. Lebensjahr wegen Botulismus", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Kein Honig &lt; 1 Jahr</text>
+        <rect x="38" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">C. botulinum-Sporen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Botulismus-Schutz</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">BfR · 1. Lebensjahr</text>
+      </g>
+      <g ${hotspot("sicherheit-kleinkind-essen", 1, sel, "2. Aspirationsschutz nach Lebensmitteltextur unterscheiden", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Nüsse: gemahlen / Mus</text>
+        <rect x="269" y="106" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Karotte: gerieben / weich</text>
+        <rect x="269" y="136" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Trauben: längs vierteln</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Aspirationsschutz</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">BfR · GIL · BIÖG · NHS</text>
+      </g>
+      <g ${hotspot("sicherheit-kleinkind-essen", 2, sel, "3. Keine rohen Tierprodukte, TK-Beeren auf 90 Grad und Kinderportion vor dem Salzen abnehmen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Tier ≥ 70 °C · Beeren ~90 °C</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Vor Salzen abnehmen</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Hygiene &amp; Salz</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">BfR · ~1 g Salz (1–3 J.)</text>
+      </g>
+    </svg>`,
+  },
+
+  "getraenke-quetschies-brotdose": {
+    id: "getraenke-quetschies-brotdose",
+    title: "Kindergetränke, Quetschbeutel-Kritik & 4-Bausteine-Brotdose",
+    caption: "Klicke einen Baustein an, um Zahnschutz, Kauen und Kita-Pausenbox zu verbinden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Kindergetränken und Brotdose: 820 ml Wasser aus Becher oder Tasse, Kritik an Quetschbeuteln wegen Karies und fehlendem Kauen sowie 4-Bausteine-Kita-Brotdose.",
+    parts: [
+      {
+        id: "wasser-becher",
+        label: "1 · Wasser & Becher",
+        subtitle: "820 ml (1–< 4 J.) · kein Nuckeln",
+        detail:
+          "Kalt abgelaufenes Leitungswasser oder ungesüßter Tee aus offenem Becher bzw. Tasse ist der beste Durstlöscher — ohne Zucker, ohne zahnschmelzangreifende Säuren und ohne Dauer-Nuckelflasche.",
+      },
+      {
+        id: "quetschies",
+        label: "2 · Quetschbeutel-Falle",
+        subtitle: "Karies · Säuren · kein Kauen",
+        detail:
+          "Selbst „100 % Frucht“-Fruchtpüree im Quetschbeutel verleitet zum Dauernuckeln von Fruchtzucker und Säuren (Netzwerk Gesund ins Leben 2023) und umgeht das den zahnschützenden Speichelfluss anregende Kauen.",
+      },
+      {
+        id: "brotdose",
+        label: "3 · 4-Fächer-Brotdose",
+        subtitle: "Didaktisches 4-Bausteine-Schema",
+        detail:
+          "Auf Basis von BIÖG & Gesund ins Leben: 1. Vollkornbasis + 2. milder Eiweiß-Belag/Dip + 3. buntes, altersgerecht geschnittenes Gemüse/Obst zum Kauen + 4. Wasser. Spezielle „Kinderlebensmittel“ sind unnötig (VZ Marktcheck 2025 / VZ NRW).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["getraenke-quetschies-brotdose"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("getraenke-quetschies-brotdose", 0, sel, "1. Wasser und ungesüßter Tee aus Becher oder Tasse", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Wasser · Becher/Tasse</text>
+        <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">820 ml/Tag (1–&lt; 4 J.)</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Durstlöscher</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">D-A-CH · Zahnschutz</text>
+      </g>
+      <g ${hotspot("getraenke-quetschies-brotdose", 1, sel, "2. Kritik an Quetschbeuteln wegen Dauernuckeln und fehlendem Kauen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Dauernuckeln · Karies</text>
+        <rect x="269" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Obststücke kauen</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Quetschbeutel-Check</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Gesund ins Leben (2023)</text>
+      </g>
+      <g ${hotspot("getraenke-quetschies-brotdose", 2, sel, "3. Einfache 4-Bausteine-Brotdose ohne Kinder-Marketing", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Vollkorn + Eiweiß-Belag</text>
+        <rect x="500" y="106" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Gemüse/Obst sicher klein</text>
+        <rect x="500" y="136" width="182" height="24" rx="6" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Keine Comic-Snacks nötig</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Kita-Brotdose</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">BIÖG · VZ Marktcheck 2025</text>
+      </g>
+    </svg>`,
+  },
+
+  "verantwortungsteilung-satter": {
+    id: "verantwortungsteilung-satter",
+    title: "Verantwortungsteilung nach Satter (sDOR): Zwei klare Bahnen",
+    caption: "Klicke eine Bahn an, um Eltern-Aufgaben, Kind-Autonomie und die entlastende Grenze zu sehen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Verantwortungsteilung nach Satter: Eltern-Bahn mit Was, Wann und Wo, die klare Trennlinie ohne Druck oder Ersatzspeisen sowie die Kind-Bahn mit Ob und Wie viel.",
+    parts: [
+      {
+        id: "eltern-bahn",
+        label: "1 · Eltern-Bahn",
+        subtitle: "WAS · WANN · WO",
+        detail:
+          "Eltern wählen ein ausgewogenes Familienangebot (Was), sorgen für verlässliche Mahlzeitenzeiten ohne Dauer-Snacking (Wann) und schaffen einen ruhigen gemeinsamen Essplatz (Wo).",
+      },
+      {
+        id: "trennlinie",
+        label: "2 · Doppellinie",
+        subtitle: "Kein Druck · kein Ersatzessen",
+        detail:
+          "Kleine Erstportion anbieten, max. 1–2× freundlich ermutigen ohne Tricks oder Spiele. Beendet das Kind die Mahlzeit, respektieren Eltern das Sättigungssignal und schieben keine Extraspeisen nach.",
+      },
+      {
+        id: "kind-bahn",
+        label: "3 · Kind-Bahn",
+        subtitle: "OB · WIE VIEL",
+        detail:
+          "Das gesunde Kind spürt Hunger und Sättigung selbst, darf nachfordern oder aufhören und trainiert dadurch eine verlässliche innere Selbstregulation (Satter 1986/1990; Black & Aboud 2011).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["verantwortungsteilung-satter"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("verantwortungsteilung-satter", 0, sel, "1. Eltern-Bahn: Was, Wann und Wo", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="76" width="182" height="24" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="92" text-anchor="middle" class="svg-sub-tiny" font-weight="600">WAS: Ausgewogene Auswahl</text>
+        <rect x="38" y="106" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="122" text-anchor="middle" class="svg-sub-tiny" font-weight="600">WANN: Fester Rhythmus</text>
+        <rect x="38" y="136" width="182" height="24" rx="6" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="152" text-anchor="middle" class="svg-sub-tiny" font-weight="600">WO: Ruhiger Essplatz</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Eltern-Bahn</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Satter sDOR (1986/1990)</text>
+      </g>
+      <g ${hotspot("verantwortungsteilung-satter", 1, sel, "2. Klare Grenze ohne Druck, Tricks oder Ersatzspeisen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Kleine Erstportion</text>
+        <rect x="269" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Tricks · Ersatzessen</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Bleib in deiner Bahn</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Gesund ins Leben · Lohse 2021</text>
+      </g>
+      <g ${hotspot("verantwortungsteilung-satter", 2, sel, "3. Kind-Bahn: Ob und Wie viel", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="78" width="182" height="28" rx="7" fill="var(--viz-c)" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">OB: Probieren / Ablehnen</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" fill="var(--viz-c)" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">WIE VIEL: Hunger &amp; Satt</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Kind-Bahn</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Selbstregulation schützen</text>
+      </g>
+    </svg>`,
+  },
+
+  "picky-eating-ohne-druck": {
+    id: "picky-eating-ohne-druck",
+    title: "Picky Eating: Warum Druck & Deals scheitern — und Mere Exposure wirkt",
+    caption: "Klicke eine Strategie an, um die empirischen Befunde aus RCTs und Metaanalysen zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Picky Eating: kontraproduktiver Essensdruck nach Galloway 2006, Belohnungshandel nach Birch 1984 sowie wirksames druckfreies Mere Exposure nach Wardle 2003 und Nekitsing 2018.",
+    parts: [
+      {
+        id: "druck",
+        label: "1 · Essensdruck (✕)",
+        subtitle: "Galloway et al. (2006)",
+        detail:
+          "„Iss deine Suppe auf!“ löste im Experiment bei Vorschulkindern in der Versuchssituation mehr negative Kommentare und geringeren Verzehr aus.",
+      },
+      {
+        id: "handel",
+        label: "2 · Belohnungshandel (✕)",
+        subtitle: "Birch et al. (1984) · GIL",
+        detail:
+          "Im Vorschul-Experiment von Birch (1984) mit ungewohnten Getränken senkte eine „Wenn-dann“-Belohnung die Beliebtheit der Pflicht-Speise — Gesund ins Leben rät klar: Essen nie als Belohnung oder Strafe!",
+      },
+      {
+        id: "exposure",
+        label: "3 · Mere Exposure (✓)",
+        subtitle: "Nekitsing 2018 · Gesund ins Leben",
+        detail:
+          "Wiederholtes, druckfreies Anbieten und Probieren in purer Form (oft 8–10+ Probierversuche; Nekitsing 2018: 30 Studien / 44 Arme, n = 4 017; moderate Evidenz laut Gesund ins Leben) baut Akzeptanz auf.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["picky-eating-ohne-druck"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("picky-eating-ohne-druck", 0, sel, "1. Kontraproduktiver Essensdruck nach Galloway 2006", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ „Iss deine Suppe auf!“</text>
+        <rect x="38" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Mehr Abwehr · weniger gegessen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Essensdruck</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Galloway et al. (2006)</text>
+      </g>
+      <g ${hotspot("picky-eating-ohne-druck", 1, sel, "2. Belohnungshandel mit Nachtisch nach Birch 1984", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="78" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ „Erst Erbse, dann Eis“</text>
+        <rect x="269" y="116" width="182" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Gemüse ↓ · Süßes ↑</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Belohnungshandel</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Birch 1984 · Gesund ins Leben</text>
+      </g>
+      <g ${hotspot("picky-eating-ohne-druck", 2, sel, "3. Wirksames druckfreies Mere Exposure nach Nekitsing 2018", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ 8–10+ Probierversuche</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Druckfrei + Vorbild</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Mere Exposure</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Nekitsing 2018 (n = 4 017)</text>
+      </g>
+    </svg>`,
+  },
+
+  "baukasten-familienessen": {
+    id: "baukasten-familienessen",
+    title: "Baukasten-Familienessen: Ein Topf, sichere Kinderportion & Mitmachen",
+    caption: "Klicke einen Schritt an, um Kurzbestell-Küche dauerhaft durch getrennte Schüsseln zu ersetzen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Baukasten-Familienessen: gemeinsame salzarme Basis mit Abnehmen der Kinderportion vor dem Salzen, getrennte Schüsseln mit sicherer Komponente und altersgerechtes Einbeziehen.",
+    parts: [
+      {
+        id: "vor-salzen",
+        label: "1 · Erst abnehmen",
+        subtitle: "Salzarme Basis · nachwürzen",
+        detail:
+          "Eine gemeinsame Basis nur mit Kräutern kochen, Kinderportion (1–3 J.: ~1 g Salz/Tag) vor dem Salzen abnehmen — Erwachsene würzen am eigenen Teller nach (BIÖG Familienkost).",
+      },
+      {
+        id: "schuesseln",
+        label: "2 · Baukasten-Tisch",
+        subtitle: "Mind. 1 vertraute Komponente",
+        detail:
+          "Getreide/Kartoffeln, Eiweiß, gedünstetes Gemüse und Dip stehen einzeln in Schüsseln. Alle essen aus derselben Küche, und mindestens eine vertraute Komponente nimmt den Druck raus.",
+      },
+      {
+        id: "mitmachen",
+        label: "3 · Kinder einbeziehen",
+        subtitle: "Waschen · Rühren · Wählen",
+        detail:
+          "Altersgerechte kleine Aufgaben beim Zubereiten machen Zutaten vertraut, fördern Selbstwirksamkeit und hängen laut Dallacker et al. (2019, Beobachtungsstudien) positiv mit der Essqualität zusammen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["baukasten-familienessen"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("baukasten-familienessen", 0, sel, "1. Basis salzarm kochen und Kinderportion vor dem Salzen abnehmen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">1. Kinderportion abnehmen</text>
+        <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">2. Erw. am Teller salzen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Ein Topf · salzarm</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">BIÖG · ~1 g Salz (1–3 J.)</text>
+      </g>
+      <g ${hotspot("baukasten-familienessen", 1, sel, "2. Getrennte Baukasten-Schüsseln statt Kurzbestell-Küche", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="76" width="86" height="36" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="312" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Basis (vertraut)</text>
+        <rect x="365" y="76" width="86" height="36" rx="7" fill="var(--viz-b)" opacity="0.2"/>
+        <text x="408" y="98" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Gemüse</text>
+        <rect x="269" y="118" width="86" height="36" rx="7" fill="var(--viz-b)" opacity="0.2"/>
+        <text x="312" y="140" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Eiweiß</text>
+        <rect x="365" y="118" width="86" height="36" rx="7" fill="var(--viz-b)" opacity="0.2"/>
+        <text x="408" y="140" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Dip / Soße</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Baukasten-Schüsseln</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Keine Extrawurst nötig</text>
+      </g>
+      <g ${hotspot("baukasten-familienessen", 2, sel, "3. Kinder altersgerecht beim Vorbereiten beteiligen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Waschen · Rühren · Legen</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Vertrautheit ohne Zwang</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Altersgerecht helfen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Dallacker et al. (2019)</text>
+      </g>
+    </svg>`,
+  },
+
+  "familien-wochenrhythmus": {
+    id: "familien-wochenrhythmus",
+    title: "Familien-Wochenrhythmus: Qualitätsanker ohne Perfektionsdruck",
+    caption: "Klicke einen Baustein an, um entspannte Alltagsstrukturen mit realistischer Evidenz zu verbinden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Familien-Wochenrhythmus: Qualitätsmerkmale gemeinsamer Mahlzeiten ohne Bildschirm, zwei modulare Wochen-Anker plus zwei 10-Minuten-Defaults und gelassener Umgang mit Ausnahmen.",
+    parts: [
+      {
+        id: "tischqualitaet",
+        label: "1 · Tisch-Qualität",
+        subtitle: "Bildschirm aus · 2–3 h Pausen",
+        detail:
+          "3 Haupt- + 2 kleine Zwischenmahlzeiten mit 2–3 h essensfreien Pausen (dazwischen nur Wasser/ungesüßter Tee, auch keine Milch), Bildschirmmedien aus, freundliche Atmosphäre (Netzwerk Gesund ins Leben).",
+      },
+      {
+        id: "zwei-anker",
+        label: "2 · 2 Anker + Defaults",
+        subtitle: "Realistische Arbeitswoche",
+        detail:
+          "Zwei 20-Minuten-Komponenten-Anker (So + Mi, BfR-sicher flach < 7 °C gekühlt, 2–3 Tage) plus zwei 10-Minuten-Abend-Defaults tragen die ganze Woche ohne Küchen-Burnout.",
+      },
+      {
+        id: "gelassenheit",
+        label: "3 · Ohne Perfektion",
+        subtitle: "Beobachtungs-Evidenz ehrlich",
+        detail:
+          "Dallacker et al. (2018/2019) und Yee et al. (2017) stützen sich überwiegend auf Beobachtungsstudien (kleine Effektstärke): hilfreiche Routinen statt Schuldgefühl an Pizza- oder Krankentagen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["familien-wochenrhythmus"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("familien-wochenrhythmus", 0, sel, "1. Qualitätsmerkmale gemeinsamer Mahlzeiten und Essenspausen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="38" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Bildschirm aus · Ruhe</text>
+        <rect x="38" y="116" width="182" height="28" rx="7" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">2–3 h Pause (nur Wasser)</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Tisch-Qualität</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">3 Haupt- + 2 kl. Snacks</text>
+      </g>
+      <g ${hotspot("familien-wochenrhythmus", 1, sel, "2. Zwei Komponenten-Anker pro Woche plus zwei Abend-Defaults", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="269" y="78" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">So + Mi: 2 Prep-Anker</text>
+        <rect x="269" y="116" width="182" height="28" rx="7" fill="var(--viz-b)" opacity="0.2"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">+ 2× 10-Min.-Defaults</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">2-Anker-Woche</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Kühlen &lt; 7 °C · 2–3 Tage</text>
+      </g>
+      <g ${hotspot("familien-wochenrhythmus", 2, sel, "3. Ehrliche Einordnung ohne Perfektionsdruck", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="500" y="78" width="182" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Beobachtungs-Evidenz</text>
+        <rect x="500" y="116" width="182" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Ausnahmen sind okay</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Gelassen bleiben</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Dallacker 2018/19 · Yee 17</text>
       </g>
     </svg>`,
   },

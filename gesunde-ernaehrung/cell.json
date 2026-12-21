@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:gesunde-ernaehrung",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Gesunde Ernährung (ZAM Academy)",
-  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufe 2 · LB 1–LB 4): 15 Kernlektionen zu Energie, Sättigung & Flüssigkeit (DGE 2024, WHO, Koffein-Schlafmodell, UPF, Alltagsteller), kritischen Mikronährstoffen, Kostformen & klinischen Grenzen (Jod 150 µg, Vitamin D 20 µg, Folsäure 400/800 µg, Eisen, DGE Vegan 2024, §§ 20, 43 SGB V, BIÖG, 112), Einkauf, Etiketten & Budget (EU-LMIV, VO (EG) Nr. 1924/2006, § 4a LMIDV, §§ 4, 5 PAngV) sowie 15-Minuten-/Low-Energy-Küche, BfR-/WHO-Küchensicherheit (≥ 70 °C / ≥ 60 °C / < 7 °C / 2 h) und Acrylamid mit 60 atomaren Entscheidungs- und Sicherheitskarten.",
+  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Vollausbau · LB 1–LB 6): 22 Kernlektionen zu Energie, Sättigung & Flüssigkeit (DGE 2024, WHO, Koffein-Schlafmodell, UPF, Alltagsteller), kritischen Mikronährstoffen, Kostformen & klinischen Grenzen (Jod 150 µg, Vitamin D 20 µg, Folsäure 400/800 µg, Eisen, DGE Vegan 2024, §§ 20, 43 SGB V, BIÖG, 112), Einkauf, Etiketten & Budget (EU-LMIV, VO (EG) Nr. 1924/2006, § 4a LMIDV, §§ 4, 5 PAngV), Feierabendküche & BfR-/WHO-Küchensicherheit (≥ 70 °C / ≥ 60 °C / < 7 °C / 2 h, Acrylamid), 1 000 Tagen & akuter Kleinkind-Sicherheit (Beikost, Honig < 1 J., Nüsse/Karotten/Trauben, Quetschbeutel, Brotdose) sowie Familienküche, Satter-Verantwortungsteilung (sDOR), druckfreiem Mere Exposure, Baukasten-Essen und Wochenrhythmus mit 88 atomaren Entscheidungs- und Sicherheitskarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-21T18:00:00Z",
+  "published_at": "2026-12-21T20:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/gesunde-ernaehrung/",
       "checked": "2026-12-21",
-      "label": "ZAM Academy · Gesunde Ernährung (Stufe 2)"
+      "label": "ZAM Academy · Gesunde Ernährung (Vollausbau LB 1–LB 6)"
     },
     {
       "uri": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
@@ -271,6 +271,126 @@
       "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
       "checked": "2026-12-21",
       "label": "BZfE · How-to Hülsenfrüchte"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben (2026) · Handlungsempfehlungen vor und in der Schwangerschaft"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/schutz-vor-infektionen-durch-lebensmittel-in-der-schwangerschaft/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Schutz vor Lebensmittelinfektionen in der Schwangerschaft"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/gesund-leben-in-der-stillzeit/handlungsempfehlungen/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Handlungsempfehlungen Stillzeit & 1. Lebensjahr"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/beikosteinfuehrung/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Beikosteinführung (5.–7. Monat, Reifezeichen)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/abfolge-und-auswahl-der-beikost/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Abfolge und Auswahl der Beikost"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/beikost/getraenke-ergaenzende-fluessigkeitszufuhr/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Getränke im 1. Lebensjahr"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Schutz vor Infektionen im Kleinkindalter"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/getraenke/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Getränke für Kleinkinder (820 ml Richtwert)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/netzwerk-gesund-ins-leben/aktuelle-meldungen/meldungen-2023/karies-bei-kleinkindern-vorbeugen-aber-wie/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben (2023) · Karies bei Kleinkindern vorbeugen & Quetschbeutel"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/beachtung-von-hunger-und-saettigung/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Beachtung von Hunger und Sättigung (Responsive Feeding)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/erweiterung-der-lebensmittelvielfalt/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Erweiterung der Lebensmittelvielfalt (Neophobie & Probieren)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/essen-lernen/gemeinsame-mahlzeiten/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Gemeinsame Mahlzeiten & Rhythmus"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/cm/350/hinweise_fuer_verbraucher_zum_botulismus_durch_lebensmittel.pdf",
+      "checked": "2026-12-21",
+      "label": "BfR · Hinweise für Verbraucher zum Botulismus (kein Honig < 1 Jahr)"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/familienkost/",
+      "checked": "2026-12-21",
+      "label": "BIÖG (kindergesundheit-info.de) · Familienkost"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/gesunde-kinderernaehrung/",
+      "checked": "2026-12-21",
+      "label": "BIÖG (kindergesundheit-info.de) · Gesunde Kinderernährung (1–6 Jahre)"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/ernaehrung/essen-ausser-haus/kita/",
+      "checked": "2026-12-21",
+      "label": "BIÖG (kindergesundheit-info.de) · Ernährung in der Kita & Brotdose"
+    },
+    {
+      "uri": "https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/",
+      "checked": "2026-12-21",
+      "label": "Ellyn Satter Institute · Satter Division of Responsibility in Feeding (sDOR)"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/",
+      "checked": "2026-12-21",
+      "label": "BfR · Vorkochen für mehrere Tage (~90 °C für Tiefkühlbeeren)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/bestens-unterstuetzt-durchs-1-lebensjahr/handlungsempfehlungen/empfehlungen-fuer-die-mutter/naehrstoffsupplemente-in-der-stillzeit/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Nährstoffsupplemente in der Stillzeit (100 µg Jod/Tag)"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Tabu-Lebensmittel für Kleinkinder (zerkleinern, reiben, pürieren)"
+    },
+    {
+      "uri": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+      "checked": "2026-12-21",
+      "label": "NHS · Preparing food safely for babies (Trauben & Kirschtomaten längs vierteln)"
+    },
+    {
+      "uri": "https://www.gesundheit.gv.at/krankheiten/erste-hilfe/wiederbelebung-kinder.html",
+      "checked": "2026-12-21",
+      "label": "Gesundheitsportal Österreich · Erste Hilfe & Wiederbelebung bei Kindern"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+      "checked": "2026-12-21",
+      "label": "BIÖG · Erste Hilfe am Kind"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/kinderlebensmittel-extrawurst-fuer-den-nachwuchs-10725",
+      "checked": "2026-12-21",
+      "label": "Verbraucherzentrale NRW · Kinderlebensmittel"
     }
   ],
   "atoms": [
@@ -1346,7 +1466,7 @@
           "concept": "Der DGE-Referenzwert liegt bei 150 µg Jod pro Tag; im Alltag hilft sparsam dosiertes jodiertes Speisesalz plus Milchprodukte oder Seefisch.",
           "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
           "materiality": "material",
-          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; in Schwangerschaft und Stillzeit werden zusätzlich 100 bis 150 µg Jod/Tag empfohlen, bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
+          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; laut Netzwerk Gesund ins Leben werden in der Schwangerschaft 100 bis 150 µg Jod/Tag und in der Stillzeit 100 µg/Tag empfohlen (DGE FAQ Jod: 100 bis 150 µg), bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
           "choice_distractors": [
             {
               "text": "Unjodiertes Meersalz und Himalaya-Salz enthalten von Natur aus genug Jod, sodass jodiertes Speisesalz im Alltag überflüssig ist.",
@@ -2223,6 +2343,935 @@
             {
               "text": "Alle gekochten Reste sicherheitshalber schon am selben Abend wegwerfen, weil erneutes Aufwärmen grundsätzlich gesundheitsschädlich ist.",
               "reason": "Erzeugt unnötige Lebensmittelabfälle trotz sauberer BfR-Kühl- und Aufwärmregeln."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02HJKBFSNK8Z39GS13SYZ",
+      "atom_uri": "urn:zam:atom:01MAD02HJKBFSNK8Z39GS13SYZ",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-schwangerschaft-beikost",
+      "title": "Schwangerschaft, Stillzeit und Beikoststart in den ersten 1 000 Tagen",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QN7VTFGNMFPZE312VYJ",
+          "rationale": "Die 1 000-Tage-Regeln bauen unmittelbar auf Folsäure- und Jod-Empfehlungen für Kinderwunsch und Schwangerschaft auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-5",
+          "topic_title": "Frühe Kindheit, 1 000 Tage & kindgerechte Sicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02HM34499A2AA1ECEQFY3",
+          "slug": "ge-ss-infektionsschutz-roh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Lebensmittel meiden Schwangere gegen Listeriose und Toxoplasmose, und was gilt für Eier und Tiefkühlbeeren?",
+          "concept": "Schwangere meiden rohe tierische Lebensmittel, Räucherfisch sowie Schmiere- oder Blauschimmelkäse, waschen bodennahes Gemüse gründlich, garen Eier fest und erhitzen TK-Beeren auf etwa 90 °C.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
+          "materiality": "material",
+          "sample_solution": "Laut Netzwerk Gesund ins Leben und BfR schützen diese Regeln gezielt vor Listeriose, Toxoplasmose, Salmonellen sowie hitzeresistenten Viren wie Noroviren in Tiefkühlbeeren.",
+          "choice_distractors": [
+            {
+              "text": "Schwangere dürfen geräucherten Lachs, Gorgonzola, Rohwurst und ungewaschenen Feldsalat täglich essen, solange alle Zutaten aus biologischer Landwirtschaft stammen und gekühlt waren.",
+              "reason": "Verkennt, dass auch gekühlte Bio-Rohmilch- oder Rohwurstprodukte Listerien oder Toxoplasmen enthalten können."
+            },
+            {
+              "text": "Nur rohes Fleisch stellt in der Schwangerschaft ein Infektionsrisiko dar, während weiche Eier, Blauschimmelkäse, rohe Sprossen und nur kurz aufgetaute Tiefkühlbeeren unbedenklich bleiben.",
+              "reason": "Unterschätzt Salmonellen in nicht durcherhitzten Eiern sowie Noroviren und Bakterien auf Tiefkühlbeeren und Sprossen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schwangere meiden rohe tierische Lebensmittel, Räucherfisch sowie Schmiere- oder Blauschimmelkäse, waschen bodennahes Gemüse gründlich, garen Eier fest und erhitzen TK-Beeren auf etwa 90 °C.",
+              "Weiche Frühstückseier, Rohmilch-Weichkäse und aufgetaute Tiefkühlbeeren sind in der Schwangerschaft unbedenklich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02HNNQA1FWGCGAKYGGVXD",
+          "slug": "ge-beikost-zeitfenster-reife",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann startet die Beikost bei reif geborenen Säuglingen laut Netzwerk Gesund ins Leben, und was gilt fürs Stillen?",
+          "concept": "Die Beikost startet nach Reifezeichen frühestens mit Beginn des fünften und spätestens mit Beginn des siebten Lebensmonats bei weiterem Stillen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
+          "materiality": "material",
+          "sample_solution": "Das empfohlene Fenster von 17 bis 26 Wochen berücksichtigt Eisenbedarf, motorische Reife und sensorische Akzeptanz; Weiterstillen bleibt ausdrücklich empfohlen.",
+          "choice_distractors": [
+            {
+              "text": "Die Beikost beginnt fest am Tag nach der zwölften Lebenswoche unabhängig von Reifezeichen, damit Säuglinge besonders früh ohne Milch auskommen.",
+              "reason": "Missachtet die Untergrenze von 17 Wochen sowie das Abwarten individueller motorischer Reifezeichen."
+            },
+            {
+              "text": "Die Beikost sollte pauschal erst nach dem neunten Lebensmonat starten, und mit der ersten Breimahlzeit muss unmittelbar vollständig abgestillt werden.",
+              "reason": "Überschreitet die Obergrenze von 26 Wochen und widerspricht der Empfehlung zum Weiterstillen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Beikost startet nach Reifezeichen frühestens mit Beginn des fünften und spätestens mit Beginn des siebten Lebensmonats bei weiterem Stillen.",
+              "Die Beikost beginnt erst ab dem neunten Lebensmonat, und mit dem ersten Brei wird sofort abgestillt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02HPWBR3BWQ6QA6TPJWH3",
+          "slug": "ge-beikost-allergene-eisen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Schützt das Meiden häufiger Allergene in der Beikost vor Allergien, und warum empfiehlt der Beikostplan früh eisenreiche Zutaten und Fisch?",
+          "concept": "Das Vermeiden oder Aufschieben häufiger Allergene bietet keinen Allergieschutz; eisenreiche Beikost und ein- bis zweimal wöchentlich Fisch sichern Eisen sowie Omega-3-Fettsäuren.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
+          "materiality": "material",
+          "sample_solution": "Nach 4 bis 6 Monaten sinken die kindlichen Eisenvorräte; laut Netzwerk Gesund ins Leben gelten dieselben Beikost- und Fisch-Empfehlungen auch für Kinder mit erhöhtem Allergierisiko.",
+          "choice_distractors": [
+            {
+              "text": "Häufige Allergene wie Fisch, Ei und fein gemahlene Nüsse sollten aus Vorsicht bis nach dem zweiten Geburtstag vollständig vom Speiseplan gestrichen werden.",
+              "reason": "Reproduziert die überholte Allergie-Meidungsregel, die nach aktueller Leitlinie keinen Schutz bietet."
+            },
+            {
+              "text": "Reine Obst- und Karottenbreie ohne Eisenquellen oder Fisch decken im zweiten Lebenshalbjahr den gesamten Bedarf an Eisen und Omega-3-Fettsäuren problemlos ab.",
+              "reason": "Übersieht die nach 4 bis 6 Monaten abnehmenden Eisenspeicher und den Bedarf an bioverfügbarem Eisen sowie EPA/DHA."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02HR605PXFPB4X9TYSJNJ",
+          "slug": "ge-beikost-getraenke-becher",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wann braucht ein gesundes Baby zusätzliche Getränke zur Milch, welches Getränk empfiehlt das Netzwerk Gesund ins Leben und in welchem Gefäß?",
+          "concept": "Spätestens mit Einführung des dritten Beikostbreis wird kalt abgelaufenes Leitungswasser ohne Dauernuckeln aus einem offenen Becher oder einer Tasse angeboten.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=schwangerschaft-beikost",
+          "materiality": "material",
+          "sample_solution": "Solange das Baby voll gestillt wird oder Anfangsnahrung erhält, reicht der Wassergehalt der Milch aus; ab dem dritten Brei ergänzt Leitungswasser aus Becher oder Tasse ohne Bleileitung.",
+          "choice_distractors": [
+            {
+              "text": "Bereits ab dem zweiten Lebensmonat sollten voll gestillte Säuglinge täglich mehrere Fläschchen leicht gesüßten Fencheltee zum Einschlafen bekommen.",
+              "reason": "Verdrängt Muttermilch, liefert unnötigen Zucker und fördert durch die Einschlaf-Nuckelflasche frühkindliche Karies."
+            },
+            {
+              "text": "Erst ab dem zweiten Geburtstag darf ein Kind überhaupt Leitungswasser aus einem offenen Becher trinken, davor genügen verdünnte Fruchtsäfte aus der Saugflasche.",
+              "reason": "Verschiebt notwendiges Wasser nach Beikoststart zu weit nach hinten und fördert Karies durch Fruchtsaft aus der Flasche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02HRY5WAYRQ9QAJZ31PRG",
+      "atom_uri": "urn:zam:atom:01MAD02HRY5WAYRQ9QAJZ31PRG",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-sicherheit-kleinkind-essen",
+      "title": "Akute Lebensmittelsicherheit im 1. bis 4. Lebensjahr",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DT626NGARVB1BBNX3B",
+          "rationale": "Vertieft die grundlegenden Hinweise zu Kleinkind-Salz und Nuss-Sicherheit zu einem vollständigen Schutzsystem."
+        },
+        {
+          "atom_id": "01MAD02HJKBFSNK8Z39GS13SYZ",
+          "rationale": "Knüpft direkt an den Beikoststart im ersten Lebensjahr und den Übergang zur Familienkost an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-5",
+          "topic_title": "Frühe Kindheit, 1 000 Tage & kindgerechte Sicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02HTHSQBJTXA7B0Q71517",
+          "slug": "ge-kind-honig-botulismus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum darf Säuglingen unter einem Jahr laut BfR kein natürlicher Honig gegeben werden, und hilft normales Erwärmen im Haushalt?",
+          "concept": "Natürlicher Honig kann Clostridium-botulinum-Sporen enthalten und Säuglingsbotulismus auslösen; normales Erwärmen im Haushalt tötet diese Sporen nicht sicher ab.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
+          "materiality": "material",
+          "sample_solution": "Im noch unreifen Säuglingsdarm können Botulinum-Sporen auskeimen; deshalb ist Honig im gesamten ersten Lebensjahr auch im Brei, im Tee und auf Schnuller oder Brustwarze strikt tabu.",
+          "choice_distractors": [
+            {
+              "text": "Honig sollte im ersten Lebensjahr nur wegen des süßen Geschmacks sparsam genutzt werden, wird aber durch kurzes Einrühren in heißen Tee völlig unbedenklich.",
+              "reason": "Verharmlost das akute Botulismus-Risiko und irrt über die Hitzestabilität von Clostridium-botulinum-Sporen."
+            },
+            {
+              "text": "Honig birgt im ersten Lebensjahr ausschließlich ein leichtes Allergierisiko und darf bei gesunden Babys ohne Allergien auf dem Schnuller verwendet werden.",
+              "reason": "Verwechselt Säuglingsbotulismus mit einer harmlosen Unverträglichkeit und ignoriert das ausdrückliche BfR-Schnuller-Verbot."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Natürlicher Honig kann Clostridium-botulinum-Sporen enthalten und Säuglingsbotulismus auslösen; normales Erwärmen im Haushalt tötet diese Sporen nicht sicher ab.",
+              "Ein kleiner Löffel Honig im warmen Tee ist ab dem sechsten Monat sicher, weil Wärme alle Keime sofort zerstört."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02HVWF62C3M0SMQAQSX3N",
+          "slug": "ge-kind-karotte-vs-traube",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich der sichere Aspirationsschutz bei harten rohen Karotten von dem bei weichen Weintrauben für ein zweijähriges Kind?",
+          "concept": "Harte rohe Karotten werden für Kleinkinder fein gerieben oder weich gegart, während glatte runde Weintrauben bei Babys gemieden und für Kleinkinder längs geviertelt sowie entkernt werden.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
+          "materiality": "material",
+          "sample_solution": "Netzwerk Gesund ins Leben und BIÖG warnen vor harten rohen Karottenstücken und runden Früchten; bei Babys rät das BIÖG zum Meiden glatter runder Früchte, für Kleinkinder empfiehlt der NHS längs vierteln und entkernen.",
+          "choice_distractors": [
+            {
+              "text": "Harte rohe Karotten werden durch grobes Längsvierteln völlig sicher, während glatte kernlose Weintrauben schon für acht Monate alte Babys problemlos im Ganzen serviert werden dürfen.",
+              "reason": "Kehrt beide Texturregeln gefährlich um und schafft doppelte Aspirationsgefahr in der Luftröhre."
+            },
+            {
+              "text": "Sowohl rohe Karotten-Viertel als auch ganze Kirschtomaten trainieren ab dem ersten Geburtstag gefahrlos das Abbeißen und brauchen laut Empfehlungen keine besondere Vorbereitung.",
+              "reason": "Ignoriert die laut BfR besonders hohe Aspirationsgefahr fester Gemüsestücke und glatter runder Früchte unter vier Jahren."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Harte rohe Karotten werden für Kleinkinder fein gerieben oder weich gegart, während glatte runde Weintrauben bei Babys gemieden und für Kleinkinder längs geviertelt sowie entkernt werden.",
+              "Sowohl rohe Karotten als auch ganze Weintrauben sind ab zwei Jahren als harte Viertel-Sticks zum Knabbern völlig unbedenklich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02HXP80VX0XTY1RZAXGKE",
+          "slug": "ge-kind-rohe-tierprodukte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche tierischen Produkte und Tiefkühlzutaten sollen Kleinkinder laut Netzwerk Gesund ins Leben nicht unerhitzt essen, und welche Garregel schützt sie?",
+          "concept": "Rohe tierische Produkte bleiben für Kleinkinder tabu, tierische Speisen werden zwei Minuten auf mindestens 70 °C gegart und Tiefkühlbeeren laut BfR auf etwa 90 °C erhitzt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
+          "materiality": "material",
+          "sample_solution": "Die kindliche Immunabwehr reift noch; für Fleisch, Fisch und Eier gelten mindestens 70 °C für zwei Minuten, während das BfR für Tiefkühlbeeren wegen hitzeresistenter Viren wie Noroviren etwa 90 °C empfiehlt.",
+          "choice_distractors": [
+            {
+              "text": "Streichfähige Zwiebelmettwurst, weichgekochte Frühstückseier und nur auf etwa 50 °C angewärmte Tiefkühl-Himbeeren sind für Kleinkinder ab einem Jahr vollständig keimfrei.",
+              "reason": "Verwechselt schwere Lebensmittelinfektionen wie EHEC, Salmonellen oder Noroviren mit harmlosem Immuntraining."
+            },
+            {
+              "text": "Für Tiefkühlbeeren genügt kurzes Auftauen bei Raumtemperatur oder leichtes Erwärmen auf 60 °C, und Rohmilchkäse vom Bauernhof stärkt bei Kleinkindern sicher die Abwehr.",
+              "reason": "Übersieht EHEC- und Campylobacter-Risiken in Rohmilch sowie virale Risiken in nicht durcherhitzten Tiefkühlbeeren."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02HZ4NRKNQM6SHPV0ZEBF",
+          "slug": "ge-kind-aspiration-alter-nuesse",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Altersgruppe trägt laut BfR das höchste Risiko für Aspirationsunfälle durch Nüsse, und wie bleiben Nüsse dennoch sicher auf dem Familientisch?",
+          "concept": "Kinder unter vier Jahren tragen das höchste Aspirationsrisiko durch ganze oder gehackte Nüsse, weshalb Nüsse nur fein gemahlen eingerührt oder als glattes Mus dünn aufgestrichen werden.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=sicherheit-kleinkind-essen",
+          "materiality": "material",
+          "sample_solution": "Laut BfR-Presseinformation 37/2009 gelangen Erdnüsse und Nüsse häufiger in die Atemwege als Spielzeugkleinteile; fein gemahlen oder dünn aufgestrichen beziehungsweise eingerührt bleiben ihre guten Fette sicher nutzbar.",
+          "choice_distractors": [
+            {
+              "text": "Sobald die ersten Schneidezähne mit zwölf Monaten sichtbar sind, können Kleinkinder grob gehackte Erdnüsse und ganze Mandeln gefahrlos über dem Essen mitessen.",
+              "reason": "Unterschätzt das bis zum vierten Lebensjahr fehlende vollständige Mahlgebiss und den noch unreifen Schluckreflex."
+            },
+            {
+              "text": "Nüsse müssen wegen der Verschluckgefahr bis zur Einschulung in jeder Form, also auch fein gemahlen im Brei oder als glattes Mandelmus, komplett verboten bleiben.",
+              "reason": "Verzichtet unnötig auf wertvolle ungesättigte Fettsäuren, obwohl fein gemahlene Nüsse und glatte Muse ausdrücklich empfohlen sind."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02HZTTNKCM37K7MPB5N3K",
+      "atom_uri": "urn:zam:atom:01MAD02HZTTNKCM37K7MPB5N3K",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-getraenke-quetschies-brotdose",
+      "title": "Kindgerechte Getränke, Quetschbeutel-Kritik und Kita-Brotdose",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
+      "prerequisites": [
+        {
+          "atom_id": "01MAD02HRY5WAYRQ9QAJZ31PRG",
+          "rationale": "Die sichere Pausenbox kombiniert Zahnschutz und Getränke direkt mit dem altersgerechten Aspirationsschutz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-5",
+          "topic_title": "Frühe Kindheit, 1 000 Tage & kindgerechte Sicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02J0FX231X31F3DYCJBGW",
+          "slug": "ge-kind-trinkrichtwert-820ml",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher tägliche Getränke-Richtwert gilt laut D-A-CH für Kinder von eins bis unter vier Jahren, und was schützt die Milchzähne?",
+          "concept": "Der Richtwert liegt bei 820 ml Flüssigkeit über Getränke pro Tag, idealerweise als Leitungswasser oder ungesüßter Tee aus Becher oder Tasse ohne Dauernuckeln.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
+          "materiality": "material",
+          "sample_solution": "Wasser und ungesüßte Tees löschen Durst ohne Karieszucker und zahnschmelzangreifende Säuren; offene Becher verhindern das kariesfördernde Dauernuckeln.",
+          "choice_distractors": [
+            {
+              "text": "Kleinkinder zwischen eins und vier Jahren benötigen etwa 1,8 Liter stark verdünnte Apfelschorle pro Tag, am besten dauerhaft griffbereit aus der Nuckelflasche.",
+              "reason": "Überschätzt die Zielmenge deutlich und fördert durch ständiges Nuckeln von Zucker und Fruchtsäuren Karies."
+            },
+            {
+              "text": "Etwa 300 ml gezuckerter Früchtetee reichen pro Tag aus, weil Kinder ihren Flüssigkeitsbedarf vor allem über Milch und Fruchtsäfte decken sollten.",
+              "reason": "Liegt deutlich unter dem D-A-CH-Richtwert von 820 ml und empfiehlt zucker- sowie säurehaltige Getränke statt Wasser."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Richtwert liegt bei 820 ml Flüssigkeit über Getränke pro Tag, idealerweise als Leitungswasser oder ungesüßter Tee aus Becher oder Tasse ohne Dauernuckeln.",
+              "Kleinkinder brauchen täglich mindestens einen Liter Fruchtsaftschorle aus der Saugflasche für genug Vitamine."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02J1YE2CA2YCGKV28H0SN",
+          "slug": "ge-kind-quetschbeutel-risiken",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum rät das Netzwerk Gesund ins Leben im Alltag von Obst-Quetschbeuteln ab, selbst wenn kein Zucker zugesetzt ist?",
+          "concept": "Quetschbeutel mit Fruchtpüree enthalten Zucker plus Fruchtsäuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
+          "materiality": "material",
+          "sample_solution": "Auch reines Fruchtpüree umspült beim Aussaugen lange die Milchzähne und erhöht Karies- sowie Erosionsrisiken; besser sind altersgerechte Obststücke in einer ruhigen Sitzpause.",
+          "choice_distractors": [
+            {
+              "text": "Quetschbeutel sind nur dann problematisch, wenn weißer Kristallzucker zugesetzt wurde, während reine Bio-Fruchtpürees die Milchzähne genauso schützen wie frische gekaute Obststücke.",
+              "reason": "Verkennt, dass auch natürlicher Fruchtzucker und Fruchtsäuren im Saugbeutel Karies und Zahnschmelzerosion fördern."
+            },
+            {
+              "text": "Das Aussaugen weicher Quetschbeutel regt den zahnschützenden Speichelfluss wesentlich stärker an als das gründliche Kauen von altersgerechten Obst- und Gemüsestücken.",
+              "reason": "Kehrt den physiologischen Effekt des Kauens für Speichelfluss, Sättigung und Mundmotorik ins Gegenteil um."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Quetschbeutel mit Fruchtpüree enthalten Zucker plus Fruchtsäuren, verleiten wie Saugflaschen zum Dauernuckeln und umgehen das den zahnschützenden Speichelfluss anregende Kauen.",
+              "Quetschbeutel ohne Zuckerzusatz sind zahnmedizinisch identisch mit frischen gekauten Obststücken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02J2KY0KW61263SKVTM88",
+          "slug": "ge-kind-brotdose-vier-bausteine",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Aus welchen vier schlichten Bausteinen besteht eine alltagstaugliche Kita- oder Schul-Brotdose auf Basis von BIÖG und Netzwerk Gesund ins Leben?",
+          "concept": "Eine Vollkornbasis, ein milder Eiweiß-Belag oder Dip, buntes altersgerecht geschnittenes Gemüse und Obst zum Kauen sowie klares Wasser im Becher oder der Trinkflasche.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
+          "materiality": "material",
+          "sample_solution": "Das praxisnahe Vier-Bausteine-Schema aus Vollkornbrot mit Hummus oder Frischkäse, Paprika und längs geviertelten Trauben plus Wasser sättigt anhaltend und schützt die Zähne.",
+          "choice_distractors": [
+            {
+              "text": "Ein helles Milchbrötchen, ein bunter Kinder-Knusperriegel, ein fruchtiger Quetschbeutel für die Pause und ein kleines Trinkpäckchen mit Fruchtnektar.",
+              "reason": "Kombiniert schnell resorbierbare Zucker, wenig Ballaststoffe und hohes Kariesrisiko statt nährstoffdichter Basics."
+            },
+            {
+              "text": "Ausschließlich rohe, harte Karotten-Sticks und ganze Erdnüsse mit ungesüßtem Mineralwasser ohne sättigende Vollkorn- oder Eiweißkomponente.",
+              "reason": "Lässt wichtige Sättigungsbausteine weg und schafft bei Kindern unter vier Jahren akute Aspirationsgefahr."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02J3EGBK84KCG93TMJ21J",
+          "slug": "ge-kind-kinderlebensmittel-check",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Sind spezielle Kinderlebensmittel für gesunde Kleinkinder nötig, und was zeigte der Marktcheck Kinderlebensmittel 2025 der Verbraucherzentrale?",
+          "concept": "Gesunde Kleinkinder brauchen laut Netzwerk Gesund ins Leben keine speziellen Kinderlebensmittel; im Marktcheck 2025 verfehlten fast alle 152 geprüften Produkte das WHO-Nährwertprofil.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=getraenke-quetschies-brotdose",
+          "materiality": "material",
+          "sample_solution": "Im Marktcheck Kinderlebensmittel 2025 der Verbraucherzentrale Baden-Württemberg erfüllten 2024 nur 2 von 152 Produkten mit Kinderoptik die WHO-Kriterien; laut Verbraucherzentrale NRW sind solche Produkte zudem häufig teurer als normale Basics.",
+          "choice_distractors": [
+            {
+              "text": "Spezielle Kinderlebensmittel mit Comic-Figuren sind für Kleinkinder fachlich unverzichtbar, weil normale Grundlebensmittel den Nährstoffbedarf sonst nicht zuverlässig abdecken.",
+              "reason": "Übernimmt Marketing-Versprechen, obwohl das Netzwerk Gesund ins Leben spezielle Kinderprodukte ausdrücklich als unnötig einstuft."
+            },
+            {
+              "text": "Im Marktcheck 2025 erfüllten fast alle 152 Produkte mit Kinderoptik aus Kategorien wie Keksen und Milchgetränken mühelos die strengen WHO-Kriterien für Zucker, Fett und Salz.",
+              "reason": "Kehrt das tatsächliche Ergebnis des Marktchecks Kinderlebensmittel 2025 ins Gegenteil um."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02J4MF0M9N328MRHS5YRD",
+      "atom_uri": "urn:zam:atom:01MAD02J4MF0M9N328MRHS5YRD",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-verantwortungsteilung-satter",
+      "title": "Responsive Feeding und Verantwortungsteilung nach Satter am Tisch",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=verantwortungsteilung-satter",
+      "prerequisites": [
+        {
+          "atom_id": "01MAD02HRY5WAYRQ9QAJZ31PRG",
+          "rationale": "Sichere Zubereitung ist das Fundament, auf dem entspannte Verantwortungsteilung am Familientisch aufbaut."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-6",
+          "topic_title": "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02J637BZHPH2D6NAPYT2A",
+          "slug": "ge-satter-eltern-vs-kind-bahn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie grenzt die Verantwortungsteilung nach Satter die Aufgaben von Eltern und gesundem Kind am Familientisch voneinander ab?",
+          "concept": "Eltern bestimmen Was, Wann und Wo gegessen wird, während das gesunde Kind selbst bestimmt, Ob und Wie viel es vom angebotenen Essen isst.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=verantwortungsteilung-satter",
+          "materiality": "material",
+          "sample_solution": "Die klare Doppellinie schützt die kindliche Selbstregulation und entlastet Eltern vom täglichen Kampf um jeden einzelnen Löffel.",
+          "choice_distractors": [
+            {
+              "text": "Eltern entscheiden über Was, Wann, Wo und zusätzlich über jeden einzelnen Bissen auf dem Teller, bis alle Komponenten restlos aufgegessen wurden.",
+              "reason": "Durchbricht die Kind-Bahn und stört die angeborene Hunger- und Sättigungswahrnehmung durch elterlichen Druck."
+            },
+            {
+              "text": "Das Kind entscheidet frei über das Was und Wann durch offene Snackschränke, während Eltern erst bei der Menge des Abendessens streng eingreifen.",
+              "reason": "Vertauscht beide Bahnen: fehlende Struktur am Tag führt am Abend häufig zu fehlendem Appetit und Konflikten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eltern bestimmen Was, Wann und Wo gegessen wird, während das gesunde Kind selbst bestimmt, Ob und Wie viel es vom angebotenen Essen isst.",
+              "Eltern bestimmen zusätzlich die genaue Essmenge je Teller, während das Kind den Zeitpunkt der Mahlzeiten wählt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02J7K76BT682NV4H5CT52",
+          "slug": "ge-satter-kleine-portion-beenden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie handeln Eltern nach Netzwerk Gesund ins Leben, wenn ein gesundes Kleinkind früh satt ist und das Essen ablehnt?",
+          "concept": "Zuerst eine kleine Portion anbieten, höchstens ein- bis zweimal freundlich ohne Tricks ermutigen, das Sättigungssignal respektieren, ruhig beenden und kein Ersatzessen nachschieben.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=verantwortungsteilung-satter",
+          "materiality": "material",
+          "sample_solution": "Gesunde Kleinkinder gleichen schwankende Tagesmengen über mehrere Tage aus; ruhiges Beenden ohne Ersatzspeisen erhält den natürlichen Hunger zur nächsten Mahlzeit.",
+          "choice_distractors": [
+            {
+              "text": "Eltern sollten das Kind mit lustigen Spielen oder einem kurzen Video ablenken, bis zumindest die Hälfte des großen Tellers sicher gegessen wurde.",
+              "reason": "Nichtresponsives Ablenken entkoppelt das Essen von den inneren Sättigungssignalen des Kindes."
+            },
+            {
+              "text": "Lehnt das Kind das Familienessen ab, kochen Eltern sofort eine beliebte Extraspeise wie Nudeln mit Ketchup, damit es garantiert satt ins Bett geht.",
+              "reason": "Widerspricht ausdrücklich dem Netzwerk Gesund ins Leben und belohnt Essensverweigerung mit einer Kurzbestell-Küche."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst eine kleine Portion anbieten, höchstens ein- bis zweimal freundlich ohne Tricks ermutigen, das Sättigungssignal respektieren, ruhig beenden und kein Ersatzessen nachschieben.",
+              "Mit Flugzeug-Spielen und einem Tablet zum Weiteressen überreden oder sofort eine Extraportion Würstchen als Ersatz kochen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02J8F243ST53P2JAYF29E",
+          "slug": "ge-responsive-saettigungssignale",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "An welchen Signalen erkennen Eltern bei sechs bis vierundzwanzig Monate alten Kindern Sättigung, und warum ist feinfühliges Reagieren wichtig?",
+          "concept": "Typische Sättigungssignale sind Abwenden von Blick oder Körper, Kopfschütteln, Zappeln oder Spielen mit dem Essen; feinfühliges Reagieren schützt die innere Energieregulation.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=verantwortungsteilung-satter",
+          "materiality": "material",
+          "sample_solution": "Laut Netzwerk Gesund ins Leben sind Hungersignale oft leichter erkennbar als Sättigungssignale; wer Sättigung achtet, stärkt dauerhaft ein gesundes Essverhalten.",
+          "choice_distractors": [
+            {
+              "text": "Echte Sättigung lässt sich bei Kleinkindern grundsätzlich erst am vollständig leeren Teller erkennen, während Kopfschütteln oder Wegdrehen meist bloße Unhöflichkeit bedeuten.",
+              "reason": "Fehlinterpretiert klassische nonverbale Sättigungssignale und verleitet zu kontraproduktivem Weiterfüttern."
+            },
+            {
+              "text": "Sättigungssignale entstehen physiologisch erst ab dem Schulalter, weshalb Eltern im Kleinkindalter die tägliche Kalorienmenge besser per Küchenwaage exakt vorgeben.",
+              "reason": "Verkennt die bereits im Säuglings- und Kleinkindalter angelegte Fähigkeit zur Selbstregulation der Nahrungsaufnahme."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02J9Y4DCJ8ZZYAYK7SCEP",
+          "slug": "ge-satter-grenze-kinderarzt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wo liegt die fachliche Grenze der Verantwortungsteilung nach Satter, und wann sollten Eltern ärztlichen Rat einholen?",
+          "concept": "Die Verantwortungsteilung gilt für gesunde, normal gedeihende Kinder; bei Gewichtsabnahme, Knicken in der Wachstumskurve oder Schluckbeschwerden gehört die Kinderarztpraxis dazu.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=verantwortungsteilung-satter",
+          "materiality": "material",
+          "sample_solution": "Normale Appetitschwankungen sind harmlos, aber medizinische Gedeih- oder Fütterstörungen brauchen rechtzeitige pädiatrische Abklärung statt bloßem Abwarten.",
+          "choice_distractors": [
+            {
+              "text": "Die Verantwortungsteilung ersetzt bei jedem Kind auch bei deutlichem Gewichtsverlust und anhaltendem Würgen über Monate vollständig die ärztliche Untersuchung.",
+              "reason": "Übersieht medizinische Warnzeichen, bei denen ein reines Erziehungsprinzip nicht ausreicht."
+            },
+            {
+              "text": "Schon ein einziger Abend mit wenig Appetit bei einem sonst munteren Kleinkind erfordert sofort eine notfallmäßige Abklärung und Kalorien-Zwangsernährung.",
+              "reason": "Pathologisiert völlig normale Tagesschwankungen im Kleinkindappetit und erzeugt unnötigen Druck."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02JARY0SJ89FCEMK468G4",
+      "atom_uri": "urn:zam:atom:01MAD02JARY0SJ89FCEMK468G4",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-picky-eating-ohne-druck",
+      "title": "Picky Eating und Neophobie ohne Druck und Belohnungshandel",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
+      "prerequisites": [
+        {
+          "atom_id": "01MAD02J4MF0M9N328MRHS5YRD",
+          "rationale": "Druckfreier Umgang mit Neophobie wendet die Verantwortungsteilung direkt auf wählerische Essphasen an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-6",
+          "topic_title": "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02JCGVYJNM6V6MMRA150V",
+          "slug": "ge-picky-neophobie-alter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher Altersspanne erreicht die Nahrungs-Neophobie laut Netzwerk Gesund ins Leben ihren Höhepunkt, und wie ist sie fachlich einzuordnen?",
+          "concept": "Die Nahrungs-Neophobie erreicht zwischen zwei und sechs Jahren ihren Höhepunkt und ist eine normale entwicklungsbiologische Vorsicht statt eines Erziehungsfehlers.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
+          "materiality": "material",
+          "sample_solution": "Bis etwa zum zweiten Geburtstag sind Kinder meist besonders offen; danach schützt normale Vorsicht vor Unbekanntem, bis geduldige Wiederholung neue Speisen vertraut macht.",
+          "choice_distractors": [
+            {
+              "text": "Die Nahrungs-Neophobie tritt ausschließlich in den ersten sechs Lebensmonaten auf und verschwindet ab dem zweiten Geburtstag bei allen Kindern von selbst.",
+              "reason": "Kehrt den tatsächlichen Entwicklungsverlauf um, da die stärkste Skepsis erst zwischen zwei und sechs Jahren auftritt."
+            },
+            {
+              "text": "Wählerisches Essen im Kindergartenalter zeigt fast immer eine dauerhafte Stoffwechselstörung an, die strenges Aufess-Training am Familientisch notwendig macht.",
+              "reason": "Pathologisiert eine normale Entwicklungsphase und leitet eine nachweislich kontraproduktive Maßnahme ab."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nahrungs-Neophobie erreicht zwischen zwei und sechs Jahren ihren Höhepunkt und ist eine normale entwicklungsbiologische Vorsicht statt eines Erziehungsfehlers.",
+              "Das Ablehnen neuer Gemüse zwischen zwei und sechs Jahren beweist fast immer ein schweres elterliches Erziehungsversagen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JDHJF7SS2XQ0R2NWM2F",
+          "slug": "ge-picky-druck-galloway",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Wirkung hatte Aufess-Druck im Experiment von Galloway et al. aus dem Jahr 2006 bei Vorschulkindern?",
+          "concept": "Aufess-Druck löste in der Versuchssituation mehr negative Kommentare aus und senkte den Verzehr statt die Bereitschaft zum Essen zu steigern.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
+          "materiality": "material",
+          "sample_solution": "Galloway et al. zeigten in der Versuchssituation, dass Drängen zum Aufessen der Suppe negativen Affekt und geringere Aufnahme begünstigte; das Netzwerk Gesund ins Leben rät deshalb von Druck ab.",
+          "choice_distractors": [
+            {
+              "text": "Freundliches, aber konsequentes Drängen zum Aufessen verdoppelte im Experiment den Suppenverzehr und sorgte bei den Kindern für sichtbar bessere Stimmung.",
+              "reason": "Behauptet das genaue Gegenteil der experimentell beobachteten Reaktanz und geringeren Aufnahme."
+            },
+            {
+              "text": "Aufess-Druck zeigte im Experiment keinerlei Einfluss auf Verzehr oder kindliche Kommentare, solange Eltern dabei ruhig und ohne laute Stimme blieben.",
+              "reason": "Unterschätzt, dass bereits moderates Drängen den freiwilligen Verzehr und die emotionale Bewertung verschlechterte."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufess-Druck löste in der Versuchssituation mehr negative Kommentare aus und senkte den Verzehr statt die Bereitschaft zum Essen zu steigern.",
+              "Freundlicher, aber konsequenter Aufess-Druck erhöhte im Experiment dauerhaft die Freude und den freiwilligen Verzehr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JEG4KXQ4841Z746GRNE",
+          "slug": "ge-picky-belohnung-birch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum warnen Leitlinien auf Basis von Birch et al. vor einem Wenn-dann-Handel zwischen Gemüse und Nachtisch?",
+          "concept": "Im Experiment von Birch et al. mit ungewohnten Getränken senkte eine Wenn-dann-Belohnung die Beliebtheit der Pflicht-Speise, was Leitlinien gegen Gemüse-Nachtisch-Deals anführen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
+          "materiality": "material",
+          "sample_solution": "Wird eine Speise als Bedingung für eine Belohnung genutzt, lernt das Kind unbewusst, dass die Pflicht-Speise unangenehm und die Belohnung besonders begehrenswert ist; Essen dient weder als Belohnung noch als Strafe.",
+          "choice_distractors": [
+            {
+              "text": "Der Handel zwischen Gemüse und Eis scheitert nur an den zusätzlichen Kalorien des Eises, steigert aber nachweislich die langfristige Vorliebe für Brokkoli und Erbsen.",
+              "reason": "Verkennt den zentralen psychologischen Abwertungseffekt von instrumentellen Wenn-dann-Bedingungen."
+            },
+            {
+              "text": "Solange statt Süßigkeiten kleine Sticker oder Bildschirmzeit als Bedingung für drei Löffel Gemüse vereinbart werden, verschwindet die Abwertung des Gemüses komplett.",
+              "reason": "Übergeht, dass instrumenteller Druck das Essen weiterhin zu einer lästigen Pflicht statt zu einer freien Entdeckung macht."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02JFQ3Y0WTFNWRGBCWPZ8",
+          "slug": "ge-picky-mere-exposure-nekitsing",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche Strategie steigerte in der Metaanalyse von Nekitsing et al. mit 30 Studien und über 4 000 Vorschulkindern die Gemüse-Akzeptanz am stabilsten?",
+          "concept": "Wiederholtes, druckfreies Anbieten und Probieren des Gemüses in purer Form, oft acht bis zehn oder mehr Probierversuche neben einer vertrauten Komponente, wirkt am stabilsten.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=picky-eating-ohne-druck",
+          "materiality": "material",
+          "sample_solution": "Die Metaanalyse von Nekitsing et al. (30 Studien, 44 Interventionsarme, n = 4 017) sowie das Netzwerk Gesund ins Leben (moderate Evidenz) stützen wiederholtes druckfreies Probieren; in der Grundschul-Studie von Wardle et al. (49 Kinder) lag die Sticker-Belohnungsgruppe dazwischen ohne signifikanten Unterschied zur reinen Probiergruppe.",
+          "choice_distractors": [
+            {
+              "text": "Unbeliebtes Gemüse nach zweimaliger Ablehnung ein Jahr lang vollständig vom Tisch nehmen oder ausschließlich heimlich püriert in süßen Soßen verstecken.",
+              "reason": "Verhindert genau jene sichtbare, wiederholte Gewöhnung an Geschmack und Textur, die Akzeptanz aufbaut."
+            },
+            {
+              "text": "Gemüse nur gemeinsam mit einer Süßigkeiten-Prämie anbieten und nach drei erfolglosen Tagen direkt auf spezielle Kinder-Vitaminsäfte umsteigen.",
+              "reason": "Kombiniert kontraproduktiven Belohnungshandel mit zu frühem Aufgeben vor den typischen acht bis zehn Kontakten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02JH4SEG4EX5P8BE295CJ",
+      "atom_uri": "urn:zam:atom:01MAD02JH4SEG4EX5P8BE295CJ",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-baukasten-familienessen",
+      "title": "Baukasten-Familienessen statt Kurzbestell-Küche",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=baukasten-familienessen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAD02J4MF0M9N328MRHS5YRD",
+          "rationale": "Das Baukasten-Prinzip setzt die Eltern-Bahn Was praktisch im Kochalltag um."
+        },
+        {
+          "atom_id": "01MAD02JARY0SJ89FCEMK468G4",
+          "rationale": "Getrennte Schüsseln erleichtern Kindern in der Neophobie-Phase druckfreies Kennenlernen neuer Zutaten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-6",
+          "topic_title": "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02JJ1H1M0202X1ZZGRVN7",
+          "slug": "ge-baukasten-sichere-komponente",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie beendet das Baukasten-Prinzip am Familientisch die erschöpfende Kurzbestell-Küche für unterschiedliche Vorlieben?",
+          "concept": "Alle Bestandteile eines gemeinsamen Gerichts stehen getrennt in Schüsseln auf dem Tisch, inklusive mindestens einer vertrauten Komponente, sodass niemand extra kochen muss.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=baukasten-familienessen",
+          "materiality": "material",
+          "sample_solution": "Getrennte Schüsseln respektieren das Bedürfnis vieler Kinder nach Übersichtlichkeit, sichern eine vertraute Komponente und zeigen neue Gemüse druckfrei im Blickfeld.",
+          "choice_distractors": [
+            {
+              "text": "Eltern kochen jeden Abend zunächst ein scharfes Erwachsenengericht und anschließend einen zweiten schnellen Topf Nudeln mit Ketchup für wählerische Kinder.",
+              "reason": "Verfestigt die kraftraubende Kurzbestell-Küche und untergräbt die gemeinsame Familienkost."
+            },
+            {
+              "text": "Alle Gemüsesorten werden stets fest in einer gemischten Pfanne verkocht, und es gibt bewusst keine vertraute Beilage, damit Kinder schneller alles probieren.",
+              "reason": "Überfordert viele Kinder in der Neophobie-Phase und provoziert unnötige abendliche Machtkämpfe."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle Bestandteile eines gemeinsamen Gerichts stehen getrennt in Schüsseln auf dem Tisch, inklusive mindestens einer vertrauten Komponente, sodass niemand extra kochen muss.",
+              "Jedes Familienmitglied bestellt abends ein eigenes Lieblingsgericht, damit am Tisch garantiert Ruhe herrscht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JJRXQ8A71W275VZP4EW",
+          "slug": "ge-baukasten-vor-salzen-abnehmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie kochen Erwachsene und ein Kleinkind sicher aus demselben Topf, ohne den Kleinkind-Salzrichtwert zu sprengen?",
+          "concept": "Die gemeinsame Basis wird nur mit Kräutern salzarm gekocht, die Kinderportion zuerst abgenommen und der Erwachsenenteil erst am eigenen Teller nachgewürzt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=baukasten-familienessen",
+          "materiality": "material",
+          "sample_solution": "Laut BIÖG Familienkost und DGE schützt „erst abnehmen, dann nachsalzen“ den Kleinkind-Richtwert von etwa 1 g Salz pro Tag ganz ohne doppeltes Kochen.",
+          "choice_distractors": [
+            {
+              "text": "Für Kleinkinder unter drei Jahren müssen grundsätzlich eigene salzfreie Spezialgläschen gekauft werden, weil ein gemeinsamer Familientopf niemals salzarm genug gelingt.",
+              "reason": "Übersieht die einfache und günstige Familienkost-Regel, erst nach dem Abschöpfen am Tisch zu salzen."
+            },
+            {
+              "text": "Sobald ein Kind am Familientisch mitisst, gilt für alle gemeinsam der Erwachsenen-Orientierungswert von sechs Gramm Salz am Tag ohne weitere Anpassung.",
+              "reason": "Überträgt den Erwachsenen-Wert unzulässig auf ein- bis dreijährige Kinder mit deutlich niedrigerem Natrium-Richtwert."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die gemeinsame Basis wird nur mit Kräutern salzarm gekocht, die Kinderportion zuerst abgenommen und der Erwachsenenteil erst am eigenen Teller nachgewürzt.",
+              "Die gesamte Familien-Soße wird mit Brühepulver kräftig gesalzen und anschließend für das Kleinkind mit etwas Wasser verdünnt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JKWK9R0ZY3MH54X69RV",
+          "slug": "ge-baukasten-kinder-einbeziehen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum lohnt es sich laut Dallacker et al., Kinder altersgerecht in die Vorbereitung des Baukasten-Essens einzubeziehen?",
+          "concept": "Kleine Aufgaben wie Gemüse waschen, Dip rühren oder Schüsseln hinstellen machen Zutaten druckfrei vertraut und hängen in Beobachtungsstudien positiv mit der Essqualität zusammen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=baukasten-familienessen",
+          "materiality": "material",
+          "sample_solution": "Beteiligung verwandelt die unruhige Viertelstunde vor dem Essen in gemeinsame Zeit und senkt die Hemmschwelle gegenüber unbekanntem Gemüse ganz ohne Zwang.",
+          "choice_distractors": [
+            {
+              "text": "Kinder sollten der Küche grundsätzlich bis zum zehnten Lebensjahr fernbleiben, weil Mithelfen den Appetit verdirbt und in Studien zu schlechterer Ernährung führte.",
+              "reason": "Widerspricht den Befunden von Dallacker et al. aus dem Jahr 2019 und verschenkt druckfreie Lebensmittel-Vertrautheit."
+            },
+            {
+              "text": "Einbeziehen wirkt nur dann, wenn Kinder das gesamte Abendessen alleine kochen und im Gegenzug verpflichtend jede vorbereitete Zutat aufessen müssen.",
+              "reason": "Überfordert Kinder motorisch und führt durch den Aufess-Zwang wieder kontraproduktiven Druck ein."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02JNNFH9MA5H67Z9VDGJP",
+          "slug": "ge-baukasten-textur-am-tisch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbindest du ein Baukasten-Essen für Erwachsene und ein zweijähriges Kind nahtlos mit den akuten Sicherheitsregeln aus Lernbereich 5?",
+          "concept": "Nüsse nur fein gemahlen oder als Mus für das Kind reichen, Karotten weich garen oder fein reiben, runde Früchte längs vierteln und tierische Zutaten vollständig durchgaren.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=baukasten-familienessen",
+          "materiality": "material",
+          "sample_solution": "Ganze Nüsse oder scharfe Toppings stehen für Erwachsene sicher außer Reichweite; so genießen alle denselben Baukasten ohne Aspirations- oder Infektionsrisiko.",
+          "choice_distractors": [
+            {
+              "text": "Eine große Schüssel gerösteter ganzer Erdnüsse, harte rohe Karotten-Viertel und weichgekochte Eier stehen mitten auf dem Tisch, damit das zweijährige Kind frei zugreift.",
+              "reason": "Verstößt gleichzeitig gegen Aspirations- und Infektionsschutz im Kleinkindalter."
+            },
+            {
+              "text": "Aus Sicherheitsgründen essen Erwachsene am Familientisch ebenfalls ausschließlich fein pürierten Babybrei, solange ein Kleinkind unter vier Jahren mit am Tisch sitzt.",
+              "reason": "Verkennt, dass getrennte Baukasten-Schüsseln und gezielte Textur-Anpassung normale Familienkost sicher möglich machen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAD02JP72JPAT95R9T1SVFEC",
+      "atom_uri": "urn:zam:atom:01MAD02JP72JPAT95R9T1SVFEC",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-familien-wochenrhythmus",
+      "title": "Familienmahlzeiten und Wochenrhythmus ohne Perfektionsdruck",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=familien-wochenrhythmus",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QTCNXXCP9CABW8A1JR8",
+          "rationale": "Der entspannte Wochenrhythmus kombiniert den 12-Teile-Basisvorrat und zwei Komponenten-Anker mit der Familienküche."
+        },
+        {
+          "atom_id": "01MAD02JH4SEG4EX5P8BE295CJ",
+          "rationale": "Baukasten-Gerichte tragen den werktags-tauglichen Familientisch über die ganze Woche."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-6",
+          "topic_title": "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAD02JQMMB25H0PHW0AHKGNW",
+          "slug": "ge-woche-essenspausen-getraenke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Mahlzeitenrhythmus mit Pausen empfiehlt das Netzwerk Gesund ins Leben für Kleinkinder, und was ist in den Pausen vorgesehen?",
+          "concept": "Ein verlässlicher Rhythmus aus etwa drei Haupt- und zwei kleinen Zwischenmahlzeiten mit zwei bis drei Stunden Essenspause, in der es nur Wasser oder ungesüßten Tee gibt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=familien-wochenrhythmus",
+          "materiality": "material",
+          "sample_solution": "Klare Essenspausen ohne Milch oder Snacks dazwischen schützen die Zähne und sorgen dafür, dass Kinder mit echtem Hunger an den Familientisch kommen.",
+          "choice_distractors": [
+            {
+              "text": "Sechs bis acht flexible Snacks über den gesamten Nachmittag inklusive Milch oder Kakao zwischendurch sichern auch ohne Essenspausen einen guten Abendappetit.",
+              "reason": "Dauer-Snacking und Milch in den Pausen dämpfen den Hunger am Familientisch und belasten die Milchzähne."
+            },
+            {
+              "text": "Kleinkinder sollten genau wie manche Erwachsene nur zwei große Mahlzeiten am Tag ohne Zwischenmahlzeiten und ganz ohne Wasser dazwischen bekommen.",
+              "reason": "Passt nicht zum kleineren Magenvolumen und Flüssigkeitsbedarf im Kleinkindalter."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein verlässlicher Rhythmus aus etwa drei Haupt- und zwei kleinen Zwischenmahlzeiten mit zwei bis drei Stunden Essenspause, in der es nur Wasser oder ungesüßten Tee gibt.",
+              "Zwischen den Hauptmahlzeiten sollten Kleinkinder ständig Milch, Salzstangen oder Obstpüree griffbereit haben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JRP8BPY5VBTC78JJA5M",
+          "slug": "ge-woche-bildschirm-atmosphaere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rahmenbedingungen gemeinsamer Familienmahlzeiten betont das Netzwerk Gesund ins Leben für eine gute Esskultur?",
+          "concept": "Ausgeschaltete Bildschirmmedien, genügend Zeit und Ruhe, eine freundliche Atmosphäre am Tisch, elterliches Vorbild und das Fördern selbstständigen Essens.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=familien-wochenrhythmus",
+          "materiality": "material",
+          "sample_solution": "Freundliche, bildschirmfreie Tischzeiten stärken Autonomie, Motorik, Hunger-/Sättigungswahrnehmung und das soziale Lernen am Vorbild.",
+          "choice_distractors": [
+            {
+              "text": "Ein laufender Fernseher oder ein Tablet am Platz sorgt dafür, dass Kinder ruhiger sitzen bleiben und ihre eigenen Sättigungssignale deutlich klarer wahrnehmen.",
+              "reason": "Bildschirmmedien lenken nachweislich von Hunger, Sättigung und sozialem Vorbild ab."
+            },
+            {
+              "text": "Strenge Tischregeln mit absolutem Sprechverbot und vollständigem Füttern durch die Eltern bis zum fünften Geburtstag sichern die beste Ernährungsqualität.",
+              "reason": "Widerspricht freundlicher Atmosphäre und dem empfohlenen Fördern selbstständigen Essens."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausgeschaltete Bildschirmmedien, genügend Zeit und Ruhe, eine freundliche Atmosphäre am Tisch, elterliches Vorbild und das Fördern selbstständigen Essens.",
+              "Ein leiser Zeichentrickfilm neben dem Teller verbessert die Ruhe und fördert die achtsame Sättigungswahrnehmung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAD02JSB3SV8WMKGJKTVMERW",
+          "slug": "ge-woche-dallacker-evidenz-ehrlich",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie ordnen Netzwerk Gesund ins Leben und die Metaanalysen von Dallacker et al. die Evidenz zu gemeinsamen Familienmahlzeiten methodisch ehrlich ein?",
+          "concept": "Häufigere und qualitativ gute Familienmahlzeiten korrelieren positiv mit gesünderer Kinderernährung bei kleiner Effektstärke, doch die Befunde stammen überwiegend aus Beobachtungsstudien.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=familien-wochenrhythmus",
+          "materiality": "material",
+          "sample_solution": "Weil überwiegend Beobachtungsstudien zugrunde liegen, sind gemeinsame Mahlzeiten hilfreiche Alltagsanker — aber ausdrücklich kein Grund für Schuldgefühle bei Schichtdienst oder Ausnahmen.",
+          "choice_distractors": [
+            {
+              "text": "Große randomisierte Langzeitexperimente beweisen zwingend, dass fehlende gemeinsame Abendessen an zwei Werktagen dauerhaft zu schweren Entwicklungsstörungen führen.",
+              "reason": "Übertreibt Beobachtungs-Korrelationen zu einer unbelegten kausalen Katastrophen-Aussage und schürt Schuldgefühle."
+            },
+            {
+              "text": "Die Metaanalysen fanden überhaupt keinen statistischen Zusammenhang zwischen Tischqualität, ausgeschalteten Bildschirmen und der Ernährungsqualität von Kindern.",
+              "reason": "Leugnet die tatsächlich gefundenen, wenn auch kleinen positiven Zusammenhänge in Dallacker et al."
+            }
+          ]
+        },
+        {
+          "id": "01MAD02JT6EXXX96ENTYM52WR0",
+          "slug": "ge-woche-zwei-anker-ausnahmen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie trägt ein realistischer Familien-Wochenrhythmus eine normale Arbeitswoche ohne Perfektionsdruck und Küchen-Burnout?",
+          "concept": "Ein Einkauf mit Standardliste, zwei modulare Komponenten-Anker pro Woche sicher unter 7 °C gekühlt, zwei griffbereite Zehn-Minuten-Defaults und gelassener Umgang mit Ausnahmen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=familien-wochenrhythmus",
+          "materiality": "material",
+          "sample_solution": "Langfristig zählt der ruhige Durchschnitt über Wochen und Monate: ein Pizza-Freitag oder Krankentag zerstört keine gesunde Esskultur, solange das Grundsystem einfach bleibt.",
+          "choice_distractors": [
+            {
+              "text": "Jeden einzelnen Werktag zwei Stunden frisch mit drei Gängen kochen und nach einer einzigen Tiefkühlpizza das gesamte Ernährungskonzept entmutigt abbrechen.",
+              "reason": "Erzeugt durch Alles-oder-nichts-Perfektionismus genau den Erschöpfungs-Abbruch, der vermieden werden soll."
+            },
+            {
+              "text": "Am Sonntag alle sieben Abendessen für die ganze Woche vorkochen und ungekühlt auf dem Herd bereithalten, um unter der Woche gar nicht mehr zu kochen.",
+              "reason": "Verstößt gravierend gegen die BfR-Kühlregel von unter 7 °C und die Verbrauchsfrist von zwei bis drei Tagen."
             }
           ]
         }

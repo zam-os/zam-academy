@@ -26,6 +26,10 @@ const PATHS: Record<IconName, string> = {
     '<polygon points="12,4 21,8.5 12,13 3,8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 13l9 4.5 9-4.5M3 17l9 4.5 9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
   alert:
     '<path d="M12 4 21 19.5H3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><line x1="12" y1="10" x2="12" y2="14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1" fill="currentColor"/>',
+  heart:
+    '<path d="M12 20s-7-4.5-8.5-8.8C2.4 8 4.4 5 7.4 5c1.8 0 3.3 1 4.6 2.5C13.3 6 14.8 5 16.6 5c3 0 5 3 3.9 6.2C19 15.5 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+  users:
+    '<circle cx="9" cy="8.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.8 14.6c2.1.3 3.8 1.8 4.4 4.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
 };
 
 export function svgIcon(name: IconName, size = 18): string {
