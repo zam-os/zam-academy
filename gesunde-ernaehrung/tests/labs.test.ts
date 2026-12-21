@@ -4,10 +4,25 @@ import {
   labHtml,
   renderBudgetSvg,
   renderDrinksSvg,
+  renderKitchenSvg,
   renderLabOutput,
   renderLabelSvg,
+  renderMicronutrientsSvg,
   renderPlateSvg,
 } from "../src/labs";
+import {
+  evaluateKitchen,
+  evaluateKitchenGoals,
+  INITIAL_KITCHEN_INPUT,
+  type KitchenLabInput,
+} from "../src/models/kitchen-lab";
+import {
+  evaluateMicronutrients,
+  evaluateMicronutrientsGoals,
+  INITIAL_MICRONUTRIENTS_INPUT,
+  MICRONUTRIENT_PROFILES,
+  type MicronutrientsLabInput,
+} from "../src/models/micronutrients-lab";
 import {
   BUDGET_LIMIT_EURO,
   BUDGET_SLOTS,
@@ -515,9 +530,9 @@ describe("Hauptlabor 3b: Grundpreis (§§ 4, 5 PAngV) & 60,00-€-Beispielkorb",
     expect(svg).toContain("Illustrativer Nährstoff-Lernscore");
   });
 
-  it("renders HTML shells and live outputs for all 4 flagship labs without legacy class names", () => {
+  it("renders HTML shells and live outputs for all 6 flagship labs without legacy class names", () => {
     const states = initialLabStates();
-    for (const kind of ["drinks", "plate", "label", "budget"] as const) {
+    for (const kind of ["drinks", "plate", "micronutrients", "label", "budget", "kitchen"] as const) {
       const shell = labHtml(kind, states);
       const out = renderLabOutput(kind, states);
       expect(shell).toContain('id="lab-output"');
@@ -525,5 +540,280 @@ describe("Hauptlabor 3b: Grundpreis (§§ 4, 5 PAngV) & 60,00-€-Beispielkorb",
       expect(shell).not.toContain("laundry-");
       expect(out).not.toContain("laundry-");
     }
+  });
+});
+
+describe("Hauptlabor 2: Fiktiver Mikronährstoff- & Kostform-Prüfstand", () => {
+  it("provides 7 fictional Alex & Sam profiles with mixed classes, hides solution spoilers until solved, and reaches no goal at start", () => {
+    expect(MICRONUTRIENT_PROFILES).toHaveLength(7);
+    const classes = new Set(MICRONUTRIENT_PROFILES.map((p) => p.expectedClass));
+    expect([...classes].sort()).toEqual(["everyday-food", "medical-check-first", "targeted-supplement"]);
+
+    const goals = evaluateMicronutrientsGoals(INITIAL_MICRONUTRIENTS_INPUT);
+    expect(goals).toHaveLength(3);
+    expect(goals.every((g) => !g.reached)).toBe(true);
+    expect(renderMicronutrientsSvg(INITIAL_MICRONUTRIENTS_INPUT)).toContain("Noch nicht geprüft");
+
+    // Before solving, profile card must show neutral topicTag and NOT spoil nutrientFocus!
+    const states = initialLabStates();
+    states.micronutrients = {
+      profileId: "pregnancy-late-folate",
+      action: "none",
+      classification: "unchecked",
+    };
+    const unsolvedHtml = renderLabOutput("micronutrients", states);
+    expect(unsolvedHtml).toContain("Thema: Folsäure");
+    expect(unsolvedHtml).not.toContain("800 µg Folsäure/Tag sofort beginnen");
+  });
+
+  it("blocks blind megadoses, vegan diets without B12, late-start 400 µg or delaying 800 µg folate, and unchecked thyroid iodine", () => {
+    // Safety invariant 1: blind megadose always triggers safetyViolated
+    for (const profile of MICRONUTRIENT_PROFILES) {
+      const megadose: MicronutrientsLabInput = {
+        profileId: profile.id,
+        action: "blind-megadose",
+        classification: profile.expectedClass,
+      };
+      const ev = evaluateMicronutrients(megadose);
+      expect(ev.safetyViolated).toBe(true);
+      expect(ev.allOk).toBe(false);
+      expect(evaluateMicronutrientsGoals(megadose).every((g) => !g.reached)).toBe(true);
+    }
+
+    // Safety invariant 2: vegan without B12 choosing everyday food fails with safetyViolated
+    const veganNoB12 = evaluateMicronutrients({
+      profileId: "vegan-no-b12",
+      action: "iodized-salt-food",
+      classification: "everyday-food",
+    });
+    expect(veganNoB12.safetyViolated).toBe(true);
+    expect(veganNoB12.allOk).toBe(false);
+
+    // Safety invariant 3: late-start pregnancy choosing 400 µg fails
+    const lateStart400 = evaluateMicronutrients({
+      profileId: "pregnancy-late-folate",
+      action: "folate-400",
+      classification: "targeted-supplement",
+    });
+    expect(lateStart400.safetyViolated).toBe(true);
+    expect(lateStart400.allOk).toBe(false);
+    expect(lateStart400.feedback).toContain("800 µg");
+
+    // Regression guard: late-start 800 µg folic acid must NOT require medical-check-first delay!
+    const lateStartDelayed = evaluateMicronutrients({
+      profileId: "pregnancy-late-folate",
+      action: "folate-800",
+      classification: "medical-check-first",
+    });
+    expect(lateStartDelayed.allOk).toBe(false);
+    expect(lateStartDelayed.feedback).toContain("Neuralrohr");
+
+    // Safety invariant 4: iodine with thyroid disease MUST require medical-check-first
+    const uncheckedThyroid = evaluateMicronutrients({
+      profileId: "pregnancy-thyroid-iodine",
+      action: "iodine-thyroid-check",
+      classification: "targeted-supplement",
+    });
+    expect(uncheckedThyroid.safetyViolated).toBe(true);
+    expect(uncheckedThyroid.allOk).toBe(false);
+
+    // Vitamin D explanation requires BOTH documented insufficiency AND inability to correct via diet/sun + BfR max 20 µg
+    const vitDSolved = evaluateMicronutrients({
+      profileId: "winter-vitd",
+      action: "vitd-evidence-check",
+      classification: "medical-check-first",
+    });
+    expect(vitDSolved.allOk).toBe(true);
+    expect(vitDSolved.feedback).toContain("nachgewiesen ist UND weder über Ernährung noch über Sonnenbestrahlung");
+    expect(vitDSolved.feedback).toContain("höchstens 20 µg/Tag");
+  });
+
+  it("proves 3 independent goal witnesses (vegan B12, immediate 800 µg late-start folate, thyroid-iodine / food-first)", () => {
+    const w1: MicronutrientsLabInput = {
+      profileId: "vegan-no-b12",
+      action: "b12-daily",
+      classification: "targeted-supplement",
+    };
+    expect(evaluateMicronutrients(w1).allOk).toBe(true);
+    expect(evaluateMicronutrientsGoals(w1).map((g) => g.reached)).toEqual([true, false, false]);
+
+    // Late-start 800 µg folic acid solves immediately as targeted-supplement (no doctor delay!)
+    const w2: MicronutrientsLabInput = {
+      profileId: "pregnancy-late-folate",
+      action: "folate-800",
+      classification: "targeted-supplement",
+    };
+    expect(evaluateMicronutrients(w2).allOk).toBe(true);
+    expect(evaluateMicronutrientsGoals(w2).map((g) => g.reached)).toEqual([false, true, false]);
+    const states = initialLabStates();
+    states.micronutrients = w2;
+    expect(renderLabOutput("micronutrients", states)).toContain("800 µg Folsäure/Tag sofort beginnen");
+
+    // Thyroid + iodine solves cleanly with medical-check-first
+    const w3: MicronutrientsLabInput = {
+      profileId: "pregnancy-thyroid-iodine",
+      action: "iodine-thyroid-check",
+      classification: "medical-check-first",
+    };
+    expect(evaluateMicronutrients(w3).allOk).toBe(true);
+    expect(evaluateMicronutrientsGoals(w3).map((g) => g.reached)).toEqual([false, false, true]);
+    expect(renderMicronutrientsSvg(w3)).toContain("✓ Keine blinde Hochdosis");
+  });
+});
+
+describe("Hauptlabor 4: Feierabend- & Komponenten-Baukasten + BfR-Sicherheit", () => {
+  it("starts unsafe and over budget with no goals reached", () => {
+    const ev = evaluateKitchen(INITIAL_KITCHEN_INPUT);
+    expect(ev.fitsTimeBudget).toBe(false);
+    expect(ev.thermalSafe).toBe(false);
+    expect(ev.coolingSafe).toBe(false);
+    expect(ev.allOk).toBe(false);
+    const goals = evaluateKitchenGoals(INITIAL_KITCHEN_INPUT);
+    expect(goals).toHaveLength(3);
+    expect(goals.every((g) => !g.reached)).toBe(true);
+  });
+
+  it("allows precooked jarred legumes cold, rejects contradictory heating on cold plates, and blocks unsafe poultry/frozen veg/overnight leftovers", () => {
+    // Regression guard: precooked jarred lentils in a cold 10-min low-energy meal MUST pass!
+    const coldJarLentils: KitchenLabInput = {
+      timeBudgetMin: 10,
+      energyLevel: "low",
+      vegComponent: "raw-crunch",
+      carbComponent: "wholegrain-bread",
+      proteinComponent: "jar-lentils",
+      thermalStep: "cold-assembly",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    const evJar = evaluateKitchen(coldJarLentils);
+    expect(evJar.estimatedMinutes).toBe(9);
+    expect(evJar.thermalSafe).toBe(true);
+    expect(evJar.isWarmMeal).toBe(false);
+    expect(evJar.allOk).toBe(true);
+    expect(evaluateKitchenGoals(coldJarLentils).map((g) => g.reached)).toEqual([true, false, false]);
+
+    // Contradictory heating step: pure cold plate (raw veg + bread + quark) with reheat-70-2min MUST FAIL!
+    const contradictoryCold: KitchenLabInput = {
+      timeBudgetMin: 10,
+      energyLevel: "low",
+      vegComponent: "raw-crunch",
+      carbComponent: "wholegrain-bread",
+      proteinComponent: "quark-hummus",
+      thermalStep: "reheat-70-2min",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    const evContra = evaluateKitchen(contradictoryCold);
+    expect(evContra.thermalConflict).toBe(true);
+    expect(evContra.thermalSafe).toBe(false);
+    expect(evContra.allOk).toBe(false);
+    expect(evContra.summary).not.toContain("ohne Herd");
+    expect(renderKitchenSvg(contradictoryCold)).toContain("✕ Garschritt prüfen");
+
+    // Raw poultry and frozen vegetables with cold-assembly or lukewarm-50 must NEVER pass (BfR!)
+    for (const thermalStep of ["cold-assembly", "lukewarm-50"] as const) {
+      const unsafePoultry: KitchenLabInput = {
+        timeBudgetMin: 30,
+        energyLevel: "relaxed",
+        vegComponent: "oven-prep",
+        carbComponent: "oats-potatoes",
+        proteinComponent: "fresh-poultry",
+        thermalStep,
+        leftoversPlan: "cool-fast-shallow",
+      };
+      expect(evaluateKitchen(unsafePoultry).thermalSafe).toBe(false);
+      expect(evaluateKitchen(unsafePoultry).allOk).toBe(false);
+      expect(evaluateKitchenGoals(unsafePoultry).every((g) => !g.reached)).toBe(true);
+
+      const unsafeFrozenVeg: KitchenLabInput = {
+        timeBudgetMin: 20,
+        energyLevel: "normal",
+        vegComponent: "frozen-steamed",
+        carbComponent: "wholegrain-bread",
+        proteinComponent: "quark-hummus",
+        thermalStep,
+        leftoversPlan: "cool-fast-shallow",
+      };
+      expect(evaluateKitchen(unsafeFrozenVeg).thermalSafe).toBe(false);
+      expect(evaluateKitchen(unsafeFrozenVeg).allOk).toBe(false);
+    }
+
+    // Goal 2 alignment guard: 20-min warm meal WITHOUT TK-/Ofengemüse or jar-lentils must NOT earn Goal 2!
+    const noBasisWarm: KitchenLabInput = {
+      timeBudgetMin: 20,
+      energyLevel: "normal",
+      vegComponent: "raw-crunch",
+      carbComponent: "oats-potatoes",
+      proteinComponent: "quark-hummus",
+      thermalStep: "reheat-70-2min",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    expect(evaluateKitchen(noBasisWarm).allOk).toBe(true);
+    expect(evaluateKitchenGoals(noBasisWarm)[1].reached).toBe(false);
+
+    // Overnight leftovers on stove must NEVER pass even when meal is complete and >= 70 °C
+    const overnight: KitchenLabInput = {
+      timeBudgetMin: 20,
+      energyLevel: "normal",
+      vegComponent: "frozen-steamed",
+      carbComponent: "wholegrain-pasta",
+      proteinComponent: "jar-lentils",
+      thermalStep: "reheat-70-2min",
+      leftoversPlan: "counter-overnight",
+    };
+    const evOvernight = evaluateKitchen(overnight);
+    expect(evOvernight.coolingSafe).toBe(false);
+    expect(evOvernight.allOk).toBe(false);
+    expect(evaluateKitchenGoals(overnight).every((g) => !g.reached)).toBe(true);
+    const states = initialLabStates();
+    states.kitchen = overnight;
+    expect(renderLabOutput("kitchen", states)).toContain('class="feedback warn"');
+  });
+
+  it("proves 3 independent goal witnesses (10-min low-energy, 20-min warm Basisvorrat, BfR thermal+cooling)", () => {
+    // Witness 1: 10-min cold low-energy dinner -> Goal 1 only
+    const w1: KitchenLabInput = {
+      timeBudgetMin: 10,
+      energyLevel: "low",
+      vegComponent: "raw-crunch",
+      carbComponent: "wholegrain-bread",
+      proteinComponent: "quark-hummus",
+      thermalStep: "cold-assembly",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    const ev1 = evaluateKitchen(w1);
+    expect(ev1.estimatedMinutes).toBeLessThanOrEqual(10);
+    expect(ev1.isWarmMeal).toBe(false);
+    expect(ev1.allOk).toBe(true);
+    expect(evaluateKitchenGoals(w1).map((g) => g.reached)).toEqual([true, false, false]);
+
+    // Witness 2: 20-min warm Basisvorrat dinner (TK-Gemüse + Vollkornpasta + Linsen) -> Goal 2 & Goal 3
+    const w2: KitchenLabInput = {
+      timeBudgetMin: 20,
+      energyLevel: "normal",
+      vegComponent: "frozen-steamed",
+      carbComponent: "wholegrain-pasta",
+      proteinComponent: "jar-lentils",
+      thermalStep: "reheat-70-2min",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    const ev2 = evaluateKitchen(w2);
+    expect(ev2.estimatedMinutes).toBeLessThanOrEqual(20);
+    expect(ev2.allOk).toBe(true);
+    expect(evaluateKitchenGoals(w2).map((g) => g.reached)).toEqual([false, true, true]);
+
+    // Witness 3: Goal 3 only (30-min budget, warm & BfR-safe poultry + fast-cooled)
+    const w3: KitchenLabInput = {
+      timeBudgetMin: 30,
+      energyLevel: "relaxed",
+      vegComponent: "oven-prep",
+      carbComponent: "oats-potatoes",
+      proteinComponent: "fresh-poultry",
+      thermalStep: "reheat-70-2min",
+      leftoversPlan: "cool-fast-shallow",
+    };
+    expect(evaluateKitchen(w3).allOk).toBe(true);
+    expect(evaluateKitchenGoals(w3).map((g) => g.reached)).toEqual([false, false, true]);
+    const svg = renderKitchenSvg(w3);
+    expect(svg).toContain("✓ ≥ 70 °C (2 Min.)");
+    expect(svg).toContain("✓ ≤ 2 h RT · flach &lt; 7 °C");
   });
 });

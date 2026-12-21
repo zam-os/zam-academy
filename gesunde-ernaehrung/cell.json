@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:gesunde-ernaehrung",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Gesunde Ernährung (ZAM Academy)",
-  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3): 8 Kernlektionen zu Energie, Sättigung & Flüssigkeit (DGE 2024, WHO, Koffein-Schlafmodell, UPF differenziert, Alltagsteller) sowie Einkaufen, Etiketten-Detektiv & Budget-Kompetenz (EU-LMIV, VO (EG) Nr. 1924/2006, § 4a LMIDV, §§ 4, 5 PAngV, Abend-Defaults) mit 32 atomaren Entscheidungs- und Sicherheitskarten.",
+  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufe 2 · LB 1–LB 4): 15 Kernlektionen zu Energie, Sättigung & Flüssigkeit (DGE 2024, WHO, Koffein-Schlafmodell, UPF, Alltagsteller), kritischen Mikronährstoffen, Kostformen & klinischen Grenzen (Jod 150 µg, Vitamin D 20 µg, Folsäure 400/800 µg, Eisen, DGE Vegan 2024, §§ 20, 43 SGB V, BIÖG, 112), Einkauf, Etiketten & Budget (EU-LMIV, VO (EG) Nr. 1924/2006, § 4a LMIDV, §§ 4, 5 PAngV) sowie 15-Minuten-/Low-Energy-Küche, BfR-/WHO-Küchensicherheit (≥ 70 °C / ≥ 60 °C / < 7 °C / 2 h) und Acrylamid mit 60 atomaren Entscheidungs- und Sicherheitskarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-21T13:30:00Z",
+  "published_at": "2026-12-21T18:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/gesunde-ernaehrung/",
       "checked": "2026-12-21",
-      "label": "ZAM Academy · Gesunde Ernährung (Stufe 1)"
+      "label": "ZAM Academy · Gesunde Ernährung (Stufe 2)"
     },
     {
       "uri": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
@@ -113,9 +113,24 @@
       "label": "§ 43 SGB V · Ergänzende Leistungen zur Rehabilitation"
     },
     {
-      "uri": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/04_AntragstellerUnternehmen/01_HealthClaims/lm_healthClaims_node.html",
+      "uri": "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/naehrwertinformationen-health-claims.html",
       "checked": "2026-12-21",
-      "label": "BVL · Gesundheitsbezogene Aussagen – Health Claims"
+      "label": "BMLEH · Nährwert- und gesundheitsbezogene Angaben (Health Claims)"
+    },
+    {
+      "uri": "https://www.bmleh.de/DE/themen/ernaehrung/lebensmittel-kennzeichnung/pflichtangaben/allergenkennzeichnung.html",
+      "checked": "2026-12-21",
+      "label": "BMLEH · Allergenkennzeichnung ist Pflicht"
+    },
+    {
+      "uri": "https://www.bmleh.de/SharedDocs/Downloads/DE/_Ernaehrung/Lebensmittel-Kennzeichnung/leitsatze-gesamt.pdf?__blob=publicationFile&v=2",
+      "checked": "2026-12-21",
+      "label": "BMLEH / DLMBK · Leitsätze des Deutschen Lebensmittelbuchs"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/frsaftv_2004/__3.html",
+      "checked": "2026-12-21",
+      "label": "§ 3 FrSaftErfrischGetrV · Fruchtsaft & Fruchtnektar"
     },
     {
       "uri": "https://www.lebensmittelklarheit.de/fragen-antworten/ananas-im-eigenen-saft-ohne-zuckerzusatz",
@@ -125,7 +140,7 @@
     {
       "uri": "https://www.verbraucherzentrale.de/sites/default/files/2025-03/marktcheck-kinderlebensmittel-2025.pdf",
       "checked": "2026-12-21",
-      "label": "Verbraucherzentralen (März 2025) · Marktcheck Kinderlebensmittel 2025"
+      "label": "Verbraucherzentrale Baden-Württemberg (März 2025) · Marktcheck Kinderlebensmittel 2025"
     },
     {
       "uri": "https://www.gesetze-im-internet.de/lmidv/__4a.html",
@@ -141,6 +156,121 @@
       "uri": "https://www.gesetze-im-internet.de/pangv_2022/__5.html",
       "checked": "2026-12-21",
       "label": "§ 5 PAngV · Mengeneinheiten und Abtropfgewicht"
+    },
+    {
+      "uri": "https://www.dge.de/wissenschaft/referenzwerte/natrium/",
+      "checked": "2026-12-21",
+      "label": "DGE · Referenzwerte Natrium"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/presseinformation/kraeutertees-unbedingt-mit-kochendem-wasser-aufgiessen/",
+      "checked": "2026-12-21",
+      "label": "BfR · Kräuter- und Früchtetees mit kochendem Wasser aufgießen"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/jod/",
+      "checked": "2026-12-21",
+      "label": "DGE (2025) · FAQ Jod"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/",
+      "checked": "2026-12-21",
+      "label": "DGE (2025) · FAQ Vitamin D"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/folat/",
+      "checked": "2026-12-21",
+      "label": "DGE (2025) · FAQ Folat"
+    },
+    {
+      "uri": "https://www.dge.de/wissenschaft/referenzwerte/eisen/",
+      "checked": "2026-12-21",
+      "label": "DGE · Referenzwerte Eisen"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-b12/",
+      "checked": "2026-12-21",
+      "label": "DGE · FAQ Vitamin B12"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-folsaeure/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Supplement Folsäure"
+    },
+    {
+      "uri": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-jod/",
+      "checked": "2026-12-21",
+      "label": "Netzwerk Gesund ins Leben · Supplement Jod in der Schwangerschaft"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/gesundheitliche-risikobewertung-spezieller-lebensmittelgruppen/gesundheitliche-bewertung-von-nahrungsergaenzungsmitteln/",
+      "checked": "2026-12-21",
+      "label": "BfR · Gesundheitliche Bewertung von Nahrungsergänzungsmitteln"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "checked": "2026-12-21",
+      "label": "§ 20 SGB V · Primäre Prävention und Gesundheitsförderung"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/",
+      "checked": "2026-12-21",
+      "label": "BfR (2024) · Lebensmittelinfektionen im Privathaushalt"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "checked": "2026-12-21",
+      "label": "BfR · Korrektes Kühlen von Lebensmitteln im Privathaushalt"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-acrylamid-in-lebensmitteln/",
+      "checked": "2026-12-21",
+      "label": "BfR (2024) · Fragen und Antworten zu Acrylamid"
+    },
+    {
+      "uri": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+      "checked": "2026-12-21",
+      "label": "WHO · Five Keys to Safer Food"
+    },
+    {
+      "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+      "checked": "2026-12-21",
+      "label": "BZfE · Haltbarkeit von Lebensmitteln"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/presseinformation/hochdosierte-nahrungsergaenzungsmittel-mit-vitamin-d-koennen-langfristig-die-gesundheit-beeintraechtigen-1/",
+      "checked": "2026-12-21",
+      "label": "BfR (PI 27/2023) · Hochdosierte Vitamin-D-NEM"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-eisen-in-lebensmitteln/",
+      "checked": "2026-12-21",
+      "label": "BfR · Fragen und Antworten zu Eisen in Lebensmitteln"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/faq/eisen/",
+      "checked": "2026-12-21",
+      "label": "DGE · FAQ Eisen"
+    },
+    {
+      "uri": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+      "checked": "2026-12-21",
+      "label": "DGE · Intervallfasten"
+    },
+    {
+      "uri": "https://www.daab.de/fileadmin/images/Anaphylaxie/paedadogisches_Material/Anaphylaxie-Notfallplan.pdf",
+      "checked": "2026-12-21",
+      "label": "DAAB · Anaphylaxie-Notfallplan (PDF)"
+    },
+    {
+      "uri": "https://www.dzg-online.de/wie-wird-die-diagnose-gestellt",
+      "checked": "2026-12-21",
+      "label": "DZG · Zöliakie-Diagnostik (weiter Gluten essen)"
+    },
+    {
+      "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
+      "checked": "2026-12-21",
+      "label": "BZfE · How-to Hülsenfrüchte"
     }
   ],
   "atoms": [
@@ -1176,6 +1306,923 @@
             {
               "text": "Gemüse und Obst ganz hinten im untersten Fach verstecken, damit sie länger unangetastet bleiben.",
               "reason": "Führt zu weniger Gemüseverzehr und mehr Lebensmittelabfällen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QN7VTFGNMFPZE312VYJ",
+      "atom_uri": "urn:zam:atom:01MACQ5QN7VTFGNMFPZE312VYJ",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-mikronaehrstoffe-alltag",
+      "title": "Engpass-Nährstoffe in Deutschland gezielt und sicher abdecken",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DT626NGARVB1BBNX3B",
+          "rationale": "Die Deckung kritischer Mikronährstoffe baut direkt auf der pflanzenbetonten Basis und dem Jodsalz-Prinzip des Alltagstellers auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-2",
+          "topic_title": "Kritische Mikronährstoffe, Kostformen & Grenzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QNJE1H93CF7P19W7QMM",
+          "slug": "ge-mikro-jod-alltag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie hoch ist der aktuelle DGE-Referenzwert für Jod bei Erwachsenen, und welcher einfache Alltagshebel schließt diese Lücke sicher ohne Tabletten?",
+          "concept": "Der DGE-Referenzwert liegt bei 150 µg Jod pro Tag; im Alltag hilft sparsam dosiertes jodiertes Speisesalz plus Milchprodukte oder Seefisch.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
+          "materiality": "material",
+          "sample_solution": "Unjodiertes Meersalz liefert kaum Jod; in Schwangerschaft und Stillzeit werden zusätzlich 100 bis 150 µg Jod/Tag empfohlen, bei Schilddrüsenerkrankungen zwingend erst nach ärztlicher Rücksprache. Vor hochdosierten Algenpräparaten warnen DGE und BfR.",
+          "choice_distractors": [
+            {
+              "text": "Unjodiertes Meersalz und Himalaya-Salz enthalten von Natur aus genug Jod, sodass jodiertes Speisesalz im Alltag überflüssig ist.",
+              "reason": "Verbreiteter Meersalz-Irrtum: Meersalz enthält von Natur aus nur vernachlässigbare Spuren an Jod."
+            },
+            {
+              "text": "Erwachsene sollten ohne ärztliche Kontrolle täglich hochdosierte Algen-Jod-Präparate einnehmen, um die Schilddrüse maximal zu versorgen.",
+              "reason": "Ignoriert die BfR-Warnung vor unkontrollierten Jod-Überdosierungen aus Algenpräparaten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der DGE-Referenzwert liegt bei 150 µg Jod pro Tag; im Alltag hilft sparsam dosiertes jodiertes Speisesalz plus Milchprodukte oder Seefisch.",
+              "Unjodiertes Meersalz deckt den Jodbedarf zuverlässig ohne jodiertes Speisesalz ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QNXSXS0ZQM42VQ034QN",
+          "slug": "ge-mikro-folsaeure-400-800",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Folsäure-Dosis und Dauer empfiehlt das Netzwerk Gesund ins Leben bei Kinderwunsch und beim Spätstart nach positivem Test?",
+          "concept": "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption oder 800 µg bei Spätstart, jeweils sofort bis zum Ende der 12. Schwangerschaftswoche.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
+          "materiality": "material",
+          "sample_solution": "Weil sich das Neuralrohr bereits ca. 4 Wochen nach der Konzeption schließt, startet man 800 µg Folsäure bei Spätstart sofort ohne Arzt-Aufschub. Nur ein zusätzliches Jod-Supplement erfordert bei Schilddrüsenerkrankung vorherige Arztrücksprache.",
+          "choice_distractors": [
+            {
+              "text": "Bei einem späteren Beginn nach positivem Test wartet man mit Folsäure erst mehrere Wochen auf einen Facharzttermin und nimmt danach höchstens 200 µg.",
+              "reason": "Versäumt das kurze Zeitfenster bis zum Neuralrohrverschluss etwa 4 Wochen nach der Konzeption."
+            },
+            {
+              "text": "Nach einem positiven Schwangerschaftstest bringt Folsäure keinen Nutzen mehr und wird deshalb laut Leitlinie vollständig weggelassen.",
+              "reason": "Fehlschluss zum Spätstart: Gerade bei Spätstart empfiehlt das Netzwerk Gesund ins Leben sofort 800 µg Folsäure täglich bis Ende 12. SSW."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "400 µg Folsäure täglich ab mindestens 4 Wochen vor Konzeption oder 800 µg bei Spätstart, jeweils sofort bis zum Ende der 12. Schwangerschaftswoche.",
+              "Bei Spätstart genügen stets 400 µg Folsäure erst nach vorheriger mehrwöchiger Facharzt-Abklärung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QP80MJNGZFN8XVXF8V8",
+          "slug": "ge-mikro-vitd-schaetzwert",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wann empfiehlt die DGE ein Vitamin-D-Präparat, und welche Dosierungsgrenze nennt das BfR in Presseinformation 27/2023?",
+          "concept": "Nur bei nachgewiesener unzureichender Versorgung, die weder Kost noch Sonne beheben; das BfR rät bei Ergänzung zu höchstens 20 µg täglich statt 100 µg.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
+          "materiality": "material",
+          "sample_solution": "Laut DGE FAQ Vitamin D (Frage 12) müssen beide Bedingungen erfüllt sein; laut BfR-PI 27/2023 sind 100 µg täglich nicht nötig und bergen langfristige Gesundheitsrisiken.",
+          "choice_distractors": [
+            {
+              "text": "Die DGE empfiehlt allen gesunden Erwachsenen im Winter pauschal 100 µg Vitamin D täglich als vorbeugende Hochdosis ohne Laborkontrolle.",
+              "reason": "Verwechselt den 20-µg-Schätzwert mit riskanter Selbstmedikation in hoher Dosierung."
+            },
+            {
+              "text": "Vitamin D ist ein wasserlösliches Vitamin, dessen Überschuss der Körper in beliebiger Menge folgenlos über den Urin ausscheidet.",
+              "reason": "Verwechselt fettlösliches Vitamin D mit wasserlöslichen Vitaminen; Überdosierungen können Nieren und Calciumhaushalt schädigen."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QPK1D6M9403WNTNW5AB",
+          "slug": "ge-mikro-eisen-vitc-kaffee",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbesserst du die Aufnahme von pflanzlichem Eisen aus Linsen oder Hafer laut DGE FAQ Eisen ohne vorsorgliche Eisentabletten?",
+          "concept": "Pflanzliches Eisen mit Vitamin C aus Paprika oder Beeren kombinieren und während sowie kurz vor oder nach Mahlzeiten keinen Kaffee oder schwarzen Tee trinken.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=mikronaehrstoffe-alltag",
+          "materiality": "material",
+          "sample_solution": "Polyphenole in Kaffee und schwarzem Tee hemmen Nicht-Hämeisen, während Vitamin C die Aufnahme fördert; vor unkontrollierten Eisen-NEM ohne Mangel rät das BfR (FAQ Eisen) ab.",
+          "choice_distractors": [
+            {
+              "text": "Starken schwarzen Kaffee direkt zum Linsengericht trinken und vorsorglich täglich hochdosierte Eisentabletten ohne Blutbefund einnehmen.",
+              "reason": "Kombiniert einen bekannten Aufnahmehemmer mit riskanter Eigen-Supplementierung von Eisen."
+            },
+            {
+              "text": "Pflanzliches Eisen aus Hülsenfrüchten und Vollkorn lässt sich vom menschlichen Körper grundsätzlich überhaupt nicht verwerten.",
+              "reason": "Unterschätzt pflanzliches Nicht-Hämeisen, das in günstiger Kombination zuverlässig zur Versorgung beiträgt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QPYSB405G58318EPZ61",
+      "atom_uri": "urn:zam:atom:01MACQ5QPYSB405G58318EPZ61",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-kostformen-vegan-trends",
+      "title": "Pflanzenbetonte Kostformen, DGE Vegan 2024 und Diät-Realitätscheck",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QN7VTFGNMFPZE312VYJ",
+          "rationale": "Kostformen und die DGE-Neubewertung Vegan 2024 setzen die Kenntnis kritischer Mikronährstoffe wie B12, Jod und Eisen voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-2",
+          "topic_title": "Kritische Mikronährstoffe, Kostformen & Grenzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QQ9HXFDZTCEFDA08W1F",
+          "slug": "ge-kostformen-vegan-b12",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet der DGE-Wert von 4,0 µg Vitamin B12 pro Tag bei veganer Ernährung, und ersetzt er eine individuelle Präparat-Auswahl?",
+          "concept": "4,0 µg pro Tag ist der Schätzwert für die tägliche Gesamtzufuhr Erwachsener und ausdrücklich keine pauschale Tablettendosis für ein B12-Präparat.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
+          "materiality": "material",
+          "sample_solution": "Die DGE nennt wegen begrenzter Aufnahme pro Einzeldosis keine universelle Supplement-Dosis: Bei veganer Kost ist ein passendes B12-Präparat dauerhaft nötig und regelmäßig ärztlich zu prüfen.",
+          "choice_distractors": [
+            {
+              "text": "4,0 µg pro Tag gilt als exakte Pflicht-Tablettendosis für jeden veganen Menschen, weshalb ärztliche Kontrollen vollständig überflüssig werden.",
+              "reason": "Verwechselt den allgemeinen Zufuhr-Schätzwert mit einer pauschalen Supplement-Dosierung."
+            },
+            {
+              "text": "Wer regelmäßig Sauerkraut, Bierhefe und ungewaschenes Biogemüse isst, erreicht die 4,0 µg Vitamin B12 verlässlich ganz ohne Präparat.",
+              "reason": "Gefährlicher Mythos: Fermentierte Pflanzen liefern kein verlässlich bioverfügbares Vitamin B12."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "4,0 µg pro Tag ist der Schätzwert für die tägliche Gesamtzufuhr Erwachsener und ausdrücklich keine pauschale Tablettendosis für ein B12-Präparat.",
+              "4,0 µg pro Tag ist eine verbindliche Einheits-Tablettendosis der DGE für alle veganen Erwachsenen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QQM1XEW6YF6TEMJK6GJ",
+          "slug": "ge-kostformen-vegan-vulnerabel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet die Position der DGE 2024 zur veganen Ernährung für vulnerable Gruppen wie Schwangere, Stillende, Kinder und ältere Menschen?",
+          "concept": "Wegen begrenzter Datenlage spricht die DGE 2024 für vulnerable Gruppen weder eine Empfehlung für noch gegen eine vegane Ernährung aus.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
+          "materiality": "material",
+          "sample_solution": "Wird diese Kostform dennoch gewählt, ist eine besonders sorgfältige Planung, gezielte Supplementierung und qualifizierte fachliche Begleitung unverzichtbar.",
+          "choice_distractors": [
+            {
+              "text": "Die DGE 2024 empfiehlt eine rein vegane Ernährung als verbindlichen Standard für alle Säuglinge, Kleinkinder und Schwangeren.",
+              "reason": "Überzeichnet die differenzierte Neubewertung der DGE 2024 für vulnerable Lebensphasen."
+            },
+            {
+              "text": "Die DGE 2024 stuft vegane Kost auch für gesunde Erwachsene weiterhin pauschal als ungeeignet ein und rät generell davon ab.",
+              "reason": "Verwechselt ältere Positionen mit der differenzierten DGE-Neubewertung aus dem Jahr 2024."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wegen begrenzter Datenlage spricht die DGE 2024 für vulnerable Gruppen weder eine Empfehlung für noch gegen eine vegane Ernährung aus.",
+              "Die DGE 2024 empfiehlt vegane Kost uneingeschränkt ohne ärztliche Begleitung für alle Kinder und Schwangeren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QQZYM6K3NQKPT70J86T",
+          "slug": "ge-kostformen-lowcarb-lowfat",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welches Ergebnis zeigten die Langzeit-RCTs DIETFITS von Gardner et al. 2018 und Sacks et al. 2009 bei Erwachsenen mit Übergewicht oder Adipositas?",
+          "concept": "Energiereduzierte Kostformen mit verschiedenen Makronährstoff-Schwerpunkten führten ohne signifikanten Unterschied zu vergleichbarem Gewichtsverlust.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
+          "materiality": "material",
+          "sample_solution": "In DIETFITS betonten beide Gruppen unverarbeitete Lebensmittel und weder Genotyp noch Insulinsekretion sagten das Ergebnis voraus; Sacks zeigte mit ähnlichen Lebensmitteln über zwei Jahre vergleichbare Effekte unabhängig vom Makro-Schwerpunkt.",
+          "choice_distractors": [
+            {
+              "text": "Strenges Low-Carb führte bei allen Personen mit Übergewicht zu doppelt so starker Abnahme wie eine fettarme energiereduzierte Kost.",
+              "reason": "Widerspricht direkt dem fehlenden signifikanten Unterschied zwischen den Makro-Gruppen in beiden RCTs."
+            },
+            {
+              "text": "Erst ein teurer Gentest entscheidet laut DIETFITS zuverlässig, ob ein Mensch Kohlenhydrate oder Fette biologisch verträgt.",
+              "reason": "Genau diese Genotyp-Hypothese wurde in der DIETFITS-Studie ausdrücklich widerlegt."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QRADMD78GZ7FA11CH8G",
+          "slug": "ge-kostformen-intervallfasten-superfoods",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie ordnest du zeitlich begrenztes Essen nach Liu et al. 2022 sowie geschrotete Leinsamen und TK-Beeren im Alltag richtig ein?",
+          "concept": "Ein 8-Stunden-Essfenster brachte bei täglicher Kalorienreduktion keinen Zusatzvorteil; bei Leinsamen gelten max. 15 g pro Mahlzeit und TK-Beeren werden erhitzt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=kostformen-vegan-trends",
+          "materiality": "material",
+          "sample_solution": "In Liu et al. 2022 nahmen beide kalorienreduzierten Gruppen bei Adipositas ~6–8 kg ab; laut DGE gelten max. 15 g geschrotete Leinsamen je Mahlzeit bzw. 20 g/Tag, und TK-Beeren sollten laut BfR vollständig erhitzt werden.",
+          "choice_distractors": [
+            {
+              "text": "Ein 8-Stunden-Essfenster verdoppelt den Grundumsatz unabhängig von der Essensmenge und ist in der Schwangerschaft besonders ratsam.",
+              "reason": "Überschätzt zeitlich begrenztes Essen entgegen Liu et al. 2022 und missachtet klare Grenzen."
+            },
+            {
+              "text": "Geschrotete Leinsamen lassen sich in beliebiger Menge essen und tiefgekühlte Beeren sollten laut BfR grundsätzlich roh verzehrt werden.",
+              "reason": "Ignoriert sowohl die DGE-Obergrenze für Leinsamen als auch die BfR-Erhitzungsempfehlung für TK-Beeren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QRNKB68RCV772ZGTY2D",
+      "atom_uri": "urn:zam:atom:01MACQ5QRNKB68RCV772ZGTY2D",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-grenzen-essstoerungen-allergien",
+      "title": "Klinisch-ethische Grenzen: Essstörungen, Allergien und SGB V",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DT2EBR2B72A8HMZ9BN",
+          "rationale": "Die Abgrenzung zwischen LMIV-Allergenkennzeichnung im Einkauf und ärztlicher Diagnostik bzw. Notruf 112 schützt vor riskanter Selbstdiagnose."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-2",
+          "topic_title": "Kritische Mikronährstoffe, Kostformen & Grenzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QS02Z22X6E5KAEKN1F8",
+          "slug": "ge-grenzen-sgb5-20-43",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich § 20 SGB V und § 43 SGB V bei qualifizierter Ernährungsberatung in Deutschland?",
+          "concept": "§ 20 SGB V gilt für Präventionskurse gesunder Versicherter, während § 43 SGB V die gesetzliche Basis für ärztlich empfohlene Ernährungstherapie bei Erkrankungen als Kann-Leistung bildet.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
+          "materiality": "material",
+          "sample_solution": "Da der Titel Ernährungsberater nicht geschützt ist, achte auf anerkannte Zertifikate wie DGE, VDD, VDOE, VFED oder QUETHEB.",
+          "choice_distractors": [
+            {
+              "text": "§ 20 SGB V finanziert ausschließlich stationäre Operationen, während § 43 SGB V pauschal jedes freie Coaching aus sozialen Medien erstattet.",
+              "reason": "Verdreht Prävention und Rehabilitation im SGB V und übersieht die fehlende Anerkennung freier Coaches."
+            },
+            {
+              "text": "Beide Paragrafen sind identisch und verpflichten Krankenkassen ohne ärztliche Bescheinigung zur vollen Erstattung aller Diätprodukte.",
+              "reason": "Verkennt die Unterscheidung zwischen Primärprävention und krankheitsbezogener Kann-Leistung nach ärztlicher Bescheinigung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 20 SGB V gilt für Präventionskurse gesunder Versicherter, während § 43 SGB V die gesetzliche Basis für ärztlich empfohlene Ernährungstherapie bei Erkrankungen als Kann-Leistung bildet.",
+              "Jeder freie Ernährungscoach rechnet automatisch ohne Zertifikat und ohne Arzt über § 43 SGB V ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QSBH7NTCZTDAF4GZJTZ",
+          "slug": "ge-grenzen-zoeliakie-gluten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche diagnostische Regel nennt die Deutsche Zöliakie-Gesellschaft für die Zeit bis zum Abschluss der ärztlichen Zöliakie-Abklärung?",
+          "concept": "Bis Antikörpertest und Dünndarmbiopsie komplett abgeschlossen sind, unverändert weiter Gluten essen, weil sich Befunde sonst zurückbilden.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
+          "materiality": "material",
+          "sample_solution": "Laut DZG bilden sich unter glutenreduzierter Kost Antikörperwerte und Schleimhautveränderungen zurück und verzögern oder verfälschen die sichere Diagnose.",
+          "choice_distractors": [
+            {
+              "text": "Vor dem ersten Arzttermin mindestens ein halbes Jahr strikt glutenfrei essen, damit die Antikörperwerte im Blut besonders eindeutig ausfallen.",
+              "reason": "Kehrt die medizinische Diagnostikregel ins Gegenteil um: Ohne Gluten bilden sich Zöliakie-Antikörper zurück."
+            },
+            {
+              "text": "Ein frei gekaufter Online-Selbsttest macht ärztliche Antikörpertests und eine Dünndarmbiopsie bei Zöliakie-Verdacht vollständig überflüssig.",
+              "reason": "Verwechselt unvalidierte Selbsttests mit leitliniengerechter ärztlicher Diagnostik."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bis Antikörpertest und Dünndarmbiopsie komplett abgeschlossen sind, unverändert weiter Gluten essen, weil sich Befunde sonst zurückbilden.",
+              "Vor der ärztlichen Zöliakie-Untersuchung Gluten möglichst monatelang komplett weglassen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QSPM7PQJ0JSDDP2QK16",
+          "slug": "ge-grenzen-anaphylaxie-112",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "In welcher Reihenfolge handelst du nach dem DAAB-Anaphylaxie-Notfallplan bei Atemnot, Rachenschwellung oder Kreislaufabfall?",
+          "concept": "Vorhandenen Adrenalin-Autoinjektor sofort als Erstes anwenden, richtig lagern und dann Notruf 112 wählen; ohne Autoinjektor sofort 112.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
+          "materiality": "material",
+          "sample_solution": "Im DAAB-Notfallplan steht bei Atemnot oder Kreislaufabfall der vorhandene Adrenalin-Autoinjektor an Stelle 1, gefolgt von Lagerung und Notruf 112.",
+          "choice_distractors": [
+            {
+              "text": "Zunächst eine Stunde abwarten, warmen Kräutertee trinken und den vorhandenen Adrenalin-Autoinjektor erst im Krankenhaus einsetzen lassen.",
+              "reason": "Lebensgefährliche Verzögerung bei einem akuten anaphylaktischen Notfall."
+            },
+            {
+              "text": "Eine zweite kleine Portion desselben Lebensmittels probieren, um vor dem Notruf sicherzugehen, dass wirklich eine Allergie vorliegt.",
+              "reason": "Erneute Allergenexposition kann eine lebensbedrohliche Reaktion massiv verschlimmern."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QT1RGA7865EM7HXK10B",
+          "slug": "ge-grenzen-essstoerungen-bioeg",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche von Krankenkassen anerkannten Zertifikate weisen qualifizierte Ernährungsberatung aus, und wann greift stattdessen Hilfe bei Essstörungen?",
+          "concept": "DGE, VDD, VDOE, VFED oder QUETHEB stehen für anerkannte Fachberatung; bei Verbotslisten, Zwangskontrolle oder Rückzug helfen Arztpraxis und essstoerungen.bioeg.de.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=grenzen-essstoerungen-allergien",
+          "materiality": "material",
+          "sample_solution": "Bei Essstörungs-Warnzeichen verschärfen neue Diätregeln das Problem — das BIÖG-Portal bietet anonyme Beratung und wohnortnahe Fachstellen.",
+          "choice_distractors": [
+            {
+              "text": "Jeder beliebige Online-Fitnesskurs ohne Zertifikat gilt als Kassen-Therapie, und bei starren Verbotslisten helfen noch strengere Kalorien-Apps.",
+              "reason": "Ignoriert anerkannte Kassen-Zertifikate und verschärft bei Essstörungen den Kontrollzwang."
+            },
+            {
+              "text": "Solange jemand hauptsächlich vermeintlich gesundes Essen auswählt, kann weder eine behandlungsbedürftige Essstörung noch Beratungsbedarf vorliegen.",
+              "reason": "Übergeht zwanghafte Fixierung auf vermeintlich reine Ernährung und sozialen Rückzug."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QTCNXXCP9CABW8A1JR8",
+      "atom_uri": "urn:zam:atom:01MACQ5QTCNXXCP9CABW8A1JR8",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-basisvorrat-komponenten",
+      "title": "12-Teile-Basisvorrat und modulares Komponenten-Prep",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
+      "prerequisites": [
+        {
+          "atom_id": "01MACCG3DTQ8QZPG1S6W6XDNQ6",
+          "rationale": "Der 12-Teile-Basisvorrat und modulares Komponenten-Prep übersetzen Einkaufs- und Abend-Defaults in eine tragfähige Küchenstruktur."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-4",
+          "topic_title": "Schnelle Feierabendküche, Vorrat & Küchensicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QTQ9JG7N8VX4T1JCXBX",
+          "slug": "ge-vorrat-vier-gruppen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche vier Gruppen deckt ein alltagstauglicher 12-Teile-Basisvorrat nach dem 4 · 3-Prinzip ab?",
+          "concept": "Vollkorn und Stärke, haltbares sowie frisches Eiweiß, Tiefkühl- und Basisgemüse mit Tomaten sowie gute Pflanzenöle, Nüsse und Jodsalz.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
+          "materiality": "material",
+          "sample_solution": "Mit diesen zwölf gut drehbaren Basics entstehen ohne fehlende Spezialzutaten in 10 bis 20 Minuten vollständige Feierabend-Mahlzeiten.",
+          "choice_distractors": [
+            {
+              "text": "Vierzig seltene Gewürzmischungen und exotische Spezialmehle, die nur einmal im Vierteljahr für aufwendige Rezepte gebraucht werden.",
+              "reason": "Blockiert Platz und Budget, liefert aber am erschöpften Werktag keine sofort kochbare Mahlzeit."
+            },
+            {
+              "text": "Ausschließlich helle Fertignudeln, Weißbrot und süße Snacks, weil Gemüse und Hülsenfrüchte als Vorrat zu empfindlich sind.",
+              "reason": "Übersieht hervorragend lagerbare Basics wie TK-Naturgemüse, passierte Tomaten und Linsen im Glas."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vollkorn und Stärke, haltbares sowie frisches Eiweiß, Tiefkühl- und Basisgemüse mit Tomaten sowie gute Pflanzenöle, Nüsse und Jodsalz.",
+              "Möglichst viele exotische Spezialzutaten für wechselnde aufwendige Einzelrezepte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QV2VJJJXESF15MH0KEQ",
+          "slug": "ge-vorrat-komponenten-prep",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin besteht das Prinzip des modularen Komponenten-Preps gegenüber fünf identischen Fertigboxen am Sonntag?",
+          "concept": "Nur zwei neutrale Grundkomponenten wie Ofengemüse und Getreide oder Hülsenfrüchte vorbereiten und unter der Woche frisch variieren.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
+          "materiality": "material",
+          "sample_solution": "Wechselnde Toppings wie Kräuterquark, Tomatensoße oder Ei erzeugen Abwechslung und halten die Portionen innerhalb der sicheren 2-bis-3-Tage-Frist.",
+          "choice_distractors": [
+            {
+              "text": "Jeden Sonntag fünf völlig identische Fertiggerichte für die gesamte Arbeitswoche bis Freitag vorkochen und erst abends auspacken.",
+              "reason": "Führt rasch zu Geschmacksmüdigkeit und überschreitet die sichere BfR-Kühlfrist von 2 bis 3 Tagen."
+            },
+            {
+              "text": "Gar nichts vorbereiten und alle Zutaten erst am späten Feierabend spontan nach Inspiration frisch einkaufen.",
+              "reason": "Erzeugt täglich hohe Entscheidungsreibung genau im abendlichen Energietief."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur zwei neutrale Grundkomponenten wie Ofengemüse und Getreide oder Hülsenfrüchte vorbereiten und unter der Woche frisch variieren.",
+              "Sonntags immer fünf identische Fertigboxen für sechs Tage im Voraus vorkochen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QVDBZK63Q1EKHG746AF",
+          "slug": "ge-vorrat-kuehlfrist-prep",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie lagerst du vorgegarte Grundkomponenten wie Ofengemüse oder gekochte Linsen sicher nach den BfR-Regeln?",
+          "concept": "Nach dem Garen rasch in flachen Schalen auf unter 7 °C abkühlen, gekühlt lagern und innerhalb von zwei bis drei Tagen verbrauchen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
+          "materiality": "material",
+          "sample_solution": "So bleibt Komponenten-Prep mikrobiologisch sicher und geschmacklich frisch; beim Aufwärmen wieder mindestens 2 Minuten auf mindestens 70 °C erhitzen.",
+          "choice_distractors": [
+            {
+              "text": "Im großen tiefen Topf über Nacht auf dem Herd stehen lassen und danach bis zu sieben Tage im Kühlschrank aufbewahren.",
+              "reason": "Verletzt sowohl die rasche Abkühlregel als auch die BfR-Verbrauchsfrist von 2 bis 3 Tagen."
+            },
+            {
+              "text": "Ungekühlt in der geschlossenen Brotdose auf der Küchenzeile lagern, weil pflanzliche Speisen nicht verderben.",
+              "reason": "Auch gekochtes Getreide, Reis und Gemüse bergen bei Raumtemperatur relevante Keim- und Toxinrisiken."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QVRD59FAP7Q7RE8MTF9",
+          "slug": "ge-vorrat-kochstudien-evidenz",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie ordnest du die Kochstudien von Mills et al. 2017 und Monsivais et al. 2014 gegenüber unserer 10-bis-20-Minuten-Alltagsempfehlung ehrlich ein?",
+          "concept": "Es sind Beobachtungsstudien, wobei mehr Kochzeit bei Monsivais mit besserer Qualität einherging; der 10-bis-20-Minuten-Basisvorrat ist unsere praxisnahe Einstiegsempfehlung.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=basisvorrat-komponenten",
+          "materiality": "material",
+          "sample_solution": "Monsivais 2014 sah unter 1 Stunde täglicher Kochzeit häufiger Fast Food; unser 12-Teile-Vorrat und Komponenten-Prep bündeln Vorbereitung praktisch für knappe Werktage.",
+          "choice_distractors": [
+            {
+              "text": "Monsivais 2014 bewies in einer randomisierten Studie, dass exakt 10 Minuten tägliches Kochen die höchste Ernährungsqualität liefert.",
+              "reason": "Verdreht den beobachtenden Befund von Monsivais 2014, bei dem mehr Kochzeit mit höherer Qualität verbunden war."
+            },
+            {
+              "text": "Die Beobachtungsstudien fanden gar keinen Zusammenhang zwischen regelmäßigem Selbstkochen zu Hause und der allgemeinen Lebensmittelqualität.",
+              "reason": "Widerspricht den konsistenten positiven Zusammenhängen in den beobachtenden Studien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QW3BVWGC173S5XRHRST",
+      "atom_uri": "urn:zam:atom:01MACQ5QW3BVWGC173S5XRHRST",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-feierabend-low-energy",
+      "title": "15–25-Minuten-Küche und 5–10-Minuten-Low-Energy-Abendessen",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QTCNXXCP9CABW8A1JR8",
+          "rationale": "Die 15–25-Minuten-Küche und 5–10-Minuten-Low-Energy-Abendessen nutzen unmittelbar den 12-Teile-Basisvorrat und vorgegarte Komponenten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-4",
+          "topic_title": "Schnelle Feierabendküche, Vorrat & Küchensicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QWEKFKD1BFW50NJQ134",
+          "slug": "ge-feierabend-zwei-modi",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei festen Küchen-Geschwindigkeiten ersetzen das Alles-oder-nichts-Denken am erschöpften Feierabend?",
+          "concept": "Die 15-bis-25-Minuten-Feierabendküche aus einer Pfanne für normale Werktage und das 5-bis-10-Minuten-Low-Energy-Abendessen ohne Herd für leere Akkus.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
+          "materiality": "material",
+          "sample_solution": "Beide Modi liefern alle drei Sättigungsbausteine deutlich schneller und günstiger als ein typischer Lieferdienst.",
+          "choice_distractors": [
+            {
+              "text": "Entweder täglich ein dreigängiges 60-Minuten-Menü frisch kochen oder an anstrengenden Tagen komplett auf Abendessen verzichten.",
+              "reason": "Reproduziert genau das Alles-oder-nichts-Muster, das zu Lieferdienst-Reflexen führt."
+            },
+            {
+              "text": "Werktags grundsätzlich nur Weißmehl-Snacks essen und gesunde Ernährung vollständig auf das Wochenende verschieben.",
+              "reason": "Verschenkt die alltagstauglichen 5-bis-20-Minuten-Lösungen an fünf von sieben Tagen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die 15-bis-25-Minuten-Feierabendküche aus einer Pfanne für normale Werktage und das 5-bis-10-Minuten-Low-Energy-Abendessen ohne Herd für leere Akkus.",
+              "Entweder aufwendig eine Stunde kochen oder bei Müdigkeit automatisch bestellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QWS2KCYJS2PGGY8F292",
+          "slug": "ge-feierabend-low-energy-teller",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Wie sieht ein vollständiges, lebensmittelsicheres 5-bis-10-Minuten-Low-Energy-Abendessen ganz ohne Herd aus?",
+          "concept": "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder vorgegarten Linsen aus dem Glas sowie ein bunter Rohkost-Teller und Nüsse.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
+          "materiality": "material",
+          "sample_solution": "In 6 bis 9 Minuten deckt diese kalte Platte Gemüse, Vollkorn und Eiweiß komplett ab; vorgegarte Hülsenfrüchte aus dem Glas sind laut BZfE direkt kalt verzehrbar.",
+          "choice_distractors": [
+            {
+              "text": "Drei Scheiben heller Weißbrot-Toast mit Butter und süßem Aufstrich ohne Gemüse- oder Eiweiß-Baustein.",
+              "reason": "Hohe Energiedichte, kaum Ballaststoffe und kurzes Sattgefühl statt ausgewogener Platte."
+            },
+            {
+              "text": "Kurz angebratenes halbrohes Geflügel in fünf Minuten, damit es gerade noch in das enge Zeitbudget passt.",
+              "reason": "Akutes Infektionsrisiko durch Untergarung unter 70 °C bei rohem Geflügel."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Echtes Roggen-Vollkornbrot mit Kräuterquark, Hummus oder vorgegarten Linsen aus dem Glas sowie ein bunter Rohkost-Teller und Nüsse.",
+              "Heller Toast mit süßem Aufstrich als schnellstes vollständiges Abendessen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QX4HD5YRFH4HEFY794V",
+          "slug": "ge-feierabend-parallel-pfanne",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie gelingt ein warmes Drei-Bausteine-Gericht aus dem Basisvorrat sicher in 15 bis 20 Minuten?",
+          "concept": "Vollkornpasta oder Kartoffeln parallel mit TK-Gemüse, Linsen im Glas und Tomaten garen und sicher auf mindestens 70 °C erhitzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
+          "materiality": "material",
+          "sample_solution": "Durch das parallele Garen bleibt die Gesamtzeit bei etwa 16 Minuten — deutlich schneller als fast jede Lieferbestellung.",
+          "choice_distractors": [
+            {
+              "text": "Alle Zutaten nacheinander einzeln in vier Töpfen garen und die gekochten Linsen nur kurz lauwarm auf etwa 45 °C anwärmen.",
+              "reason": "Verlängert die Kochzeit unnötig und landet mit 45 °C mitten in der Keim-Gefahrenzone."
+            },
+            {
+              "text": "Gemüse und Hülsenfrüchte komplett weglassen, damit helle Nudeln mit schlichter Fertigsoße schon nach neun Minuten auf dem Tisch stehen.",
+              "reason": "Opfert Ballaststoffe, Volumen und Sättigung für nur wenige Minuten Zeitersparnis."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QXFW898M7VQM6YK1KA8",
+          "slug": "ge-feierabend-kein-rohes-gefluegel-hetzen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum gehört frisches rohes Geflügel nicht in ein gehetztes 10-Minuten-Low-Energy-Abendessen?",
+          "concept": "Trennhygiene und sicheres Durchgaren auf mindestens 70 °C für zwei Minuten sprengen 10 Minuten und bergen unter Zeitdruck Keimrisiko.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=feierabend-low-energy",
+          "materiality": "material",
+          "sample_solution": "Im 10-Minuten-Budget sind Quark, Hummus, hartgekochte Eier oder direkt kalt verzehrbare vorgegarte Linsen aus dem Glas (BZfE) schneller und sicherer.",
+          "choice_distractors": [
+            {
+              "text": "Rohes Geflügel darf im abendlichen Zeitdruck auch rosa im Kern bleiben, solange die Oberfläche zuvor kurz heiß angebraten wurde.",
+              "reason": "Gefährlicher Irrtum: Campylobacter und Salmonellen überleben im unvollständig gegarten Kern."
+            },
+            {
+              "text": "Frisches Geflügel scheidet allein wegen des Einkaufspreises aus, ist hygienisch aber ebenso schnell und risikofrei wie kalter Quark.",
+              "reason": "Unterschätzt den realen Zeit- und Hygienebedarf von rohem Geflügel nach BfR."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QXTJDN1834DS98Q9PW2",
+      "atom_uri": "urn:zam:atom:01MACQ5QXTJDN1834DS98Q9PW2",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-gar-kuehl-sicherheit",
+      "title": "Durchgaren, Heißhalten, Rasch-Kühlen und Datumsregeln nach BfR und WHO",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QW3BVWGC173S5XRHRST",
+          "rationale": "Jedes Feierabendgericht und jedes vorbereitete Gericht braucht verbindliche BfR- und WHO-Temperatur- sowie Kühlregeln."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-4",
+          "topic_title": "Schnelle Feierabendküche, Vorrat & Küchensicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QY56JCJKG9SYNH2GJYP",
+          "slug": "ge-sicherheit-70-grad-2min",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Mindesttemperatur und Haltezeit nennt das BfR beim Durchgaren empfindlicher Speisen und beim Wiederaufwärmen von Resten?",
+          "concept": "An allen Stellen einschließlich des Kerns mindestens zwei Minuten lang auf mindestens 70 °C erhitzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Erst bei ≥ 70 °C über mindestens 2 Minuten werden vegetative Krankheitserreger wie Campylobacter und Salmonellen zuverlässig abgetötet.",
+          "choice_distractors": [
+            {
+              "text": "Kurzes lauwarmes Erwärmen auf rund 45 bis 50 °C genügt, um empfindliche Speisen und Reste keimfrei zu machen.",
+              "reason": "Liegt genau in der mikrobiellen Gefahrenzone unter 60 °C statt im sicheren Abtötungsbereich."
+            },
+            {
+              "text": "Es reicht aus, wenn die Oberfläche kurz dampft, auch wenn das Innere der Speise noch kühl bleibt.",
+              "reason": "Übersieht, dass die 70-°C-Grenze ausdrücklich an allen Stellen bis in den Kern gilt."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An allen Stellen einschließlich des Kerns mindestens zwei Minuten lang auf mindestens 70 °C erhitzen.",
+              "Kurzes lauwarmes Aufwärmen bei 50 °C genügt für Reste und Geflügel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QYG9BN7KBA8T1TGNW40",
+          "slug": "ge-sicherheit-heisshalten-60-grad",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Mindesttemperatur gilt laut BfR beim Warmhalten gegarter Speisen, wenn sie nicht sofort rasch abgekühlt werden?",
+          "concept": "Gegarte Speisen müssen an allen Stellen durchgehend bei mindestens 60 °C heiß gehalten werden, weil sich Keime darunter rasch vermehren.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Ist durchgehendes Heißhalten bei ≥ 60 °C nicht möglich, kühlt man die Speise besser rasch flach auf unter 7 °C ab und erhitzt sie später wieder auf ≥ 70 °C.",
+          "choice_distractors": [
+            {
+              "text": "Ein leichtes Warmhalten bei 35 bis 45 °C verhindert jedes Bakterienwachstum über mehrere Stunden hinweg.",
+              "reason": "Gerade 35 bis 45 °C bieten vielen Lebensmittelkeimen optimale Wachstumstemperaturen."
+            },
+            {
+              "text": "Nach einmaligem Kochen bleiben Speisen bei beliebiger Temperatur unter 60 °C den ganzen Tag über sicher.",
+              "reason": "Ignoriert hitzeresistente Sporenbildner und eine mögliche Nachkontamination."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gegarte Speisen müssen an allen Stellen durchgehend bei mindestens 60 °C heiß gehalten werden, weil sich Keime darunter rasch vermehren.",
+              "Gegarte Speisen lassen sich bei 40 °C stundenlang risikofrei warmhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5QYV7M98M4XMW6ZVSKZ7",
+          "slug": "ge-sicherheit-who-2h-flach-kuehlen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie gehst du nach WHO Five Keys und BfR richtig mit einem großen Topf gekochtem Reis oder Eintopf für die nächsten Tage um?",
+          "concept": "WHO: höchstens zwei Stunden bei Raumtemperatur stehen lassen; BfR: flach binnen weniger Stunden auf unter 7 °C kühlen und in zwei bis drei Tagen essen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Niemals über Nacht auf dem Herd lassen: In der Gefahrenzone (10–60 °C BfR / 5–60 °C WHO) vermehren sich Bakterien wie Bacillus cereus und können hitzestabile Toxine bilden.",
+          "choice_distractors": [
+            {
+              "text": "Den geschlossenen großen Topf über Nacht auf dem Herd vollständig auskühlen lassen und erst am nächsten Mittag kühlen.",
+              "reason": "Hält den Kern stundenlang in der Gefahrenzone zwischen 7 °C und 60 °C."
+            },
+            {
+              "text": "Die Reste einfach am nächsten Morgen kurz aufkochen, weil erneutes Erhitzen alle über Nacht gebildeten Toxine zuverlässig zerstört.",
+              "reason": "Gefährlicher Irrtum: Manche Bakterientoxine wie das emetische Toxin von Bacillus cereus sind hitzestabil."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5QZ6J1J29BRKYPEH79VK",
+          "slug": "ge-sicherheit-mhd-vs-verbrauchsdatum",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Worin liegt nach BZfE der entscheidende Unterschied zwischen Mindesthaltbarkeitsdatum und Verbrauchsdatum?",
+          "concept": "Das Mindesthaltbarkeitsdatum ist ein Qualitätsdatum mit Sinnesprüfung danach, während Ware nach Ablauf des Verbrauchsdatums in den Müll gehört.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=gar-kuehl-sicherheit",
+          "materiality": "material",
+          "sample_solution": "Joghurt oder Linsen nach MHD prüfst du mit Augen, Nase und Geschmack; Hackfleisch oder frisches Geflügel nach Verbrauchsdatum darf nicht mehr gegessen werden.",
+          "choice_distractors": [
+            {
+              "text": "Auch Lebensmittel mit abgelaufenem Verbrauchsdatum wie Hackfleisch sind nach kurzem Riechen und scharfem Anbraten weiter sicher essbar.",
+              "reason": "Verwechselt die strenge Sicherheitsgrenze des Verbrauchsdatums mit der MHD-Sinnesprüfung."
+            },
+            {
+              "text": "Alle Lebensmittel mit erreichtem Mindesthaltbarkeitsdatum sind ab dem Folgetag automatisch gesundheitsschädlich und müssen sofort entsorgt werden.",
+              "reason": "Führt zu unnötiger Lebensmittelverschwendung bei unbedenklichen MHD-Produkten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MACQ5QZH736YESPCN0E398W0",
+      "atom_uri": "urn:zam:atom:01MACQ5QZH736YESPCN0E398W0",
+      "namespace": "zam-academy-gesunde-ernaehrung",
+      "slug": "ge-naehrstoffschonung-acrylamid",
+      "title": "Vitaminschonend garen, Acrylamid senken und Reste sicher nutzen",
+      "domain": "gesundheit/ernaehrung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
+      "prerequisites": [
+        {
+          "atom_id": "01MACQ5QXTJDN1834DS98Q9PW2",
+          "rationale": "Vitaminschonendes Garen, Acrylamid-Schutz und Resteverwertung bauen direkt auf den BfR-Kühl- und Wiederaufwärmregeln auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunde-ernaehrung",
+          "topic_code": "etappe-4",
+          "topic_title": "Schnelle Feierabendküche, Vorrat & Küchensicherheit"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MACQ5QZW05KVBJG6DN1FEV6X",
+          "slug": "ge-garen-duensten-tk-vitamine",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Garmethode schützt wasserlösliche Vitamine wie Folat und Vitamin C, und was verlangt das BfR bei Tiefkühl-Naturgemüse?",
+          "concept": "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel schont Vitamine, und Tiefkühl-Naturgemüse wird laut BfR vollständig auf mindestens 70 °C durcherhitzt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
+          "materiality": "material",
+          "sample_solution": "Laut DGE FAQ Folat schwemmt langes Kochen in viel Wasser Folat aus; gleichzeitig empfiehlt das BfR, Tiefkühlgemüse und Tiefkühlbeeren vor dem Verzehr intensiv und vollständig zu erhitzen.",
+          "choice_distractors": [
+            {
+              "text": "Gemüse sehr fein würfeln, zwanzig Minuten in viel sprudelndem Wasser kochen und das gesamte Kochwasser danach weggießen.",
+              "reason": "Maximiert den Verlust wasserlöslicher und hitzeempfindlicher Vitamine wie Folat und Vitamin C."
+            },
+            {
+              "text": "Tiefkühl-Naturgemüse und Tiefkühlbeeren nur kurz bei Zimmertemperatur auftauen lassen und anschließend ganz ohne Erhitzen essen.",
+              "reason": "Missachtet den BfR-Hinweis, dass TK-Gemüse und TK-Beeren vor dem Verzehr vollständig erhitzt werden sollten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kurzes Dünsten mit wenig Wasser bei geschlossenem Deckel schont Vitamine, und Tiefkühl-Naturgemüse wird laut BfR vollständig auf mindestens 70 °C durcherhitzt.",
+              "Gemüse lange in reichlich Wasser auskochen und Tiefkühlgemüse nur kalt auftauen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5R07ZM3M8WKA3YY871F0",
+          "slug": "ge-garen-acrylamid-180-grad",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche praktische Schutzregel empfiehlt das BfR unter dem Leitspruch Vergolden statt verkohlen für Kartoffeln, Toast und Gebäck?",
+          "concept": "Stärkereiche Lebensmittel möglichst nicht über 180 °C und nicht länger als nötig erhitzen, nur goldgelb bräunen und verkohlte Stellen entfernen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
+          "materiality": "material",
+          "sample_solution": "Ab 170 bis 180 °C steigt die Bildung von Acrylamid beim trockenen Erhitzen sprunghaft an.",
+          "choice_distractors": [
+            {
+              "text": "Kartoffelspalten und Toast besonders heiß bei 230 bis 250 °C tiefbraun rösten, damit unerwünschte Stoffe verbrennen.",
+              "reason": "Kehrt die Chemie der Acrylamidbildung um: Sehr hohe trockene Hitze erhöht die Belastung stark."
+            },
+            {
+              "text": "Acrylamid bildet sich nur beim Kochen in Wasser und spielt beim Backen, Braten oder Toasten keine Rolle.",
+              "reason": "Acrylamid entsteht gerade beim trockenen starken Erhitzen, nicht beim feuchten Kochen bei 100 °C."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stärkereiche Lebensmittel möglichst nicht über 180 °C und nicht länger als nötig erhitzen, nur goldgelb bräunen und verkohlte Stellen entfernen.",
+              "Kartoffeln und Toast möglichst heiß über 220 °C tiefbraun backen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MACQ5R0JSWDNBP7CTZFDYXT1",
+          "slug": "ge-garen-acrylamid-verkohlte-stellen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Ab welcher Temperatur beginnt laut BfR die Acrylamidbildung in stärkereichen Lebensmitteln, wann steigt sie sprunghaft an und was gilt für verbrannte Stellen?",
+          "concept": "Die Bildung beginnt ab etwa 120 °C und steigt ab 170 bis 180 °C sprunghaft an; stark gebräunte oder verkohlte Ränder werden konsequent entfernt.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
+          "materiality": "material",
+          "sample_solution": "Da Acrylamid im Tierversuch erbgutschädigend und krebserregend wirkt, gilt im Alltag das Minimierungsprinzip durch schonende goldgelbe Bräunung.",
+          "choice_distractors": [
+            {
+              "text": "Acrylamid entsteht erst ab 300 °C in Industrieöfen, weshalb dunkel verbrannte Toast-Kanten zu Hause völlig unbedenklich sind.",
+              "reason": "Unterschätzt den Beginn ab ca. 120 °C und den sprunghaften Anstieg ab 170–180 °C in Haushaltsgeräten."
+            },
+            {
+              "text": "Stark verkohlte Stellen lassen sich mit etwas Öl oder Butter einfach geschmacklich überdecken und problemlos mitessen.",
+              "reason": "Belässt die am stärksten belasteten Teile direkt in der Mahlzeit."
+            }
+          ]
+        },
+        {
+          "id": "01MACQ5R0XBJM15NPR4NQGB0MB",
+          "slug": "ge-garen-reste-sicher-verwerten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbindest du Resteverwertung gegen Lebensmittelverschwendung sauber mit BfR-Küchensicherheit und Acrylamid-Schutz?",
+          "concept": "Unter 7 °C gekühlte Reste binnen zwei bis drei Tagen goldgelb weiterverarbeiten und zwei Minuten auf mindestens 70 °C erhitzen.",
+          "source_link": "https://academy.zam-os.org/gesunde-ernaehrung/#lesson=naehrstoffschonung-acrylamid",
+          "materiality": "material",
+          "sample_solution": "So entstehen aus Ofengemüse oder Kartoffeln sichere Pfannen oder Suppen; abgelaufene Verbrauchsdaten bleiben jedoch stets tabu.",
+          "choice_distractors": [
+            {
+              "text": "Gekochte Reste erst nach fünf Tagen ungekühlter Lagerung bei 230 °C knusprig schwarz braten, um keine Lebensmittel wegzuwerfen.",
+              "reason": "Kombiniert schwere mikrobiologische Risiken mit unnötig hoher Acrylamid-Belastung."
+            },
+            {
+              "text": "Alle gekochten Reste sicherheitshalber schon am selben Abend wegwerfen, weil erneutes Aufwärmen grundsätzlich gesundheitsschädlich ist.",
+              "reason": "Erzeugt unnötige Lebensmittelabfälle trotz sauberer BfR-Kühl- und Aufwärmregeln."
             }
           ]
         }

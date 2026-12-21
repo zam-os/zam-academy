@@ -5,10 +5,10 @@
   "source_audit": "docs/gesunde-ernaehrung-quellen.md",
   "audience": "Erwachsene & Familien",
   "subject": "ernaehrung",
-  "stage": "Stufe 1 (LB 1 & LB 3)",
-  "core_lessons": 8,
+  "stage": "Stufe 2 (LB 1–LB 4)",
+  "core_lessons": 15,
   "optional_lessons": [],
-  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 und LB 3 mit 4 interaktiven Hauptlaboren, 32 ZAM-Karten und verbindlichen Sicherheits-Leitplanken für Kinderwunsch/Schwangerschaft, Kleinkinder, Vitamin B12 und klinische Grenzen). Stufe 2 (LB 2 & LB 4) und Stufe 3 (LB 5 & LB 6) folgen in weiteren PRs.",
+  "scope_note": "Stufe 2 der abgestimmten Variante B (15 Kernlektionen in LB 1–LB 4 mit 6 interaktiven Hauptlaboren und 60 ZAM-Karten): umfasst den gesamten Erwachsenen-Kern aus Energie/Trinken/UPF/DGE-Teller (LB 1), Mikronährstoffen/Kostformen/klinischen Grenzen §§ 20, 43 SGB V (LB 2), Einkauf/LMIV/Nutri-Score/Grundpreis §§ 4, 5 PAngV (LB 3) sowie Basisvorrat/15-Min.- & Low-Energy-Küche/BfR-WHO-Küchensicherheit/Acrylamid (LB 4). Stufe 3 (LB 5 & LB 6) folgt im nächsten PR.",
   "sources": [
     {
       "id": "dge-empfehlungen",
@@ -195,6 +195,132 @@
       "url": "https://www.gesetze-im-internet.de/pangv_2022/__5.html",
       "title": "§ 5 PAngV - Einzelnorm",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-jod",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/jod/",
+      "title": "FAQ Jod | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-vitd",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/",
+      "title": "FAQ Vitamin D | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-folat",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/folat/",
+      "title": "FAQ Folat | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-eisen",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/eisen/",
+      "title": "Eisen | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-b12",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-b12/",
+      "title": "FAQ Vitamin B₁₂ | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-folsaeure",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-folsaeure/",
+      "title": "Supplement Folsäure- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "gil-jod",
+      "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/familien-vor-und-in-der-schwangerschaft/handlungsempfehlungen/supplemente/supplement-jod/",
+      "title": "Supplement Jod- Netzwerk Gesund ins Leben",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-nem",
+      "url": "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/gesundheitliche-risikobewertung-spezieller-lebensmittelgruppen/gesundheitliche-bewertung-von-nahrungsergaenzungsmitteln/",
+      "title": "Gesundheitliche Bewertung von Nahrungsergänzungsmitteln - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "sgb5-20",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "title": "§ 20 SGB 5 - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-infektionen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/",
+      "title": "Lebensmittelinfektionen im Privathaushalt – Quellen erkennen, Risiken vermeiden - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-kuehlen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "title": "Korrektes Kühlen von Lebensmitteln im Privathaushalt - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-acrylamid",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-acrylamid-in-lebensmitteln/",
+      "title": "Fragen und Antworten zu Acrylamid in Lebensmitteln - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "who-five-keys",
+      "url": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+      "title": "WHO: Five Keys to Safer Food (PDF)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bzfe-haltbarkeit",
+      "url": "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+      "title": "Haltbarkeit von Lebensmitteln | Bundeszentrum für Ernährung (BZfE)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-vitd-2023",
+      "url": "https://www.bfr.bund.de/presseinformation/hochdosierte-nahrungsergaenzungsmittel-mit-vitamin-d-koennen-langfristig-die-gesundheit-beeintraechtigen-1/",
+      "title": "Hochdosierte Nahrungsergänzungsmittel mit Vitamin D können langfristig die Gesundheit beeinträchtigen - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bfr-eisen-nem",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-eisen-in-lebensmitteln/",
+      "title": "Fragen und Antworten zu Eisen in Lebensmitteln - BfR",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-eisen-faq",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/eisen/",
+      "title": "FAQ Eisen | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dge-intervallfasten",
+      "url": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+      "title": "Intervallfasten | DGE",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "daab-anaphylaxie",
+      "url": "https://www.daab.de/fileadmin/images/Anaphylaxie/paedadogisches_Material/Anaphylaxie-Notfallplan.pdf",
+      "title": "DAAB: Anaphylaxie-Notfallplan (PDF)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "dzg-zoeliakie",
+      "url": "https://www.dzg-online.de/wie-wird-die-diagnose-gestellt",
+      "title": "Wie wird die Diagnose gestellt? | DZG Online",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bzfe-huelsenfruechte",
+      "url": "https://www.bzfe.de/kueche-und-alltag/kochen/how-to-obst-und-gemuese/how-to-huelsenfruechte",
+      "title": "How-to: Hülsenfrüchte | Bundeszentrum für Ernährung (BZfE)",
+      "checked": "2026-12-21"
     }
   ],
   "rows": [
@@ -227,6 +353,27 @@
       "evidence": "Erklärung inkl. Kleinkind-Nuss-, Kleinkind-Salz- & B12-Leitplanken, SVG-Schaubild, Hauptlabor 1b (Alltagsteller-Baukasten mit 3 erreichbaren Zielen, Kostform-Konsistenzprüfung und Kleinkind-Sicherheitsinvarianten), Schnellcheck, Werkstatt, Level 1 & 2; das reale Kochen findet zu Hause statt."
     },
     {
+      "lb": 2,
+      "competence": "Du ordnest reale Engpässe (Jod 150 µg/Tag über jodiertes Salz/Seefisch + 100–150 µg in Schwangerschaft und Stillzeit nach Arztrücksprache bei Schilddrüsenerkrankung; Vitamin D 20 µg als Schätzwert und Präparat nur bei nachgewiesener, durch Kost/Sonne nicht behebbarer Unterversorgung, BfR max. 20 µg/Tag; Folsäure 400 µg ≥ 4 Wochen vor Konzeption vs. 800 µg sofort bei Spätstart bis Ende 12. SSW; Eisen 11/16/14 mg + Vitamin C ohne Kaffee/Tee zur Mahlzeit) korrekt ein und grenzt blinde Hochdosis-NEM ab (BfR).",
+      "lessons": ["mikronaehrstoffe-alltag"],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. BfR-PI 27/2023-, BfR FAQ Eisen-, DGE FAQ Jod/Eisen- & Schwangerschafts-Leitplanke und Literaturverweis (Alaze-Hagemann 2026), 3-teiliges Mikronährstoff-Schaubild, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Begründung auf Level 1 & Transfer auf Level 2."
+    },
+    {
+      "lb": 2,
+      "competence": "Du wendest die DGE-Neubewertung 2024 (B12-Präparat für vegane Erwachsene getrennt vom 4,0-µg-Gesamtzufuhr-Schätzwert; weder Empfehlung für noch gegen für vulnerable Gruppen) an und ordnest Low-Carb vs. Low-Fat (DIETFITS 2018; Sacks 2009), Intervallfasten (Liu 2022; DGE Intervallfasten) sowie heimische Basics (Leinsamen max. 15 g/Mahlzeit bzw. 20 g/Tag; TK-Beeren erhitzen) nüchtern ein.",
+      "lessons": ["kostformen-vegan-trends"],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. DGE-Vegan-, Leinsamen- & Fasten-Leitplanke und Primärstudien-Nachweis, 3-teiliges Schaubild, Hauptlabor 2 (Fiktiver Mikronährstoff- & Kostform-Prüfstand mit 7 getrennten Alex-&-Sam-Profilen ohne Lösungs-Spoiler, BfR-/Spätstart-/Schilddrüsen-/B12-Sicherheitsinvarianten und 3 erreichbaren Zielen), Schnellcheck, Evidenz-Werkstatt, Level 1 & 2."
+    },
+    {
+      "lb": 2,
+      "competence": "Du erkennst Warnzeichen für Essstörungen und medizinische Abklärungsfälle (unverändert weiter Gluten essen bis Zöliakie-Diagnostikabschluss nach DZG; DAAB-Anaphylaxie-Notfallplan: 1. Autoinjektor sofort, 2. Lagerung, 3. Notruf 112) und unterscheidest Präventionskurse (§ 20 SGB V) von ärztlich empfohlener Ernährungstherapie (§ 43 SGB V als Kann-Leistung; DGE/VDD/VDOE/VFED/QUETHEB) sowie dem BIÖG-Portal.",
+      "lessons": ["grenzen-essstoerungen-allergien"],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. DAAB-/DZG-/BIÖG-Leitplanke, 3-teiliges Triage-Schaubild, Schnellcheck, Triage-Werkstatt „Alltagswissen vs. Fachstelle vs. Anaphylaxie-Notfall“ mit Live-SVG, Level 1 & 2."
+    },
+    {
       "lb": 3,
       "competence": "Du wertest LMIV-Pflichtangaben (absteigende Gewichtsreihenfolge, Zucker-Aufsplitten, Verkehrsbezeichnung „Vollkornbrot“ ≥ 90 %, QUID, 14 hervorgehobene Allergene mit namentlicher Getreideart) sowie die Health-Claims-Regel „ohne Zuckerzusatz“ (VO (EG) Nr. 1924/2006 & § 3 Abs. 6/7 FrSaftErfrischGetrV) und „Kinderlebensmittel“-Marketing (Marktcheck Verbraucherzentrale Baden-Württemberg 2025) kritisch aus.",
       "lessons": ["zutatenliste-lmiv"],
@@ -253,6 +400,34 @@
       "lessons": ["einkaufs-umgebungsdesign"],
       "status": "supported",
       "evidence": "Erklärung inkl. Primärstudien-Nachweis, 3-teiliges Umgebungsdesign-Schaubild, Schnellcheck, 4-Schritte-Reihenfolge-Werkstatt mit Live-SVG, Level 1 & 2; die reale Gestaltung der eigenen Küche erfolgt zu Hause."
+    },
+    {
+      "lb": 4,
+      "competence": "Du kombinierst einen schlanken 12-Teile-Basisvorrat (4 · 3-Prinzip) mit zwei modularen Grundkomponenten (WHO: max. 2 h Raumtemperatur; BfR: flach gekühlt < 7 °C, Verzehr in 2–3 Tagen) als praxisnahe Alltagsempfehlung und ordnest Beobachtungsstudien zum Selbstkochen (Mills 2017; Monsivais 2014; Wolfson & Bleich 2015 [online 2014]) methodisch ehrlich ein.",
+      "lessons": ["basisvorrat-komponenten"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. ehrlicher Einordnung von Monsivais (2014) und Kennzeichnung der kurzen Einstiegs-Empfehlung, 3-teiliges Vorrats- & Komponenten-Schaubild, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Level 1 & 2; die reale Vorratsführung erfolgt zu Hause."
+    },
+    {
+      "lb": 4,
+      "competence": "Du wählst passend zu realem Zeitbudget und Abendenergie vollständige 15–20-Minuten-Grundgerichte oder 6–9-Minuten-Low-Energy-Abendessen (inkl. kalt verzehrbarer vorgegarter Hülsenfrüchte aus dem Glas nach BZfE) statt Lieferdienst-Reflex — unter strikter Einhaltung der BfR-Gar- und WHO-/BfR-Kühlregeln.",
+      "lessons": ["feierabend-low-energy"],
+      "status": "supported",
+      "evidence": "Erklärung, 3-teiliges Feierabend-Schaubild (6–20 Min. konsistent), Hauptlabor 4 (Feierabend- & Komponenten-Baukasten mit 10/20/30-Min.-Budget, kalt/warm essbaren Linsen im Glas, Garschritt-Konsistenzprüfung, BfR-/WHO-Sicherheitsinvarianten und 3 erreichbaren Zielen), Schnellcheck, 4-Schritte-Reihenfolge-Werkstatt, Level 1 & 2; das reale Kochen erfolgt zu Hause."
+    },
+    {
+      "lb": 4,
+      "competence": "Du wendest die BfR-Regeln (Durchgaren/Aufwärmen ≥ 70 °C für ≥ 2 Min. an allen Stellen inkl. TK-Gemüse & TK-Beeren; Gefahrenzone 10–60 °C; heiß halten ≥ 60 °C oder binnen weniger Stunden in flachen Schalen auf < 7 °C abkühlen; Reste in 2–3 Tagen verbrauchen), die WHO-Raumtemperatur-Obergrenze (max. 2 h; Gefahrenzone 5–60 °C) sowie die Unterscheidung MHD vs. Verbrauchsdatum (BZfE) sicher auf Küchenfälle an.",
+      "lessons": ["gar-kuehl-sicherheit"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. verbindlicher BfR-/WHO-Sicherheits-Leitplanke, 3-teiliges Temperatur-Schutzschild-Schaubild, Schnellcheck, Küchensicherheits-Werkstatt mit Live-SVG, Level 1 & 2; die reale Küchenpraxis erfolgt zu Hause."
+    },
+    {
+      "lb": 4,
+      "competence": "Du wählst vitaminschonende Garmethoden (Dünsten/Dämpfen nach DGE FAQ Folat; TK-Gemüse nach BfR vollständig auf ≥ 70 °C durcherhitzt), wendest die BfR-Acrylamid-Regel „Vergolden statt verkohlen“ (Bildung ab ca. 120 °C, sprunghafter Anstieg ab 170–180 °C, möglichst ≤ 180 °C, verkohlte Stellen entfernen) an und verwandelst gekühlte Reste sicher weiter.",
+      "lessons": ["naehrstoffschonung-acrylamid"],
+      "status": "supported",
+      "evidence": "Erklärung inkl. BfR-Acrylamid-, TK- & Reste-Leitplanke, 3-teiliges Gartechnik- & Acrylamid-Schaubild, Schnellcheck, Gartechnik-Werkstatt mit Live-SVG, Level 1 & 2; die reale Umsetzung erfolgt zu Hause."
     }
   ]
 }

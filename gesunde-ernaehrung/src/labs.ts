@@ -19,6 +19,19 @@ import {
   INITIAL_DRINKS_INPUT,
 } from "./models/drinks-lab";
 import {
+  type CarbComponent,
+  evaluateKitchen,
+  evaluateKitchenGoals,
+  type EveningEnergy,
+  INITIAL_KITCHEN_INPUT,
+  type KitchenLabInput,
+  type LeftoversPlan,
+  type ProteinComponent,
+  type ThermalStep,
+  type TimeBudgetMin,
+  type VegComponent,
+} from "./models/kitchen-lab";
+import {
   type ClaimVerdict,
   type CompareBasis,
   displayedNutrient,
@@ -29,6 +42,16 @@ import {
   PRODUCT_PAIRS,
   type ProductPick,
 } from "./models/label-lab";
+import {
+  evaluateMicronutrients,
+  evaluateMicronutrientsGoals,
+  INITIAL_MICRONUTRIENTS_INPUT,
+  MICRONUTRIENT_PROFILES,
+  type MicronutrientAction,
+  type MicronutrientProfileId,
+  type MicronutrientsLabInput,
+  type SupplementClassification,
+} from "./models/micronutrients-lab";
 import {
   type DietMode,
   evaluatePlate,
@@ -45,19 +68,23 @@ import { esc, fmt } from "./workshop";
 export interface AllLabStates {
   drinks: DrinksLabInput;
   plate: PlateLabInput;
+  micronutrients: MicronutrientsLabInput;
   label: LabelLabInput;
   budget: BudgetLabInput;
+  kitchen: KitchenLabInput;
 }
 
 export function initialLabStates(): AllLabStates {
   return {
     drinks: { ...INITIAL_DRINKS_INPUT },
     plate: { ...INITIAL_PLATE_INPUT },
+    micronutrients: { ...INITIAL_MICRONUTRIENTS_INPUT },
     label: { ...INITIAL_LABEL_INPUT },
     budget: {
       compareByUnitPrice: INITIAL_BUDGET_INPUT.compareByUnitPrice,
       choices: { ...INITIAL_BUDGET_INPUT.choices },
     },
+    kitchen: { ...INITIAL_KITCHEN_INPUT },
   };
 }
 
@@ -338,6 +365,88 @@ export function renderBudgetSvg(input: BudgetLabInput): string {
   </svg>`;
 }
 
+export function renderMicronutrientsSvg(input: MicronutrientsLabInput): string {
+  const ev = evaluateMicronutrients(input);
+  const barX = 28;
+  const barW = 580;
+
+  const actionPct = ev.safetyViolated ? 0.12 : ev.actionOk ? 1.0 : input.action === "none" ? 0 : 0.4;
+  const classPct = ev.classOk ? 1.0 : input.classification === "unchecked" ? 0 : 0.35;
+  const safetyPct =
+    input.action === "none" ? 0.5 : ev.safetyViolated ? 0.15 : 1.0;
+
+  const actCls = ev.actionOk ? "svg-ok-fill" : ev.safetyViolated ? "svg-warn-fill" : "svg-viz-active";
+  const clsCls = ev.classOk ? "svg-ok-fill" : "svg-warn-fill";
+  const safCls =
+    input.action === "none" ? "svg-viz-active" : ev.safetyViolated ? "svg-warn-fill" : "svg-ok-fill";
+  const safLabel =
+    input.action === "none"
+      ? "○ Noch nicht geprüft"
+      : ev.safetyViolated
+        ? "✕ BfR-/Leitplanken-Alarm"
+        : "✓ Keine blinde Hochdosis";
+
+  return `<svg class="lab-svg" viewBox="0 0 660 218" role="img" aria-label="Live-Prüfstand für das fiktive Mikronährstoff-Profil: Maßnahme, Einordnung und Überdosierungsschutz">
+    <rect x="0" y="0" width="660" height="218" rx="12" class="svg-canvas"/>
+    <text x="${barX}" y="26" class="svg-small-strong">Passung Maßnahme (${esc(ev.profile.title)})</text>
+    <rect x="${barX}" y="34" width="${barW}" height="14" rx="7" class="svg-track"/>
+    ${actionPct > 0 ? `<rect x="${barX}" y="34" width="${Math.round(barW * actionPct)}" height="14" rx="7" class="${actCls}"/>` : ""}
+
+    <text x="${barX}" y="76" class="svg-small-strong">Einordnung: Alltagskost vs. gezieltes Supplement vs. Arztrücksprache</text>
+    <rect x="${barX}" y="84" width="${barW}" height="14" rx="7" class="svg-track"/>
+    ${classPct > 0 ? `<rect x="${barX}" y="84" width="${Math.round(barW * classPct)}" height="14" rx="7" class="${clsCls}"/>` : ""}
+
+    <text x="${barX}" y="126" class="svg-small-strong">Sicherheits- &amp; Überdosierungsschutz (DGE / GIL / BfR)</text>
+    <rect x="${barX}" y="134" width="${barW}" height="14" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="134" width="${Math.round(barW * safetyPct)}" height="14" rx="7" class="${safCls}"/>
+
+    <rect x="${barX}" y="166" width="186" height="32" rx="8" class="${ev.actionOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 93}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.actionOk ? "✓ Maßnahme treffsicher" : "○ Maßnahme prüfen"}</text>
+
+    <rect x="${barX + 198}" y="166" width="186" height="32" rx="8" class="${ev.classOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 291}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.classOk ? "✓ Einordnung sauber" : "○ Einordnung offen"}</text>
+
+    <rect x="${barX + 396}" y="166" width="184" height="32" rx="8" class="${safCls}" opacity="0.22"/>
+    <text x="${barX + 488}" y="186" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${safLabel}</text>
+  </svg>`;
+}
+
+export function renderKitchenSvg(input: KitchenLabInput): string {
+  const ev = evaluateKitchen(input);
+  const barX = 28;
+  const barW = 580;
+
+  const timeMax = 35;
+  const timeW = Math.round((Math.min(timeMax, ev.estimatedMinutes) / timeMax) * barW);
+  const xBudget = barX + Math.round((input.timeBudgetMin / timeMax) * barW);
+
+  const balW = Math.round((ev.balanceCount / 3) * barW);
+
+  return `<svg class="lab-svg" viewBox="0 0 660 218" role="img" aria-label="Live-Prüfstand für Feierabend-Zubereitungszeit, Teller-Vollständigkeit und BfR-Küchensicherheit">
+    <rect x="0" y="0" width="660" height="218" rx="12" class="svg-canvas"/>
+    <text x="${barX}" y="26" class="svg-small-strong">Geschätzte Zubereitungszeit: ~${ev.estimatedMinutes} Min. (Budget: ≤ ${input.timeBudgetMin} Min.)</text>
+    <rect x="${barX}" y="34" width="${barW}" height="15" rx="7" class="svg-track"/>
+    <rect x="${barX}" y="34" width="${timeW}" height="15" rx="7" class="${ev.fitsTimeBudget ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    <line x1="${xBudget}" y1="30" x2="${xBudget}" y2="53" stroke="currentColor" stroke-width="2"/>
+    <text x="${xBudget}" y="66" text-anchor="middle" class="svg-sub-tiny">${input.timeBudgetMin} Min. Budget</text>
+
+    <text x="${barX}" y="94" class="svg-small-strong">Teller-Vollständigkeit (Gemüse + Vollkorn/Basis + Eiweiß): ${ev.balanceCount} / 3 Bausteine</text>
+    <rect x="${barX}" y="102" width="${barW}" height="15" rx="7" class="svg-track"/>
+    ${balW > 0 ? `<rect x="${barX}" y="102" width="${balW}" height="15" rx="7" class="${ev.balanceCount === 3 ? "svg-ok-fill" : "svg-viz-active"}"/>` : ""}
+
+    <rect x="${barX}" y="142" width="186" height="34" rx="8" class="${ev.thermalSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 93}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.thermalSafe ? (ev.isWarmMeal ? "✓ ≥ 70 °C (2 Min.)" : "✓ Kalt sicher") : ev.thermalConflict ? "✕ Garschritt prüfen" : "✕ Gefahrenzone (&lt; 70 °C)"}</text>
+
+    <rect x="${barX + 198}" y="142" width="186" height="34" rx="8" class="${ev.coolingSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 291}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.coolingSafe ? "✓ ≤ 2 h RT · flach &lt; 7 °C" : "✕ Herd über Nacht!"}</text>
+
+    <rect x="${barX + 396}" y="142" width="184" height="34" rx="8" class="${ev.fitsTimeBudget && ev.balanceCount === 3 ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="${barX + 488}" y="163" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.fitsTimeBudget && ev.balanceCount === 3 ? "✓ Schlägt Lieferdienst" : "○ Zeit/Bausteine prüfen"}</text>
+
+    <text x="${barX}" y="200" class="svg-sub-tiny">BfR: ≥ 70 °C (2 Min.) · Heißhalten ≥ 60 °C · flach &lt; 7 °C (2–3 Tage) · WHO: max. 2 h Raumtemperatur</text>
+  </svg>`;
+}
+
 export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()): string {
   if (kind === "drinks") {
     const d = states.drinks;
@@ -431,6 +540,105 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
         </label>
         <label class="lab-toggle"><input id="pl-toddler" type="checkbox" ${p.toddlerAtTable ? "checked" : ""} /> <span>Kleinkind (1–3 Jahre) isst am Tisch mit (keine ganzen/gehackten Nüsse; DGE-Salzrichtwert 1–3 J.: ~1 g/Tag)</span></label>
         <label class="lab-toggle"><input id="pl-child-salt" type="checkbox" ${p.childPortionBeforeSalting ? "checked" : ""} /> <span>Kinderportion vor dem Salzen abnehmen (Erwachsene würzen erst am eigenen Teller nach)</span></label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "micronutrients") {
+    const m = states.micronutrients;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 2 · FIKTIVER MIKRONÄHRSTOFF- &amp; KOSTFORM-PRÜFSTAND</span></div>
+      <h2 id="lab-heading">7 fiktive Haushaltsprofile (Alex &amp; Sam) — Alltagskost, Supplement oder Arzt?</h2>
+      <p>Prüfe sieben realistische, rein fiktive Profile ohne Eigendiagnose: Wo genügt der Alltagsteller (Jodsalz, Vitamin C + Eisen), wo empfehlen DGE bzw. Netzwerk Gesund ins Leben sofort gezielte Supplemente (B12, Folsäure 400 vs. 800 µg bis Ende 12. SSW), und wo ist vorher ärztliche Rücksprache nötig (Jod bei Schilddrüsenerkrankung, Vitamin D)?</p>
+      <div class="lab-controls">
+        <label for="mn-profile" class="lab-span-full">Fiktives Haushaltsprofil (7 Fälle)
+          <select id="mn-profile">${MICRONUTRIENT_PROFILES.map((p) => `<option value="${p.id}" ${p.id === m.profileId ? "selected" : ""}>${esc(p.title)}</option>`).join("")}</select>
+        </label>
+        <label for="mn-action" class="lab-span-full">1. Welche konkrete Maßnahme passt fachlich?
+          <select id="mn-action">
+            <option value="none" ${m.action === "none" ? "selected" : ""}>Maßnahme wählen</option>
+            <option value="b12-daily" ${m.action === "b12-daily" ? "selected" : ""}>Dauerhaftes Vitamin-B12-Präparat einnehmen + regelmäßige ärztliche Kontrolle</option>
+            <option value="folate-400" ${m.action === "folate-400" ? "selected" : ""}>400 µg Folsäure/Tag zusätzlich zur Kost bis Ende der 12. SSW</option>
+            <option value="folate-800" ${m.action === "folate-800" ? "selected" : ""}>800 µg Folsäure/Tag sofort beginnen bis Ende der 12. SSW (ohne Arzt-Aufschub)</option>
+            <option value="iodine-thyroid-check" ${m.action === "iodine-thyroid-check" ? "selected" : ""}>100–150 µg Jod/Tag (gesamte Schwangerschaft &amp; Stillzeit) erst nach ärztlicher Rücksprache</option>
+            <option value="iodized-salt-food" ${m.action === "iodized-salt-food" ? "selected" : ""}>Auf sparsam dosiertes jodiertes Speisesalz umsteigen + Milchprodukte/Seefisch nutzen</option>
+            <option value="vitd-evidence-check" ${m.action === "vitd-evidence-check" ? "selected" : ""}>Sonne/Kost prüfen; Präparat (BfR: max. 20 µg/Tag) nur bei nachgewiesener, sonst nicht behebbarer Unterversorgung</option>
+            <option value="vitc-separate-coffee" ${m.action === "vitc-separate-coffee" ? "selected" : ""}>Pflanzliches Eisen mit Vitamin C kombinieren und Kaffee/Tee nicht zur Mahlzeit trinken</option>
+            <option value="blind-megadose" ${m.action === "blind-megadose" ? "selected" : ""}>Vorsorglich hochdosierte Kombipillen / 100 µg Vitamin D / Algen-Jod auf Verdacht einnehmen</option>
+          </select>
+        </label>
+        <label for="mn-class" class="lab-span-full">2. Einordnung (Alltagskost vs. Supplement vs. ärztliche Abklärung)
+          <select id="mn-class">
+            <option value="unchecked" ${m.classification === "unchecked" ? "selected" : ""}>Einordnung wählen</option>
+            <option value="everyday-food" ${m.classification === "everyday-food" ? "selected" : ""}>Alltagskost zuerst: Lösung über Lebensmittelauswahl &amp; Kombination (kein pauschales NEM)</option>
+            <option value="targeted-supplement" ${m.classification === "targeted-supplement" ? "selected" : ""}>Gezielte, leitliniengerechte Supplementierung ausdrücklich empfohlen (DGE / Gesund ins Leben)</option>
+            <option value="medical-check-first" ${m.classification === "medical-check-first" ? "selected" : ""}>Ärztliche Rücksprache bzw. Abklärung vor individueller Dosierung erforderlich</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "kitchen") {
+    const k = states.kitchen;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 4 · FEIERABEND- &amp; KOMPONENTEN-BAUKASTEN + BfR-CHECK</span></div>
+      <h2 id="lab-heading">Feierabend- &amp; Komponenten-Baukasten (Alex &amp; Sam)</h2>
+      <p>Kombiniere <strong>Zeitbudget (10 / 20 / 30 Min.)</strong>, <strong>Abend-Energie</strong> und reale Basisvorrats-Komponenten — und prüfe live <strong>Teller-Vollständigkeit</strong> sowie die verbindlichen <strong>BfR-/WHO-Regeln</strong> für Durchgaren/Aufwärmen (≥ 70 °C / 2 Min.) und Rasch-Kühlen (&lt; 7 °C, max. 2 h Raumtemperatur).</p>
+      <div class="lab-controls">
+        <label for="kt-budget">Zeitbudget am Feierabend
+          <select id="kt-budget">
+            <option value="10" ${k.timeBudgetMin === 10 ? "selected" : ""}>10 Minuten (Low-Energy / Notfall)</option>
+            <option value="20" ${k.timeBudgetMin === 20 ? "selected" : ""}>20 Minuten (normale Feierabendküche)</option>
+            <option value="30" ${k.timeBudgetMin === 30 ? "selected" : ""}>30 Minuten (entspanntes Kochen)</option>
+          </select>
+        </label>
+        <label for="kt-energy">Energielevel um 18:30 Uhr
+          <select id="kt-energy">
+            <option value="low" ${k.energyLevel === "low" ? "selected" : ""}>Völlig erschöpft (Low-Energy)</option>
+            <option value="normal" ${k.energyLevel === "normal" ? "selected" : ""}>Normaler Werktag</option>
+            <option value="relaxed" ${k.energyLevel === "relaxed" ? "selected" : ""}>Entspannt / Wochenende</option>
+          </select>
+        </label>
+        <label for="kt-veg">Gemüse-Komponente
+          <select id="kt-veg">
+            <option value="none" ${k.vegComponent === "none" ? "selected" : ""}>Kein Gemüse eingeplant</option>
+            <option value="raw-crunch" ${k.vegComponent === "raw-crunch" ? "selected" : ""}>Rohkost-Teller (Paprika, Gurke, Karotten · ~3 Min.)</option>
+            <option value="oven-prep" ${k.vegComponent === "oven-prep" ? "selected" : ""}>Vorgegartes Ofengemüse aus dem Kühlschrank (~7 Min.)</option>
+            <option value="frozen-steamed" ${k.vegComponent === "frozen-steamed" ? "selected" : ""}>TK-Naturgemüse direkt gedünstet (~10 Min.)</option>
+          </select>
+        </label>
+        <label for="kt-carb">Vollkorn- / Sättigungs-Basis
+          <select id="kt-carb">
+            <option value="white-toast" ${k.carbComponent === "white-toast" ? "selected" : ""}>Helles Weißbrot / Toast (~3 Min.)</option>
+            <option value="wholegrain-bread" ${k.carbComponent === "wholegrain-bread" ? "selected" : ""}>Roggen-Vollkornbrot (≥ 90 % Vollkorn · ~2 Min.)</option>
+            <option value="oats-potatoes" ${k.carbComponent === "oats-potatoes" ? "selected" : ""}>Vorgekochte Kartoffeln / herzhafte Haferflocken (~8 Min.)</option>
+            <option value="wholegrain-pasta" ${k.carbComponent === "wholegrain-pasta" ? "selected" : ""}>Vollkornpasta frisch gekocht (~13 Min.)</option>
+          </select>
+        </label>
+        <label for="kt-prot">Protein-Baustein
+          <select id="kt-prot">
+            <option value="none" ${k.proteinComponent === "none" ? "selected" : ""}>Kein Eiweiß-Baustein</option>
+            <option value="quark-hummus" ${k.proteinComponent === "quark-hummus" ? "selected" : ""}>Kräuterquark / Hummus / hartgekochtes Ei (~2 Min.)</option>
+            <option value="jar-lentils" ${k.proteinComponent === "jar-lentils" ? "selected" : ""}>Vorgegarte Linsen / Kichererbsen aus dem Glas (kalt oder warm · ~6 Min.)</option>
+            <option value="fresh-poultry" ${k.proteinComponent === "fresh-poultry" ? "selected" : ""}>Frisches Geflügel anbraten &amp; durchgaren (~18 Min.)</option>
+          </select>
+        </label>
+        <label for="kt-thermal">Gar- / Aufwärm-Schritt (BfR)
+          <select id="kt-thermal">
+            <option value="lukewarm-50" ${k.thermalStep === "lukewarm-50" ? "selected" : ""}>Nur kurz lauwarm (~50 °C) erwärmen</option>
+            <option value="reheat-70-2min" ${k.thermalStep === "reheat-70-2min" ? "selected" : ""}>Durchgaren / Aufwärmen: ≥ 70 °C für ≥ 2 Min. an allen Stellen</option>
+            <option value="cold-assembly" ${k.thermalStep === "cold-assembly" ? "selected" : ""}>Kalte Zusammenstellung (direkt aus dem Kühlschrank / Glas)</option>
+          </select>
+        </label>
+        <label for="kt-cool" class="lab-span-full">Umgang mit Resten (BfR &amp; WHO Five Keys)
+          <select id="kt-cool">
+            <option value="counter-overnight" ${k.leftoversPlan === "counter-overnight" ? "selected" : ""}>Topf über Nacht auf dem Herd stehen lassen und morgen einräumen</option>
+            <option value="cool-fast-shallow" ${k.leftoversPlan === "cool-fast-shallow" ? "selected" : ""}>WHO: max. 2 h Raumtemp. · BfR: flach rasch auf &lt; 7 °C kühlen &amp; in 2–3 Tagen essen</option>
+          </select>
+        </label>
       </div>
       <div id="lab-output" aria-live="polite"></div>
     </section>`;
@@ -546,6 +754,39 @@ export function renderLabOutput(kind: LabKind, states: AllLabStates): string {
         ${renderPlateSvg(p)}
       </div>
       ${renderGoals(evaluatePlateGoals(p))}`;
+  }
+
+  if (kind === "micronutrients") {
+    const m = states.micronutrients;
+    const ev = evaluateMicronutrients(m);
+    const metaText = ev.allOk
+      ? `${ev.profile.nutrientFocus} · ${ev.profile.referenceAnchor}`
+      : ev.profile.topicTag;
+    return `<div class="pair-cards" style="grid-template-columns: 1fr;">
+        <div class="pair-card">
+          <div class="pair-card-head">
+            <div><strong>${esc(ev.profile.title)}</strong><div class="pair-meta">${esc(metaText)}</div></div>
+          </div>
+          <p class="pair-ingredients">${esc(ev.profile.context)}</p>
+        </div>
+      </div>
+      ${renderMicronutrientsSvg(m)}
+      <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.feedback)}</p>
+      ${renderGoals(evaluateMicronutrientsGoals(m))}`;
+  }
+
+  if (kind === "kitchen") {
+    const k = states.kitchen;
+    const ev = evaluateKitchen(k);
+    return `${renderKitchenSvg(k)}
+      <div class="lab-metrics">
+        <div><span>Dauer</span><strong>~${ev.estimatedMinutes} Min.</strong><small>Budget ≤ ${k.timeBudgetMin} Min.</small></div>
+        <div><span>Bausteine</span><strong>${ev.balanceCount} / 3</strong><small>Gemüse · VK · Eiweiß</small></div>
+        <div><span>Thermik (BfR)</span><strong>${ev.thermalSafe ? "Sicher" : "Unsicher"}</strong><small>${ev.isWarmMeal ? "≥ 70 °C / 2 Min." : ev.thermalSafe ? "Kalt-Küche" : ev.thermalConflict ? "Garschritt prüfen" : "Gefahrenzone"}</small></div>
+        <div><span>Reste-Kühlung</span><strong>${ev.coolingSafe ? "&lt; 7 °C" : "Risiko"}</strong><small>WHO ≤ 2 h RT · BfR flach</small></div>
+      </div>
+      <p class="feedback ${ev.allOk ? "ok" : "warn"}">${esc(ev.summary)}</p>
+      ${renderGoals(evaluateKitchenGoals(k))}`;
   }
 
   if (kind === "label") {
@@ -711,6 +952,59 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       el?.addEventListener("change", update),
     );
     syncDietConstraints();
+    paint();
+    return;
+  }
+
+  if (kind === "micronutrients") {
+    const profile = root.querySelector<HTMLSelectElement>("#mn-profile");
+    const action = root.querySelector<HTMLSelectElement>("#mn-action");
+    const cls = root.querySelector<HTMLSelectElement>("#mn-class");
+
+    const update = (resetChoice: boolean) => {
+      if (resetChoice) {
+        if (action) action.value = "none";
+        if (cls) cls.value = "unchecked";
+      }
+      states.micronutrients = {
+        profileId: (profile?.value ?? "vegan-no-b12") as MicronutrientProfileId,
+        action: (action?.value ?? "none") as MicronutrientAction,
+        classification: (cls?.value ?? "unchecked") as SupplementClassification,
+      };
+      paint();
+    };
+
+    profile?.addEventListener("change", () => update(true));
+    [action, cls].forEach((el) => el?.addEventListener("change", () => update(false)));
+    paint();
+    return;
+  }
+
+  if (kind === "kitchen") {
+    const budget = root.querySelector<HTMLSelectElement>("#kt-budget");
+    const energy = root.querySelector<HTMLSelectElement>("#kt-energy");
+    const veg = root.querySelector<HTMLSelectElement>("#kt-veg");
+    const carb = root.querySelector<HTMLSelectElement>("#kt-carb");
+    const prot = root.querySelector<HTMLSelectElement>("#kt-prot");
+    const thermal = root.querySelector<HTMLSelectElement>("#kt-thermal");
+    const cool = root.querySelector<HTMLSelectElement>("#kt-cool");
+
+    const update = () => {
+      states.kitchen = {
+        timeBudgetMin: Number(budget?.value ?? 10) as TimeBudgetMin,
+        energyLevel: (energy?.value ?? "low") as EveningEnergy,
+        vegComponent: (veg?.value ?? "none") as VegComponent,
+        carbComponent: (carb?.value ?? "white-toast") as CarbComponent,
+        proteinComponent: (prot?.value ?? "fresh-poultry") as ProteinComponent,
+        thermalStep: (thermal?.value ?? "lukewarm-50") as ThermalStep,
+        leftoversPlan: (cool?.value ?? "counter-overnight") as LeftoversPlan,
+      };
+      paint();
+    };
+
+    [budget, energy, veg, carb, prot, thermal, cool].forEach((el) =>
+      el?.addEventListener("change", update),
+    );
     paint();
     return;
   }
