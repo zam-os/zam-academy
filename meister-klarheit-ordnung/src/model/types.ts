@@ -1,10 +1,19 @@
 export type Level = 1 | 2;
-export type LabKind = "flow" | "climate" | "chem" | "laundry" | "stain";
+export type LabKind =
+  | "flow"
+  | "climate"
+  | "chem"
+  | "laundry"
+  | "stain"
+  | "docs"
+  | "resilience"
+  | "mentalload";
 export type IconName =
   | "compass"
   | "leaf"
   | "shirt"
   | "hanger"
+  | "users"
   | "check"
   | "circle"
   | "pen"
@@ -17,7 +26,7 @@ export type IconName =
   | "alert";
 
 export interface Stage {
-  readonly lb: 1 | 2 | 3 | 4;
+  readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
   readonly topicCode: string;
   readonly title: string;
   readonly shortTitle: string;
@@ -61,7 +70,7 @@ export interface SourceRef {
 
 export interface Lesson {
   readonly id: string;
-  readonly lb: 1 | 2 | 3 | 4;
+  readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
   readonly title: string;
   readonly subtitle: string;
   readonly intro: string;

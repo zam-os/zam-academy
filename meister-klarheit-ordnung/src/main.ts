@@ -149,27 +149,37 @@ function switchView(next: typeof view): void {
 }
 
 function heroBannerSvg(): string {
-  return `<svg class="hero-svg" viewBox="0 0 360 220" role="img" aria-label="Schema der vier Etappen in Stufe 2: Klarheit als System, Raumklima und Hygiene, Textil- und Waschmeisterschaft sowie Flecken, Form und Garderobe">
-    <rect x="0" y="0" width="360" height="220" rx="14" class="svg-canvas"/>
-    <rect x="14" y="14" width="160" height="90" rx="11" class="svg-card" stroke="hsl(184 65% 38%)" stroke-width="2"/>
-    <text x="28" y="38" class="svg-small-strong">LB 1 · Klarheit</text>
-    <text x="28" y="58" class="svg-sub-tiny">Fluss · 5S · 12-Min-Reset</text>
-    <text x="28" y="84" class="svg-tiny">4 Lektionen + Labor 1</text>
+  return `<svg class="hero-svg" viewBox="0 0 360 276" role="img" aria-label="Schema aller sechs Etappen: Klarheit als System, Raumklima und Hygiene, Textilpflege, Form und Flecken, Papier und Digital sowie Mental Load und Rhythmus">
+    <rect x="0" y="0" width="360" height="276" rx="14" class="svg-canvas"/>
+    <rect x="14" y="12" width="160" height="76" rx="10" class="svg-card" stroke="hsl(184 65% 38%)" stroke-width="2"/>
+    <text x="26" y="34" class="svg-small-strong">LB 1 · Klarheit</text>
+    <text x="26" y="52" class="svg-sub-tiny">Fluss · 5S · 12-Min-Reset</text>
+    <text x="26" y="74" class="svg-tiny">4 Lektionen + Labor 1</text>
 
-    <rect x="186" y="14" width="160" height="90" rx="11" class="svg-card" stroke="hsl(146 60% 36%)" stroke-width="2"/>
-    <text x="200" y="38" class="svg-small-strong">LB 2 · Lebensraum</text>
-    <text x="200" y="58" class="svg-sub-tiny">Klima · Chemie · Hygiene</text>
-    <text x="200" y="84" class="svg-tiny">4 Lektionen + 2 Labore</text>
+    <rect x="186" y="12" width="160" height="76" rx="10" class="svg-card" stroke="hsl(146 60% 36%)" stroke-width="2"/>
+    <text x="198" y="34" class="svg-small-strong">LB 2 · Lebensraum</text>
+    <text x="198" y="52" class="svg-sub-tiny">Klima · Chemie · Hygiene</text>
+    <text x="198" y="74" class="svg-tiny">4 Lektionen + 2 Labore</text>
 
-    <rect x="14" y="116" width="160" height="90" rx="11" class="svg-card" stroke="hsl(230 65% 46%)" stroke-width="2"/>
-    <text x="28" y="140" class="svg-small-strong">LB 3 · Textilpflege</text>
-    <text x="28" y="160" class="svg-sub-tiny">Fasern · ISO 3758 · Dosis</text>
-    <text x="28" y="186" class="svg-tiny">4 Lektionen + Labor 3</text>
+    <rect x="14" y="100" width="160" height="76" rx="10" class="svg-card" stroke="hsl(230 65% 46%)" stroke-width="2"/>
+    <text x="26" y="122" class="svg-small-strong">LB 3 · Textilpflege</text>
+    <text x="26" y="140" class="svg-sub-tiny">Fasern · ISO 3758 · Dosis</text>
+    <text x="26" y="162" class="svg-tiny">4 Lektionen + Labor 3</text>
 
-    <rect x="186" y="116" width="160" height="90" rx="11" class="svg-card" stroke="hsl(34 74% 40%)" stroke-width="2"/>
-    <text x="200" y="140" class="svg-small-strong">LB 4 · Form &amp; Flecken</text>
-    <text x="200" y="160" class="svg-sub-tiny">Triage · Motten · Schrank</text>
-    <text x="200" y="186" class="svg-tiny">3 Lektionen + Labor 4</text>
+    <rect x="186" y="100" width="160" height="76" rx="10" class="svg-card" stroke="hsl(34 74% 40%)" stroke-width="2"/>
+    <text x="198" y="122" class="svg-small-strong">LB 4 · Form &amp; Flecken</text>
+    <text x="198" y="140" class="svg-sub-tiny">Triage · Motten · Schrank</text>
+    <text x="198" y="162" class="svg-tiny">3 Lektionen + Labor 4</text>
+
+    <rect x="14" y="188" width="160" height="76" rx="10" class="svg-card" stroke="hsl(264 58% 48%)" stroke-width="2"/>
+    <text x="26" y="210" class="svg-small-strong">LB 5 · Papier &amp; Digital</text>
+    <text x="26" y="228" class="svg-sub-tiny">Fristen · NINA · 3-2-1</text>
+    <text x="26" y="250" class="svg-tiny">4 Lektionen + 2 Labore</text>
+
+    <rect x="186" y="188" width="160" height="76" rx="10" class="svg-card" stroke="hsl(12 72% 46%)" stroke-width="2"/>
+    <text x="198" y="210" class="svg-small-strong">LB 6 · Gemeinsam</text>
+    <text x="198" y="228" class="svg-sub-tiny">Mental Load · FIFO · Takt</text>
+    <text x="198" y="250" class="svg-tiny">3 Lektionen + Labor 6</text>
   </svg>`;
 }
 
@@ -187,7 +197,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · ALLTAG &amp; LEBENSFÜHRUNG</span>
         <h1>Meister der Klarheit und Ordnung</h1>
-        <p>Vier praxisnahe Etappen für einen gesunden, ruhigen Lebensraum und langlebige, formstabile Kleidung: <strong>LB 1 (Klarheit als System)</strong>, <strong>LB 2 (Raumklima, Hygiene &amp; sichere Chemie)</strong>, <strong>LB 3 (Textil- &amp; Waschmeisterschaft)</strong> und <strong>LB 4 (Flecken, Form &amp; Garderobe)</strong> am Beispielhaushalt von Alex &amp; Sam.</p>
+        <p>Sechs praxisnahe Etappen für ganzheitliche Alltags-Klarheit — von einem ruhigen, gesunden Lebensraum über langlebige Kleidung bis zu Fristen, digitaler Resilienz und geteiltem Mental Load: <strong>LB 1–6 (22 Lektionen · 8 interaktive Hauptlabore)</strong> am fiktiven Beispielhaushalt von Alex &amp; Sam.</p>
         <div class="self-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe &amp; Quellen</button>
@@ -221,8 +231,8 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die fünf interaktiven Labore in LB 1 bis LB 4 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
-      <p class="small">Hinweis zum Ausbau: Stufe 3 (LB 5 Papier, Fristen &amp; Digitale Resilienz sowie LB 6 Gemeinsame Ordnung &amp; Mental Load) folgt im nächsten Ausbauschritt bei stabilen Lektions-IDs. Fortschritt und eigene Texte bleiben nur lokal in diesem Browserprofil.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die acht interaktiven Hauptlabore in LB 1 bis LB 6 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p class="small">Vollausbau (LB 1 bis LB 6 · 22 Kernlektionen): Alle Übungen arbeiten mit fiktiven Beispielen (Alex &amp; Sam). Fortschritt und eigene Texte bleiben ausschließlich lokal in diesem Browserprofil.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -482,7 +492,7 @@ function renderReference(): string {
       <p>Dieses Lernpaket vermittelt praxisnahes Alltagswissen, ersetzt aber keine medizinische, psychotherapeutische oder rechtliche Beratung. Bei anhaltender starker Erschöpfung oder Trennungsschwierigkeiten wende dich frühzeitig an deine Hausarztpraxis oder eine Beratungsstelle.</p>
     </section>
     <section class="panel">
-      <h2>Quellenbasis (Stufen 1 &amp; 2)</h2>
+      <h2>Quellenbasis (Stufen 1–3 · LB 1–6)</h2>
       <p class="small">Die App und alle Übungen laufen vollständig offline. Verlinkte Quellen öffnen sich erst bei Klick im Browser.</p>
       <ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>
     </section>
@@ -515,7 +525,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const modal = openModal(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus LB 1 bis LB 4 mit 60 Wiederholungskarten (15 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs- und Entscheidungswissen aus allen sechs Lernbereichen (LB 1 bis LB 6) mit 88 Wiederholungskarten (22 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <div class="self-actions">
       <button type="button" class="button accent" id="copy-zam">Satz kopieren</button>

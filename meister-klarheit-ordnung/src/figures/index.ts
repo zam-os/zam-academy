@@ -1005,6 +1005,452 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       </g>
     </svg>`,
   },
+
+  "post-und-open-loops": {
+    id: "post-und-open-loops",
+    title: "Ein-Eingang-Postfluss & Open-Loop-Entlastung",
+    caption: "Wähle eine Station, um Zuflussfilter, Konsequenz-Frage und Wochen-Review zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Post- und Open-Loop-Fluss: Werbung am Briefkasten filtern, eine Postschale nach Konsequenz und Frist prüfen, wöchentliches Review.",
+    parts: [
+      {
+        id: "eingang",
+        label: "1 · Ein Eingang",
+        subtitle: "Werbung sofort raus · 1 Schale",
+        detail:
+          "Werbung und Kataloge wandern direkt am Briefkasten ins Altpapier. Alle echte Post landet in genau einer sichtbaren Postschale (WIP-Limit), statt an vier Stellen unterzugehen.",
+      },
+      {
+        id: "fristfrage",
+        label: "2 · Sonntags-Frage",
+        subtitle: "Konsequenz & Frist prüfen",
+        detail:
+          "„Was passiert, wenn ich bis Sonntag warte?“ Droht eine Mahn-, Kündigungs- oder Behördenfrist, sofort terminieren oder erledigen — alles andere wartet entspannt.",
+      },
+      {
+        id: "review",
+        label: "3 · Wochen-Review",
+        subtitle: "15 min · Kopf frei (Open Loops)",
+        detail:
+          "Ausgelagerte Open Loops (Capture–Clarify–Review; Heylighen & Vidal, 2008) entlasten das Arbeitsgedächtnis und werden gebündelt im festen 15-Minuten-Wochentermin erledigt.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["post-und-open-loops"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("post-und-open-loops", 0, sel, "1. Ein-Eingang-Prinzip und Werbefilter", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="54" y="78" width="150" height="28" rx="7" class="svg-row-soft"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny">Werbung → direkt Altpapier</text>
+        <rect x="54" y="114" width="150" height="30" rx="7" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="1.8"/>
+        <text x="129" y="133" text-anchor="middle" class="svg-tiny" font-weight="700">1 sichtbare Postschale</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Ein Eingang</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Keine 4 Papierstapel</text>
+      </g>
+      <g ${hotspot("post-und-open-loops", 1, sel, "2. Triage nach Konsequenz und Frist", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="278" y="80" width="164" height="58" rx="10" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="360" y="105" text-anchor="middle" class="svg-tiny" font-weight="700">„Was passiert bis</text>
+        <text x="360" y="124" text-anchor="middle" class="svg-tiny" font-weight="700">Sonntag?“</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Frist-Frage</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Echte Frist sofort sichern</text>
+      </g>
+      <g ${hotspot("post-und-open-loops", 2, sel, "3. Wöchentliches Review für Open Loops", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="80" width="174" height="26" rx="6" class="svg-row-soft"/>
+        <text x="591" y="97" text-anchor="middle" class="svg-sub-tiny">Capture → Clarify → Review</text>
+        <rect x="504" y="114" width="174" height="28" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="132" text-anchor="middle" class="svg-tiny" font-weight="700">15 min fester Wochenanker</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Wochen-Review</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Open Loops aus dem Kopf</text>
+      </g>
+    </svg>`,
+  },
+
+  "aufbewahrungsfristen": {
+    id: "aufbewahrungsfristen",
+    title: "3-Säulen-Fristenmodell: Gesetz, BGB-Schutz & Lebensordner",
+    caption: "Wähle eine Säule, um § 14b UStG, BGB-Fristen, VZ-Empfehlungen und Vorsorgemappe sauber zu trennen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Aufbewahrungsfristen in Deutschland: gesetzliche Pflicht nach Paragraph 14b UStG, BGB-Verjährung und VZ-Empfehlungen, dauerhafter Lebensordner und separate Vorsorgemappe.",
+    parts: [
+      {
+        id: "gesetz",
+        label: "1 · Gesetz (§ 14b UStG)",
+        subtitle: "2 Jahre Handwerker am Grundstück",
+        detail:
+          "Echte gesetzliche Pflicht für Privatpersonen: Handwerkerrechnungen rund um ein Grundstück 2 Jahre ab Schluss des Kalenderjahres aufbewahren (§ 14b Abs. 1 Satz 5 UStG).",
+      },
+      {
+        id: "bgb-vz",
+        label: "2 · BGB & VZ-Praxis",
+        subtitle: "2 / 3 / 5 / 6 Jahre je Fall",
+        detail:
+          "Kauf-Mängel 2 J., Bauwerke 5 J. (§ 438 BGB), regelmäßige Verjährung 3 J. (§ 195 BGB). VZ empfiehlt: Kontoauszüge & Mietende 3 J., Eigentümer-Handwerker 6 J., Steuerbescheide ≥ 10 J.",
+      },
+      {
+        id: "lebensordner",
+        label: "3 · Dauerhaft & Vorsorge",
+        subtitle: "Lebensordner ≠ Vorsorgemappe",
+        detail:
+          "Urkunden, Zeugnisse und Rentennachweise bleiben dauerhaft im Lebensordner. Vollmachten und Patientenverfügung liegen separat und auffindbar in der Vorsorgemappe („Alternde Eltern“).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["aufbewahrungsfristen"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("aufbewahrungsfristen", 0, sel, "1. Gesetzliche Pflicht Paragraph 14b UStG", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="52" y="80" width="154" height="58" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="129" y="104" text-anchor="middle" class="svg-small-strong">§ 14b UStG</text>
+        <text x="129" y="124" text-anchor="middle" class="svg-sub-tiny">2 J. Handwerker (privat)</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Gesetzliche Pflicht</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Ab Jahresende der Rechnung</text>
+      </g>
+      <g ${hotspot("aufbewahrungsfristen", 1, sel, "2. BGB-Fristen und Verbraucherzentrale-Empfehlungen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="276" y="74" width="168" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="89" text-anchor="middle" class="svg-sub-tiny">2 J. Kauf · 5 J. Bauwerk (BGB)</text>
+        <rect x="276" y="102" width="168" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="117" text-anchor="middle" class="svg-sub-tiny">3 J. Konto &amp; Mietende (VZ)</text>
+        <rect x="276" y="130" width="168" height="22" rx="5" class="svg-row-soft"/>
+        <text x="360" y="145" text-anchor="middle" class="svg-sub-tiny">6 J. Eigentümer/Vermieter</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">BGB &amp; VZ-Praxis</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Fristen sauber trennen</text>
+      </g>
+      <g ${hotspot("aufbewahrungsfristen", 2, sel, "3. Dauerhafter Lebensordner und separate Vorsorgemappe", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="510" y="78" width="162" height="28" rx="7" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.6"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny">Lebensordner: Urkunden/Rente</text>
+        <rect x="510" y="114" width="162" height="28" rx="7" class="svg-ok-fill" opacity="0.22" stroke="var(--success)" stroke-width="1.6"/>
+        <text x="591" y="132" text-anchor="middle" class="svg-sub-tiny">Separat: Vorsorgemappe</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Dauerhaft sichern</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Klar vom Alltag getrennt</text>
+      </g>
+    </svg>`,
+  },
+
+  "digitale-ruhe-triage": {
+    id: "digitale-ruhe-triage",
+    title: "Benachrichtigungs-Triage & suchfreundliche Dateiordnung",
+    caption: "Wähle einen Bereich, um Sofort-Durchlass (NINA), Bündelung und ISO-Dateinamen zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur digitalen Ruhe: Warn-App NINA und Notfallkontakte durchlassen, Chats bündeln und PDFs nach Jahr-Monat-Tag benennen.",
+    parts: [
+      {
+        id: "notfall-durchlass",
+        label: "1 · Sofort-Durchlass",
+        subtitle: "NINA (BBK) & echte Notfälle",
+        detail:
+          "Niemals pauschal alle automatischen Apps abschalten: Die BBK-Warn-App NINA, Kita/Schule und echte Termin-Fristen bleiben wegen hoher Konsequenz aktiv.",
+      },
+      {
+        id: "buendeln",
+        label: "2 · Bündeln & Stumm",
+        subtitle: "Weniger Unterbrechungsstress",
+        detail:
+          "Gruppenchats und E-Mails zu festen Zeiten prüfen, Rabatt-Pushes und Likes dauerhaft abschalten — senkt Unterbrechungsstress und Unaufmerksamkeit (Mark et al., 2008; Kushlev et al., 2016).",
+      },
+      {
+        id: "dateinamen",
+        label: "3 · ISO-Dateinamen",
+        subtitle: "JJJJ-MM-TT_Thema_Absender",
+        detail:
+          "Wenige klare Hauptordner plus ISO-Datum am Dateianfang sortieren PDFs auf jedem Gerät automatisch chronologisch — ohne „Scan_0042.pdf“-Sucherei.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["digitale-ruhe-triage"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("digitale-ruhe-triage", 0, sel, "1. Sofort-Durchlass für NINA und Notfallkontakte", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="52" y="78" width="154" height="28" rx="7" class="svg-ok-fill" opacity="0.22" stroke="var(--success)" stroke-width="1.6"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-tiny" font-weight="700">✓ BBK Warn-App NINA</text>
+        <rect x="52" y="114" width="154" height="28" rx="7" class="svg-row-soft"/>
+        <text x="129" y="132" text-anchor="middle" class="svg-sub-tiny">✓ Kita · Familie · Fristen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Sofort-Durchlass</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Nach Konsequenz filtern</text>
+      </g>
+      <g ${hotspot("digitale-ruhe-triage", 1, sel, "2. Chats bündeln und Werbe-Push abschalten", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="282" y="78" width="156" height="28" rx="7" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="1.6"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny">2–3× täglich: Chats &amp; Mail</text>
+        <rect x="282" y="114" width="156" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="360" y="132" text-anchor="middle" class="svg-sub-tiny">✕ Shops · Ticker · Likes</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Stille &amp; Bündeln</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Unterbrechungen stoppen</text>
+      </g>
+      <g ${hotspot("digitale-ruhe-triage", 2, sel, "3. Einheitliches ISO-Dateinamensmuster", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="82" width="174" height="56" rx="9" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <text x="591" y="104" text-anchor="middle" class="svg-sub-tiny" font-weight="700">JJJJ-MM-TT_Thema</text>
+        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">_Absender.pdf</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">ISO-Dateinamen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Automatisch sortiert</text>
+      </g>
+    </svg>`,
+  },
+
+  "digitale-resilienz": {
+    id: "digitale-resilienz",
+    title: "Digitale Resilienz: 3-2-1-Offline-Backup, Passkeys & Notfallzugang",
+    caption: "Wähle eine Säule, um Datensicherung, Kontenschutz und Geräteverlust-Absicherung zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur digitalen Resilienz: externe und vom Netz getrennte 3-2-1-Datensicherung, Passwortmanager mit 2FA und Passkeys sowie getrennt verwahrte Wiederherstellungscodes.",
+    parts: [
+      {
+        id: "backup",
+        label: "1 · 3-2-1 & Offline",
+        subtitle: "Schutz gegen Defekt & Ransomware",
+        detail:
+          "BSI empfiehlt regelmäßige, externe, räumlich getrennte Backups. Das 3-2-1-Prinzip ergänzt eine vom Netz getrennte (Offline-) Kopie, damit Ransomware die Sicherung nicht mitverschlüsselt.",
+      },
+      {
+        id: "konten",
+        label: "2 · Manager & Passkeys",
+        subtitle: "Einmalige Passwörter + 2FA (BSI)",
+        detail:
+          "Passwortmanager für lange, einmalige Passwörter plus 2FA-App oder phishingresistente Passkeys (BSI) stoppen Datenleck-Missbrauch und Phishing.",
+      },
+      {
+        id: "recovery",
+        label: "3 · Getrennte Recovery",
+        subtitle: "Kein Single Point of Failure",
+        detail:
+          "Wiederherstellungscodes, Zweitgerät oder zweiter FIDO2-Stick getrennt vom Smartphone verwahren (BSI Passkeys) — damit ein Handy-Diebstahl dich niemals aussperrt.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["digitale-resilienz"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("digitale-resilienz", 0, sel, "1. Externe und vom Netz getrennte 3-2-1-Sicherung", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="52" y="78" width="154" height="58" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="129" y="103" text-anchor="middle" class="svg-small-strong">3 · 2 · 1</text>
+        <text x="129" y="123" text-anchor="middle" class="svg-sub-tiny">+ Offline gegen Ransomware</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Backup-Regel</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Räumlich &amp; netzgetrennt</text>
+      </g>
+      <g ${hotspot("digitale-resilienz", 1, sel, "2. Passwortmanager, 2FA und Passkeys", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="26" rx="6" class="svg-row-soft"/>
+        <text x="360" y="95" text-anchor="middle" class="svg-sub-tiny">Passwortmanager (1× je Konto)</text>
+        <rect x="273" y="112" width="174" height="26" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.6"/>
+        <text x="360" y="129" text-anchor="middle" class="svg-tiny" font-weight="700">2FA-App &amp; Passkeys</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Kontenschutz</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Phishingresistent (BSI)</text>
+      </g>
+      <g ${hotspot("digitale-resilienz", 2, sel, "3. Getrennte Notfall-Wiederherstellung", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="512" y="80" width="158" height="58" rx="10" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.8"/>
+        <text x="591" y="104" text-anchor="middle" class="svg-tiny" font-weight="700">Notfallcodes offline</text>
+        <text x="591" y="124" text-anchor="middle" class="svg-sub-tiny">oder 2. Gerät / FIDO2-Stick</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Wiederherstellung</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Sicher bei Handyverlust</text>
+      </g>
+    </svg>`,
+  },
+
+  "mental-load-sichtbar": {
+    id: "mental-load-sichtbar",
+    title: "4 Phasen kognitiver Hausarbeit & ausfallsichere Ketten",
+    caption: "Wähle einen Bereich, um die unsichtbare Planungsarbeit, ganze Ketten und den Ausfall-Test zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Mental Load: vier Phasen nach Daminger (Antizipieren, Identifizieren, Entscheiden, Überwachen), ganze Verantwortungsketten und Vertretungs-Checkliste.",
+    parts: [
+      {
+        id: "phasen",
+        label: "1 · 4 Phasen (Daminger)",
+        subtitle: "Unsichtbare Kopfarbeit",
+        detail:
+          "Antizipieren (Bedarf erkennen), Identifizieren (Optionen), Entscheiden und Überwachen (Nachhalten) liegen oft unsichtbar getrennt von der reinen Ausführung (Daminger, 2019).",
+      },
+      {
+        id: "ketten",
+        label: "2 · Ganze Ketten teilen",
+        subtitle: "Kein Mikromanagement auf Zuruf",
+        detail:
+          "Erst wenn eine Person Planung, Nachkauf, Ausführung UND Überwachung einer Kette komplett übernimmt, wird die andere Person wirklich im Kopf entlastet.",
+      },
+      {
+        id: "ausfall",
+        label: "3 · Ausfall-Stresstest",
+        subtitle: "Checkliste für Vertretung",
+        detail:
+          "Frage nüchtern: „Was bleibt liegen, wenn eine Person eine Woche unterwegs ist?“ Eine 4-Zeilen-Checkliste am Wochenboard schließt jede Vertretungslücke ohne Schuldzuweisung.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["mental-load-sichtbar"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("mental-load-sichtbar", 0, sel, "1. Vier Phasen kognitiver Hausarbeit nach Daminger", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="48" y="76" width="76" height="28" rx="6" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="1.4"/>
+        <text x="86" y="94" text-anchor="middle" class="svg-sub-tiny">Antizipieren</text>
+        <rect x="132" y="76" width="78" height="28" rx="6" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="1.4"/>
+        <text x="171" y="94" text-anchor="middle" class="svg-sub-tiny">Identifiz.</text>
+        <rect x="48" y="112" width="76" height="28" rx="6" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="1.4"/>
+        <text x="86" y="130" text-anchor="middle" class="svg-sub-tiny">Entscheiden</text>
+        <rect x="132" y="112" width="78" height="28" rx="6" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="1.4"/>
+        <text x="171" y="130" text-anchor="middle" class="svg-sub-tiny">Überwachen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">4 Kopfarbeit-Phasen</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Getrennt von Ausführung</text>
+      </g>
+      <g ${hotspot("mental-load-sichtbar", 1, sel, "2. Ganze Verantwortungsketten statt Zuruf", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="278" y="82" width="164" height="54" rx="10" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="2"/>
+        <text x="360" y="104" text-anchor="middle" class="svg-tiny" font-weight="700">Planen + Tun + Prüfen</text>
+        <text x="360" y="124" text-anchor="middle" class="svg-sub-tiny">komplett in einer Hand</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Ganze Ketten</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Kein Nachhaken nötig</text>
+      </g>
+      <g ${hotspot("mental-load-sichtbar", 2, sel, "3. Ausfall-Stresstest und sichtbare Übergabe", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="512" y="80" width="158" height="26" rx="6" class="svg-row-soft"/>
+        <text x="591" y="97" text-anchor="middle" class="svg-sub-tiny">„1 Woche unterwegs“-Test</text>
+        <rect x="512" y="114" width="158" height="26" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="131" text-anchor="middle" class="svg-tiny" font-weight="700">✓ Kurze Übergabe-Liste</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Ausfallsicher</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Vertretung ohne Lücken</text>
+      </g>
+    </svg>`,
+  },
+
+  "zonen-kueche-familie": {
+    id: "zonen-kueche-familie",
+    title: "Sichtbare Zonen: Küche (BZfE-Ausnahme), Ruhe & Kindersicherheit",
+    caption: "Wähle eine Zone, um FIFO mit Verbrauchsdatum, Schlafruhe und Familien-Rückgabe zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu sichtbaren Zonen: Kühlschrank mit FIFO und Verbrauchsdatum-Ausnahme nach BZfE, reizarme Schlafzone ohne Arbeitsstapel sowie kindgerechte Kisten mit sicherer Chemie-Trennung.",
+    parts: [
+      {
+        id: "kueche-fifo",
+        label: "1 · FIFO + BZfE-Datum",
+        subtitle: "Verbrauchsdatum schlägt Kaufdatum",
+        detail:
+          "Im Privathaushalt entstehen 56,7 kg/Kopf Lebensmittelabfälle (UBA 2024). „Zuerst-verbrauchen“-Fach + FIFO helfen — aber nach BZfE schlägt ein früheres Verbrauchsdatum („zu verbrauchen bis“) immer das Kaufdatum!",
+      },
+      {
+        id: "ruhezone",
+        label: "2 · Reizarme Ruhe",
+        subtitle: "Arbeit abends wegpacken",
+        detail:
+          "Homeoffice-Unterlagen wandern abends in eine geschlossene Box statt neben das Bett; die abends freie Küchenfläche senkt die Reibung für gesundes Kochen am nächsten Tag.",
+      },
+      {
+        id: "familie",
+        label: "3 · Kinder & Schutz",
+        subtitle: "Spielzeug tief · Chemie hoch",
+        detail:
+          "Offene niedrige Bild-Kisten laden Kinder zum Mitaufräumen ein — während Reinigungsmittel und Medikamente strikt hoch oder verschlossen außer Reichweite bleiben (BfR, 2023).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["zonen-kueche-familie"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("zonen-kueche-familie", 0, sel, "1. Kühlschrank FIFO mit BZfE-Verbrauchsdatum", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="46" y="76" width="166" height="28" rx="7" class="svg-warn-fill" opacity="0.22" stroke="var(--warn)" stroke-width="1.5"/>
+        <text x="129" y="94" text-anchor="middle" class="svg-sub-tiny" font-weight="700">1. Verbrauchsdatum (strikt)</text>
+        <rect x="46" y="112" width="166" height="28" rx="7" class="svg-ok-fill" opacity="0.2" stroke="var(--success)" stroke-width="1.5"/>
+        <text x="129" y="130" text-anchor="middle" class="svg-sub-tiny">2. MHD → Sinnescheck</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Küche &amp; Vorrat</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">56,7 kg/Kopf senken (UBA)</text>
+      </g>
+      <g ${hotspot("zonen-kueche-familie", 1, sel, "2. Reizarme Trennung von Arbeit und Erholung", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="280" y="80" width="160" height="58" rx="10" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="360" y="104" text-anchor="middle" class="svg-tiny" font-weight="700">Abends: Box zu</text>
+        <text x="360" y="124" text-anchor="middle" class="svg-sub-tiny">Arbeit ≠ Schlafzone</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Erholungszone</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Freier Kopf am Abend</text>
+      </g>
+      <g ${hotspot("zonen-kueche-familie", 2, sel, "3. Kindgerechte Kisten und kindersichere Chemie", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="502" y="76" width="178" height="26" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="93" text-anchor="middle" class="svg-sub-tiny">↑ Oben / zu: Chemie (BfR)</text>
+        <rect x="502" y="112" width="178" height="28" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="130" text-anchor="middle" class="svg-sub-tiny">↓ Augenhöhe: Spielzeug-Kiste</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Familien-Zonen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Mitmachen + Schutz</text>
+      </g>
+    </svg>`,
+  },
+
+  "wochen-quartals-rhythmus": {
+    id: "wochen-quartals-rhythmus",
+    title: "3 Rhythmus-Ebenen & sachlicher Neustart nach Aussetzern",
+    caption: "Wähle eine Ebene, um Tagesreset, Wochen-Anker, Wartung und Fresh-Start-Prinzip zu verbinden.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Langzeit-Rhythmus: täglicher 12- oder 3-Minuten-Reset, wöchentlicher 30-Minuten-Anker und Monats-/Quartals-Wartung mit sachlichem Neustart.",
+    parts: [
+      {
+        id: "taeglich",
+        label: "1 · Täglich (3–12 min)",
+        subtitle: "Fläche, Luft, Vorsortieren",
+        detail:
+          "12-Minuten-Tagesreset (oder 3-Minuten-Niedrigenergie-Modus), Stoßlüften, freie Küchenfläche und sofortiges Vorsortieren in die 3 Wäschekörbe.",
+      },
+      {
+        id: "woechentlich",
+        label: "2 · Wöchentlich (30 min)",
+        subtitle: "Post, 60 °C, Kühlschrank, Update",
+        detail:
+          "Ein fester Wochenanker deckt die eine Postschale, 60-°C-Lappen/Handtücher, das „Zuerst-verbrauchen“-Fach und das 10-Minuten-Wochenupdate ab.",
+      },
+      {
+        id: "langfristig",
+        label: "3 · Monat / Quartal / Neustart",
+        subtitle: "Maschine, Backup, Saison & Fresh Start",
+        detail:
+          "60-°C-Maschinenpflege (monatlich), Offline-Backup (quartalsweise), Saison-Wolle (halbjährlich) — und nach Krankheit ruhig über Fresh-Start-Anker neu einsetzen (Dai et al., 2014).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["wochen-quartals-rhythmus"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("wochen-quartals-rhythmus", 0, sel, "1. Täglicher 3 bis 12 Minuten Reset", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="52" y="80" width="154" height="56" rx="10" fill="var(--viz-a)" opacity="0.16" stroke="var(--viz-a)" stroke-width="2"/>
+        <text x="129" y="104" text-anchor="middle" class="svg-small-strong">3–12 min / Tag</text>
+        <text x="129" y="124" text-anchor="middle" class="svg-sub-tiny">Fläche · Luft · Körbe</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Tagesbasis</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Inkl. Niedrigenergie-Modus</text>
+      </g>
+      <g ${hotspot("wochen-quartals-rhythmus", 1, sel, "2. Wöchentlicher 30 Minuten Anker", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="278" y="76" width="164" height="26" rx="6" class="svg-row-soft"/>
+        <text x="360" y="93" text-anchor="middle" class="svg-sub-tiny">Postschale · 60-°C-Lappen</text>
+        <rect x="278" y="110" width="164" height="26" rx="6" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="1.6"/>
+        <text x="360" y="127" text-anchor="middle" class="svg-sub-tiny">Kühlschrank · 10-Min-Update</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Wochen-Anker</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Ca. 30–45 min gebündelt</text>
+      </g>
+      <g ${hotspot("wochen-quartals-rhythmus", 2, sel, "3. Monats- und Quartalspflege plus Fresh Start", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="501" y="76" width="180" height="26" rx="6" class="svg-row-soft"/>
+        <text x="591" y="93" text-anchor="middle" class="svg-sub-tiny">60 °C Maschine · Offline-Backup</text>
+        <rect x="501" y="110" width="180" height="26" rx="6" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="127" text-anchor="middle" class="svg-sub-tiny" font-weight="700">Fresh Start statt Drama</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Langzeit-Stabil</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Saisonbox &amp; Fristen-Check</text>
+      </g>
+    </svg>`,
+  },
 };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {

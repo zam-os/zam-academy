@@ -2,8 +2,11 @@ import { describe, expect, it } from "vitest";
 import {
   renderChemSvg,
   renderClimateSvg,
+  renderDocsSvg,
   renderFlowSvg,
   renderLaundrySvg,
+  renderMentalLoadSvg,
+  renderResilienceSvg,
   renderStainSvg,
 } from "../src/labs";
 import {
@@ -23,6 +26,15 @@ import {
   type VentMode,
 } from "../src/models/climate-lab";
 import {
+  DOC_CASES,
+  type DocDuration,
+  type DocFiling,
+  type DocLegalBasis,
+  evaluateDocs,
+  evaluateDocsGoals,
+  INITIAL_DOCS_INPUT,
+} from "../src/models/docs-lab";
+import {
   evaluateFlowGoals,
   INITIAL_FLOW_INPUT,
   simulateFlow,
@@ -40,6 +52,21 @@ import {
   type WashProgram,
   type WaterHardness,
 } from "../src/models/laundry-lab";
+import {
+  evaluateMentalLoad,
+  evaluateMentalLoadGoals,
+  INITIAL_MENTALLOAD_INPUT,
+  type MentalLoadLabInput,
+} from "../src/models/mentalload-lab";
+import {
+  type AuthStrategy,
+  type BackupStrategy,
+  evaluateResilience,
+  evaluateResilienceGoals,
+  INITIAL_RESILIENCE_INPUT,
+  type PasswordStrategy,
+  type RecoveryStrategy,
+} from "../src/models/resilience-lab";
 import {
   evaluateStain,
   evaluateStainGoals,
@@ -705,5 +732,191 @@ describe("Hauptlabor 4 · 12-Case Stain & Form-Stability Triage", () => {
         heatCheck: "pro-handoff",
       }).find((g) => g.id === "route-dryclean-safe")?.reached,
     ).toBe(true);
+  });
+});
+
+describe("Hauptlabor 5a · German Document Retention & Filing Triage", () => {
+  it("provides 10 cases and proves every case has a clean passing solution", () => {
+    expect(DOC_CASES).toHaveLength(10);
+    for (const c of DOC_CASES) {
+      const ev = evaluateDocs({
+        caseId: c.id,
+        basis: c.allowedBases[0],
+        duration: c.allowedDurations[0],
+        filing: c.allowedFilings[0],
+      });
+      expect(ev.allOk, `Doc case ${c.id} should pass`).toBe(true);
+      expect(ev.issues).toHaveLength(0);
+    }
+  });
+
+  it("explains every failing combination across all 1500 settings with independent badges and valid SVGs", () => {
+    const bases: DocLegalBasis[] = [
+      "ustg-pflicht",
+      "bgb-frist",
+      "vz-empfehlung",
+      "lebensdokument",
+      "keine-frist",
+    ];
+    const durations: DocDuration[] = ["sofort", "2-jahre", "3-jahre", "5-jahre", "6-jahre", "dauerhaft"];
+    const filings: DocFiling[] = [
+      "jahresordner",
+      "garantie-objekt",
+      "lebensordner",
+      "vorsorgemappe",
+      "papierkorb",
+    ];
+    for (const c of DOC_CASES) {
+      for (const basis of bases) {
+        for (const duration of durations) {
+          for (const filing of filings) {
+            const ev = evaluateDocs({ caseId: c.id, basis, duration, filing });
+            expect(ev.basisOk).toBe(c.allowedBases.includes(basis));
+            expect(ev.durationOk).toBe(c.allowedDurations.includes(duration));
+            expect(ev.filingOk).toBe(c.allowedFilings.includes(filing));
+            if (!ev.allOk) {
+              expect(ev.issues.length).toBeGreaterThan(0);
+            }
+            expect(new Set(ev.issues).size).toBe(ev.issues.length);
+          }
+        }
+      }
+      const svg = renderDocsSvg({
+        caseId: c.id,
+        basis: c.allowedBases[0],
+        duration: c.allowedDurations[0],
+        filing: c.allowedFilings[0],
+      });
+      expect(svg).toContain("<svg");
+      expect(svg).not.toContain("NaN");
+    }
+  });
+
+  it("starts with zero goals reached and proves all 3 retention goals reachable", () => {
+    expect(evaluateDocsGoals(INITIAL_DOCS_INPUT).every((g) => !g.reached)).toBe(true);
+
+    expect(
+      evaluateDocsGoals({
+        caseId: "handwerker-mieter",
+        basis: "ustg-pflicht",
+        duration: "2-jahre",
+        filing: "jahresordner",
+      }).find((g) => g.id === "ustg-private-duty")?.reached,
+    ).toBe(true);
+
+    expect(
+      evaluateDocsGoals({
+        caseId: "handwerker-eigentuemer",
+        basis: "vz-empfehlung",
+        duration: "6-jahre",
+        filing: "garantie-objekt",
+      }).find((g) => g.id === "owner-vs-private-contrast")?.reached,
+    ).toBe(true);
+
+    expect(
+      evaluateDocsGoals({
+        caseId: "vorsorgevollmacht-eltern",
+        basis: "lebensdokument",
+        duration: "dauerhaft",
+        filing: "vorsorgemappe",
+      }).find((g) => g.id === "separate-vorsorgemappe")?.reached,
+    ).toBe(true);
+  });
+});
+
+describe("Hauptlabor 5b · Fictional Digital Resilience & SPOF Checker", () => {
+  it("evaluates all 4 threat scenarios independently across all 108 combinations and renders valid SVGs", () => {
+    const backups: BackupStrategy[] = ["none", "local-usb-attached", "cloud-sync-only", "3-2-1-offline"];
+    const pws: PasswordStrategy[] = ["reuse", "weak-list", "manager-unique"];
+    const auths: AuthStrategy[] = ["password-only", "sms-2fa", "app-2fa-passkeys"];
+    const recs: RecoveryStrategy[] = ["none", "same-device", "separate-offline"];
+
+    for (const backup of backups) {
+      for (const passwords of pws) {
+        for (const auth of auths) {
+          for (const recovery of recs) {
+            const ev = evaluateResilience({ backup, passwords, auth, recovery });
+            expect(ev.hardwareSafe).toBe(backup !== "none");
+            expect(ev.ransomwareSafe).toBe(backup === "3-2-1-offline");
+            expect(ev.phishingSafe).toBe(passwords === "manager-unique" && auth === "app-2fa-passkeys");
+            expect(ev.deviceLossSafe).toBe(recovery === "separate-offline");
+            if (!ev.allSafe) expect(ev.issues.length).toBeGreaterThan(0);
+            expect(new Set(ev.issues).size).toBe(ev.issues.length);
+            const svg = renderResilienceSvg({ backup, passwords, auth, recovery });
+            expect(svg).toContain("<svg");
+            expect(svg).not.toContain("NaN");
+          }
+        }
+      }
+    }
+  });
+
+  it("starts with zero goals reached and proves all 3 resilience goals reachable", () => {
+    expect(evaluateResilienceGoals(INITIAL_RESILIENCE_INPUT).every((g) => !g.reached)).toBe(true);
+
+    expect(
+      evaluateResilienceGoals({
+        ...INITIAL_RESILIENCE_INPUT,
+        backup: "3-2-1-offline",
+      }).find((g) => g.id === "stop-ransomware-sync")?.reached,
+    ).toBe(true);
+
+    expect(
+      evaluateResilienceGoals({
+        ...INITIAL_RESILIENCE_INPUT,
+        passwords: "manager-unique",
+        auth: "app-2fa-passkeys",
+      }).find((g) => g.id === "phishing-defense")?.reached,
+    ).toBe(true);
+
+    expect(
+      evaluateResilienceGoals({
+        backup: "3-2-1-offline",
+        passwords: "manager-unique",
+        auth: "app-2fa-passkeys",
+        recovery: "separate-offline",
+      }).find((g) => g.id === "no-spof-complete")?.reached,
+    ).toBe(true);
+  });
+});
+
+describe("Hauptlabor 6 · 4-Phase Mental Load & Absence Resilience Diagram", () => {
+  it("exposes split chains and uncovered gaps during absence without inventing any stress score", () => {
+    const start = evaluateMentalLoad(INITIAL_MENTALLOAD_INPUT);
+    expect(start.splitChainsCount).toBe(2);
+    expect(start.uncoveredCount).toBe(0);
+
+    const samAway = evaluateMentalLoad({ ...INITIAL_MENTALLOAD_INPUT, absence: "sam-away" });
+    expect(samAway.uncoveredCount).toBe(4);
+    const svg = renderMentalLoadSvg({ ...INITIAL_MENTALLOAD_INPUT, absence: "sam-away" });
+    expect(svg).toContain("<svg");
+    expect(svg).toContain("Lücke!");
+    expect(svg).not.toContain("NaN");
+  });
+
+  it("starts with zero goals reached and proves all 3 mental-load goals reachable", () => {
+    expect(evaluateMentalLoadGoals(INITIAL_MENTALLOAD_INPUT).every((g) => !g.reached)).toBe(true);
+
+    // Goal 1: expose absence gaps
+    expect(
+      evaluateMentalLoadGoals({
+        ...INITIAL_MENTALLOAD_INPUT,
+        absence: "sam-away",
+      }).find((g) => g.id === "expose-absence-gap")?.reached,
+    ).toBe(true);
+
+    // Goal 2 & 3: closed whole chains + checklists under active absence stress test
+    const resilient: MentalLoadLabInput = {
+      absence: "sam-away",
+      chains: {
+        laundry: { anticipate: "alex", monitor: "alex", execute: "alex", hasChecklist: true },
+        appointments: { anticipate: "sam", monitor: "sam", execute: "sam", hasChecklist: true },
+        groceries: { anticipate: "alex", monitor: "alex", execute: "alex", hasChecklist: true },
+        bills: { anticipate: "sam", monitor: "sam", execute: "sam", hasChecklist: true },
+      },
+    };
+    const goals = evaluateMentalLoadGoals(resilient);
+    expect(goals.find((g) => g.id === "close-split-chains")?.reached).toBe(true);
+    expect(goals.find((g) => g.id === "resilient-handoff")?.reached).toBe(true);
   });
 });

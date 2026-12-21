@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "3 Lektionen · 12-Fälle-Flecken-Triage",
     icon: "hanger",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Informations-, Papier- und Digitale Grundordnung",
+    shortTitle: "Papier & Digital",
+    subtitle: "4 Lektionen · Fristen- & Resilienz-Prüfstände",
+    icon: "shield",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität",
+    shortTitle: "Mental Load & Rhythmus",
+    subtitle: "3 Lektionen · 4-Phasen-Vertretungs-Diagramm",
+    icon: "users",
+  },
 ];
 
 export const SOURCES: readonly SourceRef[] = [
@@ -185,6 +201,66 @@ export const SOURCES: readonly SourceRef[] = [
       "Umweltbundesamt (UBA): Kleidermotten (Biologie, Schadpotential und Vorbeugung)",
     url: "https://www.umweltbundesamt.de/kleidermotte",
   },
+  {
+    id: "ustg-14b",
+    label: "Umsatzsteuergesetz (§ 14b UStG): Aufbewahrung von Rechnungen (gesetze-im-internet.de)",
+    url: "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+  },
+  {
+    id: "bgb-195",
+    label: "Bürgerliches Gesetzbuch (§ 195 BGB): Regelmäßige Verjährungsfrist (3 Jahre)",
+    url: "https://www.gesetze-im-internet.de/bgb/__195.html",
+  },
+  {
+    id: "bgb-438",
+    label: "Bürgerliches Gesetzbuch (§ 438 BGB): Verjährung der Mängelansprüche (2 / 5 Jahre)",
+    url: "https://www.gesetze-im-internet.de/bgb/__438.html",
+  },
+  {
+    id: "vz-aufbewahrung",
+    label: "Verbraucherzentrale: Aufbewahrungspflichten – Welche Unterlagen muss ich wie lange behalten?",
+    url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296",
+  },
+  {
+    id: "bbk-nina",
+    label: "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Warn-App NINA – Funktionen und Inhalte",
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/Funktion-Inhalt/funktion-inhalt_node.html",
+  },
+  {
+    id: "bsi-backup",
+    label: "Bundesamt für Sicherheit in der Informationstechnik (BSI): Datensicherung und Datenverlust",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html",
+  },
+  {
+    id: "bsi-passwoerter",
+    label: "BSI: Sichere Passwörter erstellen (Passwortmanager & Zwei-Faktor-Authentisierung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
+  },
+  {
+    id: "bsi-passkeys",
+    label: "BSI: Passkeys – anmelden ohne Passwort (inkl. Geräteverlust & Wiederherstellung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html",
+  },
+  {
+    id: "bsi-200-4-pdf",
+    label: "BSI (2023): Hilfsmittel zu BSI-Standard 200-4 BCM – Vorschläge zu BC-Strategien (u. a. 3-2-1-Backup-Regel, PDF)",
+    url: "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/Hilfsmittel/Standard200_4_BCM/Standard_200-4_Vorschlaege_zu_BC_Strategien.pdf?__blob=publicationFile&v=5",
+  },
+  {
+    id: "bzfe-haltbarkeit",
+    label: "Bundeszentrum für Ernährung (BZfE): Haltbarkeit von Lebensmitteln (MHD vs. Verbrauchsdatum)",
+    url: "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+  },
+  {
+    id: "uba-lebensmittel",
+    label: "Umweltbundesamt (UBA): Lebensmittelabfälle in Deutschland (Berichtsjahr 2024)",
+    url: "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallvermeidung/lebensmittelabfaelle",
+  },
+  {
+    id: "destatis-zve",
+    label: "Statistisches Bundesamt (Destatis, Stand 6. Juni 2025): Zeitverwendungserhebung (ZVE) 2022 – Unbezahlte Arbeit",
+    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html",
+  },
 ];
 
 export const TERMS: readonly (readonly [string, string])[] = [
@@ -247,5 +323,25 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Eiweiß- vs. Fett- vs. Tanninfleck",
     "Eiweiß (Blut, Ei) immer zuerst kalt spülen (Wärme fixiert!); Fett mit Tensiden vorbehandeln; Tannin (Kaffee, Beeren) nur bei erlaubtem Bleichdreieck mit Sauerstoffbleiche behandeln.",
+  ],
+  [
+    "Triage nach Konsequenz und Frist",
+    "Sortierregel für Post, E-Mails und Push-Meldungen („Was passiert, wenn ich bis Sonntag warte?“): schützt Fristen und amtliche Warn-Apps wie NINA, bündelt Unwichtiges.",
+  ],
+  [
+    "3-Säulen-Fristenmodell (§ 14b UStG · BGB · VZ)",
+    "Trennung von gesetzlicher Pflicht (2 Jahre Handwerkerrechnung am Grundstück), zivilrechtlicher Verjährung/Gewährleistung (2, 3 bzw. 5 Jahre) und Verbraucherzentrale-Empfehlungen (z. B. 6 Jahre Eigentümer, Urkunden dauerhaft).",
+  ],
+  [
+    "3-2-1-Backup & Passkeys",
+    "3 Kopien, 2 Medien, 1 externer Ort plus vom Netz getrennte Offline-Kopie gegen Ransomware; Passwortmanager, 2FA und phishingresistente Passkeys mit getrennt verwahrtem Wiederherstellungsweg (BSI).",
+  ],
+  [
+    "Kognitive Hausarbeit (Mental Load · 4 Phasen)",
+    "Antizipieren, Identifizieren, Entscheiden und Überwachen (Daminger, 2019): unsichtbare Planungs- und Kontrollarbeit, die getrennt von der sichtbaren Ausführung liegt.",
+  ],
+  [
+    "FIFO mit Datums-Ausnahme (BZfE)",
+    "Ältere Vorräte nach vorn — außer ein später gekauftes Produkt hat ein früheres Verbrauchsdatum („zu verbrauchen bis“): Verbrauchsdatum schlägt immer das Kaufdatum!",
   ],
 ];

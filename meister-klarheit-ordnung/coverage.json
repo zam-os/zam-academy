@@ -5,10 +5,10 @@
   "source_audit": "docs/meister-klarheit-ordnung-quellen.md",
   "audience": "Erwachsene",
   "subject": "klarheit-ordnung",
-  "stage": "Stufen 1 & 2 (LB 1–4)",
-  "core_lessons": 15,
+  "stage": "Vollausbau Stufen 1–3 (LB 1–6)",
+  "core_lessons": 22,
   "optional_lessons": [],
-  "scope_note": "Stufen 1 und 2 der abgestimmten Variante B (15 Kernlektionen in LB 1 bis LB 4 mit 5 Hauptlaboren und 60 ZAM-Karten). Stufe 3 (LB 5 & LB 6, +7 Lektionen) folgt bei stabilen Lektions-IDs.",
+  "scope_note": "Vollständiger Ausbau der abgestimmten Variante B (22 Kernlektionen in LB 1 bis LB 6 mit 8 interaktiven Hauptlaboren und 88 ZAM-Karten).",
   "sources": [
     {
       "id": "mcmains-kastner-2011",
@@ -159,6 +159,78 @@
       "url": "https://www.umweltbundesamt.de/kleidermotte",
       "title": "Kleidermotten | Umweltbundesamt",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "ustg-14b",
+      "url": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+      "title": "§ 14b UStG - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bgb-195",
+      "url": "https://www.gesetze-im-internet.de/bgb/__195.html",
+      "title": "§ 195 BGB - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bgb-438",
+      "url": "https://www.gesetze-im-internet.de/bgb/__438.html",
+      "title": "§ 438 BGB - Einzelnorm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "vz-aufbewahrung",
+      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296",
+      "title": "Aufbewahrungspflichten: Welche Unterlagen muss ich wie lange behalten? | Verbraucherzentrale.de",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bbk-nina",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/Funktion-Inhalt/funktion-inhalt_node.html",
+      "title": "NINA Funktionen und Inhalte - BBK",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bsi-backup",
+      "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html",
+      "title": "BSI - Datensicherung und Datenverlust",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bsi-passwoerter",
+      "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
+      "title": "BSI - Sichere Passwörter erstellen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bsi-passkeys",
+      "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html",
+      "title": "BSI - Passkeys - anmelden ohne Passwort",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bsi-200-4-pdf",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/Hilfsmittel/Standard200_4_BCM/Standard_200-4_Vorschlaege_zu_BC_Strategien.pdf?__blob=publicationFile&v=5",
+      "title": "BSI (2023): Hilfsmittel zu BSI-Standard 200-4 BCM (PDF, 703 KB)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "bzfe-haltbarkeit",
+      "url": "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+      "title": "Haltbarkeit von Lebensmitteln | Bundeszentrum für Ernährung (BZfE)",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "uba-lebensmittel",
+      "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallvermeidung/lebensmittelabfaelle",
+      "title": "Lebensmittelabfälle | Umweltbundesamt",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "destatis-zve",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html",
+      "title": "Zeitverwendungserhebung (ZVE) 2022 - Statistisches Bundesamt",
+      "checked": "2026-12-21"
     }
   ],
   "rows": [
@@ -266,6 +338,55 @@
       "lessons": ["garderoben-workflow"],
       "status": "supported",
       "evidence": "App bietet Garderoben-SVG, Schnellcheck, Kreislauf-Werkstatt und Transferfälle (Level 1 & 2); das reale Aussortieren und Einrichten des eigenen Schranks findet offline im Haushalt statt."
+    },
+    {
+      "lb": 5,
+      "competence": "Du wendest das Ein-Eingang-Prinzip, sofortigen Werbefilter und die Frist-Frage („Was passiert, wenn ich bis Sonntag warte?“) auf eingehende Briefe und offene Zusagen (Open Loops) an.",
+      "lessons": ["post-und-open-loops"],
+      "status": "supported",
+      "evidence": "App bietet Postfluss-SVG, Schnellcheck, Wochenpost-Werkstatt und Open-Loop-Übungen (Level 1 & 2); die laufende Postbearbeitung erfolgt im eigenen Haushalt."
+    },
+    {
+      "lb": 5,
+      "competence": "Du trennst gesetzliche Pflicht (§ 14b UStG), Verjährung/Gewährleistung (§§ 195, 438 BGB) und Verbraucherzentrale-Empfehlungen (inkl. Eigentümer/Vermieter 6 Jahre, dauerhaft aufbewahrte Urkunden) und grenzt die allgemeine Ablage sauber von der Vorsorgemappe („Alternde Eltern“) ab.",
+      "lessons": ["aufbewahrungsfristen"],
+      "status": "implemented",
+      "evidence": "Erklärung, 3-Säulen-SVG, Hauptlabor 5a (10-Fälle-Dokumenten- & Fristen-Triage inkl. Kontrastfällen mit 3 erreichbaren Zielen), Schnellcheck, Fristen-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 5,
+      "competence": "Du steuerst Benachrichtigungen nach Konsequenz und Frist (behältst amtliche Warn-Apps wie BBK NINA aktiv, bündelst Unwichtiges) und benennst digitale Dateien konsistent nach dem ISO-Muster JJJJ-MM-TT_Thema_Absender.pdf.",
+      "lessons": ["digitale-ruhe-triage"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Schnellcheck, Benachrichtigungs-Triage-Werkstatt und Fokus-Profil/Dateinamen-Übungen (Level 1 & 2)"
+    },
+    {
+      "lb": 5,
+      "competence": "Du prüfst eine fiktive Gerätesicherung auf Single Points of Failure (Defekt, Ransomware, Phishing, Handy-Diebstahl) und wendest externe/vom Netz getrennte Backups (3-2-1 inkl. Offline-Kopie), Passwortmanager, 2FA, Passkeys und getrennte Wiederherstellungscodes nach BSI korrekt an.",
+      "lessons": ["digitale-resilienz"],
+      "status": "implemented",
+      "evidence": "Erklärung, SVG-Schaubild, Hauptlabor 5b (fiktiver 4-Szenarien-Resilienz-Prüfstand mit 3 erreichbaren Zielen, ohne Speicherung eigener Sicherheitsdaten), Schnellcheck, Resilienz-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 6,
+      "competence": "Du ordnest Haushaltsaufgaben den vier Phasen kognitiver Hausarbeit (Antizipieren, Identifizieren, Entscheiden, Überwachen nach Daminger 2019) zu, entdeckst unbesetzte Erinnerungslücken bei Abwesenheit einer Person und formulierst ganze, vertretungsfähige Verantwortungsketten.",
+      "lessons": ["mental-load-sichtbar"],
+      "status": "implemented",
+      "evidence": "Erklärung, 4-Phasen-SVG, Hauptlabor 6 (4-Phasen-Verantwortungs- & Ausfall-Diagramm am Beispiel Alex & Sam ohne künstlichen Stress-Score, mit 3 erreichbaren Zielen), Schnellcheck, Phasen-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 6,
+      "competence": "Du hältst Küchenflächen frei, wendest FIFO mit der BZfE-Datums-Ausnahme (Verbrauchsdatum schlägt Kaufdatum!) an und gestaltest reizarme Schlaf-/Arbeits- und kindgerechte Rückgabezonen mit sicherer Chemie-Trennung.",
+      "lessons": ["zonen-kueche-familie"],
+      "status": "implemented",
+      "evidence": "Erklärung (UBA 2024, BZfE, BfR), Zonen-SVG, Schnellcheck, Zonen- & Datums-Werkstatt, Level 1 & 2"
+    },
+    {
+      "lb": 6,
+      "competence": "Du verbindest tägliche, wöchentliche, monatliche und halbjährliche Wartungsanker (Post, Wäsche, Kühlschrank, 60-°C-Maschinenpflege, Offline-Backup, Saisoncheck) mit sachlicher Rückfall-Korrektur über Fresh-Start-Anker.",
+      "lessons": ["wochen-quartals-rhythmus"],
+      "status": "supported",
+      "evidence": "App bietet 3-Ebenen-SVG, Schnellcheck, Rhythmus-Reihenfolge-Werkstatt und Wiedereinstiegs-Planung (Level 1 & 2); die langfristige Umsetzung erfolgt offline im eigenen Haushalt."
     }
   ]
 }
