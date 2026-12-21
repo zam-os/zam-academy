@@ -9,6 +9,8 @@ const PATHS: Record<IconName, string> = {
     '<path d="M8.5 4.5 12 6.5 15.5 4.5 20 7.5 18 11.5 16 10.5V19.5H8V10.5L6 11.5 4 7.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
   hanger:
     '<path d="M12 6a2 2 0 1 1 2 2c0 1.2-2 1.8-2 3l8 5.2a1.3 1.3 0 0 1-.7 2.3H4.7a1.3 1.3 0 0 1-.7-2.3L12 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  users:
+    '<circle cx="9" cy="8.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16.5 14.3c2 .3 3.5 1.7 4 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
   check:
     '<path d="M5 12.5 9.5 17 19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
   circle: '<circle cx="12" cy="12" r="5" fill="currentColor"/>',

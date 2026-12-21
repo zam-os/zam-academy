@@ -41,15 +41,22 @@ const PINNED_IDS = [
   "flecken-triage",
   "mechanik-trocknen-lagern",
   "garderoben-workflow",
+  "post-und-open-loops",
+  "aufbewahrungsfristen",
+  "digitale-ruhe-triage",
+  "digitale-resilienz",
+  "mental-load-sichtbar",
+  "zonen-kueche-familie",
+  "wochen-quartals-rhythmus",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 15 semantic lesson IDs across LB 1 to LB 4 (Stufen 1 & 2)", () => {
+  it("pins all 22 semantic lesson IDs across LB 1 to LB 6 (Vollausbau Variante B)", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(15);
-    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4]);
+    expect(CORE_LESSONS).toHaveLength(22);
+    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 
   it("ensures every lesson has figure, quiz, workshop, two task levels and valid sources", () => {
@@ -175,7 +182,7 @@ describe("coverage.json & cell.json contracts", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(LESSONS.length);
     const totalCards = cell.atoms.reduce((sum, atom) => sum + atom.practice_items.length, 0);
-    expect(totalCards).toBe(60);
+    expect(totalCards).toBe(88);
 
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const seenIds = new Set<string>();
@@ -190,7 +197,7 @@ describe("coverage.json & cell.json contracts", () => {
       expect(atom.typical_age_min).toBe(18);
       expect(atom.curricula[0]?.provider).toBe("zam-academy");
       expect(atom.curricula[0]?.subject).toBe("meister-klarheit-ordnung");
-      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4"]).toContain(
+      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4", "etappe-5", "etappe-6"]).toContain(
         atom.curricula[0]?.topic_code,
       );
       expect(atom.practice_items.length).toBeGreaterThanOrEqual(2);
@@ -222,9 +229,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     }
 
-    // All 75 ULIDs (15 atoms + 60 cards) must carry independent random entropy
-    expect(seenIds.size).toBe(75);
-    expect(entropyPrefixes.size).toBe(75);
+    // All 110 ULIDs (22 atoms + 88 cards) must carry independent random entropy
+    expect(seenIds.size).toBe(110);
+    expect(entropyPrefixes.size).toBe(110);
 
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);

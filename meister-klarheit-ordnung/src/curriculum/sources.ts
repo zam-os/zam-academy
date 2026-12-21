@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "3 Lektionen · 12-Fälle-Flecken-Triage",
     icon: "hanger",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Informations-, Papier- und Digitale Grundordnung",
+    shortTitle: "Papier & Digital",
+    subtitle: "4 Lektionen · Fristen- & Resilienz-Prüfstände",
+    icon: "shield",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität",
+    shortTitle: "Mental Load & Rhythmus",
+    subtitle: "3 Lektionen · 4-Phasen-Vertretungs-Diagramm",
+    icon: "users",
+  },
 ];
 
 export const SOURCES: readonly SourceRef[] = [
@@ -107,8 +123,14 @@ export const SOURCES: readonly SourceRef[] = [
   {
     id: "bfr-vergiftung",
     label:
-      "Bundesinstitut für Risikobewertung (BfR, 2023): Risiko Vergiftungsunfälle bei Kindern (PDF)",
+      "Bundesinstitut für Risikobewertung (BfR, 2017): Risiko Vergiftungsunfälle bei Kindern (PDF)",
     url: "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
+  },
+  {
+    id: "bfr-kuehlen",
+    label:
+      "Bundesinstitut für Risikobewertung (BfR): Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+    url: "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
   },
   {
     id: "bfr-lebensmittel",
@@ -185,6 +207,91 @@ export const SOURCES: readonly SourceRef[] = [
       "Umweltbundesamt (UBA): Kleidermotten (Biologie, Schadpotential und Vorbeugung)",
     url: "https://www.umweltbundesamt.de/kleidermotte",
   },
+  {
+    id: "ustg-14b",
+    label: "Umsatzsteuergesetz (§ 14b UStG): Aufbewahrung von Rechnungen (gesetze-im-internet.de)",
+    url: "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+  },
+  {
+    id: "bgb-195",
+    label: "Bürgerliches Gesetzbuch (§ 195 BGB): Regelmäßige Verjährungsfrist (3 Jahre)",
+    url: "https://www.gesetze-im-internet.de/bgb/__195.html",
+  },
+  {
+    id: "bgb-199",
+    label: "Bürgerliches Gesetzbuch (§ 199 BGB): Beginn der regelmäßigen Verjährungsfrist (Schluss des Jahres)",
+    url: "https://www.gesetze-im-internet.de/bgb/__199.html",
+  },
+  {
+    id: "bgb-438",
+    label: "Bürgerliches Gesetzbuch (§ 438 BGB): Verjährung der Mängelansprüche im Kaufrecht (2 / 5 Jahre)",
+    url: "https://www.gesetze-im-internet.de/bgb/__438.html",
+  },
+  {
+    id: "bgb-634a",
+    label: "Bürgerliches Gesetzbuch (§ 634a BGB): Verjährung der Mängelansprüche im Werkvertragsrecht (2 / 5 Jahre ab Abnahme)",
+    url: "https://www.gesetze-im-internet.de/bgb/__634a.html",
+  },
+  {
+    id: "bmf-erechnung",
+    label: "Bundesfinanzministerium (BMF): Fragen und Antworten zur E-Rechnung (Vermieter § 2 UStG & 8-Jahres-Pflicht § 14b UStG)",
+    url: "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+  },
+  {
+    id: "vz-aufbewahrung",
+    label: "Verbraucherzentrale: Aufbewahrungspflichten – Welche Unterlagen muss ich wie lange behalten?",
+    url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296",
+  },
+  {
+    id: "bbk-nina",
+    label: "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Warn-App NINA – Funktionen und Inhalte",
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/Funktion-Inhalt/funktion-inhalt_node.html",
+  },
+  {
+    id: "bsi-backup",
+    label: "Bundesamt für Sicherheit in der Informationstechnik (BSI): Datensicherung und Datenverlust",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html",
+  },
+  {
+    id: "bsi-backup-praxis",
+    label: "BSI: Datensicherung – wie geht das? (räumlich getrennte Aufbewahrung & Sicherungsturnus)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/Datensicherung-wie-geht-das/datensicherung-wie-geht-das_node.html",
+  },
+  {
+    id: "bsi-passwoerter",
+    label: "BSI: Sichere Passwörter erstellen (Passwortmanager & Zwei-Faktor-Authentisierung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
+  },
+  {
+    id: "bsi-2fa-bewertung",
+    label: "BSI: Vergleich gängiger Verfahren der 2FA (Echtzeit-Phishing bei TOTP/SMS vs. Passkeys & Wiederherstellung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html",
+  },
+  {
+    id: "bsi-passkeys",
+    label: "BSI: Passkeys – anmelden ohne Passwort (inkl. Geräteverlust & Wiederherstellung)",
+    url: "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html",
+  },
+  {
+    id: "bsi-200-4-pdf",
+    label: "BSI (2023): Hilfsmittel zu BSI-Standard 200-4 BCM – Vorschläge zu BC-Strategien (u. a. 3-2-1-Backup-Regel, PDF)",
+    url: "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/Hilfsmittel/Standard200_4_BCM/Standard_200-4_Vorschlaege_zu_BC_Strategien.pdf?__blob=publicationFile&v=5",
+  },
+  {
+    id: "bzfe-haltbarkeit",
+    label: "Bundeszentrum für Ernährung (BZfE): Haltbarkeit von Lebensmitteln (MHD vs. Verbrauchsdatum)",
+    url: "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+  },
+  {
+    id: "uba-lebensmittel",
+    label: "Umweltbundesamt (UBA): Lebensmittelabfälle in Deutschland (Berichtsjahr 2024)",
+    url: "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallvermeidung/lebensmittelabfaelle",
+  },
+  {
+    id: "destatis-zve",
+    label: "Statistisches Bundesamt (Destatis, Stand 6. Juni 2025): Zeitverwendungserhebung (ZVE) 2022 – Unbezahlte Arbeit",
+    url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html",
+  },
 ];
 
 export const TERMS: readonly (readonly [string, string])[] = [
@@ -247,5 +354,25 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Eiweiß- vs. Fett- vs. Tanninfleck",
     "Eiweiß (Blut, Ei) immer zuerst kalt spülen (Wärme fixiert!); Fett mit Tensiden vorbehandeln; Tannin (Kaffee, Beeren) nur bei erlaubtem Bleichdreieck mit Sauerstoffbleiche behandeln.",
+  ],
+  [
+    "Triage nach Konsequenz und Frist",
+    "Sortierregel für Post, E-Mails und Push-Meldungen („Was passiert, wenn ich bis Sonntag warte?“): schützt Fristen und amtliche Warn-Apps wie NINA, bündelt Unwichtiges.",
+  ],
+  [
+    "3-Säulen-Fristenmodell (§ 14b UStG · BGB · VZ)",
+    "Trennung von gesetzlicher Pflicht (2 Jahre privat nach § 14b Abs. 1 Satz 5 UStG; 8 Jahre für Unternehmer inkl. Vermieter nach Satz 1), zivilrechtlicher Verjährung (§§ 195/199 BGB 3 J. ab Jahresende; § 438 Kauf / § 634a Werkvertrag 2 bzw. 5 Jahre) und VZ-Empfehlungen.",
+  ],
+  [
+    "3-2-1-Backup & Passkeys",
+    "3 Kopien, 2 Medien, 1 externer Ort plus vom Netz getrennte Offline-Kopie gegen Ransomware; Passwortmanager, 2FA und gegen Echtzeit-Phishing resistente Passkeys (BSI) mit getrennt gesichertem Wiederherstellungsweg.",
+  ],
+  [
+    "Kognitive Hausarbeit (Mental Load · 4 Phasen)",
+    "Antizipieren, Identifizieren, Entscheiden und Überwachen (Daminger, 2019): unsichtbare Planungs- und Kontrollarbeit, die getrennt von der sichtbaren Ausführung liegt.",
+  ],
+  [
+    "FIFO mit Datums-Ausnahme & Kaltzone (BZfE / BfR)",
+    "Ältere Vorräte zuerst aufbrauchen — außer ein Produkt hat ein früheres Verbrauchsdatum („zu verbrauchen bis“): Verbrauchsdatum schlägt beim Verzehr das Kaufdatum; rohes Fleisch, Geflügel und Fisch bleiben abgedeckt im untersten Fach über dem Gemüsefach bzw. 0-°C-Fach (BfR).",
   ],
 ];

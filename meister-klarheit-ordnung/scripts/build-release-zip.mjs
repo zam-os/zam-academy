@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · MEISTER DER KLARHEIT UND ORDNUNG (WELTWISSEN · STUFEN 1 & 2)
+ZAM ACADEMY · MEISTER DER KLARHEIT UND ORDNUNG (WELTWISSEN · LB 1–6)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,14 +77,16 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Umfang der Stufen 1 und 2 (15 Kernlektionen, 5 Hauptlabore):
+Vollausbau (22 Kernlektionen in 6 Lernbereichen, 8 Hauptlabore):
 - Lernbereich 1: Klarheit als System (4 Lektionen + Fluss- & Ausfalltag-Labor)
 - Lernbereich 2: Raumklima, Hygiene & sichere Reinigungschemie (4 Lektionen + Raumklima- & Chemie-Labor)
 - Lernbereich 3: Textil- & Waschmeisterschaft (4 Lektionen + Pflegeetikett- & Dosier-Labor)
 - Lernbereich 4: Flecken, Form & Garderobe (3 Lektionen + 12-Faelle-Flecken-Triage)
+- Lernbereich 5: Papier, Fristen & Digitale Grundordnung (4 Lektionen + Fristen- & Resilienz-Labor)
+- Lernbereich 6: Gemeinsame Ordnung, Mental Load & Rhythmus (3 Lektionen + 4-Phasen-Vertretungs-Diagramm)
 
 Behalten mit ZAM: Die Zelle "Meister der Klarheit und Ordnung (ZAM Academy)"
-(60 atomare Karten) ist im Academy-Katalog verfuegbar. Jede Karte fuehrt
+(88 atomare Karten) ist im Academy-Katalog verfuegbar. Jede Karte fuehrt
 direkt zur passenden Lektion.
 ========================================================================
 `;

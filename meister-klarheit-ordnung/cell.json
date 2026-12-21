@@ -1,11 +1,11 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:meister-klarheit-ordnung",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Meister der Klarheit und Ordnung (ZAM Academy)",
-  "description": "Erwachsenen-Lernpfad im Weltwissen (Stufen 1 & 2): 15 Kernlektionen in LB 1 (Klarheit als System), LB 2 (Raumklima, Hygiene & sichere Reinigungschemie), LB 3 (Textil- & Waschmeisterschaft nach DIN EN ISO 3758) und LB 4 (Flecken-Triage, Formpflege & Garderobe) mit 60 atomaren Entscheidungs- und Regelkarten.",
+  "description": "Erwachsenen-Lernpfad im Weltwissen (Vollausbau Stufen 1–3): 22 Kernlektionen in LB 1 (Klarheit als System), LB 2 (Raumklima, Hygiene & sichere Chemie), LB 3 (Textil- & Waschmeisterschaft nach DIN EN ISO 3758), LB 4 (Flecken, Form & Garderobe), LB 5 (Papier, Fristen & Digitale Resilienz) und LB 6 (Mental Load, Zonen & Langzeit-Rhythmus) mit 88 atomaren Entscheidungs- und Regelkarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-21T07:00:00Z",
+  "published_at": "2026-12-21T09:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/meister-klarheit-ordnung/",
@@ -120,7 +120,12 @@
     {
       "uri": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf",
       "checked": "2026-12-21",
-      "label": "BfR (2023) · Risiko Vergiftungsunfälle bei Kindern"
+      "label": "BfR (2017) · Risiko Vergiftungsunfälle bei Kindern"
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "checked": "2026-12-21",
+      "label": "BfR · Korrektes Kühlen von Lebensmitteln im Privathaushalt"
     },
     {
       "uri": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_lebensmittelinfektionen_im_privathaushalt.pdf",
@@ -136,6 +141,91 @@
       "uri": "https://www.umweltbundesamt.de/kleidermotte",
       "checked": "2026-12-21",
       "label": "Umweltbundesamt · Kleidermotten"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html",
+      "checked": "2026-12-21",
+      "label": "§ 14b UStG · Aufbewahrung von Rechnungen (gesetze-im-internet.de)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__195.html",
+      "checked": "2026-12-21",
+      "label": "§ 195 BGB · Regelmäßige Verjährungsfrist (3 Jahre)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__199.html",
+      "checked": "2026-12-21",
+      "label": "§ 199 BGB · Beginn der regelmäßigen Verjährungsfrist (Schluss des Jahres)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__438.html",
+      "checked": "2026-12-21",
+      "label": "§ 438 BGB · Verjährung der Mängelansprüche im Kaufrecht (2 / 5 Jahre)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__634a.html",
+      "checked": "2026-12-21",
+      "label": "§ 634a BGB · Verjährung der Mängelansprüche im Werkvertragsrecht (2 / 5 Jahre ab Abnahme)"
+    },
+    {
+      "uri": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+      "checked": "2026-12-21",
+      "label": "BMF · FAQ E-Rechnung (Vermieter § 2 UStG & 8-Jahres-Pflicht § 14b UStG)"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/aufbewahrungspflichten-welche-unterlagen-muss-ich-wie-lange-behalten-84296",
+      "checked": "2026-12-21",
+      "label": "Verbraucherzentrale · Aufbewahrungspflichten für private Unterlagen"
+    },
+    {
+      "uri": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/Funktion-Inhalt/funktion-inhalt_node.html",
+      "checked": "2026-12-21",
+      "label": "BBK · Warn-App NINA – Funktionen und Inhalte"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/datensicherung-und-datenverlust_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Datensicherung und Datenverlust"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Daten-sichern-verschluesseln-und-loeschen/Datensicherung-und-Datenverlust/Datensicherung-wie-geht-das/datensicherung-wie-geht-das_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Datensicherung – wie geht das? (räumliche Trennung & Turnus)"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Sichere Passwörter erstellen (Passwortmanager & 2FA)"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Zwei-Faktor-Authentisierung/Bewertung-2FA-Verfahren/bewertung-2fa-verfahren_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Vergleich gängiger Verfahren der 2FA (TOTP/SMS vs. Passkeys)"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Passkeys/passkeys-anmelden-ohne-passwort_node.html",
+      "checked": "2026-12-21",
+      "label": "BSI · Passkeys – anmelden ohne Passwort"
+    },
+    {
+      "uri": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/Hilfsmittel/Standard200_4_BCM/Standard_200-4_Vorschlaege_zu_BC_Strategien.pdf?__blob=publicationFile&v=5",
+      "checked": "2026-12-21",
+      "label": "BSI (2023) · Hilfsmittel zu BSI-Standard 200-4 BCM (3-2-1-Regel, PDF)"
+    },
+    {
+      "uri": "https://www.bzfe.de/kueche-und-alltag/kochen/haltbarkeit-von-lebensmitteln",
+      "checked": "2026-12-21",
+      "label": "BZfE · Haltbarkeit von Lebensmitteln (MHD vs. Verbrauchsdatum)"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallvermeidung/lebensmittelabfaelle",
+      "checked": "2026-12-21",
+      "label": "Umweltbundesamt · Lebensmittelabfälle (Berichtsjahr 2024)"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Zeitverwendung/Tabellen/erwerbsarbeit-unbezahlte-arbeit-geschlecht-zve.html",
+      "checked": "2026-12-21",
+      "label": "Destatis (Stand 6. Juni 2025) · Zeitverwendungserhebung (ZVE) 2022"
     }
   ],
   "atoms": [
@@ -2100,6 +2190,940 @@
             {
               "text": "Kleidungsstücke halten nur dann lange, wenn sie das ganze Jahr offen im Schrank hängen.",
               "reason": "Verkennt den Nutzen sauberer saisonaler Lagerung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5R60X1A5PA7XQ5CJ24",
+      "atom_uri": "urn:zam:atom:01MABWCJ5R60X1A5PA7XQ5CJ24",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-post-und-open-loops",
+      "title": "Ein-Eingang-Postfluss, Frist-Frage und Open-Loop-Entlastung",
+      "domain": "lebensfuehrung/information",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QD6BTRSWMTY2DNKNG1",
+          "type": "hard",
+          "rationale": "Das Ein-Eingang-Prinzip für Papierpost wendet WIP-Limits und feste Heimatplätze auf Briefe an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-5",
+          "topic_title": "Informations-, Papier- und Digitale Grundordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5R3686N6395QF01J0Y",
+          "slug": "mko-post-eingang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verhinderst du strukturell, dass wichtige Briefe und Rechnungen zwischen mehreren Stapeln in der Wohnung untergehen?",
+          "concept": "Werbung direkt am Briefkasten aussortieren und echte Post in genau einer sichtbaren Postschale sammeln.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
+          "materiality": "material",
+          "sample_solution": "Ein einziger sichtbarer Eingang begrenzt den Bestand (WIP-Limit) und stellt sicher, dass kein Schreiben übersehen wird.",
+          "choice_distractors": [
+            {
+              "text": "Briefe je nach Thema getrennt im Flur, in der Küche und im Arbeitszimmer ablegen.",
+              "reason": "Erzeugt verdeckte Mehrfach-Eingänge, in denen Fristen leicht untergehen."
+            },
+            {
+              "text": "Jeden eingehenden Brief samt Beilagen noch ungeprüft im Flur vollständig abheften.",
+              "reason": "Erhöht die Reibung im Alltag und verhindert eine schnelle Frist-Triage."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Werbung direkt am Briefkasten aussortieren und echte Post in genau einer sichtbaren Postschale sammeln.",
+              "Ungeöffnete Post nach Zimmern getrennt an mehreren Stellen ablegen und erst am Monatsende sichten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RYMQNKDNFY70EV984",
+          "slug": "mko-post-sonntagsfrage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Mit welcher einfachen Triage-Frage trennst du bei Post und Zusagen echte Dringlichkeit vom ruhigen Wochen-Review?",
+          "concept": "Was passiert konkret, wenn ich mit diesem Schreiben oder dieser Aufgabe bis Sonntag warte?",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
+          "materiality": "material",
+          "sample_solution": "Drohen Mahn-, Kündigungs- oder Behördenfristen, wird sofort gehandelt oder terminiert; alles andere wartet entspannt auf das Wochen-Review.",
+          "choice_distractors": [
+            {
+              "text": "In welcher chronologischen Eingangsreihenfolge lagen die Briefe im Briefkasten?",
+              "reason": "Priorisiert zufällige Eingangszeiten statt echter Frist-Konsequenzen."
+            },
+            {
+              "text": "Habe ich heute Abend noch genug Zeit, alle älteren Ordner gleich mit zu sortieren?",
+              "reason": "Koppelt wichtige Fristen an Tagesenergie statt an klare Konsequenzen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was passiert konkret, wenn ich mit diesem Schreiben oder dieser Aufgabe bis Sonntag warte?",
+              "Welches Schreiben liegt zufällig ganz oben und lässt sich heute am bequemsten abheften?"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RBJ0001ZE0HKFTBMP",
+          "slug": "mko-post-open-loops",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum entlastet das Muster Capture – Clarify – Review das Arbeitsgedächtnis am Feierabend spürbar?",
+          "concept": "Offene Verpflichtungen werden extern gesammelt, geklärt und wöchentlich geprüft statt im Kopf wachgehalten.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
+          "materiality": "material",
+          "sample_solution": "Nach Heylighen und Vidal (2008) senkt verteilte Kognition die mentale Grundlast, sobald der Kopf auf ein verlässliches externes System vertrauen kann.",
+          "choice_distractors": [
+            {
+              "text": "Offene Zusagen werden einfach vergessen und erst bei der ersten Mahnung wieder erinnert.",
+              "reason": "Erzeugt akuten Fristenstress und vermeidbare Mahnkosten."
+            },
+            {
+              "text": "Alle Aufgaben der gesamten Woche werden abends ohne Pause sofort hintereinander abgearbeitet.",
+              "reason": "Überfordert erschöpfte Feierabende statt Aufgaben ruhig zu bündeln."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5RJWNR7BMBHPPCPQG2",
+          "slug": "mko-post-werbefilter",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wo sortierst du Werbeprospekte, Kataloge und abgelaufene Gutscheine im Postfluss am wirksamsten aus?",
+          "concept": "Sofort am Briefkasten oder an der Wohnungstür direkt ins Altpapier, bevor sie die Postschale erreichen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=post-und-open-loops",
+          "materiality": "material",
+          "sample_solution": "Zufluss-Kontrolle am Eingang reduziert den sichtbaren Papierstapel spürbar, ohne spätere Sortierzeit zu kosten.",
+          "choice_distractors": [
+            {
+              "text": "Erst nach drei Jahren gemeinsam mit privaten Kontoauszügen im Jahresordner.",
+              "reason": "Verstopft Postschale und Aktenordner mit unverbindlicher Werbung."
+            },
+            {
+              "text": "Gar nicht, solange noch Platz auf dem Küchentisch neben der Kaffeemaschine ist.",
+              "reason": "Fördert visuelle Reizkonkurrenz und verdeckt echte Rechnungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5R1GMPKJKPVVJSZ72Y",
+      "atom_uri": "urn:zam:atom:01MABWCJ5R1GMPKJKPVVJSZ72Y",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-aufbewahrungsfristen",
+      "title": "Aufbewahrungs-, Verjährungs- und Gewährleistungsfristen in Deutschland",
+      "domain": "lebensfuehrung/information",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
+      "prerequisites": [
+        {
+          "atom_id": "01MABWCJ5R60X1A5PA7XQ5CJ24",
+          "type": "hard",
+          "rationale": "Geordnete Ablagefristen setzen einen klaren Posteingang und ein regelmäßiges Review voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-5",
+          "topic_title": "Informations-, Papier- und Digitale Grundordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5RSTBSQSRVDZA0A504",
+          "slug": "mko-fristen-ustg14b",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du lässt als Privatperson dein Bad reparieren. Wie lange gilt die gesetzliche Pflicht für die Handwerkerrechnung nach § 14b Abs. 1 Satz 5 UStG?",
+          "concept": "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung für Privatpersonen im nichtunternehmerischen Bereich.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
+          "materiality": "material",
+          "sample_solution": "§ 14b Abs. 1 Satz 5 UStG verpflichtet Privatpersonen bei Grundstücksleistungen zu 2 Jahren ab Schluss des Kalenderjahres. (Abgrenzung: Selbst nutzenden Eigentümern empfiehlt die VZ 6 Jahre; Vermieter gelten nach § 2 UStG / BMF als Unternehmer mit 8 Jahren Pflicht nach Satz 1.)",
+          "choice_distractors": [
+            {
+              "text": "Privatpersonen haben im UStG gar keine Pflicht und dürfen Handwerkerrechnungen nach Zahlung sofort entsorgen.",
+              "reason": "Übergeht die ausdrückliche gesetzliche Pflicht in § 14b Abs. 1 Satz 5 UStG."
+            },
+            {
+              "text": "Gesetzlich genau sechs Jahre ab Rechnungsdatum für Mieterinnen, Eigentümer und Vermieter gleichermaßen.",
+              "reason": "Verwechselt die VZ-Empfehlung für selbst nutzende Eigentümer mit der gesetzlichen 2- bzw. 8-Jahres-Pflicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei Jahre ab Schluss des Kalenderjahres der Rechnungsstellung für Privatpersonen im nichtunternehmerischen Bereich.",
+              "Drei Jahre ab dem Tag der Überweisung für alle privaten Haushalts- und Mietrechnungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RBMAHPWM5Q5KGJDG6",
+          "slug": "mko-fristen-bgb438",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei Verjährungsfristen für Mängelansprüche unterscheidet das BGB im Kaufrecht (§ 438) und Werkvertragsrecht (§ 634a) bei normalen Sachen gegenüber Bauwerken?",
+          "concept": "Regelmäßig zwei Jahre bei beweglichen Sachen und fünf Jahre bei einem Bauwerk.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
+          "materiality": "material",
+          "sample_solution": "Im Kaufrecht (§ 438 BGB) ab Ablieferung, im Werkvertragsrecht für Handwerker- und Bauarbeiten (§ 634a Abs. 1 Nr. 1–2, Abs. 2 BGB) ab Abnahme; Belege zu größeren Hausrat-Anschaffungen empfiehlt die VZ sogar für die gesamte Besitzdauer.",
+          "choice_distractors": [
+            {
+              "text": "Regelmäßig ein Jahr bei beweglichen Sachen und drei Jahre bei einem Bauwerk.",
+              "reason": "Unterschätzt beide zivilrechtlichen Mängelverjährungsfristen im BGB."
+            },
+            {
+              "text": "Einheitlich drei Jahre ab Jahresende für jeden Kauf- und Bauwerks-Werkvertrag.",
+              "reason": "Verwechselt die regelmäßige Verjährungsfrist (§ 195 BGB) mit §§ 438 und 634a BGB."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Regelmäßig zwei Jahre bei beweglichen Sachen und fünf Jahre bei einem Bauwerk.",
+              "Einheitlich drei Jahre für alle Kauf- und Werkverträge unabhängig von Bauwerken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RXJJTS272BBW9PMXN",
+          "slug": "mko-fristen-konto-miete",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie lange empfiehlt die Verbraucherzentrale private Kontoauszüge sowie alte Mietverträge und Übergabeprotokolle nach Auszug zu behalten?",
+          "concept": "Mindestens drei Jahre ab Schluss des Jahres analog zur regelmäßigen Verjährungsfrist nach §§ 195 und 199 BGB.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
+          "materiality": "material",
+          "sample_solution": "Die 3-jährige regelmäßige Verjährungsfrist beginnt nach § 199 Abs. 1 BGB erst mit dem Schluss des Jahres; Mietvertrag, Übergabeprotokoll, Nebenkostenabrechnung und Kautionsnachweis empfiehlt die VZ noch 3 Jahre nach Mietende.",
+          "choice_distractors": [
+            {
+              "text": "Höchstens vier Wochen nach der Überweisung oder direkt bis zum Tag der Schlüsselübergabe.",
+              "reason": "Lässt wichtige Nachweise vor Ablauf der dreijährigen Verjährung verloren gehen."
+            },
+            {
+              "text": "Nur dann, wenn der Vermieter ausdrücklich schriftlich nach Kopien fragt.",
+              "reason": "Verkennt den eigenen Nachweisschutz bei späteren Forderungen."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5RY9DNSTHFXHGVHJM0",
+          "slug": "mko-fristen-dauerhaft-vorsorge",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche Dokumente gehören laut Verbraucherzentrale dauerhaft in den Lebensordner — und wie grenzt du Vorsorgevollmachten sauber davon ab?",
+          "concept": "Personenstandsurkunden und Rentennachweise dauerhaft in den Lebensordner; Vollmachten separat in die Vorsorgemappe.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=aufbewahrungsfristen",
+          "materiality": "material",
+          "sample_solution": "Geburts-/Heiratsurkunden, Erbscheine, Sozialversicherungs- und Rentennachweise bleiben laut VZ dauerhaft im Lebensordner (für Abschlusszeugnisse nennt die VZ mindestens 30 Jahre, in der Praxis bleiben sie meist ebenfalls dauerhaft); Vorsorgevollmacht und Patientenverfügung liegen auffindbar in der separaten Vorsorgemappe.",
+          "choice_distractors": [
+            {
+              "text": "Urkunden und Vollmachten gemeinsam nach zwei Jahren zusammen mit Werbepost entsorgen.",
+              "reason": "Vernichtet unersetzliche Personenstands- und Vorsorgedokumente."
+            },
+            {
+              "text": "Vorsorgevollmachten unsichtbar zwischen alten Stromrechnungen im Kellerordner verstecken.",
+              "reason": "Verhindert, dass Vertrauenspersonen im Ernstfall schnell darauf zugreifen können."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5R19HDPXJY71PR9NXQ",
+      "atom_uri": "urn:zam:atom:01MABWCJ5R19HDPXJY71PR9NXQ",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-digitale-ruhe-triage",
+      "title": "Benachrichtigungs-Triage nach Konsequenz und ISO-Dateiordnung",
+      "domain": "lebensfuehrung/information",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDZVDM5QMNM8DD55ED",
+          "type": "hard",
+          "rationale": "Digitale Push-Hygiene überträgt Reiz- und Reibungsdesign von Wohnflächen auf Bildschirme."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-5",
+          "topic_title": "Informations-, Papier- und Digitale Grundordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5R11FJ5FTQ81AV1X85",
+          "slug": "mko-digital-nina-konsequenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Warum ist die pauschale Regel „alle automatischen App-Meldungen stummschalten, alle Chats durchlassen“ gefährlich?",
+          "concept": "Sie schaltet amtliche Warn-Apps wie NINA stumm und lässt belanglose Gruppenchats weiter unterbrechen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
+          "materiality": "material",
+          "sample_solution": "Priorisiere statt nach Absendertyp immer nach Konsequenz und Frist: BBK-Warn-App NINA und echte Notfallkontakte bleiben aktiv, Dauer-Rauschen bleibt stumm.",
+          "choice_distractors": [
+            {
+              "text": "Die Warn-App NINA sendet amtliche Gefahrenmeldungen grundsätzlich nur als abendliche Zusammenfassung.",
+              "reason": "Verkennt die Funktion von NINA als zeitkritische Echtzeit-Warn-App des BBK."
+            },
+            {
+              "text": "Nachrichten von bekannten Kontakten unterbrechen die Konzentration deutlich weniger als Systemmeldungen.",
+              "reason": "Ignoriert experimentelle Befunde zu Unterbrechungsstress durch häufige Chat-Pushes."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie schaltet amtliche Warn-Apps wie NINA stumm und lässt belanglose Gruppenchats weiter unterbrechen.",
+              "Nachrichten von menschlichen Kontakten haben immer höhere Dringlichkeit als amtliche App-Warnungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RHAPGDACDMBEEFY2B",
+          "slug": "mko-digital-dateinamen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches einheitliche Dateinamensmuster sortiert wichtige PDFs auf jedem Betriebssystem automatisch chronologisch?",
+          "concept": "JJJJ-MM-TT_Thema_Absender.pdf mit vorangestelltem ISO-Datum in wenigen klaren Hauptordnern.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
+          "materiality": "material",
+          "sample_solution": "Ein vorangestelltes ISO-Datum wie 2026-11-04_Handwerkerrechnung-Bad_Mueller.pdf hält Dateien dauerhaft ohne Spezialsoftware auffindbar.",
+          "choice_distractors": [
+            {
+              "text": "TT-MM_Scan_neu_final2.pdf mit dem Tag am Anfang im allgemeinen Download-Ordner.",
+              "reason": "Sortiert nach Kalendertag statt Jahr und verhindert schnelles Wiederfinden."
+            },
+            {
+              "text": "Alle Rechnungen ohne Datum einfach durchnummeriert als Dokument1 bis Dokument900.",
+              "reason": "Erzwingt mühsames Öffnen einzelner Dateien bei jeder Suche."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "JJJJ-MM-TT_Thema_Absender.pdf mit vorangestelltem ISO-Datum in wenigen klaren Hauptordnern.",
+              "Scan_neu_final.pdf im allgemeinen Download-Ordner ohne Datum und Absender."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RD23S9N9D7FY8578V",
+          "slug": "mko-digital-unterbrechungen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was unterscheidet die empirische Evidenz zu aktiven Push-Unterbrechungen von der bloßen passiven Präsenz eines lautlosen Handys?",
+          "concept": "Aktive Push-Unterbrechungen belasten klar; bloße passive Präsenz zeigt nur beim Arbeitsgedächtnis einen kleinen negativen Effekt.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
+          "materiality": "material",
+          "sample_solution": "Mark et al. (2008) und Kushlev et al. (2016) zeigen deutliche Effekte aktiver Unterbrechungen/Pushes; Parry (2024; k = 56) fand für passive Handy-Präsenz über die meisten Bereiche keinen robusten Gesamteffekt, jedoch einen kleinen negativen Effekt auf die Arbeitsgedächtniskapazität.",
+          "choice_distractors": [
+            {
+              "text": "Häufige Push-Banner fördern tiefe Konzentration, während lautlose Smartphones das Denken blockieren.",
+              "reason": "Kehrt den empirischen Forschungsstand zu Unterbrechungen und Präsenz um."
+            },
+            {
+              "text": "Beide Faktoren haben exakt dieselbe Wirkung und lassen sich nur durch kompletten Handyverzicht lösen.",
+              "reason": "Übergeht den gezielten Hebel eines Fokus-Profils mit klaren Ausnahmen."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5R927BP7X2WCRJ9XY3",
+          "slug": "mko-digital-fokus-profil",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie gestaltest du ein Fokus-Profil im Homeoffice so, dass es Ruhe bringt und echte Familien- oder Gefahrenmeldungen durchlässt?",
+          "concept": "Shop-, News- und Chat-Pushes stummschalten, aber NINA, Kita/Familie und echte Kalender-Fristen als Ausnahmen zulassen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-ruhe-triage",
+          "materiality": "material",
+          "sample_solution": "Gezielte Ausnahmen lösen den Zielkonflikt zwischen konzentrierter Arbeit und sicherer Erreichbarkeit im Notfall.",
+          "choice_distractors": [
+            {
+              "text": "Alle Töne für sämtliche Apps dauerhaft auf volle Lautstärke stellen, um nichts zu verpassen.",
+              "reason": "Erzeugt ständige Arbeitsunterbrechungen durch unkritische Benachrichtigungen."
+            },
+            {
+              "text": "Das Smartphone während der gesamten Woche komplett ausschalten und Warn-Apps deinstallieren.",
+              "reason": "Verzichtet unnötig auf Notfall-Erreichbarkeit und amtliche Warnungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5RVSSBPW0MYJCKGXPW",
+      "atom_uri": "urn:zam:atom:01MABWCJ5RVSSBPW0MYJCKGXPW",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-digitale-resilienz",
+      "title": "Digitale Resilienz: 3-2-1-Offline-Backup, Passwortmanager, 2FA und Passkeys",
+      "domain": "lebensfuehrung/information",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
+      "prerequisites": [
+        {
+          "atom_id": "01MABWCJ5R19HDPXJY71PR9NXQ",
+          "type": "hard",
+          "rationale": "Geordnete digitale Dateien und Konten bilden die Grundlage für verlässliche Backups und Kontenschutz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-5",
+          "topic_title": "Informations-, Papier- und Digitale Grundordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5RRBMQETEHS47ZE22X",
+          "slug": "mko-resilienz-ransomware-offline",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Welcher Teil einer Backup-Strategie schützt deine Datensicherung zusätzlich gegen Erpressungstrojaner (Ransomware)?",
+          "concept": "Mindestens eine vom Netz getrennte Offline- oder unveränderbare Kopie an einem getrennten Ort.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
+          "materiality": "material",
+          "sample_solution": "Reiner Cloud-Sync oder dauerhaft angesteckte USB-Festplatten werden bei Ransomware oft mitverschlüsselt; das 3-2-1-Prinzip mit abgesteckter Offline-Kopie schließt diese Lücke.",
+          "choice_distractors": [
+            {
+              "text": "Eine zweite Kopie im selben Ordner auf derselben Laptop-Festplatte ohne externes Medium.",
+              "reason": "Geht bei Festplattendefekt und Ransomware gleichzeitig mit dem Original verloren."
+            },
+            {
+              "text": "Reine automatische Cloud-Synchronisation ohne zusätzliche getrennte Sicherungskopie.",
+              "reason": "Überträgt verschlüsselte oder versehentlich gelöschte Dateien oft sofort in die Cloud."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens eine vom Netz getrennte Offline- oder unveränderbare Kopie an einem getrennten Ort.",
+              "Eine dauerhaft am Laptop angesteckte Festplatte direkt neben dem Gerät ohne Trennung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RY0CY8XQ8ASW29FG1",
+          "slug": "mko-resilienz-passkeys-bsi",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kombination schützt wichtige Online-Konten laut BSI-2FA-Bewertung sowohl gegen Passwort-Leaks als auch gegen Echtzeit-Phishing?",
+          "concept": "Einmalige lange Passwörter im Passwortmanager kombiniert mit phishingresistenten Passkeys.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
+          "materiality": "material",
+          "sample_solution": "Einmalige Passwörter stoppen Credential Stuffing nach Datenlecks; laut BSI („Vergleich gängiger Verfahren der 2FA“) schützen SMS-TAN und TOTP-Apps nicht gegen Echtzeit-Phishing — erst Passkeys sind gegen übliche Phishing-Angriffe resistent.",
+          "choice_distractors": [
+            {
+              "text": "Einmalige Passwörter kombiniert mit SMS-TAN oder TOTP-App als angeblich vollständigem Echtzeit-Phishingschutz.",
+              "reason": "Übersieht die BSI-Bewertung, dass SMS-TAN und TOTP über Echtzeit-Proxies abgefangen werden können."
+            },
+            {
+              "text": "Dasselbe lange Lieblingspasswort mit regelmäßigem Wechsel alle 90 Tage ganz ohne zweiten Faktor.",
+              "reason": "Macht alle Konten nach einem einzelnen Datenleck angreifbar."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einmalige lange Passwörter im Passwortmanager kombiniert mit phishingresistenten Passkeys.",
+              "SMS-TAN oder Authenticator-App allein bieten denselben Echtzeit-Phishingschutz wie Passkeys."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RC2C0AT8FDVD8GB7C",
+          "slug": "mko-resilienz-handyverlust",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum sind Notfall-Wiederherstellungscodes als Screenshot auf demselben Smartphone ein Single Point of Failure?",
+          "concept": "Bei Verlust oder Diebstahl des Smartphones verschwinden Zugang und Wiederherstellungscode gleichzeitig.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
+          "materiality": "material",
+          "sample_solution": "Das BSI rät bei Passkeys zu lokalen/Cloud-Backups oder einem zweiten FIDO2-Stick sowie zu sicheren Wiederherstellungsmechanismen; als bewährte Praxisregel gehören ausgedruckte Notfallcodes zusätzlich getrennt und offline verwahrt.",
+          "choice_distractors": [
+            {
+              "text": "Screenshots von Wiederherstellungscodes verlieren nach dreißig Tagen automatisch ihre Gültigkeit.",
+              "reason": "Verfehlt das eigentliche Risiko der gleichzeitigen Kontosperre bei Geräteverlust."
+            },
+            {
+              "text": "Eine einfache E-Mail-Wiederherstellung ersetzt einen verlorenen zweiten Faktor immer genauso sicher.",
+              "reason": "Übersieht die BSI-Warnung vor schwachen einstufigen Wiederherstellungsmechanismen."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5R1ZRKS89FK371T5CN",
+          "slug": "mko-resilienz-321-herkunft",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wofür stehen die drei Ziffern der etablierten 3-2-1-Backup-Regel (ergänzt um eine Offline-Kopie)?",
+          "concept": "Drei Kopien der Daten auf zwei verschiedenen Medien, davon eine an einem externen, räumlich getrennten Ort.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=digitale-resilienz",
+          "materiality": "material",
+          "sample_solution": "Das BSI empfiehlt privat regelmäßige, externe und räumlich getrennte Sicherungen („Datensicherung – wie geht das?“); die 3-2-1-Regel konkretisiert dies (u. a. dokumentiert in den Hilfsmitteln zu BSI-Standard 200-4 BCM).",
+          "choice_distractors": [
+            {
+              "text": "Drei verschiedene Cloud-Sync-Ordner auf demselben Laptop ohne externe Offline-Festplatte.",
+              "reason": "Bietet weder echte Medienvielfalt noch Schutz gegen synchronisierte Ransomware."
+            },
+            {
+              "text": "Zwei lokale Ordner auf derselben Festplatte und eine dauerhaft angesteckte USB-Platte daneben.",
+              "reason": "Fehlt die räumliche Trennung und die Trennung vom Netz gegen Ransomware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5R5BPXY0Q632XXS9Y2",
+      "atom_uri": "urn:zam:atom:01MABWCJ5R5BPXY0Q632XXS9Y2",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-mental-load-sichtbar",
+      "title": "Unsichtbaren Mental Load (4 Phasen) erkennen und ausfallsicher teilen",
+      "domain": "lebensfuehrung/gemeinschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QD6BTRSWMTY2DNKNG1",
+          "type": "hard",
+          "rationale": "Klare Verantwortungsketten wenden Prozess- und Engpassdenken auf geteilte Haushaltsarbeit an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-6",
+          "topic_title": "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5RTXKC9JD2FV2C9AVZ",
+          "slug": "mko-mentalload-4phasen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welche vier Phasen zerlegt Daminger (2019) die unsichtbare kognitive Hausarbeit (Mental Load)?",
+          "concept": "Antizipieren, Identifizieren, Entscheiden und Überwachen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
+          "materiality": "material",
+          "sample_solution": "Diese vier kognitiven Phasen liegen getrennt von der sichtbaren physischen Ausführung und binden dauerhaft Aufmerksamkeit, wenn sie einseitig verteilt sind.",
+          "choice_distractors": [
+            {
+              "text": "Fegen, Wischen, Bügeln und Staubsaugen in festen Wochenstunden.",
+              "reason": "Nennt rein sichtbare körperliche Tätigkeiten statt kognitiver Planungsarbeit."
+            },
+            {
+              "text": "Einkaufen, Kochen, Abwaschen und Müllrausbringen nach Körpergröße.",
+              "reason": "Verwechselt physische Ausführung mit den vier kognitiven Phasen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Antizipieren, Identifizieren, Entscheiden und Überwachen.",
+              "Fegen, Wischen, Bügeln und Staubsaugen als sichtbare Ausführungsarbeiten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5R2RKYQBG5V9DGMBZV",
+          "slug": "mko-mentalload-ganze-ketten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Alex bedient die Waschmaschine, aber Sam merkt immer, wann Waschmittel leer wird, und bestellt nach. Wie löst du diese gespaltene Zuständigkeit?",
+          "concept": "Die gesamte Verantwortungskette aus Antizipieren, Nachkauf, Ausführung und Überwachen in eine Hand geben.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
+          "materiality": "material",
+          "sample_solution": "Erst ganze Verantwortungsketten beenden das permanente Mitdenken und Nachhaken auf Zuruf.",
+          "choice_distractors": [
+            {
+              "text": "Sam schreibt künftig täglich noch längere Erinnerungslisten für jeden einzelnen Handgriff.",
+              "reason": "Vergrößert die kognitive Überwachungslast bei Sam statt sie abzubauen."
+            },
+            {
+              "text": "Beide sprechen gar nicht über Zuständigkeiten und hoffen auf stilles Mitdenken.",
+              "reason": "Hält unsichtbare Lücken und unausgesprochene Erwartungen dauerhaft aufrecht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die gesamte Verantwortungskette aus Antizipieren, Nachkauf, Ausführung und Überwachen in eine Hand geben.",
+              "Sam übernimmt zusätzlich noch tägliche mündliche Erinnerungen an jedes Waschprogramm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5R4NYQKBHE0WX0EB36",
+          "slug": "mko-mentalload-ausfalltest",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche nüchterne Frage deckt verborgene Mental-Load-Lücken in Partnerschaft, Familie oder WG ohne Schuldzuweisungen auf?",
+          "concept": "Welche Planungs- und Ausführungsschritte bleiben liegen, wenn eine Person eine Woche ausfällt?",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
+          "materiality": "material",
+          "sample_solution": "Der Ausfall-Stresstest prüft alle vier kognitiven Phasen und die Ausführung objektiv und zeigt, wo eine kurze Übergabe-Checkliste für vorübergehende Vertretung fehlt.",
+          "choice_distractors": [
+            {
+              "text": "Wer hat im letzten Jahr insgesamt öfter über Unordnung im Flur gesprochen?",
+              "reason": "Führt in Schuldzuweisungen statt zu klarer, vertretungsfähiger Organisation."
+            },
+            {
+              "text": "Wie hoch ist der exakt berechnete Stress-Punktestand beider Personen auf einer 100er-Skala?",
+              "reason": "Täuscht eine nicht existierende Stress-Formel vor statt reale Lücken zu klären."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5R2EGQ0B7KZGB4Q947",
+          "slug": "mko-mentalload-uebergabe",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie bleibt eine komplett übernommene Verantwortungskette auch bei Dienstreise oder Krankheit ausfallsicher?",
+          "concept": "Durch eine kurze, sichtbare Übergabe-Checkliste und ein knappes 10-Minuten-Wochenupdate.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=mental-load-sichtbar",
+          "materiality": "material",
+          "sample_solution": "Wenige klare Zeilen am gemeinsamen Board machen laufende Fristen und Standards für Vertretungen sofort nutzbar — ganz ohne tägliches Mikromanagement.",
+          "choice_distractors": [
+            {
+              "text": "Alle wichtigen Termine und Abläufe bleiben ausschließlich im Gedächtnis einer einzelnen Person.",
+              "reason": "Erzeugt sofortigen Stillstand, sobald diese Person eine Woche fehlt."
+            },
+            {
+              "text": "Während einer Abwesenheit werden Fristen, Einkäufe und Hygiene einfach eine Woche ausgesetzt.",
+              "reason": "Verschiebt Arbeit in einen großen Rückstau und gefährdet wichtige Termine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5RJC2TQ5C0B2FVDWN3",
+      "atom_uri": "urn:zam:atom:01MABWCJ5RJC2TQ5C0B2FVDWN3",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-zonen-kueche-familie",
+      "title": "Sichtbare Zonen: FIFO mit BZfE-Datumsausnahme, Ruhe und Kindersicherheit",
+      "domain": "lebensfuehrung/gemeinschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDZVDM5QMNM8DD55ED",
+          "type": "hard",
+          "rationale": "Klare Küchen-, Ruhe- und Familienzonen nutzen visuelle Ruhe und niedrige Reibung."
+        },
+        {
+          "atom_id": "01MABMJAEAHJYMF0QN1NAS6S08",
+          "type": "hard",
+          "rationale": "Kindgerechte Rückgabezonen erfordern strikte Trennung von kindersicher verwahrter Chemie."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-6",
+          "topic_title": "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5RFSJT6M8RPYC7FBSB",
+          "slug": "mko-zonen-bzfe-ausnahme",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Im Kühlschrank liegt älterer Joghurt (MHD in 10 Tagen) neben heute gekauftem rohem Geflügel (Verbrauchsdatum morgen). Was wird zuerst verbraucht und wo lagert das rohe Geflügel sicher?",
+          "concept": "Das Geflügel zuerst verbrauchen, aber abgedeckt im untersten Kaltfach über dem Gemüsefach oder im 0-°C-Fach lagern.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
+          "materiality": "material",
+          "sample_solution": "Das Verbrauchsdatum entscheidet beim Kochen vor dem Kaufdatum (BZfE); als sicherer Lagerort für rohes Fleisch, Geflügel und Fisch gilt laut BfR jedoch das kälteste unterste Fach (über dem Gemüsefach) bzw. 0-°C-Fach, abgedeckt gegen Abtropfen.",
+          "choice_distractors": [
+            {
+              "text": "Das rohe Geflügel offen nach vorn ins Zuerst-verbrauchen-Fach auf Augenhöhe über andere Speisen legen.",
+              "reason": "Missachtet die BfR-Kühlregel gegen Abtropfen von Fleischsaft und zu warme obere Fächer."
+            },
+            {
+              "text": "Immer streng den älter gekauften Joghurt zuerst essen, weil FIFO immer nach dem Kaufdatum sortiert.",
+              "reason": "Missachtet die lebensmittelhygienische Ausnahme beim Verbrauchsdatum (BZfE)."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Geflügel zuerst verbrauchen, aber abgedeckt im untersten Kaltfach über dem Gemüsefach oder im 0-°C-Fach lagern.",
+              "Das rohe Geflügel nach vorn auf Augenhöhe ins Zuerst-verbrauchen-Fach über offene Reste stellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RNVP1H6X829R0ZN8N",
+          "slug": "mko-zonen-mhd-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gehst du laut BZfE richtig mit einem Lebensmittel um, dessen Mindesthaltbarkeitsdatum (MHD) abgelaufen ist?",
+          "concept": "Nicht blind wegwerfen, sondern mit Augen, Nase und Zunge auf einwandfreie Qualität prüfen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
+          "materiality": "material",
+          "sample_solution": "Das MHD garantiert die Herstellerqualität bis zum Datum; danach sind viele Produkte noch einwandfrei genießbar (BZfE). Im Privathaushalt fielen laut UBA 2024 insgesamt 56,7 kg Lebensmittelabfälle pro Kopf an.",
+          "choice_distractors": [
+            {
+              "text": "Sofort ungeöffnet in den Restmüll werfen, sobald das MHD um einen Tag überschritten ist.",
+              "reason": "Verursacht unnötige Lebensmittelabfälle durch Verwechslung von MHD und Verbrauchsdatum."
+            },
+            {
+              "text": "Auch bei sichtbarem Schimmel oder saurem Geruch einfach länger aufkochen und essen.",
+              "reason": "Ignoriert eindeutige Verderbszeichen beim Sinnescheck."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nicht blind wegwerfen, sondern mit Augen, Nase und Zunge auf einwandfreie Qualität prüfen.",
+              "Ungeprüft sofort entsorgen, sobald das Mindesthaltbarkeitsdatum abgelaufen ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RRCAC4DF0A6KMEW27",
+          "slug": "mko-zonen-arbeit-schlaf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie trennst du eine Homeoffice-Ecke im Schlafzimmer abends einfach vom Erholungsbereich?",
+          "concept": "Laptop, Unterlagen und Kabel am Feierabend in eine geschlossene Box oder Schublade wegpacken.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
+          "materiality": "material",
+          "sample_solution": "Als pragmatische Alltagsübertragung visueller Reizruhe verschwinden offene Arbeitsstapel abends aus dem Blickfeld des Schlafbereichs.",
+          "choice_distractors": [
+            {
+              "text": "Offene Steuerunterlagen und blinkende Arbeitsgeräte direkt auf dem Nachttisch bereitlegen.",
+              "reason": "Hält Arbeitsreize und offene Schleifen unmittelbar im Schlafbereich aktiv."
+            },
+            {
+              "text": "Nur mit einem eigenen separaten Arbeitszimmer lässt sich abends überhaupt abschalten.",
+              "reason": "Übersieht einfache visuelle Abschlussrituale auf kleinem Wohnraum."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5RF3HYJ1GM3Y95KQE4",
+          "slug": "mko-zonen-kinder-chemie",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbindest du in einem Haushalt mit Kindern niedrigschwelliges Mitaufräumen mit sicherem Gefahrenschutz?",
+          "concept": "Spielzeug in niedrige offene Bild-Kisten auf Augenhöhe; Reiniger und Medikamente strikt hoch oder verschlossen lagern.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=zonen-kueche-familie",
+          "materiality": "material",
+          "sample_solution": "Niedrige Reibung gilt für ungefährliche Kinderdinge; für Reinigungsmittel und Medikamente hat die Kindersicherheit nach BfR (2017) absoluten Vorrang.",
+          "choice_distractors": [
+            {
+              "text": "Sowohl Spielzeug als auch WC-Reiniger auf Kinderhöhe griffbereit nebeneinander aufbewahren.",
+              "reason": "Erzeugt akute Vergiftungsgefahr für Kinder (BfR)."
+            },
+            {
+              "text": "Spielzeug in hohe verschlossene Oberschränke packen, damit Kinder niemals selbst aufräumen.",
+              "reason": "Erhöht die Aufräum-Reibung unnötig für ungefährliche Alltagsgegenstände."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MABWCJ5RPWKPERBVWHRD9GJ4",
+      "atom_uri": "urn:zam:atom:01MABWCJ5RPWKPERBVWHRD9GJ4",
+      "namespace": "zam-academy-meister-klarheit-ordnung",
+      "slug": "mko-wochen-quartals-rhythmus",
+      "title": "3-Ebenen-Langzeitrhythmus und sachlicher Neustart (Fresh Start)",
+      "domain": "lebensfuehrung/gemeinschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
+      "prerequisites": [
+        {
+          "atom_id": "01MAAN06QDHZ4FYK8CYYKEX46V",
+          "type": "hard",
+          "rationale": "Der Wochen- und Quartalsrhythmus baut auf dem täglichen Reset und dem 3-Minuten-Minimalmodus auf."
+        },
+        {
+          "atom_id": "01MABWCJ5RVSSBPW0MYJCKGXPW",
+          "type": "hard",
+          "rationale": "Quartalsweise Wartungsanker verankern Offline-Backups und Gerätepflege dauerhaft im Kalender."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "meister-klarheit-ordnung",
+          "topic_code": "etappe-6",
+          "topic_title": "Gemeinsame Ordnung im Alltag: Mental Load, Zonen und Langzeit-Stabilität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MABWCJ5RJ6SZEA26DMHFBCHG",
+          "slug": "mko-rhythmus-drei-ebenen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Zeitebenen bündeln die Routinen aus LB 1 bis LB 6 ohne wöchentliches Großputz-Drama?",
+          "concept": "Tagesreset, wöchentlicher 30- bis 45-Minuten-Anker sowie Monats- und Saison-Checks.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
+          "materiality": "material",
+          "sample_solution": "Täglich Flächen/Luft/Körbe, wöchentlich Post/60-°C-Lappen/Kühlschrank/Update, zweiwöchentlich bis monatlich 60-°C-Maschine (BZgA/BIÖG) und monatliches Offline-Backup (BSI), halbjährlich Saison-Wolle und jährlich Fristen.",
+          "choice_distractors": [
+            {
+              "text": "Ein einziger zwölfstündiger Gewaltputz pro Quartal ganz ohne tägliche oder wöchentliche Anker.",
+              "reason": "Lässt Bestände, Fristen und Hygiene monatelang unkontrolliert anwachsen."
+            },
+            {
+              "text": "Jeden einzelnen Tag alle Aktenordner, Backups und Saisonkleidung komplett durcharbeiten.",
+              "reason": "Überlastet den Alltag mit seltenen Wartungsaufgaben auf Tagesebene."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Tagesreset, wöchentlicher 30- bis 45-Minuten-Anker sowie Monats- und Saison-Checks.",
+              "Einmal pro Quartal ein zwölfstündiger Großputz ganz ohne Tages- und Wochenanker."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5R78D74PZTH4V3SKDX",
+          "slug": "mko-rhythmus-fresh-start",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Nach zwei Wochen Krankheit ist die Routine aus dem Takt. Wie gelingt der Wiedereinstieg am zuverlässigsten?",
+          "concept": "An einem klaren Fresh-Start-Anker ohne Schuldgefühl mit dem 3-Minuten-Einstieg und Puffer über 2–3 Tage starten.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
+          "materiality": "material",
+          "sample_solution": "Einzelne Aussetzer zerstören keine Gewohnheit (Gardner et al., 2012); zeitliche Anker (Dai et al., 2014) erleichtern die sachliche Rückkehr ohne Erschöpfung.",
+          "choice_distractors": [
+            {
+              "text": "Das gesamte System für gescheitert erklären und alle Regeln dauerhaft aufgeben.",
+              "reason": "Macht aus einer normalen Lebenspause unnötig einen dauerhaften Abbruch."
+            },
+            {
+              "text": "Trotz Schwäche in einer Nachtschicht sechs Stunden ohne Pause alles auf einmal perfektionieren.",
+              "reason": "Führt in Erschöpfung und den sofortigen nächsten Rückfall."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An einem klaren Fresh-Start-Anker ohne Schuldgefühl mit dem 3-Minuten-Einstieg und Puffer über 2–3 Tage starten.",
+              "Das gesamte Ordnungssystem abbrechen und erst im nächsten Kalenderjahr wieder neu versuchen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MABWCJ5RA26RYP9V2YS8G4NT",
+          "slug": "mko-rhythmus-wochenanker",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche vier Kernpunkte deckt ein ruhiger 30- bis 45-Minuten-Wochenanker gebündelt ab?",
+          "concept": "Die eine Postschale leeren, 60-°C-Spüllappen waschen, das Zuerst-verbrauchen-Fach prüfen und 10-Minuten-Update.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
+          "materiality": "material",
+          "sample_solution": "Die Bündelung dieser vier wöchentlichen Fixpunkte verhindert Mahnungen, Küchenkeime, vergessene Vorräte und unklare Zuständigkeiten.",
+          "choice_distractors": [
+            {
+              "text": "Viermal die Woche neue Dekoration kaufen und den Kleiderschrank täglich komplett leerräumen.",
+              "reason": "Erhöht Zufluss und Arbeitsaufwand statt echte Engpässe abzusichern."
+            },
+            {
+              "text": "Wöchentlich alle Böden desinfizieren, aber Postschale und Kühlschrank monatelang ignorieren.",
+              "reason": "Setzt Aufwand an unkritischen Stellen statt an den realen Alltagsknoten ein."
+            }
+          ]
+        },
+        {
+          "id": "01MABWCJ5RQ3JT28M11Z9T2A9B",
+          "slug": "mko-rhythmus-unterstuetzung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Woran erkennst du die Grenze der reinen Selbstorganisation, an der externe Hilfe der klügere Schritt ist?",
+          "concept": "Wenn Erschöpfung, Überforderung oder Trennungsschwierigkeiten über Wochen anhalten und den Alltag beeinträchtigen.",
+          "source_link": "https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=wochen-quartals-rhythmus",
+          "materiality": "material",
+          "sample_solution": "Ein realistisches Ordnungssystem kennt seine Grenzen: Frühzeitige Unterstützung über Hausarztpraxis, Psychotherapie, Familien- oder Schuldnerberatung entlastet rechtzeitig.",
+          "choice_distractors": [
+            {
+              "text": "Erst dann, wenn die Wohnung unbewohnbar geworden ist und Behörden einschreiten müssen.",
+              "reason": "Setzt die Hilfeschwelle viel zu hoch und verzögert wirksame Entlastung."
+            },
+            {
+              "text": "Niemals — jede anhaltende Überlastung lässt sich allein durch strengere Willenskraft lösen.",
+              "reason": "Verkennt gesundheitliche und psychosoziale Grenzen von Selbsthilfemethoden."
             }
           ]
         }

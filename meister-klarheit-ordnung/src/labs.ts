@@ -16,6 +16,16 @@ import {
   type VentMode,
 } from "./models/climate-lab";
 import {
+  DOC_CASES,
+  type DocDuration,
+  type DocFiling,
+  type DocLegalBasis,
+  type DocsLabInput,
+  evaluateDocs,
+  evaluateDocsGoals,
+  INITIAL_DOCS_INPUT,
+} from "./models/docs-lab";
+import {
   evaluateFlowGoals,
   type FlowLabInput,
   INITIAL_FLOW_INPUT,
@@ -37,6 +47,26 @@ import {
   type WaterHardness,
 } from "./models/laundry-lab";
 import {
+  type AbsenceScenario,
+  evaluateMentalLoad,
+  evaluateMentalLoadGoals,
+  type HouseholdOwner,
+  INITIAL_MENTALLOAD_INPUT,
+  MENTAL_LOAD_CHAINS,
+  type MentalLoadChainSpec,
+  type MentalLoadLabInput,
+} from "./models/mentalload-lab";
+import {
+  type AuthStrategy,
+  type BackupStrategy,
+  evaluateResilience,
+  evaluateResilienceGoals,
+  INITIAL_RESILIENCE_INPUT,
+  type PasswordStrategy,
+  type RecoveryStrategy,
+  type ResilienceLabInput,
+} from "./models/resilience-lab";
+import {
   evaluateStain,
   evaluateStainGoals,
   INITIAL_STAIN_INPUT,
@@ -55,6 +85,9 @@ export interface AllLabStates {
   chem: ChemLabInput;
   laundry: LaundryLabInput;
   stain: StainLabInput;
+  docs: DocsLabInput;
+  resilience: ResilienceLabInput;
+  mentalload: MentalLoadLabInput;
 }
 
 export function initialLabStates(): AllLabStates {
@@ -64,6 +97,17 @@ export function initialLabStates(): AllLabStates {
     chem: { ...INITIAL_CHEM_INPUT },
     laundry: { ...INITIAL_LAUNDRY_INPUT },
     stain: { ...INITIAL_STAIN_INPUT },
+    docs: { ...INITIAL_DOCS_INPUT },
+    resilience: { ...INITIAL_RESILIENCE_INPUT },
+    mentalload: {
+      absence: INITIAL_MENTALLOAD_INPUT.absence,
+      chains: {
+        laundry: { ...INITIAL_MENTALLOAD_INPUT.chains.laundry },
+        appointments: { ...INITIAL_MENTALLOAD_INPUT.chains.appointments },
+        groceries: { ...INITIAL_MENTALLOAD_INPUT.chains.groceries },
+        bills: { ...INITIAL_MENTALLOAD_INPUT.chains.bills },
+      },
+    },
   };
 }
 
@@ -258,6 +302,111 @@ export function renderStainSvg(input: StainLabInput): string {
   </svg>`;
 }
 
+export function renderDocsSvg(input: DocsLabInput): string {
+  const ev = evaluateDocs(input);
+  const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 212" role="img" aria-label="Live-Prüfung für Rechtsgrundlage, Aufbewahrungsfrist und Ablageort">
+    <rect x="0" y="0" width="360" height="212" rx="12" class="svg-card"/>
+    <text x="24" y="32" class="svg-card-title">Live-Fristenprüfung (DE)</text>
+
+    <rect x="24" y="50" width="312" height="54" rx="10" class="${ev.allOk ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.18"/>
+    <text x="180" y="74" text-anchor="middle" class="svg-small-strong">${ev.allOk ? "STIMMIG ZUGEORDNET" : "FRIST ODER ABLAGE PRÜFEN"}</text>
+    <text x="180" y="93" text-anchor="middle" class="svg-sub-tiny">${ev.allOk ? "Grundlage, passende Frist und Ordner greifen zusammen" : "§ 14b UStG, BGB (§§ 195, 438, 634a) &amp; VZ als Paar trennen"}</text>
+
+    <rect x="24" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.basisOk)}" opacity="0.2"/>
+    <text x="72" y="150" text-anchor="middle" class="svg-big-num">${ev.basisOk ? "✓" : "✕"}</text>
+    <text x="72" y="174" text-anchor="middle" class="svg-tiny">Grundlage</text>
+
+    <rect x="132" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.durationOk)}" opacity="0.2"/>
+    <text x="180" y="150" text-anchor="middle" class="svg-big-num">${ev.durationOk ? "✓" : "✕"}</text>
+    <text x="180" y="174" text-anchor="middle" class="svg-tiny">Mindestfrist</text>
+
+    <rect x="240" y="122" width="96" height="68" rx="8" class="${badgeCol(ev.filingOk)}" opacity="0.2"/>
+    <text x="288" y="150" text-anchor="middle" class="svg-big-num">${ev.filingOk ? "✓" : "✕"}</text>
+    <text x="288" y="174" text-anchor="middle" class="svg-tiny">Ablageort</text>
+  </svg>`;
+}
+
+export function renderResilienceSvg(input: ResilienceLabInput): string {
+  const ev = evaluateResilience(input);
+  const badgeCol = (ok: boolean) => (ok ? "svg-ok-fill" : "svg-warn-fill");
+
+  return `<svg class="lab-svg laundry-meter-svg" viewBox="0 0 360 228" role="img" aria-label="4-Szenarien-Verlustprüfung für Gerätedefekt, Ransomware, Phishing und Handy-Diebstahl">
+    <rect x="0" y="0" width="360" height="228" rx="12" class="svg-card"/>
+    <text x="24" y="30" class="svg-card-title">4-Szenarien-Stresstest (fiktiv)</text>
+
+    <rect x="24" y="44" width="312" height="44" rx="9" class="${ev.allSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.18"/>
+    <text x="180" y="64" text-anchor="middle" class="svg-small-strong">${ev.allSafe ? "0 SINGLE POINTS OF FAILURE" : `${ev.singlePointsOfFailure} ${ev.singlePointsOfFailure === 1 ? "OFFENE AUSFALL-LÜCKE" : "OFFENE AUSFALL-LÜCKEN"}`}</text>
+    <text x="180" y="80" text-anchor="middle" class="svg-sub-tiny">${ev.allSafe ? "Alle 4 fiktiven Verlustszenarien abgesichert (BSI)" : "Jede rote Kachel zeigt eine angreifbare Schwachstelle"}</text>
+
+    <rect x="24" y="100" width="150" height="52" rx="8" class="${badgeCol(ev.hardwareSafe)}" opacity="0.2"/>
+    <text x="99" y="122" text-anchor="middle" class="svg-tiny" font-weight="700">${ev.hardwareSafe ? "✓" : "✕"} SSD-Defekt</text>
+    <text x="99" y="140" text-anchor="middle" class="svg-sub-tiny">${ev.hardwareSafe ? "Kopie vorhanden" : "Totalverlust"}</text>
+
+    <rect x="186" y="100" width="150" height="52" rx="8" class="${badgeCol(ev.ransomwareSafe)}" opacity="0.2"/>
+    <text x="261" y="122" text-anchor="middle" class="svg-tiny" font-weight="700">${ev.ransomwareSafe ? "✓" : "✕"} Ransomware</text>
+    <text x="261" y="140" text-anchor="middle" class="svg-sub-tiny">${ev.ransomwareSafe ? "Offline-Kopie" : "Wird mitverschlüsselt"}</text>
+
+    <rect x="24" y="162" width="150" height="52" rx="8" class="${badgeCol(ev.phishingSafe)}" opacity="0.2"/>
+    <text x="99" y="184" text-anchor="middle" class="svg-tiny" font-weight="700">${ev.phishingSafe ? "✓" : "✕"} Phishing / Leak</text>
+    <text x="99" y="202" text-anchor="middle" class="svg-sub-tiny">${ev.phishingSafe ? "Manager + Passkeys" : "Konto gefährdet"}</text>
+
+    <rect x="186" y="162" width="150" height="52" rx="8" class="${badgeCol(ev.deviceLossSafe)}" opacity="0.2"/>
+    <text x="261" y="184" text-anchor="middle" class="svg-tiny" font-weight="700">${ev.deviceLossSafe ? "✓" : "✕"} Handy verloren</text>
+    <text x="261" y="202" text-anchor="middle" class="svg-sub-tiny">${ev.deviceLossSafe ? "Recovery getrennt" : "Aussperrung droht"}</text>
+  </svg>`;
+}
+
+export function renderMentalLoadSvg(input: MentalLoadLabInput): string {
+  const ev = evaluateMentalLoad(input);
+  const ownerShort = (o: HouseholdOwner) => (o === "sam" ? "Sam" : o === "alex" ? "Alex" : "Beide");
+
+  const rows = ev.diagnoses
+    .map((d, idx) => {
+      const a = input.chains[d.spec.id];
+      const y = 66 + idx * 62;
+      const statusFill =
+        d.status === "uncovered"
+          ? "svg-warn-fill"
+          : d.status === "split" || d.status === "backup-covered"
+            ? "svg-viz-active"
+            : "svg-ok-fill";
+      const badgeShort =
+        d.status === "uncovered"
+          ? "✕ Lücke"
+          : d.status === "split"
+            ? "● Gespalten"
+            : d.status === "backup-covered"
+              ? "↻ Vertretung"
+              : "✓ Stabil";
+      const cogLine = `Kopf (4): ${ownerShort(a.anticipate)} · ${ownerShort(a.identify)} · ${ownerShort(a.decide)} · ${ownerShort(a.monitor)}`;
+      const exeLine = `Tun: ${ownerShort(a.execute)} · ${a.hasChecklist ? "✓ Liste" : "keine Liste"}`;
+      return `<g>
+        <rect x="14" y="${y}" width="432" height="54" rx="9" class="svg-card"/>
+        <text x="26" y="${y + 21}" class="svg-card-title">${esc(d.spec.title)}</text>
+        <rect x="330" y="${y + 7}" width="106" height="22" rx="6" class="${statusFill}" opacity="0.24"/>
+        <text x="383" y="${y + 22}" text-anchor="middle" class="svg-tiny" font-weight="700">${badgeShort}</text>
+        <text x="26" y="${y + 42}" class="svg-sub-tiny">${cogLine}  |  ${exeLine}</text>
+      </g>`;
+    })
+    .join("");
+
+  const absenceLabel =
+    input.absence === "sam-away"
+      ? "Stresstest: Sam 1 Woche unterwegs"
+      : input.absence === "alex-away"
+        ? "Stresstest: Alex 1 Woche unterwegs"
+        : "Normalwoche (beide anwesend)";
+
+  return `<svg class="lab-svg" viewBox="0 0 460 322" role="img" aria-label="4-Phasen-Verantwortungs- und Ausfall-Diagramm (Antizipieren, Identifizieren, Entscheiden, Überwachen und Ausführen) für Alex und Sam ohne künstlichen Stress-Score">
+    <rect x="0" y="0" width="460" height="322" rx="12" class="svg-canvas"/>
+    <text x="16" y="26" class="svg-card-title">4-Phasen-Check (${esc(absenceLabel)})</text>
+    <text x="16" y="47" class="svg-sub-tiny">Kopfarbeit (16 Phasen): Sam ${ev.samCognitiveCount} · Alex ${ev.alexCognitiveCount} · Beide ${ev.sharedCognitiveCount} · Gespalten: ${ev.splitChainsCount} · Lücken: ${ev.uncoveredCount}</text>
+    ${rows}
+  </svg>`;
+}
+
 function renderLaundryLabelCard(input: LaundryLabInput): string {
   const ev = evaluateLaundry(input);
   const k = ev.item.labelSummary.decisiveKey;
@@ -412,6 +561,141 @@ export function labHtml(kind: LabKind, states: AllLabStates = initialLabStates()
           </select>
         </label>
       </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "docs") {
+    const d = states.docs;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 5A · DOKUMENTEN- &amp; FRISTEN-TRIAGE</span></div>
+      <h2 id="lab-heading">Fristen- &amp; Ablage-Prüfstand für Deutschland (Alex &amp; Sam)</h2>
+      <p>Wähle eines von <strong>10 fiktiven Dokumenten</strong> aus dem Haushalt von Alex &amp; Sam und ordne <strong>Rechtsgrundlage</strong> (§ 14b UStG, §§ 195/199/438/634a BGB, Verbraucherzentrale), <strong>passende Mindestfrist</strong> (als stimmiges Paar!) und <strong>Ablageort</strong> zu (Orientierung im Lernpaket, keine individuelle Rechts- oder Steuerberatung).</p>
+      <div class="lab-controls">
+        <label for="docs-case" class="lab-span-full">Fiktives Dokument (10 Fälle inkl. Kontrastpaare)
+          <select id="docs-case">${DOC_CASES.map((c) => `<option value="${c.id}" ${c.id === d.caseId ? "selected" : ""}>${esc(c.title)}</option>`).join("")}</select>
+        </label>
+        <label for="docs-basis">1. Rechtsgrundlage / Kategorie
+          <select id="docs-basis">
+            <option value="ustg-pflicht" ${d.basis === "ustg-pflicht" ? "selected" : ""}>Gesetzliche Pflicht (§ 14b UStG · Privat / Grundstück)</option>
+            <option value="bgb-frist" ${d.basis === "bgb-frist" ? "selected" : ""}>Zivilrechtliche Verjährung / Gewährleistung (§§ 195, 199, 438, 634a BGB)</option>
+            <option value="vz-empfehlung" ${d.basis === "vz-empfehlung" ? "selected" : ""}>Praxisempfehlung der Verbraucherzentrale</option>
+            <option value="lebensdokument" ${d.basis === "lebensdokument" ? "selected" : ""}>Dauerhaftes Lebens- oder Vorsorgedokument</option>
+            <option value="keine-frist" ${d.basis === "keine-frist" ? "selected" : ""}>Keine Rechtswirkung / Werbepost</option>
+          </select>
+        </label>
+        <label for="docs-duration">2. Mindest-Aufbewahrungsdauer
+          <select id="docs-duration">
+            <option value="sofort" ${d.duration === "sofort" ? "selected" : ""}>Sofort aussortieren (0 Jahre)</option>
+            <option value="2-jahre" ${d.duration === "2-jahre" ? "selected" : ""}>Mindestens 2 Jahre</option>
+            <option value="3-jahre" ${d.duration === "3-jahre" ? "selected" : ""}>Mindestens 3 Jahre (ab Jahresende § 199 BGB / nach Auszug)</option>
+            <option value="5-jahre" ${d.duration === "5-jahre" ? "selected" : ""}>Mindestens 5 Jahre (Bauwerk § 634a / § 438 BGB)</option>
+            <option value="6-jahre" ${d.duration === "6-jahre" ? "selected" : ""}>Mindestens 6 Jahre (selbst nutzende Eigentümer · VZ)</option>
+            <option value="dauerhaft" ${d.duration === "dauerhaft" ? "selected" : ""}>Dauerhaft / Besitzdauer aufbewahren</option>
+          </select>
+        </label>
+        <label for="docs-filing" class="lab-span-full">3. Ablageort / Umgang
+          <select id="docs-filing">
+            <option value="jahresordner" ${d.filing === "jahresordner" ? "selected" : ""}>Laufender Jahres- &amp; Fristenordner (nach Ablauf schreddern)</option>
+            <option value="garantie-objekt" ${d.filing === "garantie-objekt" ? "selected" : ""}>Garantie- &amp; Objektmappe (Hausrat / Bauwerk)</option>
+            <option value="lebensordner" ${d.filing === "lebensordner" ? "selected" : ""}>Dauerhafter Lebensordner (Originale &amp; Rente)</option>
+            <option value="vorsorgemappe" ${d.filing === "vorsorgemappe" ? "selected" : ""}>Separate, auffindbare Vorsorgemappe (geplanter Pfad „Alternde Eltern“)</option>
+            <option value="papierkorb" ${d.filing === "papierkorb" ? "selected" : ""}>Direkt am Briefkasten ins Altpapier</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "resilience") {
+    const r = states.resilience;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 5B · FIKTIVER GERÄTESICHERUNGS- &amp; VERLUST-CHECK</span></div>
+      <h2 id="lab-heading">Resilienz- &amp; Single-Point-of-Failure-Prüfstand (Alex &amp; Sam)</h2>
+      <p>Prüfe am <strong>fiktiven Gerätesetup von Alex &amp; Sam</strong> (keine Eingabe eigener Passwörter oder privater Sicherheitslücken!), ob Daten und Konten gegen SSD-Defekt, Ransomware, Echtzeit-Phishing (BSI-2FA-Bewertung) und Smartphone-Verlust abgesichert sind.</p>
+      <div class="lab-controls">
+        <label for="res-backup">1. Datensicherung (Backup-Konzept)
+          <select id="res-backup">
+            <option value="none" ${r.backup === "none" ? "selected" : ""}>Kein Backup (Daten nur auf dem Laptop)</option>
+            <option value="local-usb-attached" ${r.backup === "local-usb-attached" ? "selected" : ""}>USB-Festplatte dauerhaft am Laptop angesteckt</option>
+            <option value="cloud-sync-only" ${r.backup === "cloud-sync-only" ? "selected" : ""}>Nur automatische Cloud-Synchronisation</option>
+            <option value="3-2-1-offline" ${r.backup === "3-2-1-offline" ? "selected" : ""}>3-2-1 inkl. abgesteckter, räumlich getrennter Offline-Kopie</option>
+          </select>
+        </label>
+        <label for="res-pw">2. Passwort-Strategie
+          <select id="res-pw">
+            <option value="reuse" ${r.passwords === "reuse" ? "selected" : ""}>Dasselbe Lieblingspasswort bei mehreren Konten</option>
+            <option value="weak-list" ${r.passwords === "weak-list" ? "selected" : ""}>Kurze Muster-Passwörter mit Zahl am Ende</option>
+            <option value="manager-unique" ${r.passwords === "manager-unique" ? "selected" : ""}>Passwortmanager mit langen, einmaligen Passwörtern (BSI)</option>
+          </select>
+        </label>
+        <label for="res-auth">3. Anmeldung &amp; Zweiter Faktor (BSI-2FA-Bewertung)
+          <select id="res-auth">
+            <option value="password-only" ${r.auth === "password-only" ? "selected" : ""}>Nur Passwort ohne zweiten Faktor</option>
+            <option value="sms-2fa" ${r.auth === "sms-2fa" ? "selected" : ""}>SMS-TAN (nicht echtzeit-phishingresistent · BSI)</option>
+            <option value="totp-app" ${r.auth === "totp-app" ? "selected" : ""}>Authenticator-App / TOTP (gut bei Leak, nicht gegen Echtzeit-Phishing · BSI)</option>
+            <option value="passkeys" ${r.auth === "passkeys" ? "selected" : ""}>Passkeys / FIDO2 (phishingresistent gegen Echtzeit-Phishing · BSI)</option>
+          </select>
+        </label>
+        <label for="res-rec">4. Wiederherstellung bei Smartphone-Verlust
+          <select id="res-rec">
+            <option value="none" ${r.recovery === "none" ? "selected" : ""}>Keine Notfallcodes / kein Backup hinterlegt</option>
+            <option value="same-device" ${r.recovery === "same-device" ? "selected" : ""}>Notfallcodes als Screenshot auf demselben Smartphone</option>
+            <option value="separate-offline" ${r.recovery === "separate-offline" ? "selected" : ""}>Getrennt gesichert (2. FIDO2-Stick / Backup laut BSI + Offline-Codes)</option>
+          </select>
+        </label>
+      </div>
+      <div id="lab-output" aria-live="polite"></div>
+    </section>`;
+  }
+
+  if (kind === "mentalload") {
+    const ml = states.mentalload;
+    const ownerOpts = (cur: HouseholdOwner) => `
+      <option value="sam" ${cur === "sam" ? "selected" : ""}>Sam</option>
+      <option value="alex" ${cur === "alex" ? "selected" : ""}>Alex</option>
+      <option value="shared" ${cur === "shared" ? "selected" : ""}>Gemeinsam</option>
+    `;
+    return `<section class="panel lab" aria-labelledby="lab-heading">
+      <div class="panel-heading"><span class="eyebrow">HAUPTLABOR 6 · 4-PHASEN-VERANTWORTUNGS- &amp; AUSFALL-DIAGRAMM</span></div>
+      <h2 id="lab-heading">Mental-Load- &amp; Vertretungs-Prüfstand (Beispielhaushalt Alex &amp; Sam)</h2>
+      <p>Im Ausgangsfall teilen Alex &amp; Sam die sichtbare Ausführung 50/50 — doch alle vier unsichtbaren Kopfarbeits-Phasen nach Daminger (2019) (<strong>Antizipieren, Identifizieren, Entscheiden, Überwachen</strong>) liegen geballt bei Sam. Schalte den <strong>Ausfall-Stresstest</strong> ein (prüft alle 4 Phasen <em>und</em> die Ausführung) und baue geschlossene, vertretungsfähige Ketten — ganz ohne künstlichen Stress-Score.</p>
+      <div class="lab-controls">
+        <label for="ml-absence" class="lab-span-full">Ausfall-Stresstest (Vertretungsszenario)
+          <select id="ml-absence">
+            <option value="none" ${ml.absence === "none" ? "selected" : ""}>Normalwoche (Alex &amp; Sam beide anwesend)</option>
+            <option value="sam-away" ${ml.absence === "sam-away" ? "selected" : ""}>Stresstest: Sam ist 1 Woche unterwegs</option>
+            <option value="alex-away" ${ml.absence === "alex-away" ? "selected" : ""}>Stresstest: Alex ist 1 Woche unterwegs</option>
+          </select>
+        </label>
+      </div>
+      <div class="ml-chain-grid">${MENTAL_LOAD_CHAINS.map((spec) => {
+        const a = ml.chains[spec.id];
+        return `<fieldset class="ml-chain-card">
+          <legend>${esc(spec.title)}</legend>
+          <div class="ml-chain-status-row"><span class="ml-chain-badge" id="ml-${spec.id}-badge">Status</span></div>
+          <p class="small">${esc(spec.cognitiveExample)}</p>
+          <div class="ml-chain-fields">
+            <label for="ml-${spec.id}-ant">1 · Antizipieren
+              <select id="ml-${spec.id}-ant" data-ml-chain="${spec.id}" data-ml-field="anticipate">${ownerOpts(a.anticipate)}</select>
+            </label>
+            <label for="ml-${spec.id}-id">2 · Identifizieren
+              <select id="ml-${spec.id}-id" data-ml-chain="${spec.id}" data-ml-field="identify">${ownerOpts(a.identify)}</select>
+            </label>
+            <label for="ml-${spec.id}-dec">3 · Entscheiden
+              <select id="ml-${spec.id}-dec" data-ml-chain="${spec.id}" data-ml-field="decide">${ownerOpts(a.decide)}</select>
+            </label>
+            <label for="ml-${spec.id}-mon">4 · Überwachen
+              <select id="ml-${spec.id}-mon" data-ml-chain="${spec.id}" data-ml-field="monitor">${ownerOpts(a.monitor)}</select>
+            </label>
+            <label for="ml-${spec.id}-exe" class="ml-exec-field">Ausführen (sichtbar)
+              <select id="ml-${spec.id}-exe" data-ml-chain="${spec.id}" data-ml-field="execute">${ownerOpts(a.execute)}</select>
+            </label>
+          </div>
+          <label class="lab-toggle"><input id="ml-${spec.id}-chk" type="checkbox" data-ml-chain="${spec.id}" data-ml-field="hasChecklist" ${a.hasChecklist ? "checked" : ""} /> <span>Kurze Übergabe-Checkliste sichtbar hinterlegt</span></label>
+        </fieldset>`;
+      }).join("")}</div>
       <div id="lab-output" aria-live="polite"></div>
     </section>`;
   }
@@ -699,6 +983,171 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
     };
 
     [caseEl, stepEl, treatEl, heatEl].forEach((el) => el.addEventListener("change", render));
+    render();
+    return;
+  }
+
+  if (kind === "docs") {
+    const caseEl = root.querySelector<HTMLSelectElement>("#docs-case")!;
+    const basisEl = root.querySelector<HTMLSelectElement>("#docs-basis")!;
+    const durEl = root.querySelector<HTMLSelectElement>("#docs-duration")!;
+    const filEl = root.querySelector<HTMLSelectElement>("#docs-filing")!;
+
+    const render = () => {
+      const state: DocsLabInput = {
+        caseId: caseEl.value,
+        basis: basisEl.value as DocLegalBasis,
+        duration: durEl.value as DocDuration,
+        filing: filEl.value as DocFiling,
+      };
+      states.docs = state;
+      const ev = evaluateDocs(state);
+      const goals = evaluateDocsGoals(state);
+      const c = ev.docCase;
+
+      out.innerHTML = `<div class="laundry-board">
+          <div class="laundry-label-card">
+            <div class="laundry-label-head">
+              <strong>${esc(c.title)}</strong>
+              <small>${esc(c.roleContext)}</small>
+            </div>
+            <ul class="laundry-label-rows">
+              <li><strong>Dokument:</strong> ${esc(c.summary)}</li>
+              <li class="${!ev.basisOk ? "is-decisive" : ""}"><strong>Grundlage:</strong> ${ev.basisOk ? "Korrekt getrennt" : "Noch nicht passend"}</li>
+              <li class="${!ev.durationOk ? "is-decisive" : ""}"><strong>Mindestfrist:</strong> ${ev.durationOk ? "Frist eingehalten" : "Frist prüfen"}</li>
+              <li class="${!ev.filingOk ? "is-decisive" : ""}"><strong>Ablageort:</strong> ${ev.filingOk ? "Passender Ordner" : "Ablage prüfen"}</li>
+            </ul>
+          </div>
+          ${renderDocsSvg(state)}
+        </div>
+        <p class="lab-decisive"><strong>Rechts- &amp; Praxisregel:</strong> ${esc(c.ruleNote)}</p>
+        ${
+          ev.issues.length
+            ? `<ul class="lab-issues">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : `<p class="lab-ok">Rechtsgrundlage, Mindestfrist und Ablageort sind vollständig stimmig gewählt.</p>`
+        }
+        ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
+        ${renderGoals(goals)}`;
+    };
+
+    [caseEl, basisEl, durEl, filEl].forEach((el) => el.addEventListener("change", render));
+    render();
+    return;
+  }
+
+  if (kind === "resilience") {
+    const bEl = root.querySelector<HTMLSelectElement>("#res-backup")!;
+    const pEl = root.querySelector<HTMLSelectElement>("#res-pw")!;
+    const aEl = root.querySelector<HTMLSelectElement>("#res-auth")!;
+    const rEl = root.querySelector<HTMLSelectElement>("#res-rec")!;
+
+    const render = () => {
+      const state: ResilienceLabInput = {
+        backup: bEl.value as BackupStrategy,
+        passwords: pEl.value as PasswordStrategy,
+        auth: aEl.value as AuthStrategy,
+        recovery: rEl.value as RecoveryStrategy,
+      };
+      states.resilience = state;
+      const ev = evaluateResilience(state);
+      const goals = evaluateResilienceGoals(state);
+
+      out.innerHTML = `<div class="laundry-board">
+          <div class="laundry-label-card">
+            <div class="laundry-label-head">
+              <strong>Fiktiver Haushalts-Check (Alex &amp; Sam)</strong>
+              <small>BSI-Verbraucherschutz · 3-2-1-Praxis &amp; Passkeys</small>
+            </div>
+            <ul class="laundry-label-rows">
+              <li class="${!ev.hardwareSafe ? "is-decisive" : ""}"><strong>SSD-Defekt (Hardware):</strong> ${ev.hardwareSafe ? "Kopie vorhanden" : "Totalverlust droht"}</li>
+              <li class="${!ev.ransomwareSafe ? "is-decisive" : ""}"><strong>Ransomware / Sync-Löschung:</strong> ${ev.ransomwareSafe ? "Offline-Kopie schützt" : "Keine vom Netz getrennte Kopie"}</li>
+              <li class="${!ev.phishingSafe ? "is-decisive" : ""}"><strong>Echtzeit-Phishing / Leak:</strong> ${ev.phishingSafe ? "Manager + Passkeys (BSI)" : "Konto gegen Echtzeit-Phishing/Leak angreifbar"}</li>
+              <li class="${!ev.deviceLossSafe ? "is-decisive" : ""}"><strong>Handy-Verlust:</strong> ${ev.deviceLossSafe ? "Getrennt gesichert" : "Kontosperre droht"}</li>
+            </ul>
+          </div>
+          ${renderResilienceSvg(state)}
+        </div>
+        ${
+          ev.issues.length
+            ? `<ul class="lab-issues">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : `<p class="lab-ok">Alle vier Verlustszenarien im fiktiven Setup sind ohne Single Point of Failure abgesichert.</p>`
+        }
+        ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
+        ${renderGoals(goals)}`;
+    };
+
+    [bEl, pEl, aEl, rEl].forEach((el) => el.addEventListener("change", render));
+    render();
+    return;
+  }
+
+  if (kind === "mentalload") {
+    const absEl = root.querySelector<HTMLSelectElement>("#ml-absence")!;
+    const controls = root.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-ml-chain]");
+
+    const render = () => {
+      const chains = {
+        laundry: { ...states.mentalload.chains.laundry },
+        appointments: { ...states.mentalload.chains.appointments },
+        groceries: { ...states.mentalload.chains.groceries },
+        bills: { ...states.mentalload.chains.bills },
+      };
+      controls.forEach((ctrl) => {
+        const cid = ctrl.dataset.mlChain as MentalLoadChainSpec["id"];
+        const field = ctrl.dataset.mlField as
+          | "anticipate"
+          | "identify"
+          | "decide"
+          | "monitor"
+          | "execute"
+          | "hasChecklist";
+        if (field === "hasChecklist") {
+          chains[cid] = { ...chains[cid], hasChecklist: (ctrl as HTMLInputElement).checked };
+        } else {
+          chains[cid] = { ...chains[cid], [field]: ctrl.value as HouseholdOwner };
+        }
+      });
+      const state: MentalLoadLabInput = {
+        absence: absEl.value as AbsenceScenario,
+        chains,
+      };
+      states.mentalload = state;
+      const ev = evaluateMentalLoad(state);
+      const goals = evaluateMentalLoadGoals(state);
+
+      for (const d of ev.diagnoses) {
+        const badge = root.querySelector<HTMLElement>(`#ml-${d.spec.id}-badge`);
+        if (badge) {
+          badge.textContent = d.statusLabel;
+          badge.className = `ml-chain-badge is-${d.status}`;
+        }
+      }
+
+      const gapIssues = ev.diagnoses
+        .filter((d) => d.uncoveredInAbsence && d.uncoveredReason)
+        .map((d) => `${d.spec.title}: ${d.uncoveredReason}`);
+      const backupNotes = ev.diagnoses
+        .filter((d) => d.backupCoveredInAbsence && d.uncoveredReason)
+        .map((d) => `${d.spec.title}: ${d.uncoveredReason}`);
+
+      out.innerHTML = `${renderMentalLoadSvg(state)}
+        <p class="${ev.uncoveredCount === 0 && ev.splitChainsCount === 0 ? "lab-ok" : "lab-decisive"}"><strong>${esc(ev.summary)}</strong></p>
+        ${
+          gapIssues.length
+            ? `<ul class="lab-issues">${gapIssues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+            : ""
+        }
+        ${
+          backupNotes.length
+            ? `<p class="small"><strong>Aktive Vertretung per Checkliste:</strong> ${backupNotes.map((m) => esc(m)).join(" · ")}</p>`
+            : ""
+        }
+        ${ev.notes.length ? `<p class="small">${ev.notes.map((n) => esc(n)).join(" ")}</p>` : ""}
+        ${renderGoals(goals)}`;
+    };
+
+    absEl.addEventListener("change", render);
+    controls.forEach((el) => el.addEventListener("change", render));
     render();
     return;
   }

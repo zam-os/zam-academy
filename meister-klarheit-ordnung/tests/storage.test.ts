@@ -28,7 +28,7 @@ describe("two-tab privacy reset isolation", () => {
     const tab1 = createProgressStore(() => shared);
     const tab2 = createProgressStore(() => shared);
 
-    // Tab 1 completes all 8 lessons at both levels (16 drafts + 8 completions)
+    // Tab 1 completes all lessons at both levels (44 drafts + 22 completions)
     const state1 = tab1.load().progress;
     for (const lesson of LESSONS) {
       state1.quizDone.push(lesson.id);
