@@ -118,7 +118,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · 6–10 Jahre",
         subtitle: "Etappen, Freundschaften & Medienrahmen",
         detail:
-          "Planen und Regeln wachsen stark, doch nach langen Schultagen sind Bewegungspausen nötig. AWMF S2k: 6–9 J. max. 30–45 Min. (ohne freies Internet/Konsole), 9–12 J. max. 45–60 Min. beaufsichtigt.",
+          "Planen und Regeln wachsen stark, doch nach langen Schultagen sind Bewegungspausen nötig. AWMF S2k: 6–9 J. höchstens 30–45 Min. an einzelnen Tagen (ohne freies Internet/Konsole), 9–12 J. höchstens 45–60 Min. täglich beaufsichtigt.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["dev-windows-axis"].ariaLabel)}">
@@ -152,7 +152,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="506" y="99" width="170" height="14" rx="7" class="svg-track"/>
         <rect x="506" y="99" width="128" height="14" rx="7" fill="var(--viz-c)"/>
         <rect x="506" y="124" width="170" height="26" rx="7" fill="var(--viz-c)" opacity="0.18"/>
-        <text x="591" y="141" text-anchor="middle" class="svg-sub-tiny" font-weight="600">AWMF: 30–60 Min. Rahmen</text>
+        <text x="591" y="141" text-anchor="middle" class="svg-sub-tiny" font-weight="600">AWMF: 30–45 / 45–60 Min.</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">6–10 Jahre</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Pausen &amp; geschütztes Netz</text>
       </g>
@@ -171,14 +171,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · Rücken & Bett",
         subtitle: "Immer Rücken-Ablage, leerer Schlafraum",
         detail:
-          "Im 1. Lebensjahr zum Einschlafen immer auf den Rücken legen (feste Matratze, Schlafsack, keine Kissen/Nestchen/losen Decken). Dreht sich das Baby sicher in beide Richtungen, darf es ohne Keile so bleiben (AAP 2022).",
+          "Im 1. Lebensjahr zum Einschlafen immer auf den Rücken legen (feste Matratze, Schlafsack, keine Kissen/Nestchen/losen Decken). Vor sicherem Drehen in beide Richtungen sanft zurückdrehen (BIÖG); erst bei sicherem Drehen in beide Richtungen darf das Baby ohne Keile so bleiben (AAP 2022).",
       },
       {
         id: "climate-co-sleep",
         label: "2 · Klima & Tabus",
-        subtitle: "16–18 °C, kein Mützchen, kein Sofa",
+        subtitle: "BIÖG 18 °C, kein Mützchen, kein Sofa",
         detail:
-          "Kühles Zimmer (~18 °C), Kopf frei (kein Mützchen), rauchfreie Wohnung, Schnuller optional. Niemals auf Sofa/Sessel/Wasserbett; kein Familienbett bei Rauch, Alkohol, Drogen, Medikamenten oder starker Übermüdung.",
+          "Kühles Zimmer (BIÖG-Richtwert 18 °C), Kopf frei (kein Mützchen), rauchfreie Wohnung, Schnuller optional. Eigenes Bett im Elternzimmer auch bei Flaschennahrung; niemals Sofa/Sessel/Wasserbett; kein Familienbett bei Rauch (AAP: auch in der Schwangerschaft), Alkohol, Drogen, Medikamenten oder starker Übermüdung.",
       },
       {
         id: "aasm-routine",
@@ -204,7 +204,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
         <rect x="275" y="78" width="170" height="28" rx="7" fill="var(--viz-b)" opacity="0.2"/>
-        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">16–18 °C · kein Mützchen</text>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">BIÖG 18 °C · kein Mützchen</text>
         <rect x="275" y="116" width="170" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
         <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Sofa · Rauch · Alkohol</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Klima &amp; Ausschlüsse</text>
@@ -315,7 +315,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Risiko vs. Gefahr",
         subtitle: "Klettern üben, Knopfzellen ausschließen",
         detail:
-          "Sichtbare Herausforderungen (Balancieren; Brussoni 2015, teils geringe GRADE-Evidenz mitbedacht) lassen sich üben. Versteckte Gefahren wie Knopfzellen (BfR: bei Verdacht sofort Klinik/112) oder unbewachtes Wasser werden strikt ausgeschlossen.",
+          "Sichtbare Herausforderungen (Balancieren; Brussoni 2015, teils geringe GRADE-Evidenz mitbedacht) lassen sich üben. Versteckte Gefahren wie Knopfzellen (BfR: auch in Nase/Ohr sofort Kinderklinik/Notaufnahme; ESPGHAN: kein Erbrechen auslösen) oder unbewachtes Wasser werden strikt ausgeschlossen.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["play-depth-risk-hazard"].ariaLabel)}">
@@ -375,10 +375,10 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       },
       {
         id: "rct-evidence",
-        label: "2 · Starke Evidenz",
-        subtitle: "19 RCTs (N = 2 594) · früh starten",
+        label: "2 · Solide Evidenz",
+        subtitle: "19 RCTs (N = 2 594) · Dosis zählt",
         detail:
-          "Dowdall et al. (2020) fanden in 19 RCTs konsistente Vorteile für expressiven (d = 0,41) und rezeptiven Wortschatz (d = 0,26) sowie Eltern-Kompetenz (d = 1,01). Mol et al. (2008) zeigen: Früh starten lohnt besonders.",
+          "Dowdall et al. (2020) fanden in 19 RCTs kleine Spracheffekte (expressiv d = 0,41, rezeptiv d = 0,26) und große Effekte auf Eltern-Kompetenz (d = 1,01) — ohne Alterseffekt, aber stark dosisabhängig (geringe Dosis = minimale Wirkung).",
       },
       {
         id: "zero-euro-sofa",
@@ -438,9 +438,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "mov-infant",
         label: "1 · < 1 Jahr",
-        subtitle: "≥ 30 Min. wache Bauchlage (kein 180-Min.-Ziel!)",
+        subtitle: "≥ 30 Min. wache Bauchlage (noch nicht mobil)",
         detail:
-          "WHO (2019): Mehrmals täglich aktive Bodenzeit, davon mindestens 30 Min. wache Bauchlage (Tummy Time) über den Tag — zum Schlafen immer Rückenlage! BIÖG: so viel freie Bewegung wie möglich.",
+          "WHO (2019): Mehrmals täglich aktive Bodenzeit — und für noch nicht mobile Babys mindestens 30 Min. wache Bauchlage (Tummy Time) über den Tag (zum Schlafen immer Rückenlage!). BIÖG (0–3 J.): so viel freie Bewegung wie möglich, ohne feste Minutenzahl.",
       },
       {
         id: "mov-1-4",
@@ -523,7 +523,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Langeweile",
         subtitle: "Kreativitätsraum ohne Handy",
         detail:
-          "Eine kurze Durststrecke von 10–15 Minuten Langeweile ohne sofortige Animation oder Bildschirm (AWMF S2k 027-075) ist der Startpunkt eigener Ideen — und schenkt Eltern echte Pause.",
+          "Eine kurze Durststrecke Langeweile ohne sofortige Animation oder Bildschirm (AWMF S2k 027-075) wird nach Erfahrung oft zum Startpunkt eigener Ideen — und schenkt Eltern echte Pause.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["event-vs-microadventure"].ariaLabel)}">

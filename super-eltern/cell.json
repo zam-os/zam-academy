@@ -281,7 +281,7 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Ein erschöpfter Elternteil spürt nachts beim untröstlich schreienden Baby akuten Kontrollverlust. Wie lautet die vollständige NZFH-Notfallkette gegen Schütteltrauma?",
-          "concept": "Baby sicher ins Gitterbett legen, kurz durchatmen, alle paar Minuten nachschauen, Hilfe holen und bei Verdacht sofort 112 wählen.",
+          "concept": "Baby sicher ablegen, kurz den Raum verlassen, tief durchatmen, alle paar Minuten nachschauen, Hilfe holen und bei Verdacht sofort 112 wählen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
           "materiality": "material",
           "sample_solution": "Das Baby in Rückenlage sicher ins Gitterbett oder auf den freien Boden legen, den Raum kurz verlassen, tief durchatmen, alle paar Minuten nach dem Kind schauen und echte 24/7-Hilfe holen (Partner/in, Vertrauensperson, TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222, 116 117). Bei jedem Verdacht auf Schütteln zählt sofort Kinderklinik oder Notruf 112.",
@@ -412,10 +412,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Wie staffelt die AWMF-S2k-Leitlinie 027-075 die Obergrenzen für Freizeit-Bildschirmzeiten zwischen 3 und 12 Jahren?",
-          "concept": "3–6 J.: max. 30 Min. begleitet an einzelnen Tagen; 6–9 J.: max. 30–45 Min. ohne freies Internet/eigene Konsole; 9–12 J.: max. 45–60 Min., Internet nur beaufsichtigt.",
+          "concept": "3–6 J.: höchstens 30 Min. begleitet an einzelnen Tagen; 6–9 J.: höchstens 30–45 Min. an einzelnen Tagen; 9–12 J.: höchstens 45–60 Min. täglich, Internet nur beaufsichtigt.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
           "materiality": "material",
-          "sample_solution": "Die AWMF-S2k-Leitlinie 027-075 nennt: 3–6 Jahre max. 30 Min. begleitet an einzelnen Tagen; 6–9 Jahre max. 30–45 Min. ohne freien Internetzugang und ohne eigene Spielkonsole; 9–12 Jahre max. 45–60 Min., Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 (besser ab 12) Jahren; abends mindestens 60 Min. vor dem Schlafen aus.",
+          "sample_solution": "Die AWMF-S2k-Leitlinie 027-075 nennt: 3–6 Jahre höchstens 30 Min. begleitet an einzelnen Tagen; 6–9 Jahre höchstens 30–45 Min. an einzelnen Tagen ohne freien Internetzugang und ohne eigene Spielkonsole; 9–12 Jahre höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 (besser ab 12) Jahren; abends mindestens 60 Min. vor dem Schlafen aus.",
           "choice_distractors": [
             {
               "text": "Ab dem Schuleintritt mit 6 Jahren empfiehlt die Leitlinie freien Internetzugang und ein eigenes Smartphone im Kinderzimmer.",
@@ -483,10 +483,10 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Welche Kombination erfüllt die zentralen SIDS-Schutzregeln im 1. Lebensjahr (BIÖG & AAP)?",
-          "concept": "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, 16–18 °C, kein Mützchen, rauchfrei.",
+          "concept": "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, BIÖG-Richtwert 18 °C, kein Mützchen, rauchfrei.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
           "materiality": "material",
-          "sample_solution": "Im 1. Lebensjahr schläft das Baby am sichersten in Rückenlage auf fester Matratze im eigenen Bett im Elternschlafzimmer, im passenden Schlafsack ohne Kissen, Nestchen oder lose Decken, bei 16–18 °C ohne Mützchen und konsequent rauchfrei (Schnuller optional nach etabliertem Stillen).",
+          "sample_solution": "Im 1. Lebensjahr schläft das Baby am sichersten in Rückenlage auf fester Matratze im eigenen Bett im Elternschlafzimmer (ausdrücklich auch bei Flaschennahrung), im passenden Schlafsack ohne Kissen, Nestchen oder lose Decken, bei optimalen 18 °C (BIÖG) ohne Mützchen und konsequent rauchfrei (Schnuller optional nach etabliertem Stillen).",
           "choice_distractors": [
             {
               "text": "Seitenlage mit Bettumrandung (Nestchen), flachem Babykissen, warmer Zimmertemperatur von 23 °C und leichtem Baumwollmützchen.",
@@ -500,7 +500,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, 16–18 °C, kein Mützchen, rauchfrei.",
+              "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, BIÖG-Richtwert 18 °C, kein Mützchen, rauchfrei.",
               "Seitenlage im gepolsterten Bett mit Nestchen, leichter Kinderdecke, Baumwollmützchen und 22 °C Raumtemperatur."
             ],
             "correct_index": 0
@@ -774,11 +774,11 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Was gilt laut BfR sofort, wenn der bloße Verdacht besteht, ein Kind könnte eine Knopfzellen-Batterie verschluckt haben?",
-          "concept": "Sofort in die Kinderklinik fahren oder den Notruf 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
+          "question": "Was gilt sofort bei Verdacht, dass ein Kind eine Knopfzellen-Batterie verschluckt oder in Nase oder Ohr gesteckt hat?",
+          "concept": "Sofort in die Kinderklinik oder Notaufnahme fahren, bei Notfall 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
           "materiality": "material",
-          "sample_solution": "Knopfzellen erzeugen in der feuchten Speiseröhre Strom und können das Gewebe innerhalb weniger Stunden lebensgefährlich verätzen. Deshalb zählt schon bei Verdacht sofort Kinderklinik oder Notruf 112; vorbeugend alle Batteriefächer verschrauben.",
+          "sample_solution": "Knopfzellen erzeugen im feuchten Gewebe Strom und können binnen weniger Stunden schwer verätzen. Das BfR rät schon bei Verdacht (auch in Nase oder Ohr) sofort zur Kinderklinik oder Notaufnahme; bei akuter Notlage zählt Notruf 112, und laut ESPGHAN darf kein Erbrechen ausgelöst werden.",
           "choice_distractors": [
             {
               "text": "Erst 24 Stunden abwarten, ob die Batterie von selbst ausgeschieden wird, und nur bei starken Schmerzen zum Arzt gehen.",
@@ -792,7 +792,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Sofort in die Kinderklinik fahren oder den Notruf 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
+              "Sofort in die Kinderklinik oder Notaufnahme fahren, bei Notfall 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
               "Zunächst ein bis zwei Tage abwarten, ob die Knopfzelle von allein abgeht, und erst bei Fieber handeln."
             ],
             "correct_index": 0
@@ -936,10 +936,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Was zeigen die großen Meta-Analysen von Dowdall et al. (2020) und Mol et al. (2008) zur Wirkung gemeinsamen Vorlesens?",
-          "concept": "19 RCTs zeigen klare Vorteile für Wortschatz und Elternkompetenz; bei Spätstart ab 4–5 Jahren fallen Zusatzgewinne kleiner aus.",
+          "concept": "19 RCTs zeigen kleine Spracheffekte und große Eltern-Effekte ohne Alterseffekt; entscheidend ist ausreichende Dosis statt seltener Einzeltermine.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
           "materiality": "material",
-          "sample_solution": "Über 19 RCTs (1–6 Jahre) belegt Dowdall et al. (2020) solide Effekte auf expressiven (d = 0,41) und rezeptiven Wortschatz (d = 0,26) sowie Vorlese-Kompetenz (d = 1,01). Mol et al. (2008) zeigen zugleich ehrlich, dass Effekte bei 4–5-Jährigen und Kindern mit erhöhtem Sprachrisiko kleiner ausfallen können — frühes, regelmäßiges Beginnen lohnt besonders.",
+          "sample_solution": "Über 19 RCTs (1–6 Jahre) belegt Dowdall et al. (2020) ausdrücklich kleine Effekte auf expressiven (d = 0,41) und rezeptiven Wortschatz (d = 0,26) sowie große Effekte auf die Vorlese-Kompetenz (d = 1,01) — ohne Einfluss des Kindesalters, aber stark dosisabhängig (geringe Dosis brachte minimale Wirkung). Mol et al. (2008) fanden dagegen bei 4–5-Jährigen und Risikogruppen kleinere Zusatzgewinne; verlässliche Regelmäßigkeit zählt am meisten.",
           "choice_distractors": [
             {
               "text": "Vorlesen wirkt erst ab dem fünften Geburtstag nachweisbar; vor dem vierten Lebensjahr sind Bilderbücher noch wirkungslos.",
@@ -1006,11 +1006,11 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Welche Bewegungs-Empfehlung gibt die WHO (2019) für Säuglinge unter 1 Jahr?",
-          "concept": "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage über den Tag — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
+          "question": "Welche Bewegungs-Empfehlung gibt die WHO (2019) für noch nicht mobile Säuglinge unter 1 Jahr?",
+          "concept": "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage für noch nicht mobile Babys — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
           "materiality": "material",
-          "sample_solution": "Für Babys unter 1 Jahr empfiehlt die WHO mehrmals tägliche Bodenbewegung inklusive mindestens 30 Minuten wacher Bauchlage über den Tag und wenig langes Fixieren (max. 1 h am Stück); das 180-Minuten-Ziel startet erst ab 1 Jahr.",
+          "sample_solution": "Für noch nicht mobile Babys unter 1 Jahr empfiehlt die WHO mehrmals tägliche Bodenbewegung inklusive mindestens 30 Minuten wacher Bauchlage über den Tag und wenig langes Fixieren (max. 1 h am Stück); das 180-Minuten-Ziel startet erst ab 1 Jahr.",
           "choice_distractors": [
             {
               "text": "Bereits ab dem dritten Lebensmonat gelten 180 Minuten Gesamtbewegung pro Tag inklusive 60 Minuten anstrengendem Sport.",
@@ -1024,7 +1024,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage über den Tag — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
+              "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage für noch nicht mobile Babys — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
               "Auch für Babys unter 1 Jahr gilt bereits das 180-Minuten-Ziel inklusive 60 Minuten anstrengender Bewegung."
             ],
             "correct_index": 0
@@ -1172,7 +1172,7 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Warum ist der Satz „Mir ist langweilig!“ am Nachmittag kein sofortiger Handlungs-Notfall?",
-          "concept": "Nach einer kurzen Übergangsphase von etwa 10–15 Minuten wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
+          "concept": "Nach einer kurzen Übergangsphase als Erfahrungswert wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
           "materiality": "material",
           "sample_solution": "Wenn Erwachsene das Gefühl ruhig annehmen, ohne sofort Programm oder Smartphone einzuschalten, entdecken Kinder aus eigenen Ideen heraus Bauen, Malen oder Rollenspiel.",
@@ -1189,7 +1189,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Nach einer kurzen Übergangsphase von etwa 10–15 Minuten wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
+              "Nach einer kurzen Übergangsphase als Erfahrungswert wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
               "Langeweile muss sofort innerhalb von zwei Minuten mit neuem Spielzeug oder einem Video beendet werden."
             ],
             "correct_index": 0
@@ -1224,7 +1224,7 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Ein 7-jähriges Kind verlangt bei Regen-Langeweile spontan eine zusätzliche Stunde Video-Zeit. Wie verbindest du Empathie, AWMF S2k 027-075 und Spielimpuls?",
-          "concept": "Gefühl annehmen, beim vereinbarten AWMF-Rahmen von höchstens 30–45 Min. bleiben und einen kurzen analogen Impuls anbieten.",
+          "concept": "Gefühl annehmen, beim vereinbarten AWMF-Rahmen von höchstens 30–45 Min. an einzelnen Tagen bleiben und einen kurzen analogen Impuls anbieten.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
           "materiality": "material",
           "sample_solution": "Verständnis für den zähen Regentag zeigen, ruhig bei der vereinbarten Medienzeit bleiben (kein spontaner Langeweile-Bildschirm nach AWMF S2k 027-075) und zwei konkrete 5-Minuten-Startideen anbieten (z. B. Schatzkarte zeichnen oder Laden-Rollenspiel).",

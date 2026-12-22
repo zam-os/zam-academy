@@ -77,8 +77,8 @@ function handleExternalReset(notify = true): void {
   }
 }
 
-function persist(): boolean {
-  const res = saveProgress(progress);
+function persist(focusedDraftKey: string | null = null): boolean {
+  const res = saveProgress(progress, focusedDraftKey);
   persistent = res.persistent;
   if (res.staleReset) {
     handleExternalReset(true);
@@ -114,6 +114,8 @@ function applyDeepLink(): void {
     view = "lesson";
   } else if (parsed.view) {
     view = parsed.view;
+  } else {
+    view = "path";
   }
 }
 
@@ -507,7 +509,7 @@ function renderReference(): string {
           <tbody>
             ${HELPLINES.map(
               (h) => `<tr>
-                <td><a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(h.name)}</strong></a></td>
+                <td>${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(h.name)}</strong></a>` : `<strong>${esc(h.name)}</strong>`}</td>
                 <td><strong>${esc(h.contact)}</strong></td>
                 <td>${h.is24_7 ? `<strong>24/7</strong> · ${esc(h.availability.replace(/^24\/7\s*/, ""))}` : esc(h.availability)}</td>
                 <td>${esc(h.purpose)}</td>
@@ -613,13 +615,25 @@ function showResetModal(): void {
   const dialog = openNativeDialog(
     "Lokalen Fortschritt zurücksetzen?",
     `<p>Alle Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte in diesem Browserprofil werden gelöscht. Das lässt sich nicht rückgängig machen.</p>
+    <p id="reset-error" class="feedback warn" role="alert" hidden></p>
     <form method="dialog" class="self-actions">
       <button type="submit" value="cancel" class="button secondary" autofocus>Abbrechen</button>
       <button type="button" class="button danger" id="confirm-reset">Alles löschen</button>
     </form>`,
   );
   dialog.querySelector("#confirm-reset")?.addEventListener("click", () => {
-    resetStoredProgress();
+    const ok = resetStoredProgress();
+    if (!ok) {
+      const errEl = dialog.querySelector<HTMLElement>("#reset-error");
+      if (errEl) {
+        errEl.hidden = false;
+        errEl.textContent =
+          "Löschen konnte im lokalen Browserspeicher nicht bestätigt werden. Bitte versuche es erneut oder entferne die Website-Daten manuell über die Browser-Einstellungen.";
+      }
+      const btn = dialog.querySelector<HTMLButtonElement>("#confirm-reset");
+      if (btn) btn.textContent = "Erneut versuchen";
+      return;
+    }
     progress = freshProgress();
     clearTransientUiState();
     dialog.close("delete");
@@ -755,7 +769,9 @@ function bindLessonEvents(): void {
       return;
     }
     progress.drafts[key] = value;
+    progress.draftVersions[key] = (progress.draftVersions[key] ?? 0) + 1;
     progress.writingDone = progress.writingDone.filter((item) => item !== key);
+    delete progress.assessedDrafts[key];
     comparisons.delete(key);
     rubricChecks.delete(key);
     main.querySelector(".model-answer")?.remove();
@@ -765,7 +781,7 @@ function bindLessonEvents(): void {
     if (note) note.textContent = canReviewDraft(value) ? "" : "Schreibe zunächst mindestens 20 Zeichen.";
     const doneMark = main.querySelector("#writing-done");
     if (doneMark) doneMark.textContent = "";
-    persist();
+    persist(key);
   });
 
   main.querySelector("#compare")?.addEventListener("click", () => {
@@ -790,9 +806,11 @@ function bindLessonEvents(): void {
 
   main.querySelector("#accept-writing")?.addEventListener("click", () => {
     const arr = rubricChecks.get(key) ?? [false, false, false];
-    if (!canAcceptSelfAssessment(progress.drafts[key] ?? "", arr)) return;
+    const currentDraft = progress.drafts[key] ?? "";
+    if (!canAcceptSelfAssessment(currentDraft, arr)) return;
     addOnce(progress.writingDone, key);
-    if (!persist()) return;
+    progress.assessedDrafts[key] = currentDraft;
+    if (!persist(key)) return;
     showToast("Eigene Einschätzung gespeichert.", "success");
     render();
   });
@@ -857,7 +875,14 @@ window.addEventListener("storage", (e) => {
     const focusedDraftKey = isEditingDraft
       ? writingKey(progress.activeLessonId, progress.level)
       : null;
+    const prevDrafts = progress.drafts;
     progress = mergeExternalProgress(progress, reloaded.progress, focusedDraftKey);
+    for (const [k, nextText] of Object.entries(progress.drafts)) {
+      if (prevDrafts[k] !== nextText) {
+        comparisons.delete(k);
+        rubricChecks.delete(k);
+      }
+    }
     if (isEditingDraft) {
       updateHeaderProgress();
     } else {

@@ -145,13 +145,13 @@ export const DEV_SCENES: readonly DevScene[] = [
     commonMisconception:
       "„Ein kurzes Video macht das Kind ruhig — sonst stören wir das ganze Lokal.“",
     developmentalReality:
-      "Kleinkinder können selten länger als wenige Minuten stillsitzen. Laut AWMF-S2k-Leitlinie 027-075 (gültig bis Juli 2028) gilt unter 3 Jahren: 0 Min. Bildschirmzeit und niemals Bildschirme zur Beruhigung.",
+      "Kleinkinder können selten länger als wenige Minuten stillsitzen. Laut AWMF-S2k-Leitlinie 027-075 gilt unter 3 Jahren: 0 Min. Bildschirmzeit und niemals Bildschirme zur Beruhigung.",
     expectedNeed: "bewegung-wechsel",
     expectedResponse: "kurze-pause-analog",
     efOrientation: { impulseControl: 22, waiting: 18, perspectiveTaking: 18, planning: 15 },
     screenPressure: true,
     screenAnchor:
-      "AWMF S2k 027-075 (gültig bis Juli 2028): Unter 3 Jahren 0 Min. Bildschirmzeit — keine Beruhigung per Smartphone oder Tablet.",
+      "AWMF S2k 027-075: Unter 3 Jahren 0 Min. Bildschirmzeit — keine Beruhigung per Smartphone oder Tablet.",
   },
   {
     id: "noah-3j-teilen",
@@ -198,13 +198,13 @@ export const DEV_SCENES: readonly DevScene[] = [
     commonMisconception:
       "„Entweder ich gebe nach oder ich streiche als Strafe morgen den ganzen Spielplatz.“",
     developmentalReality:
-      "Wechsel aus stark reizenden Bildschirm-Inhalten überfordern die junge Selbstregulation. Laut AWMF S2k 027-075 (gültig bis Juli 2028) gelten für 3–6 Jahre max. 30 Min. begleitet an einzelnen Tagen — nie als Belohnung oder Bestrafung.",
+      "Wechsel aus stark reizenden Bildschirm-Inhalten überfordern die junge Selbstregulation. Laut AWMF S2k 027-075 gelten für 3–6 Jahre höchstens 30 Min. begleitet an einzelnen Tagen — nie als Belohnung oder Bestrafung.",
     expectedNeed: "co-regulation",
     expectedResponse: "ruhe-grenze",
     efOrientation: { impulseControl: 52, waiting: 48, perspectiveTaking: 55, planning: 45 },
     screenPressure: true,
     screenAnchor:
-      "AWMF S2k 027-075 (gültig bis Juli 2028): 3–6 Jahre max. 30 Min. begleitet an einzelnen Tagen; nie zur Beruhigung, Belohnung oder Bestrafung.",
+      "AWMF S2k 027-075: 3–6 Jahre höchstens 30 Min. begleitet an einzelnen Tagen; nie zur Beruhigung, Belohnung oder Bestrafung.",
   },
   {
     id: "lina-7j-hausaufgaben",
@@ -234,13 +234,13 @@ export const DEV_SCENES: readonly DevScene[] = [
     commonMisconception:
       "„Wenn ich jetzt streng bleibe, grenze ich mein Kind aus — oder ich verbiete pauschal alles Digitale.“",
     developmentalReality:
-      "Dazugehören ist mit 9 Jahren ein starkes soziales Bedürfnis, aber Risikoeinschätzung im Netz reift erst langsam. AWMF S2k 027-075 (gültig bis Juli 2028): 6–9 J. max. 30–45 Min. ohne freien Internetzugang/eigene Konsole; 9–12 J. max. 45–60 Min., Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 (besser ab 12).",
+      "Dazugehören ist mit 9 Jahren ein starkes soziales Bedürfnis, aber Risikoeinschätzung im Netz reift erst langsam. AWMF S2k 027-075: 6–9 J. höchstens 30–45 Min. an einzelnen Tagen ohne freien Internetzugang und ohne eigene Konsole; 9–12 J. höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 (besser ab 12).",
     expectedNeed: "soziale-uebung",
     expectedResponse: "begleiten-abwechseln",
     efOrientation: { impulseControl: 78, waiting: 76, perspectiveTaking: 82, planning: 72 },
     screenPressure: true,
     screenAnchor:
-      "AWMF S2k 027-075 (gültig bis Juli 2028): 6–9 J. max. 30–45 Min. (kein freies Internet/eigene Konsole < 9 J.); 9–12 J. max. 45–60 Min., Internet nur beaufsichtigt.",
+      "AWMF S2k 027-075: 6–9 J. höchstens 30–45 Min. an einzelnen Tagen (kein freies Internet/eigene Konsole < 9 J.); 9–12 J. höchstens 45–60 Min. täglich, Internet nur beaufsichtigt.",
   },
 ];
 
@@ -276,7 +276,7 @@ export function evaluateDevCompass(state: DevCompassState): DevCompassEvaluation
     );
   } else if (state.chosenResponse === "bildschirm-beruhigung") {
     issues.push(
-      "Bildschirme zur Beruhigung oder Ablenkung sind laut AWMF-S2k-Leitlinie 027-075 (gültig bis Juli 2028) in keinem Kindesalter geeignet — besonders unter 3 Jahren gilt: 0 Min. Bildschirmzeit.",
+      "Bildschirme zur Beruhigung oder Ablenkung sind laut AWMF-S2k-Leitlinie 027-075 in keinem Kindesalter geeignet — besonders unter 3 Jahren gilt: 0 Min. Bildschirmzeit.",
     );
   } else if (!responseCorrect) {
     issues.push(

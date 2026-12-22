@@ -59,38 +59,41 @@ export interface PlayLeisureEvaluation {
   readonly guidelinesMet: boolean;
   readonly domains: readonly string[];
   readonly ideas: readonly PlayIdea[];
-  readonly notes: readonly string[];
+  /** Actionable warnings when guidelines are not yet met or commercial event is selected. */
+  readonly warnings: readonly string[];
+  /** Supportive positive tips (never shown as amber warning banners). */
+  readonly tips: readonly string[];
   readonly goals: readonly { readonly id: string; readonly label: string; readonly done: boolean }[];
 }
 
 export const PLAY_AGE_SPECS: readonly PlayAgeSpec[] = [
   {
     key: "6m",
-    label: "6 Monate (Mika)",
-    childName: "Mika (6 Monate)",
+    label: "6 Monate (Mika · noch nicht mobil)",
+    childName: "Mika (6 Monate, noch nicht mobil)",
     isInfant: true,
     biogTotalMin: null,
-    biogTotalLabel: "So viel freie Bodenbewegung wie möglich (wenig sitzen/fixieren)",
+    biogTotalLabel: "BIÖG (0–3 J.): so viel freie Bodenbewegung wie möglich (ohne feste Minutenzahl)",
     biogMvpaMin: 0,
     whoTotalMin: null,
     whoTummyTimeMin: 30,
     whoMvpaMin: 0,
     summaryRule:
-      "Säugling (< 1 J.): WHO empfiehlt mehrmals täglich aktive Bodenzeit, davon ≥ 30 Min. wache Bauchlage (Tummy Time); das 180-Min.-Ziel gilt erst ab 1 Jahr.",
+      "Säugling (< 1 J., noch nicht mobil): WHO empfiehlt mehrmals täglich aktive Bodenzeit, davon ≥ 30 Min. wache Bauchlage (Tummy Time); das 180-Min.-Ziel gilt erst ab 1 Jahr. BIÖG (0–3 J.) nennt bewusst keine feste Minutenzahl, sondern so viel freie Bewegung wie möglich.",
   },
   {
     key: "2y",
     label: "2 Jahre (Mika)",
     childName: "Mika (2 Jahre)",
     isInfant: false,
-    biogTotalMin: 180,
-    biogTotalLabel: "BIÖG (0–3 J.): so viel Bewegung wie möglich · WHO (1–2 J.): ≥ 180 Min. gesamt",
+    biogTotalMin: null,
+    biogTotalLabel: "BIÖG (0–3 J.): so viel freie Bewegung wie möglich · WHO (1–2 J.): ≥ 180 Min. gesamt",
     biogMvpaMin: 0,
     whoTotalMin: 180,
     whoTummyTimeMin: null,
     whoMvpaMin: 0,
     summaryRule:
-      "Kleinkind (2 J.): WHO ≥ 180 Min. Gesamtbewegung verschiedener Intensitäten über den Tag; BIÖG (0–3 J.) rät zu so viel freier Alltagsbewegung wie möglich.",
+      "Kleinkind (2 J.): WHO empfiehlt ≥ 180 Min. Gesamtbewegung verschiedener Intensitäten über den Tag; BIÖG (0–3 J.) nennt keine feste Minutenzahl, sondern so viel freie Alltagsbewegung wie möglich.",
   },
   {
     key: "4y",
@@ -182,31 +185,32 @@ export function evaluatePlayLeisure(state: PlayLeisureState): PlayLeisureEvaluat
   let overstimulation: "niedrig" | "mittel" | "hoch" = "niedrig";
   const domains: string[] = [];
   const ideas: PlayIdea[] = [];
-  const notes: string[] = [];
+  const warnings: string[] = [];
+  const tips: string[] = [];
 
   if (state.planMode === "commercial-event") {
     costEuro = state.socialMode === "multi-family" ? 65 : 55;
     overstimulation = "hoch";
-    // Commercial indoor park / mall event: lots of waiting/driving, burst noise, little calm free play
+    // Simplified illustrative model assumption (not measured data): commercial indoor/event outing
     if (age.isInfant) {
       totalMovementMin = 25;
       tummyTimeMin = 10;
       mvpaMin = 0;
-      notes.push(
-        "Laute Konsum-Events bedeuten für Babys viel Zeit im Kinderwagen/Autositz statt freier Boden- und Bauchlage — hohe Reizlast bei wenig Entwicklungsgewinn.",
+      warnings.push(
+        "Modellannahme (Beispiel-Ausflug): Laute Konsum-Events bedeuten für noch nicht mobile Babys oft viel Zeit im Kinderwagen/Autositz statt freier Bauchlage — hohe Reizlast bei wenig Bodenzeit.",
       );
     } else {
       totalMovementMin = 65;
       mvpaMin = 25;
-      notes.push(
-        "Teure Event-Ausflüge (z. B. Indoor-Park + Gastronomie, ~55–65 €) enthalten oft lange Anfahrt, Lautstärke und Wartezeiten — sie erzeugen häufig Überreizung und Eltern-Erschöpfung statt entspannter Bindung.",
+      warnings.push(
+        "Modellannahme (Beispiel-Ausflug): Ein Indoor-Park oder Freizeit-Event (~55–65 €) kann Bewegungsschübe liefern, bringt aber oft Anfahrt, Wartezeit, Lautstärke und hohe Kosten — im vereinfachten Modell bleiben aktive Gesamtzeit und Erholung hinter einem ruhigen 0-€-Mix zurück.",
       );
     }
     ideas.push({
-      form: "Konsum-Event (Vergleich)",
+      form: "Konsum-Event (Modellvergleich)",
       title: "Gekauftes Freizeit-Event statt 0-€-Spielraum",
       description:
-        "Hohe Kosten, viel Geräuschkulisse und feste Bespaßung lassen wenig Raum für eigene Spielideen. Wechsle auf „0-€-Spiel- & Natur-Mix“, um kostenfreie, tiefere Alternativen zusammenzustellen.",
+        "Vereinfachte Vergleichsannahme: Hohe Eintrittskosten, Geräuschkulisse und feste Bespaßung belasten Budget und Nerven. Wechsle auf „0-€-Spiel- & Natur-Mix“, um kostenfreie, alltagsnahe Bausteine zu kombinieren.",
     });
   } else {
     costEuro = 0;
@@ -338,21 +342,22 @@ export function evaluatePlayLeisure(state: PlayLeisureState): PlayLeisureEvaluat
             : "niedrig";
 
     if (activeBlockCount === 0) {
-      notes.push(
+      warnings.push(
         "Wähle mindestens einen Spiel- oder Bewegungsbaustein aus, um einen kostenfreien Tag zusammenzustellen.",
       );
     } else if (state.socialMode === "multi-family" && state.parentEnergy === "low") {
-      notes.push(
+      tips.push(
         "Stark für müde Eltern: Wenn mehrere Familien zusammenkommen, tragen sich Spiel und Bewegung gegenseitig — ohne teure Animation.",
       );
     }
   }
 
-  // Evaluate BIÖG & WHO strictly separately!
+  // Evaluate BIÖG & WHO strictly separately (BIÖG 0–3 J. is qualitative, never a fixed minute count!)
   const biogMet = age.isInfant
-    ? totalMovementMin >= 60
-    : (age.biogTotalMin === null || totalMovementMin >= age.biogTotalMin) &&
-      mvpaMin >= age.biogMvpaMin;
+    ? state.planMode === "zero-euro-mix" && b.movementNature
+    : age.biogTotalMin === null
+      ? state.planMode === "zero-euro-mix" && activeBlockCount > 0 && b.movementNature
+      : totalMovementMin >= age.biogTotalMin && mvpaMin >= age.biogMvpaMin;
 
   const whoTotalOrTummyMet = age.isInfant
     ? tummyTimeMin >= (age.whoTummyTimeMin ?? 30)
@@ -363,17 +368,23 @@ export function evaluatePlayLeisure(state: PlayLeisureState): PlayLeisureEvaluat
 
   if (state.planMode === "zero-euro-mix" && activeBlockCount > 0) {
     if (!whoTotalOrTummyMet && age.isInfant) {
-      notes.push(
-        `Für 6 Monate empfiehlt die WHO mindestens ${age.whoTummyTimeMin} Min. wache Bauchlage über den Tag — aktiviere „Bewegung & Natur (Bodenzeit)“.`,
+      warnings.push(
+        `Für noch nicht mobile Babys (< 1 J.) empfiehlt die WHO mindestens ${age.whoTummyTimeMin} Min. wache Bauchlage über den Tag — aktiviere „Bewegung & Natur (Bodenzeit)“.`,
       );
-    } else if (!biogMet || !whoTotalOrTummyMet) {
-      notes.push(
-        `Die Gesamtbewegung (${totalMovementMin} Min.) reicht für ${age.childName} noch nicht an die Tagesempfehlung heran — kombiniere Bewegung/Natur mit aktivem Spiel oder einer zweiten Familie.`,
+    } else if (!whoTotalOrTummyMet && age.whoTotalMin !== null) {
+      warnings.push(
+        `Die geschätzte Gesamtbewegung (${totalMovementMin} Min., Modellannahme) liegt noch unter dem WHO-Ziel von ${age.whoTotalMin} Min. für ${age.childName} (BIÖG nennt für 0–3 J. qualitativ „so viel wie möglich“).`,
+      );
+    } else if (!biogMet) {
+      warnings.push(
+        age.biogTotalMin !== null
+          ? `Die geschätzte Gesamtbewegung (${totalMovementMin} Min., Modellannahme) liegt noch unter der BIÖG-Tagesempfehlung (${age.biogTotalMin} Min.) für ${age.childName}.`
+          : `Für ${age.childName} rät das BIÖG zu möglichst viel freier Alltagsbewegung — aktiviere „Bewegung & Natur“.`,
       );
     }
     if (!whoMvpaMet) {
-      notes.push(
-        `Die intensive Spiel- und Bewegungszeit (MVPA: ${mvpaMin} Min.) liegt noch unter dem WHO-Ziel von ${age.whoMvpaMin} Min. — Bewegung/Natur plus Kooperations- oder Fangspiel schließt die Lücke.`,
+      warnings.push(
+        `Die geschätzte intensive Spiel- und Bewegungszeit (MVPA: ${mvpaMin} Min., Modellannahme) liegt noch unter dem WHO-Ziel von ${age.whoMvpaMin} Min. — Bewegung/Natur plus Kooperations- oder Fangspiel schließt die Lücke.`,
       );
     }
   }
@@ -382,7 +393,7 @@ export function evaluatePlayLeisure(state: PlayLeisureState): PlayLeisureEvaluat
     {
       id: "infant-tummy-zero-euro",
       label:
-        "Für das 6-Monate-Baby einen ruhigen 0-€-Tag planen, der die WHO-Vorgabe für wache Bauchlage (≥ 30 Min.) erreicht",
+        "Für das noch nicht mobile 6-Monate-Baby einen ruhigen 0-€-Tag planen, der die WHO-Vorgabe für wache Bauchlage (≥ 30 Min.) erreicht",
       done:
         state.ageKey === "6m" &&
         state.planMode === "zero-euro-mix" &&
@@ -427,7 +438,8 @@ export function evaluatePlayLeisure(state: PlayLeisureState): PlayLeisureEvaluat
     guidelinesMet,
     domains,
     ideas,
-    notes,
+    warnings,
+    tips,
     goals,
   };
 }

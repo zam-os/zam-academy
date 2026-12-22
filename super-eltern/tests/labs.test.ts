@@ -23,45 +23,42 @@ import {
 } from "../src/models/sleep-sids-lab";
 
 describe("Hauptlabor 1a: Alters- & Bedürfnis-Kompass (0–10 Jahre)", () => {
-  it("starts with no goal reached and renders live SVG", () => {
+  it("starts with no goal reached and renders live SVG with transparent qualitative label", () => {
     const ev = evaluateDevCompass(DEV_COMPASS_INITIAL);
     expect(ev.goals).toHaveLength(3);
     expect(ev.goals.every((g) => !g.done)).toBe(true);
     const html = labHtml("dev-compass", initialLabStates());
     expect(html).toContain("<svg");
-    expect(html).not.toContain("lab-ok");
+    expect(html).toContain("Eigene qualitative Veranschaulichung");
+    expect(html).not.toContain('class="lab-ok"');
   });
 
-  it("proves every goal reachable and rejects harsh punishment or calming screens on all 8 scenes", () => {
-    // Goal 1: Toddler scene + reality check
-    const g1 = evaluateDevCompass({
+  it("proves every goal reachable (reaching 3/3 across scenes) and rejects harsh punishment or calming screens", () => {
+    const states = initialLabStates();
+
+    states.devCompass = {
       sceneId: "mika-20m-becher",
       chosenNeed: "co-regulation",
       chosenResponse: "ruhe-grenze",
       showRealityCheck: true,
-    });
-    expect(g1.allOk).toBe(true);
-    expect(g1.goals[0].done).toBe(true);
+    };
+    expect(labHtml("dev-compass", states)).toContain("Experimentierziele (1 / 3 erreicht)");
 
-    // Goal 2: Screen-pressure scene solved according to AWMF S2k
-    const g2 = evaluateDevCompass({
+    states.devCompass = {
       sceneId: "mika-2j-restaurant",
       chosenNeed: "bewegung-wechsel",
       chosenResponse: "kurze-pause-analog",
       showRealityCheck: false,
-    });
-    expect(g2.allOk).toBe(true);
-    expect(g2.goals[1].done).toBe(true);
+    };
+    expect(labHtml("dev-compass", states)).toContain("Experimentierziele (2 / 3 erreicht)");
 
-    // Goal 3: Primary-school EF scene
-    const g3 = evaluateDevCompass({
+    states.devCompass = {
       sceneId: "lina-7j-hausaufgaben",
       chosenNeed: "bewegung-wechsel",
       chosenResponse: "kurze-pause-analog",
       showRealityCheck: false,
-    });
-    expect(g3.allOk).toBe(true);
-    expect(g3.goals[2].done).toBe(true);
+    };
+    expect(labHtml("dev-compass", states)).toContain("Experimentierziele (3 / 3 erreicht)");
 
     // Safety invariant across all 8 scenes: punishment or screen-calming NEVER passes
     for (const scene of DEV_SCENES) {
@@ -93,7 +90,8 @@ describe("Hauptlabor 1b: Schlaf- & SIDS-Sicherheits-Prüfstand (0–10 Jahre)", 
     expect(html).not.toContain("✓ Alle Schutzregeln eingehalten");
   });
 
-  it("proves all 3 goals reachable and cleanly separates initial supine placement from rolling both ways", () => {
+  it("tracks 3/3 goals cumulatively across profiles while keeping live safety verdict strictly bound to current inputs", () => {
+    const states = initialLabStates();
     const safe5m: SleepSidsState = {
       ageProfileId: "mika-5m",
       initialPlacement: "supine",
@@ -107,40 +105,74 @@ describe("Hauptlabor 1b: Schlaf- & SIDS-Sicherheits-Prüfstand (0–10 Jahre)", 
       plannedSleepHours: 14,
       eveningRoutine: "calm-screenfree-3-step",
     };
-    const ev1 = evaluateSleepSids(safe5m);
-    expect(ev1.allOk).toBe(true);
-    expect(ev1.goals[0].done).toBe(true);
 
-    // 8-month-old who rolls both ways: MUST still be placed supine, no wedges, leave-if-rolls-both-ways
-    const safe8m: SleepSidsState = { ...safe5m, ageProfileId: "mika-8m" };
-    const ev2 = evaluateSleepSids(safe8m);
-    expect(ev2.allOk).toBe(true);
-    expect(ev2.goals[1].done).toBe(true);
+    // Goal 1 (5m): reaches 1/3 and shows pre-rolling BIÖG advice
+    states.sleepSids = { ...safe5m };
+    const html1 = labHtml("sleep-sids", states);
+    expect(html1).toContain("Experimentierziele (1 / 3 erreicht)");
+    expect(html1).toContain("sanft wieder auf den Rücken drehen");
 
-    // Even if 8m rolls both ways, initial prone placement MUST fail hard!
-    const badProne8m = evaluateSleepSids({ ...safe8m, initialPlacement: "prone" });
+    // Goal 2 (8m rolling both ways): reaches 2/3
+    states.sleepSids = { ...safe5m, ageProfileId: "mika-8m" };
+    const html2 = labHtml("sleep-sids", states);
+    expect(html2).toContain("Experimentierziele (2 / 3 erreicht)");
+
+    // Goal 3 (8y school child): reaches 3/3!
+    states.sleepSids = { ...safe5m, ageProfileId: "lina-8j", roomTempC: 19, plannedSleepHours: 10 };
+    const html3 = labHtml("sleep-sids", states);
+    expect(html3).toContain("Experimentierziele (3 / 3 erreicht)");
+
+    // Switching back to an UNSAFE 5m state keeps reached 3/3 counter SEPARATE from live red hazard verdict!
+    states.sleepSids = { ...safe5m, initialPlacement: "prone" };
+    const htmlUnsafe = labHtml("sleep-sids", states);
+    expect(htmlUnsafe).toContain("Experimentierziele (3 / 3 erreicht)");
+    expect(htmlUnsafe).toContain('class="lab-issues"');
+    expect(htmlUnsafe).not.toContain('class="lab-ok"');
+    expect(htmlUnsafe).not.toContain("✓ Alle Schutzregeln eingehalten");
+
+    // Even if 8m rolls both ways, initial prone placement or wedges MUST fail hard
+    const badProne8m = evaluateSleepSids({ ...safe5m, ageProfileId: "mika-8m", initialPlacement: "prone" });
     expect(badProne8m.allOk).toBe(false);
     expect(badProne8m.statusLevel).toBe("hazard");
-    expect(badProne8m.goals[1].done).toBe(false);
-
-    // Even if 8m is placed supine, blocking wedges MUST fail hard!
-    const badWedge8m = evaluateSleepSids({ ...safe8m, rollResponse: "add-wedges-to-block" });
+    const badWedge8m = evaluateSleepSids({
+      ...safe5m,
+      ageProfileId: "mika-8m",
+      rollResponse: "add-wedges-to-block",
+    });
     expect(badWedge8m.allOk).toBe(false);
     expect(badWedge8m.statusLevel).toBe("hazard");
-
-    // Goal 3: 8-year-old school child AASM 9–12 h + calm screen-free routine
-    const safe8j: SleepSidsState = {
-      ...safe5m,
-      ageProfileId: "lina-8j",
-      roomTempC: 19,
-      plannedSleepHours: 10,
-    };
-    const ev3 = evaluateSleepSids(safe8j);
-    expect(ev3.allOk).toBe(true);
-    expect(ev3.goals[2].done).toBe(true);
   });
 
-  it("enforces exhaustive infant SIDS safety invariants & never renders green when !allOk", () => {
+  it("never gives unwarranted reassurance for bed sharing (parent-bed-no-risk)", () => {
+    const states = initialLabStates();
+    states.sleepSids = {
+      ageProfileId: "mika-5m",
+      initialPlacement: "supine",
+      rollResponse: "leave-if-rolls-both-ways",
+      sleepPlace: "parent-bed-no-risk",
+      bedding: "sleep-sack-clear",
+      roomTempC: 18,
+      wearingHat: false,
+      smokeFree: true,
+      pacifierOffered: false,
+      plannedSleepHours: 14,
+      eveningRoutine: "calm-screenfree-3-step",
+    };
+    const ev = evaluateSleepSids(states.sleepSids);
+    expect(ev.allOk).toBe(false);
+    expect(ev.statusLevel).toBe("caution");
+    expect(ev.statusText).not.toContain("Keine akute Gefahr");
+    expect(ev.statusText).toContain("Erhöhtes Risiko im Elternbett");
+    expect(ev.statusText).toContain("eigenes Babybett");
+
+    const cautionHtml = labHtml("sleep-sids", states);
+    expect(cautionHtml).toContain("lab-caution");
+    expect(cautionHtml).not.toContain('class="lab-ok"');
+    expect(cautionHtml).not.toContain("Keine akute Gefahr");
+    expect(cautionHtml).toContain("Erhöhtes Risiko im Elternbett");
+  });
+
+  it("enforces exhaustive infant SIDS safety invariants across > 5 000 Cartesian states", () => {
     const placements: InitialPlacement[] = ["supine", "side", "prone"];
     const rolls: RollResponse[] = ["leave-if-rolls-both-ways", "flip-back-every-minute", "add-wedges-to-block"];
     const places: SleepPlace[] = ["own-crib-parent-room", "parent-bed-no-risk", "parent-bed-risk", "sofa-armchair"];
@@ -205,35 +237,21 @@ describe("Hauptlabor 1b: Schlaf- & SIDS-Sicherheits-Prüfstand (0–10 Jahre)", 
       }
     }
     expect(checked).toBeGreaterThan(5000);
-
-    // Also confirm rendered HTML never shows green .lab-ok on caution or hazard states
-    const states = initialLabStates();
-    states.sleepSids = {
-      ageProfileId: "mika-5m",
-      initialPlacement: "supine",
-      rollResponse: "leave-if-rolls-both-ways",
-      sleepPlace: "parent-bed-no-risk",
-      bedding: "sleep-sack-clear",
-      roomTempC: 18,
-      wearingHat: false,
-      smokeFree: true,
-      pacifierOffered: false,
-      plannedSleepHours: 14,
-      eveningRoutine: "calm-screenfree-3-step",
-    };
-    const cautionHtml = labHtml("sleep-sids", states);
-    expect(cautionHtml).toContain("lab-caution");
-    expect(cautionHtml).not.toContain('class="lab-ok"');
-    expect(cautionHtml).not.toContain("✓ Alle Schutzregeln eingehalten");
   });
 });
 
 describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
-  it("uses exact fixed child ages, separates total movement from MVPA, and never starts with goals met", () => {
+  it("uses exact fixed child ages, specifies not-yet-mobile for < 1 y, keeps BIÖG 0–3 qualitative and labels model assumptions", () => {
     expect(PLAY_AGE_SPECS.map((a) => a.key)).toEqual(["6m", "2y", "4y", "5y", "7y", "9y"]);
     const infantSpec = PLAY_AGE_SPECS.find((a) => a.key === "6m")!;
     expect(infantSpec.whoTotalMin).toBeNull();
+    expect(infantSpec.biogTotalMin).toBeNull();
     expect(infantSpec.whoTummyTimeMin).toBe(30);
+    expect(infantSpec.label).toContain("noch nicht mobil");
+
+    const twoY = PLAY_AGE_SPECS.find((a) => a.key === "2y")!;
+    expect(twoY.biogTotalMin).toBeNull();
+    expect(twoY.whoTotalMin).toBe(180);
 
     const fourY = PLAY_AGE_SPECS.find((a) => a.key === "4y")!;
     const fiveY = PLAY_AGE_SPECS.find((a) => a.key === "5y")!;
@@ -251,10 +269,13 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
 
     const html = labHtml("play-leisure", initialLabStates());
     expect(html).toContain("<svg");
+    expect(html).toContain("Vereinfachte Modellannahmen");
   });
 
-  it("proves all 3 goals reachable for 0 € across infant, Kita (4y) and multi-family school low-energy days", () => {
-    // Goal 1: 6-month-old Tummy Time ≥ 30 Min. for 0 €
+  it("reaches 3/3 cumulatively across profiles and renders green .lab-ok (not amber warning) when Goal 3 is achieved", () => {
+    const states = initialLabStates();
+
+    // Goal 1: 6-month-old (not yet mobile) Tummy Time ≥ 30 Min. for 0 €
     const g1: PlayLeisureState = {
       ageKey: "6m",
       weather: "indoor",
@@ -269,11 +290,10 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
         dialogicReading: true,
       },
     };
-    const ev1 = evaluatePlayLeisure(g1);
-    expect(ev1.costEuro).toBe(0);
-    expect(ev1.tummyTimeMin).toBeGreaterThanOrEqual(30);
-    expect(ev1.guidelinesMet).toBe(true);
-    expect(ev1.goals[0].done).toBe(true);
+    states.playLeisure = g1;
+    const html1 = labHtml("play-leisure", states);
+    expect(html1).toContain("Experimentierziele (1 / 3 erreicht)");
+    expect(html1).toContain('class="lab-ok"');
 
     // Goal 2: 4-year-old ≥ 180 Min. total AND ≥ 60 Min. MVPA for 0 €
     const g2: PlayLeisureState = {
@@ -290,14 +310,12 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
         dialogicReading: false,
       },
     };
-    const ev2 = evaluatePlayLeisure(g2);
-    expect(ev2.costEuro).toBe(0);
-    expect(ev2.totalMovementMin).toBeGreaterThanOrEqual(180);
-    expect(ev2.mvpaMin).toBeGreaterThanOrEqual(60);
-    expect(ev2.guidelinesMet).toBe(true);
-    expect(ev2.goals[1].done).toBe(true);
+    states.playLeisure = g2;
+    const html2 = labHtml("play-leisure", states);
+    expect(html2).toContain("Experimentierziele (2 / 3 erreicht)");
+    expect(html2).toContain('class="lab-ok"');
 
-    // Goal 3: 7- or 9-year-old, multi-family, low parent energy, coop/roleplay, 0 €
+    // Goal 3: 7-year-old, multi-family, low parent energy, coop/roleplay, 0 € — MUST render green .lab-ok!
     const g3: PlayLeisureState = {
       ageKey: "7y",
       weather: "rain",
@@ -312,11 +330,13 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
         dialogicReading: false,
       },
     };
+    states.playLeisure = g3;
     const ev3 = evaluatePlayLeisure(g3);
-    expect(ev3.costEuro).toBe(0);
-    expect(ev3.totalMovementMin).toBeGreaterThanOrEqual(90);
-    expect(ev3.mvpaMin).toBeGreaterThanOrEqual(60);
-    expect(ev3.guidelinesMet).toBe(true);
-    expect(ev3.goals[2].done).toBe(true);
+    expect(ev3.warnings).toEqual([]);
+    expect(ev3.tips.length).toBeGreaterThan(0);
+    const html3 = labHtml("play-leisure", states);
+    expect(html3).toContain("Experimentierziele (3 / 3 erreicht)");
+    expect(html3).toContain('class="lab-ok"');
+    expect(html3).not.toContain('class="lab-caution"');
   });
 });

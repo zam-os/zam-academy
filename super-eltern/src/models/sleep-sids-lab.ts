@@ -57,7 +57,7 @@ export const SLEEP_AGE_PROFILES: readonly SleepAgeProfile[] = [
     aasmMaxH: 16,
     aasmBandLabel: "AASM 4–12 Mon.: 12–16 h (inkl. Tagschlaf)",
     developmentalHint:
-      "Im 1. Lebensjahr gelten alle SIDS-Schutzregeln uneingeschränkt: Einschlaf-Ablage immer auf dem Rücken, fester Untergrund im eigenen Bett im Elternzimmer, Schlafsack, ~18 °C, kein Mützchen, rauchfrei.",
+      "Im 1. Lebensjahr gelten alle SIDS-Schutzregeln uneingeschränkt: Einschlaf-Ablage immer auf dem Rücken, fester Untergrund im eigenen Bett im Elternzimmer, Schlafsack, BIÖG-Richtwert 18 °C, kein Mützchen, rauchfrei. Solange sich das Baby noch nicht sicher in beide Richtungen dreht: wenn es im Schlaf auf den Bauch rollt, sanft wieder auf den Rücken drehen (BIÖG) — niemals Keile oder Kissen verwenden.",
   },
   {
     id: "mika-8m",
@@ -170,7 +170,9 @@ export function evaluateSleepSids(state: SleepSidsState): SleepSidsEvaluation {
         );
       }
     } else {
-      positives.push("Keine riskanten Lagerungskeile oder Fixierhilfen im Bett.");
+      positives.push(
+        "Vor dem sicheren Drehen in beide Richtungen (5 Monate): Keine Keile nutzen; rollt das Baby im Schlaf auf den Bauch, sanft wieder auf den Rücken drehen (BIÖG).",
+      );
     }
 
     // 3. Schlafplatz & Familienbett-Ausschlussregeln
@@ -180,11 +182,11 @@ export function evaluateSleepSids(state: SleepSidsState): SleepSidsEvaluation {
       );
     } else if (state.sleepPlace === "parent-bed-risk") {
       hazards.push(
-        "Familienbett-Ausschlussregel verletzt: Bei Rauchen, Alkohol, Drogen, müde machenden Medikamenten oder starker Übermüdung darf ein Baby niemals im Elternbett schlafen (BIÖG / AAP).",
+        "Familienbett-Ausschlussregel verletzt: Bei Rauchen (auch in der Schwangerschaft nach AAP), Alkohol, Drogen, müde machenden Medikamenten oder starker Übermüdung darf ein Baby niemals im Elternbett schlafen (BIÖG / AAP).",
       );
     } else if (state.sleepPlace === "parent-bed-no-risk") {
       cautions.push(
-        "BIÖG und AAP empfehlen im 1. Lebensjahr als sichersten Schlafplatz das eigene Babybett mit fester Matratze im Elternschlafzimmer (ohne schwere Erwachsenendecken und Ritzen).",
+        "Erhöhtes Risiko im Elternbett: Im 1. Lebensjahr empfehlen BIÖG und AAP ein eigenes Babybett mit fester Matratze im Elternschlafzimmer — diese Eingaben können Risiken im Elternbett (z. B. weiche Matratze, Erwachsenendecken, Ritzen, Frühgeburtlichkeit oder Flaschennahrung) nicht sicher ausschließen.",
       );
     } else {
       positives.push("Eigenes Babybett mit fester Matratze im Elternschlafzimmer (sicherster Standard).");
@@ -206,18 +208,20 @@ export function evaluateSleepSids(state: SleepSidsState): SleepSidsEvaluation {
     // 5. Raumtemperatur & Mützchen (Überwärmungsschutz)
     if (state.roomTempC >= 20) {
       hazards.push(
-        `Überwärmungsrisiko (${state.roomTempC} °C): BIÖG empfiehlt fürs Baby-Schlafzimmer etwa 16–18 °C (Richtwert 18 °C).`,
+        `Überwärmungsrisiko (${state.roomTempC} °C): Das BIÖG nennt 18 °C als optimale Raumtemperatur fürs Baby-Schlafzimmer (kühler Schlafbereich ohne Überwärmung).`,
       );
     } else if (state.roomTempC === 19) {
       cautions.push(
-        "19 °C liegt knapp über dem BIÖG-Richtbereich von 16–18 °C — lieber etwas kühler lüften und im Nacken prüfen (warm, nicht verschwitzt).",
+        "19 °C liegt über dem BIÖG-Richtwert von 18 °C — lieber etwas kühler lüften und im Nacken prüfen (warm, nicht verschwitzt).",
       );
     } else if (state.roomTempC < 16) {
       cautions.push(
-        `${state.roomTempC} °C ist kühler als der empfohlene Bereich (16–18 °C) — Schlafzimmer moderat temperieren.`,
+        `${state.roomTempC} °C ist deutlich kühler als der BIÖG-Richtwert von 18 °C — Schlafzimmer moderat temperieren.`,
       );
     } else {
-      positives.push(`Raumtemperatur (${state.roomTempC} °C) liegt im sicheren Bereich von 16–18 °C.`);
+      positives.push(
+        `Raumtemperatur (${state.roomTempC} °C) liegt im kühlen Bereich am BIÖG-Richtwert 18 °C.`,
+      );
     }
 
     if (state.wearingHat) {
@@ -286,7 +290,9 @@ export function evaluateSleepSids(state: SleepSidsState): SleepSidsEvaluation {
         : "✓ Altersgerechte Schlafspanne, ruhige Abendroutine und rauchfreies Schlafklima passen."
       : statusLevel === "hazard"
         ? `✕ ${hazards.length} kritische Sicherheitsregel${hazards.length === 1 ? "" : "n"} verletzt — bitte zuerst korrigieren.`
-        : `⚠ Keine akute Gefahr, aber ${cautions.length} Optimierungspunkt${cautions.length === 1 ? "" : "e"} offen.`;
+        : profile.isInfant && state.sleepPlace === "parent-bed-no-risk"
+          ? `⚠ Erhöhtes Risiko im Elternbett (${cautions.length} Hinweis${cautions.length === 1 ? "" : "e"}): Ein eigenes Babybett im Elternschlafzimmer bleibt die sicherste Empfehlung.`
+          : `⚠ ${cautions.length} wichtiger Hinweis${cautions.length === 1 ? "" : "e"} noch offen — bitte prüfen.`;
 
   const goals = [
     {

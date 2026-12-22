@@ -18,6 +18,7 @@ import {
   evaluateSleepSids,
   SLEEP_AGE_PROFILES,
   SLEEP_SIDS_INITIAL,
+  type SleepSidsEvaluation,
   type SleepSidsState,
 } from "./models/sleep-sids-lab";
 import { esc, fmt } from "./workshop";
@@ -26,6 +27,8 @@ export interface AllLabStates {
   devCompass: DevCompassState;
   sleepSids: SleepSidsState;
   playLeisure: PlayLeisureState;
+  /** Reached goal IDs per lab persisted across profile/scene switches, strictly separate from live safety verdicts. */
+  reachedGoals: Record<LabKind, Set<string>>;
 }
 
 export function initialLabStates(): AllLabStates {
@@ -36,14 +39,29 @@ export function initialLabStates(): AllLabStates {
       ...PLAY_LEISURE_INITIAL,
       blocks: { ...PLAY_LEISURE_INITIAL.blocks },
     },
+    reachedGoals: {
+      "dev-compass": new Set<string>(),
+      "sleep-sids": new Set<string>(),
+      "play-leisure": new Set<string>(),
+    },
   };
+}
+
+function recordReachedGoals(
+  goals: readonly { readonly id: string; readonly label: string; readonly done: boolean }[],
+  reachedSet: Set<string>,
+): readonly { readonly id: string; readonly label: string; readonly done: boolean }[] {
+  for (const g of goals) {
+    if (g.done) reachedSet.add(g.id);
+  }
+  return goals.map((g) => ({ ...g, done: reachedSet.has(g.id) }));
 }
 
 function goalsHtml(
   goals: readonly { readonly id: string; readonly label: string; readonly done: boolean }[],
 ): string {
   const reached = goals.filter((g) => g.done).length;
-  return `<div class="lab-goals">
+  return `<div class="lab-goals" data-lab-goals>
     <h3>Experimentierziele (${reached} / ${goals.length} erreicht)</h3>
     <ul>${goals
       .map(
@@ -54,8 +72,9 @@ function goalsHtml(
   </div>`;
 }
 
-function renderDevCompassLab(state: DevCompassState): string {
+function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): string {
   const ev = evaluateDevCompass(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
   const windows: readonly { readonly id: "0-1" | "1-3" | "3-6" | "6-10"; readonly label: string }[] = [
     { id: "0-1", label: "0–1 J. Säugling" },
     { id: "1-3", label: "1–3 J. Kleinkind" },
@@ -69,7 +88,7 @@ function renderDevCompassLab(state: DevCompassState): string {
     { label: "Planen / Etappen", val: ev.scene.efOrientation.planning },
   ];
 
-  const svg = `<svg class="lab-svg" viewBox="0 0 690 228" role="img" aria-label="Entwicklungsachse 0 bis 10 Jahre für ${esc(ev.scene.childLabel)} mit Orientierungsbalken zu Exekutiven Funktionen">
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 228" role="img" aria-label="Entwicklungsachse 0 bis 10 Jahre für ${esc(ev.scene.childLabel)} mit qualitativer Veranschaulichung zu Exekutiven Funktionen">
     <rect x="0" y="0" width="690" height="228" rx="12" class="svg-canvas"/>
     <text x="20" y="24" class="svg-small-strong">Aktives Entwicklungsfenster: ${esc(ev.scene.childLabel)} · ${esc(ev.scene.windowLabel)}</text>
     <rect x="492" y="8" width="178" height="22" rx="7" class="${ev.allOk ? "svg-ok-fill" : ev.unsafeChoice ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.allOk || ev.unsafeChoice ? "0.24" : "1"}"/>
@@ -82,7 +101,7 @@ function renderDevCompassLab(state: DevCompassState): string {
           <text x="${x + 77.5}" y="53" text-anchor="middle" class="${active ? "svg-small-strong" : "svg-sub-tiny"}">${esc(w.label)}</text>`;
       })
       .join("")}
-    <text x="20" y="88" class="svg-sub-tiny">Orientierung Exekutive Funktionen im Altersfenster (Diamond 2013 — kein persönlicher Kind-Score)</text>
+    <text x="20" y="88" class="svg-sub-tiny">Eigene qualitative Veranschaulichung (orientiert an Diamond 2013 — keine Messwerte, kein Kind-Score)</text>
     ${efRows
       .map((row, idx) => {
         const y = 100 + idx * 28;
@@ -157,36 +176,34 @@ function renderDevCompassLab(state: DevCompassState): string {
           ? `<ul class="lab-issues" role="status">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
           : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
     }
-    ${goalsHtml(ev.goals)}
+    ${goalsHtml(trackedGoals)}
   </section>`;
 }
 
-function renderSleepSidsLab(state: SleepSidsState): string {
-  const ev = evaluateSleepSids(state);
+function buildSleepSidsSvg(state: SleepSidsState, ev: SleepSidsEvaluation): string {
   const p = ev.profile;
 
-  // Proportional temperature bar (14..26 °C -> 0..380px)
   const tempToX = (t: number) => 20 + Math.round(((Math.max(14, Math.min(26, t)) - 14) / 12) * 280);
   const safeTempLeft = tempToX(16);
   const safeTempRight = tempToX(p.isInfant ? 18 : 20);
   const curTempX = tempToX(state.roomTempC);
 
-  // Proportional AASM sleep bar (7..17 h -> 0..280px)
   const hToX = (h: number) => 360 + Math.round(((Math.max(7, Math.min(17, h)) - 7) / 10) * 290);
   const aasmLeft = hToX(p.aasmMinH);
   const aasmRight = hToX(p.aasmMaxH);
   const curSleepX = hToX(state.plannedSleepHours);
 
   const postureSafe = !p.isInfant || state.initialPlacement === "supine";
-  const bedClear = !p.isInfant || (state.bedding === "sleep-sack-clear" && state.rollResponse !== "add-wedges-to-block");
+  const bedClear =
+    !p.isInfant || (state.bedding === "sleep-sack-clear" && state.rollResponse !== "add-wedges-to-block");
   const placeSafe = !p.isInfant || state.sleepPlace === "own-crib-parent-room";
-  const placeDanger = p.isInfant && (state.sleepPlace === "sofa-armchair" || state.sleepPlace === "parent-bed-risk");
+  const placeDanger =
+    p.isInfant && (state.sleepPlace === "sofa-armchair" || state.sleepPlace === "parent-bed-risk");
 
-  const svg = `<svg class="lab-svg" viewBox="0 0 690 236" role="img" aria-label="Live-Prüfstand Schlaf und SIDS-Schutz für ${esc(p.label)}">
+  return `<svg class="lab-svg" viewBox="0 0 690 236" role="img" aria-label="Live-Prüfstand Schlaf und SIDS-Schutz für ${esc(p.label)}">
     <rect x="0" y="0" width="690" height="236" rx="12" class="svg-canvas"/>
     <text x="20" y="24" class="svg-small-strong">Schlafumgebung &amp; AASM-Check: ${esc(p.label)}</text>
 
-    <!-- Left schematic card: Crib / Environment -->
     <rect x="20" y="36" width="315" height="92" rx="10" class="svg-card"/>
     <text x="34" y="56" class="svg-tiny">${p.isInfant ? "Babybett-Status (1. Lebensjahr)" : "Abend- &amp; Raumstatus (1–10 Jahre)"}</text>
     ${
@@ -197,7 +214,7 @@ function renderSleepSidsLab(state: SleepSidsState): string {
            <text x="177" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${bedClear ? "✓ Bett frei" : "✕ Gegenstand"}</text>
            <rect x="230" y="66" width="92" height="24" rx="6" class="${!state.wearingHat && state.smokeFree ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
            <text x="276" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${!state.wearingHat && state.smokeFree ? "✓ Kopf/Rauch" : "✕ Wärme/Rauch"}</text>
-           <text x="34" y="114" class="svg-sub-tiny">${placeDanger ? "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)" : placeSafe ? "✓ Eigenes Bett im Elternzimmer" : "⚠ Elternbett: eigenes Bett im Elternzimmer sicherer"}</text>`
+           <text x="34" y="114" class="svg-sub-tiny">${placeDanger ? "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)" : placeSafe ? "✓ Eigenes Bett im Elternzimmer" : "⚠ Elternbett: erhöhtes Risiko — eigenes Bett sicherer"}</text>`
         : `<rect x="34" y="66" width="136" height="24" rx="6" class="${state.smokeFree ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
            <text x="102" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${state.smokeFree ? "✓ Rauchfrei" : "✕ Passivrauch"}</text>
            <rect x="180" y="66" width="142" height="24" rx="6" class="${state.eveningRoutine === "calm-screenfree-3-step" ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
@@ -205,23 +222,20 @@ function renderSleepSidsLab(state: SleepSidsState): string {
            <text x="34" y="114" class="svg-sub-tiny">Ab 1 Jahr: AASM-Spanne &amp; bildschirmfreier Abend im Fokus</text>`
     }
 
-    <!-- Right schematic card: Overall safety badge (STRICTLY NEVER GREEN WHEN !ev.allOk!) -->
     <rect x="355" y="36" width="315" height="92" rx="10" class="svg-card"/>
-    <text x="370" y="56" class="svg-tiny">Gesamt-Prüfergebnis</text>
+    <text x="370" y="56" class="svg-tiny">Gesamt-Prüfergebnis (aktueller Stand)</text>
     <rect x="370" y="66" width="285" height="32" rx="8" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
-    <text x="512" y="86" text-anchor="middle" class="svg-small-strong">${ev.statusLevel === "ok" ? "✓ Alle Schutzregeln eingehalten" : ev.statusLevel === "hazard" ? `✕ ${ev.hazards.length === 1 ? "1 Sicherheitsrisiko aktiv" : `${ev.hazards.length} Sicherheitsrisiken aktiv`}` : `⚠ ${ev.cautions.length} Optimierungspunkt${ev.cautions.length === 1 ? "" : "e"} offen`}</text>
+    <text x="512" y="86" text-anchor="middle" class="svg-small-strong">${ev.statusLevel === "ok" ? "✓ Alle Schutzregeln eingehalten" : ev.statusLevel === "hazard" ? `✕ ${ev.hazards.length === 1 ? "1 Sicherheitsrisiko aktiv" : `${ev.hazards.length} Sicherheitsrisiken aktiv`}` : `⚠ ${ev.cautions.length} wichtiger Hinweis${ev.cautions.length === 1 ? "" : "e"}`}</text>
     <text x="370" y="116" class="svg-sub-tiny">${esc(p.aasmBandLabel)}</text>
 
-    <!-- Bottom Left: Temperature scale -->
-    <text x="20" y="156" class="svg-tiny">Raumtemperatur: ${state.roomTempC} °C (Ziel ${p.isInfant ? "16–18 °C" : "16–20 °C"})</text>
+    <text x="20" y="156" class="svg-tiny">Raumtemperatur: ${state.roomTempC} °C (${p.isInfant ? "BIÖG-Richtwert 18 °C" : "Ziel 16–20 °C"})</text>
     <rect x="20" y="168" width="280" height="14" rx="7" class="svg-track"/>
     <rect x="${safeTempLeft}" y="166" width="${Math.max(12, safeTempRight - safeTempLeft)}" height="18" rx="6" class="svg-ok-fill" opacity="0.45"/>
     <circle cx="${curTempX}" cy="175" r="8" class="${ev.tempInSafeRange ? "svg-ok-fill" : "svg-warn-fill"}"/>
     <text x="20" y="204" class="svg-sub-tiny">14 °C</text>
-    <text x="160" y="204" text-anchor="middle" class="svg-sub-tiny">Zielbereich</text>
+    <text x="160" y="204" text-anchor="middle" class="svg-sub-tiny">${p.isInfant ? "kühler Bereich (18 °C)" : "Zielbereich"}</text>
     <text x="300" y="204" text-anchor="end" class="svg-sub-tiny">26 °C</text>
 
-    <!-- Bottom Right: AASM sleep duration scale -->
     <text x="360" y="156" class="svg-tiny">Geplante Schlafdauer: ${fmt(state.plannedSleepHours, 1)} h (AASM ${p.aasmMinH}–${p.aasmMaxH} h)</text>
     <rect x="360" y="168" width="290" height="14" rx="7" class="svg-track"/>
     <rect x="${aasmLeft}" y="166" width="${Math.max(16, aasmRight - aasmLeft)}" height="18" rx="6" class="svg-ok-fill" opacity="0.45"/>
@@ -230,12 +244,28 @@ function renderSleepSidsLab(state: SleepSidsState): string {
     <text x="505" y="204" text-anchor="middle" class="svg-sub-tiny">AASM-Spanne</text>
     <text x="650" y="204" text-anchor="end" class="svg-sub-tiny">17 h</text>
   </svg>`;
+}
+
+function buildSleepSidsStatus(ev: SleepSidsEvaluation): string {
+  if (ev.statusLevel === "ok") {
+    return `<div class="lab-ok" role="status">${esc(ev.statusText)}</div>`;
+  }
+  if (ev.statusLevel === "hazard") {
+    return `<div class="lab-issues" role="status"><strong>${esc(ev.statusText)}</strong><ul>${[...ev.hazards, ...ev.cautions].map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`;
+  }
+  return `<div class="lab-caution" role="status"><strong>${esc(ev.statusText)}</strong><ul>${ev.cautions.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`;
+}
+
+function renderSleepSidsLab(state: SleepSidsState, reachedSet: Set<string>): string {
+  const ev = evaluateSleepSids(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const p = ev.profile;
 
   return `<section class="panel lab-panel" data-lab="sleep-sids" aria-labelledby="lab-sleep-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 1B · SICHERHEITS-PRÜFSTAND</span></div>
     <h2 id="lab-sleep-title">Schlaf- &amp; SIDS-Sicherheits-Prüfstand (0–10 Jahre)</h2>
     <p class="small">${esc(p.developmentalHint)}</p>
-    ${svg}
+    <div data-ss-live="svg">${buildSleepSidsSvg(state, ev)}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Altersprofil wählen (fiktive Beispiele)
         <select data-ss="ageProfileId">${SLEEP_AGE_PROFILES.map(
@@ -254,7 +284,7 @@ function renderSleepSidsLab(state: SleepSidsState): string {
             </label>
             <label>Reaktion bei selbstständigem Drehen im Schlaf
               <select data-ss="rollResponse">
-                <option value="leave-if-rolls-both-ways" ${state.rollResponse === "leave-if-rolls-both-ways" ? "selected" : ""}>Erst belassen, wenn Drehen in beide Richtungen sicher sitzt</option>
+                <option value="leave-if-rolls-both-ways" ${state.rollResponse === "leave-if-rolls-both-ways" ? "selected" : ""}>Vor sicherem Drehen sanft zurückdrehen; erst nach sicherem Drehen in beide Richtungen belassen</option>
                 <option value="flip-back-every-minute" ${state.rollResponse === "flip-back-every-minute" ? "selected" : ""}>Auch nach sicherem Drehen ständig wecken &amp; zurückdrehen</option>
                 <option value="add-wedges-to-block" ${state.rollResponse === "add-wedges-to-block" ? "selected" : ""}>Mit Keilen, Rollen oder Kissen gegen Drehen fixieren</option>
               </select>
@@ -276,10 +306,10 @@ function renderSleepSidsLab(state: SleepSidsState): string {
             </label>`
           : ""
       }
-      <label>Raumtemperatur: <strong>${state.roomTempC} °C</strong>
+      <label>Raumtemperatur: <strong data-ss-live="temp-val">${state.roomTempC} °C</strong>
         <input type="range" min="14" max="26" step="1" value="${state.roomTempC}" style="--control-value:${state.roomTempC};--attr-min:14;--attr-max:26" data-ss="roomTempC"/>
       </label>
-      <label>Geplante Schlafdauer (24 h): <strong>${fmt(state.plannedSleepHours, 1)} h</strong>
+      <label>Geplante Schlafdauer (24 h): <strong data-ss-live="sleep-val">${fmt(state.plannedSleepHours, 1)} h</strong>
         <input type="range" min="7" max="17" step="0.5" value="${state.plannedSleepHours}" style="--control-value:${state.plannedSleepHours};--attr-min:7;--attr-max:17" data-ss="plannedSleepHours"/>
       </label>
       <label class="lab-span-full">Abendroutine
@@ -306,66 +336,64 @@ function renderSleepSidsLab(state: SleepSidsState): string {
         <span>Wohnung und Schlafumgebung sind vollständig rauchfrei</span>
       </label>
     </div>
-    ${
-      ev.statusLevel === "ok"
-        ? `<div class="lab-ok" role="status">${esc(ev.statusText)}</div>`
-        : ev.statusLevel === "hazard"
-          ? `<div class="lab-issues" role="status"><strong>${esc(ev.statusText)}</strong><ul>${[...ev.hazards, ...ev.cautions].map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-          : `<div class="lab-caution" role="status"><strong>${esc(ev.statusText)}</strong><ul>${ev.cautions.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-    }
-    ${goalsHtml(ev.goals)}
+    <div data-ss-live="status">${buildSleepSidsStatus(ev)}</div>
+    <div data-ss-live="goals">${goalsHtml(trackedGoals)}</div>
   </section>`;
 }
 
-function renderPlayLeisureLab(state: PlayLeisureState): string {
+function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>): string {
   const ev = evaluatePlayLeisure(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
   const age = ev.age;
 
-  // Bar 1: Gesamtbewegung (0..220 Min.) OR Tummy Time for 6m (0..60 Min.)
   const bar1Max = age.isInfant ? 60 : 220;
   const bar1Val = age.isInfant ? ev.tummyTimeMin : ev.totalMovementMin;
   const bar1Target = age.isInfant
     ? (age.whoTummyTimeMin ?? 30)
     : (age.biogTotalMin ?? age.whoTotalMin ?? 180);
+  const bar1TargetSource = age.isInfant
+    ? "WHO ≥ 30 Min."
+    : age.biogTotalMin !== null && age.whoTotalMin !== null
+      ? `BIÖG/WHO ≥ ${bar1Target} Min.`
+      : age.whoTotalMin !== null
+        ? `WHO ≥ ${bar1Target} Min.`
+        : `BIÖG ≥ ${bar1Target} Min.`;
   const bar1W = Math.min(410, Math.round((bar1Val / bar1Max) * 410));
   const bar1TargetX = 185 + Math.min(410, Math.round((bar1Target / bar1Max) * 410));
 
-  // Bar 2: MVPA (0..100 Min.)
   const mvpaMax = 100;
   const mvpaW = Math.min(410, Math.round((ev.mvpaMin / mvpaMax) * 410));
   const whoMvpaX = age.whoMvpaMin > 0 ? 185 + Math.round((age.whoMvpaMin / mvpaMax) * 410) : null;
   const biogMvpaX = age.biogMvpaMin > 0 ? 185 + Math.round((age.biogMvpaMin / mvpaMax) * 410) : null;
 
-  const svg = `<svg class="lab-svg" viewBox="0 0 690 218" role="img" aria-label="Live-Bewegungs- und Budget-Grafik für ${esc(age.label)}: ${age.isInfant ? `Wache Bauchlage ${ev.tummyTimeMin} Min.` : `Gesamtbewegung ${ev.totalMovementMin} Min., MVPA ${ev.mvpaMin} Min.`}, Kosten ${ev.costEuro} Euro">
-    <rect x="0" y="0" width="690" height="218" rx="12" class="svg-canvas"/>
-    <text x="20" y="24" class="svg-small-strong">${esc(age.label)} · Getrennte Prüfung: ${age.isInfant ? "Wache Bauchlage (WHO)" : "Gesamtbewegung &amp; Intensität (MVPA)"}</text>
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 226" role="img" aria-label="Vereinfachtes Modell für ${esc(age.label)}: ${age.isInfant ? `Wache Bauchlage ${ev.tummyTimeMin} Min.` : `Gesamtbewegung ${ev.totalMovementMin} Min., MVPA ${ev.mvpaMin} Min.`}, Kosten ${ev.costEuro} Euro">
+    <rect x="0" y="0" width="690" height="226" rx="12" class="svg-canvas"/>
+    <text x="20" y="22" class="svg-small-strong">${esc(age.label)} · ${age.isInfant ? "Wache Bauchlage (WHO)" : "Gesamtbewegung &amp; Intensität (MVPA)"}</text>
+    <text x="20" y="38" class="svg-sub-tiny">Vereinfachte Modellannahmen zur Veranschaulichung (keine festen Messwerte)</text>
 
-    <!-- Row 1: Gesamtbewegung / Tummy Time -->
-    <text x="20" y="64" class="svg-tiny">${age.isInfant ? "Wache Bauchlage" : "Gesamtbewegung"}</text>
-    <rect x="185" y="50" width="410" height="20" rx="10" class="svg-track"/>
-    <rect x="185" y="50" width="${bar1W}" height="20" rx="10" class="${(age.isInfant ? ev.whoTotalOrTummyMet : ev.biogMet && ev.whoTotalOrTummyMet) ? "svg-ok-fill" : "svg-viz-active"}"/>
-    <line x1="${bar1TargetX}" y1="43" x2="${bar1TargetX}" y2="78" class="svg-mean-line"/>
-    <text x="606" y="64" class="svg-small-strong">${bar1Val} Min.</text>
-    <text x="${bar1TargetX}" y="92" text-anchor="middle" class="svg-sub-tiny">Ziel ≥ ${bar1Target} Min.</text>
+    <text x="20" y="72" class="svg-tiny">${age.isInfant ? "Wache Bauchlage" : "Gesamtbewegung"}</text>
+    <rect x="185" y="58" width="410" height="20" rx="10" class="svg-track"/>
+    <rect x="185" y="58" width="${bar1W}" height="20" rx="10" class="${(age.isInfant ? ev.whoTotalOrTummyMet : ev.biogMet && ev.whoTotalOrTummyMet) ? "svg-ok-fill" : "svg-viz-active"}"/>
+    <line x1="${bar1TargetX}" y1="51" x2="${bar1TargetX}" y2="86" class="svg-mean-line"/>
+    <text x="606" y="72" class="svg-small-strong">${bar1Val} Min.</text>
+    <text x="${bar1TargetX}" y="100" text-anchor="middle" class="svg-sub-tiny">${esc(bar1TargetSource)}</text>
 
-    <!-- Row 2: MVPA (mittlere bis hohe Intensität) -->
-    <text x="20" y="128" class="svg-tiny">Intensiv (MVPA)</text>
-    <rect x="185" y="114" width="410" height="20" rx="10" class="svg-track"/>
-    <rect x="185" y="114" width="${mvpaW}" height="20" rx="10" class="${ev.whoMvpaMet ? "svg-ok-fill" : "svg-warn-fill"}"/>
-    ${whoMvpaX ? `<line x1="${whoMvpaX}" y1="107" x2="${whoMvpaX}" y2="142" class="svg-mean-line"/>` : ""}
-    ${biogMvpaX ? `<line x1="${biogMvpaX}" y1="107" x2="${biogMvpaX}" y2="142" stroke="var(--viz-b)" stroke-width="2" stroke-dasharray="4 3"/>` : ""}
-    <text x="606" y="128" class="svg-small-strong">${age.isInfant ? "entfällt" : `${ev.mvpaMin} Min.`}</text>
-    <text x="185" y="156" class="svg-sub-tiny">${age.isInfant ? "Für < 1 J. nennt die WHO kein MVPA-Ziel — freie Bodenzeit zählt." : age.whoMvpaMin > 0 ? `WHO MVPA ≥ ${age.whoMvpaMin} Min.${age.biogMvpaMin > 0 ? ` · BIÖG anstrengend ≥ ${age.biogMvpaMin} Min.` : ""}` : "Für 2 Jahre gilt das 180-Min.-Gesamtbewegungsziel ohne eigene MVPA-Grenze."}</text>
+    <text x="20" y="136" class="svg-tiny">Intensiv (MVPA)</text>
+    <rect x="185" y="122" width="410" height="20" rx="10" class="svg-track"/>
+    <rect x="185" y="122" width="${mvpaW}" height="20" rx="10" class="${ev.whoMvpaMet ? "svg-ok-fill" : "svg-warn-fill"}"/>
+    ${whoMvpaX ? `<line x1="${whoMvpaX}" y1="115" x2="${whoMvpaX}" y2="150" class="svg-mean-line"/>` : ""}
+    ${biogMvpaX ? `<line x1="${biogMvpaX}" y1="115" x2="${biogMvpaX}" y2="150" stroke="var(--viz-b)" stroke-width="2" stroke-dasharray="4 3"/>` : ""}
+    <text x="606" y="136" class="svg-small-strong">${age.isInfant ? "entfällt" : `${ev.mvpaMin} Min.`}</text>
+    <text x="185" y="164" class="svg-sub-tiny">${age.isInfant ? "WHO nennt für < 1 J. kein MVPA-Ziel; BIÖG rät zu freier Bodenzeit ohne feste Minutenzahl." : age.whoMvpaMin > 0 ? `WHO MVPA ≥ ${age.whoMvpaMin} Min.${age.biogMvpaMin > 0 ? ` · BIÖG anstrengend ≥ ${age.biogMvpaMin} Min.` : ""}` : "WHO (1–2 J.): ≥ 180 Min. gesamt ohne eigene MVPA-Grenze · BIÖG (0–3 J.): so viel wie möglich."}</text>
 
-    <!-- Bottom summary pills -->
-    <rect x="20" y="174" width="205" height="30" rx="8" class="${ev.costEuro === 0 ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
-    <text x="122" y="193" text-anchor="middle" class="svg-small-strong">Budget: ${ev.costEuro} €</text>
+    <rect x="20" y="182" width="205" height="30" rx="8" class="${ev.costEuro === 0 ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="122" y="201" text-anchor="middle" class="svg-small-strong">Budget: ${ev.costEuro} €</text>
 
-    <rect x="242" y="174" width="205" height="30" rx="8" class="${ev.overstimulation === "niedrig" ? "svg-ok-fill" : ev.overstimulation === "hoch" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.overstimulation === "mittel" ? "1" : "0.22"}"/>
-    <text x="344" y="193" text-anchor="middle" class="svg-small-strong">Reizlast: ${ev.overstimulation}</text>
+    <rect x="242" y="182" width="205" height="30" rx="8" class="${ev.overstimulation === "niedrig" ? "svg-ok-fill" : ev.overstimulation === "hoch" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.overstimulation === "mittel" ? "1" : "0.22"}"/>
+    <text x="344" y="201" text-anchor="middle" class="svg-small-strong">Reizlast: ${ev.overstimulation}</text>
 
-    <rect x="464" y="174" width="206" height="30" rx="8" class="${ev.guidelinesMet ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
-    <text x="567" y="193" text-anchor="middle" class="svg-small-strong">${ev.guidelinesMet ? "✓ BIÖG &amp; WHO erfüllt" : "○ Richtwert noch offen"}</text>
+    <rect x="464" y="182" width="206" height="30" rx="8" class="${ev.guidelinesMet ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
+    <text x="567" y="201" text-anchor="middle" class="svg-small-strong">${ev.guidelinesMet ? "✓ Richtwerte erfüllt" : "○ Richtwert noch offen"}</text>
   </svg>`;
 
   return `<section class="panel lab-panel" data-lab="play-leisure" aria-labelledby="lab-play-title">
@@ -381,7 +409,7 @@ function renderPlayLeisureLab(state: PlayLeisureState): string {
       </label>
       <label>Wochenend-Ansatz
         <select data-pl="planMode">
-          <option value="commercial-event" ${state.planMode === "commercial-event" ? "selected" : ""}>Gekauftes Konsum-Event (~55–65 €)</option>
+          <option value="commercial-event" ${state.planMode === "commercial-event" ? "selected" : ""}>Gekauftes Konsum-Event (Beispiel ~55–65 €)</option>
           <option value="zero-euro-mix" ${state.planMode === "zero-euro-mix" ? "selected" : ""}>0-€-Spiel-, Natur- &amp; Familien-Mix</option>
         </select>
       </label>
@@ -431,9 +459,9 @@ function renderPlayLeisureLab(state: PlayLeisureState): string {
       }
     </div>
     ${
-      ev.notes.length > 0
-        ? `<div class="lab-caution" role="status"><ul>${ev.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
-        : `<div class="lab-ok" role="status">✓ Starker 0-€-Tag für ${esc(age.childName)}: Altersgenaue Richtwerte von BIÖG &amp; WHO sind erfüllt.</div>`
+      ev.warnings.length > 0
+        ? `<div class="lab-caution" role="status"><ul>${ev.warnings.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
+        : `<div class="lab-ok" role="status">✓ Starker 0-€-Tag für ${esc(age.childName)}: Altersgenaue Richtwerte von BIÖG &amp; WHO sind im Modell erfüllt.${ev.tips.length > 0 ? ` ${esc(ev.tips.join(" "))}` : ""}</div>`
     }
     <div class="idea-grid">${ev.ideas
       .map(
@@ -447,27 +475,32 @@ function renderPlayLeisureLab(state: PlayLeisureState): string {
         </div>`,
       )
       .join("")}</div>
-    ${goalsHtml(ev.goals)}
+    ${goalsHtml(trackedGoals)}
   </section>`;
 }
 
 export function labHtml(kind: LabKind, states: AllLabStates): string {
   switch (kind) {
     case "dev-compass":
-      return renderDevCompassLab(states.devCompass);
+      return renderDevCompassLab(states.devCompass, states.reachedGoals["dev-compass"]);
     case "sleep-sids":
-      return renderSleepSidsLab(states.sleepSids);
+      return renderSleepSidsLab(states.sleepSids, states.reachedGoals["sleep-sids"]);
     case "play-leisure":
-      return renderPlayLeisureLab(states.playLeisure);
+      return renderPlayLeisureLab(states.playLeisure, states.reachedGoals["play-leisure"]);
   }
 }
 
 export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates): void {
-  const rerender = () => {
+  const rerender = (focusSelector?: string) => {
     const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
     if (!panel) return;
     panel.outerHTML = labHtml(kind, states);
     bindLab(kind, root, states);
+    if (focusSelector) {
+      root.querySelector<HTMLElement>(`[data-lab="${kind}"] ${focusSelector}`)?.focus({
+        preventScroll: true,
+      });
+    }
   };
 
   const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
@@ -486,41 +519,68 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
         } else if (key === "chosenResponse") {
           states.devCompass.chosenResponse = sel.value as DevCompassState["chosenResponse"];
         }
-        rerender();
+        rerender(`[data-dc="${key}"]`);
       });
     });
     panel.querySelector<HTMLInputElement>('[data-dc="showRealityCheck"]')?.addEventListener("change", (e) => {
       states.devCompass.showRealityCheck = (e.target as HTMLInputElement).checked;
-      rerender();
+      rerender('[data-dc="showRealityCheck"]');
     });
   } else if (kind === "sleep-sids") {
+    // Update live readouts, SVG, status and goals in place without replacing range slider nodes (preserves keyboard & drag focus!)
+    const updateSleepLiveInPlace = () => {
+      const ev = evaluateSleepSids(states.sleepSids);
+      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["sleep-sids"]);
+      const svgSlot = panel.querySelector<HTMLElement>('[data-ss-live="svg"]');
+      if (svgSlot) svgSlot.innerHTML = buildSleepSidsSvg(states.sleepSids, ev);
+      const tempVal = panel.querySelector<HTMLElement>('[data-ss-live="temp-val"]');
+      if (tempVal) tempVal.textContent = `${states.sleepSids.roomTempC} °C`;
+      const sleepVal = panel.querySelector<HTMLElement>('[data-ss-live="sleep-val"]');
+      if (sleepVal) sleepVal.textContent = `${fmt(states.sleepSids.plannedSleepHours, 1)} h`;
+      const statusSlot = panel.querySelector<HTMLElement>('[data-ss-live="status"]');
+      if (statusSlot) statusSlot.innerHTML = buildSleepSidsStatus(ev);
+      const goalsSlot = panel.querySelector<HTMLElement>('[data-ss-live="goals"]');
+      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
+    };
+
     panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-ss]").forEach((el) => {
-      const eventName = el.type === "range" ? "input" : "change";
-      el.addEventListener(eventName, () => {
-        const key = el.dataset.ss as keyof SleepSidsState;
-        if (el instanceof HTMLInputElement && el.type === "checkbox") {
-          (states.sleepSids as unknown as Record<string, unknown>)[key] = el.checked;
-        } else if (el instanceof HTMLInputElement && el.type === "range") {
-          (states.sleepSids as unknown as Record<string, unknown>)[key] = Number(el.value);
-        } else {
-          (states.sleepSids as unknown as Record<string, unknown>)[key] = el.value;
-        }
-        rerender();
-      });
+      const key = el.dataset.ss as keyof SleepSidsState;
+      if (el instanceof HTMLInputElement && el.type === "range") {
+        el.addEventListener("input", () => {
+          const val = Number(el.value);
+          (states.sleepSids as unknown as Record<string, unknown>)[key] = val;
+          el.style.setProperty("--control-value", String(val));
+          updateSleepLiveInPlace();
+        });
+      } else {
+        el.addEventListener("change", () => {
+          if (el instanceof HTMLInputElement && el.type === "checkbox") {
+            (states.sleepSids as unknown as Record<string, unknown>)[key] = el.checked;
+            updateSleepLiveInPlace();
+          } else {
+            (states.sleepSids as unknown as Record<string, unknown>)[key] = el.value;
+            if (key === "ageProfileId") {
+              rerender('[data-ss="ageProfileId"]');
+            } else {
+              updateSleepLiveInPlace();
+            }
+          }
+        });
+      }
     });
   } else if (kind === "play-leisure") {
     panel.querySelectorAll<HTMLSelectElement>("[data-pl]").forEach((sel) => {
       sel.addEventListener("change", () => {
         const key = sel.dataset.pl as keyof Omit<PlayLeisureState, "blocks">;
         (states.playLeisure as unknown as Record<string, unknown>)[key] = sel.value;
-        rerender();
+        rerender(`[data-pl="${key}"]`);
       });
     });
     panel.querySelectorAll<HTMLInputElement>("[data-pl-block]").forEach((cb) => {
       cb.addEventListener("change", () => {
         const key = cb.dataset.plBlock as keyof PlayLeisureState["blocks"];
         states.playLeisure.blocks[key] = cb.checked;
-        rerender();
+        rerender(`[data-pl-block="${key}"]`);
       });
     });
   }

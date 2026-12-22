@@ -27,7 +27,7 @@ export interface HelplineEntry {
   readonly availability: string;
   readonly is24_7: boolean;
   readonly purpose: string;
-  readonly url: string;
+  readonly url?: string;
 }
 
 export const HELPLINES: readonly HelplineEntry[] = [
@@ -37,8 +37,7 @@ export const HELPLINES: readonly HelplineEntry[] = [
     availability: "24/7 rund um die Uhr",
     is24_7: true,
     purpose:
-      "Lebensgefahr, Verdacht auf Schütteltrauma, verschluckte Knopfzelle, Ertrinkungs- oder schwere Unfallnotfälle",
-    url: "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+      "Lebensgefahr, Verdacht auf Schütteltrauma, verschluckte Knopfzelle bei Atemnot/Notfall, Ertrinkungs- oder schwere Unfallnotfälle",
   },
   {
     name: "Ärztlicher Bereitschaftsdienst",
@@ -122,12 +121,12 @@ export const SOURCES: readonly SourceRef[] = [
   },
   {
     id: "awmf-medien-ueberblick",
-    label: "AWMF S2k-Leitlinie 027-075 (DGKJ et al., gültig bis Juli 2028) — Wichtigste Empfehlungen",
+    label: "AWMF S2k-Leitlinie 027-075 (DGKJ et al., medienleitlinie.de) — Wichtigste Empfehlungen",
     url: "https://medienleitlinie.de/00-wichtigste-empfehlungen.html",
   },
   {
     id: "awmf-medien-detail",
-    label: "AWMF S2k-Leitlinie 027-075 (DGKJ et al., gültig bis Juli 2028) — Empfehlungen im Detail (0–12 J.)",
+    label: "AWMF S2k-Leitlinie 027-075 (DGKJ et al., medienleitlinie.de) — Empfehlungen im Detail (0–12 J.)",
     url: "https://medienleitlinie.de/03-empfehlungen.html",
   },
   {
@@ -312,7 +311,7 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "SIDS-Schutzregeln (1. Lebensjahr)",
-    "Einschlaf-Ablage immer in Rückenlage auf fester Matratze im eigenen Babybett im Elternzimmer, passender Schlafsack, keine Kissen/Nestchen/losen Decken, 16–18 °C, kein Mützchen, konsequent rauchfrei, optionale Schnuller-Regel (BIÖG; AAP Moon et al. 2022).",
+    "Einschlaf-Ablage immer in Rückenlage auf fester Matratze im eigenen Babybett im Elternzimmer, passender Schlafsack, keine Kissen/Nestchen/losen Decken, BIÖG-Richtwert 18 °C, kein Mützchen, konsequent rauchfrei, optionale Schnuller-Regel (BIÖG; AAP Moon et al. 2022).",
   ],
   [
     "Familienbett-Ausschlussregeln",
@@ -344,14 +343,14 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "Wache Bauchlage (Tummy Time)",
-    "Aktive, beaufsichtigte Bodenzeit auf dem Bauch im Wachzustand für Säuglinge unter 1 Jahr (WHO 2019: mindestens 30 Min. über den Tag verteilt; zum Schlafen aber immer Rückenlage!).",
+    "Aktive, beaufsichtigte Bodenzeit auf dem Bauch im Wachzustand für noch nicht mobile Säuglinge unter 1 Jahr (WHO 2019: mindestens 30 Min. über den Tag verteilt; zum Schlafen aber immer Rückenlage!).",
   ],
   [
     "AWMF-S2k-Leitlinie 027-075",
-    "Deutsche kinderärztliche Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs (gültig bis 14. Juli 2028): < 3 J. 0 Min., 3–6 J. max. 30 Min. begleitet, 6–9 J. max. 30–45 Min., 9–12 J. max. 45–60 Min., nie zur Beruhigung.",
+    "Deutsche kinderärztliche Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs (medienleitlinie.de): < 3 J. 0 Min., 3–6 J. höchstens 30 Min. begleitet an einzelnen Tagen, 6–9 J. höchstens 30–45 Min. an einzelnen Tagen, 9–12 J. höchstens 45–60 Min. täglich, nie zur Beruhigung.",
   ],
   [
     "Stilles Ertrinken & Knopfzellen",
-    "Zwei akute Alltagsgrenzen im Kindesalter: Kinder ertrinken lautlos in wenigen Zentimetern Wasser (BAG: permanente Griffnähe, Schwimmflügel kein Schutz); verschluckte Knopfzellen verätzen die Speiseröhre binnen Stunden (BfR: bei Verdacht sofort Kinderklinik/112).",
+    "Zwei akute Alltagsgrenzen im Kindesalter: Kinder ertrinken lautlos in wenigen Zentimetern Wasser (BAG: permanente Griffnähe, Schwimmflügel kein Schutz); bei Verdacht auf Knopfzellen im Körper (auch Nase oder Ohr) sofort Kinderklinik oder Notaufnahme (BfR; bei Notfall 112, kein Erbrechen auslösen laut ESPGHAN).",
   ],
 ];

@@ -108,7 +108,7 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     expect(TERMS.length).toBeGreaterThanOrEqual(14);
   });
 
-  it("enforces all 4 mandatory Stage-1 safety guardrails and German prose conventions", () => {
+  it("enforces all 4 mandatory Stage-1 safety guardrails, exact source citations and German prose conventions", () => {
     const allTexts: string[] = [];
     for (const l of LESSONS) {
       allTexts.push(
@@ -138,46 +138,62 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     }
     const joined = allTexts.join("\n");
 
-    // Typography & clean prose
+    // Typography, clean prose & grammar guards
     expect(joined).not.toMatch(/\bpreview\b|Vorschau/i);
     expect(joined).not.toMatch(/\d\.\d/);
     expect(joined).not.toMatch(/(?:^|\s)-\d/);
     expect(joined).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
+    expect(joined).not.toContain("14. Juli 2028");
+    expect(joined).not.toContain("hast drangeblieben");
+    expect(joined).not.toContain("Das Beiläufige Erweitern");
 
-    // Guardrail 1: NZFH Schütteltrauma emergency chain (incl. checking every few minutes & 112), § 1631 Abs. 2 BGB & Familienbett exclusions
+    // Guardrail 1: NZFH Schütteltrauma emergency chain in exact order, § 1631 Abs. 2 BGB, BIÖG 18 °C, pre-rolling, Flaschennahrung & Familienbett exclusions
     const bindung = findLesson("bindung-feinfuehligkeit")!;
     const schlaf = findLesson("kinderschlaf-sids-routinen")!;
-    expect(bindung.safetyNote?.body).toContain("alle paar Minuten nach dem Kind schauen");
-    expect(bindung.safetyNote?.body).toContain("112");
-    expect(bindung.safetyNote?.body).toContain("§ 1631 Abs. 2 BGB");
+    const nzfhBody = bindung.safetyNote?.body ?? "";
+    const nzfhSteps = ["sicheren Ort legen", "Raum kurz verlassen", "durchatmen", "alle paar Minuten", "Hilfe holen", "112"];
+    let lastPos = -1;
+    for (const step of nzfhSteps) {
+      const pos = nzfhBody.indexOf(step);
+      expect(pos).toBeGreaterThan(lastPos);
+      lastPos = pos;
+    }
+    expect(nzfhBody).toContain("§ 1631 Abs. 2 BGB");
     expect(schlaf.safetyNote?.body).toContain("Sofa, Sessel oder Wasserbett");
+    expect(schlaf.safetyNote?.body).toContain("Flaschennahrung");
+    expect(schlaf.safetyNote?.body).toContain("sanft auf den Rücken zurückdrehen");
     expect(schlaf.safetyNote?.body).toContain("alle paar Minuten nach dem Kind schauen");
     expect(schlaf.paragraphs.join(" ")).toContain("18 °C");
     expect(schlaf.paragraphs.join(" ")).toContain("kein Mützchen");
     expect(schlaf.paragraphs.join(" ")).toContain("Schnuller");
 
-    // Guardrail 2: BAG stilles Ertrinken & BfR Knopfzellen
+    // Guardrail 2: BAG stilles Ertrinken & BfR/ESPGHAN Knopfzellen (including Nase/Ohr)
     const spiel = findLesson("freies-spiel-weniger-spielzeug")!;
     const bewegung = findLesson("bewegung-natur-null-euro")!;
     expect(spiel.safetyNote?.body).toContain("Knopfzellen");
+    expect(spiel.safetyNote?.body).toContain("Nase");
+    expect(spiel.safetyNote?.body).toContain("ESPGHAN");
     expect(spiel.safetyNote?.body).toContain("112");
     expect(spiel.safetyNote?.body).toContain("Griffnähe");
     expect(bewegung.safetyNote?.body).toContain("lautlos");
     expect(bewegung.safetyNote?.body).toContain("Schwimmflügel");
     expect(bewegung.safetyNote?.body).toContain("Knopfzellen");
 
-    // Guardrail 3: AWMF S2k 027-075 screen-time anchors (0–12 J.)
+    // Guardrail 3: AWMF S2k 027-075 — MUST require "an einzelnen Tagen" for BOTH 3–6 and 6–9 years (never "täglich" < 9 J.)
     const entwicklung = findLesson("entwicklungsfenster-beduerfnisse")!;
     const impuls = findLesson("spielimpuls-ohne-animateur")!;
     for (const l of [entwicklung, impuls]) {
-      expect(l.safetyNote?.body).toContain("027-075");
-      expect(l.safetyNote?.body).toContain("0 Min.");
-      expect(l.safetyNote?.body).toContain("30 Min.");
-      expect(l.safetyNote?.body).toContain("30–45 Min.");
-      expect(l.safetyNote?.body).toContain("45–60 Min.");
+      const box = l.safetyNote?.body ?? "";
+      expect(box).toContain("027-075");
+      expect(box).toContain("0 Min.");
+      expect(box).toMatch(/3–6 Jahre höchstens 30 Min\.[^;]*an einzelnen Tagen/);
+      expect(box).toMatch(/6–9 Jahre höchstens 30–45 Min\. an einzelnen Tagen/);
+      expect(box).toMatch(/9–12 Jahre höchstens 45–60 Min\. täglich/);
+      expect(box).not.toContain("30 Min. täglich");
+      expect(box).not.toContain("30–45 Min. täglich");
     }
 
-    // Guardrail 4: Real German 24/7 vs. daytime helplines cleanly separated
+    // Guardrail 4: Real German 24/7 vs. daytime helplines cleanly separated; 112 not linked to 116117.de
     const h24 = HELPLINES.filter((h) => h.is24_7).map((h) => h.contact).join(" ");
     const hDay = HELPLINES.filter((h) => !h.is24_7).map((h) => h.contact).join(" ");
     expect(h24).toContain("112");
@@ -189,16 +205,23 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     expect(hDay).toContain("0800 1239900");
     expect(hDay).toContain("0800 22 55 530");
     expect(hDay).toContain("elternsein.info");
-    // Daytime helplines must NEVER be mislabeled as 24/7
     expect(h24).not.toContain("0800 111 0 550");
     expect(h24).not.toContain("0800 1239900");
     expect(h24).not.toContain("0800 22 55 530");
+    const emergency112 = HELPLINES.find((h) => h.contact === "112")!;
+    expect(emergency112.url).toBeUndefined();
 
-    // Epistemic accuracy guards from PR #401
+    // Epistemic accuracy guards from PR #401 & PR #402 reviews
     expect(joined).toContain("Sisk et al. (2018)");
     expect(joined).toContain("n = 36");
     expect(joined).toContain("sehr niedrige");
-    expect(joined).toContain("19 randomisierte kontrollierte Studien");
+    expect(joined).toContain("small sized");
+    expect(joined).toContain("Dosis");
+    expect(joined).toContain("Kindesalter nicht");
+    expect(joined).toContain("Korrelationsstudie");
+    expect(joined).toContain("etwa der Hälfte der ausgewerteten Befunde");
+    expect(joined).toContain("Brenner et al. 2009");
+    expect(joined).toContain("noch nicht mobile");
     expect(joined).toContain("wache Bauchlage");
     expect(joined).toContain("KEIN 180-Minuten-Ziel");
   });
@@ -231,7 +254,7 @@ describe("coverage.json & cell.json contracts", () => {
     }
   });
 
-  it("validates cell.json atoms, 40 independent random ULIDs, prerequisites, tier2 solutions and distractors", () => {
+  it("validates cell.json atoms, 40 independent ULIDs, safety-card steps in order, mobility & AWMF rules", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.version).toBe("2026.12.1");
     expect(cell.atoms).toHaveLength(LESSONS.length);
@@ -242,6 +265,7 @@ describe("coverage.json & cell.json contracts", () => {
     const seenIds = new Set<string>();
     const entropyPrefixes = new Set<string>();
     const atomLinks = new Set<string>();
+    const bySlug = new Map<string, (typeof cell.atoms)[number]["practice_items"][number]>();
 
     for (const atom of cell.atoms) {
       expect(atom.id).toMatch(ULID_RE);
@@ -261,6 +285,7 @@ describe("coverage.json & cell.json contracts", () => {
       }
 
       for (const item of atom.practice_items) {
+        bySlug.set(item.slug, item);
         expect(item.id).toMatch(ULID_RE);
         expect(seenIds.has(item.id)).toBe(false);
         seenIds.add(item.id);
@@ -287,6 +312,26 @@ describe("coverage.json & cell.json contracts", () => {
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);
     }
+
+    // Critical scored-answer regressions from PR #402 reviews
+    const nzfhCard = bySlug.get("se-bindung-nzfh-schuetteltrauma-notfall")!;
+    const cardSteps = ["sicher ablegen", "Raum verlassen", "durchatmen", "alle paar Minuten", "Hilfe holen", "112"];
+    let pos = -1;
+    for (const s of cardSteps) {
+      const idx = nzfhCard.concept.indexOf(s);
+      expect(idx).toBeGreaterThan(pos);
+      pos = idx;
+    }
+
+    const awmfCard = bySlug.get("se-entwicklung-awmf-stufen-3-12")!;
+    expect(awmfCard.concept).toContain("3–6 J.: höchstens 30 Min. begleitet an einzelnen Tagen");
+    expect(awmfCard.concept).toContain("6–9 J.: höchstens 30–45 Min. an einzelnen Tagen");
+    expect(awmfCard.concept).toContain("9–12 J.: höchstens 45–60 Min. täglich");
+
+    const whoInfantCard = bySlug.get("se-bewegung-who-unter-ein-jahr")!;
+    expect(whoInfantCard.question).toContain("noch nicht mobile");
+    expect(whoInfantCard.concept).toContain("noch nicht mobile");
+    expect(whoInfantCard.fast_check?.options[0]).toContain("noch nicht mobile");
   });
 });
 
@@ -316,8 +361,12 @@ describe("storage, deep links & workshop helpers", () => {
 
     p.quizDone.push(id);
     p.workshopDone.push(id);
-    p.drafts[writingKey(id, 1)] = "Bindungssicherheit wächst aus Serve-and-Return und ehrlicher Reparatur nach Fehlern.";
-    p.writingDone.push(writingKey(id, 1));
+    const key = writingKey(id, 1);
+    const text = "Bindungssicherheit wächst aus Serve-and-Return und ehrlicher Reparatur nach Fehlern.";
+    p.drafts[key] = text;
+    p.assessedDrafts[key] = text;
+    p.draftVersions[key] = 1;
+    p.writingDone.push(key);
     expect(isComplete(p, id)).toBe(true);
     expect(completion(p).completed).toBe(1);
 
