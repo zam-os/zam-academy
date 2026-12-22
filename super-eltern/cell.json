@@ -1,0 +1,1245 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:super-eltern",
+  "version": "2026.12.1",
+  "title": "Super-Mom / Super-Dad (ZAM Academy)",
+  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3 · 0–10 Jahre): 8 Kernlektionen zu Bindung, Serve and Return & Beziehungsreparatur (inkl. NZFH-Schütteltrauma-Notfallkette, § 1631 Abs. 2 BGB & 24/7-Hilfen), Entwicklungsfenstern & Exekutiven Funktionen (inkl. AWMF S2k 027-075), kindlichem Schlaf & SIDS-Schutz (BIÖG, AAP Moon 2022, Familienbett-Ausschlüsse, AASM), Selbstwirksamkeit & Prozess-Lob sowie freiem Spiel & Risikospiel (inkl. BfR-Knopfzellen-Schutz), dialogischem Vorlesen für 0 €, altersgenauer Bewegung (BIÖG & WHO inkl. < 1 J. Bauchlage & BAG-Ertrinkungsschutz) und 0-€-Freizeit ohne Dauer-Animation — mit 32 atomaren Entscheidungs- und Sicherheitskarten.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-22T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/super-eltern/",
+      "checked": "2026-12-22",
+      "label": "ZAM Academy · Super-Mom / Super-Dad (Stufe 1 · LB 1 & LB 3)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1631.html",
+      "checked": "2026-12-22",
+      "label": "§ 1631 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://medienleitlinie.de/00-wichtigste-empfehlungen.html",
+      "checked": "2026-12-22",
+      "label": "Die wichtigsten Empfehlungen auf einen Blick – Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs in Kindheit und Jugend"
+    },
+    {
+      "uri": "https://medienleitlinie.de/03-empfehlungen.html",
+      "checked": "2026-12-22",
+      "label": "3  Empfehlungen – Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs in Kindheit und Jugend"
+    },
+    {
+      "uri": "https://www.who.int/publications/i/item/9789241550536",
+      "checked": "2026-12-22",
+      "label": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age"
+    },
+    {
+      "uri": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+      "checked": "2026-12-22",
+      "label": "To grow up healthy, children need to sit less and play more"
+    },
+    {
+      "uri": "https://www.who.int/publications/i/item/9789240015128",
+      "checked": "2026-12-22",
+      "label": "WHO guidelines on physical activity and sedentary behaviour"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "checked": "2026-12-22",
+      "label": "Physical activity"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/entwicklung/",
+      "checked": "2026-12-22",
+      "label": "Die kindliche Entwicklung | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/",
+      "checked": "2026-12-22",
+      "label": "Kindliche Trotzphase | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/spielen/hauptsache-spielen/",
+      "checked": "2026-12-22",
+      "label": "Warum Spielen so wichtig ist | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/spielen/1-3-jahre/",
+      "checked": "2026-12-22",
+      "label": "Spielen im Kleinkindalter | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/spielen/3-6-jahre/",
+      "checked": "2026-12-22",
+      "label": "Spielen im Kita- und Vorschulalter | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/bewegung-und-sport/wie-viel-bewegung-ist-gut/",
+      "checked": "2026-12-22",
+      "label": "Wie viel Bewegung ist gut? | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/bewegung-und-sport/bewegungsideen-fuer-kinder-und-jugendliche/",
+      "checked": "2026-12-22",
+      "label": "Bewegungsideen für Kinder und Jugendliche | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/schlafen/",
+      "checked": "2026-12-22",
+      "label": "Schlafen | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/",
+      "checked": "2026-12-22",
+      "label": "Die Schlafumgebung für das Baby | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/sichere-schlafumgebung/",
+      "checked": "2026-12-22",
+      "label": "Infografik: Sichere Schlafumgebung | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/mediennutzung/hoechstdauer/",
+      "checked": "2026-12-22",
+      "label": "Tabelle: Wie oft und wie lange dürfen Kinder Medien nutzen? | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+      "checked": "2026-12-22",
+      "label": "Giftnotrufzentralen | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/",
+      "checked": "2026-12-22",
+      "label": "Was sind Frühe Hilfen? | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/schuetteln/gefahr-schuetteln/",
+      "checked": "2026-12-22",
+      "label": "Gefahr Schütteltrauma | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.fruehehilfen.de/das-nzfh/buendnis-gegen-schuetteltrauma/",
+      "checked": "2026-12-22",
+      "label": "Bündnis gegen Schütteltrauma | NZFH Frühe Hilfen"
+    },
+    {
+      "uri": "https://www.elternsein.info/schreien/suche-schreiambulanzen/",
+      "checked": "2026-12-22",
+      "label": "Suche Schreiambulanzen | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/erziehung/spiele-fuer-babys-und-kleinkinder/",
+      "checked": "2026-12-22",
+      "label": "Spiele für Babys und Kleinkinder | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/ertrinken",
+      "checked": "2026-12-22",
+      "label": "Unfälle vermeiden: Ertrinken bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/produktdatenbank/schwimmhilfen-/-auftriebshilfen-im-wasser",
+      "checked": "2026-12-22",
+      "label": "Schwimmhilfen - Tipps zu Kauf und Nutzung | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/",
+      "checked": "2026-12-22",
+      "label": "Gefährliche Verätzungen im Hals: Fragen und Antworten zu Knopfzellen - BfR"
+    },
+    {
+      "uri": "https://www.stiftunglesen.de/ueber-uns/forschung/studien/vorlesemonitor",
+      "checked": "2026-12-22",
+      "label": "Vorlesestudie 2021: Stiftung Lesen"
+    },
+    {
+      "uri": "https://www.stiftunglesen.de/informieren/unsere-themen/10-gruende-fuers-vorlesen",
+      "checked": "2026-12-22",
+      "label": "10 Gründe fürs Vorlesen: Stiftung Lesen"
+    },
+    {
+      "uri": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+      "checked": "2026-12-22",
+      "label": "116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst) | 116117.de"
+    },
+    {
+      "uri": "https://www.telefonseelsorge.de/",
+      "checked": "2026-12-22",
+      "label": "TelefonSeelsorge® Deutschland | Sorgen kann man teilen. 0800/1110111 · 0800/1110222 · 116123. Ihr Anruf ist kostenfrei."
+    },
+    {
+      "uri": "https://www.nummergegenkummer.de/elternberatung/",
+      "checked": "2026-12-22",
+      "label": "Beratung für Eltern und andere Bezugspersonen | Nummer gegen Kummer"
+    },
+    {
+      "uri": "https://www.nummergegenkummer.de/kinder-und-jugendberatung/faq-kinder-und-jugendtelefon/",
+      "checked": "2026-12-22",
+      "label": "Kostenfreie Telefonberatung für Kinder und Jugendliche"
+    },
+    {
+      "uri": "https://www.hilfetelefon.de/",
+      "checked": "2026-12-22",
+      "label": "Startseite: Hilfetelefon"
+    },
+    {
+      "uri": "https://www.maennerhilfetelefon.de/",
+      "checked": "2026-12-22",
+      "label": "Startseite | Hilfetelefon Gewalt an Männern"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/startseite",
+      "checked": "2026-12-22",
+      "label": "Startseite - Hilfe-Portal Sexueller Missbrauch"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQPFY4DJAS34XFT4ST",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-bindung-feinfuehligkeit",
+      "title": "Bindung, Serve and Return, Beziehungsreparatur und Schütteltrauma-Schutz",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQE7FZ4FP15MBGHPAA",
+          "slug": "se-bindung-serve-return-repair",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was trägt laut Bindungsforschung stärker zur Bindungssicherheit bei als elterliche Perfektion?",
+          "concept": "Verlässliches Serve-and-Return im Alltag, ehrliche Beziehungsreparatur nach Fehlern und mehrere vertraute Bezugspersonen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
+          "materiality": "material",
+          "sample_solution": "Bindung entsteht durch wiederkehrende feinfühlige Antworten, aktives Reparieren nach Alltags-Ungeduld (Tronick 1978) und ein tragendes Netz mehrerer Bezugspersonen (Keller 2018).",
+          "choice_distractors": [
+            {
+              "text": "Eine einzelne Bezugsperson muss rund um die Uhr absolut fehlerfrei reagieren, sonst ist die Bindung dauerhaft zerstört.",
+              "reason": "Erzeugt unbelegten Perfektionsdruck und ignoriert die Befunde zur Beziehungsreparatur und zu mehreren Bezugspersonen."
+            },
+            {
+              "text": "Babys sollten möglichst oft ungetröstet bleiben, damit sie früh maximale emotionale Abhärtung erwerben.",
+              "reason": "Verwechselt fehlende Stresspufferung mit gesunder Selbstständigkeitsentwicklung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verlässliches Serve-and-Return im Alltag, ehrliche Beziehungsreparatur nach Fehlern und mehrere vertraute Bezugspersonen.",
+              "Eine einzige Bezugsperson muss rund um die Uhr fehlerfrei reagieren, ohne jemals Fehler reparieren zu dürfen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQDA7NHJQJ8KYF934X",
+          "slug": "se-bindung-bgb-1631",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was garantiert § 1631 Abs. 2 BGB Kindern in Deutschland verbindlich?",
+          "concept": "Ein Recht auf gewaltfreie Erziehung; körperliche Bestrafungen, seelische Verletzungen und entwürdigende Maßnahmen sind unzulässig.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
+          "materiality": "material",
+          "sample_solution": "Nach § 1631 Abs. 2 BGB (Recht seit 2000, aktueller Wortlaut seit 2023) sind sowohl körperliche Strafen als auch seelische Verletzungen und entwürdigende Maßnahmen ausnahmslos verboten.",
+          "choice_distractors": [
+            {
+              "text": "Leichte körperliche Züchtigungen bleiben im häuslichen Rahmen zulässig, solange keine sichtbaren Verletzungen entstehen.",
+              "reason": "Widerspricht dem absoluten gesetzlichen Gewaltverbot des § 1631 Abs. 2 BGB."
+            },
+            {
+              "text": "Das Gesetz verbietet nur körperliche Gewalt, erlaubt aber beschämende oder drohende Erziehungsmaßnahmen.",
+              "reason": "Übersieht, dass § 1631 Abs. 2 BGB auch seelische Verletzungen und entwürdigende Maßnahmen ausdrücklich ausschließt."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Recht auf gewaltfreie Erziehung; körperliche Bestrafungen, seelische Verletzungen und entwürdigende Maßnahmen sind unzulässig.",
+              "Körperliche Strafen sind nur in Schulen verboten, während Eltern im häuslichen Rahmen Ausnahmen nutzen dürfen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQRHAJF77R6BBQZ1KS",
+          "slug": "se-bindung-nzfh-schuetteltrauma-notfall",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein erschöpfter Elternteil spürt nachts beim untröstlich schreienden Baby akuten Kontrollverlust. Wie lautet die vollständige NZFH-Notfallkette gegen Schütteltrauma?",
+          "concept": "Baby sicher ablegen, kurz den Raum verlassen, tief durchatmen, alle paar Minuten nachschauen, Hilfe holen und bei Verdacht sofort 112 wählen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
+          "materiality": "material",
+          "sample_solution": "Das Baby in Rückenlage sicher ins Gitterbett oder auf den freien Boden legen, den Raum kurz verlassen, tief durchatmen, alle paar Minuten nach dem Kind schauen und echte 24/7-Hilfe holen (Partner/in, Vertrauensperson, TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222, 116 117). Bei jedem Verdacht auf Schütteln zählt sofort Kinderklinik oder Notruf 112.",
+          "choice_distractors": [
+            {
+              "text": "Das Baby trotz eigener Wut möglichst fest auf dem Arm halten und kräftig wiegen, bis das Schreien endlich aufhört.",
+              "reason": "Steigert das akute Risiko eines lebensgefährlichen Schütteltraumas im Affekt."
+            },
+            {
+              "text": "Das Baby im Zimmer lassen, erst am nächsten Morgen nachschauen und bis zu den Öffnungszeiten des Elterntelefons warten.",
+              "reason": "Vernachlässigt das regelmäßige Nachschauen alle paar Minuten sowie reale 24/7-Hilfen."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQ8RBFN9X9FD19RZDZ",
+          "slug": "se-bindung-24-7-vs-tageshilfen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Um 2 Uhr nachts braucht eine alleinerziehende Mutter sofort jemanden zum Reden oder medizinische Orientierung. Welche kostenfreien Stellen in Deutschland sind wirklich 24/7 erreichbar — und welche nur tagsüber?",
+          "concept": "Rund um die Uhr erreichbar sind 112, 116 117, Giftnotruf, TelefonSeelsorge und 116 016; tagsüber beraten Elterntelefon und Frühe Hilfen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bindung-feinfuehligkeit",
+          "materiality": "material",
+          "sample_solution": "Rund um die Uhr erreichbar sind Notruf 112, Ärztlicher Bereitschaftsdienst 116 117, Giftnotruf, TelefonSeelsorge (0800 111 0 111 / 0800 111 0 222) sowie Hilfetelefon Gewalt gegen Frauen (116 016). Das Elterntelefon (0800 111 0 550), Kinder-/Jugendtelefon (116 111), Hilfetelefon Gewalt an Männern (0800 1239900) und Hilfe-Telefon Sexueller Missbrauch (0800 22 55 530) haben feste Tages-Beratungszeiten.",
+          "choice_distractors": [
+            {
+              "text": "Das Elterntelefon 0800 111 0 550 und das Kindertelefon 116 111 sind rund um die Uhr an sieben Tagen pro Woche besetzt.",
+              "reason": "Verwechselt feste Tages-Beratungszeiten mit echten 24/7-Krisendiensten — im Nachtnotfall entsteht so eine gefährliche Lücke."
+            },
+            {
+              "text": "Außer dem Notruf 112 existiert nachts in Deutschland keine kostenfreie telefonische Anlaufstelle für überforderte Eltern.",
+              "reason": "Übersieht die rund um die Uhr erreichbare TelefonSeelsorge, 116 117, Giftnotruf und 116 016."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQENVSN8Y1ZCCAXV2D",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-entwicklungsfenster-beduerfnisse",
+      "title": "Entwicklungsfenster (0–10 J.), Exekutive Funktionen und AWMF-Medienanker",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+          "rationale": "Altersgerechte Reaktionen bauen auf feinfühliger Begleitung und gewaltfreier Grundhaltung auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQRRYVJEERSJAQNB87",
+          "slug": "se-entwicklung-exekutive-funktionen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum überfordern kleine Enttäuschungen oder langes Stillsitzen ein zweijähriges Kind oft völlig — ganz ohne böse Absicht?",
+          "concept": "Die präfrontalen Exekutiven Funktionen wie Impulskontrolle und Arbeitsgedächtnis reifen langsam über mehr als zwei Jahrzehnte.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
+          "materiality": "material",
+          "sample_solution": "Nach Diamond (2013) sind Impulskontrolle und Emotionsbremse mit zwei Jahren noch ganz am Anfang; Gefühlsausbrüche zeigen Überflutung, keine gezielte Provokation.",
+          "choice_distractors": [
+            {
+              "text": "Mit zwei Jahren ist die Impulskontrolle biologisch ausgereift, sodass Wutanfälle ausschließlich absichtliche Manipulation sind.",
+              "reason": "Fehldeutet normale neurologische Unreife als vorsätzlichen Machtkampf."
+            },
+            {
+              "text": "Nur Kinder mit dauerhafter Entwicklungsstörung erleben zwischen einem und drei Jahren heftige Frustausbrüche.",
+              "reason": "Pathologisiert die völlig normale Autonomiephase im Kleinkindalter."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die präfrontalen Exekutiven Funktionen wie Impulskontrolle und Arbeitsgedächtnis reifen langsam über mehr als zwei Jahrzehnte.",
+              "Die präfrontale Impulskontrolle ist mit zwei Jahren vollständig ausgereift, sodass Tränen stets absichtliche Provokation sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ3CCTCRK98ZAFQN3A",
+          "slug": "se-entwicklung-awmf-unter-drei",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche tägliche Bildschirmzeit empfiehlt die deutsche AWMF-S2k-Leitlinie 027-075 für Kinder unter 3 Jahren?",
+          "concept": "0 Minuten Freizeit-Bildschirmzeit unter 3 Jahren und in keinem Alter Bildschirme zur Beruhigung, beim Essen oder als Strafe.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
+          "materiality": "material",
+          "sample_solution": "Die AWMF-S2k-Leitlinie 027-075 empfiehlt für Kinder unter 3 Jahren 0 Minuten Freizeit-Bildschirmzeit sowie grundsätzlich keine Beruhigungs- oder Belohnungs-Bildschirme.",
+          "choice_distractors": [
+            {
+              "text": "Bis zu 45 Minuten täglich auf dem Smartphone, solange kindgerechte Lern-Apps laufen.",
+              "reason": "Widerspricht der klaren 0-Minuten-Empfehlung der AWMF-S2k-Leitlinie für unter 3-Jährige."
+            },
+            {
+              "text": "Kurze Videos im Restaurant oder beim Essen sind für Zweijährige ausdrücklich als Beruhigungsmittel empfohlen.",
+              "reason": "Verletzt die Grundregel der Leitlinie gegen Bildschirme zur Beruhigung und beim Essen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "0 Minuten Freizeit-Bildschirmzeit unter 3 Jahren und in keinem Alter Bildschirme zur Beruhigung, beim Essen oder als Strafe.",
+              "Bis zu 30 Minuten tägliche Videos auf dem Smartphone sind bereits ab dem ersten Geburtstag ausdrücklich empfohlen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ8GGTH34QPD4ADDSA",
+          "slug": "se-entwicklung-awmf-stufen-3-12",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie staffelt die AWMF-S2k-Leitlinie 027-075 die Obergrenzen für Freizeit-Bildschirmzeiten zwischen 3 und 12 Jahren?",
+          "concept": "3–6 J.: höchstens 30 Min. begleitet an einzelnen Tagen; 6–9 J.: höchstens 30–45 Min. an einzelnen Tagen; 9–12 J.: höchstens 45–60 Min. täglich, Internet nur beaufsichtigt.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
+          "materiality": "material",
+          "sample_solution": "Die AWMF-S2k-Leitlinie 027-075 nennt: 3–6 Jahre höchstens 30 Min. begleitet an einzelnen Tagen; 6–9 Jahre höchstens 30–45 Min. an einzelnen Tagen ohne freien Internetzugang und ohne eigene Spielkonsole; 9–12 Jahre höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 (besser ab 12) Jahren; abends mindestens 60 Min. vor dem Schlafen aus.",
+          "choice_distractors": [
+            {
+              "text": "Ab dem Schuleintritt mit 6 Jahren empfiehlt die Leitlinie freien Internetzugang und ein eigenes Smartphone im Kinderzimmer.",
+              "reason": "Ignoriert den ausdrücklichen Schutz vor freiem Internetzugang und eigener Spielkonsole unter 9 Jahren."
+            },
+            {
+              "text": "Für alle Kinder zwischen 3 und 12 Jahren gilt pauschal dieselbe Obergrenze von zwei Stunden täglich ohne Begleitung.",
+              "reason": "Verwischt die feine Altersstaffelung und die notwendige elterliche Begleitung."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQNTKJXWN4P5K7XCSQ",
+          "slug": "se-entwicklung-realistische-begleitung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein 7-jähriges Kind rutscht nach einem langen Schultag bei den Hausaufgaben unruhig vom Stuhl. Welche Reaktion passt zum Entwicklungsstand der Exekutiven Funktionen?",
+          "concept": "10 Minuten analoge Bewegungspause einbauen und die Aufgabe in zwei kurze, schaffbare Etappen teilen statt Stillhalte-Druck.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=entwicklungsfenster-beduerfnisse",
+          "materiality": "material",
+          "sample_solution": "Weil Arbeitsgedächtnis und Daueraufmerksamkeit in der Grundschule noch reifen und nach dem Schultag erschöpft sind, helfen eine kurze Bewegungspause, ein Glas Wasser und kleine Teil-Etappen weit mehr als Schimpfen oder Durchhalte-Druck.",
+          "choice_distractors": [
+            {
+              "text": "Das Kind streng am Schreibtisch festhalten und jede Bewegung verbieten, bis alle Seiten fehlerfrei fertig sind.",
+              "reason": "Erhöht Stress und Blockade statt die erschöpfte Aufmerksamkeit zu regenerieren."
+            },
+            {
+              "text": "Als Anreiz für jede Rechenreihe sofort 15 Minuten freie Smartphone-Zeit versprechen.",
+              "reason": "Setzt Bildschirme entgegen AWMF S2k als Belohnungsmittel ein und verstärkt Medienkonflikte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQY7VZD76DNM2RFHXP",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQY7VZD76DNM2RFHXP",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-kinderschlaf-sids-routinen",
+      "title": "Kindlicher Schlaf, SIDS-Schutzregeln, Familienbett-Ausschlüsse und AASM-Spannen",
+      "domain": "familie/elternschaft",
+      "reduction": "procedural",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+          "rationale": "Schlafbedarf und Sicherheitsregeln richten sich genau nach dem kindlichen Altersfenster."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQDNXKA3PJ7WYDMCVE",
+          "slug": "se-schlaf-sids-grundregeln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Kombination erfüllt die zentralen SIDS-Schutzregeln im 1. Lebensjahr (BIÖG & AAP)?",
+          "concept": "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, BIÖG-Richtwert 18 °C, kein Mützchen, rauchfrei.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
+          "materiality": "material",
+          "sample_solution": "Im 1. Lebensjahr schläft das Baby am sichersten in Rückenlage auf fester Matratze im eigenen Bett im Elternschlafzimmer (ausdrücklich auch bei Flaschennahrung), im passenden Schlafsack ohne Kissen, Nestchen oder lose Decken, bei optimalen 18 °C (BIÖG) ohne Mützchen und konsequent rauchfrei (Schnuller optional nach etabliertem Stillen).",
+          "choice_distractors": [
+            {
+              "text": "Seitenlage mit Bettumrandung (Nestchen), flachem Babykissen, warmer Zimmertemperatur von 23 °C und leichtem Baumwollmützchen.",
+              "reason": "Kombiniert gleich mehrere belegte SIDS-Risikofaktoren (instabile Lage, Erstickungs- und Überwärmungsrisiko)."
+            },
+            {
+              "text": "Bauchlage im eigenen abgedunkelten Kinderzimmer unter einer leichten Daunendecke ab dem zweiten Lebensmonat.",
+              "reason": "Verletzt die zentralen Schutzregeln zu Rückenlage, Schlafsack und Schlafen im Elternzimmer."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Immer Rückenlage, feste Matratze im eigenen Bett im Elternzimmer, Schlafsack ohne Kissen/Nestchen/lose Decke, BIÖG-Richtwert 18 °C, kein Mützchen, rauchfrei.",
+              "Seitenlage im gepolsterten Bett mit Nestchen, leichter Kinderdecke, Baumwollmützchen und 22 °C Raumtemperatur."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQR5FKFHN0RD8V0HFR",
+          "slug": "se-schlaf-ablage-vs-drehen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein 8 Monate altes Baby dreht sich selbstständig sicher von Rücken auf Bauch und zurück. Was gilt laut AAP (Moon et al. 2022)?",
+          "concept": "Weiterhin immer auf den Rücken hinlegen; dreht es sich im Schlaf selbst, darf es im freien Bett ohne Fixierkeile so liegen bleiben.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
+          "materiality": "material",
+          "sample_solution": "Einschlaf-Ablage und selbstständiges Drehen bleiben getrennt: Zum Einschlafen immer auf den Rücken legen, keine Keile oder Rollen ins Bett legen; dreht sich das Baby sicher in beide Richtungen, muss es nicht ständig zurückgedreht werden.",
+          "choice_distractors": [
+            {
+              "text": "Sobald das Baby sich dreht, sollte es mit Handtuchrollen oder Lagerungskeilen fest in Rückenlage eingeklemmt werden.",
+              "reason": "Keile und Kissen im Babybett erzeugen ein hohes Erstickungs- und Einklemmrisiko."
+            },
+            {
+              "text": "Ab dem sechsten Monat darf ein Baby bereits zum Einschlafen direkt auf den Bauch gelegt werden.",
+              "reason": "Die Einschlaf-Ablage bleibt im gesamten ersten Lebensjahr ausnahmslos die Rückenlage."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weiterhin immer auf den Rücken hinlegen; dreht es sich im Schlaf selbst, darf es im freien Bett ohne Fixierkeile so liegen bleiben.",
+              "Babys, die sich drehen können, werden mit Kissenrollen oder Keilen im Bett fixiert oder direkt auf den Bauch gelegt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ9XATYPXQBNFMWG09",
+          "slug": "se-schlaf-familienbett-ausschluesse",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche absoluten Ausschlussregeln gelten laut BIÖG und AAP beim gemeinsamen Schlafen mit einem Baby?",
+          "concept": "Niemals auf Sofa, Sessel oder Wasserbett einschlafen; kein gemeinsames Elternbett bei Rauchen, Alkohol, Drogen, müde machenden Medikamenten oder starker Übermüdung.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
+          "materiality": "material",
+          "sample_solution": "Am sichersten schläft das Baby im eigenen Bett im Elternzimmer. Gemeinsames Einschlafen auf Sofa, Sessel oder Wasserbett ist absolut tabu; ebenso darf ein Baby niemals im Elternbett schlafen, wenn Rauchen, Alkohol, Drogen, sedierende Medikamente oder extreme Erschöpfung vorliegen.",
+          "choice_distractors": [
+            {
+              "text": "Auf einem breiten Wohnzimmer-Sofa neben einem wachen oder dösenden Elternteil schläft ein Baby sicherer als im eigenen Bett.",
+              "reason": "Sofas und Sessel bergen durch Ritzen und Polster ein extrem hohes Erstickungs- und Einklemmrisiko."
+            },
+            {
+              "text": "Nach ein bis zwei Gläsern Wein oder starker Übermüdung reicht eine zusätzliche Kissenbarriere im Elternbett als Schutz aus.",
+              "reason": "Kissen erhöhen die Erstickungsgefahr weiter; Alkohol und starke Übermüdung sind harte Ausschlusskriterien."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQ65D612Y03V698YJE",
+          "slug": "se-schlaf-aasm-und-abendroutine",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche täglichen Schlafspannen empfiehlt die AASM (Paruthi et al. 2016) für 4 Monate bis 12 Jahre — und was erleichtert das Einschlafen messbar?",
+          "concept": "4–12 Mon.: 12–16 h; 1–2 J.: 11–14 h; 3–5 J.: 10–13 h; 6–12 J.: 9–12 h — gestützt durch eine verlässliche, bildschirmfreie 3-Schritte-Abendroutine.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderschlaf-sids-routinen",
+          "materiality": "material",
+          "sample_solution": "Die AASM-Spannen lauten 12–16 h (4–12 Mon.), 11–14 h (1–2 J.), 10–13 h (3–5 J.) und 9–12 h (6–12 J.). Laut Mindell et al. (2015) verbessert eine regelmäßige 3-Schritte-Abendroutine (z. B. Umziehen, Vorlesen, Kuscheln, Bildschirme ≥ 60 Min. vorher aus) Einschlafen und Schlafdauer dosisabhängig.",
+          "choice_distractors": [
+            {
+              "text": "Ab dem Grundschulalter reichen 7 Stunden Schlaf völlig aus, und ein Video im Bett beruhigt zuverlässig vor dem Einschlafen.",
+              "reason": "Unterschreitet die AASM-Empfehlung von 9–12 h deutlich und stört das Einschlafen durch späte Bildschirmreize."
+            },
+            {
+              "text": "Abendroutinen wirken erst bei Schulkindern ab 8 Jahren; im Kita-Alter sind täglich wechselnde Zeiten entspannter.",
+              "reason": "Widerspricht Mindell et al. (2015), die gerade bei jungen Kindern klare Vorteile regelmäßiger Routinen zeigten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQ6SDY2GSZ1H1MH3ET",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQ6SDY2GSZ1H1MH3ET",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-selbstwirksamkeit-alltag",
+      "title": "Selbstwirksamkeit, Prozess-Lob und altersgerechte Alltagsbeteiligung",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=selbstwirksamkeit-alltag",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+          "rationale": "Schaffbare Alltagsaufgaben setzen realistische Erwartungen an das jeweilige Altersfenster voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQ79E9X21V6XAYVSG5",
+          "slug": "se-selbstwirksamkeit-sdt-drei-saeulen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei psychologischen Grundbedürfnisse tragen nach der Selbstbestimmungstheorie (Ryan & Deci 2000) kindliche Eigenmotivation?",
+          "concept": "Erlebte Kompetenz im Handeln, altersgerechte Autonomie mit kleinen Wahlmöglichkeiten und sichere soziale Verbundenheit.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=selbstwirksamkeit-alltag",
+          "materiality": "material",
+          "sample_solution": "Nach Ryan & Deci (2000) blüht intrinsische Motivation auf, wenn Kinder sich kompetent, altersgerecht selbstbestimmt und sicher zugehörig erleben.",
+          "choice_distractors": [
+            {
+              "text": "Ständiger Wettbewerb mit Gleichaltrigen, materielle Belohnungssticker und lückenlose elterliche Kontrolle.",
+              "reason": "Verwechselt äußeren Druck und Belohnungssysteme mit tragfähiger innerer Motivation."
+            },
+            {
+              "text": "Vollständige Befreiung von allen Haushaltsaufgaben, damit Kinder im Alltag keinerlei Anstrengung erleben.",
+              "reason": "Nimmt Kindern genau die wirksamsten täglichen Kompetenz- und Zugehörigkeitserfahrungen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erlebte Kompetenz im Handeln, altersgerechte Autonomie mit kleinen Wahlmöglichkeiten und sichere soziale Verbundenheit.",
+              "Ständige Kontrolle, strenge Leistungsranglisten und materielle Belohnungen für jede kleine Alltagshandlung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQE34N9J05K9EYC0X5",
+          "slug": "se-selbstwirksamkeit-prozesslob-sisk",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ordnet die aktuelle Forschung (Mueller & Dweck 1998; Sisk et al. 2018) konkretes Prozess-Lob realistisch ein?",
+          "concept": "Konkretes Prozess-Lob würdigt Weg und Strategie besser als starre Etiketten — als gute Alltagshaltung, aber nüchtern ohne Wundermittel-Versprechen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=selbstwirksamkeit-alltag",
+          "materiality": "material",
+          "sample_solution": "Prozess-Lob („Du hast eine zweite Lösung ausprobiert“) vermeidet die Risiken starrer Begabungs-Etiketten; zugleich zeigen große Meta-Analysen (Sisk et al. 2018), dass isolierte Mindset-Techniken nur kleine, kontextabhängige Effekte haben.",
+          "choice_distractors": [
+            {
+              "text": "Prozess-Lob garantiert wissenschaftlich Bestnoten und ersetzt liebevolle Bindung sowie gute Lernbedingungen.",
+              "reason": "Übertreibt die Effektstärke entgegen den Meta-Analysen von Sisk et al. (2018)."
+            },
+            {
+              "text": "Pauschales Genie-Lob („Du bist immer der Klügste“) macht Kinder nachweislich am mutigsten bei schwierigen Aufgaben.",
+              "reason": "Kehrt den Kernbefund von Mueller & Dweck (1998) ins Gegenteil um."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Konkretes Prozess-Lob würdigt Weg und Strategie besser als starre Etiketten — als gute Alltagshaltung, aber nüchtern ohne Wundermittel-Versprechen.",
+              "Pauschales Intelligenz-Lob wirkt zuverlässig als Wundermittel und macht Kinder mutiger bei schweren Aufgaben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ8VGSCF96H8V6KS1H",
+          "slug": "se-selbstwirksamkeit-zeitdruck-alltag",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Morgens vor der Arbeit reicht die Zeit kaum fürs langsame Schuheanziehen eines 4-Jährigen. Wie löst man diesen Konflikt entlastend und entwicklungsfreundlich?",
+          "concept": "Morgens pragmatisch abkürzen oder einen Teil-Schritt anbieten und entspanntes Üben auf Nachmittag und Wochenende legen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=selbstwirksamkeit-alltag",
+          "materiality": "material",
+          "sample_solution": "Selbstständigkeit muss nicht unter maximalem Zeitdruck erzwungen werden: Morgens schützt ein ruhiges Abnehmen oder ein Teil-Schritt („Ich halte auf, du machst den Klettverschluss“) die Nerven; nachmittags und am Wochenende bleiben feste, entspannte Fenster zum selbstständigen Üben und Mithelfen.",
+          "choice_distractors": [
+            {
+              "text": "Dem Kind morgens unter Zeitdruck alles verweigern und es durch scharfes Antreiben und Vorwürfe zum schnelleren Anziehen zwingen.",
+              "reason": "Erzeugt Stress, Blockade und morgendliche Machtkämpfe ohne nachhaltigen Lerngewinn."
+            },
+            {
+              "text": "Aus Rücksicht auf Tempo dem Kind bis zum Schuleintritt alle Alltagsaufgaben vollständig abnehmen.",
+              "reason": "Verpasst ruhige Nachmittags- und Wochenendfenster für wichtige Kompetenzerfahrungen."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQQJBQERTMPZJZAYJA",
+          "slug": "se-selbstwirksamkeit-fehlerkultur",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein 3-Jähriges möchte selbst Wasser einschenken und schüttet einen Teil über den Tisch. Welche Reaktion stärkt Selbstwirksamkeit statt Scham?",
+          "concept": "Ruhig bleiben, das Missgeschick normalisieren und das verschüttete Wasser gemeinsam mit einem kleinen Tuch aufwischen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=selbstwirksamkeit-alltag",
+          "materiality": "material",
+          "sample_solution": "Fehler gehören zum Üben dazu: Eine ruhige, lösungsorientierte Reaktion ohne Beschämung zeigt dem Kind, dass Missgeschicke reparierbar sind, und ermutigt es, mit einer halb vollen kleinen Kanne weiterzuüben.",
+          "choice_distractors": [
+            {
+              "text": "Genervt sagen „Typisch, du kannst das eben noch nicht!“ und das Kind künftig nicht mehr mithelfen lassen.",
+              "reason": "Beschämt das Kind und untergräbt das Vertrauen in die eigene Handlungsfähigkeit."
+            },
+            {
+              "text": "Das Kind kommentarlos allein mit dem nassen Tisch stehen lassen, damit es sich den Fehler merkt.",
+              "reason": "Überfordert ein Kleinkind emotional und trennt Verantwortung von wohlwollender Begleitung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQ5YXFF8EPH4KE6K0K",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQ5YXFF8EPH4KE6K0K",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-freies-spiel-weniger-spielzeug",
+      "title": "Freies Spiel, Risikospiel, Spielzeug-Rotation und Knopfzellen-Schutz",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+          "rationale": "Passende Spielimpulse und Gefahrengrenzen richten sich nach dem Entwicklungsalter."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Spielen, Sprache & 0-€-Freizeit statt Event-Stress"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQP0G1CCH7VP7CJFMJ",
+          "slug": "se-spiel-vier-offene-formen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier offenen Spielformen fördern kindliche Entwicklung (Yogman et al. 2018) besonders breit — ganz ohne teures Elektronik-Spielzeug?",
+          "concept": "Bauen und Konstruieren, Rollenspiel und Alltag, Kooperations- und Regelspiele sowie freies Bewegungsspiel.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
+          "materiality": "material",
+          "sample_solution": "Bauen/Konstruieren (Raumdenken), Rollenspiel/Alltag (Sprache und Empathie), Kooperations-/Regelspiele (Teamgeist) und freies Bewegungsspiel (Motorik) decken alle Kernbereiche für 0 € ab.",
+          "choice_distractors": [
+            {
+              "text": "Möglichst viele batteriebetriebene Leucht- und Geräuschspielzeuge mit genau einer vorgegebenen Knopffunktion.",
+              "reason": "Stark vorprogrammierte Spielzeuge lassen Kindern weniger Raum für eigene Fantasie als offenes Material."
+            },
+            {
+              "text": "Ausschließlich stille Arbeitsblätter am Schreibtisch ab dem zweiten Lebensjahr.",
+              "reason": "Verkennt freies, aktives Spiel als Hauptlernform der Kindheit."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bauen und Konstruieren, Rollenspiel und Alltag, Kooperations- und Regelspiele sowie freies Bewegungsspiel.",
+              "Vor allem blinkende Elektronik-Spielzeuge mit festen Knöpfen und tägliche Arbeitsblätter ab zwei Jahren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQF7N7XRYZGR5RZM9T",
+          "slug": "se-spiel-knopfzellen-notfall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gilt sofort bei Verdacht, dass ein Kind eine Knopfzellen-Batterie verschluckt oder in Nase oder Ohr gesteckt hat?",
+          "concept": "Sofort in die Kinderklinik oder Notaufnahme fahren, bei Notfall 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
+          "materiality": "material",
+          "sample_solution": "Knopfzellen erzeugen im feuchten Gewebe Strom und können binnen weniger Stunden schwer verätzen. Das BfR rät schon bei Verdacht (auch in Nase oder Ohr) sofort zur Kinderklinik oder Notaufnahme; bei akuter Notlage zählt Notruf 112, und laut ESPGHAN darf kein Erbrechen ausgelöst werden.",
+          "choice_distractors": [
+            {
+              "text": "Erst 24 Stunden abwarten, ob die Batterie von selbst ausgeschieden wird, und nur bei starken Schmerzen zum Arzt gehen.",
+              "reason": "Lebensgefährliche Fehleinschätzung: Schwere Verätzungen können bereits binnen weniger Stunden auftreten."
+            },
+            {
+              "text": "Sofort kräftig Erbrechen auslösen, damit die Batterie rasch wieder herauskommt.",
+              "reason": "Erbrechen kann die Verätzung in der Speiseröhre zusätzlich verschlimmern — immer sofort Klinik/112."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort in die Kinderklinik oder Notaufnahme fahren, bei Notfall 112 wählen, niemals abwarten und kein Erbrechen auslösen.",
+              "Zunächst ein bis zwei Tage abwarten, ob die Knopfzelle von allein abgeht, und erst bei Fieber handeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQQM2Z6S8W3BM7XG5C",
+          "slug": "se-spiel-rotation-dauch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie funktioniert Spielzeug-Rotation im Alltag — und wie ordnet man die Studie von Dauch et al. (2018) dazu ehrlich ein?",
+          "concept": "Zwei Drittel des Spielzeugs wegpacken und alle zwei bis drei Wochen tauschen — als Praxisanregung ohne starres Dogma.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
+          "materiality": "material",
+          "sample_solution": "In einer kleinen Laborstudie mit 36 Kleinkindern spielten Kinder mit 4 statt 16 Spielzeugen länger und kreativer. Eine feste Zahl ist kein starres Gesetz, aber Spielzeug-Rotation senkt kostenlos Reizüberflutung und Aufräumstress.",
+          "choice_distractors": [
+            {
+              "text": "Jedes Kind darf laut Großstudie exakt vier Spielzeuge besitzen; ein fünftes Spielzeug schadet der Hirnentwicklung nachweislich.",
+              "reason": "Macht aus einer kleinen Laborstudie (n = 36) ein starres, unbelegtes Verbot."
+            },
+            {
+              "text": "Je mehr Spielzeuge gleichzeitig sichtbar auf dem Boden liegen, desto länger konzentrieren sich Kleinkinder auf eine Idee.",
+              "reason": "Übersieht, dass Reizüberflutung im Kinderzimmer oft zu raschem Wechseln und Aufräumstress führt."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQVYHZSARYAD0R4MYX",
+          "slug": "se-spiel-risiko-vs-gefahr",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie trennen Eltern draußen beim freien Spiel sinnvolles Risikospiel (Brussoni et al. 2015) sauber von versteckter Gefahr?",
+          "concept": "Sichtbare Herausforderungen beim Balancieren begleiten und versteckte Gefahren wie Knopfzellen oder unbewachtes Wasser strikt ausschließen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=freies-spiel-weniger-spielzeug",
+          "materiality": "material",
+          "sample_solution": "Kalkuliertes Risikospiel lässt Kinder sichtbare motorische Grenzen einschätzen (wobei die Evidenzstärke bei Brussoni 2015 teils als sehr niedrig eingestuft wurde). Versteckte Gefahren, die Kinder nicht erkennen können — etwa Knopfzellen oder offenes Wasser — werden durch Eltern konsequent ausgeschaltet.",
+          "choice_distractors": [
+            {
+              "text": "Eltern sollten draußen alle Kletter- und Balanciermöglichkeiten verbieten, weil jedes Risiko dasselbe ist wie eine versteckte Gefahr.",
+              "reason": "Verwechselt lernbares motorisches Risiko mit nicht einschätzbaren akuten Gefahren."
+            },
+            {
+              "text": "Im Sinne des Risikospiels sollten Kinder auch neben tiefen Teichen oder mit losen Batterien frei Erfahrungen sammeln.",
+              "reason": "Verkennt lebensgefährliche versteckte Risiken, bei denen Kinder keine eigene Gefahrenabschätzung besitzen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQ1XP3B6ZYAQ7WATJ2",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQ1XP3B6ZYAQ7WATJ2",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-dialogisches-vorlesen-sprache",
+      "title": "Dialogisches Vorlesen, Gesprächswechsel und 0-€-Lesefreude",
+      "domain": "familie/elternschaft",
+      "reduction": "procedural",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+          "rationale": "Dialogisches Vorlesen überträgt das Serve-and-Return-Prinzip unmittelbar auf Bilderbücher."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Spielen, Sprache & 0-€-Freizeit statt Event-Stress"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQ7FRMBA2SQJ91FVM1",
+          "slug": "se-vorlesen-kernprinzip",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist der Kern des dialogischen Vorlesens nach Whitehurst et al. (1988)?",
+          "concept": "Offene Fragen zum Bild stellen, dem Kind zuhören, seine Antwort sprachlich sanft erweitern und gemeinsam weiterdenken.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
+          "materiality": "material",
+          "sample_solution": "Beim dialogischen Vorlesen wird das Kind durch offene W-Fragen, bestätigendes Aufgreifen und beiläufiges Erweitern aktiver Gesprächspartner statt stummer Zuhörer.",
+          "choice_distractors": [
+            {
+              "text": "Den Text möglichst schnell und fehlerfrei herunterlesen und Zwischenfragen des Kindes bis zum Schluss untersagen.",
+              "reason": "Unterbindet genau die wirksamen wechselseitigen Gesprächswechsel."
+            },
+            {
+              "text": "Jeden schiefen Satz des Kindes sofort streng unterbrechen und dreimal grammatikalisch richtig nachsprechen lassen.",
+              "reason": "Ersetzt entspannte Sprechfreude und beiläufiges Sprachvorbild durch Beschämung und Leistungsdruck."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offene Fragen zum Bild stellen, dem Kind zuhören, seine Antwort sprachlich sanft erweitern und gemeinsam weiterdenken.",
+              "Möglichst viele Seiten zügig ohne Unterbrechung vorlesen und kindliche Zwischenfragen auf später verschieben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ850R0587HF3AB5XD",
+          "slug": "se-vorlesen-gespraechswechsel-romeo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Merkmal der kindlichen Sprachumgebung hing in der Hirnbildgebungsstudie von Romeo et al. (2018) besonders stark mit sprachbezogener Hirnaktivität zusammen?",
+          "concept": "Wechselseitige Gesprächswechsel im Hin und Her mit Bezugspersonen — deutlich stärker als bloßes Zählen gehörter Wörter.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
+          "materiality": "material",
+          "sample_solution": "Nicht einseitiges Berieseln, sondern echtes Hin-und-her-Sprechen zwischen Kind und Bezugspersonen aktiviert sprachbezogene Hirnregionen am stärksten (Romeo et al. 2018).",
+          "choice_distractors": [
+            {
+              "text": "Möglichst viele im Hintergrund laufende Hörbücher oder Fernsehsendungen ohne direkte Ansprache.",
+              "reason": "Passives Beschallen ersetzt keine reaktiven Gesprächswechsel mit Bezugspersonen."
+            },
+            {
+              "text": "Ausschließlich kostspielige Sprachlern-Tablets ab dem ersten Lebensjahr.",
+              "reason": "Ignoriert die zentrale Bedeutung menschlicher Interaktion und die AWMF-0-Minuten-Regel unter 3 Jahren."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wechselseitige Gesprächswechsel im Hin und Her mit Bezugspersonen — deutlich stärker als bloßes Zählen gehörter Wörter.",
+              "Dauerhafte Hintergrund-Beschallung durch Hörspiele und Kinderfernsehen ohne direktes Hin-und-her-Sprechen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQN5CBHQWN8SDTZ0A3",
+          "slug": "se-vorlesen-evidenz-dowdall-mol",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was zeigen die großen Meta-Analysen von Dowdall et al. (2020) und Mol et al. (2008) zur Wirkung gemeinsamen Vorlesens?",
+          "concept": "19 RCTs zeigen kleine Spracheffekte und große Eltern-Effekte ohne Alterseffekt; entscheidend ist ausreichende Dosis statt seltener Einzeltermine.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
+          "materiality": "material",
+          "sample_solution": "Über 19 RCTs (1–6 Jahre) belegt Dowdall et al. (2020) ausdrücklich kleine Effekte auf expressiven (d = 0,41) und rezeptiven Wortschatz (d = 0,26) sowie große Effekte auf die Vorlese-Kompetenz (d = 1,01) — ohne Einfluss des Kindesalters, aber stark dosisabhängig (geringe Dosis brachte minimale Wirkung). Mol et al. (2008) fanden dagegen bei 4–5-Jährigen und Risikogruppen kleinere Zusatzgewinne; verlässliche Regelmäßigkeit zählt am meisten.",
+          "choice_distractors": [
+            {
+              "text": "Vorlesen wirkt erst ab dem fünften Geburtstag nachweisbar; vor dem vierten Lebensjahr sind Bilderbücher noch wirkungslos.",
+              "reason": "Kehrt den Befund aus Mol et al. (2008) und Dowdall et al. (2020) um."
+            },
+            {
+              "text": "Die bisherige Forschung beruht ausschließlich auf kleinen Eltern-Befragungen ohne randomisierte Kontrollgruppen oder Wortschatz-Messungen.",
+              "reason": "Übersieht die breite RCT-Basis mit 19 randomisierten Studien bei Dowdall et al. (2020)."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQK29PC3SRAKG2WX2M",
+          "slug": "se-vorlesen-null-euro-muede-eltern",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie lässt sich dialogisches Vorlesen auch mit knappem Budget und geringer Abendenergie zuverlässig in den Familienalltag einbauen?",
+          "concept": "Kostenlos Bilderbücher in der Stadtbibliothek ausleihen und 10–15 Minuten ruhig auf dem Sofa mit 1–2 offenen Fragen als Abendanker nutzen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=dialogisches-vorlesen-sprache",
+          "materiality": "material",
+          "sample_solution": "Öffentliche Bibliotheken bieten Bilderbücher für Kinder meist kostenlos an (Stiftung Lesen). 10 bis 15 entspannte Minuten im Sitzen oder Liegen reichen aus, entlasten erschöpfte Eltern und beruhigen zugleich das Kind vor dem Schlafen — in mehrsprachigen Familien am besten in der vertrauten Herzenssprache.",
+          "choice_distractors": [
+            {
+              "text": "Ohne monatliche Käufe neuer pädagogischer Bücher und mindestens eine Stunde tägliches Leseprogramm lohnt der Einstieg nicht.",
+              "reason": "Baut künstliche Budget- und Perfektionshürden auf, die Familien unnötig abschrecken."
+            },
+            {
+              "text": "Bei geringer Energie lieber ein animiertes Bilderbuch-Video auf dem Tablet laufen lassen, weil es denselben Dialogeffekt hat.",
+              "reason": "Verliert den menschlichen Gesprächswechsel und kollidiert mit den AWMF-Abendregeln."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQ0P50KXT6EPGXRF5G",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQ0P50KXT6EPGXRF5G",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-bewegung-natur-null-euro",
+      "title": "Altersgenaue Bewegung (BIÖG & WHO), 0-€-Natur und Schutz vor stillem Ertrinken",
+      "domain": "familie/elternschaft",
+      "reduction": "procedural",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQ5YXFF8EPH4KE6K0K",
+          "rationale": "Freie Bewegung und Naturtage bauen unmittelbar auf offenem Spiel und Gefahrenschutz auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Spielen, Sprache & 0-€-Freizeit statt Event-Stress"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQ9N3JTEBMWD42W76J",
+          "slug": "se-bewegung-who-unter-ein-jahr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bewegungs-Empfehlung gibt die WHO (2019) für noch nicht mobile Säuglinge unter 1 Jahr?",
+          "concept": "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage für noch nicht mobile Babys — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
+          "materiality": "material",
+          "sample_solution": "Für noch nicht mobile Babys unter 1 Jahr empfiehlt die WHO mehrmals tägliche Bodenbewegung inklusive mindestens 30 Minuten wacher Bauchlage über den Tag und wenig langes Fixieren (max. 1 h am Stück); das 180-Minuten-Ziel startet erst ab 1 Jahr.",
+          "choice_distractors": [
+            {
+              "text": "Bereits ab dem dritten Lebensmonat gelten 180 Minuten Gesamtbewegung pro Tag inklusive 60 Minuten anstrengendem Sport.",
+              "reason": "Überträgt fälschlich die Empfehlung für 3- bis 4-Jährige auf Säuglinge unter 1 Jahr."
+            },
+            {
+              "text": "Babys unter 1 Jahr sollten auch im Wachzustand nie auf dem Bauch liegen, sondern überwiegend in einer Wippe ruhen.",
+              "reason": "Verwechselt die Rückenlage beim Schlafen mit der wichtigen beaufsichtigten Bauchlage im Wachzustand."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrmals täglich aktive Bodenzeit mit mindestens 30 Min. wacher Bauchlage für noch nicht mobile Babys — das 180-Min.-Ziel gilt erst ab 1 Jahr.",
+              "Auch für Babys unter 1 Jahr gilt bereits das 180-Minuten-Ziel inklusive 60 Minuten anstrengender Bewegung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQC32JZWD87F466KW0",
+          "slug": "se-bewegung-stilles-ertrinken-bag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sind Schwimmflügel am Planschbecken oder Parkbach laut BAG kein zuverlässiger Schutz vor Ertrinken?",
+          "concept": "Kinder ertrinken lautlos in wenigen Zentimetern Wasser; Schwimmflügel können verrutschen oder kippen — nur permanente Griffnähe schützt zuverlässig.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
+          "materiality": "material",
+          "sample_solution": "Laut BAG Mehr Sicherheit für Kinder ertrinken Kinder ohne Rufen und Planschen binnen Sekunden schon in flachem Wasser. Auftriebshilfen ersetzen niemals die ungeteilte Aufsicht in direkter Griffnähe einer eindeutig benannten Person.",
+          "choice_distractors": [
+            {
+              "text": "Mit geprüften Schwimmflügeln können Zweijährige am flachen Planschbecken sicher zehn Minuten aus Sichtweite spielen.",
+              "reason": "Lebensgefährlicher Irrtum: Schwimmflügel verhindern weder Umkippen noch stilles Ertrinken."
+            },
+            {
+              "text": "Ertrinkende Kleinkinder machen sich immer durch lautes Rufen und wildes Winken bemerkbar.",
+              "reason": "Verkennt den typischen stillen Verlauf des Ertrinkens im Kindesalter."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kinder ertrinken lautlos in wenigen Zentimetern Wasser; Schwimmflügel können verrutschen oder kippen — nur permanente Griffnähe schützt zuverlässig.",
+              "Mit geprüften Schwimmflügeln sind Kleinkinder im flachen Planschbecken auch ohne direkte Griffnähe zuverlässig geschützt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ9Q9D6DP9FKBN4V8Y",
+          "slug": "se-bewegung-biog-who-gesamt-vs-mvpa",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich die Bewegungsrichtwerte von BIÖG und WHO zwischen 4-Jährigen und 7-Jährigen (Gesamtbewegung vs. MVPA)?",
+          "concept": "Mit 4 Jahren gelten mindestens 180 Min. gesamt inklusive 60 Min. MVPA; mit 7 Jahren mindestens 90 Min. nach BIÖG und 60 Min. MVPA nach WHO.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
+          "materiality": "material",
+          "sample_solution": "Bei 4-Jährigen fordern BIÖG (4–6 J.) und WHO (3–4 J.) mindestens 180 Min. Gesamtbewegung, die WHO zusätzlich mindestens 60 Min. MVPA. Bei 7-Jährigen empfiehlt das BIÖG (7–18 J.) mindestens 90 Min. (davon 30 anstrengend) und die WHO (5–17 J.) im Schnitt mindestens 60 Min. MVPA plus 3×/Woche Muskel- und Knochenstärkung.",
+          "choice_distractors": [
+            {
+              "text": "Gesamtbewegung und MVPA meinen dasselbe, sodass 60 Minuten ruhiges Spazierengehen alle Ziele für 4- und 7-Jährige decken.",
+              "reason": "Vermischt leichte Alltagsbewegung mit mittlerer bis hoher Intensität (MVPA) und unterschreitet den Gesamtumfang."
+            },
+            {
+              "text": "Ab dem siebten Geburtstag sinkt der Bedarf an intensiver Bewegung auf null, weil Schulkinder vor allem still lernen sollen.",
+              "reason": "Widerspricht sowohl dem BIÖG- als auch dem WHO-Ziel für Schulkinder."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQ8MQ5RW8BFT7Y5J7T",
+          "slug": "se-bewegung-mehrfamilien-null-euro",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie erfüllen erschöpfte Eltern bei Regen oder wenig Budget die Bewegungsziele eines 4- und eines 7-jährigen Kindes ohne teuren Indoor-Park?",
+          "concept": "0-€-Mix aus wetterfester Natur-/Pfützenzeit oder Wohnzimmer-Parcours plus Kooperationsspiel — am entspanntesten gemeinsam mit einer zweiten Familie.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bewegung-natur-null-euro",
+          "materiality": "material",
+          "sample_solution": "Mit Matschhosen draußen (Pfützen-Expedition, Waldschatz, Staffelspiel) oder drinnen mit Kissenparcours und Bauen erreichen beide Kinder spielerisch Gesamtbewegung und MVPA für 0 €. Treffen sich zwei Familien, bewegen sich die Kinder gegenseitig intensiv, während die Erwachsenen neue Kraft schöpfen.",
+          "choice_distractors": [
+            {
+              "text": "Ohne Eintritt in einen Indoor-Spielpark oder kostenpflichtigen Sportverein lassen sich 60 Minuten MVPA im Alltag kaum erreichen.",
+              "reason": "Übersieht die hohe Bewegungsintensität freier Natur-, Spielplatz- und Gruppenspiele für 0 €."
+            },
+            {
+              "text": "Bei Regen sollten Kinder den ganzen Tag ruhig vor Bildschirmen verbringen und die Bewegung erst im Sommer nachholen.",
+              "reason": "Vernachlässigt einfache Regenkleidung, Indoor-Bewegungsspiele und AWMF-Medienregeln."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEM8FJQ7T1K597893JB6RNM",
+      "atom_uri": "urn:zam:atom:01MAEM8FJQ7T1K597893JB6RNM",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-spielimpuls-ohne-animateur",
+      "title": "Spiel begleiten ohne Dauer-Animation, Langeweile nutzen und Events durchschauen",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQ5YXFF8EPH4KE6K0K",
+          "rationale": "Kurze Spielimpulse setzen auf offenes Spielmaterial statt vorprogrammierte Bespaßung."
+        },
+        {
+          "atom_id": "01MAEM8FJQ0P50KXT6EPGXRF5G",
+          "rationale": "0-€-Mikroabenteuer und Naturzeit lösen die kostspielige Wochenend-Event-Falle konkret ab."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Spielen, Sprache & 0-€-Freizeit statt Event-Stress"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEM8FJQ5BBK0825FZDE20KJ",
+          "slug": "se-impuls-fuenf-minuten-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gelingt der Einstieg ins freie Spiel, ohne dass erschöpfte Eltern zwei Stunden lang den Dauer-Animateur spielen müssen?",
+          "concept": "Einen warmen 5-Minuten-Spielimpuls zum Einstieg setzen und sich danach freundlich in Sichtweite zurückziehen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
+          "materiality": "material",
+          "sample_solution": "Fünf Minuten ungeteilte Aufmerksamkeit beim Start stillen das Verbindungsbedürfnis; danach übernimmt das Kind im freien Spiel die Regie und Eltern gewinnen echte Verschnaufpause (Ginsburg 2007; Yogman 2018).",
+          "choice_distractors": [
+            {
+              "text": "Jeden einzelnen Spielschritt durchplanen und lückenlos moderieren, damit im Kinderzimmer keine Sekunde Stille entsteht.",
+              "reason": "Erstickt Eigeninitiative des Kindes und brennt erschöpfte Eltern rasch aus."
+            },
+            {
+              "text": "Das Kind kommentarlos allein lassen, ohne kurzen Startkontakt, und bei Protest sofort das Tablet einschalten.",
+              "reason": "Lässt den verbindenden Einstieg weg und nutzt Bildschirme entgegen AWMF S2k als Pausenknopf."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen warmen 5-Minuten-Spielimpuls zum Einstieg setzen und sich danach freundlich in Sichtweite zurückziehen.",
+              "Eltern müssen jede Minute aktiv mitspielen und anleiten, damit Kinder überhaupt vertieft spielen können."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQK877Z5JDEQ4XZ152",
+          "slug": "se-impuls-produktive-langeweile",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist der Satz „Mir ist langweilig!“ am Nachmittag kein sofortiger Handlungs-Notfall?",
+          "concept": "Nach einer kurzen Übergangsphase als Erfahrungswert wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
+          "materiality": "material",
+          "sample_solution": "Wenn Erwachsene das Gefühl ruhig annehmen, ohne sofort Programm oder Smartphone einzuschalten, entdecken Kinder aus eigenen Ideen heraus Bauen, Malen oder Rollenspiel.",
+          "choice_distractors": [
+            {
+              "text": "Langeweile schadet der kindlichen Entwicklung unmittelbar und muss binnen einer Minute durch Programm gestoppt werden.",
+              "reason": "Verkennt den kreativen Freiraum unstrukturierter Zeit (Ginsburg 2007)."
+            },
+            {
+              "text": "Bei Langeweile hilft nur ein spontaner Einkauf neuen Spielzeugs oder eine Stunde freies Video-Schauen.",
+              "reason": "Fördert Konsum- und Mediengewohnheiten statt eigener Kreativität."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach einer kurzen Übergangsphase als Erfahrungswert wird ausgehaltene Langeweile oft zum Motor eigener, kreativer Spielideen.",
+              "Langeweile muss sofort innerhalb von zwei Minuten mit neuem Spielzeug oder einem Video beendet werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEM8FJQ238MBBKFYB7V2ES5",
+          "slug": "se-impuls-konsum-events-durchschauen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum enden teure Wochenend-Events (z. B. Freizeitpark oder lauter Indoor-Park) bei müden Familien häufig unbefriedigend — und was wirkt besser?",
+          "concept": "Anfahrt, Lärm, Wartezeiten und hohe Kosten erzeugen oft Überreizung und Streit; entspannte 0-€-Mikroabenteuer mit Zeit und Raum stärken Bindung mehr.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
+          "materiality": "material",
+          "sample_solution": "Durchgetaktete Konsum-Ausflüge überfordern bei leeren Akkus oft Kinder wie Eltern (Ginsburg 2007). Ruhige 0-€-Mikroabenteuer — etwa Parktreff mit einer zweiten Familie, Bibliothek oder Kartonburg zu Hause — bringen tiefere Spielqualität, weniger Konflikte und echte Erholung.",
+          "choice_distractors": [
+            {
+              "text": "Teure Events sind nur deshalb anstrengend, weil Eltern zu wenige Programmpunkte an einem Tag kombinieren.",
+              "reason": "Verschärft genau die Reizüberflutung, die zu Erschöpfung und Tränen führt."
+            },
+            {
+              "text": "Ohne kostspielige Wochenend-Attraktionen verpassen Kinder bis 10 Jahre entscheidende soziale Entwicklungschancen.",
+              "reason": "Verwechselt kommerziellen Konsum mit dem eigentlichen kindlichen Bedarf an Zeit, Spielraum und Bindung."
+            }
+          ]
+        },
+        {
+          "id": "01MAEM8FJQP4WA6KYFTR46FYGF",
+          "slug": "se-impuls-langeweile-und-awmf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein 7-jähriges Kind verlangt bei Regen-Langeweile spontan eine zusätzliche Stunde Video-Zeit. Wie verbindest du Empathie, AWMF S2k 027-075 und Spielimpuls?",
+          "concept": "Gefühl annehmen, beim vereinbarten AWMF-Rahmen von höchstens 30–45 Min. an einzelnen Tagen bleiben und einen kurzen analogen Impuls anbieten.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=spielimpuls-ohne-animateur",
+          "materiality": "material",
+          "sample_solution": "Verständnis für den zähen Regentag zeigen, ruhig bei der vereinbarten Medienzeit bleiben (kein spontaner Langeweile-Bildschirm nach AWMF S2k 027-075) und zwei konkrete 5-Minuten-Startideen anbieten (z. B. Schatzkarte zeichnen oder Laden-Rollenspiel).",
+          "choice_distractors": [
+            {
+              "text": "Nachgeben, um Frieden zu wahren, und zur Wiedergutmachung am nächsten Tag als Strafe alle Spiele verbieten.",
+              "reason": "Kombiniert inkonsequente Medienregeln mit Strafe als Steuerung — beides widerspricht AWMF S2k."
+            },
+            {
+              "text": "Das Kind streng zurechtweisen, dass es sich schämen solle, bei so vielen Spielsachen gelangweilt zu sein.",
+              "reason": "Beschämt statt das Gefühl zu begleiten und hilft dem Kind nicht in die eigene Initiative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

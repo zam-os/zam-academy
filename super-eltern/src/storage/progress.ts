@@ -1,0 +1,340 @@
+import { CORE_LESSONS, findLesson, LESSONS } from "../curriculum";
+import type { Level } from "../model/types";
+import { canReviewDraft } from "../workshop";
+
+export const STORAGE_KEY = "super_eltern_progress_v1";
+export const RESET_EPOCH_KEY = "super_eltern_reset_epoch_v1";
+export const THEME_KEY = "super_eltern_theme";
+
+export interface StorageLike {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
+}
+
+export interface Progress {
+  activeLessonId: string;
+  level: Level;
+  quizDone: string[];
+  workshopDone: string[];
+  writingDone: string[];
+  drafts: Record<string, string>;
+  /** Exact draft text that was self-assessed for each key in writingDone. */
+  assessedDrafts: Record<string, string>;
+  /** Per-draft monotonic revision so a stale tab never overwrites a newer draft or re-attaches an old self-assessment. */
+  draftVersions: Record<string, number>;
+}
+
+export interface SaveResult {
+  readonly persistent: boolean;
+  readonly staleReset: boolean;
+}
+
+export const writingKey = (id: string, level: Level): string => `${id}:${level}`;
+
+const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
+const writingKeys = new Set(
+  LESSONS.flatMap((lesson) => [writingKey(lesson.id, 1), writingKey(lesson.id, 2)]),
+);
+
+const cleanStrings = (value: unknown, allowed: Set<string>): string[] =>
+  Array.isArray(value)
+    ? [
+        ...new Set(
+          value.filter(
+            (entry): entry is string => typeof entry === "string" && allowed.has(entry),
+          ),
+        ),
+      ]
+    : [];
+
+export function freshProgress(): Progress {
+  return {
+    activeLessonId: CORE_LESSONS[0].id,
+    level: 1,
+    quizDone: [],
+    workshopDone: [],
+    writingDone: [],
+    drafts: {},
+    assessedDrafts: {},
+    draftVersions: {},
+  };
+}
+
+export function parseProgress(raw: string | null): Progress {
+  const base = freshProgress();
+  try {
+    const parsed = JSON.parse(raw ?? "null") as unknown;
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return base;
+    const value = parsed as Record<string, unknown>;
+    const drafts: Record<string, string> = {};
+    if (value.drafts && typeof value.drafts === "object" && !Array.isArray(value.drafts)) {
+      for (const [key, draft] of Object.entries(value.drafts)) {
+        if (writingKeys.has(key) && typeof draft === "string") {
+          drafts[key] = draft.slice(0, 8000);
+        }
+      }
+    }
+
+    const draftVersions: Record<string, number> = {};
+    if (
+      value.draftVersions &&
+      typeof value.draftVersions === "object" &&
+      !Array.isArray(value.draftVersions)
+    ) {
+      for (const [key, ver] of Object.entries(value.draftVersions)) {
+        if (writingKeys.has(key) && typeof ver === "number" && Number.isInteger(ver) && ver >= 0) {
+          draftVersions[key] = ver;
+        }
+      }
+    }
+    for (const key of Object.keys(drafts)) {
+      if (draftVersions[key] === undefined) draftVersions[key] = 1;
+    }
+
+    const hasAssessedMap =
+      Boolean(value.assessedDrafts) &&
+      typeof value.assessedDrafts === "object" &&
+      !Array.isArray(value.assessedDrafts);
+    const rawAssessed = hasAssessedMap ? (value.assessedDrafts as Record<string, unknown>) : {};
+
+    const assessedDrafts: Record<string, string> = {};
+    const writingDone = cleanStrings(value.writingDone, writingKeys).filter((key) => {
+      const currentDraft = drafts[key] ?? "";
+      if (!canReviewDraft(currentDraft)) return false;
+      if (hasAssessedMap) {
+        const assessed = rawAssessed[key];
+        if (typeof assessed !== "string" || assessed !== currentDraft) return false;
+        assessedDrafts[key] = assessed;
+        return true;
+      }
+      // Backwards compatibility for pre-existing localStorage snapshots without assessedDrafts
+      assessedDrafts[key] = currentDraft;
+      return true;
+    });
+
+    return {
+      activeLessonId:
+        typeof value.activeLessonId === "string" && lessonIds.has(value.activeLessonId)
+          ? value.activeLessonId
+          : base.activeLessonId,
+      level: value.level === 2 ? 2 : 1,
+      quizDone: cleanStrings(value.quizDone, lessonIds),
+      workshopDone: cleanStrings(value.workshopDone, lessonIds),
+      writingDone,
+      drafts,
+      assessedDrafts,
+      draftVersions,
+    };
+  } catch {
+    return base;
+  }
+}
+
+function readEpoch(storage: StorageLike): number {
+  const raw = storage.getItem(RESET_EPOCH_KEY);
+  const num = Number.parseInt(raw ?? "0", 10);
+  return Number.isFinite(num) && num >= 0 ? num : 0;
+}
+
+/**
+ * Merges shared progress written by another tab without overriding the
+ * current tab's active lesson, level, or a draft currently being edited,
+ * and binding every self-assessment strictly to the exact draft text assessed.
+ */
+export function mergeExternalProgress(
+  local: Progress,
+  incoming: Progress,
+  focusedDraftKey: string | null = null,
+): Progress {
+  const drafts: Record<string, string> = {};
+  const assessedDrafts: Record<string, string> = {};
+  const draftVersions: Record<string, number> = {};
+  const writingDone: string[] = [];
+
+  const allKeys = new Set([
+    ...Object.keys(local.drafts),
+    ...Object.keys(incoming.drafts),
+    ...Object.keys(local.draftVersions),
+    ...Object.keys(incoming.draftVersions),
+  ]);
+
+  for (const key of allKeys) {
+    if (!writingKeys.has(key)) continue;
+    const localVer = local.draftVersions[key] ?? (key in local.drafts ? 1 : 0);
+    const incVer = incoming.draftVersions[key] ?? (key in incoming.drafts ? 1 : 0);
+
+    let chosenSource: "local" | "incoming";
+    if (key === focusedDraftKey) {
+      chosenSource = "local";
+    } else if (incVer > localVer) {
+      chosenSource = "incoming";
+    } else if (localVer > incVer) {
+      chosenSource = "local";
+    } else {
+      // Equal revision: prefer incoming draft; if identical text, keep assessment if either assessed that exact text
+      chosenSource = key in incoming.drafts ? "incoming" : "local";
+    }
+
+    const chosenDraft =
+      chosenSource === "local" ? local.drafts[key] : incoming.drafts[key];
+    const chosenVer =
+      chosenSource === "local" ? Math.max(localVer, key === focusedDraftKey ? incVer + 1 : localVer) : incVer;
+
+    if (typeof chosenDraft === "string") {
+      drafts[key] = chosenDraft;
+      draftVersions[key] = chosenVer;
+
+      const localAssessedSame =
+        local.writingDone.includes(key) &&
+        local.assessedDrafts[key] === chosenDraft &&
+        canReviewDraft(chosenDraft);
+      const incAssessedSame =
+        incoming.writingDone.includes(key) &&
+        incoming.assessedDrafts[key] === chosenDraft &&
+        canReviewDraft(chosenDraft);
+
+      // A newer draft version must NEVER inherit a stale assessment from an older version;
+      // only accept an assessment that matches the exact chosen draft text.
+      const isAssessed =
+        chosenSource === "local" && localVer > incVer
+          ? localAssessedSame
+          : chosenSource === "incoming" && incVer > localVer
+            ? incAssessedSame
+            : localAssessedSame || incAssessedSame;
+
+      if (isAssessed) {
+        writingDone.push(key);
+        assessedDrafts[key] = chosenDraft;
+      }
+    }
+  }
+
+  return {
+    activeLessonId: local.activeLessonId,
+    level: local.level,
+    quizDone: [...new Set([...local.quizDone, ...incoming.quizDone])],
+    workshopDone: [...new Set([...local.workshopDone, ...incoming.workshopDone])],
+    writingDone,
+    drafts,
+    assessedDrafts,
+    draftVersions,
+  };
+}
+
+/**
+ * Per-tab progress store guarded by a shared reset epoch in localStorage.
+ * If another tab resets progress, stale tabs refuse to write their old
+ * in-memory snapshot back to storage so deleted drafts can never reappear.
+ * On normal saves, newer draft revisions already written by another tab are
+ * preserved rather than clobbered by a stale tab switching levels.
+ */
+export function createProgressStore(getStorage: () => StorageLike | null) {
+  let knownEpoch = 0;
+
+  return {
+    load(): { progress: Progress; persistent: boolean } {
+      try {
+        const storage = getStorage();
+        if (!storage) return { progress: freshProgress(), persistent: false };
+        knownEpoch = readEpoch(storage);
+        const raw = storage.getItem(STORAGE_KEY);
+        return { progress: parseProgress(raw), persistent: true };
+      } catch {
+        return { progress: freshProgress(), persistent: false };
+      }
+    },
+
+    save(progress: Progress, focusedDraftKey: string | null = null): SaveResult {
+      try {
+        const storage = getStorage();
+        if (!storage) return { persistent: false, staleReset: false };
+        const currentEpoch = readEpoch(storage);
+        if (currentEpoch !== knownEpoch) {
+          knownEpoch = currentEpoch;
+          return { persistent: true, staleReset: true };
+        }
+        const existingRaw = storage.getItem(STORAGE_KEY);
+        const toWrite = existingRaw
+          ? mergeExternalProgress(progress, parseProgress(existingRaw), focusedDraftKey)
+          : progress;
+        storage.setItem(STORAGE_KEY, JSON.stringify(toWrite));
+        return { persistent: true, staleReset: false };
+      } catch {
+        return { persistent: false, staleReset: false };
+      }
+    },
+
+    reset(): boolean {
+      try {
+        const storage = getStorage();
+        if (!storage) return false;
+        const nextEpoch = readEpoch(storage) + 1;
+        storage.removeItem(STORAGE_KEY);
+        storage.setItem(RESET_EPOCH_KEY, String(nextEpoch));
+        knownEpoch = nextEpoch;
+        return true;
+      } catch {
+        return false;
+      }
+    },
+
+    hasExternalReset(): boolean {
+      try {
+        const storage = getStorage();
+        if (!storage) return false;
+        return readEpoch(storage) !== knownEpoch;
+      } catch {
+        return false;
+      }
+    },
+  };
+}
+
+const browserStore = createProgressStore(() =>
+  typeof window !== "undefined" ? window.localStorage : null,
+);
+
+export function loadProgress(): { progress: Progress; persistent: boolean } {
+  return browserStore.load();
+}
+
+export function saveProgress(progress: Progress, focusedDraftKey: string | null = null): SaveResult {
+  return browserStore.save(progress, focusedDraftKey);
+}
+
+export function resetStoredProgress(): boolean {
+  return browserStore.reset();
+}
+
+export function hasExternalReset(): boolean {
+  return browserStore.hasExternalReset();
+}
+
+export function isComplete(progress: Progress, lessonId: string): boolean {
+  const lesson = findLesson(lessonId);
+  if (!lesson) return false;
+  const key = writingKey(lessonId, 1);
+  const draft = progress.drafts[key] ?? "";
+  return (
+    progress.quizDone.includes(lessonId) &&
+    progress.workshopDone.includes(lessonId) &&
+    progress.writingDone.includes(key) &&
+    progress.assessedDrafts[key] === draft &&
+    canReviewDraft(draft)
+  );
+}
+
+export function completion(progress: Progress): {
+  completed: number;
+  total: number;
+  percent: number;
+} {
+  const completed = CORE_LESSONS.filter((lesson) => isComplete(progress, lesson.id)).length;
+  const total = CORE_LESSONS.length;
+  return {
+    completed,
+    total,
+    percent: Math.round((completed / total) * 100),
+  };
+}

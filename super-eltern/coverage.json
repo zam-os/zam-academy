@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "checked": "2026-12-22",
+  "curriculum": "docs/plans/2026-12-22-super-eltern-konzept.md",
+  "source_audit": "docs/super-eltern-quellen.md",
+  "audience": "Eltern & Familien",
+  "subject": "elternschaft",
+  "stage": "Stufe 1 (LB 1 & LB 3)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 & LB 3, 3 interaktive Hauptlabore, 32 ZAM-Karten): Entwicklung, Bindung & altersgerechte Bedürfnisse 0–10 Jahre (LB 1) sowie Spielen, Sprache & 0-€-Freizeit statt Event-Stress (LB 3), einschließlich aller vier verbindlichen Stufe-1-Sicherheits-Leitplanken (NZFH-Schütteltrauma-Notfallkette & § 1631 Abs. 2 BGB; Familienbett-Ausschlüsse; BAG stilles Ertrinken & BfR Knopfzellen; AWMF S2k 027-075 Bildschirmzeiten; 24/7- vs. Tages-Hilfsnummern). LB 2 & LB 4 folgen in Stufe 2 (v0.1), LB 5 & LB 6 in Stufe 3 (v0.2).",
+  "sources": [
+    {
+      "id": "bgb-1631",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1631.html",
+      "title": "§ 1631 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "awmf-medien-ueberblick",
+      "url": "https://medienleitlinie.de/00-wichtigste-empfehlungen.html",
+      "title": "Die wichtigsten Empfehlungen auf einen Blick – Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs in Kindheit und Jugend",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "awmf-medien-detail",
+      "url": "https://medienleitlinie.de/03-empfehlungen.html",
+      "title": "3 Empfehlungen – Leitlinie zur Prävention dysregulierten Bildschirmmediengebrauchs in Kindheit und Jugend",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-under-5",
+      "url": "https://www.who.int/publications/i/item/9789241550536",
+      "title": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-under-5-news",
+      "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+      "title": "To grow up healthy, children need to sit less and play more",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-2020",
+      "url": "https://www.who.int/publications/i/item/9789240015128",
+      "title": "WHO guidelines on physical activity and sedentary behaviour",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-fact-sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "title": "Physical activity",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-entwicklung",
+      "url": "https://www.kindergesundheit-info.de/themen/entwicklung/",
+      "title": "Die kindliche Entwicklung | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-trotz",
+      "url": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/trotzverhalten/",
+      "title": "Kindliche Trotzphase | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-spielen",
+      "url": "https://www.kindergesundheit-info.de/themen/spielen/hauptsache-spielen/",
+      "title": "Warum Spielen so wichtig ist | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-spielen-1-3",
+      "url": "https://www.kindergesundheit-info.de/themen/spielen/1-3-jahre/",
+      "title": "Spielen im Kleinkindalter | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-spielen-3-6",
+      "url": "https://www.kindergesundheit-info.de/themen/spielen/3-6-jahre/",
+      "title": "Spielen im Kita- und Vorschulalter | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-bewegung",
+      "url": "https://www.kindergesundheit-info.de/themen/bewegung-und-sport/wie-viel-bewegung-ist-gut/",
+      "title": "Wie viel Bewegung ist gut? | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-bewegungsideen",
+      "url": "https://www.kindergesundheit-info.de/themen/bewegung-und-sport/bewegungsideen-fuer-kinder-und-jugendliche/",
+      "title": "Bewegungsideen für Kinder und Jugendliche | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-schlafen",
+      "url": "https://www.kindergesundheit-info.de/themen/schlafen/",
+      "title": "Schlafen | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-schlafumgebung",
+      "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/",
+      "title": "Die Schlafumgebung für das Baby | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-schlaf-infografik",
+      "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/sichere-schlafumgebung/",
+      "title": "Infografik: Sichere Schlafumgebung | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-medien-dauer",
+      "url": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/mediennutzung/hoechstdauer/",
+      "title": "Tabelle: Wie oft und wie lange dürfen Kinder Medien nutzen? | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-giftnotruf",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+      "title": "Giftnotrufzentralen | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-fruehe-hilfen",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/",
+      "title": "Was sind Frühe Hilfen? | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-schuetteln",
+      "url": "https://www.elternsein.info/schuetteln/gefahr-schuetteln/",
+      "title": "Gefahr Schütteltrauma | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-buendnis",
+      "url": "https://www.fruehehilfen.de/das-nzfh/buendnis-gegen-schuetteltrauma/",
+      "title": "Bündnis gegen Schütteltrauma | NZFH Frühe Hilfen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-schreiambulanzen",
+      "url": "https://www.elternsein.info/schreien/suche-schreiambulanzen/",
+      "title": "Suche Schreiambulanzen | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-spiele",
+      "url": "https://www.elternsein.info/alltag-mit-kind/erziehung/spiele-fuer-babys-und-kleinkinder/",
+      "title": "Spiele für Babys und Kleinkinder | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-ertrinken",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/ertrinken",
+      "title": "Unfälle vermeiden: Ertrinken bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-schwimmhilfen",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/produktdatenbank/schwimmhilfen-/-auftriebshilfen-im-wasser",
+      "title": "Schwimmhilfen - Tipps zu Kauf und Nutzung | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bfr-knopfzellen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/",
+      "title": "Gefährliche Verätzungen im Hals: Fragen und Antworten zu Knopfzellen - BfR",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "stiftung-lesen-monitor",
+      "url": "https://www.stiftunglesen.de/ueber-uns/forschung/studien/vorlesemonitor",
+      "title": "Vorlesestudie 2021: Stiftung Lesen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "stiftung-lesen-gruende",
+      "url": "https://www.stiftunglesen.de/informieren/unsere-themen/10-gruende-fuers-vorlesen",
+      "title": "10 Gründe fürs Vorlesen: Stiftung Lesen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kbv-116117",
+      "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+      "title": "116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst) | 116117.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "telefonseelsorge",
+      "url": "https://www.telefonseelsorge.de/",
+      "title": "TelefonSeelsorge® Deutschland | Sorgen kann man teilen. 0800/1110111 · 0800/1110222 · 116123. Ihr Anruf ist kostenfrei.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ngk-eltern",
+      "url": "https://www.nummergegenkummer.de/elternberatung/",
+      "title": "Beratung für Eltern und andere Bezugspersonen | Nummer gegen Kummer",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ngk-kinder",
+      "url": "https://www.nummergegenkummer.de/kinder-und-jugendberatung/faq-kinder-und-jugendtelefon/",
+      "title": "Kostenfreie Telefonberatung für Kinder und Jugendliche",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hilfetelefon-frauen",
+      "url": "https://www.hilfetelefon.de/",
+      "title": "Startseite: Hilfetelefon",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hilfetelefon-maenner",
+      "url": "https://www.maennerhilfetelefon.de/",
+      "title": "Startseite | Hilfetelefon Gewalt an Männern",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hilfe-portal-missbrauch",
+      "url": "https://www.hilfe-portal-missbrauch.de/startseite",
+      "title": "Startseite - Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-12-22"
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du erklärst Feinfühligkeit („Serve and Return“ nach Shonkoff & Bales 2011; Madigan 2024; Bakermans-Kranenburg 2003; Stresspuffer nach Shonkoff et al. 2012), ordnest Beziehungsreparatur (Tronick 1978) gegen Perfektionsdruck und kulturelle Einseitigkeit (Keller 2018) ein — inkl. vollständiger Stufe-1-Leitplanke zu Schütteltrauma (NZFH), § 1631 Abs. 2 BGB sowie 24/7- vs. Tages-Hilfen.",
+      "lessons": [
+        "bindung-feinfuehligkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung mit Primärstudien-Nachweis und verbindlicher NZFH-/§ 1631-BGB-/Hilfsnummern-Sicherheitsbox, interaktives 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Level-1- & Level-2-Transfer und 4 ZAM-Karten (das gelebte Beziehungshandeln im Alltag liegt außerhalb der App)."
+    },
+    {
+      "lb": 1,
+      "competence": "Du ordnest altersgerechte Bedürfnisse und Grenzen der Impulskontrolle (0–1, 1–3, 3–6, 6–10 J.; Diamond 2013; Moffitt 2011; BIÖG) korrekt ein und vermeidest Fehldeutungen normaler Entwicklung als „Absicht“ — inkl. AWMF-S2k-Medienanker 0–12 J. (027-075, an einzelnen Tagen bis 9 J.).",
+      "lessons": [
+        "entwicklungsfenster-beduerfnisse"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. AWMF-S2k-Sicherheitsbox, interaktives 3-teiliges SVG-Schaubild, Hauptlabor 1a (Alters- & Bedürfnis-Kompass 0–10 J. mit 8 fiktiven Szenen, qualitativer EF-Veranschaulichung, Realitätscheck und 3 erreichbaren Zielen), Schnellcheck, Werkstatt, Level 1 & 2 und 4 ZAM-Karten."
+    },
+    {
+      "lb": 1,
+      "competence": "Du wendest alle SIDS-Schutzregeln im 1. Lebensjahr an — Einschlaf-Ablage immer in Rückenlage, vor sicherem Drehen sanft zurückdrehen (BIÖG) vs. selbstständiges Drehen in beide Richtungen (AAP Moon 2022), fester Untergrund, Schlafsack, BIÖG-Richtwert 18 °C, kein Mützchen, keine Kissen/Nestchen/losen Decken, eigenes Bett im Elternschlafzimmer (auch bei Flaschennahrung), rauchfrei, Schnuller-Option sowie klare Familienbett-Ausschlussregeln — plus AASM-Schlafspannen (Paruthi 2016) und Abendroutinen (Mindell 2015).",
+      "lessons": [
+        "kinderschlaf-sids-routinen"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Familienbett-Ausschluss-, Dreh- & nächtlicher NZFH-Notfall-Sicherheitsbox, 3-teiliges SVG-Schaubild, Hauptlabor 1b (Schlaf- & SIDS-Sicherheits-Prüfstand mit strikter Sicherheitsinvariante ohne Falsch-Grün und ohne verharmlosende Elternbett-Meldung, getrennter Ablage-/Dreh-Prüfung, Temperatur-/AASM-Skala und 3 kumulativen Zielen), Schnellcheck, Werkstatt, Level 1 & 2 und 4 ZAM-Karten (reale Schlafplatzgestaltung erfolgt zu Hause)."
+    },
+    {
+      "lb": 1,
+      "competence": "Du unterscheidest konkretes Prozess-Lob von starrem Eigenschafts-Lob (Mueller & Dweck 1998; Gunderson 2013; nüchtern eingeordnet nach Sisk 2018) und wählst altersgerechte Alltagsaufgaben im Sinne von Autonomie, Kompetenz und Verbundenheit (Ryan & Deci 2000).",
+      "lessons": [
+        "selbstwirksamkeit-alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung mit realistischer Einordnung (Sisk 2018), interaktives 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Level 1 & 2 und 4 ZAM-Karten (die reale Alltagsbeteiligung geschieht zu Hause)."
+    },
+    {
+      "lb": 3,
+      "competence": "Du ordnest zentrale Spielformen (Bauen/Konstruieren, Rollenspiel, Kooperations- und Bewegungsspiele, Alltagsbeteiligung; Yogman 2018) sowie kalkuliertes Risikospiel draußen (Brussoni 2015 inkl. GRADE-Grenzen) fachlich ein, trennst Risiko sauber von versteckter Gefahr (inkl. BfR-/ESPGHAN-Knopfzellen- und BAG-Ertrinkungshinweis) und wendest Spielzeug-Rotation als Praxisanregung (Dauch 2018) an.",
+      "lessons": [
+        "freies-spiel-weniger-spielzeug"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung mit BfR-/ESPGHAN-Knopfzellen- & BAG-Ertrinkungs-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt, Level 1 & 2 und 4 ZAM-Karten (reale Spielzeug-Rotation und Haushaltssicherung erfolgen zu Hause)."
+    },
+    {
+      "lb": 3,
+      "competence": "Du wendest die Prinzipien des dialogischen Vorlesens (PEER-Kreislauf: Prompt, Evaluate, Expand, Repeat; Whitehurst 1988; Dowdall 2020: 19 RCTs mit kleinen Spracheffekten und Dosis-Abhängigkeit ohne Alterseffekt; Mol 2008) und wechselseitiger Gesprächswechsel (Romeo 2018; Sperry 2019; Stiftung Lesen) für 0 € an.",
+      "lessons": [
+        "dialogisches-vorlesen-sprache"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung mit differenzierter Studien-Einordnung, interaktives 3-teiliges SVG-Schaubild, Schnellcheck, 4-Schritte-Timeline-Werkstatt (PEER inkl. echtem Repeat-Schritt), Level 1 & 2 und 4 ZAM-Karten; reales Vorlesen und Bibliotheksbesuche finden außerhalb der App statt."
+    },
+    {
+      "lb": 3,
+      "competence": "Du wendest die altersgenauen Bewegungsrichtwerte von BIÖG (0–3 J. so viel wie möglich, 4–6 J. ≥ 180 Min., 7–18 J. ≥ 90 Min. davon 30 Min. anstrengend) und WHO (< 1 J. noch nicht mobil ≥ 30 Min. wache Bauchlage; 1–2 J. ≥ 180 Min., 3–4 J. inkl. MVPA, 5–17 J. Ø ≥ 60 Min. MVPA) sauber getrennt an und stellst alters-, wetter-, energie- und budgetgerechte 0-€-Aktivitäten zusammen — inkl. BAG-Schutzregel gegen stilles Ertrinken.",
+      "lessons": [
+        "bewegung-natur-null-euro"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. differenzierter Einordnung (Tillmann 2018; Brenner 2009) sowie BAG-Ertrinkungs- & BfR-/ESPGHAN-Knopfzellen-Sicherheitsbox, maßstäbliches 3-teiliges SVG-Schaubild, Hauptlabor 3 (0-€-Freizeit-Baukasten mit transparenten Modellannahmen, 6 Einzelaltern und 3 kumulativen Zielen), Schnellcheck, Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Bewegung findet draußen statt."
+    },
+    {
+      "lb": 3,
+      "competence": "Du durchschaust überteuerte Konsum-Events als Überreizungs- und Erschöpfungsquelle, setzt kurze 5-Minuten-Spielimpulse statt Dauer-Animation und nutzt Langeweile konstruktiv als Kreativitätsraum (Ginsburg 2007; Yogman 2018) unter Wahrung der AWMF-S2k-Bildschirmzeiten.",
+      "lessons": [
+        "spielimpuls-ohne-animateur"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. AWMF-S2k-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; eigene Wochenendgestaltung erfolgt im Familienalltag."
+    }
+  ]
+}

@@ -318,22 +318,6 @@
       ]
     },
     {
-      "id": "super-eltern",
-      "title": "Super-Mom / Super-Dad",
-      "subject": "elternschaft",
-      "audience": "Eltern & Familien",
-      "desc": "Kindliche Entwicklung und altersgerechte Bedürfnisse im Blick behalten, entwicklungsfördernde Spiele und kostenlose Freizeitideen kennen sowie Gemeinschaft mit anderen Eltern und Familien aufbauen.",
-      "outcome": "Sichere Begleitung ohne teure Konsum-Events und mehr Gemeinschaft mit anderen Familien auch außerhalb von Kita und Schule.",
-      "basis": "Nationales Zentrum Frühe Hilfen (NZFH), BZgA / BIÖG, SCHAU HIN!",
-      "topics": [
-        "Entwicklung & Bedürfnisse nach Alter",
-        "Entwicklungsfördernde Spiele & Alltag",
-        "Starke Freizeit ohne teure Events",
-        "Raus aus der Isolation: Familiengemeinschaft",
-        "Klare Grenzen, Medien & Eltern-Energie"
-      ]
-    },
-    {
       "id": "alternde-eltern",
       "title": "Fürsorge für alternde Eltern",
       "subject": "alternde-eltern",
@@ -5981,6 +5965,26 @@
         "Familienküche, Responsive Feeding & Esskultur ohne Machtkampf"
       ],
       "desc": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Vollausbau LB 1 bis LB 6): Sättigungsarchitektur, Trinken/Koffein/Alkohol (DGE 2024, WHO 2023, Gardiner 2023/2025), UPF differenziert & Alltagsteller nach DGE 2024; kritische Mikronährstoffe (Jod 150 µg, Vitamin D 20 µg, Folsäure 400/800 µg, Eisen), DGE Vegan 2024, Diät-RCTs (DIETFITS, Liu 2022) & klinische Grenzen (§§ 20, 43 SGB V, BIÖG, 112); EU-LMIV, Health Claims, Nutri-Score (§ 4a LMIDV), Grundpreis (§§ 4, 5 PAngV) & Abend-Defaults; 12-Teile-Basisvorrat, 15-Minuten-/Low-Energy-Küche, BfR-/WHO-Küchensicherheit (≥ 70 °C / ≥ 60 °C / < 7 °C / max. 2 h) & Acrylamid; 1 000 Tage (Schwangerschaft, Stillzeit, Beikost 5.–7. Mon.), akute Kleinkind-Sicherheit (kein Honig < 1 J., Nüsse gemahlen/Mus, rohe Karotten gerieben/weich, Trauben längs geviertelt, keine rohen Tierprodukte), Kindergetränke/Quetschbeutel/Brotdose; sowie Responsive Feeding & Verantwortungsteilung (Satter sDOR), druckfreies Picky Eating (Mere Exposure), Baukasten-Familienessen (Kinderportion vor dem Salzen) und Wochenrhythmus ohne Perfektionsdruck. 22 Lektionen mit interaktiven SVG-Schaubildern, acht Hauptlaboren, Fallwerkstätten auf zwei Stufen und 88 ZAM-Karten."
+    },
+    {
+      "id": "super-eltern",
+      "app": "super-eltern",
+      "version": "0.0",
+      "title": "Super-Mom / Super-Dad",
+      "fach": "elternschaft",
+      "grade": null,
+      "school": null,
+      "audience": "Eltern & Familien",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)",
+        "Spielen, Sprache & 0-€-Freizeit statt Event-Stress"
+      ],
+      "desc": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3 · 0–10 Jahre): Bindung, Serve and Return & Beziehungsreparatur statt Perfektion (inkl. NZFH-Schütteltrauma-Notfallkette, § 1631 Abs. 2 BGB & 24/7- vs. Tages-Hilfen), Entwicklungsfenster & Exekutive Funktionen (inkl. AWMF S2k 027-075 Bildschirmzeit-Anker), kindlicher Schlaf, Abendroutinen & SIDS-Schutz (BIÖG, AAP Moon 2022, Familienbett-Ausschlüsse, AASM), Selbstwirksamkeit & Prozess-Lob sowie freies Spiel, Risikospiel & Spielzeug-Rotation (inkl. BfR-Knopfzellen- & BAG-Ertrinkungsschutz), dialogisches Vorlesen für 0 €, altersgenaue Bewegung nach BIÖG & WHO (inkl. < 1 J. wache Bauchlage) und 0-€-Freizeit ohne Dauer-Animation. 8 Lektionen mit interaktiven SVG-Schaubildern, drei Hauptlaboren, Fallwerkstätten auf zwei Stufen und 32 ZAM-Karten."
     }
   ]
 }
