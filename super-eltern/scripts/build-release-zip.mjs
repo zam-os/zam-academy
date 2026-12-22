@@ -23,7 +23,7 @@ copyFileSync(distHtml, join(bundleDir, appFile));
 
 const winBat = [
   "@echo off",
-  "title Super-Mom / Super-Dad · ZAM Academy",
+  "title ZAM Academy - Super-Mom / Super-Dad",
   `start "" "%~dp0${appFile}"`,
   "",
 ].join("\r\n");

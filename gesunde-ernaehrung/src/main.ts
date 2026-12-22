@@ -17,6 +17,7 @@ import {
   isComplete,
   loadProgress,
   mergeExternalProgress,
+  type Progress,
   RESET_EPOCH_KEY,
   resetStoredProgress,
   saveProgress,
@@ -70,19 +71,34 @@ function handleExternalReset(notify = true): void {
   progress = reloaded.progress;
   persistent = reloaded.persistent;
   clearTransientUiState();
+  // The cleared state starts at the first lesson; the page stays where its address points.
+  applyDeepLink();
   render();
   if (notify) {
     showToast("Lernstand und Texte wurden in einem anderen Tab gelöscht.", "info");
   }
 }
 
-function persist(): boolean {
-  const res = saveProgress(progress);
+/** Takes over merged progress; a comparison belongs to the text it was made for. */
+function adoptProgress(next: Progress): void {
+  const prevDrafts = progress.drafts;
+  progress = next;
+  for (const [key, text] of Object.entries(progress.drafts)) {
+    if (prevDrafts[key] !== text) {
+      comparisons.delete(key);
+      rubricChecks.delete(key);
+    }
+  }
+}
+
+function persist(editedDraftKey: string | null = null): boolean {
+  const res = saveProgress(progress, editedDraftKey);
   persistent = res.persistent;
   if (res.staleReset) {
     handleExternalReset(true);
     return false;
   }
+  adoptProgress(res.progress);
   const note = document.getElementById("storage-note");
   if (note) {
     note.textContent = persistent
@@ -378,6 +394,25 @@ function renderWriting(lesson: Lesson): string {
   </section>`;
 }
 
+function evidencePillsHtml(lesson: Lesson): string {
+  const pills: readonly (readonly [boolean, string])[] = [
+    [progress.quizDone.includes(lesson.id), "Schnellcheck"],
+    [progress.workshopDone.includes(lesson.id), "Werkstatt"],
+    [progress.writingDone.includes(writingKey(lesson.id, 1)), "Level 1 begründet"],
+    [progress.writingDone.includes(writingKey(lesson.id, 2)), "Level 2 Transfer (optional)"],
+  ];
+  return `<div class="evidence-pills">${pills
+    .map(([done, label]) => `<span class="${done ? "done" : ""}">${done ? "✓" : "○"} ${label}</span>`)
+    .join("")}</div>`;
+}
+
+/** Updates the checklist in place, so the textarea keeps its focus and cursor. */
+function refreshEvidencePills(): void {
+  const lesson = findLesson(progress.activeLessonId);
+  const pills = main.querySelector(".evidence-pills");
+  if (lesson && pills) pills.outerHTML = evidencePillsHtml(lesson);
+}
+
 function renderLesson(): string {
   const lesson = findLesson(progress.activeLessonId) ?? LESSONS[0];
   const stage = STAGES.find((s) => s.lb === lesson.lb)!;
@@ -389,7 +424,6 @@ function renderLesson(): string {
   const selectedQuiz = quizSelections.get(lesson.id);
   const qfb = quizFeedbackText.get(lesson.id);
   const figSel = figureParts.get(lesson.figureId) ?? 0;
-  const l2Done = progress.writingDone.includes(writingKey(lesson.id, 2));
 
   return `<article data-lb="${lesson.lb}">
     <div class="lesson-top">
@@ -404,12 +438,7 @@ function renderLesson(): string {
       <span class="eyebrow">LERNBEREICH ${stage.lb} · ${esc(stage.shortTitle)}</span>
       <h1>${esc(lesson.title)}</h1>
       <p class="lesson-intro">${esc(lesson.intro)}</p>
-      <div class="evidence-pills">
-        <span class="${progress.quizDone.includes(lesson.id) ? "done" : ""}">${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</span>
-        <span class="${progress.workshopDone.includes(lesson.id) ? "done" : ""}">${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt</span>
-        <span class="${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "done" : ""}">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 begründet</span>
-        <span class="${l2Done ? "done" : ""}">${l2Done ? "✓" : "○"} Level 2 Transfer (optional)</span>
-      </div>
+      ${evidencePillsHtml(lesson)}
     </header>
 
     <section class="panel">
@@ -450,7 +479,7 @@ function renderLesson(): string {
         </fieldset>
         <button type="submit" class="button accent">Antwort prüfen</button>
       </form>
-      ${qfb ? `<p class="feedback ${qfb.ok ? "ok" : "warn"}" role="status">${esc(qfb.text)}</p>` : ""}
+      ${qfb ? `<p id="quiz-feedback" class="feedback ${qfb.ok ? "ok" : "warn"}" role="status">${esc(qfb.text)}</p>` : ""}
     </section>
 
     ${renderWorkshop(lesson)}
@@ -581,13 +610,25 @@ function showResetModal(): void {
   const dialog = openNativeDialog(
     "Lokalen Fortschritt zurücksetzen?",
     `<p>Alle Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte in diesem Browserprofil werden gelöscht. Das lässt sich nicht rückgängig machen.</p>
+    <p id="reset-error" class="feedback warn" role="alert" hidden></p>
     <form method="dialog" class="self-actions">
       <button type="submit" value="cancel" class="button secondary" autofocus>Abbrechen</button>
       <button type="button" class="button danger" id="confirm-reset">Alles löschen</button>
     </form>`,
   );
   dialog.querySelector("#confirm-reset")?.addEventListener("click", () => {
-    resetStoredProgress();
+    const ok = resetStoredProgress();
+    if (!ok) {
+      const errEl = dialog.querySelector<HTMLElement>("#reset-error");
+      if (errEl) {
+        errEl.hidden = false;
+        errEl.textContent =
+          "Löschen konnte im lokalen Browserspeicher nicht bestätigt werden. Bitte versuche es erneut oder entferne die Website-Daten manuell über die Browser-Einstellungen.";
+      }
+      const btn = dialog.querySelector<HTMLButtonElement>("#confirm-reset");
+      if (btn) btn.textContent = "Erneut versuchen";
+      return;
+    }
     progress = freshProgress();
     clearTransientUiState();
     dialog.close("delete");
@@ -617,12 +658,16 @@ function bindLessonEvents(): void {
     });
   });
 
-  const selectFigurePart = (figId: string, partIdx: number) => {
+  const selectFigurePart = (figId: string, partIdx: number, el: HTMLElement) => {
     figureParts.set(figId, partIdx);
+    // The panel is redrawn, so keyboard focus moves to the same control in the new panel.
+    const selector = `${el.matches(".svg-hotspot") ? ".svg-hotspot" : "button"}[data-figure="${figId}"][data-part="${partIdx}"]`;
+    const hadFocus = document.activeElement === el;
     const panel = main.querySelector(".figure-panel");
     if (panel) {
       panel.outerHTML = renderFigure(figId, partIdx);
       bindFigureControls();
+      if (hadFocus) main.querySelector<HTMLElement>(selector)?.focus({ preventScroll: true });
     }
   };
 
@@ -630,11 +675,11 @@ function bindLessonEvents(): void {
     main.querySelectorAll<HTMLElement>("[data-figure][data-part]").forEach((el) => {
       const figId = el.dataset.figure ?? "";
       const partIdx = Number(el.dataset.part ?? 0);
-      el.addEventListener("click", () => selectFigurePart(figId, partIdx));
+      el.addEventListener("click", () => selectFigurePart(figId, partIdx, el));
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
-          selectFigurePart(figId, partIdx);
+          selectFigurePart(figId, partIdx, el);
         }
       });
     });
@@ -645,7 +690,14 @@ function bindLessonEvents(): void {
     bindLab(lesson.lab, main, labStates);
   }
 
-  // Quiz
+  // Quiz: a verdict belongs to the answer it was given for.
+  main.querySelectorAll<HTMLInputElement>('input[name="quiz"]').forEach((radio) => {
+    radio.addEventListener("change", () => {
+      quizSelections.set(lesson.id, Number(radio.value));
+      quizFeedbackText.delete(lesson.id);
+      main.querySelector("#quiz-feedback")?.remove();
+    });
+  });
   main.querySelector<HTMLFormElement>("#quiz-form")?.addEventListener("submit", (e) => {
     e.preventDefault();
     const checked = main.querySelector<HTMLInputElement>('input[name="quiz"]:checked');
@@ -723,7 +775,9 @@ function bindLessonEvents(): void {
       return;
     }
     progress.drafts[key] = value;
+    progress.draftVersions[key] = (progress.draftVersions[key] ?? 0) + 1;
     progress.writingDone = progress.writingDone.filter((item) => item !== key);
+    delete progress.assessedDrafts[key];
     comparisons.delete(key);
     rubricChecks.delete(key);
     main.querySelector(".model-answer")?.remove();
@@ -733,7 +787,7 @@ function bindLessonEvents(): void {
     if (note) note.textContent = canReviewDraft(value) ? "" : "Schreibe zunächst mindestens 20 Zeichen.";
     const doneMark = main.querySelector("#writing-done");
     if (doneMark) doneMark.textContent = "";
-    persist();
+    if (persist(key)) refreshEvidencePills();
   });
 
   main.querySelector("#compare")?.addEventListener("click", () => {
@@ -758,10 +812,13 @@ function bindLessonEvents(): void {
 
   main.querySelector("#accept-writing")?.addEventListener("click", () => {
     const arr = rubricChecks.get(key) ?? [false, false, false];
-    if (!canAcceptSelfAssessment(progress.drafts[key] ?? "", arr)) return;
+    const currentDraft = progress.drafts[key] ?? "";
+    if (!canAcceptSelfAssessment(currentDraft, arr)) return;
     addOnce(progress.writingDone, key);
+    progress.assessedDrafts[key] = currentDraft;
     if (!persist()) return;
-    showToast("Eigene Einschätzung gespeichert.", "success");
+    // Another tab may have saved a newer text, which this assessment does not cover.
+    if (progress.writingDone.includes(key)) showToast("Eigene Einschätzung gespeichert.", "success");
     render();
   });
 
@@ -790,6 +847,12 @@ function render(): void {
   updateHeaderProgress();
 }
 
+// The skip link moves the focus only. As a hash route, "#main" would leave the lesson.
+document.querySelector(".skip-link")?.addEventListener("click", (e) => {
+  e.preventDefault();
+  main.focus();
+});
+
 // Header controls
 document.getElementById("home")?.addEventListener("click", (e) => {
   e.preventDefault();
@@ -816,20 +879,28 @@ document.getElementById("theme")?.addEventListener("click", () => {
 });
 
 window.addEventListener("storage", (e) => {
-  if (e.key === RESET_EPOCH_KEY || (e.key === STORAGE_KEY && e.newValue === null)) {
+  if (e.key === RESET_EPOCH_KEY) {
     handleExternalReset(true);
+  } else if (e.key === STORAGE_KEY && e.newValue === null) {
+    // A reset first removes the progress, then raises the epoch: two events, one message.
+    handleExternalReset(false);
   } else if (e.key === STORAGE_KEY && e.newValue !== null) {
-    const reloaded = loadProgress();
+    adoptProgress(mergeExternalProgress(progress, loadProgress().progress));
     const activeEl = document.activeElement;
-    const isEditingDraft = activeEl instanceof HTMLTextAreaElement && activeEl.id === "draft";
-    const focusedDraftKey = isEditingDraft
-      ? writingKey(progress.activeLessonId, progress.level)
-      : null;
-    progress = mergeExternalProgress(progress, reloaded.progress, focusedDraftKey);
-    if (isEditingDraft) {
+    const draft = activeEl instanceof HTMLTextAreaElement && activeEl.id === "draft" ? activeEl : null;
+    const key = writingKey(progress.activeLessonId, progress.level);
+    if (draft && draft.value === (progress.drafts[key] ?? "")) {
+      // Same text: leave the textarea alone.
+      refreshEvidencePills();
       updateHeaderProgress();
-    } else {
-      render();
+      return;
+    }
+    const cursor = draft?.selectionStart ?? 0;
+    render();
+    if (draft) {
+      const redrawn = main.querySelector<HTMLTextAreaElement>("#draft");
+      redrawn?.focus({ preventScroll: true });
+      redrawn?.setSelectionRange(cursor, cursor);
     }
   }
 });

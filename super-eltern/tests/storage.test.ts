@@ -30,7 +30,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     const tab1 = createProgressStore(() => shared);
     const tab2 = createProgressStore(() => shared);
 
-    // Tab 1 completes all 8 lessons at both levels (16 drafts + 8 completions)
+    // Tab 1 completes all lessons at both levels (44 drafts + 22 completions)
     const state1 = tab1.load().progress;
     for (const lesson of LESSONS) {
       state1.quizDone.push(lesson.id);
@@ -44,7 +44,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
         state1.writingDone.push(key);
       }
     }
-    expect(tab1.save(state1)).toEqual({ persistent: true, staleReset: false });
+    expect(tab1.save(state1)).toMatchObject({ persistent: true, staleReset: false });
     expect(completion(state1).completed).toBe(LESSONS.length);
     expect(Object.keys(state1.drafts)).toHaveLength(LESSONS.length * 2);
 
@@ -61,7 +61,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     // Tab 2 switches level and attempts to save its stale in-memory snapshot
     state2.level = 2;
     const staleWrite = tab2.save(state2);
-    expect(staleWrite).toEqual({ persistent: true, staleReset: true });
+    expect(staleWrite).toMatchObject({ persistent: true, staleReset: true });
 
     // Storage must still contain ZERO drafts and ZERO completions after reload
     expect(shared.getItem(STORAGE_KEY)).toBeNull();
@@ -72,7 +72,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     // After Tab 2 reloads fresh state, normal saving works cleanly again
     const freshTab2 = tab2.load().progress;
     freshTab2.quizDone.push(LESSONS[0].id);
-    expect(tab2.save(freshTab2)).toEqual({ persistent: true, staleReset: false });
+    expect(tab2.save(freshTab2)).toMatchObject({ persistent: true, staleReset: false });
     expect(createProgressStore(() => shared).load().progress.quizDone).toEqual([LESSONS[0].id]);
   });
 
@@ -110,24 +110,24 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     stateA.assessedDrafts[key] = stateA.drafts[key];
     stateA.draftVersions[key] = 1;
     stateA.writingDone.push(key);
-    expect(tabA.save(stateA, key)).toEqual({ persistent: true, staleReset: false });
+    expect(tabA.save(stateA, key)).toMatchObject({ persistent: true, staleReset: false });
     expect(completion(stateA).completed).toBe(1);
 
-    // 2. Tab B loads (sees 1/8) and replaces Draft X with a new unassessed Draft Y (≥ 20 chars)
+    // 2. Tab B loads (sees 1/22) and replaces Draft X with a new unassessed Draft Y (≥ 20 chars)
     const stateB = tabB.load().progress;
     expect(completion(stateB).completed).toBe(1);
     stateB.drafts[key] = "Komplett neue, noch nicht selbst eingeschätzte Antwort aus Tab B.";
     stateB.draftVersions[key] = (stateB.draftVersions[key] ?? 0) + 1;
     stateB.writingDone = stateB.writingDone.filter((k) => k !== key);
     delete stateB.assessedDrafts[key];
-    expect(tabB.save(stateB, key)).toEqual({ persistent: true, staleReset: false });
+    expect(tabB.save(stateB, key)).toMatchObject({ persistent: true, staleReset: false });
     expect(completion(stateB).completed).toBe(0);
 
     // 3. Tab A (without reloading yet) switches level and saves its older snapshot
     stateA.level = 2;
-    expect(tabA.save(stateA)).toEqual({ persistent: true, staleReset: false });
+    expect(tabA.save(stateA)).toMatchObject({ persistent: true, staleReset: false });
 
-    // 4. Both tabs reload: Draft Y MUST remain and completion MUST stay 0/8!
+    // 4. Both tabs reload: Draft Y MUST remain and completion MUST stay 0/22!
     const reloaded = createProgressStore(() => shared).load().progress;
     expect(reloaded.drafts[key]).toBe(
       "Komplett neue, noch nicht selbst eingeschätzte Antwort aus Tab B.",
@@ -136,47 +136,130 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     expect(completion(reloaded).completed).toBe(0);
   });
 
-  it("merges shared progress from another tab without overriding active lesson, level or focused draft", () => {
-    const sleepId = "kinderschlaf-sids-routinen";
-    const playId = "bewegung-natur-null-euro";
-    const playDraft = "Abgeschlossener Text aus Tab B zur Bewegungs-Lektion.";
+  it("merges shared progress from another tab without overriding active lesson, level or a newer draft", () => {
+    const firstId = "kinderschlaf-sids-routinen";
+    const secondId = "bewegung-natur-null-euro";
+    const secondDraft = "Abgeschlossener Text aus Tab B zur zweiten Lektion.";
     const local = {
       ...freshProgress(),
-      activeLessonId: sleepId,
+      activeLessonId: firstId,
       level: 1 as const,
-      quizDone: [sleepId],
-      drafts: { [writingKey(sleepId, 1)]: "Mein laufender Entwurf im aktiven Tab A mit genug Text." },
-      draftVersions: { [writingKey(sleepId, 1)]: 2 },
+      quizDone: [firstId],
+      drafts: { [writingKey(firstId, 1)]: "Mein laufender Entwurf im aktiven Tab A mit genug Text." },
+      draftVersions: { [writingKey(firstId, 1)]: 2 },
     };
     const incoming = {
       ...freshProgress(),
-      activeLessonId: playId,
+      activeLessonId: secondId,
       level: 2 as const,
-      quizDone: [playId],
-      workshopDone: [playId],
+      quizDone: [secondId],
+      workshopDone: [secondId],
       drafts: {
-        [writingKey(sleepId, 1)]: "Älterer Stand aus Tab B, der nicht überschreiben darf.",
-        [writingKey(playId, 1)]: playDraft,
+        [writingKey(firstId, 1)]: "Älterer Stand aus Tab B, der nicht überschreiben darf.",
+        [writingKey(secondId, 1)]: secondDraft,
       },
       assessedDrafts: {
-        [writingKey(playId, 1)]: playDraft,
+        [writingKey(secondId, 1)]: secondDraft,
       },
       draftVersions: {
-        [writingKey(sleepId, 1)]: 1,
-        [writingKey(playId, 1)]: 1,
+        [writingKey(firstId, 1)]: 1,
+        [writingKey(secondId, 1)]: 1,
       },
-      writingDone: [writingKey(playId, 1)],
+      writingDone: [writingKey(secondId, 1)],
     };
 
-    const merged = mergeExternalProgress(local, incoming, writingKey(sleepId, 1));
-    expect(merged.activeLessonId).toBe(sleepId);
+    const merged = mergeExternalProgress(local, incoming, writingKey(firstId, 1));
+    expect(merged.activeLessonId).toBe(firstId);
     expect(merged.level).toBe(1);
-    expect(merged.quizDone).toEqual([sleepId, playId]);
-    expect(merged.workshopDone).toEqual([playId]);
-    expect(merged.drafts[writingKey(sleepId, 1)]).toBe(
+    expect(merged.quizDone).toEqual([firstId, secondId]);
+    expect(merged.workshopDone).toEqual([secondId]);
+    expect(merged.drafts[writingKey(firstId, 1)]).toBe(
       "Mein laufender Entwurf im aktiven Tab A mit genug Text.",
     );
-    expect(merged.drafts[writingKey(playId, 1)]).toBe(playDraft);
-    expect(merged.writingDone).toEqual([writingKey(playId, 1)]);
+    expect(merged.drafts[writingKey(secondId, 1)]).toBe(secondDraft);
+    expect(merged.writingDone).toEqual([writingKey(secondId, 1)]);
+  });
+
+  /** One tab as main.ts runs it: every keystroke is saved, storage events are merged, the tab goes on from the result. */
+  function openTab(shared: StorageLike) {
+    const store = createProgressStore(() => shared);
+    let state = store.load().progress;
+    return {
+      get state() {
+        return state;
+      },
+      type(key: string, text: string) {
+        state.drafts[key] = text;
+        state.draftVersions[key] = (state.draftVersions[key] ?? 0) + 1;
+        state.writingDone = state.writingDone.filter((k) => k !== key);
+        delete state.assessedDrafts[key];
+        state = store.save(state, key).progress;
+      },
+      assess(key: string) {
+        state.writingDone.push(key);
+        state.assessedDrafts[key] = state.drafts[key]!;
+        state = store.save(state).progress;
+      },
+      switchLevel(level: 1 | 2) {
+        state.level = level;
+        state = store.save(state).progress;
+      },
+      storageEvent() {
+        state = mergeExternalProgress(state, createProgressStore(() => shared).load().progress);
+      },
+    };
+  }
+  const draftKey = writingKey("bewegung-natur-null-euro", 1);
+  const textA = "Text A aus dem ersten Tab, lang genug für den Vergleich.";
+  const textB = "Text B aus dem zweiten Tab, später geschrieben als Text A.";
+
+  it.each([true, false])("keeps the newer draft of another tab when this tab only switches the level (storage event: %s)", (event) => {
+    const shared = memoryStorage();
+    const tab1 = openTab(shared);
+    tab1.type(draftKey, textA);
+    const tab2 = openTab(shared);
+    tab2.type(draftKey, textB);
+    if (event) {
+      tab1.storageEvent();
+      expect(tab1.state.drafts[draftKey]).toBe(textB);
+    }
+    tab1.switchLevel(2);
+    expect(tab1.state.level).toBe(2);
+    expect(tab1.state.drafts[draftKey]).toBe(textB);
+    expect(createProgressStore(() => shared).load().progress.drafts[draftKey]).toBe(textB);
+  });
+
+  it("lets the last actual edit win and all tabs agree on it", () => {
+    const shared = memoryStorage();
+    const tab1 = openTab(shared);
+    tab1.type(draftKey, textA);
+    const tab2 = openTab(shared);
+    tab2.type(draftKey, textB);
+    tab2.type(draftKey, `${textB} Und noch ein Satz.`);
+    // Tab 1 has not heard of tab 2 yet, but the learner really types here now.
+    tab1.type(draftKey, `${textA} Ergänzt.`);
+    tab2.storageEvent();
+    expect(tab2.state.drafts[draftKey]).toBe(`${textA} Ergänzt.`);
+    tab2.switchLevel(2);
+    tab1.storageEvent();
+    expect(tab1.state.drafts).toEqual(tab2.state.drafts);
+    expect(tab1.state.draftVersions).toEqual(tab2.state.draftVersions);
+    // An assessment made after such an edit is kept.
+    tab1.assess(draftKey);
+    expect(tab1.state.writingDone).toEqual([draftKey]);
+    expect(createProgressStore(() => shared).load().progress.writingDone).toEqual([draftKey]);
+  });
+
+  it("does not attach an assessment to a newer draft from another tab", () => {
+    const shared = memoryStorage();
+    const tab1 = openTab(shared);
+    tab1.type(draftKey, textA);
+    const tab2 = openTab(shared);
+    tab2.type(draftKey, textB);
+    tab1.assess(draftKey);
+    expect(tab1.state.writingDone).toEqual([]);
+    const stored = createProgressStore(() => shared).load().progress;
+    expect(stored.drafts[draftKey]).toBe(textB);
+    expect(stored.writingDone).toEqual([]);
   });
 });

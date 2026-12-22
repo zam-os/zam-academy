@@ -313,7 +313,7 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "Wenn-Dann-Plan (Implementation Intention)",
-    "Verknüpfung eines konkreten Auslösers mit einer genau definierten Handlung („Wenn X eintritt, dann tue ich Y“; Meta-Analysen: d = 0,27–0,66).",
+    "Verknüpfung eines konkreten Auslösers mit einer genau definierten Handlung („Wenn X eintritt, dann tue ich Y“). Die Wirkung auf das Verhalten ist belegt, aber klein (d = 0,27).",
   ],
   [
     "3-Minuten-Niedrigenergie-Modus",

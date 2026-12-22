@@ -28,6 +28,8 @@ export interface Progress {
 export interface SaveResult {
   readonly persistent: boolean;
   readonly staleReset: boolean;
+  /** What now lies in storage, merged with other tabs. The tab goes on from this state. */
+  readonly progress: Progress;
 }
 
 export const writingKey = (id: string, level: Level): string => `${id}:${level}`;
@@ -139,13 +141,18 @@ function readEpoch(storage: StorageLike): number {
 
 /**
  * Merges shared progress written by another tab without overriding the
- * current tab's active lesson, level, or a draft currently being edited,
- * and binding every self-assessment strictly to the exact draft text assessed.
+ * current tab's active lesson or level, and binding every self-assessment
+ * strictly to the exact draft text assessed. The newer revision of a draft wins.
+ *
+ * `editedDraftKey` names a draft the learner has just typed in this tab. Only
+ * such an edit may outrank a newer revision from another tab. A textarea that
+ * merely has the focus is no edit: every keystroke is saved at once, so its
+ * text is never newer than its revision.
  */
 export function mergeExternalProgress(
   local: Progress,
   incoming: Progress,
-  focusedDraftKey: string | null = null,
+  editedDraftKey: string | null = null,
 ): Progress {
   const drafts: Record<string, string> = {};
   const assessedDrafts: Record<string, string> = {};
@@ -165,7 +172,7 @@ export function mergeExternalProgress(
     const incVer = incoming.draftVersions[key] ?? (key in incoming.drafts ? 1 : 0);
 
     let chosenSource: "local" | "incoming";
-    if (key === focusedDraftKey) {
+    if (key === editedDraftKey) {
       chosenSource = "local";
     } else if (incVer > localVer) {
       chosenSource = "incoming";
@@ -179,7 +186,7 @@ export function mergeExternalProgress(
     const chosenDraft =
       chosenSource === "local" ? local.drafts[key] : incoming.drafts[key];
     const chosenVer =
-      chosenSource === "local" ? Math.max(localVer, key === focusedDraftKey ? incVer + 1 : localVer) : incVer;
+      chosenSource === "local" ? Math.max(localVer, key === editedDraftKey ? incVer + 1 : localVer) : incVer;
 
     if (typeof chosenDraft === "string") {
       drafts[key] = chosenDraft;
@@ -245,23 +252,23 @@ export function createProgressStore(getStorage: () => StorageLike | null) {
       }
     },
 
-    save(progress: Progress, focusedDraftKey: string | null = null): SaveResult {
+    save(progress: Progress, editedDraftKey: string | null = null): SaveResult {
       try {
         const storage = getStorage();
-        if (!storage) return { persistent: false, staleReset: false };
+        if (!storage) return { persistent: false, staleReset: false, progress };
         const currentEpoch = readEpoch(storage);
         if (currentEpoch !== knownEpoch) {
           knownEpoch = currentEpoch;
-          return { persistent: true, staleReset: true };
+          return { persistent: true, staleReset: true, progress };
         }
         const existingRaw = storage.getItem(STORAGE_KEY);
         const toWrite = existingRaw
-          ? mergeExternalProgress(progress, parseProgress(existingRaw), focusedDraftKey)
+          ? mergeExternalProgress(progress, parseProgress(existingRaw), editedDraftKey)
           : progress;
         storage.setItem(STORAGE_KEY, JSON.stringify(toWrite));
-        return { persistent: true, staleReset: false };
+        return { persistent: true, staleReset: false, progress: toWrite };
       } catch {
-        return { persistent: false, staleReset: false };
+        return { persistent: false, staleReset: false, progress };
       }
     },
 
@@ -299,8 +306,8 @@ export function loadProgress(): { progress: Progress; persistent: boolean } {
   return browserStore.load();
 }
 
-export function saveProgress(progress: Progress, focusedDraftKey: string | null = null): SaveResult {
-  return browserStore.save(progress, focusedDraftKey);
+export function saveProgress(progress: Progress, editedDraftKey: string | null = null): SaveResult {
+  return browserStore.save(progress, editedDraftKey);
 }
 
 export function resetStoredProgress(): boolean {
