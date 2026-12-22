@@ -35,16 +35,19 @@ export interface SaveResult {
 export const writingKey = (id: string, level: Level): string => `${id}:${level}`;
 
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
-const writingKeys = new Set(
-  LESSONS.flatMap((lesson) => [writingKey(lesson.id, 1), writingKey(lesson.id, 2)]),
-);
+/**
+ * Entries are checked by their form, not against the lessons of this version. A tab left open from this version would
+ * otherwise delete what a later version with more lessons has saved. Unknown entries are kept and never shown.
+ */
+const isLessonId = (key: string): boolean => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(key);
+const isWritingKey = (key: string): boolean => /^[a-z0-9]+(-[a-z0-9]+)*:[12]$/.test(key);
 
-const cleanStrings = (value: unknown, allowed: Set<string>): string[] =>
+const cleanStrings = (value: unknown, allowed: (entry: string) => boolean): string[] =>
   Array.isArray(value)
     ? [
         ...new Set(
           value.filter(
-            (entry): entry is string => typeof entry === "string" && allowed.has(entry),
+            (entry): entry is string => typeof entry === "string" && allowed(entry),
           ),
         ),
       ]
@@ -72,7 +75,7 @@ export function parseProgress(raw: string | null): Progress {
     const drafts: Record<string, string> = {};
     if (value.drafts && typeof value.drafts === "object" && !Array.isArray(value.drafts)) {
       for (const [key, draft] of Object.entries(value.drafts)) {
-        if (writingKeys.has(key) && typeof draft === "string") {
+        if (isWritingKey(key) && typeof draft === "string") {
           drafts[key] = draft.slice(0, 8000);
         }
       }
@@ -85,7 +88,7 @@ export function parseProgress(raw: string | null): Progress {
       !Array.isArray(value.draftVersions)
     ) {
       for (const [key, ver] of Object.entries(value.draftVersions)) {
-        if (writingKeys.has(key) && typeof ver === "number" && Number.isInteger(ver) && ver >= 0) {
+        if (isWritingKey(key) && typeof ver === "number" && Number.isInteger(ver) && ver >= 0) {
           draftVersions[key] = ver;
         }
       }
@@ -98,7 +101,7 @@ export function parseProgress(raw: string | null): Progress {
     const rawAssessed = hasAssessedMap ? (value.assessedDrafts as Record<string, unknown>) : {};
 
     const assessedDrafts: Record<string, string> = {};
-    const writingDone = cleanStrings(value.writingDone, writingKeys).filter((key) => {
+    const writingDone = cleanStrings(value.writingDone, isWritingKey).filter((key) => {
       const currentDraft = drafts[key] ?? "";
       if (!canReviewDraft(currentDraft)) return false;
       if (hasAssessedMap) {
@@ -118,8 +121,8 @@ export function parseProgress(raw: string | null): Progress {
           ? value.activeLessonId
           : base.activeLessonId,
       level: value.level === 2 ? 2 : 1,
-      quizDone: cleanStrings(value.quizDone, lessonIds),
-      workshopDone: cleanStrings(value.workshopDone, lessonIds),
+      quizDone: cleanStrings(value.quizDone, isLessonId),
+      workshopDone: cleanStrings(value.workshopDone, isLessonId),
       writingDone,
       drafts,
       assessedDrafts,
@@ -172,7 +175,7 @@ export function mergeExternalProgress(
   ]);
 
   for (const key of allKeys) {
-    if (!writingKeys.has(key)) continue;
+    if (!isWritingKey(key)) continue;
     const localVer = local.draftVersions[key] ?? (key in local.drafts ? 1 : 0);
     // Earlier app versions save no revisions. Such a tab follows our saves, so a text of
     // its own that differs from ours was typed there afterwards and counts as newer.

@@ -1476,6 +1476,10 @@ footer {
   color: var(--viz-a);
 }
 
+.kind-law {
+  color: var(--ink);
+}
+
 .claim-refs {
   color: var(--muted);
   font-size: 0.8rem;

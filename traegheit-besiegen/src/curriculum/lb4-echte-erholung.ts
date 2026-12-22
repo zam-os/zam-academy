@@ -191,7 +191,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Mindestens 30 Minuten Ruhepause bei mehr als 6 bis 9 Stunden Arbeit, darüber 45 Minuten.",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbzg-4", "arbzg-7"],
           },
         ],

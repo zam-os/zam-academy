@@ -95,6 +95,7 @@ import {
   type RestKey,
   type RestState,
   restText,
+  WAY_RANGE,
 } from "./models/rest-lab";
 import { EVIDENCE, refsHtml } from "./refs";
 import { esc } from "./workshop";
@@ -204,6 +205,9 @@ function statusHtml(level: Level, summary: string, notes: readonly string[]): st
   return `<div class="${css}"><strong>${esc(summary)}</strong>${list}</div>`;
 }
 
+/** The case as it starts; the sliders and choices below may already say something else. */
+const startSceneHtml = (text: string): string => `<p style="margin:0"><strong>Ausgangslage:</strong> ${esc(text)}</p>`;
+
 /** Same values as in the SVG, shown as text on narrow screens where the SVG labels get tiny. */
 function narrowValues(rows: readonly (readonly [string, string])[]): string {
   const list = rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
@@ -234,9 +238,9 @@ function radios(
     .join("")}</fieldset>`;
 }
 
-function slider(prefix: string, key: string, label: string, min: number, max: number, value: number, text: string): string {
+function slider(prefix: string, key: string, label: string, min: number, max: number, value: number, text: string, disabled = false): string {
   return `<label><span>${esc(label)}: <strong data-${prefix}-live="${key}">${esc(text)}</strong></span>
-    <input type="range" min="${min}" max="${max}" step="1" value="${value}" aria-label="${esc(label)}" aria-valuetext="${esc(text)}" style="--control-value:${value};--attr-min:${min};--attr-max:${max}" data-${prefix}="${key}"/>
+    <input type="range" min="${min}" max="${max}" step="1" value="${value}" aria-label="${esc(label)}" aria-valuetext="${esc(text)}" style="--control-value:${value};--attr-min:${min};--attr-max:${max}" data-${prefix}="${key}"${disabled ? " disabled" : ""}/>
   </label>`;
 }
 
@@ -897,7 +901,7 @@ const restX = (hours: number): number => REST_X0 + hours * REST_PX;
 
 const restCards = (ev: RestEvaluation): readonly { readonly title: string; readonly text: string; readonly glyph: GlyphName; readonly level: Level | null }[] => [
   {
-    title: "Nachricht am Abend",
+    title: "Nachricht",
     text: ev.messageAt === null ? "keine" : `um ${clock(ev.messageAt)}`,
     glyph: "phone",
     level: ev.messageAt === null ? "ok" : "caution",
@@ -965,8 +969,15 @@ const REST_SLIDERS = [
   { key: "end", label: "Arbeitsende" },
   { key: "start", label: "Beginn am nächsten Tag" },
   { key: "way", label: "Weg für eine Strecke" },
-  { key: "message", label: "Nachricht am Abend" },
+  { key: "message", label: "Nachricht nach Arbeitsende" },
 ] as const;
+
+/** Smallest value of a slider, and whether the case uses it at all: Alex has no way home. */
+const restBounds = (state: RestState, key: string): SliderBounds => {
+  if (key !== "way") return { min: 0, disabled: false };
+  const [min, max] = WAY_RANGE[state.caseId];
+  return { min, disabled: max === 0 };
+};
 
 const restChoices = (scene: RestCase, selected = ""): string => radios("rp", "choice", scene.question, scene.options, selected, true);
 
@@ -974,7 +985,7 @@ function restSlots(state: RestState, reached: Set<string>): LiveSlots {
   const ev = evaluateRest(state);
   return {
     svg: restSvg(state),
-    scene: `<p style="margin:0">${esc(ev.scene.situation)}</p>`,
+    scene: startSceneHtml(ev.scene.situation),
     ...Object.fromEntries(REST_SLIDERS.map((s) => [s.key, restText(state, s.key)])),
     // Depends on the case only: choosing an answer must not rebuild the radio button that has the focus.
     choices: restChoices(ev.scene),
@@ -993,7 +1004,10 @@ function restHtml(state: RestState, live: LiveSlots): string {
     `<div class="lab-controls">${radios("rp", "caseId", "Welcher Fall?", REST_CASES, state.caseId, true)}</div>
     <div class="lab-label-card" data-rp-live="scene">${live.scene}</div>
     <div class="lab-figure" data-rp-live="svg">${live.svg}</div>
-    <div class="lab-controls">${REST_SLIDERS.map((s) => slider("rp", s.key, s.label, 0, REST_LIMITS[s.key], state[s.key], restText(state, s.key))).join("")}</div>
+    <div class="lab-controls">${REST_SLIDERS.map((s) => {
+      const { min, disabled } = restBounds(state, s.key);
+      return slider("rp", s.key, s.label, min, REST_LIMITS[s.key], state[s.key], restText(state, s.key), disabled);
+    }).join("")}</div>
     <div class="lab-controls" data-rp-live="choices">${restChoices(scene, state.choice)}</div>
     <div data-rp-live="status" role="status">${live.status}</div>
     <p class="small">Belege: ${refsHtml(LAB_REFS["rest-planner"])}. Das Labor rechnet nur die Zeiten aus und ersetzt keine Rechtsberatung.</p>
@@ -1096,7 +1110,7 @@ function loadSlots(state: LoadState, reached: Set<string>): LiveSlots {
   const ev = evaluateLoad(state);
   return {
     svg: loadSvg(state),
-    scene: `<p style="margin:0">${esc(ev.person.situation)}</p>`,
+    scene: startSceneHtml(ev.person.situation),
     // Depends on the person only, like the start of a new person: every task is kept, no recovery is planned.
     choices: loadTasks(ev.person),
     status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
@@ -1124,6 +1138,11 @@ function loadHtml(state: LoadState, live: LiveSlots): string {
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
+interface SliderBounds {
+  readonly min: number;
+  readonly disabled: boolean;
+}
+
 interface LabView {
   readonly prefix: string;
   readonly slots: (states: AllLabStates, reached: Set<string>) => LiveSlots;
@@ -1132,6 +1151,8 @@ interface LabView {
   readonly change: (states: AllLabStates, key: string, value: string | boolean) => void;
   readonly value: (states: AllLabStates, key: string) => string | number | boolean;
   readonly valueText?: (states: AllLabStates, key: string) => string;
+  /** Only for sliders whose range depends on the case. */
+  readonly bounds?: (states: AllLabStates, key: string) => SliderBounds;
 }
 
 const read = (state: object, key: string): string | number | boolean =>
@@ -1205,6 +1226,7 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
     },
     value: (s, key) => read(s.rest, key),
     valueText: (s, key) => restText(s.rest, key),
+    bounds: (s, key) => restBounds(s.rest, key),
   },
   "load-balance": {
     prefix: "wl",
@@ -1237,6 +1259,13 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       else if (el.type === "radio") el.checked = el.value === value;
       else if (el.type === "checkbox") el.checked = value === true;
       else {
+        const bounds = view.bounds?.(states, el.getAttribute(attribute)!);
+        if (bounds) {
+          // Before the value: the browser would push a smaller value up to the old minimum.
+          el.min = String(bounds.min);
+          el.style.setProperty("--attr-min", String(bounds.min));
+          el.disabled = bounds.disabled;
+        }
         el.value = String(value);
         el.style.setProperty("--control-value", String(value));
         el.setAttribute("aria-valuetext", view.valueText!(states, el.getAttribute(attribute)!));

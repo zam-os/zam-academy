@@ -2,7 +2,7 @@ import { findRef } from "./curriculum";
 import type { Claim, EvidenceKind } from "./model/types";
 import { esc } from "./workshop";
 
-/** The three answers to "Wie sicher ist das?", with the explanation shown in the legend of every lesson. */
+/** The four answers to "Wie sicher ist das?", with the explanation shown in the legend of every lesson. */
 export const EVIDENCE: Readonly<Record<EvidenceKind, { readonly label: string; readonly short: string; readonly text: string }>> = {
   experiment: {
     label: "in Experimenten geprüft",
@@ -18,6 +18,11 @@ export const EVIDENCE: Readonly<Record<EvidenceKind, { readonly label: string; r
     label: "fachliche Empfehlung",
     short: "Empfehlung",
     text: "Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.",
+  },
+  law: {
+    label: "rechtlich geregelt",
+    short: "Recht",
+    text: "So steht es in einem Gesetz, oder ein Gericht hat so entschieden. Ausnahmen sind möglich.",
   },
 };
 
@@ -44,7 +49,7 @@ export function claimsHtml(claims: readonly Claim[]): string {
 }
 
 export function evidenceLegendHtml(): string {
-  return `<details class="claim-legend"><summary>Wie sicher ist das? Die drei Angaben</summary><dl>${(
+  return `<details class="claim-legend"><summary>Wie sicher ist das? Die vier Angaben</summary><dl>${(
     Object.keys(EVIDENCE) as EvidenceKind[]
   )
     .map(

@@ -46,6 +46,8 @@ export interface RestState {
 
 export const LEGAL_REST = 11;
 export const REST_LIMITS = { end: 14, start: 12, way: 6, message: 10 } as const;
+/** Toni always has a way home, otherwise the question about driving would make no sense. Alex works at home. */
+export const WAY_RANGE: Readonly<Record<RestCaseId, readonly [number, number]>> = { toni: [1, REST_LIMITS.way], alex: [0, 0] };
 /** Two quarters of an hour longer make the difference visible. */
 const LONGER_WAY = 2;
 
@@ -74,7 +76,7 @@ export const REST_CASES: readonly RestCase[] = [
     label: "Alex: Homeoffice",
     night: "Alex’ Abend im Homeoffice",
     situation:
-      "Alex arbeitet zu Hause bis 17:30 Uhr und fängt um 8 Uhr wieder an. Um 21:30 Uhr liest Alex eine Frage aus dem Büro, die bis morgen warten könnte. Verabredet ist dazu nichts. Der Laptop steht noch auf dem Küchentisch.",
+      "Alex arbeitet zu Hause bis 17:30 Uhr und fängt um 8 Uhr wieder an. Vier Stunden nach Feierabend, um 21:30 Uhr, liest Alex eine Frage aus dem Büro, die bis morgen warten könnte. Verabredet ist dazu nichts. Der Laptop steht noch auf dem Küchentisch.",
     between: "Zwischen den beiden Arbeitstagen",
     question: "Womit endet Alex’ Arbeitstag?",
     topic: "Schlusszeichen",
@@ -104,11 +106,10 @@ export const REST_INITIAL: RestState = startOf(REST_CASES[0]!);
 
 const clamp = (value: number, min: number, max: number): number => Math.min(max, Math.max(min, Math.round(value)));
 
-/** Toni always has a way home, otherwise the question about driving would make no sense. */
 export function changeRest(state: RestState, key: RestKey, value: string | number): RestState {
   if (key === "caseId") return startOf(REST_CASES.find((x) => x.id === value)!);
   if (key === "way") {
-    const way = clamp(Number(value), state.caseId === "toni" ? 1 : 0, REST_LIMITS.way);
+    const way = clamp(Number(value), ...WAY_RANGE[state.caseId]);
     return { ...state, way, wayFrom: Math.min(state.wayFrom, way) };
   }
   const next = key === "choice" ? { ...state, choice: String(value) } : { ...state, [key]: clamp(Number(value), 0, REST_LIMITS[key]) };
@@ -128,7 +129,7 @@ export function restText(state: RestState, key: string): string {
   if (key === "end") return clock(state.end / 2);
   if (key === "start") return clock(13 + state.start / 2);
   if (key === "way") return state.way ? `${state.way * 15} Minuten` : "kein Weg";
-  return state.message ? clock((state.end + state.message) / 2) : "keine Nachricht";
+  return state.message ? `${hoursText(state.message / 2)} danach, ${clock((state.end + state.message) / 2)}` : "keine Nachricht";
 }
 
 export type RestResult = "drive" | "short" | "message" | "undecided" | "open" | "good";
@@ -171,7 +172,7 @@ export function evaluateRest(state: RestState) {
   }
   if (messageAt !== null) {
     notes.push(
-      `Um ${clock(messageAt)} holt die Nachricht die Arbeit zurück in den Abend. Klärt im Team, was dringend ist. Ob sie die Ruhezeit unterbricht, wissen im Zweifel Betriebs- oder Personalrat oder die Behörde.`,
+      `Um ${clock(messageAt)} holt die Nachricht die Arbeit zurück in die freie Zeit. Klärt im Team, was dringend ist. Ob sie die Ruhezeit unterbricht, wissen im Zweifel Betriebs- oder Personalrat oder die Behörde.`,
     );
   }
   if (!option) notes.push(`Noch offen: ${scene.question}`);
@@ -186,7 +187,7 @@ export function evaluateRest(state: RestState) {
   const verdict = {
     drive: { pill: "Lebensgefahr", level: "hazard", summary: "Mit zufallenden Augen weiterzufahren ist lebensgefährlich, auch auf dem letzten Stück." },
     short: { pill: "unter elf Stunden", level: "caution", summary: `${scene.between} liegen nur ${hoursText(rest)}. In der Regel müssen es mindestens elf sein.` },
-    message: { pill: "Arbeit funkt dazwischen", level: "caution", summary: "Elf Stunden sind da, aber die Arbeit meldet sich am Abend noch einmal." },
+    message: { pill: "Arbeit funkt dazwischen", level: "caution", summary: "Elf Stunden sind da, aber die Arbeit meldet sich nach Feierabend noch einmal." },
     undecided: { pill: "noch offen", level: "caution", summary: "Die Zeiten passen. Eine Entscheidung fehlt noch." },
     open: { pill: "kein Schluss", level: "caution", summary: "Die Zeiten passen, aber der Arbeitstag hat kein Ende." },
     good: { pill: "passt", level: "ok", summary: `Das passt: ${hoursText(rest)} Ruhezeit, keine Nachricht und ein guter Abschluss.` },
@@ -215,7 +216,7 @@ export function evaluateRest(state: RestState) {
       },
       {
         id: "rp-way",
-        label: "Verlängere nur den Weg um mindestens 30 Minuten und vergleiche die beiden Balken.",
+        label: "Verlängere nur Tonis Weg um mindestens 30 Minuten und vergleiche die beiden Balken.",
         done: result !== "drive" && state.way - state.wayFrom >= LONGER_WAY,
       },
       {

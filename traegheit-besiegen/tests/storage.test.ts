@@ -7,6 +7,7 @@ import {
   freshProgress,
   lacksEntries,
   mergeExternalProgress,
+  parseProgress,
   STORAGE_KEY,
   type StorageLike,
   writingKey,
@@ -294,6 +295,29 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     more.workshopDone = [late];
     expect(lacksEntries(saved, more)).toBe(true);
     expect(lacksEntries(more, saved)).toBe(false);
+  });
+
+  it("keeps what a later app version with more lessons has saved, even after the other tab is closed", () => {
+    const shared = memoryStorage();
+    const mine = openTab(shared);
+    mine.type(draftKey, textA);
+    const later = createProgressStore(() => shared).load().progress;
+    later.quizDone.push("neue-lektion");
+    later.workshopDone.push("neue-lektion");
+    editDraft(later, "neue-lektion:2", textB);
+    later.writingDone.push("neue-lektion:2");
+    later.assessedDrafts["neue-lektion:2"] = textB;
+    shared.setItem(STORAGE_KEY, JSON.stringify(later));
+    // No storage event and no other tab: this tab only switches the level, then types.
+    mine.switchLevel(2);
+    mine.type(draftKey, `${textA} Ergänzt.`);
+    const stored = createProgressStore(() => shared).load().progress;
+    expect([stored.quizDone, stored.workshopDone, stored.writingDone]).toEqual([["neue-lektion"], ["neue-lektion"], ["neue-lektion:2"]]);
+    expect(stored.drafts).toEqual({ [draftKey]: `${textA} Ergänzt.`, "neue-lektion:2": textB });
+    // An unknown lesson counts for nothing here, and anything that is no key at all is dropped.
+    expect(completion(stored).completed).toBe(0);
+    const odd = parseProgress(JSON.stringify({ quizDone: ["Ä", "a b", "../x", 7], drafts: { "neue-lektion": "x", "neue-lektion:3": "x", __proto__x: "x" }, activeLessonId: "neue-lektion" }));
+    expect([odd.quizDone, odd.drafts, odd.activeLessonId]).toEqual([[], {}, freshProgress().activeLessonId]);
   });
 
   it("records an edit as a new revision without the old self-assessment", () => {

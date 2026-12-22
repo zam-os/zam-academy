@@ -126,7 +126,7 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
     id: "week-grid",
     title: "Kims Woche, von der Erholung her geplant",
     caption: "Die Nummern zeigen die Reihenfolge beim Eintragen. Leere Felder bleiben leer.",
-    ariaLabel: "Erholung, Pflichten, Puffer und Neustart im Wochenplan",
+    ariaLabel: "Erholung, Puffer, Pflichten und Neustart im Wochenplan",
     parts: [
       {
         id: "recovery",
@@ -135,16 +135,16 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
         detail: "Mittwochabend und Samstagvormittag. Kommt etwas dazwischen, wandert die Zeit auf einen anderen Tag. Gestrichen wird sie nicht.",
       },
       {
-        id: "duties",
-        label: "2 · Pflichten",
-        subtitle: "Büro, Kind, Haushalt",
-        detail: "Sie kommen in die Felder, die übrig sind. Passt nicht alles hinein, ist das eine wichtige Auskunft: Dann muss etwas weg.",
-      },
-      {
         id: "buffer",
-        label: "3 · Puffer",
+        label: "2 · Puffer",
         subtitle: "Donnerstagnachmittag bleibt frei",
         detail: "Hier landet, was dazwischenkommt. Kommt nichts, gehört die Zeit Kim.",
+      },
+      {
+        id: "duties",
+        label: "3 · Pflichten",
+        subtitle: "Büro, Kind, Haushalt",
+        detail: "Sie kommen in die Felder, die übrig sind. Passt nicht alles hinein, ist das eine wichtige Auskunft: Dann muss etwas weg.",
       },
       {
         id: "restart",
@@ -155,18 +155,18 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
     ],
     renderSvg: (sel) =>
       svg(
-        { aria: "Wochenplan von Montag bis Sonntag mit zwei Zeiten für Erholung, Pflichten, einem Puffer und dem Neustart", height: 300 },
+        { aria: "Wochenplan von Montag bis Sonntag mit zwei Zeiten für Erholung, einem Puffer, Pflichten und dem Neustart", height: 300 },
         `${DAYS.map((d, i) => lines(mid(i), 30, [d], "svg-label", "middle")).join("")}
         ${PARTS_OF_DAY.map((p, i) => lines(14, row(i) + ROW / 2 + 5, [p], "svg-sub")).join("")}
         ${DAYS.flatMap((_, d) => PARTS_OF_DAY.map((__, p) => cell(d, p, "var(--line)", 0.5))).join("")}
         <g ${hotspot("week-grid", 0, sel, "Erholung: Mittwochabend und Samstagvormittag")}>
           ${RECOVERY.map(([d, p, a, b]) => `<rect data-slot="recovery" x="${GRID_X + d * COL + 3}" y="${row(p) + 3}" width="${COL - 6}" height="${ROW - 6}" rx="8" class="svg-card"/>${cell(d, p, "var(--success)", 0.28)}${lines(mid(d), row(p) + 43, [a, b], "svg-small-strong", "middle", 15)}`).join("")}
           ${badge(GRID_X + 3 * COL - 19, row(2) + 18, 1, "ok")}${badge(GRID_X + 6 * COL - 19, row(0) + 18, 1, "ok")}</g>
-        <g ${hotspot("week-grid", 1, sel, "Pflichten: Büro, Kind, Haushalt und Fahrten")}>
+        <g ${hotspot("week-grid", 2, sel, "Pflichten: Büro, Kind, Haushalt und Fahrten")}>
           ${DUTIES.map(([d, p, text]) => `<rect data-slot="duty" x="${GRID_X + d * COL + 3}" y="${row(p) + 3}" width="${COL - 6}" height="${ROW - 6}" rx="8" class="svg-card"/>${lines(mid(d), row(p) + 39, [text], "svg-tiny", "middle")}`).join("")}
-          ${badge(GRID_X + 17, row(0) + 17, 2, "a")}</g>
-        <g ${hotspot("week-grid", 2, sel, "Puffer: Donnerstagnachmittag bleibt frei")}>
-          <rect data-slot="buffer" x="${GRID_X + 3 * COL + 3}" y="${row(1) + 3}" width="${COL - 6}" height="${ROW - 6}" rx="8" class="svg-card" stroke-dasharray="6 5"/>${badge(GRID_X + 3 * COL + 17, row(1) + 17, 3, "c")}${lines(mid(3), row(1) + 47, ["Puffer"], "svg-small-strong", "middle")}</g>
+          ${badge(GRID_X + 17, row(0) + 17, 3, "a")}</g>
+        <g ${hotspot("week-grid", 1, sel, "Puffer: Donnerstagnachmittag bleibt frei")}>
+          <rect data-slot="buffer" x="${GRID_X + 3 * COL + 3}" y="${row(1) + 3}" width="${COL - 6}" height="${ROW - 6}" rx="8" class="svg-card" stroke-dasharray="6 5"/>${badge(GRID_X + 3 * COL + 17, row(1) + 17, 2, "c")}${lines(mid(3), row(1) + 47, ["Puffer"], "svg-small-strong", "middle")}</g>
         <g ${hotspot("week-grid", 3, sel, "Neustart: Am Dienstagabend kommt das Tablet in die Küche, am Mittwoch folgt der Anruf")}>
           <rect data-slot="restart" x="${GRID_X + COL + 3}" y="${row(2) + 3}" width="${COL - 6}" height="${ROW - 6}" rx="8" class="svg-card"/>${badge(GRID_X + COL + 17, row(2) + 17, 4, "b")}${lines(mid(1), row(2) + 43, ["Tablet in", "die Küche"], "svg-tiny", "middle", 15)}
           <path d="M${mid(1)} ${row(3) + 2}V${row(3) + 18}H${mid(2)}" fill="none" stroke="var(--viz-b)" stroke-width="3"/>${arrow(mid(2), row(3) + 19, mid(2), row(3), "var(--viz-b)", 3)}${lines(mid(2) + 14, row(3) + 24, ["Dienstag vorbereiten, Mittwoch beginnen"], "svg-sub")}</g>`,

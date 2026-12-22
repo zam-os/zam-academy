@@ -877,6 +877,55 @@ export const SOURCES: readonly SourceRef[] = [
     label: "§ 20 Fünftes Buch Sozialgesetzbuch: Primäre Prävention und Gesundheitsförderung",
     url: "https://www.gesetze-im-internet.de/sgb_5/__20.html",
   },
+  {
+    id: "vbg-erreichbarkeit",
+    short: "VBG, Erreichbarkeit",
+    label:
+      "VBG – Ihre gesetzliche Unfallversicherung (2019): Erweiterte Erreichbarkeit – Gut gestaltet im Betrieb (PDF, Seite 24: Maßnahmen im Team)",
+    url: "https://www.vbg.de/cms/_Resources/Persistent/9/9/1/9/9919fe98f88dda8b01f1a120c6c920b5e79d1b2f/VBG-Fachwissen_Erreichbarkeit.pdf",
+  },
+  {
+    id: "dguv-erholungszeiten",
+    short: "DGUV, Erholungszeiten",
+    label:
+      "Deutsche Gesetzliche Unfallversicherung, Sachgebiet Psyche und Gesundheit in der Arbeitswelt: Erholungszeiten",
+    url: "https://www.dguv.de/fb-gesundheitimbetrieb/sachgebiete/sg-psyche/erfahrungsschatz/arbeitszeit/erholungszeiten/index.jsp",
+  },
+  {
+    id: "spektrum-bett",
+    short: "Spektrum, Zubettgehen",
+    label:
+      "Spektrum der Wissenschaft: Bedtime Procrastination: Immer zu spät ins Bett",
+    url: "https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579",
+  },
+  {
+    id: "cleveland-bett",
+    short: "Cleveland Clinic",
+    label:
+      "Cleveland Clinic: Choosing Me-Time Over Sleep? Here’s What To Do About Revenge Bedtime Procrastination",
+    url: "https://health.clevelandclinic.org/revenge-bedtime-procrastination",
+  },
+  {
+    id: "gvat-erholung",
+    short: "Gesundheit.gv.at, Erholung",
+    label:
+      "Öffentliches Gesundheitsportal Österreichs: Erholung im Alltag & Urlaub",
+    url: "https://www.gesundheit.gv.at/leben/stress/urlaub.html",
+  },
+  {
+    id: "tk-zeitmanagement",
+    short: "TK, Zeitmanagement",
+    label:
+      "Techniker Krankenkasse: Weniger Stress durch Zeitmanagement",
+    url: "https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194",
+  },
+  {
+    id: "bpr-ueberlastung",
+    short: "Personalrat, Überlastungsanzeige",
+    label:
+      "BPR a.i.V. Trier, Personalvertretung in Rheinland-Pfalz (2022): Themenheft 6: Überlastungsanzeige (PDF, Teil C: Inhalte)",
+    url: "https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf",
+  },
 ];
 
 /** Cited with their DOI as text: no freely readable page could be checked for them. */

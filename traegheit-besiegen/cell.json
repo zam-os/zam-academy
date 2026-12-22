@@ -461,6 +461,31 @@
       "uri": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
       "checked": "2026-12-22",
       "label": "§ 20 Fünftes Buch Sozialgesetzbuch: Primäre Prävention und Gesundheitsförderung"
+    },
+    {
+      "uri": "https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579",
+      "checked": "2026-12-23",
+      "label": "Spektrum der Wissenschaft: Bedtime Procrastination: Immer zu spät ins Bett"
+    },
+    {
+      "uri": "https://health.clevelandclinic.org/revenge-bedtime-procrastination",
+      "checked": "2026-12-23",
+      "label": "Cleveland Clinic: Choosing Me-Time Over Sleep? Here’s What To Do About Revenge Bedtime Procrastination"
+    },
+    {
+      "uri": "https://www.gesundheit.gv.at/leben/stress/urlaub.html",
+      "checked": "2026-12-23",
+      "label": "Öffentliches Gesundheitsportal Österreichs: Erholung im Alltag & Urlaub"
+    },
+    {
+      "uri": "https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194",
+      "checked": "2026-12-23",
+      "label": "Techniker Krankenkasse: Weniger Stress durch Zeitmanagement"
+    },
+    {
+      "uri": "https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf",
+      "checked": "2026-12-23",
+      "label": "BPR a.i.V. Trier, Personalvertretung in Rheinland-Pfalz (2022): Themenheft 6: Überlastungsanzeige (PDF, Teil C: Inhalte)"
     }
   ],
   "atoms": [
@@ -2682,18 +2707,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Zwischen zwei Diensten in der Pflege liegen nur zehn Stunden. Was muss dafür nach dem Arbeitszeitgesetz geschehen?",
-          "concept": "Die Kürzung wird mit einer anderen Ruhezeit von mindestens zwölf Stunden ausgeglichen.",
+          "question": "Ein Dienstplan in der Pflege kürzt die Ruhezeit auf zehn Stunden. Was verlangt § 5 des Arbeitszeitgesetzes dafür?",
+          "concept": "Einen Ausgleich durch eine andere Ruhezeit von mindestens zwölf Stunden.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
           "materiality": "material",
-          "sample_solution": "Der Ausgleich kommt innerhalb eines Kalendermonats oder von vier Wochen (§ 5 Abs. 2 ArbZG). Das gilt auch in Gaststätten, im Verkehr und in einigen anderen Bereichen.",
+          "sample_solution": "Der Ausgleich kommt innerhalb eines Kalendermonats oder von vier Wochen (§ 5 Abs. 2 ArbZG). Das gilt auch in Gaststätten, im Verkehr und in einigen anderen Bereichen. Für Tarifverträge und Rufbereitschaft gibt es eigene Regeln.",
           "choice_distractors": [
             {
-              "text": "Die Beschäftigten stimmen der Kürzung vorher einzeln und schriftlich zu.",
+              "text": "Eine schriftliche Zustimmung aller Beschäftigten, die davon betroffen sind.",
               "reason": "Eine Zustimmung ersetzt den Ausgleich nicht."
             },
             {
-              "text": "Der nächste Dienst endet dafür eine Stunde früher als im Plan vorgesehen.",
+              "text": "Einen nächsten Dienst, der eine Stunde früher endet als im Plan vorgesehen.",
               "reason": "Ausgeglichen wird mit längerer Ruhezeit, nicht mit einem kürzeren Dienst."
             }
           ]
@@ -2918,30 +2943,30 @@
         },
         {
           "id": "01MAFSZ2GBFPZGTR9QPJM307BS",
-          "slug": "tb-bett-noch-schlaefrig",
+          "slug": "tb-bett-vor-der-fahrt",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Du hast auf dem Parkplatz 15 Minuten geschlafen und bist immer noch schläfrig. Was tust du?",
-          "concept": "Nicht weiterfahren und die Fahrt abgeben.",
+          "question": "Nach einer kurzen Nacht und einem langen Dienst bist du todmüde. Wie kommst du sicher nach Hause?",
+          "concept": "Nicht selbst fahren, sondern Bus, Taxi oder Mitfahrt nehmen.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
           "materiality": "material",
-          "sample_solution": "Lass dich abholen oder nimm ein Taxi. Offene Fenster, laute Musik und Kaffee allein verhindern keinen Sekundenschlaf.",
+          "sample_solution": "Du kannst dich auch abholen lassen oder vorher schlafen. Am sichersten entscheidest du, bevor du am Steuer sitzt.",
           "choice_distractors": [
             {
-              "text": "Einen Kaffee trinken und langsam weiterfahren.",
-              "reason": "Kaffee ersetzt keinen Schlaf, und langsam eingenickt ist auch eingenickt."
+              "text": "Selbst fahren, aber nur auf kurzen und bekannten Strecken.",
+              "reason": "Einnicken kannst du auch auf dem kurzen Heimweg."
             },
             {
-              "text": "Weiterfahren und in zehn Minuten neu prüfen.",
-              "reason": "Sekundenschlaf kann schon auf den nächsten Metern kommen."
+              "text": "Zügig losfahren, bevor die Müdigkeit noch größer wird.",
+              "reason": "Zu müde bist du jetzt schon, also gilt das ab dem ersten Meter."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Nicht weiterfahren und die Fahrt abgeben.",
-              "Das Fenster öffnen und vorsichtig weiterfahren."
+              "Nicht selbst fahren, sondern Bus, Taxi oder Mitfahrt nehmen.",
+              "Selbst fahren und erst anhalten, wenn die Augen zufallen."
             ],
             "correct_index": 0
           }
@@ -3105,23 +3130,23 @@
         },
         {
           "id": "01MAFSZ2GBMW5JH67RHBR513SP",
-          "slug": "tb-tage-was-bleibt",
+          "slug": "tb-tage-vorher-festlegen",
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Was bleibt bei der kleinen Fassung einer Gewohnheit gleich, und was ändert sich?",
-          "concept": "Der Auslöser bleibt gleich, die Handlung wird kleiner.",
+          "question": "Warum legst du die kleine Fassung einer Gewohnheit schon fest, bevor ein schlechter Tag kommt?",
+          "concept": "Weil du dann am schlechten Tag nicht neu verhandeln musst.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
           "materiality": "material",
-          "sample_solution": "Beispiel: Nach dem Abendessen zwei Minuten vor die Tür statt zwanzig Minuten um den Block.",
+          "sample_solution": "Beispiel: An normalen Tagen 20 Minuten um den Block, an schlechten zwei Minuten vor die Haustür. Der Auslöser ist an beiden Tagen derselbe.",
           "choice_distractors": [
             {
-              "text": "Die Handlung bleibt gleich, der Auslöser fällt weg.",
-              "reason": "Ohne Auslöser erinnert dich nichts mehr an die Handlung."
+              "text": "Weil die normale Fassung dadurch mit der Zeit überflüssig wird.",
+              "reason": "Die kleine Fassung ist für Ausnahmen da, an normalen Tagen bleibt die normale."
             },
             {
-              "text": "Die Dauer bleibt gleich, der Tag wird verschoben.",
-              "reason": "Die Dauer ist gerade das, was kleiner werden darf."
+              "text": "Weil sich ausgefallene Tage damit am Wochenende nachholen lassen.",
+              "reason": "Nachgeholt wird nichts, es geht beim nächsten Auslöser weiter."
             }
           ]
         }
@@ -3163,7 +3188,7 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "In welcher Reihenfolge trägst du Pflichten, Puffer und Erholung ein, damit die Erholung wirklich stattfindet?",
-          "concept": "Erst Erholung, dann Pflichten, zum Schluss einen Puffer.",
+          "concept": "Erst Erholung, dann einen Puffer, zum Schluss Pflichten.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
           "materiality": "material",
           "sample_solution": "Zwei kleine Zeiten, die wirklich stattfinden, sind mehr wert als sieben gute Vorsätze.",
@@ -3180,7 +3205,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Erst Erholung, dann Pflichten, zum Schluss einen Puffer.",
+              "Erst Erholung, dann einen Puffer, zum Schluss Pflichten.",
               "Erst Pflichten, dann einen Puffer, zum Schluss Erholung."
             ],
             "correct_index": 0
@@ -3248,7 +3273,7 @@
           "concept": "Es stieg deutlich und sank danach langsamer, als man früher dachte.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
           "materiality": "material",
-          "sample_solution": "Am engsten hingen Abschalten und Bewegung mit dem Gewinn zusammen. Erholung im Alltag bleibt trotzdem nötig.",
+          "sample_solution": "Erholung im Alltag bleibt trotzdem nötig. In acht Studien hingen Abschalten und Bewegung im Urlaub am engsten mit dem Wohlbefinden zusammen.",
           "choice_distractors": [
             {
               "text": "Es stieg kaum und war am ersten Arbeitstag schon wieder verschwunden.",

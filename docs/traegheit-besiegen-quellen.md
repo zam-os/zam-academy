@@ -4,11 +4,11 @@
 - **Paketversion:** `0.2` (22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-traegheit-besiegen-konzept.md](plans/2026-12-22-traegheit-besiegen-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (114 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (121 URLs)
 
-Alle 114 Adressen wurden am 2026-12-22 für Stufe 3 mit `curl -sL -A "Mozilla/5.0"` abgerufen, auch die 84 aus den Stufen 1 und 2. Alle antworteten mit HTTP 200; § 20 SGB V erst im zweiten Versuch nach einer Zeitüberschreitung. Eine Weiterleitung gab es nur bei `ghibellini-2025`: Nature hängt ohne Cookies einen Hinweis an dieselbe Adresse an.
+114 Adressen wurden am 2026-12-22 für Stufe 3 mit `curl -sL -A "Mozilla/5.0"` abgerufen, auch die 84 aus den Stufen 1 und 2. Alle antworteten mit HTTP 200; § 20 SGB V erst im zweiten Versuch nach einer Zeitüberschreitung. Eine Weiterleitung gab es nur bei `ghibellini-2025`: Nature hängt ohne Cookies einen Hinweis an dieselbe Adresse an. Die letzten sieben Zeilen der Tabelle kamen nach den Reviews dazu und wurden am 2026-12-23 abgerufen, ebenfalls mit HTTP 200.
 
-- **HTML-Titel:** Bei 95 Seiten wurde der `<title>` in diesem Abruf gelesen. `gardiner-2025` ist eine PDF-Datei; hier stammt der Titel aus dem Dokument.
+- **HTML-Titel:** Bei 95 Seiten wurde der `<title>` in diesem Abruf gelesen. `gardiner-2025` ist eine PDF-Datei; hier stammt der Titel aus dem Dokument. Von den sieben neuen Seiten sind `vbg-erreichbarkeit` und `bpr-ueberlastung` PDF-Dateien.
 - **PubMed Central:** 18 der 27 PMC-Seiten zeigten dem Skript in diesem Abruf eine Bot-Abfrage. Ihre Titel stammen aus früheren Abrufen am selben Tag oder, bei den vier neuen Arbeiten (`schmidt-2023-lehrkraefte`, `schmidt-2023-mcii`, `singh-2024`, `gardner-2012`), aus der offiziellen NCBI-Schnittstelle. Titel und Erstautor aller 27 Arbeiten wurden dort abgefragt (`esummary`, `db=pmc`).
 - **Rufnummern:** TelefonSeelsorge, 116 117 und Info-Telefon Depression wurden für Stufe 3 noch einmal auf den Seiten der Anbieter gelesen. Es gab keine Änderung.
 - **Gesetze:** Die Texte der verlinkten Paragrafen wurden auf gesetze-im-internet.de gelesen, nicht aus dem Gedächtnis zitiert.
@@ -129,6 +129,13 @@ Alle 114 Adressen wurden am 2026-12-22 für Stufe 3 mit `curl -sL -A "Mozilla/5.
 | `arbmedvv-5a` | § 5a ArbMedVV - Einzelnorm | https://www.gesetze-im-internet.de/arbmedvv/__5a.html |
 | `sgb9-167` | § 167 SGB IX - Einzelnorm | https://www.gesetze-im-internet.de/sgb_9_2018/__167.html |
 | `sgb5-20` | § 20 SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__20.html |
+| `vbg-erreichbarkeit` | Erweiterte Erreichbarkeit - Gut gestaltet im Betrieb (PDF) | https://www.vbg.de/cms/_Resources/Persistent/9/9/1/9/9919fe98f88dda8b01f1a120c6c920b5e79d1b2f/VBG-Fachwissen_Erreichbarkeit.pdf |
+| `dguv-erholungszeiten` | Erholungszeiten | https://www.dguv.de/fb-gesundheitimbetrieb/sachgebiete/sg-psyche/erfahrungsschatz/arbeitszeit/erholungszeiten/index.jsp |
+| `spektrum-bett` | Bedtime Procrastination: Immer zu spät ins Bett - Spektrum der Wissenschaft | https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579 |
+| `cleveland-bett` | How To Fix Revenge Bedtime Procrastination | https://health.clevelandclinic.org/revenge-bedtime-procrastination |
+| `gvat-erholung` | Erholung im Alltag & Urlaub \| Gesundheitsportal | https://www.gesundheit.gv.at/leben/stress/urlaub.html |
+| `tk-zeitmanagement` | Weniger Stress durch Zeitmanagement - Die Techniker | https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194 |
+| `bpr-ueberlastung` | Themenheft 6: Überlastungsanzeige (PDF, Titel im Dokument) | https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf |
 
 ## 2. Studien ohne frei prüfbare Seite (13, nur mit DOI genannt)
 
@@ -150,11 +157,12 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
-Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Quelle.
+Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Quelle.
 
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **Zusammenhang beobachtet:** Zwei Dinge treten gemeinsam auf, die Ursache bleibt offen.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
+- **rechtlich geregelt:** So steht es in einem Gesetz, oder ein Gericht hat so entschieden. Diese Angabe steht nicht im Konzept. Sie kam mit Stufe 3 dazu, damit eine Pflicht nicht wie ein Rat aussieht; auch § 4 ArbZG in Stufe 2 trägt sie jetzt.
 
 ## 4. Abweichungen vom Konzept
 
@@ -183,12 +191,15 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 - **Smit 2016** ersetzt die im Konzept genannte Arbeit von Smit & Barber. Verlinkt ist die Zusammenfassung der British Psychological Society.
 - **Meldung statt Artikel:** Auch bei Syrek 2017 (Deutsches Ärzteblatt), Grant 2025 (University of Georgia), Dai 2014 (UCLA Anderson) und Panagioti 2017 (Universität Manchester) ist eine Meldung verlinkt, weil der Artikel selbst nicht frei abrufbar war.
 - **Nicht verwendet:** van Eerde 2022 ließ sich nicht an einer freien Seite prüfen. Valshtein 2020 und Hill 2022 stützen keine Aussage, die nicht schon belegt wäre.
-- **Wenn-Dann-Pläne für den Schlaf:** Die beiden Versuche von Schmidt 2023 gehen auseinander. 69 Lehrkräfte schliefen mit den Plänen länger als die Vergleichsgruppe, bei 80 Hochschulbeschäftigten brachte eine ähnliche Methode nichts zusätzlich. Die Lektion nennt beides.
+- **Wenn-Dann-Pläne für den Schlaf:** Die beiden Versuche von Schmidt 2023 gehen auseinander. Im Versuch mit insgesamt 69 Lehrkräften schlief die Gruppe mit solchen Plänen länger als die Vergleichsgruppe; eingeteilt wurde abwechselnd nach Schulen, nicht per Los. Bei 80 Hochschulbeschäftigten brachte eine ähnliche Methode nichts zusätzlich. Die Lektion nennt beides.
 - **Nauts 2019** sind 17 Gespräche. Sie zeigen, welche Muster es gibt, nicht wie häufig sie sind. Die App sagt das dazu und führt die Muster als fachliche Einordnung.
 - **Lally 2010** steht nur mit DOI in der App. Verlinkt ist daneben Gardner 2012 aus der Allgemeinmedizin. Geprüft wurde dort eine einzelne verpasste Gelegenheit. Zwei Wochen Pause sind etwas anderes, und die Musterlösung sagt das.
 - **BAG 5 AZR 349/22:** Entschieden wurde über das kurze Lesen einer SMS, das im Betrieb geregelt war. Zu Antworten und Anrufen trifft die Lektion keine Aussage.
 - **Ruhezeit:** § 5 Abs. 2 ArbZG erlaubt eine Stunde weniger nur in den genannten Bereichen und mit Ausgleich, § 7 bis zu zwei Stunden durch Tarifvertrag. Die App nennt eine kürzere Ruhezeit deshalb nie einen sicheren Verstoß.
 - **Beschwerde beim Arbeitsschutz:** Die Reihenfolge erst Arbeitgeber, dann Behörde ist die des § 17 Abs. 2 ArbSchG. Lektion und Karte nennen das Arbeitsschutzgesetz ausdrücklich, weil es daneben andere Meldewege geben kann.
+- **Praktischer Rat mit eigener Quelle:** Vier Ratschläge stützen sich auf Praxisquellen statt auf die Studien daneben: Erreichbarkeit im Team (VBG, DGUV), Zeit für sich und Wecker (Spektrum, Cleveland Clinic), Erholung und Puffer im Kalender (Gesundheitsportal Österreichs, Techniker Krankenkasse), Überlastung beschreiben (Personalrat, Themenheft 6). Dass Erholung und Puffer **vor** den Pflichten eingetragen werden und dass zum Gespräch ein Termin zum Nachfragen gehört, ist eigener Rat der App ohne Studie.
+- **Grant 2025:** Der Anstieg rund um den Urlaub beruht auf 32 Studien. Was im Urlaub am meisten bringt, wurde an acht Studien untersucht. Lektion und Karte trennen das.
+- **Rechtlicher Rahmen:** Das Konzept nennt für LB 6 auch die Höchstarbeitszeit (§ 3 ArbZG), die Sonn- und Feiertagsruhe (§§ 9, 10 ArbZG) und die Teilzeit (§ 8 TzBfG). Sie stehen nicht in der Lektion. Sie behandelt, wer eine zu hohe Last senken muss und wie man das anspricht; jede dieser Regeln braucht eigene Ausnahmen.
 
 ## 5. Bewusst nicht gelehrt
 
@@ -214,7 +225,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 - **Wenn-Dann-Plan-Werkstatt (2b):** Mehrere Pläne gelten nicht als Fehler, weil die Befunde dazu uneinheitlich sind.
 - **Handy- und Reibungs-Prüfstand (3):** Die Punkte sind erfunden und so beschriftet. Die Rangfolge der Bremsen folgt Grüning 2023: Eine bloße Mahnung ändert den Zug zum Handy in keiner Einstellung. Kein Abend gelingt ohne bereitliegende Alternative oder ohne Erreichbarkeit für den Pflegedienst oder die Babysitterin.
 - **Erholungs-Mix-Planer (4):** Minuten und Kraftpunkte sind Beispielwerte. Welche Erfahrung ein Baustein gibt, ist eine Vereinfachung; im Alltag erlebt das jede Person anders. Verlangt wird nur, was der Person im Beispiel gefehlt hat, nicht alle vier Erfahrungen.
-- **Feierabend-, Ruhezeit- & Heimweg-Planer (5):** Das Labor rechnet Uhrzeiten aus und trifft keine rechtliche Entscheidung. Unter elf Stunden nennt es mögliche Ausnahmen und die Stellen, die sie klären. Auch ob eine Nachricht die Ruhezeit unterbricht, überlässt es ihnen. Müde weiterzufahren erreicht in keiner der 120 120 Einstellungen ein Ziel.
+- **Feierabend-, Ruhezeit- & Heimweg-Planer (5):** Das Labor rechnet Uhrzeiten aus und trifft keine rechtliche Entscheidung. Unter elf Stunden nennt es mögliche Ausnahmen und die Stellen, die sie klären. Auch ob eine Nachricht die Ruhezeit unterbricht, überlässt es ihnen. Müde weiterzufahren erreicht in keiner der 60 060 Einstellungen ein Ziel. Alex arbeitet zu Hause, deshalb ist der Regler für den Weg dort außer Betrieb.
 - **Belastungs-Waage & Wochen-Planer (6):** Die Punkte sind erfunden und so beschriftet. Eine Erholungszeit zählt für beide Personen einen Punkt; im Alltag wiegt sie bei jedem Menschen anders. Ohne abgegebene Aufgabe kommt keine der 384 Wochen ins Lot, und eine Aufgabe nur in den Abend oder zu einer müden Kollegin zu schieben, ändert nichts.
 - **Schaubild „Gewohnheitskurve“:** gezeichnetes Muster ohne Zahlen. Belegt sind die flacher werdende Kurve und der geringe Schaden durch einen verpassten Tag, nicht die Zahl der Punkte.
 - **Schaubild „Drei Nächte“:** gezeichnetes Schema ohne Minutenangaben. Belegt sind Richtung und Reihenfolge beim Traumschlaf, nicht die Länge der Balken.
@@ -225,4 +236,4 @@ Die Zelle enthält weder `replaces` noch `retired_items`; eine Suche in den `de-
 
 Für Stufe 2 wurden die Karten der drei veröffentlichten Weltwissen-Pakete nach Alkohol, Schlaf, Handy, Medien, Pausen, Bewegung und Hobby durchsucht. Die DGE-Position zu Alkohol fragt `gesunde-ernaehrung` ab; sie steht hier nur im Lektionstext. `meister-klarheit-ordnung` unterscheidet Push-Hinweise von der bloßen Anwesenheit eines stummen Handys. Die Karte `tb-handy-hinweis` fragt etwas anderes: dass ein Hinweis auch dann ablenkt, wenn man nicht nachsieht.
 
-Für Stufe 3 wurden alle Zellen dieses Repositorys und 193 `de-by`-Zellen von zam-os/zam nach Ruhezeit, Feierabend, Sekundenschlaf, Grübeln, Zubettgehen und Gefährdungsbeurteilung durchsucht. In den `de-by`-Zellen gab es keinen Treffer. Durchsucht wurde der Stand vom 26. Oktober 2026; die zwölf `de-by`-Dateien, die am 2026-12-22 noch auf `main` lagen, sind unverändert darin enthalten. `meister-klarheit-ordnung` fragt, warum ein verlässliches System für offene Vorgänge entlastet und wie es nach einem verpassten Tag weitergeht. Diese beiden Punkte und die Dauer des Gewohnheitsaufbaus haben hier keine Karte. Neu sind der Handgriff mit Zeitpunkt am Abend, der Unterschied zwischen Lösen und Grübeln, die kleine Fassung für schlechte Tage, die Ruhezeit und die Zuständigkeit bei zu hoher Last.
+Für Stufe 3 wurden alle Zellen dieses Repositorys und 193 `de-by`-Zellen von zam-os/zam nach Ruhezeit, Feierabend, Sekundenschlaf, Grübeln, Zubettgehen und Gefährdungsbeurteilung durchsucht. In den `de-by`-Zellen gab es keinen Treffer. Durchsucht wurde der Stand vom 26. Oktober 2026; die zwölf `de-by`-Dateien, die am 2026-12-22 noch auf `main` lagen, sind unverändert darin enthalten. `meister-klarheit-ordnung` fragt, warum ein verlässliches System für offene Vorgänge entlastet und wie es nach einem verpassten Tag weitergeht. Diese beiden Punkte und die Dauer des Gewohnheitsaufbaus haben hier keine Karte. Das Verhalten nach dem Einnicken am Steuer fragt schon Stufe 1 ab (`tb-warnzeichen-sekundenschlaf`); die neue Karte gilt der Entscheidung vor der Fahrt. Neu sind der Handgriff mit Zeitpunkt am Abend, der Unterschied zwischen Lösen und Grübeln, die kleine Fassung für schlechte Tage, die Ruhezeit und die Zuständigkeit bei zu hoher Last.

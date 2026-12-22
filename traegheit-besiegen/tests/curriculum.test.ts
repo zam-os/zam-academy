@@ -297,7 +297,7 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart in the lessons on recovery", () => {
     const claims = LESSONS.filter((l) => l.lb >= 3).flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
     const kindsOf = (id: string) => new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind));
-    for (const id of ["valkenburg-2022", "collins-2014", "bennett-2018", "tenbrummelhuis-2012", "white-2019", "mak-2023", "sharif-2021", "wendsche-2017", "aeon-2021", "grant-2025", "dai-2014", "lally-2010"]) {
+    for (const id of ["valkenburg-2022", "collins-2014", "bennett-2018", "tenbrummelhuis-2012", "white-2019", "mak-2023", "sharif-2021", "wendsche-2017", "aeon-2021", "grant-2025", "dai-2014", "lally-2010", "thoerel-2022", "kroese-2014", "fritz-2010"]) {
       expect([...kindsOf(id)], id).toEqual(["association"]);
     }
     for (const id of ["schaffner-2025", "allcott-2022", "gruening-2023", "stothart-2015", "loy-2013", "wender-2022", "kaner-2018", "scullin-2018", "schmidt-2023-lehrkraefte", "schmidt-2023-mcii", "panagioti-2017"]) {
@@ -305,14 +305,22 @@ describe("safety and honesty of the content", () => {
     }
     expect(textOf("medien-erholung-oder-flucht")).toMatch(/Die meisten fanden den behaupteten Unterschied nicht/);
     // Studies that also back a piece of advice: what they found is still labelled as what it is.
-    for (const id of ["thoerel-2022", "syrek-2017", "kroese-2014", "singh-2024", "fritz-2010"]) {
+    for (const id of ["syrek-2017", "singh-2024"]) {
       expect([...kindsOf(id)].sort(), id).toEqual(["association", "recommendation"]);
     }
     for (const id of ["smit-2016", "masicampo-2011"]) expect([...kindsOf(id)].sort(), id).toEqual(["experiment", "recommendation"]);
-    // Laws and rulings, interviews and practice articles carry advice, never a measured effect.
-    for (const id of ["arbzg-5", "arbzg-7", "arbzg-17", "bag-2023", "nauts-2019", "nauts-2016", "arbschg-4", "arbschg-5", "arbschg-16", "arbschg-17", "stgb-315c"]) {
+    // Interviews and practical guides carry advice, never a measured effect.
+    for (const id of ["nauts-2019", "nauts-2016", "vbg-erreichbarkeit", "dguv-erholungszeiten", "spektrum-bett", "cleveland-bett", "gvat-erholung", "tk-zeitmanagement", "bpr-ueberlastung", "komnet-fahrzeit"]) {
       expect([...kindsOf(id)], id).toEqual(["recommendation"]);
     }
+    // Statutes and rulings are neither advice nor a finding: a duty must not look optional.
+    const isLaw = (id: string) => /^(arbzg|arbschg|arbmedvv|burlg|sgb|stgb|bag)-/.test(id) || id.startsWith("sgb");
+    for (const c of claims) {
+      if (c.refs.every(isLaw)) expect(c.kind, c.statement).toBe("law");
+      if (c.kind === "law") expect(c.refs.every(isLaw), c.statement).toBe(true);
+      if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
+    }
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(13);
     // A model built from collected theories is no measured association.
     expect([...kindsOf("newman-2014")]).toEqual(["recommendation"]);
     const phone = textOf("smartphone-umgebung");
@@ -442,6 +450,8 @@ describe("safety and honesty of the content", () => {
     expect(textOf(lesson.id)).toMatch(/Nicht jede kurze Nacht ist aber selbst gemacht/);
     expect(textOf(lesson.id)).toMatch(/mindestens drei Nächten pro Woche und länger als einen Monat/);
     expect(textOf(lesson.id)).toContain("Die Belege sind gemischt.");
+    // 69 is the number of both groups together, and nobody drew lots.
+    expect(textOf(lesson.id)).toMatch(/Versuch mit 69 Lehrkräften schlief die Gruppe mit solchen Plänen länger als die Vergleichsgruppe\. Eingeteilt wurde dort nach Schulen, nicht per Los/);
   });
 
   it("names no fixed number of days for habits and keeps to what the study on missed days measured", () => {
@@ -455,15 +465,28 @@ describe("safety and honesty of the content", () => {
     expect(questions).not.toMatch(/335|Wie lange dauert|Monatserst|0,65|Benachrichtigung/);
   });
 
-  it("plans recovery first, then duties, then a buffer, in every part of the week lesson", () => {
+  it("parks the same three things at the same times in the picture and in the model answer", () => {
+    const model = findLesson("offene-aufgaben-gruebeln")!.tasks[1].model;
+    expectInOrder(model, ["Angebot: Montag um 9 Uhr die Zahlen heraussuchen", "Elternabend: Mittwoch in der Mittagspause eine andere Familie bitten", "Waschmaschine: Samstag um 10 Uhr den Kundendienst anrufen"]);
+    const picture = renderFigure("thought-parking", 0).replace(/<[^>]*>/g, "|").replace(/\|+/g, "|");
+    for (const row of [["Angebot", "Montag, 9 Uhr", "Zahlen heraussuchen"], ["Elternabend", "Mittwoch, 12:30 Uhr", "andere Familie bitten"], ["Waschmaschine", "Samstag, 10 Uhr", "Kundendienst anrufen"]]) {
+      for (const text of row) expect(picture, text).toContain(`|${text}|`);
+    }
+  });
+
+  it("plans recovery and buffer before the duties in every part of the week lesson", () => {
     const lesson = findLesson("wochenrhythmus-neustart")!;
     const steps = [...lesson.workshop.entries].sort((a, b) => a.target - b.target).map((e) => e.text);
-    expectInOrder(steps.join(" "), ["Erholung eintragen", "Arbeit, Schule", "Puffer", "Tablet in die Küche", "Toni anrufen"]);
-    expectInOrder(lesson.paragraphs[0]!.text, ["zuerst zwei Zeiten für Erholung", "danach Arbeit und Pflichten", "zum Schluss einen Puffer"]);
-    expectInOrder(lesson.takeaway, ["zuerst die Erholung", "dann die Pflichten", "dann einen Puffer"]);
-    expectInOrder(lesson.tasks[1].model, ["Zuerst trägt Toni die Erholung ein", "Dann kommen die vier Spätdienste", "Puffer"]);
+    expectInOrder(steps.join(" "), ["Erholung eintragen", "Puffer", "Arbeit, Schule", "Tablet in die Küche", "Toni anrufen"]);
+    expectInOrder(lesson.paragraphs[0]!.text, ["zuerst zwei Zeiten für Erholung", "dann einen Puffer", "erst danach Arbeit und Pflichten"]);
+    expectInOrder(lesson.takeaway, ["zuerst die Erholung", "dann einen Puffer", "dann die Pflichten"]);
+    expectInOrder(lesson.tasks[1].model, ["Zuerst trägt Toni die Erholung ein", "als Puffer frei", "Danach kommen die vier Spätdienste"]);
     const card = cell.atoms.flatMap((a) => a.practice_items).find((i) => i.slug === "tb-woche-reihenfolge")!;
-    expect(card.concept).toBe("Erst Erholung, dann Pflichten, zum Schluss einen Puffer.");
+    expect(card.concept).toBe("Erst Erholung, dann einen Puffer, zum Schluss Pflichten.");
+    expect(FIGURES["week-grid"]!.parts.map((p) => p.label)).toEqual(["1 · Erholung", "2 · Puffer", "3 · Pflichten", "4 · Neustart"]);
+    const badges = [...renderFigure("week-grid", 0).matchAll(/data-slot="(\w+)".*?class="svg-badge-num">(\d)</gs)].map((m) => `${m[1]} ${m[2]}`);
+    expect(badges).toEqual(["recovery 1", "duty 3", "buffer 2", "restart 4"]);
+    expect(textOf(lesson.id)).toMatch(/untersuchten die Forschenden an acht Studien\. Dort hingen Abschalten und Bewegung/);
     expect(textOf(lesson.id)).toMatch(/24 Werktage Urlaub im Jahr sind das gesetzliche Minimum, das sind vier Wochen/);
   });
 
@@ -657,7 +680,8 @@ describe("coverage.json & cell.json contracts", () => {
     expect(bySlug.get("tb-warnzeichen-sekundenschlaf")!.concept).toBe("Sofort sicher anhalten und 10 bis 20 Minuten schlafen.");
     expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.concept).toMatch(/zwei Wochen/);
     expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.sample_solution).toMatch(/noch keine Diagnose/);
-    expect(bySlug.get("tb-bett-noch-schlaefrig")!.concept).toBe("Nicht weiterfahren und die Fahrt abgeben.");
+    expect(bySlug.get("tb-warnzeichen-sekundenschlaf")!.sample_solution).toMatch(/noch schläfrig, fährst du nicht weiter und gibst die Fahrt ab/);
+    expect(bySlug.get("tb-bett-vor-der-fahrt")!.concept).toBe("Nicht selbst fahren, sondern Bus, Taxi oder Mitfahrt nehmen.");
     expect(bySlug.get("tb-feierabend-elf-stunden")!.question).toContain("in der Regel");
     expect(bySlug.get("tb-feierabend-elf-stunden")!.sample_solution).toMatch(/Ausnahmen mit Ausgleich möglich/);
     expect(bySlug.get("tb-last-beschwerde")!.question).toContain("sieht das Arbeitsschutzgesetz vor");

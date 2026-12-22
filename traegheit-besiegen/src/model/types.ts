@@ -80,8 +80,8 @@ export interface StudyRef {
   readonly label: string;
 }
 
-/** The three answers to "Wie sicher ist das?" (concept, section 5.3). */
-export type EvidenceKind = "experiment" | "association" | "recommendation";
+/** The answers to "Wie sicher ist das?": the three of the concept (section 5.3) and "law" for statutes and rulings. */
+export type EvidenceKind = "experiment" | "association" | "recommendation" | "law";
 
 /** One core claim of a paragraph, with its kind of evidence and at least one linked source. */
 export interface Claim {

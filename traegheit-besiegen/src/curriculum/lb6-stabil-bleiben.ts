@@ -161,12 +161,12 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Kims Woche ist voll, bevor sie anfängt. Erholung soll sein, was übrig bleibt, und übrig bleibt nichts. Zuletzt liefen drei Wochen lang jeden Abend Videos bis Mitternacht. Kim will da raus, aber wie?",
     paragraphs: [
       {
-        text: "Dreh die Reihenfolge um. Trag zuerst zwei Zeiten für Erholung in die Woche ein, danach Arbeit und Pflichten und zum Schluss einen Puffer. Zwei Zeiten, die wirklich stattfinden, sind mehr wert als sieben gute Vorsätze. Sie dürfen klein sein, und wechselt dein Dienstplan, dürfen sie wandern. Dann verschiebst du sie, statt sie zu streichen.",
+        text: "Dreh die Reihenfolge um. Trag zuerst zwei Zeiten für Erholung in die Woche ein, dann einen Puffer und erst danach Arbeit und Pflichten. Was zuletzt kommt, bekommt nur, was übrig ist. Zwei Zeiten, die wirklich stattfinden, sind mehr wert als sieben gute Vorsätze. Sie dürfen klein sein, und wechselt dein Dienstplan, dürfen sie wandern. Dann verschiebst du sie, statt sie zu streichen.",
         claims: [
           {
-            statement: "Trag die Erholung vor den Pflichten ein, und halte einen Puffer frei.",
+            statement: "Trag Termine für Erholung bewusst in den Kalender ein, und plan Pufferzeiten.",
             kind: "recommendation",
-            refs: ["fritz-2010", "thomas-koenig-2018"],
+            refs: ["gvat-erholung", "tk-zeitmanagement"],
           },
           {
             statement: "Wer seine Zeit gut einteilt, berichtet im Schnitt etwas mehr Wohlbefinden.",
@@ -196,7 +196,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Auch Urlaub hilft, und zwar länger, als man früher dachte. In 32 Studien stieg das Wohlbefinden deutlich und sank danach langsamer als angenommen. Am engsten hingen Abschalten und Bewegung mit dem Gewinn zusammen. 24 Werktage Urlaub im Jahr sind das gesetzliche Minimum, das sind vier Wochen. Die kleine Erholung im Alltag brauchst du trotzdem.",
+        text: "Auch Urlaub hilft, und zwar länger, als man früher dachte. In 32 Studien stieg das Wohlbefinden deutlich und sank danach langsamer als angenommen. Welche Erholung im Urlaub am meisten bringt, untersuchten die Forschenden an acht Studien. Dort hingen Abschalten und Bewegung am engsten mit dem Wohlbefinden zusammen. 24 Werktage Urlaub im Jahr sind das gesetzliche Minimum, das sind vier Wochen. Die kleine Erholung im Alltag brauchst du trotzdem.",
         claims: [
           {
             statement: "Rund um den Urlaub stieg das Wohlbefinden deutlich und sank langsamer als gedacht.",
@@ -205,7 +205,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           },
           {
             statement: "Beschäftigten stehen mindestens 24 Werktage Urlaub im Jahr zu (§ 3 BUrlG).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["burlg-3"],
           },
         ],
@@ -227,7 +227,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Trag zuerst die Erholung ein, dann die Pflichten, dann einen Puffer. Nach einer schlechten Phase genügt ein Neustart mit einem Tag, einer Handlung und einem Hindernis weniger.",
+      "Trag zuerst die Erholung ein, dann einen Puffer, dann die Pflichten. Nach einer schlechten Phase genügt ein Neustart mit einem Tag, einer Handlung und einem Hindernis weniger.",
     figureId: "week-grid",
     quiz: {
       question: "Nach drei Wochen mit Videos bis Mitternacht will Kim neu anfangen. Welcher Plan trägt am ehesten?",
@@ -250,14 +250,14 @@ export const LB6_LESSONS: readonly Lesson[] = [
           feedback: "Die Erholung steht zuerst, sonst bleibt nichts übrig.",
         },
         {
-          text: "Arbeit, Schule und Fahrten in die Lücken schreiben.",
+          text: "Am Donnerstag eine Stunde als Puffer frei halten.",
           target: 1,
-          feedback: "Die Pflichten kommen nach der Erholung.",
+          feedback: "Auch der Puffer steht vor den Pflichten, sonst ist er schnell weg.",
         },
         {
-          text: "Am Donnerstag eine Stunde als Puffer frei halten.",
+          text: "Arbeit, Schule und Fahrten in die Lücken schreiben.",
           target: 2,
-          feedback: "Der Puffer schließt den Wochenplan ab.",
+          feedback: "Die Pflichten kommen in die Felder, die noch frei sind.",
         },
         {
           text: "Am Dienstagabend das Tablet in die Küche legen.",
@@ -277,15 +277,15 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Toni hat nächste Woche Montag, Dienstag, Donnerstag und Freitag Spätdienst. Mittwoch und Sonntag sind frei, am Samstag will ein Freund umziehen. Plan Tonis Woche in der Reihenfolge aus der Lektion.",
         hints: [
           "Welche zwei Zeiten sind für Erholung geeignet?",
-          "Welche Pflichten kommen danach?",
           "Wo bleibt Platz, falls ein Dienst länger dauert?",
+          "Welche Pflichten kommen danach?",
         ],
         model:
-          "Zuerst trägt Toni die Erholung ein: Mittwochvormittag ausschlafen und Rad fahren, Sonntagnachmittag Kletterhalle. Dann kommen die vier Spätdienste und zwei Stunden Umzugshilfe am Samstagvormittag, nicht der ganze Tag. Der Mittwochabend bleibt als Puffer frei. Dauert ein Dienst länger oder braucht der Haushalt Zeit, ist dort Platz. Kommt nichts dazwischen, gehört der Abend Toni.",
+          "Zuerst trägt Toni die Erholung ein: Mittwochvormittag ausschlafen und Rad fahren, Sonntagnachmittag Kletterhalle. Der Mittwochabend bleibt als Puffer frei. Danach kommen die vier Spätdienste und zwei Stunden Umzugshilfe am Samstagvormittag, nicht der ganze Tag. Dauert ein Dienst länger oder braucht der Haushalt Zeit, ist im Puffer Platz. Kommt nichts dazwischen, gehört der Abend Toni.",
         criteria: [
           "Zwei Zeiten für Erholung stehen zuerst.",
-          "Die Pflichten kommen danach.",
-          "Es gibt einen Puffer.",
+          "Ein Puffer ist frei gehalten.",
+          "Die Pflichten kommen erst danach.",
         ],
       },
       2: {
@@ -334,7 +334,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Der Arbeitgeber setzt zuerst an der Quelle an und beurteilt auch psychische Belastungen (§§ 4, 5 ArbSchG).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbschg-4", "arbschg-5"],
           },
         ],
@@ -344,12 +344,12 @@ export const LB6_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Erst Beschwerde beim Arbeitgeber, dann der Weg zur Behörde, ohne Nachteile (§ 17 ArbSchG).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbschg-17"],
           },
           {
             statement: "Unmittelbare erhebliche Gefahren müssen Beschäftigte unverzüglich melden (§ 16 ArbSchG).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbschg-16"],
           },
         ],
@@ -359,17 +359,17 @@ export const LB6_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Arbeitsmedizinische Vorsorge gibt es auf Wunsch, außer es ist kein Gesundheitsschaden zu erwarten (§ 5a ArbMedVV).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbmedvv-5a"],
           },
           {
             statement: "Eingliederungsmanagement nach mehr als sechs Wochen Arbeitsunfähigkeit geht nur mit deiner Zustimmung (§ 167 SGB IX).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["sgb9-167"],
           },
           {
             statement: "Krankenkassen können zertifizierte Kurse zur Vorbeugung fördern (§ 20 SGB V).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["sgb5-20"],
           },
         ],
@@ -378,9 +378,9 @@ export const LB6_LESSONS: readonly Lesson[] = [
         text: "Ein Gespräch gelingt leichter mit einem Zettel. Vier Zeilen genügen: ein Beispiel, die Folge, ein Vorschlag, ein Termin zum Nachfragen. „In den letzten vier Wochen fiel die Pause an elf Tagen aus. Zweimal habe ich danach etwas falsch eingetragen. Ich schlage eine feste Ablösung um 18 Uhr vor. Können wir in drei Wochen schauen, ob es klappt?“ Der Betriebs- oder Personalrat kann dich vorher beraten und begleiten.",
         claims: [
           {
-            statement: "Bereite das Gespräch mit Beispiel, Folge, Vorschlag und Termin vor.",
+            statement: "Beschreib die Überlastung konkret, nenn die Folgen, und schlag Abhilfe vor.",
             kind: "recommendation",
-            refs: ["arbschg-17", "who-arbeit"],
+            refs: ["bpr-ueberlastung"],
           },
         ],
       },

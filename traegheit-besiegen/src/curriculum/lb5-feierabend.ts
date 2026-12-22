@@ -41,7 +41,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
           {
             statement: "Klärt im Team, was dringend ist, auf welchem Weg es kommt und wer zuständig ist.",
             kind: "recommendation",
-            refs: ["thoerel-2022", "who-arbeit"],
+            refs: ["vbg-erreichbarkeit", "dguv-erholungszeiten"],
           },
         ],
       },
@@ -50,7 +50,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Nach der täglichen Arbeitszeit folgen in der Regel mindestens elf Stunden Ruhezeit (§ 5 Abs. 1 ArbZG).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbzg-5"],
           },
           {
@@ -65,12 +65,12 @@ export const LB5_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Kürzere Ruhezeiten sind in bestimmten Bereichen erlaubt, müssen aber ausgeglichen werden.",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbzg-5", "arbzg-7"],
           },
           {
             statement: "Über das Arbeitszeitgesetz wachen die Behörden der Länder.",
-            kind: "recommendation",
+            kind: "law",
             refs: ["arbzg-17"],
           },
         ],
@@ -80,7 +80,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Das kurze Lesen einer Dienstplan-SMS unterbrach in einem Fall die Ruhezeit nicht.",
-            kind: "recommendation",
+            kind: "law",
             refs: ["bag-2023"],
           },
         ],
@@ -249,7 +249,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
     safetyNotes: [
       {
         title: "Das Grübeln hört nicht auf?",
-        body: "Grübelst du seit Wochen, schläfst deshalb schlecht oder hast kaum noch Freude, dann reicht ein Zettel nicht. Mach einen Termin in der Hausarztpraxis oder in einer psychotherapeutischen Sprechstunde, die 116 117 vermittelt. Denkst du daran, dir das Leben zu nehmen: bei akuter Gefahr 112, zum Reden Tag und Nacht die TelefonSeelsorge 0800 1110111.",
+        body: "Grübelst du seit Wochen, schläfst deshalb schlecht oder hast kaum noch Freude, dann reicht ein Zettel nicht. Mach einen Termin in der Hausarztpraxis oder in einer psychotherapeutischen Sprechstunde, die 116 117 vermittelt. Denkst du daran, dir das Leben zu nehmen, dann hol dir noch heute Hilfe: in einer Praxis, einer psychiatrischen Klinik oder beim Krisendienst. Bei akuter Gefahr rufst du die 112. Zum Reden ist die TelefonSeelsorge Tag und Nacht da: 0800 1110111.",
         refs: ["iqwig-schlaf", "iqwig-depression", "116117", "sdd-akut", "telefonseelsorge"],
       },
     ],
@@ -366,12 +366,12 @@ export const LB5_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Jedes Muster braucht etwas anderes. Fehlt dir Zeit für dich, such sie am früheren Abend, und seien es zwanzig Minuten. Vergisst du die Zeit, stell einen Wecker fürs Aufhören, bevor du anfängst. Dazu passt ein Wenn-Dann-Plan: „Wenn der Wecker um 22:30 Uhr klingelt, putze ich die Zähne.“ Die Belege sind gemischt. Mit solchen Plänen für mehr Schlaf schliefen 69 Lehrkräfte länger als die Vergleichsgruppe, in einem Versuch mit 80 Hochschulbeschäftigten brachte eine ähnliche Methode nichts zusätzlich.",
+        text: "Jedes Muster braucht etwas anderes. Fehlt dir Zeit für dich, such sie schon tagsüber oder am frühen Abend, und seien es zwanzig Minuten. Vergisst du die Zeit, stell einen Wecker fürs Aufhören, bevor du anfängst. Dazu passt ein Wenn-Dann-Plan: „Wenn der Wecker um 22:30 Uhr klingelt, putze ich die Zähne.“ Die Belege sind gemischt. In einem Versuch mit 69 Lehrkräften schlief die Gruppe mit solchen Plänen länger als die Vergleichsgruppe. Eingeteilt wurde dort nach Schulen, nicht per Los. In einem Versuch mit 80 Hochschulbeschäftigten brachte eine ähnliche Methode nichts zusätzlich.",
         claims: [
           {
-            statement: "Such Zeit für dich am früheren Abend, und stell den Wecker, bevor du anfängst.",
+            statement: "Schaff dir früher am Tag Zeit für dich, und lass dich von einem Wecker ans Weglegen erinnern.",
             kind: "recommendation",
-            refs: ["nauts-2016", "kroese-2014"],
+            refs: ["spektrum-bett", "cleveland-bett"],
           },
           {
             statement: "Wenn-Dann-Pläne für den Schlaf halfen in einem Versuch und brachten in einem anderen keinen Vorteil.",
@@ -410,7 +410,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
           },
           {
             statement: "Fahren trotz körperlicher Mängel kann strafbar sein, wenn andere dadurch gefährdet werden (§ 315c StGB).",
-            kind: "recommendation",
+            kind: "law",
             refs: ["stgb-315c"],
           },
         ],
