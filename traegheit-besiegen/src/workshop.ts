@@ -63,6 +63,23 @@ export function checkWorkshop(workshop: Workshop, answer: number[]): boolean[] {
   return workshop.entries.map((entry, index) => answer[index] === entry.target);
 }
 
+/** Message below the workshop: before the first check (`null`), solved, or not yet solved. */
+export function workshopStatus(
+  kind: Workshop["kind"],
+  results: readonly boolean[] | null,
+): { readonly tone: "ok" | "warn" | null; readonly text: string } {
+  const timeline = kind === "timeline";
+  if (!results) {
+    return {
+      tone: null,
+      text: `${timeline ? "Bring alle Schritte in die richtige Reihenfolge" : "Ordne alle Einträge zu"} und klicke auf „Werkstatt prüfen“.`,
+    };
+  }
+  return results.every(Boolean)
+    ? { tone: "ok", text: timeline ? "Die Reihenfolge stimmt." : "Alle Fälle richtig gelöst." }
+    : { tone: "warn", text: "Mindestens ein Eintrag passt noch nicht — prüfe die Hinweise oben." };
+}
+
 export function canReviewDraft(text: string): boolean {
   return text.trim().length >= 20;
 }

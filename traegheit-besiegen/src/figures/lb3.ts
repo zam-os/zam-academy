@@ -162,13 +162,13 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Bremse in der App",
         subtitle: "Kurz warten, dann „Doch nicht“",
         detail:
-          "Im Versuch wirkte das Angebot abzubrechen am stärksten, das Warten etwas schwächer. Ein bloßer Satz zum Nachdenken änderte nichts.",
+          "Im Versuch mit Videoclips wirkte das Angebot abzubrechen am stärksten, das Warten etwas schwächer. Ein bloßer Satz zum Nachdenken änderte nichts.",
       },
       {
         id: "alternative",
         label: "3 · Alternative",
         subtitle: "Das Buch liegt aufgeschlagen da",
-        detail: "Ohne Ersatz bleibt eine Lücke, und die füllt schnell wieder das Handy. Leg am Nachmittag bereit, was am Abend dran sein soll.",
+        detail: "Ein praktischer Rat: Leg am Nachmittag bereit, was am Abend dran sein soll. Dann musst du nicht erst suchen, wenn du müde bist.",
       },
       {
         id: "exceptions",
@@ -220,7 +220,7 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Niedrige Menge",
         subtitle: "Traumschlaf später und kürzer",
         detail:
-          "Bis 0,50 g pro Kilogramm Körpergewicht, ungefähr zwei Standardgetränke. Schneller eingeschlafen wurde bei dieser Menge nicht.",
+          "Bis 0,50 g pro Kilogramm Körpergewicht, ungefähr zwei Standardgetränke. Das Fragezeichen steht für das Einschlafen: Ob es bei dieser Menge schneller geht, ist strittig.",
       },
       {
         id: "high",
@@ -231,9 +231,9 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "uncertain",
         label: "4 · Noch unsicher",
-        subtitle: "Aufwachen und Schlafdauer",
+        subtitle: "Einschlafen nach wenig Alkohol, Aufwachen, Schlafdauer",
         detail:
-          "Viele berichten von einer unruhigen zweiten Nachthälfte. In der Auswertung von 27 Studien waren die Ergebnisse dazu zu ungenau für ein Urteil.",
+          "Eine Übersicht von 2013 fand schnelleres Einschlafen bei jeder Menge, die von 2025 erst bei hohen. Zu Wachzeiten und Schlafdauer waren die Ergebnisse 2025 zu ungenau für ein Urteil.",
       },
     ],
     renderSvg: (sel) =>
@@ -246,12 +246,12 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
           <rect x="16" y="${y}" width="688" height="70" rx="12" class="svg-card"/>
           ${badge(38, y + 35, i + 1, n.tone)}${lines(58, y + (n.label.length > 1 ? 31 : 40), [n.label[0]!], "svg-card-title")}${n.label[1] ? lines(58, y + 49, [n.label[1]], "svg-sub-tiny") : ""}
           <rect x="${NIGHT_X}" y="${y + 22}" width="${NIGHT_W}" height="26" rx="5" class="svg-track"/>
-          <rect data-awake="${i}" x="${NIGHT_X}" y="${y + 22}" width="${n.awake}" height="26" rx="5" fill="var(--viz-b)"/>
+          <rect data-awake="${i}" x="${NIGHT_X}" y="${y + 22}" width="${n.awake}" height="26" rx="5" fill="var(--viz-b)"/>${i === 1 ? `<text x="${NIGHT_X + n.awake / 2}" y="${y + 40}" text-anchor="middle" class="svg-on-fill">?</text>` : ""}
           ${n.rem.map(([x, w]) => `<rect data-rem="${i}" x="${NIGHT_X + x}" y="${y + 14}" width="${w}" height="42" rx="6" fill="var(--viz-a)"/>`).join("")}</g>`;
         }).join("")}
-        <g ${hotspot("alcohol-night", 3, sel, "Noch unsicher: Wachzeiten in der Nacht und gesamte Schlafdauer")}>
+        <g ${hotspot("alcohol-night", 3, sel, "Noch unsicher: Einschlafen nach wenig Alkohol, Wachzeiten in der Nacht und gesamte Schlafdauer")}>
           <rect x="352" y="280" width="352" height="46" rx="12" class="svg-card" style="stroke-dasharray:6 5"/>${badge(376, 303, 4, "b")}
-          ${lines(398, 299, ["? Noch unsicher"], "svg-card-title")}${lines(398, 316, ["Aufwachen in der Nacht, Schlafdauer"], "svg-sub-tiny")}</g>
+          ${lines(398, 299, ["? Noch unsicher"], "svg-card-title")}${lines(398, 316, ["Einschlafen nach wenig Alkohol, Aufwachen, Schlafdauer"], "svg-sub-tiny")}</g>
         <rect x="24" y="288" width="16" height="16" rx="4" fill="var(--viz-a)"/>${lines(48, 301, ["Traumschlaf (REM)"], "svg-sub")}
         <rect x="24" y="310" width="16" height="16" rx="4" fill="var(--viz-b)"/>${lines(48, 323, ["Zeit bis zum Einschlafen"], "svg-sub")}`,
       ),

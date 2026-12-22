@@ -5,6 +5,7 @@ import {
   createProgressStore,
   editDraft,
   freshProgress,
+  lacksEntries,
   mergeExternalProgress,
   STORAGE_KEY,
   type StorageLike,
@@ -259,6 +260,40 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     const stored = createProgressStore(() => shared).load().progress;
     expect(stored.drafts[draftKey]).toBe(textB);
     expect(stored.writingDone).toEqual([]);
+  });
+
+  it("notices what a tab with an earlier app version has dropped, and writes it back only then", () => {
+    const [early, late] = [LESSONS[0]!.id, LESSONS.at(-1)!.id];
+    const mine = freshProgress();
+    mine.quizDone = [early, late];
+    editDraft(mine, writingKey(late, 1), "Ein Text aus einem neuen Lernbereich.");
+    // The earlier version knows only the first lesson and saves its own view of the state.
+    const old = freshProgress();
+    old.quizDone = [early];
+    editDraft(old, writingKey(early, 1), "Im alten Tab getippt.");
+    expect(lacksEntries(old, mine)).toBe(true);
+    // A dropped text alone is reason enough.
+    const onlyText = freshProgress();
+    editDraft(onlyText, writingKey(late, 1), "Nur ein Text.");
+    expect(lacksEntries(freshProgress(), onlyText)).toBe(true);
+    expect(lacksEntries(onlyText, freshProgress())).toBe(false);
+
+    const storage = memoryStorage();
+    const store = createProgressStore(() => storage);
+    store.load();
+    storage.setItem(STORAGE_KEY, JSON.stringify(old));
+    const merged = mergeExternalProgress(mine, store.load().progress);
+    const saved = store.save(merged).progress;
+    expect(saved.quizDone.sort()).toEqual([early, late].sort());
+    expect(saved.drafts[writingKey(late, 1)]).toBe("Ein Text aus einem neuen Lernbereich.");
+    expect(saved.drafts[writingKey(early, 1)]).toBe("Im alten Tab getippt.");
+    // Afterwards no tab finds anything missing, so two tabs never keep writing to each other.
+    expect(lacksEntries(saved, saved)).toBe(false);
+    expect(lacksEntries(saved, old)).toBe(false);
+    const more = structuredClone(saved);
+    more.workshopDone = [late];
+    expect(lacksEntries(saved, more)).toBe(true);
+    expect(lacksEntries(more, saved)).toBe(false);
   });
 
   it("records an edit as a new revision without the old self-assessment", () => {

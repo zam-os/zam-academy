@@ -166,6 +166,14 @@ export function evaluateMix(state: MixState) {
     good: { pill: "passt", level: "ok", summary: `Das passt für ${person.label}: ${need.label} ist dabei, und Zeit und Kraft reichen.` },
   } as const satisfies Record<MixResult, { pill: string; level: "ok" | "caution" | "hazard"; summary: string }>;
 
+  const crammed = blocks.length > 0 && free < FREE_MINUTES;
+  // "time" and "rest" say so in their summary; every other verdict needs the hint as well.
+  if (crammed && result !== "time" && result !== "rest") {
+    notes.push(
+      `${free === 0 ? "Randvoll: Keine Minute bleibt frei." : `Fast randvoll: Nur ${free} Minuten bleiben frei.`}${result === "good" ? " Weil etwas Ruhiges dabei ist, passt der Abend trotzdem." : ""}`,
+    );
+  }
+
   const evenings = (p: MixPerson): string[] => state.found.filter((f) => f.startsWith(`${p.id}:`));
   return {
     person,
@@ -193,8 +201,8 @@ export function evaluateMix(state: MixState) {
       },
       {
         id: "mx-crammed",
-        label: "Plane einen Abend so voll, dass keine Luft mehr bleibt, und lies die Rückmeldung.",
-        done: result === "time" || result === "rest",
+        label: `Plane einen Abend so voll, dass weniger als ${FREE_MINUTES} Minuten frei bleiben, und lies die Rückmeldung.`,
+        done: crammed,
       },
     ],
   };

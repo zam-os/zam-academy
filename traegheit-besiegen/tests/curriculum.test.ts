@@ -36,6 +36,7 @@ import {
   initialOrder,
   moveEntry,
   shuffle,
+  workshopStatus,
 } from "../src/workshop";
 import { renderWorkshopViz } from "../src/workshop-viz";
 import { lessonLink, parseTrainingDeepLink, ZAM_CELL_ID } from "../src/zam/zam-link";
@@ -259,7 +260,14 @@ describe("safety and honesty of the content", () => {
     expectInOrder(quitting, ["nicht allein", "Krampfanfällen", "lebensgefährlich", "Hausarztpraxis", "112"]);
     // Nothing here sells alcohol as a sleeping aid or names a safe amount.
     expect(textOf("feierabend-alkohol")).toContain("Eine sichere Menge gibt es nicht.");
-    expect(textOf("feierabend-alkohol")).toMatch(/Schneller eingeschlafen wurde erst (bei|nach) hohen Mengen/);
+    const alcohol = textOf("feierabend-alkohol");
+    expect(alcohol).toMatch(/Bei kleinen widersprechen sie sich/);
+    expect(alcohol).toContain("Schneller eingeschlafen heißt aber nicht besser geschlafen.");
+    expect(alcohol).not.toMatch(/eingeschlafen (wurde|sind die Leute) erst/);
+    // 20 g covers practices and emergency departments together (Kaner 2018, analysis 1.10).
+    expect(alcohol).toMatch(/34 Studien aus Hausarztpraxen und Notaufnahmen[^.]*20 g[^.]*\. In den Studien aus Hausarztpraxen waren es 26 g/);
+    const wine = findLesson("feierabend-alkohol")!.workshop.entries.find((e) => e.text.startsWith("Schon ein Glas Wein"))!;
+    expect(wine.target).toBe(1);
 
     const gaming = textOf("serien-spiele-schlusspunkt");
     expect(gaming).toMatch(/Kontrolle über das Spielen fehlt.*verdrängt.*trotz Schäden.*deutlich darunter leiden.*in der Regel über mindestens zwölf Monate/s);
@@ -267,7 +275,8 @@ describe("safety and honesty of the content", () => {
     for (const [, months] of `${everything} ${JSON.stringify([TERMS, cell])}`.matchAll(/mindestens (\S+) Monate/g)) expect(months).toBe("zwölf");
 
     const [stop] = findLesson("bewegung-natur")!.safetyNotes!.map((n) => n.body);
-    expectInOrder(stop!, ["in der Brust", "Atemnot", "Hör auf", "112", "schone dich", "Hausarztpraxis"]);
+    expectInOrder(stop!, ["Schmerz oder Druck in der Brust", "leicht", "Atemnot", "Hör auf", "112", "schone dich", "Hausarztpraxis"]);
+    expect(stop).not.toMatch(/[Ss]tarker Schmerz/);
   });
 
   it("keeps cause and correlation apart in the lessons on recovery", () => {
@@ -280,10 +289,49 @@ describe("safety and honesty of the content", () => {
       expect([...kindsOf(id)], id).toEqual(["experiment"]);
     }
     expect(textOf("medien-erholung-oder-flucht")).toMatch(/Die meisten fanden den behaupteten Unterschied nicht/);
-    expect(textOf("smartphone-umgebung")).toContain("119 von 467 Personen");
+    // A model built from collected theories is no measured association.
+    expect([...kindsOf("newman-2014")]).toEqual(["recommendation"]);
+    const phone = textOf("smartphone-umgebung");
+    expect(phone).toContain("119 von 467 Personen");
+    expect(phone).toMatch(/Ob ein bereitgelegter Ersatz beim Durchhalten hilft, hat der Versuch nicht geprüft/);
+    expect(phone).toMatch(/Zusatzversuch prüfte die Bausteine einzeln, und zwar vor Videoclips/);
     expect(textOf("smartphone-umgebung")).toContain("Der Erfinder der App hat an der Studie mitgearbeitet.");
     expect(textOf("bewegung-natur")).toMatch(/keine Dosis/);
     expect(everything).not.toMatch(/Digital Detox|Glückshormon|Sucht(stoff|droge) Handy/i);
+  });
+
+  it("keeps workshop, model answer and takeaway of the series lesson in the same order", () => {
+    const lesson = findLesson("serien-spiele-schlusspunkt")!;
+    const steps = [...lesson.workshop.entries].sort((a, b) => a.target - b.target).map((e) => e.text);
+    expect(steps[0]).toContain("nimmt sich zwei Folgen vor");
+    expect(steps[1]).toContain("automatische Wiedergabe aus");
+    expectInOrder(lesson.tasks[1].model, ["legt zuerst zwei Folgen fest", "Dann", "automatische Wiedergabe aus"]);
+    expectInOrder(lesson.takeaway, ["Leg das Ende vorher fest", "automatische Wiedergabe aus"]);
+  });
+
+  it("pins the solutions of the eight workshops of LB 3 and LB 4", () => {
+    const solutions = Object.fromEntries(LESSONS.filter((l) => l.lb >= 3).map((l) => [l.id, l.workshop.entries.map((e) => e.target).join("")]));
+    expect(solutions).toEqual({
+      "medien-erholung-oder-flucht": "001122",
+      "serien-spiele-schlusspunkt": "01234",
+      "smartphone-umgebung": "001123",
+      "feierabend-alkohol": "001122",
+      "vier-erholungserfahrungen": "011223",
+      "pausen-mikropausen": "001122",
+      "bewegung-natur": "011233",
+      "menschen-hobby-sinn": "001223",
+    });
+  });
+
+  it("tells the learner whether an order or an assignment is right", () => {
+    expect(workshopStatus("timeline", [true, true])).toEqual({ tone: "ok", text: "Die Reihenfolge stimmt." });
+    expect(workshopStatus("classify", [true, true])).toEqual({ tone: "ok", text: "Alle Fälle richtig gelöst." });
+    for (const kind of ["timeline", "classify"] as const) {
+      expect(workshopStatus(kind, [true, false]).tone).toBe("warn");
+      expect(workshopStatus(kind, null).tone).toBeNull();
+    }
+    expect(workshopStatus("timeline", null).text).toMatch(/^Bring alle Schritte/);
+    expect(workshopStatus("classify", null).text).toMatch(/^Ordne alle Einträge zu/);
   });
 
   it("quotes the legal rest breaks exactly", () => {

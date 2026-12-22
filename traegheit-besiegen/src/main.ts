@@ -22,6 +22,7 @@ import {
   hasExternalReset,
   isComplete,
   loadProgress,
+  lacksEntries,
   mergeExternalProgress,
   type Progress,
   RESET_EPOCH_KEY,
@@ -40,6 +41,7 @@ import {
   initialOrder,
   moveEntry,
   shuffle,
+  workshopStatus,
 } from "./workshop";
 import { renderWorkshopViz } from "./workshop-viz";
 import { parseTrainingDeepLink, zamEnrolRequest, ZAM_CELL_TITLE } from "./zam/zam-link";
@@ -338,11 +340,8 @@ function renderWorkshop(lesson: Lesson): string {
           })
           .join("")}</div>`;
 
-  const statusMsg = results
-    ? results.every(Boolean)
-      ? `<p id="workshop-status" class="feedback ok" role="status">${work.kind === "timeline" ? "Die Reihenfolge stimmt." : "Alle Fälle richtig gelöst."}</p>`
-      : `<p id="workshop-status" class="feedback warn" role="status">Mindestens ein Eintrag passt noch nicht — prüfe die Hinweise oben.</p>`
-    : `<p id="workshop-status" class="small" role="status">${work.kind === "timeline" ? "Bring alle Schritte in die richtige Reihenfolge" : "Ordne alle Einträge zu"} und klicke auf „Werkstatt prüfen“.</p>`;
+  const status = workshopStatus(work.kind, results);
+  const statusMsg = `<p id="workshop-status" class="${status.tone ? `feedback ${status.tone}` : "small"}" role="status">${status.text}</p>`;
 
   return `<section class="panel" id="workshop-panel" aria-labelledby="workshop-heading">
     <div class="panel-heading">
@@ -942,7 +941,10 @@ window.addEventListener("storage", (e) => {
     // A reset first removes the progress, then raises the epoch: two events, one message.
     handleExternalReset(false);
   } else if (e.key === STORAGE_KEY && e.newValue !== null) {
-    adoptProgress(mergeExternalProgress(progress, loadProgress().progress));
+    const incoming = loadProgress().progress;
+    adoptProgress(mergeExternalProgress(progress, incoming));
+    // Put back what an open tab with an earlier app version has just dropped.
+    if (lacksEntries(incoming, progress) && !persist()) return;
     const activeEl = document.activeElement;
     const draft = activeEl instanceof HTMLTextAreaElement && activeEl.id === "draft" ? activeEl : null;
     const key = writingKey(progress.activeLessonId, progress.level);

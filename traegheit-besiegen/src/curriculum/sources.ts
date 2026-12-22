@@ -629,7 +629,7 @@ export const SOURCES: readonly SourceRef[] = [
     id: "loy-2013",
     short: "Loy 2013",
     label:
-      "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia)",
+      "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia; die Zahlen stehen in der Kurzfassung der Arbeit)",
     url: "https://news.uga.edu/uga-kinesiology-exercise-boosts-energy/",
   },
   {

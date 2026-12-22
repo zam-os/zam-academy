@@ -238,6 +238,19 @@ export function mergeExternalProgress(
 }
 
 /**
+ * Whether a state from another tab lacks entries this tab holds. That happens when the other
+ * tab still runs an earlier app version: it saves only the lessons it knows.
+ */
+export function lacksEntries(incoming: Progress, local: Progress): boolean {
+  const missing = (mine: readonly string[], theirs: readonly string[]): boolean => mine.some((entry) => !theirs.includes(entry));
+  return (
+    missing(local.quizDone, incoming.quizDone) ||
+    missing(local.workshopDone, incoming.workshopDone) ||
+    missing(Object.keys(local.drafts), Object.keys(incoming.drafts))
+  );
+}
+
+/**
  * Per-tab progress store guarded by a shared reset epoch in localStorage.
  * If another tab resets progress, stale tabs refuse to write their old
  * in-memory snapshot back to storage so deleted drafts can never reappear.

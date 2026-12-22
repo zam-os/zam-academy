@@ -452,6 +452,23 @@ describe("Hauptlabor 3: Handy- und Reibungs-Prüfstand", () => {
     }
   });
 
+  it("never contradicts itself while a choice is still open", () => {
+    const pick = (o: Partial<MediaState>): string => evaluateMedia({ ...MEDIA_INITIAL, eveningId: "care", ...o }).notes.join(" ");
+    for (const alerts of ["all", "contacts", "warning", "flight"] as const) {
+      const cellar = pick({ place: "off", alerts });
+      expect(cellar, alerts).toMatch(/empfängt aber auch keine Warnung und keinen Anruf/);
+      expect(cellar, alerts).toMatch(/spielen Bremse und Hinweise keine Rolle/);
+      expect(cellar, alerts).not.toMatch(/klingeln durch|lenkt ab/);
+    }
+    expect(pick({ place: "off" })).not.toMatch(/keine Rolle/);
+    expect(pick({ place: "off", brake: "none" })).not.toMatch(/Ein Tipp/);
+    const hall = pick({ place: "hall", alerts: "warning" });
+    expect(hall).toMatch(/Klingelt es laut, ist das trotzdem zu hören/);
+    expect(hall).toMatch(/Anrufe klingeln dann nicht/);
+    // The book may lie next to the phone, so its text never compares the two distances.
+    for (const place of ["sofa", "drawer", "hall"] as const) expect(pick({ place, alternative: "book" })).not.toMatch(/näher als/);
+  });
+
   it("draws the pull to scale and moves Sam towards the stronger side", () => {
     for (const s of MEDIA_STATES.filter((_, i) => i % 5 === 0)) {
       const ev = evaluateMedia(s);
@@ -536,8 +553,14 @@ describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
         if (ev.given.size < 4) expect(ev.notes.join(" "), at).toContain("alle vier braucht es nicht");
       } else if (ev.result === "need") {
         expect(ev.given.has(NEED[s.personId]), at).toBe(false);
-        expect(ev.notes, at).toEqual([ev.person.missing]);
+        expect(ev.notes[0], at).toBe(ev.person.missing);
       }
+      // The third goal counts every evening with less than a quarter of an hour left, whatever the verdict.
+      const left = Math.max(0, minutes - minutesOf(s));
+      const crammed = minutesOf(s) > 0 && left < 15;
+      expect(doneGoals(ev.goals).includes("mx-crammed"), at).toBe(crammed);
+      const says = /andvoll|bis zum Rand|Geplant sind/.test(`${ev.summary} ${ev.notes.join(" ")}`);
+      expect(says, at).toBe(crammed);
       if (minutesOf(s) > minutes) expect(["time", "work"], at).toContain(ev.result);
       if (s.mails) expect(ev.result, at).toBe("work");
     }
@@ -551,6 +574,15 @@ describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
     }
     // An evening with nothing but the favourite series is a full solution for everyone.
     for (const p of MIX_PERSONS) expect(evaluateMix({ ...MIX_INITIAL, personId: p.id, episode: true }).result).toBe("good");
+  });
+
+  it("asks for a quarter of an hour without a plan, not just for a single free minute", () => {
+    expect(FREE_MINUTES).toBe(15);
+    const kim = evaluateMix({ ...MIX_INITIAL, personId: "kim", walk: true, call: true });
+    expect([kim.free, kim.result]).toEqual([5, "rest"]);
+    const alex = evaluateMix({ ...MIX_INITIAL, episode: true, sport: true });
+    expect([alex.free, alex.result]).toEqual([0, "good"]);
+    expect(alex.notes.join(" ")).toContain("Randvoll: Keine Minute bleibt frei. Weil etwas Ruhiges dabei ist, passt der Abend trotzdem.");
   });
 
   it("reaches its goals step by step and remembers fitting evenings of every person", () => {
@@ -582,6 +614,14 @@ describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
       expect(segments).toHaveLength(ev.blocks.length);
       for (const [, minutes, , width] of segments) expect(Number(width) + 1.5).toBeCloseTo(Number(minutes) * 2.2, 5);
       expect(segments.some((m) => m[2])).toBe(ev.minutes > ev.person.minutes);
+      for (const [segment] of segments) {
+        const tag = html.slice(html.indexOf(segment), html.indexOf("/>", html.indexOf(segment)));
+        expect(tag).toContain(segment.includes("data-over") ? 'fill="var(--warn)"' : 'fill="var(--accent)"');
+      }
+      for (const [, on, label] of html.matchAll(/data-experience="\w+" data-on="(true|false)">.*?class="svg-sub">(✓ dabei|nicht dabei|noch offen)</gs)) {
+        expect(label).toBe(on === "true" ? "✓ dabei" : ev.blocks.length ? "nicht dabei" : "noch offen");
+      }
+      expect(html.match(/class="svg-sub">(✓ dabei|nicht dabei|noch offen)</g)).toHaveLength(4);
       expect((html.match(/data-pip /g) ?? []).length + (html.match(/data-pip-over/g) ?? []).length).toBeGreaterThanOrEqual(ev.effort);
       expect(html.includes("data-pip-over")).toBe(ev.effort > ev.person.energy);
       for (const e of EXPERIENCES) expect(html).toContain(`data-experience="${e.id}" data-on="${ev.given.has(e.id)}"`);

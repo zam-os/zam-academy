@@ -83,7 +83,7 @@ export const PLACES: readonly PullOption[] = [
     label: "Im Flur am Ladekabel, Klingelton laut",
     short: "im Flur, laut",
     pull: 1,
-    feedback: "Sam muss aufstehen und hört trotzdem, wenn es klingelt.",
+    feedback: "Sam muss aufstehen. Klingelt es laut, ist das trotzdem zu hören.",
     refs: ["duckworth-2016"],
   },
   {
@@ -102,7 +102,7 @@ export const BRAKES: readonly PullOption[] = [
     label: "Keine Bremse",
     short: "keine",
     pull: 3,
-    feedback: "Ein Tipp, und die Videos laufen.",
+    feedback: "Ein Tipp, und die App ist offen.",
     refs: ["gruening-2023"],
   },
   {
@@ -118,7 +118,7 @@ export const BRAKES: readonly PullOption[] = [
     label: "10 Sekunden warten, dann ein Knopf „Doch nicht“",
     short: "warten + Ausstieg",
     pull: 1,
-    feedback: "Warten bremst, und der Knopf macht das Aufhören leicht. Im Versuch wirkte der Ausstieg am stärksten.",
+    feedback: "Warten bremst, und der Knopf macht das Aufhören leicht. Im Versuch mit Videoclips wirkte der Ausstieg am stärksten.",
     refs: ["gruening-2023"],
   },
   {
@@ -153,7 +153,7 @@ export const ALERTS: readonly PullOption[] = [
     label: "„Nicht stören“, erlaubt ist nur die Warn-App",
     short: "nur Warn-App",
     pull: 0,
-    feedback: "Es bleibt still, bis eine amtliche Warnung kommt. Anrufe hört Sam dann nicht.",
+    feedback: "Es bleibt still, bis eine amtliche Warnung kommt. Anrufe klingeln dann nicht.",
     refs: ["bbk-nina", "apple-focus"],
   },
   {
@@ -176,8 +176,8 @@ export const ALTERNATIVES: readonly Alternative[] = [
     label: "Noch nichts, das ergibt sich schon",
     short: "nichts geplant",
     ready: false,
-    feedback: "Ohne Plan entsteht eine Lücke, und die füllt schnell wieder das Handy.",
-    refs: ["castelo-2025"],
+    feedback: "Ohne Plan ist das Handy schnell wieder die bequemste Idee. Leg vorher etwas bereit.",
+    refs: ["duckworth-2016"],
   },
   {
     id: "shelf",
@@ -192,7 +192,7 @@ export const ALTERNATIVES: readonly Alternative[] = [
     label: "Lesen, das Buch liegt aufgeschlagen auf dem Sofa",
     short: "Buch liegt offen",
     ready: true,
-    feedback: "Das Buch ist jetzt näher als das Handy.",
+    feedback: "Das Buch liegt in Griffweite, Sam kann sofort weiterlesen.",
     refs: ["castelo-2025", "duckworth-2016"],
   },
   {
@@ -273,7 +273,10 @@ export function evaluateMedia(state: MediaState) {
   const notes: string[] = [];
   const chosen = [place, brake, alerts, alternative].filter((o) => o !== undefined);
   if (result === "open") {
-    notes.push(...chosen.map((o) => o.feedback));
+    // Switched off in the cellar, the phone makes every choice about apps and alerts meaningless.
+    const idle = place?.id === "off" && (brake || alerts);
+    notes.push(...chosen.filter((o) => !idle || (o !== brake && o !== alerts)).map((o) => o.feedback));
+    if (idle) notes.push("Solange das Handy aus ist, spielen Bremse und Hinweise keine Rolle.");
     if (chosen.length) notes.push(`Noch offen: ${openFields.join(", ")}.`);
   } else {
     if (result === "unreachable") {

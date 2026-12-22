@@ -357,7 +357,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
     safetyNotes: [
       {
         title: "Wann du nicht weitermachst",
-        body: "Starker Schmerz oder Druck in der Brust, Atemnot oder kalter Schweiß: Hör auf und ruf die 112. Geht es dir nach kleiner Anstrengung regelmäßig über Stunden oder Tage schlechter, schone dich und mach einen Termin in der Hausarztpraxis.",
+        body: "Schmerz oder Druck in der Brust, auch wenn er leicht ist, Atemnot oder kalter Schweiß: Hör auf und ruf die 112. Geht es dir nach kleiner Anstrengung regelmäßig über Stunden oder Tage schlechter, schone dich und mach einen Termin in der Hausarztpraxis.",
         refs: ["gbund-notfall", "gbund-herzinfarkt", "degam-muedigkeit"],
       },
     ],
@@ -454,17 +454,17 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Kims Kind schläft endlich. Bis Kim selbst ins Bett muss, bleibt eine knappe Stunde. „Für ein Hobby lohnt sich das nicht“, denkt Kim. Da fällt Kim ein, dass Toni heute frei hat und bestimmt noch wach ist.",
     paragraphs: [
       {
-        text: "Eine Übersicht über 363 Fachartikel hat gesammelt, warum Freizeit guttut. Drei Gründe kennst du schon: Abstand und Erholung, freie Wahl, Können. Zwei kommen dazu: Verbundenheit mit anderen und das Gefühl, etwas Sinnvolles zu tun. Schau bei einem leeren Abend also auch, ob dir Menschen oder ein Sinn fehlen.",
+        text: "Warum tut Freizeit gut? Ein Forschungsteam hat Theorien aus 363 Fachartikeln gesammelt und daraus ein Modell mit fünf möglichen Gründen gebaut. Drei kennst du schon: Abstand und Erholung, freie Wahl, Können. Zwei kommen dazu: Verbundenheit mit anderen und das Gefühl, etwas Sinnvolles zu tun. Schau bei einem leeren Abend also auch, ob dir Menschen oder ein Sinn fehlen.",
         claims: [
           {
-            statement: "Zu Abstand, freier Wahl und Können kommen Sinn und Verbundenheit hinzu.",
-            kind: "association",
+            statement: "Ein Modell aus der Forschung nennt neben Abstand, freier Wahl und Können auch Sinn und Verbundenheit.",
+            kind: "recommendation",
             refs: ["newman-2014"],
           },
         ],
       },
       {
-        text: "Menschen können Kraft geben. In der Tagebuchstudie mit 74 Berufstätigen gehörten gesellige Stunden zu denen, nach denen der nächste Morgen besser begann. Das gilt für Leute, bei denen du dich nicht verstellen musst. Ein Pflichtbesuch, vor dem dir graut, kostet dich eher etwas.",
+        text: "Menschen können Kraft geben. In der Tagebuchstudie mit 74 Berufstätigen gehörten gesellige Stunden zu denen, nach denen der nächste Morgen besser begann. Such dir dafür am besten Leute, bei denen du dich nicht verstellen musst. Zu Pflichtbesuchen, vor denen dir graut, sagt die Studie nichts.",
         claims: [
           {
             statement: "Gesellige Stunden am Abend gingen mit mehr Tatkraft am nächsten Morgen einher.",

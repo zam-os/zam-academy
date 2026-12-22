@@ -108,7 +108,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         {
           text: "Alex hat abends Beiträge gelesen und selbst nichts geschrieben.",
           target: 2,
-          feedback: "Stilles Mitlesen ist weder gut noch schlecht. Es fehlen Grund, Gefühl und Folgen.",
+          feedback: "Aus stillem Mitlesen allein folgt noch nichts. Es fehlen Grund, Gefühl und Folgen.",
         },
       ],
     },
@@ -217,7 +217,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Schalte die automatische Wiedergabe aus, leg das Ende vorher fest und sag dir, was danach kommt. Viel Spielen allein ist keine Störung.",
+      "Leg das Ende vorher fest, schalte die automatische Wiedergabe aus und sag dir, was danach kommt. Viel Spielen allein ist keine Störung.",
     safetyNotes: [
       {
         title: "Wenn das Spielen nicht mehr aufhört",
@@ -278,7 +278,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Was macht Alex direkt danach?",
         ],
         model:
-          "Alex schaltet zuerst die automatische Wiedergabe aus. Dann legt Alex zwei Folgen fest, denn eine ist bisher nie realistisch gewesen. Der Satz lautet: „Wenn der Abspann der zweiten Folge läuft, dann schalte ich aus und gehe ins Bad.“ So muss Alex um halb elf nicht mehr mit sich verhandeln.",
+          "Alex legt zuerst zwei Folgen fest, denn eine ist bisher nie realistisch gewesen. Dann schaltet Alex die automatische Wiedergabe aus. Der Satz lautet: „Wenn der Abspann der zweiten Folge läuft, dann schalte ich aus und gehe ins Bad.“ So muss Alex um halb elf nicht mehr mit sich verhandeln.",
         criteria: [
           "Du änderst etwas an der Wiedergabe oder am Gerät.",
           "Das Ende ist ein Moment, den man nicht übersehen kann.",
@@ -322,10 +322,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Manche Apps bauen eine kurze Wartezeit ein und fragen dann, ob du wirklich weitermachen willst. In einem Feldversuch mit 280 Personen brachen diese nach so einer Pause 36 % der Startversuche ab. Ein Zusatzversuch zeigte, was wirkt: am stärksten das Angebot abzubrechen, etwas schwächer das Warten. Ein bloßer Satz zum Nachdenken brachte nichts. Der Erfinder der App hat an der Studie mitgearbeitet.",
+        text: "Manche Apps bauen eine kurze Wartezeit ein und fragen dann, ob du wirklich weitermachen willst. In einem Feldversuch mit 280 Personen brachen diese nach so einer Pause 36 % der Startversuche ab. Ein Zusatzversuch prüfte die Bausteine einzeln, und zwar vor Videoclips aus sozialen Medien. Am stärksten wirkte das Angebot abzubrechen, etwas schwächer das Warten. Ein bloßer Satz zum Nachdenken brachte nichts. Der Erfinder der App hat an der Studie mitgearbeitet.",
         claims: [
           {
-            statement: "Das Angebot abzubrechen wirkte am stärksten, Warten schwächer, eine bloße Mahnung nicht (500 Personen).",
+            statement: "Vor Videoclips wirkte das Angebot abzubrechen am stärksten, Warten schwächer, eine bloße Mahnung nicht (500 Personen).",
             kind: "experiment",
             refs: ["gruening-2023"],
           },
@@ -342,7 +342,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Eine Bremse allein hinterlässt ein Loch. Im Versuch ohne mobiles Internet hielten nur 119 von 467 Personen die Sperre an mindestens 10 von 14 Tagen ein. Wer profitierte, füllte die Zeit unter anderem mit Menschen, Bewegung und Natur. Entscheide deshalb vorher, was an die Stelle des Handys tritt, und leg es bereit: das aufgeschlagene Buch, die gestimmte Gitarre, die Schuhe für den Spaziergang.",
+        text: "Eine Sperre durchzuhalten ist schwer. Im Versuch ohne mobiles Internet schafften es nur 119 von 467 Personen an mindestens 10 von 14 Tagen. Im Schnitt verbrachten die Teilnehmenden in dieser Zeit mehr Stunden mit Menschen, Bewegung und Natur. Ob ein bereitgelegter Ersatz beim Durchhalten hilft, hat der Versuch nicht geprüft. Ein praktischer Rat ist es trotzdem: Entscheide vorher, was an die Stelle des Handys tritt, und leg es bereit, zum Beispiel das aufgeschlagene Buch, die gestimmte Gitarre, die Schuhe für den Spaziergang.",
         claims: [
           {
             statement: "Nur etwa jede vierte Person hielt die Sperre des mobilen Internets weitgehend durch.",
@@ -379,7 +379,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         "Sam liest vor jedem Öffnen den Satz: „Muss das jetzt sein?“",
       ],
       explanation:
-        "Der längere Weg bremst, und das Buch füllt die Lücke. Ein Vorsatz ändert nichts an der Umgebung. Eine bloße Mahnung hatte im Versuch keine messbare Wirkung.",
+        "Der längere Weg bremst, und das Buch liegt schon bereit. Ein Vorsatz ändert nichts an der Umgebung. Eine bloße Mahnung hatte im Versuch keine messbare Wirkung.",
     },
     workshop: {
       kind: "classify",
@@ -395,7 +395,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         {
           text: "Vor der App kommen zehn Sekunden Pause und ein Knopf „Doch nicht“.",
           target: 0,
-          feedback: "Warten und ein leichter Ausstieg, beides wirkte im Versuch.",
+          feedback: "Warten und ein leichter Ausstieg, beides wirkte im Versuch mit Videoclips.",
         },
         {
           text: "Das Buch liegt aufgeschlagen auf dem Sofakissen.",
@@ -460,7 +460,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
     title: "Das Glas am Abend",
     subtitle: "Was Alkohol mit der Nacht macht",
     intro:
-      "„Das habe ich mir verdient“, sagt Alex und schenkt sich nach dem langen Tag ein Glas Wein ein. Es soll beim Abschalten helfen und beim Schlafen gleich mit. Der erste Teil fühlt sich oft so an. Der zweite hält einer Prüfung nicht stand.",
+      "„Das habe ich mir verdient“, sagt Alex und schenkt sich nach dem langen Tag ein Glas Wein ein. Es soll beim Abschalten helfen und beim Schlafen gleich mit. Der erste Teil fühlt sich oft so an. Beim zweiten lohnt sich ein genauer Blick.",
     paragraphs: [
       {
         text: "Eine Auswertung von 27 Studien hat verglichen, wie Menschen mit und ohne Alkohol schlafen. Schon bei niedrigen Mengen begann der Traumschlaf (REM-Schlaf) später und fiel kürzer aus. Niedrig heißt dort: bis 0,50 g Alkohol pro Kilogramm Körpergewicht, ungefähr zwei Standardgetränke. Mit jeder größeren Menge nahm die Störung zu.",
@@ -473,22 +473,27 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Und das schnellere Einschlafen? Das zeigte sich erst bei hohen Mengen, ab 0,85 g pro Kilogramm oder ungefähr fünf Standardgetränken. Dort war der Traumschlaf zugleich am stärksten gestört. Dass ein Glas Wein beim Schlafen hilft, belegen die Studien nicht.",
+        text: "Und das schnellere Einschlafen? Bei großen Mengen sind sich die Übersichten einig. Bei kleinen widersprechen sie sich: Eine ältere von 2013 fand es bei jeder Menge, und auch das BIÖG schreibt, dass man nach Alkohol schneller einschläft. Die neuere sah es erst ab 0,85 g pro Kilogramm, ungefähr fünf Standardgetränken. Schneller eingeschlafen heißt aber nicht besser geschlafen.",
         claims: [
           {
-            statement: "Schneller eingeschlafen wurde erst nach hohen Mengen, auf Kosten des Traumschlafs.",
+            statement: "Nach viel Alkohol schliefen Menschen schneller ein. Ob das auch für kleine Mengen gilt, ist strittig.",
             kind: "experiment",
-            refs: ["gardiner-2025"],
+            refs: ["ebrahim-2013", "gardiner-2025", "kdl-schlaf"],
           },
         ],
       },
       {
-        text: "Oft heißt es, Alkohol mache die zweite Nachthälfte unruhig. So beschreibt es eine ältere Übersicht, und auch das BIÖG schreibt von häufigerem Aufwachen. Die neuere Auswertung ist vorsichtiger: Für Wachzeiten und gesamte Schlafdauer waren die Ergebnisse zu ungenau für ein Urteil. Beim Traumschlaf ist die Sache klar, bei der unruhigen zweiten Hälfte noch nicht.",
+        text: "Oft heißt es, Alkohol mache die zweite Nachthälfte unruhig. So beschreibt es die ältere Übersicht, und auch das BIÖG schreibt von häufigerem Aufwachen. Die neuere ist vorsichtiger: Für Wachzeiten und gesamte Schlafdauer waren die Ergebnisse zu ungenau für ein Urteil. Klarer ist die Sache beim Traumschlaf. Dass er später beginnt, fanden beide schon bei kleinen Mengen. Dass er kürzer wird, sah die ältere deutlich erst ab mittleren Mengen.",
         claims: [
           {
             statement: "Mehr Unruhe in der zweiten Nachthälfte wird beschrieben, ihr Ausmaß ist unsicher.",
             kind: "experiment",
             refs: ["ebrahim-2013", "kdl-schlaf", "gardiner-2025"],
+          },
+          {
+            statement: "Nach Alkohol beginnt der Traumschlaf später, das fanden beide Übersichten schon bei kleinen Mengen.",
+            kind: "experiment",
+            refs: ["ebrahim-2013", "gardiner-2025"],
           },
         ],
       },
@@ -503,10 +508,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Hinter dem Glas steckt oft ein Wunsch: Der Arbeitstag soll jetzt vorbei sein. Diesen Wunsch erfüllt auch ein anderes festes Zeichen, etwa umziehen, eine Runde um den Block oder ein alkoholfreies Lieblingsgetränk. Möchtest du weniger trinken, sprich es in der Hausarztpraxis an. Nach kurzen Gesprächen dort tranken Menschen mit riskantem Konsum ein Jahr später im Schnitt 20 g Alkohol pro Woche weniger als ohne ein solches Gespräch.",
+        text: "Hinter dem Glas steckt oft ein Wunsch: Der Arbeitstag soll jetzt vorbei sein. Diesen Wunsch erfüllt auch ein anderes festes Zeichen, etwa umziehen, eine Runde um den Block oder ein alkoholfreies Lieblingsgetränk. Möchtest du weniger trinken, sprich es in der Hausarztpraxis an. Schon ein kurzes Gespräch kann helfen: In 34 Studien aus Hausarztpraxen und Notaufnahmen tranken Menschen mit riskantem Konsum danach im Schnitt 20 g Alkohol pro Woche weniger als ohne Gespräch, gemessen nach einem Jahr. In den Studien aus Hausarztpraxen waren es 26 g.",
         claims: [
           {
-            statement: "Kurze Gespräche in der Praxis senkten die Trinkmenge um etwa 20 g pro Woche (34 Studien).",
+            statement: "Kurze Gespräche in Hausarztpraxen und Notaufnahmen senkten die Trinkmenge um etwa 20 g pro Woche (34 Studien).",
             kind: "experiment",
             refs: ["kaner-2018"],
           },
@@ -514,7 +519,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Alkohol kostet Traumschlaf, schon in kleinen Mengen. Such dir ein anderes Zeichen für den Feierabend. Wer viel trinkt, hört nur mit ärztlicher Begleitung auf.",
+      "Alkohol stört den Traumschlaf, das beginnt schon bei kleinen Mengen. Such dir ein anderes Zeichen für den Feierabend. Wer viel trinkt, hört nur mit ärztlicher Begleitung auf.",
     safetyNotes: [
       {
         title: "Wer viel trinkt, hört nicht allein von heute auf morgen auf",
@@ -530,13 +535,13 @@ export const LB3_LESSONS: readonly Lesson[] = [
     figureId: "alcohol-night",
     quiz: {
       question: "Was stimmt über das Glas Wein zum Einschlafen?",
-      answer: "Schon kleine Mengen verkürzen im Schnitt den Traumschlaf.",
+      answer: "Schon wenig Alkohol lässt den Traumschlaf später beginnen.",
       wrong: [
         "Kleine Mengen vertiefen den Schlaf bis zum nächsten Morgen.",
         "Erst wer fünf Gläser trinkt, verliert etwas vom Traumschlaf.",
       ],
       explanation:
-        "Die Störung des Traumschlafs beginnt bei etwa zwei Standardgetränken oder weniger. Schneller eingeschlafen wurde erst bei hohen Mengen, und da war der Traumschlaf am stärksten gestört.",
+        "Das fanden beide Übersichten schon bei kleinen Mengen, und mit mehr Alkohol nahm die Störung zu. Ob ein Glas auch schneller einschlafen lässt, ist strittig.",
     },
     workshop: {
       kind: "classify",
@@ -545,19 +550,19 @@ export const LB3_LESSONS: readonly Lesson[] = [
       categories: ["Gut belegt", "Noch unsicher", "Falsch"],
       entries: [
         {
-          text: "Auch wenig Alkohol verkürzt im Schnitt den Traumschlaf.",
+          text: "Nach Alkohol beginnt der Traumschlaf im Schnitt später.",
           target: 0,
-          feedback: "Das zeigte die Auswertung von 27 Studien schon bei niedrigen Mengen.",
+          feedback: "Das fanden beide Übersichten, schon bei kleinen Mengen.",
         },
         {
           text: "Kurze Gespräche in der Hausarztpraxis senken die Trinkmenge im Schnitt etwas.",
           target: 0,
-          feedback: "34 Studien ergaben nach einem Jahr rund 20 g Alkohol pro Woche weniger.",
+          feedback: "In den Hausarztpraxen waren es nach einem Jahr rund 26 g Alkohol pro Woche weniger, mit den Notaufnahmen zusammen rund 20 g.",
         },
         {
-          text: "Nach zwei Gläsern Wein ist die Nacht insgesamt kürzer.",
+          text: "Schon ein Glas Wein lässt schneller einschlafen.",
           target: 1,
-          feedback: "Für die gesamte Schlafdauer waren die Ergebnisse zu ungenau für ein Urteil.",
+          feedback: "Die ältere Übersicht fand das bei jeder Menge, die neuere erst ab etwa fünf Standardgetränken.",
         },
         {
           text: "Alkohol verlängert die Wachzeiten in der Nacht.",
@@ -567,7 +572,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         {
           text: "Ein Glas Rotwein ist gut für den Schlaf.",
           target: 2,
-          feedback: "Kleine Mengen brachten kein schnelleres Einschlafen, wohl aber weniger Traumschlaf.",
+          feedback: "Selbst wenn du schneller einschläfst, beginnt der Traumschlaf später. Und eine sichere Menge gibt es nicht.",
         },
         {
           text: "Wer seit Jahren täglich viel trinkt, hört am besten sofort und allein auf.",
@@ -582,11 +587,11 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Alex sagt: „Mit zwei Gläsern Wein schlafe ich einfach besser.“ Antworte freundlich und genau. Sag, was belegt ist und was unsicher bleibt, und biete ein anderes Zeichen für den Feierabend an.",
         hints: [
           "Was passiert mit dem Traumschlaf?",
-          "Ab welcher Menge schliefen die Menschen schneller ein?",
+          "Worüber sind sich die Übersichten beim Einschlafen nicht einig?",
           "Welcher Wunsch steckt hinter dem Glas?",
         ],
         model:
-          "Ich verstehe, dass dir der Wein beim Runterkommen hilft. Für den Schlaf ist er aber kein Gewinn: Schon bei etwa zwei Getränken wird der Traumschlaf kürzer. Schneller eingeschlafen sind die Leute erst nach viel größeren Mengen. Wie oft man nachts aufwacht, ist noch nicht genau geklärt. Vielleicht brauchst du vor allem einen Punkt, an dem der Arbeitstag endet. Magst du dich gleich umziehen und eine Runde mit mir gehen?",
+          "Ich verstehe, dass dir der Wein beim Runterkommen hilft. Vielleicht schläfst du damit sogar schneller ein, bei kleinen Mengen widersprechen sich die Studien da. Nur beginnt danach der Traumschlaf später, und je mehr man trinkt, desto stärker ist er gestört. Wie oft man nachts aufwacht, ist noch nicht genau geklärt. Vielleicht brauchst du vor allem einen Punkt, an dem der Arbeitstag endet. Magst du dich gleich umziehen und eine Runde mit mir gehen?",
         criteria: [
           "Du nennst die Wirkung auf den Traumschlaf richtig.",
           "Du sagst, was noch unsicher ist.",

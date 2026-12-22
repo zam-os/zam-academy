@@ -132,12 +132,17 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 
 **Stufe 2 (LB 3 und LB 4):**
 
-- **Loy 2013** (eine einzelne Einheit Bewegung) steht nicht mehr nur mit DOI in der App. Verlinkt ist die Meldung der University of Georgia mit den Ergebnissen der Arbeit.
+- **Loy 2013** (eine einzelne Einheit Bewegung) steht nicht mehr nur mit DOI in der App. Verlinkt ist die Meldung der University of Georgia. Die Zahlen (16 Studien, 678 Personen, Energie 0,47, Ermüdung 0,03) stehen dort nicht, sondern in der Kurzfassung der Arbeit; geprüft wurden sie an der Kurzfassung bei OpenAlex.
 - **Meldung statt Artikel:** Bei Reinecke 2014 (Universität Mainz), Stothart 2015 (APS), Kushlev 2016 (University of Virginia), Collins 2014 (BPS) und Sharif 2021 (UCLA Anderson) ist die Meldung einer Hochschule oder Fachgesellschaft verlinkt, weil der Artikel selbst nicht frei abrufbar war.
 - **Collins 2014** (Spielen und Erholung): Die App nennt keine Spielstunden, weil die geprüfte Seite dafür keinen eindeutigen Befund hergibt.
 - **Bennett 2018:** Übernommen wird nur der Vergleich der Zusammenhänge mit Müdigkeit und Tatkraft, keine einzelnen Korrelationswerte.
 - **Sharif 2021:** Der Rückgang bei sehr viel freier Zeit zeigte sich nicht, wenn sie gesellig oder erfüllend genutzt wurde. Beides steht in der Lektion zusammen.
 - **Alkohol und zweite Nachthälfte:** Gardiner 2025 kann für Wachzeiten und Schlafdauer kein Urteil abgeben. Die ältere Übersicht (Ebrahim 2013) und das BIÖG beschreiben mehr Unruhe. Text, Schaubild und Karte nennen das deshalb „unsicher“.
+- **Alkohol und Einschlafen:** Ebrahim 2013 fand schnelleres Einschlafen bei jeder Menge, Gardiner 2025 erst ab 0,85 g pro Kilogramm; das BIÖG schreibt ohne Mengenangabe, dass man schneller einschläft. Für kleine Mengen gilt das in der App als strittig. Ein späterer Beginn des Traumschlafs zeigte sich in beiden Übersichten schon bei kleinen Mengen. Eine Verkürzung sah Ebrahim 2013 erst ab mittleren Mengen deutlich.
+- **Kaner 2018:** Die 20 g pro Woche gelten für 34 Studien aus Hausarztpraxen und Notaufnahmen. In den Hausarztpraxen allein waren es 26 g, in den Notaufnahmen 10 g; nach Berücksichtigung des Erscheinungsjahrs war dieser Unterschied nicht mehr nachweisbar.
+- **Grüning 2023:** Der Feldversuch (280 Personen) maß das Öffnen von Apps, der Zusatzversuch (500 Personen) das Ansehen von Videoclips. Die Rangfolge der Bausteine stammt nur aus dem Zusatzversuch.
+- **Castelo 2025** hat nicht geprüft, ob ein bereitgelegter Ersatz beim Durchhalten hilft. Die App gibt das als praktischen Rat.
+- **Newman 2014** ist ein Modell aus gesammelten Theorien, kein gemessener Zusammenhang. Die App bezeichnet die fünf Gründe deshalb als Modell.
 
 ## 5. Bewusst nicht gelehrt
 
@@ -148,7 +153,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 - **Feste Tageszahlen für neue Gewohnheiten** kommen nicht vor.
 - **„Selbst posten tut gut, nur mitlesen schadet“:** Die Übersicht von Valkenburg 2022 stützt diese Regel nicht. Die App nennt sie nur, um sie einzuordnen.
 - **„Handyverzicht macht glücklich“:** Nach zwei Wochen ohne mobiles Internet ging es Freiwilligen im Schnitt besser, aber nur 119 von 467 hielten die Sperre weitgehend durch (Castelo 2025). Die App rät nicht zum Leben offline.
-- **„Ein Glas Wein hilft beim Schlafen“:** Schnelleres Einschlafen zeigte sich erst bei hohen Mengen, zusammen mit der stärksten Störung des Traumschlafs.
+- **„Ein Glas Wein hilft beim Schlafen“:** Ob ein Glas schneller einschlafen lässt, ist strittig (Abschnitt 4). Der Traumschlaf beginnt danach später, und mit der Menge wächst die Störung.
 - **120 Minuten Natur als Dosis:** Es ist ein Zusammenhang aus einer Befragung (White 2019) und wird als Anregung bezeichnet.
 - **Stundengrenzen für Spielsucht:** Die WHO nennt keine. Gelehrt werden die drei Merkmale, die erhebliche Beeinträchtigung und die Dauer von in der Regel mindestens zwölf Monaten.
 

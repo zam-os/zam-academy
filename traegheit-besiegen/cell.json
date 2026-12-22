@@ -285,7 +285,7 @@
     {
       "uri": "https://news.uga.edu/uga-kinesiology-exercise-boosts-energy/",
       "checked": "2026-12-22",
-      "label": "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia)"
+      "label": "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia; die Zahlen stehen in der Kurzfassung der Arbeit)"
     },
     {
       "uri": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
@@ -1662,11 +1662,11 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Warten, eine Mahnung oder ein Knopf „Doch nicht“: Was bremste im Versuch das Öffnen einer App am stärksten?",
+          "question": "Vor Videoclips kamen im Versuch eine Wartezeit, eine Mahnung oder ein Knopf zum Abbrechen. Was hielt am stärksten vom Ansehen ab?",
           "concept": "Der Knopf zum Abbrechen; Warten half etwas, die Mahnung allein nicht.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
           "materiality": "material",
-          "sample_solution": "Die Studie entstand zusammen mit dem Entwickler einer solchen App. Das gehört zur Einordnung dazu.",
+          "sample_solution": "Getestet wurden Clips aus sozialen Medien. Die Studie entstand zusammen mit dem Entwickler einer App, die so bremst. Das gehört zur Einordnung dazu.",
           "choice_distractors": [
             {
               "text": "Die Mahnung; der Knopf half etwas, das Warten allein dagegen nicht.",
@@ -1696,7 +1696,7 @@
           "concept": "Etwas anderes liegt schon bereit und füllt die freie Zeit.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
           "materiality": "material",
-          "sample_solution": "Ohne Ersatz landet man leicht wieder am Handy. Das aufgeschlagene Buch auf dem Sofa macht den Weg kurz.",
+          "sample_solution": "Das ist ein praktischer Rat, kein Versuchsergebnis. Das aufgeschlagene Buch auf dem Sofa macht den Weg kurz.",
           "choice_distractors": [
             {
               "text": "Eine Strafe steht fest, falls du doch zum Handy greifst.",
@@ -1797,11 +1797,11 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Was macht schon wenig Alkohol am Abend im Durchschnitt mit dem Traumschlaf (REM)?",
+          "question": "Was macht Alkohol am Abend im Durchschnitt mit dem Traumschlaf (REM)?",
           "concept": "Der Traumschlaf beginnt später und wird kürzer.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
           "materiality": "material",
-          "sample_solution": "Das zeigte sich schon ab etwa zwei Standardgetränken oder weniger. Größere Mengen störten ihn stärker.",
+          "sample_solution": "Dass er später beginnt, fanden zwei Übersichten schon bei kleinen Mengen. Größere Mengen störten ihn stärker.",
           "choice_distractors": [
             {
               "text": "Der Traumschlaf beginnt früher und wird länger.",
@@ -1828,25 +1828,25 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "„Ein Glas Wein hilft beim Einschlafen.“ Was sagen die Studien?",
-          "concept": "Bei kleinen Mengen nicht belegt; schneller ging es erst nach sehr viel Alkohol.",
+          "concept": "Bei kleinen Mengen ist das strittig; der Traumschlaf beginnt aber später.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
           "materiality": "material",
-          "sample_solution": "Bei etwa fünf Standardgetränken schliefen Menschen schneller ein. Zugleich war ihr Traumschlaf am stärksten gestört.",
+          "sample_solution": "Eine Übersicht von 2013 fand schnelleres Einschlafen bei jeder Menge, eine von 2025 erst bei etwa fünf Standardgetränken.",
           "choice_distractors": [
             {
-              "text": "Schon bei kleinen Mengen belegt; nach sehr viel Alkohol dauert es länger.",
-              "reason": "Vertauscht die Wirkung kleiner und großer Mengen."
+              "text": "Bei kleinen Mengen ist das sicher; der Traumschlaf wird dadurch länger.",
+              "reason": "Zu kleinen Mengen widersprechen sich die Übersichten, und länger wird der Traumschlaf nicht."
             },
             {
-              "text": "Bei jeder Menge belegt; deshalb empfehlen es Fachleute als Schlafhilfe.",
-              "reason": "Fachleute empfehlen Alkohol nicht als Schlafhilfe."
+              "text": "Bei keiner Menge stimmt das; der Traumschlaf beginnt aber früher.",
+              "reason": "Nach hohen Mengen schliefen Menschen schneller ein, und der Traumschlaf begann später."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Bei kleinen Mengen nicht belegt; schneller ging es erst nach sehr viel Alkohol.",
-              "Bei Rotwein belegt; nur Bier und Schnaps stören das Einschlafen."
+              "Bei kleinen Mengen ist das strittig; der Traumschlaf beginnt aber später.",
+              "Bei Rotwein ist das sicher; nur Bier und Schnaps stören den Schlaf."
             ],
             "correct_index": 0
           }
@@ -2337,7 +2337,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Freizeit tut gut durch Abstand, freie Wahl und Können. Welche zwei Gründe kommen noch dazu?",
+          "question": "Ein Modell aus der Forschung nennt fünf Gründe, warum Freizeit guttut: Abstand, freie Wahl, Können und welche zwei noch?",
           "concept": "Verbundenheit mit anderen und das Gefühl von Sinn.",
           "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
           "materiality": "material",

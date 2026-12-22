@@ -1,10 +1,10 @@
 import { arrow, badge, type FigureDef, FILL, glyph, hotspot, lines, svg } from "./kit";
 
 const EXPERIENCES = [
-  { cx: 176, cy: 88, title: "Abschalten", need: ["Die Arbeit läuft", "im Kopf weiter?"], glyph: "moon", tone: "a" },
-  { cx: 544, cy: 88, title: "Entspannung", need: ["Angespannt und", "unter Strom?"], glyph: "cup", tone: "ok" },
-  { cx: 176, cy: 252, title: "Könnenserlebnis", need: ["Nichts gefordert,", "nichts geschafft?"], glyph: "star", tone: "b" },
-  { cx: 544, cy: 252, title: "Selbstbestimmung", need: ["Den ganzen Tag", "fremdbestimmt?"], glyph: "choice", tone: "c" },
+  { cx: 150, cy: 88, title: "Abschalten", need: ["Die Arbeit läuft", "im Kopf weiter?"], glyph: "moon", tone: "a" },
+  { cx: 570, cy: 88, title: "Entspannung", need: ["Angespannt und", "unter Strom?"], glyph: "cup", tone: "ok" },
+  { cx: 150, cy: 252, title: "Könnenserlebnis", need: ["Nichts gefordert,", "nichts geschafft?"], glyph: "star", tone: "b" },
+  { cx: 570, cy: 252, title: "Selbstbestimmung", need: ["Den ganzen Tag", "fremdbestimmt?"], glyph: "choice", tone: "c" },
 ] as const;
 
 /** Working day 8:00 to 16:30 to scale. */
@@ -79,13 +79,16 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
     renderSvg: (sel) =>
       svg(
         { aria: "In der Mitte die Frage, was heute gefehlt hat, darum vier Erfahrungen", height: 340 },
-        `${EXPERIENCES.map((e) => `<path d="M360 170Q${(360 + e.cx) / 2} ${e.cy} ${e.cx} ${e.cy}" fill="none" stroke="${FILL[e.tone]}" stroke-width="5" stroke-linecap="round"/>`).join("")}
-        <circle cx="360" cy="170" r="62" class="svg-card"/>${lines(360, 156, ["Was hat mir", "heute", "gefehlt?"], "svg-card-title", "middle", 19)}
+        `${EXPERIENCES.map((e) => {
+          const [side, up] = [Math.sign(e.cx - 360), Math.sign(e.cy - 170)];
+          return arrow(360 + side * 60, 170 + up * 23, 360 + side * 100, 170 + up * 38, FILL[e.tone], 5);
+        }).join("")}
+        <circle cx="360" cy="170" r="58" class="svg-card"/>${lines(360, 156, ["Was hat mir", "heute", "gefehlt?"], "svg-card-title", "middle", 19)}
         ${EXPERIENCES.map(
           (e, i) => `<g ${hotspot("four-experiences", i, sel, `${e.title}. Passt bei: ${e.need.join(" ")}`)}>
-          <ellipse cx="${e.cx}" cy="${e.cy}" rx="152" ry="70" class="svg-card"/>
-          <circle cx="${e.cx - 100}" cy="${e.cy}" r="29" fill="${FILL[e.tone]}" opacity="0.16"/>${glyph(e.glyph, e.cx - 100, e.cy, FILL[e.tone])}
-          ${lines(e.cx - 60, e.cy - 18, [e.title], "svg-label")}${lines(e.cx - 60, e.cy + 8, e.need, "svg-sub")}</g>`,
+          <ellipse cx="${e.cx}" cy="${e.cy}" rx="134" ry="70" class="svg-card"/>
+          <circle cx="${e.cx - 92}" cy="${e.cy}" r="29" fill="${FILL[e.tone]}" opacity="0.16"/>${glyph(e.glyph, e.cx - 92, e.cy, FILL[e.tone])}
+          ${lines(e.cx - 54, e.cy - 18, [e.title], "svg-label")}${lines(e.cx - 54, e.cy + 8, e.need, "svg-sub")}</g>`,
         ).join("")}`,
       ),
   },
@@ -176,7 +179,7 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "4 · Stopp",
         subtitle: "Wird es nach Anstrengung schlechter?",
         detail:
-          "Dann nicht durchbeißen, sondern schonen und in die Hausarztpraxis gehen. Druck oder starker Schmerz in der Brust, Atemnot: sofort 112.",
+          "Dann nicht durchbeißen, sondern schonen und in die Hausarztpraxis gehen. Schmerz oder Druck in der Brust, auch leichter, oder Atemnot: sofort 112.",
       },
     ],
     renderSvg: (sel) =>
@@ -231,7 +234,7 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
         id: "tea",
         label: "3 · 1 Stunde",
         subtitle: "Tee mit Toni in der Küche",
-        detail: "Für Kim ideal, weil das Kind nebenan schläft. Niemand muss aufräumen, und Toni darf im Schlabberpulli kommen.",
+        detail: "Das geht zu Hause, während Kims Kind nebenan schläft. Ein Gespräch kostet trotzdem etwas Kraft, darum liegt der Baustein knapp über dem grünen Feld.",
       },
       {
         id: "choir",
