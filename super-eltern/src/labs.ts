@@ -12,6 +12,8 @@ import {
 import {
   COMMUNITY_PLAYDATE_INITIAL,
   COMMUNITY_SCENES,
+  changeCommunityPlaydate,
+  type CommunityPlaydateEvaluation,
   type CommunityPlaydateState,
   evaluateCommunityPlaydate,
 } from "./models/community-playdate-lab";
@@ -33,6 +35,7 @@ import {
 } from "./models/dev-compass-lab";
 import {
   ENERGY_PROFILES,
+  changeEnergyBalance,
   type EnergyBalanceEvaluation,
   type EnergyBalanceState,
   energyStateFor,
@@ -821,15 +824,19 @@ const STATUS_FILL = {
   caution: 'class="svg-highlight-row"',
 } as const;
 
+/** Content for a persistent `role="status"` slot; screen readers announce changes inside it. */
 function statusHtml(level: "ok" | "caution" | "hazard", summary: string, notes: readonly string[]): string {
   const css = level === "ok" ? "lab-ok" : level === "hazard" ? "lab-issues" : "lab-caution";
   const list = notes.length ? `<ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "";
-  return `<div class="${css}" role="status"><strong>${esc(summary)}</strong>${list}</div>`;
+  return `<div class="${css}"><strong>${esc(summary)}</strong>${list}</div>`;
 }
 
-function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: Set<string>): string {
-  const ev = evaluateCommunityPlaydate(state);
-  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+/** Same values as in the SVG, shown as text on narrow screens where the SVG labels get tiny. */
+function narrowValues(rows: readonly (readonly [string, string])[]): string {
+  return `<dl class="lab-narrow-values">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
+}
+
+function buildCommunitySvg(ev: CommunityPlaydateEvaluation): string {
   const scene = ev.scene;
   const partnerX = scene.partners.length === 1 ? [560] : [490, 616];
   const linkEnd = partnerX[0]! - 48;
@@ -840,7 +847,9 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
       ? { stroke: "var(--warn)", width: 4, dash: "3 9", text: "✕ so nicht sicher" }
       : ev.firstOk && !ev.follow
         ? { stroke: "var(--accent)", width: 5, dash: "14 9", text: "erster Schritt passt" }
-        : ev.first || ev.follow
+        : ev.followOk && !ev.first
+          ? { stroke: "var(--accent)", width: 5, dash: "14 9", text: "zweiter Schritt passt" }
+          : ev.first || ev.follow
           ? { stroke: "var(--viz-b)", width: 3, dash: "5 9", text: "noch wackelig" }
           : { stroke: "var(--muted)", width: 2, dash: "2 9", text: "noch offen" };
   const mid = (166 + linkEnd) / 2;
@@ -862,7 +871,7 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
     })
     .join("");
 
-  const svg = `<svg class="lab-svg" viewBox="0 0 690 314" role="img" aria-label="Kontaktbrücke zwischen ${esc(scene.home)} und ${esc(scene.partners.join(", "))}: ${esc(link.text)}. ${esc(ev.axes.map((a) => `${a.label}: ${a.text}`).join("; "))}">
+  return `<svg class="lab-svg" viewBox="0 0 690 314" role="img" aria-label="Kontaktbrücke zwischen ${esc(scene.home)} und ${esc(scene.partners.join(", "))}: ${esc(link.text)}. ${esc(ev.axes.map((a) => `${a.label}: ${a.text}`).join("; "))}">
     <rect x="0" y="0" width="690" height="314" rx="12" class="svg-canvas"/>
     <text x="20" y="25" class="svg-small-strong">${esc(scene.categoryLabel)} · ${esc(scene.who)}</text>
     <rect x="434" y="9" width="236" height="24" rx="8" ${STATUS_FILL[ev.statusLevel]}/>
@@ -877,7 +886,14 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
     <text x="${mid}" y="70" text-anchor="middle" class="svg-small-strong">${esc(link.text)}</text>
     <text x="20" y="184" class="svg-sub-tiny">Modellannahme: grobe Einschätzung zu dieser Szene, keine Messwerte und keine Note für Eltern</text>
     ${axes}
-  </svg>`;
+  </svg>` +
+    narrowValues(ev.axes.map((a) => [a.label, a.text]));
+}
+
+function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: Set<string>): string {
+  const ev = evaluateCommunityPlaydate(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const scene = ev.scene;
 
   const group = (
     key: "firstStep" | "followUp",
@@ -896,7 +912,7 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 5 · GEMEINSCHAFTS-PRÜFSTAND</span></div>
     <h2 id="lab-community-title">Gemeinschafts- &amp; Spielverabredungs-Prüfstand (Alex, Sam &amp; Kim)</h2>
     <p class="small">Acht fiktive Szenen, jede mit eigenen Antworten: Wähle zuerst den nächsten kleinen Schritt und dann, wie es weitergeht. Die Brücke zwischen den Häusern reagiert sofort.</p>
-    ${svg}
+    <div data-cp-live="svg">${buildCommunitySvg(ev)}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Szene wählen (8 Fälle)
         <select data-cp="sceneId">${COMMUNITY_SCENES.map(
@@ -916,9 +932,9 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
       ${group("firstStep", scene.firstPrompt, scene.firstSteps)}
       ${group("followUp", scene.followPrompt, scene.followUps)}
     </div>
-    ${statusHtml(ev.statusLevel, ev.summary, ev.notes)}
+    <div data-cp-live="status" role="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
     <p class="small">Grundlage dieser Szene: ${esc(scene.basis)}</p>
-    ${goalsHtml(trackedGoals)}
+    <div data-cp-live="goals">${goalsHtml(trackedGoals)}</div>
   </section>`;
 }
 
@@ -988,7 +1004,15 @@ function buildEnergySvg(state: EnergyBalanceState, ev: EnergyBalanceEvaluation):
     <text x="380" y="243" class="svg-label">Ressourcen: ${points(ev.resources)}</text>
     ${list(20, ev.loadRows)}
     ${list(380, ev.resourceRows)}
-  </svg>`;
+  </svg>` +
+    narrowValues([
+      ["Belastungen", points(ev.load)],
+      ...ev.loadRows.filter((r) => r.points > 0).map((r): [string, string] => [r.label, String(r.points)]),
+      ["Ressourcen", points(ev.resources)],
+      ...ev.resourceRows
+        .filter((r) => r.points > 0 || !r.fits)
+        .map((r): [string, string] => [r.label, r.fits ? String(r.points) : "passt hier nicht"]),
+    ]);
 }
 
 function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<string>): string {
@@ -1031,7 +1055,7 @@ function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<strin
         </label>`,
       ).join("")}</fieldset>
     </div>
-    <div data-eb-live="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
+    <div data-eb-live="status" role="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
     <div data-eb-live="goals">${goalsHtml(trackedGoals)}</div>
   </section>`;
 }
@@ -1199,16 +1223,24 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       });
     });
   } else if (kind === "community-playdate") {
+    // The status slot stays in the DOM, so screen readers announce every new verdict.
+    const updateCommunityInPlace = () => {
+      const ev = evaluateCommunityPlaydate(states.communityPlaydate);
+      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["community-playdate"]);
+      const slot = (name: string) => panel.querySelector<HTMLElement>(`[data-cp-live="${name}"]`);
+      const svgSlot = slot("svg");
+      if (svgSlot) svgSlot.innerHTML = buildCommunitySvg(ev);
+      const statusSlot = slot("status");
+      if (statusSlot) statusSlot.innerHTML = statusHtml(ev.statusLevel, ev.summary, ev.notes);
+      const goalsSlot = slot("goals");
+      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
+    };
     panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-cp]").forEach((el) => {
       el.addEventListener("change", () => {
         const key = el.dataset.cp as keyof CommunityPlaydateState;
-        if (key === "sceneId") {
-          states.communityPlaydate = { sceneId: el.value, firstStep: "unselected", followUp: "unselected" };
-          rerender('[data-cp="sceneId"]');
-        } else {
-          states.communityPlaydate[key] = el.value;
-          rerender(`[data-cp="${key}"][value="${el.value}"]`);
-        }
+        states.communityPlaydate = changeCommunityPlaydate(states.communityPlaydate, key, el.value);
+        if (key === "sceneId") rerender('[data-cp="sceneId"]');
+        else updateCommunityInPlace();
       });
     });
   } else if (kind === "energy-balance") {
@@ -1230,7 +1262,7 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
         el.addEventListener("input", () => {
           const level = Number(el.value) as LoadLevel;
           const text = (key === "perfection" ? PERFECTION_LABELS : EVENTS_LABELS)[level]!;
-          states.energyBalance[key] = level;
+          states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: level });
           el.style.setProperty("--control-value", String(level));
           el.setAttribute("aria-valuetext", text);
           const readout = panel.querySelector<HTMLElement>(`[data-eb-live="${key}"]`);
@@ -1240,10 +1272,10 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       } else {
         el.addEventListener("change", () => {
           if (key === "profileId") {
-            states.energyBalance = energyStateFor(el.value);
+            states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: el.value });
             rerender('[data-eb="profileId"]');
           } else {
-            states.energyBalance.firstHelp = el.value as FirstHelpId;
+            states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: el.value as FirstHelpId });
             updateEnergyInPlace();
           }
         });
@@ -1251,7 +1283,8 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
     });
     panel.querySelectorAll<HTMLInputElement>("[data-eb-resource]").forEach((cb) => {
       cb.addEventListener("change", () => {
-        states.energyBalance.resources[cb.dataset.ebResource as ResourceId] = cb.checked;
+        const id = cb.dataset.ebResource as ResourceId;
+        states.energyBalance = changeEnergyBalance(states.energyBalance, { key: "resource", id, on: cb.checked });
         updateEnergyInPlace();
       });
     });

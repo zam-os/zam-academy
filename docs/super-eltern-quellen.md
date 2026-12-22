@@ -4,9 +4,9 @@
 - **Paketversion:** `0.2` (Vollausbau · 22 Kernlektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-super-eltern-konzept.md](plans/2026-12-22-super-eltern-konzept.md)
 
-## 1. Live-geprüfte Primärquellen in App & `coverage.json` (109 URLs)
+## 1. Live-geprüfte Primärquellen in App & `coverage.json` (111 URLs)
 
-Alle 109 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs in `super-eltern/src/curriculum/sources.ts`, `super-eltern/coverage.json` und `super-eltern/cell.json` wurden am **2026-12-22** direkt mit Browser-User-Agent und `redirect: "manual"` geprüft: **109/109 antworteten mit HTTP 200 und 0 Redirects** sowie ausgelesenem HTML-`<title>` (36 aus Stufe 1, 32 aus Stufe 2 und 41 neu für Stufe 3; alle 109 am selben Tag erneut mit `curl -sL -A "Mozilla/5.0"` abgerufen).
+Alle 111 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs in `super-eltern/src/curriculum/sources.ts`, `super-eltern/coverage.json` und `super-eltern/cell.json` wurden am **2026-12-22** mit `curl -sL -A "Mozilla/5.0"` abgerufen: **111 von 111 antworteten mit HTTP 200 ohne Weiterleitung**; der HTML-`<title>` wurde ausgelesen (36 aus Stufe 1, 32 aus Stufe 2 und 43 neu für Stufe 3).
 
 ### Stufe 1 (LB 1 & LB 3 · 36 URLs)
 
@@ -86,7 +86,7 @@ Alle 109 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs
 | `klicksafe-6-12` | klicksafe Bildschirmzeit 6–12 Jahre | Bildschirmzeit: Kinder von 6-12 Jahren | https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-von-6-bis-12-jahren |
 | `fragfinn` | fragFINN Kindersuchmaschine | fragFINN - die Suchmaschine für Kinder | https://www.fragfinn.de/ |
 
-### Stufe 3 (LB 5 & LB 6 · 41 neue URLs)
+### Stufe 3 (LB 5 & LB 6 · 43 neue URLs)
 
 | ID | Institution / Thema | Live-`<title>` (2026-12-22) | URL |
 | --- | --- | --- | --- |
@@ -98,6 +98,7 @@ Alle 109 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs
 | `bgb-832` | § 832 BGB — Haftung des Aufsichtspflichtigen | § 832 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__832.html |
 | `sgb8-8` | § 8 SGB VIII — Beteiligung von Kindern und Jugendlichen (Abs. 3 eigene Beratung) | § 8 SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__8.html |
 | `sgb8-8a` | § 8a SGB VIII — Schutzauftrag bei Kindeswohlgefährdung | § 8a SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__8a.html |
+| `sgb8-42` | § 42 SGB VIII — Inobhutnahme von Kindern und Jugendlichen | § 42 SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__42.html |
 | `sgb8-16` | § 16 SGB VIII — Allgemeine Förderung der Erziehung in der Familie | § 16 SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__16.html |
 | `sgb8-17` | § 17 SGB VIII — Beratung in Fragen der Partnerschaft, Trennung und Scheidung | § 17 SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__17.html |
 | `sgb8-18` | § 18 SGB VIII — Beratung und Unterstützung bei Personensorge und Umgangsrecht | § 18 SGB 8 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_8/__18.html |
@@ -126,6 +127,7 @@ Alle 109 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs
 | `cochrane-elterngruppen` | Cochrane (Barlow et al. 2014) — Parent training for improving parental psychosocial health | Parent training for improving parental psychosocial health \| Cochrane | https://www.cochrane.org/evidence/CD002020_parent-training-improving-parental-psychosocial-health |
 | `hpm-fragen` | Hilfe-Portal Sexueller Missbrauch — Fragen und Antworten (Verdacht, Gespräch, Anzeige) | Fragen und Antworten - Hilfe-Portal Sexueller Missbrauch | https://www.hilfe-portal-missbrauch.de/fragen-antworten |
 | `hpm-krise` | Hilfe-Portal Sexueller Missbrauch — Hilfe in Krisen (112, 110, Krisendienste) | Hilfe in Krisen - Hilfe-Portal Sexueller Missbrauch | https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen |
+| `polizei-handeln` | Polizeiliche Kriminalprävention — Bei Kindesmissbrauch handeln | Bei Kindesmissbrauch handeln - erstatten Sie Anzeige! | https://www.polizei-beratung.de/themen-und-tipps/sexualdelikte/missbrauch-verhindern/handeln/ |
 | `hpm-praevention` | Hilfe-Portal Sexueller Missbrauch — Prävention | Prävention - Hilfe-Portal Sexueller Missbrauch | https://www.hilfe-portal-missbrauch.de/wissenswertes/praevention |
 | `hpm-telefon` | Hilfe-Portal Sexueller Missbrauch — Hilfe-Telefon (Zeiten und Ablauf) | Hilfe-Telefon - Hilfe-Portal Sexueller Missbrauch | https://www.hilfe-portal-missbrauch.de/hilfe-telefon |
 | `bioeg-praevention-gewalt` | BIÖG — Prävention sexualisierter Gewalt | BIÖG: Prävention sexualisierter Gewalt | https://www.bioeg.de/themen/praevention-sexualisierter-gewalt/ |

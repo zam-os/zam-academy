@@ -393,6 +393,11 @@
       "label": "§ 8a SGB 8 - Einzelnorm"
     },
     {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__42.html",
+      "checked": "2026-12-22",
+      "label": "§ 42 SGB VIII — Inobhutnahme von Kindern und Jugendlichen"
+    },
+    {
       "uri": "https://www.gesetze-im-internet.de/sgb_8/__16.html",
       "checked": "2026-12-22",
       "label": "§ 16 SGB 8 - Einzelnorm"
@@ -531,6 +536,11 @@
       "uri": "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
       "checked": "2026-12-22",
       "label": "Hilfe in Krisen - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/themen-und-tipps/sexualdelikte/missbrauch-verhindern/handeln/",
+      "checked": "2026-12-22",
+      "label": "Polizeiliche Kriminalprävention — Bei Kindesmissbrauch handeln"
     },
     {
       "uri": "https://www.hilfe-portal-missbrauch.de/wissenswertes/praevention",
@@ -3035,7 +3045,7 @@
           "concept": "Abholberechtigung, Telefonnummern, Allergien und Medikamente sowie einen passenden Kindersitz.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
           "materiality": "material",
-          "sample_solution": "Die Kita braucht je nach Einrichtung eine schriftliche Abholberechtigung. Auf die Notfallkarte gehören zwei Telefonnummern, Allergien, Medikamente, Kinderarztpraxis, 112 und 116 117. Der Kindersitz ist im normalen Pkw auch auf kurzen Wegen Pflicht (§ 21 Abs. 1a StVO).",
+          "sample_solution": "Die Kita braucht je nach Einrichtung eine schriftliche Abholberechtigung. Auf die Notfallkarte gehören zwei Telefonnummern, Allergien, Medikamente, Kinderarztpraxis, 112 und 116 117. Kinder unter 12 Jahren, die kleiner als 150 cm sind, brauchen im normalen Pkw auch auf kurzen Wegen einen passenden Kindersitz (§ 21 Abs. 1a StVO).",
           "choice_distractors": [
             {
               "text": "Stundenabrechnung, Gegenleistung, Rückgabefrist und eine schriftliche Entschuldigung bei Verspätung.",
@@ -3192,7 +3202,7 @@
           "concept": "Schutz vor Absprache: bei akuter Gefahr 110, Beratung rund um die Uhr unter 116 016.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
           "materiality": "material",
-          "sample_solution": "Tipps zum Co-Parenting setzen voraus, dass sich niemand fürchten muss. Das Familiengericht kann den Umgang einschränken, ausschließen oder nur in Begleitung erlauben, soweit das zum Wohl des Kindes erforderlich ist (§ 1684 Abs. 4 BGB).",
+          "sample_solution": "Tipps zum Co-Parenting setzen voraus, dass sich niemand fürchten muss. Das Familiengericht kann den Umgang einschränken, ausschließen oder nur in Begleitung erlauben, soweit das zum Wohl des Kindes erforderlich ist; auf Dauer nur, wenn das Kindeswohl sonst gefährdet wäre (§ 1684 Abs. 4 BGB). Männer erreichen das Hilfetelefon Gewalt an Männern zu festen Zeiten unter 0800 1239900.",
           "choice_distractors": [
             {
               "text": "Ein gemeinsames Wochengespräch zu zweit, damit sich die Drohungen von allein erledigen.",
@@ -3271,14 +3281,14 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Wie lange hielten die Effekte von Elterngruppen auf das Befinden der Eltern in der Cochrane-Übersicht (Barlow et al. 2014) an?",
+          "question": "Wie lange hielten die Effekte von Elterntrainings in Gruppen auf das Befinden der Eltern in der Cochrane-Übersicht (Barlow et al. 2014) an?",
           "concept": "Kurzfristig besserte sich vieles, nach sechs Monaten noch Stress und Zuversicht, nach einem Jahr war nichts mehr nachweisbar.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
           "materiality": "material",
-          "sample_solution": "Die Übersicht umfasst 48 Studien. Elterngruppen sind ein sinnvoller Anfang, aber keine einmalige Lösung. Dranbleiben und weitere Entlastung gehören dazu.",
+          "sample_solution": "Die Übersicht umfasst 48 Studien zu strukturierten Kursen, nicht zu offenen Treffs. Die Effekte waren meist eher klein. Ein Kurs ist ein sinnvoller Anfang, aber keine einmalige Lösung. Dranbleiben und weitere Entlastung gehören dazu.",
           "choice_distractors": [
             {
-              "text": "Schon direkt nach dem Kurs gab es keinerlei Unterschied, deshalb rät Cochrane von allen Elterngruppen ab.",
+              "text": "Schon direkt nach dem Kurs gab es keinerlei Unterschied, deshalb rät Cochrane von allen Elterntrainings ab.",
               "reason": "Kurzfristig gab es messbare Verbesserungen bei mehreren Beschwerden."
             },
             {
@@ -3411,10 +3421,10 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Was tut das Jugendamt nach § 8a SGB VIII bei gewichtigen Anhaltspunkten für eine Gefährdung?",
-          "concept": "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; eine Inobhutnahme setzt dringende Gefahr voraus.",
+          "concept": "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; bei dringender Gefahr nimmt es das Kind in Obhut.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
           "materiality": "material",
-          "sample_solution": "Die Familie wird in der Regel in die Einschätzung einbezogen. In Obhut nimmt das Jugendamt ein Kind, wenn dringende Gefahr besteht und eine Entscheidung des Gerichts nicht abgewartet werden kann.",
+          "sample_solution": "Die Familie wird in der Regel in die Einschätzung einbezogen. In Obhut nehmen muss das Jugendamt ein Kind bei dringender Gefahr, wenn eine Entscheidung des Gerichts nicht abgewartet werden kann. Es muss auch handeln, wenn das Kind selbst um Obhut bittet (§ 42 SGB VIII).",
           "choice_distractors": [
             {
               "text": "Es erstattet in jedem Fall zuerst Strafanzeige und spricht erst danach mit den Eltern und dem Kind.",
@@ -3428,7 +3438,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; eine Inobhutnahme setzt dringende Gefahr voraus.",
+              "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; bei dringender Gefahr nimmt es das Kind in Obhut.",
               "Es nimmt das Kind schon dann aus der Familie, wenn Eltern von sich aus um Beratung oder Entlastung im Alltag bitten."
             ],
             "correct_index": 0
@@ -3463,7 +3473,7 @@
           "tier": "tier2_recall",
           "bloom_level": 3,
           "question": "Ein Kind vertraut dir einen möglichen sexuellen Übergriff an. Wie reagierst du?",
-          "concept": "Ruhig zuhören, glauben, offen und ohne Druck fragen, alles notieren und Fachleute einbeziehen, bevor die verdächtigte Person davon erfährt.",
+          "concept": "Ruhig zuhören, glauben, offen und ohne Druck fragen, alles notieren, Fachleute einbeziehen und die verdächtigte Person nicht selbst zur Rede stellen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
           "materiality": "material",
           "sample_solution": "Versprich nicht, alles für dich zu behalten. Das Hilfe-Telefon Sexueller Missbrauch (0800 22 55 530) berät montags, mittwochs und freitags von 9 bis 14 Uhr sowie dienstags und donnerstags von 15 bis 20 Uhr. Bei akuter Gefahr gilt 110.",

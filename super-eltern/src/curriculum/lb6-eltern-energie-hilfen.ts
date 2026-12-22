@@ -19,7 +19,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Co-Parenting heißt: absprechen, unterstützen, nicht vor dem Kind abwerten und Sorgearbeit sichtbar teilen. Das geht in jeder Familienform. Bei Gewalt oder Drohung gilt keine Team-Regel, sondern Schutz.",
     safetyNote: {
       title: "Bei Gewalt gilt Schutz vor Absprache",
-      body: "Tipps zum Co-Parenting setzen voraus, dass sich niemand fürchten muss. Bei akuter Gewalt oder Bedrohung ruf die Polizei unter 110. Das Hilfetelefon Gewalt gegen Frauen ist rund um die Uhr erreichbar (116 016), das Hilfetelefon Gewalt an Männern montags bis donnerstags von 8 bis 20 Uhr und freitags von 8 bis 15 Uhr (0800 1239900). Das Familiengericht kann den Umgang einschränken, ausschließen oder nur in Begleitung erlauben, soweit es zum Wohl des Kindes erforderlich ist (§ 1684 Abs. 4 BGB).",
+      body: "Tipps zum Co-Parenting setzen voraus, dass sich niemand fürchten muss. Bei akuter Gewalt oder Bedrohung ruf die Polizei unter 110. Das Hilfetelefon Gewalt gegen Frauen ist rund um die Uhr erreichbar (116 016), das Hilfetelefon Gewalt an Männern montags bis donnerstags von 8 bis 20 Uhr und freitags von 8 bis 15 Uhr (0800 1239900). Das Familiengericht kann den Umgang einschränken, ausschließen oder nur in Begleitung erlauben, soweit es zum Wohl des Kindes erforderlich ist; für längere Zeit oder auf Dauer geht das nur, wenn das Kindeswohl sonst gefährdet wäre (§ 1684 Abs. 4 BGB).",
     },
     figureId: "coparenting-bridge",
     quiz: {
@@ -146,7 +146,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "BR² steht für „Balance between Risks and Resources“, das Gleichgewicht aus Belastungen und Ressourcen (Mikolajczak & Roskam 2018). Zu den Belastungen zählt das Forschungsteam zum Beispiel Perfektionismus, sehr viele Pflichten und fehlende Unterstützung durch den anderen Elternteil oder das Umfeld. Zu den Ressourcen zählen Selbstmitgefühl, freie Zeit, gutes Co-Parenting und Hilfe von außen. In ihrer Befragung von 923 Eltern zu zwei Zeitpunkten hing die Bilanz deutlich mit den Burnout-Werten zusammen. Es war aber eine Beobachtungsstudie mit französischsprachigen Eltern, und die Gewichte der einzelnen Faktoren sind laut dem Forschungsteam noch vorläufig.",
       "Der Druck kommt nicht nur von innen. In einer Untersuchung mit 17 409 Eltern aus 42 Ländern unterschied sich die Häufigkeit von Parental Burnout stark, und in individualistischen Kulturen war sie höher (Roskam et al. 2021). Das ist ein Zusammenhang auf Länderebene und erklärt nicht, warum es einer einzelnen Person schlecht geht. Er macht aber plausibel, dass „alles allein und alles perfekt“ kein guter Maßstab ist. „Gut genug“ geht auf den Kinderarzt Donald Winnicott (1953) zurück und meint verlässliche Fürsorge, in der Fehler vorkommen dürfen und wieder repariert werden.",
       "Die BR²-Idee macht Entlastung praktisch: Frage zuerst, welche Belastung du überhaupt verändern kannst. Nächte mit einem Baby lassen sich nur begrenzt beeinflussen, der dritte Freizeittermin und der selbst gebackene Kuchen schon. Wähle dann höchstens drei kleine Schritte: einen Anspruch senken, eine feste Pause von 10 bis 15 Minuten schützen, eine Person oder Stelle einbinden. Die Zahl drei und die Minuten sind eine Praxisempfehlung. Das NZFH rät allgemein zu kurzen Auszeiten im Alltag und zu fest vereinbarten freien Zeiten.",
-      "Reicht das nicht, gibt es Hilfen mit guter Grundlage. Gruppenangebote für Eltern verbesserten in einer Cochrane-Übersicht über 48 Studien kurzfristig unter anderem Stress, Angst und depressive Beschwerden; nach sechs Monaten waren nur noch Stress und Zuversicht messbar besser, nach einem Jahr nichts mehr (Barlow et al. 2014). Dranbleiben ist also sinnvoll. Aus medizinischen Gründen kann auch eine Mutter-Kind- oder Vater-Kind-Maßnahme in Frage kommen (§ 24 SGB V). Laut NZFH dauert sie in der Regel drei Wochen, die Krankenkasse entscheidet über den Antrag, und die Beratungsstellen des Müttergenesungswerks helfen kostenlos.",
+      "Reicht das nicht, gibt es Hilfen mit guter Grundlage. Elterntrainings in Gruppen, also strukturierte Kurse und keine offenen Treffs, verbesserten in einer Cochrane-Übersicht über 48 Studien kurzfristig unter anderem Stress, Angst und depressive Beschwerden, meist in eher kleinem Ausmaß; nach sechs Monaten waren nur noch Stress und Zuversicht messbar besser, nach einem Jahr nichts mehr (Barlow et al. 2014). Dranbleiben ist also sinnvoll. Aus medizinischen Gründen kann auch eine Mutter-Kind- oder Vater-Kind-Maßnahme in Frage kommen (§ 24 SGB V). Laut NZFH dauert sie in der Regel drei Wochen, die Krankenkasse entscheidet über den Antrag, und die Beratungsstellen des Müttergenesungswerks helfen kostenlos.",
     ],
     takeaway:
       "BR² heißt: Belastungen, die du ändern kannst, senken und Ressourcen aufbauen. Fang mit höchstens drei kleinen Schritten an. Gut genug und verlässlich schlägt perfekt und ausgebrannt. Bei Hoffnungslosigkeit oder Gedanken, nicht mehr leben zu wollen, zählt sofortige Hilfe.",
@@ -160,7 +160,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       question:
         "Was sagt das BR²-Modell von Mikolajczak und Roskam (2018) über die Entstehung von Parental Burnout?",
       answer:
-        "Das Risiko steigt, wenn Belastungen die Ressourcen über längere Zeit überwiegen; deshalb hilft es, veränderbare Belastungen zu senken und Unterstützung aufzubauen.",
+        "Das Risiko steigt, wenn Belastungen die Ressourcen auf Dauer überwiegen; an beiden Seiten lässt sich etwas verändern.",
       wrong: [
         "Allein die Anzahl der Kinder und ihre Schlafdauer legen fest, ob Eltern ausbrennen, deshalb lässt sich vorbeugend nichts tun.",
         "Wer gut organisiert ist und hohe Ansprüche an sich stellt, ist vor Parental Burnout zuverlässig geschützt.",
@@ -243,11 +243,11 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Was zeigt die Cochrane-Übersicht nach sechs Monaten und nach einem Jahr?",
         ],
         model:
-          "Erstens: Die BR²-Studie befragte 923 Eltern zu zwei Zeitpunkten. Sie zeigt einen deutlichen Zusammenhang zwischen der Bilanz und Burnout-Werten, aber keinen Automatismus für eine einzelne Person, und der Fragebogen ersetzt keine Diagnose. Zweitens: In zwei Längsschnittstudien sagte Parental Burnout spätere Fluchtgedanken, Vernachlässigung und Gewalt gegenüber Kindern statistisch voraus (Mikolajczak et al. 2019). Das ist ein ernster Grund, früh zu helfen, und kein Urteil über jeden erschöpften Menschen. Wer Hilfe sucht, schützt sich und sein Kind. Drittens: Elterngruppen verbesserten das Befinden kurzfristig. Nach sechs Monaten waren noch Stress und Zuversicht besser, nach einem Jahr war kein Effekt mehr nachweisbar (Barlow et al. 2014). Sinnvoll ist deshalb eine Mischung: Ansprüche senken, Unterstützung organisieren, bei Bedarf Beratung und ärztliche Hilfe. Bei akuter Gefahr zählt 112.",
+          "Erstens: Die BR²-Studie befragte 923 Eltern zu zwei Zeitpunkten. Sie zeigt einen deutlichen Zusammenhang zwischen der Bilanz und Burnout-Werten, aber keinen Automatismus für eine einzelne Person, und der Fragebogen ersetzt keine Diagnose. Zweitens: In zwei Längsschnittstudien sagte Parental Burnout spätere Fluchtgedanken, Vernachlässigung und Gewalt gegenüber Kindern statistisch voraus (Mikolajczak et al. 2019). Das ist ein ernster Grund, früh zu helfen, und kein Urteil über jeden erschöpften Menschen. Wer Hilfe sucht, schützt sich und sein Kind. Drittens: Elterntrainings in Gruppen verbesserten das Befinden kurzfristig, meist in eher kleinem Ausmaß. Nach sechs Monaten waren noch Stress und Zuversicht besser, nach einem Jahr war kein Effekt mehr nachweisbar (Barlow et al. 2014). Sinnvoll ist deshalb eine Mischung: Ansprüche senken, Unterstützung organisieren, bei Bedarf Beratung und ärztliche Hilfe. Bei akuter Gefahr zählt 112.",
         criteria: [
           "Ich benenne Beobachtungsdaten als Zusammenhang ohne Automatismus.",
           "Ich nehme das Risiko für Kinder ernst, ohne Eltern pauschal zu verurteilen.",
-          "Ich gebe die zeitlich begrenzten Effekte der Elterngruppen richtig wieder.",
+          "Ich gebe die zeitlich begrenzten Effekte der Elterntrainings richtig wieder.",
         ],
       },
     },
@@ -268,7 +268,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Mikolajczak, Brianda, Avalosse & Roskam (2018), Child Abuse & Neglect 80: 134–145, doi:10.1016/j.chiabu.2018.03.025 (Querschnitt, 1 551 Eltern)",
       "Mikolajczak, Gross & Roskam (2019), Clinical Psychological Science, doi:10.1177/2167702619858430 (zwei Längsschnittstudien)",
       "Roskam et al. (2021), Affective Science 2(1): 58–79, doi:10.1007/s42761-020-00028-4 (42 Länder, 17 409 Eltern)",
-      "Barlow et al. (2014), Cochrane Database of Systematic Reviews, CD002020 (Elterngruppen, 48 Studien)",
+      "Barlow et al. (2014), Cochrane Database of Systematic Reviews, CD002020 (Elterntrainings in Gruppen, 48 Studien)",
       "Winnicott (1953), International Journal of Psycho-Analysis 34(2): 89–97 (Begriff „gut genug“)",
     ],
   },
@@ -284,11 +284,11 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Frühe Hilfen begleiten Familien ab der Schwangerschaft und mit Kindern bis 3 Jahre. Sie sind kostenlos, freiwillig und vertraulich; dazu gehören zum Beispiel Familienhebammen, Schreiambulanzen, Familienpatenschaften und offene Sprechstunden (NZFH). Für ältere Kinder und alle Familienformen gibt es die Erziehungs- und Familienberatung: Nach § 28 SGB VIII sollen Beratungsstellen Kinder, Jugendliche und Eltern bei familiären Problemen, Erziehungsfragen sowie Trennung und Scheidung unterstützen. Bundesweit sind das über 1 000 Stellen, streng vertraulich und kostenfrei; die bke berät Eltern und Jugendliche auch online.",
       "Rund um die Geburt sind Stimmungstiefs häufig. Der sogenannte Baby Blues betrifft laut NZFH etwa 50 bis 70 Prozent der Mütter, beginnt meist drei bis fünf Tage nach der Geburt und klingt nach wenigen Tagen ab, spätestens nach etwa zwei Wochen (Deutsche Depressionshilfe). Halten Niedergeschlagenheit, innere Leere, Schuldgefühle oder Schlafstörungen an, kann eine Depression dahinterstecken. Je nach Studie sind etwa 10 bis 20 Prozent der Mütter betroffen, sie kann bis zu einem Jahr nach der Geburt auftreten, und auch Väter können erkranken. Sie ist gut behandelbar. Sprich früh mit Hebamme, Frauenarzt- oder Hausarztpraxis.",
       "Sofortige Hilfe ist nötig, wenn jemand nicht mehr leben will, sich oder dem Kind etwas antun könnte, Stimmen hört oder den Bezug zur Wirklichkeit verliert. Eine solche Psychose nach der Geburt ist selten (etwa 1 bis 2 von 1 000 Müttern), muss aber sofort stationär behandelt werden (Deutsche Depressionshilfe). Dann gilt: nicht allein lassen, 112 rufen oder in eine psychiatrische Notaufnahme fahren.",
-      "Schutz vor sexualisierter Gewalt ist Aufgabe der Erwachsenen. „Kein Kind kann sich alleine schützen“, schreibt das Hilfe-Portal Sexueller Missbrauch. Kinder sind besser geschützt, wenn es ihnen gut geht und sie altersgerecht über Körper und Sexualität Bescheid wissen. Hilfreich ist auch die Botschaft: Über Geheimnisse, die sich schlecht anfühlen, darfst du sprechen. Im Alltag passt dazu, dass dein Kind auch zu Küsschen von Verwandten Nein sagen darf. Bei einer Vermutung bleibst du ruhig, hörst zu, glaubst dem Kind und stellst offene Fragen ohne Druck und ohne nach Details zu bohren. Schreib auf, was das Kind gesagt hat. Versprich nicht, alles für dich zu behalten, und sprich die verdächtigte Person nicht an, bevor das Kind geschützt ist.",
-      "Hol dir dann fachliche Unterstützung, zum Beispiel beim Hilfe-Telefon Sexueller Missbrauch (0800 22 55 530) oder in einer Fachberatungsstelle. Eine Pflicht, einen Verdacht bei der Polizei anzuzeigen, gibt es laut Hilfe-Portal für Privatpersonen nicht; bei akuter Gefahr für ein Kind informierst du sofort die Polizei (110). Das Jugendamt schätzt bei gewichtigen Anhaltspunkten das Risiko mit mehreren Fachkräften ein, bezieht die Familie in der Regel ein und bietet Hilfen an. In Obhut nehmen muss es ein Kind, wenn eine dringende Gefahr besteht und eine Entscheidung des Gerichts nicht abgewartet werden kann (§ 8a SGB VIII). Auch Kinder selbst dürfen sich ans Jugendamt wenden und haben Anspruch auf eigene Beratung, unter Umständen ohne Wissen der Eltern (§ 8 SGB VIII).",
+      "Schutz vor sexualisierter Gewalt ist Aufgabe der Erwachsenen. „Kein Kind kann sich alleine schützen“, schreibt das Hilfe-Portal Sexueller Missbrauch. Kinder sind besser geschützt, wenn es ihnen gut geht und sie altersgerecht über Körper und Sexualität Bescheid wissen. Hilfreich ist auch die Botschaft: Über Geheimnisse, die sich schlecht anfühlen, darfst du sprechen. Im Alltag passt dazu, dass dein Kind auch zu Küsschen von Verwandten Nein sagen darf. Bei einer Vermutung bleibst du ruhig, hörst zu, glaubst dem Kind und stellst offene Fragen ohne Druck und ohne nach Details zu bohren. Schreib auf, was das Kind gesagt hat. Versprich nicht, alles für dich zu behalten, und stell die verdächtigte Person nicht selbst zur Rede: Die Ansprache sollst du laut Polizeilicher Kriminalprävention der Polizei überlassen.",
+      "Hol dir dann fachliche Unterstützung, zum Beispiel beim Hilfe-Telefon Sexueller Missbrauch (0800 22 55 530) oder in einer Fachberatungsstelle. Eine Pflicht, einen Verdacht bei der Polizei anzuzeigen, gibt es laut Hilfe-Portal für Privatpersonen nicht; bei akuter Gefahr für ein Kind informierst du sofort die Polizei (110). Das Jugendamt schätzt bei gewichtigen Anhaltspunkten das Risiko mit mehreren Fachkräften ein, bezieht die Familie in der Regel ein und bietet Hilfen an. In Obhut nehmen muss es ein Kind, wenn eine dringende Gefahr besteht und eine Entscheidung des Gerichts nicht abgewartet werden kann (§ 8a SGB VIII). Auch wenn ein Kind selbst um Obhut bittet, muss das Jugendamt es aufnehmen (§ 42 SGB VIII). Kinder dürfen sich außerdem jederzeit ans Jugendamt wenden und haben Anspruch auf eigene Beratung, unter Umständen ohne Wissen der Eltern (§ 8 SGB VIII).",
     ],
     takeaway:
-      "0 bis 3 Jahre: Frühe Hilfen. Ältere Kinder und alle Familienformen: Erziehungsberatung nach § 28 SGB VIII. Anhaltende Niedergeschlagenheit: Hebamme oder Arztpraxis. Suizidgedanken oder Lebensgefahr: 112. Akute Gewalt: 110. Bei Verdacht auf Missbrauch ruhig bleiben, zuhören, aufschreiben und Fachleute einbeziehen.",
+      "Suizidgedanken oder Lebensgefahr: 112. Akute Gewalt: 110. Anhaltende Niedergeschlagenheit: Hebamme oder Arztpraxis. 0 bis 3 Jahre: Frühe Hilfen. Ältere Kinder und alle Familienformen: Erziehungsberatung nach § 28 SGB VIII. Bei Verdacht auf Missbrauch ruhig bleiben, zuhören, aufschreiben und Fachleute einbeziehen.",
     safetyNote: {
       title: "Wer ist wann erreichbar?",
       body: "Rund um die Uhr: 112 (Lebensgefahr, Suizidgefahr), 110 (akute Gewalt), 116 117 (ärztlicher Bereitschaftsdienst), TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222, Hilfetelefon Gewalt gegen Frauen 116 016. Zu festen Zeiten: Hilfe-Telefon Sexueller Missbrauch 0800 22 55 530 (Mo, Mi, Fr 9–14 Uhr; Di, Do 15–20 Uhr; nicht an bundesweiten Feiertagen, am 24. und 31. Dezember), Elterntelefon 0800 111 0 550 (Mo, Mi, Fr 9–17 Uhr; Di, Do 9–19 Uhr), Kinder- und Jugendtelefon 116 111 (Mo–Sa 14–20 Uhr), Hilfetelefon Gewalt an Männern 0800 1239900 (Mo–Do 8–20 Uhr, Fr 8–15 Uhr).",
@@ -296,15 +296,15 @@ export const LB6_LESSONS: readonly Lesson[] = [
     figureId: "help-triage",
     quiz: {
       question:
-        "Ein Kind (6 Jahre) erzählt dir stockend von einem „komischen Geheimnis“ mit einem Bekannten der Familie. Was empfiehlt das Hilfe-Portal Sexueller Missbrauch?",
+        "Ein Kind (6 Jahre) erzählt dir stockend von einem „komischen Geheimnis“ mit einem Bekannten der Familie. Welche Reaktion schützt das Kind?",
       answer:
-        "Ruhig zuhören, dem Kind glauben, offene Fragen ohne Druck stellen, das Gesagte notieren und fachliche Beratung holen, bevor die verdächtigte Person davon erfährt.",
+        "Ruhig zuhören, dem Kind glauben, offen und ohne Druck fragen, das Gesagte notieren und dann fachliche Beratung holen.",
       wrong: [
         "Das Kind genau nach allen Einzelheiten befragen und den Bekannten noch am selben Abend zur Rede stellen, damit er gestehen kann.",
         "Dem Kind fest versprechen, dass niemand davon erfährt, und erst einmal einige Wochen abwarten, ob es noch einmal davon anfängt.",
       ],
       explanation:
-        "Drängende oder geschlossene Fragen können Aussagen verfälschen, und eine vorgewarnte Person kann das Kind unter Druck setzen. Verschwiegenheit zu versprechen würde Hilfe verhindern. Bei akuter Gefahr gilt 110.",
+        "So rät es das Hilfe-Portal Sexueller Missbrauch. Die Ansprache der verdächtigten Person sollst du laut Polizeilicher Kriminalprävention der Polizei überlassen. Drängende oder geschlossene Fragen können Aussagen verfälschen, und eine vorgewarnte Person kann das Kind unter Druck setzen. Verschwiegenheit zu versprechen würde Hilfe verhindern. Bei akuter Gefahr gilt 110.",
     },
     workshop: {
       kind: "classify",
@@ -366,7 +366,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Frage behutsam und direkt nach Gedanken, sich etwas anzutun, und nenne den Weg für den Notfall.",
         ],
         model:
-          "„Du bist keine schlechte Mutter, dir geht es gerade schlecht. Das passiert vielen: Je nach Studie bekommen 10 bis 20 Prozent der Mütter rund um die Geburt eine Depression, und sie ist gut behandelbar. Hilfe zu holen ist kein Grund, dir dein Kind wegzunehmen. Die Frühen Hilfen sind freiwillig und vertraulich, und auch das Jugendamt soll zuerst unterstützen. Eine Inobhutnahme ist für dringende Gefahr da. Darf ich dich etwas fragen: Denkst du manchmal daran, dir etwas anzutun? Dann rufen wir jetzt 112. Wenn nicht, rufe ich morgen früh mit dir zusammen deine Hebamme oder deine Frauenarztpraxis an, und ich komme mit. Nachts erreichst du die TelefonSeelsorge unter 0800 111 0 111.“",
+          "„Du bist keine schlechte Mutter, dir geht es gerade schlecht. Das passiert vielen: Je nach Studie bekommen 10 bis 20 Prozent der Mütter rund um die Geburt eine Depression, und sie ist gut behandelbar. Hilfe zu holen ist kein Grund, dir dein Kind wegzunehmen. Die Frühen Hilfen sind freiwillig und vertraulich, und auch das Jugendamt soll zuerst unterstützen. Ein Baby in Obhut nehmen darf es nur, wenn dringende Gefahr das erfordert. Darf ich dich etwas fragen: Denkst du manchmal daran, dir etwas anzutun? Dann rufen wir jetzt 112. Wenn nicht, rufe ich morgen früh mit dir zusammen deine Hebamme oder deine Frauenarztpraxis an, und ich komme mit. Nachts erreichst du die TelefonSeelsorge unter 0800 111 0 111.“",
         criteria: [
           "Meine Nachricht entlastet, ohne die Beschwerden kleinzureden.",
           "Ich ordne Frühe Hilfen und Jugendamt sachlich richtig ein.",
@@ -404,8 +404,10 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "hpm-telefon",
       "hpm-krise",
       "bioeg-praevention-gewalt",
+      "polizei-handeln",
       "sgb8-8",
       "sgb8-8a",
+      "sgb8-42",
       "telefonseelsorge",
       "hilfe-portal-missbrauch",
       "ngk-kinder",

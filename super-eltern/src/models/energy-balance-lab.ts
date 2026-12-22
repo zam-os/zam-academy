@@ -270,6 +270,21 @@ export function energyStateFor(profileId: string): EnergyBalanceState {
   };
 }
 
+export type EnergyChange =
+  | { readonly key: "profileId"; readonly value: string }
+  | { readonly key: "firstHelp"; readonly value: FirstHelpId }
+  | { readonly key: "perfection" | "events"; readonly value: LoadLevel }
+  | { readonly key: "resource"; readonly id: ResourceId; readonly on: boolean };
+
+/** Pure transition: a new household always starts from its own initial state. */
+export function changeEnergyBalance(state: EnergyBalanceState, change: EnergyChange): EnergyBalanceState {
+  if (change.key === "profileId") return energyStateFor(change.value);
+  if (change.key === "resource") {
+    return { ...state, resources: { ...state.resources, [change.id]: change.on } };
+  }
+  return { ...state, [change.key]: change.value };
+}
+
 export function evaluateEnergyBalance(state: EnergyBalanceState): EnergyBalanceEvaluation {
   const profile = ENERGY_PROFILES.find((p) => p.id === state.profileId) ?? ENERGY_PROFILES[0]!;
   const hasWarningSign = profile.expectedHelp !== "everyday";
@@ -324,7 +339,7 @@ export function evaluateEnergyBalance(state: EnergyBalanceState): EnergyBalanceE
     pill = "✓ Passende erste Hilfe";
     summary = "Die erste Hilfe passt. Was die Waage zeigt, ist hier zweitrangig.";
   } else if (allOk) {
-    pill = "✓ Waage im Gleichgewicht";
+    pill = "✓ Ressourcen tragen die Last";
     summary = `Im Modell tragen die Ressourcen die Belastungen (${resources} zu ${load}).`;
   } else if (!withinSteps) {
     pill = "○ Zu viele Schritte zugleich";
@@ -344,7 +359,7 @@ export function evaluateEnergyBalance(state: EnergyBalanceState): EnergyBalanceE
       notes.push("Mehrere Zusatztermine brauchen Fahrten und Absprachen. Einer weniger schafft sofort Luft.");
     }
     if (activeCount === 0) {
-      notes.push("Noch ist keine neue Entlastung gewählt. Beginne mit einer, die zu dieser Familie passt.");
+      notes.push("Noch zählt keine neue Entlastung. Beginne mit einer, die zu dieser Familie passt.");
     }
   }
   for (const r of RESOURCE_OPTIONS) {
@@ -355,12 +370,12 @@ export function evaluateEnergyBalance(state: EnergyBalanceState): EnergyBalanceE
   const goals = [
     {
       id: "balance",
-      label: `Eine Waage ohne Warnzeichen mit höchstens ${MAX_NEW_STEPS} neuen Entlastungen ins Gleichgewicht bringen`,
+      label: `Haushalt ohne Warnzeichen: mit höchstens ${MAX_NEW_STEPS} neuen Entlastungen tragen die Ressourcen die Belastungen`,
       done: !hasWarningSign && allOk,
     },
     {
       id: "single-parent",
-      label: "Kims Waage ohne zweiten Elternteil ins Gleichgewicht bringen",
+      label: "Kim: Auch ohne zweiten Elternteil tragen die Ressourcen die Belastungen",
       done: profile.singleParent && allOk,
     },
     {

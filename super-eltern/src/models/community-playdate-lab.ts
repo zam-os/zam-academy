@@ -129,7 +129,7 @@ export const COMMUNITY_SCENES: readonly CommunityScene[] = [
       },
       {
         id: "big-dinner",
-        label: "Für Samstagabend zu einem großen selbst gekochten Essen einladen",
+        label: "Für Samstagabend gleich die ganze Familie zu einem großen selbst gekochten Essen einladen",
         feedback:
           "Ein großes Essen kostet dich viel Kraft und kann die andere Familie unter Zugzwang setzen. Nach dem ersten Gespräch genügt ein Wiedersehen am Sandkasten.",
         relief: 1,
@@ -206,7 +206,7 @@ export const COMMUNITY_SCENES: readonly CommunityScene[] = [
       },
       {
         id: "tidy-alone",
-        label: "Abwinken, als Kim helfen will, und danach allein eine Stunde aufräumen",
+        label: "Abwinken, als Kim beim Aufräumen helfen will, und danach eine Stunde lang allein putzen",
         feedback:
           "Kims Angebot abzulehnen macht den Besuch für dich teurer. Hilfe annehmen gehört zu einem tragenden Netz dazu.",
         relief: 1,
@@ -259,7 +259,7 @@ export const COMMUNITY_SCENES: readonly CommunityScene[] = [
     followUps: [
       {
         id: "comfort-both",
-        label: "Beide trösten, kurz sagen, was gilt, Abwechseln vorschlagen und wieder zurückgehen",
+        label: "Beide trösten, kurz sagen, was gilt, und dann Abwechseln vorschlagen",
         feedback:
           "Weinen ist das Signal zum Eingreifen. Beide werden getröstet, die Lösung ist einfach, und das Spiel gehört danach wieder den Kindern.",
         relief: 2,
@@ -345,7 +345,7 @@ export const COMMUNITY_SCENES: readonly CommunityScene[] = [
       },
       {
         id: "fixed-saturday",
-        label: "Den zweiten Samstag im Monat festlegen, mit eigenem Vesper und Absagen ohne Begründung",
+        label: "Den zweiten Samstag im Monat festlegen; alle bringen ihr Vesper mit",
         feedback:
           "Tag, Ort und Essensregel stehen fest. Niemand muss jedes Mal neu planen, und eine Absage bringt das Ritual nicht zu Fall.",
         relief: 3,
@@ -407,7 +407,7 @@ export const COMMUNITY_SCENES: readonly CommunityScene[] = [
       },
       {
         id: "fixed-day-review",
-        label: "Fester Dienstag, klare Übergabe und nach vier Wochen fragen, ob es für alle passt",
+        label: "Fester Dienstag, klare Übergabe und nach vier Wochen kurz nachfragen",
         feedback:
           "Ein fester Tag spart Absprachen, und die Nachfrage nach vier Wochen macht Änderungen leicht.",
         relief: 3,
@@ -658,6 +658,17 @@ function axis(
   return { id, label, level, tone, text: LEVEL_TEXT[level] };
 }
 
+/** Pure transition: a new scene always starts with both steps open. */
+export function changeCommunityPlaydate(
+  state: CommunityPlaydateState,
+  key: keyof CommunityPlaydateState,
+  value: string,
+): CommunityPlaydateState {
+  return key === "sceneId"
+    ? { sceneId: value, firstStep: "unselected", followUp: "unselected" }
+    : { ...state, [key]: value };
+}
+
 export function evaluateCommunityPlaydate(state: CommunityPlaydateState): CommunityPlaydateEvaluation {
   const scene = COMMUNITY_SCENES.find((s) => s.id === state.sceneId) ?? COMMUNITY_SCENES[0]!;
   const first = scene.firstSteps.find((o) => o.id === state.firstStep);
@@ -686,9 +697,13 @@ export function evaluateCommunityPlaydate(state: CommunityPlaydateState): Commun
     pill = `○ 2 / 2 gewählt: ${which} prüfen`;
     summary = `Beide Schritte sind gewählt. ${which} ${which === "Schritt 1 und 2" ? "passen" : "passt"} hier noch nicht gut.`;
   } else if (first || follow) {
+    const chosen = first ? 1 : 2;
     const open = first ? 2 : 1;
-    pill = `○ 1 / 2 gewählt: Schritt ${open} offen`;
-    summary = `Ein Schritt ist gewählt. Wähle noch Schritt ${open}.`;
+    const fits = firstOk || followOk;
+    pill = fits ? `○ Schritt ${chosen} passt, ${open} ist offen` : `○ Schritt ${chosen} prüfen, ${open} ist offen`;
+    summary = fits
+      ? `Schritt ${chosen} passt. Wähle noch Schritt ${open}.`
+      : `Schritt ${chosen} passt hier noch nicht gut. Ändere ihn und wähle auch Schritt ${open}.`;
   } else {
     pill = "○ Noch offen: Schritt 1 und 2";
     summary = "Lies die Szene und wähle zuerst Schritt 1, danach Schritt 2.";

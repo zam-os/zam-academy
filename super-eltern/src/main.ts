@@ -663,12 +663,16 @@ function bindLessonEvents(): void {
     });
   });
 
-  const selectFigurePart = (figId: string, partIdx: number) => {
+  const selectFigurePart = (figId: string, partIdx: number, el: HTMLElement) => {
     figureParts.set(figId, partIdx);
+    // The panel is redrawn, so keyboard focus moves to the same control in the new panel.
+    const selector = `${el.matches(".svg-hotspot") ? ".svg-hotspot" : "button"}[data-figure="${figId}"][data-part="${partIdx}"]`;
+    const hadFocus = document.activeElement === el;
     const panel = main.querySelector(".figure-panel");
     if (panel) {
       panel.outerHTML = renderFigure(figId, partIdx);
       bindFigureControls();
+      if (hadFocus) main.querySelector<HTMLElement>(selector)?.focus({ preventScroll: true });
     }
   };
 
@@ -676,11 +680,11 @@ function bindLessonEvents(): void {
     main.querySelectorAll<HTMLElement>("[data-figure][data-part]").forEach((el) => {
       const figId = el.dataset.figure ?? "";
       const partIdx = Number(el.dataset.part ?? 0);
-      el.addEventListener("click", () => selectFigurePart(figId, partIdx));
+      el.addEventListener("click", () => selectFigurePart(figId, partIdx, el));
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
-          selectFigurePart(figId, partIdx);
+          selectFigurePart(figId, partIdx, el);
         }
       });
     });

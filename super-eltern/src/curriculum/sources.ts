@@ -545,6 +545,11 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesetze-im-internet.de/sgb_8/__8a.html",
   },
   {
+    id: "sgb8-42",
+    label: "§ 42 SGB VIII — Inobhutnahme von Kindern und Jugendlichen",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__42.html",
+  },
+  {
     id: "sgb8-16",
     label: "§ 16 SGB VIII — Allgemeine Förderung der Erziehung in der Familie",
     url: "https://www.gesetze-im-internet.de/sgb_8/__16.html",
@@ -683,6 +688,11 @@ export const SOURCES: readonly SourceRef[] = [
     id: "hpm-krise",
     label: "Hilfe-Portal Sexueller Missbrauch — Hilfe in Krisen (112, 110, Krisendienste)",
     url: "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
+  },
+  {
+    id: "polizei-handeln",
+    label: "Polizeiliche Kriminalprävention — Bei Kindesmissbrauch handeln",
+    url: "https://www.polizei-beratung.de/themen-und-tipps/sexualdelikte/missbrauch-verhindern/handeln/",
   },
   {
     id: "hpm-praevention",
@@ -838,6 +848,6 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "Schutzauftrag des Jugendamts (§ 8a SGB VIII)",
-    "Bei gewichtigen Anhaltspunkten schätzen mehrere Fachkräfte die Gefährdung ein und bieten Hilfen an. Eine Inobhutnahme setzt dringende Gefahr voraus, wenn eine gerichtliche Entscheidung nicht abgewartet werden kann.",
+    "Bei gewichtigen Anhaltspunkten schätzen mehrere Fachkräfte die Gefährdung ein und bieten Hilfen an. In Obhut nehmen muss das Jugendamt ein Kind bei dringender Gefahr, wenn eine gerichtliche Entscheidung nicht abgewartet werden kann, und auch dann, wenn das Kind selbst darum bittet (§ 42 SGB VIII).",
   ],
 ];

@@ -130,7 +130,7 @@ describe("curriculum & German learner-text conventions", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(109);
+    expect(SOURCES.length).toBe(111);
     expect(TERMS.length).toBeGreaterThanOrEqual(32);
   });
 
@@ -329,8 +329,21 @@ describe("curriculum & German learner-text conventions", () => {
     for (const fact of ["Kein Kind kann sich alleine schützen", "Versprich nicht", "§ 8a SGB VIII", "1 bis 2 von 1 000"]) {
       expect(abuse).toContain(fact);
     }
+    expect(abuse).toContain("Auch wenn ein Kind selbst um Obhut bittet, muss das Jugendamt es aufnehmen (§ 42 SGB VIII)");
+    // Only the police guidance supports this advice, so the quiz must not credit the Hilfe-Portal alone.
+    expect(abuse).toContain("polizei-handeln");
+    expect(findLesson("elternnetzwerk-modernes-dorf")!.safetyNote!.body).toMatch(/^Denkst du daran.*sofort 112\./);
+    expect(help.takeaway).toMatch(/^Suizidgedanken oder Lebensgefahr: 112\. Akute Gewalt: 110\./);
+
     // Dead or redirecting sites must never return.
     for (const s of SOURCES) expect(s.url).not.toMatch(/trau-dich|vamv/);
+  });
+
+  it("does not give the quick check of the Stage 3 lessons away by answer length", () => {
+    const longest = LESSONS.filter((l) => l.lb >= 5).filter((l) =>
+      l.quiz.wrong.every((w) => w.length <= l.quiz.answer.length),
+    );
+    expect(longest.length).toBeLessThanOrEqual(2);
   });
 
   it("formats German decimals with comma and real minus sign", () => {
@@ -472,6 +485,8 @@ describe("coverage.json & cell.json contracts", () => {
     }
     const stepParentCard = bySlug.get("se-coparenting-1687b-stiefeltern")!;
     expect(stepParentCard.concept).toContain("Ehegatte eines allein sorgeberechtigten Elternteils");
+    const youthOfficeCard = bySlug.get("se-hilfen-jugendamt-8a")!;
+    expect(youthOfficeCard.sample_solution).toContain("wenn das Kind selbst um Obhut bittet (§ 42 SGB VIII)");
     const cochraneCard = bySlug.get("se-burnout-cochrane-dauer")!;
     expect(cochraneCard.concept).toContain("nach einem Jahr war nichts mehr nachweisbar");
   });

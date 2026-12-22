@@ -16,19 +16,19 @@ export const LB5_LESSONS: readonly Lesson[] = [
       "Ein modernes Dorf muss nicht groß sein. Eine Person, die du im Notfall anrufen kannst, und eine Familie, mit der du dich regelmäßig triffst, können im Alltag mehr tragen als eine Chatgruppe mit 40 Namen. Wer lieber wenige Menschen um sich hat, macht nichts falsch. Und wenn sich ein Kontakt nicht gut anfühlt, darfst du ihn freundlich auslaufen lassen.",
     ],
     takeaway:
-      "Gleicher Ort, Wiedersehen, kleine konkrete Einladung: So wächst ein Netz Schritt für Schritt. Offene Treffs sind kostenfrei und meist ohne Anmeldung, Eltern-Kind-Gruppen geben feste Gesichter. Zwei verlässliche Kontakte sind besser als viele lose.",
+      "Gleicher Ort, Wiedersehen, kleine konkrete Einladung: So wächst ein Netz Schritt für Schritt. Offene Treffs sind kostenfrei und meist ohne Anmeldung, Eltern-Kind-Gruppen geben feste Gesichter. Oft tragen zwei verlässliche Kontakte im Alltag mehr als viele lose.",
     safetyNote: {
       title: "Wenn Einsamkeit oder Erschöpfung zu schwer werden",
-      body: "Du musst nicht warten, bis ein Netzwerk steht. Die TelefonSeelsorge ist rund um die Uhr kostenfrei erreichbar (0800 111 0 111 oder 0800 111 0 222). Das Elterntelefon (0800 111 0 550) berät montags, mittwochs und freitags von 9 bis 17 Uhr sowie dienstags und donnerstags von 9 bis 19 Uhr. Eltern mit Kindern von 0 bis 3 Jahren finden über die Suche der Frühen Hilfen eine Anlaufstelle in ihrer Nähe.",
+      body: "Denkst du daran, nicht mehr leben zu wollen, oder könntest du dir oder deinem Kind etwas antun? Dann ruf sofort 112. In allen anderen Fällen gilt: Du musst nicht warten, bis ein Netzwerk steht. Die TelefonSeelsorge ist rund um die Uhr kostenfrei erreichbar (0800 111 0 111 oder 0800 111 0 222). Das Elterntelefon (0800 111 0 550) berät montags, mittwochs und freitags von 9 bis 17 Uhr sowie dienstags und donnerstags von 9 bis 19 Uhr. Eltern mit Kindern von 0 bis 3 Jahren finden über die Suche der Frühen Hilfen eine Anlaufstelle in ihrer Nähe.",
     },
     figureId: "contact-bridges",
     quiz: {
       question:
         "Kim ist mit Noah (4 Jahre) neu im Viertel und hat abends kaum noch Kraft. Welcher erste Schritt passt am besten?",
       answer:
-        "Einen festen Nachmittag pro Woche am selben Spielplatz oder in einem offenen Treff einplanen und beim Wiedersehen eine kleine Verabredung vorschlagen.",
+        "Einen festen Nachmittag am selben Spielplatz oder in einem offenen Treff einplanen und beim Wiedersehen klein einladen.",
       wrong: [
-        "Warten, bis die Wohnung fertig eingerichtet ist, und dann alle Kita-Familien zu einem großen Fest einladen.",
+        "Warten, bis die Wohnung fertig eingerichtet ist, und dann alle Familien aus Noahs Kita-Gruppe auf einmal zu einem großen Fest einladen.",
         "In möglichst viele Eltern-Chatgruppen eintreten und hoffen, dass sich daraus von allein Treffen ergeben.",
       ],
       explanation:
@@ -68,7 +68,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
           text: "Seit Wochen weint eine Mutter fast täglich und sagt: „Ich will niemanden sehen, ich schaffe nichts mehr.“",
           target: 3,
           feedback:
-            "Hier geht es um mehr als fehlende Kontakte. Anhaltende Niedergeschlagenheit gehört zu Hebamme, Praxis oder Beratungsstelle; die TelefonSeelsorge ist rund um die Uhr erreichbar.",
+            "Hier geht es um mehr als fehlende Kontakte. Anhaltende Niedergeschlagenheit gehört zu Hebamme, Praxis oder Beratungsstelle; die TelefonSeelsorge ist rund um die Uhr erreichbar. Bei Gedanken, nicht mehr leben zu wollen, gilt sofort 112.",
         },
         {
           text: "Ein Vater mit Zwillingen (6 Monate) hat am Vormittag ein freies Zeitfenster und will sich nicht vorher anmelden.",
@@ -135,7 +135,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
     title: "Kinderfreundschaften & Sozialkompetenz außerhalb von Kita und Schule",
     subtitle: "Erste Verabredungen, Streit unter Kindern und Raum für eigenes Spiel ohne Dauer-Regie",
     intro:
-      "Ob auf dem Spielplatz, im Hof oder zu Hause: Im freien Spiel mit anderen Kindern üben Kinder, Kontakt aufzunehmen, zu verhandeln und sich wieder zu vertragen. Du musst dabei weder Animateurin noch Schiedsrichter sein. Hilfreich ist, wenn du weißt, was in welchem Alter schon geht und wann du wirklich gebraucht wirst.",
+      "Ob auf dem Spielplatz, im Hof oder zu Hause: Im freien Spiel mit anderen Kindern üben Kinder, Kontakt aufzunehmen, zu verhandeln und sich wieder zu vertragen. Du musst dabei weder das Programm gestalten noch jeden Streit entscheiden. Hilfreich ist, wenn du weißt, was in welchem Alter schon geht und wann du wirklich gebraucht wirst.",
     paragraphs: [
       "Freundschaft entwickelt sich in Schritten (BIÖG): Mit einem oder zwei Jahren spielen Kinder meist noch nebeneinander und behalten sich dabei aufmerksam im Auge. Mit etwa drei Jahren können sie in der Regel selbst Kontakt knüpfen und erste, oft noch kurzlebige Freundschaften schließen. Gegen Ende des vierten Lebensjahres können sie sich erstmals vorstellen, dass andere etwas anders fühlen und denken als sie selbst; Freundschaften können nun Monate oder sogar Jahre halten. Das sind Orientierungswerte, keine Prüfungstermine.",
       "Streit gehört dazu. Das BIÖG empfiehlt, Kinder ihren Streit möglichst selbst austragen zu lassen und nur einzugreifen, wenn es wirklich nötig ist. Einige Regeln setzt du trotzdem durch: nicht mehrere gegen einen, nicht gegen Schwächere, keine harten oder spitzen Gegenstände, nicht an den Kopf treten und sofort aufhören, wenn jemand weint oder nicht mehr will. Wenn du eingreifst, dann ohne Vorwürfe: beide trösten, klären, was erlaubt ist, und eine möglichst einfache Lösung vorschlagen.",
@@ -155,9 +155,9 @@ export const LB5_LESSONS: readonly Lesson[] = [
       question:
         "Noah und Mila (beide 4 Jahre) streiten laut um eine Schaufel. Niemand schlägt, niemand weint. Was passt am besten zur Empfehlung des BIÖG?",
       answer:
-        "In der Nähe bleiben, den Kindern erst einmal Zeit für eine eigene Lösung geben und bei Schlägen, Tränen oder Überforderung eingreifen.",
+        "In der Nähe bleiben, Zeit für eine eigene Lösung geben und bei Schlägen, Tränen oder Überforderung eingreifen.",
       wrong: [
-        "Sofort dazwischengehen, herausfinden, wer angefangen hat, und dieses Kind für zehn Minuten auf die Bank setzen.",
+        "Sofort dazwischengehen, genau herausfinden, wer angefangen hat, und dieses Kind zur Strafe für zehn Minuten auf die Bank setzen.",
         "Die Verabredung sofort beenden, weil Streit in diesem Alter zeigt, dass die beiden Kinder nicht zusammenpassen.",
       ],
       explanation:
@@ -279,7 +279,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
       question:
         "Alex und Kim möchten sich dienstags und donnerstags beim Abholen ihrer Kinder abwechseln. Was macht den Tausch sicher und tragfähig?",
       answer:
-        "Abholberechtigung, Erreichbarkeit, Allergien und passende Kindersitze vorher klären, feste Tage vereinbaren und nach einigen Wochen kurz prüfen, ob es für beide passt.",
+        "Abholberechtigung, Erreichbarkeit, Allergien und Kindersitze klären, feste Tage vereinbaren und später kurz nachfragen.",
       wrong: [
         "Auf Kindersitze verzichten, weil der Weg nur drei Minuten dauert, und dafür jeden Morgen neu per Nachricht ausmachen, wer fährt.",
         "Jede Stunde genau aufschreiben und am Monatsende einen Ausgleich verlangen, damit niemand weniger leistet als der andere.",

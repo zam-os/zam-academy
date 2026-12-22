@@ -1343,7 +1343,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "3 · Hilfe holen",
         subtitle: "Beratung ist ein Recht, Schutz geht vor",
         detail:
-          "§ 17 SGB VIII gibt Müttern und Vätern Anspruch auf Beratung bei Partnerschaft, Trennung und Scheidung, § 18 denen, die allein für ein Kind sorgen. Bei akuter Gewalt gilt 110; 116 016 ist rund um die Uhr besetzt.",
+          "§ 17 SGB VIII gibt Müttern und Vätern Anspruch auf Beratung bei Partnerschaft, Trennung und Scheidung, § 18 denen, die allein für ein Kind sorgen. Bei akuter Gewalt gilt 110. Das Hilfetelefon Gewalt gegen Frauen (116 016) ist rund um die Uhr besetzt, das Hilfetelefon Gewalt an Männern (0800 1239900) zu festen Zeiten.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["coparenting-bridge"].ariaLabel)}">

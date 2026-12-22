@@ -1752,3 +1752,37 @@ footer {
     transition: none !important;
   }
 }
+
+/* Lab values as text: only where the scaled SVG labels become too small to read. */
+.lab-narrow-values {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .lab-narrow-values {
+    display: grid;
+    gap: 4px;
+    margin: 10px 0 0;
+    font-size: 0.9rem;
+  }
+
+  .lab-narrow-values div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px;
+  }
+
+  .lab-narrow-values dt {
+    margin: 0;
+    font-weight: 400;
+  }
+
+  .lab-narrow-values dd {
+    margin: 0;
+    font-weight: 700;
+    text-align: right;
+  }
+}
