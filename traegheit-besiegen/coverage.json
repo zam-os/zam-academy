@@ -5,10 +5,10 @@
   "source_audit": "docs/traegheit-besiegen-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "antrieb-erholung",
-  "stage": "Stufe 2: Lernbereiche 1 bis 4 (Version 0.1)",
-  "core_lessons": 16,
+  "stage": "Stufe 3: Vollausbau mit Lernbereich 1 bis 6 (Version 0.2)",
+  "core_lessons": 22,
   "optional_lessons": [],
-  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf. Lernbereiche 5 und 6 folgen in der dritten Ausbaustufe.",
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf. Rechtliche Hinweise sind keine Rechtsberatung.",
   "sources": [
     {
       "id": "gbund-notfall",
@@ -513,6 +513,186 @@
       "url": "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
       "title": "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "thoerel-2022",
+      "url": "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/97604",
+      "title": "Thörel, E., Pauls, N. & Göritz, A. S. (2022): The association of work-related extended availability with recuperation, well-being, life domain balance and work: A meta-analysis. Organizational Psychology Review 12(4), 387–427. DOI 10.1177/20413866221116309",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-2",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__2.html",
+      "title": "§ 2 Arbeitszeitgesetz: Begriffsbestimmungen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-5",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__5.html",
+      "title": "§ 5 Arbeitszeitgesetz: Ruhezeit",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-17",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__17.html",
+      "title": "§ 17 Arbeitszeitgesetz: Aufsichtsbehörde",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-18",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__18.html",
+      "title": "§ 18 Arbeitszeitgesetz: Nichtanwendung des Gesetzes",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bmas-arbeitszeit",
+      "url": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html",
+      "title": "Bundesministerium für Arbeit und Soziales: Regelungen zur Arbeitszeit",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "komnet-fahrzeit",
+      "url": "https://www.komnet.nrw.de/_sitetools/dialog/42640",
+      "title": "KomNet, Wissensdatenbank zum Arbeitsschutz des Landes Nordrhein-Westfalen, Dialog 42640: Gehört die Fahrzeit zur Ruhezeit?",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-2023",
+      "url": "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-349-22/",
+      "title": "Bundesarbeitsgericht, Urteil vom 23. August 2023, 5 AZR 349/22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "smit-2016",
+      "url": "https://www.bps.org.uk/research-digest/heres-simple-way-improve-your-worklife-boundaries",
+      "title": "Smit, B. W. (2016): Successfully leaving work at work: The self-regulatory underpinnings of psychological detachment. Journal of Occupational and Organizational Psychology 89(3), 493–514. DOI 10.1111/joop.12137 (Zusammenfassung der British Psychological Society)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "syrek-2017",
+      "url": "https://www.aerzteblatt.de/news/gruebeln-ueber-berufliche-aufgaben-verursacht-schlafprobleme-f2b63af0-5890-491d-b3ea-b8bc1023c5e5",
+      "title": "Syrek, C. J. et al. (2017): Zeigarnik’s sleepless nights: How unfinished tasks at the end of the week impair employee sleep on the weekend through rumination. Journal of Occupational Health Psychology 22(2), 225–238. DOI 10.1037/ocp0000031 (Bericht des Deutschen Ärzteblatts)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "iqwig-schlaf",
+      "url": "https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html",
+      "title": "IQWiG, gesundheitsinformation.de: Schlafprobleme und Schlafstörungen (Insomnie)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nauts-2016",
+      "url": "https://www.ehps.net/ehp/index.php/contents/article/view/1935",
+      "title": "Nauts, S. et al. (2016): A typology of bedtime procrastinators. European Health Psychologist 18 (Supplement), Kurzfassung eines Vortrags",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schmidt-2023-lehrkraefte",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879815/",
+      "title": "Schmidt, L. I., Steenbock, L. M. & Sieverding, M. (2023): Improving Sleep Among Teachers: an Implementation-Intention Intervention. International Journal of Behavioral Medicine 30, 49–61. DOI 10.1007/s12529-022-10069-7",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schmidt-2023-mcii",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492430/",
+      "title": "Schmidt, L. I. et al. (2023): Effects of mental contrasting on sleep and associations with stress: A randomized controlled trial. Journal of Health Psychology 28, 1057–1071. DOI 10.1177/13591053231159168",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "stgb-315c",
+      "url": "https://www.gesetze-im-internet.de/stgb/__315c.html",
+      "title": "§ 315c Strafgesetzbuch: Gefährdung des Straßenverkehrs",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "singh-2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "title": "Singh, B. et al. (2024): Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare 12(23), 2488. DOI 10.3390/healthcare12232488",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gardner-2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+      "title": "Gardner, B., Lally, P. & Wardle, J. (2012): Making health habitual: the psychology of ‘habit-formation’ and general practice. British Journal of General Practice 62(605), 664–666. DOI 10.3399/bjgp12X659466",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "fritz-2010",
+      "url": "https://digitalcommons.usf.edu/psy_facpub/729/",
+      "title": "Fritz, C. et al. (2010): The weekend matters: Relationships between stress recovery and affective experiences. Journal of Organizational Behavior 31(8), 1137–1162. DOI 10.1002/job.672",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "grant-2025",
+      "url": "https://news.uga.edu/vacations-are-good-for-employees/",
+      "title": "Grant, R. S., Buchanan, B. E. & Shockley, K. M. (2025): I need a vacation: A meta-analysis of vacation and employee well-being. Journal of Applied Psychology 110(7), 887–905. DOI 10.1037/apl0001262 (Bericht der University of Georgia)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "burlg-3",
+      "url": "https://www.gesetze-im-internet.de/burlg/__3.html",
+      "title": "§ 3 Bundesurlaubsgesetz: Dauer des Urlaubs",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dai-2014",
+      "url": "https://anderson-review.ucla.edu/milestones/",
+      "title": "Dai, H., Milkman, K. L. & Riis, J. (2014): The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10), 2563–2582. DOI 10.1287/mnsc.2014.1901 (Zusammenfassung der UCLA Anderson Review)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "panagioti-2017",
+      "url": "https://www.manchester.ac.uk/about/news/new-research-suggests-doctors-burnout-should-be-treated-as-organisation-wide-problem/",
+      "title": "Panagioti, M. et al. (2017): Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Internal Medicine 177(2), 195–205. DOI 10.1001/jamainternmed.2016.7674 (Bericht der University of Manchester)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-1",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__1.html",
+      "title": "§ 1 Arbeitsschutzgesetz: Zielsetzung und Anwendungsbereich",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-2",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__2.html",
+      "title": "§ 2 Arbeitsschutzgesetz: Begriffsbestimmungen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-5",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__5.html",
+      "title": "§ 5 Arbeitsschutzgesetz: Beurteilung der Arbeitsbedingungen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-16",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__16.html",
+      "title": "§ 16 Arbeitsschutzgesetz: Besondere Unterstützungspflichten",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-17",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__17.html",
+      "title": "§ 17 Arbeitsschutzgesetz: Rechte der Beschäftigten",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbmedvv-5a",
+      "url": "https://www.gesetze-im-internet.de/arbmedvv/__5a.html",
+      "title": "§ 5a Verordnung zur arbeitsmedizinischen Vorsorge: Wunschvorsorge",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb9-167",
+      "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__167.html",
+      "title": "§ 167 Neuntes Buch Sozialgesetzbuch: Prävention",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb5-20",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "title": "§ 20 Fünftes Buch Sozialgesetzbuch: Primäre Prävention und Gesundheitsförderung",
+      "checked": "2026-12-22"
     }
   ],
   "rows": [
@@ -703,6 +883,78 @@
         "menschen-hobby-sinn"
       ],
       "evidence": "Die erste Schreibaufgabe übt eine Liste mit Bausteinen für fünf Minuten, zwanzig Minuten und eine Stunde. Verabredungen trifft man außerhalb der App.",
+      "status": "supported"
+    },
+    {
+      "lb": 5,
+      "competence": "Du planst einen kurzen Übergang, regelst Erreichbarkeit und prüfst die elf Stunden Ruhezeit nach § 5 ArbZG mit den wichtigsten Ausnahmen",
+      "lessons": [
+        "feierabend-uebergang"
+      ],
+      "evidence": "Schaubild mit Tor und maßstäblicher Ruhezeit; Hauptlabor 5 (Feierabend-, Ruhezeit- & Heimweg-Planer mit zwei Fällen und zwei getrennten Balken); Hinweis, für wen das Gesetz gilt; Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du triffst im Betrieb eine Absprache zur Erreichbarkeit",
+      "lessons": [
+        "feierabend-uebergang"
+      ],
+      "evidence": "Die Lektion gibt drei Fragen für das Team vor, die Werkstatt übt die Unterscheidung an sechs Fällen. Die Absprache selbst findet im Betrieb statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 5,
+      "competence": "Du notierst zu jeder offenen Aufgabe den nächsten Schritt mit Zeitpunkt und unterscheidest Lösen von Grübeln",
+      "lessons": [
+        "offene-aufgaben-gruebeln"
+      ],
+      "evidence": "Schaubild Gedanken-Parkplatz mit drei geparkten Sachen; Schutzhinweis bei anhaltendem Grübeln; Fallzuordnung lösen, grübeln, geparkt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du erkennst drei Muster des späten Zubettgehens, wählst eine passende Gegenmaßnahme und triffst bei Müdigkeit am Steuer die sichere Entscheidung",
+      "lessons": [
+        "zubettgehen-sekundenschlaf"
+      ],
+      "evidence": "Schaubild mit drei maßstäblichen Abenden und der Entscheidung am Steuer; Schutzhinweis; Fallzuordnung nach Muster; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du koppelst eine kleine Erholungs-Handlung an einen festen Auslöser, legst für schlechte Tage eine Minimalversion fest und machst nach einem Aussetzer ohne Alles-oder-nichts-Denken weiter",
+      "lessons": [
+        "gewohnheiten-schlechte-tage"
+      ],
+      "evidence": "Schaubild Gewohnheitskurve mit Aussetzer und schwerer Woche (gezeichnetes Muster ohne Messwerte); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du trägst Erholung und Puffer zuerst in die Woche ein und planst nach einer Phase voller Scheinerholung einen konkreten Neustart",
+      "lessons": [
+        "wochenrhythmus-neustart"
+      ],
+      "evidence": "Schaubild Wochenplan mit Erholung, Pflichten, Puffer und Neustart; Reihenfolge-Werkstatt mit fünf Schritten; zwei Schreibaufgaben; 4 ZAM-Karten. Die Reihenfolge ist Erholung, Pflichten, Puffer.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du unterscheidest eigene Stellschrauben von Aufgaben des Arbeitgebers, kennst Gefährdungsbeurteilung, Vorschlags- und Beschwerderecht und Wunschvorsorge und bereitest ein Gespräch vor",
+      "lessons": [
+        "belastung-senken-rechte"
+      ],
+      "evidence": "Schaubild Treppe mit Geländer und Gefahrenstreifen; Hauptlabor 6 (Belastungs-Waage & Wochen-Planer für Kim und Toni); Hinweis, für wen das Gesetz gilt; Fallzuordnung nach Zuständigkeit; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du führst das Gespräch über deine Belastung",
+      "lessons": [
+        "belastung-senken-rechte"
+      ],
+      "evidence": "Die zweite Schreibaufgabe übt vier Zeilen zur Vorbereitung und die Schritte danach. Das Gespräch selbst findet im Betrieb statt.",
       "status": "supported"
     }
   ]

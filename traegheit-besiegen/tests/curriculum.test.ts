@@ -15,6 +15,7 @@ import {
 } from "../src/curriculum";
 import { FIGURES, renderFigure } from "../src/figures";
 import { LAB_REFS } from "../src/labs";
+import { HABIT_DAYS, habitCurve } from "../src/figures/lb6";
 import type { Lesson } from "../src/model/types";
 import { FRICTION_TASKS } from "../src/models/friction-lab";
 import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
@@ -58,6 +59,12 @@ const PINNED_IDS = [
   "pausen-mikropausen",
   "bewegung-natur",
   "menschen-hobby-sinn",
+  "feierabend-uebergang",
+  "offene-aufgaben-gruebeln",
+  "zubettgehen-sekundenschlaf",
+  "gewohnheiten-schlechte-tage",
+  "wochenrhythmus-neustart",
+  "belastung-senken-rechte",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
@@ -98,15 +105,17 @@ const expectInOrder = (text: string, parts: readonly string[]): void => {
 };
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 16 semantic lesson IDs (LB 1 to LB 4) and attaches the 6 main labs", () => {
+  it("pins all 22 semantic lesson IDs (LB 1 to LB 6) and attaches the 8 main labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(16);
-    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
+    expect(CORE_LESSONS).toHaveLength(22);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6]);
     expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
       [1, "etappe-1", "Erschöpfung verstehen"],
       [2, "etappe-2", "Anfangen statt aufschieben"],
       [3, "etappe-3", "Scheinerholung erkennen"],
       [4, "etappe-4", "Echte Erholung"],
+      [5, "etappe-5", "Feierabend & Abend"],
+      [6, "etappe-6", "Stabil bleiben & Belastung senken"],
     ]);
     expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual([
       "recovery-model",
@@ -115,6 +124,8 @@ describe("curriculum & German learner-text conventions", () => {
       "if-then-plan",
       "media-friction",
       "recovery-mix",
+      "rest-planner",
+      "load-balance",
     ]);
   });
 
@@ -249,6 +260,10 @@ describe("safety and honesty of the content", () => {
       "serien-spiele-schlusspunkt",
       "feierabend-alkohol",
       "bewegung-natur",
+      "feierabend-uebergang",
+      "offene-aufgaben-gruebeln",
+      "zubettgehen-sekundenschlaf",
+      "belastung-senken-rechte",
     ]);
   });
 
@@ -282,13 +297,22 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart in the lessons on recovery", () => {
     const claims = LESSONS.filter((l) => l.lb >= 3).flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
     const kindsOf = (id: string) => new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind));
-    for (const id of ["valkenburg-2022", "collins-2014", "bennett-2018", "tenbrummelhuis-2012", "white-2019", "mak-2023", "sharif-2021"]) {
+    for (const id of ["valkenburg-2022", "collins-2014", "bennett-2018", "tenbrummelhuis-2012", "white-2019", "mak-2023", "sharif-2021", "wendsche-2017", "aeon-2021", "grant-2025", "dai-2014", "lally-2010"]) {
       expect([...kindsOf(id)], id).toEqual(["association"]);
     }
-    for (const id of ["schaffner-2025", "allcott-2022", "gruening-2023", "stothart-2015", "loy-2013", "wender-2022", "kaner-2018"]) {
+    for (const id of ["schaffner-2025", "allcott-2022", "gruening-2023", "stothart-2015", "loy-2013", "wender-2022", "kaner-2018", "scullin-2018", "schmidt-2023-lehrkraefte", "schmidt-2023-mcii", "panagioti-2017"]) {
       expect([...kindsOf(id)], id).toEqual(["experiment"]);
     }
     expect(textOf("medien-erholung-oder-flucht")).toMatch(/Die meisten fanden den behaupteten Unterschied nicht/);
+    // Studies that also back a piece of advice: what they found is still labelled as what it is.
+    for (const id of ["thoerel-2022", "syrek-2017", "kroese-2014", "singh-2024", "fritz-2010"]) {
+      expect([...kindsOf(id)].sort(), id).toEqual(["association", "recommendation"]);
+    }
+    for (const id of ["smit-2016", "masicampo-2011"]) expect([...kindsOf(id)].sort(), id).toEqual(["experiment", "recommendation"]);
+    // Laws and rulings, interviews and practice articles carry advice, never a measured effect.
+    for (const id of ["arbzg-5", "arbzg-7", "arbzg-17", "bag-2023", "nauts-2019", "nauts-2016", "arbschg-4", "arbschg-5", "arbschg-16", "arbschg-17", "stgb-315c"]) {
+      expect([...kindsOf(id)], id).toEqual(["recommendation"]);
+    }
     // A model built from collected theories is no measured association.
     expect([...kindsOf("newman-2014")]).toEqual(["recommendation"]);
     const phone = textOf("smartphone-umgebung");
@@ -309,7 +333,7 @@ describe("safety and honesty of the content", () => {
     expectInOrder(lesson.takeaway, ["Leg das Ende vorher fest", "automatische Wiedergabe aus"]);
   });
 
-  it("pins the solutions of the eight workshops of LB 3 and LB 4", () => {
+  it("pins the solutions of the workshops from LB 3 on", () => {
     const solutions = Object.fromEntries(LESSONS.filter((l) => l.lb >= 3).map((l) => [l.id, l.workshop.entries.map((e) => e.target).join("")]));
     expect(solutions).toEqual({
       "medien-erholung-oder-flucht": "001122",
@@ -320,6 +344,12 @@ describe("safety and honesty of the content", () => {
       "pausen-mikropausen": "001122",
       "bewegung-natur": "011233",
       "menschen-hobby-sinn": "001223",
+      "feierabend-uebergang": "001122",
+      "offene-aufgaben-gruebeln": "001122",
+      "zubettgehen-sekundenschlaf": "001122",
+      "gewohnheiten-schlechte-tage": "001122",
+      "wochenrhythmus-neustart": "01234",
+      "belastung-senken-rechte": "001122",
     });
   });
 
@@ -375,6 +405,76 @@ describe("safety and honesty of the content", () => {
     const adhd = findLesson("aufschieben-gefuehle")!.safetyNotes![0]!.body;
     expect(adhd).toMatch(/seit der Kindheit/);
     expect(adhd).toMatch(/Eine Diagnose stellst nicht du/);
+  });
+
+  it("states the rest period with its exceptions and never claims a certain violation", () => {
+    const text = textOf("feierabend-uebergang");
+    expect(text).toMatch(/liegt in der Regel eine ununterbrochene Ruhezeit von mindestens elf Stunden/);
+    expect(findLesson("feierabend-uebergang")!.takeaway).toMatch(/in der Regel elf Stunden.*Ausnahme/s);
+    expectInOrder(text, ["um bis zu eine Stunde kürzer", "innerhalb von vier Wochen oder eines Kalendermonats", "mindestens zwölf Stunden", "Tarifverträge", "bis zu zwei Stunden", "Betriebs- oder Personalrat"]);
+    expect(text).toMatch(/Weg zwischen Wohnung und Betrieb gehört grundsätzlich zur Ruhezeit/);
+    expect(text).toContain("Entschieden wurde nur über das Lesen.");
+    expect(text).toMatch(/Ob die Erreichbarkeit die Ursache ist, lässt sich daran nicht ablesen/);
+    expect(findLesson("feierabend-uebergang")!.safetyNotes![0]!.body).toMatch(/Beamtinnen und Beamte haben eigene Regeln.*Jugendarbeitsschutzgesetz.*keine Rechtsberatung/s);
+    // The word appears only where the learner is asked not to jump to it.
+    for (const [context] of everything.matchAll(/[^.?!\n]*Verstoß[^.?!\n]*/g)) expect(context).toMatch(/ohne vorschnell|statt eines sicheren/);
+  });
+
+  it("does the arithmetic of Toni's night right wherever it appears", () => {
+    const text = textOf("feierabend-uebergang");
+    expect(24 - 21.5 + 8.5).toBe(11);
+    expect(24 - 21.5 + 6).toBe(8.5);
+    expect(text).toContain("sind elf Stunden um 8:30 Uhr um");
+    expect(text).toContain("Bei 45 Minuten je Strecke bleiben von elf Stunden also neuneinhalb");
+    expect(findLesson("feierabend-uebergang")!.tasks[2].model).toMatch(/achteinhalb Stunden Ruhezeit.*zweimal 45 Minuten Weg ab, bleiben sieben Stunden/s);
+    const card = cell.atoms.flatMap((a) => a.practice_items).find((i) => i.slug === "tb-feierabend-heimweg")!;
+    expect(card.sample_solution).toBe("Bei elf Stunden Ruhezeit und zweimal 45 Minuten Weg bleiben neuneinhalb Stunden.");
+  });
+
+  it("never lets a sleepy driver go on, in any part of the lesson on late bedtimes", () => {
+    const lesson = findLesson("zubettgehen-sekundenschlaf")!;
+    const note = `${lesson.safetyNotes![0]!.title} ${lesson.safetyNotes![0]!.body}`;
+    expectInOrder(note, ["sofort sicher anhalten", "10 bis 20 Minuten schlafen", "noch schläfrig", "gibst du die Fahrt ab"]);
+    expectInOrder(lesson.paragraphs[4]!.text, ["nächsten sicheren Platz", "10 bis 20 Minuten", "noch schläfrig", "gibst die Fahrt ab", "Offene Fenster und laute Musik helfen nicht"]);
+    expect(lesson.quiz.answer).toMatch(/^Nicht weiterfahren/);
+    expect(lesson.takeaway).toMatch(/hältst du sofort sicher an/);
+    expectInOrder(lesson.tasks[2].model, ["Fenster verhindert keinen Sekundenschlaf", "fährt heute nicht selbst", "sicheren Platz anhalten", "die Fahrt abgeben"]);
+    expect(textOf(lesson.id)).toMatch(/Nicht jede kurze Nacht ist aber selbst gemacht/);
+    expect(textOf(lesson.id)).toMatch(/mindestens drei Nächten pro Woche und länger als einen Monat/);
+    expect(textOf(lesson.id)).toContain("Die Belege sind gemischt.");
+  });
+
+  it("names no fixed number of days for habits and keeps to what the study on missed days measured", () => {
+    const text = textOf("gewohnheiten-schlechte-tage");
+    expect(text).toContain("zwischen 4 und 335 Tagen");
+    expect(text).toContain("Eine feste Zahl, nach der es klappt, gibt es nicht.");
+    expect(text).toMatch(/eine verpasste Gelegenheit dem Aufbau der Gewohnheit nicht wesentlich/);
+    expect(findLesson("gewohnheiten-schlechte-tage")!.tasks[2].model).toContain("Zwei Wochen sind länger als das, was die Studie untersucht hat");
+    // The household package already asks for these; here they are only repeated in the text.
+    const questions = cell.atoms.slice(16).flatMap((a) => a.practice_items.map((i) => `${i.question} ${i.concept}`)).join(" ");
+    expect(questions).not.toMatch(/335|Wie lange dauert|Monatserst|0,65|Benachrichtigung/);
+  });
+
+  it("plans recovery first, then duties, then a buffer, in every part of the week lesson", () => {
+    const lesson = findLesson("wochenrhythmus-neustart")!;
+    const steps = [...lesson.workshop.entries].sort((a, b) => a.target - b.target).map((e) => e.text);
+    expectInOrder(steps.join(" "), ["Erholung eintragen", "Arbeit, Schule", "Puffer", "Tablet in die Küche", "Toni anrufen"]);
+    expectInOrder(lesson.paragraphs[0]!.text, ["zuerst zwei Zeiten für Erholung", "danach Arbeit und Pflichten", "zum Schluss einen Puffer"]);
+    expectInOrder(lesson.takeaway, ["zuerst die Erholung", "dann die Pflichten", "dann einen Puffer"]);
+    expectInOrder(lesson.tasks[1].model, ["Zuerst trägt Toni die Erholung ein", "Dann kommen die vier Spätdienste", "Puffer"]);
+    const card = cell.atoms.flatMap((a) => a.practice_items).find((i) => i.slug === "tb-woche-reihenfolge")!;
+    expect(card.concept).toBe("Erst Erholung, dann Pflichten, zum Schluss einen Puffer.");
+    expect(textOf(lesson.id)).toMatch(/24 Werktage Urlaub im Jahr sind das gesetzliche Minimum, das sind vier Wochen/);
+  });
+
+  it("puts the employer first and keeps the order of complaint, authority and immediate danger", () => {
+    const lesson = findLesson("belastung-senken-rechte")!;
+    expectInOrder(lesson.paragraphs[2]!.text, ["nach dem Arbeitsschutzgesetz zuerst bei ihm", "Hilft er nicht ab", "Arbeitsschutzbehörde", "Nachteile dürfen dir daraus nicht entstehen", "unmittelbare erhebliche Gefahr", "sofort", "Pflicht"]);
+    expectInOrder(lesson.paragraphs[3]!.text, ["Auf deinen Wunsch", "in der Regel", "länger als sechs Wochen", "nur, wenn du zustimmst", "Eine Entlastung ersetzen sie nicht"]);
+    expect(lesson.paragraphs[1]!.text).toMatch(/an der Quelle bekämpfen.*erst danach.*auch seelisch/s);
+    expectInOrder(lesson.tasks[2].model, ["Beispiel:", "Folge:", "Vorschlag:", "Termin:", "Betriebsrat", "Arbeitsschutzbehörde"]);
+    expect(lesson.safetyNotes![0]!.body).toMatch(/auch für Beamtinnen und Beamte.*Beamtenrecht.*Hausangestellte in privaten Haushalten.*keine Rechtsberatung/s);
+    expect(lesson.safetyNotes![1]!.body).toMatch(/Hausarztpraxis/);
   });
 
   it("repeats none of the claims the concept rules out", () => {
@@ -435,6 +535,45 @@ describe("safety and honesty of the content", () => {
     expect(rem[1]![0]![0]).toBeLessThan(rem[2]![0]![0]);
     expect(night.replace(/<[^>]*>/g, " ")).not.toMatch(/\d+ Minuten/);
   });
+
+  it("draws rest periods, evenings and the habit curve to scale", () => {
+    const rects = (id: string, attr: string) =>
+      [...renderFigure(id, 0).matchAll(new RegExp(`<rect ${attr}="([\\d.]+)" x="([\\d.]+)"[^>]*? width="([\\d.]+)"`, "g"))].map((m) => [Number(m[1]), Number(m[2]), Number(m[3])] as const);
+    const [[hours, x0, width]] = rects("after-work-gate", "data-rest-hours") as [readonly [number, number, number]];
+    const px = width / hours;
+    expect(hours).toBe(11);
+    const ways = rects("after-work-gate", "data-way-hours");
+    expect(ways.map(([h, x, w]) => [h, w / px, (x - x0) / px])).toEqual([[0.75, 0.75, 0], [0.75, 0.75, 10.25]]);
+    const shift = /data-next-shift="([\d.]+)" x1="([\d.]+)"/.exec(renderFigure("after-work-gate", 0))!;
+    expect((Number(shift[2]) - x0) / px).toBeCloseTo(Number(shift[1]), 5);
+    const rules = rects("after-work-gate", "data-rule-hours");
+    expect(rules.map(([h]) => h)).toEqual([11, 10, 9]);
+    for (const [h, , w] of rules) expect(w / h).toBeCloseTo(18, 5);
+
+    const evening = "late-bedtime-and-drive";
+    const late = rects(evening, "data-late-hours");
+    expect(late.map(([h]) => h)).toEqual([1.5, 2, 2]);
+    for (const [h, , w] of [...late, ...rects(evening, "data-own-time")]) expect(w / h).toBeCloseTo(38, 5);
+
+    const curve = habitCurve(HABIT_DAYS);
+    expect(curve).toHaveLength(HABIT_DAYS.length);
+    const missed = HABIT_DAYS.indexOf("m");
+    expect([...HABIT_DAYS].filter((d) => d === "m")).toHaveLength(1);
+    // The missed day adds nothing and takes nothing away; every other day adds a little.
+    curve.forEach((v, i) => {
+      if (i === 0) return;
+      if (i === missed) expect(v).toBe(curve[i - 1]);
+      else expect(v).toBeGreaterThan(curve[i - 1]!);
+    });
+    expect(renderFigure("habit-curve", 0).match(/data-day="k"/g)).toHaveLength([...HABIT_DAYS].filter((d) => d === "k").length);
+    expect(renderFigure("habit-curve", 0).replace(/<[^>]*>/g, " ")).not.toMatch(/\d+ (Tage|Wochen)/);
+
+    const week = renderFigure("week-grid", 0);
+    expect(["recovery", "buffer", "restart"].map((slot) => week.match(new RegExp(`data-slot="${slot}"`, "g"))!.length)).toEqual([2, 1, 1]);
+    const steps = rects("load-stairs", "data-step-height").map(([h]) => h);
+    expect([...steps].sort((a, b) => a - b)).toEqual(steps);
+    expect(new Set(steps).size).toBe(steps.length);
+  });
 });
 
 describe("coverage.json & cell.json contracts", () => {
@@ -454,9 +593,9 @@ describe("coverage.json & cell.json contracts", () => {
     expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
   });
 
-  it("has 16 atoms with 4 cards each, 80 independent ULIDs and valid curricula", () => {
+  it("has 22 atoms with 4 cards each, 110 independent ULIDs and valid curricula", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.2");
+    expect(cell.version).toBe("2026.12.3");
     expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `tb-${id}`));
     const seenIds = new Set<string>();
     const entropy = new Set<string>();
@@ -507,9 +646,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     });
     expect(cell).not.toHaveProperty("retired_items");
-    expect(seenIds.size).toBe(80);
-    expect(entropy.size).toBe(80);
-    expect(slugs.size).toBe(64);
+    expect(seenIds.size).toBe(110);
+    expect(entropy.size).toBe(110);
+    expect(slugs.size).toBe(88);
   });
 
   it("keeps the safety cards exact and free of phone numbers that can change", () => {
@@ -518,6 +657,11 @@ describe("coverage.json & cell.json contracts", () => {
     expect(bySlug.get("tb-warnzeichen-sekundenschlaf")!.concept).toBe("Sofort sicher anhalten und 10 bis 20 Minuten schlafen.");
     expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.concept).toMatch(/zwei Wochen/);
     expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.sample_solution).toMatch(/noch keine Diagnose/);
+    expect(bySlug.get("tb-bett-noch-schlaefrig")!.concept).toBe("Nicht weiterfahren und die Fahrt abgeben.");
+    expect(bySlug.get("tb-feierabend-elf-stunden")!.question).toContain("in der Regel");
+    expect(bySlug.get("tb-feierabend-elf-stunden")!.sample_solution).toMatch(/Ausnahmen mit Ausgleich möglich/);
+    expect(bySlug.get("tb-last-beschwerde")!.question).toContain("sieht das Arbeitsschutzgesetz vor");
+    expect(bySlug.get("tb-last-beschwerde")!.sample_solution).toMatch(/nicht abhilft.*unmittelbare erhebliche Gefahr meldest du sofort/s);
     expect(cardTexts.join(" ")).not.toMatch(/0800|01806|0221|116 ?1\d\d/);
   });
 

@@ -3,11 +3,20 @@ import { LB1_LESSONS } from "./lb1-erschoepfung";
 import { LB2_LESSONS } from "./lb2-anfangen";
 import { LB3_LESSONS } from "./lb3-scheinerholung";
 import { LB4_LESSONS } from "./lb4-echte-erholung";
+import { LB5_LESSONS } from "./lb5-feierabend";
+import { LB6_LESSONS } from "./lb6-stabil-bleiben";
 import { SOURCES, STUDIES_WITHOUT_PAGE } from "./sources";
 
 export { EDITORIAL_DATE, HELPLINES, SOURCES, STAGES, STUDIES_WITHOUT_PAGE, TERMS } from "./sources";
 
-export const LESSONS: readonly Lesson[] = [...LB1_LESSONS, ...LB2_LESSONS, ...LB3_LESSONS, ...LB4_LESSONS];
+export const LESSONS: readonly Lesson[] = [
+  ...LB1_LESSONS,
+  ...LB2_LESSONS,
+  ...LB3_LESSONS,
+  ...LB4_LESSONS,
+  ...LB5_LESSONS,
+  ...LB6_LESSONS,
+];
 
 export const CORE_LESSONS: readonly Lesson[] = LESSONS;
 

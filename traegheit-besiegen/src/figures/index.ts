@@ -2,6 +2,8 @@ import { esc } from "../workshop";
 import { arrow, badge, type FigureDef, FILL, glyph, hotspot, lines, person, svg } from "./kit";
 import { LB3_FIGURES } from "./lb3";
 import { LB4_FIGURES } from "./lb4";
+import { LB5_FIGURES } from "./lb5";
+import { LB6_FIGURES } from "./lb6";
 
 export { arrow, type FigureDef, type FigurePart, glyph, type GlyphName, person } from "./kit";
 
@@ -499,6 +501,8 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
   },
   ...LB3_FIGURES,
   ...LB4_FIGURES,
+  ...LB5_FIGURES,
+  ...LB6_FIGURES,
 };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {

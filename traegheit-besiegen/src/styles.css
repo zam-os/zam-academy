@@ -371,6 +371,14 @@ main {
   --stage-hue: 148;
 }
 
+[data-lb="5"] {
+  --stage-hue: 268;
+}
+
+[data-lb="6"] {
+  --stage-hue: 186;
+}
+
 [data-lb] {
   --accent: hsl(var(--stage-hue) 74% 27%);
   --accent-soft: hsl(var(--stage-hue) 52% 93%);

@@ -23,6 +23,19 @@ import {
   IMMEDIATE_OPTIONS,
 } from "./models/help-lab";
 import {
+  changeLoad,
+  evaluateLoad,
+  LOAD_INITIAL,
+  LOAD_PERSONS,
+  type LoadPerson,
+  type LoadState,
+  pointsOf,
+  pointsText,
+  type RecoveryKey,
+  TARGETS,
+  type TaskKey,
+} from "./models/load-lab";
+import {
   changeMedia,
   evaluateMedia,
   EVENINGS,
@@ -68,6 +81,21 @@ import {
   type RecoveryResult,
   type RecoveryState,
 } from "./models/recovery-lab";
+import {
+  changeRest,
+  clock,
+  evaluateRest,
+  hoursText,
+  LEGAL_REST,
+  REST_CASES,
+  REST_INITIAL,
+  REST_LIMITS,
+  type RestCase,
+  type RestEvaluation,
+  type RestKey,
+  type RestState,
+  restText,
+} from "./models/rest-lab";
 import { EVIDENCE, refsHtml } from "./refs";
 import { esc } from "./workshop";
 
@@ -78,6 +106,8 @@ export interface AllLabStates {
   plan: PlanState;
   media: MediaState;
   mix: MixState;
+  rest: RestState;
+  load: LoadState;
   /** Reached goal ids per lab, kept across case switches and separate from the live verdict. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -90,6 +120,8 @@ export function initialLabStates(): AllLabStates {
     plan: { ...PLAN_INITIAL },
     media: { ...MEDIA_INITIAL },
     mix: { ...MIX_INITIAL },
+    rest: { ...REST_INITIAL },
+    load: { ...LOAD_INITIAL },
     reachedGoals: {
       "recovery-model": new Set<string>(),
       "help-guide": new Set<string>(),
@@ -97,6 +129,8 @@ export function initialLabStates(): AllLabStates {
       "if-then-plan": new Set<string>(),
       "media-friction": new Set<string>(),
       "recovery-mix": new Set<string>(),
+      "rest-planner": new Set<string>(),
+      "load-balance": new Set<string>(),
     },
   };
 }
@@ -109,6 +143,8 @@ export const LAB_REFS: Readonly<Record<LabKind, readonly string[]>> = {
   "if-then-plan": ["sheeran-2025", "wang-2021", "dalton-2012"],
   "media-friction": MEDIA_GROUPS.flatMap((g) => g.options.flatMap((o) => o.refs)),
   "recovery-mix": ["sonnentag-fritz-2007", "bennett-2018", "tenbrummelhuis-2012"],
+  "rest-planner": ["arbzg-5", "arbzg-7", "arbzg-17", "komnet-fahrzeit", "thoerel-2022", "dvr-hellwach", "dguv-muedigkeit"],
+  "load-balance": ["arbschg-4", "arbschg-17", "who-arbeit", "panagioti-2017"],
 };
 
 interface Goal {
@@ -850,6 +886,241 @@ function mixHtml(state: MixState, live: LiveSlots): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 5 · rest period, message and way home
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** One hour in pixels; the axis runs from 16:00 to 12:00 of the next day. */
+const REST_PX = 32;
+const REST_X0 = 25;
+const REST_AXIS = 20;
+const restX = (hours: number): number => REST_X0 + hours * REST_PX;
+
+const restCards = (ev: RestEvaluation): readonly { readonly title: string; readonly text: string; readonly glyph: GlyphName; readonly level: Level | null }[] => [
+  {
+    title: "Nachricht am Abend",
+    text: ev.messageAt === null ? "keine" : `um ${clock(ev.messageAt)}`,
+    glyph: "phone",
+    level: ev.messageAt === null ? "ok" : "caution",
+  },
+  {
+    title: ev.scene.topic,
+    text: ev.option?.short ?? "noch offen",
+    glyph: ev.scene.id === "toni" ? "moon" : "work",
+    level: !ev.option ? null : ev.option.id === "drive" ? "hazard" : ev.option.id === "open" ? "caution" : "ok",
+  },
+];
+
+function restSvg(state: RestState): string {
+  const ev = evaluateRest(state);
+  const [from, to] = [restX(ev.endAt), restX(ev.startAt)];
+  const legal = restX(ev.endAt + LEGAL_REST);
+  const wayPx = (ev.ways / 2) * REST_PX;
+  const mark = ev.messageAt === null ? null : restX(ev.messageAt);
+  const work = (x: number, w: number, y: number): string =>
+    `<rect x="${x}" y="${y}" width="${w}" height="30" rx="4" class="svg-track"/>`;
+  const end = restX(REST_AXIS);
+
+  return (
+    svgFrame(
+      316,
+      `${ev.scene.night}: Arbeitsende ${clock(ev.endAt)}, nächster Beginn ${clock(ev.startAt)}, Ruhezeit ${hoursText(ev.rest)}, zu Hause bleiben ${hoursText(ev.left)}. ${restCards(ev).map((c) => `${c.title}: ${c.text}`).join(". ")}. ${ev.pill}`,
+      `${svgHead(ev.scene.night, ev.pill, ev.statusLevel)}
+      <text x="${REST_X0}" y="62" class="svg-small-strong">Ruhezeit: ${hoursText(ev.rest)}</text>
+      ${work(REST_X0, from - REST_X0, 70)}${work(to, end - to, 70)}
+      <rect data-rest="${ev.rest}" x="${from}" y="70" width="${to - from}" height="30" rx="4" fill="${ev.rest < LEGAL_REST ? "var(--viz-a)" : "var(--success)"}"/>
+      ${ev.rest < LEGAL_REST ? `<rect data-missing="${LEGAL_REST - ev.rest}" x="${to}" y="71" width="${legal - to}" height="28" rx="4" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 4"/>` : ""}
+      <line data-legal="${LEGAL_REST}" x1="${legal}" y1="66" x2="${legal}" y2="106" stroke="var(--ink)" stroke-width="2.6"/>
+      <text x="${legal}" y="60" text-anchor="middle" class="svg-tiny">elf Stunden: ${clock(ev.endAt + LEGAL_REST)}</text>
+      <text x="${REST_X0}" y="128" class="svg-small-strong">Davon zu Hause: ${hoursText(ev.left)}</text>
+      ${work(REST_X0, from - REST_X0, 136)}${work(to, end - to, 136)}
+      <rect data-left="${ev.left}" x="${from + wayPx}" y="136" width="${to - from - 2 * wayPx}" height="30" rx="4" fill="var(--accent)"/>
+      ${wayPx ? [from, to - wayPx].map((x) => `<rect data-way="${ev.ways / 2}" x="${x}" y="136" width="${wayPx}" height="30" rx="2" fill="var(--viz-b)"/>`).join("") : ""}
+      ${mark === null ? "" : `<g data-message="${ev.messageAt}"><line x1="${mark}" y1="132" x2="${mark}" y2="172" stroke="var(--warn)" stroke-width="3"/><circle cx="${mark}" cy="151" r="10" fill="var(--warn)"/><text x="${mark}" y="155" text-anchor="middle" class="svg-on-fill">!</text></g>`}
+      ${Array.from({ length: REST_AXIS / 2 + 1 }, (_, i) => `<line x1="${restX(i * 2)}" y1="176" x2="${restX(i * 2)}" y2="182" stroke="var(--muted)" stroke-width="1.5"/><text x="${restX(i * 2)}" y="195" text-anchor="middle" class="svg-sub-tiny">${(16 + i * 2) % 24}</text>`).join("")}
+      <rect x="${REST_X0}" y="206" width="12" height="12" rx="3" class="svg-track"/><text x="${REST_X0 + 18}" y="216" class="svg-sub">Arbeit</text>
+      <rect x="${REST_X0 + 80}" y="206" width="12" height="12" rx="3" fill="var(--viz-b)"/><text x="${REST_X0 + 98}" y="216" class="svg-sub">Weg</text>
+      <circle cx="${REST_X0 + 151}" cy="212" r="6" fill="var(--warn)"/><text x="${REST_X0 + 164}" y="216" class="svg-sub">Nachricht</text>
+      <text x="${end}" y="216" text-anchor="end" class="svg-sub">Uhrzeit</text>
+      ${restCards(ev)
+        .map((c, i) => {
+          const x = 16 + i * 334;
+          const color = c.level === null ? "var(--muted)" : c.level === "ok" ? "var(--success)" : c.level === "hazard" ? "var(--warn)" : "var(--gold)";
+          return `<g data-card="${c.level ?? "open"}"><rect x="${x}" y="232" width="324" height="68" rx="12" class="svg-card" ${c.level === null ? 'stroke-dasharray="5 5"' : `style="stroke:${color};stroke-width:2.6"`}/>${glyph(c.glyph, x + 34, 266, color)}
+        <text x="${x + 66}" y="261" class="svg-small-strong">${esc(c.title)}</text><text x="${x + 66}" y="282" class="svg-tiny">${esc(c.text)}</text></g>`;
+        })
+        .join("")}`,
+    ) +
+    narrowValues([
+      ["Arbeitsende", clock(ev.endAt)],
+      ["Nächster Beginn", clock(ev.startAt)],
+      ["Ruhezeit", hoursText(ev.rest)],
+      ["Elf Stunden um", clock(ev.endAt + LEGAL_REST)],
+      ["Davon zu Hause", hoursText(ev.left)],
+      ...restCards(ev).map((c): [string, string] => [c.title, c.text]),
+    ])
+  );
+}
+
+const REST_SLIDERS = [
+  { key: "end", label: "Arbeitsende" },
+  { key: "start", label: "Beginn am nächsten Tag" },
+  { key: "way", label: "Weg für eine Strecke" },
+  { key: "message", label: "Nachricht am Abend" },
+] as const;
+
+const restChoices = (scene: RestCase, selected = ""): string => radios("rp", "choice", scene.question, scene.options, selected, true);
+
+function restSlots(state: RestState, reached: Set<string>): LiveSlots {
+  const ev = evaluateRest(state);
+  return {
+    svg: restSvg(state),
+    scene: `<p style="margin:0">${esc(ev.scene.situation)}</p>`,
+    ...Object.fromEntries(REST_SLIDERS.map((s) => [s.key, restText(state, s.key)])),
+    // Depends on the case only: choosing an answer must not rebuild the radio button that has the focus.
+    choices: restChoices(ev.scene),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function restHtml(state: RestState, live: LiveSlots): string {
+  const scene = REST_CASES.find((x) => x.id === state.caseId)!;
+  return shell(
+    "rest-planner",
+    "HAUPTLABOR 5 · FEIERABEND-, RUHEZEIT- &amp; HEIMWEG-PLANER",
+    "Wie viel Ruhe liegt zwischen zwei Arbeitstagen?",
+    "Verschiebe Arbeitsende und Arbeitsbeginn wie bei einem neuen Dienstplan. Der obere Balken zeigt die Ruhezeit nach dem Gesetz, der untere, was davon zu Hause bleibt.",
+    `<div class="lab-controls">${radios("rp", "caseId", "Welcher Fall?", REST_CASES, state.caseId, true)}</div>
+    <div class="lab-label-card" data-rp-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-rp-live="svg">${live.svg}</div>
+    <div class="lab-controls">${REST_SLIDERS.map((s) => slider("rp", s.key, s.label, 0, REST_LIMITS[s.key], state[s.key], restText(state, s.key))).join("")}</div>
+    <div class="lab-controls" data-rp-live="choices">${restChoices(scene, state.choice)}</div>
+    <div data-rp-live="status" role="status">${live.status}</div>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["rest-planner"])}. Das Labor rechnet nur die Zeiten aus und ersetzt keine Rechtsberatung.</p>
+    <div data-rp-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 6 · load and strength
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** Every point is a field of the same size, so areas on both sides can be compared. */
+const POINT_W = 30;
+const POINT_H = 20;
+const BEAM_Y = 214;
+const PIVOT_X = 205;
+const ARM = 105;
+/** The beam drops four pixels per point too many, at most six points. */
+const TILT = 4;
+
+function loadSvg(state: LoadState): string {
+  const ev = evaluateLoad(state);
+  const drop = Math.max(0, ev.load - ev.strength) * TILT;
+  const [leftY, rightY] = [BEAM_Y + drop, BEAM_Y - drop];
+  const stack = (cx: number, base: number, rows: readonly { readonly points: number; readonly text: string; readonly fill: string; readonly attr: string }[]): string =>
+    rows
+      .map((r, i) => {
+        const w = r.points * POINT_W;
+        const y = base - (i + 1) * POINT_H;
+        return `<rect ${r.attr} data-points="${r.points}" x="${cx - w / 2}" y="${y}" width="${w - 1.5}" height="${POINT_H - 1.5}" rx="4" fill="${r.fill}"/><text x="${cx}" y="${y + 14}" text-anchor="middle" class="svg-on-fill">${esc(r.text)}</text>`;
+      })
+      .join("");
+  const loadRows = [
+    ...ev.fixed.map((f) => ({ points: f.points, text: f.title, fill: "var(--muted)", attr: "data-fixed" })),
+    ...ev.tasks.filter((t) => t.points > 0).map((t) => ({ points: t.points, text: String(t.task.nr), fill: "var(--viz-b)", attr: `data-task="${t.task.nr}"` })),
+  ];
+  const strengthRows = [
+    ...["", "Tragkraft", ""].map((text) => ({ points: 3, text, fill: "var(--viz-a)", attr: "data-strength" })),
+    ...ev.recovery.map(() => ({ points: 1, text: "+", fill: "var(--success)", attr: "data-recovery" })),
+  ];
+  const pan = (cx: number, y: number): string => `<rect x="${cx - 66}" y="${y}" width="132" height="7" rx="3" fill="var(--ink)"/>`;
+
+  return (
+    svgFrame(
+      376,
+      `${ev.person.week}: Last ${ev.load}, Tragkraft ${ev.strength}. ${ev.pill}. ${TARGETS.map((t) => `${t.label}: ${ev.moved.filter((m) => m.option.to === t.id).map((m) => m.task.title).join(", ") || "nichts"}`).join(". ")}`,
+      `${svgHead(ev.person.week, ev.pill, ev.statusLevel)}
+      <path d="M${PIVOT_X} ${BEAM_Y + 6}L${PIVOT_X - 24} 266H${PIVOT_X + 24}Z" fill="var(--muted)"/>
+      <line data-tilt="${drop}" x1="${PIVOT_X - ARM}" y1="${leftY + 4}" x2="${PIVOT_X + ARM}" y2="${rightY + 4}" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+      ${pan(PIVOT_X - ARM, leftY)}${pan(PIVOT_X + ARM, rightY)}
+      ${stack(PIVOT_X - ARM, leftY, loadRows)}${stack(PIVOT_X + ARM, rightY, strengthRows)}
+      <text x="${PIVOT_X - ARM}" y="284" text-anchor="middle" class="svg-label">Last: ${ev.load}</text>
+      <text x="${PIVOT_X + ARM}" y="284" text-anchor="middle" class="svg-label">Tragkraft: ${ev.strength}</text>
+      ${TARGETS.map((t, i) => {
+        const y = 52 + i * 78;
+        const moved = ev.moved.filter((m) => m.option.to === t.id);
+        return `<g data-target="${t.id}"><rect x="408" y="${y}" width="266" height="70" rx="12" class="svg-card" ${moved.length ? 'style="stroke:var(--success);stroke-width:2.6"' : 'stroke-dasharray="5 5"'}/>
+        <text x="424" y="${y + 23}" class="svg-small-strong">${t.label}</text>
+        ${moved
+          .map((m, j) => `<rect data-moved="${m.moved}" x="${424 + j * (3 * POINT_W + 6)}" y="${y + 36}" width="${m.moved * POINT_W - 1.5}" height="${POINT_H - 1.5}" rx="4" fill="var(--success)"/><text x="${424 + j * (3 * POINT_W + 6) + (m.moved * POINT_W) / 2}" y="${y + 50}" text-anchor="middle" class="svg-on-fill">${m.task.nr}</text>`)
+          .join("")}${moved.length ? "" : `<text x="424" y="${y + 50}" class="svg-sub">noch nichts</text>`}</g>`;
+      }).join("")}
+      ${ev.days
+        .map((d, i) => {
+          const x = 16 + i * 94.5;
+          const cells = [...Array.from({ length: d.fixed }, () => 0), ...d.tasks];
+          return `<g data-weekday="${d.label}"><rect x="${x}" y="300" width="90" height="60" rx="8" class="svg-card"/><text x="${x + 10}" y="318" class="svg-small-strong">${d.label}</text>
+        ${cells.map((nr, j) => `<rect data-cell x="${x + 10 + j * 20}" y="329" width="18" height="20" rx="3" fill="${nr ? "var(--viz-b)" : "var(--muted)"}"/>${nr ? `<text x="${x + 19 + j * 20}" y="343" text-anchor="middle" class="svg-on-fill">${nr}</text>` : ""}`).join("")}
+        ${d.recovery ? `<circle data-rest-day cx="${x + 73}" cy="315" r="9" fill="var(--success)"/><text x="${x + 73}" y="319" text-anchor="middle" class="svg-on-fill">+</text>` : ""}</g>`;
+        })
+        .join("")}`,
+    ) +
+    narrowValues([
+      ["Last", `${ev.load} (fest: ${ev.fixed.reduce((sum, f) => sum + f.points, 0)})`],
+      ["Tragkraft", `${ev.strength} (Erholung: +${ev.recovery.length})`],
+      ["Ergebnis", ev.pill],
+      ...TARGETS.map((t): [string, string] => [
+        t.label,
+        ev.moved
+          .filter((m) => m.option.to === t.id)
+          .map((m) => `${m.task.title} (${pointsText(m.moved)})`)
+          .join(", ") || "noch nichts",
+      ]),
+    ])
+  );
+}
+
+const loadTasks = (p: LoadPerson, state?: LoadState): string =>
+  p.tasks
+    .map((t) => radios("wl", t.key, `${t.nr} · ${t.title} (${pointsText(pointsOf(t.options[0]!.days))})`, t.options, state?.[t.key] ?? "keep"))
+    .join("") +
+  `<fieldset class="lab-choice lab-span-full"><legend>Erholungszeiten (je +1 Tragkraft)</legend>${p.recovery
+    .map(
+      (r) =>
+        `<label class="lab-toggle"><input type="checkbox" data-wl="${r.key}" ${state?.[r.key] ? "checked" : ""}/><span>${esc(r.label)}</span></label>`,
+    )
+    .join("")}</fieldset>`;
+
+function loadSlots(state: LoadState, reached: Set<string>): LiveSlots {
+  const ev = evaluateLoad(state);
+  return {
+    svg: loadSvg(state),
+    scene: `<p style="margin:0">${esc(ev.person.situation)}</p>`,
+    // Depends on the person only, like the start of a new person: every task is kept, no recovery is planned.
+    choices: loadTasks(ev.person),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function loadHtml(state: LoadState, live: LiveSlots): string {
+  return shell(
+    "load-balance",
+    "HAUPTLABOR 6 · BELASTUNGS-WAAGE &amp; WOCHEN-PLANER",
+    "Was muss weg, damit die Woche trägt?",
+    "Links liegt die Last der Woche, rechts die Tragkraft. Entscheide bei jeder Aufgabe, ob sie bleibt oder wohin sie geht, und trag Erholung ein. Die Punkte sind erfunden.",
+    `<div class="lab-controls">${radios("wl", "personId", "Wessen Woche?", LOAD_PERSONS, state.personId, true)}</div>
+    <div class="lab-label-card" data-wl-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-wl-live="svg">${live.svg}</div>
+    <div class="lab-controls" data-wl-live="choices">${loadTasks(LOAD_PERSONS.find((p) => p.id === state.personId)!, state)}</div>
+    <div data-wl-live="status" role="status">${live.status}</div>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["load-balance"])}. Wie viel Erholung und Aufgaben wirklich wiegen, ist bei jedem Menschen anders.</p>
+    <div data-wl-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -924,6 +1195,25 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
       s.mix = changeMix(s.mix, key as "personId" | BlockId, value);
     },
     value: (s, key) => read(s.mix, key),
+  },
+  "rest-planner": {
+    prefix: "rp",
+    slots: (s, reached) => restSlots(s.rest, reached),
+    html: (s, live) => restHtml(s.rest, live),
+    change: (s, key, value) => {
+      s.rest = changeRest(s.rest, key as RestKey, String(value));
+    },
+    value: (s, key) => read(s.rest, key),
+    valueText: (s, key) => restText(s.rest, key),
+  },
+  "load-balance": {
+    prefix: "wl",
+    slots: (s, reached) => loadSlots(s.load, reached),
+    html: (s, live) => loadHtml(s.load, live),
+    change: (s, key, value) => {
+      s.load = changeLoad(s.load, key as "personId" | TaskKey | RecoveryKey, value);
+    },
+    value: (s, key) => read(s.load, key),
   },
 };
 
