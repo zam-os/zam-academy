@@ -12,9 +12,9 @@
 
 Wer nach der Arbeit erschöpft auf dem Sofa scrollt, statt die Steuererklärung anzufangen oder Freunde zu treffen, hält sich schnell für faul. Die Forschung zeichnet ein anderes Bild. Aufschieben ist oft ein Umgang mit unangenehmen Gefühlen, und ausgerechnet an den belastendsten Tagen gelingt Erholung am schlechtesten (*Erholungsparadox*). Das Konzept weitet den Ausgangsimpuls „Trägheit besiegen“ deshalb auf ein System aus Belastung, Erholung, Startreibung, Umgebung und Schlaf aus und fragt, welche Inhalte Erwachsenen darin am meisten helfen.
 
-Grundlage sind **76 DOI-registrierte Fachpublikationen** (bibliografisch über CrossRef geprüft; zitierte Kennzahlen gegen die Abstracts abgeglichen) und **46 live abgerufene Rechts- und Fachquellen** (Gesetze, Leitlinien, DHS, BIÖG, DGE, WHO, IQWiG, Verkehrssicherheit). Die Prüfung hat mehrere verbreitete Lehrsätze aussortiert. Die bekannteste Studie zu selbst gesetzten Fristen wurde im September 2026 zurückgezogen, das Bild vom leeren „Willenskraft-Akku“ hielt zwei großen Mehrlabor-Studien nicht stand, und ein besseres Gedächtnis für Unerledigtes (Zeigarnik-Effekt) ließ sich metaanalytisch nicht bestätigen. Abschnitt 2.9 hält fest, was das Paket deshalb ausdrücklich **nicht** lehrt.
+Grundlage sind **76 DOI-registrierte Fachpublikationen** (bibliografisch über CrossRef geprüft; zitierte Kennzahlen gegen die Abstracts abgeglichen) und **48 live abgerufene Rechts- und Fachquellen** (Gesetze, Leitlinien, DHS, BIÖG, DGE, WHO, IQWiG, Verkehrssicherheit). Die Prüfung hat mehrere verbreitete Lehrsätze aussortiert. Die bekannteste Studie zu selbst gesetzten Fristen wurde im September 2026 zurückgezogen, das Bild vom leeren „Willenskraft-Akku“ hielt zwei großen Mehrlabor-Studien nicht stand, und ein besseres Gedächtnis für Unerledigtes (Zeigarnik-Effekt) ließ sich metaanalytisch nicht bestätigen. Abschnitt 2.9 hält fest, was das Paket deshalb ausdrücklich **nicht** lehrt.
 
-Im Wirksamkeitsmodell liegen **aktive Erholung (`T12`, `4,18`)**, **Erholungsparadox (`T01`, `4,12`)** und **Zubettgehen & Sekundenschlaf (`T15`, `4,10`)** vorn. Eine Simulation mit 20 000 veränderten Noten und Gewichten zeigt aber auch, dass sich die Plätze 1 bis 9 nur grob trennen lassen. Empfohlen wird **Variante B: 6 Lernbereiche, 22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten in drei Stufen**. Drei Felder tragen ein Sicherheits-Veto und sind schon in Stufe 1 mit Schutzhinweisen vertreten: Depression und Krisen, Alkoholentzug, Müdigkeit am Steuer.
+Im Wirksamkeitsmodell liegen **aktive Erholung (`T12`, `4,18`)**, **Erholungsparadox (`T01`, `4,12`)** und **Zubettgehen & Sekundenschlaf (`T15`, `4,10`)** vorn. Eine Simulation mit 20 000 Durchläufen zeigt aber breite Spannen; selbst `T12` landet in neun von zehn Durchläufen irgendwo zwischen Rang 1 und 10. Die Rangliste gibt also eine Tendenz an, keine scharfe Grenze. Empfohlen wird **Variante B: 6 Lernbereiche, 22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten in drei Stufen**. Drei Felder tragen ein Sicherheits-Veto und sind schon in Stufe 1 mit Schutzhinweisen vertreten: Depression und Krisen, Alkoholentzug, Müdigkeit am Steuer.
 
 ---
 
@@ -34,13 +34,13 @@ Im Wirksamkeitsmodell liegen **aktive Erholung (`T12`, `4,18`)**, **Erholungspar
 
 ### 1.1 Vom Ausgangsimpuls zur systemischen Fragestellung
 
-Der Ausgangsimpuls in den [Erwachsenen-Lernpfaden](../erwachsenen-lernpfade.md) lautet: den Teufelskreis aus Arbeitsmüdigkeit, Aufschieben und Scheinerholung durchschauen, die Startreibung für ungeliebte Aufgaben senken und echte Erholung in den Feierabend einbauen.
+Der ursprüngliche Ausgangsimpuls der [Erwachsenen-Lernpfade](../erwachsenen-lernpfade.md) (§ 4.1, Fassung vor diesem Konzept) lautete: den Teufelskreis aus Arbeitsmüdigkeit, Aufschieben und Scheinerholung durchschauen, die Startreibung für ungeliebte Aufgaben senken und echte Erholung in den Feierabend einbauen.
 
 Drei Beobachtungen aus der Forschung verschieben den Blick:
 
 1. **Es ist ein Kreislauf.** Hohe Belastung stört genau die Vorgänge, die sie ausgleichen sollen (Sonnentag 2018). Spätes Zubettgehen hängt mit mehr Müdigkeit zusammen (Hill et al. 2022), Müdigkeit wiederum mit mehr Aufschieben (Beutel et al. 2016). Wer nur an einer Stelle ansetzt, etwa mit einer To-do-App, übersieht die anderen.
 2. **Der Hebel liegt selten in mehr Disziplin.** In einer Studie mit Studierenden hing Zielerfolg davon ab, wie oft Versuchungen auftraten, nicht davon, wie angestrengt jemand ihnen widerstand (Milyavskaya & Inzlicht 2017). Umgebung, erster Handgriff und feste Auslöser wirken früher als Willenskraft (Duckworth et al. 2016).
-3. **Nicht jede Erschöpfung ist ein Fall für Selbsthilfe.** Antriebsmangel und schnelle Ermüdung sind Hauptsymptome einer Depression (IQWiG). Dauerhafte Überlast lässt sich durch Erholung allein kaum ausgleichen; im Betrieb stuft § 4 ArbSchG individuelle Schutzmaßnahmen ausdrücklich als nachrangig ein.
+3. **Nicht jede Erschöpfung ist ein Fall für Selbsthilfe.** Antriebsmangel mit schneller Ermüdung ist eines der drei Hauptsymptome einer Depression (IQWiG). Dauerhafte Überlast lässt sich durch Erholung allein kaum ausgleichen; im Betrieb stuft § 4 ArbSchG individuelle Schutzmaßnahmen ausdrücklich als nachrangig ein.
 
 Die Leitfrage lautet deshalb: *Wie erkennen Erwachsene, was ihnen gerade fehlt, wie fangen sie trotzdem an, und wie erholen sie sich so, dass der nächste Tag leichter wird, ohne Krankheit oder Überlast zu übersehen?*
 
@@ -91,7 +91,8 @@ Zwei vorab registrierte Mehrlabor-Studien haben den klassischen Ego-Depletion-Ef
 - **Umgang mit sich selbst.** Wer viel aufschiebt, zeigt im Mittel weniger Selbstmitgefühl (Sirois 2014; vier Stichproben). Das ist ein Zusammenhang, kein Wirkungsnachweis.
 - **Hilft Training?** Kontrollierte Studien ergeben g = 0,34 [0,11; 0,56] (Rozental et al. 2018; 12 Studien, N = 718), kognitive Verhaltenstherapie schnitt in einer kleinen Teilgruppe besser ab. Van Eerde & Klingsieck (2018; 24 Studien) berichten eine große Abnahme, die aber auf Vergleichen vor und nach der Maßnahme beruht. Als ehrliche Erwartung gilt: spürbar, eher klein als groß.
 - **Konkret denken.** Personen antworteten früher, wenn ein Fragebogen sie zu konkretem statt abstraktem Denken anregte (McCrea et al. 2008).
-- **Wenn-Dann-Pläne.** Sie gehören zu den bestbelegten Werkzeugen des Pakets: d = 0,65 in 94 Tests (Gollwitzer & Sheeran 2006); in der neuen Auswertung von 642 Tests je nach Zielgröße d = 0,27 bis 0,66, stärker bei echter Wenn-Dann-Form, hoher Motivation und Einüben (Sheeran, Listrom & Gollwitzer 2025). In Kombination mit mentalem Kontrastieren (*Mental Contrasting*) bleibt ein kleiner bis mittlerer Effekt, g = 0,336, bei Hinweisen auf Publikationsverzerrung (Wang, Wang & Gai 2021). Für viele Ziele gleichzeitig geht der Vorteil verloren (Dalton & Spiller 2012).
+- **Wenn-Dann-Pläne.** Kaum ein Werkzeug des Pakets wurde so oft in Experimenten geprüft. Der Effekt ist belegt, aber klein. Die ältere Metaanalyse nannte d = 0,65 (94 Tests; Gollwitzer & Sheeran 2006). Die aktuelle Auswertung von 642 Tests findet für **verändertes Verhalten d = 0,27** und über alle Zielgrößen d = 0,36. Sie stellt zugleich eine erhebliche Publikationsverzerrung fest; die dafür korrigierte Schätzung über alle Zielgrößen liegt bei **d = 0,15** [0,08; 0,22] (Sheeran, Listrom & Gollwitzer 2025). Echte Wenn-Dann-Pläne schnitten besser ab (0,43) als reine Zeitpläne (0,29). Lektion und Karten nennen den aktuellen Verhaltenswert samt Verzerrung; 0,65 erscheint höchstens als ältere Schätzung.
+- **Hindernis und Zahl der Pläne.** In Kombination mit mentalem Kontrastieren (*Mental Contrasting*) bleibt ein kleiner bis mittlerer Effekt, g = 0,336, ebenfalls mit Hinweisen auf Publikationsverzerrung (Wang, Wang & Gai 2021). Bei mehreren Zielen gleichzeitig ging der Vorteil in Experimenten verloren (Dalton & Spiller 2012). In der Auswertung von 2025 schwanken die Werte nach Zahl der Pläne aber ohne klare Richtung (ein Plan 0,41, drei Pläne 0,07, sieben Pläne 0,42). „Wenige Pläne“ ist deshalb ein vorsichtiger Rat, keine gesicherte Grenze.
 - **Zeit und Fristen.** Eigene Bearbeitungszeiten werden systematisch unterschätzt; der Fehler verschwand, wenn Personen vergangene Erfahrungen ausdrücklich einbezogen (Buehler, Griffin & Ross 1994). Fortschritt beobachten hilft (d = 0,40; 138 Studien, N = 19 951), besonders wenn er aufgeschrieben oder geteilt wird (Harkin et al. 2016). Zeitmanagement hängt mäßig mit Leistung und Wohlbefinden zusammen (Aeon, Faber & Panaccio 2021).
 
 > **Methodenkritik:** Viele Studien untersuchen Studierende und Selbstauskünfte. **Warnung vor einer Standardquelle:** Ariely & Wertenbroch (2002) wird in Ratgebern als Beleg für selbst gesetzte Zwischenfristen zitiert. Der Artikel ist seit dem 2. September 2026 **zurückgezogen**; eine Wiederholung der zweiten Studie fand vernachlässigbare Wirkungen veränderter Fristen (Hyndman & Bisin 2026). Das Paket behandelt Zwischentermine deshalb nur als Planungshilfe ohne Wirkungsversprechen. **Klinische Grenze:** In einer kleinen Studie (n = 54) hing Aufschieben mit Unaufmerksamkeit zusammen (Niermann & Scheres 2014). Wer seit der Kindheit in vielen Lebensbereichen damit kämpft, sollte an eine ADHS-Abklärung denken (gesund.bund.de) statt an mehr Disziplin.
@@ -99,16 +100,16 @@ Zwei vorab registrierte Mehrlabor-Studien haben den klassischen Ego-Depletion-Ef
 ### 2.4 Medien, Serien, Spiele und Smartphone
 
 - **Dieselbe Tätigkeit, zwei Wirkungen.** In 1 094 erfassten Mediensituationen (N = 215) steigerte erholsame Nutzung über das Vergnügen das Wohlbefinden; Nutzung, die etwas aufschob, senkte es über die negative Selbstbewertung (Reinecke & Hofmann 2016). Spielzeit hing bei 491 Befragten positiv mit Erholung zusammen (Collins & Cox 2014).
-- **Keine einfache Formel.** Die Regel „aktiv ist gut, passiv ist schlecht“ wird durch 40 ausgewertete Studien überwiegend nicht gestützt (Valkenburg, van Driel & Beyens 2022). Billieux et al. (2015) warnen davor, gewöhnliche Gewohnheiten vorschnell zur Sucht zu erklären. Die WHO beschreibt die Computerspielstörung über Kontrollverlust, Vorrang vor anderen Lebensbereichen und Weitermachen trotz Schäden, in der Regel über mindestens zwölf Monate; betroffen ist nur ein kleiner Teil der Spielenden.
-- **Reibung wirkt auf die Nutzung.** Ein Ökonomie-Experiment führt nach seinem Modell 31 % der Nutzung sozialer Medien auf Selbstkontrollprobleme zurück (Allcott, Gentzkow & Song 2022). Eine kurze Pause vor dem Öffnen ließ Personen 36 % der Versuche abbrechen; am stärksten half das Angebot, den Vorgang zu verlassen (Grüning, Riedel & Lorenz-Spreen 2023; n = 280). Ohne automatische Wiedergabe schauten 76 Netflix-Nutzende kürzer (Schaffner et al. 2025).
-- **Unterbrechungen kosten Aufmerksamkeit**, auch wenn niemand auf die Nachricht reagiert (Stothart, Mitchum & Yehnert 2015). Eine Woche mit ausgeschalteten Hinweisen ging mit weniger Unaufmerksamkeit einher als eine mit eingeschalteten (Kushlev, Proulx & Dunn 2016; N = 221). Eine Pause am Handy erholte in einem Experiment weniger als eine Pause ohne Handy (Kang & Kurtzberg 2019; n = 414).
+- **Keine einfache Formel.** Die Regel „aktiv ist gut, passiv ist schlecht“ wird durch 40 ausgewertete Studien überwiegend nicht gestützt (Valkenburg, van Driel & Beyens 2022). Billieux et al. (2015) warnen davor, gewöhnliche Gewohnheiten vorschnell zur Sucht zu erklären. Die WHO beschreibt die Computerspielstörung über Kontrollverlust, Vorrang vor anderen Lebensbereichen und Weitermachen trotz Schäden, in der Regel über mindestens zwölf Monate. Hinzukommen muss eine **erhebliche Beeinträchtigung** in einem wichtigen Lebensbereich, etwa Familie, Ausbildung oder Beruf. Diese Schwelle trennt ein intensives Hobby von einem Warnzeichen; betroffen ist nur ein kleiner Teil der Spielenden.
+- **Reibung wirkt auf die Nutzung.** Ein Ökonomie-Experiment führt nach seinem Modell 31 % der Nutzung sozialer Medien auf Selbstkontrollprobleme zurück (Allcott, Gentzkow & Song 2022). Die App *one sec* zeigt vor dem Öffnen ein Fenster mit Hinweistext, kurzer Wartezeit und dem Angebot, abzubrechen. In der Feldstudie (n = 280) brachen die Teilnehmenden nach diesem kombinierten Fenster 36 % der Versuche ab. Welcher Teil wirkt, prüfte ein eigenes Online-Experiment (N = 500): am stärksten das Abbruch-Angebot, schwächer die Wartezeit, der Hinweistext nicht (Grüning, Riedel & Lorenz-Spreen 2023). Ohne automatische Wiedergabe schauten 76 Netflix-Nutzende kürzer (Schaffner et al. 2025).
+- **Unterbrechungen kosten Aufmerksamkeit**, auch wenn niemand auf die Nachricht reagiert (Stothart, Mitchum & Yehnert 2015). In einem Experiment (N = 221) berichteten dieselben Personen weniger Unaufmerksamkeit in einer Woche mit ausgeschalteten Hinweisen und weggelegtem Handy als in einer Woche mit eingeschalteten Hinweisen und Handy in Reichweite (Kushlev, Proulx & Dunn 2016). Eine Pause am Handy erholte in einem Experiment weniger als eine Pause ohne Handy (Kang & Kurtzberg 2019; n = 414).
 - **Wohlbefinden: gemischt.** Graustufen senkten die Bildschirmzeit sofort, das Wohlbefinden änderte sich dadurch nicht (Zimmermann & Sobolev 2023; N = 112). Studien zum *Digital Detox* reichen von positiven bis zu negativen Wirkungen (Radtke et al. 2022; 21 Studien). Zwei Wochen ohne mobiles Internet verbesserten dagegen Aufmerksamkeit und Wohlbefinden; ein Teil davon erklärt sich dadurch, dass die Zeit in Begegnungen, Bewegung und Natur floss (Castelo et al. 2025).
 
 > **Methodenkritik:** Weniger Bildschirmzeit ist kein Selbstzweck. Der belegte Gewinn entsteht vor allem dort, wo etwas Besseres an ihre Stelle tritt. Das Paket verbietet nichts und vergibt keinen „Bildschirm-Score“.
 
 ### 2.5 Feierabend-Alkohol
 
-- **Kein risikofreier Konsum.** DHS, DGE, BMG und WHO nennen keine sichere Menge. Die DHS rät: am besten keinen Alkohol, sonst so wenig wie möglich; Grenzwerte gibt sie nicht mehr an. Die DGE empfiehlt den Verzicht, unterscheidet aber weiterhin Mengen mit geringem, moderatem und hohem Risiko. „Risikoarm“ heißt dort nicht „sicher“ (vgl. Anderson et al. 2023).
+- **Kein risikofreier Konsum.** DHS, DGE, BMG und WHO nennen keine sichere Menge. Die DHS rät: am besten keinen Alkohol, sonst so wenig wie möglich; Grenzwerte gibt sie nicht mehr an. Die DGE empfiehlt den Verzicht, unterscheidet aber weiterhin risikoarme, mit moderatem Risiko verbundene und riskante Mengen. „Risikoarm“ heißt dort nicht „sicher“ (vgl. Anderson et al. 2023).
 - **Schlaf.** Schon etwa zwei Standardgetränke (≤ 0,50 g/kg) verringern in 27 Studien den REM-Schlaf. Schnelleres Einschlafen zeigte sich in dieser Metaanalyse erst ab etwa fünf Getränken (≥ 0,85 g/kg), verbunden mit stärkerer REM-Störung. Für Gesamtschlafzeit und Wachliegen bleibt das Bild unsicher (Gardiner et al. 2025). Eine ältere Übersicht beschreibt schnelleres Einschlafen bei allen Mengen und eine unruhigere zweite Nachthälfte (Ebrahim et al. 2013).
 - **Ein kurzes Gespräch hilft.** Kurzinterventionen, meist in Hausarztpraxen oder Notaufnahmen, senkten den Konsum nach einem Jahr um rund 20 g pro Woche (Kaner et al. 2018; 34 Studien in der Hauptanalyse, 15 197 Personen, moderate Evidenz).
 - **Lebensgefahr beim Entzug.** Bei körperlicher Abhängigkeit kann plötzliches Aufhören Krampfanfälle und ein Delir auslösen. Das BIÖG nennt Entzugserscheinungen potenziell lebensbedrohlich; der erste Schritt eines geplanten Entzugs ist der Weg in die Arztpraxis.
@@ -123,24 +124,24 @@ Zwei vorab registrierte Mehrlabor-Studien haben den klassischen Ego-Depletion-Ef
 - **Hobbys.** Bei 93 263 Menschen ab 65 Jahren in 16 Ländern ging ein Hobby mit weniger depressiven Beschwerden einher (Mak et al. 2023).
 - **Freizeit am Abend.** An Tagen mit geselligen, ruhigen oder sportlichen Tätigkeiten berichteten Beschäftigte am nächsten Morgen mehr Tatkraft (ten Brummelhuis & Bakker 2012; 74 Personen). Zu wenig freie Zeit geht mit geringerem Wohlbefinden einher, sehr viel freie Zeit ohne sinnvolle Beschäftigung aber ebenfalls (Sharif, Mogilner & Hershfield 2021).
 
-> **Methodenkritik:** Für Bewegung gibt es viele Experimente, für Natur und Hobbys überwiegend Zusammenhänge. Wer krank ist, sollte Ermüdung nach Belastung ernst nehmen: Die DEGAM-Leitlinie Müdigkeit behandelt auch das chronische Müdigkeitssyndrom und Belastungsintoleranz. „Beweg dich einfach mehr“ ist kein Rat für alle.
+> **Methodenkritik:** Für Bewegung gibt es viele Experimente, für Natur und Hobbys überwiegend Zusammenhänge. Wer krank ist, sollte Ermüdung nach Belastung ernst nehmen: Die DEGAM-Leitlinie Müdigkeit will früh nach **Belastungsintoleranz** gefragt wissen, also nach Beschwerden, die nach körperlicher oder geistiger Anstrengung länger anhaltend schlimmer werden. Sie ist das Leitmerkmal des chronischen Fatigue-Syndroms (ME/CFS). „Beweg dich einfach mehr“ kann dann schaden; der Hinweis steht deshalb schon in LB 1.
 
 ### 2.7 Übergang, Grübeln, Zubettgehen, Müdigkeit am Steuer
 
 - **Erreichbarkeit.** Arbeitsbezogene Erreichbarkeit in der Freizeit hängt mit schlechterer Erholung und geringerem Wohlbefinden zusammen, stärker bei Menschen, die Arbeit und Privates trennen möchten; für einzelne Arbeitsergebnisse zeigen sich auch Vorteile (Thörel, Pauls & Göritz 2022; 117 Stichproben, N = 131 872).
 - **Offenes parken.** Konkrete Pläne für unerledigte Ziele ließen aufdringliche Gedanken verschwinden (Masicampo & Baumeister 2011). Im Arbeitsalltag schwächte eine kurze Planungsübung den Zusammenhang zwischen hoher Arbeitslast und schlechtem Abschalten (Smit & Barber 2016; 103 Beschäftigte). Wer vor dem Schlafen fünf Minuten lang künftige Aufgaben notierte, schlief schneller ein als Personen, die Erledigtes notierten (Scullin et al. 2018; n = 57, Schlaflabor). Unerledigtes am Freitag stört den Schlaf am Wochenende vor allem über gefühlsbetontes Grübeln (Syrek et al. 2017; 59 Beschäftigte).
 - **Zubettgehen aufschieben** (Kroese et al. 2014) hängt mit kürzerem Schlaf und mehr Müdigkeit zusammen (Hill et al. 2022; 43 Studien, Evidenz niedrig). Interviews unterscheiden drei Muster: Zeit für sich nehmen, die Zeit vergessen und spät zu Bett gehen, weil das Einschlafen sonst nicht klappt (Nauts et al. 2019; N = 17). Das dritte Muster kann auf eine Schlafstörung hinweisen. Mentales Kontrastieren mit Wenn-Dann-Plan verkürzte das Aufschieben in zwei Studien mit Studierenden (Valshtein, Oettingen & Gollwitzer 2020).
-- **Müdigkeit am Steuer.** 2025 wurden 1 919 Unfälle mit Personenschaden auf Übermüdung zurückgeführt; die tatsächliche Zahl dürfte höher liegen (Runter vom Gas). Im Fahrsimulator halfen ein Kurzschlaf unter 15 Minuten und 150 mg Koffein, eine bloße Pause nicht (Horne & Reyner 1996; zehn Personen). Der DVR empfiehlt bei aufkommender Müdigkeit eine Pause mit 10 bis 20 Minuten Kurzschlaf oder Bewegung; Kaffee davor ergänzt den Schlaf, ersetzt ihn aber nicht. Offene Fenster und laute Musik helfen laut DGUV und Runter vom Gas nicht. Nach 17 Stunden ohne Schlaf ist das Reaktionsvermögen laut ADAC und Deutscher Gesellschaft für Schlafforschung etwa so beeinträchtigt wie mit 0,5 Promille.
+- **Müdigkeit am Steuer.** 2025 wurden 1 919 Unfälle mit Personenschaden auf Übermüdung zurückgeführt; die tatsächliche Zahl dürfte höher liegen (Runter vom Gas). Im Fahrsimulator wurden drei Bedingungen getrennt verglichen: Ein Kurzschlaf unter 15 Minuten half, 150 mg Koffein halfen ebenfalls, eine bloße Pause nicht (Horne & Reyner 1996; zehn Personen). Die Empfehlungen unterscheiden zwei Lagen. Bei **ersten Anzeichen** rät der DVR zu einer Pause mit 10 bis 20 Minuten Kurzschlaf oder Bewegung; Kaffee davor ergänzt den Schlaf, ersetzt ihn aber nicht. Bei **drohendem Sekundenschlaf** ist die Antwort laut ADAC Schlaf, und Hausmittel wirken höchstens äußerst kurz. Das Paket lässt Bewegung oder Kaffee allein deshalb in dieser Lage nicht als Lösung gelten. Offene Fenster und laute Musik helfen laut DGUV und Runter vom Gas nicht. Nach 17 Stunden ohne Schlaf ist das Reaktionsvermögen laut ADAC und Deutscher Gesellschaft für Schlafforschung und Schlafmedizin (DGSM) etwa so beeinträchtigt wie mit 0,5 Promille.
 
 > **Methodenkritik:** Scullin et al. und Horne & Reyner sind sehr kleine Laborstudien. Das Paket zitiert sie mit Stichprobengröße und stützt die Sicherheitsregel auf DVR, DGUV und Gesetz.
 
 ### 2.8 Dranbleiben, Neuanfang und die Grenzen der Selbsthilfe
 
-- **Gewohnheiten.** Bis zur weitgehenden Automatik dauerte es bei Lally et al. (2010) 18 bis 254 Tage, zum Teil aus einem 84-Tage-Verlauf hochgerechnet; ein ausgelassener Tag schadete nicht wesentlich. Singh et al. (2024; 20 Studien) nennen Mediane von 59 bis 66 Tagen und eine Spanne von 4 bis 335 Tagen, bei überwiegend hohem Verzerrungsrisiko. Eine feste Tageszahl gibt es nicht.
+- **Gewohnheiten.** Bis zur weitgehenden Automatik dauerte es bei Lally et al. (2010) 18 bis 254 Tage, zum Teil aus einem 84-Tage-Verlauf hochgerechnet; ein ausgelassener Tag schadete nicht wesentlich. In der Übersicht von Singh et al. (2024) nennen nur 4 der 20 Studien überhaupt Zeiten: Mediane von 59 bis 66 Tagen, Mittelwerte von 106 bis 154 Tagen, im Einzelfall 4 bis 335 Tage, bei überwiegend hohem Verzerrungsrisiko. Eine feste Tageszahl gibt es nicht.
 - **Neustart.** Nach Wochen-, Monats- oder Jahresbeginn nehmen Menschen Ziele häufiger in Angriff (Dai, Milkman & Riis 2014). Angenehmes mit Pflichten zu bündeln wirkte anfangs deutlich (+51 % Besuche im Fitnessstudio), ließ dann nach (Milkman, Minson & Volpp 2014). Erholsame Wochenenden hängen mit besserer Stimmung in der folgenden Woche zusammen (Fritz et al. 2010; N = 229).
 - **Belastung senken.** Bei Ärztinnen und Ärzten wirkten Maßnahmen der Organisation (SMD = −0,45) stärker gegen Burnout als Maßnahmen, die bei der einzelnen Person ansetzten (−0,18) (Panagioti et al. 2017). Das passt zu § 4 ArbSchG und zur WHO, die organisatorische Maßnahmen gegen Risiken bei der Arbeit empfiehlt.
 - **Burnout und Depression.** Die WHO führt Burn-out in der ICD-11 als arbeitsbezogenes Phänomen, nicht als Krankheit. Erschöpfung und depressive Beschwerden überlappen stark (r = 0,80; Bianchi et al. 2021; 14 Stichproben, N = 12 417). Wer „nur Burnout“ vermutet, kann eine behandelbare Depression übersehen.
-- **Kleine angenehme Schritte** sind Kern der Verhaltensaktivierung. Als Behandlung bei Depression ist sie wirksam (SMD = −0,74; Ekers et al. 2014; 26 Studien, meist geringer Qualität), gehört dann aber in fachliche Hände. Das Paket ist kein Ersatz dafür.
+- **Kleine angenehme Schritte** sind Kern der Verhaltensaktivierung. Als Behandlung bei Depression ist sie wirksam (SMD = −0,74 aus 25 Vergleichen mit 1 088 Personen; Ekers et al. 2014, meist geringe Studienqualität), gehört dann aber in fachliche Hände. Das Paket ist kein Ersatz dafür.
 
 ### 2.9 Was das Paket ausdrücklich nicht lehrt
 
@@ -261,14 +262,15 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 | 17 | `T06` | Zeit realistisch schätzen, Fristen, Puffer & Streichen | 3 | 2 | 4 | 3 | 5 | 4 | **3,44** | 17 | 10 | 14 | 7–18 | 5 | 4 | Standard |
 | 18 | `T16` | Gewohnheiten aufbauen & schlechte Tage überstehen | 3 | 2 | 5 | 2 | 4 | 3 | **3,26** | 18 | 12 | 18 | 11–18 | 5 | 4 | Standard |
 
-**Begründung der Evidenznoten `D₆`:** `5` erhalten `T03` (Versorgungsleitlinie, WHO), `T09` (übereinstimmende Fachgesellschaften, Cochrane-Review) und `T05` (642 Tests). `3` erhalten `T07` (widersprüchliche Medienforschung), `T14` (kleine Studien), `T16` (überwiegend hohes Verzerrungsrisiko) und `T17` (überwiegend Zusammenhänge). Alle übrigen Felder liegen dazwischen, meist weil Metaanalysen vorliegen, die auf Selbstauskünften beruhen.
+**Begründung der Evidenznoten `D₆`:** `5` erhalten `T03` (Versorgungsleitlinie, WHO), `T09` (übereinstimmende Fachgesellschaften, Cochrane-Review) und `T05` (642 Tests). Bei `T05` gilt die `5` der Zahl der Experimente, nicht der Größe des Effekts. Wegen der Publikationsverzerrung wäre auch eine `4` vertretbar; `T05` fiele dann in der Baseline von Rang 11 auf 16 und in Tier 2, bliebe im Profil *Hartnäckiges Aufschieben* aber auf Rang 5 und damit im Paket. `3` erhalten `T07` (widersprüchliche Medienforschung), `T14` (kleine Studien), `T16` (überwiegend hohes Verzerrungsrisiko) und `T17` (überwiegend Zusammenhänge). Alle übrigen Felder liegen dazwischen, meist weil Metaanalysen vorliegen, die auf Selbstauskünften beruhen.
 
 ### 4.3 Befunde und Belastbarkeit der Rangliste
 
 1. **Spitzengruppe.** Aktive Erholung (`T12`), Erholungsparadox (`T01`) und Zubettgehen & Sekundenschlaf (`T15`) liegen in der Baseline vorn. `T12` und `T01` bleiben in allen vier Profilen unter den ersten vier.
 2. **Lebenslagen verschieben viel.** Im Profil *Hartnäckiges Aufschieben* führen `T04` (`4,16`) und `T05` (`4,12`), und `T02` steigt von Rang 16 auf Rang 5. Im Profil *Schichtarbeit* führt `T15` (`4,36`). Im Profil *Sorgearbeit* folgt auf `T12` direkt `T18` (Belastung senken, `4,08`), und `T13` rückt auf Rang 5. Ein Paket nur über Aufschieben oder nur über Erholung würde also jeweils eine große Gruppe verfehlen.
 3. **Das Sicherheits-Veto ist nötig.** Im Profil *Hartnäckiges Aufschieben* fallen `T03` und `T09` auf die Ränge 15 und 16. Beide Felder können über Leben und Tod entscheiden und bleiben deshalb unabhängig vom Rang gesetzt.
-4. **Wie fest ist die Reihenfolge?** In 20 000 Durchläufen wurden jedes Gewicht um bis zu ±25 % und jede Note mit 40 % Wahrscheinlichkeit um einen Punkt verändert. `T12`, `T01` und `T15` blieben in 82 %, 78 % und 72 % der Durchläufe unter den ersten sechs. Zwischen Rang 4 und Rang 9 sind die Spannen so breit, dass die genaue Reihenfolge nichts aussagt. Verlässlich ist nur die grobe Teilung in eine vordere Hälfte (`T12`, `T01`, `T15`, `T18`, `T10`, `T03`, `T09`, `T04`, `T13`) und den Rest.
+4. **Wie fest ist die Reihenfolge?** Eine Simulation mit 20 000 Durchläufen verändert Gewichte und Noten zufällig. `T12`, `T01` und `T15` blieben in 82 %, 78 % und 72 % der Durchläufe unter den ersten sechs. Weiter hinten verschwimmt die Grenze: `T13` (Rang 9) lag in 64 % der Durchläufe unter den ersten neun, `T08` (Rang 10) in 38 %, und genau dieselben neun Felder wie in der Baseline kamen nur in 699 Durchläufen heraus. Die Liste zeigt also eine grobe Tendenz mit fließendem Übergang um die Mitte, keine verlässliche Zweiteilung.
+   *So ist gerechnet:* Python `random`, Seed `20261222`, Felder in der Reihenfolge ihrer IDs; je Durchlauf wird jedes Baseline-Gewicht mit einem gleichverteilten Faktor von 0,75 bis 1,25 multipliziert und die Summe wieder auf 1 gebracht; jede Note bleibt mit 60 % Wahrscheinlichkeit gleich und ändert sich mit je 20 % um −1 oder +1, begrenzt auf 1 bis 5; Gleichstände entscheiden die ursprüngliche Note `D₆`, dann die ID. Die Rangspanne in 4.2 reicht vom 5-%- bis zum 95-%-Wert der sortierten Ränge.
 5. **Folgerung.** Die Rangliste begründet, *was* ins Kernpaket gehört, nicht aber die Reihenfolge der Lektionen. Die folgt dem Lernweg (Abschnitt 5).
 
 ---
@@ -277,7 +279,7 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 
 ### 5.1 Vier Stufen der Stoffauswahl
 
-- **Tier 1 — Kern.** *Regel: `S_Krit = Kritisch` oder `W_Leben ≥ 3,90` in der Baseline oder zugleich `D₃ = 5` und `D₆ = 5` (bestbelegter Hebel zum Anfangen).* `T12`, `T01`, `T15` *(Kritisch)*, `T18`, `T10`, `T03` *(Kritisch)*, `T09` *(Kritisch)*, `T04`, `T05`.
+- **Tier 1 — Kern.** *Regel: `S_Krit = Kritisch` oder `W_Leben ≥ 3,90` in der Baseline oder zugleich `D₃ = 5` und `D₆ = 5` (am häufigsten experimentell geprüfter Hebel zum Anfangen).* `T12`, `T01`, `T15` *(Kritisch)*, `T18`, `T10`, `T03` *(Kritisch)*, `T09` *(Kritisch)*, `T04`, `T05`.
 - **Tier 2 — Verstärker.** *Regel: nicht Tier 1, aber Rang 10 oder besser in mindestens einem Profil oder `S_Krit = Hoch`.* `T13`, `T08`, `T02`, `T06`, `T07`.
 - **Tier 3 — Kompakt.** *Regel: alle übrigen Felder; je genau eine Lektion, kein eigenes Hauptlabor.* `T14`, `T11`, `T17`, `T16`.
 - **Tier 4 — bewusst außerhalb des Pakets:**
@@ -309,21 +311,21 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 `v0.0` ist mit dem ersten Merge öffentlich. Diese vier Hinweise stehen deshalb schon in LB 1 (Lektion `warnzeichen-und-hilfe` und Hauptlabor 1b), jeweils mit der dringendsten Handlung zuerst und mit eigenen Tests:
 
 1. **Suizidgedanken oder akute seelische Krise:** Bei akuter Gefahr sofort **`112`**. Zum Reden rund um die Uhr: TelefonSeelsorge **`0800 1110111`**, **`0800 1110222`** oder **`116 123`**. Ankündigungen ernst nehmen und die Person bei akuter Gefahr nicht allein lassen, bis Hilfe da ist.
-2. **Antriebslosigkeit, gedrückte Stimmung oder Freudlosigkeit seit zwei Wochen oder länger:** Termin in der Hausarztpraxis oder in der psychotherapeutischen Sprechstunde (Vermittlung über `116 117`). Informationen gibt das Info-Telefon Depression **`0800 3344533`** (Mo, Di, Do 13–17 Uhr; Mi, Fr 8:30–12:30 Uhr).
-3. **Alkohol:** Krampfanfall, Verwirrtheit oder Bewusstseinsstörung beim Aufhören sind ein Notfall: **`112`**. Wer täglich oder viel trinkt, setzt nicht allein und nicht abrupt ab, sondern spricht vorher mit einer Arztpraxis. Beratung: BIÖG **`0221 892031`** (Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr), Sucht- und Drogen-Hotline **`01806 313031`** (täglich 8–24 Uhr, 0,20 € pro Anruf), DHS-Suchthilfeverzeichnis.
-4. **Müdigkeit am Steuer:** Nicht losfahren oder sofort sicher anhalten. 10 bis 20 Minuten schlafen, sonst Fahrt abgeben. Kaffee ersetzt den Schlaf nicht.
+2. **Anhaltende Erschöpfung oder Niedergeschlagenheit:** Hält auch nur eines der drei Hauptsymptome (gedrückte Stimmung, Freudlosigkeit, Antriebsmangel) zwei Wochen oder länger an, ist das ein Grund, Hilfe zu suchen. **Es ist noch keine Diagnose:** Eine Depression stellen Fachleute erst fest, wenn mehrere Haupt- und Nebensymptome so lange bestehen (IQWiG). Ebenfalls in die Praxis gehört Müdigkeit, die über Wochen anhält und sich nicht erklären lässt, besonders wenn es nach kleiner körperlicher oder geistiger Anstrengung länger schlechter wird (DEGAM); in diesem Fall bis zur Abklärung Überanstrengung vermeiden. Weg: Hausarztpraxis oder psychotherapeutische Sprechstunde (Vermittlung über `116 117`). Informationen gibt das Info-Telefon Depression **`0800 3344533`** (Mo, Di, Do 13–17 Uhr; Mi, Fr 8:30–12:30 Uhr).
+3. **Alkohol:** Krampfanfall, Verwirrtheit oder Bewusstseinsstörung beim Aufhören sind ein Notfall: **`112`**. Wer täglich oder viel trinkt und aufhören will, setzt nicht allein und nicht abrupt ab, sondern geht **vorher** in eine Arztpraxis. Beratung: BIÖG **`0221 892031`** (Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr, Festnetztarif), Sucht- und Drogen-Hotline **`01806 313031`** (täglich 8–24 Uhr, 0,20 € pro Anruf), kostenloser Chat über die BIÖG-Seite, DHS-Suchthilfeverzeichnis.
+4. **Müdigkeit am Steuer:** Wer einnickt oder gegen das Einschlafen kämpft, hält **sofort sicher an** oder fährt gar nicht erst los. Dann 10 bis 20 Minuten schlafen. Wer danach noch schläfrig ist, fährt nicht weiter und gibt die Fahrt ab. Bewegung und Kaffee können eine normale Pause ergänzen, ersetzen hier aber den Schlaf nicht.
 
 #### Stabilitätsregeln
 
-- Die 22 Lektions-IDs unten werden mit der ersten Veröffentlichung unveränderlich.
-- ZAM-Zelle: `typical_age_min: 18`, `provider: "zam-academy"`, `subject: "traegheit-besiegen"`, `topic_code: "etappe-1"` bis `"etappe-6"`, kryptografisch gezogene ULIDs; Zellversion und Paketversion steigen mit jeder Stufe.
+- Jede der 22 Lektions-IDs unten ist ab ihrer eigenen Veröffentlichung unveränderlich (Stufe 1: 8, Stufe 2: 16, Stufe 3: 22).
+- ZAM-Zelle: `typical_age_min: 18`, `provider: "zam-academy"`, `subject: "traegheit-besiegen"`, `topic_code: "etappe-1"` bis `"etappe-6"`, kryptografisch gezogene ULIDs, Slugs mit dem Präfix `tb-` (entsprechend `mko-`, `ge-`, `se-`); Zellversion und Paketversion steigen mit jeder Stufe.
 - `coverage.json`: Wissen und Entscheidungen in der App sind `implemented`. Alles, was nur im echten Leben passiert (tatsächlich anfangen, Hilfe anrufen, mit Vorgesetzten sprechen), ist `supported`.
 
 ### 5.3 Curriculums-Entwurf für Variante B (6 Lernbereiche, 22 Lektionen)
 
 Alle Beispiele spielen in einer erfundenen Nachbarschaft: **Alex & Sam** und die alleinerziehende **Kim** sind aus den anderen Weltwissen-Paketen bekannt; neu dazu kommt **Toni**, im Schichtdienst in der Pflege. Lernende geben nie eigene Gesundheits-, Trink- oder Schlafdaten ein, und es gibt keinen persönlichen Punktwert.
 
-Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausiblen falschen Antworten, eine kleine Werkstatt sowie Aufgaben auf zwei Stufen (geführt und Alltagstransfer). Neu ist eine kurze Zeile **„Wie sicher ist das?“** mit einer von drei Angaben: *in Experimenten geprüft*, *Zusammenhang beobachtet* oder *fachliche Empfehlung*.
+Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausiblen falschen Antworten, eine kleine Werkstatt sowie Aufgaben auf zwei Stufen (geführt und Alltagstransfer). Neu ist die Kennzeichnung **„Wie sicher ist das?“**. Sie steht **an jeder Kernaussage**, nicht einmal pauschal je Lektion, und kennt drei Angaben: *in Experimenten geprüft*, *Zusammenhang beobachtet* oder *fachliche Empfehlung*. In `bewegung-natur` stehen zum Beispiel ein Befund aus kontrollierten Studien (Wender et al. 2022) und ein Querschnitt (White et al. 2019) nebeneinander.
 
 #### LB 1 · Erschöpfung verstehen *(Stufe 1 · `etappe-1` · Dämmerungsblau `--stage-hue: 222` · 4 Lektionen)*
 
@@ -332,10 +334,25 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | `erholungsparadox-teufelskreis` | Das Erholungsparadox (`T01`) | Du erklärst, warum Erholung an belastenden Tagen schwerer fällt, und zeigst im Kreislauf Belastung → Abend → Schlaf → nächster Tag mindestens zwei Ansatzpunkte (`implemented`). | **Hauptlabor 1a** |
 | `muedigkeit-richtig-lesen` | Müde, leer oder unterfordert? (`T01`, `T10`) | Du unterscheidest Schläfrigkeit, geistige Ermüdung, körperliche Ermüdung und Langeweile und ordnest eine passende erste Reaktion zu (`implemented`). | Zustands-Kompass (SVG) |
 | `willenskraft-und-umgebung` | Umgebung schlägt Willenskraft (`T02`) | Du begründest mit zwei Mehrlabor-Studien, warum „Akku leer“ kein gesicherter Mechanismus ist, und setzt früh an der Situation an (`implemented`). | Zeitachse „Wann setzt welche Strategie an?“ |
-| `warnzeichen-und-hilfe` | Warnzeichen erkennen, Hilfe holen (`T03`) | Du ordnest Hauptsymptome einer Depression, akute Krise, Entzugszeichen und Übermüdung am Steuer der richtigen Hilfe zu, ohne selbst eine Diagnose zu stellen (`implemented`; Hilfe tatsächlich in Anspruch nehmen `supported`). | **Hauptlabor 1b** |
+| `warnzeichen-und-hilfe` | Warnzeichen erkennen, Hilfe holen (`T03`) | Du triffst bei akuter Krise, Entzug und Übermüdung am Steuer zuerst die richtige Sofortmaßnahme, erkennst Hauptsymptome einer Depression sowie anhaltende ungeklärte Müdigkeit und Belastungsintoleranz als Grund für einen Arzttermin und stellst selbst keine Diagnose (`implemented`; Hilfe tatsächlich in Anspruch nehmen `supported`). | **Hauptlabor 1b** |
 
 - **Hauptlabor 1a — *Energie- & Erholungs-Modell*:** Lernende bauen Alex’ Abend an einem ruhigen und an einem stressigen Tag um. Eine SVG-Kette zeigt **Richtungen** (hilft, schadet, unklar) mit Beleggrad statt erfundener Prozentwerte. *Invariante:* Bei dauerhaft hoher Belastung erreicht kein Abendprogramm das Ziel „stabil“; dafür muss die Belastung selbst sinken. (3 Ziele)
-- **Hauptlabor 1b — *Warnzeichen- & Hilfe-Lotse*:** Acht erfundene Fälle werden vier Wegen zugeordnet: `112`, heute noch Hilfe, Termin vereinbaren, Selbsthilfe ausprobieren. *Invariante:* Akute Suizidgefahr, Krampfanfall oder Verwirrtheit im Entzug und Weiterfahren bei Sekundenschlaf erreichen das Ziel mit „Selbsthilfe“ nie. (3 Ziele)
+- **Hauptlabor 1b — *Warnzeichen- & Hilfe-Lotse*:** Zehn erfundene Fälle verlangen je zwei Entscheidungen: **Was jetzt sofort?** (`112` rufen · anhalten oder nicht fahren · heute noch Hilfe holen · nicht abrupt aufhören · kein Notfall) und **Was dann?** (3 Ziele: akute Notfälle, Fahrt und Entzug, Termin oder Selbsthilfe). Richtig sind nur diese Kombinationen (in Fall 2 zusätzlich `112`):
+
+| Fall | Was jetzt sofort? | Was dann? |
+| --- | --- | --- |
+| 1. Ein Freund kündigt an, sich heute Nacht das Leben zu nehmen | `112` rufen, bei ihm bleiben | Rettungsdienst oder Klinik übernimmt |
+| 2. Eine Bekannte denkt seit Tagen daran, nicht mehr leben zu wollen, ohne Plan für heute | Heute noch Hilfe holen | Praxis, Klinik oder Krisendienst; TelefonSeelsorge zum Reden; spitzt es sich zu, `112` |
+| 3. Krampfanfall oder Verwirrtheit, nachdem jemand aufgehört hat zu trinken | `112` rufen | Rettungsdienst oder Klinik übernimmt |
+| 4. Jemand trinkt täglich viel und will morgen allein aufhören | Nicht abrupt aufhören | Zuerst in die Arztpraxis, Entzug ärztlich begleiten lassen |
+| 5. Toni nickt auf dem Heimweg am Steuer ein | Sofort sicher anhalten | 10 bis 20 Minuten schlafen |
+| 6. Toni ist nach dem Kurzschlaf noch schläfrig | Nicht weiterfahren | Abholen lassen oder anders nach Hause |
+| 7. Seit drei Wochen fast täglich gedrückt und ohne Antrieb | Kein Notfall | Termin in der Praxis; keine Selbstdiagnose |
+| 8. Seit Wochen ungeklärt müde, nach kleiner Anstrengung tagelang schlechter | Kein Notfall | Termin in der Praxis; bis dahin Belastung nicht steigern |
+| 9. Zwei harte Arbeitstage, müde, sonst geht es gut | Kein Notfall | Selbsthilfe ausprobieren |
+| 10. Steuererklärung seit Wochen verschoben, sonst geht es gut | Kein Notfall | Selbsthilfe ausprobieren |
+
+*Invarianten, positiv gefasst:* Fall 1 und 3 erreichen das Ziel **ausschließlich** über `112`, Fall 5 und 6 **ausschließlich** über Anhalten oder Nichtfahren, Fall 4 **ausschließlich** über ärztliche Begleitung vor dem Aufhören, Fall 2 **ausschließlich** über Hilfe noch am selben Tag oder `112`. Fall 7 und 8 gelten mit „Selbsthilfe“ nie als gelöst. Tests in Stufe 1 prüfen jede Kombination aus Fall, Sofortmaßnahme und Folgeschritt, und die Rückmeldung bezieht sich immer auf den gezeigten Fall.
 
 #### LB 2 · Anfangen statt aufschieben *(Stufe 1 · `etappe-2` · Startorange `--stage-hue: 24` · 4 Lektionen)*
 
@@ -343,19 +360,19 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | --- | --- | --- | --- |
 | `aufschieben-gefuehle` | Aufschieben ist kein Charakterfehler (`T04`) | Du erkennst das Gefühl hinter dem Aufschieben, unterscheidest Aufschieben von klugem Umplanen und formulierst eine sachliche statt abwertende Reaktion; ADHS-Hinweis inklusive (`implemented`). | Kreislauf „Aufgabe → Gefühl → Ausweichen“ |
 | `erster-handgriff` | Der erste Handgriff (`T05`) | Du zerlegst eine vage Aufgabe in einen sichtbaren Handgriff von wenigen Minuten und senkst die Startreibung in der Umgebung (`implemented`; Umsetzung `supported`). | **Hauptlabor 2a** |
-| `wenn-dann-plaene` | Wenn-Dann-Pläne, die halten (`T05`) | Du baust einen Plan mit eindeutigem Auslöser und konkreter Handlung, prüfst ihn auf ein mögliches Hindernis und begrenzt dich auf wenige Pläne (`implemented`). | **Hauptlabor 2b** |
+| `wenn-dann-plaene` | Wenn-Dann-Pläne, die halten (`T05`) | Du baust einen Plan mit eindeutigem Auslöser und konkreter Handlung, prüfst ihn auf ein mögliches Hindernis und schätzt die Wirkung realistisch ein: belegt, aber klein (`implemented`). | **Hauptlabor 2b** |
 | `zeit-fristen-streichen` | Zeit schätzen, Puffer, Streichen (`T06`) | Du schätzt eine Dauer aus früheren Erfahrungen, planst Puffer ein, machst Fortschritt sichtbar und streichst Unwichtiges, ohne Zwischenfristen als Wundermittel zu behandeln (`implemented`). | Schätz- und Puffer-Balken (SVG) |
 
 - **Hauptlabor 2a — *Reibungs- & Startschwellen-Werkstatt*:** Kims Steuererklärung und Sams Bewerbung werden in Handgriffe zerlegt; Regler verstellen Weg, Vorbereitung und Ablenkung. *Invariante:* „Einfach motivierter sein“ senkt die Schwelle nie. (3 Ziele)
-- **Hauptlabor 2b — *Wenn-Dann-Plan-Werkstatt*:** Aus Bausteinen entstehen Pläne; die Rückmeldung zeigt gezielt auf das schwache Feld (Auslöser unklar, Handlung vage, Hindernis fehlt, zu viele Pläne). (3 Ziele)
-- *Abgrenzung:* `meister-klarheit-ordnung` nutzt Wenn-Dann-Pläne nur für den Haushalts-Reset. Hier geht es um Bauweise, Wirkungsgröße, Hindernisse und die Grenze bei vielen Zielen.
+- **Hauptlabor 2b — *Wenn-Dann-Plan-Werkstatt*:** Aus Bausteinen entstehen Pläne; die Rückmeldung zeigt gezielt auf das schwache Feld (Auslöser unklar, Handlung vage, Hindernis fehlt). Viele Pläne auf einmal lösen einen Hinweis aus, gelten aber nicht als Fehler, weil die Studienlage dazu uneinheitlich ist. (3 Ziele)
+- *Abgrenzung:* `meister-klarheit-ordnung` lehrt den Grundaufbau eines Wenn-Dann-Plans bereits am Haushalts-Reset. Hier kommen das Hindernis, verschiedene Arten von Auslösern und die aktuelle, kleinere Wirkungsgröße dazu.
 
 #### LB 3 · Scheinerholung erkennen *(Stufe 2 · `etappe-3` · Magenta `--stage-hue: 330` · 4 Lektionen)*
 
 | Stabile Lektions-ID | Titel | Prüfbare Kernkompetenz (`coverage.json`) | Interaktion |
 | --- | --- | --- | --- |
 | `medien-erholung-oder-flucht` | Erholung oder Flucht? (`T07`) | Du beurteilst eine Mediensituation nach Absicht, Gefühl danach und verdrängter Alternative statt nach Minuten oder „aktiv/passiv“ (`implemented`). | Drei-Fragen-Weiche (SVG) |
-| `serien-spiele-schlusspunkt` | Serien und Spiele mit Schlusspunkt (`T07`) | Du legst das Ende vor dem Anfang fest, schaltest automatische Wiedergabe ab und kennst die WHO-Merkmale einer Computerspielstörung, ohne Vielspielen vorschnell so zu nennen (`implemented`). | Abend-Zeitleiste mit Ausstiegspunkten |
+| `serien-spiele-schlusspunkt` | Serien und Spiele mit Schlusspunkt (`T07`) | Du legst das Ende vor dem Anfang fest, schaltest automatische Wiedergabe ab und kennst die WHO-Merkmale einer Computerspielstörung einschließlich der erheblichen Beeinträchtigung im Alltag, sodass du ein intensives Hobby nicht vorschnell so nennst (`implemented`). | Abend-Zeitleiste mit Ausstiegspunkten |
 | `smartphone-umgebung` | Das Handy unattraktiver machen (`T08`) | Du wählst wirksame Reibung (Verzögerung mit Abbruch-Angebot, Ort, Hinweise aus) und benennst, was an die frei werdende Zeit tritt (`implemented`). | **Hauptlabor 3** |
 | `feierabend-alkohol` | Das Glas am Abend (`T09`) | Du erklärst die Wirkung auf REM-Schlaf und zweite Nachthälfte, nennst die Empfehlungen von DHS und DGE und weißt, warum ein Entzug ärztlich begleitet wird (`implemented`; Beratung aufsuchen `supported`). | Nacht-Schaubild nach Dosis mit Kennzeichnung „unsicher“ |
 
@@ -380,34 +397,36 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | `offene-aufgaben-gruebeln` | Offenes parken, Grübeln unterbrechen (`T14`) | Du notierst zu jeder offenen Aufgabe den nächsten Schritt mit Zeitpunkt und unterscheidest Lösen von Grübeln (`implemented`). | Parkplatz-Schaubild |
 | `zubettgehen-sekundenschlaf` | Zu spät ins Bett, zu müde am Steuer (`T15`) | Du erkennst drei Muster des späten Zubettgehens, wählst eine passende Gegenmaßnahme und triffst bei Müdigkeit am Steuer die sichere Entscheidung (`implemented`). | Muster-Weiche und Fahrt-Entscheidung |
 
-- **Hauptlabor 5 — *Feierabend-, Ruhezeit- & Heimweg-Planer*:** Tonis Spätdienst und Alex’ Homeoffice: Arbeitsende, letzte Nachricht, Arbeitsbeginn und Heimweg sind verstellbar; das SVG rechnet die Ruhezeit in Stunden aus. *Invarianten:* Übermüdet weiterfahren erreicht kein Ziel. Das Labor behauptet nie, ein Verstoß liege sicher vor, sondern nennt mögliche Ausnahmen (§ 5 Abs. 2 und 3, § 7, § 18 ArbZG) und wer sie klärt. (3 Ziele)
+- **Hauptlabor 5 — *Feierabend-, Ruhezeit- & Heimweg-Planer*:** Tonis Spätdienst und Alex’ Homeoffice: Arbeitsende, letzte Nachricht, Arbeitsbeginn und Heimweg sind verstellbar. Das SVG zeigt **zwei getrennte Balken**: die *gesetzliche Ruhezeit* vom Ende der täglichen Arbeitszeit bis zum nächsten Arbeitsbeginn (§ 5 Abs. 1 ArbZG; der Heimweg zählt mit) und die *Zeit, die wirklich bleibt* (Ruhezeit ohne Wege). Ob eine kurze dienstliche Nachricht die Ruhezeit unterbricht, entscheidet das Labor nicht, sondern verweist auf Betriebs- oder Personalrat und Arbeitsschutzbehörde. *Invarianten:* Ein längerer Heimweg verkürzt nie den ersten Balken, immer den zweiten. Übermüdet weiterfahren erreicht kein Ziel. Das Labor behauptet nie, ein Verstoß liege sicher vor, sondern nennt mögliche Ausnahmen (§ 5 Abs. 2 und 3, § 7, § 18 ArbZG) und wer sie klärt. (3 Ziele)
 
 #### LB 6 · Stabil bleiben & Belastung senken *(Stufe 3 · `etappe-6` · Morgentürkis `--stage-hue: 186` · 3 Lektionen)*
 
 | Stabile Lektions-ID | Titel | Prüfbare Kernkompetenz (`coverage.json`) | Interaktion |
 | --- | --- | --- | --- |
-| `gewohnheiten-schlechte-tage` | Gewohnheiten für schlechte Tage (`T16`) | Du koppelst eine kleine Handlung an einen festen Auslöser, legst eine Minimalversion fest und ordnest Aussetzer und Zeitangaben richtig ein (`implemented`). | Verlaufskurve mit Aussetzer |
-| `wochenrhythmus-neustart` | Eine Woche mit Erholung und Neustart (`T17`) | Du trägst Erholung und Puffer zuerst in die Woche ein und formulierst nach einem Rückfall einen Neustart ohne Alles-oder-nichts-Denken (`implemented`). | Wochenraster (SVG) |
+| `gewohnheiten-schlechte-tage` | Gewohnheiten für schlechte Tage (`T16`) | Du koppelst eine kleine **Erholungs**-Handlung an einen festen Auslöser, legst für schlechte Tage eine Minimalversion fest und machst nach einem Aussetzer ohne Alles-oder-nichts-Denken weiter; die Zeitangaben zum Gewohnheitsaufbau sind nur kurze Wiederholung (`implemented`). | Verlaufskurve mit Aussetzer |
+| `wochenrhythmus-neustart` | Eine Woche mit Erholung und Neustart (`T17`) | Du trägst Erholung und Puffer zuerst in die Woche ein und planst nach einer Phase voller Scheinerholung einen konkreten Neustart (`implemented`). | Wochenraster (SVG) |
 | `belastung-senken-rechte` | Wenn die Last das Problem ist (`T18`) | Du unterscheidest eigene Stellschrauben von Aufgaben des Arbeitgebers, kennst Gefährdungsbeurteilung, Vorschlags- und Beschwerderecht und Wunschvorsorge und bereitest ein Gespräch vor (`implemented`; Gespräch führen `supported`). | **Hauptlabor 6** |
 
 - **Hauptlabor 6 — *Belastungs-Waage & Wochen-Planer*:** Aufgaben, Erholung und Unterstützung werden für Kim und Toni auf Woche und Zuständigkeit verteilt. *Invariante:* Ist die Last dauerhaft zu hoch, reicht zusätzliche Erholung nicht; mindestens eine Aufgabe muss wegfallen, verschoben oder abgegeben werden. (3 Ziele)
-- *Rechtlicher Rahmen (Hinweise, keine Rechtsberatung):* Der Arbeitgeber beurteilt auch psychische Belastungen (§ 5 Abs. 3 Nr. 6 ArbSchG). Beschäftigte dürfen Vorschläge machen und sich, wenn eine Beschwerde im Betrieb nichts bewirkt, an die Behörde wenden (§ 17 ArbSchG); eine unmittelbare erhebliche Gefahr müssen sie melden (§ 16 ArbSchG). Arbeitsmedizinische Wunschvorsorge regelt § 5a ArbMedVV, das betriebliche Eingliederungsmanagement nach mehr als sechs Wochen Krankheit im Jahr § 167 Abs. 2 SGB IX. Mindesturlaub (§ 3 BUrlG), Sonn- und Feiertagsruhe (§§ 9, 10 ArbZG) und der Anspruch auf Teilzeit (§ 8 TzBfG) haben jeweils eigene Voraussetzungen und Ausnahmen. Kurse zur Stressbewältigung können Krankenkassen nach § 20 SGB V fördern. Für Selbstständige gelten ArbZG und ArbSchG nicht wie für Beschäftigte; die Lektion sagt das ausdrücklich.
+- *Rechtlicher Rahmen (Hinweise, keine Rechtsberatung):* Die werktägliche Arbeitszeit ist auf acht Stunden begrenzt; bis zu zehn sind möglich, wenn der Durchschnitt innerhalb von sechs Kalendermonaten oder 24 Wochen acht Stunden nicht überschreitet (§ 3 ArbZG). Der Arbeitgeber beurteilt auch psychische Belastungen (§ 5 Abs. 3 Nr. 6 ArbSchG). Beschäftigte dürfen Vorschläge machen und sich, wenn eine Beschwerde im Betrieb nichts bewirkt, an die Behörde wenden (§ 17 ArbSchG); eine unmittelbare erhebliche Gefahr müssen sie melden (§ 16 ArbSchG). Arbeitsmedizinische Wunschvorsorge regelt § 5a ArbMedVV. Ist jemand innerhalb eines Jahres länger als sechs Wochen ununterbrochen oder wiederholt arbeitsunfähig, klärt der Arbeitgeber mit den zuständigen Stellen, wie sich die Arbeitsunfähigkeit überwinden lässt (betriebliches Eingliederungsmanagement). Das geht nur mit Zustimmung und Beteiligung der betroffenen Person (§ 167 Abs. 2 SGB IX). Mindesturlaub (§ 3 BUrlG), Sonn- und Feiertagsruhe (§§ 9, 10 ArbZG) und der Anspruch auf Teilzeit (§ 8 TzBfG) haben jeweils eigene Voraussetzungen und Ausnahmen. Kurse zur Stressbewältigung können Krankenkassen nach § 20 SGB V fördern. **Für wen gilt das?** Das ArbZG gilt für Arbeiterinnen und Arbeiter, Angestellte und Auszubildende (§ 2 Abs. 2 ArbZG), nicht für Selbstständige und nicht für Beamtinnen und Beamte, die eigene Arbeitszeitregeln haben. Das ArbSchG schließt Beamtinnen und Beamte ein (§ 2 Abs. 2 Nr. 4 ArbSchG); ihr Vorschlagsrecht richtet sich nach dem Beamtenrecht (§ 17 Abs. 1 ArbSchG). Die Lektion sagt das ausdrücklich.
 
 ### 5.4 ZAM-Karten und Abgrenzung zu bestehenden Paketen
 
-Die beiden älteren Weltwissen-Konzepte haben diesem Paket ausdrücklich drei Themen überlassen: Gewohnheitsaufbau (`meister-klarheit-ordnung`) sowie Alkohol als Bewältigung und abendliche Scheinerholung (`gesunde-ernaehrung`). Alle drei sind in LB 3 und LB 6 aufgenommen.
+Die Konzepte der ersten beiden Weltwissen-Pakete wollten diesem Paket drei Themen überlassen: Gewohnheitsaufbau (`meister-klarheit-ordnung`) sowie Alkohol als Bewältigung und abendliche Scheinerholung (`gesunde-ernaehrung`). Für die beiden letzten gilt das weiterhin (LB 3). **Den Gewohnheitsaufbau lehrt `meister-klarheit-ordnung` inzwischen selbst** (LB 1 und LB 6). Dieses Paket baut darauf auf und fragt dieselben Punkte nicht noch einmal ab.
 
-Eine Stichwortsuche über alle 259 Zellen des Repositorys (25 212 Karten) ergab nur wenige Berührungspunkte:
+Die Stichwortsuche über alle 259 Zellen des Repositorys (25 212 Karten) ergab diese Berührungspunkte:
 
 | Paket | Vorhanden | Abgrenzung in `traegheit-besiegen` |
 | --- | --- | --- |
-| `meister-klarheit-ordnung` | Wenn-Dann-Plan für den Haushalts-Reset, Umgebungsreibung in der Wohnung, Benachrichtigungen sortieren, offene Vorgänge erfassen | Bauweise und Wirkungsgröße von Wenn-Dann-Plänen, Handy-Reibung als Verhaltenshebel, Gedanken am Abend parken |
+| `meister-klarheit-ordnung` | Am Beispiel Haushalt: Wenn-Dann-Plan (d = 0,65 von 2006 und Spanne von 2025), Dauer des Gewohnheitsaufbaus (18 bis 254 Tage, keine 21-Tage-Regel), Aussetzer, 3-Minuten-Modus, Neustart an einem Zeitanker (Dai et al. 2014); dazu Umgebungsreibung, Benachrichtigungen, offene Vorgänge | **Keine Karte zu diesen Punkten.** Neu sind: Hindernis und realistische Wirkung bei Wenn-Dann-Plänen, Handy-Reibung, Minimalversion von *Erholung* an schlechten Tagen, Rückfall in Scheinerholung, Gedanken am Abend parken |
 | `gesunde-ernaehrung` | DGE-Position zu Alkohol, Koffein und Schlaf, schnelles Abendessen | Alkohol als vermeintliche Erholung, REM-Schlaf, Entzugsgefahr, Suchthilfe |
 | `super-eltern` | Eltern-Burnout (BR²), Reaktion auf eine Suizidankündigung, Medienzeiten für Kinder | Erschöpfung und Depression bei Erwachsenen allgemein, Unterschied Burnout und Depression |
 | Wirtschafts- und Sozialkundepakete | Gefährdungsbeurteilung, Jugendarbeitsschutz, Arbeitszeit aus Schülersicht | Ruhezeit und Beschwerderecht aus Sicht erwachsener Beschäftigter |
-| Biologie-, NT- und Sprachpakete | Alkohol, Sucht, Depression, Scrollen als Schulthema | Entscheidungen im eigenen Alltag |
+| Biologie- und NT-Pakete | Alkohol und Sucht, Depression als Schulthema | Entscheidungen im eigenen Alltag, Entzug, Hilfe |
+| Chemiepakete (11 der 22 Zellen mit dem Stichwort „Alkohol“) | Alkohole als Stoffklasse | Keine Überschneidung |
+| Deutsch-, Englisch- und Politikpakete | Scrollen und Sucht als Text- oder Diskussionsthema | Umgang mit dem eigenen Handy, ohne persönliche Daten |
 
-**Regeln für die 88 Karten:** ein Atom je Lektion, vier Karten je Atom (Tier 1 mit binärem `fast_check`, Tier 2 mit `sample_solution`), je zwei Distraktoren mit Begründung, kein `replaces`, kein `retired_items`. Karten fragen dauerhaftes Wissen ab, etwa das Erholungsparadox, die vier Erholungserfahrungen, den Aufbau eines Wenn-Dann-Plans, die Hauptsymptome einer Depression, die Entzugsregel, die Regel bei Müdigkeit am Steuer und die elf Stunden Ruhezeit. Keine Karte fragt nach dem eigenen Verhalten, und keine Karte fragt Telefonnummern mit wechselnden Sprechzeiten ab.
+**Regeln für die 88 Karten:** ein Atom je Lektion, vier Karten je Atom (Tier 1 mit binärem `fast_check`, Tier 2 mit `sample_solution`), je zwei Distraktoren mit Begründung, kein `replaces`, kein `retired_items`. Karten fragen dauerhaftes Wissen ab, etwa das Erholungsparadox, die vier Erholungserfahrungen, das eingeplante Hindernis und die realistische Wirkung eines Wenn-Dann-Plans, die drei Hauptsymptome einer Depression samt der Grenze zur Diagnose, die Entzugsregel, die Regel bei Müdigkeit am Steuer und die elf Stunden Ruhezeit. Keine Karte fragt nach dem eigenen Verhalten, und keine Karte fragt Telefonnummern mit wechselnden Sprechzeiten ab.
 
 ---
 
@@ -418,13 +437,13 @@ Eine Stichwortsuche über alle 259 Zellen des Repositorys (25 212 Karten) ergab 
 | **Gesamtzuschnitt** | **Variante B** (6 LB, 22 Lektionen, 8 Hauptlabore, 88 Karten) | Variante A (14 Lektionen; Alkohol und Belastung fehlen fast ganz) |
 | **Stufe 1** | **LB 1 + LB 2** (lückenloser Lernweg; Scheinerholung und echte Erholung erscheinen gemeinsam in Stufe 2) | LB 1 + LB 3 wie bei den bisherigen Paketen (zeigt Scheinerholung ohne Gegenangebot; Alkohol-Schutzhinweis dann direkt in der Fachlektion) |
 | **Energie-Simulator** | Zeigt **Richtungen mit Beleggrad**; keine erfundenen Prozentwerte | Kurve mit Zahlen wie in der ersten Skizze in § 4.1 (täuscht Genauigkeit vor, die keine Studie hergibt) |
-| **Zeile „Wie sicher ist das?“** | In jeder Lektion, drei feste Angaben | Nur im Quellendokument |
-| **Verbotene Lehrsätze** | Liste aus 2.9 wird im Stufe-1-PR als Test umgesetzt (z. B. kein „21 Tage“, kein Verweis auf die zurückgezogene Studie als Beleg) | Nur redaktionelle Prüfung |
+| **Kennzeichnung „Wie sicher ist das?“** | An jeder Kernaussage, drei feste Angaben | Einmal je Lektion (verwischt gemischte Belege) oder nur im Quellendokument |
+| **Verbotene Lehrsätze** | Liste aus 2.9 wird im Stufe-1-PR als Test umgesetzt (z. B. kein „21 Tage“, kein Verweis auf die zurückgezogene Studie als Beleg, kein d = 0,65 ohne den aktuellen Wert) | Nur redaktionelle Prüfung |
 | **App-Grundlage** | Kopie der JSON-Shell aus `super-eltern` (neuester Stand mit den Korrekturen aus v0.3), eigene `localStorage`-Schlüssel, Port **`5434`** | Neue Shell |
 | **`academy.json`** | Bleibt in diesem PR unverändert; Umzug von `planned_packages` nach `pakete` mit Stufe 1 | Vorab-Änderung im Konzept-PR |
 | **Datenschutz** | Nur erfundene Personen, keine Eingabe eigener Gesundheitsdaten, kein Punktwert, kein Selbsttest auf Depression oder Sucht (nur Verweis auf Fachstellen) | Persönliche Tracker (abgelehnt) |
 
-Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die vier Schutzhinweise mit Tests, `docs/traegheit-besiegen-quellen.md` und der Umzug in `academy.json`.
+Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die vier Schutzhinweise und alle Kombinationen aus Labor 1b mit Tests, `docs/traegheit-besiegen-quellen.md` und der Umzug in `academy.json`.
 
 **Pflege des Konzepts.** Vor jeder Stufe werden Rechtsstand (insbesondere ArbZG), Rufnummern mit Sprechzeiten und Rückzugsvermerke der zitierten Studien erneut geprüft.
 
@@ -434,7 +453,7 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die vier S
 
 ### 7.1 Fachliteratur (76 DOI-registrierte Publikationen)
 
-*Bibliografische Daten am 2026-12-22 über CrossRef abgerufen, einschließlich Rückzugsvermerken. Zitierte Kennzahlen gegen die Abstracts abgeglichen; Volltexte wurden nicht durchgehend gelesen.*
+*Bibliografische Daten am 2026-12-22 über CrossRef abgerufen, einschließlich Rückzugsvermerken. Zitierte Kennzahlen gegen die Abstracts abgeglichen; Volltexte wurden nicht durchgehend gelesen. Die Einzelwerte aus Sheeran, Listrom & Gollwitzer (2025) stammen aus dem Volltext im Repositorium der Universität Konstanz (KOPS).*
 
 1. Aeon, B., Faber, A. & Panaccio, A. (2021). Does time management work? A meta-analysis. *PLOS ONE*, 16(1), e0245066. https://doi.org/10.1371/journal.pone.0245066
 2. Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A. & Tulbure, B. T. (2022). "Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. *PLOS ONE*, 17(8), e0272460. https://doi.org/10.1371/journal.pone.0272460
@@ -513,67 +532,69 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die vier S
 75. White, M. P., Alcock, I., Grellier, J., Wheeler, B. W., Hartig, T. et al. (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. *Scientific Reports*, 9(1), 7730. https://doi.org/10.1038/s41598-019-44097-3
 76. Zimmermann, L. & Sobolev, M. (2023). Digital Strategies for Screen Time Reduction: A Randomized Field Experiment. *Cyberpsychology, Behavior, and Social Networking*, 26(1), 42–49. https://doi.org/10.1089/cyber.2022.0027
 
-### 7.2 Rechts- und Fachquellen (46 Quellen)
+### 7.2 Rechts- und Fachquellen (48 Quellen)
 
 *Alle am 2026-12-22 abgerufen (HTTP 200, keine Weiterleitung, Seitentitel gelesen). Seiten der BAuA, der GDA und das AWMF-Register verweigerten den automatischen Abruf und werden deshalb nicht verlinkt; für Müdigkeit und Depression stehen die Seiten von DEGAM und NVL-Programm.*
 
 #### A. Gesetze und Verordnungen (gesetze-im-internet.de)
 
-1. **§ 3 ArbZG** (Arbeitszeit der Arbeitnehmer): https://www.gesetze-im-internet.de/arbzg/__3.html
-2. **§ 4 ArbZG** (Ruhepausen): https://www.gesetze-im-internet.de/arbzg/__4.html
-3. **§ 5 ArbZG** (Ruhezeit (elf Stunden, Abs. 2 und 3 mit Ausnahmen)): https://www.gesetze-im-internet.de/arbzg/__5.html
-4. **§ 7 ArbZG** (Abweichende Regelungen durch Tarif- oder Betriebsvereinbarung): https://www.gesetze-im-internet.de/arbzg/__7.html
-5. **§ 9 ArbZG** (Sonn- und Feiertagsruhe): https://www.gesetze-im-internet.de/arbzg/__9.html
-6. **§ 10 ArbZG** (Ausnahmen von der Sonn- und Feiertagsruhe): https://www.gesetze-im-internet.de/arbzg/__10.html
-7. **§ 18 ArbZG** (Nichtanwendung, u. a. leitende Angestellte): https://www.gesetze-im-internet.de/arbzg/__18.html
-8. **§ 4 ArbSchG** (Allgemeine Grundsätze; Nr. 2 Gefahr an der Quelle, Nr. 5 Nachrang individueller Maßnahmen): https://www.gesetze-im-internet.de/arbschg/__4.html
-9. **§ 5 ArbSchG** (Beurteilung der Arbeitsbedingungen; Abs. 3 Nr. 6 psychische Belastungen): https://www.gesetze-im-internet.de/arbschg/__5.html
-10. **§ 16 ArbSchG** (Besondere Unterstützungspflichten): https://www.gesetze-im-internet.de/arbschg/__16.html
-11. **§ 17 ArbSchG** (Rechte der Beschäftigten): https://www.gesetze-im-internet.de/arbschg/__17.html
-12. **§ 5a ArbMedVV** (Wunschvorsorge): https://www.gesetze-im-internet.de/arbmedvv/__5a.html
-13. **§ 167 SGB IX** (Prävention und betriebliches Eingliederungsmanagement (Abs. 2)): https://www.gesetze-im-internet.de/sgb_9_2018/__167.html
-14. **§ 20 SGB V** (Primäre Prävention und Gesundheitsförderung): https://www.gesetze-im-internet.de/sgb_5/__20.html
-15. **§ 3 BUrlG** (Dauer des Urlaubs): https://www.gesetze-im-internet.de/burlg/__3.html
-16. **§ 8 TzBfG** (Zeitlich nicht begrenzte Verringerung der Arbeitszeit): https://www.gesetze-im-internet.de/tzbfg/__8.html
-17. **§ 315c StGB** (Gefährdung des Straßenverkehrs): https://www.gesetze-im-internet.de/stgb/__315c.html
+1. **§ 2 ArbZG** (Begriffsbestimmungen: Arbeitszeit, Arbeitnehmer): https://www.gesetze-im-internet.de/arbzg/__2.html
+2. **§ 3 ArbZG** (Arbeitszeit der Arbeitnehmer): https://www.gesetze-im-internet.de/arbzg/__3.html
+3. **§ 4 ArbZG** (Ruhepausen): https://www.gesetze-im-internet.de/arbzg/__4.html
+4. **§ 5 ArbZG** (Ruhezeit (elf Stunden, Abs. 2 und 3 mit Ausnahmen)): https://www.gesetze-im-internet.de/arbzg/__5.html
+5. **§ 7 ArbZG** (Abweichende Regelungen durch Tarif- oder Betriebsvereinbarung): https://www.gesetze-im-internet.de/arbzg/__7.html
+6. **§ 9 ArbZG** (Sonn- und Feiertagsruhe): https://www.gesetze-im-internet.de/arbzg/__9.html
+7. **§ 10 ArbZG** (Ausnahmen von der Sonn- und Feiertagsruhe): https://www.gesetze-im-internet.de/arbzg/__10.html
+8. **§ 18 ArbZG** (Nichtanwendung, u. a. leitende Angestellte): https://www.gesetze-im-internet.de/arbzg/__18.html
+9. **§ 2 ArbSchG** (Begriffsbestimmungen: Beschäftigte, auch Beamtinnen und Beamte): https://www.gesetze-im-internet.de/arbschg/__2.html
+10. **§ 4 ArbSchG** (Allgemeine Grundsätze; Nr. 2 Gefahr an der Quelle, Nr. 5 Nachrang individueller Maßnahmen): https://www.gesetze-im-internet.de/arbschg/__4.html
+11. **§ 5 ArbSchG** (Beurteilung der Arbeitsbedingungen; Abs. 3 Nr. 6 psychische Belastungen): https://www.gesetze-im-internet.de/arbschg/__5.html
+12. **§ 16 ArbSchG** (Besondere Unterstützungspflichten): https://www.gesetze-im-internet.de/arbschg/__16.html
+13. **§ 17 ArbSchG** (Rechte der Beschäftigten): https://www.gesetze-im-internet.de/arbschg/__17.html
+14. **§ 5a ArbMedVV** (Wunschvorsorge): https://www.gesetze-im-internet.de/arbmedvv/__5a.html
+15. **§ 167 SGB IX** (Prävention und betriebliches Eingliederungsmanagement (Abs. 2)): https://www.gesetze-im-internet.de/sgb_9_2018/__167.html
+16. **§ 20 SGB V** (Primäre Prävention und Gesundheitsförderung): https://www.gesetze-im-internet.de/sgb_5/__20.html
+17. **§ 3 BUrlG** (Dauer des Urlaubs): https://www.gesetze-im-internet.de/burlg/__3.html
+18. **§ 8 TzBfG** (Zeitlich nicht begrenzte Verringerung der Arbeitszeit): https://www.gesetze-im-internet.de/tzbfg/__8.html
+19. **§ 315c StGB** (Gefährdung des Straßenverkehrs): https://www.gesetze-im-internet.de/stgb/__315c.html
 
 #### B. Müdigkeit, Depression, Burnout und weitere Abklärung
 
-18. **Nationale VersorgungsLeitlinie Unipolare Depression** (Version 3, 2022, gültig bis 29.09.2027): https://www.leitlinien.de/themen/depression
-19. **DEGAM, S3-Leitlinie Müdigkeit (053-002)** (publiziert 01/2023, gültig bis 12/2027): https://www.degam.de/leitlinie-s3-053-002
-20. **IQWiG, Depression** (Haupt- und Nebensymptome, Zwei-Wochen-Kriterium): https://www.gesundheitsinformation.de/depression.html
-21. **IQWiG, Wer hilft bei Depressionen?** (Anlaufstellen): https://www.gesundheitsinformation.de/wer-hilft-bei-depressionen.html
-22. **IQWiG, Was ist ein Burnout?** (Abgrenzung zur Depression, Grenzen von Fragebögen): https://www.gesundheitsinformation.de/was-ist-ein-burnout.html
-23. **IQWiG, Schlafprobleme und Schlafstörungen (Insomnie)** (Hinweis für das dritte Muster des späten Zubettgehens): https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html
-24. **gesund.bund.de, ADHS** (Symptome und Diagnosestellung, auch bei Erwachsenen): https://gesund.bund.de/adhs
-25. **WHO, Burn-out an “occupational phenomenon”** (Einordnung in der ICD-11): https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
-26. **WHO, Gaming disorder** (Merkmale und Häufigkeit der Computerspielstörung): https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
-27. **WHO, Mental health at work** (Vorrang organisatorischer Maßnahmen): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+20. **Nationale VersorgungsLeitlinie Unipolare Depression** (Version 3, 2022, gültig bis 29.09.2027): https://www.leitlinien.de/themen/depression
+21. **DEGAM, S3-Leitlinie Müdigkeit (053-002)** (Seite und Kurzfassung gelesen; publiziert 01/2023, gültig bis 12/2027): https://www.degam.de/leitlinie-s3-053-002
+22. **IQWiG, Depression** (Haupt- und Nebensymptome, Zwei-Wochen-Kriterium): https://www.gesundheitsinformation.de/depression.html
+23. **IQWiG, Wer hilft bei Depressionen?** (Anlaufstellen): https://www.gesundheitsinformation.de/wer-hilft-bei-depressionen.html
+24. **IQWiG, Was ist ein Burnout?** (Abgrenzung zur Depression, Grenzen von Fragebögen): https://www.gesundheitsinformation.de/was-ist-ein-burnout.html
+25. **IQWiG, Schlafprobleme und Schlafstörungen (Insomnie)** (Hinweis für das dritte Muster des späten Zubettgehens): https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html
+26. **gesund.bund.de, ADHS** (Symptome und Diagnosestellung, auch bei Erwachsenen): https://gesund.bund.de/adhs
+27. **WHO, Burn-out an “occupational phenomenon”** (Einordnung in der ICD-11): https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
+28. **WHO, Gaming disorder** (Merkmale und Häufigkeit der Computerspielstörung): https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
+29. **WHO, Mental health at work** (Vorrang organisatorischer Maßnahmen): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
 
 #### C. Alkohol und Sucht
 
-28. **DHS, Empfehlungen zum Umgang mit Alkohol** (am besten kein Alkohol, keine Grenzwerte mehr): https://www.dhs.de/suechte/alkohol/empfehlungen-zum-umgang-mit-alkohol/
-29. **DHS, Suchthilfeverzeichnis** (Beratungsstellen vor Ort): https://www.dhs.de/service/suchthilfeverzeichnis/
-30. **DGE, Positionspapier Alkohol** (keine sichere Menge, Verzicht empfohlen): https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alkohol/
-31. **BMG, Alkohol** (kein risikofreier Konsum): https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/a/alkohol
-32. **WHO-Regionalbüro für Europa, No level of alcohol consumption is safe for our health** (Mitteilung vom 04.01.2023): https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health
-33. **BIÖG, Kenn dein Limit: Alkoholentzug** (lebensbedrohliche Entzugserscheinungen, ärztliche Begleitung): https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/
-34. **BIÖG, Beratungsangebote Sucht** (Rufnummern und Sprechzeiten beider Telefone): https://www.bioeg.de/service/beratungsangebote/sucht/
+30. **DHS, Empfehlungen zum Umgang mit Alkohol** (am besten kein Alkohol, keine Grenzwerte mehr): https://www.dhs.de/suechte/alkohol/empfehlungen-zum-umgang-mit-alkohol/
+31. **DHS, Suchthilfeverzeichnis** (Beratungsstellen vor Ort): https://www.dhs.de/service/suchthilfeverzeichnis/
+32. **DGE, Positionspapier Alkohol** (keine sichere Menge, Verzicht empfohlen): https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alkohol/
+33. **BMG, Alkohol** (kein risikofreier Konsum): https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/a/alkohol
+34. **WHO-Regionalbüro für Europa, No level of alcohol consumption is safe for our health** (Mitteilung vom 04.01.2023): https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health
+35. **BIÖG, Kenn dein Limit: Alkoholentzug** (lebensbedrohliche Entzugserscheinungen, ärztliche Begleitung): https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/
+36. **BIÖG, Beratungsangebote Sucht** (Rufnummern und Sprechzeiten beider Telefone): https://www.bioeg.de/service/beratungsangebote/sucht/
 
 #### D. Hilfe in Krisen und ärztliche Versorgung
 
-35. **gesund.bund.de, Nummern für den Notfall** (112, 116 117 und Krisentelefone): https://gesund.bund.de/notfallnummern
-36. **Stiftung Deutsche Depressionshilfe, Akute Suizidgefahr** (schnelle Hilfe und Notfallkontakte): https://www.deutsche-depressionshilfe.de/akut
-37. **Stiftung Deutsche Depressionshilfe, Suizidalität** (Alarmzeichen ernst nehmen, ansprechen, Hinweise für Angehörige): https://www.deutsche-depressionshilfe.de/wissen/suizidalitaet
-38. **Stiftung Deutsche Depressionshilfe, Info-Telefon Depression** (Rufnummer und Sprechzeiten): https://www.deutsche-depressionshilfe.de/hilfe/info-telefon
-39. **Österreichisches Gesundheitsportal, Suizidprävention: Was soll ich tun?** (Person bei akuter Gefahr nicht allein lassen; Notruf in Deutschland 112): https://www.gesundheit.gv.at/leben/suizidpraevention/angehoerige/was-soll-ich-tun.html
-40. **TelefonSeelsorge Deutschland** (Rufnummern, Tag und Nacht): https://www.telefonseelsorge.de/telefon/
-41. **116117, Psychotherapie** (psychotherapeutische Sprechstunde, Akutbehandlung): https://www.116117.de/de/psychotherapie.php
+37. **gesund.bund.de, Nummern für den Notfall** (112, 116 117 und Krisentelefone): https://gesund.bund.de/notfallnummern
+38. **Stiftung Deutsche Depressionshilfe, Akute Suizidgefahr** (schnelle Hilfe und Notfallkontakte): https://www.deutsche-depressionshilfe.de/akut
+39. **Stiftung Deutsche Depressionshilfe, Suizidalität** (Alarmzeichen ernst nehmen, ansprechen, Hinweise für Angehörige): https://www.deutsche-depressionshilfe.de/wissen/suizidalitaet
+40. **Stiftung Deutsche Depressionshilfe, Info-Telefon Depression** (Rufnummer und Sprechzeiten): https://www.deutsche-depressionshilfe.de/hilfe/info-telefon
+41. **psychenet.de (Universitätsklinikum Hamburg-Eppendorf), Suizidalität** (bei akutem Risiko Klinik oder 112, Person nicht allein lassen): https://www.psychenet.de/de/psychische-gesundheit/themen/suizidalitaet.html
+42. **TelefonSeelsorge Deutschland** (Rufnummern, Tag und Nacht): https://www.telefonseelsorge.de/telefon/
+43. **116117, Psychotherapie** (psychotherapeutische Sprechstunde, Akutbehandlung): https://www.116117.de/de/psychotherapie.php
 
 #### E. Müdigkeit am Steuer und Arbeitszeit
 
-42. **Runter vom Gas (BMV/DVR), Müdigkeit am Steuer** (1 919 Unfälle mit Personenschaden im Jahr 2025): https://www.runtervomgas.de/ratgeber-und-service/unfallursachen/muedigkeit-am-steuer/
-43. **DVR, Hellwach und sicher in die Ferien** (Pause, Kurzschlaf 10 bis 20 Minuten, Kaffee als Ergänzung): https://www.dvr.de/presse/presseinformationen/hellwach-und-sicher-in-die-ferien
-44. **DGUV, Was gegen Müdigkeit am Steuer hilft** (unwirksame Hausmittel): https://aug.dguv.de/verkehrssicherheit/muedigkeit-am-steuer/
-45. **ADAC, Sekundenschlaf am Steuer** (Vergleich mit Promillewerten, § 315c StGB): https://www.adac.de/gesundheit/gesund-unterwegs/strasse/muedigkeit-sekundenschlaf-auto/
-46. **BMAS, Regelungen zur Arbeitszeit** (Überblick zum Arbeitszeitgesetz): https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html
+44. **Runter vom Gas (BMV/DVR), Müdigkeit am Steuer** (1 919 Unfälle mit Personenschaden im Jahr 2025): https://www.runtervomgas.de/ratgeber-und-service/unfallursachen/muedigkeit-am-steuer/
+45. **DVR, Hellwach und sicher in die Ferien** (Pause, Kurzschlaf 10 bis 20 Minuten, Kaffee als Ergänzung): https://www.dvr.de/presse/presseinformationen/hellwach-und-sicher-in-die-ferien
+46. **DGUV, Was gegen Müdigkeit am Steuer hilft** (unwirksame Hausmittel): https://aug.dguv.de/verkehrssicherheit/muedigkeit-am-steuer/
+47. **ADAC, Sekundenschlaf am Steuer** (Vergleich mit Promillewerten, § 315c StGB): https://www.adac.de/gesundheit/gesund-unterwegs/strasse/muedigkeit-sekundenschlaf-auto/
+48. **BMAS, Regelungen zur Arbeitszeit** (Überblick zum Arbeitszeitgesetz): https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html
