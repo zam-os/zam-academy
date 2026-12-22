@@ -1,0 +1,1195 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:traegheit-besiegen",
+  "version": "2026.12.1",
+  "title": "Trägheit besiegen & echte Erholung (ZAM Academy)",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 2: Erholungsparadox, Arten von Müdigkeit, Umgebung statt Willenskraft, Warnzeichen und Hilfe, Aufschieben verstehen, erster Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit und Puffer. 32 Karten in 8 Atomen.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-22T20:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/traegheit-besiegen/",
+      "checked": "2026-12-22",
+      "label": "ZAM Academy · Trägheit besiegen & echte Erholung (LB 1 und LB 2)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/",
+      "checked": "2026-12-22",
+      "label": "Wendsche, J. & Lohmann-Haislah, A. (2017): A Meta-Analysis on Antecedents and Outcomes of Detachment from Work. Frontiers in Psychology 7. DOI 10.3389/fpsyg.2016.02072"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work",
+      "checked": "2026-12-22",
+      "label": "WHO: Mental health at work (englisch)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__4.html",
+      "checked": "2026-12-22",
+      "label": "§ 4 Arbeitsschutzgesetz: Allgemeine Grundsätze"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
+      "checked": "2026-12-22",
+      "label": "Albulescu, P. et al. (2022): “Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks. PLOS ONE 17(8), e0272460. DOI 10.1371/journal.pone.0272460"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9206544/",
+      "checked": "2026-12-22",
+      "label": "Wender, C. L. A., Manninen, M. & O’Connor, P. J. (2022): The Effect of Chronic Exercise on Energy and Fatigue States. Frontiers in Psychology 13, 907637. DOI 10.3389/fpsyg.2022.907637"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811027/",
+      "checked": "2026-12-22",
+      "label": "Trudel, C. et al. (2025): Boredom signals deviation from a cognitive homeostatic set point. Communications Psychology 3, 22. DOI 10.1038/s44271-025-00209-6"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11440622/",
+      "checked": "2026-12-22",
+      "label": "Barham, M., Bauerle, T. & Eiter, B. (2023): Are Fatigue and Sleepiness the Same? Mining, Metallurgy & Exploration 41, 53. DOI 10.1007/s42461-023-00892-1"
+    },
+    {
+      "uri": "https://www.degam.de/leitlinie-s3-053-002",
+      "checked": "2026-12-22",
+      "label": "DEGAM: S3-Leitlinie Müdigkeit, AWMF-Register 053-002 (gültig bis 12/2027)"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/entities/publication/b014f185-b8d7-4fb7-85de-173bc46581f1",
+      "checked": "2026-12-22",
+      "label": "Hagger, M. S. et al. (2016): A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science 11(4), 546–573. DOI 10.1177/1745691616652873"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12422598/",
+      "checked": "2026-12-22",
+      "label": "Vohs, K. D. et al. (2021): A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science 32(10), 1566–1581. DOI 10.1177/0956797621989733"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4736542/",
+      "checked": "2026-12-22",
+      "label": "Duckworth, A. L., Gendler, T. S. & Gross, J. J. (2016): Situational Strategies for Self-Control. Perspectives on Psychological Science 11(1), 35–55. DOI 10.1177/1745691615623247"
+    },
+    {
+      "uri": "https://www.psyarxiv.org/preprint/mg7w3/v1",
+      "checked": "2026-12-22",
+      "label": "Milyavskaya, M. & Inzlicht, M. (2017): What’s So Great About Self-Control? Social Psychological and Personality Science 8(6), 603–611. DOI 10.1177/1948550616679237 (Manuskript bei PsyArXiv)"
+    },
+    {
+      "uri": "https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/",
+      "checked": "2026-12-22",
+      "label": "BIÖG, Kenn dein Limit: Alkoholentzug"
+    },
+    {
+      "uri": "https://www.dvr.de/presse/presseinformationen/hellwach-und-sicher-in-die-ferien",
+      "checked": "2026-12-22",
+      "label": "Deutscher Verkehrssicherheitsrat: Hellwach und sicher in die Ferien"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/depression.html",
+      "checked": "2026-12-22",
+      "label": "IQWiG, gesundheitsinformation.de: Depression"
+    },
+    {
+      "uri": "https://eprints.whiterose.ac.uk/id/eprint/91793/",
+      "checked": "2026-12-22",
+      "label": "Sirois, F. & Pychyl, T. (2013): Procrastination and the Priority of Short-Term Mood Regulation. Social and Personality Psychology Compass 7(2), 115–127. DOI 10.1111/spc3.12011"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6125391/",
+      "checked": "2026-12-22",
+      "label": "Rozental, A. et al. (2018): Targeting Procrastination Using Psychological Treatments. Frontiers in Psychology 9, 1588. DOI 10.3389/fpsyg.2018.01588"
+    },
+    {
+      "uri": "https://gesund.bund.de/adhs",
+      "checked": "2026-12-22",
+      "label": "gesund.bund.de: ADHS, Symptome, Ursachen und Behandlung"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/entities/publication/42507a45-e0af-45cf-a38e-51b39cb0e5f4",
+      "checked": "2026-12-22",
+      "label": "McCrea, S. M. et al. (2008): Construal Level and Procrastination. Psychological Science 19(12), 1308–1314. DOI 10.1111/j.1467-9280.2008.02240.x"
+    },
+    {
+      "uri": "https://www.nature.com/articles/s41599-025-05000-w",
+      "checked": "2026-12-22",
+      "label": "Ghibellini, R. & Meier, B. (2025): Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications 12, 962. DOI 10.1057/s41599-025-05000-w"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/entities/publication/cf394f1f-49d8-4256-bf24-df7af124514a",
+      "checked": "2026-12-22",
+      "label": "Sheeran, P., Listrom, O. & Gollwitzer, P. M. (2025): The when and how of planning: Meta-analysis of implementation intentions in 642 tests. European Review of Social Psychology 36(1), 162–194. DOI 10.1080/10463283.2024.2334563"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
+      "checked": "2026-12-22",
+      "label": "Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement: A Meta-analysis. Advances in Experimental Social Psychology 38, 69–119. DOI 10.1016/s0065-2601(06)38002-1"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892/",
+      "checked": "2026-12-22",
+      "label": "Wang, G., Wang, Y. & Gai, X. (2021): A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology 12, 565202. DOI 10.3389/fpsyg.2021.565202"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5976789/",
+      "checked": "2026-12-22",
+      "label": "Thomas, K. E. & König, C. J. (2018): Knowledge of Previous Tasks: Task Similarity Influences Bias in Task Duration Predictions. Frontiers in Psychology 9, 760. DOI 10.3389/fpsyg.2018.00760"
+    },
+    {
+      "uri": "https://eprints.whiterose.ac.uk/id/eprint/87431/",
+      "checked": "2026-12-22",
+      "label": "Harkin, B. et al. (2016): Does Monitoring Goal Progress Promote Goal Attainment? Psychological Bulletin 142(2), 198–229. DOI 10.1037/bul0000025"
+    },
+    {
+      "uri": "https://www.nber.org/papers/w19874",
+      "checked": "2026-12-22",
+      "label": "Bisin, A. & Hyndman, K. (2020): Present-bias, procrastination and deadlines in a field experiment. Games and Economic Behavior 119, 339–357. DOI 10.1016/j.geb.2019.11.010 (Arbeitspapier beim NBER)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+      "atom_uri": "urn:zam:atom:01MAFG5FG1EAKEJ3CX3DY5QJDC",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-erholungsparadox-teufelskreis",
+      "title": "Erholungsparadox und Kreislauf der Erschöpfung",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erholungsparadox-teufelskreis",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-1",
+          "topic_title": "Erschöpfung verstehen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1E3EA39CF8JW6FYS6",
+          "slug": "tb-erholungsparadox-paradox",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist das Erholungsparadox?",
+          "concept": "Nach belastenden Tagen ist Erholung nötiger, gelingt aber im Schnitt schlechter.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erholungsparadox-teufelskreis",
+          "materiality": "material",
+          "sample_solution": "Hohe Anforderungen bei der Arbeit gehen im Schnitt mit weniger Abschalten am Abend einher. Wer viel Erholung braucht, bekommt also oft weniger davon.",
+          "choice_distractors": [
+            {
+              "text": "Nach ruhigen Tagen ist Erholung nötiger, gelingt dann aber im Schnitt schlechter.",
+              "reason": "Vertauscht ruhige und belastende Tage."
+            },
+            {
+              "text": "Nach belastenden Tagen gelingt Erholung im Schnitt besser, weil sie so nötig ist.",
+              "reason": "Der höhere Bedarf macht Abschalten nicht leichter, sondern geht mit schlechterem Abschalten einher."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach belastenden Tagen ist Erholung nötiger, gelingt aber im Schnitt schlechter.",
+              "Nach belastenden Tagen ist Erholung überflüssig, weil der Körper dann im Schwung ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1FDSMBT49XWPBR7K7",
+          "slug": "tb-erholungsparadox-dauerlast",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Die Last ist seit Monaten zu hoch, gute Abende reichen nicht mehr. Was muss sich ändern?",
+          "concept": "Die Belastung selbst: Aufgaben fallen weg, warten oder gehen an andere.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erholungsparadox-teufelskreis",
+          "materiality": "material",
+          "sample_solution": "Bei dauerhaft zu hoher Last entlastet ein guter Abend nur kurz. Auch im Arbeitsschutz setzt man zuerst an der Quelle an und erst danach bei der einzelnen Person.",
+          "choice_distractors": [
+            {
+              "text": "Das Abendprogramm: Mehr Kurse und feste Rituale gleichen die Last aus.",
+              "reason": "Mehr Programm am Abend lässt die Ursache unverändert."
+            },
+            {
+              "text": "Die Einstellung: Wer die Last positiv sieht, braucht weniger Erholung.",
+              "reason": "Umdenken nimmt keine einzige Aufgabe weg."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Belastung selbst: Aufgaben fallen weg, warten oder gehen an andere.",
+              "Die eigene Disziplin: Wer sich mehr zusammenreißt, hält die Last aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1C64GD80Q85BM8DBP",
+          "slug": "tb-erholungsparadox-ansatzpunkte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "An welchen drei Stellen kannst du den Kreislauf aus Belastung, Abend und Schlaf unterbrechen?",
+          "concept": "Last am Tag senken, den Übergang in den Abend gestalten, den Schlaf schützen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erholungsparadox-teufelskreis",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel einen unnötigen Termin absagen, vor Feierabend den ersten Schritt für morgen notieren und zur geplanten Zeit ins Bett gehen. Der Kreislauf ist ein Denkmodell und läuft nicht bei allen gleich ab.",
+          "choice_distractors": [
+            {
+              "text": "Mehr Kaffee am Tag trinken, am Abend länger arbeiten, am Wochenende ausschlafen.",
+              "reason": "Das verschiebt die Erschöpfung, statt an Last, Abend oder Schlaf etwas zu bessern."
+            },
+            {
+              "text": "Am Tag schneller arbeiten, abends früher essen, morgens später aufstehen.",
+              "reason": "Keiner der drei Schritte senkt die Last oder hilft beim Abschalten."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1TEERHGHWRJ1W6BBC",
+          "slug": "tb-erholungsparadox-abschalten-grenze",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 4,
+          "question": "Ist mehr gedankliches Abschalten von der Arbeit in jeder Hinsicht besser?",
+          "concept": "Nein. Es geht mit weniger Erschöpfung einher, aber auch mit etwas weniger Kreativität.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erholungsparadox-teufelskreis",
+          "materiality": "material",
+          "sample_solution": "In einer Auswertung vieler Studien hing Abschalten mit weniger Erschöpfung und besserem Schlaf zusammen, mit Kreativität leicht negativ. Wer abends gern an einer Idee weiterdenkt, macht nichts falsch.",
+          "choice_distractors": [
+            {
+              "text": "Ja. Es geht mit weniger Erschöpfung, mehr Kreativität und besseren Stresswerten einher.",
+              "reason": "Mit Kreativität war der Zusammenhang leicht negativ, mit körperlichen Stresswerten gab es keinen."
+            },
+            {
+              "text": "Nein. Es geht mit mehr Erschöpfung und schlechterem Schlaf am nächsten Tag einher.",
+              "reason": "Kehrt den Befund um: Mehr Abschalten ging mit weniger Erschöpfung und besserem Schlaf einher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG1EM905CABH94M0VV6",
+      "atom_uri": "urn:zam:atom:01MAFG5FG1EM905CABH94M0VV6",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-muedigkeit-richtig-lesen",
+      "title": "Vier Arten von Müdigkeit und die erste Reaktion",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=muedigkeit-richtig-lesen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Wer den Kreislauf der Erschöpfung kennt, kann die Art der Müdigkeit am Abend gezielter bestimmen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-1",
+          "topic_title": "Erschöpfung verstehen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1QW3XFK0MJZTV5EE3",
+          "slug": "tb-muedigkeit-schlaefrigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du Schläfrigkeit im Unterschied zu geistiger Ermüdung?",
+          "concept": "Am Drang einzuschlafen, etwa an schweren Lidern oder Wegnicken im Sitzen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=muedigkeit-richtig-lesen",
+          "materiality": "material",
+          "sample_solution": "Schläfrig ist, wer jetzt einschlafen könnte. Nach langer Kopfarbeit macht man Fehler und liest Sätze mehrfach, muss aber nicht schläfrig sein.",
+          "choice_distractors": [
+            {
+              "text": "An schweren Armen und Beinen, während der Kopf völlig klar bleibt.",
+              "reason": "Das beschreibt körperliche Ermüdung."
+            },
+            {
+              "text": "An der Unlust auf eine Aufgabe, die zu leicht ist und nichts Neues bringt.",
+              "reason": "Das beschreibt Langeweile."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Drang einzuschlafen, etwa an schweren Lidern oder Wegnicken im Sitzen.",
+              "An Flüchtigkeitsfehlern, obwohl du jetzt auf keinen Fall einschlafen könntest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1N0WB9C7QWBCAJ1QP",
+          "slug": "tb-muedigkeit-erste-reaktion",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Was hilft zuerst bei Schläfrigkeit, was bei geistiger Ermüdung?",
+          "concept": "Bei Schläfrigkeit Schlaf, bei geistiger Ermüdung eine Pause oder ein Wechsel.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=muedigkeit-richtig-lesen",
+          "materiality": "material",
+          "sample_solution": "Eine Arbeitspause beseitigt Schläfrigkeit nicht unbedingt. Kurze Pausen verringern dagegen geistige Ermüdung ein wenig, und eine andere Art von Aufgabe entlastet die Konzentration.",
+          "choice_distractors": [
+            {
+              "text": "Bei Schläfrigkeit Bewegung, bei geistiger Ermüdung starker Kaffee.",
+              "reason": "Beides ersetzt weder den Schlaf noch die Pause."
+            },
+            {
+              "text": "Bei Schläfrigkeit eine neue Aufgabe, bei geistiger Ermüdung mehr Tempo.",
+              "reason": "Eine neue Aufgabe passt zu Langeweile, mehr Tempo verstärkt die Ermüdung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei Schläfrigkeit Schlaf, bei geistiger Ermüdung eine Pause oder ein Wechsel.",
+              "Bei Schläfrigkeit eine Pause, bei geistiger Ermüdung mehr Konzentration."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG11VKSA8A3SH9H7J66",
+          "slug": "tb-muedigkeit-langeweile",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was signalisiert Langeweile, und was hilft dagegen?",
+          "concept": "Der Kopf ist gerade nicht passend gefordert; es hilft eine anspruchsvollere Aufgabe.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=muedigkeit-richtig-lesen",
+          "materiality": "material",
+          "sample_solution": "Langeweile fühlt sich leicht wie Müdigkeit an. Ausruhen macht sie eher schlimmer. Es hilft etwas mit mehr Anspruch, Neuem oder Sinn.",
+          "choice_distractors": [
+            {
+              "text": "Der Körper braucht dringend Schlaf; es hilft, sich sofort eine Stunde hinzulegen.",
+              "reason": "Verwechselt Langeweile mit Schläfrigkeit."
+            },
+            {
+              "text": "Der Wille ist zu schwach; es hilft, die gleiche Aufgabe länger durchzuhalten.",
+              "reason": "Macht aus einem Signal der Unterforderung einen Charakterfehler."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1JH441F29WZ2WN2PG",
+          "slug": "tb-muedigkeit-bewegung-einmal",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was bewirkt eine einzelne Einheit Bewegung im Durchschnitt bei Müdigkeit?",
+          "concept": "Sie hebt das Energiegefühl, die Ermüdung senkt sie aber nicht.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=muedigkeit-richtig-lesen",
+          "materiality": "material",
+          "sample_solution": "Erst Training über mehrere Wochen verringert Ermüdung im Schnitt etwas. Werden Beschwerden nach Anstrengung länger schlechter, meidest du Überanstrengung und lässt das ärztlich abklären.",
+          "choice_distractors": [
+            {
+              "text": "Sie beseitigt die Ermüdung sofort, das Energiegefühl bleibt gleich.",
+              "reason": "Vertauscht die Befunde: Das Energiegefühl steigt, die Ermüdung sinkt im Schnitt nicht."
+            },
+            {
+              "text": "Sie ersetzt den Schlaf, wenn die letzte Nacht zu kurz war.",
+              "reason": "Gegen Schläfrigkeit hilft nur Schlaf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG1AJ6YRRDRWPFPPX79",
+      "atom_uri": "urn:zam:atom:01MAFG5FG1AJ6YRRDRWPFPPX79",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-willenskraft-und-umgebung",
+      "title": "Umgebung statt Willenskraft",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=willenskraft-und-umgebung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "An erschöpften Abenden zeigt sich, warum eine vorbereitete Umgebung mehr trägt als ein Vorsatz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-1",
+          "topic_title": "Erschöpfung verstehen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG156PD52F088RQ3MVC",
+          "slug": "tb-willenskraft-akku-studien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ergaben zwei große Mehrlabor-Studien zum „Willenskraft-Akku“?",
+          "concept": "Der vermutete Effekt war nahe null und ließ sich nicht sicher nachweisen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=willenskraft-und-umgebung",
+          "materiality": "material",
+          "sample_solution": "23 Labore (2016) und später 36 Labore (2021) prüften, ob Anstrengung die nächste Aufgabe schwächt. Die Unterschiede lagen bei d = 0,04 und 0,06. Müdigkeit ist trotzdem echt, nur dieses Modell ist nicht gesichert.",
+          "choice_distractors": [
+            {
+              "text": "Der Effekt war groß, trat aber nur bei Personen ohne Training auf.",
+              "reason": "Einen großen Effekt fand keine der beiden Studien."
+            },
+            {
+              "text": "Der Effekt war klein, bewies aber, dass Müdigkeit nur eingebildet ist.",
+              "reason": "Die Studien prüften ein Labormodell und widerlegen Müdigkeit nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der vermutete Effekt war nahe null und ließ sich nicht sicher nachweisen.",
+              "Der Effekt war groß: Willenskraft ist abends messbar aufgebraucht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1BY1XVD6CKG7PNQBF",
+          "slug": "tb-willenskraft-frueh-ansetzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann im Verlauf einer Versuchung kostet Selbstkontrolle am wenigsten Mühe?",
+          "concept": "Möglichst früh, indem du die Situation wählst oder veränderst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=willenskraft-und-umgebung",
+          "materiality": "material",
+          "sample_solution": "Am Anfang ist der Drang noch klein. Wer das Handy vorher in den Flur legt, muss ihm später nicht widerstehen. Das ist eine gut begründete fachliche Empfehlung.",
+          "choice_distractors": [
+            {
+              "text": "In der Mitte, indem du dir die Versuchung genau ausmalst.",
+              "reason": "Wer sich die Versuchung ausmalt, verstärkt den Drang eher."
+            },
+            {
+              "text": "Immer gleich, denn es zählt allein, wie sehr du dich anstrengst.",
+              "reason": "Der Drang wächst mit der Zeit, deshalb kommt es auf den Zeitpunkt an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Möglichst früh, indem du die Situation wählst oder veränderst.",
+              "Möglichst spät, indem du den starken Drang bewusst unterdrückst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG13D04VXD3QX4GKZMP",
+          "slug": "tb-willenskraft-fuenf-punkte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Nenne die fünf Ansatzpunkte bei einer Versuchung, von früh nach spät.",
+          "concept": "Situation wählen, Situation verändern, Aufmerksamkeit lenken, anders bewerten, Drang unterdrücken.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=willenskraft-und-umgebung",
+          "materiality": "material",
+          "sample_solution": "Beispiel Bewerbung: in die Bücherei gehen, das Handy in den Flur legen, auf den Text schauen, an das Ziel denken, sich zusammenreißen. Die ersten beiden Punkte ändern die Situation.",
+          "choice_distractors": [
+            {
+              "text": "Drang unterdrücken, anders bewerten, Aufmerksamkeit lenken, Situation verändern, Situation wählen.",
+              "reason": "Das sind die richtigen Punkte in umgekehrter Reihenfolge."
+            },
+            {
+              "text": "Ziel aufschreiben, Belohnung festlegen, Drang aushalten, Rückfall notieren, neu beginnen.",
+              "reason": "Diese Schritte setzen nicht an der Entstehung der Versuchung an."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1NVHNF2Q0C68J66ZH",
+          "slug": "tb-willenskraft-versuchungen-zaehlen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was ging bei Studierenden mit mehr Zielerfolg einher: weniger Versuchungen oder mehr Zusammenreißen?",
+          "concept": "Weniger erlebte Versuchungen; wie sehr sie sich zusammenrissen, sagte den Erfolg nicht voraus.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=willenskraft-und-umgebung",
+          "materiality": "material",
+          "sample_solution": "Die Studierenden wurden über ein Semester immer wieder befragt. Das ist ein beobachteter Zusammenhang und kein Beweis für eine Ursache.",
+          "choice_distractors": [
+            {
+              "text": "Mehr Zusammenreißen; die Zahl der erlebten Versuchungen spielte für den Erfolg keine Rolle.",
+              "reason": "Dreht den Befund um."
+            },
+            {
+              "text": "Beides gleich stark; Erfolg hatte, wer viele Versuchungen erlebte und allen widerstand.",
+              "reason": "Viele Versuchungen gingen mit weniger Erfolg einher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG18AY46P40N5A1Q2KF",
+      "atom_uri": "urn:zam:atom:01MAFG5FG18AY46P40N5A1Q2KF",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-warnzeichen-und-hilfe",
+      "title": "Warnzeichen und die richtige erste Hilfe",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=warnzeichen-und-hilfe",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EM905CABH94M0VV6",
+          "rationale": "Wer gewöhnliche Müdigkeit einordnen kann, erkennt leichter, wann etwas anderes dahintersteckt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-1",
+          "topic_title": "Erschöpfung verstehen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1HMW53QWTZCGAHMY0",
+          "slug": "tb-warnzeichen-entzug-notfall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Jemand hat vor zwei Tagen aufgehört zu trinken und ist plötzlich verwirrt. Was tust du?",
+          "concept": "Sofort die 112 rufen und bei der Person bleiben.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=warnzeichen-und-hilfe",
+          "materiality": "material",
+          "sample_solution": "Verwirrtheit, Krampfanfall oder Bewusstseinsstörung im Alkoholentzug sind ein Notfall. Sag dem Rettungsdienst, wann die Person zuletzt getrunken hat.",
+          "choice_distractors": [
+            {
+              "text": "Einen Termin in der Suchtberatung für nächste Woche machen.",
+              "reason": "Beratung ist sinnvoll, hier besteht aber akute Lebensgefahr."
+            },
+            {
+              "text": "Etwas Alkohol geben, bis die Verwirrtheit nachlässt.",
+              "reason": "Selbst zu behandeln ist gefährlich, die Person braucht den Rettungsdienst."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort die 112 rufen und bei der Person bleiben.",
+              "Die Person schlafen lassen und am nächsten Tag nachsehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1JKCSMWYTJC0NA8CV",
+          "slug": "tb-warnzeichen-sekundenschlaf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du nickst am Steuer kurz ein. Was tust du?",
+          "concept": "Sofort sicher anhalten und 10 bis 20 Minuten schlafen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=warnzeichen-und-hilfe",
+          "materiality": "material",
+          "sample_solution": "Bist du danach noch schläfrig, fährst du nicht weiter und gibst die Fahrt ab. Kaffee, frische Luft und Musik ersetzen den Schlaf nicht.",
+          "choice_distractors": [
+            {
+              "text": "Einen Kaffee trinken und sofort langsamer weiterfahren.",
+              "reason": "Koffein wirkt erst nach etwa einer halben Stunde und ersetzt den Schlaf nicht."
+            },
+            {
+              "text": "Bis zur nächsten Stadt fahren und dort eine Pause machen.",
+              "reason": "Schon der nächste Sekundenschlaf kann tödlich enden, deshalb hältst du sofort sicher an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort sicher anhalten und 10 bis 20 Minuten schlafen.",
+              "Das Fenster öffnen, die Musik lauter stellen und weiterfahren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1ASEMBNJZ3EF2J6H2",
+          "slug": "tb-warnzeichen-hauptsymptome",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Nenne die drei Hauptsymptome einer Depression. Nach welcher Dauer ist schon eines davon ein Grund für einen Termin?",
+          "concept": "Gedrückte Stimmung, Freudlosigkeit und Antriebsmangel; nach zwei Wochen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=warnzeichen-und-hilfe",
+          "materiality": "material",
+          "sample_solution": "Ein Symptom ist ein Grund, Hilfe zu suchen, aber noch keine Diagnose. Eine Depression stellen Fachleute erst fest, wenn mehrere Haupt- und Nebensymptome zwei Wochen oder länger bestehen. Bei Suizidgedanken holst du noch am selben Tag Hilfe, bei akuter Gefahr über die 112.",
+          "choice_distractors": [
+            {
+              "text": "Kopfschmerzen, Schwindel und Gewichtsverlust; nach sechs Monaten.",
+              "reason": "Das sind nicht die Hauptsymptome, und sechs Monate wären viel zu lang."
+            },
+            {
+              "text": "Schlafmangel, Reizbarkeit und Langeweile; nach drei Tagen.",
+              "reason": "Drei schlechte Tage sind noch kein Zeichen einer Depression, und die Hauptsymptome sind andere."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1NR5QAEP1BAF5X64X",
+          "slug": "tb-warnzeichen-entzug-begleiten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum soll jemand, der täglich viel Alkohol trinkt, nicht allein und plötzlich aufhören?",
+          "concept": "Der Entzug kann Krampfanfälle und Verwirrtheit auslösen; deshalb vorher in die Praxis.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=warnzeichen-und-hilfe",
+          "materiality": "material",
+          "sample_solution": "In der Praxis wird geklärt, ob der Entzug ambulant oder in einer Klinik sicher ist. Der Wunsch aufzuhören ist gut, nur der Alleingang ist riskant.",
+          "choice_distractors": [
+            {
+              "text": "Der Entzug klappt nur mit sehr starkem Willen; deshalb vorher die Motivation prüfen.",
+              "reason": "Es geht um eine körperliche Gefahr, nicht um den Willen."
+            },
+            {
+              "text": "Der Entzug ist ungefährlich, aber unangenehm; deshalb besser im Urlaub beginnen.",
+              "reason": "Übersieht, dass ein Entzug lebensbedrohlich werden kann."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG1SETD8E0QD23WFX7D",
+      "atom_uri": "urn:zam:atom:01MAFG5FG1SETD8E0QD23WFX7D",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-aufschieben-gefuehle",
+      "title": "Aufschieben als Ausweichen vor einem Gefühl",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=aufschieben-gefuehle",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1AJ6YRRDRWPFPPX79",
+          "rationale": "Aufschieben lässt sich besser verstehen, wenn klar ist, dass es nicht an fehlender Willenskraft hängt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-2",
+          "topic_title": "Anfangen statt aufschieben"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1A9XCKQ0ESH8JGNQW",
+          "slug": "tb-aufschieben-belohnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum hält sich Aufschieben so hartnäckig?",
+          "concept": "Das Ausweichen lindert sofort ein unangenehmes Gefühl und wird so belohnt.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=aufschieben-gefuehle",
+          "materiality": "material",
+          "sample_solution": "Die Aufgabe löst zum Beispiel Unsicherheit oder Überforderung aus. Wer ausweicht, ist kurz erleichtert, die Aufgabe bleibt aber liegen und wird beim nächsten Mal unangenehmer.",
+          "choice_distractors": [
+            {
+              "text": "Das Ausweichen spart insgesamt Zeit und wird deshalb zur Gewohnheit.",
+              "reason": "Belohnt wird die schnelle Erleichterung, Zeit geht dabei eher verloren."
+            },
+            {
+              "text": "Das Ausweichen kommt von Faulheit, und die ist einfach angeboren.",
+              "reason": "Macht aus einem Umgang mit Gefühlen einen Charakterfehler."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Ausweichen lindert sofort ein unangenehmes Gefühl und wird so belohnt.",
+              "Das Ausweichen löst die Aufgabe meistens ganz nebenbei von selbst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG15RFKYHV2XJ53AQEY",
+          "slug": "tb-aufschieben-umplanen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du kluges Umplanen im Unterschied zum Aufschieben?",
+          "concept": "An einem sachlichen Grund und einem neuen Termin.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=aufschieben-gefuehle",
+          "materiality": "material",
+          "sample_solution": "Wer krank ist oder auf ein Dokument wartet und gleich einen neuen Termin festlegt, plant um. Beim Aufschieben fehlt beides, oft gibt es nur schnelle Erleichterung.",
+          "choice_distractors": [
+            {
+              "text": "An der Dauer: Es bleibt immer unter einer Woche.",
+              "reason": "Eine feste Zeitgrenze gibt es nicht."
+            },
+            {
+              "text": "An der Aufgabe: Sie war ohnehin nie wichtig.",
+              "reason": "Auch wichtige Aufgaben lassen sich mit gutem Grund verschieben."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An einem sachlichen Grund und einem neuen Termin.",
+              "An einem guten Gefühl gleich nach dem Verschieben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1TSMRRTW0M76WS6CD",
+          "slug": "tb-aufschieben-definition",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Wie definieren Fachleute Aufschieben?",
+          "concept": "Etwas Beabsichtigtes freiwillig verzögern, obwohl man selbst Nachteile erwartet.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=aufschieben-gefuehle",
+          "materiality": "material",
+          "sample_solution": "Alle drei Teile gehören dazu: Du wolltest es tun, niemand zwingt dich zum Warten, und du rechnest selbst mit Nachteilen.",
+          "choice_distractors": [
+            {
+              "text": "Eine Aufgabe verschieben, weil ein wichtiges Dokument oder eine Person noch fehlt.",
+              "reason": "Das ist ein sachlicher Grund und damit Umplanen."
+            },
+            {
+              "text": "Eine Aufgabe langsam erledigen, obwohl andere Personen dafür weniger Zeit brauchen.",
+              "reason": "Tempo und Aufschieben sind verschiedene Dinge."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1T4E0ZC7YJ49470NX",
+          "slug": "tb-aufschieben-adhs-hinweis",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wann ist bei ständigem Aufschieben eine ADHS-Abklärung sinnvoll?",
+          "concept": "Wenn Unaufmerksamkeit und Unruhe seit der Kindheit in vielen Lebensbereichen belasten.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=aufschieben-gefuehle",
+          "materiality": "material",
+          "sample_solution": "Aufschieben allein ist kein Hinweis auf eine Krankheit. Beginn in der Kindheit, mehrere Lebensbereiche und Leidensdruck zusammen sprechen für einen Termin. Die Diagnose stellen Fachleute.",
+          "choice_distractors": [
+            {
+              "text": "Wenn eine einzelne Aufgabe seit zwei Wochen liegen bleibt und schlechte Laune macht.",
+              "reason": "Eine verschobene Aufgabe ist alltäglich."
+            },
+            {
+              "text": "Wenn ein Selbsttest im Internet viele Punkte ergibt, auch ganz ohne Probleme im Alltag.",
+              "reason": "Ein Selbsttest ersetzt keine Diagnose, und ohne Belastung im Alltag fehlt ein wichtiges Merkmal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG16Q51VTQTQCBNE819",
+      "atom_uri": "urn:zam:atom:01MAFG5FG16Q51VTQTQCBNE819",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-erster-handgriff",
+      "title": "Der erste Handgriff und die Startreibung",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erster-handgriff",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1SETD8E0QD23WFX7D",
+          "rationale": "Der kleine Schritt ist der Ausstieg aus dem Kreislauf des Ausweichens."
+        },
+        {
+          "atom_id": "01MAFG5FG1AJ6YRRDRWPFPPX79",
+          "rationale": "Reibung zu senken heißt, früh an der Situation anzusetzen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-2",
+          "topic_title": "Anfangen statt aufschieben"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG12KY7VTX03SVHN4XS",
+          "slug": "tb-handgriff-merkmale",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Merkmale hat ein guter erster Handgriff?",
+          "concept": "Er ist sichtbar, dauert wenige Minuten und hat ein klares Ende.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erster-handgriff",
+          "materiality": "material",
+          "sample_solution": "„Die Belegmappe auf den Tisch legen“ passt, „die Steuererklärung machen“ ist ein ganzes Projekt. Die kurze Dauer ist eine Faustregel und kein Messergebnis.",
+          "choice_distractors": [
+            {
+              "text": "Er ist gut gemeint, bleibt aber offen und lässt dir alle Freiheit.",
+              "reason": "Ein offener Vorsatz sagt nicht, was du tust."
+            },
+            {
+              "text": "Er ist genau geplant, umfasst alles und wird ohne Pause erledigt.",
+              "reason": "Das beschreibt das ganze Projekt statt des ersten Schritts."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er ist sichtbar, dauert wenige Minuten und hat ein klares Ende.",
+              "Er ist ehrgeizig, dauert den ganzen Abend und schafft viel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1RNSXCYDZE79T02XT",
+          "slug": "tb-handgriff-motivation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum senkt „Ich muss nur motivierter sein“ die Startschwelle nicht?",
+          "concept": "Der Vorsatz verändert weder die Aufgabe noch Weg, Material oder Ablenkung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erster-handgriff",
+          "materiality": "material",
+          "sample_solution": "Leichter wird der Start durch einen kleineren Schritt, bereitgelegtes Material und weniger Ablenkung. Das geht auch ohne Motivation.",
+          "choice_distractors": [
+            {
+              "text": "Der Vorsatz verbraucht Willenskraft, die danach für die Aufgabe fehlt.",
+              "reason": "Der Willenskraft-Akku ist kein gesicherter Mechanismus."
+            },
+            {
+              "text": "Der Vorsatz ist zu schwach formuliert, ein strengerer würde ausreichen.",
+              "reason": "Auch ein strenger Satz lässt Aufgabe und Umgebung unverändert."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Vorsatz verändert weder die Aufgabe noch Weg, Material oder Ablenkung.",
+              "Der Vorsatz wirkt erst, wenn man ihn jeden Morgen laut wiederholt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1PP1H3HWKM4YA9G03",
+          "slug": "tb-handgriff-konkret-denken",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was geschah in Versuchen, wenn Personen konkret statt abstrakt über eine Aufgabe nachdachten?",
+          "concept": "Sie erledigten die Aufgabe früher.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erster-handgriff",
+          "materiality": "material",
+          "sample_solution": "Die Personen sollten einen Fragebogen innerhalb von drei Wochen zurückschicken. Der Unterschied zeigte sich auch, wenn die Aufgabe gleich wichtig und gleich schwierig wirkte.",
+          "choice_distractors": [
+            {
+              "text": "Sie fanden die Aufgabe unwichtiger.",
+              "reason": "Der Unterschied zeigte sich auch bei gleich eingeschätzter Wichtigkeit."
+            },
+            {
+              "text": "Sie schoben die Aufgabe länger auf.",
+              "reason": "Kehrt das Ergebnis um."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG17KP1Y6FEQG6PMZAY",
+          "slug": "tb-handgriff-wiederaufnehmen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Du wirst bei einer Aufgabe unterbrochen. Was ist belegt: dass du sie besser erinnerst oder dass du sie eher wieder aufnimmst?",
+          "concept": "Du nimmst sie eher wieder auf; ein Vorteil beim Erinnern bestätigte sich nicht.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=erster-handgriff",
+          "materiality": "material",
+          "sample_solution": "Deshalb lohnt sich ein kleiner Anfang. Die verbreitete Behauptung, dass wir uns Unerledigtes besser merken, hielt der Auswertung nicht stand.",
+          "choice_distractors": [
+            {
+              "text": "Du erinnerst sie besser; dass man sie eher wieder aufnimmt, bestätigte sich nicht.",
+              "reason": "Vertauscht die beiden Befunde."
+            },
+            {
+              "text": "Beides ist sicher belegt; deshalb solltest du jede Aufgabe absichtlich unterbrechen.",
+              "reason": "Ein Vorteil beim Erinnern ist nicht belegt, und einen Rat zum Unterbrechen gibt die Auswertung nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG16YY4C6080V34NCTK",
+      "atom_uri": "urn:zam:atom:01MAFG5FG16YY4C6080V34NCTK",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-wenn-dann-plaene",
+      "title": "Wenn-Dann-Pläne mit Hindernis und realistischer Wirkung",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wenn-dann-plaene",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG16Q51VTQTQCBNE819",
+          "rationale": "Das Dann eines Plans ist ein sichtbarer erster Handgriff."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-2",
+          "topic_title": "Anfangen statt aufschieben"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1HX7H5FDPCQCPP6GJ",
+          "slug": "tb-wenn-dann-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie stark verändern Wenn-Dann-Pläne nach heutigem Stand das Verhalten?",
+          "concept": "Nachweisbar, im Durchschnitt aber nur wenig: etwa d = 0,27.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wenn-dann-plaene",
+          "materiality": "material",
+          "sample_solution": "Die Zahl stammt aus einer Auswertung von 642 Vergleichen. Eine ältere Auswertung nannte noch 0,65. Ein Plan verbessert die Chancen ein Stück, garantiert aber nichts.",
+          "choice_distractors": [
+            {
+              "text": "Gar nicht, denn in Versuchen zeigte sich nie ein Unterschied.",
+              "reason": "Ein Effekt ist belegt, er ist nur klein."
+            },
+            {
+              "text": "Stark, aber nur bei Personen mit sehr viel Willenskraft.",
+              "reason": "Der Effekt ist im Schnitt klein, und an viel Willenskraft ist er nicht gebunden."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nachweisbar, im Durchschnitt aber nur wenig: etwa d = 0,27.",
+              "Sehr stark: Wer einen Plan hat, erreicht sein Ziel fast immer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG12575TAQMPEXFKS37",
+          "slug": "tb-wenn-dann-ausloeser",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Auslöser eignen sich außer Uhrzeit und Ort für einen Wenn-Dann-Plan?",
+          "concept": "Ein Abschnitt der Aufgabe oder ein Gefühl, das du sicher bemerkst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wenn-dann-plaene",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel: „Wenn ich die Anzeige gelesen habe …“ oder „Wenn ich nervös werde …“. In den Studien zeigte sich für beide Arten eine Wirkung.",
+          "choice_distractors": [
+            {
+              "text": "Ein allgemeiner Vorsatz, den du dir immer wieder vornimmst.",
+              "reason": "Ein Vorsatz tritt nicht ein und kann deshalb nichts auslösen."
+            },
+            {
+              "text": "Eine gute Stimmung, auf die du geduldig warten kannst.",
+              "reason": "Auf den richtigen Moment zu warten ist kein eindeutiger Auslöser."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Abschnitt der Aufgabe oder ein Gefühl, das du sicher bemerkst.",
+              "Ein freier Moment, der sich irgendwann von allein ergeben wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1N0EJECBX22AV5215",
+          "slug": "tb-wenn-dann-hindernis",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Was ergänzt du in einem Wenn-Dann-Plan, damit er eine Störung aushält?",
+          "concept": "Ein zweites Wenn-Dann für das wahrscheinlichste Hindernis.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wenn-dann-plaene",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel: „Wenn das Telefon klingelt, dann rufe ich nach zehn Minuten zurück.“ Das Ziel und das Hindernis vorher zu durchdenken half in 21 Studien im Schnitt etwas.",
+          "choice_distractors": [
+            {
+              "text": "Eine strenge Strafe für den Fall, dass der Plan scheitert.",
+              "reason": "Eine Strafe sagt nicht, was du bei der Störung tust."
+            },
+            {
+              "text": "Eine längere Liste mit vielen weiteren guten Vorsätzen.",
+              "reason": "Mehr Vorsätze lösen das Hindernis nicht."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1FMGN64RJX7CA42H6",
+          "slug": "tb-wenn-dann-anzahl",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie viele Wenn-Dann-Pläne gleichzeitig sind sinnvoll?",
+          "concept": "Das ist nicht geklärt; vorsichtig beginnst du mit einem oder zwei.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wenn-dann-plaene",
+          "materiality": "material",
+          "sample_solution": "In einem Versuch ging der Vorteil bei mehreren Zielen verloren. Die große Auswertung zeigt je nach Zahl der Pläne hohe und niedrige Werte ohne klares Muster.",
+          "choice_distractors": [
+            {
+              "text": "Genau drei; ab dem vierten Plan verlieren alle anderen ihre Wirkung.",
+              "reason": "Eine solche feste Grenze gibt es in den Daten nicht."
+            },
+            {
+              "text": "Möglichst viele; jeder weitere Plan erhöht die Wirkung der anderen.",
+              "reason": "Dafür gibt es keinen Beleg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFG5FG11DCB3DZQYGTRJTJA",
+      "atom_uri": "urn:zam:atom:01MAFG5FG11DCB3DZQYGTRJTJA",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-zeit-fristen-streichen",
+      "title": "Zeit schätzen, Puffer planen, streichen",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zeit-fristen-streichen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG16Q51VTQTQCBNE819",
+          "rationale": "Wer Aufgaben in Schritte zerlegt, kann ihre Dauer aus Erfahrung schätzen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-2",
+          "topic_title": "Anfangen statt aufschieben"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFG5FG1QY8Y8C3TVVGJ1J29",
+          "slug": "tb-zeit-schaetzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Womit schätzt du die Dauer einer bekannten Aufgabe am besten?",
+          "concept": "Mit der Dauer der letzten Male und einem Puffer.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zeit-fristen-streichen",
+          "materiality": "material",
+          "sample_solution": "Dauerten die Belege 80, 90 und 95 Minuten, planst du mit rund 90 Minuten und Puffer, auch wenn sich 45 richtig anfühlen. Eine allgemein richtige Puffergröße gibt es nicht.",
+          "choice_distractors": [
+            {
+              "text": "Mit der kürzesten Zeit, die je gereicht hat.",
+              "reason": "Der Bestfall ist selten der Normalfall."
+            },
+            {
+              "text": "Mit der Mitte aus Gefühl und letzter Dauer.",
+              "reason": "Das Gefühl zieht die Schätzung dann weiter nach unten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit der Dauer der letzten Male und einem Puffer.",
+              "Mit deinem ersten Gefühl und etwas mehr Tempo."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG11XDRSCSKGPYE9JY0",
+          "slug": "tb-zeit-planungsfehler",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist der Planungsfehler beim Schätzen der eigenen Zeit?",
+          "concept": "Wir unterschätzen häufig, wie lange unsere eigenen Aufgaben dauern.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zeit-fristen-streichen",
+          "materiality": "material",
+          "sample_solution": "Wir stellen uns den glatten Ablauf vor. In Versuchen verschwand der Fehler, wenn Personen ihre früheren Erfahrungen ausdrücklich auf die neue Aufgabe bezogen.",
+          "choice_distractors": [
+            {
+              "text": "Wir vergessen häufig, unsere Aufgaben überhaupt in einen Kalender einzutragen.",
+              "reason": "Es geht um die Schätzung der Dauer, nicht um das Eintragen."
+            },
+            {
+              "text": "Wir überschätzen häufig, wie lange eigene Aufgaben dauern.",
+              "reason": "Dreht die Richtung des Fehlers um."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wir unterschätzen häufig, wie lange unsere eigenen Aufgaben dauern.",
+              "Wir planen häufig viel zu viel Puffer ein und werden zu früh fertig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFG5FG1V0YSV61R3RADQP08",
+          "slug": "tb-zeit-fortschritt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wann hilft es besonders, den eigenen Fortschritt zu verfolgen?",
+          "concept": "Wenn du den Stand aufschreibst oder anderen zeigst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zeit-fristen-streichen",
+          "materiality": "material",
+          "sample_solution": "138 kontrollierte Studien zeigen: Wer seinen Fortschritt regelmäßig festhält, erreicht Ziele eher (d = 0,40). Ein Strich auf Papier genügt.",
+          "choice_distractors": [
+            {
+              "text": "Wenn du ihn nur im Kopf behältst und nie prüfst.",
+              "reason": "Aufgeschrieben oder gezeigt wirkte es stärker."
+            },
+            {
+              "text": "Wenn du erst ganz am Ende einmal nachsiehst.",
+              "reason": "Gemeint ist regelmäßiges Festhalten unterwegs."
+            }
+          ]
+        },
+        {
+          "id": "01MAFG5FG1KTDAZS13S7EWYHJF",
+          "slug": "tb-zeit-zwischenfristen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 4,
+          "question": "Wie verlässlich helfen selbst gesetzte Zwischenfristen gegen Aufschieben?",
+          "concept": "Wenig: Sie ordnen die Arbeit, eine Wiederholungsstudie fand aber kaum Wirkung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zeit-fristen-streichen",
+          "materiality": "material",
+          "sample_solution": "Viele wünschen sich eigene Fristen und überschätzen dabei teilweise ihre Selbstkontrolle. Der bekannteste Artikel, der eine Wirkung zeigte, wurde 2026 zurückgezogen.",
+          "choice_distractors": [
+            {
+              "text": "Sehr: Mehrere Studien bestätigten, dass sie Aufschieben zuverlässig verhindern.",
+              "reason": "Die bekannteste Studie wurde zurückgezogen, und die Wiederholung fand kaum Wirkung."
+            },
+            {
+              "text": "Gar nicht: Sie schaden immer, weil jede Frist die Arbeit langsamer macht.",
+              "reason": "Dass Fristen immer schaden, zeigt keine der Studien."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

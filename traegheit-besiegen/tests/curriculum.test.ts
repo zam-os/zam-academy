@@ -1,0 +1,416 @@
+import { describe, expect, it } from "vitest";
+import cell from "../cell.json";
+import coverage from "../coverage.json";
+import {
+  CORE_LESSONS,
+  findLesson,
+  findRef,
+  HELPLINES,
+  LESSONS,
+  refIdsOf,
+  SOURCES,
+  STAGES,
+  STUDIES_WITHOUT_PAGE,
+  TERMS,
+} from "../src/curriculum";
+import { FIGURES, renderFigure } from "../src/figures";
+import { LAB_REFS } from "../src/labs";
+import type { Lesson } from "../src/model/types";
+import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
+import {
+  completion,
+  freshProgress,
+  isComplete,
+  parseProgress,
+  RESET_EPOCH_KEY,
+  STORAGE_KEY,
+  THEME_KEY,
+  writingKey,
+} from "../src/storage/progress";
+import {
+  canAcceptSelfAssessment,
+  canReviewDraft,
+  checkWorkshop,
+  fmt,
+  initialOrder,
+  moveEntry,
+  shuffle,
+} from "../src/workshop";
+import { renderWorkshopViz } from "../src/workshop-viz";
+import { lessonLink, parseTrainingDeepLink, ZAM_CELL_ID } from "../src/zam/zam-link";
+
+const PINNED_IDS = [
+  "erholungsparadox-teufelskreis",
+  "muedigkeit-richtig-lesen",
+  "willenskraft-und-umgebung",
+  "warnzeichen-und-hilfe",
+  "aufschieben-gefuehle",
+  "erster-handgriff",
+  "wenn-dann-plaene",
+  "zeit-fristen-streichen",
+] as const;
+
+const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
+
+/** Every text of a lesson that a learner reads. */
+const learnerTexts = (l: Lesson): string[] => [
+  l.title,
+  l.subtitle,
+  l.intro,
+  ...l.paragraphs.flatMap((p) => [p.text, ...p.claims.map((c) => c.statement)]),
+  l.takeaway,
+  ...(l.safetyNotes ?? []).flatMap((n) => [n.title, n.body]),
+  l.quiz.question,
+  l.quiz.answer,
+  ...l.quiz.wrong,
+  l.quiz.explanation,
+  l.workshop.title,
+  l.workshop.instruction,
+  ...(l.workshop.categories ?? []),
+  ...l.workshop.entries.flatMap((e) => [e.text, e.feedback]),
+  ...([1, 2] as const).flatMap((level) => [l.tasks[level].prompt, ...l.tasks[level].hints, l.tasks[level].model, ...l.tasks[level].criteria]),
+];
+const textOf = (id: string): string => learnerTexts(findLesson(id)!).join("\n");
+const cardTexts = cell.atoms.flatMap((a) =>
+  a.practice_items.flatMap((i) => [i.question, i.concept, i.sample_solution, ...i.choice_distractors.flatMap((d) => [d.text, d.reason]), ...(i.fast_check?.options ?? [])]),
+);
+const figureTexts = Object.keys(FIGURES).flatMap((id) => FIGURES[id]!.parts.map((_, i) => renderFigure(id, i).replace(/<[^>]*>/g, "\n")));
+const everything = [...LESSONS.flatMap(learnerTexts), ...cardTexts, ...figureTexts, ...TERMS.map((t) => JSON.stringify(t))].join("\n");
+
+/** Checks that all parts appear in this order. */
+const expectInOrder = (text: string, parts: readonly string[]): void => {
+  let last = -1;
+  for (const part of parts) {
+    const at = text.indexOf(part, last + 1);
+    expect(at, part).toBeGreaterThan(last);
+    last = at;
+  }
+};
+
+describe("curriculum & German learner-text conventions", () => {
+  it("pins all 8 semantic lesson IDs (LB 1 and LB 2) and attaches the 4 main labs", () => {
+    expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
+    expect(CORE_LESSONS).toHaveLength(8);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2]);
+    expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
+      [1, "etappe-1", "Erschöpfung verstehen"],
+      [2, "etappe-2", "Anfangen statt aufschieben"],
+    ]);
+    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["recovery-model", "help-guide", "start-friction", "if-then-plan"]);
+  });
+
+  it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
+    expect(new Set(LESSONS.map((l) => l.figureId)).size).toBe(LESSONS.length);
+    expect(Object.keys(FIGURES).sort()).toEqual(LESSONS.map((l) => l.figureId).sort());
+    for (const lesson of LESSONS) {
+      expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.takeaway.length).toBeGreaterThan(20);
+      FIGURES[lesson.figureId]!.parts.forEach((_, i) => expect(renderFigure(lesson.figureId, i)).toContain("<svg"));
+
+      expect(lesson.quiz.wrong).toHaveLength(2);
+      expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
+
+      expect(lesson.workshop.entries.length).toBeGreaterThanOrEqual(4);
+      for (const entry of lesson.workshop.entries) expect(entry.feedback).not.toMatch(/^Richtig:/i);
+      if (lesson.workshop.kind === "timeline") {
+        for (const entry of lesson.workshop.entries) expect(entry.text).not.toMatch(/^\d+\./);
+        const order = initialOrder(lesson.workshop, lesson.id);
+        expect(checkWorkshop(lesson.workshop, order).every(Boolean)).toBe(false);
+        const solved = lesson.workshop.entries.map((_, i) => i);
+        expect(checkWorkshop(lesson.workshop, solved).every(Boolean)).toBe(true);
+        expect(renderWorkshopViz(lesson, order, null)).toContain("<svg");
+      } else {
+        const cats = lesson.workshop.categories ?? [];
+        expect(cats.length).toBeGreaterThanOrEqual(3);
+        const solved = lesson.workshop.entries.map((e) => e.target);
+        // Every category is the answer at least once.
+        expect([...new Set(solved)].sort()).toEqual(cats.map((_, i) => i));
+        expect(checkWorkshop(lesson.workshop, solved).every(Boolean)).toBe(true);
+        const displayOrder = shuffle(lesson.workshop.entries.map((_, i) => i), `${lesson.id}:work`);
+        const firstOnly = lesson.workshop.entries.map(() => -1);
+        firstOnly[displayOrder[0]!] = 0;
+        const svg = renderWorkshopViz(lesson, firstOnly, null, displayOrder);
+        expect(svg).toContain("Fall 1 ●");
+        expect(svg).toContain("Fall 2 ○");
+      }
+
+      for (const level of [1, 2] as const) {
+        const task = lesson.tasks[level];
+        expect(task.prompt.length).toBeGreaterThan(30);
+        expect(task.hints).toHaveLength(3);
+        expect(task.criteria).toHaveLength(3);
+        expect(task.model.length).toBeGreaterThan(40);
+      }
+      expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
+      expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);
+    }
+    expect(TERMS.length).toBeGreaterThanOrEqual(12);
+  });
+
+  it("backs every paragraph and every safety note with a source whose page was checked", () => {
+    const linked = new Set(SOURCES.map((s) => s.id));
+    const known = new Set([...linked, ...STUDIES_WITHOUT_PAGE.map((s) => s.id)]);
+    expect(known.size).toBe(SOURCES.length + STUDIES_WITHOUT_PAGE.length);
+    expect(new Set(SOURCES.map((s) => s.url)).size).toBe(SOURCES.length);
+    for (const s of SOURCES) expect(s.url).toMatch(/^https:\/\//);
+    // Studies without a page we could check are named, never linked.
+    for (const s of STUDIES_WITHOUT_PAGE) {
+      expect(s).not.toHaveProperty("url");
+      expect(refsHtml([s.id])).not.toContain("<a ");
+    }
+
+    const used = new Set<string>();
+    for (const l of LESSONS) {
+      for (const p of l.paragraphs) {
+        expect(p.claims.length, l.id).toBeGreaterThan(0);
+        for (const c of p.claims) {
+          expect(Object.keys(EVIDENCE)).toContain(c.kind);
+          expect(c.refs.some((id) => linked.has(id)), `${l.id}: ${c.statement}`).toBe(true);
+          expect(claimsHtml([c])).toContain(EVIDENCE[c.kind].label);
+        }
+      }
+      for (const n of l.safetyNotes ?? []) expect(n.refs.some((id) => linked.has(id)), n.title).toBe(true);
+      expect(refIdsOf(l).length, l.id).toBeGreaterThanOrEqual(3);
+      refIdsOf(l).forEach((id) => used.add(id));
+    }
+    for (const refs of Object.values(LAB_REFS)) refs.forEach((id) => used.add(id));
+    for (const id of used) {
+      expect(known.has(id), id).toBe(true);
+      expect(findRef(id), id).toBeDefined();
+    }
+    expect([...known].filter((id) => !used.has(id))).toEqual([]);
+  });
+
+  it("writes German decimals, real minus signs and no leftovers", () => {
+    expect(everything).not.toMatch(/\bpreview\b|Vorschau/i);
+    expect(everything).not.toMatch(/\d\.\d/);
+    expect(everything).not.toMatch(/(?:^|\s)-\d/);
+    expect(everything).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
+    expect(everything).not.toMatch(/undefined|NaN|100 %/);
+    expect(everything).not.toMatch(/Baby|Kinderschlaf|Eltern-Energie/);
+    expect(fmt(3.5)).toBe("3,5");
+    expect(fmt(-12.5)).toBe("−12,5");
+    expect(fmt(-0)).toBe("0");
+  });
+
+  it("does not give any quick check away by answer length", () => {
+    const longest = (l: Lesson) => Math.max(...l.quiz.wrong.map((w) => w.length));
+    const shortest = (l: Lesson) => Math.min(...l.quiz.wrong.map((w) => w.length));
+    // With three options the right one is the longest in about a third of the lessons by chance.
+    const third = LESSONS.length / 3;
+    expect(LESSONS.filter((l) => l.quiz.answer.length >= longest(l)).length).toBeLessThanOrEqual(third);
+    expect(LESSONS.filter((l) => l.quiz.answer.length <= shortest(l)).length).toBeLessThanOrEqual(third);
+    for (const l of LESSONS) {
+      expect(l.quiz.answer.length / longest(l), l.id).toBeLessThanOrEqual(1.05);
+      expect(Math.min(l.quiz.answer.length, shortest(l)) / longest(l), l.id).toBeGreaterThanOrEqual(0.85);
+    }
+  });
+});
+
+describe("safety and honesty of the content", () => {
+  it("puts the four safety notes of the warning-sign lesson first, the most urgent one on top", () => {
+    const lesson = findLesson("warnzeichen-und-hilfe")!;
+    expect(lesson.safetyFirst).toBe(true);
+    const notes = lesson.safetyNotes!;
+    expect(notes).toHaveLength(4);
+    const [suicide, alcohol, driving, twoWeeks] = notes.map((n) => `${n.title}\n${n.body}`);
+    expectInOrder(suicide!, ["Suizid", "112", "0800 1110111"]);
+    expectInOrder(alcohol!, ["Krampfanfall", "Verwirrtheit", "112"]);
+    expect(alcohol).toMatch(/nicht allein/);
+    expectInOrder(driving!, ["sofort sicher an", "10 bis 20 Minuten schlafen", "noch schläfrig", "gibst die Fahrt ab"]);
+    expect(driving).toMatch(/Kaffee, frische Luft und Musik er/);
+    expect(twoWeeks).toMatch(/zwei Wochen/);
+    expect(twoWeeks).toMatch(/Diagnose/);
+    // Other lessons show their note after the text.
+    for (const l of LESSONS) if (l.id !== lesson.id) expect(l.safetyFirst ?? false).toBe(false);
+    expect(LESSONS.filter((l) => l.safetyNotes?.length).map((l) => l.id)).toEqual([
+      "muedigkeit-richtig-lesen",
+      "warnzeichen-und-hilfe",
+      "aufschieben-gefuehle",
+    ]);
+  });
+
+  it("keeps help lines around the clock apart from those with fixed hours", () => {
+    const is247 = (nr: string) => HELPLINES.find((h) => h.contact.includes(nr))?.is24_7;
+    for (const nr of ["112", "0800 1110111", "116 117"]) expect(is247(nr), nr).toBe(true);
+    for (const nr of ["0800 3344533", "0221 892031", "01806 313031"]) expect(is247(nr), nr).toBe(false);
+    for (const h of HELPLINES) {
+      expect(h.availability.startsWith("24/7")).toBe(h.is24_7);
+      expect(h.url).toMatch(/^https:\/\//);
+    }
+    expect(HELPLINES[0]!.contact).toBe("112");
+  });
+
+  it("separates tiredness while driving, long fatigue and worsening after exertion", () => {
+    const note = findLesson("muedigkeit-richtig-lesen")!.safetyNotes![0]!.body;
+    expectInOrder(note, ["am Steuer", "hält sofort sicher an", "über Wochen", "Arztpraxis"]);
+    for (const id of ["muedigkeit-richtig-lesen", "warnzeichen-und-hilfe"]) {
+      expect(textOf(id), id).toMatch(/nach (kleiner |einer |der )?(körperlicher |geistiger )?Anstrengung/i);
+    }
+    const adhd = findLesson("aufschieben-gefuehle")!.safetyNotes![0]!.body;
+    expect(adhd).toMatch(/seit der Kindheit/);
+    expect(adhd).toMatch(/Eine Diagnose stellst nicht du/);
+  });
+
+  it("repeats none of the claims the concept rules out", () => {
+    expect(everything).not.toMatch(/\b(21|66) Tage/);
+    expect(everything).not.toMatch(/Zeigarnik|Ariely|Marshmallow|Dopamin/i);
+    // The battery is only mentioned as the idea that two large studies did not confirm.
+    expect(textOf("willenskraft-und-umgebung")).toMatch(/23 Labore mit 2 141 Personen und später 36 Labore mit 3 531 Personen/);
+    expect(textOf("willenskraft-und-umgebung")).toContain("d = 0,04 und 0,06");
+    // The old, larger effect never stands without today's.
+    for (const text of [...LESSONS.flatMap((l) => l.paragraphs.map((p) => p.text)), ...cell.atoms.flatMap((a) => a.practice_items.map((i) => `${i.concept} ${i.sample_solution}`))]) {
+      if (text.includes("0,65")) expect(text).toContain("0,27");
+    }
+    expect(textOf("wenn-dann-plaene")).toContain("etwa 0,15");
+    expect(textOf("zeit-fristen-streichen")).toContain("2026 zurückgezogen");
+    expect(textOf("erster-handgriff")).toMatch(/Unerledigtes besser merken, bestätigte sich in derselben Auswertung nicht/);
+    // Window, music and coffee are never offered as help against sleepiness.
+    for (const e of findLesson("warnzeichen-und-hilfe")!.workshop.entries) expect(e.text).not.toMatch(/Musik|Fenster/);
+  });
+
+  it("draws effect sizes and minutes to scale", () => {
+    const bars = (id: string, attr: string) =>
+      FIGURES[id]!.parts.flatMap((_, i) =>
+        [...renderFigure(id, i).matchAll(new RegExp(`<rect ${attr}="([\\d.]+)"[^>]*? width="([\\d.]+)"`, "g"))].map((m) => [Number(m[1]), Number(m[2])] as const),
+      );
+    const effects = bars("plan-anatomy", "data-effect");
+    expect([...new Set(effects.map(([d]) => d))].sort()).toEqual([0.15, 0.27, 0.65]);
+    for (const [d, width] of effects) expect(width / d).toBeCloseTo(200, 0);
+    const minutes = bars("time-bars", "data-minutes");
+    expect(new Set(minutes.map(([m]) => m))).toEqual(new Set([45, 80, 90, 95, 30, 40]));
+    for (const [m, width] of minutes) expect(width / m).toBeCloseTo(3.2, 5);
+  });
+});
+
+describe("coverage.json & cell.json contracts", () => {
+  it("maps every lesson and every linked source to coverage.json", () => {
+    expect(coverage.core_lessons).toBe(LESSONS.length);
+    const covered = new Set<string>();
+    for (const row of coverage.rows) {
+      expect(["implemented", "supported"]).toContain(row.status);
+      expect(row.evidence.length).toBeGreaterThan(40);
+      expect(row.lessons.length).toBeGreaterThan(0);
+      for (const id of row.lessons) {
+        expect(findLesson(id)?.lb).toBe(row.lb);
+        if (row.status === "implemented") covered.add(id);
+      }
+    }
+    expect(covered.size).toBe(LESSONS.length);
+    expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
+  });
+
+  it("has 8 atoms with 4 cards each, 40 independent ULIDs and valid curricula", () => {
+    expect(cell.tile_id).toBe(ZAM_CELL_ID);
+    expect(cell.version).toBe("2026.12.1");
+    expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `tb-${id}`));
+    const seenIds = new Set<string>();
+    const entropy = new Set<string>();
+    const slugs = new Set<string>();
+    const atomIds = new Set<string>();
+    const remember = (id: string) => {
+      expect(id).toMatch(ULID_RE);
+      seenIds.add(id);
+      entropy.add(id.slice(10, 18));
+    };
+    cell.atoms.forEach((atom, i) => {
+      const lesson = LESSONS[i]!;
+      remember(atom.id);
+      expect(atom.atom_uri).toBe(`urn:zam:atom:${atom.id}`);
+      expect(atom.source_link).toBe(lessonLink(lesson.id));
+      expect(atom.typical_age_min).toBe(18);
+      expect(atom.curricula).toEqual([
+        {
+          provider: "zam-academy",
+          subject: "traegheit-besiegen",
+          topic_code: `etappe-${lesson.lb}`,
+          topic_title: STAGES[lesson.lb - 1]!.title,
+        },
+      ]);
+      // A prerequisite stands before the atom that builds on it.
+      for (const pre of atom.prerequisites) {
+        expect(atomIds.has(pre.atom_id)).toBe(true);
+        expect(pre.rationale.length).toBeGreaterThan(15);
+      }
+      atomIds.add(atom.id);
+      expect(atom.practice_items.map((x) => x.tier)).toEqual(["tier1_fast", "tier1_fast", "tier2_recall", "tier2_recall"]);
+      for (const item of atom.practice_items) {
+        remember(item.id);
+        slugs.add(item.slug);
+        expect(item.slug).toMatch(/^tb-/);
+        expect(item.source_link).toBe(atom.source_link);
+        expect(item).not.toHaveProperty("replaces");
+        expect(item.sample_solution.length).toBeGreaterThan(20);
+        expect(item.choice_distractors).toHaveLength(2);
+        for (const d of item.choice_distractors) expect(d.reason.length).toBeGreaterThan(10);
+        if (item.tier === "tier1_fast") {
+          expect(item.fast_check?.options).toHaveLength(2);
+          expect(item.fast_check?.correct_index).toBe(0);
+          expect(item.fast_check?.options[0]).toBe(item.concept);
+        } else {
+          expect(item).not.toHaveProperty("fast_check");
+        }
+      }
+    });
+    expect(cell).not.toHaveProperty("retired_items");
+    expect(seenIds.size).toBe(40);
+    expect(entropy.size).toBe(40);
+    expect(slugs.size).toBe(32);
+  });
+
+  it("keeps the safety cards exact and free of phone numbers that can change", () => {
+    const bySlug = new Map(cell.atoms.flatMap((a) => a.practice_items).map((i) => [i.slug, i] as const));
+    expect(bySlug.get("tb-warnzeichen-entzug-notfall")!.concept).toMatch(/^Sofort die 112 rufen und bei der Person bleiben/);
+    expect(bySlug.get("tb-warnzeichen-sekundenschlaf")!.concept).toBe("Sofort sicher anhalten und 10 bis 20 Minuten schlafen.");
+    expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.concept).toMatch(/zwei Wochen/);
+    expect(bySlug.get("tb-warnzeichen-hauptsymptome")!.sample_solution).toMatch(/noch keine Diagnose/);
+    expect(cardTexts.join(" ")).not.toMatch(/0800|01806|0221|116 ?1\d\d/);
+  });
+
+  it("cites only checked pages in the cell", () => {
+    const urls = new Set(SOURCES.map((s) => s.url));
+    expect(cell.sources[0]!.uri).toBe("https://academy.zam-os.org/traegheit-besiegen/");
+    for (const s of cell.sources.slice(1)) expect(urls.has(s.uri), s.uri).toBe(true);
+  });
+});
+
+describe("storage, deep links & workshop helpers", () => {
+  it("uses unique storage, reset-epoch and theme keys for traegheit-besiegen", () => {
+    expect(STORAGE_KEY).toBe("traegheit_besiegen_progress_v1");
+    expect(RESET_EPOCH_KEY).toBe("traegheit_besiegen_reset_epoch_v1");
+    expect(THEME_KEY).toBe("traegheit_besiegen_theme");
+  });
+
+  it("parses valid deep links and ignores malformed values", () => {
+    expect(parseTrainingDeepLink("#lesson=warnzeichen-und-hilfe&level=2")).toEqual({
+      lessonId: "warnzeichen-und-hilfe",
+      level: 2,
+    });
+    expect(parseTrainingDeepLink("#view=reference")).toEqual({ view: "reference" });
+    expect(parseTrainingDeepLink("#lesson=../bad")).toEqual({});
+  });
+
+  it("tracks lesson completion and validates self-assessment thresholds", () => {
+    const p = freshProgress();
+    const id = LESSONS[0].id;
+    expect(isComplete(p, id)).toBe(false);
+    expect(canReviewDraft("zu kurz")).toBe(false);
+    expect(canAcceptSelfAssessment("Ein ausreichend langer erklärender Satz.", [true, true, false])).toBe(false);
+    expect(canAcceptSelfAssessment("Ein ausreichend langer erklärender Satz.", [true, true, true])).toBe(true);
+
+    p.quizDone.push(id);
+    p.workshopDone.push(id);
+    const key = writingKey(id, 1);
+    const text = "Nach belastenden Tagen fällt Abschalten schwerer, obwohl Erholung dann nötiger ist.";
+    p.drafts[key] = text;
+    p.assessedDrafts[key] = text;
+    p.draftVersions[key] = 1;
+    p.writingDone.push(key);
+    expect(isComplete(p, id)).toBe(true);
+    expect(completion(p).completed).toBe(1);
+
+    const restored = parseProgress(JSON.stringify(p));
+    expect(isComplete(restored, id)).toBe(true);
+    expect(moveEntry([0, 1, 2], 1, -1)).toEqual([1, 0, 2]);
+  });
+});

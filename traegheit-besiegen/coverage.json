@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "checked": "2026-12-22",
+  "curriculum": "docs/plans/2026-12-22-traegheit-besiegen-konzept.md",
+  "source_audit": "docs/traegheit-besiegen-quellen.md",
+  "audience": "Erwachsene (ab 18)",
+  "subject": "antrieb-erholung",
+  "stage": "Stufe 1: Lernbereiche 1 und 2 (Version 0.0)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf. Lernbereiche 3 bis 6 folgen in eigenen Ausbaustufen.",
+  "sources": [
+    {
+      "id": "gbund-notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "title": "gesund.bund.de: Nummern für den Notfall",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sdd-akut",
+      "url": "https://www.deutsche-depressionshilfe.de/akut",
+      "title": "Stiftung Deutsche Depressionshilfe: Akute Suizidgefahr, schnelle Hilfe und Notfallkontakte",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sdd-suizid",
+      "url": "https://www.deutsche-depressionshilfe.de/wissen/suizidalitaet",
+      "title": "Stiftung Deutsche Depressionshilfe: Suizidalität erkennen & Hilfe finden",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sdd-telefon",
+      "url": "https://www.deutsche-depressionshilfe.de/hilfe/info-telefon",
+      "title": "Stiftung Deutsche Depressionshilfe: Info-Telefon Depression",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "psychenet",
+      "url": "https://www.psychenet.de/de/psychische-gesundheit/themen/suizidalitaet.html",
+      "title": "psychenet.de (Universitätsklinikum Hamburg-Eppendorf): Suizidalität",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "telefonseelsorge",
+      "url": "https://www.telefonseelsorge.de/telefon/",
+      "title": "TelefonSeelsorge Deutschland: Telefon",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "116117",
+      "url": "https://www.116117.de/de/psychotherapie.php",
+      "title": "116117.de: Psychotherapie (psychotherapeutische Sprechstunde und Akutbehandlung)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "iqwig-depression",
+      "url": "https://www.gesundheitsinformation.de/depression.html",
+      "title": "IQWiG, gesundheitsinformation.de: Depression",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "iqwig-hilfe",
+      "url": "https://www.gesundheitsinformation.de/wer-hilft-bei-depressionen.html",
+      "title": "IQWiG, gesundheitsinformation.de: Wer hilft bei Depressionen?",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "iqwig-burnout",
+      "url": "https://www.gesundheitsinformation.de/was-ist-ein-burnout.html",
+      "title": "IQWiG, gesundheitsinformation.de: Was ist ein Burnout?",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "degam-muedigkeit",
+      "url": "https://www.degam.de/leitlinie-s3-053-002",
+      "title": "DEGAM: S3-Leitlinie Müdigkeit, AWMF-Register 053-002 (gültig bis 12/2027)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gbund-adhs",
+      "url": "https://gesund.bund.de/adhs",
+      "title": "gesund.bund.de: ADHS, Symptome, Ursachen und Behandlung",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kdl-entzug",
+      "url": "https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/",
+      "title": "BIÖG, Kenn dein Limit: Alkoholentzug",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-sucht",
+      "url": "https://www.bioeg.de/service/beratungsangebote/sucht/",
+      "title": "BIÖG: Beratungsangebote Sucht (Rufnummern und Beratungszeiten)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dhs-verzeichnis",
+      "url": "https://www.dhs.de/service/suchthilfeverzeichnis/",
+      "title": "Deutsche Hauptstelle für Suchtfragen (DHS): Suchthilfeverzeichnis",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "runter-vom-gas",
+      "url": "https://www.runtervomgas.de/ratgeber-und-service/unfallursachen/muedigkeit-am-steuer/",
+      "title": "Runter vom Gas (BMV und DVR): Unfallursache Müdigkeit am Steuer",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dvr-hellwach",
+      "url": "https://www.dvr.de/presse/presseinformationen/hellwach-und-sicher-in-die-ferien",
+      "title": "Deutscher Verkehrssicherheitsrat: Hellwach und sicher in die Ferien",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dguv-muedigkeit",
+      "url": "https://aug.dguv.de/verkehrssicherheit/muedigkeit-am-steuer/",
+      "title": "DGUV, Arbeit & Gesundheit: Was gegen Müdigkeit am Steuer hilft",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "adac-sekundenschlaf",
+      "url": "https://www.adac.de/gesundheit/gesund-unterwegs/strasse/muedigkeit-sekundenschlaf-auto/",
+      "title": "ADAC: Sekundenschlaf am Steuer, Symptome, Vorbeugung und was bei Unfall gilt",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-arbeit",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work",
+      "title": "WHO: Mental health at work (englisch)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbschg-4",
+      "url": "https://www.gesetze-im-internet.de/arbschg/__4.html",
+      "title": "§ 4 Arbeitsschutzgesetz: Allgemeine Grundsätze",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wendsche-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/",
+      "title": "Wendsche, J. & Lohmann-Haislah, A. (2017): A Meta-Analysis on Antecedents and Outcomes of Detachment from Work. Frontiers in Psychology 7. DOI 10.3389/fpsyg.2016.02072",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "steed-2021",
+      "url": "https://pdxscholar.library.pdx.edu/busadmin_fac/146/",
+      "title": "Steed, L. B. et al. (2021): Leaving Work at Work: A Meta-Analysis on Employee Recovery From Work. Journal of Management 47(4), 867–897. DOI 10.1177/0149206319864153",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hahn-2011",
+      "url": "https://kops.uni-konstanz.de/entities/publication/9abecf9d-b44a-44d9-bddb-b888ba9a464c",
+      "title": "Hahn, V. C. et al. (2011): Learning how to recover from job stress: Effects of a recovery training program. Journal of Occupational Health Psychology 16(2), 202–216. DOI 10.1037/a0022169",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kroese-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4062817/",
+      "title": "Kroese, F. M. et al. (2014): Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology 5. DOI 10.3389/fpsyg.2014.00611",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "scullin-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/",
+      "title": "Scullin, M. K. et al. (2018): The effects of bedtime writing on difficulty falling asleep. Journal of Experimental Psychology: General 147(1), 139–146. DOI 10.1037/xge0000374",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hagger-2016",
+      "url": "https://kops.uni-konstanz.de/entities/publication/b014f185-b8d7-4fb7-85de-173bc46581f1",
+      "title": "Hagger, M. S. et al. (2016): A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science 11(4), 546–573. DOI 10.1177/1745691616652873",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "vohs-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12422598/",
+      "title": "Vohs, K. D. et al. (2021): A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science 32(10), 1566–1581. DOI 10.1177/0956797621989733",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "duckworth-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4736542/",
+      "title": "Duckworth, A. L., Gendler, T. S. & Gross, J. J. (2016): Situational Strategies for Self-Control. Perspectives on Psychological Science 11(1), 35–55. DOI 10.1177/1745691615623247",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "milyavskaya-2017",
+      "url": "https://www.psyarxiv.org/preprint/mg7w3/v1",
+      "title": "Milyavskaya, M. & Inzlicht, M. (2017): What’s So Great About Self-Control? Social Psychological and Personality Science 8(6), 603–611. DOI 10.1177/1948550616679237 (Manuskript bei PsyArXiv)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "barham-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11440622/",
+      "title": "Barham, M., Bauerle, T. & Eiter, B. (2023): Are Fatigue and Sleepiness the Same? Mining, Metallurgy & Exploration 41, 53. DOI 10.1007/s42461-023-00892-1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "trudel-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811027/",
+      "title": "Trudel, C. et al. (2025): Boredom signals deviation from a cognitive homeostatic set point. Communications Psychology 3, 22. DOI 10.1038/s44271-025-00209-6",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "albulescu-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
+      "title": "Albulescu, P. et al. (2022): “Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks. PLOS ONE 17(8), e0272460. DOI 10.1371/journal.pone.0272460",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wender-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9206544/",
+      "title": "Wender, C. L. A., Manninen, M. & O’Connor, P. J. (2022): The Effect of Chronic Exercise on Energy and Fatigue States. Frontiers in Psychology 13, 907637. DOI 10.3389/fpsyg.2022.907637",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sirois-pychyl-2013",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/91793/",
+      "title": "Sirois, F. & Pychyl, T. (2013): Procrastination and the Priority of Short-Term Mood Regulation. Social and Personality Psychology Compass 7(2), 115–127. DOI 10.1111/spc3.12011",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sirois-2014",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/91791/",
+      "title": "Sirois, F. M. (2014): Procrastination and Stress: Exploring the Role of Self-compassion. Self and Identity 13(2), 128–145. DOI 10.1080/15298868.2013.763404",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "beutel-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4752450/",
+      "title": "Beutel, M. E. et al. (2016): Procrastination, Distress and Life Satisfaction across the Age Range. PLOS ONE 11(2), e0148054. DOI 10.1371/journal.pone.0148054",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "johansson-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857662/",
+      "title": "Johansson, F. et al. (2023): Associations Between Procrastination and Subsequent Health Outcomes Among University Students in Sweden. JAMA Network Open 6(1), e2249346. DOI 10.1001/jamanetworkopen.2022.49346",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rozental-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6125391/",
+      "title": "Rozental, A. et al. (2018): Targeting Procrastination Using Psychological Treatments. Frontiers in Psychology 9, 1588. DOI 10.3389/fpsyg.2018.01588",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "niermann-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6878228/",
+      "title": "Niermann, H. C. M. & Scheres, A. (2014): The relation between procrastination and symptoms of ADHD in undergraduate students. International Journal of Methods in Psychiatric Research 23(4), 411–421. DOI 10.1002/mpr.1440",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "mccrea-2008",
+      "url": "https://kops.uni-konstanz.de/entities/publication/42507a45-e0af-45cf-a38e-51b39cb0e5f4",
+      "title": "McCrea, S. M. et al. (2008): Construal Level and Procrastination. Psychological Science 19(12), 1308–1314. DOI 10.1111/j.1467-9280.2008.02240.x",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ghibellini-2025",
+      "url": "https://www.nature.com/articles/s41599-025-05000-w",
+      "title": "Ghibellini, R. & Meier, B. (2025): Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications 12, 962. DOI 10.1057/s41599-025-05000-w",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gollwitzer-2006",
+      "url": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
+      "title": "Gollwitzer, P. M. & Sheeran, P. (2006): Implementation Intentions and Goal Achievement: A Meta-analysis. Advances in Experimental Social Psychology 38, 69–119. DOI 10.1016/s0065-2601(06)38002-1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sheeran-2025",
+      "url": "https://kops.uni-konstanz.de/entities/publication/cf394f1f-49d8-4256-bf24-df7af124514a",
+      "title": "Sheeran, P., Listrom, O. & Gollwitzer, P. M. (2025): The when and how of planning: Meta-analysis of implementation intentions in 642 tests. European Review of Social Psychology 36(1), 162–194. DOI 10.1080/10463283.2024.2334563",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wang-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892/",
+      "title": "Wang, G., Wang, Y. & Gai, X. (2021): A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology 12, 565202. DOI 10.3389/fpsyg.2021.565202",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "thomas-koenig-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5976789/",
+      "title": "Thomas, K. E. & König, C. J. (2018): Knowledge of Previous Tasks: Task Similarity Influences Bias in Task Duration Predictions. Frontiers in Psychology 9, 760. DOI 10.3389/fpsyg.2018.00760",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "harkin-2016",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/87431/",
+      "title": "Harkin, B. et al. (2016): Does Monitoring Goal Progress Promote Goal Attainment? Psychological Bulletin 142(2), 198–229. DOI 10.1037/bul0000025",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "aeon-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745/",
+      "title": "Aeon, B., Faber, A. & Panaccio, A. (2021): Does time management work? A meta-analysis. PLOS ONE 16(1), e0245066. DOI 10.1371/journal.pone.0245066",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bisin-hyndman-2020",
+      "url": "https://www.nber.org/papers/w19874",
+      "title": "Bisin, A. & Hyndman, K. (2020): Present-bias, procrastination and deadlines in a field experiment. Games and Economic Behavior 119, 339–357. DOI 10.1016/j.geb.2019.11.010 (Arbeitspapier beim NBER)",
+      "checked": "2026-12-22"
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du erklärst, warum Erholung an belastenden Tagen schwerer fällt, und zeigst im Kreislauf Belastung → Abend → Schlaf → nächster Tag mindestens zwei Ansatzpunkte",
+      "lessons": [
+        "erholungsparadox-teufelskreis"
+      ],
+      "evidence": "Schaubild Erholungskreislauf mit vier Ansatzpunkten; Hauptlabor 1a (Erholungs-Modell mit drei Werktagen); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du unterscheidest Schläfrigkeit, geistige Ermüdung, körperliche Ermüdung und Langeweile und ordnest eine passende erste Reaktion zu",
+      "lessons": [
+        "muedigkeit-richtig-lesen"
+      ],
+      "evidence": "Schaubild Zustandskompass; Fallzuordnung; Sicherheitshinweis zu Schläfrigkeit am Steuer und Müdigkeit über Wochen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du begründest mit zwei Mehrlabor-Studien, warum „Akku leer“ kein gesicherter Mechanismus ist, und setzt früh an der Situation an",
+      "lessons": [
+        "willenskraft-und-umgebung"
+      ],
+      "evidence": "Schaubild Zeitleiste einer Versuchung; Reihenfolge-Werkstatt mit fünf Ansatzpunkten; beide Studien mit Effektgröße verlinkt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du triffst bei akuter Krise, Entzug und Übermüdung am Steuer zuerst die richtige Sofortmaßnahme, erkennst Hauptsymptome einer Depression sowie anhaltende ungeklärte Müdigkeit und Belastungsintoleranz als Grund für einen Arzttermin und stellst selbst keine Diagnose",
+      "lessons": [
+        "warnzeichen-und-hilfe"
+      ],
+      "evidence": "Vier Sicherheitshinweise vor dem Lektionstext; Schaubild Hilfe-Leiter; Hauptlabor 1b (Warnzeichen- & Hilfe-Lotse mit zehn Fällen); zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du nimmst bei Warnzeichen tatsächlich Hilfe in Anspruch oder begleitest jemanden dorthin",
+      "lessons": [
+        "warnzeichen-und-hilfe"
+      ],
+      "evidence": "Die App nennt Anlaufstellen mit Zeiten und offiziellen Links. Anruf, Termin und Begleitung geschehen außerhalb der App; sie prüft das nicht.",
+      "status": "supported"
+    },
+    {
+      "lb": 2,
+      "competence": "Du erkennst das Gefühl hinter dem Aufschieben, unterscheidest Aufschieben von klugem Umplanen und formulierst eine sachliche statt abwertende Reaktion; ADHS-Hinweis inklusive",
+      "lessons": [
+        "aufschieben-gefuehle"
+      ],
+      "evidence": "Schaubild Ausweich-Schleife; Fallzuordnung; Sicherheitshinweis zur ärztlichen Abklärung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du zerlegst eine vage Aufgabe in einen sichtbaren Handgriff von wenigen Minuten und senkst die Startreibung in der Umgebung",
+      "lessons": [
+        "erster-handgriff"
+      ],
+      "evidence": "Schaubild Stufen zum Start; Hauptlabor 2a (Startschwellen-Werkstatt mit drei Aufgaben); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du setzt den ersten Handgriff im eigenen Alltag um",
+      "lessons": [
+        "erster-handgriff"
+      ],
+      "evidence": "Die zweite Schreibaufgabe führt zu einem eigenen Handgriff. Die Umsetzung geschieht im Alltag; die App prüft und bewertet sie nicht.",
+      "status": "supported"
+    },
+    {
+      "lb": 2,
+      "competence": "Du baust einen Plan mit eindeutigem Auslöser und konkreter Handlung, prüfst ihn auf ein mögliches Hindernis und schätzt die Wirkung realistisch ein: belegt, aber klein",
+      "lessons": [
+        "wenn-dann-plaene"
+      ],
+      "evidence": "Schaubild Bauplan eines Plans mit maßstäblichen Effektbalken; Hauptlabor 2b (Wenn-Dann-Plan-Werkstatt mit drei Personen); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du schätzt eine Dauer aus früheren Erfahrungen, planst Puffer ein, machst Fortschritt sichtbar und streichst Unwichtiges, ohne Zwischenfristen als Wundermittel zu behandeln",
+      "lessons": [
+        "zeit-fristen-streichen"
+      ],
+      "evidence": "Schaubild mit maßstäblichen Zeitbalken; Reihenfolge-Werkstatt mit fünf Planungsschritten; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    }
+  ]
+}

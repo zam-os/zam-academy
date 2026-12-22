@@ -1,0 +1,666 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import {
+  type AllLabStates,
+  bindLab,
+  initialLabStates,
+  LAB_REFS,
+  labHtml,
+  liveSlotUpdater,
+} from "../src/labs";
+import type { LabKind } from "../src/model/types";
+import {
+  changeFriction,
+  EASY_LIMIT,
+  evaluateFriction,
+  FRICTION_INITIAL,
+  FRICTION_TASKS,
+  type FrictionState,
+  type SliderValue,
+} from "../src/models/friction-lab";
+import { changeHelp, evaluateHelp, HELP_CASES, HELP_INITIAL, IMMEDIATE_OPTIONS, isSolved } from "../src/models/help-lab";
+import {
+  changePlan,
+  evaluatePlan,
+  isStrongPlan,
+  MANY_PLANS,
+  MAX_PLANS,
+  PLAN_FIELDS,
+  PLAN_INITIAL,
+  PLAN_PERSONS,
+  type PlanState,
+} from "../src/models/plan-lab";
+import {
+  changeRecovery,
+  DAYS,
+  evaluateRecovery,
+  RECOVERY_GROUPS,
+  RECOVERY_INITIAL,
+  type RecoveryState,
+} from "../src/models/recovery-lab";
+import { findRef } from "../src/curriculum";
+import { esc } from "../src/workshop";
+
+const labWith = (kind: LabKind, change: Partial<AllLabStates>): string => labHtml(kind, { ...initialLabStates(), ...change });
+const doneGoals = (goals: readonly { readonly id: string; readonly done: boolean }[]): string[] =>
+  goals.filter((g) => g.done).map((g) => g.id);
+
+/** All 162 finished settings of lab 1a. */
+const RECOVERY_STATES: RecoveryState[] = DAYS.flatMap((d) =>
+  RECOVERY_GROUPS.reduce<RecoveryState[]>(
+    (states, g) => states.flatMap((s) => g.options.map((o) => changeRecovery(s, g.key, o.id))),
+    [{ ...RECOVERY_INITIAL, day: d.id }],
+  ),
+);
+
+describe("Hauptlabor 1a: Erholungs-Modell", () => {
+  it("starts open: no verdict, no arrow with a direction and no goal", () => {
+    const ev = evaluateRecovery(RECOVERY_INITIAL);
+    expect(ev.result).toBe("open");
+    expect(doneGoals(ev.goals)).toEqual([]);
+    const html = labHtml("recovery-model", initialLabStates());
+    expect(html.match(/data-direction="open"/g)).toHaveLength(4);
+    expect(html).toContain('data-sun="open"');
+    expect(html).not.toContain('class="lab-ok"');
+  });
+
+  it("stays open until all four decisions are made", () => {
+    for (const full of RECOVERY_STATES.filter((_, i) => i % 7 === 0)) {
+      for (const g of RECOVERY_GROUPS) {
+        const ev = evaluateRecovery(changeRecovery(full, g.key, "unselected"));
+        expect(ev.result).toBe("open");
+        expect(ev.summary).toBe("Noch 1 Entscheidung offen.");
+        expect(doneGoals(ev.goals)).toEqual([]);
+      }
+    }
+  });
+
+  it("judges all 162 settings consistently in rules, text and picture", () => {
+    expect(RECOVERY_STATES).toHaveLength(162);
+    const reached = new Set<string>();
+    const rank = { open: -1, tips: 0, shaky: 1, relief: 2, stable: 3 } as const;
+    for (const state of RECOVERY_STATES) {
+      const at = JSON.stringify(state);
+      const ev = evaluateRecovery(state);
+      const harms = ev.rows.filter((r) => r.option!.direction === "harms").length;
+      // No evening makes up for a load that stays too high for months.
+      if (state.day === "lasting" && state.load !== "drop") {
+        expect(ev.result, at).not.toBe("stable");
+        expect(ev.notes.at(-1), at).toContain("Kein Abendprogramm ersetzt");
+      }
+      if (harms > 0) expect(["tips", "shaky"], at).toContain(ev.result);
+      if (harms > 0 && state.day !== "calm") expect(ev.result, at).toBe("tips");
+      // The paradox: the same evening is never judged better after a stressful day than after a calm one.
+      const [calm, busy, lasting] = DAYS.map((d) => rank[evaluateRecovery({ ...state, day: d.id }).result]);
+      expect(busy!, at).toBeLessThanOrEqual(calm!);
+      expect(lasting!, at).toBeLessThanOrEqual(calm!);
+      // Dropping a task never makes the next day worse than carrying on as before.
+      expect(rank[evaluateRecovery({ ...state, load: "drop" }).result], at).toBeGreaterThanOrEqual(
+        rank[evaluateRecovery({ ...state, load: "same" }).result],
+      );
+      // A stricter resolution changes nothing.
+      expect(evaluateRecovery({ ...state, load: "discipline" }).result, at).toBe(evaluateRecovery({ ...state, load: "same" }).result);
+
+      const html = labWith("recovery-model", { recovery: state });
+      expect(html, at).toContain(`data-sun="${ev.result}"`);
+      for (const r of ev.rows) {
+        expect(html, at).toContain(`data-row="${r.key}" data-direction="${r.option!.direction}"`);
+        expect(ev.notes, at).toContain(`${r.row}: ${r.option!.why}`);
+      }
+      expect(html.includes("data-headwind"), at).toBe(state.day !== "calm");
+      expect(html.includes('class="lab-ok"'), at).toBe(ev.result === "stable");
+      doneGoals(ev.goals).forEach((id) => reached.add(id));
+    }
+    expect([...reached].sort()).toEqual(["rm-busy", "rm-lasting", "rm-paradox"]);
+  });
+
+  it("claims no numbers and backs every option with a known source", () => {
+    for (const g of RECOVERY_GROUPS) {
+      for (const o of g.options) {
+        expect(o.short.length, o.id).toBeLessThanOrEqual(30);
+        expect(o.refs.length, o.id).toBeGreaterThan(0);
+        for (const id of o.refs) expect(findRef(id), id).toBeDefined();
+      }
+    }
+    for (const state of RECOVERY_STATES) expect(evaluateRecovery(state).summary).not.toMatch(/%|\d/);
+  });
+});
+
+describe("Hauptlabor 1b: Warnzeichen- und Hilfe-Lotse", () => {
+  /** Pinned apart from the model: case → every accepted pair of answers. */
+  const SOLUTIONS: Record<string, readonly string[]> = {
+    announced: ["call-112+stay"],
+    thoughts: ["call-112+clinic", "help-today+clinic"],
+    withdrawal: ["call-112+stay"],
+    "quit-alone": ["not-abrupt+practice"],
+    nodding: ["stop-driving+nap"],
+    "still-sleepy": ["stop-driving+pickup"],
+    "low-mood": ["no-emergency+appointment"],
+    exertion: ["no-emergency+appointment"],
+    "hard-days": ["no-emergency+rest"],
+    tax: ["no-emergency+handle"],
+  };
+
+  it("starts without a verdict, a solved case or a goal", () => {
+    const ev = evaluateHelp(HELP_INITIAL);
+    expect(ev.pill).toBe("noch offen");
+    expect(doneGoals(ev.goals)).toEqual([]);
+    const html = labHtml("help-guide", initialLabStates());
+    expect(html).not.toContain("data-verdict");
+    expect(html).toContain('data-follow="open"');
+    expect(html.match(/data-done="false"/g)).toHaveLength(10);
+  });
+
+  it("accepts exactly the pinned answers in all 150 combinations and explains every other one", () => {
+    expect(HELP_CASES.map((c) => c.id)).toEqual(Object.keys(SOLUTIONS));
+    expect(HELP_CASES.map((c) => c.nr)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    let combinations = 0;
+    for (const scene of HELP_CASES) {
+      const accepted: string[] = [];
+      for (const immediate of IMMEDIATE_OPTIONS) {
+        for (const follow of scene.followUps) {
+          combinations++;
+          const pair = `${immediate.id}+${follow.id}`;
+          const at = `${scene.id} ${pair}`;
+          let state = changeHelp(HELP_INITIAL, "caseId", scene.id);
+          state = changeHelp(state, "immediate", immediate.id);
+          state = changeHelp(state, "followUp", follow.id);
+          const ev = evaluateHelp(state);
+          const ok = isSolved(scene.id, immediate.id, follow.id);
+          if (ok) accepted.push(pair);
+          expect(state.solved, at).toEqual(ok ? [scene.id] : []);
+          expect(ev.statusLevel === "ok", at).toBe(ok);
+          const html = labWith("help-guide", { help: state });
+          expect(html.includes('class="lab-ok"'), at).toBe(ok);
+          // The feedback names both decisions of this case.
+          expect(ev.notes, at).toEqual([`Jetzt sofort: ${ev.immediate!.text}`, `Danach: ${follow.text}`]);
+          expect(html, at).toContain(`data-lane="${immediate.id}" data-verdict="${ev.immediate!.verdict}"`);
+          expect(html, at).toContain(`data-follow="${follow.verdict}"`);
+        }
+      }
+      expect(accepted.sort(), scene.id).toEqual([...SOLUTIONS[scene.id]!].sort());
+    }
+    expect(combinations).toBe(150);
+  });
+
+  it("treats a missed emergency as a hazard, never as a small mistake", () => {
+    for (const id of ["announced", "thoughts", "withdrawal", "nodding", "still-sleepy"]) {
+      const state = changeHelp(changeHelp(HELP_INITIAL, "caseId", id), "immediate", "no-emergency");
+      const ev = evaluateHelp(state);
+      expect(ev.immediate!.verdict, id).toBe("hazard");
+      expect(ev.statusLevel, id).toBe("hazard");
+    }
+  });
+
+  it("does not put the right follow-up at the same place in every case", () => {
+    const places = HELP_CASES.map((c) => c.followUps.findIndex((f) => f.verdict === "right"));
+    for (const place of [0, 1, 2]) expect(places.filter((p) => p === place).length).toBeGreaterThanOrEqual(2);
+    for (const c of HELP_CASES) {
+      expect(c.followUps.filter((f) => f.verdict === "right"), c.id).toHaveLength(1);
+      expect(c.refs.length, c.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("opens both answers with a new case and keeps the solved ones", () => {
+    let state = HELP_INITIAL;
+    const reachedAfter: string[][] = [];
+    for (const scene of HELP_CASES) {
+      state = changeHelp(state, "caseId", scene.id);
+      expect([state.immediate, state.followUp]).toEqual(["unselected", "unselected"]);
+      const [immediate, follow] = SOLUTIONS[scene.id]![0]!.split("+");
+      state = changeHelp(changeHelp(state, "immediate", immediate!), "followUp", follow!);
+      reachedAfter.push(doneGoals(evaluateHelp(state).goals));
+    }
+    expect(state.solved).toHaveLength(10);
+    expect(reachedAfter.map((g) => g.length)).toEqual([0, 0, 1, 1, 1, 2, 2, 2, 2, 3]);
+    expect(labWith("help-guide", { help: state }).match(/data-done="true"/g)).toHaveLength(10);
+  });
+});
+
+/** Every step and slider setting of lab 2a: 2 tasks · 4 steps · 64 settings. */
+const FRICTION_STATES: FrictionState[] = FRICTION_TASKS.flatMap((t) =>
+  t.steps.flatMap((s) =>
+    Array.from({ length: 64 }, (_, x) => ({
+      ...FRICTION_INITIAL,
+      taskId: t.id,
+      stepId: s.id,
+      distance: (x & 3) as SliderValue,
+      prep: ((x >> 2) & 3) as SliderValue,
+      distraction: (x >> 4) as SliderValue,
+    })),
+  ),
+);
+
+describe("Hauptlabor 2a: Startschwellen-Werkstatt", () => {
+  it("starts without a number, a full bar or a goal", () => {
+    expect(evaluateFriction(FRICTION_INITIAL).total).toBeNull();
+    expect(doneGoals(evaluateFriction(FRICTION_INITIAL).goals)).toEqual([]);
+    const html = labHtml("start-friction", initialLabStates());
+    expect(html).toContain('data-block="open"');
+    expect(html).not.toContain("data-points");
+  });
+
+  it("never lets motivation change the threshold, in all 512 settings", () => {
+    expect(FRICTION_STATES).toHaveLength(512);
+    const reached = new Set<string>();
+    for (const state of FRICTION_STATES) {
+      const at = JSON.stringify(state);
+      const without = evaluateFriction(state);
+      const vow = changeFriction(state, { key: "motivation", value: true });
+      const withVow = evaluateFriction(vow);
+      expect(withVow.total, at).toBe(without.total);
+      expect(withVow.easy, at).toBe(without.easy);
+      expect(withVow.notes.at(-1), at).toContain("ändert nichts");
+      expect(without.easy, at).toBe(without.total! <= EASY_LIMIT);
+      expect(without.total, at).toBe(without.rows.reduce((sum, r) => sum + r.points, 0));
+      [...doneGoals(without.goals), ...doneGoals(withVow.goals)].forEach((id) => reached.add(id));
+    }
+    expect([...reached].sort()).toEqual(["sf-application", "sf-motivation", "sf-tax"]);
+  });
+
+  it("draws every block to scale and the limit at four points", () => {
+    for (const state of FRICTION_STATES.filter((_, i) => i % 5 === 0)) {
+      const ev = evaluateFriction(state);
+      const html = labWith("start-friction", { friction: state });
+      const blocks = [...html.matchAll(/data-points="(\d+)" x="236" y="([\d.]+)" width="96" height="([\d.]+)"/g)].map((m) => m.slice(1).map(Number));
+      expect(blocks.reduce((sum, [p]) => sum + p!, 0)).toBe(ev.total);
+      for (const [p, , height] of blocks) expect(height! + 1.5).toBeCloseTo(p! * 14, 5);
+      // The top of the stack touches the limit line exactly at four points.
+      const top = Math.min(296, ...blocks.map(([, y]) => y!));
+      const limit = Number(/data-limit="4" x1="232" y1="(\d+)"/.exec(html)![1]);
+      expect(top >= limit).toBe(ev.easy);
+    }
+  });
+
+  it("makes whole projects and resolutions impossible as an easy start", () => {
+    for (const t of FRICTION_TASKS) {
+      const best = (stepId: string) => evaluateFriction({ ...FRICTION_INITIAL, taskId: t.id, stepId, distance: 0, prep: 3, distraction: 0 });
+      const easy = t.steps.filter((s) => best(s.id).easy).map((s) => s.id);
+      expect(easy).not.toContain("whole");
+      expect(easy).not.toContain("vow");
+      expect(easy.length).toBeGreaterThanOrEqual(1);
+    }
+  });
+
+  it("starts a new task fresh", () => {
+    const used: FrictionState = { taskId: "tax", stepId: "folder", distance: 0, prep: 3, distraction: 0, motivation: true };
+    expect(changeFriction(used, { key: "taskId", value: "application" })).toEqual({ ...FRICTION_INITIAL, taskId: "application" });
+  });
+});
+
+/** All finished plans: 3 persons · 27 combinations of parts. */
+const PLAN_STATES: PlanState[] = PLAN_PERSONS.flatMap((p) =>
+  PLAN_FIELDS.reduce<PlanState[]>(
+    (states, f) => states.flatMap((s) => p.parts[f.key].map((o) => changePlan(s, f.key, o.id))),
+    [changePlan(PLAN_INITIAL, "personId", p.id)],
+  ),
+);
+
+describe("Hauptlabor 2b: Wenn-Dann-Plan-Werkstatt", () => {
+  it("starts with open fields and no goal", () => {
+    const ev = evaluatePlan(PLAN_INITIAL);
+    expect(ev.fields.map((f) => f.status)).toEqual(["open", "open", "open"]);
+    expect(doneGoals(ev.goals)).toEqual([]);
+    expect(labHtml("if-then-plan", initialLabStates()).match(/data-status="open"/g)).toHaveLength(3);
+  });
+
+  it("judges all 81 plans and names exactly the weak fields", () => {
+    expect(PLAN_STATES).toHaveLength(81);
+    const reached = new Set<string>();
+    for (const state of PLAN_STATES) {
+      const at = JSON.stringify(state);
+      const ev = evaluatePlan(state);
+      const weak = ev.fields.filter((f) => f.status === "weak");
+      expect(ev.strong, at).toBe(weak.length === 0);
+      expect(isStrongPlan(state), at).toBe(ev.strong);
+      if (weak.length > 0) expect(ev.summary, at).toBe(`Hier wackelt der Plan noch: ${weak.map((f) => f.name).join(" und ")}.`);
+      weak.forEach((f, i) => expect(ev.notes[i], at).toBe(`${f.name}: ${f.part!.feedback}`));
+      // A strong plan is never sold as a guarantee.
+      if (ev.strong) expect(ev.notes.join(" "), at).toMatch(/d = 0,27 .*Sicher macht dieser Plan den Erfolg nicht/);
+      const html = labWith("if-then-plan", { plan: state });
+      for (const f of ev.fields) expect(html, at).toContain(`data-field="${f.key}" data-status="${f.status}"`);
+      doneGoals(ev.goals).forEach((id) => reached.add(id));
+    }
+    expect([...reached].sort()).toEqual(["ip-strong", "ip-trigger"]);
+    for (const p of PLAN_PERSONS) {
+      expect(p.parts.trigger.some((o) => o.kind === "vague" && !o.strong), p.id).toBe(true);
+      for (const o of p.parts.trigger) if (o.kind === "vague") expect(o.strong, o.id).toBe(false);
+    }
+  });
+
+  it("reaches the third goal with one strong plan per person and keeps earlier plans", () => {
+    let state = PLAN_INITIAL;
+    PLAN_PERSONS.forEach((p, i) => {
+      state = changePlan(state, "personId", p.id);
+      expect(evaluatePlan(state).fields.every((f) => f.status === "open")).toBe(true);
+      for (const f of PLAN_FIELDS) state = changePlan(state, f.key, p.parts[f.key].find((o) => o.strong)!.id);
+      expect(state.strongFor).toHaveLength(i + 1);
+      expect(doneGoals(evaluatePlan(state).goals).includes("ip-all")).toBe(i === 2);
+    });
+  });
+
+  it("shows the number of plans without calling many plans a mistake", () => {
+    const strong = PLAN_STATES.find((s) => isStrongPlan(s))!;
+    for (let n = 1; n <= MAX_PLANS; n++) {
+      const state = changePlan(strong, "plans", n);
+      const ev = evaluatePlan(state);
+      expect(ev.strong).toBe(true);
+      expect(ev.notes.some((x) => x.includes("sind kein Fehler"))).toBe(n >= MANY_PLANS);
+      const html = labWith("if-then-plan", { plan: state });
+      expect(html.match(/data-plan-card/g)).toHaveLength(n);
+      expect(html).toContain(n === 1 ? "1 Plan gleichzeitig" : `${n} Pläne gleichzeitig`);
+    }
+  });
+});
+
+/** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
+function splitLab(html: string): { slots: Record<string, string>; frame: string } {
+  const slots: Record<string, string> = {};
+  let frame = "";
+  let rest = html;
+  for (;;) {
+    const open = /<(\w+)[^>]*\sdata-\w+-live="([^"]+)"[^>]*>/.exec(rest);
+    if (!open) return { slots, frame: frame + rest };
+    const start = open.index + open[0].length;
+    const tags = new RegExp(`<(/?)${open[1]}\\b[^>]*>`, "g");
+    tags.lastIndex = start;
+    let depth = 1;
+    let end = start;
+    while (depth > 0) {
+      const tag = tags.exec(rest)!;
+      depth += tag[1] ? -1 : 1;
+      end = tag.index;
+    }
+    slots[open[2]!] = rest.slice(start, end);
+    frame += rest.slice(0, start);
+    rest = rest.slice(end);
+  }
+}
+
+/** Selection, check mark, slider position and visibility are properties of controls that stay in the document. */
+const withoutControlState = (frame: string) =>
+  frame
+    .replace(/ (selected|checked|hidden)(?=[ >/])/g, " ")
+    .replace(/--control-value:[\d.]+/g, "")
+    .replace(/(type="range"[^>]*) value="[^"]*"/g, "$1")
+    .replace(/ aria-valuetext="[^"]*"/g, "")
+    .replace(/ +/g, " ");
+
+const narrowRows = (html: string): Record<string, string> =>
+  Object.fromEntries(
+    [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
+  );
+
+/** Inputs for every kind of control in the four labs: selector, new value. */
+const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
+  "recovery-model": [
+    ['[data-rm="transition"][value="note"]', true],
+    ['[data-rm="evening"][value="walk"]', true],
+    ['[data-rm="bed"][value="planned"]', true],
+    ['[data-rm="load"][value="same"]', true],
+    ['[data-rm="day"][value="lasting"]', true],
+    ['[data-rm="load"][value="drop"]', true],
+    ['[data-rm="day"][value="calm"]', true],
+    ['[data-rm="transition"][value="mails"]', true],
+  ],
+  "help-guide": [
+    ['[data-hg="immediate"][value="no-emergency"]', true],
+    ['[data-hg="immediate"][value="call-112"]', true],
+    ['[data-hg="followUp"][value="stay"]', true],
+    ['[data-hg="caseId"]', "low-mood"],
+    ['[data-hg="followUp"][value="appointment"]', true],
+    ['[data-hg="immediate"][value="no-emergency"]', true],
+    ['[data-hg="caseId"]', "announced"],
+  ],
+  "start-friction": [
+    ['[data-sf="motivation"]', true],
+    ['[data-sf="stepId"][value="folder"]', true],
+    ['[data-sf="distance"]', "0"],
+    ['[data-sf="prep"]', "3"],
+    ['[data-sf="distraction"]', "1"],
+    ['[data-sf="taskId"][value="application"]', true],
+    ['[data-sf="stepId"][value="open"]', true],
+    ['[data-sf="motivation"]', true],
+  ],
+  "if-then-plan": [
+    ['[data-ip="trigger"][value="someday"]', true],
+    ['[data-ip="trigger"][value="overwhelmed"]', true],
+    ['[data-ip="action"][value="care"]', true],
+    ['[data-ip="obstacle"][value="child"]', true],
+    ['[data-ip="plans"]', "5"],
+    ['[data-ip="personId"][value="sam"]', true],
+    ['[data-ip="trigger"][value="read"]', true],
+  ],
+};
+const ALL_LABS = Object.keys(INPUTS) as LabKind[];
+
+/** Stand-in for a DOM element: the package has no DOM library, and `bindLab` needs only these members. */
+class FakeElement {
+  value: string;
+  checked: boolean;
+  type: string;
+  /** How often the content was written, changed or not. */
+  writes = 0;
+  dispatch: (event: string) => void = () => {};
+  readonly styles: Record<string, string>;
+  readonly style = { setProperty: (name: string, value: string) => void (this.styles[name] = value) };
+  private html = "";
+  constructor(
+    readonly tag: string,
+    readonly attrs: Record<string, string>,
+  ) {
+    this.type = attrs.type ?? "";
+    this.value = attrs.value ?? "";
+    this.checked = "checked" in attrs;
+    this.styles = Object.fromEntries([...(attrs.style ?? "").matchAll(/([\w-]+):([^;]+)/g)].map((m) => [m[1]!, m[2]!]));
+  }
+  get innerHTML(): string {
+    return this.html;
+  }
+  set innerHTML(html: string) {
+    this.html = html;
+    this.writes++;
+  }
+  getAttribute(name: string): string | null {
+    return this.attrs[name] ?? null;
+  }
+  setAttribute(name: string, value: string): void {
+    this.attrs[name] = value;
+  }
+  /** Like a browser: every control fires "input" and "change". */
+  input(value: string | boolean): void {
+    if (typeof value === "boolean") this.checked = value;
+    else this.value = value;
+    this.dispatch("input");
+    this.dispatch("change");
+  }
+}
+class FakeInput extends FakeElement {}
+class FakeSelect extends FakeElement {}
+
+const parseElements = (html: string) =>
+  [...html.matchAll(/<(\w+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*\/?>/g)].map((m) => {
+    const attrs = Object.fromEntries([...m[2]!.matchAll(/([\w-]+)(?:="([^"]*)")?/g)].map((a) => [a[1]!, a[2] ?? ""]));
+    return new (m[1] === "input" ? FakeInput : m[1] === "select" ? FakeSelect : FakeElement)(m[1]!, attrs);
+  });
+
+function mountLab(kind: LabKind, states: AllLabStates) {
+  vi.stubGlobal("HTMLInputElement", FakeInput);
+  vi.stubGlobal("HTMLSelectElement", FakeSelect);
+  const { slots, frame } = splitLab(labHtml(kind, states));
+  const fixed = parseElements(frame);
+  const panelListeners: [string, (e: { target: FakeElement }) => void][] = [];
+  // Elements inside a slot live until its content is written again.
+  const inSlot = new Map<string, { writes: number; elements: FakeElement[] }>();
+  const slot = (name: string) =>
+    fixed.find((e) => Object.entries(e.attrs).some(([k, v]) => k.endsWith("-live") && v === name))!;
+  for (const [name, content] of Object.entries(slots)) slot(name).innerHTML = content;
+  const elements = () => {
+    const live = Object.keys(slots).flatMap((name) => {
+      const { innerHTML, writes } = slot(name);
+      if (inSlot.get(name)?.writes !== writes) inSlot.set(name, { writes, elements: parseElements(innerHTML) });
+      return inSlot.get(name)!.elements;
+    });
+    const found = [...fixed, ...live];
+    for (const e of found) e.dispatch = (event) => panelListeners.forEach(([name, l]) => name === event && l({ target: e }));
+    return found;
+  };
+  const all = (selector: string) => {
+    const [, tag, conditions] = /^(\w+)?((?:\[[^\]]+\])+)$/.exec(selector)!;
+    const attrs = [...conditions!.matchAll(/\[([\w-]+)(?:="([^"]*)")?\]/g)];
+    return elements().filter(
+      (e) =>
+        (!tag || e.tag === tag) &&
+        attrs.every(([, name, value]) => name! in e.attrs && (value === undefined || e.attrs[name!] === value)),
+    );
+  };
+  const panel = {
+    replaced: 0,
+    set outerHTML(_html: string) {
+      this.replaced++;
+    },
+    addEventListener(event: string, listener: (e: { target: FakeElement }) => void) {
+      panelListeners.push([event, listener]);
+    },
+    querySelectorAll: all,
+    querySelector: (selector: string) => all(selector)[0] ?? null,
+  };
+  bindLab(kind, { querySelector: () => panel } as unknown as HTMLElement, states);
+  return { panel, all, slot };
+}
+
+describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("has exactly one status element per lab, and it is the persistent slot itself", () => {
+    expect([...ALL_LABS].sort()).toEqual(Object.keys(initialLabStates().reachedGoals).sort());
+    for (const kind of ALL_LABS) {
+      const html = labHtml(kind, initialLabStates());
+      expect(html.match(/role="status"/g), kind).toHaveLength(1);
+      expect(html, kind).toMatch(/<div data-(rm|hg|sf|ip)-live="status" role="status">/);
+      for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
+    }
+  });
+
+  it("changes only slot contents on every input in all four labs, never the panel", () => {
+    for (const kind of ALL_LABS) {
+      const states = initialLabStates();
+      const start = splitLab(labHtml(kind, states));
+      const frame = withoutControlState(start.frame);
+      const { panel, all, slot } = mountLab(kind, states);
+      const statusTexts = new Set<string>();
+      let before = start.slots;
+      for (const [selector, value] of INPUTS[kind]) {
+        const at = `${kind} ${selector}`;
+        const control = all(selector);
+        expect(control, at).toHaveLength(1);
+        const writes = Object.fromEntries(Object.keys(before).map((name) => [name, slot(name).writes]));
+        control[0]!.input(value);
+
+        const fresh = splitLab(labHtml(kind, states));
+        expect(panel.replaced, at).toBe(0);
+        // The updated slots equal a full render, and nothing outside the slots would have needed one.
+        for (const [name, content] of Object.entries(fresh.slots)) {
+          // Radio buttons inside a slot keep their own check mark.
+          const shown = (html: string) => (name === "choices" ? withoutControlState(html) : html);
+          expect(shown(slot(name).innerHTML), `${at} ${name}`).toBe(shown(content));
+          // Unchanged content is not written again: no repeated announcement, no lost focus.
+          const changed = shown(content) !== shown(before[name]!);
+          expect(slot(name).writes - writes[name]!, `${at} ${name}`).toBe(changed ? 1 : 0);
+        }
+        statusTexts.add(fresh.slots.status!);
+        expect(withoutControlState(fresh.frame), at).toBe(frame);
+        before = fresh.slots;
+      }
+      expect(statusTexts.size, kind).toBeGreaterThan(2);
+    }
+  });
+
+  it("keeps every control in line with the state, also after a new case, task or person", () => {
+    for (const kind of ALL_LABS) {
+      const states = initialLabStates();
+      const { all } = mountLab(kind, states);
+      const prefix = /data-(rm|hg|sf|ip)-live/.exec(labHtml(kind, states))![1]!;
+      const shown = (list: FakeElement[]) =>
+        list
+          .filter((e) => `data-${prefix}` in e.attrs)
+          .map((e) => [
+            e.attrs[`data-${prefix}`],
+            e.type === "radio" || e.type === "checkbox" ? e.checked : e.tag === "select" ? "select" : e.value,
+            e.getAttribute("aria-valuetext"),
+            e.styles["--control-value"],
+          ]);
+      const sorted = (rows: unknown[][]) => rows.map((r) => JSON.stringify(r)).sort();
+      for (const [selector, value] of INPUTS[kind]) {
+        all(selector)[0]!.input(value);
+        const fresh = parseElements(labHtml(kind, states));
+        expect(sorted(shown(all(`[data-${prefix}]`))), `${kind} ${selector}`).toEqual(sorted(shown(fresh)));
+      }
+    }
+    const states = initialLabStates();
+    const { all } = mountLab("help-guide", states);
+    all('[data-hg="caseId"]')[0]!.input("nodding");
+    expect(all('[data-hg="caseId"]')[0]!.value).toBe("nodding");
+    expect(all('input[data-hg="followUp"]').map((e) => e.value)).toEqual(HELP_CASES.find((c) => c.id === "nodding")!.followUps.map((f) => f.id));
+    expect(all("input[data-hg]").some((e) => e.checked)).toBe(false);
+  });
+
+  it("keeps a reached goal reached when the learner tries something else", () => {
+    const states = initialLabStates();
+    const { all, slot } = mountLab("start-friction", states);
+    for (const [selector, value] of INPUTS["start-friction"].slice(1, 5)) all(selector)[0]!.input(value);
+    expect([...states.reachedGoals["start-friction"]]).toContain("sf-tax");
+    all('[data-sf="distraction"]')[0]!.input("3");
+    all('[data-sf="distance"]')[0]!.input("3");
+    expect(evaluateFriction(states.friction).easy).toBe(false);
+    expect([...states.reachedGoals["start-friction"]]).toContain("sf-tax");
+    expect(slot("goals").innerHTML).toContain("1 / 3 erreicht");
+  });
+
+  it("repeats every value of the picture as text for narrow screens", () => {
+    const text = (html: string) => narrowRows(html);
+    const recovery = { day: "busy", transition: "note", evening: "walk", bed: "planned", load: "same" } as const;
+    const rm = evaluateRecovery(recovery);
+    const rows = text(labWith("recovery-model", { recovery }));
+    expect(Object.keys(rows)).toEqual(["Tag", ...rm.rows.map((r) => r.row), "Nächster Tag"]);
+    for (const r of rm.rows) expect(rows[r.row]).toContain(r.option!.short);
+    expect(rows["Nächster Tag"]).toBe(rm.pill);
+
+    const hg = text(labWith("help-guide", { help: { caseId: "nodding", immediate: "stop-driving", followUp: "nap", solved: ["nodding"] } }));
+    expect(hg).toEqual({ "Jetzt sofort": "Nicht weiterfahren", Danach: "10 bis 20 Minuten schlafen, dann neu prüfen", "Gelöste Fälle": "1 von 10" });
+
+    const friction = { taskId: "tax", stepId: "folder", distance: 0, prep: 3, distraction: 1, motivation: false } as const;
+    const sf = text(labWith("start-friction", { friction }));
+    for (const r of evaluateFriction(friction).rows) expect(sf[r.label]).toContain(r.text);
+    expect(sf.Schwelle).toMatch(/^\d+ Punkte?, leicht bis 4$/);
+
+    expect(Object.keys(text(labHtml("if-then-plan", initialLabStates())))).toEqual([...PLAN_FIELDS.map((f) => f.name), "Gleichzeitig"]);
+    for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
+  });
+
+  it("escapes every scene text of the models", () => {
+    for (const c of HELP_CASES) {
+      expect(labWith("help-guide", { help: { ...HELP_INITIAL, caseId: c.id } })).toContain(esc(c.text));
+    }
+  });
+
+  it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {
+    const writes: string[] = [];
+    const panel = {
+      querySelector: (selector: string) => ({
+        set innerHTML(html: string) {
+          writes.push(`${selector}=${html}`);
+        },
+      }),
+    };
+    let live = { svg: "a", status: "ok" };
+    const update = liveSlotUpdater(panel as unknown as ParentNode, "rm", () => live);
+    update();
+    expect(writes).toEqual([]);
+    live = { svg: "b", status: "ok" };
+    update();
+    expect(writes).toEqual(['[data-rm-live="svg"]=b']);
+    live = { svg: "b", status: "warn" };
+    update();
+    expect(writes.slice(1)).toEqual(['[data-rm-live="status"]=warn']);
+  });
+});
