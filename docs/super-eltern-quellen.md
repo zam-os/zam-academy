@@ -1,7 +1,7 @@
 # Quellen- und Evidenzprotokoll: `super-eltern` (Vollausbau · LB 1–LB 6)
 
 - **Stand der Live-Prüfung:** `2026-12-22`
-- **Paketversion:** `0.2` (Vollausbau · 22 Kernlektionen, 8 Hauptlabore, 88 ZAM-Karten)
+- **Paketversion:** `0.3` (Vollausbau · 22 Kernlektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-super-eltern-konzept.md](plans/2026-12-22-super-eltern-konzept.md)
 
 ## 1. Live-geprüfte Primärquellen in App & `coverage.json` (111 URLs)

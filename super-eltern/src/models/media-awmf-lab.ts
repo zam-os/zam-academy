@@ -179,7 +179,7 @@ export const MEDIA_AWMF_SCENES: readonly MediaAwmfScene[] = [
       "Kim macht ein lustiges Foto von Noah im Planschbecken (nur in Badehose, Gesicht klar erkennbar) und will es in ihren WhatsApp-Status mit 90 Kontakten stellen.",
     expectedVerdict: "technoference-or-sharenting-risk",
     expectedNextStep: "phone-away-or-no-child-photo",
-    awmfRule: "§§ 22, 23 KunstUrhG (Einwilligung) + pädagogischer Schutzgrundsatz (SCHAU HIN!, klicksafe)",
+    awmfRule: "§§ 22, 23 KunstUrhG (Einwilligung) + pädagogischer Schutzgrundsatz (SCHAU HIN!)",
     explanation:
       "Sharenting umfasst laut SCHAU HIN! / jugendschutz.net auch Messenger-Statusmeldungen. Selbst wenn Eltern rechtlich nach § 22 KunstUrhG als Sorgeberechtigte handeln, gilt der klare Schutzgrundsatz: keine leicht bekleideten, erkennbaren oder peinlichen Kinderfotos online teilen (Schutz vor Weiterleitung, Missbrauch & künftigem Spott).",
   },

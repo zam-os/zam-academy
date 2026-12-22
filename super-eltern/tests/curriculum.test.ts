@@ -339,11 +339,18 @@ describe("curriculum & German learner-text conventions", () => {
     for (const s of SOURCES) expect(s.url).not.toMatch(/trau-dich|vamv/);
   });
 
-  it("does not give the quick check of the Stage 3 lessons away by answer length", () => {
-    const longest = LESSONS.filter((l) => l.lb >= 5).filter((l) =>
-      l.quiz.wrong.every((w) => w.length <= l.quiz.answer.length),
-    );
-    expect(longest.length).toBeLessThanOrEqual(2);
+  it("does not give any quick check away by answer length", () => {
+    const longest = (l: (typeof LESSONS)[number]) => Math.max(...l.quiz.wrong.map((w) => w.length));
+    const shortest = (l: (typeof LESSONS)[number]) => Math.min(...l.quiz.wrong.map((w) => w.length));
+    // With three options the right one is the longest in about a third of the lessons by chance.
+    const third = LESSONS.length / 3;
+    expect(LESSONS.filter((l) => l.quiz.answer.length >= longest(l)).length).toBeLessThanOrEqual(third);
+    expect(LESSONS.filter((l) => l.quiz.answer.length <= shortest(l)).length).toBeLessThanOrEqual(third);
+    for (const l of LESSONS) expect(l.quiz.answer.length / longest(l), l.id).toBeLessThanOrEqual(1.05);
+    // LB 1 to LB 4: all three options of a lesson are about equally long.
+    for (const l of LESSONS.filter((x) => x.lb <= 4)) {
+      expect(shortest(l) / longest(l), l.id).toBeGreaterThanOrEqual(0.85);
+    }
   });
 
   it("formats German decimals with comma and real minus sign", () => {

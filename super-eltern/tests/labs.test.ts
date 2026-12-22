@@ -1,5 +1,8 @@
-import { describe, expect, it } from "vitest";
-import { initialLabStates, labHtml } from "../src/labs";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { type AllLabStates, bindLab, initialLabStates, labHtml, liveSlotUpdater } from "../src/labs";
+import type { LabKind } from "../src/model/types";
+import styles from "../src/styles.css?raw";
+import { esc } from "../src/workshop";
 import {
   CHILD_SAFETY_INITIAL,
   CHILD_SAFETY_SCENES,
@@ -761,14 +764,6 @@ describe("Hauptlabor 5: Gemeinschafts- & Spielverabredungs-Prüfstand", () => {
     });
   });
 
-  it("keeps a persistent status slot for screen readers in both new labs", () => {
-    for (const kind of ["community-playdate", "energy-balance"] as const) {
-      const html = labHtml(kind, initialLabStates());
-      expect(html.match(/role="status"/g)).toHaveLength(1);
-      expect(html).toMatch(/data-(cp|eb)-live="status" role="status"/);
-    }
-  });
-
   it("judges all 128 combinations consistently in text, pill, axes and SVG", () => {
     let checked = 0;
     for (const scene of COMMUNITY_SCENES) {
@@ -1011,5 +1006,505 @@ describe("Hauptlabor 6: Eltern-Energie- & BR²-Ressourcen-Waage", () => {
     const html = labHtml("energy-balance", states);
     expect(html.match(/data-block=/g)).toHaveLength(ev.load + ev.resources);
     expect(ev.pill).toContain("Zu viele Schritte");
+  });
+});
+
+/** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
+function splitLab(html: string): { slots: Record<string, string>; frame: string } {
+  const slots: Record<string, string> = {};
+  let frame = "";
+  let rest = html;
+  for (;;) {
+    const open = /<(\w+)[^>]*\sdata-\w+-live="([^"]+)"[^>]*>/.exec(rest);
+    if (!open) return { slots, frame: frame + rest };
+    const start = open.index + open[0].length;
+    const tags = new RegExp(`<(/?)${open[1]}\\b[^>]*>`, "g");
+    tags.lastIndex = start;
+    let depth = 1;
+    let end = start;
+    while (depth > 0) {
+      const tag = tags.exec(rest)!;
+      depth += tag[1] ? -1 : 1;
+      end = tag.index;
+    }
+    slots[open[2]!] = rest.slice(start, end);
+    frame += rest.slice(0, start);
+    rest = rest.slice(end);
+  }
+}
+
+/** Selection, check mark, slider position and visibility are properties of controls that stay in the document. */
+const withoutControlState = (frame: string) =>
+  frame
+    .replace(/ (selected|checked|hidden)(?=[ >/])/g, " ")
+    .replace(/--control-value:[\d.]+/g, "")
+    .replace(/(type="range"[^>]*) value="[^"]*"/g, "$1")
+    .replace(/ aria-valuetext="[^"]*"/g, "")
+    .replace(/ +/g, " ");
+
+const narrowRows = (html: string): Record<string, string> =>
+  Object.fromEntries(
+    [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
+  );
+
+/** Inputs for every kind of control in the eight labs: selector, new value. */
+const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
+  "dev-compass": [
+    ['[data-dc="chosenNeed"]', "co-regulation"],
+    ['[data-dc="chosenResponse"]', "ruhe-grenze"],
+    ['[data-dc-toggle="showRealityCheck"]', true],
+    ['[data-dc="chosenResponse"]', "strenge-strafe"],
+    ['[data-dc="sceneId"]', "mika-2j-restaurant"],
+    ['[data-dc-toggle="showRealityCheck"]', false],
+  ],
+  "sleep-sids": [
+    ['[data-ss="initialPlacement"]', "supine"],
+    ['[data-ss="rollResponse"]', "add-wedges-to-block"],
+    ['[data-ss="sleepPlace"]', "sofa-armchair"],
+    ['[data-ss="bedding"]', "bumper-plush"],
+    ['[data-ss="roomTempC"]', "24"],
+    ['[data-ss="plannedSleepHours"]', "9.5"],
+    ['[data-ss="wearingHat"]', true],
+    ['[data-ss="pacifierOffered"]', true],
+    ['[data-ss="smokeFree"]', false],
+    ['[data-ss="ageProfileId"]', "lina-8j"],
+    ['[data-ss="eveningRoutine"]', "screens-till-bed"],
+    ['[data-ss="ageProfileId"]', "mika-8m"],
+  ],
+  "conflict-coregulation": [
+    ['[data-cc="immediateAction"]', CONFLICT_SCENES[0]!.expectedAction],
+    ['[data-cc="aftercareStep"]', CONFLICT_SCENES[0]!.expectedAftercare],
+    ['[data-cc="sceneId"]', CONFLICT_SCENES[3]!.id],
+    ['[data-cc="immediateAction"]', CONFLICT_SCENES[3]!.expectedAction],
+  ],
+  "play-leisure": [
+    ['[data-pl="planMode"]', "zero-euro-mix"],
+    ['[data-pl-block="movementNature"]', true],
+    ['[data-pl-block="coopGame"]', true],
+    ['[data-pl="ageKey"]', "6m"],
+    ['[data-pl="weather"]', "rain"],
+    ['[data-pl="socialMode"]', "multi-family"],
+    ['[data-pl="parentEnergy"]', "high"],
+    ['[data-pl="planMode"]', "commercial-event"],
+  ],
+  "child-safety": [
+    ['[data-cs="riskAssessment"]', SAFETY_RISK_LEVELS[0]!.id],
+    ['[data-cs="chosenAction"]', SAFETY_ACTIONS[0]!.id],
+    ['[data-cs="sceneId"]', CHILD_SAFETY_SCENES[4]!.id],
+    ['[data-cs="chosenAction"]', SAFETY_ACTIONS[1]!.id],
+  ],
+  "media-awmf": [
+    ['[data-ma="verdict"]', MEDIA_VERDICTS[0]!.id],
+    ['[data-ma="nextStep"]', MEDIA_NEXT_STEPS[0]!.id],
+    ['[data-ma="sceneId"]', MEDIA_AWMF_SCENES[3]!.id],
+    ['[data-ma="verdict"]', MEDIA_VERDICTS[1]!.id],
+  ],
+  "community-playdate": [
+    [`[data-cp="firstStep"][value="${COMMUNITY_SCENES[0]!.firstSteps[1].id}"]`, true],
+    [`[data-cp="followUp"][value="${COMMUNITY_SCENES[0]!.followUps[0].id}"]`, true],
+    ['[data-cp="sceneId"]', COMMUNITY_SCENES[2]!.id],
+    [`[data-cp="followUp"][value="${COMMUNITY_SCENES[2]!.followUps[1].id}"]`, true],
+    [`[data-cp="firstStep"][value="${COMMUNITY_SCENES[2]!.firstSteps[2].id}"]`, true],
+    ['[data-cp="sceneId"]', COMMUNITY_SCENES[0]!.id],
+  ],
+  "energy-balance": [
+    ['[data-eb-resource="village"]', true],
+    ['[data-eb-resource="pause"]', true],
+    ['[data-eb="firstHelp"][value="everyday"]', true],
+    ['[data-eb="perfection"]', "0"],
+    ['[data-eb="events"]', "1"],
+    ['[data-eb-resource="pause"]', false],
+    ['[data-eb="profileId"]', "tom-crisis"],
+    ['[data-eb="firstHelp"][value="emergency"]', true],
+    ['[data-eb="profileId"]', "kim"],
+  ],
+};
+const ALL_LABS = Object.keys(INPUTS) as LabKind[];
+
+/** Stand-in for a DOM element: the package has no DOM library, and `bindLab` needs only these members. */
+class FakeElement {
+  textContent = "";
+  value: string;
+  checked: boolean;
+  hidden: boolean;
+  type: string;
+  dataset: Record<string, string> = {};
+  /** How often the content was written, changed or not. */
+  writes = 0;
+  bubble: (e: { target: FakeElement }) => void = () => {};
+  readonly styles: Record<string, string>;
+  readonly style = { setProperty: (name: string, value: string) => void (this.styles[name] = value) };
+  private html = "";
+  private listeners: (() => void)[] = [];
+  constructor(
+    readonly tag: string,
+    readonly attrs: Record<string, string>,
+  ) {
+    this.type = attrs.type ?? "";
+    this.value = attrs.value ?? "";
+    this.checked = "checked" in attrs;
+    this.hidden = "hidden" in attrs;
+    this.styles = Object.fromEntries([...(attrs.style ?? "").matchAll(/([\w-]+):([^;]+)/g)].map((m) => [m[1]!, m[2]!]));
+    for (const [name, value] of Object.entries(attrs)) {
+      if (name.startsWith("data-")) {
+        this.dataset[name.slice(5).replace(/-(\w)/g, (_, c: string) => c.toUpperCase())] = value;
+      }
+    }
+  }
+  get innerHTML(): string {
+    return this.html;
+  }
+  set innerHTML(html: string) {
+    this.html = html;
+    this.writes++;
+  }
+  getAttribute(name: string): string | null {
+    return this.attrs[name] ?? null;
+  }
+  setAttribute(name: string, value: string): void {
+    this.attrs[name] = value;
+  }
+  addEventListener(event: string, listener: (e: { target: FakeElement }) => void): void {
+    expect(event).toBe(this.type === "range" ? "input" : "change");
+    this.listeners.push(() => listener({ target: this }));
+  }
+  input(value: string | boolean): void {
+    if (typeof value === "boolean") this.checked = value;
+    else this.value = value;
+    for (const l of this.listeners) l();
+    if (this.type !== "range") this.bubble({ target: this });
+  }
+}
+class FakeInput extends FakeElement {}
+
+const parseElements = (html: string) =>
+  [...html.matchAll(/<(\w+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*\/?>/g)].map((m) => {
+    const attrs = Object.fromEntries([...m[2]!.matchAll(/([\w-]+)(?:="([^"]*)")?/g)].map((a) => [a[1]!, a[2] ?? ""]));
+    return new (m[1] === "input" ? FakeInput : FakeElement)(m[1]!, attrs);
+  });
+
+function mountLab(kind: LabKind, states: AllLabStates) {
+  vi.stubGlobal("HTMLInputElement", FakeInput);
+  const { slots, frame } = splitLab(labHtml(kind, states));
+  const fixed = parseElements(frame);
+  const panelListeners: ((e: { target: FakeElement }) => void)[] = [];
+  // Elements inside a slot live until its content is written again.
+  const inSlot = new Map<string, { writes: number; elements: FakeElement[] }>();
+  const slot = (name: string) =>
+    fixed.find((e) => Object.entries(e.attrs).some(([k, v]) => k.endsWith("-live") && v === name))!;
+  for (const [name, content] of Object.entries(slots)) slot(name).innerHTML = content;
+  const elements = () => {
+    const live = Object.keys(slots).flatMap((name) => {
+      const { innerHTML, writes } = slot(name);
+      if (inSlot.get(name)?.writes !== writes) inSlot.set(name, { writes, elements: parseElements(innerHTML) });
+      return inSlot.get(name)!.elements;
+    });
+    const found = [...fixed, ...live];
+    for (const e of found) e.bubble = (event) => panelListeners.forEach((l) => l(event));
+    return found;
+  };
+  const all = (selector: string) => {
+    const [, tag, conditions] = /^(\w+)?((?:\[[^\]]+\])+)$/.exec(selector)!;
+    const attrs = [...conditions!.matchAll(/\[([\w-]+)(?:="([^"]*)")?\]/g)];
+    return elements().filter(
+      (e) =>
+        (!tag || e.tag === tag) &&
+        attrs.every(([, name, value]) => name! in e.attrs && (value === undefined || e.attrs[name!] === value)),
+    );
+  };
+  const panel = {
+    replaced: 0,
+    set outerHTML(_html: string) {
+      this.replaced++;
+    },
+    addEventListener(event: string, listener: (e: { target: FakeElement }) => void) {
+      expect(event).toBe("change");
+      panelListeners.push(listener);
+    },
+    querySelectorAll: all,
+    querySelector: (selector: string) => all(selector)[0] ?? null,
+  };
+  bindLab(kind, { querySelector: () => panel } as unknown as HTMLElement, states);
+  return { panel, all, slot };
+}
+
+describe("Alle Hauptlabore: Screenreader-Status und Textwerte für schmale Bildschirme", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("has exactly one status element per lab, and it is the persistent slot itself", () => {
+    for (const kind of Object.keys(initialLabStates().reachedGoals) as LabKind[]) {
+      const html = labHtml(kind, initialLabStates());
+      expect(html.match(/role="status"/g), kind).toHaveLength(1);
+      expect(html, kind).toMatch(/<div data-(dc|ss|cc|pl|cs|ma|cp|eb)-live="status" role="status">/);
+    }
+  });
+
+  it("changes only slot contents on every input in all eight labs, never the panel", () => {
+    expect(ALL_LABS.sort()).toEqual(Object.keys(initialLabStates().reachedGoals).sort());
+    for (const kind of ALL_LABS) {
+      const states = initialLabStates();
+      const start = splitLab(labHtml(kind, states));
+      const frame = withoutControlState(start.frame);
+      const { panel, all, slot } = mountLab(kind, states);
+      const statusTexts = new Set<string>();
+      let before = start.slots;
+      for (const [selector, value] of INPUTS[kind]) {
+        const at = `${kind} ${selector}`;
+        const control = all(selector);
+        expect(control, at).toHaveLength(1);
+        const writes = Object.fromEntries(Object.keys(before).map((name) => [name, slot(name).writes]));
+        control[0]!.input(value);
+
+        const fresh = splitLab(labHtml(kind, states));
+        expect(panel.replaced, at).toBe(0);
+        // The updated slots equal a full render, and nothing outside the slots would have needed one.
+        for (const [name, content] of Object.entries(fresh.slots)) {
+          // Radio buttons inside a slot keep their own check mark.
+          const shown = (html: string) => (name === "choices" ? withoutControlState(html) : html);
+          expect(shown(slot(name).innerHTML), `${at} ${name}`).toBe(shown(content));
+          // Unchanged content is not written again: no repeated announcement, no lost focus.
+          const changed = shown(content) !== shown(before[name]!);
+          expect(slot(name).writes - writes[name]!, `${at} ${name}`).toBe(changed ? 1 : 0);
+        }
+        statusTexts.add(fresh.slots.status!);
+        expect(withoutControlState(fresh.frame), at).toBe(frame);
+        before = fresh.slots;
+      }
+      expect(statusTexts.size, kind).toBeGreaterThan(1);
+    }
+  });
+
+  it("resets the controls of the energy lab with a new household, without replacing them", () => {
+    const states = initialLabStates();
+    const { all, slot } = mountLab("energy-balance", states);
+    const controls = () => [...all("input[data-eb]"), ...all("input[data-eb-resource]")];
+    const shown = (list: FakeElement[]) =>
+      list.map((e) => [e.value, e.checked, e.getAttribute("aria-valuetext"), e.styles["--control-value"]]);
+    const mounted = controls();
+    for (const profile of [...ENERGY_PROFILES].reverse()) {
+      all('[data-eb="firstHelp"][value="medical"]')[0]!.input(true);
+      for (const r of RESOURCE_OPTIONS) all(`[data-eb-resource="${r.id}"]`)[0]!.input(true);
+      for (const key of ["perfection", "events"]) {
+        const other = all(`[data-eb="${key}"]`)[0]!.value === "0" ? "1" : "0";
+        all(`[data-eb="${key}"]`)[0]!.input(other);
+      }
+      all('[data-eb="profileId"]')[0]!.input(profile.id);
+      expect(states.energyBalance).toEqual(energyStateFor(profile.id));
+      for (const text of [profile.title, profile.situation]) expect(slot("scene").innerHTML).toContain(esc(text));
+      const fresh = parseElements(labHtml("energy-balance", states));
+      const expected = [
+        ...fresh.filter((e) => e.tag === "input" && "data-eb" in e.attrs),
+        ...fresh.filter((e) => e.tag === "input" && "data-eb-resource" in e.attrs),
+      ];
+      expect(shown(controls()), profile.id).toEqual(shown(expected));
+      expect(controls().filter((e) => e.checked), profile.id).toEqual([]);
+    }
+    expect(controls().every((e, i) => e === mounted[i])).toBe(true);
+  });
+
+  it("offers the answers of the new scene, none chosen, after a scene change in the community lab", () => {
+    const states = initialLabStates();
+    const { all, slot } = mountLab("community-playdate", states);
+    for (const scene of [...COMMUNITY_SCENES].reverse()) {
+      for (const key of ["firstStep", "followUp"]) all(`[data-cp="${key}"]`)[1]!.input(true);
+      all('[data-cp="sceneId"]')[0]!.input(scene.id);
+      expect(states.communityPlaydate).toEqual({ sceneId: scene.id, firstStep: "unselected", followUp: "unselected" });
+      expect(all('[data-cp="firstStep"]').map((e) => e.value)).toEqual(scene.firstSteps.map((o) => o.id));
+      expect(all('[data-cp="followUp"]').map((e) => e.value)).toEqual(scene.followUps.map((o) => o.id));
+      expect(all("input[data-cp]").some((e) => e.checked)).toBe(false);
+      for (const text of [scene.title, scene.timeHint, scene.situation]) {
+        expect(slot("scene").innerHTML).toContain(esc(text));
+      }
+      expect(slot("basis").innerHTML).toContain(esc(scene.basis));
+    }
+    // The same scene again: its answers stay in the document, but none stays marked.
+    all('[data-cp="firstStep"]')[1]!.input(true);
+    all('[data-cp="sceneId"]')[0]!.input(states.communityPlaydate.sceneId);
+    expect(states.communityPlaydate.firstStep).toBe("unselected");
+    expect(all("input[data-cp]").some((e) => e.checked)).toBe(false);
+  });
+
+  it("keeps a chosen answer when the community lab is rendered again", () => {
+    const states = initialLabStates();
+    const scene = COMMUNITY_SCENES[1]!;
+    states.communityPlaydate = { sceneId: scene.id, firstStep: scene.firstSteps[2].id, followUp: scene.followUps[0].id };
+    const { all } = mountLab("community-playdate", states);
+    expect(all("input[data-cp]").filter((e) => e.checked).map((e) => e.value)).toEqual([
+      scene.firstSteps[2].id,
+      scene.followUps[0].id,
+    ]);
+  });
+
+  it("opens the other choices again after a scene change", () => {
+    const states = initialLabStates();
+    const { all } = mountLab("media-awmf", states);
+    all('[data-ma="verdict"]')[0]!.input(MEDIA_VERDICTS[0]!.id);
+    all('[data-ma="nextStep"]')[0]!.input(MEDIA_NEXT_STEPS[0]!.id);
+    all('[data-ma="sceneId"]')[0]!.input(MEDIA_AWMF_SCENES[2]!.id);
+    expect(states.mediaAwmf).toEqual({ sceneId: MEDIA_AWMF_SCENES[2]!.id, verdict: "unselected", nextStep: "unselected" });
+    expect(all('[data-ma="verdict"]')[0]!.value).toBe("unselected");
+    expect(all('[data-ma="nextStep"]')[0]!.value).toBe("unselected");
+  });
+
+  it("hides questions that do not apply and shows them again with their old answer", () => {
+    const states = initialLabStates();
+    const sleep = mountLab("sleep-sids", states);
+    const baby = sleep.all("[data-ss-infant]");
+    expect(baby).toHaveLength(6);
+    sleep.all('[data-ss="bedding"]')[0]!.input("bumper-plush");
+    sleep.all('[data-ss="ageProfileId"]')[0]!.input("noah-4j");
+    expect(baby.every((l) => l.hidden)).toBe(true);
+    expect(labHtml("sleep-sids", states).match(/data-ss-infant hidden/g)).toHaveLength(6);
+    // The label rules set a display value, so `hidden` alone would not hide anything.
+    expect(styles).toMatch(/\.lab-controls \[hidden\] \{\s*display: none;/);
+    sleep.all('[data-ss="ageProfileId"]')[0]!.input("mika-5m");
+    expect(baby.some((l) => l.hidden)).toBe(false);
+    expect(states.sleepSids.bedding).toBe("bumper-plush");
+
+    const play = mountLab("play-leisure", states);
+    const blocks = play.all("[data-pl-zero-euro]");
+    expect(blocks).toHaveLength(5);
+    for (const [mode, hidden] of [["zero-euro-mix", false], ["commercial-event", true]] as const) {
+      play.all('[data-pl="planMode"]')[0]!.input(mode);
+      expect(blocks.every((l) => l.hidden === hidden)).toBe(true);
+    }
+  });
+
+  it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {
+    const writes: string[] = [];
+    const panel = {
+      querySelector: (selector: string) => ({
+        set innerHTML(html: string) {
+          writes.push(`${selector}=${html}`);
+        },
+      }),
+    };
+    let live = { svg: "a", status: "ok" };
+    const update = liveSlotUpdater(panel as unknown as ParentNode, "dc", () => live);
+    update();
+    expect(writes).toEqual([]);
+    live = { svg: "b", status: "ok" };
+    update();
+    expect(writes).toEqual(['[data-dc-live="svg"]=b']);
+    live = { svg: "b", status: "warn" };
+    update();
+    expect(writes.slice(1)).toEqual(['[data-dc-live="status"]=warn']);
+  });
+
+  it("repeats the values of the six older SVGs as text for narrow screens", () => {
+    const states = initialLabStates();
+    for (const scene of DEV_SCENES) {
+      states.devCompass = { ...DEV_COMPASS_INITIAL, sceneId: scene.id };
+      const html = labHtml("dev-compass", states);
+      const rows = narrowRows(html);
+      expect(Object.keys(rows)).toEqual([
+        "Entwicklungsfenster",
+        "Einordnung",
+        "Impulsbremse",
+        "Warten können",
+        "Perspektive",
+        "Planen / Etappen",
+      ]);
+      expect(rows.Entwicklungsfenster).toBe(scene.windowLabel);
+      const words = Object.values(rows).slice(2);
+      const shown = [...html.matchAll(/>(sehr früh|im Aufbau|reift weiter)<\/text>/g)].map((m) => m[1]);
+      expect(words).toEqual(shown);
+      expect(html).toMatch(/class="lab-narrow-note">[^<]*keine Messwerte, kein Kind-Score/);
+    }
+
+    const sleepRows = (change: Partial<typeof SLEEP_SIDS_INITIAL>) => {
+      states.sleepSids = { ...SLEEP_SIDS_INITIAL, ...change };
+      return narrowRows(labHtml("sleep-sids", states));
+    };
+    const safeBaby = {
+      ageProfileId: "mika-5m",
+      initialPlacement: "supine",
+      rollResponse: "leave-if-rolls-both-ways",
+      sleepPlace: "own-crib-parent-room",
+      bedding: "sleep-sack-clear",
+      roomTempC: 18,
+      wearingHat: false,
+      smokeFree: true,
+      pacifierOffered: true,
+      eveningRoutine: "calm-screenfree-3-step",
+      plannedSleepHours: 14,
+    } as const;
+    expect(sleepRows(safeBaby)).toEqual({
+      Prüfergebnis: "✓ Alle Schutzregeln eingehalten",
+      Einschlaflage: "✓ Rücken",
+      Bettinhalt: "✓ Bett frei",
+      "Kopf und Rauch": "✓ kein Mützchen, rauchfrei",
+      Schlafplatz: "✓ Eigenes Bett im Elternzimmer",
+      Raumtemperatur: "18 °C (BIÖG-Richtwert 18 °C)",
+      Schlafdauer: "14 h (AASM 12–16 h)",
+    });
+    // One unsafe choice at a time: its own row and the verdict change, every other row stays.
+    for (const [change, row, text, verdict] of [
+      [{ initialPlacement: "side" }, "Einschlaflage", "✕ Seite", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ initialPlacement: "prone" }, "Einschlaflage", "✕ Bauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ bedding: "bumper-plush" }, "Bettinhalt", "✕ Gegenstand", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ wearingHat: true }, "Kopf und Rauch", "✕ Mützchen oder Rauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ smokeFree: false }, "Kopf und Rauch", "✕ Mützchen oder Rauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ sleepPlace: "sofa-armchair" }, "Schlafplatz", "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ sleepPlace: "parent-bed-no-risk" }, "Schlafplatz", "⚠ Elternbett: erhöhtes Risiko — eigenes Bett sicherer", "⚠ 1 wichtiger Hinweis"],
+    ] as const) {
+      expect(sleepRows({ ...safeBaby, ...change }), JSON.stringify(change)).toEqual({
+        ...sleepRows(safeBaby),
+        [row]: text,
+        Prüfergebnis: verdict,
+      });
+    }
+    expect(sleepRows({ ...safeBaby, initialPlacement: "side", wearingHat: true }).Prüfergebnis).toBe(
+      "✕ 2 Sicherheitsrisiken aktiv",
+    );
+    const lina = sleepRows({ ageProfileId: "lina-8j", plannedSleepHours: 9.5, smokeFree: true });
+    expect(lina.Einschlaflage).toBeUndefined();
+    expect(lina.Raumluft).toBe("✓ Rauchfrei");
+    expect(lina.Schlafdauer).toBe("9,5 h (AASM 9–12 h)");
+
+    for (const scene of CONFLICT_SCENES) {
+      states.conflictCoregulation = {
+        sceneId: scene.id,
+        immediateAction: scene.expectedAction,
+        aftercareStep: scene.expectedAftercare,
+      };
+      const conflict = narrowRows(labHtml("conflict-coregulation", states));
+      for (const axis of evaluateConflictLab(states.conflictCoregulation).axes) {
+        expect(conflict[axis.label]).toBe(axis.level);
+      }
+    }
+
+    for (const age of PLAY_AGE_SPECS) {
+      states.playLeisure = { ...PLAY_LEISURE_INITIAL, ageKey: age.key };
+      const ev = evaluatePlayLeisure(states.playLeisure);
+      const play = narrowRows(labHtml("play-leisure", states));
+      expect(play[age.isInfant ? "Wache Bauchlage" : "Gesamtbewegung"]).toContain(
+        `${age.isInfant ? ev.tummyTimeMin : ev.totalMovementMin} Min. (`,
+      );
+      expect(play["Intensiv (MVPA)"]).toBe(age.isInfant ? "entfällt" : `${ev.mvpaMin} Min.`);
+      expect(play.Budget).toBe(`${ev.costEuro} €`);
+      expect(play.Reizlast).toBe(ev.overstimulation);
+    }
+
+    for (const scene of CHILD_SAFETY_SCENES) {
+      states.childSafety = { ...CHILD_SAFETY_INITIAL, sceneId: scene.id };
+      const safety = narrowRows(labHtml("child-safety", states));
+      expect(safety.Prüfbereich).toBe(scene.domainLabel);
+      expect(safety.Quellenanker).toBe(scene.sourceTag);
+      expect(safety.Ergebnis).toBe("○ Risiko-Stufe und Schutzmaßnahme auswählen");
+    }
+
+    for (const scene of MEDIA_AWMF_SCENES) {
+      states.mediaAwmf = { ...MEDIA_AWMF_INITIAL, sceneId: scene.id };
+      const html = labHtml("media-awmf", states);
+      const media = narrowRows(html);
+      const limit = (age: string) => media[`${age} Jahre`] ?? media[`${age} Jahre (diese Szene)`];
+      expect(media[`${scene.ageBand.replace("-", "–")} Jahre (diese Szene)`]).toBeDefined();
+      expect(limit("0–3")).toBe("0 Min. (kein TV)");
+      expect(limit("3–6")).toBe("≤ 30 Min. an einzelnen Tagen");
+      expect(limit("6–9")).toBe("≤ 30–45 Min. an einzelnen Tagen");
+      expect(limit("9–12")).toBe("≤ 45–60 Min. täglich");
+      expect(html).toMatch(/class="lab-narrow-note">Nie zur Beruhigung/);
+    }
   });
 });

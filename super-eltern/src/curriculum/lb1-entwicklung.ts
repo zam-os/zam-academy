@@ -25,10 +25,10 @@ export const LB1_LESSONS: readonly Lesson[] = [
       question:
         "Was zeigt die Bindungsforschung (Tronick 1978; Bakermans-Kranenburg 2003; Keller 2018) zum Alltag mit Babys und Kindern?",
       answer:
-        "Verlässliche Feinfühligkeit, ehrliche Reparatur nach Alltags-Fehlern und mehrere vertraute Bezugspersonen tragen Bindung sicherer als Perfektionsdruck.",
+        "Verlässliche Feinfühligkeit, ehrliche Reparatur nach Fehlern und mehrere vertraute Bezugspersonen tragen Bindung sicherer als Perfektionsdruck.",
       wrong: [
-        "Eine einzige Bezugsperson muss pausenlos fehlerfrei reagieren, sonst entsteht sofort eine dauerhafte Bindungsstörung.",
-        "Schreien lassen ohne Zuwendung härtet Babys frühzeitig ab und stärkt ihre spätere Belastbarkeit.",
+        "Eine einzige Bezugsperson muss pausenlos und fehlerfrei reagieren, sonst entsteht schon nach wenigen Missverständnissen eine dauerhafte Bindungsstörung.",
+        "Schreien lassen ohne Zuwendung härtet Babys frühzeitig ab, stärkt ihre spätere Belastbarkeit und macht sie schneller selbstständig.",
       ],
       explanation:
         "Sichere Bindung entsteht durch wiederkehrendes Aufgreifen von Signalen, Beziehungsreparatur nach kurzen Missverständnissen und verlässliche Menschen im Umfeld — nicht durch Perfektion oder Kälte.",
@@ -152,10 +152,10 @@ export const LB1_LESSONS: readonly Lesson[] = [
       question:
         "Warum wirft ein 20 Monate altes Kind bei einem kleinen Anlass oft alle guten Vorsätze über Bord und weint heftig?",
       answer:
-        "Weil die präfrontalen Exekutiven Funktionen (Impuls- und Emotionsbremse) erst am Anfang ihrer Reifung stehen und starke Gefühle das Kind rasch überfluten.",
+        "Weil die präfrontalen Exekutiven Funktionen (Impuls- und Emotionsbremse) erst zu reifen beginnen und starke Gefühle es rasch überfluten.",
       wrong: [
-        "Weil Kleinkinder ab dem ersten Geburtstag gezielt Strategien planen, um Eltern zu manipulieren.",
-        "Weil Eltern noch nicht früh genug mit strengen Konsequenzen oder Bildschirm-Ablenkung eingegriffen haben.",
+        "Weil Kleinkinder ab dem ersten Geburtstag gezielt Strategien planen, um Eltern zu manipulieren und so ihren Willen durchzusetzen.",
+        "Weil Eltern noch nicht früh genug mit strengen Konsequenzen oder Bildschirm-Ablenkung eingegriffen und das Weinen damit gefördert haben.",
       ],
       explanation:
         "Nach Diamond (2013) reifen Impulskontrolle, Arbeitsgedächtnis und Flexibilität über viele Jahre. Im Kleinkindalter brauchen Gefühle zuerst ruhige Co-Regulation durch Erwachsene.",
@@ -269,10 +269,10 @@ export const LB1_LESSONS: readonly Lesson[] = [
       question:
         "Mika (8 Monate) dreht sich im wachen Spiel inzwischen sicher von Rücken auf Bauch und zurück. Wie legen Alex und Sam Mika abends zum Schlafen hin (AAP Moon et al. 2022)?",
       answer:
-        "Weiterhin immer auf den Rücken im freien Babybett; dreht sich Mika im Schlaf selbstständig weiter, darf es ohne Fixierkeile so liegen bleiben.",
+        "Weiterhin immer auf den Rücken im freien Babybett; dreht sich Mika im Schlaf selbst weiter, darf es ohne Fixierkeile so liegen bleiben.",
       wrong: [
-        "Direkt auf den Bauch legen oder mit Kissenrollen in der Seitenlage abstützen, damit es ruhiger schläft.",
-        "Auf dem Wohnzimmer-Sofa neben einem Elternteil einschlafen lassen, weil man es dort besser beobachten kann.",
+        "Direkt auf den Bauch legen oder mit Kissenrollen in der Seitenlage abstützen, weil Mika sich ja schon drehen kann und so ruhiger schläft.",
+        "Auf dem Wohnzimmer-Sofa neben einem Elternteil einschlafen lassen, weil man es dort besser beobachten kann als nebenan im Babybett.",
       ],
       explanation:
         "Die Einschlaf-Ablage bleibt im ganzen 1. Lebensjahr die Rückenlage. Dreht sich das Baby sicher in beide Richtungen, darf es seine Position halten; Kissen/Keile und Sofa-Schlaf sind strenge Gefahrenquellen.",
@@ -385,10 +385,10 @@ export const LB1_LESSONS: readonly Lesson[] = [
       question:
         "Welche Rückmeldung unterstützt Selbstwirksamkeit nach einem kniffligen Puzzle oder Bauprojekt am besten (und wie ordnet Sisk et al. 2018 die Forschung dazu ein)?",
       answer:
-        "Konkretes Prozess-Lob („Du hast die Eckteile zuerst sortiert und bist drangeblieben“) — als hilfreiche Alltagshaltung, aber nüchtern eingeordnet ohne Wundermittel-Versprechen.",
+        "Konkretes Prozess-Lob („Du hast die Eckteile zuerst sortiert und bist drangeblieben“) — eine hilfreiche Alltagshaltung, kein Wundermittel.",
       wrong: [
-        "Pauschales Eigenschafts-Lob („Du bist einfach ein Genie!“), weil es alle zukünftigen Lernprobleme garantiert verhindert.",
-        "Gar kein Lob und sofortiges Abnehmen der schwierigen Schritte, damit niemals Frust entsteht.",
+        "Pauschales Eigenschafts-Lob („Du bist einfach ein Genie!“), weil es das Selbstbild festigt und zukünftige Lernprobleme garantiert verhindert.",
+        "Gar kein Lob und sofortiges Abnehmen der schwierigen Schritte, damit niemals Frust entsteht und das Projekt ohne Tränen fertig wird.",
       ],
       explanation:
         "Konkretes Prozess-Lob lenkt den Blick auf beeinflussbare Strategien und Anstrengung (Mueller & Dweck 1998; Gunderson 2013), während Sisk et al. (2018) davor warnen, Mindset-Techniken als Allheilmittel zu überhöhen.",

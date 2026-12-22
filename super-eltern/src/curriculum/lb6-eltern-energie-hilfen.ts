@@ -26,10 +26,10 @@ export const LB6_LESSONS: readonly Lesson[] = [
       question:
         "Alex' Schwester lebt getrennt vom Vater ihrer Tochter, beide haben das gemeinsame Sorgerecht. Wer entscheidet was nach § 1687 BGB?",
       answer:
-        "Bei Fragen von erheblicher Bedeutung brauchen beide Einvernehmen; Alltägliches entscheidet der Elternteil allein, bei dem das Kind rechtmäßig gewöhnlich lebt.",
+        "Fragen von erheblicher Bedeutung brauchen das Einvernehmen beider; Alltägliches entscheidet der Elternteil allein, bei dem das Kind rechtmäßig gewöhnlich lebt.",
       wrong: [
-        "Jede Entscheidung, auch über Brotdose und Schlafenszeit, muss der andere Elternteil vorher schriftlich genehmigen.",
-        "Wer den größeren Teil des Unterhalts zahlt, entscheidet allein über Schule, Operationen und Wohnort des Kindes.",
+        "Jede Entscheidung, auch über Brotdose und Schlafenszeit, muss der andere Elternteil vorher schriftlich genehmigen, sonst darf sie nicht umgesetzt werden.",
+        "Wer den größeren Teil des Unterhalts zahlt, entscheidet allein über Schule, Operationen und Wohnort des Kindes; der andere Elternteil wird darüber nur informiert.",
       ],
       explanation:
         "§ 1687 BGB trennt erhebliche Angelegenheiten von solchen des täglichen Lebens, die häufig vorkommen und keine schwer abzuändernden Folgen haben. Während des Umgangs entscheidet der andere Elternteil über die tatsächliche Betreuung.",
