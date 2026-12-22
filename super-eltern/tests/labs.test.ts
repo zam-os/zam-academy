@@ -8,6 +8,12 @@ import {
   SAFETY_RISK_LEVELS,
 } from "../src/models/child-safety-lab";
 import {
+  COMMUNITY_PLAYDATE_INITIAL,
+  COMMUNITY_SCENES,
+  changeCommunityPlaydate,
+  evaluateCommunityPlaydate,
+} from "../src/models/community-playdate-lab";
+import {
   CONFLICT_LAB_INITIAL,
   CONFLICT_SCENES,
   evaluateConflictLab,
@@ -17,6 +23,18 @@ import {
   DEV_SCENES,
   evaluateDevCompass,
 } from "../src/models/dev-compass-lab";
+import {
+  changeEnergyBalance,
+  ENERGY_PROFILES,
+  type EnergyBalanceState,
+  energyStateFor,
+  evaluateEnergyBalance,
+  type FirstHelpId,
+  type LoadLevel,
+  MAX_NEW_STEPS,
+  RESOURCE_OPTIONS,
+  type ResourceId,
+} from "../src/models/energy-balance-lab";
 import {
   evaluateMediaAwmf,
   MEDIA_AWMF_INITIAL,
@@ -645,5 +663,353 @@ describe("Hauptlabor 4b: AWMF-S2k-Medien- & Bildschirmzeit-Prüfstand (0–10 Ja
         expect(rendered).toContain("2 / 2 gewählt — nächsten Schritt prüfen");
       }
     }
+  });
+});
+
+describe("Hauptlabor 5: Gemeinschafts- & Spielverabredungs-Prüfstand", () => {
+  it("starts with 0/3 goals, four empty 'offen' axes and no verdict", () => {
+    const ev = evaluateCommunityPlaydate(COMMUNITY_PLAYDATE_INITIAL);
+    expect(ev.goals).toHaveLength(3);
+    expect(ev.goals.every((g) => !g.done)).toBe(true);
+    expect(ev.notes).toEqual([]);
+    expect(ev.axes.map((a) => [a.level, a.text])).toEqual([
+      [0, "offen"],
+      [0, "offen"],
+      [0, "offen"],
+      [0, "offen"],
+    ]);
+    const html = labHtml("community-playdate", initialLabStates());
+    expect(html.match(/data-tone="open"/g)).toHaveLength(4);
+    expect(html).not.toContain('class="lab-ok"');
+    expect(html).toContain("Modellannahme");
+  });
+
+  it("gives all 8 scenes their own options, own feedback and mixed positions of the fitting answer", () => {
+    expect(COMMUNITY_SCENES).toHaveLength(8);
+    const options = COMMUNITY_SCENES.flatMap((s) => [...s.firstSteps, ...s.followUps]);
+    expect(options).toHaveLength(48);
+    for (const field of ["id", "label", "feedback"] as const) {
+      expect(new Set(options.map((o) => o[field])).size).toBe(48);
+    }
+    const firstPositions = COMMUNITY_SCENES.map((s) => s.firstSteps.findIndex((o) => o.id === s.expectedFirst));
+    const followPositions = COMMUNITY_SCENES.map((s) => s.followUps.findIndex((o) => o.id === s.expectedFollow));
+    expect(new Set(firstPositions)).toEqual(new Set([0, 1, 2]));
+    expect(new Set(followPositions)).toEqual(new Set([0, 1, 2]));
+    // The fitting answer must not be recognisable as the longest one, neither in step 1 nor in step 2.
+    const longestFits = (options: readonly { id: string; label: string }[], fitId: string) =>
+      options.every((o) => o.label.length <= options.find((x) => x.id === fitId)!.label.length);
+    expect(COMMUNITY_SCENES.filter((s) => longestFits(s.firstSteps, s.expectedFirst)).length).toBeLessThanOrEqual(4);
+    expect(COMMUNITY_SCENES.filter((s) => longestFits(s.followUps, s.expectedFollow)).length).toBeLessThanOrEqual(4);
+  });
+
+  it("pins the fitting answers of every scene independently of the model data", () => {
+    expect(COMMUNITY_SCENES.map((s) => [s.id, s.category, s.expectedFirst, s.expectedFollow])).toEqual([
+      ["bench-third-time", "contact", "small-question", "same-day-again"],
+      ["messy-flat", "contact", "come-as-is", "tidy-together"],
+      ["shovel-dispute", "children", "stay-near-watch", "comfort-both"],
+      ["forest-meeting", "community", "assign-supervision", "fixed-saturday"],
+      ["pickup-swap", "community", "seat-and-card", "fixed-day-review"],
+      ["shy-lina", "children", "plan-with-lina", "call-distance"],
+      ["two-cancellations", "contact", "open-door", "second-path"],
+      ["new-in-town", "contact", "open-meeting", "return-then-group"],
+    ]);
+  });
+
+  it("names the wrong step even while the other one is still open", () => {
+    const wrongFirst = evaluateCommunityPlaydate({
+      sceneId: "pickup-swap",
+      firstStep: "written-contract",
+      followUp: "unselected",
+    });
+    expect(wrongFirst.pill).toBe("○ Schritt 1 prüfen, 2 ist offen");
+    expect(wrongFirst.summary).toContain("Schritt 1 passt hier noch nicht gut");
+    const states = initialLabStates();
+    states.communityPlaydate = { sceneId: "pickup-swap", firstStep: "unselected", followUp: "fixed-day-review" };
+    expect(evaluateCommunityPlaydate(states.communityPlaydate).summary).toBe(
+      "Schritt 2 passt. Wähle noch Schritt 1.",
+    );
+    expect(labHtml("community-playdate", states)).toContain("zweiter Schritt passt");
+  });
+
+  it("draws bar widths to scale and repeats the values as text for narrow screens", () => {
+    for (const scene of COMMUNITY_SCENES) {
+      for (const [i, first] of scene.firstSteps.entries()) {
+        const states = initialLabStates();
+        states.communityPlaydate = { sceneId: scene.id, firstStep: first.id, followUp: scene.followUps[i]!.id };
+        const html = labHtml("community-playdate", states);
+        for (const axis of evaluateCommunityPlaydate(states.communityPlaydate).axes) {
+          const group = html.match(new RegExp(`<g data-axis="${axis.id}".*?</g>`, "s"))![0];
+          // First rect is the empty track, second one the bar.
+          const widths = [...group.matchAll(/<rect[^>]* width="(\d+)"/g)].map((m) => Number(m[1]));
+          expect(widths).toEqual([360, axis.tone === "unsafe" ? 360 : axis.level * 120]);
+          expect(html).toContain(`<dt>${axis.label}</dt><dd>${axis.text}</dd>`);
+        }
+      }
+    }
+  });
+
+  it("opens both steps again when the scene changes and keeps the other step otherwise", () => {
+    const solved = { sceneId: "pickup-swap", firstStep: "seat-and-card", followUp: "fixed-day-review" };
+    expect(changeCommunityPlaydate(solved, "sceneId", "shy-lina")).toEqual({
+      sceneId: "shy-lina",
+      firstStep: "unselected",
+      followUp: "unselected",
+    });
+    expect(changeCommunityPlaydate(solved, "firstStep", "written-contract")).toEqual({
+      ...solved,
+      firstStep: "written-contract",
+    });
+  });
+
+  it("keeps a persistent status slot for screen readers in both new labs", () => {
+    for (const kind of ["community-playdate", "energy-balance"] as const) {
+      const html = labHtml(kind, initialLabStates());
+      expect(html.match(/role="status"/g)).toHaveLength(1);
+      expect(html).toMatch(/data-(cp|eb)-live="status" role="status"/);
+    }
+  });
+
+  it("judges all 128 combinations consistently in text, pill, axes and SVG", () => {
+    let checked = 0;
+    for (const scene of COMMUNITY_SCENES) {
+      for (const firstStep of ["unselected", ...scene.firstSteps.map((o) => o.id)]) {
+        for (const followUp of ["unselected", ...scene.followUps.map((o) => o.id)]) {
+          checked += 1;
+          const states = initialLabStates();
+          states.communityPlaydate = { sceneId: scene.id, firstStep, followUp };
+          const ev = evaluateCommunityPlaydate(states.communityPlaydate);
+          const html = labHtml("community-playdate", states);
+          const fits = firstStep === scene.expectedFirst && followUp === scene.expectedFollow;
+          const firstUnsafe = scene.firstSteps.find((o) => o.id === firstStep)?.violatesSafety === true;
+          const followUnsafe = scene.followUps.find((o) => o.id === followUp)?.violatesSafety === true;
+          expect(ev.allOk).toBe(fits);
+          expect(ev.statusLevel).toBe(fits ? "ok" : firstUnsafe || followUnsafe ? "hazard" : "caution");
+          expect(html.includes('class="lab-ok"')).toBe(fits);
+          expect(html.includes('class="lab-issues"')).toBe(firstUnsafe || followUnsafe);
+          expect(ev.goals.filter((g) => g.done).map((g) => g.id)).toEqual(fits ? [scene.category] : []);
+          // Axes stay open until the deciding step has been chosen.
+          expect(ev.axes.slice(0, 2).every((a) => (a.tone === "open") === (firstStep === "unselected"))).toBe(true);
+          expect(ev.axes.slice(2).every((a) => (a.tone === "open") === (followUp === "unselected"))).toBe(true);
+          // Unsafe choices never show a green or ordinary level.
+          if (firstUnsafe) expect(ev.axes.slice(0, 2).every((a) => a.tone === "unsafe")).toBe(true);
+          if (followUnsafe) expect(ev.axes.slice(2).every((a) => a.tone === "unsafe")).toBe(true);
+          // The pill names exactly the step that needs work.
+          if (!fits && firstStep !== "unselected" && followUp !== "unselected") {
+            const firstWrong = firstUnsafe || (!followUnsafe && firstStep !== scene.expectedFirst);
+            const followWrong = followUnsafe || (!firstUnsafe && followUp !== scene.expectedFollow);
+            expect(ev.pill).toContain(firstWrong && followWrong ? "Schritt 1 und 2" : firstWrong ? "Schritt 1" : "Schritt 2");
+          }
+          if (followUnsafe && !firstUnsafe) expect(ev.notes[0]).toContain("Schritt 2");
+          expect(html).not.toMatch(/undefined|NaN/);
+        }
+      }
+    }
+    expect(checked).toBe(128);
+  });
+
+  it("flags water without adults, missing child seat, public shaming and unreachable parents as unsafe", () => {
+    const unsafe = COMMUNITY_SCENES.flatMap((s) => [...s.firstSteps, ...s.followUps])
+      .filter((o) => o.violatesSafety)
+      .map((o) => o.id);
+    expect(unsafe).toEqual(["send-ahead", "no-seat-short-trip", "shame-publicly", "leave-without-word"]);
+  });
+
+  it("reaches 3/3 goals cumulatively across scenes", () => {
+    const states = initialLabStates();
+    for (const id of ["bench-third-time", "shovel-dispute", "forest-meeting"]) {
+      const scene = COMMUNITY_SCENES.find((s) => s.id === id)!;
+      states.communityPlaydate = { sceneId: id, firstStep: scene.expectedFirst, followUp: scene.expectedFollow };
+      labHtml("community-playdate", states);
+    }
+    expect(states.reachedGoals["community-playdate"].size).toBe(3);
+  });
+});
+
+describe("Hauptlabor 6: Eltern-Energie- & BR²-Ressourcen-Waage", () => {
+  const LEVELS: readonly LoadLevel[] = [0, 1, 2, 3];
+  const HELPS: readonly FirstHelpId[] = ["unselected", "everyday", "medical", "emergency"];
+
+  function* allStates(profileId: string): Generator<EnergyBalanceState> {
+    for (const firstHelp of HELPS)
+      for (const perfection of LEVELS)
+        for (const events of LEVELS)
+          for (let mask = 0; mask < 32; mask += 1)
+            yield {
+              profileId,
+              firstHelp,
+              perfection,
+              events,
+              resources: Object.fromEntries(
+                RESOURCE_OPTIONS.map((r, i) => [r.id, (mask & (1 << i)) !== 0]),
+              ) as Record<ResourceId, boolean>,
+            };
+  }
+
+  it("starts every household out of balance, without a chosen help and without any goal", () => {
+    expect(ENERGY_PROFILES).toHaveLength(6);
+    for (const p of ENERGY_PROFILES) {
+      const ev = evaluateEnergyBalance(energyStateFor(p.id));
+      expect(ev.balanced).toBe(false);
+      expect(ev.allOk).toBe(false);
+      expect(ev.notes).toEqual([]);
+      expect(ev.pill).toContain("Schritt 1 offen");
+      expect(ev.goals.every((g) => !g.done)).toBe(true);
+    }
+    const html = labHtml("energy-balance", initialLabStates());
+    expect(html).toContain("kein Messwert, kein Test, keine Diagnose");
+    expect(html).not.toContain('class="lab-ok"');
+  });
+
+  it("judges all 12 288 settings consistently and lets warning signs override the scale", () => {
+    let checked = 0;
+    for (const p of ENERGY_PROFILES) {
+      const warning = p.expectedHelp !== "everyday";
+      for (const state of allStates(p.id)) {
+        checked += 1;
+        const ev = evaluateEnergyBalance(state);
+        const sum = (rows: typeof ev.loadRows) => rows.reduce((a, r) => a + r.points, 0);
+        expect(ev.load).toBe(sum(ev.loadRows));
+        expect(ev.resources).toBe(sum(ev.resourceRows));
+        expect(ev.balanced).toBe(ev.resources >= ev.load);
+        const helpOk = state.firstHelp === p.expectedHelp;
+        if (warning) {
+          expect(ev.statusLevel === "ok").toBe(helpOk);
+        } else {
+          expect(ev.allOk).toBe(helpOk && ev.balanced && ev.activeCount <= MAX_NEW_STEPS);
+          expect(ev.statusLevel).not.toBe("hazard");
+        }
+        // Resources that do not fit a household never add points and are explained.
+        for (const r of RESOURCE_OPTIONS) {
+          if (state.resources[r.id] && p.points[r.id] === undefined) {
+            expect(ev.resourceRows.find((row) => row.id === r.id)!.points).toBe(0);
+            expect(ev.notes.some((n) => n.startsWith(`${r.short} zählt hier nicht`))).toBe(true);
+          }
+        }
+      }
+    }
+    expect(checked).toBe(12_288);
+  });
+
+  it("puts the urgent instruction first when a wrong choice would delay help", () => {
+    for (const firstHelp of ["everyday", "medical"] as const) {
+      const ev = evaluateEnergyBalance({ ...energyStateFor("tom-crisis"), firstHelp });
+      expect(ev.statusLevel).toBe("hazard");
+      expect(ev.notes[0]).toMatch(/^Jetzt sofort 112 rufen und bei Tom bleiben\./);
+    }
+    const jana = evaluateEnergyBalance({ ...energyStateFor("jana-postpartum"), firstHelp: "everyday" });
+    expect(jana.statusLevel).toBe("hazard");
+    expect(jana.notes[0]).toMatch(/^Zuerst zeitnah Hebamme, Frauenarzt- oder Hausarztpraxis/);
+    const overCautious = evaluateEnergyBalance({ ...energyStateFor("jana-postpartum"), firstHelp: "emergency" });
+    expect(overCautious.statusLevel).toBe("caution");
+  });
+
+  it("can balance every household without a warning sign with at most three new steps", () => {
+    for (const p of ENERGY_PROFILES.filter((x) => x.expectedHelp === "everyday")) {
+      const solutions = [...allStates(p.id)].map(evaluateEnergyBalance).filter((ev) => ev.allOk);
+      expect(solutions.length).toBeGreaterThan(0);
+    }
+    // Lower demands alone never balance a household: support is always part of the solution.
+    for (const p of ENERGY_PROFILES.filter((x) => x.expectedHelp === "everyday")) {
+      const ev = evaluateEnergyBalance({ ...energyStateFor(p.id), firstHelp: "everyday", perfection: 0, events: 0 });
+      expect(ev.allOk).toBe(false);
+    }
+  });
+
+  it("reaches 3/3 goals cumulatively, Kim without a second parent", () => {
+    const states = initialLabStates();
+    states.energyBalance = {
+      ...energyStateFor("kim"),
+      firstHelp: "everyday",
+      perfection: 0,
+      events: 0,
+      resources: { village: true, pause: true, coparent: false, "early-help": false, counselling: false },
+    };
+    labHtml("energy-balance", states);
+    expect([...states.reachedGoals["energy-balance"]].sort()).toEqual(["balance", "single-parent"]);
+    states.energyBalance = { ...energyStateFor("tom-crisis"), firstHelp: "emergency" };
+    const html = labHtml("energy-balance", states);
+    expect(states.reachedGoals["energy-balance"].size).toBe(3);
+    expect(html).toContain("0800 111 0 111");
+  });
+
+  it("pins first help, fitting and unavailable resources of every household", () => {
+    const EARLY = "early-help";
+    expect(
+      ENERGY_PROFILES.map((p) => [p.id, p.expectedHelp, p.singleParent, Object.keys(p.points).sort(), Object.keys(p.unavailable).sort()]),
+    ).toEqual([
+      ["alex-sam", "everyday", false, ["coparent", "counselling", EARLY, "pause", "village"], []],
+      ["kim", "everyday", true, ["counselling", "pause", "village"], ["coparent", EARLY]],
+      ["mira-event-stress", "everyday", false, ["coparent", "counselling", EARLY, "pause", "village"], []],
+      ["couple-double-load", "everyday", false, ["coparent", "counselling", "pause", "village"], [EARLY]],
+      ["jana-postpartum", "medical", false, ["coparent", "counselling", EARLY, "pause", "village"], []],
+      ["tom-crisis", "emergency", false, ["coparent", "counselling", "pause", "village"], [EARLY]],
+    ]);
+  });
+
+  it("tilts the beam towards the heavier side", () => {
+    const seen = new Set<number>();
+    for (const p of ENERGY_PROFILES) {
+      for (const state of allStates(p.id)) {
+        if (state.firstHelp !== p.expectedHelp || state.events !== 0) continue;
+        const { difference } = evaluateEnergyBalance(state);
+        if (seen.has(difference)) continue;
+        seen.add(difference);
+        const states = initialLabStates();
+        states.energyBalance = state;
+        const beam = labHtml("energy-balance", states).match(/data-scale.*?<line x1="[^"]+" y1="([^"]+)" x2="[^"]+" y2="([^"]+)"/s)!;
+        // SVG y grows downwards; the left pan carries the loads, the right pan the resources.
+        expect(Math.sign(Number(beam[2]) - Number(beam[1]))).toBe(Math.sign(difference));
+      }
+    }
+    expect([...seen].some((d) => d < 0) && seen.has(0) && [...seen].some((d) => d > 0)).toBe(true);
+  });
+
+  it("dims the scale and shows the priority banner only for warning signs", () => {
+    for (const p of ENERGY_PROFILES) {
+      for (const firstHelp of ["everyday", "medical", "emergency"] as const) {
+        const states = initialLabStates();
+        states.energyBalance = { ...energyStateFor(p.id), firstHelp };
+        const html = labHtml("energy-balance", states);
+        const warning = p.id === "jana-postpartum" || p.id === "tom-crisis";
+        expect(/data-scale[^>]*opacity="0\.38"/.test(html)).toBe(warning);
+        const banner = html.includes("Das Warnzeichen geht vor") || html.includes("Erst Hilfe, danach Entlastung");
+        expect(banner).toBe(warning);
+      }
+    }
+  });
+
+  it("applies changes purely: a new household starts fresh, resources toggle one by one", () => {
+    const start = energyStateFor("kim");
+    const helped = changeEnergyBalance(start, { key: "firstHelp", value: "everyday" });
+    const on = changeEnergyBalance(helped, { key: "resource", id: "village", on: true });
+    expect(on.resources.village).toBe(true);
+    expect(start.resources.village).toBe(false);
+    expect(changeEnergyBalance(on, { key: "resource", id: "village", on: false }).resources.village).toBe(false);
+    expect(changeEnergyBalance(on, { key: "perfection", value: 0 }).perfection).toBe(0);
+    expect(changeEnergyBalance(on, { key: "profileId", value: "alex-sam" })).toEqual(energyStateFor("alex-sam"));
+  });
+
+  it("does not claim that nothing is chosen when chosen resources do not fit", () => {
+    const state = energyStateFor("kim");
+    const ev = evaluateEnergyBalance({
+      ...state,
+      firstHelp: "everyday",
+      resources: { ...state.resources, coparent: true, "early-help": true },
+    });
+    expect(ev.notes.some((n) => n.startsWith("Noch zählt keine neue Entlastung"))).toBe(true);
+    expect(ev.notes.filter((n) => n.includes("zählt hier nicht"))).toHaveLength(2);
+  });
+
+  it("draws exactly one block per model point", () => {
+    const states = initialLabStates();
+    states.energyBalance = {
+      ...energyStateFor("couple-double-load"),
+      firstHelp: "everyday",
+      resources: { village: true, pause: true, coparent: true, "early-help": false, counselling: true },
+    };
+    const ev = evaluateEnergyBalance(states.energyBalance);
+    const html = labHtml("energy-balance", states);
+    expect(html.match(/data-block=/g)).toHaveLength(ev.load + ev.resources);
+    expect(ev.pill).toContain("Zu viele Schritte");
   });
 });

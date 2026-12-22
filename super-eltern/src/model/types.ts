@@ -5,7 +5,9 @@ export type LabKind =
   | "conflict-coregulation"
   | "play-leisure"
   | "child-safety"
-  | "media-awmf";
+  | "media-awmf"
+  | "community-playdate"
+  | "energy-balance";
 export type IconName =
   | "leaf"
   | "drop"

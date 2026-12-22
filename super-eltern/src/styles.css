@@ -1060,6 +1060,23 @@ dialog.app-dialog h1 {
   grid-column: 1 / -1;
 }
 
+/* Radio or checkbox group whose option texts stay fully readable on small screens */
+.lab-choice {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.lab-choice legend {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
 input[type="checkbox"],
 input[type="radio"] {
   width: 19px;
@@ -1733,5 +1750,39 @@ footer {
   *::after {
     scroll-behavior: auto !important;
     transition: none !important;
+  }
+}
+
+/* Lab values as text: only where the scaled SVG labels become too small to read. */
+.lab-narrow-values {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .lab-narrow-values {
+    display: grid;
+    gap: 4px;
+    margin: 10px 0 0;
+    font-size: 0.9rem;
+  }
+
+  .lab-narrow-values div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px;
+  }
+
+  .lab-narrow-values dt {
+    margin: 0;
+    font-weight: 400;
+  }
+
+  .lab-narrow-values dd {
+    margin: 0;
+    font-weight: 700;
+    text-align: right;
   }
 }
