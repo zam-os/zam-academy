@@ -85,7 +85,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         ${badge(514, 54, 3, "var(--viz-c)")}
         <rect x="518" y="82" width="146" height="22" rx="6" class="svg-track"/>
         <rect x="518" y="82" width="42" height="22" rx="6" fill="var(--viz-c)"/>
-        <text x="568" y="97" class="svg-tiny">1 Griff: Rückgabe</text>
+        <text x="564" y="97" class="svg-tiny">1 Griff: Rückgabe</text>
         <rect x="518" y="118" width="146" height="22" rx="6" class="svg-track"/>
         <rect x="518" y="118" width="118" height="22" rx="6" class="svg-warn-fill" opacity="0.55"/>
         <text x="526" y="133" class="svg-tiny">Hohe Hürde: Ablenkung</text>
@@ -175,7 +175,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "wenndann",
         label: "1 · Wenn-Dann-Anker",
-        subtitle: "Konkreter Auslöser (d = 0,27–0,66)",
+        subtitle: "Konkreter Auslöser",
         detail:
           "Statt „Ich räume öfter auf“ koppelt ein Wenn-Dann-Plan die Handlung an ein tägliches Ereignis: „Wenn die Spülmaschine läuft, räume ich die Arbeitsfläche frei“ (Gollwitzer & Sheeran; Sheeran et al. 2025).",
       },
@@ -274,12 +274,12 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("entruempeln-zufluss", 1, sel, "2. Klare Entscheidungskriterien", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="282" y="84" width="46" height="58" rx="7" fill="var(--viz-b)" opacity="0.26" stroke="var(--viz-b)" stroke-width="1.8"/>
-        <text x="305" y="117" text-anchor="middle" class="svg-tiny">Behalten</text>
-        <rect x="337" y="84" width="46" height="58" rx="7" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <rect x="268" y="84" width="58" height="58" rx="7" fill="var(--viz-b)" opacity="0.26" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="297" y="117" text-anchor="middle" class="svg-tiny">Behalten</text>
+        <rect x="331" y="84" width="58" height="58" rx="7" fill="var(--viz-b)" opacity="0.16" stroke="var(--viz-b)" stroke-width="1.8"/>
         <text x="360" y="117" text-anchor="middle" class="svg-tiny">Spenden</text>
-        <rect x="392" y="84" width="46" height="58" rx="7" class="svg-track" stroke="var(--viz-b)" stroke-width="1.8"/>
-        <text x="415" y="117" text-anchor="middle" class="svg-tiny">Entsorg.</text>
+        <rect x="394" y="84" width="58" height="58" rx="7" class="svg-track" stroke="var(--viz-b)" stroke-width="1.8"/>
+        <text x="423" y="117" text-anchor="middle" class="svg-tiny">Entsorg.</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Klare Kriterien</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Heutiger Nutzen zählt</text>
       </g>
@@ -399,11 +399,11 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("pflegeetikett-iso-3758", 1, sel, "2. Obergrenzen-Prinzip: Milder ist immer erlaubt", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="284" y="84" width="152" height="22" rx="5" class="svg-track"/>
-        <rect x="284" y="84" width="108" height="22" rx="5" fill="var(--viz-b)" opacity="0.35"/>
+        <rect x="280" y="84" width="164" height="22" rx="5" class="svg-track"/>
+        <rect x="280" y="84" width="112" height="22" rx="5" fill="var(--viz-b)" opacity="0.35"/>
         <line x1="392" y1="78" x2="392" y2="112" stroke="var(--viz-b)" stroke-width="2.4"/>
-        <text x="338" y="99" text-anchor="middle" class="svg-tiny">≤ 40 °C ok</text>
-        <text x="415" y="99" text-anchor="middle" class="svg-tiny">60 °C ✕</text>
+        <text x="336" y="99" text-anchor="middle" class="svg-tiny">≤ 40 °C ok</text>
+        <text x="418" y="99" text-anchor="middle" class="svg-tiny">60 °C ✕</text>
         <text x="360" y="138" text-anchor="middle" class="svg-tiny">Unterstriche = weniger Mechanik</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Obergrenze</text>
         <text x="360" y="201" text-anchor="middle" class="svg-sub">Schonender geht immer</text>
@@ -411,9 +411,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("pflegeetikett-iso-3758", 2, sel, "3. Bleichen und Trocknen prüfen", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="514" y="82" width="154" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <rect x="502" y="82" width="178" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
         <text x="591" y="100" text-anchor="middle" class="svg-tiny">Bleichen: Nein / O₂ / Alle</text>
-        <rect x="514" y="118" width="154" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
+        <rect x="502" y="118" width="178" height="28" rx="6" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="1.8"/>
         <text x="591" y="136" text-anchor="middle" class="svg-tiny">Trocknen: Liegend / Leine / T.</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Bleichen &amp; Trocknen</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Form &amp; Farbe bewahren</text>
@@ -455,7 +455,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("waschmittel-dosierung", 0, sel, "1. Vollwaschpulver mit Sauerstoffbleiche", "tone-a")}>
         <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(52, 54, 1, "var(--viz-a)")}
-        <rect x="86" y="72" width="86" height="78" rx="8" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="2.2"/>
+        <rect x="66" y="72" width="126" height="78" rx="8" fill="var(--viz-a)" opacity="0.18" stroke="var(--viz-a)" stroke-width="2.2"/>
         <text x="129" y="106" text-anchor="middle" class="svg-small-strong">VOLL</text>
         <text x="129" y="126" text-anchor="middle" class="svg-tiny">O₂-Bleiche · 60 °C</text>
         <text x="129" y="182" text-anchor="middle" class="svg-label">Vollwaschpulver</text>
@@ -464,7 +464,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("waschmittel-dosierung", 1, sel, "2. Colorwaschmittel ohne Bleiche", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <rect x="317" y="72" width="86" height="78" rx="8" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="2.2"/>
+        <rect x="297" y="72" width="126" height="78" rx="8" fill="var(--viz-b)" opacity="0.18" stroke="var(--viz-b)" stroke-width="2.2"/>
         <text x="360" y="106" text-anchor="middle" class="svg-small-strong">COLOR</text>
         <text x="360" y="126" text-anchor="middle" class="svg-tiny">ohne Bleiche · 30 °C</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Colorwaschmittel</text>
@@ -473,7 +473,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("waschmittel-dosierung", 2, sel, "3. Ausdrückliches Wollwaschmittel und Wasserhärte-Dosierung", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(514, 54, 3, "var(--viz-c)")}
-        <rect x="548" y="72" width="86" height="78" rx="8" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
+        <rect x="528" y="72" width="126" height="78" rx="8" fill="var(--viz-c)" opacity="0.18" stroke="var(--viz-c)" stroke-width="2.2"/>
         <text x="591" y="104" text-anchor="middle" class="svg-small-strong">WOLLE</text>
         <text x="591" y="122" text-anchor="middle" class="svg-tiny">Etikett prüfen!</text>
         <text x="591" y="138" text-anchor="middle" class="svg-tiny">Härte + Beladung</text>

@@ -265,8 +265,10 @@ describe("storage, deep links & workshop helpers", () => {
 
     p.quizDone.push(id);
     p.workshopDone.push(id);
-    p.drafts[writingKey(id, 1)] = "Feste Ablagen senken visuelle Reizlast und Startreibung deutlich.";
-    p.writingDone.push(writingKey(id, 1));
+    const key = writingKey(id, 1);
+    p.drafts[key] = "Feste Ablagen senken visuelle Reizlast und Startreibung deutlich.";
+    p.assessedDrafts[key] = p.drafts[key]!;
+    p.writingDone.push(key);
     expect(isComplete(p, id)).toBe(true);
     expect(completion(p).completed).toBe(1);
 

@@ -30,9 +30,16 @@ const instructions = execFileSync("unzip", ["-p", zip, `${name}/README-START.txt
 assert.match(instructions, /GESUNDE ERNAEHRUNG/);
 assert.ok(instructions.includes("Level 1 · mit Leitfragen"));
 assert.ok(instructions.includes("Level 2 · Transfer"));
+const windowsStarter = execFileSync("unzip", ["-p", zip, `${name}/Start-Windows.bat`], {
+  encoding: "utf8",
+});
+assert.ok(windowsStarter.includes(`start "" "%~dp0${name}.html"`));
+// cmd.exe ends a command at a bare & | < >, and shows non-ASCII titles garbled.
+assert.doesNotMatch(windowsStarter.replace(/"[^"\r\n]*"|\^./g, ""), /[&|<>]/);
+assert.match(windowsStarter, /^[\x20-\x7e\r\n]*$/);
 for (const starter of ["Start-Mac.command", "start-linux.sh"]) {
   execFileSync("sh", ["-n", join(root, "release", name, starter)]);
 }
 console.log(
-  "ok: ZIP contains the exact self-contained HTML, all three starters and instructions; shell syntax passes.",
+  "ok: ZIP contains the exact self-contained HTML, all three starters and instructions; shell and batch syntax pass.",
 );

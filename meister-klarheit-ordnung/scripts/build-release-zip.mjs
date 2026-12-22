@@ -23,7 +23,7 @@ copyFileSync(distHtml, join(bundleDir, appFile));
 
 const winBat = [
   "@echo off",
-  "title Meister der Klarheit und Ordnung · ZAM Academy",
+  "title ZAM Academy - Meister der Klarheit und Ordnung",
   `start "" "%~dp0${appFile}"`,
   "",
 ].join("\r\n");
