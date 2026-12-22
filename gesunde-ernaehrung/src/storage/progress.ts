@@ -21,7 +21,7 @@ export interface Progress {
   drafts: Record<string, string>;
   /** Exact draft text that was self-assessed for each key in writingDone. */
   assessedDrafts: Record<string, string>;
-  /** Per-draft monotonic revision so a stale tab never overwrites a newer draft or re-attaches an old self-assessment. */
+  /** Missing in snapshots of earlier app versions. Per-draft monotonic revision so a stale tab never overwrites a newer draft or re-attaches an old self-assessment. */
   draftVersions: Record<string, number>;
 }
 
@@ -90,9 +90,6 @@ export function parseProgress(raw: string | null): Progress {
         }
       }
     }
-    for (const key of Object.keys(drafts)) {
-      if (draftVersions[key] === undefined) draftVersions[key] = 1;
-    }
 
     const hasAssessedMap =
       Boolean(value.assessedDrafts) &&
@@ -133,6 +130,14 @@ export function parseProgress(raw: string | null): Progress {
   }
 }
 
+/** Records what the learner has just typed: a new revision, not yet self-assessed. */
+export function editDraft(progress: Progress, key: string, text: string): void {
+  progress.drafts[key] = text;
+  progress.draftVersions[key] = (progress.draftVersions[key] ?? 0) + 1;
+  progress.writingDone = progress.writingDone.filter((item) => item !== key);
+  delete progress.assessedDrafts[key];
+}
+
 function readEpoch(storage: StorageLike): number {
   const raw = storage.getItem(RESET_EPOCH_KEY);
   const num = Number.parseInt(raw ?? "0", 10);
@@ -169,7 +174,10 @@ export function mergeExternalProgress(
   for (const key of allKeys) {
     if (!writingKeys.has(key)) continue;
     const localVer = local.draftVersions[key] ?? (key in local.drafts ? 1 : 0);
-    const incVer = incoming.draftVersions[key] ?? (key in incoming.drafts ? 1 : 0);
+    // Earlier app versions save no revisions. Such a tab follows our saves, so a text of
+    // its own that differs from ours was typed there afterwards and counts as newer.
+    const unversioned = incoming.drafts[key] === local.drafts[key] ? localVer : localVer + 1;
+    const incVer = incoming.draftVersions[key] ?? (key in incoming.drafts ? unversioned : 0);
 
     let chosenSource: "local" | "incoming";
     if (key === editedDraftKey) {

@@ -12,6 +12,7 @@ import { type AllLabStates, bindLab, initialLabStates, labHtml } from "./labs";
 import type { Lesson } from "./model/types";
 import {
   completion,
+  editDraft,
   freshProgress,
   hasExternalReset,
   isComplete,
@@ -774,10 +775,7 @@ function bindLessonEvents(): void {
       handleExternalReset(true);
       return;
     }
-    progress.drafts[key] = value;
-    progress.draftVersions[key] = (progress.draftVersions[key] ?? 0) + 1;
-    progress.writingDone = progress.writingDone.filter((item) => item !== key);
-    delete progress.assessedDrafts[key];
+    editDraft(progress, key, value);
     comparisons.delete(key);
     rubricChecks.delete(key);
     main.querySelector(".model-answer")?.remove();

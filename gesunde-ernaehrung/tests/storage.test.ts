@@ -3,6 +3,7 @@ import { LESSONS } from "../src/curriculum";
 import {
   completion,
   createProgressStore,
+  editDraft,
   freshProgress,
   mergeExternalProgress,
   STORAGE_KEY,
@@ -189,10 +190,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
         return state;
       },
       type(key: string, text: string) {
-        state.drafts[key] = text;
-        state.draftVersions[key] = (state.draftVersions[key] ?? 0) + 1;
-        state.writingDone = state.writingDone.filter((k) => k !== key);
-        delete state.assessedDrafts[key];
+        editDraft(state, key, text);
         state = store.save(state, key).progress;
       },
       assess(key: string) {
@@ -278,5 +276,46 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     const saved = store.save(loaded).progress;
     expect(saved.drafts[key]).toBe(textA);
     expect(completion(createProgressStore(() => shared).load().progress).completed).toBe(1);
+  });
+
+  it("records an edit as a new revision without the old self-assessment", () => {
+    const p = freshProgress();
+    editDraft(p, draftKey, textA);
+    expect(p.draftVersions[draftKey]).toBe(1);
+    p.writingDone.push(draftKey);
+    p.assessedDrafts[draftKey] = textA;
+    editDraft(p, draftKey, textB);
+    expect(p.drafts[draftKey]).toBe(textB);
+    expect(p.draftVersions[draftKey]).toBe(2);
+    expect(p.writingDone).toEqual([]);
+    expect(p.assessedDrafts).toEqual({});
+  });
+
+  it.each([true, false])("takes over what a tab with an earlier app version typed (storage event: %s)", (event) => {
+    const shared = memoryStorage();
+    const tab1 = openTab(shared);
+    // Every keystroke is a revision, so this tab is far ahead of a text without one.
+    for (let i = 1; i <= textA.length; i++) tab1.type(draftKey, textA.slice(0, i));
+    tab1.assess(draftKey);
+    const saveAsEarlierVersion = (text: string, writingDone: string[]) => {
+      const { draftVersions: _versions, assessedDrafts: _assessed, ...earlier } = createProgressStore(() => shared).load().progress;
+      shared.setItem(STORAGE_KEY, JSON.stringify({ ...earlier, writingDone, drafts: { ...earlier.drafts, [draftKey]: text } }));
+    };
+    // The same text saved over there changes nothing.
+    saveAsEarlierVersion(textA, [draftKey]);
+    tab1.storageEvent();
+    expect(tab1.state.drafts[draftKey]).toBe(textA);
+    expect(tab1.state.writingDone).toEqual([draftKey]);
+    // A longer text over there is newer and not yet assessed.
+    saveAsEarlierVersion(`${textA} Ergänzt.`, []);
+    if (event) tab1.storageEvent();
+    tab1.switchLevel(2);
+    const stored = () => createProgressStore(() => shared).load().progress;
+    expect(stored().drafts[draftKey]).toBe(`${textA} Ergänzt.`);
+    expect(tab1.state.drafts[draftKey]).toBe(`${textA} Ergänzt.`);
+    expect(stored().writingDone).toEqual([]);
+    // Typing here afterwards wins again.
+    tab1.type(draftKey, textB);
+    expect(stored().drafts[draftKey]).toBe(textB);
   });
 });
