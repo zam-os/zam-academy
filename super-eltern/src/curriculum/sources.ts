@@ -12,12 +12,28 @@ export const STAGES: readonly Stage[] = [
     icon: "heart",
   },
   {
+    lb: 2,
+    topicCode: "etappe-2",
+    title: "Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden",
+    shortTitle: "Co-Regulation & klare Grenzen",
+    subtitle: "Autonomiephase, autoritative Führung, § 1631 BGB, Reparatur & Scaffolding",
+    icon: "shield",
+  },
+  {
     lb: 3,
     topicCode: "etappe-3",
     title: "Spielen, Sprache & 0-€-Freizeit statt Event-Stress",
     shortTitle: "Spielen, Sprache & 0-€-Freizeit",
     subtitle: "Freies Spiel, dialogisches Vorlesen, BIÖG/WHO-Bewegung & Spiel ohne Animation",
     icon: "sun",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Kindersicherheit, Unfallprävention & Medienbegleitung (0–10 Jahre)",
+    shortTitle: "Unfallschutz & Medienbegleitung",
+    subtitle: "Ertrinken, Knopfzellen, StVO, U1–U10, AWMF S2k 027-075 & Sharenting",
+    icon: "alert",
   },
 ];
 
@@ -294,6 +310,166 @@ export const SOURCES: readonly SourceRef[] = [
     label: "UBSKM / Hilfe-Portal Sexueller Missbrauch (0800 22 55 530)",
     url: "https://www.hilfe-portal-missbrauch.de/startseite",
   },
+  {
+    id: "stvo-21",
+    label: "§ 21 StVO — Personenbeförderung (Abs. 1a Kinderrückhalteeinrichtungen bis 12 J. / < 150 cm)",
+    url: "https://www.gesetze-im-internet.de/stvo_2013/__21.html",
+  },
+  {
+    id: "stvo-21a",
+    label: "§ 21a StVO — Sicherheitsgurte und Schutzhelme (keine gesetzliche Fahrradhelmpflicht)",
+    url: "https://www.gesetze-im-internet.de/stvo_2013/__21a.html",
+  },
+  {
+    id: "juschg-1",
+    label: "§ 1 JuSchG — Jugendschutzgesetz (Begriffsbestimmungen)",
+    url: "https://www.gesetze-im-internet.de/juschg/__1.html",
+  },
+  {
+    id: "juschg-12",
+    label: "§ 12 JuSchG — Bildträger mit Filmen oder Spielen",
+    url: "https://www.gesetze-im-internet.de/juschg/__12.html",
+  },
+  {
+    id: "juschg-14",
+    label: "§ 14 JuSchG — Kennzeichnung von Filmen und Spielprogrammen (FSK/USK & Deskriptoren)",
+    url: "https://www.gesetze-im-internet.de/juschg/__14.html",
+  },
+  {
+    id: "kunsturhg-22",
+    label: "§ 22 KunstUrhG — Recht am eigenen Bild (Einwilligungsnorm)",
+    url: "https://www.gesetze-im-internet.de/kunsturhg/__22.html",
+  },
+  {
+    id: "kunsturhg-23",
+    label: "§ 23 KunstUrhG — Gesetzliche Ausnahmen von § 22 KunstUrhG",
+    url: "https://www.gesetze-im-internet.de/kunsturhg/__23.html",
+  },
+  {
+    id: "bmg-kinderunfaelle",
+    label: "BMG — Prävention von Kinderunfällen (KiGGS-Daten & Vermeidbarkeit)",
+    url: "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/praevention-von-kinderunfaellen",
+  },
+  {
+    id: "gba-kinder-richtlinie",
+    label: "G-BA — Kinder-Richtlinie (Früherkennungsuntersuchungen U1–U9)",
+    url: "https://www.g-ba.de/richtlinien/15/",
+  },
+  {
+    id: "gba-u10-pm",
+    label: "G-BA (20. August 2026) — Pressemitteilung: Neue U10 (9–10 J.) & J1-Dokumentation im Gelben Heft",
+    url: "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1350/",
+  },
+  {
+    id: "gba-u10-beschluss",
+    label: "G-BA (in Kraft 18. Dezember 2026) — Beschluss zur neuen U10 nach § 26 SGB V",
+    url: "https://www.g-ba.de/beschluesse/7982/",
+  },
+  {
+    id: "rki-stiko-kalender",
+    label: "RKI — STIKO-Impfkalender (aktuelle Impfempfehlungen)",
+    url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender-node.html",
+  },
+  {
+    id: "bioeg-u-untersuchungen",
+    label: "BIÖG — Früherkennung und U-Untersuchungen (U1–U9 und J1)",
+    url: "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/",
+  },
+  {
+    id: "bioeg-sicher-aufwachsen",
+    label: "BIÖG — Kinderunfälle vermeiden (Sicher aufwachsen)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/",
+  },
+  {
+    id: "bioeg-erste-hilfe-kurse",
+    label: "BIÖG — Erste Hilfe will geübt sein (Kurse „Erste Hilfe am Kind“)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+  },
+  {
+    id: "bioeg-vergiftungsfall",
+    label: "BIÖG — Im Vergiftungsfall handeln (kein Erbrechen auslösen, keine Milch geben)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+  },
+  {
+    id: "bioeg-medien-0-3",
+    label: "BIÖG — Umgang mit Medien: 0–3 Jahre",
+    url: "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/",
+  },
+  {
+    id: "bioeg-medien-3-6",
+    label: "BIÖG — Umgang mit Medien: 3–6 Jahre",
+    url: "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-3-6-jahre/",
+  },
+  {
+    id: "nzfh-autonomiephase",
+    label: "NZFH (elternsein.info) — Autonomiephase: Mit Wutausbrüchen umgehen",
+    url: "https://www.elternsein.info/alltag-mit-kind/erziehung/autonomiephase-mit-wutausbruechen-umgehen/",
+  },
+  {
+    id: "bag-unfallarten",
+    label: "BAG Mehr Sicherheit für Kinder — Diese typischen Unfälle passieren Kindern",
+    url: "https://www.kindersicherheit.de/kindersicherheit/unfallarten",
+  },
+  {
+    id: "bag-sturz",
+    label: "BAG Mehr Sicherheit für Kinder — Unfälle vermeiden: Stürze bei Kindern",
+    url: "https://www.kindersicherheit.de/kindersicherheit/unfallarten/sturz",
+  },
+  {
+    id: "bag-verbruehung",
+    label: "BAG Mehr Sicherheit für Kinder — Unfälle vermeiden: Verbrühungen bei Kindern",
+    url: "https://www.kindersicherheit.de/kindersicherheit/unfallarten/verbruehung",
+  },
+  {
+    id: "bag-vergiftung",
+    label: "BAG Mehr Sicherheit für Kinder — Unfälle vermeiden: Vergiftungen bei Kindern",
+    url: "https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung",
+  },
+  {
+    id: "bag-spielplatz",
+    label: "BAG Mehr Sicherheit für Kinder — Richtiges Verhalten auf dem Spielplatz (Helm beim Klettern abnehmen)",
+    url: "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
+  },
+  {
+    id: "bfr-giftzentren",
+    label: "BfR — Giftinformationszentren (24/7-Übersicht Deutschland)",
+    url: "https://www.bfr.bund.de/chemikaliensicherheit/nationales-produktregister/giftinformationszentren/",
+  },
+  {
+    id: "schau-hin-bildschirmzeiten",
+    label: "SCHAU HIN! — Bildschirmzeiten für Kinder vereinbaren",
+    url: "https://www.schau-hin.info/bildschirmzeiten",
+  },
+  {
+    id: "schau-hin-sharenting",
+    label: "SCHAU HIN! — Sharenting: Das sollten Sie über Kinderfotos im Netz wissen",
+    url: "https://www.schau-hin.info/sicherheit-risiken/kinderfotos-im-netz-darauf-sollten-eltern-achten",
+  },
+  {
+    id: "schau-hin-smartphone",
+    label: "SCHAU HIN! — Kinder und Smartphones: Ist mein Kind reif für ein Smartphone?",
+    url: "https://www.schau-hin.info/grundlagen/ist-mein-kind-reif-fuer-ein-smartphone",
+  },
+  {
+    id: "klicksafe-medienzeit",
+    label: "klicksafe — Wie lange darf mein Kind an Handy und PC?",
+    url: "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung",
+  },
+  {
+    id: "klicksafe-0-6",
+    label: "klicksafe — Bildschirmzeit: Kinder von 0–6 Jahren",
+    url: "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-bis-6-jahre",
+  },
+  {
+    id: "klicksafe-6-12",
+    label: "klicksafe — Bildschirmzeit: Kinder von 6–12 Jahren (inkl. Wochenkontingent)",
+    url: "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-von-6-bis-12-jahren",
+  },
+  {
+    id: "fragfinn",
+    label: "fragFINN — Die kindgerechte Suchmaschine mit geprüftem Surfraum",
+    url: "https://www.fragfinn.de/",
+  },
 ];
 
 export const TERMS: readonly (readonly [string, string])[] = [
@@ -352,5 +528,37 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Stilles Ertrinken & Knopfzellen",
     "Zwei akute Alltagsgrenzen im Kindesalter: Kinder ertrinken lautlos in wenigen Zentimetern Wasser (BAG: permanente Griffnähe, Schwimmflügel kein Schutz); bei Verdacht auf Knopfzellen im Körper (auch Nase oder Ohr) sofort Kinderklinik oder Notaufnahme (BfR; bei Notfall 112, kein Erbrechen auslösen laut ESPGHAN).",
+  ],
+  [
+    "Co-Regulation & Emotionscoaching",
+    "Ruhige Begleitung starker kindlicher Gefühle durch Erwachsene: Gefühl wahrnehmen und benennen, Sicherheit und Grenze halten, erst nach dem Abklingen gemeinsam nach einer Lösung suchen (Eisenberg et al. 1998; Gottman et al. 1996).",
+  ],
+  [
+    "Autoritative Erziehung vs. autoritär / permissiv",
+    "Kombination aus hoher elterlicher Wärme, klarer verlässlicher Struktur und altersgerechter Autonomiegewährung (Baumrind 1966; Pinquart 2017a/b) — im Gegensatz zu autoritärer Härte, psychologischer Kontrolle oder permissiver Grenzenlosigkeit.",
+  ],
+  [
+    "Scaffolding (Gerüst geben)",
+    "Gezielte, schrittweise Unterstützung genau so weit, wie das Kind sie gerade braucht — zwischen Überbehütung („Rasenmäher-Eltern“) und Überforderung durch Alleinlassen (Ryan & Deci 2000; Diamond 2013).",
+  ],
+  [
+    "§ 21 Abs. 1a StVO vs. § 21a Abs. 2 StVO",
+    "Gesetzliche Kindersitzpflicht im regulären Pkw für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind — ohne Kurzstrecken-Ausnahme (enge Satz-2-Ausnahmen gelten für Busse > 3,5 t, Taxis und volle Rückbank ab 3 J.). Für Fahrräder besteht in Deutschland keine gesetzliche Helmpflicht (§ 21a Abs. 2 StVO gilt für Krafträder), der Helm bleibt aber dringende Empfehlung (vor dem Klettern abnehmen, BAG).",
+  ],
+  [
+    "Früherkennung U1–U9, neue U10 & J1",
+    "Kostenfreie kinderärztliche Vorsorge im Gelben Heft (G-BA Kinder-Richtlinie): U1–U9 bis zum 6. Lebensjahr, neu beschlossene U10 für 9–10 Jahre (Beschluss 20. August 2026, in Kraft 18. Dezember 2026; Praxisstart nach EBM-Festlegung innerhalb von 6 Monaten) sowie J1 im Jugendalter.",
+  ],
+  [
+    "Technoference & Co-Viewing",
+    "Technoference bezeichnet häufige Unterbrechungen der Eltern-Kind-Interaktion durch das Smartphone (McDaniel & Radesky 2018); Co-Viewing meint das bewusste gemeinsame Nutzen und Nachbesprechen altersgerechter Inhalte (Madigan et al. 2020).",
+  ],
+  [
+    "Sharenting (§§ 22, 23 KunstUrhG & Schutzgrundsatz)",
+    "Teilen von Kinderbildern in sozialen Netzwerken oder Messenger-Statusmeldungen (SCHAU HIN!). § 22 KunstUrhG ist eine Einwilligungsnorm (Ausnahmen § 23): Bis etwa 7 Jahre entscheiden Erziehungsberechtigte, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind und Erziehungsberechtigten nötig — präventiv gehören erkennbare oder intime Bilder nicht online.",
+  ],
+  [
+    "Alterskennzeichnung (§§ 12, 14 JuSchG)",
+    "Gesetzliche FSK-/USK-Freigaben (ohne Altersbeschränkung, ab 6, ab 12, ab 16, keine Jugendfreigabe) plus Inhalts-Deskriptoren (§ 14 Abs. 2a JuSchG). Sie prüfen Entwicklungsbeeinträchtigung, ersetzen aber keine pädagogische Altersprüfung (z. B. gilt unter 3 Jahren laut AWMF dennoch 0 Min. Bildschirmzeit).",
   ],
 ];

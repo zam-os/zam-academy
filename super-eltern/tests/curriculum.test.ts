@@ -30,21 +30,36 @@ const PINNED_IDS = [
   "entwicklungsfenster-beduerfnisse",
   "kinderschlaf-sids-routinen",
   "selbstwirksamkeit-alltag",
+  "coregulation-autonomiephase",
+  "autoritative-grenzen-gewaltfrei",
+  "geschwister-konflikte-reparieren",
+  "frustration-autonomie-mut",
   "freies-spiel-weniger-spielzeug",
   "dialogisches-vorlesen-sprache",
   "bewegung-natur-null-euro",
   "spielimpuls-ohne-animateur",
+  "unfallschutz-wasser-knopfzellen",
+  "verkehr-vorsorge-notfall",
+  "bildschirmzeit-awmf-vorbild",
+  "medienregeln-sharenting-schutz",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
-describe("curriculum & German learner-text conventions (Stufe 1)", () => {
-  it("pins all 8 semantic lesson IDs for Stufe 1 (LB 1 & LB 3) and attaches all 3 flagship labs", () => {
+describe("curriculum & German learner-text conventions (Stufe 2)", () => {
+  it("pins all 16 semantic lesson IDs for Stufe 2 (LB 1–LB 4) and attaches all 6 flagship labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(8);
-    expect(STAGES.map((s) => s.lb)).toEqual([1, 3]);
+    expect(CORE_LESSONS).toHaveLength(16);
+    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4]);
     const labs = LESSONS.map((l) => l.lab).filter(Boolean);
-    expect(labs).toEqual(["dev-compass", "sleep-sids", "play-leisure"]);
+    expect(labs).toEqual([
+      "dev-compass",
+      "sleep-sids",
+      "conflict-coregulation",
+      "play-leisure",
+      "child-safety",
+      "media-awmf",
+    ]);
   });
 
   it("ensures every lesson has figure, quiz, workshop, two distinct task levels and valid sources", () => {
@@ -61,6 +76,9 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
       expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
 
       expect(lesson.workshop.entries.length).toBeGreaterThanOrEqual(4);
+      for (const entry of lesson.workshop.entries) {
+        expect(entry.feedback).not.toMatch(/^Richtig:/i);
+      }
       if (lesson.workshop.kind === "timeline") {
         for (const entry of lesson.workshop.entries) {
           expect(entry.text).not.toMatch(/^\d+\./);
@@ -104,11 +122,11 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(36);
-    expect(TERMS.length).toBeGreaterThanOrEqual(14);
+    expect(SOURCES.length).toBe(68);
+    expect(TERMS.length).toBeGreaterThanOrEqual(22);
   });
 
-  it("enforces all 4 mandatory Stage-1 safety guardrails, exact source citations and German prose conventions", () => {
+  it("enforces all safety guardrails, legal distinctions, exact source citations and German prose conventions", () => {
     const allTexts: string[] = [];
     for (const l of LESSONS) {
       allTexts.push(
@@ -146,6 +164,14 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     expect(joined).not.toContain("14. Juli 2028");
     expect(joined).not.toContain("hast drangeblieben");
     expect(joined).not.toContain("Das Beiläufige Erweitern");
+    expect(joined).not.toContain("Schreibelastung");
+    const verkehrText = [
+      ...findLesson("verkehr-vorsorge-notfall")!.paragraphs,
+      findLesson("verkehr-vorsorge-notfall")!.takeaway,
+      findLesson("verkehr-vorsorge-notfall")!.tasks[1].model,
+    ].join(" ");
+    expect(verkehrText).not.toContain("ausnahmslos");
+    expect(verkehrText).not.toContain("ohne Ausnahme");
 
     // Guardrail 1: NZFH Schütteltrauma emergency chain in exact order, § 1631 Abs. 2 BGB, BIÖG 18 °C, pre-rolling, Flaschennahrung & Familienbett exclusions
     const bindung = findLesson("bindung-feinfuehligkeit")!;
@@ -211,7 +237,7 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     const emergency112 = HELPLINES.find((h) => h.contact === "112")!;
     expect(emergency112.url).toBeUndefined();
 
-    // Epistemic accuracy guards from PR #401 & PR #402 reviews
+    // Epistemic & legal accuracy guards across Stage 1 & Stage 2
     expect(joined).toContain("Sisk et al. (2018)");
     expect(joined).toContain("n = 36");
     expect(joined).toContain("sehr niedrige");
@@ -224,6 +250,42 @@ describe("curriculum & German learner-text conventions (Stufe 1)", () => {
     expect(joined).toContain("noch nicht mobile");
     expect(joined).toContain("wache Bauchlage");
     expect(joined).toContain("KEIN 180-Minuten-Ziel");
+
+    // Stage 2 legal, medical & methodological accuracy guards (LB 2 & LB 4)
+    expect(joined).toContain("Pinquart");
+    expect(joined).toContain("Gershoff");
+    expect(joined).toContain("Heilmann et al. (2021");
+    expect(joined).toContain("Kendrick et al. 2012");
+    expect(joined).toContain("Sicherheitsverhalten");
+    expect(joined).toContain("§ 21 Abs. 1a StVO");
+    expect(joined).toContain("Kraftomnibusse");
+    expect(joined).toContain("Taxis");
+    expect(joined).toContain("§ 21a Abs. 2 StVO");
+    expect(joined).toMatch(/keine gesetzliche Fahrradhelmpflicht/i);
+    expect(joined).toContain("18. Dezember 2026");
+    expect(joined).toContain("EBM");
+    expect(joined).toContain("Empfehlung 5");
+    expect(joined).toContain("Empfehlung 28");
+    expect(joined).toContain("Empfehlung 29");
+    expect(joined).toContain("kausale Wirkrichtung offen");
+    expect(joined).toContain("Orben & Przybylski");
+    expect(joined).toContain("§ 14 Abs. 2 JuSchG");
+    expect(joined).toContain("§ 22 KunstUrhG");
+    expect(joined).toContain("Einwilligungsnorm");
+    expect(joined).toContain("8 und 17 Jahren");
+    expect(joined).toContain("WhatsApp");
+    expect(joined).toContain("keine Milch");
+    expect(joined).toContain("überwiegend auf Basis korrelativer Befunde");
+    expect(joined).toContain("pädagogische Praxisempfehlung");
+    expect(joined).not.toContain("belegt Madigan et al. (2020), dass Hintergrund-TV Sprache hemmt");
+    expect(joined).not.toContain("wirkt laut Meta-Analyse (Leijten et al. 2019) nachhaltiger");
+
+    // Preserve AWMF qualifiers & exact time spans in figures
+    const awmfSvg = renderFigure("awmf-screen-bands", 1);
+    expect(awmfSvg).toContain("30–45");
+    expect(awmfSvg).toContain("45–60");
+    expect(awmfSvg).toContain("eig. Konsole");
+    expect(awmfSvg).toContain("kein freier Internetzugang");
   });
 
   it("formats German decimals with comma and real minus sign", () => {
@@ -254,12 +316,12 @@ describe("coverage.json & cell.json contracts", () => {
     }
   });
 
-  it("validates cell.json atoms, 40 independent ULIDs, safety-card steps in order, mobility & AWMF rules", () => {
+  it("validates cell.json atoms, 80 independent ULIDs, safety-card steps in order, StVO/AWMF/Sharenting rules", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.1");
+    expect(cell.version).toBe("2026.12.2");
     expect(cell.atoms).toHaveLength(LESSONS.length);
     const totalCards = cell.atoms.reduce((sum, atom) => sum + atom.practice_items.length, 0);
-    expect(totalCards).toBe(32);
+    expect(totalCards).toBe(64);
 
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const seenIds = new Set<string>();
@@ -275,7 +337,9 @@ describe("coverage.json & cell.json contracts", () => {
       expect(atom.typical_age_min).toBe(18);
       expect(atom.curricula[0]?.provider).toBe("zam-academy");
       expect(atom.curricula[0]?.subject).toBe("super-eltern");
-      expect(["etappe-1", "etappe-3"]).toContain(atom.curricula[0]?.topic_code);
+      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4"]).toContain(
+        atom.curricula[0]?.topic_code,
+      );
       expect(atom.practice_items.length).toBe(4);
       atomLinks.add(atom.source_link);
 
@@ -305,15 +369,15 @@ describe("coverage.json & cell.json contracts", () => {
       }
     }
 
-    // All 40 ULIDs (8 atoms + 32 cards) must carry independent random entropy
-    expect(seenIds.size).toBe(40);
-    expect(entropyPrefixes.size).toBe(40);
+    // All 80 ULIDs (16 atoms + 64 cards) must carry independent random entropy
+    expect(seenIds.size).toBe(80);
+    expect(entropyPrefixes.size).toBe(80);
 
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);
     }
 
-    // Critical scored-answer regressions from PR #402 reviews
+    // Critical scored-answer regressions across Stage 1 & Stage 2
     const nzfhCard = bySlug.get("se-bindung-nzfh-schuetteltrauma-notfall")!;
     const cardSteps = ["sicher ablegen", "Raum verlassen", "durchatmen", "alle paar Minuten", "Hilfe holen", "112"];
     let pos = -1;
@@ -332,6 +396,24 @@ describe("coverage.json & cell.json contracts", () => {
     expect(whoInfantCard.question).toContain("noch nicht mobile");
     expect(whoInfantCard.concept).toContain("noch nicht mobile");
     expect(whoInfantCard.fast_check?.options[0]).toContain("noch nicht mobile");
+
+    const stvoCarCard = bySlug.get("se-verkehr-stvo-21-kindersitz")!;
+    expect(stvoCarCard.concept).not.toContain("ausnahmslos");
+    expect(stvoCarCard.concept).toContain("ohne Kurzstrecken-Ausnahme");
+    expect(stvoCarCard.sample_solution).toContain("Taxis");
+
+    const stvoHelmCard = bySlug.get("se-verkehr-stvo-21a-fahrradhelm")!;
+    expect(stvoHelmCard.concept).toContain("Keine gesetzliche Fahrradhelmpflicht");
+    expect(stvoHelmCard.concept).toContain("Klettern");
+
+    const sharentingCard = bySlug.get("se-medien-sharenting-kunsturhg")!;
+    expect(sharentingCard.concept).toContain("Einwilligungsnorm");
+    expect(sharentingCard.concept).toContain("ab ca. 8 Jahren");
+    expect(sharentingCard.sample_solution).toContain("8 und 17 Jahren");
+
+    const madiganCard = bySlug.get("se-medien-coviewing-vs-hintergrundtv")!;
+    expect(madiganCard.concept).toContain("Bildschirmzeit-Dauer");
+    expect(madiganCard.concept).not.toContain("Unbegleitete");
   });
 });
 

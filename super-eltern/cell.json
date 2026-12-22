@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:super-eltern",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Super-Mom / Super-Dad (ZAM Academy)",
-  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 1 · LB 1 & LB 3 · 0–10 Jahre): 8 Kernlektionen zu Bindung, Serve and Return & Beziehungsreparatur (inkl. NZFH-Schütteltrauma-Notfallkette, § 1631 Abs. 2 BGB & 24/7-Hilfen), Entwicklungsfenstern & Exekutiven Funktionen (inkl. AWMF S2k 027-075), kindlichem Schlaf & SIDS-Schutz (BIÖG, AAP Moon 2022, Familienbett-Ausschlüsse, AASM), Selbstwirksamkeit & Prozess-Lob sowie freiem Spiel & Risikospiel (inkl. BfR-Knopfzellen-Schutz), dialogischem Vorlesen für 0 €, altersgenauer Bewegung (BIÖG & WHO inkl. < 1 J. Bauchlage & BAG-Ertrinkungsschutz) und 0-€-Freizeit ohne Dauer-Animation — mit 32 atomaren Entscheidungs- und Sicherheitskarten.",
+  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 2 · LB 1–LB 4 · 0–10 Jahre): 16 Kernlektionen zu Bindung, Entwicklungsfenstern & SIDS-Schutz (LB 1), emotionaler Co-Regulation, autoritativen Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), NZFH-Schütteltrauma-Schutz, Konflikt-Reparatur & Scaffolding (LB 2), freiem Spiel, dialogischem Vorlesen & 0-€-Freizeit nach BIÖG/WHO (LB 3) sowie akuter Unfallprävention (BAG stilles Ertrinken, BfR/ESPGHAN Knopfzellen, Sturz/Verbrühung), Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U9 + neue U10, STIKO) und Medienbegleitung (AWMF S2k 027-075, Technoference, §§ 12, 14 JuSchG, Sharenting §§ 22, 23 KunstUrhG) (LB 4) — mit 64 atomaren Entscheidungs- und Sicherheitskarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-22T12:00:00Z",
+  "published_at": "2026-12-22T12:30:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/super-eltern/",
       "checked": "2026-12-22",
-      "label": "ZAM Academy · Super-Mom / Super-Dad (Stufe 1 · LB 1 & LB 3)"
+      "label": "ZAM Academy · Super-Mom / Super-Dad (Stufe 2 · LB 1–LB 4)"
     },
     {
       "uri": "https://www.gesetze-im-internet.de/bgb/__1631.html",
@@ -191,6 +191,166 @@
       "uri": "https://www.hilfe-portal-missbrauch.de/startseite",
       "checked": "2026-12-22",
       "label": "Startseite - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stvo_2013/__21.html",
+      "checked": "2026-12-22",
+      "label": "§ 21 StVO 2013 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stvo_2013/__21a.html",
+      "checked": "2026-12-22",
+      "label": "§ 21a StVO 2013 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/juschg/__1.html",
+      "checked": "2026-12-22",
+      "label": "§ 1 JuSchG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/juschg/__12.html",
+      "checked": "2026-12-22",
+      "label": "§ 12 JuSchG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/juschg/__14.html",
+      "checked": "2026-12-22",
+      "label": "§ 14 JuSchG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/kunsturhg/__22.html",
+      "checked": "2026-12-22",
+      "label": "§ 22 KunstUrhG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/kunsturhg/__23.html",
+      "checked": "2026-12-22",
+      "label": "§ 23 KunstUrhG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/praevention-von-kinderunfaellen",
+      "checked": "2026-12-22",
+      "label": "Prävention von Kinderunfällen | BMG"
+    },
+    {
+      "uri": "https://www.g-ba.de/richtlinien/15/",
+      "checked": "2026-12-22",
+      "label": "Kinder-Richtlinie - Gemeinsamer Bundesausschuss"
+    },
+    {
+      "uri": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1350/",
+      "checked": "2026-12-22",
+      "label": "Früherkennung bei Kindern und Jugendlichen: GBA führt neue U10 ein und integriert Dokumentation der J1 ins Gelbe Heft - Gemeinsamer Bundesausschuss"
+    },
+    {
+      "uri": "https://www.g-ba.de/beschluesse/7982/",
+      "checked": "2026-12-22",
+      "label": "Kinder-Richtlinie: Einführung einer neuen Früherkennungsuntersuchung für Kinder nach § 26 SGB V - Gemeinsamer Bundesausschuss"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender-node.html",
+      "checked": "2026-12-22",
+      "label": "RKI - Impfkalender"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/",
+      "checked": "2026-12-22",
+      "label": "Früherkennung und U Untersuchung | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/",
+      "checked": "2026-12-22",
+      "label": "Kinderunfälle vermeiden | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+      "checked": "2026-12-22",
+      "label": "Erste Hilfe will geübt sein | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/",
+      "checked": "2026-12-22",
+      "label": "Umgang mit Medien: 0-3 Jahre | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-3-6-jahre/",
+      "checked": "2026-12-22",
+      "label": "Umgang mit Medien: 3-6 Jahre | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/erziehung/autonomiephase-mit-wutausbruechen-umgehen/",
+      "checked": "2026-12-22",
+      "label": "Autonomiephase: Mit Wutausbrüchen umgehen | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/unfallarten",
+      "checked": "2026-12-22",
+      "label": "Diese typischen Unfälle passieren Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/sturz",
+      "checked": "2026-12-22",
+      "label": "Unfälle vermeiden: Stürze bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/verbruehung",
+      "checked": "2026-12-22",
+      "label": "Unfälle vermeiden: Verbrühungen bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung",
+      "checked": "2026-12-22",
+      "label": "Unfälle vermeiden: Vergiftungen bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.bfr.bund.de/chemikaliensicherheit/nationales-produktregister/giftinformationszentren/",
+      "checked": "2026-12-22",
+      "label": "Giftinformationszentren - BfR"
+    },
+    {
+      "uri": "https://www.schau-hin.info/bildschirmzeiten",
+      "checked": "2026-12-22",
+      "label": "Bildschirmzeiten für Kinder vereinbaren: Welche Medienzeiten sind normal und wann ist es Mediensucht? – SCHAU HIN!"
+    },
+    {
+      "uri": "https://www.schau-hin.info/sicherheit-risiken/kinderfotos-im-netz-darauf-sollten-eltern-achten",
+      "checked": "2026-12-22",
+      "label": "Sharenting: Das sollten Sie über Kinderfotos im Netz wissen – SCHAU HIN!"
+    },
+    {
+      "uri": "https://www.schau-hin.info/grundlagen/ist-mein-kind-reif-fuer-ein-smartphone",
+      "checked": "2026-12-22",
+      "label": "Kinder und Smartphones: Ist mein Kind reif für ein Smartphone? – SCHAU HIN!"
+    },
+    {
+      "uri": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung",
+      "checked": "2026-12-22",
+      "label": "Wie lange darf mein Kind an Handy und PC?"
+    },
+    {
+      "uri": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-bis-6-jahre",
+      "checked": "2026-12-22",
+      "label": "Bildschirmzeit: Kinder von 0-6 Jahren"
+    },
+    {
+      "uri": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-von-6-bis-12-jahren",
+      "checked": "2026-12-22",
+      "label": "Bildschirmzeit: Kinder von 6-12 Jahren"
+    },
+    {
+      "uri": "https://www.fragfinn.de/",
+      "checked": "2026-12-22",
+      "label": "fragFINN - die Suchmaschine für Kinder"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+      "checked": "2026-12-22",
+      "label": "Im Vergiftungsfall handeln | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
+      "checked": "2026-12-22",
+      "label": "So verhaltet ihr euch richtig auf dem Spielplatz und beugt Unfällen vor | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
     }
   ],
   "atoms": [
@@ -708,6 +868,534 @@
             {
               "text": "Das Kind kommentarlos allein mit dem nassen Tisch stehen lassen, damit es sich den Fehler merkt.",
               "reason": "Überfordert ein Kleinkind emotional und trennt Verantwortung von wohlwollender Begleitung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJXHFM8746HRF1Z0GDN8",
+      "atom_uri": "urn:zam:atom:01MAEQRJXHFM8746HRF1Z0GDN8",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-coregulation-autonomiephase",
+      "title": "Emotionale Co-Regulation und Wutanfälle in der Autonomiephase",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+          "rationale": "Co-Regulation baut auf feinfühliger Bindungssicherheit und der NZFH-Notfallkette auf."
+        },
+        {
+          "atom_id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+          "rationale": "Wutanfälle lassen sich erst über die langsame Reifung der Impulskontrolle korrekt deuten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJXJEXWS1Z7JF1FHK6BA",
+          "slug": "se-coreg-autonomiephase-verlauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie ordnet das NZFH die sogenannte „Trotzphase“ entwicklungspsychologisch ein, und wann flauen die Wutausbrüche typischerweise ab?",
+          "concept": "Als normale Autonomiephase ab etwa 1,5 Jahren; die Wutausbrüche werden meist im 3. Lebensjahr schwächer und im 4. seltener.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
+          "materiality": "material",
+          "sample_solution": "Das NZFH spricht bewusst von der Autonomiephase (das BIÖG nutzt den Titel Trotzverhalten/Trotzphase und nennt Autonomiephase als weiteren Namen): Ab ca. 1,5 Jahren entdeckt das Kind seinen eigenen Willen bei noch unreifer Impulskontrolle; die heftigen Ausbrüche nehmen meist im 3. Lebensjahr ab und werden im 4. Lebensjahr seltener.",
+          "choice_distractors": [
+            {
+              "text": "Als bewusste Manipulation des Kindes, die schon mit einem Jahr durch konsequentes Ignorieren abtrainiert werden sollte.",
+              "reason": "Verkennt die normale präfrontale Reifung und verwechselt Autonomie-Entwicklung mit böser Absicht."
+            },
+            {
+              "text": "Als Hinweis auf eine tiefgreifende Bindungsstörung, sobald ein zweijähriges Kind wöchentlich Wutanfälle zeigt.",
+              "reason": "Pathologisiert eine vollkommen normale Entwicklungsphase im Kleinkindalter."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als normale Autonomiephase ab etwa 1,5 Jahren; die Wutausbrüche werden meist im 3. Lebensjahr schwächer und im 4. seltener.",
+              "Als gezielten Machtkampf ab dem 1. Geburtstag, der ohne strenge Bestrafung dauerhaft bestehen bleibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXK2QVDTF67JD7HWP1M",
+          "slug": "se-coreg-emotion-coaching-ablauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist der Kern von emotionaler Co-Regulation und Emotion Coaching bei einem kindlichen Wutanfall?",
+          "concept": "Selbst ruhig bleiben, das Gefühl kurz spiegeln, die klare Grenze gewaltfrei halten und erst nach dem Abklingen besprechen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
+          "materiality": "material",
+          "sample_solution": "Nach Eisenberg et al. (1998) und Gottman et al. (1996) wirken gefühlsbenennende Begleitung und verlässliche Grenzen zusammen; lange Erklärungen erreichen ein Kind erst wieder, nachdem der akute Gefühlssturm abgeklungen ist.",
+          "choice_distractors": [
+            {
+              "text": "Mitten im stärksten Wutanfall in Ruhe alle Sachargumente erklären, bis das Kind die Regel einsieht.",
+              "reason": "Überfordert das akut übererregte Kind neurobiologisch — Erklärungen wirken erst nach der Beruhigung."
+            },
+            {
+              "text": "Die gesetzte Grenze vorübergehend komplett aufgeben, damit das Kind sofort aufhört zu weinen.",
+              "reason": "Verwechselt Co-Regulation mit permissivem Nachgeben und nimmt dem Kind Orientierung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Selbst ruhig bleiben, das Gefühl kurz spiegeln, die klare Grenze gewaltfrei halten und erst nach dem Abklingen besprechen.",
+              "Mitten im lautesten Schreien ausführlich die Regeln begründen oder die Grenze sofort aufheben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXMXH5HXQ18Q1RSE7YT",
+          "slug": "se-coreg-uebergaenge-wahl-im-rahmen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie lassen sich abendliche Eskalationen (etwa beim Spielplatz-Abschied oder Zähneputzen) entschärfen, ohne die Grenze aufzugeben?",
+          "concept": "Vorhersehbare Übergänge rechtzeitig ankündigen und innerhalb der festen Regel eine kleine Wahl anbieten.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
+          "materiality": "material",
+          "sample_solution": "Ein 5-Minuten-Ankündigungsanker erleichtert die kognitive Umstellung; eine kleine Wahl im festen Rahmen (z. B. welches Lied beim Zähneputzen oder ob man bis zum Tor hüpft) schützt das Autonomiebedürfnis bei stabiler Grenze.",
+          "choice_distractors": [
+            {
+              "text": "Spontan und ohne Ankündigung losgehen und bei Protest androhen, das Kind allein auf dem Spielplatz zurückzulassen.",
+              "reason": "Überrumpelt die kindliche Umstellungsfähigkeit und verunsichert die Bindung durch Trennungsdrohungen."
+            },
+            {
+              "text": "An anstrengenden Abenden regelmäßig aufs Zähneputzen verzichten, um die Beziehung unbelastet zu halten.",
+              "reason": "Löst wichtige Alltags- und Gesundheitsgrenzen permissiv auf."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJXN54XNM23NEGGGH6TG",
+          "slug": "se-coreg-nachtkrise-erreichbarkeit",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Um 2 Uhr nachts kocht bei untröstlichem Babyschreien Wut hoch. Warum genügt der Hinweis „Ruf das Elterntelefon an“ hier nicht — und was hilft real?",
+          "concept": "Das Elterntelefon ist nachts nicht besetzt; akut greifen NZFH-Atempause plus Partner, TelefonSeelsorge, 116 117 oder 112.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
+          "materiality": "material",
+          "sample_solution": "Das Elterntelefon (0800 111 0 550) hat feste Tages-Beratungszeiten (Mo/Mi/Fr 9–17, Di/Do 9–19 Uhr). Nachts helfen sofort die NZFH-Notfallkette (sicher ablegen, kurz Raum verlassen, durchatmen, alle paar Min. nachschauen) sowie Partner/Umfeld, TelefonSeelsorge (0800 111 0 111 / 0800 111 0 222, 24/7) oder 116 117 — und bei Schüttelverdacht sofort Kinderklinik/112.",
+          "choice_distractors": [
+            {
+              "text": "Man sollte das Baby im Arm festhalten, bis am Morgen um 9 Uhr das Elterntelefon oder eine Schreiambulanz erreichbar ist.",
+              "reason": "Riskiert im akuten Kontrollverlust ein lebensgefährliches Schütteltrauma statt sofortiger sicherer Atempause."
+            },
+            {
+              "text": "Das Elterntelefon berät nur Schulkinder, während die Nummer 116 111 nachts rund um die Uhr für überforderte Eltern da ist.",
+              "reason": "Verwechselt Zielgruppen und Erreichbarkeitszeiten — auch 116 111 ist nur Mo–Sa 14–20 Uhr erreichbar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJXP9F55KD9CC4JYVGFA",
+      "atom_uri": "urn:zam:atom:01MAEQRJXP9F55KD9CC4JYVGFA",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-autoritative-grenzen-gewaltfrei",
+      "title": "Autoritative Grenzen, Gewaltfreiheit (§ 1631 BGB) und Schütteltrauma-Schutz",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=autoritative-grenzen-gewaltfrei",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJXHFM8746HRF1Z0GDN8",
+          "rationale": "Klare Grenzen werden über ruhige Co-Regulation alltagstauglich umgesetzt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJXQGPYZH1CR3JHF1N48",
+          "slug": "se-grenzen-autoritativ-pinquart",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Kombination kennzeichnet den autoritativen Erziehungsstil laut Baumrind (1966) und den Meta-Analysen von Pinquart (2017a/b)?",
+          "concept": "Spürbare elterliche Wärme verbunden mit klarer, verlässlicher Verhaltenssteuerung und altersgerechter Autonomiegewährung.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=autoritative-grenzen-gewaltfrei",
+          "materiality": "material",
+          "sample_solution": "Autoritative Erziehung vereint Wärme, Struktur und altersgerechte Autonomie; über mehr als 1 000 Studien korreliert sie konsistent (mit sehr kleinen bis kleinen Effektstärken) mit weniger Auffälligkeiten, während harte und psychologische Kontrolle am ungünstigsten abschneiden.",
+          "choice_distractors": [
+            {
+              "text": "Strenge Gehorsamkeitsforderungen mit möglichst geringer emotionaler Nähe, damit Grenzen ernst genommen werden.",
+              "reason": "Beschreibt den autoritären Stil statt der wirksameren autoritativen Verbindung aus Wärme und Klarheit."
+            },
+            {
+              "text": "Gänzlicher Verzicht auf Grenzen und Routinen, weil jede feste Regel kindliche Autonomie unterdrückt.",
+              "reason": "Verwechselt autoritative Führung mit permissiver Grenzenlosigkeit."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Spürbare elterliche Wärme verbunden mit klarer, verlässlicher Verhaltenssteuerung und altersgerechter Autonomiegewährung.",
+              "Vollständiger Verzicht auf feste Alltagsregeln zugunsten maximaler kindlicher Spontaneität."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXRGP89S6JW78GSZNW2",
+          "slug": "se-grenzen-psychologische-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Erziehungspraktiken zählen zur schädlichen psychologischen Kontrolle und verletzen zugleich § 1631 Abs. 2 BGB?",
+          "concept": "Beschämung, Liebesentzug, abwertender Spott und künstliche Schuldgefühle gegenüber dem Kind.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=autoritative-grenzen-gewaltfrei",
+          "materiality": "material",
+          "sample_solution": "Pinquart (2017a/b) zeigt die stärksten ungünstigen Zusammenhänge bei harter und psychologischer Kontrolle; § 1631 Abs. 2 BGB schließt neben körperlichen Bestrafungen ausdrücklich auch seelische Verletzungen und entwürdigende Maßnahmen aus.",
+          "choice_distractors": [
+            {
+              "text": "Das freundliche, aber konsequente Beenden einer Aktivität nach Ablauf der vereinbarten Spielzeit.",
+              "reason": "Verwechselt klare, verlässliche Verhaltenssteuerung mit seelischer Abwertung."
+            },
+            {
+              "text": "Das ruhige, ehrliche Benennen eigener Grenzen in klaren Ich-Botschaften ohne jede Abwertung.",
+              "reason": "Klare Ich-Grenzen ohne Beschämung stärken Orientierung statt zu kontrollieren."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beschämung, Liebesentzug, abwertender Spott und künstliche Schuldgefühle gegenüber dem Kind.",
+              "Das sachliche Ankündigen einer logischen, ruhigen Alltagsregel wie dem Ende der vereinbarten Spielzeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXSAM4BQQD81AA3ER2C",
+          "slug": "se-grenzen-empirie-koerperstrafen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was zeigen die Übersichtsarbeiten von Gershoff & Grogan-Kaylor (2016) sowie Heilmann et al. (2021, The Lancet) zu „leichten Klapsen“?",
+          "concept": "Körperliche Bestrafung hat keinen positiven Langzeiteffekt auf Kooperation und verschärft kindliche Verhaltensprobleme im Zeitverlauf.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=autoritative-grenzen-gewaltfrei",
+          "materiality": "material",
+          "sample_solution": "Gershoff & Grogan-Kaylor (2016; N = 160 927) fanden bei 13 von 17 Outcomes ungünstige Zusammenhänge mit Spanking; Heilmann et al. (2021) bestätigten anhand prospektiver Längsschnittstudien, dass körperliche Strafen Verhaltensprobleme im Verlauf verstärken.",
+          "choice_distractors": [
+            {
+              "text": "Seltene leichte Klapse verbessern dauerhaft die Regelakzeptanz, sofern das Familienklima sonst herzlich ist.",
+              "reason": "Widerspricht den konsistenten negativen Befunden aus beiden Übersichtsarbeiten."
+            },
+            {
+              "text": "Prospektive Studien zeigen weder Vor- noch Nachteile von Klapsen, weshalb nur moralische Gründe dagegensprechen.",
+              "reason": "Unterschätzt die empirisch dokumentierte Verschlechterung kindlicher Verhaltensprobleme im Zeitverlauf."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJXTZP4ZG0D6GYZW2PWQ",
+          "slug": "se-grenzen-schuetteltrauma-risiko",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum ist schon sekundenlanges Schütteln eines Säuglings so lebensgefährlich, und welche klinischen Folgen dokumentiert das NZFH?",
+          "concept": "Der schwere Babykopf schleudert bei schwacher Nackenmuskulatur vor und zurück; 50–70 % behalten schwere Schäden, 10–30 % sterben.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=autoritative-grenzen-gewaltfrei",
+          "materiality": "material",
+          "sample_solution": "Durch das starke Hin- und Herschleudern reißen Blutgefäße und Nervenbahnen im Gehirn. Laut NZFH erleiden 50–70 % der klinisch behandelten Babys schwere bleibende Schäden, 10–30 % sterben, und nur etwa 10–20 % überleben ohne bleibende Beeinträchtigung (ca. 100–200 Klinikfälle/Jahr in D bei hoher Dunkelziffer).",
+          "choice_distractors": [
+            {
+              "text": "Erst wiederholtes minutenlanges Schütteln führt zu Schäden, während kurzes Rütteln im Arm folgenlos bleibt.",
+              "reason": "Verharmlost dramatisch — bereits wenige Sekunden Schütteln können tödliche Hirnblutungen auslösen."
+            },
+            {
+              "text": "Das Risiko betrifft vor allem Kinder über zwei Jahren, sobald sie feste Nackenmuskeln aufgebaut haben.",
+              "reason": "Kehrt das Verletzungsrisiko um: Gerade Säuglinge im 1. Lebensjahr sind anatomisch extrem gefährdet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJXVPE8TB1WMBTZHRPB5",
+      "atom_uri": "urn:zam:atom:01MAEQRJXVPE8TB1WMBTZHRPB5",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-geschwister-konflikte-reparieren",
+      "title": "Konflikte fair moderieren und nach Eskalation ehrlich reparieren",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJXP9F55KD9CC4JYVGFA",
+          "rationale": "Gewalt- und beschämungsfreie Konfliktbegleitung wendet autoritative Führung direkt an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJXW4BY9BAPA90T5E3PK",
+          "slug": "se-konflikt-moderation-geschwister",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Schrittfolge bewährt sich bei einem handgreiflichen Geschwisterstreit besser als die klassische Richterrolle?",
+          "concept": "Zuerst körperliche Sicherheit herstellen, beide Gefühle kurz spiegeln und danach gemeinsam eine konkrete Wiedergutmachung oder Schutzregel finden.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
+          "materiality": "material",
+          "sample_solution": "Die Richterrolle schürt Rivalität; erzwungene Floskeln lehren kein Mitgefühl. Zuerst schützt man den Körper („Stopp — geschubst wird nicht“), sieht beide Perspektiven und leitet zu tätiger Wiedergutmachung und besserer Raumstruktur an.",
+          "choice_distractors": [
+            {
+              "text": "Sofort das ältere Kind bestrafen, weil es altersmäßig immer die volle Verantwortung für jüngere Geschwister trägt.",
+              "reason": "Erzeugt chronische Ungerechtigkeit und verstärkt Eifersucht zwischen Geschwistern."
+            },
+            {
+              "text": "Beide Kinder sofort zu einem schnellen „Entschuldigung“ zwingen, noch bevor der Schreck abgeklungen ist.",
+              "reason": "Erzwungene Floskeln im Affekt ersetzen kein echtes Verstehen und keine Wiedergutmachung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst körperliche Sicherheit herstellen, beide Gefühle kurz spiegeln und danach gemeinsam eine konkrete Wiedergutmachung oder Schutzregel finden.",
+              "Sofort herausfinden, wer angefangen hat, und vor beiden Kindern eine erzwungene Entschuldigung einfordern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXX6RN4TVGZ46Z60VGJ",
+          "slug": "se-konflikt-verhalten-vs-person",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie formulierst du eine Grenze im Konflikt ohne beschämende Rollen-Etiketten?",
+          "concept": "Das konkrete Verhalten klar begrenzen, ohne das Kind pauschal mit einem negativen Stempel abzuwerten.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
+          "materiality": "material",
+          "sample_solution": "Die Trennung von Person und Verhalten hält die Grenze klar und bewahrt Selbstwert und Lernbereitschaft; in der Meta-Analyse von Leijten et al. (2019) gingen sowohl positive Verstärkung als auch klare gewaltfreie Konsequenzen mit stärkeren kurzfristigen Verbesserungen einher (ohne Sondervorteil einzelner Techniken im längeren Follow-up).",
+          "choice_distractors": [
+            {
+              "text": "Mit ironischen Spitznamen die Lage auflockern, damit die Rückmeldung im Alltag nicht zu streng wirkt.",
+              "reason": "Spott und feste Etiketten verfestigen negative Selbstbilder und schämen das Kind."
+            },
+            {
+              "text": "Vor Nachbarn oder Freunden betonen, dass das Kind grundsätzlich nie aufpasst und immer Chaos macht.",
+              "reason": "Öffentliche Beschämung zerstört Vertrauen und verletzt das Recht auf würdevolle Begleitung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das konkrete Verhalten klar begrenzen, ohne das Kind pauschal mit einem negativen Stempel abzuwerten.",
+              "Dem Kind mit einer klaren Charaktereinschätzung zeigen, wie andere seine Art empfinden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJXYARZ813CDK0AWZ9XF",
+          "slug": "se-konflikt-elterliche-reparatur",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du hast dein Kind im Morgenstress angeschrien und willst am Nachmittag ehrlich reparieren. Welche vier Bausteine gehören dazu?",
+          "concept": "Eigenes Verhalten konkret benennen, Verantwortung ohne „Aber“-Schuldumkehr übernehmen, kindliches Erleben anerkennen und einen neuen Plan vereinbaren.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
+          "materiality": "material",
+          "sample_solution": "Als pädagogische Praxisempfehlung für ehrliche elterliche Reparatur gilt: den Vorfall aktiv ansprechen, ungeteilte Verantwortung für den eigenen Ton übernehmen (ohne „… aber du hättest schneller sein können“), dem Gefühl des Kindes Raum geben und eine einfache Struktur fürs nächste Mal klären.",
+          "choice_distractors": [
+            {
+              "text": "Sich entschuldigen, aber sofort klarstellen, dass das Kind durch sein Trödeln den Ausbruch selbst ausgelöst hat.",
+              "reason": "Kehrt die Verantwortung mit einem „Aber“ um und lädt elterliche Selbstregulation auf dem Kind ab."
+            },
+            {
+              "text": "Den Vorfall nicht mehr ansprechen und stattdessen heimlich eine Süßigkeit geben, um nicht an Autorität zu verlieren.",
+              "reason": "Übersieht, dass ehrliches Eingestehen von Fehlern Vertrauen und Vorbildfunktion stärkt statt schwächt."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJXZ0YRVFVNCSGV5RMRY",
+          "slug": "se-konflikt-wiedergutmachung-statt-floskel",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum wirkt eine konkrete, tätige Wiedergutmachung nach einem Kinderkonflikt oft stärker als ein sofort erzwungenes „Sag Entschuldigung“?",
+          "concept": "Das Kind übt aktiv Empathie und Verantwortung durch konkretes Handeln, statt im Affekt eine leere Floskel aufzusagen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
+          "materiality": "material",
+          "sample_solution": "Sobald die erste Erregung abgeklungen ist, helfen konkrete Handlungen (trösten, gemeinsam wieder aufbauen, Bauplatz sichern) Kindern dabei, echte Wirkzusammenhänge und Fairplay zu begreifen.",
+          "choice_distractors": [
+            {
+              "text": "Kinder im Kita- und Grundschulalter können das Wort Entschuldigung sprachlich noch gar nicht richtig verstehen.",
+              "reason": "Unterschätzt das Sprachverständnis — das Problem liegt im Zwang und im Timing im Affekt, nicht am Wort selbst."
+            },
+            {
+              "text": "Geschwisterkonflikte sollten immer vollständig ohne elterliche Begleitung oder körperliche Grenze gelöst werden.",
+              "reason": "Lässt jüngere Kinder schutzlos, wenn körperliche Grenzen überschritten werden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJY0ZJBB9DEFZ0T0Z63K",
+      "atom_uri": "urn:zam:atom:01MAEQRJY0ZJBB9DEFZ0T0Z63K",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-frustration-autonomie-mut",
+      "title": "Frustrationstoleranz stärken und gezieltes Scaffolding im Alltag",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=frustration-autonomie-mut",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQ6SDY2GSZ1H1MH3ET",
+          "rationale": "Scaffolding ergänzt Prozess-Lob und Alltagsbeteiligung um die passende Dosierung von Hilfe."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJY1716BMD0SD23BW73Q",
+          "slug": "se-scaffolding-prinzip-mitte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich gezieltes Scaffolding von „Rasenmäher-Eltern“ und vom Alleinlassen?",
+          "concept": "Scaffolding überbrückt nur den noch zu schweren Teilschritt und lässt dem Kind den lösbaren Rest, statt alles abzunehmen oder zu überfordern.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=frustration-autonomie-mut",
+          "materiality": "material",
+          "sample_solution": "Nach Ryan & Deci (2000) wächst Motivation durch Autonomie, Kompetenzerleben und Verbundenheit: Beim Scaffolding (z. B. Reißverschluss unten einhaken, Kind zieht hoch) gelingt echte Selbstwirksamkeit ohne Überforderung.",
+          "choice_distractors": [
+            {
+              "text": "Eltern lösen schwierige Aufgaben einmal komplett vor, bis das Kind erst Jahre später allein anfängt.",
+              "reason": "Verwechselt schrittweises Gerüstgeben mit dauerhaftem Abnehmen."
+            },
+            {
+              "text": "Eltern greifen grundsätzlich nicht mehr ein, damit Kinder maximale Härte im Umgang mit Rückschlägen lernen.",
+              "reason": "Verwechselt Begleitung mit kaltem Alleinlassen an noch unlösbaren Hürden."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Scaffolding überbrückt nur den noch zu schweren Teilschritt und lässt dem Kind den lösbaren Rest, statt alles abzunehmen oder zu überfordern.",
+              "Scaffolding räumt dem Kind alle kleinen Hindernisse im Voraus aus dem Weg, damit kein Frust entsteht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJY2BSQ25W8P383TDNSH",
+          "slug": "se-scaffolding-frustration-aushalten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie begleitest du kurze, normale Frustration beim Üben (z. B. beim Schreiben oder Klettern) am konstruktivsten?",
+          "concept": "Das Gefühl kurz spiegeln, warm in der Nähe bleiben und die Aufgabe bei Bedarf in einen kleinen, lösbaren ersten Schritt teilen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=frustration-autonomie-mut",
+          "materiality": "material",
+          "sample_solution": "Kleine Frustration ist normale Arbeitstemperatur beim Lernen. Ruhige Präsenz und eine verkleinerte Mini-Etappe stützen die reifenden Exekutiven Funktionen (Diamond 2013), ohne das Erfolgserlebnis wegzunehmen.",
+          "choice_distractors": [
+            {
+              "text": "Frust sofort mit „Stell dich nicht so an, das ist doch kinderleicht!“ wegwischen.",
+              "reason": "Wertet das Erleben des Kindes ab und verknüpft Fehler mit Scham."
+            },
+            {
+              "text": "Das Kind sofort aus der Situation holen und die gesamte Aufgabe rasch selbst fertigstellen.",
+              "reason": "Sendet ungewollt die Botschaft „Allein schaffst du das nicht“."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Gefühl kurz spiegeln, warm in der Nähe bleiben und die Aufgabe bei Bedarf in einen kleinen, lösbaren ersten Schritt teilen.",
+              "Die Aufgabe sofort abnehmen oder abbrechen, sobald das Kind das erste Mal seufzt oder schimpft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJY3A8VAYDKDWV414DHD",
+          "slug": "se-scaffolding-zeitdruck-vs-uebungsfenster",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Vier Minuten vor Abfahrt des Busses will ein 4-jähriges Kind unbedingt allein die Schleife binden. Wie löst du den Konflikt alltagstauglich?",
+          "concept": "Unter akutem Zeitdruck freundlich einen Teil übernehmen, dem Kind eine Mini-Aufgabe lassen und ein entspanntes Übungsfenster am Nachmittag festlegen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=frustration-autonomie-mut",
+          "materiality": "material",
+          "sample_solution": "Realistisches Scaffolding trennt Zeitdruck von Lernfenstern: Morgens z. B. den ersten Knoten selbst machen, das Kind festziehen lassen — und nachmittags fünf entspannte Minuten ohne Hetze fürs Üben reservieren.",
+          "choice_distractors": [
+            {
+              "text": "Lieber den Bus verpassen und jeden Morgen auf vollständigem Selbstbinden bestehen, um konsequent zu bleiben.",
+              "reason": "Erzeugt unnötigen Dauerstress und verwandelt Autonomie in einen Machtkampf."
+            },
+            {
+              "text": "Auch am Wochenende immer alle Schuhe und Jacken selbst schließen, weil das Kind es später in der Schule schon lernt.",
+              "reason": "Verschenkt entspannte Übungsfenster und blockiert Kompetenzerleben im Alltag."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJY4PXT8CB9M8J8RTTT7",
+          "slug": "se-scaffolding-sdt-grundbeduerfnisse",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Welche drei psychologischen Grundbedürfnisse fördern nach Ryan & Deci (2000) intrinsische Motivation und Mut beim Lernen?",
+          "concept": "Autonomie im Handeln, echtes Kompetenzerleben und warme soziale Eingebundenheit.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=frustration-autonomie-mut",
+          "materiality": "material",
+          "sample_solution": "Die Selbstbestimmungstheorie (Ryan & Deci 2000) benennt Autonomie (mitgestalten), Kompetenzerleben (Wirksamkeit spüren) und soziale Eingebundenheit (sicher begleitet sein) als Basis nachhaltiger Lernfreude.",
+          "choice_distractors": [
+            {
+              "text": "Ständiger Leistungsvergleich, Belohnungssternchen und vollständige Fehlervermeidung.",
+              "reason": "Setzt auf extrinsischen Druck statt auf die drei tragenden inneren Grundbedürfnisse."
+            },
+            {
+              "text": "Große Spielzeugmengen, lückenlose Dauer-Animation und pauschales Intelligenz-Lob.",
+              "reason": "Verwechselt Konsum und Eigenschafts-Lob mit Autonomie und echtem Kompetenzerleben."
             }
           ]
         }
@@ -1236,6 +1924,534 @@
             {
               "text": "Das Kind streng zurechtweisen, dass es sich schämen solle, bei so vielen Spielsachen gelangweilt zu sein.",
               "reason": "Beschämt statt das Gefühl zu begleiten und hilft dem Kind nicht in die eigene Initiative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJY51HW25CSAWW7VSKRS",
+      "atom_uri": "urn:zam:atom:01MAEQRJY51HW25CSAWW7VSKRS",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-unfallschutz-wasser-knopfzellen",
+      "title": "Akute Unfallprävention: Stilles Ertrinken, Knopfzellen, Sturz und Verbrühung",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQ5YXFF8EPH4KE6K0K",
+          "rationale": "Akute Gefahrenprävention trennt unsichtbare Lebensgefahren klar von kalkuliertem Risikospiel."
+        },
+        {
+          "atom_id": "01MAEM8FJQ0P50KXT6EPGXRF5G",
+          "rationale": "Bewegung draußen und am Wasser braucht sichere Aufsichts- und Haushaltsregeln."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Kindersicherheit, Unfallprävention & Medienbegleitung (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJY6A0WBXG450ZVDG04B",
+          "slug": "se-unfall-stilles-ertrinken-bag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum bieten Schwimmflügel und ältere Geschwister am Planschbecken oder See laut BAG keinen verlässlichen Schutz vor Ertrinken?",
+          "concept": "Kleine Kinder ertrinken binnen Sekunden völlig lautlos in wenigen Zentimetern Wasser; nur permanente erwachsene Griffnähe schützt zuverlässig.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
+          "materiality": "material",
+          "sample_solution": "Laut BAG Mehr Sicherheit für Kinder ist mehr als jeder fünfte tödliche Kinderunfall ein Ertrinkungsunfall; Auftriebshilfen sind kein zuverlässiger Schutz, ältere Kinder ersetzen keine erwachsene Aufsicht, und Planschbecken werden nach Nutzung sofort geleert.",
+          "choice_distractors": [
+            {
+              "text": "Weil ertrinkende Kleinkinder erst ab einer Wassertiefe von über einem Meter laut um Hilfe rufen.",
+              "reason": "Verkennt beide Kernfakten: Ertrinken passiert lautlos und schon in wenigen Zentimetern Wasser."
+            },
+            {
+              "text": "Weil nur das Seepferdchen-Abzeichen ab 4 Jahren eine erwachsene Wasseraufsicht vollständig entbehrlich macht.",
+              "reason": "Das Seepferdchen belegt erst frühe Wassergewöhnung — aktive Aufsicht bleibt unverzichtbar."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kleine Kinder ertrinken binnen Sekunden völlig lautlos in wenigen Zentimetern Wasser; nur permanente erwachsene Griffnähe schützt zuverlässig.",
+              "Schwimmflügel schützen im flachen Planschbecken sicher, sodass kurze Blickkontakte aus der Küche genügen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJY70G49KX662BBQ5EWH",
+          "slug": "se-unfall-knopfzelle-espghan-bfr",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Eine Lithium-Knopfzelle fehlt aus einem offenen Batteriefach, das Kleinkind wirkt aber noch munter. Wie reagierst du nach BfR und ESPGHAN?",
+          "concept": "Sofort Kinderklinik oder Notaufnahme aufsuchen, bei Notfall 112 wählen und kein Erbrechen auslösen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
+          "materiality": "material",
+          "sample_solution": "Laut BfR gehört jeder Verdacht auf Knopfzellen im Körper (verschluckt, Nase oder Ohr) unverzüglich in die Kinderklinik/Notaufnahme (Notfall 112); ESPGHAN (Mubarak et al. 2021) rät von Erbrechen ab und nennt eine Entfernung aus der Speiseröhre möglichst unter 2 Stunden.",
+          "choice_distractors": [
+            {
+              "text": "Sofort Erbrechen auslösen, damit die Batterie wieder ausgeworfen wird, bevor sie den Magen erreicht.",
+              "reason": "Erbrechen kann die Verätzungs- und Verletzungsgefahr in der Speiseröhre verschlimmern."
+            },
+            {
+              "text": "Erst bei deutlicher Atemnot reagieren und bei munterem Kind ruhig bis zum nächsten Morgen abwarten.",
+              "reason": "Versäumt das kritische Zeitfenster, weil Stromverätzungen oft vor sichtbaren Symptomen entstehen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort Kinderklinik oder Notaufnahme aufsuchen, bei Notfall 112 wählen und kein Erbrechen auslösen.",
+              "Zunächst 24 Stunden beobachten, ob Bauchschmerzen auftreten, und erst dann die Kinderarztpraxis kontaktieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJY8CJW3SKDP53VMR64K",
+          "slug": "se-unfall-sturz-verbruehung-bag",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche zwei einfachen Alltagsregeln entschärfen die häufigsten schweren Sturz- und Verbrühungsunfälle im Säuglings- und Kleinkindalter (BAG)?",
+          "concept": "Am Wickeltisch immer eine Hand am Baby lassen und niemals heiße Getränke mit Kind auf dem Arm tragen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
+          "materiality": "material",
+          "sample_solution": "Stürze stehen laut BAG auf Platz 1 der Kinderunfälle (~125 000 Arztbesuche unter 5 J./Jahr); bei rund 30 000 jährlichen Verbrennungs- und Verbrühungsfällen treffen mehr als zwei Drittel der Verbrühungsunfälle Kleinkinder, Kinder bis 2 Jahre sind Hochrisikogruppe. Konkrete BAG-Maßnahmen wie Treppengitter, Herdschutz und Kabel nach hinten schützen im Alltag gezielt.",
+          "choice_distractors": [
+            {
+              "text": "Bis ein Baby sich erstmals gedreht hat, genügt ein kurzer Schritt zum Telefon ohne Sicherung am Wickeltisch.",
+              "reason": "Das erste Drehen geschieht oft genau im kurzen Moment des Wegschauens."
+            },
+            {
+              "text": "Heißen Kaffee einfach weit nach außen an die Tischkante stellen, damit Kleinkinder ihn nicht direkt sehen.",
+              "reason": "Tischränder und herunterhängende Wasserkocherkabel sind typische Greifzonen für Kleinkinder."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJY9S8VHGHGAYYSQQWWY",
+          "slug": "se-unfall-cochrane-bauliche-sicherung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was belegt der Cochrane-Review von Kendrick et al. (2012) zur häuslichen Sicherheitsaufklärung — und was rät das BIÖG bei Vergiftungsverdacht mit Waschmittel-Caps?",
+          "concept": "Häusliche Aufklärung verbessert nachweislich das Sicherheitsverhalten; bei Vergiftungsverdacht 24/7-Giftnotruf anrufen, kein Erbrechen auslösen, keine Milch.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
+          "materiality": "material",
+          "sample_solution": "Kendrick et al. (2012, Cochrane) zeigen robuste Verbesserungen beim Sicherheitsverhalten (z. B. Treppengitter, sichere Heißwassertemperatur, Reiniger/Medikamente außer Reichweite), bei begrenzten Hinweisen („some evidence“) für Verletzungen insgesamt. Für den Notfall rät das BIÖG („Im Vergiftungsfall handeln“): 24/7-Giftnotruf oder 112 wählen, niemals Erbrechen auslösen und keine Milch geben.",
+          "choice_distractors": [
+            {
+              "text": "Wiederholtes strenges Verbieten ab 18 Monaten ersetzt Treppengitter und verschlossene Reiniger; im Notfall hilft ein Glas warme Milch.",
+              "reason": "Überfordert die Impulskontrolle von Kleinkindern und ignoriert die Cochrane-Evidenz zu Schutzmaßnahmen."
+            },
+            {
+              "text": "Kendrick et al. (2012) bewiesen, dass bunte Waschmittel-Caps durch ihre Folie im Mund geschützt sind und keine Vergiftungsgefahr darstellen.",
+              "reason": "Verkennt die hohe Verwechslungs- und Verätzungsgefahr flüssiger Waschmittel-Caps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJYA7WKSYNDEH74DC00T",
+      "atom_uri": "urn:zam:atom:01MAEQRJYA7WKSYNDEH74DC00T",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-verkehr-vorsorge-notfall",
+      "title": "Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U10), STIKO und Notfallkette",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJY51HW25CSAWW7VSKRS",
+          "rationale": "Verkehrssicherheit, Vorsorge und Notfallnummern ergänzen den häuslichen Unfallschutz."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Kindersicherheit, Unfallprävention & Medienbegleitung (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJYBAKS9E0A754WY77DH",
+          "slug": "se-verkehr-stvo-21-kindersitz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Bis zu welcher Grenze schreibt § 21 Abs. 1a StVO im Pkw zwingend eine amtlich genehmigte Kinderrückhalteeinrichtung vor?",
+          "concept": "Für Kinder bis zum vollendeten 12. Lebensjahr unter 150 cm — im regulären Pkw ohne Kurzstrecken-Ausnahme.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
+          "materiality": "material",
+          "sample_solution": "Nach § 21 Abs. 1a StVO gilt die Kindersitzpflicht bis zum vollendeten 12. Lebensjahr für alle Kinder unter 150 cm auf gegurteten Sitzen — im regulären Pkw ohne Kurzstrecken-Ausnahme. Enge gesetzliche Satz-2-Ausnahmen betreffen nur Kraftomnibusse > 3,5 t, Taxis sowie Kinder ab 3 Jahren auf einer vollen Rückbank, wenn kein weiterer Kindersitz befestigt werden kann.",
+          "choice_distractors": [
+            {
+              "text": "Bis zum 10. Lebensjahr, sofern die Fahrt länger als 2 Kilometer dauert oder über eine Landstraße führt.",
+              "reason": "Erfindet falsche Altersgrenzen und eine nicht existierende Kurzstrecken-Ausnahme."
+            },
+            {
+              "text": "Bis zum 14. Lebensjahr unabhängig von der Körpergröße, selbst wenn das Kind über 160 cm groß ist.",
+              "reason": "Übersieht die kombinierte gesetzliche Grenze (vollendetes 12. Lebensjahr UND kleiner als 150 cm)."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für Kinder bis zum vollendeten 12. Lebensjahr unter 150 cm — im regulären Pkw ohne Kurzstrecken-Ausnahme.",
+              "Nur bis zum 6. Lebensjahr oder auf Fahrten außerhalb geschlossener Ortschaften über 50 km/h."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYCB6R3ZP9JVVS3FVDY",
+          "slug": "se-verkehr-stvo-21a-fahrradhelm",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie ist die Rechtslage beim Fahrradhelm für Kinder in Deutschland nach § 21a Abs. 2 StVO — und worauf achtest du am Spielplatz?",
+          "concept": "Keine gesetzliche Fahrradhelmpflicht in Deutschland, aber dringende Empfehlung — vor dem Klettern abnehmen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
+          "materiality": "material",
+          "sample_solution": "§ 21a Abs. 2 StVO betrifft Krafträder und offene Kraftfahrzeuge > 20 km/h, nicht Fahrräder. Dennoch wird ein passender Fahrradhelm dringend empfohlen — auf Klettergeräten jedoch laut BAG („Richtiges Verhalten auf dem Spielplatz“) wegen Strangulationsgefahr unbedingt abnehmen!",
+          "choice_distractors": [
+            {
+              "text": "In Deutschland gilt für Kinder unter 12 Jahren eine gesetzliche Fahrradhelmpflicht mit Bußgeld nach § 21a StVO.",
+              "reason": "Verwechselt eine dringende Sicherheitsempfehlung mit einer gesetzlichen Pflicht."
+            },
+            {
+              "text": "Ein Fahrradhelm sollte auf dem Spielplatz beim Klettern angelassen werden, um Stürze zusätzlich abzufedern.",
+              "reason": "Übersieht die akute Strangulationsgefahr durch hängenbleibende Helmriemen an Klettergeräten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine gesetzliche Fahrradhelmpflicht in Deutschland, aber dringende Empfehlung — vor dem Klettern abnehmen.",
+              "Gesetzliche Helmpflicht ab 2 Jahren auf allen Fahrrädern und Laufrädern; der Helm sollte beim Klettern aufbleiben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYDKQF38VF0JRKVK4J1",
+          "slug": "se-vorsorge-u1-u9-neue-u10",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Früherkennungsuntersuchungen deckt das Gelbe Heft ab, und was kennzeichnet die vom G-BA neu beschlossene U10?",
+          "concept": "U1–U9 bis 6 Jahre, J1 im Jugendalter sowie die neue G-BA-U10 für 9–10 Jahre nach EBM-Start.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
+          "materiality": "material",
+          "sample_solution": "Der G-BA beschloss am 20. August 2026 die neue U10 für 9–10-Jährige (in Kraft 18. Dezember 2026) zu Übergewicht, Bewegung, digitalem Medienkonsum, psychischem Wohlbefinden, Familienanamnese und Impfberatung (inkl. HPV) sowie die J1-Dokumentation im Gelben Heft; die reguläre Durchführung in Praxen startet nach EBM-Vergütungsbeschluss (binnen 6 Monaten).",
+          "choice_distractors": [
+            {
+              "text": "U1–U9 gelten bis zum 14. Geburtstag; eine U10 existiert ausschließlich als private Selbstzahlerleistung.",
+              "reason": "Verkennt den regulären Zeitraum von U1–U9 (bis 6. Lebensjahr) und den G-BA-Beschluss vom 20. August 2026."
+            },
+            {
+              "text": "Die neue U10 ersetzt den STIKO-Impfkalender und richtet sich an Säuglinge im 10. Lebensmonat.",
+              "reason": "Verwechselt die Altersstufe (9–10 Jahre) und die Rolle des STIKO-Impfkalenders."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJYEXKD4MBZN1QNXJBXN",
+          "slug": "se-notfall-112-116117-giftnotruf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie grenzt du im Ernstfall die drei 24/7-Nummern 112, 116 117 und Giftinformationszentrale sicher voneinander ab?",
+          "concept": "112 bei Lebensgefahr oder Atemnot, 116 117 bei dringender Hilfe ohne Lebensgefahr, Giftnotruf bei Vergiftungsverdacht.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
+          "materiality": "material",
+          "sample_solution": "Alle drei sind rund um die Uhr (24/7) erreichbar: 112 sofort bei Lebensgefahr, Bewusstlosigkeit, Atemnot, schwerem Unfall oder Schüttelverdacht; 116 117 bei dringender ärztlicher Hilfe ohne Lebensgefahr außerhalb der Praxiszeiten; regionale Giftnotrufzentralen (BfR/BIÖG) bei Vergiftungsverdacht — laut BIÖG („Im Vergiftungsfall handeln“) niemals Erbrechen auslösen und keine Milch geben.",
+          "choice_distractors": [
+            {
+              "text": "Bei Atemnot eines Kleinkinds am Sonntagabend zuerst 116 117 anrufen und nur bei längerer Wartezeit die 112 wählen.",
+              "reason": "Verzögert bei akuter Lebensgefahr (Atemnot) den sofortigen Rettungsdienst-Notruf 112."
+            },
+            {
+              "text": "Die bundesweite Nummer 116 117 ist die zentrale Giftnotrufstelle für Haushaltsreiniger, Medikamente und Giftpflanzen.",
+              "reason": "Verwechselt den Ärztlichen Bereitschaftsdienst mit den regionalen Giftinformationszentralen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJYF35926KPVWYRA3TPB",
+      "atom_uri": "urn:zam:atom:01MAEQRJYF35926KPVWYRA3TPB",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-bildschirmzeit-awmf-vorbild",
+      "title": "AWMF S2k 027-075 (0–12 Jahre), Co-Viewing und Schutz vor Technoference",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQENVSN8Y1ZCCAXV2D",
+          "rationale": "Altersdifferenzierte Bildschirmgrenzen knüpfen direkt an die Entwicklungsfenster 0–10 Jahre an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Kindersicherheit, Unfallprävention & Medienbegleitung (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJYGKF9YXW067A4XZ4MY",
+          "slug": "se-medien-awmf-unter-9-konsole-netz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei harten Schutzgrenzen zieht die AWMF-S2k-Leitlinie 027-075 (Empf. 28–29) ausdrücklich für Kinder unter 9 Jahren?",
+          "concept": "Unter 9 Jahren kein freier Internetzugang und keine eigene Spielkonsole; 6–9 J. höchstens 30–45 Min. an einzelnen Tagen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
+          "materiality": "material",
+          "sample_solution": "Empfehlung 27 nennt für 6–9 Jahre höchstens 30–45 Min. an einzelnen Tagen; Empfehlung 28 rät unter 9 Jahren von freiem Internetzugang ab (auch beaufsichtigt), und Empfehlung 29 (Starker Konsens) rät von einer eigenen Spielkonsole ab.",
+          "choice_distractors": [
+            {
+              "text": "Unter 9 Jahren ist freier Internetzugang unbedenklich, solange eine eigene Spielkonsole erst ab dem 12. Geburtstag folgt.",
+              "reason": "Übersieht Empfehlung 28, die freien Internetzugang unter 9 Jahren ausdrücklich ablehnt."
+            },
+            {
+              "text": "Für 6- bis 9-Jährige empfiehlt die AWMF-Leitlinie täglich 45 Minuten unbegleitete Medienzeit allein im eigenen Kinderzimmer.",
+              "reason": "Verwechselt „an einzelnen Tagen“ mit täglich und ignoriert das Co-Viewing-Prinzip."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unter 9 Jahren kein freier Internetzugang und keine eigene Spielkonsole; 6–9 J. höchstens 30–45 Min. an einzelnen Tagen.",
+              "Ab 6 Jahren sind täglich 60 Minuten freie Konsolen- und YouTube-Nutzung im Kinderzimmer unbedenklich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYHF158T8S7ZBQ5KMJX",
+          "slug": "se-medien-awmf-9-12-smartphone",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Richtwerte nennt AWMF S2k 027-075 (Empf. 30–32) für 9- bis 12-Jährige zu Freizeit-Bildschirmzeit, Internet und eigenem Smartphone?",
+          "concept": "Höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 und besser ab 12 Jahren.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
+          "materiality": "material",
+          "sample_solution": "Für 9–12 Jahre öffnet die AWMF-Leitlinie den Rahmen auf höchstens 45–60 Min. täglich bei beaufsichtigtem Internetzugang und empfiehlt das eigene Smartphone (eingeschränkt) frühestens ab 9, besser erst ab 12 Jahren.",
+          "choice_distractors": [
+            {
+              "text": "Bis zum 12. Geburtstag bleiben höchstens 15 Minuten pro Woche und überhaupt kein beaufsichtigter Internetzugang empfohlen.",
+              "reason": "Verwechselt die strengeren Kleinkind-Empfehlungen mit den abgestuften 9–12-Jahre-Richtwerten."
+            },
+            {
+              "text": "Ab dem 9. Geburtstag empfiehlt die Leitlinie pauschal 2 Stunden täglich und uneingeschränkten Zugang zu sozialen Netzwerken.",
+              "reason": "Überträgt Jugend-Richtwerte (12–16/16–18 J.) fälschlich auf 9- bis 12-Jährige."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, eigenes Smartphone frühestens ab 9 und besser ab 12 Jahren.",
+              "Ab dem 9. Geburtstag empfiehlt die Leitlinie uneingeschränkten Internetzugang und ein eigenes Smartphone ohne Zeitgrenze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYJ9CSBD39TA7V323A2",
+          "slug": "se-medien-coviewing-vs-hintergrundtv",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welchen wichtigen Unterschied zu Sprachentwicklung und Wohlbefinden zeigen Madigan et al. (2020) und Orben & Przybylski (2019)?",
+          "concept": "Höhere Bildschirmzeit-Dauer und Hintergrund-TV korrelieren negativ mit Sprache, Co-Viewing positiv; Effekte bei Älteren sind im Mittel klein.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
+          "materiality": "material",
+          "sample_solution": "Die Meta-Analyse von Madigan et al. (2020) fand negative Zusammenhänge zwischen höherer Bildschirmzeit-Dauer bzw. Hintergrund-TV und Sprache, aber positive Zusammenhänge bei guten Inhalten und Co-Viewing; Orben & Przybylski (2019) ordnen pauschale Effekte bei Älteren als sehr klein ein.",
+          "choice_distractors": [
+            {
+              "text": "Jede einzelne Minute Kindersendung schadet der kindlichen Sprachentwicklung gleichermaßen, ganz unabhängig von Alter und Begleitung.",
+              "reason": "Ignoriert den empirischen Unterschied zwischen Hintergrund-TV und gemeinsamem Co-Viewing."
+            },
+            {
+              "text": "Dauerhaftes Hintergrund-Fernsehen beim Familienessen fördert den kindlichen Wortschatz ähnlich stark wie dialogisches Vorlesen.",
+              "reason": "Widerspricht Madigan et al. (2020) und der AWMF-Regel gegen passive Bildschirmnutzung."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJYK5S0Y5489231VC8Q3",
+          "slug": "se-medien-technoference-einordnung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Was bedeutet elterliche „Technoference“ (McDaniel & Radesky 2018), wie ist die Evidenz ehrlich einzuordnen — und was hilft sofort?",
+          "concept": "Häufige Handy-Unterbrechungen hingen mit mehr Unruhe zusammen, Kausalrichtung offen; feste Handy-Parkzonen helfen sofort.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
+          "materiality": "material",
+          "sample_solution": "McDaniel & Radesky (2018; 170 Familien) fanden Assoziationen zwischen elterlicher Technoference (insb. mütterlicher Technoference) und externalisierenden Problemen, betonen aber ausdrücklich die offene kausale Richtung. Praktisch stärken bewusste Handy-Pausen beim Essen, Vorlesen und auf dem Spielplatz Serve-and-Return.",
+          "choice_distractors": [
+            {
+              "text": "Technoference beschreibt rein technische WLAN-Störungen, die Kinder beim gemeinsamen Online-Lernen am Tablet behindern.",
+              "reason": "Verkennt den psychologischen Begriff für elterliche Ablenkung durch digitale Geräte im Kontakt."
+            },
+            {
+              "text": "Die Studie bewies per Experiment, dass ein einziger Blick aufs Eltern-Handy dauerhafte Verhaltensstörungen verursacht.",
+              "reason": "Übertreibt das beobachtende Design — die Autoren halten die kausale Wirkrichtung ausdrücklich offen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEQRJYMZST2XC30BRK12J2Z",
+      "atom_uri": "urn:zam:atom:01MAEQRJYMZST2XC30BRK12J2Z",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-medienregeln-sharenting-schutz",
+      "title": "Mitwachsende Medienregeln, Kinderschutz (§§ 12, 14 JuSchG) und Sharenting (§§ 22, 23 KunstUrhG)",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJYF35926KPVWYRA3TPB",
+          "rationale": "Familienregeln, JuSchG und Sharenting setzen die AWMF-Altersgrenzen im Alltag und Recht um."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Kindersicherheit, Unfallprävention & Medienbegleitung (0–10 Jahre)"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEQRJYN2HK35WY697YM1HG1",
+          "slug": "se-medien-juschg-fsk-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum darf die Kennzeichnung „FSK 0“ (§ 14 JuSchG) nicht als medizinische oder pädagogische Nutzungsempfehlung für Kleinkinder verstanden werden?",
+          "concept": "§ 14 JuSchG prüft gesetzliche Entwicklungsbeeinträchtigung mit fünf Stufen, ersetzt aber nicht 0 Min. unter 3 Jahren.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
+          "materiality": "material",
+          "sample_solution": "§§ 12, 14 JuSchG legen rechtliche Mindestgrenzen für Filme/Spiele (ab 0, 6, 12, 16, keine Jugendfreigabe) plus Deskriptoren (§ 14 Abs. 2a) fest. Eltern prüfen Inhalte trotzdem selbst und beachten unter 3 J. die AWMF-0-Minuten-Regel.",
+          "choice_distractors": [
+            {
+              "text": "FSK-Kennzeichnungen gelten in Deutschland nur für Kinofilme, aber nicht für digitale Spielprogramme oder Bildträger.",
+              "reason": "Übersieht, dass §§ 12 und 14 JuSchG Filme und Spielprogramme (FSK/USK) erfassen."
+            },
+            {
+              "text": "Die Altersstufen nach § 14 JuSchG sind für Familien rechtlich bedeutungslos und bieten keine inhaltlichen Hinweise.",
+              "reason": "Ignoriert die gesetzlichen Altersstufen und die hilfreichen Inhalts-Deskriptoren nach § 14 Abs. 2a JuSchG."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 14 JuSchG prüft gesetzliche Entwicklungsbeeinträchtigung mit fünf Stufen, ersetzt aber nicht 0 Min. unter 3 Jahren.",
+              "„FSK 0“ bestätigt ärztlich, dass ein Film für Säuglinge und Zweijährige förderlich ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYPKR7VJ9ZJDS9W65NK",
+          "slug": "se-medien-sharenting-kunsturhg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie trennst du beim Sharenting die Rechtslage (§§ 22, 23 KunstUrhG) sauber vom pädagogisch-präventiven Schutzgrundsatz?",
+          "concept": "§ 22 KunstUrhG ist eine Einwilligungsnorm; ab ca. 8 Jahren ist meist die Zustimmung von Kind und Eltern nötig, präventiv Fotos besser nicht online stellen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
+          "materiality": "material",
+          "sample_solution": "Nach § 22 KunstUrhG dürfen Bildnisse nur mit Einwilligung verbreitet werden (Ausnahmen § 23, begrenzt durch berechtigte Interessen). Laut SCHAU HIN! entscheiden bis etwa 7 Jahre die Erziehungsberechtigten, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind UND Erziehungsberechtigten nötig; präventiv gehören erkennbare oder intime Kinderbilder nicht online.",
+          "choice_distractors": [
+            {
+              "text": "Bis zum 14. Geburtstag entscheiden Eltern allein über fremde wie eigene Kinderfotos, und § 22 KunstUrhG gilt nur für gewerbliche Werbung.",
+              "reason": "Verletzt direkt das Einwilligungserfordernis nach § 22 KunstUrhG für fremde Kinder."
+            },
+            {
+              "text": "Weil § 22 KunstUrhG kein Totalverbot enthält, brauchen Fotos von 9-Jährigen im öffentlichen Feed weder die Zustimmung des Kindes noch Schutzregeln.",
+              "reason": "Verwechselt rechtliche Mindestgrenze mit dem pädagogisch-präventiven Schutz vor Missbrauch und Kontrollverlust."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "§ 22 KunstUrhG ist eine Einwilligungsnorm; ab ca. 8 Jahren ist meist die Zustimmung von Kind und Eltern nötig, präventiv Fotos besser nicht online stellen.",
+              "§ 22 KunstUrhG verbietet Eltern jedes Foto ihrer eigenen Kinder absolut, erlaubt aber Fotos fremder Kinder im Messenger-Status."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEQRJYQS7S0HW4W7KK8ZMYE",
+          "slug": "se-medien-sharenting-messenger-status",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum zählt laut SCHAU HIN! / jugendschutz.net auch das Teilen von Kinderbildern im WhatsApp-Status zu Sharenting — und was ist die sicherere Alternative?",
+          "concept": "Auch im Messenger-Status drohen Screenshots und Kontrollverlust; sicherer sind ausgewählte Einzelbilder im engen Kreis.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
+          "materiality": "material",
+          "sample_solution": "Sharenting erfasst ausdrücklich auch semi-öffentliche Messenger-Gruppen und Statusmeldungen (WhatsApp, Telegram, Signal). Wer keine Bade-, Kranken-, Wut- oder erkennbaren Kinderbilder in Status-Verteiler stellt und fremde Kinder nie ohne Einwilligung teilt, schützt die Privatsphäre wirksam.",
+          "choice_distractors": [
+            {
+              "text": "Messenger-Statusmeldungen verschwinden nach 24 Stunden spurlos und können deshalb von niemandem dauerhaft gespeichert werden.",
+              "reason": "Übersieht, dass jeder Empfänger binnen Sekunden Screenshots anfertigen und weiterleiten kann."
+            },
+            {
+              "text": "Nur kommerzielles Kid-Fluencing fällt unter Sharenting, während private Familien-Accounts und Statusmeldungen unkritisch sind.",
+              "reason": "SCHAU HIN! grenzt Sharenting ausdrücklich unabhängig von kommerziellen Absichten ab."
+            }
+          ]
+        },
+        {
+          "id": "01MAEQRJYR0MXZWH4Z8C70CC02",
+          "slug": "se-medien-wochenkontingent-fragfinn",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verbinden Eltern ab 9–10 Jahren die AWMF-S2k-Leitlinie mit pädagogischen Werkzeugen von SCHAU HIN!, klicksafe und fragFINN?",
+          "concept": "AWMF-Rahmen über ein vereinbartes Wochenkontingent, fragFINN.de und handyfreie Zonen für Kinder und Eltern umsetzen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
+          "materiality": "material",
+          "sample_solution": "Ab ca. 9–10 Jahren fördern gemeinsam vereinbarte Regeln (Wochenkontingent nach klicksafe/SCHAU HIN!), geprüfte Kindersuchmaschinen (fragFINN.de), gemeinsame Inhaltsgespräche und elterliches Vorbild schrittweise Medienkompetenz ohne täglichen Machtkampf.",
+          "choice_distractors": [
+            {
+              "text": "Eine Jugendschutz-App installieren und anschließend komplett auf Gespräche über Inhalte, Risiken und Zeiten verzichten.",
+              "reason": "SCHAU HIN! und klicksafe betonen, dass technische Filter Begleitung und Absprachen nie ersetzen."
+            },
+            {
+              "text": "Ohne jede Zeitgrenze frei im offenen Internet surfen lassen, damit das Kind ausschließlich durch eigene Fehler lernt.",
+              "reason": "Widerspricht sowohl AWMF Empf. 32 (beaufsichtigter Zugang 9–12 J.) als auch kindgerechtem Medien-Scaffolding."
             }
           ]
         }

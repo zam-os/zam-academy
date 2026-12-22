@@ -1,5 +1,11 @@
 export type Level = 1 | 2;
-export type LabKind = "dev-compass" | "sleep-sids" | "play-leisure";
+export type LabKind =
+  | "dev-compass"
+  | "sleep-sids"
+  | "conflict-coregulation"
+  | "play-leisure"
+  | "child-safety"
+  | "media-awmf";
 export type IconName =
   | "leaf"
   | "drop"
