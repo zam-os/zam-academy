@@ -4,9 +4,9 @@
 - **Paketversion:** `0.0` (8 Lektionen, 4 Hauptlabore, 32 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-traegheit-besiegen-konzept.md](plans/2026-12-22-traegheit-besiegen-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (49 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (50 URLs)
 
-Alle 49 Adressen wurden am 2026-12-22 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse, und der HTML-`<title>` wurde gelesen. Zwei PMC-Seiten (`kroese-2014`, `aeon-2021`) zeigten dem Skript zeitweise eine Bot-Abfrage statt des Titels. Ihre Titel stammen aus einem anderen Abruf am selben Tag.
+Alle 50 Adressen wurden am 2026-12-22 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse, und der HTML-`<title>` wurde gelesen. Zwei PMC-Seiten (`kroese-2014`, `aeon-2021`) zeigten dem Skript zeitweise eine Bot-Abfrage statt des Titels. Ihre Titel stammen aus einem anderen Abruf am selben Tag.
 
 | ID | Live-`<title>` (2026-12-22) | URL |
 | --- | --- | --- |
@@ -59,8 +59,9 @@ Alle 49 Adressen wurden am 2026-12-22 mit `curl -sL -A "Mozilla/5.0"` abgerufen.
 | `harkin-2016` | Does Monitoring Goal Progress Promote Goal Attainment? A Meta-Analysis of the Experimental Evidence. - White Rose Research Online | https://eprints.whiterose.ac.uk/id/eprint/87431/ |
 | `aeon-2021` | Does time management work? A meta-analysis - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745/ |
 | `bisin-hyndman-2020` | Present-Bias, Procrastination and Deadlines in a Field Experiment \| NBER | https://www.nber.org/papers/w19874 |
+| `bianchi-2021` | "Is burnout a depressive condition? A 14-sample meta-analytic and bifac" by Renzo Bianchi, Jay Verkuilen et al. | https://academicworks.cuny.edu/gc_pubs/707/ |
 
-## 2. Studien ohne frei prüfbare Seite (9, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (8, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -68,7 +69,6 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `karabinski-2021`: Karabinski, T. et al. (2021): Interventions for improving psychological detachment from work. Journal of Occupational Health Psychology 26(3), 224–242. DOI 10.1037/ocp0000280
 - `loy-2013`: Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266
 - `steel-2007`: Steel, P. (2007): The nature of procrastination. Psychological Bulletin 133(1), 65–94. DOI 10.1037/0033-2909.133.1.65
-- `bianchi-2021`: Bianchi, R. et al. (2021): Is Burnout a Depressive Condition? Clinical Psychological Science 9(4), 579–597. DOI 10.1177/2167702620979597
 - `horne-1996`: Horne, J. A. & Reyner, L. A. (1996): Counteracting driver sleepiness. Psychophysiology 33(3), 306–309. DOI 10.1111/j.1469-8986.1996.tb00428.x
 - `dalton-2012`: Dalton, A. N. & Spiller, S. A. (2012): Too Much of a Good Thing: The Benefits of Implementation Intentions Depend on the Number of Goals. Journal of Consumer Research 39(3), 600–614. DOI 10.1086/664500
 - `buehler-1994`: Buehler, R., Griffin, D. & Ross, M. (1994): Exploring the “planning fallacy”. Journal of Personality and Social Psychology 67(3), 366–381. DOI 10.1037/0022-3514.67.3.366
@@ -85,6 +85,8 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 ## 4. Abweichungen vom Konzept
 
 - **Zusätzlich verwendet:** Barham 2023 (Schläfrigkeit und Ermüdung), Trudel 2025 (Langeweile), Scullin 2018 (Aufschreiben vor dem Schlafen), Hahn 2011 (Erholungstraining), Thomas & König 2018 (Zeitschätzung), Bisin & Hyndman 2020 (Fristen im Feldversuch). Alle sechs haben eine frei lesbare Seite.
+- **Bianchi 2021** (Burnout und Depression): Verlinkt ist die Seite der Arbeit im Repositorium der City University of New York mit dem Abstract, weil die Verlagsseite Skripte abweist. Die Korrelation von 0,80 gilt der Erschöpfung, nicht einem Burnout-Gesamtwert.
+- **Wender 2022** (Training und Ermüdung): Der Wert g = −0,374 beruht auf 37 von 172 Effektschätzungen. Die übrigen betreffen Energie und Vitalität. Die Zahl von 81 Studien gilt der ganzen Auswertung; das Konzept wurde an dieser Stelle berichtigt.
 - **Hyndman & Bisin 2026** (Wiederholungsstudie zu Zwischenfristen): Die freie Fassung bei PMC ist noch gesperrt. Die Arbeit steht nur mit DOI in der App; verlinkt ist das NBER-Papier von Bisin & Hyndman.
 - **Ekers 2014** (Verhaltensaktivierung): Die Seite ließ sich nicht prüfen. Die Arbeit wird nicht verwendet.
 

@@ -89,6 +89,15 @@ describe("Hauptlabor 1a: Erholungs-Modell", () => {
       }
       if (harms > 0) expect(["tips", "shaky"], at).toContain(ev.result);
       if (harms > 0 && state.day !== "calm") expect(ev.result, at).toBe("tips");
+      // A single harmful choice on a calm day is named; without one, something helpful is missing.
+      if (state.day === "calm" && ev.result === "shaky") {
+        const harmful = ev.rows.find((r) => r.option!.direction === "harms");
+        expect(ev.summary, at).toBe(
+          harmful
+            ? `Eine Wahl schadet: „${harmful.option!.short}“. Tausche sie aus.`
+            : "Es schadet nichts Entscheidendes, aber es fehlt noch etwas, das hilft.",
+        );
+      }
       // The paradox: the same evening is never judged better after a stressful day than after a calm one.
       const [calm, busy, lasting] = DAYS.map((d) => rank[evaluateRecovery({ ...state, day: d.id }).result]);
       expect(busy!, at).toBeLessThanOrEqual(calm!);

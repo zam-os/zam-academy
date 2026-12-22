@@ -416,6 +416,13 @@ export const SOURCES: readonly SourceRef[] = [
       "Bisin, A. & Hyndman, K. (2020): Present-bias, procrastination and deadlines in a field experiment. Games and Economic Behavior 119, 339–357. DOI 10.1016/j.geb.2019.11.010 (Arbeitspapier beim NBER)",
     url: "https://www.nber.org/papers/w19874",
   },
+  {
+    id: "bianchi-2021",
+    short: "Bianchi 2021",
+    label:
+      "Bianchi, R. et al. (2021): Is Burnout a Depressive Condition? Clinical Psychological Science 9(4), 579–597. DOI 10.1177/2167702620979597",
+    url: "https://academicworks.cuny.edu/gc_pubs/707/",
+  },
 ];
 
 /** Cited with their DOI as text: no freely readable page could be checked for them. */
@@ -443,12 +450,6 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     short: "Steel 2007",
     label:
       "Steel, P. (2007): The nature of procrastination. Psychological Bulletin 133(1), 65–94. DOI 10.1037/0033-2909.133.1.65",
-  },
-  {
-    id: "bianchi-2021",
-    short: "Bianchi 2021",
-    label:
-      "Bianchi, R. et al. (2021): Is Burnout a Depressive Condition? Clinical Psychological Science 9(4), 579–597. DOI 10.1177/2167702620979597",
   },
   {
     id: "horne-1996",

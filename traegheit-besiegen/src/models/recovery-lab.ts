@@ -232,6 +232,7 @@ export function evaluateRecovery(state: RecoveryState) {
   const onCalmDay = recoveryResult({ ...state, day: "calm" });
   const paradox = state.day === "busy" && result === "shaky" && onCalmDay === "stable";
   const missing = rows.filter((r) => !r.option).length;
+  const harmful = rows.find((r) => r.option?.direction === "harms");
 
   const summary: Record<RecoveryResult, string> = {
     open: `Noch ${missing} ${missing === 1 ? "Entscheidung" : "Entscheidungen"} offen.`,
@@ -240,7 +241,9 @@ export function evaluateRecovery(state: RecoveryState) {
       ? "Nach einem ruhigen Tag hätte dieser Abend gereicht, nach dem stressigen reicht er nicht."
       : state.day === "lasting" && state.load !== "drop"
         ? "Der Abend trägt noch nicht, und die Last bleibt hoch."
-        : "Es schadet nichts Entscheidendes, aber es fehlt noch etwas, das hilft.",
+        : harmful
+          ? `Eine Wahl schadet: „${harmful.option!.short}“. Tausche sie aus.`
+          : "Es schadet nichts Entscheidendes, aber es fehlt noch etwas, das hilft.",
     relief: "Der Abend ist gut, die Last bleibt aber zu hoch. Alex ist nur kurz entlastet.",
     stable: "Der nächste Tag beginnt mit mehr Kraft. Der Kreislauf ist unterbrochen.",
   };

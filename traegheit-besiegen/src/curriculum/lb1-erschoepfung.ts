@@ -181,7 +181,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         text: "Körperliche Ermüdung spürst du in den Muskeln: Arme und Beine sind schwer, der Kopf kann klar sein. Passend sind Ausruhen, Essen und Trinken. Auf Dauer macht regelmäßige Bewegung im Schnitt weniger müde. Eine Ausnahme ist wichtig: Werden deine Beschwerden nach Anstrengung länger schlechter, überanstrenge dich nicht und lass das abklären.",
         claims: [
           {
-            statement: "Training über mehrere Wochen verringert Ermüdung etwas (g = −0,374 in 81 Studien).",
+            statement: "Training über mehrere Wochen verringert Ermüdung etwas (g = −0,374 aus 37 Effektschätzungen).",
             kind: "experiment",
             refs: ["wender-2022"],
           },
@@ -497,9 +497,14 @@ export const LB1_LESSONS: readonly Lesson[] = [
         text: "„Das ist nur Burnout“ ist ein riskanter Satz. Burnout und Depression ähneln sich stark, und so kann eine Depression übersehen werden. Das ist wichtig, weil eine Auszeit bei reiner Überlastung helfen kann, bei einer Depression aber eine Behandlung nötig ist.",
         claims: [
           {
-            statement: "Burnout-Werte und depressive Beschwerden hängen eng zusammen (r = 0,80 in 14 Stichproben).",
+            statement: "Eine Depression kann für ein Burnout gehalten werden, braucht aber andere Hilfe.",
+            kind: "recommendation",
+            refs: ["iqwig-burnout"],
+          },
+          {
+            statement: "Die Erschöpfung beim Burnout hängt eng mit depressiven Beschwerden zusammen (messfehlerbereinigt r = 0,80 in 14 Stichproben).",
             kind: "association",
-            refs: ["iqwig-burnout", "bianchi-2021"],
+            refs: ["bianchi-2021"],
           },
         ],
       },
@@ -558,7 +563,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         {
           text: "Alex merkt auf der Autobahn, dass die Augen für einen Moment zugefallen sind.",
           target: 1,
-          feedback: "Beim nächsten sicheren Halt raus und 10 bis 20 Minuten schlafen.",
+          feedback: "Sofort an einer sicheren Stelle anhalten und 10 bis 20 Minuten schlafen.",
         },
         {
           text: "Kim ist seit sechs Wochen müde, ohne dass es dafür eine Erklärung gibt.",

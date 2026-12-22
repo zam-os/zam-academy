@@ -16,6 +16,7 @@ import {
 import { FIGURES, renderFigure } from "../src/figures";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
+import { FRICTION_TASKS } from "../src/models/friction-lab";
 import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
 import {
   completion,
@@ -239,6 +240,19 @@ describe("safety and honesty of the content", () => {
       expect(h.url).toMatch(/^https:\/\//);
     }
     expect(HELPLINES[0]!.contact).toBe("112");
+  });
+
+  it("says what each cited figure measures and never advises waiting for the next stop", () => {
+    const statements = LESSONS.flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
+    const bianchi = statements.find((c) => c.refs.includes("bianchi-2021"))!;
+    expect(bianchi.statement).toMatch(/^Die Erschöpfung beim Burnout .*r = 0,80/);
+    const training = statements.find((c) => c.statement.includes("0,374"))!;
+    expect(training.statement).toContain("37 Effektschätzungen");
+    const nodding = findLesson("warnzeichen-und-hilfe")!.workshop.entries.find((e) => e.text.includes("Autobahn"))!;
+    expect(nodding.feedback).toMatch(/^Sofort an einer sicheren Stelle anhalten/);
+    const row = coverage.rows.find((r) => r.evidence.includes("Hauptlabor 2a"))!;
+    expect(FRICTION_TASKS).toHaveLength(2);
+    expect(row.evidence).toContain("Startschwellen-Werkstatt mit zwei Aufgaben");
   });
 
   it("separates tiredness while driving, long fatigue and worsening after exertion", () => {
