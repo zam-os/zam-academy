@@ -264,6 +264,7 @@ describe("safety and honesty of the content", () => {
     const gaming = textOf("serien-spiele-schlusspunkt");
     expect(gaming).toMatch(/Kontrolle über das Spielen fehlt.*verdrängt.*trotz Schäden.*deutlich darunter leiden.*in der Regel über mindestens zwölf Monate/s);
     expect(findLesson("serien-spiele-schlusspunkt")!.safetyNotes![0]!.body).toMatch(/klären Fachleute/);
+    for (const [, months] of `${everything} ${JSON.stringify([TERMS, cell])}`.matchAll(/mindestens (\S+) Monate/g)) expect(months).toBe("zwölf");
 
     const [stop] = findLesson("bewegung-natur")!.safetyNotes!.map((n) => n.body);
     expectInOrder(stop!, ["in der Brust", "Atemnot", "Hör auf", "112", "schone dich", "Hausarztpraxis"]);

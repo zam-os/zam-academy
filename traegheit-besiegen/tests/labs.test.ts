@@ -493,6 +493,19 @@ const MIX_STATES: MixState[] = MIX_PERSONS.flatMap((p) =>
 describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
   const minutesOf = (s: MixState) => MIX_BLOCKS.filter((b) => s[b.id]).reduce((sum, b) => sum + b.minutes, 0);
 
+  it("keeps the example values and experiences of the eight blocks", () => {
+    expect(MIX_BLOCKS.map((b) => [b.id, b.minutes, b.effort, b.quiet, b.gives.join("+")])).toEqual([
+      ["tea", 15, 0, true, "relaxation"],
+      ["episode", 30, 0, true, "detachment+relaxation"],
+      ["walk", 20, 1, false, "detachment+relaxation"],
+      ["call", 20, 1, false, "detachment"],
+      ["guitar", 30, 1, false, "mastery"],
+      ["cook", 45, 2, false, "detachment+mastery"],
+      ["sport", 90, 3, false, "detachment+mastery"],
+      ["mails", 30, 2, false, ""],
+    ]);
+  });
+
   it("starts empty: no experience, no verdict and no goal", () => {
     const ev = evaluateMix(MIX_INITIAL);
     expect([ev.result, ev.minutes, ev.given.size]).toEqual(["open", 0, 0]);
