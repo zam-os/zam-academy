@@ -25,6 +25,25 @@ function badge(cx: number, cy: number, num: number, fill: string): string {
   return `<circle cx="${cx}" cy="${cy}" r="13" fill="${fill}"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" class="svg-badge-num">${num}</text>`;
 }
 
+/** Simple person glyph: head and rounded shoulders, `h` is the total height, (x, y) the feet centre. */
+export function person(x: number, y: number, h: number, fill: string): string {
+  const r = h * 0.2;
+  const w = h * 0.3;
+  const shoulder = y - h + r * 2 + 2;
+  return `<circle cx="${x}" cy="${y - h + r}" r="${r}" fill="${fill}"/><path d="M${x - w} ${y}V${shoulder + w}a${w} ${w} 0 0 1 ${2 * w} 0V${y}Z" fill="${fill}"/>`;
+}
+
+/** Opaque pill on a scale pan, (x, y) is its top centre. */
+function brPill(x: number, y: number, text: string, color: string): string {
+  return `<rect x="${x - 58}" y="${y}" width="116" height="20" rx="5" fill="var(--surface)"/><rect x="${x - 58}" y="${y}" width="116" height="20" rx="5" fill="${color}" opacity="0.24"/><text x="${x}" y="${y + 14}" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${text}</text>`;
+}
+
+/** Simple house glyph, (x, y) is the bottom centre, `w` the wall width. */
+export function house(x: number, y: number, w: number, fill: string): string {
+  const h = w * 0.62;
+  return `<path d="M${x - w / 2 - 5} ${y - h}L${x} ${y - h - w * 0.45}L${x + w / 2 + 5} ${y - h}Z" fill="${fill}"/><rect x="${x - w / 2}" y="${y - h}" width="${w}" height="${h}" fill="${fill}" opacity="0.45"/><rect x="${x - w * 0.11}" y="${y - h * 0.58}" width="${w * 0.22}" height="${h * 0.58}" class="svg-card"/>`;
+}
+
 export const FIGURES: Readonly<Record<string, FigureDef>> = {
   "serve-return-repair": {
     id: "serve-return-repair",
@@ -1084,6 +1103,412 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kein Status / fremde Kinder</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Sharenting-Schutz</text>
         <text x="591" y="201" text-anchor="middle" class="svg-sub">Recht + Schutzgrundsatz</text>
+      </g>
+    </svg>`,
+  },
+  "contact-bridges": {
+    id: "contact-bridges",
+    title: "Die Kontaktbrücke: vom fremden Gesicht zur kleinen Verabredung",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliges Schaubild: gleicher Ort, Wiedersehen an festen Tagen und eine kleine konkrete Einladung.",
+    parts: [
+      {
+        id: "same-place",
+        label: "1 · Gleicher Ort",
+        subtitle: "Spielplatz, Treff oder Bibliothek",
+        detail:
+          "Offene Treffs sind kostenfrei und in der Regel ohne Anmeldung (NZFH). Auch Spielplatz, Bibliothek oder Mehrgenerationenhaus eignen sich. Wichtig ist, dass der Ort ohnehin in deinen Alltag passt.",
+      },
+      {
+        id: "meet-again",
+        label: "2 · Wiedersehen",
+        subtitle: "Feste Tage statt Zufall",
+        detail:
+          "Wer am selben Wochentag wiederkommt, trifft dieselben Menschen. In festen Eltern-Kind-Gruppen ist das eingebaut: Dieselben Familien sehen sich über mehrere Wochen (NZFH).",
+      },
+      {
+        id: "small-invite",
+        label: "3 · Kleine Einladung",
+        subtitle: "Ort, Zeit und Ende nennen",
+        detail:
+          "Eine Stunde, nichts vorbereiten, auch in einer unaufgeräumten Wohnung: Je kleiner die Einladung, desto leichter fällt ein Ja. Das ist eine Praxisempfehlung, kein Studienergebnis.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["contact-bridges"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("contact-bridges", 0, sel, "1. Gleicher Ort: Spielplatz, Treff oder Bibliothek", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="222" y="58" text-anchor="end" class="svg-sub-tiny">Ihr seht euch</text>
+        <line x1="42" y1="160" x2="216" y2="160" stroke="var(--line)" stroke-width="3"/>
+        <circle cx="129" cy="104" r="20" fill="var(--success)" opacity="0.4"/><rect x="126" y="122" width="6" height="38" fill="var(--viz-b)"/>
+        ${person(66, 158, 52, "var(--viz-a)")}${person(92, 158, 30, "var(--viz-a)")}
+        ${person(194, 158, 52, "var(--viz-c)")}${person(168, 158, 28, "var(--viz-c)")}
+        <path d="M70 92Q129 62 190 92" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 6"/>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Gleicher Ort</text>
+        <text x="129" y="207" text-anchor="middle" class="svg-sub">0 €, ohne Verabredung</text>
+      </g>
+      <g ${hotspot("contact-bridges", 1, sel, "2. Wiedersehen an festen Tagen", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="453" y="58" text-anchor="end" class="svg-sub-tiny">3 × Mittwoch</text>
+        ${[0, 1, 2]
+          .map(
+            (i) =>
+              `<rect x="${276 + i * 60}" y="74" width="48" height="34" rx="6" fill="var(--viz-b)" opacity="${0.22 + i * 0.16}"/><text x="${300 + i * 60}" y="95" text-anchor="middle" class="svg-small-strong">Mi ✓</text>`,
+          )
+          .join("")}
+        <line x1="273" y1="160" x2="447" y2="160" stroke="var(--line)" stroke-width="3"/>
+        ${person(330, 158, 42, "var(--viz-a)")}${person(390, 158, 42, "var(--viz-c)")}
+        <line x1="344" y1="140" x2="376" y2="140" stroke="var(--viz-b)" stroke-width="4"/>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">Wiedersehen</text>
+        <text x="360" y="207" text-anchor="middle" class="svg-sub">Gesichter werden vertraut</text>
+      </g>
+      <g ${hotspot("contact-bridges", 2, sel, "3. Kleine konkrete Einladung", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="684" y="58" text-anchor="end" class="svg-sub-tiny">Klein &amp; konkret</text>
+        ${house(560, 160, 62, "var(--viz-c)")}
+        ${person(624, 158, 46, "var(--viz-a)")}${person(652, 158, 28, "var(--viz-a)")}
+        <rect x="598" y="70" width="84" height="32" rx="9" fill="var(--viz-c)" opacity="0.2"/><path d="M626 101l-4 9 14-9Z" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="640" y="90" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Sa, 1 Stunde?</text>
+        <line x1="504" y1="160" x2="678" y2="160" stroke="var(--line)" stroke-width="3"/>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Kleine Einladung</text>
+        <text x="591" y="207" text-anchor="middle" class="svg-sub">Ort, Zeit, klares Ende</text>
+      </g>
+    </svg>`,
+  },
+  "friendship-steps": {
+    id: "friendship-steps",
+    title: "Wie Kinderfreundschaften wachsen: drei Schritte im eigenen Tempo",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur sozialen Entwicklung: nebeneinander spielen, erste Freundschaften ab etwa drei Jahren und Perspektivwechsel gegen Ende des vierten Lebensjahres.",
+    parts: [
+      {
+        id: "parallel",
+        label: "1 · Nebeneinander",
+        subtitle: "Mit etwa 1–2 Jahren",
+        detail:
+          "Kinder spielen meist noch jedes für sich und beobachten sich dabei aufmerksam (BIÖG). Schubsen um ein Spielzeug ist in diesem Alter normal, weil sie sich noch nicht in andere hineinversetzen können.",
+      },
+      {
+        id: "first-friends",
+        label: "2 · Erste Freunde",
+        subtitle: "Ab etwa 3 Jahren",
+        detail:
+          "Kinder knüpfen in der Regel selbst Kontakt und schließen erste, oft kurzlebige Freundschaften (BIÖG). Streit gehört dazu: möglichst selbst lösen lassen und bei Schlägen, Tränen oder Überforderung eingreifen.",
+      },
+      {
+        id: "perspective",
+        label: "3 · Andere verstehen",
+        subtitle: "Gegen Ende des 4. Lebensjahres",
+        detail:
+          "Kinder können sich erstmals vorstellen, dass andere etwas anders fühlen und denken. Freundschaften können Monate oder Jahre halten (BIÖG). Alle Altersangaben sind Orientierung und keine Prüfung.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["friendship-steps"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("friendship-steps", 0, sel, "1. Nebeneinander spielen mit etwa ein bis zwei Jahren", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="222" y="58" text-anchor="end" class="svg-sub-tiny">etwa 1–2 Jahre</text>
+        <line x1="42" y1="160" x2="216" y2="160" stroke="var(--line)" stroke-width="3"/>
+        ${person(86, 158, 40, "var(--viz-a)")}${person(172, 158, 40, "var(--viz-c)")}
+        <path d="M46 160a14 14 0 0 1 28 0Z" fill="var(--viz-b)" opacity="0.6"/><path d="M184 160a14 14 0 0 1 28 0Z" fill="var(--viz-b)" opacity="0.6"/>
+        <path d="M94 124L164 124" stroke="var(--muted)" stroke-width="2" stroke-dasharray="3 6"/>
+        <text x="129" y="92" text-anchor="middle" class="svg-sub-tiny">jedes für sich,</text><text x="129" y="106" text-anchor="middle" class="svg-sub-tiny">Blick zum anderen</text>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Nebeneinander</text>
+        <text x="129" y="207" text-anchor="middle" class="svg-sub">beobachten &amp; nachahmen</text>
+      </g>
+      <g ${hotspot("friendship-steps", 1, sel, "2. Erste Freundschaften ab etwa drei Jahren", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="453" y="58" text-anchor="end" class="svg-sub-tiny">ab etwa 3 Jahren</text>
+        <line x1="273" y1="160" x2="447" y2="160" stroke="var(--line)" stroke-width="3"/>
+        ${person(320, 158, 46, "var(--viz-a)")}${person(400, 158, 46, "var(--viz-c)")}
+        <path d="M340 160v-14h12v-12h16v12h12v14Z" fill="var(--viz-b)" opacity="0.75"/>
+        <path d="M328 104Q360 82 392 104" fill="none" stroke="var(--viz-b)" stroke-width="3"/>
+        <text x="360" y="84" text-anchor="middle" class="svg-sub-tiny" font-weight="600">„Bauen wir was?“</text>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">Erste Freunde</text>
+        <text x="360" y="207" text-anchor="middle" class="svg-sub">oft noch kurzlebig</text>
+      </g>
+      <g ${hotspot("friendship-steps", 2, sel, "3. Andere verstehen gegen Ende des vierten Lebensjahres", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="684" y="58" text-anchor="end" class="svg-sub-tiny">gegen Ende des 4. Lj.</text>
+        <line x1="504" y1="160" x2="678" y2="160" stroke="var(--line)" stroke-width="3"/>
+        ${person(552, 158, 52, "var(--viz-a)")}${person(630, 158, 52, "var(--viz-c)")}
+        <line x1="568" y1="134" x2="614" y2="134" stroke="var(--viz-b)" stroke-width="4"/>
+        <rect x="504" y="70" width="174" height="26" rx="8" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="87" text-anchor="middle" class="svg-sub-tiny" font-weight="600">„Du bist traurig, oder?“</text>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Andere verstehen</text>
+        <text x="591" y="207" text-anchor="middle" class="svg-sub">Freundschaft hält länger</text>
+      </g>
+    </svg>`,
+  },
+  "family-ritual-planner": {
+    id: "family-ritual-planner",
+    title: "Ritualplaner: einmal klären, dann trägt es sich selbst",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliger Ritualplaner: fester Termin im Monatskalender, wandernde Aufsicht zwischen drei Familien und Notfallkarte für den Abhol-Tausch.",
+    parts: [
+      {
+        id: "rhythm",
+        label: "1 · Fester Rhythmus",
+        subtitle: "Gleicher Tag, gleicher Ort",
+        detail:
+          "Ein fester Termin spart Entscheidungen. Alle bringen ihr eigenes Vesper mit, das Treffen kostet 0 € und findet auch statt, wenn eine Familie fehlt (Praxisempfehlung).",
+      },
+      {
+        id: "rotation",
+        label: "2 · Aufgaben wandern",
+        subtitle: "Eine Person schaut, andere haben Pause",
+        detail:
+          "„Ich schaue jetzt“ macht klar, wer die Aufsicht hat. An Wasser, an Straßen und bei sehr kleinen Kindern bleibt jede Familie zusätzlich bei ihrem Kind.",
+      },
+      {
+        id: "handover",
+        label: "3 · Sichere Übergabe",
+        subtitle: "Notfallkarte vor dem ersten Abholtag",
+        detail:
+          "Telefonnummern, Allergien, Abholberechtigung und passender Kindersitz gehören vor den ersten Tausch. Im normalen Pkw gilt die Kindersitzpflicht auch auf kurzen Wegen (§ 21 Abs. 1a StVO).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["family-ritual-planner"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("family-ritual-planner", 0, sel, "1. Fester Rhythmus im Monatskalender", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="222" y="58" text-anchor="end" class="svg-sub-tiny">2. Samstag im Monat</text>
+        ${["M", "D", "M", "D", "F", "S", "S"]
+          .map((d, i) => `<text x="${60 + i * 23}" y="82" text-anchor="middle" class="svg-sub-tiny">${d}</text>`)
+          .join("")}
+        ${Array.from({ length: 28 }, (_, i) => {
+          const hit = i === 12;
+          return `<rect x="${50 + (i % 7) * 23}" y="${88 + Math.floor(i / 7) * 19}" width="20" height="16" rx="3" ${hit ? 'fill="var(--viz-a)"' : 'class="svg-track"'}/>`;
+        }).join("")}
+        <text x="175" y="119" text-anchor="middle" class="svg-badge-num">✓</text>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Fester Rhythmus</text>
+        <text x="129" y="207" text-anchor="middle" class="svg-sub">0 €, wenig Absprache</text>
+      </g>
+      <g ${hotspot("family-ritual-planner", 1, sel, "2. Aufsicht wandert zwischen den Familien", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="453" y="58" text-anchor="end" class="svg-sub-tiny">Aufsicht wandert</text>
+        <path d="M384 78Q404 90 404 118M378 160Q360 168 342 160M316 118Q316 90 336 78" fill="none" stroke="var(--viz-b)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M398 114h12l-6 9ZM346 154v12l-9 -6ZM332 74l9 1 -5 8Z" fill="var(--viz-b)"/>
+        ${house(360, 92, 26, "var(--viz-a)")}${house(322, 156, 26, "var(--viz-b)")}${house(398, 156, 26, "var(--viz-c)")}
+        <text x="360" y="118" text-anchor="middle" class="svg-sub-tiny">„Ich schaue</text><text x="360" y="131" text-anchor="middle" class="svg-sub-tiny">jetzt.“</text>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">Aufgaben wandern</text>
+        <text x="360" y="207" text-anchor="middle" class="svg-sub">echte Pause für andere</text>
+      </g>
+      <g ${hotspot("family-ritual-planner", 2, sel, "3. Sichere Übergabe mit Notfallkarte", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="684" y="58" text-anchor="end" class="svg-sub-tiny">vor dem 1. Abholtag</text>
+        <rect x="512" y="70" width="158" height="96" rx="8" fill="var(--viz-c)" opacity="0.14"/><rect x="512" y="70" width="158" height="20" rx="8" fill="var(--viz-c)" opacity="0.4"/>
+        <text x="591" y="84" text-anchor="middle" class="svg-sub-tiny" font-weight="600">NOTFALLKARTE</text>
+        <text x="522" y="106" class="svg-sub-tiny">✓ 2 Telefonnummern</text><text x="522" y="122" class="svg-sub-tiny">✓ Allergien, Medikamente</text><text x="522" y="138" class="svg-sub-tiny">✓ Kindersitz passt</text><text x="522" y="154" class="svg-sub-tiny">✓ 112 · 116 117</text>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Sichere Übergabe</text>
+        <text x="591" y="207" text-anchor="middle" class="svg-sub">erst klären, dann abholen</text>
+      </g>
+    </svg>`,
+  },
+  "coparenting-bridge": {
+    id: "coparenting-bridge",
+    title: "Eltern-Team: Brücke zwischen Erwachsenen, Schutzraum fürs Kind",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Co-Parenting: Absprachen zwischen einem oder zwei Haushalten, Schutzraum für das Kind bei Konflikten und Beratungswege.",
+    parts: [
+      {
+        id: "agreements",
+        label: "1 · Absprechen",
+        subtitle: "Klare Zuständigkeit, freie Zeit für alle",
+        detail:
+          "Ein kurzes Wochengespräch klärt, wer was vollständig übernimmt und wann jede Person frei hat. Das geht in einem Haushalt, in zweien oder mit verlässlichen Menschen aus deinem Netz.",
+      },
+      {
+        id: "shielding",
+        label: "2 · Kind heraushalten",
+        subtitle: "Kein Bote, keine Abwertung",
+        detail:
+          "Konflikte klären Erwachsene direkt miteinander. § 1684 Abs. 2 BGB verpflichtet Eltern, alles zu unterlassen, was das Verhältnis des Kindes zum anderen Elternteil beeinträchtigt.",
+      },
+      {
+        id: "support",
+        label: "3 · Hilfe holen",
+        subtitle: "Beratung ist ein Recht, Schutz geht vor",
+        detail:
+          "§ 17 SGB VIII gibt Müttern und Vätern Anspruch auf Beratung bei Partnerschaft, Trennung und Scheidung, § 18 denen, die allein für ein Kind sorgen. Bei akuter Gewalt gilt 110; 116 016 ist rund um die Uhr besetzt.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["coparenting-bridge"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("coparenting-bridge", 0, sel, "1. Absprechen in einem oder zwei Haushalten", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="222" y="58" text-anchor="end" class="svg-sub-tiny">ein Haus oder zwei</text>
+        ${house(72, 160, 46, "var(--viz-a)")}${house(186, 160, 46, "var(--viz-c)")}
+        <path d="M98 150Q129 120 160 150" fill="none" stroke="var(--viz-b)" stroke-width="5"/>
+        <line x1="112" y1="138" x2="112" y2="158" stroke="var(--viz-b)" stroke-width="2"/><line x1="146" y1="138" x2="146" y2="158" stroke="var(--viz-b)" stroke-width="2"/>
+        <rect x="88" y="72" width="82" height="26" rx="8" fill="var(--viz-a)" opacity="0.18"/>
+        <text x="129" y="89" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Wer? Wann?</text>
+        <line x1="42" y1="160" x2="216" y2="160" stroke="var(--line)" stroke-width="3"/>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Absprechen</text>
+        <text x="129" y="207" text-anchor="middle" class="svg-sub">sichtbar &amp; fair geteilt</text>
+      </g>
+      <g ${hotspot("coparenting-bridge", 1, sel, "2. Kind aus dem Konflikt heraushalten", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="453" y="58" text-anchor="end" class="svg-sub-tiny">Streit unter Großen</text>
+        ${person(300, 158, 60, "var(--viz-a)")}${person(420, 158, 60, "var(--viz-c)")}${person(360, 158, 36, "var(--viz-b)")}
+        <path d="M336 160v-26a24 24 0 0 1 48 0v26" fill="none" stroke="var(--success)" stroke-width="3"/>
+        <path d="M312 86Q360 62 408 86" fill="none" stroke="var(--muted)" stroke-width="2.5"/><path d="M404 78l5 9-10 1Z" fill="var(--muted)"/><path d="M316 78l-5 9 10 1Z" fill="var(--muted)"/>
+        <line x1="273" y1="160" x2="447" y2="160" stroke="var(--line)" stroke-width="3"/>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">Kind heraushalten</text>
+        <text x="360" y="207" text-anchor="middle" class="svg-sub">kein Bote, keine Schuld</text>
+      </g>
+      <g ${hotspot("coparenting-bridge", 2, sel, "3. Hilfe holen: Beratung und Schutz", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="684" y="58" text-anchor="end" class="svg-sub-tiny">kostenfrei beraten</text>
+        <rect x="504" y="72" width="174" height="25" rx="7" fill="var(--viz-c)" opacity="0.2"/><text x="591" y="89" text-anchor="middle" class="svg-sub-tiny" font-weight="600">§ 17 Trennung &amp; Partnerschaft</text>
+        <rect x="504" y="103" width="174" height="25" rx="7" fill="var(--viz-c)" opacity="0.2"/><text x="591" y="120" text-anchor="middle" class="svg-sub-tiny" font-weight="600">§ 18 allein sorgen &amp; Umgang</text>
+        <rect x="504" y="134" width="174" height="25" rx="7" class="svg-warn-fill" opacity="0.22"/><text x="591" y="151" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Gewalt: 110 · 116 016</text>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Hilfe holen</text>
+        <text x="591" y="207" text-anchor="middle" class="svg-sub">§§ 17, 18 SGB VIII</text>
+      </g>
+    </svg>`,
+  },
+  "br2-balance": {
+    id: "br2-balance",
+    title: "BR²-Waage: Es zählt, was lastet und was trägt",
+    caption: "Wähle eine Waagschale oder den Drehpunkt. Die Waage ist ein Denkbild und keine Messung.",
+    ariaLabel:
+      "Waage nach dem BR²-Modell: links Belastungen wie Schlafmangel, Perfektionsdruck und Alleinsein, rechts Ressourcen wie feste Pause und soziales Dorf, in der Mitte höchstens drei kleine Schritte.",
+    parts: [
+      {
+        id: "risks",
+        label: "1 · Belastungen",
+        subtitle: "Was lässt sich davon verändern?",
+        detail:
+          "Im BR²-Modell gelten zum Beispiel Perfektionismus, sehr viele Pflichten und fehlende Unterstützung als Belastungen (Mikolajczak & Roskam 2018). Manche kannst du kaum ändern, etwa Nächte mit einem Baby, andere schon.",
+      },
+      {
+        id: "small-steps",
+        label: "2 · Kleine Schritte",
+        subtitle: "Höchstens drei auf einmal",
+        detail:
+          "Ein Anspruch weniger, eine geschützte Pause, eine Person oder Stelle mit im Boot: Mehr muss es zu Beginn nicht sein (Praxisempfehlung). Bei Warnzeichen wie Hoffnungslosigkeit gilt zuerst: Hilfe holen.",
+      },
+      {
+        id: "resources",
+        label: "3 · Ressourcen",
+        subtitle: "Was trägt dich schon, was fehlt?",
+        detail:
+          "Freie Zeit, Selbstmitgefühl, gutes Co-Parenting und Hilfe von außen zählen zu den Ressourcen (Mikolajczak & Roskam 2018). Fang bei dem an, was schon da ist, und baue eine Sache dazu auf.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["br2-balance"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("br2-balance", 0, sel, "1. Belastungen auf der linken Waagschale", "tone-a")}>
+        <rect x="24" y="26" width="246" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <path d="M147 98L76 176M147 98L218 176" stroke="var(--muted)" stroke-width="1.6"/>
+        ${["Schlafmangel", "Perfektionsdruck", "alles allein"]
+          .map((t, i) => brPill(147, 153 - i * 22, t, "var(--viz-a)"))
+          .join("")}
+        <path d="M70 176H224Q212 188 147 188T70 176Z" fill="var(--viz-a)"/>
+        <text x="147" y="210" text-anchor="middle" class="svg-label">Belastungen</text>
+      </g>
+      <g ${hotspot("br2-balance", 1, sel, "2. Kleine Schritte am Drehpunkt der Waage", "tone-b")}>
+        <rect x="282" y="26" width="156" height="196" rx="12" class="svg-card"/>
+        ${badge(310, 54, 2, "var(--viz-b)")}
+        <path d="M360 90L330 174H390Z" fill="var(--viz-b)" opacity="0.32"/>
+        <text x="360" y="156" text-anchor="middle" class="svg-small-strong">max. 3</text>
+        <text x="360" y="193" text-anchor="middle" class="svg-label">Kleine Schritte</text>
+        <text x="360" y="210" text-anchor="middle" class="svg-sub">verändern die Lage</text>
+      </g>
+      <g ${hotspot("br2-balance", 2, sel, "3. Ressourcen auf der rechten Waagschale", "tone-c")}>
+        <rect x="450" y="26" width="246" height="196" rx="12" class="svg-card"/>
+        ${badge(478, 54, 3, "var(--viz-c)")}
+        <path d="M573 82L502 160M573 82L644 160" stroke="var(--muted)" stroke-width="1.6"/>
+        ${["feste Pause", "soziales Dorf"].map((t, i) => brPill(573, 137 - i * 22, t, "var(--viz-c)")).join("")}
+        <path d="M496 160H650Q638 172 573 172T496 160Z" fill="var(--viz-c)"/>
+        <text x="573" y="210" text-anchor="middle" class="svg-label">Ressourcen</text>
+      </g>
+      <g pointer-events="none">
+        <line x1="147" y1="98" x2="573" y2="82" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="360" cy="90" r="8" fill="var(--viz-b)"/>
+      </g>
+    </svg>`,
+  },
+  "help-triage": {
+    id: "help-triage",
+    title: "Hilfe-Wegweiser: sofort, rund um die Uhr oder mit Termin",
+    caption: "Wähle eine Station im Schaubild oder über die Tasten darunter.",
+    ariaLabel:
+      "Dreiteiliger Hilfe-Wegweiser: sofort 112 oder 110, rund um die Uhr erreichbare Nummern und Hilfen mit Termin.",
+    parts: [
+      {
+        id: "now",
+        label: "1 · Sofort",
+        subtitle: "Gefahr für Leben, Körper oder Kind",
+        detail:
+          "112 bei Lebensgefahr, Suizidgefahr oder Verdacht auf eine Psychose nach der Geburt. 110 bei akuter Gewalt oder Bedrohung. Lass die betroffene Person nicht allein.",
+      },
+      {
+        id: "around-clock",
+        label: "2 · Rund um die Uhr",
+        subtitle: "Auch nachts und am Wochenende",
+        detail:
+          "Ärztlicher Bereitschaftsdienst 116 117, Hilfetelefon Gewalt gegen Frauen 116 016, TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222. Elterntelefon und Hilfe-Telefon Sexueller Missbrauch haben feste Zeiten.",
+      },
+      {
+        id: "appointment",
+        label: "3 · Mit Termin",
+        subtitle: "Vertraulich und freiwillig",
+        detail:
+          "Hebamme oder Arztpraxis bei anhaltender Niedergeschlagenheit, Frühe Hilfen für Familien mit Kindern bis 3 Jahre, Erziehungsberatung nach § 28 SGB VIII für jedes Alter und jede Familienform. Frühe Hilfen und Erziehungsberatung sind kostenfrei.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["help-triage"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("help-triage", 0, sel, "1. Sofort: 112 oder 110 bei akuter Gefahr", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="222" y="58" text-anchor="end" class="svg-sub-tiny">akute Gefahr</text>
+        <path d="M129 70L204 166H54Z" class="svg-warn-fill" opacity="0.18"/>
+        <text x="129" y="122" text-anchor="middle" class="svg-big-num">112</text>
+        <text x="129" y="138" text-anchor="middle" class="svg-sub-tiny">Leben, Suizidgefahr</text>
+        <text x="129" y="157" text-anchor="middle" class="svg-small-strong">110 bei Gewalt</text>
+        <text x="129" y="188" text-anchor="middle" class="svg-label">Sofort</text>
+        <text x="129" y="207" text-anchor="middle" class="svg-sub">nicht allein lassen</text>
+      </g>
+      <g ${hotspot("help-triage", 1, sel, "2. Rund um die Uhr erreichbare Nummern", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="453" y="58" text-anchor="end" class="svg-sub-tiny">24 Stunden</text>
+        <circle cx="360" cy="86" r="17" fill="var(--viz-b)" opacity="0.3"/><path d="M360 75v11l8 5" fill="none" stroke="var(--viz-b)" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="360" y="122" text-anchor="middle" class="svg-small-strong">116 117 · 116 016</text>
+        <text x="360" y="142" text-anchor="middle" class="svg-small-strong">0800 111 0 111</text>
+        <text x="360" y="159" text-anchor="middle" class="svg-sub-tiny">Bereitschaft · Hilfe · Seelsorge</text>
+        <text x="360" y="188" text-anchor="middle" class="svg-label">Rund um die Uhr</text>
+        <text x="360" y="207" text-anchor="middle" class="svg-sub">auch nachts besetzt</text>
+      </g>
+      <g ${hotspot("help-triage", 2, sel, "3. Hilfen mit Termin in den nächsten Tagen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="684" y="58" text-anchor="end" class="svg-sub-tiny">nächste Tage</text>
+        <rect x="504" y="72" width="174" height="25" rx="7" fill="var(--viz-c)" opacity="0.2"/><text x="591" y="89" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Hebamme · Arztpraxis</text>
+        <rect x="504" y="103" width="174" height="25" rx="7" fill="var(--viz-c)" opacity="0.2"/><text x="591" y="120" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Frühe Hilfen · 0–3 Jahre</text>
+        <rect x="504" y="134" width="174" height="25" rx="7" fill="var(--viz-c)" opacity="0.2"/><text x="591" y="151" text-anchor="middle" class="svg-sub-tiny" font-weight="600">§ 28 SGB VIII · alle Alter</text>
+        <text x="591" y="188" text-anchor="middle" class="svg-label">Mit Termin</text>
+        <text x="591" y="207" text-anchor="middle" class="svg-sub">vertraulich &amp; freiwillig</text>
       </g>
     </svg>`,
   },

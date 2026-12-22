@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "Ertrinken, Knopfzellen, StVO, U1–U10, AWMF S2k 027-075 & Sharenting",
     icon: "alert",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Raus aus der Isolation: Familiengemeinschaft & Kinderfreundschaften",
+    shortTitle: "Gemeinschaft & Kinderfreundschaften",
+    subtitle: "Offene Treffs, erste Verabredungen, Mehr-Familien-Rituale & Abhol-Tausch",
+    icon: "users",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Co-Parenting, Eltern-Energie & professionelle Hilfen",
+    shortTitle: "Eltern-Energie & Hilfen ohne Scham",
+    subtitle: "Alle Familienformen, BR²-Waage, Frühe Hilfen, § 28 SGB VIII & Kinderschutz",
+    icon: "leaf",
+  },
 ];
 
 export interface HelplineEntry {
@@ -53,7 +69,15 @@ export const HELPLINES: readonly HelplineEntry[] = [
     availability: "24/7 rund um die Uhr",
     is24_7: true,
     purpose:
-      "Lebensgefahr, Verdacht auf Schütteltrauma, verschluckte Knopfzelle bei Atemnot/Notfall, Ertrinkungs- oder schwere Unfallnotfälle",
+      "Lebensgefahr, akute Suizidgefahr, Verdacht auf Schütteltrauma, verschluckte Knopfzelle bei Atemnot/Notfall, Ertrinkungs- oder schwere Unfallnotfälle",
+  },
+  {
+    name: "Polizei-Notruf",
+    contact: "110",
+    availability: "24/7 rund um die Uhr",
+    is24_7: true,
+    purpose: "Akute Gewalt, Bedrohung oder unmittelbare Gefahr für ein Kind oder einen Erwachsenen",
+    url: "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
   },
   {
     name: "Ärztlicher Bereitschaftsdienst",
@@ -114,7 +138,8 @@ export const HELPLINES: readonly HelplineEntry[] = [
   {
     name: "Hilfe-Telefon Sexueller Missbrauch (UBSKM)",
     contact: "0800 22 55 530",
-    availability: "Mo/Mi/Fr 9–14 Uhr, Di/Do 15–20 Uhr · kostenfrei & anonym",
+    availability:
+      "Mo/Mi/Fr 9–14 Uhr, Di/Do 15–20 Uhr (nicht an bundesweiten Feiertagen, 24. und 31. Dezember) · kostenfrei & anonym",
     is24_7: false,
     purpose: "Fachberatung bei Sorge oder Verdacht auf sexualisierte Gewalt an Kindern",
     url: "https://www.hilfe-portal-missbrauch.de/startseite",
@@ -126,6 +151,15 @@ export const HELPLINES: readonly HelplineEntry[] = [
     is24_7: false,
     purpose: "Alltagsbegleitung für Familien mit Babys und Kleinkindern (0–3 J.) sowie Schreiambulanzen",
     url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/",
+  },
+  {
+    name: "Erziehungs- und Familienberatung (§ 28 SGB VIII · bke)",
+    contact: "bke.de (Beratungsstellen vor Ort & Onlineberatung)",
+    availability: "Termine vor Ort oder online · kostenfrei & vertraulich",
+    is24_7: false,
+    purpose:
+      "Erziehungsfragen, Konflikte, Trennung und Überlastung — für Eltern, Kinder und Jugendliche in allen Familienformen",
+    url: "https://www.bke.de/",
   },
 ];
 
@@ -470,6 +504,211 @@ export const SOURCES: readonly SourceRef[] = [
     label: "fragFINN — Die kindgerechte Suchmaschine mit geprüftem Surfraum",
     url: "https://www.fragfinn.de/",
   },
+  {
+    id: "bgb-1626",
+    label: "§ 1626 BGB — Elterliche Sorge, Grundsätze (Abs. 2 wachsende Selbständigkeit, Abs. 3 Umgang)",
+    url: "https://www.gesetze-im-internet.de/bgb/__1626.html",
+  },
+  {
+    id: "bgb-1627",
+    label: "§ 1627 BGB — Ausübung der elterlichen Sorge (gegenseitiges Einvernehmen)",
+    url: "https://www.gesetze-im-internet.de/bgb/__1627.html",
+  },
+  {
+    id: "bgb-1684",
+    label: "§ 1684 BGB — Umgang des Kindes mit den Eltern (Abs. 2 Wohlverhalten, Abs. 4 Einschränkung)",
+    url: "https://www.gesetze-im-internet.de/bgb/__1684.html",
+  },
+  {
+    id: "bgb-1687",
+    label: "§ 1687 BGB — Gemeinsame Sorge bei Getrenntleben (Alltag und erhebliche Bedeutung)",
+    url: "https://www.gesetze-im-internet.de/bgb/__1687.html",
+  },
+  {
+    id: "bgb-1687b",
+    label: "§ 1687b BGB — Sorgerechtliche Befugnisse des Ehegatten (kleines Sorgerecht)",
+    url: "https://www.gesetze-im-internet.de/bgb/__1687b.html",
+  },
+  {
+    id: "bgb-832",
+    label: "§ 832 BGB — Haftung des Aufsichtspflichtigen",
+    url: "https://www.gesetze-im-internet.de/bgb/__832.html",
+  },
+  {
+    id: "sgb8-8",
+    label: "§ 8 SGB VIII — Beteiligung von Kindern und Jugendlichen (Abs. 3 eigene Beratung)",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__8.html",
+  },
+  {
+    id: "sgb8-8a",
+    label: "§ 8a SGB VIII — Schutzauftrag bei Kindeswohlgefährdung",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__8a.html",
+  },
+  {
+    id: "sgb8-16",
+    label: "§ 16 SGB VIII — Allgemeine Förderung der Erziehung in der Familie",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__16.html",
+  },
+  {
+    id: "sgb8-17",
+    label: "§ 17 SGB VIII — Beratung in Fragen der Partnerschaft, Trennung und Scheidung",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__17.html",
+  },
+  {
+    id: "sgb8-18",
+    label: "§ 18 SGB VIII — Beratung und Unterstützung bei Personensorge und Umgangsrecht",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__18.html",
+  },
+  {
+    id: "sgb8-20",
+    label: "§ 20 SGB VIII — Betreuung und Versorgung des Kindes in Notsituationen",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__20.html",
+  },
+  {
+    id: "sgb8-28",
+    label: "§ 28 SGB VIII — Erziehungsberatung",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__28.html",
+  },
+  {
+    id: "sgb8-43",
+    label: "§ 43 SGB VIII — Erlaubnis zur Kindertagespflege",
+    url: "https://www.gesetze-im-internet.de/sgb_8/__43.html",
+  },
+  {
+    id: "kkg-1",
+    label: "§ 1 KKG — Kinderschutz und staatliche Mitverantwortung (Frühe Hilfen)",
+    url: "https://www.gesetze-im-internet.de/kkg/__1.html",
+  },
+  {
+    id: "sgb5-24",
+    label: "§ 24 SGB V — Medizinische Vorsorge für Mütter und Väter",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__24.html",
+  },
+  {
+    id: "nzfh-offene-treffs",
+    label: "NZFH elternsein.info — Offene Treffs machen Eltern und Kindern Spaß",
+    url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/offene-treffs-machen-eltern-und-kindern-spass/",
+  },
+  {
+    id: "nzfh-eltern-kind-gruppen",
+    label: "NZFH elternsein.info — Eltern-Kind-Gruppen: Spiele, Spaß und Austausch",
+    url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/eltern-kind-gruppen-spiele-spass-und-austausch/",
+  },
+  {
+    id: "nzfh-familienpaten",
+    label: "NZFH elternsein.info — Familienpatenschaften entlasten junge Eltern",
+    url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familienpatenschaften/",
+  },
+  {
+    id: "nzfh-alleinerziehende",
+    label: "NZFH elternsein.info — Unterstützung für Alleinerziehende",
+    url: "https://www.elternsein.info/alltag-mit-kind/familie/unterstuetzung-fuer-alleinerziehende/",
+  },
+  {
+    id: "nzfh-partnerschaft",
+    label: "NZFH elternsein.info — Eltern sein in der Partnerschaft",
+    url: "https://www.elternsein.info/alltag-mit-kind/familie/eltern-sein-in-der-partnerschaft/",
+  },
+  {
+    id: "nzfh-trennung",
+    label: "NZFH elternsein.info — Trennung: Umgangsregelungen kindgerecht gestalten",
+    url: "https://www.elternsein.info/alltag-mit-kind/familie/trennung-umgangsregelungen-kindgerecht-gestalten/",
+  },
+  {
+    id: "nzfh-beratungsstellen",
+    label: "NZFH elternsein.info — Familien- und Erziehungsberatungen helfen",
+    url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familien-und-erziehungsberatungen-helfen/",
+  },
+  {
+    id: "nzfh-schwere-gefuehle",
+    label: "NZFH elternsein.info — Schwere Gefühle in der Schwangerschaft und nach der Geburt",
+    url: "https://www.elternsein.info/alltag-mit-kind/schwangerschaft-und-geburt/schwere-gefuehle-in-der-schwangerschaft-und-nach-der-geburt/",
+  },
+  {
+    id: "nzfh-elternkurse",
+    label: "NZFH elternsein.info — Elternkurse stärken Mütter und Väter",
+    url: "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/elternkurse-staerken-muetter-und-vaeter/",
+  },
+  {
+    id: "nzfh-kur",
+    label: "NZFH elternsein.info — Mutter-Kind-Kur oder Vater-Kind-Kur: Damit Sie gesund bleiben",
+    url: "https://www.elternsein.info/alltag-mit-kind/gesundheit/mutter-kind-kur-oder-vater-kind-kur-damit-sie-gesund-bleiben/",
+  },
+  {
+    id: "bke-beratung",
+    label: "Bundeskonferenz für Erziehungsberatung (bke) — Beratungsstellen und Onlineberatung",
+    url: "https://www.bke.de/",
+  },
+  {
+    id: "mehrgenerationenhaeuser",
+    label: "Bundesprogramm Mehrgenerationenhaus — Treffpunkte für alle Generationen",
+    url: "https://www.mehrgenerationenhaeuser.de/",
+  },
+  {
+    id: "bioeg-soziale-entwicklung",
+    label: "BIÖG kindergesundheit-info.de — Schritte in der sozialen Entwicklung",
+    url: "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/",
+  },
+  {
+    id: "bioeg-spielgefaehrten",
+    label: "BIÖG kindergesundheit-info.de — Spielgefährten: wichtig wie nie zuvor (3–6 Jahre)",
+    url: "https://www.kindergesundheit-info.de/themen/spielen/3-6-jahre/spielgefaehrten/",
+  },
+  {
+    id: "bioeg-fairness",
+    label: "BIÖG kindergesundheit-info.de — Fairness und Rücksicht lernen",
+    url: "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/",
+  },
+  {
+    id: "plos-holt-lunstad",
+    label: "Holt-Lunstad, Smith & Layton (2010), PLOS Medicine — Social Relationships and Mortality Risk",
+    url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+  },
+  {
+    id: "frontiers-br2",
+    label: "Mikolajczak & Roskam (2018), Frontiers in Psychology — Balance Between Risks and Resources (BR²)",
+    url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00886/full",
+  },
+  {
+    id: "cochrane-elterngruppen",
+    label: "Cochrane (Barlow et al. 2014) — Parent training for improving parental psychosocial health",
+    url: "https://www.cochrane.org/evidence/CD002020_parent-training-improving-parental-psychosocial-health",
+  },
+  {
+    id: "hpm-fragen",
+    label: "Hilfe-Portal Sexueller Missbrauch — Fragen und Antworten (Verdacht, Gespräch, Anzeige)",
+    url: "https://www.hilfe-portal-missbrauch.de/fragen-antworten",
+  },
+  {
+    id: "hpm-krise",
+    label: "Hilfe-Portal Sexueller Missbrauch — Hilfe in Krisen (112, 110, Krisendienste)",
+    url: "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
+  },
+  {
+    id: "hpm-praevention",
+    label: "Hilfe-Portal Sexueller Missbrauch — Prävention",
+    url: "https://www.hilfe-portal-missbrauch.de/wissenswertes/praevention",
+  },
+  {
+    id: "hpm-telefon",
+    label: "Hilfe-Portal Sexueller Missbrauch — Hilfe-Telefon (Zeiten und Ablauf)",
+    url: "https://www.hilfe-portal-missbrauch.de/hilfe-telefon",
+  },
+  {
+    id: "bioeg-praevention-gewalt",
+    label: "BIÖG — Prävention sexualisierter Gewalt",
+    url: "https://www.bioeg.de/themen/praevention-sexualisierter-gewalt/",
+  },
+  {
+    id: "depressionshilfe-geburt",
+    label: "Stiftung Deutsche Depressionshilfe — Depression in verschiedenen Lebenslagen (rund um die Geburt)",
+    url: "https://www.deutsche-depressionshilfe.de/wissen/depression-in-verschiedenen-lebenslagen",
+  },
+  {
+    id: "schatten-und-licht",
+    label: "Schatten & Licht e. V. — Hilfe bei psychischen Krisen rund um die Geburt",
+    url: "https://www.schatten-und-licht.de/",
+  },
 ];
 
 export const TERMS: readonly (readonly [string, string])[] = [
@@ -560,5 +799,45 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Alterskennzeichnung (§§ 12, 14 JuSchG)",
     "Gesetzliche FSK-/USK-Freigaben (ohne Altersbeschränkung, ab 6, ab 12, ab 16, keine Jugendfreigabe) plus Inhalts-Deskriptoren (§ 14 Abs. 2a JuSchG). Sie prüfen Entwicklungsbeeinträchtigung, ersetzen aber keine pädagogische Altersprüfung (z. B. gilt unter 3 Jahren laut AWMF dennoch 0 Min. Bildschirmzeit).",
+  ],
+  [
+    "Offener Treff und Eltern-Kind-Gruppe",
+    "Offene Treffs besuchst du ohne Anmeldung und mit wechselnden Leuten, Eltern-Kind-Gruppen sind feste Gruppen über mehrere Wochen für Eltern mit Kindern unter 3 Jahren (NZFH).",
+  ],
+  [
+    "Kontaktbrücke",
+    "Praxisempfehlung für neue Kontakte: derselbe Ort, ein Wiedersehen zu fester Zeit und eine kleine, konkrete Einladung.",
+  ],
+  [
+    "Aufsichtspflicht (§ 832 BGB)",
+    "Wer kraft Gesetzes oder durch Vertrag aufsichtspflichtig ist, haftet für Schäden, die das Kind anderen widerrechtlich zufügt. Die Haftung entfällt, wenn die Aufsichtspflicht erfüllt wurde oder der Schaden auch sonst entstanden wäre.",
+  ],
+  [
+    "Co-Parenting",
+    "Zusammenarbeit der Erwachsenen rund ums Kind: Einigkeit, Unterstützung, faire Aufteilung und wenig Konflikt vor dem Kind (Feinberg 2003). Unabhängig davon, ob sie ein Paar sind.",
+  ],
+  [
+    "Kleines Sorgerecht (§ 1687b BGB)",
+    "Mitentscheidung im täglichen Leben für Ehegatten eines allein sorgeberechtigten Elternteils, im Einvernehmen mit ihm.",
+  ],
+  [
+    "Parental Burnout",
+    "Zustand nach lang anhaltendem Elternstress mit überwältigender Erschöpfung, emotionaler Distanz zu den Kindern und dem Gefühl, nichts mehr zu bewirken (Mikolajczak et al. 2018). Der Begriff stammt aus der Forschung und ersetzt keine Diagnose.",
+  ],
+  [
+    "BR² (Balance between Risks and Resources)",
+    "Modell von Mikolajczak & Roskam (2018): Das Risiko für Parental Burnout steigt, wenn Belastungen die Ressourcen dauerhaft überwiegen.",
+  ],
+  [
+    "Baby Blues und Depression nach der Geburt",
+    "Der Baby Blues klingt nach wenigen Tagen ab, spätestens nach etwa zwei Wochen. Eine Depression hält länger an, kann bis zu einem Jahr nach der Geburt auftreten, betrifft auch Väter und ist gut behandelbar (NZFH; Deutsche Depressionshilfe).",
+  ],
+  [
+    "Erziehungsberatung (§ 28 SGB VIII)",
+    "Kostenfreie, vertrauliche Beratung für Kinder, Jugendliche und Eltern bei familiären Problemen, Erziehungsfragen, Trennung und Scheidung.",
+  ],
+  [
+    "Schutzauftrag des Jugendamts (§ 8a SGB VIII)",
+    "Bei gewichtigen Anhaltspunkten schätzen mehrere Fachkräfte die Gefährdung ein und bieten Hilfen an. Eine Inobhutnahme setzt dringende Gefahr voraus, wenn eine gerichtliche Entscheidung nicht abgewartet werden kann.",
   ],
 ];

@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:super-eltern",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Super-Mom / Super-Dad (ZAM Academy)",
-  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 2 · LB 1–LB 4 · 0–10 Jahre): 16 Kernlektionen zu Bindung, Entwicklungsfenstern & SIDS-Schutz (LB 1), emotionaler Co-Regulation, autoritativen Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), NZFH-Schütteltrauma-Schutz, Konflikt-Reparatur & Scaffolding (LB 2), freiem Spiel, dialogischem Vorlesen & 0-€-Freizeit nach BIÖG/WHO (LB 3) sowie akuter Unfallprävention (BAG stilles Ertrinken, BfR/ESPGHAN Knopfzellen, Sturz/Verbrühung), Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U9 + neue U10, STIKO) und Medienbegleitung (AWMF S2k 027-075, Technoference, §§ 12, 14 JuSchG, Sharenting §§ 22, 23 KunstUrhG) (LB 4) — mit 64 atomaren Entscheidungs- und Sicherheitskarten.",
+  "description": "Erwachsenen- und Familien-Lernpfad im Weltwissen (Stufe 3 · Vollausbau LB 1–LB 6 · 0–10 Jahre): 22 Kernlektionen zu Bindung, Entwicklungsfenstern & SIDS-Schutz (LB 1), emotionaler Co-Regulation, autoritativen Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB) & NZFH-Schütteltrauma-Schutz (LB 2), freiem Spiel, dialogischem Vorlesen & 0-€-Freizeit nach BIÖG/WHO (LB 3), Unfallprävention, Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge & Medienbegleitung (AWMF S2k 027-075) (LB 4), Eltern-Kontakten, Kinderfreundschaften & Mehr-Familien-Ritualen (LB 5) sowie Co-Parenting, BR²-Ressourcen & professionellen Hilfen einschließlich Depression nach der Geburt und Kinderschutz (LB 6) — mit 88 atomaren Entscheidungs- und Sicherheitskarten.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-22T12:30:00Z",
+  "published_at": "2026-12-22T13:31:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/super-eltern/",
       "checked": "2026-12-22",
-      "label": "ZAM Academy · Super-Mom / Super-Dad (Stufe 2 · LB 1–LB 4)"
+      "label": "ZAM Academy · Super-Mom / Super-Dad (Stufe 3 · LB 1–LB 6)"
     },
     {
       "uri": "https://www.gesetze-im-internet.de/bgb/__1631.html",
@@ -351,6 +351,211 @@
       "uri": "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
       "checked": "2026-12-22",
       "label": "So verhaltet ihr euch richtig auf dem Spielplatz und beugt Unfällen vor | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1626.html",
+      "checked": "2026-12-22",
+      "label": "§ 1626 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1627.html",
+      "checked": "2026-12-22",
+      "label": "§ 1627 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1684.html",
+      "checked": "2026-12-22",
+      "label": "§ 1684 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1687.html",
+      "checked": "2026-12-22",
+      "label": "§ 1687 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1687b.html",
+      "checked": "2026-12-22",
+      "label": "§ 1687b BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__832.html",
+      "checked": "2026-12-22",
+      "label": "§ 832 BGB - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__8.html",
+      "checked": "2026-12-22",
+      "label": "§ 8 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__8a.html",
+      "checked": "2026-12-22",
+      "label": "§ 8a SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__16.html",
+      "checked": "2026-12-22",
+      "label": "§ 16 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__17.html",
+      "checked": "2026-12-22",
+      "label": "§ 17 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__18.html",
+      "checked": "2026-12-22",
+      "label": "§ 18 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__20.html",
+      "checked": "2026-12-22",
+      "label": "§ 20 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__28.html",
+      "checked": "2026-12-22",
+      "label": "§ 28 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_8/__43.html",
+      "checked": "2026-12-22",
+      "label": "§ 43 SGB 8 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/kkg/__1.html",
+      "checked": "2026-12-22",
+      "label": "§ 1 KKG - Einzelnorm"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__24.html",
+      "checked": "2026-12-22",
+      "label": "§ 24 SGB 5 - Einzelnorm"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/offene-treffs-machen-eltern-und-kindern-spass/",
+      "checked": "2026-12-22",
+      "label": "Offene Treffs machen Eltern und Kindern Spaß | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/eltern-kind-gruppen-spiele-spass-und-austausch/",
+      "checked": "2026-12-22",
+      "label": "Eltern-Kind-Gruppen: Spiele, Spaß und Austausch | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familienpatenschaften/",
+      "checked": "2026-12-22",
+      "label": "Familienpatenschaften entlasten junge Eltern | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/familie/unterstuetzung-fuer-alleinerziehende/",
+      "checked": "2026-12-22",
+      "label": "Unterstützung für Alleinerziehende | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/familie/eltern-sein-in-der-partnerschaft/",
+      "checked": "2026-12-22",
+      "label": "Eltern sein in der Partnerschaft | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/familie/trennung-umgangsregelungen-kindgerecht-gestalten/",
+      "checked": "2026-12-22",
+      "label": "Trennung: Umgangsregelungen kindgerecht gestalten | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familien-und-erziehungsberatungen-helfen/",
+      "checked": "2026-12-22",
+      "label": "Familien- und Erziehungsberatungen helfen | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/schwangerschaft-und-geburt/schwere-gefuehle-in-der-schwangerschaft-und-nach-der-geburt/",
+      "checked": "2026-12-22",
+      "label": "Schwere Gefühle in der Schwangerschaft und nach der Geburt | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/elternkurse-staerken-muetter-und-vaeter/",
+      "checked": "2026-12-22",
+      "label": "Elternkurse stärken Mütter und Väter | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.elternsein.info/alltag-mit-kind/gesundheit/mutter-kind-kur-oder-vater-kind-kur-damit-sie-gesund-bleiben/",
+      "checked": "2026-12-22",
+      "label": "Mutter-Kind-Kur oder Vater-Kind-Kur: Damit Sie gesund bleiben | NZFH elternsein"
+    },
+    {
+      "uri": "https://www.bke.de/",
+      "checked": "2026-12-22",
+      "label": "Bundeskonferenz für Erziehungsberatung (bke) | Bundeskonferenz für Erziehungsberatung"
+    },
+    {
+      "uri": "https://www.mehrgenerationenhaeuser.de/",
+      "checked": "2026-12-22",
+      "label": "Bundesprogramm Mehrgenerationenhaus. Miteinander – Füreinander"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/",
+      "checked": "2026-12-22",
+      "label": "Schritte in der sozialen Entwicklung | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/spielen/3-6-jahre/spielgefaehrten/",
+      "checked": "2026-12-22",
+      "label": "Spielgefährten: wichtig wie nie zuvor | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/",
+      "checked": "2026-12-22",
+      "label": "Fairness und Rücksicht lernen | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+      "checked": "2026-12-22",
+      "label": "Social Relationships and Mortality Risk: A Meta-analytic Review | PLOS Medicine"
+    },
+    {
+      "uri": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00886/full",
+      "checked": "2026-12-22",
+      "label": "Frontiers | A Theoretical and Clinical Framework for Parental Burnout: The Balance Between Risks and Resources (BR2)"
+    },
+    {
+      "uri": "https://www.cochrane.org/evidence/CD002020_parent-training-improving-parental-psychosocial-health",
+      "checked": "2026-12-22",
+      "label": "Parent training for improving parental psychosocial health | Cochrane"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/fragen-antworten",
+      "checked": "2026-12-22",
+      "label": "Fragen und Antworten - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
+      "checked": "2026-12-22",
+      "label": "Hilfe in Krisen - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/wissenswertes/praevention",
+      "checked": "2026-12-22",
+      "label": "Prävention - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/hilfe-telefon",
+      "checked": "2026-12-22",
+      "label": "Hilfe-Telefon - Hilfe-Portal Sexueller Missbrauch"
+    },
+    {
+      "uri": "https://www.bioeg.de/themen/praevention-sexualisierter-gewalt/",
+      "checked": "2026-12-22",
+      "label": "BIÖG: Prävention sexualisierter Gewalt"
+    },
+    {
+      "uri": "https://www.deutsche-depressionshilfe.de/wissen/depression-in-verschiedenen-lebenslagen",
+      "checked": "2026-12-22",
+      "label": "Depression in verschiedenen Lebenslagen - Stiftung Deutsche Depressionshilfe"
+    },
+    {
+      "uri": "https://www.schatten-und-licht.de/",
+      "checked": "2026-12-22",
+      "label": "Hilfe bei psychischen Krisen rund um die Geburt"
     }
   ],
   "atoms": [
@@ -2452,6 +2657,824 @@
             {
               "text": "Ohne jede Zeitgrenze frei im offenen Internet surfen lassen, damit das Kind ausschließlich durch eigene Fehler lernt.",
               "reason": "Widerspricht sowohl AWMF Empf. 32 (beaufsichtigter Zugang 9–12 J.) als auch kindgerechtem Medien-Scaffolding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8XXYNDQG6XJVGJ17YH",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8XXYNDQG6XJVGJ17YH",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-elternnetzwerk-modernes-dorf",
+      "title": "Eltern-Kontakte, offene Treffs und das moderne Dorf",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=elternnetzwerk-modernes-dorf",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+          "rationale": "Eltern können feinfühlig bleiben, wenn sie selbst Menschen haben, die sie im Alltag tragen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Raus aus der Isolation: Familiengemeinschaft & Kinderfreundschaften"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8XFGKW03CX7ND5RW6Q",
+          "slug": "se-dorf-offener-treff-vs-gruppe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich offene Treffs und Eltern-Kind-Gruppen laut NZFH?",
+          "concept": "Offene Treffs besuchst du ohne Anmeldung mit wechselnden Leuten; Eltern-Kind-Gruppen treffen sich fest über mehrere Wochen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=elternnetzwerk-modernes-dorf",
+          "materiality": "material",
+          "sample_solution": "Offene Treffs sind kostenfrei und in der Regel ohne Anmeldung, es kommen immer wieder andere Menschen. Eltern-Kind-Gruppen sind feste Gruppen für Eltern mit Kindern unter 3 Jahren, meistens kostenfrei und mit Gruppenleitung.",
+          "choice_distractors": [
+            {
+              "text": "Offene Treffs sind feste Kurse mit Gebühr; Eltern-Kind-Gruppen besuchst du spontan mit täglich anderen Familien.",
+              "reason": "Vertauscht die beiden Formen: Spontan und wechselnd ist der offene Treff."
+            },
+            {
+              "text": "Beide Angebote brauchen eine Überweisung aus der Kinderarztpraxis und stehen nur bei festgestelltem Hilfebedarf offen.",
+              "reason": "Beide Angebote richten sich an alle Eltern; eine Überweisung ist nicht nötig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offene Treffs besuchst du ohne Anmeldung mit wechselnden Leuten; Eltern-Kind-Gruppen treffen sich fest über mehrere Wochen.",
+              "Offene Treffs sind verpflichtende Kurse nach der Geburt; Eltern-Kind-Gruppen sind ein anderer Name für die Betreuung in der Kita."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8X5NWRMZSSAW2XMV0R",
+          "slug": "se-dorf-holt-lunstad-grenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt die Meta-Analyse von Holt-Lunstad et al. (2010) zu sozialen Beziehungen, und wo endet ihre Aussage?",
+          "concept": "Stärkere Beziehungen hingen mit höherer Überlebenswahrscheinlichkeit zusammen; über Eltern oder einzelne Personen sagt das nichts Sicheres.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=elternnetzwerk-modernes-dorf",
+          "materiality": "material",
+          "sample_solution": "Ausgewertet wurden 148 Studien mit rund 309 000 Teilnehmenden aus der Allgemeinbevölkerung (Odds Ratio 1,50). Es ist ein Zusammenhang. Die Studie untersuchte weder speziell Eltern noch einzelne Angebote wie Eltern-Cafés.",
+          "choice_distractors": [
+            {
+              "text": "Eltern ohne Freundeskreis sterben nachweislich früher; das wurde mit zufällig zugeteilten Freundschaften im Experiment bewiesen.",
+              "reason": "Macht aus einem Zusammenhang in der Allgemeinbevölkerung einen Beweis über Eltern."
+            },
+            {
+              "text": "Soziale Beziehungen hatten keinen messbaren Zusammenhang mit dem Überleben; entscheidend war allein die Zahl der eigenen Kinder.",
+              "reason": "Kehrt das Ergebnis um: Der Zusammenhang war deutlich, und Kinderzahl war nicht das Thema."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stärkere Beziehungen hingen mit höherer Überlebenswahrscheinlichkeit zusammen; über Eltern oder einzelne Personen sagt das nichts Sicheres.",
+              "Regelmäßige Besuche in einem Eltern-Café verlängern das Leben nachweislich um mehrere Jahre; das gilt für jede einzelne Person."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XPA36001XD9G0RHMN",
+          "slug": "se-dorf-kontaktbruecke",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche drei Bausteine machen aus einer zufälligen Begegnung auf dem Spielplatz einen Kontakt?",
+          "concept": "Derselbe Ort, ein Wiedersehen zu fester Zeit und eine kleine, konkrete Einladung.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=elternnetzwerk-modernes-dorf",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel mittwochs ab halb vier am selben Spielplatz sein, vertraute Gesichter grüßen und sagen: „Wir sind nächste Woche wieder hier, kommt gern dazu.“ Das ist eine Praxisempfehlung, kein Studienergebnis.",
+          "choice_distractors": [
+            {
+              "text": "Eine große Chatgruppe, ein gemeinsames Fest und feste Beiträge für alle.",
+              "reason": "Große Vorhaben erhöhen die Hürde; ein Wiedersehen am selben Ort fehlt."
+            },
+            {
+              "text": "Eine aufgeräumte Wohnung, ein gekochtes Essen und ein freier Nachmittag.",
+              "reason": "Verwechselt Gastgeber-Aufwand mit Kontakt; der erste Schritt darf nichts kosten."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8X3MJZWT3TR02JJVVN",
+          "slug": "se-dorf-unaufgeraeumt-einladen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du hast Lust auf Besuch, aber die Wohnung ist unaufgeräumt und dir fehlt die Kraft zum Putzen. Wie lädst du trotzdem ein?",
+          "concept": "Ehrlich sagen, wie es aussieht, ein klares Ende nennen und nichts zusätzlich vorbereiten.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=elternnetzwerk-modernes-dorf",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel: „Kommt gern, es ist unaufgeräumt. Von elf bis zwölf?“ So bleibt der Besuch Entlastung und wird keine zweite Schicht. Hilfe beim Aufräumen darfst du annehmen.",
+          "choice_distractors": [
+            {
+              "text": "Absagen und erst wieder einladen, wenn alle Zimmer vollständig aufgeräumt sind.",
+              "reason": "Die Bedingung schiebt den Kontakt auf unbestimmte Zeit hinaus."
+            },
+            {
+              "text": "Zusagen und bis zum Klingeln noch schnell putzen, backen und basteln.",
+              "reason": "Macht aus dem Treffen zusätzliche Arbeit statt Entlastung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8XD7HAVGHRS7C9SP4E",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8XD7HAVGHRS7C9SP4E",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-kinderfreundschaften-ausserhalb-kita",
+      "title": "Kinderfreundschaften, Streit unter Kindern und erste Verabredungen",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderfreundschaften-ausserhalb-kita",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJXVPE8TB1WMBTZHRPB5",
+          "rationale": "Wer Geschwisterstreit fair begleitet, überträgt das auf Streit zwischen befreundeten Kindern."
+        },
+        {
+          "atom_id": "01MAEM8FJQ5YXFF8EPH4KE6K0K",
+          "rationale": "Freundschaften wachsen im freien Spiel, das Kinder selbst gestalten."
+        },
+        {
+          "atom_id": "01MAEZ5D8XXYNDQG6XJVGJ17YH",
+          "rationale": "Verabredungen der Kinder brauchen Kontakte zwischen den Familien."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Raus aus der Isolation: Familiengemeinschaft & Kinderfreundschaften"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8XDZH879WXJ9PQDK84",
+          "slug": "se-freunde-entwicklungsschritte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was können Kinder laut BIÖG mit etwa drei Jahren und gegen Ende des vierten Lebensjahres beim Thema Freundschaft?",
+          "concept": "Mit etwa drei Jahren entstehen erste, oft kurze Freundschaften; gegen Ende des vierten Lebensjahres können sie Monate oder Jahre halten.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderfreundschaften-ausserhalb-kita",
+          "materiality": "material",
+          "sample_solution": "Mit ein bis zwei Jahren spielen Kinder meist nebeneinander. Mit etwa drei Jahren knüpfen sie in der Regel selbst Kontakt. Gegen Ende des vierten Lebensjahres können sie sich vorstellen, dass andere anders fühlen und denken. Das sind Orientierungswerte.",
+          "choice_distractors": [
+            {
+              "text": "Mit drei Jahren spielen Kinder noch ganz allein; Freundschaften sind erst nach dem Schuleintritt überhaupt möglich.",
+              "reason": "Unterschätzt, dass erste Freundschaften ab etwa drei Jahren entstehen."
+            },
+            {
+              "text": "Schon Einjährige schließen feste Freundschaften; mit vier Jahren steht die Zahl der Freunde fürs Leben endgültig fest.",
+              "reason": "Überschätzt das erste Lebensjahr und macht aus Orientierungswerten ein festes Urteil."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit etwa drei Jahren entstehen erste, oft kurze Freundschaften; gegen Ende des vierten Lebensjahres können sie Monate oder Jahre halten.",
+              "Mit zwei Jahren halten Freundschaften meist schon jahrelang; mit vier Jahren werden sie wieder kürzer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XNRWC7E6BXS467R2K",
+          "slug": "se-freunde-streit-eingreifen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Zwei Vierjährige streiten laut um eine Schaufel. Wann greifst du nach der BIÖG-Empfehlung ein?",
+          "concept": "Wenn es nötig wird, etwa bei Weinen, Schlägen oder mehreren gegen einen; sonst lösen sie den Streit möglichst selbst.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderfreundschaften-ausserhalb-kita",
+          "materiality": "material",
+          "sample_solution": "Beim Streiten üben Kinder Kompromisse und den Umgang mit Wut. Klare Regeln gelten trotzdem: nicht mehrere gegen einen, nicht gegen Schwächere, keine harten oder spitzen Gegenstände, sofort aufhören, wenn jemand weint oder nicht mehr will.",
+          "choice_distractors": [
+            {
+              "text": "Erst wenn feststeht, wer angefangen hat; dieses Kind bekommt eine Strafe, das andere darf weiterspielen.",
+              "reason": "Die Schuldfrage hilft Kindern nicht weiter; bei Bedarf werden beide getröstet."
+            },
+            {
+              "text": "Gar nicht, denn auch bei Schlägen und Tränen regeln Vierjährige jeden Streit am besten ohne Erwachsene.",
+              "reason": "Übersieht die Schutzregeln: Bei Schlägen, Tränen oder Übermacht ist Hilfe nötig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn es nötig wird, etwa bei Weinen, Schlägen oder mehreren gegen einen; sonst lösen sie den Streit möglichst selbst.",
+              "Sofort beim ersten lauten Wort, damit die Kinder das Streiten gar nicht erst lernen und die Schaufel gerecht vergeben wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XH76JRC2ZH3WYWMGA",
+          "slug": "se-freunde-eingreifen-ohne-richter",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Noah weint im Streit um eine Schaufel. Wie greifst du ein, ohne Schiedsrichter zu spielen?",
+          "concept": "Beide trösten, kurz sagen, was gilt, eine einfache Lösung wie Abwechseln anbieten und dich wieder zurückziehen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderfreundschaften-ausserhalb-kita",
+          "materiality": "material",
+          "sample_solution": "Das BIÖG rät, ohne Vorwürfe einzugreifen: beide trösten, klären, was erlaubt ist, und eine möglichst einfache Lösung vorschlagen. Danach gehört das Spiel wieder den Kindern, du bleibst in der Nähe.",
+          "choice_distractors": [
+            {
+              "text": "Den Schuldigen suchen, die Schaufel für den Rest des Tages wegräumen und eine Entschuldigung verlangen.",
+              "reason": "Strafe und erzwungene Entschuldigung trösten niemanden und zeigen keine Lösung."
+            },
+            {
+              "text": "Das Spiel übernehmen, jede Runde anleiten und danebensitzen, bis die Verabredung vorbei ist.",
+              "reason": "Dauerregie nimmt den Kindern die Gelegenheit, selbst zu verhandeln."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8XY67965092T5VC1AD",
+          "slug": "se-freunde-erste-verabredung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie planst du die erste Verabredung für ein schüchternes achtjähriges Kind?",
+          "concept": "Klein und mit Mitsprache: ein Kind, ein vertrauter Ort, ein klares Ende und eine erreichbare erwachsene Person.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=kinderfreundschaften-ausserhalb-kita",
+          "materiality": "material",
+          "sample_solution": "Dein Kind entscheidet mit, wen es einlädt und wo ihr euch trefft. Du klärst mit den anderen Eltern Abholzeit, Telefonnummern und Allergien, bleibst in Rufnähe und überlässt das Spiel den Kindern.",
+          "choice_distractors": [
+            {
+              "text": "Als Überraschung mit fünf Gästen, damit das Kind vorher nicht aufgeregt ist und sich schnell daran gewöhnt.",
+              "reason": "Viele Gäste ohne Mitsprache machen die Hürde größer statt kleiner."
+            },
+            {
+              "text": "Mit festem Programm und dem Hinweis, sich vor den anderen Kindern heute einmal nicht so anzustellen.",
+              "reason": "Beschämung hilft einem schüchternen Kind nicht und nimmt ihm Sicherheit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8X0HGE2V94ZH1HM70G",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8X0HGE2V94ZH1HM70G",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-mehrfamilien-rituale-entlastung",
+      "title": "Mehr-Familien-Rituale, Abhol-Tausch und rechtliche Leitplanken",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEZ5D8XXYNDQG6XJVGJ17YH",
+          "rationale": "Ein Abhol-Tausch setzt voraus, dass sich die Familien bereits kennen und vertrauen."
+        },
+        {
+          "atom_id": "01MAEM8FJQ0P50KXT6EPGXRF5G",
+          "rationale": "Das gemeinsame Waldtreffen nutzt die 0-€-Ideen und Wasserregeln aus Bewegung und Natur."
+        },
+        {
+          "atom_id": "01MAEQRJYA7WKSYNDEH74DC00T",
+          "rationale": "Kindersitzpflicht und Notfallkette gelten auch beim Abholen fremder Kinder."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Raus aus der Isolation: Familiengemeinschaft & Kinderfreundschaften"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8XNP9C1FABFPBJGNY6",
+          "slug": "se-rituale-haftung-832-bgb",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann haftet eine aufsichtspflichtige Person nach § 832 BGB nicht für den Schaden, den das Kind angerichtet hat?",
+          "concept": "Wenn sie ihre Aufsichtspflicht erfüllt hat oder der Schaden auch bei gehöriger Aufsicht entstanden wäre.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
+          "materiality": "material",
+          "sample_solution": "§ 832 BGB gilt für Personen, die kraft Gesetzes oder durch Vertrag aufsichtspflichtig sind. Der Satz „Eltern haften für ihre Kinder“ ist deshalb verkürzt. Ob eine Gefälligkeit unter Freunden ein Vertrag ist, hängt vom Einzelfall ab.",
+          "choice_distractors": [
+            {
+              "text": "Wenn das Kind jünger als sieben Jahre ist oder sie den Schaden nicht mit eigenen Augen gesehen hat.",
+              "reason": "Verwechselt die Verantwortlichkeit des Kindes mit der Haftung der Aufsichtsperson."
+            },
+            {
+              "text": "Wenn das Kind vorher Vorsicht versprochen hat und die andere Familie beim Spielen dabei war.",
+              "reason": "Ein Versprechen des Kindes ersetzt keine Aufsicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn sie ihre Aufsichtspflicht erfüllt hat oder der Schaden auch bei gehöriger Aufsicht entstanden wäre.",
+              "Nie: Eltern haften immer für ihre Kinder, und das Gesetz kennt davon keine einzige Ausnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XMEHJB4RH0D3F34W8",
+          "slug": "se-rituale-erlaubnis-43-sgb8",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann braucht eine Betreuung außerhalb des Elternhaushalts eine Erlaubnis nach § 43 SGB VIII?",
+          "concept": "Wenn sie mehr als 15 Stunden pro Woche, gegen Entgelt und länger als drei Monate dauern soll.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
+          "materiality": "material",
+          "sample_solution": "Die Bedingungen müssen zusammenkommen. Ein unbezahlter Abhol-Tausch mit wenigen Stunden pro Woche erfüllt sie nicht. Wer regelmäßig gegen Geld betreuen möchte, fragt beim Jugendamt nach.",
+          "choice_distractors": [
+            {
+              "text": "Wenn sie an mehr als einem Tag pro Woche stattfindet, auch unbezahlt und nur kurz.",
+              "reason": "Entgelt, Stundenumfang und Dauer müssen zusammenkommen."
+            },
+            {
+              "text": "Wenn das betreute Kind unter drei Jahre alt ist, unabhängig von Umfang und Bezahlung.",
+              "reason": "Das Alter des Kindes ist nicht das Kriterium des § 43 SGB VIII."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn sie mehr als 15 Stunden pro Woche, gegen Entgelt und länger als drei Monate dauern soll.",
+              "Sobald du ein befreundetes Kind jede Woche unbezahlt von der Kita abholst und bei dir spielen lässt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XPD2PGFDBJEFHERJ2",
+          "slug": "se-rituale-notfallkarte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Was klärst du, bevor eine andere Familie dein Kind zum ersten Mal mit dem Auto abholt?",
+          "concept": "Abholberechtigung, Telefonnummern, Allergien und Medikamente sowie einen passenden Kindersitz.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
+          "materiality": "material",
+          "sample_solution": "Die Kita braucht je nach Einrichtung eine schriftliche Abholberechtigung. Auf die Notfallkarte gehören zwei Telefonnummern, Allergien, Medikamente, Kinderarztpraxis, 112 und 116 117. Der Kindersitz ist im normalen Pkw auch auf kurzen Wegen Pflicht (§ 21 Abs. 1a StVO).",
+          "choice_distractors": [
+            {
+              "text": "Stundenabrechnung, Gegenleistung, Rückgabefrist und eine schriftliche Entschuldigung bei Verspätung.",
+              "reason": "Aufrechnen klärt nicht, was für die Sicherheit des Kindes nötig ist."
+            },
+            {
+              "text": "Nur die Uhrzeit, denn alles Weitere ergibt sich beim ersten Abholen von selbst.",
+              "reason": "Im Notfall fehlen dann Nummern, Allergien und womöglich der Kindersitz."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8X2XMYX031EANZBPNV",
+          "slug": "se-rituale-fester-rhythmus",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie planst du ein Treffen mehrerer Familien, damit es ohne ständige Organisation wiederkommt?",
+          "concept": "Fester Tag und Ort, jede Familie bringt ihr Essen mit, die Aufsicht ist klar verteilt, Absagen brauchen keine Begründung.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=mehrfamilien-rituale-entlastung",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel am zweiten Samstag im Monat um zehn Uhr am Waldparkplatz. „Ich schaue jetzt“ macht die Aufsicht eindeutig; am Wasser bleibt jede Familie zusätzlich in Griffnähe bei ihrem kleinen Kind. Das ist eine Praxisempfehlung.",
+          "choice_distractors": [
+            {
+              "text": "Jeden Monat neu abstimmen, reihum für alle kochen, und alle Erwachsenen passen gleichzeitig ein bisschen auf.",
+              "reason": "Neue Abstimmung kostet Kraft, und bei „alle ein bisschen“ schaut womöglich niemand hin."
+            },
+            {
+              "text": "Ein großes Programm mit Stationen, Beitrag und Anwesenheitspflicht, damit sich der Aufwand für alle wirklich lohnt.",
+              "reason": "Hoher Aufwand und Pflicht machen ein Ritual anfällig statt tragfähig."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8XMJ16N9NQPYK7NV20",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8XMJ16N9NQPYK7NV20",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-coparenting-familienformen",
+      "title": "Co-Parenting, Sorgerecht im Alltag und Schutz vor Gewalt",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEQRJXVPE8TB1WMBTZHRPB5",
+          "rationale": "Reparieren nach Streit hilft auch, wenn Kinder einen Konflikt der Eltern miterlebt haben."
+        },
+        {
+          "atom_id": "01MAEZ5D8XXYNDQG6XJVGJ17YH",
+          "rationale": "Bei Alleinerziehenden gehören verlässliche Menschen aus dem Netz zum Erziehungsteam."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Co-Parenting, Eltern-Energie & professionelle Hilfen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8XC759WQ2SY0K73KXY",
+          "slug": "se-coparenting-1687-alltag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Eltern leben getrennt und haben die gemeinsame Sorge. Wer entscheidet nach § 1687 BGB was?",
+          "concept": "Alltägliches entscheidet der Elternteil, bei dem das Kind gewöhnlich lebt; bei erheblichen Fragen brauchen beide Einvernehmen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
+          "materiality": "material",
+          "sample_solution": "Erheblich sind Fragen mit schwer abzuändernden Folgen für die Entwicklung des Kindes. Alltägliches kommt häufig vor. Während des Umgangs entscheidet der andere Elternteil über die tatsächliche Betreuung.",
+          "choice_distractors": [
+            {
+              "text": "Alles entscheidet der Elternteil, bei dem das Kind gewöhnlich lebt; der andere wird nur nachträglich informiert.",
+              "reason": "Übersieht das nötige Einvernehmen bei Angelegenheiten von erheblicher Bedeutung."
+            },
+            {
+              "text": "Alltägliches entscheidet das Jugendamt; bei erheblichen Fragen zählt die Stimme des Elternteils mit höherem Einkommen.",
+              "reason": "Weder Jugendamt noch Einkommen spielen diese Rolle in § 1687 BGB."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alltägliches entscheidet der Elternteil, bei dem das Kind gewöhnlich lebt; bei erheblichen Fragen brauchen beide Einvernehmen.",
+              "Beide müssen jeder Entscheidung schriftlich zustimmen, auch bei Brotdose und Schlafenszeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8X7PX2EETQY1WXD58M",
+          "slug": "se-coparenting-1687b-stiefeltern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer hat das „kleine Sorgerecht“ nach § 1687b BGB?",
+          "concept": "Der Ehegatte eines allein sorgeberechtigten Elternteils, im Einvernehmen mit ihm und nur im täglichen Leben.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
+          "materiality": "material",
+          "sample_solution": "Zusammenwohnen allein genügt nicht. Haben beide leiblichen Eltern die gemeinsame Sorge, greift § 1687b BGB nicht. Bei Gefahr im Verzug darf der Ehegatte notwendige Schritte zum Wohl des Kindes unternehmen und informiert den Elternteil sofort.",
+          "choice_distractors": [
+            {
+              "text": "Beide Großeltern, sobald sie das Kind regelmäßig betreuen und der Elternteil berufstätig ist.",
+              "reason": "Großeltern können Vollmachten bekommen, § 1687b BGB betrifft aber Ehegatten."
+            },
+            {
+              "text": "Jeder Ehegatte eines Elternteils, auch bei gemeinsamer Sorge und gegen dessen ausdrücklichen Willen.",
+              "reason": "Nötig sind alleinige Sorge des Elternteils und Einvernehmen mit ihm."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Ehegatte eines allein sorgeberechtigten Elternteils, im Einvernehmen mit ihm und nur im täglichen Leben.",
+              "Jede Person, die seit mindestens einem Jahr mit Elternteil und Kind zusammenwohnt und sich an den Kosten beteiligt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XM1E1FNW103KBMHND",
+          "slug": "se-coparenting-kind-heraushalten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ihr habt euch laut vor eurem Kind gestritten. Was sagst du danach, und was vermeidest du?",
+          "concept": "Kurz entlasten: „Du bist nicht schuld, wir klären das.“ Das Kind wird weder Bote noch Richter.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
+          "materiality": "material",
+          "sample_solution": "Entscheidend ist auch, wie Eltern streiten (Cummings & Davies 2002). Klärt den Streit unter Erwachsenen, wertet einander nicht ab und meldet eurem Kind zurück, dass ihr euch kümmert. Der genaue Satz ist eine Praxisempfehlung.",
+          "choice_distractors": [
+            {
+              "text": "Ausführlich erklären, wer recht hatte, und das Kind fragen, auf wessen Seite es steht.",
+              "reason": "Bringt das Kind in einen Loyalitätskonflikt zwischen beiden Eltern."
+            },
+            {
+              "text": "Nichts sagen und das Kind bitten, dem anderen Elternteil eure Forderungen auszurichten.",
+              "reason": "Macht das Kind zum Boten und lässt es mit seiner Sorge allein."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8XPN3R2C7T6DZ6AJCD",
+          "slug": "se-coparenting-gewalt-schutz",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Eine Freundin soll trotz Drohungen ihres Ex-Partners „einfach besser kommunizieren“. Was gilt zuerst?",
+          "concept": "Schutz vor Absprache: bei akuter Gefahr 110, Beratung rund um die Uhr unter 116 016.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coparenting-familienformen",
+          "materiality": "material",
+          "sample_solution": "Tipps zum Co-Parenting setzen voraus, dass sich niemand fürchten muss. Das Familiengericht kann den Umgang einschränken, ausschließen oder nur in Begleitung erlauben, soweit das zum Wohl des Kindes erforderlich ist (§ 1684 Abs. 4 BGB).",
+          "choice_distractors": [
+            {
+              "text": "Ein gemeinsames Wochengespräch zu zweit, damit sich die Drohungen von allein erledigen.",
+              "reason": "Bei Drohungen kann ein Treffen zu zweit gefährlich sein."
+            },
+            {
+              "text": "Abwarten, denn vor einer körperlichen Verletzung dürfen Polizei und Beratung nicht helfen.",
+              "reason": "Hilfe gibt es schon bei Bedrohung; niemand muss auf Verletzungen warten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8XQ5TS3K6KRWWEXF1T",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8XQ5TS3K6KRWWEXF1T",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-parental-burnout-energie",
+      "title": "Parental Burnout, BR²-Gleichgewicht und Warnzeichen",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEZ5D8XMJ16N9NQPYK7NV20",
+          "rationale": "Gutes Co-Parenting zählt im BR²-Modell zu den Ressourcen."
+        },
+        {
+          "atom_id": "01MAEM8FJQPFY4DJAS34XFT4ST",
+          "rationale": "Verlässliche Fürsorge mit Reparatur statt Perfektion ist der Maßstab für „gut genug“."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Co-Parenting, Eltern-Energie & professionelle Hilfen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8X85YCH5QB5759DKRQ",
+          "slug": "se-burnout-br2-gleichgewicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was beschreibt das BR²-Modell von Mikolajczak und Roskam (2018)?",
+          "concept": "Das Verhältnis von Belastungen und Ressourcen: Überwiegen Belastungen dauerhaft, steigt das Risiko für Parental Burnout.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
+          "materiality": "material",
+          "sample_solution": "Als Belastungen gelten zum Beispiel Perfektionismus, viele Pflichten und fehlende Unterstützung; als Ressourcen Selbstmitgefühl, freie Zeit, gutes Co-Parenting und Hilfe von außen. Die Befunde stammen aus einer Beobachtungsstudie mit 923 Eltern.",
+          "choice_distractors": [
+            {
+              "text": "Die Zahl der Kinder und ihre Schlafdauer: Sie legen allein fest, ob Eltern irgendwann ausbrennen.",
+              "reason": "Das Modell betrachtet viele Belastungen und ausdrücklich auch Ressourcen."
+            },
+            {
+              "text": "Den Schutz durch hohe Ansprüche: Je perfekter Eltern planen, desto geringer ist ihr Risiko für Burnout.",
+              "reason": "Perfektionismus zählt in BR² zu den Belastungen, nicht zum Schutz."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Verhältnis von Belastungen und Ressourcen: Überwiegen Belastungen dauerhaft, steigt das Risiko für Parental Burnout.",
+              "Einen Bluttest, mit dem Arztpraxen Parental Burnout sicher feststellen können."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XGFQ7GC3HQH6BFEQZ",
+          "slug": "se-burnout-cochrane-dauer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lange hielten die Effekte von Elterngruppen auf das Befinden der Eltern in der Cochrane-Übersicht (Barlow et al. 2014) an?",
+          "concept": "Kurzfristig besserte sich vieles, nach sechs Monaten noch Stress und Zuversicht, nach einem Jahr war nichts mehr nachweisbar.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
+          "materiality": "material",
+          "sample_solution": "Die Übersicht umfasst 48 Studien. Elterngruppen sind ein sinnvoller Anfang, aber keine einmalige Lösung. Dranbleiben und weitere Entlastung gehören dazu.",
+          "choice_distractors": [
+            {
+              "text": "Schon direkt nach dem Kurs gab es keinerlei Unterschied, deshalb rät Cochrane von allen Elterngruppen ab.",
+              "reason": "Kurzfristig gab es messbare Verbesserungen bei mehreren Beschwerden."
+            },
+            {
+              "text": "Die Effekte wurden mit jedem Jahr größer, auch wenn die Gruppe nur ein einziges Mal besucht wurde.",
+              "reason": "Die Effekte nahmen mit der Zeit ab und waren nach einem Jahr nicht mehr nachweisbar."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kurzfristig besserte sich vieles, nach sechs Monaten noch Stress und Zuversicht, nach einem Jahr war nichts mehr nachweisbar.",
+              "Alle Verbesserungen blieben auch nach einem Jahr unverändert stark, deshalb genügt ein einziger Kurs für die gesamte Kindheit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XH70XT25XRXR21F62",
+          "slug": "se-burnout-kleine-schritte",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du bist seit Wochen erschöpft, erkennst aber kein Warnzeichen. Wie gehst du nach der BR²-Idee vor?",
+          "concept": "Eine veränderbare Belastung senken und höchstens drei kleine Entlastungen wählen, statt alles auf einmal umzustellen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel zweimal pro Woche Brotzeit statt frisch kochen, eine feste Pause und ein fester Abhol-Tag mit einer anderen Familie. Die Zahl drei ist eine Praxisempfehlung. Hält die Erschöpfung an, sprich mit deiner Hausarztpraxis.",
+          "choice_distractors": [
+            {
+              "text": "Alle Termine, Mahlzeiten und Abläufe noch genauer planen, damit künftig gar kein Fehler mehr passieren kann.",
+              "reason": "Noch mehr Perfektion erhöht die Belastung, statt sie zu senken."
+            },
+            {
+              "text": "Durchhalten und niemandem etwas sagen, bis die Kinder größer sind und es von selbst leichter wird.",
+              "reason": "Verzichtet auf Unterstützung, die im BR²-Modell zu den Ressourcen zählt."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8XREH8KB0VJR90AH6E",
+          "slug": "se-burnout-suizidankuendigung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein Vater sagt dir abends: „Ich will heute Nacht nicht mehr leben.“ Was tust du?",
+          "concept": "Seine Worte ernst nehmen, bei ihm bleiben und sofort 112 rufen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=parental-burnout-energie",
+          "materiality": "material",
+          "sample_solution": "Lass ihn nicht allein und sorge dafür, dass eine zweite Person die Kinder betreut. Die TelefonSeelsorge (0800 111 0 111) ist rund um die Uhr zum Reden da, ersetzt in akuter Gefahr aber nicht den Notruf.",
+          "choice_distractors": [
+            {
+              "text": "Ihm gut zureden und am nächsten Morgen in der Hausarztpraxis anrufen.",
+              "reason": "Bei einer Ankündigung für heute Nacht kommt ein Praxistermin zu spät."
+            },
+            {
+              "text": "Ihm Verschwiegenheit versprechen und ihn erst einmal in Ruhe lassen.",
+              "reason": "Wer akut gefährdet ist, darf nicht allein bleiben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAEZ5D8X70K8SA0YGVS4T804",
+      "atom_uri": "urn:zam:atom:01MAEZ5D8X70K8SA0YGVS4T804",
+      "namespace": "zam-academy-super-eltern",
+      "slug": "se-fruehe-hilfen-grenzen-anlaufstellen",
+      "title": "Frühe Hilfen, Erziehungsberatung, Depression nach der Geburt und Kinderschutz",
+      "domain": "familie/elternschaft",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAEZ5D8XQ5TS3K6KRWWEXF1T",
+          "rationale": "Wer Warnzeichen erkennt, muss wissen, welche Stelle dafür zuständig ist."
+        },
+        {
+          "atom_id": "01MAEQRJYA7WKSYNDEH74DC00T",
+          "rationale": "Die Notfallkette mit 112 und 116 117 gilt auch bei seelischen Krisen."
+        },
+        {
+          "atom_id": "01MAEQRJXHFM8746HRF1Z0GDN8",
+          "rationale": "Ruhiges Zuhören hilft auch, wenn ein Kind etwas Belastendes anvertraut."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "super-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Co-Parenting, Eltern-Energie & professionelle Hilfen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAEZ5D8X6R05PVS6V7QTD0B0",
+          "slug": "se-hilfen-babyblues-depression",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann kann hinter einem Stimmungstief nach der Geburt mehr stecken als ein Baby Blues?",
+          "concept": "Wenn Leere, Schuldgefühle oder Schlafstörungen länger als etwa zwei Wochen anhalten; dann Hebamme oder Arztpraxis ansprechen.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
+          "materiality": "material",
+          "sample_solution": "Der Baby Blues beginnt meist drei bis fünf Tage nach der Geburt und klingt nach wenigen Tagen ab. Eine Depression kann bis zu einem Jahr nach der Geburt auftreten, betrifft auch Väter und ist gut behandelbar. Suizidgedanken sind ein Notfall: 112.",
+          "choice_distractors": [
+            {
+              "text": "Wenn das Baby nachts noch nicht durchschläft; dann ist eine Depression der Mutter sicher festgestellt.",
+              "reason": "Kurze Nächte sind üblich und kein Nachweis einer Depression."
+            },
+            {
+              "text": "Erst wenn die Beschwerden länger als ein Jahr dauern; vorher ist ärztliche Hilfe noch nicht sinnvoll.",
+              "reason": "Ein Jahr zu warten verzögert eine gut wirksame Behandlung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn Leere, Schuldgefühle oder Schlafstörungen länger als etwa zwei Wochen anhalten; dann Hebamme oder Arztpraxis ansprechen.",
+              "Wenn es am vierten Tag nach der Geburt einmal zu Tränen und Stimmungsschwankungen kommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XMG47RMG6S9NHK813",
+          "slug": "se-hilfen-jugendamt-8a",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was tut das Jugendamt nach § 8a SGB VIII bei gewichtigen Anhaltspunkten für eine Gefährdung?",
+          "concept": "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; eine Inobhutnahme setzt dringende Gefahr voraus.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
+          "materiality": "material",
+          "sample_solution": "Die Familie wird in der Regel in die Einschätzung einbezogen. In Obhut nimmt das Jugendamt ein Kind, wenn dringende Gefahr besteht und eine Entscheidung des Gerichts nicht abgewartet werden kann.",
+          "choice_distractors": [
+            {
+              "text": "Es erstattet in jedem Fall zuerst Strafanzeige und spricht erst danach mit den Eltern und dem Kind.",
+              "reason": "§ 8a SGB VIII beschreibt Einschätzung und Hilfe, keinen Anzeigeautomatismus."
+            },
+            {
+              "text": "Es wartet ab, bis das Familiengericht entschieden hat, auch wenn dem Kind gerade dringende Gefahr droht.",
+              "reason": "Bei dringender Gefahr muss das Jugendamt schützen, ohne die Entscheidung abzuwarten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es schätzt das Risiko mit mehreren Fachkräften ein und bietet Hilfen an; eine Inobhutnahme setzt dringende Gefahr voraus.",
+              "Es nimmt das Kind schon dann aus der Familie, wenn Eltern von sich aus um Beratung oder Entlastung im Alltag bitten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAEZ5D8XJZR531FE90NNBEH0",
+          "slug": "se-hilfen-fruehe-hilfen-paragraf-28",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Für wen sind Frühe Hilfen da und für wen die Erziehungsberatung nach § 28 SGB VIII?",
+          "concept": "Frühe Hilfen: ab der Schwangerschaft und mit Kindern bis 3 Jahre. Erziehungsberatung: Kinder, Jugendliche und Eltern in jedem Alter.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
+          "materiality": "material",
+          "sample_solution": "Beide sind kostenlos und vertraulich, und du brauchst keine Diagnose. Frühe Hilfen vermitteln zum Beispiel Familienhebammen und Familienpatenschaften. Beratungsstellen helfen bei Erziehungsfragen, Familienkonflikten, Trennung und Scheidung.",
+          "choice_distractors": [
+            {
+              "text": "Frühe Hilfen: nur nach einem Gerichtsbeschluss. Erziehungsberatung: nur für Alleinerziehende mit geringem Einkommen.",
+              "reason": "Beide Angebote stehen Familien freiwillig und unabhängig von der Familienform offen."
+            },
+            {
+              "text": "Frühe Hilfen: Schulkinder mit schlechten Noten. Erziehungsberatung: ausschließlich Säuglinge und deren Hebammen.",
+              "reason": "Vertauscht die Altersgruppen; Frühe Hilfen richten sich an Familien mit den Jüngsten."
+            }
+          ]
+        },
+        {
+          "id": "01MAEZ5D8X1XRBSSZY7V9PR4XW",
+          "slug": "se-hilfen-missbrauch-gespraech",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein Kind vertraut dir einen möglichen sexuellen Übergriff an. Wie reagierst du?",
+          "concept": "Ruhig zuhören, glauben, offen und ohne Druck fragen, alles notieren und Fachleute einbeziehen, bevor die verdächtigte Person davon erfährt.",
+          "source_link": "https://academy.zam-os.org/super-eltern/#lesson=fruehe-hilfen-grenzen-anlaufstellen",
+          "materiality": "material",
+          "sample_solution": "Versprich nicht, alles für dich zu behalten. Das Hilfe-Telefon Sexueller Missbrauch (0800 22 55 530) berät montags, mittwochs und freitags von 9 bis 14 Uhr sowie dienstags und donnerstags von 15 bis 20 Uhr. Bei akuter Gefahr gilt 110.",
+          "choice_distractors": [
+            {
+              "text": "Nach allen Einzelheiten fragen, bis die Geschichte lückenlos ist, und die verdächtigte Person noch am selben Abend zur Rede stellen.",
+              "reason": "Bohrende Fragen belasten das Kind, und eine vorgewarnte Person kann es unter Druck setzen."
+            },
+            {
+              "text": "Fest versprechen, dass niemand davon erfährt, und einige Wochen abwarten, ob das Kind noch einmal davon zu erzählen beginnt.",
+              "reason": "Das Versprechen verhindert Hilfe, und Abwarten lässt das Kind ungeschützt."
             }
           ]
         }

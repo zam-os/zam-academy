@@ -5,10 +5,10 @@
   "source_audit": "docs/super-eltern-quellen.md",
   "audience": "Eltern & Familien",
   "subject": "elternschaft",
-  "stage": "Stufe 2 (LB 1–LB 4)",
-  "core_lessons": 16,
+  "stage": "Stufe 3 (LB 1–LB 6 · Vollausbau)",
+  "core_lessons": 22,
   "optional_lessons": [],
-  "scope_note": "Stufe 2 der abgestimmten Variante B (16 Kernlektionen in LB 1–LB 4, 6 interaktive Hauptlabore, 64 ZAM-Karten): Entwicklung, Bindung & SIDS-Schutz (LB 1), emotionale Co-Regulation, autoritative Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), Schütteltrauma-Schutz, Konflikt-Reparatur & Scaffolding (LB 2), Spielen, dialogisches Vorlesen & altersgenaue 0-€-Freizeit nach BIÖG/WHO (LB 3) sowie akute Unfallprävention (stilles Ertrinken, Knopfzellen, Sturz, Verbrühung), Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U9 + neue U10, STIKO) und Medienbegleitung (AWMF S2k 027-075 0–12 J., Technoference, §§ 12, 14 JuSchG, Sharenting §§ 22, 23 KunstUrhG) (LB 4). LB 5 & LB 6 schließen in Stufe 3 (v0.2) den Vollausbau ab.",
+  "scope_note": "Vollausbau der abgestimmten Variante B (22 Kernlektionen in LB 1–LB 6, 8 interaktive Hauptlabore, 88 ZAM-Karten): Entwicklung, Bindung & SIDS-Schutz (LB 1), emotionale Co-Regulation, autoritative Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), Schütteltrauma-Schutz, Konflikt-Reparatur & Scaffolding (LB 2), Spielen, dialogisches Vorlesen & altersgenaue 0-€-Freizeit nach BIÖG/WHO (LB 3), akute Unfallprävention, Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge und Medienbegleitung (AWMF S2k 027-075) (LB 4), Eltern-Kontakte, Kinderfreundschaften & Mehr-Familien-Rituale (LB 5) sowie Co-Parenting, Parental-Burnout-Prävention nach BR² und professionelle Hilfen einschließlich Depression nach der Geburt und Schutz vor sexualisierter Gewalt (LB 6). Ausführliche Prävention sexualisierter Gewalt mit Kindern, individuelle Rechtsberatung und Diagnostik gehören nicht zum Paket; dafür nennt es Fachstellen.",
   "sources": [
     {
       "id": "bgb-1631",
@@ -417,6 +417,252 @@
       "url": "https://www.fragfinn.de/",
       "title": "fragFINN - die Suchmaschine für Kinder",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-1626",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1626.html",
+      "title": "§ 1626 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-1627",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1627.html",
+      "title": "§ 1627 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-1684",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1684.html",
+      "title": "§ 1684 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-1687",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1687.html",
+      "title": "§ 1687 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-1687b",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1687b.html",
+      "title": "§ 1687b BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bgb-832",
+      "url": "https://www.gesetze-im-internet.de/bgb/__832.html",
+      "title": "§ 832 BGB - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-8",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__8.html",
+      "title": "§ 8 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-8a",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__8a.html",
+      "title": "§ 8a SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-16",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__16.html",
+      "title": "§ 16 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-17",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__17.html",
+      "title": "§ 17 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-18",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__18.html",
+      "title": "§ 18 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-20",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__20.html",
+      "title": "§ 20 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-28",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__28.html",
+      "title": "§ 28 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb8-43",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__43.html",
+      "title": "§ 43 SGB 8 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kkg-1",
+      "url": "https://www.gesetze-im-internet.de/kkg/__1.html",
+      "title": "§ 1 KKG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sgb5-24",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__24.html",
+      "title": "§ 24 SGB 5 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-offene-treffs",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/offene-treffs-machen-eltern-und-kindern-spass/",
+      "title": "Offene Treffs machen Eltern und Kindern Spaß | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-eltern-kind-gruppen",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/eltern-kind-gruppen-spiele-spass-und-austausch/",
+      "title": "Eltern-Kind-Gruppen: Spiele, Spaß und Austausch | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-familienpaten",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familienpatenschaften/",
+      "title": "Familienpatenschaften entlasten junge Eltern | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-alleinerziehende",
+      "url": "https://www.elternsein.info/alltag-mit-kind/familie/unterstuetzung-fuer-alleinerziehende/",
+      "title": "Unterstützung für Alleinerziehende | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-partnerschaft",
+      "url": "https://www.elternsein.info/alltag-mit-kind/familie/eltern-sein-in-der-partnerschaft/",
+      "title": "Eltern sein in der Partnerschaft | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-trennung",
+      "url": "https://www.elternsein.info/alltag-mit-kind/familie/trennung-umgangsregelungen-kindgerecht-gestalten/",
+      "title": "Trennung: Umgangsregelungen kindgerecht gestalten | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-beratungsstellen",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/familien-und-erziehungsberatungen-helfen/",
+      "title": "Familien- und Erziehungsberatungen helfen | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-schwere-gefuehle",
+      "url": "https://www.elternsein.info/alltag-mit-kind/schwangerschaft-und-geburt/schwere-gefuehle-in-der-schwangerschaft-und-nach-der-geburt/",
+      "title": "Schwere Gefühle in der Schwangerschaft und nach der Geburt | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-elternkurse",
+      "url": "https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/elternkurse-staerken-muetter-und-vaeter/",
+      "title": "Elternkurse stärken Mütter und Väter | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-kur",
+      "url": "https://www.elternsein.info/alltag-mit-kind/gesundheit/mutter-kind-kur-oder-vater-kind-kur-damit-sie-gesund-bleiben/",
+      "title": "Mutter-Kind-Kur oder Vater-Kind-Kur: Damit Sie gesund bleiben | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bke-beratung",
+      "url": "https://www.bke.de/",
+      "title": "Bundeskonferenz für Erziehungsberatung (bke) | Bundeskonferenz für Erziehungsberatung",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "mehrgenerationenhaeuser",
+      "url": "https://www.mehrgenerationenhaeuser.de/",
+      "title": "Bundesprogramm Mehrgenerationenhaus. Miteinander – Füreinander",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-soziale-entwicklung",
+      "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/soziale-entwicklung/",
+      "title": "Schritte in der sozialen Entwicklung | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-spielgefaehrten",
+      "url": "https://www.kindergesundheit-info.de/themen/spielen/3-6-jahre/spielgefaehrten/",
+      "title": "Spielgefährten: wichtig wie nie zuvor | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-fairness",
+      "url": "https://www.kindergesundheit-info.de/themen/entwicklung/alltagstipps/entwicklungsschritte/fairness-ruecksicht/",
+      "title": "Fairness und Rücksicht lernen | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "plos-holt-lunstad",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+      "title": "Social Relationships and Mortality Risk: A Meta-analytic Review | PLOS Medicine",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "frontiers-br2",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00886/full",
+      "title": "Frontiers | A Theoretical and Clinical Framework for Parental Burnout: The Balance Between Risks and Resources (BR2)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "cochrane-elterngruppen",
+      "url": "https://www.cochrane.org/evidence/CD002020_parent-training-improving-parental-psychosocial-health",
+      "title": "Parent training for improving parental psychosocial health | Cochrane",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hpm-fragen",
+      "url": "https://www.hilfe-portal-missbrauch.de/fragen-antworten",
+      "title": "Fragen und Antworten - Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hpm-krise",
+      "url": "https://www.hilfe-portal-missbrauch.de/wissenswertes/hilfe-in-krisen",
+      "title": "Hilfe in Krisen - Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hpm-praevention",
+      "url": "https://www.hilfe-portal-missbrauch.de/wissenswertes/praevention",
+      "title": "Prävention - Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "hpm-telefon",
+      "url": "https://www.hilfe-portal-missbrauch.de/hilfe-telefon",
+      "title": "Hilfe-Telefon - Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-praevention-gewalt",
+      "url": "https://www.bioeg.de/themen/praevention-sexualisierter-gewalt/",
+      "title": "BIÖG: Prävention sexualisierter Gewalt",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "depressionshilfe-geburt",
+      "url": "https://www.deutsche-depressionshilfe.de/wissen/depression-in-verschiedenen-lebenslagen",
+      "title": "Depression in verschiedenen Lebenslagen - Stiftung Deutsche Depressionshilfe",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schatten-und-licht",
+      "url": "https://www.schatten-und-licht.de/",
+      "title": "Hilfe bei psychischen Krisen rund um die Geburt",
+      "checked": "2026-12-22"
     }
   ],
   "rows": [
@@ -563,6 +809,60 @@
       ],
       "status": "supported",
       "evidence": "Erklärung inkl. Sharenting-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 3-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Familien-Medienvereinbarungen und Foto-Absprachen erfolgen im Alltag."
+    },
+    {
+      "lb": 5,
+      "competence": "Du unterscheidest offene Treffs, feste Eltern-Kind-Gruppen und Mehrgenerationenhäuser, baust Kontakte über Ort, Wiedersehen und kleine Einladung auf und ordnest Holt-Lunstad et al. (2010) als Zusammenhang in der Allgemeinbevölkerung ein, nicht als Beweis für Eltern.",
+      "lessons": [
+        "elternnetzwerk-modernes-dorf"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Hilfe-Box, 3-teiliges SVG-Schaubild „Kontaktbrücke“, Schnellcheck, 4-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; echte Kontakte im Wohnumfeld entstehen im Alltag."
+    },
+    {
+      "lb": 5,
+      "competence": "Du ordnest die Schritte der sozialen Entwicklung (BIÖG) als Orientierung ein, begleitest Streit unter Kindern mit klaren Schutzregeln und so wenig Regie wie möglich, planst kleine Verabredungen mit Mitsprache des Kindes und gibst Hartup & Stevens (1997) sowie Ladd (1990) als Zusammenhänge wieder.",
+      "lessons": [
+        "kinderfreundschaften-ausserhalb-kita"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Besuchs-Checkliste, 3-teiliges SVG-Schaubild, Hauptlabor 5 (Gemeinschafts- & Spielverabredungs-Prüfstand mit 8 Szenen, je eigenen Antworten und 3 kumulativen Zielen), Schnellcheck, 3-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten."
+    },
+    {
+      "lb": 5,
+      "competence": "Du planst ein wiederkehrendes 0-€-Treffen mehrerer Familien und einen fairen, sicheren Abhol-Tausch (Notfallkarte, Kindersitz nach § 21 Abs. 1a StVO) und gibst § 832 BGB sowie § 43 SGB VIII mit ihren Voraussetzungen und Ausnahmen richtig wieder.",
+      "lessons": [
+        "mehrfamilien-rituale-entlastung"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Notfallkarte, 3-teiliger SVG-Ritualplaner, Schnellcheck, 5-Schritte-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; die Umsetzung mit anderen Familien und die Klärung mit Kita und Versicherung geschehen im Alltag."
+    },
+    {
+      "lb": 6,
+      "competence": "Du beschreibst Co-Parenting als Zusammenarbeit rund ums Kind in allen Familienformen, hältst Kinder aus Konflikten heraus, unterscheidest §§ 1627, 1684, 1687 und 1687b BGB und stellst bei Gewalt oder Drohung den Schutz vor jede Absprache.",
+      "lessons": [
+        "coparenting-familienformen"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Schutz-Box (110, 116 016, Hilfetelefon Gewalt an Männern), 3-teiliges SVG-Schaubild, Schnellcheck, 3-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten."
+    },
+    {
+      "lb": 6,
+      "competence": "Du erklärst Parental Burnout und das BR²-Modell (Mikolajczak & Roskam 2018) mit seinen Grenzen, senkst veränderbare Belastungen, wählst höchstens drei kleine Entlastungen, gibst die zeitlich begrenzten Effekte von Elterngruppen (Barlow et al. 2014) richtig wieder und erkennst Warnzeichen, die sofort oder zeitnah Hilfe brauchen.",
+      "lessons": [
+        "parental-burnout-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Warnzeichen-Box, SVG-Waage, Hauptlabor 6 (Eltern-Energie- & BR²-Ressourcen-Waage mit 6 fiktiven Haushalten, Vorrang für Warnzeichen und 3 kumulativen Zielen), Schnellcheck, 3-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten. Kein Test und keine Diagnose."
+    },
+    {
+      "lb": 6,
+      "competence": "Du wählst die passende Stelle (112, 110, Bereitschaft und Seelsorge rund um die Uhr, Praxis, Frühe Hilfen, Erziehungsberatung nach § 28 SGB VIII), unterscheidest Baby Blues und Depression nach der Geburt, beschreibst die Aufgaben des Jugendamts nach § 8a SGB VIII richtig und handelst bei Verdacht auf sexualisierte Gewalt besonnen nach dem Hilfe-Portal Sexueller Missbrauch.",
+      "lessons": [
+        "fruehe-hilfen-grenzen-anlaufstellen"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Erreichbarkeits-Box (rund um die Uhr / feste Zeiten), 3-teiliger SVG-Hilfe-Wegweiser, Schnellcheck, Triage-Werkstatt mit 4 Kategorien, Level 1 & 2 und 4 ZAM-Karten; Diagnose, Beratung und Kinderschutz leisten die genannten Fachstellen."
     }
   ]
 }

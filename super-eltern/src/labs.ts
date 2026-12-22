@@ -1,4 +1,5 @@
 import { svgIcon } from "./figures/icons";
+import { house, person } from "./figures/index";
 import type { LabKind } from "./model/types";
 import {
   CHILD_SAFETY_INITIAL,
@@ -8,6 +9,12 @@ import {
   SAFETY_ACTIONS,
   SAFETY_RISK_LEVELS,
 } from "./models/child-safety-lab";
+import {
+  COMMUNITY_PLAYDATE_INITIAL,
+  COMMUNITY_SCENES,
+  type CommunityPlaydateState,
+  evaluateCommunityPlaydate,
+} from "./models/community-playdate-lab";
 import {
   CONFLICT_ACTIONS,
   CONFLICT_AFTERCARE,
@@ -24,6 +31,20 @@ import {
   evaluateDevCompass,
   PARENT_RESPONSES,
 } from "./models/dev-compass-lab";
+import {
+  ENERGY_PROFILES,
+  type EnergyBalanceEvaluation,
+  type EnergyBalanceState,
+  energyStateFor,
+  EVENTS_LABELS,
+  evaluateEnergyBalance,
+  FIRST_HELP_OPTIONS,
+  type FirstHelpId,
+  type LoadLevel,
+  PERFECTION_LABELS,
+  RESOURCE_OPTIONS,
+  type ResourceId,
+} from "./models/energy-balance-lab";
 import {
   evaluateMediaAwmf,
   MEDIA_AWMF_INITIAL,
@@ -54,6 +75,8 @@ export interface AllLabStates {
   playLeisure: PlayLeisureState;
   childSafety: ChildSafetyState;
   mediaAwmf: MediaAwmfState;
+  communityPlaydate: CommunityPlaydateState;
+  energyBalance: EnergyBalanceState;
   /** Reached goal IDs per lab persisted across profile/scene switches, strictly separate from live safety verdicts. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -69,6 +92,8 @@ export function initialLabStates(): AllLabStates {
     },
     childSafety: { ...CHILD_SAFETY_INITIAL },
     mediaAwmf: { ...MEDIA_AWMF_INITIAL },
+    communityPlaydate: { ...COMMUNITY_PLAYDATE_INITIAL },
+    energyBalance: energyStateFor(ENERGY_PROFILES[0]!.id),
     reachedGoals: {
       "dev-compass": new Set<string>(),
       "sleep-sids": new Set<string>(),
@@ -76,6 +101,8 @@ export function initialLabStates(): AllLabStates {
       "play-leisure": new Set<string>(),
       "child-safety": new Set<string>(),
       "media-awmf": new Set<string>(),
+      "community-playdate": new Set<string>(),
+      "energy-balance": new Set<string>(),
     },
   };
 }
@@ -788,6 +815,227 @@ function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): str
   </section>`;
 }
 
+const STATUS_FILL = {
+  ok: 'class="svg-ok-fill" opacity="0.24"',
+  hazard: 'class="svg-warn-fill" opacity="0.24"',
+  caution: 'class="svg-highlight-row"',
+} as const;
+
+function statusHtml(level: "ok" | "caution" | "hazard", summary: string, notes: readonly string[]): string {
+  const css = level === "ok" ? "lab-ok" : level === "hazard" ? "lab-issues" : "lab-caution";
+  const list = notes.length ? `<ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "";
+  return `<div class="${css}" role="status"><strong>${esc(summary)}</strong>${list}</div>`;
+}
+
+function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: Set<string>): string {
+  const ev = evaluateCommunityPlaydate(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const scene = ev.scene;
+  const partnerX = scene.partners.length === 1 ? [560] : [490, 616];
+  const linkEnd = partnerX[0]! - 48;
+
+  const link = ev.allOk
+    ? { stroke: "var(--success)", width: 7, dash: "", text: "Verbindung wächst" }
+    : ev.safetyViolation
+      ? { stroke: "var(--warn)", width: 4, dash: "3 9", text: "✕ so nicht sicher" }
+      : ev.firstOk && !ev.follow
+        ? { stroke: "var(--accent)", width: 5, dash: "14 9", text: "erster Schritt passt" }
+        : ev.first || ev.follow
+          ? { stroke: "var(--viz-b)", width: 3, dash: "5 9", text: "noch wackelig" }
+          : { stroke: "var(--muted)", width: 2, dash: "2 9", text: "noch offen" };
+  const mid = (166 + linkEnd) / 2;
+
+  const toneFill = { good: "var(--success)", medium: "var(--viz-b)", poor: "var(--warn)" } as const;
+  const axes = ev.axes
+    .map((a, i) => {
+      const y = 198 + i * 27;
+      const bar =
+        a.tone === "unsafe"
+          ? `<rect x="215" y="${y}" width="360" height="14" rx="7" class="svg-warn-fill" opacity="0.35"/>`
+          : a.tone === "open"
+            ? ""
+            : `<rect x="215" y="${y}" width="${a.level * 120}" height="14" rx="7" fill="${toneFill[a.tone]}"/>`;
+      return `<g data-axis="${a.id}" data-level="${a.level}" data-tone="${a.tone}"><text x="20" y="${y + 11}" class="svg-tiny">${esc(a.label)}</text>
+        <rect x="215" y="${y}" width="360" height="14" rx="7" class="svg-track"/>${bar}
+        <line x1="335" y1="${y}" x2="335" y2="${y + 14}" class="svg-grid"/><line x1="455" y1="${y}" x2="455" y2="${y + 14}" class="svg-grid"/>
+        <text x="588" y="${y + 11}" class="svg-small-strong">${a.tone === "unsafe" ? "✕ " : a.tone === "good" ? "✓ " : ""}${esc(a.text)}</text></g>`;
+    })
+    .join("");
+
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 314" role="img" aria-label="Kontaktbrücke zwischen ${esc(scene.home)} und ${esc(scene.partners.join(", "))}: ${esc(link.text)}. ${esc(ev.axes.map((a) => `${a.label}: ${a.text}`).join("; "))}">
+    <rect x="0" y="0" width="690" height="314" rx="12" class="svg-canvas"/>
+    <text x="20" y="25" class="svg-small-strong">${esc(scene.categoryLabel)} · ${esc(scene.who)}</text>
+    <rect x="434" y="9" width="236" height="24" rx="8" ${STATUS_FILL[ev.statusLevel]}/>
+    <text x="552" y="25" text-anchor="middle" class="svg-small-strong">${esc(ev.pill)}</text>
+    <line x1="20" y1="136" x2="670" y2="136" stroke="var(--line)" stroke-width="2"/>
+    ${house(112, 135, 62, "var(--viz-a)")}
+    ${partnerX.map((x) => house(x, 135, 62, "var(--viz-c)")).join("")}
+    <text x="112" y="155" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${esc(scene.home)}</text>
+    ${partnerX.map((x, i) => `<text x="${x}" y="155" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${esc(scene.partners[i]!)}</text>`).join("")}
+    <line data-link x1="166" y1="118" x2="${linkEnd}" y2="118" stroke="${link.stroke}" stroke-width="${link.width}" stroke-linecap="round" ${link.dash ? `stroke-dasharray="${link.dash}"` : ""}/>
+    ${ev.allOk ? `${person(mid - 17, 114, 30, "var(--viz-a)")}${person(mid + 17, 114, 30, "var(--viz-c)")}` : ""}
+    <text x="${mid}" y="70" text-anchor="middle" class="svg-small-strong">${esc(link.text)}</text>
+    <text x="20" y="184" class="svg-sub-tiny">Modellannahme: grobe Einschätzung zu dieser Szene, keine Messwerte und keine Note für Eltern</text>
+    ${axes}
+  </svg>`;
+
+  const group = (
+    key: "firstStep" | "followUp",
+    prompt: string,
+    options: readonly { readonly id: string; readonly label: string }[],
+  ) => `<fieldset class="lab-choice lab-span-full"><legend>${esc(prompt)}</legend>${options
+    .map(
+      (o) => `<label class="lab-toggle">
+        <input type="radio" name="cp-${key}" value="${o.id}" data-cp="${key}" ${state[key] === o.id ? "checked" : ""}/>
+        <span>${esc(o.label)}</span>
+      </label>`,
+    )
+    .join("")}</fieldset>`;
+
+  return `<section class="panel lab-panel" data-lab="community-playdate" aria-labelledby="lab-community-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 5 · GEMEINSCHAFTS-PRÜFSTAND</span></div>
+    <h2 id="lab-community-title">Gemeinschafts- &amp; Spielverabredungs-Prüfstand (Alex, Sam &amp; Kim)</h2>
+    <p class="small">Acht fiktive Szenen, jede mit eigenen Antworten: Wähle zuerst den nächsten kleinen Schritt und dann, wie es weitergeht. Die Brücke zwischen den Häusern reagiert sofort.</p>
+    ${svg}
+    <div class="lab-controls">
+      <label class="lab-span-full">Fiktive Szene wählen (8 Fälle)
+        <select data-cp="sceneId">${COMMUNITY_SCENES.map(
+          (s) =>
+            `<option value="${s.id}" ${s.id === scene.id ? "selected" : ""}>${esc(s.categoryLabel)}: ${esc(s.title)}</option>`,
+        ).join("")}</select>
+      </label>
+    </div>
+    <div class="lab-label-card" style="margin:12px 0">
+      <div class="lab-label-head">
+        <strong>${esc(scene.title)}</strong>
+        <small>${esc(scene.timeHint)}</small>
+      </div>
+      <p style="margin:0">${esc(scene.situation)}</p>
+    </div>
+    <div class="lab-controls">
+      ${group("firstStep", scene.firstPrompt, scene.firstSteps)}
+      ${group("followUp", scene.followPrompt, scene.followUps)}
+    </div>
+    ${statusHtml(ev.statusLevel, ev.summary, ev.notes)}
+    <p class="small">Grundlage dieser Szene: ${esc(scene.basis)}</p>
+    ${goalsHtml(trackedGoals)}
+  </section>`;
+}
+
+const ROW_FILL: Record<string, string> = {
+  fixed: 'fill="var(--viz-a)"',
+  perfection: 'fill="var(--viz-b)"',
+  events: 'fill="var(--viz-b)" opacity="0.55"',
+  overhead: 'fill="var(--muted)"',
+  base: 'fill="var(--viz-c)" opacity="0.5"',
+  village: 'fill="var(--viz-c)"',
+  pause: 'fill="var(--success)"',
+  coparent: 'fill="var(--viz-c)" opacity="0.75"',
+  "early-help": 'fill="var(--success)" opacity="0.7"',
+  counselling: 'fill="var(--accent)" opacity="0.75"',
+};
+
+function buildEnergySvg(state: EnergyBalanceState, ev: EnergyBalanceEvaluation): string {
+  const angle = Math.max(-12, Math.min(12, ev.difference * 1.6));
+  const rad = (angle * Math.PI) / 180;
+  const half = 170;
+  const dx = Math.round(half * Math.cos(rad));
+  const dy = Math.round(half * Math.sin(rad));
+  const pan = (x: number, y: number, rows: EnergyBalanceEvaluation["loadRows"]) => {
+    const units = rows.flatMap((r) => Array.from({ length: r.points }, () => r.id));
+    const panY = y + 74;
+    const blocks = units
+      .map(
+        (id, i) =>
+          `<rect data-block="${id}" x="${x - 60 + (i % 6) * 20 + 1}" y="${panY - 14 - Math.floor(i / 6) * 14}" width="18" height="12" rx="2.5" ${ROW_FILL[id]}/>`,
+      )
+      .join("");
+    return `<path d="M${x} ${y}L${x - 68} ${panY}M${x} ${y}L${x + 68} ${panY}" stroke="var(--muted)" stroke-width="1.4" fill="none"/>
+      ${blocks}<path d="M${x - 74} ${panY}H${x + 74}Q${x + 60} ${panY + 10} ${x} ${panY + 10}T${x - 74} ${panY}Z" fill="var(--muted)"/>`;
+  };
+  const list = (x: number, rows: EnergyBalanceEvaluation["loadRows"]) =>
+    rows
+      .map((r, i) => {
+        const y = 262 + i * 17;
+        return `<rect x="${x}" y="${y - 9}" width="11" height="11" rx="2.5" ${ROW_FILL[r.id]}/>
+          <text x="${x + 18}" y="${y}" class="svg-sub-tiny">${esc(r.label)}</text>
+          <text x="${x + 290}" y="${y}" text-anchor="end" class="svg-sub-tiny" font-weight="600">${r.fits ? r.points : "passt hier nicht"}</text>`;
+      })
+      .join("");
+  const points = (n: number) => `${n} ${n === 1 ? "Punkt" : "Punkte"}`;
+  const priority =
+    ev.hasWarningSign && state.firstHelp !== "unselected"
+      ? ev.helpOk
+        ? "Erst Hilfe, danach Entlastung"
+        : "Das Warnzeichen geht vor"
+      : "";
+
+  return `<svg class="lab-svg" viewBox="0 0 690 362" role="img" aria-label="Energie-Waage für ${esc(ev.profile.label)}: Belastungen ${points(ev.load)}, Ressourcen ${points(ev.resources)}. ${esc(ev.pill)}">
+    <rect x="0" y="0" width="690" height="362" rx="12" class="svg-canvas"/>
+    <text x="20" y="25" class="svg-small-strong">${esc(ev.profile.label)}</text>
+    <rect x="434" y="9" width="236" height="24" rx="8" ${STATUS_FILL[ev.statusLevel]}/>
+    <text x="552" y="25" text-anchor="middle" class="svg-small-strong">${esc(ev.pill)}</text>
+    <text x="20" y="44" class="svg-sub-tiny">Modellannahme mit erfundenen Punkten: kein Messwert, kein Test, keine Diagnose</text>
+    <g data-scale data-difference="${ev.difference}" ${priority ? 'opacity="0.38"' : ""}>
+      <path d="M345 94L327 214H363Z" fill="var(--muted)" opacity="0.55"/><rect x="295" y="212" width="100" height="7" rx="3.5" fill="var(--muted)"/>
+      <line x1="${345 - dx}" y1="${94 - dy}" x2="${345 + dx}" y2="${94 + dy}" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="345" cy="94" r="8" fill="var(--accent)"/>
+      ${pan(345 - dx, 94 - dy, ev.loadRows)}
+      ${pan(345 + dx, 94 + dy, ev.resourceRows)}
+    </g>
+    ${priority ? `<rect x="215" y="112" width="260" height="34" rx="9" class="svg-card"/><rect x="215" y="112" width="260" height="34" rx="9" ${STATUS_FILL[ev.statusLevel]}/><text x="345" y="134" text-anchor="middle" class="svg-label">${priority}</text>` : ""}
+    <text x="20" y="243" class="svg-label">Belastungen: ${points(ev.load)}</text>
+    <text x="380" y="243" class="svg-label">Ressourcen: ${points(ev.resources)}</text>
+    ${list(20, ev.loadRows)}
+    ${list(380, ev.resourceRows)}
+  </svg>`;
+}
+
+function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<string>): string {
+  const ev = evaluateEnergyBalance(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const p = ev.profile;
+  return `<section class="panel lab-panel" data-lab="energy-balance" aria-labelledby="lab-energy-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 6 · RESSOURCEN-WAAGE</span></div>
+    <h2 id="lab-energy-title">Eltern-Energie- &amp; BR²-Ressourcen-Waage (fiktive Haushalte)</h2>
+    <p class="small">Prüfe zuerst, ob ein Warnzeichen vorliegt. Senke dann veränderbare Belastungen und wähle höchstens drei neue Entlastungen. Die Waage ist ein Denkmodell nach der BR²-Idee und sagt nichts über dich aus.</p>
+    <div data-eb-live="svg">${buildEnergySvg(state, ev)}</div>
+    <div class="lab-controls">
+      <label class="lab-span-full">Fiktiven Haushalt wählen (6 Fälle)
+        <select data-eb="profileId">${ENERGY_PROFILES.map(
+          (x) => `<option value="${x.id}" ${x.id === p.id ? "selected" : ""}>${esc(x.label)}</option>`,
+        ).join("")}</select>
+      </label>
+    </div>
+    <div class="lab-label-card" style="margin:12px 0">
+      <div class="lab-label-head"><strong>${esc(p.title)}</strong></div>
+      <p style="margin:0">${esc(p.situation)}</p>
+    </div>
+    <div class="lab-controls">
+      <fieldset class="lab-choice lab-span-full"><legend>1. Was ist zuerst dran?</legend>${FIRST_HELP_OPTIONS.map(
+        (o) => `<label class="lab-toggle">
+          <input type="radio" name="eb-firstHelp" value="${o.id}" data-eb="firstHelp" ${state.firstHelp === o.id ? "checked" : ""}/>
+          <span>${esc(o.label)}</span>
+        </label>`,
+      ).join("")}</fieldset>
+      <label><span>2. Eigener Anspruch: <strong data-eb-live="perfection">${esc(PERFECTION_LABELS[state.perfection]!)}</strong></span>
+        <input type="range" min="0" max="3" step="1" value="${state.perfection}" aria-valuetext="${esc(PERFECTION_LABELS[state.perfection]!)}" style="--control-value:${state.perfection};--attr-min:0;--attr-max:3" data-eb="perfection"/>
+      </label>
+      <label><span>3. Termine pro Woche: <strong data-eb-live="events">${esc(EVENTS_LABELS[state.events]!)}</strong></span>
+        <input type="range" min="0" max="3" step="1" value="${state.events}" aria-valuetext="${esc(EVENTS_LABELS[state.events]!)}" style="--control-value:${state.events};--attr-min:0;--attr-max:3" data-eb="events"/>
+      </label>
+      <fieldset class="lab-choice lab-span-full"><legend>4. Neue Entlastungen (höchstens drei auf einmal)</legend>${RESOURCE_OPTIONS.map(
+        (r) => `<label class="lab-toggle">
+          <input type="checkbox" data-eb-resource="${r.id}" ${state.resources[r.id] ? "checked" : ""}/>
+          <span>${esc(r.label)}</span>
+        </label>`,
+      ).join("")}</fieldset>
+    </div>
+    <div data-eb-live="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
+    <div data-eb-live="goals">${goalsHtml(trackedGoals)}</div>
+  </section>`;
+}
+
 export function labHtml(kind: LabKind, states: AllLabStates): string {
   switch (kind) {
     case "dev-compass":
@@ -805,6 +1053,13 @@ export function labHtml(kind: LabKind, states: AllLabStates): string {
       return renderChildSafetyLab(states.childSafety, states.reachedGoals["child-safety"]);
     case "media-awmf":
       return renderMediaAwmfLab(states.mediaAwmf, states.reachedGoals["media-awmf"]);
+    case "community-playdate":
+      return renderCommunityPlaydateLab(
+        states.communityPlaydate,
+        states.reachedGoals["community-playdate"],
+      );
+    case "energy-balance":
+      return renderEnergyBalanceLab(states.energyBalance, states.reachedGoals["energy-balance"]);
   }
 }
 
@@ -941,6 +1196,63 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
           (states.mediaAwmf as unknown as Record<string, unknown>)[key] = sel.value;
         }
         rerender(`[data-ma="${key}"]`);
+      });
+    });
+  } else if (kind === "community-playdate") {
+    panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-cp]").forEach((el) => {
+      el.addEventListener("change", () => {
+        const key = el.dataset.cp as keyof CommunityPlaydateState;
+        if (key === "sceneId") {
+          states.communityPlaydate = { sceneId: el.value, firstStep: "unselected", followUp: "unselected" };
+          rerender('[data-cp="sceneId"]');
+        } else {
+          states.communityPlaydate[key] = el.value;
+          rerender(`[data-cp="${key}"][value="${el.value}"]`);
+        }
+      });
+    });
+  } else if (kind === "energy-balance") {
+    // Same in-place pattern as sleep-sids: slider nodes stay alive while SVG, status and goals follow.
+    const updateEnergyInPlace = () => {
+      const ev = evaluateEnergyBalance(states.energyBalance);
+      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["energy-balance"]);
+      const slot = (name: string) => panel.querySelector<HTMLElement>(`[data-eb-live="${name}"]`);
+      const svgSlot = slot("svg");
+      if (svgSlot) svgSlot.innerHTML = buildEnergySvg(states.energyBalance, ev);
+      const statusSlot = slot("status");
+      if (statusSlot) statusSlot.innerHTML = statusHtml(ev.statusLevel, ev.summary, ev.notes);
+      const goalsSlot = slot("goals");
+      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
+    };
+    panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-eb]").forEach((el) => {
+      const key = el.dataset.eb as "profileId" | "firstHelp" | "perfection" | "events";
+      if (key === "perfection" || key === "events") {
+        el.addEventListener("input", () => {
+          const level = Number(el.value) as LoadLevel;
+          const text = (key === "perfection" ? PERFECTION_LABELS : EVENTS_LABELS)[level]!;
+          states.energyBalance[key] = level;
+          el.style.setProperty("--control-value", String(level));
+          el.setAttribute("aria-valuetext", text);
+          const readout = panel.querySelector<HTMLElement>(`[data-eb-live="${key}"]`);
+          if (readout) readout.textContent = text;
+          updateEnergyInPlace();
+        });
+      } else {
+        el.addEventListener("change", () => {
+          if (key === "profileId") {
+            states.energyBalance = energyStateFor(el.value);
+            rerender('[data-eb="profileId"]');
+          } else {
+            states.energyBalance.firstHelp = el.value as FirstHelpId;
+            updateEnergyInPlace();
+          }
+        });
+      }
+    });
+    panel.querySelectorAll<HTMLInputElement>("[data-eb-resource]").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        states.energyBalance.resources[cb.dataset.ebResource as ResourceId] = cb.checked;
+        updateEnergyInPlace();
       });
     });
   }

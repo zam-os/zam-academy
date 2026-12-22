@@ -153,7 +153,7 @@ function switchView(next: typeof view): void {
 }
 
 function heroBannerSvg(): string {
-  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über den Ausbauplan von Super-Mom / Super-Dad: Lernbereiche 1 bis 4 sind in Stufe 2 aktiv, Lernbereiche 5 und 6 folgen in Stufe 3">
+  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über Super-Mom / Super-Dad: Alle sechs Lernbereiche mit 22 Lektionen und 8 Hauptlaboren sind aktiv">
     <rect x="0" y="0" width="388" height="276" rx="14" class="svg-canvas"/>
     <rect x="12" y="12" width="176" height="78" rx="10" class="svg-card" stroke="hsl(348 70% 42%)" stroke-width="2.4"/>
     <text x="24" y="34" class="svg-small-strong">LB 1 · Entwicklung</text>
@@ -175,15 +175,15 @@ function heroBannerSvg(): string {
     <text x="212" y="142" class="svg-sub-tiny">Unfälle · StVO · AWMF S2k</text>
     <text x="212" y="162" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 2 Labore</text>
 
-    <rect x="12" y="188" width="176" height="74" rx="10" class="svg-card" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.78"/>
+    <rect x="12" y="188" width="176" height="74" rx="10" class="svg-card" stroke="hsl(152 62% 30%)" stroke-width="2.4"/>
     <text x="24" y="210" class="svg-small-strong">LB 5 · Gemeinschaft</text>
     <text x="24" y="228" class="svg-sub-tiny">Elternnetz · Freunde</text>
-    <text x="24" y="248" class="svg-sub-tiny">Geplant · Stufe 3</text>
+    <text x="24" y="248" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 3 Lekt. + 1 Labor</text>
 
-    <rect x="200" y="188" width="176" height="74" rx="10" class="svg-card" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.78"/>
+    <rect x="200" y="188" width="176" height="74" rx="10" class="svg-card" stroke="hsl(192 72% 32%)" stroke-width="2.4"/>
     <text x="212" y="210" class="svg-small-strong">LB 6 · Eltern-Kraft</text>
     <text x="212" y="228" class="svg-sub-tiny">Co-Parenting · Hilfen</text>
-    <text x="212" y="248" class="svg-sub-tiny">Geplant · Stufe 3</text>
+    <text x="212" y="248" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 3 Lekt. + 1 Labor</text>
   </svg>`;
 }
 
@@ -201,7 +201,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · FAMILIE &amp; FÜRSORGE · 0–10 JAHRE</span>
         <h1>Super-Mom / Super-Dad</h1>
-        <p>Evidenzbasiertes Alltagswissen für Eltern und Bezugspersonen von Kindern zwischen 0 und 10 Jahren — ohne Perfektionsdruck und ohne künstlichen „Eltern-Score“: <strong>Stufe 2 (LB 1–LB 4 · 16 Kernlektionen · 6 interaktive Hauptlabore · 64 ZAM-Karten)</strong> begleitet die fiktive Nachbarschaft von Alex &amp; Sam (mit Mika &amp; Lina) und der alleinerziehenden Kim (mit Noah) bei Bindung &amp; SIDS-Schutz, Co-Regulation &amp; gewaltfreien Grenzen (§ 1631 BGB), freiem Spiel, Vorlesen &amp; 0-€-Freizeit sowie Unfallprävention, StVO, Vorsorge U1–U10 und Medienbegleitung (AWMF S2k 027-075, JuSchG, Sharenting).</p>
+        <p>Evidenzbasiertes Alltagswissen für Eltern und Bezugspersonen von Kindern zwischen 0 und 10 Jahren — ohne Perfektionsdruck und ohne künstlichen „Eltern-Score“: <strong>Der Vollausbau (LB 1–LB 6 · 22 Kernlektionen · 8 interaktive Hauptlabore · 88 ZAM-Karten)</strong> begleitet die fiktive Nachbarschaft von Alex &amp; Sam (mit Mika &amp; Lina) und der alleinerziehenden Kim (mit Noah) bei Bindung &amp; SIDS-Schutz, Co-Regulation &amp; gewaltfreien Grenzen (§ 1631 BGB), freiem Spiel, Vorlesen &amp; 0-€-Freizeit, Unfallprävention, StVO, Vorsorge U1–U10 und Medienbegleitung (AWMF S2k 027-075, JuSchG, Sharenting), Eltern-Kontakten &amp; Kinderfreundschaften sowie Co-Parenting, Eltern-Energie (BR²) &amp; professionellen Hilfen.</p>
         <div class="self-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>
@@ -235,13 +235,13 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>Stigmafreie Hilfe &amp; Notfallnummern (Deutschland)</strong>
-      <p><strong>24/7 rund um die Uhr:</strong> Notruf <strong>112</strong> · Ärztlicher Bereitschaftsdienst <strong>116 117</strong> · Giftnotruf · TelefonSeelsorge <strong>0800 111 0 111</strong> / <strong>0800 111 0 222</strong> · Hilfetelefon Gewalt gegen Frauen <strong>116 016</strong>.</p>
-      <p class="small"><strong>Zu Beratungszeiten:</strong> Elterntelefon <strong>0800 111 0 550</strong> (Mo/Mi/Fr 9–17, Di/Do 9–19 Uhr) · Kinder-/Jugendtelefon <strong>116 111</strong> (Mo–Sa 14–20 Uhr) · Hilfetelefon Gewalt an Männern <strong>0800 1239900</strong> (Mo–Do 8–20, Fr 8–15 Uhr) · Hilfe-Telefon Sexueller Missbrauch <strong>0800 22 55 530</strong> (Mo/Mi/Fr 9–14, Di/Do 15–20 Uhr) · Frühe Hilfen &amp; Schreiambulanzen (<a href="https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/" target="_blank" rel="noopener noreferrer">elternsein.info</a>).</p>
+      <p><strong>24/7 rund um die Uhr:</strong> Notruf <strong>112</strong> · Polizei bei akuter Gewalt <strong>110</strong> · Ärztlicher Bereitschaftsdienst <strong>116 117</strong> · Giftnotruf · TelefonSeelsorge <strong>0800 111 0 111</strong> / <strong>0800 111 0 222</strong> · Hilfetelefon Gewalt gegen Frauen <strong>116 016</strong>.</p>
+      <p class="small"><strong>Zu Beratungszeiten:</strong> Elterntelefon <strong>0800 111 0 550</strong> (Mo/Mi/Fr 9–17, Di/Do 9–19 Uhr) · Kinder-/Jugendtelefon <strong>116 111</strong> (Mo–Sa 14–20 Uhr) · Hilfetelefon Gewalt an Männern <strong>0800 1239900</strong> (Mo–Do 8–20, Fr 8–15 Uhr) · Hilfe-Telefon Sexueller Missbrauch <strong>0800 22 55 530</strong> (Mo/Mi/Fr 9–14, Di/Do 15–20 Uhr, nicht an bundesweiten Feiertagen, am 24. und 31. Dezember) · Erziehungsberatung nach § 28 SGB VIII (<a href="https://www.bke.de/" target="_blank" rel="noopener noreferrer">bke.de</a>) · Frühe Hilfen &amp; Schreiambulanzen (<a href="https://www.elternsein.info/fruehe-hilfen/was-sind-fruehe-hilfen/" target="_blank" rel="noopener noreferrer">elternsein.info</a>).</p>
     </aside>
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die sechs Hauptlabore in LB 1 bis LB 4 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
-      <p class="small">Stufe 2 (16 Kernlektionen in LB 1–LB 4 · 6 Hauptlabore · 64 ZAM-Karten; LB 5 und LB 6 folgen in Stufe 3): Alle Übungen nutzen fiktive Familienbeispiele; es werden keine persönlichen Kinder- oder Gesundheitsdaten erhoben.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die acht Hauptlabore in LB 1 bis LB 6 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p class="small">Vollausbau (22 Kernlektionen in LB 1–LB 6 · 8 Hauptlabore · 88 ZAM-Karten): Alle Übungen nutzen fiktive Familienbeispiele; es werden keine persönlichen Kinder- oder Gesundheitsdaten erhoben.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -536,13 +536,13 @@ function renderReference(): string {
       <dl>${TERMS.map(([term, def]) => `<dt>${esc(term)}</dt><dd>${esc(def)}</dd>`).join("")}</dl>
     </section>
     <section class="panel">
-      <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Ausbauplan</h2>
+      <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Umfang</h2>
       <p>Fortschritt und eigene Texte speichert die App ausschließlich lokal in diesem Browserprofil (<code>localStorage</code>). Sie erhebt weder persönliche Kinder- noch Gesundheitsdaten und vergibt keinen künstlichen „Eltern-Score“. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket vermittelt evidenzbasiertes Alltagswissen und ersetzt keine kinderärztliche, psychotherapeutische oder rechtliche Fachberatung. Themen zu kindlicher Ernährung, Beikost und Essenssicherheit (Honig, Nüsse, Trauben) findest du im Schwesterpaket <strong>Gesunde Ernährung</strong>, Haushaltsordnung und kindersichere Reinigerlagerung in <strong>Meister der Klarheit und Ordnung</strong>.</p>
-      <p class="small">Stufe 2 (LB 1–LB 4 · 16 Kernlektionen · 6 Hauptlabore · 64 ZAM-Karten): In Stufe 3 schließen LB 5 (Familiengemeinschaft &amp; Kinderfreundschaften) und LB 6 (Co-Parenting, Parental Burnout BR² &amp; Frühe Hilfen) den Vollausbau ab.</p>
+      <p class="small">Vollausbau: 6 Lernbereiche · 22 Kernlektionen · 8 Hauptlabore · 88 ZAM-Karten. Die Hauptlabore arbeiten mit fiktiven Fällen und gekennzeichneten Modellannahmen; sie sind keine Tests und stellen keine Diagnosen.</p>
     </section>
     <section class="panel">
-      <h2>Quellenbasis (Stufe 2 · LB 1–LB 4)</h2>
+      <h2>Quellenbasis (LB 1–LB 6)</h2>
       <p class="small">Die App und alle Übungen laufen vollständig offline. Verlinkte Quellen öffnen sich erst bei Klick im Browser.</p>
       <ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>
     </section>
@@ -593,7 +593,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs-, Entwicklungs- und Schutzwissen aus Stufe 2 (LB 1–LB 4) mit 64 atomaren Wiederholungskarten (16 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs-, Entwicklungs- und Schutzwissen aus LB 1–LB 6 mit 88 atomaren Wiederholungskarten (22 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>

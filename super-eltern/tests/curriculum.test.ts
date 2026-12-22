@@ -42,15 +42,21 @@ const PINNED_IDS = [
   "verkehr-vorsorge-notfall",
   "bildschirmzeit-awmf-vorbild",
   "medienregeln-sharenting-schutz",
+  "elternnetzwerk-modernes-dorf",
+  "kinderfreundschaften-ausserhalb-kita",
+  "mehrfamilien-rituale-entlastung",
+  "coparenting-familienformen",
+  "parental-burnout-energie",
+  "fruehe-hilfen-grenzen-anlaufstellen",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 
-describe("curriculum & German learner-text conventions (Stufe 2)", () => {
-  it("pins all 16 semantic lesson IDs for Stufe 2 (LB 1–LB 4) and attaches all 6 flagship labs", () => {
+describe("curriculum & German learner-text conventions", () => {
+  it("pins all 22 semantic lesson IDs (LB 1–LB 6) and attaches all 8 flagship labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(16);
-    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4]);
+    expect(CORE_LESSONS).toHaveLength(22);
+    expect(STAGES.map((s) => s.lb)).toEqual([1, 2, 3, 4, 5, 6]);
     const labs = LESSONS.map((l) => l.lab).filter(Boolean);
     expect(labs).toEqual([
       "dev-compass",
@@ -59,6 +65,8 @@ describe("curriculum & German learner-text conventions (Stufe 2)", () => {
       "play-leisure",
       "child-safety",
       "media-awmf",
+      "community-playdate",
+      "energy-balance",
     ]);
   });
 
@@ -122,8 +130,8 @@ describe("curriculum & German learner-text conventions (Stufe 2)", () => {
       }
     }
     expect(usedSources.size).toBe(SOURCES.length);
-    expect(SOURCES.length).toBe(68);
-    expect(TERMS.length).toBeGreaterThanOrEqual(22);
+    expect(SOURCES.length).toBe(109);
+    expect(TERMS.length).toBeGreaterThanOrEqual(32);
   });
 
   it("enforces all safety guardrails, legal distinctions, exact source citations and German prose conventions", () => {
@@ -288,6 +296,43 @@ describe("curriculum & German learner-text conventions (Stufe 2)", () => {
     expect(awmfSvg).toContain("kein freier Internetzugang");
   });
 
+  it("keeps Stage 3 facts on help lines, law and studies exact (LB 5 & LB 6)", () => {
+    const text = (id: string) => JSON.stringify(findLesson(id));
+
+    // 24/7 services and services with fixed hours stay separated.
+    const is247 = (nr: string) => HELPLINES.find((h) => h.contact.includes(nr))?.is24_7;
+    for (const nr of ["112", "110", "116 117", "0800 111 0 111", "116 016"]) expect(is247(nr)).toBe(true);
+    for (const nr of ["0800 22 55 530", "0800 111 0 550", "116 111", "0800 1239900"]) expect(is247(nr)).toBe(false);
+    const help = findLesson("fruehe-hilfen-grenzen-anlaufstellen")!;
+    const [aroundClock, fixedHours] = help.safetyNote!.body.split("Zu festen Zeiten:");
+    for (const n of ["112", "110", "116 117", "0800 111 0 111", "116 016"]) expect(aroundClock).toContain(n);
+    for (const n of ["0800 22 55 530", "0800 111 0 550", "116 111", "0800 1239900"]) {
+      expect(aroundClock).not.toContain(n);
+      expect(fixedHours).toContain(n);
+    }
+
+    const burnout = text("parental-burnout-energie");
+    for (const fact of ["923 Eltern", "17 409 Eltern", "Beobachtungsstudie", "nach einem Jahr nichts mehr", "sofort 112"]) {
+      expect(burnout).toContain(fact);
+    }
+    expect(text("elternnetzwerk-modernes-dorf")).toContain("keine Studie über Eltern");
+
+    const rituals = text("mehrfamilien-rituale-entlastung");
+    for (const fact of ["mehr als 15 Stunden pro Woche, gegen Entgelt und länger als drei Monate", "Einzelfall", "§ 21 Abs. 1a StVO", "keine Rechtsberatung"]) {
+      expect(rituals).toContain(fact);
+    }
+    const coparenting = text("coparenting-familienformen");
+    for (const fact of ["erheblicher Bedeutung", "allein sorgeberechtigten Elternteil verheiratet", "116 016", "110"]) {
+      expect(coparenting).toContain(fact);
+    }
+    const abuse = text("fruehe-hilfen-grenzen-anlaufstellen");
+    for (const fact of ["Kein Kind kann sich alleine schützen", "Versprich nicht", "§ 8a SGB VIII", "1 bis 2 von 1 000"]) {
+      expect(abuse).toContain(fact);
+    }
+    // Dead or redirecting sites must never return.
+    for (const s of SOURCES) expect(s.url).not.toMatch(/trau-dich|vamv/);
+  });
+
   it("formats German decimals with comma and real minus sign", () => {
     expect(fmt(3.5)).toBe("3,5");
     expect(fmt(-12.5)).toBe("−12,5");
@@ -316,12 +361,12 @@ describe("coverage.json & cell.json contracts", () => {
     }
   });
 
-  it("validates cell.json atoms, 80 independent ULIDs, safety-card steps in order, StVO/AWMF/Sharenting rules", () => {
+  it("validates cell.json atoms, 110 independent ULIDs, safety-card steps in order, StVO/AWMF/Sharenting rules", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.2");
+    expect(cell.version).toBe("2026.12.3");
     expect(cell.atoms).toHaveLength(LESSONS.length);
     const totalCards = cell.atoms.reduce((sum, atom) => sum + atom.practice_items.length, 0);
-    expect(totalCards).toBe(64);
+    expect(totalCards).toBe(88);
 
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const seenIds = new Set<string>();
@@ -337,9 +382,9 @@ describe("coverage.json & cell.json contracts", () => {
       expect(atom.typical_age_min).toBe(18);
       expect(atom.curricula[0]?.provider).toBe("zam-academy");
       expect(atom.curricula[0]?.subject).toBe("super-eltern");
-      expect(["etappe-1", "etappe-2", "etappe-3", "etappe-4"]).toContain(
-        atom.curricula[0]?.topic_code,
-      );
+      const lessonOfAtom = LESSONS.find((l) => lessonLink(l.id) === atom.source_link)!;
+      expect(atom.curricula[0]?.topic_code).toBe(`etappe-${lessonOfAtom.lb}`);
+      expect(atom.curricula[0]?.topic_title).toBe(STAGES[lessonOfAtom.lb - 1]!.title);
       expect(atom.practice_items.length).toBe(4);
       atomLinks.add(atom.source_link);
 
@@ -369,9 +414,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     }
 
-    // All 80 ULIDs (16 atoms + 64 cards) must carry independent random entropy
-    expect(seenIds.size).toBe(80);
-    expect(entropyPrefixes.size).toBe(80);
+    // All 110 ULIDs (22 atoms + 88 cards) must carry independent random entropy
+    expect(seenIds.size).toBe(110);
+    expect(entropyPrefixes.size).toBe(110);
 
     for (const lesson of LESSONS) {
       expect(atomLinks.has(lessonLink(lesson.id))).toBe(true);
@@ -414,6 +459,21 @@ describe("coverage.json & cell.json contracts", () => {
     const madiganCard = bySlug.get("se-medien-coviewing-vs-hintergrundtv")!;
     expect(madiganCard.concept).toContain("Bildschirmzeit-Dauer");
     expect(madiganCard.concept).not.toContain("Unbegleitete");
+
+    // Stage 3 regressions
+    const suicideCard = bySlug.get("se-burnout-suizidankuendigung")!;
+    expect(suicideCard.concept).toContain("bei ihm bleiben und sofort 112 rufen");
+    const liabilityCard = bySlug.get("se-rituale-haftung-832-bgb")!;
+    expect(liabilityCard.concept).toContain("Aufsichtspflicht erfüllt");
+    expect(liabilityCard.concept).toContain("auch bei gehöriger Aufsicht entstanden");
+    const permitCard = bySlug.get("se-rituale-erlaubnis-43-sgb8")!;
+    for (const part of ["mehr als 15 Stunden", "gegen Entgelt", "länger als drei Monate"]) {
+      expect(permitCard.concept).toContain(part);
+    }
+    const stepParentCard = bySlug.get("se-coparenting-1687b-stiefeltern")!;
+    expect(stepParentCard.concept).toContain("Ehegatte eines allein sorgeberechtigten Elternteils");
+    const cochraneCard = bySlug.get("se-burnout-cochrane-dauer")!;
+    expect(cochraneCard.concept).toContain("nach einem Jahr war nichts mehr nachweisbar");
   });
 });
 

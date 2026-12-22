@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · SUPER-MOM / SUPER-DAD (WELTWISSEN · STUFE 2 · LB 1–LB 4)
+ZAM ACADEMY · SUPER-MOM / SUPER-DAD (WELTWISSEN · LB 1–LB 6)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Stufe 2 (16 Kernlektionen in LB 1-LB 4, 6 Hauptlabore):
+Vollausbau (22 Kernlektionen in LB 1-LB 6, 8 Hauptlabore):
 - Lernbereich 1: Entwicklung, Bindung & altersgerechte Beduerfnisse (0-10 J.)
   (4 Lektionen + Alters- & Beduerfnis-Kompass 0-10 J. sowie
   Schlaf- & SIDS-Sicherheits-Pruefstand inkl. Familienbett-Regeln,
@@ -94,11 +94,16 @@ Stufe 2 (16 Kernlektionen in LB 1-LB 4, 6 Hauptlabore):
   (4 Lektionen + Akuter Kinder- & Haushaltssicherheits-Pruefstand sowie
   AWMF-S2k-Medien- & Bildschirmzeit-Pruefstand: Ertrinken, Knopfzellen,
   StVO §§ 21/21a, Vorsorge U1-U9 + neue U10, JuSchG §§ 12/14 & Sharenting)
-- Stufe 3 geplant: LB 5 (Familiengemeinschaft & Kinderfreundschaften)
-  und LB 6 (Co-Parenting, Parental Burnout BR^2 & Fruehe Hilfen).
+- Lernbereich 5: Raus aus der Isolation: Familiengemeinschaft & Freundschaften
+  (3 Lektionen + Gemeinschafts- & Spielverabredungs-Pruefstand: offene Treffs,
+  Streit unter Kindern, 0-Euro-Waldtreff, Abhol-Tausch, § 832 BGB, § 43 SGB VIII)
+- Lernbereich 6: Co-Parenting, Eltern-Energie & professionelle Hilfen
+  (3 Lektionen + Eltern-Energie- & BR^2-Ressourcen-Waage: §§ 1627, 1684, 1687,
+  1687b BGB, Fruehe Hilfen, § 28 SGB VIII, Depression nach der Geburt,
+  Schutz vor sexualisierter Gewalt)
 
 Behalten mit ZAM: Die Zelle "Super-Mom / Super-Dad (ZAM Academy)"
-(64 atomare Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
+(88 atomare Karten in 22 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;
