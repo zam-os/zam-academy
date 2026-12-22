@@ -14,6 +14,7 @@ import {
   COMMUNITY_SCENES,
   changeCommunityPlaydate,
   type CommunityPlaydateEvaluation,
+  type CommunityScene,
   type CommunityPlaydateState,
   evaluateCommunityPlaydate,
 } from "./models/community-playdate-lab";
@@ -38,6 +39,7 @@ import {
   changeEnergyBalance,
   type EnergyBalanceEvaluation,
   type EnergyBalanceState,
+  type EnergyChange,
   energyStateFor,
   EVENTS_LABELS,
   evaluateEnergyBalance,
@@ -324,7 +326,7 @@ function buildSleepSidsSvg(state: SleepSidsState, ev: SleepSidsEvaluation): stri
       ? "✓ Alle Schutzregeln eingehalten"
       : ev.statusLevel === "hazard"
         ? `✕ ${ev.hazards.length === 1 ? "1 Sicherheitsrisiko aktiv" : `${ev.hazards.length} Sicherheitsrisiken aktiv`}`
-        : `⚠ ${ev.cautions.length} wichtiger Hinweis${ev.cautions.length === 1 ? "" : "e"}`;
+        : `⚠ ${ev.cautions.length === 1 ? "1 wichtiger Hinweis" : `${ev.cautions.length} wichtige Hinweise`}`;
   const tempText = `${state.roomTempC} °C (${p.isInfant ? "BIÖG-Richtwert 18 °C" : "Ziel 16–20 °C"})`;
   const sleepText = `${fmt(state.plannedSleepHours, 1)} h (AASM ${p.aasmMinH}–${p.aasmMaxH} h)`;
   const values: readonly (readonly [string, string])[] = [
@@ -1038,11 +1040,8 @@ function buildCommunitySvg(ev: CommunityPlaydateEvaluation): string {
     narrowValues(ev.axes.map((a) => [a.label, a.text]));
 }
 
-function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: Set<string>): string {
-  const ev = evaluateCommunityPlaydate(state);
-  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
-  const scene = ev.scene;
-
+/** Both questions of a scene. Without `state` nothing is chosen, as after every change of scene. */
+function communityChoices(scene: CommunityScene, state?: CommunityPlaydateState): string {
   const group = (
     key: "firstStep" | "followUp",
     prompt: string,
@@ -1050,17 +1049,41 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
   ) => `<fieldset class="lab-choice lab-span-full"><legend>${esc(prompt)}</legend>${options
     .map(
       (o) => `<label class="lab-toggle">
-        <input type="radio" name="cp-${key}" value="${o.id}" data-cp="${key}" ${state[key] === o.id ? "checked" : ""}/>
+        <input type="radio" name="cp-${key}" value="${o.id}" data-cp="${key}" ${state?.[key] === o.id ? "checked" : ""}/>
         <span>${esc(o.label)}</span>
       </label>`,
     )
     .join("")}</fieldset>`;
+  return `${group("firstStep", scene.firstPrompt, scene.firstSteps)}
+      ${group("followUp", scene.followPrompt, scene.followUps)}`;
+}
 
+function communitySlots(state: CommunityPlaydateState, reachedSet: Set<string>): LiveSlots {
+  const ev = evaluateCommunityPlaydate(state);
+  const scene = ev.scene;
+  return {
+    svg: buildCommunitySvg(ev),
+    scene: `<div class="lab-label-head">
+        <strong>${esc(scene.title)}</strong>
+        <small>${esc(scene.timeHint)}</small>
+      </div>
+      <p style="margin:0">${esc(scene.situation)}</p>`,
+    // Depends on the scene only: choosing an answer must not rebuild the radio button that has the focus.
+    choices: communityChoices(scene),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    basis: `Grundlage dieser Szene: ${esc(scene.basis)}`,
+    goals: goalsHtml(recordReachedGoals(ev.goals, reachedSet)),
+  };
+}
+
+function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: Set<string>): string {
+  const live = communitySlots(state, reachedSet);
+  const { scene } = evaluateCommunityPlaydate(state);
   return `<section class="panel lab-panel" data-lab="community-playdate" aria-labelledby="lab-community-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 5 · GEMEINSCHAFTS-PRÜFSTAND</span></div>
     <h2 id="lab-community-title">Gemeinschafts- &amp; Spielverabredungs-Prüfstand (Alex, Sam &amp; Kim)</h2>
     <p class="small">Acht fiktive Szenen, jede mit eigenen Antworten: Wähle zuerst den nächsten kleinen Schritt und dann, wie es weitergeht. Die Brücke zwischen den Häusern reagiert sofort.</p>
-    <div data-cp-live="svg">${buildCommunitySvg(ev)}</div>
+    <div data-cp-live="svg">${live.svg}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Szene wählen (8 Fälle)
         <select data-cp="sceneId">${COMMUNITY_SCENES.map(
@@ -1069,20 +1092,11 @@ function renderCommunityPlaydateLab(state: CommunityPlaydateState, reachedSet: S
         ).join("")}</select>
       </label>
     </div>
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head">
-        <strong>${esc(scene.title)}</strong>
-        <small>${esc(scene.timeHint)}</small>
-      </div>
-      <p style="margin:0">${esc(scene.situation)}</p>
-    </div>
-    <div class="lab-controls">
-      ${group("firstStep", scene.firstPrompt, scene.firstSteps)}
-      ${group("followUp", scene.followPrompt, scene.followUps)}
-    </div>
-    <div data-cp-live="status" role="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
-    <p class="small">Grundlage dieser Szene: ${esc(scene.basis)}</p>
-    <div data-cp-live="goals">${goalsHtml(trackedGoals)}</div>
+    <div class="lab-label-card" style="margin:12px 0" data-cp-live="scene">${live.scene}</div>
+    <div class="lab-controls" data-cp-live="choices">${communityChoices(scene, state)}</div>
+    <div data-cp-live="status" role="status">${live.status}</div>
+    <p class="small" data-cp-live="basis">${live.basis}</p>
+    <div data-cp-live="goals">${live.goals}</div>
   </section>`;
 }
 
@@ -1163,26 +1177,34 @@ function buildEnergySvg(state: EnergyBalanceState, ev: EnergyBalanceEvaluation):
     ]);
 }
 
-function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<string>): string {
+function energySlots(state: EnergyBalanceState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluateEnergyBalance(state);
-  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
-  const p = ev.profile;
+  return {
+    svg: buildEnergySvg(state, ev),
+    scene: `<div class="lab-label-head"><strong>${esc(ev.profile.title)}</strong></div>
+      <p style="margin:0">${esc(ev.profile.situation)}</p>`,
+    perfection: esc(PERFECTION_LABELS[state.perfection]!),
+    events: esc(EVENTS_LABELS[state.events]!),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(recordReachedGoals(ev.goals, reachedSet)),
+  };
+}
+
+function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<string>): string {
+  const live = energySlots(state, reachedSet);
   return `<section class="panel lab-panel" data-lab="energy-balance" aria-labelledby="lab-energy-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 6 · RESSOURCEN-WAAGE</span></div>
     <h2 id="lab-energy-title">Eltern-Energie- &amp; BR²-Ressourcen-Waage (fiktive Haushalte)</h2>
     <p class="small">Prüfe zuerst, ob ein Warnzeichen vorliegt. Senke dann veränderbare Belastungen und wähle höchstens drei neue Entlastungen. Die Waage ist ein Denkmodell nach der BR²-Idee und sagt nichts über dich aus.</p>
-    <div data-eb-live="svg">${buildEnergySvg(state, ev)}</div>
+    <div data-eb-live="svg">${live.svg}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktiven Haushalt wählen (6 Fälle)
         <select data-eb="profileId">${ENERGY_PROFILES.map(
-          (x) => `<option value="${x.id}" ${x.id === p.id ? "selected" : ""}>${esc(x.label)}</option>`,
+          (x) => `<option value="${x.id}" ${x.id === state.profileId ? "selected" : ""}>${esc(x.label)}</option>`,
         ).join("")}</select>
       </label>
     </div>
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head"><strong>${esc(p.title)}</strong></div>
-      <p style="margin:0">${esc(p.situation)}</p>
-    </div>
+    <div class="lab-label-card" style="margin:12px 0" data-eb-live="scene">${live.scene}</div>
     <div class="lab-controls">
       <fieldset class="lab-choice lab-span-full"><legend>1. Was ist zuerst dran?</legend>${FIRST_HELP_OPTIONS.map(
         (o) => `<label class="lab-toggle">
@@ -1190,10 +1212,10 @@ function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<strin
           <span>${esc(o.label)}</span>
         </label>`,
       ).join("")}</fieldset>
-      <label><span>2. Eigener Anspruch: <strong data-eb-live="perfection">${esc(PERFECTION_LABELS[state.perfection]!)}</strong></span>
+      <label><span>2. Eigener Anspruch: <strong data-eb-live="perfection">${live.perfection}</strong></span>
         <input type="range" min="0" max="3" step="1" value="${state.perfection}" aria-valuetext="${esc(PERFECTION_LABELS[state.perfection]!)}" style="--control-value:${state.perfection};--attr-min:0;--attr-max:3" data-eb="perfection"/>
       </label>
-      <label><span>3. Termine pro Woche: <strong data-eb-live="events">${esc(EVENTS_LABELS[state.events]!)}</strong></span>
+      <label><span>3. Termine pro Woche: <strong data-eb-live="events">${live.events}</strong></span>
         <input type="range" min="0" max="3" step="1" value="${state.events}" aria-valuetext="${esc(EVENTS_LABELS[state.events]!)}" style="--control-value:${state.events};--attr-min:0;--attr-max:3" data-eb="events"/>
       </label>
       <fieldset class="lab-choice lab-span-full"><legend>4. Neue Entlastungen (höchstens drei auf einmal)</legend>${RESOURCE_OPTIONS.map(
@@ -1203,8 +1225,8 @@ function renderEnergyBalanceLab(state: EnergyBalanceState, reachedSet: Set<strin
         </label>`,
       ).join("")}</fieldset>
     </div>
-    <div data-eb-live="status" role="status">${statusHtml(ev.statusLevel, ev.summary, ev.notes)}</div>
-    <div data-eb-live="goals">${goalsHtml(trackedGoals)}</div>
+    <div data-eb-live="status" role="status">${live.status}</div>
+    <div data-eb-live="goals">${live.goals}</div>
   </section>`;
 }
 
@@ -1257,18 +1279,6 @@ function bindSceneSelects(panel: HTMLElement, prefix: string, state: object, upd
 }
 
 export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates): void {
-  const rerender = (focusSelector?: string) => {
-    const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
-    if (!panel) return;
-    panel.outerHTML = labHtml(kind, states);
-    bindLab(kind, root, states);
-    if (focusSelector) {
-      root.querySelector<HTMLElement>(`[data-lab="${kind}"] ${focusSelector}`)?.focus({
-        preventScroll: true,
-      });
-    }
-  };
-
   const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
   if (!panel) return;
 
@@ -1334,70 +1344,51 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
     const state = states.mediaAwmf;
     bindSceneSelects(panel, "ma", state, liveSlotUpdater(panel, "ma", () => mediaAwmfSlots(state, reached)));
   } else if (kind === "community-playdate") {
-    // The status slot stays in the DOM, so screen readers announce every new verdict.
-    const updateCommunityInPlace = () => {
-      const ev = evaluateCommunityPlaydate(states.communityPlaydate);
-      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["community-playdate"]);
-      const slot = (name: string) => panel.querySelector<HTMLElement>(`[data-cp-live="${name}"]`);
-      const svgSlot = slot("svg");
-      if (svgSlot) svgSlot.innerHTML = buildCommunitySvg(ev);
-      const statusSlot = slot("status");
-      if (statusSlot) statusSlot.innerHTML = statusHtml(ev.statusLevel, ev.summary, ev.notes);
-      const goalsSlot = slot("goals");
-      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
-    };
-    panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-cp]").forEach((el) => {
-      el.addEventListener("change", () => {
-        const key = el.dataset.cp as keyof CommunityPlaydateState;
-        states.communityPlaydate = changeCommunityPlaydate(states.communityPlaydate, key, el.value);
-        if (key === "sceneId") rerender('[data-cp="sceneId"]');
-        else updateCommunityInPlace();
+    const update = liveSlotUpdater(panel, "cp", () => communitySlots(states.communityPlaydate, reached));
+    // Every scene brings its own radio buttons, so the panel listens for all of them.
+    panel.addEventListener("change", (e) => {
+      const el = e.target as HTMLSelectElement | HTMLInputElement;
+      const key = el.dataset.cp as keyof CommunityPlaydateState | undefined;
+      if (!key) return;
+      const state = (states.communityPlaydate = changeCommunityPlaydate(states.communityPlaydate, key, el.value));
+      update();
+      panel.querySelectorAll<HTMLInputElement>("input[data-cp]").forEach((radio) => {
+        radio.checked = radio.value === state[radio.dataset.cp as "firstStep" | "followUp"];
       });
     });
   } else if (kind === "energy-balance") {
-    // Slider nodes stay alive while SVG, status and goals follow.
-    const updateEnergyInPlace = () => {
-      const ev = evaluateEnergyBalance(states.energyBalance);
-      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["energy-balance"]);
-      const slot = (name: string) => panel.querySelector<HTMLElement>(`[data-eb-live="${name}"]`);
-      const svgSlot = slot("svg");
-      if (svgSlot) svgSlot.innerHTML = buildEnergySvg(states.energyBalance, ev);
-      const statusSlot = slot("status");
-      if (statusSlot) statusSlot.innerHTML = statusHtml(ev.statusLevel, ev.summary, ev.notes);
-      const goalsSlot = slot("goals");
-      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
+    const updateSlots = liveSlotUpdater(panel, "eb", () => energySlots(states.energyBalance, reached));
+    const change = (next: EnergyChange) => {
+      const state = (states.energyBalance = changeEnergyBalance(states.energyBalance, next));
+      // A new household resets its controls, which stay in the document.
+      panel.querySelectorAll<HTMLInputElement>('[data-eb="firstHelp"]').forEach((radio) => {
+        radio.checked = radio.value === state.firstHelp;
+      });
+      panel.querySelectorAll<HTMLInputElement>("[data-eb-resource]").forEach((box) => {
+        box.checked = state.resources[box.dataset.ebResource as ResourceId];
+      });
+      for (const [key, labels] of [["perfection", PERFECTION_LABELS], ["events", EVENTS_LABELS]] as const) {
+        const slider = panel.querySelector<HTMLInputElement>(`[data-eb="${key}"]`)!;
+        slider.value = String(state[key]);
+        slider.style.setProperty("--control-value", slider.value);
+        slider.setAttribute("aria-valuetext", labels[state[key]]!);
+      }
+      updateSlots();
     };
     panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-eb]").forEach((el) => {
       const key = el.dataset.eb as "profileId" | "firstHelp" | "perfection" | "events";
       if (key === "perfection" || key === "events") {
-        el.addEventListener("input", () => {
-          const level = Number(el.value) as LoadLevel;
-          const text = (key === "perfection" ? PERFECTION_LABELS : EVENTS_LABELS)[level]!;
-          states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: level });
-          el.style.setProperty("--control-value", String(level));
-          el.setAttribute("aria-valuetext", text);
-          const readout = panel.querySelector<HTMLElement>(`[data-eb-live="${key}"]`);
-          if (readout) readout.textContent = text;
-          updateEnergyInPlace();
-        });
+        el.addEventListener("input", () => change({ key, value: Number(el.value) as LoadLevel }));
+      } else if (key === "firstHelp") {
+        el.addEventListener("change", () => change({ key, value: el.value as FirstHelpId }));
       } else {
-        el.addEventListener("change", () => {
-          if (key === "profileId") {
-            states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: el.value });
-            rerender('[data-eb="profileId"]');
-          } else {
-            states.energyBalance = changeEnergyBalance(states.energyBalance, { key, value: el.value as FirstHelpId });
-            updateEnergyInPlace();
-          }
-        });
+        el.addEventListener("change", () => change({ key, value: el.value }));
       }
     });
-    panel.querySelectorAll<HTMLInputElement>("[data-eb-resource]").forEach((cb) => {
-      cb.addEventListener("change", () => {
-        const id = cb.dataset.ebResource as ResourceId;
-        states.energyBalance = changeEnergyBalance(states.energyBalance, { key: "resource", id, on: cb.checked });
-        updateEnergyInPlace();
-      });
+    panel.querySelectorAll<HTMLInputElement>("[data-eb-resource]").forEach((box) => {
+      box.addEventListener("change", () =>
+        change({ key: "resource", id: box.dataset.ebResource as ResourceId, on: box.checked }),
+      );
     });
   }
 }

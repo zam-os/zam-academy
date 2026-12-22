@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from "vite";
 import { viteSingleFile } from "vite-plugin-singlefile";
 
@@ -6,6 +7,8 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 export default defineConfig({
   base: "/super-eltern/",
   plugins: [viteSingleFile()],
+  // A lab test reads the stylesheet rule that hides questions that do not apply.
+  test: { css: true },
   server: {
     port: 5433,
     open: false,

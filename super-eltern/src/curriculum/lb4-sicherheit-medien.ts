@@ -27,7 +27,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Das unverschraubte Batteriefach einer Lichterkette steht offen, eine flache Knopfzelle fehlt, und Noah (3 Jahre) wirkt nach kurzem Husten wieder munter. Was ist richtig?",
       answer:
-        "Unverzüglich Kinderklinik oder Notaufnahme aufsuchen (bei akuter Notlage Notruf 112) und KEIN Erbrechen auslösen — auch ohne Symptome.",
+        "Auch ohne Symptome unverzüglich eine Kinderklinik oder Notaufnahme aufsuchen (bei akuter Notlage Notruf 112) und KEIN Erbrechen auslösen.",
       wrong: [
         "Erst einmal abwarten und beobachten, ob in den nächsten Stunden Bauchschmerzen auftreten, und reichlich Wasser zum Nachspülen geben.",
         "Sofort Erbrechen auslösen, damit die Batterie wieder aus dem Magen kommt, und gleich am nächsten Morgen zur Kontrolle zum Kinderarzt gehen.",
@@ -392,7 +392,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Im deutschen Jugendmedienschutz legen §§ 1, 12 und 14 JuSchG verbindliche Regeln für Filme und Spielprogramme auf Bildträgern fest. Nach § 14 Abs. 2 JuSchG gibt es genau fünf Alterskennzeichnungen (FSK für Filme, USK für Spiele): „Freigegeben ohne Altersbeschränkung“, „ab 6“, „ab 12“, „ab 16“ und „Keine Jugendfreigabe“ — ergänzt nach § 14 Abs. 2a JuSchG um Inhalts-Deskriptoren (z. B. Gewalt, Angst, Kauf- oder Kommunikationsrisiken). Ein häufiger Denkfehler im Alltag: „FSK 0“ ist eine rechtliche Prüfung gegen Entwicklungsbeeinträchtigung, aber KEINE pädagogische Empfehlung für Säuglinge oder Zweijährige (dort bleibt die AWMF-Empfehlung bei 0 Minuten!).",
       "Ein oft übersehenes Schutzfeld betrifft die Erwachsenen selbst: Sharenting — das Teilen von Kinderfotos oder -videos durch Eltern. Wie SCHAU HIN! unter Bezug auf jugendschutz.net hervorhebt, umfasst Sharenting ausdrücklich nicht nur öffentliche Social-Media-Profile, sondern auch scheinbar private Messenger-Gruppen und Statusmeldungen (z. B. WhatsApp, Telegram, Signal), aus denen Bilder mit einem Screenshot jederzeit weiterverbreitet werden können.",
       "Rechtlich lohnt beim Sharenting höchste Präzision: § 22 KunstUrhG (Recht am eigenen Bild) ist eine Einwilligungsnorm — Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden (mit eng begrenzten gesetzlichen Ausnahmen in § 23 Abs. 1 KunstUrhG wie Beiwerk oder Versammlungen, die nach § 23 Abs. 2 niemals berechtigte Interessen des Kindes verletzen dürfen). § 22 KunstUrhG ist kein pauschales gesetzliches Totalverbot jedes Kinderfotos: Laut SCHAU HIN! entscheiden bei Kindern bis etwa 7 Jahre die Erziehungsberechtigten treuhänderisch im Kindeswohl; zwischen etwa 8 und 17 Jahren ist für eine Veröffentlichung in der Regel die gemeinsame Zustimmung von Kind UND Erziehungsberechtigten erforderlich (also beispielsweise bereits bei der 8- bis 10-jährigen Lina!).",
-      "Genau deshalb trennen Fachstellen wie SCHAU HIN! und klicksafe die juristische Mindestgrenze sauber vom pädagogisch-präventiven Schutzgrundsatz: Auch wenn Eltern ein Foto rechtlich teilen dürften, gilt aus Schutz vor Daten- und KI-Missbrauch, Kontrollverlust und späterem Spott im Zweifel: keine leicht bekleideten, intimen, peinlichen oder klar erkennbaren Kinderbilder in öffentliche Feeds oder große Status-Verteiler stellen — und fremde Kinder (z. B. vom Kindergeburtstag) ohne ausdrückliche Einwilligung ihrer Eltern überhaupt nicht hochladen.",
+      "Genau deshalb steht neben der juristischen Mindestgrenze ein pädagogisch-präventiver Schutzgrundsatz, wie ihn SCHAU HIN! beschreibt: Auch wenn Eltern ein Foto rechtlich teilen dürften, gilt aus Schutz vor Daten- und KI-Missbrauch, Kontrollverlust und späterem Spott im Zweifel: keine leicht bekleideten, intimen, peinlichen oder klar erkennbaren Kinderbilder in öffentliche Feeds oder große Status-Verteiler stellen — und fremde Kinder (z. B. vom Kindergeburtstag) ohne ausdrückliche Einwilligung ihrer Eltern überhaupt nicht hochladen.",
     ],
     takeaway:
       "Mitwachsende Medienregeln verbinden AWMF-Grenzen mit pädagogischer Begleitung (fragFINN, FSK/USK nach §§ 12, 14 JuSchG als Mindestgrenze — keine Nutzungsempfehlung!). Beim Sharenting gilt: § 22 KunstUrhG ist eine Einwilligungsnorm (§ 23 Ausnahmen), und präventiv gehören erkennbare oder intime Kinderfotos nicht in Feeds oder große Messenger-Statusmeldungen.",
@@ -405,13 +405,13 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Welche Aussage trennt Rechtslage (§§ 22, 23 KunstUrhG) und pädagogischen Schutzgrundsatz beim Sharenting präzise richtig?",
       answer:
-        "§ 22 KunstUrhG ist eine Einwilligungsnorm, kein Totalverbot; präventiv raten SCHAU HIN! und klicksafe davon ab, erkennbare Kinderbilder zu teilen.",
+        "§ 22 KunstUrhG ist eine Einwilligungsnorm, kein Totalverbot; präventiv rät SCHAU HIN! dazu, Kinderfotos möglichst nicht im Internet zu teilen.",
       wrong: [
         "Messenger-Statusmeldungen (z. B. WhatsApp) zählen nicht als Sharenting, weil nur Kontakte aus dem eigenen Adressbuch die Kinderbilder sehen können.",
         "Eine „FSK 0“-Kennzeichnung nach § 14 JuSchG bedeutet, dass ein Film für Kinder ab 1 Jahr medizinisch empfohlen und pädagogisch geprüft ist.",
       ],
       explanation:
-        "§ 22 KunstUrhG regelt das Einwilligungserfordernis (mit Ausnahmen in § 23) und verbietet nicht pauschal jedes Kinderfoto. Unabhängig davon raten die Fachstellen präventiv davon ab, erkennbare oder intime Kinderbilder in Social Media zu teilen. Laut SCHAU HIN! / jugendschutz.net fällt auch Teilen in Messenger-Statusmeldungen unter Sharenting — und FSK 0 ist keine Nutzungsempfehlung für Kleinkinder.",
+        "§ 22 KunstUrhG regelt das Einwilligungserfordernis (mit Ausnahmen in § 23) und verbietet nicht pauschal jedes Kinderfoto. Unabhängig davon rät SCHAU HIN! präventiv, Kinderfotos möglichst nicht im Internet zu teilen; besondere Momente mit engen Verwandten und Freunden zu teilen bleibt möglich. Auch der Messenger-Status zählt laut jugendschutz.net zum Sharenting: Prüfe, wer ihn sehen kann, und stelle keine erkennbaren oder intimen Kinderbilder hinein. Und FSK 0 ist keine Nutzungsempfehlung für Kleinkinder.",
     },
     workshop: {
       kind: "classify",

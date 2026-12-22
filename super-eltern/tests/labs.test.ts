@@ -1,6 +1,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { type AllLabStates, bindLab, initialLabStates, labHtml, liveSlotUpdater } from "../src/labs";
 import type { LabKind } from "../src/model/types";
+import styles from "../src/styles.css?raw";
+import { esc } from "../src/workshop";
 import {
   CHILD_SAFETY_INITIAL,
   CHILD_SAFETY_SCENES,
@@ -1037,6 +1039,7 @@ const withoutControlState = (frame: string) =>
     .replace(/ (selected|checked|hidden)(?=[ >/])/g, " ")
     .replace(/--control-value:[\d.]+/g, "")
     .replace(/(type="range"[^>]*) value="[^"]*"/g, "$1")
+    .replace(/ aria-valuetext="[^"]*"/g, "")
     .replace(/ +/g, " ");
 
 const narrowRows = (html: string): Record<string, string> =>
@@ -1044,8 +1047,8 @@ const narrowRows = (html: string): Record<string, string> =>
     [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
   );
 
-/** Inputs for every kind of control in the six labs of LB 1 to LB 4: selector, new value. */
-const INPUTS: Partial<Record<LabKind, readonly (readonly [string, string | boolean])[]>> = {
+/** Inputs for every kind of control in the eight labs: selector, new value. */
+const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "dev-compass": [
     ['[data-dc="chosenNeed"]', "co-regulation"],
     ['[data-dc="chosenResponse"]', "ruhe-grenze"],
@@ -1096,34 +1099,70 @@ const INPUTS: Partial<Record<LabKind, readonly (readonly [string, string | boole
     ['[data-ma="sceneId"]', MEDIA_AWMF_SCENES[3]!.id],
     ['[data-ma="verdict"]', MEDIA_VERDICTS[1]!.id],
   ],
+  "community-playdate": [
+    [`[data-cp="firstStep"][value="${COMMUNITY_SCENES[0]!.firstSteps[1].id}"]`, true],
+    [`[data-cp="followUp"][value="${COMMUNITY_SCENES[0]!.followUps[0].id}"]`, true],
+    ['[data-cp="sceneId"]', COMMUNITY_SCENES[2]!.id],
+    [`[data-cp="followUp"][value="${COMMUNITY_SCENES[2]!.followUps[1].id}"]`, true],
+    [`[data-cp="firstStep"][value="${COMMUNITY_SCENES[2]!.firstSteps[2].id}"]`, true],
+    ['[data-cp="sceneId"]', COMMUNITY_SCENES[0]!.id],
+  ],
+  "energy-balance": [
+    ['[data-eb-resource="village"]', true],
+    ['[data-eb-resource="pause"]', true],
+    ['[data-eb="firstHelp"][value="everyday"]', true],
+    ['[data-eb="perfection"]', "0"],
+    ['[data-eb="events"]', "1"],
+    ['[data-eb-resource="pause"]', false],
+    ['[data-eb="profileId"]', "tom-crisis"],
+    ['[data-eb="firstHelp"][value="emergency"]', true],
+    ['[data-eb="profileId"]', "kim"],
+  ],
 };
-const OLDER_LABS = Object.keys(INPUTS) as LabKind[];
+const ALL_LABS = Object.keys(INPUTS) as LabKind[];
 
 /** Stand-in for a DOM element: the package has no DOM library, and `bindLab` needs only these members. */
 class FakeElement {
-  innerHTML = "";
   textContent = "";
-  value = "";
-  checked = false;
+  value: string;
+  checked: boolean;
   hidden: boolean;
   type: string;
   dataset: Record<string, string> = {};
-  style = { setProperty: () => {} };
+  /** How often the content was written, changed or not. */
+  writes = 0;
+  bubble: (e: { target: FakeElement }) => void = () => {};
+  readonly styles: Record<string, string>;
+  readonly style = { setProperty: (name: string, value: string) => void (this.styles[name] = value) };
+  private html = "";
   private listeners: (() => void)[] = [];
   constructor(
     readonly tag: string,
     readonly attrs: Record<string, string>,
   ) {
     this.type = attrs.type ?? "";
+    this.value = attrs.value ?? "";
+    this.checked = "checked" in attrs;
     this.hidden = "hidden" in attrs;
+    this.styles = Object.fromEntries([...(attrs.style ?? "").matchAll(/([\w-]+):([^;]+)/g)].map((m) => [m[1]!, m[2]!]));
     for (const [name, value] of Object.entries(attrs)) {
       if (name.startsWith("data-")) {
         this.dataset[name.slice(5).replace(/-(\w)/g, (_, c: string) => c.toUpperCase())] = value;
       }
     }
   }
+  get innerHTML(): string {
+    return this.html;
+  }
+  set innerHTML(html: string) {
+    this.html = html;
+    this.writes++;
+  }
   getAttribute(name: string): string | null {
     return this.attrs[name] ?? null;
+  }
+  setAttribute(name: string, value: string): void {
+    this.attrs[name] = value;
   }
   addEventListener(event: string, listener: (e: { target: FakeElement }) => void): void {
     expect(event).toBe(this.type === "range" ? "input" : "change");
@@ -1133,24 +1172,44 @@ class FakeElement {
     if (typeof value === "boolean") this.checked = value;
     else this.value = value;
     for (const l of this.listeners) l();
+    if (this.type !== "range") this.bubble({ target: this });
   }
 }
 class FakeInput extends FakeElement {}
 
-function mountLab(kind: LabKind, states: AllLabStates) {
-  vi.stubGlobal("HTMLInputElement", FakeInput);
-  const html = labHtml(kind, states);
-  const elements = [...html.matchAll(/<(\w+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*\/?>/g)].map((m) => {
+const parseElements = (html: string) =>
+  [...html.matchAll(/<(\w+)((?:\s+[\w-]+(?:="[^"]*")?)*)\s*\/?>/g)].map((m) => {
     const attrs = Object.fromEntries([...m[2]!.matchAll(/([\w-]+)(?:="([^"]*)")?/g)].map((a) => [a[1]!, a[2] ?? ""]));
     return new (m[1] === "input" ? FakeInput : FakeElement)(m[1]!, attrs);
   });
-  for (const [name, content] of Object.entries(splitLab(html).slots)) {
-    elements.find((e) => Object.entries(e.attrs).some(([k, v]) => k.endsWith("-live") && v === name))!.innerHTML = content;
-  }
+
+function mountLab(kind: LabKind, states: AllLabStates) {
+  vi.stubGlobal("HTMLInputElement", FakeInput);
+  const { slots, frame } = splitLab(labHtml(kind, states));
+  const fixed = parseElements(frame);
+  const panelListeners: ((e: { target: FakeElement }) => void)[] = [];
+  // Elements inside a slot live until its content is written again.
+  const inSlot = new Map<string, { writes: number; elements: FakeElement[] }>();
+  const slot = (name: string) =>
+    fixed.find((e) => Object.entries(e.attrs).some(([k, v]) => k.endsWith("-live") && v === name))!;
+  for (const [name, content] of Object.entries(slots)) slot(name).innerHTML = content;
+  const elements = () => {
+    const live = Object.keys(slots).flatMap((name) => {
+      const { innerHTML, writes } = slot(name);
+      if (inSlot.get(name)?.writes !== writes) inSlot.set(name, { writes, elements: parseElements(innerHTML) });
+      return inSlot.get(name)!.elements;
+    });
+    const found = [...fixed, ...live];
+    for (const e of found) e.bubble = (event) => panelListeners.forEach((l) => l(event));
+    return found;
+  };
   const all = (selector: string) => {
-    const [, tag, attr, value] = /^(\w+)?\[([\w-]+)(?:="([^"]*)")?\]$/.exec(selector)!;
-    return elements.filter(
-      (e) => (!tag || e.tag === tag) && attr! in e.attrs && (value === undefined || e.attrs[attr!] === value),
+    const [, tag, conditions] = /^(\w+)?((?:\[[^\]]+\])+)$/.exec(selector)!;
+    const attrs = [...conditions!.matchAll(/\[([\w-]+)(?:="([^"]*)")?\]/g)];
+    return elements().filter(
+      (e) =>
+        (!tag || e.tag === tag) &&
+        attrs.every(([, name, value]) => name! in e.attrs && (value === undefined || e.attrs[name!] === value)),
     );
   };
   const panel = {
@@ -1158,11 +1217,15 @@ function mountLab(kind: LabKind, states: AllLabStates) {
     set outerHTML(_html: string) {
       this.replaced++;
     },
+    addEventListener(event: string, listener: (e: { target: FakeElement }) => void) {
+      expect(event).toBe("change");
+      panelListeners.push(listener);
+    },
     querySelectorAll: all,
     querySelector: (selector: string) => all(selector)[0] ?? null,
   };
   bindLab(kind, { querySelector: () => panel } as unknown as HTMLElement, states);
-  return { panel, all };
+  return { panel, all, slot };
 }
 
 describe("Alle Hauptlabore: Screenreader-Status und Textwerte für schmale Bildschirme", () => {
@@ -1176,30 +1239,100 @@ describe("Alle Hauptlabore: Screenreader-Status und Textwerte für schmale Bilds
     }
   });
 
-  it("changes only slot contents on every input in the six labs of LB 1 to LB 4, never the panel", () => {
-    expect(OLDER_LABS).toHaveLength(6);
-    for (const kind of OLDER_LABS) {
+  it("changes only slot contents on every input in all eight labs, never the panel", () => {
+    expect(ALL_LABS.sort()).toEqual(Object.keys(initialLabStates().reachedGoals).sort());
+    for (const kind of ALL_LABS) {
       const states = initialLabStates();
-      const frame = withoutControlState(splitLab(labHtml(kind, states)).frame);
-      const { panel, all } = mountLab(kind, states);
+      const start = splitLab(labHtml(kind, states));
+      const frame = withoutControlState(start.frame);
+      const { panel, all, slot } = mountLab(kind, states);
       const statusTexts = new Set<string>();
-      for (const [selector, value] of INPUTS[kind]!) {
+      let before = start.slots;
+      for (const [selector, value] of INPUTS[kind]) {
+        const at = `${kind} ${selector}`;
         const control = all(selector);
-        expect(control, `${kind} ${selector}`).toHaveLength(1);
+        expect(control, at).toHaveLength(1);
+        const writes = Object.fromEntries(Object.keys(before).map((name) => [name, slot(name).writes]));
         control[0]!.input(value);
 
         const fresh = splitLab(labHtml(kind, states));
-        expect(panel.replaced, `${kind} ${selector}`).toBe(0);
+        expect(panel.replaced, at).toBe(0);
         // The updated slots equal a full render, and nothing outside the slots would have needed one.
         for (const [name, content] of Object.entries(fresh.slots)) {
-          const slot = all(`[data-${/data-(\w+)/.exec(selector)![1]}-live="${name}"]`)[0]!;
-          expect(slot.innerHTML, `${kind} ${selector} ${name}`).toBe(content);
-          if (name === "status") statusTexts.add(content);
+          // Radio buttons inside a slot keep their own check mark.
+          const shown = (html: string) => (name === "choices" ? withoutControlState(html) : html);
+          expect(shown(slot(name).innerHTML), `${at} ${name}`).toBe(shown(content));
+          // Unchanged content is not written again: no repeated announcement, no lost focus.
+          const changed = shown(content) !== shown(before[name]!);
+          expect(slot(name).writes - writes[name]!, `${at} ${name}`).toBe(changed ? 1 : 0);
         }
-        expect(withoutControlState(fresh.frame), `${kind} ${selector}`).toBe(frame);
+        statusTexts.add(fresh.slots.status!);
+        expect(withoutControlState(fresh.frame), at).toBe(frame);
+        before = fresh.slots;
       }
       expect(statusTexts.size, kind).toBeGreaterThan(1);
     }
+  });
+
+  it("resets the controls of the energy lab with a new household, without replacing them", () => {
+    const states = initialLabStates();
+    const { all, slot } = mountLab("energy-balance", states);
+    const controls = () => [...all("input[data-eb]"), ...all("input[data-eb-resource]")];
+    const shown = (list: FakeElement[]) =>
+      list.map((e) => [e.value, e.checked, e.getAttribute("aria-valuetext"), e.styles["--control-value"]]);
+    const mounted = controls();
+    for (const profile of [...ENERGY_PROFILES].reverse()) {
+      all('[data-eb="firstHelp"][value="medical"]')[0]!.input(true);
+      for (const r of RESOURCE_OPTIONS) all(`[data-eb-resource="${r.id}"]`)[0]!.input(true);
+      for (const key of ["perfection", "events"]) {
+        const other = all(`[data-eb="${key}"]`)[0]!.value === "0" ? "1" : "0";
+        all(`[data-eb="${key}"]`)[0]!.input(other);
+      }
+      all('[data-eb="profileId"]')[0]!.input(profile.id);
+      expect(states.energyBalance).toEqual(energyStateFor(profile.id));
+      for (const text of [profile.title, profile.situation]) expect(slot("scene").innerHTML).toContain(esc(text));
+      const fresh = parseElements(labHtml("energy-balance", states));
+      const expected = [
+        ...fresh.filter((e) => e.tag === "input" && "data-eb" in e.attrs),
+        ...fresh.filter((e) => e.tag === "input" && "data-eb-resource" in e.attrs),
+      ];
+      expect(shown(controls()), profile.id).toEqual(shown(expected));
+      expect(controls().filter((e) => e.checked), profile.id).toEqual([]);
+    }
+    expect(controls().every((e, i) => e === mounted[i])).toBe(true);
+  });
+
+  it("offers the answers of the new scene, none chosen, after a scene change in the community lab", () => {
+    const states = initialLabStates();
+    const { all, slot } = mountLab("community-playdate", states);
+    for (const scene of [...COMMUNITY_SCENES].reverse()) {
+      for (const key of ["firstStep", "followUp"]) all(`[data-cp="${key}"]`)[1]!.input(true);
+      all('[data-cp="sceneId"]')[0]!.input(scene.id);
+      expect(states.communityPlaydate).toEqual({ sceneId: scene.id, firstStep: "unselected", followUp: "unselected" });
+      expect(all('[data-cp="firstStep"]').map((e) => e.value)).toEqual(scene.firstSteps.map((o) => o.id));
+      expect(all('[data-cp="followUp"]').map((e) => e.value)).toEqual(scene.followUps.map((o) => o.id));
+      expect(all("input[data-cp]").some((e) => e.checked)).toBe(false);
+      for (const text of [scene.title, scene.timeHint, scene.situation]) {
+        expect(slot("scene").innerHTML).toContain(esc(text));
+      }
+      expect(slot("basis").innerHTML).toContain(esc(scene.basis));
+    }
+    // The same scene again: its answers stay in the document, but none stays marked.
+    all('[data-cp="firstStep"]')[1]!.input(true);
+    all('[data-cp="sceneId"]')[0]!.input(states.communityPlaydate.sceneId);
+    expect(states.communityPlaydate.firstStep).toBe("unselected");
+    expect(all("input[data-cp]").some((e) => e.checked)).toBe(false);
+  });
+
+  it("keeps a chosen answer when the community lab is rendered again", () => {
+    const states = initialLabStates();
+    const scene = COMMUNITY_SCENES[1]!;
+    states.communityPlaydate = { sceneId: scene.id, firstStep: scene.firstSteps[2].id, followUp: scene.followUps[0].id };
+    const { all } = mountLab("community-playdate", states);
+    expect(all("input[data-cp]").filter((e) => e.checked).map((e) => e.value)).toEqual([
+      scene.firstSteps[2].id,
+      scene.followUps[0].id,
+    ]);
   });
 
   it("opens the other choices again after a scene change", () => {
@@ -1222,6 +1355,8 @@ describe("Alle Hauptlabore: Screenreader-Status und Textwerte für schmale Bilds
     sleep.all('[data-ss="ageProfileId"]')[0]!.input("noah-4j");
     expect(baby.every((l) => l.hidden)).toBe(true);
     expect(labHtml("sleep-sids", states).match(/data-ss-infant hidden/g)).toHaveLength(6);
+    // The label rules set a display value, so `hidden` alone would not hide anything.
+    expect(styles).toMatch(/\.lab-controls \[hidden\] \{\s*display: none;/);
     sleep.all('[data-ss="ageProfileId"]')[0]!.input("mika-5m");
     expect(baby.some((l) => l.hidden)).toBe(false);
     expect(states.sleepSids.bedding).toBe("bumper-plush");
@@ -1277,15 +1412,55 @@ describe("Alle Hauptlabore: Screenreader-Status und Textwerte für schmale Bilds
       expect(html).toMatch(/class="lab-narrow-note">[^<]*keine Messwerte, kein Kind-Score/);
     }
 
-    states.sleepSids = { ...SLEEP_SIDS_INITIAL, ageProfileId: "mika-5m", initialPlacement: "side", roomTempC: 23 };
-    let rows = narrowRows(labHtml("sleep-sids", states));
-    expect(rows.Einschlaflage).toBe("✕ Seite");
-    expect(rows.Raumtemperatur).toBe("23 °C (BIÖG-Richtwert 18 °C)");
-    states.sleepSids = { ...SLEEP_SIDS_INITIAL, ageProfileId: "lina-8j", plannedSleepHours: 9.5, smokeFree: true };
-    rows = narrowRows(labHtml("sleep-sids", states));
-    expect(rows.Einschlaflage).toBeUndefined();
-    expect(rows.Raumluft).toBe("✓ Rauchfrei");
-    expect(rows.Schlafdauer).toBe("9,5 h (AASM 9–12 h)");
+    const sleepRows = (change: Partial<typeof SLEEP_SIDS_INITIAL>) => {
+      states.sleepSids = { ...SLEEP_SIDS_INITIAL, ...change };
+      return narrowRows(labHtml("sleep-sids", states));
+    };
+    const safeBaby = {
+      ageProfileId: "mika-5m",
+      initialPlacement: "supine",
+      rollResponse: "leave-if-rolls-both-ways",
+      sleepPlace: "own-crib-parent-room",
+      bedding: "sleep-sack-clear",
+      roomTempC: 18,
+      wearingHat: false,
+      smokeFree: true,
+      pacifierOffered: true,
+      eveningRoutine: "calm-screenfree-3-step",
+      plannedSleepHours: 14,
+    } as const;
+    expect(sleepRows(safeBaby)).toEqual({
+      Prüfergebnis: "✓ Alle Schutzregeln eingehalten",
+      Einschlaflage: "✓ Rücken",
+      Bettinhalt: "✓ Bett frei",
+      "Kopf und Rauch": "✓ kein Mützchen, rauchfrei",
+      Schlafplatz: "✓ Eigenes Bett im Elternzimmer",
+      Raumtemperatur: "18 °C (BIÖG-Richtwert 18 °C)",
+      Schlafdauer: "14 h (AASM 12–16 h)",
+    });
+    // One unsafe choice at a time: its own row and the verdict change, every other row stays.
+    for (const [change, row, text, verdict] of [
+      [{ initialPlacement: "side" }, "Einschlaflage", "✕ Seite", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ initialPlacement: "prone" }, "Einschlaflage", "✕ Bauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ bedding: "bumper-plush" }, "Bettinhalt", "✕ Gegenstand", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ wearingHat: true }, "Kopf und Rauch", "✕ Mützchen oder Rauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ smokeFree: false }, "Kopf und Rauch", "✕ Mützchen oder Rauch", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ sleepPlace: "sofa-armchair" }, "Schlafplatz", "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)", "✕ 1 Sicherheitsrisiko aktiv"],
+      [{ sleepPlace: "parent-bed-no-risk" }, "Schlafplatz", "⚠ Elternbett: erhöhtes Risiko — eigenes Bett sicherer", "⚠ 1 wichtiger Hinweis"],
+    ] as const) {
+      expect(sleepRows({ ...safeBaby, ...change }), JSON.stringify(change)).toEqual({
+        ...sleepRows(safeBaby),
+        [row]: text,
+        Prüfergebnis: verdict,
+      });
+    }
+    expect(sleepRows({ ...safeBaby, initialPlacement: "side", wearingHat: true }).Prüfergebnis).toBe(
+      "✕ 2 Sicherheitsrisiken aktiv",
+    );
+    const lina = sleepRows({ ageProfileId: "lina-8j", plannedSleepHours: 9.5, smokeFree: true });
+    expect(lina.Einschlaflage).toBeUndefined();
+    expect(lina.Raumluft).toBe("✓ Rauchfrei");
+    expect(lina.Schlafdauer).toBe("9,5 h (AASM 9–12 h)");
 
     for (const scene of CONFLICT_SCENES) {
       states.conflictCoregulation = {

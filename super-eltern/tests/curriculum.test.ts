@@ -346,9 +346,9 @@ describe("curriculum & German learner-text conventions", () => {
     const third = LESSONS.length / 3;
     expect(LESSONS.filter((l) => l.quiz.answer.length >= longest(l)).length).toBeLessThanOrEqual(third);
     expect(LESSONS.filter((l) => l.quiz.answer.length <= shortest(l)).length).toBeLessThanOrEqual(third);
+    for (const l of LESSONS) expect(l.quiz.answer.length / longest(l), l.id).toBeLessThanOrEqual(1.05);
     // LB 1 to LB 4: all three options of a lesson are about equally long.
     for (const l of LESSONS.filter((x) => x.lb <= 4)) {
-      expect(l.quiz.answer.length / longest(l), l.id).toBeLessThanOrEqual(1.05);
       expect(shortest(l) / longest(l), l.id).toBeGreaterThanOrEqual(0.85);
     }
   });
