@@ -1,8 +1,8 @@
 # Super-Mom / Super-Dad (`super-eltern`)
 
-Erwachsenen- und Familien-Lernpfad im **Weltwissen** (*Familie & Fürsorge › Elternschaft & Kinder · 0–10 Jahre*), **Vollausbau (`v0.2`)** auf Basis des abgestimmten wissenschaftlichen Konzepts in [docs/plans/2026-12-22-super-eltern-konzept.md](../docs/plans/2026-12-22-super-eltern-konzept.md).
+Erwachsenen- und Familien-Lernpfad im **Weltwissen** (*Familie & Fürsorge › Elternschaft & Kinder · 0–10 Jahre*), **Vollausbau (`v0.3`)** auf Basis des abgestimmten wissenschaftlichen Konzepts in [docs/plans/2026-12-22-super-eltern-konzept.md](../docs/plans/2026-12-22-super-eltern-konzept.md).
 
-## Umfang im Vollausbau (`v0.2`)
+## Umfang im Vollausbau (`v0.3`)
 
 - **6 Lernbereiche · 22 Kernlektionen · 8 interaktive Hauptlabore · 88 ZAM-Karten (22 Atome):**
   - **LB 1 (`etappe-1` · Warm-Koralle `--stage-hue: 348`):** Entwicklung, Bindung & altersgerechte Bedürfnisse (0–10 Jahre)

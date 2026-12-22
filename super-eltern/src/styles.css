@@ -1056,6 +1056,11 @@ dialog.app-dialog h1 {
   min-width: 0;
 }
 
+/* Beats the display value of the label rules, so questions that do not apply can stay in the document. */
+.lab-controls [hidden] {
+  display: none;
+}
+
 .lab-span-full {
   grid-column: 1 / -1;
 }
@@ -1754,7 +1759,8 @@ footer {
 }
 
 /* Lab values as text: only where the scaled SVG labels become too small to read. */
-.lab-narrow-values {
+.lab-narrow-values,
+.lab-narrow-note {
   display: none;
 }
 
@@ -1784,5 +1790,13 @@ footer {
     margin: 0;
     font-weight: 700;
     text-align: right;
+    text-wrap: balance;
+  }
+
+  .lab-narrow-note {
+    display: block;
+    margin: 8px 0 0;
+    font-size: 0.82rem;
+    color: var(--muted);
   }
 }

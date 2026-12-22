@@ -135,7 +135,28 @@ function goalsHtml(
   </div>`;
 }
 
-function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): string {
+/** HTML of the parts of a lab that follow the learner's input, one entry per `data-<prefix>-live` slot. */
+export type LiveSlots = Readonly<Record<string, string>>;
+
+/**
+ * Returns an update function that rewrites only the slots whose content changed. The slot elements stay in the
+ * document: screen readers announce a verdict only inside a `role="status"` that already exists, and controls
+ * keep focus. Identical content is skipped, so the same verdict is not read out twice.
+ */
+export function liveSlotUpdater(panel: ParentNode, prefix: string, slotsOf: () => LiveSlots): () => void {
+  let shown = slotsOf();
+  return () => {
+    const next = slotsOf();
+    for (const [name, html] of Object.entries(next)) {
+      if (html === shown[name]) continue;
+      const slot = panel.querySelector<HTMLElement>(`[data-${prefix}-live="${name}"]`);
+      if (slot) slot.innerHTML = html;
+    }
+    shown = next;
+  };
+}
+
+function devCompassSlots(state: DevCompassState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluateDevCompass(state);
   const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
   const windows: readonly { readonly id: "0-1" | "1-3" | "3-6" | "6-10"; readonly label: string }[] = [
@@ -149,13 +170,22 @@ function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): s
     { label: "Warten können", val: ev.scene.efOrientation.waiting },
     { label: "Perspektive", val: ev.scene.efOrientation.perspectiveTaking },
     { label: "Planen / Etappen", val: ev.scene.efOrientation.planning },
-  ];
+  ].map((row) => ({ ...row, text: row.val <= 25 ? "sehr früh" : row.val <= 55 ? "im Aufbau" : "reift weiter" }));
+  const pill = ev.allOk
+    ? "✓ Passend eingeordnet"
+    : ev.unsafeChoice
+      ? "✕ Unsichere Reaktion"
+      : state.chosenNeed !== "unselected" || state.chosenResponse !== "unselected"
+        ? "○ Auswahl prüfen"
+        : "○ Noch offen";
+  const modelNote =
+    "Eigene qualitative Veranschaulichung (orientiert an Diamond 2013 — keine Messwerte, kein Kind-Score)";
 
   const svg = `<svg class="lab-svg" viewBox="0 0 690 228" role="img" aria-label="Entwicklungsachse 0 bis 10 Jahre für ${esc(ev.scene.childLabel)} mit qualitativer Veranschaulichung zu Exekutiven Funktionen">
     <rect x="0" y="0" width="690" height="228" rx="12" class="svg-canvas"/>
     <text x="20" y="24" class="svg-small-strong">Aktives Entwicklungsfenster: ${esc(ev.scene.childLabel)} · ${esc(ev.scene.windowLabel)}</text>
     <rect x="492" y="8" width="178" height="22" rx="7" class="${ev.allOk ? "svg-ok-fill" : ev.unsafeChoice ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.allOk || ev.unsafeChoice ? "0.24" : "1"}"/>
-    <text x="581" y="23" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${ev.allOk ? "✓ Passend eingeordnet" : ev.unsafeChoice ? "✕ Unsichere Reaktion" : state.chosenNeed !== "unselected" || state.chosenResponse !== "unselected" ? "○ Auswahl prüfen" : "○ Noch offen"}</text>
+    <text x="581" y="23" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${pill}</text>
     ${windows
       .map((w, i) => {
         const x = 20 + i * 165;
@@ -164,7 +194,7 @@ function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): s
           <text x="${x + 77.5}" y="53" text-anchor="middle" class="${active ? "svg-small-strong" : "svg-sub-tiny"}">${esc(w.label)}</text>`;
       })
       .join("")}
-    <text x="20" y="88" class="svg-sub-tiny">Eigene qualitative Veranschaulichung (orientiert an Diamond 2013 — keine Messwerte, kein Kind-Score)</text>
+    <text x="20" y="88" class="svg-sub-tiny">${modelNote}</text>
     ${efRows
       .map((row, idx) => {
         const y = 100 + idx * 28;
@@ -172,18 +202,23 @@ function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): s
         return `<text x="20" y="${y + 13}" class="svg-tiny">${esc(row.label)}</text>
           <rect x="165" y="${y + 2}" width="430" height="14" rx="7" class="svg-track"/>
           <rect x="165" y="${y + 2}" width="${barW}" height="14" rx="7" class="svg-viz-active"/>
-          <text x="608" y="${y + 13}" class="svg-sub-tiny">${row.val <= 25 ? "sehr früh" : row.val <= 55 ? "im Aufbau" : "reift weiter"}</text>`;
+          <text x="608" y="${y + 13}" class="svg-sub-tiny">${row.text}</text>`;
       })
       .join("")}
   </svg>`;
 
-  return `<section class="panel lab-panel" data-lab="dev-compass" aria-labelledby="lab-dev-title">
-    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 1A · PRÜFSTAND</span></div>
-    <h2 id="lab-dev-title">Alters- &amp; Bedürfnis-Kompass (0–10 Jahre)</h2>
-    <p class="small">Wähle eine fiktive Alltagsszene aus der Nachbarschaft (Mika, Noah, Lina), ordne das Kernbedürfnis und eine realistische Eltern-Reaktion zu und prüfe den Erwartungs-Realitätscheck.</p>
-    ${svg}
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head">
+  return {
+    svg:
+      svg +
+      narrowValues(
+        [
+          ["Entwicklungsfenster", ev.scene.windowLabel],
+          ["Einordnung", pill],
+          ...efRows.map((row): [string, string] => [row.label, row.text]),
+        ],
+        modelNote,
+      ),
+    scene: `<div class="lab-label-head">
         <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
         <small>${esc(ev.scene.windowLabel)}</small>
       </div>
@@ -192,8 +227,30 @@ function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): s
         ev.scene.screenAnchor
           ? `<p class="small" style="margin:8px 0 0"><strong>Medien-Leitplanke:</strong> ${esc(ev.scene.screenAnchor)}</p>`
           : ""
-      }
-    </div>
+      }`,
+    reality: state.showRealityCheck
+      ? `<div class="lab-decisive">
+            <strong>Typische Fehldeutung:</strong> ${esc(ev.scene.commonMisconception)}<br/>
+            <strong>Entwicklungsrealität:</strong> ${esc(ev.scene.developmentalReality)}
+          </div>`
+      : "",
+    status: ev.allOk
+      ? statusHtml("ok", `✓ ${ev.summary}`, [])
+      : ev.unsafeChoice
+        ? `<ul class="lab-issues">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
+        : statusHtml("caution", ev.summary, ev.issues),
+    goals: goalsHtml(trackedGoals),
+  };
+}
+
+function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): string {
+  const live = devCompassSlots(state, reachedSet);
+  return `<section class="panel lab-panel" data-lab="dev-compass" aria-labelledby="lab-dev-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 1A · PRÜFSTAND</span></div>
+    <h2 id="lab-dev-title">Alters- &amp; Bedürfnis-Kompass (0–10 Jahre)</h2>
+    <p class="small">Wähle eine fiktive Alltagsszene aus der Nachbarschaft (Mika, Noah, Lina), ordne das Kernbedürfnis und eine realistische Eltern-Reaktion zu und prüfe den Erwartungs-Realitätscheck.</p>
+    <div data-dc-live="svg">${live.svg}</div>
+    <div class="lab-label-card" style="margin:12px 0" data-dc-live="scene">${live.scene}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Alltagsszene wählen
         <select data-dc="sceneId">${DEV_SCENES.map(
@@ -220,26 +277,13 @@ function renderDevCompassLab(state: DevCompassState, reachedSet: Set<string>): s
         </select>
       </label>
       <label class="lab-toggle">
-        <input type="checkbox" data-dc="showRealityCheck" ${state.showRealityCheck ? "checked" : ""}/>
+        <input type="checkbox" data-dc-toggle="showRealityCheck" ${state.showRealityCheck ? "checked" : ""}/>
         <span>Erwartungs-Realitätscheck (typische Fehldeutung vs. Entwicklungsstand) einblenden</span>
       </label>
     </div>
-    ${
-      state.showRealityCheck
-        ? `<div class="lab-decisive">
-            <strong>Typische Fehldeutung:</strong> ${esc(ev.scene.commonMisconception)}<br/>
-            <strong>Entwicklungsrealität:</strong> ${esc(ev.scene.developmentalReality)}
-          </div>`
-        : ""
-    }
-    ${
-      ev.allOk
-        ? `<div class="lab-ok" role="status">✓ ${esc(ev.summary)}</div>`
-        : ev.unsafeChoice
-          ? `<ul class="lab-issues" role="status">${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>`
-          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-    }
-    ${goalsHtml(trackedGoals)}
+    <div data-dc-live="reality">${live.reality}</div>
+    <div data-dc-live="status" role="status">${live.status}</div>
+    <div data-dc-live="goals">${live.goals}</div>
   </section>`;
 }
 
@@ -262,6 +306,43 @@ function buildSleepSidsSvg(state: SleepSidsState, ev: SleepSidsEvaluation): stri
   const placeSafe = !p.isInfant || state.sleepPlace === "own-crib-parent-room";
   const placeDanger =
     p.isInfant && (state.sleepPlace === "sofa-armchair" || state.sleepPlace === "parent-bed-risk");
+  const headClear = !state.wearingHat && state.smokeFree;
+  const calmEvening = state.eveningRoutine === "calm-screenfree-3-step";
+
+  const postureText =
+    state.initialPlacement === "supine" ? "✓ Rücken" : state.initialPlacement === "side" ? "✕ Seite" : "✕ Bauch";
+  const bedText = bedClear ? "✓ Bett frei" : "✕ Gegenstand";
+  const placeText = placeDanger
+    ? "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)"
+    : placeSafe
+      ? "✓ Eigenes Bett im Elternzimmer"
+      : "⚠ Elternbett: erhöhtes Risiko — eigenes Bett sicherer";
+  const smokeText = state.smokeFree ? "✓ Rauchfrei" : "✕ Passivrauch";
+  const eveningText = calmEvening ? "✓ 3-Schritte-Ritual" : "✕ Routine gestört";
+  const resultText =
+    ev.statusLevel === "ok"
+      ? "✓ Alle Schutzregeln eingehalten"
+      : ev.statusLevel === "hazard"
+        ? `✕ ${ev.hazards.length === 1 ? "1 Sicherheitsrisiko aktiv" : `${ev.hazards.length} Sicherheitsrisiken aktiv`}`
+        : `⚠ ${ev.cautions.length} wichtiger Hinweis${ev.cautions.length === 1 ? "" : "e"}`;
+  const tempText = `${state.roomTempC} °C (${p.isInfant ? "BIÖG-Richtwert 18 °C" : "Ziel 16–20 °C"})`;
+  const sleepText = `${fmt(state.plannedSleepHours, 1)} h (AASM ${p.aasmMinH}–${p.aasmMaxH} h)`;
+  const values: readonly (readonly [string, string])[] = [
+    ["Prüfergebnis", resultText],
+    ...(p.isInfant
+      ? ([
+          ["Einschlaflage", postureText],
+          ["Bettinhalt", bedText],
+          ["Kopf und Rauch", headClear ? "✓ kein Mützchen, rauchfrei" : "✕ Mützchen oder Rauch"],
+          ["Schlafplatz", placeText],
+        ] as const)
+      : ([
+          ["Raumluft", smokeText],
+          ["Abendroutine", eveningText],
+        ] as const)),
+    ["Raumtemperatur", tempText],
+    ["Schlafdauer", sleepText],
+  ];
 
   return `<svg class="lab-svg" viewBox="0 0 690 236" role="img" aria-label="Live-Prüfstand Schlaf und SIDS-Schutz für ${esc(p.label)}">
     <rect x="0" y="0" width="690" height="236" rx="12" class="svg-canvas"/>
@@ -272,26 +353,26 @@ function buildSleepSidsSvg(state: SleepSidsState, ev: SleepSidsEvaluation): stri
     ${
       p.isInfant
         ? `<rect x="34" y="66" width="90" height="24" rx="6" class="${postureSafe ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
-           <text x="79" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${state.initialPlacement === "supine" ? "✓ Rücken" : state.initialPlacement === "side" ? "✕ Seite" : "✕ Bauch"}</text>
+           <text x="79" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${postureText}</text>
            <rect x="132" y="66" width="90" height="24" rx="6" class="${bedClear ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
-           <text x="177" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${bedClear ? "✓ Bett frei" : "✕ Gegenstand"}</text>
-           <rect x="230" y="66" width="92" height="24" rx="6" class="${!state.wearingHat && state.smokeFree ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
-           <text x="276" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${!state.wearingHat && state.smokeFree ? "✓ Kopf/Rauch" : "✕ Wärme/Rauch"}</text>
-           <text x="34" y="114" class="svg-sub-tiny">${placeDanger ? "✕ Tabu-Schlafplatz (Sofa / Risiko-Elternbett)" : placeSafe ? "✓ Eigenes Bett im Elternzimmer" : "⚠ Elternbett: erhöhtes Risiko — eigenes Bett sicherer"}</text>`
+           <text x="177" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${bedText}</text>
+           <rect x="230" y="66" width="92" height="24" rx="6" class="${headClear ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
+           <text x="276" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${headClear ? "✓ Kopf/Rauch" : "✕ Wärme/Rauch"}</text>
+           <text x="34" y="114" class="svg-sub-tiny">${placeText}</text>`
         : `<rect x="34" y="66" width="136" height="24" rx="6" class="${state.smokeFree ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
-           <text x="102" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${state.smokeFree ? "✓ Rauchfrei" : "✕ Passivrauch"}</text>
-           <rect x="180" y="66" width="142" height="24" rx="6" class="${state.eveningRoutine === "calm-screenfree-3-step" ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
-           <text x="251" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${state.eveningRoutine === "calm-screenfree-3-step" ? "✓ 3-Schritte-Ritual" : "✕ Routine gestört"}</text>
+           <text x="102" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${smokeText}</text>
+           <rect x="180" y="66" width="142" height="24" rx="6" class="${calmEvening ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.25"/>
+           <text x="251" y="82" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${eveningText}</text>
            <text x="34" y="114" class="svg-sub-tiny">Ab 1 Jahr: AASM-Spanne &amp; bildschirmfreier Abend im Fokus</text>`
     }
 
     <rect x="355" y="36" width="315" height="92" rx="10" class="svg-card"/>
     <text x="370" y="56" class="svg-tiny">Gesamt-Prüfergebnis (aktueller Stand)</text>
     <rect x="370" y="66" width="285" height="32" rx="8" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
-    <text x="512" y="86" text-anchor="middle" class="svg-small-strong">${ev.statusLevel === "ok" ? "✓ Alle Schutzregeln eingehalten" : ev.statusLevel === "hazard" ? `✕ ${ev.hazards.length === 1 ? "1 Sicherheitsrisiko aktiv" : `${ev.hazards.length} Sicherheitsrisiken aktiv`}` : `⚠ ${ev.cautions.length} wichtiger Hinweis${ev.cautions.length === 1 ? "" : "e"}`}</text>
+    <text x="512" y="86" text-anchor="middle" class="svg-small-strong">${resultText}</text>
     <text x="370" y="116" class="svg-sub-tiny">${esc(p.aasmBandLabel)}</text>
 
-    <text x="20" y="156" class="svg-tiny">Raumtemperatur: ${state.roomTempC} °C (${p.isInfant ? "BIÖG-Richtwert 18 °C" : "Ziel 16–20 °C"})</text>
+    <text x="20" y="156" class="svg-tiny">Raumtemperatur: ${tempText}</text>
     <rect x="20" y="168" width="280" height="14" rx="7" class="svg-track"/>
     <rect x="${safeTempLeft}" y="166" width="${Math.max(12, safeTempRight - safeTempLeft)}" height="18" rx="6" class="svg-ok-fill" opacity="0.45"/>
     <circle cx="${curTempX}" cy="175" r="8" class="${ev.tempInSafeRange ? "svg-ok-fill" : "svg-warn-fill"}"/>
@@ -299,36 +380,42 @@ function buildSleepSidsSvg(state: SleepSidsState, ev: SleepSidsEvaluation): stri
     <text x="160" y="204" text-anchor="middle" class="svg-sub-tiny">${p.isInfant ? "kühler Bereich (18 °C)" : "Zielbereich"}</text>
     <text x="300" y="204" text-anchor="end" class="svg-sub-tiny">26 °C</text>
 
-    <text x="360" y="156" class="svg-tiny">Geplante Schlafdauer: ${fmt(state.plannedSleepHours, 1)} h (AASM ${p.aasmMinH}–${p.aasmMaxH} h)</text>
+    <text x="360" y="156" class="svg-tiny">Geplante Schlafdauer: ${sleepText}</text>
     <rect x="360" y="168" width="290" height="14" rx="7" class="svg-track"/>
     <rect x="${aasmLeft}" y="166" width="${Math.max(16, aasmRight - aasmLeft)}" height="18" rx="6" class="svg-ok-fill" opacity="0.45"/>
     <circle cx="${curSleepX}" cy="175" r="8" class="${ev.sleepInAasmRange ? "svg-ok-fill" : "svg-warn-fill"}"/>
     <text x="360" y="204" class="svg-sub-tiny">7 h</text>
     <text x="505" y="204" text-anchor="middle" class="svg-sub-tiny">AASM-Spanne</text>
     <text x="650" y="204" text-anchor="end" class="svg-sub-tiny">17 h</text>
-  </svg>`;
+  </svg>${narrowValues(values, p.aasmBandLabel)}`;
 }
 
-function buildSleepSidsStatus(ev: SleepSidsEvaluation): string {
-  if (ev.statusLevel === "ok") {
-    return `<div class="lab-ok" role="status">${esc(ev.statusText)}</div>`;
-  }
-  if (ev.statusLevel === "hazard") {
-    return `<div class="lab-issues" role="status"><strong>${esc(ev.statusText)}</strong><ul>${[...ev.hazards, ...ev.cautions].map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`;
-  }
-  return `<div class="lab-caution" role="status"><strong>${esc(ev.statusText)}</strong><ul>${ev.cautions.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`;
+function sleepSidsSlots(state: SleepSidsState, reachedSet: Set<string>): LiveSlots {
+  const ev = evaluateSleepSids(state);
+  return {
+    hint: esc(ev.profile.developmentalHint),
+    svg: buildSleepSidsSvg(state, ev),
+    "temp-val": `${state.roomTempC} °C`,
+    "sleep-val": `${fmt(state.plannedSleepHours, 1)} h`,
+    status: statusHtml(
+      ev.statusLevel,
+      ev.statusText,
+      ev.statusLevel === "ok" ? [] : ev.statusLevel === "hazard" ? [...ev.hazards, ...ev.cautions] : ev.cautions,
+    ),
+    goals: goalsHtml(recordReachedGoals(ev.goals, reachedSet)),
+  };
 }
 
 function renderSleepSidsLab(state: SleepSidsState, reachedSet: Set<string>): string {
-  const ev = evaluateSleepSids(state);
-  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
-  const p = ev.profile;
+  const live = sleepSidsSlots(state, reachedSet);
+  // The baby questions stay in the document and are only hidden for older children, so nothing is rebuilt.
+  const babyOnly = `data-ss-infant ${evaluateSleepSids(state).profile.isInfant ? "" : "hidden"}`;
 
   return `<section class="panel lab-panel" data-lab="sleep-sids" aria-labelledby="lab-sleep-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 1B · SICHERHEITS-PRÜFSTAND</span></div>
     <h2 id="lab-sleep-title">Schlaf- &amp; SIDS-Sicherheits-Prüfstand (0–10 Jahre)</h2>
-    <p class="small">${esc(p.developmentalHint)}</p>
-    <div data-ss-live="svg">${buildSleepSidsSvg(state, ev)}</div>
+    <p class="small" data-ss-live="hint">${live.hint}</p>
+    <div data-ss-live="svg">${live.svg}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Altersprofil wählen (fiktive Beispiele)
         <select data-ss="ageProfileId">${SLEEP_AGE_PROFILES.map(
@@ -336,43 +423,39 @@ function renderSleepSidsLab(state: SleepSidsState, reachedSet: Set<string>): str
             `<option value="${prof.id}" ${prof.id === state.ageProfileId ? "selected" : ""}>${esc(prof.label)}</option>`,
         ).join("")}</select>
       </label>
-      ${
-        p.isInfant
-          ? `<label>Einschlaf-Ablage (immer getrennt vom Drehen!)
-              <select data-ss="initialPlacement">
-                <option value="supine" ${state.initialPlacement === "supine" ? "selected" : ""}>Rückenlage (immer zum Einschlafen)</option>
-                <option value="side" ${state.initialPlacement === "side" ? "selected" : ""}>Seitenlage</option>
-                <option value="prone" ${state.initialPlacement === "prone" ? "selected" : ""}>Bauchlage</option>
-              </select>
-            </label>
-            <label>Reaktion bei selbstständigem Drehen im Schlaf
-              <select data-ss="rollResponse">
-                <option value="leave-if-rolls-both-ways" ${state.rollResponse === "leave-if-rolls-both-ways" ? "selected" : ""}>Vor sicherem Drehen sanft zurückdrehen; erst nach sicherem Drehen in beide Richtungen belassen</option>
-                <option value="flip-back-every-minute" ${state.rollResponse === "flip-back-every-minute" ? "selected" : ""}>Auch nach sicherem Drehen ständig wecken &amp; zurückdrehen</option>
-                <option value="add-wedges-to-block" ${state.rollResponse === "add-wedges-to-block" ? "selected" : ""}>Mit Keilen, Rollen oder Kissen gegen Drehen fixieren</option>
-              </select>
-            </label>
-            <label>Schlafplatz (Familienbett-Ausschlussregeln)
-              <select data-ss="sleepPlace">
-                <option value="own-crib-parent-room" ${state.sleepPlace === "own-crib-parent-room" ? "selected" : ""}>Eigenes Babybett / Beistellbett im Elternschlafzimmer</option>
-                <option value="parent-bed-no-risk" ${state.sleepPlace === "parent-bed-no-risk" ? "selected" : ""}>Elternbett (ohne Rauch, Alkohol, Drogen, Medikamente)</option>
-                <option value="parent-bed-risk" ${state.sleepPlace === "parent-bed-risk" ? "selected" : ""}>Elternbett bei Rauchen, Alkohol, Medikamenten oder Übermüdung</option>
-                <option value="sofa-armchair" ${state.sleepPlace === "sofa-armchair" ? "selected" : ""}>Gemeinsam auf Sofa, Sessel oder Wasserbett einschlafen</option>
-              </select>
-            </label>
-            <label>Bettinhalt &amp; Zudecken
-              <select data-ss="bedding">
-                <option value="sleep-sack-clear" ${state.bedding === "sleep-sack-clear" ? "selected" : ""}>Passender Babyschlafsack, Bett frei von Kissen &amp; Nestchen</option>
-                <option value="loose-blanket-pillow" ${state.bedding === "loose-blanket-pillow" ? "selected" : ""}>Lose Kinderdecke und flaches Kissen</option>
-                <option value="bumper-plush" ${state.bedding === "bumper-plush" ? "selected" : ""}>Bettumrandung (Nestchen) und große Kuscheltiere</option>
-              </select>
-            </label>`
-          : ""
-      }
-      <label>Raumtemperatur: <strong data-ss-live="temp-val">${state.roomTempC} °C</strong>
+      <label ${babyOnly}>Einschlaf-Ablage (immer getrennt vom Drehen!)
+        <select data-ss="initialPlacement">
+          <option value="supine" ${state.initialPlacement === "supine" ? "selected" : ""}>Rückenlage (immer zum Einschlafen)</option>
+          <option value="side" ${state.initialPlacement === "side" ? "selected" : ""}>Seitenlage</option>
+          <option value="prone" ${state.initialPlacement === "prone" ? "selected" : ""}>Bauchlage</option>
+        </select>
+      </label>
+      <label ${babyOnly}>Reaktion bei selbstständigem Drehen im Schlaf
+        <select data-ss="rollResponse">
+          <option value="leave-if-rolls-both-ways" ${state.rollResponse === "leave-if-rolls-both-ways" ? "selected" : ""}>Vor sicherem Drehen sanft zurückdrehen; erst nach sicherem Drehen in beide Richtungen belassen</option>
+          <option value="flip-back-every-minute" ${state.rollResponse === "flip-back-every-minute" ? "selected" : ""}>Auch nach sicherem Drehen ständig wecken &amp; zurückdrehen</option>
+          <option value="add-wedges-to-block" ${state.rollResponse === "add-wedges-to-block" ? "selected" : ""}>Mit Keilen, Rollen oder Kissen gegen Drehen fixieren</option>
+        </select>
+      </label>
+      <label ${babyOnly}>Schlafplatz (Familienbett-Ausschlussregeln)
+        <select data-ss="sleepPlace">
+          <option value="own-crib-parent-room" ${state.sleepPlace === "own-crib-parent-room" ? "selected" : ""}>Eigenes Babybett / Beistellbett im Elternschlafzimmer</option>
+          <option value="parent-bed-no-risk" ${state.sleepPlace === "parent-bed-no-risk" ? "selected" : ""}>Elternbett (ohne Rauch, Alkohol, Drogen, Medikamente)</option>
+          <option value="parent-bed-risk" ${state.sleepPlace === "parent-bed-risk" ? "selected" : ""}>Elternbett bei Rauchen, Alkohol, Medikamenten oder Übermüdung</option>
+          <option value="sofa-armchair" ${state.sleepPlace === "sofa-armchair" ? "selected" : ""}>Gemeinsam auf Sofa, Sessel oder Wasserbett einschlafen</option>
+        </select>
+      </label>
+      <label ${babyOnly}>Bettinhalt &amp; Zudecken
+        <select data-ss="bedding">
+          <option value="sleep-sack-clear" ${state.bedding === "sleep-sack-clear" ? "selected" : ""}>Passender Babyschlafsack, Bett frei von Kissen &amp; Nestchen</option>
+          <option value="loose-blanket-pillow" ${state.bedding === "loose-blanket-pillow" ? "selected" : ""}>Lose Kinderdecke und flaches Kissen</option>
+          <option value="bumper-plush" ${state.bedding === "bumper-plush" ? "selected" : ""}>Bettumrandung (Nestchen) und große Kuscheltiere</option>
+        </select>
+      </label>
+      <label>Raumtemperatur: <strong data-ss-live="temp-val">${live["temp-val"]}</strong>
         <input type="range" min="14" max="26" step="1" value="${state.roomTempC}" style="--control-value:${state.roomTempC};--attr-min:14;--attr-max:26" data-ss="roomTempC"/>
       </label>
-      <label>Geplante Schlafdauer (24 h): <strong data-ss-live="sleep-val">${fmt(state.plannedSleepHours, 1)} h</strong>
+      <label>Geplante Schlafdauer (24 h): <strong data-ss-live="sleep-val">${live["sleep-val"]}</strong>
         <input type="range" min="7" max="17" step="0.5" value="${state.plannedSleepHours}" style="--control-value:${state.plannedSleepHours};--attr-min:7;--attr-max:17" data-ss="plannedSleepHours"/>
       </label>
       <label class="lab-span-full">Abendroutine
@@ -382,29 +465,25 @@ function renderSleepSidsLab(state: SleepSidsState, reachedSet: Set<string>): str
           <option value="screens-till-bed" ${state.eveningRoutine === "screens-till-bed" ? "selected" : ""}>Videos / Tablet bis kurz vor dem Einschlafen</option>
         </select>
       </label>
-      ${
-        p.isInfant
-          ? `<label class="lab-toggle">
-              <input type="checkbox" data-ss="wearingHat" ${state.wearingHat ? "checked" : ""}/>
-              <span>Baby trägt im Bett ein Mützchen zum Warmhalten</span>
-            </label>
-            <label class="lab-toggle">
-              <input type="checkbox" data-ss="pacifierOffered" ${state.pacifierOffered ? "checked" : ""}/>
-              <span>Optional: Schnuller zum Einschlafen angeboten (nach etabliertem Stillen)</span>
-            </label>`
-          : ""
-      }
+      <label class="lab-toggle" ${babyOnly}>
+        <input type="checkbox" data-ss="wearingHat" ${state.wearingHat ? "checked" : ""}/>
+        <span>Baby trägt im Bett ein Mützchen zum Warmhalten</span>
+      </label>
+      <label class="lab-toggle" ${babyOnly}>
+        <input type="checkbox" data-ss="pacifierOffered" ${state.pacifierOffered ? "checked" : ""}/>
+        <span>Optional: Schnuller zum Einschlafen angeboten (nach etabliertem Stillen)</span>
+      </label>
       <label class="lab-toggle">
         <input type="checkbox" data-ss="smokeFree" ${state.smokeFree ? "checked" : ""}/>
         <span>Wohnung und Schlafumgebung sind vollständig rauchfrei</span>
       </label>
     </div>
-    <div data-ss-live="status">${buildSleepSidsStatus(ev)}</div>
-    <div data-ss-live="goals">${goalsHtml(trackedGoals)}</div>
+    <div data-ss-live="status" role="status">${live.status}</div>
+    <div data-ss-live="goals">${live.goals}</div>
   </section>`;
 }
 
-function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>): string {
+function playLeisureSlots(state: PlayLeisureState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluatePlayLeisure(state);
   const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
   const age = ev.age;
@@ -429,12 +508,22 @@ function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>):
   const whoMvpaX = age.whoMvpaMin > 0 ? 185 + Math.round((age.whoMvpaMin / mvpaMax) * 410) : null;
   const biogMvpaX = age.biogMvpaMin > 0 ? 185 + Math.round((age.biogMvpaMin / mvpaMax) * 410) : null;
 
+  const bar1Label = age.isInfant ? "Wache Bauchlage" : "Gesamtbewegung";
+  const mvpaText = age.isInfant ? "entfällt" : `${ev.mvpaMin} Min.`;
+  const mvpaRule = age.isInfant
+    ? "WHO nennt für < 1 J. kein MVPA-Ziel; BIÖG rät zu freier Bodenzeit ohne feste Minutenzahl."
+    : age.whoMvpaMin > 0
+      ? `WHO MVPA ≥ ${age.whoMvpaMin} Min.${age.biogMvpaMin > 0 ? ` · BIÖG anstrengend ≥ ${age.biogMvpaMin} Min.` : ""}`
+      : "WHO (1–2 J.): ≥ 180 Min. gesamt ohne eigene MVPA-Grenze · BIÖG (0–3 J.): so viel wie möglich.";
+  const resultText = ev.guidelinesMet ? "✓ Richtwerte erfüllt" : "○ Richtwert noch offen";
+  const modelNote = "Vereinfachte Modellannahmen zur Veranschaulichung (keine festen Messwerte)";
+
   const svg = `<svg class="lab-svg" viewBox="0 0 690 226" role="img" aria-label="Vereinfachtes Modell für ${esc(age.label)}: ${age.isInfant ? `Wache Bauchlage ${ev.tummyTimeMin} Min.` : `Gesamtbewegung ${ev.totalMovementMin} Min., MVPA ${ev.mvpaMin} Min.`}, Kosten ${ev.costEuro} Euro">
     <rect x="0" y="0" width="690" height="226" rx="12" class="svg-canvas"/>
     <text x="20" y="22" class="svg-small-strong">${esc(age.label)} · ${age.isInfant ? "Wache Bauchlage (WHO)" : "Gesamtbewegung &amp; Intensität (MVPA)"}</text>
-    <text x="20" y="38" class="svg-sub-tiny">Vereinfachte Modellannahmen zur Veranschaulichung (keine festen Messwerte)</text>
+    <text x="20" y="38" class="svg-sub-tiny">${modelNote}</text>
 
-    <text x="20" y="72" class="svg-tiny">${age.isInfant ? "Wache Bauchlage" : "Gesamtbewegung"}</text>
+    <text x="20" y="72" class="svg-tiny">${bar1Label}</text>
     <rect x="185" y="58" width="410" height="20" rx="10" class="svg-track"/>
     <rect x="185" y="58" width="${bar1W}" height="20" rx="10" class="${(age.isInfant ? ev.whoTotalOrTummyMet : ev.biogMet && ev.whoTotalOrTummyMet) ? "svg-ok-fill" : "svg-viz-active"}"/>
     <line x1="${bar1TargetX}" y1="51" x2="${bar1TargetX}" y2="86" class="svg-mean-line"/>
@@ -446,8 +535,8 @@ function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>):
     <rect x="185" y="122" width="${mvpaW}" height="20" rx="10" class="${ev.whoMvpaMet ? "svg-ok-fill" : "svg-warn-fill"}"/>
     ${whoMvpaX ? `<line x1="${whoMvpaX}" y1="115" x2="${whoMvpaX}" y2="150" class="svg-mean-line"/>` : ""}
     ${biogMvpaX ? `<line x1="${biogMvpaX}" y1="115" x2="${biogMvpaX}" y2="150" stroke="var(--viz-b)" stroke-width="2" stroke-dasharray="4 3"/>` : ""}
-    <text x="606" y="136" class="svg-small-strong">${age.isInfant ? "entfällt" : `${ev.mvpaMin} Min.`}</text>
-    <text x="185" y="164" class="svg-sub-tiny">${age.isInfant ? "WHO nennt für < 1 J. kein MVPA-Ziel; BIÖG rät zu freier Bodenzeit ohne feste Minutenzahl." : age.whoMvpaMin > 0 ? `WHO MVPA ≥ ${age.whoMvpaMin} Min.${age.biogMvpaMin > 0 ? ` · BIÖG anstrengend ≥ ${age.biogMvpaMin} Min.` : ""}` : "WHO (1–2 J.): ≥ 180 Min. gesamt ohne eigene MVPA-Grenze · BIÖG (0–3 J.): so viel wie möglich."}</text>
+    <text x="606" y="136" class="svg-small-strong">${mvpaText}</text>
+    <text x="185" y="164" class="svg-sub-tiny">${esc(mvpaRule)}</text>
 
     <rect x="20" y="182" width="205" height="30" rx="8" class="${ev.costEuro === 0 ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
     <text x="122" y="201" text-anchor="middle" class="svg-small-strong">Budget: ${ev.costEuro} €</text>
@@ -456,14 +545,52 @@ function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>):
     <text x="344" y="201" text-anchor="middle" class="svg-small-strong">Reizlast: ${ev.overstimulation}</text>
 
     <rect x="464" y="182" width="206" height="30" rx="8" class="${ev.guidelinesMet ? "svg-ok-fill" : "svg-warn-fill"}" opacity="0.22"/>
-    <text x="567" y="201" text-anchor="middle" class="svg-small-strong">${ev.guidelinesMet ? "✓ Richtwerte erfüllt" : "○ Richtwert noch offen"}</text>
+    <text x="567" y="201" text-anchor="middle" class="svg-small-strong">${resultText}</text>
   </svg>`;
 
+  return {
+    summary: esc(age.summaryRule),
+    svg:
+      svg +
+      narrowValues(
+        [
+          ["Ergebnis", resultText],
+          [bar1Label, `${bar1Val} Min. (${bar1TargetSource})`],
+          ["Intensiv (MVPA)", mvpaText],
+          ["Budget", `${ev.costEuro} €`],
+          ["Reizlast", ev.overstimulation],
+        ],
+        `${mvpaRule} ${modelNote}.`,
+      ),
+    status:
+      ev.warnings.length > 0
+        ? `<div class="lab-caution"><ul>${ev.warnings.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
+        : `<div class="lab-ok">✓ Starker 0-€-Tag für ${esc(age.childName)}: Altersgenaue Richtwerte von BIÖG &amp; WHO sind im Modell erfüllt.${ev.tips.length > 0 ? ` ${esc(ev.tips.join(" "))}` : ""}</div>`,
+    ideas: ev.ideas
+      .map(
+        (idea) => `<div class="lab-label-card">
+          <div class="lab-label-head">
+            <small>${esc(idea.form)}</small>
+            <strong>${esc(idea.title)}</strong>
+          </div>
+          <p class="small" style="margin:0">${esc(idea.description)}</p>
+          ${idea.safetyHint ? `<p class="small" style="margin:6px 0 0;color:var(--warn)"><strong>Hinweis:</strong> ${esc(idea.safetyHint)}</p>` : ""}
+        </div>`,
+      )
+      .join(""),
+    goals: goalsHtml(trackedGoals),
+  };
+}
+
+function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>): string {
+  const live = playLeisureSlots(state, reachedSet);
+  // The 0-€ building blocks stay in the document and are only hidden for the bought event.
+  const zeroEuroOnly = `data-pl-zero-euro ${state.planMode === "zero-euro-mix" ? "" : "hidden"}`;
   return `<section class="panel lab-panel" data-lab="play-leisure" aria-labelledby="lab-play-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 3 · FREIZEIT-BAUKASTEN</span></div>
     <h2 id="lab-play-title">0-€-Spiel-, Bewegungs- &amp; Freizeit-Baukasten</h2>
-    <p class="small">${esc(age.summaryRule)}</p>
-    ${svg}
+    <p class="small" data-pl-live="summary">${live.summary}</p>
+    <div data-pl-live="svg">${live.svg}</div>
     <div class="lab-controls">
       <label>Exaktes Kindesalter
         <select data-pl="ageKey">${PLAY_AGE_SPECS.map(
@@ -496,56 +623,34 @@ function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>):
           <option value="high" ${state.parentEnergy === "high" ? "selected" : ""}>Hoch / ausgeruht</option>
         </select>
       </label>
-      ${
-        state.planMode === "zero-euro-mix"
-          ? `<label class="lab-toggle">
-              <input type="checkbox" data-pl-block="movementNature" ${state.blocks.movementNature ? "checked" : ""}/>
-              <span>Bewegung &amp; Natur (Spielplatz, Wald, Pfützen, Parcours oder wache Bauchlage) — 0 €</span>
-            </label>
-            <label class="lab-toggle">
-              <input type="checkbox" data-pl-block="coopGame" ${state.blocks.coopGame ? "checked" : ""}/>
-              <span>Kooperations- &amp; Regelspiel (Schatzsuche, Team-Staffel, gemeinsames Spiel) — 0 €</span>
-            </label>
-            <label class="lab-toggle">
-              <input type="checkbox" data-pl-block="building" ${state.blocks.building ? "checked" : ""}/>
-              <span>Bauen &amp; Konstruieren (Kartons, Bauklötze, Natur-Brücke, Deckenburg) — 0 €</span>
-            </label>
-            <label class="lab-toggle">
-              <input type="checkbox" data-pl-block="roleplay" ${state.blocks.roleplay ? "checked" : ""}/>
-              <span>Rollenspiel &amp; Alltag (Bäckerei, Tierklinik, gemeinsames Kochen/Helfen) — 0 €</span>
-            </label>
-            <label class="lab-toggle">
-              <input type="checkbox" data-pl-block="dialogicReading" ${state.blocks.dialogicReading ? "checked" : ""}/>
-              <span>Dialogisches Vorlesen &amp; Bibliothek (ruhiger 15-Min.-Anker) — 0 €</span>
-            </label>`
-          : ""
-      }
+      <label class="lab-toggle" ${zeroEuroOnly}>
+        <input type="checkbox" data-pl-block="movementNature" ${state.blocks.movementNature ? "checked" : ""}/>
+        <span>Bewegung &amp; Natur (Spielplatz, Wald, Pfützen, Parcours oder wache Bauchlage) — 0 €</span>
+      </label>
+      <label class="lab-toggle" ${zeroEuroOnly}>
+        <input type="checkbox" data-pl-block="coopGame" ${state.blocks.coopGame ? "checked" : ""}/>
+        <span>Kooperations- &amp; Regelspiel (Schatzsuche, Team-Staffel, gemeinsames Spiel) — 0 €</span>
+      </label>
+      <label class="lab-toggle" ${zeroEuroOnly}>
+        <input type="checkbox" data-pl-block="building" ${state.blocks.building ? "checked" : ""}/>
+        <span>Bauen &amp; Konstruieren (Kartons, Bauklötze, Natur-Brücke, Deckenburg) — 0 €</span>
+      </label>
+      <label class="lab-toggle" ${zeroEuroOnly}>
+        <input type="checkbox" data-pl-block="roleplay" ${state.blocks.roleplay ? "checked" : ""}/>
+        <span>Rollenspiel &amp; Alltag (Bäckerei, Tierklinik, gemeinsames Kochen/Helfen) — 0 €</span>
+      </label>
+      <label class="lab-toggle" ${zeroEuroOnly}>
+        <input type="checkbox" data-pl-block="dialogicReading" ${state.blocks.dialogicReading ? "checked" : ""}/>
+        <span>Dialogisches Vorlesen &amp; Bibliothek (ruhiger 15-Min.-Anker) — 0 €</span>
+      </label>
     </div>
-    ${
-      ev.warnings.length > 0
-        ? `<div class="lab-caution" role="status"><ul>${ev.warnings.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
-        : `<div class="lab-ok" role="status">✓ Starker 0-€-Tag für ${esc(age.childName)}: Altersgenaue Richtwerte von BIÖG &amp; WHO sind im Modell erfüllt.${ev.tips.length > 0 ? ` ${esc(ev.tips.join(" "))}` : ""}</div>`
-    }
-    <div class="idea-grid">${ev.ideas
-      .map(
-        (idea) => `<div class="lab-label-card">
-          <div class="lab-label-head">
-            <small>${esc(idea.form)}</small>
-            <strong>${esc(idea.title)}</strong>
-          </div>
-          <p class="small" style="margin:0">${esc(idea.description)}</p>
-          ${idea.safetyHint ? `<p class="small" style="margin:6px 0 0;color:var(--warn)"><strong>Hinweis:</strong> ${esc(idea.safetyHint)}</p>` : ""}
-        </div>`,
-      )
-      .join("")}</div>
-    ${goalsHtml(trackedGoals)}
+    <div data-pl-live="status" role="status">${live.status}</div>
+    <div class="idea-grid" data-pl-live="ideas">${live.ideas}</div>
+    <div data-pl-live="goals">${live.goals}</div>
   </section>`;
 }
 
-function renderConflictCoregulationLab(
-  state: ConflictLabState,
-  reachedSet: Set<string>,
-): string {
+function conflictSlots(state: ConflictLabState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluateConflictLab(state);
   const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
 
@@ -560,12 +665,15 @@ function renderConflictCoregulationLab(
           ? `○ ${Number(step1Done) + Number(step2Done)} / 2 gewählt`
           : "○ Noch offen";
 
+  const modelNote =
+    "Eigene qualitative Einordnung (kein Eltern-Score, keine Messwerte — Fokus auf Schutz & Beziehung)";
+
   const svg = `<svg class="lab-svg" viewBox="0 0 690 226" role="img" aria-label="Qualitative Wirkungseinordnung für ${esc(ev.scene.childLabel)} im Alltagskonflikt- und Co-Regulations-Prüfstand">
     <rect x="0" y="0" width="690" height="226" rx="12" class="svg-canvas"/>
     <text x="20" y="24" class="svg-small-strong">${esc(ev.scene.childLabel)} · ${esc(ev.scene.timeHint)}</text>
     <rect x="478" y="8" width="192" height="24" rx="7" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
     <text x="574" y="24" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${statusPillLabel}</text>
-    <text x="20" y="46" class="svg-sub-tiny">Eigene qualitative Einordnung (kein Eltern-Score, keine Messwerte — Fokus auf Schutz &amp; Beziehung)</text>
+    <text x="20" y="46" class="svg-sub-tiny">${esc(modelNote)}</text>
     ${ev.axes
       .map((axis, idx) => {
         const y = 64 + idx * 36;
@@ -584,18 +692,37 @@ function renderConflictCoregulationLab(
       .join("")}
   </svg>`;
 
+  return {
+    svg:
+      svg +
+      narrowValues(
+        [
+          ["Einordnung", statusPillLabel],
+          ...ev.axes.map((axis): [string, string] => [axis.label, axis.level]),
+        ],
+        modelNote,
+      ),
+    scene: `<div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>${esc(ev.scene.timeHint)}</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>`,
+    status:
+      ev.statusLevel === "ok"
+        ? `<div class="lab-ok">${esc(ev.summary)}<p class="small" style="margin:6px 0 0"><strong>Schutz- &amp; Rechtsrahmen:</strong> ${esc(ev.scene.legalSafetyNote)}</p></div>`
+        : statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(trackedGoals),
+  };
+}
+
+function renderConflictCoregulationLab(state: ConflictLabState, reachedSet: Set<string>): string {
+  const live = conflictSlots(state, reachedSet);
   return `<section class="panel lab-panel" data-lab="conflict-coregulation" aria-labelledby="lab-conflict-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 2 · CO-REGULATIONS-PRÜFSTAND</span></div>
     <h2 id="lab-conflict-title">Alltagskonflikt- &amp; Co-Regulations-Prüfstand</h2>
     <p class="small">Trainiere an 8 fiktiven Szenen (inkl. 2-Uhr-Nachtkrise am schreienden Baby) ruhige Co-Regulation, klare Grenzen und echte 24/7-Notfallwege — bewusst ohne künstlichen „Eltern-Score“.</p>
-    ${svg}
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head">
-        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
-        <small>${esc(ev.scene.timeHint)}</small>
-      </div>
-      <p style="margin:0">${esc(ev.scene.situation)}</p>
-    </div>
+    <div data-cc-live="svg">${live.svg}</div>
+    <div class="lab-label-card" style="margin:12px 0" data-cc-live="scene">${live.scene}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Alltagsszene wählen
         <select data-cc="sceneId">${CONFLICT_SCENES.map(
@@ -622,18 +749,12 @@ function renderConflictCoregulationLab(
         </select>
       </label>
     </div>
-    ${
-      ev.statusLevel === "ok"
-        ? `<div class="lab-ok" role="status">${esc(ev.summary)}<p class="small" style="margin:6px 0 0"><strong>Schutz- &amp; Rechtsrahmen:</strong> ${esc(ev.scene.legalSafetyNote)}</p></div>`
-        : ev.statusLevel === "hazard"
-          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
-          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
-    }
-    ${goalsHtml(trackedGoals)}
+    <div data-cc-live="status" role="status">${live.status}</div>
+    <div data-cc-live="goals">${live.goals}</div>
   </section>`;
 }
 
-function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>): string {
+function childSafetySlots(state: ChildSafetyState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluateChildSafety(state);
   const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
   const domains: readonly { readonly id: "wasser" | "knopfzelle-gift" | "sturz-hitze" | "verkehr"; readonly label: string }[] = [
@@ -647,12 +768,12 @@ function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>):
   const csStep2 = state.chosenAction !== "unselected";
   const csBanner =
     ev.statusLevel === "ok"
-      ? "✓ Risiko &amp; Maßnahme sicher gelöst"
+      ? "✓ Risiko & Maßnahme sicher gelöst"
       : ev.statusLevel === "hazard"
         ? "✕ Gefährliche Wahl — Schwerunfall-Risiko nicht entschärft"
         : csStep1 && csStep2
           ? !ev.riskOk && !ev.actionOk
-            ? "○ 2 / 2 gewählt — Risiko-Stufe &amp; Maßnahme prüfen"
+            ? "○ 2 / 2 gewählt — Risiko-Stufe & Maßnahme prüfen"
             : !ev.riskOk
               ? "○ 2 / 2 gewählt — Risiko-Stufe prüfen"
               : "○ 2 / 2 gewählt — Maßnahme prüfen"
@@ -672,22 +793,38 @@ function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>):
       })
       .join("")}
     <rect x="20" y="86" width="650" height="44" rx="10" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
-    <text x="345" y="113" text-anchor="middle" class="svg-small-strong">${csBanner}</text>
+    <text x="345" y="113" text-anchor="middle" class="svg-small-strong">${esc(csBanner)}</text>
     <text x="20" y="156" class="svg-sub-tiny">Quellenanker dieser Szene: ${esc(ev.scene.sourceTag)} · Strenge Sicherheitsinvariante aktiv</text>
   </svg>`;
 
+  return {
+    svg:
+      svg +
+      narrowValues(
+        [
+          ["Prüfbereich", ev.scene.domainLabel],
+          ["Ergebnis", csBanner],
+          ["Quellenanker", ev.scene.sourceTag],
+        ],
+      ),
+    scene: `<div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>${esc(ev.scene.domainLabel)}</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>`,
+    status: statusHtml(ev.statusLevel, ev.summary, ev.statusLevel === "ok" ? [] : ev.issues),
+    goals: goalsHtml(trackedGoals),
+  };
+}
+
+function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>): string {
+  const live = childSafetySlots(state, reachedSet);
   return `<section class="panel lab-panel" data-lab="child-safety" aria-labelledby="lab-safety-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 4A · SICHERHEITS-PRÜFSTAND</span></div>
     <h2 id="lab-safety-title">Akuter Kinder- &amp; Haushaltssicherheits-Prüfstand (0–10 Jahre)</h2>
     <p class="small">Prüfe 10 realistische Alltagsszenen auf versteckte Lebensgefahren, vermeidbare Haushaltsrisiken sowie den Unterschied zwischen Gesetz (§ 21 StVO) und Empfehlung (§ 21a StVO).</p>
-    ${svg}
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head">
-        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
-        <small>${esc(ev.scene.domainLabel)}</small>
-      </div>
-      <p style="margin:0">${esc(ev.scene.situation)}</p>
-    </div>
+    <div data-cs-live="svg">${live.svg}</div>
+    <div class="lab-label-card" style="margin:12px 0" data-cs-live="scene">${live.scene}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Alltagsszene wählen (10 Fälle)
         <select data-cs="sceneId">${CHILD_SAFETY_SCENES.map(
@@ -714,43 +851,40 @@ function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>):
         </select>
       </label>
     </div>
-    ${
-      ev.statusLevel === "ok"
-        ? `<div class="lab-ok" role="status">${esc(ev.summary)}</div>`
-        : ev.statusLevel === "hazard"
-          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-    }
-    ${goalsHtml(trackedGoals)}
+    <div data-cs-live="status" role="status">${live.status}</div>
+    <div data-cs-live="goals">${live.goals}</div>
   </section>`;
 }
 
-function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): string {
+function mediaAwmfSlots(state: MediaAwmfState, reachedSet: Set<string>): LiveSlots {
   const ev = evaluateMediaAwmf(state);
   const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
-  const bands: readonly { readonly id: "0-3" | "3-6" | "6-9" | "9-12"; readonly title: string; readonly sub: string }[] = [
-    { id: "0-3", title: "0–3 Jahre", sub: "0 Min. (kein TV)" },
-    { id: "3-6", title: "3–6 Jahre", sub: "≤ 30 Min. einz. Tage" },
-    { id: "6-9", title: "6–9 Jahre", sub: "≤ 30–45 Min. einz. T." },
-    { id: "9-12", title: "9–12 Jahre", sub: "≤ 45–60 Min. täglich" },
+  const bands: readonly { readonly id: "0-3" | "3-6" | "6-9" | "9-12"; readonly title: string; readonly sub: string; readonly long: string }[] = [
+    { id: "0-3", title: "0–3 Jahre", sub: "0 Min. (kein TV)", long: "0 Min. (kein TV)" },
+    { id: "3-6", title: "3–6 Jahre", sub: "≤ 30 Min. einz. Tage", long: "≤ 30 Min. an einzelnen Tagen" },
+    { id: "6-9", title: "6–9 Jahre", sub: "≤ 30–45 Min. einz. T.", long: "≤ 30–45 Min. an einzelnen Tagen" },
+    { id: "9-12", title: "9–12 Jahre", sub: "≤ 45–60 Min. täglich", long: "≤ 45–60 Min. täglich" },
   ];
 
   const maStep1 = state.verdict !== "unselected";
   const maStep2 = state.nextStep !== "unselected";
   const maBanner =
     ev.statusLevel === "ok"
-      ? "✓ Leitliniengerecht &amp; altersklar eingeordnet"
+      ? "✓ Leitliniengerecht & altersklar eingeordnet"
       : ev.statusLevel === "hazard"
         ? "✕ Leitplanke verletzt (AWMF S2k / Sharenting)"
         : maStep1 && maStep2
           ? !ev.verdictOk && !ev.nextStepOk
-            ? "○ 2 / 2 gewählt — Einordnung &amp; Schritt prüfen"
+            ? "○ 2 / 2 gewählt — Einordnung & Schritt prüfen"
             : !ev.verdictOk
               ? "○ 2 / 2 gewählt — Einordnung prüfen"
               : "○ 2 / 2 gewählt — nächsten Schritt prüfen"
           : maStep1 || maStep2
             ? `○ 1 / 2 gewählt — ${maStep1 ? "nächsten Schritt wählen" : "Einordnung wählen"}`
             : "○ Einordnung und nächsten Schritt wählen";
+
+  const guardrail =
+    "Nie zur Beruhigung/beim Essen/1 Std. vor Schlaf · < 9 J. keine eigene Spielkonsole & kein freier Internetzugang";
 
   const svg = `<svg class="lab-svg" viewBox="0 0 690 198" role="img" aria-label="AWMF-S2k-Altersstufen-Leiste für ${esc(ev.scene.childLabel)}">
     <rect x="0" y="0" width="690" height="198" rx="12" class="svg-canvas"/>
@@ -765,22 +899,41 @@ function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): str
       })
       .join("")}
     <rect x="20" y="106" width="650" height="42" rx="10" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
-    <text x="345" y="132" text-anchor="middle" class="svg-small-strong">${maBanner}</text>
-    <text x="20" y="174" class="svg-sub-tiny">Nie zur Beruhigung/beim Essen/1 Std. vor Schlaf · &lt; 9 J. keine eigene Spielkonsole &amp; kein freier Internetzugang</text>
+    <text x="345" y="132" text-anchor="middle" class="svg-small-strong">${esc(maBanner)}</text>
+    <text x="20" y="174" class="svg-sub-tiny">${esc(guardrail)}</text>
   </svg>`;
 
+  return {
+    svg:
+      svg +
+      narrowValues(
+        [
+          ["Ergebnis", maBanner],
+          ...bands.map((b): [string, string] => [
+            b.id === ev.scene.ageBand ? `${b.title} (diese Szene)` : b.title,
+            b.long,
+          ]),
+        ],
+        guardrail,
+      ),
+    scene: `<div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>Stufe ${esc(ev.scene.ageBand)} J.</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>`,
+    status: statusHtml(ev.statusLevel, ev.summary, ev.statusLevel === "ok" ? [] : ev.issues),
+    goals: goalsHtml(trackedGoals),
+  };
+}
+
+function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): string {
+  const live = mediaAwmfSlots(state, reachedSet);
   return `<section class="panel lab-panel" data-lab="media-awmf" aria-labelledby="lab-media-title">
     <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 4B · MEDIEN-PRÜFSTAND</span></div>
     <h2 id="lab-media-title">AWMF-S2k-Medien- &amp; Bildschirmzeit-Prüfstand (0–10 Jahre)</h2>
     <p class="small">Prüfe 8 typische Alltagsszenen an der deutschen kinderärztlichen S2k-Leitlinie 027-075, dem Vorbildprinzip gegen Technoference und dem präventiven Sharenting-Schutz.</p>
-    ${svg}
-    <div class="lab-label-card" style="margin:12px 0">
-      <div class="lab-label-head">
-        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
-        <small>Stufe ${esc(ev.scene.ageBand)} J.</small>
-      </div>
-      <p style="margin:0">${esc(ev.scene.situation)}</p>
-    </div>
+    <div data-ma-live="svg">${live.svg}</div>
+    <div class="lab-label-card" style="margin:12px 0" data-ma-live="scene">${live.scene}</div>
     <div class="lab-controls">
       <label class="lab-span-full">Fiktive Alltagsszene wählen (8 Fälle)
         <select data-ma="sceneId">${MEDIA_AWMF_SCENES.map(
@@ -807,14 +960,8 @@ function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): str
         </select>
       </label>
     </div>
-    ${
-      ev.statusLevel === "ok"
-        ? `<div class="lab-ok" role="status">${esc(ev.summary)}</div>`
-        : ev.statusLevel === "hazard"
-          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
-    }
-    ${goalsHtml(trackedGoals)}
+    <div data-ma-live="status" role="status">${live.status}</div>
+    <div data-ma-live="goals">${live.goals}</div>
   </section>`;
 }
 
@@ -832,8 +979,9 @@ function statusHtml(level: "ok" | "caution" | "hazard", summary: string, notes: 
 }
 
 /** Same values as in the SVG, shown as text on narrow screens where the SVG labels get tiny. */
-function narrowValues(rows: readonly (readonly [string, string])[]): string {
-  return `<dl class="lab-narrow-values">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
+function narrowValues(rows: readonly (readonly [string, string])[], note = ""): string {
+  const list = rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  return `<dl class="lab-narrow-values">${list}</dl>${note ? `<p class="lab-narrow-note">${esc(note)}</p>` : ""}`;
 }
 
 function buildCommunitySvg(ev: CommunityPlaydateEvaluation): string {
@@ -1087,6 +1235,27 @@ export function labHtml(kind: LabKind, states: AllLabStates): string {
   }
 }
 
+/**
+ * Binds the selects of a scene lab. A new scene opens the other choices again. Apart from that only the live
+ * slots change, so the select keeps focus and the status element stays in the document.
+ */
+function bindSceneSelects(panel: HTMLElement, prefix: string, state: object, update: () => void): void {
+  const values = state as Record<string, string>;
+  const selects = [...panel.querySelectorAll<HTMLSelectElement>(`select[data-${prefix}]`)];
+  const keyOf = (sel: HTMLSelectElement) => sel.getAttribute(`data-${prefix}`)!;
+  for (const sel of selects) {
+    sel.addEventListener("change", () => {
+      values[keyOf(sel)] = sel.value;
+      if (keyOf(sel) === "sceneId") {
+        for (const other of selects) {
+          if (other !== sel) values[keyOf(other)] = other.value = "unselected";
+        }
+      }
+      update();
+    });
+  }
+}
+
 export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates): void {
   const rerender = (focusSelector?: string) => {
     const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
@@ -1103,125 +1272,67 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
   const panel = root.querySelector<HTMLElement>(`[data-lab="${kind}"]`);
   if (!panel) return;
 
-  if (kind === "dev-compass") {
-    panel.querySelectorAll<HTMLSelectElement>("[data-dc]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        const key = sel.dataset.dc as "sceneId" | "chosenNeed" | "chosenResponse";
-        if (key === "sceneId") {
-          states.devCompass.sceneId = sel.value;
-          states.devCompass.chosenNeed = "unselected";
-          states.devCompass.chosenResponse = "unselected";
-        } else if (key === "chosenNeed") {
-          states.devCompass.chosenNeed = sel.value as DevCompassState["chosenNeed"];
-        } else if (key === "chosenResponse") {
-          states.devCompass.chosenResponse = sel.value as DevCompassState["chosenResponse"];
-        }
-        rerender(`[data-dc="${key}"]`);
-      });
-    });
-    panel.querySelector<HTMLInputElement>('[data-dc="showRealityCheck"]')?.addEventListener("change", (e) => {
-      states.devCompass.showRealityCheck = (e.target as HTMLInputElement).checked;
-      rerender('[data-dc="showRealityCheck"]');
-    });
-  } else if (kind === "sleep-sids") {
-    // Update live readouts, SVG, status and goals in place without replacing range slider nodes (preserves keyboard & drag focus!)
-    const updateSleepLiveInPlace = () => {
-      const ev = evaluateSleepSids(states.sleepSids);
-      const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["sleep-sids"]);
-      const svgSlot = panel.querySelector<HTMLElement>('[data-ss-live="svg"]');
-      if (svgSlot) svgSlot.innerHTML = buildSleepSidsSvg(states.sleepSids, ev);
-      const tempVal = panel.querySelector<HTMLElement>('[data-ss-live="temp-val"]');
-      if (tempVal) tempVal.textContent = `${states.sleepSids.roomTempC} °C`;
-      const sleepVal = panel.querySelector<HTMLElement>('[data-ss-live="sleep-val"]');
-      if (sleepVal) sleepVal.textContent = `${fmt(states.sleepSids.plannedSleepHours, 1)} h`;
-      const statusSlot = panel.querySelector<HTMLElement>('[data-ss-live="status"]');
-      if (statusSlot) statusSlot.innerHTML = buildSleepSidsStatus(ev);
-      const goalsSlot = panel.querySelector<HTMLElement>('[data-ss-live="goals"]');
-      if (goalsSlot) goalsSlot.innerHTML = goalsHtml(trackedGoals);
-    };
+  const reached = states.reachedGoals[kind];
 
+  if (kind === "dev-compass") {
+    const state = states.devCompass;
+    const update = liveSlotUpdater(panel, "dc", () => devCompassSlots(state, reached));
+    bindSceneSelects(panel, "dc", state, update);
+    panel
+      .querySelector<HTMLInputElement>('[data-dc-toggle="showRealityCheck"]')
+      ?.addEventListener("change", (e) => {
+        state.showRealityCheck = (e.target as HTMLInputElement).checked;
+        update();
+      });
+  } else if (kind === "sleep-sids") {
+    const state = states.sleepSids;
+    const update = liveSlotUpdater(panel, "ss", () => sleepSidsSlots(state, reached));
     panel.querySelectorAll<HTMLSelectElement | HTMLInputElement>("[data-ss]").forEach((el) => {
       const key = el.dataset.ss as keyof SleepSidsState;
-      if (el instanceof HTMLInputElement && el.type === "range") {
-        el.addEventListener("input", () => {
-          const val = Number(el.value);
-          (states.sleepSids as unknown as Record<string, unknown>)[key] = val;
-          el.style.setProperty("--control-value", String(val));
-          updateSleepLiveInPlace();
-        });
-      } else {
-        el.addEventListener("change", () => {
-          if (el instanceof HTMLInputElement && el.type === "checkbox") {
-            (states.sleepSids as unknown as Record<string, unknown>)[key] = el.checked;
-            updateSleepLiveInPlace();
-          } else {
-            (states.sleepSids as unknown as Record<string, unknown>)[key] = el.value;
-            if (key === "ageProfileId") {
-              rerender('[data-ss="ageProfileId"]');
-            } else {
-              updateSleepLiveInPlace();
-            }
-          }
-        });
-      }
+      const isRange = el instanceof HTMLInputElement && el.type === "range";
+      el.addEventListener(isRange ? "input" : "change", () => {
+        (state as unknown as Record<string, unknown>)[key] = isRange
+          ? Number(el.value)
+          : el instanceof HTMLInputElement
+            ? el.checked
+            : el.value;
+        if (isRange) el.style.setProperty("--control-value", el.value);
+        if (key === "ageProfileId") {
+          const { isInfant } = evaluateSleepSids(state).profile;
+          panel.querySelectorAll<HTMLElement>("[data-ss-infant]").forEach((label) => {
+            label.hidden = !isInfant;
+          });
+        }
+        update();
+      });
     });
   } else if (kind === "play-leisure") {
+    const state = states.playLeisure;
+    const update = liveSlotUpdater(panel, "pl", () => playLeisureSlots(state, reached));
     panel.querySelectorAll<HTMLSelectElement>("[data-pl]").forEach((sel) => {
       sel.addEventListener("change", () => {
-        const key = sel.dataset.pl as keyof Omit<PlayLeisureState, "blocks">;
-        (states.playLeisure as unknown as Record<string, unknown>)[key] = sel.value;
-        rerender(`[data-pl="${key}"]`);
+        (state as unknown as Record<string, unknown>)[sel.dataset.pl!] = sel.value;
+        panel.querySelectorAll<HTMLElement>("[data-pl-zero-euro]").forEach((label) => {
+          label.hidden = state.planMode !== "zero-euro-mix";
+        });
+        update();
       });
     });
     panel.querySelectorAll<HTMLInputElement>("[data-pl-block]").forEach((cb) => {
       cb.addEventListener("change", () => {
-        const key = cb.dataset.plBlock as keyof PlayLeisureState["blocks"];
-        states.playLeisure.blocks[key] = cb.checked;
-        rerender(`[data-pl-block="${key}"]`);
+        state.blocks[cb.dataset.plBlock as keyof PlayLeisureState["blocks"]] = cb.checked;
+        update();
       });
     });
   } else if (kind === "conflict-coregulation") {
-    panel.querySelectorAll<HTMLSelectElement>("[data-cc]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        const key = sel.dataset.cc as keyof ConflictLabState;
-        if (key === "sceneId") {
-          states.conflictCoregulation.sceneId = sel.value;
-          states.conflictCoregulation.immediateAction = "unselected";
-          states.conflictCoregulation.aftercareStep = "unselected";
-        } else {
-          (states.conflictCoregulation as unknown as Record<string, unknown>)[key] = sel.value;
-        }
-        rerender(`[data-cc="${key}"]`);
-      });
-    });
+    const state = states.conflictCoregulation;
+    bindSceneSelects(panel, "cc", state, liveSlotUpdater(panel, "cc", () => conflictSlots(state, reached)));
   } else if (kind === "child-safety") {
-    panel.querySelectorAll<HTMLSelectElement>("[data-cs]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        const key = sel.dataset.cs as keyof ChildSafetyState;
-        if (key === "sceneId") {
-          states.childSafety.sceneId = sel.value;
-          states.childSafety.riskAssessment = "unselected";
-          states.childSafety.chosenAction = "unselected";
-        } else {
-          (states.childSafety as unknown as Record<string, unknown>)[key] = sel.value;
-        }
-        rerender(`[data-cs="${key}"]`);
-      });
-    });
+    const state = states.childSafety;
+    bindSceneSelects(panel, "cs", state, liveSlotUpdater(panel, "cs", () => childSafetySlots(state, reached)));
   } else if (kind === "media-awmf") {
-    panel.querySelectorAll<HTMLSelectElement>("[data-ma]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        const key = sel.dataset.ma as keyof MediaAwmfState;
-        if (key === "sceneId") {
-          states.mediaAwmf.sceneId = sel.value;
-          states.mediaAwmf.verdict = "unselected";
-          states.mediaAwmf.nextStep = "unselected";
-        } else {
-          (states.mediaAwmf as unknown as Record<string, unknown>)[key] = sel.value;
-        }
-        rerender(`[data-ma="${key}"]`);
-      });
-    });
+    const state = states.mediaAwmf;
+    bindSceneSelects(panel, "ma", state, liveSlotUpdater(panel, "ma", () => mediaAwmfSlots(state, reached)));
   } else if (kind === "community-playdate") {
     // The status slot stays in the DOM, so screen readers announce every new verdict.
     const updateCommunityInPlace = () => {
@@ -1244,7 +1355,7 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
       });
     });
   } else if (kind === "energy-balance") {
-    // Same in-place pattern as sleep-sids: slider nodes stay alive while SVG, status and goals follow.
+    // Slider nodes stay alive while SVG, status and goals follow.
     const updateEnergyInPlace = () => {
       const ev = evaluateEnergyBalance(states.energyBalance);
       const trackedGoals = recordReachedGoals(ev.goals, states.reachedGoals["energy-balance"]);

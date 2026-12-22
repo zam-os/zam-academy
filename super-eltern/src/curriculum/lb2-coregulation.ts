@@ -27,7 +27,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
       question:
         "Mika (2 Jahre) schreit an der Supermarktkasse voller Wut, weil ein Spielzeug im Regal bleibt. Welche Reaktion entspricht Emotion Coaching und Co-Regulation?",
       answer:
-        "Ruhig auf Augenhöhe gehen, das Gefühl kurz benennen („Du bist sauer, weil du das Auto wolltest“), die Grenze freundlich halten und erst nach der Beruhigung weiterreden.",
+        "Ruhig auf Augenhöhe gehen, das Gefühl kurz benennen („Du bist sauer“), die Grenze freundlich halten und erst nach der Beruhigung weiterreden.",
       wrong: [
         "Mitten im lautesten Schreien in fünf Sätzen erklären, warum Geld nicht auf Bäumen wächst und weshalb man sich in der Öffentlichkeit benehmen muss.",
         "Das Spielzeug schnell doch kaufen oder laut androhen, Mika an der Kasse stehen zu lassen, damit die anderen Kunden nicht weiter schauen.",
@@ -143,13 +143,13 @@ export const LB2_LESSONS: readonly Lesson[] = [
       question:
         "Was zeigt die internationale Forschung (Gershoff & Grogan-Kaylor 2016; Heilmann et al. 2021) zu sogenannten „leichten Klapsen“ in der Erziehung?",
       answer:
-        "Körperliche Bestrafungen zeigen keinen positiven Langzeiteffekt auf Kooperation, sondern gehen mit verschlechtertem Verhalten und mehr Risiken einher — und sind nach § 1631 Abs. 2 BGB verboten.",
+        "Sie zeigen keinen positiven Langzeiteffekt auf Kooperation, gehen mit verschlechtertem Verhalten einher und sind nach § 1631 Abs. 2 BGB verboten.",
       wrong: [
-        "Gelegentliche leichte Klapse senken langfristig Trotzanfälle, sofern Eltern sich danach entschuldigen.",
-        "§ 1631 Abs. 2 BGB verbietet nur schwere Misshandlung, nicht aber leichte körperliche Züchtigung oder Beschämung.",
+        "Gelegentliche leichte Klapse senken langfristig Trotzanfälle, sofern Eltern sich danach entschuldigen und dem Kind den Grund ruhig erklären.",
+        "§ 1631 Abs. 2 BGB verbietet nur schwere Misshandlung, nicht aber leichte körperliche Züchtigung oder Beschämung, wenn das Kind vorher gewarnt wurde.",
       ],
       explanation:
-        "Sowohl Gershoff & Grogan-Kaylor (2016; N = 160 927) als auch Heilmann et al. (2021, The Lancet) widerlegen den Mythos des „harmlosen Klapses“. § 1631 Abs. 2 BGB schließt ausdrücklich jede körperliche Bestrafung und seelische Verletzung aus.",
+        "Sowohl Gershoff & Grogan-Kaylor (2016; N = 160 927) als auch Heilmann et al. (2021, The Lancet) widerlegen den Mythos des „harmlosen Klapses“: Körperliche Bestrafungen gehen mit verschlechtertem Verhalten und mehr Risiken einher. § 1631 Abs. 2 BGB schließt ausdrücklich jede körperliche Bestrafung und seelische Verletzung aus.",
     },
     workshop: {
       kind: "classify",
@@ -265,10 +265,10 @@ export const LB2_LESSONS: readonly Lesson[] = [
       question:
         "Sam hat Lina (7 Jahre) im Morgenstress angeschrien. Welche Entschuldigung leistet echte Beziehungsreparatur ohne Schuldumkehr?",
       answer:
-        "„Es tut mir leid, dass ich dich im Flur angeschrien habe. Mein Zeitdruck war nicht deine Schuld — lass uns heute Abend die Mappe zusammen bereitlegen.“",
+        "„Es tut mir leid, dass ich dich angeschrien habe. Mein Zeitdruck war nicht deine Schuld — lass uns abends die Mappe zusammen bereitlegen.“",
       wrong: [
-        "„Tut mir leid, dass ich laut wurde — aber wenn du endlich schneller angezogen wärst, müsste ich nicht schreien.“",
-        "Das Thema einfach totschweigen und abends heimlich ein extra Eis hinstellen, damit der Vorfall vergessen ist.",
+        "„Tut mir leid, dass ich laut wurde — aber wenn du morgens endlich schneller angezogen wärst, müsste ich dich auch gar nicht erst anschreien.“",
+        "Das Thema einfach totschweigen und abends ohne ein Wort ein extra Eis hinstellen, damit der Vorfall möglichst schnell vergessen ist.",
       ],
       explanation:
         "Ein „Aber“ schiebt die Verantwortung fürs eigene Schreien zurück aufs Kind; Totschweigen lässt Unsicherheit stehen. Echte Reparatur übernimmt ungeteilte Verantwortung für das eigene Verhalten und zeigt eine konkrete Lösung.",
@@ -370,7 +370,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
       answer:
         "„Der Anfang ist echt knifflig — ich hake unten kurz ein, und du ziehst ihn bis oben hoch.“",
       wrong: [
-        "„Gib her, das dauert sonst ewig!“ — und die komplette Jacke rasch selbst schließen.",
+        "„Gib her, das dauert sonst ewig!“ — und die komplette Jacke rasch selbst schließen, damit es losgeht.",
         "„Du bist jetzt vier, solange du das nicht komplett allein schaffst, gehen wir nicht raus.“",
       ],
       explanation:

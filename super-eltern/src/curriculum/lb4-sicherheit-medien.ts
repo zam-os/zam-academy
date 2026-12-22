@@ -27,10 +27,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Das unverschraubte Batteriefach einer Lichterkette steht offen, eine flache Knopfzelle fehlt, und Noah (3 Jahre) wirkt nach kurzem Husten wieder munter. Was ist richtig?",
       answer:
-        "Unverzüglich Kinderklinik oder Notaufnahme aufsuchen (bei akuter Notlage Notruf 112) und KEIN Erbrechen auslösen — auch wenn noch keine Symptome sichtbar sind.",
+        "Unverzüglich Kinderklinik oder Notaufnahme aufsuchen (bei akuter Notlage Notruf 112) und KEIN Erbrechen auslösen — auch ohne Symptome.",
       wrong: [
-        "Erst einmal abwarten und beobachten, ob Bauchschmerzen auftreten, und reichlich Wasser zum Nachspülen geben.",
-        "Sofort Erbrechen auslösen, damit die Batterie wieder aus dem Magen kommt, und am nächsten Morgen zum Kinderarzt gehen.",
+        "Erst einmal abwarten und beobachten, ob in den nächsten Stunden Bauchschmerzen auftreten, und reichlich Wasser zum Nachspülen geben.",
+        "Sofort Erbrechen auslösen, damit die Batterie wieder aus dem Magen kommt, und gleich am nächsten Morgen zur Kontrolle zum Kinderarzt gehen.",
       ],
       explanation:
         "Laut BfR und ESPGHAN (Mubarak et al. 2021) können verschluckte Knopfzellen die Speiseröhre binnen kurzer Zeit schwer verätzen, oft bevor äußere Symptome auftreten. Deshalb niemals abwarten und kein Erbrechen auslösen — sofort in die Kinderklinik!",
@@ -154,10 +154,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Welche Aussage trennt die deutsche Rechtslage zu Kindersitz und Fahrradhelm (§§ 21, 21a StVO) exakt richtig?",
       answer:
-        "Im Pkw besteht gesetzliche Kindersitzpflicht bis zum vollendeten 12. Lebensjahr unter 150 cm (§ 21 Abs. 1a StVO); für Fahrräder besteht keine gesetzliche Helmpflicht (§ 21a Abs. 2 StVO), der Helm ist aber eine dringende Sicherheitsempfehlung.",
+        "Im Pkw gilt Kindersitzpflicht bis zum vollendeten 12. Lebensjahr unter 150 cm; auf dem Fahrrad ist der Helm keine Pflicht, aber dringend empfohlen.",
       wrong: [
-        "Sowohl der Kindersitz im Pkw als auch der Fahrradhelm für Kinder bis 12 Jahre sind in der StVO gesetzlich vorgeschrieben.",
-        "Auf kurzen Fahrten unter 1 Kilometer im Wohngebiet darf ein 6-jähriges Kind ausnahmsweise nur mit dem Erwachsenengurt fahren.",
+        "Sowohl der Kindersitz im Pkw als auch der Fahrradhelm auf dem Schulweg sind für Kinder bis zum vollendeten 12. Lebensjahr in der StVO vorgeschrieben.",
+        "Auf kurzen Fahrten unter 1 Kilometer im Wohngebiet darf ein 6-jähriges Kind ausnahmsweise ohne Kindersitz und nur mit dem Erwachsenengurt fahren.",
       ],
       explanation:
         "§ 21 Abs. 1a StVO kennt keine Kurzstrecken-Ausnahme für Kinder unter 12 Jahren und unter 150 cm. § 21a Abs. 2 StVO gilt nur für Krafträder und offene Kraftfahrzeuge > 20 km/h — nicht für Fahrräder.",
@@ -280,10 +280,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Was empfiehlt die AWMF-S2k-Leitlinie 027-075 ausdrücklich für Kinder zwischen 6 und 9 Jahren (Empfehlungen 27–29)?",
       answer:
-        "Höchstens 30 bis 45 Minuten an einzelnen Tagen, unter 9 Jahren kein freier Internetzugang (auch nicht beaufsichtigt) und keine eigene Spielkonsole.",
+        "Höchstens 30 bis 45 Minuten an einzelnen Tagen, kein freier Internetzugang (auch nicht beaufsichtigt) und keine eigene Spielkonsole.",
       wrong: [
-        "Täglich 60 Minuten freie Medienzeit sowie ab 7 Jahren eine eigene Spielkonsole im Kinderzimmer.",
-        "Überhaupt keine Bildschirmmedien bis zum 12. Geburtstag, auch nicht gemeinsam mit den Eltern.",
+        "Täglich 60 Minuten freie Medienzeit, beaufsichtigten freien Internetzugang sowie ab 7 Jahren eine eigene Spielkonsole im Kinderzimmer.",
+        "Überhaupt keine Bildschirmmedien bis zum 12. Geburtstag, auch nicht gemeinsam mit den Eltern und auch nicht an einzelnen Tagen.",
       ],
       explanation:
         "Die AWMF-S2k-Leitlinie 027-075 zieht bei 9 Jahren eine klare Schwelle: Bis 9 Jahre höchstens 30–45 Min. an einzelnen Tagen, kein freier Internetzugang (Empf. 28) und keine eigene Spielkonsole (Empf. 29, Starker Konsens).",
@@ -405,13 +405,13 @@ export const LB4_LESSONS: readonly Lesson[] = [
       question:
         "Welche Aussage trennt Rechtslage (§§ 22, 23 KunstUrhG) und pädagogischen Schutzgrundsatz beim Sharenting präzise richtig?",
       answer:
-        "§ 22 KunstUrhG ist eine Einwilligungsnorm (kein pauschales Totalverbot jedes Kinderfotos); unabhängig davon raten SCHAU HIN! und klicksafe präventiv davon ab, erkennbare oder intime Kinderbilder in Social Media oder Messenger-Statusmeldungen zu teilen.",
+        "§ 22 KunstUrhG ist eine Einwilligungsnorm, kein Totalverbot; präventiv raten SCHAU HIN! und klicksafe davon ab, erkennbare Kinderbilder zu teilen.",
       wrong: [
-        "Messenger-Statusmeldungen (z. B. WhatsApp) zählen nicht als Sharenting, weil nur Kontakte aus dem eigenen Adressbuch sie sehen.",
-        "Eine „FSK 0“-Kennzeichnung nach § 14 JuSchG bedeutet, dass ein Film für Kinder ab 1 Jahr medizinisch empfohlen ist.",
+        "Messenger-Statusmeldungen (z. B. WhatsApp) zählen nicht als Sharenting, weil nur Kontakte aus dem eigenen Adressbuch die Kinderbilder sehen können.",
+        "Eine „FSK 0“-Kennzeichnung nach § 14 JuSchG bedeutet, dass ein Film für Kinder ab 1 Jahr medizinisch empfohlen und pädagogisch geprüft ist.",
       ],
       explanation:
-        "§ 22 KunstUrhG regelt das Einwilligungserfordernis (mit Ausnahmen in § 23). Laut SCHAU HIN! / jugendschutz.net fällt auch Teilen in Messenger-Statusmeldungen unter Sharenting — und FSK 0 ist keine Nutzungsempfehlung für Kleinkinder.",
+        "§ 22 KunstUrhG regelt das Einwilligungserfordernis (mit Ausnahmen in § 23) und verbietet nicht pauschal jedes Kinderfoto. Unabhängig davon raten die Fachstellen präventiv davon ab, erkennbare oder intime Kinderbilder in Social Media zu teilen. Laut SCHAU HIN! / jugendschutz.net fällt auch Teilen in Messenger-Statusmeldungen unter Sharenting — und FSK 0 ist keine Nutzungsempfehlung für Kleinkinder.",
     },
     workshop: {
       kind: "classify",

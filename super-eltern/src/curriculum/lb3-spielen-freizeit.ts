@@ -25,13 +25,13 @@ export const LB3_LESSONS: readonly Lesson[] = [
       question:
         "Worin liegt der entscheidende Unterschied zwischen kalkuliertem Risikospiel und einer versteckten Gefahr im Kindesalter?",
       answer:
-        "Beim Risikospiel erkennt das Kind die Herausforderung selbst und übt Einschätzung (z. B. Balancieren); versteckte Gefahren (wie Knopfzellen oder ungesichertes Wasser) kann es nicht erkennen und Eltern müssen sie konsequent ausschließen.",
+        "Beim Risikospiel erkennt das Kind die Herausforderung selbst und übt Einschätzung; versteckte Gefahren erkennt es nicht, Eltern müssen sie ausschließen.",
       wrong: [
-        "Risikospiel bedeutet, Kinder draußen komplett unbeaufsichtigt zu lassen, damit sie durch schmerzhafte Unfälle lernen.",
-        "Jede Art von Klettern oder Balancieren ist genauso gefährlich wie verschluckbare Knopfzellen und sollte verboten werden.",
+        "Risikospiel bedeutet, Kinder draußen komplett unbeaufsichtigt zu lassen, damit sie durch schmerzhafte Unfälle lernen, versteckte Gefahren zu meiden.",
+        "Jede Art von Klettern oder Balancieren ist genauso gefährlich wie verschluckbare Knopfzellen und sollte bis zur Einschulung konsequent verboten werden.",
       ],
       explanation:
-        "Gute Begleitung schaltet unsichtbare Gefahren (Knopfzellen, Wasser ohne Griffnähe, lose Kleinteile) strikt aus und lässt bei sichtbaren motorischen Herausforderungen altersgerechten Spielraum.",
+        "Gute Begleitung schaltet unsichtbare Gefahren (Knopfzellen, Wasser ohne Griffnähe, lose Kleinteile) strikt aus und lässt bei sichtbaren motorischen Herausforderungen (z. B. Balancieren) altersgerechten Spielraum.",
     },
     workshop: {
       kind: "classify",
@@ -141,10 +141,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
       question:
         "Was unterscheidet dialogisches Vorlesen (Whitehurst 1988; Dowdall 2020) vom reinen Ablesen eines Bilderbuchtexts?",
       answer:
-        "Offene Fragen zum Bild, echtes Zuhören, sprachliches Aufgreifen und gemeinsames Weiterdenken machen das Kind zum aktiven Gesprächspartner.",
+        "Offene Fragen zum Bild, echtes Zuhören, sprachliches Aufgreifen und Weiterdenken machen das Kind zum aktiven Gesprächspartner.",
       wrong: [
-        "Möglichst viele Seiten pro Abend ohne Unterbrechung vorzulesen und Rückfragen erst ganz am Ende zuzulassen.",
-        "Das Kind nach jeder Seite Vokabeln abzufragen und jeden Grammatikfehler sofort streng zu korrigieren.",
+        "Möglichst viele Seiten pro Abend ohne Unterbrechung vorzulesen und Rückfragen des Kindes erst ganz am Ende der Geschichte zuzulassen.",
+        "Das Kind nach jeder Seite Vokabeln abzufragen und jeden Grammatikfehler sofort streng zu korrigieren, damit er sich nicht einprägt.",
       ],
       explanation:
         "Gerade das wechselseitige Hin-und-her-Sprechen (Conversational Turns, Romeo 2018) und das freundliche Erweitern kindlicher Äußerungen tragen die Sprachwirkung und halten die Freude am Buch lebendig.",
@@ -254,13 +254,13 @@ export const LB3_LESSONS: readonly Lesson[] = [
       question:
         "Welche Bewegungs-Empfehlung gilt laut WHO (2019) für einen gesunden, noch nicht mobilen Säugling im Alter von 6 Monaten (< 1 Jahr)?",
       answer:
-        "Mehrmals täglich freie Bodenbewegung, davon mindestens 30 Minuten wache Bauchlage (Tummy Time) über den Tag verteilt — das 180-Minuten-Ziel beginnt erst ab 1 Jahr.",
+        "Mehrmals täglich freie Bodenbewegung, davon mindestens 30 Minuten wache Bauchlage (Tummy Time) über den Tag verteilt.",
       wrong: [
-        "Mindestens 180 Minuten Gesamtbewegung pro Tag, davon 60 Minuten mit hoher Herzfrequenz.",
-        "Babys unter 1 Jahr sollten möglichst selten auf den Bauch gelegt werden — auch im wachen Zustand nicht.",
+        "Mindestens 180 Minuten Gesamtbewegung pro Tag, davon 60 Minuten mit hoher Herzfrequenz, verteilt auf mehrere aktive Phasen.",
+        "Babys unter 1 Jahr sollten möglichst selten auf den Bauch gelegt werden — auch im wachen Zustand und unter Aufsicht nicht.",
       ],
       explanation:
-        "Die WHO trennt Säuglinge (< 1 J.: ≥ 30 Min. wache Bauchlage) sauber von 1–4-Jährigen (≥ 180 Min.). Zum Schlafen bleibt natürlich immer die Rückenlage, im wachen Zustand trainiert die beaufsichtigte Bauchlage Nacken, Rumpf und Motorik.",
+        "Die WHO trennt Säuglinge (< 1 J.: ≥ 30 Min. wache Bauchlage) sauber von 1–4-Jährigen (≥ 180 Min.); das 180-Minuten-Ziel beginnt also erst ab 1 Jahr. Zum Schlafen bleibt natürlich immer die Rückenlage, im wachen Zustand trainiert die beaufsichtigte Bauchlage Nacken, Rumpf und Motorik.",
     },
     workshop: {
       kind: "classify",
@@ -374,10 +374,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
       question:
         "Warum ist ein kurzer 5-Minuten-Spielimpuls mit anschließendem Rückzug oft hilfreicher als ständige Eltern-Animation oder ein teures Konsum-Event?",
       answer:
-        "Er gibt Sicherheit für den Einstieg, lässt danach Raum für eigene Spielideen und schont Budget sowie Eltern-Energie vor Überreizung.",
+        "Er gibt Sicherheit für den Einstieg, lässt danach Raum für eigene Spielideen, vermeidet Überreizung und schont Budget sowie Eltern-Energie.",
       wrong: [
-        "Weil Kinder ab drei Jahren gar keine gemeinsame Zeit mit Eltern mehr brauchen und am besten immer allein im Zimmer bleiben.",
-        "Weil teure Freizeitparks nur deshalb problematisch sind, weil sie zu wenig Bildschirmzeit bieten.",
+        "Weil Kinder ab drei Jahren gar keine gemeinsame Zeit mit Eltern mehr brauchen und am besten den ganzen Nachmittag allein im Zimmer bleiben.",
+        "Weil teure Freizeitparks nur deshalb problematisch sind, weil sie zu wenig Bildschirmzeit bieten und Kinder sich dort zu viel bewegen.",
       ],
       explanation:
         "Verbindung und Autonomie gehören zusammen: Kurze, ungeteilte Start-Aufmerksamkeit stillt das Bedürfnis nach Nähe; danach übernimmt das Kind im freien Spiel die Regie (Ginsburg 2007; Yogman 2018).",
