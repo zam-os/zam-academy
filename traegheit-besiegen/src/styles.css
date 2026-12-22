@@ -353,13 +353,22 @@ main {
   margin-bottom: 22px;
 }
 
-/* Per-stage accent hue in light and dark mode: dusk blue and starting orange (concept, section 5.3) */
+/* Per-stage accent hue in light and dark mode: dusk blue, starting orange, screen magenta and
+   recovery green (concept, section 5.3) */
 [data-lb="1"] {
   --stage-hue: 222;
 }
 
 [data-lb="2"] {
   --stage-hue: 24;
+}
+
+[data-lb="3"] {
+  --stage-hue: 330;
+}
+
+[data-lb="4"] {
+  --stage-hue: 148;
 }
 
 [data-lb] {

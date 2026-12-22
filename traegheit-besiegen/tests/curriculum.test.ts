@@ -49,6 +49,14 @@ const PINNED_IDS = [
   "erster-handgriff",
   "wenn-dann-plaene",
   "zeit-fristen-streichen",
+  "medien-erholung-oder-flucht",
+  "serien-spiele-schlusspunkt",
+  "smartphone-umgebung",
+  "feierabend-alkohol",
+  "vier-erholungserfahrungen",
+  "pausen-mikropausen",
+  "bewegung-natur",
+  "menschen-hobby-sinn",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
@@ -89,15 +97,24 @@ const expectInOrder = (text: string, parts: readonly string[]): void => {
 };
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 8 semantic lesson IDs (LB 1 and LB 2) and attaches the 4 main labs", () => {
+  it("pins all 16 semantic lesson IDs (LB 1 to LB 4) and attaches the 6 main labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(8);
-    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2]);
+    expect(CORE_LESSONS).toHaveLength(16);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
     expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
       [1, "etappe-1", "Erschöpfung verstehen"],
       [2, "etappe-2", "Anfangen statt aufschieben"],
+      [3, "etappe-3", "Scheinerholung erkennen"],
+      [4, "etappe-4", "Echte Erholung"],
     ]);
-    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["recovery-model", "help-guide", "start-friction", "if-then-plan"]);
+    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual([
+      "recovery-model",
+      "help-guide",
+      "start-friction",
+      "if-then-plan",
+      "media-friction",
+      "recovery-mix",
+    ]);
   });
 
   it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
@@ -228,7 +245,52 @@ describe("safety and honesty of the content", () => {
       "muedigkeit-richtig-lesen",
       "warnzeichen-und-hilfe",
       "aufschieben-gefuehle",
+      "serien-spiele-schlusspunkt",
+      "feierabend-alkohol",
+      "bewegung-natur",
     ]);
+  });
+
+  it("states the limits of the lessons on alcohol, gaming and exercise", () => {
+    const [withdrawal, pills] = findLesson("feierabend-alkohol")!.safetyNotes!.map((n) => `${n.title}\n${n.body}`);
+    expectInOrder(withdrawal!, ["hört nicht allein", "lebensgefährlich", "zuerst in eine Arztpraxis", "Krampfanfall", "Verwirrtheit", "sofort 112", "0221 892031"]);
+    expect(pills).toMatch(/Schlafmittel nie zusammen/);
+    const quitting = findLesson("feierabend-alkohol")!.tasks[2].model;
+    expectInOrder(quitting, ["nicht allein", "Krampfanfällen", "lebensgefährlich", "Hausarztpraxis", "112"]);
+    // Nothing here sells alcohol as a sleeping aid or names a safe amount.
+    expect(textOf("feierabend-alkohol")).toContain("Eine sichere Menge gibt es nicht.");
+    expect(textOf("feierabend-alkohol")).toMatch(/Schneller eingeschlafen wurde erst (bei|nach) hohen Mengen/);
+
+    const gaming = textOf("serien-spiele-schlusspunkt");
+    expect(gaming).toMatch(/Kontrolle über das Spielen fehlt.*verdrängt.*trotz Schäden.*deutlich darunter leiden.*in der Regel über mindestens zwölf Monate/s);
+    expect(findLesson("serien-spiele-schlusspunkt")!.safetyNotes![0]!.body).toMatch(/klären Fachleute/);
+
+    const [stop] = findLesson("bewegung-natur")!.safetyNotes!.map((n) => n.body);
+    expectInOrder(stop!, ["in der Brust", "Atemnot", "Hör auf", "112", "schone dich", "Hausarztpraxis"]);
+  });
+
+  it("keeps cause and correlation apart in the lessons on recovery", () => {
+    const claims = LESSONS.filter((l) => l.lb >= 3).flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
+    const kindsOf = (id: string) => new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind));
+    for (const id of ["valkenburg-2022", "collins-2014", "bennett-2018", "tenbrummelhuis-2012", "white-2019", "mak-2023", "sharif-2021"]) {
+      expect([...kindsOf(id)], id).toEqual(["association"]);
+    }
+    for (const id of ["schaffner-2025", "allcott-2022", "gruening-2023", "stothart-2015", "loy-2013", "wender-2022", "kaner-2018"]) {
+      expect([...kindsOf(id)], id).toEqual(["experiment"]);
+    }
+    expect(textOf("medien-erholung-oder-flucht")).toMatch(/Die meisten fanden den behaupteten Unterschied nicht/);
+    expect(textOf("smartphone-umgebung")).toContain("119 von 467 Personen");
+    expect(textOf("smartphone-umgebung")).toContain("Der Erfinder der App hat an der Studie mitgearbeitet.");
+    expect(textOf("bewegung-natur")).toMatch(/keine Dosis/);
+    expect(everything).not.toMatch(/Digital Detox|Glückshormon|Sucht(stoff|droge) Handy/i);
+  });
+
+  it("quotes the legal rest breaks exactly", () => {
+    const text = findLesson("pausen-mikropausen")!.paragraphs[3]!.text;
+    expect(text).toMatch(/mehr als sechs Stunden arbeitet, hat 30 Minuten Ruhepause, bei mehr als neun Stunden 45 Minuten/);
+    expect(text).toMatch(/Abschnitte von mindestens 15 Minuten/);
+    expect(text).toMatch(/Tarifverträge können davon abweichen/);
+    expect(textOf("pausen-mikropausen")).not.toMatch(/ausnahmslos|immer 30 Minuten/);
   });
 
   it("keeps help lines around the clock apart from those with fixed hours", () => {
@@ -294,6 +356,35 @@ describe("safety and honesty of the content", () => {
     const minutes = bars("time-bars", "data-minutes");
     expect(new Set(minutes.map(([m]) => m))).toEqual(new Set([45, 80, 90, 95, 30, 40]));
     for (const [m, width] of minutes) expect(width / m).toBeCloseTo(3.2, 5);
+
+    const scaled = (id: string, attr: string, values: readonly number[], pxPerUnit: number) => {
+      const found = bars(id, attr);
+      expect(new Set(found.map(([v]) => v)), `${id} ${attr}`).toEqual(new Set(values));
+      for (const [v, width] of found) expect(width / v, `${id} ${v}`).toBeCloseTo(pxPerUnit, 1);
+    };
+    scaled("evening-exits", "data-episode", [50], 2.4);
+    scaled("workday-breaks", "data-break", [5, 30, 10], 1.31);
+    scaled("workday-breaks", "data-puzzles", [8.1, 6.4, 5.3], 46);
+    const movement = [...renderFigure("movement-effects", 0).matchAll(/data-effect-(energy|tired)="(-?[\d.]+)"[^>]*? y="([\d.]+)"[^>]*? height="([\d.]+)"/g)].map((m) => [m[1]!, ...m.slice(2).map(Number)] as [string, number, number, number]);
+    expect(movement.map(([kind, value]) => [kind, value])).toEqual([["energy", 0.47], ["tired", 0.03], ["energy", 0.42], ["tired", -0.37]]);
+    for (const [, value, y, height] of movement) {
+      expect(height).toBeCloseTo(Math.abs(value) * 150, 0);
+      // More points up from the zero line, less points down.
+      if (value > 0) expect(y + height).toBeCloseTo(162, 0);
+      else expect(y).toBe(162);
+    }
+    const blocks = [...renderFigure("recovery-blocks", 0).matchAll(/data-minutes-at="(\d+)" cx="([\d.]+)"/g)].map((m) => [Number(m[1]), Number(m[2])] as const);
+    expect(blocks.map(([m]) => m)).toEqual([5, 20, 60, 90, 120]);
+    for (const [m, x] of blocks) expect(x).toBeCloseTo(86 + m * 4.6, 5);
+    // The alcohol picture is a drawing: each night has less dream sleep than the one before, and no minutes.
+    const night = renderFigure("alcohol-night", 0);
+    const rem = [0, 1, 2].map((i) => [...night.matchAll(new RegExp(`data-rem="${i}" x="(\\d+)" y="\\d+" width="(\\d+)"`, "g"))].map((m) => [Number(m[1]), Number(m[2])] as const));
+    const sums = rem.map((r) => r.reduce((sum, [, width]) => sum + width, 0));
+    expect(sums[0]).toBeGreaterThan(sums[1]!);
+    expect(sums[1]).toBeGreaterThan(sums[2]!);
+    expect(rem[0]![0]![0]).toBeLessThan(rem[1]![0]![0]);
+    expect(rem[1]![0]![0]).toBeLessThan(rem[2]![0]![0]);
+    expect(night.replace(/<[^>]*>/g, " ")).not.toMatch(/\d+ Minuten/);
   });
 });
 
@@ -314,9 +405,9 @@ describe("coverage.json & cell.json contracts", () => {
     expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
   });
 
-  it("has 8 atoms with 4 cards each, 40 independent ULIDs and valid curricula", () => {
+  it("has 16 atoms with 4 cards each, 80 independent ULIDs and valid curricula", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.1");
+    expect(cell.version).toBe("2026.12.2");
     expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `tb-${id}`));
     const seenIds = new Set<string>();
     const entropy = new Set<string>();
@@ -367,9 +458,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     });
     expect(cell).not.toHaveProperty("retired_items");
-    expect(seenIds.size).toBe(40);
-    expect(entropy.size).toBe(40);
-    expect(slugs.size).toBe(32);
+    expect(seenIds.size).toBe(80);
+    expect(entropy.size).toBe(80);
+    expect(slugs.size).toBe(64);
   });
 
   it("keeps the safety cards exact and free of phone numbers that can change", () => {

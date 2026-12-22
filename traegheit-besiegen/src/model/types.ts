@@ -1,5 +1,5 @@
 export type Level = 1 | 2;
-export type LabKind = "recovery-model" | "help-guide" | "start-friction" | "if-then-plan";
+export type LabKind = "recovery-model" | "help-guide" | "start-friction" | "if-then-plan" | "media-friction" | "recovery-mix";
 export type IconName =
   | "compass"
   | "check"
@@ -13,7 +13,9 @@ export type IconName =
   | "layers"
   | "alert"
   | "moon"
-  | "play";
+  | "play"
+  | "phone"
+  | "leaf";
 
 export interface Stage {
   readonly lb: 1 | 2 | 3 | 4 | 5 | 6;

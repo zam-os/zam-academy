@@ -19,6 +19,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "Gefühl erkennen, erster Handgriff, Wenn-Dann-Plan, Zeit und Puffer",
     icon: "play",
   },
+  {
+    lb: 3,
+    topicCode: "etappe-3",
+    title: "Scheinerholung erkennen",
+    shortTitle: "Scheinerholung erkennen",
+    subtitle: "Medien, Serien und Spiele, Handy und das Glas am Abend",
+    icon: "phone",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Echte Erholung",
+    shortTitle: "Echte Erholung",
+    subtitle: "Vier Erfahrungen, Pausen, Bewegung und Natur, Menschen und Hobby",
+    icon: "leaf",
+  },
 ];
 
 export interface HelplineEntry {
@@ -423,6 +439,232 @@ export const SOURCES: readonly SourceRef[] = [
       "Bianchi, R. et al. (2021): Is Burnout a Depressive Condition? Clinical Psychological Science 9(4), 579–597. DOI 10.1177/2167702620979597",
     url: "https://academicworks.cuny.edu/gc_pubs/707/",
   },
+  {
+    id: "reinecke-2014",
+    short: "Reinecke 2014",
+    label:
+      "Reinecke, L., Hartmann, T. & Eden, A. (2014): The Guilty Couch Potato: The Role of Ego Depletion in Reducing Recovery Through Media Use. Journal of Communication 64(4), 569–589. DOI 10.1111/jcom.12107 (Meldung der Universität Mainz)",
+    url: "https://press.uni-mainz.de/using-media-as-a-stress-reducer-after-a-tough-day-at-work-can-lead-to-feelings-of-guilt-and-failure/",
+  },
+  {
+    id: "valkenburg-2022",
+    short: "Valkenburg 2022",
+    label:
+      "Valkenburg, P. M., van Driel, I. I. & Beyens, I. (2022): The associations of active and passive social media use with well-being: A critical scoping review. New Media & Society 24(2), 530–549. DOI 10.1177/14614448211065425",
+    url: "https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7",
+  },
+  {
+    id: "castelo-2025",
+    short: "Castelo 2025",
+    label:
+      "Castelo, N. et al. (2025): Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being. PNAS Nexus 4(2), pgaf017. DOI 10.1093/pnasnexus/pgaf017",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+  },
+  {
+    id: "schaffner-2025",
+    short: "Schaffner 2025",
+    label:
+      "Schaffner, B. et al. (2025): An Experimental Study Of Netflix Use and the Effects of Autoplay on Watching Behaviors. Proceedings of the ACM on Human-Computer Interaction 9(2). DOI 10.1145/3710928 (Manuskript bei arXiv)",
+    url: "https://arxiv.org/abs/2412.16040",
+  },
+  {
+    id: "allcott-2022",
+    short: "Allcott 2022",
+    label:
+      "Allcott, H., Gentzkow, M. & Song, L. (2022): Digital Addiction. American Economic Review 112(7), 2424–2463. DOI 10.1257/aer.20210867 (Arbeitspapier beim NBER)",
+    url: "https://www.nber.org/papers/w28936",
+  },
+  {
+    id: "collins-2014",
+    short: "Collins & Cox 2014",
+    label:
+      "Collins, E. & Cox, A. L. (2014): Switch on to games: Can digital games aid post-work recovery? International Journal of Human-Computer Studies 72(8–9), 654–662. DOI 10.1016/j.ijhcs.2013.12.006 (Zusammenfassung der British Psychological Society)",
+    url: "https://www.bps.org.uk/research-digest/gamers-find-it-easier-relax-and-detach-work",
+  },
+  {
+    id: "who-gaming",
+    short: "WHO, Computerspielstörung",
+    label: "WHO: Gaming disorder, Fragen und Antworten (englisch)",
+    url: "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder",
+  },
+  {
+    id: "billieux-2015",
+    short: "Billieux 2015",
+    label:
+      "Billieux, J. et al. (2015): Are we overpathologizing everyday life? A tenable blueprint for behavioral addiction research. Journal of Behavioral Addictions 4(3), 119–123. DOI 10.1556/2006.4.2015.009",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4627665/",
+  },
+  {
+    id: "stothart-2015",
+    short: "Stothart 2015",
+    label:
+      "Stothart, C., Mitchum, A. & Yehnert, C. (2015): The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance 41(4), 893–897. DOI 10.1037/xhp0000100 (Bericht der Association for Psychological Science)",
+    url: "https://www.psychologicalscience.org/news/motr/youre-distracted-even-when-you-ignore-that-text.html",
+  },
+  {
+    id: "kushlev-2016",
+    short: "Kushlev 2016",
+    label:
+      "Kushlev, K., Proulx, J. & Dunn, E. W. (2016): “Silence Your Phones”. Proceedings of the 2016 CHI Conference, 1011–1020. DOI 10.1145/2858036.2858359 (Meldung der University of Virginia)",
+    url: "https://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/",
+  },
+  {
+    id: "gruening-2023",
+    short: "Grüning 2023",
+    label:
+      "Grüning, D. J., Riedel, F. & Lorenz-Spreen, P. (2023): Directing smartphone use through the self-nudge app one sec. PNAS 120(8), e2213114120. DOI 10.1073/pnas.2213114120",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409/",
+  },
+  {
+    id: "android-dnd",
+    short: "Android-Hilfe",
+    label:
+      "Google, Android-Hilfe: Unterbrechungen mit „Bitte nicht stören“ und anderen Modi einschränken",
+    url: "https://support.google.com/android/answer/9069335?hl=de",
+  },
+  {
+    id: "apple-focus",
+    short: "Apple Support",
+    label: "Apple Support: Fokus auf dem iPhone einrichten",
+    url: "https://support.apple.com/de-de/guide/iphone/iphd6288a67f/ios",
+  },
+  {
+    id: "bbk-nina",
+    short: "BBK, NINA",
+    label: "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Warn-App NINA",
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+  },
+  {
+    id: "bbk-cell-broadcast",
+    short: "BBK, Cell Broadcast",
+    label: "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Cell Broadcast",
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html",
+  },
+  {
+    id: "gardiner-2025",
+    short: "Gardiner 2025",
+    label:
+      "Gardiner, C. et al. (2025): The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis. Sleep Medicine Reviews 80, 102030. DOI 10.1016/j.smrv.2024.102030 (PDF bei der Monash University)",
+    url: "https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf",
+  },
+  {
+    id: "kdl-schlaf",
+    short: "Kenn dein Limit, Schlaf",
+    label: "BIÖG, Kenn dein Limit: Alkohol und Schlaf",
+    url: "https://www.kenn-dein-limit.de/alkoholkonsum/folgen-von-alkohol/alkohol-und-schlaf/",
+  },
+  {
+    id: "dhs-empfehlung",
+    short: "DHS, Empfehlungen",
+    label: "Deutsche Hauptstelle für Suchtfragen (DHS): Empfehlungen zum Umgang mit Alkohol",
+    url: "https://www.dhs.de/suechte/alkohol/empfehlungen-zum-umgang-mit-alkohol/",
+  },
+  {
+    id: "dge-alkohol",
+    short: "DGE",
+    label: "Deutsche Gesellschaft für Ernährung (DGE): Positionspapier Alkohol",
+    url: "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alkohol/",
+  },
+  {
+    id: "who-alkohol",
+    short: "WHO, Alkohol",
+    label: "WHO Regionalbüro Europa: No level of alcohol consumption is safe for our health (englisch)",
+    url: "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
+  },
+  {
+    id: "kaner-2018",
+    short: "Kaner 2018",
+    label:
+      "Kaner, E. F. et al. (2018): Effectiveness of brief alcohol interventions in primary care populations. Cochrane Database of Systematic Reviews 2018, CD004148. DOI 10.1002/14651858.CD004148.pub4",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491186/",
+  },
+  {
+    id: "sonnentag-fritz-2007",
+    short: "Sonnentag & Fritz 2007",
+    label:
+      "Sonnentag, S. & Fritz, C. (2007): The Recovery Experience Questionnaire. Journal of Occupational Health Psychology 12(3), 204–221. DOI 10.1037/1076-8998.12.3.204",
+    url: "https://kops.uni-konstanz.de/entities/publication/901f4299-e3f5-46af-99cb-a27bdd4bca71",
+  },
+  {
+    id: "bennett-2018",
+    short: "Bennett 2018",
+    label:
+      "Bennett, A. A., Bakker, A. B. & Field, J. G. (2018): Recovery from work-related effort: A meta-analysis. Journal of Organizational Behavior 39(3), 262–275. DOI 10.1002/job.2217",
+    url: "https://repub.eur.nl/pub/105021",
+  },
+  {
+    id: "tenbrummelhuis-2012",
+    short: "ten Brummelhuis 2012",
+    label:
+      "ten Brummelhuis, L. L. & Bakker, A. B. (2012): Staying engaged during the week: The effect of off-job activities on next day work engagement. Journal of Occupational Health Psychology 17(4), 445–455. DOI 10.1037/a0029213",
+    url: "https://repub.eur.nl/pub/40892",
+  },
+  {
+    id: "newman-2014",
+    short: "Newman 2014",
+    label:
+      "Newman, D. B., Tay, L. & Diener, E. (2014): Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors. Journal of Happiness Studies 15(3), 555–578. DOI 10.1007/s10902-013-9435-x",
+    url: "https://econpapers.repec.org/article/sprjhappi/v_3a15_3ay_3a2014_3ai_3a3_3ap_3a555-578.htm",
+  },
+  {
+    id: "kang-2019",
+    short: "Kang & Kurtzberg 2019",
+    label:
+      "Kang, S. & Kurtzberg, T. R. (2019): Reach for your cell phone at your own risk: The cognitive costs of media choice for breaks. Journal of Behavioral Addictions 8(3), 395–403. DOI 10.1556/2006.8.2019.21",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044622/",
+  },
+  {
+    id: "arbzg-4",
+    short: "§ 4 ArbZG",
+    label: "§ 4 Arbeitszeitgesetz: Ruhepausen",
+    url: "https://www.gesetze-im-internet.de/arbzg/__4.html",
+  },
+  {
+    id: "arbzg-7",
+    short: "§ 7 ArbZG",
+    label: "§ 7 Arbeitszeitgesetz: Abweichende Regelungen",
+    url: "https://www.gesetze-im-internet.de/arbzg/__7.html",
+  },
+  {
+    id: "loy-2013",
+    short: "Loy 2013",
+    label:
+      "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia)",
+    url: "https://news.uga.edu/uga-kinesiology-exercise-boosts-energy/",
+  },
+  {
+    id: "who-bewegung",
+    short: "WHO, Bewegung",
+    label: "WHO: Physical activity (englisch)",
+    url: "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+  },
+  {
+    id: "white-2019",
+    short: "White 2019",
+    label:
+      "White, M. P. et al. (2019): Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports 9, 7730. DOI 10.1038/s41598-019-44097-3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
+  },
+  {
+    id: "gbund-herzinfarkt",
+    short: "gesund.bund.de, Herzinfarkt",
+    label: "gesund.bund.de: Herzinfarkt, Ursachen, Behandlung, Rehabilitation",
+    url: "https://gesund.bund.de/herzinfarkt",
+  },
+  {
+    id: "mak-2023",
+    short: "Mak 2023",
+    label:
+      "Mak, H. W. et al. (2023): Hobby engagement and mental wellbeing among people aged 65 years and older in 16 countries. Nature Medicine 29(9), 2233–2240. DOI 10.1038/s41591-023-02506-1",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504079/",
+  },
+  {
+    id: "sharif-2021",
+    short: "Sharif 2021",
+    label:
+      "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)",
+    url: "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
+  },
 ];
 
 /** Cited with their DOI as text: no freely readable page could be checked for them. */
@@ -438,12 +680,6 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     short: "Karabinski 2021",
     label:
       "Karabinski, T. et al. (2021): Interventions for improving psychological detachment from work. Journal of Occupational Health Psychology 26(3), 224–242. DOI 10.1037/ocp0000280",
-  },
-  {
-    id: "loy-2013",
-    short: "Loy 2013",
-    label:
-      "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266",
   },
   {
     id: "steel-2007",
@@ -475,6 +711,24 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     label:
       "Hyndman, K. & Bisin, A. (2026): Replication of “Procrastination, Deadlines, and Performance”. Psychological Science 37(8), 557–571. DOI 10.1177/09567976261460772",
   },
+  {
+    id: "reinecke-2016",
+    short: "Reinecke & Hofmann 2016",
+    label:
+      "Reinecke, L. & Hofmann, W. (2016): Slacking Off or Winding Down? Human Communication Research 42(3), 441–461. DOI 10.1111/hcre.12082",
+  },
+  {
+    id: "ebrahim-2013",
+    short: "Ebrahim 2013",
+    label:
+      "Ebrahim, I. O. et al. (2013): Alcohol and Sleep I: Effects on Normal Sleep. Alcoholism: Clinical and Experimental Research 37(4), 539–549. DOI 10.1111/acer.12006",
+  },
+  {
+    id: "kim-2017",
+    short: "Kim 2017",
+    label:
+      "Kim, S., Park, Y. & Niu, Q. (2017): Micro-break activities at work to recover from daily work demands. Journal of Organizational Behavior 38(1), 28–44. DOI 10.1002/job.2109",
+  },
 ];
 
 /** `[term, definition]`, alphabetical. */
@@ -488,12 +742,24 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Eine Aufgabe freiwillig verzögern, obwohl man selbst mit Nachteilen rechnet. Umplanen mit gutem Grund und neuem Termin ist etwas anderes.",
   ],
   [
+    "Automatische Wiedergabe",
+    "Die nächste Folge oder das nächste Video startet von selbst. In den Einstellungen lässt sich das meist abschalten.",
+  ],
+  [
     "Belastungsintoleranz",
     "Beschwerden werden nach körperlicher oder geistiger Anstrengung länger anhaltend schlechter. Das gehört ärztlich abgeklärt.",
   ],
   [
+    "Computerspielstörung",
+    "Krankheitsbild der WHO: Kontrollverlust, Vorrang des Spielens und Weitermachen trotz Schäden, mit erheblicher Beeinträchtigung, in der Regel über mindestens zwölf Monate.",
+  ],
+  [
     "Effektgröße d oder g",
     "Maß dafür, wie weit zwei Gruppen auseinanderliegen. Um 0,2 gilt als klein, um 0,5 als mittel, um 0,8 als groß.",
+  ],
+  [
+    "Entspannung",
+    "Körper und Gedanken kommen zur Ruhe. Eine der vier Erholungserfahrungen.",
   ],
   [
     "Erholungsparadox",
@@ -502,6 +768,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Erster Handgriff",
     "Eine sichtbare Handlung von wenigen Minuten, mit der eine größere Aufgabe beginnt.",
+  ],
+  [
+    "Könnenserlebnis",
+    "Etwas Neues oder Kniffliges gelingt. Das kann anstrengen und trotzdem erholen (englisch: mastery).",
   ],
   [
     "Mehrlabor-Studie",
@@ -520,8 +790,20 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Alles, was eine Handlung mühsamer macht: Wege, fehlende Vorbereitung, Ablenkung.",
   ],
   [
+    "Ruhepause",
+    "Im Voraus festgelegte Unterbrechung der Arbeit nach § 4 Arbeitszeitgesetz. Sie zählt nicht zur Arbeitszeit.",
+  ],
+  [
     "Schläfrigkeit",
     "Der Drang einzuschlafen. Sie ist etwas anderes als Ermüdung nach Anstrengung.",
+  ],
+  [
+    "Selbstbestimmung",
+    "In der Freizeit selbst entscheiden, was man wann tut (englisch: control).",
+  ],
+  [
+    "Traumschlaf (REM-Schlaf)",
+    "Schlafphase mit lebhaften Träumen und schnellen Augenbewegungen (englisch: rapid eye movement).",
   ],
   [
     "Wenn-Dann-Plan",

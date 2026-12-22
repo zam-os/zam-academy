@@ -5,10 +5,10 @@
   "source_audit": "docs/traegheit-besiegen-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "antrieb-erholung",
-  "stage": "Stufe 1: Lernbereiche 1 und 2 (Version 0.0)",
-  "core_lessons": 8,
+  "stage": "Stufe 2: Lernbereiche 1 bis 4 (Version 0.1)",
+  "core_lessons": 16,
   "optional_lessons": [],
-  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf. Lernbereiche 3 bis 6 folgen in eigenen Ausbaustufen.",
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf. Lernbereiche 5 und 6 folgen in der dritten Ausbaustufe.",
   "sources": [
     {
       "id": "gbund-notfall",
@@ -309,6 +309,210 @@
       "url": "https://academicworks.cuny.edu/gc_pubs/707/",
       "title": "Bianchi, R. et al. (2021): Is Burnout a Depressive Condition? Clinical Psychological Science 9(4), 579–597. DOI 10.1177/2167702620979597",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "reinecke-2014",
+      "url": "https://press.uni-mainz.de/using-media-as-a-stress-reducer-after-a-tough-day-at-work-can-lead-to-feelings-of-guilt-and-failure/",
+      "title": "Reinecke, L., Hartmann, T. & Eden, A. (2014): The Guilty Couch Potato: The Role of Ego Depletion in Reducing Recovery Through Media Use. Journal of Communication 64(4), 569–589. DOI 10.1111/jcom.12107 (Meldung der Universität Mainz)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "valkenburg-2022",
+      "url": "https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7",
+      "title": "Valkenburg, P. M., van Driel, I. I. & Beyens, I. (2022): The associations of active and passive social media use with well-being: A critical scoping review. New Media & Society 24(2), 530–549. DOI 10.1177/14614448211065425",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "castelo-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "title": "Castelo, N. et al. (2025): Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being. PNAS Nexus 4(2), pgaf017. DOI 10.1093/pnasnexus/pgaf017",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schaffner-2025",
+      "url": "https://arxiv.org/abs/2412.16040",
+      "title": "Schaffner, B. et al. (2025): An Experimental Study Of Netflix Use and the Effects of Autoplay on Watching Behaviors. Proceedings of the ACM on Human-Computer Interaction 9(2). DOI 10.1145/3710928 (Manuskript bei arXiv)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "allcott-2022",
+      "url": "https://www.nber.org/papers/w28936",
+      "title": "Allcott, H., Gentzkow, M. & Song, L. (2022): Digital Addiction. American Economic Review 112(7), 2424–2463. DOI 10.1257/aer.20210867 (Arbeitspapier beim NBER)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "collins-2014",
+      "url": "https://www.bps.org.uk/research-digest/gamers-find-it-easier-relax-and-detach-work",
+      "title": "Collins, E. & Cox, A. L. (2014): Switch on to games: Can digital games aid post-work recovery? International Journal of Human-Computer Studies 72(8–9), 654–662. DOI 10.1016/j.ijhcs.2013.12.006 (Zusammenfassung der British Psychological Society)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-gaming",
+      "url": "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder",
+      "title": "WHO: Gaming disorder, Fragen und Antworten (englisch)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "billieux-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4627665/",
+      "title": "Billieux, J. et al. (2015): Are we overpathologizing everyday life? A tenable blueprint for behavioral addiction research. Journal of Behavioral Addictions 4(3), 119–123. DOI 10.1556/2006.4.2015.009",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "stothart-2015",
+      "url": "https://www.psychologicalscience.org/news/motr/youre-distracted-even-when-you-ignore-that-text.html",
+      "title": "Stothart, C., Mitchum, A. & Yehnert, C. (2015): The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance 41(4), 893–897. DOI 10.1037/xhp0000100 (Bericht der Association for Psychological Science)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kushlev-2016",
+      "url": "https://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/",
+      "title": "Kushlev, K., Proulx, J. & Dunn, E. W. (2016): “Silence Your Phones”. Proceedings of the 2016 CHI Conference, 1011–1020. DOI 10.1145/2858036.2858359 (Meldung der University of Virginia)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gruening-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409/",
+      "title": "Grüning, D. J., Riedel, F. & Lorenz-Spreen, P. (2023): Directing smartphone use through the self-nudge app one sec. PNAS 120(8), e2213114120. DOI 10.1073/pnas.2213114120",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "android-dnd",
+      "url": "https://support.google.com/android/answer/9069335?hl=de",
+      "title": "Google, Android-Hilfe: Unterbrechungen mit „Bitte nicht stören“ und anderen Modi einschränken",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "apple-focus",
+      "url": "https://support.apple.com/de-de/guide/iphone/iphd6288a67f/ios",
+      "title": "Apple Support: Fokus auf dem iPhone einrichten",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bbk-nina",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+      "title": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Warn-App NINA",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bbk-cell-broadcast",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html",
+      "title": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Cell Broadcast",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gardiner-2025",
+      "url": "https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf",
+      "title": "Gardiner, C. et al. (2025): The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis. Sleep Medicine Reviews 80, 102030. DOI 10.1016/j.smrv.2024.102030 (PDF bei der Monash University)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kdl-schlaf",
+      "url": "https://www.kenn-dein-limit.de/alkoholkonsum/folgen-von-alkohol/alkohol-und-schlaf/",
+      "title": "BIÖG, Kenn dein Limit: Alkohol und Schlaf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dhs-empfehlung",
+      "url": "https://www.dhs.de/suechte/alkohol/empfehlungen-zum-umgang-mit-alkohol/",
+      "title": "Deutsche Hauptstelle für Suchtfragen (DHS): Empfehlungen zum Umgang mit Alkohol",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dge-alkohol",
+      "url": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alkohol/",
+      "title": "Deutsche Gesellschaft für Ernährung (DGE): Positionspapier Alkohol",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-alkohol",
+      "url": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
+      "title": "WHO Regionalbüro Europa: No level of alcohol consumption is safe for our health (englisch)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kaner-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491186/",
+      "title": "Kaner, E. F. et al. (2018): Effectiveness of brief alcohol interventions in primary care populations. Cochrane Database of Systematic Reviews 2018, CD004148. DOI 10.1002/14651858.CD004148.pub4",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sonnentag-fritz-2007",
+      "url": "https://kops.uni-konstanz.de/entities/publication/901f4299-e3f5-46af-99cb-a27bdd4bca71",
+      "title": "Sonnentag, S. & Fritz, C. (2007): The Recovery Experience Questionnaire. Journal of Occupational Health Psychology 12(3), 204–221. DOI 10.1037/1076-8998.12.3.204",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bennett-2018",
+      "url": "https://repub.eur.nl/pub/105021",
+      "title": "Bennett, A. A., Bakker, A. B. & Field, J. G. (2018): Recovery from work-related effort: A meta-analysis. Journal of Organizational Behavior 39(3), 262–275. DOI 10.1002/job.2217",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "tenbrummelhuis-2012",
+      "url": "https://repub.eur.nl/pub/40892",
+      "title": "ten Brummelhuis, L. L. & Bakker, A. B. (2012): Staying engaged during the week: The effect of off-job activities on next day work engagement. Journal of Occupational Health Psychology 17(4), 445–455. DOI 10.1037/a0029213",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "newman-2014",
+      "url": "https://econpapers.repec.org/article/sprjhappi/v_3a15_3ay_3a2014_3ai_3a3_3ap_3a555-578.htm",
+      "title": "Newman, D. B., Tay, L. & Diener, E. (2014): Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors. Journal of Happiness Studies 15(3), 555–578. DOI 10.1007/s10902-013-9435-x",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kang-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044622/",
+      "title": "Kang, S. & Kurtzberg, T. R. (2019): Reach for your cell phone at your own risk: The cognitive costs of media choice for breaks. Journal of Behavioral Addictions 8(3), 395–403. DOI 10.1556/2006.8.2019.21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-4",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__4.html",
+      "title": "§ 4 Arbeitszeitgesetz: Ruhepausen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "arbzg-7",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__7.html",
+      "title": "§ 7 Arbeitszeitgesetz: Abweichende Regelungen",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "loy-2013",
+      "url": "https://news.uga.edu/uga-kinesiology-exercise-boosts-energy/",
+      "title": "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "who-bewegung",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "title": "WHO: Physical activity (englisch)",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "white-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
+      "title": "White, M. P. et al. (2019): Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports 9, 7730. DOI 10.1038/s41598-019-44097-3",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gbund-herzinfarkt",
+      "url": "https://gesund.bund.de/herzinfarkt",
+      "title": "gesund.bund.de: Herzinfarkt, Ursachen, Behandlung, Rehabilitation",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "mak-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504079/",
+      "title": "Mak, H. W. et al. (2023): Hobby engagement and mental wellbeing among people aged 65 years and older in 16 countries. Nature Medicine 29(9), 2233–2240. DOI 10.1038/s41591-023-02506-1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sharif-2021",
+      "url": "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
+      "title": "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)",
+      "checked": "2026-12-22"
     }
   ],
   "rows": [
@@ -401,6 +605,105 @@
       ],
       "evidence": "Schaubild mit maßstäblichen Zeitbalken; Reihenfolge-Werkstatt mit fünf Planungsschritten; zwei Schreibaufgaben; 4 ZAM-Karten.",
       "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du beurteilst eine Mediensituation nach Absicht, Gefühl danach und verdrängter Alternative statt nach Minuten oder „aktiv/passiv“",
+      "lessons": [
+        "medien-erholung-oder-flucht"
+      ],
+      "evidence": "Schaubild Drei-Fragen-Weiche; Fallzuordnung mit sechs Mediensituationen, darunter zwei mit fehlender Angabe; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du legst das Ende vor dem Anfang fest, schaltest automatische Wiedergabe ab und kennst die WHO-Merkmale einer Computerspielstörung einschließlich der erheblichen Beeinträchtigung im Alltag, sodass du ein intensives Hobby nicht vorschnell so nennst",
+      "lessons": [
+        "serien-spiele-schlusspunkt"
+      ],
+      "evidence": "Schaubild Abend-Zeitleiste mit vier maßstäblichen Ausstiegspunkten; Reihenfolge-Werkstatt mit fünf Schritten; Schutzhinweis bei Kontrollverlust; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du wählst wirksame Reibung (Verzögerung mit Abbruch-Angebot, Ort, Hinweise aus) und benennst, was an die frei werdende Zeit tritt",
+      "lessons": [
+        "smartphone-umgebung"
+      ],
+      "evidence": "Schaubild mit langem und kurzem Weg; Hauptlabor 3 (Handy- und Reibungs-Prüfstand mit drei Abenden, darunter zwei mit wichtiger Erreichbarkeit); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du erklärst die Wirkung von Alkohol auf REM-Schlaf und zweite Nachthälfte, nennst die Empfehlungen von DHS und DGE und weißt, warum ein Entzug ärztlich begleitet wird",
+      "lessons": [
+        "feierabend-alkohol"
+      ],
+      "evidence": "Schaubild mit drei Nächten nach Menge und gekennzeichneter Unsicherheit; zwei Schutzhinweise; Fallzuordnung belegt, unsicher, falsch; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du suchst bei riskantem Konsum tatsächlich eine Beratung oder Arztpraxis auf",
+      "lessons": [
+        "feierabend-alkohol"
+      ],
+      "evidence": "Die App nennt Arztpraxis, Suchtberatung und Notruf und übt ein Gespräch als Schreibaufgabe. Der Weg dorthin geschieht außerhalb der App.",
+      "status": "supported"
+    },
+    {
+      "lb": 4,
+      "competence": "Du unterscheidest Abschalten, Entspannung, Könnenserlebnis und Selbstbestimmung und wählst zum Zustand passend",
+      "lessons": [
+        "vier-erholungserfahrungen"
+      ],
+      "evidence": "Schaubild mit der Frage, was heute gefehlt hat; Hauptlabor 4 (Erholungs-Mix-Planer mit drei Personen und acht Bausteinen); Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du planst kurze Pausen mit Entspannung oder Begegnung statt Handy, kennst die kleine Effektgröße und die Mindestpausen nach § 4 ArbZG",
+      "lessons": [
+        "pausen-mikropausen"
+      ],
+      "evidence": "Schaubild mit maßstäblicher Arbeitstag-Leiste und Versuchsergebnis; Fallzuordnung mit zwei gesetzlich unzureichenden Pausen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du erklärst, warum eine Einheit Bewegung Energie gibt, Ermüdung aber nicht sicher senkt, ordnest die 120 Minuten Natur als Zusammenhang ein und kennst die Grenze bei Krankheit",
+      "lessons": [
+        "bewegung-natur"
+      ],
+      "evidence": "Schaubild mit maßstäblichen Effektbalken für eine Einheit und mehrere Wochen; Schutzhinweis; Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du bewegst dich im eigenen Alltag",
+      "lessons": [
+        "bewegung-natur"
+      ],
+      "evidence": "Lektion und Schreibaufgabe führen zu einem kleinen, wiederholbaren Schritt. Die Bewegung selbst findet außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 4,
+      "competence": "Du findest Erholung, die Verbundenheit oder Können enthält und wenig kostet, auch bei knapper Zeit",
+      "lessons": [
+        "menschen-hobby-sinn"
+      ],
+      "evidence": "Schaubild mit fünf Bausteinen nach maßstäblicher Zeit und geschätzter Kraft; Fallzuordnung; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du triffst eine Verabredung oder beginnst ein Hobby",
+      "lessons": [
+        "menschen-hobby-sinn"
+      ],
+      "evidence": "Die erste Schreibaufgabe übt eine Liste mit Bausteinen für fünf Minuten, zwanzig Minuten und eine Stunde. Verabredungen trifft man außerhalb der App.",
+      "status": "supported"
     }
   ]
 }

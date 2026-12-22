@@ -1,4 +1,4 @@
-import { arrow, glyph, person } from "./figures";
+import { arrow, glyph, type GlyphName, person } from "./figures";
 import { svgIcon } from "./figures/icons";
 import type { LabKind } from "./model/types";
 import {
@@ -22,6 +22,29 @@ import {
   type HelpState,
   IMMEDIATE_OPTIONS,
 } from "./models/help-lab";
+import {
+  changeMedia,
+  evaluateMedia,
+  EVENINGS,
+  type Evening,
+  MEDIA_GROUPS,
+  MEDIA_INITIAL,
+  type MediaKey,
+  type MediaState,
+  PULL_LIMIT,
+  PULL_MAX,
+} from "./models/media-lab";
+import {
+  type BlockId,
+  changeMix,
+  evaluateMix,
+  type Experience,
+  EXPERIENCES,
+  MIX_BLOCKS,
+  MIX_INITIAL,
+  MIX_PERSONS,
+  type MixState,
+} from "./models/mix-lab";
 import {
   changePlan,
   evaluatePlan,
@@ -53,6 +76,8 @@ export interface AllLabStates {
   help: HelpState;
   friction: FrictionState;
   plan: PlanState;
+  media: MediaState;
+  mix: MixState;
   /** Reached goal ids per lab, kept across case switches and separate from the live verdict. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -63,11 +88,15 @@ export function initialLabStates(): AllLabStates {
     help: { ...HELP_INITIAL },
     friction: { ...FRICTION_INITIAL },
     plan: { ...PLAN_INITIAL },
+    media: { ...MEDIA_INITIAL },
+    mix: { ...MIX_INITIAL },
     reachedGoals: {
       "recovery-model": new Set<string>(),
       "help-guide": new Set<string>(),
       "start-friction": new Set<string>(),
       "if-then-plan": new Set<string>(),
+      "media-friction": new Set<string>(),
+      "recovery-mix": new Set<string>(),
     },
   };
 }
@@ -78,6 +107,8 @@ export const LAB_REFS: Readonly<Record<LabKind, readonly string[]>> = {
   "help-guide": HELP_CASES.flatMap((x) => x.refs),
   "start-friction": ["mccrea-2008", "duckworth-2016", "milyavskaya-2017"],
   "if-then-plan": ["sheeran-2025", "wang-2021", "dalton-2012"],
+  "media-friction": MEDIA_GROUPS.flatMap((g) => g.options.flatMap((o) => o.refs)),
+  "recovery-mix": ["sonnentag-fritz-2007", "bennett-2018", "tenbrummelhuis-2012"],
 };
 
 interface Goal {
@@ -613,6 +644,212 @@ function planHtml(state: PlanState, live: LiveSlots): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 3 · media friction
+// ---------------------------------------------------------------------------------------------------------------------
+
+const PULL_FILL = { place: "var(--viz-a)", brake: "var(--viz-b)", alerts: "var(--viz-c)" } as const;
+/** One point of pull in pixels; the scale below the bar uses the same factor. */
+const PULL_PX = 44;
+const PULL_X0 = 20;
+/** Where Sam stands between the phone (left) and the alternative (right). */
+const SAM_PHONE = 180;
+const SAM_MIDDLE = 345;
+const SAM_ALTERNATIVE = 500;
+
+function samX(total: number | null, ready: boolean | undefined): number {
+  if (total === null || ready === undefined) return SAM_MIDDLE;
+  const start = ready ? SAM_ALTERNATIVE : SAM_MIDDLE;
+  return Math.round(start - (total / PULL_MAX) * (start - SAM_PHONE));
+}
+
+function mediaSvg(state: MediaState): string {
+  const ev = evaluateMedia(state);
+  let x = PULL_X0;
+  const blocks = ev.rows
+    .map((r) => {
+      const w = (r.option?.pull ?? 0) * PULL_PX;
+      const rect = w ? `<rect data-block="${r.id}" data-points="${r.option!.pull}" x="${x}" y="196" width="${w - 1.5}" height="34" rx="4" fill="${PULL_FILL[r.id]}"/>` : "";
+      x += w;
+      return rect;
+    })
+    .join("");
+  const limitX = PULL_X0 + PULL_LIMIT * PULL_PX;
+  const sam = samX(ev.total, ev.alternative?.ready);
+  const alternative: GlyphName | null = ev.alternative ? (ev.alternative.id === "guitar" ? "star" : ev.alternative.id === "none" ? null : "book") : null;
+  const points = (n: number) => `${n} ${n === 1 ? "Punkt" : "Punkte"}`;
+  const arrives = (v: boolean | null) => (v === null ? "offen" : v ? "✓ kommt an" : "✕ kommt nicht an");
+  const place = ev.rows[0].option;
+
+  return (
+    svgFrame(
+      320,
+      `${ev.evening.label}: ${ev.rows.map((r) => `${r.label}: ${r.option ? `${r.option.label}, ${points(r.option.pull)}` : "noch offen"}`).join("; ")}. Alternative: ${ev.alternative?.label ?? "noch offen"}. ${ev.reach.map((r) => `${r.name}: ${arrives(r.arrives)}`).join("; ")}. ${ev.pill}`,
+      `${svgHead("Wohin zieht es Sam?", ev.pill, ev.statusLevel)}
+      <line x1="150" y1="142" x2="540" y2="142" stroke="var(--line)" stroke-width="3" stroke-linecap="round"/>
+      <rect x="16" y="50" width="134" height="112" rx="12" class="svg-card"/>${glyph("phone", 83, 88, "var(--viz-b)")}
+      <text x="83" y="129" text-anchor="middle" class="svg-small-strong">Handy</text><text x="83" y="149" text-anchor="middle" class="svg-sub">${esc(place?.short ?? "wo?")}</text>
+      <rect x="540" y="50" width="134" height="112" rx="12" class="svg-card" ${ev.alternative?.ready ? 'style="stroke:var(--success);stroke-width:2.4"' : 'stroke-dasharray="5 5"'}/>
+      ${alternative ? glyph(alternative, 607, 88, ev.alternative!.ready ? "var(--success)" : "var(--muted)") : `<text x="607" y="97" text-anchor="middle" class="svg-label">?</text>`}
+      <text x="607" y="129" text-anchor="middle" class="svg-small-strong">Alternative</text><text x="607" y="149" text-anchor="middle" class="svg-sub">${esc(ev.alternative?.short ?? "welche?")}</text>
+      <g data-sam="${sam}">${person(sam, 140, 74, "var(--viz-a)")}${ev.result === "empty" ? `<text x="${sam + 26}" y="78" class="svg-label">„Und jetzt?“</text>` : ""}</g>
+      <text x="${PULL_X0}" y="186" class="svg-small-strong">Zug zum Handy${ev.total === null ? ": noch offen" : `: ${points(ev.total)}`}</text>
+      <rect x="${PULL_X0}" y="196" width="${PULL_MAX * PULL_PX}" height="34" rx="4" class="svg-track"/>
+      ${blocks}
+      <line data-limit="${PULL_LIMIT}" x1="${limitX}" y1="190" x2="${limitX}" y2="238" stroke="var(--success)" stroke-width="3" stroke-dasharray="7 4"/>
+      ${[0, 3, 6, 9].map((n) => `<text x="${PULL_X0 + n * PULL_PX}" y="252" text-anchor="${n === 0 ? "start" : "middle"}" class="svg-sub-tiny">${n}</text>`).join("")}
+      ${ev.rows
+        .map(
+          (r, i) => `<rect x="${PULL_X0 + i * 140}" y="266" width="12" height="12" rx="3" fill="${PULL_FILL[r.id]}"/>
+        <text x="${PULL_X0 + 18 + i * 140}" y="277" class="svg-small-strong">${r.label}: ${r.option ? r.option.pull : "offen"}</text>`,
+        )
+        .join("")}
+      <text x="${PULL_X0}" y="304" class="svg-sub-tiny">Grüne Linie: bis ${PULL_LIMIT} Punkte. Die Punkte sind erfunden.</text>
+      <rect x="440" y="180" width="234" height="124" rx="12" class="svg-card"/>
+      <text x="456" y="205" class="svg-label">Kommt Wichtiges an?</text>
+      ${ev.reach
+        .map(
+          (r, i) => `<text x="456" y="${234 + i * 36}" class="svg-small-strong">${esc(r.name)}</text>
+        <text data-arrives="${r.arrives}" x="662" y="${234 + i * 36}" text-anchor="end" class="svg-tiny" ${r.arrives === false ? 'style="fill:var(--warn);font-weight:700"' : ""}>${arrives(r.arrives)}</text>`,
+        )
+        .join("")}`,
+    ) +
+    narrowValues([
+      ...ev.rows.map((r): [string, string] => [r.label, r.option ? `${r.option.short} (${points(r.option.pull)})` : "noch offen"]),
+      ["Zug zum Handy", ev.total === null ? "noch offen" : `${points(ev.total)}, Linie bei ${PULL_LIMIT}`],
+      ["Alternative", ev.alternative?.short ?? "noch offen"],
+      ...ev.reach.map((r): [string, string] => [r.name, arrives(r.arrives)]),
+    ])
+  );
+}
+
+function mediaSlots(state: MediaState, reached: Set<string>): LiveSlots {
+  const ev = evaluateMedia(state);
+  return {
+    svg: mediaSvg(state),
+    scene: `<p style="margin:0">${esc(ev.evening.situation)}</p>`,
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    basis: basisHtml(ev.refs),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function mediaHtml(state: MediaState, live: LiveSlots): string {
+  return shell(
+    "media-friction",
+    "HAUPTLABOR 3 · HANDY- &amp; REIBUNGS-PRÜFSTAND",
+    "Bremse das Handy und öffne einen anderen Weg",
+    "Richte Sams Abend ein: Das Handy soll weniger ziehen, etwas anderes soll bereitliegen, und wichtige Anrufe müssen durchkommen.",
+    `<div class="lab-controls">${radios("mf", "eveningId", "Welcher Abend?", EVENINGS as readonly Evening[], state.eveningId, true)}</div>
+    <div class="lab-label-card" data-mf-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-mf-live="svg">${live.svg}</div>
+    <div class="lab-controls">${MEDIA_GROUPS.map((g) => radios("mf", g.key, g.legend, g.options, state[g.key])).join("")}</div>
+    <div data-mf-live="status" role="status">${live.status}</div>
+    <p class="small" data-mf-live="basis">${live.basis}</p>
+    <div data-mf-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 4 · recovery mix
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** One minute of the evening in pixels. */
+const MIX_PX = 2.2;
+const MIX_X0 = 20;
+const EXPERIENCE_LOOK: Record<Experience, { readonly glyph: GlyphName; readonly color: string }> = {
+  detachment: { glyph: "moon", color: "var(--viz-a)" },
+  relaxation: { glyph: "cup", color: "var(--success)" },
+  mastery: { glyph: "star", color: "var(--viz-b)" },
+  control: { glyph: "choice", color: "var(--viz-c)" },
+};
+
+function mixSvg(state: MixState): string {
+  const ev = evaluateMix(state);
+  const available = ev.person.minutes * MIX_PX;
+  let x = MIX_X0;
+  const segments = ev.blocks
+    .map((b) => {
+      const w = b.minutes * MIX_PX;
+      const over = x + w > MIX_X0 + available + 0.01;
+      const g = `<rect data-block="${b.id}" data-minutes="${b.minutes}" ${over ? "data-over" : ""} x="${x.toFixed(1)}" y="66" width="${(w - 1.5).toFixed(1)}" height="40" rx="5" fill="${over ? "var(--warn)" : "var(--accent)"}"/><text x="${(x + w / 2).toFixed(1)}" y="91" text-anchor="middle" class="svg-on-fill">${b.nr}</text>`;
+      x += w;
+      return g;
+    })
+    .join("");
+  const end = MIX_X0 + available;
+  const pips = Math.max(ev.person.energy, ev.effort);
+  const force = (n: number) => (n === 1 ? "1 Punkt" : `${n} Punkten`);
+
+  return (
+    svgFrame(
+      318,
+      `${ev.person.evening}: ${ev.blocks.length ? ev.blocks.map((b) => `${b.label}, ${b.minutes} Minuten`).join("; ") : "noch kein Baustein"}. Geplant ${ev.minutes} von ${ev.person.minutes} Minuten, Kraft ${ev.effort} von ${ev.person.energy}. Erfahrungen: ${ev.blocks.length ? EXPERIENCES.filter((e) => ev.given.has(e.id)).map((e) => e.label).join(", ") || "keine" : "noch offen"}. Gesucht: ${ev.need.label}. ${ev.pill}`,
+      `${svgHead(`${ev.person.evening}: ${ev.person.minutes} Minuten`, ev.pill, ev.statusLevel)}
+      <rect data-available="${ev.person.minutes}" x="${MIX_X0}" y="66" width="${available.toFixed(1)}" height="40" rx="5" class="svg-track"/>
+      ${segments}
+      ${ev.free && ev.blocks.length ? `<rect data-free="${ev.free}" x="${x.toFixed(1)}" y="67" width="${(end - x).toFixed(1)}" height="38" rx="5" fill="none" stroke="var(--success)" stroke-width="2" stroke-dasharray="6 5"/>` : ""}
+      <line x1="${end}" y1="54" x2="${end}" y2="114" stroke="var(--ink)" stroke-width="2.4"/><text x="${end + 6}" y="60" class="svg-sub-tiny">Schlafenszeit</text>
+      <text x="${MIX_X0}" y="130" class="svg-tiny">${ev.blocks.length ? `Geplant: ${ev.minutes} Minuten. ${ev.minutes > ev.person.minutes ? `${ev.minutes - ev.person.minutes} Minuten zu viel` : `Frei: ${ev.free} Minuten`}` : "Noch nichts geplant"}</text>
+      <text x="${MIX_X0}" y="163" class="svg-small-strong">Kraft</text>
+      ${Array.from({ length: pips }, (_, i) => {
+        const used = i < ev.effort;
+        const over = i >= ev.person.energy;
+        return `<circle ${used ? "data-pip" : ""} ${over ? "data-pip-over" : ""} cx="${76 + i * 26}" cy="158" r="9" fill="${over ? "var(--warn)" : used ? "var(--gold)" : "none"}" stroke="${over ? "var(--warn)" : "var(--gold)"}" stroke-width="2"/>`;
+      }).join("")}
+      <text x="${76 + pips * 26}" y="163" class="svg-tiny">${ev.effort > ev.person.energy ? `gebraucht ${ev.effort}, vorhanden ${ev.person.energy}` : `gebraucht ${ev.effort} von ${force(ev.person.energy)}`}</text>
+      ${EXPERIENCES.map((e, i) => {
+        const left = 16 + i * 166.5;
+        const on = ev.given.has(e.id);
+        const look = EXPERIENCE_LOOK[e.id];
+        const needed = e.id === ev.need.id;
+        return `<g data-experience="${e.id}" data-on="${on}">
+        <rect x="${left}" y="196" width="159" height="106" rx="12" class="svg-card" ${on ? `style="stroke:${look.color};stroke-width:2.6"` : 'stroke-dasharray="5 5"'}/>
+        ${on ? `<circle cx="${left + 79.5}" cy="226" r="24" fill="${look.color}" opacity="0.18"/>` : ""}${glyph(look.glyph, left + 79.5, 226, on ? look.color : "var(--muted)")}
+        <text x="${left + 79.5}" y="268" text-anchor="middle" class="svg-small-strong">${e.label}</text>
+        <text x="${left + 79.5}" y="289" text-anchor="middle" class="svg-sub">${on ? "✓ dabei" : ev.blocks.length ? "nicht dabei" : "noch offen"}</text>
+        ${needed ? `<rect x="${left + 32}" y="183" width="95" height="22" rx="11" fill="var(--ink)"/><text x="${left + 79.5}" y="198" text-anchor="middle" style="fill:var(--surface);font-size:12px;font-weight:700">fehlte heute</text>` : ""}</g>`;
+      }).join("")}`,
+    ) +
+    narrowValues([
+      ["Zeit", ev.blocks.length ? `${ev.minutes} von ${ev.person.minutes} Minuten geplant` : `noch offen, da sind ${ev.person.minutes} Minuten`],
+      ["Kraft", ev.blocks.length ? `${ev.effort} von ${force(ev.person.energy)}` : `noch offen, vorhanden ${ev.person.energy}`],
+      ["Fehlte heute", ev.need.label],
+      ["Dabei", ev.blocks.length ? EXPERIENCES.filter((e) => ev.given.has(e.id)).map((e) => e.label).join(", ") || "keine der vier" : "noch offen"],
+    ])
+  );
+}
+
+function mixSlots(state: MixState, reached: Set<string>): LiveSlots {
+  const ev = evaluateMix(state);
+  return {
+    svg: mixSvg(state),
+    scene: `<p style="margin:0">${esc(ev.person.situation)}</p>`,
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+const effortText = (n: number): string => (n === 0 ? "kostet kaum Kraft" : `Kraft ${n}`);
+
+function mixHtml(state: MixState, live: LiveSlots): string {
+  return shell(
+    "recovery-mix",
+    "HAUPTLABOR 4 · ERHOLUNGS-MIX-PLANER",
+    "Was hat heute gefehlt?",
+    "Stell für Alex, Kim und Toni einen Abend zusammen. Er soll geben, was der Tag nicht hatte, und in Zeit und Kraft passen. Minuten und Kraftpunkte sind Beispiele.",
+    `<div class="lab-controls">${radios("mx", "personId", "Wessen Abend?", MIX_PERSONS, state.personId, true)}</div>
+    <div class="lab-label-card" data-mx-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-mx-live="svg">${live.svg}</div>
+    <div class="lab-controls"><fieldset class="lab-choice lab-span-full"><legend>Bausteine für den Abend</legend>${MIX_BLOCKS.map(
+      (b) => `<label class="lab-toggle"><input type="checkbox" data-mx="${b.id}" ${state[b.id] ? "checked" : ""}/><span>${b.nr} · ${esc(b.label)} (${b.minutes} Min., ${effortText(b.effort)})</span></label>`,
+    ).join("")}</fieldset></div>
+    <div data-mx-live="status" role="status">${live.status}</div>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["recovery-mix"])}. Welche Erfahrung ein Baustein gibt, ist hier vereinfacht.</p>
+    <div data-mx-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -669,6 +906,24 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
     },
     value: (s, key) => read(s.plan, key),
     valueText: (s) => plansText(s.plan.plans),
+  },
+  "media-friction": {
+    prefix: "mf",
+    slots: (s, reached) => mediaSlots(s.media, reached),
+    html: (s, live) => mediaHtml(s.media, live),
+    change: (s, key, value) => {
+      s.media = changeMedia(s.media, key as "eveningId" | MediaKey, String(value));
+    },
+    value: (s, key) => read(s.media, key),
+  },
+  "recovery-mix": {
+    prefix: "mx",
+    slots: (s, reached) => mixSlots(s.mix, reached),
+    html: (s, live) => mixHtml(s.mix, live),
+    change: (s, key, value) => {
+      s.mix = changeMix(s.mix, key as "personId" | BlockId, value);
+    },
+    value: (s, key) => read(s.mix, key),
   },
 };
 
