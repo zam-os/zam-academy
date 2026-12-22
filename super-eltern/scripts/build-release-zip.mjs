@@ -1,0 +1,105 @@
+import { execFileSync } from "node:child_process";
+import { chmodSync, copyFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const rootDir = resolve(__dirname, "..");
+const distHtml = join(rootDir, "dist", "index.html");
+const releaseRoot = join(rootDir, "release");
+const bundleDirName = "ZAM-Academy-Super-Eltern";
+const bundleDir = join(releaseRoot, bundleDirName);
+const zipFilePath = join(releaseRoot, `${bundleDirName}-offline.zip`);
+const appFile = `${bundleDirName}.html`;
+
+if (!existsSync(distHtml)) {
+  throw new Error(`Missing built file at ${distHtml}. Please run "npm run build" first.`);
+}
+
+rmSync(releaseRoot, { recursive: true, force: true });
+mkdirSync(bundleDir, { recursive: true });
+
+copyFileSync(distHtml, join(bundleDir, appFile));
+
+const winBat = [
+  "@echo off",
+  "title Super-Mom / Super-Dad · ZAM Academy",
+  `start "" "%~dp0${appFile}"`,
+  "",
+].join("\r\n");
+writeFileSync(join(bundleDir, "Start-Windows.bat"), winBat, "utf8");
+
+const macCommand = [
+  "#!/bin/sh",
+  'DIR="$(cd "$(dirname "$0")" && pwd)"',
+  `open "$DIR/${appFile}"`,
+  "",
+].join("\n");
+const macCommandPath = join(bundleDir, "Start-Mac.command");
+writeFileSync(macCommandPath, macCommand, "utf8");
+chmodSync(macCommandPath, 0o755);
+
+const linuxSh = [
+  "#!/bin/sh",
+  'DIR="$(cd "$(dirname "$0")" && pwd)"',
+  "if command -v xdg-open >/dev/null 2>&1; then",
+  `  xdg-open "$DIR/${appFile}"`,
+  "elif command -v gio >/dev/null 2>&1; then",
+  `  gio open "$DIR/${appFile}"`,
+  "else",
+  `  echo "Open $DIR/${appFile} in your web browser."`,
+  "fi",
+  "",
+].join("\n");
+const linuxShPath = join(bundleDir, "start-linux.sh");
+writeFileSync(linuxShPath, linuxSh, "utf8");
+chmodSync(linuxShPath, 0o755);
+
+const readmeTxt = `========================================================================
+ZAM ACADEMY · SUPER-MOM / SUPER-DAD (WELTWISSEN · STUFE 1 · LB 1 & LB 3)
+========================================================================
+
+SOFORT-START OHNE INSTALLATION
+1. Entpacke dieses ZIP-Archiv in einen beliebigen Ordner.
+2. Starte die App per Doppelklick:
+   - Windows: "Start-Windows.bat" oder "${appFile}"
+   - macOS:   "${appFile}" oder "Start-Mac.command"
+   - Linux:   "${appFile}" oder "./start-linux.sh"
+
+Die App benoetigt keine Installation, keinen Server und keine externe
+Verbindung. Verlinkte Quellen oeffnen sich im Browser, sobald eine
+Internetverbindung besteht.
+Fortschritt und eigene Texte bleiben lokal in diesem Browserprofil.
+Auf geteilten Geraeten loeschst du am Ende beides ueber
+"Lokalen Fortschritt zuruecksetzen" im Lernpfad.
+
+In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
+- Level 1 · mit Leitfragen
+- Level 2 · Transfer (neuer Alltagsfall)
+
+Stufe 1 (8 Kernlektionen in LB 1 & LB 3, 3 Hauptlabore):
+- Lernbereich 1: Entwicklung, Bindung & altersgerechte Beduerfnisse (0-10 J.)
+  (4 Lektionen + Alters- & Beduerfnis-Kompass 0-10 J. sowie
+  Schlaf- & SIDS-Sicherheits-Pruefstand inkl. Familienbett-Regeln,
+  NZFH-Schuetteltrauma-Notfallkette und § 1631 Abs. 2 BGB)
+- Lernbereich 3: Spielen, Sprache & 0-Euro-Freizeit statt Event-Stress
+  (4 Lektionen + 0-Euro-Spiel-, Bewegungs- & Freizeit-Baukasten mit
+  altersgenauen BIOeG-/WHO-Richtwerten inkl. < 1 J. Bauchlage,
+  dialogischem Vorlesen, AWMF-S2k-Medienanker sowie Leitplanken zu
+  stillem Ertrinken und Knopfzellen)
+- Stufe 2 & 3 geplant: LB 2 (Co-Regulation & Grenzen), LB 4 (Unfallschutz
+  & Medienbegleitung), LB 5 (Familiengemeinschaft & Kinderfreundschaften)
+  und LB 6 (Co-Parenting, Parental Burnout BR^2 & Fruehe Hilfen).
+
+Behalten mit ZAM: Die Zelle "Super-Mom / Super-Dad (ZAM Academy)"
+(32 atomare Karten in 8 Atomen) ist im Academy-Katalog verfuegbar.
+Jede Karte fuehrt direkt zur passenden Lektion.
+========================================================================
+`;
+writeFileSync(join(bundleDir, "README-START.txt"), readmeTxt, "utf8");
+
+execFileSync("zip", ["-r", "-q", zipFilePath, bundleDirName], {
+  cwd: releaseRoot,
+});
+
+console.log(`Created release package: ${zipFilePath}`);

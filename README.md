@@ -261,6 +261,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Politik und Gesellschaft 13 Gymnasium (Bavarian LehrplanPLUS, basic and advanced courses, [coverage](docs/politik-gymnasium-13-coverage.md)) | [`politik-gymnasium-13/`](politik-gymnasium-13/) | Built by Pages on merge | `zam-academy:politik-gymnasium-13` |
 | Meister der Klarheit und Ordnung (Weltwissen, Erwachsenen-Lernpfad, Vollausbau LB 1–6; [Konzept](docs/plans/2026-12-20-meister-klarheit-ordnung-konzept.md)) | [`meister-klarheit-ordnung/`](meister-klarheit-ordnung/) | Built by Pages on merge | `zam-academy:meister-klarheit-ordnung` |
 | Gesunde Ernährung (Weltwissen, Erwachsenen- & Familien-Lernpfad, Vollausbau LB 1–6; [Konzept](docs/plans/2026-12-21-gesunde-ernaehrung-konzept.md)) | [`gesunde-ernaehrung/`](gesunde-ernaehrung/) | Built by Pages on merge | `zam-academy:gesunde-ernaehrung` |
+| Super-Mom / Super-Dad (Weltwissen, Eltern- & Familien-Lernpfad, Stufe 1 LB 1 & LB 3; [Konzept](docs/plans/2026-12-22-super-eltern-konzept.md)) | [`super-eltern/`](super-eltern/) | Built by Pages on merge | `zam-academy:super-eltern` |
 
 ## How an app and its ZAM cell fit together
 
@@ -406,6 +407,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 13 English, Berufsoberschule: cd englisch-bos-13 (dev server on :5430)
 # Meister der Klarheit und Ordnung (Erwachsene, LB 1–6): cd meister-klarheit-ordnung (dev server on :5431)
 # Gesunde Ernährung (Erwachsene & Familien, Vollausbau LB 1–6): cd gesunde-ernaehrung (dev server on :5432)
+# Super-Mom / Super-Dad (Eltern & Familien, Stufe 1 LB 1 & LB 3): cd super-eltern (dev server on :5433)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
