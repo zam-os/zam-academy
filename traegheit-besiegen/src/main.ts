@@ -17,10 +17,12 @@ import type { Lesson, SafetyNote } from "./model/types";
 import { claimsHtml, evidenceLegendHtml, refsHtml } from "./refs";
 import {
   completion,
+  editDraft,
   freshProgress,
   hasExternalReset,
   isComplete,
   loadProgress,
+  lacksEntries,
   mergeExternalProgress,
   type Progress,
   RESET_EPOCH_KEY,
@@ -39,6 +41,7 @@ import {
   initialOrder,
   moveEntry,
   shuffle,
+  workshopStatus,
 } from "./workshop";
 import { renderWorkshopViz } from "./workshop-viz";
 import { parseTrainingDeepLink, zamEnrolRequest, ZAM_CELL_TITLE } from "./zam/zam-link";
@@ -172,6 +175,9 @@ function switchView(next: typeof view): void {
   main.focus({ preventScroll: true });
 }
 
+const plural = (n: number, one: string, many: string): string => `${n} ${n === 1 ? one : many}`;
+const lessonsOf = (lb: number): Lesson[] => LESSONS.filter((l) => l.lb === lb);
+
 function heroBannerSvg(): string {
   const stars = [
     [44, 40],
@@ -189,8 +195,8 @@ function heroBannerSvg(): string {
       return `<path d="M${at(36)}L${at(50)}" stroke="var(--viz-b)" stroke-width="4" stroke-linecap="round"/>`;
     })
     .join("");
-  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Bild: Links eine Mondnacht mit Sofa, rechts eine Person auf der ersten Stufe einer Treppe bei Sonnenaufgang. Darunter die zwei Lernbereiche mit je vier Lektionen und zwei Laboren.">
-    <rect x="0" y="0" width="388" height="276" rx="14" class="svg-canvas"/>
+  return `<svg class="hero-svg" viewBox="0 0 388 300" role="img" aria-label="Bild: Links eine Mondnacht mit Sofa, rechts eine Person auf der ersten Stufe einer Treppe bei Sonnenaufgang. Darunter die vier Lernbereiche mit je vier Lektionen und zusammen sechs Laboren.">
+    <rect x="0" y="0" width="388" height="300" rx="14" class="svg-canvas"/>
     <path d="M1 14A13 13 0 0 1 14 1H194V170H1Z" fill="var(--viz-a)" opacity="0.14"/>
     <path d="M194 1H374A13 13 0 0 1 387 14V170H194Z" fill="var(--viz-b)" opacity="0.14"/>
     ${stars}
@@ -200,14 +206,12 @@ function heroBannerSvg(): string {
     <g transform="translate(78 146) scale(1.5)">${glyph("sofa", 0, 0, "var(--viz-a)")}</g>
     <path d="M232 170V156H268V142H304V128H340V114H387V170Z" fill="var(--surface)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
     ${person(249, 156, 46, "var(--accent)")}
-    <rect x="8" y="182" width="182" height="82" rx="10" class="svg-card" style="stroke:hsl(222 60% 55%);stroke-width:2.4"/>
-    <text x="18" y="205" class="svg-sub-tiny">Lernbereich 1</text>
-    <text x="18" y="224" class="svg-tiny">Erschöpfung verstehen</text>
-    <text x="18" y="246" class="svg-sub-tiny">4 Lektionen · 2 Labore</text>
-    <rect x="198" y="182" width="182" height="82" rx="10" class="svg-card" style="stroke:hsl(24 80% 48%);stroke-width:2.4"/>
-    <text x="208" y="205" class="svg-sub-tiny">Lernbereich 2</text>
-    <text x="208" y="224" class="svg-tiny">Anfangen statt aufschieben</text>
-    <text x="208" y="246" class="svg-sub-tiny">4 Lektionen · 2 Labore</text>
+    ${STAGES.map((stage, i) => {
+      const [x, y] = [8 + (i % 2) * 190, 180 + Math.floor(i / 2) * 58];
+      return `<g data-lb="${stage.lb}"><rect x="${x}" y="${y}" width="182" height="50" rx="10" class="svg-card" style="stroke:var(--accent);stroke-width:2.2"/>
+        <text x="${x + 10}" y="${y + 20}" class="svg-tiny">${esc(stage.shortTitle)}</text>
+        <text x="${x + 10}" y="${y + 39}" class="svg-sub-tiny">LB ${stage.lb} · ${plural(lessonsOf(stage.lb).length, "Lektion", "Lektionen")} · ${plural(lessonsOf(stage.lb).filter((l) => l.lab).length, "Labor", "Labore")}</text></g>`;
+    }).join("")}
   </svg>`;
 }
 
@@ -225,8 +229,8 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · ANTRIEB &amp; ERHOLUNG</span>
         <h1>Trägheit besiegen &amp; echte Erholung</h1>
-        <p>Du kommst müde nach Hause, erholst dich trotzdem nicht, und die Steuererklärung liegt noch da? Das ist kein Beweis für Faulheit. Hier lernst du, welche Art von Müdigkeit du vor dir hast, warum Abschalten gerade an vollen Tagen schwerfällt und wie du mit einem kleinen Handgriff anfängst.</p>
-        <p>Alex und Sam, Kim mit Kind und Toni aus der Pflege begleiten dich durch acht Lektionen und vier Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
+        <p>Du kommst müde nach Hause, erholst dich trotzdem nicht, und die Steuererklärung liegt noch da? Das ist kein Beweis für Faulheit. Hier lernst du, welche Art von Müdigkeit du vor dir hast, warum Abschalten gerade an vollen Tagen schwerfällt, wie du mit einem kleinen Handgriff anfängst und was dir abends wirklich Kraft gibt.</p>
+        <p>Alex und Sam, Kim mit Kind und Toni aus der Pflege begleiten dich durch 16 Lektionen und sechs Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
         <div class="self-actions hero-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>
@@ -235,7 +239,7 @@ function renderPath(): string {
       ${heroBannerSvg()}
     </section>
     <div class="stages">${STAGES.map((stage) => {
-      const lessons = LESSONS.filter((l) => l.lb === stage.lb);
+      const lessons = lessonsOf(stage.lb);
       const done = lessons.filter((l) => isComplete(progress, l.id)).length;
       return `<section class="stage" data-lb="${stage.lb}">
         <div class="stage-header">
@@ -265,8 +269,8 @@ function renderPath(): string {
     </aside>
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den vier Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
-      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deiner Gesundheit, deinem Schlaf oder deinem Alkoholkonsum und vergibt keine persönlichen Punkte. Vier weitere Lernbereiche sind geplant: Scheinerholung, echte Erholung, Feierabend und dauerhafte Belastung.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den sechs Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
+      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deiner Gesundheit, deinem Schlaf oder deinem Alkoholkonsum und vergibt keine persönlichen Punkte. Zwei weitere Lernbereiche sind geplant: Feierabend und dauerhafte Belastung.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -336,11 +340,8 @@ function renderWorkshop(lesson: Lesson): string {
           })
           .join("")}</div>`;
 
-  const statusMsg = results
-    ? results.every(Boolean)
-      ? `<p id="workshop-status" class="feedback ok" role="status">Alle Fälle richtig gelöst.</p>`
-      : `<p id="workshop-status" class="feedback warn" role="status">Mindestens ein Eintrag passt noch nicht — prüfe die Hinweise oben.</p>`
-    : `<p id="workshop-status" class="small" role="status">Ordne alle Einträge zu und klicke auf „Werkstatt prüfen“.</p>`;
+  const status = workshopStatus(work.kind, results);
+  const statusMsg = `<p id="workshop-status" class="${status.tone ? `feedback ${status.tone}` : "small"}" role="status">${status.text}</p>`;
 
   return `<section class="panel" id="workshop-panel" aria-labelledby="workshop-heading">
     <div class="panel-heading">
@@ -590,7 +591,7 @@ function renderReference(): string {
       <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Umfang</h2>
       <p>Fortschritt und eigene Texte speichert die App nur in diesem Browserprofil (<code>localStorage</code>). Sie fragt nicht nach deiner Gesundheit und vergibt keine persönlichen Punkte. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket ersetzt keine ärztliche, psychotherapeutische oder rechtliche Beratung und stellt keine Diagnosen. Verwandte Themen findest du in anderen Paketen: Ordnung, Routinen und Haushalts-Neustart in <strong>Meister der Klarheit und Ordnung</strong>, Essen und Trinken in <strong>Gesunde Ernährung</strong>, Entlastung für Eltern in <strong>Super-Mom / Super-Dad</strong>.</p>
-      <p class="small">Umfang: 2 Lernbereiche, 8 Lektionen, 4 Hauptlabore, 32 ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
+      <p class="small">Umfang: 4 Lernbereiche, 16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
     </section>
     <section class="panel">
       <h2>Quellen</h2>
@@ -646,7 +647,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus beiden Lernbereichen mit 32 Wiederholungskarten in 8 Atomen. Jede Karte führt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus allen vier Lernbereichen mit 64 Wiederholungskarten in 16 Atomen. Jede Karte führt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>
@@ -832,10 +833,7 @@ function bindLessonEvents(): void {
       handleExternalReset(true);
       return;
     }
-    progress.drafts[key] = value;
-    progress.draftVersions[key] = (progress.draftVersions[key] ?? 0) + 1;
-    progress.writingDone = progress.writingDone.filter((item) => item !== key);
-    delete progress.assessedDrafts[key];
+    editDraft(progress, key, value);
     comparisons.delete(key);
     rubricChecks.delete(key);
     main.querySelector(".model-answer")?.remove();
@@ -943,7 +941,10 @@ window.addEventListener("storage", (e) => {
     // A reset first removes the progress, then raises the epoch: two events, one message.
     handleExternalReset(false);
   } else if (e.key === STORAGE_KEY && e.newValue !== null) {
-    adoptProgress(mergeExternalProgress(progress, loadProgress().progress));
+    const incoming = loadProgress().progress;
+    adoptProgress(mergeExternalProgress(progress, incoming));
+    // Put back what an open tab with an earlier app version has just dropped.
+    if (lacksEntries(incoming, progress) && !persist()) return;
     const activeEl = document.activeElement;
     const draft = activeEl instanceof HTMLTextAreaElement && activeEl.id === "draft" ? activeEl : null;
     const key = writingKey(progress.activeLessonId, progress.level);

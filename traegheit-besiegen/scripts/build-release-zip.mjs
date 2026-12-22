@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Inhalt (8 Lektionen, 4 Hauptlabore):
+Inhalt (16 Lektionen, 6 Hauptlabore):
 - Lernbereich 1: Erschoepfung verstehen
   Das Erholungsparadox; Muede, leer oder unterfordert?; Umgebung schlaegt
   Willenskraft; Warnzeichen erkennen, Hilfe holen.
@@ -86,13 +86,21 @@ Inhalt (8 Lektionen, 4 Hauptlabore):
   Aufschieben ist kein Charakterfehler; Der erste Handgriff;
   Wenn-Dann-Plaene, die halten; Zeit schaetzen, Puffer, Streichen.
   Labore: Startschwellen-Werkstatt, Wenn-Dann-Plan-Werkstatt
+- Lernbereich 3: Scheinerholung erkennen
+  Erholung oder Flucht?; Serien und Spiele mit Schlusspunkt; Das Handy
+  unattraktiver machen; Das Glas am Abend.
+  Labor: Handy- und Reibungs-Pruefstand
+- Lernbereich 4: Echte Erholung
+  Vier Wege, sich zu erholen; Pausen, die etwas bringen; Bewegung und
+  Natur als Energiequelle; Menschen, Hobby, Sinn.
+  Labor: Erholungs-Mix-Planer
 
 Wenn es ernst ist: Bei Lebensgefahr 112. Zum Reden Tag und Nacht:
 TelefonSeelsorge 0800 1110111, 0800 1110222 oder 116 123.
 Das Lernpaket ersetzt keine aerztliche oder therapeutische Hilfe.
 
 Behalten mit ZAM: Die Zelle "Trägheit besiegen & echte Erholung (ZAM Academy)"
-(32 Karten in 8 Atomen) ist im Academy-Katalog verfuegbar.
+(64 Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

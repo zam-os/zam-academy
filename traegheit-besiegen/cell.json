@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:traegheit-besiegen",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Trägheit besiegen & echte Erholung (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 2: Erholungsparadox, Arten von Müdigkeit, Umgebung statt Willenskraft, Warnzeichen und Hilfe, Aufschieben verstehen, erster Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit und Puffer. 32 Karten in 8 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: Erholungsparadox, Arten von Müdigkeit, Umgebung statt Willenskraft, Warnzeichen und Hilfe, Aufschieben verstehen, erster Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit und Puffer, Medien als Erholung oder Flucht, Serien und Spiele, Handy, Alkohol und Schlaf, vier Erholungserfahrungen, Pausen, Bewegung und Natur, Menschen und Hobby. 64 Karten in 16 Atomen.",
   "publisher": "ZAM Academy",
   "published_at": "2026-12-22T20:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/traegheit-besiegen/",
       "checked": "2026-12-22",
-      "label": "ZAM Academy · Trägheit besiegen & echte Erholung (LB 1 und LB 2)"
+      "label": "ZAM Academy · Trägheit besiegen & echte Erholung (LB 1 bis LB 4)"
     },
     {
       "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/",
@@ -141,6 +141,176 @@
       "uri": "https://www.nber.org/papers/w19874",
       "checked": "2026-12-22",
       "label": "Bisin, A. & Hyndman, K. (2020): Present-bias, procrastination and deadlines in a field experiment. Games and Economic Behavior 119, 339–357. DOI 10.1016/j.geb.2019.11.010 (Arbeitspapier beim NBER)"
+    },
+    {
+      "uri": "https://press.uni-mainz.de/using-media-as-a-stress-reducer-after-a-tough-day-at-work-can-lead-to-feelings-of-guilt-and-failure/",
+      "checked": "2026-12-22",
+      "label": "Reinecke, L., Hartmann, T. & Eden, A. (2014): The Guilty Couch Potato: The Role of Ego Depletion in Reducing Recovery Through Media Use. Journal of Communication 64(4), 569–589. DOI 10.1111/jcom.12107 (Meldung der Universität Mainz)"
+    },
+    {
+      "uri": "https://dare.uva.nl/id/84d4c237-0e0c-4453-9845-46de19d56ca7",
+      "checked": "2026-12-22",
+      "label": "Valkenburg, P. M., van Driel, I. I. & Beyens, I. (2022): The associations of active and passive social media use with well-being: A critical scoping review. New Media & Society 24(2), 530–549. DOI 10.1177/14614448211065425"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "checked": "2026-12-22",
+      "label": "Castelo, N. et al. (2025): Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being. PNAS Nexus 4(2), pgaf017. DOI 10.1093/pnasnexus/pgaf017"
+    },
+    {
+      "uri": "https://arxiv.org/abs/2412.16040",
+      "checked": "2026-12-22",
+      "label": "Schaffner, B. et al. (2025): An Experimental Study Of Netflix Use and the Effects of Autoplay on Watching Behaviors. Proceedings of the ACM on Human-Computer Interaction 9(2). DOI 10.1145/3710928 (Manuskript bei arXiv)"
+    },
+    {
+      "uri": "https://www.nber.org/papers/w28936",
+      "checked": "2026-12-22",
+      "label": "Allcott, H., Gentzkow, M. & Song, L. (2022): Digital Addiction. American Economic Review 112(7), 2424–2463. DOI 10.1257/aer.20210867 (Arbeitspapier beim NBER)"
+    },
+    {
+      "uri": "https://www.bps.org.uk/research-digest/gamers-find-it-easier-relax-and-detach-work",
+      "checked": "2026-12-22",
+      "label": "Collins, E. & Cox, A. L. (2014): Switch on to games: Can digital games aid post-work recovery? International Journal of Human-Computer Studies 72(8–9), 654–662. DOI 10.1016/j.ijhcs.2013.12.006 (Zusammenfassung der British Psychological Society)"
+    },
+    {
+      "uri": "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder",
+      "checked": "2026-12-22",
+      "label": "WHO: Gaming disorder, Fragen und Antworten (englisch)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4627665/",
+      "checked": "2026-12-22",
+      "label": "Billieux, J. et al. (2015): Are we overpathologizing everyday life? A tenable blueprint for behavioral addiction research. Journal of Behavioral Addictions 4(3), 119–123. DOI 10.1556/2006.4.2015.009"
+    },
+    {
+      "uri": "https://www.psychologicalscience.org/news/motr/youre-distracted-even-when-you-ignore-that-text.html",
+      "checked": "2026-12-22",
+      "label": "Stothart, C., Mitchum, A. & Yehnert, C. (2015): The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance 41(4), 893–897. DOI 10.1037/xhp0000100 (Bericht der Association for Psychological Science)"
+    },
+    {
+      "uri": "https://archive.news.virginia.edu/content/study-smartphone-alerts-increase-inattention-and-hyperactivity/",
+      "checked": "2026-12-22",
+      "label": "Kushlev, K., Proulx, J. & Dunn, E. W. (2016): “Silence Your Phones”. Proceedings of the 2016 CHI Conference, 1011–1020. DOI 10.1145/2858036.2858359 (Meldung der University of Virginia)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974409/",
+      "checked": "2026-12-22",
+      "label": "Grüning, D. J., Riedel, F. & Lorenz-Spreen, P. (2023): Directing smartphone use through the self-nudge app one sec. PNAS 120(8), e2213114120. DOI 10.1073/pnas.2213114120"
+    },
+    {
+      "uri": "https://support.google.com/android/answer/9069335?hl=de",
+      "checked": "2026-12-22",
+      "label": "Google, Android-Hilfe: Unterbrechungen mit „Bitte nicht stören“ und anderen Modi einschränken"
+    },
+    {
+      "uri": "https://support.apple.com/de-de/guide/iphone/iphd6288a67f/ios",
+      "checked": "2026-12-22",
+      "label": "Apple Support: Fokus auf dem iPhone einrichten"
+    },
+    {
+      "uri": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html",
+      "checked": "2026-12-22",
+      "label": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Warn-App NINA"
+    },
+    {
+      "uri": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html",
+      "checked": "2026-12-22",
+      "label": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK): Cell Broadcast"
+    },
+    {
+      "uri": "https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf",
+      "checked": "2026-12-22",
+      "label": "Gardiner, C. et al. (2025): The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis. Sleep Medicine Reviews 80, 102030. DOI 10.1016/j.smrv.2024.102030 (PDF bei der Monash University)"
+    },
+    {
+      "uri": "https://www.kenn-dein-limit.de/alkoholkonsum/folgen-von-alkohol/alkohol-und-schlaf/",
+      "checked": "2026-12-22",
+      "label": "BIÖG, Kenn dein Limit: Alkohol und Schlaf"
+    },
+    {
+      "uri": "https://www.dhs.de/suechte/alkohol/empfehlungen-zum-umgang-mit-alkohol/",
+      "checked": "2026-12-22",
+      "label": "Deutsche Hauptstelle für Suchtfragen (DHS): Empfehlungen zum Umgang mit Alkohol"
+    },
+    {
+      "uri": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alkohol/",
+      "checked": "2026-12-22",
+      "label": "Deutsche Gesellschaft für Ernährung (DGE): Positionspapier Alkohol"
+    },
+    {
+      "uri": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
+      "checked": "2026-12-22",
+      "label": "WHO Regionalbüro Europa: No level of alcohol consumption is safe for our health (englisch)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491186/",
+      "checked": "2026-12-22",
+      "label": "Kaner, E. F. et al. (2018): Effectiveness of brief alcohol interventions in primary care populations. Cochrane Database of Systematic Reviews 2018, CD004148. DOI 10.1002/14651858.CD004148.pub4"
+    },
+    {
+      "uri": "https://kops.uni-konstanz.de/entities/publication/901f4299-e3f5-46af-99cb-a27bdd4bca71",
+      "checked": "2026-12-22",
+      "label": "Sonnentag, S. & Fritz, C. (2007): The Recovery Experience Questionnaire. Journal of Occupational Health Psychology 12(3), 204–221. DOI 10.1037/1076-8998.12.3.204"
+    },
+    {
+      "uri": "https://repub.eur.nl/pub/105021",
+      "checked": "2026-12-22",
+      "label": "Bennett, A. A., Bakker, A. B. & Field, J. G. (2018): Recovery from work-related effort: A meta-analysis. Journal of Organizational Behavior 39(3), 262–275. DOI 10.1002/job.2217"
+    },
+    {
+      "uri": "https://repub.eur.nl/pub/40892",
+      "checked": "2026-12-22",
+      "label": "ten Brummelhuis, L. L. & Bakker, A. B. (2012): Staying engaged during the week: The effect of off-job activities on next day work engagement. Journal of Occupational Health Psychology 17(4), 445–455. DOI 10.1037/a0029213"
+    },
+    {
+      "uri": "https://econpapers.repec.org/article/sprjhappi/v_3a15_3ay_3a2014_3ai_3a3_3ap_3a555-578.htm",
+      "checked": "2026-12-22",
+      "label": "Newman, D. B., Tay, L. & Diener, E. (2014): Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors. Journal of Happiness Studies 15(3), 555–578. DOI 10.1007/s10902-013-9435-x"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044622/",
+      "checked": "2026-12-22",
+      "label": "Kang, S. & Kurtzberg, T. R. (2019): Reach for your cell phone at your own risk: The cognitive costs of media choice for breaks. Journal of Behavioral Addictions 8(3), 395–403. DOI 10.1556/2006.8.2019.21"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__4.html",
+      "checked": "2026-12-22",
+      "label": "§ 4 Arbeitszeitgesetz: Ruhepausen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__7.html",
+      "checked": "2026-12-22",
+      "label": "§ 7 Arbeitszeitgesetz: Abweichende Regelungen"
+    },
+    {
+      "uri": "https://news.uga.edu/uga-kinesiology-exercise-boosts-energy/",
+      "checked": "2026-12-22",
+      "label": "Loy, B. D., O’Connor, P. J. & Dishman, R. K. (2013): The effect of a single bout of exercise on energy and fatigue states. Fatigue 1(4), 223–242. DOI 10.1080/21641846.2013.843266 (Meldung der University of Georgia; die Zahlen stehen in der Kurzfassung der Arbeit)"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "checked": "2026-12-22",
+      "label": "WHO: Physical activity (englisch)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
+      "checked": "2026-12-22",
+      "label": "White, M. P. et al. (2019): Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports 9, 7730. DOI 10.1038/s41598-019-44097-3"
+    },
+    {
+      "uri": "https://gesund.bund.de/herzinfarkt",
+      "checked": "2026-12-22",
+      "label": "gesund.bund.de: Herzinfarkt, Ursachen, Behandlung, Rehabilitation"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504079/",
+      "checked": "2026-12-22",
+      "label": "Mak, H. W. et al. (2023): Hobby engagement and mental wellbeing among people aged 65 years and older in 16 countries. Nature Medicine 29(9), 2233–2240. DOI 10.1038/s41591-023-02506-1"
+    },
+    {
+      "uri": "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
+      "checked": "2026-12-22",
+      "label": "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)"
     }
   ],
   "atoms": [
@@ -1186,6 +1356,1082 @@
             {
               "text": "Gar nicht: Sie schaden immer, weil jede Frist die Arbeit langsamer macht.",
               "reason": "Dass Fristen immer schaden, zeigt keine der Studien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEESM8EC9V45BC5XD5",
+      "atom_uri": "urn:zam:atom:01MAFP35MEESM8EC9V45BC5XD5",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-medien-erholung-oder-flucht",
+      "title": "Medien: Erholung oder Flucht",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=medien-erholung-oder-flucht",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1SETD8E0QD23WFX7D",
+          "rationale": "Wer Aufschieben als Ausweichen vor einem Gefühl kennt, erkennt es auch am Bildschirm."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-3",
+          "topic_title": "Scheinerholung erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35ME0FB5PPX5P8M929TT",
+          "slug": "tb-medien-drei-fragen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Fragen zeigen dir, ob ein Medienabend Erholung war?",
+          "concept": "Warum habe ich angefangen, wie geht es mir danach und was fiel dafür weg?",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=medien-erholung-oder-flucht",
+          "materiality": "material",
+          "sample_solution": "Die Minuten allein verraten es nicht. Eine Stunde kann guttun oder ein Ausweichen sein.",
+          "choice_distractors": [
+            {
+              "text": "Wie lange war ich dran, wie oft habe ich gewechselt und wie spät wurde es?",
+              "reason": "Dauer und Uhrzeit sagen nichts über den Grund und das Gefühl danach."
+            },
+            {
+              "text": "Habe ich etwas geschrieben, wie viele haben geantwortet und war es lustig?",
+              "reason": "Aktives oder stilles Nutzen ist kein verlässliches Zeichen für Erholung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Warum habe ich angefangen, wie geht es mir danach und was fiel dafür weg?",
+              "Wie lange war ich dran, welches Gerät war es und wie spät wurde es?"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEP0Q6P9Q8KTNFQBS5",
+          "slug": "tb-medien-ausweichen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Medien zum Aufschieben statt zur Erholung: Womit ging das im Alltag von 215 Personen einher?",
+          "concept": "Mit einer schlechteren Selbstbewertung und weniger Wohlbefinden.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=medien-erholung-oder-flucht",
+          "materiality": "material",
+          "sample_solution": "Zur Erholung genutzt, gingen Medien mit mehr Unterhaltung und mehr Wohlbefinden einher. Beides sind beobachtete Zusammenhänge.",
+          "choice_distractors": [
+            {
+              "text": "Mit einer besseren Stimmung und mehr Kraft für die Aufgabe.",
+              "reason": "Kehrt den beobachteten Zusammenhang um."
+            },
+            {
+              "text": "Mit einem längeren Schlaf und weniger Ärger am Morgen.",
+              "reason": "Schlaf und Ärger am Morgen waren nicht der Befund."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit einer schlechteren Selbstbewertung und weniger Wohlbefinden.",
+              "Mit mehr Unterhaltung und mehr Wohlbefinden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEP9WP57BDQ4STZBA3",
+          "slug": "tb-medien-aktiv-passiv",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "„Selbst posten tut gut, nur mitlesen schadet.“ Was fand eine Übersicht über 40 Studien dazu?",
+          "concept": "Die meisten Studien fanden diesen Unterschied nicht.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=medien-erholung-oder-flucht",
+          "materiality": "material",
+          "sample_solution": "Ob du mitliest oder schreibst, beantwortet deshalb nicht, ob dir die Zeit gutgetan hat.",
+          "choice_distractors": [
+            {
+              "text": "Fast alle Studien bestätigten ihn für Erwachsene.",
+              "reason": "Die meisten der 40 Studien fanden ihn gerade nicht."
+            },
+            {
+              "text": "Nur Jugendliche profitierten vom stillen Mitlesen.",
+              "reason": "Eine solche Regel hat die Übersicht nicht ergeben."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35ME16278847XHYY21M3",
+          "slug": "tb-medien-verdraengung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Zwei Wochen ohne mobiles Internet besserten in einem Versuch das Wohlbefinden. Was erklärte das zum Teil?",
+          "concept": "Mehr Zeit mit Menschen, mit Bewegung und in der Natur.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=medien-erholung-oder-flucht",
+          "materiality": "material",
+          "sample_solution": "Nur etwa jede vierte Person hielt die Sperre weitgehend durch. Es kommt also auch darauf an, was an die Stelle des Handys tritt.",
+          "choice_distractors": [
+            {
+              "text": "Mehr Zeit für Arbeit, Haushalt und liegen gebliebene Post.",
+              "reason": "Genannt wurden Menschen, Bewegung und Natur, keine Pflichten."
+            },
+            {
+              "text": "Der Stolz darauf, die Sperre ohne Ausnahme zu schaffen.",
+              "reason": "Die meisten hielten die Sperre gar nicht durch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEQZJ825MRPDGSBGS2",
+      "atom_uri": "urn:zam:atom:01MAFP35MEQZJ825MRPDGSBGS2",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-serien-spiele-schlusspunkt",
+      "title": "Serien und Spiele mit Schlusspunkt",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=serien-spiele-schlusspunkt",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFP35MEESM8EC9V45BC5XD5",
+          "rationale": "Ob Spielen und Schauen guttun, hängt am Grund und am Gefühl danach, nicht an der Dauer allein."
+        },
+        {
+          "atom_id": "01MAFG5FG16YY4C6080V34NCTK",
+          "rationale": "Der Schlusspunkt ist ein Wenn-Dann-Plan mit einem gut erkennbaren Auslöser."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-3",
+          "topic_title": "Scheinerholung erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MEXEB2DNWF6PDPB23T",
+          "slug": "tb-schlusspunkt-automatik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum schaust du mit automatischer Wiedergabe leicht mehr, als du wolltest?",
+          "concept": "Weiterschauen geht von selbst, nur das Aufhören braucht eine Entscheidung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=serien-spiele-schlusspunkt",
+          "materiality": "material",
+          "sample_solution": "Wer sie im Versuch ausschaltete, sah pro Tag rund 20 Minuten weniger. Der Versuch war klein und kurz.",
+          "choice_distractors": [
+            {
+              "text": "Die nächste Folge ist spannender, deshalb lohnt sich das Weiterschauen immer.",
+              "reason": "Der Inhalt ist mit und ohne Automatik derselbe."
+            },
+            {
+              "text": "Das Gerät merkt sich die Folge, deshalb kannst du sie morgen nicht mehr sehen.",
+              "reason": "Die Folge bleibt verfügbar, die Automatik ändert nur den Start."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weiterschauen geht von selbst, nur das Aufhören braucht eine Entscheidung.",
+              "Die Folgen sind länger, deshalb dauert der ganze Abend mehr Stunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35ME7C8PX3C4HC7EHR66",
+          "slug": "tb-schlusspunkt-zeitpunkt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann legst du das Ende eines Serienabends am besten fest?",
+          "concept": "Vor der ersten Folge, solange der Drang noch klein ist.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=serien-spiele-schlusspunkt",
+          "materiality": "material",
+          "sample_solution": "Nenne auch, was danach kommt: „Wenn der Abspann der zweiten Folge läuft, dann putze ich mir die Zähne.“",
+          "choice_distractors": [
+            {
+              "text": "Nach der zweiten Folge, wenn du die Handlung kennst.",
+              "reason": "Dann ist der Drang zum Weiterschauen schon größer."
+            },
+            {
+              "text": "Mitten in der Folge, sobald du richtig müde wirst.",
+              "reason": "Mittendrin fällt das Aufhören am schwersten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor der ersten Folge, solange der Drang noch klein ist.",
+              "In der letzten Folge, wenn die Geschichte vorbei ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35ME79970X3FD5WZE8T0",
+          "slug": "tb-schlusspunkt-who-merkmale",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Nenne die drei Merkmale einer Computerspielstörung nach der WHO.",
+          "concept": "Kontrollverlust, Vorrang des Spielens und Weiterspielen trotz Schäden.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=serien-spiele-schlusspunkt",
+          "materiality": "material",
+          "sample_solution": "Dazu gehört eine erhebliche Beeinträchtigung im Leben, in der Regel über mindestens zwölf Monate. Die Diagnose stellen Fachleute.",
+          "choice_distractors": [
+            {
+              "text": "Tägliches Spielen, hohe Ausgaben und häufiger Streit mit der Familie.",
+              "reason": "Das kann vorkommen, sind aber nicht die Merkmale der WHO."
+            },
+            {
+              "text": "Müdigkeit, trockene Augen und schlechter Schlaf nach langem Spielen.",
+              "reason": "Das sind mögliche Folgen langer Abende und keine Merkmale der Störung."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35ME032GKFDXH9VNJ9ZV",
+          "slug": "tb-schlusspunkt-hobby",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Jemand spielt täglich drei Stunden und kommt im Alltag gut zurecht. Spricht das für eine Computerspielstörung?",
+          "concept": "Nein, es fehlen der Kontrollverlust und die deutliche Beeinträchtigung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=serien-spiele-schlusspunkt",
+          "materiality": "material",
+          "sample_solution": "Die WHO nennt keine Stundenzahl. Fachleute warnen davor, ein intensives Hobby vorschnell zur Sucht zu erklären.",
+          "choice_distractors": [
+            {
+              "text": "Ja, ab zwei Stunden täglich spricht die WHO von einer Störung.",
+              "reason": "Eine solche Stundengrenze gibt es bei der WHO nicht."
+            },
+            {
+              "text": "Ja, wer jeden Tag spielt, hat die Kontrolle bereits verloren.",
+              "reason": "Häufiges Spielen ist noch kein Kontrollverlust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEYRYTYDM2R81NB965",
+      "atom_uri": "urn:zam:atom:01MAFP35MEYRYTYDM2R81NB965",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-smartphone-umgebung",
+      "title": "Handy: bremsen und ersetzen",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1AJ6YRRDRWPFPPX79",
+          "rationale": "Bremsen am Handy setzen früh an der Situation an."
+        },
+        {
+          "atom_id": "01MAFP35MEESM8EC9V45BC5XD5",
+          "rationale": "Was das Handy verdrängt, zeigt, welche Alternative bereitliegen sollte."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-3",
+          "topic_title": "Scheinerholung erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MEGEAQHX9GH05V498V",
+          "slug": "tb-handy-abbruch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Vor Videoclips kamen im Versuch eine Wartezeit, eine Mahnung oder ein Knopf zum Abbrechen. Was hielt am stärksten vom Ansehen ab?",
+          "concept": "Der Knopf zum Abbrechen; Warten half etwas, die Mahnung allein nicht.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
+          "materiality": "material",
+          "sample_solution": "Getestet wurden Clips aus sozialen Medien. Die Studie entstand zusammen mit dem Entwickler einer App, die so bremst. Das gehört zur Einordnung dazu.",
+          "choice_distractors": [
+            {
+              "text": "Die Mahnung; der Knopf half etwas, das Warten allein dagegen nicht.",
+              "reason": "Für die bloße Mahnung zeigte sich keine Wirkung."
+            },
+            {
+              "text": "Das Warten; die Mahnung half etwas, der Knopf allein dagegen nicht.",
+              "reason": "Warten wirkte schwächer als das Angebot abzubrechen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Knopf zum Abbrechen; Warten half etwas, die Mahnung allein nicht.",
+              "Die Mahnung; Warten und ein Knopf zum Abbrechen halfen beide nicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEYD0J18M0R0TX3R1G",
+          "slug": "tb-handy-luecke",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du sperrst abends dein Handy weg. Was gehört noch zu einem guten Plan?",
+          "concept": "Etwas anderes liegt schon bereit und füllt die freie Zeit.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
+          "materiality": "material",
+          "sample_solution": "Das ist ein praktischer Rat, kein Versuchsergebnis. Das aufgeschlagene Buch auf dem Sofa macht den Weg kurz.",
+          "choice_distractors": [
+            {
+              "text": "Eine Strafe steht fest, falls du doch zum Handy greifst.",
+              "reason": "Eine Strafe füllt die freie Zeit nicht."
+            },
+            {
+              "text": "Ein strenger Satz hängt am Handy und erinnert dich daran.",
+              "reason": "Eine bloße Mahnung zeigte im Versuch keine Wirkung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwas anderes liegt schon bereit und füllt die freie Zeit.",
+              "Das Handy bleibt neben dir, damit du dich beherrschen lernst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEK0A061XYB7FKRSRE",
+          "slug": "tb-handy-hinweis",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Dein Handy brummt, und du schaust nicht hin. Was macht das mit deiner Aufmerksamkeit?",
+          "concept": "Sie leidet trotzdem, denn schon der Hinweis lenkt ab.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
+          "materiality": "material",
+          "sample_solution": "166 Studierende schnitten bei einer Konzentrationsaufgabe schlechter ab, wenn ein Anruf oder eine Nachricht ankam, auch ohne Griff zum Handy.",
+          "choice_distractors": [
+            {
+              "text": "Sie bleibt gleich, denn erst das Nachsehen lenkt ab.",
+              "reason": "Der Versuch fand die Störung auch ohne Nachsehen."
+            },
+            {
+              "text": "Sie steigt kurz an, denn das Brummen macht dich wach.",
+              "reason": "Die Leistung wurde schlechter statt besser."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35ME2713K69TRZHKNEVZ",
+          "slug": "tb-handy-erreichbar",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Du willst Ruhe, musst aber für eine Person erreichbar sein. Warum passt „Nicht stören“ besser als der Flugmodus?",
+          "concept": "Zugelassene Anrufe klingeln durch, im Flugmodus kommt kein Mobilfunkanruf an.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=smartphone-umgebung",
+          "materiality": "material",
+          "sample_solution": "Lege die Person als Ausnahme fest und mach einen Testanruf. Auch Warnungen per Cell Broadcast brauchen ein Handy ohne Flugmodus.",
+          "choice_distractors": [
+            {
+              "text": "Der Akku hält länger, im Flugmodus ist er meistens schon am Abend leer.",
+              "reason": "Es geht um die Erreichbarkeit, nicht um den Akku."
+            },
+            {
+              "text": "Alle Anrufe bleiben stumm, im Flugmodus klingelt weiterhin jede Nummer.",
+              "reason": "Vertauscht die Wirkung: Der Flugmodus trennt das Mobilfunknetz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35METP7XG4TDQ8SFK8GJ",
+      "atom_uri": "urn:zam:atom:01MAFP35METP7XG4TDQ8SFK8GJ",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-feierabend-alkohol",
+      "title": "Alkohol am Abend und Schlaf",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG18AY46P40N5A1Q2KF",
+          "rationale": "Wer die Entzugsregel kennt, weiß, warum viel Alkohol nicht plötzlich wegfallen darf."
+        },
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Der Schlaf ist ein Teil des Kreislaufs, den Alkohol am Abend stört."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-3",
+          "topic_title": "Scheinerholung erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MEFS4QKV4WVC25A5YX",
+          "slug": "tb-alkohol-traumschlaf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was macht Alkohol am Abend im Durchschnitt mit dem Traumschlaf (REM)?",
+          "concept": "Der Traumschlaf beginnt später und wird kürzer.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
+          "materiality": "material",
+          "sample_solution": "Dass er später beginnt, fanden zwei Übersichten schon bei kleinen Mengen. Größere Mengen störten ihn stärker.",
+          "choice_distractors": [
+            {
+              "text": "Der Traumschlaf beginnt früher und wird länger.",
+              "reason": "Kehrt den Befund um."
+            },
+            {
+              "text": "Der Traumschlaf bleibt bis fünf Gläser gleich.",
+              "reason": "Die Störung zeigte sich schon bei niedrigen Mengen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Traumschlaf beginnt später und wird kürzer.",
+              "Der Traumschlaf wird tiefer und ruhiger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEJEA25YSFVWKBJM8V",
+          "slug": "tb-alkohol-einschlafen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "„Ein Glas Wein hilft beim Einschlafen.“ Was sagen die Studien?",
+          "concept": "Bei kleinen Mengen ist das strittig; der Traumschlaf beginnt aber später.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
+          "materiality": "material",
+          "sample_solution": "Eine Übersicht von 2013 fand schnelleres Einschlafen bei jeder Menge, eine von 2025 erst bei etwa fünf Standardgetränken.",
+          "choice_distractors": [
+            {
+              "text": "Bei kleinen Mengen ist das sicher; der Traumschlaf wird dadurch länger.",
+              "reason": "Zu kleinen Mengen widersprechen sich die Übersichten, und länger wird der Traumschlaf nicht."
+            },
+            {
+              "text": "Bei keiner Menge stimmt das; der Traumschlaf beginnt aber früher.",
+              "reason": "Nach hohen Mengen schliefen Menschen schneller ein, und der Traumschlaf begann später."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei kleinen Mengen ist das strittig; der Traumschlaf beginnt aber später.",
+              "Bei Rotwein ist das sicher; nur Bier und Schnaps stören den Schlaf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEZG808XG83MPRPG4T",
+          "slug": "tb-alkohol-unsicher",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Alkohol und Aufwachen in der Nacht: Was ist bekannt, und was ist offen?",
+          "concept": "Mehr Unruhe wird beschrieben; wie groß der Unterschied ist, bleibt offen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
+          "materiality": "material",
+          "sample_solution": "In der Auswertung von 27 Studien waren die Ergebnisse zu Wachzeiten und Schlafdauer zu ungenau. Beim Traumschlaf waren sie klarer.",
+          "choice_distractors": [
+            {
+              "text": "Weniger Unruhe ist belegt; offen bleibt, welches Getränk am besten wirkt.",
+              "reason": "Beschrieben wird mehr Unruhe, nicht weniger."
+            },
+            {
+              "text": "Eine Stunde Schlaf geht verloren; offen bleibt, ob sie am Morgen fehlt.",
+              "reason": "Für die gesamte Schlafdauer ließ sich keine Zahl angeben."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35MEVK3ND8NSA348AMZX",
+          "slug": "tb-alkohol-uebergang",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Das Glas am Abend bedeutet für dich „Jetzt ist Feierabend“. Wodurch könntest du es ersetzen?",
+          "concept": "Durch ein anderes festes Zeichen, etwa umziehen oder eine Runde gehen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-alkohol",
+          "materiality": "material",
+          "sample_solution": "So bleibt der Wunsch nach einem klaren Ende des Arbeitstags erfüllt. Wer täglich viel trinkt, spricht vorher in der Arztpraxis darüber.",
+          "choice_distractors": [
+            {
+              "text": "Durch den festen Vorsatz, abends einfach nicht mehr daran zu denken.",
+              "reason": "Ein Vorsatz ersetzt das fehlende Zeichen nicht."
+            },
+            {
+              "text": "Durch ein Glas am Nachmittag, damit der Abend ohne Alkohol bleibt.",
+              "reason": "Das verschiebt das Trinken nur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35ME7HQ1A10AR10ETFRD",
+      "atom_uri": "urn:zam:atom:01MAFP35ME7HQ1A10AR10ETFRD",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-vier-erholungserfahrungen",
+      "title": "Vier Erholungserfahrungen",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=vier-erholungserfahrungen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Abschalten kennst du schon als Ansatzpunkt am Abend; jetzt kommen drei weitere Erfahrungen dazu."
+        },
+        {
+          "atom_id": "01MAFG5FG1EM905CABH94M0VV6",
+          "rationale": "Wer seine Müdigkeit einordnet, findet leichter heraus, was am Tag gefehlt hat."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-4",
+          "topic_title": "Echte Erholung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MEPP5X36CZHQZ5ASSH",
+          "slug": "tb-erholung-vier",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche vier Erfahrungen machen freie Zeit erholsam?",
+          "concept": "Abschalten, Entspannung, Könnenserlebnis und Selbstbestimmung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=vier-erholungserfahrungen",
+          "materiality": "material",
+          "sample_solution": "Entscheidend ist, was du bei einer Tätigkeit erlebst. Kochen kann für den einen ein Könnenserlebnis sein und für die andere eine Pflicht.",
+          "choice_distractors": [
+            {
+              "text": "Bewegung, Ernährung, frische Luft und ausreichend Schlaf.",
+              "reason": "Das sind Grundlagen der Gesundheit, nicht die vier Erfahrungen."
+            },
+            {
+              "text": "Planung, Belohnung, Ordnung und eine feste Abendroutine.",
+              "reason": "Das sind Hilfsmittel, keine Erholungserfahrungen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Abschalten, Entspannung, Könnenserlebnis und Selbstbestimmung.",
+              "Fernsehen, Sport, Kochen und Treffen mit Freunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MEZZHYN6PBKHX7G6Z6",
+          "slug": "tb-erholung-nicht-alle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Muss ein guter Feierabend alle vier Erholungserfahrungen enthalten?",
+          "concept": "Nein, auch ein ruhiger Abend mit nur einer davon kann passen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=vier-erholungserfahrungen",
+          "materiality": "material",
+          "sample_solution": "Ein lückenlos verplanter Abend wird leicht zur zweiten Schicht. Such aus, was am Tag gefehlt hat.",
+          "choice_distractors": [
+            {
+              "text": "Ja, fehlt eine der vier, bleibt die Erholung am Abend aus.",
+              "reason": "So eine Regel gibt es nicht."
+            },
+            {
+              "text": "Nein, aber ohne ein Könnenserlebnis zählt der Abend nicht.",
+              "reason": "Keine der vier Erfahrungen ist Pflicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, auch ein ruhiger Abend mit nur einer davon kann passen.",
+              "Ja, am besten jede davon in einer eigenen Stunde."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35ME7QD4NGYTH95MKT0C",
+          "slug": "tb-erholung-abschalten-muedigkeit",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was hing in 54 Stichproben enger mit weniger Müdigkeit zusammen: Abschalten von der Arbeit oder Entspannung?",
+          "concept": "Das Abschalten von der Arbeit.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=vier-erholungserfahrungen",
+          "materiality": "material",
+          "sample_solution": "Mit mehr Tatkraft hing dagegen die Selbstbestimmung enger zusammen als Abschalten oder Entspannung. Ursachen beweist das nicht.",
+          "choice_distractors": [
+            {
+              "text": "Die Entspannung nach der Arbeit.",
+              "reason": "Für weniger Müdigkeit war der Zusammenhang beim Abschalten stärker."
+            },
+            {
+              "text": "Beides war genau gleich stark.",
+              "reason": "Die Auswertung fand einen Unterschied."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35ME8HMZT07VP5M60C3G",
+          "slug": "tb-erholung-fremdbestimmt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Den ganzen Tag haben andere über dich bestimmt. Welche Erholungserfahrung fehlt vermutlich, und wie findest du sie?",
+          "concept": "Selbstbestimmung; du lässt dir freie Zeit, über die nur du entscheidest.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=vier-erholungserfahrungen",
+          "materiality": "material",
+          "sample_solution": "Das muss nichts Besonderes sein. Auch ein Abend ohne Programm zählt.",
+          "choice_distractors": [
+            {
+              "text": "Könnenserlebnis; du buchst einen schweren Kurs mit festen Terminen.",
+              "reason": "Ein weiterer fester Termin gibt dir keine freie Wahl zurück."
+            },
+            {
+              "text": "Entspannung; du folgst einem genauen Ablauf bis zum Schlafengehen.",
+              "reason": "Ein genauer Ablauf bestimmt schon wieder über dich."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEVN05SE1P2MVQB1G8",
+      "atom_uri": "urn:zam:atom:01MAFP35MEVN05SE1P2MVQB1G8",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-pausen-mikropausen",
+      "title": "Kurze Pausen und Ruhepausen",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=pausen-mikropausen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFP35ME7HQ1A10AR10ETFRD",
+          "rationale": "Auch in einer kurzen Pause zählt, was du erlebst: Ruhe oder Abstand."
+        },
+        {
+          "atom_id": "01MAFP35MEYRYTYDM2R81NB965",
+          "rationale": "Wer weiß, wie das Handy ablenkt, wählt für die Pause eher etwas anderes."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-4",
+          "topic_title": "Echte Erholung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MEYZ658VEHP358A61Y",
+          "slug": "tb-pausen-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bewirken Pausen von höchstens zehn Minuten im Durchschnitt?",
+          "concept": "Etwas mehr Tatkraft und etwas weniger Müdigkeit; mehr Leistung ist nicht sicher.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=pausen-mikropausen",
+          "materiality": "material",
+          "sample_solution": "Grundlage sind 22 Stichproben mit 2 335 Personen. Nach sehr anstrengender Kopfarbeit kann eine längere Pause nötig sein.",
+          "choice_distractors": [
+            {
+              "text": "Deutlich mehr Leistung; an Tatkraft und Müdigkeit ändert sich dagegen nichts.",
+              "reason": "Gesichert ist gerade die kleine Wirkung auf das Befinden."
+            },
+            {
+              "text": "Etwas mehr Müdigkeit und weniger Tatkraft; nur die Leistung steigt danach.",
+              "reason": "Kehrt die Wirkung auf das Befinden um."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Etwas mehr Tatkraft und etwas weniger Müdigkeit; mehr Leistung ist nicht sicher.",
+              "Gar nichts; erst Pausen ab einer halben Stunde verändern das Befinden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MER9Z1NYGRQ06Q081A",
+          "slug": "tb-pausen-gesetz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Ruhepause schreibt das Arbeitszeitgesetz bei acht Stunden Arbeit mindestens vor?",
+          "concept": "30 Minuten, teilbar in Abschnitte von mindestens 15 Minuten.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=pausen-mikropausen",
+          "materiality": "material",
+          "sample_solution": "Bei mehr als neun Stunden sind es 45 Minuten. Tarifverträge können Abweichungen erlauben.",
+          "choice_distractors": [
+            {
+              "text": "45 Minuten, teilbar in Abschnitte von mindestens 5 Minuten.",
+              "reason": "45 Minuten gelten erst ab mehr als neun Stunden, Abschnitte erst ab 15 Minuten."
+            },
+            {
+              "text": "60 Minuten, am Stück und spätestens nach vier Stunden Arbeit.",
+              "reason": "Weder eine Stunde noch vier Stunden stehen im Gesetz."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "30 Minuten, teilbar in Abschnitte von mindestens 15 Minuten.",
+              "15 Minuten, aufgeteilt in drei kurze Pausen am Arbeitsplatz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35ME22AA02KZJZ2RSD50",
+          "slug": "tb-pausen-handy",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "In einem Versuch lösten Studierende nach verschiedenen Pausen Rätsel. Wie schnitt die Pause am Handy ab?",
+          "concept": "Besser als gar keine Pause, aber schlechter als Pausen ohne Handy.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=pausen-mikropausen",
+          "materiality": "material",
+          "sample_solution": "Im Schnitt waren es 6,4 Rätsel nach der Handypause, 8,1 nach anderen Pausen und 5,3 ohne Pause.",
+          "choice_distractors": [
+            {
+              "text": "Schlechter als gar keine Pause und schlechter als Pausen ohne Handy.",
+              "reason": "Ohne Pause lösten sie am wenigsten Rätsel."
+            },
+            {
+              "text": "Genauso gut wie andere Pausen und viel besser als gar keine Pause.",
+              "reason": "Andere Pausen schnitten deutlich besser ab als das Handy."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35MEK1V5FKS34B5CPQ6R",
+          "slug": "tb-pausen-inhalt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Womit füllst du eine kurze Pause nach anstrengender Kopfarbeit, und womit eher nicht?",
+          "concept": "Mit Ruhe oder einem Gespräch, nicht mit weiterer Kopfarbeit.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=pausen-mikropausen",
+          "materiality": "material",
+          "sample_solution": "Büroangestellte, die sich in kurzen Pausen entspannten oder unterhielten, fühlten sich nach anstrengenden Tagen besser. Kopfarbeit in der Pause half nicht.",
+          "choice_distractors": [
+            {
+              "text": "Mit ein paar Mails, nicht mit Gesprächen, die nur ablenken.",
+              "reason": "Mails sind weitere Kopfarbeit."
+            },
+            {
+              "text": "Mit Nachrichten am Handy, nicht mit Nichtstun am Fenster.",
+              "reason": "Das Handy war im Versuch die schwächste Pause."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEGVP7TZ26P3C9FZXH",
+      "atom_uri": "urn:zam:atom:01MAFP35MEGVP7TZ26P3C9FZXH",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-bewegung-natur",
+      "title": "Bewegung und Natur: Wirkung und Grenze",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=bewegung-natur",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EM905CABH94M0VV6",
+          "rationale": "Energie und Müdigkeit sind schon als zwei verschiedene Dinge bekannt."
+        },
+        {
+          "atom_id": "01MAFG5FG18AY46P40N5A1Q2KF",
+          "rationale": "Die Grenze bei Verschlechterung nach Anstrengung gehört zu den Warnzeichen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-4",
+          "topic_title": "Echte Erholung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MED210X6F7W394CBQK",
+          "slug": "tb-bewegung-wochen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Eine einzelne Runde macht kaum weniger müde. Wann senkt Bewegung die Müdigkeit im Durchschnitt doch?",
+          "concept": "Wenn du über mehrere Wochen regelmäßig trainierst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=bewegung-natur",
+          "materiality": "material",
+          "sample_solution": "Der Unterschied ist klein bis mittel. Am ehesten bleibst du dabei, wenn du etwas wählst, das du gern wiederholst.",
+          "choice_distractors": [
+            {
+              "text": "Wenn du dich ein einziges Mal völlig verausgabst.",
+              "reason": "Eine einzelne Einheit senkt die Müdigkeit im Schnitt nicht."
+            },
+            {
+              "text": "Wenn du nur an ausgeschlafenen Tagen trainierst.",
+              "reason": "Geprüft wurde regelmäßiges Training, keine Auswahl guter Tage."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn du über mehrere Wochen regelmäßig trainierst.",
+              "Wenn du dich direkt danach hinlegst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MENN67D5SEXB9EC3K8",
+          "slug": "tb-bewegung-stopp",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Nach kleiner Anstrengung geht es jemandem immer tagelang schlechter. Was rätst du?",
+          "concept": "Schonen und das in der Hausarztpraxis klären lassen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=bewegung-natur",
+          "materiality": "material",
+          "sample_solution": "Das kann eine Belastungsintoleranz sein. Mehr Training kann dann schaden.",
+          "choice_distractors": [
+            {
+              "text": "Durchhalten und das Training jede Woche steigern.",
+              "reason": "Steigern kann bei Belastungsintoleranz schaden."
+            },
+            {
+              "text": "Viel trinken und am nächsten Tag weitertrainieren.",
+              "reason": "Das übergeht die tagelange Verschlechterung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Schonen und das in der Hausarztpraxis klären lassen.",
+              "Schneller trainieren, damit der Körper sich gewöhnt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35MENEZZ6STFZKPZWKEN",
+          "slug": "tb-bewegung-natur-ursache",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Menschen mit 120 Minuten Natur pro Woche berichten häufiger gute Gesundheit. Warum beweist das keine Wirkung?",
+          "concept": "Gesunde Menschen könnten einfach öfter in die Natur gehen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=bewegung-natur",
+          "materiality": "material",
+          "sample_solution": "Die Befragung zeigt einen Zusammenhang. Als Anregung taugt die Zahl, als Dosis nicht.",
+          "choice_distractors": [
+            {
+              "text": "Es wurden viel zu wenige Menschen befragt, um etwas zu sagen.",
+              "reason": "Befragt wurden fast 20 000 Menschen."
+            },
+            {
+              "text": "Die Menschen waren nicht lange genug am Stück im Grünen.",
+              "reason": "Ob am Stück oder verteilt, machte keinen Unterschied."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35MECHPY474P7AHG826F",
+          "slug": "tb-bewegung-jede-zaehlt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie viel Bewegung ist laut WHO besser als gar keine?",
+          "concept": "Jede, auch Treppen und kurze Wege zählen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=bewegung-natur",
+          "materiality": "material",
+          "sample_solution": "An müden Tagen reicht ein kleiner Anfang, etwa bis zur Ecke und zurück.",
+          "choice_distractors": [
+            {
+              "text": "Erst eine halbe Stunde am Stück zählt.",
+              "reason": "Die WHO sagt, dass jede Bewegung zählt."
+            },
+            {
+              "text": "Nur Sport, bei dem du schwitzt, zählt.",
+              "reason": "Auch Alltagswege und Gartenarbeit gehören dazu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFP35MEA57FA5Z28QK8TGD4",
+      "atom_uri": "urn:zam:atom:01MAFP35MEA57FA5Z28QK8TGD4",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-menschen-hobby-sinn",
+      "title": "Verbundenheit, Hobby und Sinn",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFP35ME7HQ1A10AR10ETFRD",
+          "rationale": "Verbundenheit und Sinn ergänzen die vier Erholungserfahrungen."
+        },
+        {
+          "atom_id": "01MAFG5FG16Q51VTQTQCBNE819",
+          "rationale": "Ein kleiner, bereitliegender Baustein senkt die Startschwelle auch für die Erholung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-4",
+          "topic_title": "Echte Erholung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFP35MERD1S752Q622N86PH",
+          "slug": "tb-hobby-zwei-gruende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ein Modell aus der Forschung nennt fünf Gründe, warum Freizeit guttut: Abstand, freie Wahl, Können und welche zwei noch?",
+          "concept": "Verbundenheit mit anderen und das Gefühl von Sinn.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
+          "materiality": "material",
+          "sample_solution": "Fehlt an einem leeren Abend etwas, können es also auch Menschen oder eine sinnvolle Aufgabe sein.",
+          "choice_distractors": [
+            {
+              "text": "Wettbewerb mit anderen und das Gefühl von Erfolg.",
+              "reason": "Können ist schon genannt, Wettbewerb gehört nicht zu den fünf Gründen."
+            },
+            {
+              "text": "Ordnung in der Wohnung und das Gefühl von Ruhe.",
+              "reason": "Ruhe gehört zu Abstand und Erholung, Ordnung ist keiner der Gründe."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verbundenheit mit anderen und das Gefühl von Sinn.",
+              "Geld für Ausflüge und das Gefühl von Luxus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35ME1TSY9BFYG14N3MTV",
+          "slug": "tb-hobby-zwanzig-minuten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du hast zwanzig Minuten und wenig Kraft. Welche Art von Erholung passt?",
+          "concept": "Ein kleiner Baustein, der schon bereitliegt, etwa ein Anruf oder ein Puzzle.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
+          "materiality": "material",
+          "sample_solution": "Auch kurze Zeit kann Verbundenheit oder ein Erfolgserlebnis geben. Eine kleine Liste spart dir das Überlegen.",
+          "choice_distractors": [
+            {
+              "text": "Eine liegen gebliebene Pflicht, etwa die Wäsche oder der volle Briefkasten.",
+              "reason": "Eine Pflicht kostet an müden Abenden eher Kraft."
+            },
+            {
+              "text": "Ein langer Plan für das Wochenende, denn vorher lohnt sich Erholung nicht.",
+              "reason": "Auch zwanzig Minuten können erholsam sein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein kleiner Baustein, der schon bereitliegt, etwa ein Anruf oder ein Puzzle.",
+              "Gar keine, denn erst ab zwei Stunden setzt die Erholung wirklich ein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFP35METC1J7H9AJ6AJ5DEM",
+          "slug": "tb-hobby-viel-freizeit",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Sehr viel freie Zeit ging in US-Daten mit weniger Wohlbefinden einher. Wann zeigte sich das nicht?",
+          "concept": "Wenn die Zeit mit anderen oder mit etwas Erfüllendem verging.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
+          "materiality": "material",
+          "sample_solution": "Es zählt also mit, was du tust. Auch sehr wenig freie Zeit ging mit geringerem Wohlbefinden einher.",
+          "choice_distractors": [
+            {
+              "text": "Wenn die Zeit allein und ganz ohne Aufgaben verging.",
+              "reason": "Gerade dann zeigte sich der Rückgang."
+            },
+            {
+              "text": "Wenn die Zeit auf das Wochenende statt auf Werktage fiel.",
+              "reason": "Der Wochentag war nicht der entscheidende Unterschied."
+            }
+          ]
+        },
+        {
+          "id": "01MAFP35MEQFVMZX841MVDZEYK",
+          "slug": "tb-hobby-ab-65",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was fand eine Untersuchung in 16 Ländern bei Menschen ab 65 mit einem Hobby, und was blieb offen?",
+          "concept": "Etwas mehr Wohlbefinden; offen bleibt, ob das Hobby die Ursache ist.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=menschen-hobby-sinn",
+          "materiality": "material",
+          "sample_solution": "Beobachtet wurden 93 263 Menschen. Die Unterschiede waren klein, auch bei depressiven Beschwerden.",
+          "choice_distractors": [
+            {
+              "text": "Viel mehr Wohlbefinden; offen bleibt nur, welches Hobby am besten wirkt.",
+              "reason": "Die Unterschiede waren klein, und eine Ursache ist nicht bewiesen."
+            },
+            {
+              "text": "Keinen Unterschied; offen bleibt, ob es bei Jüngeren anders aussieht.",
+              "reason": "Es zeigte sich ein kleiner Unterschied beim Wohlbefinden."
             }
           ]
         }

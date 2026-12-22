@@ -19,6 +19,25 @@ import {
 } from "../src/models/friction-lab";
 import { changeHelp, evaluateHelp, HELP_CASES, HELP_INITIAL, IMMEDIATE_OPTIONS, isSolved } from "../src/models/help-lab";
 import {
+  changeMedia,
+  evaluateMedia,
+  EVENINGS,
+  MEDIA_GROUPS,
+  MEDIA_INITIAL,
+  type MediaState,
+  PULL_LIMIT,
+} from "../src/models/media-lab";
+import {
+  changeMix,
+  evaluateMix,
+  EXPERIENCES,
+  FREE_MINUTES,
+  MIX_BLOCKS,
+  MIX_INITIAL,
+  MIX_PERSONS,
+  type MixState,
+} from "../src/models/mix-lab";
+import {
   changePlan,
   evaluatePlan,
   isStrongPlan,
@@ -361,6 +380,256 @@ describe("Hauptlabor 2b: Wenn-Dann-Plan-Werkstatt", () => {
   });
 });
 
+/** Every finished setting of lab 3: 3 evenings · 4 places · 4 brakes · 4 alerts · 4 alternatives. */
+const MEDIA_STATES: MediaState[] = EVENINGS.flatMap((e) =>
+  MEDIA_GROUPS.reduce<MediaState[]>(
+    (states, g) => states.flatMap((s) => g.options.map((o) => changeMedia(s, g.key, o.id))),
+    [changeMedia(MEDIA_INITIAL, "eveningId", e.id)],
+  ),
+);
+
+describe("Hauptlabor 3: Handy- und Reibungs-Prüfstand", () => {
+  it("starts without a number, a bar or a goal and stays open until all four fields are chosen", () => {
+    const ev = evaluateMedia(MEDIA_INITIAL);
+    expect([ev.result, ev.total, ev.notes]).toEqual(["open", null, []]);
+    expect(doneGoals(ev.goals)).toEqual([]);
+    const html = labHtml("media-friction", initialLabStates());
+    expect(html).not.toContain("data-points");
+    expect(html).toContain('data-arrives="null"');
+    for (const full of MEDIA_STATES.filter((_, i) => i % 11 === 0)) {
+      for (const g of MEDIA_GROUPS) {
+        const open = evaluateMedia(changeMedia(full, g.key, "unselected"));
+        expect(open.result).toBe("open");
+        expect(open.notes.at(-1)).toMatch(/^Noch offen: (Ort|Bremse|Hinweise|Alternative)\.$/);
+        expect(doneGoals(open.goals)).toEqual([]);
+      }
+    }
+  });
+
+  it("judges all 768 settings by the pinned rules", () => {
+    expect(MEDIA_STATES).toHaveLength(768);
+    /** Pinned apart from the model. */
+    const PULL: Record<string, number> = {
+      ...{ "place:sofa": 3, "place:drawer": 2, "place:hall": 1, "place:off": 0 },
+      ...{ "brake:none": 3, "brake:message": 3, "brake:wait": 1, "brake:deleted": 0 },
+      ...{ "alerts:all": 3, "alerts:contacts": 1, "alerts:warning": 0, "alerts:flight": 0 },
+    };
+    const reached = new Set<string>();
+    const results = new Set<string>();
+    for (const s of MEDIA_STATES) {
+      const at = JSON.stringify(s);
+      const ev = evaluateMedia(s);
+      const total = PULL[`place:${s.place}`]! + PULL[`brake:${s.brake}`]! + PULL[`alerts:${s.alerts}`]!;
+      expect(ev.total, at).toBe(total);
+      const silent = s.place === "off" || s.alerts === "flight";
+      const missed = silent || (s.eveningId !== "usual" && s.alerts === "warning");
+      const ready = ["book", "guitar"].includes(s.alternative);
+      expect(ev.result, at).toBe(missed ? "unreachable" : total > PULL_LIMIT ? "phone" : ready ? "good" : "empty");
+      // Nobody important is ever missed on a good evening, and a brake without an alternative is not enough.
+      if (ev.result === "good") {
+        expect(ev.reach.every((r) => r.arrives), at).toBe(true);
+        expect(ready && total <= 3, at).toBe(true);
+      }
+      expect(ev.statusLevel === "hazard", at).toBe(missed);
+      // The mere reminder never changes the pull.
+      if (s.brake === "message") {
+        expect(evaluateMedia({ ...s, brake: "none" }).total, at).toBe(total);
+        if (ev.result === "phone") expect(ev.notes.join(" "), at).toContain("Mahnung ohne messbare Wirkung");
+      }
+      // The feedback names the person of this evening and nobody else.
+      const text = `${ev.summary} ${ev.notes.join(" ")}`;
+      expect(text.includes("Der Pflegedienst käme"), at).toBe(missed && s.eveningId === "care");
+      expect(text.includes("Die Babysitterin käme"), at).toBe(missed && s.eveningId === "child");
+      expect(new Set(ev.notes).size, at).toBe(ev.notes.length);
+      results.add(ev.result);
+      doneGoals(ev.goals).forEach((id) => reached.add(id));
+    }
+    expect([...results].sort()).toEqual(["empty", "good", "phone", "unreachable"]);
+    expect([...reached].sort()).toEqual(["mf-gap", "mf-reachable", "mf-usual"]);
+    // Every evening has several solutions.
+    for (const e of EVENINGS) {
+      expect(MEDIA_STATES.filter((s) => s.eveningId === e.id && evaluateMedia(s).result === "good").length, e.id).toBeGreaterThanOrEqual(4);
+    }
+  });
+
+  it("never contradicts itself while a choice is still open", () => {
+    const pick = (o: Partial<MediaState>): string => evaluateMedia({ ...MEDIA_INITIAL, eveningId: "care", ...o }).notes.join(" ");
+    for (const alerts of ["all", "contacts", "warning", "flight"] as const) {
+      const cellar = pick({ place: "off", alerts });
+      expect(cellar, alerts).toMatch(/empfängt aber auch keine Warnung und keinen Anruf/);
+      expect(cellar, alerts).toMatch(/spielen Bremse und Hinweise keine Rolle/);
+      expect(cellar, alerts).not.toMatch(/klingeln durch|lenkt ab/);
+    }
+    expect(pick({ place: "off" })).not.toMatch(/keine Rolle/);
+    expect(pick({ place: "off", brake: "none" })).not.toMatch(/Ein Tipp/);
+    const hall = pick({ place: "hall", alerts: "warning" });
+    expect(hall).toMatch(/Klingelt es laut, ist das trotzdem zu hören/);
+    expect(hall).toMatch(/Anrufe klingeln dann nicht/);
+    // The book may lie next to the phone, so its text never compares the two distances.
+    for (const place of ["sofa", "drawer", "hall"] as const) expect(pick({ place, alternative: "book" })).not.toMatch(/näher als/);
+  });
+
+  it("draws the pull to scale and moves Sam towards the stronger side", () => {
+    for (const s of MEDIA_STATES.filter((_, i) => i % 5 === 0)) {
+      const ev = evaluateMedia(s);
+      const html = labWith("media-friction", { media: s });
+      const blocks = [...html.matchAll(/data-points="(\d)" x="(\d+)" y="196" width="([\d.]+)"/g)].map((m) => m.slice(1).map(Number));
+      expect(blocks.reduce((sum, [p]) => sum + p!, 0)).toBe(ev.total);
+      for (const [p, , width] of blocks) expect(width! + 1.5).toBeCloseTo(p! * 44, 5);
+      const end = Math.max(20, ...blocks.map(([, x, width]) => x! + width! + 1.5));
+      const limit = Number(/data-limit="3" x1="(\d+)"/.exec(html)![1]);
+      expect(end <= limit).toBe(ev.total! <= PULL_LIMIT);
+      const sam = Number(/data-sam="(\d+)"/.exec(html)![1]);
+      expect(sam).toBeGreaterThanOrEqual(180);
+      expect(sam).toBeLessThanOrEqual(500);
+      if (ev.result === "good") expect(sam).toBeGreaterThan(345);
+      if (ev.result === "empty") expect(sam).toBeLessThanOrEqual(345);
+      expect(html.match(/data-arrives="/g)).toHaveLength(ev.reach.length);
+    }
+  });
+
+  it("backs every option with a known source and starts a new evening fresh", () => {
+    for (const g of MEDIA_GROUPS) {
+      for (const o of g.options) {
+        expect(o.refs.length, o.id).toBeGreaterThan(0);
+        for (const id of o.refs) expect(findRef(id), id).toBeDefined();
+        expect(o.short.length, o.id).toBeLessThanOrEqual(18);
+      }
+    }
+    expect(changeMedia(MEDIA_STATES[0]!, "eveningId", "care")).toEqual({ ...MEDIA_INITIAL, eveningId: "care" });
+  });
+});
+
+/** Every evening of lab 4: 3 persons · 256 sets of blocks. */
+const MIX_STATES: MixState[] = MIX_PERSONS.flatMap((p) =>
+  Array.from({ length: 256 }, (_, set) =>
+    MIX_BLOCKS.reduce((s, b, i) => ({ ...s, [b.id]: Boolean((set >> i) & 1) }), { ...MIX_INITIAL, personId: p.id }),
+  ),
+);
+
+describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
+  const minutesOf = (s: MixState) => MIX_BLOCKS.filter((b) => s[b.id]).reduce((sum, b) => sum + b.minutes, 0);
+
+  it("keeps the example values and experiences of the eight blocks", () => {
+    expect(MIX_BLOCKS.map((b) => [b.id, b.minutes, b.effort, b.quiet, b.gives.join("+")])).toEqual([
+      ["tea", 15, 0, true, "relaxation"],
+      ["episode", 30, 0, true, "detachment+relaxation"],
+      ["walk", 20, 1, false, "detachment+relaxation"],
+      ["call", 20, 1, false, "detachment"],
+      ["guitar", 30, 1, false, "mastery"],
+      ["cook", 45, 2, false, "detachment+mastery"],
+      ["sport", 90, 3, false, "detachment+mastery"],
+      ["mails", 30, 2, false, ""],
+    ]);
+  });
+
+  it("starts empty: no experience, no verdict and no goal", () => {
+    const ev = evaluateMix(MIX_INITIAL);
+    expect([ev.result, ev.minutes, ev.given.size]).toEqual(["open", 0, 0]);
+    expect(doneGoals(ev.goals)).toEqual([]);
+    const html = labHtml("recovery-mix", initialLabStates());
+    expect(html.match(/data-on="false"/g)).toHaveLength(4);
+    expect(html).not.toMatch(/data-on="true"|data-minutes|data-pip|data-free/);
+  });
+
+  it("judges all 768 evenings: a crammed or working evening never fits, a quiet one can", () => {
+    expect(MIX_STATES).toHaveLength(768);
+    const NEED = { alex: "detachment", kim: "control", toni: "relaxation" } as const;
+    const LIMITS = { alex: [120, 3], kim: [45, 2], toni: [90, 1] } as const;
+    const results = new Set<string>();
+    for (const s of MIX_STATES) {
+      const at = `${s.personId} ${MIX_BLOCKS.filter((b) => s[b.id]).map((b) => b.id).join("+")}`;
+      const ev = evaluateMix(s);
+      const [minutes, energy] = LIMITS[s.personId];
+      const effort = MIX_BLOCKS.filter((b) => s[b.id]).reduce((sum, b) => sum + b.effort, 0);
+      results.add(ev.result);
+      if (ev.result === "good") {
+        expect(minutesOf(s), at).toBeLessThanOrEqual(minutes);
+        expect(effort, at).toBeLessThanOrEqual(energy);
+        expect(s.mails, at).toBe(false);
+        expect(ev.given.has(NEED[s.personId]), at).toBe(true);
+        expect(s.tea || s.episode || minutes - minutesOf(s) >= FREE_MINUTES, at).toBe(true);
+        // Not all four experiences are asked for.
+        if (ev.given.size < 4) expect(ev.notes.join(" "), at).toContain("alle vier braucht es nicht");
+      } else if (ev.result === "need") {
+        expect(ev.given.has(NEED[s.personId]), at).toBe(false);
+        expect(ev.notes[0], at).toBe(ev.person.missing);
+      }
+      // The third goal counts every evening with less than a quarter of an hour left, whatever the verdict.
+      const left = Math.max(0, minutes - minutesOf(s));
+      const crammed = minutesOf(s) > 0 && left < 15;
+      expect(doneGoals(ev.goals).includes("mx-crammed"), at).toBe(crammed);
+      const says = /andvoll|bis zum Rand|Geplant sind/.test(`${ev.summary} ${ev.notes.join(" ")}`);
+      expect(says, at).toBe(crammed);
+      if (minutesOf(s) > minutes) expect(["time", "work"], at).toContain(ev.result);
+      if (s.mails) expect(ev.result, at).toBe("work");
+    }
+    expect([...results].sort()).toEqual(["energy", "good", "need", "open", "rest", "time", "work"]);
+    for (const p of MIX_PERSONS) {
+      const good = MIX_STATES.filter((s) => s.personId === p.id && evaluateMix(s).result === "good");
+      const quiet = good.filter((s) => MIX_BLOCKS.every((b) => !s[b.id] || b.quiet));
+      expect(good.length, p.id).toBeGreaterThanOrEqual(3);
+      expect(quiet.length, p.id).toBeGreaterThanOrEqual(1);
+      expect(good.length - quiet.length, p.id).toBeGreaterThanOrEqual(1);
+    }
+    // An evening with nothing but the favourite series is a full solution for everyone.
+    for (const p of MIX_PERSONS) expect(evaluateMix({ ...MIX_INITIAL, personId: p.id, episode: true }).result).toBe("good");
+  });
+
+  it("asks for a quarter of an hour without a plan, not just for a single free minute", () => {
+    expect(FREE_MINUTES).toBe(15);
+    const kim = evaluateMix({ ...MIX_INITIAL, personId: "kim", walk: true, call: true });
+    expect([kim.free, kim.result]).toEqual([5, "rest"]);
+    const alex = evaluateMix({ ...MIX_INITIAL, episode: true, sport: true });
+    expect([alex.free, alex.result]).toEqual([0, "good"]);
+    expect(alex.notes.join(" ")).toContain("Randvoll: Keine Minute bleibt frei. Weil etwas Ruhiges dabei ist, passt der Abend trotzdem.");
+  });
+
+  it("reaches its goals step by step and remembers fitting evenings of every person", () => {
+    let s = changeMix(MIX_INITIAL, "episode", true);
+    expect(doneGoals(evaluateMix(s).goals)).toEqual([]);
+    s = changeMix(s, "walk", true);
+    expect(s.found).toEqual(["alex:episode", "alex:episode+walk"]);
+    expect(doneGoals(evaluateMix(s).goals)).toEqual(["mx-two-ways"]);
+    s = changeMix(s, "personId", "kim");
+    expect(minutesOf(s)).toBe(0);
+    s = changeMix(s, "cook", true);
+    expect(evaluateMix(s).result).toBe("rest");
+    expect(doneGoals(evaluateMix(s).goals)).toEqual(["mx-two-ways", "mx-crammed"]);
+    s = changeMix(changeMix(s, "cook", false), "tea", true);
+    s = changeMix(changeMix(s, "personId", "toni"), "tea", true);
+    expect(evaluateMix(s).notes.at(-1)).toBe("Alex, Kim und Toni haben jetzt je einen passenden Abend.");
+    expect(doneGoals(evaluateMix(s).goals)).toEqual(["mx-everyone", "mx-two-ways"]);
+    // Two active evenings alone do not show that a quiet one counts as well.
+    const active = changeMix(changeMix(changeMix(MIX_INITIAL, "walk", true), "walk", false), "call", true);
+    expect(active.found).toHaveLength(2);
+    expect(doneGoals(evaluateMix(active).goals)).toEqual([]);
+  });
+
+  it("draws minutes to scale, marks what is too much and lights the experiences", () => {
+    for (const s of MIX_STATES.filter((_, i) => i % 5 === 1)) {
+      const ev = evaluateMix(s);
+      const html = labWith("recovery-mix", { mix: s });
+      const segments = [...html.matchAll(/data-minutes="(\d+)" (data-over)? ?x="[\d.]+" y="66" width="([\d.]+)"/g)];
+      expect(segments).toHaveLength(ev.blocks.length);
+      for (const [, minutes, , width] of segments) expect(Number(width) + 1.5).toBeCloseTo(Number(minutes) * 2.2, 5);
+      expect(segments.some((m) => m[2])).toBe(ev.minutes > ev.person.minutes);
+      for (const [segment] of segments) {
+        const tag = html.slice(html.indexOf(segment), html.indexOf("/>", html.indexOf(segment)));
+        expect(tag).toContain(segment.includes("data-over") ? 'fill="var(--warn)"' : 'fill="var(--accent)"');
+      }
+      for (const [, on, label] of html.matchAll(/data-experience="\w+" data-on="(true|false)">.*?class="svg-sub">(✓ dabei|nicht dabei|noch offen)</gs)) {
+        expect(label).toBe(on === "true" ? "✓ dabei" : ev.blocks.length ? "nicht dabei" : "noch offen");
+      }
+      expect(html.match(/class="svg-sub">(✓ dabei|nicht dabei|noch offen)</g)).toHaveLength(4);
+      expect((html.match(/data-pip /g) ?? []).length + (html.match(/data-pip-over/g) ?? []).length).toBeGreaterThanOrEqual(ev.effort);
+      expect(html.includes("data-pip-over")).toBe(ev.effort > ev.person.energy);
+      for (const e of EXPERIENCES) expect(html).toContain(`data-experience="${e.id}" data-on="${ev.given.has(e.id)}"`);
+      expect(html.match(/fehlte heute<\/text>/g)).toHaveLength(1);
+    }
+  });
+});
+
 /** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
 function splitLab(html: string): { slots: Record<string, string>; frame: string } {
   const slots: Record<string, string> = {};
@@ -399,7 +668,7 @@ const narrowRows = (html: string): Record<string, string> =>
     [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
   );
 
-/** Inputs for every kind of control in the four labs: selector, new value. */
+/** Inputs for every kind of control in the six labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "recovery-model": [
     ['[data-rm="transition"][value="note"]', true],
@@ -438,6 +707,25 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-ip="plans"]', "5"],
     ['[data-ip="personId"][value="sam"]', true],
     ['[data-ip="trigger"][value="read"]', true],
+  ],
+  "media-friction": [
+    ['[data-mf="place"][value="hall"]', true],
+    ['[data-mf="brake"][value="message"]', true],
+    ['[data-mf="alerts"][value="contacts"]', true],
+    ['[data-mf="alternative"][value="none"]', true],
+    ['[data-mf="brake"][value="wait"]', true],
+    ['[data-mf="alternative"][value="book"]', true],
+    ['[data-mf="eveningId"][value="care"]', true],
+    ['[data-mf="alerts"][value="warning"]', true],
+  ],
+  "recovery-mix": [
+    ['[data-mx="episode"]', true],
+    ['[data-mx="walk"]', true],
+    ['[data-mx="episode"]', false],
+    ['[data-mx="mails"]', true],
+    ['[data-mx="personId"][value="kim"]', true],
+    ['[data-mx="cook"]', true],
+    ['[data-mx="sport"]', true],
   ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
@@ -545,12 +833,12 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
       expect(html.match(/role="status"/g), kind).toHaveLength(1);
-      expect(html, kind).toMatch(/<div data-(rm|hg|sf|ip)-live="status" role="status">/);
+      expect(html, kind).toMatch(/<div data-(rm|hg|sf|ip|mf|mx)-live="status" role="status">/);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all four labs, never the panel", () => {
+  it("changes only slot contents on every input in all six labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -588,7 +876,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(rm|hg|sf|ip)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(rm|hg|sf|ip|mf|mx)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -643,6 +931,23 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     expect(sf.Schwelle).toMatch(/^\d+ Punkte?, leicht bis 4$/);
 
     expect(Object.keys(text(labHtml("if-then-plan", initialLabStates())))).toEqual([...PLAN_FIELDS.map((f) => f.name), "Gleichzeitig"]);
+
+    const media = { eveningId: "care", place: "hall", brake: "wait", alerts: "warning", alternative: "book" } as const;
+    expect(text(labWith("media-friction", { media }))).toEqual({
+      Ort: "im Flur, laut (1 Punkt)",
+      Bremse: "warten + Ausstieg (1 Punkt)",
+      Hinweise: "nur Warn-App (0 Punkte)",
+      "Zug zum Handy": "2 Punkte, Linie bei 3",
+      Alternative: "Buch liegt offen",
+      "Warn-App": "✓ kommt an",
+      Pflegedienst: "✕ kommt nicht an",
+    });
+    expect(text(labWith("recovery-mix", { mix: { ...MIX_INITIAL, episode: true, walk: true } }))).toEqual({
+      Zeit: "50 von 120 Minuten geplant",
+      Kraft: "1 von 3 Punkten",
+      "Fehlte heute": "Abschalten",
+      Dabei: "Abschalten, Entspannung, Selbstbestimmung",
+    });
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 

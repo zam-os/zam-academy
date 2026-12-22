@@ -1,84 +1,9 @@
 import { esc } from "../workshop";
+import { arrow, badge, type FigureDef, FILL, glyph, hotspot, lines, person, svg } from "./kit";
+import { LB3_FIGURES } from "./lb3";
+import { LB4_FIGURES } from "./lb4";
 
-export interface FigurePart {
-  readonly id: string;
-  readonly label: string;
-  readonly subtitle: string;
-  readonly detail: string;
-}
-
-export interface FigureDef {
-  readonly id: string;
-  readonly title: string;
-  readonly caption: string;
-  readonly ariaLabel: string;
-  /** Three to five stations; the picture and the tabs below it show the same ones. */
-  readonly parts: readonly FigurePart[];
-  readonly renderSvg: (selectedIndex: number) => string;
-}
-
-type Tone = "a" | "b" | "c" | "ok" | "warn";
-
-const FILL: Record<Tone, string> = {
-  a: "var(--viz-a)",
-  b: "var(--viz-b)",
-  c: "var(--viz-c)",
-  ok: "var(--success)",
-  warn: "var(--warn)",
-};
-
-function hotspot(figId: string, index: number, sel: number, label: string): string {
-  const active = index === sel;
-  return `class="svg-hotspot${active ? " is-selected" : ""}" role="button" tabindex="0" aria-pressed="${active}" aria-label="${esc(label)}" data-figure="${figId}" data-part="${index}"`;
-}
-
-function badge(cx: number, cy: number, num: number, tone: Tone): string {
-  return `<circle cx="${cx}" cy="${cy}" r="12" fill="${FILL[tone]}"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" class="svg-badge-num">${num}</text>`;
-}
-
-/** Text lines below each other, `y` is the baseline of the first line. */
-function lines(x: number, y: number, texts: readonly string[], css = "svg-sub", anchor = "start", gap = 17): string {
-  return texts
-    .map((t, i) => `<text x="${x}" y="${y + i * gap}" text-anchor="${anchor}" class="${css}">${esc(t)}</text>`)
-    .join("");
-}
-
-function svg(def: { readonly aria: string; readonly height: number }, body: string): string {
-  return `<svg class="figure-svg" viewBox="0 0 720 ${def.height}" role="group" aria-label="${esc(def.aria)}">
-    <rect x="0" y="0" width="720" height="${def.height}" rx="14" class="svg-canvas"/>${body}</svg>`;
-}
-
-/** Arrow with a drawn head, so no marker id can collide between two pictures on one page. */
-export function arrow(x1: number, y1: number, x2: number, y2: number, color = "var(--muted)", width = 2.4, dash = ""): string {
-  const angle = Math.atan2(y2 - y1, x2 - x1);
-  const size = 5 + width * 1.6;
-  const at = (turn: number): string =>
-    `${(x2 - size * Math.cos(angle + turn)).toFixed(1)} ${(y2 - size * Math.sin(angle + turn)).toFixed(1)}`;
-  const bx = (x2 - size * 0.7 * Math.cos(angle)).toFixed(1);
-  const by = (y2 - size * 0.7 * Math.sin(angle)).toFixed(1);
-  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${color}" stroke-width="${width}" ${dash ? `stroke-dasharray="${dash}"` : ""}/><path d="M${x2} ${y2}L${at(0.5)}L${at(-0.5)}Z" fill="${color}"/>`;
-}
-
-/** Simple person glyph: head and rounded shoulders, `h` is the total height, (x, y) the feet centre. */
-export function person(x: number, y: number, h: number, fill: string): string {
-  const r = h * 0.2;
-  const w = h * 0.3;
-  const shoulder = y - h + r * 2 + 2;
-  return `<circle cx="${x}" cy="${y - h + r}" r="${r}" fill="${fill}"/><path d="M${x - w} ${y}V${shoulder + w}a${w} ${w} 0 0 1 ${2 * w} 0V${y}Z" fill="${fill}"/>`;
-}
-
-export type GlyphName = "work" | "sofa" | "moon" | "sun";
-
-/** Small line drawings, 36 × 36 around the centre (x, y). */
-export function glyph(name: GlyphName, x: number, y: number, color: string): string {
-  const shapes: Record<GlyphName, string> = {
-    work: '<rect x="-15" y="-7" width="30" height="20" rx="3"/><path d="M-6 -7V-13H6V-7M-15 2H15"/>',
-    sofa: '<path d="M-12 -1V-9a4 4 0 0 1 4 -4H8a4 4 0 0 1 4 4V-1M-16 1a4 4 0 0 1 7 0V5H9V1a4 4 0 0 1 7 0V12H-16ZM-12 12V16M12 12V16"/>',
-    moon: '<path d="M10 8A13 13 0 1 1 -3 -13A10.5 10.5 0 0 0 10 8Z"/>',
-    sun: '<circle r="7"/><path d="M0 -12V-16M0 12V16M-12 0H-16M12 0H16M-8.5 -8.5L-11.5 -11.5M8.5 8.5L11.5 11.5M-8.5 8.5L-11.5 11.5M8.5 -8.5L11.5 -11.5"/>',
-  };
-  return `<g transform="translate(${x} ${y})" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${shapes[name]}</g>`;
-}
+export { arrow, type FigureDef, type FigurePart, glyph, type GlyphName, person } from "./kit";
 
 const CYCLE = [
   { x: 40, y: 30, title: "Belastung", sub: ["Viel los, wenig Pausen"], glyph: "work", tone: "b" },
@@ -572,6 +497,8 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       );
     },
   },
+  ...LB3_FIGURES,
+  ...LB4_FIGURES,
 };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {
@@ -591,7 +518,7 @@ export function renderFigure(figureId: string, selectedIndex: number): string {
       )
       .join("")}</div>
     <div class="figure-detail" role="status" aria-live="polite">
-      <strong>${esc(part.label)}: ${esc(part.subtitle)}</strong>
+      <strong>${esc(part.label)}${/[?!]$/.test(part.label) ? "" : ":"} ${esc(part.subtitle)}</strong>
       <p>${esc(part.detail)}</p>
     </div>
   </section>`;
