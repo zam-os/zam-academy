@@ -317,6 +317,12 @@
       "checked": "2026-12-22"
     },
     {
+      "id": "bioeg-vergiftungsfall",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+      "title": "Im Vergiftungsfall handeln | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
       "id": "bioeg-medien-0-3",
       "url": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/",
       "title": "Umgang mit Medien: 0-3 Jahre | kindergesundheit-info.de",
@@ -356,6 +362,12 @@
       "id": "bag-vergiftung",
       "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung",
       "title": "Unfälle vermeiden: Vergiftungen bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-spielplatz",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
+      "title": "So verhaltet ihr euch richtig auf dem Spielplatz und beugt Unfällen vor | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
       "checked": "2026-12-22"
     },
     {
@@ -446,12 +458,12 @@
     },
     {
       "lb": 2,
-      "competence": "Du erklärst die Autonomiephase (NZFH/BIÖG: Beginn ab ca. 1,5 J., Abflauen im 3.–4. Lebensjahr) und wendest Co-Regulation und Emotionscoaching (Gefühl spiegeln, Sicherheit und klare Grenze halten, erst nach Beruhigung erklären; Eisenberg 1998; Gottman 1996) sowie reale 24/7-Notfallwege bei nächtlichem Babyschreien an.",
+      "competence": "Du erklärst die Autonomiephase (NZFH: Beginn ab ca. 1,5 J., Abflauen im 3.–4. Lebensjahr; BIÖG Trotzverhalten) und wendest Co-Regulation und Emotionscoaching (überwiegend korrelative Befunde bei Eisenberg 1998 & Gottman 1996: Gefühl spiegeln, Sicherheit und klare Grenze halten, erst nach Beruhigung erklären) sowie reale 24/7-Notfallwege bei nächtlichem Babyschreien an.",
       "lessons": [
         "coregulation-autonomiephase"
       ],
       "status": "supported",
-      "evidence": "Erklärung inkl. 24/7- vs. Tages-Hilfen-Sicherheitsbox, interaktives 3-teiliges SVG-Schaubild, Hauptlabor 2 (Alltagskonflikt- & Co-Regulations-Prüfstand mit 8 fiktiven Szenen inkl. 2-Uhr-Nachtkrise, qualitativer Einordnung ohne Eltern-Score, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Schritte-Timeline-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Co-Regulation erfolgt im Familienalltag."
+      "evidence": "Erklärung inkl. 24/7- vs. Tages-Hilfen-Sicherheitsbox und Einordnung ergänzender NZFH-/BIÖG-Tipps, interaktives 3-teiliges SVG-Schaubild, Hauptlabor 2 (Alltagskonflikt- & Co-Regulations-Prüfstand mit 8 fiktiven Szenen inkl. 2-Uhr-Nachtkrise, leeren Startbalken, getrennter Geschwister-Moderation vs. Eltern-Reparatur, qualitativer Einordnung ohne Eltern-Score, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Schritte-Timeline-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Co-Regulation erfolgt im Familienalltag."
     },
     {
       "lb": 2,
@@ -464,7 +476,7 @@
     },
     {
       "lb": 2,
-      "competence": "Du wendest gewalt- und beschämungsfreie Konfliktmoderation bei Geschwister- und Alltagsstreit sowie die vier Schritte ehrlicher elterlicher Beziehungsreparatur ohne Schuldumkehr an (Tronick 1978; Eisenberg 1998; Leijten 2019).",
+      "competence": "Du wendest gewalt- und beschämungsfreie Konfliktmoderation bei Geschwister- und Alltagsstreit sowie die pädagogische Praxisempfehlung der vier Schritte ehrlicher elterlicher Beziehungsreparatur ohne Schuldumkehr an (Abgrenzung zu Tronick 1978 & Leijten 2019 sauber dargestellt).",
       "lessons": [
         "geschwister-konflikte-reparieren"
       ],
@@ -518,16 +530,16 @@
     },
     {
       "lb": 4,
-      "competence": "Du wendest die akuten Schutzregeln gegen stilles Ertrinken (BAG: wenige cm Wasser, permanente Griffnähe, Schwimmflügel kein Schutz; Brenner 2009), verschluckte Knopfzellen (BfR/ESPGHAN < 2 Std.: sofort Kinderklinik/Notaufnahme bzw. 112, kein Erbrechen), Stürze (Wickeltisch, Treppe, Fenster), Verbrühungen (Heißgetränke, Wasserkocher) und Haushaltsgifte (Kendrick 2012; BMG; Saß 2014) sicher an.",
+      "competence": "Du wendest die akuten Schutzregeln gegen stilles Ertrinken (BAG: wenige cm Wasser, permanente Griffnähe, Schwimmflügel kein Schutz; Brenner 2009), verschluckte Knopfzellen (BfR/ESPGHAN < 2 Std.: sofort Kinderklinik/Notaufnahme bzw. 112, kein Erbrechen), Stürze (Wickeltisch, Treppe, Fenster), Verbrühungen (BAG) und Haushaltsgifte (BIÖG Im Vergiftungsfall: kein Erbrechen, keine Milch; Kendrick 2012 Sicherheitsverhalten; BMG; Saß 2014) sicher an.",
       "lessons": [
         "unfallschutz-wasser-knopfzellen"
       ],
       "status": "implemented",
-      "evidence": "Erklärung inkl. 24/7-Akut-Sicherheitsbox, 3-teiliges SVG-Schaubild, Hauptlabor 4a (Akuter Kinder- & Haushaltssicherheits-Prüfstand mit 10 fiktiven Alltagsszenen, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten (reale Wohnungssicherung erfolgt zu Hause)."
+      "evidence": "Erklärung inkl. 24/7-Akut-Sicherheitsbox, 3-teiliges SVG-Schaubild, Hauptlabor 4a (Akuter Kinder- & Haushaltssicherheits-Prüfstand mit 10 fiktiven Alltagsszenen, differenzierten Schutzmaßnahmen, szenegebundenen Rückmeldungen, führender Notfall-Leitplanke in der Knopfzellen-Szene und 3 kumulativen Zielen), Schnellcheck, 4-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten (reale Wohnungssicherung erfolgt zu Hause)."
     },
     {
       "lb": 4,
-      "competence": "Du trennst die gesetzliche Kindersitzpflicht (§ 21 Abs. 1a StVO: bis 12 J. / < 150 cm, keine Kurzstrecken-Ausnahme) sauber von der dringenden Sicherheitsempfehlung Fahrradhelm (keine gesetzliche Helmpflicht nach § 21a Abs. 2 StVO), ordnest U1–U9 plus die neu beschlossene U10 (9–10 J., G-BA 20. August 2026 / in Kraft 18. Dezember 2026, EBM-Übergangsstand), J1, STIKO-Impfkalender (RKI), Kurse „Erste Hilfe am Kind“ (BIÖG) sowie die 24/7-Notfallkette (112 vs. 116 117 vs. Giftnotruf) sicher ein.",
+      "competence": "Du trennst die gesetzliche Kindersitzpflicht (§ 21 Abs. 1a StVO: bis 12 J. / < 150 cm, keine Kurzstrecken-Ausnahme im regulären Pkw; enge Satz-2-Ausnahmen für Busse > 3,5 t, Taxis & volle Rückbank ab 3 J.) sauber von der dringenden Sicherheitsempfehlung Fahrradhelm (keine gesetzliche Helmpflicht nach § 21a Abs. 2 StVO; vor dem Klettern abnehmen laut BAG Spielplatz), ordnest U1–U9 plus die neu beschlossene U10 (9–10 J., G-BA 20. August 2026 / in Kraft 18. Dezember 2026, EBM-Übergangsstand), J1, STIKO-Impfkalender (RKI), Kurse „Erste Hilfe am Kind“ (BIÖG) sowie die 24/7-Notfallkette (112 vs. 116 117 vs. Giftnotruf & BIÖG Vergiftungsfall) sicher ein.",
       "lessons": [
         "verkehr-vorsorge-notfall"
       ],
@@ -536,7 +548,7 @@
     },
     {
       "lb": 4,
-      "competence": "Du wendest alle Altersstufen der AWMF-S2k-Leitlinie 027-075 (0–3 J. 0 Min.; 3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen; 6–9 J. ≤ 30–45 Min. an einzelnen Tagen, < 9 J. kein freies Internet & keine eigene Spielkonsole; 9–12 J. ≤ 45–60 Min. täglich, Internet beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.; nie zur Beruhigung/beim Essen) sauber getrennt von pädagogischen Ratgebern an und ordnest Co-Viewing, Technoference (McDaniel & Radesky 2018 inkl. offene Kausalrichtung) sowie Madigan (2019/2020) und Orben & Przybylski (2019) nüchtern ein.",
+      "competence": "Du wendest alle Altersstufen der AWMF-S2k-Leitlinie 027-075 (0–3 J. 0 Min.; 3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen; 6–9 J. ≤ 30–45 Min. an einzelnen Tagen, < 9 J. kein freier Internetzugang & keine eigene Spielkonsole; 9–12 J. ≤ 45–60 Min. täglich, Internet beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.; nie zur Beruhigung/beim Essen/in der letzten Stunde vor dem Schlafen Empf. 5) sauber getrennt von pädagogischen Ratgebern an und ordnest Co-Viewing, Bildschirmzeit-Dauer & Hintergrund-TV (Madigan 2019/2020 korrelativ), Technoference (McDaniel & Radesky 2018 inkl. offener Kausalrichtung) sowie Orben & Przybylski (2019) nüchtern ein.",
       "lessons": [
         "bildschirmzeit-awmf-vorbild"
       ],
@@ -545,7 +557,7 @@
     },
     {
       "lb": 4,
-      "competence": "Du formulierst mitwachsende Familien-Medienregeln (Wochenkontingent ab ca. 9–12 J., fragFINN.de, FSK/USK-Vorabprüfung inkl. Inhalts-Deskriptoren nach §§ 1, 12, 14 JuSchG als Mindestgrenze ≠ Kleinkind-Empfehlung) und trennst beim Sharenting (inkl. Messenger-Statusmeldungen laut SCHAU HIN!) die Einwilligungsnorm (§§ 22, 23 KunstUrhG) sauber vom pädagogisch-präventiven Schutzgrundsatz.",
+      "competence": "Du formulierst mitwachsende Familien-Medienregeln (Wochenkontingent ab ca. 9–12 J., fragFINN.de, FSK/USK-Vorabprüfung inkl. Inhalts-Deskriptoren nach §§ 1, 12, 14 JuSchG als Mindestgrenze ≠ Kleinkind-Empfehlung) und trennst beim Sharenting (inkl. Messenger-Statusmeldungen laut SCHAU HIN!) die Einwilligungsnorm (§§ 22, 23 KunstUrhG — bis ca. 7 J. Erziehungsberechtigte, ca. 8–17 J. in der Regel Zustimmung von Kind und Erziehungsberechtigten) sauber vom pädagogisch-präventiven Schutzgrundsatz.",
       "lessons": [
         "medienregeln-sharenting-schutz"
       ],

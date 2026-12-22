@@ -4,9 +4,9 @@
 - **Paketversion:** `0.1` (Stufe 2 · 16 Kernlektionen, 6 Hauptlabore, 64 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-super-eltern-konzept.md](plans/2026-12-22-super-eltern-konzept.md)
 
-## 1. Live-geprüfte Primärquellen in App & `coverage.json` (66 URLs)
+## 1. Live-geprüfte Primärquellen in App & `coverage.json` (68 URLs)
 
-Alle 66 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs in `super-eltern/src/curriculum/sources.ts`, `super-eltern/coverage.json` und `super-eltern/cell.json` wurden am **2026-12-22** direkt mit Browser-User-Agent und `redirect: "manual"` geprüft: **66/66 antworteten mit HTTP 200 und 0 Redirects** sowie ausgelesenem HTML-`<title>` (36 aus Stufe 1 + 30 neu für Stufe 2).
+Alle 68 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs in `super-eltern/src/curriculum/sources.ts`, `super-eltern/coverage.json` und `super-eltern/cell.json` wurden am **2026-12-22** direkt mit Browser-User-Agent und `redirect: "manual"` geprüft: **68/68 antworteten mit HTTP 200 und 0 Redirects** sowie ausgelesenem HTML-`<title>` (36 aus Stufe 1 + 32 neu für Stufe 2).
 
 ### Stufe 1 (LB 1 & LB 3 · 36 URLs)
 
@@ -49,7 +49,7 @@ Alle 66 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs 
 | `hilfetelefon-maenner` | Hilfetelefon Gewalt an Männern | Startseite \| Hilfetelefon Gewalt an Männern | https://www.maennerhilfetelefon.de/ |
 | `hilfe-portal-missbrauch` | UBSKM Hilfe-Portal Sexueller Missbrauch | Startseite - Hilfe-Portal Sexueller Missbrauch | https://www.hilfe-portal-missbrauch.de/startseite |
 
-### Stufe 2 (LB 2 & LB 4 · 30 neue URLs)
+### Stufe 2 (LB 2 & LB 4 · 32 neue URLs)
 
 | ID | Institution / Thema | Live-`<title>` (2026-12-22) | URL |
 | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Alle 66 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs 
 | `bioeg-u-untersuchungen` | BIÖG Früherkennung U1–U9 & J1 | Früherkennung und U Untersuchung \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/ |
 | `bioeg-sicher-aufwachsen` | BIÖG Kinderunfälle vermeiden | Kinderunfälle vermeiden \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/ |
 | `bioeg-erste-hilfe-kurse` | BIÖG Kurse „Erste Hilfe am Kind“ | Erste Hilfe will geübt sein \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/ |
+| `bioeg-vergiftungsfall` | BIÖG Im Vergiftungsfall handeln | Im Vergiftungsfall handeln \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/ |
 | `bioeg-medien-0-3` | BIÖG Umgang mit Medien 0–3 Jahre | Umgang mit Medien: 0-3 Jahre \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/ |
 | `bioeg-medien-3-6` | BIÖG Umgang mit Medien 3–6 Jahre | Umgang mit Medien: 3-6 Jahre \| kindergesundheit-info.de | https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-3-6-jahre/ |
 | `nzfh-autonomiephase` | NZFH Autonomiephase & Wutausbrüche | Autonomiephase: Mit Wutausbrüchen umgehen \| NZFH elternsein | https://www.elternsein.info/alltag-mit-kind/erziehung/autonomiephase-mit-wutausbruechen-umgehen/ |
@@ -75,6 +76,7 @@ Alle 66 verlinkten institutionellen, medizinischen, gesetzlichen und Hilfs-URLs 
 | `bag-sturz` | BAG Stürze bei Kindern | Unfälle vermeiden: Stürze bei Kindern \| Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V. | https://www.kindersicherheit.de/kindersicherheit/unfallarten/sturz |
 | `bag-verbruehung` | BAG Verbrühungen bei Kindern | Unfälle vermeiden: Verbrühungen bei Kindern \| Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V. | https://www.kindersicherheit.de/kindersicherheit/unfallarten/verbruehung |
 | `bag-vergiftung` | BAG Vergiftungen bei Kindern | Unfälle vermeiden: Vergiftungen bei Kindern \| Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V. | https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung |
+| `bag-spielplatz` | BAG Richtiges Verhalten auf dem Spielplatz | So verhaltet ihr euch richtig auf dem Spielplatz und beugt Unfällen vor \| Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V. | https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz |
 | `bfr-giftzentren` | BfR Giftinformationszentren (24/7) | Giftinformationszentren - BfR | https://www.bfr.bund.de/chemikaliensicherheit/nationales-produktregister/giftinformationszentren/ |
 | `schau-hin-bildschirmzeiten` | SCHAU HIN! Bildschirmzeiten vereinbaren | Bildschirmzeiten für Kinder vereinbaren: Welche Medienzeiten sind normal und wann ist es Mediensucht? – SCHAU HIN! | https://www.schau-hin.info/bildschirmzeiten |
 | `schau-hin-sharenting` | SCHAU HIN! Sharenting & Kinderfotos | Sharenting: Das sollten Sie über Kinderfotos im Netz wissen – SCHAU HIN! | https://www.schau-hin.info/sicherheit-risiken/kinderfotos-im-netz-darauf-sollten-eltern-achten |

@@ -714,7 +714,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · Reparieren",
         subtitle: "Verantwortung ohne „Aber“",
         detail:
-          "Wenn Eltern selbst laut wurden, heilt eine klare Entschuldigung ohne Schuldumkehr (Tronick et al. 1978) die Bindung — und zeigt Kindern, wie verantwortliches Wiedergutmachen aussieht.",
+          "Als pädagogische Praxisempfehlung gilt: Wenn Eltern selbst laut wurden, stellt eine klare Entschuldigung ohne Schuldumkehr Vertrauen wieder her und zeigt Kindern verantwortliches Wiedergutmachen.",
       },
       {
         id: "no-labels",
@@ -744,7 +744,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Neuer Morgen-Plan</text>
         <text x="360" y="182" text-anchor="middle" class="svg-label">Ehrlich reparieren</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">Tronick 1978 · Vorbild</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Pädagogische Praxis · Vorbild</text>
       </g>
       <g ${hotspot("conflict-repair-steps", 2, sel, "3. Verhalten klar begrenzen ohne abwertende Etiketten", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -886,7 +886,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         <rect x="504" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
         <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Kein Heißes am Arm</text>
         <text x="591" y="182" text-anchor="middle" class="svg-label">Sturz &amp; Hitze</text>
-        <text x="591" y="201" text-anchor="middle" class="svg-sub">BAG · Cochrane 2012</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">BAG · Verhalten (Cochrane)</text>
       </g>
     </svg>`,
   },
@@ -903,7 +903,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "1 · StVO §§ 21/21a",
         subtitle: "Kindersitz = Pflicht · Helm = Empfehlung",
         detail:
-          "§ 21 Abs. 1a StVO schreibt Kindersitze bis 12 Jahre und unter 150 cm ausnahmslos vor. § 21a Abs. 2 StVO enthält dagegen keine Fahrradhelmpflicht — der Helm bleibt dringende Empfehlung (vor dem Klettern abnehmen!).",
+          "§ 21 Abs. 1a StVO schreibt Kindersitze bis 12 Jahre und unter 150 cm im regulären Pkw ohne Kurzstrecken-Ausnahme vor (enge Satz-2-Ausnahmen: Busse > 3,5 t, Taxis, volle Rückbank ab 3 J.). § 21a Abs. 2 StVO enthält keine Fahrradhelmpflicht — der Helm ist dringende Empfehlung (vor dem Klettern abnehmen laut BAG).",
       },
       {
         id: "u-vorsorge",
@@ -976,7 +976,7 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "2 · 6–12 Jahre",
         subtitle: "9-Jahres-Schwelle beachten",
         detail:
-          "6–9 J.: höchstens 30–45 Min. an einzelnen Tagen, kein freies Internet & keine eigene Spielkonsole (< 9 J.). 9–12 J.: höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.",
+          "6–9 J.: höchstens 30–45 Min. an einzelnen Tagen, kein freier Internetzugang & keine eigene Spielkonsole (< 9 J.). 9–12 J.: höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.",
       },
       {
         id: "rolemodel",
@@ -1002,14 +1002,14 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       <g ${hotspot("awmf-screen-bands", 1, sel, "2. Altersstufen 6 bis 12 Jahre mit 9-Jahres-Schwelle", "tone-b")}>
         <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
         ${badge(283, 54, 2, "var(--viz-b)")}
-        <text x="275" y="88" class="svg-sub-tiny">6–9 J.: ≤ 45 Min. (einz. T.)</text>
+        <text x="275" y="88" class="svg-sub-tiny">6–9 J.: ≤ 30–45 Min. einz. T.</text>
         <rect x="275" y="94" width="168" height="12" rx="6" class="svg-track"/>
         <rect x="275" y="94" width="126" height="12" rx="6" fill="var(--viz-b)"/>
-        <text x="275" y="126" class="svg-sub-tiny">9–12 J.: ≤ 60 Min. täglich</text>
+        <text x="275" y="126" class="svg-sub-tiny">9–12 J.: ≤ 45–60 Min. tägl.</text>
         <rect x="275" y="132" width="168" height="12" rx="6" class="svg-track"/>
         <rect x="275" y="132" width="168" height="12" rx="6" class="svg-ok-fill"/>
         <text x="360" y="182" text-anchor="middle" class="svg-label">6–12 Jahre</text>
-        <text x="360" y="201" text-anchor="middle" class="svg-sub">&lt; 9 J. keine Konsole/Netz</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">&lt; 9 J. keine eig. Konsole</text>
       </g>
       <g ${hotspot("awmf-screen-bands", 2, sel, "3. Co-Viewing und Schutz vor elterlicher Technoference", "tone-c")}>
         <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
@@ -1048,9 +1048,9 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "sharenting-law",
         label: "3 · Sharenting",
-        subtitle: "Einwilligung & Schutzgrundsatz",
+        subtitle: "Einwilligung (ab ca. 8 J. gemeinsam) & Schutz",
         detail:
-          "§ 22 KunstUrhG ist eine Einwilligungsnorm (Ausnahmen § 23), kein pauschales Totalverbot — präventiv (SCHAU HIN!) gehören erkennbare oder intime Kinderfotos aber weder in Social Media noch in große Messenger-Statusmeldungen.",
+          "§ 22 KunstUrhG ist eine Einwilligungsnorm (Ausnahmen § 23): Bis etwa 7 Jahre entscheiden Erziehungsberechtigte, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind und Erziehungsberechtigten nötig (SCHAU HIN!). Präventiv gehören erkennbare oder intime Kinderfotos weder in Social Media noch in große Messenger-Statusmeldungen.",
       },
     ],
     renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["media-rules-sharenting"].ariaLabel)}">

@@ -386,6 +386,11 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
   },
   {
+    id: "bioeg-vergiftungsfall",
+    label: "BIÖG — Im Vergiftungsfall handeln (kein Erbrechen auslösen, keine Milch geben)",
+    url: "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+  },
+  {
     id: "bioeg-medien-0-3",
     label: "BIÖG — Umgang mit Medien: 0–3 Jahre",
     url: "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/",
@@ -419,6 +424,11 @@ export const SOURCES: readonly SourceRef[] = [
     id: "bag-vergiftung",
     label: "BAG Mehr Sicherheit für Kinder — Unfälle vermeiden: Vergiftungen bei Kindern",
     url: "https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung",
+  },
+  {
+    id: "bag-spielplatz",
+    label: "BAG Mehr Sicherheit für Kinder — Richtiges Verhalten auf dem Spielplatz (Helm beim Klettern abnehmen)",
+    url: "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
   },
   {
     id: "bfr-giftzentren",
@@ -533,7 +543,7 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "§ 21 Abs. 1a StVO vs. § 21a Abs. 2 StVO",
-    "Gesetzliche Kindersitzpflicht im Pkw für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind (§ 21 Abs. 1a StVO). Davon rechtlich getrennt: Für Fahrräder besteht in Deutschland keine gesetzliche Helmpflicht (§ 21a Abs. 2 StVO gilt für Krafträder), der Fahrradhelm bleibt aber eine dringende Sicherheitsempfehlung.",
+    "Gesetzliche Kindersitzpflicht im regulären Pkw für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind — ohne Kurzstrecken-Ausnahme (enge Satz-2-Ausnahmen gelten für Busse > 3,5 t, Taxis und volle Rückbank ab 3 J.). Für Fahrräder besteht in Deutschland keine gesetzliche Helmpflicht (§ 21a Abs. 2 StVO gilt für Krafträder), der Helm bleibt aber dringende Empfehlung (vor dem Klettern abnehmen, BAG).",
   ],
   [
     "Früherkennung U1–U9, neue U10 & J1",
@@ -545,7 +555,7 @@ export const TERMS: readonly (readonly [string, string])[] = [
   ],
   [
     "Sharenting (§§ 22, 23 KunstUrhG & Schutzgrundsatz)",
-    "Teilen von Kinderbildern in sozialen Netzwerken oder Messenger-Statusmeldungen (SCHAU HIN!). § 22 KunstUrhG ist eine Einwilligungsnorm (mit Ausnahmen in § 23), kein pauschales Totalverbot — getrennt davon schützt der pädagogische Grundsatz Kinder davor, dass erkennbare, intime oder peinliche Bilder online landen.",
+    "Teilen von Kinderbildern in sozialen Netzwerken oder Messenger-Statusmeldungen (SCHAU HIN!). § 22 KunstUrhG ist eine Einwilligungsnorm (Ausnahmen § 23): Bis etwa 7 Jahre entscheiden Erziehungsberechtigte, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind und Erziehungsberechtigten nötig — präventiv gehören erkennbare oder intime Bilder nicht online.",
   ],
   [
     "Alterskennzeichnung (§§ 12, 14 JuSchG)",

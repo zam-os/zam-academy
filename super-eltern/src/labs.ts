@@ -539,7 +539,7 @@ function renderConflictCoregulationLab(
     ${ev.axes
       .map((axis, idx) => {
         const y = 64 + idx * 36;
-        const barW = Math.round((axis.barPercent / 100) * 350);
+        const barW = axis.level === "offen" ? 0 : Math.round((axis.barPercent / 100) * 350);
         const cls =
           axis.level === "stark"
             ? "svg-ok-fill"
@@ -548,7 +548,7 @@ function renderConflictCoregulationLab(
               : "svg-viz-active";
         return `<text x="20" y="${y + 14}" class="svg-tiny">${esc(axis.label)}</text>
           <rect x="220" y="${y + 2}" width="350" height="16" rx="8" class="svg-track"/>
-          <rect x="220" y="${y + 2}" width="${barW}" height="16" rx="8" class="${cls}"/>
+          ${barW > 0 ? `<rect x="220" y="${y + 2}" width="${barW}" height="16" rx="8" class="${cls}"/>` : ""}
           <text x="584" y="${y + 14}" class="svg-sub-tiny" font-weight="600">${esc(axis.level)}</text>`;
       })
       .join("")}
@@ -620,9 +620,15 @@ function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>):
       ? "✓ Risiko &amp; Maßnahme sicher gelöst"
       : ev.statusLevel === "hazard"
         ? "✕ Gefährliche Wahl — Schwerunfall-Risiko nicht entschärft"
-        : csStep1 || csStep2
-          ? `○ ${Number(csStep1) + Number(csStep2)} / 2 gewählt — ${csStep1 ? "Maßnahme wählen" : "Risiko einordnen"}`
-          : "○ Risiko-Stufe und Schutzmaßnahme auswählen";
+        : csStep1 && csStep2
+          ? !ev.riskOk && !ev.actionOk
+            ? "○ 2 / 2 gewählt — Risiko-Stufe &amp; Maßnahme prüfen"
+            : !ev.riskOk
+              ? "○ 2 / 2 gewählt — Risiko-Stufe prüfen"
+              : "○ 2 / 2 gewählt — Maßnahme prüfen"
+          : csStep1 || csStep2
+            ? `○ 1 / 2 gewählt — ${csStep1 ? "Maßnahme wählen" : "Risiko einordnen"}`
+            : "○ Risiko-Stufe und Schutzmaßnahme auswählen";
 
   const svg = `<svg class="lab-svg" viewBox="0 0 690 184" role="img" aria-label="Sicherheits-Prüfstand für ${esc(ev.scene.childLabel)} im Bereich ${esc(ev.scene.domainLabel)}">
     <rect x="0" y="0" width="690" height="184" rx="12" class="svg-canvas"/>
@@ -706,9 +712,15 @@ function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): str
       ? "✓ Leitliniengerecht &amp; altersklar eingeordnet"
       : ev.statusLevel === "hazard"
         ? "✕ Leitplanke verletzt (AWMF S2k / Sharenting)"
-        : maStep1 || maStep2
-          ? `○ ${Number(maStep1) + Number(maStep2)} / 2 gewählt — ${maStep1 ? "nächsten Schritt wählen" : "Einordnung wählen"}`
-          : "○ Einordnung und nächsten Schritt wählen";
+        : maStep1 && maStep2
+          ? !ev.verdictOk && !ev.nextStepOk
+            ? "○ 2 / 2 gewählt — Einordnung &amp; Schritt prüfen"
+            : !ev.verdictOk
+              ? "○ 2 / 2 gewählt — Einordnung prüfen"
+              : "○ 2 / 2 gewählt — nächsten Schritt prüfen"
+          : maStep1 || maStep2
+            ? `○ 1 / 2 gewählt — ${maStep1 ? "nächsten Schritt wählen" : "Einordnung wählen"}`
+            : "○ Einordnung und nächsten Schritt wählen";
 
   const svg = `<svg class="lab-svg" viewBox="0 0 690 198" role="img" aria-label="AWMF-S2k-Altersstufen-Leiste für ${esc(ev.scene.childLabel)}">
     <rect x="0" y="0" width="690" height="198" rx="12" class="svg-canvas"/>
@@ -724,7 +736,7 @@ function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): str
       .join("")}
     <rect x="20" y="106" width="650" height="42" rx="10" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
     <text x="345" y="132" text-anchor="middle" class="svg-small-strong">${maBanner}</text>
-    <text x="20" y="174" class="svg-sub-tiny">Alle Alter: nie zur Beruhigung, Belohnung oder Bestrafung · kein Bildschirm beim Essen · &lt; 9 J. keine Konsole &amp; kein freies Internet</text>
+    <text x="20" y="174" class="svg-sub-tiny">Nie zur Beruhigung/beim Essen/1 Std. vor Schlaf · &lt; 9 J. keine eigene Spielkonsole &amp; kein freier Internetzugang</text>
   </svg>`;
 
   return `<section class="panel lab-panel" data-lab="media-awmf" aria-labelledby="lab-media-title">

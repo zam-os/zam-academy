@@ -341,6 +341,16 @@
       "uri": "https://www.fragfinn.de/",
       "checked": "2026-12-22",
       "label": "fragFINN - die Suchmaschine für Kinder"
+    },
+    {
+      "uri": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+      "checked": "2026-12-22",
+      "label": "Im Vergiftungsfall handeln | kindergesundheit-info.de"
+    },
+    {
+      "uri": "https://www.kindersicherheit.de/kindersicherheit/sicherheitstipps/richtiges-verhalten-auf-dem-spielplatz",
+      "checked": "2026-12-22",
+      "label": "So verhaltet ihr euch richtig auf dem Spielplatz und beugt Unfällen vor | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V."
     }
   ],
   "atoms": [
@@ -902,7 +912,7 @@
           "concept": "Als normale Autonomiephase ab etwa 1,5 Jahren; die Wutausbrüche werden meist im 3. Lebensjahr schwächer und im 4. seltener.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=coregulation-autonomiephase",
           "materiality": "material",
-          "sample_solution": "Fachstellen (NZFH, BIÖG) sprechen von der Autonomiephase: Ab ca. 1,5 Jahren entdeckt das Kind seinen eigenen Willen bei noch unreifer Impulskontrolle; die heftigen Ausbrüche nehmen meist im 3. Lebensjahr ab und werden im 4. Lebensjahr seltener.",
+          "sample_solution": "Das NZFH spricht bewusst von der Autonomiephase (das BIÖG nutzt den Titel Trotzverhalten/Trotzphase und nennt Autonomiephase als weiteren Namen): Ab ca. 1,5 Jahren entdeckt das Kind seinen eigenen Willen bei noch unreifer Impulskontrolle; die heftigen Ausbrüche nehmen meist im 3. Lebensjahr ab und werden im 4. Lebensjahr seltener.",
           "choice_distractors": [
             {
               "text": "Als bewusste Manipulation des Kindes, die schon mit einem Jahr durch konsequentes Ignorieren abtrainiert werden sollte.",
@@ -1194,7 +1204,7 @@
           "concept": "Das konkrete Verhalten klar begrenzen, ohne das Kind pauschal mit einem negativen Stempel abzuwerten.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
           "materiality": "material",
-          "sample_solution": "Die Trennung von Person und Verhalten hält die Grenze klar und bewahrt Selbstwert und Lernbereitschaft; positive Verstärkung für gelungene Einigung wirkt langfristig nachhaltiger (Leijten et al. 2019).",
+          "sample_solution": "Die Trennung von Person und Verhalten hält die Grenze klar und bewahrt Selbstwert und Lernbereitschaft; in der Meta-Analyse von Leijten et al. (2019) gingen sowohl positive Verstärkung als auch klare gewaltfreie Konsequenzen mit stärkeren kurzfristigen Verbesserungen einher (ohne Sondervorteil einzelner Techniken im längeren Follow-up).",
           "choice_distractors": [
             {
               "text": "Mit ironischen Spitznamen die Lage auflockern, damit die Rückmeldung im Alltag nicht zu streng wirkt.",
@@ -1224,7 +1234,7 @@
           "concept": "Eigenes Verhalten konkret benennen, Verantwortung ohne „Aber“-Schuldumkehr übernehmen, kindliches Erleben anerkennen und einen neuen Plan vereinbaren.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=geschwister-konflikte-reparieren",
           "materiality": "material",
-          "sample_solution": "Echte Reparatur nach Tronick et al. (1978) spricht den Vorfall aktiv an, übernimmt ungeteilte Verantwortung für den eigenen Ton (ohne „… aber du hättest schneller sein können“), gibt dem Gefühl des Kindes Raum und klärt eine einfache Struktur fürs nächste Mal.",
+          "sample_solution": "Als pädagogische Praxisempfehlung für ehrliche elterliche Reparatur gilt: den Vorfall aktiv ansprechen, ungeteilte Verantwortung für den eigenen Ton übernehmen (ohne „… aber du hättest schneller sein können“), dem Gefühl des Kindes Raum geben und eine einfache Struktur fürs nächste Mal klären.",
           "choice_distractors": [
             {
               "text": "Sich entschuldigen, aber sofort klarstellen, dass das Kind durch sein Trödeln den Ausbruch selbst ausgelöst hat.",
@@ -2018,7 +2028,7 @@
           "concept": "Am Wickeltisch immer eine Hand am Baby lassen und niemals heiße Getränke mit Kind auf dem Arm tragen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
           "materiality": "material",
-          "sample_solution": "Stürze stehen laut BAG auf Platz 1 der Kinderunfälle (~125 000 Arztbesuche unter 5 J./Jahr); über zwei Drittel der rund 30 000 jährlichen Verbrennungs-/Verbrühungsfälle treffen Kleinkinder (v. a. Heißgetränke, Wasserkocher, Herd). Konkrete bauliche Schutzmaßnahmen (Gitter, Herdschutz, Kabel hinten) wirken laut Cochrane (Kendrick 2012) messbar.",
+          "sample_solution": "Stürze stehen laut BAG auf Platz 1 der Kinderunfälle (~125 000 Arztbesuche unter 5 J./Jahr); bei rund 30 000 jährlichen Verbrennungs- und Verbrühungsfällen treffen mehr als zwei Drittel der Verbrühungsunfälle Kleinkinder, Kinder bis 2 Jahre sind Hochrisikogruppe. Konkrete BAG-Maßnahmen wie Treppengitter, Herdschutz und Kabel nach hinten schützen im Alltag gezielt.",
           "choice_distractors": [
             {
               "text": "Bis ein Baby sich erstmals gedreht hat, genügt ein kurzer Schritt zum Telefon ohne Sicherung am Wickeltisch.",
@@ -2036,18 +2046,18 @@
           "language": "de",
           "tier": "tier2_recall",
           "bloom_level": 2,
-          "question": "Was zeigt der Cochrane-Review von Kendrick et al. (2012) zur Wirksamkeit häuslicher Unfallprävention — und was gilt bei Waschmittel-Caps?",
-          "concept": "Aufklärung schützt am besten mit konkreten baulichen Barrieren; Caps hoch verschließen, im Notfall Giftnotruf.",
+          "question": "Was belegt der Cochrane-Review von Kendrick et al. (2012) zur häuslichen Sicherheitsaufklärung — und was rät das BIÖG bei Vergiftungsverdacht mit Waschmittel-Caps?",
+          "concept": "Häusliche Aufklärung verbessert nachweislich das Sicherheitsverhalten; bei Vergiftungsverdacht 24/7-Giftnotruf anrufen, kein Erbrechen auslösen, keine Milch.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=unfallschutz-wasser-knopfzellen",
           "materiality": "material",
-          "sample_solution": "Kendrick et al. (2012) belegen, dass konkrete Schutzvorrichtungen (z. B. Treppengitter, verschraubte Batteriefächer, Herdschutz, gesicherte Reiniger) Sicherheitspraktiken messbar verbessern — bloßes Ermahnen kleiner Kinder reicht nicht.",
+          "sample_solution": "Kendrick et al. (2012, Cochrane) zeigen robuste Verbesserungen beim Sicherheitsverhalten (z. B. Treppengitter, sichere Heißwassertemperatur, Reiniger/Medikamente außer Reichweite), bei begrenzten Hinweisen („some evidence“) für Verletzungen insgesamt. Für den Notfall rät das BIÖG („Im Vergiftungsfall handeln“): 24/7-Giftnotruf oder 112 wählen, niemals Erbrechen auslösen und keine Milch geben.",
           "choice_distractors": [
             {
-              "text": "Wiederholtes strenges Verbieten ab 18 Monaten ersetzt Treppengitter, Fenstergriffe und verschlossene Reiniger.",
+              "text": "Wiederholtes strenges Verbieten ab 18 Monaten ersetzt Treppengitter und verschlossene Reiniger; im Notfall hilft ein Glas warme Milch.",
               "reason": "Überfordert die Impulskontrolle von Kleinkindern und ignoriert die Cochrane-Evidenz zu Schutzmaßnahmen."
             },
             {
-              "text": "Bunte Waschmittel-Caps sind durch ihre Folie im Mund geschützt und stellen keine akute Vergiftungsgefahr dar.",
+              "text": "Kendrick et al. (2012) bewiesen, dass bunte Waschmittel-Caps durch ihre Folie im Mund geschützt sind und keine Vergiftungsgefahr darstellen.",
               "reason": "Verkennt die hohe Verwechslungs- und Verätzungsgefahr flüssiger Waschmittel-Caps."
             }
           ]
@@ -2086,10 +2096,10 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Bis zu welcher Grenze schreibt § 21 Abs. 1a StVO im Pkw zwingend eine amtlich genehmigte Kinderrückhalteeinrichtung vor?",
-          "concept": "Für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind — ausnahmslos auch auf Kurzstrecken.",
+          "concept": "Für Kinder bis zum vollendeten 12. Lebensjahr unter 150 cm — im regulären Pkw ohne Kurzstrecken-Ausnahme.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
           "materiality": "material",
-          "sample_solution": "Nach § 21 Abs. 1a StVO gilt die Kindersitzpflicht bis zum vollendeten 12. Lebensjahr für alle Kinder unter 150 cm Körpergröße auf gegurteten Sitzen ohne Kurzstrecken-Ausnahme.",
+          "sample_solution": "Nach § 21 Abs. 1a StVO gilt die Kindersitzpflicht bis zum vollendeten 12. Lebensjahr für alle Kinder unter 150 cm auf gegurteten Sitzen — im regulären Pkw ohne Kurzstrecken-Ausnahme. Enge gesetzliche Satz-2-Ausnahmen betreffen nur Kraftomnibusse > 3,5 t, Taxis sowie Kinder ab 3 Jahren auf einer vollen Rückbank, wenn kein weiterer Kindersitz befestigt werden kann.",
           "choice_distractors": [
             {
               "text": "Bis zum 10. Lebensjahr, sofern die Fahrt länger als 2 Kilometer dauert oder über eine Landstraße führt.",
@@ -2103,7 +2113,7 @@
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Für Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind — ausnahmslos auch auf Kurzstrecken.",
+              "Für Kinder bis zum vollendeten 12. Lebensjahr unter 150 cm — im regulären Pkw ohne Kurzstrecken-Ausnahme.",
               "Nur bis zum 6. Lebensjahr oder auf Fahrten außerhalb geschlossener Ortschaften über 50 km/h."
             ],
             "correct_index": 0
@@ -2119,7 +2129,7 @@
           "concept": "Keine gesetzliche Fahrradhelmpflicht in Deutschland, aber dringende Empfehlung — vor dem Klettern abnehmen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
           "materiality": "material",
-          "sample_solution": "§ 21a Abs. 2 StVO betrifft Krafträder und offene Kraftfahrzeuge > 20 km/h, nicht Fahrräder. Dennoch wird ein passender Fahrradhelm dringend empfohlen — auf Klettergeräten jedoch wegen Strangulationsgefahr unbedingt absetzen!",
+          "sample_solution": "§ 21a Abs. 2 StVO betrifft Krafträder und offene Kraftfahrzeuge > 20 km/h, nicht Fahrräder. Dennoch wird ein passender Fahrradhelm dringend empfohlen — auf Klettergeräten jedoch laut BAG („Richtiges Verhalten auf dem Spielplatz“) wegen Strangulationsgefahr unbedingt abnehmen!",
           "choice_distractors": [
             {
               "text": "In Deutschland gilt für Kinder unter 12 Jahren eine gesetzliche Fahrradhelmpflicht mit Bußgeld nach § 21a StVO.",
@@ -2171,7 +2181,7 @@
           "concept": "112 bei Lebensgefahr oder Atemnot, 116 117 bei dringender Hilfe ohne Lebensgefahr, Giftnotruf bei Vergiftungsverdacht.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=verkehr-vorsorge-notfall",
           "materiality": "material",
-          "sample_solution": "Alle drei sind rund um die Uhr (24/7) erreichbar: 112 sofort bei Lebensgefahr, Bewusstlosigkeit, Atemnot, schwerem Unfall oder Schüttelverdacht; 116 117 bei dringender ärztlicher Hilfe ohne Lebensgefahr außerhalb der Praxiszeiten; regionale Giftnotrufzentralen (BfR/BIÖG) bei Vergiftungsverdacht (kein Erbrechen auslösen).",
+          "sample_solution": "Alle drei sind rund um die Uhr (24/7) erreichbar: 112 sofort bei Lebensgefahr, Bewusstlosigkeit, Atemnot, schwerem Unfall oder Schüttelverdacht; 116 117 bei dringender ärztlicher Hilfe ohne Lebensgefahr außerhalb der Praxiszeiten; regionale Giftnotrufzentralen (BfR/BIÖG) bei Vergiftungsverdacht — laut BIÖG („Im Vergiftungsfall handeln“) niemals Erbrechen auslösen und keine Milch geben.",
           "choice_distractors": [
             {
               "text": "Bei Atemnot eines Kleinkinds am Sonntagabend zuerst 116 117 anrufen und nur bei längerer Wartezeit die 112 wählen.",
@@ -2277,10 +2287,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Welchen wichtigen Unterschied zu Sprachentwicklung und Wohlbefinden zeigen Madigan et al. (2020) und Orben & Przybylski (2019)?",
-          "concept": "Unbegleitete Nutzung und Hintergrund-TV korrelieren negativ mit Sprache, Co-Viewing positiv; Effekte bei Älteren sind im Mittel klein.",
+          "concept": "Höhere Bildschirmzeit-Dauer und Hintergrund-TV korrelieren negativ mit Sprache, Co-Viewing positiv; Effekte bei Älteren sind im Mittel klein.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=bildschirmzeit-awmf-vorbild",
           "materiality": "material",
-          "sample_solution": "Die Meta-Analyse von Madigan et al. (2020) trennt schädliche unbegleitete Nutzung/Hintergrund-TV sauber von förderlichem Co-Viewing hochwertiger Inhalte; Orben & Przybylski (2019) warnen vor Paniknarrativen bei älteren Kindern, sodass altersgerechte Begleitung statt Verbotsangst überzeugt.",
+          "sample_solution": "Die Meta-Analyse von Madigan et al. (2020) fand negative Zusammenhänge zwischen höherer Bildschirmzeit-Dauer bzw. Hintergrund-TV und Sprache, aber positive Zusammenhänge bei guten Inhalten und Co-Viewing; Orben & Przybylski (2019) ordnen pauschale Effekte bei Älteren als sehr klein ein.",
           "choice_distractors": [
             {
               "text": "Jede einzelne Minute Kindersendung schadet der kindlichen Sprachentwicklung gleichermaßen, ganz unabhängig von Alter und Begleitung.",
@@ -2378,24 +2388,24 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Wie trennst du beim Sharenting die Rechtslage (§§ 22, 23 KunstUrhG) sauber vom pädagogisch-präventiven Schutzgrundsatz?",
-          "concept": "§ 22 KunstUrhG ist eine Einwilligungsnorm ohne pauschales Totalverbot; präventiv gehören erkennbare Kinderbilder nicht online.",
+          "concept": "§ 22 KunstUrhG ist eine Einwilligungsnorm; ab ca. 8 Jahren ist meist die Zustimmung von Kind und Eltern nötig, präventiv Fotos besser nicht online stellen.",
           "source_link": "https://academy.zam-os.org/super-eltern/#lesson=medienregeln-sharenting-schutz",
           "materiality": "material",
-          "sample_solution": "Nach § 22 KunstUrhG dürfen Bildnisse nur mit Einwilligung verbreitet werden (mit eng begrenzten Ausnahmen in § 23, begrenzt durch berechtigte Interessen). Bei eigenen Kindern entscheiden Sorgeberechtigte treuhänderisch und beziehen das Kind zunehmend ein; präventiv raten SCHAU HIN! und klicksafe zum Verzicht auf erkennbare/intime Kinderfotos online.",
+          "sample_solution": "Nach § 22 KunstUrhG dürfen Bildnisse nur mit Einwilligung verbreitet werden (Ausnahmen § 23, begrenzt durch berechtigte Interessen). Laut SCHAU HIN! entscheiden bis etwa 7 Jahre die Erziehungsberechtigten, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind UND Erziehungsberechtigten nötig; präventiv gehören erkennbare oder intime Kinderbilder nicht online.",
           "choice_distractors": [
             {
-              "text": "Solange Kinder unter 14 Jahren sind, dürfen Fotos fremder Kita-Kinder ohne Zustimmung ihrer Eltern online gepostet werden.",
+              "text": "Bis zum 14. Geburtstag entscheiden Eltern allein über fremde wie eigene Kinderfotos, und § 22 KunstUrhG gilt nur für gewerbliche Werbung.",
               "reason": "Verletzt direkt das Einwilligungserfordernis nach § 22 KunstUrhG für fremde Kinder."
             },
             {
-              "text": "Weil § 22 KunstUrhG kein Totalverbot enthält, bestehen beim öffentlichen Posten von Planschbecken-Fotos keine Schutzrisiken.",
+              "text": "Weil § 22 KunstUrhG kein Totalverbot enthält, brauchen Fotos von 9-Jährigen im öffentlichen Feed weder die Zustimmung des Kindes noch Schutzregeln.",
               "reason": "Verwechselt rechtliche Mindestgrenze mit dem pädagogisch-präventiven Schutz vor Missbrauch und Kontrollverlust."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "§ 22 KunstUrhG ist eine Einwilligungsnorm ohne pauschales Totalverbot; präventiv gehören erkennbare Kinderbilder nicht online.",
+              "§ 22 KunstUrhG ist eine Einwilligungsnorm; ab ca. 8 Jahren ist meist die Zustimmung von Kind und Eltern nötig, präventiv Fotos besser nicht online stellen.",
               "§ 22 KunstUrhG verbietet Eltern jedes Foto ihrer eigenen Kinder absolut, erlaubt aber Fotos fremder Kinder im Messenger-Status."
             ],
             "correct_index": 0

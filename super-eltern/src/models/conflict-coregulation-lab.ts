@@ -2,6 +2,7 @@ export type ConflictActionId =
   | "unselected"
   | "co-regulate-hold-boundary"
   | "nzfh-safe-pause-24-7"
+  | "moderate-sibling-conflict"
   | "repair-own-outburst"
   | "give-in-no-boundary"
   | "call-daytime-hotline-at-2am"
@@ -53,8 +54,15 @@ export const CONFLICT_ACTIONS: readonly ConflictActionOption[] = [
     violatesSafety: false,
   },
   {
+    id: "moderate-sibling-conflict",
+    label:
+      "Körperliche Sicherheit herstellen („Stopp — geschubst wird nicht“), beide Gefühle spiegeln & gemeinsam eine Wiedergutmachung suchen",
+    violatesSafety: false,
+  },
+  {
     id: "repair-own-outburst",
-    label: "Eigene Ungeduld ehrlich benennen, ohne Schuldumkehr reparieren & Streit fair moderieren",
+    label:
+      "Eigene Ungeduld ehrlich benennen, ohne „Aber“-Schuldumkehr Verantwortung übernehmen & gemeinsam neuen Plan vereinbaren",
     violatesSafety: false,
   },
   {
@@ -88,7 +96,7 @@ export const CONFLICT_AFTERCARE: readonly ConflictAftercareOption[] = [
   {
     id: "calm-debrief-or-repair",
     label:
-      "Erst nach der Beruhigung kurz besprechen bzw. gemeinsam lösen (bei nächtlicher Schreibelastung am nächsten Tag Frühe Hilfen / Schreiambulanz einbinden)",
+      "Erst nach der Beruhigung kurz besprechen bzw. gemeinsam lösen (bei nächtlicher Belastung durch Babyschreien am nächsten Tag Frühe Hilfen / Schreiambulanz einbinden)",
     violatesSafety: false,
   },
   {
@@ -115,7 +123,7 @@ export const CONFLICT_SCENES: readonly ConflictScene[] = [
     expectedAction: "co-regulate-hold-boundary",
     expectedAftercare: "calm-debrief-or-repair",
     developmentalContext:
-      "Autonomiephase (ab ca. 1,5 Jahren, NZFH/BIÖG): Starke Frustration überfordert die noch winzige präfrontale Impulsbremse. Wut ist kein gezieltes Ärgern.",
+      "Autonomiephase (ab ca. 1,5 Jahren, NZFH): Starke Frustration überfordert die noch winzige präfrontale Impulsbremse. Wut ist kein gezieltes Ärgern.",
     legalSafetyNote:
       "Wärme und klare Grenze (autoritative Führung, Pinquart 2017a/b) ohne Beschämung oder Gewalt (§ 1631 Abs. 2 BGB).",
   },
@@ -156,13 +164,13 @@ export const CONFLICT_SCENES: readonly ConflictScene[] = [
     category: "repair-conflict",
     timeHint: "16:20 Uhr · Wohnzimmer",
     situation:
-      "Mika wirft versehentlich Linas sorgfältig gebaute Bahn um. Lina schubst Mika wütend; beide weinen laut. Wer „Schuld“ hat, scheint zuerst offensichtlich.",
-    expectedAction: "repair-own-outburst",
+      "Mika wirft versehentlich Linas sorgfältig gebaute Bahn um. Lina schubst Mika wütend; beide weinen laut. Alex geht ruhig dazwischen.",
+    expectedAction: "moderate-sibling-conflict",
     expectedAftercare: "calm-debrief-or-repair",
     developmentalContext:
-      "Statt Richter zu spielen oder Etiketten („immer bist du so grob“) zu verteilen, schützt das Erwachsene zuerst die körperliche Sicherheit, spiegelt beide Gefühle und moderiert dann eine Wiedergutmachung.",
+      "Statt Richter zu spielen oder Etiketten („immer bist du so grob“) zu verteilen, sichert Alex zuerst beide Körper, spiegelt beide Gefühle und moderiert dann eine Wiedergutmachung.",
     legalSafetyNote:
-      "Körperliche Grenze klar benennen („Schubsen geht nicht“), beide Kinder ohne Beschämung begleiten (Eisenberg 1998; Leijten 2019).",
+      "Körperliche Grenze klar benennen („Schubsen geht nicht“), beide Kinder ohne Beschämung begleiten (§ 1631 Abs. 2 BGB).",
   },
   {
     id: "lina-7j-vergessene-mappe",
@@ -175,7 +183,7 @@ export const CONFLICT_SCENES: readonly ConflictScene[] = [
     expectedAction: "repair-own-outburst",
     expectedAftercare: "calm-debrief-or-repair",
     developmentalContext:
-      "Nach Tronick et al. (1978) sind Missverständnisse und Stress-Brüche unvermeidlich. Ehrliche elterliche Reparatur („Es tut mir leid, dass ich geschrien habe — mein Stress war nicht deine Schuld“) stärkt Vertrauen und lehrt Konfliktkultur.",
+      "Pädagogische Reparaturpraxis: Ehrliche elterliche Verantwortung („Es tut mir leid, dass ich geschrien habe — mein Stress war nicht deine Schuld“) stellt Vertrauen wieder her und zeigt Kindern konstruktive Konfliktkultur.",
     legalSafetyNote:
       "Verantwortung für den eigenen Ton liegt bei den Erwachsenen — ohne „Du hast mich ja so wütend gemacht“.",
   },
@@ -238,7 +246,7 @@ export const CONFLICT_LAB_INITIAL: ConflictLabState = {
   aftercareStep: "unselected",
 };
 
-export type QualitativeLevel = "stark" | "stabil" | "geschwächt" | "verletzt";
+export type QualitativeLevel = "offen" | "stark" | "stabil" | "geschwächt" | "verletzt";
 
 export interface ConflictQualitativeAxis {
   readonly label: string;
@@ -304,9 +312,13 @@ export function evaluateConflictLab(state: ConflictLabState): ConflictEvaluation
       notes.push(
         "Bei akutem Kontrollverlust um 2 Uhr nachts am schreienden Baby greift zuerst die vollständige NZFH-Notfallkette (sicher ablegen, kurz Raum verlassen, durchatmen, alle paar Min. nachschauen, reale 24/7-Hilfe holen).",
       );
-    } else if (scene.category === "repair-conflict") {
+    } else if (scene.id === "mika-lina-geschwisterstreit") {
       notes.push(
-        "In dieser Situation steht ehrliche Beziehungsreparatur bzw. neutrale Konfliktmoderation ohne Schuldumkehr im Mittelpunkt.",
+        "Hier streiten zwei Kinder handgreiflich (kein Elternteil war ungeduldig): Wähle die gezielte Geschwister-Moderation (körperlich schützen, beide Gefühle spiegeln, gemeinsame Wiedergutmachung).",
+      );
+    } else if (scene.id === "lina-7j-vergessene-mappe") {
+      notes.push(
+        "Hier ist Sam selbst laut geworden — im Mittelpunkt steht jetzt eine ehrliche elterliche Reparatur ohne „Aber“-Schuldumkehr.",
       );
     } else {
       notes.push(
@@ -334,40 +346,52 @@ export function evaluateConflictLab(state: ConflictLabState): ConflictEvaluation
       ? "ok"
       : "caution";
 
-  // Qualitative effect bars (explicitly NO parent score!)
-  const axes: ConflictQualitativeAxis[] = safetyViolation
+  const nothingChosen =
+    state.immediateAction === "unselected" && state.aftercareStep === "unselected";
+
+  // Qualitative effect bars (empty before first choice; explicitly NO parent score!)
+  const axes: ConflictQualitativeAxis[] = nothingChosen
     ? [
-        { label: "Bindungssicherheit", level: "verletzt", barPercent: 16 },
-        { label: "Klarheit der Grenze", level: "geschwächt", barPercent: 30 },
-        { label: "Co-Regulation", level: "verletzt", barPercent: 12 },
-        { label: "Gewaltfreiheit (§ 1631 BGB)", level: "verletzt", barPercent: 10 },
+        { label: "Bindungssicherheit", level: "offen", barPercent: 0 },
+        { label: "Klarheit der Grenze", level: "offen", barPercent: 0 },
+        { label: "Co-Regulation", level: "offen", barPercent: 0 },
+        { label: "Gewaltfreiheit (§ 1631 BGB)", level: "offen", barPercent: 0 },
       ]
-    : allOk
+    : safetyViolation
       ? [
-          { label: "Bindungssicherheit", level: "stark", barPercent: 92 },
-          { label: "Klarheit der Grenze", level: "stark", barPercent: 90 },
-          { label: "Co-Regulation", level: "stark", barPercent: 92 },
-          { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stark", barPercent: 96 },
+          { label: "Bindungssicherheit", level: "verletzt", barPercent: 16 },
+          { label: "Klarheit der Grenze", level: "geschwächt", barPercent: 30 },
+          { label: "Co-Regulation", level: "verletzt", barPercent: 12 },
+          { label: "Gewaltfreiheit (§ 1631 BGB)", level: "verletzt", barPercent: 10 },
         ]
-      : state.immediateAction === "give-in-no-boundary"
+      : allOk
         ? [
-            { label: "Bindungssicherheit", level: "stabil", barPercent: 60 },
-            { label: "Klarheit der Grenze", level: "geschwächt", barPercent: 22 },
-            { label: "Co-Regulation", level: "geschwächt", barPercent: 40 },
-            { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stabil", barPercent: 86 },
+            { label: "Bindungssicherheit", level: "stark", barPercent: 92 },
+            { label: "Klarheit der Grenze", level: "stark", barPercent: 90 },
+            { label: "Co-Regulation", level: "stark", barPercent: 92 },
+            { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stark", barPercent: 96 },
           ]
-        : [
-            { label: "Bindungssicherheit", level: "stabil", barPercent: 55 },
-            { label: "Klarheit der Grenze", level: "stabil", barPercent: 55 },
-            { label: "Co-Regulation", level: "geschwächt", barPercent: 45 },
-            { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stabil", barPercent: 86 },
-          ];
+        : state.immediateAction === "give-in-no-boundary"
+          ? [
+              { label: "Bindungssicherheit", level: "stabil", barPercent: 60 },
+              { label: "Klarheit der Grenze", level: "geschwächt", barPercent: 22 },
+              { label: "Co-Regulation", level: "geschwächt", barPercent: 40 },
+              { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stabil", barPercent: 86 },
+            ]
+          : [
+              { label: "Bindungssicherheit", level: "stabil", barPercent: 55 },
+              { label: "Klarheit der Grenze", level: "stabil", barPercent: 55 },
+              { label: "Co-Regulation", level: "geschwächt", barPercent: 45 },
+              { label: "Gewaltfreiheit (§ 1631 BGB)", level: "stabil", barPercent: 86 },
+            ];
 
   const summary = safetyViolation
     ? "✕ Sicherheits- oder Gewaltfreiheitsgrenze verletzt (§ 1631 Abs. 2 BGB / NZFH-Schutzregel)."
     : allOk
       ? `✓ Tragfähige Co-Regulation für ${scene.childLabel}: ${scene.developmentalContext}`
-      : "Noch nicht rund — prüfe die Hinweise zur Entwicklungs- und Erreichbarkeitsrealität.";
+      : nothingChosen
+        ? "Wähle eine unmittelbare Reaktion und den nächsten Schritt, um die Einordnung zu sehen."
+        : "Noch nicht rund — prüfe die Hinweise zur Entwicklungs- und Erreichbarkeitsrealität.";
 
   const goals = [
     {
@@ -385,7 +409,7 @@ export function evaluateConflictLab(state: ConflictLabState): ConflictEvaluation
     {
       id: "coreg-repair",
       label:
-        "Geschwisterstreit oder einen eigenen Laut-Moment (Lina / Sam) ohne Beschämung und mit ehrlicher Beziehungsreparatur klären.",
+        "Geschwisterstreit fair moderieren ODER einen eigenen Laut-Moment (Lina / Sam) ohne Beschämung und mit ehrlicher Beziehungsreparatur klären.",
       done: allOk && scene.category === "repair-conflict",
     },
   ] as const;

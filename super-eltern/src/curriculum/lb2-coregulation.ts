@@ -9,9 +9,9 @@ export const LB2_LESSONS: readonly Lesson[] = [
     intro:
       "Mika (2 Jahre) wirft sich an der Supermarktkasse schreiend auf den Boden, weil das bunte Päckchen nicht in den Wagen wandert. Für erschöpfte Eltern wirkt das leicht wie gezielter „Trotz“. Entwicklungspsychologie und NZFH zeichnen ein anderes Bild: Kinder lernen Selbstregulation erst durch ruhige Co-Regulation mit Erwachsenen.",
     paragraphs: [
-      "Fachstellen wie das Nationale Zentrum Frühe Hilfen (NZFH) und das BIÖG sprechen statt von der „Trotzphase“ heute bewusst von der Autonomiephase. Ab etwa eineinhalb Jahren entdecken Kinder ihren eigenen Willen und stoßen dabei ständig an ihre eigenen Grenzen und an die Grenzen der Erwachsenenwelt. Weil der präfrontale Kortex erst sehr langsam reift, schießt Frustration ungefiltert in den ganzen Körper. Laut NZFH werden die heftigen Wutausbrüche in der Regel im dritten Lebensjahr schwächer und im vierten Lebensjahr seltener.",
-      "Kinder können sich in einem akuten Gefühlssturm noch nicht allein beruhigen — sie leihen sich das ruhige Nervensystem einer verlässlichen Bezugsperson (Co-Regulation). In klassischen Forschungsprogrammen zur Emotionssozialisation zeigten Eisenberg, Cumberland und Spinrad (1998) sowie Gottman, Katz und Hooven (1996, Emotion Coaching), dass gefühlsbenennende, unterstützende Reaktionen langfristig bessere Emotionsregulation und höhere soziale Kompetenz fördern als abwertendes Beschämen, Bestrafen oder hilfloses Überreagieren.",
-      "Co-Regulation bedeutet ausdrücklich nicht, jede Grenze aufzugeben. Der Kern folgt drei ruhigen Schritten: 1) Sicherheit sichern und selbst einmal tief ausatmen, 2) das Gefühl kurz und echt spiegeln („Du bist richtig wütend, weil du das Päckchen wolltest“) und gleichzeitig die klare Grenze ruhig halten („Heute nehmen wir es nicht mit“), 3) erst nach dem Abklingen des Sturms kurz besprechen oder eine kleine Wahl im Rahmen anbieten. Lange moralische Vorträge mitten im Wutanfall prallen neurobiologisch ab.",
+      "Das Nationale Zentrum Frühe Hilfen (NZFH) spricht statt von der „Trotzphase“ heute bewusst von der Autonomiephase (das BIÖG nutzt den Begriff „Trotzverhalten“ bzw. „Trotzphase“ und nennt „Autonomiephase“ als weiteren Namen). Ab etwa eineinhalb Jahren entdecken Kinder ihren eigenen Willen und stoßen dabei ständig an ihre eigenen Grenzen und an die Grenzen der Erwachsenenwelt. Weil der präfrontale Kortex erst sehr langsam reift, schießt Frustration ungefiltert in den ganzen Körper. Laut NZFH werden die heftigen Wutausbrüche in der Regel im dritten Lebensjahr schwächer und im vierten Lebensjahr seltener.",
+      "Kinder können sich in einem akuten Gefühlssturm noch nicht allein beruhigen — sie leihen sich das ruhige Nervensystem einer verlässlichen Bezugsperson (Co-Regulation). Forschungsübersichten zur Emotionssozialisation (Eisenberg, Cumberland & Spinrad 1998; Gottman, Katz & Hooven 1996, Emotion Coaching) berichten — überwiegend auf Basis korrelativer Befunde mit möglichen wechselseitigen Effekten — günstige Zusammenhänge zwischen gefühlsbenennender, unterstützender Begleitung und kindlicher Emotionsregulation sowie Sozialkompetenz, während abwertende oder strafende Reaktionen ungünstiger ausfallen.",
+      "Co-Regulation bedeutet ausdrücklich nicht, jede Grenze aufzugeben. Der Kern folgt drei ruhigen Schritten: 1) Sicherheit sichern und selbst einmal tief ausatmen, 2) das Gefühl kurz und echt spiegeln („Du bist richtig wütend, weil du das Päckchen wolltest“) und gleichzeitig die klare Grenze ruhig halten („Heute nehmen wir es nicht mit“), 3) erst nach dem Abklingen des Sturms kurz besprechen oder eine kleine Wahl im Rahmen anbieten. Lange moralische Vorträge mitten im Wutanfall prallen neurobiologisch ab. Gut zu wissen bei den verlinkten Fachportalen: Das NZFH rät ergänzend zu Ablenkung, kleinen Kompromissen („noch einmal rutschen“) und möglichst wenigen, wirklich wichtigen Grenzen; das BIÖG empfiehlt, dem Ausbruch selbst nach Sicherung der Lage möglichst wenig zusätzliche Aufmerksamkeit zu schenken — beides zielt auf ruhiges, gewaltfreies Deeskalieren ohne Machtkampf.",
       "Gerade abends — etwa wenn alleinerziehende Kim nach der Arbeit mit Noah (3 Jahre) ums Zähneputzen ringt — sind die Energiereserven von Kind und Erwachsenem gleichermaßen leer. Vorhersehbare Übergänge (5-Minuten-Ankündigung vor dem Spielplatz-Abschied), Humor oder eine kleine Wahl innerhalb der festen Regel („Putzt erst das Krokodil oder erst der Bär?“) sparen enorme Reibung, ohne den verlässlichen Rahmen zu verlieren.",
       "Wenn Eltern merken, dass sie selbst am Rand der Erschöpfung stehen — besonders nachts bei untröstlichem Babyschreien —, ist Selbstschutz zugleich Kinderschutz: Erst die eigene Anspannung senken (NZFH-Atempause, reale 24/7-Hilfe wie Partner, TelefonSeelsorge 0800 111 0 111 oder 116 117), statt im Affekt laut oder grob zu werden.",
     ],
@@ -133,7 +133,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
       "Gewaltfreie Grenzen schützen außerdem die kindliche Selbstbestimmung über den eigenen Körper: Kinder lernen von klein auf, dass auch Erwachsene ihre körperlichen Grenzen respektieren — etwa bei Küsschen, Kitzeln oder Umarmungen. Wer klare Grenzen ohne körperlichen Druck oder Beschämung vorlebt, gibt Kindern ein stabiles Modell dafür mit, selbst „Stopp“ zu sagen.",
     ],
     takeaway:
-      "Autoritative Führung verbindet Wärme mit klarer, verlässlicher Struktur (Pinquart 2017a/b). Körperliche Bestrafungen und seelische Verletzungen sind nach § 1631 Abs. 2 BGB unzulässig und empirisch schädlich (Gershoff 2016; Heilmann 2021); bei Schreibelastung schützt die NZFH-Notfallkette Leben.",
+      "Autoritative Führung verbindet Wärme mit klarer, verlässlicher Struktur (Pinquart 2017a/b). Körperliche Bestrafungen und seelische Verletzungen sind nach § 1631 Abs. 2 BGB unzulässig und empirisch schädlich (Gershoff 2016; Heilmann 2021); bei akuter Belastung durch Babyschreien schützt die NZFH-Notfallkette Leben.",
     safetyNote: {
       title: "Absolutes Gewaltverbot (§ 1631 Abs. 2 BGB) & NZFH-Schütteltrauma-Schutz",
       body: "Ein „Klaps“, grobes Rütteln, Anschreien mit Abwertung oder Liebesentzug sind keine Erziehungsmittel, sondern verletzen § 1631 Abs. 2 BGB. Niemals ein Baby schütteln — bei drohendem Kontrollverlust sofort sicher ablegen, kurz den Raum verlassen, tief durchatmen, alle paar Minuten nachschauen, Hilfe holen (24/7: TelefonSeelsorge 0800 111 0 111, 116 117; bei Verdacht auf Schütteln sofort Kinderklinik / 112). Bei häuslicher Gewalt: 116 016 (Frauen, 24/7) oder 0800 1239900 (Männer, Beratungszeiten).",
@@ -167,25 +167,25 @@ export const LB2_LESSONS: readonly Lesson[] = [
           text: "„Ich sehe, dass du weiterspielen willst. Die Sanduhr ist abgelaufen — wir räumen jetzt gemeinsam die drei Autos ein.“",
           target: 0,
           feedback:
-            "Richtig: Anerkennung des Wunsches (Wärme) kombiniert mit klarer, ruhig durchgesetzter Regel (Struktur).",
+            "Anerkennung des Wunsches (Wärme) kombiniert mit klarer, ruhig durchgesetzter Regel (Struktur).",
         },
         {
           text: "„Wenn du das noch einmal anfasst, setzt es was — und ab auf dein Zimmer, bis du gehorchst!“",
           target: 1,
           feedback:
-            "Richtig: Drohung mit körperlicher Strafe und harter Kontrolle — unvereinbar mit § 1631 Abs. 2 BGB und ohne nachhaltiges Lernen.",
+            "Drohung mit körperlicher Strafe und harter Kontrolle — unvereinbar mit § 1631 Abs. 2 BGB und ohne nachhaltiges Lernen.",
         },
         {
           text: "„Ach, dann iss die Schokolade eben vor dem Abendessen und bleib auf, solange du willst — ich habe keine Kraft für Diskussionen.“",
           target: 2,
           feedback:
-            "Richtig: Permissive Grenzenlosigkeit verweigert dem Kind Orientierung und verlässlichen Rhythmus.",
+            "Permissive Grenzenlosigkeit verweigert dem Kind Orientierung und verlässlichen Rhythmus.",
         },
         {
           text: "„Wenn du so frech bist, hat Mama dich nicht mehr lieb — schäm dich, was sollen die Nachbarn denken!“",
           target: 3,
           feedback:
-            "Richtig: Liebesentzug und Beschämung gehören zur psychologischen Kontrolle — nach Pinquart (2017a/b) besonders ungünstig und nach § 1631 Abs. 2 BGB eine seelische Verletzung.",
+            "Liebesentzug und Beschämung gehören zur psychologischen Kontrolle — nach Pinquart (2017a/b) besonders ungünstig und nach § 1631 Abs. 2 BGB eine seelische Verletzung.",
         },
       ],
     },
@@ -249,13 +249,13 @@ export const LB2_LESSONS: readonly Lesson[] = [
       "Mika (3 Jahre) stößt versehentlich Linas (7 Jahre) großen Baustein-Bahnhof um, Lina schubst zurück — und am nächsten Morgen verliert Sam selbst im Flur die Nerven und schreit Lina an. Beides gehört zum echten Familienalltag. Entscheidend ist nicht ein konfliktfreies Ideal, sondern wie Fairplay und Reparatur gelingen.",
     paragraphs: [
       "Im Geschwister- und Spielstreit verfallen Erwachsene oft reflexhaft in die Richterrolle („Wer hat angefangen? Sag sofort Entschuldigung!“). Häufig verschärft genau diese Schuldsuche die Rivalität, weil das ältere Kind sich abgestempelt und das jüngere sich unverstanden fühlt. Tragfähige Konfliktmoderation folgt einer ruhigen Reihenfolge: Zuerst körperliche Sicherheit herstellen („Stopp — geschubst wird nicht“), dann knapp und beschämungsfrei beschreiben, was passiert ist, beide Gefühle kurz spiegeln und anschließend gemeinsam eine konkrete Lösung oder Wiedergutmachung suchen.",
-      "Erzwungene Floskeln („Sag sofort Entschuldigung!“) lehren Kinder selten echtes Mitgefühl — im Gegenteil wirken sie oft wie eine bloße Unterwerfungsformel. Wirksamer ist tätige Wiedergutmachung, sobald beide ruhiger sind: ein kühles Tuch holen, beim Wiederaufbauen helfen oder gemeinsam überlegen, wie das nächste Bauwerk geschützt werden kann (z. B. auf dem Tisch statt mitten im Laufweg). Positive Verstärkung für gelungene Einigung wirkt laut Meta-Analyse (Leijten et al. 2019) nachhaltiger als bloße Sanktionen.",
-      "Genauso unvermeidlich sind Momente, in denen Eltern selbst laut, unfair oder sarkastisch werden. Schon das klassische Still-Face-Paradigma (Tronick et al. 1978) und die moderne Bindungsforschung zeigen, dass menschliche Beziehungen durch fortlaufende Zyklen aus Abstimmung, Bruch und Reparatur wachsen. Kinder profitieren enorm, wenn sie erleben, dass auch Erwachsene Fehler eingestehen und Verantwortung übernehmen.",
-      "Eine ehrliche elterliche Reparatur besteht aus vier klaren Bausteinen: 1) Konkret benennen, was nicht in Ordnung war („Ich habe dich heute Morgen im Flur angeschrien“), 2) volle Verantwortung übernehmen ohne „Aber“-Schuldumkehr (nicht: „… aber du hättest deine Mappe ja suchen können“!), 3) das kindliche Erleben anerkennen („Das war erschreckend und unfair für dich“) und 4) einen konkreten Vorsatz fürs nächste Mal vereinbaren („Wir legen die Mappe abends zusammen an die Tür, und ich atme erst durch, bevor ich rede“).",
+      "Erzwungene Floskeln („Sag sofort Entschuldigung!“) lehren Kinder selten echtes Mitgefühl — im Gegenteil wirken sie oft wie eine bloße Unterwerfungsformel. Im Alltag bewährt sich tätige Wiedergutmachung, sobald beide ruhiger sind: ein kühles Tuch holen, beim Wiederaufbauen helfen oder gemeinsam überlegen, wie das nächste Bauwerk geschützt werden kann (z. B. auf dem Tisch statt mitten im Laufweg). In der Meta-Analyse wirksamer Elterntrainings-Komponenten (Leijten et al. 2019; Fokus auf kindliches Problemverhalten, nicht speziell Geschwisterstreit) gingen sowohl positive Verstärkung (Lob) als auch klare, gewaltfreie natürliche und logische Konsequenzen mit stärkeren kurzfristigen Verbesserungen einher — während im längeren Follow-up keine einzelne Technik einen Sondervorteil zeigte.",
+      "Genauso unvermeidlich sind Momente, in denen Eltern selbst laut, unfair oder sarkastisch werden. Schon frühe Interaktionsforschung im Säuglingsalter (etwa das Still-Face-Experiment von Tronick et al. 1978 zu widersprüchlichen Signalen und Wiederabstimmung im Gegenüber) lenkte den Blick darauf, dass Interaktionen ständig kurz abreißen und wieder angeknüpft werden. Für den Alltag mit älteren Kindern leitet die Familienpädagogik daraus eine hilfreiche Praxisempfehlung ab: Kinder profitieren im Miteinander davon, wenn Erwachsene Fehler offen eingestehen und Verantwortung übernehmen.",
+      "Als pädagogische Praxisempfehlung für eine ehrliche elterliche Reparatur haben sich vier klare Bausteine bewährt: 1) Konkret benennen, was nicht in Ordnung war („Ich habe dich heute Morgen im Flur angeschrien“), 2) volle Verantwortung übernehmen ohne „Aber“-Schuldumkehr (nicht: „… aber du hättest deine Mappe ja suchen können“!), 3) das kindliche Erleben anerkennen („Das war erschreckend und unfair für dich“) und 4) einen konkreten Vorsatz fürs nächste Mal vereinbaren („Wir legen die Mappe abends zusammen an die Tür, und ich atme erst durch, bevor ich rede“).",
       "Ohne Beschämung zu führen heißt auch, dauerhafte Rollen-Etiketten zu vermeiden („der wilde Chaot“, „die kleine Zicke“). Sprache trennt immer Verhalten von Person: Das Schubsen ist tabu — das Kind bleibt geliebt und handlungsfähig.",
     ],
     takeaway:
-      "Bei Kinderstreit schützt Moderation (Sicherheit → beide Gefühle spiegeln → gemeinsame Lösung) besser als die Richterrolle. Nach eigenen Ausrutschern heilt eine ehrliche Reparatur ohne Schuldumkehr die Beziehung (Tronick 1978).",
+      "Bei Kinderstreit schützt Moderation (Sicherheit → beide Gefühle spiegeln → gemeinsame Lösung) besser als die Richterrolle. Nach eigenen Ausrutschern hilft als pädagogische Praxisempfehlung eine ehrliche Reparatur ohne Schuldumkehr.",
     safetyNote: {
       title: "Schutz vor Beschämung & Eskalation im Konflikt",
       body: "Abwertende Etiketten, Spott oder demonstratives Anschweigen verletzen Kinder nachhaltig (§ 1631 Abs. 2 BGB). Wenn Familienkonflikte dauerhaft eskalieren oder sich verhärten, helfen kostenfreie und vertrauliche Stellen wie das Elterntelefon (0800 111 0 550, Tageszeiten) oder örtliche Erziehungs- und Familienberatungsstellen.",
@@ -326,12 +326,12 @@ export const LB2_LESSONS: readonly Lesson[] = [
         prompt:
           "Transfer-Fall: Nach einer extrem kurzen Nacht blafft Kim ihren Sohn Noah (4 Jahre) wegen verschütteter Milch an („Nie passt du auf!“). Am Nachmittag möchte sie sauber reparieren. Schreibe ihren konkreten Gesprächseinstieg und begründe kurz, warum ehrliche Reparatur die elterliche Autorität nicht schwächt.",
         hints: [
-          "Integriere alle vier Reparaturbausteine (konkret benennen, Verantwortung ohne „Aber“, Gefühl anerkennen, praktischer Blick nach vorn).",
-          "Verweise auf Tronick et al. (1978): Beziehungen leben von Reparatur statt Perfektion.",
+          "Integriere alle vier pädagogischen Reparaturbausteine (konkret benennen, Verantwortung ohne „Aber“, Gefühl anerkennen, praktischer Blick nach vorn).",
+          "Unterscheide ehrliche Fehlerverantwortung klar von Autoritätsverlust.",
           "Erkläre, was Noah dadurch als Modell für eigene Fehler lernt.",
         ],
         model:
-          "Kim setzt sich am Nachmittag zu Noah: „Noah, ich möchte noch etwas von heute Morgen klären. Ich habe dich angefahren, als die Milch umgekippt ist, und das war nicht fair. Ich war sehr müde, aber anschreien darf ich dich nicht — das hat dich bestimmt erschreckt. Wenn etwas umkippt, holen wir einfach zusammen ein Tuch.“ Diese Reparatur schwächt Kims Führung nicht, sondern stärkt sie: Nach Tronick et al. (1978) wächst Bindungssicherheit gerade über verlässliches Wiederanknüpfen. Gleichzeitig erlebt Noah ein starkes Vorbild dafür, wie man zu eigenen Fehlern steht, ohne jemanden abzuwerten.",
+          "Kim setzt sich am Nachmittag zu Noah: „Noah, ich möchte noch etwas von heute Morgen klären. Ich habe dich angefahren, als die Milch umgekippt ist, und das war nicht fair. Ich war sehr müde, aber anschreien darf ich dich nicht — das hat dich bestimmt erschreckt. Wenn etwas umkippt, holen wir einfach zusammen ein Tuch.“ Diese pädagogische Reparatur schwächt Kims Führung nicht, sondern stärkt Verlässlichkeit und Vertrauen im Alltag: Noah erlebt ein klares Vorbild dafür, wie man zu eigenen Fehlern steht, ohne jemanden abzuwerten.",
         criteria: [
           "Der Gesprächseinstieg übernimmt volle Verantwortung ohne verstecktes „Aber“.",
           "Die Formulierung erkennt Noahs Erleben an und nennt eine einfache nächste Praxis.",
@@ -391,25 +391,25 @@ export const LB2_LESSONS: readonly Lesson[] = [
           text: "Alex löst die knifflige Bastel-Faltung komplett für Lina (7 J.), bevor sie selbst einen zweiten Versuch macht.",
           target: 0,
           feedback:
-            "Richtig: Sofortiges Abnehmen verhindert die eigene Erfolgserfahrung und fördert rasches Aufgeben.",
+            "Sofortiges Abnehmen verhindert die eigene Erfolgserfahrung und fördert rasches Aufgeben.",
         },
         {
           text: "Sam faltet eine Muster-Ecke vor, benennt den Trick und lässt Lina die anderen drei Ecken selbst falten.",
           target: 1,
           feedback:
-            "Richtig: Vormachen am ersten Schritt und selbstständiges Umsetzen der nächsten Schritte ist klassisches Scaffolding.",
+            "Vormachen am ersten Schritt und selbstständiges Umsetzen der nächsten Schritte ist klassisches Scaffolding.",
         },
         {
           text: "Mika (2 J.) scheitert an der schweren Trinkflasche; niemand hilft, mit dem Kommentar „Da musst du jetzt durch“.",
           target: 2,
           feedback:
-            "Richtig: Eine motorisch noch unlösbare Hürde ohne Unterstützung erzeugt Hilflosigkeit statt Ausdauer.",
+            "Eine motorisch noch unlösbare Hürde ohne Unterstützung erzeugt Hilflosigkeit statt Ausdauer.",
         },
         {
           text: "Kim bleibt am Klettergerüst ruhig in Sichtweite, gibt Noah (4 J.) einen verbalen Halt-Tipp („Schau mal links auf die Stufe“) und greift nur ein, wenn es unsicher wird.",
           target: 1,
           feedback:
-            "Richtig: Sichere Begleitung mit kleinem Hinweis stärkt Körpereinschätzung, Mut und Problemlösen.",
+            "Sichere Begleitung mit kleinem Hinweis stärkt Körpereinschätzung, Mut und Problemlösen.",
         },
       ],
     },

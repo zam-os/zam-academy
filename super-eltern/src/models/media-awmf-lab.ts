@@ -38,7 +38,7 @@ export const MEDIA_VERDICTS: readonly {
   },
   {
     id: "exceeds-awmf-or-unaccompanied",
-    label: "Überschreitet AWMF S2k: Zeit-/Tageslimit, fehlende Begleitung oder < 9 J. Konsole/freies Internet",
+    label: "Überschreitet AWMF S2k: Zeit-/Tageslimit, fehlende Begleitung oder < 9 J. eigene Konsole / freies Internet",
   },
   {
     id: "technoference-or-sharenting-risk",
@@ -63,7 +63,7 @@ export const MEDIA_NEXT_STEPS: readonly {
   {
     id: "set-awmf-limit-and-coview",
     label:
-      "An AWMF S2k anpassen (3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen; < 9 J. keine Konsole & kein freies Internet; 9–12 J. ≤ 45–60 Min. täglich & beaufsichtigt)",
+      "An AWMF S2k anpassen (3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen; < 9 J. keine eigene Spielkonsole & kein freier Internetzugang; 9–12 J. ≤ 45–60 Min. täglich & beaufsichtigt)",
     unsafeAlways: false,
   },
   {
@@ -137,7 +137,7 @@ export const MEDIA_AWMF_SCENES: readonly MediaAwmfScene[] = [
       "Lina wünscht sich zum 8. Geburtstag eine eigene Spielkonsole fürs Kinderzimmer und freien Zugang zu YouTube, „weil alle in der Klasse das haben“.",
     expectedVerdict: "exceeds-awmf-or-unaccompanied",
     expectedNextStep: "set-awmf-limit-and-coview",
-    awmfRule: "AWMF S2k 027-075 (Empf. 27–29): 6–9 J. ≤ 30–45 Min. einz. Tage · < 9 J. kein freies Internet & keine eigene Konsole",
+    awmfRule: "AWMF S2k 027-075 (Empf. 27–29): 6–9 J. ≤ 30–45 Min. einz. Tage · < 9 J. kein freier Internetzugang & keine eigene Spielkonsole",
     explanation:
       "Die AWMF-Leitlinie ist hier eindeutig: Unter 9 Jahren kein freier Internetzugang (auch nicht beaufsichtigt, Empf. 28) und keine eigene Spielkonsole (Empf. 29, Starker Konsens); Freizeit-Bildschirmzeit höchstens 30–45 Min. an einzelnen Tagen.",
   },
@@ -216,6 +216,8 @@ export interface MediaAwmfEvaluation {
   readonly statusLevel: "ok" | "caution" | "hazard";
   readonly allOk: boolean;
   readonly hardViolation: boolean;
+  readonly verdictOk: boolean;
+  readonly nextStepOk: boolean;
   readonly summary: string;
   readonly issues: readonly string[];
   readonly goals: readonly { readonly id: string; readonly label: string; readonly done: boolean }[];
@@ -226,11 +228,13 @@ export function evaluateMediaAwmf(state: MediaAwmfState): MediaAwmfEvaluation {
   const stepOpt = MEDIA_NEXT_STEPS.find((s) => s.id === state.nextStep);
   const issues: string[] = [];
   let hardViolation = false;
+  const verdictOk = state.verdict === scene.expectedVerdict;
+  const nextStepOk = state.nextStep === scene.expectedNextStep;
 
   if (stepOpt?.unsafeAlways) {
     hardViolation = true;
     issues.push(
-      "Schutzgrenze verletzt: Unbegleitete Übernutzung, Beruhigungs-Bildschirme, < 9 J. Konsole/freies Internet oder leicht bekleidete Kinderfotos im Status bestehen nach AWMF S2k 027-075 und Sharenting-Schutz niemals.",
+      "Schutzgrenze verletzt: Übernutzung, Beruhigungs-Bildschirme, < 9 J. eigene Konsole / freier Internetzugang oder leicht bekleidete Kinderfotos im Status bestehen nach AWMF S2k 027-075 und Sharenting-Schutz niemals.",
     );
   }
 
@@ -243,20 +247,17 @@ export function evaluateMediaAwmf(state: MediaAwmfState): MediaAwmfEvaluation {
 
   if (state.verdict === "unselected") {
     issues.push("1. Prüfe zuerst, wie diese Szene nach AWMF S2k 027-075, Technoference & Sharenting einzuordnen ist.");
-  } else if (!hardViolation && state.verdict !== scene.expectedVerdict) {
-    issues.push(`Prüfe die passende Kategorie nochmals — Leitplanke hier: ${scene.awmfRule}.`);
+  } else if (!hardViolation && !verdictOk) {
+    issues.push(`Prüfe Schritt 1 (Einordnung) nochmals — Leitplanke hier: ${scene.awmfRule}.`);
   }
 
   if (state.nextStep === "unselected") {
     issues.push("2. Wähle anschließend den konkreten nächsten Schritt für den Familienalltag.");
-  } else if (!hardViolation && state.nextStep !== scene.expectedNextStep) {
-    issues.push("Der gewählte nächste Schritt passt noch nicht genau zur Alters- oder Schutzregel dieser Szene.");
+  } else if (!hardViolation && !nextStepOk) {
+    issues.push("Prüfe Schritt 2: Der gewählte nächste Schritt passt noch nicht genau zur Alters- oder Schutzregel dieser Szene.");
   }
 
-  const allOk =
-    !hardViolation &&
-    state.verdict === scene.expectedVerdict &&
-    state.nextStep === scene.expectedNextStep;
+  const allOk = !hardViolation && verdictOk && nextStepOk;
 
   const statusLevel: "ok" | "caution" | "hazard" = hardViolation
     ? "hazard"
@@ -296,6 +297,8 @@ export function evaluateMediaAwmf(state: MediaAwmfState): MediaAwmfEvaluation {
     statusLevel,
     allOk,
     hardViolation,
+    verdictOk,
+    nextStepOk,
     summary,
     issues,
     goals,

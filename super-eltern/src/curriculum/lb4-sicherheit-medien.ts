@@ -9,11 +9,11 @@ export const LB4_LESSONS: readonly Lesson[] = [
     intro:
       "Kinder brauchen Bewegung und freies Entdecken — gleichzeitig sind Kinderunfälle laut Bundesministerium für Gesundheit (BMG) die häufigste Todesursache für Kinder ab einem Jahr in Deutschland und Europa (rund 1,9 Millionen ärztlich versorgte Unfallverletzungen unter 15 Jahren pro Jahr). Wer die wenigen wirklich kritischen Mechanismen kennt, schützt zuverlässig und bleibt im Alltag gelassen.",
     paragraphs: [
-      "Daten des BMG (KiGGS 2014–2017; Saß et al. 2014) und der Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder (BAG) zeigen ein klares Muster: Im ersten Lebensjahr passieren Unfälle überwiegend zu Hause, mit wachsender Mobilität kommen Garten, Wasser, Spielplatz und Verkehr hinzu. Ein Cochrane-Review (Kendrick et al. 2012) belegt, dass Sicherheitsaufklärung vor allem dann wirksam schützt, wenn sie mit konkreten baulichen und organisatorischen Schutzmaßnahmen kombiniert wird — nicht mit bloßen Ermahnungen.",
+      "Daten des BMG (KiGGS 2014–2017; Saß et al. 2014) und der Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder (BAG) zeigen ein klares Muster: Im ersten Lebensjahr passieren Unfälle überwiegend zu Hause, mit wachsender Mobilität kommen Garten, Wasser, Spielplatz und Verkehr hinzu. Ein Cochrane-Review (Kendrick et al. 2012) zeigt, dass häusliche Sicherheitsaufklärung vor allem konkretes Sicherheitsverhalten nachweislich verbessert (etwa Treppengitter, sichere Heißwassertemperatur und sichere Lagerung von Medikamenten und Reinigern); für einen Rückgang tatsächlicher Verletzungen fanden die Autoren dagegen nur begrenzte Hinweise („some evidence“) — und für thermische Verletzungen oder Vergiftungen allein noch keinen eigenen Wirksamkeitsnachweis. Die praktischen Schutzmaßnahmen selbst stützen sich deshalb klar auf die Empfehlungen der BAG und des BfR.",
       "1. Stilles Ertrinken (BAG): Mehr als jeder fünfte tödliche Kinderunfall ist ein Ertrinkungsunfall. Kleine Kinder ertrinken bereits in wenigen Zentimetern Wasser — in der Badewanne, im Planschbecken, im Gartenteich oder in einer Regentonne — binnen Sekunden völlig lautlos, ohne zu schreien oder zu winken. Die BAG stellt unmissverständlich klar: Schwimmflügel und Auftriebshilfen sind kein zuverlässiger Schutz vor Ertrinken. Am und im Wasser zählt nur permanente aktive Griffnähe einer ausdrücklich zuständigen erwachsenen Person (ältere Geschwister ersetzen keine Aufsicht), und mobile Planschbecken werden sofort nach Gebrauch ausgeleert. Frühe Schwimmkurse senken das Risiko laut Fall-Kontroll-Studie (Brenner et al. 2009), ersetzen aber niemals Aufsicht und bauliche Sicherung.",
       "2. Knopfzellen-Batterien (BfR & ESPGHAN): Verschluckte Knopfzellen können in der Speiseröhre durch Stromfluss binnen kurzer Zeit lebensgefährliche Verätzungen und Gewebeperforationen auslösen — oft noch bevor deutliche Symptome auftreten. Laut Bundesinstitut für Risikobewertung (BfR) gilt deshalb: Schon beim bloßen Verdacht auf eine verschluckte Knopfzelle — oder eine Knopfzelle in Nase oder Ohr — unverzüglich Kinderklinik oder Notaufnahme aufsuchen (bei akuter Notlage Notruf 112). Nach dem ESPGHAN-Positionspapier (Mubarak et al. 2021) niemals Erbrechen auslösen; eine in der Speiseröhre steckende Knopfzelle sollte möglichst innerhalb von weniger als 2 Stunden entfernt werden. Vorbeugend gehören alle Batteriefächer verschraubt und leere Zellen sofort kindersicher entsorgt.",
-      "3. Stürze & Verbrühungen (BAG): Stürze stehen in jeder Altersgruppe auf Platz 1 der Kinderunfälle — pro Jahr kommen laut BAG etwa 125 000 Kinder unter fünf Jahren mit Sturzverletzungen in die Arztpraxis (typisch beim Säugling: Wickeltisch; beim Kleinkind: Treppen und ungesicherte Fenster). Regel am Wickeltisch: immer eine Hand am Baby behalten oder das Kind kurz sicher auf den Boden legen. Bei Hitze verzeichnen Arztpraxen laut BAG jährlich etwa 30 000 Kinder mit Verbrennungen und Verbrühungen (rund 7 000 im Krankenhaus) — mehr als zwei Drittel treffen Kleinkinder bis zwei Jahre, meist durch heiße Getränke, Wasserkocher oder Herd. Deshalb: keine heißen Getränke mit Baby auf dem Arm, Kabel und Topfgriffe nach hinten drehen, Herdschutzgitter und Temperaturbegrenzer am Wasserhahn prüfen.",
-      "4. Haushaltschemie & Vergiftungen (BAG & BfR): Bunte Waschmittel-Caps, Reinigungsmittel und Medikamente wirken auf Kleinkinder wie Süßigkeiten. Sie gehören konsequent hoch und verschlossen gelagert (ausführlich im Schwesterpaket Meister der Klarheit und Ordnung; Kleinkind-Essenssicherheit zu Honig < 1 Jahr, Nüssen und Trauben im Schwesterpaket Gesunde Ernährung). Bei Vergiftungsverdacht sofort die regionale 24/7-Giftinformationszentrale (BfR-/BIÖG-Liste) oder bei akuten Symptomen 112 anrufen — ebenfalls kein Erbrechen auslösen.",
+      "3. Stürze & Verbrühungen (BAG): Stürze stehen in jeder Altersgruppe auf Platz 1 der Kinderunfälle — pro Jahr kommen laut BAG etwa 125 000 Kinder unter fünf Jahren mit Sturzverletzungen in die Arztpraxis (typisch beim Säugling: Wickeltisch; beim Kleinkind: Treppen und ungesicherte Fenster). Regel am Wickeltisch: immer eine Hand am Baby behalten oder das Kind kurz sicher auf den Boden legen. Bei Hitze verzeichnen Arztpraxen laut BAG jährlich etwa 30 000 Kinder mit Verbrennungen und Verbrühungen (rund 7 000 im Krankenhaus); mehr als zwei Drittel der Verbrühungsunfälle treffen Kleinkinder, und Kinder bis zwei Jahre bilden die Hochrisikogruppe — meist durch heiße Getränke, Wasserkocher oder Herd. Deshalb: keine heißen Getränke mit Baby auf dem Arm, Kabel und Topfgriffe nach hinten drehen, Herdschutzgitter und Temperaturbegrenzer am Wasserhahn prüfen.",
+      "4. Haushaltschemie & Vergiftungen (BAG, BIÖG & BfR): Bunte Waschmittel-Caps, Reinigungsmittel und Medikamente wirken auf Kleinkinder wie Süßigkeiten. Sie gehören konsequent hoch und verschlossen gelagert (ausführlich im Schwesterpaket Meister der Klarheit und Ordnung; Kleinkind-Essenssicherheit zu Honig < 1 Jahr, Nüssen und Trauben im Schwesterpaket Gesunde Ernährung). Bei Vergiftungsverdacht sofort die regionale 24/7-Giftinformationszentrale (BfR-/BIÖG-Liste) oder bei akuten Symptomen 112 anrufen — laut BIÖG („Im Vergiftungsfall handeln“) auf keinen Fall Erbrechen auslösen und keine Milch geben.",
     ],
     takeaway:
       "Vier Schutzregeln retten Leben: am Wasser permanente erwachsene Griffnähe (Schwimmflügel kein Schutz, BAG); bei Knopfzellen-Verdacht sofort Kinderklinik/Notaufnahme bzw. 112 ohne Erbrechen (BfR/ESPGHAN); eine Hand am Wickeltisch; keine heißen Getränke mit Kind auf dem Arm.",
@@ -51,25 +51,25 @@ export const LB4_LESSONS: readonly Lesson[] = [
           text: "Im 20 cm tiefen Planschbecken trägt Mika Schwimmflügel, während die Eltern kurz in die Küche gehen wollen.",
           target: 0,
           feedback:
-            "Richtig: Ertrinken geschieht lautlos in wenigen Zentimetern Wasser — Schwimmflügel ersetzen niemals erwachsene Griffnähe.",
+            "Ertrinken geschieht lautlos in wenigen Zentimetern Wasser — Schwimmflügel ersetzen niemals erwachsene Griffnähe.",
         },
         {
           text: "Die Fernbedienung liegt auf dem Sofatisch mit losem Batteriefachdeckel und flacher Lithium-Zelle.",
           target: 1,
           feedback:
-            "Richtig: Batteriefächer verschrauben und Knopfzellen unerreichbar lagern; bei Verdacht sofort Kinderklinik/Notaufnahme.",
+            "Batteriefächer verschrauben und Knopfzellen unerreichbar lagern; bei Verdacht sofort Kinderklinik/Notaufnahme.",
         },
         {
           text: "Auf dem Wickeltisch liegt Mika (5 Mon.) — das Telefon klingelt zwei Schritte entfernt.",
           target: 2,
           feedback:
-            "Richtig: Wickeltischstürze sind der klassische Säuglingsunfall — immer eine Hand am Kind oder Baby sicher auf den Boden legen.",
+            "Wickeltischstürze sind der klassische Säuglingsunfall — immer eine Hand am Kind oder Baby sicher auf den Boden legen.",
         },
         {
           text: "Alex trinkt heißen Kaffee mit Mika auf dem Arm, daneben hängt das Kabel des Wasserkochers herunter.",
           target: 3,
           feedback:
-            "Richtig: Heißgetränke und Wasserkocher sind die Hauptauslöser schwerer Kleinkind-Verbrühungen — beides strikt auf Abstand halten.",
+            "Heißgetränke und Wasserkocher sind die Hauptauslöser schwerer Kleinkind-Verbrühungen — beides strikt auf Abstand halten.",
         },
       ],
     },
@@ -119,6 +119,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "bfr-knopfzellen",
       "bfr-giftzentren",
       "bioeg-giftnotruf",
+      "bioeg-vergiftungsfall",
     ],
     studyCitations: [
       "Saß, Poethko-Müller & Rommel (2014), Bundesgesundheitsblatt (KiGGS-Unfalldaten)",
@@ -136,11 +137,11 @@ export const LB4_LESSONS: readonly Lesson[] = [
     intro:
       "Darf Lina (6 Jahre, 122 cm) auf der 5-Minuten-Strecke mal ohne Sitzerhöhung mitfahren? Ist der Fahrradhelm in Deutschland eigentlich Pflicht? Und was ändert sich durch die neue U10 im Gelben Heft? Wer Gesetz, Empfehlung und Vorsorge klar auseinanderhält, handelt im Alltag souverän und ohne Panik.",
     paragraphs: [
-      "Im Straßenverkehr lohnt die exakte Trennung zwischen gesetzlicher Pflicht und dringender Sicherheitsempfehlung: Nach § 21 Abs. 1a StVO dürfen Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, in Kraftfahrzeugen auf gegurteten Sitzen nur mit amtlich genehmigten Kinderrückhalteeinrichtungen mitgenommen werden — ausnahmslos, auch auf 500 Metern zur Kita oder Schule. Erst wenn eine der beiden Grenzen erreicht ist (12 Jahre vollendet ODER mindestens 150 cm groß), endet die gesetzliche Pflicht.",
-      "Ganz anders ist die Rechtslage beim Fahrradhelm: § 21a Abs. 2 StVO schreibt Schutzhelme nur für Krafträder und bestimmte offene Kraftfahrzeuge über 20 km/h vor — eine gesetzliche Fahrradhelmpflicht existiert in Deutschland nicht. Dennoch bleibt ein gut sitzender Fahrradhelm ab Laufrad, Fahrrad-Kindersitz und Kinderfahrrad eine dringende Sicherheitsempfehlung zum Schutz vor schweren Kopfverletzungen (wichtiges Praxisdetail: vor dem Klettern auf Spielplatzgeräten den Helm wegen Strangulationsgefahr immer abnehmen!).",
+      "Im Straßenverkehr lohnt die exakte Trennung zwischen gesetzlicher Pflicht und dringender Sicherheitsempfehlung: Nach § 21 Abs. 1a StVO dürfen Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, in Kraftfahrzeugen auf gegurteten Sitzen grundsätzlich nur mit amtlich genehmigten Kinderrückhalteeinrichtungen mitgenommen werden — es gibt im regulären Pkw KEINE Kurzstrecken-Ausnahme (auch nicht für 500 Meter zur Kita oder Schule). Erst wenn eine der beiden Grenzen erreicht ist (12 Jahre vollendet ODER mindestens 150 cm groß), endet die Pflicht. Wichtig für Alltagsfälle sind die drei engen gesetzlichen Ausnahmen in § 21 Abs. 1a Satz 2 StVO: (1) Kraftomnibusse über 3,5 t, (2) Kinder ab dem vollendeten 3. Lebensjahr auf Rücksitzen mit dem normalen Gurt, wenn wegen der Sicherung anderer Personen kein weiterer Kindersitz befestigt werden kann, sowie (3) eine eng begrenzte Sonderregelung für Taxis.",
+      "Ganz anders ist die Rechtslage beim Fahrradhelm: § 21a Abs. 2 StVO schreibt Schutzhelme nur für Krafträder und bestimmte offene Kraftfahrzeuge über 20 km/h vor — eine gesetzliche Fahrradhelmpflicht existiert in Deutschland nicht. Dennoch bleibt ein gut sitzender Fahrradhelm ab Laufrad, Fahrrad-Kindersitz und Kinderfahrrad eine dringende Sicherheitsempfehlung zum Schutz vor schweren Kopfverletzungen. Wichtige Praxisregel der BAG („Richtiges Verhalten auf dem Spielplatz“): Vor dem Klettern auf Spielplatzgeräten den Helm wegen Strangulationsgefahr unbedingt abnehmen!",
       "Präventive Medizin begleitet Familien kostenfrei über die Kinder-Richtlinie des Gemeinsamen Bundesausschusses (G-BA) im Gelben Heft: Die regulären Früherkennungsuntersuchungen U1 bis U9 reichen von der Geburt bis zum vollendeten 6. Lebensjahr und prüfen Wachstum, Sehen, Hören, Motorik, Sprache und seelische Entwicklung, ergänzt durch die J1 im Jugendalter. Um die lange Lücke zwischen U9 (um den 5. Geburtstag) und J1 zu schließen, hat der G-BA am 20. August 2026 die neue U10 für 9- bis 10-Jährige beschlossen (veröffentlicht im Bundesanzeiger am 17. Dezember 2026, in Kraft getreten am 18. Dezember 2026). Schwerpunkte der neuen U10 sind Übergewicht, körperliche Aktivität, digitaler Medienkonsum, psychische Auffälligkeiten (mit Fragebogen zur gesundheitsbezogenen Lebensqualität), Familienanamnese (z. B. familiäre Hypercholesterinämie) sowie Impfberatung (insb. HPV); zugleich wird die J1-Dokumentation ins Gelbe Heft aufgenommen. Wichtig zum Übergangsstand (Stand Dezember 2026): Erst nachdem der Bewertungsausschuss innerhalb von 6 Monaten die ärztliche Vergütung im EBM festgelegt hat, wird die U10 regulär in den Kinderarztpraxen als Kassenleistung durchgeführt.",
       "Zur sachlichen Vorsorge gehören außerdem der aktuelle Impfkalender der Ständigen Impfkommission (STIKO am RKI) — als fundierte Gesprächsgrundlage mit der Kinderarztpraxis ohne Moraldruck — sowie regelmäßige Auffrischungskurse „Erste Hilfe am Kind“ (BIÖG), damit Eltern bei Fieberkrampf, Verschlucken oder Bewusstlosigkeit routiniert handeln können.",
-      "Für akute Situationen hilft eine klare dreistufige Notfallkette: 1) Notruf 112 (24/7) bei jeder akuten Lebensgefahr, Atemnot, Bewusstlosigkeit, starker Blutung, schwerem Unfall, Verdacht auf Schütteltrauma oder Knopfzellen-Notfall; 2) Ärztlicher Bereitschaftsdienst 116 117 (24/7) bei dringenden, aber nicht lebensbedrohlichen Beschwerden außerhalb der Praxiszeiten; 3) Regionale Giftinformationszentralen (BfR/BIÖG, 24/7) bei Vergiftungsverdacht mit Haushaltsmitteln, Medikamenten oder Pflanzen.",
+      "Für akute Situationen hilft eine klare dreistufige Notfallkette: 1) Notruf 112 (24/7) bei jeder akuten Lebensgefahr, Atemnot, Bewusstlosigkeit, starker Blutung, schwerem Unfall, Verdacht auf Schütteltrauma oder Knopfzellen-Notfall; 2) Ärztlicher Bereitschaftsdienst 116 117 (24/7) bei dringenden, aber nicht lebensbedrohlichen Beschwerden außerhalb der Praxiszeiten; 3) Regionale Giftinformationszentralen (BfR/BIÖG, 24/7) bei Vergiftungsverdacht mit Haushaltsmitteln, Medikamenten oder Pflanzen (laut BIÖG kein Erbrechen auslösen und keine Milch geben).",
     ],
     takeaway:
       "§ 21 Abs. 1a StVO verpflichtet zum Kindersitz bis 12 Jahre / < 150 cm; der Fahrradhelm ist dagegen keine Pflicht (§ 21a StVO), aber dringende Empfehlung. U1–U9 (plus beschlossene U10 für 9–10 J. nach EBM-Start), STIKO, Erste-Hilfe-Kurse und 112 vs. 116 117 sichern den Rahmen.",
@@ -177,25 +178,25 @@ export const LB4_LESSONS: readonly Lesson[] = [
           text: "Lina (6 Jahre, 122 cm) soll 800 m im Auto mit zur Schule genommen werden — geeigneter Kindersitz nötig.",
           target: 0,
           feedback:
-            "Richtig: § 21 Abs. 1a StVO schreibt Kinderrückhalteeinrichtungen bis zum vollendeten 12. Lebensjahr (< 150 cm) ohne Kurzstrecken-Ausnahme vor.",
+            "§ 21 Abs. 1a StVO schreibt Kinderrückhalteeinrichtungen bis zum vollendeten 12. Lebensjahr (< 150 cm) im regulären Pkw ohne Kurzstrecken-Ausnahme vor (Satz 2 regelt nur enge Sonderfälle wie Busse > 3,5 t, Taxis oder eine beengte Rückbank ab 3 J.).",
         },
         {
           text: "Noah (4 Jahre) fährt Laufrad auf dem Gehweg — gut sitzender Helm schützt den Kopf (zum Klettern abnehmen).",
           target: 1,
           feedback:
-            "Richtig: Keine gesetzliche Fahrradhelmpflicht nach § 21a StVO, aber eine klare, dringende Schutzempfehlung.",
+            "Keine gesetzliche Fahrradhelmpflicht nach § 21a StVO, aber eine klare, dringende Schutzempfehlung (Helm vor dem Klettern abnehmen laut BAG).",
         },
         {
           text: "Die neue G-BA-U10 (9–10 J.) prüft u. a. Bewegung, Medienkonsum, psychische Gesundheit und HPV-Impfberatung nach EBM-Start.",
           target: 2,
           feedback:
-            "Richtig: Beschluss vom 20. August 2026 (in Kraft 18. Dezember 2026); reguläre Praxisdurchführung nach 6-Monats-EBM-Festlegung.",
+            "Beschluss vom 20. August 2026 (in Kraft 18. Dezember 2026); reguläre Praxisdurchführung nach 6-Monats-EBM-Festlegung.",
         },
         {
           text: "Mika (2 Jahre) atmet plötzlich pfeifend und ringt nach Luft — sofort 112 wählen statt auf einen Praxistermin zu warten.",
           target: 3,
           feedback:
-            "Richtig: Atemnot ist ein akuter Notfall für 112 (nicht 116 117).",
+            "Atemnot ist ein akuter Notfall für 112 (nicht 116 117).",
         },
       ],
     },
@@ -209,7 +210,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Erwähne ehrlich den Übergangsstand der U10 (in Kraft 18. Dezember 2026, regulärer Praxisstart nach EBM-Vergütungsbeschluss innerhalb von 6 Monaten).",
         ],
         model:
-          "Im Auto gilt § 21 Abs. 1a StVO ohne Ausnahme auch für kurze Wege: Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, brauchen immer eine amtlich genehmigte Kinderrückhalteeinrichtung. Bei der Vorsorge begleiten zunächst U1 bis U9 bis zum vollendeten 6. Lebensjahr und später die J1 im Jugendalter. Um die Lücke dazwischen zu schließen, hat der G-BA am 20. August 2026 die neue U10 für 9- bis 10-Jährige beschlossen (in Kraft getreten am 18. Dezember 2026; Themen u. a. Bewegung, Medienkonsum, psychisches Wohlbefinden, Impfberatung). Sobald der Bewertungsausschuss innerhalb von 6 Monaten die EBM-Vergütung festlegt, starten die Kinderarztpraxen regulär mit der U10.",
+          "Im Auto gilt nach § 21 Abs. 1a StVO für reguläre Privatfahrten keine Kurzstrecken-Ausnahme: Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, brauchen eine amtlich genehmigte Kinderrückhalteeinrichtung (die engen Satz-2-Ausnahmen gelten nur für Busse > 3,5 t, Taxis oder eine volle Rückbank ab 3 Jahren). Bei der Vorsorge begleiten zunächst U1 bis U9 bis zum vollendeten 6. Lebensjahr und später die J1 im Jugendalter. Um die Lücke dazwischen zu schließen, hat der G-BA am 20. August 2026 die neue U10 für 9- bis 10-Jährige beschlossen (in Kraft getreten am 18. Dezember 2026; Themen u. a. Bewegung, Medienkonsum, psychisches Wohlbefinden, Impfberatung). Sobald der Bewertungsausschuss innerhalb von 6 Monaten die EBM-Vergütung festlegt, starten die Kinderarztpraxen regulär mit der U10.",
         criteria: [
           "Ich nenne § 21 Abs. 1a StVO (12 Jahre / < 150 cm) ohne Kurzstrecken-Ausnahme korrekt.",
           "Ich erkläre U1–U9, J1 und die neue G-BA-U10 (9–10 Jahre) inklusive ihrer Schwerpunkte.",
@@ -225,7 +226,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Erwähne, dass praktisches Üben im Kurs im Ernstfall Handlungssicherheit gibt.",
         ],
         model:
-          "Notfallkarte (alle 24/7): 1) 112 — Notruf bei Lebensgefahr, Atemnot, Bewusstlosigkeit, Krampfanfall, starker Blutung, schwerem Unfall, Verdacht auf Schütteltrauma oder akutem Knopfzellen-Notfall. 2) 116 117 — Ärztlicher Bereitschaftsdienst bei dringenden, nicht lebensbedrohlichen Beschwerden (z. B. hohes Fieber am Wochenende) außerhalb der Praxiszeiten. 3) Regionale Giftinformationszentrale (BfR/BIÖG-Liste) — sofort bei Verdacht auf Verschlucken von Reinigern, Medikamenten oder Giftpflanzen (kein Erbrechen auslösen). Ein Kurs „Erste Hilfe am Kind“ (BIÖG) trainiert genau diese Handgriffe praktisch, sodass Eltern unter Adrenalin sicher reagieren können.",
+          "Notfallkarte (alle 24/7): 1) 112 — Notruf bei Lebensgefahr, Atemnot, Bewusstlosigkeit, Krampfanfall, starker Blutung, schwerem Unfall, Verdacht auf Schütteltrauma oder akutem Knopfzellen-Notfall. 2) 116 117 — Ärztlicher Bereitschaftsdienst bei dringenden, nicht lebensbedrohlichen Beschwerden (z. B. hohes Fieber am Wochenende) außerhalb der Praxiszeiten. 3) Regionale Giftinformationszentrale (BfR/BIÖG-Liste) — sofort bei Verdacht auf Verschlucken von Reinigern, Medikamenten oder Giftpflanzen (laut BIÖG kein Erbrechen auslösen und keine Milch geben). Ein Kurs „Erste Hilfe am Kind“ (BIÖG) trainiert genau diese Handgriffe praktisch, sodass Eltern unter Adrenalin sicher reagieren können.",
         criteria: [
           "Ich trenne 112, 116 117 und regionale Giftnotrufzentrale eindeutig nach Anlass.",
           "Ich weise alle drei korrekt als 24/7-Stellen aus.",
@@ -236,6 +237,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
     sourceIds: [
       "stvo-21",
       "stvo-21a",
+      "bag-spielplatz",
       "gba-kinder-richtlinie",
       "gba-u10-pm",
       "gba-u10-beschluss",
@@ -245,6 +247,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "kbv-116117",
       "bfr-giftzentren",
       "bioeg-giftnotruf",
+      "bioeg-vergiftungsfall",
     ],
     studyCitations: [
       "G-BA Kinder-Richtlinie & U10-Beschluss (20. August 2026 / BAnz AT 17. Dezember 2026 B4 / in Kraft 18. Dezember 2026)",
@@ -260,13 +263,13 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Kaum ein Thema sorgt in Familien schneller für Streit und Schuldgefühle als Bildschirme. Statt diffuser Bauchregeln oder technophober Panik hilft die deutsche kinderärztliche AWMF-S2k-Leitlinie 027-075 — kombiniert mit einem ehrlichen Blick auf unsere eigenen Smartphones.",
     paragraphs: [
       "Die AWMF-S2k-Leitlinie 027-075 (DGKJ u. a., Online-Ausgabe medienleitlinie.de) formuliert altersdifferenzierte Richtwerte für die freizeitliche Bildschirmnutzung: Unter 3 Jahren gilt konsequent 0 Minuten — keine aktive und auch keine passive Bildschirmnutzung (kein Hintergrund-Fernseher; Bilderbücher und kurze Hörmedien bleiben analoge Alternativen, BIÖG). Für 3 bis 6 Jahre empfiehlt die Leitlinie höchstens 30 Minuten an einzelnen Tagen und nur in gemeinsamer Anwesenheit der Eltern. Für 6 bis 9 Jahre gelten höchstens 30 bis 45 Minuten an einzelnen Tagen (Empfehlung 27) — zusätzlich sollen Kinder unter 9 Jahren keinen freien Internetzugang erhalten, auch nicht beaufsichtigt (Empfehlung 28), und keine eigene Spielkonsole besitzen (Empfehlung 29, Starker Konsens).",
-      "Ab dem späten Grundschulalter öffnet die Leitlinie den Rahmen behutsam: Für 9 bis 12 Jahre nennt Empfehlung 30 höchstens 45 bis 60 Minuten täglich, möglichst gemeinsam genutzt und nachbesprochen. Empfehlung 32 beschränkt den Internetzugang auf beaufsichtigte Nutzung, und Empfehlung 31 rät, ein eigenes Smartphone mit eingeschränktem Internetzugang frühestens ab 9 Jahren, besser frühestens ab 12 Jahren zu überlassen. Für alle Altersstufen gemeinsam gelten drei goldene Familienregeln: Bildschirmmedien niemals zur Beruhigung, Belohnung oder Bestrafung einsetzen, keine Bildschirme beim Essen (und kein Essen vor dem Bildschirm) sowie bewusstes elterliches Vorbild.",
-      "Die empirische Forschung stützt diesen altersdifferenzierten Ansatz und schützt zugleich vor Übertreibung: In einer großen 3-Wellen-Längsschnittstudie (Madigan et al. 2019, JAMA Pediatrics; N = 2 441 Kinder) sagte höhere Bildschirmzeit bei 24 und 36 Monaten niedrigere Entwicklungs-Screening-Werte bei 36 bzw. 60 Monaten voraus (nicht umgekehrt). Eine Meta-Analyse zur Sprachentwicklung (Madigan et al. 2020, JAMA Pediatrics) zeigte einen entscheidenden Unterschied: Viel unbegleitete Bildschirmzeit und Hintergrund-TV korrelierten negativ mit Sprachkompetenz, während altersgerechte Lerninhalte und gemeinsames Begleiten (Co-Viewing) positiv korrelierten.",
+      "Ab dem späten Grundschulalter öffnet die Leitlinie den Rahmen behutsam: Für 9 bis 12 Jahre nennt Empfehlung 30 höchstens 45 bis 60 Minuten täglich, möglichst gemeinsam genutzt und nachbesprochen. Empfehlung 32 beschränkt den Internetzugang auf beaufsichtigte Nutzung, und Empfehlung 31 rät, ein eigenes Smartphone mit eingeschränktem Internetzugang frühestens ab 9 Jahren, besser frühestens ab 12 Jahren zu überlassen. Für alle Altersstufen gemeinsam gelten vier goldene Familienregeln: Bildschirmmedien niemals zur Beruhigung, Belohnung oder Bestrafung einsetzen, keine Bildschirme beim Essen (und kein Essen vor dem Bildschirm), keine Bildschirmmedien in der letzten Stunde vor dem Schlafengehen (Empfehlung 5, Starker Konsens) sowie bewusstes elterliches Vorbild.",
+      "Die empirische Forschung stützt diesen altersdifferenzierten Ansatz und schützt zugleich vor Übertreibung: In einer großen 3-Wellen-Längsschnittstudie (Madigan et al. 2019, JAMA Pediatrics; N = 2 441 Kinder) sagte höhere Bildschirmzeit bei 24 und 36 Monaten niedrigere Entwicklungs-Screening-Werte bei 36 bzw. 60 Monaten voraus (nicht umgekehrt). Eine Meta-Analyse zur Sprachentwicklung (Madigan et al. 2020, JAMA Pediatrics) zeigte einen wichtigen qualitativen Unterschied: Höhere Bildschirmzeit-Dauer und Hintergrund-TV korrelierten negativ mit kindlichen Sprachfähigkeiten, während qualitativ hochwertige Lerninhalte und gemeinsames Begleiten (Co-Viewing) positiv korrelierten.",
       "Gleichzeitig bleibt epistemische Nüchternheit wichtig: Die AWMF-027-075 ist eine S2k-Konsensleitlinie (kein höchstes S3-Evidenzlevel), und großskalige Re-Analysen bei älteren Kindern und Jugendlichen (Orben & Przybylski 2019, Nature Human Behaviour) fanden im Mittel nur sehr kleine pauschale Zusammenhänge zwischen Bildschirmzeit und Wohlbefinden. Darum geht es nicht um Panik bei einer einzelnen Kindersendung am Regentag, sondern um klaren Schutz in den frühen Jahren (0–6 J.), verlässliche Grenzen vor 9 Jahren, gute Inhalte und echtes Co-Viewing.",
       "Mindestens so wichtig wie Kinder-Bildschirmzeiten ist elterliche „Technoference“ — das häufige Unterbrechen gemeinsamer Momente durch Blicke aufs eigene Smartphone. McDaniel und Radesky (2018, Child Development; 170 Familien, Kinder im Mittel 3 Jahre) fanden einen Zusammenhang zwischen elterlicher Technoference (in den Modellen insbesondere mütterlicher Technoference) und erhöhten kindlichen Verhaltensproblemen, wobei die Autoren ausdrücklich betonen, dass die kausale Wirkrichtung offen bleibt. Praktisch überzeugt die Regel sofort: Handy beim Essen, beim Vorlesen und in bewussten 15-Minuten-Spielblöcken außer Sichtweite legen.",
     ],
     takeaway:
-      "AWMF S2k 027-075: < 3 J. 0 Min. · 3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen · 6–9 J. ≤ 30–45 Min. an einzelnen Tagen (kein freies Internet & keine eigene Konsole < 9 J.) · 9–12 J. ≤ 45–60 Min. täglich, Internet beaufsichtigt, Smartphone besser ab 12 J. Nie zur Beruhigung oder beim Essen; Technoference aktiv senken.",
+      "AWMF S2k 027-075: < 3 J. 0 Min. · 3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen · 6–9 J. ≤ 30–45 Min. an einzelnen Tagen (kein freier Internetzugang & keine eigene Spielkonsole < 9 J.) · 9–12 J. ≤ 45–60 Min. täglich, Internet beaufsichtigt, Smartphone besser ab 12 J. Nie zur Beruhigung, beim Essen oder in der letzten Stunde vor dem Schlafen; Technoference senken.",
     safetyNote: {
       title: "Medizinische S2k-Leitlinie vs. pädagogische Ratgeber klar trennen",
       body: "Die kinderärztliche AWMF-S2k-Leitlinie 027-075 setzt besonders bis 9 Jahre enge Grenzen (an einzelnen Tagen statt täglich; unter 9 J. keine eigene Spielkonsole und kein freies Internet). Pädagogische Portale wie SCHAU HIN! und klicksafe ergänzen praktische Umsetzungshilfen wie Gesprächsleitfäden oder ab ca. 9–12 Jahren Wochenkontingente.",
@@ -301,25 +304,25 @@ export const LB4_LESSONS: readonly Lesson[] = [
           text: "0 Minuten aktive oder passive Bildschirmnutzung (kein Hintergrund-TV, keine Beruhigungs-Videos).",
           target: 0,
           feedback:
-            "Richtig: In den ersten drei Lebensjahren rät die Leitlinie vollständig von Bildschirmmedien ab.",
+            "In den ersten drei Lebensjahren rät die Leitlinie vollständig von Bildschirmmedien ab.",
         },
         {
           text: "Höchstens 30 Minuten an einzelnen Tagen — ausschließlich in gemeinsamer Anwesenheit der Eltern.",
           target: 1,
           feedback:
-            "Richtig: Im Kita-Alter (3–6 J.) kurz, nicht täglich und immer gemeinsam begleitet.",
+            "Im Kita-Alter (3–6 J.) kurz, nicht täglich und immer gemeinsam begleitet.",
         },
         {
           text: "Höchstens 30 bis 45 Minuten an einzelnen Tagen; kein freier Internetzugang und keine eigene Spielkonsole.",
           target: 2,
           feedback:
-            "Richtig: Empfehlungen 27–29 schützen das frühe Grundschulalter vor ungesteuertem Internet- und Konsolensog.",
+            "Empfehlungen 27–29 schützen das frühe Grundschulalter vor ungesteuertem Internet- und Konsolensog.",
         },
         {
           text: "Höchstens 45 bis 60 Minuten täglich, beaufsichtigter Internetzugang, Smartphone frühestens ab 9 / besser ab 12 Jahren.",
           target: 3,
           feedback:
-            "Richtig: Empfehlungen 30–32 begleiten den schrittweisen Einstieg vor der weiterführenden Schule.",
+            "Empfehlungen 30–32 begleiten den schrittweisen Einstieg vor der weiterführenden Schule.",
         },
       ],
     },
@@ -349,7 +352,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Verbinde das mit dem Unterschied zwischen schädlichem Hintergrund-TV und bewusstem Co-Viewing (Madigan et al. 2020).",
         ],
         model:
-          "Anti-Technoference-Plan: 1) Fester „Handy-Parkplatz“ im Flur während aller Mahlzeiten (keine Bildschirme beim Essen, kein Hintergrund-TV). 2) Auf dem Spielplatz und nach der Kita bleiben Smartphones die ersten 20 Minuten stumm in der Tasche für echte Serve-and-Return-Präsenz. 3) Wenn doch ein wichtiger Anruf nötig ist, sagt Alex kurz laut, was er tut („Ich schaue eine Minute nach dem Zug und bin gleich wieder da“). Einordnung: McDaniel & Radesky (2018) zeigten einen Zusammenhang zwischen elterlicher Technoference und kindlicher Unruhe (wobei die kausale Richtung laut Autoren offen bleibt); zugleich belegt Madigan et al. (2020), dass Hintergrund-TV Sprache hemmt, während bewusste Präsenz und Co-Viewing stärken.",
+          "Anti-Technoference-Plan: 1) Fester „Handy-Parkplatz“ im Flur während aller Mahlzeiten (keine Bildschirme beim Essen, kein Hintergrund-TV). 2) Auf dem Spielplatz und nach der Kita bleiben Smartphones die ersten 20 Minuten stumm in der Tasche für echte Serve-and-Return-Präsenz. 3) Wenn doch ein wichtiger Anruf nötig ist, sagt Alex kurz laut, was er tut („Ich schaue eine Minute nach dem Zug und bin gleich wieder da“). Einordnung: McDaniel & Radesky (2018) zeigten einen Zusammenhang zwischen elterlicher Technoference und kindlicher Unruhe (wobei die kausale Richtung laut Autoren offen bleibt); zugleich korrelierten in der Meta-Analyse von Madigan et al. (2020) höhere Bildschirmzeit-Dauer und Hintergrund-TV negativ mit Sprache, während qualitativ gute Inhalte und Co-Viewing positiv zusammenhingen.",
         criteria: [
           "Ich definiere drei konkrete, alltagstaugliche Handy-Parkzonen im Familienalltag.",
           "Ich ordne McDaniel & Radesky (2018) ehrlich inklusive offener Kausalrichtung ein.",
@@ -388,14 +391,14 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Gemeinsam getragene Familien-Medienregeln funktionieren deutlich ruhiger als tägliche Einzelverhandlungen. Während bis 9 Jahre die engen AWMF-S2k-Grenzen (an einzelnen Tagen, kein freies Internet, keine eigene Konsole) die Richtung vorgeben, empfehlen medienpädagogische Initiativen wie SCHAU HIN! und klicksafe ab etwa 9 bis 12 Jahren ergänzend gemeinsame Absprachen — etwa ein überschaubares Wochenkontingent oder Mediengutscheine — sowie kindgerechte Startpunkte wie die geprüfte Kindersuchmaschine fragFINN.de. Wichtig: Technische Jugendschutz-Einstellungen stützen den Anfang, ersetzen aber niemals das Gespräch über Inhalte.",
       "Im deutschen Jugendmedienschutz legen §§ 1, 12 und 14 JuSchG verbindliche Regeln für Filme und Spielprogramme auf Bildträgern fest. Nach § 14 Abs. 2 JuSchG gibt es genau fünf Alterskennzeichnungen (FSK für Filme, USK für Spiele): „Freigegeben ohne Altersbeschränkung“, „ab 6“, „ab 12“, „ab 16“ und „Keine Jugendfreigabe“ — ergänzt nach § 14 Abs. 2a JuSchG um Inhalts-Deskriptoren (z. B. Gewalt, Angst, Kauf- oder Kommunikationsrisiken). Ein häufiger Denkfehler im Alltag: „FSK 0“ ist eine rechtliche Prüfung gegen Entwicklungsbeeinträchtigung, aber KEINE pädagogische Empfehlung für Säuglinge oder Zweijährige (dort bleibt die AWMF-Empfehlung bei 0 Minuten!).",
       "Ein oft übersehenes Schutzfeld betrifft die Erwachsenen selbst: Sharenting — das Teilen von Kinderfotos oder -videos durch Eltern. Wie SCHAU HIN! unter Bezug auf jugendschutz.net hervorhebt, umfasst Sharenting ausdrücklich nicht nur öffentliche Social-Media-Profile, sondern auch scheinbar private Messenger-Gruppen und Statusmeldungen (z. B. WhatsApp, Telegram, Signal), aus denen Bilder mit einem Screenshot jederzeit weiterverbreitet werden können.",
-      "Rechtlich lohnt beim Sharenting höchste Präzision: § 22 KunstUrhG (Recht am eigenen Bild) ist eine Einwilligungsnorm — Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden (mit eng begrenzten gesetzlichen Ausnahmen in § 23 Abs. 1 KunstUrhG wie Beiwerk oder Versammlungen, die nach § 23 Abs. 2 niemals berechtigte Interessen des Kindes verletzen dürfen). § 22 KunstUrhG ist kein pauschales gesetzliches Totalverbot jedes Kinderfotos: Bei jungen Kindern handeln die Sorgeberechtigten treuhänderisch im Kindeswohl, und mit wachsender Einsichtsfähigkeit (oft bereits im Grundschulalter) muss das Kind selbst mitentscheiden dürfen.",
+      "Rechtlich lohnt beim Sharenting höchste Präzision: § 22 KunstUrhG (Recht am eigenen Bild) ist eine Einwilligungsnorm — Bildnisse dürfen nur mit Einwilligung des Abgebildeten verbreitet oder öffentlich zur Schau gestellt werden (mit eng begrenzten gesetzlichen Ausnahmen in § 23 Abs. 1 KunstUrhG wie Beiwerk oder Versammlungen, die nach § 23 Abs. 2 niemals berechtigte Interessen des Kindes verletzen dürfen). § 22 KunstUrhG ist kein pauschales gesetzliches Totalverbot jedes Kinderfotos: Laut SCHAU HIN! entscheiden bei Kindern bis etwa 7 Jahre die Erziehungsberechtigten treuhänderisch im Kindeswohl; zwischen etwa 8 und 17 Jahren ist für eine Veröffentlichung in der Regel die gemeinsame Zustimmung von Kind UND Erziehungsberechtigten erforderlich (also beispielsweise bereits bei der 8- bis 10-jährigen Lina!).",
       "Genau deshalb trennen Fachstellen wie SCHAU HIN! und klicksafe die juristische Mindestgrenze sauber vom pädagogisch-präventiven Schutzgrundsatz: Auch wenn Eltern ein Foto rechtlich teilen dürften, gilt aus Schutz vor Daten- und KI-Missbrauch, Kontrollverlust und späterem Spott im Zweifel: keine leicht bekleideten, intimen, peinlichen oder klar erkennbaren Kinderbilder in öffentliche Feeds oder große Status-Verteiler stellen — und fremde Kinder (z. B. vom Kindergeburtstag) ohne ausdrückliche Einwilligung ihrer Eltern überhaupt nicht hochladen.",
     ],
     takeaway:
       "Mitwachsende Medienregeln verbinden AWMF-Grenzen mit pädagogischer Begleitung (fragFINN, FSK/USK nach §§ 12, 14 JuSchG als Mindestgrenze — keine Nutzungsempfehlung!). Beim Sharenting gilt: § 22 KunstUrhG ist eine Einwilligungsnorm (§ 23 Ausnahmen), und präventiv gehören erkennbare oder intime Kinderfotos nicht in Feeds oder große Messenger-Statusmeldungen.",
     safetyNote: {
-      title: "Sharenting-Schutz & fremde Kinderfotos",
-      body: "Einmal in Social Media oder einen großen Messenger-Status gesendet, verlieren Eltern die Kontrolle über Kinderbilder (Screenshots, Weiterleitung, KI-Verarbeitung). Teile keine Bade-, Kranken-, Wut- oder erkennbaren Alltagsfotos online, beziehe dein Kind altersgemäß ein und verbreite niemals Fotos fremder Kinder ohne Zustimmung ihrer Sorgeberechtigten (§ 22 KunstUrhG).",
+      title: "Sharenting-Schutz, Zustimmung ab ca. 8 Jahren & fremde Kinderfotos",
+      body: "Einmal in Social Media oder einen großen Messenger-Status gesendet, verlieren Eltern die Kontrolle über Kinderbilder (Screenshots, Weiterleitung, KI-Verarbeitung). Teile keine Bade-, Kranken-, Wut- oder erkennbaren Alltagsfotos online. Laut SCHAU HIN! entscheiden bis etwa 7 Jahre die Erziehungsberechtigten, zwischen etwa 8 und 17 Jahren ist in der Regel die Zustimmung von Kind UND Erziehungsberechtigten nötig — und fremde Kinderfotos dürfen niemals ohne Zustimmung ihrer Sorgeberechtigten verbreitet werden (§ 22 KunstUrhG).",
     },
     figureId: "media-rules-sharenting",
     quiz: {
@@ -425,25 +428,25 @@ export const LB4_LESSONS: readonly Lesson[] = [
           text: "Lina (9 J.) recherchiert für ein Referat gemeinsam mit Sam über fragFINN.de innerhalb der vereinbarten Medienzeit.",
           target: 0,
           feedback:
-            "Richtig: Beaufsichtigter Zugang über eine geprüfte Kindersuchmaschine passt ideal zu 9–12 Jahren.",
+            "Beaufsichtigter Zugang über eine geprüfte Kindersuchmaschine passt ideal zu 9–12 Jahren.",
         },
         {
           text: "„Der Film hat FSK 0 — also kann Mika (18 Monate) ihn doch ruhig allein schauen!“",
           target: 1,
           feedback:
-            "Richtig: FSK 0 (§ 14 JuSchG) ist eine Jugendschutz-Mindestgrenze, keine medizinische Empfehlung — unter 3 J. gilt nach AWMF 0 Min.",
+            "FSK 0 (§ 14 JuSchG) ist eine Jugendschutz-Mindestgrenze, keine medizinische Empfehlung — unter 3 J. gilt nach AWMF 0 Min.",
         },
         {
           text: "Ein Foto von Noah (4 J.) im Planschbecken — zusammen mit zwei Kita-Kindern — wird in den WhatsApp-Status gestellt.",
           target: 2,
           feedback:
-            "Richtig: Doppeltes Risiko — leicht bekleidetes Kinderfoto im Status-Verteiler PLUS fehlende Einwilligung für fremde Kinder (§ 22 KunstUrhG).",
+            "Doppeltes Risiko — leicht bekleidetes Kinderfoto im Status-Verteiler PLUS fehlende Einwilligung für fremde Kinder (§ 22 KunstUrhG).",
         },
         {
           text: "Ab 10 Jahren vereinbart die Familie schriftlich ein kleines Wochenkontingent und feste handyfreie Zonen für alle — auch für die Eltern.",
           target: 0,
           feedback:
-            "Richtig: Transparente, gemeinsam getragene Regeln (SCHAU HIN!, klicksafe) fördern Eigenverantwortung und reduzieren Streit.",
+            "Transparente, gemeinsam getragene Regeln (SCHAU HIN!, klicksafe) fördern Eigenverantwortung und reduzieren Streit.",
         },
       ],
     },

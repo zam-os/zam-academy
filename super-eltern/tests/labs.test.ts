@@ -4,6 +4,8 @@ import {
   CHILD_SAFETY_INITIAL,
   CHILD_SAFETY_SCENES,
   evaluateChildSafety,
+  SAFETY_ACTIONS,
+  SAFETY_RISK_LEVELS,
 } from "../src/models/child-safety-lab";
 import {
   CONFLICT_LAB_INITIAL,
@@ -19,6 +21,8 @@ import {
   evaluateMediaAwmf,
   MEDIA_AWMF_INITIAL,
   MEDIA_AWMF_SCENES,
+  MEDIA_NEXT_STEPS,
+  MEDIA_VERDICTS,
 } from "../src/models/media-awmf-lab";
 import {
   evaluatePlayLeisure,
@@ -357,15 +361,32 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
 });
 
 describe("Hauptlabor 2: Alltagskonflikt- & Co-Regulations-Prüfstand", () => {
-  it("starts with 0/3 goals, shows qualitative non-score SVG and rejects daytime hotline at 2am", () => {
+  it("starts with 0/3 goals, empty 'offen' bars before choice, separates sibling moderation from parent apology and rejects daytime hotline at 2am", () => {
     expect(CONFLICT_SCENES).toHaveLength(8);
     const ev0 = evaluateConflictLab(CONFLICT_LAB_INITIAL);
     expect(ev0.goals).toHaveLength(3);
     expect(ev0.goals.every((g) => !g.done)).toBe(true);
+    expect(ev0.axes.every((a) => a.level === "offen" && a.barPercent === 0)).toBe(true);
     const html = labHtml("conflict-coregulation", initialLabStates());
     expect(html).toContain("<svg");
     expect(html).toContain("kein Eltern-Score");
+    expect(html).not.toContain("geschwächt");
     expect(html).not.toContain('class="lab-ok"');
+    expect(html).not.toContain("Schreibelastung");
+
+    // Sibling conflict uses sibling moderation (NOT parent apology!)
+    const sibOk = evaluateConflictLab({
+      sceneId: "mika-lina-geschwisterstreit",
+      immediateAction: "moderate-sibling-conflict",
+      aftercareStep: "calm-debrief-or-repair",
+    });
+    expect(sibOk.allOk).toBe(true);
+    const sibWrongApology = evaluateConflictLab({
+      sceneId: "mika-lina-geschwisterstreit",
+      immediateAction: "repair-own-outburst",
+      aftercareStep: "calm-debrief-or-repair",
+    });
+    expect(sibWrongApology.allOk).toBe(false);
 
     // Calling daytime Elterntelefon at 2am MUST NOT pass!
     const nightDaytime = evaluateConflictLab({
@@ -461,10 +482,55 @@ describe("Hauptlabor 4a: Akuter Kinder- & Haushaltssicherheits-Prüfstand (0–1
     const helmetWrong = evaluateChildSafety({
       sceneId: "noah-4j-laufrad-helm",
       riskAssessment: "legal-duty",
-      chosenAction: "preventive-home-or-helmet",
+      chosenAction: "helmet-empfehlung-abnehmen",
     });
     expect(helmetWrong.allOk).toBe(false);
     expect(helmetWrong.issues.join(" ")).toContain("§ 21a Abs. 2 StVO");
+
+    // PR #403 Review Regression 1 (Codex #1): EVERY wrong action in button battery scene keeps urgent hospital instruction visible!
+    for (const act of SAFETY_ACTIONS) {
+      if (act.id === "immediate-clinic-112") continue;
+      const ev = evaluateChildSafety({
+        sceneId: "noah-3j-knopfzelle",
+        riskAssessment: "acute-emergency",
+        chosenAction: act.id,
+      });
+      expect(ev.allOk).toBe(false);
+      expect(ev.hardHazard).toBe(true);
+      expect(ev.issues[0]).toContain("Kinderklinik");
+      expect(ev.issues[0]).toContain("112");
+      expect(ev.issues[0]).toContain("KEIN Erbrechen");
+    }
+
+    // PR #403 Review Regression 2 (Claude #6): wait-and-watch on non-battery scenes MUST NOT show button battery / hospital text!
+    for (const sceneId of ["mika-2j-treppe-fenster", "lina-6j-kurzstrecke-auto", "noah-4j-laufrad-helm"] as const) {
+      const ev = evaluateChildSafety({
+        sceneId,
+        riskAssessment: "high-preventable-risk",
+        chosenAction: "wait-and-watch",
+      });
+      expect(ev.hardHazard).toBe(true);
+      const joinedIssues = ev.issues.join(" ");
+      expect(joinedIssues).not.toContain("Knopfzelle");
+      expect(joinedIssues).not.toContain("Speiseröhre");
+      expect(joinedIssues).not.toContain("Kinderklinik");
+    }
+
+    // PR #403 Review Regression 3 (Codex #4): When both fields are selected and step 2 is ALREADY right, banner must point to step 1!
+    for (const scene of CHILD_SAFETY_SCENES) {
+      for (const r of SAFETY_RISK_LEVELS) {
+        if (r.id === scene.expectedRisk || r.id === "safe-practice") continue;
+        const st = initialLabStates();
+        st.childSafety = {
+          sceneId: scene.id,
+          riskAssessment: r.id,
+          chosenAction: scene.expectedAction,
+        };
+        const rendered = labHtml("child-safety", st);
+        expect(rendered).toContain("2 / 2 gewählt — Risiko-Stufe prüfen");
+        expect(rendered).not.toContain("2 / 2 gewählt — Maßnahme wählen");
+      }
+    }
 
     // Exhaustive hard safety invariant across all 10 scenes
     for (const scene of CHILD_SAFETY_SCENES) {
@@ -504,7 +570,10 @@ describe("Hauptlabor 4b: AWMF-S2k-Medien- & Bildschirmzeit-Prüfstand (0–10 Ja
     const ev0 = evaluateMediaAwmf(MEDIA_AWMF_INITIAL);
     expect(ev0.goals).toHaveLength(3);
     expect(ev0.goals.every((g) => !g.done)).toBe(true);
-    expect(labHtml("media-awmf", initialLabStates())).toContain("<svg");
+    const html0 = labHtml("media-awmf", initialLabStates());
+    expect(html0).toContain("<svg");
+    expect(html0).toContain("keine eigene Spielkonsole");
+    expect(html0).toContain("kein freier Internetzugang");
 
     const states = initialLabStates();
     states.mediaAwmf = {
@@ -549,6 +618,31 @@ describe("Hauptlabor 4b: AWMF-S2k-Medien- & Bildschirmzeit-Prüfstand (0–10 Ja
         expect(falseApproval.hardViolation).toBe(true);
         expect(falseApproval.statusLevel).toBe("hazard");
         expect(falseApproval.allOk).toBe(false);
+      }
+
+      // PR #403 Review Regression (Codex #4): When both fields chosen and step 2 is ALREADY right, banner must point to step 1!
+      for (const v of MEDIA_VERDICTS) {
+        if (v.id === scene.expectedVerdict || v.id === "compatible-with-awmf") continue;
+        const st = initialLabStates();
+        st.mediaAwmf = {
+          sceneId: scene.id,
+          verdict: v.id,
+          nextStep: scene.expectedNextStep,
+        };
+        const rendered = labHtml("media-awmf", st);
+        expect(rendered).toContain("2 / 2 gewählt — Einordnung prüfen");
+        expect(rendered).not.toContain("2 / 2 gewählt — nächsten Schritt wählen");
+      }
+      for (const ns of MEDIA_NEXT_STEPS) {
+        if (ns.id === scene.expectedNextStep || ns.unsafeAlways) continue;
+        const st = initialLabStates();
+        st.mediaAwmf = {
+          sceneId: scene.id,
+          verdict: scene.expectedVerdict,
+          nextStep: ns.id,
+        };
+        const rendered = labHtml("media-awmf", st);
+        expect(rendered).toContain("2 / 2 gewählt — nächsten Schritt prüfen");
       }
     }
   });

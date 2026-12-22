@@ -277,7 +277,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
           text: "Mehrmals täglich aktive Bodenzeit, davon mindestens 30 Min. wache Bauchlage über den Tag verteilt (WHO 2019).",
           target: 0,
           feedback:
-            "Richtig: Die wache Bauchlage („Tummy Time“) stärkt Säuglinge unter 1 Jahr; 180 Min. gelten erst ab 1 Jahr.",
+            "Die wache Bauchlage („Tummy Time“) stärkt noch nicht mobile Säuglinge unter 1 Jahr; 180 Min. gelten erst ab 1 Jahr.",
         },
         {
           text: "Mindestens 180 Min. Gesamtbewegung am Tag (BIÖG 4–6 J. & WHO 3–4 J.), davon mindestens 60 Min. mittlere bis hohe Intensität (WHO).",
