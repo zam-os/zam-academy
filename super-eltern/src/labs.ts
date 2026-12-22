@@ -1,6 +1,22 @@
 import { svgIcon } from "./figures/icons";
 import type { LabKind } from "./model/types";
 import {
+  CHILD_SAFETY_INITIAL,
+  CHILD_SAFETY_SCENES,
+  type ChildSafetyState,
+  evaluateChildSafety,
+  SAFETY_ACTIONS,
+  SAFETY_RISK_LEVELS,
+} from "./models/child-safety-lab";
+import {
+  CONFLICT_ACTIONS,
+  CONFLICT_AFTERCARE,
+  CONFLICT_LAB_INITIAL,
+  CONFLICT_SCENES,
+  type ConflictLabState,
+  evaluateConflictLab,
+} from "./models/conflict-coregulation-lab";
+import {
   CORE_NEEDS,
   DEV_COMPASS_INITIAL,
   DEV_SCENES,
@@ -8,6 +24,14 @@ import {
   evaluateDevCompass,
   PARENT_RESPONSES,
 } from "./models/dev-compass-lab";
+import {
+  evaluateMediaAwmf,
+  MEDIA_AWMF_INITIAL,
+  MEDIA_AWMF_SCENES,
+  MEDIA_NEXT_STEPS,
+  MEDIA_VERDICTS,
+  type MediaAwmfState,
+} from "./models/media-awmf-lab";
 import {
   evaluatePlayLeisure,
   PLAY_AGE_SPECS,
@@ -26,7 +50,10 @@ import { esc, fmt } from "./workshop";
 export interface AllLabStates {
   devCompass: DevCompassState;
   sleepSids: SleepSidsState;
+  conflictCoregulation: ConflictLabState;
   playLeisure: PlayLeisureState;
+  childSafety: ChildSafetyState;
+  mediaAwmf: MediaAwmfState;
   /** Reached goal IDs per lab persisted across profile/scene switches, strictly separate from live safety verdicts. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -35,14 +62,20 @@ export function initialLabStates(): AllLabStates {
   return {
     devCompass: { ...DEV_COMPASS_INITIAL },
     sleepSids: { ...SLEEP_SIDS_INITIAL },
+    conflictCoregulation: { ...CONFLICT_LAB_INITIAL },
     playLeisure: {
       ...PLAY_LEISURE_INITIAL,
       blocks: { ...PLAY_LEISURE_INITIAL.blocks },
     },
+    childSafety: { ...CHILD_SAFETY_INITIAL },
+    mediaAwmf: { ...MEDIA_AWMF_INITIAL },
     reachedGoals: {
       "dev-compass": new Set<string>(),
       "sleep-sids": new Set<string>(),
+      "conflict-coregulation": new Set<string>(),
       "play-leisure": new Set<string>(),
+      "child-safety": new Set<string>(),
+      "media-awmf": new Set<string>(),
     },
   };
 }
@@ -479,14 +512,287 @@ function renderPlayLeisureLab(state: PlayLeisureState, reachedSet: Set<string>):
   </section>`;
 }
 
+function renderConflictCoregulationLab(
+  state: ConflictLabState,
+  reachedSet: Set<string>,
+): string {
+  const ev = evaluateConflictLab(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+
+  const step1Done = state.immediateAction !== "unselected";
+  const step2Done = state.aftercareStep !== "unselected";
+  const statusPillLabel =
+    ev.statusLevel === "ok"
+      ? "✓ Tragfähige Co-Regulation"
+      : ev.statusLevel === "hazard"
+        ? "✕ Schutzgrenze verletzt"
+        : step1Done || step2Done
+          ? `○ ${Number(step1Done) + Number(step2Done)} / 2 gewählt`
+          : "○ Noch offen";
+
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 226" role="img" aria-label="Qualitative Wirkungseinordnung für ${esc(ev.scene.childLabel)} im Alltagskonflikt- und Co-Regulations-Prüfstand">
+    <rect x="0" y="0" width="690" height="226" rx="12" class="svg-canvas"/>
+    <text x="20" y="24" class="svg-small-strong">${esc(ev.scene.childLabel)} · ${esc(ev.scene.timeHint)}</text>
+    <rect x="478" y="8" width="192" height="24" rx="7" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
+    <text x="574" y="24" text-anchor="middle" class="svg-sub-tiny" font-weight="600">${statusPillLabel}</text>
+    <text x="20" y="46" class="svg-sub-tiny">Eigene qualitative Einordnung (kein Eltern-Score, keine Messwerte — Fokus auf Schutz &amp; Beziehung)</text>
+    ${ev.axes
+      .map((axis, idx) => {
+        const y = 64 + idx * 36;
+        const barW = Math.round((axis.barPercent / 100) * 350);
+        const cls =
+          axis.level === "stark"
+            ? "svg-ok-fill"
+            : axis.level === "verletzt"
+              ? "svg-warn-fill"
+              : "svg-viz-active";
+        return `<text x="20" y="${y + 14}" class="svg-tiny">${esc(axis.label)}</text>
+          <rect x="220" y="${y + 2}" width="350" height="16" rx="8" class="svg-track"/>
+          <rect x="220" y="${y + 2}" width="${barW}" height="16" rx="8" class="${cls}"/>
+          <text x="584" y="${y + 14}" class="svg-sub-tiny" font-weight="600">${esc(axis.level)}</text>`;
+      })
+      .join("")}
+  </svg>`;
+
+  return `<section class="panel lab-panel" data-lab="conflict-coregulation" aria-labelledby="lab-conflict-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 2 · CO-REGULATIONS-PRÜFSTAND</span></div>
+    <h2 id="lab-conflict-title">Alltagskonflikt- &amp; Co-Regulations-Prüfstand</h2>
+    <p class="small">Trainiere an 8 fiktiven Szenen (inkl. 2-Uhr-Nachtkrise am schreienden Baby) ruhige Co-Regulation, klare Grenzen und echte 24/7-Notfallwege — bewusst ohne künstlichen „Eltern-Score“.</p>
+    ${svg}
+    <div class="lab-label-card" style="margin:12px 0">
+      <div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>${esc(ev.scene.timeHint)}</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>
+    </div>
+    <div class="lab-controls">
+      <label class="lab-span-full">Fiktive Alltagsszene wählen
+        <select data-cc="sceneId">${CONFLICT_SCENES.map(
+          (s) =>
+            `<option value="${s.id}" ${s.id === state.sceneId ? "selected" : ""}>${esc(s.childLabel)}: ${esc(s.title)}</option>`,
+        ).join("")}</select>
+      </label>
+      <label class="lab-span-full">1. Unmittelbare Eltern-Reaktion
+        <select data-cc="immediateAction">
+          <option value="unselected" ${state.immediateAction === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${CONFLICT_ACTIONS.map(
+            (a) =>
+              `<option value="${a.id}" ${a.id === state.immediateAction ? "selected" : ""}>${esc(a.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+      <label class="lab-span-full">2. Schritt danach (Nachbereitung &amp; Beziehung)
+        <select data-cc="aftercareStep">
+          <option value="unselected" ${state.aftercareStep === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${CONFLICT_AFTERCARE.map(
+            (a) =>
+              `<option value="${a.id}" ${a.id === state.aftercareStep ? "selected" : ""}>${esc(a.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+    </div>
+    ${
+      ev.statusLevel === "ok"
+        ? `<div class="lab-ok" role="status">${esc(ev.summary)}<p class="small" style="margin:6px 0 0"><strong>Schutz- &amp; Rechtsrahmen:</strong> ${esc(ev.scene.legalSafetyNote)}</p></div>`
+        : ev.statusLevel === "hazard"
+          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
+          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
+    }
+    ${goalsHtml(trackedGoals)}
+  </section>`;
+}
+
+function renderChildSafetyLab(state: ChildSafetyState, reachedSet: Set<string>): string {
+  const ev = evaluateChildSafety(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const domains: readonly { readonly id: "wasser" | "knopfzelle-gift" | "sturz-hitze" | "verkehr"; readonly label: string }[] = [
+    { id: "wasser", label: "Wasser · BAG" },
+    { id: "knopfzelle-gift", label: "Knopfzelle · BfR" },
+    { id: "sturz-hitze", label: "Sturz & Hitze" },
+    { id: "verkehr", label: "StVO §§ 21/21a" },
+  ];
+
+  const csStep1 = state.riskAssessment !== "unselected";
+  const csStep2 = state.chosenAction !== "unselected";
+  const csBanner =
+    ev.statusLevel === "ok"
+      ? "✓ Risiko &amp; Maßnahme sicher gelöst"
+      : ev.statusLevel === "hazard"
+        ? "✕ Gefährliche Wahl — Schwerunfall-Risiko nicht entschärft"
+        : csStep1 || csStep2
+          ? `○ ${Number(csStep1) + Number(csStep2)} / 2 gewählt — ${csStep1 ? "Maßnahme wählen" : "Risiko einordnen"}`
+          : "○ Risiko-Stufe und Schutzmaßnahme auswählen";
+
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 184" role="img" aria-label="Sicherheits-Prüfstand für ${esc(ev.scene.childLabel)} im Bereich ${esc(ev.scene.domainLabel)}">
+    <rect x="0" y="0" width="690" height="184" rx="12" class="svg-canvas"/>
+    <text x="20" y="24" class="svg-small-strong">Prüfbereich: ${esc(ev.scene.domainLabel)} · ${esc(ev.scene.childLabel)}</text>
+    ${domains
+      .map((d, i) => {
+        const x = 20 + i * 165;
+        const active = d.id === ev.scene.domain;
+        return `<rect x="${x}" y="38" width="155" height="32" rx="8" class="${active ? "svg-accent-soft" : "svg-card"}" stroke-width="${active ? "2.4" : "1.2"}"/>
+          <text x="${x + 77.5}" y="58" text-anchor="middle" class="${active ? "svg-small-strong" : "svg-sub-tiny"}">${esc(d.label)}</text>`;
+      })
+      .join("")}
+    <rect x="20" y="86" width="650" height="44" rx="10" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
+    <text x="345" y="113" text-anchor="middle" class="svg-small-strong">${csBanner}</text>
+    <text x="20" y="156" class="svg-sub-tiny">Quellenanker dieser Szene: ${esc(ev.scene.sourceTag)} · Strenge Sicherheitsinvariante aktiv</text>
+  </svg>`;
+
+  return `<section class="panel lab-panel" data-lab="child-safety" aria-labelledby="lab-safety-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 4A · SICHERHEITS-PRÜFSTAND</span></div>
+    <h2 id="lab-safety-title">Akuter Kinder- &amp; Haushaltssicherheits-Prüfstand (0–10 Jahre)</h2>
+    <p class="small">Prüfe 10 realistische Alltagsszenen auf versteckte Lebensgefahren, vermeidbare Haushaltsrisiken sowie den Unterschied zwischen Gesetz (§ 21 StVO) und Empfehlung (§ 21a StVO).</p>
+    ${svg}
+    <div class="lab-label-card" style="margin:12px 0">
+      <div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>${esc(ev.scene.domainLabel)}</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>
+    </div>
+    <div class="lab-controls">
+      <label class="lab-span-full">Fiktive Alltagsszene wählen (10 Fälle)
+        <select data-cs="sceneId">${CHILD_SAFETY_SCENES.map(
+          (s) =>
+            `<option value="${s.id}" ${s.id === state.sceneId ? "selected" : ""}>${esc(s.childLabel)}: ${esc(s.title)}</option>`,
+        ).join("")}</select>
+      </label>
+      <label class="lab-span-full">1. Risiko- &amp; Rechtseinordnung
+        <select data-cs="riskAssessment">
+          <option value="unselected" ${state.riskAssessment === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${SAFETY_RISK_LEVELS.map(
+            (r) =>
+              `<option value="${r.id}" ${r.id === state.riskAssessment ? "selected" : ""}>${esc(r.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+      <label class="lab-span-full">2. Konkrete Schutz- oder Notfallmaßnahme
+        <select data-cs="chosenAction">
+          <option value="unselected" ${state.chosenAction === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${SAFETY_ACTIONS.map(
+            (a) =>
+              `<option value="${a.id}" ${a.id === state.chosenAction ? "selected" : ""}>${esc(a.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+    </div>
+    ${
+      ev.statusLevel === "ok"
+        ? `<div class="lab-ok" role="status">${esc(ev.summary)}</div>`
+        : ev.statusLevel === "hazard"
+          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
+          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
+    }
+    ${goalsHtml(trackedGoals)}
+  </section>`;
+}
+
+function renderMediaAwmfLab(state: MediaAwmfState, reachedSet: Set<string>): string {
+  const ev = evaluateMediaAwmf(state);
+  const trackedGoals = recordReachedGoals(ev.goals, reachedSet);
+  const bands: readonly { readonly id: "0-3" | "3-6" | "6-9" | "9-12"; readonly title: string; readonly sub: string }[] = [
+    { id: "0-3", title: "0–3 Jahre", sub: "0 Min. (kein TV)" },
+    { id: "3-6", title: "3–6 Jahre", sub: "≤ 30 Min. einz. Tage" },
+    { id: "6-9", title: "6–9 Jahre", sub: "≤ 30–45 Min. einz. T." },
+    { id: "9-12", title: "9–12 Jahre", sub: "≤ 45–60 Min. täglich" },
+  ];
+
+  const maStep1 = state.verdict !== "unselected";
+  const maStep2 = state.nextStep !== "unselected";
+  const maBanner =
+    ev.statusLevel === "ok"
+      ? "✓ Leitliniengerecht &amp; altersklar eingeordnet"
+      : ev.statusLevel === "hazard"
+        ? "✕ Leitplanke verletzt (AWMF S2k / Sharenting)"
+        : maStep1 || maStep2
+          ? `○ ${Number(maStep1) + Number(maStep2)} / 2 gewählt — ${maStep1 ? "nächsten Schritt wählen" : "Einordnung wählen"}`
+          : "○ Einordnung und nächsten Schritt wählen";
+
+  const svg = `<svg class="lab-svg" viewBox="0 0 690 198" role="img" aria-label="AWMF-S2k-Altersstufen-Leiste für ${esc(ev.scene.childLabel)}">
+    <rect x="0" y="0" width="690" height="198" rx="12" class="svg-canvas"/>
+    <text x="20" y="24" class="svg-small-strong">AWMF S2k 027-075 · Aktive Altersstufe: ${esc(ev.scene.childLabel)}</text>
+    ${bands
+      .map((b, i) => {
+        const x = 20 + i * 165;
+        const active = b.id === ev.scene.ageBand;
+        return `<rect x="${x}" y="38" width="155" height="52" rx="8" class="${active ? "svg-accent-soft" : "svg-card"}" stroke-width="${active ? "2.4" : "1.2"}"/>
+          <text x="${x + 77.5}" y="60" text-anchor="middle" class="${active ? "svg-small-strong" : "svg-tiny"}">${esc(b.title)}</text>
+          <text x="${x + 77.5}" y="79" text-anchor="middle" class="svg-sub-tiny">${esc(b.sub)}</text>`;
+      })
+      .join("")}
+    <rect x="20" y="106" width="650" height="42" rx="10" class="${ev.statusLevel === "ok" ? "svg-ok-fill" : ev.statusLevel === "hazard" ? "svg-warn-fill" : "svg-highlight-row"}" opacity="${ev.statusLevel === "caution" ? "1" : "0.24"}"/>
+    <text x="345" y="132" text-anchor="middle" class="svg-small-strong">${maBanner}</text>
+    <text x="20" y="174" class="svg-sub-tiny">Alle Alter: nie zur Beruhigung, Belohnung oder Bestrafung · kein Bildschirm beim Essen · &lt; 9 J. keine Konsole &amp; kein freies Internet</text>
+  </svg>`;
+
+  return `<section class="panel lab-panel" data-lab="media-awmf" aria-labelledby="lab-media-title">
+    <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("lab", 14)} HAUPTLABOR 4B · MEDIEN-PRÜFSTAND</span></div>
+    <h2 id="lab-media-title">AWMF-S2k-Medien- &amp; Bildschirmzeit-Prüfstand (0–10 Jahre)</h2>
+    <p class="small">Prüfe 8 typische Alltagsszenen an der deutschen kinderärztlichen S2k-Leitlinie 027-075, dem Vorbildprinzip gegen Technoference und dem präventiven Sharenting-Schutz.</p>
+    ${svg}
+    <div class="lab-label-card" style="margin:12px 0">
+      <div class="lab-label-head">
+        <strong>${esc(ev.scene.childLabel)} — ${esc(ev.scene.title)}</strong>
+        <small>Stufe ${esc(ev.scene.ageBand)} J.</small>
+      </div>
+      <p style="margin:0">${esc(ev.scene.situation)}</p>
+    </div>
+    <div class="lab-controls">
+      <label class="lab-span-full">Fiktive Alltagsszene wählen (8 Fälle)
+        <select data-ma="sceneId">${MEDIA_AWMF_SCENES.map(
+          (s) =>
+            `<option value="${s.id}" ${s.id === state.sceneId ? "selected" : ""}>${esc(s.childLabel)}: ${esc(s.title)}</option>`,
+        ).join("")}</select>
+      </label>
+      <label class="lab-span-full">1. Einordnung nach AWMF S2k 027-075 / Technoference / Sharenting
+        <select data-ma="verdict">
+          <option value="unselected" ${state.verdict === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${MEDIA_VERDICTS.map(
+            (v) =>
+              `<option value="${v.id}" ${v.id === state.verdict ? "selected" : ""}>${esc(v.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+      <label class="lab-span-full">2. Konkreter nächster Schritt im Familienalltag
+        <select data-ma="nextStep">
+          <option value="unselected" ${state.nextStep === "unselected" ? "selected" : ""}>Bitte wählen …</option>
+          ${MEDIA_NEXT_STEPS.map(
+            (s) =>
+              `<option value="${s.id}" ${s.id === state.nextStep ? "selected" : ""}>${esc(s.label)}</option>`,
+          ).join("")}
+        </select>
+      </label>
+    </div>
+    ${
+      ev.statusLevel === "ok"
+        ? `<div class="lab-ok" role="status">${esc(ev.summary)}</div>`
+        : ev.statusLevel === "hazard"
+          ? `<div class="lab-issues" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
+          : `<div class="lab-caution" role="status"><strong>${esc(ev.summary)}</strong><ul>${ev.issues.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div>`
+    }
+    ${goalsHtml(trackedGoals)}
+  </section>`;
+}
+
 export function labHtml(kind: LabKind, states: AllLabStates): string {
   switch (kind) {
     case "dev-compass":
       return renderDevCompassLab(states.devCompass, states.reachedGoals["dev-compass"]);
     case "sleep-sids":
       return renderSleepSidsLab(states.sleepSids, states.reachedGoals["sleep-sids"]);
+    case "conflict-coregulation":
+      return renderConflictCoregulationLab(
+        states.conflictCoregulation,
+        states.reachedGoals["conflict-coregulation"],
+      );
     case "play-leisure":
       return renderPlayLeisureLab(states.playLeisure, states.reachedGoals["play-leisure"]);
+    case "child-safety":
+      return renderChildSafetyLab(states.childSafety, states.reachedGoals["child-safety"]);
+    case "media-awmf":
+      return renderMediaAwmfLab(states.mediaAwmf, states.reachedGoals["media-awmf"]);
   }
 }
 
@@ -581,6 +887,48 @@ export function bindLab(kind: LabKind, root: HTMLElement, states: AllLabStates):
         const key = cb.dataset.plBlock as keyof PlayLeisureState["blocks"];
         states.playLeisure.blocks[key] = cb.checked;
         rerender(`[data-pl-block="${key}"]`);
+      });
+    });
+  } else if (kind === "conflict-coregulation") {
+    panel.querySelectorAll<HTMLSelectElement>("[data-cc]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        const key = sel.dataset.cc as keyof ConflictLabState;
+        if (key === "sceneId") {
+          states.conflictCoregulation.sceneId = sel.value;
+          states.conflictCoregulation.immediateAction = "unselected";
+          states.conflictCoregulation.aftercareStep = "unselected";
+        } else {
+          (states.conflictCoregulation as unknown as Record<string, unknown>)[key] = sel.value;
+        }
+        rerender(`[data-cc="${key}"]`);
+      });
+    });
+  } else if (kind === "child-safety") {
+    panel.querySelectorAll<HTMLSelectElement>("[data-cs]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        const key = sel.dataset.cs as keyof ChildSafetyState;
+        if (key === "sceneId") {
+          states.childSafety.sceneId = sel.value;
+          states.childSafety.riskAssessment = "unselected";
+          states.childSafety.chosenAction = "unselected";
+        } else {
+          (states.childSafety as unknown as Record<string, unknown>)[key] = sel.value;
+        }
+        rerender(`[data-cs="${key}"]`);
+      });
+    });
+  } else if (kind === "media-awmf") {
+    panel.querySelectorAll<HTMLSelectElement>("[data-ma]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        const key = sel.dataset.ma as keyof MediaAwmfState;
+        if (key === "sceneId") {
+          states.mediaAwmf.sceneId = sel.value;
+          states.mediaAwmf.verdict = "unselected";
+          states.mediaAwmf.nextStep = "unselected";
+        } else {
+          (states.mediaAwmf as unknown as Record<string, unknown>)[key] = sel.value;
+        }
+        rerender(`[data-ma="${key}"]`);
       });
     });
   }

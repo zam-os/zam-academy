@@ -56,7 +56,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · SUPER-MOM / SUPER-DAD (WELTWISSEN · STUFE 1 · LB 1 & LB 3)
+ZAM ACADEMY · SUPER-MOM / SUPER-DAD (WELTWISSEN · STUFE 2 · LB 1–LB 4)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -77,22 +77,28 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Stufe 1 (8 Kernlektionen in LB 1 & LB 3, 3 Hauptlabore):
+Stufe 2 (16 Kernlektionen in LB 1-LB 4, 6 Hauptlabore):
 - Lernbereich 1: Entwicklung, Bindung & altersgerechte Beduerfnisse (0-10 J.)
   (4 Lektionen + Alters- & Beduerfnis-Kompass 0-10 J. sowie
   Schlaf- & SIDS-Sicherheits-Pruefstand inkl. Familienbett-Regeln,
   NZFH-Schuetteltrauma-Notfallkette und § 1631 Abs. 2 BGB)
+- Lernbereich 2: Emotionale Co-Regulation, gewaltfreie Grenzen & Familienfrieden
+  (4 Lektionen + Alltagskonflikt- & Co-Regulations-Pruefstand inkl.
+  2-Uhr-Nachtkrise mit realen 24/7-Hilfen, autoritative Fuehrung,
+  Reparatur ohne Beschamung und Scaffolding)
 - Lernbereich 3: Spielen, Sprache & 0-Euro-Freizeit statt Event-Stress
   (4 Lektionen + 0-Euro-Spiel-, Bewegungs- & Freizeit-Baukasten mit
   altersgenauen BIOeG-/WHO-Richtwerten inkl. < 1 J. Bauchlage,
-  dialogischem Vorlesen, AWMF-S2k-Medienanker sowie Leitplanken zu
-  stillem Ertrinken und Knopfzellen)
-- Stufe 2 & 3 geplant: LB 2 (Co-Regulation & Grenzen), LB 4 (Unfallschutz
-  & Medienbegleitung), LB 5 (Familiengemeinschaft & Kinderfreundschaften)
+  dialogischem Vorlesen und 0-Euro-Freizeit)
+- Lernbereich 4: Kindersicherheit, Unfallpraevention & Medienbegleitung
+  (4 Lektionen + Akuter Kinder- & Haushaltssicherheits-Pruefstand sowie
+  AWMF-S2k-Medien- & Bildschirmzeit-Pruefstand: Ertrinken, Knopfzellen,
+  StVO §§ 21/21a, Vorsorge U1-U9 + neue U10, JuSchG §§ 12/14 & Sharenting)
+- Stufe 3 geplant: LB 5 (Familiengemeinschaft & Kinderfreundschaften)
   und LB 6 (Co-Parenting, Parental Burnout BR^2 & Fruehe Hilfen).
 
 Behalten mit ZAM: Die Zelle "Super-Mom / Super-Dad (ZAM Academy)"
-(32 atomare Karten in 8 Atomen) ist im Academy-Katalog verfuegbar.
+(64 atomare Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

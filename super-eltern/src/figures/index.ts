@@ -562,6 +562,531 @@ export const FIGURES: Readonly<Record<string, FigureDef>> = {
       </g>
     </svg>`,
   },
+
+  "coregulation-cycle": {
+    id: "coregulation-cycle",
+    title: "Co-Regulation im Gefühlssturm: Ruhe → Spiegeln & Grenze → Danach lösen",
+    caption: "Wähle eine Phase, um den Ablauf in der Autonomiephase zu prüfen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur emotionalen Co-Regulation: Eigene Grundruhe, Gefühl spiegeln bei klarer Grenze sowie kurzes Klären nach dem Abklingen.",
+    parts: [
+      {
+        id: "parent-calm",
+        label: "1 · Eigene Ruhe",
+        subtitle: "Anker setzen statt mitbrennen",
+        detail:
+          "Starke Wut ab etwa 1,5 Jahren ist normale Autonomie-Entwicklung (NZFH/BIÖG). Zwei ruhige Atemzüge und im Notfall die NZFH-Atempause schützen vor Überreaktion.",
+      },
+      {
+        id: "mirror-boundary",
+        label: "2 · Spiegeln & Grenze",
+        subtitle: "Gefühl erlauben, Regel halten",
+        detail:
+          "Emotion Coaching (Gottman et al. 1996; Eisenberg et al. 1998) benennt das Gefühl knapp und warm, während die gewaltfreie Grenze ruhig und verlässlich stehen bleibt.",
+      },
+      {
+        id: "after-calm",
+        label: "3 · Danach lösen",
+        subtitle: "Erst nach dem Sturm erklären",
+        detail:
+          "Mitten im Wutanfall kommen lange Erklärungen nicht an. Erst wenn das Nervensystem abgeklungen ist, helfen eine kleine Wahl im Rahmen oder ein Plan fürs nächste Mal.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["coregulation-cycle"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("coregulation-cycle", 0, sel, "1. Eigene Grundruhe herstellen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="78" width="174" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kind im Gefühlssturm</text>
+        <rect x="42" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Ausatmen · sicher</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Eigene Ruhe</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Autonomie statt „Trotz“</text>
+      </g>
+      <g ${hotspot("coregulation-cycle", 1, sel, "2. Gefühl spiegeln und Grenze ruhig halten", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">„Du bist richtig wütend“</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Grenze bleibt stabil</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Spiegeln &amp; Grenze</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Gottman 96 · Eisenberg 98</text>
+      </g>
+      <g ${hotspot("coregulation-cycle", 2, sel, "3. Erst nach der Beruhigung besprechen und lösen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="78" width="174" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Sturm klingt ab</text>
+        <rect x="504" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Kurzer Plan · Wahl</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Danach lösen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Ohne Vortrag im Sturm</text>
+      </g>
+    </svg>`,
+  },
+
+  "parenting-matrix-nzfh": {
+    id: "parenting-matrix-nzfh",
+    title: "Wärme + Struktur (autoritativ), § 1631 Abs. 2 BGB & NZFH-Schutz",
+    caption: "Vergleiche autoritative Führung, gesetzliches Gewaltverbot und Schütteltrauma-Notfallkette.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Erziehungsstilen nach Baumrind und Pinquart, dem Gewaltverbot in Paragraph 1631 Absatz 2 BGB und der NZFH-Notfallkette gegen Schütteltrauma.",
+    parts: [
+      {
+        id: "authoritative",
+        label: "1 · Autoritativ",
+        subtitle: "Hohe Wärme + klare Struktur",
+        detail:
+          "Über mehr als 1 000 Studien (Pinquart 2017a/b; Leijten et al. 2019) zeigt die Verbindung aus Wärme, klarer Verhaltenssteuerung und Autonomiegewährung konsistent die günstigsten Ergebnisse — im Gegensatz zu Härte oder Beliebigkeit.",
+      },
+      {
+        id: "bgb-1631",
+        label: "2 · § 1631 BGB",
+        subtitle: "Null Toleranz für Gewalt",
+        detail:
+          "§ 1631 Abs. 2 BGB schließt körperliche Bestrafungen, seelische Verletzungen und entwürdigende Maßnahmen vollständig aus. Empirisch verschärfen „Klapse“ Probleme im Verlauf (Gershoff 2016; Heilmann 2021).",
+      },
+      {
+        id: "nzfh-chain",
+        label: "3 · NZFH-Schutz",
+        subtitle: "Lebensrettende Atempause",
+        detail:
+          "Bei akutem Kontrollverlust am schreienden Baby: sicher ablegen, kurz Raum verlassen, durchatmen, alle paar Minuten nachschauen, Hilfe holen (24/7: 0800 111 0 111 / 116 117; Verdacht → Klinik/112).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["parenting-matrix-nzfh"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("parenting-matrix-nzfh", 0, sel, "1. Autoritative Führung: Wärme plus klare Struktur", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="44" y="76" width="82" height="30" rx="6" class="svg-warn-fill" opacity="0.22"/>
+        <text x="85" y="95" text-anchor="middle" class="svg-sub-tiny">Autoritär</text>
+        <rect x="132" y="76" width="84" height="30" rx="6" class="svg-ok-fill" opacity="0.3"/>
+        <text x="174" y="95" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Autoritativ</text>
+        <rect x="44" y="114" width="82" height="30" rx="6" class="svg-track"/>
+        <text x="85" y="133" text-anchor="middle" class="svg-sub-tiny">Vernachl.</text>
+        <rect x="132" y="114" width="84" height="30" rx="6" fill="var(--viz-b)" opacity="0.2"/>
+        <text x="174" y="133" text-anchor="middle" class="svg-sub-tiny">Permissiv</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Wärme + Struktur</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Pinquart 2017a/b</text>
+      </g>
+      <g ${hotspot("parenting-matrix-nzfh", 1, sel, "2. Paragraph 1631 Absatz 2 BGB und Evidenz gegen Klapse", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✕ Klaps · Beschämung</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Recht auf Gewaltfreiheit</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">§ 1631 Abs. 2 BGB</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Gershoff 16 · Lancet 21</text>
+      </g>
+      <g ${hotspot("parenting-matrix-nzfh", 2, sel, "3. NZFH-Notfallkette gegen Schütteltrauma", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="76" width="174" height="32" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Ablegen · Raum verlassen</text>
+        <rect x="504" y="116" width="174" height="32" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="136" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Nachschauen · 24/7 / 112</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">NZFH-Schutz</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Nie schütteln (Barr 2012)</text>
+      </g>
+    </svg>`,
+  },
+
+  "conflict-repair-steps": {
+    id: "conflict-repair-steps",
+    title: "Streit moderieren, ehrlich reparieren & Person von Verhalten trennen",
+    caption: "Tippe die drei Bausteine an, um faire Konfliktbegleitung und Reparatur zu vergleichen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur Konfliktbegleitung: Streit moderieren statt Richter spielen, ehrliche elterliche Reparatur ohne Schuldumkehr sowie Trennung von Person und Verhalten.",
+    parts: [
+      {
+        id: "moderate",
+        label: "1 · Moderieren",
+        subtitle: "Sicherheit → beide Gefühle → Plan",
+        detail:
+          "Statt nach dem „Schuldigen“ zu fahnden, sichern Erwachsene zuerst den Körper („Schubsen geht nicht“), spiegeln beide Perspektiven und suchen mit den Kindern eine konkrete Lösung.",
+      },
+      {
+        id: "repair-own",
+        label: "2 · Reparieren",
+        subtitle: "Verantwortung ohne „Aber“",
+        detail:
+          "Wenn Eltern selbst laut wurden, heilt eine klare Entschuldigung ohne Schuldumkehr (Tronick et al. 1978) die Bindung — und zeigt Kindern, wie verantwortliches Wiedergutmachen aussieht.",
+      },
+      {
+        id: "no-labels",
+        label: "3 · Ohne Etiketten",
+        subtitle: "Verhalten begrenzen, Kind achten",
+        detail:
+          "Dauerhafte Stempel („immer bist du so grob“) fördern Trotz und Scham. Klare Sprache trennt das unerwünschte Verhalten sauber vom geliebten Kind.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["conflict-repair-steps"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("conflict-repair-steps", 0, sel, "1. Geschwisterstreit moderieren statt Richter spielen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="78" width="174" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Stopp · beide sehen</text>
+        <rect x="42" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Wiedergutmachung</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Fair moderieren</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Keine Richterrolle</text>
+      </g>
+      <g ${hotspot("conflict-repair-steps", 1, sel, "2. Ehrliche elterliche Reparatur ohne Schuldumkehr", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">„Es tut mir leid — ohne Aber“</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Neuer Morgen-Plan</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Ehrlich reparieren</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Tronick 1978 · Vorbild</text>
+      </g>
+      <g ${hotspot("conflict-repair-steps", 2, sel, "3. Verhalten klar begrenzen ohne abwertende Etiketten", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="78" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny">✕ „Nie passt du auf!“</text>
+        <rect x="504" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Verhalten ≠ Person</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Ohne Beschämung</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Leijten 19 · § 1631 BGB</text>
+      </g>
+    </svg>`,
+  },
+
+  "scaffolding-spectrum": {
+    id: "scaffolding-spectrum",
+    title: "Scaffolding-Spektrum: Zwischen „Rasenmäher-Eltern“ und Alleinlassen",
+    caption: "Wähle eine Zone, um zu sehen, wie Mut und Frustrationstoleranz entstehen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zum Scaffolding: Überbehütung durch Abnehmen, gezieltes Scaffolding in der Mitte und Überforderung durch Alleinlassen.",
+    parts: [
+      {
+        id: "overprotect",
+        label: "1 · Abnehmen",
+        subtitle: "„Rasenmäher-Eltern“ räumen alles weg",
+        detail:
+          "Wer jede kleine Reibung sofort abnimmt, vermeidet kurzfristig Tränen — verhindert aber, dass das Kind spürt: „Ich kann ein Problem Schritt für Schritt selbst lösen.“",
+      },
+      {
+        id: "scaffolding",
+        label: "2 · Scaffolding",
+        subtitle: "Kleinstes Gerüst + warmes Begleiten",
+        detail:
+          "Scaffolding überbrückt nur den noch zu schweren Teilschritt (z. B. Reißverschluss einhaken, Aufgabe verkleinern), hält Frustration kurz mit aus und belässt den Erfolg beim Kind (Ryan & Deci 2000).",
+      },
+      {
+        id: "overload",
+        label: "3 · Alleinlassen",
+        subtitle: "Zu hohe Hürde ohne Halt",
+        detail:
+          "Altersunangemessene Anforderungen ohne Unterstützung überfordern die noch reifenden Exekutiven Funktionen (Diamond 2013) und erzeugen Resignation statt Selbstständigkeit.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["scaffolding-spectrum"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("scaffolding-spectrum", 0, sel, "1. Überbehütung und sofortiges Abnehmen", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="44" y="92" class="svg-sub-tiny">Eltern-Übernahme</text>
+        <rect x="44" y="98" width="170" height="14" rx="7" class="svg-track"/>
+        <rect x="44" y="98" width="154" height="14" rx="7" class="svg-warn-fill" opacity="0.8"/>
+        <text x="44" y="132" class="svg-sub-tiny">Eigenes Erleben</text>
+        <rect x="44" y="138" width="170" height="14" rx="7" class="svg-track"/>
+        <rect x="44" y="138" width="26" height="14" rx="7" fill="var(--viz-a)"/>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Abnehmen</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Kaum Kompetenzerleben</text>
+      </g>
+      <g ${hotspot("scaffolding-spectrum", 1, sel, "2. Gezieltes Scaffolding in der Lernzone", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kleinster Anschub</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.25"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Kind meistert Rest</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Scaffolding</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Mut &amp; Ausdauer wachsen</text>
+      </g>
+      <g ${hotspot("scaffolding-spectrum", 2, sel, "3. Überforderung durch kaltes Alleinlassen", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <text x="506" y="92" class="svg-sub-tiny">Hürde ohne Hilfe</text>
+        <rect x="506" y="98" width="170" height="14" rx="7" class="svg-track"/>
+        <rect x="506" y="98" width="158" height="14" rx="7" class="svg-warn-fill" opacity="0.8"/>
+        <text x="506" y="132" class="svg-sub-tiny">Frust-Blockade</text>
+        <rect x="506" y="138" width="170" height="14" rx="7" class="svg-track"/>
+        <rect x="506" y="138" width="136" height="14" rx="7" class="svg-warn-fill" opacity="0.6"/>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Alleinlassen</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Überfordert &amp; entmutigt</text>
+      </g>
+    </svg>`,
+  },
+
+  "acute-hazards-home": {
+    id: "acute-hazards-home",
+    title: "Die vier kritischen Haushalts- & Alltagsrisiken (0–10 Jahre)",
+    caption: "Klicke auf einen Gefahrenbereich, um die zentrale Schutzregel zu sehen.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur akuten Unfallprävention: Stilles Ertrinken, Knopfzellen und Vergiftung sowie Stürze und Verbrühungen.",
+    parts: [
+      {
+        id: "drowning",
+        label: "1 · Stilles Ertrinken",
+        subtitle: "Wenige cm · lautlos · Griffnähe",
+        detail:
+          "Mehr als jeder fünfte tödliche Kinderunfall ist Ertrinken (BAG). Kleine Kinder versinken lautlos in wenigen Zentimetern Wasser — Schwimmflügel sind kein Schutz; nur permanente erwachsene Griffnähe und sofortiges Ausleeren schützen.",
+      },
+      {
+        id: "button-cells",
+        label: "2 · Knopfzellen & Gift",
+        subtitle: "Verdacht → sofort Klinik / 112",
+        detail:
+          "Verschluckte Knopfzellen verätzen die Speiseröhre binnen kurzer Zeit oft symptomarm (BfR; ESPGHAN < 2 Std.). Sofort Kinderklinik/Notaufnahme (bei Notfall 112), kein Erbrechen auslösen; bei Reinigern/Caps 24/7-Giftnotruf!",
+      },
+      {
+        id: "falls-scalds",
+        label: "3 · Sturz & Verbrühung",
+        subtitle: "Wickeltisch · Treppe · Heißgetränk",
+        detail:
+          "Stürze sind Platz 1 (~125 000 Arztbesuche < 5 J./Jahr, BAG), Verbrühungen treffen meist Kleinkinder (~30 000/Jahr, BAG). Eine Hand am Wickeltisch, keine heißen Getränke auf dem Arm, bauliche Sicherung (Kendrick 2012).",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["acute-hazards-home"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("acute-hazards-home", 0, sel, "1. Stilles Ertrinken: permanente Griffnähe statt Schwimmflügel", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="78" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Lautlos · wenige cm</text>
+        <rect x="42" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Griffnähe · Becken leer</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Stilles Ertrinken</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">BAG · Flügel kein Schutz</text>
+      </g>
+      <g ${hotspot("acute-hazards-home", 1, sel, "2. Knopfzellen und Haushaltsgifte: sofort Kinderklinik oder Giftnotruf", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Knopfzelle: sofort Klinik</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kein Erbrechen · &lt; 2 Std.</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Knopfzellen &amp; Gift</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">BfR · ESPGHAN · 112</text>
+      </g>
+      <g ${hotspot("acute-hazards-home", 2, sel, "3. Sturz und Verbrühung baulich und im Alltag vermeiden", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="78" width="174" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Hand am Wickeltisch</text>
+        <rect x="504" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Kein Heißes am Arm</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Sturz &amp; Hitze</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">BAG · Cochrane 2012</text>
+      </g>
+    </svg>`,
+  },
+
+  "traffic-u10-emergency": {
+    id: "traffic-u10-emergency",
+    title: "Verkehrsrecht (§§ 21, 21a StVO), Vorsorge (U1–U10) & 24/7-Notfallkette",
+    caption: "Entdecke die klare Trennung von Gesetz, Vorsorge und Notfallnummern.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Verkehrssicherheit nach Paragraphen 21 und 21a StVO, Früherkennungsuntersuchungen U1 bis U9 plus neuer U10 und der dreistufigen 24/7-Notfallkette.",
+    parts: [
+      {
+        id: "stvo-split",
+        label: "1 · StVO §§ 21/21a",
+        subtitle: "Kindersitz = Pflicht · Helm = Empfehlung",
+        detail:
+          "§ 21 Abs. 1a StVO schreibt Kindersitze bis 12 Jahre und unter 150 cm ausnahmslos vor. § 21a Abs. 2 StVO enthält dagegen keine Fahrradhelmpflicht — der Helm bleibt dringende Empfehlung (vor dem Klettern abnehmen!).",
+      },
+      {
+        id: "u-vorsorge",
+        label: "2 · U1–U9 + U10",
+        subtitle: "Gelbes Heft, neue U10 & STIKO",
+        detail:
+          "U1–U9 sichern die Vorschulzeit; die vom G-BA am 20. August 2026 beschlossene U10 (9–10 J., in Kraft 18. Dezember 2026) startet nach EBM-Festlegung (binnen 6 Mon.) regulär in den Praxen — ergänzt um J1 & STIKO-Impfkalender.",
+      },
+      {
+        id: "emergency-chain",
+        label: "3 · 112 / 116 117",
+        subtitle: "Dreistufige 24/7-Notfallkette",
+        detail:
+          "112 bei akuter Lebensgefahr/Atemnot/Unfall, 116 117 bei dringenden Beschwerden ohne Lebensgefahr außerhalb der Praxiszeiten, regionale Giftnotrufzentrale bei Vergiftungsverdacht — plus Kurse „Erste Hilfe am Kind“.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["traffic-u10-emergency"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("traffic-u10-emergency", 0, sel, "1. Kindersitzpflicht nach Paragraph 21 StVO versus Fahrradhelm-Empfehlung", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="78" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.24"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Pflicht: &lt; 12 J. / &lt; 150 cm</text>
+        <rect x="42" y="116" width="174" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Helm: dringend empfohlen</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">StVO §§ 21 / 21a</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Gesetz ≠ Empfehlung</text>
+      </g>
+      <g ${hotspot("traffic-u10-emergency", 1, sel, "2. Vorsorge U1 bis U9, neue U10 und STIKO-Impfkalender", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">U1–U9 (0–6 J.) + J1</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Neu: U10 (9–10 J., EBM)</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">Vorsorge &amp; STIKO</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">G-BA · RKI · Erste Hilfe</text>
+      </g>
+      <g ${hotspot("traffic-u10-emergency", 2, sel, "3. 24/7-Notfallkette: 112, 116 117 und Giftnotruf", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="76" width="174" height="26" rx="7" class="svg-warn-fill" opacity="0.22"/>
+        <text x="591" y="93" text-anchor="middle" class="svg-sub-tiny" font-weight="600">112: Lebensgefahr</text>
+        <rect x="504" y="109" width="174" height="26" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="126" text-anchor="middle" class="svg-sub-tiny" font-weight="600">116 117: Bereitschaft</text>
+        <rect x="504" y="142" width="174" height="24" rx="7" class="svg-ok-fill" opacity="0.2"/>
+        <text x="591" y="158" text-anchor="middle" class="svg-sub-tiny">Giftnotruf (24/7 BfR)</text>
+        <text x="591" y="191" text-anchor="middle" class="svg-label">Notfallkette 24/7</text>
+        <text x="591" y="209" text-anchor="middle" class="svg-sub">Sicher trennen</text>
+      </g>
+    </svg>`,
+  },
+
+  "awmf-screen-bands": {
+    id: "awmf-screen-bands",
+    title: "AWMF S2k 027-075 (0–12 J.): Altersstufen, Co-Viewing & Technoference",
+    caption: "Maßstäbliche Balken der maximalen Freizeit-Bildschirmzeit plus Schutz- und Vorbildregeln.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zur AWMF S2k-Leitlinie 027-075: Früher Schutzraum 0 bis 6 Jahre, Grundschul-Leitplanken 6 bis 12 Jahre sowie elterliches Vorbild und Co-Viewing.",
+    parts: [
+      {
+        id: "early-0-6",
+        label: "1 · 0–6 Jahre",
+        subtitle: "0 Min. (< 3 J.) · ≤ 30 Min. einz. Tage (3–6 J.)",
+        detail:
+          "Unter 3 Jahren keinerlei aktive oder passive Bildschirmnutzung (kein Hintergrund-TV). Von 3 bis 6 Jahren höchstens 30 Min. an einzelnen Tagen und nur gemeinsam mit den Eltern.",
+      },
+      {
+        id: "school-6-12",
+        label: "2 · 6–12 Jahre",
+        subtitle: "9-Jahres-Schwelle beachten",
+        detail:
+          "6–9 J.: höchstens 30–45 Min. an einzelnen Tagen, kein freies Internet & keine eigene Spielkonsole (< 9 J.). 9–12 J.: höchstens 45–60 Min. täglich, Internet nur beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.",
+      },
+      {
+        id: "rolemodel",
+        label: "3 · Vorbild & Co-Viewing",
+        subtitle: "Technoference senken, begleiten",
+        detail:
+          "Qualitativ gute Inhalte mit Co-Viewing wirken günstiger als Hintergrund-TV (Madigan 2020). Eigene Handy-Unterbrechungen (Technoference, McDaniel & Radesky 2018) beim Essen und Spielen bewusst vermeiden.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["awmf-screen-bands"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("awmf-screen-bands", 0, sel, "1. Altersstufen 0 bis 6 Jahre nach AWMF S2k 027-075", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <text x="44" y="88" class="svg-sub-tiny">&lt; 3 J.: 0 Min. (kein TV)</text>
+        <rect x="44" y="94" width="168" height="12" rx="6" class="svg-track"/>
+        <text x="44" y="126" class="svg-sub-tiny">3–6 J.: ≤ 30 Min. (einz. T.)</text>
+        <rect x="44" y="132" width="168" height="12" rx="6" class="svg-track"/>
+        <rect x="44" y="132" width="84" height="12" rx="6" fill="var(--viz-a)"/>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">0–6 Jahre</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">Nie zur Beruhigung</text>
+      </g>
+      <g ${hotspot("awmf-screen-bands", 1, sel, "2. Altersstufen 6 bis 12 Jahre mit 9-Jahres-Schwelle", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <text x="275" y="88" class="svg-sub-tiny">6–9 J.: ≤ 45 Min. (einz. T.)</text>
+        <rect x="275" y="94" width="168" height="12" rx="6" class="svg-track"/>
+        <rect x="275" y="94" width="126" height="12" rx="6" fill="var(--viz-b)"/>
+        <text x="275" y="126" class="svg-sub-tiny">9–12 J.: ≤ 60 Min. täglich</text>
+        <rect x="275" y="132" width="168" height="12" rx="6" class="svg-track"/>
+        <rect x="275" y="132" width="168" height="12" rx="6" class="svg-ok-fill"/>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">6–12 Jahre</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">&lt; 9 J. keine Konsole/Netz</text>
+      </g>
+      <g ${hotspot("awmf-screen-bands", 2, sel, "3. Co-Viewing und Schutz vor elterlicher Technoference", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="78" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Co-Viewing &amp; Gespräch</text>
+        <rect x="504" y="116" width="174" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Handy-Pause beim Essen</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Vorbild zählt</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Madigan 20 · Orben 19</text>
+      </g>
+    </svg>`,
+  },
+
+  "media-rules-sharenting": {
+    id: "media-rules-sharenting",
+    title: "Mitwachsende Medienregeln, JuSchG (§§ 12, 14) & Sharenting (§§ 22, 23 KunstUrhG)",
+    caption: "Wähle eine Säule für die klare Trennung von Pädagogik und Recht.",
+    ariaLabel:
+      "Dreiteiliges Schaubild zu Familien-Medienregeln, Jugendschutz-Kennzeichnungen FSK und USK nach Paragraphen 12 und 14 JuSchG sowie Sharenting nach Paragraphen 22 und 23 KunstUrhG.",
+    parts: [
+      {
+        id: "family-plan",
+        label: "1 · Familienplan",
+        subtitle: "Absprache, Wochenkonto & fragFINN",
+        detail:
+          "Gemeinsame Regeln (inkl. elterlicher Handyzonen), geprüfte Kinderangebote wie fragFINN.de und ab ca. 9–12 J. ein Wochenkontingent (SCHAU HIN!, klicksafe) machen Medienalltag konfliktfreier.",
+      },
+      {
+        id: "juschg-fsk",
+        label: "2 · JuSchG FSK/USK",
+        subtitle: "Mindestgrenze ≠ Empfehlung",
+        detail:
+          "§ 14 Abs. 2 JuSchG regelt fünf Altersstufen (ab 0, 6, 12, 16, keine Jugendfreigabe) plus Inhalts-Deskriptoren (Abs. 2a). „FSK 0“ ist keine medizinische Nutzungsempfehlung für Kleinkinder!",
+      },
+      {
+        id: "sharenting-law",
+        label: "3 · Sharenting",
+        subtitle: "Einwilligung & Schutzgrundsatz",
+        detail:
+          "§ 22 KunstUrhG ist eine Einwilligungsnorm (Ausnahmen § 23), kein pauschales Totalverbot — präventiv (SCHAU HIN!) gehören erkennbare oder intime Kinderfotos aber weder in Social Media noch in große Messenger-Statusmeldungen.",
+      },
+    ],
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 248" role="group" aria-label="${esc(FIGURES["media-rules-sharenting"].ariaLabel)}">
+      <rect x="0" y="0" width="720" height="248" rx="14" class="svg-canvas"/>
+      <g ${hotspot("media-rules-sharenting", 0, sel, "1. Mitwachsende Familienregeln und fragFINN", "tone-a")}>
+        <rect x="24" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(52, 54, 1, "var(--viz-a)")}
+        <rect x="42" y="78" width="174" height="28" rx="7" fill="var(--viz-a)" opacity="0.2"/>
+        <text x="129" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">fragFINN · Wochenkonto</text>
+        <rect x="42" y="116" width="174" height="28" rx="7" class="svg-ok-fill" opacity="0.22"/>
+        <text x="129" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">✓ Regeln für alle</text>
+        <text x="129" y="182" text-anchor="middle" class="svg-label">Familienplan</text>
+        <text x="129" y="201" text-anchor="middle" class="svg-sub">SCHAU HIN! · klicksafe</text>
+      </g>
+      <g ${hotspot("media-rules-sharenting", 1, sel, "2. Jugendschutzgesetz FSK und USK als Mindestgrenze", "tone-b")}>
+        <rect x="255" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(283, 54, 2, "var(--viz-b)")}
+        <rect x="273" y="78" width="174" height="28" rx="7" fill="var(--viz-b)" opacity="0.22"/>
+        <text x="360" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">0 · 6 · 12 · 16 · 18 + Hinw.</text>
+        <rect x="273" y="116" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="360" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">FSK 0 ≠ Empfehlung &lt; 3 J.</text>
+        <text x="360" y="182" text-anchor="middle" class="svg-label">§§ 12, 14 JuSchG</text>
+        <text x="360" y="201" text-anchor="middle" class="svg-sub">Vorab selbst prüfen</text>
+      </g>
+      <g ${hotspot("media-rules-sharenting", 2, sel, "3. Sharenting: Einwilligungsnorm und präventiver Schutz", "tone-c")}>
+        <rect x="486" y="26" width="210" height="196" rx="12" class="svg-card"/>
+        ${badge(514, 54, 3, "var(--viz-c)")}
+        <rect x="504" y="78" width="174" height="28" rx="7" fill="var(--viz-c)" opacity="0.2"/>
+        <text x="591" y="96" text-anchor="middle" class="svg-sub-tiny" font-weight="600">§§ 22, 23 KunstUrhG</text>
+        <rect x="504" y="116" width="174" height="28" rx="7" class="svg-warn-fill" opacity="0.2"/>
+        <text x="591" y="134" text-anchor="middle" class="svg-sub-tiny" font-weight="600">Kein Status / fremde Kinder</text>
+        <text x="591" y="182" text-anchor="middle" class="svg-label">Sharenting-Schutz</text>
+        <text x="591" y="201" text-anchor="middle" class="svg-sub">Recht + Schutzgrundsatz</text>
+      </g>
+    </svg>`,
+  },
 };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {

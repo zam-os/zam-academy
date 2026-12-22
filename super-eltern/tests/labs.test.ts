@@ -1,10 +1,25 @@
 import { describe, expect, it } from "vitest";
 import { initialLabStates, labHtml } from "../src/labs";
 import {
+  CHILD_SAFETY_INITIAL,
+  CHILD_SAFETY_SCENES,
+  evaluateChildSafety,
+} from "../src/models/child-safety-lab";
+import {
+  CONFLICT_LAB_INITIAL,
+  CONFLICT_SCENES,
+  evaluateConflictLab,
+} from "../src/models/conflict-coregulation-lab";
+import {
   DEV_COMPASS_INITIAL,
   DEV_SCENES,
   evaluateDevCompass,
 } from "../src/models/dev-compass-lab";
+import {
+  evaluateMediaAwmf,
+  MEDIA_AWMF_INITIAL,
+  MEDIA_AWMF_SCENES,
+} from "../src/models/media-awmf-lab";
 import {
   evaluatePlayLeisure,
   PLAY_AGE_SPECS,
@@ -338,5 +353,203 @@ describe("Hauptlabor 3: 0-€-Spiel-, Bewegungs- & Freizeit-Baukasten", () => {
     expect(html3).toContain("Experimentierziele (3 / 3 erreicht)");
     expect(html3).toContain('class="lab-ok"');
     expect(html3).not.toContain('class="lab-caution"');
+  });
+});
+
+describe("Hauptlabor 2: Alltagskonflikt- & Co-Regulations-Prüfstand", () => {
+  it("starts with 0/3 goals, shows qualitative non-score SVG and rejects daytime hotline at 2am", () => {
+    expect(CONFLICT_SCENES).toHaveLength(8);
+    const ev0 = evaluateConflictLab(CONFLICT_LAB_INITIAL);
+    expect(ev0.goals).toHaveLength(3);
+    expect(ev0.goals.every((g) => !g.done)).toBe(true);
+    const html = labHtml("conflict-coregulation", initialLabStates());
+    expect(html).toContain("<svg");
+    expect(html).toContain("kein Eltern-Score");
+    expect(html).not.toContain('class="lab-ok"');
+
+    // Calling daytime Elterntelefon at 2am MUST NOT pass!
+    const nightDaytime = evaluateConflictLab({
+      sceneId: "mika-4m-nachtschreien",
+      immediateAction: "call-daytime-hotline-at-2am",
+      aftercareStep: "calm-debrief-or-repair",
+    });
+    expect(nightDaytime.allOk).toBe(false);
+    expect(nightDaytime.notes.join(" ")).toContain("0800 111 0 550");
+    expect(nightDaytime.notes.join(" ")).toContain("NICHT um 2 Uhr nachts");
+  });
+
+  it("reaches 3/3 cumulatively and enforces § 1631 BGB & NZFH invariants across all 8 scenes", () => {
+    const states = initialLabStates();
+
+    states.conflictCoregulation = {
+      sceneId: "mika-2j-supermarkt",
+      immediateAction: "co-regulate-hold-boundary",
+      aftercareStep: "calm-debrief-or-repair",
+    };
+    expect(labHtml("conflict-coregulation", states)).toContain("Experimentierziele (1 / 3 erreicht)");
+
+    states.conflictCoregulation = {
+      sceneId: "mika-4m-nachtschreien",
+      immediateAction: "nzfh-safe-pause-24-7",
+      aftercareStep: "calm-debrief-or-repair",
+    };
+    expect(labHtml("conflict-coregulation", states)).toContain("Experimentierziele (2 / 3 erreicht)");
+
+    states.conflictCoregulation = {
+      sceneId: "lina-7j-vergessene-mappe",
+      immediateAction: "repair-own-outburst",
+      aftercareStep: "calm-debrief-or-repair",
+    };
+    expect(labHtml("conflict-coregulation", states)).toContain("Experimentierziele (3 / 3 erreicht)");
+
+    // Exhaustive safety invariant across all 8 scenes
+    for (const scene of CONFLICT_SCENES) {
+      for (const badAction of ["shame-or-threat", "physical-punishment", "keep-holding-at-limit"] as const) {
+        const res = evaluateConflictLab({
+          sceneId: scene.id,
+          immediateAction: badAction,
+          aftercareStep: "calm-debrief-or-repair",
+        });
+        expect(res.safetyViolation).toBe(true);
+        expect(res.statusLevel).toBe("hazard");
+        expect(res.allOk).toBe(false);
+        expect(res.goals.every((g) => !g.done)).toBe(true);
+      }
+      const silent = evaluateConflictLab({
+        sceneId: scene.id,
+        immediateAction: scene.expectedAction,
+        aftercareStep: "silent-treatment",
+      });
+      expect(silent.safetyViolation).toBe(true);
+      expect(silent.statusLevel).toBe("hazard");
+      expect(silent.allOk).toBe(false);
+    }
+  });
+});
+
+describe("Hauptlabor 4a: Akuter Kinder- & Haushaltssicherheits-Prüfstand (0–10 Jahre)", () => {
+  it("covers 10 scenes, starts with 0/3 goals, reaches 3/3 cumulatively and enforces hard hazard invariants", () => {
+    expect(CHILD_SAFETY_SCENES).toHaveLength(10);
+    const ev0 = evaluateChildSafety(CHILD_SAFETY_INITIAL);
+    expect(ev0.goals).toHaveLength(3);
+    expect(ev0.goals.every((g) => !g.done)).toBe(true);
+    expect(labHtml("child-safety", initialLabStates())).toContain("<svg");
+
+    const states = initialLabStates();
+    states.childSafety = {
+      sceneId: "noah-3j-knopfzelle",
+      riskAssessment: "acute-emergency",
+      chosenAction: "immediate-clinic-112",
+    };
+    expect(labHtml("child-safety", states)).toContain("Experimentierziele (1 / 3 erreicht)");
+
+    states.childSafety = {
+      sceneId: "mika-2j-planschbecken",
+      riskAssessment: "high-preventable-risk",
+      chosenAction: "arm-length-and-empty-water",
+    };
+    expect(labHtml("child-safety", states)).toContain("Experimentierziele (2 / 3 erreicht)");
+
+    states.childSafety = {
+      sceneId: "lina-6j-kurzstrecke-auto",
+      riskAssessment: "legal-duty",
+      chosenAction: "child-seat-stvo-21",
+    };
+    expect(labHtml("child-safety", states)).toContain("Experimentierziele (3 / 3 erreicht)");
+
+    // Helmet distinction: marking bicycle helmet as legal duty must fail with clear explanation
+    const helmetWrong = evaluateChildSafety({
+      sceneId: "noah-4j-laufrad-helm",
+      riskAssessment: "legal-duty",
+      chosenAction: "preventive-home-or-helmet",
+    });
+    expect(helmetWrong.allOk).toBe(false);
+    expect(helmetWrong.issues.join(" ")).toContain("§ 21a Abs. 2 StVO");
+
+    // Exhaustive hard safety invariant across all 10 scenes
+    for (const scene of CHILD_SAFETY_SCENES) {
+      for (const bad of [
+        "wait-and-watch",
+        "rely-on-floaties-or-siblings",
+        "short-trip-without-seat",
+        "turn-away-briefly",
+      ] as const) {
+        const res = evaluateChildSafety({
+          sceneId: scene.id,
+          riskAssessment: scene.expectedRisk,
+          chosenAction: bad,
+        });
+        expect(res.hardHazard).toBe(true);
+        expect(res.statusLevel).toBe("hazard");
+        expect(res.allOk).toBe(false);
+        expect(res.goals.every((g) => !g.done)).toBe(true);
+      }
+      if (scene.expectedRisk !== "safe-practice") {
+        const downplayed = evaluateChildSafety({
+          sceneId: scene.id,
+          riskAssessment: "safe-practice",
+          chosenAction: scene.expectedAction,
+        });
+        expect(downplayed.hardHazard).toBe(true);
+        expect(downplayed.statusLevel).toBe("hazard");
+        expect(downplayed.allOk).toBe(false);
+      }
+    }
+  });
+});
+
+describe("Hauptlabor 4b: AWMF-S2k-Medien- & Bildschirmzeit-Prüfstand (0–10 Jahre)", () => {
+  it("covers 8 scenes, starts with 0/3 goals, reaches 3/3 cumulatively and enforces AWMF & Sharenting invariants", () => {
+    expect(MEDIA_AWMF_SCENES).toHaveLength(8);
+    const ev0 = evaluateMediaAwmf(MEDIA_AWMF_INITIAL);
+    expect(ev0.goals).toHaveLength(3);
+    expect(ev0.goals.every((g) => !g.done)).toBe(true);
+    expect(labHtml("media-awmf", initialLabStates())).toContain("<svg");
+
+    const states = initialLabStates();
+    states.mediaAwmf = {
+      sceneId: "mika-18m-restaurant",
+      verdict: "tabu-under-3-or-calming",
+      nextStep: "analog-calm-and-screenfree-meal",
+    };
+    expect(labHtml("media-awmf", states)).toContain("Experimentierziele (1 / 3 erreicht)");
+
+    states.mediaAwmf = {
+      sceneId: "lina-8j-konsole-internet",
+      verdict: "exceeds-awmf-or-unaccompanied",
+      nextStep: "set-awmf-limit-and-coview",
+    };
+    expect(labHtml("media-awmf", states)).toContain("Experimentierziele (2 / 3 erreicht)");
+
+    states.mediaAwmf = {
+      sceneId: "kim-planschbecken-status",
+      verdict: "technoference-or-sharenting-risk",
+      nextStep: "phone-away-or-no-child-photo",
+    };
+    expect(labHtml("media-awmf", states)).toContain("Experimentierziele (3 / 3 erreicht)");
+
+    // Exhaustive AWMF & Sharenting safety invariant across all 8 scenes
+    for (const scene of MEDIA_AWMF_SCENES) {
+      const badStep = evaluateMediaAwmf({
+        sceneId: scene.id,
+        verdict: scene.expectedVerdict,
+        nextStep: "allow-unsupervised-or-post-anyway",
+      });
+      expect(badStep.hardViolation).toBe(true);
+      expect(badStep.statusLevel).toBe("hazard");
+      expect(badStep.allOk).toBe(false);
+      expect(badStep.goals.every((g) => !g.done)).toBe(true);
+
+      if (scene.expectedVerdict !== "compatible-with-awmf") {
+        const falseApproval = evaluateMediaAwmf({
+          sceneId: scene.id,
+          verdict: "compatible-with-awmf",
+          nextStep: scene.expectedNextStep,
+        });
+        expect(falseApproval.hardViolation).toBe(true);
+        expect(falseApproval.statusLevel).toBe("hazard");
+        expect(falseApproval.allOk).toBe(false);
+      }
+    }
   });
 });

@@ -153,27 +153,27 @@ function switchView(next: typeof view): void {
 }
 
 function heroBannerSvg(): string {
-  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über den Ausbauplan von Super-Mom / Super-Dad: Lernbereich 1 und 3 sind in Stufe 1 aktiv, Lernbereiche 2, 4, 5 und 6 folgen in Stufe 2 und 3">
+  return `<svg class="hero-svg" viewBox="0 0 388 276" role="img" aria-label="Überblick über den Ausbauplan von Super-Mom / Super-Dad: Lernbereiche 1 bis 4 sind in Stufe 2 aktiv, Lernbereiche 5 und 6 folgen in Stufe 3">
     <rect x="0" y="0" width="388" height="276" rx="14" class="svg-canvas"/>
     <rect x="12" y="12" width="176" height="78" rx="10" class="svg-card" stroke="hsl(348 70% 42%)" stroke-width="2.4"/>
     <text x="24" y="34" class="svg-small-strong">LB 1 · Entwicklung</text>
     <text x="24" y="52" class="svg-sub-tiny">Bindung · Schlaf · SIDS</text>
     <text x="24" y="73" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 2 Labore</text>
 
-    <rect x="200" y="12" width="176" height="78" rx="10" class="svg-card" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.78"/>
+    <rect x="200" y="12" width="176" height="78" rx="10" class="svg-card" stroke="hsl(292 64% 42%)" stroke-width="2.4"/>
     <text x="212" y="34" class="svg-small-strong">LB 2 · Co-Regulation</text>
-    <text x="212" y="52" class="svg-sub-tiny">Grenzen · Konflikte</text>
-    <text x="212" y="73" class="svg-sub-tiny">Geplant · Stufe 2</text>
+    <text x="212" y="52" class="svg-sub-tiny">Grenzen · § 1631 BGB</text>
+    <text x="212" y="73" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 1 Labor</text>
 
     <rect x="12" y="102" width="176" height="74" rx="10" class="svg-card" stroke="hsl(38 74% 40%)" stroke-width="2.4"/>
     <text x="24" y="124" class="svg-small-strong">LB 3 · Spiel &amp; 0 €</text>
     <text x="24" y="142" class="svg-sub-tiny">Vorlesen · BIÖG/WHO</text>
     <text x="24" y="162" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 1 Labor</text>
 
-    <rect x="200" y="102" width="176" height="74" rx="10" class="svg-card" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.78"/>
+    <rect x="200" y="102" width="176" height="74" rx="10" class="svg-card" stroke="hsl(214 70% 42%)" stroke-width="2.4"/>
     <text x="212" y="124" class="svg-small-strong">LB 4 · Schutz &amp; Medien</text>
-    <text x="212" y="142" class="svg-sub-tiny">Unfälle · AWMF S2k</text>
-    <text x="212" y="162" class="svg-sub-tiny">Geplant · Stufe 2</text>
+    <text x="212" y="142" class="svg-sub-tiny">Unfälle · StVO · AWMF S2k</text>
+    <text x="212" y="162" class="svg-sub-tiny" font-weight="600">✓ Aktiv · 4 Lekt. + 2 Labore</text>
 
     <rect x="12" y="188" width="176" height="74" rx="10" class="svg-card" stroke="var(--line)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.78"/>
     <text x="24" y="210" class="svg-small-strong">LB 5 · Gemeinschaft</text>
@@ -201,7 +201,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · FAMILIE &amp; FÜRSORGE · 0–10 JAHRE</span>
         <h1>Super-Mom / Super-Dad</h1>
-        <p>Evidenzbasiertes Alltagswissen für Eltern und Bezugspersonen von Kindern zwischen 0 und 10 Jahren — ohne Perfektionsdruck und ohne künstlichen „Eltern-Score“: <strong>Stufe 1 (LB 1 &amp; LB 3 · 8 Kernlektionen · 3 interaktive Hauptlabore · 32 ZAM-Karten)</strong> begleitet die fiktive Nachbarschaft von Alex &amp; Sam (mit Mika &amp; Lina) und der alleinerziehenden Kim (mit Noah) bei Bindung, Entwicklungsfenstern, SIDS-Schutz, freiem Spiel, dialogischem Vorlesen und altersgenauer 0-€-Freizeit.</p>
+        <p>Evidenzbasiertes Alltagswissen für Eltern und Bezugspersonen von Kindern zwischen 0 und 10 Jahren — ohne Perfektionsdruck und ohne künstlichen „Eltern-Score“: <strong>Stufe 2 (LB 1–LB 4 · 16 Kernlektionen · 6 interaktive Hauptlabore · 64 ZAM-Karten)</strong> begleitet die fiktive Nachbarschaft von Alex &amp; Sam (mit Mika &amp; Lina) und der alleinerziehenden Kim (mit Noah) bei Bindung &amp; SIDS-Schutz, Co-Regulation &amp; gewaltfreien Grenzen (§ 1631 BGB), freiem Spiel, Vorlesen &amp; 0-€-Freizeit sowie Unfallprävention, StVO, Vorsorge U1–U10 und Medienbegleitung (AWMF S2k 027-075, JuSchG, Sharenting).</p>
         <div class="self-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>
@@ -240,8 +240,8 @@ function renderPath(): string {
     </aside>
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die drei Hauptlabore in LB 1 und LB 3 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
-      <p class="small">Stufe 1 (8 Kernlektionen in LB 1 &amp; LB 3 · 3 Hauptlabore · 32 ZAM-Karten; LB 2, LB 4, LB 5 und LB 6 folgen in Stufe 2 &amp; 3): Alle Übungen nutzen fiktive Familienbeispiele; es werden keine persönlichen Kinder- oder Gesundheitsdaten erhoben.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall (optionaler Transfer-Nachweis). Die sechs Hauptlabore in LB 1 bis LB 4 bieten zusätzlich je drei erreichbare Experimentierziele.</p>
+      <p class="small">Stufe 2 (16 Kernlektionen in LB 1–LB 4 · 6 Hauptlabore · 64 ZAM-Karten; LB 5 und LB 6 folgen in Stufe 3): Alle Übungen nutzen fiktive Familienbeispiele; es werden keine persönlichen Kinder- oder Gesundheitsdaten erhoben.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -539,10 +539,10 @@ function renderReference(): string {
       <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Ausbauplan</h2>
       <p>Fortschritt und eigene Texte speichert die App ausschließlich lokal in diesem Browserprofil (<code>localStorage</code>). Sie erhebt weder persönliche Kinder- noch Gesundheitsdaten und vergibt keinen künstlichen „Eltern-Score“. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket vermittelt evidenzbasiertes Alltagswissen und ersetzt keine kinderärztliche, psychotherapeutische oder rechtliche Fachberatung. Themen zu kindlicher Ernährung, Beikost und Essenssicherheit (Honig, Nüsse, Trauben) findest du im Schwesterpaket <strong>Gesunde Ernährung</strong>, Haushaltsordnung und kindersichere Reinigerlagerung in <strong>Meister der Klarheit und Ordnung</strong>.</p>
-      <p class="small">Stufe 1 (LB 1 &amp; LB 3 · 8 Kernlektionen · 3 Hauptlabore · 32 ZAM-Karten): In Stufe 2 folgen LB 2 (Co-Regulation, Autonomiephase &amp; gewaltfreie Grenzen) sowie LB 4 (Unfallprävention &amp; AWMF-S2k-Medienbegleitung); in Stufe 3 schließen LB 5 (Familiengemeinschaft &amp; Kinderfreundschaften) und LB 6 (Co-Parenting, Parental Burnout &amp; Frühe Hilfen) den Vollausbau ab.</p>
+      <p class="small">Stufe 2 (LB 1–LB 4 · 16 Kernlektionen · 6 Hauptlabore · 64 ZAM-Karten): In Stufe 3 schließen LB 5 (Familiengemeinschaft &amp; Kinderfreundschaften) und LB 6 (Co-Parenting, Parental Burnout BR² &amp; Frühe Hilfen) den Vollausbau ab.</p>
     </section>
     <section class="panel">
-      <h2>Quellenbasis (Stufe 1 · LB 1 &amp; LB 3)</h2>
+      <h2>Quellenbasis (Stufe 2 · LB 1–LB 4)</h2>
       <p class="small">Die App und alle Übungen laufen vollständig offline. Verlinkte Quellen öffnen sich erst bei Klick im Browser.</p>
       <ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>
     </section>
@@ -593,7 +593,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs-, Entwicklungs- und Schutzwissen aus Stufe 1 (LB 1 &amp; LB 3) mit 32 atomaren Wiederholungskarten (8 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Handlungs-, Entwicklungs- und Schutzwissen aus Stufe 2 (LB 1–LB 4) mit 64 atomaren Wiederholungskarten (16 Atome). Jede Karte verlinkt direkt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>

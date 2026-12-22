@@ -5,10 +5,10 @@
   "source_audit": "docs/super-eltern-quellen.md",
   "audience": "Eltern & Familien",
   "subject": "elternschaft",
-  "stage": "Stufe 1 (LB 1 & LB 3)",
-  "core_lessons": 8,
+  "stage": "Stufe 2 (LB 1–LB 4)",
+  "core_lessons": 16,
   "optional_lessons": [],
-  "scope_note": "Stufe 1 der abgestimmten Variante B (8 Kernlektionen in LB 1 & LB 3, 3 interaktive Hauptlabore, 32 ZAM-Karten): Entwicklung, Bindung & altersgerechte Bedürfnisse 0–10 Jahre (LB 1) sowie Spielen, Sprache & 0-€-Freizeit statt Event-Stress (LB 3), einschließlich aller vier verbindlichen Stufe-1-Sicherheits-Leitplanken (NZFH-Schütteltrauma-Notfallkette & § 1631 Abs. 2 BGB; Familienbett-Ausschlüsse; BAG stilles Ertrinken & BfR Knopfzellen; AWMF S2k 027-075 Bildschirmzeiten; 24/7- vs. Tages-Hilfsnummern). LB 2 & LB 4 folgen in Stufe 2 (v0.1), LB 5 & LB 6 in Stufe 3 (v0.2).",
+  "scope_note": "Stufe 2 der abgestimmten Variante B (16 Kernlektionen in LB 1–LB 4, 6 interaktive Hauptlabore, 64 ZAM-Karten): Entwicklung, Bindung & SIDS-Schutz (LB 1), emotionale Co-Regulation, autoritative Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), Schütteltrauma-Schutz, Konflikt-Reparatur & Scaffolding (LB 2), Spielen, dialogisches Vorlesen & altersgenaue 0-€-Freizeit nach BIÖG/WHO (LB 3) sowie akute Unfallprävention (stilles Ertrinken, Knopfzellen, Sturz, Verbrühung), Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U9 + neue U10, STIKO) und Medienbegleitung (AWMF S2k 027-075 0–12 J., Technoference, §§ 12, 14 JuSchG, Sharenting §§ 22, 23 KunstUrhG) (LB 4). LB 5 & LB 6 schließen in Stufe 3 (v0.2) den Vollausbau ab.",
   "sources": [
     {
       "id": "bgb-1631",
@@ -225,12 +225,192 @@
       "url": "https://www.hilfe-portal-missbrauch.de/startseite",
       "title": "Startseite - Hilfe-Portal Sexueller Missbrauch",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "stvo-21",
+      "url": "https://www.gesetze-im-internet.de/stvo_2013/__21.html",
+      "title": "§ 21 StVO 2013 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "stvo-21a",
+      "url": "https://www.gesetze-im-internet.de/stvo_2013/__21a.html",
+      "title": "§ 21a StVO 2013 - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "juschg-1",
+      "url": "https://www.gesetze-im-internet.de/juschg/__1.html",
+      "title": "§ 1 JuSchG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "juschg-12",
+      "url": "https://www.gesetze-im-internet.de/juschg/__12.html",
+      "title": "§ 12 JuSchG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "juschg-14",
+      "url": "https://www.gesetze-im-internet.de/juschg/__14.html",
+      "title": "§ 14 JuSchG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kunsturhg-22",
+      "url": "https://www.gesetze-im-internet.de/kunsturhg/__22.html",
+      "title": "§ 22 KunstUrhG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kunsturhg-23",
+      "url": "https://www.gesetze-im-internet.de/kunsturhg/__23.html",
+      "title": "§ 23 KunstUrhG - Einzelnorm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bmg-kinderunfaelle",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/praevention-von-kinderunfaellen",
+      "title": "Prävention von Kinderunfällen | BMG",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gba-kinder-richtlinie",
+      "url": "https://www.g-ba.de/richtlinien/15/",
+      "title": "Kinder-Richtlinie - Gemeinsamer Bundesausschuss",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gba-u10-pm",
+      "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1350/",
+      "title": "Früherkennung bei Kindern und Jugendlichen: GBA führt neue U10 ein und integriert Dokumentation der J1 ins Gelbe Heft - Gemeinsamer Bundesausschuss",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gba-u10-beschluss",
+      "url": "https://www.g-ba.de/beschluesse/7982/",
+      "title": "Kinder-Richtlinie: Einführung einer neuen Früherkennungsuntersuchung für Kinder nach § 26 SGB V - Gemeinsamer Bundesausschuss",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rki-stiko-kalender",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender-node.html",
+      "title": "RKI - Impfkalender",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-u-untersuchungen",
+      "url": "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/",
+      "title": "Früherkennung und U Untersuchung | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-sicher-aufwachsen",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/",
+      "title": "Kinderunfälle vermeiden | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-erste-hilfe-kurse",
+      "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/erste-hilfe-kurse/",
+      "title": "Erste Hilfe will geübt sein | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-medien-0-3",
+      "url": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-0-3-jahre/",
+      "title": "Umgang mit Medien: 0-3 Jahre | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bioeg-medien-3-6",
+      "url": "https://www.kindergesundheit-info.de/themen/medien/alltagstipps/medienwahrnehmung/medienumgang-3-6-jahre/",
+      "title": "Umgang mit Medien: 3-6 Jahre | kindergesundheit-info.de",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "nzfh-autonomiephase",
+      "url": "https://www.elternsein.info/alltag-mit-kind/erziehung/autonomiephase-mit-wutausbruechen-umgehen/",
+      "title": "Autonomiephase: Mit Wutausbrüchen umgehen | NZFH elternsein",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-unfallarten",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten",
+      "title": "Diese typischen Unfälle passieren Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-sturz",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/sturz",
+      "title": "Unfälle vermeiden: Stürze bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-verbruehung",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/verbruehung",
+      "title": "Unfälle vermeiden: Verbrühungen bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bag-vergiftung",
+      "url": "https://www.kindersicherheit.de/kindersicherheit/unfallarten/vergiftung",
+      "title": "Unfälle vermeiden: Vergiftungen bei Kindern | Bundearbeitsgemeinschaft Mehr Sicherheit für Kinder e.V.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bfr-giftzentren",
+      "url": "https://www.bfr.bund.de/chemikaliensicherheit/nationales-produktregister/giftinformationszentren/",
+      "title": "Giftinformationszentren - BfR",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schau-hin-bildschirmzeiten",
+      "url": "https://www.schau-hin.info/bildschirmzeiten",
+      "title": "Bildschirmzeiten für Kinder vereinbaren: Welche Medienzeiten sind normal und wann ist es Mediensucht? – SCHAU HIN!",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schau-hin-sharenting",
+      "url": "https://www.schau-hin.info/sicherheit-risiken/kinderfotos-im-netz-darauf-sollten-eltern-achten",
+      "title": "Sharenting: Das sollten Sie über Kinderfotos im Netz wissen – SCHAU HIN!",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "schau-hin-smartphone",
+      "url": "https://www.schau-hin.info/grundlagen/ist-mein-kind-reif-fuer-ein-smartphone",
+      "title": "Kinder und Smartphones: Ist mein Kind reif für ein Smartphone? – SCHAU HIN!",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "klicksafe-medienzeit",
+      "url": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung",
+      "title": "Wie lange darf mein Kind an Handy und PC?",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "klicksafe-0-6",
+      "url": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-bis-6-jahre",
+      "title": "Bildschirmzeit: Kinder von 0-6 Jahren",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "klicksafe-6-12",
+      "url": "https://www.klicksafe.de/bildschirm-und-medienzeit-was-ist-fuer-kinder-in-ordnung/bildschirmzeiten-bei-kindern-von-6-bis-12-jahren",
+      "title": "Bildschirmzeit: Kinder von 6-12 Jahren",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "fragfinn",
+      "url": "https://www.fragfinn.de/",
+      "title": "fragFINN - die Suchmaschine für Kinder",
+      "checked": "2026-12-22"
     }
   ],
   "rows": [
     {
       "lb": 1,
-      "competence": "Du erklärst Feinfühligkeit („Serve and Return“ nach Shonkoff & Bales 2011; Madigan 2024; Bakermans-Kranenburg 2003; Stresspuffer nach Shonkoff et al. 2012), ordnest Beziehungsreparatur (Tronick 1978) gegen Perfektionsdruck und kulturelle Einseitigkeit (Keller 2018) ein — inkl. vollständiger Stufe-1-Leitplanke zu Schütteltrauma (NZFH), § 1631 Abs. 2 BGB sowie 24/7- vs. Tages-Hilfen.",
+      "competence": "Du erklärst Feinfühligkeit („Serve and Return“ nach Shonkoff & Bales 2011; Madigan 2024; Bakermans-Kranenburg 2003; Stresspuffer nach Shonkoff et al. 2012), ordnest Beziehungsreparatur (Tronick 1978) gegen Perfektionsdruck und kulturelle Einseitigkeit (Keller 2018) ein — inkl. vollständiger Leitplanke zu Schütteltrauma (NZFH), § 1631 Abs. 2 BGB sowie 24/7- vs. Tages-Hilfen.",
       "lessons": [
         "bindung-feinfuehligkeit"
       ],
@@ -263,6 +443,42 @@
       ],
       "status": "implemented",
       "evidence": "Erklärung mit realistischer Einordnung (Sisk 2018), interaktives 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Level 1 & 2 und 4 ZAM-Karten (die reale Alltagsbeteiligung geschieht zu Hause)."
+    },
+    {
+      "lb": 2,
+      "competence": "Du erklärst die Autonomiephase (NZFH/BIÖG: Beginn ab ca. 1,5 J., Abflauen im 3.–4. Lebensjahr) und wendest Co-Regulation und Emotionscoaching (Gefühl spiegeln, Sicherheit und klare Grenze halten, erst nach Beruhigung erklären; Eisenberg 1998; Gottman 1996) sowie reale 24/7-Notfallwege bei nächtlichem Babyschreien an.",
+      "lessons": [
+        "coregulation-autonomiephase"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. 24/7- vs. Tages-Hilfen-Sicherheitsbox, interaktives 3-teiliges SVG-Schaubild, Hauptlabor 2 (Alltagskonflikt- & Co-Regulations-Prüfstand mit 8 fiktiven Szenen inkl. 2-Uhr-Nachtkrise, qualitativer Einordnung ohne Eltern-Score, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Schritte-Timeline-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Co-Regulation erfolgt im Familienalltag."
+    },
+    {
+      "lb": 2,
+      "competence": "Du unterscheidest autoritative Führung (Wärme + klare Struktur + Autonomiegewährung) von autoritärer Härte, psychologischer Kontrolle und permissiver Beliebigkeit (Baumrind 1966; Pinquart 2017a/b; Leijten 2019), begründest das gesetzliche Gewaltverbot (§ 1631 Abs. 2 BGB; Gershoff 2016; Heilmann 2021) und wendest die NZFH-Notfallkette gegen Schütteltrauma (Barr 2012) sicher an.",
+      "lessons": [
+        "autoritative-grenzen-gewaltfrei"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung mit § 1631-BGB- und NZFH-Sicherheitsbox, 3-teiliges Matrix-SVG, Schnellcheck, 4-Kategorien-Werkstatt mit Live-SVG, Level 1 & 2 und 4 ZAM-Karten."
+    },
+    {
+      "lb": 2,
+      "competence": "Du wendest gewalt- und beschämungsfreie Konfliktmoderation bei Geschwister- und Alltagsstreit sowie die vier Schritte ehrlicher elterlicher Beziehungsreparatur ohne Schuldumkehr an (Tronick 1978; Eisenberg 1998; Leijten 2019).",
+      "lessons": [
+        "geschwister-konflikte-reparieren"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Schutzbox gegen Beschämung, 3-teiliges SVG-Schaubild, Schnellcheck, 4-Schritte-Reparatur-Timeline, Level 1 & 2 und 4 ZAM-Karten; reale Konfliktgespräche finden in der Familie statt."
+    },
+    {
+      "lb": 2,
+      "competence": "Du unterscheidest gezieltes Scaffolding von Überbehütung („Rasenmäher-Eltern“) und Alleinlassen, hältst kleine kindliche Frustrationen ruhig mit aus und trennst akuten Zeitdruck von entspannten Übungsfenstern (Ryan & Deci 2000; Diamond 2013).",
+      "lessons": [
+        "frustration-autonomie-mut"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung, 3-teiliges Scaffolding-Spektrum-SVG, Schnellcheck, 4-Fälle-Werkstatt mit Live-SVG, Level 1 & 2 und 4 ZAM-Karten; reale Alltagsbegleitung erfolgt zu Hause."
     },
     {
       "lb": 3,
@@ -299,6 +515,42 @@
       ],
       "status": "supported",
       "evidence": "Erklärung inkl. AWMF-S2k-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 4-Fälle-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; eigene Wochenendgestaltung erfolgt im Familienalltag."
+    },
+    {
+      "lb": 4,
+      "competence": "Du wendest die akuten Schutzregeln gegen stilles Ertrinken (BAG: wenige cm Wasser, permanente Griffnähe, Schwimmflügel kein Schutz; Brenner 2009), verschluckte Knopfzellen (BfR/ESPGHAN < 2 Std.: sofort Kinderklinik/Notaufnahme bzw. 112, kein Erbrechen), Stürze (Wickeltisch, Treppe, Fenster), Verbrühungen (Heißgetränke, Wasserkocher) und Haushaltsgifte (Kendrick 2012; BMG; Saß 2014) sicher an.",
+      "lessons": [
+        "unfallschutz-wasser-knopfzellen"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. 24/7-Akut-Sicherheitsbox, 3-teiliges SVG-Schaubild, Hauptlabor 4a (Akuter Kinder- & Haushaltssicherheits-Prüfstand mit 10 fiktiven Alltagsszenen, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten (reale Wohnungssicherung erfolgt zu Hause)."
+    },
+    {
+      "lb": 4,
+      "competence": "Du trennst die gesetzliche Kindersitzpflicht (§ 21 Abs. 1a StVO: bis 12 J. / < 150 cm, keine Kurzstrecken-Ausnahme) sauber von der dringenden Sicherheitsempfehlung Fahrradhelm (keine gesetzliche Helmpflicht nach § 21a Abs. 2 StVO), ordnest U1–U9 plus die neu beschlossene U10 (9–10 J., G-BA 20. August 2026 / in Kraft 18. Dezember 2026, EBM-Übergangsstand), J1, STIKO-Impfkalender (RKI), Kurse „Erste Hilfe am Kind“ (BIÖG) sowie die 24/7-Notfallkette (112 vs. 116 117 vs. Giftnotruf) sicher ein.",
+      "lessons": [
+        "verkehr-vorsorge-notfall"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. Notfallketten- & Helm-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 4-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten (Arzttermine und Kurse finden außerhalb der App statt)."
+    },
+    {
+      "lb": 4,
+      "competence": "Du wendest alle Altersstufen der AWMF-S2k-Leitlinie 027-075 (0–3 J. 0 Min.; 3–6 J. ≤ 30 Min. begleitet an einzelnen Tagen; 6–9 J. ≤ 30–45 Min. an einzelnen Tagen, < 9 J. kein freies Internet & keine eigene Spielkonsole; 9–12 J. ≤ 45–60 Min. täglich, Internet beaufsichtigt, Smartphone frühestens ab 9 / besser ab 12 J.; nie zur Beruhigung/beim Essen) sauber getrennt von pädagogischen Ratgebern an und ordnest Co-Viewing, Technoference (McDaniel & Radesky 2018 inkl. offene Kausalrichtung) sowie Madigan (2019/2020) und Orben & Przybylski (2019) nüchtern ein.",
+      "lessons": [
+        "bildschirmzeit-awmf-vorbild"
+      ],
+      "status": "implemented",
+      "evidence": "Erklärung inkl. AWMF-vs.-Ratgeber-Box, maßstäbliches 3-teiliges SVG-Schaubild, Hauptlabor 4b (AWMF-S2k-Medien- & Bildschirmzeit-Prüfstand mit 8 Szenen, strenger Sicherheitsinvariante und 3 kumulativen Zielen), Schnellcheck, 4-Stufen-Werkstatt, Level 1 & 2 und 4 ZAM-Karten."
+    },
+    {
+      "lb": 4,
+      "competence": "Du formulierst mitwachsende Familien-Medienregeln (Wochenkontingent ab ca. 9–12 J., fragFINN.de, FSK/USK-Vorabprüfung inkl. Inhalts-Deskriptoren nach §§ 1, 12, 14 JuSchG als Mindestgrenze ≠ Kleinkind-Empfehlung) und trennst beim Sharenting (inkl. Messenger-Statusmeldungen laut SCHAU HIN!) die Einwilligungsnorm (§§ 22, 23 KunstUrhG) sauber vom pädagogisch-präventiven Schutzgrundsatz.",
+      "lessons": [
+        "medienregeln-sharenting-schutz"
+      ],
+      "status": "supported",
+      "evidence": "Erklärung inkl. Sharenting-Sicherheitsbox, 3-teiliges SVG-Schaubild, Schnellcheck, 3-Kategorien-Werkstatt, Level 1 & 2 und 4 ZAM-Karten; reale Familien-Medienvereinbarungen und Foto-Absprachen erfolgen im Alltag."
     }
   ]
 }
