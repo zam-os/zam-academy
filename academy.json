@@ -287,22 +287,6 @@
   ],
   "planned_packages": [
     {
-      "id": "traegheit-besiegen",
-      "title": "Trägheit besiegen & echte Erholung",
-      "subject": "antrieb-erholung",
-      "audience": "Erwachsene",
-      "desc": "Den Teufelskreis aus Arbeitsmüdigkeit, Aufschieben und unbefriedigender Ablenkung (etwa Dauer-Scrollen, Serienmarathon, Computerspiele oder Feierabend-Alkohol) verstehen und durch konkrete Startroutinen und echte Regeneration durchbrechen.",
-      "outcome": "Mühsame Aufgaben werden kleiner und sofort startbar; der Feierabend gibt spürbar mehr Energie zurück, statt sie abzuziehen.",
-      "basis": "Evidenzbasierte Verhaltens- & Erholungsforschung, DHS, BZgA / BIÖG",
-      "topics": [
-        "Teufelskreis der Erschöpfung",
-        "Startreibung senken & Aufschieben knacken",
-        "Scheinerholung erkennen & ersetzen",
-        "Wenn-Dann-Pläne & Gewohnheiten",
-        "Feierabend-Übergang & Wochenrhythmus"
-      ]
-    },
-    {
       "id": "gesunder-koerper",
       "title": "Gesunder Körper im Alltag",
       "subject": "koerper-alltag",
@@ -5989,6 +5973,26 @@
         "Co-Parenting, Eltern-Energie & professionelle Hilfen"
       ],
       "desc": "Erwachsenen- und Familien-Lernpfad im Weltwissen (LB 1–LB 6 · 0–10 Jahre): Bindung, Entwicklungsfenster & SIDS-Schutz (BIÖG, AAP Moon 2022, AASM), emotionale Co-Regulation, autoritative Grenzen, Gewaltfreiheit (§ 1631 Abs. 2 BGB), NZFH-Schütteltrauma-Schutz & Scaffolding, freies Spiel, dialogisches Vorlesen & 0-€-Freizeit (BIÖG/WHO), akute Unfallprävention, Verkehrssicherheit (§§ 21, 21a StVO), Vorsorge (U1–U9 + neue U10, STIKO) und Medienbegleitung (AWMF S2k 027-075, §§ 12, 14 JuSchG, Sharenting), Eltern-Kontakte, Kinderfreundschaften & Mehr-Familien-Rituale sowie Co-Parenting in allen Familienformen, Parental-Burnout-Prävention nach BR² und professionelle Hilfen (Frühe Hilfen, § 28 SGB VIII, Depression nach der Geburt, Kinderschutz). 22 Lektionen mit interaktiven SVG-Schaubildern, acht Hauptlaboren, Fallwerkstätten auf zwei Stufen und 88 ZAM-Karten."
+    },
+    {
+      "id": "traegheit-besiegen",
+      "app": "traegheit-besiegen",
+      "version": "0.0",
+      "title": "Trägheit besiegen & echte Erholung",
+      "fach": "antrieb-erholung",
+      "grade": null,
+      "school": null,
+      "audience": "Erwachsene",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Erschöpfung verstehen",
+        "Anfangen statt aufschieben"
+      ],
+      "desc": "Lernpfad für Erwachsene im Weltwissen, Stufe 1 mit Lernbereich 1 und 2: Warum Erholung an belastenden Tagen schwerer fällt, welche Art von Müdigkeit was braucht, warum die Umgebung mehr hilft als Willenskraft und welche Warnzeichen zuerst Hilfe brauchen (112, Arztpraxis, Suchtberatung). Danach geht es ums Anfangen: Aufschieben als Ausweichen vor einem Gefühl, der erste Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit schätzen und streichen. Bei jeder Kernaussage steht, wie sicher sie belegt ist. 8 Lektionen mit Schaubildern, vier Hauptlaboren, Aufgaben auf zwei Stufen und 32 ZAM-Karten."
     }
   ]
 }
