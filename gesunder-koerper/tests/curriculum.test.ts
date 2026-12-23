@@ -17,8 +17,9 @@ import { FIGURES, renderFigure } from "../src/figures";
 import { RING_PARTS } from "../src/figures/lb1";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
+import { GRAVITY, loadMoment } from "../src/models/lever-lab";
 import { SLEEP_GUIDE } from "../src/models/sleep-guide-lab";
-import { lessonTextHtml } from "../src/lesson-text";
+import { lessonTextHtml, safetyHeading } from "../src/lesson-text";
 import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
 import {
   completion,
@@ -53,6 +54,14 @@ const PINNED_IDS = [
   "bewegungswoche",
   "schritte-intensitaet",
   "sitzen-wege-snacks",
+  "kraft-kleine-dosis",
+  "grundbewegungen-zuhause",
+  "kraft-steigern",
+  "gleichgewicht-knochen",
+  "rueckenschmerz-verstehen",
+  "ruecken-aktiv-bleiben",
+  "heben-tragen",
+  "arbeitsplatz-gelenke",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
@@ -96,15 +105,17 @@ const bySlug = new Map(cell.atoms.flatMap((a) => a.practice_items).map((i) => [i
 const card = (slug: string) => bySlug.get(`gk-${slug}`)!;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 8 semantic lesson IDs (LB 1 and LB 2) and attaches the 4 main labs", () => {
+  it("pins all 16 semantic lesson IDs (LB 1 to LB 4) and attaches the 6 main labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(8);
-    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2]);
+    expect(CORE_LESSONS).toHaveLength(16);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
     expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
       [1, "etappe-1", "Schlafen"],
       [2, "etappe-2", "In Bewegung kommen"],
+      [3, "etappe-3", "Grundkraft"],
+      [4, "etappe-4", "Rücken & Gelenke"],
     ]);
-    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sleep-model", "sleep-guide", "warning-guide", "week-budget"]);
+    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sleep-model", "sleep-guide", "warning-guide", "week-budget", "strength-planner", "lever-bench"]);
   });
 
   it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
@@ -191,7 +202,8 @@ describe("curriculum & German learner-text conventions", () => {
 
   it("writes German decimals, real minus signs and no leftovers", () => {
     expect(everything).not.toMatch(/\bpreview\b|Vorschau/i);
-    expect(everything).not.toMatch(/\d\.\d/);
+    // The only number with a point is a section of the ArbStättV.
+    expect(everything.replaceAll("Anhang Nr. 6.1", "")).not.toMatch(/\d\.\d/);
     expect(everything).not.toMatch(/(?:^|\s)-\d/);
     expect(everything).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
     expect(everything).not.toMatch(/undefined|NaN|100 %/);
@@ -220,11 +232,12 @@ describe("safety and honesty of the content", () => {
   const noteText = (id: string): string[] => findLesson(id)!.safetyNotes!.map((n) => `${n.title}\n${n.body}`);
 
   it("puts stop signs and the 112 before the text of every lesson that asks for exertion", () => {
-    for (const l of LESSONS.filter((x) => x.lb === 2)) {
+    for (const l of LESSONS.filter((x) => x.lb >= 2)) {
       expect(l.safetyFirst, l.id).toBe(true);
-      const first = noteText(l.id)[0]!;
-      expect(first, l.id).toMatch(/Brust/);
-      expect(first, l.id).toMatch(/112/);
+      // rueckenschmerz-verstehen asks for no exertion; its note is the back emergency.
+      const chest = noteText(l.id).find((n) => /Brust/.test(n) && /112/.test(n));
+      expect(chest !== undefined, l.id).toBe(l.id !== "rueckenschmerz-verstehen");
+      expect(noteText(l.id).join("\n"), l.id).toMatch(/112/);
     }
     expect(LESSONS.filter((l) => l.safetyNotes?.length).map((l) => l.id)).toEqual([
       "schlafprobleme-hilfe",
@@ -232,8 +245,17 @@ describe("safety and honesty of the content", () => {
       "bewegungswoche",
       "schritte-intensitaet",
       "sitzen-wege-snacks",
+      ...PINNED_IDS.slice(8),
     ]);
     for (const id of ["sicher-beginnen-warnzeichen", "bewegungswoche"]) expect(noteText(id), id).toHaveLength(5);
+    // Heavy exertion shows the whole list again, whoever opens the lesson directly (concept, section 5.3).
+    for (const id of ["grundbewegungen-zuhause", "kraft-steigern"]) {
+      expect(findLesson(id)!.safetyNotes!.slice(0, 5), id).toEqual(findLesson("sicher-beginnen-warnzeichen")!.safetyNotes);
+    }
+    // Every lesson of LB 3 names who asks first.
+    for (const l of LESSONS.filter((x) => x.lb === 3)) {
+      expectInOrder(noteText(l.id).at(-1)!, ["Nach Geburt oder Operation", "Hebamme oder die Praxis", "Kaiserschnitt", "Beckenboden", "Herzkrankheit"]);
+    }
     for (const id of ["schritte-intensitaet", "sitzen-wege-snacks"]) {
       expect(noteText(id), id).toHaveLength(1);
       expectInOrder(noteText(id)[0]!, ["Brust", "fünf Minuten oder in Ruhe", "Zusammenbruch", "Lähmung oder Taubheit", "Sprache", "Sehen", "sofort 112", "auch wenn es wieder verschwindet", "nur bei Anstrengung", "noch heute", "Fieber", "Sicher starten, rechtzeitig stoppen"]);
@@ -246,6 +268,8 @@ describe("safety and honesty of the content", () => {
       const read = html.indexOf("VERSTEHEN");
       expect(read, l.id).toBeGreaterThan(0);
       expect(html.includes("ZUERST LESEN"), l.id).toBe(l.safetyFirst === true);
+      expect(html, l.id).not.toMatch(/undefined|NaN|\[object/);
+      if (l.safetyFirst) expect(html, l.id).toContain(`>${safetyHeading(l.safetyNotes!.length)}</h2>`);
       expect(html.match(/class="safety-callout"/g)?.length ?? 0, l.id).toBe(l.safetyNotes?.length ?? 0);
       for (const note of l.safetyNotes ?? []) {
         for (const text of [note.title, note.body]) {
@@ -255,6 +279,7 @@ describe("safety and honesty of the content", () => {
       }
       for (const p of l.paragraphs) expect(html.indexOf(esc(p.text)), l.id).toBeGreaterThan(read);
     }
+    expect([1, 2, 6, 7].map(safetyHeading)).toEqual(["Ein Hinweis, bevor du loslegst", "Zwei Hinweise, bevor du loslegst", "Sechs Hinweise, bevor du loslegst", "7 Hinweise, bevor du loslegst"]);
   });
 
   it("limits the four weeks to benzodiazepines and Z-drugs", () => {
@@ -324,21 +349,21 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart", () => {
     const claims = LESSONS.flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
-    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015"]) {
+    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "alentorn-geli-2017", "dhillon-2023"]) {
       expect(kindsOf(id), id).toEqual(["association"]);
     }
-    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater"]) {
+    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024"]) {
       expect(kindsOf(id), id).toEqual(["experiment"]);
     }
     // Statutes are neither advice nor a finding.
-    const isLaw = (id: string) => id.startsWith("arbzg-");
+    const isLaw = (id: string) => /^(arbzg|lasthandhabv|arbstaettv)-/.test(id);
     for (const c of claims) {
       expect(c.kind === "law", c.statement).toBe(c.refs.every(isLaw));
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       // A risk ratio from watching people never sounds like an effect.
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(2);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(5);
     for (const id of ["schlafbedarf-schlafmythen", "bewegungswoche"]) expect(textOf(id), id).toMatch(/keine Ursache/);
     expect(textOf("schritte-intensitaet")).toMatch(/ein beobachteter Zusammenhang/);
     expect(textOf("sitzen-wege-snacks")).toMatch(/Ob daraus über Jahre weniger Krankheit wird, haben diese Versuche nicht geprüft/);
@@ -364,9 +389,77 @@ describe("safety and honesty of the content", () => {
     expect(textOf("sicher-beginnen-warnzeichen")).toContain("Dehnen ändert an Muskelkater fast nichts.");
   });
 
+  it("repeats none of the myths on strength and backs that the concept rules out", () => {
+    const lb = (n: number) => LESSONS.filter((l) => l.lb === n).map((l) => textOf(l.id)).join("\n");
+    expect(everything).not.toMatch(/10[- ]?(%|Prozent)[- ]Regel/i);
+    expect(everything).not.toMatch(/schadet deinem Rücken|macht (den|deinen) Rücken kaputt|falsch gehoben|falsches Heben/i);
+    // A round back is no enemy, a bed no cure, a belt no protection.
+    expect(textOf("heben-tragen")).toContain("Angst vor dem runden Rücken brauchst du also nicht.");
+    expect(textOf("heben-tragen")).toMatch(/Dass solche Schulungen Rückenschmerzen verhindern, ließ sich aber nicht zeigen/);
+    expect(textOf("ruecken-aktiv-bleiben")).toMatch(/Aufklärung allein, Rückengurte und Einlagen halfen nicht erkennbar/);
+    expect(card("rueckengurt").concept).toMatch(/^Regelmäßiges Training/);
+    expect(card("ruecken-form").concept).toBe("Sie senkten Rückenschmerzen nicht erkennbar.");
+    // Failure, soreness and pain are no measure of good training; the one-leg stand is no test of life expectancy.
+    expect(lb(3)).toContain("Schmerz ist kein Zeichen für gutes Training.");
+    expect(lb(3)).not.toMatch(/Muskelkater/);
+    expect(renderFigure("balance-ladder", 4) + FIGURES["balance-ladder"]!.parts[4]!.detail).toContain("Wie lange du stehst, sagt dir nicht, wie alt du wirst.");
+    // Bone density: small effect, fractures not settled.
+    expect(textOf("gleichgewicht-knochen")).toMatch(/Der Effekt ist klein\. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen/);
+    // Resistance training and a longer life stay an observation everywhere.
+    expect(textOf("kraft-kleine-dosis")).toMatch(/Es bleibt deshalb ein Zusammenhang/);
+    expect(findLesson("kraft-kleine-dosis")!.takeaway).toMatch(/nur als Zusammenhang beobachtet/);
+    expect(card("vierzig-minuten").concept).toMatch(/die Ursache ist offen/);
+    // The withdrawn guideline is no source.
+    expect(SOURCES.some((s) => /VersorgungsLeitlinie|leitlinien\.de/i.test(s.label + s.url))).toBe(false);
+  });
+
+  it("sends a numb seat, a lame leg or a failing bladder to the hospital at once, wherever backs are the topic", () => {
+    for (const id of ["rueckenschmerz-verstehen", "ruecken-aktiv-bleiben", "heben-tragen"]) {
+      const back = noteText(id)[0]!;
+      expectInOrder(back, ["Genital- oder Gesäßbereich", "sofort ins Krankenhaus", "Warte nicht bis später am Tag", "ruf die 112"]);
+      expect(back, id).not.toMatch(/noch heute|heute noch/);
+    }
+    const lesson = findLesson("ruecken-aktiv-bleiben")!;
+    expectInOrder(lesson.paragraphs[3]!.text, ["dulden keinen Aufschub", "Sofort ins Krankenhaus", "Taubheit", "Wasserlassen", "gelähmten Bein", "Schnell in die Praxis", "Fieber"]);
+    expect(lesson.takeaway).toMatch(/fährst du sofort ins Krankenhaus oder rufst die 112/);
+    expectInOrder(lesson.tasks[2].model, ["Warte nicht bis Montag", "Notaufnahme", "112"]);
+    const light = FIGURES["back-traffic-light"]!.parts;
+    expectInOrder(light[0]!.detail, ["Taubheit", "ruf die 112", "Warte nicht bis zum nächsten Morgen"]);
+    expect(light[1]!.detail).not.toMatch(/Taubheit|gelähmt/);
+    // Fever belongs to the practice, not to waiting.
+    expect(card("ruecken-fieber").concept).toMatch(/^Schnell ärztlich abklären/);
+    expect(card("ruecken-fieber").sample_solution).toMatch(/Taubheit am Gesäß[^.]*sofort ins Krankenhaus/);
+  });
+
+  it("lets nobody train with shortness of breath after an infection", () => {
+    const lesson = findLesson("kraft-steigern")!;
+    expectInOrder(lesson.paragraphs[4]!.text, ["ohne Beschwerden", "Luftnot, Brustschmerz oder Herzstolpern", "ärztlich abklären", "bevor du wieder trainierst", "112"]);
+    expectInOrder(lesson.tasks[2].model, ["fang heute noch nicht an, auch nicht leichter", "noch heute ärztlich", "112", "Wenn die Praxis"]);
+    expect(card("nach-infekt").concept).toMatch(/^Kein Training, auch kein leichtes\./);
+    expect(card("nach-urlaub").sample_solution).toMatch(/Faustregel, kein Studienergebnis/);
+    expect(lesson.paragraphs[3]!.text).toContain("Das ist eine vorsichtige Faustregel und kein Studienergebnis.");
+  });
+
+  it("gives a hold within reach wherever balance is practised", () => {
+    expect(noteText("gleichgewicht-knochen")[0]).toMatch(/^Üb nur mit Halt in Reichweite/);
+    for (const e of findLesson("gleichgewicht-knochen")!.workshop.entries) expect(e.text).toMatch(/Küchenzeile|Halt/);
+    expect(card("gleichgewicht-absichern").concept).toMatch(/sofort zugreifen/);
+    expect(FIGURES["balance-ladder"]!.parts.every((p) => /Halt|Küchenzeile|Linie/.test(p.subtitle + p.detail + p.label) || p.id === "single")).toBe(true);
+  });
+
+  it("states the duties of the employer in the order of the law", () => {
+    const p = findLesson("heben-tragen")!.paragraphs[2]!;
+    expectInOrder(p.text, ["zuerst vermeiden", "andere Abläufe oder Hilfsmittel", "Geht das nicht", "beurteilen", "möglichst gering halten"]);
+    expect(card("lasthandhabv").concept).toMatch(/zu vermeiden, durch andere Abläufe oder Hilfsmittel/);
+    expect(textOf("arbeitsplatz-gelenke")).toMatch(/Anhang Nr\. 6\.1 ArbStättV/);
+    expect(card("bildschirm-pflicht").concept).toBe("Andere Tätigkeiten oder regelmäßige Erholungszeiten müssen sie unterbrechen.");
+  });
+
   it("asks nothing in the cards that a neighbouring package already asks", () => {
     const questions = cell.atoms.flatMap((a) => a.practice_items.map((i) => i.question)).join("\n");
-    expect(questions).not.toMatch(/Koffein|Alkohol|Sekundenschlaf|Mikropause|Ruhezeit|geistiger? Ermüdung|Heben|Impfung|Früherkennung/);
+    expect(questions).not.toMatch(/Koffein|Alkohol|Sekundenschlaf|Mikropause|Ruhezeit|geistiger? Ermüdung|Impfung|Früherkennung/);
+    // How to lift a box is asked by biologie-realschule-5 and nt-mittelschule-5; here it is distance, order and duty.
+    expect(questions).not.toMatch(/Wie hebst du|rückenschonend|Getränkekiste/);
   });
 
   it("does the arithmetic of weeks, days and steps right wherever it appears", () => {
@@ -377,6 +470,48 @@ describe("safety and honesty of the content", () => {
     expect(findLesson("schritte-intensitaet")!.tasks[1].model).toContain(`Sam geht 2 ${6200 - 3500 - 2000} Schritte mehr`);
   });
 
+  it("does the arithmetic of sets, minutes and load moments right wherever it appears", () => {
+    // Six sets of one minute and five breaks of two minutes.
+    expect(6 * 1 + 5 * 2).toBe(16);
+    expect(findLesson("kraft-kleine-dosis")!.paragraphs[1]!.text).toMatch(/sechs Sätze von einer Minute und fünf Pausen von zwei Minuten, also etwa eine Viertelstunde/);
+    const text = findLesson("heben-tragen")!.paragraphs[0]!.text;
+    expect(text).toContain(`rund ${fmt(Math.round(15 * GRAVITY))} Newton`);
+    expect(text).toContain(`In 60 cm Abstand ergibt das ${Math.round(loadMoment(15, 60))} Newtonmeter, in 30 cm nur noch ${Math.round(loadMoment(15, 30))}.`);
+    expect(findLesson("heben-tragen")!.quiz.explanation).toContain(`um etwa ${Math.round((2 / 15) * 100)} %`);
+    expect(findLesson("heben-tragen")!.tasks[1].model).toMatch(/160 N · 0,6 m = 96 Nm.*160 N · 0,3 m = 48 Nm/);
+    expect(card("halber-abstand").concept).toContain(`von ${Math.round(loadMoment(20, 60))} auf ${Math.round(loadMoment(20, 30))} Nm`);
+    expect(findLesson("kraft-steigern")!.tasks[1].model).toContain("neun Wiederholungen, dann elf, dann 13 und in der vierten Woche 15");
+    expect(findLesson("arbeitsplatz-gelenke")!.tasks[1].model).toMatch(/ersten 25 Minuten.*zehn Minuten.*fünf Minuten.*letzten 20 Minuten/);
+  });
+
+  it("draws the bars and points of LB 3 and LB 4 to scale, with the numbers of the text", () => {
+    const attrs = (svg: string, name: string) =>
+      [...svg.matchAll(new RegExp(`<\\w+ ${name}="([\\d.]+)"([^>]*)>`, "g"))].map((m) => ({
+        value: Number(m[1]),
+        get: (key: string) => Number(new RegExp(` ${key}="([\\d.]+)"`).exec(m[2]!)![1]),
+      }));
+    const gains = attrs(renderFigure("strength-evidence", 0), "data-gain");
+    expect(gains.map((g) => g.value)).toEqual([29, 24, 33, 25]);
+    for (const g of gains) expect(g.get("width") / g.value).toBeCloseTo(gains[0]!.get("width") / 29, 2);
+    expect(findLesson("kraft-kleine-dosis")!.paragraphs[3]!.claims[0]!.statement).toMatch(/Beinpresse 29 %, Brustpresse 24 %, Kniestrecken 33 %, Latzug 25 %/);
+    const risk = [...renderFigure("strength-evidence", 0).matchAll(/data-minutes="(\d+)" data-risk="([\d.]+)" cx="([\d.]+)" cy="([\d.]+)"/g)].map((m) => m.slice(1).map(Number));
+    expect(risk.map((r) => r.slice(0, 2))).toEqual([[0, 1], [40, 0.83], [140, 1]]);
+    // One scale for the minutes, and the axis of the risk starts at nought.
+    expect((risk[1]![2]! - risk[0]![2]!) / 40).toBeCloseTo((risk[2]![2]! - risk[0]![2]!) / 140, 2);
+    expect((246 - risk[1]![3]!) / 0.83).toBeCloseTo(246 - risk[0]![3]!, 0);
+    const shares = attrs(renderFigure("disc-findings", 0), "data-share");
+    expect(shares.map((s) => s.value)).toEqual([37, 30, 68, 50, 88, 69, 96, 84]);
+    for (const s of shares) {
+      expect(s.get("height") / s.value).toBeCloseTo(1.9, 1);
+      expect(s.get("y") + s.get("height")).toBeCloseTo(246, 0);
+    }
+    const hour = attrs(renderFigure("posture-switch", 0), "data-minutes");
+    expect(hour.map((h) => h.value)).toEqual([25, 10, 5, 20]);
+    expect(hour.reduce((sum, h) => sum + h.value, 0)).toBe(60);
+    for (const h of hour) expect((h.get("width") + 4) / h.value).toBeCloseTo(11.4, 1);
+    expect([...renderFigure("set-end", 0).matchAll(/data-rep="(\d+)"/g)].map((m) => Number(m[1]))).toEqual(Array.from({ length: 12 }, (_, i) => i + 1));
+  });
+
   it("says the same limits in text, card and workshop", () => {
     expect(findLesson("bewegungswoche")!.takeaway).toMatch(/^150 bis 300 mäßig anstrengende Minuten oder die Hälfte sehr anstrengend, dazu zwei Krafttage\. Ab 65 an drei Tagen/);
     expect(card("who-minuten").concept).toBe("150 bis 300 Minuten, bei sehr anstrengender reicht die Hälfte.");
@@ -385,6 +520,16 @@ describe("safety and honesty of the content", () => {
     expect(textOf("schritte-intensitaet")).toMatch(/Kannst du noch sprechen, aber nicht mehr singen, ist es mäßig anstrengend/);
     expect(card("geteilter-schlaf").concept).toMatch(/^Drei bis vier Stunden am Vormittag und noch einmal drei bis vier am späteren Nachmittag/);
     expect(textOf("schlaf-schichtdienst")).toMatch(/drei bis vier Stunden am Vormittag und drei bis vier am späteren Nachmittag/);
+    for (const text of [findLesson("kraft-kleine-dosis")!.paragraphs[1]!.text, card("saetze-pro-woche").concept]) expect(text).toMatch(/vier Sätze.* mit (je )?6 bis 15 Wiederholungen/i);
+    expect(card("satz-ende").concept).toBe("Wenn noch ein oder zwei saubere Wiederholungen möglich wären.");
+    expect(textOf("kraft-steigern")).toContain("Hör auf, solange noch ein oder zwei saubere Wiederholungen möglich wären.");
+    expect(textOf("gleichgewicht-knochen")).toMatch(/um 24 %.*39 Studien, und die Beweissicherheit ist hoch/);
+    expect(card("sturzrate").sample_solution).toMatch(/um etwa ein Viertel \(39 Studien, hohe Beweissicherheit\)/);
+    expect(card("bandscheibe-befund").concept).toMatch(/bei etwa 80 %/);
+    expect(card("verlauf").sample_solution).toMatch(/von 52 auf 23 .* auf 6 nach einem Jahr/);
+    expect(textOf("rueckenschmerz-verstehen")).toMatch(/52 von 100 Punkten an\. Nach sechs Wochen waren es 23, nach einem halben Jahr 12 und nach einem Jahr 6/);
+    expect(card("rueckengurt").sample_solution).toMatch(/45 % seltener, mit Training allein um 35 %/);
+    expect(card("arthrose-nutzen").sample_solution).toMatch(/knapp 9 von 100 Punkten/);
     expect(card("steh-sitz-tisch").sample_solution).toMatch(/rund 100 Minuten pro Arbeitstag weniger, später rund 57/);
   });
 
@@ -398,6 +543,14 @@ describe("safety and honesty of the content", () => {
       bewegungswoche: "00120",
       "schritte-intensitaet": "0121",
       "sitzen-wege-snacks": "01210",
+      "kraft-kleine-dosis": "012102",
+      "grundbewegungen-zuhause": "01234",
+      "kraft-steigern": "012345",
+      "gleichgewicht-knochen": "01234",
+      "rueckenschmerz-verstehen": "012012",
+      "ruecken-aktiv-bleiben": "001122",
+      "heben-tragen": "01234",
+      "arbeitsplatz-gelenke": "012201",
     });
   });
 
@@ -477,9 +630,9 @@ describe("coverage.json & cell.json contracts", () => {
     expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
   });
 
-  it("has 8 atoms with 4 cards each, 40 independent ULIDs and valid curricula", () => {
+  it("has 16 atoms with 4 cards each, 80 independent ULIDs and valid curricula", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.1");
+    expect(cell.version).toBe("2026.12.2");
     expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `gk-${id}`));
     const seenIds = new Set<string>();
     const entropy = new Set<string>();
@@ -530,9 +683,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     });
     expect(cell).not.toHaveProperty("retired_items");
-    expect(seenIds.size).toBe(40);
-    expect(entropy.size).toBe(40);
-    expect(slugs.size).toBe(32);
+    expect(seenIds.size).toBe(80);
+    expect(entropy.size).toBe(80);
+    expect(slugs.size).toBe(64);
   });
 
   it("cites only checked pages in the cell", () => {

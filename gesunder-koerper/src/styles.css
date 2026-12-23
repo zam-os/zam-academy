@@ -354,13 +354,21 @@ main {
   margin-bottom: 22px;
 }
 
-/* Per-stage accent hue in light and dark mode: night blue and meadow green (concept, section 5.3) */
+/* Per-stage accent hue in light and dark mode: night blue, meadow green, brick red and plum (concept, section 5.3) */
 [data-lb="1"] {
   --stage-hue: 232;
 }
 
 [data-lb="2"] {
   --stage-hue: 138;
+}
+
+[data-lb="3"] {
+  --stage-hue: 14;
+}
+
+[data-lb="4"] {
+  --stage-hue: 288;
 }
 
 [data-lb] {

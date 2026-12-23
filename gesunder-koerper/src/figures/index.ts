@@ -2,10 +2,12 @@ import { esc } from "../workshop";
 import type { FigureDef } from "./kit";
 import { LB1_FIGURES } from "./lb1";
 import { LB2_FIGURES } from "./lb2";
+import { LB3_FIGURES } from "./lb3";
+import { LB4_FIGURES } from "./lb4";
 
 export { arrow, type FigureDef, type FigurePart, glyph, type GlyphName, person } from "./kit";
 
-export const FIGURES: Readonly<Record<string, FigureDef>> = { ...LB1_FIGURES, ...LB2_FIGURES };
+export const FIGURES: Readonly<Record<string, FigureDef>> = { ...LB1_FIGURES, ...LB2_FIGURES, ...LB3_FIGURES, ...LB4_FIGURES };
 
 export function renderFigure(figureId: string, selectedIndex: number): string {
   const fig = FIGURES[figureId];

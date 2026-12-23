@@ -46,6 +46,10 @@ import {
 import { renderWorkshopViz } from "./workshop-viz";
 import { parseTrainingDeepLink, zamEnrolRequest, ZAM_CELL_TITLE } from "./zam/zam-link";
 
+/** Counted, so that no text falls behind when lessons are added. Every lesson has one atom with four cards. */
+const LAB_COUNT = LESSONS.filter((l) => l.lab).length;
+const CARD_COUNT = LESSONS.length * 4;
+
 const initial = loadProgress();
 let progress = initial.progress;
 let persistent = initial.persistent;
@@ -195,9 +199,8 @@ function heroBannerSvg(): string {
       return `<path d="M${at(32)}L${at(45)}" stroke="var(--viz-b)" stroke-width="4" stroke-linecap="round"/>`;
     })
     .join("");
-  const labs = LESSONS.filter((l) => l.lab).length;
-  return `<svg class="hero-svg" viewBox="0 0 388 252" role="img" aria-label="Bild: Links eine Mondnacht mit einem Bett, rechts eine Person, die am Morgen einen Weg entlanggeht. Darunter ${STAGES.length} Lernbereiche mit zusammen ${LESSONS.length} Lektionen und ${labs} Laboren.">
-    <rect x="0" y="0" width="388" height="252" rx="14" class="svg-canvas"/>
+  return `<svg class="hero-svg" viewBox="0 0 388 312" role="img" aria-label="Bild: Links eine Mondnacht mit einem Bett, rechts eine Person, die am Morgen einen Weg entlanggeht. Darunter ${STAGES.length} Lernbereiche mit zusammen ${LESSONS.length} Lektionen und ${LAB_COUNT} Laboren.">
+    <rect x="0" y="0" width="388" height="312" rx="14" class="svg-canvas"/>
     <path d="M1 14A13 13 0 0 1 14 1H194V178H1Z" fill="var(--viz-a)" opacity="0.16"/>
     <path d="M194 1H374A13 13 0 0 1 387 14V178H194Z" fill="var(--viz-b)" opacity="0.14"/>
     ${stars}
@@ -214,11 +217,11 @@ function heroBannerSvg(): string {
     </g>
     <circle cx="258" cy="82" r="11" fill="var(--accent)"/>
     ${STAGES.map((stage, i) => {
-      const x = 8 + i * 190;
+      const [x, y] = [8 + (i % 2) * 190, 190 + Math.floor(i / 2) * 60];
       const lessons = lessonsOf(stage.lb);
-      return `<g data-lb="${stage.lb}"><rect x="${x}" y="190" width="182" height="52" rx="10" class="svg-card" style="stroke:var(--accent);stroke-width:2.2"/>
-        <text x="${x + 10}" y="211" class="svg-tiny">${esc(stage.shortTitle)}</text>
-        <text x="${x + 10}" y="230" class="svg-sub-tiny">LB ${stage.lb} · ${plural(lessons.length, "Lektion", "Lektionen")} · ${plural(lessons.filter((l) => l.lab).length, "Labor", "Labore")}</text></g>`;
+      return `<g data-lb="${stage.lb}"><rect x="${x}" y="${y}" width="182" height="52" rx="10" class="svg-card" style="stroke:var(--accent);stroke-width:2.2"/>
+        <text x="${x + 10}" y="${y + 21}" class="svg-tiny">${esc(stage.shortTitle)}</text>
+        <text x="${x + 10}" y="${y + 40}" class="svg-sub-tiny">LB ${stage.lb} · ${plural(lessons.length, "Lektion", "Lektionen")} · ${plural(lessons.filter((l) => l.lab).length, "Labor", "Labore")}</text></g>`;
     }).join("")}
   </svg>`;
 }
@@ -237,8 +240,8 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · KÖRPER &amp; BEWEGUNG</span>
         <h1>Gesunder Körper im Alltag</h1>
-        <p>Du liegst abends wach und nimmst dir seit Monaten vor, dich mehr zu bewegen? Hier lernst du, was deinen Schlaf steuert, wann schlechter Schlaf in die Praxis gehört, wie du sicher anfängst und wie aus Wegen, Treppen und Spielplatz eine gute Bewegungswoche wird. Dazu gehört auch, wann du sofort aufhörst und die 112 rufst.</p>
-        <p>Alex und Sam, Kim mit Kind, Toni aus der Pflege und Renate, 67, begleiten dich durch acht Lektionen und vier Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
+        <p>Du liegst abends wach und nimmst dir seit Monaten vor, dich mehr zu bewegen? Hier lernst du, was deinen Schlaf steuert, wann schlechter Schlaf in die Praxis gehört, wie du sicher anfängst und wie aus Wegen, Treppen und Spielplatz eine gute Bewegungswoche wird. Danach baust du mit wenig Aufwand Kraft auf und erfährst, was dem Rücken und den Gelenken hilft. Dazu gehört auch, wann du sofort aufhörst und die 112 rufst.</p>
+        <p>Alex und Sam, Kim mit Kind, Toni aus der Pflege und Renate, 67, begleiten dich durch ${LESSONS.length} Lektionen und ${LAB_COUNT} Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
         <div class="self-actions hero-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>
@@ -272,13 +275,13 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>${svgIcon("shield", 15)} Hilfe, wenn es ernst ist</strong>
-      <p><strong>Sofort 112:</strong> Druck oder Schmerz in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen, Zusammenbruch, Verwirrtheit bei Hitze. Dringende Beschwerden außerhalb der Sprechzeiten, die nicht lebensbedrohlich sind: <strong>116&nbsp;117</strong>.</p>
+      <p><strong>Sofort 112:</strong> Druck oder Schmerz in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen, Zusammenbruch, Verwirrtheit bei Hitze. <strong>Sofort ins Krankenhaus, sonst 112:</strong> Rückenschmerz mit Taubheit an Gesäß oder Genital, gestörter Blase oder neu gelähmtem Bein. Dringende Beschwerden außerhalb der Sprechzeiten, die nicht lebensbedrohlich sind: <strong>116&nbsp;117</strong>.</p>
       <p>Bevor du mit Sport beginnst: <button type="button" class="text-button" data-open="sicher-beginnen-warnzeichen">Zur Lektion „Sicher starten, rechtzeitig stoppen“</button> Bei schlechtem Schlaf über mehr als einen Monat: <button type="button" class="text-button" data-open="schlafprobleme-hilfe">Zur Lektion „Wenn Schlaf zum Problem wird“</button></p>
     </aside>
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den vier Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
-      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deinem Schlaf, deinem Gewicht oder deinen Beschwerden und vergibt keine persönlichen Punkte. Vier weitere Lernbereiche sind geplant: Grundkraft, Rücken und Gelenke, Belastung steuern, Notfälle und Vorsorge.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den ${LAB_COUNT} Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
+      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deinem Schlaf, deinem Gewicht oder deinen Beschwerden und vergibt keine persönlichen Punkte. Zwei weitere Lernbereiche sind geplant: Belastung steuern sowie Notfälle und Vorsorge.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -567,7 +570,7 @@ function renderReference(): string {
       <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Umfang</h2>
       <p>Fortschritt und eigene Texte speichert die App nur in diesem Browserprofil (<code>localStorage</code>). Sie fragt nicht nach deiner Gesundheit und vergibt keine persönlichen Punkte. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket ersetzt keine ärztliche, psychotherapeutische oder rechtliche Beratung und stellt keine Diagnosen. Verwandte Themen findest du in anderen Paketen: Müdigkeit, Aufschieben und Erholung in <strong>Trägheit besiegen &amp; echte Erholung</strong>, Essen, Trinken, Koffein und Alkohol in <strong>Gesunde Ernährung</strong>, Ordnung und Routinen in <strong>Meister der Klarheit und Ordnung</strong>, Entlastung für Eltern in <strong>Super-Mom / Super-Dad</strong>.</p>
-      <p class="small">Umfang: 2 Lernbereiche, 8 Lektionen, 4 Hauptlabore, 32 ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
+      <p class="small">Umfang: ${STAGES.length} Lernbereiche, ${LESSONS.length} Lektionen, ${LAB_COUNT} Hauptlabore, ${CARD_COUNT} ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
     </section>
     <section class="panel">
       <h2>Quellen</h2>
@@ -623,7 +626,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus beiden Lernbereichen mit 32 Wiederholungskarten in 8 Atomen. Jede Karte führt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus ${STAGES.length} Lernbereichen mit ${CARD_COUNT} Wiederholungskarten in ${LESSONS.length} Atomen. Jede Karte führt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>

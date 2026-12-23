@@ -1,12 +1,12 @@
-# Quellen- und Evidenzprotokoll: `gesunder-koerper` (Stufe 1 · LB 1 und LB 2)
+# Quellen- und Evidenzprotokoll: `gesunder-koerper` (Stufe 2 · LB 1 bis LB 4)
 
 - **Stand der Live-Prüfung:** `2026-12-23`
-- **Paketversion:** `0.0` (8 Lektionen, 4 Hauptlabore, 32 ZAM-Karten)
+- **Paketversion:** `0.1` (16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-gesunder-koerper-konzept.md](plans/2026-12-23-gesunder-koerper-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (65 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (103 URLs)
 
-Alle 65 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 4 PDF-Dateien stattdessen das Dokument selbst. 14 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
+Alle 103 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 6 PDF-Dateien stattdessen das Dokument selbst. 29 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -75,8 +75,46 @@ Alle 65 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen.
 | `celis-2017` | Association between active commuting and incident cardiovascular disease, cancer, and mortality: prospective cohort study | https://eprints.gla.ac.uk/138376/ |
 | `stamatakis-2022` | Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/ |
 | `holtermann-2021` | The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/ |
+| `who-kreuzschmerz` | Low back pain | https://www.who.int/news-room/fact-sheets/detail/low-back-pain |
+| `who-rueckenleitlinie` | WHO releases guidelines on chronic low back pain | https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain |
+| `iqwig-kreuzschmerz` | Rücken- und Kreuzschmerzen \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html |
+| `iqwig-ruecken-bewegung` | Warum Bewegung bei Rückenschmerzen wichtig ist | https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html |
+| `iqwig-nacken` | Nackenschmerzen \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/nackenschmerzen.html |
+| `iqwig-knie` | Kniearthrose (Gonarthrose) \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/kniearthrose-gonarthrose.html |
+| `iqwig-knie-uebungen` | Was kann ich selbst tun, um meine Knie zu stärken? | https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-meine-knie-zu-staerken.html |
+| `iqwig-osteoporose` | Osteoporose und Knochenbrüche \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html |
+| `degam-2026` | PDF: DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF) | https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf |
+| `dguv-208-033` | PDF: DGUV Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (Fassung Februar 2023, PDF) | https://publikationen.dguv.de/widgets/pdf/download/article/458 |
+| `lasthandhabv-2` | § 2 LasthandhabV - Einzelnorm | https://www.gesetze-im-internet.de/lasthandhabv/__2.html |
+| `lasthandhabv-anhang` | Anhang LasthandhabV - Einzelnorm | https://www.gesetze-im-internet.de/lasthandhabv/anhang.html |
+| `arbstaettv-anhang` | Anhang ArbStättV - Einzelnorm | https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html |
+| `nhs-kraft` | How to improve your strength and flexibility - NHS | https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/ |
+| `nhs-kraftuebungen` | Strength exercises - NHS | https://www.nhs.uk/live-well/exercise/strength-exercises/ |
+| `nhs-gleichgewicht` | Balance exercises - NHS | https://www.nhs.uk/live-well/exercise/balance-exercises/ |
+| `nhs-nach-geburt` | Keeping fit and healthy with a baby - NHS | https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/ |
+| `acsm-2026` | American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/ |
+| `currier-2023` | Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/ |
+| `iversen-2021` | No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/ |
+| `grgic-2022` | Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575/ |
+| `peterson-2010` | Resistance exercise for muscular strength in older adults: a meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC2892859/ |
+| `momma-2022` | Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/ |
+| `garcia-hermoso-2018` | Muscular strength as a predictor of all-cause mortality in an apparently healthy population: a systematic review and meta-analysis of data from approximately 2 million men and women | https://academica-e.unavarra.es/entities/publication/f5e06f47-c805-485a-bbf0-fe3e00edfd08 |
+| `kikuchi-2017` | Low-load bench press and push-up induce similar muscle hypertrophy and strength gain (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/ |
+| `plotkin-2022` | Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/ |
+| `coleman-2024` | Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC10809978/ |
+| `howe-2011` | Exercise for preventing and treating osteoporosis in postmenopausal women - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12744941/ |
+| `woodley-2020` | Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC7203602/ |
+| `menezes-costa-2012` | The prognosis of acute and persistent low-back pain: a meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3414626/ |
+| `brinjikji-2015` | Systematic literature review of imaging features of spinal degeneration in asymptomatic populations (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/ |
+| `dahm-2010` | Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC12161166/ |
+| `hayden-2021` | Exercise therapy for chronic low back pain (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8477273/ |
+| `verbeek-2011` | Manual material handling advice and assistive devices for preventing and treating back pain in workers (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC13501096/ |
+| `vonarx-2021` | From Stoop to Squat: A Comprehensive Analysis of Lumbar Loading Among Different Lifting Styles (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8599159/ |
+| `hoe-2018` | Ergonomic interventions for preventing work‐related musculoskeletal disorders of the upper limb and neck among office workers - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/ |
+| `lawford-2024` | Exercise for osteoarthritis of the knee (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/ |
+| `dhillon-2023` | Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/ |
 
-## 2. Studien ohne frei prüfbare Seite (7, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (15, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -87,6 +125,14 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `ekelund-2016`: Ekelund, U. et al. (2016): Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women. The Lancet 388(10051), 1302–1310. DOI 10.1016/S0140-6736(16)30370-1
 - `duran-2023`: Duran, A. T. et al. (2023): Breaking Up Prolonged Sitting to Improve Cardiometabolic Risk: Dose–Response Analysis of a Randomized Crossover Trial. Medicine & Science in Sports & Exercise 55(5), 847–855. DOI 10.1249/MSS.0000000000003109
 - `rodriguez-2026`: Rodríguez, M. Á. et al. (2026): Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis. British Journal of Sports Medicine 60(2), 133–141. DOI 10.1136/bjsports-2025-110027
+- `steffens-2016`: Steffens, D. et al. (2016): Prevention of Low Back Pain: A Systematic Review and Meta-analysis. JAMA Internal Medicine 176(2), 199–208. DOI 10.1001/jamainternmed.2015.7431
+- `pocovi-2024`: Pocovi, N. C. et al. (2024): Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial. The Lancet 404(10448), 134–144. DOI 10.1016/S0140-6736(24)00755-4
+- `coenen-2014`: Coenen, P. et al. (2014): The effect of lifting during work on low back pain: a health impact assessment based on a meta-analysis. Occupational and Environmental Medicine 71(12), 871–877. DOI 10.1136/oemed-2014-102346
+- `wilke-1999`: Wilke, H. J. et al. (1999): New In Vivo Measurements of Pressures in the Intervertebral Disc in Daily Life. Spine 24(8), 755–762. DOI 10.1097/00007632-199904150-00005
+- `saraceni-2020`: Saraceni, N. et al. (2020): To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 50(3), 121–130. DOI 10.2519/jospt.2020.9218
+- `alentorn-geli-2017`: Alentorn-Geli, E. et al. (2017): The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 47(6), 373–390. DOI 10.2519/jospt.2017.7137
+- `halonen-2024`: Halonen, E. J. et al. (2024): Does Taking a Break Matter—Adaptations in Muscle Strength and Size Between Continuous and Periodic Resistance Training. Scandinavian Journal of Medicine & Science in Sports 34(10), e14739. DOI 10.1111/sms.14739
+- `swain-2020`: Swain, C. T. V. et al. (2020): No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews. Journal of Biomechanics 102, 109312. DOI 10.1016/j.jbiomech.2019.08.006
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
@@ -95,7 +141,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Das Konzept nennt diese Angabe „Zusammenhang beobachtet“; so passte sie nicht zu Häufigkeiten.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes.
+- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in § 2 und im Anhang der Lastenhandhabungsverordnung und im Anhang der Arbeitsstättenverordnung.
 
 ## 4. Abweichungen vom Konzept
 
@@ -110,12 +156,25 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Zeichen eines Schlaganfalls:** Die App ergänzt die Liste des Konzepts um Taubheit, Schwindel mit unsicherem Gang und starke Kopfschmerzen, wie es beide verlinkten Quellen tun.
 - **Bettzeitverkürzung bei KVT-I:** Die App nennt keine Stundenzahl. Wie stark gekürzt wird, legt die Fachperson fest.
 
+Stufe 2 (LB 3 und LB 4):
+
+- **NVL „Nicht-spezifischer Kreuzschmerz“:** Beim Abruf am 2026-12-23 meldete leitlinien.de weiter, dass sie nicht mehr gültig ist und überarbeitet wird. Die App nennt sie nicht und stützt sich auf WHO, IQWiG und die Kurzfassung der DEGAM von 2026.
+- **Steigerung und Wiedereinstieg:** Der Wiedereinstieg „eine Stufe leichter“ und „zwei Wiederholungen mehr pro Woche“ sind Faustregeln dieses Kurses. Studien, die genau diese Schritte prüfen, lagen uns nicht vor; Lektion, Labor und Karte sagen das. Belegt ist nur, dass eine Woche Pause wenig kostet (Coleman 2024) und lange Pausen schnell aufgeholt werden (Halonen 2024).
+- **Schulungen zum Heben:** Verbeek 2011 wertet auch Schulungen mit Hilfsmitteln aus. Die App schreibt deshalb, dass Schulungen den Rückenschmerz nicht erkennbar senkten, und behauptet nicht, dass Hilfsmittel ihn nachweislich verhindern. Der Vorrang des Vermeidens stammt aus § 2 LasthandhabV.
+- **Runder Rücken:** Saraceni 2020 und von Arx 2021 zeigen, dass die einfache Regel nicht belegt ist. Dass ein runder Rücken unschädlich ist, behauptet die App nicht: Die Beweissicherheit ist niedrig, und von Arx rechnet mit 30 Gesunden und 15 kg.
+- **Druck in der Bandscheibe:** Wilke 1999 hat an einer einzigen Person gemessen. Die Lektion sagt das dazu; das Labor rechnet nur mit Kraft mal Abstand.
+- **Arthrose und Training:** Lawford 2024 findet knapp 9 von 100 Punkten gegenüber Scheinbehandlung oder Zuwendung. Nur diese Zahl steht in der App, die Vergleiche mit anderen Gruppen nicht.
+- **Studien, die nur als Abstract vorlagen:** Steffens 2016, Pocovi 2024, Coenen 2014, Wilke 1999, Saraceni 2020, Alentorn-Geli 2017, Halonen 2024 und Swain 2020 stehen ohne Link in der App.
+
 ## 5. Bewusst nicht gelehrt
 
 - **10 000 Schritte als Ziel:** Die Zahl stammt laut Paluch 2022 aus einer Werbekampagne in Japan. Die App zeigt eine Kurve ohne Schwelle.
 - **„Sitzen ist das neue Rauchen“, „Bewegung zählt erst ab zehn Minuten“, „Sport am Abend stört den Schlaf“:** Der erste Satz kommt nicht vor. Die beiden anderen stehen nur dort, wo die Lektion sie prüft und widerlegt.
 - **„Schlafhygiene“ als Behandlung:** Einzelne Regeln sind plausibel, allein empfiehlt sie die Leitlinie nicht als Behandlung einer Insomnie.
 - **„Atypische“ Zeichen bei Frauen:** Brustschmerz ist bei Frauen und Männern das häufigste Zeichen eines Herzinfarkts (van Oosterhout 2020). Die App nennt weitere Zeichen, die bei Frauen häufiger dazukommen.
+- **„Rücken gerade, sonst geht er kaputt“, Rückengurte, Bettruhe:** Diese Ratschläge stehen nur dort, wo die Lektion sie prüft.
+- **Muskelkater oder Muskelversagen als Maß für gutes Training, feste Prozentregeln für die Steigerung:** kommen nicht vor.
+- **Einbeinstand als Test für die Lebenserwartung:** Die App übt den Einbeinstand und sagt, dass seine Dauer nichts über einen einzelnen Menschen verrät.
 - **Eigene Messwerte:** Die App fragt weder Schlafdauer noch Puls, Gewicht oder Schritte ab.
 
 ## 6. Grenzen der Modelle
@@ -124,7 +183,9 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Schlafproblem-Lotse (1b) und Warnzeichen-Lotse (2a):** erfundene Fälle, keine Diagnose, keine Eingabe eigener Beschwerden.
 - **Wochen-Bewegungsbudget (2b):** Die Minuten der Alltagsbausteine sind angenommen und so beschriftet. Die Zielwerte sind die der WHO. Tonis Arbeitstag steht nur zum Vergleich daneben.
 - **Dosiskurve und Schrittkurve:** Beide Schaubilder zeichnen veröffentlichte Risikoverhältnisse im Maßstab. Es sind beobachtete Zusammenhänge, keine Vorhersagen für eine einzelne Person.
+- **Kraft-Steigerungs-Planer (3):** Was Sam, Kim und Renate schaffen, ist erfunden. Der Plan zeigt eine mögliche Reihenfolge, kein Versprechen; das Tempo ist eine Faustregel. Mit Beschwerden oder Schmerz pausiert er immer.
+- **Hebel- & Rücken-Prüfstand (4):** rechnet nur das Lastmoment der Kiste. Oberkörper, Beschleunigung und Muskelkräfte fehlen, das steht im Labor. Aus dem Lastmoment leitet er kein Verletzungsrisiko ab.
 
 ## 7. Bestehende ZAM-Karten
 
-Die Zelle enthält weder `replaces` noch `retired_items`. Die Schulkarten zum Heben in `biologie-realschule-5` und `nt-mittelschule-5` bleiben nach dem Konzept (Abschnitt 6) unverändert; Stufe 1 fragt das Heben nicht ab. Was `traegheit-besiegen` schon abfragt (Schläfrigkeit und Ermüdung, Merkmale einer Schlafstörung, Sekundenschlaf, Alkohol und Traumschlaf, „jede Bewegung zählt“, Ruhezeit nach § 5 ArbZG), und Koffein aus `gesunde-ernaehrung` kommt in den Karten nicht noch einmal vor.
+Die Zelle enthält weder `replaces` noch `retired_items`. Die Schulkarten zum Heben in `biologie-realschule-5` und `nt-mittelschule-5` (richtiges Heben, Getränkekiste, Haltung) bleiben nach dem Konzept (Abschnitt 6) unverändert. Die Karten zu `heben-tragen` fragen etwas anderes ab: Abstand und Lastmoment, was Schulungen bewirken, die Reihenfolge vor der Technik und die Pflicht des Arbeitgebers. Was `traegheit-besiegen` schon abfragt (Schläfrigkeit und Ermüdung, Merkmale einer Schlafstörung, Sekundenschlaf, Alkohol und Traumschlaf, „jede Bewegung zählt“, Ruhezeit nach § 5 ArbZG), und Koffein aus `gesunde-ernaehrung` kommt in den Karten nicht noch einmal vor.

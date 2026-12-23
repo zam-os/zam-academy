@@ -20,6 +20,10 @@ const PATHS: Record<IconName, string> = {
     '<path d="M12 4 21 19.5H3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><line x1="12" y1="10" x2="12" y2="14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1" fill="currentColor"/>',
   walk:
     '<circle cx="13.5" cy="4.2" r="2.1" fill="currentColor"/><path d="M12.6 8.2 10.4 14 13.6 16.6 12.4 21.4M10.4 14 7.4 19.6M12.6 8.2 8.4 10 7.2 13M12.6 8.2 15.4 11.4 18.6 11.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+  strength:
+    '<path d="M3.5 9.5v5M6.5 7v10M17.5 7v10M20.5 9.5v5M6.5 12h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  spine:
+    '<path d="M13.5 3c-3.4 3.6-3.4 6.4-.8 9s2.4 5.4-1 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M8.6 5.6h5M8 9.4h5.2M10.4 13.2h5.4M9.6 17h5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
   moon:
     '<path d="M19.5 14.8A7.5 7.5 0 0 1 9.2 4.5a7.5 7.5 0 1 0 10.3 10.3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
 };

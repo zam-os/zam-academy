@@ -33,7 +33,7 @@ export const EXERTION_NOTES: readonly SafetyNote[] = [
 ];
 
 /** Short version for lessons that suggest brisk movement in everyday life. */
-const STOP_NOTE: SafetyNote = {
+export const STOP_NOTE: SafetyNote = {
   title: "Hör sofort auf, wenn dein Körper warnt",
   body: "Schmerz, Druck oder Enge in der Brust länger als fünf Minuten oder in Ruhe, Atemnot in Ruhe, Zusammenbruch, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen: sofort 112, auch wenn es wieder verschwindet. Kommt Enge in der Brust nur bei Anstrengung und geht in der Pause weg, hör auf und lass das noch heute ärztlich abklären. Mit Fieber machst du keinen Sport. Alle Warnzeichen stehen in der Lektion „Sicher starten, rechtzeitig stoppen“.",
   refs: ["gbund-herzinfarkt", "gbund-schlaganfall", "gbund-khk", "hs-infekt"],

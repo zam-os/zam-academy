@@ -3,8 +3,10 @@ import type { Lesson, SafetyNote } from "./model/types";
 import { claimsHtml, evidenceLegendHtml, refsHtml } from "./refs";
 import { esc } from "./workshop";
 
-export const safetyHeading = (n: number): string =>
-  n === 1 ? "Ein Hinweis, bevor du loslegst" : `${["Zwei", "Drei", "Vier", "Fünf"][n - 2]} Hinweise für den Ernstfall`;
+const NOTE_COUNT = ["Ein Hinweis", "Zwei Hinweise", "Drei Hinweise", "Vier Hinweise", "Fünf Hinweise", "Sechs Hinweise"] as const;
+
+/** A lesson with more notes than words here shows the plain number, never "undefined". */
+export const safetyHeading = (n: number): string => `${NOTE_COUNT[n - 1] ?? `${n} Hinweise`}, bevor du loslegst`;
 
 function safetyHtml(notes: readonly SafetyNote[]): string {
   return notes

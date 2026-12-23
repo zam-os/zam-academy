@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Inhalt (8 Lektionen, 4 Hauptlabore):
+Inhalt (16 Lektionen, 6 Hauptlabore):
 - Lernbereich 1: Schlafen
   Schlafdruck und innere Uhr; Genug Schlaf, weniger Mythen; Wenn Schlaf
   zum Problem wird; Schlafen im Schichtdienst.
@@ -86,15 +86,25 @@ Inhalt (8 Lektionen, 4 Hauptlabore):
   Sicher starten, rechtzeitig stoppen; Deine Bewegungswoche; Schritte,
   Puste und Uhren; Weniger sitzen, kurz und kraeftig.
   Labore: Warnzeichen-Lotse, Wochen-Bewegungsbudget
+- Lernbereich 3: Grundkraft
+  Wie wenig Krafttraining reicht?; Fuenf Bewegungen ohne Geraete;
+  Schritt fuer Schritt schwerer; Sicher stehen, stark altern.
+  Labor: Kraft-Steigerungs-Planer
+- Lernbereich 4: Ruecken & Gelenke
+  Warum der Ruecken schmerzt; Aktiv bleiben, Warnzeichen kennen; Lasten
+  klug bewegen; Schreibtisch, Nacken, Knie.
+  Labor: Hebel- & Ruecken-Pruefstand
 
 Wenn es ernst ist: Bei Lebensgefahr 112, zum Beispiel bei Druck in der
-Brust, ploetzlicher Laehmung oder Zusammenbruch. Dringende Beschwerden
+Brust, ploetzlicher Laehmung oder Zusammenbruch. Rueckenschmerz mit
+Taubheit am Gesaess oder gestoerter Blase: sofort ins Krankenhaus,
+sonst 112. Dringende Beschwerden
 ohne Lebensgefahr ausserhalb der Sprechzeiten: 116 117.
 Das Lernpaket ersetzt keine aerztliche oder rechtliche Beratung und
 keinen Erste-Hilfe-Kurs.
 
 Behalten mit ZAM: Die Zelle "Gesunder Körper im Alltag (ZAM Academy)"
-(32 Karten in 8 Atomen) ist im Academy-Katalog verfuegbar.
+(64 Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;
