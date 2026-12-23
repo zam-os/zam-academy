@@ -236,9 +236,15 @@ export function evaluateStrength(state: StrengthState) {
   }
   if (state.reps > 0) {
     if (state.reps < REPS_LOW) caution("Wiederholungen: Weniger als 6 je Satz sind für diesen Plan zu wenig.");
-    else if (state.reps > REPS_HIGH) caution("Wiederholungen: Gelingen mehr als 15, ist die Variante zu leicht. Nimm eine schwerere oder beginne mit weniger.");
-    else if (variant && !tooHard && state.reps >= variant.can) {
+    // The slider alone never proves strength: "too light" needs a variant the person can really do more than 15 times.
+    else if (variant && !tooHard && state.reps >= variant.can && variant.can <= REPS_HIGH) {
       caution(`Wiederholungen: ${variant.can} sind hier das Äußerste. Lass mindestens eine in Reserve.`);
+    } else if (state.reps > REPS_HIGH && !tooHard) {
+      caution(
+        variant
+          ? "Wiederholungen: Gelingen mehr als 15, ist die Variante zu leicht. Nimm eine schwerere oder beginne mit weniger."
+          : "Wiederholungen: Beginne mit höchstens 15 je Satz.",
+      );
     }
   }
   if (state.sets > 0 && state.sets < SETS_LOW) caution("Sätze: Zwei pro Woche sind ein Anfang. Empfohlen sind mindestens vier.");

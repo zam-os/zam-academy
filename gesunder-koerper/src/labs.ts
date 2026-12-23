@@ -26,6 +26,7 @@ import {
   LEVER_INITIAL,
   type LeverKey,
   type LeverState,
+  loadForce,
 } from "./models/lever-lab";
 import { SLEEP_GUIDE } from "./models/sleep-guide-lab";
 import {
@@ -734,9 +735,11 @@ const ARM_CM = 62;
 const LOAD_CM: Record<HeightId, number> = { floor: 16, knee: 50, hip: 90 };
 const BAR_X = 366;
 const NM_PX = 1.44;
+/** The second person stands beside and a little behind; the arm reaches this much further, so the hand meets the box. */
+const PARTNER_CM = 7;
 
-/** A person seen from the side: hip fixed, straight arm to the load, `dir` 1 looks right and -1 left. */
-function lifterSvg(hipX: number, dir: 1 | -1, handCm: number, handY: number, back: string, color: string): string {
+/** A person seen from the side, looking right: hip fixed, straight arm to the load. */
+function lifterSvg(hipX: number, handCm: number, handY: number, back: string, color: string): string {
   const hipY = FLOOR_Y - HIP_CM * CM_PX;
   const dx = handCm;
   const dy = (hipY - handY) / CM_PX;
@@ -746,7 +749,7 @@ function lifterSvg(hipX: number, dir: 1 | -1, handCm: number, handY: number, bac
   const across = Math.sqrt(Math.max(0, TRUNK_CM ** 2 - along ** 2));
   const ux = dx / reach;
   const uy = dy / reach;
-  const at = (cmX: number, cmY: number): readonly [number, number] => [hipX + dir * cmX * CM_PX, hipY - cmY * CM_PX];
+  const at = (cmX: number, cmY: number): readonly [number, number] => [hipX + cmX * CM_PX, hipY - cmY * CM_PX];
   const leansBack = along * ux - across * uy < 3;
   // Nobody leans back to reach a close load: then the trunk stays upright and the elbow bends instead.
   const sx = leansBack ? 3 : along * ux - across * uy;
@@ -762,7 +765,7 @@ function lifterSvg(hipX: number, dir: 1 | -1, handCm: number, handY: number, bac
   const [elX, elY] = at((sx + dx) / 2 + ((dy - sy) / span) * bend, (sy + dy) / 2 - ((dx - sx) / span) * bend);
   const n = (v: number): string => v.toFixed(1);
   return `<g fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M${n(hipX)} ${n(hipY)}L${n(hipX + dir * 7)} ${n(FLOOR_Y - 66)}L${n(hipX)} ${FLOOR_Y - 4}h${dir * 14}" stroke-width="10"/>
+    <path d="M${n(hipX)} ${n(hipY)}L${n(hipX + 7)} ${n(FLOOR_Y - 66)}L${n(hipX)} ${FLOOR_Y - 4}h14" stroke-width="10"/>
     <path d="M${n(hipX)} ${n(hipY)}Q${n(mx)} ${n(my)} ${n(shX)} ${n(shY)}" stroke-width="13"/>
     <path d="M${n(shX)} ${n(shY)}${leansBack ? `L${n(elX)} ${n(elY)}` : ""}L${n(handX)} ${n(handY)}" stroke-width="6"/></g>
     <circle cx="${n(headX)}" cy="${n(headY)}" r="14" fill="${color}"/>`;
@@ -783,11 +786,11 @@ function leverSvg(state: LeverState): string {
   const color = "var(--viz-a)";
   const cartX = HIP_X + 62;
   const scene = ev.rolling
-    ? `${lifterSvg(HIP_X, 1, 28, hipY + 4, "straight", color)}
+    ? `${lifterSvg(HIP_X, 28, hipY + 4, "straight", color)}
       <path d="M${HIP_X + 40} ${hipY + 4}L${cartX} ${FLOOR_Y - 14}H${cartX + 46}" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="${cartX}" cy="${FLOOR_Y - 9}" r="9" fill="var(--ink)"/>${box(cartX + 8 + side / 2, FLOOR_Y - 17 - side / 2, side, "data-load")}`
-    : `${lifterSvg(HIP_X, 1, state.cm, loadY, state.back, color)}
-      ${state.aid === "two" ? lifterSvg(loadX + state.cm * CM_PX, -1, state.cm, loadY, state.back, "var(--viz-c)") : ""}
+    : `${state.aid === "two" ? `<g data-partner transform="translate(-20 -8)">${lifterSvg(HIP_X, state.cm + PARTNER_CM, loadY, state.back, "var(--viz-c)")}</g>` : ""}
+      ${lifterSvg(HIP_X, state.cm, loadY, state.back, color)}
       ${box(loadX, loadY, side, "data-load")}
       ${state.aid === "split" ? box(Math.max(loadX + side + 10, HIP_X + 130), FLOOR_Y - side / 2, side) : ""}
       <line x1="${HIP_X}" y1="${hipY}" x2="${HIP_X}" y2="318" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4 4"/>
@@ -799,7 +802,7 @@ function leverSvg(state: LeverState): string {
     <rect x="${BAR_X}" y="${y + 9}" width="${(300).toFixed(0)}" height="26" rx="5" class="svg-track"/>
     <rect data-moment="${tag}" data-nm="${nm.toFixed(2)}" x="${BAR_X}" y="${y + 9}" width="${(nm * NM_PX).toFixed(1)}" height="26" rx="5" fill="${fill}"/>
     <text x="${BAR_X}" y="${y + 53}" class="svg-sub-tiny">${esc(text)}</text>`;
-  const formula = (kg: number, cm: number, nm: number): string => `${Math.round(kg * 9.81)} N · ${comma(cm / 100, 2)} m = ${Math.round(nm)} Nm`;
+  const formula = (kg: number, cm: number, nm: number): string => `${loadForce(kg)} N · ${comma(cm / 100, 2)} m = ${Math.round(nm)} Nm`;
   const { start } = ev.scene;
   const now = ev.rolling ? "0 Nm, die Karre trägt" : formula(ev.kg, state.cm, ev.moment);
   return (
@@ -851,7 +854,7 @@ function leverHtml(state: LeverState, live: LiveSlots): string {
       ${radios("lv", "height", "Wo steht die Last?", HEIGHTS, state.height)}
       ${radios("lv", "back", "Und der Rücken?", BACKS, state.back)}</div>
     <div data-lv-live="status" role="status">${live.status}</div>
-    <p class="small">Belege: ${refsHtml(LAB_REFS["lever-bench"])}. Gerechnet wird mit 9,81 N je Kilogramm.</p>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["lever-bench"])}. Gerechnet wird mit 9,81 N je Kilogramm, die Kraft auf ganze Newton gerundet.</p>
     <div data-lv-live="goals">${live.goals}</div>`,
   );
 }

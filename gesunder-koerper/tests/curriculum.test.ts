@@ -505,6 +505,11 @@ describe("safety and honesty of the content", () => {
       expect(s.get("height") / s.value).toBeCloseTo(1.9, 1);
       expect(s.get("y") + s.get("height")).toBeCloseTo(246, 0);
     }
+    for (const [i] of FIGURES["back-traffic-light"]!.parts.entries()) {
+      const light = renderFigure("back-traffic-light", i);
+      for (const row of ["Rot: sofort ins Krankenhaus, sonst 112", "Taubheit am Genital, am Gesäß oder um den After", "Blase oder Darm plötzlich gestört, ein Bein neu gelähmt", "Gelb: schnell ärztlich abklären", "Grün: aktiv bleiben und beobachten"])
+        expect(light).toContain(`>${row}<`);
+    }
     const hour = attrs(renderFigure("posture-switch", 0), "data-minutes");
     expect(hour.map((h) => h.value)).toEqual([25, 10, 5, 20]);
     expect(hour.reduce((sum, h) => sum + h.value, 0)).toBe(60);

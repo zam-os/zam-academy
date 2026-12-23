@@ -1,5 +1,5 @@
 /**
- * Hauptlabor 4: how weight, distance and help change the load moment of a box. M = F · d with F = kg · 9.81 and the
+ * Hauptlabor 4: how weight, distance and help change the load moment of a box. M = F · d with F = kg · 9.81 in whole newtons and the
  * horizontal distance between the lower back and the centre of the load.
  *
  * Invariants with their own tests: half the distance means half the moment; the shape of the back changes nothing in
@@ -87,8 +87,11 @@ export function changeLever(state: LeverState, key: LeverKey, value: string): Le
 /** Load one person lifts at once, in kilograms. A cart carries the box itself. */
 export const liftedKg = (kg: number, aid: AidId): number => (aid === "cart" ? 0 : aid === "alone" ? kg : kg / 2);
 
+/** Weight force in whole newtons, as in a written calculation: so force times distance on screen gives the moment shown. */
+export const loadForce = (kg: number): number => Math.round(kg * GRAVITY);
+
 /** Load moment at the lower back in newton metres. */
-export const loadMoment = (kg: number, cm: number): number => (kg * GRAVITY * cm) / 100;
+export const loadMoment = (kg: number, cm: number): number => (loadForce(kg) * cm) / 100;
 
 export const MOMENT_MAX = loadMoment(KG_MAX, CM_MAX);
 
@@ -96,7 +99,7 @@ export function evaluateLever(state: LeverState) {
   const scene = LEVER_CASES.find((c) => c.id === state.caseId)!;
   const { start } = scene;
   const kg = liftedKg(state.kg, state.aid);
-  const force = kg * GRAVITY;
+  const force = loadForce(kg);
   const moment = loadMoment(kg, state.cm);
   const startMoment = loadMoment(start.kg, start.cm);
   const rolling = state.aid === "cart";

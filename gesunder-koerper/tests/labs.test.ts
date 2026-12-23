@@ -19,6 +19,7 @@ import {
   LEVER_INITIAL,
   type LeverState,
   liftedKg,
+  loadForce,
   loadMoment,
   MOMENT_MAX,
 } from "../src/models/lever-lab";
@@ -834,6 +835,22 @@ describe("Hauptlabor 3: Kraft-Steigerungs-Planer", () => {
     expect(ev.notes.join(" ")).not.toMatch(/bleibst du eine Woche länger/);
   });
 
+  it("never tells someone at their limit to take a harder variant", () => {
+    for (const p of STRENGTH_PERSONS)
+      p.variants.forEach((v, i) => {
+        for (let reps = 1; reps <= 20; reps++) {
+          const text = evaluateStrength(strength(p.id, String(i + 1) as StrengthState["level"], reps, 4, "reps-first", "easier")).notes.join(" ");
+          const at = `${p.id} ${v.short} ${reps}`;
+          expect(text.includes("Nimm eine schwerere"), at).toBe(reps > 15 && v.can > 15);
+          expect(text.includes("Nimm eine leichtere"), at).toBe(v.can <= 5);
+          expect(text.includes(`${v.can} sind hier das Äußerste`), at).toBe(v.can > 5 && v.can <= 15 && reps >= v.can && reps >= 6);
+        }
+      });
+    const open = evaluateStrength({ ...STRENGTH_INITIAL, reps: 18 }).notes.join(" ");
+    expect(open).toContain("höchstens 15 je Satz");
+    expect(open).not.toMatch(/schwerere|leichtere/);
+  });
+
   it("stops every plan that ignores pain", () => {
     for (const p of STRENGTH_PERSONS) {
       for (const c of COMEBACKS) {
@@ -854,6 +871,8 @@ describe("Hauptlabor 3: Kraft-Steigerungs-Planer", () => {
         expect(drawn, at).toEqual(ev.weeks.map((w) => [w.week, w.kind, w.level, w.reps]));
         const bars = [...html.matchAll(/data-level="(\d)" data-reps="(\d+)">.*?<rect data-bar [^>]*y="([\d.]+)"[^>]*height="([\d.]+)"/gs)].map((m) => m.slice(1).map(Number));
         expect(bars, at).toHaveLength(ev.weeks.filter((w) => w.reps).length);
+        // The caption promises a colour of its own for the easier week.
+        for (const [, kind, color] of html.matchAll(/data-kind="(train|easier)".*?<rect data-bar [^>]*fill="([^"]+)"/gs)) expect(color, at).toBe(kind === "easier" ? "var(--viz-b)" : "var(--accent)");
         for (const [level, reps, y, height] of bars) {
           // Every variant has its own band of 48 px, so a harder variant always stands higher.
           expect(y! + height!, at).toBeCloseTo(250 - (level! - 1) * 48, 0);
@@ -921,9 +940,11 @@ describe("Hauptlabor 4: Hebel- & Rücken-Prüfstand", () => {
   it("follows M = F · d: half the distance is half the moment, half the weight too", () => {
     for (const kg of KGS) {
       for (const cm of CMS) {
-        expect(loadMoment(kg, cm)).toBeCloseTo(kg * 9.81 * (cm / 100), 9);
+        // The force counts in whole newtons, so it is at most half a newton off.
+        expect(Math.abs(loadForce(kg) - kg * 9.81)).toBeLessThanOrEqual(0.5);
+        expect(loadMoment(kg, cm)).toBeCloseTo(loadForce(kg) * (cm / 100), 9);
         expect(loadMoment(kg, cm / 2)).toBeCloseTo(loadMoment(kg, cm) / 2, 9);
-        expect(loadMoment(liftedKg(kg, "split"), cm)).toBeCloseTo(loadMoment(kg, cm) / 2, 9);
+        expect(Math.abs(loadMoment(liftedKg(kg, "split"), cm) - loadMoment(kg, cm) / 2)).toBeLessThanOrEqual((0.75 * cm) / 100);
         expect(loadMoment(liftedKg(kg, "cart"), cm)).toBe(0);
       }
     }
@@ -973,6 +994,41 @@ describe("Hauptlabor 4: Hebel- & Rücken-Prüfstand", () => {
       }
     }
   }, 30_000);
+
+  it("shows a calculation that adds up as printed, and the number of lifts", () => {
+    for (const c of LEVER_CASES)
+      for (const kg of KGS)
+        for (const cm of CMS)
+          for (const { id: aid } of AIDS) {
+            const state = lever(c.id, { kg, cm, aid });
+            const html = labWith("lever-bench", { lever: state });
+            const rows = narrowRows(html);
+            const sums = [...html.matchAll(/(\d+) N · (\d),(\d\d) m = (\d+) Nm/g)];
+            expect(sums.length, JSON.stringify(state)).toBeGreaterThan(aid === "cart" ? 1 : 3);
+            for (const [text, n, m, frac, nm] of sums) expect(Math.round((Number(n) * Number(m + frac)) / 100), text).toBe(Number(nm));
+            expect(evaluateLever(state).lifts).toBe({ alone: 1, split: 2, two: 1, cart: 0 }[aid]);
+            expect(JSON.stringify(rows)).toContain({ alone: '1', split: '2', two: '1', cart: 'keiner' }[aid]);
+          }
+  }, 30_000);
+
+  it("bends only the round back, and draws the second person beside the first", () => {
+    const backs = (html: string) =>
+      [...html.matchAll(/d="M([\d.]+) ([\d.]+)Q([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)" stroke-width="13"/g)].map((m) => {
+        const [x1, y1, cx, cy, x2, y2] = m.slice(1).map(Number) as [number, number, number, number, number, number];
+        return Math.hypot(cx - (x1 + x2) / 2, cy - (y1 + y2) / 2);
+      });
+    for (const cm of CMS)
+      for (const { id: height } of HEIGHTS)
+        for (const aid of ["alone", "two"] as const) {
+          const draw = (back: LeverState["back"]) => labWith("lever-bench", { lever: lever("alex", { cm, height, aid, back }) });
+          const people = aid === "two" ? 2 : 1;
+          expect(backs(draw("straight"))).toHaveLength(people);
+          for (const bow of [...backs(draw("")), ...backs(draw("straight"))]) expect(bow).toBeLessThan(0.2);
+          expect(backs(draw("round"))).toHaveLength(people);
+          for (const bow of backs(draw("round"))) expect(bow).toBeGreaterThan(15);
+          expect(draw("").match(/<g data-partner transform="translate\(-20 -8\)">/g)?.length ?? 0).toBe(people - 1);
+        }
+  });
 
   it("names the duty of the employer only where someone lifts at work", () => {
     for (const c of LEVER_CASES) expect(evaluateLever(lever(c.id, { aid: "cart" })).notes.join(" ").includes("§ 2 LasthandhabV"), c.id).toBe(c.id === "toni");
