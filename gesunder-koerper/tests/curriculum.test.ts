@@ -15,6 +15,7 @@ import {
 } from "../src/curriculum";
 import { FIGURES, renderFigure } from "../src/figures";
 import { RING_PARTS } from "../src/figures/lb1";
+import { temperatureAt, uvAt } from "../src/figures/lb5";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
 import { GRAVITY, loadMoment } from "../src/models/lever-lab";
@@ -62,6 +63,12 @@ const PINNED_IDS = [
   "ruecken-aktiv-bleiben",
   "heben-tragen",
   "arbeitsplatz-gelenke",
+  "steigern-muskelkater",
+  "infekt-wiedereinstieg",
+  "hitze-uv",
+  "herzinfarkt-schlaganfall",
+  "blutdruck-rauchstopp",
+  "vorsorge-entscheiden",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
@@ -105,17 +112,19 @@ const bySlug = new Map(cell.atoms.flatMap((a) => a.practice_items).map((i) => [i
 const card = (slug: string) => bySlug.get(`gk-${slug}`)!;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins all 16 semantic lesson IDs (LB 1 to LB 4) and attaches the 6 main labs", () => {
+  it("pins all 22 semantic lesson IDs (LB 1 to LB 6) and attaches the 8 main labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(16);
-    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
+    expect(CORE_LESSONS).toHaveLength(22);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6]);
     expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
       [1, "etappe-1", "Schlafen"],
       [2, "etappe-2", "In Bewegung kommen"],
       [3, "etappe-3", "Grundkraft"],
       [4, "etappe-4", "Rücken & Gelenke"],
+      [5, "etappe-5", "Belastung steuern"],
+      [6, "etappe-6", "Notfälle & Vorsorge"],
     ]);
-    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sleep-model", "sleep-guide", "warning-guide", "week-budget", "strength-planner", "lever-bench"]);
+    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sleep-model", "sleep-guide", "warning-guide", "week-budget", "strength-planner", "lever-bench", "load-planner", "screening-compass"]);
   });
 
   it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
@@ -202,8 +211,8 @@ describe("curriculum & German learner-text conventions", () => {
 
   it("writes German decimals, real minus signs and no leftovers", () => {
     expect(everything).not.toMatch(/\bpreview\b|Vorschau/i);
-    // The only number with a point is a section of the ArbStättV.
-    expect(everything.replaceAll("Anhang Nr. 6.1", "")).not.toMatch(/\d\.\d/);
+    // The only numbers with a point are a section of the ArbStättV and the date of the table of offers.
+    expect(everything.replaceAll("Anhang Nr. 6.1", "").replace(/Stand \d{2}\.\d{2}\.\d{4}/g, "")).not.toMatch(/\d\.\d/);
     expect(everything).not.toMatch(/(?:^|\s)-\d/);
     expect(everything).not.toMatch(/\*[A-Za-zÄÖÜäöü]/);
     expect(everything).not.toMatch(/undefined|NaN|100 %/);
@@ -349,29 +358,31 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart", () => {
     const claims = LESSONS.flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
-    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "dhillon-2023"]) {
+    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "dhillon-2023", "schuster-2025", "winklmayr-2022", "jha-2013", "mons-2015"]) {
       expect(kindsOf(id), id).toEqual(["association"]);
     }
-    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024"]) {
+    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024", "dupuy-2018", "grande-2020", "emberson-2014", "cornelissen-2013", "ettehad-2016", "stead-2016", "lindson-2023", "krogsboll-2019", "bretthauer-2022", "thomalla-2018", "nogueira-2018"]) {
       expect(kindsOf(id), id).toEqual(["experiment"]);
     }
     // Statutes are neither advice nor a finding.
-    const isLaw = (id: string) => /^(arbzg|lasthandhabv|arbstaettv)-/.test(id);
+    const isLaw = (id: string) => /^(arbzg|lasthandhabv|arbstaettv|sgb5)-/.test(id);
     for (const c of claims) {
-      expect(c.kind === "law", c.statement).toBe(c.refs.every(isLaw));
+      // A right stands in the statute; the pages after it only give its present limits.
+      expect(c.kind === "law", c.statement).toBe(isLaw(c.refs[0]!));
+      if (c.kind !== "law") expect(c.refs.some(isLaw), c.statement).toBe(false);
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       // A risk ratio from watching people never sounds like an effect.
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(6);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(9);
     for (const id of ["schlafbedarf-schlafmythen", "bewegungswoche"]) expect(textOf(id), id).toMatch(/keine Ursache/);
     expect(textOf("schritte-intensitaet")).toMatch(/ein beobachteter Zusammenhang/);
     expect(textOf("sitzen-wege-snacks")).toMatch(/Ob daraus über Jahre weniger Krankheit wird, haben diese Versuche nicht geprüft/);
   });
 
   it("repeats none of the claims the concept rules out", () => {
-    // 10 000 steps appear only where the lesson takes the number apart.
-    for (const l of LESSONS) if (l.id !== "schritte-intensitaet") expect(textOf(l.id), l.id).not.toMatch(/10 000/);
+    // 10 000 steps appear only where the lesson takes the number apart; in vorsorge-entscheiden 10 000 are people.
+    for (const l of LESSONS) if (l.id !== "schritte-intensitaet") expect(textOf(l.id).replace(/(von|oder) 10 000/g, ""), l.id).not.toMatch(/10 000/);
     expect(textOf("schritte-intensitaet")).toMatch(/10 000 Schritte sind keine Grenze der Medizin/);
     expect(findLesson("schritte-intensitaet")!.takeaway).toContain("Es gibt keine magische Schrittzahl.");
     expect(everything).not.toMatch(/neue[sn]? Rauchen/i);
@@ -413,8 +424,8 @@ describe("safety and honesty of the content", () => {
     expect(textOf("kraft-kleine-dosis")).toMatch(/Es bleibt deshalb ein Zusammenhang/);
     expect(findLesson("kraft-kleine-dosis")!.takeaway).toMatch(/nur als Zusammenhang beobachtet/);
     expect(card("vierzig-minuten").concept).toMatch(/die Ursache ist offen/);
-    // The withdrawn guideline is no source.
-    expect(SOURCES.some((s) => /VersorgungsLeitlinie|leitlinien\.de/i.test(s.label + s.url))).toBe(false);
+    // The withdrawn guideline on back pain is no source; the one on blood pressure is valid.
+    expect(SOURCES.filter((s) => /VersorgungsLeitlinie|leitlinien\.de/i.test(s.label + s.url)).map((s) => s.id)).toEqual(["nvl-hypertonie-3"]);
   });
 
   it("sends a numb seat, a lame leg or a failing bladder to the hospital at once, wherever backs are the topic", () => {
@@ -469,9 +480,111 @@ describe("safety and honesty of the content", () => {
     expect(card("bildschirm-pflicht").concept).toBe("Andere Tätigkeiten oder regelmäßige Erholungszeiten müssen sie unterbrechen.");
   });
 
+  it("sends everybody with fever, heart signs or a sudden stabbing pain out of training", () => {
+    const [heart] = noteText("infekt-wiedereinstieg") as [string];
+    expectInOrder(heart, ["kein Sport", "noch heute ärztlich", "auch wenn es nur bei Anstrengung kommt", "in Ruhe", "sofort die 112", "Kein Trainingsplan und keine Zahl von Tagen ersetzt die Untersuchung"]);
+    const lesson = findLesson("infekt-wiedereinstieg")!;
+    expectInOrder(lesson.paragraphs[0]!.text, ["Mit Fieber oder Gliederschmerzen ist Sport tabu"]);
+    expect(lesson.paragraphs[1]!.text).toMatch(/fachliche Empfehlungen und keine Messwerte/);
+    expect(lesson.paragraphs[2]!.text).toMatch(/„Halb so lang“ ist eine Faustregel dieses Kurses/);
+    expectInOrder(lesson.paragraphs[3]!.text, ["gar keinen Sport, auch keinen leichten", "noch heute ärztlich", "In Ruhe gilt die 112"]);
+    expectInOrder(lesson.paragraphs[4]!.text, ["mindestens drei Monate", "noch einmal untersucht", "Eine Frist abzuwarten reicht also nicht"]);
+    expect(lesson.tasks[2].model).toMatch(/^Bitte lauf am Sonntag nicht mit, auch nicht die kurze Runde/);
+    expect(card("herzmuskel-zeichen").sample_solution).toMatch(/kein Sport, auch kein leichter, und noch heute ärztlich.*in Ruhe rufst du die 112/);
+    expect(card("fieber-lauf").concept).toBe("Du streichst den Lauf und ruhst dich aus.");
+    // Training is no shield against colds.
+    expect(lesson.paragraphs[5]!.text).toMatch(/Mit und ohne Training steckten sich gleich viele Menschen an.*Beweissicherheit ist aber niedrig/);
+    expect(card("training-erkaeltungen").concept).toMatch(/^Nein, mit und ohne Training steckten sich gleich viele an/);
+    expectInOrder(noteText("steigern-muskelkater")[1]!, ["Trainier nicht weiter", "ärztlich untersuchen"]);
+  });
+
+  it("calls the 112 and cools at once whenever somebody in the heat is confused", () => {
+    const [heat] = noteText("hitze-uv") as [string];
+    expectInOrder(heat, ["verwirrt, benommen oder bewusstlos", "Ruf zuerst die 112", "Schatten", "so schnell wie möglich", "nur, wenn sie ganz wach ist", "Reagiert sie nicht", "Atmet sie normal", "stabile Seitenlage", "Atmet sie nicht normal, fang sofort an zu drücken"]);
+    expectInOrder(findLesson("hitze-uv")!.paragraphs[5]!.text, ["Hitzeerschöpfung", "trinkst", "verwirrt oder benommen", "sofort die 112", "Reagiert die Person nicht mehr", "stabile Seitenlage, sonst drücken"]);
+    expect(card("hitzschlag-handeln").concept).toMatch(/^Die 112 rufen, .* sofort kühlen/);
+    expect(card("hitzschlag-handeln").sample_solution).toMatch(/nur, wer ganz wach ist.*atmet nicht normal, fängst du an zu drücken/);
+    // Both dangers have their own hour: the sun at noon, the heat in the afternoon.
+    expect(findLesson("hitze-uv")!.paragraphs[2]!.text).toMatch(/mittags am höchsten, während es oft erst am Nachmittag am heißesten wird/);
+    expect(card("uv-mittags").concept).toMatch(/mittags am stärksten, am heißesten wird es oft erst am Nachmittag/);
+  });
+
+  it("names the signs without pain in the chest and keeps the order after a collapse", () => {
+    const lesson = findLesson("herzinfarkt-schlaganfall")!;
+    expect(noteText("herzinfarkt-schlaganfall")).toHaveLength(4);
+    expect(noteText("herzinfarkt-schlaganfall")[0]).toMatch(/^Passiert es gerade\? Hör auf zu lesen und ruf die 112/);
+    // The same notes as in the lesson on starting, word for word.
+    expect(lesson.safetyNotes!.slice(1)).toEqual(findLesson("sicher-beginnen-warnzeichen")!.safetyNotes!.slice(0, 3));
+    expect(card("infarkt-ohne-schmerz").concept).toBe("Ja, Luftnot und Übelkeit können die einzigen Zeichen sein.");
+    expectInOrder(lesson.paragraphs[4]!.text, ["prüfen, rufen, drücken", "erst die Atmung zu prüfen", "Heute kommt der Notruf vorher", "die Leitstelle hilft dir"]);
+    expect(lesson.workshop.entries.map((e) => /112 rufen|Atmung beurteilen|Herzdruckmassage/.exec(e.text)?.[0] ?? "")).toEqual(["", "112 rufen", "Atmung beurteilen", "Herzdruckmassage", ""]);
+    expectInOrder(lesson.paragraphs[1]!.text, ["Face", "Arms", "Speech", "Time", "sofort die 112", "findet nicht jeden Schlaganfall"]);
+    expect(card("zeichen-verschwunden").concept).toMatch(/^Trotzdem sofort die 112 rufen/);
+    // The benefit of the drug is told together with its harm.
+    expectInOrder(lesson.paragraphs[2]!.text, ["33 von 100", "ohne das Mittel 23", "35 gegen 30", "kein sicherer Vorteil", "7 von 100", "1 von 100"]);
+    expect(card("uhrzeit-schlaganfall").sample_solution).toContain("33 statt 23 von 100");
+    // No time window may keep anybody from calling.
+    expectInOrder(lesson.paragraphs[3]!.text, ["Zu spät für den Anruf ist es trotzdem nie", "sofort die 112", "schon Stunden her", "mit den Zeichen aufwacht"]);
+    expect(card("uhrzeit-schlaganfall").sample_solution).toMatch(/Die 112 rufst du auch, wenn es schon Stunden her ist/);
+    expect(FIGURES["first-minutes"]!.parts[3]!.detail).toMatch(/Die 112 rufst du aber auch viele Stunden später und wenn jemand mit den Zeichen aufwacht/);
+  });
+
+  it("names place and period with every limit of the blood pressure and never stops a medicine", () => {
+    const lesson = findLesson("blutdruck-rauchstopp")!;
+    expectInOrder(lesson.paragraphs[1]!.text, ["In der Praxis", "140 zu 90", "Zu Hause", "Mittelwert einer Woche", "135 zu 85"]);
+    expect(lesson.takeaway).toMatch(/140 zu 90 in der Praxis und ab 135 zu 85 im Wochenmittel zu Hause/);
+    expect(card("grenze-zuhause").concept).toBe("Ab 135 zu 85 mmHg im Mittel einer Woche.");
+    expect(card("grenze-zuhause").sample_solution).toMatch(/In der Praxis liegt die Grenze bei 140 zu 90/);
+    expectInOrder(noteText("blutdruck-rauchstopp")[0]!, ["sofort 112", "mehr als 180", "mehr als 110", "nach 30 Minuten noch einmal", "noch heute", "Ist nur einer der beiden Werte so hoch"]);
+    // All six signs of the source come before the advice to rest and measure again.
+    const [beforeRest] = noteText("blutdruck-rauchstopp")[0]!.split("ohne solche Beschwerden");
+    for (const sign of ["Luftnot", "Enge in der Brust", "Lähmung", "Krampfanfall", "Verwirrtheit", "Seh- oder Sprechstörungen"]) expect(beforeRest).toContain(sign);
+    expect(noteText("blutdruck-rauchstopp")[1]).toMatch(/^Verordnete Medikamente setzt du nie allein ab/);
+    expect(card("tabletten-weiter").concept).toMatch(/^Du nimmst sie weiter/);
+    const days = [141, 138, 136, 134, 140, 137, 133];
+    expect(lesson.tasks[1].prompt).toContain("141, 138, 136, 134, 140, 137 und 133");
+    const sum = days.reduce((a, b) => a + b, 0);
+    expect(lesson.tasks[1].model).toContain(`Die Summe ist ${sum}. Geteilt durch sieben ergibt das ${sum / 7}.`);
+    // Years gained by stopping are observed, the help to stop is tested.
+    expect(lesson.paragraphs[4]!.text).toMatch(/Das sind Beobachtungen/);
+    expect(textOf("blutdruck-rauchstopp")).toMatch(/harmlos sind sie aber nicht/);
+  });
+
+  it("leaves the decision on screening to the learner, with absolute numbers", () => {
+    const text = textOf("vorsorge-entscheiden");
+    // "Muss ich da hin?" is the question of the exercise, and the answer is no.
+    expect(text.replace("Muss ich da hin?", "")).not.toMatch(/\bdu (musst|solltest)\b|unbedingt|geh auf jeden Fall/i);
+    expect(findLesson("vorsorge-entscheiden")!.tasks[2].model).toMatch(/^Nein, du entscheidest selbst/);
+    expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[1]!.text, ["98 von 10 000", "120", "18 % weniger", "22 von 10 000 weniger", "nicht einmal die Hälfte", "nicht sicher"]);
+    expect([120 - 98, Math.round(((120 - 98) / 120) * 100)]).toEqual([22, 18]);
+    expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[2]!.text, ["3 bis 8 weniger", "11 bis 15"]);
+    expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[0]!.text, ["Anspruch", "Empfehlung", "belegter Nutzen", "genauso viele Menschen wie ohne", "Prostata", "raten aber inzwischen davon ab"]);
+    // Every age limit carries its date, and none of them is learnt by heart from a card.
+    expect(findLesson("vorsorge-entscheiden")!.paragraphs[3]!.text).toMatch(/Stand \d{2}\.\d{2}\.\d{4}\. Solche Grenzen ändern sich/);
+    const cards = JSON.stringify(cell.atoms.slice(19).flatMap((a) => a.practice_items.map((i) => [i.question, i.concept, i.sample_solution, i.choice_distractors])));
+    expect(cards).not.toMatch(/\bab (18|20|35|45|50|60|75)\b|Jahren? Anspruch/);
+    expect(noteText("vorsorge-entscheiden")[0]).toMatch(/^Beschwerden sind kein Fall für die Früherkennung/);
+    expect(card("beschwerden-abklaeren").concept).toMatch(/^Bald ärztlich untersuchen lassen/);
+  });
+
+  it("steps up the long run by a tenth at most", () => {
+    const lesson = findLesson("steigern-muskelkater")!;
+    const runs = [10, 11, 12, 13, 14, 15];
+    for (const [i, km] of runs.entries()) if (i) expect(km / runs[i - 1]!).toBeLessThanOrEqual(1.1 + 1e-9);
+    expect(lesson.paragraphs[2]!.text).toContain("Bis 15 km braucht Alex so fünf lange Läufe.");
+    expect(lesson.tasks[1].model).toContain("Woche 1: 11 km, Woche 2: 12 km, Woche 3: 13 km, Woche 4: 14 km, Woche 5: 15 km");
+    expect(card("zehn-auf-fuenfzehn").concept).toContain("11, 12, 13, 14 und 15 km");
+    // Three steps of ten per cent in one week add up to a third.
+    expect(10 * 1.1 ** 3).toBeGreaterThan(13);
+    expect(lesson.paragraphs[2]!.text).toMatch(/Faustregel dieses Kurses, untersucht wurde nur das Laufen/);
+    expect(lesson.paragraphs[1]!.text).toMatch(/die Studie hat nur beobachtet/);
+  });
+
   it("asks nothing in the cards that a neighbouring package already asks", () => {
     const questions = cell.atoms.flatMap((a) => a.practice_items.map((i) => i.question)).join("\n");
-    expect(questions).not.toMatch(/Koffein|Alkohol|Sekundenschlaf|Mikropause|Ruhezeit|geistiger? Ermüdung|Impfung|Früherkennung/);
+    expect(questions).not.toMatch(/Koffein|Alkohol|Sekundenschlaf|Mikropause|Ruhezeit|geistiger? Ermüdung/);
+    // Vaccines, harms of smoking and the questions of an emergency call belong to the science and primary-school packages.
+    expect(questions).not.toMatch(/Impfung|Impfstoff|Langzeitschäden|W-Fragen|Wer ruft an|Lichtschutzfaktor|Ozon/);
     // How to lift a box is asked by biologie-realschule-5 and nt-mittelschule-5; here it is distance, order and duty.
     expect(questions).not.toMatch(/Wie hebst du|rückenschonend|Getränkekiste/);
   });
@@ -570,6 +683,12 @@ describe("safety and honesty of the content", () => {
       "ruecken-aktiv-bleiben": "0011122",
       "heben-tragen": "01234",
       "arbeitsplatz-gelenke": "012201",
+      "steigern-muskelkater": "012012",
+      "infekt-wiedereinstieg": "01234",
+      "hitze-uv": "012102",
+      "herzinfarkt-schlaganfall": "01234",
+      "blutdruck-rauchstopp": "012310",
+      "vorsorge-entscheiden": "012012",
     });
   });
 
@@ -621,6 +740,41 @@ describe("figures", () => {
     for (const [m, width] of minutes) expect(width! / m!).toBeCloseTo(1.05, 1);
   });
 
+  it("draws runs, hours, people and shares of LB 5 and LB 6 to scale", () => {
+    const runs = all("longest-run", /data-km="([\d.]+)"[^>]*? height="([\d.]+)"/g);
+    expect(new Set(runs.map(([km]) => km)).has(10)).toBe(true);
+    for (const [km, height] of runs) expect(height! / km!, `${km}`).toBeCloseTo(runs[0]![1]! / runs[0]![0]!, 5);
+    expect(FIGURES["longest-run"]!.parts.slice(1).map((p) => p.label)).toEqual(["11 km", "13 km", "15 km", "21 km"]);
+    // The rates of the study belong to these steps, in this order (schuster-2025).
+    expectInOrder(renderFigure("longest-run", 0), ["10 % mehr", "Vergleich", "30 % mehr", "1,64-mal", "50 % mehr", "1,52-mal", "110 % mehr", "2,28-mal"]);
+
+    // The curves say what the text says: 17 °C at six, 34 °C at half past four, the sun strongest shortly after one.
+    expect([temperatureAt(6), temperatureAt(16.5)].map((t) => Math.round(t))).toEqual([17, 34]);
+    expect(Math.round(temperatureAt(20))).toBe(28);
+    const hours = Array.from({ length: 65 }, (_, i) => 6 + i / 4);
+    const top = (f: (h: number) => number) => hours.reduce((a, b) => (f(b) > f(a) ? b : a));
+    expect([top(temperatureAt), top(uvAt)]).toEqual([16.5, 13.5]);
+    expect(Math.round(uvAt(13.5))).toBe(8);
+    expect(uvAt(8)).toBeLessThan(3);
+
+    const people = all("first-minutes", /data-people="(\d+)"[^>]*? width="([\d.]+)"/g);
+    expect(people.slice(0, 6).map(([n]) => n)).toEqual([33, 23, 35, 30, 33, 31]);
+    for (const [n, width] of people) expect(width! / n!).toBeCloseTo(4.6, 1);
+
+    const levers = all("heart-levers", /data-value="([\d.]+)"[^>]*? width="([\d.]+)"/g).slice(0, 12);
+    expect(levers.map(([v]) => v)).toEqual([3.5, 1.8, 10.9, 27, 20, 13, 10, 9, 6, 8, 8, 2]);
+    // One scale per card.
+    for (let i = 0; i < 12; i += 3) for (const [v, width] of levers.slice(i, i + 3)) expect(width! / v!).toBeCloseTo(levers[i]![1]! / levers[i]![0]!, 1);
+
+    const ill = all("risk-translation", /data-ill="(\d+)"[^>]*? width="([\d.]+)"/g).slice(0, 2);
+    expect(ill).toEqual([[120, 3.6], [98, 2.94]]);
+    const relative = all("risk-translation", /data-relative="(\d+)"[^>]*? width="([\d.]+)"/g).slice(0, 2);
+    expect(relative[1]![0]).toBe(Math.round((98 / 120) * 100));
+    for (const [share, width] of relative) expect(width! / share!).toBeCloseTo(2.3, 1);
+    expect(renderFigure("risk-translation", 0).match(/data-alarm="true"/g)).toHaveLength(24);
+    expect(renderFigure("risk-translation", 0).match(/data-alarm="false"/g)).toHaveLength(6);
+  });
+
   it("gives every part of a picture a label that says what changes", () => {
     for (const l of LESSONS) {
       const figure = FIGURES[l.figureId]!;
@@ -649,9 +803,9 @@ describe("coverage.json & cell.json contracts", () => {
     expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
   });
 
-  it("has 16 atoms with 4 cards each, 80 independent ULIDs and valid curricula", () => {
+  it("has 22 atoms with 4 cards each, 110 independent ULIDs and valid curricula", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.2");
+    expect(cell.version).toBe("2026.12.3");
     expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `gk-${id}`));
     const seenIds = new Set<string>();
     const entropy = new Set<string>();
@@ -702,9 +856,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     });
     expect(cell).not.toHaveProperty("retired_items");
-    expect(seenIds.size).toBe(80);
-    expect(entropy.size).toBe(80);
-    expect(slugs.size).toBe(64);
+    expect(seenIds.size).toBe(110);
+    expect(entropy.size).toBe(110);
+    expect(slugs.size).toBe(88);
   });
 
   it("cites only checked pages in the cell", () => {

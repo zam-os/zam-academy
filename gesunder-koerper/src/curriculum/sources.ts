@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "Rückenschmerz verstehen, aktiv bleiben, Lasten bewegen, Schreibtisch und Knie",
     icon: "spine",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Belastung steuern",
+    shortTitle: "Belastung steuern",
+    subtitle: "Langsam steigern, nach einem Infekt zurückkommen, Hitze und Sonne einplanen",
+    icon: "sun",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Notfälle & Vorsorge",
+    shortTitle: "Notfälle & Vorsorge",
+    subtitle: "Die ersten Minuten, Blutdruck und Rauchstopp, Früherkennung informiert wählen",
+    icon: "heart",
+  },
 ];
 
 export interface HelplineEntry {
@@ -822,6 +838,265 @@ export const SOURCES: readonly SourceRef[] = [
       "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
   },
+  {
+    id: "gbund-muskelfaserriss",
+    short: "gesund.bund.de: Muskelfaserriss",
+    label:
+      "gesund.bund.de: Muskelfaserriss: Behandlung und Vorbeugung",
+    url: "https://gesund.bund.de/muskelfaserriss",
+  },
+  {
+    id: "esc-2025-presse",
+    short: "ESC 2025: Herzmuskelentzündung",
+    label:
+      "European Society of Cardiology: New Guidelines for myocarditis and pericarditis aim to improve diagnosis and treatment – and help patients return to exercise and work more quickly (29.08.2025)",
+    url: "https://www.escardio.org/news/press/press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly/",
+  },
+  {
+    id: "drk-hitzschlag",
+    short: "DRK: Hitzschlag",
+    label:
+      "Deutsches Rotes Kreuz: Hitzschlag - was tun?",
+    url: "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+  },
+  {
+    id: "dwd-hitze",
+    short: "DWD: Hitzewarnung",
+    label:
+      "Deutscher Wetterdienst: Hitzewarnung",
+    url: "https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html",
+  },
+  {
+    id: "bfs-uvi",
+    short: "BfS: UV-Index",
+    label:
+      "Bundesamt für Strahlenschutz: Was ist der UV-Index?",
+    url: "https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html",
+  },
+  {
+    id: "bfs-uv-tipps",
+    short: "BfS: UV-Schutz",
+    label:
+      "Bundesamt für Strahlenschutz: Tipps zum UV-Schutz",
+    url: "https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html",
+  },
+  {
+    id: "iqwig-blutdruck",
+    short: "IQWiG: Bluthochdruck",
+    label:
+      "IQWiG: Bluthochdruck (Hypertonie)",
+    url: "https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html",
+  },
+  {
+    id: "iqwig-blutdruck-messen",
+    short: "IQWiG: Blutdruck messen",
+    label:
+      "IQWiG: Wie wird der Blutdruck gemessen?",
+    url: "https://www.gesundheitsinformation.de/wie-wird-der-blutdruck-gemessen.html",
+  },
+  {
+    id: "iqwig-blutdruck-mittel",
+    short: "IQWiG: Blutdruckmittel",
+    label:
+      "IQWiG: Mit welchen Medikamenten wird Bluthochdruck behandelt?",
+    url: "https://www.gesundheitsinformation.de/mit-welchen-medikamenten-wird-bluthochdruck-behandelt.html",
+  },
+  {
+    id: "nvl-hypertonie-3",
+    short: "NVL Hypertonie, Kapitel 3",
+    label:
+      "Nationale VersorgungsLeitlinie Hypertonie, Version 1, Kapitel 3: Diagnostik der Hypertonie",
+    url: "https://www.leitlinien.de/themen/hypertonie/version-1/kapitel-3",
+  },
+  {
+    id: "iqwig-rauchen",
+    short: "IQWiG: Rauchen",
+    label:
+      "IQWiG: Rauchen",
+    url: "https://www.gesundheitsinformation.de/rauchen.html",
+  },
+  {
+    id: "rauchfrei-info",
+    short: "rauchfrei-info.de",
+    label:
+      "Bundesinstitut für Öffentliche Gesundheit: rauchfrei-info.de",
+    url: "https://www.rauchfrei-info.de/",
+  },
+  {
+    id: "gba-check-up",
+    short: "G-BA: Check-up",
+    label:
+      "Gemeinsamer Bundesausschuss: Gesundheitsuntersuchungen („Check-up“)",
+    url: "https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/",
+  },
+  {
+    id: "gbund-krebsfrueherkennung",
+    short: "gesund.bund.de: Krebsfrüherkennung",
+    label:
+      "gesund.bund.de: Informationen zu Krebsfrüherkennung",
+    url: "https://gesund.bund.de/krebsfrueherkennung",
+  },
+  {
+    id: "kid-prostata",
+    short: "Krebsinformationsdienst: Prostata",
+    label:
+      "Krebsinformationsdienst: Prostatakrebs: Vorsorge, Früherkennung und PSA-Wert",
+    url: "https://www.krebsinformationsdienst.de/prostatakrebs/frueherkennung",
+  },
+  {
+    id: "gba-mammographie",
+    short: "G-BA: Entscheidungshilfe Mammographie",
+    label:
+      "Gemeinsamer Bundesausschuss: Entscheidungshilfe zum Mammographie-Screening (PDF, 19.12.2024)",
+    url: "https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf",
+  },
+  {
+    id: "gba-darm-frauen",
+    short: "G-BA: Darmkrebs, Frauen",
+    label:
+      "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Frauen (PDF, 16.01.2025)",
+    url: "https://www.g-ba.de/downloads/17-98-4774/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Frauen_bf.pdf",
+  },
+  {
+    id: "gba-darm-maenner",
+    short: "G-BA: Darmkrebs, Männer",
+    label:
+      "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Männer (PDF, 16.01.2025)",
+    url: "https://www.g-ba.de/downloads/17-98-4778/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Maenner_bf.pdf",
+  },
+  {
+    id: "gba-lunge",
+    short: "G-BA: Lungenkrebs",
+    label:
+      "Gemeinsamer Bundesausschuss: Versicherteninformation Lungenkrebs-Früherkennung (PDF, 18.12.2025)",
+    url: "https://www.g-ba.de/downloads/17-98-6054/2025-12-18_G-BA_VI_Lungenkrebsfrueherkennung_BF.pdf",
+  },
+  {
+    id: "gba-zervix",
+    short: "G-BA: Gebärmutterhalskrebs",
+    label:
+      "Gemeinsamer Bundesausschuss: Programm zur Früherkennung von Gebärmutterhalskrebs",
+    url: "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/gebaermutterhalskrebs-screening/",
+  },
+  {
+    id: "gba-zervix-20",
+    short: "G-BA: Gebärmutterhalskrebs, 20 bis 34",
+    label:
+      "Gemeinsamer Bundesausschuss: Gebärmutterhalskrebs-Früherkennung für Frauen zwischen 20 und 34 Jahren (PDF, 16.01.2025)",
+    url: "https://www.g-ba.de/downloads/17-98-4865/2025-01-16_G-BA_Versicherteninformation_Gebaermutterhalskrebsscreening_Frauen_20-34_bf.pdf",
+  },
+  {
+    id: "kid-hautkrebs",
+    short: "Krebsinformationsdienst: Hautkrebs",
+    label:
+      "Krebsinformationsdienst: Hautkrebsscreening und Hautkrebs-Früherkennung",
+    url: "https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung",
+  },
+  {
+    id: "rki-impfkalender",
+    short: "RKI: Impfkalender 2026",
+    label:
+      "Robert Koch-Institut: Impfkalender, Stand Juli 2026 (PDF)",
+    url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9",
+  },
+  {
+    id: "rki-epid-28-2026",
+    short: "RKI: COVID-19-Impfung 2026",
+    label:
+      "Robert Koch-Institut: Epidemiologisches Bulletin 28/2026 (Aktualisierung der COVID-19-Impfempfehlung)",
+    url: "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.html",
+  },
+  {
+    id: "sgb5-20",
+    short: "§ 20 SGB V",
+    label:
+      "SGB V: § 20 Primäre Prävention und Gesundheitsförderung",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+  },
+  {
+    id: "sgb5-25",
+    short: "§ 25 SGB V",
+    label:
+      "SGB V: § 25 Gesundheitsuntersuchungen",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__25.html",
+  },
+  {
+    id: "schuster-2025",
+    short: "Schuster 2025",
+    label:
+      "Schuster Brandt Frandsen, J. et al. (2025): How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. British Journal of Sports Medicine 59(17), 1203–1210. DOI 10.1136/bjsports-2024-109380",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/",
+  },
+  {
+    id: "dupuy-2018",
+    short: "Dupuy 2018",
+    label:
+      "Dupuy, O. et al. (2018): An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis. Frontiers in Physiology 9, 403. DOI 10.3389/fphys.2018.00403",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411/",
+  },
+  {
+    id: "grande-2020",
+    short: "Grande 2020",
+    label:
+      "Grande, A. J. et al. (2020): Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections. Cochrane Database of Systematic Reviews 2020(4), CD010596.pub3. DOI 10.1002/14651858.CD010596.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127736/",
+  },
+  {
+    id: "winklmayr-2022",
+    short: "Winklmayr 2022",
+    label:
+      "Winklmayr, C. et al. (2022): Heat-Related Mortality in Germany From 1992 to 2021. Deutsches Ärzteblatt International. DOI 10.3238/arztebl.m2022.0202",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639227/",
+  },
+  {
+    id: "racinais-2015",
+    short: "Racinais 2015",
+    label:
+      "Racinais, S. et al. (2015): Consensus recommendations on training and competing in the heat. British Journal of Sports Medicine 49(18), 1164–1173. DOI 10.1136/bjsports-2015-094915",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4602249/",
+  },
+  {
+    id: "emberson-2014",
+    short: "Emberson 2014",
+    label:
+      "Emberson, J. et al. (2014): Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials. The Lancet 384(9958), 1929–1935. DOI 10.1016/S0140-6736(14)60584-5",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441266/",
+  },
+  {
+    id: "cornelissen-2013",
+    short: "Cornelissen 2013",
+    label:
+      "Cornelissen, V. A.; Smart, N. A. (2013): Exercise Training for Blood Pressure: A Systematic Review and Meta-analysis. Journal of the American Heart Association 2(1), e004473. DOI 10.1161/JAHA.112.004473",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/",
+  },
+  {
+    id: "mons-2015",
+    short: "Mons 2015",
+    label:
+      "Mons, U. et al. (2015): Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium. BMJ 350, h1551. DOI 10.1136/bmj.h1551",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4413837/",
+  },
+  {
+    id: "stead-2016",
+    short: "Stead 2016",
+    label:
+      "Stead, L. F. et al. (2016): Combined pharmacotherapy and behavioural interventions for smoking cessation. Cochrane Database of Systematic Reviews 2016(3), CD008286.pub3. DOI 10.1002/14651858.CD008286.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042551/",
+  },
+  {
+    id: "lindson-2023",
+    short: "Lindson 2023",
+    label:
+      "Lindson, N. et al. (2023): Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses. Cochrane Database of Systematic Reviews 2023(9), CD015226.pub2. DOI 10.1002/14651858.CD015226.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495240/",
+  },
+  {
+    id: "krogsboll-2019",
+    short: "Krogsbøll 2019",
+    label:
+      "Krogsbøll, L. T. et al. (2019): General health checks in adults for reducing morbidity and mortality from disease. Cochrane Database of Systematic Reviews 2019(1), CD009009.pub3. DOI 10.1002/14651858.CD009009.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353639/",
+  },
 ];
 
 /** Studies whose abstract was read, but which have no freely readable page that could be checked. */
@@ -910,10 +1185,44 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     label:
       "Swain, C. T. V. et al. (2020): No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews. Journal of Biomechanics 102, 109312. DOI 10.1016/j.jbiomech.2019.08.006",
   },
+  {
+    id: "ettehad-2016",
+    short: "Ettehad 2016",
+    label:
+      "Ettehad, D. et al. (2016): Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. The Lancet 387(10022), 957–967. DOI 10.1016/S0140-6736(15)01225-8",
+  },
+  {
+    id: "jha-2013",
+    short: "Jha 2013",
+    label:
+      "Jha, P. et al. (2013): 21st-Century Hazards of Smoking and Benefits of Cessation in the United States. New England Journal of Medicine 368(4), 341–350. DOI 10.1056/NEJMsa1211128",
+  },
+  {
+    id: "bretthauer-2022",
+    short: "Bretthauer 2022",
+    label:
+      "Bretthauer, M. et al. (2022): Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death. New England Journal of Medicine 387(17), 1547–1556. DOI 10.1056/NEJMoa2208375",
+  },
+  {
+    id: "thomalla-2018",
+    short: "Thomalla 2018",
+    label:
+      "Thomalla, G. et al. (2018): MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset. New England Journal of Medicine 379(7), 611–622. DOI 10.1056/NEJMoa1804355",
+  },
+  {
+    id: "nogueira-2018",
+    short: "Nogueira 2018",
+    label:
+      "Nogueira, R. G. et al. (2018): Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct. New England Journal of Medicine 378(1), 11–21. DOI 10.1056/NEJMoa1706442",
+  },
 ];
 
 /** Glossary, in alphabetical order. */
 export const TERMS: readonly (readonly [string, string])[] = [
+  [
+    "Absolute und relative Zahl",
+    "Relativ heißt „18 % weniger“, absolut heißt „98 statt 120 von 10 000“. Beides kann denselben Unterschied beschreiben. Nur die absolute Zahl zeigt, wie groß er ist.",
+  ],
   [
     "Aerobe Bewegung oder Ausdauer",
     "Bewegung, bei der Herz und Atmung über Minuten schneller arbeiten, zum Beispiel zügiges Gehen, Radfahren oder Schwimmen.",
@@ -941,6 +1250,22 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Defibrillator (AED)",
     "Gerät für Laien, das bei einem Herzstillstand den Rhythmus prüft, Anweisungen gibt und wenn nötig einen Stromstoß abgibt.",
+  ],
+  [
+    "Falscher Alarm",
+    "Ein auffälliges Testergebnis, obwohl die gesuchte Krankheit nicht da ist. Fachleute sagen „falsch-positiv“.",
+  ],
+  [
+    "FAST-Test",
+    "Kurzer Test bei Verdacht auf Schlaganfall: lächeln, Arme strecken, einen Satz nachsprechen und bei einem auffälligen Zeichen sofort die 112 rufen.",
+  ],
+  [
+    "Früherkennung",
+    "Untersuchung von Menschen ohne Beschwerden, um eine Krankheit oder ihre Vorstufe früh zu finden. Sie ist freiwillig.",
+  ],
+  [
+    "Hitzschlag",
+    "Lebensgefährliche Überhitzung mit mehr als 40 °C Körpertemperatur und gestörtem Bewusstsein. 112 rufen und sofort kühlen.",
   ],
   [
     "Innere Uhr",
@@ -979,8 +1304,16 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Der Punkt in einem Satz, an dem keine weitere saubere Wiederholung mehr gelingt. Für den Trainingserfolg ist er nicht nötig.",
   ],
   [
+    "Myokarditis",
+    "Entzündung des Herzmuskels, oft nach einem Infekt. Zeichen sind Luftnot, Brustschmerz, Herzstolpern oder lange Erschöpfung.",
+  ],
+  [
     "Nachtarbeitnehmende",
     "Wer normalerweise Nachtarbeit in Wechselschicht leistet oder an mindestens 48 Tagen im Jahr nachts arbeitet (§ 2 Abs. 5 ArbZG).",
+  ],
+  [
+    "Packungsjahr",
+    "Eine Schachtel Zigaretten am Tag über ein Jahr. Eine halbe Schachtel am Tag über 30 Jahre sind 15 Packungsjahre.",
   ],
   [
     "Satz und Wiederholung",
@@ -1007,8 +1340,20 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Einfaches Maß für Anstrengung: singen, sprechen oder nur noch einzelne Wörter.",
   ],
   [
+    "Systolisch und diastolisch",
+    "Der obere und der untere Blutdruckwert. Der obere entsteht, wenn das Herz pumpt, der untere, wenn es sich füllt.",
+  ],
+  [
+    "Überdiagnose",
+    "Ein echter Befund, der ohne die Untersuchung nie Beschwerden gemacht hätte. Behandelt wird er oft trotzdem.",
+  ],
+  [
     "Unspezifischer Rückenschmerz",
     "Rückenschmerz, für den sich keine einzelne eindeutige Ursache finden lässt. Das trifft auf die meisten Betroffenen zu.",
+  ],
+  [
+    "UV-Index",
+    "Weltweit einheitliches Maß dafür, wie stark die Sonne ungeschützte Haut verbrennen kann. Ab 3 brauchst du Schutz.",
   ],
   [
     "Zeitgeber",

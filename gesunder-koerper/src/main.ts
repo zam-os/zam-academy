@@ -199,8 +199,10 @@ function heroBannerSvg(): string {
       return `<path d="M${at(32)}L${at(45)}" stroke="var(--viz-b)" stroke-width="4" stroke-linecap="round"/>`;
     })
     .join("");
-  return `<svg class="hero-svg" viewBox="0 0 388 312" role="img" aria-label="Bild: Links eine Mondnacht mit einem Bett, rechts eine Person, die am Morgen einen Weg entlanggeht. Darunter ${STAGES.length} Lernbereiche mit zusammen ${LESSONS.length} Lektionen und ${LAB_COUNT} Laboren.">
-    <rect x="0" y="0" width="388" height="312" rx="14" class="svg-canvas"/>
+  // Two stages per row below the picture; the frame grows with them.
+  const height = 192 + Math.ceil(STAGES.length / 2) * 60;
+  return `<svg class="hero-svg" viewBox="0 0 388 ${height}" role="img" aria-label="Bild: Links eine Mondnacht mit einem Bett, rechts eine Person, die am Morgen einen Weg entlanggeht. Darunter ${STAGES.length} Lernbereiche mit zusammen ${LESSONS.length} Lektionen und ${LAB_COUNT} Laboren.">
+    <rect x="0" y="0" width="388" height="${height}" rx="14" class="svg-canvas"/>
     <path d="M1 14A13 13 0 0 1 14 1H194V178H1Z" fill="var(--viz-a)" opacity="0.16"/>
     <path d="M194 1H374A13 13 0 0 1 387 14V178H194Z" fill="var(--viz-b)" opacity="0.14"/>
     ${stars}
@@ -240,7 +242,7 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · KÖRPER &amp; BEWEGUNG</span>
         <h1>Gesunder Körper im Alltag</h1>
-        <p>Du liegst abends wach und nimmst dir seit Monaten vor, dich mehr zu bewegen? Hier lernst du, was deinen Schlaf steuert, wann schlechter Schlaf in die Praxis gehört, wie du sicher anfängst und wie aus Wegen, Treppen und Spielplatz eine gute Bewegungswoche wird. Danach baust du mit wenig Aufwand Kraft auf und erfährst, was dem Rücken und den Gelenken hilft. Dazu gehört auch, wann du sofort aufhörst und die 112 rufst.</p>
+        <p>Du liegst abends wach und nimmst dir seit Monaten vor, dich mehr zu bewegen? Hier lernst du, was deinen Schlaf steuert, wann schlechter Schlaf in die Praxis gehört, wie du sicher anfängst und wie aus Wegen, Treppen und Spielplatz eine gute Bewegungswoche wird. Danach baust du mit wenig Aufwand Kraft auf und erfährst, was dem Rücken und den Gelenken hilft. Du übst, nach einem Infekt und bei Hitze richtig zu entscheiden und Vorsorge anhand von Zahlen zu wählen. Dazu gehört auch, wann du sofort aufhörst und die 112 rufst.</p>
         <p>Alex und Sam, Kim mit Kind, Toni aus der Pflege und Renate, 67, begleiten dich durch ${LESSONS.length} Lektionen und ${LAB_COUNT} Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
         <div class="self-actions hero-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
@@ -281,7 +283,7 @@ function renderPath(): string {
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
       <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den ${LAB_COUNT} Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
-      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deinem Schlaf, deinem Gewicht oder deinen Beschwerden und vergibt keine persönlichen Punkte. Zwei weitere Lernbereiche sind geplant: Belastung steuern sowie Notfälle und Vorsorge.</p>
+      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deinem Schlaf, deinem Gewicht oder deinen Beschwerden und vergibt keine persönlichen Punkte.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }

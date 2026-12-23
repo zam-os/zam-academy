@@ -28,6 +28,39 @@ import {
   type LeverState,
   loadForce,
 } from "./models/lever-lab";
+import {
+  ACTIONS,
+  changeLoad,
+  DAY_KEYS,
+  evaluateLoad,
+  KM_MAX,
+  LOAD_INITIAL,
+  LOAD_WEEKS,
+  type LoadKey,
+  type LoadState,
+  type LoadWeek,
+  STEP,
+  WEEKDAYS,
+} from "./models/load-lab";
+import {
+  AGE_MAX,
+  AGE_MIN,
+  changeCompass,
+  choiceOptions,
+  COMPASS_INITIAL,
+  COMPASS_PERSONS,
+  type CompassKey,
+  type CompassPerson,
+  type CompassState,
+  concerns,
+  DECISIONS,
+  evaluateCompass,
+  isOpen,
+  type Offer,
+  OFFERS,
+  OFFERS_CHECKED,
+  type Reading,
+} from "./models/screening-lab";
 import { SLEEP_GUIDE } from "./models/sleep-guide-lab";
 import {
   BEDTIME,
@@ -94,6 +127,8 @@ export interface AllLabStates {
   week: WeekState;
   strength: StrengthState;
   lever: LeverState;
+  load: LoadState;
+  compass: CompassState;
   /** Reached goal ids per lab, kept across case switches and separate from the live verdict. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -106,6 +141,8 @@ export function initialLabStates(): AllLabStates {
     week: { ...WEEK_INITIAL },
     strength: { ...STRENGTH_INITIAL },
     lever: { ...LEVER_INITIAL },
+    load: { ...LOAD_INITIAL },
+    compass: { ...COMPASS_INITIAL },
     reachedGoals: {
       "sleep-model": new Set<string>(),
       "sleep-guide": new Set<string>(),
@@ -113,6 +150,8 @@ export function initialLabStates(): AllLabStates {
       "week-budget": new Set<string>(),
       "strength-planner": new Set<string>(),
       "lever-bench": new Set<string>(),
+      "load-planner": new Set<string>(),
+      "screening-compass": new Set<string>(),
     },
   };
 }
@@ -125,6 +164,8 @@ export const LAB_REFS: Readonly<Record<LabKind, readonly string[]>> = {
   "week-budget": ["bull-2020", "who-europa", "holtermann-2021"],
   "strength-planner": ["iversen-2021", "acsm-2026", "plotkin-2022", "grgic-2022", "coleman-2024", "hs-infekt", "hs-ausdauer", "hs-myokarditis"],
   "lever-bench": ["lasthandhabv-anhang", "lasthandhabv-2", "dguv-208-033", "saraceni-2020", "verbeek-2011"],
+  "load-planner": [...new Set(LOAD_WEEKS.flatMap((w) => w.refs))],
+  "screening-compass": [...new Set([...OFFERS.map((x) => x.ref), ...COMPASS_PERSONS.flatMap((p) => p.refs)])],
 };
 
 interface Goal {
@@ -246,6 +287,10 @@ function svgFrame(height: number, aria: string, body: string): string {
 
 const textLines = (x: number, y: number, rows: readonly string[], css: string, gap = 17): string =>
   rows.map((t, i) => `<text x="${x}" y="${y + i * gap}" class="${css}">${esc(t)}</text>`).join("");
+
+/** Numbered dot of one case, week or person: filled when solved, ringed when it is the current one. */
+const solvedDot = (nr: number, cx: number, cy: number, done: boolean, current: boolean): string =>
+  `<g data-case-dot="${nr}" data-done="${done}"><circle cx="${cx}" cy="${cy}" r="11" fill="${done ? "var(--success)" : "var(--surface)"}" stroke="${current ? "var(--accent)" : "var(--line)"}" stroke-width="${current ? 2.8 : 1.4}"/><text x="${cx}" y="${cy + 4}" text-anchor="middle" class="${done ? "svg-badge-num" : "svg-sub"}">${nr}</text></g>`;
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Hauptlabor 1a · sleep model
@@ -415,11 +460,7 @@ function guideSvg(def: GuideDef, state: GuideState): string {
       </g>
       <text x="20" y="334" class="svg-sub">Gelöste Fälle:</text>
       ${def.cases
-        .map((x, i) => {
-          const done = state.solved.includes(x.id);
-          const cx = 122 + i * 30;
-          return `<g data-case-dot="${x.nr}" data-done="${done}"><circle cx="${cx}" cy="330" r="11" fill="${done ? "var(--success)" : "var(--surface)"}" stroke="${x.id === state.caseId ? "var(--accent)" : "var(--line)"}" stroke-width="${x.id === state.caseId ? 2.8 : 1.4}"/><text x="${cx}" y="334" text-anchor="middle" class="${done ? "svg-badge-num" : "svg-sub"}">${x.nr}</text></g>`;
-        })
+        .map((x, i) => solvedDot(x.nr, 122 + i * 30, 330, state.solved.includes(x.id), x.id === state.caseId))
         .join("")}`,
     ) +
     narrowValues([
@@ -860,6 +901,305 @@ function leverHtml(state: LeverState, live: LiveSlots): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 5 · load, infection and heat planner
+// ---------------------------------------------------------------------------------------------------------------------
+
+const DAY_X0 = 34;
+const DAY_COL = 92;
+const KM_BASE = 296;
+/** One scale for all four weeks, so 15 km in one week and 3 km in another can be compared. */
+const KM_PX = 9.4;
+const kmText = (km: number): string => `${comma(km, Number.isInteger(km) ? 0 : 1)} km`;
+const kmY = (km: number): number => KM_BASE - km * KM_PX;
+
+function loadSvg(state: LoadState): string {
+  const ev = evaluateLoad(state);
+  const { week } = ev;
+  const right = DAY_X0 + 7 * DAY_COL;
+  const dayX = (weekday: number): number => DAY_X0 + weekday * DAY_COL;
+  const columns = WEEKDAYS.map((name, i) => {
+    const planned = ev.days.find((d) => d.day.weekday === i);
+    return `<text x="${dayX(i) + DAY_COL / 2}" y="60" text-anchor="middle" class="${planned ? "svg-small-strong" : "svg-sub"}">${name}</text>
+      ${planned ? "" : `<text x="${dayX(i) + DAY_COL / 2}" y="${KM_BASE - 8}" text-anchor="middle" class="svg-sub-tiny">frei</text>`}`;
+  }).join("");
+  const limit = week.longestKm
+    ? [
+        { km: week.longestKm, text: ["längster Lauf", `bisher: ${week.longestKm} km`], y: kmY(week.longestKm) + 14, color: "var(--muted)" },
+        { km: week.longestKm * STEP, text: [`10 % mehr: ${kmText(week.longestKm * STEP)}`], y: kmY(week.longestKm * STEP) - 6, color: "var(--success)" },
+      ]
+        .map(
+          (l) => `<line data-limit="${l.km.toFixed(1)}" x1="${DAY_X0}" y1="${kmY(l.km).toFixed(1)}" x2="${right}" y2="${kmY(l.km).toFixed(1)}" stroke="${l.color}" stroke-width="2" stroke-dasharray="7 4"/>
+          ${textLines(DAY_X0 + 2, Number(l.y.toFixed(1)), l.text, "svg-sub-tiny", 13)}`,
+        )
+        .join("")
+    : "";
+  const bars = ev.days
+    .map(({ day, action, feedback, km }) => {
+      const x = dayX(day.weekday);
+      const mid = x + DAY_COL / 2;
+      const level = feedback ? VERDICT_LEVEL[feedback.verdict] : null;
+      const color = level === "ok" ? "var(--success)" : level === "hazard" ? "var(--warn)" : "var(--gold)";
+      const option = ACTIONS.find((a) => a.id === action);
+      return `<g data-day="${day.weekday}" data-action="${action || "open"}" data-verdict="${feedback?.verdict ?? "open"}">
+      <rect x="${x + 3}" y="68" width="${DAY_COL - 6}" height="62" rx="7" class="svg-card"/>
+      ${day.lines.map((t, i) => `<text x="${mid}" y="${84 + i * 13}" text-anchor="middle" class="svg-sub-tiny">${esc(t)}</text>`).join("")}
+      <rect data-planned="${day.km}" x="${x + 20}" y="${kmY(day.km).toFixed(1)}" width="${DAY_COL - 40}" height="${(day.km * KM_PX).toFixed(1)}" rx="4" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="4 4"/>
+      ${km ? `<rect data-run="${km}" x="${x + 20}" y="${kmY(km).toFixed(1)}" width="${DAY_COL - 40}" height="${(km * KM_PX).toFixed(1)}" rx="4" fill="${color}"/>` : ""}
+      <text x="${mid}" y="${(kmY(day.km) - 5).toFixed(1)}" text-anchor="middle" class="svg-small-strong">${kmText(option ? km : day.km)}</text>
+      <rect x="${x + 3}" y="304" width="${DAY_COL - 6}" height="40" rx="7" class="svg-card" ${option ? "" : 'stroke-dasharray="4 4"'}/>
+      ${level ? `<rect x="${x + 3}" y="304" width="${DAY_COL - 6}" height="40" rx="7" ${STATUS_FILL[level]}/>` : ""}
+      <text x="${mid}" y="321" text-anchor="middle" class="${option ? "svg-tiny" : "svg-sub"}">${esc(option?.short ?? "noch offen")}</text>
+      ${feedback ? `<text x="${mid}" y="337" text-anchor="middle" class="svg-small-strong">${VERDICT_MARK[feedback.verdict]}</text>` : ""}</g>`;
+    })
+    .join("");
+  return (
+    svgFrame(
+      382,
+      `Woche ${week.nr}, ${week.label}. ${ev.days.map(({ name, day, action }) => `${name}: ${day.lines.join(" ")}, geplant ${kmText(day.km)}, gewählt ${ACTIONS.find((a) => a.id === action)?.label ?? "noch offen"}`).join("; ")}. ${ev.pill}. Gelöst: ${state.solved.length} von ${LOAD_WEEKS.length} Wochen`,
+      `${svgHead(`Woche ${week.nr}: ${week.label}`, ev.pill, ev.statusLevel)}
+      <line x1="${DAY_X0}" y1="${KM_BASE}" x2="${right}" y2="${KM_BASE}" stroke="var(--muted)" stroke-width="1.6"/>
+      ${[0, 5, 10, 15].map((km) => `<text x="${DAY_X0 - 6}" y="${(kmY(km) + 4).toFixed(1)}" text-anchor="end" class="svg-sub-tiny">${km}</text>`).join("")}
+      <text x="${DAY_X0 - 6}" y="${(kmY(KM_MAX) - 6).toFixed(1)}" text-anchor="end" class="svg-sub-tiny">km</text>
+      ${limit}${columns}${bars}
+      <text x="20" y="368" class="svg-sub">Gelöste Wochen:</text>
+      ${LOAD_WEEKS.map((w, i) => solvedDot(w.nr, 136 + i * 30, 364, state.solved.includes(w.id), w.id === week.id)).join("")}
+      <text x="282" y="368" class="svg-sub-tiny">Gestrichelt: geplant. Gefüllt: das wird gelaufen.</text>`,
+    ) +
+    narrowValues(ev.days.map(({ name, action, km }) => [name, action ? `${ACTIONS.find((a) => a.id === action)!.short}, ${kmText(km)}` : "noch offen"] as const))
+  );
+}
+
+const daySelects = (week: LoadWeek, state?: LoadState): string =>
+  week.days
+    .map((day, i) => {
+      const key = DAY_KEYS[i]!;
+      const selected = state?.[key] ?? "";
+      return `<label><span><strong>${WEEKDAYS[day.weekday]}:</strong> ${esc(day.text)}</span>
+        <select data-lp="${key}" aria-label="Entscheidung für ${WEEKDAYS[day.weekday]}"><option value="" ${selected ? "" : "selected"}>Bitte wählen</option>${ACTIONS.map((a) => `<option value="${a.id}" ${a.id === selected ? "selected" : ""}>${esc(a.label)}</option>`).join("")}</select>
+      </label>`;
+    })
+    .join("");
+
+function loadSlots(state: LoadState, reached: Set<string>): LiveSlots {
+  const ev = evaluateLoad(state);
+  return {
+    svg: loadSvg(state),
+    scene: startSceneHtml(ev.week.text),
+    // Depends on the week only: deciding for one day must not rebuild the list that has the focus.
+    choices: daySelects(ev.week),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    basis: basisHtml(ev.week.refs),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function loadHtml(state: LoadState, live: LiveSlots): string {
+  const week = LOAD_WEEKS.find((w) => w.id === state.weekId)!;
+  return shell(
+    "load-planner",
+    "HAUPTLABOR 5 · BELASTUNGS-, INFEKT- &amp; HITZE-PLANER",
+    "Vier Wochen, jeden Tag neu entscheiden",
+    "Ein Trainingsplan weiß nicht, wie es dir heute geht. Entscheide für jeden Tag einer erfundenen Woche, was richtig ist. Das Labor übt Entscheidungen und ersetzt keine Untersuchung.",
+    `<div class="lab-controls">${radios("lp", "weekId", "Welche Woche?", LOAD_WEEKS.map((w) => ({ id: w.id, label: `${w.nr}. ${w.label}` })), state.weekId, true)}</div>
+    <div class="lab-label-card" data-lp-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-lp-live="svg">${live.svg}</div>
+    <div class="lab-controls" data-lp-live="choices">${daySelects(week, state)}</div>
+    <div data-lp-live="status" role="status">${live.status}</div>
+    <p class="small">Zwei bis drei beschwerdefreie Tage, 7 bis 14 Tage Pause und ähnliche Fristen sind fachliche Empfehlungen und keine Messwerte. „Höchstens 10 % mehr“ und „halb so weit“ sind Faustregeln dieses Kurses.</p>
+    <p class="small" data-lp-live="basis">${live.basis}</p>
+    <div data-lp-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 6 · screening compass
+// ---------------------------------------------------------------------------------------------------------------------
+
+const AGE_X0 = 206;
+const AGE_PX = 4.4;
+const ageX = (age: number): number => AGE_X0 + (age - AGE_MIN) * AGE_PX;
+const ROW_Y0 = 78;
+const ROW_H = 17;
+const GROUP_FILL: Record<Offer["group"], string> = { "Check-up": "var(--viz-a)", Früherkennung: "var(--viz-b)", Impfung: "var(--viz-c)" };
+const offerName = (x: Offer): string => `${x.name}${x.sex === "f" ? " · Frauen" : x.sex === "m" ? " · Männer" : x.smoker ? " · stark geraucht" : ""}`;
+
+function offersSvg(state: CompassState): string {
+  const ev = evaluateCompass(state);
+  const p = ev.person;
+  const answered = ev.offer !== undefined;
+  const bottom = ROW_Y0 + OFFERS.length * ROW_H;
+  const lineX = ageX(p.age + 0.5).toFixed(1);
+  const rows = OFFERS.map((x, i) => {
+    const y = ROW_Y0 + i * ROW_H;
+    const open = isOpen(x, p);
+    const lit = answered && open;
+    const to = Math.min(AGE_MAX, (x.to ?? AGE_MAX) + 1);
+    return `<g data-offer="${x.id}" data-open="${answered ? open : "hidden"}">
+      <text x="20" y="${y + 12}" class="${lit ? "svg-small-strong" : "svg-sub-tiny"}">${esc(offerName(x))}</text>
+      <rect data-from="${x.from}" data-to="${x.to ?? ""}" x="${ageX(x.from).toFixed(1)}" y="${y + 3}" width="${(ageX(to) - ageX(x.from)).toFixed(1)}" height="${ROW_H - 6}" rx="3" fill="${GROUP_FILL[x.group]}" ${!answered || open ? "" : `opacity="${concerns(x, p) ? 0.45 : 0.2}"`}/>
+      ${lit ? `<circle cx="${lineX}" cy="${y + 8.5}" r="6" fill="var(--success)" stroke="var(--surface)" stroke-width="2"/>` : ""}
+      <text x="${ageX(AGE_MAX) + 10}" y="${y + 12}" class="svg-sub-tiny">${esc(x.rhythm)}</text></g>`;
+  }).join("");
+  return (
+    svgFrame(
+      bottom + 80,
+      `Angebote nach Alter für ${p.label}. ${answered ? `Offen stehen: ${ev.open.map((x) => `${offerName(x)}, ${x.rhythm}`).join("; ")}` : `Balken: ${OFFERS.map((x) => `${offerName(x)} ${x.to ? `${x.from} bis ${x.to}` : `ab ${x.from}`}`).join("; ")}`}. ${ev.pill}`,
+      `${svgHead(`Was steht offen? ${p.label.split(",").slice(0, 2).join(",")} Jahre`, ev.pill, ev.statusLevel)}
+      ${rows}
+      <line data-age="${p.age}" x1="${lineX}" y1="66" x2="${lineX}" y2="${bottom}" stroke="var(--ink)" stroke-width="2"/>
+      <text x="${lineX}" y="61" text-anchor="middle" class="svg-small-strong">${p.age} Jahre</text>
+      ${rowsAxis(bottom)}
+      ${(Object.keys(GROUP_FILL) as Offer["group"][])
+        .map((g, i) => `<rect x="${AGE_X0 + i * 104}" y="${bottom + 29}" width="12" height="10" rx="3" fill="${GROUP_FILL[g]}"/><text x="${AGE_X0 + 18 + i * 104}" y="${bottom + 38}" class="svg-sub-tiny">${g}</text>`)
+        .join("")}
+      <text x="20" y="${bottom + 66}" class="svg-sub-tiny">Offenes Angebot gefunden:</text>
+      ${COMPASS_PERSONS.map((x, i) => solvedDot(x.nr, 184 + i * 30, bottom + 62, state.found.includes(x.id), x.id === p.id)).join("")}
+      <text x="312" y="${bottom + 66}" class="svg-sub-tiny">Altersgrenzen: Stand ${OFFERS_CHECKED}, ohne besondere Risiken.</text>`,
+    ) +
+    narrowValues(OFFERS.map((x) => [offerName(x), `${x.to ? `${x.from} bis ${x.to}` : `ab ${x.from}`}, ${x.rhythm}${answered && isOpen(x, p) ? " · steht offen" : ""}`] as const))
+  );
+}
+
+const rowsAxis = (y: number): string =>
+  `<line x1="${AGE_X0}" y1="${y + 3}" x2="${ageX(AGE_MAX)}" y2="${y + 3}" stroke="var(--muted)" stroke-width="1.4"/>${[20, 35, 50, 65, 80]
+    .map((a) => `<text x="${ageX(a).toFixed(1)}" y="${y + 18}" text-anchor="middle" class="svg-sub-tiny">${a}</text>`)
+    .join("")}<text x="20" y="${y + 18}" class="svg-sub-tiny">Alter</text>`;
+
+const DOT_X0 = 24;
+const DOT_Y0 = 54;
+const DOT_PX = 2.9;
+const DOT_TONE = { ok: "var(--success)", maybe: "var(--gold)", stay: "var(--ink)", harm: "var(--warn)" } as const;
+
+/** Dots number `from` to `from + count` of the field, row by row; a dash of length zero with round caps draws one dot. */
+function dotPath(from: number, count: number): string {
+  let d = "";
+  for (let i = from; i < from + count; ) {
+    const col = i % 100;
+    const n = Math.min(100 - col, from + count - i);
+    d += `M${(DOT_X0 + col * DOT_PX).toFixed(1)} ${(DOT_Y0 + Math.floor(i / 100) * DOT_PX).toFixed(1)}h${((n - 1) * DOT_PX + 0.05).toFixed(2)}`;
+    i += n;
+  }
+  return d;
+}
+
+/** The empty field before the first answer: its title and numbers would name the open offer. */
+const lockedSvg = (): string =>
+  svgFrame(
+    DOT_Y0 + 99 * DOT_PX + 20,
+    "Feld mit 10 000 grauen Punkten. Es zeigt Nutzen und Nachteile, sobald bei Frage 1 ein offenes Angebot gewählt ist",
+    `<text x="20" y="30" class="svg-label">Nutzen und Nachteile für 10 000 Personen</text>
+    ${dotLine(dotPath(0, 10000), "var(--muted)", 'opacity="0.32"')}
+    ${textLines(DOT_X0 + 99 * DOT_PX + 26, 66, ["Noch ist kein Punkt gefärbt."], "svg-small-strong", 16)}
+    ${textLines(DOT_X0 + 99 * DOT_PX + 26, 92, ["Finde zuerst bei Frage 1 ein Angebot, das offensteht.", "Dann zeigt das Feld die Zahlen dazu."], "svg-sub-tiny", 15)}`,
+  ) + narrowValues([["Punktefeld", "noch grau, bis Frage 1 gelöst ist"]]);
+
+const dotLine = (d: string, color: string, extra = ""): string =>
+  `<path ${extra} d="${d}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 ${DOT_PX}"/>`;
+
+function dotsSvg(state: CompassState): string {
+  const ev = evaluateCompass(state);
+  const p = ev.person;
+  const r: Reading = ev.reading;
+  const harm = state.view === "harm";
+  let at = 0;
+  const colored = r.dots
+    .map((x) => {
+      const g = dotLine(dotPath(at, x.count), DOT_TONE[x.tone], `data-dots="${x.count}" data-tone="${x.tone}"`);
+      at += x.count;
+      return g;
+    })
+    .join("");
+  const size = 99 * DOT_PX;
+  const legendX = DOT_X0 + size + 26;
+  const basis = r.basis ?? p.basis;
+  const word = wrap(basis, 54);
+  const mark = (x?: { readonly right: boolean }): string => (x?.right ? "✓ abgelesen" : "noch offen");
+  return (
+    svgFrame(
+      DOT_Y0 + size + 20,
+      `Feld mit 10 000 Punkten, ein Punkt ist eine Person. ${p.examName}, ${harm ? "Nachteile" : "Nutzen"}: ${r.caption}. ${r.dots.map((x) => x.label).join("; ") || "Kein Punkt gefärbt, weil es keine verlässliche Zahl gibt"}`,
+      `<text x="20" y="30" class="svg-label">${esc(p.examName)}: ${harm ? "Nachteile" : "Nutzen"} für 10 000 Personen</text>
+      ${dotLine(dotPath(at, 10000 - at), "var(--muted)", 'opacity="0.32"')}${colored}
+      ${r.dots.length ? "" : `<rect x="${DOT_X0 + 40}" y="${DOT_Y0 + size / 2 - 24}" width="${size - 80}" height="44" rx="8" class="svg-card"/><text x="${DOT_X0 + size / 2}" y="${DOT_Y0 + size / 2 + 2}" text-anchor="middle" class="svg-small-strong">keine verlässliche Zahl</text>`}
+      ${textLines(legendX, 66, wrap(r.caption, 46), "svg-small-strong", 16)}
+      ${r.dots.map((x, i) => `<circle cx="${legendX + 6}" cy="${108 + i * 26}" r="6" fill="${DOT_TONE[x.tone]}"/><text x="${legendX + 20}" y="${112 + i * 26}" class="svg-tiny">${esc(x.label)}</text>`).join("")}
+      <text x="${legendX}" y="204" class="svg-sub-tiny">Ein Punkt ist eine Person, eine Reihe sind 100.</text>
+      ${textLines(legendX, 226, word, "svg-sub-tiny", 15)}
+      <text x="${legendX}" y="${DOT_Y0 + size - 22}" class="svg-sub">Nutzen: ${mark(ev.benefit)}</text>
+      <text x="${legendX}" y="${DOT_Y0 + size - 4}" class="svg-sub">Nachteile: ${mark(ev.harm)}</text>`,
+    ) +
+    narrowValues([
+      ["Untersuchung", p.examName],
+      [harm ? "Nachteile" : "Nutzen", r.dots.map((x) => x.label).join("; ") || "keine verlässliche Zahl"],
+      ["Grundlage", basis],
+    ])
+  );
+}
+
+/** Breaks a sentence into lines of at most `max` characters. */
+function wrap(text: string, max: number): readonly string[] {
+  const rows: string[] = [""];
+  for (const word of text.split(" ")) {
+    const row = rows.at(-1)!;
+    if (row && row.length + 1 + word.length > max) rows.push(word);
+    else rows[rows.length - 1] = row ? `${row} ${word}` : word;
+  }
+  return rows;
+}
+
+const offerRadios = (p: CompassPerson, selected = ""): string =>
+  radios("sc", "offer", "1. Welches Angebot steht dieser Person offen?", choiceOptions(p), selected, true);
+
+const viewRadios = (selected = ""): string =>
+  radios("sc", "view", "2. Was zeigt das Punktefeld?", [{ id: "benefit", label: "Nutzen" }, { id: "harm", label: "Nachteile" }], selected, true);
+
+const decisionRadios = (selected = ""): string => radios("sc", "decision", "4. Wie würdest du dich entscheiden?", DECISIONS, selected, true);
+
+const readingRadios = (p: CompassPerson, view: CompassState["view"], selected = ""): string =>
+  radios("sc", view, `3. ${p[view].question}`, p[view].options, selected, true);
+
+function compassSlots(state: CompassState, reached: Set<string>): LiveSlots {
+  const ev = evaluateCompass(state);
+  return {
+    offers: offersSvg(state),
+    svg: ev.unlocked ? dotsSvg(state) : lockedSvg(),
+    scene: `<p style="margin:0">${esc(ev.person.text)}</p>`,
+    // These depend on the person, the view and the first answer only: choosing one of the other answers must not
+    // rebuild the radio button that has the focus.
+    choices: offerRadios(ev.person),
+    view: ev.unlocked ? viewRadios() : "",
+    reading: ev.unlocked ? readingRadios(ev.person, state.view) : "",
+    decision: ev.unlocked ? decisionRadios() : "",
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    basis: basisHtml([...(ev.unlocked ? ev.person.refs : []), ...ev.person.choices.map((id) => OFFERS.find((x) => x.id === id)!.ref)]),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function compassHtml(state: CompassState, live: LiveSlots): string {
+  const { person: p, unlocked } = evaluateCompass(state);
+  return shell(
+    "screening-compass",
+    "HAUPTLABOR 6 · VORSORGE- &amp; FRÜHERKENNUNGS-KOMPASS",
+    "Erst die Zahlen, dann deine Entscheidung",
+    "Finde für vier erfundene Personen ein Angebot, das ihnen offensteht, lies Nutzen und Nachteile ab und entscheide. Dafür und dagegen sind gleich viel wert.",
+    `<div class="lab-controls">${radios("sc", "personId", "Um wen geht es?", COMPASS_PERSONS, state.personId, true)}</div>
+    <div class="lab-label-card" data-sc-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-sc-live="offers">${live.offers}</div>
+    <div class="lab-controls" data-sc-live="choices">${offerRadios(p, state.offer)}</div>
+    <div class="lab-figure" data-sc-live="svg">${live.svg}</div>
+    <div class="lab-controls lab-steps">
+      <div class="lab-span-full" data-sc-live="view">${unlocked ? viewRadios(state.view) : ""}</div>
+      <div class="lab-span-full" data-sc-live="reading">${unlocked ? readingRadios(p, state.view, state[state.view]) : ""}</div>
+      <div class="lab-span-full" data-sc-live="decision">${unlocked ? decisionRadios(state.decision) : ""}</div></div>
+    <div data-sc-live="status" role="status">${live.status}</div>
+    <p class="small">Die Zahlen sind Schätzungen aus den Merkblättern des Gemeinsamen Bundesausschusses und aus Studien, von 1 000 auf 10 000 umgerechnet. Für dich können sie anders sein. Gezeigt ist eine Auswahl der Angebote für gesetzlich Versicherte ohne besonderes Risiko. Mit Krebs in der engen Familie, in der Schwangerschaft oder in manchen Berufen gelten andere Regeln. „Frau“ und „Mann“ stehen so in den Regeln. Bist du trans, inter oder nicht binär, frag in der Praxis oder bei der Kasse, welche Angebote für dich gelten.</p>
+    <p class="small" data-sc-live="basis">${live.basis}</p>
+    <div data-sc-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -933,6 +1273,24 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
     },
     value: (s, key) => read(s.lever, key),
     valueText: (s, key) => (key === "kg" ? `${s.lever.kg} kg` : `${s.lever.cm} cm`),
+  },
+  "load-planner": {
+    prefix: "lp",
+    slots: (s, reached) => loadSlots(s.load, reached),
+    html: (s, live) => loadHtml(s.load, live),
+    change: (s, key, value) => {
+      s.load = changeLoad(s.load, key as LoadKey, value);
+    },
+    value: (s, key) => read(s.load, key),
+  },
+  "screening-compass": {
+    prefix: "sc",
+    slots: (s, reached) => compassSlots(s.compass, reached),
+    html: (s, live) => compassHtml(s.compass, live),
+    change: (s, key, value) => {
+      s.compass = changeCompass(s.compass, key as CompassKey, value);
+    },
+    value: (s, key) => read(s.compass, key),
   },
 };
 

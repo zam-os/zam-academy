@@ -1,12 +1,12 @@
-# Quellen- und Evidenzprotokoll: `gesunder-koerper` (Stufe 2 · LB 1 bis LB 4)
+# Quellen- und Evidenzprotokoll: `gesunder-koerper` (Stufe 3 Vollausbau · LB 1 bis LB 6)
 
 - **Stand der Live-Prüfung:** `2026-12-23`
-- **Paketversion:** `0.1` (16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten)
+- **Paketversion:** `0.2` (22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-gesunder-koerper-konzept.md](plans/2026-12-23-gesunder-koerper-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (109 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (146 URLs)
 
-106 Adressen belegen Aussagen und stehen auch in `coverage.json` und `cell.json`. Die drei letzten der Tabelle sind Hilfsangebote, die nur die App verlinkt. Alle 109 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 6 PDF-Dateien stattdessen das Dokument selbst. 29 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
+143 Adressen belegen Aussagen und stehen auch in `coverage.json` und `cell.json`. Die drei letzten der Tabelle sind Hilfsangebote, die nur die App verlinkt. Alle 146 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. 145 antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Die Seite zu `celis-2017` (Universität Glasgow) war bei der Prüfung zu Stufe 3 nicht erreichbar (mehrfach Zeitüberschreitung). Ihr Eintrag stammt vom Abruf zu Stufe 2 am selben Tag. Gelesen wurde der HTML-`<title>`, bei 12 PDF-Dateien stattdessen das Dokument selbst. Alle 44 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Die Titel wurden an der öffentlichen Schnittstelle des NCBI geprüft und sind so gekennzeichnet, wo die Seite selbst nie einen zeigte.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -116,11 +116,48 @@
 | `hoe-2018` | Ergonomic interventions for preventing work‐related musculoskeletal disorders of the upper limb and neck among office workers - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/ |
 | `lawford-2024` | Exercise for osteoarthritis of the knee (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/ |
 | `dhillon-2023` | Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/ |
+| `gbund-muskelfaserriss` | Muskelfaserriss: Behandlung und Vorbeugung \| gesund.bund.de | https://gesund.bund.de/muskelfaserriss |
+| `esc-2025-presse` | New Guidelines for myocarditis and pericarditis aim to improve diagnosis and treatment – and help patients return to exercise and work more quickly | https://www.escardio.org/news/press/press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly/ |
+| `drk-hitzschlag` | Hitzschlag - was tun? - DRK e.V. | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/ |
+| `dwd-hitze` | Wetter und Klima - Deutscher Wetterdienst - Leistungen - Hitzewarnung | https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html |
+| `bfs-uvi` | BfS - Was ist der UV-Index? | https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html |
+| `bfs-uv-tipps` | BfS - Tipps zum UV-Schutz | https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html |
+| `iqwig-blutdruck` | Bluthochdruck (Hypertonie) \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html |
+| `iqwig-blutdruck-messen` | Wie wird der Blutdruck gemessen? \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/wie-wird-der-blutdruck-gemessen.html |
+| `iqwig-blutdruck-mittel` | Mit welchen Medikamenten wird Bluthochdruck behandelt? | https://www.gesundheitsinformation.de/mit-welchen-medikamenten-wird-bluthochdruck-behandelt.html |
+| `nvl-hypertonie-3` | 3 Diagnostik der Hypertonie — nvl-programm.de | https://www.leitlinien.de/themen/hypertonie/version-1/kapitel-3 |
+| `iqwig-rauchen` | Rauchen \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/rauchen.html |
+| `rauchfrei-info` | Startseite : rauchfrei-info.de | https://www.rauchfrei-info.de/ |
+| `gba-check-up` | Gesundheitsuntersuchungen („Check-up“) - Gemeinsamer Bundesausschuss | https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/ |
+| `gbund-krebsfrueherkennung` | Informationen zu Krebsfrüherkennung \| gesund.bund.de | https://gesund.bund.de/krebsfrueherkennung |
+| `kid-prostata` | Prostatakrebs: Vorsorge, Früherkennung und PSA Wert \| DKFZ - Krebsinformationsdienst | https://www.krebsinformationsdienst.de/prostatakrebs/frueherkennung |
+| `gba-mammographie` | PDF: Informationen zum Mammographie-Screening. Eine Entscheidungshilfe | https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf |
+| `gba-darm-frauen` | PDF: Versicherteninformation zur Darmkrebsfrüherkennung für Frauen | https://www.g-ba.de/downloads/17-98-4774/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Frauen_bf.pdf |
+| `gba-darm-maenner` | PDF: Versicherteninformation zur Darmkrebsfrüherkennung für Männer | https://www.g-ba.de/downloads/17-98-4778/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Maenner_bf.pdf |
+| `gba-lunge` | PDF: Lungenkrebs-Früherkennung für Raucherinnen und Raucher | https://www.g-ba.de/downloads/17-98-6054/2025-12-18_G-BA_VI_Lungenkrebsfrueherkennung_BF.pdf |
+| `gba-zervix` | Programm zur Früherkennung von Gebärmutterhalskrebs - Gemeinsamer Bundesausschuss | https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/gebaermutterhalskrebs-screening/ |
+| `gba-zervix-20` | PDF: Gebärmutterhalskrebs-Früherkennung für Frauen zwischen 20 und 34 Jahren | https://www.g-ba.de/downloads/17-98-4865/2025-01-16_G-BA_Versicherteninformation_Gebaermutterhalskrebsscreening_Frauen_20-34_bf.pdf |
+| `kid-hautkrebs` | Hautkrebsscreening und Hautkrebs-Früherkennung \| DKFZ - Krebsinformationsdienst | https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung |
+| `rki-impfkalender` | PDF: RKI-Impfkalender-Juli-2026-Deutsch | https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9 |
+| `rki-epid-28-2026` | RKI - Epidemiologisches Bulletin Ausgaben 2026 - Epidemiologisches Bulletin 28/2026 | https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.html |
+| `sgb5-20` | § 20 SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__20.html |
+| `sgb5-25` | § 25 SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__25.html |
+| `schuster-2025` | How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/ |
+| `dupuy-2018` | An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411/ |
+| `grande-2020` | Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7127736/ |
+| `winklmayr-2022` | Heat-Related Mortality in Germany From 1992 to 2021 (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9639227/ |
+| `racinais-2015` | Consensus recommendations on training and competing in the heat (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4602249/ |
+| `emberson-2014` | Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4441266/ |
+| `cornelissen-2013` | Exercise training for blood pressure: a systematic review and meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/ |
+| `mons-2015` | Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4413837/ |
+| `stead-2016` | Combined pharmacotherapy and behavioural interventions for smoking cessation (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10042551/ |
+| `lindson-2023` | Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10495240/ |
+| `krogsboll-2019` | General health checks in adults for reducing morbidity and mortality from disease (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6353639/ |
 | Hilfe: 112 | Nummern für den Notfall \| gesund.bund.de | https://gesund.bund.de/notfallnummern |
 | Hilfe: 116 117 | 116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst) \| 116117.de | https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php |
 | Hilfe: 116 117, Psychotherapie | 116117.de - Psychotherapie | https://www.116117.de/de/psychotherapie.php |
 
-## 2. Studien ohne frei prüfbare Seite (14, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (19, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -138,6 +175,11 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `saraceni-2020`: Saraceni, N. et al. (2020): To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 50(3), 121–130. DOI 10.2519/jospt.2020.9218
 - `halonen-2024`: Halonen, E. J. et al. (2024): Does Taking a Break Matter—Adaptations in Muscle Strength and Size Between Continuous and Periodic Resistance Training. Scandinavian Journal of Medicine & Science in Sports 34(10), e14739. DOI 10.1111/sms.14739
 - `swain-2020`: Swain, C. T. V. et al. (2020): No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews. Journal of Biomechanics 102, 109312. DOI 10.1016/j.jbiomech.2019.08.006
+- `ettehad-2016`: Ettehad, D. et al. (2016): Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. The Lancet 387(10022), 957–967. DOI 10.1016/S0140-6736(15)01225-8
+- `jha-2013`: Jha, P. et al. (2013): 21st-Century Hazards of Smoking and Benefits of Cessation in the United States. New England Journal of Medicine 368(4), 341–350. DOI 10.1056/NEJMsa1211128
+- `bretthauer-2022`: Bretthauer, M. et al. (2022): Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death. New England Journal of Medicine 387(17), 1547–1556. DOI 10.1056/NEJMoa2208375
+- `thomalla-2018`: Thomalla, G. et al. (2018): MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset. New England Journal of Medicine 379(7), 611–622. DOI 10.1056/NEJMoa1804355
+- `nogueira-2018`: Nogueira, R. G. et al. (2018): Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct. New England Journal of Medicine 378(1), 11–21. DOI 10.1056/NEJMoa1706442
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
@@ -146,7 +188,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Das Konzept nennt diese Angabe „Zusammenhang beobachtet“; so passte sie nicht zu Häufigkeiten.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in §§ 2 und 4 und im Anhang der Lastenhandhabungsverordnung und im Anhang der Arbeitsstättenverordnung.
+- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in §§ 2 und 4 und im Anhang der Lastenhandhabungsverordnung, im Anhang der Arbeitsstättenverordnung und in §§ 20 und 25 des Fünften Buchs Sozialgesetzbuch. Beim Anspruch auf Früherkennung steht das Recht im Gesetz (§ 25), die Altersgrenzen legt der Gemeinsame Bundesausschuss in seinen Richtlinien fest.
 
 ## 4. Abweichungen vom Konzept
 
@@ -175,6 +217,23 @@ Stufe 2 (LB 3 und LB 4):
 - **Ausstrahlung ins Bein:** Schmerz bis in den Fuß mit Kribbeln oder Taubheit steht nach dem IQWiG als eigenes Warnzeichen im Hinweis, in der Lektion, in der Ampel, in der Werkstatt und auf einer Karte.
 - **Studien, die nur als Abstract vorlagen:** Steffens 2016, Pocovi 2024, Coenen 2014, Wilke 1999, Saraceni 2020, Halonen 2024 und Swain 2020 stehen ohne Link in der App.
 
+Stufe 3 (LB 5 und LB 6):
+
+- **„Hilfe holen“ im Labor 5:** Das Konzept nennt eine einzige Handlung. Das Labor trennt sie in „heute noch in die Praxis“ und „112“, denn beides zu verwechseln wäre gefährlich.
+- **Ein Zehntel mehr:** Schuster 2025 hat Läufe verglichen und nichts zugeteilt. Die App schreibt deshalb „kamen häufiger vor“, nennt die Grenze eine vorsichtige Faustregel dieses Kurses und überträgt sie nur mit diesem Hinweis auf Rad, Wandern und Schwimmen. Eine feste Prozentregel lehrt sie nicht.
+- **„Halb so lang“ nach einem Infekt:** Faustregel dieses Kurses. Die Fristen (zwei bis drei beschwerdefreie Tage, meist 7 bis 14 Tage Pause, drei Monate nach einer Herzmuskelentzündung) stammen von der Deutschen Herzstiftung und stehen überall als fachliche Empfehlung.
+- **Hitzekurve:** Temperatur und UV-Index im Schaubild gehören zu einem erfundenen Hitzetag. Geprüft ist nur, dass die UV-Strahlung mittags und die Hitze oft am Nachmittag am stärksten ist (BfS, DWD).
+- **Thrombolyse:** Emberson 2014 zeigt den Nutzen bis viereinhalb Stunden. Die App nennt dazu das Blutungsrisiko und überlässt die Entscheidung der Klinik. Damit niemand wegen der Uhrzeit auf den Anruf verzichtet, sagt sie auch: Die 112 gilt Stunden später und beim Aufwachen mit Zeichen genauso. Zwei Versuche mit ausgewählten Menschen (Thomalla 2018, Nogueira 2018) zeigen, dass dann noch Behandlungen helfen können.
+- **Zahlen je 10 000:** Die Merkblätter des Gemeinsamen Bundesausschusses rechnen je 1 000 Personen. Labor 6 rechnet sie auf 10 000 um, damit alle Punktefelder denselben Maßstab haben. „Weniger als 1 von 1 000“ steht dort als „höchstens 10 von 10 000“.
+- **Falscher Alarm beim ersten Lungen-CT:** Das Schaubild im Merkblatt nennt für 1 000 Menschen 220 auffällige Befunde. Bei 194 gibt eine weitere Untersuchung Entwarnung, 26 bekommen eine Gewebeentnahme, und 12 davon haben Lungenkrebs. Labor 6 zeigt deshalb 1 940 und 140 von 10 000, zusammen 2 080 auffällige Befunde ohne Krebs. Die 70 Überdiagnosen in zehn Jahren stehen in der Grundlage, weil sie sich auf einen anderen Zeitraum beziehen.
+- **Prostata abtasten:** Die Leistung steht im Labor, weil es sie für gesetzlich Versicherte noch gibt. Daneben steht, dass Fachleute davon abraten (Krebsinformationsdienst). Die Lektion nimmt sie als Beispiel dafür, dass ein Anspruch keine Empfehlung ist.
+- **Mammographie:** Am 23.12.2026 gilt der Anspruch von 50 bis 75. Der Gemeinsame Bundesausschuss hat die Erweiterung auf 45 bis 49 beschlossen, teilnehmen können diese Frauen ab August 2027. Die Lektion nennt das, Labor 6 zeigt den heutigen Stand.
+- **Reihenfolge in Labor 6:** Das Punktefeld bleibt grau, bis ein offenes Angebot gefunden ist, denn sein Titel würde die erste Frage beantworten. Eine Entscheidung zählt erst, wenn beide Zahlen richtig abgelesen sind.
+- **Nutzen der Mammographie und der Lungen-CT:** Das sind Schätzungen aus Studien über Menschen, die jahrelang teilnehmen, keine Ergebnisse eines einzelnen Versuchs. Die Lektion kennzeichnet die Aussage zur Mammographie als beobachtet, Labor 6 nennt alle seine Zahlen Schätzungen.
+- **Personen in Labor 6:** Sie haben nur Alter und Geschlecht und keine Namen, damit keine der fünf bekannten Personen eine Krankengeschichte bekommt.
+- **Studien, die nur als Abstract vorlagen:** Ettehad 2016, Jha 2013, Bretthauer 2022, Thomalla 2018 und Nogueira 2018 stehen ohne Link in der App. Daneben ist jeweils eine Seite verlinkt, die dieselbe Aussage stützt.
+- **COVID-19-Impfung:** Die STIKO hat die Empfehlung 2026 geändert. Maßgeblich ist das Epidemiologische Bulletin 28/2026, nicht ein älterer Kalender.
+
 ## 5. Bewusst nicht gelehrt
 
 - **10 000 Schritte als Ziel:** Die Zahl stammt laut Paluch 2022 aus einer Werbekampagne in Japan. Die App zeigt eine Kurve ohne Schwelle.
@@ -184,6 +243,9 @@ Stufe 2 (LB 3 und LB 4):
 - **„Rücken gerade, sonst geht er kaputt“, Rückengurte, Bettruhe:** Diese Ratschläge stehen nur dort, wo die Lektion sie prüft.
 - **Muskelkater oder Muskelversagen als Maß für gutes Training, feste Prozentregeln für die Steigerung:** kommen nicht vor.
 - **Einbeinstand als Test für die Lebenserwartung:** Die App übt den Einbeinstand und sagt, dass seine Dauer nichts über einen einzelnen Menschen verrät.
+- **„Bewegung stärkt das Immunsystem und schützt vor Erkältungen“:** In den Versuchen war die Zahl der Infekte gleich (Grande 2020). Die App sagt das und lobt Bewegung aus anderen Gründen.
+- **„Vorsorge rettet Leben“ als Satz für alle Angebote:** steht nur als Werbespruch, den die Lektion prüft.
+- **Impfstoffnamen, Dosierungen von Medikamenten und persönliche Risikorechner:** gehören in die Praxis.
 - **Eigene Messwerte:** Die App fragt weder Schlafdauer noch Puls, Gewicht oder Schritte ab.
 
 ## 6. Grenzen der Modelle
@@ -194,7 +256,11 @@ Stufe 2 (LB 3 und LB 4):
 - **Dosiskurve und Schrittkurve:** Beide Schaubilder zeichnen veröffentlichte Risikoverhältnisse im Maßstab. Es sind beobachtete Zusammenhänge, keine Vorhersagen für eine einzelne Person.
 - **Kraft-Steigerungs-Planer (3):** Was Sam, Kim und Renate schaffen, ist erfunden. Der Plan zeigt eine mögliche Reihenfolge, kein Versprechen; das Tempo ist eine Faustregel. Mit Beschwerden oder Schmerz pausiert er immer.
 - **Hebel- & Rücken-Prüfstand (4):** rechnet nur das Lastmoment der Kiste. Oberkörper, Beschleunigung und Muskelkräfte fehlen, das steht im Labor. Aus dem Lastmoment leitet er kein Verletzungsrisiko ab.
+- **Belastungs-, Infekt- & Hitze-Planer (5):** vier erfundene Wochen mit festen Tagen. Die Balken zeigen Kilometer im Maßstab, keine Gesundheitswerte. Zwei Tage haben zwei richtige Antworten. Der Planer ersetzt keinen Trainingsplan und keine Untersuchung.
+- **Vorsorge- & Früherkennungs-Kompass (6):** zeigt eine Auswahl der Angebote für gesetzlich Versicherte ohne besonderes Risiko, Stand 23.12.2026. Familiäre Vorbelastung, Schwangerschaft und Impfungen aus beruflichen Gründen fehlen, das steht im Labor. Die Zahlen gelten für Gruppen und sagen nichts über eine einzelne Person.
 
 ## 7. Bestehende ZAM-Karten
 
 Die Zelle enthält weder `replaces` noch `retired_items`. Die Schulkarten zum Heben in `biologie-realschule-5` und `nt-mittelschule-5` (richtiges Heben, Getränkekiste, Haltung) bleiben nach dem Konzept (Abschnitt 6) unverändert. Die Karten zu `heben-tragen` fragen etwas anderes ab: Abstand und Lastmoment, was Schulungen bewirken, die Reihenfolge vor der Technik und die Pflicht des Arbeitgebers. Was `traegheit-besiegen` schon abfragt (Schläfrigkeit und Ermüdung, Merkmale einer Schlafstörung, Sekundenschlaf, Alkohol und Traumschlaf, „jede Bewegung zählt“, Ruhezeit nach § 5 ArbZG), und Koffein aus `gesunde-ernaehrung` kommt in den Karten nicht noch einmal vor.
+
+Auch Stufe 3 übernimmt keine alte Karte. Langzeitschäden des Rauchens und Impfstoffarten bleiben bei `nt-mittelschule-8`, die Vorbeugung in der Jugend bei `biologie-gymnasium-10`, die W-Fragen beim Notruf bei `hsu-grundschule-4`. Die neuen Karten fragen, was Erwachsene entscheiden: die nächste lange Einheit, die Pause nach einem Infekt, die Uhrzeit bei Hitze, den FAST-Test, Messort und Grenzwert beim Blutdruck, absolute und relative Zahlen. Altersgrenzen von Früherkennung und Impfungen stehen auf keiner Karte, weil sie sich ändern.

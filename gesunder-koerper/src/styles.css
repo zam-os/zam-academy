@@ -371,6 +371,14 @@ main {
   --stage-hue: 288;
 }
 
+[data-lb="5"] {
+  --stage-hue: 42;
+}
+
+[data-lb="6"] {
+  --stage-hue: 188;
+}
+
 [data-lb] {
   --accent: hsl(var(--stage-hue) 74% 27%);
   --accent-soft: hsl(var(--stage-hue) 52% 93%);
@@ -912,6 +920,12 @@ dialog.app-dialog h1 {
 
 .lab-span-full {
   grid-column: 1 / -1;
+}
+
+/* A question that is not asked yet takes no room. */
+.lab-steps > :empty,
+.lab-steps:not(:has(fieldset)) {
+  display: none;
 }
 
 /* Radio or checkbox group whose option texts stay fully readable on small screens */

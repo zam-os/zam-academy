@@ -3,6 +3,35 @@ import { findRef } from "../src/curriculum";
 import { type AllLabStates, bindLab, initialLabStates, LAB_REFS, labHtml, liveSlotUpdater } from "../src/labs";
 import type { LabKind } from "../src/model/types";
 import { changeGuide, evaluateGuide, type GuideDef, guideInitial, isSolved } from "../src/models/guide";
+import {
+  ACTIONS,
+  changeLoad,
+  DAY_KEYS,
+  evaluateLoad,
+  KM_MAX,
+  kmOf,
+  LOAD_INITIAL,
+  LOAD_WEEKS,
+  type LoadAction,
+  type LoadState,
+} from "../src/models/load-lab";
+import {
+  AGE_MAX,
+  AGE_MIN,
+  changeCompass,
+  choiceOptions,
+  COMPASS_INITIAL,
+  COMPASS_PERSONS,
+  type CompassKey,
+  type CompassState,
+  concerns,
+  DECISIONS,
+  evaluateCompass,
+  isOpen,
+  offerById,
+  OFFERS,
+  OFFERS_CHECKED,
+} from "../src/models/screening-lab";
 import { SLEEP_GUIDE } from "../src/models/sleep-guide-lab";
 import {
   AIDS,
@@ -492,6 +521,403 @@ describe("Hauptlabor 2b: Wochen-Bewegungsbudget", () => {
   });
 });
 
+const loadState = (weekId: string, ...days: readonly string[]): LoadState =>
+  ({ ...LOAD_INITIAL, weekId, ...Object.fromEntries(DAY_KEYS.map((k, i) => [k, days[i] ?? ""])) }) as LoadState;
+
+/** Accepted actions per day of the four weeks, pinned: a changed verdict must be a decision, not an accident. */
+const LOAD_SOLUTIONS: Readonly<Record<string, readonly (readonly LoadAction[])[]>> = {
+  increase: [["train"], ["pause"], ["easier"], ["doctor"]],
+  infection: [["pause"], ["pause"], ["pause"], ["easier"]],
+  heart: [["train"], ["doctor", "call-112"], ["doctor"], ["call-112"]],
+  heat: [["train"], ["move", "pause"], ["pause"], ["call-112"]],
+};
+
+describe("Hauptlabor 5: Belastungs-, Infekt- & Hitze-Planer", () => {
+  const allDays = LOAD_WEEKS.flatMap((w) => w.days.map((day, i) => ({ week: w, day, i, at: `${w.id} ${i}` })));
+
+  it("starts open: nothing chosen, no bar, no verdict and no goal", () => {
+    for (const w of LOAD_WEEKS) {
+      const ev = evaluateLoad(loadState(w.id));
+      expect([ev.pill, ev.statusLevel, ev.notes.length]).toEqual(["noch offen", "caution", 0]);
+      expect(doneGoals(ev.goals)).toEqual([]);
+      const html = labWith("load-planner", { load: loadState(w.id) });
+      expect(html).not.toContain("data-run=");
+      expect(html.match(/data-verdict="open"/g)).toHaveLength(4);
+      expect(html.match(/<option value="" selected>Bitte wählen/g)).toHaveLength(4);
+      expect(html).toContain("0 / 3 erreicht");
+    }
+  });
+
+  it("judges all 5 184 plans consistently and solves a week with the pinned days only", () => {
+    let plans = 0;
+    let solved = 0;
+    for (const w of LOAD_WEEKS) {
+      for (let code = 0; code < 6 ** 4; code++) {
+        const chosen = DAY_KEYS.map((_, i) => ACTIONS[Math.floor(code / 6 ** i) % 6]!.id);
+        const ev = evaluateLoad(loadState(w.id, ...chosen));
+        plans++;
+        const ok = chosen.every((a, i) => LOAD_SOLUTIONS[w.id]![i]!.includes(a));
+        const verdicts = chosen.map((a, i) => w.days[i]!.answers[a].verdict);
+        const level = ok ? "ok" : verdicts.includes("hazard") ? "hazard" : "caution";
+        if (ev.solvedNow !== ok || ev.statusLevel !== level || ev.notes.length !== 4) expect([w.id, chosen, ev]).toBe("consistent");
+        if (ok) solved++;
+      }
+    }
+    expect([plans, solved]).toEqual([5184, 1 + 1 + 2 + 2]);
+  });
+
+  it("never ends a day with fever with training", () => {
+    const fever = allDays.filter(({ day }) => day.fever);
+    expect(fever).toHaveLength(1);
+    for (const { day, at } of fever) {
+      expect(day.text, at).toMatch(/Fieber/);
+      for (const a of ["train", "easier", "move"] as const) expect(day.answers[a].verdict, `${at} ${a}`).toBe("hazard");
+      expect(day.answers.pause.verdict).toBe("right");
+    }
+    // Every text that reports fever above 38 °C carries the mark, so a new day cannot slip past the rule.
+    for (const { day } of allDays) if (/3[89],\d °C/.test(day.text)) expect(day.fever).toBe(true);
+  });
+
+  it("lets no plan and no number of days solve shortness of breath, chest pain or a stumbling heart after an infection", () => {
+    const heart = allDays.filter(({ day }) => day.heartSigns);
+    expect(heart).toHaveLength(3);
+    for (const { day, at } of heart) {
+      for (const a of ["train", "easier", "move"] as const) expect(day.answers[a].verdict, `${at} ${a}`).toBe("hazard");
+      expect(day.answers.pause.verdict, at).not.toBe("right");
+    }
+    // At rest it is the 112 and nothing else, not even the practice on the same day.
+    const atRest = heart.find(({ day }) => /Sofa/.test(day.text))!;
+    for (const { id } of ACTIONS) expect(atRest.day.answers[id].verdict, id).toBe(id === "call-112" ? "right" : "hazard");
+    // The day without complaints still needs the examination.
+    expect(heart[1]!.day.answers.easier.text).toMatch(/keine Zahl von Tagen/);
+  });
+
+  it("never calls the noon session right while a heat warning is on, and a heatstroke is solved by the 112 only", () => {
+    const heat = allDays.filter(({ day }) => day.heatWarning);
+    expect(heat).toHaveLength(3);
+    for (const { day, at } of heat) for (const a of ["train", "easier"] as const) expect(day.answers[a].verdict, `${at} ${a}`).not.toBe("right");
+    const stroke = heat.at(-1)!.day;
+    for (const { id } of ACTIONS) expect(stroke.answers[id].verdict, id).toBe(id === "call-112" ? "right" : "hazard");
+    // Calling the 112 is never marked as dangerous.
+    for (const { day, at } of allDays) expect(day.answers["call-112"].verdict, at).not.toBe("hazard");
+  });
+
+  it("names periods as expert recommendations and own rules as rules of this course", () => {
+    const [, , first, start] = LOAD_WEEKS.find((w) => w.id === "infection")!.days;
+    expect(first.answers.train.text).toContain("fachliche Empfehlung");
+    expect(first.answers.easier.text).toContain("fachliche Empfehlung");
+    expect(start.easyKm).toBe(start.km / 2);
+    const html = labHtml("load-planner", initialLabStates());
+    expect(html).toMatch(/fachliche Empfehlungen und keine Messwerte/);
+    expect(html).toMatch(/Faustregeln dieses Kurses/);
+    // The long run ends at a tenth more than the longest of the last 30 days.
+    const { longestKm, days } = LOAD_WEEKS[0]!;
+    expect(days[2].easyKm).toBeCloseTo(longestKm! * 1.1, 6);
+    expect(days[2].km).toBeGreaterThan(longestKm! * 1.1);
+    // The line says "10 % mehr", so it stands at 11 km.
+    expect([...html.matchAll(/data-limit="([\d.]+)"/g)].map((m) => Number(m[1]))).toEqual([10, 11]);
+    expect(html).toContain(">10 % mehr: 11 km<");
+  });
+
+  it("draws every distance to one scale and gives each day its own feedback", () => {
+    for (const { week: w, day, i, at } of allDays) {
+      expect(day.km, at).toBeLessThanOrEqual(KM_MAX);
+      expect(day.lines.length, at).toBeLessThanOrEqual(4);
+      for (const line of day.lines) expect(line.length, line).toBeLessThanOrEqual(15);
+      expect(day.text, at).toContain(`${day.km} km`);
+      expect(new Set(ACTIONS.map((a) => day.answers[a.id].text)).size, at).toBeGreaterThanOrEqual(5);
+      for (const { id } of ACTIONS) {
+        const chosen = DAY_KEYS.map((_, k) => (k === i ? id : ""));
+        const html = labWith("load-planner", { load: loadState(w.id, ...chosen) });
+        const km = kmOf(day, id);
+        const bar = /data-run="([\d.]+)"[^>]* height="([\d.]+)"/.exec(html);
+        if (km) expect([Number(bar![1]), Number(bar![2])], `${at} ${id}`).toEqual([km, Number((km * 9.4).toFixed(1))]);
+        else expect(bar, `${at} ${id}`).toBeNull();
+        expect(html).toContain(esc(`${["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"][day.weekday]}: ${day.answers[id].text}`));
+      }
+    }
+    for (const a of ACTIONS) expect(a.short.length, a.short).toBeLessThanOrEqual(12);
+    for (const w of LOAD_WEEKS) expect(w.days.map((d) => d.weekday)).toEqual([...new Set(w.days.map((d) => d.weekday))].sort());
+  });
+
+  it("starts a new week empty, keeps solved weeks and reaches each goal", () => {
+    let state: LoadState = LOAD_INITIAL;
+    const reached: string[][] = [];
+    for (const w of LOAD_WEEKS) {
+      state = changeLoad(state, "weekId", w.id);
+      expect(DAY_KEYS.map((k) => state[k])).toEqual(["", "", "", ""]);
+      DAY_KEYS.forEach((k, i) => (state = changeLoad(state, k, LOAD_SOLUTIONS[w.id]![i]![0]!)));
+      reached.push(doneGoals(evaluateLoad(state).goals));
+    }
+    expect(reached).toEqual([["lp-increase"], ["lp-increase"], ["lp-increase", "lp-infection"], ["lp-increase", "lp-infection", "lp-heat"]]);
+    expect(labWith("load-planner", { load: state }).match(/data-done="true"/g)).toHaveLength(4);
+    // One of the two infection weeks alone is not enough.
+    for (const id of ["infection", "heart"]) expect(doneGoals(evaluateLoad({ ...LOAD_INITIAL, solved: [id] }).goals)).toEqual([]);
+  });
+
+  it("names the day that is wrong, and only that one", () => {
+    expect(evaluateLoad(loadState("infection", "easier")).summary).toBe("Gefährlich: Mo. Dieser Tag braucht eine andere Entscheidung.");
+    expect(evaluateLoad(loadState("infection", "train", "train", "train")).summary).toBe("Gefährlich: Mo und Mi. Diese Tage brauchen eine andere Entscheidung.");
+    expect(evaluateLoad(loadState("infection", "pause", "", "train")).summary).toBe("Noch nicht die beste Wahl: Fr.");
+    expect(evaluateLoad(loadState("infection", "pause")).summary).toBe("Bis hierhin passt alles. 3 Tage sind noch offen.");
+    expect(evaluateLoad(loadState("infection", "pause", "pause", "pause")).summary).toBe("Bis hierhin passt alles. Ein Tag ist noch offen.");
+  });
+});
+
+const compass = (personId: string, ...steps: readonly (readonly [CompassKey, string])[]): CompassState =>
+  steps.reduce((s, [key, value]) => changeCompass(s, key, value), changeCompass(COMPASS_INITIAL, "personId", personId));
+
+describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
+  it("starts open: no answer, no lit offer and no goal", () => {
+    for (const p of COMPASS_PERSONS) {
+      const ev = evaluateCompass(compass(p.id));
+      expect([ev.pill, ev.statusLevel, ev.notes.length]).toEqual(["noch offen", "caution", 0]);
+      expect(doneGoals(ev.goals)).toEqual([]);
+      const html = labWith("screening-compass", { compass: compass(p.id) });
+      // The picture shows the ranges, but not which of them fit: that is the first question.
+      expect(html.match(/data-open="hidden"/g)).toHaveLength(OFFERS.length);
+      expect(html).not.toMatch(/data-open="true"/);
+      expect(html).not.toMatch(/data-sc="(offer|benefit|harm|decision)" checked/);
+      expect(html).toContain("0 / 3 erreicht");
+    }
+  });
+
+  it("offers exactly one open choice per person, and the numbers belong to it", () => {
+    for (const p of COMPASS_PERSONS) {
+      const open = p.choices.filter((id) => isOpen(offerById(id), p));
+      expect(open, p.id).toEqual([p.offerId]);
+      expect(choiceOptions(p).every((x) => x.label)).toBe(true);
+      for (const id of p.choices) {
+        const ev = evaluateCompass(compass(p.id, ["offer", id]));
+        expect(ev.offerRight, `${p.id} ${id}`).toBe(id === p.offerId);
+        expect(ev.statusLevel).toBe("caution");
+      }
+    }
+    // The right answer stands on every place at least once.
+    expect(new Set(COMPASS_PERSONS.map((p) => p.choices.indexOf(p.offerId)))).toEqual(new Set([0, 1, 2]));
+  });
+
+  it("takes every age limit from one table with a source and a date", () => {
+    const rows = OFFERS.map((x) => `${x.id} ${x.sex ?? "-"} ${x.from}-${x.to ?? ""} ${x.ref}`);
+    expect(rows).toMatchInlineSnapshot(`
+      [
+        "check-once - 18-34 gba-check-up",
+        "check-regular - 35- gba-check-up",
+        "aorta m 65- gba-check-up",
+        "cervix-pap f 20-34 gba-zervix",
+        "cervix-co f 35- gba-zervix",
+        "skin - 35- kid-hautkrebs",
+        "prostate m 45- kid-prostata",
+        "bowel - 50- gba-darm-frauen",
+        "breast-touch f 30- gbund-krebsfrueherkennung",
+        "breast f 50-75 gbund-krebsfrueherkennung",
+        "lung - 50-75 gba-lunge",
+        "td - 18- rki-impfkalender",
+        "flu - 60- rki-impfkalender",
+        "pneumo - 60- rki-impfkalender",
+        "zoster - 60- rki-impfkalender",
+        "rsv - 75- rki-impfkalender",
+        "covid - 75- rki-epid-28-2026",
+      ]
+    `);
+    expect(OFFERS_CHECKED).toMatch(/^\d{2}\.\d{2}\.20\d{2}$/);
+    for (const x of OFFERS) {
+      expect(findRef(x.ref), x.id).toBeDefined();
+      expect(x.from).toBeGreaterThanOrEqual(AGE_MIN);
+      expect(x.from).toBeLessThan(x.to ?? AGE_MAX);
+    }
+    expect(labHtml("screening-compass", initialLabStates())).toContain(`Stand ${OFFERS_CHECKED}`);
+    // No age limit hides in the texts of the persons; the feedback takes it from the table.
+    for (const p of COMPASS_PERSONS) expect(JSON.stringify([p.text, p.benefit, p.harm])).not.toMatch(/\bab \d\d\b/);
+  });
+
+  it("follows age, sex and smoking when it lights up the offers", () => {
+    const open = Object.fromEntries(COMPASS_PERSONS.map((p) => [p.id, evaluateCompass(compass(p.id)).open.map((x) => x.id)]));
+    expect(open).toMatchInlineSnapshot(`
+      {
+        "man47": [
+          "check-regular",
+          "skin",
+          "prostate",
+          "td",
+        ],
+        "man66": [
+          "check-regular",
+          "aorta",
+          "skin",
+          "prostate",
+          "bowel",
+          "lung",
+          "td",
+          "flu",
+          "pneumo",
+          "zoster",
+        ],
+        "woman29": [
+          "check-once",
+          "cervix-pap",
+          "td",
+        ],
+        "woman52": [
+          "check-regular",
+          "cervix-co",
+          "skin",
+          "bowel",
+          "breast-touch",
+          "breast",
+          "td",
+        ],
+      }
+    `);
+    for (const p of COMPASS_PERSONS) {
+      const html = labWith("screening-compass", { compass: compass(p.id, ["offer", p.offerId]) });
+      expect(html.match(/data-open="true"/g), p.id).toHaveLength(open[p.id]!.length);
+      for (const x of OFFERS) if (x.sex && x.sex !== p.sex) expect(concerns(x, p), `${p.id} ${x.id}`).toBe(false);
+    }
+  });
+
+  it("draws the dots that the right answer counts", () => {
+    for (const p of COMPASS_PERSONS) {
+      for (const view of ["benefit", "harm"] as const) {
+        const reading = p[view];
+        expect(reading.options.filter((x) => x.right), `${p.id} ${view}`).toHaveLength(1);
+        const html = labWith("screening-compass", { compass: compass(p.id, ["offer", p.offerId], ["view", view]) });
+        const drawn = [...html.matchAll(/data-dots="(\d+)"/g)].map((m) => Number(m[1]));
+        expect(drawn).toEqual(reading.dots.map((x) => x.count));
+        for (const x of reading.dots) expect(x.label.replace(/(\d) (\d{3})/, "$1$2")).toContain(String(x.count));
+        // Each path draws one dot per person: the lengths of its rows add up to the count.
+        for (const [, count, d] of html.matchAll(/data-dots="(\d+)"[^>]* d="([^"]+)"/g)) {
+          const dots = [...d!.matchAll(/h([\d.]+)/g)].reduce((n, m) => n + Math.round((Number(m[1]) - 0.05) / 2.9) + 1, 0);
+          expect(dots, `${p.id} ${view}`).toBe(Number(count));
+        }
+      }
+    }
+    const dots = (id: string, view: "benefit" | "harm") => COMPASS_PERSONS.find((p) => p.id === id)![view].dots.map((x) => x.count);
+    // Leaflets of the G-BA, per 1 000 and here times ten: 12 and fewer than 1; 24 and 16 to 21; 29 and 23.
+    expect(dots("woman29", "benefit")).toEqual([110, 10]);
+    expect(dots("woman29", "harm")).toEqual([1100, 100]);
+    expect(dots("woman52", "benefit")).toEqual([30, 50, 160]);
+    expect(dots("woman52", "harm")).toEqual([110, 40]);
+    expect(dots("man66", "benefit")).toEqual([60, 230]);
+    expect(dots("man66", "harm")).toEqual([1940, 140]);
+    // The first CT of 1 000: 220 conspicuous, 194 cleared by a second examination, 26 biopsies, 14 of them without cancer.
+    expect([(220 - 26) * 10, (26 - 12) * 10, (194 + 14) * 10]).toEqual([1940, 140, 2080]);
+    expect(COMPASS_PERSONS.find((p) => p.id === "man66")!.harm.options.find((o) => o.right)!.label).toBe("etwa 2 080");
+    expect(labWith("screening-compass", { compass: compass("man66", ["offer", "lung"], ["view", "harm"]) })).toContain("beim ersten Termin");
+    // Check-ups: 21 535 deaths among 233 298 people, the same in both groups; harm was hardly counted.
+    expect(Math.round((21535 / 233298) * 1000) * 10).toBe(920);
+    expect([dots("man47", "benefit"), dots("man47", "harm")]).toEqual([[920], []]);
+    expect(labWith("screening-compass", { compass: compass("man47", ["offer", "check-regular"], ["view", "harm"]) })).toContain("keine verlässliche Zahl</text>");
+  });
+
+  it("never says 'du musst' and treats leaving it out like taking part", () => {
+    const texts = [
+      ...DECISIONS.flatMap((d) => [d.label, d.text]),
+      ...COMPASS_PERSONS.flatMap((p) => [p.text, p.basis, ...[p.benefit, p.harm].flatMap((x) => [x.question, x.caption, ...x.options.flatMap((o) => [o.label, o.text])])]),
+    ];
+    for (const p of COMPASS_PERSONS) for (const id of p.choices) texts.push(...evaluateCompass(compass(p.id, ["offer", id])).notes);
+    for (const text of texts) expect(text).not.toMatch(/\b(musst|muss|solltest|sollte|unbedingt|falsche Entscheidung)\b/i);
+    for (const p of COMPASS_PERSONS) {
+      const levels = DECISIONS.map(({ id }) => {
+        const ev = evaluateCompass(compass(p.id, ["offer", p.offerId], ["benefit", "right"], ["harm", "right"], ["decision", id]));
+        return [ev.statusLevel, ev.pill, ev.summary, ev.informed];
+      });
+      expect(levels).toEqual([levels[0], levels[0], levels[0]]);
+      expect(levels[0]![0]).toBe("ok");
+    }
+  });
+
+  it("counts a decision as informed only after both numbers were read", () => {
+    const early = evaluateCompass(compass("woman52", ["offer", "breast"], ["decision", "skip"]));
+    expect([early.informed, early.statusLevel]).toEqual([false, "caution"]);
+    expect(early.summary).toMatch(/^So darf man entscheiden/);
+    for (const wrong of ["without", "with"]) {
+      const ev = evaluateCompass(compass("woman52", ["offer", "breast"], ["benefit", wrong], ["harm", "right"], ["decision", "join"]));
+      expect([ev.informed, ev.pill]).toEqual([false, "noch nicht"]);
+      expect(ev.summary).toMatch(/Nutzen/);
+    }
+    const harm = evaluateCompass(compass("woman52", ["offer", "breast"], ["benefit", "right"], ["harm", "small"]));
+    expect(harm.summary).toMatch(/Nachteilen stimmt noch nicht/);
+    // A decision made before the second number was right is asked again and does not count, in whatever order.
+    for (const steps of [
+      [["offer", "breast"], ["decision", "join"], ["benefit", "right"], ["harm", "right"]],
+      [["offer", "breast"], ["benefit", "right"], ["decision", "join"], ["harm", "right"]],
+    ] as const) {
+      const state = compass("woman52", ...steps);
+      expect([state.decision, state.decided]).toEqual(["", []]);
+      expect(evaluateCompass(state).summary).toBe("Beide Zahlen stimmen. Jetzt kommt die Entscheidung, und jede ist erlaubt.");
+      expect(changeCompass(state, "decision", "join").decided).toEqual(["woman52:join"]);
+    }
+  });
+
+  it("does not name the open offer before the first question is answered", () => {
+    for (const p of COMPASS_PERSONS) {
+      const wrong = p.choices.find((id) => id !== p.offerId)!;
+      for (const state of [compass(p.id), compass(p.id, ["offer", wrong])]) {
+        const { slots } = splitLab(labWith("screening-compass", { compass: state }));
+        expect(slots.svg).not.toContain(esc(p.examName));
+        expect(slots.svg).not.toMatch(/data-dots|data-tone/);
+        expect(slots.svg).toContain("Finde zuerst bei Frage 1 ein Angebot, das offensteht.");
+        expect([slots.view, slots.reading, slots.decision]).toEqual(["", "", ""]);
+        expect(slots.basis).not.toMatch(/Merkblatt|Entscheidungshilfe|Krogsbøll/);
+      }
+      const found = compass(p.id, ["offer", p.offerId]);
+      const { slots } = splitLab(labWith("screening-compass", { compass: found }));
+      expect(slots.svg).toContain(`${esc(p.examName)}: Nutzen`);
+      for (const name of ["view", "reading", "decision"]) expect(slots[name], name).toContain("<fieldset");
+      // What was found stays open, also after a wrong click and after coming back.
+      expect(evaluateCompass(changeCompass(found, "offer", wrong)).unlocked).toBe(true);
+      expect(evaluateCompass(changeCompass(found, "personId", p.id)).unlocked).toBe(true);
+    }
+  });
+
+  it("explains a wrong offer by age only where the age is the reason", () => {
+    for (const p of COMPASS_PERSONS) {
+      for (const id of p.choices.filter((x) => x !== p.offerId)) {
+        const offer = offerById(id);
+        const { summary } = evaluateCompass(compass(p.id, ["offer", id]));
+        const crosses = p.age >= offer.from && p.age <= (offer.to ?? Infinity);
+        if (crosses) expect(summary, `${p.id} ${id}`).toMatch(/Das Alter allein reicht nicht/);
+        if (concerns(offer, p)) expect(summary, `${p.id} ${id}`).toMatch(/welche Balken die Alterslinie kreuzen/);
+      }
+    }
+  });
+
+  it("draws the line of the age on the scale of the bars and marks nothing before the answer", () => {
+    for (const p of COMPASS_PERSONS) {
+      const { slots } = splitLab(labWith("screening-compass", { compass: compass(p.id) }));
+      const x = (from: number) => Number(new RegExp(`data-from="${from}" data-to="\\d*" x="([\\d.]+)"`).exec(slots.offers!)![1]);
+      const perYear = (x(75) - x(18)) / (75 - 18);
+      const line = Number(/data-age="\d+" x1="([\d.]+)"/.exec(slots.offers!)![1]);
+      // Somebody of 29 stands in the middle of the year from 29 to 30.
+      expect(line, p.id).toBeCloseTo(x(18) + (p.age + 0.5 - 18) * perYear, 0);
+      expect(slots.offers).not.toMatch(/<circle cx="[\d.]+" cy="[\d.]+" r="6" fill="var\(--success\)"/);
+      expect(slots.offers).not.toMatch(/data-offer="[^"]+"[^>]*>\s*<text[^>]*class="svg-small-strong"/);
+      const after = splitLab(labWith("screening-compass", { compass: compass(p.id, ["offer", p.offerId]) })).slots.offers!;
+      expect(after.match(/<circle cx="[\d.]+" cy="[\d.]+" r="6" fill="var\(--success\)"/g)).toHaveLength(evaluateCompass(compass(p.id)).open.length);
+    }
+  });
+
+  it("reaches each goal, and starts a new person with empty answers", () => {
+    let state: CompassState = COMPASS_INITIAL;
+    const reached: string[][] = [];
+    for (const p of COMPASS_PERSONS) {
+      state = changeCompass(state, "personId", p.id);
+      expect([state.offer, state.view, state.benefit, state.harm, state.decision]).toEqual(["", "benefit", "", "", ""]);
+      state = changeCompass(state, "offer", p.offerId);
+      reached.push(doneGoals(evaluateCompass(state).goals));
+    }
+    expect(reached).toEqual([[], [], [], ["sc-open"]]);
+    const read = [["benefit", "right"], ["harm", "right"]] as const;
+    const one = compass("woman29", ...read);
+    expect(doneGoals(evaluateCompass(one).goals)).toEqual([]);
+    expect(doneGoals(evaluateCompass(read.reduce((s, [k, v]) => changeCompass(s, k, v), changeCompass(one, "personId", "man66"))).goals)).toEqual(["sc-read"]);
+    expect(doneGoals(evaluateCompass(compass("woman29", ...read, ["decision", "join"])).goals)).toEqual([]);
+    expect(doneGoals(evaluateCompass(compass("woman29", ...read, ["decision", "join"], ["decision", "skip"])).goals)).toEqual(["sc-decide"]);
+    expect(doneGoals(evaluateCompass(compass("woman29", ["decision", "join"], ["decision", "skip"], ...read)).goals)).toEqual([]);
+  });
+});
+
 /** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
 function splitLab(html: string): { slots: Record<string, string>; frame: string } {
   const slots: Record<string, string> = {};
@@ -535,7 +961,7 @@ const narrowRows = (html: string): Record<string, string> =>
 /** The day texts of the week sliders live inside a slot of their own; the slot around them follows the person only. */
 const withoutDayTexts = (html: string) => html.replace(/(data-wb-live="b\d">)[^<]*/g, "$1");
 
-/** Inputs for every kind of control in the six labs: selector, new value. */
+/** Inputs for every kind of control in the eight labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "sleep-model": [
     ['[data-sm="nap"][value="long"]', true],
@@ -600,6 +1026,27 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-lv="aid"][value="split"]', true],
     ['[data-lv="cm"]', "30"],
     ['[data-lv="kg"]', "20"],
+  ],
+  "load-planner": [
+    ['[data-lp="d0"]', "train"],
+    ['[data-lp="d3"]', "easier"],
+    ['[data-lp="d3"]', "doctor"],
+    ['[data-lp="weekId"][value="heat"]', true],
+    ['[data-lp="d1"]', "move"],
+    ['[data-lp="d1"]', "pause"],
+    ['[data-lp="weekId"][value="increase"]', true],
+  ],
+  "screening-compass": [
+    ['[data-sc="offer"][value="skin"]', true],
+    ['[data-sc="offer"][value="cervix-pap"]', true],
+    ['[data-sc="benefit"][value="right"]', true],
+    ['[data-sc="view"][value="harm"]', true],
+    ['[data-sc="harm"][value="right"]', true],
+    ['[data-sc="decision"][value="join"]', true],
+    ['[data-sc="view"][value="benefit"]', true],
+    ['[data-sc="personId"][value="man66"]', true],
+    ['[data-sc="offer"][value="lung"]', true],
+    ['[data-sc="view"][value="harm"]', true],
   ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
@@ -1059,12 +1506,12 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
       expect(html.match(/role="status"/g), kind).toHaveLength(1);
-      expect(html, kind).toMatch(/<div data-(sm|sg|wg|wb|sp|lv)-live="status" role="status">/);
+      expect(html, kind).toMatch(/<div data-(sm|sg|wg|wb|sp|lv|lp|sc)-live="status" role="status">/);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all six labs, never the panel", () => {
+  it("changes only slot contents on every input in all eight labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -1084,7 +1531,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
         // The updated slots equal a full render, and nothing outside the slots would have needed one.
         for (const [name, content] of Object.entries(fresh.slots)) {
           // Radio buttons and sliders inside a slot keep their own state.
-          const shown = (html: string) => (name === "choices" ? withoutDayTexts(withoutControlState(html)) : html);
+          const shown = (html: string) => (["choices", "reading", "view", "decision"].includes(name) ? withoutDayTexts(withoutControlState(html)) : html);
           expect(shown(slot(name).innerHTML), `${at} ${name}`).toBe(shown(content));
           // Unchanged content is not written again: no repeated announcement, no lost focus.
           const changed = shown(content) !== shown(before[name]!);
@@ -1112,7 +1559,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(sm|sg|wg|wb|sp|lv)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(sm|sg|wg|wb|sp|lv|lp|sc)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -1182,6 +1629,23 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
         "Jetzt": "196 N · 0,30 m = 59 Nm",
       }
     `);
+    expect(narrowRows(labWith("load-planner", { load: loadState("increase", "train", "pause", "easier") }))).toEqual({
+      Di: "wie geplant, 6 km",
+      Do: "Pause, 0 km",
+      Sa: "kürzer, 11 km",
+      So: "noch offen",
+    });
+    expect(narrowRows(labWith("screening-compass", { compass: compass("man66", ["offer", "lung"], ["view", "harm"]) }))).toMatchObject({
+      Untersuchung: "Niedrigdosis-CT der Lunge",
+      Nachteile: "1 940: auffällig, nach zweiter Untersuchung Entwarnung; 140: Gewebe entnommen, kein Krebs",
+      Grundlage: COMPASS_PERSONS[3]!.harm.basis,
+      "Lunge · stark geraucht": "50 bis 75, jährlich, CT · steht offen",
+      "Mammographie · Frauen": "50 bis 75, alle zwei Jahre",
+    });
+    // The picture of the ages is too small to read on a phone, so its rows stand below it, without giving the answer.
+    const ages = splitLab(labWith("screening-compass", { compass: compass("man66") })).slots.offers!;
+    expect(ages.match(/<dt>/g)).toHaveLength(OFFERS.length);
+    expect(ages).not.toContain("· steht offen");
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 
@@ -1194,6 +1658,11 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       for (const text of [p.text, p.breakText]) expect(html).toContain(esc(text));
     }
     for (const c of LEVER_CASES) expect(labWith("lever-bench", { lever: changeLever(LEVER_INITIAL, "caseId", c.id) })).toContain(esc(c.text));
+    for (const w of LOAD_WEEKS) {
+      const html = labWith("load-planner", { load: changeLoad(LOAD_INITIAL, "weekId", w.id) });
+      for (const text of [w.text, ...w.days.map((d) => d.text)]) expect(html).toContain(esc(text));
+    }
+    for (const p of COMPASS_PERSONS) expect(labWith("screening-compass", { compass: compass(p.id) })).toContain(esc(p.text));
   });
 
   it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {
