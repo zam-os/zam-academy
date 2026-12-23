@@ -13,7 +13,7 @@ export const SAFETY = {
   },
   headFall: {
     title: "Sturz mit Stoß auf den Kopf",
-    body: `${R.notruf} bei Bewusstlosigkeit, auch kurzer, bei Gedächtnislücken, stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, Benommenheit, Verwirrtheit, Unruhe oder ungewohntem Verhalten, Seh- oder Sprechstörung, ungleich großen Pupillen, Krampfanfall, Blut oder Flüssigkeit aus Ohr oder Nase und bei einer stark blutenden Kopfwunde. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über ${R.bereitschaft}. Ältere Menschen sollten nach dem Stoß 24 Stunden lang nicht allein sein, denn Zeichen können verzögert kommen.`,
+    body: `${R.notruf} bei Bewusstlosigkeit, auch kurzer, bei Gedächtnislücken, stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, starker Müdigkeit, Benommenheit, Verwirrtheit, Unruhe oder ungewohntem Verhalten, Seh- oder Sprechstörung, ungleich großen Pupillen, Krampfanfall, Blut oder Flüssigkeit aus Ohr oder Nase und bei einer stark blutenden Kopfwunde. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über ${R.bereitschaft}. Ältere Menschen sollten nach dem Stoß 24 Stunden lang nicht allein sein, denn Zeichen können verzögert kommen.`,
     refs: ["iqwig-kopf", "hirnstiftung-kopf", "patientenservice"],
   },
   lifeWeary: {

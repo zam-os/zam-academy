@@ -231,7 +231,7 @@ describe("safety and honesty of the content", () => {
     expect(ALL_SAFETY).toHaveLength(9);
     const [sudden, head, weary, losing, call, medicines, driving, restraint, onCall] = ALL_SAFETY.map((n) => `${n.title}\n${n.body}`) as [string, string, string, string, string, string, string, string, string];
     expectInOrder(sudden, ["verwirrt, teilnahmslos oder nicht weckbar: 112", "einseitiger Schwäche", "Mundwinkel", "auch, wenn es wieder vergeht", "prüf die Atmung", "Leitstelle", "bleib bei ihr", "Uhrzeit", "Medikamentenliste"]);
-    expectInOrder(head, ["Kopf", "112 bei Bewusstlosigkeit", "auch kurzer", "Gedächtnislücken", "Erbrechen", "Benommenheit", "ungewohntem Verhalten", "Pupillen", "Krampfanfall", "Ohr oder Nase", "blutenden Kopfwunde", "Blutverdünner", "gleich ärztlichen Rat", "116 117", "24 Stunden"]);
+    expectInOrder(head, ["Kopf", "112 bei Bewusstlosigkeit", "auch kurzer", "Gedächtnislücken", "Erbrechen", "starker Müdigkeit", "Benommenheit", "ungewohntem Verhalten", "Pupillen", "Krampfanfall", "Ohr oder Nase", "blutenden Kopfwunde", "Blutverdünner", "gleich ärztlichen Rat", "116 117", "24 Stunden"]);
     expectInOrder(weary, ["Nimm es ernst", "frag ruhig nach", "unsicher bist: 112", "nicht allein", "Termin", "116 117", "0800 1110111", "0800 1110222", "116 123", "dir selbst"]);
     expectInOrder(losing, ["Verlass kurz den Raum, wenn die Person allein sein kann", "auf Abstand", "auch du selbst: 112 oder 110", "030 20 17 91 31", "Montag bis Donnerstag", "zu allen anderen Zeiten die TelefonSeelsorge"]);
     expectInOrder(call, ["auflegen", "bekannten Nummer", "übergib nie Geld", "110", "sofort die 110 und die Bank", "116 116"]);
