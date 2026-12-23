@@ -225,9 +225,9 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · FAMILIE &amp; FÜRSORGE</span>
         <h1>Fürsorge für alternde Eltern</h1>
-        <p>Deine Eltern werden älter, und du fragst dich, was normal ist, was in die Praxis gehört und wann du sofort Hilfe holst? Hier lernst du, Veränderungen am Tempo zu erkennen, brauchbar zu beobachten und nach dem Hören, dem Sehen und der Stimmung zu fragen. Danach ordnest du mit deinen Eltern, wer entscheiden darf, was gewünscht ist und was in die Notfallmappe gehört, und ihr übt, bei Betrugsanrufen aufzulegen.</p>
+        <p>Deine Eltern werden älter, und du fragst dich, was normal ist, was in die Praxis gehört und wann du sofort Hilfe holst? Hier lernst du, Veränderungen am Tempo zu erkennen, brauchbar zu beobachten und nach dem Hören, dem Sehen und der Stimmung zu fragen. Du übst Gespräche, in denen deine Eltern selbst entscheiden. Danach ordnet ihr Vollmacht, Wünsche und Notfallmappe und findet durch das Pflegesystem: Pflegegrad, Leistungen, Beruf und Krankenhaus.</p>
         <p>Alex und Sam mit Gerda, 79, Kim mit Walter, 84, Toni mit Ayşe und Mehmet und Renate mit Tante Hilde, 91, begleiten dich durch ${LESSONS.length} Lektionen und ${LAB_COUNT} Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
-        <p class="small">Die Lernbereiche 2, 4, 5 und 6 folgen: gut miteinander reden, das Pflegesystem nutzen, sicher zu Hause leben, eigene Grenzen und Abschied.</p>
+        <p class="small">Die Lernbereiche 5 und 6 folgen: sicher zu Hause leben, eigene Grenzen und Abschied.</p>
         <div class="self-actions hero-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>

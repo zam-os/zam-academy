@@ -1,10 +1,10 @@
 # Fürsorge für alternde Eltern (`alternde-eltern`)
 
-Lernpfad für Erwachsene im **Weltwissen** (Fach `alternde-eltern`), Stufe 1 (`v0.0`). Grundlage ist das wissenschaftliche Konzept in [docs/plans/2026-12-23-alternde-eltern-konzept.md](../docs/plans/2026-12-23-alternde-eltern-konzept.md), die Quellenprüfung steht in [docs/alternde-eltern-quellen.md](../docs/alternde-eltern-quellen.md).
+Lernpfad für Erwachsene im **Weltwissen** (Fach `alternde-eltern`), Stufe 2 (`v0.1`). Grundlage ist das wissenschaftliche Konzept in [docs/plans/2026-12-23-alternde-eltern-konzept.md](../docs/plans/2026-12-23-alternde-eltern-konzept.md), die Quellenprüfung steht in [docs/alternde-eltern-quellen.md](../docs/alternde-eltern-quellen.md).
 
 ## Umfang
 
-2 Lernbereiche, 8 Lektionen, 3 Hauptlabore und 32 ZAM-Karten in 8 Atomen.
+4 Lernbereiche, 16 Lektionen, 6 Hauptlabore und 64 ZAM-Karten in 16 Atomen.
 
 | Lernbereich | Lektion | Schaubild und Labor |
 | --- | --- | --- |
@@ -12,19 +12,27 @@ Lernpfad für Erwachsene im **Weltwissen** (Fach `alternde-eltern`), Stufe 1 (`v
 | | `veraenderungen-beobachten` | Beobachtungsbogen mit vier Fragen |
 | | `vergesslichkeit-abklaeren` | Weg von der Auffälligkeit bis zur Klarheit |
 | | `hoeren-sehen-kontakt` | Gesprächsrunde mit vier Stufen von Lärm |
+| **LB 2 · Auf Augenhöhe reden** (`etappe-2`, `--stage-hue: 172`) | `selbstbestimmung-achten` | Stufen zwischen Schutz und Selbstbestimmung |
+| | `hilfe-anbieten` | Satzbaukasten · **Hauptlabor 4:** Gesprächswerkstatt |
+| | `reden-bei-demenz` | Zwei Antworten auf denselben Satz |
+| | `autofahren-ansprechen` | Fahrten-Woche mit Alternativen |
 | **LB 3 · Vorsorge und Ordnung** (`etappe-3`, `--stage-hue: 218`) | `vollmacht-und-betreuung` | Wer darf was · **Hauptlabor 2:** Vorsorge-Kompass |
 | | `patientenverfuegung-wuensche` | Situation und Festlegung |
 | | `notfallmappe-digital` | Mappe mit Fächern und sicherem Ort |
 | | `telefonbetrug-erkennen` | Anruf-Drehbuch · **Hauptlabor 3:** Anruf-Prüfstand |
+| **LB 4 · Das Pflegesystem nutzen** (`etappe-4`, `--stage-hue: 32`) | `pflegegrad-beantragen` | Tagesablauf mit Hilfebedarf · **Hauptlabor 5:** Pflegegrad-Rechner |
+| | `leistungen-kombinieren` | Wochenplan mit Bausteinen |
+| | `beruf-und-pflege` | Zeitstrahl der Freistellungen · **Hauptlabor 6:** Freistellungs- und Leistungsplaner |
+| | `klinik-und-entlassung` | Weg von der Kliniktasche bis zu den ersten Tagen zu Hause |
 
-Geplant sind LB 2 und LB 4 (Stufe 2) sowie LB 5 und LB 6 (Stufe 3). Lektions-IDs sind ab ihrer ersten Veröffentlichung unveränderlich.
+Geplant sind LB 5 und LB 6 (Stufe 3). Lektions-IDs sind ab ihrer ersten Veröffentlichung unveränderlich.
 
 ## Besonderheiten
 
 - **„Wie sicher ist das?“** steht an jeder Kernaussage: *in Experimenten geprüft*, *in Daten beobachtet*, *fachliche Empfehlung* oder *rechtlich geregelt*, jeweils mit verlinkter Quelle. Die Struktur dazu ist `Claim` in `src/model/types.ts`.
 - **Neun Schutzhinweise** aus dem Konzept stehen in `src/curriculum/safety.ts`, vollständig auf der Startseite und über dem Text jeder Lektion, die sie betrifft. Tests prüfen Reihenfolge und Inhalt.
-- **Nummern, Beträge und gesetzliche Fristen** stehen nur in `src/data/rechtsstand.ts`, mit Quelle und Prüfdatum. Ein Test verbietet sie in allen anderen Dateien unter `src/`. Ändert sich eine Angabe, wird diese eine Zeile angepasst. Danach liest man die Stellen, die sie verwenden.
-- **Regeln der Labore**, durch Tests über alle Einstellungen gesichert: Im Zeichen-Lotsen führt jede plötzliche Verwirrtheit oder Teilnahmslosigkeit zu Hause zur 112, in der Klinik zum Personal, und kein Text stellt eine Diagnose. Der Vorsorge-Kompass zeigt nie auf Kinder ohne Vollmacht, die Notvertretung gibt es nur unter Eheleuten und nur für Gesundheitsfragen, und eine unaufschiebbare Behandlung wartet nie. Im Anruf-Prüfstand ist Auflegen und selbst Zurückrufen auch bei echten Anrufen an jeder Stelle richtig, die Nummer im Display nie.
+- **Nummern, Beträge, Punktgrenzen und gesetzliche Fristen** stehen nur in `src/data/rechtsstand.ts`, mit Quelle, Prüfdatum und, wo bekannt, Beginn und Ende der Geltung. Ein Test verbietet sie in allen anderen Dateien unter `src/`. Ändert sich eine Angabe, wird diese eine Zeile angepasst. Danach liest man die Stellen, die sie verwenden.
+- **Regeln der Labore**, durch Tests über alle Einstellungen gesichert: Im Zeichen-Lotsen führt jede plötzliche Verwirrtheit oder Teilnahmslosigkeit zu Hause zur 112, in der Klinik zum Personal, und kein Text stellt eine Diagnose. Der Vorsorge-Kompass zeigt nie auf Kinder ohne Vollmacht, die Notvertretung gibt es nur unter Eheleuten und nur für Gesundheitsfragen, und eine unaufschiebbare Behandlung wartet nie. Im Anruf-Prüfstand ist Auflegen und selbst Zurückrufen auch bei echten Anrufen an jeder Stelle richtig, die Nummer im Display nie. In der Gesprächswerkstatt passt kein Satz, der Druck macht, kein Text behauptet, ein Satz überzeuge sicher, und im Gespräch über das Autofahren ist Abwarten nie richtig. Der Pflegegrad-Rechner folgt Anlage 2 zu § 15 SGB XI und den Grenzen im Gesetzesbeschluss vom Dezember 2026, zählt aus Verstehen und Verhalten nur den höheren Wert und nennt sein Ergebnis Beispielrechnung. Der Freistellungsplaner lehnt keine Akutauszeit wegen der Betriebsgröße ab.
 - **Belege verraten nichts:** In den Laboren erscheinen die Quellen zu einem Fall erst nach der ersten Entscheidung.
 - **Sätze, die nicht vorkommen dürfen** (Konzept § 2.9), stehen als Test in `tests/curriculum.test.ts`.
 - Alex, Sam, Kim, Toni, Renate, Gerda, Walter, Hilde, Ayşe und Mehmet sind erfunden. Die App fragt nicht nach den eigenen Eltern, nach Diagnosen oder Papieren und vergibt keine persönlichen Punkte. Hinweise zum Recht gelten für Deutschland und ersetzen keine Beratung.

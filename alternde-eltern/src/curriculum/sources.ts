@@ -3,7 +3,7 @@ import type { SourceRef, Stage, StudyRef } from "../model/types";
 
 export const EDITORIAL_DATE = "2026-12-23";
 
-/** Lernbereiche 2 and 4 to 6 of the concept follow in later stages of the package. */
+/** Lernbereiche 5 and 6 of the concept follow in a later stage of the package. */
 export const STAGES: readonly Stage[] = [
   {
     lb: 1,
@@ -14,12 +14,28 @@ export const STAGES: readonly Stage[] = [
     icon: "eye",
   },
   {
+    lb: 2,
+    topicCode: "etappe-2",
+    title: "Auf Augenhöhe reden",
+    shortTitle: "Reden",
+    subtitle: "Selbstbestimmung achten, Hilfe anbieten, Demenz, Autofahren",
+    icon: "talk",
+  },
+  {
     lb: 3,
     topicCode: "etappe-3",
     title: "Vorsorge und Ordnung",
     shortTitle: "Vorsorge",
     subtitle: "Vollmacht, Patientenverfügung, Notfallmappe, Schutz vor Telefonbetrug",
     icon: "folder",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Das Pflegesystem nutzen",
+    shortTitle: "Pflegesystem",
+    subtitle: "Pflegegrad, Leistungen, Beruf und Pflege, Krankenhaus",
+    icon: "blocks",
   },
 ];
 
@@ -622,6 +638,420 @@ export const SOURCES: readonly SourceRef[] = [
       "Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF)",
     url: "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf",
   },
+  // Stage 2: LB 2 and LB 4.
+  {
+    id: "sgb11-14",
+    short: "§ 14 SGB XI",
+    label:
+      "§ 14 SGB XI: Begriff der Pflegebedürftigkeit",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__14.html",
+  },
+  {
+    id: "sgb11-15",
+    short: "§ 15 SGB XI",
+    label:
+      "§ 15 SGB XI: Ermittlung des Grades der Pflegebedürftigkeit, Begutachtungsinstrument",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__15.html",
+  },
+  {
+    id: "sgb11-anlage2",
+    short: "Anlage 2 SGB XI",
+    label:
+      "Anlage 2 SGB XI: Bewertungssystematik (Summe der Punkte und gewichtete Punkte)",
+    url: "https://www.gesetze-im-internet.de/sgb_11/anlage_2.html",
+  },
+  {
+    id: "sgb11-18a",
+    short: "§ 18a SGB XI",
+    label:
+      "§ 18a SGB XI: Begutachtungsverfahren",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__18a.html",
+  },
+  {
+    id: "sgb11-18c",
+    short: "§ 18c SGB XI",
+    label:
+      "§ 18c SGB XI: Entscheidung über den Antrag, Fristen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__18c.html",
+  },
+  {
+    id: "sgb11-19",
+    short: "§ 19 SGB XI",
+    label:
+      "§ 19 SGB XI: Begriff der Pflegeperson",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__19.html",
+  },
+  {
+    id: "sgb11-33",
+    short: "§ 33 SGB XI",
+    label:
+      "§ 33 SGB XI: Leistungsvoraussetzungen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__33.html",
+  },
+  {
+    id: "sgb11-7a",
+    short: "§ 7a SGB XI",
+    label:
+      "§ 7a SGB XI: Pflegeberatung",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__7a.html",
+  },
+  {
+    id: "sgb11-36",
+    short: "§ 36 SGB XI",
+    label:
+      "§ 36 SGB XI: Pflegesachleistung",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__36.html",
+  },
+  {
+    id: "sgb11-37",
+    short: "§ 37 SGB XI",
+    label:
+      "§ 37 SGB XI: Pflegegeld für selbst beschaffte Pflegehilfen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__37.html",
+  },
+  {
+    id: "sgb11-38",
+    short: "§ 38 SGB XI",
+    label:
+      "§ 38 SGB XI: Kombination von Geldleistung und Sachleistung",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__38.html",
+  },
+  {
+    id: "sgb11-39",
+    short: "§ 39 SGB XI",
+    label:
+      "§ 39 SGB XI: Häusliche Pflege bei Verhinderung der Pflegeperson",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__39.html",
+  },
+  {
+    id: "sgb11-41",
+    short: "§ 41 SGB XI",
+    label:
+      "§ 41 SGB XI: Tagespflege und Nachtpflege",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__41.html",
+  },
+  {
+    id: "sgb11-42a",
+    short: "§ 42a SGB XI",
+    label:
+      "§ 42a SGB XI: Gemeinsamer Jahresbetrag",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__42a.html",
+  },
+  {
+    id: "sgb11-44",
+    short: "§ 44 SGB XI",
+    label:
+      "§ 44 SGB XI: Leistungen zur sozialen Sicherung der Pflegepersonen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__44.html",
+  },
+  {
+    id: "sgb11-44a",
+    short: "§ 44a SGB XI",
+    label:
+      "§ 44a SGB XI: Zusätzliche Leistungen bei Pflegezeit und kurzzeitiger Arbeitsverhinderung",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__44a.html",
+  },
+  {
+    id: "sgb11-45",
+    short: "§ 45 SGB XI",
+    label:
+      "§ 45 SGB XI: Pflegekurse für Angehörige und ehrenamtliche Pflegepersonen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__45.html",
+  },
+  {
+    id: "sgb11-45b",
+    short: "§ 45b SGB XI",
+    label:
+      "§ 45b SGB XI: Entlastungsbetrag",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+  },
+  {
+    id: "sgb7-2",
+    short: "§ 2 SGB VII",
+    label:
+      "§ 2 SGB VII: Versicherung kraft Gesetzes (gesetzliche Unfallversicherung)",
+    url: "https://www.gesetze-im-internet.de/sgb_7/__2.html",
+  },
+  {
+    id: "sgg-84",
+    short: "§ 84 SGG",
+    label:
+      "§ 84 SGG: Frist und Form des Widerspruchs",
+    url: "https://www.gesetze-im-internet.de/sgg/__84.html",
+  },
+  {
+    id: "pflegezg-2",
+    short: "§ 2 PflegeZG",
+    label:
+      "§ 2 PflegeZG: Kurzzeitige Arbeitsverhinderung",
+    url: "https://www.gesetze-im-internet.de/pflegezg/__2.html",
+  },
+  {
+    id: "pflegezg-3",
+    short: "§ 3 PflegeZG",
+    label:
+      "§ 3 PflegeZG: Pflegezeit und sonstige Freistellungen",
+    url: "https://www.gesetze-im-internet.de/pflegezg/__3.html",
+  },
+  {
+    id: "pflegezg-4",
+    short: "§ 4 PflegeZG",
+    label:
+      "§ 4 PflegeZG: Dauer der Inanspruchnahme",
+    url: "https://www.gesetze-im-internet.de/pflegezg/__4.html",
+  },
+  {
+    id: "pflegezg-5",
+    short: "§ 5 PflegeZG",
+    label:
+      "§ 5 PflegeZG: Kündigungsschutz",
+    url: "https://www.gesetze-im-internet.de/pflegezg/__5.html",
+  },
+  {
+    id: "pflegezg-7",
+    short: "§ 7 PflegeZG",
+    label:
+      "§ 7 PflegeZG: Begriffsbestimmungen",
+    url: "https://www.gesetze-im-internet.de/pflegezg/__7.html",
+  },
+  {
+    id: "fpfzg-2",
+    short: "§ 2 FPfZG",
+    label:
+      "§ 2 FPfZG: Familienpflegezeit",
+    url: "https://www.gesetze-im-internet.de/fpfzg/__2.html",
+  },
+  {
+    id: "fpfzg-2a",
+    short: "§ 2a FPfZG",
+    label:
+      "§ 2a FPfZG: Inanspruchnahme der Familienpflegezeit",
+    url: "https://www.gesetze-im-internet.de/fpfzg/__2a.html",
+  },
+  {
+    id: "fpfzg-3",
+    short: "§ 3 FPfZG",
+    label:
+      "§ 3 FPfZG: Förderung der pflegebedingten Freistellung (Darlehen)",
+    url: "https://www.gesetze-im-internet.de/fpfzg/__3.html",
+  },
+  {
+    id: "sgb5-39",
+    short: "§ 39 SGB V",
+    label:
+      "§ 39 SGB V: Krankenhausbehandlung (Absatz 1a: Entlassmanagement)",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__39.html",
+  },
+  {
+    id: "sgb5-39e",
+    short: "§ 39e SGB V",
+    label:
+      "§ 39e SGB V: Übergangspflege im Krankenhaus oder in einer sektorenübergreifenden Versorgungseinrichtung",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__39e.html",
+  },
+  {
+    id: "fev-11",
+    short: "§ 11 FeV",
+    label:
+      "§ 11 FeV: Eignung",
+    url: "https://www.gesetze-im-internet.de/fev_2010/__11.html",
+  },
+  {
+    id: "fev-46",
+    short: "§ 46 FeV",
+    label:
+      "§ 46 FeV: Entziehung, Beschränkung, Auflagen",
+    url: "https://www.gesetze-im-internet.de/fev_2010/__46.html",
+  },
+  {
+    id: "fev-anlage4",
+    short: "Anlage 4 FeV",
+    label:
+      "Anlage 4 FeV: Eignung und bedingte Eignung bei Erkrankungen",
+    url: "https://www.gesetze-im-internet.de/fev_2010/anlage_4.html",
+  },
+  {
+    id: "pflege-charta",
+    short: "Pflege-Charta",
+    label:
+      "Stiftung ZQP: Pflege-Charta, grundlegende Rechte pflegebedürftiger Menschen in 8 Artikeln (PDF)",
+    url: "https://www.zqp.de/wp-content/uploads/zqp-pflegecharta-artikel.pdf",
+  },
+  {
+    id: "dalzg-selbstbestimmung",
+    short: "DAlzG: Selbstbestimmung",
+    label:
+      "Deutsche Alzheimer Gesellschaft: Empfehlungen zur Selbstbestimmung bei Demenz (PDF)",
+    url: "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_selbstbestimmung.pdf",
+  },
+  {
+    id: "dalzg-gefaehrdung",
+    short: "DAlzG: Gefährdung",
+    label:
+      "Deutsche Alzheimer Gesellschaft: Empfehlungen zum Umgang mit Gefährdung bei Demenz (PDF)",
+    url: "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_gefaehrdung.pdf",
+  },
+  {
+    id: "dalzg-reden",
+    short: "DAlzG: Kommunikation",
+    label:
+      "Deutsche Alzheimer Gesellschaft: Umgang und Kommunikation bei Demenz",
+    url: "https://www.deutsche-alzheimer.de/mit-demenz-leben/umgang-und-kommunikation",
+  },
+  {
+    id: "pwnrw-reden",
+    short: "Pflegewegweiser NRW",
+    label:
+      "Pflegewegweiser NRW: Mit den Eltern über Pflege sprechen",
+    url: "https://www.pflegewegweiser-nrw.de/mit-den-eltern-ueber-pflege-sprechen",
+  },
+  {
+    id: "heid-2016",
+    short: "Heid 2016",
+    label:
+      "Heid, A. R. et al. (2016): “My Parent is so Stubborn!”—Perceptions of Aging Parents’ Persistence, Insistence, and Resistance. The Journals of Gerontology Series B 71(4), 602–612. DOI 10.1093/geronb/gbu177",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4903030/",
+  },
+  {
+    id: "heid-2017",
+    short: "Heid 2017",
+    label:
+      "Heid, A. R. et al. (2017): Adult Children’s Responses to Parent “Stubbornness”. The Gerontologist 57(3), 429–440. DOI 10.1093/geront/gnv691",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881762/",
+  },
+  {
+    id: "williams-2009",
+    short: "Williams 2009",
+    label:
+      "Williams, K. N. et al. (2009): Elderspeak communication: impact on dementia care. American Journal of Alzheimer’s Disease & Other Dementias 24(1), 11–20. DOI 10.1177/1533317508318472",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2823803/",
+  },
+  {
+    id: "williams-2017",
+    short: "Williams 2017",
+    label:
+      "Williams, K. N. et al. (2017): A Communication Intervention to Reduce Resistiveness in Dementia Care: A Cluster Randomized Controlled Trial. The Gerontologist 57(4), 707–718. DOI 10.1093/geront/gnw047",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881770/",
+  },
+  {
+    id: "chihuri-2016",
+    short: "Chihuri 2016",
+    label:
+      "Chihuri, S. et al. (2016): Driving Cessation and Health Outcomes in Older Adults. Journal of the American Geriatrics Society 64(2), 332–341. DOI 10.1111/jgs.13931",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5021147/",
+  },
+  {
+    id: "dickerson-2024",
+    short: "Dickerson 2024",
+    label:
+      "Dickerson, A. E. et al. (2024): A Systematic Review of Effective Interventions and Strategies to Support the Transition of Older Adults From Driving to Driving Retirement/Cessation. Innovation in Aging 8(6), igae054. DOI 10.1093/geroni/igae054",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212369/",
+  },
+  {
+    id: "pnog-727",
+    short: "BR-Drucksache 727/26",
+    label:
+      "Bundesrat, Drucksache 727/26: Gesetzesbeschluss zum Pflegeneuordnungsgesetz vom 11. Dezember 2026 (PDF)",
+    url: "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/727-26.pdf?__blob=publicationFile&v=1",
+  },
+  {
+    id: "gb-begutachtung",
+    short: "gesund.bund.de: Pflegebegutachtung",
+    label:
+      "gesund.bund.de: Pflegebegutachtung: Worauf muss ich achten?",
+    url: "https://gesund.bund.de/pflegebegutachtung",
+  },
+  {
+    id: "gb-widerspruch",
+    short: "gesund.bund.de: Widerspruch",
+    label:
+      "gesund.bund.de: Widerspruch gegen Bescheide der Pflegekasse",
+    url: "https://gesund.bund.de/vorgehen-gegen-bescheid-der-pflegekasse",
+  },
+  {
+    id: "md-begutachtung",
+    short: "Medizinischer Dienst",
+    label:
+      "Medizinischer Dienst: Pflegebegutachtung",
+    url: "https://www.medizinischerdienst.de/versicherte/pflegebegutachtung/",
+  },
+  {
+    id: "bmg-leistungen",
+    short: "BMG: Leistungen",
+    label:
+      "Bundesministerium für Gesundheit: Leistungen der Pflegeversicherung im Überblick",
+    url: "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick",
+  },
+  {
+    id: "bmg-pflegeperson",
+    short: "BMG: Absicherung",
+    label:
+      "Bundesministerium für Gesundheit: Soziale Absicherung für Pflegepersonen",
+    url: "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick/soziale-absicherung-fuer-pflegepersonen",
+  },
+  {
+    id: "gb-verhinderung",
+    short: "gesund.bund.de: Verhinderungspflege",
+    label:
+      "gesund.bund.de: Verhinderungspflege",
+    url: "https://gesund.bund.de/verhinderungspflege",
+  },
+  {
+    id: "gkv-beratung",
+    short: "GKV: Pflegeberatung",
+    label:
+      "GKV-Spitzenverband: Pflegeberatung nach § 7a SGB XI",
+    url: "https://www.gkv-spitzenverband.de/pflegeversicherung/pflegeberatung-37141.html",
+  },
+  {
+    id: "zqp-beratung",
+    short: "ZQP: Beratungsstellen",
+    label:
+      "Stiftung ZQP: Datenbank Beratung zur Pflege",
+    url: "https://www.zqp.de/beratung-pflege/",
+  },
+  {
+    id: "wzp-freistellung",
+    short: "Wege zur Pflege: Freistellung",
+    label:
+      "Wege zur Pflege (Bundesfamilienministerium): Berufliche Freistellungen und Darlehen",
+    url: "https://www.wege-zur-pflege.de/wege-zur-pflege/pflegende-angehoerige/berufliche-freistellung-und-darlehen",
+  },
+  {
+    id: "schmitz-2017",
+    short: "Schmitz 2017",
+    label:
+      "Schmitz, H. & Westphal, M. (2017): Informal care and long-term labor market outcomes. Journal of Health Economics 56, 1–18. DOI 10.1016/j.jhealeco.2017.09.002 (Zusammenfassung bei RePEc)",
+    url: "https://ideas.repec.org/a/eee/jhecon/v56y2017icp1-18.html",
+  },
+  {
+    id: "kolodziej-2018",
+    short: "Kolodziej 2018",
+    label:
+      "Kolodziej, I. W. K. et al. (2018): New Evidence on Employment Effects of Informal Care Provision in Europe. Health Services Research 53(4), 2027–2046. DOI 10.1111/1475-6773.12840",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6051969/",
+  },
+  {
+    id: "loyd-2020",
+    short: "Loyd 2020",
+    label:
+      "Loyd, C. et al. (2020): Prevalence of Hospital-Associated Disability in Older Adults: A Meta-analysis. Journal of the American Medical Directors Association 21(4), 455–461.e5. DOI 10.1016/j.jamda.2019.09.015",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7469431/",
+  },
+  {
+    id: "goncalves-2022",
+    short: "Gonçalves-Bradley 2022",
+    label:
+      "Gonçalves-Bradley, D. C. et al. (2022): Discharge planning from hospital. Cochrane Database of Systematic Reviews 2022(2), CD000313. DOI 10.1002/14651858.CD000313.pub6",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867723/",
+  },
+  {
+    id: "gb-entlassung",
+    short: "gesund.bund.de: Entlassung",
+    label:
+      "gesund.bund.de: Entlassung",
+    url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/entlassung",
+  },
 ];
 
 /** Studies without a freely readable page that a script or reader could open; every claim also cites a linked source. */
@@ -665,6 +1095,22 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Digitale Akte der Krankenkasse für Befunde, Arztbriefe und Medikamente. Die Nutzung ist freiwillig.",
   ],
   [
+    "Entlassmanagement",
+    "Vorbereitung der Zeit nach dem Krankenhaus: Hilfe zu Hause, Medikamente, Hilfsmittel und weitere Behandlung. Die Klinik muss sie leisten.",
+  ],
+  [
+    "Entlastungsbetrag",
+    "Zweckgebundener Betrag der Pflegekasse, zum Beispiel für anerkannte Hilfen im Alltag. Bezahlt wird gegen Belege.",
+  ],
+  [
+    "Fahrverhaltensprobe",
+    "Fahrt auf der Straße mit einer fachkundigen Person, die beurteilt, wie sicher jemand fährt.",
+  ],
+  [
+    "Familienpflegezeit",
+    "Längere Zeit in Teilzeit, um nahe Angehörige zu Hause zu pflegen. Der Arbeitsplatz bleibt in dieser Zeit geschützt.",
+  ],
+  [
     "Freiheitsentziehende Maßnahme",
     "Gurt, Bettgitter, verschlossene Tür oder dämpfendes Medikament, das jemanden gegen seinen Willen am Fortgehen hindert.",
   ],
@@ -673,8 +1119,16 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Spezialsprechstunde, oft an einer Klinik, die Gedächtnisstörungen genau untersucht. Sie heißt auch Gedächtnissprechstunde.",
   ],
   [
+    "Kurzzeitpflege",
+    "Pflege in einer Einrichtung für eine begrenzte Zeit, zum Beispiel nach dem Krankenhaus oder im Urlaub der Pflegeperson.",
+  ],
+  [
     "Medikationsplan",
     "Blatt oder Datei mit allen Medikamenten, der Dosis, der Einnahmezeit und dem Grund. Auch Mittel ohne Rezept gehören hinein.",
+  ],
+  [
+    "Medizinischer Dienst",
+    "Fachkräfte, die im Auftrag der Pflegekasse feststellen, wobei jemand Hilfe braucht. Danach entscheidet die Pflegekasse.",
   ],
   [
     "Mutmaßlicher Wille",
@@ -693,16 +1147,48 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Schriftliche Festlegung, welche Behandlung jemand in welcher Lage möchte oder ablehnt, falls die Person nicht mehr selbst einwilligen kann.",
   ],
   [
+    "Pflegegeld",
+    "Geld der Pflegekasse für Menschen, deren Pflege zu Hause von Angehörigen oder Freunden übernommen wird.",
+  ],
+  [
+    "Pflegegrad",
+    "Stufe von 1 bis 5. Sie zeigt, wie viel Hilfe durch andere jemand im Alltag braucht, und entscheidet über die Leistungen.",
+  ],
+  [
+    "Pflegezeit",
+    "Begrenzte Zeit, in der Beschäftigte ganz oder teilweise aussteigen, um nahe Angehörige zu Hause zu pflegen.",
+  ],
+  [
     "Schockanruf",
     "Betrugsanruf, der mit einer erfundenen Notlage Angst macht und dann Geld oder Wertsachen fordert.",
+  ],
+  [
+    "Sozialdienst im Krankenhaus",
+    "Team der Klinik, das bei Pflegegrad, Hilfsmitteln, Reha und der Zeit nach der Entlassung berät.",
+  ],
+  [
+    "Tagespflege",
+    "Betreuung in einer Einrichtung am Tag. Abends ist die Person wieder zu Hause.",
   ],
   [
     "TIA",
     "Vorübergehende Durchblutungsstörung im Gehirn. Die Zeichen gleichen einem Schlaganfall und verschwinden wieder. Auch dann ist es ein Notfall.",
   ],
   [
+    "Übergangspflege",
+    "Pflege in der Klinik nach der Behandlung, wenn sich die Versorgung danach nicht rechtzeitig organisieren lässt. Sie ist zeitlich begrenzt.",
+  ],
+  [
+    "Verhinderungspflege",
+    "Ersatz für die Pflegeperson zu Hause, wenn sie krank ist, Urlaub macht oder etwas anderes vorhat. Sie heißt auch Ersatzpflege.",
+  ],
+  [
     "Vorsorgevollmacht",
     "Eine Person bestimmt selbst, wer für sie handeln darf und in welchen Bereichen.",
+  ],
+  [
+    "Widerspruch",
+    "Schriftlicher Einwand gegen einen Bescheid, zum Beispiel gegen den Pflegegrad. Er hat eine Frist, die im Bescheid steht.",
   ],
   [
     "Zentrales Vorsorgeregister",

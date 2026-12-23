@@ -264,7 +264,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Super-Mom / Super-Dad (Weltwissen, Eltern- & Familien-Lernpfad, Vollausbau LB 1–6; [Konzept](docs/plans/2026-12-22-super-eltern-konzept.md)) | [`super-eltern/`](super-eltern/) | Built by Pages on merge | `zam-academy:super-eltern` |
 | Trägheit besiegen & echte Erholung (Weltwissen, Erwachsenen-Lernpfad, Stufe 3 Vollausbau LB 1–LB 6; [Konzept](docs/plans/2026-12-22-traegheit-besiegen-konzept.md)) | [`traegheit-besiegen/`](traegheit-besiegen/) | Built by Pages on merge | `zam-academy:traegheit-besiegen` |
 | Gesunder Körper im Alltag (Weltwissen, Erwachsenen-Lernpfad, Stufe 3 Vollausbau LB 1–LB 6; [Konzept](docs/plans/2026-12-23-gesunder-koerper-konzept.md)) | [`gesunder-koerper/`](gesunder-koerper/) | Built by Pages on merge | `zam-academy:gesunder-koerper` |
-| Fürsorge für alternde Eltern (Weltwissen, Erwachsenen-Lernpfad, Stufe 1 LB 1 & LB 3; [Konzept](docs/plans/2026-12-23-alternde-eltern-konzept.md)) | [`alternde-eltern/`](alternde-eltern/) | Built by Pages on merge | `zam-academy:alternde-eltern` |
+| Fürsorge für alternde Eltern (Weltwissen, Erwachsenen-Lernpfad, Stufe 2 LB 1–LB 4; [Konzept](docs/plans/2026-12-23-alternde-eltern-konzept.md)) | [`alternde-eltern/`](alternde-eltern/) | Built by Pages on merge | `zam-academy:alternde-eltern` |
 
 ## How an app and its ZAM cell fit together
 
@@ -413,7 +413,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Super-Mom / Super-Dad (Eltern & Familien, Vollausbau LB 1–6): cd super-eltern (dev server on :5433)
 # Trägheit besiegen & echte Erholung (Erwachsene, Stufe 3 Vollausbau LB 1–LB 6): cd traegheit-besiegen (dev server on :5434)
 # Gesunder Körper im Alltag (Erwachsene, Stufe 3 Vollausbau LB 1–LB 6): cd gesunder-koerper (dev server on :5435)
-# Fürsorge für alternde Eltern (Erwachsene, Stufe 1 LB 1 & LB 3): cd alternde-eltern (dev server on :5436)
+# Fürsorge für alternde Eltern (Erwachsene, Stufe 2 LB 1–LB 4): cd alternde-eltern (dev server on :5436)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
