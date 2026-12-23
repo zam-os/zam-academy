@@ -5,10 +5,10 @@
   "source_audit": "docs/alternde-eltern-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "alternde-eltern",
-  "stage": "Stufe 1: Lernbereiche 1 und 3 (Version 0.0)",
-  "core_lessons": 8,
+  "stage": "Stufe 2: Lernbereiche 1 bis 4 (Version 0.1)",
+  "core_lessons": 16,
   "optional_lessons": [],
-  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Beratung. Aussagen zum Recht gelten für Deutschland, tragen ein Prüfdatum und sind keine Rechtsberatung. Lernbereiche 2, 4, 5 und 6 folgen in den Stufen 2 und 3.",
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Beratung. Aussagen zum Recht gelten für Deutschland, tragen ein Prüfdatum und sind keine Rechtsberatung. Lernbereiche 5 und 6 folgen in Stufe 3.",
   "rows": [
     {
       "lb": 1,
@@ -57,6 +57,54 @@
       "status": "supported"
     },
     {
+      "lb": 2,
+      "competence": "Du unterscheidest Unbehagen der Kinder, Risiko für die Eltern selbst und Gefahr für andere",
+      "lessons": [
+        "selbstbestimmung-achten"
+      ],
+      "evidence": "Schaubild mit Stufen zwischen Schutz und Selbstbestimmung und den Folgen auf beiden Seiten; Werkstatt mit fünf Lagen und drei Wegen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du formulierst ein Angebot mit Anlass, Frage nach dem Ziel und zwei Möglichkeiten",
+      "lessons": [
+        "hilfe-anbieten"
+      ],
+      "evidence": "Schaubild Satzbaukasten; Hauptlabor 4 (Gesprächswerkstatt mit vier erfundenen Gesprächen); Werkstatt zur Reihenfolge eines Gesprächs; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du antwortest auf Gefühle statt auf Irrtümer und vermeidest Babysprache",
+      "lessons": [
+        "reden-bei-demenz"
+      ],
+      "evidence": "Schaubild mit zwei Antworten auf denselben Satz; Werkstatt mit fünf Sätzen und dem, was bei der Person ankommt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du nennst Warnzeichen am Steuer, Wege zur Klärung und Ersatz für die verlorene Beweglichkeit",
+      "lessons": [
+        "autofahren-ansprechen"
+      ],
+      "evidence": "Schaubild Fahrten-Woche mit Alternativen; Werkstatt mit fünf Beobachtungen und drei Wegen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du führst das Gespräch mit deinen eigenen Eltern",
+      "lessons": [
+        "selbstbestimmung-achten",
+        "hilfe-anbieten",
+        "reden-bei-demenz",
+        "autofahren-ansprechen"
+      ],
+      "evidence": "Die App übt mit erfundenen Personen und bereitet eigene Sätze vor. Das Gespräch, die Klärung in der Praxis und eine Fahrverhaltensprobe finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
       "lb": 3,
       "competence": "Du ordnest Vorsorgevollmacht, Betreuungsverfügung und Notvertretung unter Eheleuten zu",
       "lessons": [
@@ -101,6 +149,54 @@
         "notfallmappe-digital"
       ],
       "evidence": "Die App bereitet das Gespräch vor und verlinkt amtliche Muster und Beratungsstellen. Die Entscheidung, die Unterschrift und eine rechtliche oder ärztliche Beratung finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 4,
+      "competence": "Du erklärst, was ein Pflegegrad misst, bereitest eine Begutachtung vor und kennst den Weg zum Widerspruch",
+      "lessons": [
+        "pflegegrad-beantragen"
+      ],
+      "evidence": "Schaubild Tagesablauf mit Hilfebedarf; Hauptlabor 5 (Pflegegrad-Rechner mit drei erfundenen Personen, altem und beschlossenem neuem Recht); Werkstatt mit sechs Beobachtungen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du ordnest Pflegegeld, Sachleistung, Tagespflege, Entlastung und Vertretung passenden Lagen zu und findest Beratung",
+      "lessons": [
+        "leistungen-kombinieren"
+      ],
+      "evidence": "Schaubild Wochenplan mit Bausteinen; Werkstatt mit fünf Wünschen und vier Bausteinen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du unterscheidest Akuthilfe, Pflegezeit und Familienpflegezeit und kennst den Rentenschutz",
+      "lessons": [
+        "beruf-und-pflege"
+      ],
+      "evidence": "Schaubild Zeitstrahl der Freistellungen; Hauptlabor 6 (Freistellungs- und Leistungsplaner mit drei erfundenen Lagen); Werkstatt mit fünf Lagen und drei Wegen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du bereitest Aufnahme und Entlassung vor und beugst einem Delir mit vor",
+      "lessons": [
+        "klinik-und-entlassung"
+      ],
+      "evidence": "Schaubild Weg vom Packen der Tasche bis zu den ersten Tagen zu Hause; Werkstatt zur Reihenfolge; drei Schutzhinweise vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du stellst einen Antrag, legst Widerspruch ein, vereinbarst eine Auszeit oder planst eine Entlassung",
+      "lessons": [
+        "pflegegrad-beantragen",
+        "leistungen-kombinieren",
+        "beruf-und-pflege",
+        "klinik-und-entlassung"
+      ],
+      "evidence": "Die App erklärt die Wege, nennt den geprüften Rechtsstand und verlinkt Gesetze und kostenlose Beratung. Antrag, Begutachtung, Beratung und Verhandlung mit dem Betrieb finden außerhalb der App statt.",
       "status": "supported"
     }
   ],
@@ -553,6 +649,360 @@
       "id": "dalzg-autofahren",
       "url": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf",
       "title": "Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-14",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__14.html",
+      "title": "§ 14 SGB XI: Begriff der Pflegebedürftigkeit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-15",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__15.html",
+      "title": "§ 15 SGB XI: Ermittlung des Grades der Pflegebedürftigkeit, Begutachtungsinstrument",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-anlage2",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/anlage_2.html",
+      "title": "Anlage 2 SGB XI: Bewertungssystematik (Summe der Punkte und gewichtete Punkte)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-18a",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__18a.html",
+      "title": "§ 18a SGB XI: Begutachtungsverfahren",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-18c",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__18c.html",
+      "title": "§ 18c SGB XI: Entscheidung über den Antrag, Fristen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-19",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__19.html",
+      "title": "§ 19 SGB XI: Begriff der Pflegeperson",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-33",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__33.html",
+      "title": "§ 33 SGB XI: Leistungsvoraussetzungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-7a",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__7a.html",
+      "title": "§ 7a SGB XI: Pflegeberatung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-36",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__36.html",
+      "title": "§ 36 SGB XI: Pflegesachleistung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-37",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__37.html",
+      "title": "§ 37 SGB XI: Pflegegeld für selbst beschaffte Pflegehilfen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-38",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__38.html",
+      "title": "§ 38 SGB XI: Kombination von Geldleistung und Sachleistung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-39",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__39.html",
+      "title": "§ 39 SGB XI: Häusliche Pflege bei Verhinderung der Pflegeperson",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-41",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__41.html",
+      "title": "§ 41 SGB XI: Tagespflege und Nachtpflege",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-42a",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__42a.html",
+      "title": "§ 42a SGB XI: Gemeinsamer Jahresbetrag",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-44",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__44.html",
+      "title": "§ 44 SGB XI: Leistungen zur sozialen Sicherung der Pflegepersonen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-44a",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__44a.html",
+      "title": "§ 44a SGB XI: Zusätzliche Leistungen bei Pflegezeit und kurzzeitiger Arbeitsverhinderung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-45",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45.html",
+      "title": "§ 45 SGB XI: Pflegekurse für Angehörige und ehrenamtliche Pflegepersonen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-45b",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+      "title": "§ 45b SGB XI: Entlastungsbetrag",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb7-2",
+      "url": "https://www.gesetze-im-internet.de/sgb_7/__2.html",
+      "title": "§ 2 SGB VII: Versicherung kraft Gesetzes (gesetzliche Unfallversicherung)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgg-84",
+      "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+      "title": "§ 84 SGG: Frist und Form des Widerspruchs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegezg-2",
+      "url": "https://www.gesetze-im-internet.de/pflegezg/__2.html",
+      "title": "§ 2 PflegeZG: Kurzzeitige Arbeitsverhinderung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegezg-3",
+      "url": "https://www.gesetze-im-internet.de/pflegezg/__3.html",
+      "title": "§ 3 PflegeZG: Pflegezeit und sonstige Freistellungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegezg-4",
+      "url": "https://www.gesetze-im-internet.de/pflegezg/__4.html",
+      "title": "§ 4 PflegeZG: Dauer der Inanspruchnahme",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegezg-5",
+      "url": "https://www.gesetze-im-internet.de/pflegezg/__5.html",
+      "title": "§ 5 PflegeZG: Kündigungsschutz",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegezg-7",
+      "url": "https://www.gesetze-im-internet.de/pflegezg/__7.html",
+      "title": "§ 7 PflegeZG: Begriffsbestimmungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fpfzg-2",
+      "url": "https://www.gesetze-im-internet.de/fpfzg/__2.html",
+      "title": "§ 2 FPfZG: Familienpflegezeit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fpfzg-2a",
+      "url": "https://www.gesetze-im-internet.de/fpfzg/__2a.html",
+      "title": "§ 2a FPfZG: Inanspruchnahme der Familienpflegezeit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fpfzg-3",
+      "url": "https://www.gesetze-im-internet.de/fpfzg/__3.html",
+      "title": "§ 3 FPfZG: Förderung der pflegebedingten Freistellung (Darlehen)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-39",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__39.html",
+      "title": "§ 39 SGB V: Krankenhausbehandlung (Absatz 1a: Entlassmanagement)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-39e",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__39e.html",
+      "title": "§ 39e SGB V: Übergangspflege im Krankenhaus oder in einer sektorenübergreifenden Versorgungseinrichtung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fev-11",
+      "url": "https://www.gesetze-im-internet.de/fev_2010/__11.html",
+      "title": "§ 11 FeV: Eignung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fev-46",
+      "url": "https://www.gesetze-im-internet.de/fev_2010/__46.html",
+      "title": "§ 46 FeV: Entziehung, Beschränkung, Auflagen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fev-anlage4",
+      "url": "https://www.gesetze-im-internet.de/fev_2010/anlage_4.html",
+      "title": "Anlage 4 FeV: Eignung und bedingte Eignung bei Erkrankungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflege-charta",
+      "url": "https://www.zqp.de/wp-content/uploads/zqp-pflegecharta-artikel.pdf",
+      "title": "Stiftung ZQP: Pflege-Charta, grundlegende Rechte pflegebedürftiger Menschen in 8 Artikeln (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dalzg-selbstbestimmung",
+      "url": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_selbstbestimmung.pdf",
+      "title": "Deutsche Alzheimer Gesellschaft: Empfehlungen zur Selbstbestimmung bei Demenz (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dalzg-gefaehrdung",
+      "url": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_gefaehrdung.pdf",
+      "title": "Deutsche Alzheimer Gesellschaft: Empfehlungen zum Umgang mit Gefährdung bei Demenz (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dalzg-reden",
+      "url": "https://www.deutsche-alzheimer.de/mit-demenz-leben/umgang-und-kommunikation",
+      "title": "Deutsche Alzheimer Gesellschaft: Umgang und Kommunikation bei Demenz",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pwnrw-reden",
+      "url": "https://www.pflegewegweiser-nrw.de/mit-den-eltern-ueber-pflege-sprechen",
+      "title": "Pflegewegweiser NRW: Mit den Eltern über Pflege sprechen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "heid-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4903030/",
+      "title": "Heid, A. R. et al. (2016): “My Parent is so Stubborn!”—Perceptions of Aging Parents’ Persistence, Insistence, and Resistance. The Journals of Gerontology Series B 71(4), 602–612. DOI 10.1093/geronb/gbu177",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "heid-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881762/",
+      "title": "Heid, A. R. et al. (2017): Adult Children’s Responses to Parent “Stubbornness”. The Gerontologist 57(3), 429–440. DOI 10.1093/geront/gnv691",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "williams-2009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2823803/",
+      "title": "Williams, K. N. et al. (2009): Elderspeak communication: impact on dementia care. American Journal of Alzheimer’s Disease & Other Dementias 24(1), 11–20. DOI 10.1177/1533317508318472",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "williams-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881770/",
+      "title": "Williams, K. N. et al. (2017): A Communication Intervention to Reduce Resistiveness in Dementia Care: A Cluster Randomized Controlled Trial. The Gerontologist 57(4), 707–718. DOI 10.1093/geront/gnw047",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "chihuri-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5021147/",
+      "title": "Chihuri, S. et al. (2016): Driving Cessation and Health Outcomes in Older Adults. Journal of the American Geriatrics Society 64(2), 332–341. DOI 10.1111/jgs.13931",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dickerson-2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212369/",
+      "title": "Dickerson, A. E. et al. (2024): A Systematic Review of Effective Interventions and Strategies to Support the Transition of Older Adults From Driving to Driving Retirement/Cessation. Innovation in Aging 8(6), igae054. DOI 10.1093/geroni/igae054",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pnog-727",
+      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/727-26.pdf?__blob=publicationFile&v=1",
+      "title": "Bundesrat, Drucksache 727/26: Gesetzesbeschluss zum Pflegeneuordnungsgesetz vom 11. Dezember 2026 (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-begutachtung",
+      "url": "https://gesund.bund.de/pflegebegutachtung",
+      "title": "gesund.bund.de: Pflegebegutachtung: Worauf muss ich achten?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-widerspruch",
+      "url": "https://gesund.bund.de/vorgehen-gegen-bescheid-der-pflegekasse",
+      "title": "gesund.bund.de: Widerspruch gegen Bescheide der Pflegekasse",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "md-begutachtung",
+      "url": "https://www.medizinischerdienst.de/versicherte/pflegebegutachtung/",
+      "title": "Medizinischer Dienst: Pflegebegutachtung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmg-leistungen",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick",
+      "title": "Bundesministerium für Gesundheit: Leistungen der Pflegeversicherung im Überblick",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmg-pflegeperson",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick/soziale-absicherung-fuer-pflegepersonen",
+      "title": "Bundesministerium für Gesundheit: Soziale Absicherung für Pflegepersonen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-verhinderung",
+      "url": "https://gesund.bund.de/verhinderungspflege",
+      "title": "gesund.bund.de: Verhinderungspflege",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gkv-beratung",
+      "url": "https://www.gkv-spitzenverband.de/pflegeversicherung/pflegeberatung-37141.html",
+      "title": "GKV-Spitzenverband: Pflegeberatung nach § 7a SGB XI",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zqp-beratung",
+      "url": "https://www.zqp.de/beratung-pflege/",
+      "title": "Stiftung ZQP: Datenbank Beratung zur Pflege",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wzp-freistellung",
+      "url": "https://www.wege-zur-pflege.de/wege-zur-pflege/pflegende-angehoerige/berufliche-freistellung-und-darlehen",
+      "title": "Wege zur Pflege (Bundesfamilienministerium): Berufliche Freistellungen und Darlehen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "schmitz-2017",
+      "url": "https://ideas.repec.org/a/eee/jhecon/v56y2017icp1-18.html",
+      "title": "Schmitz, H. & Westphal, M. (2017): Informal care and long-term labor market outcomes. Journal of Health Economics 56, 1–18. DOI 10.1016/j.jhealeco.2017.09.002 (Zusammenfassung bei RePEc)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kolodziej-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6051969/",
+      "title": "Kolodziej, I. W. K. et al. (2018): New Evidence on Employment Effects of Informal Care Provision in Europe. Health Services Research 53(4), 2027–2046. DOI 10.1111/1475-6773.12840",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "loyd-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7469431/",
+      "title": "Loyd, C. et al. (2020): Prevalence of Hospital-Associated Disability in Older Adults: A Meta-analysis. Journal of the American Medical Directors Association 21(4), 455–461.e5. DOI 10.1016/j.jamda.2019.09.015",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "goncalves-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867723/",
+      "title": "Gonçalves-Bradley, D. C. et al. (2022): Discharge planning from hospital. Cochrane Database of Systematic Reviews 2022(2), CD000313. DOI 10.1002/14651858.CD000313.pub6",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-entlassung",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/entlassung",
+      "title": "gesund.bund.de: Entlassung",
       "checked": "2026-12-23"
     }
   ]

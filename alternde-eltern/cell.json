@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:alternde-eltern",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Fürsorge für alternde Eltern (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 3: plötzliche Verwirrtheit als Notfall, Veränderungen beobachten, Vergesslichkeit und Depression im Alter abklären, Hören, Sehen und Kontakt, Vorsorgevollmacht, Betreuung und Notvertretung, Patientenverfügung und Behandlungswünsche, Notfallmappe und digitale Konten, Betrug am Telefon. 32 Karten in 8 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: plötzliche Verwirrtheit als Notfall, Veränderungen beobachten, Vergesslichkeit und Depression im Alter abklären, Hören, Sehen und Kontakt, Selbstbestimmung und Schutz, Hilfe anbieten, Reden bei Demenz, Autofahren, Vorsorgevollmacht, Betreuung und Notvertretung, Patientenverfügung, Notfallmappe, Betrug am Telefon, Pflegegrad, Leistungen der Pflegeversicherung, Beruf und Pflege, Krankenhaus und Entlassung. 64 Karten in 16 Atomen.",
   "publisher": "ZAM Academy",
   "published_at": "2026-12-23T12:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/alternde-eltern/",
       "checked": "2026-12-23",
-      "label": "ZAM Academy · Fürsorge für alternde Eltern (LB 1 und LB 3)"
+      "label": "ZAM Academy · Fürsorge für alternde Eltern (LB 1 bis LB 4)"
     },
     {
       "uri": "https://evkb.de/fileadmin/evkb-content/help/dokumente/2026-01-s3-patientenleitlinie-delir-im-hoeheren-lebensalter.pdf",
@@ -371,6 +371,306 @@
       "uri": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf",
       "checked": "2026-12-23",
       "label": "Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF)"
+    },
+    {
+      "uri": "https://www.zqp.de/wp-content/uploads/zqp-pflegecharta-artikel.pdf",
+      "checked": "2026-12-23",
+      "label": "Stiftung ZQP: Pflege-Charta, grundlegende Rechte pflegebedürftiger Menschen in 8 Artikeln (PDF)"
+    },
+    {
+      "uri": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_gefaehrdung.pdf",
+      "checked": "2026-12-23",
+      "label": "Deutsche Alzheimer Gesellschaft: Empfehlungen zum Umgang mit Gefährdung bei Demenz (PDF)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4903030/",
+      "checked": "2026-12-23",
+      "label": "Heid, A. R. et al. (2016): “My Parent is so Stubborn!”—Perceptions of Aging Parents’ Persistence, Insistence, and Resistance. The Journals of Gerontology Series B 71(4), 602–612. DOI 10.1093/geronb/gbu177"
+    },
+    {
+      "uri": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_selbstbestimmung.pdf",
+      "checked": "2026-12-23",
+      "label": "Deutsche Alzheimer Gesellschaft: Empfehlungen zur Selbstbestimmung bei Demenz (PDF)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881762/",
+      "checked": "2026-12-23",
+      "label": "Heid, A. R. et al. (2017): Adult Children’s Responses to Parent “Stubbornness”. The Gerontologist 57(3), 429–440. DOI 10.1093/geront/gnv691"
+    },
+    {
+      "uri": "https://www.pflegewegweiser-nrw.de/mit-den-eltern-ueber-pflege-sprechen",
+      "checked": "2026-12-23",
+      "label": "Pflegewegweiser NRW: Mit den Eltern über Pflege sprechen"
+    },
+    {
+      "uri": "https://www.deutsche-alzheimer.de/mit-demenz-leben/umgang-und-kommunikation",
+      "checked": "2026-12-23",
+      "label": "Deutsche Alzheimer Gesellschaft: Umgang und Kommunikation bei Demenz"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2823803/",
+      "checked": "2026-12-23",
+      "label": "Williams, K. N. et al. (2009): Elderspeak communication: impact on dementia care. American Journal of Alzheimer’s Disease & Other Dementias 24(1), 11–20. DOI 10.1177/1533317508318472"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881770/",
+      "checked": "2026-12-23",
+      "label": "Williams, K. N. et al. (2017): A Communication Intervention to Reduce Resistiveness in Dementia Care: A Cluster Randomized Controlled Trial. The Gerontologist 57(4), 707–718. DOI 10.1093/geront/gnw047"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fev_2010/anlage_4.html",
+      "checked": "2026-12-23",
+      "label": "Anlage 4 FeV: Eignung und bedingte Eignung bei Erkrankungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fev_2010/__46.html",
+      "checked": "2026-12-23",
+      "label": "§ 46 FeV: Entziehung, Beschränkung, Auflagen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fev_2010/__11.html",
+      "checked": "2026-12-23",
+      "label": "§ 11 FeV: Eignung"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5021147/",
+      "checked": "2026-12-23",
+      "label": "Chihuri, S. et al. (2016): Driving Cessation and Health Outcomes in Older Adults. Journal of the American Geriatrics Society 64(2), 332–341. DOI 10.1111/jgs.13931"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212369/",
+      "checked": "2026-12-23",
+      "label": "Dickerson, A. E. et al. (2024): A Systematic Review of Effective Interventions and Strategies to Support the Transition of Older Adults From Driving to Driving Retirement/Cessation. Innovation in Aging 8(6), igae054. DOI 10.1093/geroni/igae054"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__14.html",
+      "checked": "2026-12-23",
+      "label": "§ 14 SGB XI: Begriff der Pflegebedürftigkeit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__33.html",
+      "checked": "2026-12-23",
+      "label": "§ 33 SGB XI: Leistungsvoraussetzungen"
+    },
+    {
+      "uri": "https://gesund.bund.de/pflegebegutachtung",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Pflegebegutachtung: Worauf muss ich achten?"
+    },
+    {
+      "uri": "https://www.medizinischerdienst.de/versicherte/pflegebegutachtung/",
+      "checked": "2026-12-23",
+      "label": "Medizinischer Dienst: Pflegebegutachtung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/anlage_2.html",
+      "checked": "2026-12-23",
+      "label": "Anlage 2 SGB XI: Bewertungssystematik (Summe der Punkte und gewichtete Punkte)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__15.html",
+      "checked": "2026-12-23",
+      "label": "§ 15 SGB XI: Ermittlung des Grades der Pflegebedürftigkeit, Begutachtungsinstrument"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__18c.html",
+      "checked": "2026-12-23",
+      "label": "§ 18c SGB XI: Entscheidung über den Antrag, Fristen"
+    },
+    {
+      "uri": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/727-26.pdf?__blob=publicationFile&v=1",
+      "checked": "2026-12-23",
+      "label": "Bundesrat, Drucksache 727/26: Gesetzesbeschluss zum Pflegeneuordnungsgesetz vom 11. Dezember 2026 (PDF)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgg/__84.html",
+      "checked": "2026-12-23",
+      "label": "§ 84 SGG: Frist und Form des Widerspruchs"
+    },
+    {
+      "uri": "https://gesund.bund.de/vorgehen-gegen-bescheid-der-pflegekasse",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Widerspruch gegen Bescheide der Pflegekasse"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__37.html",
+      "checked": "2026-12-23",
+      "label": "§ 37 SGB XI: Pflegegeld für selbst beschaffte Pflegehilfen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__36.html",
+      "checked": "2026-12-23",
+      "label": "§ 36 SGB XI: Pflegesachleistung"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick",
+      "checked": "2026-12-23",
+      "label": "Bundesministerium für Gesundheit: Leistungen der Pflegeversicherung im Überblick"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__38.html",
+      "checked": "2026-12-23",
+      "label": "§ 38 SGB XI: Kombination von Geldleistung und Sachleistung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__41.html",
+      "checked": "2026-12-23",
+      "label": "§ 41 SGB XI: Tagespflege und Nachtpflege"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+      "checked": "2026-12-23",
+      "label": "§ 45b SGB XI: Entlastungsbetrag"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__42a.html",
+      "checked": "2026-12-23",
+      "label": "§ 42a SGB XI: Gemeinsamer Jahresbetrag"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__39.html",
+      "checked": "2026-12-23",
+      "label": "§ 39 SGB XI: Häusliche Pflege bei Verhinderung der Pflegeperson"
+    },
+    {
+      "uri": "https://gesund.bund.de/verhinderungspflege",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Verhinderungspflege"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__7a.html",
+      "checked": "2026-12-23",
+      "label": "§ 7a SGB XI: Pflegeberatung"
+    },
+    {
+      "uri": "https://www.gkv-spitzenverband.de/pflegeversicherung/pflegeberatung-37141.html",
+      "checked": "2026-12-23",
+      "label": "GKV-Spitzenverband: Pflegeberatung nach § 7a SGB XI"
+    },
+    {
+      "uri": "https://www.zqp.de/beratung-pflege/",
+      "checked": "2026-12-23",
+      "label": "Stiftung ZQP: Datenbank Beratung zur Pflege"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__45.html",
+      "checked": "2026-12-23",
+      "label": "§ 45 SGB XI: Pflegekurse für Angehörige und ehrenamtliche Pflegepersonen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6051969/",
+      "checked": "2026-12-23",
+      "label": "Kolodziej, I. W. K. et al. (2018): New Evidence on Employment Effects of Informal Care Provision in Europe. Health Services Research 53(4), 2027–2046. DOI 10.1111/1475-6773.12840"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pflegezg/__2.html",
+      "checked": "2026-12-23",
+      "label": "§ 2 PflegeZG: Kurzzeitige Arbeitsverhinderung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pflegezg/__7.html",
+      "checked": "2026-12-23",
+      "label": "§ 7 PflegeZG: Begriffsbestimmungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__44a.html",
+      "checked": "2026-12-23",
+      "label": "§ 44a SGB XI: Zusätzliche Leistungen bei Pflegezeit und kurzzeitiger Arbeitsverhinderung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pflegezg/__3.html",
+      "checked": "2026-12-23",
+      "label": "§ 3 PflegeZG: Pflegezeit und sonstige Freistellungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pflegezg/__4.html",
+      "checked": "2026-12-23",
+      "label": "§ 4 PflegeZG: Dauer der Inanspruchnahme"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fpfzg/__2.html",
+      "checked": "2026-12-23",
+      "label": "§ 2 FPfZG: Familienpflegezeit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fpfzg/__2a.html",
+      "checked": "2026-12-23",
+      "label": "§ 2a FPfZG: Inanspruchnahme der Familienpflegezeit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pflegezg/__5.html",
+      "checked": "2026-12-23",
+      "label": "§ 5 PflegeZG: Kündigungsschutz"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/fpfzg/__3.html",
+      "checked": "2026-12-23",
+      "label": "§ 3 FPfZG: Förderung der pflegebedingten Freistellung (Darlehen)"
+    },
+    {
+      "uri": "https://www.wege-zur-pflege.de/wege-zur-pflege/pflegende-angehoerige/berufliche-freistellung-und-darlehen",
+      "checked": "2026-12-23",
+      "label": "Wege zur Pflege (Bundesfamilienministerium): Berufliche Freistellungen und Darlehen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__44.html",
+      "checked": "2026-12-23",
+      "label": "§ 44 SGB XI: Leistungen zur sozialen Sicherung der Pflegepersonen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__19.html",
+      "checked": "2026-12-23",
+      "label": "§ 19 SGB XI: Begriff der Pflegeperson"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/leistungen-im-ueberblick/soziale-absicherung-fuer-pflegepersonen",
+      "checked": "2026-12-23",
+      "label": "Bundesministerium für Gesundheit: Soziale Absicherung für Pflegepersonen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_7/__2.html",
+      "checked": "2026-12-23",
+      "label": "§ 2 SGB VII: Versicherung kraft Gesetzes (gesetzliche Unfallversicherung)"
+    },
+    {
+      "uri": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+      "checked": "2026-12-23",
+      "label": "Deutsches Rotes Kreuz: Hitzschlag - was tun?"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7469431/",
+      "checked": "2026-12-23",
+      "label": "Loyd, C. et al. (2020): Prevalence of Hospital-Associated Disability in Older Adults: A Meta-analysis. Journal of the American Medical Directors Association 21(4), 455–461.e5. DOI 10.1016/j.jamda.2019.09.015"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__39.html",
+      "checked": "2026-12-23",
+      "label": "§ 39 SGB V: Krankenhausbehandlung (Absatz 1a: Entlassmanagement)"
+    },
+    {
+      "uri": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/entlassung",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Entlassung"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867723/",
+      "checked": "2026-12-23",
+      "label": "Gonçalves-Bradley, D. C. et al. (2022): Discharge planning from hospital. Cochrane Database of Systematic Reviews 2022(2), CD000313. DOI 10.1002/14651858.CD000313.pub6"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__18a.html",
+      "checked": "2026-12-23",
+      "label": "§ 18a SGB XI: Begutachtungsverfahren"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__39e.html",
+      "checked": "2026-12-23",
+      "label": "§ 39e SGB V: Übergangspflege im Krankenhaus oder in einer sektorenübergreifenden Versorgungseinrichtung"
+    },
+    {
+      "uri": "https://ideas.repec.org/a/eee/jhecon/v56y2017icp1-18.html",
+      "checked": "2026-12-23",
+      "label": "Schmitz, H. & Westphal, M. (2017): Informal care and long-term labor market outcomes. Journal of Health Economics 56, 1–18. DOI 10.1016/j.jhealeco.2017.09.002 (Zusammenfassung bei RePEc)"
     }
   ],
   "atoms": [
@@ -894,6 +1194,538 @@
       ]
     },
     {
+      "id": "01MAJCAT4RR8AH4T6W1RK2PY9M",
+      "atom_uri": "urn:zam:atom:01MAJCAT4RR8AH4T6W1RK2PY9M",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-selbstbestimmung-achten",
+      "title": "Selbstbestimmung und Schutz abwägen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=selbstbestimmung-achten",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE30XCSEBPW7KHF6M9B",
+          "rationale": "Ob ein Eingriff nötig ist, lässt sich nur an genauen Beobachtungen entscheiden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Auf Augenhöhe reden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4R4A2C21G8GP2DP4RR",
+          "slug": "ae-nein-erwachsen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Deine Mutter kennt ein Risiko, versteht die Folgen und geht es trotzdem ein. Wer entscheidet?",
+          "concept": "Sie selbst, auch wenn du es anders machen würdest.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=selbstbestimmung-achten",
+          "materiality": "material",
+          "sample_solution": "Das Alter ändert daran nichts. Solange nur sie betroffen ist, darfst du raten, bitten und Hilfe anbieten.",
+          "choice_distractors": [
+            {
+              "text": "Die Hausarztpraxis, weil sie die Gesundheit am besten kennt.",
+              "reason": "Die Praxis berät. Entscheiden darf sie nicht."
+            },
+            {
+              "text": "Das älteste Kind, wenn sich die Geschwister einig sind.",
+              "reason": "Einigkeit unter den Kindern gibt ihnen kein Recht, für die Mutter zu entscheiden."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie selbst, auch wenn du es anders machen würdest.",
+              "Die Kinder, weil sie sich um die Folgen kümmern müssen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RXK1F6FNQ08SV272A",
+          "slug": "ae-grenze-andere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann zählt nicht mehr nur der Wille deiner Eltern?",
+          "concept": "Wenn andere in Gefahr sind oder eine Krankheit das Verstehen nimmt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=selbstbestimmung-achten",
+          "materiality": "material",
+          "sample_solution": "Dann holst du Hilfe, zum Beispiel in der Praxis. Auch dann gilt der kleinste Eingriff, der hilft, und die Wünsche deiner Eltern zählen weiter.",
+          "choice_distractors": [
+            {
+              "text": "Wenn die Kinder sich Sorgen machen und deshalb schlecht schlafen.",
+              "reason": "Sorgen sind ein Grund zu reden, aber kein Recht einzugreifen."
+            },
+            {
+              "text": "Wenn sich die Nachbarn über die Unordnung im Haus beschweren.",
+              "reason": "Unordnung allein bringt niemanden in Gefahr."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn andere in Gefahr sind oder eine Krankheit das Verstehen nimmt.",
+              "Wenn sie sehr alt sind und sich nichts mehr sagen lassen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RT3P4TE65GR87499P",
+          "slug": "ae-zwei-fragen-eingriff",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche zwei Fragen stellst du dir, bevor du in den Alltag deiner Eltern eingreifst?",
+          "concept": "Was kann passieren, wenn ich nichts tue, und was geht verloren, wenn ich eingreife?",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=selbstbestimmung-achten",
+          "materiality": "material",
+          "sample_solution": "Schutz und Freiheit ziehen oft in verschiedene Richtungen. Wer nur die Gefahr sieht, übersieht leicht, was ein Eingriff kostet.",
+          "choice_distractors": [
+            {
+              "text": "Was kostet die Hilfe im Monat, und wer aus der Familie bezahlt sie am Ende?",
+              "reason": "Geld ist wichtig, sagt aber nichts darüber, ob der Eingriff richtig ist."
+            },
+            {
+              "text": "Was denken die Nachbarn darüber, und was sagen die Geschwister dazu?",
+              "reason": "Es geht um das Leben deiner Eltern und nicht um die Meinung der anderen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4RY6TRNHEA28E4ZSJR",
+          "slug": "ae-kleinster-schritt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein Vater will weiter selbst Fenster putzen und kennt die Sturzgefahr. Was suchst du statt eines Verbots?",
+          "concept": "Den kleinsten Schritt, der es sicherer macht und ihm die Arbeit lässt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=selbstbestimmung-achten",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel eine standfeste Leiter mit Haltebügel, oder er putzt nur, wenn jemand im Haus ist.",
+          "choice_distractors": [
+            {
+              "text": "Einen Weg, die Leiter unbemerkt aus dem Haus zu schaffen.",
+              "reason": "Das kostet Vertrauen, und beim nächsten Mal steigt er vielleicht auf einen Stuhl."
+            },
+            {
+              "text": "Eine Geschichte, die ihn so erschreckt, dass er von selbst aufhört.",
+              "reason": "Angst macht Druck und ersetzt keine gemeinsame Lösung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4R2MKEAVKX65GXD3GT",
+      "atom_uri": "urn:zam:atom:01MAJCAT4R2MKEAVKX65GXD3GT",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-hilfe-anbieten",
+      "title": "Hilfe anbieten, ohne zu bestimmen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hilfe-anbieten",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RR8AH4T6W1RK2PY9M",
+          "rationale": "Wer die Entscheidung bei den Eltern lässt, macht ein Angebot und keine Vorschrift."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Auf Augenhöhe reden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RBDNSC091DK1PAGY2",
+          "slug": "ae-druck-oder-wahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Satz lässt deiner Mutter beim Einkaufen eine echte Wahl?",
+          "concept": "„Möchtest du liefern lassen, oder bestellen wir zusammen?“",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hilfe-anbieten",
+          "materiality": "material",
+          "sample_solution": "Zwei Möglichkeiten, mit denen beide leben können, sind ein Angebot. Ein fertiger Beschluss mit Fragezeichen ist keines.",
+          "choice_distractors": [
+            {
+              "text": "„Ich bestelle ab morgen für dich, das ist doch gut so?“",
+              "reason": "Hier ist alles schon entschieden, gefragt wird nur zum Schein."
+            },
+            {
+              "text": "„Wer soll denn sonst für dich einkaufen, wenn nicht ich?“",
+              "reason": "Die Frage macht ein schlechtes Gewissen und bietet nichts an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„Möchtest du liefern lassen, oder bestellen wir zusammen?“",
+              "„Du willst doch auch, dass ich ruhig schlafen kann?“"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RTR20BP3G85XF96B7",
+          "slug": "ae-nein-stehen-lassen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Dein Vater sagt Nein zu einer Haushaltshilfe. Wie beendest du das Gespräch gut?",
+          "concept": "Das Nein gelten lassen und fragen, wann ihr weiterredet.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hilfe-anbieten",
+          "materiality": "material",
+          "sample_solution": "Ein Nein ist oft der Stand von heute. Mit einem neuen Zeitpunkt bleibt das Thema offen, ohne dass du drängst.",
+          "choice_distractors": [
+            {
+              "text": "Das Thema fallen lassen und nie wieder ansprechen.",
+              "reason": "Dann fehlt später der Anknüpfungspunkt, wenn sich etwas ändert."
+            },
+            {
+              "text": "Die Hilfe trotzdem bestellen und später davon erzählen.",
+              "reason": "Das übergeht das Nein und kostet Vertrauen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Nein gelten lassen und fragen, wann ihr weiterredet.",
+              "Noch drei Gründe nennen, bis er am Ende doch nachgibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RFAFJYW2M6QBARWER",
+          "slug": "ae-gespraech-anfang",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du willst bei deinen Eltern ein heikles Thema ansprechen. Womit fängst du an, und was folgt darauf?",
+          "concept": "Mit einer genauen Beobachtung und danach mit einer offenen Frage.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hilfe-anbieten",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel: „Mir ist aufgefallen, dass die Wäsche im Flur steht. Wie kommst du damit zurecht?“ Dann hörst du erst einmal zu.",
+          "choice_distractors": [
+            {
+              "text": "Mit der fertigen Lösung und danach mit den Kosten im Monat.",
+              "reason": "Die Lösung kommt erst, wenn du weißt, was deine Eltern stört."
+            },
+            {
+              "text": "Mit einer Liste der Fehler und danach mit einem guten Rat.",
+              "reason": "Eine Fehlerliste klingt wie ein Vorwurf, und das Zuhören fehlt."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4R8W7ZCHWAAPFH8C5Y",
+          "slug": "ae-klein-anfangen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum schlägst du deinen Eltern erst eine kleine Hilfe vor und keinen ganzen Plan?",
+          "concept": "Ein kleiner Schritt ist leichter anzunehmen, und später kann etwas dazukommen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hilfe-anbieten",
+          "materiality": "material",
+          "sample_solution": "So können sich deine Eltern an Unterstützung gewöhnen und behalten den Überblick.",
+          "choice_distractors": [
+            {
+              "text": "Ein ganzer Plan muss vorher von der Pflegekasse genehmigt werden.",
+              "reason": "Eine Haushaltshilfe dürfen deine Eltern jederzeit selbst bezahlen."
+            },
+            {
+              "text": "Eine kleine Hilfe verpflichtet sie dazu, später mehr anzunehmen.",
+              "reason": "Niemand verpflichtet sich damit. Deine Eltern dürfen jederzeit wieder ablehnen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4R86QM57N8NZ7Z34XZ",
+      "atom_uri": "urn:zam:atom:01MAJCAT4R86QM57N8NZ7Z34XZ",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-reden-bei-demenz",
+      "title": "Reden mit Menschen mit Demenz",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=reden-bei-demenz",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE30HQ9QBABHFZNMYG7",
+          "rationale": "Erst die Abklärung zeigt, ob hinter dem Vergessen eine Demenz steckt."
+        },
+        {
+          "atom_id": "01MAJCAT4R2MKEAVKX65GXD3GT",
+          "rationale": "Zuhören und zwei Möglichkeiten anbieten hilft auch hier."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Auf Augenhöhe reden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RKP09ZS6T7Z2R91KF",
+          "slug": "ae-gefuehl-statt-berichtigen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Dein Vater hat eine Demenz und sagt: „Meine Mutter wartet auf mich.“ Sie ist lange tot. Was hilft eher?",
+          "concept": "Nach der Mutter fragen und auf das Gefühl eingehen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=reden-bei-demenz",
+          "materiality": "material",
+          "sample_solution": "„Deine Mutter kocht wohl gut?“ behauptet nichts Falsches und nimmt auf, was ihn gerade bewegt.",
+          "choice_distractors": [
+            {
+              "text": "Sagen, dass sie später kommt, damit er sich beruhigt.",
+              "reason": "Du musst nichts Falsches behaupten, um das Gefühl aufzunehmen."
+            },
+            {
+              "text": "Nichts antworten, damit der Gedanke von selbst vergeht.",
+              "reason": "Ohne Antwort bleibt er mit dem Gefühl allein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach der Mutter fragen und auf das Gefühl eingehen.",
+              "Ruhig erklären, dass sie vor vielen Jahren gestorben ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RHW4NXY9Q7TFH3TV6",
+          "slug": "ae-einfach-nicht-kindlich",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie sprichst du mit einem Menschen, der eine Demenz hat?",
+          "concept": "In kurzen Sätzen, mit Blickkontakt und wie mit Erwachsenen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=reden-bei-demenz",
+          "materiality": "material",
+          "sample_solution": "Einfach heißt nicht kindlich. In Pflegeheimen ging Babysprache häufiger mit Abwehr einher als normales Sprechen.",
+          "choice_distractors": [
+            {
+              "text": "Laut und sehr ausführlich, damit möglichst nichts verloren geht.",
+              "reason": "Viele Gedanken auf einmal sind schwer zu behalten."
+            },
+            {
+              "text": "Möglichst wenig, damit es für beide nicht zu anstrengend wird.",
+              "reason": "Kontakt tut gut. Es kommt auf einfache Sätze an, nicht auf Schweigen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In kurzen Sätzen, mit Blickkontakt und wie mit Erwachsenen.",
+              "In hoher, singender Stimme, damit es freundlich klingt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RKVK0CNBJAS74BRSE",
+          "slug": "ae-zwei-dinge-anbieten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Deiner Mutter fallen wegen einer Demenz offene Fragen schwer. Wie fragst du stattdessen?",
+          "concept": "Mit einer Ja-Nein-Frage oder mit zwei Dingen zur Auswahl.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=reden-bei-demenz",
+          "materiality": "material",
+          "sample_solution": "„Tee oder Kaffee?“ ist leichter als „Was möchtest du trinken?“ Lass danach genug Zeit für die Antwort.",
+          "choice_distractors": [
+            {
+              "text": "Mit einer langen Liste, damit keine Möglichkeit fehlt.",
+              "reason": "Viele Möglichkeiten auf einmal überfordern leicht."
+            },
+            {
+              "text": "Gar nicht mehr, ich entscheide dann lieber für sie.",
+              "reason": "Kleine Entscheidungen kann sie oft noch selbst treffen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4R2X45X1VMB5P3R3AK",
+          "slug": "ae-demenz-ploetzlich-anders",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Deine Tante hat eine Demenz und ist zu Hause seit heute früh viel verwirrter als sonst. Was vermutest du, und was tust du?",
+          "concept": "Ein Delir kann dahinterstecken, deshalb rufe ich die 112.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=reden-bei-demenz",
+          "materiality": "material",
+          "sample_solution": "Eine Demenz verändert sich langsam. Eine plötzliche Verschlechterung hat oft eine eigene Ursache, zum Beispiel eine Infektion oder ein neues Medikament.",
+          "choice_distractors": [
+            {
+              "text": "Die Demenz schreitet voran, deshalb warte ich erst einmal ab.",
+              "reason": "Ein Sprung innerhalb von Stunden passt nicht zum üblichen Verlauf."
+            },
+            {
+              "text": "Sie hat schlecht geschlafen, deshalb lasse ich sie ausruhen.",
+              "reason": "Plötzliche Verwirrtheit gehört sofort abgeklärt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4RNZJ4VZH59HHGRSJP",
+      "atom_uri": "urn:zam:atom:01MAJCAT4RNZJ4VZH59HHGRSJP",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-autofahren-ansprechen",
+      "title": "Autofahren im Alter ansprechen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=autofahren-ansprechen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RR8AH4T6W1RK2PY9M",
+          "rationale": "Am Steuer sind andere in Gefahr. Deshalb entscheidet hier nicht allein der eigene Wille."
+        },
+        {
+          "atom_id": "01MAJCAT4R2MKEAVKX65GXD3GT",
+          "rationale": "Auch dieses Gespräch beginnt mit einer Beobachtung und einer Frage."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-2",
+          "topic_title": "Auf Augenhöhe reden"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RRBJXZRTCT14KTNZH",
+          "slug": "ae-alter-kein-warnzeichen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Dein Vater ist hochbetagt und fährt noch Auto. Worauf achtest du?",
+          "concept": "Auf Warnzeichen beim Fahren und nicht auf das Geburtsjahr.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=autofahren-ansprechen",
+          "materiality": "material",
+          "sample_solution": "Dazu gehören übersehene Schilder, Unsicherheit an Kreuzungen und Verfahren auf bekannten Strecken.",
+          "choice_distractors": [
+            {
+              "text": "Auf die vielen Jahre, in denen er ohne Unfall gefahren ist.",
+              "reason": "Frühere Jahre sagen wenig darüber, wie er heute fährt."
+            },
+            {
+              "text": "Auf das Auto, denn ein neues Modell gleicht vieles aus.",
+              "reason": "Technik ersetzt nicht die Fähigkeit, sicher zu fahren."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf Warnzeichen beim Fahren und nicht auf das Geburtsjahr.",
+              "Auf das Alter, denn irgendwann ist automatisch Schluss."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4R1WYC4S0TSX4GQKRP",
+          "slug": "ae-fahren-mittelschwere-demenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gilt für das Autofahren ab einer mittelschweren Demenz?",
+          "concept": "Das Fahren muss enden, auch auf kurzen Strecken.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=autofahren-ansprechen",
+          "materiality": "material",
+          "sample_solution": "Bei einer leichten Demenz wird im Einzelfall geprüft, und zwar immer wieder.",
+          "choice_distractors": [
+            {
+              "text": "Es geht weiter, aber nur noch bei Tag und gutem Wetter.",
+              "reason": "Die Gefahr besteht auch am Tag und auf bekannten Wegen."
+            },
+            {
+              "text": "Das Fahren regelt die betroffene Person selbst.",
+              "reason": "Am Steuer geht es auch um das Leben der anderen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Fahren muss enden, auch auf kurzen Strecken.",
+              "Es geht weiter, solange jemand daneben sitzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RVPYMHP3A6X1BEAPK",
+          "slug": "ae-fahren-klaeren",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Dir sind mehrere Warnzeichen am Steuer aufgefallen. Wer kann das Fahren beurteilen, damit du es nicht musst?",
+          "concept": "Die Praxis und eine fachkundige Person bei einer Probefahrt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=autofahren-ansprechen",
+          "materiality": "material",
+          "sample_solution": "In der Praxis geht es um Augen, Medikamente und Gedächtnis. Die Fahrverhaltensprobe zeigt, wie es auf der Straße läuft.",
+          "choice_distractors": [
+            {
+              "text": "Die Werkstatt bei der nächsten Inspektion des Autos.",
+              "reason": "Sie prüft das Auto und nicht den Menschen am Steuer."
+            },
+            {
+              "text": "Die Versicherung anhand der Jahre ohne einen Unfall.",
+              "reason": "Unfallfreie Jahre sagen nichts über den Stand von heute."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4RCBBCA4N3NZ6JK015",
+          "slug": "ae-fahren-trotz-warnzeichen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein Vater fährt trotz klarer Warnzeichen weiter und will nichts klären lassen. Wen kannst du einschalten?",
+          "concept": "Die Praxis und die Fahrerlaubnisbehörde, bei akuter Gefahr die 110.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=autofahren-ansprechen",
+          "materiality": "material",
+          "sample_solution": "Sag ihm offen, was du tun wirst und warum. Heimlich den Schlüssel zu verstecken klärt nichts und kostet Vertrauen.",
+          "choice_distractors": [
+            {
+              "text": "Niemanden, denn am Steuer zählt allein der eigene Wille.",
+              "reason": "Hier sind andere in Gefahr. Deshalb darf und soll es geklärt werden."
+            },
+            {
+              "text": "Die Nachbarn, damit sie unbemerkt den Autoschlüssel verstecken.",
+              "reason": "Das täuscht ihn, und ob er noch fahren kann, bleibt offen."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "01MAJ77TE3YPQEJFD04HG463WN",
       "atom_uri": "urn:zam:atom:01MAJ77TE3YPQEJFD04HG463WN",
       "namespace": "zam-academy-alternde-eltern",
@@ -1411,6 +2243,542 @@
             {
               "text": "Zuerst die Geschwister, um die Schuld zu klären.",
               "reason": "Das kostet Zeit und hilft niemandem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4RA8J92FHVZMYW1WJT",
+      "atom_uri": "urn:zam:atom:01MAJCAT4RA8J92FHVZMYW1WJT",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-pflegegrad-beantragen",
+      "title": "Pflegegrad beantragen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=pflegegrad-beantragen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE30XCSEBPW7KHF6M9B",
+          "rationale": "Datierte Beobachtungen sind die beste Vorbereitung auf die Begutachtung."
+        },
+        {
+          "atom_id": "01MAJ77TE3YPQEJFD04HG463WN",
+          "rationale": "Wer den Antrag für die Eltern stellt, braucht dafür eine Vollmacht."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Das Pflegesystem nutzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RTYSSVNTN988V4APH",
+          "slug": "ae-pflegegrad-misst-hilfe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was misst ein Pflegegrad?",
+          "concept": "Wobei jemand im Alltag Hilfe durch andere braucht.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=pflegegrad-beantragen",
+          "materiality": "material",
+          "sample_solution": "Zwei Menschen mit derselben Krankheit können deshalb verschiedene Pflegegrade haben.",
+          "choice_distractors": [
+            {
+              "text": "Wie viele Medikamente jemand am Tag einnehmen muss.",
+              "reason": "Medikamente zählen nur, wenn jemand dabei Hilfe braucht."
+            },
+            {
+              "text": "Wie alt jemand ist und wie lange die Krankheit dauert.",
+              "reason": "Das Alter bringt keine Punkte."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wobei jemand im Alltag Hilfe durch andere braucht.",
+              "Wie schwer die Diagnose im Arztbrief eingestuft ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4REMDFX1FH60AQ81FF",
+          "slug": "ae-pflegegrad-selbstversorgung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Bereich zählt bei der Einstufung in einen Pflegegrad am meisten?",
+          "concept": "Die Selbstversorgung, also Waschen, Anziehen und Essen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=pflegegrad-beantragen",
+          "materiality": "material",
+          "sample_solution": "Nach dem Haushalt wird auch gefragt. Für den Pflegegrad zählt er aber nicht.",
+          "choice_distractors": [
+            {
+              "text": "Die Mobilität, also Aufstehen, Gehen und Treppensteigen.",
+              "reason": "Sie zählt mit, hat aber das kleinste Gewicht."
+            },
+            {
+              "text": "Die Krankheit, also Zahl und Schwere der Diagnosen.",
+              "reason": "Diagnosen bringen für sich allein keine Punkte."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Selbstversorgung, also Waschen, Anziehen und Essen.",
+              "Der Haushalt, also Putzen, Kochen und Einkaufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4R50QB9VWKDRFQP2H8",
+          "slug": "ae-begutachtung-vorbereiten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Der Medizinische Dienst kommt zur Begutachtung. Wie bereitest du dich vor?",
+          "concept": "Ich schreibe über längere Zeit auf, wobei und wie oft jemand hilft.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=pflegegrad-beantragen",
+          "materiality": "material",
+          "sample_solution": "Am Termin schildert ihr einen gewöhnlichen Alltag, ohne etwas zu beschönigen oder zu übertreiben. Dabei sein sollte, wer am meisten hilft.",
+          "choice_distractors": [
+            {
+              "text": "Ich räume gründlich auf und bitte meine Mutter, sich gut zu zeigen.",
+              "reason": "Dann sieht der Medizinische Dienst nicht, wie der Alltag wirklich ist."
+            },
+            {
+              "text": "Ich sammle alle Diagnosen, denn auf den Alltag kommt es nicht an.",
+              "reason": "Umgekehrt: Gefragt ist, was im Alltag nur mit Hilfe geht."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4RG4XYB3RPAK1CZ21G",
+          "slug": "ae-bescheid-widerspruch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Der Bescheid über den Pflegegrad passt nicht zu eurem Alltag. Was tust du?",
+          "concept": "Das Gutachten mit den Notizen vergleichen und schriftlich widersprechen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=pflegegrad-beantragen",
+          "materiality": "material",
+          "sample_solution": "Achte auf die Frist, die im Bescheid steht. Die Begründung darfst du nachreichen, und Beratung dazu gibt es kostenlos.",
+          "choice_distractors": [
+            {
+              "text": "Der Pflegekasse eine kurze E-Mail schreiben, das genügt dafür.",
+              "reason": "Eine einfache E-Mail reicht für einen Widerspruch nicht."
+            },
+            {
+              "text": "Den Bescheid hinnehmen, denn ändern lässt er sich nicht mehr.",
+              "reason": "Gegen den Bescheid kannst du Widerspruch einlegen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4RXAMND6BGGE2WKXTA",
+      "atom_uri": "urn:zam:atom:01MAJCAT4RXAMND6BGGE2WKXTA",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-leistungen-kombinieren",
+      "title": "Leistungen der Pflegeversicherung kombinieren",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=leistungen-kombinieren",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RA8J92FHVZMYW1WJT",
+          "rationale": "Ohne Pflegegrad gibt es diese Leistungen nicht."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Das Pflegesystem nutzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RC6H5KGRMCEVBNWEW",
+          "slug": "ae-tagespflege-ohne-kuerzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Deine Eltern nutzen zusätzlich Tagespflege. Was passiert mit dem Pflegegeld?",
+          "concept": "Es bleibt gleich, denn die Tagespflege hat einen eigenen Topf.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=leistungen-kombinieren",
+          "materiality": "material",
+          "sample_solution": "Auch der Fahrdienst gehört dazu. Fragt die Einrichtung, was ihr selbst bezahlen müsst.",
+          "choice_distractors": [
+            {
+              "text": "Es fällt weg, sobald jemand regelmäßig außer Haus betreut wird.",
+              "reason": "Tagespflege wird nicht auf das Pflegegeld angerechnet."
+            },
+            {
+              "text": "Es geht direkt an die Einrichtung, die die Tagespflege anbietet.",
+              "reason": "Das Pflegegeld steht weiter der gepflegten Person zu."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es bleibt gleich, denn die Tagespflege hat einen eigenen Topf.",
+              "Es wird gekürzt, denn beides kommt aus demselben Topf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RZQMD5AQJ4P8XA7FQ",
+          "slug": "ae-mischung-geld-dienst",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ihr braucht nur einen Teil des Betrags für den Pflegedienst auf. Was wird aus dem Pflegegeld?",
+          "concept": "Es wird anteilig weniger.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=leistungen-kombinieren",
+          "materiality": "material",
+          "sample_solution": "Wird nur ein Teil des Betrags für den Pflegedienst gebraucht, bleibt vom Pflegegeld der entsprechende Rest.",
+          "choice_distractors": [
+            {
+              "text": "Es bleibt unverändert.",
+              "reason": "Das gilt für die Tagespflege, nicht für den Pflegedienst."
+            },
+            {
+              "text": "Es wird verdoppelt.",
+              "reason": "Mehr Hilfe von außen erhöht das Pflegegeld nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wird anteilig weniger.",
+              "Es fällt ganz weg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RMF4SY5B2H1FZX9PQ",
+          "slug": "ae-pflege-vertretung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wer zu Hause pflegt, wird krank oder braucht Urlaub. Welche zwei Arten der Vertretung bezahlt die Pflegekasse mit?",
+          "concept": "Ersatzpflege zu Hause und Kurzzeitpflege in einer Einrichtung.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=leistungen-kombinieren",
+          "materiality": "material",
+          "sample_solution": "Die Ersatzpflege geht auch stundenweise, zum Beispiel für einen freien Abend. Für beides zusammen gibt es einen gemeinsamen Betrag im Jahr.",
+          "choice_distractors": [
+            {
+              "text": "Krankengeld für die Pflegeperson und unbezahlten Urlaub.",
+              "reason": "Beides betrifft die Arbeit und nicht die Vertretung in der Pflege."
+            },
+            {
+              "text": "Einen Umzug ins Pflegeheim und danach die Rückkehr.",
+              "reason": "Für eine Vertretung muss niemand umziehen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4R36XZ62XM8NX5CMQQ",
+          "slug": "ae-pflegeberatung-finden",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Ihr blickt bei den Leistungen der Pflegeversicherung nicht durch. Wer geht sie mit euch durch, und was kostet das?",
+          "concept": "Die Pflegeberatung, und sie ist für euch kostenlos.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=leistungen-kombinieren",
+          "materiality": "material",
+          "sample_solution": "Sie kommt auf Wunsch nach Hause. Stellen in der Nähe nennt die Pflegekasse oder die Datenbank der Stiftung ZQP.",
+          "choice_distractors": [
+            {
+              "text": "Das Finanzamt, und es verlangt dafür eine Gebühr.",
+              "reason": "Das Finanzamt ist für Steuern zuständig."
+            },
+            {
+              "text": "Der Pflegedienst, und er berechnet es als Einsatz.",
+              "reason": "Auf unabhängige Pflegeberatung habt ihr einen eigenen Anspruch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4RXSZ53K24RHJC1M61",
+      "atom_uri": "urn:zam:atom:01MAJCAT4RXSZ53K24RHJC1M61",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-beruf-und-pflege",
+      "title": "Beruf und Pflege verbinden",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=beruf-und-pflege",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RA8J92FHVZMYW1WJT",
+          "rationale": "Für die längeren Auszeiten muss die Pflegebedürftigkeit nachgewiesen sein."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Das Pflegesystem nutzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RZW46NHSSJE8G0X6K",
+          "slug": "ae-akutfall-jeder-betrieb",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Deine Mutter braucht plötzlich Pflege. In welchen Betrieben darfst du dafür kurz fehlen?",
+          "concept": "In jedem Betrieb, auch in einem ganz kleinen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=beruf-und-pflege",
+          "materiality": "material",
+          "sample_solution": "Das Recht gilt für nahe Angehörige wie Eltern, nicht für Tanten oder Nachbarn. Du musst sofort Bescheid geben.",
+          "choice_distractors": [
+            {
+              "text": "Nur in Betrieben, die dem vorher zustimmen.",
+              "reason": "Im Akutfall brauchst du keine Zustimmung, du musst aber gleich Bescheid geben."
+            },
+            {
+              "text": "Nur in Betrieben des öffentlichen Dienstes.",
+              "reason": "Das Recht gilt für alle Beschäftigten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In jedem Betrieb, auch in einem ganz kleinen.",
+              "Nur in großen Betrieben mit einem Betriebsrat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4RGT4P4YRQTQD8YY9C",
+          "slug": "ae-kleiner-betrieb-vereinbarung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Dein Betrieb ist für einen Anspruch auf Pflegezeit zu klein. Was kannst du trotzdem tun?",
+          "concept": "Eine Vereinbarung beantragen. Der Betrieb muss antworten.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=beruf-und-pflege",
+          "materiality": "material",
+          "sample_solution": "Lehnt der Betrieb ab, muss er das begründen. Die kurze Auszeit im Akutfall für nahe Angehörige gilt unabhängig davon.",
+          "choice_distractors": [
+            {
+              "text": "Die Pflegekasse bitten, den Betrieb zu verpflichten.",
+              "reason": "Die Pflegekasse kann einem Betrieb keine Freistellung vorschreiben."
+            },
+            {
+              "text": "Einfach zu Hause bleiben, denn Pflege geht immer vor.",
+              "reason": "Ohne Anspruch und ohne Vereinbarung riskierst du den Arbeitsplatz."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Vereinbarung beantragen. Der Betrieb muss antworten.",
+              "Nichts. In kleinen Betrieben bleibt nur die Kündigung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4REDXSJH860X7VQYZ4",
+          "slug": "ae-rente-durch-pflege",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Du pflegst deine Eltern und arbeitest dafür weniger. Wer kann in dieser Zeit Beiträge für deine Rente zahlen?",
+          "concept": "Die Pflegekasse, wenn die Bedingungen dafür erfüllt sind.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=beruf-und-pflege",
+          "materiality": "material",
+          "sample_solution": "Es kommt auf den Pflegegrad, auf die Zeit für die Pflege und auf deine übrige Arbeitszeit an. Frag die Pflegekasse danach.",
+          "choice_distractors": [
+            {
+              "text": "Der Arbeitgeber, und zwar während der Pflege doppelt.",
+              "reason": "Der Arbeitgeber zahlt nur für das Gehalt, das du bekommst."
+            },
+            {
+              "text": "Niemand, denn Pflege in der Familie zählt dafür nie.",
+              "reason": "Doch, Pflege in der Familie kann für die Rente zählen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4RFCMNMP0TF8C4QXGV",
+          "slug": "ae-nicht-zuerst-kuendigen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wegen der Pflege denkst du an eine Kündigung. Was prüfst du vorher, damit dein Arbeitsplatz bleibt?",
+          "concept": "Kurze Auszeit, Pflegezeit und Familienpflegezeit.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=beruf-und-pflege",
+          "materiality": "material",
+          "sample_solution": "Frauen in Deutschland, die Angehörige pflegten, arbeiteten auch Jahre später seltener in Vollzeit. Eine Kündigung lässt sich schwer rückgängig machen.",
+          "choice_distractors": [
+            {
+              "text": "Pflegegeld, Tagespflege und Entlastungsbetrag.",
+              "reason": "Das sind Leistungen der Pflegekasse. Den Arbeitsplatz schützen sie nicht."
+            },
+            {
+              "text": "Eine Krankschreibung für die Zeit der Pflege.",
+              "reason": "Eine Krankschreibung gibt es nur, wenn du selbst krank bist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJCAT4R83T7Y0XFQ25SJJJ9",
+      "atom_uri": "urn:zam:atom:01MAJCAT4R83T7Y0XFQ25SJJJ9",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-klinik-und-entlassung",
+      "title": "Krankenhaus und Entlassung vorbereiten",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=klinik-und-entlassung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE356S8DVF9B6KK8H26",
+          "rationale": "Wer ein Delir erkennt, versteht, warum die Vorbereitung auf die Klinik wichtig ist."
+        },
+        {
+          "atom_id": "01MAJ77TE3HBYE8A3MZ4AK69VN",
+          "rationale": "Medikationsplan und Kopien liegen dann schon bereit."
+        },
+        {
+          "atom_id": "01MAJCAT4RA8J92FHVZMYW1WJT",
+          "rationale": "Der Antrag kann schon in der Klinik gestellt werden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-4",
+          "topic_title": "Das Pflegesystem nutzen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJCAT4RH326HD07P5BAVPQT",
+          "slug": "ae-kliniktasche-orientierung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört in die Kliniktasche, damit sich ein alter Mensch dort zurechtfindet?",
+          "concept": "Brille, Hörgerät mit Batterien, Uhr und Kalender.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=klinik-und-entlassung",
+          "materiality": "material",
+          "sample_solution": "Wer schlecht sieht und hört, verliert in fremder Umgebung leichter den Halt. Ein vertrautes Foto hilft ebenfalls.",
+          "choice_distractors": [
+            {
+              "text": "Schlafmittel, Beruhigungstee und eine Augenmaske.",
+              "reason": "Beim Zurechtfinden helfen sie nicht. Von Schlafmitteln muss das Team wissen."
+            },
+            {
+              "text": "Ausweis, Versichertenkarte und die Einweisung.",
+              "reason": "Diese Papiere braucht die Klinik. Beim Zurechtfinden helfen sie nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Brille, Hörgerät mit Batterien, Uhr und Kalender.",
+              "Bargeld, Schmuck und ein paar gute Kleider."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4R3C1V0ADY747ATVR5",
+          "slug": "ae-besuch-gegen-delir",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Wie besuchst du jemanden nach einer Operation, um einem Delir vorzubeugen?",
+          "concept": "Oft und kurz, höchstens zu zweit.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=klinik-und-entlassung",
+          "materiality": "material",
+          "sample_solution": "Sprich über Vertrautes, nenn den Tag und achte darauf, dass Brille und Hörgerät getragen werden.",
+          "choice_distractors": [
+            {
+              "text": "Möglichst gar nicht, damit Ruhe ist.",
+              "reason": "Vertraute Menschen helfen bei der Orientierung."
+            },
+            {
+              "text": "Nur nachts, wenn sonst niemand kommt.",
+              "reason": "Nachts ist Schlaf wichtig, kurze Besuche gehören in den Tag."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Oft und kurz, höchstens zu zweit.",
+              "Einmal lange, mit der ganzen Familie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJCAT4R7N4FBY7C6ZXFHXYP",
+          "slug": "ae-entlassung-frueh-planen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Deine Mutter kommt ins Krankenhaus. Wann und bei wem fragst du nach der Zeit danach?",
+          "concept": "Gleich nach der Aufnahme beim Sozialdienst der Klinik.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=klinik-und-entlassung",
+          "materiality": "material",
+          "sample_solution": "Der Sozialdienst hilft bei Pflegegrad, Hilfsmitteln und Kurzzeitpflege. Sag ehrlich, was zu Hause geht und was nicht.",
+          "choice_distractors": [
+            {
+              "text": "Am Tag der Entlassung beim Pförtner der Klinik.",
+              "reason": "Dann ist es für Pflegedienst und Hilfsmittel meist zu spät."
+            },
+            {
+              "text": "Nach der ersten Woche zu Hause bei der Krankenkasse.",
+              "reason": "Gerade in den ersten Tagen muss die Hilfe schon stehen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJCAT4RWF41P48ZD9AGNSYA",
+          "slug": "ae-medikationsplan-nach-klinik",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein Vater kommt mit einem neuen Medikationsplan aus der Klinik. Was tust du damit?",
+          "concept": "Mit dem alten vergleichen und bei Unterschieden in der Praxis fragen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=klinik-und-entlassung",
+          "materiality": "material",
+          "sample_solution": "Auch die Apotheke hilft weiter. Auf eigene Faust setzt du nichts ab und ergänzt nichts.",
+          "choice_distractors": [
+            {
+              "text": "Beide Pläne nebeneinander benutzen, damit bestimmt nichts fehlt.",
+              "reason": "So können Mittel doppelt genommen werden, und das kann gefährlich sein."
+            },
+            {
+              "text": "Den alten Plan weiter benutzen, weil der Vater ihn gut kennt.",
+              "reason": "Die Klinik hatte Gründe für die Änderungen. Klär sie mit der Praxis."
             }
           ]
         }

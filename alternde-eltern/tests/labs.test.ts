@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { findRef } from "../src/curriculum";
-import { R } from "../src/data/rechtsstand";
+import { GRADE_RULES, LIMITS, type ModuleKey, R, type RuleVersion, WEIGHTED } from "../src/data/rechtsstand";
 import { type AllLabStates, bindLab, initialLabStates, LAB_REFS, labHtml, liveSlotUpdater, wrap } from "../src/labs";
 import type { LabKind } from "../src/model/types";
 import {
@@ -29,6 +29,38 @@ import {
   SWITCHES,
   type SwitchValue,
 } from "../src/models/compass-lab";
+import {
+  calculate,
+  changeGrade,
+  dateMatters,
+  evaluateGrade,
+  gainOf,
+  GRADE_INITIAL,
+  gradeOf,
+  type GradeState,
+  MODULES,
+  PERSONS,
+  type Points,
+  rangeOf,
+  REASONS,
+  VERSIONS,
+} from "../src/models/grade-lab";
+import {
+  type BlockId,
+  BLOCKS,
+  changeLeave,
+  evaluateLeave,
+  FAMILIES,
+  type FamilyFacts,
+  fittingBlocks,
+  judgeBlock,
+  LEAVE_INITIAL,
+  type LeaveState,
+  pensionCheck,
+  SLIDERS,
+  sliderText,
+} from "../src/models/leave-lab";
+import { changeTalk, evaluateTalk, spoken, STEP_IDS, TALK_INITIAL, TALKS, type TalkState, TRAITS } from "../src/models/talk-lab";
 import { changeSign, evaluateSign, SENTENCES, SIGN_INITIAL, SIGN_SCENES, type SignState, TEMPI, WAYS } from "../src/models/sign-lab";
 import { esc } from "../src/workshop";
 
@@ -427,6 +459,395 @@ describe("Hauptlabor 3: Anruf-Prüfstand", () => {
   });
 });
 
+describe("Hauptlabor 4: Gesprächswerkstatt", () => {
+  const solve = (state: TalkState, id: string): TalkState => {
+    const talk = TALKS.find((t) => t.id === id)!;
+    return talk.steps.reduce((s, step, i) => changeTalk(s, STEP_IDS[i]!, step.sentences.find((x) => x.verdict === "right")!.id), changeTalk(state, "talkId", id));
+  };
+
+  it("starts open: no sentence chosen, no lamp on, no source that gives the answer away", () => {
+    for (const t of TALKS) {
+      const state = changeTalk(TALK_INITIAL, "talkId", t.id);
+      const ev = evaluateTalk(state);
+      expect([ev.pill, ev.statusLevel, ev.notes, doneGoals(ev.goals)]).toEqual(["noch offen", "caution", [], []]);
+      const html = labWith("talk-lab", { talk: state });
+      expect(html, t.id).not.toMatch(/data-verdict|data-on="true"|type="radio"[^>]* checked/);
+      expect(html).toContain("Die Belege erscheinen, sobald du entschieden hast.");
+      expect(html).toContain("0 / 3 erreicht");
+    }
+  });
+
+  it("has four talks with three steps, each with one fitting sentence and at least one that puts pressure on", () => {
+    expect(TALKS.map((t) => [t.nr, t.id])).toEqual([[1, "haushalt"], [2, "vollmacht"], [3, "auto"], [4, "umzug"]]);
+    expect(TALKS.filter((t) => t.danger).map((t) => t.id)).toEqual(["auto"]);
+    const places = new Set<string>();
+    for (const t of TALKS) {
+      expect(t.steps.map((s) => s.walter === "")).toEqual([true, false, false]);
+      for (const [i, step] of t.steps.entries()) {
+        const at = `${t.id} ${i + 1}`;
+        expect(step.sentences.map((s) => s.id)).toEqual(["a", "b", "c"]);
+        const right = step.sentences.filter((s) => s.verdict === "right");
+        expect(right, at).toHaveLength(1);
+        places.add(right[0]!.id);
+        expect(step.sentences.some((s) => s.traits.includes("pressure")), at).toBe(true);
+        for (const s of step.sentences) {
+          // Pressure never fits, and the fitting sentence always asks something.
+          if (s.traits.includes("pressure")) expect(s.verdict, `${at} ${s.id}`).toBe("hazard");
+          if (s.verdict === "right") expect(s.traits, at).toContain("question");
+          expect(s.traits.includes("question"), `${at} ${s.id}: ${s.text}`).toBe(s.text.endsWith("?") && !s.traits.includes("pressure"));
+          expect(s.feedback.length).toBeGreaterThan(35);
+          expect(wrap(spoken(s), 60).length, `${at} ${s.id}`).toBeLessThanOrEqual(3);
+        }
+      }
+      // The first sentence names a reason; a no gets time, except where others are in danger.
+      const right = t.steps.map((s) => s.sentences.find((x) => x.verdict === "right")!);
+      expect(right[0]!.traits).toEqual(["reason", "question"]);
+      expect(right[2]!.traits.includes("time"), t.id).toBe(!t.danger);
+    }
+    expect(places.size).toBe(3);
+    const later = TALKS[2]!.steps[2]!.sentences.find((s) => s.traits.includes("time"))!;
+    expect(later.verdict).toBe("hazard");
+  });
+
+  it("never claims that a sentence persuades Walter", () => {
+    const html = TALKS.map((t) => plain(labWith("talk-lab", { talk: solve(TALK_INITIAL, t.id) }))).join(" ");
+    expect(html).toContain("einen Satz, der sicher überzeugt, gibt es nicht");
+    expect(html).not.toMatch(/überzeugst|hat Walter überzeugt|Walter stimmt zu|wirkt immer/);
+    for (const t of TALKS) {
+      const { summary } = evaluateTalk(solve(TALK_INITIAL, t.id));
+      expect(summary).toMatch(t.danger ? /nicht das letzte Wort, weil andere in Gefahr sind/ : /Walter hat trotzdem Nein gesagt\. Das darf Walter\./);
+      expect(t.steps[2]!.walter).toMatch(/nein|nichts|nicht/i);
+    }
+  });
+
+  it("shows the lamps of every chosen sentence and its own feedback", () => {
+    for (const t of TALKS) {
+      for (const [i, step] of t.steps.entries()) {
+        for (const s of step.sentences) {
+          const state = changeTalk(changeTalk(TALK_INITIAL, "talkId", t.id), STEP_IDS[i]!, s.id);
+          const html = labWith("talk-lab", { talk: state });
+          const on = [...html.matchAll(/data-trait="(\w+)" data-on="true"/g)].map((m) => m[1]);
+          expect(on, `${t.id} ${i} ${s.id}`).toEqual(TRAITS.map((x) => x.id).filter((x) => s.traits.includes(x)));
+          expect(html).toContain(`data-step="${i + 1}" data-verdict="${s.verdict}"`);
+          expect(html).toContain(esc(`Satz ${i + 1}: ${s.feedback}`));
+          expect(html).toContain(esc(t.steps[i]!.walter));
+        }
+      }
+    }
+  });
+
+  it("counts the sentences that fall short without calling every one of them evasive", () => {
+    const talk = (s1: string, s2 = "unselected", s3 = "unselected"): TalkState => ({ ...TALK_INITIAL, s1, s2, s3 });
+    expect(evaluateTalk(talk("c")).summary).toBe("Kein Druck, aber ein Satz passt noch nicht.");
+    expect(evaluateTalk(talk("c", "b", "b")).summary).toBe("Kein Druck, aber zwei Sätze passen noch nicht.");
+    const html = labWith("talk-lab", { talk: talk("a", "b", "b") });
+    expect(html).toContain("Satz 3: nichts davon");
+    expect(html).not.toContain("weicht aus");
+  });
+
+  it("reaches each goal: no pressure, a no left standing, and the talk about danger for others", () => {
+    // Without pressure is reachable also with a sentence that dodges; then the talk is not finished well.
+    let state = changeTalk(changeTalk(changeTalk(TALK_INITIAL, "s1", "c"), "s2", "b"), "s3", "b");
+    expect(doneGoals(evaluateTalk(state).goals)).toEqual(["ohne-druck"]);
+    expect([evaluateTalk(state).pill, state.solved]).toEqual(["noch nicht rund", []]);
+    state = changeTalk(state, "s3", "a");
+    expect(doneGoals(evaluateTalk(state).goals)).toEqual([]);
+    expect(evaluateTalk(state).summary).toBe("Ein Satz macht Druck.");
+    // The second goal needs all three talks in which the no stands, not only some of them.
+    for (const id of ["haushalt", "vollmacht"]) {
+      state = solve(state, id);
+      expect(doneGoals(evaluateTalk(state).goals), id).toEqual(["ohne-druck"]);
+    }
+    state = solve(state, "umzug");
+    expect(doneGoals(evaluateTalk(state).goals)).toEqual(["ohne-druck", "nein"]);
+    state = solve(state, "auto");
+    expect(doneGoals(evaluateTalk(state).goals)).toEqual(["ohne-druck", "nein", "gefahr"]);
+    const next = changeTalk(state, "talkId", "umzug");
+    expect([next.s1, next.s2, next.s3, next.solved.length]).toEqual(["unselected", "unselected", "unselected", 4]);
+    // Waiting four weeks is no pressure, but it does not solve the talk about driving.
+    const wait = changeTalk(solve(TALK_INITIAL, "auto"), "s3", "a");
+    expect([evaluateTalk(wait).statusLevel, evaluateTalk(wait).summary]).toEqual(["hazard", "Kein Druck, aber dieser Schluss passt hier nicht."]);
+  });
+});
+
+describe("Hauptlabor 5: Pflegegrad-Rechner", () => {
+  const points = (mobility: number, mind: number, behaviour: number, selfCare: number, illness: number, daily: number): Points => ({ mobility, mind, behaviour, selfCare, illness, daily });
+
+  it("follows Anlage 2 in both versions at every border of every module", () => {
+    // Highest single points of the ranges 0 to 4: law in force, then Drucksache 727/26.
+    const old: Record<ModuleKey, number[]> = { mobility: [1, 3, 5, 9, 15], mind: [1, 5, 10, 16, 33], behaviour: [0, 2, 4, 6, 65], selfCare: [2, 7, 18, 36, 54], illness: [0, 1, 3, 5, 15], daily: [0, 3, 6, 11, 18] };
+    const next: Record<ModuleKey, number[]> = { ...old, mobility: [1, 3, 6, 9, 15], selfCare: [3, 9, 24, 39, 54], daily: [1, 3, 6, 11, 18] };
+    for (const [version, table] of [["old", old], ["new", next]] as const) {
+      for (const m of MODULES) {
+        expect(GRADE_RULES[version].ranges[m.id]).toEqual(table[m.id]);
+        expect(table[m.id].at(-1)).toBe(m.max);
+        table[m.id].forEach((highest, range) => {
+          expect(rangeOf(version, m.id, highest), `${version} ${m.id} ${highest}`).toBe(range);
+          if (range < 4) expect(rangeOf(version, m.id, highest + 1)).toBe(range + 1);
+        });
+      }
+    }
+    expect(GRADE_RULES.old.grades).toEqual([12.5, 27, 47.5, 70, 90]);
+    expect(GRADE_RULES.new.grades).toEqual([15, 30, 50, 70, 90]);
+    for (const version of ["old", "new"] as const) {
+      GRADE_RULES[version].grades.forEach((lowest, i) => {
+        expect(gradeOf(version, lowest)).toBe(i + 1);
+        expect(gradeOf(version, lowest - 0.01)).toBe(i);
+      });
+    }
+    expect(MODULES.map((m) => WEIGHTED[m.id][4])).toEqual([10, 15, 15, 40, 20, 15]);
+  });
+
+  it("adds up the examples checked by hand and counts only the higher of mind and behaviour", () => {
+    const run = (version: RuleVersion, p: Points) => [calculate(version, p).total, calculate(version, p).grade];
+    expect(run("old", points(3, 3, 0, 8, 1, 1))).toEqual([35, 2]);
+    expect(run("new", points(3, 3, 0, 8, 1, 1))).toEqual([21.25, 1]);
+    expect(run("old", points(5, 6, 0, 19, 2, 4))).toEqual([60, 3]);
+    expect(run("new", points(5, 6, 0, 19, 2, 4))).toEqual([50, 3]);
+    expect(run("old", points(0, 0, 0, 0, 0, 0))).toEqual([0, 0]);
+    expect(run("new", points(15, 33, 65, 54, 15, 18))).toEqual([100, 5]);
+    for (const [mind, behaviour, counted] of [[6, 1, "mind"], [2, 3, "behaviour"], [3, 1, "mind"]] as const) {
+      const rows = calculate("old", points(0, mind, behaviour, 0, 0, 0)).rows;
+      expect(rows.filter((r) => r.counts && r.weighted).map((r) => r.id)).toEqual([counted]);
+      expect(rows.filter((r) => !r.counts)).toHaveLength(1);
+    }
+  });
+
+  it("has three people, and the key date changes the grade of exactly one", () => {
+    expect(PERSONS.map((p) => [p.id, calculate("old", p.points).total, calculate("old", p.points).grade, calculate("new", p.points).total, calculate("new", p.points).grade])).toEqual([
+      ["mehmet", 60, 3, 50, 3],
+      ["hilde", 35, 2, 21.25, 1],
+      ["walter", 41.25, 2, 41.25, 2],
+    ]);
+    expect(PERSONS.filter((p) => dateMatters(p.points)).map((p) => p.id)).toEqual(["hilde"]);
+    // One more range of Selbstversorgung always adds the most.
+    for (const p of PERSONS) {
+      for (const version of ["old", "new"] as const) {
+        const gains = MODULES.map((m) => [m.id, gainOf(version, p.points, m.id)] as const).sort((a, b) => b[1] - a[1]);
+        expect(gains[0]).toEqual(["selfCare", 10]);
+        expect(gains[1]![1]).toBeLessThan(10);
+      }
+    }
+    expect(gainOf("old", PERSONS[0]!.points, "behaviour")).toBe(0);
+  });
+
+  it("starts with an empty calculation, no threshold and no verdict", () => {
+    for (const p of PERSONS) {
+      const state = changeGrade(GRADE_INITIAL, "personId", p.id);
+      const ev = evaluateGrade(state);
+      expect([ev.pill, ev.statusLevel, ev.notes, ev.answers, doneGoals(ev.goals)]).toEqual(["noch offen", "caution", [], [], []]);
+      const html = labWith("grade-lab", { grade: state });
+      expect(html).not.toMatch(/data-threshold|data-part|type="radio"[^>]* checked/);
+      expect(html.match(/data-weighted="open"/g)).toHaveLength(6);
+      expect(html).toContain("Die Belege erscheinen, sobald du entschieden hast.");
+    }
+    // Nothing in the picture or the list points at the answer to question 3; the chosen module is the bold one.
+    const bold = (state: GradeState) => [...labWith("grade-lab", { grade: state }).matchAll(/data-module="(\w+)"[^>]*><text [^>]*class="svg-small-strong"/g)].map((m) => m[1]);
+    expect(bold(GRADE_INITIAL)).toEqual([]);
+    for (const m of MODULES) expect(bold(changeGrade(GRADE_INITIAL, "extra", m.id))).toEqual([m.id]);
+    // An answer before the day is chosen solves nothing.
+    const early = changeGrade(GRADE_INITIAL, "changes", "nein");
+    expect([early.solved, evaluateGrade(early).pill]).toEqual([[], "noch offen"]);
+  });
+
+  it("draws bars, sum and thresholds to scale for every person and day", () => {
+    for (const p of PERSONS) {
+      for (const v of VERSIONS) {
+        const state: GradeState = { ...GRADE_INITIAL, personId: p.id, version: v.id };
+        const { total, grade, rows } = calculate(v.id, p.points);
+        const html = labWith("grade-lab", { grade: state });
+        for (const r of rows.filter((x) => x.weighted)) {
+          const bar = new RegExp(`data-module="${r.id}" data-weighted="${r.weighted}" data-counts="${r.counts}">[\\s\\S]*?<rect x="362" y="\\d+" width="([\\d.]+)" height="20"`).exec(html);
+          expect(Number(bar?.[1]), `${p.id} ${v.id} ${r.id}`).toBeCloseTo(r.weighted * 5.6, 1);
+        }
+        const parts = [...html.matchAll(/data-part="\w+" x="[\d.]+" y="\d+" width="([\d.]+)"/g)].reduce((sum, m) => sum + Number(m[1]), 0);
+        expect(parts).toBeCloseTo(total * 6.5, 0);
+        const lines = [...html.matchAll(/<line x1="([\d.]+)" y1="281"/g)].map((m) => (Number(m[1]) - 20) / 6.5);
+        lines.forEach((x, i) => expect(x).toBeCloseTo(GRADE_RULES[v.id].grades[i]!, 5));
+        expect(lines).toHaveLength(5);
+        expect(html).toContain(`data-threshold="${grade}" data-on="true"`);
+        expect(html).toContain(`Beispielrechnung für ${p.title}`);
+        expect(plain(html)).not.toMatch(/Prognose|voraussichtlicher Pflegegrad/);
+      }
+    }
+  });
+
+  it("explains each reason and each extra range, and reaches each goal", () => {
+    expect(REASONS.filter((r) => r.verdict === "right").map((r) => r.id)).toEqual(["hilfe"]);
+    for (const r of REASONS) {
+      const ev = evaluateGrade(changeGrade(GRADE_INITIAL, "reason", r.id));
+      expect(ev.answers).toEqual([{ level: r.verdict === "right" ? "ok" : "caution", text: `Frage zur Diagnose: ${r.text}` }]);
+      expect(doneGoals(ev.goals)).toEqual(r.verdict === "right" ? ["diagnose"] : []);
+    }
+    const day = changeGrade(GRADE_INITIAL, "version", "old");
+    for (const m of MODULES) {
+      const ev = evaluateGrade(changeGrade(day, "extra", m.id));
+      expect(ev.answers).toHaveLength(1);
+      expect(ev.answers[0]!.level).toBe(m.id === "selfCare" ? "ok" : "caution");
+      expect(ev.answers[0]!.text).toContain(`„${m.label}“`);
+      expect(ev.answers[0]!.text).toContain({ selfCare: "bringt 10 Punkte dazu, mehr als in jedem anderen Bereich.", behaviour: "ändert hier nichts" }[m.id as string] ?? "In einem anderen Bereich zählt sie mehr.");
+      expect(doneGoals(ev.goals)).toEqual(m.id === "selfCare" ? ["gewicht"] : []);
+      expect(labWith("grade-lab", { grade: changeGrade(day, "extra", m.id) }).includes("data-gain")).toBe(m.id !== "behaviour");
+    }
+    const undated = evaluateGrade(changeGrade(GRADE_INITIAL, "extra", "selfCare"));
+    expect([doneGoals(undated.goals), undated.answers[0]!.level]).toEqual([[], "caution"]);
+    expect(undated.answers[0]!.text).toContain("Wähl zuerst bei Frage 1 den Tag des Antrags.");
+    let state = GRADE_INITIAL;
+    for (const p of PERSONS) state = changeGrade(changeGrade(changeGrade(state, "personId", p.id), "version", "new"), "changes", dateMatters(p.points) ? "ja" : "nein");
+    expect(doneGoals(evaluateGrade(state).goals)).toEqual(["stichtag"]);
+    const wrong = changeGrade(changeGrade(changeGrade(GRADE_INITIAL, "personId", "hilde"), "version", "old"), "changes", "nein");
+    expect([wrong.solved, evaluateGrade(wrong).statusLevel]).toEqual([[], "caution"]);
+    const next = changeGrade(state, "personId", "mehmet");
+    expect([next.changes, next.version, next.solved.length]).toEqual(["unselected", "new", 3]);
+  });
+});
+
+describe("Hauptlabor 5: Rückmeldung neben der Frage", () => {
+  it("answers questions 1 and 2 before question 3 and questions 3 and 4 right after them", () => {
+    const html = labWith("grade-lab", { grade: { ...GRADE_INITIAL, version: "old", changes: "ja", extra: "mobility", reason: "mobil" } });
+    const order = ["2. Ändert der Stichtag", "Schalt zwischen den beiden Tagen", "3. Angenommen", "4. Warum", "Eine Stufe mehr Hilfe bei", "Frage zur Diagnose:"].map((t) => html.lastIndexOf(t));
+    expect(order.every((x, i) => x > (order[i - 1] ?? 0))).toBe(true);
+  });
+});
+
+describe("Hauptlabor 6: Freistellungs- und Leistungsplaner", () => {
+  const pick = (state: LeaveState, ...ids: readonly BlockId[]): LeaveState => ids.reduce((s, id) => changeLeave(s, `baustein-${id}`, "ja"), state);
+  const solve = (state: LeaveState, id: string): LeaveState => {
+    const family = FAMILIES.find((f) => f.id === id)!;
+    return pick(changeLeave(state, "familyId", id), ...fittingBlocks(family));
+  };
+  const facts = (change: Partial<FamilyFacts>): FamilyFacts => ({ staff: 40, grade: 2, acute: false, months: 3, partTime: true, ...change });
+
+  it("applies the limits 'more than 15' and 'more than 25' exactly at the border", () => {
+    expect([LIMITS.pflegezeitStaff, LIMITS.familienpflegezeitStaff]).toEqual([15, 25]);
+    const fits = (id: BlockId, staff: number) => judgeBlock(id, facts({ staff })).fits;
+    expect([15, 16, 25, 26].map((n) => [fits("pflegezeit", n), fits("familienzeit", n), fits("vereinbarung", n)])).toEqual([
+      [false, false, true],
+      [true, false, false],
+      [true, false, false],
+      [true, true, false],
+    ]);
+    for (const staff of [1, 15, 16, 900]) expect(judgeBlock("akut", facts({ staff, acute: true })).fits).toBe(true);
+    expect([6, 7].map((months) => judgeBlock("pflegezeit", facts({ months })).fits)).toEqual([true, false]);
+    expect(judgeBlock("familienzeit", facts({ partTime: false })).fits).toBe(false);
+    expect([0, 1, 2].map((grade) => judgeBlock("tagespflege", facts({ grade })).fits)).toEqual([false, false, true]);
+  });
+
+  it("applies the pension rule exactly at its limits", () => {
+    expect(pensionCheck(2, 10, 2, 30).paid).toBe(true);
+    expect([pensionCheck(1, 10, 2, 30).paid, pensionCheck(2, 9, 2, 30).paid, pensionCheck(2, 10, 1, 30).paid, pensionCheck(2, 10, 2, 31).paid]).toEqual([false, false, false, false]);
+    expect(pensionCheck(5, 40, 7, 0).paid).toBe(true);
+  });
+
+  it("has three families with different sizes, and names a reason for every block", () => {
+    expect(FAMILIES.map((f) => [f.id, f.staff, fittingBlocks(f)])).toEqual([
+      ["kim", 12, ["akut", "geld", "antrag", "vereinbarung"]],
+      ["alex", 20, ["pflegezeit", "tagespflege"]],
+      ["toni", 900, ["familienzeit", "tagespflege"]],
+    ]);
+    for (const f of FAMILIES) {
+      expect(f.text).toContain(`${f.staff} Beschäftigte`);
+      if (f.grade) expect(f.text).toContain(`Pflegegrad ${f.grade}`);
+      for (const b of BLOCKS) {
+        const state = pick(changeLeave(LEAVE_INITIAL, "familyId", f.id), b.id);
+        const { fits, reason } = judgeBlock(b.id, f);
+        const html = labWith("leave-lab", { leave: state });
+        expect(html).toContain(`data-block="${b.id}" data-picked="true" data-fits="${fits}"`);
+        expect(html).toContain(esc(`${fits ? "Passt" : "Passt nicht"}: ${b.label}. ${reason}`));
+        expect(evaluateLeave(state).statusLevel).toBe(fits ? "caution" : "hazard");
+      }
+      expect(new Set(BLOCKS.map((b) => judgeBlock(b.id, f).reason)).size).toBe(BLOCKS.length);
+    }
+  });
+
+  it("starts open: no block, no pension verdict, sliders at rest", () => {
+    for (const f of FAMILIES) {
+      const state = changeLeave(LEAVE_INITIAL, "familyId", f.id);
+      const ev = evaluateLeave(state);
+      expect([ev.pill, ev.notes, ev.side, ev.pensionState, doneGoals(ev.goals)]).toEqual(["noch offen", [], null, "open", []]);
+      const html = labWith("leave-lab", { leave: state });
+      expect(html).not.toMatch(/data-picked="true"|type="checkbox"[^>]* checked/);
+      expect(html).toContain('data-pension="open"');
+      expect(html).toContain("Die Belege erscheinen, sobald du entschieden hast.");
+    }
+    expect(SLIDERS.map((s) => LEAVE_INITIAL[s.id])).toEqual(SLIDERS.map((s) => s.start));
+  });
+
+  it("draws the firm on the scale and the sliders with their limits", () => {
+    expect(FAMILIES.map((f) => /data-size-zone="(\d)" data-on="true"/.exec(labWith("leave-lab", { leave: { ...LEAVE_INITIAL, familyId: f.id } }))![1])).toEqual(["0", "1", "2"]);
+    const zones = [...labHtml("leave-lab", initialLabStates()).matchAll(/data-size-zone="\d" data-on="\w+"><rect x="([\d.]+)"/g)].map((m) => (Number(m[1]) - 20) / 16.25);
+    expect(zones).toEqual([0, 15.5, 25.5]);
+    const state = changeLeave(changeLeave(changeLeave(LEAVE_INITIAL, "care", "12"), "days", "1"), "work", "30");
+    const html = labWith("leave-lab", { leave: state });
+    for (const [id, value, max, met, limit] of [["care", 12, 40, true, 10], ["days", 1, 7, false, 2], ["work", 30, 40, true, 30]] as const) {
+      const scale = new RegExp(`data-scale="${id}" data-value="${value}" data-met="${met}">[\\s\\S]*?width="310"[^>]*>\\s*<rect [^>]*?width="([\\d.]+)"[\\s\\S]*?<line data-limit="${limit}" x1="([\\d.]+)"`).exec(html)!;
+      expect(Number(scale[1])).toBeCloseTo((value * 310) / max, 1);
+      expect(Number(scale[2])).toBeCloseTo(218 + (limit * 310) / max, 1);
+    }
+    expect(evaluateLeave(state).side!.text).toBe("Rentenbeiträge: noch nicht. Es fehlt: mindestens Pflegegrad 2, verteilt auf mindestens 2 Tage.");
+    expect([sliderText("days", 1), sliderText("days", 2), sliderText("care", 1), sliderText("work", 0)]).toEqual(["1 Tag", "2 Tage", "1 Stunde", "0 Stunden"]);
+  });
+
+  it("counts a family as solved for exactly one of the 128 sets of blocks, and marks every wrong block", () => {
+    for (const f of FAMILIES) {
+      const start = changeLeave(LEAVE_INITIAL, "familyId", f.id);
+      expect(evaluateLeave(start).summary).toBe(`Wähl die Bausteine, die zur Lage von ${f.carer} passen.`);
+      const solved: string[][] = [];
+      for (let set = 0; set < 2 ** BLOCKS.length; set++) {
+        const ids = BLOCKS.map((b) => b.id).filter((_, i) => set & (1 << i));
+        const state = { ...start, picked: ids };
+        const ev = evaluateLeave(state);
+        if (ev.solvedNow) solved.push(ids);
+        expect(ev.wrong.map((b) => b.id)).toEqual(ids.filter((id) => !judgeBlock(id, f).fits));
+        if (set % 9) continue;
+        const marks = [...labWith("leave-lab", { leave: state }).matchAll(/data-block="(\w+)" data-picked="true" data-fits="(\w+)">[\s\S]*?class="svg-label">(.)</g)].map((m) => [m[1], m[2], m[3]]);
+        expect(marks).toEqual(ids.map((id) => (judgeBlock(id, f).fits ? [id, "true", "✓"] : [id, "false", "✕"])));
+      }
+      expect(solved, f.id).toEqual([[...fittingBlocks(f)]]);
+      // The same through the inputs: one block too many solves nothing.
+      const extra = BLOCKS.map((b) => b.id).find((id) => !judgeBlock(id, f).fits)!;
+      expect(pick(start, extra, ...fittingBlocks(f)).solved).toEqual([]);
+    }
+  });
+
+  it("reaches each goal", () => {
+    let state = pick(LEAVE_INITIAL, "akut", "geld", "antrag");
+    expect(doneGoals(evaluateLeave(state).goals)).toEqual(["akut"]);
+    expect(doneGoals(evaluateLeave(pick(state, "pflegezeit")).goals)).toEqual([]);
+    state = pick(state, "vereinbarung");
+    expect([evaluateLeave(state).pill, state.solved]).toEqual(["gelöst", ["kim"]]);
+    state = solve(state, "alex");
+    expect(doneGoals(evaluateLeave(state).goals)).toEqual(["klein"]);
+    state = solve(state, "toni");
+    for (const [key, value] of [["care", "10"], ["days", "2"], ["work", "30"]] as const) {
+      expect(doneGoals(evaluateLeave(state).goals)).toEqual(["klein"]);
+      state = changeLeave(state, key, value);
+    }
+    expect(doneGoals(evaluateLeave(state).goals)).toEqual(["klein", "rente"]);
+    // Below the minimum of the Familienpflegezeit the pension rule still holds, the goal does not.
+    const low = changeLeave(state, "work", "14");
+    expect(doneGoals(evaluateLeave(low).goals)).toEqual(["klein"]);
+    expect([evaluateLeave(low).pension.paid, evaluateLeave(low).side!.level]).toEqual([true, "caution"]);
+    // The picture says so too: no green verdict, a gold bar and both limits of the working week.
+    const lowHtml = labWith("leave-lab", { leave: low });
+    expect([evaluateLeave(low).pill, evaluateLeave(low).statusLevel]).toEqual(["zu wenig Arbeitszeit", "caution"]);
+    expect(lowHtml).toContain('data-scale="work" data-value="14" data-met="false"');
+    expect(lowHtml).toContain("15 bis 30 Stunden");
+    expect([...lowHtml.matchAll(/data-limit="(\d+)"/g)].map((m) => Number(m[1]))).toEqual([10, 2, 30, 15]);
+    expect(narrowRows(lowHtml).Arbeitszeit).toBe("zu wenig, mindestens 15 Stunden");
+    const enough = changeLeave(state, "work", "15");
+    expect([evaluateLeave(enough).pill, evaluateLeave(enough).statusLevel, doneGoals(evaluateLeave(enough).goals)]).toEqual(["gelöst", "ok", ["klein", "rente"]]);
+    // A block that does not fit keeps the pension goal open.
+    expect(doneGoals(evaluateLeave(pick(changeLeave(LEAVE_INITIAL, "familyId", "toni"), ...BLOCKS.map((b) => b.id))).goals)).toEqual([]);
+    const all = pick(state, ...BLOCKS.map((b) => b.id));
+    expect([all.solved.length, evaluateLeave(all).pension.paid, doneGoals(evaluateLeave(all).goals)]).toEqual([3, true, ["klein"]]);
+    const next = changeLeave(state, "familyId", "kim");
+    expect([next.picked, next.care, next.days, next.work, next.moved, next.solved.length]).toEqual([[], 0, 0, 40, false, 3]);
+    // Taking a block out again leaves no trace.
+    expect(changeLeave(pick(LEAVE_INITIAL, "akut"), "baustein-akut", "nein").picked).toEqual([]);
+  });
+});
+
 /** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
 function splitLab(html: string): { slots: Record<string, string>; frame: string } {
   const slots: Record<string, string> = {};
@@ -465,7 +886,7 @@ const narrowRows = (html: string): Record<string, string> =>
     [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
   );
 
-/** Inputs for every kind of control in the three labs: selector, new value. */
+/** Inputs for every kind of control in the six labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "sign-guide": [
     ['[data-zl="tempo"][value="jahre"]', true],
@@ -502,6 +923,38 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-ap="callId"]', "praxis"],
     ['[data-ap="heard"]', "1"],
     ['[data-ap="after"][value="klaeren"]', true],
+  ],
+  "talk-lab": [
+    ['[data-gw="s1"][value="b"]', true],
+    ['[data-gw="s1"][value="a"]', true],
+    ['[data-gw="s2"][value="b"]', true],
+    ['[data-gw="s3"][value="b"]', true],
+    ['[data-gw="s3"][value="c"]', true],
+    ['[data-gw="talkId"]', "auto"],
+    ['[data-gw="s3"][value="a"]', true],
+  ],
+  "grade-lab": [
+    ['[data-pr="extra"][value="illness"]', true],
+    ['[data-pr="version"][value="old"]', true],
+    ['[data-pr="changes"][value="ja"]', true],
+    ['[data-pr="changes"][value="nein"]', true],
+    ['[data-pr="extra"][value="selfCare"]', true],
+    ['[data-pr="reason"][value="darf"]', true],
+    ['[data-pr="reason"][value="hilfe"]', true],
+    ['[data-pr="personId"]', "hilde"],
+    ['[data-pr="version"][value="new"]', true],
+    ['[data-pr="changes"][value="ja"]', true],
+  ],
+  "leave-lab": [
+    ['[data-fp="baustein-akut"]', true],
+    ['[data-fp="baustein-pflegezeit"]', true],
+    ['[data-fp="baustein-pflegezeit"]', false],
+    ['[data-fp="care"]', "12"],
+    ['[data-fp="days"]', "1"],
+    ['[data-fp="familyId"]', "toni"],
+    ['[data-fp="work"]', "30"],
+    ['[data-fp="baustein-familienzeit"]', true],
+    ['[data-fp="baustein-tagespflege"]', true],
   ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
@@ -615,17 +1068,19 @@ function mountLab(kind: LabKind, states: AllLabStates) {
 describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", () => {
   afterEach(() => vi.unstubAllGlobals());
 
-  it("has exactly one status element per lab, and it is the persistent slot itself", () => {
+  it("has one status element per place of feedback, and each is the persistent slot itself", () => {
     expect([...ALL_LABS].sort()).toEqual(Object.keys(initialLabStates().reachedGoals).sort());
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
-      expect(html.match(/role="status"/g), kind).toHaveLength(1);
-      expect(html, kind).toMatch(/<div data-(zl|vk|ap)-live="status" role="status">/);
+      // The calculator answers its questions in two places, so the feedback stands next to them on a phone.
+      const slots = [...html.matchAll(/<div data-(?:zl|vk|ap|gw|pr|fp)-live="(\w+)" role="status">/g)].map((m) => m[1]);
+      expect(slots, kind).toEqual(kind === "grade-lab" ? ["status", "answers"] : ["status"]);
+      expect(html.match(/role="status"/g), kind).toHaveLength(slots.length);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all three labs, never the panel", () => {
+  it("changes only slot contents on every input in all six labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -663,7 +1118,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(zl|vk|ap)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(zl|vk|ap|gw|pr|fp)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -720,6 +1175,37 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       Rückrufregel: "Es fehlt der eigene Anruf.",
       "Gelöste Anrufe": "0 von 6",
     });
+    expect(narrowRows(labWith("talk-lab", { talk: { ...TALK_INITIAL, s1: "a", s2: "a" } }))).toEqual({
+      "Satz 1": "Anlass · Frage",
+      "Satz 2": "Druck",
+      "Satz 3": "noch offen",
+      Druck: "1 von 3 Sätzen",
+      "Geführte Gespräche": "0 von 4",
+    });
+    expect(narrowRows(labWith("grade-lab", { grade: { ...GRADE_INITIAL, personId: "hilde", version: "new" } }))).toEqual({
+      Antrag: `ab ${R.stichtag}`,
+      Mobilität: "3 von 15 → 2,5 Punkte",
+      "Verstehen und Reden": "3 von 33 → 3,75 Punkte",
+      "Verhalten und Psyche": "0 von 65 → 0 Punkte, zählt nicht mit",
+      Selbstversorgung: "8 von 54 → 10 Punkte",
+      "Umgang mit Krankheit": "1 von 15 → 5 Punkte",
+      "Alltag und Kontakte": "1 von 18 → 0 Punkte",
+      Summe: "21,25",
+      "Ergebnis der Beispielrechnung": "Pflegegrad 1",
+      Entschieden: "0 von 3",
+    });
+    const extra = labWith("grade-lab", { grade: { ...GRADE_INITIAL, version: "old", extra: "selfCare" } });
+    expect(narrowRows(extra).Selbstversorgung).toBe("19 von 54 → 30 Punkte, eine Stufe mehr: + 10");
+    // The picture is one image for screen readers, so its name holds all six modules as well.
+    const name = /class="lab-svg"[^>]*aria-label="([^"]+)"/.exec(extra)![1]!;
+    for (const m of MODULES) expect(name).toContain(`${m.label} ${PERSONS[0]!.points[m.id]} von ${m.max},`);
+    expect(name).toContain("Verhalten und Psyche 1 von 65, 3,75 Punkte, zählt nicht mit");
+    expect(narrowRows(labWith("leave-lab", { leave: { ...LEAVE_INITIAL, picked: ["akut", "pflegezeit"], moved: true } }))).toEqual({
+      Betrieb: "12 Beschäftigte",
+      Bausteine: `Kurze Auszeit im Akutfall · Pflegezeit ankündigen (bis zu ${R.pflegezeitDauer}) (passt nicht)`,
+      Rentenbeiträge: "noch nicht",
+      "Gelöste Familien": "0 von 3",
+    });
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 
@@ -730,6 +1216,12 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       const html = labWith("call-bench", { call: { ...CALL_INITIAL, callId: c.id, heard: SENTENCE_COUNT } });
       for (const s of c.sentences) expect(html).toContain(esc(s.text));
     }
+    for (const t of TALKS) {
+      const html = labWith("talk-lab", { talk: { ...TALK_INITIAL, talkId: t.id } });
+      for (const x of [t.text, ...t.steps.flatMap((s) => [s.walter, ...s.sentences.map(spoken)])]) expect(html).toContain(esc(x));
+    }
+    for (const p of PERSONS) expect(labWith("grade-lab", { grade: { ...GRADE_INITIAL, personId: p.id } })).toContain(esc(p.text));
+    for (const f of FAMILIES) expect(labWith("leave-lab", { leave: { ...LEAVE_INITIAL, familyId: f.id } })).toContain(esc(f.text));
   });
 
   it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {

@@ -947,15 +947,16 @@ dialog.app-dialog h1 {
   grid-column: 1 / -1;
 }
 
-/* A question that is not asked yet takes no room. */
-.lab-steps > :empty,
-.lab-steps:not(:has(fieldset)) {
-  display: none;
+/* Several questions of one case, rebuilt together when the case changes */
+.lab-steps {
+  display: grid;
+  gap: 18px;
 }
 
 /* Radio or checkbox group whose option texts stay fully readable on small screens */
 .lab-choice {
   display: grid;
+  align-content: start;
   gap: 8px;
   min-width: 0;
   margin: 0;
@@ -963,6 +964,11 @@ dialog.app-dialog h1 {
   border: 0;
 }
 
+.lab-question {
+  margin: 0;
+}
+
+.lab-question,
 .lab-choice legend {
   margin-bottom: 6px;
   padding: 0;

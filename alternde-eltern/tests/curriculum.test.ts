@@ -14,15 +14,20 @@ import {
   STUDIES_WITHOUT_PAGE,
   TERMS,
 } from "../src/curriculum";
-import { ANGABEN, R, RECHTSSTAND_GEPRUEFT } from "../src/data/rechtsstand";
+import { ANGABEN, GRADE_RULES, LIMITS, R, RECHTSSTAND_GEPRUEFT, WEIGHTED } from "../src/data/rechtsstand";
 import { FIGURES, renderFigure } from "../src/figures";
 import { NOISE, TEMPO_ROWS, tempoX } from "../src/figures/lb1";
+import { FREEDOM_STEPS, TRIPS } from "../src/figures/lb2";
 import { POWER_ROWS } from "../src/figures/lb3";
+import { CARE_DAY, dayX, LB4_FIGURES, LEAVES, monthX, WEEK_BRICKS } from "../src/figures/lb4";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
 import { CALLS } from "../src/models/call-lab";
 import { COMPASS_CASES } from "../src/models/compass-lab";
+import { PERSONS, REASONS } from "../src/models/grade-lab";
+import { BLOCKS, FAMILIES, judgeBlock } from "../src/models/leave-lab";
 import { SIGN_SCENES } from "../src/models/sign-lab";
+import { TALKS } from "../src/models/talk-lab";
 import { lessonTextHtml, safetyHeading } from "../src/lesson-text";
 import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
 import {
@@ -54,10 +59,18 @@ const PINNED_IDS = [
   "veraenderungen-beobachten",
   "vergesslichkeit-abklaeren",
   "hoeren-sehen-kontakt",
+  "selbstbestimmung-achten",
+  "hilfe-anbieten",
+  "reden-bei-demenz",
+  "autofahren-ansprechen",
   "vollmacht-und-betreuung",
   "patientenverfuegung-wuensche",
   "notfallmappe-digital",
   "telefonbetrug-erkennen",
+  "pflegegrad-beantragen",
+  "leistungen-kombinieren",
+  "beruf-und-pflege",
+  "klinik-und-entlassung",
 ] as const;
 
 const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
@@ -85,8 +98,12 @@ const cardTexts = cell.atoms.flatMap((a) =>
   a.practice_items.flatMap((i) => [i.question, i.concept, i.sample_solution, ...i.choice_distractors.flatMap((d) => [d.text, d.reason]), ...(i.fast_check?.options ?? [])]),
 );
 const figureTexts = Object.keys(FIGURES).flatMap((id) => FIGURES[id]!.parts.map((_, i) => renderFigure(id, i).replace(/<[^>]*>/g, "\n")));
-/** Every sentence of the three labs, so that the rules for texts hold there too. */
-const labTexts = [...JSON.stringify([SIGN_SCENES, COMPASS_CASES, CALLS]).matchAll(/"(?:title|text|label|sign|capable|urgent|proxy|spouse)":"([^"]+)"/g)].map((m) => m[1]!);
+/** Every sentence of the six labs, so that the rules for texts hold there too. */
+const labTexts = [
+  ...JSON.stringify([SIGN_SCENES, COMPASS_CASES, CALLS, TALKS, PERSONS, REASONS, BLOCKS, FAMILIES]).matchAll(
+    /"(?:title|text|label|sign|capable|urgent|proxy|spouse|scene|feedback|need|note|hint|name|sub)":"([^"]+)"/g,
+  ),
+].map((m) => m[1]!);
 const everything = [...LESSONS.flatMap(learnerTexts), ...cardTexts, ...figureTexts, ...TERMS.map((t) => t.join("\n")), ...labTexts].join("\n");
 
 /** Checks that all parts appear in this order. */
@@ -103,15 +120,17 @@ const bySlug = new Map(cell.atoms.flatMap((a) => a.practice_items).map((i) => [i
 const card = (slug: string) => bySlug.get(`ae-${slug}`)!;
 
 describe("curriculum & German learner-text conventions", () => {
-  it("pins the 8 semantic lesson IDs (LB 1 and LB 3) and attaches the 3 main labs", () => {
+  it("pins the 16 semantic lesson IDs (LB 1 to LB 4) and attaches the 6 main labs", () => {
     expect(LESSONS.map((l) => l.id)).toEqual([...PINNED_IDS]);
-    expect(CORE_LESSONS).toHaveLength(8);
-    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 3, 3, 3, 3]);
+    expect(CORE_LESSONS).toHaveLength(16);
+    expect(LESSONS.map((l) => l.lb)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
     expect(STAGES.map((s) => [s.lb, s.topicCode, s.title])).toEqual([
       [1, "etappe-1", "Veränderungen und Notfälle erkennen"],
+      [2, "etappe-2", "Auf Augenhöhe reden"],
       [3, "etappe-3", "Vorsorge und Ordnung"],
+      [4, "etappe-4", "Das Pflegesystem nutzen"],
     ]);
-    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sign-guide", "care-compass", "call-bench"]);
+    expect(LESSONS.map((l) => l.lab).filter(Boolean)).toEqual(["sign-guide", "talk-lab", "care-compass", "call-bench", "grade-lab", "leave-lab"]);
   });
 
   it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
@@ -248,13 +267,26 @@ describe("safety and honesty of the content", () => {
       "veraenderungen-beobachten": 4,
       "vergesslichkeit-abklaeren": 5,
       "hoeren-sehen-kontakt": 5,
+      "selbstbestimmung-achten": 3,
+      "hilfe-anbieten": 2,
+      "reden-bei-demenz": 3,
+      "autofahren-ansprechen": 2,
       "vollmacht-und-betreuung": 2,
       "patientenverfuegung-wuensche": 2,
       "notfallmappe-digital": 3,
       "telefonbetrug-erkennen": 1,
+      "pflegegrad-beantragen": 2,
+      "leistungen-kombinieren": 2,
+      "beruf-und-pflege": 2,
+      "klinik-und-entlassung": 3,
     });
     // Sudden confusion comes first wherever changes of the mind or an emergency are the topic.
     for (const l of LESSONS.filter((x) => x.lb === 1)) expect(noteTitles(l.id)[0], l.id).toBe(sudden);
+    expect(noteTitles("reden-bei-demenz")[0]).toBe(sudden);
+    expect(noteTitles("klinik-und-entlassung")[0]).toBe(sudden);
+    expect(noteTitles("autofahren-ansprechen")[0]).toBe("Autofahren");
+    // Those who care at home read first what to do before their own strength runs out.
+    for (const id of ["reden-bei-demenz", "pflegegrad-beantragen", "leistungen-kombinieren", "beruf-und-pflege"]) expect(noteTitles(id), id).toContain(ALL_SAFETY[3]!.title);
     expect(noteTitles("vergesslichkeit-abklaeren")).toContain("Jemand spricht davon, nicht mehr leben zu wollen");
     expect(noteTitles("telefonbetrug-erkennen")).toEqual(["Anruf mit Schock, Eile und Geldforderung: auflegen"]);
     expect(noteTitles("vollmacht-und-betreuung")).toContain("Einsperren, Festbinden, Ruhigstellen sind keine Notlösung");
@@ -279,14 +311,18 @@ describe("safety and honesty of the content", () => {
     expect([1, 2, 6, 9].map(safetyHeading)).toEqual(["Ein Hinweis, bevor du loslegst", "Zwei Hinweise, bevor du loslegst", "Sechs Hinweise, bevor du loslegst", "9 Hinweise, bevor du loslegst"]);
   });
 
-  it("keeps phone numbers, amounts and periods in one dated table", () => {
+  it("keeps phone numbers, amounts, thresholds and periods in one dated table", () => {
     const files = import.meta.glob("../src/**/*.ts", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
     expect(Object.keys(files).length).toBeGreaterThan(20);
     const known: Record<string, string[]> = {};
     for (const [name, text] of Object.entries(files)) {
       if (name.endsWith("/rechtsstand.ts")) continue;
+      const prose = text.replace(/https:\/\/[^"\s]+/g, "");
       expect(text, name).not.toMatch(/\b11[02]\b/);
-      expect(text, name).not.toMatch(/116[\s ](?:1\d\d|0)|&nbsp;11\d|0800|030[\s ]?20|0180/);
+      expect(prose, name).not.toMatch(/116[\s ](?:1\d\d|0)|&nbsp;11\d|0800|030[\s ]?20|0180/);
+      // Amounts of the care insurance are written with the sign, invented sums in a story with the word.
+      if (!name.endsWith("/sources.ts")) expect(text, name).not.toMatch(/\d[\d\s\u00a0\u202f]*€/);
+      expect(text, name).not.toMatch(/\b(?:12,5|27|47,5|70|90)(?:\s|\u00a0)Punkte/);
       expect(text, name).not.toMatch(/sechs (?:Monate|Wochen)|\d+(?:[\s ]|&nbsp;)?(?:Euro|€) (?:je|pro)|\b10 Euro\b|mindestens drei\b/);
       const spans = [...text.matchAll(/(?<![\wäöü])((?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|\d+)(?:[\s ]|&nbsp;)(?:Monaten?|Wochen|Tagen?))(?![\wäöü])/g)].map((m) => m[1]!);
       if (spans.length) known[name.split("/").pop()!] = [...new Set(spans)].sort();
@@ -295,15 +331,42 @@ describe("safety and honesty of the content", () => {
     expect(known).toEqual({
       "lb1-erkennen.ts": ["acht Wochen", "drei Monaten"],
       "lb1.ts": ["zwei Wochen"],
+      "lb2-reden.ts": ["vier Wochen"],
       "lb3-vorsorge.ts": ["vier Wochen", "zwei Tage", "zwei Tagen"],
+      // "73 Tage" is the end of "0,73 Tage", the finding of a review.
+      "lb4-pflegesystem.ts": ["73 Tage", "sieben Tage", "vier Monate", "vier Wochen"],
+      "leave-lab.ts": ["drei Monate", "vier Monate"],
       "sign-lab.ts": ["acht Wochen", "fünf Wochen", "vier Wochen", "zwei Tagen", "zwei Wochen"],
+      "talk-lab.ts": ["vier Wochen", "zwei Wochen"],
     });
     const linked = new Set(SOURCES.map((s) => s.id));
     for (const [key, a] of Object.entries(ANGABEN)) {
       expect(a.wert.length, key).toBeGreaterThan(1);
       expect(linked.has(a.quelle), `${key}: ${a.quelle}`).toBe(true);
-      expect(a.gueltigBis, key).toBeNull();
+      // Nothing in the table is unused, so a changed law leaves no forgotten line behind.
+      const used = Object.entries(files).some(([name, text]) => !name.endsWith("/rechtsstand.ts") && new RegExp(`\\bR\\.${key}\\b`).test(text));
+      expect(used, key).toBe(true);
+      if (a.gueltigBis) expect(a.gueltigBis > RECHTSSTAND_GEPRUEFT, key).toBe(true);
     }
+    expect(Object.entries(ANGABEN).filter(([, a]) => a.gueltigBis).map(([key, a]) => [key, a.gueltigBis])).toEqual([
+      ["letzterAlterTag", "2026-12-31"],
+      ["bescheidAusnahme", "2027-04-30"],
+      ["entlastungAlt", "2026-12-31"],
+      ["entlastungGrad1Bis", "2028-06-30"],
+    ]);
+    expect(Object.entries(ANGABEN).filter(([, a]) => a.gueltigAb).map(([key, a]) => [key, a.gueltigAb])).toEqual([
+      ["notvertretungDauer", "2023-01-01"],
+      ...["stichtag", "bescheidAusnahme", "entlastungNeu", "entlastungGrad1Bis", "vertretungNeu2", "vertretungNeu5"].map((key) => [key, "2027-01-01"]),
+    ]);
+    // Written down a second time from the statutes, so a slip of the finger in the table does not go unnoticed.
+    expect(Object.entries(ANGABEN).filter(([, a]) => /€|Euro/.test(a.wert)).map(([key, a]) => `${key}: ${a.wert}`)).toEqual([
+      "beglaubigung: 10 Euro",
+      "geld2: 347 €", "geld3: 599 €", "geld4: 800 €", "geld5: 990 €",
+      "dienst2: 796 €", "dienst3: 1 497 €", "dienst4: 1 859 €", "dienst5: 2 299 €",
+      "tag2: 721 €", "tag3: 1 357 €", "tag4: 1 685 €", "tag5: 2 085 €",
+      "entlastungAlt: 131 € im Monat", "entlastungNeu: 393 € im Vierteljahr",
+      "vertretung: 3 539 € im Kalenderjahr", "vertretungNeu2: 1 100 €", "vertretungNeu5: 3 000 €",
+    ]);
     expect(RECHTSSTAND_GEPRUEFT).toBe(coverage.checked);
   });
 
@@ -317,9 +380,11 @@ describe("safety and honesty of the content", () => {
 
   it("keeps cause and correlation apart", () => {
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
-    for (const id of ["kusoro-2025", "quinn-2021", "simpson-2019", "nakou-2025", "shalowitz-2006", "burnes-2017"]) expect(kindsOf(id), id).toEqual(["association"]);
-    for (const id of ["burton-2021", "ferguson-2026", "lin-2023", "detering-2010", "goetze-2025", "scheibe-2014"]) expect(kindsOf(id), id).toEqual(["experiment"]);
-    const isLaw = (id: string) => /^(bgb|gbo|lpartg|btog|stgb|sgb5)-/.test(id);
+    for (const id of ["kusoro-2025", "quinn-2021", "simpson-2019", "nakou-2025", "shalowitz-2006", "burnes-2017", "heid-2016", "heid-2017", "williams-2009", "chihuri-2016", "schmitz-2017", "kolodziej-2018", "loyd-2020"]) expect(kindsOf(id), id).toEqual(["association"]);
+    for (const id of ["burton-2021", "ferguson-2026", "lin-2023", "detering-2010", "goetze-2025", "scheibe-2014", "goncalves-2022"]) expect(kindsOf(id), id).toEqual(["experiment"]);
+    // The training cut the baby talk by lot; that less baby talk went along with less resistance is a correlation.
+    expect(kindsOf("williams-2017")).toEqual(["association", "experiment"]);
+    const isLaw = (id: string) => /^(bgb|gbo|lpartg|btog|stgb|sgb5|sgb7|sgb11|sgg|pflegezg|fpfzg|fev|pnog)-/.test(id);
     for (const c of claims) {
       // Statutes are neither advice nor a finding; a page that explains one may follow it.
       expect(c.kind === "law", c.statement).toBe(isLaw(c.refs[0]!));
@@ -327,7 +392,7 @@ describe("safety and honesty of the content", () => {
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|senkte|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(21);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(59);
     expect(textOf("hoeren-sehen-kontakt")).toMatch(/Ob die Einsamkeit der Grund war, lässt sich daraus nicht ablesen/);
   });
 
@@ -383,6 +448,112 @@ describe("safety and honesty of the content", () => {
     expect([25 / 29, 8 / 27].map((x) => Math.round(x * 100))).toEqual([86, 30]);
   });
 
+  it("leaves the decision with the parents and names where that ends", () => {
+    const text = textOf("selbstbestimmung-achten");
+    expect(findLesson("selbstbestimmung-achten")!.takeaway).toMatch(/^Deine Eltern entscheiden, auch wenn du es anders machen würdest\./);
+    expectInOrder(findLesson("selbstbestimmung-achten")!.paragraphs[4]!.text, ["Andere sind in Gefahr", "Eine Krankheit nimmt das Verstehen", "holst du Hilfe", "zählen Gerdas Wünsche", "kleinste Eingriff"]);
+    expect(text).toMatch(/Sagt Gerda Nein, ist das für sich genommen kein Zeichen von Krankheit/);
+    expect(card("nein-erwachsen").concept).toMatch(/^Sie selbst/);
+    expect(card("grenze-andere").concept).toBe("Wenn andere in Gefahr sind oder eine Krankheit das Verstehen nimmt.");
+    // Nobody knows the sentence that persuades for sure.
+    expect(textOf("hilfe-anbieten")).toMatch(/Einen Satz, der Eltern sicher überzeugt, kennt niemand/);
+    expect(everything).not.toMatch(/Sturkopf|Altersstarrsinn|überreden/i);
+  });
+
+  it("answers feelings without inventing anything, and never talks to adults like children", () => {
+    const text = textOf("reden-bei-demenz");
+    expect(text).toMatch(/Damit musst du nichts behaupten, was nicht stimmt/);
+    expect(text).toMatch(/Beides wurde in Heimen untersucht, nicht in Familien/);
+    expectInOrder(findLesson("reden-bei-demenz")!.paragraphs[4]!.text, ["Nicht jede Veränderung ist die Demenz", "Stunden oder Tagen", "Delir", "schnelle Hilfe"]);
+    expect(card("demenz-ploetzlich-anders").concept).toMatch(/112/);
+  });
+
+  it("teaches an open way to end unsafe driving and names the secret ones as a conflict", () => {
+    const text = textOf("autofahren-ansprechen");
+    expect(text).toMatch(/Dieser Kurs lehrt solche Tricks nicht/);
+    expect(text).toMatch(/Ab einer mittelschweren Demenz ist Schluss/);
+    expect(text).toMatch(/Das Recht schließt die Eignung bei schwerer Altersdemenz aus/);
+    expect(text).toMatch(/Ob das Aufhören der Grund war oder eine Krankheit dahinter, bleibt offen/);
+    expect(everything).not.toMatch(/(?:Menschen )?über (?:70|75|80) (?:dürfen|müssen)(?! nicht mehr fahren dürfen)/);
+    expect(card("alter-kein-warnzeichen").concept).toMatch(/Warnzeichen beim Fahren und nicht auf das Geburtsjahr/);
+    expectInOrder(card("fahren-trotz-warnzeichen").concept, ["Praxis", "Fahrerlaubnisbehörde", "110"]);
+  });
+
+  it("dates every rule that changes with the new law, and calls it a decision of parliament", () => {
+    const both = ["pflegegrad-beantragen", "leistungen-kombinieren"].map((id) => findLesson(id)!);
+    for (const l of both) {
+      const texts = l.paragraphs.map((p) => p.text).join("\n");
+      expect(texts, l.id).toContain(R.pnogStand);
+      expect(texts, l.id).toContain(R.letzterAlterTag);
+    }
+    // Until it is promulgated the new law is quoted as such and never as valid law.
+    const quoted = claims.filter((c) => c.refs.includes("pnog-727"));
+    expect(quoted.length).toBeGreaterThanOrEqual(4);
+    for (const c of quoted) expect(c.statement).toMatch(/^Nach dem Gesetzesbeschluss/);
+    expect(textOf("pflegegrad-beantragen")).toMatch(/Wer schon einen Pflegegrad hat, verliert ihn nicht allein wegen der neuen Grenzen/);
+    expect(textOf("pflegegrad-beantragen")).toMatch(/mit hoher Wahrscheinlichkeit zu erwarten sein, nicht mehr nur voraussichtlich/);
+    expect(textOf("pflegegrad-beantragen")).toMatch(/Wird ein Pflegegrad später noch einmal überprüft, zählt der Tag dieser Begutachtung/);
+    expect(cardTexts.join("\n")).not.toMatch(/2026|2027|Stichtag|Überbrückungsbetrag/);
+  });
+
+  it("states care benefits and time off with their conditions", () => {
+    const grade = textOf("pflegegrad-beantragen");
+    expect(grade).toContain(`${R.gewichte}`);
+    // The weights add up, and mind and behaviour share one share.
+    expect(WEIGHTED.selfCare[4] + WEIGHTED.illness[4] + WEIGHTED.mind[4] + WEIGHTED.daily[4] + WEIGHTED.mobility[4]).toBe(100);
+    expect(grade).toMatch(/Eine einfache E-Mail reicht nicht/);
+    expect(GRADE_RULES.new.grades.every((g, i) => g >= GRADE_RULES.old.grades[i]!)).toBe(true);
+
+    const money = textOf("leistungen-kombinieren");
+    expect(money).toMatch(/Pflegegeld und Pflegedienst werden deswegen nicht gekürzt/);
+    expect(money).toMatch(/Braucht ihr 40 % des Betrags für den Dienst auf, bleiben 60 % des Pflegegelds/);
+    expect(money).toMatch(/Der Entlastungsbetrag ist kein Geld auf das Konto/);
+    expect(card("tagespflege-ohne-kuerzung").concept).toMatch(/^Es bleibt gleich/);
+    expect(card("mischung-geld-dienst").concept).toBe("Es wird anteilig weniger.");
+
+    // Only a carer away for whole days loses half of the Pflegegeld.
+    expect(money).toMatch(/Bei tage- oder wochenweiser Vertretung läuft die Hälfte des Pflegegelds weiter/);
+    expect(money).toContain(`für weniger als ${R.vertretungStundenweise} aus, wird das Pflegegeld nicht gekürzt`);
+    expect(money).toContain(R.vertretungAntrag);
+
+    const job = textOf("beruf-und-pflege");
+    expect(findLesson("beruf-und-pflege")!.takeaway).toMatch(/^Kündige nicht als Erstes\. Im Akutfall darfst du für nahe Angehörige kurz fehlen, in jedem Betrieb\./);
+    // No place names the short leave as a right without saying for whom.
+    const acute = LB4_FIGURES["leave-timeline"]!;
+    const planner = Object.fromEntries((["akut", "pflegezeit", "familienzeit"] as const).map((id) => [id, judgeBlock(id, { staff: 900, grade: 2, acute: true, months: 3, partTime: true }).reason]));
+    for (const text of [
+      findLesson("beruf-und-pflege")!.paragraphs[1]!.text,
+      findLesson("beruf-und-pflege")!.quiz.explanation,
+      findLesson("beruf-und-pflege")!.workshop.entries[0]!.feedback,
+      acute.caption,
+      acute.parts[0]!.detail,
+      LEAVES[0]!.rule,
+      planner.akut!,
+      card("akutfall-jeder-betrieb").sample_solution!,
+    ]) expect(text).toMatch(/nahe Angehörige/);
+    expect(job).toMatch(/Tanten, Onkel, Nachbarn und Freunde gehören nicht dazu/);
+    // The long models need proof of the need of care, the short leave does not.
+    expect(job).toMatch(/Nachweis der Pflegekasse oder des Medizinischen Dienstes/);
+    for (const text of [planner.pflegezeit!, planner.familienzeit!, acute.parts[1]!.detail, acute.parts[2]!.detail]) expect(text).toMatch(/nachweisen|weist .* nach|Nachweis/);
+    expect(job).toMatch(/statistisch gesichert ist er nicht/);
+    expect(LIMITS.pflegezeitStaff).toBeLessThan(LIMITS.familienpflegezeitStaff);
+
+    const clinic = textOf("klinik-und-entlassung");
+    expect(clinic).toMatch(/Ein Unterschied bei den Todesfällen zeigte sich nicht/);
+    expect(clinic).toMatch(/Beides lässt sich nicht sicher vermeiden/);
+    // The review found its effects for people with an illness, not for those in for an operation such as Gerda.
+    expect(clinic).toMatch(/Ob das nach einer Hüftoperation genauso ist, lässt sich daraus nicht ablesen/);
+    expect(clinic).toMatch(/ändert nichts selbst/);
+    expect(clinic).toMatch(/sagt es sofort dem Personal/);
+  });
+
+  it("tells the same about Hilde in quiz, calculator and picture of the day", () => {
+    expect(findLesson("pflegegrad-beantragen")!.quiz.answer).toMatch(/essen kann Hilde allein/);
+    expect(PERSONS.find((p) => p.id === "hilde")!.text).toMatch(/Essen und zur Toilette gehen kann Hilde allein/);
+    expect(CARE_DAY.flatMap((r) => r.marks.map((m) => m[1])).join(" ")).not.toMatch(/\bessen\b|Toilette/i);
+    expect(textOf("pflegegrad-beantragen")).not.toMatch(/Hilde findet nicht allein von der Toilette/);
+  });
+
   it("gives the same rule against fraud in lesson, note, card and lab", () => {
     expectInOrder(findLesson("telefonbetrug-erkennen")!.paragraphs[1]!.text, ["auflegen, die bekannte Nummer selbst wählen und nichts übergeben", "nie aus dem Gespräch und nicht über die Rückruftaste", "Display", "fälschen", "110"]);
     expect(card("schockanruf-auflegen").concept).toBe("Auflegen und die bekannte Nummer selbst wählen.");
@@ -404,10 +575,18 @@ describe("safety and honesty of the content", () => {
       "veraenderungen-beobachten": "012021",
       "vergesslichkeit-abklaeren": "01202",
       "hoeren-sehen-kontakt": "01201",
+      "selbstbestimmung-achten": "00112",
+      "hilfe-anbieten": "01234",
+      "reden-bei-demenz": "10210",
+      "autofahren-ansprechen": "01102",
       "vollmacht-und-betreuung": "01233",
       "patientenverfuegung-wuensche": "01221",
       "notfallmappe-digital": "0011022",
       "telefonbetrug-erkennen": "01223",
+      "pflegegrad-beantragen": "001122",
+      "leistungen-kombinieren": "01233",
+      "beruf-und-pflege": "01212",
+      "klinik-und-entlassung": "01234",
     });
   });
 
@@ -482,6 +661,55 @@ describe("figures", () => {
     expect(html).not.toMatch(/Beatmung beginnen|umsetzen</);
   });
 
+  it("shows freedom and danger as counted steps, and calls them unmeasured", () => {
+    const html = renderFigure("freedom-scale", 0);
+    const count = (kind: string) => [...html.matchAll(new RegExp(`data-step="${kind}"`, "g"))].length;
+    expect(count("freedom")).toBe(FREEDOM_STEPS.reduce((n, s) => n + s.freedom, 0));
+    expect(count("danger")).toBe(FREEDOM_STEPS.reduce((n, s) => n + s.danger, 0));
+    expect(FIGURES["freedom-scale"]!.caption).toMatch(/gemessen ist hier nichts/);
+    // The shared solution costs no freedom; taking the ladder away does.
+    expect(FREEDOM_STEPS.map((s) => s.freedom)).toEqual([4, 4, 4, 1]);
+    expect(FREEDOM_STEPS.map((s) => s.danger)).toEqual([4, 3, 1, 1]);
+  });
+
+  it("finds a replacement for every trip of the week", () => {
+    const html = renderFigure("trip-week", 0);
+    expect(new Set(TRIPS.map((t) => t.day)).size).toBe(TRIPS.length);
+    for (const t of TRIPS) for (const word of [t.trip, ...t.way]) expect(html).toContain(word);
+  });
+
+  it("draws the weights of the assessment to scale and every help at its hour", () => {
+    const html = renderFigure("care-day", 0);
+    const bars = [...html.matchAll(/data-weight="([\d.]+)" x="\d+" y="[\d.]+" width="(\d+)"/g)].map((m) => [Number(m[1]), Number(m[2])]);
+    expect(bars.map(([w]) => w)).toEqual(CARE_DAY.map((r) => WEIGHTED[r.module][4]));
+    for (const [w, px] of bars) expect(px! / w!).toBeCloseTo(2, 6);
+    const dots = [...html.matchAll(/data-hour="([\d.]+)" cx="([\d.]+)"/g)];
+    expect(dots).toHaveLength(CARE_DAY.reduce((n, r) => n + r.marks.length, 0));
+    for (const m of dots) expect(Number(m[2])).toBeCloseTo(dayX(Number(m[1])), 6);
+  });
+
+  it("fills the week without two bricks in one cell", () => {
+    const cells = WEEK_BRICKS.flatMap((b) => b.cells.flatMap((c) => Array.from({ length: c.rows }, (_, i) => `${c.day}/${c.from + i}`)));
+    expect(new Set(cells).size).toBe(cells.length);
+    expect(cells.every((c) => /^[0-6]\/[0-2]$/.test(c))).toBe(true);
+    const own = [...renderFigure("week-bricks", 0).matchAll(/class="svg-sub">Ayşe</g)].length;
+    expect(own).toBe(7 * 3 - cells.length);
+  });
+
+  it("draws the leaves to scale with the months of the dated table", () => {
+    const html = renderFigure("leave-timeline", 0);
+    const bars = [...html.matchAll(/data-months="([\d.]+)" x="([\d.]+)" y="[\d.]+" width="([\d.]+)"/g)].map((m) => m.slice(1).map(Number));
+    expect(bars.map(([m]) => m)).toEqual(LEAVES.map((l) => l.months));
+    for (const [m, x, w] of bars) {
+      expect(x).toBe(monthX(0));
+      expect(x! + w!).toBeCloseTo(monthX(m!), 0);
+    }
+    expect(LEAVES[1]!.months).toBe(LIMITS.pflegezeitMonths);
+    expect(R.familienpflegezeitDauer).toBe(`${LEAVES[2]!.months} Monate`);
+    // Ten working days are two weeks.
+    expect(LEAVES[0]!.months * 30.4).toBeCloseTo(14, 0);
+  });
+
   it("shows no child without a power of attorney as someone who may decide", () => {
     expect(POWER_ROWS[0]!.cells.map(([kind]) => kind)).toEqual(["no", "no", "no"]);
     // Spouses: health only, and only for a time.
@@ -508,9 +736,9 @@ describe("coverage.json & cell.json contracts", () => {
     expect(coverage.sources.map((s) => [s.id, s.url, s.title])).toEqual(SOURCES.map((s) => [s.id, s.url, s.label]));
   });
 
-  it("has 8 atoms with 4 cards each, 40 independent ULIDs and valid curricula", () => {
+  it("has 16 atoms with 4 cards each, 80 independent ULIDs and valid curricula", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.12.1");
+    expect(cell.version).toBe("2026.12.2");
     expect(cell.atoms.map((a) => a.slug)).toEqual(PINNED_IDS.map((id) => `ae-${id}`));
     const seenIds = new Set<string>();
     const entropy = new Set<string>();
@@ -561,9 +789,9 @@ describe("coverage.json & cell.json contracts", () => {
       }
     });
     expect(cell).not.toHaveProperty("retired_items");
-    expect(seenIds.size).toBe(40);
-    expect(entropy.size).toBe(40);
-    expect(slugs.size).toBe(32);
+    expect(seenIds.size).toBe(80);
+    expect(entropy.size).toBe(80);
+    expect(slugs.size).toBe(64);
   });
 
   it("cites only checked pages in the cell", () => {

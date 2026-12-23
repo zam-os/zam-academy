@@ -1,5 +1,5 @@
 export type Level = 1 | 2;
-export type LabKind = "sign-guide" | "care-compass" | "call-bench";
+export type LabKind = "sign-guide" | "care-compass" | "call-bench" | "talk-lab" | "grade-lab" | "leave-lab";
 export type IconName =
   | "compass"
   | "check"
@@ -13,7 +13,9 @@ export type IconName =
   | "layers"
   | "alert"
   | "eye"
-  | "folder";
+  | "folder"
+  | "talk"
+  | "blocks";
 
 export interface Stage {
   readonly lb: 1 | 2 | 3 | 4 | 5 | 6;

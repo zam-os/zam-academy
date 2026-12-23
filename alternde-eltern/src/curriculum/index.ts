@@ -1,6 +1,8 @@
 import type { Lesson, SourceRef, StudyRef } from "../model/types";
 import { LB1_LESSONS } from "./lb1-erkennen";
+import { LB2_LESSONS } from "./lb2-reden";
 import { LB3_LESSONS } from "./lb3-vorsorge";
+import { LB4_LESSONS } from "./lb4-pflegesystem";
 import { SOURCES, STUDIES_WITHOUT_PAGE } from "./sources";
 
 export { ALL_SAFETY } from "./safety";
@@ -8,7 +10,9 @@ export { EDITORIAL_DATE, HELPLINES, SOURCES, STAGES, STUDIES_WITHOUT_PAGE, TERMS
 
 export const LESSONS: readonly Lesson[] = [
   ...LB1_LESSONS,
+  ...LB2_LESSONS,
   ...LB3_LESSONS,
+  ...LB4_LESSONS,
 ];
 
 export const CORE_LESSONS: readonly Lesson[] = LESSONS;

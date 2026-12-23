@@ -77,16 +77,24 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Inhalt (8 Lektionen, 3 Hauptlabore):
+Inhalt (16 Lektionen, 6 Hauptlabore):
 - Lernbereich 1: Veraenderungen und Notfaelle erkennen
   Ploetzlich verwirrt ist ein Notfall; Beobachten statt deuten;
   Vergesslich, dement oder depressiv?; Hoeren, Sehen und Kontakt.
   Labor: Zeichen-Lotse
+- Lernbereich 2: Auf Augenhoehe reden
+  Deine Eltern entscheiden; Hilfe anbieten, ohne zu bestimmen; Reden,
+  wenn die Erinnerung nicht stimmt; Autofahren ansprechen.
+  Labor: Gespraechswerkstatt
 - Lernbereich 3: Vorsorge und Ordnung
   Wer darf entscheiden?; Was soll geschehen?; Die Mappe fuer fuenf
   Minuten; Auflegen ist erlaubt.
   Labore: Vorsorge-Kompass, Anruf-Pruefstand
-Die Lernbereiche 2, 4, 5 und 6 folgen.
+- Lernbereich 4: Das Pflegesystem nutzen
+  Pflegegrad beantragen; Leistungen kombinieren; Im Beruf bleiben; Vom
+  Krankenhaus nach Hause.
+  Labore: Pflegegrad-Rechner, Freistellungs- und Leistungsplaner
+Die Lernbereiche 5 und 6 folgen.
 
 Wenn es ernst ist: Neu und ploetzlich verwirrt, teilnahmslos, einseitig
 schwach oder nicht weckbar: 112, auch wenn es wieder vergeht. Dringende
@@ -96,7 +104,7 @@ selbst waehlen, 110.
 Das Lernpaket ersetzt keine aerztliche oder rechtliche Beratung.
 
 Behalten mit ZAM: Die Zelle "Fürsorge für alternde Eltern (ZAM Academy)"
-(32 Karten in 8 Atomen) ist im Academy-Katalog verfuegbar.
+(64 Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;
