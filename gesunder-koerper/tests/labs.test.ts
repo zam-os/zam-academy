@@ -883,6 +883,17 @@ describe("Hauptlabor 3: Kraft-Steigerungs-Planer", () => {
     expect(goals("renate", "1", 8, 4, "reps-first", "wait")).toEqual([]);
   });
 
+  it("marks the chosen variant at once, before any repetition is set", () => {
+    const chosen = (html: string) => [...html.matchAll(/data-chosen="(\d)"/g)].map((m) => m[1]);
+    expect(chosen(labHtml("strength-planner", initialLabStates()))).toEqual([]);
+    for (const p of STRENGTH_PERSONS)
+      for (const level of ["1", "2", "3", "4"] as const) {
+        const html = labWith("strength-planner", { strength: { ...changeStrength(STRENGTH_INITIAL, "personId", p.id), level } });
+        expect(chosen(html), p.id).toEqual([level]);
+        expect(html, p.id).toContain(`Gewählt: Stufe ${level}, ${p.variants[Number(level) - 1]!.short}.`);
+      }
+  });
+
   it("calls its step of two and its easier week rules of the course, not study results", () => {
     expect(plain(labHtml("strength-planner", initialLabStates()))).toMatch(/Faustregel/);
   });

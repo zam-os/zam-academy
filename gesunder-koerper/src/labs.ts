@@ -657,11 +657,11 @@ function strengthSvg(state: StrengthState): string {
   return (
     svgFrame(
       350,
-      `Plan von ${p.name} über acht Wochen: ${ev.weeks.map((w) => `Woche ${w.week} ${planWeekText(w, p)}`).join("; ")}. ${ev.pill}`,
+      `Plan von ${p.name} über acht Wochen. ${state.level ? `Gewählt: Stufe ${state.level}, ${p.variants[Number(state.level) - 1]!.short}. ` : ""}${ev.weeks.map((w) => `Woche ${w.week} ${planWeekText(w, p)}`).join("; ")}. ${ev.pill}`,
       `${svgHead(`Acht Wochen von ${p.name}`, ev.pill, ev.statusLevel)}
       ${p.variants
         .map(
-          (v, i) => `<line x1="20" y1="${bandBase(i + 1)}" x2="${right}" y2="${bandBase(i + 1)}" class="svg-grid"/>
+          (v, i) => `${state.level === String(i + 1) ? `<rect data-chosen="${i + 1}" x="12" y="${bandBase(i + 1) - PLAN_BAND + 3}" width="${PLAN_X0 - 16}" height="${PLAN_BAND - 6}" rx="7" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="2"/>` : ""}<line x1="20" y1="${bandBase(i + 1)}" x2="${right}" y2="${bandBase(i + 1)}" class="svg-grid"/>
         <text x="20" y="${bandBase(i + 1) - 24}" class="svg-small-strong">Stufe ${i + 1}</text><text x="20" y="${bandBase(i + 1) - 8}" class="svg-sub-tiny">${esc(v.short)}</text>`,
         )
         .join("")}
