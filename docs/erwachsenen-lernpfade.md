@@ -217,18 +217,19 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 
 - **Bereich / Themenfeld:** Gesundheit & Energie › Körper & Bewegung (`koerper-alltag`)
 - **Zielgruppe:** Erwachsene
-- **Zielbild:** Schlaf, Alltagsbewegung, Grundkraft und Rückengesundheit trotz Vollzeitjob und Familienverpflichtungen verlässlich erhalten, damit Körper und Energie über Jahre tragfähig bleiben.
-- **Fachgrundlage:** WHO-Leitlinien für körperliche Aktivität und sitzendes Verhalten (2020), Deutsche Gesellschaft für Schlafforschung und Schlafmedizin (DGSM), evidenzbasierte Trainings- und Ergonomiegrundlagen (Bundeszentrale für gesundheitliche Aufklärung / BIÖG).
-- **Geplante Etappen (ca. 14–18 Lektionen):**
-  1. **Schlaf als wichtigster Energiespeicher:** Schlafdruck (Adenosin) und innere Uhr (Tageslicht, feste Aufstehzeit); realer Einfluss von Koffein, Alkohol und hellem Bildschirmlicht auf Einschlafen und Tiefschlaf.
-  2. **Alltagsbewegung ohne Zeitfresser:** Die WHO-Richtwerte (150–300 Min. moderate Aktivität + 2× Muskelkräftigung/Woche) realistisch im Alltag zusammensetzen (Wege, Treppen, Bewegungs-Snacks, aktive Familienzeit).
-  3. **Grundkraft & starker Rücken:** Warum langes Sitzen und häufiges Tragen (Kinder, Einkäufe) Beschwerden fördern; grundlegende Bewegungsmuster (Heben, Rumpfstabilität, Zug/Druck, Schulter- und Hüftmobilität) in kurzen Einheiten zu Hause.
-  4. **Belastung, Regeneration & Vorsorge:** Zeichen von Überlastung früh erkennen, Erkältungs-/Krankheitspausen respektieren, Vorsorge und ärztliche Abklärung nicht aus Trägheit aufschieben.
-- **Interaktive Labore & Visualisierungen:**
-  - *Schlaf- & Regenerations-Modell:* Interaktiver Regler für Aufstehzeit, Morgenlicht, letzten Kaffee, Alkohol und Bildschirmzeit mit SVG-Verlauf von Schlafdruck und Schlafqualität.
-  - *WHO-Wochen-Bewegungsbudget:* Maßstäbliche SVG-Balken für Ausdauer- und Kraftminuten durch konkrete Alltagsbausteine.
-  - *Hebemechanik- & Rücken-Schaubild:* Interaktive SVG-Hebelgrafik (nah am Körper vs. ausgestreckte Arme / gebeugter Rücken).
-- **ZAM-Kartenfokus:** WHO-Bewegungsrichtwerte, Halbwertszeit von Koffein, Wirkung von Alkohol auf Schlafphasen, Grundregeln ergonomischen Hebens und sinnvoller Belastungssteigerung.
+- **Vertiefter Konzept- und Auswahlplan:** [Wissenschaftliche Grundlegung, Horizontweitung, Wirksamkeitsmodell & Stoffauswahlplan](plans/2026-12-23-gesunder-koerper-konzept.md)
+- **Zielbild:** Schlaf, Bewegung und Kraft mit einem Aufwand erhalten, der in ein Leben mit Beruf und Familie passt, bei Rückenschmerz aktiv bleiben, Belastung nach Infekten und bei Hitze anpassen und erkennen, wann ein Körperzeichen harmlos ist, wann es in die Praxis gehört und wann die `112` nötig ist.
+- **Fachgrundlage:** WHO-Leitlinien zu Bewegung (2020) und chronischem Kreuzschmerz (2023), europäische Insomnie-Leitlinie (Riemann et al. 2023), DEGAM (Schutz vor Über- und Unterversorgung, 2026), IQWiG, NVL Hypertonie, Reanimationsleitlinien 2025 (GRC), G-BA-Richtlinien und STIKO-Impfkalender, BfS und DWD (UV, Hitze), Deutsche Herzstiftung, DGUV, § 6 ArbZG, § 2 LasthandhabV, § 11 ArbSchG, §§ 20, 25 SGB V sowie Cochrane-Reviews zu Rücken, Stürzen, Arthrose und Rauchstopp. Die Nationale VersorgungsLeitlinie Kreuzschmerz ist derzeit nicht gültig und wird nicht als Beleg verwendet.
+- **Einordnung:** Kein Fitnessprogramm und keine Diagnose. Schon weniger Bewegung als empfohlen ist besser als keine, und schwere körperliche Arbeit ersetzt freie Bewegung nicht. Das Paket fragt keine persönlichen Gesundheitsdaten ab. Widerlegte oder unbelegte Lehrsätze (10 000 Schritte als Schwelle, Schutz durch Hebeschulung oder Rückengurt, Dehnen gegen Muskelkater, „atypische“ Herzinfarkt-Zeichen bei Frauen) werden nicht gelehrt.
+- **Geplante Etappen — Variante B (6 Lernbereiche, 22 Lektionen, Vorschlag: Stufe 1 = LB 1 & LB 2 mit 8 Lektionen und verbindlichen Schutzhinweisen):**
+  1. **Schlafen (Stufe 1 · 4 Lektionen):** Schlafdruck, innere Uhr und Licht; Schlafbedarf und Schlafmythen; Insomnie, Schlafapnoe und KVT-I; Schlafen im Schichtdienst.
+  2. **In Bewegung kommen (Stufe 1 · 4 Lektionen):** Wochenempfehlung der WHO; Schritte und Intensität; Sitzen, Wege und Bewegungs-Snacks; sicher beginnen und Warnzeichen.
+  3. **Grundkraft (Stufe 2 · 4 Lektionen):** Kleine wirksame Dosis; Grundbewegungen ohne Geräte; Steigern; Gleichgewicht und Knochen.
+  4. **Rücken & Gelenke (Stufe 2 · 4 Lektionen):** Rückenschmerz verstehen; aktiv bleiben und Warnzeichen; Lasten klug bewegen; Arbeitsplatz, Nacken und Gelenke.
+  5. **Belastung steuern (Stufe 3 · 3 Lektionen):** Steigern und Muskelkater; Wiedereinstieg nach Infekt; Hitze und UV-Strahlung.
+  6. **Notfälle & Vorsorge (Stufe 3 · 3 Lektionen):** Herzinfarkt, Schlaganfall und Wiederbelebung; Blutdruck und Rauchstopp; Früherkennung und Impfungen informiert wählen.
+- **Interaktive Labore & Visualisierungen:** Jede Lektion erhält ein interaktives SVG-Schaubild und eine kleine Werkstatt; dazu **8 Hauptlabore** mit erfundenen Personen (*Alex & Sam*, *Kim*, *Toni* im Schichtdienst, *Renate*, 67): Schlafdruck- & Innere-Uhr-Modell, Schlafproblem-Lotse, WHO-Wochen-Bewegungsbudget, Warnzeichen-Lotse bei Belastung, Kraft-Steigerungs-Planer, Hebel- & Rücken-Prüfstand (rechnet das Lastmoment, nie ein Verletzungsrisiko), Belastungs-, Infekt- & Hitze-Planer, Vorsorge- & Früherkennungs-Kompass.
+- **ZAM-Kartenfokus:** 88 Karten (`typical_age_min: 18`, `topic_code: "etappe-<n>"`) mit dauerhaftem Entscheidungswissen: zwei Vorgänge des Schlafs, KVT-I als erste Wahl, WHO-Wochenempfehlung, kleines Kraftprogramm, Warnzeichen am Rücken, Reihenfolge bei Herzstillstand, relativer und absoluter Nutzen. Keine Karte fragt Altersgrenzen von Vorsorge und Impfungen ab. Koffein und Alkohol bleiben bei `gesunde-ernaehrung` und `traegheit-besiegen`; Abgrenzung im Konzept, Abschnitt 5.4.
 
 ---
 
