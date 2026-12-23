@@ -19,6 +19,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "Sicher starten, Bewegungswoche, Schritte und Puste, weniger sitzen",
     icon: "walk",
   },
+  {
+    lb: 3,
+    topicCode: "etappe-3",
+    title: "Grundkraft",
+    shortTitle: "Grundkraft",
+    subtitle: "Kleine Dosis, fünf Grundbewegungen, Schritt für Schritt steigern, Gleichgewicht",
+    icon: "strength",
+  },
+  {
+    lb: 4,
+    topicCode: "etappe-4",
+    title: "Rücken & Gelenke",
+    shortTitle: "Rücken & Gelenke",
+    subtitle: "Rückenschmerz verstehen, aktiv bleiben, Lasten bewegen, Schreibtisch und Knie",
+    icon: "spine",
+  },
 ];
 
 export interface HelplineEntry {
@@ -519,6 +535,293 @@ export const SOURCES: readonly SourceRef[] = [
       "Holtermann, A. et al. (2021): The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults. European Heart Journal 42(15), 1499–1511. DOI 10.1093/eurheartj/ehab087",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/",
   },
+  {
+    id: "who-kreuzschmerz",
+    short: "WHO: Kreuzschmerz",
+    label:
+      "WHO: Low back pain (Fact sheet)",
+    url: "https://www.who.int/news-room/fact-sheets/detail/low-back-pain",
+  },
+  {
+    id: "who-rueckenleitlinie",
+    short: "WHO 2023: Kreuzschmerz-Leitlinie",
+    label:
+      "WHO: WHO releases guidelines on chronic low back pain (7. Dezember 2023)",
+    url: "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain",
+  },
+  {
+    id: "iqwig-kreuzschmerz",
+    short: "IQWiG: Rückenschmerzen",
+    label:
+      "IQWiG: Rücken- und Kreuzschmerzen",
+    url: "https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html",
+  },
+  {
+    id: "iqwig-ruecken-bewegung",
+    short: "IQWiG: Bewegung bei Rückenschmerz",
+    label:
+      "IQWiG: Warum Bewegung bei Rückenschmerzen wichtig ist",
+    url: "https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html",
+  },
+  {
+    id: "iqwig-nacken",
+    short: "IQWiG: Nackenschmerzen",
+    label:
+      "IQWiG: Nackenschmerzen",
+    url: "https://www.gesundheitsinformation.de/nackenschmerzen.html",
+  },
+  {
+    id: "iqwig-knie",
+    short: "IQWiG: Kniearthrose",
+    label:
+      "IQWiG: Kniearthrose (Gonarthrose)",
+    url: "https://www.gesundheitsinformation.de/kniearthrose-gonarthrose.html",
+  },
+  {
+    id: "iqwig-knie-uebungen",
+    short: "IQWiG: Knie stärken",
+    label:
+      "IQWiG: Was kann ich selbst tun, um meine Knie zu stärken?",
+    url: "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-meine-knie-zu-staerken.html",
+  },
+  {
+    id: "iqwig-osteoporose",
+    short: "IQWiG: Osteoporose",
+    label:
+      "IQWiG: Osteoporose und Knochenbrüche",
+    url: "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html",
+  },
+  {
+    id: "iqwig-knochen",
+    short: "IQWiG: Knochen stärken",
+    label:
+      "IQWiG: Die Knochen stärken und Brüchen vorbeugen",
+    url: "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html",
+  },
+  {
+    id: "degam-2026",
+    short: "DEGAM 2026",
+    label:
+      "DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF)",
+    url: "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf",
+  },
+  {
+    id: "dguv-208-033",
+    short: "DGUV Information 208-033",
+    label:
+      "DGUV Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (Fassung Februar 2023, PDF)",
+    url: "https://publikationen.dguv.de/widgets/pdf/download/article/458",
+  },
+  {
+    id: "lasthandhabv-2",
+    short: "§ 2 LasthandhabV",
+    label:
+      "§ 2 LasthandhabV: Maßnahmen",
+    url: "https://www.gesetze-im-internet.de/lasthandhabv/__2.html",
+  },
+  {
+    id: "lasthandhabv-4",
+    short: "§ 4 LasthandhabV",
+    label:
+      "§ 4 LasthandhabV: Unterweisung",
+    url: "https://www.gesetze-im-internet.de/lasthandhabv/__4.html",
+  },
+  {
+    id: "lasthandhabv-anhang",
+    short: "Anhang LasthandhabV",
+    label:
+      "Anhang LasthandhabV: Merkmale einer Gefährdung",
+    url: "https://www.gesetze-im-internet.de/lasthandhabv/anhang.html",
+  },
+  {
+    id: "arbstaettv-anhang",
+    short: "Anhang Nr. 6.1 ArbStättV",
+    label:
+      "Anhang ArbStättV, Nr. 6.1: Allgemeine Anforderungen an Bildschirmarbeitsplätze",
+    url: "https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html",
+  },
+  {
+    id: "nhs-kraft",
+    short: "NHS: Kraft und Beweglichkeit",
+    label:
+      "NHS: How to improve your strength and flexibility",
+    url: "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+  },
+  {
+    id: "nhs-kraftuebungen",
+    short: "NHS: Kraftübungen",
+    label:
+      "NHS: Strength exercises",
+    url: "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+  },
+  {
+    id: "nhs-gleichgewicht",
+    short: "NHS: Gleichgewichtsübungen",
+    label:
+      "NHS: Balance exercises",
+    url: "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+  },
+  {
+    id: "nhs-nach-geburt",
+    short: "NHS: Bewegung nach der Geburt",
+    label:
+      "NHS: Keeping fit and healthy with a baby",
+    url: "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+  },
+  {
+    id: "nhs-schwangerschaft",
+    short: "NHS: Bewegung in der Schwangerschaft",
+    label:
+      "NHS: Exercise in pregnancy",
+    url: "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+  },
+  {
+    id: "acsm-2026",
+    short: "ACSM 2026",
+    label:
+      "Currier, B. S. et al. (2026): American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Medicine & Science in Sports & Exercise 58(4), 851–872. DOI 10.1249/MSS.0000000000003897",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
+  },
+  {
+    id: "currier-2023",
+    short: "Currier 2023",
+    label:
+      "Currier, B. S. et al. (2023): Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis. British Journal of Sports Medicine 57(18), 1211–1220. DOI 10.1136/bjsports-2023-106807",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/",
+  },
+  {
+    id: "iversen-2021",
+    short: "Iversen 2021",
+    label:
+      "Iversen, V. M. et al. (2021): No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review. Sports Medicine 51(10), 2079–2095. DOI 10.1007/s40279-021-01490-1",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/",
+  },
+  {
+    id: "grgic-2022",
+    short: "Grgic 2022",
+    label:
+      "Grgic, J. et al. (2022): Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis. Journal of Sport and Health Science 11(2), 202–211. DOI 10.1016/j.jshs.2021.01.007",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575/",
+  },
+  {
+    id: "peterson-2010",
+    short: "Peterson 2010",
+    label:
+      "Peterson, M. D. et al. (2010): Resistance exercise for muscular strength in older adults: A meta-analysis. Ageing Research Reviews 9(3), 226–237. DOI 10.1016/j.arr.2010.03.004",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2892859/",
+  },
+  {
+    id: "momma-2022",
+    short: "Momma 2022",
+    label:
+      "Momma, H. et al. (2022): Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. British Journal of Sports Medicine 56(13), 755–763. DOI 10.1136/bjsports-2021-105061",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/",
+  },
+  {
+    id: "garcia-hermoso-2018",
+    short: "García-Hermoso 2018",
+    label:
+      "García-Hermoso, A. et al. (2018): Muscular Strength as a Predictor of All-Cause Mortality in an Apparently Healthy Population: A Systematic Review and Meta-Analysis of Data From Approximately 2 Million Men and Women. Archives of Physical Medicine and Rehabilitation 99(10), 2100–2113. DOI 10.1016/j.apmr.2018.01.008",
+    url: "https://academica-e.unavarra.es/entities/publication/f5e06f47-c805-485a-bbf0-fe3e00edfd08",
+  },
+  {
+    id: "kikuchi-2017",
+    short: "Kikuchi 2017",
+    label:
+      "Kikuchi, N.; Nakazato, K. (2017): Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. Journal of Exercise Science & Fitness 15(1), 37–42. DOI 10.1016/j.jesf.2017.06.003",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/",
+  },
+  {
+    id: "plotkin-2022",
+    short: "Plotkin 2022",
+    label:
+      "Plotkin, D. et al. (2022): Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ 10, e14142. DOI 10.7717/peerj.14142",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/",
+  },
+  {
+    id: "coleman-2024",
+    short: "Coleman 2024",
+    label:
+      "Coleman, M. et al. (2024): Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations. PeerJ 12, e16777. DOI 10.7717/peerj.16777",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10809978/",
+  },
+  {
+    id: "howe-2011",
+    short: "Howe 2011",
+    label:
+      "Howe, T. E. et al. (2011): Exercise for preventing and treating osteoporosis in postmenopausal women. Cochrane Database of Systematic Reviews 2011(7), CD000333.pub2. DOI 10.1002/14651858.CD000333.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744941/",
+  },
+  {
+    id: "woodley-2020",
+    short: "Woodley 2020",
+    label:
+      "Woodley, S. J. et al. (2020): Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. Cochrane Database of Systematic Reviews 2020(5), CD007471.pub4. DOI 10.1002/14651858.CD007471.pub4",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203602/",
+  },
+  {
+    id: "menezes-costa-2012",
+    short: "Menezes Costa 2012",
+    label:
+      "da C. Menezes Costa, L. et al. (2012): The prognosis of acute and persistent low-back pain: a meta-analysis. CMAJ 184(11), E613–E624. DOI 10.1503/cmaj.111271",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414626/",
+  },
+  {
+    id: "brinjikji-2015",
+    short: "Brinjikji 2015",
+    label:
+      "Brinjikji, W. et al. (2015): Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations. American Journal of Neuroradiology 36(4), 811–816. DOI 10.3174/ajnr.A4173",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+  },
+  {
+    id: "dahm-2010",
+    short: "Dahm 2010",
+    label:
+      "Dahm, K. T. et al. (2010): Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica. Cochrane Database of Systematic Reviews 2010(6), CD007612.pub2. DOI 10.1002/14651858.CD007612.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161166/",
+  },
+  {
+    id: "hayden-2021",
+    short: "Hayden 2021",
+    label:
+      "Hayden, J. A. et al. (2021): Exercise therapy for chronic low back pain. Cochrane Database of Systematic Reviews 2021(9), CD009790.pub2. DOI 10.1002/14651858.CD009790.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8477273/",
+  },
+  {
+    id: "verbeek-2011",
+    short: "Verbeek 2011",
+    label:
+      "Verbeek, J. H. et al. (2011): Manual material handling advice and assistive devices for preventing and treating back pain in workers. Cochrane Database of Systematic Reviews 2011(6), CD005958.pub3. DOI 10.1002/14651858.CD005958.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501096/",
+  },
+  {
+    id: "vonarx-2021",
+    short: "von Arx 2021",
+    label:
+      "von Arx, M. et al. (2021): From Stoop to Squat: A Comprehensive Analysis of Lumbar Loading Among Different Lifting Styles. Frontiers in Bioengineering and Biotechnology 9, 769117. DOI 10.3389/fbioe.2021.769117",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599159/",
+  },
+  {
+    id: "hoe-2018",
+    short: "Hoe 2018",
+    label:
+      "Hoe, V. C. et al. (2018): Ergonomic interventions for preventing work-related musculoskeletal disorders of the upper limb and neck among office workers. Cochrane Database of Systematic Reviews 2018(10), CD008570.pub3. DOI 10.1002/14651858.CD008570.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/",
+  },
+  {
+    id: "lawford-2024",
+    short: "Lawford 2024",
+    label:
+      "Lawford, B. J. et al. (2024): Exercise for osteoarthritis of the knee. Cochrane Database of Systematic Reviews 2024(12), CD004376.pub4. DOI 10.1002/14651858.CD004376.pub4",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/",
+  },
+  {
+    id: "dhillon-2023",
+    short: "Dhillon 2023",
+    label:
+      "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
+  },
 ];
 
 /** Studies whose abstract was read, but which have no freely readable page that could be checked. */
@@ -565,6 +868,48 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     label:
       "Rodríguez, M. Á. et al. (2026): Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis. British Journal of Sports Medicine 60(2), 133–141. DOI 10.1136/bjsports-2025-110027",
   },
+  {
+    id: "steffens-2016",
+    short: "Steffens 2016",
+    label:
+      "Steffens, D. et al. (2016): Prevention of Low Back Pain: A Systematic Review and Meta-analysis. JAMA Internal Medicine 176(2), 199–208. DOI 10.1001/jamainternmed.2015.7431",
+  },
+  {
+    id: "pocovi-2024",
+    short: "Pocovi 2024",
+    label:
+      "Pocovi, N. C. et al. (2024): Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial. The Lancet 404(10448), 134–144. DOI 10.1016/S0140-6736(24)00755-4",
+  },
+  {
+    id: "coenen-2014",
+    short: "Coenen 2014",
+    label:
+      "Coenen, P. et al. (2014): The effect of lifting during work on low back pain: a health impact assessment based on a meta-analysis. Occupational and Environmental Medicine 71(12), 871–877. DOI 10.1136/oemed-2014-102346",
+  },
+  {
+    id: "wilke-1999",
+    short: "Wilke 1999",
+    label:
+      "Wilke, H. J. et al. (1999): New In Vivo Measurements of Pressures in the Intervertebral Disc in Daily Life. Spine 24(8), 755–762. DOI 10.1097/00007632-199904150-00005",
+  },
+  {
+    id: "saraceni-2020",
+    short: "Saraceni 2020",
+    label:
+      "Saraceni, N. et al. (2020): To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 50(3), 121–130. DOI 10.2519/jospt.2020.9218",
+  },
+  {
+    id: "halonen-2024",
+    short: "Halonen 2024",
+    label:
+      "Halonen, E. J. et al. (2024): Does Taking a Break Matter—Adaptations in Muscle Strength and Size Between Continuous and Periodic Resistance Training. Scandinavian Journal of Medicine & Science in Sports 34(10), e14739. DOI 10.1111/sms.14739",
+  },
+  {
+    id: "swain-2020",
+    short: "Swain 2020",
+    label:
+      "Swain, C. T. V. et al. (2020): No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews. Journal of Biomechanics 102, 109312. DOI 10.1016/j.jbiomech.2019.08.006",
+  },
 ];
 
 /** Glossary, in alphabetical order. */
@@ -576,6 +921,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Akutes Koronarsyndrom",
     "Sammelname für Herzinfarkt und seine Vorstufe. Ein Herzkranzgefäß ist plötzlich stark verengt oder verschlossen.",
+  ],
+  [
+    "Arthrose",
+    "Umbau in einem Gelenk, bei dem der Knorpel dünner wird. Sie ist nicht heilbar, gezielte Bewegung kann die Beschwerden aber lindern.",
   ],
   [
     "Benzodiazepine und Z-Substanzen",
@@ -602,8 +951,16 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Schlafstörung mit schlechtem Ein- oder Durchschlafen an mindestens drei Nächten pro Woche über mehr als einen Monat und Folgen am Tag.",
   ],
   [
+    "Kauda-Syndrom",
+    "Sehr seltener Notfall: Ein Nervenbündel im unteren Rücken ist stark gequetscht. Zeichen sind Taubheit im Genital- oder Gesäßbereich und neue Störungen beim Wasserlassen oder Stuhlgang.",
+  ],
+  [
     "KVT-I",
     "Kognitive Verhaltenstherapie für Insomnie. Leitlinien empfehlen sie bei Erwachsenen als erste Behandlung.",
+  ],
+  [
+    "Lastmoment",
+    "Drehwirkung einer Last auf den unteren Rücken: Gewichtskraft mal waagerechter Abstand zum Körper, gemessen in Newtonmeter (Nm).",
   ],
   [
     "Leitstelle",
@@ -618,8 +975,16 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Schmerz in einem ungewohnt belasteten Muskel, der meist ein bis zwei Tage später kommt und von allein vergeht.",
   ],
   [
+    "Muskelversagen",
+    "Der Punkt in einem Satz, an dem keine weitere saubere Wiederholung mehr gelingt. Für den Trainingserfolg ist er nicht nötig.",
+  ],
+  [
     "Nachtarbeitnehmende",
     "Wer normalerweise Nachtarbeit in Wechselschicht leistet oder an mindestens 48 Tagen im Jahr nachts arbeitet (§ 2 Abs. 5 ArbZG).",
+  ],
+  [
+    "Satz und Wiederholung",
+    "Eine Wiederholung ist eine ganze Bewegung, zum Beispiel einmal aufstehen und wieder hinsetzen. Mehrere Wiederholungen ohne Pause sind ein Satz.",
   ],
   [
     "Schlafapnoe",
@@ -640,6 +1005,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Sprechtest",
     "Einfaches Maß für Anstrengung: singen, sprechen oder nur noch einzelne Wörter.",
+  ],
+  [
+    "Unspezifischer Rückenschmerz",
+    "Rückenschmerz, für den sich keine einzelne eindeutige Ursache finden lässt. Das trifft auf die meisten Betroffenen zu.",
   ],
   [
     "Zeitgeber",

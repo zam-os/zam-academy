@@ -10,6 +10,24 @@ import {
   type GuideKey,
   type GuideState,
 } from "./models/guide";
+import {
+  AIDS,
+  BACKS,
+  changeLever,
+  CM_MAX,
+  CM_MIN,
+  CM_STEP,
+  evaluateLever,
+  HEIGHTS,
+  type HeightId,
+  KG_MAX,
+  KG_MIN,
+  LEVER_CASES,
+  LEVER_INITIAL,
+  type LeverKey,
+  type LeverState,
+  loadForce,
+} from "./models/lever-lab";
 import { SLEEP_GUIDE } from "./models/sleep-guide-lab";
 import {
   BEDTIME,
@@ -30,6 +48,23 @@ import {
   WAKE_MAX,
   WAKE_MIN,
 } from "./models/sleep-model-lab";
+import {
+  changeStrength,
+  COMEBACKS,
+  evaluateStrength,
+  type PlanWeek,
+  REPS_MAX,
+  repsText,
+  RULES,
+  SETS_LOW,
+  SETS_MAX,
+  setsText,
+  STRENGTH_INITIAL,
+  STRENGTH_PERSONS,
+  type StrengthKey,
+  type StrengthPerson,
+  type StrengthState,
+} from "./models/strength-lab";
 import { WARNING_GUIDE } from "./models/warning-guide-lab";
 import {
   BALANCE_DAYS,
@@ -57,6 +92,8 @@ export interface AllLabStates {
   sleepGuide: GuideState;
   warningGuide: GuideState;
   week: WeekState;
+  strength: StrengthState;
+  lever: LeverState;
   /** Reached goal ids per lab, kept across case switches and separate from the live verdict. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -67,11 +104,15 @@ export function initialLabStates(): AllLabStates {
     sleepGuide: guideInitial(SLEEP_GUIDE),
     warningGuide: guideInitial(WARNING_GUIDE),
     week: { ...WEEK_INITIAL },
+    strength: { ...STRENGTH_INITIAL },
+    lever: { ...LEVER_INITIAL },
     reachedGoals: {
       "sleep-model": new Set<string>(),
       "sleep-guide": new Set<string>(),
       "warning-guide": new Set<string>(),
       "week-budget": new Set<string>(),
+      "strength-planner": new Set<string>(),
+      "lever-bench": new Set<string>(),
     },
   };
 }
@@ -82,6 +123,8 @@ export const LAB_REFS: Readonly<Record<LabKind, readonly string[]>> = {
   "sleep-guide": SLEEP_GUIDE.cases.flatMap((x) => x.refs),
   "warning-guide": WARNING_GUIDE.cases.flatMap((x) => x.refs),
   "week-budget": ["bull-2020", "who-europa", "holtermann-2021"],
+  "strength-planner": ["iversen-2021", "acsm-2026", "plotkin-2022", "grgic-2022", "coleman-2024", "hs-infekt", "hs-ausdauer", "hs-myokarditis"],
+  "lever-bench": ["lasthandhabv-anhang", "lasthandhabv-2", "dguv-208-033", "saraceni-2020", "verbeek-2011"],
 };
 
 interface Goal {
@@ -572,6 +615,251 @@ function weekHtml(state: WeekState, live: LiveSlots): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 3 · strength planner
+// ---------------------------------------------------------------------------------------------------------------------
+
+const PLAN_X0 = 146;
+const PLAN_COL = 65;
+/** Each variant has a band of its own; inside it the bar height follows the repetitions. */
+const PLAN_BAND = 48;
+const PLAN_BASE = 250;
+const REP_PX = 1.75;
+const bandBase = (level: number): number => PLAN_BASE - (level - 1) * PLAN_BAND;
+
+function planWeekSvg(w: PlanWeek, p: StrengthPerson): string {
+  const x = PLAN_X0 + (w.week - 1) * PLAN_COL;
+  const mid = x + PLAN_COL / 2;
+  const top = bandBase(4) - PLAN_BAND;
+  if (w.level && w.reps) {
+    const h = w.reps * REP_PX;
+    const y = bandBase(w.level) - h;
+    const color = w.kind === "easier" ? "var(--viz-b)" : "var(--accent)";
+    return `<g data-week="${w.week}" data-kind="${w.kind}" data-level="${w.level}" data-reps="${w.reps}">
+      <rect x="${x + 5}" y="${y.toFixed(1)}" width="${PLAN_COL - 10}" height="${(PLAN_BASE - y).toFixed(1)}" rx="5" fill="${color}" opacity="0.2"/>
+      <rect data-bar x="${x + 5}" y="${y.toFixed(1)}" width="${PLAN_COL - 10}" height="${h.toFixed(1)}" rx="5" fill="${color}"/>
+      <text x="${mid}" y="${(y - 4).toFixed(1)}" text-anchor="middle" class="svg-small-strong">${w.reps}</text></g>`;
+  }
+  const word = w.kind === "off" ? p.breakShort : w.kind === "paused" ? "Pause" : "offen";
+  const dash = w.kind === "open" ? "4 5" : "none";
+  return `<g data-week="${w.week}" data-kind="${w.kind}"><rect x="${x + 5}" y="${top + 4}" width="${PLAN_COL - 10}" height="${PLAN_BASE - top - 4}" rx="5" fill="${w.kind === "open" ? "none" : "var(--line)"}" ${w.kind === "open" ? "" : 'opacity="0.55"'} stroke="var(--line)" stroke-width="1.4" stroke-dasharray="${dash}"/>
+    <text x="${mid}" y="${(top + PLAN_BASE) / 2 + 6}" text-anchor="middle" class="${w.kind === "open" ? "svg-sub-tiny" : "svg-small-strong"}">${esc(word)}</text></g>`;
+}
+
+const PLAN_WORD: Record<PlanWeek["kind"], string> = { train: "", easier: ", leichter", off: "", paused: "Pause", open: "offen" };
+
+const planWeekText = (w: PlanWeek, p: StrengthPerson): string =>
+  w.level ? `${p.variants[w.level - 1]!.short}, ${w.reps} Wdh.${PLAN_WORD[w.kind]}` : w.kind === "off" ? p.breakShort : PLAN_WORD[w.kind];
+
+function strengthSvg(state: StrengthState): string {
+  const ev = evaluateStrength(state);
+  const p = ev.person;
+  const right = PLAN_X0 + 8 * PLAN_COL;
+  const enough = state.sets >= SETS_LOW;
+  return (
+    svgFrame(
+      350,
+      `Plan von ${p.name} über acht Wochen. ${state.level ? `Gewählt: Stufe ${state.level}, ${p.variants[Number(state.level) - 1]!.short}. ` : ""}${ev.weeks.map((w) => `Woche ${w.week} ${planWeekText(w, p)}`).join("; ")}. ${ev.pill}`,
+      `${svgHead(`Acht Wochen von ${p.name}`, ev.pill, ev.statusLevel)}
+      ${p.variants
+        .map(
+          (v, i) => `${state.level === String(i + 1) ? `<rect data-chosen="${i + 1}" x="12" y="${bandBase(i + 1) - PLAN_BAND + 3}" width="${PLAN_X0 - 16}" height="${PLAN_BAND - 6}" rx="7" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="2"/>` : ""}<line x1="20" y1="${bandBase(i + 1)}" x2="${right}" y2="${bandBase(i + 1)}" class="svg-grid"/>
+        <text x="20" y="${bandBase(i + 1) - 24}" class="svg-small-strong">Stufe ${i + 1}</text><text x="20" y="${bandBase(i + 1) - 8}" class="svg-sub-tiny">${esc(v.short)}</text>`,
+        )
+        .join("")}
+      ${ev.weeks.map((w) => planWeekSvg(w, p)).join("")}
+      ${ev.weeks.map((w) => `<text x="${PLAN_X0 + (w.week - 0.5) * PLAN_COL}" y="269" text-anchor="middle" class="svg-sub-tiny">${w.week}</text>`).join("")}
+      <text x="20" y="269" class="svg-sub-tiny">Woche</text>
+      <text x="20" y="303" class="svg-small-strong">Sätze pro Woche</text>
+      ${Array.from({ length: SETS_MAX }, (_, i) => {
+        const x = 160 + i * 32 + (i % 2) * -4;
+        return `<rect data-set="${i < state.sets}" x="${x}" y="289" width="22" height="20" rx="5" ${i < state.sets ? 'fill="var(--viz-c)"' : 'class="svg-track"'} ${i < SETS_LOW ? 'stroke="var(--success)" stroke-width="2"' : ""}/>`;
+      }).join("")}
+      <text x="426" y="304" class="svg-sub-tiny">${state.sets === 0 ? "noch offen, mindestens 4" : enough ? "genug für den Anfang" : "empfohlen: mindestens 4"}</text>
+      <text x="20" y="335" class="svg-sub-tiny">Zahl über dem Balken: Wiederholungen je Satz. Die Farbe wechselt in der leichteren Woche.</text>`,
+    ) +
+    narrowValues([
+      ...ev.weeks.map((w) => [`Woche ${w.week}`, planWeekText(w, p)] as const),
+      ["Sätze pro Woche", setsText(state.sets)],
+    ])
+  );
+}
+
+const variantRadios = (p: StrengthPerson, selected = ""): string =>
+  radios("sp", "level", "Mit welcher Variante beginnt der Plan?", p.variants.map((v, i) => ({ id: String(i + 1), label: v.label })), selected);
+
+function strengthSlots(state: StrengthState, reached: Set<string>): LiveSlots {
+  const ev = evaluateStrength(state);
+  return {
+    svg: strengthSvg(state),
+    scene: `<p style="margin:0">${esc(ev.person.text)}</p><p style="margin:8px 0 0"><strong>Unterbrechung:</strong> ${esc(ev.person.breakText)}</p>`,
+    choices: variantRadios(ev.person),
+    reps: esc(repsText(state.reps)),
+    sets: esc(setsText(state.sets)),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function strengthHtml(state: StrengthState, live: LiveSlots): string {
+  const p = STRENGTH_PERSONS.find((x) => x.id === state.personId)!;
+  return shell(
+    "strength-planner",
+    "HAUPTLABOR 3 · KRAFT-STEIGERUNGS-PLANER",
+    "Plane acht Wochen mit einer Unterbrechung",
+    "Such eine Variante, die zur Person passt, und leg fest, wie es weitergeht. In Woche 5 kommt etwas dazwischen. Entscheide, was danach richtig ist.",
+    `<div class="lab-controls">${radios("sp", "personId", "Wessen Plan?", STRENGTH_PERSONS, state.personId, true)}</div>
+    <div class="lab-label-card" data-sp-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-sp-live="svg">${live.svg}</div>
+    <div class="lab-controls"><div class="lab-span-full" data-sp-live="choices">${variantRadios(p, state.level)}</div>
+      ${slider("sp", "reps", "Wiederholungen je Satz in Woche 1", 0, REPS_MAX, state.reps, repsText(state.reps))}
+      ${slider("sp", "sets", "Sätze pro Woche", 0, SETS_MAX, state.sets, setsText(state.sets), 2)}
+      ${radios("sp", "rule", "Wie wird gesteigert?", RULES, state.rule)}
+      ${radios("sp", "comeback", "Was gilt für Woche 6?", COMEBACKS, state.comeback)}</div>
+    <div data-sp-live="status" role="status">${live.status}</div>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["strength-planner"])}. Zwei Wiederholungen mehr pro Woche und „eine Stufe leichter“ sind Faustregeln dieses Kurses. Dein Tempo kann anders sein.</p>
+    <div data-sp-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 4 · lever bench
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** One scale for the whole scene: 1.5 px per centimetre, across and up. */
+const CM_PX = 1.5;
+const HIP_X = 92;
+const FLOOR_Y = 300;
+const HIP_CM = 90;
+const TRUNK_CM = 52;
+const ARM_CM = 62;
+const LOAD_CM: Record<HeightId, number> = { floor: 16, knee: 50, hip: 90 };
+const BAR_X = 366;
+const NM_PX = 1.44;
+/** The second person stands beside and a little behind; the arm reaches this much further, so the hand meets the box. */
+const PARTNER_CM = 7;
+
+/** A person seen from the side, looking right: hip fixed, straight arm to the load. */
+function lifterSvg(hipX: number, handCm: number, handY: number, back: string, color: string): string {
+  const hipY = FLOOR_Y - HIP_CM * CM_PX;
+  const dx = handCm;
+  const dy = (hipY - handY) / CM_PX;
+  const reach = Math.hypot(dx, dy);
+  // Shoulder: where a trunk from the hip and an arm from the hand meet, on the upper side.
+  const along = (reach ** 2 + TRUNK_CM ** 2 - ARM_CM ** 2) / (2 * reach);
+  const across = Math.sqrt(Math.max(0, TRUNK_CM ** 2 - along ** 2));
+  const ux = dx / reach;
+  const uy = dy / reach;
+  const at = (cmX: number, cmY: number): readonly [number, number] => [hipX + cmX * CM_PX, hipY - cmY * CM_PX];
+  const leansBack = along * ux - across * uy < 3;
+  // Nobody leans back to reach a close load: then the trunk stays upright and the elbow bends instead.
+  const sx = leansBack ? 3 : along * ux - across * uy;
+  const sy = leansBack ? TRUNK_CM : along * uy + across * ux;
+  const [shX, shY] = at(sx, sy);
+  const [headX, headY] = at(sx + (sx / TRUNK_CM) * 15, sy + (sy / TRUNK_CM) * 15);
+  const [handX] = at(dx, dy);
+  // A round back bows away from the load, a straight one is a line.
+  const bow = back === "round" ? 13 : 0;
+  const [mx, my] = at(sx / 2 - (sy / TRUNK_CM) * bow, sy / 2 + (sx / TRUNK_CM) * bow);
+  const span = Math.hypot(dx - sx, dy - sy);
+  const bend = Math.sqrt(Math.max(0, (ARM_CM / 2) ** 2 - (span / 2) ** 2));
+  const [elX, elY] = at((sx + dx) / 2 + ((dy - sy) / span) * bend, (sy + dy) / 2 - ((dx - sx) / span) * bend);
+  const n = (v: number): string => v.toFixed(1);
+  return `<g fill="none" stroke="${color}" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M${n(hipX)} ${n(hipY)}L${n(hipX + 7)} ${n(FLOOR_Y - 66)}L${n(hipX)} ${FLOOR_Y - 4}h14" stroke-width="10"/>
+    <path d="M${n(hipX)} ${n(hipY)}Q${n(mx)} ${n(my)} ${n(shX)} ${n(shY)}" stroke-width="13"/>
+    <path d="M${n(shX)} ${n(shY)}${leansBack ? `L${n(elX)} ${n(elY)}` : ""}L${n(handX)} ${n(handY)}" stroke-width="6"/></g>
+    <circle cx="${n(headX)}" cy="${n(headY)}" r="14" fill="${color}"/>`;
+}
+
+const comma = (v: number, digits: number): string => v.toFixed(digits).replace(".", ",");
+
+function leverSvg(state: LeverState): string {
+  const ev = evaluateLever(state);
+  const hipY = FLOOR_Y - HIP_CM * CM_PX;
+  const loadX = HIP_X + state.cm * CM_PX;
+  const loadY = FLOOR_Y - LOAD_CM[state.height] * CM_PX;
+  // Same density for every box, so the edge follows the cube root of the weight.
+  const edge = (kg: number): number => 11 * Math.cbrt(kg);
+  const side = edge(state.aid === "split" ? state.kg / 2 : state.kg);
+  const box = (x: number, y: number, s: number, extra = ""): string =>
+    `<rect ${extra} x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="3" fill="var(--viz-b)" stroke="var(--surface)" stroke-width="1.5"/>`;
+  const color = "var(--viz-a)";
+  const cartX = HIP_X + 62;
+  const scene = ev.rolling
+    ? `${lifterSvg(HIP_X, 28, hipY + 4, "straight", color)}
+      <path d="M${HIP_X + 40} ${hipY + 4}L${cartX} ${FLOOR_Y - 14}H${cartX + 46}" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="${cartX}" cy="${FLOOR_Y - 9}" r="9" fill="var(--ink)"/>${box(cartX + 8 + side / 2, FLOOR_Y - 17 - side / 2, side, "data-load")}`
+    : `${state.aid === "two" ? `<g data-partner transform="translate(-20 -8)">${lifterSvg(HIP_X, state.cm + PARTNER_CM, loadY, state.back, "var(--viz-c)")}</g>` : ""}
+      ${lifterSvg(HIP_X, state.cm, loadY, state.back, color)}
+      ${box(loadX, loadY, side, "data-load")}
+      ${state.aid === "split" ? box(Math.max(loadX + side + 10, HIP_X + 130), FLOOR_Y - side / 2, side) : ""}
+      <line x1="${HIP_X}" y1="${hipY}" x2="${HIP_X}" y2="318" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4 4"/>
+      <line x1="${loadX}" y1="${loadY.toFixed(1)}" x2="${loadX}" y2="318" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="4 4"/>
+      <line data-arm="${state.cm}" x1="${HIP_X}" y1="318" x2="${loadX}" y2="318" stroke="var(--accent)" stroke-width="4"/>
+      <text x="${(HIP_X + loadX) / 2}" y="337" text-anchor="middle" class="svg-small-strong">${state.cm} cm</text>`;
+  const bar = (y: number, name: string, nm: number, fill: string, tag: string, text: string): string =>
+    `<text x="${BAR_X}" y="${y}" class="svg-small-strong">${esc(name)}</text>
+    <rect x="${BAR_X}" y="${y + 9}" width="${(300).toFixed(0)}" height="26" rx="5" class="svg-track"/>
+    <rect data-moment="${tag}" data-nm="${nm.toFixed(2)}" x="${BAR_X}" y="${y + 9}" width="${(nm * NM_PX).toFixed(1)}" height="26" rx="5" fill="${fill}"/>
+    <text x="${BAR_X}" y="${y + 53}" class="svg-sub-tiny">${esc(text)}</text>`;
+  const formula = (kg: number, cm: number, nm: number): string => `${loadForce(kg)} N · ${comma(cm / 100, 2)} m = ${Math.round(nm)} Nm`;
+  const { start } = ev.scene;
+  const now = ev.rolling ? "0 Nm, die Karre trägt" : formula(ev.kg, state.cm, ev.moment);
+  return (
+    svgFrame(
+      356,
+      `${ev.scene.label}: Lastmoment am unteren Rücken. Am Anfang ${formula(start.kg, start.cm, ev.startMoment)}, jetzt ${now}. ${ev.pill}`,
+      `${svgHead("Lastmoment am unteren Rücken", ev.pill, ev.statusLevel)}
+      <line x1="20" y1="${FLOOR_Y}" x2="340" y2="${FLOOR_Y}" stroke="var(--line)" stroke-width="3"/>
+      ${scene}
+      <circle cx="${HIP_X}" cy="${hipY}" r="6" fill="var(--warn)" stroke="var(--surface)" stroke-width="2"/>
+      ${bar(78, "Am Anfang", ev.startMoment, "var(--muted)", "start", formula(start.kg, start.cm, ev.startMoment))}
+      ${bar(162, "Jetzt", ev.moment, "var(--accent)", "now", now)}
+      <text x="${BAR_X}" y="250" class="svg-small-strong">Kraft mal Abstand</text>
+      ${textLines(BAR_X, 269, ["Der rote Punkt ist der untere Rücken. Je weiter", "die Last davon entfernt ist, desto stärker dreht", "sie dort. Dein eigener Oberkörper kommt beim", "Bücken noch dazu und ist hier nicht gerechnet."], "svg-sub-tiny")}`,
+    ) +
+    narrowValues([
+      ["Am Anfang", formula(start.kg, start.cm, ev.startMoment)],
+      ["Jetzt", now],
+      ["Hebevorgänge", ev.rolling ? "keiner" : String(ev.lifts)],
+    ])
+  );
+}
+
+function leverSlots(state: LeverState, reached: Set<string>): LiveSlots {
+  const ev = evaluateLever(state);
+  return {
+    svg: leverSvg(state),
+    scene: startSceneHtml(ev.scene.text),
+    kg: `${state.kg} kg`,
+    cm: `${state.cm} cm`,
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function leverHtml(state: LeverState, live: LiveSlots): string {
+  return shell(
+    "lever-bench",
+    "HAUPTLABOR 4 · HEBEL- &amp; RÜCKEN-PRÜFSTAND",
+    "Was macht die Last leichter?",
+    "Verändere Abstand, Gewicht, Höhe und Hilfe und sieh, wie stark die Last am unteren Rücken dreht. Der Prüfstand rechnet nur Mechanik. Ob jemand Schmerzen bekommt, kann er nicht vorhersagen.",
+    `<div class="lab-controls">${radios("lv", "caseId", "Welche Last?", LEVER_CASES, state.caseId, true)}</div>
+    <div class="lab-label-card" data-lv-live="scene">${live.scene}</div>
+    <div class="lab-figure" data-lv-live="svg">${live.svg}</div>
+    <div class="lab-controls">
+      ${slider("lv", "cm", "Waagerechter Abstand zum Körper", CM_MIN, CM_MAX, state.cm, `${state.cm} cm`, CM_STEP)}
+      ${slider("lv", "kg", "Gewicht der ganzen Last", KG_MIN, KG_MAX, state.kg, `${state.kg} kg`)}
+      ${radios("lv", "aid", "Welche Hilfe?", AIDS, state.aid)}
+      ${radios("lv", "height", "Wo steht die Last?", HEIGHTS, state.height)}
+      ${radios("lv", "back", "Und der Rücken?", BACKS, state.back)}</div>
+    <div data-lv-live="status" role="status">${live.status}</div>
+    <p class="small">Belege: ${refsHtml(LAB_REFS["lever-bench"])}. Gerechnet wird mit 9,81 N je Kilogramm, die Kraft auf ganze Newton gerundet.</p>
+    <div data-lv-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -625,6 +913,26 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
     },
     value: (s, key) => read(s.week, key),
     valueText: (s, key) => daysText(s.week[key as BlockKey]),
+  },
+  "strength-planner": {
+    prefix: "sp",
+    slots: (s, reached) => strengthSlots(s.strength, reached),
+    html: (s, live) => strengthHtml(s.strength, live),
+    change: (s, key, value) => {
+      s.strength = changeStrength(s.strength, key as StrengthKey, value);
+    },
+    value: (s, key) => read(s.strength, key),
+    valueText: (s, key) => (key === "reps" ? repsText(s.strength.reps) : setsText(s.strength.sets)),
+  },
+  "lever-bench": {
+    prefix: "lv",
+    slots: (s, reached) => leverSlots(s.lever, reached),
+    html: (s, live) => leverHtml(s.lever, live),
+    change: (s, key, value) => {
+      s.lever = changeLever(s.lever, key as LeverKey, value);
+    },
+    value: (s, key) => read(s.lever, key),
+    valueText: (s, key) => (key === "kg" ? `${s.lever.kg} kg` : `${s.lever.cm} cm`),
   },
 };
 

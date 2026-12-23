@@ -5,6 +5,25 @@ import type { LabKind } from "../src/model/types";
 import { changeGuide, evaluateGuide, type GuideDef, guideInitial, isSolved } from "../src/models/guide";
 import { SLEEP_GUIDE } from "../src/models/sleep-guide-lab";
 import {
+  AIDS,
+  BACKS,
+  changeLever,
+  CM_MAX,
+  CM_MIN,
+  CM_STEP,
+  evaluateLever,
+  HEIGHTS,
+  KG_MAX,
+  KG_MIN,
+  LEVER_CASES,
+  LEVER_INITIAL,
+  type LeverState,
+  liftedKg,
+  loadForce,
+  loadMoment,
+  MOMENT_MAX,
+} from "../src/models/lever-lab";
+import {
   CLOCK_TEXT,
   clockShift,
   clockSignal,
@@ -20,6 +39,24 @@ import {
   WAKE_MAX,
   WAKE_MIN,
 } from "../src/models/sleep-model-lab";
+import {
+  BREAK_WEEK,
+  changeStrength,
+  COMEBACKS,
+  easierLoad,
+  evaluateStrength,
+  REPS_HIGH,
+  REPS_LOW,
+  REPS_MAX,
+  RULES,
+  SETS_LOW,
+  SETS_MAX,
+  STRENGTH_INITIAL,
+  STRENGTH_PERSONS,
+  type StrengthPerson,
+  type StrengthState,
+  WEEKS,
+} from "../src/models/strength-lab";
 import { WARNING_GUIDE } from "../src/models/warning-guide-lab";
 import {
   type BlockKey,
@@ -498,7 +535,7 @@ const narrowRows = (html: string): Record<string, string> =>
 /** The day texts of the week sliders live inside a slot of their own; the slot around them follows the person only. */
 const withoutDayTexts = (html: string) => html.replace(/(data-wb-live="b\d">)[^<]*/g, "$1");
 
-/** Inputs for every kind of control in the four labs: selector, new value. */
+/** Inputs for every kind of control in the six labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "sleep-model": [
     ['[data-sm="nap"][value="long"]', true],
@@ -537,6 +574,32 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-wb="b5"]', "3"],
     ['[data-wb="personId"][value="kim"]', true],
     ['[data-wb="b4"]', "1"],
+  ],
+  "strength-planner": [
+    ['[data-sp="level"][value="2"]', true],
+    ['[data-sp="reps"]', "10"],
+    ['[data-sp="sets"]', "4"],
+    ['[data-sp="rule"][value="reps-first"]', true],
+    ['[data-sp="comeback"][value="easier"]', true],
+    ['[data-sp="rule"][value="ignore-pain"]', true],
+    ['[data-sp="personId"][value="renate"]', true],
+    ['[data-sp="level"][value="1"]', true],
+    ['[data-sp="reps"]', "8"],
+    ['[data-sp="sets"]', "4"],
+    ['[data-sp="rule"][value="reps-first"]', true],
+    ['[data-sp="comeback"][value="wait"]', true],
+    ['[data-sp="comeback"][value="doctor"]', true],
+  ],
+  "lever-bench": [
+    ['[data-lv="cm"]', "30"],
+    ['[data-lv="back"][value="round"]', true],
+    ['[data-lv="back"][value="straight"]', true],
+    ['[data-lv="height"][value="hip"]', true],
+    ['[data-lv="aid"][value="cart"]', true],
+    ['[data-lv="caseId"][value="kim"]', true],
+    ['[data-lv="aid"][value="split"]', true],
+    ['[data-lv="cm"]', "30"],
+    ['[data-lv="kg"]', "20"],
   ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
@@ -647,6 +710,347 @@ function mountLab(kind: LabKind, states: AllLabStates) {
   return { panel, all, slot };
 }
 
+const strength = (personId: StrengthPerson["id"], level: StrengthState["level"], reps: number, sets: number, rule: StrengthState["rule"], comeback: StrengthState["comeback"]): StrengthState => ({
+  personId,
+  level,
+  reps,
+  sets,
+  rule,
+  comeback,
+});
+/** Every setting with a choice in all five parts. */
+const strengthPlans = (person: StrengthPerson): StrengthState[] =>
+  (["1", "2", "3", "4"] as const).flatMap((level) =>
+    Array.from({ length: REPS_MAX }, (_, i) => i + 1).flatMap((reps) =>
+      [2, 4, 6, 8].flatMap((sets) => RULES.flatMap((r) => COMEBACKS.map((c) => strength(person.id, level, reps, sets, r.id, c.id)))),
+    ),
+  );
+const plain = (html: string) => html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
+
+describe("Hauptlabor 3: Kraft-Steigerungs-Planer", () => {
+  it("starts empty: no bar, no set, no verdict and no goal, for every person", () => {
+    for (const p of STRENGTH_PERSONS) {
+      const state = changeStrength(strength("kim", "2", 9, 4, "reps-first", "wait"), "personId", p.id);
+      expect(state).toEqual({ personId: p.id, level: "", reps: 0, sets: 0, rule: "", comeback: "" });
+      const ev = evaluateStrength(state);
+      expect([ev.pill, ev.fits, ev.dangerous, doneGoals(ev.goals)]).toEqual(["noch leer", false, false, []]);
+      const html = labWith("strength-planner", { strength: state });
+      expect(html).not.toContain("data-bar");
+      expect(html).not.toContain('data-set="true"');
+      expect(html).not.toMatch(/data-sp="level"[^>]* checked/);
+      expect(html).toContain("0 / 3 erreicht");
+      // Nothing of the plan is decided yet; only the break is there from the start.
+      expect([...html.matchAll(/data-kind="(\w+)"/g)].map((m) => m[1])).toEqual(["open", "open", "open", "open", "off", "open", "open", "open"]);
+    }
+  });
+
+  it("names every missing part until the plan is complete", () => {
+    let state: StrengthState = STRENGTH_INITIAL;
+    const say = () => evaluateStrength(state).summary;
+    expect(say()).toBe("Wähl zuerst eine Variante.");
+    state = changeStrength(state, "level", "2");
+    expect(say()).toBe("Es fehlen noch die Wiederholungen, die Sätze, der Weg zum Steigern und die Entscheidung für Woche 6.");
+    state = changeStrength(state, "reps", "9");
+    state = changeStrength(state, "rule", "reps-first");
+    state = changeStrength(state, "comeback", "easier");
+    expect(say()).toBe("Es fehlen noch die Sätze.");
+    state = changeStrength(state, "sets", "4");
+    expect(say()).toBe("Dieser Plan passt.");
+  });
+
+  it("judges every full plan by the same five rules in model, text and picture", () => {
+    for (const p of STRENGTH_PERSONS) {
+      let fitting = 0;
+      for (const state of strengthPlans(p)) {
+        const at = JSON.stringify(state);
+        const ev = evaluateStrength(state);
+        const can = p.variants[Number(state.level) - 1]!.can;
+        const back = p.comeback[state.comeback as Exclude<StrengthState["comeback"], "">].verdict;
+        const fits = can > REPS_LOW && state.reps >= REPS_LOW && state.reps <= REPS_HIGH && state.reps < can && state.sets >= SETS_LOW && state.rule === "reps-first" && back === "right";
+        expect(ev.fits, at).toBe(fits);
+        expect(ev.dangerous, at).toBe(state.rule === "ignore-pain" || back === "hazard");
+        // A dangerous plan never looks like a merely clumsy one, and reaches no goal.
+        if (ev.dangerous) expect([ev.pill, ev.statusLevel, doneGoals(ev.goals).length], at).toEqual(["so nicht", "hazard", 0]);
+        if (!fits) expect(doneGoals(ev.goals), at).toEqual([]);
+        if (!fits) expect(ev.notes.length, at).toBeGreaterThan(0);
+        if (fits) fitting++;
+        expect(ev.weeks, at).toHaveLength(WEEKS);
+        expect(ev.weeks[BREAK_WEEK - 1]!.kind, at).toBe("off");
+        for (const w of ev.weeks) {
+          if (w.kind !== "train" && w.kind !== "easier") continue;
+          expect(w.level! >= 1 && w.level! <= 4 && w.reps! >= 1 && w.reps! <= REPS_MAX, at).toBe(true);
+        }
+      }
+      // More than one plan is right for everybody.
+      expect(fitting, p.id).toBeGreaterThan(3);
+    }
+  }, 20_000);
+
+  it("adds repetitions before difficulty and starts a harder variant with fewer", () => {
+    for (const state of strengthPlans(STRENGTH_PERSONS[0]!).filter((s) => s.rule === "reps-first")) {
+      const first = evaluateStrength(state).weeks.slice(0, 4);
+      first.slice(1).forEach((w, i) => {
+        const before = first[i]!;
+        const at = `${JSON.stringify(state)} week ${w.week}`;
+        if (w.level === before.level) expect(w.reps!, at).toBeGreaterThanOrEqual(Math.min(before.reps!, REPS_HIGH));
+        else {
+          expect(before.reps!, at).toBeGreaterThanOrEqual(REPS_HIGH);
+          expect(w.level!, at).toBe(before.level! + 1);
+          expect(w.reps!, at).toBeLessThan(before.reps!);
+        }
+      });
+    }
+  });
+
+  it("never starts from nothing after the holiday week, but one step easier", () => {
+    for (const state of strengthPlans(STRENGTH_PERSONS[0]!).filter((s) => s.rule !== "ignore-pain" && s.comeback === "easier")) {
+      const { weeks } = evaluateStrength(state);
+      const [before, back, after] = [weeks[3]!, weeks[5]!, weeks[6]!];
+      const at = JSON.stringify(state);
+      expect(back.kind, at).toBe("easier");
+      expect(back.level! < before.level! || (before.level === 1 && back.reps! <= Math.max(REPS_LOW, before.reps!)), at).toBe(true);
+      // The week after stands where the break began.
+      expect([after.level, after.reps], at).toEqual([before.level, before.reps]);
+    }
+    expect(easierLoad({ level: 3, reps: 8 })).toEqual({ level: 2, reps: 12 });
+    expect(easierLoad({ level: 1, reps: 7 })).toEqual({ level: 1, reps: REPS_LOW });
+  });
+
+  it("keeps the plan paused while symptoms last, and after shortness of breath until a doctor agrees", () => {
+    for (const p of STRENGTH_PERSONS.slice(1)) {
+      for (const c of COMEBACKS) {
+        const ev = evaluateStrength(strength(p.id, "1", 8, 4, "reps-first", c.id));
+        const after = ev.weeks.slice(5).map((w) => w.kind);
+        if (p.id === "kim" && c.id === "wait") expect(after).toEqual(["paused", "easier", "train"]);
+        else expect(after, `${p.id} ${c.id}`).toEqual(["paused", "paused", "paused"]);
+      }
+    }
+    const right = (id: StrengthPerson["id"]) => COMEBACKS.filter((c) => STRENGTH_PERSONS.find((p) => p.id === id)!.comeback[c.id].verdict === "right").map((c) => c.id);
+    expect([right("sam"), right("kim"), right("renate")]).toEqual([["easier"], ["wait"], ["doctor"]]);
+    const renate = STRENGTH_PERSONS[2]!.comeback;
+    for (const c of COMEBACKS) if (c.id !== "doctor") expect(renate[c.id].verdict, c.id).toBe("hazard");
+    expect(renate.doctor.text).toMatch(/noch heute abklären.*112/);
+    const ev = evaluateStrength(strength("renate", "1", 8, 4, "reps-first", "doctor"));
+    expect([ev.pill, ev.summary]).toEqual(["erst abklären", "Richtig entschieden: Renates Plan ruht, bis die Praxis zustimmt."]);
+    expect(ev.notes.join(" ")).not.toMatch(/bleibst du eine Woche länger/);
+  });
+
+  it("never tells someone at their limit to take a harder variant", () => {
+    for (const p of STRENGTH_PERSONS)
+      p.variants.forEach((v, i) => {
+        for (let reps = 1; reps <= 20; reps++) {
+          const text = evaluateStrength(strength(p.id, String(i + 1) as StrengthState["level"], reps, 4, "reps-first", "easier")).notes.join(" ");
+          const at = `${p.id} ${v.short} ${reps}`;
+          expect(text.includes("Nimm eine schwerere"), at).toBe(reps > 15 && v.can > 15);
+          expect(text.includes("Nimm eine leichtere"), at).toBe(v.can <= 5);
+          expect(text.includes(`${v.can} sind hier das Äußerste`), at).toBe(v.can > 5 && v.can <= 15 && reps >= v.can && reps >= 6);
+        }
+      });
+    const open = evaluateStrength({ ...STRENGTH_INITIAL, reps: 18 }).notes.join(" ");
+    expect(open).toContain("höchstens 15 je Satz");
+    expect(open).not.toMatch(/schwerere|leichtere/);
+  });
+
+  it("stops every plan that ignores pain", () => {
+    for (const p of STRENGTH_PERSONS) {
+      for (const c of COMEBACKS) {
+        const ev = evaluateStrength(strength(p.id, "1", 8, 4, "ignore-pain", c.id));
+        expect(ev.weeks.slice(1).every((w) => w.kind === "paused" || w.kind === "off")).toBe(true);
+        expect(ev.notes[0]).toMatch(/^(Steigern: Schmerz ist kein Zeichen|Woche 6:)/);
+      }
+    }
+  });
+
+  it("draws the weeks and sets as the model has them, one bar per training week, to scale", () => {
+    for (const p of STRENGTH_PERSONS) {
+      for (const state of strengthPlans(p).filter((s) => s.reps % 5 === 3 && s.sets !== 6)) {
+        const at = JSON.stringify(state);
+        const ev = evaluateStrength(state);
+        const html = labWith("strength-planner", { strength: state });
+        const drawn = [...html.matchAll(/<g data-week="(\d)" data-kind="(\w+)"(?: data-level="(\d)" data-reps="(\d+)")?>/g)].map((m) => [Number(m[1]), m[2], m[3] && Number(m[3]), m[4] && Number(m[4])]);
+        expect(drawn, at).toEqual(ev.weeks.map((w) => [w.week, w.kind, w.level, w.reps]));
+        const bars = [...html.matchAll(/data-level="(\d)" data-reps="(\d+)">.*?<rect data-bar [^>]*y="([\d.]+)"[^>]*height="([\d.]+)"/gs)].map((m) => m.slice(1).map(Number));
+        expect(bars, at).toHaveLength(ev.weeks.filter((w) => w.reps).length);
+        // The caption promises a colour of its own for the easier week.
+        for (const [, kind, color] of html.matchAll(/data-kind="(train|easier)".*?<rect data-bar [^>]*fill="([^"]+)"/gs)) expect(color, at).toBe(kind === "easier" ? "var(--viz-b)" : "var(--accent)");
+        for (const [level, reps, y, height] of bars) {
+          // Every variant has its own band of 48 px, so a harder variant always stands higher.
+          expect(y! + height!, at).toBeCloseTo(250 - (level! - 1) * 48, 0);
+          expect(height!, at).toBeCloseTo(reps! * 1.75, 0);
+          expect(height!, at).toBeLessThan(48);
+        }
+        expect(html.match(/data-set="true"/g)?.length ?? 0, at).toBe(state.sets);
+        expect(html.match(/data-set="/g), at).toHaveLength(SETS_MAX);
+        expect(html).not.toMatch(/undefined|NaN/);
+      }
+    }
+  }, 20_000);
+
+  it("reaches each goal, and only with a matching plan", () => {
+    const goals = (...args: Parameters<typeof strength>) => doneGoals(evaluateStrength(strength(...args)).goals);
+    expect(goals("sam", "2", 9, 4, "reps-first", "easier")).toEqual(["sp-sam"]);
+    expect(goals("sam", "1", 15, 6, "reps-first", "easier")).toEqual(["sp-sam"]);
+    // A plan that fits but stays on its variant is right without reaching Sam's goal.
+    expect(evaluateStrength(strength("sam", "2", 6, 4, "reps-first", "easier")).fits).toBe(true);
+    expect(goals("sam", "2", 6, 4, "reps-first", "easier")).toEqual([]);
+    expect(goals("sam", "2", 9, 2, "reps-first", "easier")).toEqual([]);
+    expect(goals("sam", "2", 9, 4, "to-failure", "easier")).toEqual([]);
+    expect(goals("kim", "2", 8, 4, "reps-first", "wait")).toEqual(["sp-kim"]);
+    expect(goals("kim", "1", 12, 4, "reps-first", "wait")).toEqual(["sp-kim"]);
+    expect(goals("kim", "2", 8, 4, "reps-first", "easier")).toEqual([]);
+    expect(goals("renate", "1", 8, 4, "reps-first", "doctor")).toEqual(["sp-renate"]);
+    expect(goals("renate", "1", 8, 4, "reps-first", "wait")).toEqual([]);
+  });
+
+  it("marks the chosen variant at once, before any repetition is set", () => {
+    const chosen = (html: string) => [...html.matchAll(/data-chosen="(\d)"/g)].map((m) => m[1]);
+    expect(chosen(labHtml("strength-planner", initialLabStates()))).toEqual([]);
+    for (const p of STRENGTH_PERSONS)
+      for (const level of ["1", "2", "3", "4"] as const) {
+        const html = labWith("strength-planner", { strength: { ...changeStrength(STRENGTH_INITIAL, "personId", p.id), level } });
+        expect(chosen(html), p.id).toEqual([level]);
+        expect(html, p.id).toContain(`Gewählt: Stufe ${level}, ${p.variants[Number(level) - 1]!.short}.`);
+      }
+  });
+
+  it("calls its step of two and its easier week rules of the course, not study results", () => {
+    expect(plain(labHtml("strength-planner", initialLabStates()))).toMatch(/Faustregel/);
+  });
+});
+
+describe("Hauptlabor 4: Hebel- & Rücken-Prüfstand", () => {
+  const KGS = Array.from({ length: KG_MAX - KG_MIN + 1 }, (_, i) => KG_MIN + i);
+  const CMS = Array.from({ length: (CM_MAX - CM_MIN) / CM_STEP + 1 }, (_, i) => CM_MIN + i * CM_STEP);
+  const lever = (caseId: LeverState["caseId"], change: Partial<LeverState> = {}): LeverState => ({ ...changeLever(LEVER_INITIAL, "caseId", caseId), ...change });
+
+  it("starts at the box as described, with no goal and no verdict on the back", () => {
+    for (const c of LEVER_CASES) {
+      const state = changeLever({ ...LEVER_INITIAL, cm: 20, aid: "cart", back: "round" }, "caseId", c.id);
+      expect(state).toEqual({ caseId: c.id, ...c.start, aid: "alone", back: "" });
+      const ev = evaluateLever(state);
+      expect([ev.pill, doneGoals(ev.goals)]).toEqual(["Ausgangslage", []]);
+      expect(c.text).toContain(`${c.start.kg} kg`);
+      expect(c.text).toContain(`${c.start.cm} cm`);
+      const html = labWith("lever-bench", { lever: state });
+      expect(html).not.toMatch(/data-lv="back"[^>]* checked/);
+      expect(html).toContain("0 / 3 erreicht");
+    }
+  });
+
+  it("follows M = F · d: half the distance is half the moment, half the weight too", () => {
+    for (const kg of KGS) {
+      for (const cm of CMS) {
+        // The force counts in whole newtons, so it is at most half a newton off.
+        expect(Math.abs(loadForce(kg) - kg * 9.81)).toBeLessThanOrEqual(0.5);
+        expect(loadMoment(kg, cm)).toBeCloseTo(loadForce(kg) * (cm / 100), 9);
+        expect(loadMoment(kg, cm / 2)).toBeCloseTo(loadMoment(kg, cm) / 2, 9);
+        expect(Math.abs(loadMoment(liftedKg(kg, "split"), cm) - loadMoment(kg, cm) / 2)).toBeLessThanOrEqual((0.75 * cm) / 100);
+        expect(loadMoment(liftedKg(kg, "cart"), cm)).toBe(0);
+      }
+    }
+    expect(Math.round(loadMoment(20, 60))).toBe(118);
+    expect(Math.round(loadMoment(20, 30))).toBe(59);
+  });
+
+  it("changes nothing in the moment when the back is round or straight, and shows the evidence instead", () => {
+    for (const c of LEVER_CASES) {
+      for (const cm of CMS) {
+        const [none, straight, round] = (["", ...BACKS.map((b) => b.id)] as const).map((back) => evaluateLever(lever(c.id, { cm, back })));
+        expect(straight!.moment).toBe(none!.moment);
+        expect(round!.moment).toBe(none!.moment);
+        expect([straight!.pill, round!.pill]).toEqual([none!.pill, none!.pill]);
+        expect(none!.notes.join(" ")).not.toMatch(/Risikofaktor/);
+        for (const ev of [straight!, round!]) {
+          expect(ev.notes.join(" ")).toMatch(/Das Lastmoment bleibt gleich/);
+          expect(ev.notes.join(" ")).toMatch(/kein erkennbarer Risikofaktor.*Beweissicherheit ist aber niedrig/);
+        }
+      }
+    }
+  });
+
+  it("draws arm and bars to scale and never speaks of injury, risk in percent or a safe lift", () => {
+    for (const c of LEVER_CASES) {
+      for (const kg of [KG_MIN, 12, 16, 20, KG_MAX]) {
+        for (const cm of CMS) {
+          for (const { id: aid } of AIDS) {
+            for (const { id: height } of HEIGHTS) {
+              const state = lever(c.id, { kg, cm, aid, height, back: cm % 10 ? "round" : "" });
+              const at = JSON.stringify(state);
+              const ev = evaluateLever(state);
+              const html = labWith("lever-bench", { lever: state });
+              const bars = [...html.matchAll(/data-moment="(\w+)" data-nm="([\d.]+)"[^>]*width="([\d.]+)"/g)];
+              expect(bars.map((b) => b[1]), at).toEqual(["start", "now"]);
+              expect(Number(bars[0]![2]), at).toBeCloseTo(ev.startMoment, 1);
+              expect(Number(bars[1]![2]), at).toBeCloseTo(ev.moment, 1);
+              for (const [, , nm, width] of bars) expect(Number(width), at).toBeCloseTo(Number(nm) * 1.44, 0);
+              expect(Number(bars[1]![2]), at).toBeLessThanOrEqual(MOMENT_MAX + 0.01);
+              const arm = /<line data-arm="(\d+)" x1="([\d.]+)"[^>]*x2="([\d.]+)"/.exec(html);
+              expect(Boolean(arm), at).toBe(aid !== "cart");
+              if (arm) expect(Number(arm[3]) - Number(arm[2]), at).toBeCloseTo(cm * 1.5, 0);
+              expect(plain(html), at).not.toMatch(/\d ?%|\bsicher(er|es)? (heben|gehoben)|ungefährlich|Verletzung|undefined|NaN/);
+            }
+          }
+        }
+      }
+    }
+  }, 30_000);
+
+  it("shows a calculation that adds up as printed, and the number of lifts", () => {
+    for (const c of LEVER_CASES)
+      for (const kg of KGS)
+        for (const cm of CMS)
+          for (const { id: aid } of AIDS) {
+            const state = lever(c.id, { kg, cm, aid });
+            const html = labWith("lever-bench", { lever: state });
+            const rows = narrowRows(html);
+            const sums = [...html.matchAll(/(\d+) N · (\d),(\d\d) m = (\d+) Nm/g)];
+            expect(sums.length, JSON.stringify(state)).toBeGreaterThan(aid === "cart" ? 1 : 3);
+            for (const [text, n, m, frac, nm] of sums) expect(Math.round((Number(n) * Number(m + frac)) / 100), text).toBe(Number(nm));
+            expect(evaluateLever(state).lifts).toBe({ alone: 1, split: 2, two: 1, cart: 0 }[aid]);
+            expect(JSON.stringify(rows)).toContain({ alone: '1', split: '2', two: '1', cart: 'keiner' }[aid]);
+          }
+  }, 30_000);
+
+  it("bends only the round back, and draws the second person beside the first", () => {
+    const backs = (html: string) =>
+      [...html.matchAll(/d="M([\d.]+) ([\d.]+)Q([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)" stroke-width="13"/g)].map((m) => {
+        const [x1, y1, cx, cy, x2, y2] = m.slice(1).map(Number) as [number, number, number, number, number, number];
+        return Math.hypot(cx - (x1 + x2) / 2, cy - (y1 + y2) / 2);
+      });
+    for (const cm of CMS)
+      for (const { id: height } of HEIGHTS)
+        for (const aid of ["alone", "two"] as const) {
+          const draw = (back: LeverState["back"]) => labWith("lever-bench", { lever: lever("alex", { cm, height, aid, back }) });
+          const people = aid === "two" ? 2 : 1;
+          expect(backs(draw("straight"))).toHaveLength(people);
+          for (const bow of [...backs(draw("")), ...backs(draw("straight"))]) expect(bow).toBeLessThan(0.2);
+          expect(backs(draw("round"))).toHaveLength(people);
+          for (const bow of backs(draw("round"))) expect(bow).toBeGreaterThan(15);
+          expect(draw("").match(/<g data-partner transform="translate\(-20 -8\)">/g)?.length ?? 0).toBe(people - 1);
+        }
+  });
+
+  it("names the duty of the employer only where someone lifts at work", () => {
+    for (const c of LEVER_CASES) expect(evaluateLever(lever(c.id, { aid: "cart" })).notes.join(" ").includes("§ 2 LasthandhabV"), c.id).toBe(c.id === "toni");
+  });
+
+  it("reaches each goal by distance, by sharing or by rolling, never by leaving things out", () => {
+    const goals = (id: LeverState["caseId"], change: Partial<LeverState>) => doneGoals(evaluateLever(lever(id, change)).goals);
+    expect(goals("alex", { cm: 30 })).toEqual(["lv-half"]);
+    expect(goals("alex", { cm: 35 })).toEqual([]);
+    expect(goals("alex", { kg: 10 })).toEqual([]);
+    expect(goals("alex", { aid: "split" })).toEqual([]);
+    expect(goals("kim", { cm: 30, aid: "split" })).toEqual(["lv-quarter"]);
+    expect(goals("kim", { cm: 30, aid: "two" })).toEqual(["lv-quarter"]);
+    expect(goals("kim", { cm: 30 })).toEqual([]);
+    expect(goals("kim", { cm: 30, aid: "cart" })).toEqual([]);
+    expect(goals("kim", { cm: 30, kg: 8 })).toEqual([]);
+    expect(goals("toni", { aid: "cart" })).toEqual(["lv-avoid"]);
+    expect(goals("toni", { aid: "cart", kg: 5 })).toEqual([]);
+    for (const { id } of BACKS) for (const c of LEVER_CASES) expect(goals(c.id, { back: id })).toEqual([]);
+  });
+});
+
 describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", () => {
   afterEach(() => vi.unstubAllGlobals());
 
@@ -655,12 +1059,12 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
       expect(html.match(/role="status"/g), kind).toHaveLength(1);
-      expect(html, kind).toMatch(/<div data-(sm|sg|wg|wb)-live="status" role="status">/);
+      expect(html, kind).toMatch(/<div data-(sm|sg|wg|wb|sp|lv)-live="status" role="status">/);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all four labs, never the panel", () => {
+  it("changes only slot contents on every input in all six labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -708,7 +1112,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(sm|sg|wg|wb)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(sm|sg|wg|wb|sp|lv)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -758,6 +1162,26 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       "Kraft mit Gleichgewicht": "3 Tage, empfohlen mindestens 3",
       "Toni zum Vergleich": "Schwere Arbeit ersetzt keine freie Bewegung und keine Erholung.",
     });
+    expect(narrowRows(labWith("strength-planner", { strength: strength("sam", "2", 9, 4, "reps-first", "easier") }))).toMatchInlineSnapshot(`
+      {
+        "Sätze pro Woche": "4 Sätze, an zwei Tagen je 2",
+        "Woche 1": "mittleres Band, 9 Wdh.",
+        "Woche 2": "mittleres Band, 11 Wdh.",
+        "Woche 3": "mittleres Band, 13 Wdh.",
+        "Woche 4": "mittleres Band, 15 Wdh.",
+        "Woche 5": "Umzug",
+        "Woche 6": "leichtes Band, 12 Wdh., leichter",
+        "Woche 7": "mittleres Band, 15 Wdh.",
+        "Woche 8": "starkes Band, 8 Wdh.",
+      }
+    `);
+    expect(narrowRows(labWith("lever-bench", { lever: { ...LEVER_INITIAL, cm: 30 } }))).toMatchInlineSnapshot(`
+      {
+        "Am Anfang": "196 N · 0,60 m = 118 Nm",
+        "Hebevorgänge": "1",
+        "Jetzt": "196 N · 0,30 m = 59 Nm",
+      }
+    `);
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 
@@ -765,6 +1189,11 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const { def, kind, key } of GUIDES) {
       for (const c of def.cases) expect(labWith(kind, { [key]: { ...guideInitial(def), caseId: c.id } })).toContain(esc(c.text));
     }
+    for (const p of STRENGTH_PERSONS) {
+      const html = labWith("strength-planner", { strength: changeStrength(STRENGTH_INITIAL, "personId", p.id) });
+      for (const text of [p.text, p.breakText]) expect(html).toContain(esc(text));
+    }
+    for (const c of LEVER_CASES) expect(labWith("lever-bench", { lever: changeLever(LEVER_INITIAL, "caseId", c.id) })).toContain(esc(c.text));
   });
 
   it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {

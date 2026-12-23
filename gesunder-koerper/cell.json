@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:gesunder-koerper",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Gesunder Körper im Alltag (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 2: Schlafdruck und innere Uhr, Schlafbedarf und Schlafmythen, Hilfe bei Schlafproblemen, Schlafen im Schichtdienst, Warnzeichen beim Sport, Bewegungswoche nach der WHO, Sprechtest und Schrittkurve, Sitzen, Wege und schwere Arbeit. 32 Karten in 8 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: Schlafdruck und innere Uhr, Schlafbedarf und Schlafmythen, Hilfe bei Schlafproblemen, Schlafen im Schichtdienst, Warnzeichen beim Sport, Bewegungswoche nach der WHO, Sprechtest und Schrittkurve, Sitzen, Wege und schwere Arbeit, Krafttraining mit kleiner Dosis, Grundbewegungen, Steigerung und Pausen, Gleichgewicht und Knochen, Rückenschmerz, Warnzeichen am Rücken, Heben und Lastmoment, Schreibtisch, Nacken und Knie. 64 Karten in 16 Atomen.",
   "publisher": "ZAM Academy",
   "published_at": "2026-12-23T12:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/gesunder-koerper/",
       "checked": "2026-12-23",
-      "label": "ZAM Academy · Gesunder Körper im Alltag (LB 1 und LB 2)"
+      "label": "ZAM Academy · Gesunder Körper im Alltag (LB 1 bis LB 4)"
     },
     {
       "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/11.html",
@@ -336,6 +336,211 @@
       "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/",
       "checked": "2026-12-23",
       "label": "Holtermann, A. et al. (2021): The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults. European Heart Journal 42(15), 1499–1511. DOI 10.1093/eurheartj/ehab087"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/low-back-pain",
+      "checked": "2026-12-23",
+      "label": "WHO: Low back pain (Fact sheet)"
+    },
+    {
+      "uri": "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain",
+      "checked": "2026-12-23",
+      "label": "WHO: WHO releases guidelines on chronic low back pain (7. Dezember 2023)"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Rücken- und Kreuzschmerzen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Warum Bewegung bei Rückenschmerzen wichtig ist"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/nackenschmerzen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Nackenschmerzen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/kniearthrose-gonarthrose.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Kniearthrose (Gonarthrose)"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-meine-knie-zu-staerken.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Was kann ich selbst tun, um meine Knie zu stärken?"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Osteoporose und Knochenbrüche"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Die Knochen stärken und Brüchen vorbeugen"
+    },
+    {
+      "uri": "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf",
+      "checked": "2026-12-23",
+      "label": "DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF)"
+    },
+    {
+      "uri": "https://publikationen.dguv.de/widgets/pdf/download/article/458",
+      "checked": "2026-12-23",
+      "label": "DGUV Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (Fassung Februar 2023, PDF)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lasthandhabv/__2.html",
+      "checked": "2026-12-23",
+      "label": "§ 2 LasthandhabV: Maßnahmen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lasthandhabv/__4.html",
+      "checked": "2026-12-23",
+      "label": "§ 4 LasthandhabV: Unterweisung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lasthandhabv/anhang.html",
+      "checked": "2026-12-23",
+      "label": "Anhang LasthandhabV: Merkmale einer Gefährdung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html",
+      "checked": "2026-12-23",
+      "label": "Anhang ArbStättV, Nr. 6.1: Allgemeine Anforderungen an Bildschirmarbeitsplätze"
+    },
+    {
+      "uri": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+      "checked": "2026-12-23",
+      "label": "NHS: How to improve your strength and flexibility"
+    },
+    {
+      "uri": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "checked": "2026-12-23",
+      "label": "NHS: Strength exercises"
+    },
+    {
+      "uri": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+      "checked": "2026-12-23",
+      "label": "NHS: Balance exercises"
+    },
+    {
+      "uri": "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+      "checked": "2026-12-23",
+      "label": "NHS: Keeping fit and healthy with a baby"
+    },
+    {
+      "uri": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "checked": "2026-12-23",
+      "label": "NHS: Exercise in pregnancy"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
+      "checked": "2026-12-23",
+      "label": "Currier, B. S. et al. (2026): American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Medicine & Science in Sports & Exercise 58(4), 851–872. DOI 10.1249/MSS.0000000000003897"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/",
+      "checked": "2026-12-23",
+      "label": "Currier, B. S. et al. (2023): Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis. British Journal of Sports Medicine 57(18), 1211–1220. DOI 10.1136/bjsports-2023-106807"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/",
+      "checked": "2026-12-23",
+      "label": "Iversen, V. M. et al. (2021): No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review. Sports Medicine 51(10), 2079–2095. DOI 10.1007/s40279-021-01490-1"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575/",
+      "checked": "2026-12-23",
+      "label": "Grgic, J. et al. (2022): Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis. Journal of Sport and Health Science 11(2), 202–211. DOI 10.1016/j.jshs.2021.01.007"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2892859/",
+      "checked": "2026-12-23",
+      "label": "Peterson, M. D. et al. (2010): Resistance exercise for muscular strength in older adults: A meta-analysis. Ageing Research Reviews 9(3), 226–237. DOI 10.1016/j.arr.2010.03.004"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/",
+      "checked": "2026-12-23",
+      "label": "Momma, H. et al. (2022): Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. British Journal of Sports Medicine 56(13), 755–763. DOI 10.1136/bjsports-2021-105061"
+    },
+    {
+      "uri": "https://academica-e.unavarra.es/entities/publication/f5e06f47-c805-485a-bbf0-fe3e00edfd08",
+      "checked": "2026-12-23",
+      "label": "García-Hermoso, A. et al. (2018): Muscular Strength as a Predictor of All-Cause Mortality in an Apparently Healthy Population: A Systematic Review and Meta-Analysis of Data From Approximately 2 Million Men and Women. Archives of Physical Medicine and Rehabilitation 99(10), 2100–2113. DOI 10.1016/j.apmr.2018.01.008"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/",
+      "checked": "2026-12-23",
+      "label": "Kikuchi, N.; Nakazato, K. (2017): Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. Journal of Exercise Science & Fitness 15(1), 37–42. DOI 10.1016/j.jesf.2017.06.003"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/",
+      "checked": "2026-12-23",
+      "label": "Plotkin, D. et al. (2022): Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ 10, e14142. DOI 10.7717/peerj.14142"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10809978/",
+      "checked": "2026-12-23",
+      "label": "Coleman, M. et al. (2024): Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations. PeerJ 12, e16777. DOI 10.7717/peerj.16777"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744941/",
+      "checked": "2026-12-23",
+      "label": "Howe, T. E. et al. (2011): Exercise for preventing and treating osteoporosis in postmenopausal women. Cochrane Database of Systematic Reviews 2011(7), CD000333.pub2. DOI 10.1002/14651858.CD000333.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203602/",
+      "checked": "2026-12-23",
+      "label": "Woodley, S. J. et al. (2020): Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. Cochrane Database of Systematic Reviews 2020(5), CD007471.pub4. DOI 10.1002/14651858.CD007471.pub4"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414626/",
+      "checked": "2026-12-23",
+      "label": "da C. Menezes Costa, L. et al. (2012): The prognosis of acute and persistent low-back pain: a meta-analysis. CMAJ 184(11), E613–E624. DOI 10.1503/cmaj.111271"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+      "checked": "2026-12-23",
+      "label": "Brinjikji, W. et al. (2015): Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations. American Journal of Neuroradiology 36(4), 811–816. DOI 10.3174/ajnr.A4173"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161166/",
+      "checked": "2026-12-23",
+      "label": "Dahm, K. T. et al. (2010): Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica. Cochrane Database of Systematic Reviews 2010(6), CD007612.pub2. DOI 10.1002/14651858.CD007612.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8477273/",
+      "checked": "2026-12-23",
+      "label": "Hayden, J. A. et al. (2021): Exercise therapy for chronic low back pain. Cochrane Database of Systematic Reviews 2021(9), CD009790.pub2. DOI 10.1002/14651858.CD009790.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501096/",
+      "checked": "2026-12-23",
+      "label": "Verbeek, J. H. et al. (2011): Manual material handling advice and assistive devices for preventing and treating back pain in workers. Cochrane Database of Systematic Reviews 2011(6), CD005958.pub3. DOI 10.1002/14651858.CD005958.pub3"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599159/",
+      "checked": "2026-12-23",
+      "label": "von Arx, M. et al. (2021): From Stoop to Squat: A Comprehensive Analysis of Lumbar Loading Among Different Lifting Styles. Frontiers in Bioengineering and Biotechnology 9, 769117. DOI 10.3389/fbioe.2021.769117"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/",
+      "checked": "2026-12-23",
+      "label": "Hoe, V. C. et al. (2018): Ergonomic interventions for preventing work-related musculoskeletal disorders of the upper limb and neck among office workers. Cochrane Database of Systematic Reviews 2018(10), CD008570.pub3. DOI 10.1002/14651858.CD008570.pub3"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/",
+      "checked": "2026-12-23",
+      "label": "Lawford, B. J. et al. (2024): Exercise for osteoarthritis of the knee. Cochrane Database of Systematic Reviews 2024(12), CD004376.pub4. DOI 10.1002/14651858.CD004376.pub4"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
+      "checked": "2026-12-23",
+      "label": "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900"
     }
   ],
   "atoms": [
@@ -1372,6 +1577,1057 @@
             {
               "text": "Er ändert an der Sitzzeit nichts, ersetzt aber einen Teil der Gehpausen.",
               "reason": "Die Sitzzeit sank in Studien. Gehpausen ersetzt er nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24TG0JH97PPSPNXW1F",
+      "atom_uri": "urn:zam:atom:01MAHGFM24TG0JH97PPSPNXW1F",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-kraft-kleine-dosis",
+      "title": "Kleine Dosis Krafttraining und ihre Belege",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-kleine-dosis",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Die Empfehlung für die Woche nennt zwei Krafttage; hier geht es darum, wie klein ein wirksames Programm sein kann."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-3",
+          "topic_title": "Grundkraft"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM24QS2PK8TWNPJC82BN",
+          "slug": "gk-saetze-pro-woche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viele Sätze pro Muskelgruppe und Woche sollten es bei wenig Zeit mindestens sein?",
+          "concept": "Vier Sätze mit je 6 bis 15 Wiederholungen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-kleine-dosis",
+          "materiality": "material",
+          "sample_solution": "An zwei Tagen sind das je zwei Sätze. Mit drei Übungen für Beine, Drücken und Ziehen dauert eine Einheit etwa eine Viertelstunde.",
+          "choice_distractors": [
+            {
+              "text": "Ein Satz mit je 6 bis 15 Wiederholungen.",
+              "reason": "Ein einzelner Satz pro Woche liegt unter der empfohlenen Mindestmenge."
+            },
+            {
+              "text": "Vier Sätze mit je 40 bis 60 Wiederholungen.",
+              "reason": "Wer so viele schafft, übt mit einer zu leichten Variante."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier Sätze mit je 6 bis 15 Wiederholungen.",
+              "Zwölf Sätze mit je 6 bis 15 Wiederholungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24X5A0JR9RXXHF9B5Q",
+          "slug": "gk-kraft-beleg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Welche Wirkung von Krafttraining ist in Experimenten geprüft?",
+          "concept": "Es macht Menschen stärker, auch noch jenseits der 50.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-kleine-dosis",
+          "materiality": "material",
+          "sample_solution": "In 47 Studien mit Menschen ab 50 stieg die Kraft je nach Übung um 24 bis 33 %. Zum Sterberisiko gibt es vor allem Beobachtungen.",
+          "choice_distractors": [
+            {
+              "text": "Es ersetzt das Ausdauertraining in jedem Alter.",
+              "reason": "Ausdauer und Kraft sind zwei getrennte Teile der Empfehlung."
+            },
+            {
+              "text": "Es verhindert Krebs bei allen, die regelmäßig üben.",
+              "reason": "Beobachtet wurde nur ein etwas niedrigeres Risiko, eine Wirkung ist nicht bewiesen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es macht Menschen stärker, auch noch jenseits der 50.",
+              "Es verlängert das Leben, bei 40 Minuten am meisten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24XP1Q6SCZMP7MRB6E",
+          "slug": "gk-vierzig-minuten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 4,
+          "question": "„40 Minuten Krafttraining pro Woche senken das Sterberisiko.“ Wie formulierst du das richtig?",
+          "concept": "Menschen mit etwa 40 Minuten hatten das niedrigste Risiko, die Ursache ist offen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-kleine-dosis",
+          "materiality": "material",
+          "sample_solution": "Die Zahl stammt aus Studien, die Menschen über Jahre beobachten. Wer Kraft trainiert, lebt oft auch sonst anders. Die Beweissicherheit gilt als sehr niedrig.",
+          "choice_distractors": [
+            {
+              "text": "Menschen, die 40 Minuten trainieren, leben nachweislich länger, mehr hilft noch mehr.",
+              "reason": "Macht aus einem Zusammenhang eine Ursache. Bei größerer Menge war der Nutzen unklar."
+            },
+            {
+              "text": "Menschen brauchen mindestens 40 Minuten, darunter bringt Krafttraining gar nichts.",
+              "reason": "Kraft wächst schon mit kleineren Mengen, und das niedrigere Risiko begann unter 40 Minuten."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24PAHD03PQ6GVN2MYX",
+          "slug": "gk-drei-uebungen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Welche drei Arten von Übungen gehören in ein kurzes Kraftprogramm?",
+          "concept": "Eine für die Beine, eine zum Drücken und eine zum Ziehen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-kleine-dosis",
+          "materiality": "material",
+          "sample_solution": "Solche Übungen bewegen mehrere Gelenke zugleich und fordern viele Muskeln, zum Beispiel Aufstehen vom Stuhl, Liegestütz an der Wand und Rudern mit dem Band.",
+          "choice_distractors": [
+            {
+              "text": "Eine für den Bauch, eine für den Bizeps und eine für die Waden.",
+              "reason": "Diese Übungen treffen nur kleine Bereiche und lassen große Muskelgruppen aus."
+            },
+            {
+              "text": "Eine zum Dehnen, eine zum Laufen und eine zum Entspannen.",
+              "reason": "Keine davon kräftigt die großen Muskelgruppen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24CDDBRD5J5E35Q2T2",
+      "atom_uri": "urn:zam:atom:01MAHGFM24CDDBRD5J5E35Q2T2",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-grundbewegungen-zuhause",
+      "title": "Fünf Grundbewegungen und passende Varianten",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24TG0JH97PPSPNXW1F",
+          "rationale": "Wer weiß, wie viele Sätze reichen, kann sie auf passende Bewegungen verteilen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-3",
+          "topic_title": "Grundkraft"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM2491R91WBMCPVAMW15",
+          "slug": "gk-fuenf-bewegungen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Rudern mit dem Übungsband: Welche Grundbewegung übst du damit?",
+          "concept": "Ziehen, vor allem mit oberem Rücken und Armen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
+          "materiality": "material",
+          "sample_solution": "Die anderen vier sind Beinbeuge, Hüftstreckung, Drücken und Rumpfspannung. Zusammen erreichen sie alle großen Muskelgruppen.",
+          "choice_distractors": [
+            {
+              "text": "Hüftstreckung, vor allem mit Gesäß und Oberschenkeln.",
+              "reason": "Beim Rudern im Sitzen bleibt die Hüfte ruhig."
+            },
+            {
+              "text": "Rumpfspannung, vor allem mit Bauch und Waden.",
+              "reason": "Der Rumpf hält zwar mit, die Hauptarbeit leisten Rücken und Arme."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ziehen, vor allem mit oberem Rücken und Armen.",
+              "Drücken, vor allem mit Brust und Schultern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24E0YJ3B3XVCECS9B5",
+          "slug": "gk-passende-variante",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du schaffst von einer Übung nur drei saubere Wiederholungen. Was tust du?",
+          "concept": "Eine leichtere Variante wählen, bei der 6 bis 15 gelingen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
+          "materiality": "material",
+          "sample_solution": "Beim Aufstehen hilft zum Beispiel ein höherer Sitz, beim Liegestütz eine Wand statt des Bodens.",
+          "choice_distractors": [
+            {
+              "text": "Eine schwerere Variante wählen, damit die Kraft schneller wächst.",
+              "reason": "Damit gelingen noch weniger saubere Wiederholungen."
+            },
+            {
+              "text": "Die Übung streichen und dafür eine andere Muskelgruppe üben.",
+              "reason": "Dann fehlt diese Muskelgruppe im Programm."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine leichtere Variante wählen, bei der 6 bis 15 gelingen.",
+              "Bei der Variante bleiben und die drei öfter am Tag machen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24YFDMQ24VVZCQ0BW0",
+          "slug": "gk-liegestuetz-stufen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Nenne eine sinnvolle Reihenfolge vom leichten zum schweren Liegestütz und den Grund dafür.",
+          "concept": "Wand, Küchenzeile, Knie am Boden, Zehenspitzen: Je flacher der Körper, desto mehr Last auf den Armen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
+          "materiality": "material",
+          "sample_solution": "So steigerst du ohne Gewichte. Du wechselst, sobald eine Stufe zu leicht geworden ist.",
+          "choice_distractors": [
+            {
+              "text": "Zehenspitzen, Knie am Boden, Küchenzeile, Wand: Je steiler der Körper, desto mehr Last auf den Armen.",
+              "reason": "Das ist die umgekehrte Reihenfolge. Steil an der Wand tragen die Füße das meiste."
+            },
+            {
+              "text": "Wand, Zehenspitzen, Küchenzeile, Knie am Boden: Die Reihenfolge ist egal, solange die Zahl stimmt.",
+              "reason": "Die Körperlage bestimmt, wie schwer der Liegestütz ist."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24KQHX8SF4VAZSK0JT",
+          "slug": "gk-vorher-fragen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wer holt vor dem Krafttraining erst fachlichen Rat ein?",
+          "concept": "Schwangere, Menschen nach Geburt oder Operation und alle mit Osteoporose oder Beschwerden an Beckenboden, Gelenk oder Herz.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
+          "materiality": "material",
+          "sample_solution": "Nach einer unkomplizierten Geburt sind sanfte Übungen früh möglich, vor anstrengendem Training fragst du die Hebamme oder die Praxis.",
+          "choice_distractors": [
+            {
+              "text": "Nur wer über 65 Jahre alt ist, denn jüngere Menschen dürfen ohne jede Rücksprache alles machen.",
+              "reason": "Das Alter allein entscheidet nicht. Beschwerden und Vorerkrankungen zählen in jedem Alter."
+            },
+            {
+              "text": "Niemand, denn Übungen mit dem eigenen Körpergewicht sind für alle Menschen in jeder Lage harmlos.",
+              "reason": "Auch Übungen ohne Geräte können nach einer Operation oder mit Beschwerden unpassend sein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24BBQ9HF4VNVAJWQYA",
+      "atom_uri": "urn:zam:atom:01MAHGFM24BBQ9HF4VNVAJWQYA",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-kraft-steigern",
+      "title": "Kraft steigern und nach Pausen zurückkommen",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-steigern",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24CDDBRD5J5E35Q2T2",
+          "rationale": "Steigern kann nur, wer leichtere und schwerere Varianten einer Übung kennt."
+        },
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Nach einer Krankheit entscheiden die Warnzeichen, ob Training überhaupt infrage kommt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-3",
+          "topic_title": "Grundkraft"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM240AFXQ0K3GN8JQCMK",
+          "slug": "gk-reihenfolge-steigern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welcher Reihenfolge steigerst du eine Übung ohne Gewichte?",
+          "concept": "Erst mehr Wiederholungen bis 15, dann die schwerere Variante.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-steigern",
+          "materiality": "material",
+          "sample_solution": "In der neuen Variante beginnst du wieder mit weniger Wiederholungen, zum Beispiel mit acht.",
+          "choice_distractors": [
+            {
+              "text": "Erst bis zum Muskelversagen, dann mit doppelter Satzzahl.",
+              "reason": "Bis zum Versagen zu gehen, brachte in Studien keinen klaren Vorteil."
+            },
+            {
+              "text": "Erst 50 Wiederholungen, dann die Übung für immer beenden.",
+              "reason": "So viele Wiederholungen zeigen, dass die Variante längst zu leicht ist."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst mehr Wiederholungen bis 15, dann die schwerere Variante.",
+              "Erst jede Woche eine schwerere Variante, dann mehr Pausen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM247DQZ2TWASHNBN9F9",
+          "slug": "gk-satz-ende",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann beendest du einen Satz?",
+          "concept": "Wenn noch ein oder zwei saubere Wiederholungen möglich wären.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-steigern",
+          "materiality": "material",
+          "sample_solution": "Training bis zum Muskelversagen brachte in 15 Studien keinen klaren Vorteil. Bei Schmerz hörst du sofort auf.",
+          "choice_distractors": [
+            {
+              "text": "Wenn es zum ersten Mal ein wenig anstrengend zu werden beginnt.",
+              "reason": "Dann war der Satz zu leicht, um die Muskeln zu fordern."
+            },
+            {
+              "text": "Wenn ein Schmerz so stark wird, dass du ihn nicht mehr aushältst.",
+              "reason": "Schmerz beendet den Satz sofort und ist kein Maß für gutes Training."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn noch ein oder zwei saubere Wiederholungen möglich wären.",
+              "Wenn die Muskeln versagen und keine Wiederholung mehr gelingt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24D8GZX7ZM4NQFED5J",
+          "slug": "gk-nach-urlaub",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du hast im Urlaub eine Woche nicht trainiert und bist gesund. Wie steigst du vorsichtig wieder ein?",
+          "concept": "Eine Stufe leichter als vorher und bald zurück auf den alten Stand.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-steigern",
+          "materiality": "material",
+          "sample_solution": "Bei null fängst du nicht an. In einem Versuch kostete eine Woche Pause etwas Kraftzuwachs und keine Muskeln. Die leichtere Stufe ist eine Faustregel, kein Studienergebnis.",
+          "choice_distractors": [
+            {
+              "text": "Ganz von vorn, denn nach einer Woche ist die gewonnene Kraft wieder weg.",
+              "reason": "So schnell geht Kraft nicht verloren."
+            },
+            {
+              "text": "Mit doppelt so vielen Sätzen, um die verpasste Woche gleich nachzuholen.",
+              "reason": "Verpasstes musst du nicht nachholen. Der Sprung wäre unnötig groß."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24QP7XECGG61W6TMVG",
+          "slug": "gk-nach-infekt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 4,
+          "question": "Eine Woche nach der Grippe bist du fieberfrei, bekommst auf der Treppe aber schlecht Luft. Was gilt für das Training?",
+          "concept": "Kein Training, auch kein leichtes. Erst muss die Luftnot noch heute ärztlich abgeklärt werden.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=kraft-steigern",
+          "materiality": "material",
+          "sample_solution": "Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt können auf eine Herzmuskelentzündung hinweisen. Bei Luftnot in Ruhe oder Brustschmerz gilt die 112.",
+          "choice_distractors": [
+            {
+              "text": "Leichtes Training ist erlaubt, denn das Fieber ist weg und eine Stufe leichter genügt nach jeder Pause.",
+              "reason": "Die leichtere Stufe gilt nur ohne Beschwerden. Luftnot kann vom Herzen kommen."
+            },
+            {
+              "text": "Eine Woche abwarten und dann wieder anfangen, denn Luftnot nach einer Grippe ist immer harmlos.",
+              "reason": "Abwarten ist gefährlich, wenn der Herzmuskel entzündet ist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM2457JQDE7XM5PM4EE2",
+      "atom_uri": "urn:zam:atom:01MAHGFM2457JQDE7XM5PM4EE2",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-gleichgewicht-knochen",
+      "title": "Gleichgewicht, Stürze und Knochendichte",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Die Zusatzempfehlung ab 65 steht schon in der Bewegungswoche; hier geht es um ihren Nutzen und die Ausführung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-3",
+          "topic_title": "Grundkraft"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM244SJ8JDZCYFFQRE87",
+          "slug": "gk-sturzrate",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Übungen senkten bei älteren Menschen die Zahl der Stürze nachweislich?",
+          "concept": "Übungen für Gleichgewicht und Alltagsbewegungen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
+          "materiality": "material",
+          "sample_solution": "Die Sturzrate sank um etwa ein Viertel (39 Studien, hohe Beweissicherheit). Für Krafttraining allein ist der Effekt unklar.",
+          "choice_distractors": [
+            {
+              "text": "Übungen für kräftige Arme an Geräten.",
+              "reason": "Ob Krafttraining allein vor Stürzen bewahrt, ist unklar."
+            },
+            {
+              "text": "Übungen für Merkfähigkeit und Konzentration.",
+              "reason": "Geprüft ist Bewegung, die das Gleichgewicht fordert."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Übungen für Gleichgewicht und Alltagsbewegungen.",
+              "Übungen zum Dehnen im Sitzen und im Liegen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24Z6BE6EXEE484GCZT",
+          "slug": "gk-knochendichte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Wie stark verändert Training die Knochendichte nach den Wechseljahren?",
+          "concept": "Nur wenig, meist um rund 1 %.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
+          "materiality": "material",
+          "sample_solution": "Gemischte Programme kamen an der Wirbelsäule auf rund 3 %. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen. Wer seltener stürzt, bricht sich aber seltener etwas.",
+          "choice_distractors": [
+            {
+              "text": "Überhaupt nicht, um genau 0 %.",
+              "reason": "Einen kleinen Effekt gab es, an der Wirbelsäule und am Oberschenkelhals."
+            },
+            {
+              "text": "Zum Schlechten, um etwa 10 %.",
+              "reason": "Die Dichte war mit Training etwas höher als ohne."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur wenig, meist um rund 1 %.",
+              "Sehr stark, meist um rund 20 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM245AQZCRT3F3X711MC",
+          "slug": "gk-gleichgewicht-absichern",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie sicherst du eine Gleichgewichtsübung zu Hause ab?",
+          "concept": "An Küchenzeile, Wand oder festem Stuhl üben, sodass du sofort zugreifen kannst.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
+          "materiality": "material",
+          "sample_solution": "Wer kürzlich gestürzt ist oder sich beim Stehen unsicher fühlt, spricht vorher in der Praxis darüber und übt nicht allein.",
+          "choice_distractors": [
+            {
+              "text": "Mitten im Raum auf einem weichen Kissen üben, damit ein Sturz nicht wehtut.",
+              "reason": "Ein weicher Untergrund macht den Stand schwerer, und zum Festhalten ist nichts da."
+            },
+            {
+              "text": "Die Augen schließen und die Arme anlegen, damit nichts von der Übung ablenkt.",
+              "reason": "Das macht die Übung deutlich schwerer und nimmt dir die Möglichkeit, zuzugreifen."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM244EX7D53KJD5FRT3G",
+          "slug": "gk-einbeinstand-ziel",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Was machst du, bevor du den Einbeinstand übst?",
+          "concept": "Den engen, dann den versetzten Stand und Ferse an Zehen so lange üben, bis sie ruhig gelingen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
+          "materiality": "material",
+          "sample_solution": "Jede Stufe macht den Stand schmaler. Den Einbeinstand hältst du 5 bis 10 Sekunden, dreimal auf jeder Seite, mit Halt in Reichweite.",
+          "choice_distractors": [
+            {
+              "text": "Die Sekunden auf einem Bein stoppen, denn sie verraten, wie lange du noch leben wirst.",
+              "reason": "Ein Zusammenhang in einer Studie ist keine Vorhersage für einzelne Menschen."
+            },
+            {
+              "text": "Zuerst freihändig auf einem Bein hüpfen, denn die schwerste Stufe kommt immer am Anfang.",
+              "reason": "Du beginnst leicht und mit Halt und steigerst dich nach und nach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24HEJRWMBK45RCDFRJ",
+      "atom_uri": "urn:zam:atom:01MAHGFM24HEJRWMBK45RCDFRJ",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-rueckenschmerz-verstehen",
+      "title": "Unspezifischer Rückenschmerz und Bilder",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=rueckenschmerz-verstehen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-4",
+          "topic_title": "Rücken & Gelenke"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM247G4SDEMPH99QST4N",
+          "slug": "gk-ursache-finden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Bei wie vielen Menschen mit Rückenschmerzen findet sich keine eindeutige Ursache?",
+          "concept": "Bei den meisten, nämlich mehr als 85 %.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=rueckenschmerz-verstehen",
+          "materiality": "material",
+          "sample_solution": "Fachleute nennen das unspezifischen Rückenschmerz. Der Schmerz ist echt, eine Verletzung steckt meist nicht dahinter.",
+          "choice_distractors": [
+            {
+              "text": "Bei etwa der Hälfte, nämlich rund 50 %.",
+              "reason": "Der Anteil ist deutlich größer."
+            },
+            {
+              "text": "Bei niemandem, sofern ein MRT vorliegt.",
+              "reason": "Auch ein MRT zeigt oft Befunde, die den Schmerz nicht erklären."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei den meisten, nämlich mehr als 85 %.",
+              "Bei den wenigsten, nämlich unter 10 %."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24Q3DFAH9G1VQS8VQ3",
+          "slug": "gk-bandscheibe-befund",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Im MRT einer 50-Jährigen steht „abgenutzte Bandscheibe“. Wie häufig ist das ohne Schmerzen?",
+          "concept": "Sehr häufig, bei etwa 80 % dieser Altersgruppe.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=rueckenschmerz-verstehen",
+          "materiality": "material",
+          "sample_solution": "Schon mit 20 Jahren sind es 37 %, mit 80 Jahren 96 %. Der Befund allein erklärt den Schmerz deshalb nicht.",
+          "choice_distractors": [
+            {
+              "text": "Eher selten, bei etwa 15 % dieser Altersgruppe.",
+              "reason": "So niedrig ist der Anteil nicht einmal mit 20 Jahren."
+            },
+            {
+              "text": "Niemals, denn der Befund bedeutet immer Schmerz.",
+              "reason": "Der Befund ist auch bei Menschen ohne Beschwerden verbreitet."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sehr häufig, bei etwa 80 % dieser Altersgruppe.",
+              "Sehr selten, bei etwa 2 % dieser Altersgruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24XCJR9ES7VC2CAQ01",
+          "slug": "gk-kein-bild",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Warum raten Fachleute bei frischem Rückenschmerz ohne Warnzeichen von Röntgen und MRT ab?",
+          "concept": "Bilder zeigen oft harmlose Veränderungen, ändern die Behandlung meist nicht und können unnötig Angst machen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=rueckenschmerz-verstehen",
+          "materiality": "material",
+          "sample_solution": "Bei Warnzeichen, nach einem Unfall oder wenn es über Wochen nicht besser wird, entscheidet die Praxis über Bilder.",
+          "choice_distractors": [
+            {
+              "text": "Bilder sind so ungenau, dass sie selbst bei einem Unfall oder Tumor nichts Brauchbares zeigen würden.",
+              "reason": "Bei Verdacht auf eine ernste Ursache sind Bilder wichtig."
+            },
+            {
+              "text": "Bilder sind nur für junge Menschen sinnvoll, weil sich die Wirbelsäule ab 40 nicht mehr verändert.",
+              "reason": "Veränderungen nehmen mit dem Alter gerade zu."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24Z7AGMFFTNX8GGANF",
+          "slug": "gk-verlauf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie verläuft frischer Rückenschmerz im Durchschnitt?",
+          "concept": "Er lässt in den ersten sechs Wochen deutlich nach und ist nach einem Jahr meist gering.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=rueckenschmerz-verstehen",
+          "materiality": "material",
+          "sample_solution": "In einer Auswertung sank der mittlere Schmerzwert von 52 auf 23 von 100 Punkten nach sechs Wochen und auf 6 nach einem Jahr.",
+          "choice_distractors": [
+            {
+              "text": "Er wird über Monate stärker und lässt ohne Operation nur in seltenen Fällen nach.",
+              "reason": "Die meisten Menschen erholen sich ohne Operation."
+            },
+            {
+              "text": "Er bleibt ein Jahr lang gleich stark und verschwindet dann von einem Tag auf den anderen.",
+              "reason": "Die Besserung beginnt schon in den ersten Wochen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24J3TX3BCZJASFC51F",
+      "atom_uri": "urn:zam:atom:01MAHGFM24J3TX3BCZJASFC51F",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-ruecken-aktiv-bleiben",
+      "title": "Aktiv bleiben, vorbeugen und Warnzeichen am Rücken",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24HEJRWMBK45RCDFRJ",
+          "rationale": "Wer weiß, dass meist nichts kaputt ist, traut sich eher, in Bewegung zu bleiben."
+        },
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Die Warnzeichen vor dem Training enthalten schon den Rücken-Notfall."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-4",
+          "topic_title": "Rücken & Gelenke"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM24GNZ4JTTH2HQ9DNGK",
+          "slug": "gk-bett-oder-bewegung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Frischer Hexenschuss ohne Warnzeichen: Bett oder Bewegung?",
+          "concept": "Bewegung, so normal wie möglich, nur nichts Schweres heben.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
+          "materiality": "material",
+          "sample_solution": "In Studien ging es Menschen mit dem Rat, aktiv zu bleiben, etwas besser als Menschen mit Bettruhe. Der Unterschied war klein.",
+          "choice_distractors": [
+            {
+              "text": "Bett, bis der Schmerz vollständig verschwunden ist, auch länger.",
+              "reason": "Lange Bettruhe hilft nicht besser als aktiv zu bleiben."
+            },
+            {
+              "text": "Bewegung, und zwar sofort mit den schwersten Übungen beginnen.",
+              "reason": "Schweres Heben lässt du ein paar Tage sein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bewegung, so normal wie möglich, nur nichts Schweres heben.",
+              "Bett, mindestens drei Tage lang, danach langsam aufstehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHJTW4795DN3HKRGSV01MTB",
+          "slug": "gk-bein-kribbeln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Der Rückenschmerz zieht bis in den Fuß, und die Zehen kribbeln: Was tust du?",
+          "concept": "In der Praxis untersuchen lassen, bei starken Beschwerden sofort.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
+          "materiality": "material",
+          "sample_solution": "Oft ist dann ein Nerv gereizt. Wird das Bein deutlich schwach oder gelähmt, fährst du sofort ins Krankenhaus oder rufst die 112.",
+          "choice_distractors": [
+            {
+              "text": "Weiter trainieren und warten, bis das Kribbeln wieder aufhört.",
+              "reason": "Abwarten passt nur ohne Warnzeichen. Kribbeln im Fuß ist eines."
+            },
+            {
+              "text": "Das Bein mehrmals am Tag kräftig dehnen, bis nichts mehr zieht.",
+              "reason": "Zuerst muss geklärt sein, ob ein Nerv betroffen ist."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Praxis untersuchen lassen, bei starken Beschwerden sofort.",
+              "Wie bei jedem Hexenschuss aktiv bleiben und einige Wochen warten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGG55FH1VYF0M6C60F9561",
+          "slug": "gk-ruecken-fieber",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Rückenschmerz, dazu Fieber und Schüttelfrost: Was tust du?",
+          "concept": "Schnell ärztlich abklären lassen, denn dahinter kann eine Infektion stecken.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
+          "materiality": "material",
+          "sample_solution": "Das gilt auch bei Nachtschweiß, ungeklärtem Gewichtsverlust, früherem Krebs oder nach einem Unfall. Außerhalb der Sprechzeiten hilft der ärztliche Bereitschaftsdienst. Taubheit am Gesäß, eine gestörte Blase oder ein neu gelähmtes Bein gehören dagegen sofort ins Krankenhaus.",
+          "choice_distractors": [
+            {
+              "text": "Aktiv bleiben und abwarten, denn Rückenschmerz bessert sich meist von allein.",
+              "reason": "Das gilt nur ohne Warnzeichen. Fieber mit Schüttelfrost ist eines."
+            },
+            {
+              "text": "Leicht trainieren und viel trinken, denn das Fieber zeigt nur die Heilung an.",
+              "reason": "Mit Fieber trainierst du nicht, und die Ursache muss geklärt werden."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24G1QSPTGCVJ3PSTJD",
+          "slug": "gk-chronisch-training",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Rückenschmerz seit einem halben Jahr, nichts Ernstes gefunden: Welche Art von Training passt?",
+          "concept": "Eine, die du gern machst und durchhältst, zum Beispiel Kräftigung, Pilates oder Yoga.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
+          "materiality": "material",
+          "sample_solution": "Training senkte lang anhaltenden Schmerz um 15 von 100 Punkten mehr als keine Behandlung, übliche Versorgung oder Scheinbehandlung. Am Anfang kann es kurz stärker wehtun. Auch neuen Episoden beugt regelmäßiges Training vor, ein Rückengurt dagegen nicht erkennbar.",
+          "choice_distractors": [
+            {
+              "text": "Gar keine, denn Bewegung verschlimmert lang anhaltenden Rückenschmerz auf Dauer immer.",
+              "reason": "Bewegung gehört hier zu den wirksamsten Mitteln."
+            },
+            {
+              "text": "Nur spezielle Geräteübungen unter Aufsicht, alles andere bleibt ohne jede Wirkung.",
+              "reason": "Verschiedene Trainingsformen helfen. Wichtig ist, dabeizubleiben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24GYZRV96JDG1ETEJC",
+      "atom_uri": "urn:zam:atom:01MAHGFM24GYZRV96JDG1ETEJC",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-heben-tragen",
+      "title": "Lastmoment, Reihenfolge und Pflichten beim Heben",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24HEJRWMBK45RCDFRJ",
+          "rationale": "Rückenschmerz hat selten eine einzelne Ursache, deshalb geht es hier um Last statt um Schuld."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-4",
+          "topic_title": "Rücken & Gelenke"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM240WAW27RG0GRGM0TC",
+          "slug": "gk-halber-abstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du hältst eine Kiste erst 60, dann 30 cm vom Körper entfernt. Was passiert mit dem Lastmoment?",
+          "concept": "Es halbiert sich, zum Beispiel von 118 auf 59 Nm.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
+          "materiality": "material",
+          "sample_solution": "Lastmoment ist Gewichtskraft mal waagerechter Abstand. Bei 20 kg sind das erst 196 N · 0,6 m und dann 196 N · 0,3 m.",
+          "choice_distractors": [
+            {
+              "text": "Es verdoppelt sich, zum Beispiel von 59 auf 118 Nm.",
+              "reason": "Das gilt für den umgekehrten Weg, vom Körper weg."
+            },
+            {
+              "text": "Es verschwindet, denn unter 40 cm wirkt keine Kraft.",
+              "reason": "Die Gewichtskraft bleibt, nur der Hebel wird kürzer."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es halbiert sich, zum Beispiel von 118 auf 59 Nm.",
+              "Es bleibt gleich, denn das Gewicht ändert sich nicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM2402TSGW9WG1JGE4K2",
+          "slug": "gk-ruecken-form",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Was zeigen Studien über Schulungen zum „richtigen Heben“?",
+          "concept": "Sie senkten Rückenschmerzen nicht erkennbar.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
+          "materiality": "material",
+          "sample_solution": "Das ergaben sieben Studien mit mehr als 19 000 Beschäftigten. Auch ein runder Rücken beim Heben war kein erkennbarer Risikofaktor, die Beweissicherheit ist aber niedrig. Mit Osteoporose kann ungünstiges Heben dagegen einen Wirbel brechen.",
+          "choice_distractors": [
+            {
+              "text": "Sie verdoppelten Rückenschmerzen im ersten Jahr.",
+              "reason": "Einen Schaden zeigten die Studien ebenfalls nicht."
+            },
+            {
+              "text": "Sie halfen nur Beschäftigten unter 30 Jahren.",
+              "reason": "Eine solche Altersgrenze ergab sich aus den Studien nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie senkten Rückenschmerzen nicht erkennbar.",
+              "Sie halbierten Rückenschmerzen im ersten Jahr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24D7PJ6JYSV3257HSM",
+          "slug": "gk-reihenfolge-last",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "In welcher Reihenfolge gehst du eine schwere Last an, bevor du an die Technik denkst?",
+          "concept": "Vermeiden, rollen, aufteilen oder zu zweit tragen, nah herantreten.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
+          "materiality": "material",
+          "sample_solution": "Jeder Schritt nimmt Last weg. Die Ausführung kommt zuletzt: fester Stand, langsam, mit den Füßen drehen.",
+          "choice_distractors": [
+            {
+              "text": "Gurt anlegen, Luft anhalten, schnell anheben, unterwegs absetzen.",
+              "reason": "Ein Gurt beugt nicht erkennbar vor, und keiner der Schritte macht die Last kleiner."
+            },
+            {
+              "text": "Dehnen, Rücken gerade machen, allein anheben, zuletzt Hilfe holen.",
+              "reason": "Hilfe kommt vor dem Heben, nicht danach."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM24PKXFM8HZMW0B5SXN",
+          "slug": "gk-lasthandhabv",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was verlangt § 2 der Lastenhandhabungsverordnung vom Arbeitgeber zuerst?",
+          "concept": "Heben von Hand, das den Rücken gefährdet, zu vermeiden, durch andere Abläufe oder Hilfsmittel.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
+          "materiality": "material",
+          "sample_solution": "Geht das nicht, muss der Arbeitgeber die Arbeit beurteilen und die Gefährdung möglichst gering halten. Zuständig im Betrieb sind auch Betriebs- oder Personalrat und betriebsärztlicher Dienst.",
+          "choice_distractors": [
+            {
+              "text": "Allen Beschäftigten einen Rückengurt zu kaufen, bevor sie zum ersten Mal schwer heben.",
+              "reason": "Einen Gurt nennt die Vorschrift nicht. Zuerst kommt das Vermeiden."
+            },
+            {
+              "text": "Alle Beschäftigten jedes Jahr auf gerades Heben zu prüfen und das zu melden.",
+              "reason": "Eine solche Prüfung nennt die Vorschrift nicht. Zuerst kommt das Vermeiden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHGFM24T6NG8B3T0NMEE4SZ",
+      "atom_uri": "urn:zam:atom:01MAHGFM24T6NG8B3T0NMEE4SZ",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-arbeitsplatz-gelenke",
+      "title": "Haltungswechsel, Nacken und Knie",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=arbeitsplatz-gelenke",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24J3TX3BCZJASFC51F",
+          "rationale": "Was für den Rücken gilt, gilt auch für Nacken und Knie: Bewegung hilft meist mehr als Schonung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-4",
+          "topic_title": "Rücken & Gelenke"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHGFM243SS1S0F0D383XH8G",
+          "slug": "gk-beste-haltung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Sitzhaltung am Schreibtisch ist die beste?",
+          "concept": "Keine einzelne, du wechselst die Haltung oft.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=arbeitsplatz-gelenke",
+          "materiality": "material",
+          "sample_solution": "Dass eine bestimmte Haltung Schmerzen verursacht oder verhindert, ist nicht geklärt. Zurücklehnen, aufrecht sitzen, stehen und gehen wechseln sich ab.",
+          "choice_distractors": [
+            {
+              "text": "Nur das Stehen, du sitzt am besten gar nicht mehr.",
+              "reason": "Auch dauerndes Stehen ist eine starre Haltung."
+            },
+            {
+              "text": "Keine einzelne, du nimmst stattdessen Tabletten.",
+              "reason": "Es geht um Wechsel, nicht um Medikamente."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine einzelne, du wechselst die Haltung oft.",
+              "Nur die aufrechte, du hältst sie den ganzen Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24QBA1G719PC2ANX2G",
+          "slug": "gk-knorpel-bewegung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum schadet es einem Knie mit Arthrose meist, wenn du es nur schonst?",
+          "concept": "Knorpel wird erst durch Last und Entlastung versorgt.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=arbeitsplatz-gelenke",
+          "materiality": "material",
+          "sample_solution": "Wie ein Schwamm gibt er unter Last Flüssigkeit ab und nimmt bei Entlastung Nährstoffe auf. Außerdem kräftigt Bewegung die Muskeln am Knie.",
+          "choice_distractors": [
+            {
+              "text": "Knorpel heilt durch Bewegung in wenigen Wochen aus.",
+              "reason": "Heilen lässt sich Arthrose bisher nicht."
+            },
+            {
+              "text": "Knorpel löst sich auf, sobald ein Knie ruhig liegt.",
+              "reason": "Ruhe löst ihn nicht auf, auf Dauer fehlt aber die Versorgung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Knorpel wird erst durch Last und Entlastung versorgt.",
+              "Knorpel wächst nur nachts und braucht viel Kälte dafür."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHGFM24NBXQX9BX5HAJ5VG8",
+          "slug": "gk-arthrose-nutzen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie viel bringt Training bei Kniearthrose gegen die Schmerzen, und wann fragst du vorher?",
+          "concept": "Im Schnitt etwas Linderung. Bei einem geschwollenen, entzündeten Knie fragst du vorher in der Praxis.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=arbeitsplatz-gelenke",
+          "materiality": "material",
+          "sample_solution": "Gegenüber Scheinbehandlung oder bloßer Zuwendung waren es knapp 9 von 100 Punkten. Untersucht ist vor allem die Zeit gleich nach dem Training.",
+          "choice_distractors": [
+            {
+              "text": "Vollständige Heilung. Fragen musst du nur, wenn du älter als 80 bist oder nie Sport gemacht hast.",
+              "reason": "Training lindert etwas, heilt die Arthrose aber nicht."
+            },
+            {
+              "text": "Gar nichts. Auch bei einem geschwollenen, entzündeten Knie trainierst du einfach weiter.",
+              "reason": "Im Schnitt gab es Linderung, und ein entzündetes Knie gehört erst angesehen."
+            }
+          ]
+        },
+        {
+          "id": "01MAHGFM241ZXRZQ026S9KKX3A",
+          "slug": "gk-bildschirm-pflicht",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was schreibt die Arbeitsstättenverordnung für lange Bildschirmarbeit vor?",
+          "concept": "Andere Tätigkeiten oder regelmäßige Erholungszeiten müssen sie unterbrechen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=arbeitsplatz-gelenke",
+          "materiality": "material",
+          "sample_solution": "Außerdem muss genug Platz sein, um Haltung und Bewegung zu wechseln (Anhang Nr. 6.1).",
+          "choice_distractors": [
+            {
+              "text": "Ein höhenverstellbarer Tisch muss an jedem Arbeitsplatz bereitstehen.",
+              "reason": "Einen solchen Tisch für alle schreibt die Verordnung nicht vor."
+            },
+            {
+              "text": "Eine feste Sitzhaltung muss während der gesamten Arbeitszeit eingehalten werden.",
+              "reason": "Vorgesehen ist das Gegenteil: Platz für wechselnde Haltungen."
             }
           ]
         }

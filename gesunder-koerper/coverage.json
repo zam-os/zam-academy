@@ -5,8 +5,8 @@
   "source_audit": "docs/gesunder-koerper-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "koerper-alltag",
-  "stage": "Stufe 1: Lernbereich 1 und 2 (Version 0.0)",
-  "core_lessons": 8,
+  "stage": "Stufe 2: Lernbereich 1 bis 4 (Version 0.1)",
+  "core_lessons": 16,
   "optional_lessons": [],
   "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Erste-Hilfe-Kurs. Rechtliche Hinweise sind keine Rechtsberatung.",
   "rows": [
@@ -116,6 +116,107 @@
         "sitzen-wege-snacks"
       ],
       "evidence": "Schaubild zweier Arbeitstage im Maßstab; Werkstatt „Pause, Bewegung oder Erholung?“; kurzer Stopp-Hinweis mit 112 vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du stellst ein Kraftprogramm mit kleiner Dosis zusammen (zwei Tage, vier Sätze je Muskelgruppe und Woche, 6 bis 15 Wiederholungen) und trennst geprüfte Kraftzuwächse von beobachteten Zusammenhängen",
+      "lessons": [
+        "kraft-kleine-dosis"
+      ],
+      "evidence": "Schaubild Kraftzuwachs und Sterberisiko im Maßstab; Stopp-Zeichen und Hinweis auf fachlichen Rat vor dem Text; Werkstatt „Geprüft, beobachtet oder empfohlen?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du ordnest Übungen ohne Geräte fünf Grundbewegungen zu und wählst eine Variante, von der 6 bis 15 saubere Wiederholungen gelingen",
+      "lessons": [
+        "grundbewegungen-zuhause"
+      ],
+      "evidence": "Schaubild fünf Grundbewegungen; alle fünf Hinweise zur Anstrengung und der Hinweis zu Geburt, Operation und Beschwerden vor dem Text; Werkstatt „Welche Bewegung ist das?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du führst Kraftübungen zu Hause sauber und sicher aus",
+      "lessons": [
+        "grundbewegungen-zuhause",
+        "gleichgewicht-knochen"
+      ],
+      "evidence": "Die App beschreibt Übungen, Varianten und Absicherung. Die Ausführung sieht und beurteilt sie nicht; bei Beschwerden zeigt sie eine Fachperson.",
+      "status": "supported"
+    },
+    {
+      "lb": 3,
+      "competence": "Du steigerst erst die Wiederholungen und dann die Variante, hörst vor dem Muskelversagen auf und planst den Wiedereinstieg nach Urlaub, Erkältung und Luftnot verschieden",
+      "lessons": [
+        "kraft-steigern"
+      ],
+      "evidence": "Schaubild Ende eines Satzes; Hauptlabor 3 (Kraft-Steigerungs-Planer mit acht Wochen für Sam, Kim und Renate); fünf Hinweise zur Anstrengung und der Hinweis auf fachlichen Rat vor dem Text; Werkstatt „Kims acht Wochen“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du planst Gleichgewichtsübungen mit Halt in Reichweite, nennst ihren geprüften Nutzen gegen Stürze und ordnest den kleinen Effekt auf die Knochendichte ein",
+      "lessons": [
+        "gleichgewicht-knochen"
+      ],
+      "evidence": "Schaubild Gleichgewichtsleiter mit Sturzrate im Maßstab; Hinweis „Üb nur mit Halt in Reichweite“ vor dem Text; Werkstatt „Die Leiter an der Küchenzeile“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du erklärst, was unspezifischer Rückenschmerz ist, wie er meist verläuft und warum ein Bild ohne Warnzeichen selten hilft",
+      "lessons": [
+        "rueckenschmerz-verstehen"
+      ],
+      "evidence": "Schaubild Bandscheibenbefunde ohne Schmerzen nach Alter; Rücken-Notfall vor dem Text; Werkstatt „Was sagt das über den Schmerz?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du bleibst bei Rückenschmerz aktiv, beugst mit Training vor und erkennst, wann du sofort ins Krankenhaus oder schnell in die Praxis musst",
+      "lessons": [
+        "ruecken-aktiv-bleiben"
+      ],
+      "evidence": "Schaubild Rücken-Ampel; Rücken-Notfall und Stopp-Zeichen vor dem Text; Werkstatt „Welche Farbe hat die Ampel?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du lässt Rückenschmerz, Nackenschmerz oder Arthrose behandeln",
+      "lessons": [
+        "ruecken-aktiv-bleiben",
+        "arbeitsplatz-gelenke"
+      ],
+      "evidence": "Die App nennt Warnzeichen, Anlaufstellen und was Studien zu Bewegung zeigen. Untersuchung, Physiotherapie und Medikamente gehören in die Praxis.",
+      "status": "supported"
+    },
+    {
+      "lb": 4,
+      "competence": "Du berechnest und halbierst ein Lastmoment, gehst schwere Lasten in der Reihenfolge vermeiden, rollen, teilen, nah heran an und kennst die Pflichten des Arbeitgebers nach §§ 2 und 4 LasthandhabV",
+      "lessons": [
+        "heben-tragen"
+      ],
+      "evidence": "Schaubild Reihenfolge beim Heben; Hauptlabor 4 (Hebel- & Rücken-Prüfstand mit drei Fällen); Rücken-Notfall und Stopp-Zeichen vor dem Text; Werkstatt „Erst denken, dann heben“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 4,
+      "competence": "Du bringst im Betrieb die Beurteilung schwerer Lasten oder fehlende Hilfsmittel zur Sprache",
+      "lessons": [
+        "heben-tragen"
+      ],
+      "evidence": "Die App erklärt Pflichten, Ansprechstellen und übt eine sachliche Antwort. Das Gespräch und die Beurteilung finden im Betrieb statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 4,
+      "competence": "Du wechselst am Schreibtisch die Haltung, statt eine perfekte zu suchen, und begründest, warum Nacken und Knie Bewegung brauchen und wann du sie erst ansehen lässt",
+      "lessons": [
+        "arbeitsplatz-gelenke"
+      ],
+      "evidence": "Schaubild Haltungswechsel in einer Stunde und Knorpel als Schwamm; Warnzeichen am Nacken und Stopp-Zeichen vor dem Text; Werkstatt „Wechseln, trainieren oder abklären?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
       "status": "implemented"
     }
   ],
@@ -508,6 +609,252 @@
       "id": "holtermann-2021",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/",
       "title": "Holtermann, A. et al. (2021): The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults. European Heart Journal 42(15), 1499–1511. DOI 10.1093/eurheartj/ehab087",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "who-kreuzschmerz",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/low-back-pain",
+      "title": "WHO: Low back pain (Fact sheet)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "who-rueckenleitlinie",
+      "url": "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain",
+      "title": "WHO: WHO releases guidelines on chronic low back pain (7. Dezember 2023)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-kreuzschmerz",
+      "url": "https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html",
+      "title": "IQWiG: Rücken- und Kreuzschmerzen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-ruecken-bewegung",
+      "url": "https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html",
+      "title": "IQWiG: Warum Bewegung bei Rückenschmerzen wichtig ist",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-nacken",
+      "url": "https://www.gesundheitsinformation.de/nackenschmerzen.html",
+      "title": "IQWiG: Nackenschmerzen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-knie",
+      "url": "https://www.gesundheitsinformation.de/kniearthrose-gonarthrose.html",
+      "title": "IQWiG: Kniearthrose (Gonarthrose)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-knie-uebungen",
+      "url": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-meine-knie-zu-staerken.html",
+      "title": "IQWiG: Was kann ich selbst tun, um meine Knie zu stärken?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-osteoporose",
+      "url": "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html",
+      "title": "IQWiG: Osteoporose und Knochenbrüche",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-knochen",
+      "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html",
+      "title": "IQWiG: Die Knochen stärken und Brüchen vorbeugen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "degam-2026",
+      "url": "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf",
+      "title": "DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dguv-208-033",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/458",
+      "title": "DGUV Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (Fassung Februar 2023, PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lasthandhabv-2",
+      "url": "https://www.gesetze-im-internet.de/lasthandhabv/__2.html",
+      "title": "§ 2 LasthandhabV: Maßnahmen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lasthandhabv-4",
+      "url": "https://www.gesetze-im-internet.de/lasthandhabv/__4.html",
+      "title": "§ 4 LasthandhabV: Unterweisung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lasthandhabv-anhang",
+      "url": "https://www.gesetze-im-internet.de/lasthandhabv/anhang.html",
+      "title": "Anhang LasthandhabV: Merkmale einer Gefährdung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "arbstaettv-anhang",
+      "url": "https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html",
+      "title": "Anhang ArbStättV, Nr. 6.1: Allgemeine Anforderungen an Bildschirmarbeitsplätze",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-kraft",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+      "title": "NHS: How to improve your strength and flexibility",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-kraftuebungen",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "title": "NHS: Strength exercises",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-gleichgewicht",
+      "url": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+      "title": "NHS: Balance exercises",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-nach-geburt",
+      "url": "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+      "title": "NHS: Keeping fit and healthy with a baby",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-schwangerschaft",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "title": "NHS: Exercise in pregnancy",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "acsm-2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
+      "title": "Currier, B. S. et al. (2026): American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Medicine & Science in Sports & Exercise 58(4), 851–872. DOI 10.1249/MSS.0000000000003897",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "currier-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/",
+      "title": "Currier, B. S. et al. (2023): Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis. British Journal of Sports Medicine 57(18), 1211–1220. DOI 10.1136/bjsports-2023-106807",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iversen-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/",
+      "title": "Iversen, V. M. et al. (2021): No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review. Sports Medicine 51(10), 2079–2095. DOI 10.1007/s40279-021-01490-1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "grgic-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575/",
+      "title": "Grgic, J. et al. (2022): Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis. Journal of Sport and Health Science 11(2), 202–211. DOI 10.1016/j.jshs.2021.01.007",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "peterson-2010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2892859/",
+      "title": "Peterson, M. D. et al. (2010): Resistance exercise for muscular strength in older adults: A meta-analysis. Ageing Research Reviews 9(3), 226–237. DOI 10.1016/j.arr.2010.03.004",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "momma-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691/",
+      "title": "Momma, H. et al. (2022): Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. British Journal of Sports Medicine 56(13), 755–763. DOI 10.1136/bjsports-2021-105061",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "garcia-hermoso-2018",
+      "url": "https://academica-e.unavarra.es/entities/publication/f5e06f47-c805-485a-bbf0-fe3e00edfd08",
+      "title": "García-Hermoso, A. et al. (2018): Muscular Strength as a Predictor of All-Cause Mortality in an Apparently Healthy Population: A Systematic Review and Meta-Analysis of Data From Approximately 2 Million Men and Women. Archives of Physical Medicine and Rehabilitation 99(10), 2100–2113. DOI 10.1016/j.apmr.2018.01.008",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kikuchi-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/",
+      "title": "Kikuchi, N.; Nakazato, K. (2017): Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. Journal of Exercise Science & Fitness 15(1), 37–42. DOI 10.1016/j.jesf.2017.06.003",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "plotkin-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/",
+      "title": "Plotkin, D. et al. (2022): Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ 10, e14142. DOI 10.7717/peerj.14142",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "coleman-2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10809978/",
+      "title": "Coleman, M. et al. (2024): Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations. PeerJ 12, e16777. DOI 10.7717/peerj.16777",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "howe-2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744941/",
+      "title": "Howe, T. E. et al. (2011): Exercise for preventing and treating osteoporosis in postmenopausal women. Cochrane Database of Systematic Reviews 2011(7), CD000333.pub2. DOI 10.1002/14651858.CD000333.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "woodley-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203602/",
+      "title": "Woodley, S. J. et al. (2020): Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. Cochrane Database of Systematic Reviews 2020(5), CD007471.pub4. DOI 10.1002/14651858.CD007471.pub4",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "menezes-costa-2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414626/",
+      "title": "da C. Menezes Costa, L. et al. (2012): The prognosis of acute and persistent low-back pain: a meta-analysis. CMAJ 184(11), E613–E624. DOI 10.1503/cmaj.111271",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brinjikji-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+      "title": "Brinjikji, W. et al. (2015): Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations. American Journal of Neuroradiology 36(4), 811–816. DOI 10.3174/ajnr.A4173",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dahm-2010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161166/",
+      "title": "Dahm, K. T. et al. (2010): Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica. Cochrane Database of Systematic Reviews 2010(6), CD007612.pub2. DOI 10.1002/14651858.CD007612.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hayden-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8477273/",
+      "title": "Hayden, J. A. et al. (2021): Exercise therapy for chronic low back pain. Cochrane Database of Systematic Reviews 2021(9), CD009790.pub2. DOI 10.1002/14651858.CD009790.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "verbeek-2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501096/",
+      "title": "Verbeek, J. H. et al. (2011): Manual material handling advice and assistive devices for preventing and treating back pain in workers. Cochrane Database of Systematic Reviews 2011(6), CD005958.pub3. DOI 10.1002/14651858.CD005958.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vonarx-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599159/",
+      "title": "von Arx, M. et al. (2021): From Stoop to Squat: A Comprehensive Analysis of Lumbar Loading Among Different Lifting Styles. Frontiers in Bioengineering and Biotechnology 9, 769117. DOI 10.3389/fbioe.2021.769117",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hoe-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/",
+      "title": "Hoe, V. C. et al. (2018): Ergonomic interventions for preventing work-related musculoskeletal disorders of the upper limb and neck among office workers. Cochrane Database of Systematic Reviews 2018(10), CD008570.pub3. DOI 10.1002/14651858.CD008570.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lawford-2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/",
+      "title": "Lawford, B. J. et al. (2024): Exercise for osteoarthritis of the knee. Cochrane Database of Systematic Reviews 2024(12), CD004376.pub4. DOI 10.1002/14651858.CD004376.pub4",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dhillon-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
+      "title": "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900",
       "checked": "2026-12-23"
     }
   ]

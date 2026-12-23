@@ -22,7 +22,7 @@ export const EXERTION_NOTES: readonly SafetyNote[] = [
   },
   {
     title: "Rückenschmerz mit Taubheit im Genital- oder Gesäßbereich: sofort ins Krankenhaus",
-    body: "Dasselbe gilt, wenn Wasserlassen oder Stuhlgang neu gestört sind oder ein Bein neu gelähmt ist. Warte nicht bis später am Tag. Kommst du nicht sofort hin, ruf die 112. Rückenschmerz mit Fieber, Schüttelfrost oder ungeklärtem Gewichtsverlust lässt du schnell ärztlich abklären.",
+    body: "Dasselbe gilt, wenn Wasserlassen oder Stuhlgang neu gestört sind oder ein Bein neu deutlich schwach oder gelähmt ist. Warte nicht bis später am Tag. Kommst du nicht sofort hin, ruf die 112. Rückenschmerz mit Fieber, Schüttelfrost, Nachtschweiß oder ungeklärtem Gewichtsverlust lässt du schnell ärztlich abklären. Das gilt auch, wenn der Schmerz bis in den Fuß zieht und der Fuß kribbelt oder taub ist, bei starken Beschwerden sofort.",
     refs: ["iqwig-ruecken"],
   },
   {
@@ -33,7 +33,7 @@ export const EXERTION_NOTES: readonly SafetyNote[] = [
 ];
 
 /** Short version for lessons that suggest brisk movement in everyday life. */
-const STOP_NOTE: SafetyNote = {
+export const STOP_NOTE: SafetyNote = {
   title: "Hör sofort auf, wenn dein Körper warnt",
   body: "Schmerz, Druck oder Enge in der Brust länger als fünf Minuten oder in Ruhe, Atemnot in Ruhe, Zusammenbruch, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen: sofort 112, auch wenn es wieder verschwindet. Kommt Enge in der Brust nur bei Anstrengung und geht in der Pause weg, hör auf und lass das noch heute ärztlich abklären. Mit Fieber machst du keinen Sport. Alle Warnzeichen stehen in der Lektion „Sicher starten, rechtzeitig stoppen“.",
   refs: ["gbund-herzinfarkt", "gbund-schlaganfall", "gbund-khk", "hs-infekt"],

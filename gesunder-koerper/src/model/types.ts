@@ -3,7 +3,9 @@ export type LabKind =
   | "sleep-model"
   | "sleep-guide"
   | "warning-guide"
-  | "week-budget";
+  | "week-budget"
+  | "strength-planner"
+  | "lever-bench";
 export type IconName =
   | "compass"
   | "check"
@@ -17,7 +19,9 @@ export type IconName =
   | "layers"
   | "alert"
   | "moon"
-  | "walk";
+  | "walk"
+  | "strength"
+  | "spine";
 
 export interface Stage {
   readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
