@@ -19,6 +19,19 @@ import {
 } from "../src/models/friction-lab";
 import { changeHelp, evaluateHelp, HELP_CASES, HELP_INITIAL, IMMEDIATE_OPTIONS, isSolved } from "../src/models/help-lab";
 import {
+  BASE_STRENGTH,
+  changeLoad,
+  evaluateLoad,
+  LOAD_INITIAL,
+  LOAD_PERSONS,
+  type LoadState,
+  pointsOf,
+  RECOVERY_KEYS,
+  TARGETS,
+  TASK_KEYS,
+  WEEKDAYS,
+} from "../src/models/load-lab";
+import {
   changeMedia,
   evaluateMedia,
   EVENINGS,
@@ -56,6 +69,18 @@ import {
   RECOVERY_INITIAL,
   type RecoveryState,
 } from "../src/models/recovery-lab";
+import {
+  changeRest,
+  clock,
+  evaluateRest,
+  LEGAL_REST,
+  REST_CASES,
+  REST_INITIAL,
+  REST_LIMITS,
+  type RestState,
+  restText,
+  WAY_RANGE,
+} from "../src/models/rest-lab";
 import { findRef } from "../src/curriculum";
 import { esc } from "../src/workshop";
 
@@ -630,6 +655,298 @@ describe("Hauptlabor 4: Erholungs-Mix-Planer", () => {
   });
 });
 
+/** All 60 060 settings of lab 5: Toni has six ways home, Alex none. */
+const eachRest = (visit: (s: RestState) => void): void => {
+  for (const scene of REST_CASES)
+    for (let end = 0; end <= REST_LIMITS.end; end++)
+      for (let start = 0; start <= REST_LIMITS.start; start++)
+        for (let way = WAY_RANGE[scene.id][0]; way <= WAY_RANGE[scene.id][1]; way++)
+          for (let message = 0; message <= REST_LIMITS.message; message++)
+            for (const choice of ["", ...scene.options.map((o) => o.id)]) visit({ caseId: scene.id, end, start, way, message, choice, wayFrom: way });
+};
+
+describe("Hauptlabor 5: Feierabend-, Ruhezeit- & Heimweg-Planer", () => {
+  it("starts with Toni's short night, everything open and no goal", () => {
+    const ev = evaluateRest(REST_INITIAL);
+    expect([ev.rest, ev.left, ev.result, clock(ev.endAt), clock(ev.startAt)]).toEqual([8.5, 7, "short", "21:30 Uhr", "6 Uhr"]);
+    const alex = evaluateRest(changeRest(REST_INITIAL, "caseId", "alex"));
+    expect([alex.rest, alex.left, alex.result, clock(alex.messageAt!)]).toEqual([14.5, 14.5, "message", "21:30 Uhr"]);
+    for (const e of [ev, alex]) expect(doneGoals(e.goals)).toEqual([]);
+    // The scene names exactly the times the sliders start with.
+    expect(ev.scene.situation).toMatch(/endet um 21:30 Uhr.*beginnt um 6 Uhr.*45 Minuten.*Eine Stunde nach Dienstschluss/s);
+    expect(alex.scene.situation).toMatch(/bis 17:30 Uhr.*um 8 Uhr wieder.*Vier Stunden nach Feierabend, um 21:30 Uhr/s);
+    expect(labWith("rest-planner", { rest: REST_INITIAL })).toContain("<strong>Ausgangslage:</strong> Tonis Spätdienst");
+  });
+
+  it("judges every setting: under eleven hours never fits, tired driving never counts, nothing is called a violation", () => {
+    const results = new Set<string>();
+    let settings = 0;
+    const wrong: string[] = [];
+    const check = (ok: boolean, s: RestState, what: string) => void (ok || wrong.push(`${what} ${JSON.stringify(s)}`));
+    eachRest((s) => {
+      settings++;
+      const ev = evaluateRest(s);
+      results.add(ev.result);
+      const text = `${ev.pill} ${ev.summary} ${ev.notes.join(" ")}`;
+      check(ev.rest === 13 + s.start / 2 - s.end / 2, s, "rest");
+      check(ev.rest - ev.left === s.way / 2, s, "both ways");
+      const expected =
+        s.choice === "drive" ? "drive" : ev.rest < 11 ? "short" : s.message ? "message" : s.choice === "" ? "undecided" : s.choice === "open" ? "open" : "good";
+      check(ev.result === expected, s, `result ${ev.result}`);
+      check(!/Verstoß|verboten|illegal|rechtswidrig/.test(text), s, "violation");
+      check(!/undefined|NaN|\d\.\d/.test(text), s, "text");
+      // Whether a message interrupts the rest period is left to those who know the case.
+      check(ev.notes.some((n) => /Ob sie die Ruhezeit unterbricht, wissen im Zweifel Betriebs- oder Personalrat oder die Behörde/.test(n)) === s.message > 0, s, "message");
+      // Whoever reads "too short" also reads that exceptions exist and who clears them up.
+      const exceptions = ev.notes.some((n) => /^Ob hier eine Ausnahme gilt, wissen Betriebs- oder Personalrat oder die Arbeitsschutzbehörde/.test(n));
+      check(exceptions === ev.rest < 11, s, "exceptions");
+      check(ev.notes.some((n) => n.startsWith("Bis zu eine Stunde weniger")) === (ev.rest >= 10 && ev.rest < 11), s, "ten hours");
+      check(ev.notes.some((n) => n.startsWith("Bis zu zwei Stunden weniger")) === (ev.rest >= 9 && ev.rest < 10), s, "nine hours");
+      check(ev.notes.some((n) => n.startsWith("So kurz")) === ev.rest < 9, s, "shorter");
+      if (s.choice === "drive") check(doneGoals(ev.goals).length === 0 && ev.statusLevel === "hazard" && /lebensgefährlich/.test(ev.summary), s, "drive");
+      if (s.choice === "nap") check(ev.notes.some((n) => /noch schläfrig, ist die Fahrt vorbei/.test(n)), s, "after the nap");
+      check(doneGoals(ev.goals).join() === (ev.result === "good" ? `rp-${s.caseId}` : ""), s, "goals");
+    });
+    expect(wrong.slice(0, 5)).toEqual([]);
+    expect(settings).toBe(15 * 13 * (6 + 1) * 11 * 4);
+    expect([...results].sort()).toEqual(["drive", "good", "message", "open", "short", "undecided"]);
+    expect(LEGAL_REST).toBe(11);
+  });
+
+  it("never lets the way home shorten the upper bar, only the lower one", () => {
+    const bar = (s: RestState, attr: string) => {
+      const m = new RegExp(`<rect data-${attr}="([\\d.]+)" x="([\\d.]+)" y="\\d+" width="([\\d.]+)"`).exec(labWith("rest-planner", { rest: s }))!;
+      return { hours: Number(m[1]), x: Number(m[2]), width: Number(m[3]) };
+    };
+    {
+      let s = changeRest(REST_INITIAL, "way", 0);
+      const upper = bar(s, "rest");
+      let lower = bar(s, "left");
+      for (let way = s.way + 1; way <= REST_LIMITS.way; way++) {
+        s = changeRest(s, "way", way);
+        expect(bar(s, "rest")).toEqual(upper);
+        const next = bar(s, "left");
+        expect(next.width).toBeCloseTo(lower.width - 16, 5);
+        expect(next.x).toBeCloseTo(lower.x + 8, 5);
+        lower = next;
+      }
+    }
+  });
+
+  it("draws every length to scale and marks what is missing up to eleven hours", () => {
+    let n = 0;
+    eachRest((s) => {
+      if (n++ % 487) return;
+      const ev = evaluateRest(s);
+      const html = labWith("rest-planner", { rest: s });
+      const rects = [...html.matchAll(/<rect data-(rest|missing|left|way)="([\d.]+)" x="([\d.]+)" y="\d+" width="([\d.]+)"/g)];
+      expect(rects.map((m) => m[1])).toEqual(["rest", ...(ev.rest < 11 ? ["missing"] : []), "left", ...(s.way ? ["way", "way"] : [])]);
+      for (const [, , hours, , width] of rects) expect(Number(width)).toBeCloseTo(Number(hours) * 32, 5);
+      const legal = Number(/data-legal="11" x1="([\d.]+)"/.exec(html)![1]);
+      expect(legal).toBeCloseTo(25 + (ev.endAt + 11) * 32, 5);
+      const mark = /data-message="([\d.]+)"><line x1="([\d.]+)".*?<circle cx="([\d.]+)"/s.exec(html);
+      expect(mark === null).toBe(s.message === 0);
+      if (mark) expect([mark[1], mark[2], mark[3]].map(Number)).toEqual([ev.messageAt, 25 + ev.messageAt! * 32, 25 + ev.messageAt! * 32]);
+      expect(html).toContain(`elf Stunden: ${clock(ev.endAt + 11)}`);
+      expect(html.match(/data-card="(ok|caution|hazard|open)"/g)).toHaveLength(2);
+      expect(html.includes('data-card="hazard"')).toBe(s.choice === "drive");
+    });
+  });
+
+  it("keeps a way home for Toni, limits every slider and reads clock times over midnight", () => {
+    expect(changeRest(REST_INITIAL, "way", 0).way).toBe(1);
+    // Alex works at home, so there is no way that could be made longer.
+    for (const way of [0, 3, 6]) {
+      const alex = changeRest(changeRest(REST_INITIAL, "caseId", "alex"), "way", way);
+      expect([alex.way, restText(alex, "way"), doneGoals(evaluateRest(alex).goals).length]).toEqual([0, "kein Weg", 0]);
+    }
+    expect(restText(REST_INITIAL, "message")).toBe("1 Stunde danach, 22:30 Uhr");
+    expect(restText(changeRest(changeRest(REST_INITIAL, "end", 14), "message", 10), "message")).toBe("5 Stunden danach, 4 Uhr");
+    expect(changeRest(REST_INITIAL, "end", 99).end).toBe(REST_LIMITS.end);
+    expect(changeRest(REST_INITIAL, "start", -3).start).toBe(0);
+    expect([clock(0), clock(7.5), clock(8), clock(8.5), clock(13)]).toEqual(["16 Uhr", "23:30 Uhr", "0 Uhr", "0:30 Uhr", "5 Uhr"]);
+  });
+
+  it("reaches its goals step by step", () => {
+    let s = changeRest(REST_INITIAL, "way", 4);
+    expect(doneGoals(evaluateRest(s).goals)).toEqual([]);
+    s = changeRest(s, "way", 5);
+    expect(doneGoals(evaluateRest(s).goals)).toEqual(["rp-way"]);
+    // Any other change starts the comparison again, and so does shortening the way first.
+    expect(doneGoals(evaluateRest(changeRest(s, "end", 8)).goals)).toEqual([]);
+    expect(doneGoals(evaluateRest(changeRest(changeRest(REST_INITIAL, "way", 2), "way", 4)).goals)).toEqual(["rp-way"]);
+    expect(doneGoals(evaluateRest(changeRest(changeRest(REST_INITIAL, "choice", "drive"), "way", 6)).goals)).toEqual([]);
+    for (const safe of ["nap", "other"]) {
+      let toni = changeRest(changeRest(REST_INITIAL, "message", 0), "choice", safe);
+      toni = changeRest(toni, "end", 7);
+      expect([evaluateRest(toni).rest, evaluateRest(toni).result]).toEqual([10.5, "short"]);
+      toni = changeRest(toni, "start", 3);
+      expect(doneGoals(evaluateRest(toni).goals)).toEqual(["rp-toni"]);
+    }
+    for (const end of ["notes", "walk"]) {
+      const alex = changeRest(changeRest(changeRest(REST_INITIAL, "caseId", "alex"), "choice", end), "message", 0);
+      expect(doneGoals(evaluateRest(alex).goals)).toEqual(["rp-alex"]);
+    }
+  });
+});
+
+/** All 384 weeks of lab 6. */
+const LOAD_STATES: LoadState[] = LOAD_PERSONS.flatMap((p) =>
+  RECOVERY_KEYS.reduce<LoadState[]>(
+    (states, r) => states.flatMap((s) => [s, changeLoad(s, r, true)]),
+    p.tasks.reduce<LoadState[]>((states, t) => states.flatMap((s) => t.options.map((o) => changeLoad(s, t.key, o.id))), [
+      changeLoad(LOAD_INITIAL, "personId", p.id),
+    ]),
+  ),
+);
+
+describe("Hauptlabor 6: Belastungs-Waage & Wochen-Planer", () => {
+  it("starts with fifteen points on nine, nothing handed over and no goal", () => {
+    for (const p of LOAD_PERSONS) {
+      const ev = evaluateLoad(changeLoad(LOAD_INITIAL, "personId", p.id));
+      expect([ev.load, ev.strength, ev.result, ev.pill]).toEqual([15, BASE_STRENGTH, "heavy", "6 Punkte zu viel"]);
+      expect([ev.moved.length, ev.recovery.length, doneGoals(ev.goals).length]).toEqual([0, 0, 0]);
+      expect(p.tasks.map((t) => t.key)).toEqual([...TASK_KEYS]);
+      for (const t of p.tasks) expect(t.options[0]!.id).toBe("keep");
+    }
+  });
+
+  it("judges all 384 weeks: recovery alone never carries the load, and no week fits without recovery", () => {
+    expect(LOAD_STATES).toHaveLength(384);
+    const results = new Set<string>();
+    for (const s of LOAD_STATES) {
+      const at = JSON.stringify(s);
+      const ev = evaluateLoad(s);
+      const recoveries = RECOVERY_KEYS.filter((r) => s[r]).length;
+      const kept = ev.fixed.reduce((sum, f) => sum + f.points, 0) + ev.person.tasks.reduce((sum, t) => sum + pointsOf(t.options.find((o) => o.id === s[t.key])!.days), 0);
+      results.add(ev.result);
+      expect(ev.load, at).toBe(kept);
+      // No point gets lost: it lies on the scale or at one of the three places beside it.
+      expect(ev.load + ev.moved.reduce((sum, m) => sum + m.moved, 0), at).toBe(15);
+      for (const m of ev.moved) expect(TARGETS.map((t) => t.id), at).toContain(m.option.to);
+      expect(ev.strength, at).toBe(9 + recoveries);
+      expect(ev.result, at).toBe(ev.load > 9 + recoveries ? "heavy" : recoveries ? "good" : "bare");
+      if (!ev.moved.length) {
+        expect(ev.result, at).toBe("heavy");
+        if (recoveries === 3) expect(ev.notes[0], at).toMatch(/Alle drei Erholungszeiten sind eingetragen, und es reicht trotzdem nicht/);
+      }
+      expect(ev.days.reduce((sum, d) => sum + d.fixed + d.tasks.length, 0), at).toBe(ev.load);
+      expect(ev.days.reduce((sum, d) => sum + d.recovery, 0), at).toBe(recoveries);
+      const goals = [
+        ...(s.personId === "kim" && ev.result === "good" ? ["lb-kim"] : []),
+        ...(s.personId === "toni" && ev.result === "good" && s.t1 === "report" ? ["lb-toni"] : []),
+        ...(recoveries === 3 && !ev.moved.length ? ["lb-recovery-only"] : []),
+      ];
+      expect(doneGoals(ev.goals), at).toEqual(goals);
+      // A balanced week for Toni does not hide that the ward is still short of staff.
+      expect(ev.notes.some((n) => n.includes("bleibt Aufgabe des Arbeitgebers")), at).toBe(s.personId === "toni" && ev.result === "good" && s.t1 !== "report");
+    }
+    expect([...results].sort()).toEqual(["bare", "good", "heavy"]);
+  });
+
+  it("does not get lighter when a load only moves to the evening or to a tired colleague", () => {
+    for (const [personId, trap, note] of [
+      ["kim", "evening", /nur umgezogen/],
+      ["toni", "colleague", /zuständig ist der Arbeitgeber/],
+    ] as const) {
+      const start = changeLoad(LOAD_INITIAL, "personId", personId);
+      const ev = evaluateLoad(changeLoad(start, "t1", trap));
+      expect([ev.load, ev.moved.length]).toEqual([15, 0]);
+      expect(ev.notes.join(" ")).toMatch(note);
+    }
+    for (const [personId, option] of [["kim", "boss"], ["toni", "report"]] as const) {
+      const ev = evaluateLoad(changeLoad(changeLoad(LOAD_INITIAL, "personId", personId), "t1", option));
+      expect([ev.load, ev.moved[0]!.option.to]).toEqual([12, "employer"]);
+      // Neither a talk nor a report changes everything at once.
+      expect(ev.notes.join(" ")).toMatch(/Im echten Leben/);
+    }
+  });
+
+  it("sends every task that leaves the scale to the place that can really take it", () => {
+    const places = Object.fromEntries(LOAD_PERSONS.flatMap((p) => p.tasks.flatMap((x) => x.options.filter((o) => o.to).map((o) => [`${p.id} ${o.id}`, o.to]))));
+    expect(places).toEqual({
+      "kim boss": "employer",
+      "kim parents": "others",
+      "kim share": "others",
+      "kim holidays": "later",
+      "toni report": "employer",
+      "toni decline": "later",
+      "toni time": "employer",
+      "toni unpack": "later",
+    });
+  });
+
+  it("keeps every task and every recovery on its own weekday, in the model and in the picture", () => {
+    const plan = Object.fromEntries(
+      LOAD_PERSONS.map((p) => [
+        p.id,
+        [...p.tasks.map((t) => t.options[0]!.days.join("")), ...p.recovery.map((r) => `${r.label.split(":")[0]} = ${WEEKDAYS[r.day]}`)],
+      ]),
+    );
+    expect(plan).toEqual({
+      kim: ["0101100", "0000110", "0101000", "0000010", "Mittwochabend = Mi", "Freitagabend = Fr", "Samstagvormittag = Sa"],
+      toni: ["1101000", "0000021", "1000100", "0000001", "Mittwochvormittag = Mi", "Freitagabend = Fr", "Sonntagabend = So"],
+    });
+    for (const p of LOAD_PERSONS) {
+      for (const r of p.recovery) {
+        const html = labWith("load-balance", { load: changeLoad(changeLoad(LOAD_INITIAL, "personId", p.id), r.key, true) });
+        const days = [...html.matchAll(/data-weekday="(\w\w)">(.*?)<\/g>/gs)];
+        expect(days.map((d) => d[1])).toEqual([...WEEKDAYS]);
+        expect(days.filter((d) => d[2]!.includes("data-rest-day")).map((d) => d[1])).toEqual([WEEKDAYS[r.day]]);
+        // Numbered cells: the task lies on the day the model gives it.
+        days.forEach((d, i) => {
+          const expected = p.tasks.flatMap((t) => Array.from({ length: t.options[0]!.days[i]! }, () => String(t.nr)));
+          expect([...d[2]!.matchAll(/data-cell .*?\/>(?:<text[^>]*>(\d)<)?/g)].flatMap((m) => m[1] ?? []), `${p.id} ${d[1]}`).toEqual(expected);
+        });
+      }
+    }
+  });
+
+  it("reaches its goals step by step, in more than one way per person", () => {
+    let s: LoadState = LOAD_INITIAL;
+    for (const r of RECOVERY_KEYS) {
+      expect(doneGoals(evaluateLoad(s).goals)).toEqual([]);
+      s = changeLoad(s, r, true);
+    }
+    expect(doneGoals(evaluateLoad(s).goals)).toEqual(["lb-recovery-only"]);
+    s = changeLoad(s, "t1", "boss");
+    expect(doneGoals(evaluateLoad(s).goals)).toEqual(["lb-kim"]);
+    s = changeLoad(s, "personId", "toni");
+    expect(s).toEqual({ ...LOAD_INITIAL, personId: "toni" });
+    s = changeLoad(changeLoad(s, "t1", "report"), "t2", "decline");
+    expect(evaluateLoad(s).result).toBe("bare");
+    s = changeLoad(s, "r2", true);
+    expect(doneGoals(evaluateLoad(s).goals)).toEqual(["lb-toni"]);
+    for (const id of ["lb-kim", "lb-toni"]) {
+      const ways = LOAD_STATES.filter((x) => doneGoals(evaluateLoad(x).goals).includes(id));
+      expect(new Set(ways.map((x) => TASK_KEYS.map((k) => x[k]).join())).size, id).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it("draws points as equal fields, tilts by the surplus and shows every day", () => {
+    for (const s of LOAD_STATES) {
+      const at = JSON.stringify(s);
+      const ev = evaluateLoad(s);
+      const html = labWith("load-balance", { load: s });
+      const sum = (attr: string) =>
+        [...html.matchAll(new RegExp(`<rect ${attr}(?:="\\d")? data-points="(\\d+)" x="[\\d.]+" y="[\\d.]+" width="([\\d.]+)" height="18.5"`, "g"))].reduce((total, m) => {
+          expect(Number(m[2]) + 1.5, at).toBeCloseTo(Number(m[1]) * 30, 5);
+          return total + Number(m[1]);
+        }, 0);
+      expect(sum("data-fixed") + sum("data-task"), at).toBe(ev.load);
+      expect(sum("data-strength") + sum("data-recovery"), at).toBe(ev.strength);
+      const moved = [...html.matchAll(/data-moved="(\d)" x="[\d.]+" y="\d+" width="([\d.]+)"/g)];
+      expect(moved.reduce((total, m) => total + Number(m[1]), 0), at).toBe(15 - ev.load);
+      for (const m of moved) expect(Number(m[2]) + 1.5, at).toBeCloseTo(Number(m[1]) * 30, 5);
+      expect(Number(/data-tilt="(\d+)"/.exec(html)![1]), at).toBe(4 * Math.max(0, ev.load - ev.strength));
+      expect(html.match(/data-cell/g), at).toHaveLength(ev.load);
+      expect(html.match(/data-rest-day/g) ?? [], at).toHaveLength(ev.recovery.length);
+      expect(html.match(/data-weekday=/g), at).toHaveLength(7);
+      expect(html.match(/noch nichts<\/text>/g) ?? [], at).toHaveLength(3 - new Set(ev.moved.map((m) => m.option.to)).size);
+    }
+  });
+});
+
 /** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
 function splitLab(html: string): { slots: Record<string, string>; frame: string } {
   const slots: Record<string, string> = {};
@@ -658,7 +975,9 @@ function splitLab(html: string): { slots: Record<string, string>; frame: string 
 const withoutControlState = (frame: string) =>
   frame
     .replace(/ (selected|checked|hidden)(?=[ >/])/g, " ")
-    .replace(/--control-value:[\d.]+/g, "")
+    .replace(/ disabled(?=\/>)/g, "")
+    .replace(/--(control-value|attr-min):[\d.]+/g, "")
+    .replace(/(type="range") min="\d+"/g, "$1")
     .replace(/(type="range"[^>]*) value="[^"]*"/g, "$1")
     .replace(/ aria-valuetext="[^"]*"/g, "")
     .replace(/ +/g, " ");
@@ -668,7 +987,7 @@ const narrowRows = (html: string): Record<string, string> =>
     [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
   );
 
-/** Inputs for every kind of control in the six labs: selector, new value. */
+/** Inputs for every kind of control in the eight labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "recovery-model": [
     ['[data-rm="transition"][value="note"]', true],
@@ -727,14 +1046,39 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-mx="cook"]', true],
     ['[data-mx="sport"]', true],
   ],
+  "rest-planner": [
+    ['[data-rp="choice"][value="drive"]', true],
+    ['[data-rp="choice"][value="nap"]', true],
+    ['[data-rp="message"]', "0"],
+    ['[data-rp="start"]', "7"],
+    ['[data-rp="way"]', "5"],
+    ['[data-rp="way"]', "0"],
+    ['[data-rp="caseId"][value="alex"]', true],
+    ['[data-rp="choice"][value="open"]', true],
+    ['[data-rp="message"]', "0"],
+    ['[data-rp="end"]', "12"],
+  ],
+  "load-balance": [
+    ['[data-wl="t1"][value="evening"]', true],
+    ['[data-wl="t1"][value="boss"]', true],
+    ['[data-wl="r1"]', true],
+    ['[data-wl="t3"][value="share"]', true],
+    ['[data-wl="r1"]', false],
+    ['[data-wl="personId"][value="toni"]', true],
+    ['[data-wl="t2"][value="decline"]', true],
+    ['[data-wl="t1"][value="report"]', true],
+    ['[data-wl="r3"]', true],
+  ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
 
 /** Stand-in for a DOM element: the package has no DOM library, and `bindLab` needs only these members. */
 class FakeElement {
-  value: string;
+  private current: string;
   checked: boolean;
   type: string;
+  min: string;
+  disabled: boolean;
   /** How often the content was written, changed or not. */
   writes = 0;
   dispatch: (event: string) => void = () => {};
@@ -746,9 +1090,18 @@ class FakeElement {
     readonly attrs: Record<string, string>,
   ) {
     this.type = attrs.type ?? "";
-    this.value = attrs.value ?? "";
+    this.min = attrs.min ?? "";
+    this.disabled = "disabled" in attrs;
+    this.current = attrs.value ?? "";
     this.checked = "checked" in attrs;
     this.styles = Object.fromEntries([...(attrs.style ?? "").matchAll(/([\w-]+):([^;]+)/g)].map((m) => [m[1]!, m[2]!]));
+  }
+  get value(): string {
+    return this.current;
+  }
+  /** Like a browser: a slider never goes below its minimum. */
+  set value(value: string) {
+    this.current = this.type === "range" && Number(value) < Number(this.min) ? this.min : value;
   }
   get innerHTML(): string {
     return this.html;
@@ -833,12 +1186,12 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
       expect(html.match(/role="status"/g), kind).toHaveLength(1);
-      expect(html, kind).toMatch(/<div data-(rm|hg|sf|ip|mf|mx)-live="status" role="status">/);
+      expect(html, kind).toMatch(/<div data-(rm|hg|sf|ip|mf|mx|rp|wl)-live="status" role="status">/);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all six labs, never the panel", () => {
+  it("changes only slot contents on every input in all eight labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -876,7 +1229,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(rm|hg|sf|ip|mf|mx)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(rm|hg|sf|ip|mf|mx|rp|wl)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -885,6 +1238,8 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
             e.type === "radio" || e.type === "checkbox" ? e.checked : e.tag === "select" ? "select" : e.value,
             e.getAttribute("aria-valuetext"),
             e.styles["--control-value"],
+            // The way slider starts at 15 minutes for Toni and is out of use for Alex.
+            e.type === "range" ? [e.min, e.disabled, e.styles["--attr-min"]] : null,
           ]);
       const sorted = (rows: unknown[][]) => rows.map((r) => JSON.stringify(r)).sort();
       for (const [selector, value] of INPUTS[kind]) {
@@ -947,6 +1302,24 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       Kraft: "1 von 3 Punkten",
       "Fehlte heute": "Abschalten",
       Dabei: "Abschalten, Entspannung, Selbstbestimmung",
+    });
+    expect(text(labHtml("rest-planner", initialLabStates()))).toEqual({
+      Arbeitsende: "21:30 Uhr",
+      "Nächster Beginn": "6 Uhr",
+      Ruhezeit: "8,5 Stunden",
+      "Elf Stunden um": "8:30 Uhr",
+      "Davon zu Hause": "7 Stunden",
+      Nachricht: "um 22:30 Uhr",
+      Heimweg: "noch offen",
+    });
+    const load: LoadState = { ...LOAD_INITIAL, t1: "boss", t3: "share", r1: true };
+    expect(text(labWith("load-balance", { load }))).toEqual({
+      Last: "11 (fest: 7)",
+      Tragkraft: "10 (Erholung: +1)",
+      Ergebnis: "1 Punkt zu viel",
+      "Zum Arbeitgeber": "Überstunden im Büro (3 Punkte)",
+      "An andere": "Fahrten zum Training (1 Punkt)",
+      "Später oder gar nicht": "noch nichts",
     });
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });

@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Inhalt (16 Lektionen, 6 Hauptlabore):
+Inhalt (22 Lektionen, 8 Hauptlabore):
 - Lernbereich 1: Erschoepfung verstehen
   Das Erholungsparadox; Muede, leer oder unterfordert?; Umgebung schlaegt
   Willenskraft; Warnzeichen erkennen, Hilfe holen.
@@ -94,13 +94,22 @@ Inhalt (16 Lektionen, 6 Hauptlabore):
   Vier Wege, sich zu erholen; Pausen, die etwas bringen; Bewegung und
   Natur als Energiequelle; Menschen, Hobby, Sinn.
   Labor: Erholungs-Mix-Planer
+- Lernbereich 5: Feierabend & Abend
+  Wirklich Feierabend machen; Offenes parken, Gruebeln unterbrechen;
+  Zu spaet ins Bett, zu muede am Steuer.
+  Labor: Feierabend-, Ruhezeit- & Heimweg-Planer
+- Lernbereich 6: Stabil bleiben & Belastung senken
+  Gewohnheiten fuer schlechte Tage; Eine Woche mit Erholung und Neustart;
+  Wenn die Last das Problem ist.
+  Labor: Belastungs-Waage & Wochen-Planer
 
 Wenn es ernst ist: Bei Lebensgefahr 112. Zum Reden Tag und Nacht:
 TelefonSeelsorge 0800 1110111, 0800 1110222 oder 116 123.
-Das Lernpaket ersetzt keine aerztliche oder therapeutische Hilfe.
+Das Lernpaket ersetzt keine aerztliche, therapeutische oder rechtliche
+Beratung.
 
 Behalten mit ZAM: Die Zelle "Trägheit besiegen & echte Erholung (ZAM Academy)"
-(64 Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
+(88 Karten in 22 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

@@ -1,16 +1,17 @@
-# Quellen- und Evidenzprotokoll: `traegheit-besiegen` (Stufe 2 · LB 1 bis LB 4)
+# Quellen- und Evidenzprotokoll: `traegheit-besiegen` (Stufe 3 · LB 1 bis LB 6)
 
 - **Stand der Live-Prüfung:** `2026-12-22`
-- **Paketversion:** `0.1` (16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten)
+- **Paketversion:** `0.2` (22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-22-traegheit-besiegen-konzept.md](plans/2026-12-22-traegheit-besiegen-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (84 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (121 URLs)
 
-Alle 84 Adressen wurden am 2026-12-22 für Stufe 2 mit `curl -sL -A "Mozilla/5.0"` abgerufen, auch die 50 aus Stufe 1. Alle antworteten mit HTTP 200. Eine Weiterleitung gab es nur bei `ghibellini-2025`: Nature hängt ohne Cookies einen Hinweis an dieselbe Adresse an.
+114 Adressen wurden am 2026-12-22 für Stufe 3 mit `curl -sL -A "Mozilla/5.0"` abgerufen, auch die 84 aus den Stufen 1 und 2. Alle antworteten mit HTTP 200; § 20 SGB V erst im zweiten Versuch nach einer Zeitüberschreitung. Eine Weiterleitung gab es nur bei `ghibellini-2025`: Nature hängt ohne Cookies einen Hinweis an dieselbe Adresse an. Die letzten sieben Zeilen der Tabelle kamen nach den Reviews dazu und wurden am 2026-12-23 abgerufen, ebenfalls mit HTTP 200.
 
-- **HTML-Titel:** Bei 60 Seiten wurde der `<title>` in diesem Abruf gelesen. `gardiner-2025` ist eine PDF-Datei; hier stammt der Titel aus dem Dokument.
-- **PubMed Central:** Die 23 PMC-Seiten zeigten dem Skript in diesem Abruf eine Bot-Abfrage. Die Titel in der Tabelle stammen aus früheren Abrufen am selben Tag. Zusätzlich wurden Titel und Erstautor aller 23 Arbeiten über die offizielle NCBI-Schnittstelle (`esummary`, `db=pmc`) mit den Angaben der App verglichen; sie stimmen überein.
-- **Rufnummern und Sprechzeiten:** TelefonSeelsorge, 116 117, Info-Telefon Depression, BIÖG-Telefonberatung und Sucht- und Drogen-Hotline wurden für Stufe 2 noch einmal auf den Seiten der Anbieter gelesen. Es gab keine Änderung.
+- **HTML-Titel:** Bei 95 Seiten wurde der `<title>` in diesem Abruf gelesen. `gardiner-2025` ist eine PDF-Datei; hier stammt der Titel aus dem Dokument. Von den sieben neuen Seiten sind `vbg-erreichbarkeit` und `bpr-ueberlastung` PDF-Dateien.
+- **PubMed Central:** 18 der 27 PMC-Seiten zeigten dem Skript in diesem Abruf eine Bot-Abfrage. Ihre Titel stammen aus früheren Abrufen am selben Tag oder, bei den vier neuen Arbeiten (`schmidt-2023-lehrkraefte`, `schmidt-2023-mcii`, `singh-2024`, `gardner-2012`), aus der offiziellen NCBI-Schnittstelle. Titel und Erstautor aller 27 Arbeiten wurden dort abgefragt (`esummary`, `db=pmc`).
+- **Rufnummern:** TelefonSeelsorge, 116 117 und Info-Telefon Depression wurden für Stufe 3 noch einmal auf den Seiten der Anbieter gelesen. Es gab keine Änderung.
+- **Gesetze:** Die Texte der verlinkten Paragrafen wurden auf gesetze-im-internet.de gelesen, nicht aus dem Gedächtnis zitiert.
 
 | ID | Live-`<title>` (2026-12-22) | URL |
 | --- | --- | --- |
@@ -98,8 +99,45 @@ Alle 84 Adressen wurden am 2026-12-22 für Stufe 2 mit `curl -sL -A "Mozilla/5.0
 | `gbund-herzinfarkt` | Herzinfarkt: Ursachen, Behandlung, Rehabilitation | https://gesund.bund.de/herzinfarkt |
 | `mak-2023` | Hobby engagement and mental wellbeing among people aged 65 years and older in 16 countries - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC10504079/ |
 | `sharif-2021` | Too Much Free Time? Blame Solitude or Lack of Productive Activity - UCLA Anderson Review | https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/ |
+| `thoerel-2022` | OPUS 4 \| The association of work-related extended availability with recuperation, well-being, life domain balance and work: a meta-analysis | https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/97604 |
+| `arbzg-2` | § 2 ArbZG - Einzelnorm | https://www.gesetze-im-internet.de/arbzg/__2.html |
+| `arbzg-5` | § 5 ArbZG - Einzelnorm | https://www.gesetze-im-internet.de/arbzg/__5.html |
+| `arbzg-17` | § 17 ArbZG - Einzelnorm | https://www.gesetze-im-internet.de/arbzg/__17.html |
+| `arbzg-18` | § 18 ArbZG - Einzelnorm | https://www.gesetze-im-internet.de/arbzg/__18.html |
+| `bmas-arbeitszeit` | Regelungen zur Arbeitszeit - BMAS | https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html |
+| `komnet-fahrzeit` | KomNet - Gehört die Fahrzeit zur Ruhezeit? Wie kann ich kontrollieren, dass der Außendienst Ruhezeiten einhält? | https://www.komnet.nrw.de/_sitetools/dialog/42640 |
+| `bag-2023` | 5 AZR 349/22 - Das Bundesarbeitsgericht | https://www.bundesarbeitsgericht.de/entscheidung/5-azr-349-22/ |
+| `smit-2016` | Here’s a simple way to improve your work/life boundaries \| BPS | https://www.bps.org.uk/research-digest/heres-simple-way-improve-your-worklife-boundaries |
+| `syrek-2017` | Grübeln über berufliche Aufgaben verursacht Schlafprobleme – News – Deutsches Ärzteblatt | https://www.aerzteblatt.de/news/gruebeln-ueber-berufliche-aufgaben-verursacht-schlafprobleme-f2b63af0-5890-491d-b3ea-b8bc1023c5e5 |
+| `iqwig-schlaf` | Schlafprobleme und Schlafstörungen (Insomnie) | https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html |
+| `nauts-2016` | A typology of bedtime procrastinators \| European Health Psychologist | https://www.ehps.net/ehp/index.php/contents/article/view/1935 |
+| `schmidt-2023-lehrkraefte` | Improving Sleep Among Teachers: an Implementation-Intention Intervention - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC9879815/ |
+| `schmidt-2023-mcii` | Effects of mental contrasting on sleep and associations with stress: A randomized controlled trial - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC10492430/ |
+| `stgb-315c` | § 315c StGB - Einzelnorm | https://www.gesetze-im-internet.de/stgb/__315c.html |
+| `singh-2024` | Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/ |
+| `gardner-2012` | Making health habitual: the psychology of 'habit-formation' and general practice - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/ |
+| `fritz-2010` | "The Weekend Matters: Relationships between Stress Recovery and Affecti" by Charlotte Fritz, Sabine Sonnentag et al. | https://digitalcommons.usf.edu/psy_facpub/729/ |
+| `grant-2025` | Maximize your well-being by making the most of your vacation | https://news.uga.edu/vacations-are-good-for-employees/ |
+| `burlg-3` | § 3 BUrlG - Einzelnorm | https://www.gesetze-im-internet.de/burlg/__3.html |
+| `dai-2014` | Behavioral Nudges Timed to Certain Days are Effective Motivator - UCLA Anderson Review | https://anderson-review.ucla.edu/milestones/ |
+| `panagioti-2017` | New research suggests doctors’ burnout should be treated as organisation-wide problem | https://www.manchester.ac.uk/about/news/new-research-suggests-doctors-burnout-should-be-treated-as-organisation-wide-problem/ |
+| `arbschg-1` | § 1 ArbSchG - Einzelnorm | https://www.gesetze-im-internet.de/arbschg/__1.html |
+| `arbschg-2` | § 2 ArbSchG - Einzelnorm | https://www.gesetze-im-internet.de/arbschg/__2.html |
+| `arbschg-5` | § 5 ArbSchG - Einzelnorm | https://www.gesetze-im-internet.de/arbschg/__5.html |
+| `arbschg-16` | § 16 ArbSchG - Einzelnorm | https://www.gesetze-im-internet.de/arbschg/__16.html |
+| `arbschg-17` | § 17 ArbSchG - Einzelnorm | https://www.gesetze-im-internet.de/arbschg/__17.html |
+| `arbmedvv-5a` | § 5a ArbMedVV - Einzelnorm | https://www.gesetze-im-internet.de/arbmedvv/__5a.html |
+| `sgb9-167` | § 167 SGB IX - Einzelnorm | https://www.gesetze-im-internet.de/sgb_9_2018/__167.html |
+| `sgb5-20` | § 20 SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__20.html |
+| `vbg-erreichbarkeit` | Erweiterte Erreichbarkeit - Gut gestaltet im Betrieb (PDF) | https://www.vbg.de/cms/_Resources/Persistent/9/9/1/9/9919fe98f88dda8b01f1a120c6c920b5e79d1b2f/VBG-Fachwissen_Erreichbarkeit.pdf |
+| `dguv-erholungszeiten` | Erholungszeiten | https://www.dguv.de/fb-gesundheitimbetrieb/sachgebiete/sg-psyche/erfahrungsschatz/arbeitszeit/erholungszeiten/index.jsp |
+| `spektrum-bett` | Bedtime Procrastination: Immer zu spät ins Bett - Spektrum der Wissenschaft | https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579 |
+| `cleveland-bett` | How To Fix Revenge Bedtime Procrastination | https://health.clevelandclinic.org/revenge-bedtime-procrastination |
+| `gvat-erholung` | Erholung im Alltag & Urlaub \| Gesundheitsportal | https://www.gesundheit.gv.at/leben/stress/urlaub.html |
+| `tk-zeitmanagement` | Weniger Stress durch Zeitmanagement - Die Techniker | https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194 |
+| `bpr-ueberlastung` | Themenheft 6: Überlastungsanzeige (PDF, Titel im Dokument) | https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf |
 
-## 2. Studien ohne frei prüfbare Seite (10, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (13, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -113,14 +151,18 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `reinecke-2016`: Reinecke, L. & Hofmann, W. (2016): Slacking Off or Winding Down? Human Communication Research 42(3), 441–461. DOI 10.1111/hcre.12082
 - `ebrahim-2013`: Ebrahim, I. O. et al. (2013): Alcohol and Sleep I: Effects on Normal Sleep. Alcoholism: Clinical and Experimental Research 37(4), 539–549. DOI 10.1111/acer.12006
 - `kim-2017`: Kim, S., Park, Y. & Niu, Q. (2017): Micro-break activities at work to recover from daily work demands. Journal of Organizational Behavior 38(1), 28–44. DOI 10.1002/job.2109
+- `masicampo-2011`: Masicampo, E. J. & Baumeister, R. F. (2011): Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology 101(4), 667–683. DOI 10.1037/a0024192
+- `nauts-2019`: Nauts, S. et al. (2019): The Explanations People Give for Going to Bed Late: A Qualitative Study of the Varieties of Bedtime Procrastination. Behavioral Sleep Medicine 17(6), 753–762. DOI 10.1080/15402002.2018.1491850
+- `lally-2010`: Lally, P. et al. (2010): How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6), 998–1009. DOI 10.1002/ejsp.674
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
-Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Quelle.
+Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Quelle.
 
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **Zusammenhang beobachtet:** Zwei Dinge treten gemeinsam auf, die Ursache bleibt offen.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
+- **rechtlich geregelt:** So steht es in einem Gesetz, oder ein Gericht hat so entschieden. Diese Angabe steht nicht im Konzept. Sie kam mit Stufe 3 dazu, damit eine Pflicht nicht wie ein Rat aussieht; auch § 4 ArbZG in Stufe 2 trägt sie jetzt.
 
 ## 4. Abweichungen vom Konzept
 
@@ -144,13 +186,31 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 - **Castelo 2025** hat nicht geprüft, ob ein bereitgelegter Ersatz beim Durchhalten hilft. Die App gibt das als praktischen Rat.
 - **Newman 2014** ist ein Modell aus gesammelten Theorien, kein gemessener Zusammenhang. Die App bezeichnet die fünf Gründe deshalb als Modell.
 
+**Stufe 3 (LB 5 und LB 6):**
+
+- **Smit 2016** ersetzt die im Konzept genannte Arbeit von Smit & Barber. Verlinkt ist die Zusammenfassung der British Psychological Society.
+- **Meldung statt Artikel:** Auch bei Syrek 2017 (Deutsches Ärzteblatt), Grant 2025 (University of Georgia), Dai 2014 (UCLA Anderson) und Panagioti 2017 (Universität Manchester) ist eine Meldung verlinkt, weil der Artikel selbst nicht frei abrufbar war.
+- **Nicht verwendet:** van Eerde 2022 ließ sich nicht an einer freien Seite prüfen. Valshtein 2020 und Hill 2022 stützen keine Aussage, die nicht schon belegt wäre.
+- **Wenn-Dann-Pläne für den Schlaf:** Die beiden Versuche von Schmidt 2023 gehen auseinander. Im Versuch mit insgesamt 69 Lehrkräften schlief die Gruppe mit solchen Plänen länger als die Vergleichsgruppe; eingeteilt wurde abwechselnd nach Schulen, nicht per Los. Bei 80 Hochschulbeschäftigten brachte eine ähnliche Methode nichts zusätzlich. Die Lektion nennt beides.
+- **Nauts 2019** sind 17 Gespräche. Sie zeigen, welche Muster es gibt, nicht wie häufig sie sind. Die App sagt das dazu und führt die Muster als fachliche Einordnung.
+- **Lally 2010** steht nur mit DOI in der App. Verlinkt ist daneben Gardner 2012 aus der Allgemeinmedizin. Geprüft wurde dort eine einzelne verpasste Gelegenheit. Zwei Wochen Pause sind etwas anderes, und die Musterlösung sagt das.
+- **BAG 5 AZR 349/22:** Entschieden wurde über das kurze Lesen einer SMS, das im Betrieb geregelt war. Zu Antworten und Anrufen trifft die Lektion keine Aussage.
+- **Ruhezeit:** § 5 Abs. 2 ArbZG erlaubt eine Stunde weniger nur in den genannten Bereichen und mit Ausgleich, § 7 bis zu zwei Stunden durch Tarifvertrag. Die App nennt eine kürzere Ruhezeit deshalb nie einen sicheren Verstoß.
+- **Beschwerde beim Arbeitsschutz:** Die Reihenfolge erst Arbeitgeber, dann Behörde ist die des § 17 Abs. 2 ArbSchG. Lektion und Karte nennen das Arbeitsschutzgesetz ausdrücklich, weil es daneben andere Meldewege geben kann.
+- **Praktischer Rat mit eigener Quelle:** Vier Ratschläge stützen sich auf Praxisquellen statt auf die Studien daneben: Erreichbarkeit im Team (VBG, DGUV), Zeit für sich und Wecker (Spektrum, Cleveland Clinic), Erholung und Puffer im Kalender (Gesundheitsportal Österreichs, Techniker Krankenkasse), Überlastung beschreiben (Personalrat, Themenheft 6). Dass Erholung und Puffer **vor** den Pflichten eingetragen werden und dass zum Gespräch ein Termin zum Nachfragen gehört, ist eigener Rat der App ohne Studie.
+- **Grant 2025:** Der Anstieg rund um den Urlaub beruht auf 32 Studien. Was im Urlaub am meisten bringt, wurde an acht Studien untersucht. Lektion und Karte trennen das.
+- **Rechtlicher Rahmen:** Das Konzept nennt für LB 6 auch die Höchstarbeitszeit (§ 3 ArbZG), die Sonn- und Feiertagsruhe (§§ 9, 10 ArbZG) und die Teilzeit (§ 8 TzBfG). Sie stehen nicht in der Lektion. Sie behandelt, wer eine zu hohe Last senken muss und wie man das anspricht; jede dieser Regeln braucht eigene Ausnahmen.
+
 ## 5. Bewusst nicht gelehrt
 
 - **Willenskraft als Akku:** Zwei große Mehrlabor-Studien fanden Unterschiede von d = 0,04 (Hagger 2016) und 0,06 (Vohs 2021), die sich nicht sicher nachweisen ließen. Die App nennt das Modell nur, um es einzuordnen.
 - **Besseres Erinnern an Unerledigtes:** In der Auswertung von Ghibellini 2025 nicht bestätigt. Belegt ist die Neigung, Unterbrochenes wieder aufzunehmen.
 - **Selbst gesetzte Zwischenfristen als Mittel gegen Aufschieben:** Der bekannteste Artikel wurde 2026 zurückgezogen und dient nicht als Beleg.
 - **d = 0,65 für Wenn-Dann-Pläne** steht nur als älterer Wert neben dem heutigen von 0,27 für Verhalten (Sheeran 2025), korrigiert etwa 0,15 über alle Zielgrößen.
-- **Feste Tageszahlen für neue Gewohnheiten** kommen nicht vor.
+- **Feste Tageszahlen für neue Gewohnheiten** werden nicht gelehrt. Die Lektion nennt nur die Spanne von 4 bis 335 Tagen aus Singh 2024, um zu zeigen, wie verschieden Menschen sind.
+- **„Elf Stunden sind Pflicht, immer“:** Das Gesetz kennt Ausnahmen. Text, Labor und Karte sagen „in der Regel“.
+- **Neustart nur am Montag oder Monatsersten:** Nach solchen Tagen gingen Studierende häufiger ins Fitnessstudio (Dai 2014). Die App rät, nicht darauf zu warten.
+- **Mehr Erholung gegen Überlastung:** Ist die Last dauerhaft zu hoch, muss eine Aufgabe weg. Entspannungskurse stehen als Zusatz da, nicht als Lösung.
 - **„Selbst posten tut gut, nur mitlesen schadet“:** Die Übersicht von Valkenburg 2022 stützt diese Regel nicht. Die App nennt sie nur, um sie einzuordnen.
 - **„Handyverzicht macht glücklich“:** Nach zwei Wochen ohne mobiles Internet ging es Freiwilligen im Schnitt besser, aber nur 119 von 467 hielten die Sperre weitgehend durch (Castelo 2025). Die App rät nicht zum Leben offline.
 - **„Ein Glas Wein hilft beim Schlafen“:** Ob ein Glas schneller einschlafen lässt, ist strittig (Abschnitt 4). Der Traumschlaf beginnt danach später, und mit der Menge wächst die Störung.
@@ -165,6 +225,9 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 - **Wenn-Dann-Plan-Werkstatt (2b):** Mehrere Pläne gelten nicht als Fehler, weil die Befunde dazu uneinheitlich sind.
 - **Handy- und Reibungs-Prüfstand (3):** Die Punkte sind erfunden und so beschriftet. Die Rangfolge der Bremsen folgt Grüning 2023: Eine bloße Mahnung ändert den Zug zum Handy in keiner Einstellung. Kein Abend gelingt ohne bereitliegende Alternative oder ohne Erreichbarkeit für den Pflegedienst oder die Babysitterin.
 - **Erholungs-Mix-Planer (4):** Minuten und Kraftpunkte sind Beispielwerte. Welche Erfahrung ein Baustein gibt, ist eine Vereinfachung; im Alltag erlebt das jede Person anders. Verlangt wird nur, was der Person im Beispiel gefehlt hat, nicht alle vier Erfahrungen.
+- **Feierabend-, Ruhezeit- & Heimweg-Planer (5):** Das Labor rechnet Uhrzeiten aus und trifft keine rechtliche Entscheidung. Unter elf Stunden nennt es mögliche Ausnahmen und die Stellen, die sie klären. Auch ob eine Nachricht die Ruhezeit unterbricht, überlässt es ihnen. Müde weiterzufahren erreicht in keiner der 60 060 Einstellungen ein Ziel. Alex arbeitet zu Hause, deshalb ist der Regler für den Weg dort außer Betrieb.
+- **Belastungs-Waage & Wochen-Planer (6):** Die Punkte sind erfunden und so beschriftet. Eine Erholungszeit zählt für beide Personen einen Punkt; im Alltag wiegt sie bei jedem Menschen anders. Ohne abgegebene Aufgabe kommt keine der 384 Wochen ins Lot, und eine Aufgabe nur in den Abend oder zu einer müden Kollegin zu schieben, ändert nichts.
+- **Schaubild „Gewohnheitskurve“:** gezeichnetes Muster ohne Zahlen. Belegt sind die flacher werdende Kurve und der geringe Schaden durch einen verpassten Tag, nicht die Zahl der Punkte.
 - **Schaubild „Drei Nächte“:** gezeichnetes Schema ohne Minutenangaben. Belegt sind Richtung und Reihenfolge beim Traumschlaf, nicht die Länge der Balken.
 
 ## 7. Bestehende ZAM-Karten
@@ -172,3 +235,5 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von drei Angaben und der Qu
 Die Zelle enthält weder `replaces` noch `retired_items`; eine Suche in den `de-by`-Zellen von zam-os/zam (`tests/fixtures/curriculum/`) nach Aufschieben, Erholungsparadox, Wenn-Dann-Plan, Ermüdung, Sekundenschlaf und Alkoholentzug (Stufe 1) fand keine passende Karte. Themen aus `meister-klarheit-ordnung` (Umgebungsreibung am Feierabend, Wenn-Dann-Plan gegen vagen Vorsatz, 3-Minuten-Modus) und `super-eltern` (Reaktion auf eine Suizidankündigung) werden hier nicht noch einmal abgefragt.
 
 Für Stufe 2 wurden die Karten der drei veröffentlichten Weltwissen-Pakete nach Alkohol, Schlaf, Handy, Medien, Pausen, Bewegung und Hobby durchsucht. Die DGE-Position zu Alkohol fragt `gesunde-ernaehrung` ab; sie steht hier nur im Lektionstext. `meister-klarheit-ordnung` unterscheidet Push-Hinweise von der bloßen Anwesenheit eines stummen Handys. Die Karte `tb-handy-hinweis` fragt etwas anderes: dass ein Hinweis auch dann ablenkt, wenn man nicht nachsieht.
+
+Für Stufe 3 wurden alle Zellen dieses Repositorys und 193 `de-by`-Zellen von zam-os/zam nach Ruhezeit, Feierabend, Sekundenschlaf, Grübeln, Zubettgehen und Gefährdungsbeurteilung durchsucht. In den `de-by`-Zellen gab es keinen Treffer. Durchsucht wurde der Stand vom 26. Oktober 2026; die zwölf `de-by`-Dateien, die am 2026-12-22 noch auf `main` lagen, sind unverändert darin enthalten. `meister-klarheit-ordnung` fragt, warum ein verlässliches System für offene Vorgänge entlastet und wie es nach einem verpassten Tag weitergeht. Diese beiden Punkte und die Dauer des Gewohnheitsaufbaus haben hier keine Karte. Das Verhalten nach dem Einnicken am Steuer fragt schon Stufe 1 ab (`tb-warnzeichen-sekundenschlaf`); die neue Karte gilt der Entscheidung vor der Fahrt. Neu sind der Handgriff mit Zeitpunkt am Abend, der Unterschied zwischen Lösen und Grübeln, die kleine Fassung für schlechte Tage, die Ruhezeit und die Zuständigkeit bei zu hoher Last.

@@ -195,8 +195,8 @@ function heroBannerSvg(): string {
       return `<path d="M${at(36)}L${at(50)}" stroke="var(--viz-b)" stroke-width="4" stroke-linecap="round"/>`;
     })
     .join("");
-  return `<svg class="hero-svg" viewBox="0 0 388 300" role="img" aria-label="Bild: Links eine Mondnacht mit Sofa, rechts eine Person auf der ersten Stufe einer Treppe bei Sonnenaufgang. Darunter die vier Lernbereiche mit je vier Lektionen und zusammen sechs Laboren.">
-    <rect x="0" y="0" width="388" height="300" rx="14" class="svg-canvas"/>
+  return `<svg class="hero-svg" viewBox="0 0 388 358" role="img" aria-label="Bild: Links eine Mondnacht mit Sofa, rechts eine Person auf der ersten Stufe einer Treppe bei Sonnenaufgang. Darunter die sechs Lernbereiche mit zusammen 22 Lektionen und acht Laboren.">
+    <rect x="0" y="0" width="388" height="358" rx="14" class="svg-canvas"/>
     <path d="M1 14A13 13 0 0 1 14 1H194V170H1Z" fill="var(--viz-a)" opacity="0.14"/>
     <path d="M194 1H374A13 13 0 0 1 387 14V170H194Z" fill="var(--viz-b)" opacity="0.14"/>
     ${stars}
@@ -229,8 +229,8 @@ function renderPath(): string {
       <div>
         <span class="eyebrow">WELTWISSEN · ANTRIEB &amp; ERHOLUNG</span>
         <h1>Trägheit besiegen &amp; echte Erholung</h1>
-        <p>Du kommst müde nach Hause, erholst dich trotzdem nicht, und die Steuererklärung liegt noch da? Das ist kein Beweis für Faulheit. Hier lernst du, welche Art von Müdigkeit du vor dir hast, warum Abschalten gerade an vollen Tagen schwerfällt, wie du mit einem kleinen Handgriff anfängst und was dir abends wirklich Kraft gibt.</p>
-        <p>Alex und Sam, Kim mit Kind und Toni aus der Pflege begleiten dich durch 16 Lektionen und sechs Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
+        <p>Du kommst müde nach Hause, erholst dich trotzdem nicht, und die Steuererklärung liegt noch da? Das ist kein Beweis für Faulheit. Hier lernst du, welche Art von Müdigkeit du vor dir hast, warum Abschalten gerade an vollen Tagen schwerfällt, wie du mit einem kleinen Handgriff anfängst, was dir abends wirklich Kraft gibt und was du tun kannst, wenn die Last selbst zu groß ist.</p>
+        <p>Alex und Sam, Kim mit Kind und Toni aus der Pflege begleiten dich durch 22 Lektionen und acht Labore. An jeder Kernaussage steht, wie gut sie belegt ist.</p>
         <div class="self-actions hero-actions">
           <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${svgIcon("compass", 16)} Weiterlernen</button>
           <button type="button" class="button secondary" id="open-ref">${svgIcon("book", 16)} Begriffe, Hilfen &amp; Quellen</button>
@@ -269,8 +269,8 @@ function renderPath(): string {
     </aside>
     <aside class="notice" style="margin-top:16px">
       <strong>So schließt du eine Lektion ab</strong>
-      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den sechs Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
-      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deiner Gesundheit, deinem Schlaf oder deinem Alkoholkonsum und vergibt keine persönlichen Punkte. Zwei weitere Lernbereiche sind geplant: Feierabend und dauerhafte Belastung.</p>
+      <p>Löse den Schnellcheck und die Werkstatt. Prüfe danach deine eigene Begründung auf Level 1 anhand der drei Kriterien. Auf Level 2 überträgst du dein Wissen auf einen neuen Alltagsfall, das ist freiwillig. In den acht Hauptlaboren gibt es zusätzlich je drei Experimentierziele.</p>
+      <p class="small">Alle Fälle sind erfunden. Die App fragt nicht nach deiner Gesundheit, deinem Schlaf oder deinem Alkoholkonsum und vergibt keine persönlichen Punkte.</p>
       <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>
     </aside>`;
 }
@@ -591,7 +591,7 @@ function renderReference(): string {
       <h2 class="eyebrow-icon">${svgIcon("info", 18)} Datenschutz, Grenzen &amp; Umfang</h2>
       <p>Fortschritt und eigene Texte speichert die App nur in diesem Browserprofil (<code>localStorage</code>). Sie fragt nicht nach deiner Gesundheit und vergibt keine persönlichen Punkte. Falls du ein Benutzerkonto mit anderen teilst, lösche am Ende Lernstand und Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p>
       <p>Dieses Lernpaket ersetzt keine ärztliche, psychotherapeutische oder rechtliche Beratung und stellt keine Diagnosen. Verwandte Themen findest du in anderen Paketen: Ordnung, Routinen und Haushalts-Neustart in <strong>Meister der Klarheit und Ordnung</strong>, Essen und Trinken in <strong>Gesunde Ernährung</strong>, Entlastung für Eltern in <strong>Super-Mom / Super-Dad</strong>.</p>
-      <p class="small">Umfang: 4 Lernbereiche, 16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
+      <p class="small">Umfang: 6 Lernbereiche, 22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten. Die Labore arbeiten mit erfundenen Fällen und gekennzeichneten Modellannahmen.</p>
     </section>
     <section class="panel">
       <h2>Quellen</h2>
@@ -647,7 +647,7 @@ function showZamModal(): void {
   const req = zamEnrolRequest();
   const dialog = openNativeDialog(
     "Mit ZAM langfristig behalten",
-    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus allen vier Lernbereichen mit 64 Wiederholungskarten in 16 Atomen. Jede Karte führt zur passenden Lektion.</p>
+    `<p>Die zugehörige ZAM-Zelle <strong>${esc(ZAM_CELL_TITLE)}</strong> festigt das Wissen aus allen sechs Lernbereichen mit 88 Wiederholungskarten in 22 Atomen. Jede Karte führt zur passenden Lektion.</p>
     <div class="quote-box">${esc(req)}</div>
     <form method="dialog" class="self-actions">
       <button type="button" class="button accent" id="copy-zam" autofocus>Satz kopieren</button>

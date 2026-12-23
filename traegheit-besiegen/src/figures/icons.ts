@@ -23,6 +23,10 @@ const PATHS: Record<IconName, string> = {
   phone:
     '<rect x="7" y="2.8" width="10" height="18.4" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.6 18.2h2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
   leaf: '<path d="M19.5 4.5C10 4 5 8.5 5 14.2c0 2.6 1.9 4.6 4.6 4.6 6 0 9.9-5 9.9-14.3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 21c1.6-4.6 4.6-8 9-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+  door:
+    '<path d="M6 21V4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21M3.5 21h17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14.6" cy="12.4" r="1.3" fill="currentColor"/>',
+  scale:
+    '<path d="M12 3.5V20M7.5 20.5h9M4.5 7h15M4.5 7 2 13.5a2.9 2.9 0 0 0 5 0ZM19.5 7 17 13.5a2.9 2.9 0 0 0 5 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>',
   moon:
     '<path d="M19.5 14.8A7.5 7.5 0 0 1 9.2 4.5a7.5 7.5 0 1 0 10.3 10.3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
 };

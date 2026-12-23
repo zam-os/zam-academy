@@ -35,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     subtitle: "Vier Erfahrungen, Pausen, Bewegung und Natur, Menschen und Hobby",
     icon: "leaf",
   },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Feierabend & Abend",
+    shortTitle: "Feierabend & Abend",
+    subtitle: "Übergang und Ruhezeit, offene Aufgaben, Zubettgehen und die Fahrt nach Hause",
+    icon: "door",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Stabil bleiben & Belastung senken",
+    shortTitle: "Stabil bleiben",
+    subtitle: "Gewohnheiten für schlechte Tage, Wochenrhythmus, Rechte bei zu hoher Last",
+    icon: "scale",
+  },
 ];
 
 export interface HelplineEntry {
@@ -665,6 +681,251 @@ export const SOURCES: readonly SourceRef[] = [
       "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)",
     url: "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
   },
+  {
+    id: "thoerel-2022",
+    short: "Thörel 2022",
+    label:
+      "Thörel, E., Pauls, N. & Göritz, A. S. (2022): The association of work-related extended availability with recuperation, well-being, life domain balance and work: A meta-analysis. Organizational Psychology Review 12(4), 387–427. DOI 10.1177/20413866221116309",
+    url: "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/97604",
+  },
+  {
+    id: "arbzg-2",
+    short: "§ 2 ArbZG",
+    label: "§ 2 Arbeitszeitgesetz: Begriffsbestimmungen",
+    url: "https://www.gesetze-im-internet.de/arbzg/__2.html",
+  },
+  {
+    id: "arbzg-5",
+    short: "§ 5 ArbZG",
+    label: "§ 5 Arbeitszeitgesetz: Ruhezeit",
+    url: "https://www.gesetze-im-internet.de/arbzg/__5.html",
+  },
+  {
+    id: "arbzg-17",
+    short: "§ 17 ArbZG",
+    label: "§ 17 Arbeitszeitgesetz: Aufsichtsbehörde",
+    url: "https://www.gesetze-im-internet.de/arbzg/__17.html",
+  },
+  {
+    id: "arbzg-18",
+    short: "§ 18 ArbZG",
+    label: "§ 18 Arbeitszeitgesetz: Nichtanwendung des Gesetzes",
+    url: "https://www.gesetze-im-internet.de/arbzg/__18.html",
+  },
+  {
+    id: "bmas-arbeitszeit",
+    short: "BMAS, Arbeitszeit",
+    label:
+      "Bundesministerium für Arbeit und Soziales: Regelungen zur Arbeitszeit",
+    url: "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html",
+  },
+  {
+    id: "komnet-fahrzeit",
+    short: "KomNet NRW",
+    label:
+      "KomNet, Wissensdatenbank zum Arbeitsschutz des Landes Nordrhein-Westfalen, Dialog 42640: Gehört die Fahrzeit zur Ruhezeit?",
+    url: "https://www.komnet.nrw.de/_sitetools/dialog/42640",
+  },
+  {
+    id: "bag-2023",
+    short: "BAG 2023",
+    label:
+      "Bundesarbeitsgericht, Urteil vom 23. August 2023, 5 AZR 349/22",
+    url: "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-349-22/",
+  },
+  {
+    id: "smit-2016",
+    short: "Smit 2016",
+    label:
+      "Smit, B. W. (2016): Successfully leaving work at work: The self-regulatory underpinnings of psychological detachment. Journal of Occupational and Organizational Psychology 89(3), 493–514. DOI 10.1111/joop.12137 (Zusammenfassung der British Psychological Society)",
+    url: "https://www.bps.org.uk/research-digest/heres-simple-way-improve-your-worklife-boundaries",
+  },
+  {
+    id: "syrek-2017",
+    short: "Syrek 2017",
+    label:
+      "Syrek, C. J. et al. (2017): Zeigarnik’s sleepless nights: How unfinished tasks at the end of the week impair employee sleep on the weekend through rumination. Journal of Occupational Health Psychology 22(2), 225–238. DOI 10.1037/ocp0000031 (Bericht des Deutschen Ärzteblatts)",
+    url: "https://www.aerzteblatt.de/news/gruebeln-ueber-berufliche-aufgaben-verursacht-schlafprobleme-f2b63af0-5890-491d-b3ea-b8bc1023c5e5",
+  },
+  {
+    id: "iqwig-schlaf",
+    short: "IQWiG, Schlaf",
+    label:
+      "IQWiG, gesundheitsinformation.de: Schlafprobleme und Schlafstörungen (Insomnie)",
+    url: "https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html",
+  },
+  {
+    id: "nauts-2016",
+    short: "Nauts 2016",
+    label:
+      "Nauts, S. et al. (2016): A typology of bedtime procrastinators. European Health Psychologist 18 (Supplement), Kurzfassung eines Vortrags",
+    url: "https://www.ehps.net/ehp/index.php/contents/article/view/1935",
+  },
+  {
+    id: "schmidt-2023-lehrkraefte",
+    short: "Schmidt 2023, Lehrkräfte",
+    label:
+      "Schmidt, L. I., Steenbock, L. M. & Sieverding, M. (2023): Improving Sleep Among Teachers: an Implementation-Intention Intervention. International Journal of Behavioral Medicine 30, 49–61. DOI 10.1007/s12529-022-10069-7",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879815/",
+  },
+  {
+    id: "schmidt-2023-mcii",
+    short: "Schmidt 2023, Hochschule",
+    label:
+      "Schmidt, L. I. et al. (2023): Effects of mental contrasting on sleep and associations with stress: A randomized controlled trial. Journal of Health Psychology 28, 1057–1071. DOI 10.1177/13591053231159168",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492430/",
+  },
+  {
+    id: "stgb-315c",
+    short: "§ 315c StGB",
+    label: "§ 315c Strafgesetzbuch: Gefährdung des Straßenverkehrs",
+    url: "https://www.gesetze-im-internet.de/stgb/__315c.html",
+  },
+  {
+    id: "singh-2024",
+    short: "Singh 2024",
+    label:
+      "Singh, B. et al. (2024): Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare 12(23), 2488. DOI 10.3390/healthcare12232488",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+  },
+  {
+    id: "gardner-2012",
+    short: "Gardner 2012",
+    label:
+      "Gardner, B., Lally, P. & Wardle, J. (2012): Making health habitual: the psychology of ‘habit-formation’ and general practice. British Journal of General Practice 62(605), 664–666. DOI 10.3399/bjgp12X659466",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+  },
+  {
+    id: "fritz-2010",
+    short: "Fritz 2010",
+    label:
+      "Fritz, C. et al. (2010): The weekend matters: Relationships between stress recovery and affective experiences. Journal of Organizational Behavior 31(8), 1137–1162. DOI 10.1002/job.672",
+    url: "https://digitalcommons.usf.edu/psy_facpub/729/",
+  },
+  {
+    id: "grant-2025",
+    short: "Grant 2025",
+    label:
+      "Grant, R. S., Buchanan, B. E. & Shockley, K. M. (2025): I need a vacation: A meta-analysis of vacation and employee well-being. Journal of Applied Psychology 110(7), 887–905. DOI 10.1037/apl0001262 (Bericht der University of Georgia)",
+    url: "https://news.uga.edu/vacations-are-good-for-employees/",
+  },
+  {
+    id: "burlg-3",
+    short: "§ 3 BUrlG",
+    label: "§ 3 Bundesurlaubsgesetz: Dauer des Urlaubs",
+    url: "https://www.gesetze-im-internet.de/burlg/__3.html",
+  },
+  {
+    id: "dai-2014",
+    short: "Dai 2014",
+    label:
+      "Dai, H., Milkman, K. L. & Riis, J. (2014): The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10), 2563–2582. DOI 10.1287/mnsc.2014.1901 (Zusammenfassung der UCLA Anderson Review)",
+    url: "https://anderson-review.ucla.edu/milestones/",
+  },
+  {
+    id: "panagioti-2017",
+    short: "Panagioti 2017",
+    label:
+      "Panagioti, M. et al. (2017): Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Internal Medicine 177(2), 195–205. DOI 10.1001/jamainternmed.2016.7674 (Bericht der University of Manchester)",
+    url: "https://www.manchester.ac.uk/about/news/new-research-suggests-doctors-burnout-should-be-treated-as-organisation-wide-problem/",
+  },
+  {
+    id: "arbschg-1",
+    short: "§ 1 ArbSchG",
+    label: "§ 1 Arbeitsschutzgesetz: Zielsetzung und Anwendungsbereich",
+    url: "https://www.gesetze-im-internet.de/arbschg/__1.html",
+  },
+  {
+    id: "arbschg-2",
+    short: "§ 2 ArbSchG",
+    label: "§ 2 Arbeitsschutzgesetz: Begriffsbestimmungen",
+    url: "https://www.gesetze-im-internet.de/arbschg/__2.html",
+  },
+  {
+    id: "arbschg-5",
+    short: "§ 5 ArbSchG",
+    label: "§ 5 Arbeitsschutzgesetz: Beurteilung der Arbeitsbedingungen",
+    url: "https://www.gesetze-im-internet.de/arbschg/__5.html",
+  },
+  {
+    id: "arbschg-16",
+    short: "§ 16 ArbSchG",
+    label: "§ 16 Arbeitsschutzgesetz: Besondere Unterstützungspflichten",
+    url: "https://www.gesetze-im-internet.de/arbschg/__16.html",
+  },
+  {
+    id: "arbschg-17",
+    short: "§ 17 ArbSchG",
+    label: "§ 17 Arbeitsschutzgesetz: Rechte der Beschäftigten",
+    url: "https://www.gesetze-im-internet.de/arbschg/__17.html",
+  },
+  {
+    id: "arbmedvv-5a",
+    short: "§ 5a ArbMedVV",
+    label: "§ 5a Verordnung zur arbeitsmedizinischen Vorsorge: Wunschvorsorge",
+    url: "https://www.gesetze-im-internet.de/arbmedvv/__5a.html",
+  },
+  {
+    id: "sgb9-167",
+    short: "§ 167 SGB IX",
+    label: "§ 167 Neuntes Buch Sozialgesetzbuch: Prävention",
+    url: "https://www.gesetze-im-internet.de/sgb_9_2018/__167.html",
+  },
+  {
+    id: "sgb5-20",
+    short: "§ 20 SGB V",
+    label: "§ 20 Fünftes Buch Sozialgesetzbuch: Primäre Prävention und Gesundheitsförderung",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+  },
+  {
+    id: "vbg-erreichbarkeit",
+    short: "VBG, Erreichbarkeit",
+    label:
+      "VBG – Ihre gesetzliche Unfallversicherung (2019): Erweiterte Erreichbarkeit – Gut gestaltet im Betrieb (PDF, Seite 24: Maßnahmen im Team)",
+    url: "https://www.vbg.de/cms/_Resources/Persistent/9/9/1/9/9919fe98f88dda8b01f1a120c6c920b5e79d1b2f/VBG-Fachwissen_Erreichbarkeit.pdf",
+  },
+  {
+    id: "dguv-erholungszeiten",
+    short: "DGUV, Erholungszeiten",
+    label:
+      "Deutsche Gesetzliche Unfallversicherung, Sachgebiet Psyche und Gesundheit in der Arbeitswelt: Erholungszeiten",
+    url: "https://www.dguv.de/fb-gesundheitimbetrieb/sachgebiete/sg-psyche/erfahrungsschatz/arbeitszeit/erholungszeiten/index.jsp",
+  },
+  {
+    id: "spektrum-bett",
+    short: "Spektrum, Zubettgehen",
+    label:
+      "Spektrum der Wissenschaft: Bedtime Procrastination: Immer zu spät ins Bett",
+    url: "https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579",
+  },
+  {
+    id: "cleveland-bett",
+    short: "Cleveland Clinic",
+    label:
+      "Cleveland Clinic: Choosing Me-Time Over Sleep? Here’s What To Do About Revenge Bedtime Procrastination",
+    url: "https://health.clevelandclinic.org/revenge-bedtime-procrastination",
+  },
+  {
+    id: "gvat-erholung",
+    short: "Gesundheit.gv.at, Erholung",
+    label:
+      "Öffentliches Gesundheitsportal Österreichs: Erholung im Alltag & Urlaub",
+    url: "https://www.gesundheit.gv.at/leben/stress/urlaub.html",
+  },
+  {
+    id: "tk-zeitmanagement",
+    short: "TK, Zeitmanagement",
+    label:
+      "Techniker Krankenkasse: Weniger Stress durch Zeitmanagement",
+    url: "https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194",
+  },
+  {
+    id: "bpr-ueberlastung",
+    short: "Personalrat, Überlastungsanzeige",
+    label:
+      "BPR a.i.V. Trier, Personalvertretung in Rheinland-Pfalz (2022): Themenheft 6: Überlastungsanzeige (PDF, Teil C: Inhalte)",
+    url: "https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf",
+  },
 ];
 
 /** Cited with their DOI as text: no freely readable page could be checked for them. */
@@ -729,6 +990,24 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     label:
       "Kim, S., Park, Y. & Niu, Q. (2017): Micro-break activities at work to recover from daily work demands. Journal of Organizational Behavior 38(1), 28–44. DOI 10.1002/job.2109",
   },
+  {
+    id: "masicampo-2011",
+    short: "Masicampo & Baumeister 2011",
+    label:
+      "Masicampo, E. J. & Baumeister, R. F. (2011): Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology 101(4), 667–683. DOI 10.1037/a0024192",
+  },
+  {
+    id: "nauts-2019",
+    short: "Nauts 2019",
+    label:
+      "Nauts, S. et al. (2019): The Explanations People Give for Going to Bed Late: A Qualitative Study of the Varieties of Bedtime Procrastination. Behavioral Sleep Medicine 17(6), 753–762. DOI 10.1080/15402002.2018.1491850",
+  },
+  {
+    id: "lally-2010",
+    short: "Lally 2010",
+    label:
+      "Lally, P. et al. (2010): How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6), 998–1009. DOI 10.1002/ejsp.674",
+  },
 ];
 
 /** `[term, definition]`, alphabetical. */
@@ -750,6 +1029,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Beschwerden werden nach körperlicher oder geistiger Anstrengung länger anhaltend schlechter. Das gehört ärztlich abgeklärt.",
   ],
   [
+    "Betriebliches Eingliederungsmanagement",
+    "Wer innerhalb eines Jahres länger als sechs Wochen arbeitsunfähig war, klärt mit dem Arbeitgeber, was hilft. Das geht nur mit eigener Zustimmung (§ 167 Abs. 2 SGB IX).",
+  ],
+  [
     "Computerspielstörung",
     "Krankheitsbild der WHO: Kontrollverlust, Vorrang des Spielens und Weitermachen trotz Schäden, mit erheblicher Beeinträchtigung, in der Regel über mindestens zwölf Monate.",
   ],
@@ -768,6 +1051,18 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Erster Handgriff",
     "Eine sichtbare Handlung von wenigen Minuten, mit der eine größere Aufgabe beginnt.",
+  ],
+  [
+    "Gefährdungsbeurteilung",
+    "Prüfung des Arbeitgebers, was an der Arbeit gefährlich oder krank machend ist. Psychische Belastungen gehören dazu (§ 5 ArbSchG).",
+  ],
+  [
+    "Grübeln",
+    "Dieselben Gedanken kehren immer wieder, ohne dass ein nächster Schritt herauskommt.",
+  ],
+  [
+    "Kleine Fassung",
+    "Sehr kurze Form einer Gewohnheit für schlechte Tage. Der Auslöser bleibt derselbe.",
   ],
   [
     "Könnenserlebnis",
@@ -794,8 +1089,20 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Im Voraus festgelegte Unterbrechung der Arbeit nach § 4 Arbeitszeitgesetz. Sie zählt nicht zur Arbeitszeit.",
   ],
   [
+    "Ruhezeit",
+    "Zeit zwischen dem Ende der täglichen Arbeitszeit und dem nächsten Arbeitsbeginn, in der Regel mindestens elf Stunden (§ 5 ArbZG). Der Arbeitsweg gehört grundsätzlich dazu.",
+  ],
+  [
     "Schläfrigkeit",
     "Der Drang einzuschlafen. Sie ist etwas anderes als Ermüdung nach Anstrengung.",
+  ],
+  [
+    "Schlafstörung (Insomnie)",
+    "Schlechter Schlaf in mindestens drei Nächten pro Woche über mehr als einen Monat, unter dem die Lebensqualität leidet.",
+  ],
+  [
+    "Sekundenschlaf",
+    "Kurzes, ungewolltes Einnicken. Am Steuer lebensgefährlich.",
   ],
   [
     "Selbstbestimmung",
@@ -808,5 +1115,9 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Wenn-Dann-Plan",
     "Vorsatz, der einen Auslöser fest mit einer Handlung verbindet: „Wenn X eintritt, dann tue ich Y.“",
+  ],
+  [
+    "Wunschvorsorge",
+    "Arbeitsmedizinische Vorsorge, die der Arbeitgeber auf Wunsch der Beschäftigten in der Regel ermöglichen muss (§ 5a ArbMedVV).",
   ],
 ];

@@ -1,5 +1,13 @@
 export type Level = 1 | 2;
-export type LabKind = "recovery-model" | "help-guide" | "start-friction" | "if-then-plan" | "media-friction" | "recovery-mix";
+export type LabKind =
+  | "recovery-model"
+  | "help-guide"
+  | "start-friction"
+  | "if-then-plan"
+  | "media-friction"
+  | "recovery-mix"
+  | "rest-planner"
+  | "load-balance";
 export type IconName =
   | "compass"
   | "check"
@@ -15,7 +23,9 @@ export type IconName =
   | "moon"
   | "play"
   | "phone"
-  | "leaf";
+  | "leaf"
+  | "door"
+  | "scale";
 
 export interface Stage {
   readonly lb: 1 | 2 | 3 | 4 | 5 | 6;
@@ -70,8 +80,8 @@ export interface StudyRef {
   readonly label: string;
 }
 
-/** The three answers to "Wie sicher ist das?" (concept, section 5.3). */
-export type EvidenceKind = "experiment" | "association" | "recommendation";
+/** The answers to "Wie sicher ist das?": the three of the concept (section 5.3) and "law" for statutes and rulings. */
+export type EvidenceKind = "experiment" | "association" | "recommendation" | "law";
 
 /** One core claim of a paragraph, with its kind of evidence and at least one linked source. */
 export interface Claim {

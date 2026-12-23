@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:traegheit-besiegen",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Trägheit besiegen & echte Erholung (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: Erholungsparadox, Arten von Müdigkeit, Umgebung statt Willenskraft, Warnzeichen und Hilfe, Aufschieben verstehen, erster Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit und Puffer, Medien als Erholung oder Flucht, Serien und Spiele, Handy, Alkohol und Schlaf, vier Erholungserfahrungen, Pausen, Bewegung und Natur, Menschen und Hobby. 64 Karten in 16 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 6: Erholungsparadox, Arten von Müdigkeit, Umgebung statt Willenskraft, Warnzeichen und Hilfe, Aufschieben verstehen, erster Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit und Puffer, Medien als Erholung oder Flucht, Serien und Spiele, Handy, Alkohol und Schlaf, vier Erholungserfahrungen, Pausen, Bewegung und Natur, Menschen und Hobby, Feierabend und Ruhezeit, offene Aufgaben und Grübeln, spätes Zubettgehen und Müdigkeit am Steuer, Gewohnheiten für schlechte Tage, Wochenplan und Neustart, Rechte bei zu hoher Belastung. 88 Karten in 22 Atomen.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-22T20:00:00Z",
+  "published_at": "2026-12-22T21:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/traegheit-besiegen/",
       "checked": "2026-12-22",
-      "label": "ZAM Academy · Trägheit besiegen & echte Erholung (LB 1 bis LB 4)"
+      "label": "ZAM Academy · Trägheit besiegen & echte Erholung (LB 1 bis LB 6)"
     },
     {
       "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/",
@@ -311,6 +311,181 @@
       "uri": "https://anderson-review.ucla.edu/too-much-free-time-blame-solitude-or-lack-of-productive-activity/",
       "checked": "2026-12-22",
       "label": "Sharif, M. A., Mogilner, C. & Hershfield, H. E. (2021): Having too little or too much time is linked to lower subjective well-being. Journal of Personality and Social Psychology 121(4), 933–947. DOI 10.1037/pspp0000391 (Zusammenfassung der UCLA Anderson Review)"
+    },
+    {
+      "uri": "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/97604",
+      "checked": "2026-12-22",
+      "label": "Thörel, E., Pauls, N. & Göritz, A. S. (2022): The association of work-related extended availability with recuperation, well-being, life domain balance and work: A meta-analysis. Organizational Psychology Review 12(4), 387–427. DOI 10.1177/20413866221116309"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__2.html",
+      "checked": "2026-12-22",
+      "label": "§ 2 Arbeitszeitgesetz: Begriffsbestimmungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__5.html",
+      "checked": "2026-12-22",
+      "label": "§ 5 Arbeitszeitgesetz: Ruhezeit"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__17.html",
+      "checked": "2026-12-22",
+      "label": "§ 17 Arbeitszeitgesetz: Aufsichtsbehörde"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__18.html",
+      "checked": "2026-12-22",
+      "label": "§ 18 Arbeitszeitgesetz: Nichtanwendung des Gesetzes"
+    },
+    {
+      "uri": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Regelungen-zur-Arbeitszeit/regelungen-zur-arbeitszeit.html",
+      "checked": "2026-12-22",
+      "label": "Bundesministerium für Arbeit und Soziales: Regelungen zur Arbeitszeit"
+    },
+    {
+      "uri": "https://www.komnet.nrw.de/_sitetools/dialog/42640",
+      "checked": "2026-12-22",
+      "label": "KomNet, Wissensdatenbank zum Arbeitsschutz des Landes Nordrhein-Westfalen, Dialog 42640: Gehört die Fahrzeit zur Ruhezeit?"
+    },
+    {
+      "uri": "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-349-22/",
+      "checked": "2026-12-22",
+      "label": "Bundesarbeitsgericht, Urteil vom 23. August 2023, 5 AZR 349/22"
+    },
+    {
+      "uri": "https://www.bps.org.uk/research-digest/heres-simple-way-improve-your-worklife-boundaries",
+      "checked": "2026-12-22",
+      "label": "Smit, B. W. (2016): Successfully leaving work at work: The self-regulatory underpinnings of psychological detachment. Journal of Occupational and Organizational Psychology 89(3), 493–514. DOI 10.1111/joop.12137 (Zusammenfassung der British Psychological Society)"
+    },
+    {
+      "uri": "https://www.aerzteblatt.de/news/gruebeln-ueber-berufliche-aufgaben-verursacht-schlafprobleme-f2b63af0-5890-491d-b3ea-b8bc1023c5e5",
+      "checked": "2026-12-22",
+      "label": "Syrek, C. J. et al. (2017): Zeigarnik’s sleepless nights: How unfinished tasks at the end of the week impair employee sleep on the weekend through rumination. Journal of Occupational Health Psychology 22(2), 225–238. DOI 10.1037/ocp0000031 (Bericht des Deutschen Ärzteblatts)"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html",
+      "checked": "2026-12-22",
+      "label": "IQWiG, gesundheitsinformation.de: Schlafprobleme und Schlafstörungen (Insomnie)"
+    },
+    {
+      "uri": "https://www.ehps.net/ehp/index.php/contents/article/view/1935",
+      "checked": "2026-12-22",
+      "label": "Nauts, S. et al. (2016): A typology of bedtime procrastinators. European Health Psychologist 18 (Supplement), Kurzfassung eines Vortrags"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879815/",
+      "checked": "2026-12-22",
+      "label": "Schmidt, L. I., Steenbock, L. M. & Sieverding, M. (2023): Improving Sleep Among Teachers: an Implementation-Intention Intervention. International Journal of Behavioral Medicine 30, 49–61. DOI 10.1007/s12529-022-10069-7"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492430/",
+      "checked": "2026-12-22",
+      "label": "Schmidt, L. I. et al. (2023): Effects of mental contrasting on sleep and associations with stress: A randomized controlled trial. Journal of Health Psychology 28, 1057–1071. DOI 10.1177/13591053231159168"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stgb/__315c.html",
+      "checked": "2026-12-22",
+      "label": "§ 315c Strafgesetzbuch: Gefährdung des Straßenverkehrs"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "checked": "2026-12-22",
+      "label": "Singh, B. et al. (2024): Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare 12(23), 2488. DOI 10.3390/healthcare12232488"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+      "checked": "2026-12-22",
+      "label": "Gardner, B., Lally, P. & Wardle, J. (2012): Making health habitual: the psychology of ‘habit-formation’ and general practice. British Journal of General Practice 62(605), 664–666. DOI 10.3399/bjgp12X659466"
+    },
+    {
+      "uri": "https://digitalcommons.usf.edu/psy_facpub/729/",
+      "checked": "2026-12-22",
+      "label": "Fritz, C. et al. (2010): The weekend matters: Relationships between stress recovery and affective experiences. Journal of Organizational Behavior 31(8), 1137–1162. DOI 10.1002/job.672"
+    },
+    {
+      "uri": "https://news.uga.edu/vacations-are-good-for-employees/",
+      "checked": "2026-12-22",
+      "label": "Grant, R. S., Buchanan, B. E. & Shockley, K. M. (2025): I need a vacation: A meta-analysis of vacation and employee well-being. Journal of Applied Psychology 110(7), 887–905. DOI 10.1037/apl0001262 (Bericht der University of Georgia)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/burlg/__3.html",
+      "checked": "2026-12-22",
+      "label": "§ 3 Bundesurlaubsgesetz: Dauer des Urlaubs"
+    },
+    {
+      "uri": "https://anderson-review.ucla.edu/milestones/",
+      "checked": "2026-12-22",
+      "label": "Dai, H., Milkman, K. L. & Riis, J. (2014): The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10), 2563–2582. DOI 10.1287/mnsc.2014.1901 (Zusammenfassung der UCLA Anderson Review)"
+    },
+    {
+      "uri": "https://www.manchester.ac.uk/about/news/new-research-suggests-doctors-burnout-should-be-treated-as-organisation-wide-problem/",
+      "checked": "2026-12-22",
+      "label": "Panagioti, M. et al. (2017): Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Internal Medicine 177(2), 195–205. DOI 10.1001/jamainternmed.2016.7674 (Bericht der University of Manchester)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__1.html",
+      "checked": "2026-12-22",
+      "label": "§ 1 Arbeitsschutzgesetz: Zielsetzung und Anwendungsbereich"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__2.html",
+      "checked": "2026-12-22",
+      "label": "§ 2 Arbeitsschutzgesetz: Begriffsbestimmungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__5.html",
+      "checked": "2026-12-22",
+      "label": "§ 5 Arbeitsschutzgesetz: Beurteilung der Arbeitsbedingungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__16.html",
+      "checked": "2026-12-22",
+      "label": "§ 16 Arbeitsschutzgesetz: Besondere Unterstützungspflichten"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbschg/__17.html",
+      "checked": "2026-12-22",
+      "label": "§ 17 Arbeitsschutzgesetz: Rechte der Beschäftigten"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbmedvv/__5a.html",
+      "checked": "2026-12-22",
+      "label": "§ 5a Verordnung zur arbeitsmedizinischen Vorsorge: Wunschvorsorge"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_9_2018/__167.html",
+      "checked": "2026-12-22",
+      "label": "§ 167 Neuntes Buch Sozialgesetzbuch: Prävention"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "checked": "2026-12-22",
+      "label": "§ 20 Fünftes Buch Sozialgesetzbuch: Primäre Prävention und Gesundheitsförderung"
+    },
+    {
+      "uri": "https://www.spektrum.de/news/bedtime-procrastination-immer-zu-spaet-ins-bett/2026579",
+      "checked": "2026-12-23",
+      "label": "Spektrum der Wissenschaft: Bedtime Procrastination: Immer zu spät ins Bett"
+    },
+    {
+      "uri": "https://health.clevelandclinic.org/revenge-bedtime-procrastination",
+      "checked": "2026-12-23",
+      "label": "Cleveland Clinic: Choosing Me-Time Over Sleep? Here’s What To Do About Revenge Bedtime Procrastination"
+    },
+    {
+      "uri": "https://www.gesundheit.gv.at/leben/stress/urlaub.html",
+      "checked": "2026-12-23",
+      "label": "Öffentliches Gesundheitsportal Österreichs: Erholung im Alltag & Urlaub"
+    },
+    {
+      "uri": "https://www.tk.de/techniker/gesundheit-foerdern/stress-entspannung/balance-im-job/stress-vermeiden-zeitmanagement-in-beruf-und-studium-2007194",
+      "checked": "2026-12-23",
+      "label": "Techniker Krankenkasse: Weniger Stress durch Zeitmanagement"
+    },
+    {
+      "uri": "https://www.bpr.rlp.de/Internet/global/themen.nsf/b81d6f06b181d7e7c1256e920051ac19/557E868ACEE3891BC12588B60040EE16/$FILE/2022_09_01_%C3%9Cberlastungsanzeige.pdf",
+      "checked": "2026-12-23",
+      "label": "BPR a.i.V. Trier, Personalvertretung in Rheinland-Pfalz (2022): Themenheft 6: Überlastungsanzeige (PDF, Teil C: Inhalte)"
     }
   ],
   "atoms": [
@@ -2432,6 +2607,816 @@
             {
               "text": "Keinen Unterschied; offen bleibt, ob es bei Jüngeren anders aussieht.",
               "reason": "Es zeigte sich ein kleiner Unterschied beim Wohlbefinden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GBG382CAPY6P5WW7KW",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GBG382CAPY6P5WW7KW",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-feierabend-uebergang",
+      "title": "Feierabend, Erreichbarkeit und Ruhezeit",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Der Übergang in den Abend ist einer der drei Ansatzpunkte im Kreislauf."
+        },
+        {
+          "atom_id": "01MAFP35MEVN05SE1P2MVQB1G8",
+          "rationale": "Die Ruhepause während der Arbeit ist bekannt; die Ruhezeit zwischen zwei Arbeitstagen kommt dazu."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-5",
+          "topic_title": "Feierabend & Abend"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GB03G68CK1WP4839WG",
+          "slug": "tb-feierabend-elf-stunden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie viel Ruhezeit liegt nach dem Arbeitszeitgesetz in der Regel zwischen zwei Arbeitstagen?",
+          "concept": "Mindestens elf Stunden ohne Unterbrechung.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
+          "materiality": "material",
+          "sample_solution": "Sie beginnt mit dem Ende der täglichen Arbeitszeit. In einigen Bereichen sind Ausnahmen mit Ausgleich möglich (§ 5 ArbZG).",
+          "choice_distractors": [
+            {
+              "text": "Mindestens acht Stunden ohne Unterbrechung.",
+              "reason": "Acht Stunden sind die Grenze für die werktägliche Arbeitszeit, nicht die Ruhezeit."
+            },
+            {
+              "text": "Mindestens zwölf Stunden, auch in zwei Teilen.",
+              "reason": "Die Ruhezeit ist ununterbrochen, und zwölf Stunden sind nur beim Ausgleich nötig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens elf Stunden ohne Unterbrechung.",
+              "Mindestens neun Stunden, auch in zwei Teilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GB331WH0WE1XKBA6QV",
+          "slug": "tb-feierabend-heimweg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Gehört der Heimweg von der Arbeit zur gesetzlichen Ruhezeit?",
+          "concept": "Ja, grundsätzlich schon; zu Hause bleibt also weniger übrig.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
+          "materiality": "material",
+          "sample_solution": "Bei elf Stunden Ruhezeit und zweimal 45 Minuten Weg bleiben neuneinhalb Stunden.",
+          "choice_distractors": [
+            {
+              "text": "Nein, grundsätzlich nicht; der Arbeitgeber legt die Wegzeit obendrauf.",
+              "reason": "Der Arbeitsweg gehört grundsätzlich zur Ruhezeit und wird nicht zusätzlich gewährt."
+            },
+            {
+              "text": "Ja, aber nur die erste Stunde; längere Wege kommen noch dazu.",
+              "reason": "Eine solche Grenze von einer Stunde gibt es im Gesetz nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ja, grundsätzlich schon; zu Hause bleibt also weniger übrig.",
+              "Nein, grundsätzlich nicht; sie beginnt erst an der Haustür."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBTF0539BP1H657TC8",
+          "slug": "tb-feierabend-ausgleich",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Ein Dienstplan in der Pflege kürzt die Ruhezeit auf zehn Stunden. Was verlangt § 5 des Arbeitszeitgesetzes dafür?",
+          "concept": "Einen Ausgleich durch eine andere Ruhezeit von mindestens zwölf Stunden.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
+          "materiality": "material",
+          "sample_solution": "Der Ausgleich kommt innerhalb eines Kalendermonats oder von vier Wochen (§ 5 Abs. 2 ArbZG). Das gilt auch in Gaststätten, im Verkehr und in einigen anderen Bereichen. Für Tarifverträge und Rufbereitschaft gibt es eigene Regeln.",
+          "choice_distractors": [
+            {
+              "text": "Eine schriftliche Zustimmung aller Beschäftigten, die davon betroffen sind.",
+              "reason": "Eine Zustimmung ersetzt den Ausgleich nicht."
+            },
+            {
+              "text": "Einen nächsten Dienst, der eine Stunde früher endet als im Plan vorgesehen.",
+              "reason": "Ausgeglichen wird mit längerer Ruhezeit, nicht mit einem kürzeren Dienst."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GBX6AX9S7Z8ZN14BB5",
+          "slug": "tb-feierabend-erreichbar",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Ein Team will abends nicht mehr ständig erreichbar sein. Welche drei Fragen klärt es?",
+          "concept": "Was ist dringend, auf welchem Weg kommt es und wer ist zuständig?",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=feierabend-uebergang",
+          "materiality": "material",
+          "sample_solution": "Alles andere wartet bis zum nächsten Arbeitstag. Mehr Erreichbarkeit in der Freizeit geht im Schnitt mit schlechterer Erholung einher.",
+          "choice_distractors": [
+            {
+              "text": "Wer antwortet am schnellsten, wie oft und wer bekommt dafür Lob?",
+              "reason": "Das belohnt gerade die ständige Erreichbarkeit."
+            },
+            {
+              "text": "Wie viele Mails kommen, wie lang sind sie und wer liest sie zuerst?",
+              "reason": "Die Menge sagt nichts darüber, was dringend ist und wer zuständig ist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GB2B0SK4T2KXC7CZHJ",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GB2B0SK4T2KXC7CZHJ",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-offene-aufgaben-gruebeln",
+      "title": "Offenes parken, Grübeln unterbrechen",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=offene-aufgaben-gruebeln",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG16YY4C6080V34NCTK",
+          "rationale": "Ein geparkter Gedanke ist ein kleiner Plan mit Zeitpunkt und Handgriff."
+        },
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Gedanken, die weiterkreisen, halten den Kreislauf aus Belastung und schlechtem Schlaf in Gang."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-5",
+          "topic_title": "Feierabend & Abend"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GB02S8S1J76YNS5JYT",
+          "slug": "tb-parken-zettel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Offene Sachen kreisen am Abend im Kopf. Was schreibst du zu jeder auf?",
+          "concept": "Den nächsten Handgriff und einen Zeitpunkt dafür.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=offene-aufgaben-gruebeln",
+          "materiality": "material",
+          "sample_solution": "„Waschmaschine“ kreist weiter. „Samstag um 10 Uhr den Kundendienst anrufen“ ist geparkt.",
+          "choice_distractors": [
+            {
+              "text": "Den Grund für den Ärger und wer schuld daran ist.",
+              "reason": "Ein Schuldiger ist kein nächster Schritt."
+            },
+            {
+              "text": "Das fertige Ergebnis und wie gut es werden soll.",
+              "reason": "Das Ergebnis sagt nicht, womit und wann es weitergeht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den nächsten Handgriff und einen Zeitpunkt dafür.",
+              "Das große Ziel und warum es dir wichtig ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBQAFD7H23KGQSP8SW",
+          "slug": "tb-parken-gruebeln",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erkennst du Grübeln im Unterschied zum Lösen eines Problems?",
+          "concept": "Die Gedanken kreisen, ohne dass ein nächster Schritt herauskommt.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=offene-aufgaben-gruebeln",
+          "materiality": "material",
+          "sample_solution": "Beim Lösen findest du irgendwann einen Schritt. Beim Grübeln kehren dieselben Sätze wieder, etwa „Warum passiert das immer mir?“.",
+          "choice_distractors": [
+            {
+              "text": "Die Gedanken drehen sich um die Arbeit statt um Familie und Freunde.",
+              "reason": "Grübeln kann sich um alles drehen, auch um Privates."
+            },
+            {
+              "text": "Die Gedanken sind unangenehm, führen aber zu einer Entscheidung.",
+              "reason": "Wer entscheidet, hat einen nächsten Schritt gefunden und löst."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gedanken kreisen, ohne dass ein nächster Schritt herauskommt.",
+              "Die Gedanken kommen erst am Abend, wenn alles erledigt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GB8F6HTKTKJT91C3GM",
+          "slug": "tb-parken-versuch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Unfertige Vorhaben störten in Versuchen beim Lesen. Wodurch verschwand die Störung, obwohl nichts erledigt war?",
+          "concept": "Durch einen genauen Plan für das Vorhaben.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=offene-aufgaben-gruebeln",
+          "materiality": "material",
+          "sample_solution": "Die Sache muss am Abend also nicht fertig werden. Es genügt festzulegen, wie und wann es weitergeht.",
+          "choice_distractors": [
+            {
+              "text": "Durch den festen Vorsatz, nicht daran zu denken.",
+              "reason": "Damit bleibt die Sache offen. Geholfen hat der Plan."
+            },
+            {
+              "text": "Durch eine Belohnung für das ruhige Lesen.",
+              "reason": "Eine Belohnung war nicht der Grund, sondern der Plan."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GBXJX9DHY02CFGQ7DN",
+          "slug": "tb-parken-schlaf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Art, am Wochenende über die Arbeit nachzudenken, ging bei Beschäftigten mit schlechterem Schlaf einher?",
+          "concept": "Sorgenvolles Grübeln; das Nachdenken über Lösungen dagegen nicht.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=offene-aufgaben-gruebeln",
+          "materiality": "material",
+          "sample_solution": "59 Beschäftigte antworteten zwölf Wochen lang. Es ist ein beobachteter Zusammenhang, kein Beweis für eine Ursache.",
+          "choice_distractors": [
+            {
+              "text": "Jedes Nachdenken; auch gute Ideen für die Woche hielten gleich stark wach.",
+              "reason": "Beim Nachdenken über Lösungen zeigte sich das nicht."
+            },
+            {
+              "text": "Das Suchen nach Lösungen; Sorgen allein machten dagegen keinen Unterschied.",
+              "reason": "Es war umgekehrt: Die Sorgen hingen mit dem Schlaf zusammen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GB0ACZ4E7MBR608WND",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GB0ACZ4E7MBR608WND",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-zubettgehen-sekundenschlaf",
+      "title": "Spätes Zubettgehen und Müdigkeit am Steuer",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG18AY46P40N5A1Q2KF",
+          "rationale": "Die Regel, bei Schläfrigkeit sofort sicher anzuhalten, ist schon bekannt."
+        },
+        {
+          "atom_id": "01MAFP35MEQZJ825MRPDGSBGS2",
+          "rationale": "Der Wecker fürs Aufhören ist ein Schlusspunkt, der vor dem Anfang feststeht."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-5",
+          "topic_title": "Feierabend & Abend"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GBX4QVSPSHPD4WATBV",
+          "slug": "tb-bett-eigene-zeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Jemand bleibt lange auf, weil der ganze Tag den anderen gehörte. Was hilft eher als ein strenger Wecker?",
+          "concept": "Eigene Zeit, die schon früher am Abend eingeplant ist.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
+          "materiality": "material",
+          "sample_solution": "Der Wecker nähme nur weg, was am Tag gefehlt hat. Schon eine halbe Stunde am frühen Abend kann das Aufhören erleichtern.",
+          "choice_distractors": [
+            {
+              "text": "Das Versprechen, ab morgen endlich disziplinierter zu sein.",
+              "reason": "Mehr Disziplin gibt die fehlende eigene Zeit nicht zurück."
+            },
+            {
+              "text": "Eine Liste mit allen Nachteilen, die am Bett hängt.",
+              "reason": "Die Nachteile sind meist bekannt. Es fehlt eigene Zeit."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eigene Zeit, die schon früher am Abend eingeplant ist.",
+              "Ein zweiter Wecker, der zehn Minuten später klingelt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBFPZGTR9QPJM307BS",
+          "slug": "tb-bett-vor-der-fahrt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Nach einer kurzen Nacht und einem langen Dienst bist du todmüde. Wie kommst du sicher nach Hause?",
+          "concept": "Nicht selbst fahren, sondern Bus, Taxi oder Mitfahrt nehmen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
+          "materiality": "material",
+          "sample_solution": "Du kannst dich auch abholen lassen oder vorher schlafen. Am sichersten entscheidest du, bevor du am Steuer sitzt.",
+          "choice_distractors": [
+            {
+              "text": "Selbst fahren, aber nur auf kurzen und bekannten Strecken.",
+              "reason": "Einnicken kannst du auch auf dem kurzen Heimweg."
+            },
+            {
+              "text": "Zügig losfahren, bevor die Müdigkeit noch größer wird.",
+              "reason": "Zu müde bist du jetzt schon, also gilt das ab dem ersten Meter."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nicht selbst fahren, sondern Bus, Taxi oder Mitfahrt nehmen.",
+              "Selbst fahren und erst anhalten, wenn die Augen zufallen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBB9FVTVCSFPNDJ2RR",
+          "slug": "tb-bett-drei-muster",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Forschende sprachen mit Menschen, die später ins Bett gehen als gewollt. Welche drei Muster fanden sie?",
+          "concept": "Zeit für sich nehmen, die Zeit vergessen und auf den Schlaf warten.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
+          "materiality": "material",
+          "sample_solution": "Jedes Muster braucht etwas anderes: eigene Zeit am früheren Abend, einen Wecker vor dem Anfang oder ärztlichen Rat bei anhaltend schlechtem Schlaf.",
+          "choice_distractors": [
+            {
+              "text": "Zu viel Kaffee trinken, sich zu wenig bewegen und spät zu Abend essen.",
+              "reason": "Das kann den Schlaf stören, war aber nicht das Ergebnis der Gespräche."
+            },
+            {
+              "text": "Sich am Tag langweilen, abends streiten und nachts Lärm hören.",
+              "reason": "Solche Gründe beschreiben die drei Muster nicht."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GBZR5GRGRDYXNW91ZA",
+          "slug": "tb-bett-schlafstoerung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie oft und wie lange muss der Schlaf schlecht sein, damit man von einer Schlafstörung spricht?",
+          "concept": "In mindestens drei Nächten pro Woche und länger als einen Monat.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=zubettgehen-sekundenschlaf",
+          "materiality": "material",
+          "sample_solution": "Dazu gehört, dass die Lebensqualität leidet. Dann ist die Hausarztpraxis die richtige Adresse.",
+          "choice_distractors": [
+            {
+              "text": "In mindestens einer Nacht pro Woche und länger als ein ganzes Jahr.",
+              "reason": "Eine schlechte Nacht pro Woche genügt dafür nicht."
+            },
+            {
+              "text": "In jeder Nacht der Woche und länger als ein halbes Jahr.",
+              "reason": "Schon drei Nächte pro Woche über mehr als einen Monat zählen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GB3C7JZZKF4N901Z44",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GB3C7JZZKF4N901Z44",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-gewohnheiten-schlechte-tage",
+      "title": "Erholungsgewohnheit mit kleiner Fassung",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG16YY4C6080V34NCTK",
+          "rationale": "Eine Gewohnheit beginnt als Plan mit einem gut erkennbaren Auslöser."
+        },
+        {
+          "atom_id": "01MAFG5FG16Q51VTQTQCBNE819",
+          "rationale": "Die kleine Fassung hat dieselben Merkmale wie ein guter erster Handgriff."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-6",
+          "topic_title": "Stabil bleiben & Belastung senken"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GBJS49X1NAGNZ286D2",
+          "slug": "tb-tage-kopfweh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Nach dem Abendessen gehst du sonst um den Block. Heute hast du Kopfweh. Wie hältst du an der Gewohnheit fest?",
+          "concept": "Nach dem Essen zwei Minuten vor die Tür gehen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
+          "materiality": "material",
+          "sample_solution": "Der Auslöser bleibt, nur die Handlung wird kleiner. So bleibt der Moment am Abend erhalten.",
+          "choice_distractors": [
+            {
+              "text": "Heute ausruhen und morgen doppelt so weit gehen.",
+              "reason": "Nachholen macht die Hürde am nächsten Tag nur höher."
+            },
+            {
+              "text": "Pausieren, bis du wieder voller Energie bist.",
+              "reason": "Dann hängt die Gewohnheit an der Laune statt am Auslöser."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach dem Essen zwei Minuten vor die Tür gehen.",
+              "Trotz Kopfweh die ganze gewohnte Runde gehen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GB1GVP4VR2NM2GDJ23",
+          "slug": "tb-tage-schichtdienst",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Jemand arbeitet im Schichtdienst. Welcher Auslöser eignet sich für eine kleine Erholung nach der Arbeit?",
+          "concept": "Das Heimkommen, denn es passiert nach jedem Dienst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
+          "materiality": "material",
+          "sample_solution": "Eine feste Uhrzeit passt nicht zu wechselnden Diensten. Gut ist etwas, das ohnehin jedes Mal geschieht.",
+          "choice_distractors": [
+            {
+              "text": "Die gute Laune, denn dann fällt es besonders leicht.",
+              "reason": "Gute Laune kommt nicht verlässlich nach jedem Dienst."
+            },
+            {
+              "text": "Der freie Samstag, denn dann ist am meisten Zeit.",
+              "reason": "Im Schichtdienst ist der Samstag oft gar nicht frei."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Heimkommen, denn es passiert nach jedem Dienst.",
+              "Die Uhrzeit, denn acht Uhr abends ist jeden Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBNQVAVGZ2TF144THF",
+          "slug": "tb-tage-rueckfall",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Seit einer Weile laufen abends wieder nur Videos. Welche drei Ursachen prüfst du, statt dir Vorwürfe zu machen?",
+          "concept": "Fehlte der Auslöser, war die Handlung zu groß oder die Last zu hoch?",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
+          "materiality": "material",
+          "sample_solution": "Ändere danach genau eine Sache und steig beim nächsten Auslöser klein wieder ein.",
+          "choice_distractors": [
+            {
+              "text": "Fehlte die Disziplin, war der Wille zu schwach oder das Ziel zu klein?",
+              "reason": "Das sucht die Schuld bei dir und sagt nicht, was du ändern kannst."
+            },
+            {
+              "text": "Fehlte das Geld, war das Wetter zu schlecht oder der Feierabend zu kurz?",
+              "reason": "Daran kannst du meist wenig ändern. Auslöser, Größe und Last kannst du angehen."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GBMW5JH67RHBR513SP",
+          "slug": "tb-tage-vorher-festlegen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum legst du die kleine Fassung einer Gewohnheit schon fest, bevor ein schlechter Tag kommt?",
+          "concept": "Weil du dann am schlechten Tag nicht neu verhandeln musst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=gewohnheiten-schlechte-tage",
+          "materiality": "material",
+          "sample_solution": "Beispiel: An normalen Tagen 20 Minuten um den Block, an schlechten zwei Minuten vor die Haustür. Der Auslöser ist an beiden Tagen derselbe.",
+          "choice_distractors": [
+            {
+              "text": "Weil die normale Fassung dadurch mit der Zeit überflüssig wird.",
+              "reason": "Die kleine Fassung ist für Ausnahmen da, an normalen Tagen bleibt die normale."
+            },
+            {
+              "text": "Weil sich ausgefallene Tage damit am Wochenende nachholen lassen.",
+              "reason": "Nachgeholt wird nichts, es geht beim nächsten Auslöser weiter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GBRYYBF8Q47KJ7233G",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GBRYYBF8Q47KJ7233G",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-wochenrhythmus-neustart",
+      "title": "Wochenplan mit Erholung, Puffer und Neustart",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG11DCB3DZQYGTRJTJA",
+          "rationale": "Der Puffer ist aus der Zeitplanung bekannt und wird auf die ganze Woche übertragen."
+        },
+        {
+          "atom_id": "01MAFP35ME7HQ1A10AR10ETFRD",
+          "rationale": "Wer weiß, was fehlt, kann passende Erholung in die Woche eintragen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-6",
+          "topic_title": "Stabil bleiben & Belastung senken"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GB3Y4Z7ZSFG4GPANV0",
+          "slug": "tb-woche-reihenfolge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welcher Reihenfolge trägst du Pflichten, Puffer und Erholung ein, damit die Erholung wirklich stattfindet?",
+          "concept": "Erst Erholung, dann einen Puffer, zum Schluss Pflichten.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
+          "materiality": "material",
+          "sample_solution": "Zwei kleine Zeiten, die wirklich stattfinden, sind mehr wert als sieben gute Vorsätze.",
+          "choice_distractors": [
+            {
+              "text": "Erst Pflichten, dann Erholung, zum Schluss einen Puffer.",
+              "reason": "So bekommt die Erholung nur, was die Pflichten übrig lassen."
+            },
+            {
+              "text": "Erst einen Puffer, dann Pflichten, zum Schluss Erholung.",
+              "reason": "Auch hier steht die Erholung am Ende und fällt als Erstes weg."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Erst Erholung, dann einen Puffer, zum Schluss Pflichten.",
+              "Erst Pflichten, dann einen Puffer, zum Schluss Erholung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBM6B9ADPGQEW209GM",
+          "slug": "tb-woche-verschieben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Am Mittwoch kommt etwas dazwischen, und deine eingetragene Erholung platzt. Was machst du mit ihr?",
+          "concept": "Du verschiebst sie auf einen anderen Tag der Woche.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
+          "materiality": "material",
+          "sample_solution": "Eingetragene Erholung darf wandern, zum Beispiel in den Puffer. Gestrichen wird sie nicht.",
+          "choice_distractors": [
+            {
+              "text": "Du streichst sie und planst nächste Woche strenger.",
+              "reason": "Dann fehlt die Erholung gerade in einer vollen Woche."
+            },
+            {
+              "text": "Du hebst sie dir für den nächsten Urlaub auf.",
+              "reason": "Die kleine Erholung im Alltag ersetzt ein Urlaub nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du verschiebst sie auf einen anderen Tag der Woche.",
+              "Du lässt sie ausfallen, denn Pflichten gehen vor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBAW4676YMDHBPG8W8",
+          "slug": "tb-woche-neustart",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Nach Wochen voller Scheinerholung willst du neu beginnen. Welche drei Angaben genügen für den Plan?",
+          "concept": "Ein Tag, eine Handlung und ein Hindernis, das du wegräumst.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
+          "materiality": "material",
+          "sample_solution": "Beispiel: „Am Mittwoch, wenn das Kind schläft, rufe ich Toni an, und das Tablet liegt in der Küche.“",
+          "choice_distractors": [
+            {
+              "text": "Ein großes Ziel, eine Belohnung und eine Strafe für Rückfälle.",
+              "reason": "Daraus geht nicht hervor, was du an welchem Tag tust."
+            },
+            {
+              "text": "Ein neuer Monat, ein Vorsatz und eine Liste der alten Fehler.",
+              "reason": "Auf den Monatsersten musst du nicht warten, und ein Vorsatz ist noch keine Handlung."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GBSXTMB2X8SPX62V37",
+          "slug": "tb-woche-urlaub",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie veränderte sich das Wohlbefinden in 32 Studien rund um einen Urlaub?",
+          "concept": "Es stieg deutlich und sank danach langsamer, als man früher dachte.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=wochenrhythmus-neustart",
+          "materiality": "material",
+          "sample_solution": "Erholung im Alltag bleibt trotzdem nötig. In acht Studien hingen Abschalten und Bewegung im Urlaub am engsten mit dem Wohlbefinden zusammen.",
+          "choice_distractors": [
+            {
+              "text": "Es stieg kaum und war am ersten Arbeitstag schon wieder verschwunden.",
+              "reason": "Der Anstieg war deutlich und verschwand nicht sofort."
+            },
+            {
+              "text": "Es stieg deutlich und blieb danach das ganze Jahr auf hohem Stand.",
+              "reason": "Es sank wieder, nur langsamer als früher angenommen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAFSZ2GBX4YXVWT08TJ564G3",
+      "atom_uri": "urn:zam:atom:01MAFSZ2GBX4YXVWT08TJ564G3",
+      "namespace": "zam-academy-traegheit-besiegen",
+      "slug": "tb-belastung-senken-rechte",
+      "title": "Belastung senken: Zuständigkeit und Rechte",
+      "domain": "lebensfuehrung/antrieb-erholung",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=belastung-senken-rechte",
+      "prerequisites": [
+        {
+          "atom_id": "01MAFG5FG1EAKEJ3CX3DY5QJDC",
+          "rationale": "Dass bei dauerhaft hoher Last die Belastung selbst sinken muss, ist schon bekannt."
+        },
+        {
+          "atom_id": "01MAFSZ2GBG382CAPY6P5WW7KW",
+          "rationale": "Auch bei der Ruhezeit sind Arbeitgeber, Betriebsrat und Behörde die richtigen Ansprechpartner."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "traegheit-besiegen",
+          "topic_code": "etappe-6",
+          "topic_title": "Stabil bleiben & Belastung senken"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAFSZ2GBDHTG6DMETPQGW6GD",
+          "slug": "tb-last-zustaendig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Im Betrieb fehlen seit Monaten Leute. Wer muss die Belastung zuerst senken?",
+          "concept": "Der Arbeitgeber, denn er muss Gefahren an der Quelle angehen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=belastung-senken-rechte",
+          "materiality": "material",
+          "sample_solution": "Maßnahmen, die nur bei der einzelnen Person ansetzen, kommen erst danach (§ 4 ArbSchG).",
+          "choice_distractors": [
+            {
+              "text": "Das Team, denn es kennt die Abläufe im Betrieb am besten.",
+              "reason": "Das Team darf Vorschläge machen, zuständig ist der Arbeitgeber."
+            },
+            {
+              "text": "Du selbst, denn mit mehr Entspannung wird die Last tragbar.",
+              "reason": "Entspannung senkt die Last nicht und kommt nach Maßnahmen an der Quelle."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Arbeitgeber, denn er muss Gefahren an der Quelle angehen.",
+              "Die Krankenkasse, denn sie fördert Kurse gegen Stress."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBH4CPNYYFVFW4CXN9",
+          "slug": "tb-last-beschwerde",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Dein Arbeitgeber tut zu wenig für den Gesundheitsschutz, und du hast Anhaltspunkte dafür. Welchen Weg sieht das Arbeitsschutzgesetz vor?",
+          "concept": "Zuerst beim Arbeitgeber beschweren, danach zur Behörde.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=belastung-senken-rechte",
+          "materiality": "material",
+          "sample_solution": "Zur Behörde kannst du, wenn der Arbeitgeber nicht abhilft. Nachteile dürfen dir nicht entstehen (§ 17 ArbSchG). Eine unmittelbare erhebliche Gefahr meldest du sofort.",
+          "choice_distractors": [
+            {
+              "text": "Zuerst einen Kurs machen, danach beim Arbeitgeber beschweren.",
+              "reason": "Ein Kurs ist keine Voraussetzung für eine Beschwerde."
+            },
+            {
+              "text": "Zuerst die Kollegen befragen, danach selbst kündigen.",
+              "reason": "Für eine Beschwerde musst du weder Umfragen machen noch gehen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst beim Arbeitgeber beschweren, danach zur Behörde.",
+              "Zuerst zur Behörde, danach beim Arbeitgeber beschweren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAFSZ2GBRCQW3T2RXHJTYQBG",
+          "slug": "tb-last-beurteilung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Der Arbeitgeber beurteilt in der Gefährdungsbeurteilung Unfallgefahren. Welche Art von Belastung gehört ebenfalls hinein?",
+          "concept": "Psychische Belastungen bei der Arbeit, etwa ständiger Zeitdruck.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=belastung-senken-rechte",
+          "materiality": "material",
+          "sample_solution": "Das steht in § 5 Abs. 3 ArbSchG. Beurteilt werden die Arbeitsbedingungen, nicht einzelne Personen.",
+          "choice_distractors": [
+            {
+              "text": "Private Belastungen zu Hause, etwa Schulden oder ein Umzug.",
+              "reason": "Beurteilt wird die Arbeit, nicht das Privatleben."
+            },
+            {
+              "text": "Persönliche Schwächen im Team, etwa fehlende Belastbarkeit.",
+              "reason": "Beurteilt werden Arbeitsbedingungen, nicht die Menschen."
+            }
+          ]
+        },
+        {
+          "id": "01MAFSZ2GB1X3HWD1Z9PY2A33W",
+          "slug": "tb-last-gespraech",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Du willst im Betrieb ansprechen, dass die Arbeit zu viel ist. Welche vier Punkte schreibst du dir vorher auf?",
+          "concept": "Ein Beispiel, die Folge, einen Vorschlag und einen Termin zum Nachfragen.",
+          "source_link": "https://academy.zam-os.org/traegheit-besiegen/#lesson=belastung-senken-rechte",
+          "materiality": "material",
+          "sample_solution": "Gut ist ein Beispiel, das sich zählen lässt, etwa „in vier Wochen fiel die Pause an elf Tagen aus“.",
+          "choice_distractors": [
+            {
+              "text": "Eine Drohung, eine Frist, einen Schuldigen und eine Liste alter Fehler.",
+              "reason": "Das greift Personen an und nennt keine Lösung."
+            },
+            {
+              "text": "Eine Entschuldigung, deine Schwächen, einen Wunsch und ein Dankeschön.",
+              "reason": "So wird die Belastung zu deinem persönlichen Problem."
             }
           ]
         }
