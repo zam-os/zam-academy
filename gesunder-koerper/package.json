@@ -1,0 +1,23 @@
+{
+  "name": "zam-academy-gesunder-koerper",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Gesunder Körper im Alltag: Lernpfad für Erwachsene zu Schlaf, innerer Uhr, Schlafproblemen, Schichtdienst, Warnzeichen beim Sport, Bewegungswoche, Schritten und Sitzpausen (LB 1 und LB 2). Kostenlos, lokal und ohne Anmeldung.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.1.5",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^4.1.10"
+  },
+  "license": "Apache-2.0"
+}
