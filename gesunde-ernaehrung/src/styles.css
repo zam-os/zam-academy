@@ -170,6 +170,7 @@ summary:focus-visible,
 
 .header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
 }
 

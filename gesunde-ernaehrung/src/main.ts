@@ -743,15 +743,14 @@ function bindLessonEvents(): void {
 
   main.querySelectorAll<HTMLButtonElement>("[data-move]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const current = getWorkshopChoices(lesson);
-      const nextOrder = moveEntry(
-        current,
-        Number(btn.dataset.move),
-        Number(btn.dataset.delta) as -1 | 1,
-      );
-      orders.set(lesson.id, nextOrder);
+      const from = Number(btn.dataset.move);
+      const delta = Number(btn.dataset.delta) as -1 | 1;
+      orders.set(lesson.id, moveEntry(getWorkshopChoices(lesson), from, delta));
       checkedResults.delete(lesson.id);
       render();
+      // The list is new: follow the moved step, so the keyboard keeps its place.
+      const moved = [delta, -delta].map((d) => main.querySelector<HTMLButtonElement>(`[data-move="${from + delta}"][data-delta="${d}"]`));
+      moved.find((b) => b && !b.disabled)?.focus();
     });
   });
 
