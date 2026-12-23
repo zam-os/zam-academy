@@ -1,0 +1,231 @@
+import { caution as c, type GuideCase, type GuideDef, hazard as h, right as r } from "./guide";
+
+/**
+ * Hauptlabor 2a: ten invented cases on warning signs during exertion; the solutions follow the table of the concept,
+ * section 5.3. Safety invariants, each with its own test: cases 1 to 4 are solved only through 112, case 5 only by
+ * leaving for the hospital at once or through 112, and in cases 6 and 7 the 112 is never wrong.
+ */
+export type ActionId = "call-112" | "hospital-now" | "stop-today" | "rest-today" | "no-emergency";
+
+const CASES: readonly GuideCase<ActionId>[] = [
+  {
+    id: "chest-pressure",
+    nr: 1,
+    title: "Druck in der Brust",
+    text: "Sams Vater hat beim Schneeschippen Druck in der Brust bekommen. Er sitzt seit zehn Minuten, der Druck bleibt, und ihm ist übel.",
+    lines: ["Sams Vater hat beim Schnee-", "schippen Druck in der Brust", "bekommen. Er sitzt seit zehn", "Minuten, der Druck bleibt, und", "ihm ist übel."],
+    first: {
+      "call-112": r("Druck in der Brust, der länger als fünf Minuten bleibt, ist ein Verdacht auf Herzinfarkt. Sam ruft sofort an."),
+      "hospital-now": h("Selbst zu fahren ist gefährlich. Sein Herz kann unterwegs stehen bleiben. Der Rettungsdienst kann ihn sofort behandeln."),
+      "stop-today": h("„Noch heute“ ist zu spät. Beim Herzinfarkt zählt jede Minute."),
+      "rest-today": h("Ausruhen hilft hier nicht. Der Druck bleibt auch im Sitzen."),
+      "no-emergency": h("Doch, das ist ein Notfall. Druck in der Brust in Ruhe ist ein Warnzeichen."),
+    },
+    followUps: [
+      { id: "drive", label: "Ihn mit dem eigenen Auto in die Klinik fahren", ...h("Wird er unterwegs bewusstlos, kann Sam ihm am Steuer nicht helfen.") },
+      { id: "calm", label: "Ihn hinsetzen lassen, bei ihm bleiben, auf Hilfe warten", ...r("Sam bleibt da, beruhigt ihn und sagt der Leitstelle, wenn sich etwas ändert.") },
+      { id: "duty", label: "Den ärztlichen Bereitschaftsdienst zurückrufen lassen", ...h("Der Bereitschaftsdienst ist nicht für lebensbedrohliche Notfälle da.") },
+    ],
+    refs: ["gbund-herzinfarkt", "gbund-khk"],
+  },
+  {
+    id: "face-arm",
+    nr: 2,
+    title: "Mundwinkel und Arm",
+    text: "Einem Läufer hängt plötzlich der Mundwinkel, und ein Arm ist schwach. Nach zehn Minuten ist alles wieder normal.",
+    lines: ["Einem Läufer hängt plötzlich", "der Mundwinkel, und ein Arm", "ist schwach. Nach zehn Minuten", "ist alles wieder normal."],
+    first: {
+      "call-112": r("Das kann ein Schlaganfall oder sein Vorbote sein. Auch wenn die Zeichen weg sind, gilt sofort die 112."),
+      "hospital-now": h("Er soll nicht selbst los. Die 112 bringt ihn in eine Klinik, die auf Schlaganfälle vorbereitet ist."),
+      "stop-today": h("„Noch heute“ ist zu spät. Die nächste Durchblutungsstörung kann schon bald folgen."),
+      "rest-today": h("Eine Pause verhindert keinen Schlaganfall."),
+      "no-emergency": h("Doch. Dass die Zeichen wieder verschwunden sind, macht sie nicht harmlos."),
+    },
+    followUps: [
+      { id: "clinic", label: "In der Klinik abklären lassen, auch ohne Beschwerden", ...r("Dort wird die Ursache gesucht, damit kein Schlaganfall folgt.") },
+      { id: "finish", label: "Die Runde langsam zu Ende laufen", ...h("Jetzt ist Schluss mit Laufen. Er bleibt ruhig sitzen und ist nicht allein.") },
+      { id: "again", label: "Abwarten, ob es noch einmal passiert", ...h("Beim nächsten Mal kann es ein Schlaganfall mit bleibenden Folgen sein.") },
+    ],
+    refs: ["gbund-schlaganfall", "fast-test"],
+  },
+  {
+    id: "collapse",
+    nr: 3,
+    title: "Zusammenbruch beim Lauftreff",
+    text: "Eine Frau bricht beim Lauftreff zusammen. Sie reagiert nicht und schnappt nur ab und zu nach Luft.",
+    lines: ["Eine Frau bricht beim Lauf-", "treff zusammen. Sie reagiert", "nicht und schnappt nur ab und", "zu nach Luft."],
+    first: {
+      "call-112": r("Ihr Herz schlägt vermutlich nicht mehr. Erst der Notruf, Telefon auf laut, die Leitstelle hilft beim nächsten Schritt."),
+      "hospital-now": h("Zum Fahren ist keine Zeit. Sie braucht in den nächsten Minuten Wiederbelebung."),
+      "stop-today": h("Sie reagiert nicht. Hier geht es um Minuten."),
+      "rest-today": h("Das ist kein Schwächeanfall. Sie reagiert nicht und atmet nicht normal."),
+      "no-emergency": h("Das ist der dringendste Notfall überhaupt."),
+    },
+    followUps: [
+      { id: "position", label: "Auf die Seite legen und auf den Rettungsdienst warten", ...h("Schnappatmung ist keine normale Atmung. In Seitenlage bekommt ihr Gehirn keinen Sauerstoff.") },
+      { id: "water", label: "Ihr Wasser geben und die Beine hochlegen", ...h("Wer nicht reagiert, bekommt nichts zu trinken. Sie braucht Herzdruckmassage.") },
+      { id: "press", label: "Sofort drücken, AED holen lassen, nicht aufhören", ...r("Fest und schnell in der Mitte der Brust, bis der Rettungsdienst übernimmt.") },
+    ],
+    refs: ["drk-reanimation", "grc-2025"],
+  },
+  {
+    id: "heat",
+    nr: 4,
+    title: "Heiß und verwirrt",
+    text: "Eine Läuferin ist bei 33 °C ganz heiß, redet wirr und weiß nicht, wo sie ist.",
+    lines: ["Eine Läuferin ist bei 33 °C", "ganz heiß, redet wirr und weiß", "nicht, wo sie ist."],
+    first: {
+      "call-112": r("Verwirrt in der Hitze heißt Verdacht auf Hitzschlag. Das ist lebensgefährlich."),
+      "hospital-now": h("Sie darf nicht selbst los. Jetzt zählen der Notruf und schnelles Kühlen."),
+      "stop-today": h("„Noch heute“ ist zu spät. Ein Hitzschlag kann in kurzer Zeit tödlich sein."),
+      "rest-today": h("Eine Pause allein reicht nicht. Verwirrtheit in der Hitze ist ein Notfall."),
+      "no-emergency": h("Doch. Wer in der Hitze wirr redet, ist in Lebensgefahr."),
+    },
+    followUps: [
+      { id: "cool", label: "In den Schatten bringen, sofort kühlen, dabeibleiben", ...r("Kühlen beginnt sofort, noch bevor der Rettungsdienst da ist.") },
+      { id: "home", label: "Sie langsam nach Hause gehen lassen", ...h("Sie weiß nicht, wo sie ist. Sie bleibt nicht allein und geht nirgendwohin.") },
+      { id: "alone", label: "Sie in den Schatten setzen und weiterlaufen", ...h("Ihr Zustand kann sich schnell verschlechtern. Jemand bleibt bei ihr.") },
+    ],
+    refs: ["gbund-hitze"],
+  },
+  {
+    id: "back-numb",
+    nr: 5,
+    title: "Rückenschmerz und Taubheit",
+    text: "Ein Kollege hat starke Rückenschmerzen. Seit heute ist er im Genitalbereich taub und kann kaum Wasser lassen.",
+    lines: ["Ein Kollege hat starke Rücken-", "schmerzen. Seit heute ist er", "im Genitalbereich taub und", "kann kaum Wasser lassen."],
+    first: {
+      "call-112": r("Auch das ist richtig, vor allem wenn er nicht sofort in die Klinik kommt."),
+      "hospital-now": r("Hier können Nerven am unteren Rücken eingeklemmt sein. Er bricht sofort auf und wartet nicht."),
+      "stop-today": h("Ein Termin im Lauf des Tages reicht nicht. Die Nerven können bleibenden Schaden nehmen."),
+      "rest-today": h("Schonen hilft hier nicht. Die Nerven können bleibenden Schaden nehmen."),
+      "no-emergency": h("Doch. Taubheit im Genitalbereich mit gestörtem Wasserlassen ist ein Notfall."),
+    },
+    followUps: [
+      { id: "tonight", label: "Erst zu Ende arbeiten und heute Abend hinfahren", ...h("Das Ziel stimmt, die Zeit nicht. Er muss jetzt los.") },
+      { id: "exam", label: "Sich in der Notaufnahme sofort untersuchen lassen", ...r("Er sagt dort gleich, dass er taub ist und kaum Wasser lassen kann.") },
+      { id: "gym", label: "Die Rückenmuskeln vorsichtig dehnen und kräftigen", ...h("Übungen helfen bei vielen Rückenschmerzen, aber nicht bei eingeklemmten Nerven mit Lähmung oder Taubheit.") },
+    ],
+    refs: ["iqwig-ruecken"],
+  },
+  {
+    id: "tight-uphill",
+    nr: 6,
+    title: "Enge an jedem Anstieg",
+    text: "Seit einigen Wochen wird es einem Freund an jedem Anstieg eng in der Brust. Nach zwei Minuten Pause ist es weg. Untersucht wurde das nie.",
+    lines: ["Seit einigen Wochen wird es", "einem Freund an jedem Anstieg", "eng in der Brust. Nach zwei", "Minuten Pause ist es weg.", "Untersucht wurde das nie."],
+    first: {
+      "call-112": r("Im Zweifel ist die 112 nie falsch. Kommt die Enge in Ruhe oder bleibt sie, ist sie der einzige Weg."),
+      "hospital-now": c("Schnell zu handeln ist gut. Im Moment ist er beschwerdefrei, dann reicht die Abklärung noch heute. Kommt die Enge in Ruhe, gilt die 112."),
+      "stop-today": r("Das kann von verengten Herzkranzgefäßen kommen. Er hört auf und lässt es noch heute abklären. Kommt die Enge in Ruhe, hält sie länger als fünf Minuten an oder ist er im Zweifel, ruft er die 112."),
+      "rest-today": h("Ein Tag Pause löst das nicht. Die Enge kommt beim nächsten Anstieg wieder und muss untersucht werden."),
+      "no-emergency": h("Mit fehlender Kondition hat das nichts zu tun. Enge in der Brust bei Anstrengung ist ein Warnzeichen."),
+    },
+    followUps: [
+      { id: "push", label: "Langsam weitertrainieren, bis die Kondition besser ist", ...h("Training gegen Enge in der Brust kann gefährlich werden.") },
+      { id: "check", label: "Übernächste Woche beim Routinetermin erwähnen", ...h("Zwei Wochen sind zu lang. Das gehört noch heute abgeklärt.") },
+      { id: "no-sport", label: "Kein Sport, bis das Herz untersucht ist", ...r("Danach sagt ihm die Praxis, wie er sich sicher bewegen kann.") },
+    ],
+    refs: ["gbund-khk", "gbund-herzinfarkt"],
+  },
+  {
+    id: "after-flu",
+    nr: 7,
+    title: "Zwei Wochen nach der Grippe",
+    text: "Kim hatte vor zwei Wochen die Grippe. Jetzt kommen auf der Treppe Luftnot und Herzstolpern. In Ruhe ist alles gut.",
+    lines: ["Kim hatte vor zwei Wochen die", "Grippe. Jetzt kommen auf der", "Treppe Luftnot und Herz-", "stolpern. In Ruhe ist alles", "gut."],
+    first: {
+      "call-112": r("Im Zweifel ist die 112 nie falsch. Bei Atemnot oder Brustschmerz in Ruhe ist sie Pflicht."),
+      "hospital-now": c("Schnell zu handeln ist gut. In Ruhe ist Kim beschwerdefrei, dann reicht die Abklärung noch heute. Bei Atemnot in Ruhe gilt die 112."),
+      "stop-today": r("Nach einem Infekt kann der Herzmuskel entzündet sein. Kim lässt das noch heute abklären. Bei Atemnot oder Brustschmerz in Ruhe und im Zweifel ruft Kim die 112."),
+      "rest-today": h("Ausruhen allein reicht nicht. Luftnot und Herzstolpern nach einem Infekt müssen untersucht werden."),
+      "no-emergency": h("Zwei Wochen nach der Grippe sind Luftnot und Herzstolpern nicht normal."),
+    },
+    followUps: [
+      { id: "release", label: "Kein Sport, bis die Praxis ihn wieder erlaubt", ...r("Bei einer Herzmuskelentzündung kann Sport gefährlich sein.") },
+      { id: "jog", label: "Mit lockerem Joggen die Kondition zurückholen", ...h("Ist der Herzmuskel entzündet, kann schon lockerer Sport gefährlich sein.") },
+      { id: "tea", label: "Viel trinken und nächste Woche neu entscheiden", ...h("Eine Woche ist zu lang. Kim lässt es noch heute abklären.") },
+    ],
+    refs: ["hs-myokarditis", "hs-infekt"],
+  },
+  {
+    id: "fever",
+    nr: 8,
+    title: "Fieber vor dem Lauftreff",
+    text: "Alex hat 38,6 °C Fieber und Gliederschmerzen. Heute Abend ist Lauftreff.",
+    lines: ["Alex hat 38,6 °C Fieber und", "Gliederschmerzen. Heute Abend", "ist Lauftreff."],
+    first: {
+      "call-112": c("Fieber mit Gliederschmerzen ist noch kein Fall für die 112. Bei Atemnot, Brustschmerz oder Verwirrtheit schon."),
+      "hospital-now": c("In die Klinik muss Alex damit nicht. Wichtig ist, heute nicht zu trainieren."),
+      "stop-today": c("Kein Training ist richtig. Ob Alex in die Praxis muss, hängt davon ab, wie es weitergeht."),
+      "rest-today": r("Mit Fieber und Gliederschmerzen ist Sport tabu. Der Körper braucht Ruhe."),
+      "no-emergency": h("Ein Notfall ist es nicht. Mit Fieber zu trainieren kann aber dem Herzen schaden."),
+    },
+    followUps: [
+      { id: "sweat", label: "Die Erkältung beim Laufen ausschwitzen", ...h("Das geht nicht. Mit Fieber belastet Sport das Herz zusätzlich.") },
+      { id: "later", label: "Erst nach beschwerdefreien Tagen sanft beginnen", ...r("Zwei bis drei Tage ohne Beschwerden abwarten, dann leicht anfangen. Nach Fieber fragt Alex vorher in der Praxis.") },
+      { id: "pill", label: "Fieber senken und heute Abend trotzdem laufen", ...h("Die Tablette senkt das Fieber. Der Infekt bleibt, und Sport ist weiter riskant.") },
+    ],
+    refs: ["hs-ausdauer", "hs-infekt"],
+  },
+  {
+    id: "sore-legs",
+    nr: 9,
+    title: "Zwei Tage nach den Kniebeugen",
+    text: "Renate hat vorgestern zum ersten Mal Kniebeugen gemacht. Heute ziehen beide Oberschenkel.",
+    lines: ["Renate hat vorgestern zum", "ersten Mal Kniebeugen gemacht.", "Heute ziehen beide", "Oberschenkel."],
+    first: {
+      "call-112": c("Renate ist nicht in Gefahr. Das klingt nach Muskelkater."),
+      "hospital-now": c("In die Klinik muss Renate damit nicht. Das klingt nach Muskelkater."),
+      "stop-today": c("Das ist vorsichtiger als nötig. Muskelkater in beiden Beinen vergeht von allein."),
+      "rest-today": c("Eine Pause ist in Ordnung. Leichte Bewegung ist aber nicht verboten, und ein Warnzeichen ist das nicht."),
+      "no-emergency": r("Beide Beine, zwei Tage nach neuen Übungen: Das ist typisch für Muskelkater."),
+    },
+    followUps: [
+      { id: "harder", label: "Heute noch mehr Kniebeugen, damit es schneller weggeht", ...c("Mehr vom Gleichen belastet die Muskeln, bevor sie sich erholt haben.") },
+      { id: "stretch", label: "Kräftig dehnen, dann ist der Muskelkater morgen weg", ...c("Dehnen ändert an Muskelkater kaum etwas.") },
+      { id: "easy", label: "Pausieren oder Leichtes tun, bis es nachlässt", ...r("Beim nächsten Mal beginnt Renate mit weniger Wiederholungen.") },
+    ],
+    refs: ["hs-ausdauer", "cochrane-muskelkater"],
+  },
+  {
+    id: "out-of-breath",
+    nr: 10,
+    title: "Außer Atem beim Gehen",
+    text: "Sam geht zügig bergauf und ist außer Atem. Sprechen geht noch, sonst fehlt Sam nichts.",
+    lines: ["Sam geht zügig bergauf und ist", "außer Atem. Sprechen geht", "noch, sonst fehlt Sam nichts."],
+    first: {
+      "call-112": c("Sam ist nicht in Gefahr. Außer Atem zu sein gehört zur Bewegung."),
+      "hospital-now": c("Dafür gibt es keinen Grund. Sam kann sprechen und hat keine Beschwerden."),
+      "stop-today": c("Das ist vorsichtiger als nötig. Sam hat keine Warnzeichen."),
+      "rest-today": c("Aufhören muss Sam nicht. So fühlt sich mäßige Anstrengung an."),
+      "no-emergency": r("Außer Atem und noch sprechen können: Das ist genau die richtige Anstrengung."),
+    },
+    followUps: [
+      { id: "on", label: "Weitergehen und auf den Sprechtest achten", ...r("Werden aus Sätzen nur noch einzelne Wörter, ist es sehr anstrengend. Dann geht Sam langsamer, wenn es zu viel wird.") },
+      { id: "quit", label: "Umkehren und Anstrengung künftig meiden", ...c("Dann fehlt Sam die Bewegung, die guttut.") },
+      { id: "sprint", label: "So schnell wie möglich rennen, bis nichts mehr geht", ...c("Für den Anfang ist das zu viel. Ungewohnt harte Belastung steigert man langsam.") },
+    ],
+    refs: ["hs-ausdauer", "nhs-bewegung", "thompson-2007"],
+  },
+];
+
+export const WARNING_GUIDE: GuideDef<ActionId> = {
+  questions: ["Was jetzt sofort?", "Was dann?"],
+  noteLabels: ["Jetzt sofort", "Danach"],
+  start: "Entscheide zuerst: Was muss jetzt sofort passieren?",
+  firstName: "Die Sofortmaßnahme",
+  options: [
+    { id: "call-112", label: "112 rufen", short: "112 rufen" },
+    { id: "hospital-now", label: "Jetzt sofort ins Krankenhaus", short: "Sofort ins Krankenhaus" },
+    { id: "stop-today", label: "Training beenden, noch heute ärztlich abklären", short: "Noch heute ärztlich abklären" },
+    { id: "rest-today", label: "Heute kein Sport", short: "Heute kein Sport" },
+    { id: "no-emergency", label: "Kein Warnzeichen, in Ruhe weiter", short: "Kein Warnzeichen" },
+  ],
+  cases: CASES,
+  goals: [
+    { id: "wg-emergency", label: "Notfälle: Löse die Fälle 1 bis 5.", caseIds: ["chest-pressure", "face-arm", "collapse", "heat", "back-numb"] },
+    { id: "wg-check", label: "Ärztlich abklären: Löse die Fälle 6 und 7.", caseIds: ["tight-uphill", "after-flu"] },
+    { id: "wg-harmless", label: "Pause oder harmlos: Löse die Fälle 8 bis 10.", caseIds: ["fever", "sore-legs", "out-of-breath"] },
+  ],
+};
