@@ -38,7 +38,6 @@ export const ANGABEN = {
   pflegetelefonZeiten: angabe("Montag bis Donnerstag, 9 bis 18 Uhr", "pflegetelefon"),
   /** § 1358 Abs. 3 Nr. 4 BGB: end of the emergency representation, counted from the date the doctor confirms. */
   notvertretungDauer: angabe("sechs Monate", "bgb-1358", "2023-01-01"),
-  /** § 1358 Abs. 1 Nr. 3 BGB: longest measure that deprives of liberty a spouse may decide on, per case. */
   /** § 7 Abs. 4 BtOG: fee of the Betreuungsbehörde for one certified signature. */
   beglaubigung: angabe("10 Euro", "btog-7"),
   /** § 31a SGB V: number of prescribed medicines from which a Medikationsplan is due. */
@@ -88,6 +87,10 @@ export const ANGABEN = {
   vertretungNeu2: angabe("1 100 €", "pnog-727", NEU_AB),
   vertretungNeu5: angabe("3 000 €", "pnog-727", NEU_AB),
   vertretungDauer: angabe("acht Wochen", "sgb11-39"),
+  /** § 39 Abs. 1 SGB XI: last day to hand in the receipts, the same in the version from 2027 (§ 39b). */
+  vertretungAntrag: angabe("bis zum Ende des folgenden Kalenderjahres", "sgb11-39"),
+  /** Below this absence of the carer on a day the Pflegegeld is not cut. */
+  vertretungStundenweise: angabe("8 Stunden", "gb-verhinderung"),
   beratungTakt: angabe("alle sechs Monate", "sgb11-37"),
 
   /** §§ 2 to 5 PflegeZG and § 44a SGB XI. */

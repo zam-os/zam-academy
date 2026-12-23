@@ -19,13 +19,13 @@ import { FIGURES, renderFigure } from "../src/figures";
 import { NOISE, TEMPO_ROWS, tempoX } from "../src/figures/lb1";
 import { FREEDOM_STEPS, TRIPS } from "../src/figures/lb2";
 import { POWER_ROWS } from "../src/figures/lb3";
-import { CARE_DAY, dayX, LEAVES, monthX, WEEK_BRICKS } from "../src/figures/lb4";
+import { CARE_DAY, dayX, LB4_FIGURES, LEAVES, monthX, WEEK_BRICKS } from "../src/figures/lb4";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
 import { CALLS } from "../src/models/call-lab";
 import { COMPASS_CASES } from "../src/models/compass-lab";
 import { PERSONS, REASONS } from "../src/models/grade-lab";
-import { BLOCKS, FAMILIES } from "../src/models/leave-lab";
+import { BLOCKS, FAMILIES, judgeBlock } from "../src/models/leave-lab";
 import { SIGN_SCENES } from "../src/models/sign-lab";
 import { TALKS } from "../src/models/talk-lab";
 import { lessonTextHtml, safetyHeading } from "../src/lesson-text";
@@ -354,6 +354,19 @@ describe("safety and honesty of the content", () => {
       ["entlastungAlt", "2026-12-31"],
       ["entlastungGrad1Bis", "2028-06-30"],
     ]);
+    expect(Object.entries(ANGABEN).filter(([, a]) => a.gueltigAb).map(([key, a]) => [key, a.gueltigAb])).toEqual([
+      ["notvertretungDauer", "2023-01-01"],
+      ...["stichtag", "bescheidAusnahme", "entlastungNeu", "entlastungGrad1Bis", "vertretungNeu2", "vertretungNeu5"].map((key) => [key, "2027-01-01"]),
+    ]);
+    // Written down a second time from the statutes, so a slip of the finger in the table does not go unnoticed.
+    expect(Object.entries(ANGABEN).filter(([, a]) => /€|Euro/.test(a.wert)).map(([key, a]) => `${key}: ${a.wert}`)).toEqual([
+      "beglaubigung: 10 Euro",
+      "geld2: 347 €", "geld3: 599 €", "geld4: 800 €", "geld5: 990 €",
+      "dienst2: 796 €", "dienst3: 1 497 €", "dienst4: 1 859 €", "dienst5: 2 299 €",
+      "tag2: 721 €", "tag3: 1 357 €", "tag4: 1 685 €", "tag5: 2 085 €",
+      "entlastungAlt: 131 € im Monat", "entlastungNeu: 393 € im Vierteljahr",
+      "vertretung: 3 539 € im Kalenderjahr", "vertretungNeu2: 1 100 €", "vertretungNeu5: 3 000 €",
+    ]);
     expect(RECHTSSTAND_GEPRUEFT).toBe(coverage.checked);
   });
 
@@ -368,7 +381,9 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart", () => {
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
     for (const id of ["kusoro-2025", "quinn-2021", "simpson-2019", "nakou-2025", "shalowitz-2006", "burnes-2017", "heid-2016", "heid-2017", "williams-2009", "chihuri-2016", "schmitz-2017", "kolodziej-2018", "loyd-2020"]) expect(kindsOf(id), id).toEqual(["association"]);
-    for (const id of ["burton-2021", "ferguson-2026", "lin-2023", "detering-2010", "goetze-2025", "scheibe-2014", "williams-2017", "goncalves-2022"]) expect(kindsOf(id), id).toEqual(["experiment"]);
+    for (const id of ["burton-2021", "ferguson-2026", "lin-2023", "detering-2010", "goetze-2025", "scheibe-2014", "goncalves-2022"]) expect(kindsOf(id), id).toEqual(["experiment"]);
+    // The training cut the baby talk by lot; that less baby talk went along with less resistance is a correlation.
+    expect(kindsOf("williams-2017")).toEqual(["association", "experiment"]);
     const isLaw = (id: string) => /^(bgb|gbo|lpartg|btog|stgb|sgb5|sgb7|sgb11|sgg|pflegezg|fpfzg|fev|pnog)-/.test(id);
     for (const c of claims) {
       // Statutes are neither advice nor a finding; a page that explains one may follow it.
@@ -377,7 +392,7 @@ describe("safety and honesty of the content", () => {
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|senkte|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(56);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(59);
     expect(textOf("hoeren-sehen-kontakt")).toMatch(/Ob die Einsamkeit der Grund war, lässt sich daraus nicht ablesen/);
   });
 
@@ -476,6 +491,8 @@ describe("safety and honesty of the content", () => {
     expect(quoted.length).toBeGreaterThanOrEqual(4);
     for (const c of quoted) expect(c.statement).toMatch(/^Nach dem Gesetzesbeschluss/);
     expect(textOf("pflegegrad-beantragen")).toMatch(/Wer schon einen Pflegegrad hat, verliert ihn nicht allein wegen der neuen Grenzen/);
+    expect(textOf("pflegegrad-beantragen")).toMatch(/mit hoher Wahrscheinlichkeit zu erwarten sein, nicht mehr nur voraussichtlich/);
+    expect(textOf("pflegegrad-beantragen")).toMatch(/Wird ein Pflegegrad später noch einmal überprüft, zählt der Tag dieser Begutachtung/);
     expect(cardTexts.join("\n")).not.toMatch(/2026|2027|Stichtag|Überbrückungsbetrag/);
   });
 
@@ -494,17 +511,47 @@ describe("safety and honesty of the content", () => {
     expect(card("tagespflege-ohne-kuerzung").concept).toMatch(/^Es bleibt gleich/);
     expect(card("mischung-geld-dienst").concept).toBe("Es wird anteilig weniger.");
 
+    // Only a carer away for whole days loses half of the Pflegegeld.
+    expect(money).toMatch(/Bei tage- oder wochenweiser Vertretung läuft die Hälfte des Pflegegelds weiter/);
+    expect(money).toContain(`für weniger als ${R.vertretungStundenweise} aus, wird das Pflegegeld nicht gekürzt`);
+    expect(money).toContain(R.vertretungAntrag);
+
     const job = textOf("beruf-und-pflege");
-    expect(findLesson("beruf-und-pflege")!.takeaway).toMatch(/^Kündige nicht als Erstes\. Im Akutfall darfst du in jedem Betrieb kurz fehlen\./);
-    expect(job).toMatch(/Tanten und Onkel gehören nicht dazu/);
+    expect(findLesson("beruf-und-pflege")!.takeaway).toMatch(/^Kündige nicht als Erstes\. Im Akutfall darfst du für nahe Angehörige kurz fehlen, in jedem Betrieb\./);
+    // No place names the short leave as a right without saying for whom.
+    const acute = LB4_FIGURES["leave-timeline"]!;
+    const planner = Object.fromEntries((["akut", "pflegezeit", "familienzeit"] as const).map((id) => [id, judgeBlock(id, { staff: 900, grade: 2, acute: true, months: 3, partTime: true }).reason]));
+    for (const text of [
+      findLesson("beruf-und-pflege")!.paragraphs[1]!.text,
+      findLesson("beruf-und-pflege")!.quiz.explanation,
+      findLesson("beruf-und-pflege")!.workshop.entries[0]!.feedback,
+      acute.caption,
+      acute.parts[0]!.detail,
+      LEAVES[0]!.rule,
+      planner.akut!,
+      card("akutfall-jeder-betrieb").sample_solution!,
+    ]) expect(text).toMatch(/nahe Angehörige/);
+    expect(job).toMatch(/Tanten, Onkel, Nachbarn und Freunde gehören nicht dazu/);
+    // The long models need proof of the need of care, the short leave does not.
+    expect(job).toMatch(/Nachweis der Pflegekasse oder des Medizinischen Dienstes/);
+    for (const text of [planner.pflegezeit!, planner.familienzeit!, acute.parts[1]!.detail, acute.parts[2]!.detail]) expect(text).toMatch(/nachweisen|weist .* nach|Nachweis/);
     expect(job).toMatch(/statistisch gesichert ist er nicht/);
     expect(LIMITS.pflegezeitStaff).toBeLessThan(LIMITS.familienpflegezeitStaff);
 
     const clinic = textOf("klinik-und-entlassung");
     expect(clinic).toMatch(/Ein Unterschied bei den Todesfällen zeigte sich nicht/);
     expect(clinic).toMatch(/Beides lässt sich nicht sicher vermeiden/);
+    // The review found its effects for people with an illness, not for those in for an operation such as Gerda.
+    expect(clinic).toMatch(/Ob das nach einer Hüftoperation genauso ist, lässt sich daraus nicht ablesen/);
     expect(clinic).toMatch(/ändert nichts selbst/);
     expect(clinic).toMatch(/sagt es sofort dem Personal/);
+  });
+
+  it("tells the same about Hilde in quiz, calculator and picture of the day", () => {
+    expect(findLesson("pflegegrad-beantragen")!.quiz.answer).toMatch(/essen kann Hilde allein/);
+    expect(PERSONS.find((p) => p.id === "hilde")!.text).toMatch(/Essen und zur Toilette gehen kann Hilde allein/);
+    expect(CARE_DAY.flatMap((r) => r.marks.map((m) => m[1])).join(" ")).not.toMatch(/\bessen\b|Toilette/i);
+    expect(textOf("pflegegrad-beantragen")).not.toMatch(/Hilde findet nicht allein von der Toilette/);
   });
 
   it("gives the same rule against fraud in lesson, note, card and lab", () => {

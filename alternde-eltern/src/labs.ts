@@ -46,6 +46,7 @@ import {
   type GradeKey,
   gradeName,
   GRADE_REFS,
+  type GradeRow,
   type GradeState,
   MODULES,
   PERSONS,
@@ -166,10 +167,13 @@ const STATUS_FILL: Record<Level, string> = {
 /** Content for a persistent `role="status"` slot; screen readers announce changes inside it. */
 const STATUS_CSS: Readonly<Record<Level, string>> = { ok: "lab-ok", caution: "lab-caution", hazard: "lab-issues" };
 
+/** Box for a question of its own, apart from the verdict on the case. */
+const sideHtml = (level: Level, text: string): string => `<div class="${STATUS_CSS[level]}" data-side>${esc(text)}</div>`;
+
 /** Verdict on the case and, in a box with its own colour, on the side task of the lab. */
 function statusHtml(level: Level, summary: string, notes: readonly string[], side: { readonly level: Level; readonly text: string } | null = null): string {
   const list = notes.length ? `<ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "";
-  return `<div class="${STATUS_CSS[level]}"><strong>${esc(summary)}</strong>${list}</div>${side ? `<div class="${STATUS_CSS[side.level]}" data-side>${esc(side.text)}</div>` : ""}`;
+  return `<div class="${STATUS_CSS[level]}"><strong>${esc(summary)}</strong>${list}</div>${side ? sideHtml(side.level, side.text) : ""}`;
 }
 
 /** Same values as in the SVG, shown as text on narrow screens where the SVG labels get tiny. */
@@ -643,7 +647,7 @@ function talkSvg(state: TalkState): string {
 
 function traitText(sentence: { readonly traits: readonly string[] } | undefined): string {
   if (!sentence) return "noch offen";
-  return TRAITS.filter((t) => sentence.traits.includes(t.id)).map((t) => t.label).join(" · ") || "weicht aus";
+  return TRAITS.filter((t) => sentence.traits.includes(t.id)).map((t) => t.label).join(" · ") || "nichts davon";
 }
 
 const talkChoices = (state: TalkState, selected: Partial<TalkState> = {}): string => {
@@ -713,7 +717,7 @@ function gradeSvg(state: GradeState): string {
     const width = row ? row.weighted * unit : 0;
     const gain = state.extra === m.id && ev.gain ? ev.gain * unit : 0;
     const label = !row ? "offen" : row.counts ? pointsText(row.weighted) : `${pointsText(row.weighted)} · zählt nicht mit`;
-    return `<g data-module="${m.id}" data-weighted="${row?.weighted ?? "open"}" data-counts="${row?.counts ?? "open"}"><text x="20" y="${y + 15}" class="${m.id === "selfCare" ? "svg-small-strong" : "svg-tiny"}">${m.label}</text>
+    return `<g data-module="${m.id}" data-weighted="${row?.weighted ?? "open"}" data-counts="${row?.counts ?? "open"}"><text x="20" y="${y + 15}" class="${m.id === state.extra ? "svg-small-strong" : "svg-tiny"}">${m.label}</text>
       <text x="254" y="${y + 15}" text-anchor="end" class="svg-sub">${person.points[m.id]} von ${m.max}</text>${boxes}
       ${width ? `<rect x="${x0}" y="${y + 1}" width="${width.toFixed(1)}" height="20" rx="4" fill="${MODULE_FILL[m.id]}" ${row!.counts ? "" : 'opacity="0.35"'}/>` : `<rect x="${x0}" y="${y + 1}" width="2" height="20" class="svg-track"/>`}
       ${gain ? `<rect data-gain="${ev.gain}" x="${(x0 + width).toFixed(1)}" y="${y + 1}" width="${gain.toFixed(1)}" height="20" rx="4" fill="none" stroke="${MODULE_FILL[m.id]}" stroke-width="1.8" stroke-dasharray="4 3"/>` : ""}
@@ -741,13 +745,16 @@ function gradeSvg(state: GradeState): string {
     })
     .join("");
   const dayText = VERSIONS.find((v) => v.id === version)?.short ?? "noch offen";
+  const moduleText = (r: GradeRow): string =>
+    `${pointsText(r.weighted)} ${r.weighted === 1 ? "Punkt" : "Punkte"}${r.counts ? "" : ", zählt nicht mit"}${state.extra === r.id && ev.gain ? `, eine Stufe mehr: + ${pointsText(ev.gain)}` : ""}`;
+  const moduleRows = MODULES.map((m, i) => [m.label, `${person.points[m.id]} von ${m.max}${result ? ` → ${moduleText(result.rows[i]!)}` : " → noch offen"}`] as const);
   const totalText = result ? pointsText(result.total) : "noch offen";
   const gradeText = result ? gradeName(result.grade) : "noch offen";
 
   return (
     svgFrame(
       398,
-      `Beispielrechnung für ${person.title}. Antrag: ${dayText}. Summe der gewichteten Punkte: ${totalText}. Ergebnis: ${gradeText}. Gelöst: ${state.solved.length} von ${PERSONS.length}`,
+      `Beispielrechnung für ${person.title}. Antrag: ${dayText}. Einzelpunkte und gewichtete Punkte: ${moduleRows.map(([label, text]) => `${label} ${text.replace(" →", ",")}`).join("; ")}. Summe der gewichteten Punkte: ${totalText}. Ergebnis: ${gradeText}. Gelöst: ${state.solved.length} von ${PERSONS.length}`,
       `${svgHead(`Beispielrechnung: ${person.title}`, ev.pill, ev.statusLevel)}
       <text x="20" y="60" class="svg-sub">Bereich</text><text x="254" y="60" text-anchor="end" class="svg-sub">Einzelpunkte</text><text x="274" y="60" class="svg-sub">Stufe</text><text x="${x0}" y="60" class="svg-sub">gewichtete Punkte</text>
       ${rows}
@@ -760,7 +767,7 @@ function gradeSvg(state: GradeState): string {
     ) +
     narrowValues([
       ["Antrag", dayText],
-      ["Selbstversorgung", result ? `${pointsText(result.rows.find((r) => r.id === "selfCare")!.weighted)} von 40` : "noch offen"],
+      ...moduleRows,
       ["Summe", totalText],
       ["Ergebnis der Beispielrechnung", gradeText],
       ["Entschieden", `${state.solved.length} von ${PERSONS.length}`],
@@ -773,7 +780,8 @@ function gradeSlots(state: GradeState, reached: Set<string>): LiveSlots {
   return {
     svg: gradeSvg(state),
     scene: `<p style="margin:0"><strong>${esc(ev.person.title)}:</strong> ${esc(ev.person.text)} Die Einzelpunkte im Bild sind erfunden und passen zu dieser Beschreibung.</p>`,
-    status: statusHtml(ev.statusLevel, ev.summary, ev.notes, ev.side),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    answers: ev.answers.map((a) => sideHtml(a.level, a.text)).join(""),
     basis: basisHtml(GRADE_REFS, ev.version !== null),
     goals: goalsHtml(ev.goals, reached),
   };
@@ -792,10 +800,13 @@ function gradeHtml(state: GradeState, live: LiveSlots): string {
     <div class="lab-controls">
       ${radios(p, "version", "1. Wann wird der Antrag gestellt?", VERSIONS, state.version)}
       ${radios(p, "changes", "2. Ändert der Stichtag den Pflegegrad dieser Person?", YES_NO, state.changes)}
+    </div>
+    <div data-${p}-live="status" role="status">${live.status}</div>
+    <div class="lab-controls">
       ${radios(p, "extra", "3. Angenommen, in einem Bereich ist eine Stufe mehr Hilfe nötig. Wo zählt das am meisten?", MODULES, state.extra)}
       ${radios(p, "reason", "4. Warum kommt die Diagnose in der Rechnung nicht vor?", REASONS, state.reason)}
     </div>
-    <div data-${p}-live="status" role="status">${live.status}</div>
+    <div data-${p}-live="answers" role="status">${live.answers}</div>
     <p class="small" data-${p}-live="basis">${live.basis}</p>
     <div data-${p}-live="goals">${live.goals}</div>`,
   );
@@ -844,12 +855,16 @@ function leaveSvg(state: LeaveState): string {
     const value = state[s.id];
     const limit = { care: LIMITS.pensionCareHours, days: LIMITS.pensionCareDays, work: LIMITS.pensionMaxWork }[s.id];
     const px = TRACK.w / s.max;
-    const met = ev.pension.met[s.id];
+    const gap = s.id === "work" && ev.partTimeGap;
+    const met = ev.pension.met[s.id] && !gap;
+    // With the Familienpflegezeit the working week has a lower limit as well.
+    const lower = s.id === "work" && ev.blocks.some((b) => b.id === "familienzeit" && b.picked && b.fits) ? LIMITS.minWorkHours : null;
+    const mark = (n: number): string => `<line data-limit="${n}" x1="${(TRACK.x0 + n * px).toFixed(1)}" y1="${y - 4}" x2="${(TRACK.x0 + n * px).toFixed(1)}" y2="${y + 22}" stroke="var(--ink)" stroke-width="2"/>`;
     return `<g data-scale="${s.id}" data-value="${value}" data-met="${met}"><text x="20" y="${y + 13}" class="svg-tiny">${s.short}: ${sliderText(s.id, value)}</text>
       <rect x="${TRACK.x0}" y="${y + 1}" width="${TRACK.w}" height="16" rx="4" class="svg-track"/>
       ${value ? `<rect x="${TRACK.x0}" y="${y + 1}" width="${(value * px).toFixed(1)}" height="16" rx="4" fill="${ev.pensionState === "open" ? "var(--muted)" : met ? "var(--success)" : "var(--gold)"}"/>` : ""}
-      <line x1="${(TRACK.x0 + limit * px).toFixed(1)}" y1="${y - 4}" x2="${(TRACK.x0 + limit * px).toFixed(1)}" y2="${y + 22}" stroke="var(--ink)" stroke-width="2"/>
-      <text x="674" y="${y + 13}" text-anchor="end" class="svg-sub">${s.rule}</text></g>`;
+      ${mark(limit)}${lower === null ? "" : mark(lower)}
+      <text x="674" y="${y + 13}" text-anchor="end" class="svg-sub">${lower === null ? s.rule : `${lower} bis ${limit} Stunden`}</text></g>`;
   }).join("");
   const chosen = ev.blocks.filter((b) => b.picked);
   const blockText = chosen.length ? chosen.map((b) => `${b.label}${b.fits ? "" : " (passt nicht)"}`).join(" · ") : "noch keine";
@@ -871,6 +886,7 @@ function leaveSvg(state: LeaveState): string {
       ["Betrieb", `${family.staff} Beschäftigte`],
       ["Bausteine", blockText],
       ["Rentenbeiträge", pensionText],
+      ...(ev.partTimeGap ? [["Arbeitszeit", `zu wenig, mindestens ${LIMITS.minWorkHours} Stunden`] as const] : []),
       ["Gelöste Familien", `${state.solved.length} von ${FAMILIES.length}`],
     ])
   );

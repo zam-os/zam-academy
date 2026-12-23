@@ -13,10 +13,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
       "Hilde, 91, lebt allein. Morgens hilft eine Nachbarin beim Waschen und Anziehen. „Einen Pflegegrad bekommt man doch nur, wenn man richtig krank ist“, sagt Hilde. Renate hat Hildes Vollmacht, ruft bei der Pflegekasse an und sagt einen einzigen Satz. Damit ist der Antrag gestellt.",
     paragraphs: [
       {
-        text: `Ein Pflegegrad richtet sich nicht nach der Diagnose. Gefragt wird, was jemand ohne Hilfe einer anderen Person schafft. Zwei Menschen mit derselben Krankheit können deshalb verschiedene Pflegegrade haben. Die Einschränkung muss gesundheitliche Gründe haben und voraussichtlich mindestens ${R.pflegeMindestdauer} dauern.`,
+        text: `Ein Pflegegrad richtet sich nicht nach der Diagnose. Gefragt wird, was jemand ohne Hilfe einer anderen Person schafft. Zwei Menschen mit derselben Krankheit können deshalb verschiedene Pflegegrade haben. Die Einschränkung muss gesundheitliche Gründe haben und voraussichtlich mindestens ${R.pflegeMindestdauer} dauern. Diese Prognose soll ab dem ${R.stichtag} strenger werden, mehr dazu weiter unten.`,
         claims: [
           {
-            statement: `Pflegebedürftig ist, wer aus gesundheitlichen Gründen in der Selbständigkeit beeinträchtigt ist und deshalb Hilfe durch andere braucht, voraussichtlich für mindestens ${R.pflegeMindestdauer}.`,
+            statement: `Pflegebedürftig ist, wer aus gesundheitlichen Gründen in der Selbständigkeit beeinträchtigt ist und deshalb Hilfe durch andere braucht, voraussichtlich für mindestens ${R.pflegeMindestdauer} (Fassung bis zum ${R.letzterAlterTag}).`,
             kind: "law",
             refs: ["sgb11-14"],
           },
@@ -78,10 +78,15 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Zum ${R.stichtag} sollen sich die Punktgrenzen ändern. ${R.pnogStand} Es zählt der Tag des Antrags: Bis zum ${R.letzterAlterTag} gelten die bisherigen Grenzen, danach die neuen. Mit demselben Hilfebedarf kann dann ein niedrigerer Pflegegrad herauskommen. Wer schon einen Pflegegrad hat, verliert ihn nicht allein wegen der neuen Grenzen. Im Labor vergleichst du beide Fassungen.`,
+        text: `Zum ${R.stichtag} sollen sich die Punktgrenzen ändern. ${R.pnogStand} Es zählt der Tag des Antrags: Bis zum ${R.letzterAlterTag} gelten die bisherigen Grenzen, danach die neuen. Mit demselben Hilfebedarf kann dann ein niedrigerer Pflegegrad herauskommen. Wird ein Pflegegrad später noch einmal überprüft, zählt der Tag dieser Begutachtung. Wer schon einen Pflegegrad hat, verliert ihn nicht allein wegen der neuen Grenzen. Auch die Prognose soll strenger werden: Dass die Hilfe mindestens ${R.pflegeMindestdauer} nötig ist, muss dann mit hoher Wahrscheinlichkeit zu erwarten sein, nicht mehr nur voraussichtlich. Im Labor vergleichst du beide Fassungen.`,
         claims: [
           {
-            statement: "Nach dem Gesetzesbeschluss richtet sich die Einstufung nach dem Recht am Tag des Antrags. Ein bestehender Pflegegrad geht nicht allein wegen der geänderten Schwellen und Punktbereiche verloren.",
+            statement: "Nach dem Gesetzesbeschluss richtet sich die Einstufung nach dem Recht am Tag des Antrags, bei Wiederholungsbegutachtungen nach dem Recht am Tag der Begutachtung. Ein bestehender Pflegegrad geht nicht allein wegen der geänderten Schwellen und Punktbereiche verloren.",
+            kind: "law",
+            refs: ["pnog-727"],
+          },
+          {
+            statement: `Nach dem Gesetzesbeschluss genügt es ab ${R.stichtag} nicht mehr, dass die Pflegebedürftigkeit voraussichtlich mindestens ${R.pflegeMindestdauer} dauert. Es muss mit hoher Wahrscheinlichkeit zu erwarten sein.`,
             kind: "law",
             refs: ["pnog-727"],
           },
@@ -116,7 +121,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           feedback: "Körperpflege gehört zur Selbstversorgung, dem Bereich mit dem größten Gewicht.",
         },
         {
-          text: "Das Essen muss klein geschnitten auf dem Teller liegen.",
+          text: "Bei Mehmet muss das Essen klein geschnitten auf dem Teller liegen.",
           target: 0,
           feedback: "Auch Essen und Trinken gehören zur Selbstversorgung.",
         },
@@ -152,7 +157,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Muss nachts jemand kommen, und wozu?",
         ],
         model:
-          "Morgens um halb acht: Knöpfe und Strümpfe gehen nicht, die Nachbarin zieht Hilde an, jeden Tag, etwa zwanzig Minuten. Nachts gegen zwei: Hilde findet nicht allein von der Toilette zurück ins Bett und ruft an, in dieser Woche dreimal.",
+          "Morgens um halb acht: Knöpfe und Strümpfe gehen nicht, die Nachbarin zieht Hilde an, jeden Tag, etwa zwanzig Minuten. Nachts gegen zwei: Hilde ist wach und unruhig und ruft Renate an, in dieser Woche dreimal, jedes Mal etwa zehn Minuten.",
         criteria: [
           "Beide Einträge sagen, wobei Hilde Hilfe braucht.",
           "Es steht dabei, wann und wie oft das vorkommt.",
@@ -231,12 +236,22 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Auch Ayşe braucht Urlaub, und auch Ayşe wird einmal krank. Dafür gibt es ab Pflegegrad 2 bis zu ${R.vertretung}, für Ersatzpflege zu Hause, auch stundenweise, oder für Kurzzeitpflege in einer Einrichtung. Springen nahe Verwandte ein, zahlt die Kasse meist weniger. Ab dem ${R.stichtag} soll der Topf Überbrückungsbetrag heißen. Für Ersatzpflege zu Hause steht dann nur ein Teil bereit, je nach Pflegegrad bis zu ${R.vertretungNeu2} bis ${R.vertretungNeu5}. In beiden Fällen läuft die Hälfte des Pflegegelds weiter, für bis zu ${R.vertretungDauer} im Jahr.`,
+        text: `Auch Ayşe braucht Urlaub, und auch Ayşe wird einmal krank. Dafür gibt es ab Pflegegrad 2 bis zu ${R.vertretung}, für Ersatzpflege zu Hause, auch stundenweise, oder für Kurzzeitpflege in einer Einrichtung. Springen nahe Verwandte ein, zahlt die Kasse meist weniger. Ab dem ${R.stichtag} soll der Topf Überbrückungsbetrag heißen. Für Ersatzpflege zu Hause steht dann nur ein Teil bereit, je nach Pflegegrad bis zu ${R.vertretungNeu2} bis ${R.vertretungNeu5}. Bei tage- oder wochenweiser Vertretung läuft die Hälfte des Pflegegelds weiter, für bis zu ${R.vertretungDauer} im Jahr. Fällt Ayşe an einem Tag für weniger als ${R.vertretungStundenweise} aus, wird das Pflegegeld nicht gekürzt.`,
         claims: [
           {
             statement: `Für Verhinderungs- und Kurzzeitpflege steht ab Pflegegrad 2 ein Gemeinsamer Jahresbetrag bereit: bis zu ${R.vertretung}.`,
             kind: "law",
             refs: ["sgb11-42a", "sgb11-39", "gb-verhinderung"],
+          },
+          {
+            statement: `Während Verhinderungs- und Kurzzeitpflege wird die Hälfte des bisherigen Pflegegelds weitergezahlt, jeweils für bis zu ${R.vertretungDauer} im Kalenderjahr.`,
+            kind: "law",
+            refs: ["sgb11-37"],
+          },
+          {
+            statement: `Ist die Pflegeperson nur stundenweise und weniger als ${R.vertretungStundenweise} am Tag verhindert, wird das Pflegegeld nicht gekürzt.`,
+            kind: "recommendation",
+            refs: ["gb-verhinderung"],
           },
           {
             statement: `Nach dem Gesetzesbeschluss tritt ab ${R.stichtag} ein Überbrückungsbetrag in gleicher Höhe an diese Stelle. Für die Verhinderungspflege darf davon nur ein Teil verwendet werden.`,
@@ -310,7 +325,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         {
           text: "Ayşe liegt mit Grippe im Bett und kann nicht helfen.",
           target: 3,
-          feedback: "Auch bei Krankheit zahlt die Kasse eine Vertretung. Der Antrag geht noch nachträglich mit den Belegen.",
+          feedback: `Auch bei Krankheit zahlt die Kasse eine Vertretung. Der Antrag geht noch nachträglich mit den Belegen, ${R.vertretungAntrag}.`,
         },
       ],
     },
@@ -368,10 +383,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Für den plötzlichen Fall gibt es die kurze Auszeit. Kim darf bis zu ${R.akutTage} fehlen, um Walters Pflege zu organisieren. Das gilt in jedem Betrieb, auch in einem kleinen, und auch, wenn der Pflegegrad noch nicht feststeht. Kim muss sofort Bescheid geben und auf Verlangen eine Bescheinigung vorlegen. Zahlt der Betrieb in dieser Zeit nicht weiter, gibt es auf Antrag Pflegeunterstützungsgeld von Walters Pflegekasse, für bis zu ${R.unterstuetzungsgeld}. Teilen sich Geschwister die Auszeit, zählen ihre Tage zusammen.`,
+        text: `Für den plötzlichen Fall gibt es die kurze Auszeit. Kim darf bis zu ${R.akutTage} fehlen, um Walters Pflege zu organisieren. Dieses Recht gibt es nur für nahe Angehörige, etwa Eltern oder Schwiegereltern. Es gilt in jedem Betrieb, auch in einem kleinen, und auch, wenn der Pflegegrad noch nicht feststeht. Kim muss sofort Bescheid geben und auf Verlangen eine Bescheinigung vorlegen. Zahlt der Betrieb in dieser Zeit nicht weiter, gibt es auf Antrag Pflegeunterstützungsgeld von Walters Pflegekasse, für bis zu ${R.unterstuetzungsgeld}. Bei diesem Geld zählen die Tage aller Geschwister zusammen.`,
         claims: [
           {
-            statement: `Beschäftigte dürfen in einer akuten Pflegesituation bis zu ${R.akutTage} fehlen, unabhängig von der Größe des Betriebs. Es genügt, dass der Angehörige voraussichtlich pflegebedürftig ist.`,
+            statement: `Für nahe Angehörige dürfen Beschäftigte in einer akuten Pflegesituation bis zu ${R.akutTage} fehlen, unabhängig von der Größe des Betriebs. Es genügt, dass die Pflegebedürftigkeit voraussichtlich besteht.`,
             kind: "law",
             refs: ["pflegezg-2", "pflegezg-7"],
           },
@@ -403,13 +418,23 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Beide Modelle gelten nur, wenn du nahe Angehörige zu Hause pflegst. Dazu zählen Eltern, Schwiegereltern, Großeltern, Geschwister und Ehe- oder Lebenspartner. Tanten und Onkel gehören nicht dazu. Wer für Hilde kürzer arbeiten möchte, muss sich also mit dem Betrieb einigen. Sobald du die Auszeit ankündigst und bis sie endet, darf dir der Betrieb grundsätzlich nicht kündigen. Dieser Schutz beginnt höchstens ${R.kuendigungsschutz} vor dem ersten Tag, bei einer Vereinbarung im Kleinbetrieb erst mit dem ersten Tag. Das fehlende Gehalt kannst du zum Teil mit einem zinslosen Darlehen überbrücken.`,
+        text: "Die kurze Auszeit und beide Modelle gibt es nur für nahe Angehörige. Dazu zählen Eltern, Schwiegereltern, Großeltern, Geschwister und Ehe- oder Lebenspartner. Tanten, Onkel, Nachbarn und Freunde gehören nicht dazu. Eine Nichte, die für Hilde fehlen oder kürzer arbeiten möchte, muss sich also mit dem Betrieb einigen. Für die beiden Modelle kommt noch etwas hinzu: Du pflegst zu Hause und legst dem Betrieb einen Nachweis der Pflegekasse oder des Medizinischen Dienstes vor, dass die Person pflegebedürftig ist. Stellt den Antrag auf einen Pflegegrad deshalb früh.",
         claims: [
           {
             statement: "Zu den nahen Angehörigen gehören unter anderem Eltern, Schwiegereltern, Großeltern, Geschwister, Ehe- und Lebenspartner und Kinder. Tanten und Onkel nennt das Gesetz nicht.",
             kind: "law",
             refs: ["pflegezg-7"],
           },
+          {
+            statement: "Für Pflegezeit und Familienpflegezeit ist die Pflegebedürftigkeit durch eine Bescheinigung der Pflegekasse oder des Medizinischen Dienstes nachzuweisen, bei privat Versicherten durch einen entsprechenden Nachweis.",
+            kind: "law",
+            refs: ["pflegezg-3", "fpfzg-2a"],
+          },
+        ],
+      },
+      {
+        text: `Sobald du die Auszeit ankündigst und bis sie endet, darf dir der Betrieb grundsätzlich nicht kündigen. Dieser Schutz beginnt höchstens ${R.kuendigungsschutz} vor dem ersten Tag, bei einer Vereinbarung im Kleinbetrieb erst mit dem ersten Tag. Das fehlende Gehalt kannst du zum Teil mit einem zinslosen Darlehen überbrücken.`,
+        claims: [
           {
             statement: `Von der Ankündigung an, höchstens ${R.kuendigungsschutz} vor Beginn, bis zum Ende der Freistellung darf der Arbeitgeber nur in besonderen, behördlich zugelassenen Fällen kündigen. Bei einer Vereinbarung im Kleinbetrieb beginnt der Schutz mit der Freistellung.`,
             kind: "law",
@@ -439,7 +464,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Kündige nicht als Erstes. Im Akutfall darfst du in jedem Betrieb kurz fehlen. Für länger gibt es Pflegezeit und Familienpflegezeit, im kleinen Betrieb eine Vereinbarung. Frag die Pflegekasse nach Beiträgen für deine Rente.",
+      "Kündige nicht als Erstes. Im Akutfall darfst du für nahe Angehörige kurz fehlen, in jedem Betrieb. Für länger gibt es Pflegezeit und Familienpflegezeit, im kleinen Betrieb eine Vereinbarung. Frag die Pflegekasse nach Beiträgen für deine Rente.",
     safetyNotes: safety("losingControl", "lifeWeary"),
     safetyFirst: true,
     figureId: "leave-timeline",
@@ -452,7 +477,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         "Abwarten, bis der Pflegegrad im Bescheid steht, denn vorher darf Kim nicht fehlen.",
       ],
       explanation:
-        "Die kurze Auszeit im Akutfall gilt in jedem Betrieb, und es genügt, dass Walter voraussichtlich pflegebedürftig ist. Erst für die langen Modelle kommt es auf die Größe des Betriebs an.",
+        "Walter ist Kims Vater, also ein naher Angehöriger. Für nahe Angehörige gilt die kurze Auszeit im Akutfall in jedem Betrieb, und es genügt, dass Walter voraussichtlich pflegebedürftig ist. Erst für die langen Modelle kommt es auf die Größe des Betriebs an.",
     },
     workshop: {
       kind: "classify",
@@ -463,7 +488,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         {
           text: "Walter braucht ab morgen Pflege. Kims Betrieb hat zwölf Beschäftigte.",
           target: 0,
-          feedback: "Diese Auszeit hängt nicht von der Größe des Betriebs ab.",
+          feedback: "Für Kims Vater gilt diese Auszeit, denn Eltern sind nahe Angehörige. Die Größe des Betriebs spielt keine Rolle.",
         },
         {
           text: "Toni will ein Jahr lang nur noch halbe Schichten arbeiten und Mehmet zu Hause pflegen. Die Klinik hat 900 Beschäftigte.",
@@ -478,12 +503,12 @@ export const LB4_LESSONS: readonly Lesson[] = [
         {
           text: "Alex will vier Monate ganz aussteigen, um Gerda zu Hause zu pflegen. Der Betrieb hat 40 Beschäftigte.",
           target: 1,
-          feedback: "Das passt zur Pflegezeit. Alex muss sie rechtzeitig in Textform ankündigen.",
+          feedback: "Das passt zur Pflegezeit. Alex muss sie rechtzeitig in Textform ankündigen und Gerdas Pflegebedürftigkeit nachweisen.",
         },
         {
           text: "Eine Nichte möchte für Tante Hilde kürzer arbeiten. Der Betrieb hat 300 Beschäftigte.",
           target: 2,
-          feedback: "Tanten gehören im Gesetz nicht zu den nahen Angehörigen. Es bleibt der Weg über eine Einigung oder allgemeine Teilzeitregeln.",
+          feedback: "Tanten gehören im Gesetz nicht zu den nahen Angehörigen, auch nicht bei der kurzen Auszeit. Es bleibt der Weg über eine Einigung oder allgemeine Teilzeitregeln.",
         },
       ],
     },
@@ -513,10 +538,10 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Wer muss wann Bescheid wissen: Klinik, Pflegekasse, Familie?",
         ],
         model:
-          "Zuerst rechne ich durch, was mit weniger Gehalt geht, und lasse mich zum Darlehen beraten. Dann wähle ich die Familienpflegezeit, denn ein Jahr ist für die Pflegezeit zu lang. Ich kündige sie der Klinik rechtzeitig in Textform an, mit Beginn, Dauer und den gewünschten Arbeitstagen. Meine Arbeitszeit lege ich so, dass sie unter der Grenze für die Rentenbeiträge bleibt und über der Mindestzeit der Familienpflegezeit. Der Pflegekasse melde ich mich als Pflegeperson und nenne Stunden und Tage. Am Ende prüfe ich, ob die Beiträge bei der Rentenversicherung ankommen.",
+          "Zuerst rechne ich durch, was mit weniger Gehalt geht, und lasse mich zum Darlehen beraten. Dann wähle ich die Familienpflegezeit, denn ein Jahr ist für die Pflegezeit zu lang. Ich kündige sie der Klinik rechtzeitig in Textform an, mit Beginn, Dauer und den gewünschten Arbeitstagen, und lege den Nachweis der Pflegekasse über den Pflegegrad bei. Meine Arbeitszeit lege ich so, dass sie unter der Grenze für die Rentenbeiträge bleibt und über der Mindestzeit der Familienpflegezeit. Der Pflegekasse melde ich mich als Pflegeperson und nenne Stunden und Tage. Am Ende prüfe ich, ob die Beiträge bei der Rentenversicherung ankommen.",
         criteria: [
           "Du wählst ein Modell, das zu Dauer und Betriebsgröße passt.",
-          "Du denkst an Ankündigung und Beratung.",
+          "Du denkst an Ankündigung, Nachweis und Beratung.",
           "Du sagst, wie die Rentenbeiträge zustande kommen.",
         ],
       },
@@ -566,7 +591,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Die Entlassung beginnt am ersten Tag. Die Klinik muss den Übergang vorbereiten, das heißt Entlassmanagement. Fragt gleich nach der Aufnahme nach dem Sozialdienst und sagt ehrlich, was zu Hause geht und was nicht. Ein auf die Person zugeschnittener Entlassplan bringt nach 33 Studien ein wenig: Kranke Menschen lagen im Schnitt etwas kürzer in der Klinik und kamen etwas seltener wieder.",
+        text: "Die Entlassung beginnt am ersten Tag. Die Klinik muss den Übergang vorbereiten, das heißt Entlassmanagement. Fragt gleich nach der Aufnahme nach dem Sozialdienst und sagt ehrlich, was zu Hause geht und was nicht. Ein auf die Person zugeschnittener Entlassplan bringt wahrscheinlich ein wenig: Ältere Menschen, die wegen einer Krankheit und nicht für eine Operation in der Klinik waren, lagen in Studien etwas kürzer dort und kamen etwas seltener wieder. Ob das nach einer Hüftoperation genauso ist, lässt sich daraus nicht ablesen.",
         claims: [
           {
             statement: "Zur Krankenhausbehandlung gehört ein Entlassmanagement. Versicherte haben gegenüber der Krankenkasse Anspruch auf Unterstützung dabei.",
@@ -574,7 +599,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
             refs: ["sgb5-39", "gb-entlassung"],
           },
           {
-            statement: "Ein individueller Entlassplan verkürzte den Aufenthalt um durchschnittlich 0,73 Tage und senkte das Risiko einer Wiederaufnahme leicht (RR 0,89; 95-%-KI 0,81 bis 0,97).",
+            statement: "Bei Menschen, die wegen einer Krankheit und nicht für eine Operation in der Klinik waren, verkürzte ein individueller Entlassplan den Aufenthalt wahrscheinlich um durchschnittlich 0,73 Tage (11 Studien) und senkte das Risiko einer Wiederaufnahme leicht (17 Studien; RR 0,89; 95-%-KI 0,81 bis 0,97).",
             kind: "experiment",
             refs: ["goncalves-2022"],
           },
@@ -679,7 +704,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Was ist euer zweiter Plan, wenn es zu Hause nicht geht?",
         ],
         model:
-          "Vorher fragen wir den Sozialdienst: Wer verordnet Toilettenstuhl und Haltegriffe? Kommt ein Pflegedienst schon ab Freitag? Welche Kurzzeitpflege hat Platz, falls es nicht geht? Das Bett kommt ins Wohnzimmer. Donnerstag bis Sonntag schläft Alex dort, Sam übernimmt Montag bis Mittwoch die Abende. Morgens hilft der Pflegedienst beim Waschen am Becken. Freitag vergleichen wir den Medikationsplan mit dem alten und rufen in der Praxis an. Am Dienstag ist dort der Termin. Mittwochabend entscheiden wir, was bleibt und was wir ändern.",
+          "Vorher fragen wir den Sozialdienst: Wer verordnet Toilettenstuhl und Haltegriffe? Kommt ein Pflegedienst schon ab Freitag? Welche Kurzzeitpflege hat Platz, falls es nicht geht? Das Bett kommt ins Wohnzimmer. Von Donnerstag bis Sonntag schläft Alex dort, von Montag bis Mittwoch Sam. Morgens hilft der Pflegedienst beim Waschen am Becken. Freitag vergleichen wir den Medikationsplan mit dem alten und rufen in der Praxis an. Am Dienstag ist dort der Termin. Mittwochabend entscheiden wir, was bleibt und was wir ändern.",
         criteria: [
           "Für Nacht, Körperpflege und Medikamente ist jemand zuständig.",
           "Es gibt drei klare Fragen an den Sozialdienst.",

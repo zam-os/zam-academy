@@ -58,7 +58,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Zwei Dinge verschieben die Grenze. Erstens: Andere sind in Gefahr, zum Beispiel auf der Straße oder durch einen vergessenen Herd im Mehrfamilienhaus. Zweitens: Eine Krankheit nimmt das Verstehen, und Gerda kann die Folgen nicht mehr überblicken. Dann holst du Hilfe: in der Praxis, bei der bevollmächtigten Person, wenn nötig beim Betreuungsgericht. Auch dann zählen Gerdas Wünsche, und es gilt der kleinste Eingriff, der hilft.",
+        text: `Zwei Dinge verschieben die Grenze. Erstens: Andere sind in Gefahr, zum Beispiel auf der Straße oder durch einen vergessenen Herd im Mehrfamilienhaus. Zweitens: Eine Krankheit nimmt das Verstehen, und Gerda kann die Folgen nicht mehr überblicken. Ist jemand akut in Gefahr, rufst du ${R.notruf} oder ${R.polizei}. Sonst holst du Hilfe in der Praxis und bei der bevollmächtigten Person. Kann Gerda nicht mehr selbst entscheiden und gibt es keine Vollmacht, ist das Betreuungsgericht zuständig. Auch dann zählen Gerdas Wünsche, und es gilt der kleinste Eingriff, der hilft.`,
         claims: [
           {
             statement: "Auch eine gerichtlich bestellte Betreuung folgt den Wünschen der betreuten Person. Abweichen darf sie zum Beispiel, wenn sich die Person sonst erheblich gefährdet und das wegen ihrer Krankheit nicht erkennt.",
@@ -337,7 +337,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Einfach heißt nicht kindlich. „Na, haben wir fein aufgegessen?“ macht aus Mehmet ein Kind. In Videos aus der Pflege im Heim wehrten sich Menschen mit Demenz nach solcher Babysprache häufiger als nach normalen Sätzen. In einer Studie mit 13 Heimen entschied das Los, welche zuerst eine Schulung bekamen. Danach sprachen die Teams seltener so, und die Bewohnerinnen und Bewohner wehrten sich seltener. Beides wurde in Heimen untersucht, nicht in Familien.",
+        text: "Einfach heißt nicht kindlich. „Na, haben wir fein aufgegessen?“ macht aus Mehmet ein Kind. In Videos aus der Pflege im Heim wehrten sich Menschen mit Demenz nach solcher Babysprache häufiger als nach normalen Sätzen. In einer Studie mit 13 Heimen entschied das Los, welche Teams eine Schulung bekamen. Die Schulung verringerte die Babysprache. Und wo sie stärker zurückging, ließ auch die Abwehr stärker nach. Beides wurde in Heimen untersucht, nicht in Familien.",
         claims: [
           {
             statement: "In 80 gefilmten Pflegesituationen mit 20 Menschen mit Demenz ging Babysprache häufiger mit Abwehr einher als normales Sprechen.",
@@ -345,8 +345,13 @@ export const LB2_LESSONS: readonly Lesson[] = [
             refs: ["williams-2009"],
           },
           {
-            statement: "In einer Studie mit 13 ausgelosten Heimen nahm nach einer Schulung des Personals die Babysprache ab, und die Abwehr ging zurück.",
+            statement: "In einer Studie mit 13 ausgelosten Heimen verringerte eine Schulung des Personals die Babysprache.",
             kind: "experiment",
+            refs: ["williams-2017"],
+          },
+          {
+            statement: "In derselben Studie ging ein stärkerer Rückgang der Babysprache mit einem stärkeren Rückgang der Abwehr einher. Einen direkten Vergleich der Abwehr zwischen geschulten und nicht geschulten Heimen nennt die Zusammenfassung nicht.",
+            kind: "association",
             refs: ["williams-2017"],
           },
         ],

@@ -96,7 +96,7 @@ export function judgeBlock(id: BlockId, f: FamilyFacts): BlockVerdict {
   switch (id) {
     case "akut":
       return f.acute
-        ? yes(`Bis zu ${R.akutTage}, in jedem Betrieb. Es genügt, dass voraussichtlich ein Pflegebedarf besteht.`)
+        ? yes(`Bis zu ${R.akutTage} für nahe Angehörige, in jedem Betrieb. Es genügt, dass voraussichtlich ein Pflegebedarf besteht.`)
         : no("Hier kommt nichts plötzlich. Die kurze Auszeit ist für eine akut aufgetretene Lage gedacht.");
     case "geld":
       return f.acute ? yes("Es ersetzt für die kurze Auszeit einen Teil des Gehalts. Den Antrag bekommt die Pflegekasse der gepflegten Person.") : no("Dieses Geld gibt es nur für die kurze Auszeit im Akutfall.");
@@ -111,11 +111,11 @@ export function judgeBlock(id: BlockId, f: FamilyFacts): BlockVerdict {
     case "pflegezeit":
       if (!hasPflegezeit(f.staff)) return no(`Der Anspruch gilt nur in Betrieben mit ${R.pflegezeitAb}.`);
       if (f.months > LIMITS.pflegezeitMonths) return no(`Die Pflegezeit dauert höchstens ${R.pflegezeitDauer}. Für den Wunsch reicht das nicht.`);
-      return yes(`Der Betrieb ist groß genug, und die Dauer passt. Ankündigen in Textform, mindestens ${R.pflegezeitVorlauf} vorher.`);
+      return yes(`Der Betrieb ist groß genug, und die Dauer passt. Ankündigen in Textform, mindestens ${R.pflegezeitVorlauf} vorher, und den Pflegegrad nachweisen.`);
     case "familienzeit":
       if (!hasFamilienzeit(f.staff)) return no(`Der Anspruch gilt nur in Betrieben mit ${R.familienpflegezeitAb}.`);
       if (!f.partTime) return no(`Ganz aussteigen geht damit nicht. Es bleiben mindestens ${R.familienpflegezeitStunden} Arbeit in der Woche.`);
-      return yes(`Der Betrieb ist groß genug, und Teilzeit ist gewünscht. Ankündigen mindestens ${R.familienpflegezeitVorlauf} vorher.`);
+      return yes(`Der Betrieb ist groß genug, und Teilzeit ist gewünscht. Ankündigen mindestens ${R.familienpflegezeitVorlauf} vorher und den Pflegegrad nachweisen.`);
     case "tagespflege":
       return f.grade >= 2 ? yes("Ab Pflegegrad 2 zahlt die Pflegekasse mit, ohne das Pflegegeld zu kürzen.") : no("Die Pflegekasse zahlt erst ab Pflegegrad 2 mit. Hier fehlt noch der Bescheid.");
   }
@@ -178,8 +178,12 @@ export function evaluateLeave(state: LeaveState) {
   const solvedNow = isSolved(family, state.picked);
   const pension = pensionCheck(family.grade, state.care, state.days, state.work);
 
+  /** The pension rule asks for few hours of work, the Familienpflegezeit for at least 15. */
+  const partTimeGap = state.moved && blocks.some((b) => b.id === "familienzeit" && b.picked && b.fits) && state.work < LIMITS.minWorkHours;
+
   let summary: string;
-  if (!picked.length) summary = `Wähl die Bausteine, die zu ${family.carer}s Lage passen.`;
+  if (!picked.length) summary = `Wähl die Bausteine, die zur Lage von ${family.carer} passen.`;
+  else if (solvedNow && partTimeGap) summary = "Alle passenden Bausteine sind dabei. Die Arbeitszeit reicht aber nicht für die Familienpflegezeit.";
   else if (solvedNow) summary = `Familie ${family.nr} hat einen Plan: Alle passenden Bausteine sind dabei.`;
   else if (wrong.length) summary = wrong.length === 1 ? "Ein Baustein passt hier nicht." : `${wrong.length} Bausteine passen hier nicht.`;
   else summary = missing === 1 ? "Bis hierher passt alles. Ein Baustein fehlt noch." : `Bis hierher passt alles. Es fehlen noch ${missing} Bausteine.`;
@@ -188,7 +192,6 @@ export function evaluateLeave(state: LeaveState) {
     ...(pension.grade ? [] : ["mindestens Pflegegrad 2"]),
     ...SLIDERS.filter((s) => !pension.met[s.id]).map((s) => (s.id === "care" ? `${s.rule} Pflege` : s.id === "days" ? `verteilt auf ${s.rule}` : `${s.rule} Arbeit`)),
   ];
-  const partTimeGap = state.picked.includes("familienzeit") && judgeBlock("familienzeit", family).fits && state.work < LIMITS.minWorkHours;
   const pensionText = pension.paid
     ? partTimeGap
       ? `Rentenbeiträge: Die Bedingungen sind erfüllt. Für die Familienpflegezeit sind es aber zu wenige Arbeitsstunden, nötig sind mindestens ${R.familienpflegezeitStunden}.`
@@ -203,8 +206,9 @@ export function evaluateLeave(state: LeaveState) {
     wrong,
     solvedNow,
     pension,
-    statusLevel: (solvedNow ? "ok" : wrong.length ? "hazard" : "caution") as "ok" | "caution" | "hazard",
-    pill: solvedNow ? "gelöst" : !picked.length ? "noch offen" : wrong.length ? "passt noch nicht" : "unterwegs",
+    partTimeGap,
+    statusLevel: (solvedNow && !partTimeGap ? "ok" : wrong.length ? "hazard" : "caution") as "ok" | "caution" | "hazard",
+    pill: solvedNow && partTimeGap ? "zu wenig Arbeitszeit" : solvedNow ? "gelöst" : !picked.length ? "noch offen" : wrong.length ? "passt noch nicht" : "unterwegs",
     summary,
     notes: picked.map((b) => `${b.fits ? "Passt" : "Passt nicht"}: ${b.label}. ${b.reason}`),
     side: state.moved ? { level: (pension.paid && !partTimeGap ? "ok" : "caution") as "ok" | "caution" | "hazard", text: pensionText } : null,
@@ -215,7 +219,7 @@ export function evaluateLeave(state: LeaveState) {
       {
         id: "rente",
         label: "Für Toni Rentenbeiträge ausgelöst, ohne die Familienpflegezeit zu verlieren (Familie 3)",
-        done: family.id === "toni" && hasPicked("familienzeit") && pension.paid && state.work >= LIMITS.minWorkHours,
+        done: family.id === "toni" && hasPicked("familienzeit") && !wrong.length && pension.paid && !partTimeGap,
       },
     ],
   };

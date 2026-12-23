@@ -17,11 +17,11 @@ export const CARE_DAY: readonly {
   readonly name: readonly string[];
   readonly marks: readonly (readonly [number, string])[];
 }[] = [
-  { module: "selfCare", name: ["Selbstversorgung"], marks: [[7.5, "waschen"], [12.5, "essen"], [19.5, "ausziehen"]] },
+  { module: "selfCare", name: ["Selbstversorgung"], marks: [[9, "waschen, anziehen"], [19.5, "ausziehen"]] },
   { module: "illness", name: ["Umgang mit", "der Krankheit"], marks: [[8.5, "Tabletten"], [18, "Tabletten"]] },
   { module: "mind", name: ["Verstehen und", "Verhalten"], marks: [[15, "Tag vergessen"]] },
   { module: "daily", name: ["Alltag und", "Kontakte"], marks: [[11, "Tag planen"], [16.5, "Besuch"]] },
-  { module: "mobility", name: ["Mobilität"], marks: [[7, "aufstehen"], [26, "zur Toilette"]] },
+  { module: "mobility", name: ["Mobilität"], marks: [[8, "aufstehen"], [21.5, "hinlegen"]] },
 ];
 export const DAY_FROM = 6;
 export const DAY_X0 = 160;
@@ -45,7 +45,7 @@ export const WEEK_BRICKS: readonly { readonly name: string; readonly cells: read
 /** Months on the axis of the leave timeline; ten working days are two calendar weeks. */
 export const monthX = (months: number): number => 32 + months * 27;
 export const LEAVES: readonly { readonly name: string; readonly months: number; readonly rule: string; readonly tone: Tone }[] = [
-  { name: "Kurze Auszeit im Akutfall", months: 0.46, rule: "jeder Betrieb", tone: "warn" },
+  { name: "Kurze Auszeit im Akutfall", months: 0.46, rule: "jeder Betrieb, nur nahe Angehörige", tone: "warn" },
   { name: "Pflegezeit", months: 6, rule: `Betriebe mit ${R.pflegezeitAb}`, tone: "a" },
   { name: "Familienpflegezeit", months: 24, rule: `Betriebe mit ${R.familienpflegezeitAb}`, tone: "b" },
   { name: "Beiträge für die Rente", months: 24, rule: `ab Pflegegrad 2, höchstens ${LIMITS.pensionMaxWork} Stunden Arbeit je Woche`, tone: "ok" },
@@ -54,8 +54,8 @@ export const LEAVES: readonly { readonly name: string; readonly months: number; 
 const PATH: readonly { readonly when: string; readonly name: string; readonly rows: readonly string[]; readonly tone: Tone }[] = [
   { when: "Vorher", name: "Packen", rows: ["Medikationsplan,", "Brille, Hörgerät,", "Uhr, Foto,", "Kopien"], tone: "a" },
   { when: "Tag 1", name: "Ansagen", rows: ["Früheres Delir,", "Schlafmittel,", "Sozialdienst", "anfragen"], tone: "b" },
-  { when: "Nach der OP", name: "Besuchen", rows: ["Kurz und oft,", "Hörgerät an,", "Tag nennen,", "trinken helfen"], tone: "c" },
-  { when: "Vor der Entlassung", name: "Planen", rows: ["Pflegegrad,", "Hilfsmittel,", "wer hilft", "ab Tag 1?"], tone: "a" },
+  { when: "Nach der OP", name: "Besuchen", rows: ["Kurz und oft,", "Hörgerät an,", "Tag nennen,", "Trinken klären"], tone: "c" },
+  { when: "Vor der Entlassung", name: "Planen", rows: ["Pflegegrad,", "Hilfsmittel,", "wer hilft", "zu Hause?"], tone: "a" },
   { when: "Zu Hause", name: "Prüfen", rows: ["Alter und neuer", "Medikationsplan,", "Termin in", "der Praxis"], tone: "ok" },
 ];
 
@@ -66,7 +66,7 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
     caption: "Jeder Punkt ist eine Hilfe durch andere. Rechts steht, wie stark der Bereich in die Rechnung eingeht.",
     ariaLabel: "Fünf Zeilen: wann Hilde Hilfe braucht und wie stark der Bereich zählt",
     parts: [
-      { id: "self", label: "Selbstversorgung", subtitle: "Waschen, Anziehen, Essen, Toilette", detail: "Dieser Bereich zählt am meisten. Schreib jede Handlung einzeln auf: Rücken waschen, Strümpfe anziehen, Fleisch schneiden." },
+      { id: "self", label: "Selbstversorgung", subtitle: "Waschen, Anziehen, Essen, Toilette", detail: "Dieser Bereich zählt am meisten. Schreib jede Handlung einzeln auf: Rücken waschen, Strümpfe anziehen, Knöpfe schließen." },
       { id: "illness", label: "Krankheit", subtitle: "Tabletten, Verbände, Arztbesuche", detail: "Auch kleine Handgriffe zählen, wenn Hilde sie nicht allein schafft: Tabletten bereitlegen, Blutdruck messen, zur Praxis begleiten." },
       { id: "mind", label: "Verstehen und Verhalten", subtitle: "Von beiden zählt nur der höhere Wert", detail: "Zum Verstehen gehört, ob Hilde Tag und Ort weiß und Gesprächen folgen kann. Zum Verhalten gehören Unruhe, Angst oder Abwehr." },
       { id: "daily", label: "Alltag und Kontakte", subtitle: "Den Tag gestalten, Menschen treffen", detail: "Kann Hilde den Tag planen, sich beschäftigen und Besuch verabreden? Oder muss immer jemand den Anstoß geben?" },
@@ -134,12 +134,12 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
   "leave-timeline": {
     id: "leave-timeline",
     title: "Kurz, mittel, lang: Zeit für die Pflege",
-    caption: `Die Balken sind maßstäblich über ${R.familienpflegezeitDauer} gezeichnet. Pflegezeit und Familienpflegezeit zusammen dauern höchstens so lange.`,
+    caption: `Die Balken sind maßstäblich über ${R.familienpflegezeitDauer} gezeichnet. Pflegezeit und Familienpflegezeit zusammen dauern höchstens so lange. Alle drei Freistellungen gibt es nur für nahe Angehörige.`,
     ariaLabel: `Zeitstrahl über ${R.familienpflegezeitDauer} mit vier Zeilen`,
     parts: [
-      { id: "acute", label: "Kurze Auszeit", subtitle: "Bescheid geben und sofort fehlen dürfen", detail: `Bis zu ${R.akutTage}, um die Pflege zu organisieren. Das gilt auch im kleinsten Betrieb. Zahlt der Betrieb nicht weiter, hilft das Pflegeunterstützungsgeld.` },
-      { id: "care", label: "Pflegezeit", subtitle: "Ganz oder teilweise aussteigen", detail: `Bis zu ${R.pflegezeitDauer}. Du kündigst sie mindestens ${R.pflegezeitVorlauf} vorher in Textform an. In kleineren Betrieben braucht es eine Vereinbarung.` },
-      { id: "family", label: "Familienpflegezeit", subtitle: "In Teilzeit weiterarbeiten", detail: `Bis zu ${R.familienpflegezeitDauer} mit mindestens ${R.familienpflegezeitStunden} Arbeit in der Woche. Die Ankündigung braucht mindestens ${R.familienpflegezeitVorlauf} Vorlauf.` },
+      { id: "acute", label: "Kurze Auszeit", subtitle: "Bescheid geben und sofort fehlen dürfen", detail: `Bis zu ${R.akutTage}, um die Pflege zu organisieren. Das gilt für nahe Angehörige, auch im kleinsten Betrieb. Zahlt der Betrieb nicht weiter, hilft das Pflegeunterstützungsgeld.` },
+      { id: "care", label: "Pflegezeit", subtitle: "Ganz oder teilweise aussteigen", detail: `Bis zu ${R.pflegezeitDauer}. Du kündigst sie mindestens ${R.pflegezeitVorlauf} vorher in Textform an und weist die Pflegebedürftigkeit nach. In kleineren Betrieben braucht es eine Vereinbarung.` },
+      { id: "family", label: "Familienpflegezeit", subtitle: "In Teilzeit weiterarbeiten", detail: `Bis zu ${R.familienpflegezeitDauer} mit mindestens ${R.familienpflegezeitStunden} Arbeit in der Woche. Die Ankündigung braucht mindestens ${R.familienpflegezeitVorlauf} Vorlauf und den Nachweis der Pflegebedürftigkeit.` },
       { id: "pension", label: "Rentenbeiträge", subtitle: "Solange die Bedingungen stimmen", detail: `Wenigstens ${R.rentePflege} Pflege an mindestens ${R.renteTageDativ} in der Woche, dazu höchstens ${R.renteErwerb} Erwerbsarbeit. Die Beiträge zahlt die Pflegekasse. Eine feste Dauer gibt es nicht.` },
     ],
     renderSvg: (sel) =>
@@ -166,8 +166,8 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
     parts: [
       { id: "pack", label: "Packen", subtitle: "Bevor es losgeht", detail: "Der Medikationsplan muss vollständig sein, auch mit Schlafmitteln und Mitteln ohne Rezept. Batterien für das Hörgerät nicht vergessen." },
       { id: "tell", label: "Ansagen", subtitle: "Beim Aufnahmegespräch", detail: "Hatte Gerda schon einmal ein Delir? Gibt es eine Demenz, eine Vollmacht, eine Patientenverfügung? Fragt gleich nach dem Sozialdienst." },
-      { id: "visit", label: "Besuchen", subtitle: "Kurz und oft, höchstens zu zweit", detail: "Vertraute Menschen geben Halt. Wirkt Gerda plötzlich verwirrt oder ungewohnt still, sagt ihr es sofort dem Personal." },
-      { id: "plan", label: "Planen", subtitle: "Einige Tage vor der Entlassung", detail: "Pflegegrad beantragen, Hilfsmittel verordnen lassen, Pflegedienst suchen. Reicht die Zeit nicht, fragt nach Kurzzeit- oder Übergangspflege." },
+      { id: "visit", label: "Besuchen", subtitle: "Kurz und oft, höchstens zu zweit", detail: "Vertraute Menschen geben Halt. Fragt das Team, wann Gerda aufstehen und was Gerda trinken darf. Wirkt Gerda plötzlich verwirrt oder ungewohnt still, sagt ihr es sofort dem Personal." },
+      { id: "plan", label: "Planen", subtitle: "So früh wie möglich, nicht erst am letzten Tag", detail: "Pflegegrad beantragen, sobald länger Hilfe nötig scheint, Hilfsmittel verordnen lassen, Pflegedienst suchen. Reicht die Zeit nicht, fragt nach Kurzzeit- oder Übergangspflege." },
       { id: "check", label: "Prüfen", subtitle: "Die ersten Tage zu Hause", detail: "Vergleicht die Medikationspläne und fragt bei Unterschieden nach. Klärt, wer in der ersten Nacht da ist und wann der Termin in der Praxis ist." },
     ],
     renderSvg: (sel) =>

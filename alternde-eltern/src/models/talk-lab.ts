@@ -220,6 +220,7 @@ export function evaluateTalk(state: TalkState) {
   const said = sentences.filter((s) => s !== undefined);
   const complete = said.length === STEP_IDS.length;
   const pressure = said.filter((s) => s.traits.includes("pressure")).length;
+  const cautions = said.filter((s) => s.verdict === "caution").length;
   const solvedNow = said.length === STEP_IDS.length && said.every((s) => s.verdict === "right");
   const worst = said.some((s) => s.verdict === "hazard") ? "hazard" : "caution";
 
@@ -231,7 +232,7 @@ export function evaluateTalk(state: TalkState) {
       : `Gespräch ${talk.nr} ist geführt. Walter hat trotzdem Nein gesagt. Das darf Walter.`;
   else if (pressure) summary = pressure === 1 ? "Ein Satz macht Druck." : `${pressure === 2 ? "Zwei" : "Drei"} Sätze machen Druck.`;
   else if (worst === "hazard") summary = "Kein Druck, aber dieser Schluss passt hier nicht.";
-  else if (said.some((s) => s.verdict === "caution")) summary = "Kein Druck. Ein Satz weicht aber noch aus.";
+  else if (cautions) summary = `Kein Druck, aber ${cautions === 1 ? "ein Satz passt" : `${cautions === 2 ? "zwei" : "drei"} Sätze passen`} noch nicht.`;
   else summary = "Bis hierher passt es. Wähl die übrigen Sätze.";
 
   const has = (...ids: readonly string[]): boolean => ids.every((id) => state.solved.includes(id));

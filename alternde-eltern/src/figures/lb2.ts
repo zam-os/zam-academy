@@ -11,7 +11,7 @@ export const FREEDOM_STEPS: readonly {
 }[] = [
   { name: ["Nichts", "sagen"], freedom: 4, danger: 4, rows: ["Gerda ahnt nichts", "von deiner Sorge."], tone: "a" },
   { name: ["Offen", "ansprechen"], freedom: 4, danger: 3, rows: ["Gerda weiß Bescheid", "und wählt selbst."], tone: "b" },
-  { name: ["Zusammen", "anpassen"], freedom: 4, danger: 1, rows: ["Standfeste Leiter,", "nie allein im Haus."], tone: "ok" },
+  { name: ["Zusammen", "anpassen"], freedom: 4, danger: 1, rows: ["Standfeste Leiter,", "putzen nicht allein."], tone: "ok" },
   { name: ["Heimlich", "wegnehmen"], freedom: 1, danger: 1, rows: ["Das Vertrauen", "leidet mit."], tone: "warn" },
 ];
 

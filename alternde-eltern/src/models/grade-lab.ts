@@ -150,31 +150,36 @@ export function evaluateGrade(state: GradeState) {
   else if (right) summary = matters ? `Stimmt: Bei ${person.title} ändert der Stichtag den Pflegegrad.` : `Stimmt: Bei ${person.title} bleibt der Pflegegrad gleich.`;
   else summary = "Schalt zwischen den beiden Tagen hin und her und vergleich den Pflegegrad.";
 
-  const notes: string[] = [];
-  if (solvedNow) notes.push(line("old"), line("new"));
-  if (gain !== null && module) {
-    notes.push(
-      gain
-        ? `Eine Stufe mehr Hilfe bei „${module.label}“ bringt ${pointsText(gain)} Punkte dazu.`
-        : `Eine Stufe mehr Hilfe bei „${module.label}“ ändert hier nichts, denn von Verstehen und Verhalten zählt nur der höhere Wert.`,
-    );
+  const most = gain !== null && MODULES.every((m) => gainOf(version!, person.points, m.id) <= gain);
+  /** Answers to the questions 3 and 4; they do not depend on the verdict about the key date. */
+  const answers: { readonly level: "ok" | "caution"; readonly text: string }[] = [];
+  if (module) {
+    const more = `Eine Stufe mehr Hilfe bei „${module.label}“`;
+    answers.push({
+      level: most ? "ok" : "caution",
+      text:
+        gain === null
+          ? "Wähl zuerst bei Frage 1 den Tag des Antrags. Dann rechnet das Labor aus, was eine Stufe mehr bringt."
+          : !gain
+            ? `${more} ändert hier nichts, denn von Verstehen und Verhalten zählt nur der höhere Wert.`
+            : `${more} bringt ${pointsText(gain)} Punkte dazu${most ? ", mehr als in jedem anderen Bereich." : ". In einem anderen Bereich zählt sie mehr."}`,
+    });
   }
+  if (reason) answers.push({ level: reason.verdict === "right" ? "ok" : "caution", text: `Frage zur Diagnose: ${reason.text}` });
 
   return {
     person,
     version,
     result,
     gain,
-    module,
-    reason,
+    answers,
     solvedNow,
     statusLevel: (solvedNow ? "ok" : "caution") as "ok" | "caution" | "hazard",
     pill: solvedNow ? "gelöst" : version ? gradeName(result!.grade) : "noch offen",
     summary,
-    notes,
-    side: reason ? { level: (reason.verdict === "right" ? "ok" : "caution") as "ok" | "caution" | "hazard", text: `Frage zur Diagnose: ${reason.text}` } : null,
+    notes: solvedNow ? [line("old"), line("new")] : [],
     goals: [
-      { id: "gewicht", label: "Den Bereich gefunden, in dem eine Stufe mehr Hilfe am meisten zählt", done: gain !== null && state.extra === "selfCare" },
+      { id: "gewicht", label: "Den Bereich gefunden, in dem eine Stufe mehr Hilfe am meisten zählt", done: most },
       { id: "stichtag", label: "Bei allen drei Personen entschieden, ob der Stichtag den Pflegegrad ändert", done: PERSONS.every((p) => state.solved.includes(p.id)) },
       { id: "diagnose", label: "Den Grund gefunden, warum die Diagnose in der Rechnung fehlt", done: reason?.verdict === "right" },
     ],
