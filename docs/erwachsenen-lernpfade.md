@@ -256,18 +256,19 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 
 - **Bereich / Themenfeld:** Familie & Fürsorge › Alternde Eltern (`alternde-eltern`)
 - **Zielgruppe:** Erwachsene
-- **Zielbild:** Alternde Eltern frühzeitig, respektvoll und gut organisiert begleiten — ohne erst in der akuten Krise überfordert zu sein und ohne dabei die eigene Gesundheit und die eigene Kernfamilie aufzureiben.
-- **Fachgrundlage:** Bundesministerium für Gesundheit (BMG — Pflegeleistungen & Pflegegrade), Bundesministerium der Justiz und für Verbraucherschutz (BMJV — Betreuungsrecht, Vorsorgevollmacht, Patientenverfügung), Bundesarbeitsgemeinschaft der Seniorenorganisationen (BAGSO), kommunale Pflegestützpunkte.
-- **Geplante Etappen (ca. 14–16 Lektionen):**
-  1. **Veränderungen früh und achtsam erkennen:** Zwischen normalem Altern und Unterstützungsbedarf unterscheiden (Mobilität, Sturzrisiko, Ernährung/Trinken, Medikation, Hör-/Sehverlust, soziale Vereinsamung); Autonomie so lange wie möglich bewahren.
-  2. **Gespräche auf Augenhöhe führen:** Den sensiblen Rollenwechsel zwischen erwachsenem Kind und Eltern meistern; schwierige Themen (Hilfe im Haushalt, Wohnsicherheit, Autofahren, Vorsorge) ohne Bevormundung ansprechen.
-  3. **Vorsorge & Ordnung vor dem Ernstfall:** Unterschied und Zusammenspiel von Vorsorgevollmacht, Betreuungsverfügung und Patientenverfügung (Überblick ohne Rechtsberatung); Aufbau einer aktuellen Notfall- und Dokumentenmappe (Medikamentenplan, Ärzte, Versicherungen, Kontakte).
-  4. **Pflegesystem, Entlastung & eigene Grenzen:** Überblick über Pflegegrade, Pflegegeld, Pflegesachleistungen, Entlastungsbetrag, Verhinderungs- und Kurzzeitpflege; kostenlose Beratung (Pflegestützpunkte) nutzen; Verantwortung im Umfeld/unter Geschwistern teilen und die eigene Belastbarkeit in der „Sandwich-Generation“ schützen.
-- **Interaktive Labore & Visualisierungen:**
-  - *Vorsorge- & Dokumenten-Kompass:* Interaktive SVG-Übersicht, welche Verfügung in welcher Situation greift (Unfall/Handlungsunfähigkeit vs. medizinische Behandlung vs. gerichtliche Betreuung).
-  - *Sandwich-Belastungswaage:* Maßstäbliche SVG-Waage für Wochenstunden (Erwerbsarbeit, Kinder, Elternhilfe, eigene Erholung) — zeigt, wann Entlastungsleistungen und Aufgabenteilung zwingend werden.
-  - *Gesprächs- & Pflegesystem-Fallwerkstatt:* Konkrete Situationen (z. B. nach einem Krankenhausaufenthalt, abwehrende Reaktion der Eltern, Auswahl passender Entlastungsangebote).
-- **ZAM-Kartenfokus:** Abgrenzung Vorsorgevollmacht / Betreuungsverfügung / Patientenverfügung, Kernleistungen der Pflegeversicherung (Pflegegeld, Sachleistung, Entlastungsbetrag, Verhinderungspflege), erste Anlaufstellen, zentrale Gesprächsprinzipien.
+- **Vertiefter Konzept- und Auswahlplan:** [Wissenschaftliche Grundlegung, Horizontweitung, Wirksamkeitsmodell & Stoffauswahlplan](plans/2026-12-23-alternde-eltern-konzept.md)
+- **Zielbild:** Alternde Eltern so begleiten, dass sie möglichst lange selbst bestimmen, Notfälle erkannt werden, Zuständigkeiten rechtzeitig geklärt sind und die Last auf mehrere Schultern verteilt bleibt, ohne die eigene Gesundheit und die eigene Kernfamilie aufzureiben.
+- **Fachgrundlage:** Betreuungsrecht (§§ 1358, 1814 bis 1831 BGB), SGB XI mit dem Pflegeneuordnungsgesetz (Drucksache 727/26), PflegeZG, FPfZG, § 94 Abs. 1a SGB XII, BMG, BMJV, Zentrales Vorsorgeregister, S3-Patientenleitlinie Delir (AWMF 109-001), gesund.bund.de, Deutsche Alzheimer Gesellschaft, Stiftung ZQP, Polizeiliche Kriminalprävention sowie Cochrane-Reviews zu Delir, Stürzen, Klinikentlassung und Palliativversorgung. Die S3-Leitlinie zu pflegenden Angehörigen ist abgelaufen und wird nicht als gültiger Beleg verwendet.
+- **Einordnung:** Keine Rechts- oder Pflegeberatung und keine Diagnose. Das Paket fragt keine echten Gesundheits-, Kontakt- oder Finanzdaten ab. Beträge, Punktschwellen und Fristen stehen nur in einer datierten Tabelle, weil sich das Pflegerecht 2027, 2028 und 2029 ändert; Karten fragen sie nicht ab. Widerlegte oder unbelegte Aussagen (Kinder dürften im Notfall entscheiden, Demenztest für zu Hause, Hörgeräte gegen Demenz, „24-Stunden-Pflege“ durch eine Person) werden nicht gelehrt.
+- **Geplante Etappen — Variante B (6 Lernbereiche, 22 Lektionen, Vorschlag: Stufe 1 = LB 1 & LB 3 mit 8 Lektionen und verbindlichen Schutzhinweisen):**
+  1. **Veränderungen und Notfälle erkennen (Stufe 1 · 4 Lektionen):** Plötzliche Verwirrtheit als Notfall; beobachten statt deuten; Vergesslichkeit, Demenz und Depression abklären; Hören, Sehen und Kontakt.
+  2. **Auf Augenhöhe reden (Stufe 2 · 4 Lektionen):** Selbstbestimmung achten; Hilfe anbieten; Reden bei Demenz; Autofahren ansprechen.
+  3. **Vorsorge und Ordnung (Stufe 1 · 4 Lektionen):** Vollmacht und Betreuung; Patientenverfügung und Wünsche; Notfallmappe und digitale Konten; Telefonbetrug.
+  4. **Das Pflegesystem nutzen (Stufe 2 · 4 Lektionen):** Pflegegrad beantragen; Leistungen kombinieren; Beruf und Pflege; Krankenhaus und Entlassung.
+  5. **Zu Hause sicher und selbstbestimmt (Stufe 3 · 3 Lektionen):** Sturz und Wohnung; Medikamente, Trinken und Hitze; wenn es zu Hause nicht mehr geht.
+  6. **Eigene Grenzen, Krise und Abschied (Stufe 3 · 3 Lektionen):** Aufgaben teilen und Entlastung; Krise und Gewalt; Abschied und Trauer.
+- **Interaktive Labore & Visualisierungen:** Jede Lektion erhält ein interaktives SVG-Schaubild und eine kleine Werkstatt; dazu **8 Hauptlabore** mit erfundenen Personen (*Alex & Sam* mit *Gerda*, *Kim* mit *Walter*, *Toni* mit *Ayşe* und *Mehmet*, *Renate* mit *Hilde*): Zeichen-Lotse, Vorsorge-Kompass, Anruf-Prüfstand, Gesprächswerkstatt, Pflegegrad-Rechner (alte und neue Rechtslage), Freistellungs- und Leistungsplaner, Zuhause-Check, Belastungswaage (zeigt Stunden, nie einen Gesundheitswert).
+- **ZAM-Kartenfokus:** 88 Karten (`typical_age_min: 18`, `topic_code: "etappe-<n>"`) mit dauerhaftem Entscheidungswissen: Delir als Notfall, wer mit welcher Vollmacht entscheiden darf, was ein Pflegegrad misst, Rückrufregel bei verdächtigen Anrufen, Grenzen eigener Entscheidungen bei Medikamenten, Hilfewege in der Krise. Übungen gegen Stürze, FAST-Test und Hitzschlag bleiben bei `gesunder-koerper`; Abgrenzung im Konzept, Abschnitt 5.4.
 
 ---
 
