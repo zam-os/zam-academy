@@ -287,21 +287,6 @@
   ],
   "planned_packages": [
     {
-      "id": "gesunder-koerper",
-      "title": "Gesunder Körper im Alltag",
-      "subject": "koerper-alltag",
-      "audience": "Erwachsene",
-      "desc": "Schlaf, Alltagsbewegung, Grundkraft und Rückengesundheit trotz Vollzeitjob und Familienverpflichtungen verlässlich erhalten, damit Körper und Belastbarkeit langfristig tragfähig bleiben.",
-      "outcome": "Erholsamerer Schlaf, realistische Bewegung ohne Fitnessstudio-Druck und ein belastbarer Rücken im Alltag.",
-      "basis": "WHO-Bewegungsleitlinien, DGSM (Schlafmedizin), BIÖG / BZgA",
-      "topics": [
-        "Schlafdruck, Rhythmus & Erholung",
-        "Alltagsbewegung statt Perfektionismus",
-        "Grundkraft, Haltung & Rückengesundheit",
-        "Belastungssteuerung & Vorsorge"
-      ]
-    },
-    {
       "id": "alternde-eltern",
       "title": "Fürsorge für alternde Eltern",
       "subject": "alternde-eltern",
@@ -5997,6 +5982,26 @@
         "Stabil bleiben & Belastung senken"
       ],
       "desc": "Lernpfad für Erwachsene im Weltwissen (LB 1–LB 6): Warum Erholung an belastenden Tagen schwerer fällt, welche Art von Müdigkeit was braucht, warum die Umgebung mehr hilft als Willenskraft und welche Warnzeichen zuerst Hilfe brauchen (112, Arztpraxis, Suchtberatung). Danach geht es ums Anfangen: Aufschieben als Ausweichen vor einem Gefühl, der erste Handgriff, Wenn-Dann-Pläne mit Hindernis, Zeit schätzen und streichen. Lernbereich 3 zeigt, wann Medien erholen und wann sie zur Flucht werden, wie Serien, Spiele und Handy ein Ende bekommen und was Alkohol mit dem Schlaf macht. Lernbereich 4 führt zu echter Erholung: vier Erholungserfahrungen, kurze Pausen, Bewegung und Natur, Menschen, Hobby und Sinn. In Lernbereich 5 geht es um den Feierabend: Übergang, Erreichbarkeit, elf Stunden Ruhezeit (§ 5 ArbZG), offene Aufgaben parken, spätes Zubettgehen und Müdigkeit am Steuer. Lernbereich 6 hält das Erreichte: Gewohnheiten für schlechte Tage, ein Wochenplan mit Neustart und die Wege im Betrieb, wenn die Last selbst zu hoch ist (§§ 5, 16, 17 ArbSchG). Bei jeder Kernaussage steht, wie sicher sie belegt ist. 22 Lektionen mit Schaubildern, acht Hauptlaboren, Aufgaben auf zwei Stufen und 88 ZAM-Karten."
+    },
+    {
+      "id": "gesunder-koerper",
+      "app": "gesunder-koerper",
+      "version": "0.0",
+      "title": "Gesunder Körper im Alltag",
+      "fach": "koerper-alltag",
+      "grade": null,
+      "school": null,
+      "audience": "Erwachsene",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Schlafen",
+        "In Bewegung kommen"
+      ],
+      "desc": "Lernpfad für Erwachsene im Weltwissen (Stufe 1: LB 1 und LB 2): Wie Schlafdruck und innere Uhr zusammenspielen, welche Schlaftipps geprüft sind, wann Schlafprobleme in die Praxis gehören und wie du nach der Nachtschicht schläfst. Danach sicher in Bewegung kommen: Warnzeichen für Herzinfarkt, Schlaganfall, Herzstillstand, Rücken-Notfall und Hitzschlag mit der ersten Handlung (112), die Wochenempfehlung der WHO aus Alltagsbausteinen, Schritte und Sprechtest, Gehpausen und Treppen. An jeder Kernaussage steht, wie gut sie belegt ist."
     }
   ]
 }

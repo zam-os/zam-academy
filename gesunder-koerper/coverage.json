@@ -1,0 +1,508 @@
+{
+  "schema": 1,
+  "checked": "2026-12-23",
+  "curriculum": "docs/plans/2026-12-23-gesunder-koerper-konzept.md",
+  "source_audit": "docs/gesunder-koerper-quellen.md",
+  "audience": "Erwachsene (ab 18)",
+  "subject": "koerper-alltag",
+  "stage": "Stufe 1: Lernbereich 1 und 2 (Version 0.0)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Erste-Hilfe-Kurs. Rechtliche Hinweise sind keine Rechtsberatung.",
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du erklärst mit zwei Vorgängen, warum jemand abends wach oder nachmittags müde ist, und leitest daraus Aufstehzeit, Licht und Zeitpunkt eines Nickerchens ab",
+      "lessons": [
+        "schlafdruck-innere-uhr"
+      ],
+      "evidence": "Schaubild Zwei Vorgänge; Hauptlabor 1a (Schlafdruck & innere Uhr mit Aufstehzeit, Nickerchen, Licht am Morgen und Abend); Werkstatt „Was bewegt was?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du ordnest „ungefähr sieben Stunden“ als Mittelwert ein, erkennst schleichenden Schlafmangel und unterscheidest geprüfte Tipps von bloß plausiblen",
+      "lessons": [
+        "schlafbedarf-schlafmythen"
+      ],
+      "evidence": "Schaubild Tipps nach Art des Belegs; Werkstatt „Geprüft, plausibel oder falsch?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du erkennst Zeichen einer Insomnie und einer Schlafapnoe, nennst KVT-I als erste Wahl und weißt, warum Schlafmittel meist nur kurz verordnet werden; du stellst keine Diagnose",
+      "lessons": [
+        "schlafprobleme-hilfe"
+      ],
+      "evidence": "Schaubild Hilfeweg; Hauptlabor 1b (Schlafproblem-Lotse mit sechs erfundenen Fällen); zwei Sicherheitshinweise vor dem Text; Werkstatt zur Reihenfolge der Schritte; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du machst bei anhaltenden Schlafproblemen einen Termin in der Praxis",
+      "lessons": [
+        "schlafprobleme-hilfe"
+      ],
+      "evidence": "Die App nennt Zeichen, Anlaufstelle und Terminweg. Den Termin selbst macht die lernende Person außerhalb der App.",
+      "status": "supported"
+    },
+    {
+      "lb": 1,
+      "competence": "Du planst nach einer Nachtschicht Licht, Schlafraum und Kurzschlaf nach Fachempfehlung und kennst Untersuchungsanspruch und mögliche Umsetzung nach § 6 ArbZG",
+      "lessons": [
+        "schlaf-schichtdienst"
+      ],
+      "evidence": "Schaubild 24-Stunden-Ring mit Tonis Nachtdienst; Werkstatt „Tonis Tag nach der Nachtschicht“; Absatz zu §§ 2 und 6 ArbZG mit Bedingungen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du beantragst im Betrieb eine Untersuchung oder die Umsetzung auf einen Tagesarbeitsplatz",
+      "lessons": [
+        "schlaf-schichtdienst"
+      ],
+      "evidence": "Die App erklärt Anspruch, Bedingungen und Ansprechstellen. Antrag und Gespräch finden im Betrieb statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 2,
+      "competence": "Du entscheidest, wer vor dem Einstieg in die Praxis geht, und wählst bei Warnzeichen zuerst die richtige Sofortmaßnahme",
+      "lessons": [
+        "sicher-beginnen-warnzeichen"
+      ],
+      "evidence": "Schaubild Stufen der Dringlichkeit; Hauptlabor 2a (Warnzeichen-Lotse mit zehn erfundenen Fällen und Folgeschritten); fünf Sicherheitshinweise vor dem Text; Werkstatt „Vorher in die Praxis?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du setzt im Ernstfall einen Notruf ab und leistest Erste Hilfe",
+      "lessons": [
+        "sicher-beginnen-warnzeichen"
+      ],
+      "evidence": "Die App übt nur die Entscheidung und die Reihenfolge. Drücken und Defibrillator lernst du in einem Erste-Hilfe-Kurs.",
+      "status": "supported"
+    },
+    {
+      "lb": 2,
+      "competence": "Du setzt 150 bis 300 moderate Minuten (oder die Hälfte intensiv) und zwei Krafttage aus Alltagsbausteinen zusammen, ergänzt ab 65 Gleichgewicht an mindestens drei Tagen, und erklärst, warum auch weniger schon zählt",
+      "lessons": [
+        "bewegungswoche"
+      ],
+      "evidence": "Schaubild Dosiskurve; Hauptlabor 2b (Wochen-Bewegungsbudget mit Alex, Kim und Renate); fünf Sicherheitshinweise vor dem Text; Werkstatt „Was zählt wofür?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du bewegst dich regelmäßig nach einem eigenen Plan",
+      "lessons": [
+        "bewegungswoche"
+      ],
+      "evidence": "Die App hilft beim Planen an erfundenen Personen. Die Bewegung selbst findet im Alltag statt und wird nicht erfasst.",
+      "status": "supported"
+    },
+    {
+      "lb": 2,
+      "competence": "Du schätzt Intensität mit dem Sprechtest, liest die Schrittkurve ohne 10 000er-Schwelle und nutzt Zähler als Anstoß statt als Urteil",
+      "lessons": [
+        "schritte-intensitaet"
+      ],
+      "evidence": "Schaubild Schrittkurve mit vier Gruppen aus Paluch 2022; Werkstatt „Der Sprechtest“; kurzer Stopp-Hinweis mit 112 vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 2,
+      "competence": "Du baust Gehpausen, Wege und Treppen in einen Arbeitstag ein und erklärst, warum schwere Arbeit freie Bewegung und Erholung nicht ersetzt",
+      "lessons": [
+        "sitzen-wege-snacks"
+      ],
+      "evidence": "Schaubild zweier Arbeitstage im Maßstab; Werkstatt „Pause, Bewegung oder Erholung?“; kurzer Stopp-Hinweis mit 112 vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    }
+  ],
+  "sources": [
+    {
+      "id": "niosh-schlafdruck",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/11.html",
+      "title": "NIOSH: Module 2. Sleep Pressure: Homeostatic Sleep Drive",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-innere-uhr",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/13.html",
+      "title": "NIOSH: Module 2. Circadian Rhythms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-abendwach",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/15.html",
+      "title": "NIOSH: Module 2. Circadian Rhythms That Promote Wakefulness",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-nacht",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/17.html",
+      "title": "NIOSH: Module 2. Desynchronization of Homeostatic and Circadian Processes",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-licht",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/19.html",
+      "title": "NIOSH: Module 2. Effects of Light on Circadian Rhythms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-nachmittag",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "title": "NIOSH: Module 2. Afternoon Dip in Wakefulness",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "niosh-irrtuemer",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/07.html",
+      "title": "NIOSH: Module 3. Common and Critical Misconceptions and Individual Differences",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-schlafdauer",
+      "url": "https://www.gesundheitsinformation.de/was-ist-normaler-schlaf_1899.html",
+      "title": "IQWiG: Was ist „normaler“ Schlaf?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-schlaftipps",
+      "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+      "title": "IQWiG: Was tun bei Schlafproblemen?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-kvt",
+      "url": "https://www.gesundheitsinformation.de/hilft-eine-kognitive-verhaltenstherapie-bei-schlafstoerungen.html",
+      "title": "IQWiG: Hilft eine kognitive Verhaltenstherapie bei Schlafstörungen?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-schlafmittel",
+      "url": "https://www.gesundheitsinformation.de/schlafstoerung-behandlung-mit-schlaf-und-beruhigungsmitteln.html",
+      "title": "IQWiG: Schlafstörung: Behandlung mit Schlaf- und Beruhigungsmitteln",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-absetzen",
+      "url": "https://www.gesundheitsinformation.de/schlafstoerung-schlaf-und-beruhigungsmittel-absetzen.html",
+      "title": "IQWiG: Schlafstörung: Schlaf- und Beruhigungsmittel absetzen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-schlafapnoe",
+      "url": "https://www.gesundheitsinformation.de/obstruktive-schlafapnoe.html",
+      "title": "IQWiG: Obstruktive Schlafapnoe",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-ruecken",
+      "url": "https://www.gesundheitsinformation.de/rueckenschmerzen-wann-zur-aerztin-oder-zum-arzt.html",
+      "title": "IQWiG: Rückenschmerzen: Wann zur Ärztin oder zum Arzt?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dguv-schicht",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3551",
+      "title": "DGUV Information 206-027: Leben mit Schichtarbeit – Tipps für Beschäftigte (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "runter-vom-gas",
+      "url": "https://www.runtervomgas.de/ratgeber-und-service/unfallursachen/muedigkeit-am-steuer/",
+      "title": "Runter vom Gas: Unfallursache: Müdigkeit am Steuer",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "arbzg-2",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__2.html",
+      "title": "Arbeitszeitgesetz: § 2 Begriffsbestimmungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "arbzg-6",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__6.html",
+      "title": "Arbeitszeitgesetz: § 6 Nacht- und Schichtarbeit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-herzinfarkt",
+      "url": "https://gesund.bund.de/herzinfarkt",
+      "title": "gesund.bund.de: Herzinfarkt: Ursachen, Behandlung, Rehabilitation",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-khk",
+      "url": "https://gesund.bund.de/koronare-herzkrankheit",
+      "title": "gesund.bund.de: Koronare Herzkrankheit: Ursachen, Therapie",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-schlaganfall",
+      "url": "https://gesund.bund.de/schlaganfall",
+      "title": "gesund.bund.de: Schlaganfall: Symptome und Behandlung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-hitze",
+      "url": "https://gesund.bund.de/hitze-und-gesundheit",
+      "title": "gesund.bund.de: Auswirkungen von Hitze auf die Gesundheit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fast-test",
+      "url": "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test",
+      "title": "Stiftung Deutsche Schlaganfall-Hilfe: Der FAST-Test: Schnell einen Schlaganfall erkennen!",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "grc-2025",
+      "url": "https://www.grc-org.de/files/Pressreleases/document/GRC_Pressemitteilung_Leitlinien_final.pdf",
+      "title": "Deutscher Rat für Wiederbelebung: Pressemitteilung zu den Leitlinien 2025 (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "drk-reanimation",
+      "url": "https://jugendrotkreuz.de/fileadmin/user_upload/Bundesleitungsbriefe_und_Rundschreiben/Mediathek_Rundschreiben_2026/2026-05-06_B_Anlage_DRK-RS_Reanimationsleitlinie.pdf",
+      "title": "Deutsches Rotes Kreuz: Rundschreiben zur neuen Reanimationsleitlinie, Mai 2026 (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hs-ausdauer",
+      "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/sport-und-bewegungsmangel/ausdauer-fuer-einsteiger",
+      "title": "Deutsche Herzstiftung: Ausdauer für Einsteiger: Was Sie wissen müssen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hs-infekt",
+      "url": "https://herzstiftung.de/herz-sprechstunde/alle-fragen/sport-nach-erkaeltung",
+      "title": "Deutsche Herzstiftung: Wann ist Sport nach Erkältungen wieder ratsam?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hs-myokarditis",
+      "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/symptome",
+      "title": "Deutsche Herzstiftung: Symptome einer Herzmuskelentzündung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cochrane-muskelkater",
+      "url": "https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise",
+      "title": "Cochrane: Stretching to prevent or reduce muscle soreness after exercise (Herbert et al., CD004577)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "who-bewegung",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "title": "WHO: Physical activity (Fact sheet)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "who-europa",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "title": "WHO Europa: Physical activity (Fact sheet)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nhs-bewegung",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+      "title": "NHS: Physical activity guidelines for adults aged 19 to 64",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "columbia-pausen",
+      "url": "https://www.cuimc.columbia.edu/news/rx-prolonged-sitting-five-minute-stroll-every-half-hour",
+      "title": "Columbia University: Rx for Prolonged Sitting: A Five-Minute Stroll Every Half Hour",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmj-snacks",
+      "url": "https://bmjgroup.com/exercise-snacks-may-boost-cardiorespiratory-fitness-of-physically-inactive-adults/",
+      "title": "BMJ Group: Exercise snacks may boost cardiorespiratory fitness of physically inactive adults",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "borbely-2016",
+      "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/112704",
+      "title": "Borbély, A. A. et al. (2016): The two-process model of sleep regulation: a reappraisal. Journal of Sleep Research 25(2), 131–143. DOI 10.1111/jsr.12371",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "chang-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4313820/",
+      "title": "Chang, A.-M. et al. (2015): Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. Proceedings of the National Academy of Sciences 112(4), 1232–1237. DOI 10.1073/pnas.1418490112",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brown-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8929548/",
+      "title": "Brown, T. M. et al. (2022): Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. PLOS Biology 20(3), e3001571. DOI 10.1371/journal.pbio.3001571",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dutheil-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8507757/",
+      "title": "Dutheil, F. et al. (2021): Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis. International Journal of Environmental Research and Public Health 18(19), 10212. DOI 10.3390/ijerph181910212",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "windred-2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782501/",
+      "title": "Windred, D. P. et al. (2024): Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study. Sleep 47(1), zsad253. DOI 10.1093/sleep/zsad253",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "yin-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/",
+      "title": "Yin, J. et al. (2017): Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies. Journal of the American Heart Association 6(9), e005947. DOI 10.1161/JAHA.117.005947",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vandongen-2003",
+      "url": "https://www.med.upenn.edu/uep/assets/user-content/documents/VanDongen_etal_Sleep_26_2_2003.pdf",
+      "title": "Van Dongen, H. P. et al. (2003): The Cumulative Cost of Additional Wakefulness: Dose-Response Effects on Neurobehavioral Functions and Sleep Physiology From Chronic Sleep Restriction and Total Sleep Deprivation. Sleep 26(2), 117–126. DOI 10.1093/sleep/26.2.117",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "irish-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400203/",
+      "title": "Irish, L. A. et al. (2015): The role of sleep hygiene in promoting public health: A review of empirical evidence. Sleep Medicine Reviews 22, 23–36. DOI 10.1016/j.smrv.2014.10.001",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stutz-2019",
+      "url": "https://www.research-collection.ethz.ch/entities/publication/23a2c653-9ac8-4455-bbd4-1d2eb502377d",
+      "title": "Stutz, J. et al. (2019): Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis. Sports Medicine 49(2), 269–287. DOI 10.1007/s40279-018-1015-0",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "baron-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263088/",
+      "title": "Baron, K. G. et al. (2017): Orthosomnia: Are Some Patients Taking the Quantified Self Too Far? Journal of Clinical Sleep Medicine 13(2), 351–354. DOI 10.5664/jcsm.6472",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "edinger-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/",
+      "title": "Edinger, J. D. et al. (2021): Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine 17(2), 255–262. DOI 10.5664/jcsm.8986",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "benjafield-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7007763/",
+      "title": "Benjafield, A. V. et al. (2019): Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. The Lancet Respiratory Medicine 7(8), 687–698. DOI 10.1016/S2213-2600(19)30198-5",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "shriane-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710992/",
+      "title": "Shriane, A. E. et al. (2023): Healthy sleep practices for shift workers: consensus sleep hygiene guidelines using a Delphi methodology. Sleep 46(12), zsad182. DOI 10.1093/sleep/zsad182",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "torquati-2018",
+      "url": "https://www.sjweh.fi/Shift-work-and-the-risk-of-cardiovascular-disease-A-systematic-review-and-meta-analysis,237999,0,2.html",
+      "title": "Torquati, L. et al. (2018): Shift work and the risk of cardiovascular disease. A systematic review and meta-analysis including dose–response relationship. Scandinavian Journal of Work, Environment & Health 44(3), 229–238. DOI 10.5271/sjweh.3700",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "thompson-2007",
+      "url": "https://scholarcommons.sc.edu/sph_epidemiology_biostatistics_facpub/340/",
+      "title": "Thompson, P. D. et al. (2007): Exercise and Acute Cardiovascular Events: Placing the Risks Into Perspective: A Scientific Statement From the American Heart Association Council on Nutrition, Physical Activity, and Metabolism and the Council on Clinical Cardiology. Circulation 115(17), 2358–2368. DOI 10.1161/CIRCULATIONAHA.107.181485",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "riebe-2015",
+      "url": "https://digitalcommons.uri.edu/kinesiology_facpubs/180/",
+      "title": "Riebe, D. et al. (2015): Updating ACSM’s Recommendations for Exercise Preparticipation Health Screening. Medicine & Science in Sports & Exercise 47(11), 2473–2479. DOI 10.1249/MSS.0000000000000664",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vanoosterhout-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428564/",
+      "title": "van Oosterhout, R. E. M. et al. (2020): Sex Differences in Symptom Presentation in Acute Coronary Syndromes: A Systematic Review and Meta-analysis. Journal of the American Heart Association 9(9), e014733. DOI 10.1161/JAHA.119.014733",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bull-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/",
+      "title": "Bull, F. C. et al. (2020): World Health Organization 2020 guidelines on physical activity and sedentary behaviour. British Journal of Sports Medicine 54(24), 1451–1462. DOI 10.1136/bjsports-2020-102955",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sherrington-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/",
+      "title": "Sherrington, C. et al. (2019): Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2019(1), CD012424.pub2. DOI 10.1002/14651858.CD012424.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "arem-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4451435/",
+      "title": "Arem, H. et al. (2015): Leisure Time Physical Activity and Mortality: A Detailed Pooled Analysis of the Dose-Response Relationship. JAMA Internal Medicine 175(6), 959. DOI 10.1001/jamainternmed.2015.0533",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jakicic-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527142/",
+      "title": "Jakicic, J. M. et al. (2019): Association between Bout Duration of Physical Activity and Health: Systematic Review. Medicine & Science in Sports & Exercise 51(6), 1213–1219. DOI 10.1249/MSS.0000000000001933",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dossantos-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9257680/",
+      "title": "dos Santos, M. et al. (2022): Association of the “Weekend Warrior” and Other Leisure-time Physical Activity Patterns With All-Cause and Cause-Specific Mortality: A Nationwide Cohort Study. JAMA Internal Medicine 182(8), 840. DOI 10.1001/jamainternmed.2022.2488",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "paluch-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "title": "Paluch, A. E. et al. (2022): Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health 7(3), e219–e228. DOI 10.1016/S2468-2667(21)00302-9",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "chaudhry-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545847/",
+      "title": "Chaudhry, U. A. R. et al. (2020): The effects of step-count monitoring interventions on physical activity: systematic review and meta-analysis of community-based randomised controlled trials in adults. International Journal of Behavioral Nutrition and Physical Activity 17, 129. DOI 10.1186/s12966-020-01020-8",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ekelund-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699591/",
+      "title": "Ekelund, U. et al. (2019): Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis. BMJ 366, l4570. DOI 10.1136/bmj.l4570",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "buffey-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325803/",
+      "title": "Buffey, A. J. et al. (2022): The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Medicine 52(8), 1765–1787. DOI 10.1007/s40279-022-01649-4",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "shrestha-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517221/",
+      "title": "Shrestha, N. et al. (2018): Workplace interventions for reducing sitting at work. Cochrane Database of Systematic Reviews 2018(12), CD010912.pub5. DOI 10.1002/14651858.CD010912.pub5",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "celis-2017",
+      "url": "https://eprints.gla.ac.uk/138376/",
+      "title": "Celis-Morales, C. A. et al. (2017): Association between active commuting and incident cardiovascular disease, cancer, and mortality: prospective cohort study. BMJ 357, j1456. DOI 10.1136/bmj.j1456",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stamatakis-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+      "title": "Stamatakis, E. et al. (2022): Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality. Nature Medicine 28(12), 2521–2529. DOI 10.1038/s41591-022-02100-x",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "holtermann-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/",
+      "title": "Holtermann, A. et al. (2021): The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults. European Heart Journal 42(15), 1499–1511. DOI 10.1093/eurheartj/ehab087",
+      "checked": "2026-12-23"
+    }
+  ]
+}

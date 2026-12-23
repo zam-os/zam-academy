@@ -1,0 +1,1376 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:gesunder-koerper",
+  "version": "2026.12.1",
+  "title": "Gesunder Körper im Alltag (ZAM Academy)",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 2: Schlafdruck und innere Uhr, Schlafbedarf und Schlafmythen, Hilfe bei Schlafproblemen, Schlafen im Schichtdienst, Warnzeichen beim Sport, Bewegungswoche nach der WHO, Sprechtest und Schrittkurve, Sitzen, Wege und schwere Arbeit. 32 Karten in 8 Atomen.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-23T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/gesunder-koerper/",
+      "checked": "2026-12-23",
+      "label": "ZAM Academy · Gesunder Körper im Alltag (LB 1 und LB 2)"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/11.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Sleep Pressure: Homeostatic Sleep Drive"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/13.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Circadian Rhythms"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/15.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Circadian Rhythms That Promote Wakefulness"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/17.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Desynchronization of Homeostatic and Circadian Processes"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/19.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Effects of Light on Circadian Rhythms"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 2. Afternoon Dip in Wakefulness"
+    },
+    {
+      "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/07.html",
+      "checked": "2026-12-23",
+      "label": "NIOSH: Module 3. Common and Critical Misconceptions and Individual Differences"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/was-ist-normaler-schlaf_1899.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Was ist „normaler“ Schlaf?"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Was tun bei Schlafproblemen?"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/hilft-eine-kognitive-verhaltenstherapie-bei-schlafstoerungen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Hilft eine kognitive Verhaltenstherapie bei Schlafstörungen?"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/schlafstoerung-behandlung-mit-schlaf-und-beruhigungsmitteln.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Schlafstörung: Behandlung mit Schlaf- und Beruhigungsmitteln"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/schlafstoerung-schlaf-und-beruhigungsmittel-absetzen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Schlafstörung: Schlaf- und Beruhigungsmittel absetzen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/obstruktive-schlafapnoe.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Obstruktive Schlafapnoe"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/rueckenschmerzen-wann-zur-aerztin-oder-zum-arzt.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Rückenschmerzen: Wann zur Ärztin oder zum Arzt?"
+    },
+    {
+      "uri": "https://publikationen.dguv.de/widgets/pdf/download/article/3551",
+      "checked": "2026-12-23",
+      "label": "DGUV Information 206-027: Leben mit Schichtarbeit – Tipps für Beschäftigte (PDF)"
+    },
+    {
+      "uri": "https://www.runtervomgas.de/ratgeber-und-service/unfallursachen/muedigkeit-am-steuer/",
+      "checked": "2026-12-23",
+      "label": "Runter vom Gas: Unfallursache: Müdigkeit am Steuer"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__2.html",
+      "checked": "2026-12-23",
+      "label": "Arbeitszeitgesetz: § 2 Begriffsbestimmungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/arbzg/__6.html",
+      "checked": "2026-12-23",
+      "label": "Arbeitszeitgesetz: § 6 Nacht- und Schichtarbeit"
+    },
+    {
+      "uri": "https://gesund.bund.de/herzinfarkt",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Herzinfarkt: Ursachen, Behandlung, Rehabilitation"
+    },
+    {
+      "uri": "https://gesund.bund.de/koronare-herzkrankheit",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Koronare Herzkrankheit: Ursachen, Therapie"
+    },
+    {
+      "uri": "https://gesund.bund.de/schlaganfall",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Schlaganfall: Symptome und Behandlung"
+    },
+    {
+      "uri": "https://gesund.bund.de/hitze-und-gesundheit",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Auswirkungen von Hitze auf die Gesundheit"
+    },
+    {
+      "uri": "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test",
+      "checked": "2026-12-23",
+      "label": "Stiftung Deutsche Schlaganfall-Hilfe: Der FAST-Test: Schnell einen Schlaganfall erkennen!"
+    },
+    {
+      "uri": "https://www.grc-org.de/files/Pressreleases/document/GRC_Pressemitteilung_Leitlinien_final.pdf",
+      "checked": "2026-12-23",
+      "label": "Deutscher Rat für Wiederbelebung: Pressemitteilung zu den Leitlinien 2025 (PDF)"
+    },
+    {
+      "uri": "https://jugendrotkreuz.de/fileadmin/user_upload/Bundesleitungsbriefe_und_Rundschreiben/Mediathek_Rundschreiben_2026/2026-05-06_B_Anlage_DRK-RS_Reanimationsleitlinie.pdf",
+      "checked": "2026-12-23",
+      "label": "Deutsches Rotes Kreuz: Rundschreiben zur neuen Reanimationsleitlinie, Mai 2026 (PDF)"
+    },
+    {
+      "uri": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/sport-und-bewegungsmangel/ausdauer-fuer-einsteiger",
+      "checked": "2026-12-23",
+      "label": "Deutsche Herzstiftung: Ausdauer für Einsteiger: Was Sie wissen müssen"
+    },
+    {
+      "uri": "https://herzstiftung.de/herz-sprechstunde/alle-fragen/sport-nach-erkaeltung",
+      "checked": "2026-12-23",
+      "label": "Deutsche Herzstiftung: Wann ist Sport nach Erkältungen wieder ratsam?"
+    },
+    {
+      "uri": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/symptome",
+      "checked": "2026-12-23",
+      "label": "Deutsche Herzstiftung: Symptome einer Herzmuskelentzündung"
+    },
+    {
+      "uri": "https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise",
+      "checked": "2026-12-23",
+      "label": "Cochrane: Stretching to prevent or reduce muscle soreness after exercise (Herbert et al., CD004577)"
+    },
+    {
+      "uri": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "checked": "2026-12-23",
+      "label": "WHO: Physical activity (Fact sheet)"
+    },
+    {
+      "uri": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "checked": "2026-12-23",
+      "label": "WHO Europa: Physical activity (Fact sheet)"
+    },
+    {
+      "uri": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+      "checked": "2026-12-23",
+      "label": "NHS: Physical activity guidelines for adults aged 19 to 64"
+    },
+    {
+      "uri": "https://www.cuimc.columbia.edu/news/rx-prolonged-sitting-five-minute-stroll-every-half-hour",
+      "checked": "2026-12-23",
+      "label": "Columbia University: Rx for Prolonged Sitting: A Five-Minute Stroll Every Half Hour"
+    },
+    {
+      "uri": "https://bmjgroup.com/exercise-snacks-may-boost-cardiorespiratory-fitness-of-physically-inactive-adults/",
+      "checked": "2026-12-23",
+      "label": "BMJ Group: Exercise snacks may boost cardiorespiratory fitness of physically inactive adults"
+    },
+    {
+      "uri": "https://scholarlypublications.universiteitleiden.nl/handle/1887/112704",
+      "checked": "2026-12-23",
+      "label": "Borbély, A. A. et al. (2016): The two-process model of sleep regulation: a reappraisal. Journal of Sleep Research 25(2), 131–143. DOI 10.1111/jsr.12371"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4313820/",
+      "checked": "2026-12-23",
+      "label": "Chang, A.-M. et al. (2015): Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. Proceedings of the National Academy of Sciences 112(4), 1232–1237. DOI 10.1073/pnas.1418490112"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8929548/",
+      "checked": "2026-12-23",
+      "label": "Brown, T. M. et al. (2022): Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults. PLOS Biology 20(3), e3001571. DOI 10.1371/journal.pbio.3001571"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8507757/",
+      "checked": "2026-12-23",
+      "label": "Dutheil, F. et al. (2021): Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis. International Journal of Environmental Research and Public Health 18(19), 10212. DOI 10.3390/ijerph181910212"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782501/",
+      "checked": "2026-12-23",
+      "label": "Windred, D. P. et al. (2024): Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study. Sleep 47(1), zsad253. DOI 10.1093/sleep/zsad253"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/",
+      "checked": "2026-12-23",
+      "label": "Yin, J. et al. (2017): Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies. Journal of the American Heart Association 6(9), e005947. DOI 10.1161/JAHA.117.005947"
+    },
+    {
+      "uri": "https://www.med.upenn.edu/uep/assets/user-content/documents/VanDongen_etal_Sleep_26_2_2003.pdf",
+      "checked": "2026-12-23",
+      "label": "Van Dongen, H. P. et al. (2003): The Cumulative Cost of Additional Wakefulness: Dose-Response Effects on Neurobehavioral Functions and Sleep Physiology From Chronic Sleep Restriction and Total Sleep Deprivation. Sleep 26(2), 117–126. DOI 10.1093/sleep/26.2.117"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400203/",
+      "checked": "2026-12-23",
+      "label": "Irish, L. A. et al. (2015): The role of sleep hygiene in promoting public health: A review of empirical evidence. Sleep Medicine Reviews 22, 23–36. DOI 10.1016/j.smrv.2014.10.001"
+    },
+    {
+      "uri": "https://www.research-collection.ethz.ch/entities/publication/23a2c653-9ac8-4455-bbd4-1d2eb502377d",
+      "checked": "2026-12-23",
+      "label": "Stutz, J. et al. (2019): Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis. Sports Medicine 49(2), 269–287. DOI 10.1007/s40279-018-1015-0"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263088/",
+      "checked": "2026-12-23",
+      "label": "Baron, K. G. et al. (2017): Orthosomnia: Are Some Patients Taking the Quantified Self Too Far? Journal of Clinical Sleep Medicine 13(2), 351–354. DOI 10.5664/jcsm.6472"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/",
+      "checked": "2026-12-23",
+      "label": "Edinger, J. D. et al. (2021): Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine 17(2), 255–262. DOI 10.5664/jcsm.8986"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7007763/",
+      "checked": "2026-12-23",
+      "label": "Benjafield, A. V. et al. (2019): Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. The Lancet Respiratory Medicine 7(8), 687–698. DOI 10.1016/S2213-2600(19)30198-5"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710992/",
+      "checked": "2026-12-23",
+      "label": "Shriane, A. E. et al. (2023): Healthy sleep practices for shift workers: consensus sleep hygiene guidelines using a Delphi methodology. Sleep 46(12), zsad182. DOI 10.1093/sleep/zsad182"
+    },
+    {
+      "uri": "https://www.sjweh.fi/Shift-work-and-the-risk-of-cardiovascular-disease-A-systematic-review-and-meta-analysis,237999,0,2.html",
+      "checked": "2026-12-23",
+      "label": "Torquati, L. et al. (2018): Shift work and the risk of cardiovascular disease. A systematic review and meta-analysis including dose–response relationship. Scandinavian Journal of Work, Environment & Health 44(3), 229–238. DOI 10.5271/sjweh.3700"
+    },
+    {
+      "uri": "https://scholarcommons.sc.edu/sph_epidemiology_biostatistics_facpub/340/",
+      "checked": "2026-12-23",
+      "label": "Thompson, P. D. et al. (2007): Exercise and Acute Cardiovascular Events: Placing the Risks Into Perspective: A Scientific Statement From the American Heart Association Council on Nutrition, Physical Activity, and Metabolism and the Council on Clinical Cardiology. Circulation 115(17), 2358–2368. DOI 10.1161/CIRCULATIONAHA.107.181485"
+    },
+    {
+      "uri": "https://digitalcommons.uri.edu/kinesiology_facpubs/180/",
+      "checked": "2026-12-23",
+      "label": "Riebe, D. et al. (2015): Updating ACSM’s Recommendations for Exercise Preparticipation Health Screening. Medicine & Science in Sports & Exercise 47(11), 2473–2479. DOI 10.1249/MSS.0000000000000664"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428564/",
+      "checked": "2026-12-23",
+      "label": "van Oosterhout, R. E. M. et al. (2020): Sex Differences in Symptom Presentation in Acute Coronary Syndromes: A Systematic Review and Meta-analysis. Journal of the American Heart Association 9(9), e014733. DOI 10.1161/JAHA.119.014733"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/",
+      "checked": "2026-12-23",
+      "label": "Bull, F. C. et al. (2020): World Health Organization 2020 guidelines on physical activity and sedentary behaviour. British Journal of Sports Medicine 54(24), 1451–1462. DOI 10.1136/bjsports-2020-102955"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/",
+      "checked": "2026-12-23",
+      "label": "Sherrington, C. et al. (2019): Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2019(1), CD012424.pub2. DOI 10.1002/14651858.CD012424.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4451435/",
+      "checked": "2026-12-23",
+      "label": "Arem, H. et al. (2015): Leisure Time Physical Activity and Mortality: A Detailed Pooled Analysis of the Dose-Response Relationship. JAMA Internal Medicine 175(6), 959. DOI 10.1001/jamainternmed.2015.0533"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527142/",
+      "checked": "2026-12-23",
+      "label": "Jakicic, J. M. et al. (2019): Association between Bout Duration of Physical Activity and Health: Systematic Review. Medicine & Science in Sports & Exercise 51(6), 1213–1219. DOI 10.1249/MSS.0000000000001933"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9257680/",
+      "checked": "2026-12-23",
+      "label": "dos Santos, M. et al. (2022): Association of the “Weekend Warrior” and Other Leisure-time Physical Activity Patterns With All-Cause and Cause-Specific Mortality: A Nationwide Cohort Study. JAMA Internal Medicine 182(8), 840. DOI 10.1001/jamainternmed.2022.2488"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "checked": "2026-12-23",
+      "label": "Paluch, A. E. et al. (2022): Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health 7(3), e219–e228. DOI 10.1016/S2468-2667(21)00302-9"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545847/",
+      "checked": "2026-12-23",
+      "label": "Chaudhry, U. A. R. et al. (2020): The effects of step-count monitoring interventions on physical activity: systematic review and meta-analysis of community-based randomised controlled trials in adults. International Journal of Behavioral Nutrition and Physical Activity 17, 129. DOI 10.1186/s12966-020-01020-8"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699591/",
+      "checked": "2026-12-23",
+      "label": "Ekelund, U. et al. (2019): Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis. BMJ 366, l4570. DOI 10.1136/bmj.l4570"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325803/",
+      "checked": "2026-12-23",
+      "label": "Buffey, A. J. et al. (2022): The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Medicine 52(8), 1765–1787. DOI 10.1007/s40279-022-01649-4"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517221/",
+      "checked": "2026-12-23",
+      "label": "Shrestha, N. et al. (2018): Workplace interventions for reducing sitting at work. Cochrane Database of Systematic Reviews 2018(12), CD010912.pub5. DOI 10.1002/14651858.CD010912.pub5"
+    },
+    {
+      "uri": "https://eprints.gla.ac.uk/138376/",
+      "checked": "2026-12-23",
+      "label": "Celis-Morales, C. A. et al. (2017): Association between active commuting and incident cardiovascular disease, cancer, and mortality: prospective cohort study. BMJ 357, j1456. DOI 10.1136/bmj.j1456"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+      "checked": "2026-12-23",
+      "label": "Stamatakis, E. et al. (2022): Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality. Nature Medicine 28(12), 2521–2529. DOI 10.1038/s41591-022-02100-x"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046503/",
+      "checked": "2026-12-23",
+      "label": "Holtermann, A. et al. (2021): The physical activity paradox in cardiovascular disease and all-cause mortality: the contemporary Copenhagen General Population Study with 104 046 adults. European Heart Journal 42(15), 1499–1511. DOI 10.1093/eurheartj/ehab087"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MAH2YCNGWT9E0FHQ9S8BFE11",
+      "atom_uri": "urn:zam:atom:01MAH2YCNGWT9E0FHQ9S8BFE11",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-schlafdruck-innere-uhr",
+      "title": "Schlafdruck und innere Uhr",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafdruck-innere-uhr",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-1",
+          "topic_title": "Schlafen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGEBJQKS2ZMW49MZ9Z",
+          "slug": "gk-druck-spaetes-nickerchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum erschwert ein langes Nickerchen am späten Nachmittag das Einschlafen?",
+          "concept": "Es baut Schlafdruck ab, der am Abend dann fehlt.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafdruck-innere-uhr",
+          "materiality": "material",
+          "sample_solution": "Schlafdruck wächst, solange du wach bist, und sinkt in jedem Schlaf. Nach einem langen Nickerchen bleibt bis zum Abend zu wenig Zeit, um ihn neu aufzubauen.",
+          "choice_distractors": [
+            {
+              "text": "Es hält die innere Uhr für mehrere Stunden an.",
+              "reason": "Die innere Uhr läuft weiter. Ein Nickerchen wirkt vor allem auf den Schlafdruck."
+            },
+            {
+              "text": "Es erhöht den Schlafdruck so sehr, dass man wach liegt.",
+              "reason": "Kehrt die Richtung um: Schlaf senkt den Schlafdruck."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es baut Schlafdruck ab, der am Abend dann fehlt.",
+              "Es baut Schlafdruck auf, der am Abend dann stört."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNG0EGYPTEP07P0JN5N",
+          "slug": "gk-abendlicht-richtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin verschiebt helles Licht am späten Abend die innere Uhr?",
+          "concept": "Nach hinten, du wirst später müde.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafdruck-innere-uhr",
+          "materiality": "material",
+          "sample_solution": "Licht ist der stärkste Zeitgeber. Am Abend schiebt es die Uhr nach hinten, am Morgen zieht es sie nach vorn.",
+          "choice_distractors": [
+            {
+              "text": "Nach vorn, du wirst früher müde.",
+              "reason": "Das bewirkt Licht am Morgen."
+            },
+            {
+              "text": "Gar nicht, nur Schlaf stellt die Uhr.",
+              "reason": "Licht ist der stärkste Zeitgeber der inneren Uhr."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach hinten, du wirst später müde.",
+              "Nach vorn, du wirst früher müde."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGT75QBVFS87B1GYN3",
+          "slug": "gk-nachmittag-muede",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum werden viele Menschen am Nachmittag müde, auch nach einer guten Nacht?",
+          "concept": "Schlafdruck ist schon da, und der Wachantrieb der inneren Uhr lässt kurz nach.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafdruck-innere-uhr",
+          "materiality": "material",
+          "sample_solution": "Am frühen Abend steigt der Wachantrieb noch einmal an. Deshalb ist es dann oft schwer, besonders früh einzuschlafen.",
+          "choice_distractors": [
+            {
+              "text": "Die innere Uhr ist schon auf Nacht gestellt und bleibt es bis zum Morgen.",
+              "reason": "Am frühen Abend steigt der Wachantrieb noch einmal an."
+            },
+            {
+              "text": "Der Schlafdruck ist am Nachmittag höher als zu jeder anderen Tageszeit.",
+              "reason": "Er wächst weiter bis zum Schlafengehen und ist dann am höchsten."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNG0H735AFQPTRH6W51",
+          "slug": "gk-licht-drei-stunden",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie verteilst du Licht über den Tag, damit es zur inneren Uhr passt?",
+          "concept": "Tagsüber viel helles Licht, in den letzten drei Stunden vor dem Schlafen wenig.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafdruck-innere-uhr",
+          "materiality": "material",
+          "sample_solution": "So empfiehlt es eine internationale Fachgruppe für gesunde Erwachsene, die tagsüber aktiv sind. Abends helfen gedimmte Lampen.",
+          "choice_distractors": [
+            {
+              "text": "Tagsüber wenig Licht zur Schonung, am Abend dafür noch einmal richtig helles.",
+              "reason": "Genau umgekehrt: Abendlicht schiebt die Uhr nach hinten."
+            },
+            {
+              "text": "Den ganzen Tag und Abend gleich helles Licht, nur zum Schlafen ganz dunkel.",
+              "reason": "Helles Licht bis zum Schlafengehen verschiebt die Uhr nach hinten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNGEME1ZJPFRC4VJCS3",
+      "atom_uri": "urn:zam:atom:01MAH2YCNGEME1ZJPFRC4VJCS3",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-schlafbedarf-schlafmythen",
+      "title": "Schlafbedarf und Schlafmythen",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafbedarf-schlafmythen",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGWT9E0FHQ9S8BFE11",
+          "rationale": "Wer Schlafdruck kennt, versteht, warum fehlender Schlaf sich ansammelt und nicht durch Gewöhnung verschwindet."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-1",
+          "topic_title": "Schlafen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGQYSEVT9909M0N7Z1",
+          "slug": "gk-bedarf-mittelwert",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Müssen alle Erwachsenen acht Stunden schlafen?",
+          "concept": "Nein, der Bedarf ist verschieden, und mit etwa 40 sind sieben Stunden der Durchschnitt.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafbedarf-schlafmythen",
+          "materiality": "material",
+          "sample_solution": "Im Alter schlafen viele gesunde Menschen kürzer. Wichtiger als die Stundenzahl ist, ob du tagsüber überwiegend ausgeruht und wach bist.",
+          "choice_distractors": [
+            {
+              "text": "Ja, unter acht Stunden schadet der Schlaf auf Dauer jedem gesunden Erwachsenen.",
+              "reason": "Macht aus einem Richtwert eine Pflicht. Viele schlafen kürzer und sind ausgeruht."
+            },
+            {
+              "text": "Nein, fünf Stunden reichen allen, wenn der Schlaf nur tief genug ist.",
+              "reason": "Bei sechs Stunden Bettzeit oder weniger sank im Versuch die Leistung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, der Bedarf ist verschieden, und mit etwa 40 sind sieben Stunden der Durchschnitt.",
+              "Ja, der Bedarf ist bei allen gleich, und unter acht Stunden fehlt jedem Schlaf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGP8Q44F711A2K187X",
+          "slug": "gk-mangel-gewoehnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Gewöhnt man sich nach zwei Wochen an sechs Stunden im Bett?",
+          "concept": "Nein, die Leistung sinkt weiter, man fühlt sich nur kaum noch schläfriger.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafbedarf-schlafmythen",
+          "materiality": "material",
+          "sample_solution": "Das zeigte ein Laborversuch mit gesunden Erwachsenen. Das eigene Gefühl unterschätzt den Mangel.",
+          "choice_distractors": [
+            {
+              "text": "Ja, nach etwa einer Woche ist die Leistung wieder so gut wie vorher.",
+              "reason": "Im Versuch wurde die Leistung zwei Wochen lang schlechter."
+            },
+            {
+              "text": "Nein, man fühlt sich jeden Tag schläfriger, die Leistung bleibt aber gleich.",
+              "reason": "Vertauscht die beiden Befunde."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, die Leistung sinkt weiter, man fühlt sich nur kaum noch schläfriger.",
+              "Ja, die Leistung erholt sich, man fühlt sich nur noch etwas schläfriger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGXGK8773VXXERSDW3",
+          "slug": "gk-sport-am-abend",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Stört Sport am Abend den Schlaf?",
+          "concept": "Im Allgemeinen nicht; nur sehr hartes Training in der letzten Stunde davor kann stören.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafbedarf-schlafmythen",
+          "materiality": "material",
+          "sample_solution": "Eine Übersicht wertete 23 Studien mit gesunden Erwachsenen aus. Ein früher Zeitpunkt ist also keine Pflicht.",
+          "choice_distractors": [
+            {
+              "text": "Ja, nach 18 Uhr verschlechtert jede Bewegung den Schlaf deutlich.",
+              "reason": "Dafür gibt es keinen Beleg. In 23 Studien störte Abendsport im Allgemeinen nicht."
+            },
+            {
+              "text": "Nein, auch sehr hartes Training direkt vor dem Schlafen hilft beim Einschlafen.",
+              "reason": "Gerade sehr hartes Training in der letzten Stunde kann den Schlaf stören."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGVG00KNCCY9AKQAC7",
+          "slug": "gk-schlafuhr-befinden",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Deine Schlafuhr meldet eine schlechte Nacht, du fühlst dich aber ausgeruht. Was zählt mehr?",
+          "concept": "Dein Befinden am Tag, denn die Uhr schätzt den Schlaf nur.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafbedarf-schlafmythen",
+          "materiality": "material",
+          "sample_solution": "Fachleute beschreiben Menschen, die sich wegen solcher Werte Sorgen machen und dem perfekten Schlaf nachjagen.",
+          "choice_distractors": [
+            {
+              "text": "Der Wert der Uhr, denn sie misst den Schlaf genauer als du ihn spürst.",
+              "reason": "Die Uhr schätzt vor allem aus Bewegung und Puls."
+            },
+            {
+              "text": "Der Wert der Uhr, wenn er mehrere Nächte hintereinander schlecht ist.",
+              "reason": "Auch mehrere Schätzwerte ändern nichts daran, dass du tagsüber wach bist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNG16JDDBTZWKGF0ZPA",
+      "atom_uri": "urn:zam:atom:01MAH2YCNG16JDDBTZWKGF0ZPA",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-schlafprobleme-hilfe",
+      "title": "Schlafprobleme: Wege zur Hilfe",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafprobleme-hilfe",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGEME1ZJPFRC4VJCS3",
+          "rationale": "Erst wer normalen und zu kurzen Schlaf unterscheidet, erkennt, wann ein Schlafproblem in die Praxis gehört."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-1",
+          "topic_title": "Schlafen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGMY63KE032HEVF7Y0",
+          "slug": "gk-kvti-erste-wahl",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Behandlung empfehlen Leitlinien Erwachsenen mit einer Schlafstörung als erste?",
+          "concept": "Die kognitive Verhaltenstherapie für Insomnie, kurz KVT-I.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafprobleme-hilfe",
+          "materiality": "material",
+          "sample_solution": "Sie dauert oft vier bis sechs Wochen, mit etwa einer Sitzung pro Woche, und geht auch digital.",
+          "choice_distractors": [
+            {
+              "text": "Ein verschreibungspflichtiges Schlafmittel für mehrere Monate.",
+              "reason": "Solche Mittel sind höchstens für vier Wochen gedacht."
+            },
+            {
+              "text": "Strenge Schlafregeln, bis der Schlaf von allein wiederkommt.",
+              "reason": "Schlafregeln allein werden als Behandlung nicht empfohlen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die kognitive Verhaltenstherapie für Insomnie, kurz KVT-I.",
+              "Die Behandlung mit pflanzlichen Schlafmitteln, etwa Baldrian."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNG8T43BKA0DEERBJTY",
+          "slug": "gk-schlafmittel-dauer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange sollen Benzodiazepine oder Z-Substanzen zum Schlafen höchstens genommen werden?",
+          "concept": "Vier Wochen, das langsame Absetzen schon eingerechnet.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafprobleme-hilfe",
+          "materiality": "material",
+          "sample_solution": "Sie können schnell abhängig machen und erhöhen bei älteren Menschen die Sturzgefahr.",
+          "choice_distractors": [
+            {
+              "text": "Drei Monate, danach folgt eine Pause von einer Woche.",
+              "reason": "So lange steigt das Risiko, abhängig zu werden."
+            },
+            {
+              "text": "Ohne feste Grenze, solange die Dosis immer gleich bleibt.",
+              "reason": "Auch bei gleicher Dosis kann eine Abhängigkeit entstehen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier Wochen, das langsame Absetzen schon eingerechnet.",
+              "Vier Monate, das langsame Absetzen kommt dann noch dazu."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGV6VKMDNE2RAZVG4Q",
+          "slug": "gk-schlafmittel-absetzen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Jemand nimmt seit Monaten jeden Abend ein verschriebenes Schlafmittel und will aufhören. Was rätst du?",
+          "concept": "Nicht plötzlich absetzen, sondern mit der Praxis schrittweise verringern.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafprobleme-hilfe",
+          "materiality": "material",
+          "sample_solution": "Plötzliches Absetzen kann Entzugsbeschwerden auslösen. Die Praxis plant mit, wie schnell die Dosis sinkt.",
+          "choice_distractors": [
+            {
+              "text": "Heute aufhören und ein paar schlechte Nächte einfach durchstehen.",
+              "reason": "Plötzliches Absetzen kann Entzugsbeschwerden auslösen."
+            },
+            {
+              "text": "Weiternehmen, denn nach Monaten lohnt sich das Absetzen nicht mehr.",
+              "reason": "Aufhören lohnt sich weiterhin, nur eben schrittweise und begleitet."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGG2PSNGBMR1RZM0JR",
+          "slug": "gk-schlafapnoe-zeichen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Schnarchen allein ist harmlos. Welche zwei Zeichen dazu sprechen für eine Schlafapnoe?",
+          "concept": "Atemaussetzer in der Nacht und starke Müdigkeit am Tag.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlafprobleme-hilfe",
+          "materiality": "material",
+          "sample_solution": "Das gehört in die Praxis. Schlafmittel können die Atemaussetzer verstärken.",
+          "choice_distractors": [
+            {
+              "text": "Lebhafte Träume in der Nacht und kalte Füße am Morgen.",
+              "reason": "Beides ist kein typisches Zeichen einer Schlafapnoe."
+            },
+            {
+              "text": "Langes Wachliegen am Abend und Grübeln vor dem Einschlafen.",
+              "reason": "Das passt eher zu Einschlafproblemen als zu Atemaussetzern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNG9GV4EFRT57HKP7EQ",
+      "atom_uri": "urn:zam:atom:01MAH2YCNG9GV4EFRT57HKP7EQ",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-schlaf-schichtdienst",
+      "title": "Schlafen nach der Nachtschicht",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlaf-schichtdienst",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGWT9E0FHQ9S8BFE11",
+          "rationale": "Schlafdruck und innere Uhr erklären, warum der Schlaf nach der Nachtschicht oft früh endet."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-1",
+          "topic_title": "Schlafen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGBAHM2MJP6CVJ5ESS",
+          "slug": "gk-nacht-frueh-wach",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum wachen viele nach der Nachtschicht schon nach wenigen Stunden wieder auf?",
+          "concept": "Der Schlafdruck sinkt, während die innere Uhr schon auf Tag steht.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlaf-schichtdienst",
+          "materiality": "material",
+          "sample_solution": "Mit Willenskraft hat das nichts zu tun. Ein dunkler, eher kühler und ruhiger Raum macht längeres Schlafen leichter.",
+          "choice_distractors": [
+            {
+              "text": "Der Schlafdruck steigt am Vormittag von Stunde zu Stunde weiter an.",
+              "reason": "Schlafdruck sinkt im Schlaf."
+            },
+            {
+              "text": "Der Körper braucht nach einer Nachtschicht weniger Schlaf als sonst.",
+              "reason": "Der Bedarf ist nicht kleiner, der Schlaf wird nur früher unterbrochen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Schlafdruck sinkt, während die innere Uhr schon auf Tag steht.",
+              "Der Schlafdruck steigt, während die innere Uhr noch auf Nacht steht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGJ35092QPSQGV1EP0",
+          "slug": "gk-heimweg-brille",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du bist nach der Nachtschicht sehr müde. Was gilt für eine getönte Brille auf dem Heimweg mit dem Auto?",
+          "concept": "Sie kann am Steuer gefährlich sein, besser sind Bus oder Bahn.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlaf-schichtdienst",
+          "materiality": "material",
+          "sample_solution": "Die Brille dämpft das Licht, das wach macht. Beim Einschlafen kann das helfen, im Straßenverkehr ist es bei großer Müdigkeit ein Risiko.",
+          "choice_distractors": [
+            {
+              "text": "Sie macht am Steuer wacher und gehört deshalb zu jedem Heimweg.",
+              "reason": "Weniger Licht macht eher müder."
+            },
+            {
+              "text": "Sie ist nur im Winter wichtig, wenn die Sonne besonders tief steht.",
+              "reason": "Es geht um Müdigkeit und Licht, nicht um Blendung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann am Steuer gefährlich sein, besser sind Bus oder Bahn.",
+              "Sie kann am Steuer wach halten, besser als Bus oder Bahn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGB1EZKT8HSM3JNBJP",
+          "slug": "gk-geteilter-schlaf",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du schläfst nach der Nachtschicht nicht lange am Stück. Wie kannst du den Schlaf teilen?",
+          "concept": "Drei bis vier Stunden am Vormittag und noch einmal drei bis vier am späteren Nachmittag.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlaf-schichtdienst",
+          "materiality": "material",
+          "sample_solution": "Dazwischen passt ein Spaziergang von 20 bis 30 Minuten bei Tageslicht, nur nicht kurz vor dem Schlafen.",
+          "choice_distractors": [
+            {
+              "text": "Eine Stunde am Vormittag und den ganzen Rest erst nach der nächsten Schicht.",
+              "reason": "So gehst du übermüdet in die nächste Nacht."
+            },
+            {
+              "text": "Alle zwei Stunden zwanzig Minuten, damit die innere Uhr nichts davon bemerkt.",
+              "reason": "Kurze Nickerchen ersetzen den Hauptschlaf nicht."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGN712038RRF5WCHBE",
+          "slug": "gk-untersuchung-nachtarbeit",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welches Recht auf Vorsorge haben Beschäftigte, die regelmäßig nachts arbeiten (§ 6 ArbZG)?",
+          "concept": "Eine arbeitsmedizinische Untersuchung vor Beginn und dann regelmäßig, bezahlt vom Arbeitgeber.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schlaf-schichtdienst",
+          "materiality": "material",
+          "sample_solution": "Es gilt für Nachtarbeitnehmende, also bei Nachtarbeit in Wechselschicht oder an mindestens 48 Tagen im Jahr: alle drei Jahre, ab 50 jedes Jahr.",
+          "choice_distractors": [
+            {
+              "text": "Einen sofortigen Wechsel in den Tagdienst, sobald sie ihn einmal schriftlich verlangen.",
+              "reason": "Eine Umsetzung hat Bedingungen, und dringende betriebliche Gründe können dagegenstehen."
+            },
+            {
+              "text": "Eine Untersuchung in der Hausarztpraxis, die sie selbst bezahlen und nachweisen müssen.",
+              "reason": "Die Kosten trägt der Arbeitgeber."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNGFX6CCS3APTZXK777",
+      "atom_uri": "urn:zam:atom:01MAH2YCNGFX6CCS3APTZXK777",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-sicher-beginnen-warnzeichen",
+      "title": "Warnzeichen beim Sport",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sicher-beginnen-warnzeichen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-2",
+          "topic_title": "In Bewegung kommen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNG7BZZFR1715VY1BKR",
+          "slug": "gk-brust-112",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Jemand hat seit zehn Minuten Druck in der Brust, auch im Sitzen. Was tust du?",
+          "concept": "Sofort die 112 rufen und bei der Person bleiben.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sicher-beginnen-warnzeichen",
+          "materiality": "material",
+          "sample_solution": "Das ist ein Verdacht auf Herzinfarkt. Selbst fahren ist gefährlich, und der Bereitschaftsdienst ist dafür nicht da.",
+          "choice_distractors": [
+            {
+              "text": "Sie selbst mit dem Auto in die Klinik fahren.",
+              "reason": "Unterwegs kann das Herz stehen bleiben, und du sitzt am Steuer."
+            },
+            {
+              "text": "Den Bereitschaftsdienst anrufen und abwarten.",
+              "reason": "Bei Verdacht auf Herzinfarkt gilt die 112."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sofort die 112 rufen und bei der Person bleiben.",
+              "Eine halbe Stunde Pause machen und dann neu entscheiden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGA7XGQNEHEHWS7YQR",
+          "slug": "gk-zusammenbruch-reihenfolge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Jemand bricht zusammen und reagiert nicht. Was kommt zuerst?",
+          "concept": "Die 112 anrufen, dann die Atmung mit Hilfe der Leitstelle prüfen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sicher-beginnen-warnzeichen",
+          "materiality": "material",
+          "sample_solution": "Stell das Telefon laut. Fehlt die Atmung, ist sie unklar oder nur schnappend, drückst du sofort.",
+          "choice_distractors": [
+            {
+              "text": "Fünf Minuten die Atmung beobachten, dann die 112 anrufen.",
+              "reason": "Die ersten Minuten entscheiden. Der Notruf kommt zuerst."
+            },
+            {
+              "text": "Einen Defibrillator suchen, dann die 112 anrufen.",
+              "reason": "Erst der Notruf. Den Defibrillator holt am besten eine andere Person."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die 112 anrufen, dann die Atmung mit Hilfe der Leitstelle prüfen.",
+              "Die Atmung allein eine Minute lang prüfen, dann die 112 anrufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNG4TZ7D80D1G4AD3E7",
+          "slug": "gk-enge-bei-anstrengung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Seit Wochen wird es dir an jedem Anstieg eng in der Brust, nach zwei Minuten Pause ist es weg. Was tust du?",
+          "concept": "Das Training beenden und es noch heute ärztlich abklären lassen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sicher-beginnen-warnzeichen",
+          "materiality": "material",
+          "sample_solution": "Dahinter können verengte Herzkranzgefäße stecken. Kommt die Enge in Ruhe oder hält sie länger als fünf Minuten an, gilt sofort die 112.",
+          "choice_distractors": [
+            {
+              "text": "Etwas langsamer weitertrainieren, bis die Kondition besser ist.",
+              "reason": "Enge in der Brust ist ein Warnzeichen und kein Trainingsrückstand."
+            },
+            {
+              "text": "Beim nächsten Routinetermin in einigen Wochen davon erzählen.",
+              "reason": "Das ist zu spät. Es gehört noch heute abgeklärt."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGD99DQP7YCYYKDS8K",
+          "slug": "gk-ruecken-taubheit",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Rückenschmerz, dazu taub im Genitalbereich und Probleme beim Wasserlassen: Wie schnell handelst du?",
+          "concept": "Sofort ins Krankenhaus, und wenn das nicht gleich geht, die 112 rufen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sicher-beginnen-warnzeichen",
+          "materiality": "material",
+          "sample_solution": "Es können Nerven eingeklemmt sein. Wer wartet, riskiert bleibende Schäden.",
+          "choice_distractors": [
+            {
+              "text": "Noch heute einen Termin machen und bis dahin den Rücken warm halten.",
+              "reason": "Das ist zu spät. Hier geht es sofort in die Klinik."
+            },
+            {
+              "text": "Ein paar Tage schonen und in die Klinik gehen, wenn es nicht besser wird.",
+              "reason": "Abwarten kann zu bleibenden Schäden führen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+      "atom_uri": "urn:zam:atom:01MAH2YCNGG2AAX098R7SMPHQQ",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-bewegungswoche",
+      "title": "Empfehlung für die Bewegungswoche",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=bewegungswoche",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Wer Warnzeichen kennt und weiß, wann ein Check nötig ist, kann die Woche sicher planen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-2",
+          "topic_title": "In Bewegung kommen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGQAX4NA4SFWB1NDQT",
+          "slug": "gk-who-minuten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie viel mäßig anstrengende Bewegung empfiehlt die WHO Erwachsenen pro Woche?",
+          "concept": "150 bis 300 Minuten, bei sehr anstrengender reicht die Hälfte.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=bewegungswoche",
+          "materiality": "material",
+          "sample_solution": "Dazu kommen Kräftigungsübungen an mindestens zwei Tagen pro Woche.",
+          "choice_distractors": [
+            {
+              "text": "30 bis 60 Minuten, bei sehr anstrengender reicht die Hälfte.",
+              "reason": "Das ist deutlich weniger, als die WHO für eine ganze Woche empfiehlt."
+            },
+            {
+              "text": "150 bis 300 Minuten, bei sehr anstrengender das Doppelte.",
+              "reason": "Sehr anstrengende Minuten zählen doppelt, du brauchst also nur halb so viele."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "150 bis 300 Minuten, bei sehr anstrengender reicht die Hälfte.",
+              "75 bis 150 Minuten, bei sehr anstrengender das Doppelte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGFRS46384J15Z44DD",
+          "slug": "gk-kraft-extra",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du fährst jede Woche fünf Stunden Rad. Ist die Empfehlung der WHO damit erfüllt?",
+          "concept": "Nein, es fehlen noch zwei Tage mit Kräftigungsübungen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=bewegungswoche",
+          "materiality": "material",
+          "sample_solution": "Ausdauer und Kraft sind zwei getrennte Teile. Der eine ersetzt den anderen nicht.",
+          "choice_distractors": [
+            {
+              "text": "Ja, denn fünf Stunden Ausdauer ersetzen die Kräftigung.",
+              "reason": "Ausdauer ersetzt keine Kräftigung, auch nicht bei vielen Minuten."
+            },
+            {
+              "text": "Nein, es fehlen noch fünf weitere Stunden Ausdauer.",
+              "reason": "300 Minuten sind schon das obere Ende der Empfehlung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, es fehlen noch zwei Tage mit Kräftigungsübungen.",
+              "Ja, denn Radfahren zählt zugleich als Kräftigung für alle Muskeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGZWDA4B1CFKP3R0FP",
+          "slug": "gk-ab-65-gleichgewicht",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was empfiehlt die WHO ab 65 Jahren zusätzlich, und an wie vielen Tagen?",
+          "concept": "Übungen, die Gleichgewicht und Kraft verbinden, an mindestens drei Tagen pro Woche.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=bewegungswoche",
+          "materiality": "material",
+          "sample_solution": "Das ist Teil der Wochenmenge. Solches Training verringerte in Studien die Zahl der Stürze um etwa ein Viertel.",
+          "choice_distractors": [
+            {
+              "text": "Dehnübungen im Sitzen, an mindestens fünf Tagen pro Woche nach dem Aufstehen.",
+              "reason": "Die zusätzliche Empfehlung zielt auf Gleichgewicht und Kraft."
+            },
+            {
+              "text": "Die doppelte Menge Ausdauer, verteilt auf mindestens sechs Tage pro Woche.",
+              "reason": "Die Ausdauermenge bleibt gleich."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGYDHAKSSE784RFSRW",
+          "slug": "gk-zehn-minuten-regel",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "„Bewegung zählt erst ab zehn Minuten am Stück.“ Was sagt die WHO heute dazu?",
+          "concept": "Die Regel ist gestrichen, auch kürzere Abschnitte zählen zur Wochenmenge.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=bewegungswoche",
+          "materiality": "material",
+          "sample_solution": "Kohortenstudien zeigten, dass auch kurze Abschnitte mit besserer Gesundheit zusammenhängen.",
+          "choice_distractors": [
+            {
+              "text": "Die Regel gilt weiter, seit 2020 sind sogar fünfzehn Minuten nötig.",
+              "reason": "Die WHO hat die Mindestdauer 2020 aufgehoben."
+            },
+            {
+              "text": "Die Regel gilt nur noch für Menschen, die gerade erst anfangen.",
+              "reason": "Die Mindestdauer ist für alle gestrichen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNGVPKGAJ02Q16M887X",
+      "atom_uri": "urn:zam:atom:01MAH2YCNGVPKGAJ02Q16M887X",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-schritte-intensitaet",
+      "title": "Sprechtest und Schrittkurve",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schritte-intensitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Wer die Wochenmenge kennt, braucht ein Maß dafür, wie anstrengend eine Bewegung ist."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-2",
+          "topic_title": "In Bewegung kommen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNG7WYBJMCGV787S8V0",
+          "slug": "gk-sprechtest-maessig",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran merkst du ohne Uhr, dass eine Bewegung mäßig anstrengend ist?",
+          "concept": "Du kannst noch sprechen, aber nicht mehr singen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schritte-intensitaet",
+          "materiality": "material",
+          "sample_solution": "Schaffst du nur noch ein paar Wörter, bevor du Luft holen musst, ist es sehr anstrengend.",
+          "choice_distractors": [
+            {
+              "text": "Du kannst noch singen und spürst deinen Atem kaum.",
+              "reason": "Das ist leichte Bewegung."
+            },
+            {
+              "text": "Du bekommst nur noch einzelne Wörter heraus.",
+              "reason": "Das ist sehr anstrengende Bewegung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du kannst noch sprechen, aber nicht mehr singen.",
+              "Du kannst noch singen, aber nicht mehr pfeifen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGN0MQS56CYS24KJ4Q",
+          "slug": "gk-schritte-zehntausend",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woher stammt das Ziel von 10 000 Schritten am Tag?",
+          "concept": "Aus einer Werbekampagne in Japan, nicht aus der Medizin.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schritte-intensitaet",
+          "materiality": "material",
+          "sample_solution": "In Beobachtungsstudien zeigte sich der größte Unterschied bei den ersten zusätzlichen Schritten und keine Schwelle bei 10 000.",
+          "choice_distractors": [
+            {
+              "text": "Aus einer Leitlinie der WHO, die auf Studien beruht.",
+              "reason": "Die WHO empfiehlt Minuten pro Woche und keine Schrittzahl."
+            },
+            {
+              "text": "Aus einer großen Herzstudie, die eine feste Grenze fand.",
+              "reason": "Studien zeigen eine Kurve, die langsam flacher wird."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einer Werbekampagne in Japan, nicht aus der Medizin.",
+              "Aus der medizinischen Forschung, nicht aus der Werbung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNG7JV12X0BN9SRRYB2",
+          "slug": "gk-schrittkurve-form",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wie verläuft der Zusammenhang zwischen Schritten pro Tag und Sterberisiko?",
+          "concept": "Er fällt am Anfang am steilsten und wird bei höheren Schrittzahlen flacher.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schritte-intensitaet",
+          "materiality": "material",
+          "sample_solution": "Ab 60 Jahren wurde die Kurve bei etwa 6 000 bis 8 000 Schritten flacher, bei Jüngeren bei 8 000 bis 10 000. Es ist ein beobachteter Zusammenhang.",
+          "choice_distractors": [
+            {
+              "text": "Er bleibt bis 10 000 Schritte gleich und fällt danach plötzlich steil ab.",
+              "reason": "Der größte Unterschied zeigte sich zwischen rund 3 500 und 5 800 Schritten."
+            },
+            {
+              "text": "Er fällt gleichmäßig weiter, egal wie viele Schritte noch dazukommen.",
+              "reason": "Bei hohen Schrittzahlen wird die Kurve flacher."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGS9Y8GCHZFHM1AQW5",
+          "slug": "gk-schrittzaehler-nutzen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie nutzt du einen Schrittzähler am sinnvollsten?",
+          "concept": "Als Vergleich mit deinen eigenen letzten Wochen und als Anstoß für etwas mehr.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=schritte-intensitaet",
+          "materiality": "material",
+          "sample_solution": "In Studien gingen Menschen mit Zähler in den ersten Monaten rund 1 100 Schritte pro Tag mehr. Radfahren und Krafttraining erfasst er schlecht.",
+          "choice_distractors": [
+            {
+              "text": "Als Urteil über deine Gesundheit, sobald ein fester Wert unterschritten wird.",
+              "reason": "Ein niedriger Wert ist kein Urteil. Der Zähler übersieht zum Beispiel Radfahren."
+            },
+            {
+              "text": "Als Wettbewerb mit anderen, bei dem die höchste Zahl die beste Gesundheit zeigt.",
+              "reason": "Menschen sind verschieden, und bei hohen Schrittzahlen wird die Kurve flach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAH2YCNG16934XRGPDVBZW4S",
+      "atom_uri": "urn:zam:atom:01MAH2YCNG16934XRGPDVBZW4S",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-sitzen-wege-snacks",
+      "title": "Sitzen, Wege und schwere Arbeit",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Gehpausen und schwere Arbeit lassen sich erst einordnen, wenn klar ist, was die Bewegungswoche enthalten soll."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-2",
+          "topic_title": "In Bewegung kommen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAH2YCNGMM44W8EMXT13JHNY",
+          "slug": "gk-gehen-schlaegt-stehen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Du sitzt viel. Was senkte in Eintagesversuchen den Blutzucker nach dem Essen stärker, Stehen oder leichtes Gehen?",
+          "concept": "Leichtes Gehen; Stehen half auch, aber weniger.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
+          "materiality": "material",
+          "sample_solution": "Das zeigten sieben Versuche, die je einen Tag dauerten. Ob daraus über Jahre weniger Krankheit wird, haben sie nicht geprüft.",
+          "choice_distractors": [
+            {
+              "text": "Stehen; leichtes Gehen hatte gar keinen Effekt.",
+              "reason": "Gehen wirkte in den Versuchen stärker als Stehen."
+            },
+            {
+              "text": "Beides gleich; es kommt nur aufs Aufstehen an.",
+              "reason": "Gehen senkte den Blutzucker deutlicher als Stehen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Leichtes Gehen; Stehen half auch, aber weniger.",
+              "Stehen; leichtes Gehen half auch, aber weniger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGHRSDT1VPDBE966QR",
+          "slug": "gk-schwere-arbeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Ersetzt schwere körperliche Arbeit die Bewegung in der Freizeit?",
+          "concept": "Nein, sehr schwere Arbeit ging in einer großen Studie sogar mit höherem Sterberisiko einher.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
+          "materiality": "material",
+          "sample_solution": "Bewegung in der Freizeit hing in der dänischen Studie dagegen mit einem niedrigeren Risiko zusammen. Als mögliche Gründe gelten einseitige Belastung und zu wenig Erholung. Beweisen lässt sich eine Ursache so nicht.",
+          "choice_distractors": [
+            {
+              "text": "Ja, wer schwer arbeitet, braucht weder freie Bewegung noch besondere Erholung.",
+              "reason": "Gerade nach schwerer Arbeit fehlt oft Erholung."
+            },
+            {
+              "text": "Nein, weil Arbeit laut WHO grundsätzlich gar nicht als Bewegung gezählt wird.",
+              "reason": "Die WHO zählt Bewegung bei der Arbeit mit."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, sehr schwere Arbeit ging in einer großen Studie sogar mit höherem Sterberisiko einher.",
+              "Ja, sehr schwere Arbeit ging in einer großen Studie sogar mit niedrigerem Sterberisiko einher."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAH2YCNGWN67QA79M05RV190",
+          "slug": "gk-bewegungshaeppchen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was verbesserten kurze, kräftige Einheiten von höchstens fünf Minuten bei Untrainierten, und was nicht?",
+          "concept": "Die Ausdauer wurde besser, Blutdruck und Blutfette änderten sich nicht.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
+          "materiality": "material",
+          "sample_solution": "Ausgewertet wurden elf Studien mit 414 Personen. Treppen im Alltag eignen sich gut als kurze Einheit.",
+          "choice_distractors": [
+            {
+              "text": "Die Blutfette wurden besser, die Ausdauer änderte sich nicht.",
+              "reason": "Vertauscht die Befunde: Die Ausdauer verbesserte sich."
+            },
+            {
+              "text": "Blutdruck und Körperfett sanken, die Ausdauer wurde aber schlechter.",
+              "reason": "Blutdruck und Körperfett blieben gleich, die Ausdauer wurde besser."
+            }
+          ]
+        },
+        {
+          "id": "01MAH2YCNGHKM2WGCV0W4494EF",
+          "slug": "gk-steh-sitz-tisch",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was bringt ein Steh-Sitz-Tisch im Büro, und was ersetzt er nicht?",
+          "concept": "Er verringert die Sitzzeit, ersetzt aber keine Gehpausen und keine Ausdauer.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
+          "materiality": "material",
+          "sample_solution": "In den ersten Monaten saßen die Leute rund 100 Minuten pro Arbeitstag weniger, später rund 57. Die Studien dazu sind von niedriger Qualität.",
+          "choice_distractors": [
+            {
+              "text": "Er stärkt die Ausdauer, ersetzt aber keine Kräftigung und keine Dehnübungen.",
+              "reason": "Stehen ist keine Ausdauerbewegung."
+            },
+            {
+              "text": "Er ändert an der Sitzzeit nichts, ersetzt aber einen Teil der Gehpausen.",
+              "reason": "Die Sitzzeit sank in Studien. Gehpausen ersetzt er nicht."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
