@@ -1,0 +1,1420 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:alternde-eltern",
+  "version": "2026.12.1",
+  "title": "Fürsorge für alternde Eltern (ZAM Academy)",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 und 3: plötzliche Verwirrtheit als Notfall, Veränderungen beobachten, Vergesslichkeit und Depression im Alter abklären, Hören, Sehen und Kontakt, Vorsorgevollmacht, Betreuung und Notvertretung, Patientenverfügung und Behandlungswünsche, Notfallmappe und digitale Konten, Betrug am Telefon. 32 Karten in 8 Atomen.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-23T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/alternde-eltern/",
+      "checked": "2026-12-23",
+      "label": "ZAM Academy · Fürsorge für alternde Eltern (LB 1 und LB 3)"
+    },
+    {
+      "uri": "https://evkb.de/fileadmin/evkb-content/help/dokumente/2026-01-s3-patientenleitlinie-delir-im-hoeheren-lebensalter.pdf",
+      "checked": "2026-12-23",
+      "label": "S3-Patientenleitlinie: Delir im höheren Lebensalter (AWMF-Leitlinie, Januar 2026, PDF)"
+    },
+    {
+      "uri": "https://gesund.bund.de/notfallnummern",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Nummern für den Notfall"
+    },
+    {
+      "uri": "https://gesund.bund.de/schlaganfall",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Schlaganfall: Symptome und Behandlung"
+    },
+    {
+      "uri": "https://gesund.bund.de/transitorische-ischaemische-attacke-tia",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Transitorische ischämische Attacke (TIA)"
+    },
+    {
+      "uri": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/",
+      "checked": "2026-12-23",
+      "label": "Deutsches Rotes Kreuz: Bewusstlosigkeit überprüfen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/gehirnerschuetterung.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Gehirnerschütterung"
+    },
+    {
+      "uri": "https://hirnstiftung.org/gehirnerschuetterung-kinder-und-aeltere-menschen-im-auge-behalten/",
+      "checked": "2026-12-23",
+      "label": "Deutsche Hirnstiftung: Gehirnerschütterung: Kinder und ältere Menschen im Auge behalten"
+    },
+    {
+      "uri": "https://www.116117.de/de/index.php",
+      "checked": "2026-12-23",
+      "label": "116117.de: Der Patientenservice (ärztlicher Bereitschaftsdienst)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623130/",
+      "checked": "2026-12-23",
+      "label": "Burton, J. K. et al. (2021): Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database of Systematic Reviews 2021(11), CD013307. DOI 10.1002/14651858.CD013307.pub3"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-demenz/die-diagnose",
+      "checked": "2026-12-23",
+      "label": "Bundesministerium für Gesundheit: Demenz. Die Diagnose"
+    },
+    {
+      "uri": "https://gesund.bund.de/psychische-gesundheit-im-alter",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Geistig fit bleiben im Alter"
+    },
+    {
+      "uri": "https://gesund.bund.de/arztbesuch-vorbereiten",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Gut vorbereitet für den Arztbesuch"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stgb/__203.html",
+      "checked": "2026-12-23",
+      "label": "§ 203 StGB: Verletzung von Privatgeheimnissen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/alzheimer-demenz.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Alzheimer-Demenz"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300619/",
+      "checked": "2026-12-23",
+      "label": "Kusoro, O. et al. (2025): Time to Diagnosis in Dementia: A Systematic Review With Meta-Analysis. International Journal of Geriatric Psychiatry 40(7), e70129. DOI 10.1002/gps.70129"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407460/",
+      "checked": "2026-12-23",
+      "label": "Quinn, T. J. et al. (2021): Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE) for the detection of dementia within community dwelling populations. Cochrane Database of Systematic Reviews 2021(7), CD010079. DOI 10.1002/14651858.CD010079.pub3"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/depression.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Depression"
+    },
+    {
+      "uri": "https://www.deutsche-depressionshilfe.de/wissen/suizidalitaet",
+      "checked": "2026-12-23",
+      "label": "Stiftung Deutsche Depressionshilfe: Suizidalität erkennen & Hilfe finden"
+    },
+    {
+      "uri": "https://www.telefonseelsorge.de/",
+      "checked": "2026-12-23",
+      "label": "TelefonSeelsorge Deutschland: Sorgen kann man teilen"
+    },
+    {
+      "uri": "https://www.msdmanuals.com/de/heim/spezialthemen/unspezifische-symptome/unfreiwilliger-gewichtsverlust",
+      "checked": "2026-12-23",
+      "label": "MSD Manual, Ausgabe für Patienten: Unfreiwilliger Gewichtsverlust"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/schwerhoerigkeit-und-gehoerlosigkeit-bei-erwachsenen.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Schwerhörigkeit und Gehörlosigkeit bei Erwachsenen"
+    },
+    {
+      "uri": "https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Schwerhörigkeit, Gehörlosigkeit Erwachsene"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/tipps-fuer-schwerhoerige-oder-gehoerlose-erwachsene.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Tipps für schwerhörige oder gehörlose Erwachsene"
+    },
+    {
+      "uri": "https://gesund.bund.de/hoersturz",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Hörsturz: Symptome, Ursachen, Behandlung"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13509011/",
+      "checked": "2026-12-23",
+      "label": "Ferguson, M. A. et al. (2026): Hearing aids for mild to moderate hearing loss in adults. Cochrane Database of Systematic Reviews 2026(8), CD012023. DOI 10.1002/14651858.CD012023.pub3"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363915/",
+      "checked": "2026-12-23",
+      "label": "Simpson, A. N. et al. (2019): Time From Hearing Aid Candidacy to Hearing Aid Adoption: A Longitudinal Cohort Study. Ear and Hearing 40(3), 468–476. DOI 10.1097/AUD.0000000000000641"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/",
+      "checked": "2026-12-23",
+      "label": "Lin, F. R. et al. (2023): Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. The Lancet 402(10404), 786–797. DOI 10.1016/S0140-6736(23)01406-X"
+    },
+    {
+      "uri": "https://gesund.bund.de/sehen-im-alter",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Sehen im Alter: Veränderungen, Risiken und Informationen"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/grauer-star-katarakt.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Grauer Star (Katarakt)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750934/",
+      "checked": "2026-12-23",
+      "label": "Nakou, A. et al. (2025): Loneliness, social isolation, and living alone: a comprehensive systematic review, meta-analysis, and meta-regression of mortality risks in older adults. Aging Clinical and Experimental Research 37(1), 29. DOI 10.1007/s40520-024-02925-1"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__630d.html",
+      "checked": "2026-12-23",
+      "label": "§ 630d BGB: Einwilligung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1358.html",
+      "checked": "2026-12-23",
+      "label": "§ 1358 BGB: Gegenseitige Vertretung von Ehegatten in Angelegenheiten der Gesundheitssorge"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1814.html",
+      "checked": "2026-12-23",
+      "label": "§ 1814 BGB: Voraussetzungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1816.html",
+      "checked": "2026-12-23",
+      "label": "§ 1816 BGB: Eignung und Auswahl des Betreuers; Berücksichtigung der Wünsche des Volljährigen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1820.html",
+      "checked": "2026-12-23",
+      "label": "§ 1820 BGB: Vorsorgevollmacht und Kontrollbetreuung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1821.html",
+      "checked": "2026-12-23",
+      "label": "§ 1821 BGB: Pflichten des Betreuers; Wünsche des Betreuten"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1827.html",
+      "checked": "2026-12-23",
+      "label": "§ 1827 BGB: Patientenverfügung; Behandlungswünsche oder mutmaßlicher Wille des Betreuten"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1828.html",
+      "checked": "2026-12-23",
+      "label": "§ 1828 BGB: Gespräch zur Feststellung des Patientenwillens"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1829.html",
+      "checked": "2026-12-23",
+      "label": "§ 1829 BGB: Genehmigung des Betreuungsgerichts bei ärztlichen Maßnahmen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1831.html",
+      "checked": "2026-12-23",
+      "label": "§ 1831 BGB: Freiheitsentziehende Unterbringung und freiheitsentziehende Maßnahmen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1922.html",
+      "checked": "2026-12-23",
+      "label": "§ 1922 BGB: Gesamtrechtsnachfolge"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lpartg/__21.html",
+      "checked": "2026-12-23",
+      "label": "§ 21 LPartG: Anwendung eherechtlicher Regelungen auf Lebenspartnerschaften"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/btog/__7.html",
+      "checked": "2026-12-23",
+      "label": "§ 7 BtOG: Öffentliche Beglaubigung; Verordnungsermächtigung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__31a.html",
+      "checked": "2026-12-23",
+      "label": "§ 31a SGB V: Medikationsplan"
+    },
+    {
+      "uri": "https://www.bmjv.de/DE/themen/vorsorge_betreuungsrecht/ehegattennotvertretung/ehegattennotvertretung_node.html",
+      "checked": "2026-12-23",
+      "label": "Bundesministerium der Justiz und für Verbraucherschutz: Ehegattennotvertretung"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/vorsorgevollmacht-warum-sie-so-wichtig-ist-46972",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Vorsorgevollmacht: Warum sie so wichtig ist"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/medienangebot/detail/29803-vollmachtsmissbrauch-v1/",
+      "checked": "2026-12-23",
+      "label": "Polizeiliche Kriminalprävention: Vollmachten: So schützt man sich vor Betrug"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/was-ist-eine-patientenverfuegung.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Was ist eine Patientenverfügung?"
+    },
+    {
+      "uri": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/patientenverfuegung-und-co/patientenverfuegung",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Patientenverfügung"
+    },
+    {
+      "uri": "https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Patientenverfuegung.html",
+      "checked": "2026-12-23",
+      "label": "Bundesministerium der Justiz und für Verbraucherschutz: Broschüre Patientenverfügung mit Textbausteinen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4225766/",
+      "checked": "2026-12-23",
+      "label": "Bryant, J. et al. (2013): The accuracy of surrogate decision makers: informed consent in hypothetical acute stroke scenarios. BMC Emergency Medicine 13, 18. DOI 10.1186/1471-227X-13-18"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/",
+      "checked": "2026-12-23",
+      "label": "Detering, K. M. et al. (2010): The impact of advance care planning on end of life care in elderly patients: randomised controlled trial. BMJ 340, c1345. DOI 10.1136/bmj.c1345"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12571391/",
+      "checked": "2026-12-23",
+      "label": "Götze, K. et al. (2025): Care Consistency With Care Preferences in Nursing Homes: A Cluster-Randomized Study of the Effects of an Advance Care Planning Program (BEVOR). Deutsches Ärzteblatt International 122(14), 379–386. DOI 10.3238/arztebl.m2025.0077"
+    },
+    {
+      "uri": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/aufenthalt-vorbereiten",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Im Krankenhaus: Aufenthalt vorbereiten"
+    },
+    {
+      "uri": "https://gesund.bund.de/notfalldatensatz-nfd",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Notfalldatensatz (NFD): Wichtige Informationen im entscheidenden Moment"
+    },
+    {
+      "uri": "https://www.kbv.de/praxis/verordnungen/arzneimittel/medikationsplan",
+      "checked": "2026-12-23",
+      "label": "Kassenärztliche Bundesvereinigung: Medikationsplan"
+    },
+    {
+      "uri": "https://gesund.bund.de/die-elektronische-patientenakte",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Die elektronische Patientenakte"
+    },
+    {
+      "uri": "https://www.vorsorgeregister.de/privatpersonen/haeufige-irrtuemer",
+      "checked": "2026-12-23",
+      "label": "Zentrales Vorsorgeregister: Häufige Irrtümer"
+    },
+    {
+      "uri": "https://www.vorsorgeregister.de/privatpersonen",
+      "checked": "2026-12-23",
+      "label": "Zentrales Vorsorgeregister: Privatpersonen"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/digitale-vorsorge-digitaler-nachlass-was-passiert-mit-meinen-daten-12002",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Digitale Vorsorge, digitaler Nachlass: Was passiert mit meinen Daten?"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/themen-und-tipps/betrug/schockanrufe/",
+      "checked": "2026-12-23",
+      "label": "Polizeiliche Kriminalprävention: Schockanruf: So schützen Sie sich vor Telefonbetrug"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/themen-und-tipps/betrug/enkeltrick/",
+      "checked": "2026-12-23",
+      "label": "Polizeiliche Kriminalprävention: Enkeltrick"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/themen-und-tipps/betrug/betrug-durch-falsche-polizisten/",
+      "checked": "2026-12-23",
+      "label": "Polizeiliche Kriminalprävention: Falscher Polizist"
+    },
+    {
+      "uri": "https://www.polizei-beratung.de/themen-und-tipps/gefahren-im-internet/phishing/",
+      "checked": "2026-12-23",
+      "label": "Polizeiliche Kriminalprävention: Beim Phishing greifen Betrüger sensible Daten ab"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199235/",
+      "checked": "2026-12-23",
+      "label": "Scheibe, S. et al. (2014): Forewarning reduces fraud susceptibility in vulnerable consumers. Basic and Applied Social Psychology 36(3), 272–279. DOI 10.1080/01973533.2014.903844"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5508139/",
+      "checked": "2026-12-23",
+      "label": "Burnes, D. et al. (2017): Prevalence of Financial Fraud and Scams Among Older Adults in the United States: A Systematic Review and Meta-Analysis. American Journal of Public Health 107(8), e13–e21. DOI 10.2105/AJPH.2017.303821"
+    },
+    {
+      "uri": "https://www.sperr-notruf.de/",
+      "checked": "2026-12-23",
+      "label": "Sperr-Notruf: Startseite"
+    },
+    {
+      "uri": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/aeltere-menschen/hilfe-und-pflege/servicetelefon-pflege-und-informationsportal-wege-zur-pflege",
+      "checked": "2026-12-23",
+      "label": "Bundesfamilienministerium: Pflegetelefon"
+    },
+    {
+      "uri": "https://www.zqp.de/schwerpunkt/gewalt-pflege/",
+      "checked": "2026-12-23",
+      "label": "Stiftung ZQP: Gewalt in der Pflege (mit Übersicht der Krisentelefone)"
+    },
+    {
+      "uri": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/03_Verbraucher/09_InfektionenIntoxikationen/02_Giftnotrufzentralen/lm_LMVergiftung_giftnotrufzentralen_node.html",
+      "checked": "2026-12-23",
+      "label": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit: Liste der Giftnotrufzentralen"
+    },
+    {
+      "uri": "https://gesund.bund.de/hitze-pflegebeduerftigkeit",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Hitze: Ältere und Pflegebedürftige"
+    },
+    {
+      "uri": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf",
+      "checked": "2026-12-23",
+      "label": "Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01MAJ77TE356S8DVF9B6KK8H26",
+      "atom_uri": "urn:zam:atom:01MAJ77TE356S8DVF9B6KK8H26",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-ploetzlich-verwirrt-notfall",
+      "title": "Plötzliche Verwirrtheit als Notfall",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=ploetzlich-verwirrt-notfall",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Veränderungen und Notfälle erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3EPF8PD6HK53GN53F",
+          "slug": "ae-delir-tempo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran unterscheidest du ein Delir am ehesten von einer Demenz?",
+          "concept": "Am Tempo: Ein Delir kommt in Stunden bis Tagen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=ploetzlich-verwirrt-notfall",
+          "materiality": "material",
+          "sample_solution": "Eine Demenz entwickelt sich schleichend über Monate oder Jahre. Auslöser eines Delirs sind zum Beispiel ein Infekt, zu wenig Flüssigkeit, Medikamente oder eine Operation.",
+          "choice_distractors": [
+            {
+              "text": "An der Laune: Bei einem Delir ist man immer unruhig.",
+              "reason": "Es gibt auch eine stille Form mit Schläfrigkeit und Teilnahmslosigkeit."
+            },
+            {
+              "text": "Am Alter: Ein Delir gibt es nur bei über Achtzigjährigen.",
+              "reason": "Ein Delir kann auch jüngere Menschen treffen, etwa nach einer Operation."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Tempo: Ein Delir kommt in Stunden bis Tagen.",
+              "Am Gedächtnis: Nur bei Demenz vergisst man etwas."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3XDJJT3PQ85203S4R",
+          "slug": "ae-verwirrt-zu-hause",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Deine Mutter ist zu Hause seit heute Mittag plötzlich verwirrt. Was tust du zuerst?",
+          "concept": "Die 112 rufen und bei ihr bleiben.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=ploetzlich-verwirrt-notfall",
+          "materiality": "material",
+          "sample_solution": "Dahinter kann ein Delir, ein Schlaganfall oder eine schwere Infektion stecken. Zu Hause lässt sich das nicht unterscheiden.",
+          "choice_distractors": [
+            {
+              "text": "Sie hinlegen und morgen früh neu schauen.",
+              "reason": "Was in Stunden kommt, wartet nicht bis morgen."
+            },
+            {
+              "text": "Ihr Wasser geben und eine Stunde warten.",
+              "reason": "Zu wenig Flüssigkeit ist nur eine von vielen möglichen Ursachen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die 112 rufen und bei ihr bleiben.",
+              "Die Praxis um einen Termin bitten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3E12M7AN5DJNERV21",
+          "slug": "ae-delir-stille-form",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Form des Delirs wird leicht übersehen?",
+          "concept": "Die stille Form: schläfrig, teilnahmslos, ungewohnt ruhig.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=ploetzlich-verwirrt-notfall",
+          "materiality": "material",
+          "sample_solution": "Wer auf einmal ungewöhnlich still ist, braucht genauso schnell Hilfe wie jemand, der ruft und umherläuft.",
+          "choice_distractors": [
+            {
+              "text": "Die laute Form: unruhig, ängstlich, ständig auf den Beinen.",
+              "reason": "Diese Form fällt den meisten sofort auf."
+            },
+            {
+              "text": "Die langsame Form: über Monate immer etwas vergesslicher.",
+              "reason": "So beginnt eher eine Demenz. Ein Delir kommt in Stunden bis Tagen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE3ZAJTFAAT131Z0GHS",
+          "slug": "ae-delir-klinik",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Deine Tante liegt nach einer Operation in der Klinik und ist ganz anders als gestern. Wem sagst du es und wann?",
+          "concept": "Sofort dem Personal auf der Station.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=ploetzlich-verwirrt-notfall",
+          "materiality": "material",
+          "sample_solution": "Sag, was heute anders ist als sonst. Brille, Hörgeräte, Uhr, Kalender und vertraute Fotos helfen bei der Orientierung.",
+          "choice_distractors": [
+            {
+              "text": "Morgen früh ihrer Hausarztpraxis.",
+              "reason": "In der Klinik ist das Personal der schnellste Weg, und morgen ist zu spät."
+            },
+            {
+              "text": "Bei der Entlassung dem Sozialdienst.",
+              "reason": "Ein Delir ist ein Notfall und kein Thema für die Entlassung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE30XCSEBPW7KHF6M9B",
+      "atom_uri": "urn:zam:atom:01MAJ77TE30XCSEBPW7KHF6M9B",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-veraenderungen-beobachten",
+      "title": "Veränderungen beobachten und notieren",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=veraenderungen-beobachten",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE356S8DVF9B6KK8H26",
+          "rationale": "Zuerst musst du wissen, wann eine Veränderung ein Notfall ist und kein Eintrag für den Bogen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Veränderungen und Notfälle erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3EBK43AWX7CCVKJWK",
+          "slug": "ae-beobachtung-statt-deutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört in deine Notizen für die Praxis?",
+          "concept": "Was du gesehen oder gehört hast, mit Datum.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=veraenderungen-beobachten",
+          "materiality": "material",
+          "sample_solution": "„Am Dienstag lag das Portemonnaie im Kühlschrank“ hilft mehr als „Vater wird dement“. Eine Beobachtung lässt mehrere Erklärungen zu.",
+          "choice_distractors": [
+            {
+              "text": "Was du für die wahrscheinlichste Krankheit hältst.",
+              "reason": "Eine Deutung legt das Ergebnis fest, bevor jemand untersucht hat."
+            },
+            {
+              "text": "Was andere Familien über Demenz berichten.",
+              "reason": "Für die Praxis zählt, was du selbst an deinen Eltern bemerkst."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was du gesehen oder gehört hast, mit Datum.",
+              "Was du dahinter vermutest, mit Begründung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3YNP8GVKV5T64QTYM",
+          "slug": "ae-auskunft-praxis",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Darf eine Praxis erwachsenen Kindern ohne Weiteres Auskunft über die Eltern geben?",
+          "concept": "Nein, grundsätzlich nur mit deren Einverständnis.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=veraenderungen-beobachten",
+          "materiality": "material",
+          "sample_solution": "Umgekehrt darfst du der Praxis erzählen, was dir auffällt. Am einfachsten geht ihr zusammen hin.",
+          "choice_distractors": [
+            {
+              "text": "Ja, sobald die Eltern sehr alt oder krank sind.",
+              "reason": "Alter und Krankheit heben die Schweigepflicht nicht auf."
+            },
+            {
+              "text": "Ja, aber nur am Telefon und nicht schriftlich.",
+              "reason": "Auf den Weg der Auskunft kommt es nicht an."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, grundsätzlich nur mit deren Einverständnis.",
+              "Ja, nahe Verwandte haben immer ein Recht darauf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE39MMVT9479DYDDEEC",
+          "slug": "ae-vier-fragen-eintrag",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 1,
+          "question": "Welche vier Fragen beantwortet ein guter Eintrag im Beobachtungsbogen?",
+          "concept": "Wann war es, was genau, wie oft, und was war an dem Tag anders?",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=veraenderungen-beobachten",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel: Dienstagabend war der Herd an und die Küche leer, zum zweiten Mal, nach einer schlechten Nacht. Zwei Sätze genügen.",
+          "choice_distractors": [
+            {
+              "text": "Warum war es, wie schlimm, wer hat Schuld, und wie geht es weiter?",
+              "reason": "Gründe und Schuld sind Deutungen und helfen der Praxis nicht."
+            },
+            {
+              "text": "Welche Krankheit ist es, welche Stufe, und welche Tablette hilft?",
+              "reason": "Das beantwortet die Untersuchung und nicht der Bogen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE300J9JQFZ20MPHP79",
+          "slug": "ae-wann-aufmerksam",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Einen Namen zu suchen ist im Alter normal. Wann wirst du aufmerksam?",
+          "concept": "Wenn etwas neu ist, öfter vorkommt und den Alltag stört.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=veraenderungen-beobachten",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel, wenn gewohnte Handgriffe nicht mehr gelingen oder Rechnungen liegen bleiben. Ein einzelner Punkt beweist nichts.",
+          "choice_distractors": [
+            {
+              "text": "Wenn etwas ein einziges Mal passiert und peinlich war.",
+              "reason": "Ein einzelnes Ereignis sagt wenig. Es zählt, was sich wiederholt."
+            },
+            {
+              "text": "Wenn jemand langsamer wird und gern von früher erzählt.",
+              "reason": "Etwas langsamer zu werden gehört zum Älterwerden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE30HQ9QBABHFZNMYG7",
+      "atom_uri": "urn:zam:atom:01MAJ77TE30HQ9QBABHFZNMYG7",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-vergesslichkeit-abklaeren",
+      "title": "Vergesslichkeit und Depression abklären",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vergesslichkeit-abklaeren",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE30XCSEBPW7KHF6M9B",
+          "rationale": "Datierte Beobachtungen sind die Grundlage für das Gespräch in der Praxis."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Veränderungen und Notfälle erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE38SNSXE1D6HBTPYTQ",
+          "slug": "ae-abklaeren-lohnt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum lohnt es sich, Vergesslichkeit ärztlich abklären zu lassen?",
+          "concept": "Manche Ursachen lassen sich gut behandeln.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vergesslichkeit-abklaeren",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel eine Depression, eine gestörte Schilddrüse, ein Vitaminmangel oder Nebenwirkungen von Medikamenten.",
+          "choice_distractors": [
+            {
+              "text": "Erst mit einer Diagnose darf die Familie helfen.",
+              "reason": "Helfen dürft ihr immer. Die Abklärung zeigt, was wirklich nützt."
+            },
+            {
+              "text": "Mit der Diagnose ist jede Demenz bald geheilt.",
+              "reason": "Das verspricht keine Abklärung. Sie lässt aber Zeit, selbst zu planen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Manche Ursachen lassen sich gut behandeln.",
+              "Im Alter steckt immer eine Demenz dahinter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3DHC23V1DBZPFZBBC",
+          "slug": "ae-depression-im-alter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie zeigt sich eine Depression im Alter oft?",
+          "concept": "Eher durch Rückzug, Schmerzen und fehlende Konzentration.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vergesslichkeit-abklaeren",
+          "materiality": "material",
+          "sample_solution": "Deshalb wird sie leicht mit einer Demenz verwechselt. Sie lässt sich behandeln, auch im hohen Alter.",
+          "choice_distractors": [
+            {
+              "text": "Durch plötzliche Verwirrtheit innerhalb weniger Stunden.",
+              "reason": "Das spricht für ein Delir oder einen Schlaganfall: 112."
+            },
+            {
+              "text": "Durch ungewöhnlich viel Tatendrang und wenig Schlaf.",
+              "reason": "Typisch sind eher Rückzug und nachlassende Freude."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eher durch Rückzug, Schmerzen und fehlende Konzentration.",
+              "Fast immer durch offene Traurigkeit und häufiges Weinen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3AKY7AGV2GVVM3HC7",
+          "slug": "ae-abklaerung-beginn",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wo beginnt die Abklärung von Vergesslichkeit meist, und was nimmst du mit?",
+          "concept": "In der Hausarztpraxis, mit datierten Notizen und der Medikamentenliste.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vergesslichkeit-abklaeren",
+          "materiality": "material",
+          "sample_solution": "Bleibt der Verdacht, ergänzen Fachpraxen oder eine Gedächtnisambulanz die Untersuchung.",
+          "choice_distractors": [
+            {
+              "text": "In der Notaufnahme, mit dem Ergebnis eines Tests aus dem Internet.",
+              "reason": "Die Notaufnahme ist für plötzliche Verwirrtheit da. Ein Internettest ersetzt keine Untersuchung."
+            },
+            {
+              "text": "In der Apotheke, mit der Frage nach einem Mittel fürs Gedächtnis.",
+              "reason": "Die Ursache klärt eine ärztliche Untersuchung."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE3HKWQWHGE4083RVSZ",
+          "slug": "ae-lebensmuede-ernst-nehmen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Jemand sagt: „Ohne mich hättet ihr es leichter.“ Was ist dein erster Schritt?",
+          "concept": "Es ernst nehmen und ruhig nachfragen, wie das gemeint ist.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vergesslichkeit-abklaeren",
+          "materiality": "material",
+          "sample_solution": "Ist die Gefahr akut oder bist du unsicher: 112, und die Person nicht allein lassen. Sonst hilft ein schneller Termin in der Praxis.",
+          "choice_distractors": [
+            {
+              "text": "Das Thema wechseln, damit niemand auf Gedanken kommt.",
+              "reason": "Nachfragen löst keine solchen Gedanken aus und kann entlasten."
+            },
+            {
+              "text": "Widersprechen und an die schönen Zeiten erinnern.",
+              "reason": "So erfährst du nicht, wie ernst die Lage ist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE3DD6PB69PADWD92B3",
+      "atom_uri": "urn:zam:atom:01MAJ77TE3DD6PB69PADWD92B3",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-hoeren-sehen-kontakt",
+      "title": "Hören, Sehen und Kontakt",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hoeren-sehen-kontakt",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE30XCSEBPW7KHF6M9B",
+          "rationale": "Rückzug ist eine Beobachtung. Der Grund dafür muss erst geklärt werden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-1",
+          "topic_title": "Veränderungen und Notfälle erkennen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE363NEWFP5W9Z66RAX",
+          "slug": "ae-rueckzug-hoeren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Dein Vater nickt beim Familienfest nur noch und geht früh. Woran denkst du außer an die Stimmung?",
+          "concept": "Dass er dem Gespräch vielleicht nicht folgen kann.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hoeren-sehen-kontakt",
+          "materiality": "material",
+          "sample_solution": "Schwerhörigkeit kommt meist so langsam, dass sie den Betroffenen selbst kaum auffällt.",
+          "choice_distractors": [
+            {
+              "text": "Dass er im Alter keine Gesellschaft mehr braucht.",
+              "reason": "Kontakt bleibt wichtig. Oft fehlt das Verstehen und nicht der Wunsch."
+            },
+            {
+              "text": "Dass er bestimmt mit jemandem am Tisch Streit hat.",
+              "reason": "Das ist geraten. Frag zuerst nach dem Verstehen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass er dem Gespräch vielleicht nicht folgen kann.",
+              "Dass er an der Familie kein Interesse mehr hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3ETQEKQJ5840DT3BC",
+          "slug": "ae-raum-zum-hoeren",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Dein Gegenüber hört schlecht. Was hilft sofort, auch ohne Hörgerät?",
+          "concept": "Radio aus, zuwenden und deutlich sprechen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hoeren-sehen-kontakt",
+          "materiality": "material",
+          "sample_solution": "Achte auf Licht in deinem Gesicht. Wird etwas nicht verstanden, sag es mit anderen Worten.",
+          "choice_distractors": [
+            {
+              "text": "Jeden Satz so laut wie möglich wiederholen.",
+              "reason": "Schreien ist nicht nötig. Andere Worte helfen eher."
+            },
+            {
+              "text": "Alle am Tisch zugleich mithelfen lassen.",
+              "reason": "Es hilft, wenn immer nur eine Person spricht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Radio aus, zuwenden und deutlich sprechen.",
+              "Radio an, lauter reden und von der Seite rufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3QEB78QFXPYRR81NW",
+          "slug": "ae-sehen-ploetzlich",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Jemand sieht auf einmal schlecht. Warum wartest du nicht auf einen Termin?",
+          "concept": "Dahinter kann ein Schlaganfall stecken, deshalb die 112.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hoeren-sehen-kontakt",
+          "materiality": "material",
+          "sample_solution": "Auch eine plötzliche Hörminderung braucht umgehend ärztlichen Rat. Was langsam schlechter wird, gehört in die Praxis.",
+          "choice_distractors": [
+            {
+              "text": "Dahinter steckt meist die Brille, deshalb gleich zur Optik.",
+              "reason": "Eine alte Brille macht das Sehen nicht von einem Moment auf den anderen schlecht."
+            },
+            {
+              "text": "Dahinter steckt der Graue Star, deshalb bald zur Operation.",
+              "reason": "Der Graue Star kommt langsam und nicht auf einmal."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE39RQFGS94QYCJ5444",
+          "slug": "ae-hoergeraet-versprechen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was darfst du deinen Eltern von einem Hörgerät versprechen und was nicht?",
+          "concept": "Wahrscheinlich besseres Zurechtkommen im Alltag, aber keinen Schutz vor Demenz.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=hoeren-sehen-kontakt",
+          "materiality": "material",
+          "sample_solution": "In einem großen Versuch bremsten Hörgeräte den geistigen Abbau in drei Jahren insgesamt nicht. Ans Gerät gewöhnen sich die meisten, wenn sie es regelmäßig tragen.",
+          "choice_distractors": [
+            {
+              "text": "Klares Hören vom ersten Tag an, aber keine Hilfe bei Gesprächen in der Runde.",
+              "reason": "Am Anfang klingt vieles laut und fremd. Das legt sich meist mit der Zeit."
+            },
+            {
+              "text": "Einen sicheren Schutz vor Demenz, aber kaum Unterschiede im täglichen Leben.",
+              "reason": "Für die ganze Gruppe zeigte ein großer Versuch keinen solchen Schutz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE3YPQEJFD04HG463WN",
+      "atom_uri": "urn:zam:atom:01MAJ77TE3YPQEJFD04HG463WN",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-vollmacht-und-betreuung",
+      "title": "Vollmacht, Betreuung und Notvertretung",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vollmacht-und-betreuung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE356S8DVF9B6KK8H26",
+          "rationale": "Eine Notfallbehandlung beginnt, auch wenn noch niemand für die Person entscheiden darf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Vorsorge und Ordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3FPB6PTKPNXJSYKXJ",
+          "slug": "ae-kinder-ohne-vollmacht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Dein verwitweter Vater ist nach einem Schlaganfall nicht ansprechbar. Darfst du als Kind automatisch für ihn entscheiden?",
+          "concept": "Nein, nur mit Vollmacht oder wenn mich das Gericht bestellt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vollmacht-und-betreuung",
+          "materiality": "material",
+          "sample_solution": "Eine unaufschiebbare Behandlung beginnt trotzdem. Sie richtet sich nach dem mutmaßlichen Willen.",
+          "choice_distractors": [
+            {
+              "text": "Ja, sobald die Klinik geprüft hat, dass ich das Kind bin.",
+              "reason": "Verwandtschaft allein gibt Kindern kein Recht zur Vertretung."
+            },
+            {
+              "text": "Nein, und ohne Vollmacht darf auch niemand behandeln.",
+              "reason": "Unaufschiebbare Behandlungen dürfen ohne Einwilligung beginnen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, nur mit Vollmacht oder wenn mich das Gericht bestellt.",
+              "Ja, bei Krankheit rücken die Kinder von selbst nach."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3Z82AW1PHG2X59PPV",
+          "slug": "ae-notvertretung-eheleute",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wofür gilt die Notvertretung unter Eheleuten?",
+          "concept": "Nur für Gesundheitsfragen und nur befristet.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vollmacht-und-betreuung",
+          "materiality": "material",
+          "sample_solution": "Sie gilt nicht, wenn das Paar getrennt lebt oder bekannt ist, dass die erkrankte Person das ablehnt. Für eingetragene Lebenspartner gilt dieselbe Regel.",
+          "choice_distractors": [
+            {
+              "text": "Für alle Verträge, bis die Person gesund ist.",
+              "reason": "Mietvertrag, Konto und Post sind nicht erfasst."
+            },
+            {
+              "text": "Auch für die Kinder, wenn niemand sonst da ist.",
+              "reason": "Kinder brauchen eine Vollmacht oder eine gerichtliche Bestellung."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nur für Gesundheitsfragen und nur befristet.",
+              "Auch für Konto und Wohnung und ohne Frist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3J2BWET49T6HTY46N",
+          "slug": "ae-betreuung-freier-wille",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Die Kinder wünschen eine Betreuung für ihre Mutter. Wann darf das Gericht sie nicht bestellen?",
+          "concept": "Wenn die Mutter sie mit freiem Willen ablehnt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vollmacht-und-betreuung",
+          "materiality": "material",
+          "sample_solution": "Auch wenn eine Vollmacht genügt, ist keine Betreuung erforderlich. Dass eine Entscheidung anderen missfällt, reicht nicht als Grund.",
+          "choice_distractors": [
+            {
+              "text": "Wenn die Mutter noch in der eigenen Wohnung lebt.",
+              "reason": "Der Wohnort entscheidet nicht darüber, ob eine Betreuung nötig ist."
+            },
+            {
+              "text": "Wenn die Mutter mehrere erwachsene Kinder hat.",
+              "reason": "Auf die Zahl der Kinder kommt es nicht an."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE33JJMY239K6YV8AR6",
+          "slug": "ae-bettgitter-gericht",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Ein Heim will eine Bewohnerin regelmäßig mit einem Bettgitter am Aufstehen hindern. Sie kann nicht mehr selbst einwilligen, die bevollmächtigte Person stimmt zu. Was fehlt noch?",
+          "concept": "Die Genehmigung des Betreuungsgerichts.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=vollmacht-und-betreuung",
+          "materiality": "material",
+          "sample_solution": "Das gilt für freiheitsentziehende Maßnahmen über längere Zeit oder regelmäßig, auch für Gurte und dämpfende Medikamente. Die Vollmacht muss sie außerdem ausdrücklich nennen.",
+          "choice_distractors": [
+            {
+              "text": "Die Unterschrift aller erwachsenen Kinder.",
+              "reason": "Ohne Vollmacht oder Bestellung haben Kinder hier nichts zu entscheiden."
+            },
+            {
+              "text": "Die Erlaubnis der zuständigen Pflegekasse.",
+              "reason": "Über den Entzug von Freiheit wacht ein Gericht und keine Kasse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE3RG3BMQQ598VA59S9",
+      "atom_uri": "urn:zam:atom:01MAJ77TE3RG3BMQQ598VA59S9",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-patientenverfuegung-wuensche",
+      "title": "Patientenverfügung und Behandlungswünsche",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=patientenverfuegung-wuensche",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE3YPQEJFD04HG463WN",
+          "rationale": "Eine Verfügung braucht jemanden, der sie vertritt: mit Vollmacht oder als Betreuung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Vorsorge und Ordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3ZS74R8YWRZFW5MHV",
+          "slug": "ae-verfuegung-zwei-angaben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche zwei Angaben braucht eine Patientenverfügung, damit sie im Ernstfall passt?",
+          "concept": "Die Situation und die gewünschte oder abgelehnte Behandlung.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=patientenverfuegung-wuensche",
+          "materiality": "material",
+          "sample_solution": "„Keine Schläuche“ lässt offen, wann das gelten soll und welche Behandlung gemeint ist.",
+          "choice_distractors": [
+            {
+              "text": "Die Krankenkasse und den Stempel eines Notariats.",
+              "reason": "Mit eigenhändiger Unterschrift ist keine Beglaubigung nötig."
+            },
+            {
+              "text": "Das Geburtsdatum und eine Liste aller früheren Krankheiten.",
+              "reason": "Frühere Krankheiten sagen nichts darüber, was gewünscht ist."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Situation und die gewünschte oder abgelehnte Behandlung.",
+              "Den Namen der Klinik und die Unterschrift aller Kinder."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE344XMPVQ1R3C2T77K",
+          "slug": "ae-verfuegung-widerrufen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lässt sich eine Patientenverfügung widerrufen?",
+          "concept": "Jederzeit und ohne Form, auch mündlich.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=patientenverfuegung-wuensche",
+          "materiality": "material",
+          "sample_solution": "Zu einer Verfügung darf auch niemand gezwungen werden, selbst nicht für einen Heimplatz.",
+          "choice_distractors": [
+            {
+              "text": "Nur beim Notariat und gegen eine Gebühr.",
+              "reason": "Ein Notariat ist weder für die Verfügung noch für den Widerruf nötig."
+            },
+            {
+              "text": "Gar nicht mehr, sobald sie gültig ist.",
+              "reason": "Der Widerruf ist jederzeit möglich."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jederzeit und ohne Form, auch mündlich.",
+              "Nur schriftlich und mit zwei Zeugen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE31AZWNTZPZ9WKY5DC",
+          "slug": "ae-mutmasslicher-wille",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Es gibt keine passende Patientenverfügung. Welche Frage leitet die bevollmächtigte Person?",
+          "concept": "Was hätte die betroffene Person gewollt?",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=patientenverfuegung-wuensche",
+          "materiality": "material",
+          "sample_solution": "Anhaltspunkte sind frühere Äußerungen, Überzeugungen und Werte. Nahe Angehörige sollen sich äußern können, wenn Zeit dafür ist.",
+          "choice_distractors": [
+            {
+              "text": "Was würde ich selbst in dieser Lage wollen?",
+              "reason": "Es zählt der Wille der betroffenen Person und nicht der eigene."
+            },
+            {
+              "text": "Was wäre für die Familie am einfachsten?",
+              "reason": "Die Vertretung ist an den Willen der Person gebunden."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE3PFMZHJPX54CE2K31",
+          "slug": "ae-wuensche-nicht-erraten",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum verlässt du dich bei Behandlungswünschen deiner Eltern nicht auf dein Gefühl?",
+          "concept": "Angehörige lagen in Studien oft daneben, auch nach Gesprächen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=patientenverfuegung-wuensche",
+          "materiality": "material",
+          "sample_solution": "Redet deshalb über bestimmte Situationen und schreibt auf, was dabei herauskommt.",
+          "choice_distractors": [
+            {
+              "text": "Angehörige dürfen sich zu Behandlungswünschen nicht äußern.",
+              "reason": "Nahe Angehörige sollen dazu gehört werden, wenn Zeit dafür ist."
+            },
+            {
+              "text": "Angehörige wissen es fast immer, werden aber nicht gefragt.",
+              "reason": "In Studien lagen sie in etwa einem Drittel der Fälle falsch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE3HBYE8A3MZ4AK69VN",
+      "atom_uri": "urn:zam:atom:01MAJ77TE3HBYE8A3MZ4AK69VN",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-notfallmappe-digital",
+      "title": "Notfallmappe und digitale Konten",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=notfallmappe-digital",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE3YPQEJFD04HG463WN",
+          "rationale": "In der Mappe steht, wo das Original der Vollmacht liegt."
+        },
+        {
+          "atom_id": "01MAJ77TE3RG3BMQQ598VA59S9",
+          "rationale": "Auch eine Patientenverfügung hilft nur, wenn sie im Ernstfall gefunden wird."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Vorsorge und Ordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3N700ZHSCX7J7NMFA",
+          "slug": "ae-mappe-vorn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört in der Notfallmappe nach vorn?",
+          "concept": "Kontakte, Krankheiten, Allergien und der aktuelle Medikationsplan.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=notfallmappe-digital",
+          "materiality": "material",
+          "sample_solution": "Die Mappe ist für fremde Menschen in Eile gedacht. Dazu kommt der Fundort von Vollmacht und Patientenverfügung.",
+          "choice_distractors": [
+            {
+              "text": "Alle Arztbriefe der letzten Jahre, sauber nach Datum sortiert.",
+              "reason": "In der Eile sucht niemand in einem dicken Stapel."
+            },
+            {
+              "text": "Die Originale aller Verträge und eine Liste der Passwörter.",
+              "reason": "Originale und Zugänge gehören an einen sicheren Ort."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kontakte, Krankheiten, Allergien und der aktuelle Medikationsplan.",
+              "Steuerbescheide, Zeugnisse, Garantiescheine und Kontoauszüge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE363XGNG3TN152NEJW",
+          "slug": "ae-zugaenge-sicher",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin gehört die Liste mit den digitalen Zugängen deiner Eltern?",
+          "concept": "An einen sicheren Ort, den die Vertrauensperson kennt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=notfallmappe-digital",
+          "materiality": "material",
+          "sample_solution": "In der Mappe steht nur, wo die Liste liegt. Fürs Konto fragt ihr die Bank, wie die bevollmächtigte Person einen eigenen Zugang bekommt.",
+          "choice_distractors": [
+            {
+              "text": "Auf einen Zettel gleich neben dem Telefon im Flur.",
+              "reason": "Dort sieht die Liste auch, wer sie nicht sehen soll."
+            },
+            {
+              "text": "In eine Nachricht an alle Kinder und Enkelkinder.",
+              "reason": "So liegen die Zugänge auf vielen Geräten zugleich."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An einen sicheren Ort, den die Vertrauensperson kennt.",
+              "Ganz vorn in die Notfallmappe, damit alle sie finden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3DTKMJY6GSARQDS5X",
+          "slug": "ae-medikationsplan-vollstaendig",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Mittel fehlen im Medikationsplan leicht, obwohl sie hineingehören?",
+          "concept": "Alles, was ohne Rezept gekauft wurde.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=notfallmappe-digital",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel Schmerzmittel oder Johanniskraut. Prüf auch das Datum: Ein alter Plan führt in die Irre.",
+          "choice_distractors": [
+            {
+              "text": "Alles, was die Praxis selbst verordnet hat.",
+              "reason": "Diese Mittel kennt die Praxis und trägt sie ein."
+            },
+            {
+              "text": "Alles, was seit Jahren abgesetzt ist.",
+              "reason": "Der Plan zeigt, was jetzt genommen wird."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE3KH5KGRJ7W3S45AM9",
+          "slug": "ae-vorsorgeregister",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was leistet das Zentrale Vorsorgeregister und was nicht?",
+          "concept": "Es zeigt, dass es eine Vollmacht gibt, verwahrt aber kein Original.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=notfallmappe-digital",
+          "materiality": "material",
+          "sample_solution": "Betreuungsgerichte und behandelnde Ärztinnen und Ärzte können darin suchen. Das Original muss zu Hause auffindbar sein.",
+          "choice_distractors": [
+            {
+              "text": "Es verwahrt das Original, zeigt es aber nur den nahen Angehörigen.",
+              "reason": "Das Register enthält Angaben zur Vollmacht und nicht das Papier."
+            },
+            {
+              "text": "Es ersetzt die Vollmacht, gilt aber nur für Gesundheitsfragen.",
+              "reason": "Ein Eintrag ersetzt keine Vollmacht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJ77TE3TED6BRBFYAC0W79D",
+      "atom_uri": "urn:zam:atom:01MAJ77TE3TED6BRBFYAC0W79D",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-telefonbetrug-erkennen",
+      "title": "Betrug am Telefon erkennen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=telefonbetrug-erkennen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-3",
+          "topic_title": "Vorsorge und Ordnung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJ77TE3HAQD015CAYX21HFR",
+          "slug": "ae-schockanruf-auflegen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Am Telefon: ein Unfall, große Eile, jemand will Geld abholen. Was tust du?",
+          "concept": "Auflegen und die bekannte Nummer selbst wählen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=telefonbetrug-erkennen",
+          "materiality": "material",
+          "sample_solution": "Nichts übergeben und den Anruf unter 110 melden. Im Display kann eine falsche Nummer stehen, sogar die der Polizei.",
+          "choice_distractors": [
+            {
+              "text": "Auflegen und die Nummer im Display zurückrufen.",
+              "reason": "Diese Nummer kann gefälscht sein."
+            },
+            {
+              "text": "Dranbleiben und schon einmal das Geld zählen.",
+              "reason": "Wer in der Leitung bleibt, kommt nicht zum Nachdenken."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auflegen und die bekannte Nummer selbst wählen.",
+              "Dranbleiben und nach der Dienstnummer fragen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE387AN2J6Q2DZ8YHWW",
+          "slug": "ae-polizei-wertsachen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Fragt die echte Polizei am Telefon nach Bargeld oder Schmuck?",
+          "concept": "Nein, nie, und sie verwahrt auch beides nicht.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=telefonbetrug-erkennen",
+          "materiality": "material",
+          "sample_solution": "Echte Anrufer haben nichts dagegen, wenn du auflegst und selbst zurückrufst.",
+          "choice_distractors": [
+            {
+              "text": "Ja, aber nur mit Dienstnummer und Aktenzeichen.",
+              "reason": "Beides lässt sich leicht erfinden."
+            },
+            {
+              "text": "Ja, wenn für Angehörige eine Kaution nötig ist.",
+              "reason": "Mit dieser Geschichte arbeiten Schockanrufe."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, nie, und sie verwahrt auch beides nicht.",
+              "Ja, wenn in der Gegend Einbrecher unterwegs sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJ77TE3HKTVZ7WE057E9FAJ",
+          "slug": "ae-betrugsmuster",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Die Geschichte am Telefon ist neu. An welchem Muster erkennst du trotzdem den Betrug?",
+          "concept": "Angst, Eile, Schweigen und am Ende Geld oder Wertsachen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=telefonbetrug-erkennen",
+          "materiality": "material",
+          "sample_solution": "Wer dich am Auflegen oder am Nachfragen hindern will, zeigt dir damit, dass du auflegen solltest.",
+          "choice_distractors": [
+            {
+              "text": "Rauschen, lange Pausen und am Ende eine fremde Vorwahl.",
+              "reason": "Leitung und Vorwahl verraten nichts über die Absicht."
+            },
+            {
+              "text": "Geduld, genaue Auskunft und am Ende ein Termin nach Wahl.",
+              "reason": "So klingt eher ein echtes Anliegen, das Zeit zum Prüfen lässt."
+            }
+          ]
+        },
+        {
+          "id": "01MAJ77TE3YENNTCQ2RW9V6T5F",
+          "slug": "ae-geld-schon-weg",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Das Geld ist schon übergeben oder überwiesen. Wen rufst du sofort an?",
+          "concept": "Die 110 und die Bank, dann sperre ich die Karten.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=telefonbetrug-erkennen",
+          "materiality": "material",
+          "sample_solution": "Karten und Onlinebanking sperrt die 116 116. Danach folgt die Anzeige. Mach deinen Eltern keine Vorwürfe.",
+          "choice_distractors": [
+            {
+              "text": "Den Anrufer von eben, um das Geld zurückzufordern.",
+              "reason": "Damit gibst du den Tätern eine weitere Gelegenheit."
+            },
+            {
+              "text": "Zuerst die Geschwister, um die Schuld zu klären.",
+              "reason": "Das kostet Zeit und hilft niemandem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+import type { Lesson, SourceRef, StudyRef } from "../model/types";
+import { LB1_LESSONS } from "./lb1-erkennen";
+import { LB3_LESSONS } from "./lb3-vorsorge";
+import { SOURCES, STUDIES_WITHOUT_PAGE } from "./sources";
+
+export { ALL_SAFETY } from "./safety";
+export { EDITORIAL_DATE, HELPLINES, SOURCES, STAGES, STUDIES_WITHOUT_PAGE, TERMS } from "./sources";
+
+export const LESSONS: readonly Lesson[] = [
+  ...LB1_LESSONS,
+  ...LB3_LESSONS,
+];
+
+export const CORE_LESSONS: readonly Lesson[] = LESSONS;
+
+export function findLesson(id: string): Lesson | undefined {
+  return LESSONS.find((lesson) => lesson.id === id);
+}
+
+export type Ref = SourceRef | StudyRef;
+
+const REFS = new Map<string, Ref>([...SOURCES, ...STUDIES_WITHOUT_PAGE].map((ref) => [ref.id, ref]));
+
+export function findRef(id: string): Ref | undefined {
+  return REFS.get(id);
+}
+
+/** Every source a lesson cites, in the order of its safety notes and claims, without repeats. */
+export function refIdsOf(lesson: Lesson): readonly string[] {
+  return [
+    ...new Set([
+      ...(lesson.safetyNotes ?? []).flatMap((note) => note.refs),
+      ...lesson.paragraphs.flatMap((p) => p.claims.flatMap((claim) => claim.refs)),
+    ]),
+  ];
+}

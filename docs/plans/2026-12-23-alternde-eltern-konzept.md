@@ -376,7 +376,7 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 Diese Hinweise stehen in Stufe 1 auf der Startseite und in jeder Lektion, die sie betrifft, auch wenn die vertiefende Lektion erst später erscheint (die dringendste Handlung zuerst):
 
 1. **Neu und plötzlich verwirrt, teilnahmslos oder nicht weckbar; einseitige Schwäche, hängender Mundwinkel, plötzliche Sprach- oder Sehstörung:** `112`, auch wenn es wieder vergeht. Reagiert die Person nicht, Atmung prüfen und tun, was die Leitstelle sagt. Sonst bei ihr bleiben, Uhrzeit merken, Medikamentenliste bereitlegen.
-2. **Sturz mit Stoß auf den Kopf:** `112` bei Bewusstlosigkeit (auch kurzer), stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, Benommenheit, Verwirrtheit, Seh- oder Sprechstörung oder Krampfanfall. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über `116 117`.
+2. **Sturz mit Stoß auf den Kopf:** `112` bei Bewusstlosigkeit (auch kurzer), stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, Benommenheit, Verwirrtheit, Seh- oder Sprechstörung oder Krampfanfall. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über `116 117`. Ältere Menschen sollten nach dem Stoß 24 Stunden lang nicht allein sein.
 3. **Jemand spricht davon, nicht mehr leben zu wollen:** Nimm es ernst und frag ruhig nach. Bei akuter Gefahr, oder wenn du unsicher bist: `112`, nicht allein lassen. Sonst so schnell wie möglich einen Termin in der Hausarzt-, psychiatrischen oder psychotherapeutischen Praxis, auch über `116 117`. Zum Reden rund um die Uhr und kostenlos: TelefonSeelsorge `0800 1110111`, `0800 1110222` oder `116 123`. Das gilt auch, wenn es dir selbst so geht.
 4. **Du merkst, dass du gleich zuschlägst oder grob wirst:** Verlass kurz den Raum, wenn die Person allein sein kann. Sonst geh auf Abstand, atme durch und ruf jemanden dazu. **Wird jemand verletzt oder bedroht, auch du selbst:** `112` oder `110`. Danach hilft das Pflegetelefon `030 20 17 91 31` (Montag bis Donnerstag, 9 bis 18 Uhr) oder ein Krisentelefon aus der Übersicht der Stiftung ZQP, an allen anderen Tagen die TelefonSeelsorge.
 5. **Anruf mit Schock, Eile und Geldforderung:** auflegen, selbst unter der bekannten Nummer zurückrufen, nie Geld oder Wertsachen übergeben, `110`. Ist schon etwas übergeben oder überwiesen, sofort `110` und die Bank anrufen; Karten und Onlinebanking sperrt `116 116`.
@@ -432,7 +432,7 @@ Die erfundene Nachbarschaft der anderen Pakete bekommt ihre Eltern dazu: *Alex &
 
 **Hauptlabor 3 „Anruf-Prüfstand“:** Sechs Gespräche, darunter zwei echte (Praxis, Bank). Die Lernenden halten an der Stelle an, an der aufgelegt werden sollte. Eine Druckkurve steigt mit Eile, Schweigegebot und Geldforderung. *Invarianten:* Auch bei echten Anrufen ist „auflegen und selbst zurückrufen“ eine richtige Antwort. *(3 Ziele: alle vier Betrugsversuche beendet; einen echten Anruf nicht als Betrug abgestempelt; unter vier Fassungen die vollständige Rückrufregel erkannt.)*
 
-*Rechtlicher Rahmen (Stand 2026-12-23, Hinweise, keine Rechtsberatung):* §§ 630d, 1358, 1814, 1816, 1820, 1821, 1827, 1828, 1829, 1831 BGB; § 21 LPartG; § 7 BtOG; § 1922 BGB (Erben treten auch in digitale Verträge ein, der Zugang gehört trotzdem in die Mappe).
+*Rechtlicher Rahmen (Stand 2026-12-23, Hinweise, keine Rechtsberatung):* §§ 630d, 1358, 1814, 1816, 1820, 1821, 1827, 1828, 1829, 1831 BGB; § 21 LPartG; § 7 BtOG; § 1922 BGB (Erben treten auch in digitale Verträge ein; die Zugänge liegen sicher verwahrt, in der Mappe steht nur, wo).
 
 #### LB 4 — Das Pflegesystem nutzen (Stufe 2 · `etappe-4` · `--stage-hue: 32`)
 
@@ -520,7 +520,7 @@ Grundlage ist eine Stichwortsuche über alle 261 Zellen des Repositorys (24 825 
 - **Notfallreform** (BGBl. 2026 I Nr. 383): Umbau zu Akutleitstellen; ob `116 117` unverändert erreichbar bleibt.
 - **S3-Leitlinien** zu Delir (109-001) und zu pflegenden Angehörigen (053-006, in Überarbeitung).
 - **Telefonnummern und Zeiten** der Beratungsstellen. Zum Pflegetelefon nennen gesund.bund.de und das Ministerium verschiedene Zeiten; maßgeblich ist hier die Seite des Ministeriums.
-- **Sturz:** Für den Rat bei Blutverdünnern stützt sich das Konzept auf den britischen NHS. Vor Stufe 1 eine deutsche Quelle suchen, auch für Anzeichen eines Knochenbruchs.
+- **Sturz:** Für das Risiko mit Blutverdünnern, die 24 Stunden Überwachung älterer Menschen und den Rat zur ärztlichen Untersuchung nach einer Kopfverletzung gibt es seit Stufe 1 deutsche Quellen (Deutsche Hirnstiftung, IQWiG; siehe [Quellenprotokoll](../alternde-eltern-quellen.md)). Vor Stufe 3 eine deutsche Quelle für Anzeichen eines Knochenbruchs suchen.
 
 ---
 

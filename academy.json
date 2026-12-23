@@ -285,23 +285,7 @@
       "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
-  "planned_packages": [
-    {
-      "id": "alternde-eltern",
-      "title": "Fürsorge für alternde Eltern",
-      "subject": "alternde-eltern",
-      "audience": "Erwachsene",
-      "desc": "Alternde Eltern frühzeitig, respektvoll und gut organisiert begleiten — von ersten Veränderungen über Gespräche auf Augenhöhe und Vorsorge bis zu Pflegeleistungen, Entlastung und eigenen Grenzen.",
-      "outcome": "Rechtzeitige Vorsorge statt Krisen-Hektik, respektvolle Unterstützung der Eltern und Schutz der eigenen Belastbarkeit.",
-      "basis": "BMG (Pflegeleistungen), BMJV (Betreuungsrecht & Vorsorge), BAGSO, Pflegestützpunkte",
-      "topics": [
-        "Veränderungen früh & achtsam erkennen",
-        "Gespräche auf Augenhöhe führen",
-        "Vorsorgevollmacht, Verfügung & Notfallmappe",
-        "Pflegeleistungen, Beratung & eigene Grenzen"
-      ]
-    }
-  ],
+  "planned_packages": [],
   "pakete": [
     {
       "id": "physik-realschule-7",
@@ -6006,6 +5990,26 @@
         "Notfälle & Vorsorge"
       ],
       "desc": "Lernpfad für Erwachsene im Weltwissen (Stufe 3 Vollausbau: LB 1 bis LB 6): Wie Schlafdruck und innere Uhr zusammenspielen, welche Schlaftipps geprüft sind, wann Schlafprobleme in die Praxis gehören und wie du nach der Nachtschicht schläfst. Danach sicher in Bewegung kommen: Warnzeichen für Herzinfarkt, Schlaganfall, Herzstillstand, Rücken-Notfall und Hitzschlag mit der ersten Handlung (112), die Wochenempfehlung der WHO aus Alltagsbausteinen, Schritte und Sprechtest, Gehpausen und Treppen. Lernbereich 3 baut Kraft mit kleiner Dosis auf: fünf Grundbewegungen ohne Geräte, schrittweise steigern, nach Pausen vorsichtig zurück, Gleichgewicht gegen Stürze. Lernbereich 4 erklärt Rückenschmerz und seinen meist guten Verlauf, Warnzeichen für das Krankenhaus, Lastmoment und Heben im Betrieb sowie Schreibtisch, Nacken und Kniearthrose. Lernbereich 5 steuert die Belastung: der längste Lauf als Maß, Muskelkater oder Verletzung, Rückkehr nach einem Infekt, Bewegung bei Hitze und UV-Strahlung. Lernbereich 6 behandelt die ersten Minuten bei Herzinfarkt, Schlaganfall und Herzstillstand, Blutdruck und Rauchstopp sowie Nutzen und Schaden von Früherkennung in absoluten Zahlen. An jeder Kernaussage steht, wie gut sie belegt ist."
+    },
+    {
+      "id": "alternde-eltern",
+      "app": "alternde-eltern",
+      "version": "0.0",
+      "title": "Fürsorge für alternde Eltern",
+      "fach": "alternde-eltern",
+      "grade": null,
+      "school": null,
+      "audience": "Erwachsene",
+      "lessons": 8,
+      "cards": 32,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Veränderungen und Notfälle erkennen",
+        "Vorsorge und Ordnung"
+      ],
+      "desc": "Lernpfad für Erwachsene im Weltwissen (Stufe 1: LB 1 und LB 3): Plötzliche Verwirrtheit als Notfall (112) von langsamer Vergesslichkeit unterscheiden, beobachten statt deuten, Vergesslichkeit und Depression abklären lassen und Rückzug als mögliches Hör-, Seh- oder Stimmungsproblem erkennen. Danach die Vorsorge: warum Kinder eine Vollmacht brauchen, was die Notvertretung unter Eheleuten erlaubt, Patientenverfügung und Gespräch über Wünsche, Notfallmappe, Medikationsplan und digitale Konten sowie eine feste Rückrufregel gegen Schockanrufe. An jeder Kernaussage steht, wie gut sie belegt ist. Hinweise zum Recht tragen ein Prüfdatum und ersetzen keine Beratung."
     }
   ]
 }
