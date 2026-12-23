@@ -10,9 +10,9 @@ export const EVIDENCE: Readonly<Record<EvidenceKind, { readonly label: string; r
     text: "Verglichen wurde mit einer anderen Bedingung oder Gruppe. Das spricht eher für eine Ursache.",
   },
   association: {
-    label: "Zusammenhang beobachtet",
-    short: "Zusammenhang",
-    text: "Zwei Dinge treten gemeinsam auf. Was die Ursache ist, bleibt offen.",
+    label: "in Daten beobachtet",
+    short: "Beobachtung",
+    text: "Gezählt, geschätzt oder verglichen, ohne einzugreifen. Treten zwei Dinge gemeinsam auf, bleibt die Ursache offen.",
   },
   recommendation: {
     label: "fachliche Empfehlung",

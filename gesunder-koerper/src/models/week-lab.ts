@@ -70,7 +70,7 @@ export const WEEK_PERSONS: readonly WeekPerson[] = [
   {
     id: "renate",
     label: "Renate, 67",
-    text: "Renate, 67, war lange nicht aktiv und hat mit der Praxis gesprochen. Ab 65 kommt Kraft mit Gleichgewicht dazu.",
+    text: "Renate, 67, war lange nicht aktiv und hat mit der Praxis gesprochen. Ab 65 kommt Kraft mit Gleichgewicht dazu. Jede Krafteinheit liegt hier an einem eigenen Tag.",
     from65: true,
     blocks: [
       { key: "b1", label: "Zügig spazieren gehen (30 min)", short: "Gehen", kind: "moderate", minutes: 30 },

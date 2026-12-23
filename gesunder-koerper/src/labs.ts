@@ -282,7 +282,7 @@ function sleepModelSvg(state: SleepModelState): string {
       }
       ${[0, 6, 12, 18, 24, 30, 36, 42, 48].map((t) => `<text x="${timeX(t).toFixed(1)}" y="331" text-anchor="middle" class="svg-sub-tiny">${t % 24} Uhr</text>`).join("")}
       <text x="${TIME_X0}" y="354" class="svg-small-strong">Modell, keine Vorhersage.</text>
-      <text x="238" y="354" class="svg-sub-tiny">Dunkle Streifen: Schlaf. Gestrichelt: 23 Uhr. Verschiebung vergrößert.</text>`,
+      <text x="238" y="354" class="svg-sub-tiny">Getönte Streifen: Schlaf. Gestrichelt: 23 Uhr. Verschiebung vergrößert.</text>`,
     ) +
     narrowValues([
       ["Schlafdruck um 23 Uhr", ev.pressure ? PRESSURE_TEXT[ev.pressure] : "noch offen"],

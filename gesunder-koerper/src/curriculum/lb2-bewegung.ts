@@ -12,7 +12,7 @@ export const EXERTION_NOTES: readonly SafetyNote[] = [
   },
   {
     title: "Mundwinkel hängt, Arm oder Bein schwach, Sprache oder Sehen gestört: sofort 112",
-    body: "Kommt so etwas plötzlich, ist es ein Verdacht auf Schlaganfall. Ruf sofort die 112, auch wenn die Zeichen nach einigen Minuten wieder verschwinden.",
+    body: "Kommt so etwas plötzlich, ist es ein Verdacht auf Schlaganfall. Dasselbe gilt für plötzliche Taubheit auf einer Körperseite, Schwindel mit unsicherem Gang und ungewohnt starke Kopfschmerzen. Ruf sofort die 112, auch wenn die Zeichen nach einigen Minuten wieder verschwinden.",
     refs: ["gbund-schlaganfall", "fast-test"],
   },
   {
@@ -35,7 +35,7 @@ export const EXERTION_NOTES: readonly SafetyNote[] = [
 /** Short version for lessons that suggest brisk movement in everyday life. */
 const STOP_NOTE: SafetyNote = {
   title: "Hör sofort auf, wenn dein Körper warnt",
-  body: "Schmerz, Druck oder Enge in der Brust länger als fünf Minuten oder in Ruhe, Atemnot in Ruhe, plötzliche Lähmung oder Sprachstörung: sofort 112. Kommt Enge in der Brust nur bei Anstrengung und geht in der Pause weg, hör auf und lass das noch heute ärztlich abklären. Mit Fieber machst du keinen Sport. Alle Warnzeichen stehen in der Lektion „Sicher starten, rechtzeitig stoppen“.",
+  body: "Schmerz, Druck oder Enge in der Brust länger als fünf Minuten oder in Ruhe, Atemnot in Ruhe, Zusammenbruch, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen: sofort 112, auch wenn es wieder verschwindet. Kommt Enge in der Brust nur bei Anstrengung und geht in der Pause weg, hör auf und lass das noch heute ärztlich abklären. Mit Fieber machst du keinen Sport. Alle Warnzeichen stehen in der Lektion „Sicher starten, rechtzeitig stoppen“.",
   refs: ["gbund-herzinfarkt", "gbund-schlaganfall", "gbund-khk", "hs-infekt"],
 };
 
@@ -62,7 +62,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Wer sollte vorher in die Praxis? Hier sind sich Fachleute nicht einig. Die Deutsche Herzstiftung rät allen, die mit Sport beginnen, zu einem Check, besonders bei Bluthochdruck, Diabetes oder Übergewicht und allen Untrainierten über 45. US-Fachleute halten das für zu breit, weil es Menschen vom Anfangen abhält. Sie fragen nach drei Dingen: Bist du schon aktiv? Hast du eine Herz-, Stoffwechsel- oder Nierenkrankheit oder Beschwerden? Wie anstrengend soll es werden? Einig sind sich beide: Mit einer Herzkrankheit oder Beschwerden klärst du es zuerst ab.",
+        text: "Wer sollte vorher in die Praxis? Hier sind sich Fachleute nicht einig. Die Deutsche Herzstiftung rät allen, die mit Sport beginnen, zu einem Check, besonders bei Bluthochdruck, Diabetes oder Übergewicht und allen Untrainierten über 45. US-Fachleute haben ihre eigenen breiten Regeln 2015 gelockert, weil zu viele Menschen in die Praxis geschickt wurden und das vom Anfangen abhalten kann. Sie fragen seitdem nach drei Dingen: Bist du schon aktiv? Hast du eine Herz-, Stoffwechsel- oder Nierenkrankheit oder Beschwerden? Wie anstrengend soll es werden? Einig sind sich beide: Mit einer Herzkrankheit oder Beschwerden klärst du es zuerst ab.",
         claims: [
           {
             statement: "Die Deutsche Herzstiftung rät vor dem Einstieg zum Check, besonders mit Risikofaktoren und untrainiert über 45.",
@@ -117,10 +117,10 @@ export const LB2_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Nach einem Infekt wartest du, bis alle Beschwerden weg sind, und gibst noch zwei bis drei Tage dazu. Hattest du Fieber, frag in der Praxis, wann du wieder anfangen kannst. Dann beginnst du leicht. Spürst du danach Luftnot, Brustschmerz oder Herzstolpern, kann der Herzmuskel entzündet sein. Dann trainierst du nicht, sondern lässt es abklären.",
+        text: "Nach einem Infekt wartest du, bis alle Beschwerden weg sind, und gibst noch zwei bis drei Tage dazu. Nach einer echten Grippe pausierst du mindestens 14 Tage. Hattest du Fieber, frag in der Praxis, wann du wieder anfangen kannst. Dann beginnst du leicht. Spürst du danach Luftnot, Brustschmerz oder Herzstolpern, kann der Herzmuskel entzündet sein. Dann trainierst du nicht, sondern lässt es abklären.",
         claims: [
           {
-            statement: "Nach einem Infekt erst beschwerdefrei werden, dann zwei bis drei Tage warten und sanft beginnen. Nach Fieber ärztlich fragen.",
+            statement: "Nach einem Infekt erst beschwerdefrei werden, dann zwei bis drei Tage warten und sanft beginnen. Nach einer Grippe mindestens 14 Tage Pause, nach Fieber ärztlich fragen.",
             kind: "recommendation",
             refs: ["hs-ausdauer", "hs-infekt"],
           },
@@ -560,7 +560,7 @@ export const LB2_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Wege und Treppen sind Bewegung ohne Extratermin. Wer mit dem Rad zur Arbeit fuhr, hatte in einer britischen Studie ein deutlich niedrigeres Sterberisiko als Menschen im Auto oder in der Bahn. Auch kurze, kräftige Einheiten von höchstens fünf Minuten bringen etwas: Untrainierte wurden damit in elf Studien ausdauernder. Blutdruck, Blutfette und Körperfett änderten sich nicht.",
+        text: "Wege und Treppen sind Bewegung ohne Extratermin. Wer mit dem Rad zur Arbeit fuhr, hatte in einer britischen Studie ein deutlich niedrigeres Sterberisiko als Menschen im Auto oder in der Bahn. Auch kurze, kräftige Einheiten von höchstens fünf Minuten bringen etwas: Untrainierte Erwachsene wurden damit in sechs Studien ausdauernder. Bei Blutdruck, Blutfetten und Körperfett zeigte sich kein deutlicher Effekt.",
         claims: [
           {
             statement: "Mit dem Rad zur Arbeit: 41 % niedrigeres Sterberisiko als mit Auto oder Bahn (rund 263 000 Menschen).",
@@ -568,12 +568,12 @@ export const LB2_LESSONS: readonly Lesson[] = [
             refs: ["celis-2017"],
           },
           {
-            statement: "Bewegungshäppchen von höchstens fünf Minuten verbesserten die Ausdauer Untrainierter (elf Studien, 414 Personen).",
+            statement: "Bewegungshäppchen von höchstens fünf Minuten verbesserten die Ausdauer untrainierter Erwachsener (sechs Studien aus einer Übersicht mit elf).",
             kind: "experiment",
             refs: ["rodriguez-2026", "bmj-snacks"],
           },
           {
-            statement: "Drei kurze, sehr anstrengende Momente im Alltag pro Tag gingen mit einem 38 bis 40 % niedrigeren Sterberisiko einher.",
+            statement: "Drei kurze, sehr anstrengende Momente im Alltag pro Tag gingen bei Menschen ohne Freizeitsport mit einem 38 bis 40 % niedrigeren Sterberisiko einher.",
             kind: "association",
             refs: ["stamatakis-2022"],
           },

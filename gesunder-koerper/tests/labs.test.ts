@@ -123,6 +123,46 @@ describe("Hauptlabor 1a: Schlafdruck & innere Uhr", () => {
     expect(fitting).toBeGreaterThan(0);
   });
 
+  it("draws the chosen nap and words the clock like its shift", () => {
+    for (const nap of NAPS) {
+      const html = labWith("sleep-model", { sleepModel: { ...SLEEP_MODEL_INITIAL, wake: 7, nap: nap.id, evening: EVENINGS[0]!.id, morning: MORNINGS[0]!.id } });
+      const path = html.match(new RegExp(`data-curve="pressure" data-nap="${nap.id}" d="([^"]+)"`))![1]!;
+      const points = [...path.matchAll(/[ML]([\d.]+) ([\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])] as const);
+      const wanted = pressureCurve(7, nap.id).filter((_, i, all) => i % 6 === 0 || i === all.length - 1);
+      expect(points, nap.id).toHaveLength(wanted.length);
+      wanted.forEach((p, i) => {
+        expect(points[i]![0], nap.id).toBeCloseTo(56 + p.t * 12.6, 0);
+        expect(points[i]![1], nap.id).toBeCloseTo(176 - p.value * 145, 0);
+      });
+    }
+    expect(CLOCK_TEXT).toEqual({ earlier: "nach vorn gerückt", even: "etwa im Takt", "slightly-later": "etwas nach hinten gerückt", later: "nach hinten gerückt" });
+    for (const evening of EVENINGS) {
+      for (const morning of MORNINGS) {
+        const shift = clockShift(morning.id, evening.id);
+        const ev = evaluateSleepModel({ wake: 7, nap: NAPS[0]!.id, evening: evening.id, morning: morning.id });
+        const word = CLOCK_TEXT[ev.clock!];
+        expect(word.includes("vorn"), `${evening.id} ${morning.id}`).toBe(shift < 0);
+        expect(word.includes("hinten"), `${evening.id} ${morning.id}`).toBe(shift > 0);
+      }
+    }
+  });
+
+  it("explains a low pressure by a long nap or a late morning, never by a short nap alone", () => {
+    for (let wake = WAKE_MIN; wake <= WAKE_MAX; wake += 0.5) {
+      for (const nap of NAPS) {
+        const ev = evaluateSleepModel({ wake, nap: nap.id, evening: EVENINGS[0]!.id, morning: MORNINGS[0]!.id });
+        const at = `${wake} ${nap.id}`;
+        if (ev.pressure !== "enough") expect(nap.id === "long" || wake > 8, at).toBe(true);
+        expect(ev.notes.some((n) => n.startsWith("Wer spät aufsteht")), at).toBe(ev.pressure !== "enough" && wake > 8);
+      }
+    }
+  });
+
+  it("names the bands of sleep so that they fit both colour schemes", () => {
+    expect(labHtml("sleep-model", initialLabStates())).toContain("Getönte Streifen: Schlaf.");
+    expect(labHtml("sleep-model", initialLabStates())).not.toContain("Dunkle Streifen");
+  });
+
   it("shows no unit for pressure or clock and calls itself a model", () => {
     const html = labWith("sleep-model", { sleepModel: { wake: 7, nap: "short", morning: "outside", evening: "dim" } });
     expect(html).toContain("Modell, keine Vorhersage.");
@@ -236,6 +276,14 @@ for (const g of GUIDES) {
             for (const text of [ev.first!.text, follow.text]) expect(text, at).not.toMatch(/^Richtig/);
             expect(html, at).toContain(`data-lane="${option.id}" data-verdict="${ev.first!.verdict}"`);
             expect(html, at).toContain(`data-follow="${follow.verdict}"`);
+            // The mark beside each choice says the same as its verdict.
+            const mark = { right: "✓ passt", caution: "noch nicht", hazard: "✕ passt nicht" } as const;
+            const lane = html.split(`data-lane="${option.id}"`)[1]!.split("</g>")[0]!;
+            expect(lane, at).toContain(`>${mark[ev.first!.verdict]}</text>`);
+            expect(html.split("data-follow=")[1]!.split("</g>")[0]!, at).toContain(`>${mark[follow.verdict]}</text>`);
+            // "gefährlich" on the pill: the sentence names the step that is.
+            if (follow.verdict === "hazard" && ev.first!.verdict !== "hazard") expect(ev.summary, at).toMatch(/^Der Folgeschritt ist gefährlich\./);
+            if (ev.first!.verdict === "hazard") expect(ev.summary, at).toBe(`${g.def.firstName} passt hier nicht.`);
           }
         }
         expect(accepted.sort(), scene.id).toEqual([...g.solutions[scene.id]!].sort());
@@ -290,6 +338,8 @@ describe("Warnzeichen: keine gefährliche Antwort gilt als richtig", () => {
       const scene = WARNING_GUIDE.cases.find((c) => c.id === id)!;
       for (const o of WARNING_GUIDE.options) expect(scene.first[o.id]!.verdict === "right", `${id} ${o.id}`).toBe(o.id === "call-112");
     }
+    // "Heute abklären" fits only together with the way out: at rest or in doubt it is the 112.
+    for (const id of ["tight-uphill", "after-flu"]) expect(WARNING_GUIDE.cases.find((c) => c.id === id)!.first["stop-today"]!.text, id).toMatch(/in Ruhe.*im Zweifel.*112/);
     // Calling the 112 is never marked as dangerous.
     for (const c of WARNING_GUIDE.cases) expect(c.first["call-112"]!.verdict, c.id).not.toBe("hazard");
   });
@@ -373,6 +423,17 @@ describe("Hauptlabor 2b: Wochen-Bewegungsbudget", () => {
     expect(labHtml("week-budget", initialLabStates())).toContain(`data-target="minutes" x="${150 + 150 * 0.86}" y="70" width="${150 * 0.86}"`);
     expect(labWith("week-budget", { week: week("kim") })).toContain('data-balance="false"');
     expect(labWith("week-budget", { week: week("renate") })).toContain('data-balance="true"');
+  });
+
+  it("fills the balance row with the combined sessions only", () => {
+    const { blocks } = WEEK_PERSONS.find((p) => p.id === "renate")!;
+    const combined = blocks.findIndex((b) => b.kind === "combined");
+    const strength = blocks.findIndex((b) => b.kind === "strength");
+    for (const [i, balance, all] of [[combined, 2, 2], [strength, 0, 2]] as const) {
+      const html = labWith("week-budget", { week: week("renate", ...KEYS.map((_, k) => (k === i ? 2 : 0))) });
+      expect(html.match(/data-day="balance" data-on="true"/g)?.length ?? 0).toBe(balance);
+      expect(html.match(/data-day="strength" data-on="true"/g)).toHaveLength(all);
+    }
   });
 
   it("keeps Toni's work as a comparison, never as minutes", () => {

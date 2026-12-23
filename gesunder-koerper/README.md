@@ -21,7 +21,7 @@ Geplant sind vier weitere Lernbereiche: Grundkraft, Rücken & Gelenke (Stufe 2),
 
 ## Besonderheiten
 
-- **„Wie sicher ist das?“** steht an jeder Kernaussage: *in Experimenten geprüft*, *Zusammenhang beobachtet*, *fachliche Empfehlung* oder *rechtlich geregelt*, jeweils mit verlinkter Quelle. Die Struktur dazu ist `Claim` in `src/model/types.ts`.
+- **„Wie sicher ist das?“** steht an jeder Kernaussage: *in Experimenten geprüft*, *in Daten beobachtet*, *fachliche Empfehlung* oder *rechtlich geregelt*, jeweils mit verlinkter Quelle. Die Struktur dazu ist `Claim` in `src/model/types.ts`.
 - **Schutzhinweise stehen vor dem Lerntext.** Alle vier Lektionen zur Bewegung beginnen mit Stopp-Zeichen und der 112, `sicher-beginnen-warnzeichen` und `bewegungswoche` mit der vollen Liste aus fünf Hinweisen. Tests prüfen Reihenfolge und Inhalt.
 - **Regeln der Labore**, durch Tests über alle Einstellungen gesichert: Im Schlafmodell senkt ein Nickerchen den Schlafdruck am Abend immer, ein langes stärker als ein kurzes; helles Abendlicht stellt die Uhr nie nach vorn. Im Schlafproblem-Lotsen löst kein Fall mit einem Schlafmittel ohne Praxis. Im Warnzeichen-Lotsen löst Weitertrainieren keinen Fall mit Warnzeichen, und Lebensgefahr wird nur über die 112 gelöst. Im Wochen-Bewegungsbudget ersetzt Ausdauer nie Kraft, und Arbeitsminuten von Toni gelten nicht als Training.
 - **Sätze, die nicht vorkommen dürfen** (Konzept § 2.9), stehen als Test in `tests/curriculum.test.ts`, zum Beispiel ein Tagesziel von 10 000 Schritten.

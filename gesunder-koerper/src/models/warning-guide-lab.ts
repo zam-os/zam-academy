@@ -117,7 +117,7 @@ const CASES: readonly GuideCase<ActionId>[] = [
     first: {
       "call-112": r("Im Zweifel ist die 112 nie falsch. Kommt die Enge in Ruhe oder bleibt sie, ist sie der einzige Weg."),
       "hospital-now": c("Schnell zu handeln ist gut. Im Moment ist er beschwerdefrei, dann reicht die Abklärung noch heute. Kommt die Enge in Ruhe, gilt die 112."),
-      "stop-today": r("Das kann von verengten Herzkranzgefäßen kommen. Er hört auf und lässt es noch heute abklären."),
+      "stop-today": r("Das kann von verengten Herzkranzgefäßen kommen. Er hört auf und lässt es noch heute abklären. Kommt die Enge in Ruhe, hält sie länger als fünf Minuten an oder ist er im Zweifel, ruft er die 112."),
       "rest-today": h("Ein Tag Pause löst das nicht. Die Enge kommt beim nächsten Anstieg wieder und muss untersucht werden."),
       "no-emergency": h("Mit fehlender Kondition hat das nichts zu tun. Enge in der Brust bei Anstrengung ist ein Warnzeichen."),
     },
@@ -137,7 +137,7 @@ const CASES: readonly GuideCase<ActionId>[] = [
     first: {
       "call-112": r("Im Zweifel ist die 112 nie falsch. Bei Atemnot oder Brustschmerz in Ruhe ist sie Pflicht."),
       "hospital-now": c("Schnell zu handeln ist gut. In Ruhe ist Kim beschwerdefrei, dann reicht die Abklärung noch heute. Bei Atemnot in Ruhe gilt die 112."),
-      "stop-today": r("Nach einem Infekt kann der Herzmuskel entzündet sein. Kim lässt das noch heute abklären."),
+      "stop-today": r("Nach einem Infekt kann der Herzmuskel entzündet sein. Kim lässt das noch heute abklären. Bei Atemnot oder Brustschmerz in Ruhe und im Zweifel ruft Kim die 112."),
       "rest-today": h("Ausruhen allein reicht nicht. Luftnot und Herzstolpern nach einem Infekt müssen untersucht werden."),
       "no-emergency": h("Zwei Wochen nach der Grippe sind Luftnot und Herzstolpern nicht normal."),
     },

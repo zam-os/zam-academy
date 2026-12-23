@@ -14,8 +14,11 @@ import {
   TERMS,
 } from "../src/curriculum";
 import { FIGURES, renderFigure } from "../src/figures";
+import { RING_PARTS } from "../src/figures/lb1";
 import { LAB_REFS } from "../src/labs";
 import type { Lesson } from "../src/model/types";
+import { SLEEP_GUIDE } from "../src/models/sleep-guide-lab";
+import { lessonTextHtml } from "../src/lesson-text";
 import { claimsHtml, EVIDENCE, refsHtml } from "../src/refs";
 import {
   completion,
@@ -31,6 +34,7 @@ import {
   canAcceptSelfAssessment,
   canReviewDraft,
   checkWorkshop,
+  esc,
   fmt,
   initialOrder,
   moveEntry,
@@ -232,14 +236,46 @@ describe("safety and honesty of the content", () => {
     for (const id of ["sicher-beginnen-warnzeichen", "bewegungswoche"]) expect(noteText(id), id).toHaveLength(5);
     for (const id of ["schritte-intensitaet", "sitzen-wege-snacks"]) {
       expect(noteText(id), id).toHaveLength(1);
-      expectInOrder(noteText(id)[0]!, ["Brust", "fünf Minuten oder in Ruhe", "Lähmung oder Sprachstörung", "sofort 112", "nur bei Anstrengung", "noch heute", "Fieber", "Sicher starten, rechtzeitig stoppen"]);
+      expectInOrder(noteText(id)[0]!, ["Brust", "fünf Minuten oder in Ruhe", "Zusammenbruch", "Lähmung oder Taubheit", "Sprache", "Sehen", "sofort 112", "auch wenn es wieder verschwindet", "nur bei Anstrengung", "noch heute", "Fieber", "Sicher starten, rechtzeitig stoppen"]);
     }
+  });
+
+  it("renders every safety note above the text, or none at all", () => {
+    for (const l of LESSONS) {
+      const html = lessonTextHtml(l);
+      const read = html.indexOf("VERSTEHEN");
+      expect(read, l.id).toBeGreaterThan(0);
+      expect(html.includes("ZUERST LESEN"), l.id).toBe(l.safetyFirst === true);
+      expect(html.match(/class="safety-callout"/g)?.length ?? 0, l.id).toBe(l.safetyNotes?.length ?? 0);
+      for (const note of l.safetyNotes ?? []) {
+        for (const text of [note.title, note.body]) {
+          expect(html.indexOf(esc(text)), `${l.id}: ${text}`).toBeGreaterThan(html.indexOf("ZUERST LESEN"));
+          expect(html.indexOf(esc(text)), `${l.id}: ${text}`).toBeLessThan(read);
+        }
+      }
+      for (const p of l.paragraphs) expect(html.indexOf(esc(p.text)), l.id).toBeGreaterThan(read);
+    }
+  });
+
+  it("limits the four weeks to benzodiazepines and Z-drugs", () => {
+    // Other prescribed drugs follow other rules (iqwig-schlafmittel), so a sentence with the limit names its drugs.
+    const text = JSON.stringify([LESSONS, SLEEP_GUIDE.cases, FIGURES, cell.atoms]);
+    const limits = text.split(/(?<=[.?!])\s|"/).filter((s) => /(höchstens|Höchstens)[^.]*vier Wochen/.test(s));
+    expect(limits.length).toBeGreaterThanOrEqual(4);
+    for (const s of limits) expect(s).toMatch(/Benzodiazepine|Z-Substanz|dieser Mittel|^Empfohlen werden sie|^Deshalb sollen sie/);
+  });
+
+  it("draws the shift ring at the hours its text names", () => {
+    const clock = (h: number): string => `${Math.floor(h % 24)}${h % 1 ? ":30" : ""}`;
+    for (const p of RING_PARTS.filter((x) => /\d/.test(x.text))) expect(p.text).toContain(`${clock(p.from)} bis ${clock(p.to)} Uhr`);
+    for (const [i, p] of RING_PARTS.entries()) if (i) expect(p.from, p.title).toBeGreaterThanOrEqual(RING_PARTS[i - 1]!.to);
+    expect(RING_PARTS.find((p) => p.title === "Tageslicht")!.to - 37).toBe(0.5);
   });
 
   it("keeps the order inside the five notes on exertion", () => {
     const [chest, stroke, collapse, back, ill] = noteText("sicher-beginnen-warnzeichen") as [string, string, string, string, string];
     expectInOrder(chest, ["sofort 112", "länger als fünf Minuten", "in Ruhe", "Ruf sofort die 112", "Fahr nicht selbst", "Bereitschaftsdienst"]);
-    expectInOrder(stroke, ["Mundwinkel", "sofort 112", "plötzlich", "auch wenn die Zeichen nach einigen Minuten wieder verschwinden"]);
+    expectInOrder(stroke, ["Mundwinkel", "sofort 112", "plötzlich", "Taubheit auf einer Körperseite", "Schwindel mit unsicherem Gang", "starke Kopfschmerzen", "Ruf sofort die 112", "auch wenn die Zeichen nach einigen Minuten wieder verschwinden"]);
     expectInOrder(collapse, ["112 und drücken", "Ruf die 112", "Telefon laut", "Prüf die Atmung mit Hilfe der Leitstelle", "nur schnappend", "Herzdruckmassage", "Defibrillator"]);
     expectInOrder(back, ["Genital- oder Gesäßbereich", "sofort ins Krankenhaus", "Wasserlassen", "Warte nicht bis später am Tag", "ruf die 112", "Fieber"]);
     expect(back).not.toMatch(/noch heute|heute noch/);

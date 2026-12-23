@@ -1,7 +1,7 @@
 import { type FigureDef, FILL, glyph, hotspot, lines, svg, type Tone } from "./kit";
 
-const STEPS: readonly { readonly pill: string; readonly text: readonly [string, string]; readonly tone: Tone }[] = [
-  { pill: "Sofort 112", text: ["Druck in der Brust, Lähmung, Zusammenbruch, verwirrt bei Hitze.", "Taub im Genitalbereich: sofort in die Klinik, sonst 112"], tone: "warn" },
+const STEPS: readonly { readonly pill: string; readonly text: readonly [string, string, string?]; readonly tone: Tone }[] = [
+  { pill: "Sofort 112", text: ["Druck in der Brust, Lähmung, gestörte Sprache, Zusammenbruch,", "verwirrt bei Hitze. Taub im Genital- oder Gesäßbereich: sofort", "ins Krankenhaus. Kommst du nicht hin: 112"], tone: "warn" },
   { pill: "Heute abklären", text: ["Enge in der Brust nur bei Anstrengung.", "Luftnot oder Herzstolpern nach einem Infekt"], tone: "b" },
   { pill: "Pause", text: ["Fieber, Gliederschmerzen.", "Erst gesund werden, dann zwei bis drei Tage warten"], tone: "a" },
   { pill: "Weiter", text: ["Außer Atem, aber sprechen geht noch.", "Muskelkater: pausieren oder Leichtes tun"], tone: "ok" },
@@ -67,7 +67,7 @@ export const LB2_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "Sofort 112",
         subtitle: "Hier zählen Minuten",
         detail:
-          "Druck, Schmerz oder Enge in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Sprachstörung, Zusammenbruch, Verwirrtheit bei Hitze. Bei Taubheit im Genitalbereich oder neuer Lähmung im Bein geht es sofort ins Krankenhaus, sonst 112.",
+          "Druck, Schmerz oder Enge in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen, Zusammenbruch, Verwirrtheit bei Hitze. Bei Taubheit im Genital- oder Gesäßbereich oder neuer Lähmung im Bein geht es sofort ins Krankenhaus. Kommst du nicht sofort hin, ruf die 112.",
       },
       {
         id: "today",
@@ -99,7 +99,7 @@ export const LB2_FIGURES: Readonly<Record<string, FigureDef>> = {
           <rect x="16" y="${14 + i * 78}" width="${688 - i * 40}" height="70" rx="12" class="svg-card"/>
           <rect x="30" y="${32 + i * 78}" width="142" height="34" rx="9" fill="${FILL[s.tone]}"/>
           <text x="101" y="${53 + i * 78}" text-anchor="middle" class="svg-on-fill">${s.pill}</text>
-          ${lines(190, 43 + i * 78, s.text, "svg-tiny", "start", 19)}</g>`,
+          ${lines(190, (s.text[2] ? 34 : 43) + i * 78, s.text.filter((t) => t !== undefined), "svg-tiny", "start", s.text[2] ? 18 : 19)}</g>`,
         ).join(""),
       ),
   },

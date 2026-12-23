@@ -4,9 +4,9 @@
 - **Paketversion:** `0.0` (8 Lektionen, 4 Hauptlabore, 32 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-gesunder-koerper-konzept.md](plans/2026-12-23-gesunder-koerper-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (64 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (65 URLs)
 
-Alle 64 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 4 PDF-Dateien stattdessen das Dokument selbst. 14 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
+Alle 65 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 4 PDF-Dateien stattdessen das Dokument selbst. 14 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ Alle 64 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen.
 | `niosh-irrtuemer` | Module 3. Common and Critical Misconceptions and Individual Differences \| NIOSH \| CDC | https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/07.html |
 | `iqwig-schlafdauer` | Was ist „normaler“ Schlaf? \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-ist-normaler-schlaf_1899.html |
 | `iqwig-schlaftipps` | Was tun bei Schlafproblemen? \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html |
+| `sciencedaily-warmbad` | Take a bath 90 minutes before bedtime to get better sleep \| ScienceDaily | https://www.sciencedaily.com/releases/2019/07/190719173554.htm |
 | `iqwig-kvt` | Hilft eine kognitive Verhaltenstherapie bei Schlafstörungen? | https://www.gesundheitsinformation.de/hilft-eine-kognitive-verhaltenstherapie-bei-schlafstoerungen.html |
 | `iqwig-schlafmittel` | Schlafstörung: Behandlung mit Schlaf- und Beruhigungsmitteln | https://www.gesundheitsinformation.de/schlafstoerung-behandlung-mit-schlaf-und-beruhigungsmitteln.html |
 | `iqwig-absetzen` | Schlafstörung: Schlaf- und Beruhigungsmittel absetzen | https://www.gesundheitsinformation.de/schlafstoerung-schlaf-und-beruhigungsmittel-absetzen.html |
@@ -92,7 +93,7 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Quelle.
 
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
-- **Zusammenhang beobachtet:** Zwei Dinge treten gemeinsam auf, die Ursache bleibt offen.
+- **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Das Konzept nennt diese Angabe „Zusammenhang beobachtet“; so passte sie nicht zu Häufigkeiten.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
 - **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes.
 
@@ -103,7 +104,10 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Sitzen und Bewegung:** Ekelund 2016 steht nur mit DOI in der App, weil die Seite im Repositorium der Universität Cambridge bei der Nachprüfung nicht mehr erreichbar war. Verlinkt ist daneben die WHO-Leitlinie (Bull 2020).
 - **KVT-I:** Von den Arbeiten van Straten 2018 und Riemann 2023 lag nur der Abstract vor. Aussagen zur Behandlung stützen sich auf IQWiG und die Leitlinie der amerikanischen Schlafmedizin (Edinger 2021).
 - **Pausen im Sitzen:** Von Duran 2023 lag nur der Abstract vor; verlinkt ist die Mitteilung der Universität, an der die Studie entstand.
-- **Kurze kräftige Einheiten:** Von Rodríguez 2026 lag nur der Abstract vor; verlinkt ist die Mitteilung der BMJ Group.
+- **Kurze kräftige Einheiten:** Von Rodríguez 2026 lag nur der Abstract vor; verlinkt ist die Mitteilung der BMJ Group. Der Befund zur Ausdauer stammt aus sechs der elf Studien.
+- **Warme Dusche:** Von Haghayegh 2019 lag nur der Abstract vor; verlinkt ist die Mitteilung der Universität bei ScienceDaily. Das IQWiG hält den Nutzen solcher Hausmittel für unklar. Die App nennt beides.
+- **Schlafmittel:** Die Grenze von vier Wochen gilt für Benzodiazepine und Z-Substanzen. Daridorexant ist laut IQWiG für lang anhaltende schwere Schlafstörungen zugelassen; die App nennt den Wirkstoff nicht, verweist für andere Mittel aber auf die Praxis.
+- **Zeichen eines Schlaganfalls:** Die App ergänzt die Liste des Konzepts um Taubheit, Schwindel mit unsicherem Gang und starke Kopfschmerzen, wie es beide verlinkten Quellen tun.
 - **Bettzeitverkürzung bei KVT-I:** Die App nennt keine Stundenzahl. Wie stark gekürzt wird, legt die Fachperson fest.
 
 ## 5. Bewusst nicht gelehrt

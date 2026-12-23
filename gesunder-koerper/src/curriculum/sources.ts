@@ -128,6 +128,13 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
   },
   {
+    id: "sciencedaily-warmbad",
+    short: "ScienceDaily",
+    label:
+      "ScienceDaily: Take a bath 90 minutes before bedtime to get better sleep",
+    url: "https://www.sciencedaily.com/releases/2019/07/190719173554.htm",
+  },
+  {
     id: "iqwig-kvt",
     short: "IQWiG: KVT",
     label:

@@ -100,7 +100,7 @@ export function clockShift(morning: MorningId, evening: EveningId): number {
 export type PressureLevel = "enough" | "some" | "little";
 export type ClockLevel = "earlier" | "even" | "slightly-later" | "later";
 
-const ENOUGH = 0.58;
+const ENOUGH = 0.565;
 const LITTLE = 0.5;
 
 export const pressureLevel = (value: number): PressureLevel => (value >= ENOUGH ? "enough" : value >= LITTLE ? "some" : "little");
@@ -130,7 +130,7 @@ export function evaluateSleepModel(state: SleepModelState) {
   if (nap === "long") notes.push("Das lange Nickerchen am späten Nachmittag baut Schlafdruck ab, der um 23 Uhr fehlt.");
   if (nap === "short") notes.push("Das kurze Nickerchen am frühen Nachmittag kostet nur wenig Schlafdruck.");
   if (nap === "none") notes.push("Ohne Nickerchen wächst der Schlafdruck bis zum Abend durch.");
-  if (nap && state.wake > 8) notes.push("Wer spät aufsteht, ist um 23 Uhr erst kurz wach. Auch das kostet Schlafdruck.");
+  if (nap && state.wake > 8 && !pressureFits) notes.push("Wer spät aufsteht, ist um 23 Uhr erst kurz wach. Auch das kostet Schlafdruck.");
   if (lights) {
     notes.push(
       lights.evening === "bright"

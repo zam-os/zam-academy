@@ -87,7 +87,11 @@ export function evaluateGuide(def: GuideDef, state: GuideState) {
   let summary: string;
   if (!first && !followUp) summary = def.start;
   else if (solvedNow) summary = `Fall ${scene.nr} ist gelöst.`;
-  else if (first && first.verdict !== "right") {
+  else if (followUp?.verdict === "hazard" && first?.verdict !== "hazard") {
+    // The pill says "gefährlich", so the sentence names the step that is.
+    const about = !first ? "Die erste Frage ist auch noch offen." : first.verdict === "right" ? "Die erste Entscheidung stimmt." : `${def.firstName} trifft es noch nicht.`;
+    summary = `Der Folgeschritt ist gefährlich. ${about}`;
+  } else if (first && first.verdict !== "right") {
     summary = `${def.firstName} ${first.verdict === "hazard" ? "passt hier nicht." : "trifft es noch nicht."}`;
   } else if (followUp && followUp.verdict !== "right") {
     summary = first ? "Die erste Entscheidung stimmt, die zweite noch nicht." : "Dieser Folgeschritt passt nicht. Die erste Frage ist auch noch offen.";

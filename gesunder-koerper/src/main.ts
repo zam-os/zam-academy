@@ -13,8 +13,8 @@ import {
 import { renderFigure } from "./figures";
 import { svgIcon } from "./figures/icons";
 import { type AllLabStates, bindLab, initialLabStates, LAB_REFS, labHtml } from "./labs";
-import type { Lesson, SafetyNote } from "./model/types";
-import { claimsHtml, evidenceLegendHtml, refsHtml } from "./refs";
+import { lessonTextHtml } from "./lesson-text";
+import type { Lesson } from "./model/types";
 import {
   completion,
   editDraft,
@@ -272,7 +272,7 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>${svgIcon("shield", 15)} Hilfe, wenn es ernst ist</strong>
-      <p><strong>Sofort 112:</strong> Druck oder Schmerz in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Sprachstörung, Zusammenbruch, Verwirrtheit bei Hitze. Dringende Beschwerden außerhalb der Sprechzeiten, die nicht lebensbedrohlich sind: <strong>116&nbsp;117</strong>.</p>
+      <p><strong>Sofort 112:</strong> Druck oder Schmerz in der Brust länger als fünf Minuten oder in Ruhe, plötzliche Lähmung oder Taubheit einer Körperseite, gestörte Sprache oder gestörtes Sehen, Zusammenbruch, Verwirrtheit bei Hitze. Dringende Beschwerden außerhalb der Sprechzeiten, die nicht lebensbedrohlich sind: <strong>116&nbsp;117</strong>.</p>
       <p>Bevor du mit Sport beginnst: <button type="button" class="text-button" data-open="sicher-beginnen-warnzeichen">Zur Lektion „Sicher starten, rechtzeitig stoppen“</button> Bei schlechtem Schlaf über mehr als einen Monat: <button type="button" class="text-button" data-open="schlafprobleme-hilfe">Zur Lektion „Wenn Schlaf zum Problem wird“</button></p>
     </aside>
     <aside class="notice" style="margin-top:16px">
@@ -420,20 +420,6 @@ function renderWriting(lesson: Lesson): string {
   </section>`;
 }
 
-const safetyHeading = (n: number): string => (n === 1 ? "Ein Hinweis, bevor du loslegst" : `${["Zwei", "Drei", "Vier", "Fünf"][n - 2]} Hinweise für den Ernstfall`);
-
-function safetyHtml(notes: readonly SafetyNote[]): string {
-  return notes
-    .map(
-      (note) => `<div class="safety-callout">
-        <strong>${svgIcon("alert", 15)} ${esc(note.title)}</strong>
-        <p>${esc(note.body)}</p>
-        <p class="claim-refs">Quellen: ${refsHtml(note.refs)}</p>
-      </div>`,
-    )
-    .join("");
-}
-
 function sourceItem(id: string): string {
   const ref = findRef(id);
   if (!ref) return "";
@@ -473,7 +459,6 @@ function renderLesson(): string {
   const qfb = quizFeedbackText.get(lesson.id);
   const figSel = figureParts.get(lesson.figureId) ?? 0;
   const sourceIds = [...new Set([...refIdsOf(lesson), ...(lesson.lab ? LAB_REFS[lesson.lab] : [])])];
-  const safety = lesson.safetyNotes ?? [];
 
   return `<article data-lb="${lesson.lb}">
     <div class="lesson-top">
@@ -491,26 +476,7 @@ function renderLesson(): string {
       ${evidencePillsHtml(lesson)}
     </header>
 
-    ${
-      lesson.safetyFirst
-        ? `<section class="panel" aria-labelledby="safety-heading">
-      <div class="panel-heading"><span class="eyebrow eyebrow-icon">${svgIcon("shield", 14)} ZUERST LESEN</span></div>
-      <h2 id="safety-heading">${safetyHeading(safety.length)}</h2>
-      ${safetyHtml(safety)}
-    </section>`
-        : ""
-    }
-
-    <section class="panel">
-      <div class="panel-heading"><span class="eyebrow">VERSTEHEN</span></div>
-      ${lesson.paragraphs.map((paragraph) => `<div class="explained"><p>${esc(paragraph.text)}</p>${claimsHtml(paragraph.claims)}</div>`).join("")}
-      ${evidenceLegendHtml()}
-      <div class="takeaway">
-        <strong>Zum Mitnehmen</strong>
-        <p>${esc(lesson.takeaway)}</p>
-      </div>
-      ${lesson.safetyFirst ? "" : safetyHtml(safety)}
-    </section>
+    ${lessonTextHtml(lesson)}
 
     ${renderFigure(lesson.figureId, figSel)}
     ${lesson.lab ? labHtml(lesson.lab, labStates) : ""}
@@ -811,15 +777,14 @@ function bindLessonEvents(): void {
 
   main.querySelectorAll<HTMLButtonElement>("[data-move]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const current = getWorkshopChoices(lesson);
-      const nextOrder = moveEntry(
-        current,
-        Number(btn.dataset.move),
-        Number(btn.dataset.delta) as -1 | 1,
-      );
-      orders.set(lesson.id, nextOrder);
+      const from = Number(btn.dataset.move);
+      const delta = Number(btn.dataset.delta) as -1 | 1;
+      orders.set(lesson.id, moveEntry(getWorkshopChoices(lesson), from, delta));
       checkedResults.delete(lesson.id);
       render();
+      // The list is new: follow the moved step, so the keyboard keeps its place.
+      const moved = [delta, -delta].map((d) => main.querySelector<HTMLButtonElement>(`[data-move="${from + delta}"][data-delta="${d}"]`));
+      moved.find((b) => b && !b.disabled)?.focus();
     });
   });
 

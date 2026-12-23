@@ -58,6 +58,11 @@
       "label": "IQWiG: Was tun bei Schlafproblemen?"
     },
     {
+      "uri": "https://www.sciencedaily.com/releases/2019/07/190719173554.htm",
+      "checked": "2026-12-23",
+      "label": "ScienceDaily: Take a bath 90 minutes before bedtime to get better sleep"
+    },
+    {
       "uri": "https://www.gesundheitsinformation.de/hilft-eine-kognitive-verhaltenstherapie-bei-schlafstoerungen.html",
       "checked": "2026-12-23",
       "label": "IQWiG: Hilft eine kognitive Verhaltenstherapie bei Schlafstörungen?"
@@ -630,7 +635,7 @@
           "choice_distractors": [
             {
               "text": "Ein verschreibungspflichtiges Schlafmittel für mehrere Monate.",
-              "reason": "Solche Mittel sind höchstens für vier Wochen gedacht."
+              "reason": "Leitlinien empfehlen die Verhaltenstherapie zuerst. Viele dieser Mittel sind höchstens für vier Wochen gedacht."
             },
             {
               "text": "Strenge Schlafregeln, bis der Schlaf von allein wiederkommt.",
@@ -1333,18 +1338,18 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Was verbesserten kurze, kräftige Einheiten von höchstens fünf Minuten bei Untrainierten, und was nicht?",
-          "concept": "Die Ausdauer wurde besser, Blutdruck und Blutfette änderten sich nicht.",
+          "concept": "Die Ausdauer wurde besser, bei Blutdruck und Blutfetten zeigte sich kein deutlicher Effekt.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=sitzen-wege-snacks",
           "materiality": "material",
-          "sample_solution": "Ausgewertet wurden elf Studien mit 414 Personen. Treppen im Alltag eignen sich gut als kurze Einheit.",
+          "sample_solution": "Zur Ausdauer lagen sechs Studien vor, die Übersicht umfasst elf. Treppen im Alltag eignen sich gut als kurze Einheit.",
           "choice_distractors": [
             {
-              "text": "Die Blutfette wurden besser, die Ausdauer änderte sich nicht.",
+              "text": "Die Blutfette wurden besser, bei der Ausdauer zeigte sich kein deutlicher Effekt.",
               "reason": "Vertauscht die Befunde: Die Ausdauer verbesserte sich."
             },
             {
               "text": "Blutdruck und Körperfett sanken, die Ausdauer wurde aber schlechter.",
-              "reason": "Blutdruck und Körperfett blieben gleich, die Ausdauer wurde besser."
+              "reason": "Bei Blutdruck und Körperfett zeigte sich kein deutlicher Effekt, die Ausdauer wurde besser."
             }
           ]
         },

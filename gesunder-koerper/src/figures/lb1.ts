@@ -32,7 +32,7 @@ const WEEK_X0 = 210;
 const WEEK_PX = 58;
 
 const RING = { cx: 172, cy: 176, r: 112 } as const;
-const RING_PARTS: readonly { readonly from: number; readonly to: number; readonly title: string; readonly text: string; readonly tone: Tone }[] = [
+export const RING_PARTS: readonly { readonly from: number; readonly to: number; readonly title: string; readonly text: string; readonly tone: Tone }[] = [
   { from: 21.5, to: 30.5, title: "Nachtdienst", text: "21:30 bis 6:30 Uhr", tone: "b" },
   { from: 30.5, to: 31.5, title: "Heimweg", text: "am besten mit Bus oder Bahn", tone: "warn" },
   { from: 32, to: 36, title: "Schlaf, Teil 1", text: "8 bis 12 Uhr, dunkel und kühl", tone: "a" },
@@ -127,7 +127,7 @@ export const LB1_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "Geprüft",
         subtitle: "Mit und ohne verglichen",
         detail:
-          "Warm duschen oder baden ein bis zwei Stunden vor dem Schlafen half beim Einschlafen. Mit einem gedruckten Buch schliefen Menschen früher ein als mit einem leuchtenden E-Reader.",
+          "Warm duschen oder baden ein bis zwei Stunden vor dem Schlafen half in einer Übersicht beim Einschlafen, das IQWiG hält den Nutzen für unklar. Mit einem gedruckten Buch schliefen Menschen früher ein als mit einem leuchtenden E-Reader.",
       },
       {
         id: "plausible",
@@ -191,9 +191,9 @@ export const LB1_FIGURES: Readonly<Record<string, FigureDef>> = {
       {
         id: "pills",
         label: "Schlafmittel",
-        subtitle: "Höchstens vier Wochen, Absetzen eingerechnet",
+        subtitle: "Benzodiazepine und Z-Substanzen: höchstens vier Wochen",
         detail:
-          "Benzodiazepine und Z-Substanzen machen schnell abhängig. Wer sie länger nimmt, setzt sie nicht plötzlich ab, sondern senkt die Dosis Schritt für Schritt mit der Praxis.",
+          "Diese Mittel machen schnell abhängig, in den vier Wochen ist das Absetzen schon eingerechnet. Wer sie länger nimmt, setzt sie nicht plötzlich ab, sondern senkt die Dosis Schritt für Schritt mit der Praxis.",
       },
       {
         id: "apnoea",
@@ -217,7 +217,7 @@ export const LB1_FIGURES: Readonly<Record<string, FigureDef>> = {
         `<rect data-weeks="4" x="${x(0)}" y="106" width="${4 * WEEK_PX}" height="30" rx="6" fill="var(--success)"/><text x="${x(0) + 10}" y="126" class="svg-on-fill">vier bis sechs Wochen</text>
         <rect data-weeks="2" x="${x(4)}" y="107" width="${2 * WEEK_PX}" height="28" rx="6" fill="none" stroke="var(--success)" stroke-width="2.2" stroke-dasharray="6 4"/>${lines(x(6) + 12, 126, ["auch digital"], "svg-sub")}`,
         `<rect data-weeks="4" x="${x(0)}" y="174" width="${4 * WEEK_PX}" height="30" rx="6" fill="var(--warn)"/><text x="${x(0) + 10}" y="194" class="svg-on-fill">höchstens, mit Absetzen</text>
-        ${lines(x(4) + 12, 194, ["Nie plötzlich absetzen"], "svg-sub")}`,
+        ${lines(x(4) + 12, 185, ["Benzodiazepine, Z-Substanzen:", "nie plötzlich absetzen"], "svg-sub")}`,
         `<circle cx="${x(0) + 14}" cy="257" r="12" fill="var(--viz-b)"/>${lines(x(0) + 36, 261, ["Termin bald, ohne vier Wochen Wartezeit"], "svg-small-strong")}`,
       ];
       return svg(

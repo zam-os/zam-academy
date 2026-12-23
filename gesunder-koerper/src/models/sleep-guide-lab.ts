@@ -41,7 +41,7 @@ const CASES: readonly GuideCase<UrgencyId>[] = [
     followUps: [
       { id: "rules", label: "Noch strengere Schlafregeln aufstellen und durchhalten", ...c("Schlafregeln allein werden zur Behandlung einer Schlafstörung nicht empfohlen.") },
       { id: "cbt", label: "Nach einer kognitiven Verhaltenstherapie (KVT-I) fragen", ...r("KVT-I ist die Behandlung, die Leitlinien zuerst empfehlen. Es gibt sie auch digital.") },
-      { id: "months", label: "Um ein Schlafmittel für die nächsten Monate bitten", ...h("Solche Mittel sind höchstens für vier Wochen gedacht, das Absetzen eingerechnet.") },
+      { id: "months", label: "Um ein Schlafmittel für die nächsten Monate bitten", ...h("Leitlinien nennen zuerst KVT-I. Benzodiazepine und Z-Substanzen sind höchstens für vier Wochen gedacht, das Absetzen eingerechnet.") },
     ],
     refs: ["iqwig-kvt", "edinger-2021", "iqwig-absetzen"],
   },
@@ -68,12 +68,12 @@ const CASES: readonly GuideCase<UrgencyId>[] = [
     id: "six-weeks-pill",
     nr: 4,
     title: "Sechs Wochen Schlafmittel",
-    text: "Renate nimmt seit sechs Wochen jeden Abend ein verschriebenes Schlafmittel und will damit aufhören.",
-    lines: ["Renate nimmt seit sechs Wochen", "jeden Abend ein verschriebenes", "Schlafmittel und will damit", "aufhören."],
+    text: "Renate nimmt seit sechs Wochen jeden Abend eine Z-Substanz zum Schlafen und will damit aufhören.",
+    lines: ["Renate nimmt seit sechs Wochen", "jeden Abend eine Z-Substanz", "zum Schlafen und will damit", "aufhören."],
     first: {
       wait: h("Je länger Renate das Mittel nimmt, desto schwerer wird das Absetzen. Das gehört bald in die Praxis."),
       self: h("Beim Absetzen allein zu probieren ist riskant. Renate spricht zuerst in der Praxis darüber."),
-      practice: r("Sechs Wochen sind länger als empfohlen. Wie es weitergeht, bespricht Renate dort."),
+      practice: r("Sechs Wochen sind für eine Z-Substanz länger als empfohlen. Wie es weitergeht, bespricht Renate dort."),
       emergency: c("Renate ist nicht in akuter Gefahr. Der Wunsch aufzuhören ist gut und braucht einen Termin."),
     },
     followUps: [

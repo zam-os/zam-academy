@@ -171,7 +171,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Mit etwa 40 schlafen Menschen im Schnitt sieben Stunden, im Alter weniger. Der Bedarf ist verschieden.",
-            kind: "recommendation",
+            kind: "association",
             refs: ["iqwig-schlafdauer"],
           },
         ],
@@ -202,12 +202,12 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Schlaftipps sind unterschiedlich gut geprüft. In Versuchen half eine warme Dusche oder ein warmes Bad ein bis zwei Stunden vor dem Schlafen beim Einschlafen. Sport am Abend störte den Schlaf im Allgemeinen nicht; nur sehr anstrengende Einheiten in der letzten Stunde davor können es. Viele andere Regeln klingen vernünftig, sind für Menschen ohne Schlafstörung aber kaum direkt geprüft. Probiere sie aus und behalte, was dir hilft.",
+        text: "Schlaftipps sind unterschiedlich gut geprüft. In einer Übersicht halfen eine warme Dusche oder ein warmes Bad ein bis zwei Stunden vor dem Schlafen beim Einschlafen. Das Institut IQWiG hält den Nutzen solcher Hausmittel trotzdem für unklar. Sport am Abend störte den Schlaf im Allgemeinen nicht; nur sehr anstrengende Einheiten in der letzten Stunde davor können es. Viele andere Regeln klingen vernünftig, sind für Menschen ohne Schlafstörung aber kaum direkt geprüft. Probiere sie aus und behalte, was dir hilft.",
         claims: [
           {
-            statement: "Warm duschen oder baden, ein bis zwei Stunden vor dem Schlafen, verkürzt die Zeit bis zum Einschlafen.",
+            statement: "Warm duschen oder baden, ein bis zwei Stunden vor dem Schlafen, verkürzte in einer Übersicht die Zeit bis zum Einschlafen. Das IQWiG hält den Nutzen für unklar.",
             kind: "experiment",
-            refs: ["haghayegh-2019", "iqwig-schlaftipps"],
+            refs: ["haghayegh-2019", "sciencedaily-warmbad", "iqwig-schlaftipps"],
           },
           {
             statement: "Sport am Abend stört den Schlaf im Allgemeinen nicht. Sehr intensives Training in der letzten Stunde kann es.",
@@ -226,7 +226,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Fachleute beschreiben Menschen, die wegen der Werte ihrer Schlafuhr Hilfe suchen und nach perfektem Schlaf streben.",
-            kind: "recommendation",
+            kind: "association",
             refs: ["baron-2017"],
           },
         ],
@@ -252,9 +252,9 @@ export const LB1_LESSONS: readonly Lesson[] = [
       categories: ["In Versuchen geprüft", "Klingt gut, kaum geprüft", "Stimmt so nicht"],
       entries: [
         {
-          text: "Eine warme Dusche ein bis zwei Stunden vor dem Schlafen hilft beim Einschlafen.",
+          text: "Eine warme Dusche ein bis zwei Stunden vor dem Schlafen kann beim Einschlafen helfen.",
           target: 0,
-          feedback: "Eine Übersicht mit 13 auswertbaren Studien fand das. Die Forschenden wünschen sich noch mehr Studien zu Dauer und Zeitpunkt.",
+          feedback: "Eine Übersicht mit 13 auswertbaren Studien fand das. Sicher ist es nicht: Das IQWiG hält den Nutzen für unklar.",
         },
         {
           text: "Wer am leuchtenden E-Reader liest, schläft später ein als mit einem gedruckten Buch.",
@@ -309,7 +309,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
           "Was kann eine Schlafuhr und was nicht?",
         ],
         model:
-          "Acht Stunden sind keine Pflicht, der Bedarf ist verschieden. Sport nach 18 Uhr stört den Schlaf im Allgemeinen nicht, nur sehr hartes Training in der letzten Stunde davor kann es. Warm duschen ein bis zwei Stunden vor dem Schlafen half in Studien beim Einschlafen. Eine Schlafuhr schätzt den Schlaf nur, und ihr Wert sagt weniger als das eigene Befinden am Tag. Garantiert ist nichts davon. Kim kann die Dusche ausprobieren und behalten, was hilft.",
+          "Acht Stunden sind keine Pflicht, der Bedarf ist verschieden. Sport nach 18 Uhr stört den Schlaf im Allgemeinen nicht, nur sehr hartes Training in der letzten Stunde davor kann es. Warm duschen ein bis zwei Stunden vor dem Schlafen half in einer Übersicht beim Einschlafen, ganz gesichert ist das nicht. Eine Schlafuhr schätzt den Schlaf nur, und ihr Wert sagt weniger als das eigene Befinden am Tag. Garantiert ist nichts davon. Kim kann die Dusche ausprobieren und behalten, was hilft.",
         criteria: [
           "Du trennst geprüfte Tipps von bloßen Behauptungen.",
           "Du korrigierst mindestens eine falsche Regel mit einer Begründung.",
@@ -331,7 +331,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Etwa jeder dritte Mensch hat zeitweise Schlafprobleme.",
-            kind: "recommendation",
+            kind: "association",
             refs: ["iqwig-schlaftipps"],
           },
           {
@@ -367,7 +367,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Verschreibungspflichtige Schlafmittel (Benzodiazepine und Z-Substanzen) können kurz helfen, machen aber schnell abhängig. Bei älteren Menschen steigt die Sturzgefahr. Empfohlen werden sie höchstens für vier Wochen, das langsame Absetzen eingerechnet. Wer sie schon länger nimmt, setzt sie nicht plötzlich ab, sondern senkt die Dosis Schritt für Schritt mit ärztlicher Hilfe. Für pflanzliche Mittel fehlen aussagekräftige Studien.",
+        text: "Benzodiazepine und Z-Substanzen sind verschreibungspflichtige Schlafmittel. Sie können kurz helfen, machen aber schnell abhängig. Bei älteren Menschen steigt die Sturzgefahr. Empfohlen werden sie höchstens für vier Wochen, das langsame Absetzen eingerechnet. Wer sie schon länger nimmt, setzt sie nicht plötzlich ab, sondern senkt die Dosis Schritt für Schritt mit ärztlicher Hilfe. Für andere verschriebene Mittel können andere Zeiten gelten, frag in der Praxis nach. Für pflanzliche Mittel fehlen aussagekräftige Studien.",
         claims: [
           {
             statement: "Benzodiazepine und Z-Substanzen höchstens vier Wochen nehmen, das Absetzen eingerechnet, und schrittweise absetzen.",
@@ -375,7 +375,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
             refs: ["iqwig-absetzen", "riemann-2023"],
           },
           {
-            statement: "Schlafmittel können abhängig machen und bei Älteren die Sturzgefahr erhöhen. Pflanzliche Mittel sind nicht belegt.",
+            statement: "Benzodiazepine und Z-Substanzen können abhängig machen und bei Älteren die Sturzgefahr erhöhen. Pflanzliche Mittel sind nicht belegt.",
             kind: "recommendation",
             refs: ["iqwig-schlafmittel"],
           },
@@ -422,7 +422,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         "Strengere Regeln für Licht, Handy und Zimmer, bis der Schlaf von allein wiederkommt.",
       ],
       explanation:
-        "KVT-I ist erste Wahl. Schlafmittel sollen höchstens vier Wochen genommen werden, und Schlafregeln allein reichen bei einer Schlafstörung nicht.",
+        "KVT-I ist erste Wahl. Benzodiazepine und Z-Substanzen sollen höchstens vier Wochen genommen werden, und Schlafregeln allein reichen bei einer Schlafstörung nicht.",
     },
     workshop: {
       kind: "timeline",
@@ -466,9 +466,9 @@ export const LB1_LESSONS: readonly Lesson[] = [
           "Wie heißt die Behandlung, die Leitlinien zuerst empfehlen?",
         ],
         model:
-          "Verschreibungspflichtige Schlafmittel können ein paar Nächte erleichtern, machen aber schnell abhängig. Deshalb sollen sie höchstens vier Wochen genommen werden, das Absetzen eingerechnet. Gegen drei Monate schlechten Schlaf sind sie keine Lösung. Kim kann fragen: „Kommt für mich eine kognitive Verhaltenstherapie für Insomnie infrage, vor Ort oder digital?“ Diese Behandlung empfehlen Leitlinien zuerst.",
+          "Benzodiazepine und Z-Substanzen können ein paar Nächte erleichtern, machen aber schnell abhängig. Deshalb sollen sie höchstens vier Wochen genommen werden, das Absetzen eingerechnet. Gegen drei Monate schlechten Schlaf sind sie keine Lösung. Auch bei anderen Mitteln entscheidet die Praxis, ob und wie lange sie passen. Kim kann fragen: „Kommt für mich eine kognitive Verhaltenstherapie für Insomnie infrage, vor Ort oder digital?“ Diese Behandlung empfehlen Leitlinien zuerst.",
         criteria: [
-          "Du nennst die kurze Einnahmedauer von Schlafmitteln.",
+          "Du nennst die kurze Einnahmedauer von Benzodiazepinen und Z-Substanzen.",
           "Du nennst mindestens einen Nachteil wie Abhängigkeit oder Sturzgefahr.",
           "Du formulierst eine Frage nach KVT-I.",
         ],
@@ -504,7 +504,7 @@ export const LB1_LESSONS: readonly Lesson[] = [
         claims: [
           {
             statement: "Nach der Nachtschicht schlafen viele schnell ein, wachen aber früh wieder auf, weil die innere Uhr auf Tag steht.",
-            kind: "recommendation",
+            kind: "association",
             refs: ["niosh-nacht"],
           },
         ],
