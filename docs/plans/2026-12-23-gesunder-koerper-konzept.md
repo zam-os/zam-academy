@@ -12,7 +12,7 @@
 
 Schlafen, bewegen, Kraft erhalten, den Rücken schonen: Zu allen vier Punkten kursieren feste Regeln, von 10 000 Schritten bis „immer aus den Knien heben“. Dieses Konzept prüft, welche davon tragen, und weitet den Ausgangsimpuls um drei Fragen aus, die im Alltag oft fehlen: Wann ist ein Zeichen ein Notfall? Wie viel Belastung ist nach Krankheit oder bei Hitze sinnvoll? Welche Vorsorge nützt nachweislich, und wofür reicht der Beleg nicht?
 
-Grundlage sind **101 DOI-registrierte Fachpublikationen** (bibliografisch über CrossRef geprüft; zitierte Kennzahlen gegen Abstracts oder Volltexte abgeglichen) und **50 live abgerufene Rechts- und Fachquellen** (WHO, IQWiG, RKI, G-BA, DEGAM, BfS, DGUV, Herzstiftung, Gesetze). Mehrere verbreitete Lehrsätze haben die Prüfung nicht bestanden. Schulungen zum richtigen Heben senken Rückenschmerzen nicht nachweisbar. Dehnen verhindert weder Muskelkater noch Sportverletzungen in nennenswertem Umfang. Allgemeine Gesundheits-Check-ups haben in Studien die Sterblichkeit nicht gesenkt. Umgekehrt genügt weniger Aufwand als oft behauptet: Schon unterhalb der WHO-Empfehlung ist mehr Bewegung mit geringerer Sterblichkeit verbunden. Abschnitt 2.9 hält fest, was das Paket deshalb ausdrücklich **nicht** lehrt.
+Grundlage sind **101 DOI-registrierte Fachpublikationen** (bibliografisch über CrossRef geprüft; zitierte Kennzahlen gegen Abstracts oder Volltexte abgeglichen) und **54 live abgerufene Rechts- und Fachquellen** (WHO, IQWiG, RKI, G-BA, DEGAM, BfS, DGUV, Herzstiftung, Gesetze). Mehrere verbreitete Lehrsätze haben die Prüfung nicht bestanden. Schulungen zum richtigen Heben senken Rückenschmerzen nicht nachweisbar. Dehnen verhindert weder Muskelkater noch Sportverletzungen in nennenswertem Umfang. Allgemeine Gesundheits-Check-ups haben in Studien die Sterblichkeit nicht gesenkt. Umgekehrt genügt weniger Aufwand als oft behauptet: Schon unterhalb der WHO-Empfehlung ist mehr Bewegung mit geringerer Sterblichkeit verbunden. Abschnitt 2.9 hält fest, was das Paket deshalb ausdrücklich **nicht** lehrt.
 
 Im Wirksamkeitsmodell liegen **Herzinfarkt, Schlaganfall & Wiederbelebung (`T16`, `4,16`)** sowie gleichauf **Schlafstörung, Schlafapnoe & Schichtarbeit (`T03`)**, **Gleichgewicht, Knochen & Muskelerhalt (`T09`)** und **Rückenschmerz (`T10`, je `4,06`)** vorn. Empfohlen wird **Variante B: 6 Lernbereiche, 22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten in drei Stufen**. Sechs Felder tragen ein Sicherheits-Veto. Ihre wichtigsten Warnzeichen stehen schon in Stufe 1, bevor das Paket zu mehr Belastung auffordert.
 
@@ -53,7 +53,7 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 | **Moderate und intensive Aktivität** | Moderat: Du kommst etwas aus der Puste, kannst dich aber noch unterhalten (Herzstiftung). Intensiv: Längere Sätze gelingen nicht mehr. Der zweite Satz ist eine Faustregel des Pakets. |
 | **Schlafdruck und innere Uhr** | Zwei Vorgänge, die gemeinsam bestimmen, wann du schläfrig wirst: Der eine wächst mit der Wachzeit, der andere folgt einem Tagesrhythmus (Borbély et al. 2016). |
 | **Nicht-spezifischer Rückenschmerz** | Schmerz ohne eindeutig erkennbare Ursache; das trifft auf mehr als 85 % der Fälle zu (IQWiG). Der Begriff sagt nichts darüber, wie stark der Schmerz ist. |
-| **Warnzeichen** | Ein Zeichen, bei dem Abwarten schaden kann. Das Paket kennt drei Stufen: `112`, noch heute ärztliche Hilfe, Termin in der Praxis. |
+| **Warnzeichen** | Ein Zeichen, bei dem Abwarten schaden kann. Das Paket kennt vier Stufen: `112`, sofort ins Krankenhaus, noch heute ärztliche Hilfe, Termin in der Praxis. |
 | **Früherkennung** | Untersuchung ohne Beschwerden. Sie verhindert die Krankheit meist nicht, sondern findet sie früher; Nutzen und Schaden sind je Untersuchung verschieden. |
 
 **Operative Definition.** Einen gesunden Umgang mit dem eigenen Körper beherrscht, wer (1) Schlafbedingungen nach Schlafdruck, Licht und Rhythmus einrichtet, (2) eine Bewegungswoche aus vorhandenen Bausteinen zusammensetzt, (3) mit wenigen Grundbewegungen Kraft aufbaut und angemessen steigert, (4) bei Rückenschmerz aktiv bleibt und Warnzeichen kennt, (5) Belastung nach Krankheit und bei Hitze anpasst und (6) im Notfall richtig handelt sowie Vorsorgeangebote informiert annimmt oder ablehnt.
@@ -69,7 +69,7 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 
 ## 2. Forschungsstand und Methodenkritik
 
-*Lesehilfe:* `HR`, `RR` und `OR` vergleichen Gruppen; 0,80 bedeutet beim `RR` ein um 20 % geringeres relatives Risiko. Standardisierte Unterschiede (`g`, `d`, SMD) gelten um 0,2 als klein, um 0,5 als mittel, um 0,8 als groß. „Zusammenhang“ bedeutet: Es ist nicht gezeigt, was Ursache und was Folge ist. Gerade bei Bewegung und Schlaf ist die umgekehrte Richtung plausibel, weil Kranke sich weniger bewegen und schlechter schlafen.
+*Lesehilfe:* `HR`, `RR` und `OR` vergleichen Gruppen; 0,80 bedeutet beim `RR` ein um 20 % geringeres relatives Risiko. Standardisierte Unterschiede (`g`, `d`, SMD) gelten um 0,2 als klein, um 0,5 als mittel, um 0,8 als groß. „Zusammenhang“ bedeutet: Es ist nicht gezeigt, was Ursache und was Folge ist. Gerade bei Bewegung und Schlaf ist die umgekehrte Richtung plausibel, weil Kranke sich weniger bewegen und schlechter schlafen. Studienzahlen in Klammern gelten für die ganze Übersichtsarbeit, wenn nichts anderes dabeisteht; hinter einer einzelnen Kennzahl stehen oft weniger Studien.
 
 ### 2.1 Schlaf: Druck, Uhr und Licht
 
@@ -95,7 +95,7 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 
 ### 2.3 Bewegung: Wie viel, wie stark, wie verteilt?
 
-- **Empfehlung.** Die WHO empfiehlt Erwachsenen pro Woche 150 bis 300 Minuten moderate oder 75 bis 150 Minuten intensive Bewegung oder eine Mischung, dazu an mindestens zwei Tagen Muskelkräftigung (Bull et al. 2020). Weltweit erreichen 31 % der Erwachsenen die Ausdauer-Empfehlung nicht (Strain et al. 2024; WHO).
+- **Empfehlung.** Die WHO empfiehlt Erwachsenen pro Woche 150 bis 300 Minuten moderate oder 75 bis 150 Minuten intensive Bewegung oder eine Mischung, dazu an mindestens zwei Tagen Muskelkräftigung (Bull et al. 2020). Ab 65 Jahren kommt abwechslungsreiches Training mit Schwerpunkt auf Gleichgewicht und Kraft an mindestens drei Tagen hinzu (WHO). Weltweit erreichen 31 % der Erwachsenen die Ausdauer-Empfehlung nicht (Strain et al. 2024; WHO).
 - **Dosis und Nutzen.** Gegenüber Inaktiven lag die Sterblichkeit schon unterhalb der Empfehlung um 20 % niedriger, beim Ein- bis Zweifachen um 31 %, beim Drei- bis Fünffachen um 39 %; auch beim Zehnfachen zeigte sich kein Hinweis auf Schaden (Arem et al. 2015). Auch bei Garcia et al. (2023) lag sie bei einer Menge, die 150 Minuten pro Woche entspricht, um 31 % niedriger; jenseits der doppelten Menge waren weitere Unterschiede klein und unsicher.
 - **Mit Bewegungssensor gemessen** fällt der Unterschied noch größer aus: Im Viertel mit der meisten Aktivität war die Sterblichkeit um 73 % niedriger als im Viertel mit der geringsten (Ekelund et al. 2019; 36 383 Personen, im Mittel 5,8 Jahre). Ein Teil davon geht vermutlich auf Kranke zurück, die sich weniger bewegen konnten.
 - **Schritte.** Der Nutzen flacht ab: bei Menschen ab 60 Jahren bei etwa 6 000 bis 8 000, bei jüngeren bei etwa 8 000 bis 10 000 Schritten am Tag (Paluch et al. 2022). Eine neuere Auswertung sieht im Vergleich zu 2 000 Schritten bei 7 000 eine um 47 % niedrigere Sterblichkeit (Ding et al. 2025; zu dieser Arbeit ist eine Berichtigung erschienen, die vor Stufe 1 gelesen werden muss).
@@ -122,7 +122,7 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 - **Jede Variante schlägt Nichtstun.** In einer Netzwerk-Metaanalyse verbesserten alle geprüften Trainingsformen Kraft und Muskelmasse gegenüber keinem Training (Currier et al. 2023). Schwere Lasten sind für Maximalkraft im Vorteil, für den Muskelaufbau genügen auch leichtere (Schoenfeld et al. 2017). Bis zum völligen Muskelversagen muss niemand trainieren (Grgic et al. 2022).
 - **Kleine Dosis.** Als zeitsparendes Programm gelten mindestens vier Sätze je Muskelgruppe und Woche mit 6 bis 15 Wiederholungen, aufgebaut aus einer Bein-, einer Zug- und einer Druckübung (Iversen et al. 2021; erzählende Übersicht). Auch Fyfe et al. (2022) sehen in sehr kleinen Umfängen einen sinnvollen Einstieg.
 - **Im Alter besonders.** Ältere Erwachsene steigerten ihre Kraft durch Training im Schnitt um 24 bis 33 % (Peterson et al. 2010). Das europäische Fachgremium zur Sarkopenie stellt geringe Muskelkraft in den Mittelpunkt der Diagnose (Cruz-Jentoft et al. 2019).
-- **Stürze.** Bewegungsprogramme senken die Sturzrate älterer Menschen um 23 %, Gleichgewichts- und Funktionsübungen um 24 % (Sherrington et al. 2019; 108 Studien, im Mittel 76 Jahre). Das ist einer der am besten belegten Befunde des ganzen Pakets.
+- **Stürze.** Bewegungsprogramme senken die Sturzrate älterer Menschen um 23 % (59 Studien), Gleichgewichts- und Funktionsübungen um 24 % (39 Studien). Beide Werte stammen aus einer Übersicht mit insgesamt 108 Studien; die Teilnehmenden waren im Mittel 76 Jahre alt (Sherrington et al. 2019). Das ist einer der am besten belegten Befunde des ganzen Pakets.
 - **Knochen.** Bei Frauen nach den Wechseljahren hatte Training einen kleinen Effekt auf die Knochendichte; weniger Brüche ließen sich nicht sicher nachweisen (Howe et al. 2011; OR 0,61 [0,23; 1,64]).
 - **Beckenboden.** Beckenbodentraining in der Schwangerschaft senkte bei Frauen ohne Beschwerden das Risiko einer Harninkontinenz am Ende der Schwangerschaft deutlich (Woodley et al. 2020; RR 0,38). Wer nach einer Geburt oder mit Beschwerden startet, holt sich vorher fachlichen Rat.
 
@@ -139,9 +139,9 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 - **Arbeitsplatz.** Eine Unterarmauflage zusammen mit einer anderen Maus halbierte das Risiko für Beschwerden an Nacken und Schulter etwa, jede der beiden Maßnahmen für sich dagegen nicht erkennbar; auch für Anpassungen des Arbeitsplatzes und Steh-Sitz-Tische zeigte sich bei Beschwerden an Arm und Schulter kein Effekt (Hoe et al. 2018). Rechtlich muss der Arbeitgeber dafür sorgen, dass Bildschirmarbeit durch andere Tätigkeiten oder regelmäßige Erholungszeiten unterbrochen wird (Anhang Nr. 6.1 ArbStättV).
 - **Gelenke.** Bei Kniearthrose lindert Training die Schmerzen im Mittel um rund 9 von 100 Punkten gegenüber Scheinbehandlung oder Zuwendung (Lawford et al. 2024; niedrige Beweissicherheit). Freizeitläuferinnen und -läufer hatten seltener Arthrose an Hüfte und Knie als Nichtläufer (3,5 gegenüber 10,2 %), Leistungssportler häufiger (Alentorn-Geli et al. 2017; Ursache offen). Bei Schulterschmerz durch die Rotatorenmanschette war ein längeres Übungsprogramm einer einzigen guten Beratung nicht überlegen (Hopewell et al. 2021).
 
-> **Methodenkritik:** Die Nationale VersorgungsLeitlinie „Nicht-spezifischer Kreuzschmerz“ ist **derzeit nicht mehr gültig** und wird überarbeitet (Abruf 2026-12-23). Das Paket stützt sich deshalb auf WHO (2023), IQWiG und DEGAM (2026) und prüft vor Stufe 2, ob eine neue Fassung vorliegt. Für einzelne Warnzeichen ist die Treffsicherheit schlecht belegt (Finucane et al. 2020). Sie werden trotzdem gelehrt, weil ein übersehener Notfall bleibende Schäden hinterlassen kann.
+> **Methodenkritik:** Die Nationale VersorgungsLeitlinie „Nicht-spezifischer Kreuzschmerz“ ist **derzeit nicht mehr gültig** und wird überarbeitet (Abruf 2026-12-23). Das Paket stützt sich deshalb auf WHO (2023), IQWiG und DEGAM (2026) und prüft vor Stufe 2, ob eine neue Fassung vorliegt. Taubheit im Genital- oder Gesäßbereich und neue Störungen beim Wasserlassen oder Stuhlgang können auf ein Kauda-Syndrom hinweisen. Es ist sehr selten, der Nerv muss aber schnell entlastet werden (IQWiG). Für einzelne Warnzeichen ist die Treffsicherheit schlecht belegt (Finucane et al. 2020). Sie werden trotzdem gelehrt, weil ein übersehener Notfall bleibende Schäden hinterlassen kann.
 
-**Folge für „Rücken gerade“.** Zwei Schulpakete lehren das Heben mit gebeugten Knien und geradem Rücken, ebenso Muster-Betriebsanweisungen der DGUV (Information 208-033). Das ist eine übliche Arbeitsschutzregel und nicht falsch. Belegt ist aber nur der Rat, Lasten zu vermeiden, zu teilen, Hilfsmittel zu nutzen und nah am Körper zu tragen, und auch der vor allem über die Mechanik. Das Paket erklärt diesen Unterschied und erzeugt keine Angst vor dem runden Rücken.
+**Folge für „Rücken gerade“.** Vier Karten in zwei Schulpaketen lehren das Heben mit gebeugten Knien und geradem Rücken, ebenso Muster-Betriebsanweisungen der DGUV (Information 208-033). Das ist eine übliche Arbeitsschutzregel und nicht falsch. Belegt ist aber nur der Rat, Lasten zu vermeiden, zu teilen, Hilfsmittel zu nutzen und nah am Körper zu tragen, und auch der vor allem über die Mechanik. Das Paket erklärt diesen Unterschied und erzeugt keine Angst vor dem runden Rücken.
 
 ### 2.7 Belastung steuern: Steigern, Infekt, Hitze, UV
 
@@ -149,7 +149,7 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 - **Schutz vor Verletzungen.** Krafttraining senkte Sportverletzungen auf weniger als ein Drittel, Dehnen hatte keinen erkennbaren Effekt (Lauersen et al. 2014; RR 0,32 und 0,96).
 - **Muskelkater.** Dehnen vor oder nach dem Sport verringert ihn um höchstens wenige von 100 Punkten (Herbert et al. 2011). Massage half in einer Metaanalyse am ehesten (Dupuy et al. 2018). Muskelkater ist kein Maß für gutes Training.
 - **Infekt.** Regelmäßige Bewegung führte in Studien nicht zu weniger Erkältungen (RR 1,00), und die einzelne Erkältung wurde auch nicht kürzer. Über den gesamten Studienzeitraum gab es aber gut zwei Tage weniger mit Beschwerden (Grande et al. 2020). Dass Training das Immunsystem allgemein schwächt, gilt als überholt (Campbell & Turner 2018). Bei Fieber oder Gliederschmerzen ist Sport tabu; nach einer Erkältung nennt die Herzstiftung meist 7 bis 14 Tage Pause, nach einer Grippe mindestens 14, und einen Wiedereinstieg erst nach zwei bis drei beschwerdefreien Tagen. Das ist fachlicher Rat, ursprünglich an eine Herzpatientin gerichtet. Sportlerinnen und Sportler hatten nach einem Atemwegsinfekt im Mittel gut sieben Tage lang Beschwerden (Snyders et al. 2022); ein Konsens des Internationalen Olympischen Komitees empfiehlt eine stufenweise Rückkehr nach Beschwerden (Schwellnus et al. 2022).
-- **Herzmuskelentzündung.** Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt gehören ärztlich abgeklärt. Nach einer Myokarditis gelten mindestens drei Monate Sportpause (Herzstiftung). Die europäische Leitlinie zur Sportkardiologie (Pelliccia et al. 2021) wird dazu vor Stufe 3 im Volltext geprüft.
+- **Herzmuskelentzündung.** Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt gehören ärztlich abgeklärt. Nach einer Myokarditis gilt: kein Sport bis zur ärztlichen Freigabe. Die Herzstiftung nennt mindestens drei Monate Pause. Die europäische Leitlinie von 2025 gibt dagegen persönliche Empfehlungen, oft nach weiteren Untersuchungen (ESC; Schulz-Menger et al. 2025). Das Paket lehrt deshalb keine feste Frist; den Volltext der Leitlinie prüft Stufe 3.
 - **Hitze.** In den Sommern 2018, 2019 und 2020 starben in Deutschland schätzungsweise 8 700, 6 900 und 3 700 Menschen durch Hitze (Winklmayr et al. 2022). Verwirrtheit oder Bewusstseinsstörung bei Hitze sind ein Notfall. An Belastung in Hitze gewöhnt sich der Körper in ein bis zwei Wochen (Racinais et al. 2015).
 - **UV.** Ab UV-Index 3 ist Schutz nötig, ab 8 besonders; die Reihenfolge lautet Schatten, Kleidung, Sonnencreme (BfS). Tägliches Eincremen senkte in einer großen Studie die Zahl der Melanome (HR 0,50 [0,24; 1,02], knapp nicht signifikant; Green et al. 2011).
 
@@ -159,14 +159,14 @@ Die Leitfrage lautet deshalb: *Wie erhalten Erwachsene Schlaf, Beweglichkeit und
 
 - **Herzinfarkt.** Brustschmerz über mehr als fünf Minuten, der in Ruhe nicht nachlässt, ist ein Fall für die `112`, nicht für den Bereitschaftsdienst (gesund.bund.de). Brustschmerz ist auch bei Frauen das häufigste Zeichen (74 gegenüber 79 % bei Männern). Schmerz zwischen den Schulterblättern, Übelkeit und Atemnot treten bei ihnen häufiger zusätzlich auf (van Oosterhout et al. 2020). Von „atypischen Symptomen“ spricht das Paket deshalb nicht.
 - **Schlaganfall.** Jede Minute zählt: Eine Auflösung des Gerinnsels innerhalb von drei Stunden erhöhte die Chance auf ein gutes Ergebnis um 75 %, zwischen drei und viereinhalb Stunden nur noch um 26 % (Emberson et al. 2014; Odds). Auch wenn die Zeichen wieder verschwinden, gilt `112`.
-- **Herzstillstand.** Nach den Leitlinien von 2025 ruft man bei einer nicht ansprechbaren Person **zuerst** die `112`, stellt das Telefon laut, prüft dann mit Hilfe der Leitstelle die Atmung und beginnt ohne normale Atmung sofort mit der Herzdruckmassage (GRC, DRK). Wurde vor Eintreffen des Rettungsdienstes gedrückt, überlebten 10,5 statt 4,0 % die ersten 30 Tage (Hasselqvist-Ax et al. 2015; Beobachtungsdaten).
+- **Herzstillstand.** Nach den Leitlinien von 2025 ruft man bei einer nicht ansprechbaren Person **zuerst** die `112`, stellt das Telefon laut, prüft dann mit Hilfe der Leitstelle die Atmung und beginnt ohne normale Atmung sofort mit der Herzdruckmassage (GRC, DRK). „Prüfen“ in der bekannten Formel „Prüfen, Rufen, Drücken“ meint also zuerst die Ansprechbarkeit. In früheren Kursen kam die Atemkontrolle vor dem Notruf, und laut DRK sind noch nicht alle Lehrunterlagen umgestellt; die Lektion erklärt diesen Unterschied ausdrücklich. Wurde vor Eintreffen des Rettungsdienstes gedrückt, überlebten 10,5 statt 4,0 % die ersten 30 Tage (Hasselqvist-Ax et al. 2015; Beobachtungsdaten).
 - **Sicher anfangen.** Ungewohnte, sehr anstrengende Belastung erhöht das Herzrisiko vorübergehend, am stärksten bei Untrainierten (Thompson et al. 2007). Die US-Fachgesellschaft ACSM verlangt keine pauschale Untersuchung vor dem Einstieg, sondern entscheidet nach bisheriger Aktivität, bekannten Krankheiten, Beschwerden und geplanter Intensität (Riebe et al. 2015). Die Herzstiftung rät Einsteigern zum Check, besonders mit Risikofaktoren oder untrainiert über 45. Das Paket nennt beide Positionen.
-- **Blutdruck.** Ab 140/90 mmHg, mehrfach gemessen, spricht man von Bluthochdruck (IQWiG); in Deutschland betrifft er knapp ein Drittel der Erwachsenen (NVL Hypertonie). Je 10 mmHg niedrigerem oberem Wert sank in Behandlungsstudien das Risiko für schwere Herz-Kreislauf-Ereignisse um 20 %, für Schlaganfall um 27 % (Ettehad et al. 2016). Ausdauer- und Krafttraining senken den Blutdruck ebenfalls (Cornelissen & Smart 2013), am stärksten statische Halteübungen (Edwards et al. 2023). Verordnete Mittel setzt niemand eigenmächtig ab.
+- **Blutdruck.** Bei wiederholter Messung in der Praxis spricht man ab 140/90 mmHg von Bluthochdruck (IQWiG). Zu Hause gilt eine niedrigere Grenze: ab 135/85 mmHg im Mittel aus sieben Tagen, morgens und abends gemessen (NVL Hypertonie). In Deutschland ist knapp ein Drittel der Erwachsenen betroffen (NVL Hypertonie). Je 10 mmHg niedrigerem oberem Wert sank in Behandlungsstudien das Risiko für schwere Herz-Kreislauf-Ereignisse um 20 %, für Schlaganfall um 27 % (Ettehad et al. 2016). Ausdauer- und Krafttraining senken den Blutdruck ebenfalls (Cornelissen & Smart 2013), am stärksten statische Halteübungen (Edwards et al. 2023). Verordnete Mittel setzt niemand eigenmächtig ab.
 - **Rauchstopp.** Wer raucht, verliert im Mittel mindestens zehn Lebensjahre; ein Ausstieg vor 40 vermeidet rund 90 % des zusätzlichen Sterberisikos (Jha et al. 2013), und auch nach 60 lohnt er sich (Mons et al. 2015). Medikamente mit Beratung erhöhen die Erfolgsquote (Stead et al. 2016; RR 1,83). Zu den wirksamsten Mitteln zählen Vareniclin, Cytisin, nikotinhaltige E-Zigaretten und die Kombination aus Pflaster und schnell wirkendem Nikotinersatz (Lindson et al. 2023).
-- **Check-up.** Allgemeine Gesundheitsuntersuchungen senkten die Sterblichkeit nicht (Krogsbøll et al. 2019; RR 1,00 [0,97; 1,03], 17 Studien, 251 891 Personen). Dennoch besteht ein gesetzlicher Anspruch, einmalig zwischen 18 und 34, danach alle drei Jahre (G-BA). Nützlich sind daran einzelne Teile: Blutdruck, Impfstatus, Rauchstopp-Beratung.
+- **Check-up.** Allgemeine Gesundheitsuntersuchungen senkten die Sterblichkeit nicht (Krogsbøll et al. 2019; RR 1,00 [0,97; 1,03], 11 Studien mit 233 298 Personen). Dennoch besteht ein gesetzlicher Anspruch, einmalig zwischen 18 und 34, danach alle drei Jahre (G-BA). Der G-BA überprüft das Angebot derzeit. Nützlich sind daran einzelne Teile: Blutdruck, Impfstatus, Rauchstopp-Beratung.
 - **Darmkrebs.** In der einzigen großen Einladungsstudie mit Darmspiegelung sank das Erkrankungsrisiko nach zehn Jahren von 1,20 auf 0,98 %. Bei den Todesfällen durch Darmkrebs war der Unterschied nicht gesichert, und nur 42 % der Eingeladenen nahmen teil (Bretthauer et al. 2022).
 - **Hautkrebs.** Gesetzlich Versicherte haben ab 35 alle zwei Jahre Anspruch auf eine Untersuchung. Die hausärztliche Fachgesellschaft DEGAM rät davon ab, sie ohne Anlass anzubieten, weil ein Rückgang der Todesfälle nicht belegt ist. Auch der Krebsinformationsdienst nennt den Nutzen nicht eindeutig belegt.
-- **Impfungen.** Die STIKO empfiehlt Erwachsenen unter anderem alle zehn Jahre eine Auffrischung gegen Tetanus und Diphtherie, ab 60 Jahren Influenza und Gürtelrose, ab 75 RSV. Bei COVID-19 stieg die Altersgrenze der Standardimpfung im Juli 2026 von 60 auf 75 Jahre (RKI).
+- **Impfungen.** Die STIKO empfiehlt Erwachsenen unter anderem alle zehn Jahre eine Auffrischung gegen Tetanus und Diphtherie, ab 60 Jahren Influenza und Gürtelrose, ab 75 RSV. Bei COVID-19 stieg die Altersgrenze der Standardimpfung im Juli 2026 von 60 auf 75 Jahre (Epidemiologisches Bulletin 28/2026).
 
 > **Methodenkritik:** Relative Zahlen klingen größer als absolute. Das Paket zeigt Früherkennung daher immer als „von 10 000 Menschen“ und neben dem Nutzen auch falschen Alarm und Überdiagnosen. Anspruch, Empfehlung und belegter Nutzen sind drei verschiedene Dinge und werden getrennt ausgewiesen.
 
@@ -232,7 +232,7 @@ flowchart TD
 | `T11` | D | **Heben, Tragen, Haltung & Arbeitsplatz** | Was entlastet wirklich, und was ist nur Gewohnheit? | Verbeek 2011, Coenen 2014, § 2 LasthandhabV |
 | `T12` | D | **Gelenke, Nacken & Schulter** | Darf ich mit Arthrose oder steifem Nacken trainieren? | Lawford 2024, Hoe 2018, Alentorn-Geli 2017 |
 | `T13` | E | **Steigern, Muskelkater & Verletzungen** | Wie schnell darf ich mehr machen? | Schuster Brandt Frandsen 2025, Lauersen 2014, Herbert 2011 |
-| `T14` | E | **Infekt, Fieber & Wiedereinstieg** | Wann darf ich nach einer Erkältung wieder laufen? | Herzstiftung, Schwellnus 2022, Pelliccia 2021 |
+| `T14` | E | **Infekt, Fieber & Wiedereinstieg** | Wann darf ich nach einer Erkältung wieder laufen? | Herzstiftung, Schwellnus 2022, Schulz-Menger 2025 |
 | `T15` | E | **Hitze, UV-Strahlung & Bewegung draußen** | Was ändere ich bei 33 °C, und wann ist es ein Notfall? | gesund.bund.de, DWD, BfS, Racinais 2015 |
 | `T16` | F | **Herzinfarkt, Schlaganfall & Wiederbelebung** | Woran erkenne ich es, und was tue ich in den ersten Minuten? | GRC 2025, Emberson 2014, van Oosterhout 2020 |
 | `T17` | F | **Rauchstopp, Blutdruck & Herz-Kreislauf-Risiko** | Welcher Hebel senkt mein Risiko am stärksten? | Jha 2013, Lindson 2023, Ettehad 2016, NVL Hypertonie |
@@ -297,7 +297,7 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 | 17 | `T05` | Sitzen, Wege & Bewegungs-Snacks | 3 | 1 | 3 | 3 | 5 | 3 | **2,96** | 18 | 14 | 18 | 11–18 | 5 | 5 | Standard |
 | 18 | `T12` | Gelenke, Nacken & Schulter | 2 | 2 | 4 | 3 | 3 | 4 | **2,88** | 17 | 18 | 17 | 12–18 | 4 | 4 | Standard |
 
-**Begründung der Evidenznoten `D₆`:** `5` erhalten `T03` (zwei Leitlinien, 87 Studien zur KVT-I; für den Teil Schichtarbeit wäre allein nur eine `3` vertretbar), `T09` (108 Studien zu Stürzen), `T10` (249 Studien, WHO-Leitlinie), `T16` (Leitlinien, Einzeldaten aus Studien zur Schlaganfallbehandlung) und `T17` (große Behandlungsstudien, Cochrane-Reviews). `3` erhalten `T02` (Einzeltipps kaum geprüft), `T05` (Zusammenhänge und Tagesversuche), `T06` (Fachkonsens mit abweichenden Positionen), `T11` (gut belegt ist vor allem, was nicht wirkt) und `T13` (eine große Kohorte, sonst kleine Studien). Nur eine `2` erhält `T14`, weil Pausenfristen auf fachlichem Rat beruhen.
+**Begründung der Evidenznoten `D₆`:** `5` erhalten `T03` (zwei Leitlinien, 87 Studien zur KVT-I; für den Teil Schichtarbeit wäre allein nur eine `3` vertretbar), `T09` (Übersicht mit 108 Studien, davon 59 zur Sturzrate), `T10` (249 Studien, WHO-Leitlinie), `T16` (Leitlinien, Einzeldaten aus Studien zur Schlaganfallbehandlung) und `T17` (große Behandlungsstudien, Cochrane-Reviews). `3` erhalten `T02` (Einzeltipps kaum geprüft), `T05` (Zusammenhänge und Tagesversuche), `T06` (Fachkonsens mit abweichenden Positionen), `T11` (gut belegt ist vor allem, was nicht wirkt) und `T13` (eine große Kohorte, sonst kleine Studien). Nur eine `2` erhält `T14`, weil Pausenfristen auf fachlichem Rat beruhen.
 
 ### 4.3 Befunde und Belastbarkeit der Rangliste
 
@@ -305,7 +305,7 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 2. **Lebenslagen verschieben die Mitte.** Bei *schwerer Arbeit oder Schichtdienst* führen Schlafstörung & Schichtarbeit (`4,16`) und Rückenschmerz (`4,10`). Bei *viel Sitzen und wenig Zeit* liegt Krafttraining (`4,10`) gleichauf mit `T16` und die Bewegungsdosis (`4,06`) auf Rang 3. *Ab 50* folgt auf `T16` direkt `T09` (`4,16`).
 3. **Das Sicherheits-Veto ist nötig.** Infekt & Wiedereinstieg (`T14`) liegt auf Rang 15 und im Profil *viel Sitzen* auf 16, Hitze (`T15`) auf Rang 11. Beide Felder können über Leben und Tod entscheiden und bleiben deshalb gesetzt.
 4. **Wie fest ist die Reihenfolge?** Eine Simulation mit 20 000 Durchläufen verändert Gewichte und Noten zufällig. `T16`, `T09`, `T03` und `T10` blieben in 92, 83, 83 und 83 % der Durchläufe unter den ersten sechs. Die Grenze in der Mitte ist weicher: `T06` (Rang 9) lag in 63 % der Durchläufe unter den ersten neun, `T01` (Rang 10) in 42 %. Genau dieselben neun Felder wie in der Baseline kamen in 2 549 Durchläufen heraus. Die Spitze ist also recht stabil, der Übergang ab Rang 8 fließend.
-   *So ist gerechnet:* Python `random`, Seed `20261223`, Felder in der Reihenfolge ihrer IDs; je Durchlauf wird jedes Baseline-Gewicht mit einem gleichverteilten Faktor von 0,75 bis 1,25 multipliziert und die Summe wieder auf 1 gebracht; jede Note bleibt mit 60 % Wahrscheinlichkeit gleich und ändert sich mit je 20 % um −1 oder +1, begrenzt auf 1 bis 5; Gleichstände entscheiden die ursprüngliche Note `D₆`, dann die ID. Die Rangspanne in 4.2 reicht vom 5-%- bis zum 95-%-Wert der sortierten Ränge.
+   *So ist gerechnet:* Python `random`, Seed `20261223`; je Durchlauf wird jedes Baseline-Gewicht mit einem gleichverteilten Faktor von 0,75 bis 1,25 multipliziert und die Summe wieder auf 1 gebracht; jede Note bleibt mit 60 % Wahrscheinlichkeit gleich und ändert sich mit je 20 % um −1 oder +1, begrenzt auf 1 bis 5; Gleichstände entscheiden die ursprüngliche Note `D₆`, dann die ID. Die Rangspanne in 4.2 reicht vom 1 001. bis zum 19 000. Wert der sortierten Ränge. Die exakten Zahlen hängen von der Reihenfolge der Zufallszahlen ab; [Anhang A](#anhang-a-simulation-zum-nachrechnen) enthält deshalb das vollständige Skript.
 5. **Strittige Noten.** Bei `T18` ist `D₁ = 4` großzügig, weil der belegte absolute Nutzen je nach Angebot klein ist. Mit `D₁ = 3` fiele das Feld von `3,18` auf `2,94` und von Rang 13 auf 17. Es bliebe wegen der vielen falschen Erwartungen trotzdem im Paket. Bei `T11` zeigt der niedrige Rang 16, dass Hebetechnik überschätzt wird; die Lektion lohnt sich gerade, um das zu korrigieren.
 6. **Folgerung.** Die Rangliste begründet, *was* ins Kernpaket gehört, nicht aber die Reihenfolge der Lektionen. Die folgt dem Lernweg (Abschnitt 5).
 
@@ -315,9 +315,11 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 
 ### 5.1 Vier Stufen der Stoffauswahl
 
+*„Tier“ meint hier die Auswahlstufe eines Themenfelds, nicht das Feld `tier` einer ZAM-Karte.*
+
 - **Tier 1 — Kern.** *Regel: `S_Krit = Kritisch` oder `W_Leben ≥ 3,80` in der Baseline (die Grenze liegt in der Lücke zwischen `3,88` und `3,64`).* `T16` *(Kritisch)*, `T03` *(Kritisch)*, `T09`, `T10` *(Kritisch)*, `T17`, `T04`, `T07`, `T06` *(Kritisch)*, `T15` *(Kritisch)*, `T14` *(Kritisch)*.
 - **Tier 2 — Verstärker.** *Regel: nicht Tier 1, aber Rang 10 oder besser in mindestens einem Profil oder `S_Krit = Hoch`.* `T08`, `T01`, `T18`.
-- **Tier 3 — Kompakt.** *Regel: alle übrigen Felder; höchstens eine eigene Lektion.* `T02`, `T13`, `T11`, `T05`, `T12`.
+- **Tier 3 — Kompakt.** *Regel: alle übrigen Felder; Hauptthema in höchstens einer Lektion, Erwähnung in weiteren erlaubt (in 5.3 steht das Hauptthema jeweils zuerst).* `T02`, `T13`, `T11`, `T05`, `T12`.
 - **Tier 4 — bewusst außerhalb des Pakets:**
   - Koffein, Alkohol, Vitamin D, Gewicht und Ernährung → live in [`gesunde-ernaehrung`](2026-12-21-gesunde-ernaehrung-konzept.md).
   - Zubettgeh-Aufschieben, Grübeln, Sekundenschlaf, Pausen, Erholungserfahrungen und ungeklärte Erschöpfung → live in [`traegheit-besiegen`](2026-12-22-traegheit-besiegen-konzept.md).
@@ -340,18 +342,20 @@ Die Noten sind **begründete Einschätzungen** auf Grundlage von Abschnitt 2, ke
 2. **Stufe 2 (`v0.1` · 16 Lektionen, 6 Hauptlabore, 64 Karten): + LB 3 + LB 4.** Kraft aufbauen und mit dem Rücken umgehen.
 3. **Stufe 3 (`v0.2` · 22 Lektionen, 8 Hauptlabore, 88 Karten): + LB 5 + LB 6.** Belastung anpassen, Notfälle vertiefen, Vorsorge auswählen.
 
-**Warum hier LB 1 + LB 2 statt des sonst üblichen Schnitts LB 1 + LB 3?** Der übliche Schnitt würde Krafttraining (LB 3) veröffentlichen, bevor Lernende wissen, wie sie sicher beginnen und wann sie sofort aufhören (LB 2, Lektion `sicher-beginnen-warnzeichen`). Außerdem gehören LB 3 und LB 4 zusammen: Regelmäßiges Training ist die am besten belegte Vorbeugung gegen neue Rückenschmerzen. So bleibt der Lernweg in jeder Stufe lückenlos. Die Alternative steht in Abschnitt 6.
+**Warum hier LB 1 + LB 2 statt des sonst üblichen Schnitts LB 1 + LB 3?** Der übliche Schnitt würde Krafttraining (LB 3) veröffentlichen, bevor Lernende wissen, wie sie sicher beginnen und wann sie sofort aufhören. Diese Lektion (`sicher-beginnen-warnzeichen`) steht deshalb am Anfang von LB 2, noch vor der ersten Bewegungswoche. Außerdem gehören LB 3 und LB 4 zusammen: Regelmäßiges Training ist die am besten belegte Vorbeugung gegen neue Rückenschmerzen. So bleibt der Lernweg in jeder Stufe lückenlos. Die Alternative steht in Abschnitt 6.
 
 #### Verbindliche Schutzhinweise ab Stufe 1
 
-`v0.0` ist mit dem ersten Merge öffentlich. Diese sechs Hinweise stehen deshalb schon in LB 1 und LB 2 (Lektionen `schlafprobleme-hilfe` und `sicher-beginnen-warnzeichen`, Hauptlabore 1b und 2b), jeweils mit der dringendsten Handlung zuerst und mit eigenen Tests:
+`v0.0` ist mit dem ersten Merge öffentlich. Diese sechs Hinweise stehen deshalb schon in LB 1 und LB 2 (Lektionen `schlafprobleme-hilfe` und `sicher-beginnen-warnzeichen`, Hauptlabore 1b und 2a), jeweils mit der dringendsten Handlung zuerst und mit eigenen Tests:
 
 1. **Herzinfarkt-Verdacht:** Schmerz, Druck oder Enge in der Brust, länger als fünf Minuten oder in Ruhe, eventuell mit Ausstrahlung, Schweißausbruch, Atemnot oder Übelkeit: sofort **`112`**. Atemnot und Übelkeit können besonders bei Frauen auch allein auftreten. Im Zweifel ebenso `112`. Nicht selbst fahren und nicht den Bereitschaftsdienst anrufen.
 2. **Schlaganfall-Verdacht:** plötzlich hängender Mundwinkel, Schwäche in Arm oder Bein, Sprach- oder Sehstörung: sofort **`112`**, auch wenn die Zeichen wieder verschwinden.
 3. **Herzstillstand:** nicht ansprechbar: **`112`** rufen, Telefon laut stellen, Atmung mit Hilfe der Leitstelle prüfen; bei fehlender, unklarer oder schnappender Atmung sofort drücken. Wenn vorhanden, einen Defibrillator (AED) holen lassen.
-4. **Rücken-Notfall:** Rückenschmerz mit Taubheit im Genitalbereich, Störung beim Wasserlassen oder Stuhlgang oder neuer Lähmung im Bein: sofort ins Krankenhaus, notfalls mit **`112`**. Fieber, Schüttelfrost oder ungeklärter Gewichtsverlust: schnell ärztlich abklären.
+4. **Rücken-Notfall:** Rückenschmerz mit Taubheit im Genital- oder Gesäßbereich, neuer Störung beim Wasserlassen oder Stuhlgang oder neuer Lähmung im Bein: **sofort** ins Krankenhaus, nicht erst später am Tag; wenn das nicht gleich geht, **`112`**. Fieber, Schüttelfrost oder ungeklärter Gewichtsverlust: schnell ärztlich abklären.
 5. **Krank oder überhitzt:** Bei Fieber oder Gliederschmerzen kein Sport. Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt: kein Training, ärztlich abklären, bei Brustschmerz oder Atemnot in Ruhe **`112`**. Verwirrtheit, Bewusstseinsstörung oder Zusammenbruch bei Hitze: **`112`**, in den Schatten bringen, sofort kühlen.
 6. **Schlaf:** Lautes Schnarchen mit Atempausen und starker Tagesschläfrigkeit oder Schlafprobleme über mehr als einen Monat: Termin in der Praxis. Wer am Steuer gegen den Schlaf kämpft, hält an (ausführlich in `traegheit-besiegen`).
+
+**Schutzhinweise auch beim direkten Einstieg.** Jede Lektion lässt sich einzeln öffnen, die Reihenfolge allein schützt also nicht. Deshalb zeigen `bewegungswoche` und in Stufe 2 `grundbewegungen-zuhause` und `kraft-steigern` die Hinweise 1 bis 5 zusätzlich ganz oben als Abschnitt „Zuerst lesen“ (Feld `safetyFirst` der App-Hülle). Ein Test prüft das für jede Lektion, die zu Belastung auffordert.
 
 #### Stabilitätsregeln
 
@@ -382,13 +386,12 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 
 | Stabile Lektions-ID | Titel | Prüfbare Kernkompetenz (`coverage.json`) | Interaktion |
 | --- | --- | --- | --- |
-| `bewegungswoche` | Deine Bewegungswoche (`T04`) | Du setzt 150 bis 300 moderate Minuten (oder die Hälfte intensiv) und zwei Krafttage aus Alltagsbausteinen zusammen und erklärst, warum auch weniger schon zählt (`implemented`; Bewegung selbst `supported`). | **Hauptlabor 2a** |
+| `sicher-beginnen-warnzeichen` | Sicher starten, rechtzeitig stoppen (`T06`, `T16`, `T10`, `T15`) | Du entscheidest, wer vor dem Einstieg in die Praxis geht, und wählst bei Warnzeichen zuerst die richtige Sofortmaßnahme (`implemented`; Notruf und Erste Hilfe ausführen `supported`). | **Hauptlabor 2a** |
+| `bewegungswoche` | Deine Bewegungswoche (`T04`) | Du setzt 150 bis 300 moderate Minuten (oder die Hälfte intensiv) und zwei Krafttage aus Alltagsbausteinen zusammen, ergänzt ab 65 Gleichgewicht an mindestens drei Tagen, und erklärst, warum auch weniger schon zählt (`implemented`; Bewegung selbst `supported`). | **Hauptlabor 2b** |
 | `schritte-intensitaet` | Schritte, Puste und Uhren (`T04`) | Du schätzt Intensität mit dem Sprechtest, liest die Schrittkurve ohne 10 000er-Schwelle und nutzt Zähler als Anstoß statt als Urteil (`implemented`). | Schritt-Nutzen-Kurve nach Alter |
 | `sitzen-wege-snacks` | Weniger sitzen, kurz und kräftig (`T05`) | Du baust Gehpausen, Wege und Treppen in einen Arbeitstag ein und erklärst, warum schwere Arbeit freie Bewegung und Erholung nicht ersetzt (`implemented`). | Arbeitstag-Leiste für Schreibtisch und Pflege |
-| `sicher-beginnen-warnzeichen` | Sicher starten, rechtzeitig stoppen (`T06`, `T16`, `T10`, `T15`) | Du entscheidest, wer vor dem Einstieg in die Praxis geht, und wählst bei Warnzeichen zuerst die richtige Sofortmaßnahme (`implemented`; Notruf und Erste Hilfe ausführen `supported`). | **Hauptlabor 2b** |
 
-- **Hauptlabor 2a — *WHO-Wochen-Bewegungsbudget*:** Aus Bausteinen (Radweg, Treppe, Spielplatz, Gartenarbeit, Übungseinheit) entsteht eine Woche für Alex, Kim oder Renate. Zwei maßstäbliche Balken zeigen Ausdauerminuten (intensiv zählt doppelt) und Krafttage **getrennt**. *Invarianten:* Ausdauerminuten füllen den Kraftbalken nie. Schon ein einzelner Baustein bewegt den Balken sichtbar aus dem Leerzustand, und mehr als 300 Minuten lösen keine Warnung aus. Tonis Arbeitslast erscheint als eigene Zeile mit dem Hinweis auf das Bewegungsparadox. (3 Ziele)
-- **Hauptlabor 2b — *Warnzeichen-Lotse bei Belastung*:** Zehn erfundene Fälle verlangen je zwei Entscheidungen: **Was jetzt sofort?** und **Was dann?** (3 Ziele: Notfälle, ärztliche Abklärung, harmlose Zeichen). Richtig sind nur diese Kombinationen:
+- **Hauptlabor 2a — *Warnzeichen-Lotse bei Belastung*:** Zehn erfundene Fälle verlangen je zwei Entscheidungen: **Was jetzt sofort?** und **Was dann?** (3 Ziele: Notfälle, ärztliche Abklärung, harmlose Zeichen). Richtig sind nur diese Kombinationen:
 
 | Fall | Was jetzt sofort? | Was dann? |
 | --- | --- | --- |
@@ -396,14 +399,16 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | 2. Mundwinkel hängt, Arm schwach; nach zehn Minuten ist alles wieder normal | `112` rufen | Klinik klärt ab, auch ohne Beschwerden |
 | 3. Jemand bricht beim Lauftreff zusammen, reagiert nicht, schnappt nach Luft | `112` rufen, Telefon laut stellen | Drücken, AED holen lassen, bis der Rettungsdienst übernimmt |
 | 4. Läuferin bei 33 °C, heiß und verwirrt | `112` rufen | Schatten, sofort kühlen, dabeibleiben |
-| 5. Rückenschmerz, taub im Genitalbereich, Wasserlassen gestört | Sofort ins Krankenhaus, notfalls `112` | Untersuchung in der Klinik |
+| 5. Rückenschmerz, taub im Genitalbereich, Wasserlassen gestört | Jetzt sofort ins Krankenhaus; geht das nicht gleich, `112` | Notfalluntersuchung in der Klinik |
 | 6. Seit Wochen Enge in der Brust bei jedem Anstieg, nach zwei Minuten Pause weg, nie untersucht | Training beenden, noch heute ärztlich abklären; im Zweifel `112` | Kein Sport bis zur Abklärung |
 | 7. Zwei Wochen nach einer Grippe Luftnot auf der Treppe und Herzstolpern, in Ruhe beschwerdefrei | Training beenden, noch heute ärztlich abklären; im Zweifel `112` | Kein Sport bis zur Freigabe |
 | 8. 38,6 °C Fieber und Gliederschmerzen, heute wäre Lauftreff | Heute kein Sport | Einstieg erst nach beschwerdefreien Tagen, sanft beginnen |
 | 9. Zwei Tage nach den ersten Kniebeugen ziehen beide Oberschenkel | Kein Notfall | Leichter weitermachen oder pausieren |
 | 10. Außer Atem beim zügigen Gehen, sprechen geht noch, sonst nichts | Kein Notfall | Weitergehen |
 
-*Invarianten, positiv gefasst:* Fall 1 bis 4 erreichen das Ziel **ausschließlich** über `112`. Fall 5 gilt nur mit Krankenhaus oder `112` am selben Tag als gelöst. Bei Fall 6 und 7 ist auch die `112` nie falsch, Weitertrainieren immer. Tests in Stufe 1 prüfen jede Kombination aus Fall, Sofortmaßnahme und Folgeschritt, und die Rückmeldung bezieht sich immer auf den gezeigten Fall.
+*Invarianten, positiv gefasst:* Fall 1 bis 4 erreichen das Ziel **ausschließlich** über `112`. Fall 5 gilt nur als gelöst, wenn die Person **sofort** ins Krankenhaus aufbricht oder die `112` ruft; „heute Abend hinfahren“ und „noch heute in die Praxis“ sind falsch, auch wenn das Ziel stimmt (eigener Negativtest). Bei Fall 6 und 7 ist auch die `112` nie falsch, Weitertrainieren immer. Tests in Stufe 1 prüfen jede Kombination aus Fall, Sofortmaßnahme und Folgeschritt, und die Rückmeldung bezieht sich immer auf den gezeigten Fall.
+
+- **Hauptlabor 2b — *WHO-Wochen-Bewegungsbudget*:** Aus Bausteinen (Radweg, Treppe, Spielplatz, Gartenarbeit, Übungseinheit) entsteht eine Woche für Alex, Kim oder Renate. Maßstäbliche Balken zeigen Ausdauerminuten (intensiv zählt doppelt) und Krafttage **getrennt**. Bei Renate, 67, kommt ein dritter Balken für Gleichgewicht und Kraft an mindestens drei Tagen hinzu. *Invarianten:* Ausdauerminuten füllen den Kraftbalken nie. Renates Woche gilt ohne Gleichgewichtsübungen nie als vollständig; eine kombinierte Einheit zählt für Kraft und Gleichgewicht zugleich, zusätzliche Tage sind also nicht nötig. Schon ein einzelner Baustein bewegt den Balken sichtbar aus dem Leerzustand, und mehr als 300 Minuten lösen keine Warnung aus. Tonis Arbeitslast erscheint als eigene Zeile mit dem Hinweis auf das Bewegungsparadox. (3 Ziele)
 
 #### LB 3 · Grundkraft *(Stufe 2 · `etappe-3` · Ziegelrot `--stage-hue: 14` · 4 Lektionen)*
 
@@ -412,9 +417,9 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | `kraft-kleine-dosis` | Wie wenig Krafttraining reicht? (`T07`) | Du begründest, warum schon ein kleines Programm wirkt, und trennst geprüfte Kraftzuwächse von beobachteten Zusammenhängen mit der Sterblichkeit (`implemented`). | Dosis-Wirkungs-Schaubild mit Beleggrad |
 | `grundbewegungen-zuhause` | Fünf Bewegungen ohne Geräte (`T08`) | Du ordnest Beinbeuge, Hüftbeuge, Drücken, Ziehen und Rumpfspannung passenden Übungen zu und wählst eine leichtere oder schwerere Variante (`implemented`; Ausführung `supported`). | Bewegungsfiguren mit Varianten (SVG) |
 | `kraft-steigern` | Schritt für Schritt schwerer (`T08`, `T13`) | Du planst zwei Einheiten pro Woche und steigerst erst Wiederholungen, dann die Schwierigkeit, ohne bis zum Versagen zu gehen (`implemented`). | **Hauptlabor 3** |
-| `gleichgewicht-knochen` | Sicher stehen, stark altern (`T09`) | Du erklärst den Nutzen von Gleichgewichts- und Kraftübungen gegen Stürze, ordnest den kleinen Effekt auf die Knochendichte ein und sicherst Übungen ab (`implemented`). | Übungsleiter vom Zweibein- zum Einbeinstand |
+| `gleichgewicht-knochen` | Sicher stehen, stark altern (`T09`) | Du erklärst den Nutzen von Gleichgewichts- und Kraftübungen gegen Stürze, ordnest den kleinen Effekt auf die Knochendichte ein und sicherst Übungen ab; du kennst die Zusatzempfehlung der WHO ab 65 Jahren (`implemented`). | Übungsleiter vom Zweibein- zum Einbeinstand |
 
-- **Hauptlabor 3 — *Kraft-Steigerungs-Planer*:** Für Kim, Renate und Sam werden Übung, Schwierigkeit, Wiederholungen und Sätze pro Woche eingestellt; das SVG zeigt eine Treppe über acht Wochen. *Invarianten:* Nach einer Krankheits- oder Urlaubswoche beginnt der Plan nie bei null, startet aber eine Stufe leichter. „Schmerz ignorieren“ führt zu keinem Ziel. Mehrere Wege sind richtig. (3 Ziele)
+- **Hauptlabor 3 — *Kraft-Steigerungs-Planer*:** Für Kim, Renate und Sam werden Übung, Schwierigkeit, Wiederholungen und Sätze pro Woche eingestellt; das SVG zeigt eine Treppe über acht Wochen. *Invarianten:* Nach einer Urlaubswoche beginnt der Plan nie bei null, startet aber eine Stufe leichter. Nach einer Krankheitswoche gilt das erst, wenn die Person beschwerdefrei ist; endet die Woche noch mit Fieber oder Beschwerden, bleibt der Plan pausiert, und bei Luftnot, Brustschmerz oder Herzstolpern führt nur die ärztliche Abklärung weiter (eigener Test, gleiche Regeln wie in Hauptlabor 5). „Schmerz ignorieren“ führt zu keinem Ziel. Mehrere Wege sind richtig. (3 Ziele)
 - *Hinweis:* Wer nach Geburt, Operation oder mit Beckenboden-, Gelenk- oder Herzbeschwerden startet, bekommt in jeder Lektion den Verweis auf fachliche Begleitung.
 
 #### LB 4 · Rücken & Gelenke *(Stufe 2 · `etappe-4` · Pflaumenviolett `--stage-hue: 288` · 4 Lektionen)*
@@ -424,7 +429,7 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | `rueckenschmerz-verstehen` | Warum der Rücken schmerzt (`T10`) | Du erklärst, warum meist keine einzelne Ursache zu finden ist und Bilder ohne Warnzeichen wenig helfen (`implemented`). | Bandscheibenbefunde nach Alter bei Beschwerdefreien |
 | `ruecken-aktiv-bleiben` | Aktiv bleiben, Warnzeichen kennen (`T10`) | Du wählst bei Rückenschmerz passende Bewegung, planst Training zur Vorbeugung und erkennst Warnzeichen, die sofort ins Krankenhaus gehören (`implemented`; Behandlung `supported`). | Ampel mit Fallkarten |
 | `heben-tragen` | Lasten klug bewegen (`T11`) | Du verringerst Gewicht, Abstand und Häufigkeit, bevor du über die Technik nachdenkst, und kennst die Pflichten des Arbeitgebers nach § 2 LasthandhabV (`implemented`). | **Hauptlabor 4** |
-| `arbeitsplatz-gelenke` | Schreibtisch, Nacken, Knie (`T11`, `T12`) | Du planst am Bildschirm Haltungswechsel statt der einen richtigen Haltung und begründest, warum Training bei Arthrose meist erlaubt ist (`implemented`). | Haltungswechsel-Leiste und Gelenk-Schaubild |
+| `arbeitsplatz-gelenke` | Schreibtisch, Nacken, Knie (`T12`, `T11`) | Du planst am Bildschirm Haltungswechsel statt der einen richtigen Haltung und begründest, warum Training bei Arthrose meist erlaubt ist (`implemented`). | Haltungswechsel-Leiste und Gelenk-Schaubild |
 
 - **Hauptlabor 4 — *Hebel- & Rücken-Prüfstand*:** Lernende verstellen Gewicht, waagerechten Abstand zum Körper, Starthöhe und Hilfen (zweite Person, Sackkarre, Aufteilen). Das SVG berechnet das Lastmoment `M = F · d` und zeichnet Hebel und Balken maßstäblich. *Invarianten:* Halber Abstand bedeutet halbes Lastmoment. Der Prüfstand zeigt **nie** ein Verletzungsrisiko in Prozent und nie „sicher“, weil das aus der Mechanik nicht folgt. Der Schalter „runder oder gerader Rücken“ ändert das Lastmoment nicht und öffnet stattdessen die Beleglage. (3 Ziele)
 
@@ -436,14 +441,14 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 | `infekt-wiedereinstieg` | Nach dem Infekt zurück (`T14`) | Du pausierst bei Fieber, steigst nach beschwerdefreien Tagen sanft ein und erkennst Zeichen einer möglichen Herzmuskelentzündung (`implemented`). | **Hauptlabor 5** |
 | `hitze-uv` | Bewegung bei Hitze und Sonne (`T15`) | Du verlegst, verkürzt oder streichst eine Einheit nach Hitzewarnung und UV-Index und handelst bei Hitzschlag-Verdacht richtig (`implemented`; Erste Hilfe `supported`). | Tagesverlauf von Temperatur und UV-Index |
 
-- **Hauptlabor 5 — *Belastungs-, Infekt- & Hitze-Planer*:** Für vier erfundene Wochen entscheiden Lernende Tag für Tag: trainieren, leichter, verlegen, pausieren oder Hilfe holen. *Invarianten:* Ein Tag mit Fieber endet nie mit Training. Bei Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt führt kein Trainingsplan zum Ziel. Bei bestehender Hitzewarnung ist die Mittagseinheit in der Sonne nie die beste Wahl. Fristen erscheinen als „fachliche Empfehlung“, nicht als Messwert. (3 Ziele)
+- **Hauptlabor 5 — *Belastungs-, Infekt- & Hitze-Planer*:** Für vier erfundene Wochen entscheiden Lernende Tag für Tag: trainieren, leichter, verlegen, pausieren oder Hilfe holen. *Invarianten:* Ein Tag mit Fieber endet nie mit Training. Bei Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt führt kein Trainingsplan zum Ziel, auch nicht nach einer bestimmten Zahl von Tagen. Bei bestehender Hitzewarnung ist die Mittagseinheit in der Sonne nie die beste Wahl. Fristen erscheinen als „fachliche Empfehlung“, nicht als Messwert. (3 Ziele)
 
 #### LB 6 · Notfälle & Vorsorge *(Stufe 3 · `etappe-6` · Petrol `--stage-hue: 188` · 3 Lektionen)*
 
 | Stabile Lektions-ID | Titel | Prüfbare Kernkompetenz (`coverage.json`) | Interaktion |
 | --- | --- | --- | --- |
-| `herzinfarkt-schlaganfall` | Die ersten Minuten (`T16`) | Du erkennst Herzinfarkt und Schlaganfall bei allen Geschlechtern, nennst die Reihenfolge bei Herzstillstand und erklärst, warum Zeit zählt (`implemented`; Wiederbelebung üben `supported`). | Zeitleiste und FAST-Test (SVG) |
-| `blutdruck-rauchstopp` | Die großen Hebel fürs Herz (`T17`) | Du ordnest Blutdruckwerte richtig ein, nennst wirksame Hilfen beim Rauchstopp und setzt verordnete Mittel nie eigenmächtig ab (`implemented`; Rauchstopp `supported`). | Hebel-Vergleich mit Beleggrad |
+| `herzinfarkt-schlaganfall` | Die ersten Minuten (`T16`) | Du erkennst Herzinfarkt und Schlaganfall bei allen Geschlechtern, nennst die Reihenfolge bei Herzstillstand und erklärst, warum der Notruf vor der Atemkontrolle kommt und Zeit zählt (`implemented`; Wiederbelebung üben `supported`). | Zeitleiste und FAST-Test (SVG) |
+| `blutdruck-rauchstopp` | Die großen Hebel fürs Herz (`T17`) | Du ordnest Blutdruckwerte nach Messort und Zeitraum ein (Praxis ab 140/90, Wochenmittel zu Hause ab 135/85 mmHg), nennst wirksame Hilfen beim Rauchstopp und setzt verordnete Mittel nie eigenmächtig ab (`implemented`; Rauchstopp `supported`). | Hebel-Vergleich mit Beleggrad |
 | `vorsorge-entscheiden` | Vorsorge informiert wählen (`T18`) | Du unterscheidest Anspruch, Empfehlung und belegten Nutzen, liest Nutzen und Schaden als absolute Zahlen und findest den aktuellen Impfkalender (`implemented`; Termin `supported`). | **Hauptlabor 6** |
 
 - **Hauptlabor 6 — *Vorsorge- & Früherkennungs-Kompass*:** Für vier erfundene Personen verschiedenen Alters zeigt das SVG, welche Angebote gerade offenstehen; zu ausgewählten Untersuchungen gibt es ein Feld mit 10 000 Punkten für Nutzen und Schaden. *Invarianten:* Der Kompass sagt nie „du musst“; „ich lasse es nach Beratung“ ist bei Früherkennung eine gültige Entscheidung. Jede Altersgrenze stammt aus einer einzigen Datentabelle mit Quelle und Prüfdatum. (3 Ziele)
@@ -451,20 +456,20 @@ Jede Lektion hat ein interaktives SVG-Schaubild, einen Schnellcheck mit plausibl
 
 ### 5.4 ZAM-Karten und Abgrenzung zu bestehenden Paketen
 
-Die Stichwortsuche über alle 260 Zellen des Repositorys (25 300 Karten) ergab diese Berührungspunkte. Zu innerer Uhr, Herzdruckmassage, Hitzschlag, Arthrose, Osteoporose und Sturzvorbeugung fand sie **keine** Karte.
+Die Stichwortsuche über alle 260 Zellen des Repositorys (25 300 Karten) ergab diese Berührungspunkte. Zu innerer Uhr, Herzdruckmassage, Hitzschlag, Arthrose, Osteoporose und Sturzvorbeugung fand sie **keine** Karte. *(Gezählt sind Karten, deren Text die Buchstabenfolge enthält, ohne Rücksicht auf Groß- und Kleinschreibung; ID, Slug und Quellenlink zählen nicht mit.)*
 
 | Paket | Vorhanden | Abgrenzung in `gesunder-koerper` |
 | --- | --- | --- |
-| `traegheit-besiegen` (20 Karten mit Bezug zu Schlaf) | Schläfrigkeit und Ermüdung, Zubettgeh-Aufschieben, Sekundenschlaf, Alkohol und REM-Schlaf, Merkmale einer Schlafstörung, Mikropausen, „jede Bewegung zählt“, Ruhezeit nach § 5 ArbZG | **Keine Karte zu diesen Punkten.** Neu sind Schlafdruck und innere Uhr, KVT-I, Schlafapnoe, Schichtschlaf, Bewegungsdosis und Kraft |
+| `traegheit-besiegen` (21 Karten mit „schlaf“ im Text) | Schläfrigkeit und Ermüdung, Zubettgeh-Aufschieben, Sekundenschlaf, Alkohol und REM-Schlaf, Merkmale einer Schlafstörung, Mikropausen, „jede Bewegung zählt“, Ruhezeit nach § 5 ArbZG | **Keine Karte zu diesen Punkten.** Neu sind Schlafdruck und innere Uhr, KVT-I, Schlafapnoe, Schichtschlaf, Bewegungsdosis und Kraft |
 | `gesunde-ernaehrung` | Koffein und Schlaf, Alkohol, Vitamin D, Notfallkette bei Anaphylaxie | Nur Verweise; eigene Notfallkarten zu Herz, Schlaganfall, Rücken und Hitze |
-| `super-eltern` (10 Karten mit Bezug zu Schlaf, 10 mit `112`) | Kinderschlaf, sichere Schlafumgebung, Bewegung von Kindern, Unfälle, U-Untersuchungen | Ausschließlich Erwachsene |
+| `super-eltern` (10 Karten mit „schlaf“ im Text, 10 mit `112`) | Kinderschlaf, sichere Schlafumgebung, Bewegung von Kindern, Unfälle, U-Untersuchungen | Ausschließlich Erwachsene |
 | `meister-klarheit-ordnung` | Gewohnheitsaufbau, Homeoffice-Ecke, Raumklima | Keine Wiederholung; nur Verweis |
 | `biologie-realschule-5`, `nt-mittelschule-5`, `biologie-gymnasium-5` | Wirbelsäule und Bandscheiben; Heben „mit geradem Rücken“ | Beleglage der Heberegel, Lastmoment, Pflichten des Arbeitgebers. Die Schulkarten bleiben unverändert (Abschnitt 6) |
 | `biologie-gymnasium-10`, `nt-mittelschule-8` | Wirkung von Ausdauertraining, Folgen des Rauchens, Impfarten und Herdenschutz | Bewegungsdosis, Hilfen beim Rauchstopp, eigener Impfstatus |
 | `physik-gymnasium-9`, `nt-mittelschule-5` | UV-Strahlung und Hautschutz als Schulthema | UV-Index als Entscheidungshilfe für Bewegung draußen |
 | `hsu-grundschule-4` | Fünf W-Fragen beim Notruf | Erkennen des Notfalls und Handeln bis zum Eintreffen |
 
-**Regeln für die 88 Karten:** ein Atom je Lektion, vier Karten je Atom (Tier 1 mit binärem `fast_check`, Tier 2 mit `sample_solution`), je zwei Distraktoren mit Begründung, kein `replaces`, kein `retired_items`. Karten fragen dauerhaftes Wissen ab, etwa die beiden Vorgänge des Schlafs, KVT-I als erste Wahl, die Wochenempfehlung der WHO, das kleine Kraftprogramm, Warnzeichen am Rücken, die Reihenfolge bei Herzstillstand und den Unterschied zwischen relativem und absolutem Nutzen. **Altersgrenzen von Vorsorge und Impfungen stehen in der Lektion, aber auf keiner Karte**, weil sie sich allein 2026 mehrfach geändert haben. Keine Karte fragt nach dem eigenen Körper oder Verhalten.
+**Regeln für die 88 Karten:** ein Atom je Lektion, vier Karten je Atom (Feld `tier`: `1` mit binärem `fast_check`, `2` mit `sample_solution`), je zwei Distraktoren mit Begründung, kein `replaces`, kein `retired_items`. Karten fragen dauerhaftes Wissen ab, etwa die beiden Vorgänge des Schlafs, KVT-I als erste Wahl, die Wochenempfehlung der WHO, das kleine Kraftprogramm, Warnzeichen am Rücken, die Reihenfolge bei Herzstillstand und den Unterschied zwischen relativem und absolutem Nutzen. **Altersgrenzen von Vorsorge und Impfungen stehen in der Lektion, aber auf keiner Karte**, weil sie sich allein 2026 mehrfach geändert haben. Keine Karte fragt nach dem eigenen Körper oder Verhalten.
 
 ---
 
@@ -475,7 +480,7 @@ Die Stichwortsuche über alle 260 Zellen des Repositorys (25 300 Karten) ergab d
 | **Gesamtzuschnitt** | **Variante B** (6 LB, 22 Lektionen, 8 Hauptlabore, 88 Karten) | Variante A (14 Lektionen; Infekt, Hitze und Vorsorge fehlen) |
 | **Stufe 1** | **LB 1 + LB 2** (Warnzeichen vor Krafttraining; Kraft und Rücken erscheinen gemeinsam in Stufe 2) | LB 1 + LB 3 wie bei früheren Paketen (Krafttraining ohne vorherigen sicheren Einstieg) |
 | **Hebetechnik** | Beleglage offen zeigen; DGUV-Regel als übliche Arbeitsschutzregel nennen | „Rücken gerade“ unkommentiert übernehmen (verspricht mehr, als belegt ist) |
-| **Schulkarten zum Heben** | Unverändert lassen; die Regel ist als Schulwissen vertretbar | Eigener kleiner PR, der dort „nah am Körper, Hilfe holen“ nach vorn stellt |
+| **Schulkarten zum Heben** (vier Karten: je zwei in `biologie-realschule-5` und `nt-mittelschule-5`) | Unverändert lassen; die Regel ist als Schulwissen vertretbar | Eigener kleiner PR, der dort „nah am Körper, Hilfe holen“ nach vorn stellt |
 | **Check vor dem Sporteinstieg** | Beide Positionen nennen: ACSM (nach Beschwerden, Krankheit, Intensität) und Herzstiftung (Check für Einsteiger, besonders mit Risiko oder untrainiert über 45) | Nur eine Position (wäre einfacher, aber verkürzt) |
 | **Hautkrebs-Früherkennung** | Anspruch und Widerspruch der DEGAM nebeneinander | Nur den gesetzlichen Anspruch nennen |
 | **Labor-Modelle** | Zahlen nur, wo sie gerechnet oder belegt sind (Minuten, Lastmoment, absolute Häufigkeiten); sonst Richtungen mit Beleggrad | „Schlafqualität in Prozent“ wie in der ersten Skizze (täuscht Genauigkeit vor) |
@@ -484,9 +489,15 @@ Die Stichwortsuche über alle 260 Zellen des Repositorys (25 300 Karten) ergab d
 | **`academy.json`** | Bleibt in diesem PR unverändert; Umzug von `planned_packages` nach `pakete` mit Stufe 1 | Vorab-Änderung im Konzept-PR |
 | **Datenschutz** | Nur erfundene Personen, keine Eingabe eigener Gesundheitsdaten, kein Selbsttest, kein Punktwert | Persönliche Tracker (abgelehnt) |
 
-Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs Schutzhinweise und alle Kombinationen aus Labor 1b und 2b mit Tests, `docs/gesunder-koerper-quellen.md` und der Umzug in `academy.json`.
+Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs Schutzhinweise und alle Kombinationen aus Labor 1b und 2a mit Tests, `docs/gesunder-koerper-quellen.md` und der Umzug in `academy.json`.
 
-**Pflege des Konzepts.** Dieses Paket altert schneller als die anderen. Vor jeder Stufe werden erneut geprüft: Impfkalender und Früherkennungs-Richtlinien (Altersgrenzen haben sich 2026 mehrfach geändert), der Stand der Nationalen VersorgungsLeitlinie Kreuzschmerz, die Wiederbelebungs-Leitlinien, die Berichtigungen zu Ding et al. (2025) und Strain et al. (2024) sowie Rückzugsvermerke aller zitierten Studien.
+**Pflege des Konzepts.** Dieses Paket altert schneller als die anderen. Vor jeder Stufe werden erneut geprüft:
+
+- Impfkalender und die jeweils jüngste STIKO-Entscheidung (für COVID-19 zuletzt Epidemiologisches Bulletin 28/2026) sowie die Früherkennungs-Richtlinien. Der G-BA berät derzeit über Check-up und Hautkrebs-Früherkennung.
+- Der Stand der Nationalen VersorgungsLeitlinie Kreuzschmerz und der Wiederbelebungs-Lehrunterlagen.
+- Die Seiten zu Herzinfarkt und Schlaganfall auf gesund.bund.de; beide tragen den Hinweis „in Überarbeitung“.
+- Die Berichtigungen zu Ding et al. (2025) und Strain et al. (2024). Die Verlagsseite zu Ding verweigerte den automatischen Abruf; nach einem Review-Hinweis betrifft sie nur eine Tabelle im Anhang.
+- Rückzugsvermerke aller zitierten Studien.
 
 ---
 
@@ -494,7 +505,7 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs 
 
 ### 7.1 Fachliteratur (101 DOI-registrierte Publikationen)
 
-*Bibliografische Daten am 2026-12-23 über CrossRef abgerufen, einschließlich Rückzugs- und Berichtigungsvermerken; kein Rückzug, zwei Berichtigungen. Zitierte Kennzahlen gegen die Abstracts abgeglichen, bei fünf Arbeiten gegen den Volltext (Windred, Brown, Paluch, Frandsen, Buffey). Die übrigen Volltexte wurden nicht durchgehend gelesen. Für Holtermann et al. (2018) und Pelliccia et al. (2021) war kein Abstract abrufbar; auf sie stützt sich keine Kennzahl.*
+*Bibliografische Daten am 2026-12-23 über CrossRef abgerufen, einschließlich Rückzugs- und Berichtigungsvermerken; kein Rückzug, zwei Berichtigungen. Zitierte Kennzahlen gegen die Abstracts abgeglichen, bei fünf Arbeiten gegen den Volltext (Windred, Brown, Paluch, Frandsen, Buffey). Die übrigen Volltexte wurden nicht durchgehend gelesen. Für Holtermann et al. (2018) und die Leitlinie von Schulz-Menger et al. (2025) war kein Abstract abrufbar; auf sie stützt sich keine Kennzahl.*
 
 1. Alentorn-Geli, E., Samuelsson, K., Musahl, V., Green, C. L., Bhandari, M. & Karlsson, J. (2017). The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis. *Journal of Orthopaedic & Sports Physical Therapy*, 47(6), 373–390. https://doi.org/10.2519/jospt.2017.7137
 2. Araujo, C. G., de Souza e Silva, C. G., Laukkanen, J. A., Fiatarone Singh, M., Kunutsor, S. K. et al. (2022). Successful 10-second one-legged stance performance predicts survival in middle-aged and older individuals. *British Journal of Sports Medicine*, 56(17), 975–980. https://doi.org/10.1136/bjsports-2021-105360
@@ -561,15 +572,15 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs 
 63. Momma, H., Kawakami, R., Honda, T. & Sawada, S. S. (2022). Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. *British Journal of Sports Medicine*, 56(13), 755–763. https://doi.org/10.1136/bjsports-2021-105061
 64. Mons, U., Müezzinler, A., Gellert, C., Schöttker, B., Abnet, C. C. et al. (2015). Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium. *BMJ*, 350, h1551. https://doi.org/10.1136/bmj.h1551
 65. Paluch, A. E., Bajpai, S., Bassett, D. R., Carnethon, M. R., Ekelund, U. et al. (2022). Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. *The Lancet Public Health*, 7(3), e219–e228. https://doi.org/10.1016/S2468-2667(21)00302-9
-66. Pelliccia, A., Sharma, S., Gati, S., Bäck, M., Börjesson, M. et al. (2021). 2020 ESC Guidelines on sports cardiology and exercise in patients with cardiovascular disease. *European Heart Journal*, 42(1), 17–96. https://doi.org/10.1093/eurheartj/ehaa605
-67. Peterson, M. D., Rhea, M. R., Sen, A. & Gordon, P. M. (2010). Resistance exercise for muscular strength in older adults: A meta-analysis. *Ageing Research Reviews*, 9(3), 226–237. https://doi.org/10.1016/j.arr.2010.03.004
-68. Pocovi, N. C., Lin, C.-W. C., French, S. D., Graham, P. L., van Dongen, J. M. et al. (2024). Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial. *The Lancet*, 404(10448), 134–144. https://doi.org/10.1016/S0140-6736(24)00755-4
-69. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O. et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
-70. Riebe, D., Franklin, B. A., Thompson, P. D., Garber, C. E., Whitfield, G. P. et al. (2015). Updating ACSM’s Recommendations for Exercise Preparticipation Health Screening. *Medicine & Science in Sports & Exercise*, 47(11), 2473–2479. https://doi.org/10.1249/MSS.0000000000000664
-71. Riemann, D., Espie, C. A., Altena, E., Arnardottir, E. S., Baglioni, C. et al. (2023). The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. *Journal of Sleep Research*, 32(6), e14035. https://doi.org/10.1111/jsr.14035
-72. Rodríguez, M. Á., Quintana-Cepedal, M., Cheval, B., Thøgersen-Ntoumani, C., Crespo, I. & Olmedillas, H. (2026). Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis. *British Journal of Sports Medicine*, 60(2), 133–141. https://doi.org/10.1136/bjsports-2025-110027
-73. Saraceni, N., Kent, P., Ng, L., Campbell, A., Straker, L. & O'Sullivan, P. (2020). To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. *Journal of Orthopaedic & Sports Physical Therapy*, 50(3), 121–130. https://doi.org/10.2519/jospt.2020.9218
-74. Schoenfeld, B. J., Grgic, J., Ogborn, D. & Krieger, J. W. (2017). Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis. *Journal of Strength and Conditioning Research*, 31(12), 3508–3523. https://doi.org/10.1519/JSC.0000000000002200
+66. Peterson, M. D., Rhea, M. R., Sen, A. & Gordon, P. M. (2010). Resistance exercise for muscular strength in older adults: A meta-analysis. *Ageing Research Reviews*, 9(3), 226–237. https://doi.org/10.1016/j.arr.2010.03.004
+67. Pocovi, N. C., Lin, C.-W. C., French, S. D., Graham, P. L., van Dongen, J. M. et al. (2024). Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial. *The Lancet*, 404(10448), 134–144. https://doi.org/10.1016/S0140-6736(24)00755-4
+68. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O. et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
+69. Riebe, D., Franklin, B. A., Thompson, P. D., Garber, C. E., Whitfield, G. P. et al. (2015). Updating ACSM’s Recommendations for Exercise Preparticipation Health Screening. *Medicine & Science in Sports & Exercise*, 47(11), 2473–2479. https://doi.org/10.1249/MSS.0000000000000664
+70. Riemann, D., Espie, C. A., Altena, E., Arnardottir, E. S., Baglioni, C. et al. (2023). The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. *Journal of Sleep Research*, 32(6), e14035. https://doi.org/10.1111/jsr.14035
+71. Rodríguez, M. Á., Quintana-Cepedal, M., Cheval, B., Thøgersen-Ntoumani, C., Crespo, I. & Olmedillas, H. (2026). Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis. *British Journal of Sports Medicine*, 60(2), 133–141. https://doi.org/10.1136/bjsports-2025-110027
+72. Saraceni, N., Kent, P., Ng, L., Campbell, A., Straker, L. & O'Sullivan, P. (2020). To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. *Journal of Orthopaedic & Sports Physical Therapy*, 50(3), 121–130. https://doi.org/10.2519/jospt.2020.9218
+73. Schoenfeld, B. J., Grgic, J., Ogborn, D. & Krieger, J. W. (2017). Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis. *Journal of Strength and Conditioning Research*, 31(12), 3508–3523. https://doi.org/10.1519/JSC.0000000000002200
+74. Schulz-Menger, J., Collini, V., Gröschel, J., Adler, Y., Brucato, A. et al. (2025). 2025 ESC Guidelines for the management of myocarditis and pericarditis. *European Heart Journal*, 46(40), 3952–4041. https://doi.org/10.1093/eurheartj/ehaf192
 75. Schuster Brandt Frandsen, J., Hulme, A., Parner, E. T., Møller, M., Lindman, I. et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380
 76. Schwellnus, M., Adami, P. E., Bougault, V., Budgett, R., Clemm, H. H. et al. (2022). International Olympic Committee (IOC) consensus statement on acute respiratory illness in athletes part 1: acute respiratory infections. *British Journal of Sports Medicine*, 56(19), 1066–1088. https://doi.org/10.1136/bjsports-2022-105759
 77. Sherrington, C., Fairhall, N. J., Wallbank, G. K., Tiedemann, A., Michaleff, Z. A. et al. (2019). Exercise for preventing falls in older people living in the community. *Cochrane Database of Systematic Reviews*, 2019(1). https://doi.org/10.1002/14651858.CD012424.pub2
@@ -598,7 +609,7 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs 
 100. Woodley, S. J., Lawrenson, P., Boyle, R., Cody, J. D., Mørkved, S. et al. (2020). Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. *Cochrane Database of Systematic Reviews*, 2021(3). https://doi.org/10.1002/14651858.CD007471.pub4
 101. Yin, J., Jin, X., Shan, Z., Li, S., Huang, H. et al. (2017). Relationship of Sleep Duration With All‐Cause Mortality and Cardiovascular Events: A Systematic Review and Dose‐Response Meta‐Analysis of Prospective Cohort Studies. *Journal of the American Heart Association*, 6(9), e005947. https://doi.org/10.1161/JAHA.117.005947
 
-### 7.2 Rechts- und Fachquellen (50 Quellen)
+### 7.2 Rechts- und Fachquellen (54 Quellen)
 
 *Alle am 2026-12-23 abgerufen (HTTP 200, Seitentitel oder Titelseite des PDF gelesen). Das AWMF-Register verlangt eine Bot-Prüfung und wird deshalb nicht als gelesene Quelle geführt; für Schlaf stehen die europäische Leitlinie (Riemann et al. 2023) und das IQWiG.*
 
@@ -615,57 +626,105 @@ Nach Freigabe beginnt Stufe 1: 8 Lektionen, 4 Hauptlabore, 32 Karten, die sechs 
 
 7. **WHO** (Physical activity, Faktenblatt): https://www.who.int/news-room/fact-sheets/detail/physical-activity
 8. **WHO** (Guidelines on physical activity and sedentary behaviour (2020)): https://www.who.int/publications/i/item/9789240015128
-9. **RKI** (Bewegungsverhalten ab 18 Jahren (GEDA 2019)): https://www.gbe.rki.de/DE/Themen/EinflussfaktorenAufDieGesundheit/GesundheitsUndRisikoverhalten/KoerperlicheAktivitaet/Bewegungsverhalten/bewegungsverhalten_node.html
-10. **gesund.bund.de** (Gesund durch Bewegung): https://gesund.bund.de/gesund-durch-bewegung
-11. **Deutsche Herzstiftung** (Ausdauer für Einsteiger): https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/sport-und-bewegungsmangel/ausdauer-fuer-einsteiger
-12. **IQWiG** (Schlafprobleme und Schlafstörungen (Insomnie)): https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html
-13. **IQWiG** (Obstruktive Schlafapnoe): https://www.gesundheitsinformation.de/obstruktive-schlafapnoe.html
-14. **DGUV** (Information 206-027: Leben mit Schichtarbeit (PDF)): https://publikationen.dguv.de/widgets/pdf/download/article/3551
+9. **WHO** (Regionalbüro Europa: Physical activity, Empfehlungen nach Altersgruppen): https://www.who.int/europe/news-room/fact-sheets/item/physical-activity
+10. **RKI** (Bewegungsverhalten ab 18 Jahren (GEDA 2019)): https://www.gbe.rki.de/DE/Themen/EinflussfaktorenAufDieGesundheit/GesundheitsUndRisikoverhalten/KoerperlicheAktivitaet/Bewegungsverhalten/bewegungsverhalten_node.html
+11. **gesund.bund.de** (Gesund durch Bewegung): https://gesund.bund.de/gesund-durch-bewegung
+12. **Deutsche Herzstiftung** (Ausdauer für Einsteiger): https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/sport-und-bewegungsmangel/ausdauer-fuer-einsteiger
+13. **IQWiG** (Schlafprobleme und Schlafstörungen (Insomnie)): https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html
+14. **IQWiG** (Obstruktive Schlafapnoe): https://www.gesundheitsinformation.de/obstruktive-schlafapnoe.html
+15. **DGUV** (Information 206-027: Leben mit Schichtarbeit (PDF)): https://publikationen.dguv.de/widgets/pdf/download/article/3551
 
 #### C. Rücken, Heben und Gelenke
 
-15. **WHO** (Low back pain, Faktenblatt): https://www.who.int/news-room/fact-sheets/detail/low-back-pain
-16. **WHO** (Leitlinie zu chronischem Kreuzschmerz (2023), Meldung): https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain
-17. **WHO** (Leitlinie zu chronischem Kreuzschmerz (2023), Veröffentlichung): https://www.who.int/publications/i/item/9789240081789
-18. **NVL-Programm** (Nicht-spezifischer Kreuzschmerz (derzeit nicht gültig, in Überarbeitung)): https://www.leitlinien.de/themen/kreuzschmerz
-19. **IQWiG** (Rücken- und Kreuzschmerzen): https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
-20. **IQWiG** (Warum Bewegung bei Rückenschmerzen wichtig ist): https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html
-21. **IQWiG** (Arthrose): https://www.gesundheitsinformation.de/arthrose.html
-22. **IQWiG** (Nackenschmerzen): https://www.gesundheitsinformation.de/nackenschmerzen.html
-23. **DEGAM** (Schutz vor Über- und Unterversorgung, Kurzfassung 2026 (PDF, englisch)): https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf
-24. **DGUV** (Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (PDF)): https://publikationen.dguv.de/widgets/pdf/download/article/458
+16. **WHO** (Low back pain, Faktenblatt): https://www.who.int/news-room/fact-sheets/detail/low-back-pain
+17. **WHO** (Leitlinie zu chronischem Kreuzschmerz (2023), Meldung): https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain
+18. **WHO** (Leitlinie zu chronischem Kreuzschmerz (2023), Veröffentlichung): https://www.who.int/publications/i/item/9789240081789
+19. **NVL-Programm** (Nicht-spezifischer Kreuzschmerz (derzeit nicht gültig, in Überarbeitung)): https://www.leitlinien.de/themen/kreuzschmerz
+20. **IQWiG** (Rücken- und Kreuzschmerzen): https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html
+21. **IQWiG** (Rückenschmerzen: Wann zur Ärztin oder zum Arzt?): https://www.gesundheitsinformation.de/rueckenschmerzen-wann-zur-aerztin-oder-zum-arzt.html
+22. **IQWiG** (Warum Bewegung bei Rückenschmerzen wichtig ist): https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html
+23. **IQWiG** (Arthrose): https://www.gesundheitsinformation.de/arthrose.html
+24. **IQWiG** (Nackenschmerzen): https://www.gesundheitsinformation.de/nackenschmerzen.html
+25. **DEGAM** (Schutz vor Über- und Unterversorgung, Kurzfassung 2026 (PDF, englisch)): https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf
+26. **DGUV** (Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (PDF)): https://publikationen.dguv.de/widgets/pdf/download/article/458
 
 #### D. Infekt, Hitze und UV-Strahlung
 
-25. **Deutsche Herzstiftung** (Wann ist Sport nach Erkältungen wieder ratsam?): https://herzstiftung.de/herz-sprechstunde/alle-fragen/sport-nach-erkaeltung
-26. **Deutsche Herzstiftung** (Symptome einer Herzmuskelentzündung): https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/symptome
-27. **gesund.bund.de** (Auswirkungen von Hitze auf die Gesundheit): https://gesund.bund.de/hitze-und-gesundheit
-28. **DWD** (Hitzewarnung): https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html
-29. **BfS** (Was ist der UV-Index?): https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html
-30. **BfS** (Tipps zum UV-Schutz): https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html
+27. **Deutsche Herzstiftung** (Wann ist Sport nach Erkältungen wieder ratsam?): https://herzstiftung.de/herz-sprechstunde/alle-fragen/sport-nach-erkaeltung
+28. **Deutsche Herzstiftung** (Symptome einer Herzmuskelentzündung): https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/symptome
+29. **ESC** (Meldung zur Leitlinie Myokarditis und Perikarditis 2025): https://www.escardio.org/news/press/press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly/
+30. **gesund.bund.de** (Auswirkungen von Hitze auf die Gesundheit): https://gesund.bund.de/hitze-und-gesundheit
+31. **DWD** (Hitzewarnung): https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html
+32. **BfS** (Was ist der UV-Index?): https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html
+33. **BfS** (Tipps zum UV-Schutz): https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html
 
 #### E. Notfälle und Herz-Kreislauf-Risiko
 
-31. **gesund.bund.de** (Herzinfarkt): https://gesund.bund.de/herzinfarkt
-32. **gesund.bund.de** (Schlaganfall): https://gesund.bund.de/schlaganfall
-33. **gesund.bund.de** (Koronare Herzkrankheit): https://gesund.bund.de/koronare-herzkrankheit
-34. **gesund.bund.de** (Nummern für den Notfall): https://gesund.bund.de/notfallnummern
-35. **Stiftung Deutsche Schlaganfall-Hilfe** (FAST-Test): https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test
-36. **GRC** (Pressemitteilung zu den Leitlinien 2025 (PDF)): https://www.grc-org.de/files/Pressreleases/document/GRC_Pressemitteilung_Leitlinien_final.pdf
-37. **DRK** (Rundschreiben zur Reanimationsleitlinie 2026 (PDF)): https://jugendrotkreuz.de/fileadmin/user_upload/Bundesleitungsbriefe_und_Rundschreiben/Mediathek_Rundschreiben_2026/2026-05-06_B_Anlage_DRK-RS_Reanimationsleitlinie.pdf
-38. **Nationales Aktionsbündnis Wiederbelebung** (Prüfen, Rufen, Drücken): https://www.wiederbelebung.de/
-39. **IQWiG** (Bluthochdruck (Hypertonie)): https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
-40. **NVL-Programm** (Hypertonie: Definition und Epidemiologie): https://www.leitlinien.de/themen/hypertonie/version-1
-41. **BIÖG** (rauchfrei-info.de): https://www.rauchfrei-info.de/
+34. **gesund.bund.de** (Herzinfarkt): https://gesund.bund.de/herzinfarkt
+35. **gesund.bund.de** (Schlaganfall): https://gesund.bund.de/schlaganfall
+36. **gesund.bund.de** (Koronare Herzkrankheit): https://gesund.bund.de/koronare-herzkrankheit
+37. **gesund.bund.de** (Nummern für den Notfall): https://gesund.bund.de/notfallnummern
+38. **Stiftung Deutsche Schlaganfall-Hilfe** (FAST-Test): https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test
+39. **GRC** (Pressemitteilung zu den Leitlinien 2025 (PDF)): https://www.grc-org.de/files/Pressreleases/document/GRC_Pressemitteilung_Leitlinien_final.pdf
+40. **DRK** (Rundschreiben vom 27.04.2026 zu den Reanimationsleitlinien 2025 (PDF)): https://jugendrotkreuz.de/fileadmin/user_upload/Bundesleitungsbriefe_und_Rundschreiben/Mediathek_Rundschreiben_2026/2026-05-06_B_Anlage_DRK-RS_Reanimationsleitlinie.pdf
+41. **Nationales Aktionsbündnis Wiederbelebung** (Kampagne „Prüfen, Rufen, Drücken“; für die Reihenfolge maßgeblich sind GRC und DRK): https://www.wiederbelebung.de/
+42. **IQWiG** (Bluthochdruck (Hypertonie)): https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html
+43. **NVL-Programm** (Hypertonie: Definition und Epidemiologie): https://www.leitlinien.de/themen/hypertonie/version-1
+44. **NVL-Programm** (Hypertonie: Diagnostik mit Grenzwerten je Messort): https://www.leitlinien.de/themen/hypertonie/version-1/kapitel-3
+45. **BIÖG** (rauchfrei-info.de): https://www.rauchfrei-info.de/
 
 #### F. Vorsorge, Früherkennung und Impfungen
 
-42. **G-BA** (Gesundheitsuntersuchungen („Check-up“)): https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/
-43. **G-BA** (Früherkennung von Krebserkrankungen): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/
-44. **G-BA** (Programm zur Früherkennung von Darmkrebs): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/darmkrebs-screening/
-45. **G-BA** (Mammographie-Screening): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/mammographie-screening/
-46. **G-BA** (Lungenkrebs-Früherkennung): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/lungenkrebs-screening/
-47. **gesund.bund.de** (Informationen zu Krebsfrüherkennung): https://gesund.bund.de/krebsfrueherkennung
-48. **DKFZ-Krebsinformationsdienst** (Hautkrebs-Früherkennung): https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung
-49. **RKI** (Impfkalender, Stand Juli 2026 (PDF)): https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9
-50. **RKI** (Epidemiologisches Bulletin 50/2026 (PDF)): https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/50_26.pdf?__blob=publicationFile&v=2
+46. **G-BA** (Gesundheitsuntersuchungen („Check-up“)): https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/
+47. **G-BA** (Früherkennung von Krebserkrankungen): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/
+48. **G-BA** (Programm zur Früherkennung von Darmkrebs): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/darmkrebs-screening/
+49. **G-BA** (Mammographie-Screening): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/mammographie-screening/
+50. **G-BA** (Lungenkrebs-Früherkennung): https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/lungenkrebs-screening/
+51. **gesund.bund.de** (Informationen zu Krebsfrüherkennung): https://gesund.bund.de/krebsfrueherkennung
+52. **DKFZ-Krebsinformationsdienst** (Hautkrebs-Früherkennung): https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung
+53. **RKI** (Impfkalender, Stand Juli 2026 (PDF)): https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9
+54. **RKI** (Epidemiologisches Bulletin 28/2026: Aktualisierung der COVID-19-Impfempfehlung): https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.html
+
+---
+
+## Anhang A: Simulation zum Nachrechnen
+
+*Das Skript braucht nur Python 3 und gibt die Zahl der Durchläufe mit denselben neun Feldern, die Rangspannen und die Anteile aus Abschnitt 4.3 aus. Es wird nicht Teil der App.*
+
+```python
+import random
+NOTEN = {  # D1 bis D6 aus Abschnitt 4.2
+    "T01": (3,3,3,5,4,4), "T02": (3,2,3,5,4,3), "T03": (4,4,4,5,3,5),
+    "T04": (5,2,4,4,4,4), "T05": (3,1,3,3,5,3), "T06": (4,5,3,2,4,3),
+    "T07": (4,2,5,3,5,4), "T08": (3,2,5,3,5,4), "T09": (4,4,5,2,4,5),
+    "T10": (3,4,5,4,4,5), "T11": (2,3,4,2,4,3), "T12": (2,2,4,3,3,4),
+    "T13": (2,3,4,3,4,3), "T14": (3,4,3,2,4,2), "T15": (3,5,3,2,4,4),
+    "T16": (5,5,4,1,4,5), "T17": (5,4,3,2,4,5), "T18": (4,3,2,2,4,4),
+}
+GEWICHTE = (0.24, 0.18, 0.20, 0.12, 0.16, 0.10)
+TOP9 = {"T16", "T03", "T09", "T10", "T17", "T04", "T07", "T08", "T06"}
+N = 20000
+zufall = random.Random(20261223)
+raenge = {k: [] for k in NOTEN}
+gleich = 0
+for _ in range(N):
+    g = [w * zufall.uniform(0.75, 1.25) for w in GEWICHTE]  # zuerst sechs Gewichte
+    summe = sum(g)
+    g = [w / summe for w in g]
+    wert = {}
+    for k, noten in NOTEN.items():                          # dann T01 bis T18, je D1 bis D6
+        neu = []
+        for d in noten:
+            u = zufall.random()                             # eine Zufallszahl je Note
+            d += -1 if u < 0.2 else 1 if u < 0.4 else 0
+            neu.append(min(5, max(1, d)))
+        wert[k] = sum(a * b for a, b in zip(g, neu))
+    folge = sorted(NOTEN, key=lambda k: (-wert[k], -NOTEN[k][5], k))
+    for rang, k in enumerate(folge, 1):
+        raenge[k].append(rang)
+    gleich += set(folge[:9]) == TOP9
+print("gleiche neun:", gleich)
+for k in NOTEN:
+    r = sorted(raenge[k])                                   # Spanne: 1001. bis 19000. Wert
+    print(k, f"{r[1000]}–{r[18999]}", sum(x <= 6 for x in r) / N, sum(x <= 9 for x in r) / N)
+```

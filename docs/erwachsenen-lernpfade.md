@@ -1,6 +1,6 @@
 # Erwachsenen-Lernpfade im Weltwissen-Atlas
 
-**Stand:** 2026-12-22
+**Stand:** 2026-12-23
 **Entscheidungsgrundlage:** Thomas am 2026-12-20 im Branch `zam_academy_adult_learning`:
 
 - Neue Bereiche direkt innerhalb von **Weltwissen** (`lens: "welt"`), ohne eigene dritte Atlas-Sicht und sauber getrennt von der bayerischen Schul-Abdeckungsmatrix.
@@ -223,12 +223,12 @@ Für schulische Pakete bildet der bayerische LehrplanPLUS die verbindliche Grund
 - **Einordnung:** Kein Fitnessprogramm und keine Diagnose. Schon weniger Bewegung als empfohlen ist besser als keine, und schwere körperliche Arbeit ersetzt freie Bewegung nicht. Das Paket fragt keine persönlichen Gesundheitsdaten ab. Widerlegte oder unbelegte Lehrsätze (10 000 Schritte als Schwelle, Schutz durch Hebeschulung oder Rückengurt, Dehnen gegen Muskelkater, „atypische“ Herzinfarkt-Zeichen bei Frauen) werden nicht gelehrt.
 - **Geplante Etappen — Variante B (6 Lernbereiche, 22 Lektionen, Vorschlag: Stufe 1 = LB 1 & LB 2 mit 8 Lektionen und verbindlichen Schutzhinweisen):**
   1. **Schlafen (Stufe 1 · 4 Lektionen):** Schlafdruck, innere Uhr und Licht; Schlafbedarf und Schlafmythen; Insomnie, Schlafapnoe und KVT-I; Schlafen im Schichtdienst.
-  2. **In Bewegung kommen (Stufe 1 · 4 Lektionen):** Wochenempfehlung der WHO; Schritte und Intensität; Sitzen, Wege und Bewegungs-Snacks; sicher beginnen und Warnzeichen.
+  2. **In Bewegung kommen (Stufe 1 · 4 Lektionen):** Sicher beginnen und Warnzeichen; Wochenempfehlung der WHO; Schritte und Intensität; Sitzen, Wege und Bewegungs-Snacks.
   3. **Grundkraft (Stufe 2 · 4 Lektionen):** Kleine wirksame Dosis; Grundbewegungen ohne Geräte; Steigern; Gleichgewicht und Knochen.
   4. **Rücken & Gelenke (Stufe 2 · 4 Lektionen):** Rückenschmerz verstehen; aktiv bleiben und Warnzeichen; Lasten klug bewegen; Arbeitsplatz, Nacken und Gelenke.
   5. **Belastung steuern (Stufe 3 · 3 Lektionen):** Steigern und Muskelkater; Wiedereinstieg nach Infekt; Hitze und UV-Strahlung.
   6. **Notfälle & Vorsorge (Stufe 3 · 3 Lektionen):** Herzinfarkt, Schlaganfall und Wiederbelebung; Blutdruck und Rauchstopp; Früherkennung und Impfungen informiert wählen.
-- **Interaktive Labore & Visualisierungen:** Jede Lektion erhält ein interaktives SVG-Schaubild und eine kleine Werkstatt; dazu **8 Hauptlabore** mit erfundenen Personen (*Alex & Sam*, *Kim*, *Toni* im Schichtdienst, *Renate*, 67): Schlafdruck- & Innere-Uhr-Modell, Schlafproblem-Lotse, WHO-Wochen-Bewegungsbudget, Warnzeichen-Lotse bei Belastung, Kraft-Steigerungs-Planer, Hebel- & Rücken-Prüfstand (rechnet das Lastmoment, nie ein Verletzungsrisiko), Belastungs-, Infekt- & Hitze-Planer, Vorsorge- & Früherkennungs-Kompass.
+- **Interaktive Labore & Visualisierungen:** Jede Lektion erhält ein interaktives SVG-Schaubild und eine kleine Werkstatt; dazu **8 Hauptlabore** mit erfundenen Personen (*Alex & Sam*, *Kim*, *Toni* im Schichtdienst, *Renate*, 67): Schlafdruck- & Innere-Uhr-Modell, Schlafproblem-Lotse, Warnzeichen-Lotse bei Belastung, WHO-Wochen-Bewegungsbudget, Kraft-Steigerungs-Planer, Hebel- & Rücken-Prüfstand (rechnet das Lastmoment, nie ein Verletzungsrisiko), Belastungs-, Infekt- & Hitze-Planer, Vorsorge- & Früherkennungs-Kompass.
 - **ZAM-Kartenfokus:** 88 Karten (`typical_age_min: 18`, `topic_code: "etappe-<n>"`) mit dauerhaftem Entscheidungswissen: zwei Vorgänge des Schlafs, KVT-I als erste Wahl, WHO-Wochenempfehlung, kleines Kraftprogramm, Warnzeichen am Rücken, Reihenfolge bei Herzstillstand, relativer und absoluter Nutzen. Keine Karte fragt Altersgrenzen von Vorsorge und Impfungen ab. Koffein und Alkohol bleiben bei `gesunde-ernaehrung` und `traegheit-besiegen`; Abgrenzung im Konzept, Abschnitt 5.4.
 
 ---
