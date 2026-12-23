@@ -13,7 +13,7 @@ export const SAFETY = {
   },
   headFall: {
     title: "Sturz mit Stoß auf den Kopf",
-    body: `${R.notruf} bei Bewusstlosigkeit, auch kurzer, bei stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, Benommenheit, Verwirrtheit, Seh- oder Sprechstörung oder Krampfanfall. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über ${R.bereitschaft}. Ältere Menschen sollten nach dem Stoß 24 Stunden lang nicht allein sein, denn Zeichen können verzögert kommen.`,
+    body: `${R.notruf} bei Bewusstlosigkeit, auch kurzer, bei Gedächtnislücken, stärker werdenden Kopfschmerzen, wiederholtem Erbrechen, Benommenheit, Verwirrtheit, Unruhe oder ungewohntem Verhalten, Seh- oder Sprechstörung, ungleich großen Pupillen, Krampfanfall, Blut oder Flüssigkeit aus Ohr oder Nase und bei einer stark blutenden Kopfwunde. Wer Blutverdünner nimmt, holt auch ohne solche Zeichen gleich ärztlichen Rat, außerhalb der Sprechzeiten über ${R.bereitschaft}. Ältere Menschen sollten nach dem Stoß 24 Stunden lang nicht allein sein, denn Zeichen können verzögert kommen.`,
     refs: ["iqwig-kopf", "hirnstiftung-kopf", "patientenservice"],
   },
   lifeWeary: {
@@ -23,7 +23,7 @@ export const SAFETY = {
   },
   losingControl: {
     title: "Du merkst, dass du gleich zuschlägst oder grob wirst",
-    body: `Verlass kurz den Raum, wenn die Person allein sein kann. Sonst geh auf Abstand, atme durch und ruf jemanden dazu. Wird jemand verletzt oder bedroht, auch du selbst: ${R.notruf} oder ${R.polizei}. Danach hilft das Pflegetelefon ${R.pflegetelefon} (${R.pflegetelefonZeiten}) oder ein Krisentelefon aus der Übersicht der Stiftung ZQP, an allen anderen Tagen die TelefonSeelsorge.`,
+    body: `Verlass kurz den Raum, wenn die Person allein sein kann. Sonst geh auf Abstand, atme durch und ruf jemanden dazu. Wird jemand verletzt oder bedroht, auch du selbst: ${R.notruf} oder ${R.polizei}. Danach hilft das Pflegetelefon ${R.pflegetelefon} (${R.pflegetelefonZeiten}) oder ein Krisentelefon aus der Übersicht der Stiftung ZQP, zu allen anderen Zeiten die TelefonSeelsorge.`,
     refs: ["pflegetelefon", "zqp-krise", "telefonseelsorge"],
   },
   shockCall: {
@@ -33,8 +33,8 @@ export const SAFETY = {
   },
   medicines: {
     title: "Medikamente und Hitze",
-    body: `Setz nichts eigenmächtig ab, teil und ergänz nichts. Fragen klärt die Praxis oder Apotheke. Falsch oder zu viel genommen: gleich beim Giftnotruf der Region anrufen, bei Bewusstlosigkeit ${R.notruf}. An heißen Tagen frag täglich nach, ob genug getrunken wird. Bei Zeichen eines Hitzschlags wie Verwirrtheit: ${R.notruf}.`,
-    refs: ["bvl-giftnotruf", "gb-hitze"],
+    body: `Setz nichts eigenmächtig ab, teil und ergänz nichts. Fragen klärt die Praxis oder Apotheke. Falsch oder zu viel genommen: gleich beim Giftnotruf der Region anrufen. Bei Lebensgefahr, etwa Bewusstlosigkeit oder Atemnot, sofort ${R.notruf}. An heißen Tagen frag täglich nach, ob genug getrunken wird. Überhitzt und verwirrt, benommen oder bewusstlos: Das kann ein Hitzschlag sein. Ruf zuerst die ${R.notruf}, bring die Person in den Schatten und kühl sie mit feuchten Tüchern. Zu trinken gibst du nur, wenn sie ganz wach ist.`,
+    refs: ["bvl-giftnotruf", "gb-notfallnummern", "gb-hitze", "drk-hitzschlag"],
   },
   driving: {
     title: "Autofahren",

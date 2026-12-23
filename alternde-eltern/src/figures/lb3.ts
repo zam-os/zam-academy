@@ -37,7 +37,7 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
     ariaLabel: "Vier Zeilen: Kind, Ehepartner, bevollmächtigte Person, Betreuung",
     parts: [
       { id: "child", label: "Kind", subtitle: "Ohne Vollmacht kein Vertretungsrecht", detail: "Auch das einzige Kind darf nicht von selbst unterschreiben. Das Team soll dich aber anhören, denn du weißt vielleicht, was deine Eltern gewollt hätten." },
-      { id: "spouse", label: "Ehepartner", subtitle: "Nur Gesundheit und nur befristet", detail: `Eheleute und eingetragene Lebenspartner dürfen einander in Gesundheitsfragen bis zu ${R.notvertretungDauer} vertreten. Für das Konto oder einen Heimvertrag reicht das nicht.` },
+      { id: "spouse", label: "Ehepartner", subtitle: "Nur Gesundheit und nur befristet", detail: `Eheleute und eingetragene Lebenspartner dürfen einander in Gesundheitsfragen bis zu ${R.notvertretungDauer} vertreten. Dazu gehören Verträge mit der Klinik und über eilige Reha oder Pflege. Für das Konto oder einen dauerhaften Heimvertrag reicht das nicht.` },
       { id: "proxy", label: "Bevollmächtigte Person", subtitle: "So weit, wie es in der Vollmacht steht", detail: "Die Vollmacht wirkt in den genannten Bereichen. Gefährliche Eingriffe und Maßnahmen, die die Freiheit nehmen, müssen ausdrücklich darin stehen. Für die Bank hilft eine eigene Bankvollmacht." },
       { id: "court", label: "Betreuung", subtitle: "So weit, wie das Gericht sie überträgt", detail: "Das Gericht bestellt eine geeignete Person und legt die Aufgaben fest. Wünsche der betreuten Person zählen dabei. Auch ein Kind kann die Betreuung übernehmen." },
     ],
@@ -69,7 +69,7 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
     parts: [
       { id: "situation", label: "Situation", subtitle: "Wann soll es gelten?", detail: "Gerda schreibt: dauerhaft bewusstlos und nach ärztlicher Einschätzung ohne Aussicht auf Erwachen. Damit ist klar, wann der Text gilt und wann nicht." },
       { id: "treatment", label: "Behandlung", subtitle: "Was soll geschehen oder nicht?", detail: "Gerda schreibt: keine künstliche Beatmung. „Keine Schläuche“ wäre zu ungenau, denn auch eine Infusion oder eine Magensonde läuft durch einen Schlauch." },
-      { id: "match", label: "Beides passt", subtitle: "Der Wille wird umgesetzt", detail: "Stimmen Situation und Behandlung, ist die Verfügung bindend. Die bevollmächtigte Person oder die Betreuung sorgt dafür, dass sie beachtet wird." },
+      { id: "match", label: "Beides passt", subtitle: "Der Wille wird umgesetzt", detail: "Stimmen Situation und Behandlung, ist die Verfügung bindend. Hier heißt das: Gerda wird nicht künstlich beatmet. Die bevollmächtigte Person oder die Betreuung sorgt dafür, dass sie beachtet wird." },
       { id: "miss", label: "Eines passt nicht", subtitle: "Dann wird Gerdas Wille ermittelt", detail: "Nach einer Operation ist die Bewusstlosigkeit vorübergehend. Der Text gilt dafür nicht. Nun zählen andere Wünsche und frühere Äußerungen, und der Text bleibt ein Hinweis." },
     ],
     renderSvg: (sel) => {
@@ -90,8 +90,8 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
         <g ${hotspot("situation-match", 1, sel, "Behandlung: keine künstliche Beatmung")}><rect x="32" y="184" width="278" height="98" rx="10" class="svg-card"/>
         ${badge(54, 207, 2, "b")}<text x="74" y="211.5" class="svg-small-strong">Behandlung</text>${lines(46, 238, ["„… möchte ich nicht künstlich", "beatmet werden.“"], "svg-tiny", "start", 18)}</g>
         ${arrow(330, 118, 378, 84)}${arrow(330, 208, 378, 232)}
-        ${lage(2, 14, "Seit Monaten ohne Bewusstsein", [["Situation: keine Aussicht auf Erwachen", true], ["Behandlung: Beatmung beginnen", true]], "umsetzen")}
-        ${lage(3, 162, "Zwei Tage nach einer Operation", [["Situation: vorübergehend in Narkose", false], ["Behandlung: Beatmung geht weiter", true]], "Gerdas Willen ermitteln")}`,
+        ${lage(2, 14, "Seit Monaten ohne Bewusstsein", [["Situation: keine Aussicht auf Erwachen", true], ["Behandlung: künstliche Beatmung", true]], "Es gilt: nicht beatmen")}
+        ${lage(3, 162, "Zwei Tage nach einer Operation", [["Situation: vorübergehend in Narkose", false], ["Behandlung: künstliche Beatmung", true]], "Gerdas Willen ermitteln")}`,
       );
     },
   },

@@ -28,6 +28,8 @@ export interface Call {
   readonly sentences: readonly CallSentence[];
   /** What gives the call away, or what makes it harmless. */
   readonly sign: string;
+  /** Genuine calls only: sentence from which the learner has heard everything the sign names. */
+  readonly signFrom?: number;
   readonly refs: readonly string[];
 }
 
@@ -61,7 +63,8 @@ export const CALLS: readonly Call[] = [
       say("Sie können auch in Ruhe überlegen und uns zurückrufen."),
       say("Unsere Nummer steht auf Ihrem Medikationsplan."),
     ],
-    sign: "In diesem Anruf drängt niemand, und die Praxis bietet den Rückruf selbst an.",
+    sign: "Niemand drängt, und die Praxis bietet den Rückruf selbst an.",
+    signFrom: 4,
     refs: ["polizei-schockanrufe"],
   },
   {
@@ -106,7 +109,8 @@ export const CALLS: readonly Call[] = [
       say("Kommen Sie einfach in den nächsten Wochen vorbei."),
       say("Oder rufen Sie die Nummer auf Ihrem Kontoauszug an."),
     ],
-    sign: "In diesem Anruf gibt es keine Eile und keine Frage nach Daten. Der Weg führt in die Filiale oder über die bekannte Nummer.",
+    sign: "Niemand drängt oder fragt nach Daten, und der Weg führt in die Filiale oder über die bekannte Nummer.",
+    signFrom: 5,
     refs: ["polizei-phishing"],
   },
   {
@@ -224,8 +228,8 @@ export function evaluateCall(state: CallState) {
   const revealed = chosen && state.heard > 0;
   const solvedNow = isSolved(call, state);
   const tactics = pressureAt(call, state.heard);
-  const hazard = state.after === "rueckruf" || (revealed && when === "late");
-  const statusLevel: "ok" | "caution" | "hazard" = solvedNow ? "ok" : hazard ? "hazard" : "caution";
+  /** Red is kept for the number in the display. Hanging up late is still hanging up. */
+  const statusLevel: "ok" | "caution" | "hazard" = solvedNow ? "ok" : state.after === "rueckruf" ? "hazard" : "caution";
   const first = firstPressure(call);
 
   let summary: string;
@@ -237,6 +241,8 @@ export function evaluateCall(state: CallState) {
   else if (when === "early") summary = "Auflegen ist immer erlaubt. Für die Übung hör noch weiter zu.";
   else summary = call.fraud ? "Rechtzeitig aufgelegt. Der nächste Schritt ist noch nicht vollständig." : "Das war kein Betrugsversuch.";
 
+  /** In a genuine call the sign may lie in a sentence the learner has not heard. */
+  const sign = call.fraud ? call.sign : `${state.heard >= call.signFrom! ? "Für einen echten Anruf spricht" : "Später im Gespräch hättest du gemerkt"}: ${call.sign}`;
   const notes: string[] = [];
   if (revealed) {
     if (when === "early") notes.push(`Auflegen: Bis Satz ${state.heard} fiel noch kein Druckmittel. Wer unsicher ist, legt trotzdem auf.`);
@@ -245,13 +251,12 @@ export function evaluateCall(state: CallState) {
     if (state.after === "rueckruf") notes.push("Danach: Nimm die Nummer aus deinem Telefonbuch, von der Bankkarte oder vom Rezept, nie die aus dem Anruf.");
     else if (when !== "early") {
       if (state.after === "melden") {
-        notes.push(call.fraud ? `Danach: Der eigene Anruf klärt die Lage, und die Polizei erfährt vom Versuch. ${call.sign}` : `Danach: Der eigene Anruf ist richtig. Ein Fall für die Polizei ist es nicht. ${call.sign}`);
+        notes.push(call.fraud ? `Danach: Der eigene Anruf klärt die Lage, und die Polizei erfährt vom Versuch. ${sign}` : `Danach: Der eigene Anruf ist richtig. Ein Fall für die Polizei ist es nicht. ${sign}`);
       } else {
-        notes.push(call.fraud ? `Danach: Der eigene Anruf ist richtig. Weil Druck im Spiel war, melde es auch unter ${R.polizei}. ${call.sign}` : `Danach: So klärst du das Anliegen ohne Risiko. ${call.sign}`);
+        notes.push(call.fraud ? `Danach: Der eigene Anruf ist richtig. Weil Druck im Spiel war, melde es auch unter ${R.polizei}. ${sign}` : `Danach: So klärst du das Anliegen ohne Risiko. ${sign}`);
       }
     }
   }
-  if (rule) notes.push(`Regel: ${rule.text}`);
 
   const has = (fraud: boolean): boolean => CALLS.filter((c) => c.fraud === fraud).every((c) => state.solved.includes(c.id));
   return {
@@ -262,9 +267,11 @@ export function evaluateCall(state: CallState) {
     solvedNow,
     rule,
     statusLevel,
-    pill: solvedNow ? "gelöst" : when === "open" ? "es klingelt" : !chosen ? "aufgelegt" : statusLevel === "hazard" ? "gefährlich" : "noch nicht",
+    pill: solvedNow ? "gelöst" : when === "open" ? "es klingelt" : !chosen ? "aufgelegt" : statusLevel === "hazard" ? "gefährlich" : when === "late" ? "spät" : "noch nicht",
     summary,
     notes,
+    /** The rule is a task of its own, so its verdict never sits in the box of the call. */
+    side: rule ? { level: rule.verdict === "right" ? ("ok" as const) : rule.verdict, text: `Rückrufregel: ${rule.text}` } : null,
     goals: [
       { id: "betrug", label: "Alle vier Betrugsversuche rechtzeitig beendet und gemeldet", done: has(true) },
       { id: "echt", label: "Beide echten Anrufe geprüft, ohne sie als Betrug abzustempeln", done: has(false) },

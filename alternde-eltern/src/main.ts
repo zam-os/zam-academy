@@ -261,7 +261,7 @@ function renderPath(): string {
     }).join("")}</div>
     <aside class="notice">
       <strong>${svgIcon("shield", 15)} Hilfe, wenn es ernst ist</strong>
-      <p class="small">Neun Hinweise, die in jeder Lektion gelten. Alle Nummern stehen auch unter „Nachschlagen“.</p>
+      <p class="small">Neun Hinweise für den Ernstfall. Über jeder Lektion stehen die, die zu ihr passen. Alle Nummern stehen auch unter „Nachschlagen“.</p>
       <div class="safety-grid">${safetyHtml(ALL_SAFETY)}</div>
     </aside>
     <aside class="notice" style="margin-top:16px">
@@ -497,7 +497,7 @@ function renderLesson(): string {
     <details class="panel">
       <summary><strong>Quellen zu dieser Lektion</strong></summary>
       <ul class="source-list">${sourceIds.map(sourceItem).join("")}</ul>
-      <p class="small">Stand der Quellenprüfung: ${dateText(EDITORIAL_DATE)}. Studien ohne Link sind mit ihrer DOI genannt, weil es keine frei lesbare Seite gab, die wir prüfen konnten. Alle Fallgeschichten mit Alex, Sam, Kim, Toni, Renate und ihren Angehörigen sind erfunden.</p>
+      <p class="small">Stand der Quellenprüfung: ${dateText(EDITORIAL_DATE)}. Studien ohne Link sind mit ihrer DOI genannt, weil wir keine Seite dazu automatisch prüfen konnten. Alle Fallgeschichten mit Alex, Sam, Kim, Toni, Renate und ihren Angehörigen sind erfunden.</p>
     </details>
 
     <nav class="lesson-nav" aria-label="Lektionsnavigation">

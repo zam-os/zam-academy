@@ -317,7 +317,6 @@ export function evaluateSign(state: SignState) {
               .filter((s) => !s.observation)
               .map((s) => `Satz ${nrOf(s)}: ${s.feedback}`)
               .join(" ");
-  if (sheetNote) notes.push(`Bogen: ${sheetNote}`);
 
   return {
     scene,
@@ -328,6 +327,8 @@ export function evaluateSign(state: SignState) {
     pill: solvedNow ? "gelöst" : tempoRight === null && !way ? "noch offen" : statusLevel === "hazard" ? "zu langsam" : "noch nicht",
     summary,
     notes,
+    /** The sheet is a task of its own, so its verdict never sits in the box of the case. */
+    side: sheetNote ? { level: sheetDone ? ("ok" as const) : ("caution" as const), text: `Bogen: ${sheetNote}` } : null,
     sheet: { count: picked.length, done: sheetDone, checked: picked.length === 2 },
     goals: [
       { id: "notfaelle", label: "Alle vier Notfälle erkannt", done: solvedBy(state, "sofort").every(Boolean) },

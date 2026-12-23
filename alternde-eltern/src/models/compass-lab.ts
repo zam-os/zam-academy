@@ -228,9 +228,15 @@ const OPEN = { capable: "unselected", urgent: "unselected", proxy: "unselected",
 
 export const COMPASS_INITIAL: CompassState = { caseId: COMPASS_CASES[0]!.id, ...OPEN, solved: [] };
 
-/** Switches set against the text of the case, as far as they matter for it. */
+/** Switches the case needs and the learner still reads: below the learner's own first "ja" none counts any more. */
+function readSwitches(scene: CompassCase, state: CompassState): readonly SwitchId[] {
+  const settled = SWITCHES.findIndex((s) => state[s.id] === "ja");
+  return relevantSwitches(scene.facts).filter((id) => settled < 0 || SWITCHES.findIndex((s) => s.id === id) <= settled);
+}
+
+/** Switches set against the text of the case. There is never more than one: a wrong "ja" ends the reading. */
 function wrongSwitches(scene: CompassCase, state: CompassState): readonly SwitchId[] {
-  return relevantSwitches(scene.facts).filter((id) => state[id] !== "unselected" && state[id] !== scene.facts[id]);
+  return readSwitches(scene, state).filter((id) => state[id] !== "unselected" && state[id] !== scene.facts[id]);
 }
 
 function isSolved(scene: CompassCase, state: CompassState): boolean {
@@ -262,10 +268,7 @@ export function evaluateCompass(state: CompassState) {
   let summary: string;
   if (untouched) summary = "Stell die Weichen von oben nach unten. Die Nadel folgt dir.";
   else if (solvedNow) summary = `Lage ${scene.nr} ist gelöst.`;
-  else if (wrongIds.length) {
-    const numbers = wrongIds.map((id) => SWITCHES.findIndex((s) => s.id === id) + 1).join(" und ");
-    summary = wrongIds.length > 1 ? `Die Weichen ${numbers} passen nicht zum Text.` : `Weiche ${numbers} passt nicht zum Text.`;
-  }
+  else if (wrongIds.length) summary = `Weiche ${SWITCHES.findIndex((s) => s.id === wrongIds[0]) + 1} passt nicht zum Text.`;
   else if (!authority) summary = "Bis hierher stimmt es. Stell die nächste Weiche.";
   else if (!followUp) summary = `Die Nadel stimmt: ${name}. Was gilt hier außerdem?`;
   else summary = "Die Nadel stimmt, der zweite Satz noch nicht.";
@@ -285,7 +288,7 @@ export function evaluateCompass(state: CompassState) {
     needleRight,
     wrongIds,
     /** Switches that matter in this case and match its text. */
-    rightIds: relevantSwitches(scene.facts).filter((id) => state[id] === scene.facts[id]),
+    rightIds: readSwitches(scene, state).filter((id) => state[id] === scene.facts[id]),
     followUp,
     solvedNow,
     statusLevel: (solvedNow ? "ok" : "caution") as "ok" | "caution" | "hazard",

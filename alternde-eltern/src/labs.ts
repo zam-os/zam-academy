@@ -122,10 +122,12 @@ const STATUS_FILL: Record<Level, string> = {
 };
 
 /** Content for a persistent `role="status"` slot; screen readers announce changes inside it. */
-function statusHtml(level: Level, summary: string, notes: readonly string[]): string {
-  const css = level === "ok" ? "lab-ok" : level === "hazard" ? "lab-issues" : "lab-caution";
+const STATUS_CSS: Readonly<Record<Level, string>> = { ok: "lab-ok", caution: "lab-caution", hazard: "lab-issues" };
+
+/** Verdict on the case and, in a box with its own colour, on the side task of the lab. */
+function statusHtml(level: Level, summary: string, notes: readonly string[], side: { readonly level: Level; readonly text: string } | null = null): string {
   const list = notes.length ? `<ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "";
-  return `<div class="${css}"><strong>${esc(summary)}</strong>${list}</div>`;
+  return `<div class="${STATUS_CSS[level]}"><strong>${esc(summary)}</strong>${list}</div>${side ? `<div class="${STATUS_CSS[side.level]}" data-side>${esc(side.text)}</div>` : ""}`;
 }
 
 /** Same values as in the SVG, shown as text on narrow screens where the SVG labels get tiny. */
@@ -283,7 +285,7 @@ function signSlots(state: SignState, reached: Set<string>): LiveSlots {
   return {
     svg: signSvg(state),
     scene: `<p style="margin:0"><strong>Fall ${ev.scene.nr}, ${esc(ev.scene.place)}:</strong> ${esc(ev.scene.text)}</p>`,
-    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes, ev.side),
     basis: basisHtml(ev.scene.refs, ev.way !== null),
     goals: goalsHtml(ev.goals, reached),
   };
@@ -365,7 +367,7 @@ function compassSvg(state: CompassState): string {
   return (
     svgFrame(
       398,
-      `Lage ${ev.scene.nr}, ${ev.scene.title}. Die Nadel zeigt auf: ${name}. Außerdem: ${follow?.label ?? "noch offen"} ${ev.pill}. Gelöst: ${state.solved.length} von ${COMPASS_CASES.length}`,
+      `Lage ${ev.scene.nr}, ${ev.scene.title}. Die Nadel zeigt auf: ${name}. Außerdem: ${follow?.label ?? "noch offen."} ${ev.pill}. Gelöst: ${state.solved.length} von ${COMPASS_CASES.length}`,
       `${svgHead(`Lage ${ev.scene.nr}: ${ev.scene.title}`, ev.pill, ev.statusLevel)}
       ${switches}
       ${targets}
@@ -507,7 +509,7 @@ function callSvg(state: CallState): string {
 function scriptHtml(state: CallState): string {
   const ev = evaluateCall(state);
   if (!state.heard) return `<p style="margin:0"><strong>Anruf ${ev.call.nr}:</strong> ${esc(ev.call.title)}. Das Telefon klingelt.</p>`;
-  const names = (ids: readonly string[]): string => TACTICS.filter((t) => ids.includes(t.id)).map((t) => t.label).join(", ");
+  const names = (ids: readonly string[]): string => TACTICS.filter((t) => ids.includes(t.id)).map((t) => t.label).join(" · ");
   return `<p style="margin:0"><strong>Anruf ${ev.call.nr}, bis hierher gehört:</strong></p><ol class="lab-script">${ev.call.sentences
     .slice(0, state.heard)
     .map((s) => `<li>„${esc(s.text)}“${ev.revealed && s.tactics.length ? ` <strong>${esc(names(s.tactics))}</strong>` : ""}</li>`)
@@ -520,7 +522,7 @@ function callSlots(state: CallState, reached: Set<string>): LiveSlots {
     svg: callSvg(state),
     script: scriptHtml(state),
     heard: esc(heardText(state.heard)),
-    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes, ev.side),
     basis: basisHtml(ev.call.refs, ev.revealed),
     goals: goalsHtml(ev.goals, reached),
   };

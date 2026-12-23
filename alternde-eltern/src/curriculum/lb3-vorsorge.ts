@@ -28,10 +28,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Für Ehepaare gibt es eine Ausnahme, die Notvertretung. Eheleute und eingetragene Lebenspartner dürfen einander vertreten, wenn einer von ihnen wegen Bewusstlosigkeit oder Krankheit nicht über die eigene Behandlung entscheiden kann. Das gilt nur für Gesundheitsfragen und höchstens ${R.notvertretungDauer}. Es gilt nicht bei Trennung, bei bekannter Ablehnung oder wenn für diese Fragen schon eine Vollmacht oder Betreuung besteht. Für Konto, Mietvertrag und Post hilft es nicht.`,
+        text: `Für Ehepaare gibt es eine Ausnahme, die Notvertretung. Eheleute und eingetragene Lebenspartner dürfen einander vertreten, wenn einer von ihnen wegen Bewusstlosigkeit oder Krankheit nicht über die eigene Behandlung entscheiden kann. Das gilt nur für Gesundheitsfragen, auch für den Vertrag mit der Klinik oder über eine eilige Reha, und höchstens ${R.notvertretungDauer}. Es gilt nicht bei Trennung, bei bekannter Ablehnung oder wenn für diese Fragen schon eine Vollmacht oder Betreuung besteht. Für Konto, Mietvertrag und Post hilft es nicht.`,
         claims: [
           {
-            statement: `Die Notvertretung unter Eheleuten umfasst Gesundheitsfragen und endet spätestens ${R.notvertretungDauer} nach dem ärztlich bestätigten Beginn.`,
+            statement: `Die Notvertretung unter Eheleuten umfasst Gesundheitsfragen samt Behandlungsverträgen und eiligen Maßnahmen der Reha und Pflege. Sie endet spätestens ${R.notvertretungDauer} nach dem ärztlich bestätigten Beginn.`,
             kind: "law",
             refs: ["bgb-1358", "bmjv-notvertretung"],
           },
@@ -58,12 +58,22 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Beglaubigt werden muss eine Vollmacht meistens nicht. Eine öffentliche Beglaubigung räumt aber Zweifel an der Unterschrift aus. Die Betreuungsbehörde nimmt dafür nach Bundesrecht ${R.beglaubigung}, die Länder können davon abweichen. Für manche Geschäfte, etwa ein Darlehen, braucht es ein Notariat. Wichtiger als der Stempel ist das Vertrauen: Eine Vollmacht lässt sich missbrauchen. Wer mehrere Kinder hat, spricht am besten mit allen darüber, wer was übernimmt.`,
+        text: `Meistens genügt die Unterschrift. Soll die Vollmacht auch für ein Haus oder ein Grundstück gelten, muss sie öffentlich beglaubigt sein. Auch sonst räumt eine Beglaubigung Zweifel an der Unterschrift aus. Die Betreuungsbehörde nimmt dafür nach Bundesrecht ${R.beglaubigung}, die Länder können davon abweichen. Für ein Darlehen braucht es praktisch ein Notariat. Wichtiger als der Stempel ist das Vertrauen: Eine Vollmacht lässt sich missbrauchen. Wer mehrere Kinder hat, spricht am besten mit allen darüber, wer was übernimmt.`,
         claims: [
           {
             statement: `Die Betreuungsbehörde darf Unterschriften unter Vorsorgevollmachten und Betreuungsverfügungen öffentlich beglaubigen. Je Beglaubigung fallen ${R.beglaubigung} an, sofern das Land nichts anderes regelt.`,
             kind: "law",
             refs: ["btog-7"],
+          },
+          {
+            statement: "Für Eintragungen im Grundbuch müssen Erklärungen in öffentlicher oder öffentlich beglaubigter Form nachgewiesen werden. Das gilt auch für die Vollmacht.",
+            kind: "law",
+            refs: ["gbo-29", "vz-vollmacht"],
+          },
+          {
+            statement: "Eine Vollmacht für ein Verbraucherdarlehen muss bereits die Angaben des Vertrags enthalten, es sei denn, sie ist notariell beurkundet.",
+            kind: "law",
+            refs: ["bgb-492", "vz-vollmacht"],
           },
           {
             statement: "Eine Vollmacht setzt volles Vertrauen voraus, denn sie kann missbraucht werden.",
@@ -167,7 +177,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Was gehört in eine Vollmacht hinein?",
         ],
         model:
-          "Toni darf ohne Vollmacht nicht für die Eltern entscheiden. Ayşe und Mehmet dürfen einander vertreten, aber nur in Gesundheitsfragen und nur befristet. Behandelt wird im Notfall trotzdem sofort. Danach fehlt aber jemand, der den Reha-Vertrag, das Konto oder die Wohnung regeln darf. Toni kann vorschlagen, dass beide je eine Vollmacht schreiben, solange sie es selbst können, die Bereiche genau nennen und mit der Bank eine Bankvollmacht klären.",
+          "Toni darf ohne Vollmacht nicht für die Eltern entscheiden. Ayşe und Mehmet dürfen einander vertreten, aber nur in Gesundheitsfragen und nur befristet. Behandelt wird im Notfall trotzdem sofort. Danach fehlt aber jemand, der das Konto, die Wohnung oder einen Heimvertrag regeln darf. Toni kann vorschlagen, dass beide je eine Vollmacht schreiben, solange sie es selbst können, die Bereiche genau nennen und mit der Bank eine Bankvollmacht klären.",
         criteria: [
           "Du sagst klar, dass Kinder kein automatisches Vertretungsrecht haben.",
           "Du nennst eine Grenze der Notvertretung unter Eheleuten.",
@@ -389,10 +399,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Das wichtigste Blatt ist der Medikationsplan. Gesetzlich Versicherte, die mindestens ${R.medikationsplan} verordnete Medikamente gleichzeitig nehmen, haben Anspruch darauf. Hinein gehört auch, was ohne Rezept gekauft wurde, vom Schmerzmittel bis zum Johanniskraut. Die Praxis hält ihn aktuell, die Apotheke ergänzt ihn auf Wunsch. Prüf das Datum: Ein alter Plan führt in die Irre.`,
+        text: `Das wichtigste Blatt ist der Medikationsplan. Gesetzlich Versicherte haben Anspruch darauf, wenn sie mindestens ${R.medikationsplan} verordnete Medikamente, die im ganzen Körper wirken, gleichzeitig nehmen, und das mindestens ${R.medikationsplanDauer} lang. Hinein gehört auch, was ohne Rezept gekauft wurde, vom Schmerzmittel bis zum Johanniskraut. Die Praxis hält ihn aktuell, die Apotheke ergänzt ihn auf Wunsch. Prüf das Datum: Ein alter Plan führt in die Irre.`,
         claims: [
           {
-            statement: `Wer mindestens ${R.medikationsplan} verordnete Arzneimittel gleichzeitig anwendet, hat Anspruch auf einen Medikationsplan. Auch Mittel ohne Verordnung gehören hinein.`,
+            statement: `Wer mindestens ${R.medikationsplan} verordnete, im ganzen Körper wirkende Arzneimittel gleichzeitig und mindestens ${R.medikationsplanDauer} lang anwendet, hat Anspruch auf einen Medikationsplan. Auch Mittel ohne Verordnung gehören hinein.`,
             kind: "law",
             refs: ["sgb5-31a", "kbv-medikationsplan"],
           },
@@ -621,7 +631,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Ist es doch passiert, zählt Tempo, nicht Schuld: sofort die ${R.polizei} und die Bank anrufen, Karten und Onlinebanking über ${R.sperrnotruf} sperren, Anzeige erstatten. Mach deinen Eltern keine Vorwürfe. Die Täter üben das jeden Tag. In US-Studien wurde rund eine von 18 älteren Personen im Jahr Opfer von Finanzbetrug. Wer sich schämt, erzählt beim nächsten Mal nichts mehr.`,
+        text: `Ist es doch passiert, zählt Tempo, nicht Schuld: sofort die ${R.polizei} und die Bank anrufen, Karten und Onlinebanking über ${R.sperrnotruf} sperren, Anzeige erstatten. Mach deinen Eltern keine Vorwürfe. Die Täter üben das jeden Tag. In US-Studien traf Finanzbetrug im Jahr rund eine von 18 älteren Personen, die geistig fit sind und zu Hause leben. Wer sich schämt, erzählt beim nächsten Mal nichts mehr.`,
         claims: [
           {
             statement: `Unter ${R.sperrnotruf} lassen sich Karten und Onlinebanking rund um die Uhr sperren.`,
@@ -629,7 +639,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
             refs: ["sperr-notruf"],
           },
           {
-            statement: "In US-Studien wurde im Jahr rund eine von 18 älteren Personen Opfer von Finanzbetrug.",
+            statement: "In US-Studien wurde im Jahr rund eine von 18 geistig gesunden, zu Hause lebenden älteren Personen Opfer von Finanzbetrug.",
             kind: "association",
             refs: ["burnes-2017"],
           },

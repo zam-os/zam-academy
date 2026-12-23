@@ -116,7 +116,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     expect(tabA.save(stateA, key)).toMatchObject({ persistent: true, staleReset: false });
     expect(completion(stateA).completed).toBe(1);
 
-    // 2. Tab B loads (sees 1/16) and replaces Draft X with a new unassessed Draft Y (≥ 20 chars)
+    // 2. Tab B loads (sees 1/8) and replaces Draft X with a new unassessed Draft Y (≥ 20 chars)
     const stateB = tabB.load().progress;
     expect(completion(stateB).completed).toBe(1);
     stateB.drafts[key] = "Komplett neue, noch nicht selbst eingeschätzte Antwort aus Tab B.";
@@ -130,7 +130,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
     stateA.level = 2;
     expect(tabA.save(stateA)).toMatchObject({ persistent: true, staleReset: false });
 
-    // 4. Both tabs reload: Draft Y MUST remain and completion MUST stay 0/16!
+    // 4. Both tabs reload: Draft Y MUST remain and completion MUST stay 0/8!
     const reloaded = createProgressStore(() => shared).load().progress;
     expect(reloaded.drafts[key]).toBe(
       "Komplett neue, noch nicht selbst eingeschätzte Antwort aus Tab B.",
@@ -140,9 +140,9 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
   });
 
   it("merges shared progress from another tab without overriding active lesson, level or a newer draft", () => {
-    const helpId = "sicher-beginnen-warnzeichen";
-    const startId = "bewegungswoche";
-    const startDraft = "Abgeschlossener Text aus Tab B zur Bewegungs-Lektion.";
+    const helpId = "ploetzlich-verwirrt-notfall";
+    const startId = "veraenderungen-beobachten";
+    const startDraft = "Abgeschlossener Text aus Tab B zur Beobachtungs-Lektion.";
     const local = {
       ...freshProgress(),
       activeLessonId: helpId,
@@ -209,7 +209,7 @@ describe("two-tab privacy reset isolation, failed reset & draft-bound self-asses
       },
     };
   }
-  const draftKey = writingKey("bewegungswoche", 1);
+  const draftKey = writingKey("veraenderungen-beobachten", 1);
   const textA = "Text A aus dem ersten Tab, lang genug für den Vergleich.";
   const textB = "Text B aus dem zweiten Tab, später geschrieben als Text A.";
 

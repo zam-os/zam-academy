@@ -40,6 +40,8 @@ export const ANGABEN = {
   beglaubigung: angabe("10 Euro", "btog-7"),
   /** § 31a SGB V: number of prescribed medicines from which a Medikationsplan is due. */
   medikationsplan: angabe("drei", "sgb5-31a"),
+  /** Agreement under § 31a Abs. 1 Satz 2 SGB V: shortest time these medicines have to be taken. */
+  medikationsplanDauer: angabe("28 Tage", "kbv-medikationsplan"),
 } as const satisfies Readonly<Record<string, Angabe>>;
 
 export type AngabeKey = keyof typeof ANGABEN;

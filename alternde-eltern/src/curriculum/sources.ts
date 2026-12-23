@@ -399,6 +399,20 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesetze-im-internet.de/btog/__7.html",
   },
   {
+    id: "gbo-29",
+    short: "§ 29 GBO",
+    label:
+      "§ 29 GBO (Grundbuchordnung)",
+    url: "https://www.gesetze-im-internet.de/gbo/__29.html",
+  },
+  {
+    id: "bgb-492",
+    short: "§ 492 BGB",
+    label:
+      "§ 492 BGB: Form, Vertragsinhalt und Vertragsschluss",
+    url: "https://www.gesetze-im-internet.de/bgb/__492.html",
+  },
+  {
     id: "sgb5-31a",
     short: "§ 31a SGB V",
     label:
@@ -595,6 +609,13 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://gesund.bund.de/hitze-pflegebeduerftigkeit",
   },
   {
+    id: "drk-hitzschlag",
+    short: "DRK: Hitzschlag",
+    label:
+      "Deutsches Rotes Kreuz: Hitzschlag - was tun?",
+    url: "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+  },
+  {
     id: "dalzg-autofahren",
     short: "DAlzG: Autofahren",
     label:
@@ -609,7 +630,7 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     id: "shalowitz-2006",
     short: "Shalowitz 2006",
     label:
-      "Shalowitz, D. I. et al. (2006): The accuracy of surrogate decision makers: a systematic review. Archives of Internal Medicine 166(5), 493–497. DOI 10.1001/archinte.166.5.493",
+      "Shalowitz, D. I. et al. (2006): The accuracy of surrogate decision makers: a systematic review. Archives of Internal Medicine 166(5), 493–497. DOI 10.1001/archinte.166.5.493. Zusammenfassung bei PubMed unter der Nummer 16534034",
   },
 ];
 

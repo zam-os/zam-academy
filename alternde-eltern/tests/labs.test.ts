@@ -124,9 +124,13 @@ describe("Hauptlabor 1: Zeichen-Lotse", () => {
       if (right) solved++;
       expect(ev.sheet.done, ids.join()).toBe(right);
       expect(doneGoals(ev.goals)).toEqual(right ? ["bogen"] : []);
-      expect(ev.notes).toHaveLength(ids.length ? 1 : 0);
+      expect([ev.notes, ev.side?.level], ids.join()).toEqual([[], !ids.length ? undefined : right ? "ok" : "caution"]);
     }
     expect(solved).toBe(1);
+    // A solved case does not colour a wrong sheet green.
+    const html = labWith("sign-guide", { sign: { ...SIGN_INITIAL, sceneId: "ayse-arm", tempo: "schnell", way: "sofort", picked: ["s1", "s3"] } });
+    expect(html).toMatch(/<div class="lab-ok"><strong>Fall \d+ ist gelöst\.<\/strong>/);
+    expect(html).toMatch(/<div class="lab-caution" data-side>Bogen: Satz 1: /);
     // Ticking and unticking leaves nothing behind; a new case keeps the ticks.
     const once = changeSign(SIGN_INITIAL, "satz-s2", "ja");
     expect(changeSign(once, "satz-s2", "nein").picked).toEqual([]);
@@ -164,6 +168,7 @@ describe("Hauptlabor 2: Vorsorge-Kompass", () => {
     const ev = evaluateCompass(COMPASS_INITIAL);
     expect([ev.authority, ev.pill, ev.notes, doneGoals(ev.goals)]).toEqual([null, "noch offen", [], []]);
     const html = labHtml("care-compass", initialLabStates());
+    expect(html).toContain("Außerdem: noch offen. noch offen. Gelöst: 0 von 8");
     expect(html).toContain('data-needle="open"');
     expect(html).not.toMatch(/data-on="true"|type="radio"[^>]* checked/);
     expect(html).toContain("Die Belege erscheinen, sobald du entschieden hast.");
@@ -234,8 +239,28 @@ describe("Hauptlabor 2: Vorsorge-Kompass", () => {
         expect(ev.notes[0]).toContain(c.why[s.id]!);
       }
     }
-    const two = evaluateCompass(compass("walter-reha", { capable: "nein", urgent: "ja", proxy: "ja" }));
-    expect(two.summary).toMatch(/^Die Weichen 2 und 3 passen nicht zum Text\.$/);
+  });
+
+  it("never judges a switch it shows as no longer needed, in all 648 settings", () => {
+    let count = 0;
+    for (const c of COMPASS_CASES) {
+      for (const capable of VALUES) for (const urgent of VALUES) for (const proxy of VALUES) for (const spouse of VALUES) {
+        count++;
+        const state = compass(c.id, { capable, urgent, proxy, spouse });
+        const ev = evaluateCompass(state);
+        const at = [c.id, capable, urgent, proxy, spouse].join();
+        const settled = SWITCHES.findIndex((s) => state[s.id] === "ja");
+        const below = settled < 0 ? [] : SWITCHES.slice(settled + 1).map((s) => s.id);
+        expect(ev.wrongIds.length, at).toBeLessThanOrEqual(1);
+        expect([...ev.wrongIds, ...ev.rightIds].filter((id) => below.includes(id)), at).toEqual([]);
+        for (const id of below) expect(ev.notes.join(), at).not.toContain(`Weiche ${SWITCHES.findIndex((s) => s.id === id) + 1}:`);
+        // The needle is green exactly when it points to the right box for the right reason.
+        const tone = !ev.authority ? "--muted" : ev.needleRight ? "--success" : ev.wrongIds.length ? "--warn" : "--accent";
+        expect(labWith("care-compass", { compass: state }), at).toContain(`-7L-22 0L0 7Z" fill="var(${tone})"`);
+        expect(ev.needleRight, at).toBe(ev.authority === decide(c.facts) && !ev.wrongIds.length);
+      }
+    }
+    expect(count).toBe(648);
   });
 
   it("marks a switch as right only where it matters and matches the text", () => {
@@ -303,6 +328,11 @@ describe("Hauptlabor 3: Anruf-Prüfstand", () => {
 
   it("has four frauds with all four means of pressure or a grab for data, and two genuine calls without any", () => {
     expect(CALLS.filter((c) => !c.fraud).map((c) => c.id)).toEqual(["praxis", "karte"]);
+    // The sentence that completes the sign of a genuine call.
+    expect(CALLS.filter((c) => c.signFrom).map((c) => [c.id, c.sentences[c.signFrom! - 1]!.text])).toEqual([
+      ["praxis", "Sie können auch in Ruhe überlegen und uns zurückrufen."],
+      ["karte", "Oder rufen Sie die Nummer auf Ihrem Kontoauszug an."],
+    ]);
     for (const c of CALLS) {
       expect(c.sentences, c.id).toHaveLength(SENTENCE_COUNT);
       const all = pressureAt(c, SENTENCE_COUNT);
@@ -333,6 +363,11 @@ describe("Hauptlabor 3: Anruf-Prüfstand", () => {
           expect(timing(c, heard) === "right", at).toBe(inTime);
           // The number in the display is never accepted.
           if (a.id === "rueckruf") expect([ev.solvedNow, ev.statusLevel], at).toEqual([false, "hazard"]);
+          // Red is kept for that number: hanging up late is late, not dangerous.
+          else expect(ev.statusLevel, at).not.toBe("hazard");
+          if (timing(c, heard) === "late" && a.id !== "rueckruf") expect(ev.pill, at).toBe("spät");
+          // Nothing the learner has not heard is told as if they had.
+          if (!c.fraud && heard > 0 && a.id !== "rueckruf") expect(ev.notes.join("\n").includes("Später im Gespräch hättest du gemerkt"), at).toBe(heard < c.signFrom!);
           if (!c.fraud && heard > 0) expect(plain(labWith("call-bench", { call: state })), at).not.toMatch(/Spät aufgelegt|gefährlich(?! )/);
           if (heard && a.id !== "rueckruf" && timing(c, heard) === "early") expect(ev.summary, at).toMatch(/^Auflegen ist immer erlaubt/);
         }
@@ -368,7 +403,12 @@ describe("Hauptlabor 3: Anruf-Prüfstand", () => {
       const html = labWith("call-bench", { call: state });
       expect(html).toContain(esc(r.verdict === "right" ? "✓ vollständig" : r.gap));
       expect(html).toContain(esc(r.text));
+      // The verdict on the rule keeps its own colour, also next to a solved call.
+      const next = labWith("call-bench", { call: { ...solve(CALL_INITIAL, "unfall"), rule: r.id } });
+      expect(next).toContain('<div class="lab-ok"><strong>Anruf 1 ist gelöst.</strong>');
+      expect(next).toContain(`<div class="${{ right: "lab-ok", caution: "lab-caution", hazard: "lab-issues" }[r.verdict]}" data-side>Rückrufregel: ${esc(r.text)}</div>`);
     }
+    expect(labWith("call-bench", { call: call("unfall", 3, "melden") })).toContain("<strong>Eile · Geld, Schmuck, Daten</strong>");
     expect(new Set(RULES.map((r) => r.gap)).size).toBe(4);
   });
 

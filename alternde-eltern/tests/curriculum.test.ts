@@ -231,11 +231,11 @@ describe("safety and honesty of the content", () => {
     expect(ALL_SAFETY).toHaveLength(9);
     const [sudden, head, weary, losing, call, medicines, driving, restraint, onCall] = ALL_SAFETY.map((n) => `${n.title}\n${n.body}`) as [string, string, string, string, string, string, string, string, string];
     expectInOrder(sudden, ["verwirrt, teilnahmslos oder nicht weckbar: 112", "einseitiger Schwäche", "Mundwinkel", "auch, wenn es wieder vergeht", "prüf die Atmung", "Leitstelle", "bleib bei ihr", "Uhrzeit", "Medikamentenliste"]);
-    expectInOrder(head, ["Kopf", "112 bei Bewusstlosigkeit", "auch kurzer", "Erbrechen", "Benommenheit", "Krampfanfall", "Blutverdünner", "gleich ärztlichen Rat", "116 117", "24 Stunden"]);
+    expectInOrder(head, ["Kopf", "112 bei Bewusstlosigkeit", "auch kurzer", "Gedächtnislücken", "Erbrechen", "Benommenheit", "ungewohntem Verhalten", "Pupillen", "Krampfanfall", "Ohr oder Nase", "blutenden Kopfwunde", "Blutverdünner", "gleich ärztlichen Rat", "116 117", "24 Stunden"]);
     expectInOrder(weary, ["Nimm es ernst", "frag ruhig nach", "unsicher bist: 112", "nicht allein", "Termin", "116 117", "0800 1110111", "0800 1110222", "116 123", "dir selbst"]);
-    expectInOrder(losing, ["Verlass kurz den Raum, wenn die Person allein sein kann", "auf Abstand", "auch du selbst: 112 oder 110", "030 20 17 91 31", "Montag bis Donnerstag", "TelefonSeelsorge"]);
+    expectInOrder(losing, ["Verlass kurz den Raum, wenn die Person allein sein kann", "auf Abstand", "auch du selbst: 112 oder 110", "030 20 17 91 31", "Montag bis Donnerstag", "zu allen anderen Zeiten die TelefonSeelsorge"]);
     expectInOrder(call, ["auflegen", "bekannten Nummer", "übergib nie Geld", "110", "sofort die 110 und die Bank", "116 116"]);
-    expectInOrder(medicines, ["nichts eigenmächtig ab", "Praxis oder Apotheke", "Giftnotruf", "Bewusstlosigkeit 112", "Verwirrtheit: 112"]);
+    expectInOrder(medicines, ["nichts eigenmächtig ab", "Praxis oder Apotheke", "Giftnotruf", "Bei Lebensgefahr", "sofort 112", "Hitzschlag", "zuerst die 112", "in den Schatten", "feuchten Tüchern", "ganz wach"]);
     expectInOrder(driving, ["ärztlich klären", "Ab mittelschwerer Demenz", "110"]);
     expectInOrder(restraint, ["keine Notlösung", "In Klinik und Heim", "Gericht", "Zu Hause", "Hilfe holen"]);
     expectInOrder(onCall, ["Nicht lebensbedrohlich", "116 117", "unsicher", "112"]);
@@ -282,12 +282,22 @@ describe("safety and honesty of the content", () => {
   it("keeps phone numbers, amounts and periods in one dated table", () => {
     const files = import.meta.glob("../src/**/*.ts", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
     expect(Object.keys(files).length).toBeGreaterThan(20);
+    const known: Record<string, string[]> = {};
     for (const [name, text] of Object.entries(files)) {
       if (name.endsWith("/rechtsstand.ts")) continue;
       expect(text, name).not.toMatch(/\b11[02]\b/);
       expect(text, name).not.toMatch(/116[\s ](?:1\d\d|0)|&nbsp;11\d|0800|030[\s ]?20|0180/);
       expect(text, name).not.toMatch(/sechs (?:Monate|Wochen)|\d+(?:[\s ]|&nbsp;)?(?:Euro|€) (?:je|pro)|\b10 Euro\b|mindestens drei\b/);
+      const spans = [...text.matchAll(/(?<![\wäöü])((?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|\d+)(?:[\s ]|&nbsp;)(?:Monaten?|Wochen|Tagen?))(?![\wäöü])/g)].map((m) => m[1]!);
+      if (spans.length) known[name.split("/").pop()!] = [...new Set(spans)].sort();
     }
+    // Every other span in days, weeks or months is known by place: none of these is a legal period.
+    expect(known).toEqual({
+      "lb1-erkennen.ts": ["acht Wochen", "drei Monaten"],
+      "lb1.ts": ["zwei Wochen"],
+      "lb3-vorsorge.ts": ["vier Wochen", "zwei Tage", "zwei Tagen"],
+      "sign-lab.ts": ["acht Wochen", "fünf Wochen", "vier Wochen", "zwei Tagen", "zwei Wochen"],
+    });
     const linked = new Set(SOURCES.map((s) => s.id));
     for (const [key, a] of Object.entries(ANGABEN)) {
       expect(a.wert.length, key).toBeGreaterThan(1);
@@ -309,7 +319,7 @@ describe("safety and honesty of the content", () => {
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
     for (const id of ["kusoro-2025", "quinn-2021", "simpson-2019", "nakou-2025", "shalowitz-2006", "burnes-2017"]) expect(kindsOf(id), id).toEqual(["association"]);
     for (const id of ["burton-2021", "ferguson-2026", "lin-2023", "detering-2010", "goetze-2025", "scheibe-2014"]) expect(kindsOf(id), id).toEqual(["experiment"]);
-    const isLaw = (id: string) => /^(bgb|lpartg|btog|stgb|sgb5)-/.test(id);
+    const isLaw = (id: string) => /^(bgb|gbo|lpartg|btog|stgb|sgb5)-/.test(id);
     for (const c of claims) {
       // Statutes are neither advice nor a finding; a page that explains one may follow it.
       expect(c.kind === "law", c.statement).toBe(isLaw(c.refs[0]!));
@@ -317,7 +327,7 @@ describe("safety and honesty of the content", () => {
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|senkte|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(19);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(21);
     expect(textOf("hoeren-sehen-kontakt")).toMatch(/Ob die Einsamkeit der Grund war, lässt sich daraus nicht ablesen/);
   });
 
@@ -329,6 +339,11 @@ describe("safety and honesty of the content", () => {
     // Cards and lessons quote these ideas only as wrong answers.
     expect(findLesson("vollmacht-und-betreuung")!.takeaway).toMatch(/^Kinder brauchen eine Vollmacht\./);
     expect(textOf("vollmacht-und-betreuung")).toMatch(/Kinder haben kein automatisches Vertretungsrecht/);
+    // What the statutes add to the short rule: urgent rehabilitation, land register, conditions for the plan.
+    expect(textOf("vollmacht-und-betreuung")).toMatch(/Vertrag mit der Klinik oder über eine eilige Reha/);
+    expect(textOf("vollmacht-und-betreuung")).toMatch(/Haus oder ein Grundstück gelten, muss sie öffentlich beglaubigt sein/);
+    expect(everything).not.toMatch(/Reha-Vertrag/);
+    expect(textOf("notfallmappe-digital")).toContain(`mindestens ${R.medikationsplan} verordnete Medikamente, die im ganzen Körper wirken, gleichzeitig nehmen, und das mindestens ${R.medikationsplanDauer} lang`);
     expect(textOf("hoeren-sehen-kontakt")).toMatch(/bremsten Hörgeräte den geistigen Abbau in drei Jahren insgesamt nicht/);
     expect(textOf("vergesslichkeit-abklaeren")).toMatch(/Ein Test aus dem Internet ersetzt diesen Weg nicht/);
     expect(textOf("notfallmappe-digital")).toMatch(/Das Zentrale Vorsorgeregister verwahrt keine Originale/);
@@ -459,6 +474,12 @@ describe("figures", () => {
     noise.slice(1).forEach((h, i) => expect(h).toBeLessThan(noise[i]!));
     noise.forEach((h, i) => expect(h / NOISE[i]!.noise).toBeCloseTo(noise[0]! / NOISE[0]!.noise, 6));
     expect(new Set(heights("voice")).size).toBe(1);
+  });
+
+  it("shows the living will as a refusal where it applies", () => {
+    const html = renderFigure("situation-match", 2);
+    expect(html).toContain("Es gilt: nicht beatmen");
+    expect(html).not.toMatch(/Beatmung beginnen|umsetzen</);
   });
 
   it("shows no child without a power of attorney as someone who may decide", () => {

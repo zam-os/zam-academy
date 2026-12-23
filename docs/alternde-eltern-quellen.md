@@ -4,9 +4,9 @@
 - **Paketversion:** `0.0` (8 Lektionen, 3 Hauptlabore, 32 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-alternde-eltern-konzept.md](plans/2026-12-23-alternde-eltern-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (72 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (75 URLs)
 
-Alle 72 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung. Gelesen wurde der HTML-`<title>`, bei 2 PDF-Dateien stattdessen das Dokument selbst. Alle 12 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Der Titel stammt aus der öffentlichen Schnittstelle des NCBI und ist so gekennzeichnet. Zahlen aus diesen Arbeiten wurden mit den Abstracts verglichen.
+Alle 75 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung. Gelesen wurde der HTML-`<title>`, bei 2 PDF-Dateien stattdessen das Dokument selbst. Alle 12 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Der Titel stammt aus der öffentlichen Schnittstelle des NCBI und ist so gekennzeichnet. Zahlen aus diesen Arbeiten wurden mit den Abstracts verglichen.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -53,6 +53,8 @@ Alle 72 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen.
 | `bgb-1922` | § 1922 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__1922.html |
 | `lpartg-21` | § 21 LPartG - Einzelnorm | https://www.gesetze-im-internet.de/lpartg/__21.html |
 | `btog-7` | § 7 BtOG - Einzelnorm | https://www.gesetze-im-internet.de/btog/__7.html |
+| `gbo-29` | § 29 GBO - Einzelnorm | https://www.gesetze-im-internet.de/gbo/__29.html |
+| `bgb-492` | § 492 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__492.html |
 | `sgb5-31a` | § 31a SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__31a.html |
 | `bmjv-notvertretung` | BMJV - Ehegattennotvertretung | https://www.bmjv.de/DE/themen/vorsorge_betreuungsrecht/ehegattennotvertretung/ehegattennotvertretung_node.html |
 | `vz-vollmacht` | Vorsorgevollmacht: Warum sie so wichtig ist \| Verbraucherzentrale.de | https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/vorsorgevollmacht-warum-sie-so-wichtig-ist-46972 |
@@ -81,13 +83,14 @@ Alle 72 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen.
 | `zqp-krise` | Gewalt in der Pflege - Stiftung ZQP | https://www.zqp.de/schwerpunkt/gewalt-pflege/ |
 | `bvl-giftnotruf` | BVL - Liste der Giftnotrufzentralen | https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/03_Verbraucher/09_InfektionenIntoxikationen/02_Giftnotrufzentralen/lm_LMVergiftung_giftnotrufzentralen_node.html |
 | `gb-hitze` | Hitze: Ältere und Pflegebedürftige \| gesund.bund.de | https://gesund.bund.de/hitze-pflegebeduerftigkeit |
+| `drk-hitzschlag` | Hitzschlag - was tun? - DRK e.V. | https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/ |
 | `dalzg-autofahren` | PDF: Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF) | https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf |
 
 ## 2. Studien ohne frei prüfbare Seite (1, nur mit DOI genannt)
 
 Diese Arbeit steht in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
-- `shalowitz-2006`: Shalowitz, D. I. et al. (2006): The accuracy of surrogate decision makers: a systematic review. Archives of Internal Medicine 166(5), 493–497. DOI 10.1001/archinte.166.5.493. Gelesen wurde nur der Abstract. Verlinkt ist daneben `bryant-2013`; diese Arbeit fasst die Zahl von 68 % zusammen.
+- `shalowitz-2006`: Shalowitz, D. I. et al. (2006): The accuracy of surrogate decision makers: a systematic review. Archives of Internal Medicine 166(5), 493–497. DOI 10.1001/archinte.166.5.493. Gelesen wurde nur der Abstract, über die Schnittstelle des NCBI (PubMed-Nummer 16534034). Die PubMed-Seite selbst antwortet Prüfskripten mit einer Bot-Abfrage, deshalb steht in der App die Nummer und kein Link. Verlinkt ist daneben `bryant-2013`; diese Arbeit fasst die Zahl von 68 % zusammen.
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
@@ -96,7 +99,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Ein Test verbietet dort „senkt“, „verhindert“, „schützt“ und „verlängert“.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz. Jede dieser 19 Aussagen nennt zuerst die Norm, eine Erläuterung steht höchstens als zweite Quelle dahinter.
+- **rechtlich geregelt:** Es steht in einem Gesetz. Jede dieser 21 Aussagen nennt zuerst die Norm, eine Erläuterung steht höchstens als zweite Quelle dahinter.
 
 **Rechtsstand:** Telefonnummern, Beträge und gesetzliche Fristen stehen nur in `src/data/rechtsstand.ts`, mit Quelle und Prüfdatum. Ein Test durchsucht alle anderen Quelltexte danach. Keine Karte fragt Beträge oder Fristen ab.
 
@@ -104,6 +107,8 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 
 - **Plötzlich verwirrt zu Hause: `112`.** Die S3-Patientenleitlinie nennt jedes Delir einen Notfall und verlangt schnellstmögliche ärztliche oder pflegerische Hilfe, nennt aber keine Nummer. Die `112` ist eine vorsichtige Festlegung dieses Pakets (Konzept, Abschnitt 6), und die Lektion sagt das. In Klinik und Heim ist das Personal der erste Weg.
 - **Sturz auf den Kopf mit Blutverdünnern:** Das Konzept stützte sich auf den britischen NHS und verlangte eine deutsche Quelle. Die Deutsche Hirnstiftung schreibt, dass mit solchen Medikamenten schon kleinere Krafteinwirkungen eine Hirnblutung auslösen können, und empfiehlt bei älteren Menschen auch ohne Symptome eine Überwachung in den ersten 24 Stunden. Das IQWiG rät allgemein, sich bei einer Kopfverletzung (not-)ärztlich untersuchen zu lassen. Der Schutzhinweis verbindet diese drei Aussagen; einen eigenen Satz zu Blutverdünnern und sofortigem ärztlichem Rat hat nur der NHS.
+- **Notvertretung unter Eheleuten:** Das Gesetz erfasst auch Behandlungsverträge und Verträge über eilige Maßnahmen der Reha und Pflege (§ 1358 Abs. 1 Nr. 2 BGB). Einen dauerhaften Heimvertrag zählt die App nicht dazu. Das ist unsere Lesart des Wortlauts.
+- **Hitzschlag:** Der Hinweis stellt die `112` an den Anfang, wie in `gesunder-koerper`. Das DRK nennt Schatten, feuchte Tücher und Trinken nur bei vollem Bewusstsein, ordnet den Notruf in seiner Aufzählung aber später ein.
 - **Digitale Konten:** Die Liste mit Zugängen gehört an einen sicheren Ort. In die Mappe kommt nur, wo sie liegt, denn die Mappe ist für fremde Menschen im Notfall gedacht. Beim Bankkonto rät die Lektion zu einem eigenen Zugang für die bevollmächtigte Person. Das Konzept ist an dieser Stelle angepasst.
 - **Vorausplanung:** Die 86 % und 30 % aus Detering 2010 stehen neben den Fallzahlen (25 von 29, 8 von 27), dahinter der Befund aus 44 deutschen Pflegeheimen ohne messbaren Unterschied (Götze 2025).
 - **Zeichen-Lotse, zweites Ziel:** Das Konzept verlangt nur Hildes stille Veränderung. Dazu kommt jetzt, jeden der drei ruhigeren Wege einmal richtig zu wählen. Sonst ließe sich das Ziel erreichen, indem man immer `112` wählt.
