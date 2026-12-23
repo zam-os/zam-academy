@@ -1,0 +1,559 @@
+{
+  "schema": 1,
+  "checked": "2026-12-23",
+  "curriculum": "docs/plans/2026-12-23-alternde-eltern-konzept.md",
+  "source_audit": "docs/alternde-eltern-quellen.md",
+  "audience": "Erwachsene (ab 18)",
+  "subject": "alternde-eltern",
+  "stage": "Stufe 1: Lernbereiche 1 und 3 (Version 0.0)",
+  "core_lessons": 8,
+  "optional_lessons": [],
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Beratung. Aussagen zum Recht gelten für Deutschland, tragen ein Prüfdatum und sind keine Rechtsberatung. Lernbereiche 2, 4, 5 und 6 folgen in den Stufen 2 und 3.",
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "Du unterscheidest plötzliche Verwirrtheit und Schlaganfallzeichen von langsamer Vergesslichkeit und wählst die richtige Hilfe",
+      "lessons": [
+        "ploetzlich-verwirrt-notfall"
+      ],
+      "evidence": "Schaubild Zeitachse von der Minute bis zum Jahrzehnt; Hauptlabor 1 (Zeichen-Lotse mit zwölf erfundenen Fällen); vier Schutzhinweise vor dem Text; Werkstatt zur Reihenfolge bis zum Rettungsdienst; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du trennst Beobachtung und Deutung und hältst Veränderungen mit Datum und Beispiel fest",
+      "lessons": [
+        "veraenderungen-beobachten"
+      ],
+      "evidence": "Schaubild Beobachtungsbogen mit vier Fragen; Bogen mit sechs Sätzen in Hauptlabor 1; Werkstatt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du nennst Gründe für eine ärztliche Abklärung, Grenzen von Selbsttests und behandelbare Ursachen und wählst nach einer Äußerung über Lebensmüdigkeit den richtigen Hilfeweg",
+      "lessons": [
+        "vergesslichkeit-abklaeren"
+      ],
+      "evidence": "Schaubild Weg von der Auffälligkeit bis zur Klarheit; Schutzhinweis zur Lebensmüdigkeit vor dem Text; Werkstatt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du erkennst Rückzug als mögliches Hör-, Seh- oder Stimmungsproblem und planst einen ersten Schritt",
+      "lessons": [
+        "hoeren-sehen-kontakt"
+      ],
+      "evidence": "Schaubild Gesprächsrunde mit vier Stufen von Lärm; Werkstatt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 1,
+      "competence": "Du führst mit deinen Eltern einen Beobachtungsbogen und bringst ihn in die Praxis mit",
+      "lessons": [
+        "veraenderungen-beobachten",
+        "vergesslichkeit-abklaeren"
+      ],
+      "evidence": "Die App zeigt den Aufbau des Bogens und übt ihn an erfundenen Fällen. Der echte Bogen, das Gespräch und die ärztliche Abklärung finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 3,
+      "competence": "Du ordnest Vorsorgevollmacht, Betreuungsverfügung und Notvertretung unter Eheleuten zu",
+      "lessons": [
+        "vollmacht-und-betreuung"
+      ],
+      "evidence": "Schaubild Wer darf was; Hauptlabor 2 (Vorsorge-Kompass mit acht Lagen); Werkstatt „Wer ist am Zug?“; zwei Schreibaufgaben; 4 ZAM-Karten. Hinweise zum Recht, keine Rechtsberatung.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du erklärst Form, Reichweite und Widerruf der Patientenverfügung und warum das Gespräch dazugehört",
+      "lessons": [
+        "patientenverfuegung-wuensche"
+      ],
+      "evidence": "Schaubild Situation und Festlegung; Werkstatt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du stellst zusammen, was im Notfall griffbereit sein muss, einschließlich Medikationsplan und digitaler Konten",
+      "lessons": [
+        "notfallmappe-digital"
+      ],
+      "evidence": "Schaubild Notfallmappe mit Fächern und sicherem Ort; Werkstatt zum Einsortieren; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Du erkennst Druckmuster und planst mit deinen Eltern eine feste Rückrufregel",
+      "lessons": [
+        "telefonbetrug-erkennen"
+      ],
+      "evidence": "Schaubild Anruf-Drehbuch; Hauptlabor 3 (Anruf-Prüfstand mit sechs erfundenen Anrufen, zwei davon echt); Werkstatt; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 3,
+      "competence": "Deine Eltern erteilen eine Vollmacht, schreiben eine Patientenverfügung und legen eine Notfallmappe an",
+      "lessons": [
+        "vollmacht-und-betreuung",
+        "patientenverfuegung-wuensche",
+        "notfallmappe-digital"
+      ],
+      "evidence": "Die App bereitet das Gespräch vor und verlinkt amtliche Muster und Beratungsstellen. Die Entscheidung, die Unterschrift und eine rechtliche oder ärztliche Beratung finden außerhalb der App statt.",
+      "status": "supported"
+    }
+  ],
+  "sources": [
+    {
+      "id": "delir-leitlinie",
+      "url": "https://evkb.de/fileadmin/evkb-content/help/dokumente/2026-01-s3-patientenleitlinie-delir-im-hoeheren-lebensalter.pdf",
+      "title": "S3-Patientenleitlinie: Delir im höheren Lebensalter (AWMF-Leitlinie, Januar 2026, PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-notfallnummern",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "title": "gesund.bund.de: Nummern für den Notfall",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-schlaganfall",
+      "url": "https://gesund.bund.de/schlaganfall",
+      "title": "gesund.bund.de: Schlaganfall: Symptome und Behandlung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-tia",
+      "url": "https://gesund.bund.de/transitorische-ischaemische-attacke-tia",
+      "title": "gesund.bund.de: Transitorische ischämische Attacke (TIA)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "drk-bewusstlos",
+      "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/",
+      "title": "Deutsches Rotes Kreuz: Bewusstlosigkeit überprüfen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-kopf",
+      "url": "https://www.gesundheitsinformation.de/gehirnerschuetterung.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Gehirnerschütterung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hirnstiftung-kopf",
+      "url": "https://hirnstiftung.org/gehirnerschuetterung-kinder-und-aeltere-menschen-im-auge-behalten/",
+      "title": "Deutsche Hirnstiftung: Gehirnerschütterung: Kinder und ältere Menschen im Auge behalten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "patientenservice",
+      "url": "https://www.116117.de/de/index.php",
+      "title": "116117.de: Der Patientenservice (ärztlicher Bereitschaftsdienst)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "burton-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623130/",
+      "title": "Burton, J. K. et al. (2021): Non-pharmacological interventions for preventing delirium in hospitalised non-ICU patients. Cochrane Database of Systematic Reviews 2021(11), CD013307. DOI 10.1002/14651858.CD013307.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmg-diagnose",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-demenz/die-diagnose",
+      "title": "Bundesministerium für Gesundheit: Demenz. Die Diagnose",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-psyche-alter",
+      "url": "https://gesund.bund.de/psychische-gesundheit-im-alter",
+      "title": "gesund.bund.de: Geistig fit bleiben im Alter",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-arztbesuch",
+      "url": "https://gesund.bund.de/arztbesuch-vorbereiten",
+      "title": "gesund.bund.de: Gut vorbereitet für den Arztbesuch",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stgb-203",
+      "url": "https://www.gesetze-im-internet.de/stgb/__203.html",
+      "title": "§ 203 StGB: Verletzung von Privatgeheimnissen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-alzheimer",
+      "url": "https://www.gesundheitsinformation.de/alzheimer-demenz.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Alzheimer-Demenz",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kusoro-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300619/",
+      "title": "Kusoro, O. et al. (2025): Time to Diagnosis in Dementia: A Systematic Review With Meta-Analysis. International Journal of Geriatric Psychiatry 40(7), e70129. DOI 10.1002/gps.70129",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "quinn-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407460/",
+      "title": "Quinn, T. J. et al. (2021): Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE) for the detection of dementia within community dwelling populations. Cochrane Database of Systematic Reviews 2021(7), CD010079. DOI 10.1002/14651858.CD010079.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-depression",
+      "url": "https://www.gesundheitsinformation.de/depression.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Depression",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dh-suizid",
+      "url": "https://www.deutsche-depressionshilfe.de/wissen/suizidalitaet",
+      "title": "Stiftung Deutsche Depressionshilfe: Suizidalität erkennen & Hilfe finden",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "telefonseelsorge",
+      "url": "https://www.telefonseelsorge.de/",
+      "title": "TelefonSeelsorge Deutschland: Sorgen kann man teilen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "msd-gewicht",
+      "url": "https://www.msdmanuals.com/de/heim/spezialthemen/unspezifische-symptome/unfreiwilliger-gewichtsverlust",
+      "title": "MSD Manual, Ausgabe für Patienten: Unfreiwilliger Gewichtsverlust",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-schwerhoerig",
+      "url": "https://www.gesundheitsinformation.de/schwerhoerigkeit-und-gehoerlosigkeit-bei-erwachsenen.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Schwerhörigkeit und Gehörlosigkeit bei Erwachsenen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-schwerhoerig",
+      "url": "https://gesund.bund.de/schwerhoerigkeit-gehoerlosigkeit-erwachsene",
+      "title": "gesund.bund.de: Schwerhörigkeit, Gehörlosigkeit Erwachsene",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-hoer-tipps",
+      "url": "https://www.gesundheitsinformation.de/tipps-fuer-schwerhoerige-oder-gehoerlose-erwachsene.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Tipps für schwerhörige oder gehörlose Erwachsene",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-hoersturz",
+      "url": "https://gesund.bund.de/hoersturz",
+      "title": "gesund.bund.de: Hörsturz: Symptome, Ursachen, Behandlung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ferguson-2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13509011/",
+      "title": "Ferguson, M. A. et al. (2026): Hearing aids for mild to moderate hearing loss in adults. Cochrane Database of Systematic Reviews 2026(8), CD012023. DOI 10.1002/14651858.CD012023.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "simpson-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363915/",
+      "title": "Simpson, A. N. et al. (2019): Time From Hearing Aid Candidacy to Hearing Aid Adoption: A Longitudinal Cohort Study. Ear and Hearing 40(3), 468–476. DOI 10.1097/AUD.0000000000000641",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lin-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/",
+      "title": "Lin, F. R. et al. (2023): Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial. The Lancet 402(10404), 786–797. DOI 10.1016/S0140-6736(23)01406-X",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-sehen",
+      "url": "https://gesund.bund.de/sehen-im-alter",
+      "title": "gesund.bund.de: Sehen im Alter: Veränderungen, Risiken und Informationen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-katarakt",
+      "url": "https://www.gesundheitsinformation.de/grauer-star-katarakt.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Grauer Star (Katarakt)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nakou-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750934/",
+      "title": "Nakou, A. et al. (2025): Loneliness, social isolation, and living alone: a comprehensive systematic review, meta-analysis, and meta-regression of mortality risks in older adults. Aging Clinical and Experimental Research 37(1), 29. DOI 10.1007/s40520-024-02925-1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-630d",
+      "url": "https://www.gesetze-im-internet.de/bgb/__630d.html",
+      "title": "§ 630d BGB: Einwilligung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1358",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1358.html",
+      "title": "§ 1358 BGB: Gegenseitige Vertretung von Ehegatten in Angelegenheiten der Gesundheitssorge",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1814",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1814.html",
+      "title": "§ 1814 BGB: Voraussetzungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1816",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1816.html",
+      "title": "§ 1816 BGB: Eignung und Auswahl des Betreuers; Berücksichtigung der Wünsche des Volljährigen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1820",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1820.html",
+      "title": "§ 1820 BGB: Vorsorgevollmacht und Kontrollbetreuung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1821",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1821.html",
+      "title": "§ 1821 BGB: Pflichten des Betreuers; Wünsche des Betreuten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1827",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1827.html",
+      "title": "§ 1827 BGB: Patientenverfügung; Behandlungswünsche oder mutmaßlicher Wille des Betreuten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1828",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1828.html",
+      "title": "§ 1828 BGB: Gespräch zur Feststellung des Patientenwillens",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1829",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1829.html",
+      "title": "§ 1829 BGB: Genehmigung des Betreuungsgerichts bei ärztlichen Maßnahmen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1831",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1831.html",
+      "title": "§ 1831 BGB: Freiheitsentziehende Unterbringung und freiheitsentziehende Maßnahmen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-1922",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1922.html",
+      "title": "§ 1922 BGB: Gesamtrechtsnachfolge",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lpartg-21",
+      "url": "https://www.gesetze-im-internet.de/lpartg/__21.html",
+      "title": "§ 21 LPartG: Anwendung eherechtlicher Regelungen auf Lebenspartnerschaften",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "btog-7",
+      "url": "https://www.gesetze-im-internet.de/btog/__7.html",
+      "title": "§ 7 BtOG: Öffentliche Beglaubigung; Verordnungsermächtigung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbo-29",
+      "url": "https://www.gesetze-im-internet.de/gbo/__29.html",
+      "title": "§ 29 GBO (Grundbuchordnung)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-492",
+      "url": "https://www.gesetze-im-internet.de/bgb/__492.html",
+      "title": "§ 492 BGB: Form, Vertragsinhalt und Vertragsschluss",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-31a",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__31a.html",
+      "title": "§ 31a SGB V: Medikationsplan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmjv-notvertretung",
+      "url": "https://www.bmjv.de/DE/themen/vorsorge_betreuungsrecht/ehegattennotvertretung/ehegattennotvertretung_node.html",
+      "title": "Bundesministerium der Justiz und für Verbraucherschutz: Ehegattennotvertretung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-vollmacht",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/vorsorgevollmacht-warum-sie-so-wichtig-ist-46972",
+      "title": "Verbraucherzentrale: Vorsorgevollmacht: Warum sie so wichtig ist",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "polizei-vollmacht",
+      "url": "https://www.polizei-beratung.de/medienangebot/detail/29803-vollmachtsmissbrauch-v1/",
+      "title": "Polizeiliche Kriminalprävention: Vollmachten: So schützt man sich vor Betrug",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-verfuegung",
+      "url": "https://www.gesundheitsinformation.de/was-ist-eine-patientenverfuegung.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Was ist eine Patientenverfügung?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-verfuegung",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/patientenverfuegung-und-co/patientenverfuegung",
+      "title": "gesund.bund.de: Patientenverfügung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmjv-verfuegung",
+      "url": "https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Patientenverfuegung.html",
+      "title": "Bundesministerium der Justiz und für Verbraucherschutz: Broschüre Patientenverfügung mit Textbausteinen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bryant-2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4225766/",
+      "title": "Bryant, J. et al. (2013): The accuracy of surrogate decision makers: informed consent in hypothetical acute stroke scenarios. BMC Emergency Medicine 13, 18. DOI 10.1186/1471-227X-13-18",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "detering-2010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/",
+      "title": "Detering, K. M. et al. (2010): The impact of advance care planning on end of life care in elderly patients: randomised controlled trial. BMJ 340, c1345. DOI 10.1136/bmj.c1345",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "goetze-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12571391/",
+      "title": "Götze, K. et al. (2025): Care Consistency With Care Preferences in Nursing Homes: A Cluster-Randomized Study of the Effects of an Advance Care Planning Program (BEVOR). Deutsches Ärzteblatt International 122(14), 379–386. DOI 10.3238/arztebl.m2025.0077",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-krankenhaus",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/aufenthalt-vorbereiten",
+      "title": "gesund.bund.de: Im Krankenhaus: Aufenthalt vorbereiten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-notfalldaten",
+      "url": "https://gesund.bund.de/notfalldatensatz-nfd",
+      "title": "gesund.bund.de: Notfalldatensatz (NFD): Wichtige Informationen im entscheidenden Moment",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kbv-medikationsplan",
+      "url": "https://www.kbv.de/praxis/verordnungen/arzneimittel/medikationsplan",
+      "title": "Kassenärztliche Bundesvereinigung: Medikationsplan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-epa",
+      "url": "https://gesund.bund.de/die-elektronische-patientenakte",
+      "title": "gesund.bund.de: Die elektronische Patientenakte",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zvr-irrtuemer",
+      "url": "https://www.vorsorgeregister.de/privatpersonen/haeufige-irrtuemer",
+      "title": "Zentrales Vorsorgeregister: Häufige Irrtümer",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zvr-privat",
+      "url": "https://www.vorsorgeregister.de/privatpersonen",
+      "title": "Zentrales Vorsorgeregister: Privatpersonen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-digital",
+      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/digitale-vorsorge-digitaler-nachlass-was-passiert-mit-meinen-daten-12002",
+      "title": "Verbraucherzentrale: Digitale Vorsorge, digitaler Nachlass: Was passiert mit meinen Daten?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "polizei-schockanrufe",
+      "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/schockanrufe/",
+      "title": "Polizeiliche Kriminalprävention: Schockanruf: So schützen Sie sich vor Telefonbetrug",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "polizei-enkeltrick",
+      "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/enkeltrick/",
+      "title": "Polizeiliche Kriminalprävention: Enkeltrick",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "polizei-falsche",
+      "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/betrug-durch-falsche-polizisten/",
+      "title": "Polizeiliche Kriminalprävention: Falscher Polizist",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "polizei-phishing",
+      "url": "https://www.polizei-beratung.de/themen-und-tipps/gefahren-im-internet/phishing/",
+      "title": "Polizeiliche Kriminalprävention: Beim Phishing greifen Betrüger sensible Daten ab",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "scheibe-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199235/",
+      "title": "Scheibe, S. et al. (2014): Forewarning reduces fraud susceptibility in vulnerable consumers. Basic and Applied Social Psychology 36(3), 272–279. DOI 10.1080/01973533.2014.903844",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "burnes-2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5508139/",
+      "title": "Burnes, D. et al. (2017): Prevalence of Financial Fraud and Scams Among Older Adults in the United States: A Systematic Review and Meta-Analysis. American Journal of Public Health 107(8), e13–e21. DOI 10.2105/AJPH.2017.303821",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sperr-notruf",
+      "url": "https://www.sperr-notruf.de/",
+      "title": "Sperr-Notruf: Startseite",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegetelefon",
+      "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/aeltere-menschen/hilfe-und-pflege/servicetelefon-pflege-und-informationsportal-wege-zur-pflege",
+      "title": "Bundesfamilienministerium: Pflegetelefon",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zqp-krise",
+      "url": "https://www.zqp.de/schwerpunkt/gewalt-pflege/",
+      "title": "Stiftung ZQP: Gewalt in der Pflege (mit Übersicht der Krisentelefone)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bvl-giftnotruf",
+      "url": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/03_Verbraucher/09_InfektionenIntoxikationen/02_Giftnotrufzentralen/lm_LMVergiftung_giftnotrufzentralen_node.html",
+      "title": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit: Liste der Giftnotrufzentralen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-hitze",
+      "url": "https://gesund.bund.de/hitze-pflegebeduerftigkeit",
+      "title": "gesund.bund.de: Hitze: Ältere und Pflegebedürftige",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "drk-hitzschlag",
+      "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+      "title": "Deutsches Rotes Kreuz: Hitzschlag - was tun?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dalzg-autofahren",
+      "url": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/factsheets/infoblatt19_autofahren_dalzg.pdf",
+      "title": "Deutsche Alzheimer Gesellschaft: Informationsblatt 19, Autofahren und Demenz (PDF)",
+      "checked": "2026-12-23"
+    }
+  ]
+}
