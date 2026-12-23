@@ -5,7 +5,9 @@ export type LabKind =
   | "warning-guide"
   | "week-budget"
   | "strength-planner"
-  | "lever-bench";
+  | "lever-bench"
+  | "load-planner"
+  | "screening-compass";
 export type IconName =
   | "compass"
   | "check"
@@ -21,7 +23,9 @@ export type IconName =
   | "moon"
   | "walk"
   | "strength"
-  | "spine";
+  | "spine"
+  | "sun"
+  | "heart";
 
 export interface Stage {
   readonly lb: 1 | 2 | 3 | 4 | 5 | 6;

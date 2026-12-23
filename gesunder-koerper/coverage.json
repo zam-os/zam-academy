@@ -5,8 +5,8 @@
   "source_audit": "docs/gesunder-koerper-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "koerper-alltag",
-  "stage": "Stufe 2: Lernbereich 1 bis 4 (Version 0.1)",
-  "core_lessons": 16,
+  "stage": "Stufe 3: Lernbereich 1 bis 6, Vollausbau (Version 0.2)",
+  "core_lessons": 22,
   "optional_lessons": [],
   "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App vermittelt Wissen und Übungen. Sie stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Erste-Hilfe-Kurs. Rechtliche Hinweise sind keine Rechtsberatung.",
   "rows": [
@@ -218,6 +218,96 @@
       ],
       "evidence": "Schaubild Haltungswechsel in einer Stunde und Knorpel als Schwamm; Warnzeichen am Nacken und Stopp-Zeichen vor dem Text; Werkstatt „Wechseln, trainieren oder abklären?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
       "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du begrenzt die einzelne lange Einheit statt nur die Wochensumme und unterscheidest Muskelkater von einem Verletzungszeichen",
+      "lessons": [
+        "steigern-muskelkater"
+      ],
+      "evidence": "Schaubild mit 30 Lauftagen und vier möglichen nächsten Läufen im selben Maßstab; Woche 1 in Hauptlabor 5; Stopp-Zeichen und Verletzungszeichen vor dem Text; Werkstatt „Muskelkater, Verletzung oder zu großer Sprung?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du pausierst bei Fieber, steigst nach beschwerdefreien Tagen sanft ein und erkennst Zeichen einer möglichen Herzmuskelentzündung",
+      "lessons": [
+        "infekt-wiedereinstieg"
+      ],
+      "evidence": "Schaubild mit vier Stationen und dem Weg bei Warnzeichen; Hauptlabor 5 (Belastungs-, Infekt- & Hitze-Planer mit vier Wochen); Herz-Warnzeichen vor dem Text; Zeitleiste „Der Weg zurück“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du verlegst, verkürzt oder streichst eine Einheit nach Hitzewarnung und UV-Index und handelst bei Hitzschlag-Verdacht richtig",
+      "lessons": [
+        "hitze-uv"
+      ],
+      "evidence": "Schaubild mit Temperatur und UV-Index von 6 bis 22 Uhr; Woche 4 in Hauptlabor 5; Hitzschlag-Hinweis vor dem Text; Werkstatt „Laufen, verlegen oder 112?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du leistest bei einem Hitzschlag Erste Hilfe",
+      "lessons": [
+        "hitze-uv"
+      ],
+      "evidence": "Die App nennt Notruf, Schatten und Kühlen und übt die Entscheidung an Fällen. Das praktische Üben gehört in einen Erste-Hilfe-Kurs.",
+      "status": "supported"
+    },
+    {
+      "lb": 6,
+      "competence": "Du erkennst Herzinfarkt und Schlaganfall bei allen Geschlechtern, nennst die Reihenfolge bei Herzstillstand und erklärst, warum der Notruf vor der Atemkontrolle kommt und Zeit zählt",
+      "lessons": [
+        "herzinfarkt-schlaganfall"
+      ],
+      "evidence": "Schaubild FAST-Test, Zeit bis zur Behandlung und Reihenfolge bei Herzstillstand; Notruf-Hinweise vor dem Text; Zeitleiste „Prüfen, rufen, drücken“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du übst die Herzdruckmassage und den Umgang mit einem Defibrillator",
+      "lessons": [
+        "herzinfarkt-schlaganfall"
+      ],
+      "evidence": "Die App erklärt die Reihenfolge und verweist auf die Leitstelle. Das Drücken wird in einem Erste-Hilfe-Kurs an der Puppe geübt.",
+      "status": "supported"
+    },
+    {
+      "lb": 6,
+      "competence": "Du ordnest Blutdruckwerte nach Messort und Zeitraum ein (Praxis ab 140/90, Wochenmittel zu Hause ab 135/85 mmHg), nennst wirksame Hilfen beim Rauchstopp und setzt verordnete Mittel nie eigenmächtig ab",
+      "lessons": [
+        "blutdruck-rauchstopp"
+      ],
+      "evidence": "Schaubild mit vier Hebeln und ihrem Beleggrad; Hinweise zu sehr hohen Werten und zu Medikamenten vor dem Text; Werkstatt „Was sagen diese Werte?“; Mittelwert einer Messwoche und Rauchstopp-Plan als Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du planst und schaffst einen Rauchstopp",
+      "lessons": [
+        "blutdruck-rauchstopp"
+      ],
+      "evidence": "Die App nennt wirksame Hilfen und die Anlaufstelle rauchfrei-info.de. Beratung, Medikamente und der Rauchstopp selbst finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 6,
+      "competence": "Du unterscheidest Anspruch, Empfehlung und belegten Nutzen, liest Nutzen und Schaden als absolute Zahlen und findest den aktuellen Impfkalender",
+      "lessons": [
+        "vorsorge-entscheiden"
+      ],
+      "evidence": "Schaubild relative und absolute Zahl, falscher Alarm und Überdiagnose; Hauptlabor 6 (Vorsorge- & Früherkennungs-Kompass mit vier Personen und einem Feld aus 10 000 Punkten); Hinweis zu Beschwerden vor dem Text; Werkstatt „Anspruch, Empfehlung oder Beleg?“; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du lässt dich beraten und machst einen Termin aus oder entscheidest dich dagegen",
+      "lessons": [
+        "vorsorge-entscheiden"
+      ],
+      "evidence": "Die App liefert Zahlen, fünf Fragen für das Gespräch und die amtlichen Merkblätter. Beratung und Termin finden in der Praxis statt.",
+      "status": "supported"
     }
   ],
   "sources": [
@@ -855,6 +945,222 @@
       "id": "dhillon-2023",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
       "title": "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-muskelfaserriss",
+      "url": "https://gesund.bund.de/muskelfaserriss",
+      "title": "gesund.bund.de: Muskelfaserriss: Behandlung und Vorbeugung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "esc-2025-presse",
+      "url": "https://www.escardio.org/news/press/press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly/",
+      "title": "European Society of Cardiology: New Guidelines for myocarditis and pericarditis aim to improve diagnosis and treatment – and help patients return to exercise and work more quickly (29.08.2025)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "drk-hitzschlag",
+      "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+      "title": "Deutsches Rotes Kreuz: Hitzschlag - was tun?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dwd-hitze",
+      "url": "https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html",
+      "title": "Deutscher Wetterdienst: Hitzewarnung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bfs-uvi",
+      "url": "https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html",
+      "title": "Bundesamt für Strahlenschutz: Was ist der UV-Index?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bfs-uv-tipps",
+      "url": "https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html",
+      "title": "Bundesamt für Strahlenschutz: Tipps zum UV-Schutz",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-blutdruck",
+      "url": "https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html",
+      "title": "IQWiG: Bluthochdruck (Hypertonie)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-blutdruck-messen",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-der-blutdruck-gemessen.html",
+      "title": "IQWiG: Wie wird der Blutdruck gemessen?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-blutdruck-mittel",
+      "url": "https://www.gesundheitsinformation.de/mit-welchen-medikamenten-wird-bluthochdruck-behandelt.html",
+      "title": "IQWiG: Mit welchen Medikamenten wird Bluthochdruck behandelt?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nvl-hypertonie-3",
+      "url": "https://www.leitlinien.de/themen/hypertonie/version-1/kapitel-3",
+      "title": "Nationale VersorgungsLeitlinie Hypertonie, Version 1, Kapitel 3: Diagnostik der Hypertonie",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-rauchen",
+      "url": "https://www.gesundheitsinformation.de/rauchen.html",
+      "title": "IQWiG: Rauchen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "rauchfrei-info",
+      "url": "https://www.rauchfrei-info.de/",
+      "title": "Bundesinstitut für Öffentliche Gesundheit: rauchfrei-info.de",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-check-up",
+      "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/",
+      "title": "Gemeinsamer Bundesausschuss: Gesundheitsuntersuchungen („Check-up“)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gbund-krebsfrueherkennung",
+      "url": "https://gesund.bund.de/krebsfrueherkennung",
+      "title": "gesund.bund.de: Informationen zu Krebsfrüherkennung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-mammographie",
+      "url": "https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf",
+      "title": "Gemeinsamer Bundesausschuss: Entscheidungshilfe zum Mammographie-Screening (PDF, 19.12.2024)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-darm-frauen",
+      "url": "https://www.g-ba.de/downloads/17-98-4774/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Frauen_bf.pdf",
+      "title": "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Frauen (PDF, 16.01.2025)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-darm-maenner",
+      "url": "https://www.g-ba.de/downloads/17-98-4778/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Maenner_bf.pdf",
+      "title": "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Männer (PDF, 16.01.2025)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-lunge",
+      "url": "https://www.g-ba.de/downloads/17-98-6054/2025-12-18_G-BA_VI_Lungenkrebsfrueherkennung_BF.pdf",
+      "title": "Gemeinsamer Bundesausschuss: Versicherteninformation Lungenkrebs-Früherkennung (PDF, 18.12.2025)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-zervix",
+      "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/gebaermutterhalskrebs-screening/",
+      "title": "Gemeinsamer Bundesausschuss: Programm zur Früherkennung von Gebärmutterhalskrebs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-zervix-20",
+      "url": "https://www.g-ba.de/downloads/17-98-4865/2025-01-16_G-BA_Versicherteninformation_Gebaermutterhalskrebsscreening_Frauen_20-34_bf.pdf",
+      "title": "Gemeinsamer Bundesausschuss: Gebärmutterhalskrebs-Früherkennung für Frauen zwischen 20 und 34 Jahren (PDF, 16.01.2025)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kid-hautkrebs",
+      "url": "https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung",
+      "title": "Krebsinformationsdienst: Hautkrebsscreening und Hautkrebs-Früherkennung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "rki-impfkalender",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9",
+      "title": "Robert Koch-Institut: Impfkalender, Stand Juli 2026 (PDF)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "rki-epid-28-2026",
+      "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.html",
+      "title": "Robert Koch-Institut: Epidemiologisches Bulletin 28/2026 (Aktualisierung der COVID-19-Impfempfehlung)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-20",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "title": "SGB V: § 20 Primäre Prävention und Gesundheitsförderung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-25",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__25.html",
+      "title": "SGB V: § 25 Gesundheitsuntersuchungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "schuster-2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/",
+      "title": "Schuster Brandt Frandsen, J. et al. (2025): How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. British Journal of Sports Medicine 59(17), 1203–1210. DOI 10.1136/bjsports-2024-109380",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dupuy-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411/",
+      "title": "Dupuy, O. et al. (2018): An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis. Frontiers in Physiology 9, 403. DOI 10.3389/fphys.2018.00403",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "grande-2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127736/",
+      "title": "Grande, A. J. et al. (2020): Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections. Cochrane Database of Systematic Reviews 2020(4), CD010596.pub3. DOI 10.1002/14651858.CD010596.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "winklmayr-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639227/",
+      "title": "Winklmayr, C. et al. (2022): Heat-Related Mortality in Germany From 1992 to 2021. Deutsches Ärzteblatt International. DOI 10.3238/arztebl.m2022.0202",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "racinais-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4602249/",
+      "title": "Racinais, S. et al. (2015): Consensus recommendations on training and competing in the heat. British Journal of Sports Medicine 49(18), 1164–1173. DOI 10.1136/bjsports-2015-094915",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "emberson-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441266/",
+      "title": "Emberson, J. et al. (2014): Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials. The Lancet 384(9958), 1929–1935. DOI 10.1016/S0140-6736(14)60584-5",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cornelissen-2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/",
+      "title": "Cornelissen, V. A.; Smart, N. A. (2013): Exercise Training for Blood Pressure: A Systematic Review and Meta-analysis. Journal of the American Heart Association 2(1), e004473. DOI 10.1161/JAHA.112.004473",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mons-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4413837/",
+      "title": "Mons, U. et al. (2015): Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium. BMJ 350, h1551. DOI 10.1136/bmj.h1551",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stead-2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042551/",
+      "title": "Stead, L. F. et al. (2016): Combined pharmacotherapy and behavioural interventions for smoking cessation. Cochrane Database of Systematic Reviews 2016(3), CD008286.pub3. DOI 10.1002/14651858.CD008286.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lindson-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495240/",
+      "title": "Lindson, N. et al. (2023): Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses. Cochrane Database of Systematic Reviews 2023(9), CD015226.pub2. DOI 10.1002/14651858.CD015226.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "krogsboll-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353639/",
+      "title": "Krogsbøll, L. T. et al. (2019): General health checks in adults for reducing morbidity and mortality from disease. Cochrane Database of Systematic Reviews 2019(1), CD009009.pub3. DOI 10.1002/14651858.CD009009.pub3",
       "checked": "2026-12-23"
     }
   ]

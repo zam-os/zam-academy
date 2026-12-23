@@ -77,7 +77,7 @@ In einer Lektion wechselst du zwischen beiden Arbeitsweisen:
 - Level 1 · mit Leitfragen
 - Level 2 · Transfer (neuer Alltagsfall)
 
-Inhalt (16 Lektionen, 6 Hauptlabore):
+Inhalt (22 Lektionen, 8 Hauptlabore):
 - Lernbereich 1: Schlafen
   Schlafdruck und innere Uhr; Genug Schlaf, weniger Mythen; Wenn Schlaf
   zum Problem wird; Schlafen im Schichtdienst.
@@ -94,6 +94,14 @@ Inhalt (16 Lektionen, 6 Hauptlabore):
   Warum der Ruecken schmerzt; Aktiv bleiben, Warnzeichen kennen; Lasten
   klug bewegen; Schreibtisch, Nacken, Knie.
   Labor: Hebel- & Ruecken-Pruefstand
+- Lernbereich 5: Belastung steuern
+  Mehr machen, ohne sich zu ueberladen; Nach dem Infekt zurueck;
+  Bewegung bei Hitze und Sonne.
+  Labor: Belastungs-, Infekt- & Hitze-Planer
+- Lernbereich 6: Notfaelle & Vorsorge
+  Die ersten Minuten; Die grossen Hebel fuers Herz; Vorsorge informiert
+  waehlen.
+  Labor: Vorsorge- & Frueherkennungs-Kompass
 
 Wenn es ernst ist: Bei Lebensgefahr 112, zum Beispiel bei Druck in der
 Brust, ploetzlicher Laehmung oder Zusammenbruch. Rueckenschmerz mit
@@ -104,7 +112,7 @@ Das Lernpaket ersetzt keine aerztliche oder rechtliche Beratung und
 keinen Erste-Hilfe-Kurs.
 
 Behalten mit ZAM: Die Zelle "Gesunder Körper im Alltag (ZAM Academy)"
-(64 Karten in 16 Atomen) ist im Academy-Katalog verfuegbar.
+(88 Karten in 22 Atomen) ist im Academy-Katalog verfuegbar.
 Jede Karte fuehrt direkt zur passenden Lektion.
 ========================================================================
 `;

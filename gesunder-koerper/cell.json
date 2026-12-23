@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:gesunder-koerper",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Gesunder Körper im Alltag (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: Schlafdruck und innere Uhr, Schlafbedarf und Schlafmythen, Hilfe bei Schlafproblemen, Schlafen im Schichtdienst, Warnzeichen beim Sport, Bewegungswoche nach der WHO, Sprechtest und Schrittkurve, Sitzen, Wege und schwere Arbeit, Krafttraining mit kleiner Dosis, Grundbewegungen, Steigerung und Pausen, Gleichgewicht und Knochen, Rückenschmerz, Warnzeichen am Rücken, Heben und Lastmoment, Schreibtisch, Nacken und Knie. 64 Karten in 16 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 6: Schlafdruck und innere Uhr, Schlafbedarf und Schlafmythen, Hilfe bei Schlafproblemen, Schlafen im Schichtdienst, Warnzeichen beim Sport, Bewegungswoche nach der WHO, Sprechtest und Schrittkurve, Sitzen, Wege und schwere Arbeit, Krafttraining mit kleiner Dosis, Grundbewegungen, Steigerung und Pausen, Gleichgewicht und Knochen, Rückenschmerz, Warnzeichen am Rücken, Heben und Lastmoment, Schreibtisch, Nacken und Knie, Belastung steigern, Rückkehr nach einem Infekt, Hitze und UV-Strahlung, Herzinfarkt und Schlaganfall, Blutdruck und Rauchstopp, Früherkennung informiert wählen. 88 Karten in 22 Atomen.",
   "publisher": "ZAM Academy",
   "published_at": "2026-12-23T12:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/gesunder-koerper/",
       "checked": "2026-12-23",
-      "label": "ZAM Academy · Gesunder Körper im Alltag (LB 1 bis LB 4)"
+      "label": "ZAM Academy · Gesunder Körper im Alltag (LB 1 bis LB 6)"
     },
     {
       "uri": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/11.html",
@@ -541,6 +541,186 @@
       "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/",
       "checked": "2026-12-23",
       "label": "Dhillon, J. et al. (2023): Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up. Orthopaedic Journal of Sports Medicine 11(3), 23259671231152900. DOI 10.1177/23259671231152900"
+    },
+    {
+      "uri": "https://gesund.bund.de/muskelfaserriss",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Muskelfaserriss: Behandlung und Vorbeugung"
+    },
+    {
+      "uri": "https://www.escardio.org/news/press/press-releases/New-Guidelines-for-myocarditis-and-pericarditis-aim-to-improve-diagnosis-and-treatment-and-help-patients-return-to-exercise-and-work-more-quickly/",
+      "checked": "2026-12-23",
+      "label": "European Society of Cardiology: New Guidelines for myocarditis and pericarditis aim to improve diagnosis and treatment – and help patients return to exercise and work more quickly (29.08.2025)"
+    },
+    {
+      "uri": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/",
+      "checked": "2026-12-23",
+      "label": "Deutsches Rotes Kreuz: Hitzschlag - was tun?"
+    },
+    {
+      "uri": "https://www.dwd.de/DE/leistungen/hitzewarnung/hitzewarnung.html",
+      "checked": "2026-12-23",
+      "label": "Deutscher Wetterdienst: Hitzewarnung"
+    },
+    {
+      "uri": "https://www.bfs.de/DE/themen/opt/uv/uv-index/einfuehrung/einfuehrung_node.html",
+      "checked": "2026-12-23",
+      "label": "Bundesamt für Strahlenschutz: Was ist der UV-Index?"
+    },
+    {
+      "uri": "https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html",
+      "checked": "2026-12-23",
+      "label": "Bundesamt für Strahlenschutz: Tipps zum UV-Schutz"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Bluthochdruck (Hypertonie)"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/wie-wird-der-blutdruck-gemessen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Wie wird der Blutdruck gemessen?"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/mit-welchen-medikamenten-wird-bluthochdruck-behandelt.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Mit welchen Medikamenten wird Bluthochdruck behandelt?"
+    },
+    {
+      "uri": "https://www.leitlinien.de/themen/hypertonie/version-1/kapitel-3",
+      "checked": "2026-12-23",
+      "label": "Nationale VersorgungsLeitlinie Hypertonie, Version 1, Kapitel 3: Diagnostik der Hypertonie"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/rauchen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Rauchen"
+    },
+    {
+      "uri": "https://www.rauchfrei-info.de/",
+      "checked": "2026-12-23",
+      "label": "Bundesinstitut für Öffentliche Gesundheit: rauchfrei-info.de"
+    },
+    {
+      "uri": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Gesundheitsuntersuchungen („Check-up“)"
+    },
+    {
+      "uri": "https://gesund.bund.de/krebsfrueherkennung",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Informationen zu Krebsfrüherkennung"
+    },
+    {
+      "uri": "https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Entscheidungshilfe zum Mammographie-Screening (PDF, 19.12.2024)"
+    },
+    {
+      "uri": "https://www.g-ba.de/downloads/17-98-4774/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Frauen_bf.pdf",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Frauen (PDF, 16.01.2025)"
+    },
+    {
+      "uri": "https://www.g-ba.de/downloads/17-98-4778/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Maenner_bf.pdf",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Versicherteninformation Darmkrebs-Früherkennung für Männer (PDF, 16.01.2025)"
+    },
+    {
+      "uri": "https://www.g-ba.de/downloads/17-98-6054/2025-12-18_G-BA_VI_Lungenkrebsfrueherkennung_BF.pdf",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Versicherteninformation Lungenkrebs-Früherkennung (PDF, 18.12.2025)"
+    },
+    {
+      "uri": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/gebaermutterhalskrebs-screening/",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Programm zur Früherkennung von Gebärmutterhalskrebs"
+    },
+    {
+      "uri": "https://www.g-ba.de/downloads/17-98-4865/2025-01-16_G-BA_Versicherteninformation_Gebaermutterhalskrebsscreening_Frauen_20-34_bf.pdf",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Gebärmutterhalskrebs-Früherkennung für Frauen zwischen 20 und 34 Jahren (PDF, 16.01.2025)"
+    },
+    {
+      "uri": "https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung",
+      "checked": "2026-12-23",
+      "label": "Krebsinformationsdienst: Hautkrebsscreening und Hautkrebs-Früherkennung"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9",
+      "checked": "2026-12-23",
+      "label": "Robert Koch-Institut: Impfkalender, Stand Juli 2026 (PDF)"
+    },
+    {
+      "uri": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/28_26.html",
+      "checked": "2026-12-23",
+      "label": "Robert Koch-Institut: Epidemiologisches Bulletin 28/2026 (Aktualisierung der COVID-19-Impfempfehlung)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__20.html",
+      "checked": "2026-12-23",
+      "label": "SGB V: § 20 Primäre Prävention und Gesundheitsförderung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__25.html",
+      "checked": "2026-12-23",
+      "label": "SGB V: § 25 Gesundheitsuntersuchungen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110/",
+      "checked": "2026-12-23",
+      "label": "Schuster Brandt Frandsen, J. et al. (2025): How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. British Journal of Sports Medicine 59(17), 1203–1210. DOI 10.1136/bjsports-2024-109380"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411/",
+      "checked": "2026-12-23",
+      "label": "Dupuy, O. et al. (2018): An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis. Frontiers in Physiology 9, 403. DOI 10.3389/fphys.2018.00403"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127736/",
+      "checked": "2026-12-23",
+      "label": "Grande, A. J. et al. (2020): Exercise versus no exercise for the occurrence, severity, and duration of acute respiratory infections. Cochrane Database of Systematic Reviews 2020(4), CD010596.pub3. DOI 10.1002/14651858.CD010596.pub3"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639227/",
+      "checked": "2026-12-23",
+      "label": "Winklmayr, C. et al. (2022): Heat-Related Mortality in Germany From 1992 to 2021. Deutsches Ärzteblatt International. DOI 10.3238/arztebl.m2022.0202"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4602249/",
+      "checked": "2026-12-23",
+      "label": "Racinais, S. et al. (2015): Consensus recommendations on training and competing in the heat. British Journal of Sports Medicine 49(18), 1164–1173. DOI 10.1136/bjsports-2015-094915"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441266/",
+      "checked": "2026-12-23",
+      "label": "Emberson, J. et al. (2014): Effect of treatment delay, age, and stroke severity on the effects of intravenous thrombolysis with alteplase for acute ischaemic stroke: a meta-analysis of individual patient data from randomised trials. The Lancet 384(9958), 1929–1935. DOI 10.1016/S0140-6736(14)60584-5"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/",
+      "checked": "2026-12-23",
+      "label": "Cornelissen, V. A.; Smart, N. A. (2013): Exercise Training for Blood Pressure: A Systematic Review and Meta-analysis. Journal of the American Heart Association 2(1), e004473. DOI 10.1161/JAHA.112.004473"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4413837/",
+      "checked": "2026-12-23",
+      "label": "Mons, U. et al. (2015): Impact of smoking and smoking cessation on cardiovascular events and mortality among older adults: meta-analysis of individual participant data from prospective cohort studies of the CHANCES consortium. BMJ 350, h1551. DOI 10.1136/bmj.h1551"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042551/",
+      "checked": "2026-12-23",
+      "label": "Stead, L. F. et al. (2016): Combined pharmacotherapy and behavioural interventions for smoking cessation. Cochrane Database of Systematic Reviews 2016(3), CD008286.pub3. DOI 10.1002/14651858.CD008286.pub3"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495240/",
+      "checked": "2026-12-23",
+      "label": "Lindson, N. et al. (2023): Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses. Cochrane Database of Systematic Reviews 2023(9), CD015226.pub2. DOI 10.1002/14651858.CD015226.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353639/",
+      "checked": "2026-12-23",
+      "label": "Krogsbøll, L. T. et al. (2019): General health checks in adults for reducing morbidity and mortality from disease. Cochrane Database of Systematic Reviews 2019(1), CD009009.pub3. DOI 10.1002/14651858.CD009009.pub3"
     }
   ],
   "atoms": [
@@ -2628,6 +2808,796 @@
             {
               "text": "Eine feste Sitzhaltung muss während der gesamten Arbeitszeit eingehalten werden.",
               "reason": "Vorgesehen ist das Gegenteil: Platz für wechselnde Haltungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK0X2X6VKY9S8EFBNBN",
+      "atom_uri": "urn:zam:atom:01MAHPGJK0X2X6VKY9S8EFBNBN",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-steigern-muskelkater",
+      "title": "Belastung steigern, Muskelkater und Verletzung",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=steigern-muskelkater",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHGFM24BBQ9HF4VNVAJWQYA",
+          "rationale": "Auch beim Krafttraining steigerst du in kleinen Schritten und kommst nach Pausen vorsichtig zurück."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-5",
+          "topic_title": "Belastung steuern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK0KY2S6WZG9DN0TQAX",
+          "slug": "gk-laengster-lauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Womit vergleichst du den nächsten langen Lauf, damit der Sprung nicht zu groß wird?",
+          "concept": "Mit dem längsten Lauf der letzten 30 Tage.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=steigern-muskelkater",
+          "materiality": "material",
+          "sample_solution": "In einer Studie mit 5 205 Läuferinnen und Läufern waren Verletzungen häufiger, wenn ein Lauf mehr als 10 % länger war als dieser.",
+          "choice_distractors": [
+            {
+              "text": "Mit der Kilometersumme der letzten Woche.",
+              "reason": "Der Vergleich der Wochen hing in der Studie nicht mit Verletzungen zusammen."
+            },
+            {
+              "text": "Mit dem weitesten Lauf der letzten Jahre.",
+              "reason": "So weit zurück sagt ein Lauf wenig darüber, was du heute gewohnt bist."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mit dem längsten Lauf der letzten 30 Tage.",
+              "Mit der Durchschnittsstrecke der Laufgruppe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0WNETWQBJZR6RVQBS",
+          "slug": "gk-muskelkater-beginn",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Beim Sprint sticht es plötzlich in der Wade, du kannst kaum auftreten. Warum ist das wohl kein Muskelkater?",
+          "concept": "Muskelkater beginnt erst Stunden später und sticht nicht plötzlich.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=steigern-muskelkater",
+          "materiality": "material",
+          "sample_solution": "Ein plötzlicher, stechender Schmerz kann ein Muskelfaserriss sein: aufhören, kühlen, schonen und ärztlich ansehen lassen.",
+          "choice_distractors": [
+            {
+              "text": "Muskelkater gibt es nur in den Armen und nicht in den Waden.",
+              "reason": "Muskelkater kann jeden Muskel treffen, der ungewohnt belastet wurde."
+            },
+            {
+              "text": "Muskelkater tut niemals weh, er macht die Muskeln nur müde.",
+              "reason": "Muskelkater schmerzt durchaus, aber später und meist auf beiden Seiten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Muskelkater beginnt erst Stunden später und sticht nicht plötzlich.",
+              "Muskelkater dauert höchstens eine Stunde und ist dann wieder weg."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0V0RAJBZYDT24ZPEF",
+          "slug": "gk-zehn-auf-fuenfzehn",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein längster Lauf der letzten 30 Tage war 10 km. Wie kommst du vorsichtig auf 15 km?",
+          "concept": "Mit einem langen Lauf pro Woche, der jedes Mal höchstens etwa 10 % länger ist: 11, 12, 13, 14 und 15 km.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=steigern-muskelkater",
+          "materiality": "material",
+          "sample_solution": "Das ist eine vorsichtige Faustregel aus einer Beobachtungsstudie. Bei Schmerzen oder Krankheit bleibt die Strecke gleich oder wird kürzer.",
+          "choice_distractors": [
+            {
+              "text": "Mit einem einzigen Lauf über 15 km am nächsten Wochenende, wenn du an den anderen Tagen weniger läufst.",
+              "reason": "Weniger an den anderen Tagen gleicht den großen Sprung des einzelnen Laufs nicht aus."
+            },
+            {
+              "text": "Mit drei langen Läufen pro Woche, die jedes Mal 10 % länger sind, dann schaffst du es in zehn Tagen.",
+              "reason": "So kommen in einer Woche schon mehr als 30 % zusammen."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK03RYTVZEFF4XFCKNF",
+          "slug": "gk-muskelkater-hilfe",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was lindert Muskelkater nach den Studien etwas, und was ändert fast nichts?",
+          "concept": "Eine Massage lindert ihn etwas, Dehnen vorher oder nachher ändert fast nichts.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=steigern-muskelkater",
+          "materiality": "material",
+          "sample_solution": "Unter den verglichenen Methoden schnitt Massage in 99 Studien am besten ab. Muskelkater vergeht auch von allein.",
+          "choice_distractors": [
+            {
+              "text": "Kräftiges Dehnen lindert ihn stark, eine Massage macht ihn dagegen schlimmer.",
+              "reason": "Es ist eher umgekehrt: Massage half etwas, Dehnen kaum."
+            },
+            {
+              "text": "Ein harter Lauf am nächsten Tag lindert ihn, Pausen verlängern ihn dagegen.",
+              "reason": "Geraten wird, bis zum Abklingen zu pausieren oder weniger zu machen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK0M9AW5ACTZXQ9ZYED",
+      "atom_uri": "urn:zam:atom:01MAHPGJK0M9AW5ACTZXQ9ZYED",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-infekt-wiedereinstieg",
+      "title": "Nach einem Infekt wieder trainieren",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=infekt-wiedereinstieg",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Die Warnzeichen beim Sport gelten nach einem Infekt besonders."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-5",
+          "topic_title": "Belastung steuern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK0YJGGMPGFY3ZKVF4P",
+          "slug": "gk-fieber-lauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du hast Fieber, im Plan steht ein lockerer Lauf. Was tust du?",
+          "concept": "Du streichst den Lauf und ruhst dich aus.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=infekt-wiedereinstieg",
+          "materiality": "material",
+          "sample_solution": "Mit Fieber oder Gliederschmerzen ist Sport tabu, auch leichter. Der Infekt kann auf das Herz übergehen.",
+          "choice_distractors": [
+            {
+              "text": "Du läufst nur halb so weit und ganz langsam.",
+              "reason": "Mit Fieber gibt es auch kein leichtes Training."
+            },
+            {
+              "text": "Du läufst erst abends, wenn es kühler ist.",
+              "reason": "Die Uhrzeit ändert nichts daran, dass du krank bist."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du streichst den Lauf und ruhst dich aus.",
+              "Du läufst wie geplant und schwitzt es aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK00RECCCW8GM8XR2DM",
+          "slug": "gk-beschwerdefreie-tage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie lange solltest du nach einem gewöhnlichen Infekt ganz beschwerdefrei sein, bevor du wieder anfängst?",
+          "concept": "Mindestens zwei bis drei Tage.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=infekt-wiedereinstieg",
+          "materiality": "material",
+          "sample_solution": "Das ist eine fachliche Empfehlung. Dazu sollte die Treppe wieder leicht gehen, und nach Fieber fragst du in der Praxis nach.",
+          "choice_distractors": [
+            {
+              "text": "Mindestens zwei bis drei Stunden.",
+              "reason": "So kurz nach den letzten Beschwerden ist der Körper noch nicht erholt."
+            },
+            {
+              "text": "Mindestens zwei bis drei Monate.",
+              "reason": "So lange dauert die Pause nach einer Herzmuskelentzündung, nicht nach einem gewöhnlichen Infekt."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mindestens zwei bis drei Tage.",
+              "Gar nicht, nur das Fieber zählt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0GPP4BR3ND1NAFXKG",
+          "slug": "gk-herzmuskel-zeichen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Beschwerden nach einem Infekt können auf eine Herzmuskelentzündung hinweisen?",
+          "concept": "Luftnot, Schmerzen in der Brust, Herzstolpern oder ungewöhnlich starke und lange Erschöpfung.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=infekt-wiedereinstieg",
+          "materiality": "material",
+          "sample_solution": "Dann gilt: kein Sport, auch kein leichter, und noch heute ärztlich abklären. Bei Beschwerden in Ruhe rufst du die 112.",
+          "choice_distractors": [
+            {
+              "text": "Schnupfen, Kratzen im Hals, Niesen oder eine für einige Tage leicht belegte Stimme.",
+              "reason": "Das sind gewöhnliche Zeichen einer Erkältung."
+            },
+            {
+              "text": "Muskelkater, kalte Hände, Heißhunger oder häufiges Gähnen am späten Nachmittag.",
+              "reason": "Diese Zeichen sprechen nicht für eine Entzündung des Herzmuskels."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK0BJY5MYXK1ZA1P5QV",
+          "slug": "gk-training-erkaeltungen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Bekommt man durch regelmäßiges Ausdauertraining weniger Erkältungen? Was zeigen die Versuche?",
+          "concept": "Nein, mit und ohne Training steckten sich gleich viele an. Die Beweissicherheit ist allerdings niedrig.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=infekt-wiedereinstieg",
+          "materiality": "material",
+          "sample_solution": "Eine Übersicht mit 14 Versuchen fand keinen Unterschied bei der Zahl der Infekte. Für Herz und Kraft lohnt sich Bewegung trotzdem.",
+          "choice_distractors": [
+            {
+              "text": "Ja, mit Training steckte sich nur halb so oft jemand an. Die Beweissicherheit ist außerdem sehr hoch.",
+              "reason": "Die Versuche fanden keinen Unterschied, und die Beweissicherheit ist niedrig."
+            },
+            {
+              "text": "Nein, mit Training steckten sich sogar doppelt so viele an. Deshalb raten Fachleute davon ab.",
+              "reason": "Mehr Infekte gab es durch das Training nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK0SQTFN9GTZYVPQMWE",
+      "atom_uri": "urn:zam:atom:01MAHPGJK0SQTFN9GTZYVPQMWE",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-hitze-uv",
+      "title": "Bewegung bei Hitze und hoher UV-Strahlung",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Die Bewegungswoche bleibt das Ziel, bei Hitze ändern sich Uhrzeit und Länge."
+        },
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Verwirrtheit in der Hitze ist ein Warnzeichen wie Schmerz in der Brust."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-5",
+          "topic_title": "Belastung steuern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK0PWZD7K7FA71BA1A3",
+          "slug": "gk-hitze-uhrzeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Es gilt eine Hitzewarnung. Wann bewegst du dich draußen am besten?",
+          "concept": "Früh am Morgen, solange es noch kühl ist.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
+          "materiality": "material",
+          "sample_solution": "Der Wetterdienst rät, Anstrengendes auf die frühen Morgenstunden zu legen. Blieb die Nacht sehr warm, fällt die Einheit besser aus.",
+          "choice_distractors": [
+            {
+              "text": "Am Mittag, weil es da noch nicht so heiß ist.",
+              "reason": "Mittags ist die UV-Strahlung am stärksten, und die Hitze ist schon groß."
+            },
+            {
+              "text": "Am Nachmittag, weil die Sonne schon sinkt.",
+              "reason": "Am Nachmittag ist es am heißesten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Früh am Morgen, solange es noch kühl ist.",
+              "Um 16 Uhr, weil der Körper dann wach ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK02AFNJR7N7D6E3MFH",
+          "slug": "gk-hitzschlag-erkennen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Jemand ist nach dem Sport in der Hitze erschöpft. Welches Zeichen macht daraus einen Notfall?",
+          "concept": "Die Person wird verwirrt oder benommen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
+          "materiality": "material",
+          "sample_solution": "Eine Störung des Bewusstseins spricht für einen Hitzschlag. Ruf sofort die 112 und kühl die Person.",
+          "choice_distractors": [
+            {
+              "text": "Die Person hat Durst und schwitzt stark.",
+              "reason": "Das passt zu einer Hitzeerschöpfung: Schatten, kühlen, trinken."
+            },
+            {
+              "text": "Die Person will sich in Ruhe hinsetzen.",
+              "reason": "Hinsetzen im Schatten ist bei Erschöpfung genau richtig."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Person wird verwirrt oder benommen.",
+              "Die Person hat rote Wangen vom Laufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0X8VPQ02Z29PXB2GM",
+          "slug": "gk-hitzschlag-handeln",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Eine Läuferin ist in der Hitze sehr heiß und redet wirr. Was tust du?",
+          "concept": "Die 112 rufen, sie in den Schatten bringen und sofort kühlen, zum Beispiel mit kaltem Wasser und nassen Tüchern.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
+          "materiality": "material",
+          "sample_solution": "Zu trinken bekommt nur, wer ganz wach ist. Du kühlst weiter und bleibst da, bis der Rettungsdienst übernimmt.",
+          "choice_distractors": [
+            {
+              "text": "Ihr viel zu trinken geben, sie weitergehen lassen und die 112 erst rufen, wenn es nach einer Stunde nicht besser ist.",
+              "reason": "Verwirrte Menschen können sich verschlucken, und beim Hitzschlag zählen Minuten."
+            },
+            {
+              "text": "Sie warm zudecken, die Beine hochlegen und sie erst einmal schlafen lassen, damit sich der Kreislauf erholt.",
+              "reason": "Zudecken hält die Wärme fest. Sie braucht Kühlung und den Rettungsdienst."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK0J6TAATZC1ENSM3D5",
+          "slug": "gk-uv-mittags",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum reicht es im Sommer nicht, für Sport im Freien nur auf die Temperatur zu achten?",
+          "concept": "Die UV-Strahlung ist schon mittags am stärksten, am heißesten wird es oft erst am Nachmittag.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
+          "materiality": "material",
+          "sample_solution": "Ab einem UV-Index von 3 brauchst du mittags Schatten, Kleidung, Hut und Sonnencreme, auch wenn es nicht heiß ist.",
+          "choice_distractors": [
+            {
+              "text": "Die UV-Strahlung ist abends am stärksten, am heißesten wird es oft schon am frühen Vormittag.",
+              "reason": "Beides liegt anders: UV-Strahlung mittags, Hitze am Nachmittag."
+            },
+            {
+              "text": "Die UV-Strahlung gibt es nur bei Hitze, an kühlen Tagen kann die Haut deshalb nie verbrennen.",
+              "reason": "Auch an kühlen Tagen kann die UV-Strahlung hoch sein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK0S808N66J0DBWTMFC",
+      "atom_uri": "urn:zam:atom:01MAHPGJK0S808N66J0DBWTMFC",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-herzinfarkt-schlaganfall",
+      "title": "Herzinfarkt und Schlaganfall: die ersten Minuten",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGFX6CCS3APTZXK777",
+          "rationale": "Dort lernst du die Notrufzeichen beim Sport, hier die Gründe für die Eile."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-6",
+          "topic_title": "Notfälle & Vorsorge"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK0CA4R3W1G5GW5G72X",
+          "slug": "gk-infarkt-ohne-schmerz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Kann ein Herzinfarkt ohne Schmerzen in der Brust auftreten?",
+          "concept": "Ja, Luftnot und Übelkeit können die einzigen Zeichen sein.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
+          "materiality": "material",
+          "sample_solution": "Das kommt besonders bei Frauen vor. Auch dann rufst du sofort die 112 und wartest nicht bis zum Morgen.",
+          "choice_distractors": [
+            {
+              "text": "Nein, ohne Schmerzen in der Brust ist es nur der Magen.",
+              "reason": "So werden Herzinfarkte übersehen, besonders bei Frauen."
+            },
+            {
+              "text": "Ja, aber ohne Schmerzen hat es Zeit bis zum Morgen.",
+              "reason": "Auch dann ist ein Gefäß verschlossen und muss schnell geöffnet werden."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ja, Luftnot und Übelkeit können die einzigen Zeichen sein.",
+              "Nein, ein Herzinfarkt tut immer sehr stark in der Brust weh."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0SYR4SJBKZ0D1BKA9",
+          "slug": "gk-zeichen-verschwunden",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Jemand konnte zehn Minuten nur undeutlich sprechen, jetzt ist alles wieder normal. Was tust du?",
+          "concept": "Trotzdem sofort die 112 rufen, es kann ein Vorbote sein.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
+          "materiality": "material",
+          "sample_solution": "Eine kurze Durchblutungsstörung im Gehirn geht oft einem Schlaganfall voraus. Die Ursache muss gleich gesucht werden.",
+          "choice_distractors": [
+            {
+              "text": "Erst einmal abwarten, denn es ist ja schon wieder vorbei.",
+              "reason": "Verschwundene Zeichen sind keine Entwarnung."
+            },
+            {
+              "text": "Nächste Woche einen Termin machen, es eilt jetzt nicht.",
+              "reason": "So eine kurze Störung geht oft einem Schlaganfall voraus, deshalb eilt es."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Trotzdem sofort die 112 rufen, es kann ein Vorbote sein.",
+              "Ein Glas Wasser geben und die Person früh schlafen schicken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0A80Q2RJS6PGJ18KJ",
+          "slug": "gk-fast-test",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Mit welchen drei Prüfungen erkennst du einen Verdacht auf Schlaganfall?",
+          "concept": "Die Person lächeln lassen, beide Arme nach vorn strecken lassen und einen einfachen Satz nachsprechen lassen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
+          "materiality": "material",
+          "sample_solution": "Das ist der FAST-Test: Face, Arms, Speech. T steht für Time: Schon ein auffälliges Zeichen heißt sofort 112.",
+          "choice_distractors": [
+            {
+              "text": "Den Puls eine Minute lang zählen, Fieber messen und die Person auf einem Bein stehen lassen.",
+              "reason": "Puls, Fieber und Einbeinstand zeigen einen Schlaganfall nicht zuverlässig."
+            },
+            {
+              "text": "Die Person die Augen schließen, tief einatmen und so lange wie möglich die Luft anhalten lassen.",
+              "reason": "Damit prüfst du weder Gesicht noch Arme noch Sprache."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK0RB4S0WW1TCPZRP5N",
+          "slug": "gk-uhrzeit-schlaganfall",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum merkst du dir beim Schlaganfall, wann die Zeichen begonnen haben?",
+          "concept": "Das Medikament gegen das Gerinnsel hilft nur früh. Gesichert ist der Nutzen bis viereinhalb Stunden.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
+          "materiality": "material",
+          "sample_solution": "Bei Behandlung in den ersten drei Stunden waren später 33 statt 23 von 100 Menschen ohne wesentliche Behinderung.",
+          "choice_distractors": [
+            {
+              "text": "Der Rettungsdienst fährt nur in den ersten Stunden. Danach ist allein die Hausarztpraxis zuständig.",
+              "reason": "Der Rettungsdienst kommt immer. Es geht um die Behandlung in der Klinik."
+            },
+            {
+              "text": "Das Medikament gegen das Gerinnsel wirkt erst spät. Vor Ablauf von sechs Stunden schadet es nur.",
+              "reason": "Es ist umgekehrt: Je früher es gegeben wird, desto größer ist der Nutzen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK0R03MXDGW9ENVTD3H",
+      "atom_uri": "urn:zam:atom:01MAHPGJK0R03MXDGW9ENVTD3H",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-blutdruck-rauchstopp",
+      "title": "Blutdruck messen und Hilfe beim Rauchstopp",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=blutdruck-rauchstopp",
+      "prerequisites": [
+        {
+          "atom_id": "01MAH2YCNGG2AAX098R7SMPHQQ",
+          "rationale": "Regelmäßige Bewegung ist einer der Hebel gegen hohen Blutdruck."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-6",
+          "topic_title": "Notfälle & Vorsorge"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK09X36NYWVMCZMDD34",
+          "slug": "gk-grenze-zuhause",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Ab welchem Wert gilt der Blutdruck bei Messungen zu Hause als erhöht?",
+          "concept": "Ab 135 zu 85 mmHg im Mittel einer Woche.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=blutdruck-rauchstopp",
+          "materiality": "material",
+          "sample_solution": "In der Praxis liegt die Grenze bei 140 zu 90 mmHg. Es reicht, wenn einer der beiden Werte die Grenze erreicht.",
+          "choice_distractors": [
+            {
+              "text": "Ab 140 zu 90 mmHg im Mittel einer Woche.",
+              "reason": "Diese Grenze gilt für Messungen in der Praxis."
+            },
+            {
+              "text": "Ab 180 zu 110 mmHg bei einer Messung.",
+              "reason": "So hohe Werte sind ein Grund, bald anzurufen. Erhöht ist der Blutdruck schon viel früher."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ab 135 zu 85 mmHg im Mittel einer Woche.",
+              "Ab 120 zu 70 mmHg bei einer Messung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0XPMNSV8JVSHRW0ER",
+          "slug": "gk-tabletten-weiter",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Mit Tabletten sind deine Blutdruckwerte wieder gut. Was machst du?",
+          "concept": "Du nimmst sie weiter und besprichst Änderungen in der Praxis.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=blutdruck-rauchstopp",
+          "materiality": "material",
+          "sample_solution": "Gute Werte zeigen, dass die Behandlung wirkt. Bei Nebenwirkungen hilft oft eine andere Dosis oder ein anderes Mittel.",
+          "choice_distractors": [
+            {
+              "text": "Du setzt sie ab, denn der hohe Blutdruck ist jetzt geheilt.",
+              "reason": "Ohne die Tabletten steigt der Blutdruck meist wieder."
+            },
+            {
+              "text": "Du nimmst sie nur noch an Tagen, an denen du dich unwohl fühlst.",
+              "reason": "Hohen Blutdruck spürst du meistens nicht."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du nimmst sie weiter und besprichst Änderungen in der Praxis.",
+              "Du halbierst die Dosis und wartest ab, ob die Werte so bleiben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0QJNFXNS97RV4K54K",
+          "slug": "gk-blutdruck-messreihe",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Wie misst du den Blutdruck zu Hause so, dass der Wert zählt?",
+          "concept": "Erst fünf Minuten ruhig sitzen, dann am Oberarm messen: eine Woche lang morgens und abends je zweimal.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=blutdruck-rauchstopp",
+          "materiality": "material",
+          "sample_solution": "Dann bildest du den Mittelwert. Zwischen zwei Messungen liegen ein bis zwei Minuten, und du redest dabei nicht.",
+          "choice_distractors": [
+            {
+              "text": "Gleich nach dem Treppensteigen am Handgelenk messen: einmal im Monat, am besten immer im Stehen.",
+              "reason": "Nach Anstrengung ist der Wert erhöht, und eine einzelne Messung sagt wenig."
+            },
+            {
+              "text": "Beim Fernsehen und Reden am Oberarm messen: so oft hintereinander, bis endlich ein guter Wert kommt.",
+              "reason": "Reden erhöht den Wert, und es zählt der Mittelwert, nicht der beste."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK0HTF1MEVT4R83Z7EB",
+          "slug": "gk-rauchstopp-kombination",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Welche Hilfe beim Rauchstopp hat in Studien die besten Aussichten?",
+          "concept": "Beratung oder ein Kurs, kombiniert mit Nikotinersatz oder einem Medikament wie Vareniclin.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=blutdruck-rauchstopp",
+          "materiality": "material",
+          "sample_solution": "Damit wurden 1,8-mal so viele Menschen rauchfrei wie mit wenig oder keiner Unterstützung. Mehrere Anläufe sind normal.",
+          "choice_distractors": [
+            {
+              "text": "Ein fester Wille ganz ohne Hilfe, weil Beratung und Medikamente den Erfolg eher verhindern.",
+              "reason": "Mit Unterstützung gelang der Rauchstopp in den Studien häufiger."
+            },
+            {
+              "text": "Der Umstieg auf Tabakerhitzer, weil damit keine Beratung und kein Medikament mehr nötig sind.",
+              "reason": "Tabakerhitzer sind zum Aufhören nicht geeignet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAHPGJK09YS0Q33BYM9JJ6T4",
+      "atom_uri": "urn:zam:atom:01MAHPGJK09YS0Q33BYM9JJ6T4",
+      "namespace": "zam-academy-gesunder-koerper",
+      "slug": "gk-vorsorge-entscheiden",
+      "title": "Nutzen und Schaden von Früherkennung",
+      "domain": "lebensfuehrung/koerper-alltag",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=vorsorge-entscheiden",
+      "prerequisites": [
+        {
+          "atom_id": "01MAHPGJK0R03MXDGW9ENVTD3H",
+          "rationale": "Auch dort sind relative Zahlen erst mit dem eigenen Risiko verständlich."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gesunder-koerper",
+          "topic_code": "etappe-6",
+          "topic_title": "Notfälle & Vorsorge"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAHPGJK0MPSTZ21CQ6K2HDN5",
+          "slug": "gk-anspruch-nutzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Die Krankenkasse bezahlt eine Früherkennung. Ist damit bewiesen, dass sie dir nützt?",
+          "concept": "Nein, ein Anspruch sagt noch nichts über den belegten Nutzen.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=vorsorge-entscheiden",
+          "materiality": "material",
+          "sample_solution": "Anspruch, Empfehlung und belegter Nutzen sind drei verschiedene Dinge. Frag nach Zahlen für Nutzen und Nachteile.",
+          "choice_distractors": [
+            {
+              "text": "Ja, bezahlt wird nur, was nachweislich das Leben verlängert.",
+              "reason": "Bei allgemeinen Check-ups starben in Studien gleich viele Menschen wie ohne."
+            },
+            {
+              "text": "Nein, was die Kasse bezahlt, hat grundsätzlich keinen Nutzen.",
+              "reason": "Manche bezahlten Angebote nützen nachweislich."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, ein Anspruch sagt noch nichts über den belegten Nutzen.",
+              "Ja, sonst würde die Kasse dir keine Einladung schicken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK0W8B0Q8ZG5W754EYA",
+          "slug": "gk-ueberdiagnose",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist eine Überdiagnose?",
+          "concept": "Ein echter Befund, der dir sonst nie Beschwerden gemacht hätte.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=vorsorge-entscheiden",
+          "materiality": "material",
+          "sample_solution": "Er wird meist trotzdem behandelt, weil niemand weiß, bei wem er harmlos geblieben wäre.",
+          "choice_distractors": [
+            {
+              "text": "Ein auffälliger Befund, der sich später als Irrtum herausstellt.",
+              "reason": "Das ist ein falscher Alarm. Bei der Überdiagnose ist der Befund echt."
+            },
+            {
+              "text": "Ein ernster Befund, der bei der Untersuchung übersehen wurde.",
+              "reason": "Das ist ein übersehener Befund, also das Gegenteil."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein echter Befund, der dir sonst nie Beschwerden gemacht hätte.",
+              "Ein harmloser Befund, den zwei Praxen verschieden beurteilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAHPGJK04PSV2Y0GVQW1SGCD",
+          "slug": "gk-relativ-absolut",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "In zehn Jahren bekamen 98 statt 120 von 10 000 Eingeladenen Darmkrebs. Die Werbung sagt „18 % weniger“. Wie groß ist der Unterschied in absoluten Zahlen?",
+          "concept": "22 von 10 000 Menschen weniger. Beide Angaben stimmen, aber nur diese zeigt die Größe.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=vorsorge-entscheiden",
+          "materiality": "material",
+          "sample_solution": "120 − 98 = 22. Und 22 sind rund 18 % von 120. Frag bei Prozentangaben immer: Prozent wovon?",
+          "choice_distractors": [
+            {
+              "text": "1 800 von 10 000 Menschen weniger. So viele sind es, wenn man 18 % von allen Eingeladenen nimmt.",
+              "reason": "Die 18 % beziehen sich auf die 120 Erkrankten und nicht auf alle 10 000."
+            },
+            {
+              "text": "98 von 10 000 Menschen weniger. So viele bleiben gesund, weil sie zur Untersuchung gegangen sind.",
+              "reason": "98 ist die Zahl derer, die trotz Einladung erkrankten."
+            }
+          ]
+        },
+        {
+          "id": "01MAHPGJK0KD76KMBBVYJXN3N5",
+          "slug": "gk-beschwerden-abklaeren",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Dein letzter Stuhltest zur Früherkennung war unauffällig. Jetzt siehst du Blut im Stuhl. Was tust du?",
+          "concept": "Bald ärztlich untersuchen lassen und nicht auf den nächsten Test warten. Früherkennung ist für Menschen ohne Beschwerden da.",
+          "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=vorsorge-entscheiden",
+          "materiality": "material",
+          "sample_solution": "Kein Test findet alles. Neue Beschwerden sind immer ein Grund für eine Untersuchung.",
+          "choice_distractors": [
+            {
+              "text": "Bis zum nächsten Stuhltest warten und nichts weiter tun. Ein unauffälliges Ergebnis schließt Krebs für zwei Jahre aus.",
+              "reason": "Kein Test findet alles, und zwischen zwei Tests kann etwas Neues entstehen."
+            },
+            {
+              "text": "Den Stuhltest gleich zu Hause wiederholen und abwarten. Ist er wieder unauffällig, brauchst du keine Untersuchung.",
+              "reason": "Bei sichtbarem Blut hilft kein weiterer Test für zu Hause, sondern eine Untersuchung."
             }
           ]
         }
