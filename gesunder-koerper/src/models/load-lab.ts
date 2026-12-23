@@ -77,7 +77,7 @@ export const LOAD_WEEKS: readonly LoadWeek[] = [
       },
       {
         weekday: 3,
-        text: "Gestern gab es zum ersten Mal Bergsprints. Heute ziehen beide Waden. Geplant sind 5 km.",
+        text: "Gestern ist Alex mit einem Kind lange Seil gesprungen, zum ersten Mal seit Jahren. Heute ziehen beide Waden. Geplant sind 5 km.",
         lines: ["beide Waden", "ziehen seit", "heute früh"],
         km: 5,
         easyKm: 2.5,
@@ -85,7 +85,7 @@ export const LOAD_WEEKS: readonly LoadWeek[] = [
           train: c("Das klingt nach Muskelkater. Gefährlich ist er nicht, die Waden brauchen aber noch etwas Zeit."),
           easier: c("Das ist besser als der volle Lauf. Die Herzstiftung rät aber, bei Muskelkater zu pausieren, bis er weg ist."),
           move: c("Morgens ist der Muskelkater auch noch da."),
-          pause: r("Beide Seiten, einen Tag nach neuen Übungen: Das ist Muskelkater. Er vergeht von allein."),
+          pause: r("Beide Seiten, einen Tag nach ungewohnter Belastung: Das ist Muskelkater. Er vergeht von allein."),
           doctor: c("Muskelkater muss niemand untersuchen. Anders wäre es bei einem plötzlichen, stechenden Schmerz."),
           "call-112": c("Muskelkater ist kein Notfall."),
         },

@@ -937,6 +937,13 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://gesund.bund.de/krebsfrueherkennung",
   },
   {
+    id: "kid-prostata",
+    short: "Krebsinformationsdienst: Prostata",
+    label:
+      "Krebsinformationsdienst: Prostatakrebs: Vorsorge, Früherkennung und PSA-Wert",
+    url: "https://www.krebsinformationsdienst.de/prostatakrebs/frueherkennung",
+  },
+  {
     id: "gba-mammographie",
     short: "G-BA: Entscheidungshilfe Mammographie",
     label:
@@ -1195,6 +1202,18 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     short: "Bretthauer 2022",
     label:
       "Bretthauer, M. et al. (2022): Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death. New England Journal of Medicine 387(17), 1547–1556. DOI 10.1056/NEJMoa2208375",
+  },
+  {
+    id: "thomalla-2018",
+    short: "Thomalla 2018",
+    label:
+      "Thomalla, G. et al. (2018): MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset. New England Journal of Medicine 379(7), 611–622. DOI 10.1056/NEJMoa1804355",
+  },
+  {
+    id: "nogueira-2018",
+    short: "Nogueira 2018",
+    label:
+      "Nogueira, R. G. et al. (2018): Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct. New England Journal of Medicine 378(1), 11–21. DOI 10.1056/NEJMoa1706442",
   },
 ];
 

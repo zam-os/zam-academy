@@ -361,18 +361,20 @@ describe("safety and honesty of the content", () => {
     for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "dhillon-2023", "schuster-2025", "winklmayr-2022", "jha-2013", "mons-2015"]) {
       expect(kindsOf(id), id).toEqual(["association"]);
     }
-    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024", "dupuy-2018", "grande-2020", "emberson-2014", "cornelissen-2013", "ettehad-2016", "stead-2016", "lindson-2023", "krogsboll-2019", "bretthauer-2022"]) {
+    for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024", "dupuy-2018", "grande-2020", "emberson-2014", "cornelissen-2013", "ettehad-2016", "stead-2016", "lindson-2023", "krogsboll-2019", "bretthauer-2022", "thomalla-2018", "nogueira-2018"]) {
       expect(kindsOf(id), id).toEqual(["experiment"]);
     }
     // Statutes are neither advice nor a finding.
     const isLaw = (id: string) => /^(arbzg|lasthandhabv|arbstaettv|sgb5)-/.test(id);
     for (const c of claims) {
-      expect(c.kind === "law", c.statement).toBe(c.refs.every(isLaw));
+      // A right stands in the statute; the pages after it only give its present limits.
+      expect(c.kind === "law", c.statement).toBe(isLaw(c.refs[0]!));
+      if (c.kind !== "law") expect(c.refs.some(isLaw), c.statement).toBe(false);
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       // A risk ratio from watching people never sounds like an effect.
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(8);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(9);
     for (const id of ["schlafbedarf-schlafmythen", "bewegungswoche"]) expect(textOf(id), id).toMatch(/keine Ursache/);
     expect(textOf("schritte-intensitaet")).toMatch(/ein beobachteter Zusammenhang/);
     expect(textOf("sitzen-wege-snacks")).toMatch(/Ob daraus über Jahre weniger Krankheit wird, haben diese Versuche nicht geprüft/);
@@ -498,10 +500,10 @@ describe("safety and honesty of the content", () => {
 
   it("calls the 112 and cools at once whenever somebody in the heat is confused", () => {
     const [heat] = noteText("hitze-uv") as [string];
-    expectInOrder(heat, ["verwirrt, benommen oder bewusstlos", "Ruf sofort die 112", "Schatten", "so schnell wie möglich", "nur, wenn sie ganz wach ist"]);
-    expectInOrder(findLesson("hitze-uv")!.paragraphs[5]!.text, ["Hitzeerschöpfung", "trinkst", "verwirrt oder benommen", "sofort die 112"]);
+    expectInOrder(heat, ["verwirrt, benommen oder bewusstlos", "Ruf zuerst die 112", "Schatten", "so schnell wie möglich", "nur, wenn sie ganz wach ist", "Reagiert sie nicht", "Atmet sie normal", "stabile Seitenlage", "Atmet sie nicht normal, fang sofort an zu drücken"]);
+    expectInOrder(findLesson("hitze-uv")!.paragraphs[5]!.text, ["Hitzeerschöpfung", "trinkst", "verwirrt oder benommen", "sofort die 112", "Reagiert die Person nicht mehr", "stabile Seitenlage, sonst drücken"]);
     expect(card("hitzschlag-handeln").concept).toMatch(/^Die 112 rufen, .* sofort kühlen/);
-    expect(card("hitzschlag-handeln").sample_solution).toMatch(/nur, wer ganz wach ist/);
+    expect(card("hitzschlag-handeln").sample_solution).toMatch(/nur, wer ganz wach ist.*atmet nicht normal, fängst du an zu drücken/);
     // Both dangers have their own hour: the sun at noon, the heat in the afternoon.
     expect(findLesson("hitze-uv")!.paragraphs[2]!.text).toMatch(/mittags am höchsten, während es oft erst am Nachmittag am heißesten wird/);
     expect(card("uv-mittags").concept).toMatch(/mittags am stärksten, am heißesten wird es oft erst am Nachmittag/);
@@ -514,13 +516,17 @@ describe("safety and honesty of the content", () => {
     // The same notes as in the lesson on starting, word for word.
     expect(lesson.safetyNotes!.slice(1)).toEqual(findLesson("sicher-beginnen-warnzeichen")!.safetyNotes!.slice(0, 3));
     expect(card("infarkt-ohne-schmerz").concept).toBe("Ja, Luftnot und Übelkeit können die einzigen Zeichen sein.");
-    expectInOrder(lesson.paragraphs[3]!.text, ["prüfen, rufen, drücken", "erst die Atmung zu prüfen", "Heute kommt der Notruf vorher", "die Leitstelle hilft dir"]);
+    expectInOrder(lesson.paragraphs[4]!.text, ["prüfen, rufen, drücken", "erst die Atmung zu prüfen", "Heute kommt der Notruf vorher", "die Leitstelle hilft dir"]);
     expect(lesson.workshop.entries.map((e) => /112 rufen|Atmung beurteilen|Herzdruckmassage/.exec(e.text)?.[0] ?? "")).toEqual(["", "112 rufen", "Atmung beurteilen", "Herzdruckmassage", ""]);
     expectInOrder(lesson.paragraphs[1]!.text, ["Face", "Arms", "Speech", "Time", "sofort die 112", "findet nicht jeden Schlaganfall"]);
     expect(card("zeichen-verschwunden").concept).toMatch(/^Trotzdem sofort die 112 rufen/);
     // The benefit of the drug is told together with its harm.
     expectInOrder(lesson.paragraphs[2]!.text, ["33 von 100", "ohne das Mittel 23", "35 gegen 30", "kein sicherer Vorteil", "7 von 100", "1 von 100"]);
     expect(card("uhrzeit-schlaganfall").sample_solution).toContain("33 statt 23 von 100");
+    // No time window may keep anybody from calling.
+    expectInOrder(lesson.paragraphs[3]!.text, ["Zu spät für den Anruf ist es trotzdem nie", "sofort die 112", "schon Stunden her", "mit den Zeichen aufwacht"]);
+    expect(card("uhrzeit-schlaganfall").sample_solution).toMatch(/Die 112 rufst du auch, wenn es schon Stunden her ist/);
+    expect(FIGURES["first-minutes"]!.parts[3]!.detail).toMatch(/Die 112 rufst du aber auch viele Stunden später und wenn jemand mit den Zeichen aufwacht/);
   });
 
   it("names place and period with every limit of the blood pressure and never stops a medicine", () => {
@@ -529,7 +535,10 @@ describe("safety and honesty of the content", () => {
     expect(lesson.takeaway).toMatch(/140 zu 90 in der Praxis und ab 135 zu 85 im Wochenmittel zu Hause/);
     expect(card("grenze-zuhause").concept).toBe("Ab 135 zu 85 mmHg im Mittel einer Woche.");
     expect(card("grenze-zuhause").sample_solution).toMatch(/In der Praxis liegt die Grenze bei 140 zu 90/);
-    expectInOrder(noteText("blutdruck-rauchstopp")[0]!, ["sofort 112", "180 zu 110", "nach 30 Minuten noch einmal", "noch heute"]);
+    expectInOrder(noteText("blutdruck-rauchstopp")[0]!, ["sofort 112", "mehr als 180", "mehr als 110", "nach 30 Minuten noch einmal", "noch heute", "Ist nur einer der beiden Werte so hoch"]);
+    // All six signs of the source come before the advice to rest and measure again.
+    const [beforeRest] = noteText("blutdruck-rauchstopp")[0]!.split("ohne solche Beschwerden");
+    for (const sign of ["Luftnot", "Enge in der Brust", "Lähmung", "Krampfanfall", "Verwirrtheit", "Seh- oder Sprechstörungen"]) expect(beforeRest).toContain(sign);
     expect(noteText("blutdruck-rauchstopp")[1]).toMatch(/^Verordnete Medikamente setzt du nie allein ab/);
     expect(card("tabletten-weiter").concept).toMatch(/^Du nimmst sie weiter/);
     const days = [141, 138, 136, 134, 140, 137, 133];
@@ -549,7 +558,7 @@ describe("safety and honesty of the content", () => {
     expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[1]!.text, ["98 von 10 000", "120", "18 % weniger", "22 von 10 000 weniger", "nicht einmal die Hälfte", "nicht sicher"]);
     expect([120 - 98, Math.round(((120 - 98) / 120) * 100)]).toEqual([22, 18]);
     expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[2]!.text, ["3 bis 8 weniger", "11 bis 15"]);
-    expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[0]!.text, ["Anspruch", "Empfehlung", "belegter Nutzen", "genauso viele Menschen wie ohne"]);
+    expectInOrder(findLesson("vorsorge-entscheiden")!.paragraphs[0]!.text, ["Anspruch", "Empfehlung", "belegter Nutzen", "genauso viele Menschen wie ohne", "Prostata", "raten aber inzwischen davon ab"]);
     // Every age limit carries its date, and none of them is learnt by heart from a card.
     expect(findLesson("vorsorge-entscheiden")!.paragraphs[3]!.text).toMatch(/Stand \d{2}\.\d{2}\.\d{4}\. Solche Grenzen ändern sich/);
     const cards = JSON.stringify(cell.atoms.slice(19).flatMap((a) => a.practice_items.map((i) => [i.question, i.concept, i.sample_solution, i.choice_distractors])));
@@ -736,6 +745,8 @@ describe("figures", () => {
     expect(new Set(runs.map(([km]) => km)).has(10)).toBe(true);
     for (const [km, height] of runs) expect(height! / km!, `${km}`).toBeCloseTo(runs[0]![1]! / runs[0]![0]!, 5);
     expect(FIGURES["longest-run"]!.parts.slice(1).map((p) => p.label)).toEqual(["11 km", "13 km", "15 km", "21 km"]);
+    // The rates of the study belong to these steps, in this order (schuster-2025).
+    expectInOrder(renderFigure("longest-run", 0), ["10 % mehr", "Vergleich", "30 % mehr", "1,64-mal", "50 % mehr", "1,52-mal", "110 % mehr", "2,28-mal"]);
 
     // The curves say what the text says: 17 °C at six, 34 °C at half past four, the sun strongest shortly after one.
     expect([temperatureAt(6), temperatureAt(16.5)].map((t) => Math.round(t))).toEqual([17, 34]);

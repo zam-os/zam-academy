@@ -10,7 +10,7 @@ const PERSON_PX = 4.6;
 
 const TRAINING = [
   { name: "Ausdauer", value: 3.5, sure: true },
-  { name: "Kraft, bewegt", value: 1.8, sure: true },
+  { name: "Kraft, dynamisch", value: 1.8, sure: true },
   { name: "Halteübungen", value: 10.9, sure: false },
 ] as const;
 const PRESSURE_DROP = [
@@ -108,7 +108,7 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
         id: "time",
         label: "Zeit",
         subtitle: "Früh behandelt hilft mehr",
-        detail: "Von 100 Menschen waren später 33 statt 23 ohne wesentliche Behinderung, wenn das Medikament in den ersten drei Stunden kam. Nach viereinhalb Stunden war der Unterschied nicht mehr gesichert. Merk dir deshalb die Uhrzeit, zu der es angefangen hat.",
+        detail: "Von 100 Menschen waren später 33 statt 23 ohne wesentliche Behinderung, wenn das Medikament in den ersten drei Stunden kam. Nach viereinhalb Stunden war der Unterschied in diesen Versuchen nicht mehr gesichert. Merk dir deshalb die Uhrzeit, zu der es angefangen hat. Die 112 rufst du aber auch viele Stunden später und wenn jemand mit den Zeichen aufwacht.",
       },
       {
         id: "arrest",
@@ -162,7 +162,7 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
         id: "training",
         label: "Training",
         subtitle: "Senkt den oberen Blutdruckwert etwas",
-        detail: "Ausdauertraining senkte ihn im Schnitt um 3,5 mmHg, Krafttraining mit Bewegung um 1,8. Halteübungen kamen auf 10,9, geprüft wurden sie aber nur in wenigen kleinen Studien.",
+        detail: "Ausdauertraining senkte ihn im Schnitt um 3,5 mmHg, dynamisches Krafttraining um 1,8. Halteübungen kamen auf 10,9, geprüft wurden sie aber nur in wenigen kleinen Studien.",
       },
       {
         id: "pressure",

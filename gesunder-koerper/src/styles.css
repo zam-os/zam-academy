@@ -922,6 +922,12 @@ dialog.app-dialog h1 {
   grid-column: 1 / -1;
 }
 
+/* A question that is not asked yet takes no room. */
+.lab-steps > :empty,
+.lab-steps:not(:has(fieldset)) {
+  display: none;
+}
+
 /* Radio or checkbox group whose option texts stay fully readable on small screens */
 .lab-choice {
   display: grid;

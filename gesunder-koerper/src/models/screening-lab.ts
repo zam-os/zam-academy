@@ -32,8 +32,9 @@ export const OFFERS: readonly Offer[] = [
   { id: "cervix-pap", name: "Gebärmutterhals", group: "Früherkennung", sex: "f", from: 20, to: 34, rhythm: "jährlich, Abstrich", ref: "gba-zervix" },
   { id: "cervix-co", name: "Gebärmutterhals", group: "Früherkennung", sex: "f", from: 35, rhythm: "alle drei Jahre, plus HPV-Test", ref: "gba-zervix" },
   { id: "skin", name: "Hautkrebs", group: "Früherkennung", from: 35, rhythm: "alle zwei Jahre", ref: "kid-hautkrebs" },
-  { id: "prostate", name: "Prostata", group: "Früherkennung", sex: "m", from: 45, rhythm: "jährlich, Abtasten", ref: "gbund-krebsfrueherkennung" },
+  { id: "prostate", name: "Prostata abtasten", group: "Früherkennung", sex: "m", from: 45, rhythm: "jährlich, Fachleute raten ab", ref: "kid-prostata" },
   { id: "bowel", name: "Darm", group: "Früherkennung", from: 50, rhythm: "Stuhltest oder Spiegelung", ref: "gba-darm-frauen" },
+  { id: "breast-touch", name: "Brust abtasten", group: "Früherkennung", sex: "f", from: 30, rhythm: "jährlich", ref: "gbund-krebsfrueherkennung" },
   { id: "breast", name: "Mammographie", group: "Früherkennung", sex: "f", from: 50, to: 75, rhythm: "alle zwei Jahre", ref: "gbund-krebsfrueherkennung" },
   { id: "lung", name: "Lunge", group: "Früherkennung", from: 50, to: 75, smoker: true, rhythm: "jährlich, CT", ref: "gba-lunge" },
   { id: "td", name: "Tetanus, Diphtherie", group: "Impfung", from: 18, rhythm: "alle zehn Jahre", ref: "rki-impfkalender" },
@@ -52,6 +53,8 @@ export interface Reading {
   /** Coloured dots in the field of 10 000, drawn in this order. */
   readonly dots: readonly { readonly count: number; readonly tone: "ok" | "maybe" | "stay" | "harm"; readonly label: string }[];
   readonly caption: string;
+  /** Where these numbers rest on other people or another period than the basis of the person. */
+  readonly basis?: string;
 }
 
 export interface ReadingOption {
@@ -138,8 +141,8 @@ export const COMPASS_PERSONS: readonly CompassPerson[] = [
     benefit: {
       question: "Um wie viele Todesfälle unterscheiden sich 10 000 Personen mit und ohne Check-ups?",
       options: [
-        o("right", "um keinen", true, "In beiden Gruppen starben etwa 920 von 10 000. Der Termin kann trotzdem sinnvoll sein, etwa zum Blutdruckmessen."),
-        o("all", "um etwa 920", false, "920 starben mit Check-ups und auch ohne. Der Unterschied ist null."),
+        o("right", "um keinen", true, "In beiden Gruppen starben etwa 920 von 10 000, ein Unterschied war nicht zu erkennen. Der Termin kann trotzdem sinnvoll sein, etwa zum Blutdruckmessen."),
+        o("all", "um etwa 920", false, "920 starben mit Check-ups und etwa so viele auch ohne. Ein Unterschied war nicht zu erkennen."),
         o("half", "um etwa 460", false, "Das wäre die Hälfte. Das Feld zeigt aber keinen einzigen vermiedenen Todesfall."),
       ],
       dots: [{ count: 920, tone: "stay", label: "etwa 920: gestorben, mit und ohne Check-ups" }],
@@ -224,17 +227,18 @@ export const COMPASS_PERSONS: readonly CompassPerson[] = [
       caption: "Todesfälle durch Lungenkrebs in zehn Jahren",
     },
     harm: {
-      question: "Wie viele von 10 000 bekommen einen falschen Alarm und wie viele eine Überdiagnose?",
+      question: "Wie viele von 10 000 haben schon beim ersten CT einen auffälligen Befund, obwohl kein Lungenkrebs da ist?",
       options: [
-        o("benefit", "60 und 230", false, "Das sind die Zahlen aus der Ansicht „Nutzen“."),
-        o("right", "etwa 140 und etwa 70", true, "140 werden beunruhigt und weiter untersucht, obwohl kein Krebs da ist. 70 bekommen eine Diagnose, die sie sonst nie bekommen hätten."),
-        o("small", "etwa 14 und etwa 7", false, "Das sind die Zahlen für 1 000 Personen. Das Feld zeigt 10 000."),
+        o("biopsy", "etwa 140", false, "So vielen wird Gewebe entnommen, obwohl kein Krebs da ist. Auffällig ist der Befund viel öfter."),
+        o("right", "etwa 2 080", true, "Bei 1 940 gibt eine zweite Untersuchung Entwarnung, meist wieder ein CT. Bei 140 wird dafür Gewebe entnommen. Das kann bei jedem weiteren Termin wieder passieren."),
+        o("over", "etwa 70", false, "So viele bekommen in zehn Jahren eine Überdiagnose. Hier geht es um falschen Alarm."),
       ],
       dots: [
-        { count: 140, tone: "harm", label: "140: falscher Alarm" },
-        { count: 70, tone: "maybe", label: "70: Überdiagnose" },
+        { count: 1940, tone: "maybe", label: "1 940: auffällig, nach zweiter Untersuchung Entwarnung" },
+        { count: 140, tone: "harm", label: "140: Gewebe entnommen, kein Krebs" },
       ],
-      caption: "Falsche Alarme und Überdiagnosen",
+      caption: "Falscher Alarm beim ersten CT der Lunge",
+      basis: "Schätzung für 10 000 Menschen, die stark rauchen oder geraucht haben, beim ersten Termin. Dazu kommen bei regelmäßiger Teilnahme in zehn Jahren etwa 70 Überdiagnosen.",
     },
     refs: ["gba-lunge"],
   },
@@ -318,15 +322,22 @@ const personOf = (state: CompassState): CompassPerson => COMPASS_PERSONS.find((p
 const pick = (reading: Reading, id: string): ReadingOption | undefined => reading.options.find((x) => x.id === id);
 const add = (list: readonly string[], id: string, when: boolean): readonly string[] => (when && !list.includes(id) ? [...list, id] : list);
 
+const readsBoth = (state: CompassState): boolean => {
+  const p = personOf(state);
+  return Boolean(pick(p.benefit, state.benefit)?.right && pick(p.harm, state.harm)?.right);
+};
+
 export function changeCompass(state: CompassState, key: CompassKey, value: string): CompassState {
   const next: CompassState = key === "personId" ? { ...state, ...EMPTY, personId: value } : ({ ...state, [key]: value } as CompassState);
   const p = personOf(next);
-  const readBoth = Boolean(pick(p.benefit, next.benefit)?.right && pick(p.harm, next.harm)?.right);
+  const readBoth = readsBoth(next);
   return {
     ...next,
+    // First the numbers, then the decision: one made before the second number was right is asked again.
+    decision: readBoth && key !== "decision" && !readsBoth(state) ? "" : next.decision,
     found: add(next.found, p.id, next.offer !== "" && isOpen(offerById(next.offer), p)),
     read: add(next.read, p.id, readBoth),
-    decided: add(next.decided, `${p.id}:${next.decision}`, readBoth && next.decision !== ""),
+    decided: add(next.decided, `${p.id}:${next.decision}`, key === "decision" && readBoth && next.decision !== ""),
   };
 }
 
@@ -336,7 +347,7 @@ export function evaluateCompass(state: CompassState) {
   const offerRight = offer ? isOpen(offer, person) : false;
   const benefit = pick(person.benefit, state.benefit);
   const harm = pick(person.harm, state.harm);
-  const readBoth = Boolean(benefit?.right && harm?.right);
+  const readBoth = readsBoth(state);
   const decision = DECISIONS.find((d) => d.id === state.decision);
   const informed = readBoth && decision !== undefined;
   const wrong = (offer !== undefined && !offerRight) || benefit?.right === false || harm?.right === false;
@@ -345,6 +356,8 @@ export function evaluateCompass(state: CompassState) {
 
   let summary: string;
   if (!offer && !benefit && !harm && !decision) summary = "Beginne mit Frage 1: Welches Angebot steht dieser Person offen?";
+  else if (offer && !concerns(offer, person))
+    summary = "Dieses Angebot steht der Person nicht offen. Das Alter allein reicht nicht: Schau links in der Zeile, für wen es gilt.";
   else if (offer && !offerRight) summary = "Dieses Angebot steht der Person nicht offen. Schau im Bild, welche Balken die Alterslinie kreuzen.";
   else if (benefit?.right === false) summary = "Die Zahl zum Nutzen stimmt noch nicht. Stell das Feld auf „Nutzen“ und lies die Legende.";
   else if (harm?.right === false) summary = "Die Angabe zu den Nachteilen stimmt noch nicht. Stell das Feld auf „Nachteile“ und lies die Legende.";
@@ -366,6 +379,8 @@ export function evaluateCompass(state: CompassState) {
     person,
     offer,
     offerRight,
+    /** The numbers name the open offer, so they stay hidden until the first question is answered. */
+    unlocked: offerRight || state.found.includes(person.id),
     /** Offers that stand open now; shown only after the first answer, so the picture does not give it away. */
     open: OFFERS.filter((x) => isOpen(x, person)),
     reading: state.view === "harm" ? person.harm : person.benefit,

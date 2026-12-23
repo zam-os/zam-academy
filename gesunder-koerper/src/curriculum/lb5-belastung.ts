@@ -16,8 +16,8 @@ const HEART_NOTE: SafetyNote = {
 
 const HEAT_NOTE: SafetyNote = {
   title: "Überhitzt und verwirrt, benommen oder bewusstlos: sofort 112",
-  body: "Das kann ein Hitzschlag sein. Ruf sofort die 112. Bring die Person in den Schatten, zieh ihr warme Kleidung aus und kühl sie so schnell wie möglich: nasse Tücher, kaltes Wasser aufsprühen, Luft zufächeln. Zu trinken gibst du nur, wenn sie ganz wach ist. Auch nach einem kurzen Zusammenbruch in der Hitze rufst du die 112. Bist du unsicher, handle wie bei einem Hitzschlag.",
-  refs: ["gbund-hitze", "drk-hitzschlag"],
+  body: "Das kann ein Hitzschlag sein. Ruf zuerst die 112. Bring die Person in den Schatten, zieh ihr warme Kleidung aus und kühl sie so schnell wie möglich: nasse Tücher, kaltes Wasser aufsprühen, Luft zufächeln. Zu trinken gibst du nur, wenn sie ganz wach ist. Reagiert sie nicht, beurteile mit der Leitstelle am Telefon die Atmung: Atmet sie normal, kommt sie in die stabile Seitenlage. Atmet sie nicht normal, fang sofort an zu drücken. Auch nach einem kurzen Zusammenbruch in der Hitze rufst du die 112. Bist du unsicher, handle wie bei einem Hitzschlag.",
+  refs: ["gbund-hitze", "drk-hitzschlag", "drk-reanimation"],
 };
 
 /** Lernbereich 5 · Belastung steuern (concept, section 5.3). */
@@ -413,10 +413,10 @@ export const LB5_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Starker Durst, Schwäche, Schwindel und kalte, feuchte Haut sprechen für eine Hitzeerschöpfung. Dann hörst du auf, gehst in den Schatten, kühlst dich und trinkst. Steigt die Körpertemperatur über 38 °C oder wird es in einer Stunde nicht besser, lässt du dich ärztlich untersuchen. Wird jemand verwirrt oder benommen, ist es ein Verdacht auf Hitzschlag. Dann rufst du sofort die 112 und kühlst, bis Hilfe da ist.",
+        text: "Starker Durst, Schwäche, Schwindel und kalte, feuchte Haut sprechen für eine Hitzeerschöpfung. Dann hörst du auf, gehst in den Schatten, kühlst dich und trinkst. Steigt die Körpertemperatur über 38 °C oder wird es in einer Stunde nicht besser, lässt du dich ärztlich untersuchen. Wird jemand verwirrt oder benommen, ist es ein Verdacht auf Hitzschlag. Dann rufst du sofort die 112 und kühlst, bis Hilfe da ist. Reagiert die Person nicht mehr, beurteilst du mit der Leitstelle die Atmung: bei normaler Atmung stabile Seitenlage, sonst drücken.",
         claims: [
           {
-            statement: "Hitzeerschöpfung: Schatten, kühlen, trinken, bei über 38 °C oder nach einer Stunde ohne Besserung ärztlich abklären. Bewusstseinsstörung: 112 und sofort kühlen.",
+            statement: "Hitzeerschöpfung: Schatten, kühlen, trinken, bei über 38 °C oder nach einer Stunde ohne Besserung ärztlich abklären. Bewusstseinsstörung: 112 und sofort kühlen, bei Bewusstlosigkeit stabile Seitenlage, bei Herz-Kreislauf-Stillstand wiederbeleben.",
             kind: "recommendation",
             refs: ["gbund-hitze", "drk-hitzschlag"],
           },

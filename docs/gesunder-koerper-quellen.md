@@ -4,9 +4,9 @@
 - **Paketversion:** `0.2` (22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-gesunder-koerper-konzept.md](plans/2026-12-23-gesunder-koerper-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (145 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (146 URLs)
 
-142 Adressen belegen Aussagen und stehen auch in `coverage.json` und `cell.json`. Die drei letzten der Tabelle sind Hilfsangebote, die nur die App verlinkt. Alle 145 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. 144 antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Die Seite zu `celis-2017` (Universität Glasgow) war bei der Prüfung zu Stufe 3 nicht erreichbar (mehrfach Zeitüberschreitung). Ihr Eintrag stammt vom Abruf zu Stufe 2 am selben Tag. Gelesen wurde der HTML-`<title>`, bei 12 PDF-Dateien stattdessen das Dokument selbst. Alle 44 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Die Titel wurden an der öffentlichen Schnittstelle des NCBI geprüft und sind so gekennzeichnet, wo die Seite selbst nie einen zeigte.
+143 Adressen belegen Aussagen und stehen auch in `coverage.json` und `cell.json`. Die drei letzten der Tabelle sind Hilfsangebote, die nur die App verlinkt. Alle 146 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. 145 antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Die Seite zu `celis-2017` (Universität Glasgow) war bei der Prüfung zu Stufe 3 nicht erreichbar (mehrfach Zeitüberschreitung). Ihr Eintrag stammt vom Abruf zu Stufe 2 am selben Tag. Gelesen wurde der HTML-`<title>`, bei 12 PDF-Dateien stattdessen das Dokument selbst. Alle 44 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Die Titel wurden an der öffentlichen Schnittstelle des NCBI geprüft und sind so gekennzeichnet, wo die Seite selbst nie einen zeigte.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -130,6 +130,7 @@
 | `rauchfrei-info` | Startseite : rauchfrei-info.de | https://www.rauchfrei-info.de/ |
 | `gba-check-up` | Gesundheitsuntersuchungen („Check-up“) - Gemeinsamer Bundesausschuss | https://www.g-ba.de/themen/methodenbewertung/erwachsene/gesundheitsuntersuchungen/ |
 | `gbund-krebsfrueherkennung` | Informationen zu Krebsfrüherkennung \| gesund.bund.de | https://gesund.bund.de/krebsfrueherkennung |
+| `kid-prostata` | Prostatakrebs: Vorsorge, Früherkennung und PSA Wert \| DKFZ - Krebsinformationsdienst | https://www.krebsinformationsdienst.de/prostatakrebs/frueherkennung |
 | `gba-mammographie` | PDF: Informationen zum Mammographie-Screening. Eine Entscheidungshilfe | https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf |
 | `gba-darm-frauen` | PDF: Versicherteninformation zur Darmkrebsfrüherkennung für Frauen | https://www.g-ba.de/downloads/17-98-4774/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Frauen_bf.pdf |
 | `gba-darm-maenner` | PDF: Versicherteninformation zur Darmkrebsfrüherkennung für Männer | https://www.g-ba.de/downloads/17-98-4778/2025-01-16_G-BA_Versicherteninformation_Darmkrebsfrueherkennung_Maenner_bf.pdf |
@@ -156,7 +157,7 @@
 | Hilfe: 116 117 | 116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst) \| 116117.de | https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php |
 | Hilfe: 116 117, Psychotherapie | 116117.de - Psychotherapie | https://www.116117.de/de/psychotherapie.php |
 
-## 2. Studien ohne frei prüfbare Seite (17, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (19, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -177,6 +178,8 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `ettehad-2016`: Ettehad, D. et al. (2016): Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. The Lancet 387(10022), 957–967. DOI 10.1016/S0140-6736(15)01225-8
 - `jha-2013`: Jha, P. et al. (2013): 21st-Century Hazards of Smoking and Benefits of Cessation in the United States. New England Journal of Medicine 368(4), 341–350. DOI 10.1056/NEJMsa1211128
 - `bretthauer-2022`: Bretthauer, M. et al. (2022): Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death. New England Journal of Medicine 387(17), 1547–1556. DOI 10.1056/NEJMoa2208375
+- `thomalla-2018`: Thomalla, G. et al. (2018): MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset. New England Journal of Medicine 379(7), 611–622. DOI 10.1056/NEJMoa1804355
+- `nogueira-2018`: Nogueira, R. G. et al. (2018): Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct. New England Journal of Medicine 378(1), 11–21. DOI 10.1056/NEJMoa1706442
 
 ## 3. Wie die App die Sicherheit von Aussagen zeigt
 
@@ -185,7 +188,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Das Konzept nennt diese Angabe „Zusammenhang beobachtet“; so passte sie nicht zu Häufigkeiten.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in §§ 2 und 4 und im Anhang der Lastenhandhabungsverordnung, im Anhang der Arbeitsstättenverordnung und in §§ 20 und 25 des Fünften Buchs Sozialgesetzbuch.
+- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in §§ 2 und 4 und im Anhang der Lastenhandhabungsverordnung, im Anhang der Arbeitsstättenverordnung und in §§ 20 und 25 des Fünften Buchs Sozialgesetzbuch. Beim Anspruch auf Früherkennung steht das Recht im Gesetz (§ 25), die Altersgrenzen legt der Gemeinsame Bundesausschuss in seinen Richtlinien fest.
 
 ## 4. Abweichungen vom Konzept
 
@@ -220,11 +223,15 @@ Stufe 3 (LB 5 und LB 6):
 - **Ein Zehntel mehr:** Schuster 2025 hat Läufe verglichen und nichts zugeteilt. Die App schreibt deshalb „kamen häufiger vor“, nennt die Grenze eine vorsichtige Faustregel dieses Kurses und überträgt sie nur mit diesem Hinweis auf Rad, Wandern und Schwimmen. Eine feste Prozentregel lehrt sie nicht.
 - **„Halb so lang“ nach einem Infekt:** Faustregel dieses Kurses. Die Fristen (zwei bis drei beschwerdefreie Tage, meist 7 bis 14 Tage Pause, drei Monate nach einer Herzmuskelentzündung) stammen von der Deutschen Herzstiftung und stehen überall als fachliche Empfehlung.
 - **Hitzekurve:** Temperatur und UV-Index im Schaubild gehören zu einem erfundenen Hitzetag. Geprüft ist nur, dass die UV-Strahlung mittags und die Hitze oft am Nachmittag am stärksten ist (BfS, DWD).
-- **Thrombolyse:** Emberson 2014 zeigt den Nutzen bis viereinhalb Stunden. Die App nennt dazu das Blutungsrisiko und überlässt die Entscheidung der Klinik. Andere Behandlungen mit eigenen Zeitfenstern nennt sie nicht einzeln.
+- **Thrombolyse:** Emberson 2014 zeigt den Nutzen bis viereinhalb Stunden. Die App nennt dazu das Blutungsrisiko und überlässt die Entscheidung der Klinik. Damit niemand wegen der Uhrzeit auf den Anruf verzichtet, sagt sie auch: Die 112 gilt Stunden später und beim Aufwachen mit Zeichen genauso. Zwei Versuche mit ausgewählten Menschen (Thomalla 2018, Nogueira 2018) zeigen, dass dann noch Behandlungen helfen können.
 - **Zahlen je 10 000:** Die Merkblätter des Gemeinsamen Bundesausschusses rechnen je 1 000 Personen. Labor 6 rechnet sie auf 10 000 um, damit alle Punktefelder denselben Maßstab haben. „Weniger als 1 von 1 000“ steht dort als „höchstens 10 von 10 000“.
+- **Falscher Alarm beim ersten Lungen-CT:** Das Schaubild im Merkblatt nennt für 1 000 Menschen 220 auffällige Befunde. Bei 194 gibt eine weitere Untersuchung Entwarnung, 26 bekommen eine Gewebeentnahme, und 12 davon haben Lungenkrebs. Labor 6 zeigt deshalb 1 940 und 140 von 10 000, zusammen 2 080 auffällige Befunde ohne Krebs. Die 70 Überdiagnosen in zehn Jahren stehen in der Grundlage, weil sie sich auf einen anderen Zeitraum beziehen.
+- **Prostata abtasten:** Die Leistung steht im Labor, weil es sie für gesetzlich Versicherte noch gibt. Daneben steht, dass Fachleute davon abraten (Krebsinformationsdienst). Die Lektion nimmt sie als Beispiel dafür, dass ein Anspruch keine Empfehlung ist.
+- **Mammographie:** Am 23.12.2026 gilt der Anspruch von 50 bis 75. Der Gemeinsame Bundesausschuss hat die Erweiterung auf 45 bis 49 beschlossen, teilnehmen können diese Frauen ab August 2027. Die Lektion nennt das, Labor 6 zeigt den heutigen Stand.
+- **Reihenfolge in Labor 6:** Das Punktefeld bleibt grau, bis ein offenes Angebot gefunden ist, denn sein Titel würde die erste Frage beantworten. Eine Entscheidung zählt erst, wenn beide Zahlen richtig abgelesen sind.
 - **Nutzen der Mammographie und der Lungen-CT:** Das sind Schätzungen aus Studien über Menschen, die jahrelang teilnehmen, keine Ergebnisse eines einzelnen Versuchs. Die Lektion kennzeichnet die Aussage zur Mammographie als beobachtet, Labor 6 nennt alle seine Zahlen Schätzungen.
 - **Personen in Labor 6:** Sie haben nur Alter und Geschlecht und keine Namen, damit keine der fünf bekannten Personen eine Krankengeschichte bekommt.
-- **Studien, die nur als Abstract vorlagen:** Ettehad 2016, Jha 2013 und Bretthauer 2022 stehen ohne Link in der App. Daneben ist jeweils eine Seite verlinkt, die dieselbe Aussage stützt.
+- **Studien, die nur als Abstract vorlagen:** Ettehad 2016, Jha 2013, Bretthauer 2022, Thomalla 2018 und Nogueira 2018 stehen ohne Link in der App. Daneben ist jeweils eine Seite verlinkt, die dieselbe Aussage stützt.
 - **COVID-19-Impfung:** Die STIKO hat die Empfehlung 2026 geändert. Maßgeblich ist das Epidemiologische Bulletin 28/2026, nicht ein älterer Kalender.
 
 ## 5. Bewusst nicht gelehrt
@@ -250,7 +257,7 @@ Stufe 3 (LB 5 und LB 6):
 - **Kraft-Steigerungs-Planer (3):** Was Sam, Kim und Renate schaffen, ist erfunden. Der Plan zeigt eine mögliche Reihenfolge, kein Versprechen; das Tempo ist eine Faustregel. Mit Beschwerden oder Schmerz pausiert er immer.
 - **Hebel- & Rücken-Prüfstand (4):** rechnet nur das Lastmoment der Kiste. Oberkörper, Beschleunigung und Muskelkräfte fehlen, das steht im Labor. Aus dem Lastmoment leitet er kein Verletzungsrisiko ab.
 - **Belastungs-, Infekt- & Hitze-Planer (5):** vier erfundene Wochen mit festen Tagen. Die Balken zeigen Kilometer im Maßstab, keine Gesundheitswerte. Zwei Tage haben zwei richtige Antworten. Der Planer ersetzt keinen Trainingsplan und keine Untersuchung.
-- **Vorsorge- & Früherkennungs-Kompass (6):** zeigt die Angebote für gesetzlich Versicherte ohne besonderes Risiko, Stand 23.12.2026. Familiäre Vorbelastung, Schwangerschaft und Impfungen aus beruflichen Gründen fehlen, das steht im Labor. Die Zahlen gelten für Gruppen und sagen nichts über eine einzelne Person.
+- **Vorsorge- & Früherkennungs-Kompass (6):** zeigt eine Auswahl der Angebote für gesetzlich Versicherte ohne besonderes Risiko, Stand 23.12.2026. Familiäre Vorbelastung, Schwangerschaft und Impfungen aus beruflichen Gründen fehlen, das steht im Labor. Die Zahlen gelten für Gruppen und sagen nichts über eine einzelne Person.
 
 ## 7. Bestehende ZAM-Karten
 

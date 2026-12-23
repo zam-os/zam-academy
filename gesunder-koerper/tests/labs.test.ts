@@ -614,6 +614,9 @@ describe("Hauptlabor 5: Belastungs-, Infekt- & Hitze-Planer", () => {
     const { longestKm, days } = LOAD_WEEKS[0]!;
     expect(days[2].easyKm).toBeCloseTo(longestKm! * 1.1, 6);
     expect(days[2].km).toBeGreaterThan(longestKm! * 1.1);
+    // The line says "10 % mehr", so it stands at 11 km.
+    expect([...html.matchAll(/data-limit="([\d.]+)"/g)].map((m) => Number(m[1]))).toEqual([10, 11]);
+    expect(html).toContain(">10 % mehr: 11 km<");
   });
 
   it("draws every distance to one scale and gives each day its own feedback", () => {
@@ -704,8 +707,9 @@ describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
         "cervix-pap f 20-34 gba-zervix",
         "cervix-co f 35- gba-zervix",
         "skin - 35- kid-hautkrebs",
-        "prostate m 45- gbund-krebsfrueherkennung",
+        "prostate m 45- kid-prostata",
         "bowel - 50- gba-darm-frauen",
+        "breast-touch f 30- gbund-krebsfrueherkennung",
         "breast f 50-75 gbund-krebsfrueherkennung",
         "lung - 50-75 gba-lunge",
         "td - 18- rki-impfkalender",
@@ -759,6 +763,7 @@ describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
           "cervix-co",
           "skin",
           "bowel",
+          "breast-touch",
           "breast",
           "td",
         ],
@@ -776,7 +781,7 @@ describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
       for (const view of ["benefit", "harm"] as const) {
         const reading = p[view];
         expect(reading.options.filter((x) => x.right), `${p.id} ${view}`).toHaveLength(1);
-        const html = labWith("screening-compass", { compass: compass(p.id, ["view", view]) });
+        const html = labWith("screening-compass", { compass: compass(p.id, ["offer", p.offerId], ["view", view]) });
         const drawn = [...html.matchAll(/data-dots="(\d+)"/g)].map((m) => Number(m[1]));
         expect(drawn).toEqual(reading.dots.map((x) => x.count));
         for (const x of reading.dots) expect(x.label.replace(/(\d) (\d{3})/, "$1$2")).toContain(String(x.count));
@@ -794,11 +799,15 @@ describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
     expect(dots("woman52", "benefit")).toEqual([30, 50, 160]);
     expect(dots("woman52", "harm")).toEqual([110, 40]);
     expect(dots("man66", "benefit")).toEqual([60, 230]);
-    expect(dots("man66", "harm")).toEqual([140, 70]);
+    expect(dots("man66", "harm")).toEqual([1940, 140]);
+    // The first CT of 1 000: 220 conspicuous, 194 cleared by a second examination, 26 biopsies, 14 of them without cancer.
+    expect([(220 - 26) * 10, (26 - 12) * 10, (194 + 14) * 10]).toEqual([1940, 140, 2080]);
+    expect(COMPASS_PERSONS.find((p) => p.id === "man66")!.harm.options.find((o) => o.right)!.label).toBe("etwa 2 080");
+    expect(labWith("screening-compass", { compass: compass("man66", ["offer", "lung"], ["view", "harm"]) })).toContain("beim ersten Termin");
     // Check-ups: 21 535 deaths among 233 298 people, the same in both groups; harm was hardly counted.
     expect(Math.round((21535 / 233298) * 1000) * 10).toBe(920);
     expect([dots("man47", "benefit"), dots("man47", "harm")]).toEqual([[920], []]);
-    expect(labWith("screening-compass", { compass: compass("man47", ["view", "harm"]) })).toContain("keine verlässliche Zahl</text>");
+    expect(labWith("screening-compass", { compass: compass("man47", ["offer", "check-regular"], ["view", "harm"]) })).toContain("keine verlässliche Zahl</text>");
   });
 
   it("never says 'du musst' and treats leaving it out like taking part", () => {
@@ -829,6 +838,64 @@ describe("Hauptlabor 6: Vorsorge- & Früherkennungs-Kompass", () => {
     }
     const harm = evaluateCompass(compass("woman52", ["offer", "breast"], ["benefit", "right"], ["harm", "small"]));
     expect(harm.summary).toMatch(/Nachteilen stimmt noch nicht/);
+    // A decision made before the second number was right is asked again and does not count, in whatever order.
+    for (const steps of [
+      [["offer", "breast"], ["decision", "join"], ["benefit", "right"], ["harm", "right"]],
+      [["offer", "breast"], ["benefit", "right"], ["decision", "join"], ["harm", "right"]],
+    ] as const) {
+      const state = compass("woman52", ...steps);
+      expect([state.decision, state.decided]).toEqual(["", []]);
+      expect(evaluateCompass(state).summary).toBe("Beide Zahlen stimmen. Jetzt kommt die Entscheidung, und jede ist erlaubt.");
+      expect(changeCompass(state, "decision", "join").decided).toEqual(["woman52:join"]);
+    }
+  });
+
+  it("does not name the open offer before the first question is answered", () => {
+    for (const p of COMPASS_PERSONS) {
+      const wrong = p.choices.find((id) => id !== p.offerId)!;
+      for (const state of [compass(p.id), compass(p.id, ["offer", wrong])]) {
+        const { slots } = splitLab(labWith("screening-compass", { compass: state }));
+        expect(slots.svg).not.toContain(esc(p.examName));
+        expect(slots.svg).not.toMatch(/data-dots|data-tone/);
+        expect(slots.svg).toContain("Finde zuerst bei Frage 1 ein Angebot, das offensteht.");
+        expect([slots.view, slots.reading, slots.decision]).toEqual(["", "", ""]);
+        expect(slots.basis).not.toMatch(/Merkblatt|Entscheidungshilfe|Krogsbøll/);
+      }
+      const found = compass(p.id, ["offer", p.offerId]);
+      const { slots } = splitLab(labWith("screening-compass", { compass: found }));
+      expect(slots.svg).toContain(`${esc(p.examName)}: Nutzen`);
+      for (const name of ["view", "reading", "decision"]) expect(slots[name], name).toContain("<fieldset");
+      // What was found stays open, also after a wrong click and after coming back.
+      expect(evaluateCompass(changeCompass(found, "offer", wrong)).unlocked).toBe(true);
+      expect(evaluateCompass(changeCompass(found, "personId", p.id)).unlocked).toBe(true);
+    }
+  });
+
+  it("explains a wrong offer by age only where the age is the reason", () => {
+    for (const p of COMPASS_PERSONS) {
+      for (const id of p.choices.filter((x) => x !== p.offerId)) {
+        const offer = offerById(id);
+        const { summary } = evaluateCompass(compass(p.id, ["offer", id]));
+        const crosses = p.age >= offer.from && p.age <= (offer.to ?? Infinity);
+        if (crosses) expect(summary, `${p.id} ${id}`).toMatch(/Das Alter allein reicht nicht/);
+        if (concerns(offer, p)) expect(summary, `${p.id} ${id}`).toMatch(/welche Balken die Alterslinie kreuzen/);
+      }
+    }
+  });
+
+  it("draws the line of the age on the scale of the bars and marks nothing before the answer", () => {
+    for (const p of COMPASS_PERSONS) {
+      const { slots } = splitLab(labWith("screening-compass", { compass: compass(p.id) }));
+      const x = (from: number) => Number(new RegExp(`data-from="${from}" data-to="\\d*" x="([\\d.]+)"`).exec(slots.offers!)![1]);
+      const perYear = (x(75) - x(18)) / (75 - 18);
+      const line = Number(/data-age="\d+" x1="([\d.]+)"/.exec(slots.offers!)![1]);
+      // Somebody of 29 stands in the middle of the year from 29 to 30.
+      expect(line, p.id).toBeCloseTo(x(18) + (p.age + 0.5 - 18) * perYear, 0);
+      expect(slots.offers).not.toMatch(/<circle cx="[\d.]+" cy="[\d.]+" r="6" fill="var\(--success\)"/);
+      expect(slots.offers).not.toMatch(/data-offer="[^"]+"[^>]*>\s*<text[^>]*class="svg-small-strong"/);
+      const after = splitLab(labWith("screening-compass", { compass: compass(p.id, ["offer", p.offerId]) })).slots.offers!;
+      expect(after.match(/<circle cx="[\d.]+" cy="[\d.]+" r="6" fill="var\(--success\)"/g)).toHaveLength(evaluateCompass(compass(p.id)).open.length);
+    }
   });
 
   it("reaches each goal, and starts a new person with empty answers", () => {
@@ -1464,7 +1531,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
         // The updated slots equal a full render, and nothing outside the slots would have needed one.
         for (const [name, content] of Object.entries(fresh.slots)) {
           // Radio buttons and sliders inside a slot keep their own state.
-          const shown = (html: string) => (name === "choices" || name === "reading" ? withoutDayTexts(withoutControlState(html)) : html);
+          const shown = (html: string) => (["choices", "reading", "view", "decision"].includes(name) ? withoutDayTexts(withoutControlState(html)) : html);
           expect(shown(slot(name).innerHTML), `${at} ${name}`).toBe(shown(content));
           // Unchanged content is not written again: no repeated announcement, no lost focus.
           const changed = shown(content) !== shown(before[name]!);
@@ -1568,11 +1635,17 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       Sa: "kürzer, 11 km",
       So: "noch offen",
     });
-    expect(narrowRows(labWith("screening-compass", { compass: compass("man66", ["view", "harm"]) }))).toEqual({
+    expect(narrowRows(labWith("screening-compass", { compass: compass("man66", ["offer", "lung"], ["view", "harm"]) }))).toMatchObject({
       Untersuchung: "Niedrigdosis-CT der Lunge",
-      Nachteile: "140: falscher Alarm; 70: Überdiagnose",
-      Grundlage: COMPASS_PERSONS[3]!.basis,
+      Nachteile: "1 940: auffällig, nach zweiter Untersuchung Entwarnung; 140: Gewebe entnommen, kein Krebs",
+      Grundlage: COMPASS_PERSONS[3]!.harm.basis,
+      "Lunge · stark geraucht": "50 bis 75, jährlich, CT · steht offen",
+      "Mammographie · Frauen": "50 bis 75, alle zwei Jahre",
     });
+    // The picture of the ages is too small to read on a phone, so its rows stand below it, without giving the answer.
+    const ages = splitLab(labWith("screening-compass", { compass: compass("man66") })).slots.offers!;
+    expect(ages.match(/<dt>/g)).toHaveLength(OFFERS.length);
+    expect(ages).not.toContain("· steht offen");
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 

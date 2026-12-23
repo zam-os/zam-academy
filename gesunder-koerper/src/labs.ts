@@ -1040,20 +1040,23 @@ function offersSvg(state: CompassState): string {
       ${lit ? `<circle cx="${lineX}" cy="${y + 8.5}" r="6" fill="var(--success)" stroke="var(--surface)" stroke-width="2"/>` : ""}
       <text x="${ageX(AGE_MAX) + 10}" y="${y + 12}" class="svg-sub-tiny">${esc(x.rhythm)}</text></g>`;
   }).join("");
-  return svgFrame(
-    bottom + 80,
-    `Angebote nach Alter für ${p.label}. ${answered ? `Offen stehen: ${ev.open.map((x) => `${offerName(x)}, ${x.rhythm}`).join("; ")}` : `Balken: ${OFFERS.map((x) => `${offerName(x)} ${x.to ? `${x.from} bis ${x.to}` : `ab ${x.from}`}`).join("; ")}`}. ${ev.pill}`,
-    `${svgHead(`Was steht offen? ${p.label.split(",").slice(0, 2).join(",")} Jahre`, ev.pill, ev.statusLevel)}
-    ${rows}
-    <line data-age="${p.age}" x1="${lineX}" y1="66" x2="${lineX}" y2="${bottom}" stroke="var(--ink)" stroke-width="2"/>
-    <text x="${lineX}" y="61" text-anchor="middle" class="svg-small-strong">${p.age} Jahre</text>
-    ${rowsAxis(bottom)}
-    ${(Object.keys(GROUP_FILL) as Offer["group"][])
-      .map((g, i) => `<rect x="${AGE_X0 + i * 104}" y="${bottom + 29}" width="12" height="10" rx="3" fill="${GROUP_FILL[g]}"/><text x="${AGE_X0 + 18 + i * 104}" y="${bottom + 38}" class="svg-sub-tiny">${g}</text>`)
-      .join("")}
-    <text x="20" y="${bottom + 66}" class="svg-sub-tiny">Offenes Angebot gefunden:</text>
-    ${COMPASS_PERSONS.map((x, i) => solvedDot(x.nr, 184 + i * 30, bottom + 62, state.found.includes(x.id), x.id === p.id)).join("")}
-    <text x="312" y="${bottom + 66}" class="svg-sub-tiny">Altersgrenzen: Stand ${OFFERS_CHECKED}, ohne besondere Risiken.</text>`,
+  return (
+    svgFrame(
+      bottom + 80,
+      `Angebote nach Alter für ${p.label}. ${answered ? `Offen stehen: ${ev.open.map((x) => `${offerName(x)}, ${x.rhythm}`).join("; ")}` : `Balken: ${OFFERS.map((x) => `${offerName(x)} ${x.to ? `${x.from} bis ${x.to}` : `ab ${x.from}`}`).join("; ")}`}. ${ev.pill}`,
+      `${svgHead(`Was steht offen? ${p.label.split(",").slice(0, 2).join(",")} Jahre`, ev.pill, ev.statusLevel)}
+      ${rows}
+      <line data-age="${p.age}" x1="${lineX}" y1="66" x2="${lineX}" y2="${bottom}" stroke="var(--ink)" stroke-width="2"/>
+      <text x="${lineX}" y="61" text-anchor="middle" class="svg-small-strong">${p.age} Jahre</text>
+      ${rowsAxis(bottom)}
+      ${(Object.keys(GROUP_FILL) as Offer["group"][])
+        .map((g, i) => `<rect x="${AGE_X0 + i * 104}" y="${bottom + 29}" width="12" height="10" rx="3" fill="${GROUP_FILL[g]}"/><text x="${AGE_X0 + 18 + i * 104}" y="${bottom + 38}" class="svg-sub-tiny">${g}</text>`)
+        .join("")}
+      <text x="20" y="${bottom + 66}" class="svg-sub-tiny">Offenes Angebot gefunden:</text>
+      ${COMPASS_PERSONS.map((x, i) => solvedDot(x.nr, 184 + i * 30, bottom + 62, state.found.includes(x.id), x.id === p.id)).join("")}
+      <text x="312" y="${bottom + 66}" class="svg-sub-tiny">Altersgrenzen: Stand ${OFFERS_CHECKED}, ohne besondere Risiken.</text>`,
+    ) +
+    narrowValues(OFFERS.map((x) => [offerName(x), `${x.to ? `${x.from} bis ${x.to}` : `ab ${x.from}`}, ${x.rhythm}${answered && isOpen(x, p) ? " · steht offen" : ""}`] as const))
   );
 }
 
@@ -1079,6 +1082,17 @@ function dotPath(from: number, count: number): string {
   return d;
 }
 
+/** The empty field before the first answer: its title and numbers would name the open offer. */
+const lockedSvg = (): string =>
+  svgFrame(
+    DOT_Y0 + 99 * DOT_PX + 20,
+    "Feld mit 10 000 grauen Punkten. Es zeigt Nutzen und Nachteile, sobald bei Frage 1 ein offenes Angebot gewählt ist",
+    `<text x="20" y="30" class="svg-label">Nutzen und Nachteile für 10 000 Personen</text>
+    ${dotLine(dotPath(0, 10000), "var(--muted)", 'opacity="0.32"')}
+    ${textLines(DOT_X0 + 99 * DOT_PX + 26, 66, ["Noch ist kein Punkt gefärbt."], "svg-small-strong", 16)}
+    ${textLines(DOT_X0 + 99 * DOT_PX + 26, 92, ["Finde zuerst bei Frage 1 ein Angebot, das offensteht.", "Dann zeigt das Feld die Zahlen dazu."], "svg-sub-tiny", 15)}`,
+  ) + narrowValues([["Punktefeld", "noch grau, bis Frage 1 gelöst ist"]]);
+
 const dotLine = (d: string, color: string, extra = ""): string =>
   `<path ${extra} d="${d}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 ${DOT_PX}"/>`;
 
@@ -1097,7 +1111,8 @@ function dotsSvg(state: CompassState): string {
     .join("");
   const size = 99 * DOT_PX;
   const legendX = DOT_X0 + size + 26;
-  const word = wrap(p.basis, 54);
+  const basis = r.basis ?? p.basis;
+  const word = wrap(basis, 54);
   const mark = (x?: { readonly right: boolean }): string => (x?.right ? "✓ abgelesen" : "noch offen");
   return (
     svgFrame(
@@ -1116,7 +1131,7 @@ function dotsSvg(state: CompassState): string {
     narrowValues([
       ["Untersuchung", p.examName],
       [harm ? "Nachteile" : "Nutzen", r.dots.map((x) => x.label).join("; ") || "keine verlässliche Zahl"],
-      ["Grundlage", p.basis],
+      ["Grundlage", basis],
     ])
   );
 }
@@ -1135,6 +1150,11 @@ function wrap(text: string, max: number): readonly string[] {
 const offerRadios = (p: CompassPerson, selected = ""): string =>
   radios("sc", "offer", "1. Welches Angebot steht dieser Person offen?", choiceOptions(p), selected, true);
 
+const viewRadios = (selected = ""): string =>
+  radios("sc", "view", "2. Was zeigt das Punktefeld?", [{ id: "benefit", label: "Nutzen" }, { id: "harm", label: "Nachteile" }], selected, true);
+
+const decisionRadios = (selected = ""): string => radios("sc", "decision", "4. Wie würdest du dich entscheiden?", DECISIONS, selected, true);
+
 const readingRadios = (p: CompassPerson, view: CompassState["view"], selected = ""): string =>
   radios("sc", view, `3. ${p[view].question}`, p[view].options, selected, true);
 
@@ -1142,19 +1162,22 @@ function compassSlots(state: CompassState, reached: Set<string>): LiveSlots {
   const ev = evaluateCompass(state);
   return {
     offers: offersSvg(state),
-    svg: dotsSvg(state),
+    svg: ev.unlocked ? dotsSvg(state) : lockedSvg(),
     scene: `<p style="margin:0">${esc(ev.person.text)}</p>`,
-    // Both depend on person and view only: choosing an answer must not rebuild the radio button that has the focus.
+    // These depend on the person, the view and the first answer only: choosing one of the other answers must not
+    // rebuild the radio button that has the focus.
     choices: offerRadios(ev.person),
-    reading: readingRadios(ev.person, state.view),
+    view: ev.unlocked ? viewRadios() : "",
+    reading: ev.unlocked ? readingRadios(ev.person, state.view) : "",
+    decision: ev.unlocked ? decisionRadios() : "",
     status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
-    basis: basisHtml([...ev.person.refs, ...ev.person.choices.map((id) => OFFERS.find((x) => x.id === id)!.ref)]),
+    basis: basisHtml([...(ev.unlocked ? ev.person.refs : []), ...ev.person.choices.map((id) => OFFERS.find((x) => x.id === id)!.ref)]),
     goals: goalsHtml(ev.goals, reached),
   };
 }
 
 function compassHtml(state: CompassState, live: LiveSlots): string {
-  const p = COMPASS_PERSONS.find((x) => x.id === state.personId)!;
+  const { person: p, unlocked } = evaluateCompass(state);
   return shell(
     "screening-compass",
     "HAUPTLABOR 6 · VORSORGE- &amp; FRÜHERKENNUNGS-KOMPASS",
@@ -1165,11 +1188,12 @@ function compassHtml(state: CompassState, live: LiveSlots): string {
     <div class="lab-figure" data-sc-live="offers">${live.offers}</div>
     <div class="lab-controls" data-sc-live="choices">${offerRadios(p, state.offer)}</div>
     <div class="lab-figure" data-sc-live="svg">${live.svg}</div>
-    <div class="lab-controls">${radios("sc", "view", "2. Was zeigt das Punktefeld?", [{ id: "benefit", label: "Nutzen" }, { id: "harm", label: "Nachteile" }], state.view, true)}
-      <div class="lab-span-full" data-sc-live="reading">${readingRadios(p, state.view, state[state.view])}</div>
-      ${radios("sc", "decision", "4. Wie würdest du dich entscheiden?", DECISIONS, state.decision, true)}</div>
+    <div class="lab-controls lab-steps">
+      <div class="lab-span-full" data-sc-live="view">${unlocked ? viewRadios(state.view) : ""}</div>
+      <div class="lab-span-full" data-sc-live="reading">${unlocked ? readingRadios(p, state.view, state[state.view]) : ""}</div>
+      <div class="lab-span-full" data-sc-live="decision">${unlocked ? decisionRadios(state.decision) : ""}</div></div>
     <div data-sc-live="status" role="status">${live.status}</div>
-    <p class="small">Die Zahlen sind Schätzungen aus den Merkblättern des Gemeinsamen Bundesausschusses und aus Studien, von 1 000 auf 10 000 umgerechnet. Für dich können sie anders sein. Gezeigt sind Angebote für gesetzlich Versicherte ohne besonderes Risiko. Mit Krebs in der engen Familie, in der Schwangerschaft oder in manchen Berufen gelten andere Regeln. „Frau“ und „Mann“ stehen so in den Regeln. Bist du trans, inter oder nicht binär, frag in der Praxis oder bei der Kasse, welche Angebote für dich gelten.</p>
+    <p class="small">Die Zahlen sind Schätzungen aus den Merkblättern des Gemeinsamen Bundesausschusses und aus Studien, von 1 000 auf 10 000 umgerechnet. Für dich können sie anders sein. Gezeigt ist eine Auswahl der Angebote für gesetzlich Versicherte ohne besonderes Risiko. Mit Krebs in der engen Familie, in der Schwangerschaft oder in manchen Berufen gelten andere Regeln. „Frau“ und „Mann“ stehen so in den Regeln. Bist du trans, inter oder nicht binär, frag in der Praxis oder bei der Kasse, welche Angebote für dich gelten.</p>
     <p class="small" data-sc-live="basis">${live.basis}</p>
     <div data-sc-live="goals">${live.goals}</div>`,
   );

@@ -613,6 +613,11 @@
       "label": "gesund.bund.de: Informationen zu Krebsfrüherkennung"
     },
     {
+      "uri": "https://www.krebsinformationsdienst.de/prostatakrebs/frueherkennung",
+      "checked": "2026-12-23",
+      "label": "Krebsinformationsdienst: Prostatakrebs: Vorsorge, Früherkennung und PSA-Wert"
+    },
+    {
       "uri": "https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf",
       "checked": "2026-12-23",
       "label": "Gemeinsamer Bundesausschuss: Entscheidungshilfe zum Mammographie-Screening (PDF, 19.12.2024)"
@@ -3174,7 +3179,7 @@
           "concept": "Die 112 rufen, sie in den Schatten bringen und sofort kühlen, zum Beispiel mit kaltem Wasser und nassen Tüchern.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=hitze-uv",
           "materiality": "material",
-          "sample_solution": "Zu trinken bekommt nur, wer ganz wach ist. Du kühlst weiter und bleibst da, bis der Rettungsdienst übernimmt.",
+          "sample_solution": "Zu trinken bekommt nur, wer ganz wach ist. Du kühlst weiter, bis der Rettungsdienst übernimmt. Reagiert sie nicht mehr und atmet nicht normal, fängst du an zu drücken.",
           "choice_distractors": [
             {
               "text": "Ihr viel zu trinken geben, sie weitergehen lassen und die 112 erst rufen, wenn es nach einer Stunde nicht besser ist.",
@@ -3324,10 +3329,10 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Warum merkst du dir beim Schlaganfall, wann die Zeichen begonnen haben?",
-          "concept": "Das Medikament gegen das Gerinnsel hilft nur früh. Gesichert ist der Nutzen bis viereinhalb Stunden.",
+          "concept": "Je früher das Gerinnsel behandelt wird, desto mehr hilft es. Die Klinik braucht dafür die Uhrzeit.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=herzinfarkt-schlaganfall",
           "materiality": "material",
-          "sample_solution": "Bei Behandlung in den ersten drei Stunden waren später 33 statt 23 von 100 Menschen ohne wesentliche Behinderung.",
+          "sample_solution": "Mit dem Medikament waren in den ersten drei Stunden später 33 statt 23 von 100 Menschen ohne wesentliche Behinderung. Die 112 rufst du auch, wenn es schon Stunden her ist.",
           "choice_distractors": [
             {
               "text": "Der Rettungsdienst fährt nur in den ersten Stunden. Danach ist allein die Hausarztpraxis zuständig.",
@@ -3511,7 +3516,7 @@
           "choice_distractors": [
             {
               "text": "Ja, bezahlt wird nur, was nachweislich das Leben verlängert.",
-              "reason": "Bei allgemeinen Check-ups starben in Studien gleich viele Menschen wie ohne."
+              "reason": "Bei allgemeinen Check-ups starben in Studien etwa gleich viele Menschen wie ohne."
             },
             {
               "text": "Nein, was die Kasse bezahlt, hat grundsätzlich keinen Nutzen.",

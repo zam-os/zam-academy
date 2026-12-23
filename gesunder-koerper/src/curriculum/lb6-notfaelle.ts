@@ -8,8 +8,8 @@ const NOW_NOTE: SafetyNote = {
 };
 
 const PRESSURE_NOTE: SafetyNote = {
-  title: "Hoher Blutdruck mit Enge in der Brust, Seh- oder Sprechstörungen: sofort 112",
-  body: "Dahinter kann ein Herzinfarkt oder Schlaganfall stecken. Misst du ohne solche Beschwerden mehr als 180 zu 110 mmHg, ruh dich aus und miss nach 30 Minuten noch einmal. Bleibt der Wert so hoch, ruf noch heute in der Praxis oder unter 116 117 an. In der Schwangerschaft holst du bei so hohen Werten sofort ärztliche Hilfe.",
+  title: "Hoher Blutdruck und Luftnot, Enge in der Brust, Lähmung, Krampfanfall oder Verwirrtheit: sofort 112",
+  body: "Das gilt auch bei Seh- oder Sprechstörungen. Dahinter kann ein Herzinfarkt oder Schlaganfall stecken. Misst du ohne solche Beschwerden oben mehr als 180 und unten mehr als 110 mmHg, ruh dich aus und miss nach 30 Minuten noch einmal. Bleiben die Werte so hoch, ruf noch heute in der Praxis oder unter 116 117 an. Ist nur einer der beiden Werte so hoch, miss ebenfalls noch einmal und frag in der Praxis nach. In der Schwangerschaft holst du bei so hohen Werten sofort ärztliche Hilfe.",
   refs: ["iqwig-blutdruck-messen", "gbund-herzinfarkt", "gbund-schlaganfall"],
 };
 
@@ -21,7 +21,7 @@ const MEDICINE_NOTE: SafetyNote = {
 
 const SYMPTOM_NOTE: SafetyNote = {
   title: "Beschwerden sind kein Fall für die Früherkennung",
-  body: "Früherkennung ist für Menschen ohne Beschwerden gedacht. Blut im Stuhl, ungewöhnliche Blutungen aus der Scheide oder einen tastbaren Knoten lässt du bald ärztlich untersuchen, auch wenn die letzte Früherkennung unauffällig war. Bei Schmerz oder Druck in der Brust, der länger als fünf Minuten anhält, rufst du die 112.",
+  body: "Früherkennung ist für Menschen ohne Beschwerden gedacht. Blut im Stuhl, ungewöhnliche Blutungen aus der Scheide oder einen tastbaren Knoten lässt du bald ärztlich untersuchen, auch wenn die letzte Früherkennung unauffällig war. Bei Schmerz oder Druck in der Brust, der in Ruhe auftritt oder länger als fünf Minuten anhält, rufst du die 112.",
   refs: ["gba-darm-frauen", "gba-zervix-20", "gba-mammographie", "gbund-herzinfarkt"],
 };
 
@@ -58,12 +58,27 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Warum ist die Uhrzeit wichtig? Ein Medikament kann das Gerinnsel im Gehirn auflösen, aber nur früh. Begann die Behandlung innerhalb von drei Stunden, waren später 33 von 100 Menschen ohne wesentliche Behinderung, ohne das Mittel 23. Nach drei bis viereinhalb Stunden waren es noch 35 gegen 30. Danach ließ sich kein sicherer Vorteil mehr zeigen. Das Mittel hat auch ein Risiko: Etwa 7 von 100 bekamen eine Blutung im Gehirn, ohne das Mittel 1 von 100. Ob es passt, entscheidet die Klinik.",
+        text: "Warum ist die Uhrzeit wichtig? Ein Medikament kann das Gerinnsel im Gehirn auflösen, und je früher es kommt, desto mehr hilft es. Begann die Behandlung innerhalb von drei Stunden, waren später 33 von 100 Menschen ohne wesentliche Behinderung, ohne das Mittel 23. Nach drei bis viereinhalb Stunden waren es noch 35 gegen 30. Später ließ sich in diesen Versuchen kein sicherer Vorteil mehr zeigen. Das Mittel hat auch ein Risiko: Etwa 7 von 100 bekamen eine Blutung im Gehirn, ohne das Mittel 1 von 100. Ob es passt, entscheidet die Klinik.",
         claims: [
           {
             statement: "Ohne wesentliche Behinderung nach drei bis sechs Monaten: 32,9 gegen 23,1 % bei Behandlung bis drei Stunden, 35,3 gegen 30,1 % bis viereinhalb Stunden (9 Versuche, 6 756 Personen).",
             kind: "experiment",
             refs: ["emberson-2014"],
+          },
+        ],
+      },
+      {
+        text: "Zu spät für den Anruf ist es trotzdem nie. Ruf auch dann sofort die 112, wenn es schon Stunden her ist oder jemand mit den Zeichen aufwacht. In der Klinik zeigen Bilder vom Gehirn, ob eine Behandlung noch möglich ist. In Studien half sie ausgewählten Menschen auch dann: das Medikament bei unbekanntem Beginn und ein Katheter, der das Gerinnsel herausholt, sogar 6 bis 24 Stunden später.",
+        claims: [
+          {
+            statement: "Schlaganfall mit unbekanntem Beginn, nach MRT ausgewählt: 53,3 % mit dem Medikament und 41,8 % ohne hatten nach 90 Tagen keine wesentliche Behinderung (503 Personen). Eine Hirnblutung mit Beschwerden hatten 2,0 und 0,4 %.",
+            kind: "experiment",
+            refs: ["thomalla-2018", "gbund-schlaganfall"],
+          },
+          {
+            statement: "Gerinnsel 6 bis 24 Stunden nach dem letzten gesunden Moment mit dem Katheter entfernt, nach Bildern ausgewählt: 49 % gegen 13 % waren nach 90 Tagen im Alltag selbstständig (206 Personen).",
+            kind: "experiment",
+            refs: ["nogueira-2018", "gbund-schlaganfall"],
           },
         ],
       },
@@ -159,7 +174,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           "Was kann es bedeuten, wenn die Zeichen wieder verschwinden?",
         ],
         model:
-          "Ich lasse ihn lächeln, beide Arme nach vorn strecken und einen Satz nachsprechen. Sprache und Arm waren auffällig, also ist es ein Verdacht auf Schlaganfall. Ich rufe sofort die 112 und sage: Seit 19:40 Uhr sprach er undeutlich, und ein Arm sank ab. Um 19:50 Uhr war es wieder weg. Verschwundene Zeichen sind kein Grund zu warten. Es kann eine kurze Durchblutungsstörung gewesen sein, und die geht oft einem Schlaganfall voraus. In der Klinik wird die Ursache gesucht. Manche Behandlungen helfen nur in den ersten Stunden.",
+          "Ich lasse ihn lächeln, beide Arme nach vorn strecken und einen Satz nachsprechen. Sprache und Arm waren auffällig, also ist es ein Verdacht auf Schlaganfall. Ich rufe sofort die 112 und sage: Seit 19:40 Uhr sprach er undeutlich, und ein Arm sank ab. Um 19:50 Uhr war es wieder weg. Verschwundene Zeichen sind kein Grund zu warten. Es kann eine kurze Durchblutungsstörung gewesen sein, und die geht oft einem Schlaganfall voraus. In der Klinik wird die Ursache gesucht, und eine Behandlung hilft umso mehr, je früher sie beginnt.",
         criteria: [
           "Du nennst die Teile des FAST-Tests, die auffällig waren.",
           "Du sagst der Leitstelle, wann es angefangen hat.",
@@ -189,12 +204,17 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Der Grenzwert hängt davon ab, wo und wie lange du misst. In der Praxis gilt der Blutdruck ab 140 zu 90 mmHg als erhöht. Zu Hause zählt der Mittelwert einer Woche, und die Grenze liegt schon bei 135 zu 85. Setz dich dafür erst fünf Minuten ruhig hin. Miss sieben Tage lang morgens und abends am Oberarm, jeweils zweimal mit ein bis zwei Minuten Abstand. Nimm den Arm mit dem höheren Wert. Ein einzelner Wert nach dem Treppensteigen sagt wenig. Es reicht, wenn einer der beiden Mittelwerte die Grenze erreicht.",
+        text: "Der Grenzwert hängt davon ab, wo und wie lange du misst. In der Praxis gilt der Blutdruck ab 140 zu 90 mmHg als erhöht. Zu Hause zählt der Mittelwert einer Woche, und die Grenze liegt schon bei 135 zu 85. Setz dich dafür erst fünf Minuten ruhig hin, und sprich beim Messen nicht. Miss sieben Tage lang morgens und abends am Oberarm, jeweils zweimal mit ein bis zwei Minuten Abstand. Nimm den Arm mit dem höheren Wert. Ein einzelner Wert nach dem Treppensteigen sagt wenig. Es reicht, wenn einer der beiden Mittelwerte die Grenze erreicht.",
         claims: [
           {
             statement: "Erhöht ab 140/90 mmHg in der Praxis und ab 135/85 mmHg im Mittel aller Messungen einer Woche zu Hause.",
             kind: "recommendation",
             refs: ["nvl-hypertonie-3"],
+          },
+          {
+            statement: "Vor dem Messen fünf Minuten zur Ruhe kommen, dabei ruhig sitzen und nicht sprechen, zweimal mit ein bis zwei Minuten Abstand messen.",
+            kind: "recommendation",
+            refs: ["iqwig-blutdruck-messen"],
           },
         ],
       },
@@ -209,10 +229,10 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Einen Teil kannst du selbst tun: dich bewegen, weniger Salz essen und bei Übergewicht etwas abnehmen. Ausdauertraining senkte den oberen Wert in Studien im Schnitt um 3,5 mmHg, Krafttraining mit Bewegung um 1,8. Halteübungen wie der Wandsitz schnitten mit 10,9 am besten ab, geprüft wurden sie aber nur in wenigen kleinen Studien. Einige Mittel können den Blutdruck erhöhen, etwa Ibuprofen, Diclofenac und abschwellende Nasensprays.",
+        text: "Einen Teil kannst du selbst tun: dich bewegen, weniger Salz essen und bei Übergewicht etwas abnehmen. Ausdauertraining senkte den oberen Wert in Studien im Schnitt um 3,5 mmHg, dynamisches Krafttraining um 1,8. Dynamisch heißt: Du hebst und senkst ein Gewicht. Halteübungen wie der Wandsitz schnitten mit 10,9 am besten ab, geprüft wurden sie aber nur in wenigen kleinen Studien. Einige Mittel können den Blutdruck erhöhen, etwa Ibuprofen, Diclofenac und abschwellende Nasensprays.",
         claims: [
           {
-            statement: "Senkung des oberen Werts durch Training: Ausdauer 3,5, Kraft mit Bewegung 1,8 und Halteübungen 10,9 mmHg (93 Versuche, davon nur wenige mit Halteübungen).",
+            statement: "Senkung des oberen Werts durch Training: Ausdauer 3,5, dynamisches Krafttraining 1,8 und Halteübungen 10,9 mmHg (93 Versuche, davon nur wenige mit Halteübungen).",
             kind: "experiment",
             refs: ["cornelissen-2013"],
           },
@@ -239,7 +259,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Mit Hilfe klappt der Rauchstopp häufiger. Beratung zusammen mit einem Medikament oder Nikotinersatz hatte in Studien deutlich mehr Erfolg als ein kurzer Rat. Nikotinpflaster und Nikotinkaugummi gibt es ohne Rezept, Vareniclin verschreibt die Praxis. E-Zigaretten mit Nikotin können manchen Menschen helfen, harmlos sind sie aber nicht, und viele bleiben dabei. Auf rauchfrei-info.de findest du ein kostenloses Programm und Beratung. Mehrere Anläufe sind normal.",
+        text: "Mit Hilfe klappt der Rauchstopp häufiger. Beratung zusammen mit einem Medikament oder Nikotinersatz hatte in Studien deutlich mehr Erfolg als ein kurzer Rat. Nikotinpflaster und Nikotinkaugummi gibt es ohne Rezept, Vareniclin verschreibt die Praxis. E-Zigaretten mit Nikotin können manchen Menschen helfen, harmlos sind sie aber nicht, und viele bleiben dabei. Tabakerhitzer eignen sich zum Aufhören nicht. Auf rauchfrei-info.de findest du ein kostenloses Programm und Beratung. Mehrere Anläufe sind normal.",
         claims: [
           {
             statement: "Beratung plus Medikament oder Nikotinersatz: 1,8-mal so viele Menschen rauchfrei wie mit wenig oder keiner Unterstützung (52 Studien, 19 488 Personen).",
@@ -255,6 +275,11 @@ export const LB6_LESSONS: readonly Lesson[] = [
             statement: "Am besten sind die Chancen, wenn ein Programm oder eine Beratung mit Nikotinersatz oder einem Medikament kombiniert wird.",
             kind: "recommendation",
             refs: ["iqwig-rauchen", "rauchfrei-info"],
+          },
+          {
+            statement: "Tabakerhitzer sind zur Entwöhnung von Tabak oder Nikotin nicht geeignet.",
+            kind: "recommendation",
+            refs: ["iqwig-rauchen"],
           },
         ],
       },
@@ -356,7 +381,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
     safetyNotes: [SYMPTOM_NOTE],
     paragraphs: [
       {
-        text: "Ein Anspruch heißt: Die Krankenkasse bezahlt es dir. Eine Empfehlung heißt: Fachleute raten dir dazu. Ein belegter Nutzen heißt: Studien zeigen, dass es Menschen damit besser geht. Beim Check-up fällt das auseinander. Gesetzlich Versicherte haben ab 18 Jahren Anspruch darauf. In elf Studien starben mit allgemeinen Check-ups aber genauso viele Menschen wie ohne. Der Gemeinsame Bundesausschuss prüft das Angebot gerade neu. Trotzdem kannst du den Termin nutzen, zum Beispiel für eine Blutdruckmessung und den Blick in den Impfpass.",
+        text: "Ein Anspruch heißt: Die Krankenkasse bezahlt es dir. Eine Empfehlung heißt: Fachleute raten dir dazu. Ein belegter Nutzen heißt: Studien zeigen, dass es Menschen damit besser geht. Beim Check-up fällt das auseinander. Gesetzlich Versicherte haben ab 18 Jahren Anspruch darauf. In elf Studien starben mit allgemeinen Check-ups aber etwa genauso viele Menschen wie ohne. Der Gemeinsame Bundesausschuss prüft das Angebot gerade neu. Trotzdem kannst du den Termin nutzen, zum Beispiel für eine Blutdruckmessung und den Blick in den Impfpass. Noch deutlicher ist es bei der Prostata: Das jährliche Abtasten bezahlt die Kasse ab 45, Fachleute raten aber inzwischen davon ab. Fachgesellschaften setzen stattdessen auf ein angepasstes Vorgehen mit dem PSA-Test. Der gehört bisher nicht zum gesetzlichen Angebot.",
         claims: [
           {
             statement: "Gesetzlich Versicherte haben ab 18 Jahren Anspruch auf Gesundheitsuntersuchungen, dazu gehört die Prüfung des Impfstatus (§ 25 Abs. 1 SGB V).",
@@ -364,9 +389,14 @@ export const LB6_LESSONS: readonly Lesson[] = [
             refs: ["sgb5-25"],
           },
           {
-            statement: "Allgemeine Check-ups änderten die Zahl der Todesfälle nicht: relatives Risiko 1,00 (11 Versuche, 233 298 Personen, hohe Beweissicherheit).",
+            statement: "Allgemeine Check-ups änderten die Zahl der Todesfälle kaum oder gar nicht: relatives Risiko 1,00 (11 Versuche, 233 298 Personen, hohe Beweissicherheit).",
             kind: "experiment",
             refs: ["krogsboll-2019"],
+          },
+          {
+            statement: "Vom Abtasten der Prostata zur Früherkennung raten Fachleute ab, obwohl es ab 45 Jahren noch zum gesetzlichen Angebot gehört.",
+            kind: "recommendation",
+            refs: ["kid-prostata"],
           },
         ],
       },
@@ -399,9 +429,9 @@ export const LB6_LESSONS: readonly Lesson[] = [
         text: "Welche Untersuchungen dir offenstehen, hängt von Alter, Geschlecht und Vorgeschichte ab. Das Labor weiter unten zeigt die Angebote auf einen Blick, Stand 23.12.2026. Solche Grenzen ändern sich. Die Früherkennung für Menschen, die lange stark geraucht haben, gibt es erst seit April 2026. Für Frauen von 45 bis 49 soll die Mammographie ab August 2027 dazukommen. Hatten enge Verwandte früh Krebs, frag in der Praxis, ob für dich andere Regeln gelten.",
         claims: [
           {
-            statement: "Früherkennung für gesetzlich Versicherte: Haut ab 35, Darm ab 50, Brust von 50 bis 75, Lunge von 50 bis 75 nach langem starkem Rauchen, Gebärmutterhals ab 20.",
-            kind: "recommendation",
-            refs: ["gbund-krebsfrueherkennung", "gba-darm-frauen", "gba-lunge", "gba-zervix"],
+            statement: "Anspruch auf Krebsfrüherkennung (§ 25 SGB V) mit den Altersgrenzen des Gemeinsamen Bundesausschusses: Haut ab 35, Darm ab 50, Mammographie von 50 bis 75, Lunge von 50 bis 75 nach langem starkem Rauchen, Gebärmutterhals ab 20.",
+            kind: "law",
+            refs: ["sgb5-25", "gbund-krebsfrueherkennung", "gba-darm-frauen", "gba-lunge", "gba-zervix"],
           },
         ],
       },
@@ -421,10 +451,10 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Eine gute Entscheidung braucht fünf Fragen. Wie viele von 1 000 haben einen Vorteil? Wie viele haben einen Nachteil? Über welchen Zeitraum? Was passiert, wenn ich nichts mache? Was ist mir wichtig? Nimm sie mit in die Praxis. Dort kannst du nach dem Check-up auch eine Empfehlung für einen Präventionskurs bekommen, etwa zu Bewegung, Ernährung oder Nichtrauchen. Die Kasse berücksichtigt sie bei ihrer Entscheidung über den Zuschuss.",
+        text: "Eine gute Entscheidung braucht fünf Fragen. Wie viele von 1 000 haben einen Vorteil? Wie viele haben einen Nachteil? Über welchen Zeitraum? Was passiert, wenn ich nichts mache? Was ist mir wichtig? Nimm sie mit in die Praxis. Dort kannst du nach dem Check-up auch eine Empfehlung für einen Präventionskurs bekommen, etwa zu Bewegung, Ernährung oder Nichtrauchen. Die Kasse berücksichtigt sie, wenn sie über einen Zuschuss entscheidet. Fördern kann sie nur Kurse mit geprüfter Qualität.",
         claims: [
           {
-            statement: "Krankenkassen berücksichtigen eine ärztliche Präventionsempfehlung, wenn sie über Leistungen zur Prävention entscheiden (§ 20 Abs. 5 SGB V).",
+            statement: "Krankenkassen können zertifizierte Präventionskurse fördern. Bei der Entscheidung berücksichtigen sie eine ärztliche Präventionsempfehlung (§ 20 Abs. 5 SGB V).",
             kind: "law",
             refs: ["sgb5-20"],
           },
@@ -462,7 +492,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           feedback: "Das ist eine Empfehlung der Ständigen Impfkommission.",
         },
         {
-          text: "Mit allgemeinen Check-ups starben in elf Studien gleich viele Menschen wie ohne.",
+          text: "Mit allgemeinen Check-ups starben in elf Studien etwa gleich viele Menschen wie ohne.",
           target: 2,
           feedback: "Hier wurden Gruppen verglichen und Todesfälle gezählt.",
         },
