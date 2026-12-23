@@ -4,9 +4,9 @@
 - **Paketversion:** `0.1` (16 Lektionen, 6 Hauptlabore, 64 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-gesunder-koerper-konzept.md](plans/2026-12-23-gesunder-koerper-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (103 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (109 URLs)
 
-Alle 103 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 6 PDF-Dateien stattdessen das Dokument selbst. 29 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
+106 Adressen belegen Aussagen und stehen auch in `coverage.json` und `cell.json`. Die drei letzten der Tabelle sind Hilfsangebote, die nur die App verlinkt. Alle 109 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen. Alle antworteten mit HTTP 200 ohne Weiterleitung auf eine andere Adresse. Gelesen wurde der HTML-`<title>`, bei 6 PDF-Dateien stattdessen das Dokument selbst. 29 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Ihr Titel stammt aus den öffentlichen Schnittstellen des NCBI (bei `chaudhry-2020` von Europe PMC) und ist so gekennzeichnet.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -83,15 +83,18 @@ Alle 103 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen
 | `iqwig-knie` | Kniearthrose (Gonarthrose) \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/kniearthrose-gonarthrose.html |
 | `iqwig-knie-uebungen` | Was kann ich selbst tun, um meine Knie zu stärken? | https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-meine-knie-zu-staerken.html |
 | `iqwig-osteoporose` | Osteoporose und Knochenbrüche \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html |
+| `iqwig-knochen` | Die Knochen stärken und Brüchen vorbeugen | https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html |
 | `degam-2026` | PDF: DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF) | https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf |
 | `dguv-208-033` | PDF: DGUV Information 208-033: Muskel-Skelett-Belastungen – erkennen und beurteilen (Fassung Februar 2023, PDF) | https://publikationen.dguv.de/widgets/pdf/download/article/458 |
 | `lasthandhabv-2` | § 2 LasthandhabV - Einzelnorm | https://www.gesetze-im-internet.de/lasthandhabv/__2.html |
+| `lasthandhabv-4` | § 4 LasthandhabV - Einzelnorm | https://www.gesetze-im-internet.de/lasthandhabv/__4.html |
 | `lasthandhabv-anhang` | Anhang LasthandhabV - Einzelnorm | https://www.gesetze-im-internet.de/lasthandhabv/anhang.html |
 | `arbstaettv-anhang` | Anhang ArbStättV - Einzelnorm | https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html |
 | `nhs-kraft` | How to improve your strength and flexibility - NHS | https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/ |
 | `nhs-kraftuebungen` | Strength exercises - NHS | https://www.nhs.uk/live-well/exercise/strength-exercises/ |
 | `nhs-gleichgewicht` | Balance exercises - NHS | https://www.nhs.uk/live-well/exercise/balance-exercises/ |
 | `nhs-nach-geburt` | Keeping fit and healthy with a baby - NHS | https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/ |
+| `nhs-schwangerschaft` | Exercise in pregnancy - NHS | https://www.nhs.uk/pregnancy/keeping-well/exercise/ |
 | `acsm-2026` | American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/ |
 | `currier-2023` | Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10579494/ |
 | `iversen-2021` | No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/ |
@@ -113,8 +116,11 @@ Alle 103 Adressen wurden am 2026-12-23 mit `curl -sL -A "Mozilla/5.0"` abgerufen
 | `hoe-2018` | Ergonomic interventions for preventing work‐related musculoskeletal disorders of the upper limb and neck among office workers - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC6517177/ |
 | `lawford-2024` | Exercise for osteoarthritis of the knee (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11613324/ |
 | `dhillon-2023` | Effects of Running on the Development of Knee Osteoarthritis: An Updated Systematic Review at Short-Term Follow-up (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9983113/ |
+| Hilfe: 112 | Nummern für den Notfall \| gesund.bund.de | https://gesund.bund.de/notfallnummern |
+| Hilfe: 116 117 | 116117.de - Der ärztliche Bereitschaftsdienst (medizinischer Notdienst) \| 116117.de | https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php |
+| Hilfe: 116 117, Psychotherapie | 116117.de - Psychotherapie | https://www.116117.de/de/psychotherapie.php |
 
-## 2. Studien ohne frei prüfbare Seite (15, nur mit DOI genannt)
+## 2. Studien ohne frei prüfbare Seite (14, nur mit DOI genannt)
 
 Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur auf sie: Ein Test verlangt für jede Aussage mindestens eine verlinkte Quelle aus Abschnitt 1.
 
@@ -130,7 +136,6 @@ Diese Arbeiten stehen in der App ohne Link. Keine Kernaussage stützt sich nur a
 - `coenen-2014`: Coenen, P. et al. (2014): The effect of lifting during work on low back pain: a health impact assessment based on a meta-analysis. Occupational and Environmental Medicine 71(12), 871–877. DOI 10.1136/oemed-2014-102346
 - `wilke-1999`: Wilke, H. J. et al. (1999): New In Vivo Measurements of Pressures in the Intervertebral Disc in Daily Life. Spine 24(8), 755–762. DOI 10.1097/00007632-199904150-00005
 - `saraceni-2020`: Saraceni, N. et al. (2020): To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 50(3), 121–130. DOI 10.2519/jospt.2020.9218
-- `alentorn-geli-2017`: Alentorn-Geli, E. et al. (2017): The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 47(6), 373–390. DOI 10.2519/jospt.2017.7137
 - `halonen-2024`: Halonen, E. J. et al. (2024): Does Taking a Break Matter—Adaptations in Muscle Strength and Size Between Continuous and Periodic Resistance Training. Scandinavian Journal of Medicine & Science in Sports 34(10), e14739. DOI 10.1111/sms.14739
 - `swain-2020`: Swain, C. T. V. et al. (2020): No consensus on causality of spine postures or physical exposure and low back pain: A systematic review of systematic reviews. Journal of Biomechanics 102, 109312. DOI 10.1016/j.jbiomech.2019.08.006
 
@@ -141,7 +146,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Das Konzept nennt diese Angabe „Zusammenhang beobachtet“; so passte sie nicht zu Häufigkeiten.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in § 2 und im Anhang der Lastenhandhabungsverordnung und im Anhang der Arbeitsstättenverordnung.
+- **rechtlich geregelt:** Es steht in einem Gesetz, hier in §§ 2 und 6 des Arbeitszeitgesetzes, in §§ 2 und 4 und im Anhang der Lastenhandhabungsverordnung und im Anhang der Arbeitsstättenverordnung.
 
 ## 4. Abweichungen vom Konzept
 
@@ -161,10 +166,14 @@ Stufe 2 (LB 3 und LB 4):
 - **NVL „Nicht-spezifischer Kreuzschmerz“:** Beim Abruf am 2026-12-23 meldete leitlinien.de weiter, dass sie nicht mehr gültig ist und überarbeitet wird. Die App nennt sie nicht und stützt sich auf WHO, IQWiG und die Kurzfassung der DEGAM von 2026.
 - **Steigerung und Wiedereinstieg:** Der Wiedereinstieg „eine Stufe leichter“ und „zwei Wiederholungen mehr pro Woche“ sind Faustregeln dieses Kurses. Studien, die genau diese Schritte prüfen, lagen uns nicht vor; Lektion, Labor und Karte sagen das. Belegt ist nur, dass eine Woche Pause wenig kostet (Coleman 2024) und lange Pausen schnell aufgeholt werden (Halonen 2024).
 - **Schulungen zum Heben:** Verbeek 2011 wertet auch Schulungen mit Hilfsmitteln aus. Die App schreibt deshalb, dass Schulungen den Rückenschmerz nicht erkennbar senkten, und behauptet nicht, dass Hilfsmittel ihn nachweislich verhindern. Der Vorrang des Vermeidens stammt aus § 2 LasthandhabV.
-- **Runder Rücken:** Saraceni 2020 und von Arx 2021 zeigen, dass die einfache Regel nicht belegt ist. Dass ein runder Rücken unschädlich ist, behauptet die App nicht: Die Beweissicherheit ist niedrig, und von Arx rechnet mit 30 Gesunden und 15 kg.
+- **Runder Rücken:** Saraceni 2020 und von Arx 2021 zeigen, dass die einfache Regel nicht belegt ist. Dass ein runder Rücken unschädlich ist, behauptet die App nicht: Die Beweissicherheit ist niedrig, und von Arx rechnet mit 30 Gesunden und 15 kg. Die Lektion nennt die Haltungsfrage offen und nimmt Menschen mit Osteoporose ausdrücklich aus (IQWiG: Schon ungünstiges Heben kann dann einen Wirbel brechen).
 - **Druck in der Bandscheibe:** Wilke 1999 hat an einer einzigen Person gemessen. Die Lektion sagt das dazu; das Labor rechnet nur mit Kraft mal Abstand.
 - **Arthrose und Training:** Lawford 2024 findet knapp 9 von 100 Punkten gegenüber Scheinbehandlung oder Zuwendung. Nur diese Zahl steht in der App, die Vergleiche mit anderen Gruppen nicht.
-- **Studien, die nur als Abstract vorlagen:** Steffens 2016, Pocovi 2024, Coenen 2014, Wilke 1999, Saraceni 2020, Alentorn-Geli 2017, Halonen 2024 und Swain 2020 stehen ohne Link in der App.
+- **Laufen und Knie:** Die Anteile 3,5 %, 10,2 % und 13,3 % aus Alentorn-Geli 2017 im Konzept stehen nicht in der App, weil sich dafür keine frei lesbare Seite prüfen ließ. Verwendet wird Dhillon 2023 (17 Studien) ohne Prozentzahlen: Der Unterschied bei Knieschmerzen stammt fast nur aus einer der Studien.
+- **Knochendichte:** Howe 2011 nennt für die Wirbelsäule 0,85 % über alle Trainingsarten und 3,2 % nur für gemischte Programme (4 Studien, 258 Frauen). Lektion und Karte sagen deshalb „meist rund 1 %“.
+- **Grundbewegungen:** Das Bein im Stand nach hinten zu führen streckt die Hüfte. Die App nennt die Übung deshalb „Hüftstreckung“ und nicht „Hüftbeuge“ wie das Konzept.
+- **Ausstrahlung ins Bein:** Schmerz bis in den Fuß mit Kribbeln oder Taubheit steht nach dem IQWiG als eigenes Warnzeichen im Hinweis, in der Lektion, in der Ampel, in der Werkstatt und auf einer Karte.
+- **Studien, die nur als Abstract vorlagen:** Steffens 2016, Pocovi 2024, Coenen 2014, Wilke 1999, Saraceni 2020, Halonen 2024 und Swain 2020 stehen ohne Link in der App.
 
 ## 5. Bewusst nicht gelehrt
 

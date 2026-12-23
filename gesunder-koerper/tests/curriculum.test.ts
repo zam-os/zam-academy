@@ -254,7 +254,7 @@ describe("safety and honesty of the content", () => {
     }
     // Every lesson of LB 3 names who asks first.
     for (const l of LESSONS.filter((x) => x.lb === 3)) {
-      expectInOrder(noteText(l.id).at(-1)!, ["Nach Geburt oder Operation", "Hebamme oder die Praxis", "Kaiserschnitt", "Beckenboden", "Herzkrankheit"]);
+      expectInOrder(noteText(l.id).at(-1)!, ["Schwangerschaft, Geburt, Operation, Osteoporose", "kein neues anstrengendes Training", "Hebamme oder die Praxis", "Kaiserschnitt", "Mit Osteoporose", "Beckenboden", "Herzkrankheit"]);
     }
     for (const id of ["schritte-intensitaet", "sitzen-wege-snacks"]) {
       expect(noteText(id), id).toHaveLength(1);
@@ -349,7 +349,7 @@ describe("safety and honesty of the content", () => {
   it("keeps cause and correlation apart", () => {
     const claims = LESSONS.flatMap((l) => l.paragraphs.flatMap((p) => p.claims));
     const kindsOf = (id: string) => [...new Set(claims.filter((c) => c.refs.includes(id)).map((c) => c.kind))].sort();
-    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "alentorn-geli-2017", "dhillon-2023"]) {
+    for (const id of ["yin-2017", "windred-2024", "arem-2015", "dossantos-2022", "paluch-2022", "ekelund-2016", "ekelund-2019", "celis-2017", "stamatakis-2022", "holtermann-2021", "torquati-2018", "vanoosterhout-2020", "hasselqvist-2015", "momma-2022", "garcia-hermoso-2018", "menezes-costa-2012", "brinjikji-2015", "coenen-2014", "saraceni-2020", "swain-2020", "dhillon-2023"]) {
       expect(kindsOf(id), id).toEqual(["association"]);
     }
     for (const id of ["chang-2015", "vandongen-2003", "dutheil-2021", "stutz-2019", "haghayegh-2019", "sherrington-2019", "chaudhry-2020", "buffey-2022", "duran-2023", "shrestha-2018", "rodriguez-2026", "vanstraten-2018", "cochrane-muskelkater", "currier-2023", "grgic-2022", "peterson-2010", "kikuchi-2017", "plotkin-2022", "coleman-2024", "halonen-2024", "howe-2011", "woodley-2020", "dahm-2010", "hayden-2021", "steffens-2016", "pocovi-2024", "wilke-1999", "vonarx-2021", "hoe-2018", "lawford-2024"]) {
@@ -363,7 +363,7 @@ describe("safety and honesty of the content", () => {
       // A risk ratio from watching people never sounds like an effect.
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(5);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(6);
     for (const id of ["schlafbedarf-schlafmythen", "bewegungswoche"]) expect(textOf(id), id).toMatch(/keine Ursache/);
     expect(textOf("schritte-intensitaet")).toMatch(/ein beobachteter Zusammenhang/);
     expect(textOf("sitzen-wege-snacks")).toMatch(/Ob daraus über Jahre weniger Krankheit wird, haben diese Versuche nicht geprüft/);
@@ -394,16 +394,20 @@ describe("safety and honesty of the content", () => {
     expect(everything).not.toMatch(/10[- ]?(%|Prozent)[- ]Regel/i);
     expect(everything).not.toMatch(/schadet deinem Rücken|macht (den|deinen) Rücken kaputt|falsch gehoben|falsches Heben/i);
     // A round back is no enemy, a bed no cure, a belt no protection.
-    expect(textOf("heben-tragen")).toContain("Angst vor dem runden Rücken brauchst du also nicht.");
+    // No proof of harm is no proof of safety, least of all with weak bones.
+    expectInOrder(textOf("heben-tragen"), ["kein erkennbarer Risikofaktor, die Beweissicherheit ist allerdings niedrig", "Welche Haltung besser schützt, ist damit offen.", "Mit Osteoporose ist mehr Vorsicht nötig"]);
+    expect(textOf("heben-tragen")).not.toMatch(/Angst vor dem runden Rücken|unbedenklich/);
     expect(textOf("heben-tragen")).toMatch(/Dass solche Schulungen Rückenschmerzen verhindern, ließ sich aber nicht zeigen/);
     expect(textOf("ruecken-aktiv-bleiben")).toMatch(/Aufklärung allein, Rückengurte und Einlagen halfen nicht erkennbar/);
-    expect(card("rueckengurt").concept).toMatch(/^Regelmäßiges Training/);
+    expect(card("chronisch-training").sample_solution).toMatch(/beugt regelmäßiges Training vor, ein Rückengurt dagegen nicht erkennbar/);
     expect(card("ruecken-form").concept).toBe("Sie senkten Rückenschmerzen nicht erkennbar.");
     // Failure, soreness and pain are no measure of good training; the one-leg stand is no test of life expectancy.
     expect(lb(3)).toContain("Schmerz ist kein Zeichen für gutes Training.");
     expect(lb(3)).not.toMatch(/Muskelkater/);
     expect(renderFigure("balance-ladder", 4) + FIGURES["balance-ladder"]!.parts[4]!.detail).toContain("Wie lange du stehst, sagt dir nicht, wie alt du wirst.");
     // Bone density: small effect, fractures not settled.
+    expect(textOf("gleichgewicht-knochen")).toMatch(/an der Wirbelsäule um knapp 1 %.*mehrere Trainingsarten mischten.*rund 3 %/);
+    expect(card("knochendichte").concept).toBe("Nur wenig, meist um rund 1 %.");
     expect(textOf("gleichgewicht-knochen")).toMatch(/Der Effekt ist klein\. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen/);
     // Resistance training and a longer life stay an observation everywhere.
     expect(textOf("kraft-kleine-dosis")).toMatch(/Es bleibt deshalb ein Zusammenhang/);
@@ -420,12 +424,22 @@ describe("safety and honesty of the content", () => {
       expect(back, id).not.toMatch(/noch heute|heute noch/);
     }
     const lesson = findLesson("ruecken-aktiv-bleiben")!;
-    expectInOrder(lesson.paragraphs[3]!.text, ["dulden keinen Aufschub", "Sofort ins Krankenhaus", "Taubheit", "Wasserlassen", "gelähmten Bein", "Schnell in die Praxis", "Fieber"]);
+    expectInOrder(lesson.paragraphs[3]!.text, ["dulden keinen Aufschub", "Sofort ins Krankenhaus", "Taubheit", "Wasserlassen", "schwach oder gelähmt"]);
+    // Pain down to the foot with a numb or tingling foot is no case for waiting.
+    expectInOrder(lesson.paragraphs[4]!.text, ["Schnell in die Praxis", "Fieber", "Nachtschweiß", "Osteoporose", "in den Fuß", "kribbelt", "taub", "bei starken Beschwerden sofort"]);
+    expect(lesson.paragraphs[5]!.text).toMatch(/^Ohne solche Zeichen darfst du abwarten/);
+    for (const id of ["sicher-beginnen-warnzeichen", "ruecken-aktiv-bleiben"]) expect(noteText(id).join(" "), id).toMatch(/bis in den Fuß zieht und der Fuß kribbelt oder taub ist, bei starken Beschwerden sofort/);
+    expect(card("bein-kribbeln").concept).toMatch(/^In der Praxis untersuchen lassen, bei starken Beschwerden sofort/);
+    expect(card("bein-kribbeln").sample_solution).toMatch(/schwach oder gelähmt, fährst du sofort ins Krankenhaus oder rufst die 112/);
+    expect(card("ruecken-taubheit").concept).toMatch(/^Sofort ins Krankenhaus/);
     expect(lesson.takeaway).toMatch(/fährst du sofort ins Krankenhaus oder rufst die 112/);
     expectInOrder(lesson.tasks[2].model, ["Warte nicht bis Montag", "Notaufnahme", "112"]);
     const light = FIGURES["back-traffic-light"]!.parts;
     expectInOrder(light[0]!.detail, ["Taubheit", "ruf die 112", "Warte nicht bis zum nächsten Morgen"]);
-    expect(light[1]!.detail).not.toMatch(/Taubheit|gelähmt/);
+    expect(light[1]!.detail).not.toMatch(/Gesäß|Genital|gelähmt/);
+    expect(light[1]!.detail).toMatch(/bis in den Fuß zieht/);
+    // A stiff neck with severe headache is an emergency in the exercise, too.
+    expect(findLesson("arbeitsplatz-gelenke")!.workshop.entries.find((e) => e.text.includes("Kopf nicht mehr zur Brust"))!.feedback).toContain("ruft die 112");
     // Fever belongs to the practice, not to waiting.
     expect(card("ruecken-fieber").concept).toMatch(/^Schnell ärztlich abklären/);
     expect(card("ruecken-fieber").sample_solution).toMatch(/Taubheit am Gesäß[^.]*sofort ins Krankenhaus/);
@@ -507,7 +521,7 @@ describe("safety and honesty of the content", () => {
     }
     for (const [i] of FIGURES["back-traffic-light"]!.parts.entries()) {
       const light = renderFigure("back-traffic-light", i);
-      for (const row of ["Rot: sofort ins Krankenhaus, sonst 112", "Taubheit am Genital, am Gesäß oder um den After", "Blase oder Darm plötzlich gestört, ein Bein neu gelähmt", "Gelb: schnell ärztlich abklären", "Grün: aktiv bleiben und beobachten"])
+      for (const row of ["Rot: sofort ins Krankenhaus, sonst 112", "Taubheit am Genital, am Gesäß oder um den After", "Blase oder Darm plötzlich gestört, ein Bein neu schwach oder gelähmt", "Schmerz bis in den Fuß, der dort kribbelt oder sich taub anfühlt", "Gelb: schnell ärztlich abklären", "Grün: aktiv bleiben und beobachten"])
         expect(light).toContain(`>${row}<`);
     }
     const hour = attrs(renderFigure("posture-switch", 0), "data-minutes");
@@ -533,7 +547,7 @@ describe("safety and honesty of the content", () => {
     expect(card("bandscheibe-befund").concept).toMatch(/bei etwa 80 %/);
     expect(card("verlauf").sample_solution).toMatch(/von 52 auf 23 .* auf 6 nach einem Jahr/);
     expect(textOf("rueckenschmerz-verstehen")).toMatch(/52 von 100 Punkten an\. Nach sechs Wochen waren es 23, nach einem halben Jahr 12 und nach einem Jahr 6/);
-    expect(card("rueckengurt").sample_solution).toMatch(/45 % seltener, mit Training allein um 35 %/);
+    expect(textOf("ruecken-aktiv-bleiben")).toMatch(/45 %.*35 %/);
     expect(card("arthrose-nutzen").sample_solution).toMatch(/knapp 9 von 100 Punkten/);
     expect(card("steh-sitz-tisch").sample_solution).toMatch(/rund 100 Minuten pro Arbeitstag weniger, später rund 57/);
   });
@@ -553,7 +567,7 @@ describe("safety and honesty of the content", () => {
       "kraft-steigern": "012345",
       "gleichgewicht-knochen": "01234",
       "rueckenschmerz-verstehen": "012012",
-      "ruecken-aktiv-bleiben": "001122",
+      "ruecken-aktiv-bleiben": "0011122",
       "heben-tragen": "01234",
       "arbeitsplatz-gelenke": "012201",
     });

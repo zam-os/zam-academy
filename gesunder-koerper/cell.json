@@ -378,6 +378,11 @@
       "label": "IQWiG: Osteoporose und Knochenbrüche"
     },
     {
+      "uri": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html",
+      "checked": "2026-12-23",
+      "label": "IQWiG: Die Knochen stärken und Brüchen vorbeugen"
+    },
+    {
       "uri": "https://www.degam.de/files/Inhalte/Leitlinien-Inhalte/Dokumente/DEGAM-S2-Leitlinien/053-045%20Schutz%20vor%20Ueber-und%20Unterversorgung/oeffentlich/7-aktualisierung/degam-ll-schutz-ueberunterversorgung-2026-en-kurz-rz_300326.pdf",
       "checked": "2026-12-23",
       "label": "DEGAM Guidelines: Protection against the overuse and underuse of health care – deciding together (englische Kurzfassung 2026, PDF)"
@@ -391,6 +396,11 @@
       "uri": "https://www.gesetze-im-internet.de/lasthandhabv/__2.html",
       "checked": "2026-12-23",
       "label": "§ 2 LasthandhabV: Maßnahmen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/lasthandhabv/__4.html",
+      "checked": "2026-12-23",
+      "label": "§ 4 LasthandhabV: Unterweisung"
     },
     {
       "uri": "https://www.gesetze-im-internet.de/lasthandhabv/anhang.html",
@@ -421,6 +431,11 @@
       "uri": "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
       "checked": "2026-12-23",
       "label": "NHS: Keeping fit and healthy with a baby"
+    },
+    {
+      "uri": "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
+      "checked": "2026-12-23",
+      "label": "NHS: Exercise in pregnancy"
     },
     {
       "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
@@ -1733,10 +1748,10 @@
           "concept": "Ziehen, vor allem mit oberem Rücken und Armen.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
           "materiality": "material",
-          "sample_solution": "Die anderen vier sind Beinbeuge, Hüftbeuge, Drücken und Rumpfspannung. Zusammen erreichen sie alle großen Muskelgruppen.",
+          "sample_solution": "Die anderen vier sind Beinbeuge, Hüftstreckung, Drücken und Rumpfspannung. Zusammen erreichen sie alle großen Muskelgruppen.",
           "choice_distractors": [
             {
-              "text": "Hüftbeuge, vor allem mit Gesäß und Oberschenkeln.",
+              "text": "Hüftstreckung, vor allem mit Gesäß und Oberschenkeln.",
               "reason": "Beim Rudern im Sitzen bleibt die Hüfte ruhig."
             },
             {
@@ -1812,7 +1827,7 @@
           "tier": "tier2_recall",
           "bloom_level": 2,
           "question": "Wer holt vor dem Krafttraining erst fachlichen Rat ein?",
-          "concept": "Wer gerade ein Kind bekommen hat, operiert wurde oder Beschwerden an Beckenboden, Gelenk oder Herz hat.",
+          "concept": "Schwangere, Menschen nach Geburt oder Operation und alle mit Osteoporose oder Beschwerden an Beckenboden, Gelenk oder Herz.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=grundbewegungen-zuhause",
           "materiality": "material",
           "sample_solution": "Nach einer unkomplizierten Geburt sind sanfte Übungen früh möglich, vor anstrengendem Training fragst du die Hebamme oder die Praxis.",
@@ -2026,25 +2041,25 @@
           "tier": "tier1_fast",
           "bloom_level": 3,
           "question": "Wie stark verändert Training die Knochendichte nach den Wechseljahren?",
-          "concept": "Nur wenig, um etwa 1 bis 3 %.",
+          "concept": "Nur wenig, meist um rund 1 %.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=gleichgewicht-knochen",
           "materiality": "material",
-          "sample_solution": "Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen. Wer seltener stürzt, bricht sich aber seltener etwas.",
+          "sample_solution": "Gemischte Programme kamen an der Wirbelsäule auf rund 3 %. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen. Wer seltener stürzt, bricht sich aber seltener etwas.",
           "choice_distractors": [
             {
               "text": "Überhaupt nicht, um genau 0 %.",
-              "reason": "Einen kleinen Effekt gab es, vor allem an der Wirbelsäule."
+              "reason": "Einen kleinen Effekt gab es, an der Wirbelsäule und am Oberschenkelhals."
             },
             {
-              "text": "Zum Schlechten, um etwa 5 bis 10 %.",
+              "text": "Zum Schlechten, um etwa 10 %.",
               "reason": "Die Dichte war mit Training etwas höher als ohne."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Nur wenig, um etwa 1 bis 3 %.",
-              "Sehr stark, um etwa 20 bis 30 %."
+              "Nur wenig, meist um rund 1 %.",
+              "Sehr stark, meist um rund 20 %."
             ],
             "correct_index": 0
           }
@@ -2281,31 +2296,31 @@
           }
         },
         {
-          "id": "01MAHGFM245DJC6CEXG33GZ46Z",
-          "slug": "gk-rueckengurt",
+          "id": "01MAHJTW4795DN3HKRGSV01MTB",
+          "slug": "gk-bein-kribbeln",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Was beugt neuen Rückenschmerzen nachweislich vor?",
-          "concept": "Regelmäßiges Training, am besten mit Aufklärung.",
+          "question": "Der Rückenschmerz zieht bis in den Fuß, und die Zehen kribbeln: Was tust du?",
+          "concept": "In der Praxis untersuchen lassen, bei starken Beschwerden sofort.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
           "materiality": "material",
-          "sample_solution": "Mit Training und Aufklärung waren neue Episoden um 45 % seltener, mit Training allein um 35 %. Aufklärung allein reichte nicht.",
+          "sample_solution": "Oft ist dann ein Nerv gereizt. Wird das Bein deutlich schwach oder gelähmt, fährst du sofort ins Krankenhaus oder rufst die 112.",
           "choice_distractors": [
             {
-              "text": "Einlagen in den Schuhen, am besten jeden Tag.",
-              "reason": "Einlagen hatten in Studien keinen erkennbaren Effekt."
+              "text": "Weiter trainieren und warten, bis das Kribbeln wieder aufhört.",
+              "reason": "Abwarten passt nur ohne Warnzeichen. Kribbeln im Fuß ist eines."
             },
             {
-              "text": "Eine jährliche MRT-Untersuchung ohne Beschwerden.",
-              "reason": "Bilder beugen keinem Schmerz vor."
+              "text": "Das Bein mehrmals am Tag kräftig dehnen, bis nichts mehr zieht.",
+              "reason": "Zuerst muss geklärt sein, ob ein Nerv betroffen ist."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Regelmäßiges Training, am besten mit Aufklärung.",
-              "Ein Rückengurt, am besten bei der Arbeit."
+              "In der Praxis untersuchen lassen, bei starken Beschwerden sofort.",
+              "Wie bei jedem Hexenschuss aktiv bleiben und einige Wochen warten."
             ],
             "correct_index": 0
           }
@@ -2320,7 +2335,7 @@
           "concept": "Schnell ärztlich abklären lassen, denn dahinter kann eine Infektion stecken.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
           "materiality": "material",
-          "sample_solution": "Das gilt auch bei ungeklärtem Gewichtsverlust, früherem Krebs oder nach einem Unfall. Außerhalb der Sprechzeiten hilft der ärztliche Bereitschaftsdienst. Taubheit am Gesäß, eine gestörte Blase oder ein neu gelähmtes Bein gehören dagegen sofort ins Krankenhaus.",
+          "sample_solution": "Das gilt auch bei Nachtschweiß, ungeklärtem Gewichtsverlust, früherem Krebs oder nach einem Unfall. Außerhalb der Sprechzeiten hilft der ärztliche Bereitschaftsdienst. Taubheit am Gesäß, eine gestörte Blase oder ein neu gelähmtes Bein gehören dagegen sofort ins Krankenhaus.",
           "choice_distractors": [
             {
               "text": "Aktiv bleiben und abwarten, denn Rückenschmerz bessert sich meist von allein.",
@@ -2342,7 +2357,7 @@
           "concept": "Eine, die du gern machst und durchhältst, zum Beispiel Kräftigung, Pilates oder Yoga.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=ruecken-aktiv-bleiben",
           "materiality": "material",
-          "sample_solution": "Training senkte lang anhaltenden Schmerz um 15 von 100 Punkten mehr als keine Behandlung, übliche Versorgung oder Scheinbehandlung. Am Anfang kann es kurz stärker wehtun.",
+          "sample_solution": "Training senkte lang anhaltenden Schmerz um 15 von 100 Punkten mehr als keine Behandlung, übliche Versorgung oder Scheinbehandlung. Am Anfang kann es kurz stärker wehtun. Auch neuen Episoden beugt regelmäßiges Training vor, ein Rückengurt dagegen nicht erkennbar.",
           "choice_distractors": [
             {
               "text": "Gar keine, denn Bewegung verschlimmert lang anhaltenden Rückenschmerz auf Dauer immer.",
@@ -2421,7 +2436,7 @@
           "concept": "Sie senkten Rückenschmerzen nicht erkennbar.",
           "source_link": "https://academy.zam-os.org/gesunder-koerper/#lesson=heben-tragen",
           "materiality": "material",
-          "sample_solution": "Das ergaben sieben Studien mit mehr als 19 000 Beschäftigten. Auch ein runder Rücken beim Heben war kein erkennbarer Risikofaktor, die Beweissicherheit ist aber niedrig.",
+          "sample_solution": "Das ergaben sieben Studien mit mehr als 19 000 Beschäftigten. Auch ein runder Rücken beim Heben war kein erkennbarer Risikofaktor, die Beweissicherheit ist aber niedrig. Mit Osteoporose kann ungünstiges Heben dagegen einen Wirbel brechen.",
           "choice_distractors": [
             {
               "text": "Sie verdoppelten Rückenschmerzen im ersten Jahr.",

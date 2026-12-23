@@ -3,9 +3,9 @@ import { EXERTION_NOTES, STOP_NOTE } from "./lb2-bewegung";
 
 /** Who gets advice before starting; every lesson of this Lernbereich shows it (concept, section 5.3). */
 export const GUIDANCE_NOTE: SafetyNote = {
-  title: "Nach Geburt oder Operation oder mit Beschwerden: erst fachlichen Rat holen",
-  body: "Nach einer unkomplizierten Geburt fängst du sanft an, sobald du dich gut fühlst. Vor anstrengendem Training fragst du die Hebamme oder die Praxis, nach einem Kaiserschnitt oder einer schwierigen Geburt auf jeden Fall. Auch nach einer Operation, bei Beschwerden am Beckenboden, mit einem geschwollenen, schmerzenden Gelenk oder einer Herzkrankheit klärst du vorher, welche Übungen zu dir passen.",
-  refs: ["nhs-nach-geburt", "iqwig-knie-uebungen", "hs-ausdauer"],
+  title: "Schwangerschaft, Geburt, Operation, Osteoporose, Beschwerden: erst fachlichen Rat holen",
+  body: "In der Schwangerschaft fängst du kein neues anstrengendes Training an und besprichst Kraftübungen mit der Hebamme oder der Praxis. Nach einer unkomplizierten Geburt fängst du sanft an, sobald du dich gut fühlst. Vor anstrengendem Training fragst du die Hebamme oder die Praxis, nach einem Kaiserschnitt oder einer schwierigen Geburt auf jeden Fall. Mit Osteoporose hängt es auch von deinen Knochen und früheren Brüchen ab, was sich eignet. Auch nach einer Operation, bei Beschwerden am Beckenboden, mit einem geschwollenen, schmerzenden Gelenk oder einer Herzkrankheit klärst du vorher, welche Übungen zu dir passen.",
+  refs: ["nhs-schwangerschaft", "nhs-nach-geburt", "iqwig-knochen", "iqwig-knie-uebungen", "hs-ausdauer"],
 };
 
 /** Lernbereich 3 · Grundkraft (concept, section 5.3). */
@@ -171,14 +171,14 @@ export const LB3_LESSONS: readonly Lesson[] = [
     id: "grundbewegungen-zuhause",
     lb: 3,
     title: "Fünf Bewegungen ohne Geräte",
-    subtitle: "Beine beugen, Hüfte beugen, drücken, ziehen, Rumpf halten",
+    subtitle: "Beine beugen, Hüfte strecken, drücken, ziehen, Rumpf halten",
     intro:
       "Renate, 67, mag kein Fitnessstudio und Kim hat keine Zeit dafür. Beide brauchen keines. Fünf Bewegungen, die du vom Aufstehen, Tragen und Türaufdrücken kennst, erreichen zusammen alle großen Muskelgruppen.",
     safetyFirst: true,
     safetyNotes: [...EXERTION_NOTES, GUIDANCE_NOTE],
     paragraphs: [
       {
-        text: "Kräftigen sollst du Beine, Hüften, Rücken, Bauch, Brust, Schultern und Arme. Dafür brauchst du keine sieben Übungen, denn die meisten Bewegungen fordern mehrere Muskelgruppen zugleich. Als Merkhilfe reichen fünf: Beinbeuge, Hüftbeuge, Drücken, Ziehen und Rumpfspannung. Andere Kurse teilen anders ein, das ist genauso richtig.",
+        text: "Kräftigen sollst du Beine, Hüften, Rücken, Bauch, Brust, Schultern und Arme. Dafür brauchst du keine sieben Übungen, denn die meisten Bewegungen fordern mehrere Muskelgruppen zugleich. Als Merkhilfe reichen fünf: Beinbeuge, Hüftstreckung, Drücken, Ziehen und Rumpfspannung. Andere Kurse teilen anders ein, das ist genauso richtig.",
         claims: [
           {
             statement: "Alle großen Muskelgruppen kräftigen: Beine, Hüften, Rücken, Bauch, Brust, Schultern und Arme.",
@@ -193,7 +193,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Die Beinbeuge kennst du vom Aufstehen: Stell die Füße hüftbreit auf, lehn dich leicht vor, steh langsam auf und setz dich langsam wieder hin. Für die Hüftbeuge hältst du dich an einer Stuhllehne fest und führst ein gestrecktes Bein nach hinten, ohne ins Hohlkreuz zu gehen. Das spürst du im Gesäß und hinten im Oberschenkel.",
+        text: "Die Beinbeuge kennst du vom Aufstehen: Stell die Füße hüftbreit auf, lehn dich leicht vor, steh langsam auf und setz dich langsam wieder hin. Für die Hüftstreckung hältst du dich an einer Stuhllehne fest und führst ein gestrecktes Bein nach hinten, ohne ins Hohlkreuz zu gehen. Das spürst du im Gesäß und hinten im Oberschenkel.",
         claims: [
           {
             statement: "Aufstehen vom Stuhl und das Bein nach hinten führen sind einfache Kraftübungen für zu Hause.",
@@ -249,7 +249,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Beine beugen, Hüfte beugen, drücken, ziehen, Rumpf halten: Damit erreichst du alle großen Muskelgruppen. Wähl die Variante, von der du 6 bis 15 saubere Wiederholungen schaffst.",
+      "Beine beugen, Hüfte strecken, drücken, ziehen, Rumpf halten: Damit erreichst du alle großen Muskelgruppen. Wähl die Variante, von der du 6 bis 15 saubere Wiederholungen schaffst.",
     figureId: "movement-patterns",
     quiz: {
       question: "Renate schafft vom normalen Stuhl nur drei saubere Wiederholungen. Was ist der beste nächste Schritt?",
@@ -265,7 +265,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
       kind: "classify",
       title: "Welche Bewegung ist das?",
       instruction: "Ordne jede Szene der Grundbewegung zu, die sie vor allem übt.",
-      categories: ["Beinbeuge", "Hüftbeuge", "Drücken", "Ziehen", "Rumpfspannung"],
+      categories: ["Beinbeuge", "Hüftstreckung", "Drücken", "Ziehen", "Rumpfspannung"],
       entries: [
         {
           text: "Kim geht vor dem Spielzeugregal in die Hocke und kommt langsam wieder hoch.",
@@ -304,7 +304,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Was macht den Stuhl für die Übungen geeignet?",
         ],
         model:
-          "Beinbeuge: Renate steht langsam vom Stuhl auf und setzt sich langsam wieder hin. Hüftbeuge: Renate hält sich an der Lehne fest und führt ein gestrecktes Bein nach hinten, dann das andere. Drücken: Liegestütze an der Wand. Ziehen: im Sitzen das Band um die Füße legen und die Ellbogen nach hinten ziehen. Rumpfspannung: auf Unterarmen und Knien den Körper gerade halten. Der Stuhl hat keine Rollen und steht so, dass er nicht wegrutscht. Weil Renate lange nicht aktiv war, bespricht Renate den Anfang vorher in der Praxis.",
+          "Beinbeuge: Renate steht langsam vom Stuhl auf und setzt sich langsam wieder hin. Hüftstreckung: Renate hält sich an der Lehne fest und führt ein gestrecktes Bein nach hinten, dann das andere. Drücken: Liegestütze an der Wand. Ziehen: im Sitzen das Band um die Füße legen und die Ellbogen nach hinten ziehen. Rumpfspannung: auf Unterarmen und Knien den Körper gerade halten. Der Stuhl hat keine Rollen und steht so, dass er nicht wegrutscht. Weil Renate lange nicht aktiv war, bespricht Renate den Anfang vorher in der Praxis.",
         criteria: [
           "Alle fünf Grundbewegungen kommen vor.",
           "Jede Übung passt zu Stuhl, Wand, Band oder Boden.",
@@ -545,10 +545,10 @@ export const LB3_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Und die Knochen? Bei Frauen nach den Wechseljahren war die Knochendichte mit Training etwas höher als ohne, an der Wirbelsäule um rund 3 %, am Oberschenkelhals mit Krafttraining um rund 1 %. Der Effekt ist klein. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen.",
+        text: "Und die Knochen? Bei Frauen nach den Wechseljahren war die Knochendichte mit Training etwas höher als ohne: an der Wirbelsäule um knapp 1 %, am Oberschenkelhals mit Krafttraining um rund 1 %. Nur Programme, die mehrere Trainingsarten mischten, kamen an der Wirbelsäule auf rund 3 %. Der Effekt ist klein. Ob dadurch weniger Knochen brechen, ließ sich in diesen Studien nicht sicher zeigen.",
         claims: [
           {
-            statement: "Training hatte einen kleinen Effekt auf die Knochendichte von Frauen nach den Wechseljahren. Bei Brüchen blieb das Ergebnis unsicher (43 Studien, 4 320 Frauen).",
+            statement: "Knochendichte der Wirbelsäule bei Frauen nach den Wechseljahren: 0,85 % höher mit Training (24 Studien, 1 441 Frauen), 3,2 % bei gemischten Programmen (4 Studien, 258 Frauen). Bei Brüchen blieb das Ergebnis unsicher.",
             kind: "experiment",
             refs: ["howe-2011"],
           },
@@ -641,7 +641,7 @@ export const LB3_LESSONS: readonly Lesson[] = [
           "Wodurch entstehen die meisten Brüche im Alter?",
         ],
         model:
-          "Das Training ist eine gute Idee, und die Knochendichte kann davon etwas steigen. Der Effekt ist aber klein, ungefähr 1 bis 3 %. Ob dadurch weniger Knochen brechen, ist nicht sicher belegt. Die meisten Brüche passieren im Alter bei Stürzen. Deshalb würde ich Gleichgewichtsübungen dazunehmen, an mindestens drei Tagen pro Woche und mit Halt in Reichweite. Gegen Stürze hilft das nachweislich. Hast du schon eine Osteoporose, sprich mit der Praxis über das Training und über eine Behandlung.",
+          "Das Training ist eine gute Idee, und die Knochendichte kann davon etwas steigen. Der Effekt ist aber klein, meist rund 1 %. Ob dadurch weniger Knochen brechen, ist nicht sicher belegt. Die meisten Brüche passieren im Alter bei Stürzen. Deshalb würde ich Gleichgewichtsübungen dazunehmen, an mindestens drei Tagen pro Woche und mit Halt in Reichweite. Gegen Stürze hilft das nachweislich. Hast du schon eine Osteoporose, sprich mit der Praxis über das Training und über eine Behandlung.",
         criteria: [
           "Du nennst den Effekt auf die Knochendichte klein.",
           "Du sagst, dass weniger Brüche nicht sicher belegt sind.",

@@ -6,7 +6,7 @@ export const BACK_NOTE: SafetyNote = EXERTION_NOTES.find((note) => note.title.st
 
 const NECK_NOTE: SafetyNote = {
   title: "Nackenschmerz mit diesen Zeichen: schnell in ärztliche Hände",
-  body: "Lass dir sofort helfen, wenn du den Kopf nicht mehr zur Brust beugen kannst, wenn Kopfschmerz mit Übelkeit, Schwindel oder Lichtempfindlichkeit dazukommt, wenn ein Unfall vorausging oder wenn du Arm oder Finger schlecht bewegen, Urin oder Stuhl nicht halten kannst. Kommt eine Lähmung oder ein starker Kopfschmerz plötzlich, ruf die 112. Auch Fieber, ungeklärter Gewichtsverlust und Schmerzen, die in Ruhe gleich stark bleiben, gehören schnell abgeklärt.",
+  body: "Lass dir sofort helfen, wenn du den Kopf nicht mehr zur Brust beugen kannst, wenn Kopfschmerz mit Übelkeit, Schwindel oder Lichtempfindlichkeit dazukommt, wenn ein Unfall vorausging oder wenn du Arm oder Finger schlecht bewegen, Urin oder Stuhl nicht halten kannst. Kommt eine Lähmung oder ein starker Kopfschmerz plötzlich, ruf die 112. Auch Fieber, ungeklärter Gewichtsverlust und Schmerzen, die in Ruhe gleich stark bleiben, gehören schnell abgeklärt. Dauerndes Kribbeln, oft eingeschlafene Hände oder Beine, schwache Beine oder einen unsicheren Gang lässt du ebenfalls ärztlich untersuchen.",
   refs: ["iqwig-nacken", "gbund-schlaganfall"],
 };
 
@@ -215,10 +215,20 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Manche Zeichen dulden keinen Aufschub. Sofort ins Krankenhaus gehörst du mit Taubheit im Genital- oder Gesäßbereich, mit neuen Störungen beim Wasserlassen oder Stuhlgang und mit einem neu gelähmten Bein. Ein gequetschtes Nervenbündel, das Kauda-Syndrom, muss schnell entlastet werden. Es ist sehr selten und trifft im Jahr weniger als 3 von 100 000 Erwachsenen. Schnell in die Praxis führen Fieber, Schüttelfrost, ungeklärter Gewichtsverlust, eine frühere Krebserkrankung oder ein Unfall.",
+        text: "Manche Zeichen dulden keinen Aufschub. Sofort ins Krankenhaus gehörst du mit Taubheit im Genital- oder Gesäßbereich, mit neuen Störungen beim Wasserlassen oder Stuhlgang und mit einem Bein, das neu deutlich schwach oder gelähmt ist. Ein gequetschtes Nervenbündel, das Kauda-Syndrom, muss schnell entlastet werden. Es ist sehr selten und trifft im Jahr weniger als 3 von 100 000 Erwachsenen.",
         claims: [
           {
             statement: "Taubheit am Gesäß oder Genital, gestörte Blase oder gestörter Darm können ein Kauda-Syndrom anzeigen. Die Nerven müssen schnell operativ entlastet werden.",
+            kind: "recommendation",
+            refs: ["iqwig-ruecken"],
+          },
+        ],
+      },
+      {
+        text: "Schnell in die Praxis führen Fieber, Schüttelfrost, Nachtschweiß, ungeklärter Gewichtsverlust, eine frühere Krebserkrankung oder ein Unfall. Mit Osteoporose reicht dafür schon ein kleiner Sturz oder ungünstiges Heben. Zieht der Schmerz bis unter das Knie oder in den Fuß und kribbelt es dort oder wird es taub, ist oft ein Nerv gereizt. Auch das lässt du untersuchen, bei starken Beschwerden sofort.",
+        claims: [
+          {
+            statement: "Ausstrahlung bis in den Fuß mit Taubheit, Kribbeln oder Muskelschwäche gehört untersucht, starke Beschwerden oder Lähmungen sofort. Fieber, Nachtschweiß, Gewichtsverlust, früherer Krebs und Unfälle sind ebenfalls Warnzeichen.",
             kind: "recommendation",
             refs: ["iqwig-ruecken"],
           },
@@ -236,7 +246,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Bleib mit Rückenschmerz so aktiv, wie es geht, und beug mit regelmäßigem Training vor. Bei Taubheit am Gesäß, gestörter Blase oder gelähmtem Bein fährst du sofort ins Krankenhaus oder rufst die 112.",
+      "Bleib mit Rückenschmerz so aktiv, wie es geht, und beug mit regelmäßigem Training vor. Bei Taubheit am Gesäß, gestörter Blase oder neu gelähmtem Bein fährst du sofort ins Krankenhaus oder rufst die 112. Mit Kribbeln oder Taubheit im Fuß gehst du in die Praxis.",
     figureId: "back-traffic-light",
     quiz: {
       question: "Kim hat seit gestern einen Hexenschuss ohne Warnzeichen. Was hilft am ehesten?",
@@ -273,6 +283,11 @@ export const LB4_LESSONS: readonly Lesson[] = [
           text: "Eine Nachbarin hatte vor Jahren Krebs. Jetzt hat sie Rückenschmerzen und nimmt ungewollt ab.",
           target: 1,
           feedback: "Das kann harmlos sein, muss aber schnell untersucht werden.",
+        },
+        {
+          text: "Kims Rückenschmerz zieht seit gestern bis in den Fuß, und die Zehen kribbeln.",
+          target: 1,
+          feedback: "Oft ist dann ein Nerv gereizt. Kim lässt das untersuchen. Wird das Bein schwach, fährt Kim sofort ins Krankenhaus.",
         },
         {
           text: "Alex hat seit zwei Tagen Kreuzschmerzen. Beim Gehen wird es etwas besser.",
@@ -327,7 +342,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
     title: "Lasten klug bewegen",
     subtitle: "Erst vermeiden, dann teilen, dann nah heran, und zuletzt die Technik",
     intro:
-      "Toni hebt im Dienst Menschen und Material, Alex schleppt beim Umzug Bücherkisten. Beide haben gelernt: „Immer mit geradem Rücken!“ Geprüft ist der Nutzen dieser Regel kaum. Mehr bringt es, vorher drei Fragen zu stellen: Muss ich das heben? Geht es leichter? Geht es näher?",
+      "Toni hebt im Dienst Menschen und Material, Alex schleppt beim Umzug Bücherkisten. Beide haben gelernt: „Immer mit geradem Rücken!“ Dass diese Regel Schmerzen verhindert, ist nicht belegt. Stell dir deshalb zuerst drei andere Fragen: Muss ich das heben? Geht es leichter? Geht es näher?",
     safetyFirst: true,
     safetyNotes: [BACK_NOTE, STOP_NOTE],
     paragraphs: [
@@ -357,17 +372,22 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Bei der Arbeit ist das keine Privatsache. Der Arbeitgeber muss gefährliches Heben von Hand zuerst vermeiden, durch andere Abläufe oder Hilfsmittel wie Lifter und Rollwagen. Geht das nicht, muss er die Arbeit beurteilen und die Gefährdung möglichst gering halten. Fehlen Hilfsmittel, sprich mit der Leitung, dem Betriebs- oder Personalrat oder dem betriebsärztlichen Dienst.",
+        text: "Bei der Arbeit ist das keine Privatsache. Der Arbeitgeber muss gefährliches Heben von Hand zuerst vermeiden, durch andere Abläufe oder Hilfsmittel wie Lifter und Rollwagen. Geht das nicht, muss er die Arbeit beurteilen und die Gefährdung möglichst gering halten. Auch eine Unterweisung zum richtigen Umgang mit Lasten gehört dazu. Sie ersetzt das Vermeiden nicht. Fehlen Hilfsmittel, sprich mit der Leitung, dem Betriebs- oder Personalrat oder dem betriebsärztlichen Dienst.",
         claims: [
           {
             statement: "Der Arbeitgeber muss Heben von Hand, das den Rücken gefährdet, durch Organisation oder Hilfsmittel vermeiden. Ist das nicht möglich, muss er es beurteilen und die Gefährdung gering halten (§ 2 LasthandhabV).",
             kind: "law",
             refs: ["lasthandhabv-2"],
           },
+          {
+            statement: "In der Unterweisung muss der Arbeitgeber, soweit möglich, genaue Angaben zum sachgemäßen Umgang mit Lasten und zu den Gefahren machen (§ 4 LasthandhabV).",
+            kind: "law",
+            refs: ["lasthandhabv-4"],
+          },
         ],
       },
       {
-        text: "Und die Technik? „In die Knie gehen, Rücken gerade“ steht in vielen Betriebsanweisungen und ist nicht falsch. Dass solche Schulungen Rückenschmerzen verhindern, ließ sich aber nicht zeigen. Auch ein runder Rücken beim Heben war in Studien kein erkennbarer Risikofaktor, die Beweissicherheit ist allerdings niedrig. In einem Versuch mit 15 kg war der Druck auf die Lendenwirbel beim Bücken sogar kleiner als in der Hocke, die Scherkräfte waren meist größer. Angst vor dem runden Rücken brauchst du also nicht.",
+        text: "Und die Technik? „In die Knie gehen, Rücken gerade“ steht in vielen Betriebsanweisungen und ist nicht falsch. Dass solche Schulungen Rückenschmerzen verhindern, ließ sich aber nicht zeigen. Auch ein runder Rücken beim Heben war in Studien kein erkennbarer Risikofaktor, die Beweissicherheit ist allerdings niedrig. In einem Versuch mit 15 kg war der Druck auf die Lendenwirbel beim Bücken sogar kleiner als in der Hocke, die Scherkräfte waren meist größer. Welche Haltung besser schützt, ist damit offen. Mit Osteoporose ist mehr Vorsicht nötig: Dann kann schon ungünstiges Heben einen Wirbel brechen. Lass dir in diesem Fall zeigen, wie du Lasten bewegst.",
         claims: [
           {
             statement: "Schulungen zum Heben, auch mit Hilfsmitteln, senkten Rückenschmerzen nicht erkennbar (7 Studien, 19 317 Beschäftigte).",
@@ -384,6 +404,11 @@ export const LB4_LESSONS: readonly Lesson[] = [
             kind: "experiment",
             refs: ["vonarx-2021"],
           },
+          {
+            statement: "Bei geringerer Knochendichte kann es für einen Wirbelbruch reichen, einen schweren Gegenstand ungünstig zu heben.",
+            kind: "recommendation",
+            refs: ["iqwig-ruecken", "iqwig-osteoporose"],
+          },
         ],
       },
       {
@@ -398,7 +423,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Vermeiden, rollen, teilen, nah heran: In dieser Reihenfolge wird Heben leichter. Halber Abstand bedeutet halbes Lastmoment. Dass eine bestimmte Rückenhaltung vor Schmerzen bewahrt, ist nicht belegt.",
+      "Vermeiden, rollen, teilen, nah heran: In dieser Reihenfolge gehst du vor. Halber Abstand bedeutet halbes Lastmoment. Dass eine bestimmte Rückenhaltung vor Schmerzen bewahrt, ist nicht belegt.",
     figureId: "lifting-order",
     lab: "lever-bench",
     quiz: {
@@ -414,7 +439,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
     workshop: {
       kind: "timeline",
       title: "Erst denken, dann heben",
-      instruction: "Alex zieht um. Bring die Schritte in die Reihenfolge, in der sie am meisten bringen.",
+      instruction: "Alex zieht um. Bring die Schritte in die Reihenfolge, in der Alex vorgehen sollte.",
       entries: [
         {
           text: "Alex sortiert aus, was gar nicht mit umziehen muss.",
@@ -469,7 +494,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
           "Wen kann Toni ansprechen?",
         ],
         model:
-          "Eine Schulung schadet nicht, sie reicht aber nicht. In sieben Studien mit mehr als 19 000 Beschäftigten hatten Geschulte ähnlich oft Rückenschmerzen wie andere. Nach § 2 der Lastenhandhabungsverordnung muss der Arbeitgeber gefährliches Heben von Hand zuerst vermeiden, zum Beispiel mit einem Lifter. Erst wenn das nicht geht, wird die Arbeit beurteilt und die Gefährdung so klein wie möglich gehalten. Ich bitte deshalb darum, die Beurteilung für unsere Station anzusehen, und hole den Personalrat und die Betriebsärztin dazu.",
+          "Eine Unterweisung zum Umgang mit Lasten ist sogar Pflicht (§ 4 der Lastenhandhabungsverordnung), sie reicht aber nicht. In sieben Studien mit mehr als 19 000 Beschäftigten hatten Geschulte ähnlich oft Rückenschmerzen wie andere. Nach § 2 derselben Verordnung muss der Arbeitgeber gefährliches Heben von Hand zuerst vermeiden, zum Beispiel mit einem Lifter. Erst wenn das nicht geht, wird die Arbeit beurteilt und die Gefährdung so klein wie möglich gehalten. Ich bitte deshalb darum, die Beurteilung für unsere Station anzusehen, und hole den Personalrat und die Betriebsärztin dazu.",
         criteria: [
           "Du sagst, dass Schulungen allein Rückenschmerz nicht erkennbar verhindern.",
           "Du nennst die Pflicht, Heben zuerst zu vermeiden, mit § 2 LasthandhabV.",
@@ -549,12 +574,12 @@ export const LB4_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Auch Laufen macht die Knie nicht nachweislich kaputt. Arthrose an Hüfte oder Knie hatten 3,5 % der Menschen, die in der Freizeit liefen, und 10,2 % der Menschen, die nicht liefen. Im Leistungssport waren es 13,3 %. Beobachtet wurde ein Zusammenhang, keine Ursache: Wer schon Beschwerden hat, fängt oft gar nicht erst mit dem Laufen an.",
+        text: "Dass Laufen die Knie kaputt macht, ist nicht belegt. In einer Übersicht mit 17 Studien hatten Laufende nicht häufiger Knieschmerzen als andere, und auf Röntgenbildern fanden mehrere Studien keinen klaren Unterschied. Ein Beweis, dass Laufen die Knie schützt, ist das nicht: Die Laufenden waren im Schnitt jünger, und wer schon Beschwerden hat, fängt oft gar nicht erst an.",
         claims: [
           {
-            statement: "Hüft- oder Kniearthrose: 3,5 % bei Freizeitläufern, 10,2 % ohne Laufen, 13,3 % im Leistungssport.",
+            statement: "Laufende hatten nicht häufiger Knieschmerzen als andere. Mehrere Studien fanden im Röntgenbild keinen klaren Unterschied bei Kniearthrose (Übersicht mit 17 Studien, kurze Beobachtungszeit).",
             kind: "association",
-            refs: ["alentorn-geli-2017", "dhillon-2023"],
+            refs: ["dhillon-2023"],
           },
         ],
       },
@@ -591,7 +616,7 @@ export const LB4_LESSONS: readonly Lesson[] = [
         {
           text: "Toni kann seit heute den Kopf nicht mehr zur Brust beugen und hat starke Kopfschmerzen.",
           target: 2,
-          feedback: "Ein steifer Nacken mit Kopfschmerz kann ein Notfall sein. Toni holt sofort ärztliche Hilfe.",
+          feedback: "Ein steifer Nacken mit starken Kopfschmerzen kann ein Notfall sein. Toni wartet nicht und ruft die 112.",
         },
         {
           text: "Sams Knie ist seit gestern rot, dick und heiß.",

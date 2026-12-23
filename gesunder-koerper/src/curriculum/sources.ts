@@ -592,6 +592,13 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html",
   },
   {
+    id: "iqwig-knochen",
+    short: "IQWiG: Knochen stärken",
+    label:
+      "IQWiG: Die Knochen stärken und Brüchen vorbeugen",
+    url: "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html",
+  },
+  {
     id: "degam-2026",
     short: "DEGAM 2026",
     label:
@@ -611,6 +618,13 @@ export const SOURCES: readonly SourceRef[] = [
     label:
       "§ 2 LasthandhabV: Maßnahmen",
     url: "https://www.gesetze-im-internet.de/lasthandhabv/__2.html",
+  },
+  {
+    id: "lasthandhabv-4",
+    short: "§ 4 LasthandhabV",
+    label:
+      "§ 4 LasthandhabV: Unterweisung",
+    url: "https://www.gesetze-im-internet.de/lasthandhabv/__4.html",
   },
   {
     id: "lasthandhabv-anhang",
@@ -653,6 +667,13 @@ export const SOURCES: readonly SourceRef[] = [
     label:
       "NHS: Keeping fit and healthy with a baby",
     url: "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+  },
+  {
+    id: "nhs-schwangerschaft",
+    short: "NHS: Bewegung in der Schwangerschaft",
+    label:
+      "NHS: Exercise in pregnancy",
+    url: "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
   },
   {
     id: "acsm-2026",
@@ -876,12 +897,6 @@ export const STUDIES_WITHOUT_PAGE: readonly StudyRef[] = [
     short: "Saraceni 2020",
     label:
       "Saraceni, N. et al. (2020): To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 50(3), 121–130. DOI 10.2519/jospt.2020.9218",
-  },
-  {
-    id: "alentorn-geli-2017",
-    short: "Alentorn-Geli 2017",
-    label:
-      "Alentorn-Geli, E. et al. (2017): The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis. Journal of Orthopaedic & Sports Physical Therapy 47(6), 373–390. DOI 10.2519/jospt.2017.7137",
   },
   {
     id: "halonen-2024",

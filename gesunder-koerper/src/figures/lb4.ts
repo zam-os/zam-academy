@@ -17,12 +17,12 @@ const LAMP_HOUSING = "#323949";
 const LIGHTS: readonly { readonly title: string; readonly rows: readonly string[]; readonly tone: Tone }[] = [
   {
     title: "Rot: sofort ins Krankenhaus, sonst 112",
-    rows: ["Taubheit am Genital, am Gesäß oder um den After", "Blase oder Darm plötzlich gestört, ein Bein neu gelähmt"],
+    rows: ["Taubheit am Genital, am Gesäß oder um den After", "Blase oder Darm plötzlich gestört, ein Bein neu schwach oder gelähmt"],
     tone: "warn",
   },
   {
     title: "Gelb: schnell ärztlich abklären",
-    rows: ["Fieber, Schüttelfrost, ungeklärter Gewichtsverlust", "frühere Krebserkrankung, Sturz oder Unfall"],
+    rows: ["Fieber, Schüttelfrost, Gewichtsverlust, früherer Krebs, Sturz oder Unfall", "Schmerz bis in den Fuß, der dort kribbelt oder sich taub anfühlt"],
     tone: "b",
   },
   {
@@ -122,14 +122,14 @@ export const LB4_FIGURES: Readonly<Record<string, FigureDef>> = {
         label: "Rot",
         subtitle: "Sofort ins Krankenhaus, Tag und Nacht",
         detail:
-          "Taubheit am Genital, am Gesäß oder um den After, eine Blase, die du nicht mehr spürst, Stuhl, den du nicht halten kannst, oder ein neu gelähmtes Bein. Kommst du nicht sofort hin, ruf die 112. Warte nicht bis zum nächsten Morgen.",
+          "Taubheit am Genital, am Gesäß oder um den After, eine Blase, die du nicht mehr spürst, Stuhl, den du nicht halten kannst, oder ein Bein, das neu deutlich schwach oder gelähmt ist. Kommst du nicht sofort hin, ruf die 112. Warte nicht bis zum nächsten Morgen.",
       },
       {
         id: "yellow",
         label: "Gelb",
         subtitle: "Schnell in die Praxis",
         detail:
-          "Fieber, Schüttelfrost oder Nachtschweiß, ungeklärter Gewichtsverlust, eine frühere Krebserkrankung, ein Sturz oder Unfall vor dem Schmerz. Außerhalb der Sprechzeiten hilft die 116 117.",
+          "Fieber, Schüttelfrost oder Nachtschweiß, ungeklärter Gewichtsverlust, eine frühere Krebserkrankung, ein Sturz oder Unfall vor dem Schmerz, mit Osteoporose auch ein kleiner. Ebenso Schmerz, der bis in den Fuß zieht und dort kribbelt oder sich taub anfühlt, bei starken Beschwerden sofort. Außerhalb der Sprechzeiten hilft die 116 117.",
       },
       {
         id: "green",

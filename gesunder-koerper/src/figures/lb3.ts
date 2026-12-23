@@ -56,7 +56,7 @@ const POSES: readonly Pose[] = [
 
 const MOVES: readonly { readonly name: string; readonly variants: readonly [string, string, string] }[] = [
   { name: "Beine beugen", variants: ["Aufstehen vom hohen Sitz", "Aufstehen vom Stuhl", "Kniebeuge ohne Stuhl"] },
-  { name: "Hüfte beugen", variants: ["Bein zurück, beide Hände fest", "Bein zurück, eine Hand fest", "Bein zurück mit Band"] },
+  { name: "Hüfte strecken", variants: ["Bein zurück, beide Hände fest", "Bein zurück, eine Hand fest", "Bein zurück mit Band"] },
   { name: "Drücken", variants: ["Liegestütz an der Wand", "an der Küchenzeile", "am Boden auf den Knien"] },
   { name: "Ziehen", variants: ["Rudern mit leichtem Band", "mit starkem Band", "mit doppeltem Band"] },
   { name: "Rumpf halten", variants: ["Unterarme und Knie, kurz", "Unterarme und Knie, länger", "Unterarme und Zehen"] },
@@ -162,8 +162,8 @@ export const LB3_FIGURES: Readonly<Record<string, FigureDef>> = {
           "Kräftigt Oberschenkel und Gesäß. Setz dich langsam hin und plumps nicht. Je tiefer der Sitz, desto schwerer wird es.",
       },
       {
-        id: "hinge",
-        label: "Hüfte beugen",
+        id: "hip-extension",
+        label: "Hüfte strecken",
         subtitle: "Das gestreckte Bein nach hinten führen",
         detail:
           "Kräftigt Gesäß und hintere Oberschenkel. Halt dich an einem festen Stuhl fest und geh nicht ins Hohlkreuz.",
