@@ -14,8 +14,12 @@ Die Matrix [`englisch-mittelschule-5/coverage.json`](../englisch-mittelschule-5/
 
 `node englisch-mittelschule-5/scripts/check-curriculum.mjs` bestätigt: **69 Zeilen geprüft, 0 nicht gefunden; alle 36 Lektionen abgedeckt**.
 
-- **Als `"implemented"` markiert (58 Zeilen):** Alle Grammatik-, Wortschatz-, Schreib-, Lese-, Sprachmittlungs-, Textbaustein-, Methoden- und Sachthemen-Zeilen, die direkt in der Web-App geübt und überprüft werden können (inkl. interaktiver UK/Irland-Karte, Zahlenschieber 0–100, Viertelstunden-Uhr, Garten-/Haustierszene, Schulweg-Grafik und `SVO`/`simple present`/`simple past`).
+- **Als `"implemented"` markiert (58 Zeilen):** Alle Grammatik-, Wortschatz-, Schreib-, Lese-, Sprachmittlungs-, Textbaustein-, Methoden- und Sachthemen-Zeilen, die direkt in der Web-App geübt und überprüft werden können (inkl. interaktiver UK/Irland-Karte, Zahlenmaschine, Viertelstunden-Uhr, Garten-/Haustierszene, Schulweg-Grafik und `SVO`/`simple present`/`simple past`).
 - **Als `"supported"` markiert (11 Zeilen):** Hörsehverstehen mit echter Mimik/Gestik und Umgebungsgeräuschen, spontane Gesprächsführung mit Partnern, reale Situationsbewältigung über den Unterricht hinaus, Vortrag vor der Klasse, tatsächliche Aussprachekorrektur, gelebte Begegnungssituationen, Jahreswortschatz-Aufbau sowie tagesaktuelle Themen. Die App liefert hierfür Vorlese-Skripte (lokale Browser-Sprachausgabe/Partner-Kontrollkästchen), Sprechanlässe und Muster; die echte mündliche Praxis bleibt im Unterricht.
+
+### Form der Lektionen seit Version 0.1
+
+Seit dem 24. Dezember 2026 läuft jede Lektion in fünf Schritten: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lektions- und Karten-IDs, Links, Lesetexte, Schnellcheck, Kurzantworten, Schreibaufgaben und die Lehrplanzuordnung sind dieselben wie zuvor; `cell.json` ist unverändert. In `coverage.json` beschreiben zwei Nachweise jetzt die neuen Übungen (Zahlenmaschine, Nebengeräusche beim Hören); keine Kompetenz und keine Zuordnung hat sich geändert. Neu sind die reagierenden Bilder, die Erklärungen in kurzen Stücken, die drei Werkstatt-Runden je Lektion (sie ersetzen die früheren Werkstatt-Ziele) und die Level-2-Aufgaben. An elf Stellen der Lektionstexte stand ein falsches Zeichen vor dem Genitiv-s; dort steht jetzt ’s. Die Prüfungen beschreibt die [README des Pakets](../englisch-mittelschule-5/README.md).
 
 ## 2. Fachliche Abgrenzung zu Englisch 6 Mittelschule
 
@@ -23,7 +27,7 @@ Folgende Inhalte gehören laut LehrplanPLUS erst in **Jahrgangsstufe 6** und wer
 
 - `present tense progressive`
 - `will-future`
-- `of-Genitiv` (Klasse 5 nutzt ausschließlich den `` `s ``-Genitiv)
+- `of-Genitiv` (Klasse 5 nutzt ausschließlich den `’s`-Genitiv)
 - Personalpronomen als Objekt (`me, him, her, us, them`)
 - Modalverben (`can/can't`, `must`, `have (got) to`)
 - Steigerung der Adjektive (`-er`/`-est`)

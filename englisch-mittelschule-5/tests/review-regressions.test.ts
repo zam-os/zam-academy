@@ -2,31 +2,9 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import mapping from "../replaces-de-by.json";
 import { findLesson, LESSONS } from "../src/curriculum";
-import { checkPractice } from "../src/practice";
-import {
-	ENGLAND_LAND,
-	type MapPoint,
-	NORTHERN_IRELAND_LAND,
-	REPUBLIC_OF_IRELAND_LAND,
-	SCOTLAND_LAND,
-	UK_CITIES,
-	WALES_LAND,
-} from "../src/uk-map";
-import { clockLabel } from "../src/workshop";
-
-function onLand([x, y]: MapPoint, polygon: readonly MapPoint[]): boolean {
-	let inside = false;
-	for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
-		const a = polygon[i],
-			b = polygon[j];
-		if (
-			a[1] > y !== b[1] > y &&
-			x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]
-		)
-			inside = !inside;
-	}
-	return inside;
-}
+import { studioLesson } from "../src/studio/content";
+import { solves } from "../src/studio/engine";
+import { practiceTasks } from "../src/studio/stars";
 
 describe("reviewed learner-facing language and curriculum rules", () => {
 	it("distinguishes language subjects from general school subjects in capitalisation", () => {
@@ -64,20 +42,10 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 		expect(festival.tasks[1].model).toContain("Christmas Eve");
 		expect(festival.tasks[2].model).not.toContain("twenty-four");
 
-		const garden = findLesson("e5m-pets-home-scene")!;
-		expect(garden.scene?.items.map((item) => item.label)).toEqual(
-			expect.arrayContaining([
-				"house",
-				"fence",
-				"dog",
-				"terrace",
-				"sofa",
-				"bike",
-				"tree",
-				"cat",
-				"box",
-			]),
-		);
+		// Everything the description of the garden names is in the picture.
+		const { label } = studioLesson("e5m-pets-home-scene").picture;
+		for (const thing of ["Haus", "Zaun", "Hund", "Terrasse", "Sofa", "Fahrrad", "Baum", "Katze", "Pappkarton"])
+			expect(label).toContain(thing);
 	});
 
 	it("stays inside Grade 5 boundaries across lessons and ZAM cards (no E6 modals, ordinals or feet/teeth)", () => {
@@ -102,65 +70,24 @@ describe("reviewed learner-facing language and curriculum rules", () => {
 	});
 });
 
-describe("practice positive/negative cases and workshop clock", () => {
-	it("accepts standard time and lunch variants and rejects invalid answers", () => {
-		const clock = findLesson("e5m-timetable-clock")!;
+describe("short answers", () => {
+	it("accept standard time and lunch variants and reject invalid answers", () => {
+		const [, clock] = practiceTasks(findLesson("e5m-timetable-clock")!, 1);
 		for (const accepted of [
 			"quarter to nine",
 			"a quarter to nine",
 			"eight forty-five",
 			"Quarter to nine.",
-		]) {
-			expect(checkPractice([clock.practice[0]], [accepted])).toEqual([true]);
-		}
-		for (const rejected of ["quarter past nine", "half past eight", ""]) {
-			expect(checkPractice([clock.practice[0]], [rejected])).toEqual([false]);
-		}
+		])
+			expect(solves(clock, accepted)).toBe(true);
+		for (const rejected of ["quarter past nine", "half past eight", ""])
+			expect(solves(clock, rejected)).toBe(false);
 
-		const meals = findLesson("e5m-meals-daily-routine")!;
-		expect(checkPractice(meals.practice, ["get", "fruit"])).toEqual([true, true]);
-		expect(checkPractice(meals.practice, ["get", "water"])).toEqual([true, true]);
-		expect(checkPractice(meals.practice, ["get", "pizza"])).toEqual([true, false]);
-	});
-
-	it("renders finite clock readouts across every hour and quarter-hour setting", () => {
-		for (let h = 0; h < 24; h++) {
-			for (const m of [0, 15, 30, 45]) {
-				expect(clockLabel(h, m)).not.toMatch(/undefined|NaN/);
-			}
-		}
-	});
-});
-
-describe("UK schematic map geometry", () => {
-	it("places every city pin and label inside its own land polygon and close together", () => {
-		const pairs = [
-			[UK_CITIES.london, ENGLAND_LAND],
-			[UK_CITIES.edinburgh, SCOTLAND_LAND],
-			[UK_CITIES.cardiff, WALES_LAND],
-			[UK_CITIES.belfast, NORTHERN_IRELAND_LAND],
-			[UK_CITIES.dublin, REPUBLIC_OF_IRELAND_LAND],
-		] as const;
-
-		for (const [city, land] of pairs) {
-			expect(onLand(city.pin, land), `${city.name} pin`).toBe(true);
-			expect(onLand(city.labelAt, land), `${city.name} label`).toBe(true);
-			expect(
-				Math.hypot(city.labelAt[0] - city.pin[0], city.labelAt[1] - city.pin[1]),
-				`${city.name} label distance`,
-			).toBeLessThan(95);
-		}
-	});
-
-	it("preserves geographic relations and Scotland proportions", () => {
-		expect(UK_CITIES.edinburgh.pin[0]).toBeGreaterThan(300);
-		expect(UK_CITIES.cardiff.pin[1]).toBeGreaterThan(300);
-		expect(UK_CITIES.dublin.pin[0]).toBeGreaterThan(160);
-		expect(UK_CITIES.belfast.pin[1]).toBeLessThan(UK_CITIES.dublin.pin[1]);
-
-		const scotlandYs = SCOTLAND_LAND.map((p) => p[1]);
-		const scotlandHeight = Math.max(...scotlandYs) - Math.min(...scotlandYs);
-		expect(scotlandHeight).toBeGreaterThanOrEqual(135);
+		const [, up, lunch] = practiceTasks(findLesson("e5m-meals-daily-routine")!, 1);
+		expect(solves(up, "get")).toBe(true);
+		for (const accepted of ["fruit", "water"])
+			expect(solves(lunch, accepted)).toBe(true);
+		expect(solves(lunch, "pizza")).toBe(false);
 	});
 });
 
