@@ -2,9 +2,31 @@
 
 The package follows the shared Grade 5 LehrplanPLUS curriculum. The 37 lessons
 cover speaking and listening, reading and media, writing, and language and
-spelling. Each lesson has a worked example, a quick check, two workshop
-decisions and a guided and transfer task. Learners compare their drafts with a
-model and use a three-point checklist. The app saves progress in the browser.
+spelling. Learners compare their own texts with a model and use a three-point
+checklist. The app saves progress in the browser.
+
+## How a lesson works
+
+The start page is the newsroom of a school paper, the *Pausenpost*. Every
+lesson follows the same five steps: *Entdecken* (touch a picture), *Verstehen*
+(short pieces, one idea each), *Werkstatt* (three rounds), *Üben* (Level 1 with
+a tip, Level 2 as transfer) and *Zeigen* (an own text, compared with a model).
+Three stars stand for solved work only: the workshop, all Level 1 tasks, all
+Level 2 tasks. A later wrong click never takes an earned mark away, and marks
+and texts saved before version 0.1 stay valid.
+
+| Folder | Content |
+| --- | --- |
+| `src/studio/content/` | the texts, rounds and tasks of all lessons, one file per room |
+| `src/studio/scenes/` | the drawings, all made in this repository |
+| `src/studio/engine.ts` | the rules of the rounds and tasks, without any page |
+| `src/studio/lesson.ts`, `newsroom.ts` | the lesson page and the start page |
+
+The form is shared with `deutsch-mittelschule-5`; the film, capital-letter and
+s-sound lessons and the pictures for word classes, pronouns and tenses are
+drawn for this package.
+
+## Build and check
 
 Open `dist/index.html` after building, or extract the offline ZIP and open
 `ZAM-Academy-Deutsch-5.html`. The audio and illustrations are part of the
@@ -20,12 +42,24 @@ npm test
 npm run package:zip   # release/ZAM-Academy-Deutsch-5-offline.zip
 ```
 
+`npm run test:browser` checks the built app in a dedicated headless Chrome that
+runs with `--remote-debugging-port=9441` and an empty `--user-data-dir`. It
+opens every step of every lesson and measures each one as it opens: at most 120
+words at once, at most 40 before the first action, no text below 14 px (also
+inside pictures), contrast 4.5:1 and no sideways scrolling at 320 px. The model
+text that learners open in the last step comes on top of that. The run
+also completes a lesson on both levels, reloads it and decodes the local audio.
+The script resets this app's progress in that profile. `CHROME_DEBUG_PORT` and
+`BROWSER_QA_DIR` select the port and the folder for screenshots;
+`BROWSER_QA_PART` (`studio` or `lessons`) and `BROWSER_QA_VIEWS` (for example
+`light-1280,dark-320`) run only a part.
+
 The [coverage matrix](coverage.json) maps all 55 curriculum expectations to
 practice or preparation. The [curriculum and card inventory](../docs/deutsch-5-coverage.md)
 explains the role of classroom practice and how the 16 legacy cards were
 compared. The 77 ZAM cards live in [the cell](cell.json).
 
-This package is published in ZAM Academy at version 0.0 (`publication.json`;
+This package is published in ZAM Academy at version 0.1 (`publication.json`;
 `0.n` means not yet accepted by a teacher of the grade). Thomas approved `replaces-de-by.json` on 2026-11-13 (cell version
 `2026.11.2`: 8 `replaces` transfers, 5 `retired_items`, 3 legacy cards kept
 active).

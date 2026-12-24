@@ -4,12 +4,12 @@ import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import { LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import rawLessons from "../src/curriculum/lessons.json";
+import { renderMaterial } from "../src/material";
 import {
 	canAccept,
 	canReview,
 	checkCases,
 	esc,
-	quizOptions,
 } from "../src/practice";
 import {
 	completion,
@@ -21,6 +21,7 @@ import {
 	updateDraft,
 	writingKey,
 } from "../src/storage/progress";
+import { optionsOf } from "../src/studio/engine";
 import { parseTrainingDeepLink, trainingBaseUrl } from "../src/zam/zam-link";
 import legacyNarrative from "./fixtures/de-by-realschule-5-deutsch-erzaehlen-wortarten-faelle-kvt.json";
 import legacySpelling from "./fixtures/de-by-realschule-5-deutsch-rechtschreibung-laute-woertliche-rede-kvt.json";
@@ -32,6 +33,10 @@ const legacyTiles = [legacyNarrative, legacySpelling];
 const oldItems = legacyTiles.flatMap((legacy) =>
 	legacy.atoms.flatMap((atom) => atom.practice_items),
 );
+
+/** The quick check as the practice step shows it. */
+const quizOptions = (l: (typeof LESSONS)[number]): string[] =>
+	optionsOf(`${l.id}quiz`, l.quiz.answer, l.quiz.wrong);
 
 describe("Lernpfad und veröffentlichbarer Vertrag", () => {
 	it("pins 37 unique lesson anchors and all 114 ULIDs independently", () => {
@@ -297,6 +302,22 @@ describe("Lernpfad und veröffentlichbarer Vertrag", () => {
 			}
 			seen.add(atom.id);
 		}
+	});
+	it("shows the two film shots in the words of the lesson material", () => {
+		const film = LESSONS.find((l) => l.id === "d5-film");
+		if (!film) throw new Error("Missing film lesson");
+		const rendered = renderMaterial(film);
+		expect(rendered.match(/<svg/g)).toHaveLength(2);
+		for (const words of ["A · Totale", "B · Detailaufnahme", "KNAAARRZ!"])
+			expect(rendered).toContain(words);
+		expect(film.material).toContain("Detailaufnahme einer Hand am Türgriff");
+		expect(film.material).toContain("laut");
+	});
+	it("plays the bundled announcement with its text beside it", () => {
+		const rendered = renderMaterial(LESSONS[0]);
+		expect(rendered).toContain('<audio controls preload="none"');
+		expect(rendered).toContain("<details>");
+		expect(rendered).not.toMatch(/src="https?:/);
 	});
 	it("varies answer positions across both checks and cases", () => {
 		expect(
