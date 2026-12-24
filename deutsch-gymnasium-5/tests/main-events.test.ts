@@ -1,168 +1,45 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { LESSONS } from "../src/curriculum";
+import shell from "../index.html?raw";
+import { findLesson, LESSONS } from "../src/curriculum";
 import {
 	freshProgress,
 	STORAGE_KEY,
 	writingKey,
 } from "../src/storage/progress";
+import { STUDIO, studioLesson } from "../src/studio/content";
+import { signalFor } from "../src/studio/engine";
+import { practiceTasks } from "../src/studio/stars";
+import type { Control, Explore, Round, StepId } from "../src/studio/types";
+import type { Lesson, Level } from "../src/types";
+import { PageNode } from "./mini-page";
 
-// A small event/DOM fixture exercises the real main.ts handlers without adding
-// a DOM dependency. Browser verification additionally checks real rendering.
+// The real main.ts runs on the real index.html; mini-page.ts stands in for the
+// browser. The page is opened in the calm view, so nothing waits for motion.
 async function openApp(route = "", initial = freshProgress()) {
 	vi.resetModules();
 	const stored = new Map<string, string>([
 		[STORAGE_KEY, JSON.stringify(initial)],
 	]);
-	const widgets = new Map<string, ElementFixture>();
-	let quiz: ElementFixture[] = [];
-	let groups: ElementFixture[] = [];
-	let criteria: ElementFixture[] = [];
-	let lessonButtons: ElementFixture[] = [];
-	const decode = (s: string) =>
-		s
-			.replace(/&quot;/g, '"')
-			.replace(/&#39;/g, "'")
-			.replace(/&lt;/g, "<")
-			.replace(/&gt;/g, ">")
-			.replace(/&amp;/g, "&");
-	class ElementFixture extends EventTarget {
-		dataset: Record<string, string | undefined> = {};
-		attrs = new Map<string, string>();
-		value = "";
-		textContent = "";
-		checked = false;
-		disabled = false;
-		hidden = true;
-		inputs: ElementFixture[] = [];
-		private html = "";
-		classList = { toggle: vi.fn() };
-		focus = vi.fn();
-		scrollIntoView = vi.fn();
-		showModal = vi.fn();
-		close = vi.fn();
-		constructor(readonly id = "") {
-			super();
-		}
-		set innerHTML(html: string) {
-			this.html = html;
-			mount(this, html);
-		}
-		get innerHTML() {
-			return this.html;
-		}
-		setAttribute(name: string, value: string) {
-			this.attrs.set(name, value);
-		}
-		removeAttribute(name: string) {
-			this.attrs.delete(name);
-		}
-		remove() {
-			widgets.delete(`#${this.id}`);
-		}
-		querySelector(selector: string) {
-			if (selector === "input:checked")
-				return this.inputs.find((i) => i.checked) ?? null;
-			return widgets.get(selector) ?? null;
-		}
-		querySelectorAll(selector: string) {
-			if (selector === ".quiz-choice") return quiz;
-			if (selector === "[data-case]") return groups;
-			if (selector === "[data-case] input")
-				return groups.flatMap((g) => g.inputs);
-			if (selector === ".criterion") return criteria;
-			if (selector === "[data-lesson]") return lessonButtons;
-			return [];
-		}
-		async click() {
-			if (!this.disabled)
-				this.dispatchEvent(new Event("click", { cancelable: true }));
-			await Promise.resolve();
-		}
-	}
-	function mount(owner: ElementFixture, html: string) {
-		if (owner.id === "main") {
-			widgets.clear();
-			quiz = [];
-			groups = [];
-			criteria = [];
-			lessonButtons = [];
-		}
-		if (owner.id === "comparison") {
-			widgets.delete("#accept");
-			criteria = [];
-		}
-		for (const match of html.matchAll(/\bid="([^"]+)"/g)) {
-			const id = match[1];
-			const node = new ElementFixture(id);
-			const tag = html.slice(
-				html.lastIndexOf("<", match.index),
-				html.indexOf(">", match.index) + 1,
-			);
-			node.disabled = /\bdisabled\b/.test(tag);
-			if (id === "level")
-				node.value = /<option value="2" selected/.test(html) ? "2" : "1";
-			if (id === "draft")
-				node.value = decode(
-					html.match(/<textarea[^>]*>([\s\S]*?)<\/textarea>/)?.[1] ?? "",
-				);
-			widgets.set(`#${id}`, node);
-		}
-		for (const match of html.matchAll(
-			/<button class="quiz-choice">([\s\S]*?)<\/button>/g,
-		)) {
-			const node = new ElementFixture();
-			node.textContent = decode(match[1]);
-			quiz.push(node);
-		}
-		for (const match of html.matchAll(
-			/<fieldset class="case" data-case="\d+">([\s\S]*?)<\/fieldset>/g,
-		)) {
-			const group = new ElementFixture();
-			for (const input of match[1].matchAll(/<input\b[^>]*>/g)) {
-				const node = new ElementFixture();
-				node.value = decode(input[0].match(/value="([^"]*)"/)?.[1] ?? "");
-				node.checked = /\bchecked\b/.test(input[0]);
-				group.inputs.push(node);
-			}
-			groups.push(group);
-		}
-		for (const _ of html.matchAll(/class="criterion"/g))
-			criteria.push(new ElementFixture());
-		for (const match of html.matchAll(
-			/<button[^>]*data-lesson="([^"]+)"[^>]*>/g,
-		)) {
-			const node = new ElementFixture();
-			node.dataset.lesson = match[1];
-			lessonButtons.push(node);
-		}
-	}
-	const main = new ElementFixture("main");
-	const staticNodes = new Map(
-		[
-			"main",
-			"dialog",
-			"home",
-			"theme",
-			"zam",
-			"reset",
-			"progress-strip",
-			"storage-warning",
-		].map((id) => [`#${id}`, id === "main" ? main : new ElementFixture(id)]),
-	);
-	staticNodes.set(".skip-link", new ElementFixture());
-	const nav = ["path", "reference"].map((view) => {
-		const node = new ElementFixture();
-		node.dataset.view = view;
-		return node;
-	});
+	const root = new PageNode("html");
+	root.dataset.motion = "calm";
+	const body = new PageNode("body");
+	root.append(body);
+	body.innerHTML = /<body>([\s\S]*)<\/body>/.exec(shell)?.[1] ?? "";
 	const url = new URL(`http://localhost/deutsch-gymnasium-5/${route}`);
-	const windowFixture = Object.assign(new EventTarget(), { scrollTo: vi.fn() });
 	vi.stubGlobal("document", {
-		documentElement: { dataset: {} },
-		querySelector: (q: string) => staticNodes.get(q) ?? widgets.get(q) ?? null,
-		querySelectorAll: (q: string) => (q === "[data-view]" ? nav : []),
+		documentElement: root,
+		body,
+		createElement: (tag: string) => new PageNode(tag),
+		querySelector: (q: string) => root.querySelector(q),
+		querySelectorAll: (q: string) => root.querySelectorAll(q),
 	});
-	vi.stubGlobal("window", windowFixture);
+	vi.stubGlobal(
+		"window",
+		Object.assign(new EventTarget(), { scrollTo: vi.fn() }),
+	);
+	vi.stubGlobal("scrollBy", vi.fn());
+	vi.stubGlobal("scrollY", 0);
+	vi.stubGlobal("innerHeight", 800);
 	vi.stubGlobal("location", url);
 	vi.stubGlobal("history", {
 		replaceState: (_data: unknown, _title: string, next: string) => {
@@ -171,52 +48,60 @@ async function openApp(route = "", initial = freshProgress()) {
 	});
 	vi.stubGlobal("localStorage", {
 		getItem: (key: string) => stored.get(key) ?? null,
-		setItem: (key: string, value: string) => {
-			stored.set(key, value);
-		},
+		setItem: (key: string, value: string) => void stored.set(key, value),
 	});
 	vi.stubGlobal("navigator", {});
 	vi.stubGlobal("matchMedia", () => ({ matches: false }));
 	await import("../src/main");
+	const all = (selector: string) => root.querySelectorAll(selector);
+	const get = (selector: string): PageNode => {
+		const node = root.querySelector(selector);
+		if (!node) throw new Error(`Missing on the page: ${selector}`);
+		return node;
+	};
+	const settled = async () => {
+		for (let i = 0; i < 4; i++) await Promise.resolve();
+	};
 	return {
 		url,
 		stored,
-		node: (id: string) => {
-			const node = widgets.get(`#${id}`) ?? staticNodes.get(`#${id}`);
-			if (!node) throw new Error(`Missing fixture element: ${id}`);
-			return node;
+		all,
+		get,
+		settled,
+		async click(selector: string) {
+			get(selector).click();
+			await settled();
 		},
-		quiz: () => quiz,
-		criteria: () => criteria,
-		groups: () => groups,
-		chooseCase: (index: number, value: string) => {
-			for (const input of groups[index].inputs)
-				input.checked = input.value === value;
-			groups[index].inputs
-				.find((input) => input.checked)
-				?.dispatchEvent(new Event("change"));
+		async answer(text: string) {
+			const button = all(".answer").find((b) => b.dataset.answer === text);
+			if (!button) throw new Error(`Missing answer: ${text}`);
+			button.click();
+			await settled();
 		},
+		async level(level: Level) {
+			get("#level").enter(String(level), "change");
+			await settled();
+		},
+		step: (step: StepId) => get(`[data-step="${step}"]`).click(),
+		say: () => get("#say p").textContent,
+		stars: () => all("#stars .star").map((s) => s.classList.contains("on")),
 		read: () => JSON.parse(stored.get(STORAGE_KEY) ?? "null"),
 	};
 }
+type App = Awaited<ReturnType<typeof openApp>>;
 afterEach(() => vi.unstubAllGlobals());
 
-describe("Actual page event handlers", () => {
-	it("names the correct reasoned opinion after its options have been rotated", async () => {
-		const lesson = LESSONS.find((entry) => entry.id === "d5-meinung");
-		if (!lesson) throw new Error("Missing opinion lesson");
-		const app = await openApp(`#lesson=${lesson.id}`);
-		const correct = app
-			.quiz()
-			.find((button) => button.textContent === lesson.quiz.answer);
-		if (!correct) throw new Error("Missing correct option");
-		expect(app.quiz()).toHaveLength(3);
-		await correct.click();
-		expect(app.node("quiz-feedback").innerHTML).toContain(
-			lesson.quiz.explanation,
-		);
-	});
+const lessonOf = (id: string): Lesson => {
+	const lesson = findLesson(id);
+	if (!lesson) throw new Error(`Missing lesson ${id}`);
+	return lesson;
+};
+const at = (lesson: Lesson, step: StepId) =>
+	`#lesson=${lesson.id}&level=1&step=${step}`;
+const wrongOf = (lesson: Lesson, i: number) =>
+	lesson.cases[i].options.find((o) => o !== lesson.cases[i].answer) ?? "";
 
+describe("Actual page event handlers", () => {
 	it("refreshes the whole path after a delayed merge adopts another tab's completion", async () => {
 		const lesson = LESSONS[0];
 		const app = await openApp(`#lesson=${lesson.id}`);
@@ -237,182 +122,314 @@ describe("Actual page event handlers", () => {
 					}),
 			},
 		});
-		await app.node("back").click();
-		expect(app.node("main").innerHTML).toContain('class="stage-count">0/7');
+		await app.click("#back");
+		expect(app.get(".stage-count").textContent).toBe("0/7");
 		if (!finish) throw new Error("Missing queued save");
 		finish();
 		await vi.waitFor(() => {
-			expect(app.node("progress-strip").innerHTML).toContain(
+			expect(app.get("#progress-strip").textContent).toContain(
 				`1 von ${LESSONS.length}`,
 			);
-			expect(app.node("main").innerHTML).toContain('class="stage-count">1/7');
-			expect(app.node("main").innerHTML).toContain(
-				`class="lesson-link complete" data-lesson="${lesson.id}"`,
-			);
+			expect(app.get(".stage-count").textContent).toBe("1/7");
+			expect(
+				app
+					.get(`[data-lesson="${lesson.id}"]`)
+					.classList.contains("complete"),
+			).toBe(true);
 		});
 		vi.stubGlobal("navigator", {});
-		await app.node("continue").click();
+		await app.click("#continue");
 		expect(app.url.hash).toContain(`lesson=${LESSONS[1].id}`);
 	});
 	it.each(["?level=1&from=zam", "#level=1"])(
 		"clears stale level routes after a select change: %s",
 		async (route) => {
 			const app = await openApp(route);
-			const level = app.node("level");
-			level.value = "2";
-			level.dispatchEvent(new Event("change"));
+			await app.level(2);
 			expect(app.url.hash).toBe("");
 			expect(app.url.searchParams.has("level")).toBe(false);
 			expect(app.read().level).toBe(2);
-			expect(app.node("level").value).toBe("2");
+			expect(app.get("#level").value).toBe("2");
 			if (route.includes("from=zam"))
 				expect(app.url.searchParams.get("from")).toBe("zam");
 		},
 	);
-	it.each(["d5-kommas", "d5-woertliche-rede", "d5-meinung"])(
-		"does not disclose %s's explanation on a wrong click",
+	it.each(["d5-kommas", "d5-satzklammer", "d5-aehnliche-woerter"])(
+		"helps with %s after a wrong answer without marking it correct",
 		async (id) => {
-			const lesson = LESSONS.find((l) => l.id === id);
-			if (!lesson) throw new Error("Missing lesson");
-			const app = await openApp(`#lesson=${id}`);
-			await app
-				.quiz()
-				.find((button) => button.textContent === lesson.quiz.wrong[0])
-				?.click();
-			expect(app.node("quiz-feedback").innerHTML).toContain(
-				"Lies die drei Antworten noch einmal",
-			);
-			expect(app.node("quiz-feedback").innerHTML).not.toContain(
-				lesson.quiz.explanation,
-			);
+			const lesson = lessonOf(id);
+			const app = await openApp(at(lesson, "practice"));
+			for (const [i, wrong] of lesson.quiz.wrong.entries()) {
+				await app.answer(wrong);
+				expect(app.say()).toBe(studioLesson(id).slips[i]);
+			}
 			expect(app.read().quizDone).not.toContain(id);
-			await app
-				.quiz()
-				.find((button) => button.textContent === lesson.quiz.answer)
-				?.click();
-			expect(app.node("quiz-feedback").innerHTML).toContain(
-				lesson.quiz.explanation
-					.replace(/&/g, "&amp;")
-					.replace(/</g, "&lt;")
-					.replace(/>/g, "&gt;")
-					.replace(/"/g, "&quot;")
-					.replace(/'/g, "&#39;"),
-			);
+			await app.answer(lesson.quiz.answer);
+			expect(app.say()).toBe(`Richtig! ${lesson.quiz.explanation}`);
 			expect(app.read().quizDone).toContain(id);
 		},
 	);
-	it("preserves checked cases until a new form submission, including across a level change", async () => {
+	it("keeps a solved case when the child tries a wrong answer later", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
 		initial.cases[lesson.id] = lesson.cases.map((c) => c.answer);
-		const app = await openApp(`#lesson=${lesson.id}`, initial);
-		const wrong =
-			lesson.cases[0].options.find((o) => o !== lesson.cases[0].answer) ?? "";
-		app.chooseCase(0, wrong);
-		expect(app.read().cases[lesson.id]).toEqual(initial.cases[lesson.id]);
-		const level = app.node("level");
-		level.value = "2";
-		level.dispatchEvent(new Event("change"));
-		expect(
-			app
-				.groups()
-				.map((group) => group.inputs.find((input) => input.checked)?.value),
-		).toEqual(initial.cases[lesson.id]);
-		app.chooseCase(0, wrong);
-		app
-			.node("cases-form")
-			.dispatchEvent(new Event("submit", { cancelable: true }));
-		expect(app.read().cases[lesson.id]).toEqual([
-			wrong,
-			lesson.cases[1].answer,
-		]);
-	});
-	it("shows a remotely changed draft without retaining an obsolete model comparison", async () => {
-		const lesson = LESSONS[0];
-		const initial = freshProgress();
-		const key = writingKey(lesson.id, 1);
-		initial.drafts[key] = "Ein ursprünglicher ausreichend langer Entwurf.";
-		const app = await openApp(`#lesson=${lesson.id}`, initial);
-		await app.node("compare").click();
-		expect(app.node("comparison").innerHTML).toContain(
-			"Meine Selbsteinschätzung",
-		);
-		const remote = app.read();
-		remote.drafts[key] = "Ein neuer Text aus einem zweiten geöffneten Tab.";
-		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
-		await app
-			.quiz()
-			.find((button) => button.textContent === lesson.quiz.answer)
-			?.click();
-		expect(app.node("draft").value).toBe(remote.drafts[key]);
-		expect(app.node("comparison").innerHTML).toBe("");
-		expect(app.node("writing-status").textContent).toContain("anderen Tab");
-	});
-	it("keeps an explicit wrong click wrong when another tab has completed the quiz", async () => {
-		const lesson = LESSONS[0];
-		const app = await openApp(`#lesson=${lesson.id}`);
-		const remote = app.read();
-		remote.quizDone.push(lesson.id);
-		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
-		await app
-			.quiz()
-			.find((button) => button.textContent === lesson.quiz.wrong[0])
-			?.click();
-		expect(app.read().quizDone).not.toContain(lesson.id);
-	});
-	it("stores an explicit correct resubmission even when it equals the tab's original cases", async () => {
-		const lesson = LESSONS[0];
-		const initial = freshProgress();
-		initial.cases[lesson.id] = lesson.cases.map((c) => c.answer);
-		const app = await openApp(`#lesson=${lesson.id}`, initial);
-		const remote = app.read();
-		remote.cases[lesson.id] = lesson.cases.map((c) =>
-			c.options.find((o) => o !== c.answer),
-		);
-		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
-		app
-			.node("cases-form")
-			.dispatchEvent(new Event("submit", { cancelable: true }));
+		const app = await openApp(at(lesson, "practice"), initial);
+		await app.click('[data-page="1"]');
+		await app.answer(wrongOf(lesson, 0));
+		expect(app.say()).toContain("Noch nicht.");
 		expect(app.read().cases[lesson.id]).toEqual(initial.cases[lesson.id]);
 	});
-
-	it("saves a fresh explicit comparison even if that tab had already confirmed the same text", async () => {
+	it("keeps a solved task when the child tries a wrong answer later or changes the level", async () => {
+		const lesson = LESSONS[0];
+		const app = await openApp(at(lesson, "practice"));
+		await app.answer(lesson.quiz.answer);
+		await app.answer(lesson.quiz.wrong[0]);
+		await app.level(2);
+		await app.level(1);
+		expect(app.read().quizDone).toEqual([lesson.id]);
+	});
+	it("never takes back what another tab has solved", async () => {
+		const lesson = LESSONS[0];
+		const app = await openApp(at(lesson, "practice"));
+		const remote = app.read();
+		remote.goals.push(`${lesson.id}:2`);
+		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
+		await app.answer(lesson.quiz.answer);
+		expect(app.read().goals).toEqual([`${lesson.id}:2`]);
+		expect(app.read().quizDone).toEqual([lesson.id]);
+	});
+	it("saves a fresh comparison even if this tab had already confirmed the same text", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
 		const key = writingKey(lesson.id, 1);
 		initial.drafts[key] = "Ein unveränderter ausreichend langer Entwurf.";
 		initial.writingDone.push(key);
-		const app = await openApp(`#lesson=${lesson.id}`, initial);
-		const remote = app.read();
-		remote.writingDone = [];
-		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
-		await app.node("compare").click();
-		for (const criterion of app.criteria()) {
-			criterion.checked = true;
-			criterion.dispatchEvent(new Event("change"));
-		}
-		await app.node("accept").click();
+		const app = await openApp(at(lesson, "show"), initial);
+		await app.click("#compare");
+		for (const box of app.all(".criterion")) box.tick();
+		await app.click("#accept");
 		expect(app.read().writingDone).toContain(key);
 	});
-	it("does not attach an explicit stale comparison to a different remote text", async () => {
+	it("shows a text changed in another tab and does not confirm it unread", async () => {
 		const lesson = LESSONS[0];
 		const initial = freshProgress();
 		const key = writingKey(lesson.id, 1);
 		initial.drafts[key] = "Der ursprüngliche Text für diesen Vergleich.";
-		const app = await openApp(`#lesson=${lesson.id}`, initial);
-		await app.node("compare").click();
-		for (const criterion of app.criteria()) {
-			criterion.checked = true;
-			criterion.dispatchEvent(new Event("change"));
-		}
+		const app = await openApp(at(lesson, "show"), initial);
+		await app.click("#compare");
+		expect(app.get("#accept").disabled).toBe(true);
+		for (const box of app.all(".criterion")) box.tick();
 		const remote = app.read();
 		remote.drafts[key] = "Der geänderte Text aus einem anderen Tab.";
 		app.stored.set(STORAGE_KEY, JSON.stringify(remote));
-		await app.node("accept").click();
+		await app.click("#accept");
 		expect(app.read().writingDone).not.toContain(key);
-		expect(app.node("draft").value).toBe(remote.drafts[key]);
-		expect(app.node("writing-status").textContent).toContain(
-			"erneut vergleichen",
+		expect(app.get("#draft").value).toBe(remote.drafts[key]);
+		expect(app.get("#comparison").innerHTML).toBe("");
+		expect(app.get("#writing-status").textContent).toContain("anderen Tab");
+	});
+	it("shows where a text stays next to every text field", async () => {
+		for (const lesson of LESSONS) {
+			const app = await openApp(at(lesson, "show"));
+			expect(app.get(".privacy").textContent).toContain(
+				"eigenes Benutzerkonto",
+			);
+		}
+	});
+	it("deletes texts and stars on reset", async () => {
+		const lesson = LESSONS[0];
+		const initial = freshProgress();
+		initial.drafts[writingKey(lesson.id, 1)] = "Mein ganz eigener Text.";
+		initial.goals.push(`${lesson.id}:1`);
+		const app = await openApp("", initial);
+		await app.click("#reset");
+		await app.click("#confirm-reset");
+		expect(app.read()).toEqual(freshProgress());
+	});
+});
+
+/* ---------- a child who gets everything right ---------- */
+const settings = (controls: Control[]): number[][] =>
+	controls.reduce<number[][]>(
+		(all, control) =>
+			all.flatMap((start) => control.stops.map((_, i) => [...start, i])),
+		[[]],
+	);
+/** Sets sliders and buttons the way a child does it. */
+function turnTo(app: App, controls: Control[], setting: number[]): void {
+	controls.forEach((control, i) => {
+		if (control.slider)
+			app.get(`[data-slide="${i}"]`).enter(String(setting[i]));
+		else app.get(`[data-control="${i}"][data-stop="${setting[i]}"]`).click();
+	});
+}
+function explore(app: App, way: Explore | undefined, scene: string): void {
+	const press = (selector: string) => app.get(selector).click();
+	if (!way) {
+		if (scene === "rain") {
+			app.get("#rain").enter("90");
+			press("#guess .word");
+		}
+		if (scene === "melody") for (let i = 0; i < 3; i++) press("#beat");
+		if (scene === "torch") for (const f of app.all("[data-find]")) f.click();
+		if (scene === "train")
+			for (const s of ['[data-wagon="verb"]', '[data-shift="-1"]', "[data-go]"])
+				press(s);
+		return;
+	}
+	if (way.kind === "beats") for (const _ of way.calls) press("#beat");
+	if (way.kind === "choose")
+		way.options.forEach((_, i) => press(`[data-try="${i}"]`));
+	if (way.kind === "slide") app.get("#slide").enter(String(way.goal));
+	if (way.kind === "finds")
+		for (const spot of way.spots) press(`[data-find="${spot.id}"]`);
+	if (way.kind === "tune") {
+		const goal = settings(way.controls).find(way.goal);
+		if (!goal) throw new Error("No setting reaches the goal");
+		turnTo(app, way.controls, goal);
+	}
+	if (way.kind === "words") {
+		const picks = way.goal.split(" ").map((part) => part.slice(1));
+		way.slots.forEach((slot, i) => {
+			if (Array.isArray(slot))
+				press(`[data-slot="${i}"][data-word="${picks.shift()}"]`);
+		});
+	}
+}
+function solveRound(app: App, round: Round): void {
+	const press = (selector: string) => app.get(selector).click();
+	if (round.kind === "place")
+		for (const card of round.cards.filter((c) => c.zone)) {
+			press(`[data-card="${card.id}"]`);
+			press(`[data-zone="${card.zone}"]`);
+		}
+	if (round.kind === "mark")
+		round.segments
+			.flatMap((s, i) => (s.target ? [i] : []))
+			.slice(0, round.need)
+			.forEach((i) => press(`[data-segment="${i}"]`));
+	if (round.kind === "mixer")
+		round.lines.forEach((line, i) =>
+			press(
+				`[data-line="${i}"][data-option="${line.options.findIndex((o) => o.strong)}"]`,
+			),
 		);
+	if (round.kind === "shunt") {
+		const now = () =>
+			app.all("[data-wagon]").map((w) => w.dataset.wagon as string);
+		const ids = round.wagons.map((w) => w.id);
+		const all = (rest: string[]): string[][] =>
+			rest.length < 2
+				? [rest]
+				: rest.flatMap((id) =>
+						all(rest.filter((r) => r !== id)).map((more) => [id, ...more]),
+					);
+		const green = all(ids).filter((o) => signalFor(round.wagons, o) === "go");
+		const orders = [...new Map(green.map((o) => [o[0], o])).values()];
+		for (const order of orders.slice(0, round.need)) {
+			order.forEach((id, to) => {
+				if (now()[to] === id) return;
+				press(`[data-wagon="${id}"]`);
+				while (now()[to] !== id) press('[data-shift="-1"]');
+				press(`[data-wagon="${id}"]`);
+			});
+			press("[data-go]");
+		}
+	}
+	if (round.kind === "tune")
+		for (const order of round.orders) {
+			const setting = settings(round.controls).find(order.fits);
+			if (!setting) throw new Error(`No setting for ${order.text}`);
+			turnTo(app, round.controls, setting);
+			press("[data-check]");
+		}
+	if (round.kind === "spot")
+		for (const call of round.calls) press(`[data-spot="${call.target}"]`);
+	if (round.kind === "talk")
+		for (const turn of round.turns)
+			press(`[data-reply="${turn.options.findIndex((o) => o.strong)}"]`);
+}
+async function practise(app: App, lesson: Lesson, level: Level): Promise<void> {
+	const tasks = practiceTasks(lesson, level);
+	for (const [i, task] of tasks.entries()) {
+		await app.click(`[data-page="${i}"]`);
+		expect(app.get(".question").textContent).toBe(task.question);
+		if (task.kind === "choice") await app.answer(task.answer);
+		else {
+			for (const answer of task.answers)
+				app.get(`[data-segment="${answer}"]`).click();
+			if (task.answers.length > 1) app.get("#check").click();
+			await app.settled();
+		}
+		expect(app.say()).toBe(`Richtig! ${task.explain}`);
+	}
+}
+describe("the whole way through a lesson", () => {
+	it.each(STUDIO.map((s) => s.id))("%s", async (id) => {
+		const lesson = lessonOf(id);
+		const studio = studioLesson(id);
+		const app = await openApp(`#lesson=${id}&level=1`);
+		const page = () => {
+			const text = app.get("#main").textContent;
+			expect(text).not.toMatch(/NaN|undefined/);
+			return text;
+		};
+		expect(app.stars()).toEqual([false, false, false]);
+
+		expect(page()).toContain(studio.hook);
+		expect(page()).not.toContain(studio.found);
+		explore(app, studio.explore, studio.scene);
+		expect(app.get("#found").textContent).toBe(studio.found);
+
+		app.step("understand");
+		for (const piece of studio.pieces) {
+			expect(app.get(".lead").textContent).toBe(piece.text);
+			page();
+			await app.click("#step-next");
+		}
+		expect(app.get(".memo").textContent).toContain(lesson.takeaway);
+
+		app.step("workshop");
+		for (const [i, round] of studio.rounds.entries()) {
+			await app.click(`[data-page="${i}"]`);
+			page();
+			solveRound(app, round);
+			page();
+			await app.settled();
+			expect(app.say()).toBe(round.done);
+			expect(app.read().goals).toHaveLength(i + 1);
+		}
+		expect(app.stars()).toEqual([true, false, false]);
+
+		app.step("practice");
+		await practise(app, lesson, 1);
+		expect(app.stars()).toEqual([true, true, false]);
+
+		app.step("show");
+		if (lesson.stage === "schreiben") {
+			expect(app.all(".clipping")).toHaveLength(0);
+			app.get("#draft").enter(lesson.tasks[1].model);
+			await app.click("#compare");
+			for (const box of app.all(".criterion")) box.tick();
+			await app.click("#accept");
+		}
+		expect(app.get(".clipping").textContent).toContain(studio.headline);
+		// The third star is still open: the page offers the way to it.
+		expect(app.get("#other-level").dataset.level).toBe("2");
+		await app.click("#other-level");
+		expect(app.read().level).toBe(2);
+		expect(app.get('[data-step="practice"]').getAttribute("aria-current")).toBeTruthy();
+
+		await practise(app, lesson, 2);
+		expect(app.stars()).toEqual([true, true, true]);
+		page();
+
+		app.step("show");
+		expect(app.all("#other-level")).toHaveLength(0);
+		await app.click("#back");
+		expect(app.get(".paper-lead").textContent).toContain(studio.headline);
+		expect(
+			app.get(`[data-lesson="${id}"]`).classList.contains("complete"),
+		).toBe(true);
 	});
 });
