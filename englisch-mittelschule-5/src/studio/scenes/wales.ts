@@ -152,4 +152,3 @@ export const birdPoem: Picture = {
 	${when("4", speech(590, 60, "Wake up!", -190, 90), "drop-in")}
 	${verse("0", "Time to ", "Rise", RED)}${verse("1", "… with a yellow ", "bill", BLUE)}${verse("2", "… the window ", "sill,", BLUE)}${verse("3", "… eye and ", "said:", RED)}${verse("4", "… you sleepy-", "head!", RED)}`,
 };
-

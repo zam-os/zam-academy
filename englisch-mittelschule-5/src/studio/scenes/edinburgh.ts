@@ -131,4 +131,3 @@ export const pastJumps: Picture = {
 	art: `${station}${when("0", at(580, 246, taxi, 1.1))}${when("1", `${at(580, 246, taxi, 1.1)}<path d="M480 150L680 250M680 150L480 250" stroke="${RED}" stroke-width="14" stroke-linecap="round"/>`)}${when("2", `${at(580, 246, taxi, 1.1)}${at(706, 140, text("?", 110, RED))}`)}${stand("megan", 180)}${stand("helen", 290)}${pastTrain.art}
 	${move([0, 1, 2].map((look) => `${look}:${Math.round(pastTrain.x(look === 0 ? "take" : "did", look))},${TRACK - 84}`).join(" "), `<g class="breathe"><circle r="36" fill="#ffcf3f" stroke="#8a5200" stroke-width="4"/><path d="M-14-20H14L3 0 14 20H-14L-3 0Z" fill="#fff" stroke="#5a3a00" stroke-width="5" stroke-linejoin="round"/><path d="M-9 18H9L2 6H-2Z" fill="#8a5200"/></g>`)}`,
 };
-

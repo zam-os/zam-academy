@@ -157,4 +157,3 @@ export const haveGot: Picture = {
 		"Bahnhof mit Satz-Zug: Ben spricht über sich oder über Ruby mit ihrer roten Schultasche; das Signal zeigt, ob have got oder has got passt",
 	art: `${station}${when("a0", at(200, 160, shine(120)))}${when("a1", at(580, 170, shine(120)))}${at(270, 246, satchel("#c9372c"), 0.8)}${at(650, 246, satchel("#c9372c"), 0.8)}${when("a0", stand("ben", 200, { left: [-46, -104, -6, -104] }))}${when("a1", stand("ben", 200, { right: [54, -114, 92, -118] }))}${at(580, 246, figure("ruby", { mood: "happy" }), 0.72)}${light("a0+b0 a1+b1", "a0+b1 a1+b0")}${at(4, TRACK, engine)}${when("a0", still("I", 160, BLUE), "drop-in")}${when("a1", still("She", 170, BLUE), "drop-in")}${when("b0", still("have got", 336, PURPLE), "drop-in")}${when("b1", still("has got", 332, PURPLE), "drop-in")}${still("a red bag.", 580, BROWN)}`,
 };
-
