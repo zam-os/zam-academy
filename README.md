@@ -607,7 +607,8 @@ The [Französisch 7 Realschule package](franzoesisch-realschule-7/) covers the f
 The [French 8 package](franzoesisch-realschule-8/) adds 40 core lessons, two optional relative-clause extensions and 84 linked cards for Bavarian Realschule group IIIa. Its [coverage matrix](franzoesisch-realschule-8/coverage.json) indexes 56 expectations and topic entries as guided exercises or preparation. The [inventory](docs/franzoesisch-8-bestandsabgleich.md) documents four older grammar cards that remain active without history transfer. Natural audiovisual practice, spontaneous conversations, maps, research and a full vocabulary programme supplement the app. Pages publishes app and cell together on merge; ZAM fixture synchronization is separate.
 
 [Grade 5 German for Bavarian Realschule](deutsch-realschule-5/) is published
-with 37 lessons and 77 ZAM cards. Run
+with 37 lessons and 77 ZAM cards. Every lesson runs in five steps, with a picture
+that reacts and three workshop rounds. Run
 `npm ci && npm run dev` from the package folder (port 5222), or use
 `npm run package:zip` for a self-contained offline build.
 [Curriculum coverage and legacy card inventory](docs/deutsch-5-coverage.md)

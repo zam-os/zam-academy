@@ -25,12 +25,20 @@ deliberate choices of register and text form. Grade 6 develops additional text
 forms such as precise reports of processes and events. The writing lessons here
 stay with the Grade 5 tasks. [Grade 6 Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/6/deutsch)
 
+Since version 0.1 every lesson runs in five steps: a picture that reacts, short
+explanations, a workshop with three rounds, checked tasks on two levels and an
+own text with a model comparison. Lesson ids, links, cards and curriculum
+bindings are unchanged. A lesson counts as complete after the three workshop
+rounds and all tasks of the chosen level; the own text is required in the
+writing lessons and stays an offer in the others.
+
 A full children's or young adult book, real conversations and feedback,
 library or dictionary research, handwriting and a real film scene are part
 of the accompanying practice. The app uses original examples and gives
 instructions for doing this work. The offline school announcement allows
 individual listening practice. The comparison of a long shot and an extreme
-close-up uses original drawings of the same scene. Spelling lessons use the
+close-up uses original drawings of the same scene; its sound is written out as
+words, so a real clip with sound stays part of the lesson at school. Spelling lessons use the
 2024 rules. [Official spelling rules](https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/)
 
 ## Existing ZAM cards
