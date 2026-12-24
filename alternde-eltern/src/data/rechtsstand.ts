@@ -126,7 +126,6 @@ export const ANGABEN = {
 
   /** Living with more help: live-in carers, § 43 and § 43c SGB XI, WBVG. */
   betreuungskraftZeit: angabe("8 Stunden", "gb-livein"),
-  betreuungskraftKosten: angabe("2 800 bis 3 500 €", "vz-betreuung"),
   heim2: angabe("805 €", "sgb11-43"),
   heim3: angabe("1 319 €", "sgb11-43"),
   heim4: angabe("1 855 €", "sgb11-43"),

@@ -365,12 +365,18 @@ export const LB5_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Eine Betreuungskraft, die mit im Haushalt wohnt, kocht, putzt, hilft beim Anziehen und ist da. Rund um die Uhr geht das mit einer Person aber nicht: Im Durchschnitt darf sie höchstens ${R.betreuungskraftZeit} am Tag arbeiten, braucht freie Tage und Urlaub und muss auch für Bereitschaft in der Nacht den Mindestlohn bekommen. Wunden versorgen oder Spritzen geben darf sie ohne anerkannte Ausbildung nicht. Rechnet mit etwa ${R.betreuungskraftKosten} im Monat. Lasst euch vor der Unterschrift beraten, denn manche Vertragsmodelle, vor allem mit angeblich Selbstständigen, können teure Nachzahlungen auslösen.`,
+        text: `Eine Betreuungskraft, die mit im Haushalt wohnt, kocht, putzt, hilft beim Anziehen und ist da. Rund um die Uhr geht das mit einer Person aber nicht: Im Durchschnitt darf sie höchstens ${R.betreuungskraftZeit} am Tag arbeiten, braucht freie Tage und Urlaub und muss auch für Bereitschaft in der Nacht den Mindestlohn bekommen. Wunden versorgen oder Spritzen geben darf sie ohne anerkannte Ausbildung nicht. Zu den Kosten nennen Fachstellen verschiedene Spannen. Verlangt deshalb ein schriftliches Angebot, in dem auch Vermittlung und Fahrten stehen. Lasst euch vor der Unterschrift beraten, denn manche Vertragsmodelle, vor allem mit angeblich Selbstständigen, können teure Nachzahlungen auslösen.`,
         claims: [
           {
             statement: `Betreuungskräfte im Haushalt dürfen im Durchschnitt höchstens ${R.betreuungskraftZeit} am Tag arbeiten. Eine Versorgung rund um die Uhr durch eine einzige Person ist rechtlich nicht möglich. Medizinische Behandlungspflege dürfen sie ohne anerkannte Ausbildung nicht übernehmen.`,
             kind: "recommendation",
             refs: ["gb-livein", "vz-betreuung"],
+          },
+          {
+            statement:
+              "Die Angaben zu den monatlichen Kosten gehen auseinander. Oft kommen Gebühren der Vermittlungsagentur und Fahrtkosten dazu. Bei angeblich Selbstständigen drohen Nachzahlungen.",
+            kind: "recommendation",
+            refs: ["vz-betreuung", "gb-livein"],
           },
           {
             statement: "Aus dem Ausland entsandte Betreuungskräfte haben Anspruch auf den gesetzlichen Mindestlohn, auch für Bereitschaftsdienst.",

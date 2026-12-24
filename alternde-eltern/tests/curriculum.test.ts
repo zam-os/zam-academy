@@ -410,7 +410,6 @@ describe("safety and honesty of the content", () => {
       "entlastungAlt: 131 € im Monat", "entlastungNeu: 393 € im Vierteljahr",
       "vertretung: 3 539 € im Kalenderjahr", "vertretungNeu2: 1 100 €", "vertretungNeu5: 3 000 €",
       "wohnumfeld: 4 180 €", "hausnotruf: 27 €",
-      "betreuungskraftKosten: 2 800 bis 3 500 €",
       "heim2: 805 €", "heim3: 1 319 €", "heim4: 1 855 €", "heim5: 2 096 €",
       "elternunterhalt: 100 000 €",
     ]);
@@ -624,6 +623,8 @@ describe("safety and honesty of the content", () => {
     expect(text).toMatch(/eine einzige Person ist rechtlich nicht möglich/);
     expect(text).toMatch(/Zwischen Eheleuten gilt die Grenze nicht/);
     expect(text).toMatch(/kein Versagen/);
+    // The two offices behind this paragraph name different sums, so the lesson names none.
+    expect(text).toMatch(/Zu den Kosten nennen Fachstellen verschiedene Spannen/);
     // Gifts are another matter than maintenance; both stand in the same paragraph.
     expectInOrder(text, [R.elternunterhalt, "Jedes Kind wird für sich betrachtet", "Etwas anderes sind Geschenke", R.schenkungFrist, "lasst euch beraten"]);
     expect(FIGURES["living-options"]!.caption).toMatch(/keine Rangliste/);

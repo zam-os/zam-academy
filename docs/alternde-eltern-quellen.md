@@ -241,6 +241,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Trinkmenge:** Der Richtwert von 1,5 bis 2 Litern gilt für heiße Tage und steht nie ohne die Ausnahme bei Herz- und Nierenschwäche. Ein Test prüft das. Eine Karte fragt nicht nach der Menge.
 - **Medikamentenlisten durchsehen lassen:** Ob das Menschen spürbar hilft, ist nach 38 Studien offen (Cole 2023). Die Lektion sagt das und rät trotzdem zum Fragen, weil das nichts an der Behandlung ändert.
 - **„24-Stunden-Pflege“:** Das Wort kommt nicht vor. Die Lektion erklärt, warum eine einzelne Betreuungskraft nicht rund um die Uhr arbeiten darf.
+- **Kosten einer Betreuungskraft:** Die Verbraucherzentrale nennt 2 800 bis 3 500 Euro im Monat, gesund.bund.de je nach Modell 2 200 bis 3 000 Euro oder mindestens 2 800 Euro. Die Lektion nennt deshalb keine Summe und rät zu einem schriftlichen Angebot.
 - **Elternunterhalt:** Die Grenze gilt für das Einkommen jedes Kindes. Geschenke der Eltern sind ein eigener Punkt (§§ 528 und 529 BGB, § 93 SGB XII), und die Lektion rät bei Häusern und viel Geld zur Beratung.
 - **Entlastung für Pflegende:** Vier kleine Versuche zeigen für Auszeiten weder Nutzen noch Schaden (Maayan 2014). Die Lektion verspricht deshalb Zeit und keine bessere Stimmung. Besser belegt ist das Programm START (Livingston 2020); in Deutschland gibt es ähnliche, aber nicht dieselben Angebote.
 - **Krise und Gewalt:** Die Lektion nennt Häufigkeiten aus einer deutschen Befragung, damit sich niemand allein fühlt. Die Karten fragen weder nach Häufigkeiten noch nach Methoden, nur nach dem nächsten Schritt.
@@ -287,5 +288,5 @@ Die Zelle enthält weder `replaces` noch `retired_items`, denn Vorgängerkarten 
 - **Nach der Verkündung:** den verkündeten Text mit der Drucksache vergleichen, die Zeile `pnogStand` in `src/data/rechtsstand.ts` ändern, die Belege von `pnog-727` auf die Normen des SGB XI umstellen und „Nach dem Gesetzesbeschluss“ in den Aussagen streichen. Ein Test bindet diese Formulierung an die Quelle.
 - **Ab dem 1. Januar 2027:** Die Angaben mit `gueltigBis` 2026-12-31 (Entlastungsbetrag, letzter Tag des alten Rechts) und die Prognose in § 14 prüfen. Die Lektionen nennen beide Fassungen mit Datum und bleiben bis dahin richtig.
 - **Nummern und Zeiten der Hilfsstellen** wurden am 2026-12-23 geprüft und gelten unverändert.
-- **Beträge aus Stufe 3** (Umbau, Hausnotruf, Pflegeheim, Kosten einer Betreuungskraft) nach jeder Änderung des SGB XI prüfen. Sie stehen mit Quelle in `src/data/rechtsstand.ts`.
+- **Beträge aus Stufe 3** (Umbau, Hausnotruf, Pflegeheim) nach jeder Änderung des SGB XI prüfen. Sie stehen mit Quelle in `src/data/rechtsstand.ts`.
 - **Lehrkraft- oder Fachprüfung:** steht aus. Die Version 0.2 zeigt das in der App an.
