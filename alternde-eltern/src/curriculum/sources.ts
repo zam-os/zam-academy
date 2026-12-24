@@ -3,7 +3,6 @@ import type { SourceRef, Stage, StudyRef } from "../model/types";
 
 export const EDITORIAL_DATE = "2026-12-23";
 
-/** Lernbereiche 5 and 6 of the concept follow in a later stage of the package. */
 export const STAGES: readonly Stage[] = [
   {
     lb: 1,
@@ -36,6 +35,22 @@ export const STAGES: readonly Stage[] = [
     shortTitle: "Pflegesystem",
     subtitle: "Pflegegrad, Leistungen, Beruf und Pflege, Krankenhaus",
     icon: "blocks",
+  },
+  {
+    lb: 5,
+    topicCode: "etappe-5",
+    title: "Zu Hause sicher und selbstbestimmt",
+    shortTitle: "Zuhause",
+    subtitle: "Stürze, Medikamente, Trinken und Hitze, Wohnen mit mehr Hilfe",
+    icon: "home",
+  },
+  {
+    lb: 6,
+    topicCode: "etappe-6",
+    title: "Eigene Grenzen, Krise und Abschied",
+    shortTitle: "Grenzen",
+    subtitle: "Aufgaben teilen, Hilfe vor der Eskalation, Lebensende und Trauer",
+    icon: "heart",
   },
 ];
 
@@ -1052,6 +1067,392 @@ export const SOURCES: readonly SourceRef[] = [
       "gesund.bund.de: Entlassung",
     url: "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/entlassung",
   },
+  // Stage 3: LB 5 and LB 6.
+  {
+    id: "sgb11-40",
+    short: "§ 40 SGB XI",
+    label:
+      "§ 40 SGB XI: Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+  },
+  {
+    id: "sgb11-43",
+    short: "§ 43 SGB XI",
+    label:
+      "§ 43 SGB XI: Inhalt der Leistung bei vollstationärer Pflege",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__43.html",
+  },
+  {
+    id: "sgb11-43c",
+    short: "§ 43c SGB XI",
+    label:
+      "§ 43c SGB XI: Begrenzung des Eigenanteils an den pflegebedingten Aufwendungen",
+    url: "https://www.gesetze-im-internet.de/sgb_11/__43c.html",
+  },
+  {
+    id: "sgb12-93",
+    short: "§ 93 SGB XII",
+    label:
+      "§ 93 SGB XII: Übergang von Ansprüchen",
+    url: "https://www.gesetze-im-internet.de/sgb_12/__93.html",
+  },
+  {
+    id: "sgb12-94",
+    short: "§ 94 SGB XII",
+    label:
+      "§ 94 SGB XII: Übergang von Ansprüchen gegen einen nach bürgerlichem Recht Unterhaltspflichtigen",
+    url: "https://www.gesetze-im-internet.de/sgb_12/__94.html",
+  },
+  {
+    id: "bgb-528",
+    short: "§ 528 BGB",
+    label:
+      "§ 528 BGB: Rückforderung wegen Verarmung des Schenkers",
+    url: "https://www.gesetze-im-internet.de/bgb/__528.html",
+  },
+  {
+    id: "bgb-529",
+    short: "§ 529 BGB",
+    label:
+      "§ 529 BGB: Ausschluss des Rückforderungsanspruchs",
+    url: "https://www.gesetze-im-internet.de/bgb/__529.html",
+  },
+  {
+    id: "wbvg-3",
+    short: "§ 3 WBVG",
+    label:
+      "§ 3 WBVG: Informationspflichten vor Vertragsschluss",
+    url: "https://www.gesetze-im-internet.de/wbvg/__3.html",
+  },
+  {
+    id: "wbvg-11",
+    short: "§ 11 WBVG",
+    label:
+      "§ 11 WBVG: Kündigung durch den Verbraucher",
+    url: "https://www.gesetze-im-internet.de/wbvg/__11.html",
+  },
+  {
+    id: "sgb5-37b",
+    short: "§ 37b SGB V",
+    label:
+      "§ 37b SGB V: Spezialisierte ambulante Palliativversorgung",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__37b.html",
+  },
+  {
+    id: "sgb5-39a",
+    short: "§ 39a SGB V",
+    label:
+      "§ 39a SGB V: Stationäre und ambulante Hospizleistungen",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__39a.html",
+  },
+  {
+    id: "pstg-28",
+    short: "§ 28 PStG",
+    label:
+      "§ 28 PStG: Anzeige des Todes",
+    url: "https://www.gesetze-im-internet.de/pstg/__28.html",
+  },
+  {
+    id: "pstg-29",
+    short: "§ 29 PStG",
+    label:
+      "§ 29 PStG: Anzeige durch Personen",
+    url: "https://www.gesetze-im-internet.de/pstg/__29.html",
+  },
+  {
+    id: "pstg-30",
+    short: "§ 30 PStG",
+    label:
+      "§ 30 PStG: Anzeige durch Einrichtungen und Behörden",
+    url: "https://www.gesetze-im-internet.de/pstg/__30.html",
+  },
+  {
+    id: "bag-505",
+    short: "BAG 5 AZR 505/20",
+    label:
+      "Bundesarbeitsgericht, Urteil vom 24. Juni 2021, 5 AZR 505/20: Mindestlohn für entsandte ausländische Betreuungskräfte in Privathaushalten",
+    url: "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-505-20/",
+  },
+  {
+    id: "bverfg-31",
+    short: "BVerfG 2 BvR 31/21",
+    label:
+      "Bundesverfassungsgericht, Beschluss vom 1. Dezember 2026, 2 BvR 31/21: Einkommensgrenze beim Elternunterhalt",
+    url: "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rs20261201_2bvr003121.html",
+  },
+  {
+    id: "gb-sturz",
+    short: "gesund.bund.de: Stürze",
+    label:
+      "gesund.bund.de: Stürze bei älteren Menschen",
+    url: "https://gesund.bund.de/stuerze-aeltere-menschen",
+  },
+  {
+    id: "gb-huefte",
+    short: "gesund.bund.de: Hüftbruch",
+    label:
+      "gesund.bund.de: Hüftgelenksnahe Fraktur: Behandlung",
+    url: "https://gesund.bund.de/hueftgelenksnahe-fraktur",
+  },
+  {
+    id: "vz-hausnotruf",
+    short: "Verbraucherzentrale: Hausnotruf",
+    label:
+      "Verbraucherzentrale: Hausnotrufsysteme erklärt: So helfen sie im Notfall – Funktionen, Vorteile, Kosten",
+    url: "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
+  },
+  {
+    id: "abda-poly",
+    short: "ABDA: Medikationsberatung",
+    label:
+      "ABDA: Erweiterte Medikationsberatung bei Polymedikation",
+    url: "https://www.abda.de/pharmazeutische-dienstleistungen/polymedikation/",
+  },
+  {
+    id: "gb-livein",
+    short: "gesund.bund.de: Betreuungskraft",
+    label:
+      "gesund.bund.de: Live-In-Betreuung",
+    url: "https://gesund.bund.de/24-stunden-pflege",
+  },
+  {
+    id: "vz-betreuung",
+    short: "Verbraucherzentrale: Betreuungskräfte",
+    label:
+      "Verbraucherzentrale: Ausländische Betreuungskräfte - wie geht das legal?",
+    url: "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/auslaendische-betreuungskraefte-wie-geht-das-legal-10601",
+  },
+  {
+    id: "vz-betreutes",
+    short: "Verbraucherzentrale: Betreutes Wohnen",
+    label:
+      "Verbraucherzentrale: Betreutes Wohnen - eine Alternative fürs Wohnen im Alter",
+    url: "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/betreutes-wohnen-eine-alternative-fuers-wohnen-im-alter-13905",
+  },
+  {
+    id: "vz-elternunterhalt",
+    short: "Verbraucherzentrale: Elternunterhalt",
+    label:
+      "Verbraucherzentrale: Elternunterhalt: Kinder zahlen erst ab 100 000 Euro Jahreseinkommen",
+    url: "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-im-heim/elternunterhalt-kinder-zahlen-erst-ab-100000-euro-jahreseinkommen-28892",
+  },
+  {
+    id: "bmg-heim",
+    short: "BMG: Pflege im Heim",
+    label:
+      "Bundesgesundheitsministerium: Vollstationäre Pflege im Heim",
+    url: "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/vollstationaere-pflege-im-heim",
+  },
+  {
+    id: "gb-belastung",
+    short: "gesund.bund.de: Belastung",
+    label:
+      "gesund.bund.de: Überlastung bei pflegenden Angehörigen",
+    url: "https://gesund.bund.de/belastungen-pflegende-angehoerige",
+  },
+  {
+    id: "pflegen-und-leben",
+    short: "pflegen-und-leben.de",
+    label:
+      "Pflegen und Leben: Psychologische Online-Beratung für pflegende Angehörige",
+    url: "https://www.pflegen-und-leben.de/",
+  },
+  {
+    id: "zqp-analyse",
+    short: "ZQP-Befragung 2018",
+    label:
+      "Eggert, S. et al. (2018): Aggression und Gewalt in der informellen Pflege. ZQP-Analyse. DOI 10.71059/KXQL3584",
+    url: "https://www.zqp.de/wp-content/uploads/ZQP_Analyse_Gewalt_informelle_Pflege.pdf",
+  },
+  {
+    id: "zqp-schutz",
+    short: "ZQP: Schutz bei Gewalt",
+    label:
+      "Stiftung ZQP: Schutz bei Gewaltvorfällen",
+    url: "https://www.zqp.de/thema/schutz-gewalt/",
+  },
+  {
+    id: "zqp-demenz-gewalt",
+    short: "ZQP: Demenz und Gewalt",
+    label:
+      "Stiftung ZQP: Gewaltprävention und Demenz",
+    url: "https://www.zqp.de/thema/demenz-gewaltpraevention/",
+  },
+  {
+    id: "bmg-sterbende",
+    short: "BMG: Versorgung Sterbender",
+    label:
+      "Bundesgesundheitsministerium: Versorgung für Schwerstkranke und Sterbende",
+    url: "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/schwerstkranke-und-sterbende",
+  },
+  {
+    id: "gba-sapv",
+    short: "G-BA: SAPV",
+    label:
+      "Gemeinsamer Bundesausschuss: Spezialisierte ambulante Palliativversorgung",
+    url: "https://www.g-ba.de/themen/veranlasste-leistungen/palliativversorgung/",
+  },
+  {
+    id: "dhpv",
+    short: "DHPV: Hospizarbeit",
+    label:
+      "Deutscher Hospiz- und PalliativVerband: Palliative Care",
+    url: "https://www.dhpv.de/themen_palliativecare.html",
+  },
+  {
+    id: "hospiz-wegweiser",
+    short: "Wegweiser Hospiz",
+    label:
+      "Deutsche Gesellschaft für Palliativmedizin: Wegweiser Hospiz- und Palliativversorgung",
+    url: "https://www.wegweiser-hospiz-palliativmedizin.de/",
+  },
+  {
+    id: "iqwig-sterben",
+    short: "IQWiG: Sterben, Tod und Trauer",
+    label:
+      "Gesundheitsinformation.de (IQWiG): Sterben, Tod und Trauer",
+    url: "https://www.gesundheitsinformation.de/sterben-tod-und-trauer.html",
+  },
+  {
+    id: "test-todesfall",
+    short: "Stiftung Warentest: Todesfall",
+    label:
+      "Stiftung Warentest: Checkliste: Was nach einem Todesfall zu tun ist",
+    url: "https://www.test.de/Checkliste-Was-tun-im-Todesfall-5987995-0/",
+  },
+  {
+    id: "gb-trauer",
+    short: "gesund.bund.de: Trauer",
+    label:
+      "gesund.bund.de: Mit Trauer umgehen",
+    url: "https://gesund.bund.de/mit-trauer-umgehen",
+  },
+  {
+    id: "clemson-2023",
+    short: "Clemson 2023",
+    label:
+      "Clemson, L. et al. (2023): Environmental interventions for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2023(3), CD013258. DOI 10.1002/14651858.CD013258.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998238/",
+  },
+  {
+    id: "sherrington-2019",
+    short: "Sherrington 2019",
+    label:
+      "Sherrington, C. et al. (2019): Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2019(1), CD012424. DOI 10.1002/14651858.CD012424.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/",
+  },
+  {
+    id: "montero-2022",
+    short: "Montero-Odasso 2022",
+    label:
+      "Montero-Odasso, M. et al. (2022): World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing 51(9), afac205. DOI 10.1093/ageing/afac205",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+  },
+  {
+    id: "mann-2023",
+    short: "Mann 2023",
+    label:
+      "Mann, N.-K. et al. (2023): Potentially Inadequate Medications in the Elderly: PRISCUS 2.0. Deutsches Ärzteblatt International 120(1–2), 3–10. DOI 10.3238/arztebl.m2022.0377",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10035347/",
+  },
+  {
+    id: "cole-2023",
+    short: "Cole 2023",
+    label:
+      "Cole, J. A. et al. (2023): Interventions to improve the appropriate use of polypharmacy for older people. Cochrane Database of Systematic Reviews 2023(10), CD008165. DOI 10.1002/14651858.CD008165.pub5",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10565901/",
+  },
+  {
+    id: "hooper-2015",
+    short: "Hooper 2015",
+    label:
+      "Hooper, L. et al. (2015): Clinical symptoms, signs and tests for identification of impending and current water-loss dehydration in older people. Cochrane Database of Systematic Reviews 2015(4), CD009647. DOI 10.1002/14651858.CD009647.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7097739/",
+  },
+  {
+    id: "gaugler-2010",
+    short: "Gaugler 2010",
+    label:
+      "Gaugler, J. E. et al. (2010): Clinically significant changes in burden and depression among dementia caregivers following nursing home admission. BMC Medicine 8, 85. DOI 10.1186/1741-7015-8-85",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3012012/",
+  },
+  {
+    id: "suitor-2014",
+    short: "Suitor 2014",
+    label:
+      "Suitor, J. J. et al. (2014): Caregiving, perceptions of maternal favoritism, and tension among siblings. The Gerontologist 54(4), 580–588. DOI 10.1093/geront/gnt065",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155448/",
+  },
+  {
+    id: "bei-2023",
+    short: "Bei 2023",
+    label:
+      "Bei, E. et al. (2023): Barriers, facilitators, and motives to provide distance care, and the consequences for distance caregivers: A mixed-methods systematic review. Social Science & Medicine 321, 115782. DOI 10.1016/j.socscimed.2023.115782 (Zusammenfassung bei RePEc)",
+    url: "https://ideas.repec.org/a/eee/socmed/v321y2023ics0277953623001399.html",
+  },
+  {
+    id: "kraemer-2024",
+    short: "Krämer 2024",
+    label:
+      "Krämer, M. D. & Bleidorn, W. (2024): The Well-Being Costs of Informal Caregiving. Psychological Science 35(12), 1382–1394. DOI 10.1177/09567976241279203 (angenommene Fassung beim DIW)",
+    url: "https://www.diw.de/documents/publikationen/73/diw_01.c.929247.de/diw_sp1214.pdf",
+  },
+  {
+    id: "xue-2025",
+    short: "Xue 2025",
+    label:
+      "Xue, B. et al. (2025): Do mental and physical health trajectories change around transitions into sandwich care? Results from the UK household longitudinal study. Public Health 239, 224–229. DOI 10.1016/j.puhe.2024.12.001 (Zusammenfassung der Universität Essex)",
+    url: "https://www.iser.essex.ac.uk/research/publications/publication-588481",
+  },
+  {
+    id: "schmitz-2015",
+    short: "Schmitz 2015",
+    label:
+      "Schmitz, H. & Westphal, M. (2015): Short- and medium-term effects of informal care provision on female caregivers’ health. Journal of Health Economics 42, 174–185. DOI 10.1016/j.jhealeco.2015.03.002 (Zusammenfassung bei RePEc)",
+    url: "https://ideas.repec.org/a/eee/jhecon/v42y2015icp174-185.html",
+  },
+  {
+    id: "roth-2013",
+    short: "Roth 2013",
+    label:
+      "Roth, D. L. et al. (2013): Family caregiving and all-cause mortality: findings from a population-based propensity-matched analysis. American Journal of Epidemiology 178(10), 1571–1578. DOI 10.1093/aje/kwt225",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3888278/",
+  },
+  {
+    id: "livingston-2020",
+    short: "Livingston 2020",
+    label:
+      "Livingston, G. et al. (2020): Clinical effectiveness of the START (STrAtegies for RelaTives) psychological intervention for family carers and the effects on the cost of care for people with dementia: 6-year follow-up of a randomised controlled trial. The British Journal of Psychiatry 216(1), 35–42. DOI 10.1192/bjp.2019.160 (Zusammenfassung der London School of Economics)",
+    url: "https://researchonline.lse.ac.uk/id/eprint/100938/",
+  },
+  {
+    id: "maayan-2014",
+    short: "Maayan 2014",
+    label:
+      "Maayan, N. et al. (2014): Respite care for people with dementia and their carers. Cochrane Database of Systematic Reviews 2014(1), CD004396. DOI 10.1002/14651858.CD004396.pub3",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11089513/",
+  },
+  {
+    id: "cooper-2009",
+    short: "Cooper 2009",
+    label:
+      "Cooper, C. et al. (2009): Abuse of people with dementia by family carers: representative cross sectional survey. BMJ 338, b155. DOI 10.1136/bmj.b155",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2769065/",
+  },
+  {
+    id: "gomes-2013",
+    short: "Gomes 2013",
+    label:
+      "Gomes, B. et al. (2013): Effectiveness and cost-effectiveness of home palliative care services for adults with advanced illness and their caregivers. Cochrane Database of Systematic Reviews 2013(6), CD007760. DOI 10.1002/14651858.CD007760.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473359/",
+  },
+  {
+    id: "davies-2021",
+    short: "Davies 2021",
+    label:
+      "Davies, N. et al. (2021): Enteral tube feeding for people with severe dementia. Cochrane Database of Systematic Reviews 2021(8), CD013503. DOI 10.1002/14651858.CD013503.pub2",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407048/",
+  },
 ];
 
 /** Studies without a freely readable page that a script or reader could open; every claim also cites a linked source. */
@@ -1075,6 +1476,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Zwei Dinge treten gemeinsam auf. Ob das eine das andere verursacht, bleibt dabei offen.",
   ],
   [
+    "Betreutes Wohnen",
+    "Eigene Wohnung mit Ansprechperson und Diensten, die man dazubucht. Der Name ist nicht geschützt, was dazugehört, steht im Vertrag.",
+  ],
+  [
     "Betreuung",
     "Ein Gericht bestellt eine Person, die für eine volljährige Person handelt, soweit das nötig ist. Sie richtet sich grundsätzlich nach deren Wünschen.",
   ],
@@ -1093,6 +1498,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Elektronische Patientenakte",
     "Digitale Akte der Krankenkasse für Befunde, Arztbriefe und Medikamente. Die Nutzung ist freiwillig.",
+  ],
+  [
+    "Elternunterhalt",
+    "Geld, das Kinder für ihre Eltern zahlen müssen, wenn deren Mittel nicht reichen. Das Sozialamt fordert es nur bei hohem Einkommen.",
   ],
   [
     "Entlassmanagement",
@@ -1119,6 +1528,14 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Spezialsprechstunde, oft an einer Klinik, die Gedächtnisstörungen genau untersucht. Sie heißt auch Gedächtnissprechstunde.",
   ],
   [
+    "Hausnotruf",
+    "Knopf am Handgelenk oder um den Hals, der eine Notrufzentrale anruft. Er verhindert keinen Sturz, holt aber Hilfe.",
+  ],
+  [
+    "Hospizdienst",
+    "Geschulte Ehrenamtliche besuchen Menschen am Lebensende und ihre Angehörigen, hören zu und schenken Zeit. Sie pflegen nicht.",
+  ],
+  [
     "Kurzzeitpflege",
     "Pflege in einer Einrichtung für eine begrenzte Zeit, zum Beispiel nach dem Krankenhaus oder im Urlaub der Pflegeperson.",
   ],
@@ -1143,6 +1560,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
     "Befristetes Recht von Eheleuten und eingetragenen Lebenspartnern, einander in Gesundheitsfragen zu vertreten. Kinder haben es nicht.",
   ],
   [
+    "Palliativversorgung",
+    "Behandlung und Pflege, die Beschwerden lindern, wenn eine Krankheit nicht mehr heilbar ist. Sie kann früh beginnen.",
+  ],
+  [
     "Patientenverfügung",
     "Schriftliche Festlegung, welche Behandlung jemand in welcher Lage möchte oder ablehnt, falls die Person nicht mehr selbst einwilligen kann.",
   ],
@@ -1157,6 +1578,10 @@ export const TERMS: readonly (readonly [string, string])[] = [
   [
     "Pflegezeit",
     "Begrenzte Zeit, in der Beschäftigte ganz oder teilweise aussteigen, um nahe Angehörige zu Hause zu pflegen.",
+  ],
+  [
+    "SAPV",
+    "Spezialisierte ambulante Palliativversorgung: Ein Team kommt nach Hause oder ins Heim, wenn Beschwerden am Lebensende schwer zu lindern sind.",
   ],
   [
     "Schockanruf",

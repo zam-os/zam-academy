@@ -5,10 +5,10 @@
   "source_audit": "docs/alternde-eltern-quellen.md",
   "audience": "Erwachsene (ab 18)",
   "subject": "alternde-eltern",
-  "stage": "Stufe 2: Lernbereiche 1 bis 4 (Version 0.1)",
-  "core_lessons": 16,
+  "stage": "Stufe 3: alle Lernbereiche 1 bis 6 (Version 0.2)",
+  "core_lessons": 22,
   "optional_lessons": [],
-  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Beratung. Aussagen zum Recht gelten für Deutschland, tragen ein Prüfdatum und sind keine Rechtsberatung. Lernbereiche 5 und 6 folgen in Stufe 3.",
+  "scope_note": "Nichtschulischer Lernpfad im Weltwissen ohne LehrplanPLUS-Bindung. Die Kompetenzen stammen aus § 5.3 des Konzepts; was außerhalb der App geschieht, steht in eigenen Zeilen als „supported“. Die App stellt keine Diagnose und ersetzt weder Behandlung noch Notruf noch Beratung. Aussagen zum Recht gelten für Deutschland, tragen ein Prüfdatum und sind keine Rechtsberatung.",
   "rows": [
     {
       "lb": 1,
@@ -197,6 +197,82 @@
         "klinik-und-entlassung"
       ],
       "evidence": "Die App erklärt die Wege, nennt den geprüften Rechtsstand und verlinkt Gesetze und kostenlose Beratung. Antrag, Begutachtung, Beratung und Verhandlung mit dem Betrieb finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 5,
+      "competence": "Du schätzt das Sturzrisiko ein, bevor du etwas veränderst, und planst Änderungen mit der Person, die dort wohnt",
+      "lessons": [
+        "sturz-und-wohnung"
+      ],
+      "evidence": "Schaubild Grundriss mit täglichen Wegen; Hauptlabor 7 (Zuhause-Check mit zwölf Stellen in einer erfundenen Wohnung und zwei Ablehnungen); Werkstatt mit fünf Beobachtungen und drei Wegen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du vergleichst Packungen mit dem Medikationsplan und bereitest einen Hitzetag vor, ohne selbst zu dosieren",
+      "lessons": [
+        "medikamente-trinken-hitze"
+      ],
+      "evidence": "Schaubild Abgleich und Hitzetag; Werkstatt mit fünf Lagen: selbst tun, Praxis, Notruf; drei Schutzhinweise vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du vergleichst Betreuungskraft, betreutes Wohnen und Heim nach dem Bedarf und kennst die Regeln zum Elternunterhalt",
+      "lessons": [
+        "wohnen-wenn-es-nicht-mehr-geht"
+      ],
+      "evidence": "Schaubild mit vier Wohnformen ohne Rangliste; Werkstatt mit fünf Lagen und drei Wegen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 5,
+      "competence": "Du gehst mit deinen Eltern durch ihre Wohnung, lässt die Medikamente prüfen oder besichtigst ein Heim",
+      "lessons": [
+        "sturz-und-wohnung",
+        "medikamente-trinken-hitze",
+        "wohnen-wenn-es-nicht-mehr-geht"
+      ],
+      "evidence": "Die App bereitet Fragen und Abläufe mit erfundenen Personen vor und verlinkt Beratung. Rundgang, Prüfung in Praxis oder Apotheke, Besichtigung und Verträge finden außerhalb der App statt.",
+      "status": "supported"
+    },
+    {
+      "lb": 6,
+      "competence": "Du verteilst ganze Aufgaben, findest solche für Angehörige in der Ferne und erkennst Zeichen von Überlastung",
+      "lessons": [
+        "aufgaben-teilen-entlastung"
+      ],
+      "evidence": "Schaubild Aufgabentafel; Hauptlabor 8 (Belastungswaage mit 168 Stunden in der Woche für zwei erfundene Personen); Werkstatt mit sechs Aufgaben; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du unterbrichst eine Lage, bevor sie kippt, und kennst Hilfe bei Gewalt und Lebensmüdigkeit",
+      "lessons": [
+        "krise-und-gewalt"
+      ],
+      "evidence": "Schaubild Stufen mit Ausgängen; Werkstatt zur Reihenfolge der Schritte; drei Schutzhinweise vor dem Text; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du kennst Hilfe am Lebensende, die ersten Schritte nach einem Todesfall und Zeichen für Trauer, die Hilfe braucht",
+      "lessons": [
+        "abschied-und-trauer"
+      ],
+      "evidence": "Schaubild Wegweiser zu vier Hilfen; Werkstatt mit fünf Lagen und vier Stellen; zwei Schreibaufgaben; 4 ZAM-Karten.",
+      "status": "implemented"
+    },
+    {
+      "lb": 6,
+      "competence": "Du verteilst in deiner Familie Aufgaben, holst in einer Krise Hilfe und begleitest einen Menschen am Lebensende",
+      "lessons": [
+        "aufgaben-teilen-entlastung",
+        "krise-und-gewalt",
+        "abschied-und-trauer"
+      ],
+      "evidence": "Die App nennt Anlaufstellen, übt Formulierungen mit erfundenen Personen und stellt keine Diagnose. Familiengespräch, Krisenhilfe, Palliativversorgung und Trauerbegleitung leisten Menschen außerhalb der App.",
       "status": "supported"
     }
   ],
@@ -1003,6 +1079,336 @@
       "id": "gb-entlassung",
       "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/alter/im-krankenhaus/entlassung",
       "title": "gesund.bund.de: Entlassung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-40",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "title": "§ 40 SGB XI: Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-43",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__43.html",
+      "title": "§ 43 SGB XI: Inhalt der Leistung bei vollstationärer Pflege",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb11-43c",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__43c.html",
+      "title": "§ 43c SGB XI: Begrenzung des Eigenanteils an den pflegebedingten Aufwendungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb12-93",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__93.html",
+      "title": "§ 93 SGB XII: Übergang von Ansprüchen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb12-94",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/__94.html",
+      "title": "§ 94 SGB XII: Übergang von Ansprüchen gegen einen nach bürgerlichem Recht Unterhaltspflichtigen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-528",
+      "url": "https://www.gesetze-im-internet.de/bgb/__528.html",
+      "title": "§ 528 BGB: Rückforderung wegen Verarmung des Schenkers",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bgb-529",
+      "url": "https://www.gesetze-im-internet.de/bgb/__529.html",
+      "title": "§ 529 BGB: Ausschluss des Rückforderungsanspruchs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wbvg-3",
+      "url": "https://www.gesetze-im-internet.de/wbvg/__3.html",
+      "title": "§ 3 WBVG: Informationspflichten vor Vertragsschluss",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wbvg-11",
+      "url": "https://www.gesetze-im-internet.de/wbvg/__11.html",
+      "title": "§ 11 WBVG: Kündigung durch den Verbraucher",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-37b",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__37b.html",
+      "title": "§ 37b SGB V: Spezialisierte ambulante Palliativversorgung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sgb5-39a",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__39a.html",
+      "title": "§ 39a SGB V: Stationäre und ambulante Hospizleistungen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pstg-28",
+      "url": "https://www.gesetze-im-internet.de/pstg/__28.html",
+      "title": "§ 28 PStG: Anzeige des Todes",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pstg-29",
+      "url": "https://www.gesetze-im-internet.de/pstg/__29.html",
+      "title": "§ 29 PStG: Anzeige durch Personen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pstg-30",
+      "url": "https://www.gesetze-im-internet.de/pstg/__30.html",
+      "title": "§ 30 PStG: Anzeige durch Einrichtungen und Behörden",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bag-505",
+      "url": "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-505-20/",
+      "title": "Bundesarbeitsgericht, Urteil vom 24. Juni 2021, 5 AZR 505/20: Mindestlohn für entsandte ausländische Betreuungskräfte in Privathaushalten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bverfg-31",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rs20261201_2bvr003121.html",
+      "title": "Bundesverfassungsgericht, Beschluss vom 1. Dezember 2026, 2 BvR 31/21: Einkommensgrenze beim Elternunterhalt",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-sturz",
+      "url": "https://gesund.bund.de/stuerze-aeltere-menschen",
+      "title": "gesund.bund.de: Stürze bei älteren Menschen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-huefte",
+      "url": "https://gesund.bund.de/hueftgelenksnahe-fraktur",
+      "title": "gesund.bund.de: Hüftgelenksnahe Fraktur: Behandlung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-hausnotruf",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
+      "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt: So helfen sie im Notfall – Funktionen, Vorteile, Kosten",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abda-poly",
+      "url": "https://www.abda.de/pharmazeutische-dienstleistungen/polymedikation/",
+      "title": "ABDA: Erweiterte Medikationsberatung bei Polymedikation",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-livein",
+      "url": "https://gesund.bund.de/24-stunden-pflege",
+      "title": "gesund.bund.de: Live-In-Betreuung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-betreuung",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/auslaendische-betreuungskraefte-wie-geht-das-legal-10601",
+      "title": "Verbraucherzentrale: Ausländische Betreuungskräfte - wie geht das legal?",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-betreutes",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/betreutes-wohnen-eine-alternative-fuers-wohnen-im-alter-13905",
+      "title": "Verbraucherzentrale: Betreutes Wohnen - eine Alternative fürs Wohnen im Alter",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vz-elternunterhalt",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-im-heim/elternunterhalt-kinder-zahlen-erst-ab-100000-euro-jahreseinkommen-28892",
+      "title": "Verbraucherzentrale: Elternunterhalt: Kinder zahlen erst ab 100 000 Euro Jahreseinkommen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmg-heim",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/vollstationaere-pflege-im-heim",
+      "title": "Bundesgesundheitsministerium: Vollstationäre Pflege im Heim",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-belastung",
+      "url": "https://gesund.bund.de/belastungen-pflegende-angehoerige",
+      "title": "gesund.bund.de: Überlastung bei pflegenden Angehörigen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pflegen-und-leben",
+      "url": "https://www.pflegen-und-leben.de/",
+      "title": "Pflegen und Leben: Psychologische Online-Beratung für pflegende Angehörige",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zqp-analyse",
+      "url": "https://www.zqp.de/wp-content/uploads/ZQP_Analyse_Gewalt_informelle_Pflege.pdf",
+      "title": "Eggert, S. et al. (2018): Aggression und Gewalt in der informellen Pflege. ZQP-Analyse. DOI 10.71059/KXQL3584",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zqp-schutz",
+      "url": "https://www.zqp.de/thema/schutz-gewalt/",
+      "title": "Stiftung ZQP: Schutz bei Gewaltvorfällen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zqp-demenz-gewalt",
+      "url": "https://www.zqp.de/thema/demenz-gewaltpraevention/",
+      "title": "Stiftung ZQP: Gewaltprävention und Demenz",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmg-sterbende",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/schwerstkranke-und-sterbende",
+      "title": "Bundesgesundheitsministerium: Versorgung für Schwerstkranke und Sterbende",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gba-sapv",
+      "url": "https://www.g-ba.de/themen/veranlasste-leistungen/palliativversorgung/",
+      "title": "Gemeinsamer Bundesausschuss: Spezialisierte ambulante Palliativversorgung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dhpv",
+      "url": "https://www.dhpv.de/themen_palliativecare.html",
+      "title": "Deutscher Hospiz- und PalliativVerband: Palliative Care",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hospiz-wegweiser",
+      "url": "https://www.wegweiser-hospiz-palliativmedizin.de/",
+      "title": "Deutsche Gesellschaft für Palliativmedizin: Wegweiser Hospiz- und Palliativversorgung",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "iqwig-sterben",
+      "url": "https://www.gesundheitsinformation.de/sterben-tod-und-trauer.html",
+      "title": "Gesundheitsinformation.de (IQWiG): Sterben, Tod und Trauer",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "test-todesfall",
+      "url": "https://www.test.de/Checkliste-Was-tun-im-Todesfall-5987995-0/",
+      "title": "Stiftung Warentest: Checkliste: Was nach einem Todesfall zu tun ist",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gb-trauer",
+      "url": "https://gesund.bund.de/mit-trauer-umgehen",
+      "title": "gesund.bund.de: Mit Trauer umgehen",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "clemson-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998238/",
+      "title": "Clemson, L. et al. (2023): Environmental interventions for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2023(3), CD013258. DOI 10.1002/14651858.CD013258.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sherrington-2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/",
+      "title": "Sherrington, C. et al. (2019): Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2019(1), CD012424. DOI 10.1002/14651858.CD012424.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "montero-2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+      "title": "Montero-Odasso, M. et al. (2022): World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing 51(9), afac205. DOI 10.1093/ageing/afac205",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mann-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10035347/",
+      "title": "Mann, N.-K. et al. (2023): Potentially Inadequate Medications in the Elderly: PRISCUS 2.0. Deutsches Ärzteblatt International 120(1–2), 3–10. DOI 10.3238/arztebl.m2022.0377",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cole-2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10565901/",
+      "title": "Cole, J. A. et al. (2023): Interventions to improve the appropriate use of polypharmacy for older people. Cochrane Database of Systematic Reviews 2023(10), CD008165. DOI 10.1002/14651858.CD008165.pub5",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hooper-2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7097739/",
+      "title": "Hooper, L. et al. (2015): Clinical symptoms, signs and tests for identification of impending and current water-loss dehydration in older people. Cochrane Database of Systematic Reviews 2015(4), CD009647. DOI 10.1002/14651858.CD009647.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gaugler-2010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3012012/",
+      "title": "Gaugler, J. E. et al. (2010): Clinically significant changes in burden and depression among dementia caregivers following nursing home admission. BMC Medicine 8, 85. DOI 10.1186/1741-7015-8-85",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suitor-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155448/",
+      "title": "Suitor, J. J. et al. (2014): Caregiving, perceptions of maternal favoritism, and tension among siblings. The Gerontologist 54(4), 580–588. DOI 10.1093/geront/gnt065",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bei-2023",
+      "url": "https://ideas.repec.org/a/eee/socmed/v321y2023ics0277953623001399.html",
+      "title": "Bei, E. et al. (2023): Barriers, facilitators, and motives to provide distance care, and the consequences for distance caregivers: A mixed-methods systematic review. Social Science & Medicine 321, 115782. DOI 10.1016/j.socscimed.2023.115782 (Zusammenfassung bei RePEc)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kraemer-2024",
+      "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.929247.de/diw_sp1214.pdf",
+      "title": "Krämer, M. D. & Bleidorn, W. (2024): The Well-Being Costs of Informal Caregiving. Psychological Science 35(12), 1382–1394. DOI 10.1177/09567976241279203 (angenommene Fassung beim DIW)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "xue-2025",
+      "url": "https://www.iser.essex.ac.uk/research/publications/publication-588481",
+      "title": "Xue, B. et al. (2025): Do mental and physical health trajectories change around transitions into sandwich care? Results from the UK household longitudinal study. Public Health 239, 224–229. DOI 10.1016/j.puhe.2024.12.001 (Zusammenfassung der Universität Essex)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "schmitz-2015",
+      "url": "https://ideas.repec.org/a/eee/jhecon/v42y2015icp174-185.html",
+      "title": "Schmitz, H. & Westphal, M. (2015): Short- and medium-term effects of informal care provision on female caregivers’ health. Journal of Health Economics 42, 174–185. DOI 10.1016/j.jhealeco.2015.03.002 (Zusammenfassung bei RePEc)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "roth-2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3888278/",
+      "title": "Roth, D. L. et al. (2013): Family caregiving and all-cause mortality: findings from a population-based propensity-matched analysis. American Journal of Epidemiology 178(10), 1571–1578. DOI 10.1093/aje/kwt225",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "livingston-2020",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/100938/",
+      "title": "Livingston, G. et al. (2020): Clinical effectiveness of the START (STrAtegies for RelaTives) psychological intervention for family carers and the effects on the cost of care for people with dementia: 6-year follow-up of a randomised controlled trial. The British Journal of Psychiatry 216(1), 35–42. DOI 10.1192/bjp.2019.160 (Zusammenfassung der London School of Economics)",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "maayan-2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11089513/",
+      "title": "Maayan, N. et al. (2014): Respite care for people with dementia and their carers. Cochrane Database of Systematic Reviews 2014(1), CD004396. DOI 10.1002/14651858.CD004396.pub3",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cooper-2009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2769065/",
+      "title": "Cooper, C. et al. (2009): Abuse of people with dementia by family carers: representative cross sectional survey. BMJ 338, b155. DOI 10.1136/bmj.b155",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gomes-2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473359/",
+      "title": "Gomes, B. et al. (2013): Effectiveness and cost-effectiveness of home palliative care services for adults with advanced illness and their caregivers. Cochrane Database of Systematic Reviews 2013(6), CD007760. DOI 10.1002/14651858.CD007760.pub2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "davies-2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407048/",
+      "title": "Davies, N. et al. (2021): Enteral tube feeding for people with severe dementia. Cochrane Database of Systematic Reviews 2021(8), CD013503. DOI 10.1002/14651858.CD013503.pub2",
       "checked": "2026-12-23"
     }
   ]

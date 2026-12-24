@@ -115,6 +115,34 @@ export const ANGABEN = {
 
   /** § 39e SGB V: Übergangspflege after a stay in hospital. */
   uebergangspflege: angabe("zehn Tage", "sgb5-39e"),
+
+  /** § 40 Abs. 4 SGB XI: highest grant for one change to the home. */
+  wohnumfeld: angabe("4 180 €", "sgb11-40"),
+  /** Highest monthly share of the Pflegekasse in the basic tariff of an emergency call system. */
+  hausnotruf: angabe("27 €", "vz-hausnotruf", "2026-04-01"),
+  /** Pharmacy service for people with many medicines (§ 129 Abs. 5e SGB V, as described by the ABDA). */
+  medikationsberatungAb: angabe("fünf", "abda-poly"),
+  medikationsberatungTakt: angabe("alle zwölf Monate", "abda-poly"),
+
+  /** Living with more help: live-in carers, § 43 and § 43c SGB XI, WBVG. */
+  betreuungskraftZeit: angabe("8 Stunden", "gb-livein"),
+  betreuungskraftKosten: angabe("2 800 bis 3 500 €", "vz-betreuung"),
+  heim2: angabe("805 €", "sgb11-43"),
+  heim3: angabe("1 319 €", "sgb11-43"),
+  heim4: angabe("1 855 €", "sgb11-43"),
+  heim5: angabe("2 096 €", "sgb11-43"),
+  heimZuschlag: angabe("15 % im ersten Jahr, 30 % im zweiten, 50 % im dritten und danach 75 %", "sgb11-43c"),
+  heimKuendigung: angabe("am dritten Werktag eines Monats", "wbvg-11"),
+  heimProbezeit: angabe("zwei Wochen", "wbvg-11"),
+
+  /** § 94 Abs. 1a SGB XII and §§ 528, 529 BGB: when children pay or give back. */
+  elternunterhalt: angabe("100 000 €", "sgb12-94"),
+  schenkungFrist: angabe("zehn Jahre", "bgb-529"),
+
+  /** § 3 Abs. 6 and § 4 Abs. 3 PflegeZG: leave to be with a dying relative. */
+  begleitungDauer: angabe("drei Monate", "pflegezg-4"),
+  /** § 28 PStG: last day to report a death. */
+  sterbefallFrist: angabe("am dritten Werktag nach dem Todestag", "pstg-28"),
 } as const satisfies Readonly<Record<string, Angabe>>;
 
 export type AngabeKey = keyof typeof ANGABEN;

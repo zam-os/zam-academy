@@ -1,16 +1,16 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:alternde-eltern",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "title": "Fürsorge für alternde Eltern (ZAM Academy)",
-  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 4: plötzliche Verwirrtheit als Notfall, Veränderungen beobachten, Vergesslichkeit und Depression im Alter abklären, Hören, Sehen und Kontakt, Selbstbestimmung und Schutz, Hilfe anbieten, Reden bei Demenz, Autofahren, Vorsorgevollmacht, Betreuung und Notvertretung, Patientenverfügung, Notfallmappe, Betrug am Telefon, Pflegegrad, Leistungen der Pflegeversicherung, Beruf und Pflege, Krankenhaus und Entlassung. 64 Karten in 16 Atomen.",
+  "description": "Lernpfad für Erwachsene im Weltwissen, Lernbereiche 1 bis 6: plötzliche Verwirrtheit als Notfall, Veränderungen beobachten, Vergesslichkeit und Depression im Alter abklären, Hören, Sehen und Kontakt, Selbstbestimmung und Schutz, Hilfe anbieten, Reden bei Demenz, Autofahren, Vorsorgevollmacht, Betreuung und Notvertretung, Patientenverfügung, Notfallmappe, Betrug am Telefon, Pflegegrad, Leistungen der Pflegeversicherung, Beruf und Pflege, Krankenhaus und Entlassung, Stürze, Medikamente, Trinken und Hitze, Wohnen mit mehr Hilfe, Aufgaben teilen, Krise und Gewalt, Abschied und Trauer. 88 Karten in 22 Atomen.",
   "publisher": "ZAM Academy",
   "published_at": "2026-12-23T12:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/alternde-eltern/",
       "checked": "2026-12-23",
-      "label": "ZAM Academy · Fürsorge für alternde Eltern (LB 1 bis LB 4)"
+      "label": "ZAM Academy · Fürsorge für alternde Eltern (LB 1 bis LB 6)"
     },
     {
       "uri": "https://evkb.de/fileadmin/evkb-content/help/dokumente/2026-01-s3-patientenleitlinie-delir-im-hoeheren-lebensalter.pdf",
@@ -671,6 +671,281 @@
       "uri": "https://ideas.repec.org/a/eee/jhecon/v56y2017icp1-18.html",
       "checked": "2026-12-23",
       "label": "Schmitz, H. & Westphal, M. (2017): Informal care and long-term labor market outcomes. Journal of Health Economics 56, 1–18. DOI 10.1016/j.jhealeco.2017.09.002 (Zusammenfassung bei RePEc)"
+    },
+    {
+      "uri": "https://gesund.bund.de/stuerze-aeltere-menschen",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Stürze bei älteren Menschen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998238/",
+      "checked": "2026-12-23",
+      "label": "Clemson, L. et al. (2023): Environmental interventions for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2023(3), CD013258. DOI 10.1002/14651858.CD013258.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/",
+      "checked": "2026-12-23",
+      "label": "Sherrington, C. et al. (2019): Exercise for preventing falls in older people living in the community. Cochrane Database of Systematic Reviews 2019(1), CD012424. DOI 10.1002/14651858.CD012424.pub2"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+      "checked": "2026-12-23",
+      "label": "Montero-Odasso, M. et al. (2022): World guidelines for falls prevention and management for older adults: a global initiative. Age and Ageing 51(9), afac205. DOI 10.1093/ageing/afac205"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "checked": "2026-12-23",
+      "label": "§ 40 SGB XI: Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Hausnotrufsysteme erklärt: So helfen sie im Notfall – Funktionen, Vorteile, Kosten"
+    },
+    {
+      "uri": "https://gesund.bund.de/hueftgelenksnahe-fraktur",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Hüftgelenksnahe Fraktur: Behandlung"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10035347/",
+      "checked": "2026-12-23",
+      "label": "Mann, N.-K. et al. (2023): Potentially Inadequate Medications in the Elderly: PRISCUS 2.0. Deutsches Ärzteblatt International 120(1–2), 3–10. DOI 10.3238/arztebl.m2022.0377"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10565901/",
+      "checked": "2026-12-23",
+      "label": "Cole, J. A. et al. (2023): Interventions to improve the appropriate use of polypharmacy for older people. Cochrane Database of Systematic Reviews 2023(10), CD008165. DOI 10.1002/14651858.CD008165.pub5"
+    },
+    {
+      "uri": "https://www.abda.de/pharmazeutische-dienstleistungen/polymedikation/",
+      "checked": "2026-12-23",
+      "label": "ABDA: Erweiterte Medikationsberatung bei Polymedikation"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7097739/",
+      "checked": "2026-12-23",
+      "label": "Hooper, L. et al. (2015): Clinical symptoms, signs and tests for identification of impending and current water-loss dehydration in older people. Cochrane Database of Systematic Reviews 2015(4), CD009647. DOI 10.1002/14651858.CD009647.pub2"
+    },
+    {
+      "uri": "https://gesund.bund.de/24-stunden-pflege",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Live-In-Betreuung"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/auslaendische-betreuungskraefte-wie-geht-das-legal-10601",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Ausländische Betreuungskräfte - wie geht das legal?"
+    },
+    {
+      "uri": "https://www.bundesarbeitsgericht.de/entscheidung/5-azr-505-20/",
+      "checked": "2026-12-23",
+      "label": "Bundesarbeitsgericht, Urteil vom 24. Juni 2021, 5 AZR 505/20: Mindestlohn für entsandte ausländische Betreuungskräfte in Privathaushalten"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/betreutes-wohnen-eine-alternative-fuers-wohnen-im-alter-13905",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Betreutes Wohnen - eine Alternative fürs Wohnen im Alter"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__43.html",
+      "checked": "2026-12-23",
+      "label": "§ 43 SGB XI: Inhalt der Leistung bei vollstationärer Pflege"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_11/__43c.html",
+      "checked": "2026-12-23",
+      "label": "§ 43c SGB XI: Begrenzung des Eigenanteils an den pflegebedingten Aufwendungen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/wbvg/__3.html",
+      "checked": "2026-12-23",
+      "label": "§ 3 WBVG: Informationspflichten vor Vertragsschluss"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/wbvg/__11.html",
+      "checked": "2026-12-23",
+      "label": "§ 11 WBVG: Kündigung durch den Verbraucher"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/vollstationaere-pflege-im-heim",
+      "checked": "2026-12-23",
+      "label": "Bundesgesundheitsministerium: Vollstationäre Pflege im Heim"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_12/__94.html",
+      "checked": "2026-12-23",
+      "label": "§ 94 SGB XII: Übergang von Ansprüchen gegen einen nach bürgerlichem Recht Unterhaltspflichtigen"
+    },
+    {
+      "uri": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rs20261201_2bvr003121.html",
+      "checked": "2026-12-23",
+      "label": "Bundesverfassungsgericht, Beschluss vom 1. Dezember 2026, 2 BvR 31/21: Einkommensgrenze beim Elternunterhalt"
+    },
+    {
+      "uri": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-im-heim/elternunterhalt-kinder-zahlen-erst-ab-100000-euro-jahreseinkommen-28892",
+      "checked": "2026-12-23",
+      "label": "Verbraucherzentrale: Elternunterhalt: Kinder zahlen erst ab 100 000 Euro Jahreseinkommen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__528.html",
+      "checked": "2026-12-23",
+      "label": "§ 528 BGB: Rückforderung wegen Verarmung des Schenkers"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__529.html",
+      "checked": "2026-12-23",
+      "label": "§ 529 BGB: Ausschluss des Rückforderungsanspruchs"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_12/__93.html",
+      "checked": "2026-12-23",
+      "label": "§ 93 SGB XII: Übergang von Ansprüchen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3012012/",
+      "checked": "2026-12-23",
+      "label": "Gaugler, J. E. et al. (2010): Clinically significant changes in burden and depression among dementia caregivers following nursing home admission. BMC Medicine 8, 85. DOI 10.1186/1741-7015-8-85"
+    },
+    {
+      "uri": "https://gesund.bund.de/belastungen-pflegende-angehoerige",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Überlastung bei pflegenden Angehörigen"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4155448/",
+      "checked": "2026-12-23",
+      "label": "Suitor, J. J. et al. (2014): Caregiving, perceptions of maternal favoritism, and tension among siblings. The Gerontologist 54(4), 580–588. DOI 10.1093/geront/gnt065"
+    },
+    {
+      "uri": "https://ideas.repec.org/a/eee/socmed/v321y2023ics0277953623001399.html",
+      "checked": "2026-12-23",
+      "label": "Bei, E. et al. (2023): Barriers, facilitators, and motives to provide distance care, and the consequences for distance caregivers: A mixed-methods systematic review. Social Science & Medicine 321, 115782. DOI 10.1016/j.socscimed.2023.115782 (Zusammenfassung bei RePEc)"
+    },
+    {
+      "uri": "https://www.diw.de/documents/publikationen/73/diw_01.c.929247.de/diw_sp1214.pdf",
+      "checked": "2026-12-23",
+      "label": "Krämer, M. D. & Bleidorn, W. (2024): The Well-Being Costs of Informal Caregiving. Psychological Science 35(12), 1382–1394. DOI 10.1177/09567976241279203 (angenommene Fassung beim DIW)"
+    },
+    {
+      "uri": "https://www.iser.essex.ac.uk/research/publications/publication-588481",
+      "checked": "2026-12-23",
+      "label": "Xue, B. et al. (2025): Do mental and physical health trajectories change around transitions into sandwich care? Results from the UK household longitudinal study. Public Health 239, 224–229. DOI 10.1016/j.puhe.2024.12.001 (Zusammenfassung der Universität Essex)"
+    },
+    {
+      "uri": "https://ideas.repec.org/a/eee/jhecon/v42y2015icp174-185.html",
+      "checked": "2026-12-23",
+      "label": "Schmitz, H. & Westphal, M. (2015): Short- and medium-term effects of informal care provision on female caregivers’ health. Journal of Health Economics 42, 174–185. DOI 10.1016/j.jhealeco.2015.03.002 (Zusammenfassung bei RePEc)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3888278/",
+      "checked": "2026-12-23",
+      "label": "Roth, D. L. et al. (2013): Family caregiving and all-cause mortality: findings from a population-based propensity-matched analysis. American Journal of Epidemiology 178(10), 1571–1578. DOI 10.1093/aje/kwt225"
+    },
+    {
+      "uri": "https://researchonline.lse.ac.uk/id/eprint/100938/",
+      "checked": "2026-12-23",
+      "label": "Livingston, G. et al. (2020): Clinical effectiveness of the START (STrAtegies for RelaTives) psychological intervention for family carers and the effects on the cost of care for people with dementia: 6-year follow-up of a randomised controlled trial. The British Journal of Psychiatry 216(1), 35–42. DOI 10.1192/bjp.2019.160 (Zusammenfassung der London School of Economics)"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11089513/",
+      "checked": "2026-12-23",
+      "label": "Maayan, N. et al. (2014): Respite care for people with dementia and their carers. Cochrane Database of Systematic Reviews 2014(1), CD004396. DOI 10.1002/14651858.CD004396.pub3"
+    },
+    {
+      "uri": "https://www.pflegen-und-leben.de/",
+      "checked": "2026-12-23",
+      "label": "Pflegen und Leben: Psychologische Online-Beratung für pflegende Angehörige"
+    },
+    {
+      "uri": "https://www.zqp.de/wp-content/uploads/ZQP_Analyse_Gewalt_informelle_Pflege.pdf",
+      "checked": "2026-12-23",
+      "label": "Eggert, S. et al. (2018): Aggression und Gewalt in der informellen Pflege. ZQP-Analyse. DOI 10.71059/KXQL3584"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2769065/",
+      "checked": "2026-12-23",
+      "label": "Cooper, C. et al. (2009): Abuse of people with dementia by family carers: representative cross sectional survey. BMJ 338, b155. DOI 10.1136/bmj.b155"
+    },
+    {
+      "uri": "https://www.zqp.de/thema/demenz-gewaltpraevention/",
+      "checked": "2026-12-23",
+      "label": "Stiftung ZQP: Gewaltprävention und Demenz"
+    },
+    {
+      "uri": "https://www.zqp.de/thema/schutz-gewalt/",
+      "checked": "2026-12-23",
+      "label": "Stiftung ZQP: Schutz bei Gewaltvorfällen"
+    },
+    {
+      "uri": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/leistungen-der-pflegeversicherung/schwerstkranke-und-sterbende",
+      "checked": "2026-12-23",
+      "label": "Bundesgesundheitsministerium: Versorgung für Schwerstkranke und Sterbende"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/sterben-tod-und-trauer.html",
+      "checked": "2026-12-23",
+      "label": "Gesundheitsinformation.de (IQWiG): Sterben, Tod und Trauer"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473359/",
+      "checked": "2026-12-23",
+      "label": "Gomes, B. et al. (2013): Effectiveness and cost-effectiveness of home palliative care services for adults with advanced illness and their caregivers. Cochrane Database of Systematic Reviews 2013(6), CD007760. DOI 10.1002/14651858.CD007760.pub2"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__37b.html",
+      "checked": "2026-12-23",
+      "label": "§ 37b SGB V: Spezialisierte ambulante Palliativversorgung"
+    },
+    {
+      "uri": "https://www.g-ba.de/themen/veranlasste-leistungen/palliativversorgung/",
+      "checked": "2026-12-23",
+      "label": "Gemeinsamer Bundesausschuss: Spezialisierte ambulante Palliativversorgung"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/sgb_5/__39a.html",
+      "checked": "2026-12-23",
+      "label": "§ 39a SGB V: Stationäre und ambulante Hospizleistungen"
+    },
+    {
+      "uri": "https://www.dhpv.de/themen_palliativecare.html",
+      "checked": "2026-12-23",
+      "label": "Deutscher Hospiz- und PalliativVerband: Palliative Care"
+    },
+    {
+      "uri": "https://www.wegweiser-hospiz-palliativmedizin.de/",
+      "checked": "2026-12-23",
+      "label": "Deutsche Gesellschaft für Palliativmedizin: Wegweiser Hospiz- und Palliativversorgung"
+    },
+    {
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407048/",
+      "checked": "2026-12-23",
+      "label": "Davies, N. et al. (2021): Enteral tube feeding for people with severe dementia. Cochrane Database of Systematic Reviews 2021(8), CD013503. DOI 10.1002/14651858.CD013503.pub2"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pstg/__28.html",
+      "checked": "2026-12-23",
+      "label": "§ 28 PStG: Anzeige des Todes"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pstg/__29.html",
+      "checked": "2026-12-23",
+      "label": "§ 29 PStG: Anzeige durch Personen"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/pstg/__30.html",
+      "checked": "2026-12-23",
+      "label": "§ 30 PStG: Anzeige durch Einrichtungen und Behörden"
+    },
+    {
+      "uri": "https://www.test.de/Checkliste-Was-tun-im-Todesfall-5987995-0/",
+      "checked": "2026-12-23",
+      "label": "Stiftung Warentest: Checkliste: Was nach einem Todesfall zu tun ist"
+    },
+    {
+      "uri": "https://gesund.bund.de/mit-trauer-umgehen",
+      "checked": "2026-12-23",
+      "label": "gesund.bund.de: Mit Trauer umgehen"
     }
   ],
   "atoms": [
@@ -2779,6 +3054,820 @@
             {
               "text": "Den alten Plan weiter benutzen, weil der Vater ihn gut kennt.",
               "reason": "Die Klinik hatte Gründe für die Änderungen. Klär sie mit der Praxis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF334MWFTBB0RW8ZV2FE",
+      "atom_uri": "urn:zam:atom:01MAJHHF334MWFTBB0RW8ZV2FE",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-sturz-und-wohnung",
+      "title": "Stürzen vorbeugen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=sturz-und-wohnung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RR8AH4T6W1RK2PY9M",
+          "rationale": "Über Änderungen in der Wohnung entscheidet, wer dort wohnt."
+        },
+        {
+          "atom_id": "01MAJCAT4R2MKEAVKX65GXD3GT",
+          "rationale": "Nach einem Nein braucht es ein zweites Angebot und keinen Druck."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Zu Hause sicher und selbstbestimmt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF33JC9FKMPDW70BG7AD",
+          "slug": "ae-hausbesuch-wem-nuetzt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wem hilft ein Rundgang gegen Stolperfallen nachweislich am meisten?",
+          "concept": "Menschen, die schon gestürzt sind oder im Alltag Hilfe brauchen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=sturz-und-wohnung",
+          "materiality": "material",
+          "sample_solution": "Bei Menschen, die nicht nach ihrem Risiko ausgewählt waren, fand sich in Studien kein Rückgang der Stürze. Bewegung lohnt sich dagegen für alle.",
+          "choice_distractors": [
+            {
+              "text": "Menschen, die in großen Wohnungen mit vielen Teppichen leben.",
+              "reason": "Entscheidend war in den Studien das Risiko der Person, nicht die Wohnung."
+            },
+            {
+              "text": "Menschen, die noch nie gestürzt sind und es auch nicht fürchten.",
+              "reason": "Gerade für Menschen ohne erhöhtes Risiko ist kein Nutzen belegt."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen, die schon gestürzt sind oder im Alltag Hilfe brauchen.",
+              "Allen alten Menschen gleich, auch ohne Sturz und Hilfebedarf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33A6AXRSCFGA9JGA7Y",
+          "slug": "ae-stolperstelle-nein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Deine Mutter will den Teppich behalten, über den sie gestolpert ist. Was tust du?",
+          "concept": "Eine andere Lösung suchen, der sie zustimmen kann.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=sturz-und-wohnung",
+          "materiality": "material",
+          "sample_solution": "Vielleicht darf der Teppich an die Wand oder in ein anderes Zimmer. Es ist ihre Wohnung, also entscheidet sie.",
+          "choice_distractors": [
+            {
+              "text": "Das Thema fallen lassen, denn sie hat Nein gesagt.",
+              "reason": "Das Nein zu achten ist richtig, die Gefahr bleibt aber auf ihrem Weg."
+            },
+            {
+              "text": "Ihr erklären, dass sie sonst ins Heim ziehen muss.",
+              "reason": "Eine Drohung macht Angst und beendet das Gespräch."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine andere Lösung suchen, der sie zustimmen kann.",
+              "Den Teppich wegbringen, wenn sie beim Arzt ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF336JPDSYXWJCRQR7RM",
+          "slug": "ae-wege-zuerst",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wo suchst du in der Wohnung deiner Eltern zuerst nach Stolperstellen?",
+          "concept": "Auf den Wegen, die sie jeden Tag und jede Nacht gehen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=sturz-und-wohnung",
+          "materiality": "material",
+          "sample_solution": "Zum Beispiel vom Bett zur Toilette. Räume, in die niemand mehr geht, können warten.",
+          "choice_distractors": [
+            {
+              "text": "Im Keller und auf dem Dachboden, wo die Treppen steil sind.",
+              "reason": "Das zählt nur, wenn deine Eltern dort wirklich hingehen."
+            },
+            {
+              "text": "Im Wohnzimmer, weil dort die meisten Möbel stehen.",
+              "reason": "Möbel allein sind keine Gefahr. Es kommt auf den Weg an."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33B56385Q43JZQRW1M",
+          "slug": "ae-huefte-nach-sturz",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Nach einem Sturz ist ein Bein verkürzt und nach außen gedreht. Was vermutest du, und was tust du?",
+          "concept": "Einen Bruch an der Hüfte: 112 rufen und die Person liegen lassen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=sturz-und-wohnung",
+          "materiality": "material",
+          "sample_solution": "Deck sie zu und bleib da. Auch starke Schmerzen in Hüfte oder Leiste und ein Bein, das niemand belasten kann, sprechen dafür.",
+          "choice_distractors": [
+            {
+              "text": "Eine Zerrung: vorsichtig hochhelfen und ein paar Schritte versuchen.",
+              "reason": "Beim Aufstehen kann sich ein Bruch verschieben."
+            },
+            {
+              "text": "Eine Prellung: kühlen, abwarten und morgen die Praxis anrufen.",
+              "reason": "Ein Bruch an der Hüfte muss sofort in die Klinik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF33QC1PT9SK0W522D40",
+      "atom_uri": "urn:zam:atom:01MAJHHF33QC1PT9SK0W522D40",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-medikamente-trinken-hitze",
+      "title": "Medikamente, Trinken und Hitze",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE3HBYE8A3MZ4AK69VN",
+          "rationale": "Der Medikationsplan ist schon da und wird hier mit den Packungen verglichen."
+        },
+        {
+          "atom_id": "01MAJ77TE356S8DVF9B6KK8H26",
+          "rationale": "Plötzliche Verwirrtheit an einem Hitzetag ist ein Notfall."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Zu Hause sicher und selbstbestimmt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF331W2S4PZDSHQD9R18",
+          "slug": "ae-packung-nicht-im-plan",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Im Schrank deines Vaters liegt ein Mittel, das nicht auf dem Medikationsplan steht. Was tust du?",
+          "concept": "Mitnehmen und in der Praxis oder Apotheke nachfragen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
+          "materiality": "material",
+          "sample_solution": "Auch Mittel ohne Rezept gehören auf den Plan. Vielleicht fehlt dort etwas, das er wirklich braucht.",
+          "choice_distractors": [
+            {
+              "text": "Selbst in den Plan eintragen, damit er wieder stimmt.",
+              "reason": "So merkt niemand, ob das Mittel zu den anderen passt."
+            },
+            {
+              "text": "Zurücklegen und beim nächsten Besuch wieder nachsehen.",
+              "reason": "Bis dahin kann es mit anderen Mitteln zusammenwirken."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mitnehmen und in der Praxis oder Apotheke nachfragen.",
+              "Entsorgen, denn es gehört offenbar nicht mehr dazu."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF336KFA8NP81XBZJXA6",
+          "slug": "ae-trinken-menge-zaehlt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Es ist sehr heiß. Woran erkennst du am ehesten, ob deine Mutter genug trinkt?",
+          "concept": "An der Menge, die sie über den Tag getrunken hat.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
+          "materiality": "material",
+          "sample_solution": "Eine Kanne, die abends leer sein soll, macht die Menge sichtbar. Einzelne Zeichen am Körper täuschen leicht.",
+          "choice_distractors": [
+            {
+              "text": "An der Farbe des Urins am Morgen und am Abend.",
+              "reason": "Als einzelnes Zeichen ist sie im Alter nicht verlässlich."
+            },
+            {
+              "text": "Am trockenen Mund, wenn sie länger mit dir redet.",
+              "reason": "Ein trockener Mund kann auch von Medikamenten kommen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An der Menge, die sie über den Tag getrunken hat.",
+              "Am Durst, denn der meldet sich auch im Alter sicher."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33BN5FVE8F10Y8TTFG",
+          "slug": "ae-trinkmenge-herzschwaeche",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Deine Tante hat eine Herzschwäche. Wer legt fest, wie viel sie an heißen Tagen trinkt?",
+          "concept": "Die ärztliche Praxis, am besten schon vor dem Sommer.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
+          "materiality": "material",
+          "sample_solution": "Bei Herz- oder Nierenschwäche kann zu viel schaden. Ein eigener Trinkplan gibt allen Sicherheit.",
+          "choice_distractors": [
+            {
+              "text": "Der Durst, denn der Körper holt sich von selbst genug.",
+              "reason": "Das Durstgefühl lässt im Alter oft nach und kennt keine Grenze bei Herzschwäche."
+            },
+            {
+              "text": "Die Familie, nach dem Richtwert für gesunde Menschen.",
+              "reason": "Dieser Richtwert kann bei Herzschwäche zu hoch sein."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33SJW6XY657NG4TT84",
+          "slug": "ae-schwindel-neues-mittel",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Seit einem neuen Medikament ist dein Vater müde und beim Aufstehen schwindlig. Was tust du?",
+          "concept": "Die Praxis anrufen und bis dahin nichts eigenmächtig absetzen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
+          "materiality": "material",
+          "sample_solution": "Sag, seit wann es so ist und was neu dazugekommen ist. Müdigkeit und Schwindel können auch zu Stürzen führen.",
+          "choice_distractors": [
+            {
+              "text": "Das neue Mittel weglassen, bis der nächste Termin ansteht.",
+              "reason": "Manche Mittel plötzlich wegzulassen ist gefährlich."
+            },
+            {
+              "text": "Die Tablette halbieren und schauen, ob der Schwindel nachlässt.",
+              "reason": "Die Dosis ändert nur die Praxis, und nicht jede Tablette darf geteilt werden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF339PESRAZEKYF41FAV",
+      "atom_uri": "urn:zam:atom:01MAJHHF339PESRAZEKYF41FAV",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-wohnen-wenn-es-nicht-mehr-geht",
+      "title": "Wenn es zu Hause nicht mehr geht",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=wohnen-wenn-es-nicht-mehr-geht",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RXAMND6BGGE2WKXTA",
+          "rationale": "Zuerst prüft ihr, ob weitere Bausteine zu Hause reichen."
+        },
+        {
+          "atom_id": "01MAJCAT4RR8AH4T6W1RK2PY9M",
+          "rationale": "Auch beim Wohnen zählt, was deine Eltern wollen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-5",
+          "topic_title": "Zu Hause sicher und selbstbestimmt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF33RRC2CQTWX0PC3PBT",
+          "slug": "ae-betreuungskraft-grenzen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Kann eine einzelne Betreuungskraft im Haushalt Tag und Nacht für deine Eltern da sein?",
+          "concept": "Nein, sie braucht Pausen, freie Tage und eine Vertretung.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=wohnen-wenn-es-nicht-mehr-geht",
+          "materiality": "material",
+          "sample_solution": "Auch Bereitschaft in der Nacht ist Arbeitszeit und wird bezahlt. Plant deshalb, wer sonst da ist.",
+          "choice_distractors": [
+            {
+              "text": "Ja, wenn eine Firma aus dem Ausland sie geschickt hat.",
+              "reason": "Die deutschen Regeln zur Arbeitszeit gelten auch dann."
+            },
+            {
+              "text": "Nein, denn sie darf nachts nicht im Haushalt schlafen.",
+              "reason": "Sie wohnt meist mit im Haushalt. Dienst hat sie deshalb nicht die ganze Zeit."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein, sie braucht Pausen, freie Tage und eine Vertretung.",
+              "Ja, wenn sie im Haus ein eigenes Zimmer bekommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33RY9D10VXX7HXVVG9",
+          "slug": "ae-betreutes-wohnen-vertrag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was sagt der Name „Betreutes Wohnen“ über die Leistungen aus?",
+          "concept": "Wenig: Er ist nicht geschützt, es zählt der Vertrag.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=wohnen-wenn-es-nicht-mehr-geht",
+          "materiality": "material",
+          "sample_solution": "Fragt, was in der Pauschale steckt, was extra kostet und wer nachts auf einen Notruf reagiert.",
+          "choice_distractors": [
+            {
+              "text": "Viel: Nur geprüfte Pflegeheime dürfen ihn benutzen.",
+              "reason": "Der Name ist frei. Ein Pflegeheim ist damit nicht gemeint."
+            },
+            {
+              "text": "Wenig: Gemeint ist jede Pflege durch die eigene Familie.",
+              "reason": "Gemeint sind Wohnungen mit Ansprechperson und Diensten."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenig: Er ist nicht geschützt, es zählt der Vertrag.",
+              "Viel: Er sichert Pflege zu, auch mitten in der Nacht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33BZ4RTP7M4397EEAK",
+          "slug": "ae-elternunterhalt-grenze",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Die Rente deiner Mutter reicht nicht für das Pflegeheim. Wann fordert das Sozialamt von dir Unterhalt?",
+          "concept": "Erst ab einem sehr hohen eigenen Einkommen im Jahr.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=wohnen-wenn-es-nicht-mehr-geht",
+          "materiality": "material",
+          "sample_solution": "Die Grenze steht im Sozialhilferecht und gilt für jedes Kind einzeln. Große Geschenke sind eine andere Frage, dazu lasst ihr euch beraten.",
+          "choice_distractors": [
+            {
+              "text": "Sobald das Ersparte deiner Mutter ganz aufgebraucht ist.",
+              "reason": "Dann hilft das Sozialamt. Von Kindern fordert es nur bei hohem Einkommen etwas."
+            },
+            {
+              "text": "Immer dann, wenn du das einzige Kind deiner Mutter bist.",
+              "reason": "Wie viele Kinder es gibt, spielt für die Grenze keine Rolle."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33HBXX575RZS2M2BS4",
+          "slug": "ae-wohnfrage-beginn",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Zu Hause geht es so nicht weiter. Was klärt ihr, bevor ihr Angebote vergleicht?",
+          "concept": "Was genau fehlt und was deinen Eltern wichtig ist.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=wohnen-wenn-es-nicht-mehr-geht",
+          "materiality": "material",
+          "sample_solution": "Vielleicht schließen Tagespflege oder ein Pflegedienst die Lücke. Eine Pflegeberatung hilft kostenlos beim Vergleichen.",
+          "choice_distractors": [
+            {
+              "text": "Welches Heim am schnellsten ein Zimmer frei hat.",
+              "reason": "Vielleicht braucht es gar kein Heim. Zuerst zählt der Bedarf."
+            },
+            {
+              "text": "Welches der Kinder am meisten Geld geben kann.",
+              "reason": "Wer zahlt, klärt ihr später. Zuerst zählen Bedarf und Wünsche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF330HE0H3DY0J2Z4K7J",
+      "atom_uri": "urn:zam:atom:01MAJHHF330HE0H3DY0J2Z4K7J",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-aufgaben-teilen-entlastung",
+      "title": "Aufgaben teilen und Entlastung holen",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=aufgaben-teilen-entlastung",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJCAT4RXAMND6BGGE2WKXTA",
+          "rationale": "Wer die Bausteine kennt, kann Aufgaben an Dienste abgeben."
+        },
+        {
+          "atom_id": "01MAJCAT4RXSZ53K24RHJC1M61",
+          "rationale": "Beruf und Pflege konkurrieren um dieselben Stunden der Woche."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Eigene Grenzen, Krise und Abschied"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF33FB6CVXZT5AAX9FC9",
+          "slug": "ae-ganze-aufgabe-abgeben",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Deine Schwester wohnt weit weg und will helfen. Welche Bitte entlastet dich am meisten?",
+          "concept": "„Übernimm bitte alle Rechnungen für Papa.“",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=aufgaben-teilen-entlastung",
+          "materiality": "material",
+          "sample_solution": "Wer eine ganze Aufgabe abgibt, muss auch nicht mehr daran denken. Für Rechnungen braucht deine Schwester eine Vollmacht.",
+          "choice_distractors": [
+            {
+              "text": "„Komm bitte öfter zu Besuch, wenn es passt.“",
+              "reason": "Ein Besuch tut gut, nimmt dir aber keine Aufgabe ab."
+            },
+            {
+              "text": "„Frag mich bitte ab und zu, wie es so läuft.“",
+              "reason": "Nachfragen ist lieb. Die Arbeit bleibt bei dir."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„Übernimm bitte alle Rechnungen für Papa.“",
+              "„Melde dich bitte, falls dir etwas einfällt.“"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33HVZYXCMYKV5A8E6D",
+          "slug": "ae-ueberlastung-ansprechen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Du pflegst deine Mutter, schläfst seit Längerem schlecht und bist oft gereizt. Was ist ein guter nächster Schritt?",
+          "concept": "In der Hausarztpraxis davon erzählen und die Pflege erwähnen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=aufgaben-teilen-entlastung",
+          "materiality": "material",
+          "sample_solution": "Es kann Überlastung sein oder eine Krankheit. Die Praxis kann beides einordnen und kennt Hilfen in der Nähe.",
+          "choice_distractors": [
+            {
+              "text": "Ein Schlafmittel aus dem Schrank deiner Mutter ausprobieren.",
+              "reason": "Medikamente anderer Menschen können dir schaden und lösen das Problem nicht."
+            },
+            {
+              "text": "Nichts sagen, damit niemand schlecht über euch denkt.",
+              "reason": "Schweigen verlängert die Belastung und macht einsam."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Hausarztpraxis davon erzählen und die Pflege erwähnen.",
+              "Durchhalten, denn Erschöpfung gehört zur Pflege einfach dazu."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF336JWMHX38X59E7MGS",
+          "slug": "ae-aus-der-ferne-helfen",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Was kannst du für deine Eltern übernehmen, wenn du weit weg wohnst?",
+          "concept": "Papiere, Termine und feste Anrufe.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=aufgaben-teilen-entlastung",
+          "materiality": "material",
+          "sample_solution": "Dazu kommt die Vertretung im Urlaub. Für Rechnungen und Anträge brauchst du eine Vollmacht.",
+          "choice_distractors": [
+            {
+              "text": "Einkaufen, Kochen und Waschen.",
+              "reason": "Dafür muss jemand vor Ort sein."
+            },
+            {
+              "text": "Nichts, solange du nicht umziehst.",
+              "reason": "Vieles lässt sich am Telefon und online erledigen."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33JZRSJKSDGBK6X2Y9",
+          "slug": "ae-unsichtbares-aufschreiben",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Warum schreibt ihr alle Aufgaben rund um deine Eltern auf, auch das Drandenken?",
+          "concept": "Weil sich nur verteilen lässt, was alle sehen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=aufgaben-teilen-entlastung",
+          "materiality": "material",
+          "sample_solution": "Zum Unsichtbaren gehören Termine, Rezepte, Anträge und die Suche nach Ersatz. Danach bekommt jede Aufgabe einen Namen.",
+          "choice_distractors": [
+            {
+              "text": "Weil die Pflegekasse eine solche Liste verlangt.",
+              "reason": "Die Liste ist für euch und nicht für die Kasse."
+            },
+            {
+              "text": "Damit klar wird, wer am wenigsten getan hat.",
+              "reason": "Das führt zu Streit. Es geht darum, wer was übernimmt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF33NFY8CKSWSMNWXEM6",
+      "atom_uri": "urn:zam:atom:01MAJHHF33NFY8CKSWSMNWXEM6",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-krise-und-gewalt",
+      "title": "Handeln, bevor es kippt",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=krise-und-gewalt",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJHHF330HE0H3DY0J2Z4K7J",
+          "rationale": "Wer Aufgaben abgibt, gerät seltener an den Punkt, an dem es kippt."
+        },
+        {
+          "atom_id": "01MAJCAT4R86QM57N8NZ7Z34XZ",
+          "rationale": "Hinter Abwehr steckt oft ein Gefühl, auf das du antworten kannst."
+        },
+        {
+          "atom_id": "01MAJ77TE30HQ9QBABHFZNMYG7",
+          "rationale": "Dass Lebensmüdigkeit ernst zu nehmen ist, weißt du schon von dort."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Eigene Grenzen, Krise und Abschied"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF333D9MQJQPW8SCQ7BC",
+          "slug": "ae-wut-beim-pflegen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Beim Waschen merkst du, dass du die Beherrschung verlierst. Deine Mutter sitzt sicher. Was tust du zuerst?",
+          "concept": "Aufhören und kurz aus dem Zimmer gehen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=krise-und-gewalt",
+          "materiality": "material",
+          "sample_solution": "Atme langsam. Das Waschen kann warten. Danach sprichst du mit jemandem und holst dir Hilfe für diese Aufgabe.",
+          "choice_distractors": [
+            {
+              "text": "Laut sagen, dass sie endlich stillhalten soll.",
+              "reason": "Schimpfen macht Angst, und die Abwehr wird meist stärker."
+            },
+            {
+              "text": "Fertig waschen und dich danach entschuldigen.",
+              "reason": "Bis dahin kann schon etwas passiert sein."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aufhören und kurz aus dem Zimmer gehen.",
+              "Schneller machen, damit es bald vorbei ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33Q31QF72MRBCQFYBP",
+          "slug": "ae-abwehr-beim-waschen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 3,
+          "question": "Dein Vater hat eine Demenz und schlägt beim Waschen nach deiner Hand. Was hilft eher?",
+          "concept": "Abstand nehmen und es später neu versuchen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=krise-und-gewalt",
+          "materiality": "material",
+          "sample_solution": "Dahinter stecken oft Schmerzen, Angst oder eine Berührung ohne Ankündigung. Notier, wann es passiert.",
+          "choice_distractors": [
+            {
+              "text": "Ihm erklären, dass er sich dafür schämen sollte.",
+              "reason": "Er meint es meist nicht böse. Scham macht es schlimmer."
+            },
+            {
+              "text": "Eine zweite Person holen, die ihn festhält.",
+              "reason": "Festhalten macht Angst und kann verletzen."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Abstand nehmen und es später neu versuchen.",
+              "Seine Hände festhalten und zügig weitermachen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33TBZ42SB1EQ4YKYJ3",
+          "slug": "ae-akute-suizidgefahr",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Jemand sagt dir, nicht mehr leben zu wollen, und du hältst die Gefahr für akut. Was tust du?",
+          "concept": "112 rufen und die Person nicht allein lassen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=krise-und-gewalt",
+          "materiality": "material",
+          "sample_solution": "Am Telefon bleibst du im Gespräch und holst über ein zweites Telefon Hilfe. Auch wenn du unsicher bist, ist der Notruf richtig.",
+          "choice_distractors": [
+            {
+              "text": "Versprechen, dass du es niemandem erzählst.",
+              "reason": "Dieses Versprechen kann Hilfe verhindern. Hol andere dazu."
+            },
+            {
+              "text": "Für nächste Woche einen Termin ausmachen.",
+              "reason": "Bei akuter Gefahr braucht es sofort Hilfe."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33XE8D006ATV3RKF21",
+          "slug": "ae-verdacht-auf-gewalt",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Du vermutest, dass jemand deiner Mutter etwas antut. Akute Gefahr siehst du nicht. Womit fängst du an?",
+          "concept": "Mit ihr allein und in Ruhe sprechen.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=krise-und-gewalt",
+          "materiality": "material",
+          "sample_solution": "Schreib auf, was dir auffällt, und hol dir Rat, etwa bei einem Krisentelefon. Bei akuter Gefahr rufst du 110 oder 112.",
+          "choice_distractors": [
+            {
+              "text": "Die verdächtige Person vor ihr anklagen.",
+              "reason": "Das kann deine Mutter zusätzlich in Gefahr bringen."
+            },
+            {
+              "text": "Abwarten, bis es einen Beweis gibt.",
+              "reason": "Hinweise reichen, um dir Rat zu holen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MAJHHF33NRXWJ920P0CFTS69",
+      "atom_uri": "urn:zam:atom:01MAJHHF33NRXWJ920P0CFTS69",
+      "namespace": "zam-academy-alternde-eltern",
+      "slug": "ae-abschied-und-trauer",
+      "title": "Abschied und Trauer",
+      "domain": "lebensfuehrung/alternde-eltern",
+      "reduction": "conceptual",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=abschied-und-trauer",
+      "prerequisites": [
+        {
+          "atom_id": "01MAJ77TE3RG3BMQQ598VA59S9",
+          "rationale": "Die Wünsche für die letzte Zeit sind dann schon besprochen."
+        },
+        {
+          "atom_id": "01MAJHHF33NFY8CKSWSMNWXEM6",
+          "rationale": "Gedanken, selbst nicht mehr leben zu wollen, brauchen sofort Hilfe."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "alternde-eltern",
+          "topic_code": "etappe-6",
+          "topic_title": "Eigene Grenzen, Krise und Abschied"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MAJHHF33NEMT08FPP9MRTVTM",
+          "slug": "ae-palliativ-bedeutung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was heißt palliativ?",
+          "concept": "Beschwerden lindern, wenn Heilung nicht mehr möglich ist.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=abschied-und-trauer",
+          "materiality": "material",
+          "sample_solution": "Schmerzen, Atemnot und Angst werden behandelt, zu Hause, im Heim, im Krankenhaus oder im Hospiz. Damit kann man früh beginnen.",
+          "choice_distractors": [
+            {
+              "text": "Das Leben verlängern, egal wie sehr jemand darunter leidet.",
+              "reason": "Im Vordergrund steht, wie gut es jemandem geht."
+            },
+            {
+              "text": "Die letzten Stunden in einem Krankenhaus überwachen.",
+              "reason": "Palliative Hilfe beginnt früher und geht auch zu Hause."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beschwerden lindern, wenn Heilung nicht mehr möglich ist.",
+              "Alle Behandlungen beenden, sobald jemand unheilbar krank ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF334FXS1CHJ7DWMEYH2",
+          "slug": "ae-hospizdienst-aufgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was tun die Ehrenamtlichen eines ambulanten Hospizdienstes?",
+          "concept": "Sie sind da, hören zu und schenken Angehörigen Zeit.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=abschied-und-trauer",
+          "materiality": "material",
+          "sample_solution": "Sie kommen auch ins Pflegeheim und ins Krankenhaus. In der Regel kostet das nichts.",
+          "choice_distractors": [
+            {
+              "text": "Sie stellen Rezepte aus und passen Schmerzmittel an.",
+              "reason": "Das ist Aufgabe der Praxis oder des SAPV-Teams."
+            },
+            {
+              "text": "Sie ordnen den Nachlass und kündigen die Verträge.",
+              "reason": "Darum kümmern sich Angehörige oder Erben."
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie sind da, hören zu und schenken Angehörigen Zeit.",
+              "Sie waschen, pflegen und geben die Medikamente."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01MAJHHF33Y5HKD73ZYNBDCMWS",
+          "slug": "ae-sapv-verordnung",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 3,
+          "question": "Deine Tante will zu Hause sterben, die Schmerzen lassen sich aber schwer lindern. Worum bittest du die Praxis?",
+          "concept": "Um eine Verordnung für ein SAPV-Team.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=abschied-und-trauer",
+          "materiality": "material",
+          "sample_solution": "Das Team für spezialisierte ambulante Palliativversorgung kommt nach Hause oder ins Heim und ist Tag und Nacht erreichbar.",
+          "choice_distractors": [
+            {
+              "text": "Um eine Überweisung in die Tagespflege.",
+              "reason": "Tagespflege ersetzt keine Behandlung schwerer Schmerzen."
+            },
+            {
+              "text": "Um einen Termin bei der Pflegekasse.",
+              "reason": "Die Pflegekasse behandelt keine Beschwerden."
+            }
+          ]
+        },
+        {
+          "id": "01MAJHHF33MS2WDN7QC5Y95TTM",
+          "slug": "ae-trauer-wann-hilfe",
+          "language": "de",
+          "tier": "tier2_recall",
+          "bloom_level": 2,
+          "question": "Wann holst du dir für deine Trauer um Vater oder Mutter ärztliche oder therapeutische Hilfe?",
+          "concept": "Wenn sie nach langer Zeit noch deinen ganzen Alltag bestimmt.",
+          "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=abschied-und-trauer",
+          "materiality": "material",
+          "sample_solution": "Trauer ist keine Krankheit und wird meist langsam leichter. Denkst du daran, selbst nicht mehr leben zu wollen, hol sofort Hilfe.",
+          "choice_distractors": [
+            {
+              "text": "Sobald du in den ersten Tagen weinst und schlecht schläfst.",
+              "reason": "Das gehört am Anfang zur Trauer. Hilfe darfst du trotzdem suchen."
+            },
+            {
+              "text": "Gar nicht, denn gegen Trauer kann niemand etwas tun.",
+              "reason": "Wenn Trauer dich lange lähmt, kann eine Behandlung helfen."
             }
           ]
         }
