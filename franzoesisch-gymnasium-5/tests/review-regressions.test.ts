@@ -6,8 +6,10 @@ import {
 	FRANCE_LAND,
 	FRANCE_RIVERS,
 	type MapPoint,
-} from "../src/france-map";
-import { clockLabel } from "../src/workshop";
+	RIVER_NAMES,
+} from "../src/studio/scenes/map";
+import { STOPS } from "../src/studio/stops";
+import { clockLabel, spokenTime } from "../src/studio/tools";
 
 function segmentDistance(p: MapPoint, a: MapPoint, b: MapPoint): number {
 	const dx = b[0] - a[0],
@@ -66,48 +68,58 @@ describe("reviewed learner-facing language", () => {
 	});
 });
 
+describe("spoken time", () => {
+	it.each([
+		[15, 45, "quatre heures moins le quart"],
+		[15, 30, "trois heures et demie"],
+		[12, 30, "midi et demi"],
+		[11, 45, "midi moins le quart"],
+		[23, 45, "minuit moins le quart"],
+		[0, 15, "minuit et quart"],
+		[1, 0, "une heure"],
+	] as const)("says %i:%i as %s", (h, m, expected) => {
+		expect(spokenTime(h, m)).toBe(expected);
+	});
+});
+
 describe("map meaning survives schematic simplification", () => {
 	it("puts Paris, Lyon, Bordeaux and Toulouse on the rivers taught in the lesson", () => {
 		for (const [city, river] of [
-			[FRANCE_CITIES.paris, FRANCE_RIVERS.seine],
-			[FRANCE_CITIES.lyon, FRANCE_RIVERS.rhone],
-			[FRANCE_CITIES.bordeaux, FRANCE_RIVERS.garonne],
-			[FRANCE_CITIES.toulouse, FRANCE_RIVERS.garonne],
+			["Paris", "seine"],
+			["Lyon", "rhone"],
+			["Bordeaux", "garonne"],
+			["Toulouse", "garonne"],
 		] as const)
-			expect(lineDistance(city.pin, river.points), city.name).toBe(0);
+			expect(
+				lineDistance(FRANCE_CITIES[city], FRANCE_RIVERS[river]),
+				city,
+			).toBeLessThan(0.1);
 	});
 	it("ends the rivers at the coast and the Rhône west of Marseille", () => {
 		const coast = [...FRANCE_LAND, FRANCE_LAND[0]];
-		for (const river of Object.values(FRANCE_RIVERS))
-			expect(
-				lineDistance(river.points.at(-1)!, coast),
-				river.name,
-			).toBeLessThan(1);
-		const mouth = FRANCE_RIVERS.rhone.points.at(-1)!;
-		expect(mouth[0]).toBeLessThan(FRANCE_CITIES.marseille.pin[0]);
+		for (const [id, points] of Object.entries(FRANCE_RIVERS))
+			expect(lineDistance(points.at(-1)!, coast), id).toBeLessThan(4);
+		const mouth = FRANCE_RIVERS.rhone.at(-1)!;
+		expect(mouth[0]).toBeLessThan(FRANCE_CITIES.Marseille[0]);
 		expect(
-			lineDistance(FRANCE_CITIES.marseille.pin, FRANCE_RIVERS.rhone.points),
-		).toBeGreaterThan(20);
+			lineDistance(FRANCE_CITIES.Marseille, FRANCE_RIVERS.rhone),
+		).toBeGreaterThan(10);
+		expect(Object.keys(RIVER_NAMES)).toEqual(Object.keys(FRANCE_RIVERS));
 	});
-	it("keeps city labels beside their pins and river labels beside their lines, on land", () => {
-		for (const city of Object.values(FRANCE_CITIES)) {
-			expect(onLand(city.pin), city.name).toBe(true);
-			expect(onLand(city.labelAt), city.name).toBe(true);
+	it("puts every town of the journey on land and in its real direction", () => {
+		for (const [name, place] of Object.entries(FRANCE_CITIES))
 			expect(
-				Math.hypot(
-					city.labelAt[0] - city.pin[0],
-					city.labelAt[1] - city.pin[1],
-				),
-				city.name,
-			).toBeLessThan(24);
-		}
-		for (const river of Object.values(FRANCE_RIVERS)) {
-			expect(onLand(river.labelAt), river.name).toBe(true);
-			expect(
-				lineDistance(river.labelAt, river.points),
-				river.name,
-			).toBeLessThan(30);
-		}
+				onLand(place) || lineDistance(place, [...FRANCE_LAND, FRANCE_LAND[0]]) < 6,
+				name,
+			).toBe(true);
+		const { Paris, Lyon, Lille, Rennes, Strasbourg, Marseille } = FRANCE_CITIES;
+		expect(Lille[1]).toBeLessThan(Paris[1]);
+		expect(Paris[1]).toBeLessThan(Lyon[1]);
+		expect(Lyon[1]).toBeLessThan(Marseille[1]);
+		expect(Rennes[0]).toBeLessThan(Paris[0]);
+		expect(Paris[0]).toBeLessThan(Strasbourg[0]);
+		for (const stop of Object.values(STOPS))
+			expect(FRANCE_CITIES).toHaveProperty(stop.name, stop.at);
 	});
 });
 

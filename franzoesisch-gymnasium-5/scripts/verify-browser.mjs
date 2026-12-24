@@ -1,3 +1,7 @@
+// Opens the built single file in an own headless Chrome with an empty profile.
+// Parts can run at the same time: BROWSER_QA_PART=lessons|studio|positions,
+// and BROWSER_QA_VIEWS=light-1280,dark-320 splits the studio part.
+import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import {
 	mkdirSync,
@@ -6,16 +10,18 @@ import {
 	rmSync,
 	writeFileSync,
 } from "node:fs";
-import assert from "node:assert/strict";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-const root = fileURLToPath(new URL("../", import.meta.url));
-const output = process.env.BROWSER_QA_DIR ?? "/private/tmp/zam-f5-browser";
-mkdirSync(output, { recursive: true });
-const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
-// Each run needs fresh evidence: a saved partner checkbox must not flip to false.
-const profile = mkdtempSync(join(tmpdir(), "zam-french5-browser-"));
+import { auditPositions, auditStudio } from "./audit-studio.mjs";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const STORE = "franzoesisch_gym5_academy_progress_v1";
+const LISTENING = "f5-ecouter-moi";
+const out =
+	process.env.BROWSER_QA_DIR ?? mkdtempSync(join(tmpdir(), "zam-fr-gym5-qa-"));
+mkdirSync(out, { recursive: true });
+const profile = mkdtempSync(join(tmpdir(), "zam-fr-gym5-profile-"));
 const chrome = spawn(
 	process.env.CHROME_BIN ??
 		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -28,369 +34,370 @@ const chrome = spawn(
 		"--disable-sync",
 		"--disable-default-apps",
 		"--no-default-browser-check",
+		// Without this Chrome ignores the 201st change of address in 10 seconds.
+		"--disable-ipc-flooding-protection",
 		`--user-data-dir=${profile}`,
 		"about:blank",
 	],
-	{ stdio: ["ignore", "ignore", "pipe", "pipe", "pipe"] },
+	{ stdio: ["ignore", "ignore", "ignore", "pipe", "pipe"] },
 );
-let seq = 0,
-	buffer = "";
+const closed = new Promise((done) => chrome.once("close", done));
 const pending = new Map();
-const closed = new Promise((resolve) => chrome.once("close", resolve));
+const exceptions = [];
+const external = [];
+let nextId = 0;
+let buffer = "";
+let sessionId;
 chrome.on("error", (error) => {
 	for (const job of pending.values()) job.reject(error);
 });
-let errors = [];
-let requests = [];
 chrome.stdio[4].on("data", (chunk) => {
-	buffer += chunk.toString();
-	let index;
-	while ((index = buffer.indexOf("\0")) >= 0) {
-		const line = buffer.slice(0, index);
-		buffer = buffer.slice(index + 1);
-		if (!line) continue;
-		const msg = JSON.parse(line);
-		if (msg.id) {
-			const job = pending.get(msg.id);
-			pending.delete(msg.id);
-			if (!job) continue;
-			if (msg.error) job.reject(Error(JSON.stringify(msg.error)));
-			else job.resolve(msg.result);
-		} else {
-			if (msg.method === "Runtime.exceptionThrown")
-				errors.push(msg.params.exceptionDetails);
-			if (msg.method === "Network.requestWillBeSent")
-				requests.push(msg.params.request.url);
-		}
+	buffer += chunk;
+	const lines = buffer.split("\0");
+	buffer = lines.pop();
+	for (const line of lines) {
+		const m = JSON.parse(line);
+		if (m.id) {
+			const job = pending.get(m.id);
+			pending.delete(m.id);
+			if (m.error) job?.reject(new Error(JSON.stringify(m.error)));
+			else job?.resolve(m.result);
+		} else if (m.method === "Runtime.exceptionThrown")
+			exceptions.push(m.params.exceptionDetails);
+		else if (
+			m.method === "Network.requestWillBeSent" &&
+			/^https?:/.test(m.params.request.url)
+		)
+			external.push(m.params.request.url);
 	}
 });
-function send(method, params = {}, sessionId) {
+function send(method, params = {}) {
 	return new Promise((resolve, reject) => {
-		const id = ++seq;
-		const timer = setTimeout(() => {
-			pending.delete(id);
-			reject(Error(`Chrome timed out: ${method}`));
-		}, 15000);
-		pending.set(id, {
-			resolve: (value) => {
-				clearTimeout(timer);
-				resolve(value);
-			},
-			reject: (error) => {
-				clearTimeout(timer);
-				reject(error);
-			},
-		});
+		const id = ++nextId;
+		pending.set(id, { resolve, reject });
 		chrome.stdio[3].write(
-			JSON.stringify({
-				id,
-				method,
-				params,
-				...(sessionId ? { sessionId } : {}),
-			}) + "\0",
+			`${JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) })}\0`,
 		);
 	});
 }
-let session;
-const page = (method, params) => send(method, params, session);
-const evaluate = async (expression) => {
-	const value = await page("Runtime.evaluate", {
+async function evaluate(expression) {
+	const r = await send("Runtime.evaluate", {
 		expression,
-		returnByValue: true,
 		awaitPromise: true,
+		returnByValue: true,
 	});
-	if (value.exceptionDetails)
-		throw Error(JSON.stringify(value.exceptionDetails));
-	return value.result.value;
-};
-const screenshot = async (name) => {
-	const result = await page("Page.captureScreenshot", {
-		format: "png",
+	if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails));
+	return r.result.value;
+}
+/** French puts a no-break space before "!" and "?" on the page. */
+const plain = (text) => text.replaceAll("\u00a0", " ").trim();
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function go(url, title) {
+	await send("Page.navigate", { url });
+	for (let i = 0; i < 100; i++) {
+		if (
+			await evaluate(
+				`document.querySelector('main h1')?.textContent.replaceAll('\u00a0',' ').trim()===${JSON.stringify(title)}`,
+			)
+		) {
+			await evaluate(
+				"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
+			);
+			return;
+		}
+		await pause(20);
+	}
+	throw new Error(`Page did not render: ${url}`);
+}
+async function shot(name) {
+	const metrics = await send("Page.getLayoutMetrics");
+	const height = Math.ceil(metrics.cssContentSize.height);
+	const { data } = await send("Page.captureScreenshot", {
+		format: "jpeg",
+		quality: 60,
 		captureBeyondViewport: true,
+		clip: { x: 0, y: 0, width: await evaluate("innerWidth"), height, scale: 1 },
 	});
-	writeFileSync(`${output}/${name}.png`, Buffer.from(result.data, "base64"));
-};
-const frame = () =>
-	evaluate(
-		"new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))",
+	writeFileSync(`${out}/${name}.jpg`, Buffer.from(data, "base64"));
+}
+function contrast(foreground, background) {
+	const rgb = (value) =>
+		value.startsWith("#")
+			? [1, 3, 5].map((i) => parseInt(value.slice(i, i + 2), 16))
+			: value
+					.match(/[\d.]+/g)
+					.slice(0, 3)
+					.map(Number);
+	const luminance = (value) =>
+		rgb(value)
+			.map((n) => n / 255)
+			.map((n) => (n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4))
+			.reduce((sum, n, i) => sum + n * [0.2126, 0.7152, 0.0722][i], 0);
+	const a = luminance(foreground),
+		b = luminance(background);
+	return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+}
+async function stageColours() {
+	return evaluate(
+		`Array.from(document.querySelectorAll('.stage')).map(stage => ({id:stage.dataset.stage,icon:getComputedStyle(stage.querySelector('h3')).color,border:getComputedStyle(stage).borderTopColor,surface:getComputedStyle(stage).getPropertyValue('--surface').trim()}))`,
 	);
-const route = async (hash) => {
-	await evaluate(`location.hash=${JSON.stringify(hash)}`);
-	await frame();
-};
-try {
+}
+
+const part = process.env.BROWSER_QA_PART ?? "all";
+const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
+const base = pathToFileURL(join(root, "dist/index.html")).href;
+const report = [];
+async function qa() {
 	const { targetId } = await send("Target.createTarget", {
 		url: "about:blank",
 	});
-	session = (await send("Target.attachToTarget", { targetId, flatten: true }))
-		.sessionId;
-	await page("Page.enable");
-	await page("Runtime.enable");
-	await page("Network.enable");
-	await page("Emulation.setDeviceMetricsOverride", {
+	({ sessionId } = await send("Target.attachToTarget", {
+		targetId,
+		flatten: true,
+	}));
+	await send("Page.enable");
+	await send("Runtime.enable");
+	await send("Network.enable");
+	await send("Emulation.setDeviceMetricsOverride", {
 		width: 1280,
-		height: 1100,
+		height: 1000,
 		deviceScaleFactor: 1,
 		mobile: false,
 	});
-	await page("Page.navigate", {
-		url: pathToFileURL(join(root, "dist/index.html")).href,
-	});
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector(".hero")')) break;
-		await new Promise((r) => setTimeout(r, 25));
-	}
-	assert.equal(
-		await evaluate('document.querySelectorAll(".lesson-link").length'),
-		40,
-	);
-	let states = 0;
-	for (const theme of ["light", "dark"]) {
-		await evaluate(
-			`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
-		);
-		await route("");
-		await screenshot(`path-${theme}`);
-		for (const lesson of lessons)
-			for (const level of [1, 2]) {
-				await route(`#lesson=${lesson.id}&level=${level}`);
-				const result = await evaluate(
-					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,body:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('.quiz-choice').length,practice:document.querySelectorAll('.practice-input').length,goals:document.querySelectorAll('[data-workshop]').length,over:document.documentElement.scrollWidth>innerWidth,initial:document.querySelector('#workshop-status')?.textContent})`,
-				);
-				assert.equal(result.title, lesson.title);
-				assert.equal(result.prompt, lesson.tasks[level].prompt);
-				assert.equal(result.quiz, 3);
-				assert.equal(result.practice, 2);
-				assert.equal(result.goals, 3);
-				assert.ok(result.initial.startsWith("0 von 3"));
-				assert.equal(result.over, false, lesson.id);
-				assert.ok(!/NaN|undefined/.test(result.body));
-				await screenshot(`${lesson.id}-level${level}-${theme}`);
-				states++;
-			}
-		await route("#view=reference");
-		assert.ok(
-			(await evaluate('document.querySelector("main").innerText')).includes(
-				"Sprachwerkstatt",
-			),
-		);
-		await screenshot(`reference-${theme}`);
-	}
-	// Every workshop is reached through its real change handlers.
-	for (const lesson of lessons) {
-		await route(`#lesson=${lesson.id}&level=1`);
-		await evaluate(
-			`var answers=${JSON.stringify(lesson.workshop.goals.map((g) => g.answer))};document.querySelectorAll('[data-workshop]').forEach((el,i)=>{el.value=answers[i];el.dispatchEvent(new Event('change',{bubbles:true}));});`,
-		);
-		assert.ok(
-			(
-				await evaluate('document.querySelector("#workshop-status").textContent')
-			).startsWith("3 von 3"),
-		);
-	}
-	const first = lessons[0];
-	await route(`#lesson=${first.id}&level=1`);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.wrong[0])}).click()`,
-	);
-	assert.ok(
-		!(
-			await evaluate('document.querySelector("#quiz-feedback").innerText')
-		).includes(first.quiz.explanation),
-	);
-	await evaluate(
-		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.answer)}).click()`,
-	);
-	await evaluate(
-		`var answers=${JSON.stringify(first.practice.map((p) => p.answers[0]))};document.querySelectorAll('.practice-input').forEach((el,i)=>{el.value=answers[i];});document.querySelector('#practice-form').requestSubmit()`,
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Bonjour, Madame. Une baguette, s’il vous plaît. Merci. Au revoir !';draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click()`,
-	);
-	assert.equal(
-		await evaluate('document.querySelector("#accept").disabled'),
-		true,
-	);
-	await evaluate(
-		`document.querySelectorAll('.criterion').forEach(el=>{el.checked=true;el.dispatchEvent(new Event('change',{bubbles:true}));});document.querySelector('#accept').click()`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("1 von 40"),
-	);
-	await page("Page.reload");
-	for (let i = 0; i < 100; i++) {
-		if (await evaluate('!!document.querySelector("#draft")')) break;
-		await new Promise((r) => setTimeout(r, 20));
-	}
-	assert.ok(
-		(await evaluate('document.querySelector("#draft").value')).includes(
-			"baguette",
-		),
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("1 von 40"),
-	);
-	await evaluate(
-		`var draft=document.querySelector('#draft');draft.value='Bonjour, Monsieur. Une pomme, s’il vous plaît.';draft.dispatchEvent(new Event('input',{bubbles:true}));`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#progress-strip").innerText')
-		).includes("0 von 40"),
-	);
-	await route("#lesson=f5-heures&level=2");
-	for (const [hour, name] of [
-		[0, "minuit"],
-		[12, "midi"],
-	]) {
-		for (const [minute, suffix] of [
-			[0, ""],
-			[15, " quinze"],
-			[30, " trente"],
-			[45, " quarante-cinq"],
-		]) {
-			await evaluate(
-				`var h=document.querySelector('#clock-hour');h.value=${JSON.stringify(String(hour))};h.dispatchEvent(new Event('input'));var m=document.querySelector('#clock-minute');m.value=${JSON.stringify(String(minute))};m.dispatchEvent(new Event('change'));`,
-			);
-			assert.equal(
-				await evaluate('document.querySelector("#clock-readout").textContent'),
-				`${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")} · ${name}${suffix}`,
-			);
-		}
-		await screenshot(`clock-${name}`);
-	}
-	await evaluate(
-		`var hour=document.querySelector('#clock-hour');hour.value='21';hour.dispatchEvent(new Event('input'));var minute=document.querySelector('#clock-minute');minute.value='45';minute.dispatchEvent(new Event('change'));`,
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#clock-readout").innerText')
-		).includes("vingt et une heures quarante-cinq"),
-	);
-	await route("#lesson=f5-nombres&level=1");
-	await evaluate(
-		`var n=document.querySelector('#number-slider');n.value='71';n.dispatchEvent(new Event('input'))`,
-	);
-	assert.equal(
-		await evaluate('document.querySelectorAll(".number-part")[1].textContent'),
-		"11",
-	);
-	await route("#lesson=f5-france&level=1");
-	assert.equal(
-		await evaluate('document.querySelectorAll("[data-city]").length'),
-		6,
-	);
-	assert.equal(
-		await evaluate('document.querySelectorAll("[data-river]").length'),
-		4,
-	);
-	await evaluate('document.querySelector("[data-map-focus=rivers]").click()');
-	assert.equal(
-		await evaluate(
-			'document.querySelector("[data-map-layer=cities]").style.opacity',
-		),
-		"0.18",
-	);
-	await screenshot("map-interaction");
-	await route("#lesson=f5-famille&level=1");
-	await evaluate(
-		'Array.from(document.querySelectorAll(".quiz-choice")).find(el=>el.textContent==="ma mère").click()',
-	);
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#quiz-feedback").innerText')
-		).includes("Lina spricht selbst"),
-	);
-	await route("#lesson=f5-sons&level=1");
-	// No installed voice is required: partner evidence is a complete accessible fallback.
-	await evaluate('document.querySelector("#partner-listened").click()');
-	assert.ok(
-		(
-			await evaluate('document.querySelector("#listened-status").textContent')
-		).includes("Partner"),
-	);
-	for (const width of [390, 720]) {
-		await page("Emulation.setDeviceMetricsOverride", {
-			width,
-			height: 844,
-			deviceScaleFactor: 1,
-			mobile: width === 390,
+	if (part === "all" || part === "positions") {
+		await send("Page.navigate", { url: base });
+		await pause(300);
+		const audit = await auditPositions({
+			send,
+			evaluate,
+			ids: lessons.map((l) => l.id),
 		});
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ positions: audit.summary });
+		assert.deepEqual(audit.problems, []);
+	}
+	if (part === "all" || part === "studio") {
+		await send("Page.navigate", { url: base });
+		await pause(150);
+		const audit = await auditStudio({ send, evaluate, go, shot, base, root });
+		console.log(JSON.stringify(audit, null, 1));
+		report.push({ studio: audit.summary });
+		assert.deepEqual(audit.problems, []);
+	}
+	if (part === "all" || part === "lessons") {
+		const cell = JSON.parse(readFileSync(`${root}/cell.json`));
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 1000,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		let states = 0;
+		const themeColours = {};
 		for (const theme of ["light", "dark"]) {
+			await send("Page.navigate", { url: base });
+			await pause(100);
 			await evaluate(
 				`document.documentElement.dataset.theme=${JSON.stringify(theme)}`,
 			);
-			for (const id of ["", ...lessons.map((l) => l.id), "reference"]) {
-				await route(
-					id === "reference"
-						? "#view=reference"
-						: id
-							? `#lesson=${id}&level=2`
-							: "",
+			assert.equal(
+				await evaluate(`document.querySelectorAll('.lesson-link').length`),
+				lessons.length,
+			);
+
+			const colours = await stageColours();
+			assert.equal(new Set(colours.map((c) => c.icon)).size, 8);
+			for (const colour of colours) {
+				assert.equal(colour.icon, colour.border);
+				assert.ok(
+					contrast(colour.icon, colour.surface) >= 4.5,
+					`Stage ${colour.id} has insufficient contrast in ${theme}`,
 				);
-				assert.equal(
-					await evaluate("document.documentElement.scrollWidth>innerWidth"),
-					false,
-					`overflow ${width} ${id}`,
-				);
-				if (
-					[
-						"",
-						"f5-heures",
-						"f5-france",
-						"f5-bonjour",
-						"f5-nombres",
-						"reference",
-					].includes(id)
-				)
-					await screenshot(`mobile-${width}-${id || "path"}-${theme}`);
 			}
+			themeColours[theme] = colours.map((c) => c.icon);
+			await shot(`${theme}-path`);
+			for (const level of [1, 2]) {
+				for (const lesson of lessons) {
+					await go(
+						`${base}#lesson=${lesson.id}&level=${level}&step=show`,
+						lesson.title,
+					);
+					const content = await evaluate(
+						`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
+					);
+					assert.equal(plain(content.title), lesson.title);
+					assert.equal(plain(content.task), lesson.tasks[level].prompt);
+					assert.equal(content.level, String(level));
+					assert.equal(content.theme, theme);
+					assert.ok(!/NaN|undefined/.test(content.text));
+					assert.equal(content.overflow, false);
+
+					// Inspect the actual rendered model too: script text alone would also
+					// be present in a broken single-file build.
+					await evaluate(
+						`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[level].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
+					);
+					assert.equal(
+						await evaluate(
+							"document.querySelector('.model-answer .material')?.textContent",
+						),
+						lesson.tasks[level].model,
+					);
+					assert.equal(
+						await evaluate("document.querySelectorAll('.criterion').length"),
+						lesson.tasks[level].criteria.length,
+					);
+					assert.equal(
+						await evaluate("document.documentElement.scrollWidth>innerWidth"),
+						false,
+					);
+					await shot(`${theme}-l${level}-${lesson.id}`);
+					states++;
+				}
+				console.log(
+					`${theme}, Level ${level}, ${lessons.length} rendered lessons checked`,
+				);
+			}
+			await go(`${base}#view=reference`, "Merksätze & Praxis");
+			assert.equal(
+				await evaluate(`document.querySelectorAll('main details').length`),
+				8,
+			);
+			await evaluate(
+				`document.querySelectorAll('details').forEach(x=>x.open=true)`,
+			);
+			await shot(`${theme}-reference`);
 		}
-	}
-	// The built offline app must not issue any HTTP request.
-	assert.deepEqual(errors, []);
-	assert.deepEqual(
-		requests.filter((url) => /^https?:/.test(url)),
-		[],
-	);
-	writeFileSync(
-		`${output}/report.json`,
-		JSON.stringify(
-			{
-				states,
-				lessons: 40,
-				workshopGoals: 120,
-				themes: ["light", "dark"],
-				levels: [1, 2],
-				responsiveWidths: [390, 720, 1280],
-				runtimeErrors: 0,
-				externalRequests: 0,
-				checks: [
-					"all workshop handlers",
-					"quiz feedback",
-					"short answers",
-					"rubric gate",
-					"reload persistence",
-					"edited-draft invalidation",
-					"clock",
-					"number slider",
-					"map layers",
-					"midnight/noon clock labels",
-					"first-person possessive quiz",
-					"partner listening",
-				],
-			},
-			null,
+
+		assert.notDeepEqual(themeColours.light, themeColours.dark);
+		await send("Page.navigate", { url: base });
+		await pause(100);
+		await send("Emulation.setEmulatedMedia", {
+			features: [{ name: "prefers-color-scheme", value: "dark" }],
+		});
+		await evaluate("delete document.documentElement.dataset.theme");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.dark,
+		);
+		await evaluate("document.documentElement.dataset.theme='light'");
+		assert.deepEqual(
+			(await stageColours()).map((c) => c.icon),
+			themeColours.light,
+		);
+		await send("Emulation.setEmulatedMedia", { features: [] });
+		// Exercise actual UI completion and reload persistence on both levels.
+		const lesson = lessons[0];
+		await go(`${base}#lesson=${lesson.id}&level=1&step=practice`, lesson.title);
+		const answer = (text) =>
+			evaluate(
+				`{const b=[...document.querySelectorAll('.answer')].find(b=>b.dataset.answer===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
+			);
+		const quizDone = () =>
+			evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).quizDone.includes('${lesson.id}')`,
+			);
+		const { quiz } = lesson;
+		const [quick] = cell.atoms.find((a) => a.slug === lesson.id).practice_items;
+		const slip = await answer(quiz.wrong[0]);
+		assert.ok(slip.length > 10 && !slip.startsWith("Richtig"));
+		assert.ok(!slip.includes(quiz.explanation));
+		assert.equal(await quizDone(), false);
+		assert.equal(await answer(quick.concept), `Richtig! ${quiz.explanation}`);
+		await pause(20);
+		assert.equal(await quizDone(), true);
+		for (const level of [1, 2]) {
+			await go(`${base}#lesson=${lesson.id}&level=${level}&step=show`, lesson.title);
+			assert.equal(
+				await evaluate(
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+				),
+				false,
+			);
+			await evaluate(
+				`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[level].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
+			);
+			await pause(20);
+			assert.equal(
+				await evaluate(
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+				),
+				true,
+			);
+		}
+		await send("Page.reload");
+		await pause(150);
+		assert.equal(
+			await evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).writingDone.length`,
+			),
 			2,
-		),
+		);
+		// The listening text is read by a voice of the device; this browser may
+		// have none. Then the page must say so, and a partner can read aloud.
+		await go(
+			`${base}#lesson=${LISTENING}&level=1&step=understand`,
+			lessons.find((l) => l.id === LISTENING).title,
+		);
+		await evaluate(
+			`{const page=[...document.querySelectorAll('#step [data-page]')].findIndex((dot,i)=>{document.querySelectorAll('#step [data-page]')[i].click();return document.querySelector('#listen')});document.querySelector('#listen').click()}`,
+		);
+		await pause(2500);
+		const voice = await evaluate(
+			"document.querySelector('#voice-status').textContent",
+		);
+		assert.match(voice, /Hör gut zu|keine französische Stimme|keine Computerstimme|unterbrochen/);
+		await evaluate("document.querySelector('#partner-listened').click()");
+		assert.equal(
+			await evaluate(
+				`JSON.parse(localStorage.getItem('${STORE}')).listening['${LISTENING}'].partner`,
+			),
+			true,
+		);
+		// Real mobile layout and core dialogs.
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 390,
+			height: 844,
+			deviceScaleFactor: 1,
+			mobile: true,
+		});
+		await shot("mobile-lesson");
+		assert.equal(
+			await evaluate(`document.documentElement.scrollWidth>innerWidth`),
+			false,
+		);
+		await evaluate(`document.querySelector('#zam').click()`);
+		assert.equal(await evaluate(`document.querySelector('#dialog').open`), true);
+		await shot("mobile-dialog");
+		await evaluate(`document.querySelector('#dialog').close()`);
+		await send("Emulation.setDeviceMetricsOverride", {
+			width: 1280,
+			height: 1000,
+			deviceScaleFactor: 1,
+			mobile: false,
+		});
+		report.push({
+			lessons: lessons.length,
+			states,
+			voice,
+			levelCompletionAndReload: true,
+			mobileOverflow: false,
+			themeAccentsVerified: true,
+			helpAfterWrongAnswer: true,
+			modelComparisonVerified: true,
+		});
+	}
+}
+try {
+	await qa();
+	// The built offline app must not ask the network for anything.
+	assert.deepEqual(exceptions, []);
+	assert.deepEqual(external, []);
+	writeFileSync(
+		`${out}/report.json`,
+		JSON.stringify({ report, exceptions, external }, null, 2),
 	);
-	console.log(
-		`ok: ${states} lesson/level/theme views; 120 goals; responsive checks at 390/720 px; interaction and persistence checks; no runtime errors or network requests.`,
-	);
+	console.log(JSON.stringify({ report, exceptions, external, artifacts: out }));
 } finally {
 	chrome.kill();
 	await closed;

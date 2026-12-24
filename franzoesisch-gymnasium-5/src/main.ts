@@ -1,35 +1,24 @@
 import "./styles.css";
-import { bindWorkshop, renderWorkshop } from "./workshop";
-import {
-	CORE_LESSONS,
-	findLesson,
-	LESSONS,
-	SOURCES,
-	STAGES,
-} from "./curriculum";
-import { readLocalScript, waitForLocalFrenchVoice } from "./listening";
-import {
-	canAccept,
-	canReview,
-	checkPractice,
-	esc,
-	quizOptions,
-	quizFeedback,
-	practiceFeedback,
-} from "./practice";
+import "./studio/studio.css";
+import { findLesson, LESSONS, SOURCES, STAGES } from "./curriculum";
+import { MOTION_KEY } from "./motion";
+import { canReview, esc } from "./practice";
 import {
 	completion,
-	markSyntheticListening,
-	mergeProgress,
-	resetProgress,
-	setPartnerListening,
-	STORAGE_KEY,
+	hasBegun,
 	isComplete,
 	loadProgress,
+	mergeProgress,
+	resetProgress,
+	STORAGE_KEY,
 	saveProgress,
-	updateDraft,
 	writingKey,
 } from "./storage/progress";
+import { studioLesson } from "./studio/content";
+import { bindJourney, journeyHtml } from "./studio/journey";
+import { renderStudioLesson, starsHtml, stopListening } from "./studio/lesson";
+import { starsOf } from "./studio/stars";
+import { bindVoice, offerVoice } from "./studio/voice";
 import type { Lesson, Level } from "./types";
 import {
 	parseTrainingDeepLink,
@@ -37,103 +26,80 @@ import {
 	ZAM_CELL_ID,
 } from "./zam/zam-link";
 
-function required<T>(value: T | undefined | null): T {
-	if (value == null)
-		throw new Error("An expected page element or lesson is missing.");
-	return value;
-}
 function element<T extends Element = HTMLElement>(selector: string): T {
-	return required(document.querySelector<T>(selector));
+	const found = document.querySelector<T>(selector);
+	if (!found) throw new Error(`Missing page element: ${selector}`);
+	return found;
 }
-
 const main = element<HTMLElement>("#main");
 const dialog = element<HTMLDialogElement>("#dialog");
 let progress = loadProgress();
 let baseline = structuredClone(progress);
 let view: "path" | "lesson" | "reference" = "path";
 let routeNotice = "";
-const practiceAnswers = new Map<string, string[]>();
-let speechSession = 0;
-let voiceRequest: AbortController | undefined;
+/** The lesson the child has just come back from, shown once on the map. */
+let arrival: Lesson | undefined;
+/** The stop of the journey whose lessons the start page lists. */
+let openStop = "";
+/** A step named in the address, used once when the lesson opens. */
+let wantedStep: string | null = null;
+/** A lesson starts with its card at the top edge, so the first step fits. */
+function toTop(): void {
+	const card = view === "lesson" ? main.querySelector(".studio") : null;
+	const top = card ? card.getBoundingClientRect().top + scrollY - 4 : 0;
+	window.scrollTo({ top, behavior: "instant" });
+}
 
+function stats(): void {
+	const count = completion(progress);
+	element("#progress-strip").innerHTML =
+		`<label for="path-progress">${count.completed} von ${count.total} Lektionen geschafft</label><progress id="path-progress" value="${count.completed}" max="${count.total}">${count.percent}%</progress>`;
+}
 function persist(): void {
 	const saved = saveProgress(progress, baseline);
 	if (saved) baseline = structuredClone(progress);
 	element<HTMLElement>("#storage-warning").hidden = saved;
 	syncSavedState();
-	renderStats();
+	stats();
 }
-
-/** Update saved evidence without replacing an open form or its focus. */
+/** Update a draft and the listening line without replacing an open form. */
 function syncSavedState(): void {
-	if (view !== "lesson") return;
-	const id = progress.activeLessonId;
-	const draft = document.querySelector<HTMLTextAreaElement>("#draft");
-	if (draft) {
-		const key = writingKey(id, progress.level);
-		const saved = progress.drafts[key] ?? "";
-		if (draft.value !== saved) {
-			draft.value = saved;
-			element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
-			element("#comparison").innerHTML = "";
-		}
-		element("#writing-status").textContent = progress.writingDone.includes(key)
-			? "Eigener Mustervergleich gespeichert."
-			: canReview(saved)
-				? "Entwurf geändert · bitte mit einem Muster vergleichen."
-				: "";
-	}
-	const partner = document.querySelector<HTMLInputElement>("#partner-listened");
-	if (partner) {
-		const evidence = progress.listening[id];
-		partner.checked = evidence?.partner === true;
-		const modes = [
-			evidence?.synthetic ? "lokale Computerstimme" : "",
-			evidence?.partner ? "Partner hat vorgelesen" : "",
-		].filter(Boolean);
-		element("#listened-status").textContent = modes.length
-			? `Zuhörübung gespeichert: ${modes.join(" und ")}.`
-			: "Zuhörübung noch offen.";
-	}
+	const draft = main.querySelector<HTMLTextAreaElement>("#draft");
+	if (view !== "lesson" || !draft) return;
+	const key = writingKey(progress.activeLessonId, progress.level);
+	const saved = progress.drafts[key] ?? "";
+	if (draft.value === saved) return;
+	draft.value = saved;
+	element<HTMLButtonElement>("#compare").disabled = !canReview(saved);
+	element("#comparison").innerHTML = "";
+	element("#writing-status").textContent =
+		"Der Entwurf wurde in einem anderen Tab geändert. Bitte erneut vergleichen.";
 }
-function renderStats(): void {
-	const count = completion(progress);
-	element("#progress-strip").innerHTML =
-		`<label for="path-progress">Kernpfad: ${count.completed} von ${count.total} geübt</label><progress id="path-progress" value="${count.completed}" max="${count.total}">${count.percent}%</progress>`;
-}
-function cancelSpeech(): void {
-	speechSession++;
-	voiceRequest?.abort();
-	voiceRequest = undefined;
-}
-function pageUrl(): string {
-	return trainingBaseUrl(location.pathname, location.search);
-}
+const pageUrl = (): string =>
+	trainingBaseUrl(location.pathname, location.search);
 function navigate(id?: string): void {
+	stopListening();
 	routeNotice = "";
-	cancelSpeech();
-	if (id && findLesson(id)) {
-		progress.activeLessonId = id;
-		if (findLesson(id)?.optional) progress.includeFoundations = true;
+	const lesson = id ? findLesson(id) : undefined;
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = lesson.stage;
 		view = "lesson";
-		history.replaceState(
-			null,
-			"",
-			`${pageUrl()}#lesson=${id}&level=${progress.level}`,
-		);
-	} else {
-		view = id === "reference" ? "reference" : "path";
-		history.replaceState(
-			null,
-			"",
-			`${pageUrl()}${view === "reference" ? "#view=reference" : ""}`,
-		);
-	}
+	} else view = id === "reference" ? "reference" : "path";
+	const hash =
+		view === "lesson"
+			? `#lesson=${id}&level=${progress.level}`
+			: view === "reference"
+				? "#view=reference"
+				: "";
+	history.replaceState(null, "", `${pageUrl()}${hash}`);
 	persist();
 	render();
-	main.focus();
-	window.scrollTo({ top: 0, behavior: "instant" });
+	main.focus({ preventScroll: true });
+	toTop();
 }
+const levelSelect = (): string =>
+	`<label class="level-select"><span>Aufgaben</span> <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Tipp</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · neu</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -145,40 +111,12 @@ function render(): void {
 				button.setAttribute("aria-current", "page");
 			else button.removeAttribute("aria-current");
 		});
-	renderStats();
-	if (view === "lesson")
-		renderLesson(required(findLesson(progress.activeLessonId)));
+	const lesson = findLesson(progress.activeLessonId);
+	main.dataset.stage = view === "lesson" ? lesson?.stage : "";
+	if (view === "lesson" && lesson) renderLesson(lesson);
 	else if (view === "reference") renderReference();
 	else renderPath();
-}
-function renderPath(): void {
-	const next =
-		CORE_LESSONS.find((lesson) => !isComplete(progress, lesson.id)) ??
-		CORE_LESSONS[0];
-	main.innerHTML = `${routeNotice ? `<p class="notice" role="status">${esc(routeNotice)}</p>` : ""}
-    <section class="hero"><div><div class="eyebrow">Gymnasium Bayern · 5. Klasse · 1. Fremdsprache</div><h1>Französisch, das du<br> anwenden kannst.</h1><p>Sag Bonjour, baue deine ersten Sätze und entdecke Frankreich. Mit Karten, einer beweglichen Uhr und kleinen Dialogen wird Sprache sichtbar.</p><button type="button" class="button accent" id="continue">${completion(progress).completed ? "Weiterüben" : "Mit Französisch starten"} <span aria-hidden="true">↗</span></button><p class="small">40 Lektionen · 120 Entdeckerziele · dein erster Französisch-Lernpfad</p></div>
-    <aside class="hero-note"><div class="eyebrow">Dein nächster Schritt</div><strong>${esc(next.title)}</strong><p>Erst verstehen, dann ausprobieren. Schreibe oder sprich selbst, bevor du ein Muster vergleichst.</p><span class="small">Ohne Konto · Fortschritt in diesem Browser</span></aside></section>
-    <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Themen und Sprachwerkstatt greifen ineinander. Du kannst jede Lektion direkt öffnen.</p></div><label class="toggle" hidden><input id="foundations" type="checkbox" ${progress.includeFoundations ? "checked" : ""}>Grammatikergänzungen zeigen</label></div>
-    <div class="stages">${STAGES.filter(
-			(stage) => !stage.optional || progress.includeFoundations,
-		)
-			.map((stage) => {
-				const lessons = LESSONS.filter((lesson) => lesson.stage === stage.id);
-				return `<section class="stage" style="--stage-hue:${stage.hue}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${esc(stage.icon)}</span><div><h3>${esc(stage.title)}</h3><span class="small">${esc(stage.subtitle)}</span></div><span class="stage-count">${lessons.filter((lesson) => isComplete(progress, lesson.id)).length}/${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-lesson="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : ""}</span><span><strong lang="fr">${esc(lesson.title)}</strong><small>${esc(lesson.skill)}</small></span><span class="lesson-status">${isComplete(progress, lesson.id) ? "Geübt" : "Öffnen →"}</span></button></li>`).join("")}</ol></section>`;
-			})
-			.join(
-				"",
-			)}</div><aside class="notice"><strong>Üben ist mehr als ein Häkchen.</strong><p>Der Fortschritt zählt deine App-Aufgaben und deinen Mustervergleich. Echte Gespräche, natürliche Hör- und Hörsehtexte und eigene Recherche gehören zusätzlich dazu.</p></aside>`;
-	document
-		.querySelector("#continue")
-		?.addEventListener("click", () => navigate(next.id));
-	document
-		.querySelector<HTMLInputElement>("#foundations")
-		?.addEventListener("change", (event) => {
-			progress.includeFoundations = (event.target as HTMLInputElement).checked;
-			persist();
-			renderPath();
-		});
+	stats();
 	main
 		.querySelectorAll<HTMLButtonElement>("[data-lesson]")
 		.forEach(
@@ -187,281 +125,139 @@ function renderPath(): void {
 					navigate(button.dataset.lesson),
 				),
 		);
-}
-function renderLesson(lesson: Lesson): void {
-	const task = lesson.tasks[progress.level];
-	const key = writingKey(lesson.id, progress.level);
-	const stage = required(STAGES.find((entry) => entry.id === lesson.stage));
-	const visible = progress.includeFoundations ? LESSONS : CORE_LESSONS;
-	const index = visible.findIndex((entry) => entry.id === lesson.id);
-	main.innerHTML = `<div class="lesson-top"><button type="button" class="text-button" id="back">← Zum Lernpfad</button><label class="level-select" for="level">Aufgabenstufe <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · Anwenden</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label></div>
-    <div class="lesson-heading" style="--stage-hue:${stage.hue}"><div class="eyebrow">${esc(stage.title)}${lesson.optional ? " · freiwillige Ergänzung" : ""}</div><h1 lang="fr">${esc(lesson.title)}</h1><p class="intro">${esc(lesson.skill)}</p></div>
-    <div class="lesson-columns" style="--lesson-hue:${stage.hue}"><div class="lesson-content"><section class="panel"><h2>Verstehen</h2>${lesson.paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}<aside class="takeaway"><strong>Merke</strong><p>${esc(lesson.takeaway)}</p></aside></section>
-    ${renderWorkshop(lesson)}
-    <section class="panel" aria-labelledby="material-heading"><h2 id="material-heading">${lesson.listening ? "Zuerst hören" : "Dein Material"}</h2><p class="small">${esc(lesson.materialLabel)}</p>${lesson.listening ? `<p>Höre zuerst ohne mitzulesen. Die lokale Computerstimme spricht ein Übungsskript; natürliche Stimmen und Hörsehtexte übst du zusätzlich.</p><div class="self-actions"><button type="button" class="button accent" id="listen">Skript anhören</button><button type="button" class="button secondary" id="stop-listen">Stoppen</button></div><p class="small" id="voice-status" role="status"></p><details id="transcript"><summary>Transkript / Text zum Vorlesen</summary><p class="material" lang="${lesson.materialLanguage}">${esc(lesson.material)}</p></details><label class="toggle"><input type="checkbox" id="partner-listened" ${progress.listening[lesson.id]?.partner ? "checked" : ""}>Ein Partner hat mir den Text vorgelesen; ich habe zuerst ohne Mitlesen zugehört.</label><p class="small" id="listened-status" role="status"></p>` : `<p class="material" lang="${lesson.materialLanguage}">${esc(lesson.material)}</p>`}</section>
-    <section class="panel"><h2>1 · Schnellcheck</h2><p lang="fr">${esc(lesson.quiz.question)}</p><div class="quiz-options">${quizOptions(
-			lesson,
-		)
-			.map(
-				(option) =>
-					`<button type="button" class="quiz-choice" lang="${lesson.quiz.optionLanguage}">${esc(option)}</button>`,
-			)
-			.join(
-				"",
-			)}</div><div id="quiz-feedback" role="status"></div>${progress.quizDone.includes(lesson.id) ? '<p class="done-mark">Bereits richtig geübt · du kannst es erneut versuchen.</p>' : ""}</section>
-    <section class="panel"><h2>2 · Ausprobieren</h2><p class="small">Ergänze die kurzen Antworten. Großschreibung und ein Satzpunkt sind hier nicht entscheidend. Akzente zählen: a und à sind verschieden; eine französische Apostrophe darf gerade oder geschwungen sein. Bei längeren Formulierungen sind weitere gute Antworten möglich; diese Aufgabe prüft die angegebenen Kurzformen.</p><form id="practice-form">${lesson.practice.map((item, itemIndex) => `<label class="practice-label" for="practice-${itemIndex}" lang="fr">${esc(item.prompt)}</label><input class="practice-input" id="practice-${itemIndex}" data-index="${itemIndex}" autocomplete="off" spellcheck="false" value="${esc(practiceAnswers.get(lesson.id)?.[itemIndex] ?? "")}" required>`).join("")}<button type="submit" class="button secondary">Antworten prüfen</button></form><div id="practice-feedback" role="status"></div>${progress.practiceDone.includes(lesson.id) ? '<p class="done-mark">Bereits richtig geübt.</p>' : ""}</section>
-    <section class="panel"><h2>3 · ${lesson.speaking ? "Selbst sprechen und notieren" : "Mit eigenen Worten"}</h2><p class="task-prompt">${esc(task.prompt)}</p>${lesson.speaking ? '<p class="small">Sprich laut oder mit einem Partner. Hier speicherst du deine Notizen. Es wird nichts aufgenommen; Aussprache und Flüssigkeit werden nicht automatisch bewertet.</p>' : ""}<label class="answer-label" for="draft">${lesson.speaking ? "Deine Notizen" : "Deine Antwort"}</label><textarea id="draft" rows="7" maxlength="8000">${esc(progress.drafts[key] ?? "")}</textarea><span class="small" id="draft-note">Mindestens 20 Zeichen, bevor du ein Muster vergleichst. Eigene Formulierungen dürfen abweichen.</span><div class="self-actions"><button type="button" class="button secondary" id="compare" ${canReview(progress.drafts[key] ?? "") ? "" : "disabled"}>Mit einem Muster vergleichen</button></div><div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${progress.writingDone.includes(key) ? "Eigener Mustervergleich gespeichert." : ""}</p></section>
-    </div><aside class="lesson-aside"><section class="aside-card"><h2>Deine Schritte</h2><ul class="checklist"><li>Entdeckerwerkstatt · 3 Ziele</li><li>1. Schnellcheck</li><li>2. Kurzaufgaben</li><li>3. Eigene Antwort + Vergleich</li>${lesson.listening ? "<li>Zusätzlich: zuerst zugehört</li>" : ""}</ul><p class="small">Werkstatt und Level 1 zählen zum Kernpfad. Level 2 ist zusätzliche Transferübung. Ein Häkchen bestätigt deine Übung, keine geprüfte Sprachkompetenz.</p></section><section class="aside-card"><h2>Quellen und weiterüben</h2><ul class="source-list">${lesson.sourceIds
-			.map((id) => required(SOURCES.find((source) => source.id === id)))
-			.map(
-				(source) =>
-					`<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`,
-			)
-			.join(
-				"",
-			)}</ul><p class="small">Quellen öffnen erst auf deinen Klick.</p></section></aside></div>
-    <div class="lesson-navigation"><button type="button" class="button secondary" id="previous" ${index === 0 ? "disabled" : ""}>← Vorige Lektion</button><button type="button" class="button accent" id="next" ${index === visible.length - 1 ? "disabled" : ""}>Nächste Lektion →</button></div>`;
-	bindWorkshop(lesson, main, () => {
-		if (!progress.workshopDone.includes(lesson.id))
-			progress.workshopDone.push(lesson.id);
-		persist();
-	});
-	document.querySelector("#back")?.addEventListener("click", () => navigate());
-	document
+	main.querySelector("#back")?.addEventListener("click", () => navigate());
+	main
 		.querySelector<HTMLSelectElement>("#level")
 		?.addEventListener("change", (event) => {
 			progress.level = Number(
 				(event.target as HTMLSelectElement).value,
 			) as Level;
-			navigate(lesson.id);
+			navigate(view === "lesson" ? progress.activeLessonId : undefined);
 		});
-	document
-		.querySelector("#previous")
-		?.addEventListener("click", () => navigate(visible[index - 1]?.id));
-	document
-		.querySelector("#next")
-		?.addEventListener("click", () => navigate(visible[index + 1]?.id));
-	main.querySelectorAll<HTMLButtonElement>(".quiz-choice").forEach(
-		(button) =>
-			void button.addEventListener("click", () => {
-				const correct = button.textContent === lesson.quiz.answer;
-				progress.quizDone = progress.quizDone.filter((id) => id !== lesson.id);
-				if (correct) progress.quizDone.push(lesson.id);
-				main
-					.querySelectorAll(".quiz-choice")
-					.forEach(
-						(entry) =>
-							void entry.classList.toggle("selected", entry === button),
-					);
-				element("#quiz-feedback").innerHTML =
-					`<div class="feedback ${correct ? "success" : "hint"}">${esc(quizFeedback(lesson, button.textContent ?? ""))}</div>`;
-				persist();
-			}),
-	);
-	document
-		.querySelector("#practice-form")
-		?.addEventListener("submit", (event) => {
-			event.preventDefault();
-			const answers = [
-				...main.querySelectorAll<HTMLInputElement>(".practice-input"),
-			].map((input) => input.value);
-			practiceAnswers.set(lesson.id, answers);
-			const results = checkPractice(lesson.practice, answers);
-			progress.practiceDone = progress.practiceDone.filter(
-				(id) => id !== lesson.id,
-			);
-			if (results.every(Boolean)) progress.practiceDone.push(lesson.id);
-			element("#practice-feedback").innerHTML =
-				`<div class="feedback ${results.every(Boolean) ? "success" : "hint"}"><strong>${results.filter(Boolean).length} von ${results.length} richtig.</strong><ol>${results.map((correct, itemIndex) => `<li>${correct ? "✓ " : ""}${esc(practiceFeedback(lesson.practice[itemIndex], correct))}</li>`).join("")}</ol></div>`;
-			main
-				.querySelectorAll<HTMLInputElement>(".practice-input")
-				.forEach(
-					(input, itemIndex) =>
-						void input.setAttribute(
-							"aria-invalid",
-							String(!results[itemIndex]),
-						),
-				);
-			persist();
-		});
-	main.querySelectorAll<HTMLInputElement>(".practice-input").forEach(
-		(input) =>
-			void input.addEventListener("input", () => {
-				practiceAnswers.set(
-					lesson.id,
-					[...main.querySelectorAll<HTMLInputElement>(".practice-input")].map(
-						(entry) => entry.value,
-					),
-				);
-				progress.practiceDone = progress.practiceDone.filter(
-					(id) => id !== lesson.id,
-				);
-				element("#practice-feedback").innerHTML = "";
-				input.removeAttribute("aria-invalid");
-				persist();
-			}),
-	);
-	const draft = element<HTMLTextAreaElement>("#draft");
-	draft.addEventListener("input", () => {
-		updateDraft(progress, lesson.id, progress.level, draft.value);
-		element<HTMLButtonElement>("#compare").disabled = !canReview(draft.value);
-		element("#comparison").innerHTML = "";
-		element("#writing-status").textContent =
-			"Geänderter Entwurf · bitte erneut vergleichen.";
-		persist();
-	});
-	document.querySelector("#compare")?.addEventListener("click", () => {
-		if (!canReview(draft.value)) return;
-		element("#comparison").innerHTML =
-			`<div class="model-answer"><h3>Eine mögliche Lösung</h3><p class="material" lang="${task.language ?? "fr"}">${esc(task.model)}</p><p class="small">Vergleiche deine eigene Antwort. Bei einem Projekt ist dieses Muster eine Strukturhilfe; die eigene Gestaltung und Recherche führst du selbst durch.</p><fieldset class="rubric"><legend>Meine Selbsteinschätzung</legend>${task.criteria.map((criterion) => `<label><input type="checkbox" class="criterion">${esc(criterion)}</label>`).join("")}</fieldset><button type="button" class="button accent" id="accept" disabled>Vergleich speichern</button><p class="small">Du bestätigst selbst, dass deine Antwort diese Punkte erfüllt.</p></div>`;
-		const checks = () =>
-			[...main.querySelectorAll<HTMLInputElement>(".criterion")].map(
-				(input) => input.checked,
-			);
-		const accept = element<HTMLButtonElement>("#accept");
-		main.querySelectorAll(".criterion").forEach(
-			(input) =>
-				void input.addEventListener("change", () => {
-					accept.disabled = !canAccept(draft.value, checks());
-				}),
-		);
-		accept.addEventListener("click", () => {
-			if (!canAccept(draft.value, checks())) return;
-			if (!progress.writingDone.includes(key)) progress.writingDone.push(key);
-			element("#writing-status").textContent =
-				"Eigener Mustervergleich gespeichert.";
-			accept.disabled = true;
-			persist();
-		});
-	});
-	if (lesson.listening) bindListening(lesson);
 }
-function bindListening(lesson: Lesson): void {
-	const status = element("#voice-status");
-	syncSavedState();
-	document.querySelector("#listen")?.addEventListener("click", async () => {
-		cancelSpeech();
-		const token = speechSession;
-		if (
-			!("speechSynthesis" in window) ||
-			!("SpeechSynthesisUtterance" in window)
-		) {
-			status.textContent =
-				"Vorlesen ist hier nicht verfügbar. Ein Partner kann dir den Text vorlesen; das Transkript bleibt zugänglich.";
-			return;
-		}
-		const request = new AbortController();
-		voiceRequest = request;
-		status.textContent = "Installierte französische Stimmen werden geladen …";
-		const voice = await waitForLocalFrenchVoice(
-			window.speechSynthesis,
-			request.signal,
-		);
-		if (token !== speechSession || request.signal.aborted) return;
-		if (!voice) {
-			voiceRequest = undefined;
-			status.textContent =
-				"Keine lokale französische Stimme gefunden. Versuche es später noch einmal oder bitte einen Partner, den Text vorzulesen.";
-			return;
-		}
-		element<HTMLDetailsElement>("#transcript").open = false;
-		status.textContent = `Lokale Computerstimme: ${voice.name} (${voice.lang}). Zuhören läuft …`;
-		readLocalScript(
-			window.speechSynthesis,
-			(text) => new SpeechSynthesisUtterance(text),
-			lesson.material,
-			voice,
-			request.signal,
-			{
-				complete: () => {
-					if (token !== speechSession) return;
-					voiceRequest = undefined;
-					markSyntheticListening(progress, lesson.id);
-					status.textContent =
-						"Skript zu Ende vorgelesen. Natürliche Aufnahmen übst du zusätzlich.";
-					persist();
-				},
-				failed: (reason) => {
-					if (token !== speechSession) return;
-					voiceRequest = undefined;
-					status.textContent =
-						reason === "timeout"
-							? "Die Computerstimme reagiert nicht. Starte neu oder bitte einen Partner, den Text vorzulesen. Unvollständiges Vorlesen zählt nicht."
-							: "Vorlesen wurde unterbrochen. Du kannst neu starten oder mit einem Partner üben.";
-				},
+function renderPath(): void {
+	const next = LESSONS.find((lesson) => !isComplete(progress, lesson.id));
+	main.innerHTML = `${journeyHtml({
+		stages: STAGES,
+		lessons: LESSONS,
+		done: (id) => isComplete(progress, id),
+		stars: (lesson) => starsHtml(starsOf(progress, lesson)),
+		next,
+		begun: hasBegun(progress),
+		arrival,
+		open: openStop || next?.stage || STAGES[0].id,
+		notice: routeNotice
+			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
+			: "",
+		levelSelect: levelSelect(),
+	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet weder Aussprache noch eigene Texte. Echte Gespräche, natürliche Aufnahmen und ein eigenes Vokabelheft gehören zusätzlich dazu. Eine Tagebuchseite zeigt bearbeitete Aufgaben, keine geprüfte Sprachkompetenz. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
+	bindJourney(main, (stage) => {
+		openStop = stage;
+	});
+	arrival = undefined;
+	element("#continue").addEventListener("click", () =>
+		navigate(next?.id ?? LESSONS[0].id),
+	);
+	element("#practice-info").addEventListener("click", () =>
+		navigate("reference"),
+	);
+}
+/** Next to every text field: where the text stays, and who can see it. */
+const privacyNote = (): string =>
+	`<details class="privacy"><summary>Wo bleibt mein Text?</summary><p>Nur in diesem Browser. Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte. Das geht ganz unten auf der Seite.</p></details>`;
+function renderLesson(lesson: Lesson): void {
+	const step = wantedStep;
+	wantedStep = null;
+	renderStudioLesson(
+		{
+			main,
+			progress: () => progress,
+			persist,
+			navigate,
+			levelSelect,
+			privacyNote,
+			address: (open) =>
+				history.replaceState(
+					null,
+					"",
+					`${pageUrl()}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+				),
+			arrive: () => {
+				if (isComplete(progress, lesson.id)) arrival = lesson;
+				openStop = "";
+				navigate();
 			},
-		);
-	});
-	document.querySelector("#stop-listen")?.addEventListener("click", () => {
-		cancelSpeech();
-		status.textContent =
-			"Vorlesen gestoppt. Ein unvollständiges Vorlesen zählt nicht als neue Zuhörübung.";
-	});
-	document
-		.querySelector<HTMLInputElement>("#partner-listened")
-		?.addEventListener("change", (event) => {
-			cancelSpeech();
-			status.textContent =
-				"Computerstimme gestoppt. Die Partnerbestätigung wird getrennt gespeichert.";
-			const checked = (event.target as HTMLInputElement).checked;
-			setPartnerListening(progress, lesson.id, checked);
-			persist();
-		});
+			practise: (level) => {
+				progress.level = level;
+				wantedStep = "practice";
+				navigate(lesson.id);
+			},
+		},
+		lesson,
+		studioLesson(lesson.id),
+		step,
+	);
 }
 function renderReference(): void {
-	main.innerHTML = `<div class="reference"><div class="eyebrow">Nachschlagen und weiterüben</div><h1>Sprache im Zusammenhang</h1><p>Öffne die passende Lektion und übe mit einem eigenen Beispiel.</p><section class="panel"><h2>Sprachwerkstatt</h2><ul class="reference-links">${LESSONS.filter(
-		(lesson) =>
-			lesson.bindings.some((b) => b.startsWith("1.2")) || lesson.optional,
-	)
-		.map(
-			(lesson) =>
-				`<li><button type="button" class="text-button" data-lesson="${lesson.id}" lang="fr">${esc(lesson.title)}</button>${lesson.optional ? ' <span class="small">freiwillige Ergänzung</span>' : ""}</li>`,
-		)
-		.join(
-			"",
-		)}</ul></section><section class="panel"><h2>Hören, Sprechen und Recherchieren</h2><p>Die drei Hör- und Aussprache-Skripte können lokal vorgelesen werden. Echte Varietäten, Hintergrundgeräusche, Körpersprache und natürliche Dialoge werden dadurch nicht vollständig geübt. Nutze zusätzlich echte Aufnahmen und Partnergespräche.</p><p>Das Paket übt einen ausgewählten Wortschatz. Dein Lehrwerk, Unterricht und eigene Wörter ergänzen ihn. Ein eigenes Vokabelheft mit neuen Wendungen, Aussprache und Beispielsätzen gehört dazu. Aktuelle Recherche, zusätzliche Lektüre und Lehrkraftfeedback bleiben weitere Aufgaben.</p></section><section class="panel"><h2>Quellen</h2><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section></div>`;
-	main
-		.querySelectorAll<HTMLButtonElement>("[data-lesson]")
-		.forEach(
-			(button) =>
-				void button.addEventListener("click", () =>
-					navigate(button.dataset.lesson),
-				),
-		);
+	main.innerHTML = `<div class="reference"><button type="button" class="text-button" id="back">← Zur Karte</button>
+		<h1>Merksätze &amp; Praxis</h1>
+		<p class="intro">Hier findest du alle Merksätze und Ideen zum Weiterüben.</p>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 hilft dir mit Tipps. In Level 2 wendest du das Gelernte in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind die Werkstatt und die Aufgaben eines Levels geschafft, bekommt dein Reisetagebuch eine neue Seite. Bei Hörtexten gehört das Zuhören dazu, bei Einladung und Nachricht auch dein eigener Text.</p></section>
+		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
+			<li>Die drei Hörtexte liest eine Computerstimme deines Geräts vor. Höre zusätzlich echte Aufnahmen mit verschiedenen Stimmen.</li>
+			<li>Sprich die Dialoge mit einem Partner. Eine Rückmeldung zur Aussprache gibt dir nur ein Mensch.</li>
+			<li>Führe ein Vokabelheft mit Artikel, Plural und Beispielsatz. Die App zeigt nur einen ausgewählten Wortschatz.</li>
+			<li>Für aktuelle Ereignisse und Zahlen brauchst du geprüfte Quellen und eine erwachsene Person.</li>
+		</ul></section>
+		<section class="panel"><h2>Merksätze</h2>${STAGES.map(
+			(stage) =>
+				`<details><summary lang="fr">${esc(stage.title)}</summary><ul class="source-list">${LESSONS.filter(
+					(lesson) => lesson.stage === stage.id,
+				)
+					.map(
+						(lesson) =>
+							`<li><button type="button" class="text-button" data-lesson="${lesson.id}" lang="fr">${esc(lesson.title)}</button><p>${esc(lesson.takeaway)}</p></li>`,
+					)
+					.join("")}</ul></details>`,
+		).join("")}</section>
+		<section class="panel"><h2>Quellen</h2><p class="small">Die Übungstexte und Dialoge sind eigens geschrieben; Personen, Preise und Termine sind erfunden. Lehrplanabgleich am 14. November 2026. Die Quellen öffnen erst auf deinen Klick.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section>
+	</div>`;
 }
-function showDialog(title: string, content: string): void {
-	dialog.innerHTML = `<div class="dialog-heading"><h2 id="dialog-title">${esc(title)}</h2><button type="button" class="icon-button" id="close-dialog" aria-label="Schließen">×</button></div>${content}`;
-	document
-		.querySelector("#close-dialog")
-		?.addEventListener("click", () => dialog.close());
+function showDialog(title: string, html: string): void {
+	dialog.innerHTML = `<div class="dialog-heading"><h2 id="dialog-title">${esc(title)}</h2><button type="button" class="icon-button" id="close-dialog" aria-label="Schließen">×</button></div>${html}`;
+	element("#close-dialog").addEventListener("click", () => dialog.close());
 	dialog.showModal();
 }
 function applyRoute(): void {
-	cancelSpeech();
+	stopListening();
 	const link = parseTrainingDeepLink(location.hash, location.search);
-	const rawParams = new URLSearchParams(location.hash.replace(/^#/, ""));
-	const requestedLesson =
-		rawParams.has("lesson") ||
-		new URLSearchParams(location.search).has("lesson");
+	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
 	routeNotice = "";
 	if (link.level) progress.level = link.level;
-	if (link.lessonId && findLesson(link.lessonId)) {
-		progress.activeLessonId = link.lessonId;
-		if (findLesson(link.lessonId)?.optional) progress.includeFoundations = true;
+	if (lesson) {
+		progress.activeLessonId = lesson.id;
+		openStop = lesson.stage;
+		wantedStep = hash.get("step");
 		view = "lesson";
-	} else if (requestedLesson) {
+	} else if (
+		hash.has("lesson") ||
+		new URLSearchParams(location.search).has("lesson")
+	) {
 		view = "path";
 		routeNotice =
-			"Diese Lektion ist nicht vorhanden. Wähle eine Lektion aus dem Lernpfad.";
-	} else view = rawParams.get("view") === "reference" ? "reference" : "path";
+			"Diese Lektion ist nicht vorhanden. Wähle eine Lektion auf der Karte.";
+	} else view = hash.get("view") === "reference" ? "reference" : "path";
 	persist();
 	render();
+	main.focus({ preventScroll: true });
+	toTop();
 }
-document.querySelector("#home")?.addEventListener("click", (event) => {
+element("#home").addEventListener("click", (event) => {
 	event.preventDefault();
 	navigate();
 });
-document.querySelector(".skip-link")?.addEventListener("click", (event) => {
+element(".skip-link").addEventListener("click", (event) => {
 	event.preventDefault();
 	main.focus();
 	main.scrollIntoView();
@@ -474,7 +270,7 @@ document
 				navigate(button.dataset.view === "reference" ? "reference" : undefined),
 			),
 	);
-document.querySelector("#theme")?.addEventListener("click", () => {
+element("#theme").addEventListener("click", () => {
 	const current =
 		document.documentElement.dataset.theme ??
 		(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -486,41 +282,53 @@ document.querySelector("#theme")?.addEventListener("click", () => {
 		/* Theme still changes for this visit. */
 	}
 });
-document
-	.querySelector("#zam")
-	?.addEventListener("click", () =>
-		showDialog(
-			"Mit ZAM behalten",
-			`<p>Für dieses Paket sind 120 Wiederholungsfragen vorbereitet. Jede führt zurück zu ihrer Lektion.</p><p>Die Karten stehen im Academy-Katalog. In ZAM erscheint es im Importmenü „Aus der ZAM Academy“, sobald ZAM die Academy-Zelle übernommen hat. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>.</p><p>Du kannst hier auch ohne Konto alle Lektionen offline üben.</p>`,
-		),
+const motionButton = element<HTMLButtonElement>("#motion");
+const showMotion = (): void =>
+	motionButton.setAttribute(
+		"aria-pressed",
+		String(document.documentElement.dataset.motion === "calm"),
 	);
-document.querySelector("#reset")?.addEventListener("click", () => {
+motionButton.addEventListener("click", () => {
+	const root = document.documentElement;
+	if (root.dataset.motion === "calm") delete root.dataset.motion;
+	else root.dataset.motion = "calm";
+	showMotion();
+	try {
+		localStorage.setItem(MOTION_KEY, root.dataset.motion ?? "");
+	} catch {
+		/* The calm view works for this visit. */
+	}
+});
+showMotion();
+element("#zam").addEventListener("click", () =>
+	showDialog(
+		"Mit ZAM behalten",
+		`<p>Zu jeder Lektion gehören drei Wiederholungsfragen für ZAM, zusammen ${LESSONS.length * 3}. Jede führt zurück zu ihrer Lektion.</p><p>Sie stehen im Academy-Katalog. In ZAM findest du sie unter „Aus der ZAM Academy“, sobald ZAM die Academy-Zelle übernommen hat. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>.</p><p>Hier kannst du ohne Konto weiterüben.</p>`,
+	),
+);
+element("#reset").addEventListener("click", () => {
 	showDialog(
 		"Fortschritt zurücksetzen?",
-		'<p>Deine lokalen Antworten und Häkchen dieses Französisch-Pakets werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button type="button" class="button danger" id="confirm-reset">Fortschritt löschen</button>',
+		'<p>Deine Texte, Sterne und Tagebuchseiten dieses Französisch-Pakets werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button type="button" class="button danger" id="confirm-reset">Fortschritt löschen</button>',
 	);
-	document.querySelector("#confirm-reset")?.addEventListener("click", () => {
+	element("#confirm-reset").addEventListener("click", () => {
 		progress = resetProgress(progress);
-		practiceAnswers.clear();
 		dialog.close();
 		navigate();
 	});
 });
 window.addEventListener("hashchange", applyRoute);
-window.addEventListener("pagehide", cancelSpeech);
+window.addEventListener("pagehide", stopListening);
 window.addEventListener("storage", (event) => {
 	if (event.key !== STORAGE_KEY) return;
 	// Read the current value: an older queued event must not undo a newer save.
 	const stored = loadProgress();
-	if (stored.resetAt > progress.resetAt) {
-		cancelSpeech();
-		practiceAnswers.clear();
-	}
 	progress = mergeProgress(stored, progress, baseline);
 	baseline = structuredClone(stored);
-	if (view === "path") renderPath();
+	if (view === "path") render();
 	else syncSavedState();
-	renderStats();
+	stats();
 });
-
+bindVoice(main);
+void offerVoice();
 applyRoute();

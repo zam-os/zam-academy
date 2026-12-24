@@ -78,8 +78,10 @@ The teaching language is German with original French practice materials.
 Progress and drafts stay in this browser. Some file:// browsers restrict
 local storage; the app explains when saving is unavailable.
 
-Level 1 counts towards core progress; Level 2 adds transfer practice.
-The visual workshop and Level 1 tasks count towards core progress.
+Lina and Noé travel through France by train. Every lesson has five steps:
+Entdecken, Verstehen, Werkstatt, Üben and Zeigen. Tasks come on Level 1
+(with a tip) and Level 2 (new situation, no tip). The workshop and the tasks
+of one level finish a lesson and add a page to the travel diary.
 Listening uses only an already installed French voice. If none is available,
 a partner can read the accessible transcript. Source links need internet.
 
