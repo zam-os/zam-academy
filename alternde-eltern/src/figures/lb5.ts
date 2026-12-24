@@ -120,7 +120,7 @@ export const LB5_FIGURES: Readonly<Record<string, FigureDef>> = {
       { id: "early", label: "Früh am Morgen", subtitle: "Kühle Luft hereinlassen", detail: "Nachts und früh ist es draußen am kühlsten. Danach Fenster schließen und Läden herunterlassen, bevor die Sonne auf die Scheiben scheint." },
       { id: "late-morning", label: "Vormittag", subtitle: "Schatten und Getränke", detail: "Walter bleibt im kühlsten Zimmer. Die Kanne steht in Reichweite. Wie viel es sein darf, hat Walter vorher in der Praxis erfragt." },
       { id: "afternoon", label: "Nachmittag", subtitle: "Die heißesten Stunden", detail: `Jetzt sollte jemand vorbeischauen. Ist Walter überhitzt und verwirrt oder benommen, ruft die Nachbarin sofort die ${R.notruf}.` },
-      { id: "evening", label: "Abend", subtitle: "Nach dem Tag fragen", detail: "„Wie voll ist die Kanne noch?“ lässt sich leichter beantworten als „Hast du genug getrunken?“. Klagt Walter über Schwindel oder Übelkeit, ist das ein Grund für die Praxis oder den Bereitschaftsdienst." },
+      { id: "evening", label: "Abend", subtitle: "Nach dem Tag fragen", detail: "„Wie voll ist die Kanne noch?“ lässt sich leichter beantworten als „Hast du genug getrunken?“. Eine leere Kanne beweist aber nicht, dass es gereicht hat. Klagt Walter über Schwäche, Schwindel oder Übelkeit, ruft in der Praxis oder beim Bereitschaftsdienst an." },
     ],
     renderSvg: (sel) => {
       const pack = (i: number): string => {
@@ -157,10 +157,10 @@ export const LB5_FIGURES: Readonly<Record<string, FigureDef>> = {
     caption: "Jeder Ring ist ein Tag mit 24 Stunden, oben ist Mitternacht. Farbig ist die Zeit, in der jemand zum Helfen im Dienst ist. Die ersten drei Ringe sind Beispiele. Die Reihenfolge ist keine Rangliste.",
     ariaLabel: "Vier Wohnformen im Vergleich",
     parts: [
-      { id: "home", label: "Zu Hause mit Hilfen", subtitle: "Bausteine für einzelne Stunden", detail: "Im Beispiel kommt morgens der Pflegedienst, danach ist Tagespflege. Abende, Nächte und Wochenenden liegen bei der Familie. Reicht das nicht mehr, wird es Zeit für einen anderen Weg." },
-      { id: "livein", label: "Betreuungskraft", subtitle: "Wohnt mit im Haushalt", detail: `Im Durchschnitt höchstens ${R.betreuungskraftZeit} Arbeit am Tag, dazu freie Tage und Urlaub. Ihr braucht ein eigenes Zimmer für sie, einen sauberen Vertrag und eine Vertretung.` },
-      { id: "assisted", label: "Betreutes Wohnen", subtitle: "Eigene Wohnung mit Ansprechperson", detail: "Der Name ist nicht geschützt, deshalb zählt der Vertrag. Fragt, was in der Pauschale steckt, was extra kostet und wer nachts auf den Notruf reagiert." },
-      { id: "home-care", label: "Pflegeheim", subtitle: "Tag und Nacht Personal", detail: "Passt, wenn Hilfe zu jeder Stunde nötig ist. Fragt nach den gesamten Kosten im Monat, nach den Nächten und danach, wie Mehmets Gewohnheiten Platz haben." },
+      { id: "home", label: "Zu Hause mit Hilfen", subtitle: "Bausteine für einzelne Stunden", detail: "Im Beispiel kommt morgens der Pflegedienst, danach ist Tagespflege. Abende, Nächte und Wochenenden liegen bei der Familie, nachts hilft ein Hausnotruf. Reicht das nicht mehr, wird es Zeit für einen anderen Weg." },
+      { id: "livein", label: "Betreuungskraft", subtitle: "Wohnt mit im Haushalt", detail: `Im Durchschnitt höchstens ${R.betreuungskraftZeit} Arbeit am Tag, dazu freie Tage und Urlaub. Auch Bereitschaft in der Nacht ist Arbeitszeit. Für Fachpflege kommt ein Pflegedienst dazu. Ihr braucht ein eigenes Zimmer für sie, einen sauberen Vertrag und eine Vertretung.` },
+      { id: "assisted", label: "Betreutes Wohnen", subtitle: "Eigene Wohnung mit Ansprechperson", detail: "Der Name ist nicht geschützt, deshalb zählt der Vertrag. Für den Pflegedienst schließt ihr einen eigenen. Fragt, was in der Pauschale steckt, was extra kostet und wer nachts auf den Notruf reagiert." },
+      { id: "home-care", label: "Pflegeheim", subtitle: "Tag und Nacht Personal", detail: "Passt, wenn Hilfe zu jeder Stunde nötig ist. Auch nachts ist Personal da, Fachkräfte pflegen im Haus. Fragt nach den gesamten Kosten im Monat, nach den Nächten und danach, wie Mehmets Gewohnheiten Platz haben." },
     ],
     renderSvg: (sel) =>
       svg(

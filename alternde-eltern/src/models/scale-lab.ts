@@ -107,7 +107,11 @@ export function evaluateScale(state: ScaleState) {
   if (!moved) summary = "Alex macht alles allein. Verteil die Aufgaben neu.";
   else if (refused.length) summary = refused.length === 1 ? "Eine Aufgabe kommt so nicht an und bleibt bei Alex." : `${refused.length} Aufgaben kommen so nicht an und bleiben bei Alex.`;
   else if (kept) summary = "Alex und Sam behalten beide ihren Schlaf und freie Zeit.";
-  else summary = `${short.map((p) => BASE_WEEK[p].name).join(" und ")} ${short.length === 1 ? "verliert" : "verlieren"} noch zu viel Schlaf und freie Zeit.`;
+  else {
+    // Hours moved between Alex and Sam are no relief: only the brother or a service takes something off both.
+    const loss = `${short.map((p) => BASE_WEEK[p].name).join(" und ")} ${short.length === 1 ? "verliert" : "verlieren"} zu viel Schlaf und freie Zeit.`;
+    summary = given.length ? `Das reicht noch nicht: ${loss}` : `Alex und Sam haben nur untereinander getauscht. ${loss}`;
+  }
 
   const names = (list: typeof tasks): string => list.map((t) => ("name" in t.service && t.doneBy === "dienst" ? `${t.short} (${t.service.name})` : t.short)).join(", ");
   return {
@@ -119,7 +123,7 @@ export function evaluateScale(state: ScaleState) {
     moved,
     heavy,
     statusLevel: (refused.length ? "hazard" : kept ? "ok" : "caution") as "ok" | "caution" | "hazard",
-    pill: refused.length ? "kommt so nicht an" : kept ? "Zeit für beide" : moved ? "wird leichter" : "alles bei Alex",
+    pill: refused.length ? "kommt so nicht an" : kept ? "Zeit für beide" : !moved ? "alles bei Alex" : given.length ? "reicht noch nicht" : "nur getauscht",
     summary,
     notes: [
       ...refused.map((t) => `${t.short}: ${t.reason}`),

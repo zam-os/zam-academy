@@ -901,7 +901,13 @@ describe("Hauptlabor 7: Zuhause-Check", () => {
       for (const risk of ["", "alter", "gering"]) {
         const state = act({ ...HOME_INITIAL, risk }, ...spots(s.id));
         expect([state.picked, state.early]).toEqual([[], true]);
-        expect(evaluateHome(state).summary).toBe("Erst das Risiko, dann die Wohnung. Die Stelle ist noch nicht vermerkt.");
+        const [ev, before] = [evaluateHome(state), evaluateHome({ ...HOME_INITIAL, risk })];
+        expect(ev.summary).toContain("Die Stelle ist noch nicht vermerkt");
+        // The verdict on a wrong answer stays in place, together with its reason.
+        expect([ev.notes, ev.statusLevel]).toEqual([before.notes, before.statusLevel]);
+        expect(ev.pill).toBe(risk ? before.pill : "erst das Risiko");
+        if (risk) expect(ev.summary.startsWith(before.summary) && ev.summary.endsWith("beantworte zuerst Frage 1 neu.")).toBe(true);
+        else expect(ev.summary).toBe("Erst das Risiko, dann die Wohnung. Die Stelle ist noch nicht vermerkt.");
       }
       expect(act(known, ...spots(s.id)).picked).toEqual([s.id]);
     }
@@ -920,6 +926,21 @@ describe("Hauptlabor 7: Zuhause-Check", () => {
       expect(html.match(/data-picked="true"/g)?.length ?? 0).toBe(n);
     }
     expect(labWith("home-check", { home: known })).toContain("Keine Stelle hat hier eine eigene");
+  });
+
+  it("marks daily and other spots in their colours, and names each answer in its own field of the picture", () => {
+    const all = labWith("home-check", { home: { ...known, picked: SPOTS.map((s) => s.id) } });
+    for (const s of SPOTS) expect(all, s.id).toMatch(new RegExp(`data-spot="${s.id}" data-picked="true"><circle [^>]*fill="var\\(--${s.daily ? "success" : "warn"}\\)"`));
+    for (const rug of RUG) {
+      for (const grip of GRIP) {
+        const html = labWith("home-check", { home: { ...known, rug: rug.id, grip: grip.id } });
+        for (const [name, c] of [["Der Läufer", rug], ["Der Haltegriff", grip]] as const) {
+          const field = html.slice(html.indexOf(`data-answer="${name}"`)).split("</g>")[0]!;
+          expect(field).toContain(`data-verdict="${c.verdict}"`);
+          expect(field).toContain(`>${c.short}</text>`);
+        }
+      }
+    }
   });
 
   it("puts every spot into its room, the daily ones on a way Hilde walks", () => {
@@ -1066,9 +1087,24 @@ describe("Hauptlabor 8: Belastungswaage", () => {
     expect((["sleep", "free", "kids"] as const).map((k) => none[k] - twelve[k])).toEqual([4, 4, 4]);
   });
 
+  it("calls hours moved between Alex and Sam an exchange, never a relief", () => {
+    const all = CARE_TASKS.reduce((n, t) => n + t.hours, 0);
+    const pills = new Map<string, number>();
+    for (const state of everyWay()) {
+      const ev = evaluateScale(state);
+      const together = ev.weeks.alex.care + ev.weeks.sam.care;
+      const expected = ev.refused.length ? "kommt so nicht an" : !ev.moved ? "alles bei Alex" : together === all ? "nur getauscht" : ev.kept ? "Zeit für beide" : "reicht noch nicht";
+      if (ev.pill !== expected || /leichter|\bnoch zu viel/.test(ev.pill + ev.summary)) throw new Error(`${JSON.stringify(state.who)}: ${ev.pill}`);
+      if (ev.pill === "nur getauscht" && !ev.summary.startsWith("Alex und Sam haben nur untereinander getauscht.")) throw new Error(ev.summary);
+      pills.set(ev.pill, (pills.get(ev.pill) ?? 0) + 1);
+    }
+    // Six tasks between two people give 64 ways; one of them leaves everything with Alex.
+    expect([pills.get("alles bei Alex"), pills.get("nur getauscht")]).toEqual([1, 63]);
+  });
+
   it("reaches each goal, also when Sam takes on too much first", () => {
     const shifted = give(SCALE_INITIAL, ["morgens", "sam"], ["tags", "sam"], ["abends", "sam"]);
-    expect(evaluateScale(shifted).summary).toBe("Sam verliert noch zu viel Schlaf und freie Zeit.");
+    expect(evaluateScale(shifted).summary).toBe("Alex und Sam haben nur untereinander getauscht. Sam verliert zu viel Schlaf und freie Zeit.");
     const far = give(SCALE_INITIAL, ["papiere", "bruder"]);
     expect(doneGoals(evaluateScale(far).goals)).toEqual(["fern"]);
     const services = give(SCALE_INITIAL, ["morgens", "dienst"], ["haushalt", "dienst"]);

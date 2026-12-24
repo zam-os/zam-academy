@@ -23,11 +23,11 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Rechnet mit Reibung. In einer Befragung von 450 erwachsenen Kindern aus 214 Familien in den USA gab es nach schweren Erkrankungen der Mutter mehr Spannungen, wenn jemand pflegte und wenn jemand das Gefühl hatte, die Mutter ziehe ein Kind vor. Wer das weiß, spricht es eher an, bevor es sich staut. Ein festes Gespräch im Monat hilft, auch am Telefon: Was läuft gut? Was ist zu viel? Was ändern wir?",
+        text: "Rechnet mit Reibung. In einer Befragung von 450 erwachsenen Kindern aus 214 Familien in den USA gab es nach schweren Erkrankungen der Mutter mehr Spannungen, wenn jemand pflegte und wenn jemand meinte, die Mutter ziehe für die künftige Pflege ein bestimmtes Kind vor. Wer das weiß, spricht es eher an, bevor es sich staut. Ein festes Gespräch im Monat hilft, auch am Telefon: Was läuft gut? Was ist zu viel? Was ändern wir?",
         claims: [
           {
             statement:
-              "In 214 Familien hingen Pflegeaufgaben und das Gefühl, die Mutter bevorzuge ein Kind, mit mehr Spannungen unter den Geschwistern zusammen.",
+              "In 214 Familien hingen Pflegeaufgaben und das Gefühl, die Mutter bevorzuge für die künftige Pflege ein Kind, mit mehr Spannungen unter den Geschwistern zusammen.",
             kind: "association",
             refs: ["suitor-2014"],
           },
@@ -73,7 +73,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: "Holt euch Hilfe, die zu euch passt. Am besten belegt ist Unterstützung, bei der Pflegende lernen, mit schwierigen Lagen umzugehen: In einem Londoner Programm mit acht Gesprächen ging es Angehörigen von Menschen mit Demenz auch nach sechs Jahren seelisch etwas besser als der Vergleichsgruppe. Ein Pflegekurs der Pflegekasse und die psychologische Online-Beratung für Pflegende gehen in diese Richtung. Tagespflege und Vertretung geben Zeit zurück. Ob sie auch die Stimmung heben, konnten vier kleine Versuche nicht zeigen. Probiert es aus und schaut nach einem Monat, ob es euch hilft.",
+        text: "Holt euch Hilfe, die zu euch passt. Am besten belegt ist Unterstützung, bei der Pflegende lernen, mit schwierigen Lagen umzugehen: In einem Londoner Programm mit acht Gesprächen ging es Angehörigen von Menschen mit Demenz auch nach sechs Jahren seelisch etwas besser als der Vergleichsgruppe. Ein Pflegekurs der Pflegekasse und die psychologische Online-Beratung, die pflegenden Angehörigen mit gesetzlicher Krankenversicherung offensteht, gehen in diese Richtung. Tagespflege und Vertretung geben Zeit zurück. Ob sie auch die Stimmung heben, konnten vier kleine Versuche nicht zeigen. Probiert es aus und schaut nach einem Monat, ob es euch hilft.",
         claims: [
           {
             statement:
@@ -88,7 +88,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
             refs: ["maayan-2014"],
           },
           {
-            statement: "Für pflegende Angehörige gibt es eine psychologische Online-Beratung.",
+            statement: "Für gesetzlich Versicherte, die sich um Pflegebedürftige kümmern, gibt es eine kostenlose psychologische Online-Beratung.",
             kind: "recommendation",
             refs: ["pflegen-und-leben"],
           },
@@ -371,7 +371,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       "Hilde isst nur noch wenig und schläft viel. Die Ärztin setzt sich zu Renate an den Küchentisch: „Gesund machen können wir Hilde nicht mehr. Aber wir können viel dafür tun, dass Hilde keine Schmerzen hat.“ Renate nickt. Und fragt sich, wer eigentlich „wir“ ist.",
     paragraphs: [
       {
-        text: "Palliativ heißt nicht, dass nichts mehr getan wird. Es heißt: Wenn Heilung nicht mehr möglich ist, geht es darum, Schmerzen, Atemnot und Angst zu lindern und die Tage so gut wie möglich zu machen. Das kann lange vor den letzten Tagen beginnen und geht zu Hause, im Pflegeheim, im Krankenhaus und im Hospiz. In Versuchen starben Menschen mit Palliativversorgung zu Hause häufiger dort, wo sie sein wollten, nämlich daheim, und hatten etwas weniger Beschwerden. Fragt deshalb früh und nicht erst, wenn es eilt.",
+        text: "Palliativ heißt nicht, dass nichts mehr getan wird. Es heißt: Wenn Heilung nicht mehr möglich ist, geht es darum, Schmerzen, Atemnot und Angst zu lindern und die Tage so gut wie möglich zu machen. Das kann lange vor den letzten Tagen beginnen und geht zu Hause, im Pflegeheim, im Krankenhaus und im Hospiz. In Studien starben Menschen mit Palliativversorgung zu Hause häufiger daheim und hatten etwas weniger Beschwerden. Am besten belegt ist das bei Krebs. Fragt deshalb früh und nicht erst, wenn es eilt.",
         claims: [
           {
             statement:
@@ -381,7 +381,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           },
           {
             statement:
-              "Palliativversorgung zu Hause erhöhte die Chance, zu Hause zu sterben, und verringerte Beschwerden etwas. Auf die Trauer der Angehörigen zeigte sich keine Wirkung.",
+              "Palliativversorgung zu Hause erhöhte die Chance, zu Hause zu sterben, und verringerte Beschwerden etwas, vor allem bei Menschen mit Krebs. Auf die Trauer der Angehörigen zeigte sich keine Wirkung.",
             kind: "experiment",
             refs: ["gomes-2013"],
           },
@@ -427,12 +427,12 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Wer nahe Angehörige in der letzten Lebensphase begleitet, kann sich bis zu ${R.begleitungDauer} ganz oder teilweise von der Arbeit freistellen lassen, in Betrieben mit ${R.pflegezeitAb}. Dafür braucht es ein ärztliches Zeugnis. In kleineren Betrieben könnt ihr eine Vereinbarung beantragen. Eine Nichte wie Renate gehört nach dem Gesetz nicht zu den nahen Angehörigen. Für Söhne und Töchter gilt das Recht auch dann, wenn die Mutter im Hospiz oder im Pflegeheim lebt.`,
+        text: `Wer nahe Angehörige in der letzten Lebensphase begleitet, kann sich bis zu ${R.begleitungDauer} ganz oder teilweise von der Arbeit freistellen lassen, in Betrieben mit ${R.pflegezeitAb}. Dafür braucht es ein ärztliches Zeugnis und ${R.pflegezeitVorlauf} vorher eine Ankündigung in Textform. Gehalt gibt es in dieser Zeit in der Regel nicht, dafür auf Antrag ein zinsloses Darlehen. In kleineren Betrieben könnt ihr eine Vereinbarung beantragen. Eine Nichte wie Renate gehört nach dem Gesetz nicht zu den nahen Angehörigen. Für Söhne und Töchter gilt das Recht auch dann, wenn die Mutter im Hospiz oder im Pflegeheim lebt.`,
         claims: [
           {
-            statement: `Beschäftigte können nahe Angehörige mit einer unheilbaren, weit fortgeschrittenen Krankheit und einer Lebenserwartung von Wochen oder wenigen Monaten bis zu ${R.begleitungDauer} begleiten und werden dafür ganz oder teilweise freigestellt. Der Anspruch gilt bei Arbeitgebern mit ${R.pflegezeitAb}, der Nachweis ist ein ärztliches Zeugnis.`,
+            statement: `Beschäftigte können nahe Angehörige mit einer unheilbaren, weit fortgeschrittenen Krankheit und einer Lebenserwartung von Wochen oder wenigen Monaten bis zu ${R.begleitungDauer} begleiten und werden dafür ganz oder teilweise freigestellt. Der Anspruch gilt bei Arbeitgebern mit ${R.pflegezeitAb}, der Nachweis ist ein ärztliches Zeugnis. Die Ankündigung muss spätestens ${R.pflegezeitVorlauf} vorher in Textform kommen. Auf Antrag gibt es ein zinsloses Darlehen.`,
             kind: "law",
-            refs: ["pflegezg-3", "pflegezg-4", "pflegezg-7"],
+            refs: ["pflegezg-3", "pflegezg-4", "pflegezg-7", "fpfzg-3"],
           },
           {
             statement: "Auch wer eine sterbende Person in einer Einrichtung begleitet, kann sich dafür von der Arbeit freistellen lassen.",
@@ -442,7 +442,22 @@ export const LB6_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Ist Hilde zu Hause gestorben, muss nichts in Minuten geschehen. Setzt euch, haltet inne, ruft Menschen an, die Abschied nehmen möchten. Dann verständigt ihr die Hausarztpraxis oder die ${R.bereitschaft}, denn eine Ärztin oder ein Arzt muss den Tod bescheinigen. Im Heim und im Krankenhaus kümmert sich die Einrichtung darum. Beim Standesamt muss der Tod spätestens ${R.sterbefallFrist} angezeigt werden, das übernimmt meist das Bestattungsunternehmen. Holt mehrere Angebote ein und lasst euch nicht drängen. Bestellt mehrere Sterbeurkunden, denn viele Stellen wollen eine sehen. Ein Testament gebt ihr gleich beim Nachlassgericht ab.`,
+        text: `Findest du jemanden unerwartet leblos oder bist du nicht sicher, ob ein Mensch noch lebt, ruf sofort die ${R.notruf}. War Hildes Tod erwartet, muss nichts in Minuten geschehen. Setzt euch, haltet inne, ruft Menschen an, die Abschied nehmen möchten. Dann verständigt ihr die Hausarztpraxis oder die ${R.bereitschaft}, denn eine Ärztin oder ein Arzt muss den Tod bescheinigen. Im Heim und im Krankenhaus kümmert sich die Einrichtung darum. Wie lange Hilde zu Hause bleiben darf, regelt das Bundesland. In vielen Ländern sind es ${R.ueberfuehrung}. Ruft deshalb spätestens am nächsten Tag ein Bestattungsunternehmen an. Viele sind auch am Wochenende erreichbar.`,
+        claims: [
+          {
+            statement: `Reagiert ein Mensch nicht, prüft man die Atmung und ruft die ${R.notruf}.`,
+            kind: "recommendation",
+            refs: ["drk-bewusstlos"],
+          },
+          {
+            statement: `Stirbt jemand zu Hause, stellt die Hausarztpraxis oder der ärztliche Bereitschaftsdienst den Totenschein aus. Danach muss die verstorbene Person innerhalb der Frist überführt werden, die im Bundesland gilt, in vielen Ländern sind es ${R.ueberfuehrung}.`,
+            kind: "recommendation",
+            refs: ["test-todesfall"],
+          },
+        ],
+      },
+      {
+        text: `In den Tagen danach hilft das Bestattungsunternehmen bei vielem. Holt trotzdem zwei Angebote ein, mit den Preisen schriftlich, und lasst euch nicht drängen. Einzelheiten der Trauerfeier haben Zeit. Beim Standesamt muss der Tod spätestens ${R.sterbefallFrist} angezeigt werden, das übernimmt meist das Unternehmen. Bestellt mehrere Sterbeurkunden, denn viele Stellen wollen eine sehen. Ein Testament gebt ihr gleich beim Nachlassgericht ab. Könnte es Schulden geben, lasst euch schnell beraten: Ein Erbe lässt sich in der Regel nur binnen ${R.ausschlagung} ausschlagen, und ein einfacher Brief genügt dafür nicht. Verkauft, verschenkt und verteilt bis zur Entscheidung nichts.`,
         claims: [
           {
             statement: `Ein Todesfall ist dem Standesamt spätestens ${R.sterbefallFrist} anzuzeigen. Dazu sind der Reihe nach die Menschen verpflichtet, die mit der Person zusammenlebten, in deren Wohnung sie starb oder die dabei waren. Krankenhäuser und Heime zeigen den Tod selbst an.`,
@@ -451,9 +466,14 @@ export const LB6_LESSONS: readonly Lesson[] = [
           },
           {
             statement:
-              "Stirbt jemand zu Hause, stellt die Hausarztpraxis oder der ärztliche Bereitschaftsdienst den Totenschein aus. Empfohlen werden mehrere Angebote von Bestattungsunternehmen und mehrere Sterbeurkunden. Ein Testament gehört sofort zum Nachlassgericht.",
+              "Empfohlen werden mehrere Angebote von Bestattungsunternehmen und mehrere Sterbeurkunden. Ein Testament gehört sofort zum Nachlassgericht. Wer ein Erbe vielleicht ausschlägt, sichert die Wohnung nur und verfügt nicht über den Nachlass. Ausgeschlagen wird zur Niederschrift beim Nachlassgericht oder öffentlich beglaubigt.",
             kind: "recommendation",
             refs: ["test-todesfall"],
+          },
+          {
+            statement: `Eine Erbschaft kann man nur binnen ${R.ausschlagung} ausschlagen. Die Frist beginnt, wenn man vom Erbfall und vom Grund des eigenen Erbrechts weiß, bei einem Testament nicht vor der Bekanntgabe durch das Nachlassgericht. In manchen Fällen mit Bezug zum Ausland ist sie länger.`,
+            kind: "law",
+            refs: ["bgb-1944"],
           },
         ],
       },
@@ -470,7 +490,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Palliativ heißt lindern, nicht aufgeben. Fragt früh nach SAPV-Team, Hospizdienst und Hospiz und klärt, wen ihr nachts anruft. Nach dem Tod ist Zeit für den Abschied, und lange, lähmende Trauer verdient Hilfe.",
+      "Palliativ heißt lindern, nicht aufgeben. Fragt früh nach SAPV-Team, Hospizdienst und Hospiz und klärt, wen ihr nachts anruft. Nach einem erwarteten Tod ist Zeit für den Abschied, und lange, lähmende Trauer verdient Hilfe.",
     safetyNotes: safety("lifeWeary", "onCall"),
     safetyFirst: true,
     figureId: "care-signpost",
@@ -506,7 +526,7 @@ export const LB6_LESSONS: readonly Lesson[] = [
           feedback: "Ein Hospiz ist für diese Zeit gemacht. Weil Plätze knapp sein können, lohnt sich frühes Fragen.",
         },
         {
-          text: "Hilde ist in der Nacht ruhig zu Hause gestorben.",
+          text: "Hilde ist in der Nacht zu Hause gestorben, ruhig und von allen erwartet.",
           target: 3,
           feedback: "Eine Ärztin oder ein Arzt muss den Tod bescheinigen. Vorher ist Zeit, sich zu setzen und Abschied zu nehmen.",
         },
@@ -536,17 +556,17 @@ export const LB6_LESSONS: readonly Lesson[] = [
       },
       2: {
         prompt:
-          "Hilde ist am Freitagabend zu Hause gestorben. Schreib für Renate einen Plan bis Dienstag: Was geschieht noch am Abend, was am Wochenende, was am Montag und Dienstag? Und was darf warten?",
+          "Hilde ist am Freitagabend zu Hause gestorben, wie es alle erwartet hatten. Schreib für Renate einen Plan bis Dienstag: Was geschieht noch am Abend, was am Wochenende, was am Montag und Dienstag? Und was darf warten?",
         hints: [
           "Was muss als Erstes geschehen, und was ist nur gefühlt eilig?",
           "Welche Papiere werden gebraucht, und wer hilft beim Suchen?",
           "Wer ist bei Renate?",
         ],
         model:
-          "Am Abend ruft Renate den Bereitschaftsdienst an, damit der Tod bescheinigt wird, und danach die Nachbarin und Hildes beste Freundin. Sie sitzen zusammen und nehmen Abschied. Am Samstag sucht Renate Ausweis, Geburtsurkunde, eine mögliche Verfügung zur Bestattung und das Testament. Dann holt Renate zwei Angebote von Bestattungsunternehmen ein und fragt, wer den Tod beim Standesamt anzeigt und bis wann. Am Montag bestätigt Renate den Auftrag, bestellt mehrere Sterbeurkunden und gibt das Testament beim Nachlassgericht ab. Am Dienstag informiert Renate Krankenkasse und Rentenversicherung. Wohnung, Verträge und Kleiderschrank dürfen warten. Die Freundin schläft bis Sonntag bei Renate.",
+          "Am Abend ruft Renate den Bereitschaftsdienst an, damit der Tod bescheinigt wird, und danach die Nachbarin und Hildes beste Freundin. Sie sitzen zusammen und nehmen Abschied. Am Samstagvormittag sucht Renate Ausweis, Geburtsurkunde, eine mögliche Verfügung zur Bestattung und das Testament. Dann ruft Renate zwei Bestattungsunternehmen an, lässt sich die Preise schriftlich schicken und beauftragt noch am Samstag eines davon. Renate fragt, bis wann Hilde überführt sein muss und wer den Tod beim Standesamt anzeigt. Am Montag bestellt Renate mehrere Sterbeurkunden und gibt das Testament beim Nachlassgericht ab. Am Dienstag informiert Renate Krankenkasse und Rentenversicherung und prüft, ob es Schulden gibt, denn dann eilt eine Beratung zum Erbe. Der Blumenschmuck darf warten, und aus der Wohnung nimmt niemand etwas mit, bis feststeht, wer erbt. Die Freundin schläft bis Sonntag bei Renate.",
         criteria: [
           "Zuerst kommen Bescheinigung und Abschied.",
-          "Standesamt, Bestattung und Testament haben einen Platz im Plan.",
+          "Das Bestattungsunternehmen ist schon am Samstag beauftragt, Standesamt und Testament haben einen Platz im Plan.",
           "Es steht dabei, was warten darf und wer Renate zur Seite steht.",
         ],
       },

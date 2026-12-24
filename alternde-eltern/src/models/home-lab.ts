@@ -127,15 +127,17 @@ export function evaluateHome(state: HomeState) {
   const grip = verdictOf(GRIP, state.grip);
 
   let summary: string;
-  if (state.early) summary = "Erst das Risiko, dann die Wohnung. Die Stelle ist noch nicht vermerkt.";
-  else if (!risk) summary = "Schätz zuerst Hildes Sturzrisiko ein.";
-  else if (!known) summary = risk.verdict === "hazard" ? "So wird Hildes Risiko unterschätzt." : "Das Ergebnis stimmt, der Grund trägt aber nicht.";
+  if (!risk) summary = state.early ? "Erst das Risiko, dann die Wohnung. Die Stelle ist noch nicht vermerkt." : "Schätz zuerst Hildes Sturzrisiko ein.";
+  else if (!known) {
+    // A spot tried after a wrong answer: the verdict on that answer stays, and says why the spot is not noted.
+    summary = `${risk.verdict === "hazard" ? "So wird Hildes Risiko unterschätzt." : "Das Ergebnis stimmt, der Grund trägt aber nicht."}${state.early ? " Die Stelle ist noch nicht vermerkt, beantworte zuerst Frage 1 neu." : ""}`;
+  }
   else if (!picked.length) summary = "Hildes Risiko ist erhöht. Jetzt lohnt sich der Rundgang.";
   else if (far.length) summary = far.length === 1 ? "Eine Stelle liegt nicht auf Hildes täglichen Wegen." : `${far.length} Stellen liegen nicht auf Hildes täglichen Wegen.`;
   else if (missing) summary = missing === 1 ? "Guter Anfang. Eine Stelle fehlt noch." : `Guter Anfang. Es fehlen noch ${missing} Stellen.`;
   else summary = `${daily.length === SPOT_GOAL ? "Drei" : daily.length} Stellen auf Hildes täglichen Wegen: Damit könnt ihr anfangen.`;
 
-  const pill = state.early ? "erst das Risiko" : !risk ? "noch offen" : !known ? "Risiko prüfen" : far.length ? "das kann warten" : found ? "guter Rundgang" : "Rundgang läuft";
+  const pill = !risk ? (state.early ? "erst das Risiko" : "noch offen") : !known ? "Risiko prüfen" : far.length ? "das kann warten" : found ? "guter Rundgang" : "Rundgang läuft";
   return {
     risk,
     known,
@@ -145,11 +147,11 @@ export function evaluateHome(state: HomeState) {
     found,
     rug,
     grip,
-    statusLevel: (found ? "ok" : !state.early && risk?.verdict === "hazard" ? "hazard" : "caution") as "ok" | "caution" | "hazard",
+    statusLevel: (found ? "ok" : risk?.verdict === "hazard" ? "hazard" : "caution") as "ok" | "caution" | "hazard",
     pill,
     summary,
     notes: [
-      ...(risk && !known && !state.early ? [risk.feedback] : []),
+      ...(risk && !known ? [risk.feedback] : []),
       ...(known && !picked.length ? [risk!.feedback] : []),
       ...far.map((s) => `Stelle ${s.nr} kann warten. ${s.hint}`),
       ...daily.map((s) => `Stelle ${s.nr}: ${s.hint}`),

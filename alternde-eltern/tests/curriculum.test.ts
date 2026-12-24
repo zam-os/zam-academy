@@ -159,6 +159,39 @@ describe("curriculum & German learner-text conventions", () => {
     expect(raw["../README.md"]).toContain(`${STAGES.length} Lernbereiche, ${LESSONS.length} Lektionen, ${labs} Hauptlabore und ${cards} ZAM-Karten in ${cell.atoms.length} Atomen`);
     expect(cell.description).toContain(`Lernbereiche 1 bis ${STAGES.length}`);
     expect(cell.description).toContain(`${cards} Karten in ${cell.atoms.length} Atomen`);
+    const registry = import.meta.glob("../../academy.json", { import: "default", eager: true }) as Record<string, { faecher: unknown; world_subjects: unknown }>;
+    const entry = /"app":"alternde-eltern".*?"desc":"([^"]*)"/.exec(JSON.stringify(registry["../../academy.json"]))?.[1];
+    expect(entry).toContain(`LB 1 bis LB ${STAGES.length}`);
+  });
+
+  /** Read against the sources by hand. A right and a wrong answer that change places would teach the opposite. */
+  it("marks the right answer of every quick check as right", () => {
+    const right: Readonly<Record<string, string>> = {
+      "ploetzlich-verwirrt-notfall": "Die 112 rufen",
+      "veraenderungen-beobachten": "„Am 3. und am 9. November",
+      "vergesslichkeit-abklaeren": "Einen Termin in der Hausarztpraxis",
+      "hoeren-sehen-kontakt": "Das Radio ausschalten",
+      "selbstbestimmung-achten": "Offen sagen, was dir Sorgen macht",
+      "hilfe-anbieten": "„Möchtest du den Einkauf lieber",
+      "reden-bei-demenz": "„Dir ist wichtig",
+      "autofahren-ansprechen": "Walter bald in Ruhe darauf ansprechen",
+      "vollmacht-und-betreuung": "Niemand aus der Familie von selbst",
+      "patientenverfuegung-wuensche": "Es bleibt offen, in welcher Lage",
+      "notfallmappe-digital": "Eine dünne Mappe am festen Platz",
+      "telefonbetrug-erkennen": "Auflegen und die Polizei selbst",
+      "pflegegrad-beantragen": "„Beim Waschen und Anziehen hilft",
+      "leistungen-kombinieren": "Es bleibt gleich",
+      "beruf-und-pflege": "Dem Betrieb gleich Bescheid geben",
+      "klinik-und-entlassung": "Heute noch den Sozialdienst anrufen",
+      "sturz-und-wohnung": "Mit Hilde die täglichen Wege abgehen",
+      "medikamente-trinken-hitze": "Alle Packungen mitnehmen",
+      "wohnen-wenn-es-nicht-mehr-geht": "Eine Person allein darf das nicht leisten",
+      "aufgaben-teilen-entlastung": "„Übernimm ab Montag",
+      "krise-und-gewalt": "Aufhören, kurz aus dem Zimmer gehen",
+      "abschied-und-trauer": "Nach einer Verordnung für ein SAPV-Team",
+    };
+    expect(Object.keys(right)).toEqual(LESSONS.map((l) => l.id));
+    for (const l of LESSONS) expect(l.quiz.answer.startsWith(right[l.id]!), l.id).toBe(true);
   });
 
   it("gives every lesson a figure, a quiz, a workshop and two distinct task levels", () => {
@@ -361,7 +394,7 @@ describe("safety and honesty of the content", () => {
       // Amounts of the care insurance are written with the sign, invented sums in a story with the word.
       if (!name.endsWith("/sources.ts")) expect(text, name).not.toMatch(/\d[\d\s\u00a0\u202f]*€/);
       expect(text, name).not.toMatch(/\b(?:12,5|27|47,5|70|90)(?:\s|\u00a0)Punkte/);
-      expect(text, name).not.toMatch(/sechs (?:Monate|Wochen)|\d+(?:[\s ]|&nbsp;)?(?:Euro|€) (?:je|pro)|\b10 Euro\b|mindestens drei\b/);
+      expect(text, name).not.toMatch(/sechs (?:Monate|Wochen)|\b36 Stunden|\d+(?:[\s ]|&nbsp;)?(?:Euro|€) (?:je|pro)|\b10 Euro\b|mindestens drei\b/);
       const spans = [...text.matchAll(/(?<![\wäöü])((?:zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|\d+)(?:[\s ]|&nbsp;)(?:Monaten?|Wochen|Tagen?))(?![\wäöü])/g)].map((m) => m[1]!);
       if (spans.length) known[name.split("/").pop()!] = [...new Set(spans)].sort();
     }
@@ -438,7 +471,7 @@ describe("safety and honesty of the content", () => {
       if (/§/.test(c.statement)) expect(c.kind, c.statement).toBe("law");
       if (c.kind === "association") expect(c.statement).not.toMatch(/\b(senkt|senkte|verhindert|verlängert|schützt)\b/);
     }
-    expect(claims.filter((c) => c.kind === "law")).toHaveLength(71);
+    expect(claims.filter((c) => c.kind === "law")).toHaveLength(72);
     expect(textOf("hoeren-sehen-kontakt")).toMatch(/Ob die Einsamkeit der Grund war, lässt sich daraus nicht ablesen/);
   });
 
@@ -610,7 +643,13 @@ describe("safety and honesty of the content", () => {
     const text = textOf("medikamente-trinken-hitze");
     expect(findLesson("medikamente-trinken-hitze")!.takeaway).toMatch(/Setzt nichts eigenmächtig ab, teilt und ergänzt nichts/);
     expect(text).toMatch(/keiner, es wegzulassen/);
-    expect(text).toMatch(/weder am Durst noch am trockenen Mund noch an der Farbe des Urins sicher erkennen/);
+    // Hooper 2015 lists the amount somebody drank among the signs that prove nothing on their own.
+    const thirst = findLesson("medikamente-trinken-hitze")!.paragraphs.find((p) => p.claims.some((c) => c.refs.includes("hooper-2015")))!;
+    expectInOrder(thirst.text, ["kein einzelnes Zeichen sicher", "Durst", "trockene Mund", "Farbe des Urins", "auch nicht die Trinkmenge", "schwach oder schwindlig", R.bereitschaft, "plötzlich verwirrt", R.notruf]);
+    expect(thirst.claims[0]!.statement).toMatch(/noch die Trinkmenge zeigen für sich allein zuverlässig/);
+    expect(card("wassermangel-kein-einzelzeichen").concept).toMatch(/^Auf kein einzelnes Zeichen, auch nicht auf die Trinkmenge/);
+    expect(FIGURES["plan-and-heat"]!.parts[4]!.detail).toMatch(/Eine leere Kanne beweist aber nicht/);
+    expect(`${everything}\n${JSON.stringify(cell)}`).not.toMatch(/Achte deshalb auf die Menge|sagt mehr als die Frage/);
     // Every amount to drink comes with its exception.
     for (const p of findLesson("medikamente-trinken-hitze")!.paragraphs) if (/Liter/.test(p.text)) expect(p.text).toMatch(/Herz- oder Nierenschwäche/);
     for (const m of text.matchAll(/Hitzschlag[^.]*\.([^.]*)/g)) expect(m[0]).not.toMatch(/abwarten/);
@@ -663,8 +702,16 @@ describe("safety and honesty of the content", () => {
     expect(card("hospizdienst-aufgabe").concept).toMatch(/hören zu/);
     // A niece is no close relative in the sense of the act.
     expect(text).toMatch(/Eine Nichte wie Renate gehört nach dem Gesetz nicht zu den nahen Angehörigen/);
-    expect(text).toMatch(/muss nichts in Minuten geschehen/);
-    expectInOrder(findLesson("abschied-und-trauer")!.paragraphs[5]!.text, ["keine Krankheit", "mehr als einem halben Jahr", "selbst nicht mehr leben zu wollen", "gleich Hilfe"]);
+    const [, , , , hours, days, grief] = findLesson("abschied-und-trauer")!.paragraphs.map((p) => p.text) as [string, string, string, string, string, string, string];
+    // Time to say goodbye is only there when the death was expected and is certain.
+    expectInOrder(hours, ["unerwartet leblos", "nicht sicher", R.notruf, "War Hildes Tod erwartet", "nichts in Minuten", R.bereitschaft, "regelt das Bundesland", R.ueberfuehrung, "am nächsten Tag ein Bestattungsunternehmen"]);
+    expectInOrder(days, [R.sterbefallFrist, "Schulden", R.ausschlagung, "Verkauft, verschenkt und verteilt bis zur Entscheidung nichts"]);
+    const plan = findLesson("abschied-und-trauer")!.tasks[2];
+    expect(plan.prompt).toMatch(/wie es alle erwartet hatten/);
+    expectInOrder(plan.model, ["Bereitschaftsdienst", "Am Samstagvormittag", "beauftragt noch am Samstag", "überführt", "Am Montag", "Testament", "Schulden", "wer erbt"]);
+    // Gomes 2013 counted deaths at home, not wishes fulfilled.
+    expect(text).not.toMatch(/wo sie sein wollten/);
+    expectInOrder(grief, ["keine Krankheit", "mehr als einem halben Jahr", "selbst nicht mehr leben zu wollen", "gleich Hilfe"]);
   });
 
   it("tells the same about Hilde in quiz, calculator and picture of the day", () => {
@@ -886,6 +933,10 @@ describe("figures", () => {
   it("gives every task on the board a name and every step an exit", () => {
     const board = renderFigure("task-board", 0);
     for (const c of BOARD) expect(board.match(new RegExp(`data-task="${c.name}"`, "g")), c.name).toHaveLength(c.tasks.length);
+    // On a phone the text below the picture has to carry what the small print says.
+    const told = (id: string): string => FIGURES[id]!.parts.map((x) => x.detail).join(" ");
+    for (const word of ["Abendessen", "Zubettgehen", "Samstag", "Augenarztpraxis", "Rechnungen", "um sieben", "Waschen und Anziehen", "dienstags und freitags", "Urlaub", "nächsten Termin"]) expect(told("task-board"), word).toContain(word);
+    for (const word of ["Hausnotruf", "Bereitschaft in der Nacht ist Arbeitszeit", "Notruf", "einen eigenen", "Auch nachts ist Personal da"]) expect(told("living-options"), word).toContain(word);
     const stairs = renderFigure("escalation-steps", 0);
     const heights = [...stairs.matchAll(/data-step-height="(\d+)"/g)].map((m) => Number(m[1]));
     expect(heights).toHaveLength(4);

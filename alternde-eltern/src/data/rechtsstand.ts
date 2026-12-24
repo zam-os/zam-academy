@@ -142,6 +142,10 @@ export const ANGABEN = {
   begleitungDauer: angabe("drei Monate", "pflegezg-4"),
   /** § 28 PStG: last day to report a death. */
   sterbefallFrist: angabe("am dritten Werktag nach dem Todestag", "pstg-28"),
+  /** Time until a dead person has to leave the home. State law; this is the period of many states, not of all. */
+  ueberfuehrung: angabe("36 Stunden", "test-todesfall"),
+  /** § 1944 Abs. 1 BGB: how long an heir can refuse. Longer in some cases with a link to another country. */
+  ausschlagung: angabe("sechs Wochen", "bgb-1944"),
 } as const satisfies Readonly<Record<string, Angabe>>;
 
 export type AngabeKey = keyof typeof ANGABEN;

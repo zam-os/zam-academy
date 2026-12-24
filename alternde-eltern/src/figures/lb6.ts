@@ -11,7 +11,7 @@ export const BOARD: readonly { readonly name: string; readonly place: string; re
 const STAIRS: readonly { readonly name: string; readonly rows: readonly [string, string]; readonly exit: readonly [string, string]; readonly tone: Tone }[] = [
   { name: "Angespannt", rows: ["müde und", "gereizt"], exit: ["Pause einplanen,", "jemanden anrufen"], tone: "ok" },
   { name: "Laut", rows: ["Die Stimme kippt,", "Worte werden hart."], exit: ["Aufhören. Das", "Waschen kann warten."], tone: "a" },
-  { name: "Grob", rows: ["Der Griff wird fest,", "„Gleich knallt es.“"], exit: ["Abstand: aus dem", "Zimmer gehen"], tone: "b" },
+  { name: "Grob", rows: ["Der Griff wird fest,", "„Gleich knallt es.“"], exit: ["Abstand nehmen,", "Hilfe dazuholen"], tone: "b" },
   { name: "Passiert", rows: ["Jemand ist verletzt,", "am Körper oder innen."], exit: ["Versorgen und", "heute noch erzählen"], tone: "warn" },
 ];
 const STEP_BASE = 218;
@@ -31,11 +31,11 @@ export const LB6_FIGURES: Readonly<Record<string, FigureDef>> = {
     caption: "Ein Beispiel für Gerda. Auf jeder Karte steht eine ganze Aufgabe. Was unten liegt, trägt am Ende meist Alex.",
     ariaLabel: "Aufgabentafel mit vier Spalten und einer Ablage",
     parts: [
-      { id: "alex", label: "Alex", subtitle: "Vor Ort, aber nicht für alles", detail: "Alex behält, was Alex gern macht und verlässlich schafft. Was dazukommt, wandert auf die Tafel und nicht still in Alex’ Kalender." },
-      { id: "sam", label: "Sam", subtitle: "Auch Partner brauchen klare Aufgaben", detail: "Sam übernimmt zwei feste Dinge. Wird es zu viel, sprechen beide darüber, bevor Schlaf und Zeit mit den Kindern verschwinden." },
-      { id: "brother", label: "Bruder", subtitle: "Aus der Ferne eine ganze Aufgabe", detail: "Rechnungen und Anträge gehen mit Fotos der Post und einer Vollmacht von Gerda. Der Anruf am Abend hält Kontakt und entlastet Alex." },
-      { id: "services", label: "Dienste", subtitle: "Fremde Hände für feste Zeiten", detail: "Einen Teil davon bezahlt bei einem Pflegegrad die Pflegekasse. Die Suche nach einem Dienst ist selbst eine Aufgabe und braucht einen Namen." },
-      { id: "open", label: "Noch offen", subtitle: "Was niemand aufgeschrieben hat", detail: "An alles denken, Ersatz suchen, nachts wachliegen: Das sieht niemand. Schreibt es auf, dann könnt ihr es verteilen." },
+      { id: "alex", label: "Alex", subtitle: "Vor Ort, aber nicht für alles", detail: "Alex hilft beim Abendessen und beim Zubettgehen und fragt Gerda, was jetzt wichtig ist. Was dazukommt, wandert auf die Tafel und nicht still in Alex’ Kalender." },
+      { id: "sam", label: "Sam", subtitle: "Auch Partner brauchen klare Aufgaben", detail: "Sam kauft am Samstag ein und fährt Gerda zur Augenarztpraxis. Wird es zu viel, sprechen beide darüber, bevor Schlaf und Zeit mit den Kindern verschwinden." },
+      { id: "brother", label: "Bruder", subtitle: "Aus der Ferne eine ganze Aufgabe", detail: "Rechnungen und Anträge gehen mit Fotos der Post und einer Vollmacht von Gerda. Der Anruf jeden Abend um sieben hält Kontakt und entlastet Alex." },
+      { id: "services", label: "Dienste", subtitle: "Fremde Hände für feste Zeiten", detail: "Der Pflegedienst hilft morgens beim Waschen und Anziehen, dienstags und freitags ist Gerda in der Tagespflege. Einen Teil davon bezahlt bei einem Pflegegrad die Pflegekasse. Die Suche nach einem Dienst ist selbst eine Aufgabe und braucht einen Namen." },
+      { id: "open", label: "Noch offen", subtitle: "Was niemand aufgeschrieben hat", detail: "Wer vertritt Alex im Urlaub, wer macht den nächsten Termin aus, wer denkt an alles? Das sieht niemand. Schreibt es auf, dann könnt ihr es verteilen." },
     ],
     renderSvg: (sel) =>
       svg(

@@ -215,29 +215,45 @@ export const LB5_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Eine gute Adresse ist die Apotheke. Wer dauerhaft mindestens ${R.medikationsberatungAb} verordnete Medikamente nimmt, die im ganzen Körper wirken oder inhaliert werden, kann dort ${R.medikationsberatungTakt} alles gemeinsam durchgehen lassen, auch die Mittel ohne Rezept. Nehmt dafür die ganze Schachtel mit. Fragt dabei auch, welche Tabletten in einen Wochendosierer dürfen, denn nicht jede verträgt es, ohne Packung zu liegen. Ein solches Kästchen zeigt auf einen Blick, ob der Mittwoch schon genommen ist. Walter füllt es selbst, solange das gut klappt, und Kim sieht beim Besuch mit hin.`,
+        text: `Eine gute Adresse ist die Apotheke. Wer dauerhaft mindestens ${R.medikationsberatungAb} verordnete Medikamente nimmt, die im ganzen Körper wirken oder inhaliert werden, kann dort ${R.medikationsberatungTakt} alles gemeinsam durchgehen lassen, auch die Mittel ohne Rezept. Ändern sich auf einmal mehrere Medikamente, geht das auch früher. Nehmt dafür die ganze Schachtel mit. Fragt dabei auch, welche Tabletten in einen Wochendosierer dürfen, denn nicht jede verträgt es, ohne Packung zu liegen. Ein solches Kästchen zeigt auf einen Blick, ob der Mittwoch schon genommen ist. Walter füllt es selbst, solange das gut klappt, und Kim sieht beim Besuch mit hin.`,
         claims: [
           {
-            statement: `Bei mindestens ${R.medikationsberatungAb} dauerhaft verordneten Medikamenten mit Wirkung im ganzen Körper oder zum Inhalieren gibt es ${R.medikationsberatungTakt} eine erweiterte Beratung in der Apotheke. Geprüft wird die gesamte Medikation, auch die ohne Rezept, zum Beispiel auf doppelte Mittel und Wechselwirkungen.`,
+            statement: `Bei mindestens ${R.medikationsberatungAb} dauerhaft verordneten Medikamenten mit Wirkung im ganzen Körper oder zum Inhalieren gibt es ${R.medikationsberatungTakt} eine erweiterte Beratung in der Apotheke. Geprüft wird die gesamte Medikation, auch die ohne Rezept, zum Beispiel auf doppelte Mittel und Wechselwirkungen. Nach einer erheblichen Umstellung, also wenn in kurzer Zeit drei oder mehr dieser Medikamente neu oder anders sind, ist die Beratung schon vorher wieder möglich.`,
             kind: "recommendation",
             refs: ["abda-poly"],
           },
         ],
       },
       {
-        text: "Beim Trinken täuschen einfache Zeichen. Ob jemand zu wenig getrunken hat, lässt sich weder am Durst noch am trockenen Mund noch an der Farbe des Urins sicher erkennen. Achte deshalb auf die Menge. Als Richtwert an heißen Tagen gelten mindestens 1,5 bis 2 Liter, über den Tag verteilt. Bei Herz- oder Nierenschwäche kann das zu viel sein. Dann gilt, was die Praxis festlegt. Eine Kanne, die abends leer sein soll, sagt mehr als die Frage „Hast du genug getrunken?“.",
+        text: "Genug zu trinken lässt sich planen. Als Richtwert an heißen Tagen gelten mindestens 1,5 bis 2 Liter, über den Tag verteilt. Bei Herz- oder Nierenschwäche kann das zu viel sein. Dann gilt, was die Praxis festlegt. Eine Kanne in Reichweite hilft beim Planen, und „Wie voll ist die Kanne noch?“ lässt sich leichter beantworten als „Hast du genug getrunken?“.",
         claims: [
-          {
-            statement:
-              "Kein einzelnes einfaches Zeichen wie Durst, trockener Mund oder Farbe des Urins erkennt Wassermangel bei älteren Menschen zuverlässig genug, um sich darauf zu verlassen.",
-            kind: "experiment",
-            refs: ["hooper-2015"],
-          },
           {
             statement:
               "Bei Hitze werden mindestens 1,5 bis 2 Liter am Tag empfohlen. Bei Herz- und Nierenschwäche kann zu viel schaden, die Praxis erstellt dafür einen eigenen Trinkplan.",
             kind: "recommendation",
             refs: ["gb-hitze"],
+          },
+          {
+            statement: "Empfohlen wird, ein gefülltes Trinkgefäß immer in Griffweite zu stellen und die tägliche Trinkmenge mit einem Protokoll zu planen.",
+            kind: "recommendation",
+            refs: ["zqp-trinken"],
+          },
+        ],
+      },
+      {
+        text: `Ob jemandem Wasser fehlt, zeigt kein einzelnes Zeichen sicher: nicht der Durst, nicht der trockene Mund, nicht die Farbe des Urins und auch nicht die Trinkmenge. Mit Fieber, Durchfall oder entwässernden Medikamenten kann es trotz leerer Kanne zu wenig sein. Schau deshalb auf den ganzen Menschen. Ist Walter ungewohnt müde, schwach oder schwindlig, ruft in der Praxis an, außerhalb der Sprechzeiten die ${R.bereitschaft}. Ist Walter plötzlich verwirrt, ruft sofort die ${R.notruf}.`,
+        claims: [
+          {
+            statement:
+              "Weder Durst noch ein trockener Mund noch die Farbe des Urins noch die Trinkmenge zeigen für sich allein zuverlässig, ob einem älteren Menschen Wasser fehlt.",
+            kind: "experiment",
+            refs: ["hooper-2015"],
+          },
+          {
+            statement:
+              "Starke Müdigkeit, Schwäche, Kopfschmerzen oder Schwindel können auf Flüssigkeitsmangel hinweisen und gehören ärztlich geklärt. Fieber, Durchfall und entwässernde Medikamente erhöhen das Risiko. Kommen Schwäche, Kreislaufprobleme und Verwirrtheit innerhalb von Stunden oder Tagen zusammen, braucht es sofort Hilfe.",
+            kind: "recommendation",
+            refs: ["zqp-trinken"],
           },
         ],
       },
@@ -259,7 +275,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
       },
     ],
     takeaway:
-      "Vergleicht alle Packungen mit dem Plan und nehmt eure Fragen mit in die Praxis oder Apotheke. Setzt nichts eigenmächtig ab, teilt und ergänzt nichts. An Hitzetagen fragt jeden Tag jemand nach und achtet auf die Trinkmenge.",
+      "Vergleicht alle Packungen mit dem Plan und nehmt eure Fragen mit in die Praxis oder Apotheke. Setzt nichts eigenmächtig ab, teilt und ergänzt nichts. An Hitzetagen plant ihr das Trinken, und jeden Tag fragt jemand nach. Bei Schwäche oder Schwindel ruft ihr die Praxis an, auch wenn die Kanne leer ist.",
     safetyNotes: safety("medicines", "sudden", "onCall"),
     safetyFirst: true,
     figureId: "plan-and-heat",
@@ -332,7 +348,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
           "Wer hat einen Schlüssel, wenn Walter nicht ans Telefon geht?",
         ],
         model:
-          "Am Montag fragt Walter in der Praxis, ob an den heißen Tagen etwas anders sein soll und wie viel getrunken werden darf. Am Dienstag bringt die Nachbarin Getränke, Suppe und Obst. Am Mittwoch lüftet Walter um sechs, schließt um neun die Läden und bleibt im Schlafzimmer nach Norden. Zwei Kannen stehen bereit, eine bis zum Mittag, eine bis zum Abend. Kim ruft um zehn an und fragt: „Wie voll ist die Kanne noch?“ Die Nachbarin klingelt um drei, abends ruft Kim noch einmal an. Geht Walter zweimal nicht ans Telefon, sieht die Nachbarin mit dem Schlüssel nach. Bei Kopfschmerzen, Übelkeit oder Schwindel rufen wir die Praxis oder den Bereitschaftsdienst an. Ist Walter überhitzt und verwirrt oder benommen, ruft die Nachbarin sofort den Notruf.",
+          "Am Montag fragt Walter in der Praxis, ob an den heißen Tagen etwas anders sein soll und wie viel getrunken werden darf. Am Dienstag bringt die Nachbarin Getränke, Suppe und Obst. Am Mittwoch lüftet Walter um sechs, schließt um neun die Läden und bleibt im Schlafzimmer nach Norden. Zwei Kannen stehen bereit, eine bis zum Mittag, eine bis zum Abend. Kim ruft um zehn an und fragt: „Wie voll ist die Kanne noch?“ Die Nachbarin klingelt um drei, abends ruft Kim noch einmal an. Geht Walter zweimal nicht ans Telefon, sieht die Nachbarin mit dem Schlüssel nach. Bei Kopfschmerzen, Übelkeit, Schwäche oder Schwindel rufen wir die Praxis oder den Bereitschaftsdienst an, auch wenn die Kanne leer ist. Ist Walter überhitzt und verwirrt oder benommen, ruft die Nachbarin sofort den Notruf.",
         criteria: [
           "Mindestens zwei Menschen schauen oder hören am selben Tag nach Walter.",
           "Trinken ist über den Tag verteilt und richtet sich nach der Praxis.",
@@ -365,10 +381,10 @@ export const LB5_LESSONS: readonly Lesson[] = [
         ],
       },
       {
-        text: `Eine Betreuungskraft, die mit im Haushalt wohnt, kocht, putzt, hilft beim Anziehen und ist da. Rund um die Uhr geht das mit einer Person aber nicht: Im Durchschnitt darf sie höchstens ${R.betreuungskraftZeit} am Tag arbeiten, braucht freie Tage und Urlaub und muss auch für Bereitschaft in der Nacht den Mindestlohn bekommen. Wunden versorgen oder Spritzen geben darf sie ohne anerkannte Ausbildung nicht. Zu den Kosten nennen Fachstellen verschiedene Spannen. Verlangt deshalb ein schriftliches Angebot, in dem auch Vermittlung und Fahrten stehen. Lasst euch vor der Unterschrift beraten, denn manche Vertragsmodelle, vor allem mit angeblich Selbstständigen, können teure Nachzahlungen auslösen.`,
+        text: `Eine Betreuungskraft, die mit im Haushalt wohnt, kocht, putzt, hilft beim Anziehen und ist da. Rund um die Uhr geht das mit einer Person aber nicht: Angestellte und aus dem Ausland entsandte Kräfte dürfen im Durchschnitt höchstens ${R.betreuungskraftZeit} am Tag arbeiten, brauchen freie Tage und Urlaub und müssen auch für Bereitschaft in der Nacht den Mindestlohn bekommen. Wunden versorgen oder Spritzen geben dürfen sie ohne anerkannte Ausbildung nicht. Zu den Kosten nennen Fachstellen verschiedene Spannen. Verlangt deshalb ein schriftliches Angebot, in dem auch Vermittlung und Fahrten stehen. Lasst euch vor der Unterschrift beraten, denn manche Vertragsmodelle, vor allem mit angeblich Selbstständigen, können teure Nachzahlungen auslösen.`,
         claims: [
           {
-            statement: `Betreuungskräfte im Haushalt dürfen im Durchschnitt höchstens ${R.betreuungskraftZeit} am Tag arbeiten. Eine Versorgung rund um die Uhr durch eine einzige Person ist rechtlich nicht möglich. Medizinische Behandlungspflege dürfen sie ohne anerkannte Ausbildung nicht übernehmen.`,
+            statement: `Angestellte und entsandte Betreuungskräfte im Haushalt dürfen im Durchschnitt höchstens ${R.betreuungskraftZeit} am Tag arbeiten. Eine Versorgung rund um die Uhr durch eine einzige Person ist rechtlich nicht möglich. Medizinische Behandlungspflege dürfen sie ohne anerkannte Ausbildung nicht übernehmen.`,
             kind: "recommendation",
             refs: ["gb-livein", "vz-betreuung"],
           },
@@ -460,7 +476,7 @@ export const LB5_LESSONS: readonly Lesson[] = [
         "Mit einem Vertrag aus dem Ausland gelten die deutschen Regeln zur Arbeitszeit nicht.",
       ],
       explanation:
-        "Für Betreuungskräfte gelten das deutsche Arbeitszeitgesetz und der Mindestlohn, auch wenn sie aus dem Ausland entsandt sind. Bereitschaft in der Nacht ist zu bezahlen. Plant deshalb, wer nachts und an freien Tagen da ist.",
+        "Für angestellte und aus dem Ausland entsandte Betreuungskräfte gelten das deutsche Arbeitszeitgesetz und der Mindestlohn. Bereitschaft in der Nacht ist zu bezahlen. Plant deshalb, wer nachts und an freien Tagen da ist.",
     },
     workshop: {
       kind: "classify",

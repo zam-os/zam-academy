@@ -4,9 +4,9 @@
 - **Paketversion:** `0.2` (22 Lektionen, 8 Hauptlabore, 88 ZAM-Karten)
 - **Konzeptgrundlage:** [docs/plans/2026-12-23-alternde-eltern-konzept.md](plans/2026-12-23-alternde-eltern-konzept.md)
 
-## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (189 URLs)
+## 1. Verlinkte Seiten in App, `coverage.json` und `cell.json` (191 URLs)
 
-Alle 189 Adressen wurden mit `curl -sL -A "Mozilla/5.0"` abgerufen: 75 für Stufe 1 und 59 für Stufe 2 (ab `sgb11-14`) am 2026-12-23, 55 neue für Stufe 3 (ab `sgb11-40`) am 2026-12-23 und noch einmal am 2026-12-24. Alle antworteten mit HTTP 200. Nur `pflege-charta` leitet weiter, und zwar auf dieselbe Datei unter `www.zqp.de`; zwei Gesetzesseiten antworteten erst beim zweiten Abruf. Gelesen wurde der HTML-`<title>`, bei 8 PDF-Dateien stattdessen das Dokument selbst. Alle 34 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Der Titel stammt aus der öffentlichen Schnittstelle des NCBI und ist so gekennzeichnet. Zahlen aus diesen Arbeiten wurden mit den Abstracts verglichen.
+Alle 191 Adressen wurden mit `curl -sL -A "Mozilla/5.0"` abgerufen: 75 für Stufe 1 und 59 für Stufe 2 (ab `sgb11-14`) am 2026-12-23, 55 neue für Stufe 3 (ab `sgb11-40`) am 2026-12-23 und noch einmal am 2026-12-24, dazu `bgb-1944` und `zqp-trinken` nach dem Review am 2026-12-24. Alle antworteten mit HTTP 200. Nur `pflege-charta` leitet weiter, und zwar auf dieselbe Datei unter `www.zqp.de`; zwei Gesetzesseiten antworteten erst beim zweiten Abruf. Gelesen wurde der HTML-`<title>`, bei 9 PDF-Dateien stattdessen das Dokument selbst. Alle 34 PMC-Seiten zeigten dem Skript beim letzten Abruf eine Bot-Abfrage statt des Titels. Diese Abfrage wurde nicht umgangen: Der Titel stammt aus der öffentlichen Schnittstelle des NCBI und ist so gekennzeichnet. Zahlen aus diesen Arbeiten wurden mit den Abstracts verglichen.
 
 | ID | Live-`<title>` (2026-12-23) | URL |
 | --- | --- | --- |
@@ -151,6 +151,7 @@ Alle 189 Adressen wurden mit `curl -sL -A "Mozilla/5.0"` abgerufen: 75 für Stuf
 | `sgb12-94` | § 94 SGB 12 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_12/__94.html |
 | `bgb-528` | § 528 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__528.html |
 | `bgb-529` | § 529 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__529.html |
+| `bgb-1944` | § 1944 BGB - Einzelnorm | https://www.gesetze-im-internet.de/bgb/__1944.html |
 | `wbvg-3` | § 3 WBVG - Einzelnorm | https://www.gesetze-im-internet.de/wbvg/__3.html |
 | `wbvg-11` | § 11 WBVG - Einzelnorm | https://www.gesetze-im-internet.de/wbvg/__11.html |
 | `sgb5-37b` | § 37b SGB 5 - Einzelnorm | https://www.gesetze-im-internet.de/sgb_5/__37b.html |
@@ -180,6 +181,7 @@ Alle 189 Adressen wurden mit `curl -sL -A "Mozilla/5.0"` abgerufen: 75 für Stuf
 | `hospiz-wegweiser` | Home - Wegweiser Hospiz- und Palliativversorgung | https://www.wegweiser-hospiz-palliativmedizin.de/ |
 | `iqwig-sterben` | Sterben, Tod und Trauer \| Gesundheitsinformation.de | https://www.gesundheitsinformation.de/sterben-tod-und-trauer.html |
 | `test-todesfall` | Checkliste: Was nach einem Todesfall zu tun ist \| Stiftung Warentest | https://www.test.de/Checkliste-Was-tun-im-Todesfall-5987995-0/ |
+| `zqp-trinken` | PDF: Essen und Trinken – Praxistipps für den Pflegealltag | https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber_EssenUndTrinken.pdf |
 | `gb-trauer` | Mit Trauer umgehen \| gesund.bund.de | https://gesund.bund.de/mit-trauer-umgehen |
 | `clemson-2023` | Environmental interventions for preventing falls in older people living in the community (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9998238/ |
 | `sherrington-2019` | Exercise for preventing falls in older people living in the community (Titel über die Schnittstelle) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6360922/ |
@@ -213,7 +215,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **in Experimenten geprüft:** Verglichen wurde mit einer anderen Bedingung oder Gruppe.
 - **in Daten beobachtet:** Gezählt, geschätzt oder verglichen wurde, ohne einzugreifen. Bei Zusammenhängen bleibt die Ursache offen. Ein Test verbietet dort „senkt“, „verhindert“, „schützt“ und „verlängert“.
 - **fachliche Empfehlung:** Fachleute, Leitlinien oder Behörden raten dazu oder ordnen es so ein.
-- **rechtlich geregelt:** Es steht in einem Gesetz. Jede dieser 71 Aussagen nennt zuerst die Norm, Erläuterungen stehen höchstens dahinter. Aussagen zum neuen Pflegerecht beginnen mit „Nach dem Gesetzesbeschluss“, weil das Gesetz am Prüftag noch nicht verkündet war.
+- **rechtlich geregelt:** Es steht in einem Gesetz. Jede dieser 72 Aussagen nennt zuerst die Norm, Erläuterungen stehen höchstens dahinter. Aussagen zum neuen Pflegerecht beginnen mit „Nach dem Gesetzesbeschluss“, weil das Gesetz am Prüftag noch nicht verkündet war.
 
 **Rechtsstand:** Telefonnummern, Beträge, Punktgrenzen und gesetzliche Fristen stehen nur in `src/data/rechtsstand.ts`, mit Quelle, Prüfdatum und, wo die Quelle es nennt, Beginn und Ende der Geltung. Ein Test durchsucht alle anderen Quelltexte danach. Keine Karte fragt Beträge oder Fristen ab.
 
@@ -238,7 +240,7 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Eltern im Ausland:** Unter „Nachschlagen“ steht, dass dort andere Regeln und andere Nummern gelten können. Eine eigene Lektion gibt es nicht.
 - **Rundgang durch die Wohnung nur bei erhöhtem Risiko:** Der Nutzen ist für Menschen belegt, die im letzten Jahr gestürzt sind, vor Kurzem im Krankenhaus lagen oder im Alltag Hilfe brauchen (Clemson 2023, −38 %). Ohne Auswahl nach Risiko zeigte sich kein Rückgang. Lektion, Labor und Karte beginnen deshalb mit dem Risiko.
 - **Bruch an der Hüfte:** Die Zeichen kommen aus einer deutschen Quelle (gesund.bund.de), wie nach Stufe 2 verlangt. Dass man dann die `112` ruft und die Person liegen lässt, ist eine vorsichtige Festlegung dieses Pakets.
-- **Trinkmenge:** Der Richtwert von 1,5 bis 2 Litern gilt für heiße Tage und steht nie ohne die Ausnahme bei Herz- und Nierenschwäche. Ein Test prüft das. Eine Karte fragt nicht nach der Menge.
+- **Trinkmenge:** Der Richtwert von 1,5 bis 2 Litern gilt für heiße Tage und steht nie ohne die Ausnahme bei Herz- und Nierenschwäche. Ein Test prüft das. Die Kanne ist eine Planungshilfe und kein Beweis: Hooper 2015 zählt auch die Trinkmenge zu den Zeichen, auf die man sich allein nicht verlassen soll. Lektion, Schaubild und Karte sagen das und nennen Warnzeichen aus dem Ratgeber der Stiftung ZQP. Dass man bei plötzlicher Verwirrtheit die `112` ruft, folgt der ersten Festlegung oben.
 - **Medikamentenlisten durchsehen lassen:** Ob das Menschen spürbar hilft, ist nach 38 Studien offen (Cole 2023). Die Lektion sagt das und rät trotzdem zum Fragen, weil das nichts an der Behandlung ändert.
 - **„24-Stunden-Pflege“:** Das Wort kommt nicht vor. Die Lektion erklärt, warum eine einzelne Betreuungskraft nicht rund um die Uhr arbeiten darf.
 - **Kosten einer Betreuungskraft:** Die Verbraucherzentrale nennt 2 800 bis 3 500 Euro im Monat, gesund.bund.de je nach Modell 2 200 bis 3 000 Euro oder mindestens 2 800 Euro. Die Lektion nennt deshalb keine Summe und rät zu einem schriftlichen Angebot.
@@ -246,6 +248,8 @@ Unter jedem Absatz stehen die Kernaussagen mit einer von vier Angaben und der Qu
 - **Entlastung für Pflegende:** Vier kleine Versuche zeigen für Auszeiten weder Nutzen noch Schaden (Maayan 2014). Die Lektion verspricht deshalb Zeit und keine bessere Stimmung. Besser belegt ist das Programm START (Livingston 2020); in Deutschland gibt es ähnliche, aber nicht dieselben Angebote.
 - **Krise und Gewalt:** Die Lektion nennt Häufigkeiten aus einer deutschen Befragung, damit sich niemand allein fühlt. Die Karten fragen weder nach Häufigkeiten noch nach Methoden, nur nach dem nächsten Schritt.
 - **Begleitung am Lebensende:** Eine Nichte gehört nach § 7 Abs. 3 PflegeZG nicht zu den nahen Angehörigen. Die Lektion sagt das für Renate und erklärt das Recht für Söhne und Töchter.
+- **Tod zu Hause:** „Nichts in Minuten“ gilt nur für einen erwarteten Tod. Wer jemanden unerwartet leblos findet oder unsicher ist, ruft die `112`. Das steht am Anfang des Absatzes. Der Schutzhinweis „nicht weckbar: 112“ steht bewusst nicht über dieser Lektion: Am Lebensende schlafen viele Menschen viel und sind kaum zu wecken. Wen man dann ruft, ist vorher mit Praxis oder SAPV-Team geklärt.
+- **Überführung und Erbe:** Die 36 Stunden gelten in vielen Bundesländern, nicht in allen. Die Lektion rät deshalb, spätestens am nächsten Tag ein Bestattungsunternehmen anzurufen, und nennt das Landesrecht als Maßstab. Zum Erbe nennt sie nur die Frist zum Ausschlagen, den Weg über das Nachlassgericht und die Vorsicht bis dahin.
 - **Trauer:** „Nach mehr als einem halben Jahr“ folgt der Beschreibung von gesund.bund.de zur anhaltenden Trauerstörung. Bei Gedanken, selbst nicht mehr leben zu wollen, gilt keine Wartezeit.
 
 ## 5. Bewusst nicht gelehrt

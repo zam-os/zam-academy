@@ -946,6 +946,16 @@
       "uri": "https://gesund.bund.de/mit-trauer-umgehen",
       "checked": "2026-12-23",
       "label": "gesund.bund.de: Mit Trauer umgehen"
+    },
+    {
+      "uri": "https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber_EssenUndTrinken.pdf",
+      "checked": "2026-12-24",
+      "label": "Stiftung ZQP: Essen und Trinken. Praxistipps für den Pflegealltag (13. Auflage 2026)"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/bgb/__1944.html",
+      "checked": "2026-12-24",
+      "label": "§ 1944 BGB: Ausschlagungsfrist"
     }
   ],
   "atoms": [
@@ -3255,30 +3265,30 @@
         },
         {
           "id": "01MAJHHF336KFA8NP81XBZJXA6",
-          "slug": "ae-trinken-menge-zaehlt",
+          "slug": "ae-wassermangel-kein-einzelzeichen",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Es ist sehr heiß. Woran erkennst du am ehesten, ob deine Mutter genug trinkt?",
-          "concept": "An der Menge, die sie über den Tag getrunken hat.",
+          "question": "Worauf kannst du dich allein verlassen, wenn du wissen willst, ob deiner Mutter Wasser fehlt?",
+          "concept": "Auf kein einzelnes Zeichen, auch nicht auf die Trinkmenge.",
           "source_link": "https://academy.zam-os.org/alternde-eltern/#lesson=medikamente-trinken-hitze",
           "materiality": "material",
-          "sample_solution": "Eine Kanne, die abends leer sein soll, macht die Menge sichtbar. Einzelne Zeichen am Körper täuschen leicht.",
+          "sample_solution": "Plan das Trinken trotzdem, etwa mit einer Kanne. Ist sie ungewohnt schwach oder schwindlig, ruf in der Praxis an. Bei plötzlicher Verwirrtheit rufst du die 112.",
           "choice_distractors": [
             {
-              "text": "An der Farbe des Urins am Morgen und am Abend.",
-              "reason": "Als einzelnes Zeichen ist sie im Alter nicht verlässlich."
+              "text": "Auf die Farbe des Urins, morgens und abends verglichen.",
+              "reason": "Dunkler Urin kann ein Hinweis sein, ist allein aber nicht verlässlich."
             },
             {
-              "text": "Am trockenen Mund, wenn sie länger mit dir redet.",
-              "reason": "Ein trockener Mund kann auch von Medikamenten kommen."
+              "text": "Auf den Durst, denn der meldet sich auch im Alter rechtzeitig.",
+              "reason": "Das Durstgefühl lässt im Alter oft nach."
             }
           ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "An der Menge, die sie über den Tag getrunken hat.",
-              "Am Durst, denn der meldet sich auch im Alter sicher."
+              "Auf kein einzelnes Zeichen, auch nicht auf die Trinkmenge.",
+              "Auf die Trinkmenge, denn eine leere Kanne beweist genug."
             ],
             "correct_index": 0
           }

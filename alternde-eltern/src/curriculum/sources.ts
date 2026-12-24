@@ -1118,6 +1118,13 @@ export const SOURCES: readonly SourceRef[] = [
     url: "https://www.gesetze-im-internet.de/bgb/__529.html",
   },
   {
+    id: "bgb-1944",
+    short: "§ 1944 BGB",
+    label:
+      "§ 1944 BGB: Ausschlagungsfrist",
+    url: "https://www.gesetze-im-internet.de/bgb/__1944.html",
+  },
+  {
     id: "wbvg-3",
     short: "§ 3 WBVG",
     label:
@@ -1319,6 +1326,13 @@ export const SOURCES: readonly SourceRef[] = [
     label:
       "Stiftung Warentest: Checkliste: Was nach einem Todesfall zu tun ist",
     url: "https://www.test.de/Checkliste-Was-tun-im-Todesfall-5987995-0/",
+  },
+  {
+    id: "zqp-trinken",
+    short: "ZQP: Essen und Trinken",
+    label:
+      "Stiftung ZQP: Essen und Trinken. Praxistipps für den Pflegealltag (13. Auflage 2026)",
+    url: "https://www.zqp.de/wp-content/uploads/ZQP-Ratgeber_EssenUndTrinken.pdf",
   },
   {
     id: "gb-trauer",
