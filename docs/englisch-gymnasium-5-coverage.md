@@ -28,9 +28,13 @@ Grundschule Englisch 3/4, zweistündig: <https://www.lehrplanplus.bayern.de/fach
 
 Als Vorbereitung markiert, nicht als volle Kompetenz: natürliches Hören und Hörsehen, Filme, lautes Lesen mit Rückmeldung, spontanes Sprechen, mündliches Dolmetschen, Aussprachefeedback, ein dauerhaftes eigenes Vokabelheft, aktuelle Anlässe. Dafür nennt die App keine erfundenen Statistiken. Wer einen aktuellen Anlass bearbeitet, öffnet eine Quelle und übernimmt nur eine sichtbare Angabe.
 
+### Form der Lektionen seit Version 0.1
+
+Seit dem 24. Dezember 2026 läuft jede Lektion in fünf Schritten: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lektions- und Karten-IDs, Links, Lesetexte, Schnellcheck, Kurzantworten, Schreibaufgaben und die Lehrplanzuordnung sind dieselben wie zuvor; `cell.json` und `replaces-de-by.json` sind unverändert. In `coverage.json` nennen die Nachweise der Zeilen mit `implemented` jetzt das reagierende Bild und die drei Werkstatt-Runden statt der früheren drei Werkstatt-Ziele; keine Kompetenz, kein Status und keine Zuordnung hat sich geändert. Neu sind die Bilder, die Erklärungen in kurzen Stücken, die drei Werkstatt-Runden je Lektion und die Level-2-Aufgaben. Die Prüfungen beschreibt die [README des Pakets](../englisch-gymnasium-5/README.md).
+
 ## Geographie
 
-Die Lernskizzen sind nicht maßstäblich. Die Formulierungen in den Lektionen folgen diesen am 14. November 2026 geöffneten Seiten:
+Die Karte der Britischen Inseln und die Karte von Nordamerika sind vereinfacht. Im Bild von London stehen Buckingham Palace, Big Ben und der Tower näher beieinander als in Wirklichkeit; die Bildbeschreibung sagt das. Die Formulierungen in den Lektionen folgen diesen am 14. November 2026 geöffneten Seiten:
 
 | Seite | Titel |
 | --- | --- |
