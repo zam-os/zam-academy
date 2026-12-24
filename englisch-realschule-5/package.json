@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:browser": "node scripts/verify-browser.mjs",
     "typecheck": "tsc --noEmit",
     "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs"
   },

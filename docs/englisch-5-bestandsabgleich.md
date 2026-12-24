@@ -59,6 +59,14 @@ Wendungen) sind durch die App allein nicht abgedeckt; die entsprechenden Zeilen
 stehen in `coverage.json` auf `partial`. Eine fachliche Abnahme durch eine
 Lehrkraft steht aus.
 
+## Form der Lektionen seit Version 0.1
+
+Seit dem 24. Dezember 2026 läuft jede Lektion in fünf Schritten: Entdecken,
+Verstehen, Werkstatt, Üben, Zeigen. Lektions- und Karten-IDs, Links, Materialien,
+Schnellcheck, Kurzaufgaben, Sprachaufgaben und die Lehrplanzuordnung sind
+dieselben wie vorher; neu sind die Bilder, die Erklärungen in kurzen Stücken und
+die drei Werkstattrunden je Lektion. Die Karten in `cell.json` sind unverändert.
+
 ## Quellen und eigene Materialien
 
 Erfundene Materialien (Dialoge, Familien-Sprachnachricht, Schul-Umfragen,

@@ -78,9 +78,11 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Leitfragen helfen) und
-- 🦅 Level 2 (Transfer: selbständig begründen).
+Du reist mit Mia und Leo über die Britischen Inseln. Jede Lektion hat fünf
+Schritte: Entdecken, Verstehen, Werkstatt, Üben und Zeigen. Üben kannst du auf
+- Level 1 (mit einem Tipp) und
+- Level 2 (neue Situation, ohne Tipp).
+Jede fertige Lektion wird eine Postkarte.
 
 Behalten mit ZAM: Sobald das Paket in der Academy veröffentlicht ist, kannst
 du die Zelle "Englisch 5 Realschule (ZAM Academy)" aufnehmen. Jede Karte

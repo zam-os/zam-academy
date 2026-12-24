@@ -1,5 +1,7 @@
 import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
+import { studioLesson } from "../studio/content";
+import { goalKey, solvedKey, studioDone } from "../studio/stars";
 import type { Level } from "../types";
 
 export const STORAGE_KEY = "englisch_rs5_academy_progress_v1";
@@ -18,6 +20,10 @@ export interface Progress {
 	writingDone: string[];
 	drafts: Record<string, string>;
 	listening: Record<string, ListeningEvidence>;
+	/** Reached workshop goals, "lesson:1" to "lesson:3". */
+	goals: string[];
+	/** Solved practice tasks, "lesson:level:task". */
+	solved: string[];
 }
 export const writingKey = (id: string, level: Level): string =>
 	`${id}:${level}`;
@@ -42,8 +48,24 @@ export function freshProgress(): Progress {
 		writingDone: [],
 		drafts: {},
 		listening: {},
+		goals: [],
+		solved: [],
 	};
 }
+/** Keys written by the step-by-step lessons; the tasks behind them may grow. */
+const lessonKeys = (value: unknown, shape: RegExp): string[] =>
+	Array.isArray(value)
+		? [
+				...new Set(
+					value.filter(
+						(entry): entry is string =>
+							typeof entry === "string" &&
+							shape.test(entry) &&
+							lessonIds.has(entry.split(":")[0]),
+					),
+				),
+			]
+		: [];
 const strings = (value: unknown, allowed: Set<string>): string[] =>
 	Array.isArray(value)
 		? [
@@ -110,6 +132,8 @@ export function parseProgress(raw: string | null): Progress {
 			),
 			drafts,
 			listening,
+			goals: lessonKeys(data.goals, /^[a-z0-9-]+:[123]$/),
+			solved: lessonKeys(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/),
 		};
 	} catch {
 		return base;
@@ -168,6 +192,8 @@ export function mergeProgress(
 			own.writingDone.filter((key) => drafts[key] === own.drafts[key]),
 		).filter((key) => canReview(drafts[key] ?? "")),
 		listening,
+		goals: join(stored.goals, own.goals),
+		solved: join(stored.solved, own.solved),
 	};
 }
 
@@ -228,15 +254,67 @@ export function updateDraft(
 		);
 	}
 }
+const add = (list: string[], key: string): void => {
+	if (!list.includes(key)) list.push(key);
+};
+export function recordGoal(progress: Progress, id: string, goal: number): void {
+	add(progress.goals, goalKey(id, goal));
+}
+/** The quick check and the short answers stay readable for older versions. */
+export function recordTask(
+	progress: Progress,
+	id: string,
+	level: Level,
+	task: string,
+): void {
+	if (task === "quiz") {
+		add(progress.quizDone, id);
+		return;
+	}
+	add(progress.solved, solvedKey(id, level, task));
+	const short = LESSONS.find((lesson) => lesson.id === id)?.practice ?? [];
+	if (
+		short.every((_, i) =>
+			progress.solved.includes(solvedKey(id, 1, `short-${i}`)),
+		)
+	)
+		add(progress.practiceDone, id);
+}
+/** Counts only for the exact text that was compared with the model. */
+export function confirmWriting(
+	progress: Progress,
+	id: string,
+	level: Level,
+	compared: string,
+): boolean {
+	const key = writingKey(id, level);
+	if (!canReview(compared) || progress.drafts[key] !== compared.slice(0, 8000))
+		return false;
+	add(progress.writingDone, key);
+	return true;
+}
+const written = (progress: Progress, id: string, level: Level): boolean =>
+	progress.writingDone.includes(writingKey(id, level)) &&
+	canReview(progress.drafts[writingKey(id, level)] ?? "");
+
+/**
+ * Step by step: three workshop goals and the tasks of one level; writing
+ * lessons also need an own, compared text. A lesson finished before the
+ * step-by-step form existed keeps counting by its old rule.
+ */
 export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = LESSONS.find((entry) => entry.id === id);
-	return (
-		!!lesson &&
+	if (!lesson || (lesson.listening && !progress.listening[id])) return false;
+	const before =
 		progress.quizDone.includes(id) &&
 		progress.practiceDone.includes(id) &&
-		progress.writingDone.includes(writingKey(id, 1)) &&
-		canReview(progress.drafts[writingKey(id, 1)] ?? "") &&
-		(!lesson.listening || !!progress.listening[id])
+		written(progress, id, 1);
+	return (
+		before ||
+		(studioDone(progress, lesson) &&
+			(!studioLesson(id).ownText ||
+				written(progress, id, 1) ||
+				written(progress, id, 2)))
 	);
 }
 export function completion(
