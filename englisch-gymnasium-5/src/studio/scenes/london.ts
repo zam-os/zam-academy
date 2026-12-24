@@ -125,7 +125,7 @@ export const northAmerica: Picture = {
 		"Landkarte von Nordamerika: Kanada, die 48 zusammenhängenden Staaten der USA, Alaska im Nordwesten und Hawaii im Pazifik werden beim Antippen farbig",
 	art: `${when("!cities", `${seaPlain}${continent((id, colour) => `${shape(id, "#e6dfcb")}${when(id, shape(id, colour))}`)}${when("!hawaii", hawaii("#e6dfcb"))}${when("hawaii", hawaii(HAWAII))}<circle cx="50" cy="320" r="36" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="8 7"/>
 	${when("alaska", label(110, 74, "Alaska", "#fffdf6", INK, 42), "drop-in")}${when("canada", label(400, 150, "Canada", "#fffdf6", INK, 42), "drop-in")}${when("lower", label(440, 290, "Lower 48", "#fffdf6", INK, 42), "drop-in")}${when("hawaii", label(120, 372, "Hawaii", "#fffdf6", INK, 42), "drop-in")}`)}
-	${when("cities", `${east}${label(120, 214, "USA", USA, INK, 44)}${label(110, 36, "Canada", CANADA, INK, 44)}${label(220, 333, "Washington, D.C.", "#fffdf6", INK, 38)}${label(652, 186, "New York City", "#fffdf6", INK, 36)}${label(258, 104, "Ottawa", "#fffdf6", INK, 38)}`, "drop-in")}`,
+	${when("cities", `${east}${label(120, 214, "USA", USA, INK, 44)}${label(110, 36, "Canada", CANADA, INK, 44)}${label(220, 333, "Washington, D.C.", "#fffdf6", INK, 38)}${at(640, 232, `<rect x="-104" y="-46" width="208" height="92" rx="10" fill="#fffdf6" stroke="#c9b99a" stroke-width="4"/>${at(0, -20, text("New York", 38, INK))}${at(0, 22, text("City", 38, INK))}`)}${label(258, 104, "Ottawa", "#fffdf6", INK, 38)}`, "drop-in")}`,
 };
 export const eastCoast: Picture = {
 	label:
