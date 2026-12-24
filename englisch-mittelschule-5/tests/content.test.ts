@@ -2,20 +2,10 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
 import { CORE_LESSONS, LESSONS, SOURCES, STAGES } from "../src/curriculum";
-import {
-	canAccept,
-	canReview,
-	checkPractice,
-	quizFeedback,
-	quizOptions,
-} from "../src/practice";
-import { renderUkMap } from "../src/uk-map";
-import {
-	clockLabel,
-	numberParts,
-	numberWords,
-	workshopGoals,
-} from "../src/workshop";
+import { canAccept, canReview } from "../src/practice";
+import { studioLesson } from "../src/studio/content";
+import { optionsOf, solves } from "../src/studio/engine";
+import { practiceTasks } from "../src/studio/stars";
 import { ZAM_ACADEMY_APP_URL, ZAM_CELL_ID, lessonLink } from "../src/zam/zam-link";
 import contract from "./fixtures/public-contract.json";
 
@@ -52,31 +42,17 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 			expect(lesson.takeaway.length).toBeGreaterThan(30);
 			expect(lesson.material.length).toBeGreaterThanOrEqual(95);
 
-			// Quiz integrity
-			const options = quizOptions(lesson);
-			expect(options).toHaveLength(3);
+			// Quick check: three different options, one of them right
+			const [quiz, ...short] = practiceTasks(lesson, 1);
+			if (quiz.kind !== "choice") throw new Error("quiz");
+			const options = optionsOf(lesson.id, quiz.answer, quiz.wrong);
 			expect(new Set(options).size).toBe(3);
-			expect(options).toContain(lesson.quiz.answer);
-			expect(quizFeedback(lesson, lesson.quiz.answer)).toMatch(/^Richtig\./);
-
-			// Workshop integrity: 3 reachable goals, none reached on empty selection
-			expect(lesson.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(lesson.workshop, ["", "", ""])).toEqual([
-				false,
-				false,
-				false,
+			expect(options.filter((option) => solves(quiz, option))).toEqual([
+				quiz.answer,
 			]);
-			for (const goal of lesson.workshop.goals) {
-				expect(goal.options).toHaveLength(3);
-				expect(new Set(goal.options).size).toBe(3);
-				expect(goal.options).toContain(goal.answer);
-			}
-			expect(
-				workshopGoals(
-					lesson.workshop,
-					lesson.workshop.goals.map((g) => g.answer),
-				),
-			).toEqual([true, true, true]);
+
+			// Workshop: three rounds (tests/studio.test.ts plays every one)
+			expect(studioLesson(lesson.id).rounds).toHaveLength(3);
 
 			// Two distinct task levels with 3 criteria each
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
@@ -86,11 +62,9 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 
 			// Short practice items are answerable by each accepted variant
 			expect(lesson.practice.length).toBeGreaterThanOrEqual(2);
-			for (const item of lesson.practice) {
-				for (const accepted of item.answers) {
-					expect(checkPractice([item], [accepted])).toEqual([true]);
-				}
-			}
+			for (const [i, item] of lesson.practice.entries())
+				for (const accepted of item.answers)
+					expect(solves(short[i], accepted)).toBe(true);
 		}
 	});
 
@@ -112,37 +86,25 @@ describe("englisch-mittelschule-5 curriculum content", () => {
 		}
 	});
 
-	it("renders UK map, 0-100 number explorer and quarter-hour clock accurately", () => {
-		const mapSvg = renderUkMap();
-		for (const label of [
-			"Scotland",
-			"England",
-			"Wales",
-			"Northern Ireland",
-			"Republic of Ireland",
-			"Edinburgh",
-			"London",
-			"Cardiff",
-			"Belfast",
-			"Dublin",
-		]) {
-			expect(mapSvg).toContain(label);
+	it("keeps Grade 6 grammar out of the step-by-step lessons as well", () => {
+		// Every string of a lesson but the drawing itself.
+		const strings = (value: unknown, key = ""): string[] =>
+			key === "art"
+				? []
+				: typeof value === "string"
+					? [value]
+					: value && typeof value === "object"
+						? Object.entries(value).flatMap(([k, v]) => strings(v, k))
+						: [];
+		for (const lesson of LESSONS) {
+			const studio = studioLesson(lesson.id);
+			const words = [...studio.picture.art.matchAll(/<(?:text|tspan)[^>]*>([^<]*)</g)];
+			for (const text of [...strings(studio), ...words.map((m) => m[1])]) {
+				expect(text).not.toMatch(/\b(am|is|are|was|were|isn’t|aren’t)\s+(?!swimming|evening|morning)[a-z]+ing\b/i);
+				expect(text).not.toMatch(/\b(feet|teeth|bigger|biggest|USA)\b|\b(I|you|he|she|it|we|they|there) (will|must)\b|[a-z]’ll\b/);
+				expect(text).not.toMatch(/\b\d+(st|nd|rd|th)\b|\b[Ww]e can\b/);
+			}
 		}
-
-		expect(numberParts(0)).toEqual([0]);
-		expect(numberParts(42)).toEqual([40, 2]);
-		expect(numberParts(100)).toEqual([100]);
-		expect(numberWords(0)).toBe("zero");
-		expect(numberWords(14)).toBe("fourteen");
-		expect(numberWords(42)).toBe("forty-two");
-		expect(numberWords(99)).toBe("ninety-nine");
-		expect(numberWords(100)).toBe("one hundred");
-
-		expect(clockLabel(9, 0)).toBe("nine o'clock");
-		expect(clockLabel(9, 15)).toBe("quarter past nine");
-		expect(clockLabel(10, 30)).toBe("half past ten");
-		expect(clockLabel(11, 45)).toBe("quarter to twelve");
-		expect(clockLabel(23, 45)).toBe("quarter to twelve");
 	});
 
 	it("matches coverage.json, cell.json and public-contract.json 1:1", () => {

@@ -23,37 +23,6 @@ export interface Task {
 	model: string;
 	criteria: [string, string, string];
 }
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-export interface Workshop {
-	kind:
-		| "map"
-		| "dialogue"
-		| "sentence"
-		| "sound"
-		| "number"
-		| "clock"
-		| "scene"
-		| "graphic"
-		| "text";
-	mode?: "select" | "chips" | "order" | "hotspot";
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
-}
-/** One labelled shape of a drawn scene, in a 620 × 340 picture. */
-export interface SceneItem {
-	label: string;
-	shape: "block" | "round" | "person";
-	x: number;
-	y: number;
-	w: number;
-	h: number;
-}
 export interface Lesson {
 	id: string;
 	stage: string;
@@ -62,7 +31,6 @@ export interface Lesson {
 	bindings: string[];
 	optional?: boolean;
 	paragraphs: string[];
-	takeaway: string;
 	material: string;
 	materialLabel: string;
 	materialLanguage: "de" | "en";
@@ -74,19 +42,9 @@ export interface Lesson {
 		wrong: [string, string];
 		explanation: string;
 	};
+	takeaway: string;
 	practice: Practice[];
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	listening?: boolean;
 	speaking?: boolean;
-	graphic?: {
-		title: string;
-		unit: string;
-		values: { label: string; value: number }[];
-	};
-	/** A simple drawn picture to describe prepositions and spatial relations. */
-	scene?: {
-		title: string;
-		items: SceneItem[];
-	};
 }
