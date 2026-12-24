@@ -23,27 +23,6 @@ export interface Task {
 	model: string;
 	criteria: [string, string, string];
 }
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-export interface Workshop {
-	kind:
-		| "sentence"
-		| "dialogue"
-		| "sequence"
-		| "sound"
-		| "number"
-		| "family"
-		| "map"
-		| "clock"
-		| "poster";
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
-}
 export interface Lesson {
 	id: string;
 	stage: string;
@@ -66,7 +45,6 @@ export interface Lesson {
 	takeaway: string;
 	practice: Practice[];
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	listening?: boolean;
 	speaking?: boolean;
 }
