@@ -2,6 +2,7 @@ import { arrow, glyph } from "./figures";
 import { GRADE_RULES, LIMITS } from "./data/rechtsstand";
 import { svgIcon } from "./figures/icons";
 import { MODULE_FILL } from "./figures/lb4";
+import { floorPlan, pathLine, PATHS } from "./figures/plan";
 import type { LabKind } from "./model/types";
 import {
   AFTERWARDS,
@@ -67,6 +68,38 @@ import {
   SLIDERS,
   sliderText,
 } from "./models/leave-lab";
+import {
+  changeHome,
+  type Choice,
+  evaluateHome,
+  FALLS,
+  GRIP,
+  HOME_INITIAL,
+  HOME_REFS,
+  type HomeKey,
+  type HomeState,
+  RISKS,
+  RUG,
+  SPOTS,
+} from "./models/home-lab";
+import {
+  BASE_WEEK,
+  CARE_TASKS,
+  changeScale,
+  evaluateScale,
+  HELPERS,
+  PARTS,
+  type PartId,
+  type PersonId,
+  SCALE_INITIAL,
+  SCALE_REFS,
+  type ScaleKey,
+  type ScaleState,
+  sideHours,
+  TARGET,
+  type TaskId,
+  WEEK_HOURS,
+} from "./models/scale-lab";
 import { changeTalk, evaluateTalk, spoken, STEP_IDS, TALK_INITIAL, type TalkKey, TALKS, type TalkState, TRAITS } from "./models/talk-lab";
 import { refsHtml } from "./refs";
 import { esc } from "./workshop";
@@ -78,6 +111,8 @@ export interface AllLabStates {
   talk: TalkState;
   grade: GradeState;
   leave: LeaveState;
+  home: HomeState;
+  scale: ScaleState;
   /** Reached goal ids per lab, kept across case switches and separate from the live verdict. */
   reachedGoals: Record<LabKind, Set<string>>;
 }
@@ -90,6 +125,8 @@ export function initialLabStates(): AllLabStates {
     talk: { ...TALK_INITIAL },
     grade: { ...GRADE_INITIAL },
     leave: { ...LEAVE_INITIAL },
+    home: { ...HOME_INITIAL },
+    scale: { ...SCALE_INITIAL },
     reachedGoals: {
       "sign-guide": new Set<string>(),
       "care-compass": new Set<string>(),
@@ -97,6 +134,8 @@ export function initialLabStates(): AllLabStates {
       "talk-lab": new Set<string>(),
       "grade-lab": new Set<string>(),
       "leave-lab": new Set<string>(),
+      "home-check": new Set<string>(),
+      "load-scale": new Set<string>(),
     },
   };
 }
@@ -109,6 +148,8 @@ export const LAB_REFS: Readonly<Record<LabKind, readonly string[]>> = {
   "talk-lab": [...new Set(TALKS.flatMap((x) => x.refs))],
   "grade-lab": GRADE_REFS,
   "leave-lab": [...new Set([...FAMILIES.flatMap((x) => x.refs), ...PENSION_REFS])],
+  "home-check": HOME_REFS,
+  "load-scale": SCALE_REFS,
 };
 
 interface Goal {
@@ -931,6 +972,219 @@ function leaveHtml(state: LeaveState, live: LiveSlots): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 7 · a round through Hilde's flat
+// ---------------------------------------------------------------------------------------------------------------------
+
+const HOME_PREFIX = "zc";
+/** Pixels per fall: the longest bar (185 falls per 100 people and year) is 185 wide. */
+const FALL_PX = 1;
+
+function homeSvg(state: HomeState): string {
+  const ev = evaluateHome(state);
+  const judged = ev.risk !== null;
+  const spots = SPOTS.map((s) => {
+    const on = state.picked.includes(s.id);
+    const fill = !on ? "var(--surface)" : s.daily ? "var(--success)" : "var(--warn)";
+    return `<g data-spot="${s.id}" data-picked="${on}"><circle cx="${s.at[0]}" cy="${s.at[1]}" r="10.5" fill="${fill}" stroke="${on ? "var(--ink)" : "var(--accent)"}" stroke-width="1.8"/><text x="${s.at[0]}" y="${s.at[1] + 4}" text-anchor="middle" class="${on ? "svg-badge-num" : "svg-small-strong"}">${s.nr}</text></g>`;
+  }).join("");
+  const bar = (y: number, name: string, falls: number, color: string): string =>
+    `<text x="462" y="${y}" class="svg-tiny">${name}</text><rect x="462" y="${y + 6}" width="185" height="14" rx="4" class="svg-track"/>${
+      judged ? `<rect data-falls="${falls}" x="462" y="${y + 6}" width="${falls * FALL_PX}" height="14" rx="4" fill="${color}"/>` : ""
+    }<text x="674" y="${y + 18}" text-anchor="end" class="svg-small-strong">${judged ? falls : "?"}</text>`;
+  const answer = (x: number, name: string, c: Choice | null): string => {
+    const box = `x="${x}" y="318" width="323" height="34" rx="9"`;
+    return `<g data-answer="${name}" ${c ? `data-verdict="${c.verdict}"` : ""}><rect ${box} class="svg-card"/>${c ? `<rect ${box} ${STATUS_FILL[VERDICT_LEVEL[c.verdict]]}/>` : ""}<text x="${x + 14}" y="339" class="svg-small-strong">${name}</text><text x="${x + 309}" y="339" text-anchor="end" class="svg-tiny">${c ? c.short : "noch offen"}</text></g>`;
+  };
+  const chosen = ev.picked.length ? ev.picked.map((s) => s.nr).join(", ") : "noch keine";
+  const riskText = ev.risk?.short ?? "noch offen";
+  const fallsText = judged ? `rechnerisch ${FALLS.without} ohne und ${FALLS.with} mit Hausbesuch` : "noch offen";
+  return (
+    svgFrame(
+      366,
+      `Hildes Wohnung mit zwölf Stellen. Risiko: ${riskText}. Gewählte Stellen: ${chosen}. Stürze je 100 Personen und Jahr bei erhöhtem Risiko: ${fallsText}. ${ev.pill}. Läufer: ${ev.rug?.short ?? "noch offen"}. Haltegriff: ${ev.grip?.short ?? "noch offen"}`,
+      `${svgHead("Hildes Wohnung und die täglichen Wege", ev.pill, ev.statusLevel)}
+      <g transform="translate(16 46)">${floorPlan()}
+        ${PATHS.map((x) => pathLine(x.id, 'stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 6" opacity="0.8"')).join("")}${spots}</g>
+      <text x="452" y="60" class="svg-small-strong">Stürze je 100 Personen und Jahr</text>
+      <g data-group="risk"><rect x="450" y="70" width="230" height="111" rx="9" class="${ev.known ? "svg-highlight-row" : "svg-card"}"/>
+        <text x="462" y="90" class="svg-small-strong">Mit erhöhtem Risiko</text>
+        ${bar(111, "ohne Hausbesuch", FALLS.without, "var(--viz-b)")}${bar(148, "mit Hausbesuch", FALLS.with, "var(--viz-c)")}</g>
+      <g data-group="unselected"><rect x="450" y="188" width="230" height="66" rx="9" class="svg-card"/>
+        <text x="462" y="208" class="svg-small-strong">Nicht nach Risiko ausgewählt</text>
+        ${judged ? '<text x="462" y="226" class="svg-tiny">kein Rückgang nachgewiesen</text><text x="462" y="243" class="svg-sub">6 Studien, 3 780 Menschen</text>' : '<text x="462" y="226" class="svg-tiny">?</text>'}</g>
+      ${textLines(452, 276, ["Geprüft wurde das ganze Paket.", "Keine Stelle hat hier eine eigene", "Wirkung."], "svg-sub", 16)}
+      ${answer(16, "Der Läufer", ev.rug)}${answer(351, "Der Haltegriff", ev.grip)}`,
+    ) +
+    narrowValues([
+      ["Hildes Risiko", riskText],
+      ["Gewählte Stellen", chosen],
+      ["Stürze bei erhöhtem Risiko, je 100 Personen und Jahr", fallsText],
+      ["Nicht nach Risiko ausgewählt", judged ? "kein Rückgang nachgewiesen" : "noch offen"],
+      ["Läufer", ev.rug?.short ?? "noch offen"],
+      ["Haltegriff", ev.grip?.short ?? "noch offen"],
+    ])
+  );
+}
+
+function homeSlots(state: HomeState, reached: Set<string>): LiveSlots {
+  const ev = evaluateHome(state);
+  return {
+    svg: homeSvg(state),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes),
+    answers: ev.answers.map((a) => sideHtml(VERDICT_LEVEL[a.verdict], a.feedback)).join(""),
+    basis: basisHtml(HOME_REFS, state.risk !== ""),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function homeHtml(state: HomeState, live: LiveSlots): string {
+  const p = HOME_PREFIX;
+  return shell(
+    "home-check",
+    "HAUPTLABOR 7 · ZUHAUSE-CHECK",
+    "Ein Rundgang mit Hilde",
+    "Hildes Wohnung ist erfunden, die Zahlen zu den Stürzen stammen aus einer Übersicht über Studien. Sie gelten für Gruppen und sagen nichts darüber, ob Hilde stürzt.",
+    `<div class="lab-label-card"><p style="margin:0"><strong>Hildes Tag:</strong> Im Frühjahr ist Hilde im Flur gestolpert, seither ist der Gang unsicher. Morgens hilft eine Nachbarin beim Waschen. Nachts geht Hilde zweimal zur Toilette, holt in der Küche die Teller aus dem Schrank und sitzt nachmittags im Sessel. Ins Gästezimmer und in den Keller geht Hilde seit Jahren nicht mehr.</p></div>
+    <div class="lab-figure" data-${p}-live="svg">${live.svg}</div>
+    <div class="lab-controls">
+      ${radios(p, "risk", "1. Wie hoch ist Hildes Sturzrisiko?", RISKS, state.risk, true)}
+      <fieldset class="lab-choice lab-choice-pairs lab-span-full"><legend>2. Worüber sprecht ihr zuerst mit Hilde? Such drei Stellen auf den täglichen Wegen.</legend>${SPOTS.map(
+        (s) => `<label class="lab-toggle">
+        <input type="checkbox" value="ja" data-${p}="stelle-${s.id}" ${state.picked.includes(s.id) ? "checked" : ""}/>
+        <span>${s.nr}. ${esc(s.label)}</span>
+      </label>`,
+      ).join("")}</fieldset>
+    </div>
+    <div data-${p}-live="status" role="status">${live.status}</div>
+    <div class="lab-controls">
+      ${radios(p, "rug", "3. „Der Läufer bleibt“, sagt Hilde. „Den hat deine Mutter ausgesucht.“ Was tut Renate?", RUG, state.rug, true)}
+      ${radios(p, "grip", "4. „Ein Griff im Bad? Das sieht ja aus wie im Krankenhaus.“ Was tut Renate?", GRIP, state.grip, true)}
+    </div>
+    <div data-${p}-live="answers" role="status">${live.answers}</div>
+    <p class="small" data-${p}-live="basis">${live.basis}</p>
+    <div data-${p}-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Hauptlabor 8 · one week on the scale
+// ---------------------------------------------------------------------------------------------------------------------
+
+const SCALE_PREFIX = "bw";
+const PART_FILL: Readonly<Record<PartId, string>> = {
+  care: "var(--viz-b)",
+  work: "var(--viz-a)",
+  home: "var(--muted)",
+  sleep: "var(--viz-c)",
+  free: "var(--gold)",
+  kids: "var(--accent)",
+};
+const FULCRUM = { x: 345, y: 214 } as const;
+const ARM = 150;
+const HOUR_PX = 1.15;
+/** Tilt of the beam in degrees, proportional to the difference in hours. */
+const TILT = 0.15;
+const WEEK_PX = 600 / WEEK_HOURS;
+
+function scaleSvg(state: ScaleState): string {
+  const ev = evaluateScale(state);
+  const week = ev.weeks[state.view];
+  const base = BASE_WEEK[state.view];
+  const left = sideHours(week, "left");
+  const right = sideHours(week, "right");
+  const angle = (left - right) * TILT;
+  const rad = (angle * Math.PI) / 180;
+  const stack = (side: "left" | "right"): string => {
+    const sign = side === "left" ? -1 : 1;
+    const x = FULCRUM.x + sign * ARM * Math.cos(rad);
+    let y = FULCRUM.y - 8 - sign * ARM * Math.sin(rad);
+    // Labels keep a line's distance, also above a very thin block.
+    let lastLabel = Number.POSITIVE_INFINITY;
+    return PARTS.filter((p) => p.side === side)
+      .map((p) => {
+        const h = week[p.id] * HOUR_PX;
+        y -= h;
+        const ly = Math.min(y + h / 2 + 4, lastLabel - 15);
+        lastLabel = ly;
+        return `<rect data-part="${p.id}" data-hours="${week[p.id]}" x="${(x - 52).toFixed(1)}" y="${y.toFixed(1)}" width="104" height="${h.toFixed(1)}" fill="${PART_FILL[p.id]}" stroke="var(--surface)" stroke-width="${h ? 1 : 0}"/>
+          <text x="${(x + sign * 60).toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${side === "left" ? "end" : "start"}" class="svg-tiny">${p.name}: ${week[p.id]}</text>`;
+      })
+      .join("");
+  };
+  const rows = (["alex", "sam"] as const)
+    .map((id, k) => {
+      const y = 276 + k * 34;
+      let x = 74;
+      const parts = PARTS.map((p) => {
+        const hours = ev.weeks[id][p.id];
+        const w = hours * WEEK_PX;
+        const at = x;
+        x += w;
+        return `<rect data-week="${id}" data-hours="${hours}" x="${at.toFixed(2)}" y="${y}" width="${w.toFixed(2)}" height="24" fill="${PART_FILL[p.id]}"/>${hours >= 6 ? `<text x="${(at + w / 2).toFixed(1)}" y="${y + 16.5}" text-anchor="middle" class="svg-badge-num">${hours}</text>` : ""}`;
+      }).join("");
+      return `<text x="20" y="${y + 16.5}" class="${id === state.view ? "svg-small-strong" : "svg-sub"}">${BASE_WEEK[id].name}</text>${parts}`;
+    })
+    .join("");
+  let lx = 74;
+  const legend = PARTS.map((p) => {
+    const at = lx;
+    lx += 30 + p.name.length * 6.6;
+    return `<rect x="${at.toFixed(1)}" y="348" width="11" height="11" rx="3" fill="${PART_FILL[p.id]}"/><text x="${(at + 16).toFixed(1)}" y="358" class="svg-sub">${p.name}</text>`;
+  }).join("");
+  const weekText = (id: PersonId): string => PARTS.map((p) => `${p.name} ${ev.weeks[id][p.id]}`).join(", ");
+  return (
+    svgFrame(
+      374,
+      `Waage für ${base.name}: links ${left} Stunden, rechts ${right} Stunden. Alex: ${weekText("alex")}. Sam: ${weekText("sam")}. Zusammen je ${WEEK_HOURS} Stunden. ${ev.pill}`,
+      `${svgHead(`Eine Woche von ${base.name} in Stunden`, ev.pill, ev.statusLevel)}
+      <path d="M${FULCRUM.x} ${FULCRUM.y}L${FULCRUM.x - 20} 252H${FULCRUM.x + 20}Z" fill="var(--muted)"/>
+      <line data-beam="${angle.toFixed(2)}" x1="${(FULCRUM.x - (ARM + 58) * Math.cos(rad)).toFixed(1)}" y1="${(FULCRUM.y + (ARM + 58) * Math.sin(rad)).toFixed(1)}" x2="${(FULCRUM.x + (ARM + 58) * Math.cos(rad)).toFixed(1)}" y2="${(FULCRUM.y - (ARM + 58) * Math.sin(rad)).toFixed(1)}" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+      ${stack("left")}${stack("right")}
+      <text x="${FULCRUM.x}" y="66" text-anchor="middle" class="svg-small-strong">${left} : ${right}</text><text x="${FULCRUM.x}" y="83" text-anchor="middle" class="svg-sub">Stunden</text>
+      ${rows}${legend}`,
+    ) +
+    narrowValues([
+      ["Waage", `${base.name}: links ${left}, rechts ${right} Stunden`],
+      ["Woche von Alex", weekText("alex")],
+      ["Woche von Sam", weekText("sam")],
+    ])
+  );
+}
+
+function scaleSlots(state: ScaleState, reached: Set<string>): LiveSlots {
+  const ev = evaluateScale(state);
+  return {
+    svg: scaleSvg(state),
+    status: statusHtml(ev.statusLevel, ev.summary, ev.notes, ev.side),
+    basis: basisHtml(SCALE_REFS, ev.moved),
+    goals: goalsHtml(ev.goals, reached),
+  };
+}
+
+function scaleHtml(state: ScaleState, live: LiveSlots): string {
+  const p = SCALE_PREFIX;
+  return shell(
+    "load-scale",
+    "HAUPTLABOR 8 · BELASTUNGSWAAGE",
+    `${WEEK_HOURS} Stunden für alles`,
+    `Eine erfundene Woche. Links liegen Beruf, Haushalt und Gerda, rechts Schlaf, freie Zeit und die Kinder. Das Modell nimmt an: Jede Stunde für Gerda geht zu gleichen Teilen von der rechten Seite ab. Die Waage zeigt Stunden und keine Belastung. Das Ziel von ${TARGET.sleep} Stunden Schlaf ist für die Übung gewählt, sieben Stunden je Nacht.`,
+    `<div class="lab-figure" data-${p}-live="svg">${live.svg}</div>
+    <div class="lab-controls">
+      ${radios(p, "view", "Wessen Woche liegt auf der Waage?", [{ id: "alex", label: "Alex" }, { id: "sam", label: "Sam" }], state.view)}
+      <p class="lab-question lab-span-full">Wer übernimmt welche Aufgabe für Gerda?</p>
+      ${CARE_TASKS.map(
+        (t) => `<label>${esc(t.label)} (${t.hours} Stunden)
+        <select data-${p}="aufgabe-${t.id}">${HELPERS.map((h) => `<option value="${h.id}" ${state.who[t.id] === h.id ? "selected" : ""}>${esc(h.name)}</option>`).join("")}</select>
+      </label>`,
+      ).join("")}
+    </div>
+    <div data-${p}-live="status" role="status">${live.status}</div>
+    <p class="small" data-${p}-live="basis">${live.basis}</p>
+    <div data-${p}-live="goals">${live.goals}</div>`,
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
 // Rendering and binding
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -1002,6 +1256,24 @@ const VIEWS: Readonly<Record<LabKind, LabView>> = {
     },
     value: (s, key) => (key.startsWith("baustein-") ? (s.leave.picked.includes(key.slice(9)) ? "ja" : "nein") : read(s.leave, key)),
     valueText: (s, key) => sliderText(key as SliderKey, s.leave[key as SliderKey]),
+  },
+  "home-check": {
+    prefix: HOME_PREFIX,
+    slots: (s, reached) => homeSlots(s.home, reached),
+    html: (s, live) => homeHtml(s.home, live),
+    change: (s, key, value) => {
+      s.home = changeHome(s.home, key as HomeKey, value);
+    },
+    value: (s, key) => (key.startsWith("stelle-") ? (s.home.picked.includes(key.slice(7)) ? "ja" : "nein") : read(s.home, key)),
+  },
+  "load-scale": {
+    prefix: SCALE_PREFIX,
+    slots: (s, reached) => scaleSlots(s.scale, reached),
+    html: (s, live) => scaleHtml(s.scale, live),
+    change: (s, key, value) => {
+      s.scale = changeScale(s.scale, key as ScaleKey, value);
+    },
+    value: (s, key) => (key === "view" ? s.scale.view : s.scale.who[key.slice(8) as TaskId]),
   },
 };
 

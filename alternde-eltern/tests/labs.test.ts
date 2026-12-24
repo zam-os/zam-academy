@@ -46,6 +46,19 @@ import {
   VERSIONS,
 } from "../src/models/grade-lab";
 import {
+  changeHome,
+  evaluateHome,
+  FALLS,
+  GRIP,
+  HOME_INITIAL,
+  type HomeKey,
+  type HomeState,
+  RISKS,
+  RUG,
+  SPOT_GOAL,
+  SPOTS,
+} from "../src/models/home-lab";
+import {
   type BlockId,
   BLOCKS,
   changeLeave,
@@ -60,6 +73,25 @@ import {
   SLIDERS,
   sliderText,
 } from "../src/models/leave-lab";
+import {
+  BASE_WEEK,
+  CARE_HINT,
+  CARE_TASKS,
+  changeScale,
+  evaluateScale,
+  type HelperId,
+  HELPERS,
+  PARTS,
+  refusal,
+  SCALE_INITIAL,
+  type ScaleKey,
+  type ScaleState,
+  sideHours,
+  TARGET,
+  WEEK_HOURS,
+  weekOf,
+} from "../src/models/scale-lab";
+import { PATHS, ROOMS } from "../src/figures/plan";
 import { changeTalk, evaluateTalk, spoken, STEP_IDS, TALK_INITIAL, TALKS, type TalkState, TRAITS } from "../src/models/talk-lab";
 import { changeSign, evaluateSign, SENTENCES, SIGN_INITIAL, SIGN_SCENES, type SignState, TEMPI, WAYS } from "../src/models/sign-lab";
 import { esc } from "../src/workshop";
@@ -848,6 +880,241 @@ describe("Hauptlabor 6: Freistellungs- und Leistungsplaner", () => {
   });
 });
 
+describe("Hauptlabor 7: Zuhause-Check", () => {
+  const act = (state: HomeState, ...steps: readonly (readonly [HomeKey, string])[]): HomeState => steps.reduce((s, [k, v]) => changeHome(s, k, v), state);
+  const spots = (...ids: readonly string[]) => ids.map((id) => [`stelle-${id}` as HomeKey, "ja"] as const);
+  const known = act(HOME_INITIAL, ["risk", "erhoeht"]);
+  const bars = (html: string) => [...html.matchAll(/data-falls="(\d+)" x="\d+" y="\d+" width="([\d.]+)"/g)].map((m) => [Number(m[1]), Number(m[2])]);
+
+  it("starts open: no bar, no spot, no answer, no goal and no source that gives the answer away", () => {
+    const ev = evaluateHome(HOME_INITIAL);
+    expect([ev.pill, ev.notes, ev.answers, doneGoals(ev.goals)]).toEqual(["noch offen", [], [], []]);
+    const html = labHtml("home-check", initialLabStates());
+    expect(bars(html)).toEqual([]);
+    expect(html).not.toMatch(/data-picked="true"|data-verdict|type="(?:checkbox|radio)"[^>]* checked/);
+    expect(html).not.toContain("kein Rückgang nachgewiesen");
+    expect(html).toContain("Die Belege erscheinen, sobald du entschieden hast.");
+  });
+
+  it("notes no spot before the risk is judged rightly, and says so", () => {
+    for (const s of SPOTS) {
+      for (const risk of ["", "alter", "gering"]) {
+        const state = act({ ...HOME_INITIAL, risk }, ...spots(s.id));
+        expect([state.picked, state.early]).toEqual([[], true]);
+        const [ev, before] = [evaluateHome(state), evaluateHome({ ...HOME_INITIAL, risk })];
+        expect(ev.summary).toContain("Die Stelle ist noch nicht vermerkt");
+        // The verdict on a wrong answer stays in place, together with its reason.
+        expect([ev.notes, ev.statusLevel]).toEqual([before.notes, before.statusLevel]);
+        expect(ev.pill).toBe(risk ? before.pill : "erst das Risiko");
+        if (risk) expect(ev.summary.startsWith(before.summary) && ev.summary.endsWith("beantworte zuerst Frage 1 neu.")).toBe(true);
+        else expect(ev.summary).toBe("Erst das Risiko, dann die Wohnung. Die Stelle ist noch nicht vermerkt.");
+      }
+      expect(act(known, ...spots(s.id)).picked).toEqual([s.id]);
+    }
+    // Judging the risk clears the message; a wrong new answer closes the round again.
+    expect(act(HOME_INITIAL, ...spots("kabel"), ["risk", "erhoeht"])).toEqual(known);
+    expect(act(known, ...spots("kabel", "licht"), ["risk", "gering"]).picked).toEqual([]);
+    expect(RISKS.map((r) => r.verdict).sort()).toEqual(["caution", "hazard", "right"]);
+  });
+
+  it("draws the falls of the review to scale and gives no spot an effect of its own", () => {
+    const expected = [[FALLS.without, FALLS.without], [FALLS.with, FALLS.with]];
+    expect([FALLS.without, FALLS.with]).toEqual([Math.round(1847 / 10), Math.round(1145 / 10)]);
+    for (let n = 0; n <= SPOTS.length; n++) {
+      const html = labWith("home-check", { home: act(known, ...spots(...SPOTS.slice(0, n).map((s) => s.id))) });
+      expect(bars(html), `${n} spots`).toEqual(expected);
+      expect(html.match(/data-picked="true"/g)?.length ?? 0).toBe(n);
+    }
+    expect(labWith("home-check", { home: known })).toContain("Keine Stelle hat hier eine eigene");
+  });
+
+  it("marks daily and other spots in their colours, and names each answer in its own field of the picture", () => {
+    const all = labWith("home-check", { home: { ...known, picked: SPOTS.map((s) => s.id) } });
+    for (const s of SPOTS) expect(all, s.id).toMatch(new RegExp(`data-spot="${s.id}" data-picked="true"><circle [^>]*fill="var\\(--${s.daily ? "success" : "warn"}\\)"`));
+    for (const rug of RUG) {
+      for (const grip of GRIP) {
+        const html = labWith("home-check", { home: { ...known, rug: rug.id, grip: grip.id } });
+        for (const [name, c] of [["Der Läufer", rug], ["Der Haltegriff", grip]] as const) {
+          const field = html.slice(html.indexOf(`data-answer="${name}"`)).split("</g>")[0]!;
+          expect(field).toContain(`data-verdict="${c.verdict}"`);
+          expect(field).toContain(`>${c.short}</text>`);
+        }
+      }
+    }
+  });
+
+  it("puts every spot into its room, the daily ones on a way Hilde walks", () => {
+    expect(SPOTS.map((s) => s.nr)).toEqual(SPOTS.map((_, i) => i + 1));
+    const toPath = ([x, y]: readonly [number, number]) =>
+      Math.min(
+        ...PATHS.flatMap((p) =>
+          p.points.slice(1).map(([bx, by], i) => {
+            const [ax, ay] = p.points[i]!;
+            const k = Math.max(0, Math.min(1, ((x - ax) * (bx - ax) + (y - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2)));
+            return Math.hypot(x - ax - k * (bx - ax), y - ay - k * (by - ay));
+          }),
+        ),
+      );
+    for (const s of SPOTS) {
+      const room = ROOMS.find((r) => r.id === s.room)!;
+      expect(s.at[0] >= room.x && s.at[0] <= room.x + room.w && s.at[1] >= room.y && s.at[1] <= room.y + room.h, s.id).toBe(true);
+      expect(s.daily, s.id).toBe(!["gast", "keller"].includes(s.room));
+      if (s.daily) expect(toPath(s.at), s.id).toBeLessThan(50);
+      for (const o of SPOTS) if (o !== s) expect(Math.hypot(s.at[0] - o.at[0], s.at[1] - o.at[1]), `${s.id}/${o.id}`).toBeGreaterThan(23);
+    }
+  });
+
+  it("accepts any three spots on the daily ways and none beside them", () => {
+    const daily = SPOTS.filter((s) => s.daily).map((s) => s.id);
+    for (let set = 0; set < 2 ** SPOTS.length; set++) {
+      const ids = SPOTS.map((s) => s.id).filter((_, i) => set & (1 << i));
+      const ev = evaluateHome({ ...known, picked: ids });
+      const right = ids.filter((id) => daily.includes(id)).length;
+      expect(ev.found).toBe(right >= SPOT_GOAL && right === ids.length);
+      expect(ev.statusLevel).toBe(ev.found ? "ok" : "caution");
+      expect(ev.far.every((s) => ev.notes.some((n) => n.startsWith(`Stelle ${s.nr} kann warten.`)))).toBe(true);
+    }
+    // Without the risk no choice of spots counts.
+    expect(evaluateHome({ ...HOME_INITIAL, picked: daily }).found).toBe(false);
+  });
+
+  it("respects a no: only a way Hilde agrees to reaches the goal, and never against Hilde's will", () => {
+    for (const rug of ["", ...RUG.map((c) => c.id)]) {
+      for (const grip of ["", ...GRIP.map((c) => c.id)]) {
+        const ev = evaluateHome({ ...HOME_INITIAL, rug, grip });
+        const right = rug === "wand" || grip === "zeigen";
+        const against = rug === "heimlich" || grip === "montieren";
+        expect(doneGoals(ev.goals), `${rug}/${grip}`).toEqual(right && !against ? ["nein"] : []);
+        // Each answer names what it is about, so two answers in one place are not mixed up.
+        expect(ev.answers.map((a) => a.feedback.split(":")[0])).toEqual([...(rug ? ["Läufer"] : []), ...(grip ? ["Haltegriff"] : [])]);
+      }
+    }
+  });
+
+  it("reaches all three goals together", () => {
+    const state = act(known, ...spots("kabel", "licht", "laeufer"), ["rug", "wand"], ["grip", "zeigen"]);
+    const ev = evaluateHome(state);
+    expect([doneGoals(ev.goals), ev.pill, ev.statusLevel]).toEqual([["risiko", "wege", "nein"], "guter Rundgang", "ok"]);
+    expect(changeHome(state, "stelle-licht", "nein").picked).toEqual(["kabel", "laeufer"]);
+  });
+});
+
+describe("Hauptlabor 8: Belastungswaage", () => {
+  const give = (state: ScaleState, ...steps: readonly (readonly [string, HelperId])[]): ScaleState => steps.reduce((s, [id, who]) => changeScale(s, `aufgabe-${id}` as ScaleKey, who), state);
+  /** All 4 096 ways to spread six tasks over four helpers. */
+  const everyWay = function* (): Generator<ScaleState> {
+    for (let n = 0; n < HELPERS.length ** CARE_TASKS.length; n++)
+      yield { ...SCALE_INITIAL, who: Object.fromEntries(CARE_TASKS.map((t, i) => [t.id, HELPERS[Math.floor(n / HELPERS.length ** i) % HELPERS.length]!.id])) as ScaleState["who"] };
+  };
+
+  it("starts with everything on Alex: no goal, and no target reached by chance", () => {
+    const ev = evaluateScale(SCALE_INITIAL);
+    expect([ev.pill, ev.statusLevel, ev.weeks.alex.care, ev.weeks.sam.care, doneGoals(ev.goals)]).toEqual(["alles bei Alex", "caution", 33, 0, []]);
+    expect(CARE_TASKS.reduce((n, t) => n + t.hours, 0)).toBe(33);
+    expect(labHtml("load-scale", initialLabStates())).toContain("Die Belege erscheinen, sobald du entschieden hast.");
+  });
+
+  it("fills 168 hours in both weeks for every one of the 4 096 ways to share the tasks", () => {
+    for (const b of Object.values(BASE_WEEK)) expect(b.work + b.home + b.sleep + b.free + b.kids).toBe(WEEK_HOURS);
+    let reached = 0;
+    for (const state of everyWay()) {
+      const ev = evaluateScale(state);
+      for (const p of ["alex", "sam"] as const) {
+        const hours = PARTS.map((x) => ev.weeks[p][x.id]);
+        if (hours.reduce((a, b) => a + b, 0) !== WEEK_HOURS || hours.some((h) => h < 0 || !Number.isInteger(h))) throw new Error(JSON.stringify(state.who));
+      }
+      const byOthers = ev.given.reduce((n, t) => n + t.hours, 0);
+      if (ev.weeks.alex.care + ev.weeks.sam.care + byOthers !== 33) throw new Error(JSON.stringify(state.who));
+      const goal = ev.goals.find((g) => g.id === "zeit")!.done;
+      const both = (["alex", "sam"] as const).every((p) => ev.weeks[p].sleep >= TARGET.sleep && ev.weeks[p].free >= TARGET.free);
+      if (goal !== (both && ev.refused.length === 0)) throw new Error(JSON.stringify(state.who));
+      if (goal) reached++;
+    }
+    // The first goal can be reached in many ways, not only in one.
+    expect(reached).toBeGreaterThan(50);
+  });
+
+  it("sends nothing on site to the brother and no paperwork or call to a service, and says why", () => {
+    for (const t of CARE_TASKS) {
+      expect(refusal(t, "alex") ?? refusal(t, "sam")).toBeNull();
+      expect(refusal(t, "bruder") === null, t.id).toBe(["papiere", "anruf"].includes(t.id));
+      expect(refusal(t, "dienst") === null, t.id).toBe(!["papiere", "anruf"].includes(t.id));
+      for (const helper of ["bruder", "dienst"] as const) {
+        const ev = evaluateScale(give(SCALE_INITIAL, [t.id, helper]));
+        const reason = refusal(t, helper);
+        // What nobody can take over stays with Alex and counts for no goal.
+        expect(ev.weeks.alex.care).toBe(reason ? 33 : 33 - t.hours);
+        expect(ev.given).toHaveLength(reason ? 0 : 1);
+        if (reason) {
+          expect(ev.notes).toContain(`${t.short}: ${reason}`);
+          expect([ev.statusLevel, ev.pill]).toEqual(["hazard", "kommt so nicht an"]);
+        }
+      }
+    }
+  });
+
+  it("tilts the beam in proportion to the difference in hours and draws both sides to scale", () => {
+    const seen: [number, number][] = [];
+    for (const state of [SCALE_INITIAL, give(SCALE_INITIAL, ["morgens", "dienst"]), give(SCALE_INITIAL, ["morgens", "dienst"], ["tags", "dienst"], ["anruf", "bruder"])]) {
+      for (const view of ["alex", "sam"] as const) {
+        const html = labWith("load-scale", { scale: { ...state, view } });
+        const week = evaluateScale(state).weeks[view];
+        const angle = Number(/data-beam="([\d.-]+)"/.exec(html)![1]);
+        seen.push([sideHours(week, "left") - sideHours(week, "right"), angle]);
+        const blocks = [...html.matchAll(/data-part="(\w+)" data-hours="(\d+)"[^>]*height="([\d.]+)"/g)].map((m) => [m[1], Number(m[2]), Number(m[3])] as const);
+        expect(blocks.map(([id, h]) => [id, h])).toEqual(PARTS.map((p) => [p.id, week[p.id]]));
+        for (const [id, h, px] of blocks) expect(Math.abs(px - h * 1.15), id).toBeLessThan(0.06);
+        const row = [...html.matchAll(new RegExp(`data-week="${view}" data-hours="(\\d+)" x="([\\d.]+)" y="\\d+" width="([\\d.]+)"`, "g"))].map((m) => m.slice(1).map(Number));
+        expect(row.reduce((n, r) => n + r[2]!, 0)).toBeCloseTo(600, 0);
+      }
+    }
+    for (const [difference, angle] of seen) expect(angle).toBeCloseTo(difference * 0.15, 2);
+    expect(new Set(seen.map(([d]) => d)).size).toBeGreaterThan(3);
+  });
+
+  it("names the study only above 20 hours, and calls it neither a limit nor a cause", () => {
+    for (const state of everyWay()) {
+      const ev = evaluateScale(state);
+      const heavy = Math.max(ev.weeks.alex.care, ev.weeks.sam.care) > CARE_HINT;
+      if ((ev.side !== null) !== heavy) throw new Error(JSON.stringify(state.who));
+    }
+    const text = evaluateScale(SCALE_INITIAL).side!.text;
+    expect(text).toMatch(/^Alex: 33 Stunden Pflege\. In einer britischen Studie ging es Eltern, die mehr als 20 Stunden/);
+    expect(text).toMatch(/ein Zusammenhang in Daten und keine Grenze, die für alle gilt/);
+    expect(plain(labHtml("load-scale", initialLabStates()))).toMatch(/Die Waage zeigt Stunden und keine Belastung/);
+    // One hour of care takes a third of an hour from each part on the right.
+    const [none, twelve] = [weekOf("alex", 0), weekOf("alex", 12)];
+    expect((["sleep", "free", "kids"] as const).map((k) => none[k] - twelve[k])).toEqual([4, 4, 4]);
+  });
+
+  it("calls hours moved between Alex and Sam an exchange, never a relief", () => {
+    const all = CARE_TASKS.reduce((n, t) => n + t.hours, 0);
+    const pills = new Map<string, number>();
+    for (const state of everyWay()) {
+      const ev = evaluateScale(state);
+      const together = ev.weeks.alex.care + ev.weeks.sam.care;
+      const expected = ev.refused.length ? "kommt so nicht an" : !ev.moved ? "alles bei Alex" : together === all ? "nur getauscht" : ev.kept ? "Zeit für beide" : "reicht noch nicht";
+      if (ev.pill !== expected || /leichter|\bnoch zu viel/.test(ev.pill + ev.summary)) throw new Error(`${JSON.stringify(state.who)}: ${ev.pill}`);
+      if (ev.pill === "nur getauscht" && !ev.summary.startsWith("Alex und Sam haben nur untereinander getauscht.")) throw new Error(ev.summary);
+      pills.set(ev.pill, (pills.get(ev.pill) ?? 0) + 1);
+    }
+    // Six tasks between two people give 64 ways; one of them leaves everything with Alex.
+    expect([pills.get("alles bei Alex"), pills.get("nur getauscht")]).toEqual([1, 63]);
+  });
+
+  it("reaches each goal, also when Sam takes on too much first", () => {
+    const shifted = give(SCALE_INITIAL, ["morgens", "sam"], ["tags", "sam"], ["abends", "sam"]);
+    expect(evaluateScale(shifted).summary).toBe("Alex und Sam haben nur untereinander getauscht. Sam verliert zu viel Schlaf und freie Zeit.");
+    const far = give(SCALE_INITIAL, ["papiere", "bruder"]);
+    expect(doneGoals(evaluateScale(far).goals)).toEqual(["fern"]);
+    const services = give(SCALE_INITIAL, ["morgens", "dienst"], ["haushalt", "dienst"]);
+    expect(doneGoals(evaluateScale(services).goals)).toEqual(["abgeben"]);
+    const shared = give(far, ["morgens", "dienst"], ["tags", "dienst"]);
+    const ev = evaluateScale(shared);
+    expect([ev.weeks.alex.care, doneGoals(ev.goals), ev.pill, ev.statusLevel]).toEqual([15, ["zeit", "abgeben", "fern"], "Zeit für beide", "ok"]);
+  });
+});
+
 /** Text of the `data-*-live` slots of a lab, and the frame around them that must never change. */
 function splitLab(html: string): { slots: Record<string, string>; frame: string } {
   const slots: Record<string, string> = {};
@@ -886,7 +1153,7 @@ const narrowRows = (html: string): Record<string, string> =>
     [...html.matchAll(/<dt>(.*?)<\/dt><dd>(.*?)<\/dd>/g)].map((m) => [m[1]!, m[2]!.replace(/&lt;/g, "<").replace(/&amp;/g, "&")]),
   );
 
-/** Inputs for every kind of control in the six labs: selector, new value. */
+/** Inputs for every kind of control in the eight labs: selector, new value. */
 const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> = {
   "sign-guide": [
     ['[data-zl="tempo"][value="jahre"]', true],
@@ -955,6 +1222,30 @@ const INPUTS: Record<LabKind, readonly (readonly [string, string | boolean])[]> 
     ['[data-fp="work"]', "30"],
     ['[data-fp="baustein-familienzeit"]', true],
     ['[data-fp="baustein-tagespflege"]', true],
+  ],
+  "home-check": [
+    // A spot before the risk is judged is refused, and its box is empty again.
+    ['[data-zc="stelle-kabel"]', true],
+    ['[data-zc="risk"][value="gering"]', true],
+    ['[data-zc="risk"][value="erhoeht"]', true],
+    ['[data-zc="stelle-kabel"]', true],
+    ['[data-zc="stelle-leiter"]', true],
+    ['[data-zc="stelle-leiter"]', false],
+    ['[data-zc="stelle-licht"]', true],
+    ['[data-zc="stelle-kante"]', true],
+    ['[data-zc="rug"][value="heimlich"]', true],
+    ['[data-zc="rug"][value="wand"]', true],
+    ['[data-zc="grip"][value="zeigen"]', true],
+    ['[data-zc="risk"][value="alter"]', true],
+  ],
+  "load-scale": [
+    ['[data-bw="aufgabe-morgens"]', "bruder"],
+    ['[data-bw="aufgabe-morgens"]', "dienst"],
+    ['[data-bw="aufgabe-anruf"]', "dienst"],
+    ['[data-bw="aufgabe-anruf"]', "bruder"],
+    ['[data-bw="view"][value="sam"]', true],
+    ['[data-bw="aufgabe-tags"]', "sam"],
+    ['[data-bw="aufgabe-haushalt"]', "sam"],
   ],
 };
 const ALL_LABS = Object.keys(INPUTS) as LabKind[];
@@ -1072,15 +1363,15 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     expect([...ALL_LABS].sort()).toEqual(Object.keys(initialLabStates().reachedGoals).sort());
     for (const kind of ALL_LABS) {
       const html = labHtml(kind, initialLabStates());
-      // The calculator answers its questions in two places, so the feedback stands next to them on a phone.
-      const slots = [...html.matchAll(/<div data-(?:zl|vk|ap|gw|pr|fp)-live="(\w+)" role="status">/g)].map((m) => m[1]);
-      expect(slots, kind).toEqual(kind === "grade-lab" ? ["status", "answers"] : ["status"]);
+      // The calculator and the round through the flat answer their questions in two places, so the feedback stands next to them on a phone.
+      const slots = [...html.matchAll(/<div data-(?:zl|vk|ap|gw|pr|fp|zc|bw)-live="(\w+)" role="status">/g)].map((m) => m[1]);
+      expect(slots, kind).toEqual(kind === "grade-lab" || kind === "home-check" ? ["status", "answers"] : ["status"]);
       expect(html.match(/role="status"/g), kind).toHaveLength(slots.length);
       for (const id of LAB_REFS[kind]) expect(findRef(id), id).toBeDefined();
     }
   });
 
-  it("changes only slot contents on every input in all six labs, never the panel", () => {
+  it("changes only slot contents on every input in all eight labs, never the panel", () => {
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const start = splitLab(labHtml(kind, states));
@@ -1118,7 +1409,7 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     for (const kind of ALL_LABS) {
       const states = initialLabStates();
       const { all } = mountLab(kind, states);
-      const prefix = /data-(zl|vk|ap|gw|pr|fp)-live/.exec(labHtml(kind, states))![1]!;
+      const prefix = /data-(zl|vk|ap|gw|pr|fp|zc|bw)-live/.exec(labHtml(kind, states))![1]!;
       const shown = (list: FakeElement[]) =>
         list
           .filter((e) => `data-${prefix}` in e.attrs)
@@ -1206,6 +1497,19 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
       Rentenbeiträge: "noch nicht",
       "Gelöste Familien": "0 von 3",
     });
+    expect(narrowRows(labWith("home-check", { home: { ...HOME_INITIAL, risk: "erhoeht", picked: ["licht", "leiter"], rug: "wand" } }))).toEqual({
+      "Hildes Risiko": "erhöht",
+      "Gewählte Stellen": "3, 10",
+      "Stürze bei erhöhtem Risiko, je 100 Personen und Jahr": "rechnerisch 185 ohne und 115 mit Hausbesuch",
+      "Nicht nach Risiko ausgewählt": "kein Rückgang nachgewiesen",
+      Läufer: "Hilde stimmt zu",
+      Haltegriff: "noch offen",
+    });
+    expect(narrowRows(labWith("load-scale", { scale: { ...SCALE_INITIAL, view: "sam", who: { ...SCALE_INITIAL.who, tags: "sam" } } }))).toEqual({
+      Waage: "Sam: links 61, rechts 107 Stunden",
+      "Woche von Alex": "Beruf 40, Haushalt 14, Gerda 24, Schlaf 46, freie Zeit 11, Kinder 33",
+      "Woche von Sam": "Beruf 30, Haushalt 22, Gerda 9, Schlaf 51, freie Zeit 16, Kinder 40",
+    });
     for (const kind of ALL_LABS) expect(labHtml(kind, initialLabStates())).not.toMatch(/undefined|NaN/);
   });
 
@@ -1222,6 +1526,8 @@ describe("Alle Hauptlabore: Live-Bereiche, Screenreader-Status und Textwerte", (
     }
     for (const p of PERSONS) expect(labWith("grade-lab", { grade: { ...GRADE_INITIAL, personId: p.id } })).toContain(esc(p.text));
     for (const f of FAMILIES) expect(labWith("leave-lab", { leave: { ...LEAVE_INITIAL, familyId: f.id } })).toContain(esc(f.text));
+    for (const x of [...RISKS, ...SPOTS, ...RUG, ...GRIP]) expect(labHtml("home-check", initialLabStates())).toContain(esc(x.label));
+    for (const x of CARE_TASKS) expect(labHtml("load-scale", initialLabStates())).toContain(esc(x.label));
   });
 
   it("writes only slots whose content changed, so an unchanged verdict is not read out again", () => {
