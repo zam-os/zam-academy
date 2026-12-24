@@ -13,11 +13,7 @@ import {
 import {
 	canAccept,
 	canReview,
-	checkPractice,
 	normalise,
-	practiceFeedback,
-	quizFeedback,
-	quizOptions,
 } from "../src/practice";
 import {
 	freshProgress,
@@ -33,7 +29,10 @@ import {
 	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
-import { clockLabel, numberParts, workshopGoals } from "../src/workshop";
+import { studioLesson } from "../src/studio/content";
+import { solves } from "../src/studio/engine";
+import { goalReached, practiceTasks } from "../src/studio/stars";
+import { clockLabel, numberParts, numberWord } from "../src/studio/tools";
 const items = cell.atoms.flatMap((a) => a.practice_items);
 
 describe("Grade 5 first-language French teaching contract", () => {
@@ -60,29 +59,26 @@ describe("Grade 5 first-language French teaching contract", () => {
 			expect(l.material.length).toBeGreaterThan(95);
 			expect(l.materialLanguage).toBe("fr");
 			expect(new Set([l.quiz.answer, ...l.quiz.wrong]).size).toBe(3);
-			expect(quizOptions(l)).toContain(l.quiz.answer);
 			expect(l.quiz.explanation.length).toBeGreaterThan(15);
-			for (const wrong of l.quiz.wrong) {
-				expect(quizFeedback(l, wrong)).not.toContain(l.quiz.explanation);
-				expect(quizFeedback(l, wrong)).toContain("Prüfe");
-			}
-			expect(quizFeedback(l, l.quiz.answer)).toContain(l.quiz.explanation);
+			// Each wrong answer has its own hint, and none gives the answer away.
+			const { slips, tips } = studioLesson(l.id);
+			expect(slips[0]).not.toBe(slips[1]);
+			for (const hint of [...slips, ...tips])
+				expect(hint.length).toBeGreaterThan(10);
+			for (const slip of slips) expect(slip).not.toBe(l.quiz.explanation);
 			expect(l.practice).toHaveLength(2);
 			for (const p of l.practice) {
 				expect(p.answers.length).toBeGreaterThan(0);
 				expect(p.feedback.length).toBeGreaterThan(10);
-				expect(practiceFeedback(p, false)).not.toContain(p.feedback);
 			}
-			expect(
-				checkPractice(
-					l.practice,
-					l.practice.map((p) => p.answers[0]),
-				),
-			).toEqual([true, true]);
-			expect(checkPractice(l.practice, ["wrong", "wrong"])).toEqual([
-				false,
-				false,
-			]);
+			const [quick, ...short] = practiceTasks(l, 1);
+			expect(solves(quick, l.quiz.answer)).toBe(true);
+			for (const wrong of l.quiz.wrong) expect(solves(quick, wrong)).toBe(false);
+			short.forEach((task, i) => {
+				for (const answer of l.practice[i].answers)
+					expect(solves(task, answer)).toBe(true);
+				expect(solves(task, "wrong")).toBe(false);
+			});
 			expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
 			for (const t of Object.values(l.tasks)) {
 				expect(t.criteria).toHaveLength(3);
@@ -94,34 +90,6 @@ describe("Grade 5 first-language French teaching contract", () => {
 			expect(JSON.stringify(l)).not.toMatch(
 				/<script|<p>|<div>|\\\\\(|teacherVideo/,
 			);
-		},
-	);
-	it.each(LESSONS)(
-		"proves every visual goal reachable and none true initially: $id",
-		(l) => {
-			expect(l.workshop.goals).toHaveLength(3);
-			expect(workshopGoals(l.workshop, [])).toEqual([false, false, false]);
-			expect(
-				workshopGoals(
-					l.workshop,
-					l.workshop.goals.map((g) => g.answer),
-				),
-			).toEqual([true, true, true]);
-			l.workshop.goals.forEach((g, i) => {
-				expect(new Set(g.options).size).toBe(3);
-				expect(g.options).toContain(g.answer);
-				const answers = Array(3).fill("");
-				answers[i] = g.answer;
-				expect(workshopGoals(l.workshop, answers).filter(Boolean)).toHaveLength(
-					1,
-				);
-				for (const wrong of g.options.filter((v) => v !== g.answer)) {
-					answers[i] = wrong;
-					expect(
-						workshopGoals(l.workshop, answers).filter(Boolean),
-					).toHaveLength(0);
-				}
-			});
 		},
 	);
 	it("maps every competence and every lesson, with honest limits", () => {
@@ -174,6 +142,18 @@ describe("interactive number and time models", () => {
 		}
 		expect(numberParts(71)).toEqual([60, 11]);
 		expect(numberParts(81)).toEqual([20, 20, 20, 20, 1]);
+		for (const [n, word] of [
+			[21, "vingt et un"],
+			[70, "soixante-dix"],
+			[71, "soixante et onze"],
+			[79, "soixante-dix-neuf"],
+			[80, "quatre-vingts"],
+			[81, "quatre-vingt-un"],
+			[91, "quatre-vingt-onze"],
+			[99, "quatre-vingt-dix-neuf"],
+			[100, "cent"],
+		] as const)
+			expect(numberWord(n)).toBe(word);
 	});
 	it("has finite clock labels for all offered settings, including 21 heures", () => {
 		for (let h = 0; h < 24; h++)
@@ -188,19 +168,21 @@ describe("answer handling, progress and routes", () => {
 		expect(normalise(" D’ABORD. ")).toBe("d'abord");
 		expect(normalise("e\u0301cole")).toBe("école");
 		const l = findLesson("f5-accents")!;
-		expect(checkPractice(l.practice, ["a", "à"])).toEqual([true, true]);
-		expect(checkPractice(l.practice, ["à", "a"])).toEqual([false, false]);
-		expect(checkPractice(l.practice, ["a"])).toEqual([false, false]);
+		const [, a, at] = practiceTasks(l, 1);
+		expect([solves(a, "a"), solves(at, "à")]).toEqual([true, true]);
+		expect([solves(a, "à"), solves(at, "a")]).toEqual([false, false]);
+		expect(solves(at, "")).toBe(false);
 	});
-	it("requires workshop, checks and a real self-assessed draft", () => {
+	it("asks for workshop and tasks, and for a compared text only where writing is the aim", () => {
 		const p = freshProgress(),
-			id = p.activeLessonId;
+			id = "f5-message";
 		p.quizDone.push(id);
 		p.practiceDone.push(id);
 		updateDraft(p, id, 1, "Bonjour, Madame. Une baguette, s’il vous plaît.");
 		p.writingDone.push(writingKey(id, 1));
 		expect(isComplete(p, id)).toBe(false);
 		p.workshopDone.push(id);
+		expect([1, 2, 3].every((goal) => goalReached(p, id, goal))).toBe(true);
 		expect(isComplete(p, id)).toBe(true);
 		updateDraft(p, id, 1, "Bonjour, Monsieur. Merci et au revoir.");
 		expect(isComplete(p, id)).toBe(false);

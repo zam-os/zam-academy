@@ -23,7 +23,6 @@ export interface Task {
 	criteria: [string, string, string];
 }
 export interface Lesson {
-	lab?: import("./labs").LabKind;
 	id: string;
 	stage: string;
 	title: string;

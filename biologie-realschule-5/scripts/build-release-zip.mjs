@@ -41,7 +41,8 @@ writeFileSync(
 1. ZIP entpacken.
 2. ${app} im Browser öffnen oder den passenden Starter nutzen.
 
-25 Lektionen, vier interaktive Modelle, Aufgaben auf zwei Stufen.
+25 Lektionen in fünf Schritten mit Bildern zum Anfassen, 75 Werkstattrunden und
+Aufgaben auf zwei Stufen. Karten lassen sich ziehen oder antippen.
 Keine Installation und kein Server nötig. Fortschritt und eigene Entwürfe
 bleiben im Browser. Bei gesperrtem Speicher erscheint ein Hinweis.
 

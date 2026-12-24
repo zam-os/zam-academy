@@ -54,35 +54,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Erwachsene",
-					"before": "🏪 →",
-					"after": "Madame !",
-					"options": ["Bonjour,", "Salut,", "Au revoir,"],
-					"answer": "Bonjour,",
-					"explanation": "Die Anrede passt zum förmlichen Kontakt."
-				},
-				{
-					"label": "Freundin",
-					"before": "🧒 →",
-					"after": "Zoé !",
-					"options": ["Salut,", "Pardon,", "Merci,"],
-					"answer": "Salut,",
-					"explanation": "Salut ist unter Freunden üblich."
-				},
-				{
-					"label": "Bitte",
-					"before": "🥖 →",
-					"after": "s’il vous plaît.",
-					"options": ["Une baguette,", "Au revoir,", "Merci,"],
-					"answer": "Une baguette,",
-					"explanation": "Eine Bestellung wird mit s’il vous plaît höflich formuliert."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -139,35 +110,6 @@
 					"Die Antworten passen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Name",
-					"before": "Je",
-					"after": "Lina.",
-					"options": ["m’appelle", "ai", "habite"],
-					"answer": "m’appelle",
-					"explanation": "Je m’appelle nennt den Namen."
-				},
-				{
-					"label": "Alter",
-					"before": "J’",
-					"after": "dix ans.",
-					"options": ["ai", "suis", "habite"],
-					"answer": "ai",
-					"explanation": "Alter steht mit avoir."
-				},
-				{
-					"label": "Wohnort",
-					"before": "J’habite",
-					"after": "Lyon.",
-					"options": ["à", "ans", "et"],
-					"answer": "à",
-					"explanation": "À verbindet habiter mit der Stadt."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -228,35 +170,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sound",
-			"goals": [
-				{
-					"label": "Lippen runden",
-					"before": "tu →",
-					"after": "ähnlich ü",
-					"options": ["/y/", "/u/", "/ɑ̃/"],
-					"answer": "/y/",
-					"explanation": "/y/ ist der Laut in tu."
-				},
-				{
-					"label": "e-Laut",
-					"before": "été →",
-					"after": "",
-					"options": ["/e/", "/ɛ/", "/ɔ̃/"],
-					"answer": "/e/",
-					"explanation": "É steht hier für /e/."
-				},
-				{
-					"label": "Nasal",
-					"before": "bon →",
-					"after": "ohne End-n",
-					"options": ["/ɔ̃/", "/ɛ̃/", "/u/"],
-					"answer": "/ɔ̃/",
-					"explanation": "Bon enthält /ɔ̃/."
-				}
-			]
-		},
 		"listening": true,
 		"speaking": true
 	},
@@ -314,35 +227,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Eine Person",
-					"before": "tu parles →",
-					"after": "!",
-					"options": ["Parle", "Parles", "Tu parles"],
-					"answer": "Parle",
-					"explanation": "Tu und das s entfallen."
-				},
-				{
-					"label": "Gemeinsam",
-					"before": "nous parlons →",
-					"after": "!",
-					"options": ["Parlons", "Parlez", "Parle"],
-					"answer": "Parlons",
-					"explanation": "Parlons fordert zum gemeinsamen Handeln auf."
-				},
-				{
-					"label": "Mehrere",
-					"before": "vous parlez →",
-					"after": "!",
-					"options": ["Parlez", "Parles", "Vous parlez"],
-					"answer": "Parlez",
-					"explanation": "Vous entfällt."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -397,39 +281,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "number",
-			"goals": [
-				{
-					"label": "60 + 10",
-					"before": "70 →",
-					"after": "",
-					"options": ["soixante-dix", "soixante et un", "quatre-vingts"],
-					"answer": "soixante-dix",
-					"explanation": "70 ist 60 + 10."
-				},
-				{
-					"label": "4 · 20",
-					"before": "80 →",
-					"after": "",
-					"options": ["quatre-vingts", "quatre-vingt-un", "quarante"],
-					"answer": "quatre-vingts",
-					"explanation": "80 endet hier auf s."
-				},
-				{
-					"label": "80 + 1",
-					"before": "81 →",
-					"after": "",
-					"options": [
-						"quatre-vingt-un",
-						"quatre-vingts et un",
-						"quatre-vingts-un"
-					],
-					"answer": "quatre-vingt-un",
-					"explanation": "Bei 81 entfallen s und et."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -482,35 +333,6 @@
 					"Genus und Numerus passen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Maskulin",
-					"before": "un livre →",
-					"after": "",
-					"options": ["le livre", "la livre", "les livre"],
-					"answer": "le livre",
-					"explanation": "Le ist hier der bestimmte Singularartikel."
-				},
-				{
-					"label": "Vokal",
-					"before": "la + école →",
-					"after": "",
-					"options": ["l’école", "la école", "le école"],
-					"answer": "l’école",
-					"explanation": "Der Artikel wird vor Vokal verkürzt."
-				},
-				{
-					"label": "Mehrzahl",
-					"before": "un stylo →",
-					"after": "",
-					"options": ["des stylos", "une stylos", "un stylos"],
-					"answer": "des stylos",
-					"explanation": "Pluralartikel des und Nomen mit s."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -570,35 +392,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "family",
-			"goals": [
-				{
-					"label": "Weiblich",
-					"before": "___ mère",
-					"after": "",
-					"options": ["ma", "mon", "mes"],
-					"answer": "ma",
-					"explanation": "Ma richtet sich nach mère."
-				},
-				{
-					"label": "Vokal",
-					"before": "___ amie",
-					"after": "",
-					"options": ["mon", "ma", "mes"],
-					"answer": "mon",
-					"explanation": "Vor weiblichem Vokalwort steht mon."
-				},
-				{
-					"label": "Wir, Mehrzahl",
-					"before": "___ parents",
-					"after": "",
-					"options": ["nos", "notre", "leur"],
-					"answer": "nos",
-					"explanation": "Nos ist die Mehrzahlform zu notre."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -656,35 +449,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "number",
-			"goals": [
-				{
-					"label": "Tiergruppe",
-					"before": "un animal → des",
-					"after": "",
-					"options": ["animaux", "animals", "animal"],
-					"answer": "animaux",
-					"explanation": "-al wird bei animal zu -aux."
-				},
-				{
-					"label": "Geschenke",
-					"before": "un cadeau → des",
-					"after": "",
-					"options": ["cadeaux", "cadeaus", "cadeau"],
-					"answer": "cadeaux",
-					"explanation": "Cadeau erhält x."
-				},
-				{
-					"label": "Spiele",
-					"before": "un jeu → des",
-					"after": "",
-					"options": ["jeux", "jeus", "jeu"],
-					"answer": "jeux",
-					"explanation": "Jeu erhält x."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -744,35 +508,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "map",
-			"goals": [
-				{
-					"label": "Links",
-					"before": "←",
-					"after": "la maison",
-					"options": ["À gauche,", "À droite,", "Derrière,"],
-					"answer": "À gauche,",
-					"explanation": "Links bezieht sich auf deine Sicht auf das Bild."
-				},
-				{
-					"label": "Maskulin",
-					"before": "à + le parc →",
-					"after": "",
-					"options": ["au parc", "à le parc", "du parc"],
-					"answer": "au parc",
-					"explanation": "À + le ergibt au."
-				},
-				{
-					"label": "Herkunft",
-					"before": "de + les enfants →",
-					"after": "",
-					"options": ["des enfants", "de les enfants", "aux enfants"],
-					"answer": "des enfants",
-					"explanation": "De + les ergibt des."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -826,35 +561,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Vorname",
-					"before": "prénom →",
-					"after": "",
-					"options": ["Lina", "Martin", "Lyon"],
-					"answer": "Lina",
-					"explanation": "Prénom ist der Vorname."
-				},
-				{
-					"label": "Datum",
-					"before": "1. Juni →",
-					"after": "",
-					"options": ["le 1er juin", "le 1 juinième", "le juin un"],
-					"answer": "le 1er juin",
-					"explanation": "Der erste Tag heißt premier."
-				},
-				{
-					"label": "Monat",
-					"before": "mai →",
-					"after": "juillet",
-					"options": ["juin", "mars", "août"],
-					"answer": "juin",
-					"explanation": "Juin steht zwischen mai und juillet."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -914,35 +620,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Sein",
-					"before": "nous",
-					"after": "amis.",
-					"options": ["sommes", "êtes", "avons"],
-					"answer": "sommes",
-					"explanation": "Nous sommes bedeutet wir sind."
-				},
-				{
-					"label": "Haben",
-					"before": "vous",
-					"after": "un chat.",
-					"options": ["avez", "êtes", "ont"],
-					"answer": "avez",
-					"explanation": "Vous avez bedeutet ihr habt/Sie haben."
-				},
-				{
-					"label": "Alter",
-					"before": "elle",
-					"after": "onze ans.",
-					"options": ["a", "est", "as"],
-					"answer": "a",
-					"explanation": "Das Alter steht mit avoir."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -996,35 +673,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Stamm + Endung",
-					"before": "nous parl",
-					"after": "français.",
-					"options": ["ons", "ez", "ent"],
-					"answer": "ons",
-					"explanation": "Nous verlangt -ons."
-				},
-				{
-					"label": "Stamm + Endung",
-					"before": "vous parl",
-					"after": "français.",
-					"options": ["ez", "ons", "es"],
-					"answer": "ez",
-					"explanation": "Vous verlangt -ez."
-				},
-				{
-					"label": "Stumme Endung",
-					"before": "elles parl",
-					"after": "français.",
-					"options": ["ent", "ons", "ez"],
-					"answer": "ent",
-					"explanation": "Die geschriebene Endung ist -ent."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1080,35 +728,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "g weich halten",
-					"before": "nous",
-					"after": "une pomme.",
-					"options": ["mangeons", "mangons", "mangeont"],
-					"answer": "mangeons",
-					"explanation": "Das e erhält die Aussprache."
-				},
-				{
-					"label": "c als /s/",
-					"before": "nous",
-					"after": "le jeu.",
-					"options": ["commençons", "commencons", "commencez"],
-					"answer": "commençons",
-					"explanation": "Ç bewahrt den /s/-Laut."
-				},
-				{
-					"label": "Akzentwechsel",
-					"before": "je",
-					"after": "le tennis.",
-					"options": ["préfère", "préfére", "préférons"],
-					"answer": "préfère",
-					"explanation": "In der je-Form steht hier è."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1162,35 +781,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Singular",
-					"before": "j’attend",
-					"after": "le train.",
-					"options": ["s", "ons", "ez"],
-					"answer": "s",
-					"explanation": "Bei je steht -s."
-				},
-				{
-					"label": "Singular",
-					"before": "elle attend",
-					"after": "le train.",
-					"options": ["∅", "s", "t"],
-					"answer": "∅",
-					"explanation": "∅ bedeutet keine zusätzliche Endung."
-				},
-				{
-					"label": "Plural",
-					"before": "nous attend",
-					"after": "le train.",
-					"options": ["ons", "ez", "ent"],
-					"answer": "ons",
-					"explanation": "Bei nous steht -ons."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1243,35 +833,6 @@
 					"Vous faites ist richtig."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Gehen/fahren",
-					"before": "ils",
-					"after": "au parc.",
-					"options": ["vont", "allent", "va"],
-					"answer": "vont",
-					"explanation": "Ils vont ist unregelmäßig."
-				},
-				{
-					"label": "Etwas machen",
-					"before": "vous",
-					"after": "du sport.",
-					"options": ["faites", "faisez", "font"],
-					"answer": "faites",
-					"explanation": "Vous faites wird als Ganzes gelernt."
-				},
-				{
-					"label": "Gruppe mit on",
-					"before": "on",
-					"after": "à l’école.",
-					"options": ["va", "allons", "vont"],
-					"answer": "va",
-					"explanation": "On hat die Singularform va."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1330,35 +891,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Ort erfragen",
-					"before": "tu habites",
-					"after": "?",
-					"options": ["où", "combien", "quel"],
-					"answer": "où",
-					"explanation": "Où fragt nach dem Wohnort."
-				},
-				{
-					"label": "Frage einleiten",
-					"before": "___ tu as un chat ?",
-					"after": "",
-					"options": ["Est-ce que", "Qu’est", "Quel"],
-					"answer": "Est-ce que",
-					"explanation": "Est-ce que steht vor Subjekt und Verb."
-				},
-				{
-					"label": "Vokal",
-					"before": "est-ce",
-					"after": "il habite ici ?",
-					"options": ["qu’", "que", "qui"],
-					"answer": "qu’",
-					"explanation": "Que wird vor il verkürzt."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -1415,35 +947,6 @@
 					"Passende Antworten."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Maskulin",
-					"before": "___ jour ?",
-					"after": "",
-					"options": ["Quel", "Quelle", "Quelles"],
-					"answer": "Quel",
-					"explanation": "Jour ist männlich Singular."
-				},
-				{
-					"label": "Feminin Plural",
-					"before": "___ langues ?",
-					"after": "",
-					"options": ["Quelles", "Quels", "Quelle"],
-					"answer": "Quelles",
-					"explanation": "Langues ist weiblich Plural."
-				},
-				{
-					"label": "Verb vor Name",
-					"before": "Que",
-					"after": "Nathalie ?",
-					"options": ["fait", "faire", "font"],
-					"answer": "fait",
-					"explanation": "Fait steht vor dem Namen."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -1503,35 +1006,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Klammer öffnen",
-					"before": "je",
-					"after": "parle pas.",
-					"options": ["ne", "pas", "de"],
-					"answer": "ne",
-					"explanation": "Ne steht vor dem konjugierten Verb."
-				},
-				{
-					"label": "Vokal",
-					"before": "il",
-					"after": "aime pas le foot.",
-					"options": ["n’", "ne", "pas"],
-					"answer": "n’",
-					"explanation": "Vor aime verkürzt du ne."
-				},
-				{
-					"label": "Kein Besitz",
-					"before": "je n’ai pas",
-					"after": "chat.",
-					"options": ["de", "un", "le"],
-					"answer": "de",
-					"explanation": "Un wird hier in der Verneinung zu de."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1586,35 +1060,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Direkt",
-					"before": "je lis",
-					"after": "→ COD",
-					"options": ["un livre", "à un livre", "de livre"],
-					"answer": "un livre",
-					"explanation": "Lire verbindet sich hier direkt."
-				},
-				{
-					"label": "Indirekt",
-					"before": "je parle",
-					"after": "→ COI",
-					"options": ["à Lina", "Lina", "un Lina"],
-					"answer": "à Lina",
-					"explanation": "Parler à verlangt hier à."
-				},
-				{
-					"label": "Empfänger",
-					"before": "je donne un livre",
-					"after": "→ COI",
-					"options": ["à Noé", "Noé", "le Noé"],
-					"answer": "à Noé",
-					"explanation": "À zeigt den Empfänger."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1674,35 +1119,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Höflicher Wunsch",
-					"before": "je",
-					"after": "un livre.",
-					"options": ["voudrais", "suis", "pouvons"],
-					"answer": "voudrais",
-					"explanation": "Je voudrais ist eine höfliche feste Wendung."
-				},
-				{
-					"label": "Können",
-					"before": "nous",
-					"after": "jouer.",
-					"options": ["pouvons", "peuvent", "pouvez"],
-					"answer": "pouvons",
-					"explanation": "Nous pouvons plus Infinitiv."
-				},
-				{
-					"label": "Wollen",
-					"before": "ils",
-					"after": "venir.",
-					"options": ["veulent", "voulons", "veut"],
-					"answer": "veulent",
-					"explanation": "Ils veulent plus Infinitiv."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -1759,35 +1175,6 @@
 					"Passende Endungen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Lesen",
-					"before": "nous",
-					"after": "un texte.",
-					"options": ["lisons", "lisez", "lisent"],
-					"answer": "lisons",
-					"explanation": "Nous lisons hat den Stamm lis-."
-				},
-				{
-					"label": "Sagen",
-					"before": "vous",
-					"after": "bonjour.",
-					"options": ["dites", "disez", "disent"],
-					"answer": "dites",
-					"explanation": "Die Sonderform heißt dites."
-				},
-				{
-					"label": "Schreiben",
-					"before": "ils",
-					"after": "une carte.",
-					"options": ["écrivent", "écrit", "écrivez"],
-					"answer": "écrivent",
-					"explanation": "Der Plural hat den Stamm écriv-."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1846,35 +1233,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Singular",
-					"before": "il",
-					"after": "le ballon.",
-					"options": ["prend", "prends", "prennent"],
-					"answer": "prend",
-					"explanation": "Il prend hat kein s."
-				},
-				{
-					"label": "Plural",
-					"before": "nous",
-					"after": "le bus.",
-					"options": ["prenons", "prennons", "prenez"],
-					"answer": "prenons",
-					"explanation": "Nous prenons hat nur ein n."
-				},
-				{
-					"label": "Plural",
-					"before": "elles",
-					"after": "une tablette.",
-					"options": ["prennent", "prenent", "prend"],
-					"answer": "prennent",
-					"explanation": "Elles prennent hat zwei n."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1928,47 +1286,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "clock",
-			"goals": [
-				{
-					"label": "Halbe Stunde",
-					"before": "03:30 →",
-					"after": "",
-					"options": [
-						"trois heures et demie",
-						"trois heures et quart",
-						"quatre heures et demie"
-					],
-					"answer": "trois heures et demie",
-					"explanation": "Der Minutenzeiger steht auf 30."
-				},
-				{
-					"label": "Viertel vor",
-					"before": "03:45 →",
-					"after": "",
-					"options": [
-						"quatre heures moins le quart",
-						"trois heures et quart",
-						"quatre heures et quart"
-					],
-					"answer": "quatre heures moins le quart",
-					"explanation": "Die nächste volle Stunde ist vier."
-				},
-				{
-					"label": "24-Stunden-Zeit",
-					"before": "15:30 →",
-					"after": "",
-					"options": [
-						"quinze heures trente",
-						"cinq heures trente",
-						"quinze heures trois"
-					],
-					"answer": "quinze heures trente",
-					"explanation": "15 ist die Stunde, 30 sind die Minuten."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -2027,35 +1344,6 @@
 				]
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Morgen",
-					"before": "je",
-					"after": "jouer.",
-					"options": ["vais", "joue", "aller"],
-					"answer": "vais",
-					"explanation": "Vais trägt die Person."
-				},
-				{
-					"label": "Infinitiv",
-					"before": "nous allons",
-					"after": "une carte.",
-					"options": ["écrire", "écrivons", "écrit"],
-					"answer": "écrire",
-					"explanation": "Das zweite Verb bleibt im Infinitiv."
-				},
-				{
-					"label": "Verneinung",
-					"before": "je ne vais",
-					"after": "jouer.",
-					"options": ["pas", "ne", "de"],
-					"answer": "pas",
-					"explanation": "Ne… pas umklammert vais."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2108,35 +1396,6 @@
 					"Ein sinnvoller quand-Satz."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Grund",
-					"before": "j’aime le tennis",
-					"after": "c’est amusant.",
-					"options": ["parce que", "quand", "où"],
-					"answer": "parce que",
-					"explanation": "Parce que beantwortet warum."
-				},
-				{
-					"label": "Zeitbedingung",
-					"before": "je joue",
-					"after": "j’ai le temps.",
-					"options": ["quand", "parce que", "quel"],
-					"answer": "quand",
-					"explanation": "Quand verbindet hier Handlung und Zeitpunkt."
-				},
-				{
-					"label": "Termin",
-					"before": "samedi",
-					"after": "au parc",
-					"options": ["à quinze heures", "quinze ans", "quinze jeux"],
-					"answer": "à quinze heures",
-					"explanation": "À leitet die Uhrzeit ein."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2192,35 +1451,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "map",
-			"goals": [
-				{
-					"label": "Paris",
-					"before": "Paris →",
-					"after": "",
-					"options": ["la Seine", "le Rhône", "la Loire"],
-					"answer": "la Seine",
-					"explanation": "Die Seine fließt durch Paris."
-				},
-				{
-					"label": "Gebirge im Südosten",
-					"before": "sud-est →",
-					"after": "",
-					"options": ["les Alpes", "les Pyrénées", "la Manche"],
-					"answer": "les Alpes",
-					"explanation": "Die Alpen liegen im Südosten."
-				},
-				{
-					"label": "Westküste",
-					"before": "ouest →",
-					"after": "",
-					"options": ["l’Atlantique", "la Méditerranée", "le Rhône"],
-					"answer": "l’Atlantique",
-					"explanation": "Im Westen liegt der Atlantik."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2280,35 +1510,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "map",
-			"goals": [
-				{
-					"label": "Stadt",
-					"before": "capitale →",
-					"after": "",
-					"options": ["Paris", "Lyon", "Toulouse"],
-					"answer": "Paris",
-					"explanation": "Paris ist die Hauptstadt."
-				},
-				{
-					"label": "Kunstmuseum",
-					"before": "musée →",
-					"after": "",
-					"options": ["le Louvre", "la Seine", "le métro"],
-					"answer": "le Louvre",
-					"explanation": "Der Louvre ist ein Museum."
-				},
-				{
-					"label": "Verkehrsmittel",
-					"before": "sous la ville →",
-					"after": "",
-					"options": ["le métro", "la tour Eiffel", "le fleuve"],
-					"answer": "le métro",
-					"explanation": "Le métro bezeichnet die U-Bahn."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2367,35 +1568,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "map",
-			"goals": [
-				{
-					"label": "Region",
-					"before": "Bretagne →",
-					"after": "",
-					"options": ["nord-ouest", "sud-est", "centre"],
-					"answer": "nord-ouest",
-					"explanation": "Die Region liegt im Nordwesten."
-				},
-				{
-					"label": "Hauptstadt der Region",
-					"before": "Bretagne →",
-					"after": "",
-					"options": ["Rennes", "Marseille", "Lyon"],
-					"answer": "Rennes",
-					"explanation": "Rennes ist die regionale Hauptstadt."
-				},
-				{
-					"label": "Persönlich fragen",
-					"before": "tu",
-					"after": "les crêpes ?",
-					"options": ["aimes", "sommes", "avons"],
-					"answer": "aimes",
-					"explanation": "Eine Frage lässt individuelle Unterschiede zu."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2448,35 +1620,6 @@
 					"Konkrete Antworten."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Bahnhof",
-					"before": "train →",
-					"after": "",
-					"options": ["la gare", "l’hôtel", "l’école"],
-					"answer": "la gare",
-					"explanation": "Züge gehören hier zum Bahnhof."
-				},
-				{
-					"label": "Bahnsteig",
-					"before": "Le train ? →",
-					"after": "",
-					"options": ["quai deux", "chambre deux", "deux ans"],
-					"answer": "quai deux",
-					"explanation": "Quai ist der Bahnsteig."
-				},
-				{
-					"label": "Hotel",
-					"before": "Où est",
-					"after": "dix ?",
-					"options": ["la chambre", "le quai", "l’aéroport"],
-					"answer": "la chambre",
-					"explanation": "Chambre bezeichnet das Zimmer."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -2535,35 +1678,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "number",
-			"goals": [
-				{
-					"label": "Unbestimmte Menge",
-					"before": "un peu",
-					"after": "pain",
-					"options": ["de", "des", "du"],
-					"answer": "de",
-					"explanation": "Nach un peu steht de."
-				},
-				{
-					"label": "Vokal",
-					"before": "beaucoup",
-					"after": "eau",
-					"options": ["d’", "de", "des"],
-					"answer": "d’",
-					"explanation": "Vor eau wird de zu d’."
-				},
-				{
-					"label": "Zahl",
-					"before": "deux",
-					"after": "→ zwei Äpfel",
-					"options": ["pommes", "de pommes", "des pommes"],
-					"answer": "pommes",
-					"explanation": "Die Zahl steht direkt beim Nomen."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -2624,47 +1738,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Global",
-					"before": "1. Hören →",
-					"after": "",
-					"options": [
-						"Wer spricht?",
-						"Jedes Wort übersetzen",
-						"Sofort das Transkript lesen"
-					],
-					"answer": "Wer spricht?",
-					"explanation": "Zuerst erkennst du die Situation."
-				},
-				{
-					"label": "Detail",
-					"before": "2. Hören →",
-					"after": "",
-					"options": [
-						"Name, Alter, Wohnort",
-						"Nur die Stimme bewerten",
-						"Alle Wörter abschreiben"
-					],
-					"answer": "Name, Alter, Wohnort",
-					"explanation": "Du suchst wenige Zielinformationen."
-				},
-				{
-					"label": "Prüfen",
-					"before": "3. Hören →",
-					"after": "",
-					"options": [
-						"Notizen vergleichen",
-						"Zahlen raten",
-						"Aufhören vor dem Ende"
-					],
-					"answer": "Notizen vergleichen",
-					"explanation": "Wiederholtes Hören klärt Unsicherheit."
-				}
-			]
-		},
 		"listening": true,
 		"speaking": true
 	},
@@ -2724,35 +1797,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Produkt zuordnen",
-					"before": "pommes →",
-					"after": "",
-					"options": ["deux", "trois", "une"],
-					"answer": "deux",
-					"explanation": "Deux gehört zu pommes."
-				},
-				{
-					"label": "Produkt zuordnen",
-					"before": "bananes →",
-					"after": "",
-					"options": ["trois", "deux", "une"],
-					"answer": "trois",
-					"explanation": "Trois gehört zu bananes."
-				},
-				{
-					"label": "Produkt zuordnen",
-					"before": "baguette →",
-					"after": "",
-					"options": ["une", "deux", "trois"],
-					"answer": "une",
-					"explanation": "Une ist die weibliche Form von eins."
-				}
-			]
-		},
 		"listening": true,
 		"speaking": false
 	},
@@ -2806,35 +1850,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "poster",
-			"goals": [
-				{
-					"label": "Thema",
-					"before": "🎾 →",
-					"after": "",
-					"options": ["tennis", "gare", "hôtel"],
-					"answer": "tennis",
-					"explanation": "Das Bild stützt die Überschrift."
-				},
-				{
-					"label": "Zeit",
-					"before": "de 15 h",
-					"after": "16 h",
-					"options": ["à", "de", "ans"],
-					"answer": "à",
-					"explanation": "De… à… beschreibt die Zeitspanne."
-				},
-				{
-					"label": "Preis",
-					"before": "2 € →",
-					"after": "",
-					"options": ["deux euros", "deux ans", "deux heures"],
-					"answer": "deux euros",
-					"explanation": "Das Eurozeichen kennzeichnet den Preis."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2895,35 +1910,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Adressat",
-					"before": "Freund fragt Preis →",
-					"after": "",
-					"options": ["zwei Euro", "kompletter Text", "beliebiger Preis"],
-					"answer": "zwei Euro",
-					"explanation": "Du beantwortest die konkrete Frage."
-				},
-				{
-					"label": "Zuordnung",
-					"before": "baguette →",
-					"after": "",
-					"options": ["1,50 €", "2 €", "15 €"],
-					"answer": "1,50 €",
-					"explanation": "Der Preis gehört zum Baguette."
-				},
-				{
-					"label": "Weg",
-					"before": "à droite →",
-					"after": "",
-					"options": ["rechts", "links", "geradeaus"],
-					"answer": "rechts",
-					"explanation": "Die Richtung wird sinngemäß vermittelt."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -2980,39 +1966,6 @@
 					"Unterschiedliche Anrede."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Anrede",
-					"before": "Freundin →",
-					"after": "",
-					"options": [
-						"Salut, Lina !",
-						"Salut, Madame le professeur !",
-						"Au revoir !"
-					],
-					"answer": "Salut, Lina !",
-					"explanation": "Die Anrede passt zum persönlichen Kontakt."
-				},
-				{
-					"label": "Kernaussage",
-					"before": "le club commence",
-					"after": "au parc.",
-					"options": ["à quinze heures", "quinze ans", "quinze jeux"],
-					"answer": "à quinze heures",
-					"explanation": "Die Uhrzeit macht den Termin klar."
-				},
-				{
-					"label": "Abschluss",
-					"before": "Freundschaftlich →",
-					"after": "",
-					"options": ["À bientôt !", "Quel âge ?", "Où ?"],
-					"answer": "À bientôt !",
-					"explanation": "Der Schluss rundet die Nachricht ab."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -3073,39 +2026,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Geburtstag",
-					"before": "🎂 →",
-					"after": "",
-					"options": ["Joyeux anniversaire !", "Joyeux Noël !", "Bonne nuit !"],
-					"answer": "Joyeux anniversaire !",
-					"explanation": "Der Wunsch passt zum Geburtstag."
-				},
-				{
-					"label": "Weihnachten",
-					"before": "🎄 →",
-					"after": "",
-					"options": ["Joyeux Noël !", "Joyeux anniversaire !", "Au revoir !"],
-					"answer": "Joyeux Noël !",
-					"explanation": "Noël heißt Weihnachten."
-				},
-				{
-					"label": "Beobachtung",
-					"before": "Familienvergleich →",
-					"after": "",
-					"options": [
-						"Dans cette famille…",
-						"Toutes les familles…",
-						"Toujours tout le monde…"
-					],
-					"answer": "Dans cette famille…",
-					"explanation": "Ein konkretes Beispiel ersetzt kein Urteil über alle."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -3159,39 +2079,6 @@
 					"Menschliche Rückmeldung."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "poster",
-			"goals": [
-				{
-					"label": "Bild und Text",
-					"before": "🐈 →",
-					"after": "",
-					"options": ["le chat", "le chien", "le train"],
-					"answer": "le chat",
-					"explanation": "Das Bild steht für chat."
-				},
-				{
-					"label": "Ort zeigen",
-					"before": "→ hier",
-					"after": "on joue",
-					"options": ["ici", "hier", "demain"],
-					"answer": "ici",
-					"explanation": "Ici heißt hier."
-				},
-				{
-					"label": "Abschluss",
-					"before": "letzte Zeile →",
-					"after": "",
-					"options": [
-						"À bientôt, les amis.",
-						"Quel quai ?",
-						"Combien de livres ?"
-					],
-					"answer": "À bientôt, les amis.",
-					"explanation": "Ein Gruß kann den Reim abschließen."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -3252,35 +2139,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sequence",
-			"goals": [
-				{
-					"label": "Nomen lernen",
-					"before": "jeu →",
-					"after": "",
-					"options": ["un jeu – des jeux", "jeu allein", "nur „Spiel“"],
-					"answer": "un jeu – des jeux",
-					"explanation": "Artikel und Plural ergänzen das Wort."
-				},
-				{
-					"label": "Abruf",
-					"before": "1. →",
-					"after": "",
-					"options": ["abdecken", "abschreiben", "farbig ausmalen"],
-					"answer": "abdecken",
-					"explanation": "Abdecken ermöglicht Erinnern ohne Vorlage."
-				},
-				{
-					"label": "Kontrolle",
-					"before": "nach dem Erinnern →",
-					"after": "",
-					"options": ["prüfen", "raten", "vergessen"],
-					"answer": "prüfen",
-					"explanation": "Erst die Kontrolle zeigt, was stimmt."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -3335,35 +2193,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Verb",
-					"before": "il",
-					"after": "un livre.",
-					"options": ["a", "à", "où"],
-					"answer": "a",
-					"explanation": "A ist die Verbform hat."
-				},
-				{
-					"label": "Ort",
-					"before": "il habite",
-					"after": "Lyon.",
-					"options": ["à", "a", "ou"],
-					"answer": "à",
-					"explanation": "À verbindet hier Ort und Verb."
-				},
-				{
-					"label": "Reihenfolge",
-					"before": "demain,",
-					"after": "un livre.",
-					"options": ["je lis", "lis je", "lire je"],
-					"answer": "je lis",
-					"explanation": "Subjekt vor Verb bleibt erhalten."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -3423,43 +2252,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "poster",
-			"goals": [
-				{
-					"label": "Quelle prüfen",
-					"before": "aktueller Anlass →",
-					"after": "",
-					"options": [
-						"Datum und Herausgeber",
-						"nur die Schriftfarbe",
-						"ein geratener Termin"
-					],
-					"answer": "Datum und Herausgeber",
-					"explanation": "Aktualität braucht überprüfbare Angaben."
-				},
-				{
-					"label": "Bild und Text",
-					"before": "Paris →",
-					"after": "",
-					"options": ["la Seine", "le Rhône", "la Garonne"],
-					"answer": "la Seine",
-					"explanation": "Die Beschriftung muss zur Stadt passen."
-				},
-				{
-					"label": "Rückblick",
-					"before": "nach dem Projekt →",
-					"after": "",
-					"options": [
-						"Stärke und nächsten Schritt nennen",
-						"alles als perfekt abhaken",
-						"Rückmeldung ignorieren"
-					],
-					"answer": "Stärke und nächsten Schritt nennen",
-					"explanation": "Reflexion macht den nächsten Übungsschritt konkret."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false

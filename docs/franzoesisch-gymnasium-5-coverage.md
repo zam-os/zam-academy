@@ -23,6 +23,12 @@ The geography activity names the Seine, Loire, Rhône and Garonne, Paris, Marsei
 
 All four displayed source links were opened and their actual titles read; `source-checks.json` records URLs, titles, dates and response hashes. Teacher videos are intentionally left to the separate video step required by the package standard.
 
+## Form of the lessons since version 0.1
+
+Since 24 December 2026 every lesson runs in five steps: Entdecken, Verstehen, Werkstatt, Üben, Zeigen. Lesson and card ids, links, materials, quiz and gap items, production tasks and the curriculum mapping are the same as before; the matrix stays unchanged. New are the pictures that react, the explanations in short pieces, the three workshop rounds of each lesson, which replace the former three construction goals, and the Level 2 tasks. The cards in `cell.json` are unchanged.
+
+The map lesson keeps the named cities, rivers, seas and mountains; the start page uses the same schematic of the mainland. Tests check that the taught cities lie on their rivers, that the rivers end at the coast and that the Rhône reaches the sea west of Marseille. The current checks are described in the [package README](../franzoesisch-gymnasium-5/README.md).
+
 ## What remains outside the app
 
 `status: supported` marks expectations whose full performance cannot be established by local exercises. Computer or partner speech prepares listening; it does not replace natural recordings, audiovisual clips or pronunciation feedback. Speaking tasks require actual speaking and human partners. Drawing and staging happen on paper or in class. Learners must use their own textbook and maintain personal vocabulary over time. Current-event and population research requires opening and checking the actual sources. Self-assessment confirms practice only.
@@ -37,7 +43,7 @@ The explicit neighbouring-grade question was put to Thomas during the PR #134 fo
 
 No old item is selected for migration. `replaces-de-by.json` has empty sources and rows, `status: proposal-only` and `approved: null`; the new cell declares no `replaces` or `retired_items`. No mastery transfer is proposed or approved. The 160 generated atom/item ULIDs and lesson anchors are pinned in the identifier-only public contract fixture.
 
-## Verification
+## Verification of version 0.0
 
 From `franzoesisch-gymnasium-5`:
 
