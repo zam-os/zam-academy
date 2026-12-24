@@ -434,14 +434,14 @@
 		"bindings": ["1.1", "2.2"],
 		"paragraphs": [
 			"Höre beim ersten Mal auf die Figuren und das Problem. Beim zweiten Mal achtest du auf die entscheidende Handlung und den Ausgang. Notiere nur Stichwörter. Erzähle danach in der richtigen Reihenfolge mit eigenen Worten.",
-			"Beispiel: Aus „Die Maus suchte einen trockenen Schlafplatz“ wird die Notiz „Maus: Schutz vor Regen“. Eine eigene Zusammenfassung nennt, was geschieht, statt jede Formulierung zu wiederholen. Eine genaue Nachfrage klärt eine Lücke."
+			"Beispiel: Aus „Eine Maus suchte Schutz vor dem Regen“ wird die Notiz „Maus: Schutz vor Regen“. Eine eigene Zusammenfassung nennt, was geschieht, statt jede Formulierung zu wiederholen. Eine genaue Nachfrage klärt eine Lücke."
 		],
 		"material": "Die Maus und das Blatt\nEine Maus suchte Schutz vor dem Regen. Ein Käfer bot ihr Platz unter einem Blatt an. „Du bist viel zu klein, um mir zu helfen“, sagte die Maus. Als der Regen stärker wurde, kroch sie doch zu ihm. Das Blatt hielt beide trocken. Die Maus bedankte sich und rückte zur Seite, damit auch der Käfer Platz hatte.",
 		"materialLabel": "Eigens geschriebene Fabel · lokale Computerstimme mit Textfassung",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Der Käfer braucht ein größeres Haus.",
-			"explanation": "Die Zusammenfassung hält die Veränderung der Maus fest, ohne eine neue Handlung zu erfinden."
+			"explanation": "Die Maus verändert sich: Erst lehnt sie ab, dann ist sie dankbar. Dass sie den Käfer vertreibt, kommt nicht vor."
 		},
 		"takeaway": "Höre auf Problem, Handlung und Ausgang und gib die Geschichte in eigenen Worten wieder.",
 		"lehrplan": "D5 LB 1.1, 2.2",
@@ -450,10 +450,10 @@
 				"prompt": "Warum nimmt die Maus das Angebot schließlich an?",
 				"options": [
 					"Der Regen wird stärker.",
-					"Das Blatt beginnt zu sprechen."
+					"Der Käfer bittet sie ein zweites Mal."
 				],
 				"answer": "Der Regen wird stärker.",
-				"feedback": "Der stärkere Regen wird im Hörtext ausdrücklich als nächster Anlass genannt."
+				"feedback": "Als der Regen stärker wurde, kroch die Maus zum Käfer. So steht es im Hörtext."
 			},
 			{
 				"prompt": "Welche Lehre passt zur Handlung?",
@@ -623,7 +623,7 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Leila hat das Lied selbst komponiert.",
-			"explanation": "Jonas Summen ist erzählt. Ein Motiv oder eine Urheberschaft steht dort nicht."
+			"explanation": "Dass Jona summt, steht im Text. Warum Jona das tut und wer das Lied geschrieben hat, steht dort nicht."
 		},
 		"takeaway": "Beschreibe zuerst Handlung und Ort. Leite ein mögliches Motiv aus einem Textsignal ab.",
 		"lehrplan": "D5 LB 2.2, 1.4",
@@ -635,7 +635,7 @@
 					"Jona tritt zuerst auf → Leila stockt → der Großvater ruft."
 				],
 				"answer": "Leila stockt → Jona summt → Leila lädt Jona ein.",
-				"feedback": "Die Sätze geben den Verlauf vom Proben bis zur Einladung vor."
+				"feedback": "So steht es im Text: erst das Stocken, dann das Summen, dann die Einladung."
 			},
 			{
 				"prompt": "Was zeigt Leilas Einladung am ehesten?",
@@ -644,7 +644,7 @@
 					"Sie nimmt Jonas Hilfe an und möchte gemeinsam auftreten."
 				],
 				"answer": "Sie nimmt Jonas Hilfe an und möchte gemeinsam auftreten.",
-				"feedback": "Das Angebot, auf die Bühne zu kommen, öffnet die Situation für gemeinsames Handeln."
+				"feedback": "Leila holt Jona zu sich auf die Bühne. Sie will das Lied also nicht geheim halten."
 			}
 		],
 		"tasks": {
@@ -1342,7 +1342,7 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Welche Wörter reimen sich? Wie viele Verse gibt es?",
-			"explanation": "Die vier Fragen führen in Personen, Zeit, Ort und Ausgangslage ein."
+			"explanation": "Mit diesen vier Fragen weiß man sofort, wer wann wo ist und was gerade passiert."
 		},
 		"takeaway": "Führe knapp ein, gestalte den entscheidenden Moment und löse die Situation im Ausgang auf.",
 		"lehrplan": "D5 LB 3.2, 1.2",
@@ -1363,7 +1363,7 @@
 					"Sami findet mit der Hausmeisterin den Schlüsselbund."
 				],
 				"answer": "Sami findet mit der Hausmeisterin den Schlüsselbund.",
-				"feedback": "Der Fund löst die Situation. Das Betreten der Aula gehört zur Ausgangslage."
+				"feedback": "Der Schlüsselbund ist wieder da, damit ist das Rätsel gelöst. Das Betreten der Aula gehört an den Anfang."
 			}
 		],
 		"tasks": {

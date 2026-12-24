@@ -1,0 +1,1007 @@
+// Hörstudio: Sprechen und Zuhören.
+import {
+	announcement,
+	caretakerInterview,
+	shedAtDusk,
+	tornPoster,
+	wayThroughSchool,
+	windowQuarrel,
+} from "../scenes/hoerstudio";
+import type { StudioLesson } from "../types";
+import { c, choice, mark, mixer, place, tap } from "./make";
+
+const zuhoeren: StudioLesson = {
+	id: "d5-zuhoeren",
+	scene: "picture",
+	picture: announcement,
+	explore: {
+		kind: "beats",
+		calls: ["Durchsage starten", "Genauer hinhören", "Noch genauer hinhören"],
+		captions: [
+			"„Krrk … Bücherei … krrk.“ Lina weiß jetzt, worum es geht.",
+			"„Am Mi… krrk.“ War das Mittwoch?",
+			"„… geschlossen!“ Aber wann genau? Und wohin mit dem Buch?",
+		],
+	},
+	finalLook: "3",
+	again: "Durchsage noch einmal hören oder nachlesen",
+	headline: "Bücherei zu – wohin mit dem Buch?",
+	hook: "Im Flur knackt der Lautsprecher. Was bekommt Lina trotzdem mit?",
+	found:
+		"Zuerst hörst du nur das Thema heraus, danach die Einzelheiten. Was fehlt, kannst du erfragen.",
+	pieces: [
+		{
+			kind: "listen",
+			picture: false,
+			title: "Erstes Hören: Worum geht es?",
+			text: "Hör die Durchsage einmal ganz an. Schreib noch nichts auf. Es reicht, wenn du das Thema nennen kannst.",
+		},
+		{
+			kind: "listen",
+			picture: true,
+			title: "Zweites Hören: Was muss ich wissen?",
+			text: "Jetzt notierst du wichtige Stichwörter: Wann? Wo? Bei wem?",
+		},
+		{
+			kind: "text",
+			title: "Kurz notieren",
+			text: "Ein Stichwort hält die Hauptaussage fest. Den ganzen Satz brauchst du nicht.",
+			chips: [
+				[
+					c(
+						"plain",
+						"Das Treffen wurde von Dienstag auf Donnerstag verlegt.",
+						"gehört",
+					),
+				],
+				[c("time", "Treffen neu: Donnerstag", "notiert")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Wiederholen und nachfragen",
+			text: "Sag die Nachricht mit eigenen Worten. Dann merkst du, was dir fehlt, und fragst genau danach.",
+			chips: [
+				[c("time", "Am Donnerstag ist das Treffen.", "wiederholt")],
+				[c("place", "In welchem Raum?", "nachgefragt")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Drei Fächer für drei Nachrichten",
+			"Wohin gehört jede Angabe aus der Durchsage?",
+			[
+				["closed", "Bücherei zu", "time"],
+				["back", "Buch zurückgeben", "place"],
+				["longer", "Buch verlängern", "subject"],
+			],
+			[
+				["Mittwoch", "closed", "An diesem Tag kannst du nicht in die Bücherei."],
+				["große Pause", "closed", "In dieser Zeit ist die Bücherei zu."],
+				["Donnerstag", "back", "Das ist der Tag, an dem du ein Buch abgeben kannst."],
+				["Raum 12", "back", "Dieser Raum ist der Ort für die Rückgabe."],
+				["Frau Aydin", "longer", "Sie hilft, wenn du ein Buch länger behalten willst."],
+			],
+			"Alles sortiert. Jetzt weißt du, wann, wo und bei wem.",
+		),
+		mark(
+			"notes",
+			"Zu viel auf dem Zettel",
+			"Streiche die drei Zeilen, die dir nicht weiterhelfen.",
+			[
+				["Bücherei: Mi zu", "Diese Zeile brauchst du. Sie nennt die Hauptaussage."],
+				["Der Lautsprecher hat geknackt.", "Richtig: Das Knacken gehört nicht zur Nachricht.", true],
+				["Rückgabe: Do, Raum 12", "Diese Zeile brauchst du. Sie nennt Tag und Ort."],
+				["Ich mag Bücher über Pferde.", "Richtig: Davon war in der Durchsage keine Rede.", true],
+				["verlängern: Fr. Aydin", "Diese Zeile brauchst du. Sie nennt, wer hilft."],
+				["Die Stimme klang nett.", "Richtig: Die Stimme sagt dir nicht, was du tun sollst.", true],
+			],
+			"Jetzt steht nur noch das Wichtige da.",
+		),
+		place(
+			"rows",
+			"Die passende Nachfrage",
+			"Etwas war zu leise. Welche Frage holt genau diese Angabe zurück?",
+			[
+				["day", "Tag verpasst", "time"],
+				["room", "Raum verpasst", "place"],
+				["name", "Name verpasst", "subject"],
+				["sure", "Alles gehört, aber unsicher", "fact"],
+			],
+			[
+				["An welchem Tag ist die Rückgabe?", "day", "Diese Frage bringt dir einen Wochentag."],
+				["Wo gebe ich das Buch ab?", "room", "Mit „Wo“ fragst du nach einem Ort."],
+				["Wer kann mein Buch verlängern?", "name", "Mit „Wer“ fragst du nach einer Person."],
+				["Also Mittwoch zu, Donnerstag Rückgabe. Stimmt das?", "sure", "Hier wiederholt jemand alles mit eigenen Worten."],
+			],
+			"Jede Frage trifft genau die Lücke.",
+		),
+	],
+	tips: [
+		"Die Uhrzeit fehlt. Welche Frage bringt sie dir?",
+		"Achte darauf, ob die Notiz stimmt: Wie lange ist die Bücherei zu?",
+		"Eine gute Nachfrage nennt genau die Angabe, die fehlt.",
+	],
+	practice: {
+		1: [
+			tap(
+				"main",
+				"Tippe auf die Hauptaussage der Durchsage.",
+				[
+					"Am Mittwoch ist die Bücherei in der großen Pause zu.",
+					"Die Bücherei hat neue Regale.",
+					"Raum 12 liegt neben dem Fenster.",
+				],
+				[0],
+				"Um die Schließung geht es in der ganzen Durchsage. Regale und Fenster kommen nicht vor.",
+				"Welcher Satz sagt, warum es die Durchsage gibt?",
+			),
+		],
+		2: [
+			choice(
+				"partner",
+				"Ben sagt: „Am Donnerstag ist die Bücherei zu.“ Was antwortest du?",
+				"„Nein, am Mittwoch. Am Donnerstag kannst du Bücher zurückgeben.“",
+				[
+					"„Ja, und am Freitag auch.“",
+					"„Das ist doch egal.“",
+				],
+				"Du berichtigst den Tag und sagst dazu, was am Donnerstag wirklich möglich ist.",
+			),
+			tap(
+				"note",
+				"„Der Ausflug beginnt um acht Uhr. Treffpunkt ist der Haupteingang. Hoffentlich regnet es nicht.“ Welche zwei Stichwörter notierst du?",
+				["Beginn: 8 Uhr", "Hoffnung", "Haupteingang", "Regen?"],
+				[0, 2],
+				"Uhrzeit und Treffpunkt musst du wissen. Die Hoffnung auf gutes Wetter ändert den Plan nicht.",
+			),
+			choice(
+				"ask",
+				"„Wer mitfahren will, gibt den Zettel bis … krrk … ab.“ Welche Nachfrage passt?",
+				"Bis wann soll ich den Zettel abgeben?",
+				["Welche Farbe hat der Zettel?", "Warum gibt es Zettel?"],
+				"Nach „bis“ fehlt eine Zeitangabe. Genau danach fragst du.",
+			),
+		],
+	},
+};
+
+const vortrag: StudioLesson = {
+	id: "d5-vortrag",
+	scene: "picture",
+	picture: wayThroughSchool,
+	explore: {
+		kind: "beats",
+		calls: ["Einstieg sagen", "Treppe erklären", "Richtung zeigen", "Ziel nennen"],
+		captions: [
+			"„Ich zeige dir den Weg von der Aula zur Bücherei.“",
+			"„Geh die Treppe hoch.“ Kurze Pause.",
+			"„Oben gehst du nach links.“ Kurze Pause.",
+			"„Tür 12, gleich neben dem Fenster. Geschafft!“",
+		],
+	},
+	finalLook: "4",
+	again: "Stichwortzettel noch einmal lesen",
+	headline: "In drei Schritten zur Bücherei",
+	hook: "Lina ist neu an der Schule. Führe sie Satz für Satz zur Bücherei.",
+	found:
+		"Vier kurze Sätze und zwei Pausen haben gereicht. Der Weg auf dem Plan hat dabei geholfen.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was sollen sie danach wissen?",
+			text: "Entscheide das zuerst. Dann ordnest du deine Stichwörter: Einstieg, Hauptteil, Abschluss.",
+			chips: [
+				[
+					c("start", "Von der Aula zur Bücherei", "Einstieg"),
+					c("middle", "Treppe – links – Tür 12", "Hauptteil"),
+					c("end", "Habt ihr Fragen?", "Abschluss"),
+				],
+			],
+		},
+		{
+			kind: "text",
+			title: "Ein Bild für die schwierige Stelle",
+			text: "Plan, Bild oder Plakat: Zeig damit, was man beim Zuhören leicht verpasst. Hier ist das die Treppe mit dem Pfeil.",
+			look: "2",
+		},
+		{
+			kind: "text",
+			title: "Pausen helfen beim Mitdenken",
+			text: "Mach nach jedem Richtungswechsel eine kurze Pause. Schau in dieser Zeit zu deinen Zuhörenden.",
+			chips: [
+				[c("place", "Treppe hoch"), c("plain", "Pause"), c("place", "oben links"), c("plain", "Pause")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"steps",
+			"Dein Vortrag in fünf Karten",
+			"Lege die Karten in die richtige Reihenfolge.",
+			[
+				["intro", "Einstieg", "start"],
+				["one", "Schritt 1", "middle"],
+				["two", "Schritt 2", "middle"],
+				["three", "Schritt 3", "middle"],
+				["close", "Abschluss", "end"],
+			],
+			[
+				["Ich zeige euch den Weg zur Bücherei.", "intro", "Dieser Satz sagt, worum es geht. Wann brauchen das die anderen?"],
+				["von der Aula die Treppe hoch", "one", "In der Aula geht der Weg los."],
+				["oben links", "two", "Dafür musst du schon oben sein, aber noch nicht an der Tür."],
+				["Tür 12 neben dem Fenster", "three", "Die Tür ist das Ziel des Weges."],
+				["Habt ihr noch Fragen?", "close", "Das fragst du, wenn alles erklärt ist."],
+			],
+			"So findet auch ein neues Kind den Weg.",
+		),
+		mark(
+			"notes",
+			"Vom Text zum Stichwort",
+			"Drei Zeilen sind ganze Sätze zum Ablesen. Streiche sie.",
+			[
+				["Start: Aula", "Das ist ein gutes Stichwort. Es bleibt."],
+				["Als Nächstes müsst ihr jetzt die ganze Treppe hochgehen.", "Genau: „Treppe hoch“ reicht.", true],
+				["oben links", "Kurz und klar. Das bleibt."],
+				["Dort oben ist es übrigens manchmal ziemlich laut.", "Genau: Das hilft niemandem auf dem Weg.", true],
+				["Tür 12, Fenster", "Ein paar Wörter, und du weißt weiter. Das bleibt."],
+				["Und nun möchte ich euch gerne die Tür beschreiben.", "Genau: Sprich lieber frei, statt so etwas abzulesen.", true],
+			],
+			"Jetzt kannst du frei sprechen und trotzdem nichts vergessen.",
+		),
+		mixer(
+			"Besser vortragen",
+			"Wähle, was den Zuhörenden hilft. Lina geht mit.",
+			["1", "2", "3", "4"],
+			[
+				[
+					"Mein Bild:",
+					[
+						["ein Foto vom Pausenhof", "Schön, aber der Weg ist darauf nicht zu sehen."],
+						["ein Plan mit Pfeilen", "Auf dem Plan kannst du jeden Schritt zeigen.", true],
+					],
+				],
+				[
+					"An der Treppe:",
+					[
+						["kurz warten und auf den Pfeil zeigen", "So kommen alle mit.", true],
+						["schnell weiterreden", "Dann verpassen viele die Richtung."],
+					],
+				],
+				[
+					"Mein Blick:",
+					[
+						["die ganze Zeit auf den Zettel", "So merkst du nicht, ob dich alle verstehen."],
+						["zu den Zuhörenden", "Du siehst, wer noch eine Frage hat.", true],
+					],
+				],
+			],
+			"Lina steht vor Tür 12. Dein Vortrag hat funktioniert.",
+		),
+	],
+	tips: [
+		"Was soll man am Ende können? Den Weg finden.",
+		"Ein neues Kind weiß noch nichts über den Weg.",
+		"Wer nicht mitkommt, braucht Zeit und etwas zum Hinschauen.",
+	],
+	practice: {
+		1: [
+			tap(
+				"words",
+				"Welche zwei Einträge passen auf einen Stichwortzettel?",
+				[
+					"Treppe hoch",
+					"Danach geht ihr ganz langsam weiter, bis ihr oben seid.",
+					"Tür 12",
+				],
+				[0, 2],
+				"Stichwörter sind kurz. Den ganzen Satz bildest du erst beim Sprechen.",
+				"Such die beiden kürzesten Einträge.",
+			),
+		],
+		2: [
+			choice(
+				"lend",
+				"Du erklärst Erstklässlern, wie man ein Buch ausleiht. Welches Bild hilft am besten?",
+				"drei Bilder: Buch aussuchen, zur Theke gehen, Ausweis zeigen",
+				["ein Foto vom Schulhaus", "eine Liste mit allen Büchern"],
+				"Die drei Bilder zeigen die Schritte in der richtigen Reihenfolge.",
+			),
+			tap(
+				"pause",
+				"Nach welchen zwei Sätzen ist eine Pause besonders wichtig?",
+				[
+					"„Hallo, ich bin Emre.“",
+					"„Geht an der Turnhalle rechts.“",
+					"„Dann nehmt ihr die zweite Tür links.“",
+					"„Danke fürs Zuhören.“",
+				],
+				[1, 2],
+				"Beide Sätze nennen eine Richtung. Die Zuhörenden stellen sich den Weg erst vor.",
+			),
+			choice(
+				"open",
+				"Welcher Einstieg passt zu einem Vortrag über Igel im Schulgarten?",
+				"„Heute erfahrt ihr, wie wir den Igeln im Schulgarten helfen.“",
+				["„Ich weiß auch nicht, was ich sagen soll.“", "„Igel eins, Igel zwei, Igel drei.“"],
+				"Der Satz nennt das Thema und sagt, was die Zuhörenden erfahren.",
+			),
+		],
+	},
+};
+
+const vorlesen: StudioLesson = {
+	id: "d5-vorlesen",
+	scene: "picture",
+	picture: shedAtDusk,
+	explore: {
+		kind: "beats",
+		calls: ["Weiterlesen", "Warten …", "Weiterlesen", "Unter den Korb schauen"],
+		captions: [
+			"„Beim Aufschließen raschelte es.“",
+			"„Sie wartete.“",
+			"„Dann klopfte es. Dreimal.“",
+			"„Unter dem Korb saß ein Spatz.“",
+		],
+	},
+	finalLook: "3",
+	again: "Den Erzähltext noch einmal lesen",
+	headline: "Dreimal klopft es im Schuppen",
+	hook: "„Mira holte ihr Rad aus dem Schuppen.“ Lies laut weiter und nimm dir Zeit.",
+	found:
+		"Beim Warten wird es spannend. Genau so wirkt beim Vorlesen eine Pause.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Der rote Faden",
+			text: "Erzähl zuerst die Ausgangslage. Dann folgen die Schritte bis zur Überraschung. Zum Schluss kommt der Ausgang.",
+			chips: [
+				[
+					c("start", "Mira holt ihr Rad.", "Ausgangslage"),
+					c("middle", "Es raschelt und klopft.", "Schritte"),
+					c("end", "Ein Spatz!", "Ausgang"),
+				],
+			],
+		},
+		{
+			kind: "text",
+			title: "Der Text zeigt dir die Pausen",
+			text: "Satzzeichen, Absätze und Sinnabschnitte sind Haltestellen. Nach „Dann klopfte es.“ wirkt eine Pause besonders stark.",
+			look: "2",
+		},
+		{
+			kind: "text",
+			title: "Betonung und Tempo",
+			text: "Mach wichtige Wörter hörbar. „Dreimal“ kannst du langsamer lesen als den Rest.",
+			chips: [
+				[c("plain", "Dann klopfte es."), c("accusative", "Drei – mal.", "langsam")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Gedichte: Lies nach dem Sinn",
+			text: "Manchmal läuft ein Satz über zwei Verse. Dann liest du am Ende der Zeile weiter, statt anzuhalten.",
+			chips: [
+				[c("place", "Der Regen klopft ans Fensterbrett"), c("plain", "ohne Pause")],
+				[c("place", "und weckt den kleinen Spatz im Bett.")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"steps",
+			"Erzähl der Reihe nach",
+			"Ordne die Karten zu einem roten Faden.",
+			[
+				["where", "Ausgangslage", "start"],
+				["first", "erstes Zeichen", "middle"],
+				["peak", "Spannung", "middle"],
+				["end", "Ausgang", "end"],
+			],
+			[
+				["Mira holt ihr Rad aus dem Schuppen.", "where", "Hier erfährst du, wer wo ist. Das müssen alle zuerst wissen."],
+				["Beim Aufschließen raschelt es.", "first", "Das ist der erste Hinweis, dass etwas nicht stimmt."],
+				["Sie wartet. Es klopft dreimal.", "peak", "Hier ist es am spannendsten."],
+				["Unter dem Korb sitzt ein Spatz.", "end", "Damit ist das Rätsel gelöst."],
+			],
+			"Wer dir zuhört, bleibt bis zum Spatz gespannt.",
+		),
+		mark(
+			"text",
+			"Wo hältst du an?",
+			"Tippe drei Sätze an, nach denen eine Pause spannend wirkt.",
+			[
+				["Mira holte ihr Rad aus dem Schuppen.", "Hier ist noch alles ruhig. Such eine Stelle, an der man wissen will, was kommt."],
+				["Beim Aufschließen raschelte es.", "Ja. In der Pause fragt man sich: Was war das?", true],
+				["Sie wartete.", "Ja. Mira wartet, und die Zuhörenden warten mit.", true],
+				["Dann klopfte es.", "Ja. Das Klopfen darf nachklingen.", true],
+				["Dreimal.", "Ja. Nach diesem Wort will jeder wissen, wer da klopft.", true],
+				["Unter dem Korb saß ein Spatz.", "Jetzt ist das Rätsel gelöst. Die Spannung liegt davor."],
+			],
+			"Drei gute Haltestellen. Probier sie laut aus.",
+			3,
+		),
+		mixer(
+			"Dein Vorleseplan",
+			"Wähle zu jeder Stelle, wie du sie liest.",
+			["1", "2", "3", "4"],
+			[
+				[
+					"„Sie wartete.“",
+					[
+						["sofort weiterlesen", "Dann ist die Spannung weg, bevor sie da ist."],
+						["danach still sein", "Eine kurze Stille, und alle lauschen.", true],
+					],
+				],
+				[
+					"„Dreimal.“",
+					[
+						["langsam und deutlich", "So hört man das Klopfen fast mit.", true],
+						["so schnell es geht", "Dann überhört man das wichtige Wort."],
+					],
+				],
+				[
+					"„Unter dem Korb saß ein Spatz.“",
+					[
+						["in Wortgruppen", "Der Satz bleibt verständlich, und die Überraschung kommt an.", true],
+						["Silbe für Silbe", "Dabei geht der Sinn verloren."],
+					],
+				],
+			],
+			"Dein Plan steht. Lies den Text jetzt einmal laut.",
+		),
+	],
+	tips: [
+		"Die Pause soll den Sinn nicht zerreißen.",
+		"Wer zuhört, braucht zuerst einen Ort und eine Figur.",
+		"Lies den Satz probeweise laut. Was klingt natürlich?",
+	],
+	practice: {
+		1: [
+			choice(
+				"tempo",
+				"„Langsam, ganz langsam öffnete sich die Tür.“ Wie liest du den Satz?",
+				"ruhig und mit wenig Tempo",
+				["so schnell wie möglich", "alle Wörter gleich laut gerufen"],
+				"Das Tempo passt zum Inhalt: Die Tür geht langsam auf.",
+				"Lies nach, wie sich die Tür bewegt.",
+			),
+		],
+		2: [
+			tap(
+				"stress",
+				"Welches Wort betonst du, damit die Überraschung ankommt?",
+				["Im", "Koffer", "lag", "eine", "Schlange."],
+				[4],
+				"Mit der Schlange rechnet niemand. Deshalb bekommt sie die Betonung.",
+			),
+			choice(
+				"verse",
+				"„Der Wind erzählt den alten Bäumen / von Schiffen, Meer und Möwenträumen.“ Was machst du beim Schrägstrich?",
+				"ohne Pause weiterlesen, denn der Satz geht weiter",
+				["lange anhalten, denn die Zeile ist zu Ende", "die Stimme ganz senken wie bei einem Punkt"],
+				"„erzählt … von Schiffen“ gehört zusammen. Der Sinn zählt mehr als das Zeilenende.",
+			),
+			choice(
+				"mira",
+				"Du erzählst die Szene aus Miras Sicht. Welcher Satz passt?",
+				"„Ich hielt die Luft an, denn es klopfte schon wieder.“",
+				["„Mira hielt die Luft an, denn es klopfte.“", "„Der Spatz freute sich auf Mira.“"],
+				"Mira sagt „ich“ und erzählt nur, was sie selbst merkt.",
+			),
+		],
+	},
+};
+
+const gespraech: StudioLesson = {
+	id: "d5-gespraech",
+	scene: "picture",
+	picture: windowQuarrel,
+	explore: {
+		kind: "choose",
+		options: [
+			{
+				text: "Fenster ganz auf",
+				say: "Frische Luft für Ari! Aber Jo friert, und die Blätter fliegen davon.",
+			},
+			{
+				text: "Fenster bleibt zu",
+				say: "Jo hat es warm. Ari kann in der stickigen Luft nicht denken.",
+			},
+			{
+				text: "Kurz lüften, Jo rückt weg",
+				say: "Zwei Minuten frische Luft, und Jo sitzt nicht im Zug. Das passt für beide.",
+			},
+		],
+	},
+	finalLook: "3",
+	again: "Den Streit noch einmal nachlesen",
+	headline: "Zwei Minuten Frischluft beenden den Streit",
+	hook: "Ari ist es zu stickig, Jo ist es zu kalt. Probier alle drei Lösungen aus.",
+	found:
+		"Nur eine Lösung hilft beiden. Man findet sie, wenn man weiß, was der andere braucht.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Erst zuhören",
+			text: "Lass die andere Person ausreden. Sag dann mit eigenen Worten, was du verstanden hast.",
+			chips: [[c("subject", "Du brauchst den Stift fürs Plakat.", "verstanden")]],
+		},
+		{
+			kind: "text",
+			title: "Dann ein Ich-Satz mit Grund",
+			text: "Sag, was du brauchst und warum. Ein Vorwurf macht den Streit nur größer.",
+			chips: [
+				[
+					c("verb", "Ich brauche ihn auch,", "Wunsch"),
+					c("time", "weil meine Überschrift fehlt.", "Grund"),
+				],
+			],
+		},
+		{
+			kind: "text",
+			title: "Und jetzt ein Vorschlag",
+			text: "Such eine Lösung, die für beide passt. Eine Frage lässt der anderen Person die Wahl.",
+			chips: [[c("dative", "Darf ich ihn zwei Minuten nutzen?", "Vorschlag")]],
+		},
+		{
+			kind: "text",
+			title: "Mit wem sprichst du?",
+			text: "Unter Freunden darf es locker klingen. Mit einer neuen Lehrkraft sprichst du höflich und in Standardsprache.",
+			chips: [
+				[c("place", "Leihst du ihn mir kurz?", "Freundin")],
+				[c("genitive", "Dürfte ich mir bitte den Stift ausleihen?", "Lehrkraft")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Wer braucht was?",
+			"Ordne die Sätze zu. Einer passt zu beiden.",
+			[
+				["ari", "Ari", "verb"],
+				["both", "beide", "dative"],
+				["jo", "Jo", "subject"],
+			],
+			[
+				["Hier ist es stickig.", "ari", "Wen stört die schlechte Luft?"],
+				["Ich möchte das Fenster öffnen.", "ari", "Wer will lüften?"],
+				["Ich friere.", "jo", "Wem ist kalt?"],
+				["Ich sitze direkt am Fenster.", "jo", "Lies nach, wer am Fenster sitzt."],
+				["Ich will konzentriert arbeiten.", "both", "Das wünscht sich nicht nur einer von ihnen."],
+			],
+			"Beide wollen dasselbe: in Ruhe arbeiten. Damit lässt sich etwas anfangen.",
+		),
+		place(
+			"steps",
+			"Ari sucht die richtigen Worte",
+			"Bring Aris Sätze in eine Reihenfolge, die den Streit löst.",
+			[
+				["heard", "verstanden", "subject"],
+				["wish", "Ich-Satz", "verb"],
+				["why", "Grund", "time"],
+				["idea", "Vorschlag", "dative"],
+			],
+			[
+				["„Du frierst hier am Fenster.“", "heard", "Hier wiederholt Ari, was er von Jo gehört hat."],
+				["„Ich möchte gern lüften,", "wish", "Hier sagt Ari, was er selbst möchte."],
+				["weil es so stickig ist.“", "why", "Das Wort „weil“ verrät es."],
+				["„Lüften wir kurz, und du setzt dich so lange zu mir?“", "idea", "Hier fragt Ari nach einer Lösung für beide."],
+			],
+			"Jo fühlt sich verstanden und kann Ja sagen.",
+		),
+		mixer(
+			"Der passende Ton",
+			"Zu wem sprichst du? Wähle den Satz, der passt.",
+			["0", "0", "0", "3"],
+			[
+				[
+					"Zu deiner Freundin:",
+					[
+						["Sehr geehrte Mira, würden Sie rutschen?", "Das klingt unter Freundinnen seltsam steif."],
+						["Rutschst du ein Stück?", "Kurz, freundlich und passend.", true],
+					],
+				],
+				[
+					"Zur neuen Lehrerin:",
+					[
+						["Entschuldigung, darf ich Sie etwas fragen?", "Höflich und in Standardsprache.", true],
+						["Hey, warte mal!", "Das klingt unhöflich, wenn ihr euch kaum kennt."],
+					],
+				],
+				[
+					"Wenn dich jemand unterbricht:",
+					[
+						["Du redest immer dazwischen!", "Das ist ein Vorwurf. Er macht den Streit größer."],
+						["Ich möchte bitte zu Ende sprechen.", "Ein Ich-Satz, ruhig und klar.", true],
+					],
+				],
+			],
+			"Der Ton stimmt. So hört man dir gern zu.",
+		),
+	],
+	tips: [
+		"Prüfe jede Lösung zweimal: einmal für Ari, einmal für Jo.",
+		"Wer unterbrochen wird, möchte zu Ende sprechen.",
+		"Wie sprichst du mit Erwachsenen, die du siezt?",
+	],
+	practice: {
+		1: [
+			tap(
+				"isentence",
+				"Welche zwei Sätze sind Ich-Sätze ohne Vorwurf?",
+				[
+					"Ich kann mich so nicht konzentrieren.",
+					"Du nervst!",
+					"Ich hätte gern fünf Minuten Ruhe.",
+					"Immer bist du so laut!",
+				],
+				[0, 2],
+				"Beide sagen, wie es dir geht oder was du brauchst. Die anderen greifen jemanden an.",
+				"Schau auf das erste Wort und auf den Ton.",
+			),
+		],
+		2: [
+			choice(
+				"table",
+				"Zwei Gruppen brauchen denselben Tisch. Welcher Satz löst das Problem am besten?",
+				"„Ihr braucht Platz zum Kleben, wir zum Lesen. Nehmt ihr den Tisch, und wir setzen uns auf den Teppich?“",
+				["„Wir waren zuerst da, also geht weg.“", "„Dann macht eben niemand weiter.“"],
+				"Der Satz nennt, was beide brauchen, und schlägt eine Lösung für beide vor.",
+			),
+			choice(
+				"sorry",
+				"Du hast Jo aus Versehen unterbrochen. Was sagst du?",
+				"„Entschuldige, ich wollte dich nicht unterbrechen. Sprich bitte weiter.“",
+				["„Du redest ja auch viel zu lange.“", "„Ist doch nicht schlimm, weiter im Text.“"],
+				"Du entschuldigst dich und gibst Jo das Wort zurück.",
+			),
+			choice(
+				"repeat",
+				"Mira sagt: „Ich will nicht mitspielen, weil ihr immer so hart werft.“ Wie zeigst du, dass du zugehört hast?",
+				"„Du hättest Lust, aber die Bälle sind dir zu fest.“",
+				["„Dann lass es eben.“", "„So hart werfen wir gar nicht.“"],
+				"Du gibst Miras Grund mit eigenen Worten wieder. Erst danach sucht ihr eine Lösung.",
+			),
+		],
+	},
+};
+
+const interview: StudioLesson = {
+	id: "d5-interview",
+	scene: "picture",
+	picture: caretakerInterview,
+	explore: {
+		kind: "choose",
+		options: [
+			{
+				text: "„Ist mein Heft hier?“",
+				say: "„Nein.“ Mehr erfährt Jona nicht.",
+			},
+			{
+				text: "„Wo liegen verlorene Sportsachen?“",
+				say: "„Im Regal neben der Turnhalle.“ Jetzt kennt Jona den Ort.",
+			},
+			{
+				text: "„Bis wann liegen sie dort?“",
+				say: "„Bis Freitag.“ Jetzt kennt Jona auch die Frist.",
+			},
+		],
+	},
+	finalLook: "3",
+	again: "Aus dem Interview nachlesen",
+	headline: "Was im Fundregal wirklich liegt",
+	hook: "Jona fragt die Hausmeisterin aus. Welche Frage bringt am meisten?",
+	found:
+		"Auf manche Fragen kommt nur Ja oder Nein. Fragen mit „wo“ oder „bis wann“ holen mehr heraus.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was willst du erfahren?",
+			text: "Überleg dir das vor dem Interview. Schreib dir zwei oder drei Fragen auf.",
+			chips: [[c("place", "Ort"), c("time", "Frist"), c("subject", "Person")]],
+		},
+		{
+			kind: "text",
+			title: "Offene Fragen",
+			text: "„Wie“, „wo“ und „was“ holen Einzelheiten. Darauf kann niemand nur mit Ja oder Nein antworten.",
+			chips: [
+				[c("plain", "Gibt es ein Fundregal?", "Ja. Nein.")],
+				[c("dative", "Wo steht das Fundregal?", "offen")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Nachhaken",
+			text: "Ist die Antwort ungenau, frag gleich weiter.",
+			chips: [
+				[c("subject", "Wo melde ich ein verlorenes Heft?")],
+				[c("plain", "Beim Fundregal.", "ungenau")],
+				[c("subject", "Und wo steht es?", "nachgehakt")],
+			],
+		},
+		{
+			kind: "text",
+			title: "Nur zeigen, was du weißt",
+			text: "Schreib nur auf, was du wirklich gehört hast. Auf dem Plakat ordnest du es, zum Beispiel nach Ort und Zeit.",
+			chips: [
+				[c("place", "neben der Turnhalle", "Wo?"), c("time", "bis Freitag", "Bis wann?")],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Offen oder nicht?",
+			"Welche Fragen holen Einzelheiten, welche nur Ja oder Nein?",
+			[
+				["open", "offene Frage", "dative"],
+				["closed", "Ja oder Nein", "plain"],
+			],
+			[
+				["Wo steht das Regal?", "open", "Kann man darauf nur mit Ja antworten?"],
+				["Was passiert mit Wertsachen?", "open", "Darauf muss jemand etwas erzählen."],
+				["Wie finde ich meine Jacke?", "open", "„Wie“ verlangt eine Erklärung."],
+				["Ist das Regal groß?", "closed", "Hier reicht ein einziges Wort als Antwort."],
+				["Haben Sie Handschuhe gefunden?", "closed", "Darauf passt „Ja“ oder „Nein“."],
+			],
+			"Mit offenen Fragen erfährst du mehr.",
+		),
+		mark(
+			"notes",
+			"Was wurde wirklich gesagt?",
+			"Jonas Zettel enthält drei erfundene Zeilen. Lies das Interview nach und streiche sie.",
+			[
+				["Sportsachen: Regal neben Turnhalle", "Das steht im Interview. Es bleibt."],
+				["Regal ist immer voll", "Genau: Davon hat niemand gesprochen.", true],
+				["liegen dort bis Freitag", "Das steht im Interview. Es bleibt."],
+				["Montag wird alles verschenkt", "Genau: Das hat Jona sich ausgedacht.", true],
+				["Wertsachen: Sekretariat", "Das steht im Interview. Es bleibt."],
+				["Handys gibt es nie zurück", "Genau: Über Handys steht nichts im Interview.", true],
+			],
+			"Jetzt kann Jona jede Zeile belegen.",
+		),
+		place(
+			"rows",
+			"Das Plakat ordnen",
+			"Lege jede Angabe in die passende Zeile. Eine Frage ist noch offen.",
+			[
+				["sport", "Sportsachen: Wo?", "place"],
+				["until", "Sportsachen: Bis wann?", "time"],
+				["value", "Wertsachen: Wo?", "genitive"],
+				["ask", "Das frage ich noch", "guess"],
+			],
+			[
+				["im Regal neben der Turnhalle", "sport", "Dort liegen Turnbeutel und Schuhe."],
+				["bis Freitag", "until", "Das ist eine Frist, kein Ort."],
+				["im Sekretariat", "value", "Dorthin bringt die Hausmeisterin Uhren und Geldbeutel."],
+				["Wann hat das Sekretariat offen?", "ask", "Das hat Jona noch nicht erfahren."],
+			],
+			"Ort, Frist und offene Frage: Das Plakat ist übersichtlich.",
+		),
+	],
+	tips: [
+		"Du willst einen Ort wissen. Welches Fragewort passt?",
+		"Lies nach: Wo liegen Sportsachen, wo Wertsachen?",
+		"Du möchtest nicht vor verschlossener Tür stehen.",
+	],
+	practice: {
+		1: [
+			choice(
+				"turn",
+				"Mach aus „Ist die Bücherei schön?“ eine offene Frage.",
+				"Was gefällt dir an der Bücherei?",
+				["Ist die Bücherei sehr schön?", "Die Bücherei ist schön, oder?"],
+				"„Was“ lässt die andere Person erzählen. Auf die beiden anderen reicht ein Ja.",
+				"Offene Fragen beginnen oft mit einem W-Wort.",
+			),
+		],
+		2: [
+			choice(
+				"follow",
+				"Frau Aydin sagt: „Die neuen Bücher kommen bald.“ Wie hakst du nach?",
+				"„An welchem Tag kommen sie ungefähr?“",
+				["„Mögen Sie Bücher?“", "„Kommen sie bald?“"],
+				"„Bald“ ist ungenau. Du fragst nach dem Tag.",
+			),
+			tap(
+				"proof",
+				"„Montags lesen wir den Kleinen vor. Es kommen meistens zwölf Kinder.“ Welche zwei Notizen sind belegt?",
+				["Vorlesen: montags", "Vorlesen macht allen Spaß", "meistens 12 Kinder", "immer 12 Kinder"],
+				[0, 2],
+				"Von Spaß war keine Rede. „Meistens“ ist nicht dasselbe wie „immer“.",
+			),
+			choice(
+				"poster",
+				"Du hast drei Kinder nach ihrem Lieblingsbuch gefragt. Welche Ordnung passt auf dein Plakat?",
+				"Name – Lieblingsbuch – Grund",
+				["alle Antworten in einem langen Satz", "nur die Zahl der Fragen"],
+				"Drei Spalten zeigen auf einen Blick, wer was und warum gern liest.",
+			),
+		],
+	},
+};
+
+const rolle: StudioLesson = {
+	id: "d5-rolle",
+	scene: "picture",
+	picture: tornPoster,
+	explore: {
+		kind: "choose",
+		options: [
+			{
+				text: "Hand auf den Riss, ganz leise",
+				say: "„Es ist nichts.“ Sam merkt trotzdem: Hier stimmt etwas nicht.",
+			},
+			{
+				text: "Laut lachen und ablenken",
+				say: "„Schau mal, wie das Wetter ist!“ Sam versteht gar nichts mehr.",
+			},
+			{
+				text: "Sam ansehen und es sagen",
+				say: "„Der Riss ist von mir. Hilfst du mir beim Kleben?“ Sam hilft.",
+			},
+		],
+	},
+	finalLook: "1",
+	again: "Die Szene noch einmal lesen",
+	headline: "Ein Riss, zwei Fassungen",
+	hook: "Im Plakat ist ein Riss, und Sam fragt nach. Spiel drei Fassungen durch.",
+	found:
+		"Der Riss ist jedes Mal derselbe. Aber Stimme, Blick und Hände erzählen drei verschiedene Geschichten.",
+	pieces: [
+		{
+			kind: "text",
+			title: "Was will die Figur?",
+			text: "Überleg zuerst, was deine Figur möchte und warum. Das ist ihr Motiv.",
+			chips: [
+				[
+					c("subject", "Nuri will den Riss verbergen,", "Wunsch"),
+					c("time", "weil Nuri Ärger fürchtet.", "Grund"),
+				],
+			],
+		},
+		{
+			kind: "text",
+			title: "Zeig es mit Stimme und Körper",
+			text: "Such dir ein Zeichen aus: eine leise Stimme, einen Blick zur Seite, eine feste Hand auf dem Papier.",
+			look: "1",
+		},
+		{
+			kind: "text",
+			title: "Spiel eine zweite Lösung",
+			text: "Was wäre, wenn die Figur mutiger ist? Schau Sam an und erklär den Fehler. Vergleicht danach beide Fassungen.",
+			look: "3",
+		},
+		{
+			kind: "text",
+			title: "Rückmeldung, die hilft",
+			text: "Nenn eine Stelle, die du beobachtet hast. Sag dann, wie sie auf dich gewirkt hat.",
+			chips: [
+				[
+					c("fact", "Du hast weggeschaut.", "Beobachtung"),
+					c("guess", "Das wirkte unsicher.", "Wirkung"),
+				],
+			],
+		},
+	],
+	rounds: [
+		place(
+			"boxes",
+			"Zwei Fassungen",
+			"Welche Zeichen passen zu welcher Fassung?",
+			[
+				["hide", "Nuri verbirgt etwas", "genitive"],
+				["tell", "Nuri gibt es zu", "dative"],
+			],
+			[
+				["ganz leise sprechen", "hide", "Wer etwas versteckt, will nicht auffallen."],
+				["zur Seite schauen", "hide", "Wer ein Geheimnis hat, weicht Blicken aus."],
+				["das Papier umdrehen", "hide", "So sieht Sam den Riss nicht."],
+				["Sam in die Augen sehen", "tell", "Das braucht Mut und zeigt Offenheit."],
+				["auf den Riss zeigen", "tell", "So kann Sam ihn sehen."],
+				["Klebeband anbieten", "tell", "Damit übernimmt Nuri Verantwortung."],
+			],
+			"Aus denselben Personen werden zwei verschiedene Szenen.",
+		),
+		place(
+			"rows",
+			"Vom Motiv zum Spiel",
+			"Welche Handlung macht das Motiv sichtbar?",
+			[
+				["fear", "Nuri fürchtet Ärger.", "genitive"],
+				["peace", "Nuri will sich vertragen.", "dative"],
+				["doubt", "Sam glaubt Nuri nicht.", "subject"],
+				["care", "Sam will helfen.", "time"],
+			],
+			[
+				["hält das Plakat fest an sich", "fear", "So klammert sich jemand an ein Geheimnis."],
+				["geht auf Sam zu und entschuldigt sich", "peace", "Hier macht Nuri den ersten Schritt."],
+				["hebt die Augenbrauen und fragt noch einmal", "doubt", "So schaut jemand, der zweifelt."],
+				["holt Klebeband aus der Tasche", "care", "Diese Hand packt mit an."],
+			],
+			"Man versteht die Figuren, ohne dass sie ihr Motiv aussprechen.",
+		),
+		mixer(
+			"Eine faire Rückmeldung",
+			"Bau eine Rückmeldung, mit der Nuri etwas anfangen kann.",
+			["0", "1", "1", "3"],
+			[
+				[
+					"Beobachtung:",
+					[
+						["Du warst komisch.", "Was genau war komisch? Nenn eine Stelle."],
+						["Bei „nichts“ wurdest du leise.", "Eine genaue Stelle, die alle gehört haben.", true],
+					],
+				],
+				[
+					"Wirkung:",
+					[
+						["Ich dachte: Nuri hat Angst.", "Du sagst, was es bei dir ausgelöst hat.", true],
+						["Das war richtig schlecht.", "Das ist ein Urteil. Es hilft Nuri nicht weiter."],
+					],
+				],
+				[
+					"Tipp:",
+					[
+						["Spiel halt besser.", "Und wie? Ein Tipp braucht etwas zum Ausprobieren."],
+						["Schau dabei noch zur Tür.", "Das kann Nuri gleich ausprobieren.", true],
+					],
+				],
+			],
+			"Beobachtung, Wirkung, Tipp. So macht Üben Spaß.",
+		),
+	],
+	tips: [
+		"Such die Antwort, die eine genaue Stelle nennt.",
+		"Verbergen heißt: Sam soll den Riss nicht sehen.",
+		"Fair ist, was beiden hilft und ehrlich ist.",
+	],
+	practice: {
+		1: [
+			tap(
+				"signs",
+				"Eine Figur freut sich heimlich. Welche zwei Zeichen passen?",
+				["ein kleines Lächeln", "ein lautes Schimpfen", "die Hand vor dem Mund", "hängende Schultern"],
+				[0, 2],
+				"Lächeln zeigt Freude. Die Hand vor dem Mund versteckt sie.",
+				"Achte auf beide Wörter: heimlich und freuen.",
+			),
+		],
+		2: [
+			choice(
+				"motive",
+				"Lina sagt „Schöne Mütze“ und verdreht dabei die Augen. Was verrät ihr Blick?",
+				"Sie meint es nicht ernst.",
+				["Sie möchte die Mütze kaufen.", "Sie ist sehr müde."],
+				"Worte und Blick passen nicht zusammen. Der Blick verrät, was Lina wirklich denkt.",
+			),
+			choice(
+				"feedback",
+				"Welche Rückmeldung nennt Beobachtung und Wirkung?",
+				"„Du bist langsam zur Tür gegangen. Da wurde ich gespannt.“",
+				["„War gut.“", "„Du hättest dich mehr anstrengen können.“"],
+				"Der langsame Gang ist die Beobachtung, die Spannung ist die Wirkung.",
+			),
+			tap(
+				"brave",
+				"Nuri soll mutiger wirken. Welche zwei Anweisungen helfen beim Spielen?",
+				["Steh aufrecht.", "Sei halt mutig.", "Sprich deutlich und sieh Sam an.", "Dreh dich zur Wand."],
+				[0, 2],
+				"Beide Anweisungen kann man sofort ausführen. „Sei halt mutig“ sagt nicht, wie.",
+			),
+		],
+	},
+};
+
+export const SPRECHEN = [
+	zuhoeren,
+	vortrag,
+	vorlesen,
+	gespraech,
+	interview,
+	rolle,
+];

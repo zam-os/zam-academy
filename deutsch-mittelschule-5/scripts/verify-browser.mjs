@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { auditStudio } from "./audit-studio.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const coverage = JSON.parse(readFileSync(join(root, "coverage.json")));
@@ -119,8 +120,19 @@ async function stageColours() {
 	);
 }
 
+// "lessons" and "studio" can run at the same time in two browsers.
+const part = process.env.BROWSER_QA_PART ?? "all";
 const report = [];
-for (const grade of [coverage.grade]) {
+if (part !== "lessons") {
+	const base = pathToFileURL(join(root, "dist/index.html")).href;
+	await send("Page.navigate", { url: base });
+	await pause(150);
+	const audit = await auditStudio({ send, evaluate, go, shot, base, root });
+	console.log(JSON.stringify(audit, null, 1));
+	report.push({ studio: audit.summary });
+	assert.deepEqual(audit.problems, []);
+}
+for (const grade of part === "studio" ? [] : [coverage.grade]) {
 	// A dedicated developer browser profile is required: reset only this app's
 	// own test evidence so the verification is repeatable.
 	const lessons = JSON.parse(
@@ -159,13 +171,15 @@ for (const grade of [coverage.grade]) {
 		await shot(`g${grade}-${theme}-path`);
 		for (const level of [1, 2]) {
 			for (const lesson of lessons) {
-				await go(`${base}#lesson=${lesson.id}&level=${level}`, lesson.title);
+				await go(
+					`${base}#lesson=${lesson.id}&level=${level}&step=show`,
+					lesson.title,
+				);
 				const content = await evaluate(
-					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,cases:document.querySelectorAll('[data-case]').length,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
+					`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
 				);
 				assert.equal(content.title, lesson.title);
 				assert.equal(content.task, lesson.tasks[level].prompt);
-				assert.equal(content.cases, 2);
 				assert.equal(content.level, String(level));
 				assert.equal(content.theme, theme);
 				assert.ok(!/NaN|undefined/.test(content.text));
@@ -228,30 +242,24 @@ for (const grade of [coverage.grade]) {
 	// Exercise actual UI completion and reload persistence on both levels.
 	const lesson = lessons[0],
 		atom = cell.atoms.find((a) => a.slug === lesson.id);
-	await go(`${base}#lesson=${lesson.id}&level=1`, lesson.title);
-
-	await evaluate(
-		`document.querySelectorAll('.quiz-choice').forEach(b=>{if(b.textContent===${JSON.stringify(atom.practice_items[0].fast_check.options[1])})b.click()})`,
-	);
-	assert.ok(
-		await evaluate(
-			`document.querySelector('#quiz-feedback').textContent.includes(${JSON.stringify(lesson.check.explanation)})`,
-		),
-	);
-	assert.equal(
-		await evaluate(
+	await go(`${base}#lesson=${lesson.id}&level=1&step=practice`, lesson.title);
+	const answer = (text) =>
+		evaluate(
+			`{const b=[...document.querySelectorAll('.answer')].find(b=>b.textContent===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
+		);
+	const quizDone = () =>
+		evaluate(
 			`JSON.parse(localStorage.getItem('deutsch_ms${grade}_progress_v1')).quizDone.includes('${lesson.id}')`,
-		),
-		false,
-	);
-	await evaluate(
-		`document.querySelectorAll('.quiz-choice').forEach(b=>{if(b.textContent===${JSON.stringify(atom.practice_items[0].concept)})b.click()})`,
-	);
-	await evaluate(
-		`{const answers=${JSON.stringify(lesson.cases.map((c) => c.answer))};document.querySelectorAll('[data-case]').forEach((f,i)=>f.querySelectorAll('input').forEach(x=>x.checked=x.value===answers[i]));document.querySelector('#cases-form').requestSubmit();}`,
-	);
+		);
+	const quick = atom.practice_items[0];
+	assert.match(await answer(quick.fast_check.options[1]), /^Noch nicht/);
+	assert.equal(await quizDone(), false);
+	const praise = await answer(quick.concept);
+	assert.ok(praise.includes(lesson.check.explanation));
+	await pause(20);
+	assert.equal(await quizDone(), true);
 	for (const level of [1, 2]) {
-		await go(`${base}#lesson=${lesson.id}&level=${level}`, lesson.title);
+		await go(`${base}#lesson=${lesson.id}&level=${level}&step=show`, lesson.title);
 		assert.equal(
 			await evaluate(
 				`JSON.parse(localStorage.getItem('deutsch_ms${grade}_progress_v1')).writingDone.includes('${lesson.id}:${level}')`,
@@ -281,7 +289,7 @@ for (const grade of [coverage.grade]) {
 	// a nonempty file on disk. No navigation to external links occurs.
 	const listening = grade === 5 ? "fabelhoeren" : "detektivgeschichte";
 	await go(
-		`${base}#lesson=d${grade}-${listening}&level=1`,
+		`${base}#lesson=d${grade}-${listening}&level=1&step=understand`,
 		lessons.find((l) => l.id === `d${grade}-${listening}`).title,
 	);
 	const audio = await evaluate(
@@ -320,7 +328,7 @@ for (const grade of [coverage.grade]) {
 		levelCompletionAndReload: true,
 		mobileOverflow: false,
 		themeAccentsVerified: true,
-		explanationAfterWrongAnswer: true,
+		helpAfterWrongAnswer: true,
 		modelComparisonVerified: true,
 	});
 }

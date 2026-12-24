@@ -3,6 +3,10 @@ import listening from "./media/fabel.wav?inline";
 import { esc } from "./practice";
 import type { Lesson } from "./types";
 
+/** The recording of a listening lesson. */
+export const audioOf = (id: string): string =>
+	id === "d5-zuhoeren" ? announcement : listening;
+
 export function renderMaterial(lesson: Lesson): string {
 	const text = `<p class="material">${esc(lesson.material)}</p>`;
 	if (lesson.id === "d5-fabelhoeren")
