@@ -618,6 +618,8 @@ The German Mittelschule packages for [Grade 5](deutsch-mittelschule-5/) and
 [Grade 6](deutsch-mittelschule-6/) provide 51 and 52 lessons, with 102 and 104
 ZAM cards respectively. Both include local listening audio, checked case
 decisions, writing tasks on two levels and self-contained offline ZIPs.
+Grade 5 teaches in five steps with a picture that reacts in every lesson
+([Grade 5 concept](docs/plans/2026-12-24-grade-5-upgrade-concept.md)).
 The [curriculum and existing-card inventory](docs/deutsch-mittelschule-5-6-coverage.md)
 records the verified official sources and the additional classroom practice.
 
