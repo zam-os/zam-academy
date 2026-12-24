@@ -1,0 +1,159 @@
+// Short spellings for lesson content. Cards are written in the order of the
+// solution; mixed() lays them out differently, the same way every time.
+import type {
+	Card,
+	Chip,
+	ChoiceTask,
+	MarkRound,
+	MixerRound,
+	PlaceRound,
+	Role,
+	Segment,
+	TapTask,
+	Zone,
+} from "../types";
+
+export const c = (role: Role, text: string, label?: string): Chip => ({
+	role,
+	text,
+	...(label ? { label } : {}),
+});
+
+const hash = (value: string): number => {
+	let seed = 2166136261;
+	for (const character of value)
+		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
+	return seed;
+};
+/** A steady shuffle that never leaves the cards in the order of the solution. */
+export function mixed(cards: Card[]): Card[] {
+	const order = [...cards].sort((a, b) => hash(a.text + a.id) - hash(b.text + b.id));
+	const same = order.every((card, i) => card === cards[i]);
+	return same ? [...order.slice(1), order[0]] : order;
+}
+
+type ZoneRow = [id: string, label: string, role: Role, reveal?: string];
+type CardRow = [text: string, zone: string, hint: string];
+export function place(
+	layout: PlaceRound["layout"],
+	title: string,
+	prompt: string,
+	zones: ZoneRow[],
+	cards: CardRow[],
+	done: string,
+	extra: { replaces?: boolean; tail?: string; fresh?: string[] } = {},
+): PlaceRound {
+	return {
+		kind: "place",
+		layout,
+		title,
+		prompt,
+		zones: zones.map(([id, label, role, reveal]): Zone => ({
+			id,
+			label,
+			role,
+			...(reveal ? { reveal } : {}),
+			...(extra.fresh?.includes(id) ? { fresh: true } : {}),
+		})),
+		cards: mixed(
+			cards.map(([text, zone, hint], i): Card => ({ id: `c${i}`, text, zone, hint })),
+		),
+		...(extra.replaces ? { replaces: true } : {}),
+		...(extra.tail ? { tail: extra.tail } : {}),
+		done,
+	};
+}
+
+type SegmentRow = [text: string, hint: string, target?: true];
+export const mark = (
+	layout: MarkRound["layout"],
+	title: string,
+	prompt: string,
+	rows: SegmentRow[],
+	done: string,
+	need = rows.filter((r) => r[2]).length,
+): MarkRound => ({
+	kind: "mark",
+	layout,
+	title,
+	prompt,
+	need,
+	segments: rows.map(([text, hint, target]): Segment => ({
+		text,
+		target: target === true,
+		hint,
+	})),
+	done,
+});
+
+/** "Kat-ze": each letter becomes a segment, the hyphen marks the right gap. */
+export function cuts(words: [word: string, right: string, wrong: string][]): SegmentRow[] {
+	return words.flatMap(([word, right, wrong]) => {
+		const parts = [...word];
+		return parts.flatMap((letter, i): SegmentRow[] => {
+			if (letter === "-") return [];
+			if (i === parts.length - 1)
+				return [[`${letter} `, "Hier ist das Wort zu Ende."]];
+			return parts[i + 1] === "-" ? [[letter, right, true]] : [[letter, wrong]];
+		});
+	});
+}
+
+type OptionRow = [text: string, hint: string, strong?: true];
+type LineRow = [before: string, options: OptionRow[], after?: string];
+export const mixer = (
+	title: string,
+	prompt: string,
+	looks: [string, string, string, string] | null,
+	lines: LineRow[],
+	done: string,
+): MixerRound => ({
+	kind: "mixer",
+	scene: looks ? "picture" : "none",
+	...(looks ? { looks } : {}),
+	title,
+	prompt,
+	lines: lines.map(([before, options, after = ""]) => ({
+		before,
+		after,
+		options: options.map(([text, hint, strong]) => ({
+			text,
+			hint,
+			strong: strong === true,
+		})),
+	})),
+	done,
+});
+
+export const choice = (
+	id: string,
+	question: string,
+	answer: string,
+	wrong: string[],
+	explain: string,
+	tip?: string,
+): ChoiceTask => ({
+	kind: "choice",
+	id,
+	question,
+	answer,
+	wrong,
+	explain,
+	...(tip ? { tip } : {}),
+});
+export const tap = (
+	id: string,
+	question: string,
+	segments: string[],
+	answers: number[],
+	explain: string,
+	tip?: string,
+): TapTask => ({
+	kind: "tap",
+	id,
+	question,
+	segments,
+	answers,
+	explain,
+	...(tip ? { tip } : {}),
+});

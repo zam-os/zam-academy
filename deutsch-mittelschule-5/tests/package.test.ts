@@ -5,13 +5,7 @@ import mapping from "../replaces-de-by.json";
 import { findLesson, LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import rawLessons from "../src/curriculum/lessons.json";
 import { renderMaterial } from "../src/material";
-import {
-	canAccept,
-	canReview,
-	checkCases,
-	esc,
-	quizOptions,
-} from "../src/practice";
+import { canAccept, canReview, checkCases, esc } from "../src/practice";
 import {
 	completion,
 	confirmWriting,
@@ -26,6 +20,7 @@ import {
 	updateDraft,
 	writingKey,
 } from "../src/storage/progress";
+import { optionsOf } from "../src/studio/engine";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
@@ -40,6 +35,10 @@ const COUNT = 51;
 const EXPECTATIONS = 71;
 const APP = `deutsch-mittelschule-${GRADE}`;
 afterEach(() => vi.unstubAllGlobals());
+
+/** The quick check as the practice step shows it. */
+const quizOptions = (l: (typeof LESSONS)[number]): string[] =>
+	optionsOf(`${l.id}quiz`, l.quiz.answer, l.quiz.wrong);
 
 describe("Curriculum and publication contract", () => {
 	it("pins every lesson anchor and randomly generated ULID", () => {
@@ -148,7 +147,7 @@ describe("Curriculum and publication contract", () => {
 			for (const id of l.sourceIds)
 				expect(SOURCES.some((s) => s.id === id)).toBe(true);
 			expect(new Set(quizOptions(l)).size).toBe(3);
-			expect(quizOptions(l).slice().sort()).toEqual(
+			expect(quizOptions(l).sort()).toEqual(
 				[l.quiz.answer, ...l.quiz.wrong].sort(),
 			);
 			expect(l.quiz.explanation.length).toBeGreaterThan(35);
