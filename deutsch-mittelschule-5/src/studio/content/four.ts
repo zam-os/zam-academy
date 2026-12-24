@@ -1177,4 +1177,3 @@ export const sentenceParts: StudioLesson = {
 		],
 	},
 };
-
