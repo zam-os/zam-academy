@@ -1,33 +1,23 @@
 import "./styles.css";
-import { freshLab, type LabState, mountLab, renderLab } from "./labs";
-
-const labs = new Map<string, LabState>();
-const labState = (id: string): LabState => {
-	if (!labs.has(id)) labs.set(id, freshLab());
-	return labs.get(id)!;
-};
-
+import "./studio/studio.css";
 import { findLesson, LESSONS, SOURCES, STAGES } from "./curriculum";
-import { canAccept, canReview, checkCases, esc, quizOptions } from "./practice";
+import { MOTION_KEY } from "./motion";
+import { canReview, esc } from "./practice";
 import {
 	completion,
-	confirmWriting,
 	freshProgress,
 	isComplete,
 	loadProgress,
-	recordQuizAnswer,
 	saveProgress,
-	submitCaseAnswers,
-	updateDraft,
 	writingKey,
 } from "./storage/progress";
+import { studioLesson } from "./studio/content";
+import { renderStudioLesson, starsHtml } from "./studio/lesson";
+import { starsOf } from "./studio/stars";
+import { bindStation, stationHtml } from "./studio/station";
 import type { Lesson, Level } from "./types";
 import { parseTrainingDeepLink, trainingBaseUrl } from "./zam/zam-link";
 
-function required<T>(value: T | undefined): T {
-	if (value === undefined) throw new Error("Missing curriculum entry");
-	return value;
-}
 function element<T extends Element = HTMLElement>(selector: string): T {
 	const found = document.querySelector<T>(selector);
 	if (!found) throw new Error(`Missing page element: ${selector}`);
@@ -39,6 +29,10 @@ let progress = loadProgress();
 let view: "path" | "lesson" | "reference" = "path";
 let lessonId = LESSONS[0].id;
 let routeNotice = "";
+/** The place of the station whose lessons the start page lists. */
+let openPlace = "";
+/** A step named in the address, used once when the lesson opens. */
+let wantedStep: string | null = null;
 
 function stats(): void {
 	const count = completion(progress);
@@ -73,6 +67,7 @@ function navigate(id?: string): void {
 	routeNotice = "";
 	if (id && findLesson(id)) {
 		lessonId = id;
+		openPlace = findLesson(id)?.stage ?? "";
 		view = "lesson";
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
@@ -130,15 +125,21 @@ function render(): void {
 }
 function renderPath(): void {
 	const next = LESSONS.find((l) => !isComplete(progress, l.id));
-	main.innerHTML = `${routeNotice ? `<p class="notice" role="status">${esc(routeNotice)}</p>` : ""}
-    <section class="hero"><div><div class="eyebrow">Realschule 5 · LehrplanPLUS Bayern</div><h1>Leben entdecken.<br> Natur verstehen.</h1><p>Biologisch forschen, Kennzeichen von Lebewesen erkennen, den menschlichen Körper sowie heimische Tiere und Pflanzen erforschen. Ein gemeinsamer Lernpfad für Biologie 5 mit Modellen, Aufgaben und deinen eigenen Antworten.</p><button class="button accent" id="continue">${next ? (completion(progress).completed ? "Weiterüben" : "Mit Biologie starten") : "Noch einmal vertiefen"} ↗</button><p class="small">25 Lektionen · 4 Lernbereiche · zwei Aufgabenstufen</p></div><aside class="hero-note"><div class="eyebrow">Dein nächster Schritt</div><strong>${esc(next?.title ?? "Biologische Fragen weiterverfolgen")}</strong><p>Beobachten, Modelle vergleichen und selbst erklären. Erst eine eigene Antwort schreiben, dann das Muster prüfen.</p><span class="small">Ohne Konto · funktioniert auch offline</span></aside></section>
-    <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Du kannst jede Lektion direkt öffnen. Dein Fortschritt zählt für die gewählte Aufgabenstufe.</p></div>${levelSelect()}</div>
-    <div class="stages">${STAGES.map((stage) => {
-			const lessons = LESSONS.filter((l) => l.stage === stage.id);
-			return `<section class="stage" data-stage="${stage.id}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><h3>${esc(stage.title)}</h3><span class="small">${esc(stage.subtitle)}</span></div><span class="stage-count">${lessons.filter((l) => isComplete(progress, l.id)).length}/${lessons.length}</span></div><ol>${lessons.map((l) => `<li><button class="lesson-link ${isComplete(progress, l.id) ? "complete" : ""}" data-lesson="${l.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, l.id) ? "✓" : ""}</span><span><strong>${esc(l.title)}</strong><small>${esc(l.skill)}</small></span><span class="lesson-status">Öffnen →</span></button></li>`).join("")}</ol></section>`;
-		}).join(
-			"",
-		)}</div><aside class="notice"><strong>Deine Praxis gehört dazu.</strong><p>Eigene Texte werden hier nicht automatisch bewertet. Echtes Mikroskopieren, kontrollierte Experimente und die Besprechung eigener Urteile ergänzen die App. Ein Häkchen dokumentiert bearbeitete Aufgaben und deine Selbsteinschätzung.</p><button class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></aside>`;
+	main.innerHTML = `${stationHtml({
+		stages: STAGES,
+		lessons: LESSONS,
+		done: (id) => isComplete(progress, id),
+		stars: (lesson) => starsHtml(starsOf(progress, lesson)),
+		next,
+		open: openPlace || next?.stage || STAGES[0].id,
+		notice: routeNotice
+			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
+			: "",
+		levelSelect: levelSelect(),
+	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Die App bewertet eigene Texte nicht. Mikroskopieren, Versuche mit echten Pflanzen, Unterrichtsgänge und Vorträge gehören in den Unterricht; die App bereitet darauf vor. Eine fertige Seite im Feldbuch zeigt bearbeitete Aufgaben, keine Note.</p><button class="text-button" id="practice-info">Quellen und ergänzende Praxis ansehen →</button></details>`;
+	bindStation(main, (stage) => {
+		openPlace = stage;
+	});
 	element("#continue").addEventListener("click", () =>
 		navigate(next?.id ?? LESSONS[0].id),
 	);
@@ -146,138 +147,60 @@ function renderPath(): void {
 		navigate("reference"),
 	);
 }
+/** Next to every text field: where the text stays, and who can see it. */
+const privacyNote = (): string =>
+	`<details class="privacy"><summary>Wo bleibt mein Text?</summary><p>Nur in diesem Browser. Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte. Das geht ganz unten auf der Seite.</p></details>`;
 function renderLesson(lesson: Lesson): void {
-	const task = lesson.tasks[progress.level];
-	const key = writingKey(lesson.id, progress.level);
-	const stage = required(STAGES.find((s) => s.id === lesson.stage));
-	const index = LESSONS.indexOf(lesson);
-	const answers = progress.cases[lesson.id] ?? [];
-	main.innerHTML = `<div class="lesson-top"><button class="text-button" id="back">← Zum Lernpfad</button>${levelSelect()}</div><div class="lesson-heading"><div class="eyebrow">${esc(stage.title)} · ${index + 1} / ${LESSONS.length}</div><h1>${esc(lesson.title)}</h1><p class="intro">${esc(lesson.skill)}</p></div>
-    <div class="lesson-columns"><div class="lesson-content"><section class="panel"><h2>Verstehen</h2>${lesson.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}<div class="takeaway"><strong>Merke</strong><p>${esc(lesson.takeaway)}</p></div></section><section class="panel"><h2>Dein Material</h2><p class="small">${esc(lesson.materialLabel)}</p><p class="material">${esc(lesson.material)}</p></section>
-    ${lesson.lab ? renderLab(lesson.lab, labState(lesson.id)) : ""}<section class="panel"><h2>1 · Schnellcheck</h2><p>${esc(lesson.quiz.question)}</p><div class="quiz-options">${quizOptions(
-			lesson,
-		)
-			.map((o) => `<button class="quiz-choice">${esc(o)}</button>`)
-			.join(
-				"",
-			)}</div><div id="quiz-feedback" role="status"></div>${progress.quizDone.includes(lesson.id) ? '<p class="done-mark" id="quiz-done">Schon richtig bearbeitet · du kannst erneut prüfen.</p>' : ""}</section>
-    <section class="panel"><h2>2 · Am Fall entscheiden</h2><p class="small">Wähle für jeden Fall die passende Aussage. Du erhältst zu jeder Entscheidung eine Begründung.</p><form id="cases-form">${lesson.cases.map((c, i) => `<fieldset class="case" data-case="${i}"><legend>${esc(c.prompt)}</legend>${c.options.map((o) => `<label><input type="radio" name="case-${i}" required ${answers[i] === o ? "checked" : ""} value="${esc(o)}"><span>${esc(o)}</span></label>`).join("")}</fieldset>`).join("")}<button class="button secondary" type="submit">Entscheidungen prüfen</button></form><div id="case-feedback" role="status"></div></section>
-    <section class="panel"><h2>3 · Mit eigenen Worten</h2><p class="task-prompt">${esc(task.prompt)}</p><details><summary>Hinweise zur Aufgabe</summary><ul>${task.hints.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></details><label class="answer-label" for="draft">Dein Entwurf</label><textarea id="draft" maxlength="8000" rows="7" aria-describedby="draft-note">${esc(progress.drafts[key] ?? "")}</textarea><span id="draft-note" class="small">Mindestens 20 Zeichen öffnen den Mustervergleich. Das ist keine Qualitätsbewertung. Eigene gute Lösungen können anders aussehen.</span><div class="self-actions"><button class="button secondary" id="compare" ${canReview(progress.drafts[key] ?? "") ? "" : "disabled"}>Mit einem Muster vergleichen</button></div><div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${progress.writingDone.includes(key) ? "Eigene Antwort verglichen und selbst eingeschätzt." : ""}</p></section>
-    ${lesson.extension ? `<section class="panel"><h2>4 · In der Praxis weitergehen</h2><p>${esc(lesson.extension)}</p><p class="small">Diese zusätzliche Leistung wird hier nicht automatisch geprüft oder als erledigt bestätigt.</p></section>` : ""}</div>
-    <aside class="lesson-aside"><section class="aside-card"><h2>Deine Schritte</h2><ol><li>Schnellcheck beantworten</li><li>Zwei Fälle entscheiden</li><li>Selbst schreiben und vergleichen</li></ol><p class="small">Level 1 und Level 2 haben eigene Entwürfe und Abschlüsse. Die Fallentscheidungen und der Schnellcheck gelten für beide.</p></section><section class="aside-card"><h2>Quellen und weiterlesen</h2><ul class="source-list">${lesson.sourceIds
-			.map((id) => required(SOURCES.find((s) => s.id === id)))
-			.map(
-				(s) =>
-					`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`,
-			)
-			.join(
-				"",
-			)}</ul><p class="small">Externe Quellen öffnen erst auf deinen Klick.</p></section></aside></div>
-    <div class="lesson-navigation"><button class="button secondary" id="previous" ${index === 0 ? "disabled" : ""}>← Vorige Lektion</button><button class="button accent" id="next" ${index === LESSONS.length - 1 ? "disabled" : ""}>Nächste Lektion →</button></div>`;
-	if (lesson.lab)
-		mountLab(element<HTMLElement>("#lab"), lesson.lab, labState(lesson.id));
-	element("#previous").addEventListener("click", () =>
-		navigate(LESSONS[index - 1]?.id),
+	const at = LESSONS.indexOf(lesson);
+	const step = wantedStep;
+	wantedStep = null;
+	renderStudioLesson(
+		{
+			main,
+			progress: () => progress,
+			persist: () => void persist(),
+			navigate,
+			levelSelect,
+			privacyNote,
+			address: (open) =>
+				history.replaceState(
+					null,
+					"",
+					`${trainingBaseUrl(location.pathname, location.search)}#lesson=${lesson.id}&level=${progress.level}&step=${open}`,
+				),
+			next: LESSONS[at + 1],
+		},
+		lesson,
+		studioLesson(lesson.id),
+		step,
 	);
-	element("#next").addEventListener("click", () =>
-		navigate(LESSONS[index + 1]?.id),
-	);
-	main.querySelectorAll<HTMLButtonElement>(".quiz-choice").forEach(
-		(button) =>
-			void button.addEventListener("click", () => {
-				const correct = button.textContent === lesson.quiz.answer;
-				recordQuizAnswer(progress, lesson.id, correct);
-				main.querySelector("#quiz-done")?.remove();
-				main
-					.querySelectorAll(".quiz-choice")
-					.forEach((b) => void b.classList.toggle("selected", b === button));
-				element("#quiz-feedback").innerHTML =
-					`<p class="feedback ${correct ? "success" : "hint"}">${correct ? "Richtig. " : "Prüfe noch einmal. "}${esc(lesson.quiz.explanation)}</p>`;
-				void persist();
-			}),
-	);
-	// Only a submitted form replaces stored decisions. Unsubmitted selections
-	// remain local to this view and leave the previous evidence untouched.
-	const groups = () => [
-		...main.querySelectorAll<HTMLFieldSetElement>("[data-case]"),
-	];
-	const decisions = () => [
-		...main.querySelectorAll<HTMLInputElement>("[data-case] input"),
-	];
-	decisions().forEach(
-		(select) =>
-			void select.addEventListener("change", () => {
-				element("#case-feedback").innerHTML = "";
-				groups().forEach((s) => void s.removeAttribute("aria-invalid"));
-			}),
-	);
-	element("#cases-form").addEventListener("submit", (event) => {
-		event.preventDefault();
-		const values = groups().map(
-			(group) =>
-				group.querySelector<HTMLInputElement>("input:checked")?.value ?? "",
-		);
-		const results = checkCases(lesson.cases, values);
-		submitCaseAnswers(progress, lesson.id, values);
-		element("#case-feedback").innerHTML =
-			`<div class="feedback ${results.every(Boolean) ? "success" : "hint"}"><strong>${results.filter(Boolean).length} von ${results.length} richtig.</strong><ol>${results.map((correct, i) => `<li>${correct ? "✓ " : "Noch prüfen: "}${esc(lesson.cases[i].feedback)}</li>`).join("")}</ol></div>`;
-		groups().forEach(
-			(s, i) => void s.setAttribute("aria-invalid", String(!results[i])),
-		);
-		void persist();
-	});
-	const draft = element<HTMLTextAreaElement>("#draft");
-	draft.addEventListener("input", () => {
-		updateDraft(progress, lesson.id, progress.level, draft.value);
-		element<HTMLButtonElement>("#compare").disabled = !canReview(draft.value);
-		element("#comparison").innerHTML = "";
-		element("#writing-status").textContent =
-			"Entwurf geändert · bitte erneut vergleichen.";
-		void persist();
-	});
-	element("#compare").addEventListener("click", () => {
-		if (!canReview(draft.value)) return;
-		const comparedText = draft.value;
-		element("#comparison").innerHTML =
-			`<div class="model-answer"><h3>Eine mögliche Lösung</h3><p class="material">${esc(task.model)}</p><p class="small">Bei Recherche- und Praxisaufgaben ist das Muster eine Strukturhilfe. Eigene Fundstellen und echte Durchführung ergänzt du selbst.</p><fieldset class="rubric"><legend>Meine Selbsteinschätzung</legend>${task.criteria.map((c) => `<label><input type="checkbox" class="criterion">${esc(c)}</label>`).join("")}</fieldset><button class="button accent" id="accept" disabled>Vergleich speichern</button></div>`;
-		const checks = () =>
-			[...main.querySelectorAll<HTMLInputElement>(".criterion")].map(
-				(c) => c.checked,
-			);
-		const accept = element<HTMLButtonElement>("#accept");
-		main.querySelectorAll(".criterion").forEach(
-			(c) =>
-				void c.addEventListener("change", () => {
-					accept.disabled = !canAccept(draft.value, checks());
-				}),
-		);
-		accept.addEventListener("click", () => {
-			if (!canAccept(draft.value, checks())) return;
-			const confirmed = confirmWriting(
-				progress,
-				lesson.id,
-				progress.level,
-				comparedText,
-			);
-			element("#writing-status").textContent = confirmed
-				? "Eigene Antwort verglichen und selbst eingeschätzt."
-				: "Der Entwurf wurde geändert. Bitte erneut vergleichen.";
-			accept.disabled = true;
-			void persist();
-		});
-	});
 }
 function renderReference(): void {
-	main.innerHTML = `<div class="reference"><button class="text-button" id="back">← Zum Lernpfad</button><h1>Quellen & Praxis</h1><p class="intro">Biologie 5 · gemeinsamer Lernpfad für die 5. Jahrgangsstufe der Realschule.</p><section class="panel"><h2>So übst du</h2><p>25 frei zugängliche Lektionen: biologisches Arbeiten, Kennzeichen von Lebewesen und Zelle, Bau und Funktion des menschlichen Körpers sowie Tiere und Pflanzen in der Umgebung des Menschen. Level 1 führt zur Anwendung, Level 2 verlangt Vergleich oder Transfer. Schnellcheck, beide Fallentscheidungen und dein bestätigter Mustervergleich zählen für den Abschluss auf der gewählten Stufe. Ein Häkchen ist keine Prüfungsnote und kein Nachweis vollständiger Kompetenz.</p><p>Die vier digitalen Modelle zeigen vereinfachte Schulbeispiele. Sie ersetzen weder echtes Mikroskopieren noch die Untersuchung am lebenden Original.</p></section><section class="panel"><h2>Zusätzliche Unterrichtspraxis</h2><ul><li>Echtes Arbeiten mit Lupe, Messgeräten und Lichtmikroskop sowie das Herstellen einfacher Frischpräparate und beschrifteter Zeichnungen.</li><li>Sorgfältiges Pflegen einfacher Lebewesen (z. B. Bohnenkeimung, Schulbeet oder Zimmerpflanzen) nach Anleitung.</li><li>Untersuchen echter Blütenpflanzen und heimischer Arten am Originalstandort sowie Kurzvorträge mit Anschauungsmaterialien.</li><li>Gemeinsames Diskutieren objektiver Bewertungskriterien zu Tierhaltung und Naturschutz im Unterricht.</li></ul><p>Der Kurs bietet geführte Übungen und Vorbereitung. Fachliche und praktische Leistungen brauchen zusätzliche Rückmeldung. Die Abdeckungsmatrix dokumentiert die Grenzen.</p></section><section class="panel"><h2>Lernkarten und Unterlagen</h2><p>50 ZAM-Karten gehören zu den 25 Lektionen und führen jeweils direkt dorthin zurück. Kurs und Karten werden gemeinsam in der ZAM Academy angeboten. Die Aufnahme der Karten in deine persönliche Bibliothek ist ein eigener Schritt.</p><button class="button secondary" id="print-material">Aufgaben und Lösungen drucken</button><p class="small">Die Druckansicht enthält beide Aufgabenstufen und getrennte Musterlösungen. Deine privaten Entwürfe werden nicht übernommen.</p></section><section class="panel"><h2>Begriffe und Merksätze</h2>${STAGES.map(
-		(stage) =>
-			`<details><summary>${esc(stage.title)}</summary><dl>${LESSONS.filter(
-				(l) => l.stage === stage.id,
-			)
-				.map((l) => `<dt>${esc(l.title)}</dt><dd>${esc(l.takeaway)}</dd>`)
-				.join("")}</dl></details>`,
-	).join(
-		"",
-	)}</section><section class="panel"><h2>Quellen</h2><p class="small">Lehrplanabgleich am 13. November 2026. Quellen öffnen erst auf Klick.</p><ul class="source-list">${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul></section></div>`;
+	main.innerHTML = `<div class="reference"><button class="text-button" id="back">← Zur Station</button>
+		<h1>Quellen &amp; Praxis</h1>
+		<p class="intro">Hier findest du die Merksätze, Ideen für draußen und die Quellen.</p>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${LESSONS.length} Lektionen sind frei zugänglich. Level 1 führt dich Schritt für Schritt. In Level 2 wendest du dein Wissen in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind Werkstatt und Aufgaben geschafft, bekommt dein Feldbuch eine neue Seite. Beim Protokoll gehört auch dein eigener Text dazu, den du mit einem Muster vergleichst. Dein Browser speichert deine Entwürfe, Sterne und Häkchen. Teilen sich mehrere Kinder ein Benutzerkonto, lösche am Ende den Lernstand und die Texte.</p></section>
+		<section class="panel"><h2>Im Unterricht und draußen</h2><ul>
+			<li>Benutze Lupe, Messgeräte und Mikroskop selbst und stelle ein echtes Präparat her.</li>
+			<li>Untersuche Pflanzen am Original. Bestimme draußen Arten und achte dabei auf geschützte Pflanzen und Tiere.</li>
+			<li>Führe einen geplanten Keimversuch durch und schreibe dazu ein Protokoll.</li>
+			<li>Beobachte Tiere geduldig und sprich in der Klasse über gute Tierhaltung.</li>
+			<li>Halte einen kurzen Vortrag und begründe deine Entscheidungen.</li>
+		</ul></section>
+		<section class="panel"><h2>Merksätze</h2>${STAGES.map(
+			(stage) =>
+				`<details><summary>${esc(stage.title)}</summary><ul class="source-list">${LESSONS.filter(
+					(lesson) => lesson.stage === stage.id,
+				)
+					.map(
+						(lesson) =>
+							`<li><button type="button" class="text-button" data-lesson="${lesson.id}">${esc(lesson.title)}</button><p>${esc(lesson.takeaway)}</p></li>`,
+					)
+					.join("")}</ul></details>`,
+		).join("")}</section>
+		<section class="panel"><h2>Lernkarten und Unterlagen</h2><p>50 ZAM-Karten gehören zu den ${LESSONS.length} Lektionen und führen direkt dorthin zurück.</p><button class="button secondary" id="print-material">Aufgaben und Lösungen drucken</button><p class="small">Die Druckansicht enthält alle Erklärungen, beide Aufgabenstufen und getrennte Musterlösungen, aber keine eigenen Texte.</p></section>
+		<section class="panel"><h2>Quellen</h2><p class="small">Die Bilder sind vereinfachte Zeichnungen. Übungstexte und Fallbeispiele sind eigens geschrieben. Lehrplanabgleich am 13. November 2026. Die Quellen öffnen erst auf deinen Klick.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join("")}</ul></section>
+	</div>`;
 	element("#print-material").addEventListener("click", () => {
 		const pages = LESSONS.map(
 			(lesson) =>
@@ -304,6 +227,8 @@ function applyRoute(): void {
 	if (link.level) progress.level = link.level;
 	if (link.lessonId && findLesson(link.lessonId)) {
 		lessonId = link.lessonId;
+		openPlace = findLesson(link.lessonId)?.stage ?? "";
+		wantedStep = hash.get("step");
 		view = "lesson";
 	} else {
 		view = hash.get("view") === "reference" ? "reference" : "path";
@@ -313,7 +238,7 @@ function applyRoute(): void {
 		) {
 			view = "path";
 			routeNotice =
-				"Diese Lektion ist nicht vorhanden. Wähle eine Lektion aus dem Lernpfad.";
+				"Diese Lektion ist nicht vorhanden. Wähle eine Lektion an der Station.";
 		}
 	}
 	void persist();
@@ -350,16 +275,34 @@ element("#theme").addEventListener("click", () => {
 		/* Theme works for this visit. */
 	}
 });
+const motionButton = document.querySelector<HTMLButtonElement>("#motion");
+const showMotion = (): void =>
+	motionButton?.setAttribute(
+		"aria-pressed",
+		String(document.documentElement.dataset.motion === "calm"),
+	);
+motionButton?.addEventListener("click", () => {
+	const root = document.documentElement;
+	if (root.dataset.motion === "calm") delete root.dataset.motion;
+	else root.dataset.motion = "calm";
+	showMotion();
+	try {
+		localStorage.setItem(MOTION_KEY, root.dataset.motion ?? "");
+	} catch {
+		/* The calm view works for this visit. */
+	}
+});
+showMotion();
 element("#zam").addEventListener("click", () =>
 	showDialog(
 		"Mit ZAM behalten",
-		"<p>50 Wiederholungsfragen führen direkt zu den passenden Lektionen zurück.</p><p>Wähle Biologie 5 in der ZAM Academy aus und nimm die Karten in deine persönliche Bibliothek auf. Der Kurs funktioniert auch ohne Konto; Fortschritt und eigene Antworten bleiben in diesem Browser.</p>",
+		"<p>Zu den Lektionen gehören 50 Wiederholungsfragen für ZAM. Sie stehen im Academy-Katalog; in ZAM findest du sie unter „Aus der ZAM Academy“, sobald ZAM die Academy-Zelle übernommen hat.</p>",
 	),
 );
 element("#reset").addEventListener("click", () => {
 	showDialog(
 		"Fortschritt zurücksetzen?",
-		'<p>Deine lokalen Biologie-5-Entwürfe und Häkchen werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button class="button danger" id="confirm-reset">Fortschritt löschen</button>',
+		'<p>Deine lokalen Biologie-5-Texte, Sterne und Häkchen werden gelöscht. Das lässt sich nicht rückgängig machen.</p><button class="button danger" id="confirm-reset">Fortschritt löschen</button>',
 	);
 	element("#confirm-reset").addEventListener("click", () => {
 		progress = freshProgress();

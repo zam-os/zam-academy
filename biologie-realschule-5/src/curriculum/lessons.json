@@ -204,7 +204,6 @@
 		"id": "b5-mikroskop",
 		"stage": "methoden",
 		"title": "Das Lichtmikroskop und erste Präparate",
-		"lab": "microscope",
 		"skill": "Mit dem Lichtmikroskop werden Zellen sichtbar, die für das bloße Auge verborgen sind.",
 		"bindings": ["1", "2"],
 		"paragraphs": [
@@ -239,7 +238,7 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Nutze zuerst das Mikroskop-Modell oben und beschreibe danach in geordneten Schritten, wie du ein Frischpräparat der Zwiebelhaut herstellst und mit dem 4-fach-Objektiv scharf einstellst.",
+				"prompt": "Stell zuerst in der Werkstatt das Mikroskop ein und beschreibe danach in geordneten Schritten, wie du ein Frischpräparat der Zwiebelhaut herstellst und mit dem 4-fach-Objektiv scharf einstellst.",
 				"model": "Ich gebe einen Wassertropfen auf einen sauberen Objektträger, lege ein dünnes Stück Zwiebelhaut glatt hinein und senke das Deckgläschen schräg ab, damit keine Luftblasen bleiben. Danach drehe ich am Objektivrevolver das kleinste Objektiv (4-fach) ein, klemme das Präparat auf den Objekttisch, hebe den Tisch mit seitlichem Blick vorsichtig an und stelle beim Hineinschauen mit Grob- und Feintrieb scharf.",
 				"criteria": [
 					"Herstellung mit Wassertropfen und schrägem Deckgläschen beschrieben",
@@ -607,7 +606,6 @@
 		"id": "b5-zelle-grundbaustein",
 		"stage": "lebewesen",
 		"title": "Die Zelle – gemeinsamer Grundbaustein aller Lebewesen",
-		"lab": "cellCompare",
 		"skill": "Unter dem Mikroskop bestehen Zwiebelhaut und Mundschleimhaut beide aus Zellen.",
 		"bindings": ["1", "2"],
 		"paragraphs": [
@@ -642,7 +640,7 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Vergleiche im Zellmodell oben Pflanzen- und Tierzelle und ordne dann den sechs Zellbestandteilen jeweils ihre Aufgabe zu.",
+				"prompt": "Vergleiche im Zellbild Pflanzen- und Tierzelle und ordne dann den sechs Zellbestandteilen jeweils ihre Aufgabe zu.",
 				"model": "Gemeinsam haben beide: Zellmembran (Abgrenzung und Stoffaustausch), Zellplasma (Füllraum der Zelle) und Zellkern (Steuerung wichtiger Vorgänge). Nur die Pflanzenzelle besitzt zusätzlich: Zellwand (feste Form und Stabilität), Vakuole (Speicher für Wasser und Druckhaltung) sowie in grünen Teilen Chloroplasten (Stoffbildung mithilfe von Licht).",
 				"criteria": [
 					"Drei gemeinsame Bestandteile richtig benannt",
@@ -650,7 +648,7 @@
 					"Kurze Funktion zu jedem Bestandteil angegeben"
 				],
 				"hints": [
-					"Nutze die Tabelle im Zellmodell oben als Checkliste.",
+					"Nutze die sechs Teile aus dem Schritt „Verstehen“ als Checkliste.",
 					"Trenne sauber zwischen Tier- und Pflanzenzelle."
 				]
 			},
@@ -742,12 +740,11 @@
 		"id": "b5-organe-arbeitsteilung",
 		"stage": "koerper",
 		"title": "Organe, Organsysteme und Arbeitsteilung",
-		"lab": "torso",
 		"skill": "Herz, Lunge, Magen und Gehirn liegen an festen Orten im Körper und teilen sich die Arbeit.",
 		"bindings": ["1", "3"],
 		"paragraphs": [
 			"Ein Organ ist eine abgegrenzte Funktionseinheit im Körper mit einer besonderen Aufgabe, zum Beispiel das Herz, der Magen oder das Gehirn. Mehrere Organe, die gemeinsam eine große Aufgabe übernehmen, bilden zusammen ein Organsystem – etwa Speiseröhre, Magen und Darm im Verdauungssystem.",
-			"Im menschlichen Körper herrscht Arbeitsteilung: Kein Organsystem arbeitet für sich allein. Das Atmungssystem holt Sauerstoff herein, das Verdauungssystem liefert Nährstoffe, das Herz-Kreislauf-System verteilt beides mit dem Blut, das Ausscheidungssystem filtert Abfallstoffe, das Nervensystem steuert Abläufe, das Stütz- und Bewegungssystem ermöglicht Haltung und Bewegung, und das Fortpflanzungssystem sichert Nachkommen. Am Torso-Modell ordnest du ihre genaue Lage zu."
+			"Im menschlichen Körper herrscht Arbeitsteilung: Kein Organsystem arbeitet für sich allein. Das Atmungssystem holt Sauerstoff herein, das Verdauungssystem liefert Nährstoffe, das Herz-Kreislauf-System verteilt beides mit dem Blut, das Ausscheidungssystem filtert Abfallstoffe, das Nervensystem steuert Abläufe, das Stütz- und Bewegungssystem ermöglicht Haltung und Bewegung, und das Fortpflanzungssystem sichert Nachkommen. Am Torso ordnest du ihre genaue Lage zu."
 		],
 		"materialLabel": "Sieben wichtige Organsysteme am Torso",
 		"material": "Schädel und Wirbelkanal: Gehirn und Rückenmark.\nBrustraum (vom Brustkorb geschützt): Lunge und Herz.\nBauchraum: Magen, Dünn- und Dickdarm sowie Nieren.\nBeckenraum: Harnblase und innere Fortpflanzungsorgane.\nGesamter Körper: Knochen, Gelenke und Muskeln.",
@@ -777,7 +774,7 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Erkunde zuerst das Torso-Modell oben und ordne danach mindestens fünf Organsysteme mit je einem Organ ihrer Lage im Körper zu.",
+				"prompt": "Erkunde zuerst den Torso und ordne danach mindestens fünf Organsysteme mit je einem Organ ihrer Lage im Körper zu.",
 				"model": "1. Nervensystem (Gehirn im Schädel, Rückenmark im Wirbelkanal). 2. Atmungssystem (Lunge im Brustraum). 3. Herz-Kreislauf-System (Herz im Brustraum). 4. Verdauungssystem (Magen und Darm im Bauchraum). 5. Ausscheidungssystem (Nieren im Bauchraum, Harnblase im Becken).",
 				"criteria": [
 					"Mindestens fünf Organsysteme genannt",
@@ -786,7 +783,7 @@
 				],
 				"hints": [
 					"Nutze die Regionen Schädel, Brustraum, Bauchraum und Becken.",
-					"Schau dir die Übersicht im Torso-Modell an."
+					"Schau dir den Torso im Schritt „Entdecken“ noch einmal an."
 				]
 			},
 			"2": {
@@ -1011,7 +1008,6 @@
 		"id": "b5-muskeln-gelenke",
 		"stage": "koerper",
 		"title": "Zusammenspiel von Knochen, Muskeln, Gelenken, Sehnen und Bändern",
-		"lab": "armLever",
 		"skill": "Ein Muskel kann sich nur aktiv zusammenziehen – für die Gegenbewegung braucht er einen Partner.",
 		"bindings": ["3"],
 		"paragraphs": [
@@ -1046,7 +1042,7 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Probiere zuerst das Armmodell oben aus und beschreibe dann, was beim Beugen und anschließend beim Strecken des Arms bei Bizeps, Trizeps, Sehnen und Ellbogengelenk passiert.",
+				"prompt": "Probiere zuerst das Armmodell in der Werkstatt aus und beschreibe dann, was beim Beugen und anschließend beim Strecken des Arms bei Bizeps, Trizeps, Sehnen und Ellbogengelenk passiert.",
 				"model": "Beim Beugen spannt sich der Bizeps an, verkürzt sich und zieht über seine Sehnen die Unterarmknochen im Ellbogengelenk nach oben; der Trizeps ist dabei entspannt. Beim Strecken entspannt der Bizeps, während der Trizeps sich zusammenzieht und über seine Sehne den Unterarm wieder nach unten zieht. Knorpel und Gelenkschmiere im Ellbogengelenk sorgen dabei für reibungsarmes Gleiten.",
 				"criteria": [
 					"Rolle von Bizeps und Trizeps beim Beugen und Strecken richtig dargestellt",
