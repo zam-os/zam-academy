@@ -4,15 +4,6 @@ import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import { LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import {
-	armState,
-	cellStructures,
-	focusSharpness,
-	freshLab,
-	labGoals,
-	ORGAN_SYSTEMS,
-	totalMagnification,
-} from "../src/labs";
-import {
 	canAccept,
 	canReview,
 	checkCases,
@@ -157,97 +148,6 @@ describe("Course and card contract", () => {
 				expect(item.source_link).toBe(atom?.source_link);
 			}
 		}
-	});
-});
-
-describe("Biology 5 interactive lab models", () => {
-	it("computes magnification, focus sharpness, cell structures and arm posture accurately", () => {
-		expect(totalMagnification(10, 4)).toBe(40);
-		expect(totalMagnification(10, 40)).toBe(400);
-		expect(() => totalMagnification(15 as 10, 4)).toThrow();
-		expect(() => totalMagnification(10, 20 as 4)).toThrow();
-
-		expect(focusSharpness(4, 6)).toEqual({ target: 6, distance: 0, isSharp: true });
-		expect(focusSharpness(40, 8)).toEqual({ target: 8, distance: 0, isSharp: true });
-		expect(focusSharpness(40, 2)).toEqual({ target: 8, distance: 6, isSharp: false });
-		expect(() => focusSharpness(4, 11)).toThrow();
-
-		expect(cellStructures("plant")).toHaveLength(6);
-		expect(cellStructures("animal")).toHaveLength(3);
-		expect(() => cellStructures("bacteria" as "plant")).toThrow();
-
-		expect(Object.keys(ORGAN_SYSTEMS)).toHaveLength(7);
-		expect(ORGAN_SYSTEMS.nerven.regions).toEqual(["head", "spine"]);
-		expect(ORGAN_SYSTEMS.ausscheidung.regions).toEqual(["abdomen", "pelvis"]);
-
-		expect(armState(55).pose).toBe("gebeugt");
-		expect(armState(55).biceps).toBe("spannt an (zieht den Unterarm hoch)");
-		expect(armState(160).pose).toBe("gestreckt");
-		expect(armState(160).triceps).toBe("spannt an (zieht den Unterarm gerade)");
-		expect(() => armState(20)).toThrow();
-	});
-
-	it("starts every lab with all goals unreached and lets learners reach every goal", () => {
-		const start = freshLab();
-		for (const kind of ["microscope", "cellCompare", "torso", "armLever"] as const) {
-			const initialGoals = labGoals(kind, start);
-			expect(initialGoals).toHaveLength(3);
-			expect(initialGoals.every((g) => !g.done)).toBe(true);
-		}
-
-		// Microscope witnesses
-		expect(
-			labGoals("microscope", { ...start, okular: 10, objektiv: 4, focus: 6 })[0]
-				.done,
-		).toBe(true);
-		expect(
-			labGoals("microscope", {
-				...start,
-				okular: 10,
-				objektiv: 40,
-				focus: 8,
-			})[1].done,
-		).toBe(true);
-		expect(
-			labGoals("microscope", { ...start, specimen: "cheek", focus: 6 })[2].done,
-		).toBe(true);
-
-		// Cell compare witnesses
-		expect(
-			labGoals("cellCompare", { ...start, cellType: "animal" })[0].done,
-		).toBe(true);
-		expect(
-			labGoals("cellCompare", {
-				...start,
-				cellType: "plant",
-				part: "zellwand",
-			})[1].done,
-		).toBe(true);
-		expect(
-			labGoals("cellCompare", { ...start, showCompare: true })[2].done,
-		).toBe(true);
-
-		// Torso witnesses
-		expect(
-			labGoals("torso", { ...start, system: "atmung" })[0].done,
-		).toBe(true);
-		expect(
-			labGoals("torso", { ...start, system: "nerven" })[1].done,
-		).toBe(true);
-		expect(
-			labGoals("torso", { ...start, showCoop: true })[2].done,
-		).toBe(true);
-
-		// Arm lever witnesses
-		expect(
-			labGoals("armLever", { ...start, angle: 55 })[0].done,
-		).toBe(true);
-		expect(
-			labGoals("armLever", { ...start, angle: 160 })[1].done,
-		).toBe(true);
-		expect(
-			labGoals("armLever", { ...start, showLabels: true })[2].done,
-		).toBe(true);
 	});
 });
 

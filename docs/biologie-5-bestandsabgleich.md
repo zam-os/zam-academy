@@ -38,3 +38,10 @@ Folgende benachbarte Bündel im Quell-Repository `zam-os/zam` liegen außerhalb 
 - `de-by:gymnasium-5-biologie-mensch-skelett-sexualbiologie` (Gymnasium Natur und Technik 5, enthält zudem Sexualbiologie, die an der Realschule in Klasse 6 liegt)
 - `de-by:gymnasium-5-biologie-pflanzen-bluetenbau-samen` (Gymnasium Natur und Technik 5, andere Schulart)
 - `de-by:gymnasium-5-natur-technik-mikroskop-experiment-oop` (Gymnasium Natur und Technik 5, andere Schulart)
+
+## 4. Neue Form ab Paketversion 0.1 (24. Dezember 2026)
+
+- Die 25 Lektionen laufen in fünf Schritten (Entdecken, Verstehen, Werkstatt, Üben, Zeigen). Lektions-IDs, Links, `coverage.json`, `cell.json` und die freigegebene Zuordnung sind unverändert.
+- Die ausführlichen Erklärungen stehen vollständig unter „Alles genau nachlesen“ und in der Druckansicht.
+- Die vier früheren Modelle (Mikroskop, Zellvergleich, Torso, Arm) sind Bilder zum Anfassen und Runden der Werkstatt geworden. Dazu kommt ein Rinderstall, den Lernende artgerecht einrichten.
+- Die Kompetenz, unterschiedliche Intentionen von Aussagen zu erkennen (LB 1.3), hat in `b5-fakten-bewerten` jetzt eine eigene Aufgabe zu einer Schlagzeile.
