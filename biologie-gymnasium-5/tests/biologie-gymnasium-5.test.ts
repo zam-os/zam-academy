@@ -4,25 +4,18 @@ import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import outline from "../src/curriculum/outline.json";
 import { LESSONS, SOURCES, STAGES, findLesson } from "../src/curriculum";
-import { renderQuizFeedback, renderWorkshopFeedback } from "../src/feedback";
-import { FIGURES, renderFigure } from "../src/figures";
 import {
   STORAGE_KEY,
   completion,
   confirmWriting,
   freshProgress,
   isComplete,
-  recordQuizAnswer,
-  recordWorkshopAnswer,
+  recordGoal,
+  recordTask,
   updateDraft,
 } from "../src/storage/progress";
-import {
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  initialOrder,
-  moveEntry,
-} from "../src/workshop";
+import { studioLesson } from "../src/studio/content";
+import { practiceTasks } from "../src/studio/stars";
 import {
   ZAM_CELL_ID,
   lessonLink,
@@ -36,10 +29,6 @@ const stageOf = (id: string) =>
   STAGES.find((stage) => stage.lb === findLesson(id)!.lb)!;
 
 function learnerText(l: (typeof LESSONS)[number]): string {
-  const work = l.workshop;
-  const table = work.dataTable
-    ? [work.dataTable.title, work.dataTable.unit, work.dataTable.note, ...work.dataTable.rows.map((r) => r.label)]
-    : [];
   return [
     l.title,
     l.intro,
@@ -50,14 +39,6 @@ function learnerText(l: (typeof LESSONS)[number]): string {
     l.quiz.answer,
     ...l.quiz.wrong,
     l.quiz.explanation,
-    work.title,
-    work.instruction,
-    work.material ?? "",
-    work.materialLabel ?? "",
-    ...table,
-    ...work.categories,
-    ...work.entries.flatMap((e) => [e.text, e.feedback]),
-    work.conclusion,
     ...[1, 2].flatMap((level) => {
       const t = l.tasks[level as 1 | 2];
       return [t.prompt, ...t.hints, t.model, ...t.criteria];
@@ -103,7 +84,7 @@ describe("biologie-gymnasium-5 curriculum and content", () => {
     expect(new Set(SOURCES.map((s) => s.id)).size).toBe(SOURCES.length);
   });
 
-  it.each(LESSONS)("provides explanation, check, figure or lab and two distinct tasks: $id", (l) => {
+  it.each(LESSONS)("provides explanation, check, steps and two distinct tasks: $id", (l) => {
     expect(l.id).toMatch(/^bg5-[a-z0-9-]+$/);
     expect(l.period).toMatch(/^NT5 2\.[1-5] · /);
     expect(l.period.startsWith(`NT5 ${stageOf(l.id).code}`)).toBe(true);
@@ -115,8 +96,8 @@ describe("biologie-gymnasium-5 curriculum and content", () => {
     expect(l.sourceIds[0]).toBe("lehrplan");
     expect(l.sourceIds.length).toBeGreaterThanOrEqual(3);
     for (const id of l.sourceIds) expect(SOURCES.find((s) => s.id === id)?.url, id).toMatch(/^https:\/\//);
-    expect(l.figures.length + (l.lab ? 1 : 0)).toBeGreaterThan(0);
-    for (const id of l.figures) expect(FIGURES[id], id).toBeDefined();
+    expect(studioLesson(l.id).pieces).toHaveLength(3);
+    expect(studioLesson(l.id).rounds).toHaveLength(3);
     expect("teacherVideo" in l).toBe(false);
     expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
     expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
@@ -135,56 +116,14 @@ describe("biologie-gymnasium-5 curriculum and content", () => {
     expect(text).not.toMatch(/\d(°C|kJ|cm|mm|dB|kg)\b/);
   });
 
-  it("uses every registered figure and every source at least once", () => {
-    const usedFigures = new Set(LESSONS.flatMap((l) => l.figures));
-    expect(Object.keys(FIGURES).filter((id) => !usedFigures.has(id))).toEqual([]);
+  it("uses every source at least once", () => {
     const usedSources = new Set(LESSONS.flatMap((l) => l.sourceIds));
     expect(SOURCES.filter((s) => !usedSources.has(s.id)).map((s) => s.id)).toEqual([]);
   });
 
   it("keeps hormonal regulation, placenta and photosynthesis out (later grades)", () => {
-    const all = LESSONS.map(learnerText).join("\n");
+    const all = LESSONS.map((l) => learnerText(l) + JSON.stringify(studioLesson(l.id))).join("\n");
     expect(all).not.toMatch(/Östrogen|Progesteron|Testosteron|Plazenta|Fotosynthese|Photosynthese|Xylem|Phloem/);
-  });
-});
-
-describe("figures, workshops and feedback", () => {
-  it("renders every registered figure cleanly and rejects unknown keys", () => {
-    expect(renderFigure("missing")).toBe("");
-    for (const id of Object.keys(FIGURES)) {
-      const html = renderFigure(id);
-      expect(html).toContain("<svg");
-      expect(html).toContain('role="img"');
-      expect(html).toContain("<figcaption>");
-      const label = html.match(/aria-label="([^"]+)"/);
-      expect(label?.[1].length ?? 0, id).toBeGreaterThanOrEqual(40);
-      expect(html).not.toMatch(/\b(NaN|undefined|Infinity)\b/);
-    }
-  });
-
-  it.each(LESSONS)("builds a solvable workshop for $id", (l) => {
-    const w = l.workshop;
-    expect(w.entries.length).toBeGreaterThanOrEqual(5);
-    if (w.kind === "timeline") {
-      expect(w.categories).toEqual([]);
-      w.entries.forEach((e, i) => expect(e.target).toBe(i));
-      const start = initialOrder(w, l.id);
-      expect(checkWorkshop(w, start).every(Boolean)).toBe(false);
-      const solved = w.entries.map((_, i) => i);
-      expect(checkWorkshop(w, solved).every(Boolean)).toBe(true);
-      expect(moveEntry(solved, 0, 1)[0]).toBe(1);
-      expect(renderWorkshopFeedback(w, solved)).toContain(w.conclusion.slice(0, 30));
-    } else {
-      expect(w.categories.length).toBeGreaterThanOrEqual(2);
-      expect(new Set(w.entries.map((e) => e.target)).size).toBe(w.categories.length);
-      const solved = w.entries.map((e) => e.target);
-      expect(checkWorkshop(w, solved).every(Boolean)).toBe(true);
-      expect(checkWorkshop(w, w.entries.map(() => -1)).some(Boolean)).toBe(false);
-    }
-    expect(renderQuizFeedback(l.quiz, 0)).toContain("Richtig");
-    expect(renderQuizFeedback(l.quiz, 1)).not.toContain("Richtig");
-    expect(canReviewDraft("")).toBe(false);
-    expect(canAcceptSelfAssessment(l.tasks[1].model, [true, true, true])).toBe(true);
   });
 });
 
@@ -288,11 +227,12 @@ describe("ZAM cell and public contract", () => {
     expect(parseTrainingDeepLink("#lesson=bg5-zellen&level=2")).toEqual({ lessonId: "bg5-zellen", level: 2 });
     const p = freshProgress();
     const id = LESSONS[0].id;
-    recordQuizAnswer(p, id, true);
-    recordWorkshopAnswer(p, id, true);
     updateDraft(p, id, 1, LESSONS[0].tasks[1].model);
-    expect(isComplete(p, id)).toBe(false);
     expect(confirmWriting(p, id, 1, LESSONS[0].tasks[1].model)).toBe(true);
+    for (const goal of [1, 2, 3]) recordGoal(p, id, goal);
+    // The writing task is an extra; the workshop and one level of tasks count.
+    expect(isComplete(p, id)).toBe(false);
+    for (const task of practiceTasks(LESSONS[0], 1)) recordTask(p, id, 1, task.id);
     expect(isComplete(p, id)).toBe(true);
     expect(completion(p)).toMatchObject({ completed: 1, total: 44 });
   });

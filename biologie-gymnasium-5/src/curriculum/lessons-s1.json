@@ -11,7 +11,11 @@
       "Damit ein Experiment etwas beweist, muss es fair geplant sein. Du veränderst nur einen Faktor, hier die Temperatur, und hältst alles andere gleich: dieselbe Menge Hefe, Zucker und Wasser, dieselbe Zeit. Ein Kontrollansatz ohne Hefe zeigt, dass das Gas wirklich von der Hefe stammt. Und weil ein einzelner Durchgang durch Zufall oder einen Fehler falsch sein kann, wiederholst du jeden Ansatz mehrmals. Neben dem Experimentieren gehören auch Beobachten und Vergleichen zu den naturwissenschaftlichen Arbeitsweisen. Du wählst die Arbeitsweise, die zur Frage passt."
     ],
     "takeaway": "Erkenntnisweg: Frage → Hypothese → Untersuchung planen und durchführen → Daten auswerten und interpretieren → Folgerung. In einem fairen Experiment wird nur ein Faktor verändert, ein Kontrollansatz läuft mit, und jeder Ansatz wird wiederholt.",
-    "sourceIds": ["lehrplan", "kx-naturwissenschaft", "kx-experiment"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-naturwissenschaft",
+      "kx-experiment"
+    ],
     "quiz": {
       "question": "Du willst prüfen, ob Hefe bei Wärme mehr Gas bildet. Welcher Versuchsplan ist fair?",
       "answer": "Ansatz A bei 20 °C und Ansatz B bei 35 °C, sonst alles gleich",
@@ -20,22 +24,6 @@
         "Nur ein Ansatz bei 35 °C, ohne Vergleich"
       ],
       "explanation": "Nur wenn sich die Ansätze allein in der Temperatur unterscheiden, kannst du einen Unterschied beim Gas auf die Wärme zurückführen."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Den Erkenntnisweg ordnen",
-      "instruction": "Bringe die Schritte der Hefe-Untersuchung in die richtige Reihenfolge.",
-      "categories": [],
-      "entries": [
-        { "text": "Mia bemerkt: Hefeteig geht auf der Heizung schneller auf.", "target": 0, "feedback": "Eine Alltagsbeobachtung steht am Anfang." },
-        { "text": "Frage: Bildet Hefe bei Wärme mehr Gas?", "target": 1, "feedback": "Aus der Beobachtung wird eine überprüfbare Frage." },
-        { "text": "Hypothese: Bei 35 °C entsteht mehr Gas als bei 20 °C.", "target": 2, "feedback": "Die Hypothese ist eine begründete Vermutung." },
-        { "text": "Plan: zwei Ansätze, nur die Temperatur verschieden, dazu ein Kontrollansatz ohne Hefe.", "target": 3, "feedback": "Die Planung legt fest, was verändert und was gleich gehalten wird." },
-        { "text": "Durchführung: Ballons nach 30 Minuten vergleichen, dreimal wiederholen.", "target": 4, "feedback": "Die Durchführung folgt genau dem Plan." },
-        { "text": "Auswertung: Der Ballon bei 35 °C ist in allen Durchgängen größer.", "target": 5, "feedback": "Die Daten werden geordnet und gedeutet." },
-        { "text": "Folgerung: Die Hypothese ist bestätigt.", "target": 6, "feedback": "Die Folgerung beantwortet die Frage." }
-      ],
-      "conclusion": "So arbeiten Naturwissenschaftlerinnen und Naturwissenschaftler: Jede Folgerung lässt sich bis zu einer Frage und einem fairen Versuch zurückverfolgen."
     },
     "tasks": {
       "1": {
@@ -64,9 +52,7 @@
           "Ich plane Wiederholungen und sage, wie ich die Daten auswerte."
         ]
       }
-    },
-    "figures": ["erkenntnisweg"],
-    "lab": "fairTest"
+    }
   },
   {
     "id": "bg5-arbeitstechniken",
@@ -79,7 +65,12 @@
       "Sicheres Arbeiten heißt: erst die Anleitung lesen, dann beginnen, eine Schutzbrille tragen, wenn Flüssigkeiten erhitzt werden oder spritzen können, lange Haare zusammenbinden und im Fachraum nichts essen oder trinken. Im Freiland bleibst du auf den Wegen, pflückst nur wenige Exemplare häufiger Pflanzen und lässt geschützte Arten stehen. Tiere beobachtest du, ohne sie zu verletzen, und setzt sie dort zurück, wo du sie gefunden hast. Nach jeder Untersuchung räumst du auf und wäschst die Hände."
     ],
     "takeaway": "Messgeräte richtig benutzen: Thermometer auf Augenhöhe ablesen, Waage vorher auf null stellen, Werte immer mit Einheit notieren. Sicherheitsregeln im Fachraum und Verhaltensregeln im Freiland schützen dich, andere und die Natur.",
-    "sourceIds": ["lehrplan", "kx-thermometer", "kx-waage", "kx-lupe"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-thermometer",
+      "kx-waage",
+      "kx-lupe"
+    ],
     "quiz": {
       "question": "Was musst du tun, bevor du die Masse von Samen in einer Schale bestimmst?",
       "answer": "Die leere Schale auf die Waage stellen und die Anzeige auf null setzen",
@@ -88,21 +79,6 @@
         "Die Samen samt Schale wiegen und nichts abziehen"
       ],
       "explanation": "Mit dem Nullstellen (Tarieren) zählt die Waage nur die Samen, nicht die Schale."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gerät oder Regel?",
-      "instruction": "Ordne jede Situation dem passenden Bereich zu.",
-      "categories": ["Messen", "Sicherheit im Fachraum", "Verhalten im Freiland"],
-      "entries": [
-        { "text": "Thermometer warten lassen, bis die Anzeige stillsteht", "target": 0, "feedback": "Erst dann zeigt das Thermometer die Temperatur der Flüssigkeit." },
-        { "text": "Waage vor dem Wiegen auf null stellen", "target": 0, "feedback": "Sonst wird das Gefäß mitgewogen." },
-        { "text": "Schutzbrille aufsetzen, bevor Wasser erhitzt wird", "target": 1, "feedback": "Spritzer können die Augen verletzen." },
-        { "text": "Keine Probe in den Mund nehmen", "target": 1, "feedback": "Im Fachraum wird nichts gegessen oder probiert." },
-        { "text": "Nur wenige Blüten häufiger Pflanzen pflücken", "target": 2, "feedback": "So bleibt die Wiese erhalten." },
-        { "text": "Käfer nach dem Beobachten am Fundort freilassen", "target": 2, "feedback": "Tiere gehören in ihren Lebensraum zurück." }
-      ],
-      "conclusion": "Genaues Messen und sicheres Verhalten gehören zusammen: Nur so sind Ergebnisse verlässlich und niemand kommt zu Schaden."
     },
     "tasks": {
       "1": {
@@ -131,8 +107,7 @@
           "Ich berücksichtige Sicherheit und Naturschutz."
         ]
       }
-    },
-    "figures": ["laborgeraete", "sicherheitsregeln"]
+    }
   },
   {
     "id": "bg5-fehlerquellen",
@@ -145,7 +120,11 @@
       "Aus den Fehlerquellen folgt, wie man sie vermeidet: gewissenhaft planen, sorgfältig arbeiten und genau dokumentieren. Vor dem Versuch legst du fest, was gleich bleiben muss. Während des Versuchs notierst du Beobachtungen sofort. Und du wiederholst Messungen: Liegen drei Messwerte dicht beieinander, kannst du ihnen eher vertrauen als einem einzelnen Wert. Weicht ein Wert stark ab, suchst du nach dem Grund, statt ihn einfach wegzulassen."
     ],
     "takeaway": "Fehlerquellen entstehen beim Messen (schräg ablesen, Waage nicht genullt), bei der Planung (Ansätze ungleich behandelt) und beim Dokumentieren. Gewissenhafte Planung, sorgfältiges Arbeiten und Wiederholungen machen Ergebnisse verlässlich.",
-    "sourceIds": ["lehrplan", "kx-experiment", "kx-thermometer"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-experiment",
+      "kx-thermometer"
+    ],
     "quiz": {
       "question": "Gruppe A stellt ihre Kresseschale ans Fenster, Gruppe B ihre in den Schrank. Beide gießen unterschiedlich viel. Was ist das Problem?",
       "answer": "Es unterscheiden sich mehrere Faktoren, deshalb ist unklar, was das Ergebnis verursacht",
@@ -154,21 +133,6 @@
         "Es gibt kein Problem, solange beide Gruppen genau messen"
       ],
       "explanation": "Licht und Wassermenge sind verschieden. Ein Unterschied im Wachstum lässt sich keinem der beiden Faktoren sicher zuordnen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wo steckt der Fehler?",
-      "instruction": "Ordne jede Situation der Art der Fehlerquelle zu.",
-      "categories": ["Messfehler", "Planungsfehler", "Fehler beim Dokumentieren"],
-      "entries": [
-        { "text": "Das Thermometer wird von oben schräg abgelesen.", "target": 0, "feedback": "Beim schrägen Blick verschiebt sich der abgelesene Wert." },
-        { "text": "Die Waage zeigt vor dem Wiegen schon 3 g an.", "target": 0, "feedback": "Alle Werte sind dann um 3 g zu hoch." },
-        { "text": "Ein Ansatz steht in der Sonne, der andere im Schatten.", "target": 1, "feedback": "Ein zweiter Faktor verändert das Ergebnis." },
-        { "text": "Der Versuch wird nur ein einziges Mal durchgeführt.", "target": 1, "feedback": "Ohne Wiederholung fällt ein zufälliger Fehler nicht auf." },
-        { "text": "Die Beobachtung wird erst am nächsten Tag aus dem Gedächtnis notiert.", "target": 2, "feedback": "Erinnerungen sind ungenau." },
-        { "text": "Im Protokoll fehlt, wie viel Wasser verwendet wurde.", "target": 2, "feedback": "Ohne diese Angabe kann niemand den Versuch wiederholen." }
-      ],
-      "conclusion": "Wer Fehlerquellen kennt, kann sie schon bei der Planung vermeiden."
     },
     "tasks": {
       "1": {
@@ -197,8 +161,7 @@
           "Ich schlage Wiederholungen und genaues Dokumentieren vor."
         ]
       }
-    },
-    "figures": ["ablesefehler"]
+    }
   },
   {
     "id": "bg5-nachweise",
@@ -211,27 +174,20 @@
       "Kalkwasser weist Kohlenstoffdioxid nach. Bläst du mit einem Strohhalm Ausatemluft hindurch, wird das klare Kalkwasser schnell milchig trüb. Leitest du gleich lange Raumluft hindurch, bleibt es fast klar, denn Raumluft enthält nur sehr wenig Kohlenstoffdioxid. Jeder Nachweis zeigt nur den Stoff, für den er gedacht ist. Ein negatives Ergebnis ist auch ein Ergebnis. Iod-Kaliumiodid-Lösung und Kalkwasser verwendest du nur nach Anleitung und mit Schutzbrille."
     ],
     "takeaway": "Stärkenachweis: Iod-Kaliumiodid-Lösung wird blauschwarz. Fettfleckprobe: ein durchscheinender Fleck bleibt nach dem Trocknen. Kalkwasserprobe: Kalkwasser wird durch Kohlenstoffdioxid milchig trüb.",
-    "sourceIds": ["lehrplan", "wp-iodprobe", "wp-kalkwasser", "kx-fett"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-iodprobe",
+      "wp-kalkwasser",
+      "kx-fett"
+    ],
     "quiz": {
       "question": "Du tropfst Iod-Kaliumiodid-Lösung auf eine Kartoffelscheibe und sie färbt sich blauschwarz. Was hast du nachgewiesen?",
       "answer": "Stärke",
-      "wrong": ["Fett", "Kohlenstoffdioxid"],
-      "explanation": "Die Blauschwarzfärbung mit Iod-Kaliumiodid-Lösung ist der Nachweis für Stärke."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welcher Nachweis passt?",
-      "instruction": "Ordne jeder Frage den passenden Nachweis zu.",
-      "categories": ["Stärkenachweis", "Fettfleckprobe", "Kalkwasserprobe"],
-      "entries": [
-        { "text": "Enthält Brot Stärke?", "target": 0, "feedback": "Iod-Kaliumiodid-Lösung zeigt Stärke an." },
-        { "text": "Wird Reis beim Nachweis blauschwarz?", "target": 0, "feedback": "Reis enthält viel Stärke." },
-        { "text": "Enthalten Erdnüsse Fett?", "target": 1, "feedback": "Ein bleibender durchscheinender Fleck zeigt Fett." },
-        { "text": "Ist in Kartoffelchips Fett?", "target": 1, "feedback": "Chips hinterlassen einen Fettfleck." },
-        { "text": "Atmen wir Kohlenstoffdioxid aus?", "target": 2, "feedback": "Ausatemluft trübt Kalkwasser." },
-        { "text": "Bildet Hefe beim Gären Kohlenstoffdioxid?", "target": 2, "feedback": "Das Gas der Hefe trübt Kalkwasser." }
+      "wrong": [
+        "Fett",
+        "Kohlenstoffdioxid"
       ],
-      "conclusion": "Für jede Frage gibt es den passenden Nachweis. Wer den falschen wählt, bekommt keine Antwort, auch wenn er genau arbeitet."
+      "explanation": "Die Blauschwarzfärbung mit Iod-Kaliumiodid-Lösung ist der Nachweis für Stärke."
     },
     "tasks": {
       "1": {
@@ -260,9 +216,7 @@
           "Ich sage, welches Ergebnis die Aussage widerlegt."
         ]
       }
-    },
-    "figures": ["nachweise-tafel"],
-    "lab": "nachweis"
+    }
   },
   {
     "id": "bg5-mikroskop",
@@ -275,27 +229,19 @@
       "Du arbeitest immer in derselben Reihenfolge: Präparat auf den Objekttisch legen, kleinstes Objektiv einstellen, von der Seite schauend den Abstand verringern, dann durch das Okular blicken und mit dem Grobtrieb, zuletzt mit dem Feintrieb scharf stellen. Erst wenn das Bild scharf ist, schiebst du die interessante Stelle in die Mitte und wechselst zum stärkeren Objektiv. Dort stellst du nur noch mit dem Feintrieb nach und öffnest die Blende etwas, weil das Bild bei starker Vergrößerung dunkler wird. So verhinderst du, dass das Objektiv das Präparat berührt und beschädigt."
     ],
     "takeaway": "Gesamtvergrößerung = Vergrößerung des Okulars · Vergrößerung des Objektivs. Immer mit dem kleinsten Objektiv beginnen, scharf stellen, dann erst zur stärkeren Vergrößerung wechseln und mit dem Feintrieb nachstellen.",
-    "sourceIds": ["lehrplan", "kx-mikroskop", "wp-lichtmikroskop"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-mikroskop",
+      "wp-lichtmikroskop"
+    ],
     "quiz": {
       "question": "Das Okular vergrößert 10-fach, das Objektiv 40-fach. Wie stark ist die Gesamtvergrößerung?",
       "answer": "400-fach",
-      "wrong": ["50-fach", "4-fach"],
-      "explanation": "Die Vergrößerungen werden multipliziert: 10 · 40 = 400."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Schritt für Schritt mikroskopieren",
-      "instruction": "Ordne die Arbeitsschritte in die richtige Reihenfolge.",
-      "categories": [],
-      "entries": [
-        { "text": "Präparat auf den Objekttisch legen und festklemmen", "target": 0, "feedback": "Das Präparat liegt über der Öffnung, durch die das Licht kommt." },
-        { "text": "Kleinstes Objektiv einstellen und Lampe einschalten", "target": 1, "feedback": "Mit kleiner Vergrößerung findest du das Objekt leichter." },
-        { "text": "Von der Seite schauend den Abstand zum Präparat verringern", "target": 2, "feedback": "So stößt das Objektiv nicht gegen das Deckglas." },
-        { "text": "Durch das Okular schauen und mit dem Grobtrieb scharf stellen", "target": 3, "feedback": "Jetzt wird der Abstand vergrößert, bis das Bild erscheint." },
-        { "text": "Interessante Stelle in die Bildmitte schieben", "target": 4, "feedback": "Bei stärkerer Vergrößerung siehst du nur noch einen kleinen Ausschnitt." },
-        { "text": "Stärkeres Objektiv einschwenken und mit dem Feintrieb nachstellen", "target": 5, "feedback": "Der Feintrieb verändert den Abstand nur ganz wenig." }
+      "wrong": [
+        "50-fach",
+        "4-fach"
       ],
-      "conclusion": "Wer diese Reihenfolge einhält, findet sein Objekt schnell und schont Präparat und Mikroskop."
+      "explanation": "Die Vergrößerungen werden multipliziert: 10 · 40 = 400."
     },
     "tasks": {
       "1": {
@@ -324,9 +270,7 @@
           "Ich beschreibe einen sinnvollen Neustart mit kleiner Vergrößerung."
         ]
       }
-    },
-    "figures": ["mikroskop-bau"],
-    "lab": "microscope"
+    }
   },
   {
     "id": "bg5-praeparat-zeichnen",
@@ -339,7 +283,11 @@
       "Eine biologische Zeichnung ist kein Kunstwerk, sondern eine genaue Dokumentation. Du zeichnest mit gespitztem Bleistift in klaren, durchgehenden Linien, ohne Schatten und Farbe. Du zeichnest nur, was du wirklich siehst, meist einen Ausschnitt mit wenigen Zellen, groß genug, dass Einzelheiten erkennbar sind. Die Beschriftungen schreibst du rechts daneben und verbindest sie mit geraden Linien, die sich nicht kreuzen. Überschrift, Name des Objekts und Vergrößerung gehören dazu."
     ],
     "takeaway": "Frischpräparat: Wassertropfen, dünnes Objekt, Deckgläschen schräg absenken, bei Bedarf anfärben. Biologische Zeichnung: Bleistift, klare Linien, nur Gesehenes, Beschriftung mit geraden Linien, Überschrift und Vergrößerung.",
-    "sourceIds": ["lehrplan", "kx-mikroskop", "wp-lichtmikroskop"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-mikroskop",
+      "wp-lichtmikroskop"
+    ],
     "quiz": {
       "question": "Warum setzt man das Deckgläschen schräg an und senkt es langsam ab?",
       "answer": "Damit keine Luftblasen unter dem Deckgläschen eingeschlossen werden",
@@ -348,21 +296,6 @@
         "Damit das Deckgläschen nicht am Objektiv kleben bleibt"
       ],
       "explanation": "Beim langsamen Absenken schiebt das Glas die Luft vor sich her nach außen. Luftblasen würden das Bild stören."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gute oder schlechte Zeichnung?",
-      "instruction": "Entscheide, ob die Beschreibung zu einer guten biologischen Zeichnung passt.",
-      "categories": ["passt zur Regel", "verstößt gegen die Regel"],
-      "entries": [
-        { "text": "Die Zellwände sind mit Bleistift als klare Linien gezeichnet.", "target": 0, "feedback": "Klare Bleistiftlinien sind richtig." },
-        { "text": "Die Beschriftungen stehen rechts und sind mit dem Lineal verbunden.", "target": 0, "feedback": "So bleibt die Zeichnung übersichtlich." },
-        { "text": "Unter der Zeichnung steht: Zwiebelhaut, 100-fach.", "target": 0, "feedback": "Objekt und Vergrößerung gehören dazu." },
-        { "text": "Die Zellkerne sind mit Buntstift lila ausgemalt.", "target": 1, "feedback": "Farbe und Schatten lässt man weg." },
-        { "text": "Der Zellkern wurde dazugezeichnet, weil er im Buch zu sehen ist.", "target": 1, "feedback": "Gezeichnet wird nur, was man selbst sieht." },
-        { "text": "Die Zeichnung ist briefmarkengroß in der Ecke.", "target": 1, "feedback": "Zu klein: Einzelheiten sind nicht erkennbar." }
-      ],
-      "conclusion": "Eine gute biologische Zeichnung ist ehrlich, groß und übersichtlich beschriftet."
     },
     "tasks": {
       "1": {
@@ -391,8 +324,7 @@
           "Ich begründe, warum genaue Zeichnungen wichtig sind."
         ]
       }
-    },
-    "figures": ["praeparat-schritte", "zeichenregeln"]
+    }
   },
   {
     "id": "bg5-modelle",
@@ -405,27 +337,19 @@
       "Biologen verwenden Modelle, weil man vieles nicht direkt beobachten kann: Es ist zu klein, liegt im Körper verborgen oder läuft zu schnell ab. Jedes Modell hat aber Grenzen. Im Lungenmodell gibt es keine Lungenbläschen und kein Blut, und die Glasglocke bewegt sich nicht wie die Rippen. Deshalb vergleichst du ein Modell immer mit dem Original: Was stimmt überein, was ist anders? Wenn du selbst ein Modell baust, etwa ein Armmodell aus Pappe und Gummibändern, prüfst du genau diese Fragen."
     ],
     "takeaway": "Modelle vereinfachen: Sie zeigen Wesentliches und lassen anderes weg. Strukturmodelle zeigen den Bau, Funktionsmodelle die Arbeitsweise. Ein Modell vergleicht man immer mit dem Original, um seine Grenzen zu erkennen.",
-    "sourceIds": ["lehrplan", "kx-modell", "kx-lunge"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-modell",
+      "kx-lunge"
+    ],
     "quiz": {
       "question": "Wofür steht beim Lungenmodell die Gummihaut am Boden der Glasglocke?",
       "answer": "Für das Zwerchfell",
-      "wrong": ["Für die Lungenflügel", "Für die Luftröhre"],
-      "explanation": "Zieht man die Gummihaut nach unten, vergrößert sich der Raum wie beim Senken des Zwerchfells, und Luft strömt in die Ballons."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Modell und Original vergleichen",
-      "instruction": "Stimmt die Aussage über das Lungenmodell mit der echten Lunge überein?",
-      "categories": ["stimmt mit dem Original überein", "Grenze des Modells"],
-      "entries": [
-        { "text": "Wenn sich der Raum vergrößert, strömt Luft hinein.", "target": 0, "feedback": "Genau so funktioniert das Einatmen." },
-        { "text": "Es gibt zwei Lungenflügel, die über ein Rohr mit Luft versorgt werden.", "target": 0, "feedback": "Die Ballons hängen an einem Rohr wie die Lungenflügel an der Luftröhre." },
-        { "text": "Das Zwerchfell liegt unterhalb der Lunge.", "target": 0, "feedback": "Die Gummihaut liegt wie das Zwerchfell unten." },
-        { "text": "Die Ballons sind innen hohl und glatt.", "target": 1, "feedback": "Die echte Lunge besteht aus Millionen Lungenbläschen." },
-        { "text": "Im Modell fließt kein Blut.", "target": 1, "feedback": "Der Gasaustausch mit dem Blut fehlt im Modell." },
-        { "text": "Die Glasglocke ist starr.", "target": 1, "feedback": "Der echte Brustkorb hebt und senkt sich mit den Rippen." }
+      "wrong": [
+        "Für die Lungenflügel",
+        "Für die Luftröhre"
       ],
-      "conclusion": "Ein Modell ist nützlich, wenn man weiß, was es zeigt und was nicht."
+      "explanation": "Zieht man die Gummihaut nach unten, vergrößert sich der Raum wie beim Senken des Zwerchfells, und Luft strömt in die Ballons."
     },
     "tasks": {
       "1": {
@@ -454,8 +378,7 @@
           "Ich ziehe ein begründetes Fazit."
         ]
       }
-    },
-    "figures": ["modell-original", "struktur-funktion"]
+    }
   },
   {
     "id": "bg5-protokoll-diagramme",
@@ -468,7 +391,11 @@
       "Messwerte trägst du in eine Tabelle mit Spaltenüberschriften und Einheiten ein. Aus der Tabelle kannst du ein Diagramm zeichnen. Ein Säulendiagramm vergleicht einzelne Werte, zum Beispiel den Puls in Ruhe, beim Gehen und beim Rennen. Ein Liniendiagramm zeigt, wie sich ein Wert mit der Zeit verändert, etwa die Temperatur auf einer Wiese im Lauf eines Tages. Für Bau und Funktion eignen sich schematische Übersichtszeichnungen: Sie vereinfachen stark, etwa den Blutkreislauf als Kreis mit Herz, und machen so die Funktion deutlich. Der Wechsel zwischen Text, Tabelle, Diagramm und Zeichnung hilft, Ergebnisse zu erklären."
     ],
     "takeaway": "Protokoll: Titel, Aufbau und Durchführung, Beobachtung, Auswertung und Interpretation; Beobachtung und Deutung bleiben getrennt. Tabellen ordnen Messwerte mit Einheiten, Säulendiagramme vergleichen, Liniendiagramme zeigen Veränderungen, schematische Zeichnungen verdeutlichen Bau und Funktion.",
-    "sourceIds": ["lehrplan", "kx-experiment", "kx-naturwissenschaft"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-experiment",
+      "kx-naturwissenschaft"
+    ],
     "quiz": {
       "question": "Welcher Satz gehört ins Protokoll unter „Beobachtung“?",
       "answer": "Das Kalkwasser wird nach zehn Sekunden milchig trüb.",
@@ -477,21 +404,6 @@
         "Wir vermuten, dass wir Kohlenstoffdioxid ausatmen."
       ],
       "explanation": "Die Beobachtung beschreibt nur, was man sieht. Die Deutung gehört in die Auswertung, die Vermutung in die Hypothese."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wohin gehört der Satz?",
-      "instruction": "Ordne jeden Satz dem passenden Teil des Protokolls zu.",
-      "categories": ["Titel", "Aufbau und Durchführung", "Beobachtung", "Auswertung und Interpretation"],
-      "entries": [
-        { "text": "Enthält Ausatemluft Kohlenstoffdioxid?", "target": 0, "feedback": "Die Frage steht im Titel." },
-        { "text": "Wir blasen 20 Sekunden mit einem Strohhalm durch 50 mL Kalkwasser.", "target": 1, "feedback": "Das beschreibt die Durchführung." },
-        { "text": "Material: Becherglas, Strohhalm, Kalkwasser, Schutzbrille", "target": 1, "feedback": "Das Material gehört zum Aufbau." },
-        { "text": "Das Kalkwasser wird milchig trüb.", "target": 2, "feedback": "Eine reine Beobachtung." },
-        { "text": "Das Kalkwasser mit Raumluft bleibt fast klar.", "target": 2, "feedback": "Auch der Vergleich wird beobachtet." },
-        { "text": "Die Ausatemluft enthält mehr Kohlenstoffdioxid als Raumluft.", "target": 3, "feedback": "Das ist die Deutung der Beobachtung." }
-      ],
-      "conclusion": "Ein sauber gegliedertes Protokoll erlaubt es jedem, den Versuch zu wiederholen und die Folgerung zu prüfen."
     },
     "tasks": {
       "1": {
@@ -520,8 +432,7 @@
           "Ich begründe, warum der Verlauf in der Linie besser sichtbar ist."
         ]
       }
-    },
-    "figures": ["protokoll-aufbau", "tabelle-diagramm"]
+    }
   },
   {
     "id": "bg5-quellen-fachsprache",
@@ -534,7 +445,11 @@
       "Deine Antwort schreibst du in eigenen Worten und mit Fachbegriffen. Fachsprache macht Aussagen eindeutig: Statt „Die Pflanze trinkt“ sagst du „Die Wurzel nimmt Wasser auf“, statt „Blütenstaub“ sagst du „Pollen“. Wenn du argumentierst, etwa ob man im Fachraum essen darf, verbindest du eine Behauptung mit einer Begründung: „Im Fachraum isst man nicht, weil Chemikalien an die Hände gelangen können.“ Nenne am Ende, woher deine Information stammt."
     ],
     "takeaway": "Quellen gezielt auswerten: Frage klären, passende Stelle suchen, Quelle prüfen (wer, wann, für wen, Belege). Antworten in eigenen Worten mit Fachbegriffen formulieren und die Quelle angeben.",
-    "sourceIds": ["lehrplan", "kx-biologie", "kx-naturwissenschaft"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-biologie",
+      "kx-naturwissenschaft"
+    ],
     "quiz": {
       "question": "Welche Formulierung verwendet Fachsprache?",
       "answer": "Der Bizeps verkürzt sich und zieht den Unterarm nach oben.",
@@ -543,21 +458,6 @@
         "Im Arm macht irgendwas, dass er sich bewegt."
       ],
       "explanation": "Die Fachsprache nennt den Muskel genau und beschreibt richtig, dass Muskeln ziehen und nicht drücken."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Alltagssprache oder Fachsprache?",
-      "instruction": "Ordne jeden Satz zu.",
-      "categories": ["Alltagssprache", "Fachsprache"],
-      "entries": [
-        { "text": "Die Biene sammelt Blütenstaub.", "target": 0, "feedback": "Fachlich heißt es Pollen." },
-        { "text": "Das Herz pumpt die Luft durch den Körper.", "target": 0, "feedback": "Falsch und ungenau: Das Herz pumpt Blut." },
-        { "text": "Im Mikroskop ist alles viel größer.", "target": 0, "feedback": "Fachlich nennt man die Vergrößerung, etwa 100-fach." },
-        { "text": "Die Staubblätter bilden den Pollen.", "target": 1, "feedback": "Genaue Fachbegriffe." },
-        { "text": "Im Dünndarm gelangen Nährstoffe ins Blut.", "target": 1, "feedback": "Fachlich richtig formuliert." },
-        { "text": "Das Okular vergrößert 10-fach.", "target": 1, "feedback": "Eindeutige Angabe mit Fachbegriff." }
-      ],
-      "conclusion": "Fachsprache ist kein Selbstzweck: Sie verhindert Missverständnisse und macht Aussagen überprüfbar."
     },
     "tasks": {
       "1": {
@@ -586,8 +486,7 @@
           "Ich schlage eine geeignetere Quelle vor."
         ]
       }
-    },
-    "figures": ["quellencheck", "fachsprache"]
+    }
   },
   {
     "id": "bg5-wissen-wandelt-sich",
@@ -600,7 +499,13 @@
       "Auch über den Blutkreislauf dachte man lange anders. Der Arzt Galen meinte im 2. Jahrhundert, Blut werde ständig neu in der Leber gebildet und im Körper verbraucht. William Harvey zeigte 1628, dass das Herz dasselbe Blut immer wieder im Kreis pumpt. Und erst mit dem Mikroskop sah Robert Hooke 1665 in Kork kleine Kammern, die er Zellen nannte. Wenn du historische und moderne Quellen vergleichst, erkennst du: Altes Wissen wird verworfen oder verändert, wenn neue Erkenntnisse es widerlegen. Das ist keine Schwäche, sondern die Stärke der Naturwissenschaft."
     ],
     "takeaway": "Naturwissenschaftliches Wissen verändert sich: Neue Beobachtungen, Versuche und Geräte können alte Vorstellungen widerlegen oder verbessern, wie bei Redis Madenversuch, Harveys Blutkreislauf oder Hookes Zellen.",
-    "sourceIds": ["lehrplan", "wp-redi", "wp-spontanzeugung", "wp-harvey", "wp-hooke"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-redi",
+      "wp-spontanzeugung",
+      "wp-harvey",
+      "wp-hooke"
+    ],
     "quiz": {
       "question": "Was zeigte Redis Versuch mit den abgedeckten Gläsern?",
       "answer": "Maden entstehen aus Fliegeneiern, nicht von selbst aus Fleisch",
@@ -609,20 +514,6 @@
         "Fleisch verdirbt nur, wenn Luft daran kommt"
       ],
       "explanation": "Nur wo Fliegen ihre Eier ablegen konnten, entstanden Maden. Das widerlegte die Vorstellung der Urzeugung von Maden."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Wissen im Wandel",
-      "instruction": "Ordne die Stationen der Wissensgeschichte zeitlich.",
-      "categories": [],
-      "entries": [
-        { "text": "Galen: Blut entsteht ständig neu in der Leber.", "target": 0, "feedback": "Diese Vorstellung galt über tausend Jahre." },
-        { "text": "Harvey: Das Herz pumpt das Blut im Kreis.", "target": 1, "feedback": "1628 widerlegte Harvey Galens Vorstellung." },
-        { "text": "Hooke sieht im Mikroskop „Zellen“ im Kork.", "target": 2, "feedback": "1665: Ein neues Gerät ermöglicht neue Beobachtungen." },
-        { "text": "Redi zeigt: Maden schlüpfen aus Fliegeneiern.", "target": 3, "feedback": "1668: ein Versuch mit Kontrollansätzen." },
-        { "text": "Heute: Alle Lebewesen bestehen aus Zellen.", "target": 4, "feedback": "Aus Hookes Beobachtung wurde eine Grundlage der Biologie." }
-      ],
-      "conclusion": "Jede dieser Erkenntnisse beruhte auf Beobachtung und Versuch und ersetzte eine ältere Vorstellung."
     },
     "tasks": {
       "1": {
@@ -651,7 +542,6 @@
           "Ich erkläre, warum sich Wissen verändert."
         ]
       }
-    },
-    "figures": ["redi-versuch", "wissen-zeitleiste"]
+    }
   }
 ]

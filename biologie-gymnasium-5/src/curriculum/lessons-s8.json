@@ -10,7 +10,16 @@
       "Auf bayerischen Wiesen findest du zum Beispiel den Löwenzahn mit gelbem Körbchen und weißem Milchsaft im hohlen Stängel, die Wiesen-Margerite mit weißen Zungenblüten um eine gelbe Mitte, den Scharfen Hahnenfuß mit fünf glänzend gelben Kronblättern, den Rot-Klee mit rosaroten Köpfchen und dreizähligen Blättern, den Wiesen-Salbei mit blauvioletten Lippenblüten und den Spitzwegerich mit unscheinbaren Blütenähren. Sammle nur wenige Exemplare häufiger Arten, lass geschützte Pflanzen stehen und lerne die Namen: Wer Arten kennt, bemerkt auch, wenn sie verschwinden."
     ],
     "takeaway": "Ein dichotomer Bestimmungsschlüssel führt über Fragen mit je zwei Antworten zum Artnamen. Genaues Beobachten von Blüte, Stängel und Blättern ist die Voraussetzung. Artenkenntnis ist die Grundlage dafür, Lebewesen zu schützen.",
-    "sourceIds": ["lehrplan", "wp-bestimmungsschluessel", "kx-loewenzahn", "wp-wiesensalbei", "wp-wiesenklee", "wp-hahnenfuss", "wp-spitzwegerich", "wp-margerite"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-bestimmungsschluessel",
+      "kx-loewenzahn",
+      "wp-wiesensalbei",
+      "wp-wiesenklee",
+      "wp-hahnenfuss",
+      "wp-spitzwegerich",
+      "wp-margerite"
+    ],
     "quiz": {
       "question": "Wie ist ein dichotomer Bestimmungsschlüssel aufgebaut?",
       "answer": "Jede Frage hat zwei Antworten, die zur nächsten Frage oder zum Artnamen führen",
@@ -19,21 +28,6 @@
         "Jede Frage hat so viele Antworten, wie es Arten gibt"
       ],
       "explanation": "Dichotom heißt zweigeteilt: Man entscheidet sich bei jedem Schritt zwischen zwei Möglichkeiten."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welches Merkmal passt zu welcher Art?",
-      "instruction": "Ordne das Merkmal der Wiesenpflanze zu.",
-      "categories": ["Löwenzahn", "Wiesen-Salbei", "Rot-Klee", "Spitzwegerich"],
-      "entries": [
-        { "text": "weißer Milchsaft im hohlen Stängel", "target": 0, "feedback": "Typisch für den Löwenzahn." },
-        { "text": "gelbes Körbchen aus vielen Zungenblüten", "target": 0, "feedback": "Was wie eine Blüte aussieht, sind viele kleine Blüten." },
-        { "text": "vierkantiger Stängel und blauviolette Lippenblüten", "target": 1, "feedback": "Ein Lippenblütler." },
-        { "text": "dreizählige Blätter, oft mit hellem Fleck", "target": 2, "feedback": "Das Kleeblatt." },
-        { "text": "rosarote, kugelige Blütenköpfchen", "target": 2, "feedback": "Typisch für den Rot-Klee." },
-        { "text": "unscheinbare Blütenähren, schmale Blätter mit Längsnerven", "target": 3, "feedback": "Der Spitzwegerich wird vom Wind bestäubt." }
-      ],
-      "conclusion": "Wenige gut gewählte Merkmale reichen, um häufige Wiesenpflanzen sicher zu erkennen."
     },
     "tasks": {
       "1": {
@@ -62,9 +56,7 @@
           "Ich schlage vor, wie man den Fehler vermeidet."
         ]
       }
-    },
-    "figures": ["schluessel-baum"],
-    "lab": "key"
+    }
   },
   {
     "id": "bg5-lebensraum-wiese",
@@ -77,7 +69,12 @@
       "Bei einer Erkundung im Freiland untersuchst du die Umweltfaktoren: Du misst die Temperatur am Boden und in einem Meter Höhe, stellst einen Regenmesser auf, prüfst mit einer Spatenprobe, ob der Boden feucht oder trocken ist und welche Tiere darin leben, und schätzt, wie viel Licht die Pflanzen bekommen. Alle Werte trägst du mit Ort, Datum, Uhrzeit und Wetter in ein einfaches Protokoll ein. Vergleichst du zwei Stellen, etwa die offene Wiese und den Waldrand, erkennst du, wie Umweltfaktoren bestimmen, welche Pflanzen und Tiere wo leben. Die direkte Begegnung mit der Natur zeigt dir, wie schützenswert sie ist."
     ],
     "takeaway": "Ökosystem = Lebensraum (unbelebte Umweltfaktoren wie Licht, Temperatur, Niederschlag, Boden) + Lebensgemeinschaft (alle Lebewesen). Umweltfaktoren im Freiland messen und mit Ort, Datum und Uhrzeit in einem Protokoll festhalten.",
-    "sourceIds": ["lehrplan", "kx-wiese", "kx-oekosystem", "wp-gruenland"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-wiese",
+      "kx-oekosystem",
+      "wp-gruenland"
+    ],
     "quiz": {
       "question": "Was gehört zur Lebensgemeinschaft einer Wiese?",
       "answer": "Alle Lebewesen der Wiese, zum Beispiel Klee, Bienen und Regenwürmer",
@@ -86,21 +83,6 @@
         "Nur die Gräser, weil sie am häufigsten sind"
       ],
       "explanation": "Die Lebensgemeinschaft umfasst alle Lebewesen. Boden, Licht und Regen gehören zum Lebensraum."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Lebensraum oder Lebensgemeinschaft?",
-      "instruction": "Ordne jeden Bestandteil des Ökosystems Wiese zu.",
-      "categories": ["Lebensraum (unbelebt)", "Lebensgemeinschaft (belebt)"],
-      "entries": [
-        { "text": "Temperatur am Boden", "target": 0, "feedback": "Ein unbelebter Umweltfaktor." },
-        { "text": "Niederschlag", "target": 0, "feedback": "Regen gehört zu den unbelebten Faktoren." },
-        { "text": "feuchter, krümeliger Boden", "target": 0, "feedback": "Die Bodeneigenschaften gehören zum Lebensraum." },
-        { "text": "Wiesen-Salbei", "target": 1, "feedback": "Eine krautige Pflanze der Wiese." },
-        { "text": "Hummel", "target": 1, "feedback": "Ein Bestäuber der Wiesenblumen." },
-        { "text": "Regenwurm", "target": 1, "feedback": "Ein Bodenlebewesen." }
-      ],
-      "conclusion": "Erst Lebensraum und Lebensgemeinschaft zusammen ergeben das Ökosystem Wiese."
     },
     "tasks": {
       "1": {
@@ -129,8 +111,7 @@
           "Ich nenne eine Fehlerquelle und eine Verbesserung."
         ]
       }
-    },
-    "figures": ["wiese-lebensgemeinschaft", "umweltfaktoren-messen"]
+    }
   },
   {
     "id": "bg5-bewirtschaftung",
@@ -144,7 +125,14 @@
       "Extensiv bewirtschaftetes Grünland wird nur ein- bis zweimal im Jahr gemäht und wenig oder gar nicht gedüngt. Es liefert weniger Futter pro Fläche, dafür blühen dort viele verschiedene Pflanzen, die Insekten wie Wildbienen und Schmetterlingen Nahrung bieten, und davon leben wiederum Vögel. Solche Wiesen sind wichtig für die Biodiversität, die Vielfalt der Arten. Nachhaltige Entwicklung bedeutet, beide Seiten abzuwägen: Landwirte brauchen ein Einkommen, und gleichzeitig soll die Artenvielfalt für künftige Generationen erhalten bleiben. Förderprogramme bezahlen deshalb zum Beispiel einen späteren ersten Schnitt oder blühende Randstreifen."
     ],
     "takeaway": "Intensive Grünlandbewirtschaftung (häufig mähen, stark düngen) bringt viel Futter, aber wenige Arten. Extensive Bewirtschaftung (selten mähen, wenig düngen) bringt weniger Futter, aber hohe Artenvielfalt. Nachhaltige Bewirtschaftung wägt ökonomische und ökologische Ziele ab.",
-    "sourceIds": ["lehrplan", "wp-gruenland", "kx-artenvielfalt", "kx-landwirtschaft", "lfl-biodiversitaet", "lfl-gruenland"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-gruenland",
+      "kx-artenvielfalt",
+      "kx-landwirtschaft",
+      "lfl-biodiversitaet",
+      "lfl-gruenland"
+    ],
     "quiz": {
       "question": "Warum ist eine Wiese, die vier- bis fünfmal im Jahr gemäht wird, meist artenarm?",
       "answer": "Viele Wiesenblumen werden gemäht, bevor sie Samen bilden können",
@@ -153,21 +141,6 @@
         "Gemähte Wiesen bekommen kein Sonnenlicht mehr"
       ],
       "explanation": "Wer vor der Samenreife mäht, verhindert, dass sich Wiesenblumen vermehren. Schnell wachsende Gräser setzen sich durch."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Ökonomisch oder ökologisch?",
-      "instruction": "Ist das Argument eher ökonomisch (Ertrag, Einkommen) oder ökologisch (Natur, Artenvielfalt)?",
-      "categories": ["ökonomisches Argument", "ökologisches Argument"],
-      "entries": [
-        { "text": "Häufiges Mähen liefert mehr Futter für die Kühe.", "target": 0, "feedback": "Mehr Ertrag pro Fläche." },
-        { "text": "Mit eigenem Futter muss der Hof weniger Futter kaufen.", "target": 0, "feedback": "Es geht ums Geld." },
-        { "text": "Förderprogramme zahlen für einen späten ersten Schnitt.", "target": 0, "feedback": "Ein Ausgleich für den geringeren Ertrag." },
-        { "text": "Wildbienen finden auf Blumenwiesen Nahrung.", "target": 1, "feedback": "Ein Beitrag zur Artenvielfalt." },
-        { "text": "Wiesenbrütende Vögel brauchen ungemähte Flächen im Frühjahr.", "target": 1, "feedback": "Schutz von Tieren." },
-        { "text": "Weniger Dünger schont Boden und Gewässer.", "target": 1, "feedback": "Ein Umweltargument." }
-      ],
-      "conclusion": "Nachhaltige Lösungen berücksichtigen beide Seiten."
     },
     "tasks": {
       "1": {
@@ -196,8 +169,6 @@
           "Ich begründe ökologisch."
         ]
       }
-    },
-    "figures": ["intensiv-extensiv"],
-    "lab": "meadow"
+    }
   }
 ]

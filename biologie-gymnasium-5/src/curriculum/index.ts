@@ -11,19 +11,19 @@ import outline from "./outline.json";
 
 /** One file per station; the order of the files is the learning path. */
 export const LESSONS: Lesson[] = [
-  ...s1,
-  ...s2,
-  ...s3,
-  ...s4,
-  ...s5,
-  ...s6,
-  ...s7,
-  ...s8,
+	...s1,
+	...s2,
+	...s3,
+	...s4,
+	...s5,
+	...s6,
+	...s7,
+	...s8,
 ] as Lesson[];
 /** Every lesson belongs to the core path; the package has no optional extensions. */
 export const CORE_LESSONS = LESSONS;
+/** The title is the one of the curriculum; the short title names the place at the station. */
 export const STAGES: Stage[] = outline.stages;
 export const SOURCES: Source[] = outline.sources;
-export const CURRICULUM_URL = SOURCES[0].url;
 export const findLesson = (id: string) =>
-  LESSONS.find((lesson) => lesson.id === id);
+	LESSONS.find((lesson) => lesson.id === id);

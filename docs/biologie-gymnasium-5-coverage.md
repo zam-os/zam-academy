@@ -29,7 +29,18 @@ $ node scripts/check-curriculum.mjs
 Two curriculum details shaped the content:
 
 - One competence on the official page contains the editing marker `[/decision]` ("stellen einfache Präparate ohne Schnitte her [/decision]und färben diese ggf. an …"). It is copied verbatim so the verbatim check stays exact.
-- "vereinfachter weiblicher Zyklus (keine hormonelle Regulation)": the cycle lesson and model name no hormones; a test checks that Östrogen, Progesteron, Testosteron, Plazenta, Photosynthese, Xylem and Phloem appear nowhere in learner text.
+- "vereinfachter weiblicher Zyklus (keine hormonelle Regulation)": the cycle lesson and its picture name no hormones; a test checks that Östrogen, Progesteron, Testosteron, Plazenta, Photosynthese, Xylem and Phloem appear nowhere in learner text, the new short texts and tasks included.
+
+## Form of the lessons since version 0.1
+
+Version 0.1 (2026-12-25, rank 14 of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md)) changes how the lessons work, not what they teach:
+
+- Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) around a picture that reacts. The start page is a research station from the laboratory to the meadow, with a page in the field book for every finished lesson.
+- The key facts of a lesson stand in three short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. A word search compared all 88 cards with the shown text of their lesson: in two answers one word ("Beobachtungen", "ausgetauscht") stands only in the full text, no fact.
+- The old drawings, the 14 models and the single workshops became the reacting pictures and the 132 rounds. The flower diagram of the meadow sage was part of an old model and is gone; cherry and rapeseed stay.
+- Full texts, quick checks, writing tasks, models, key rules, lesson ids, links, cards and the mapping are unchanged. In `coverage.json` only `evidence` texts changed.
+- One source is replaced: `www.trau-dich.de` now says that the site no longer exists. The lesson "Mein Körper gehört mir" and `cell.json` cite the Hilfe-Telefon Sexueller Missbrauch instead (page fetched and title read on 2026-12-25). `cell.json` therefore has the version `2026.12.1`; its atoms and cards are unchanged.
+- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay.
 
 ## Neighbouring grades
 
@@ -40,7 +51,7 @@ Two curriculum details shaped the content:
 
 ## Sources
 
-Every link a lesson shows was fetched on 2026-11-14 with `curl -sL -A "Mozilla/5.0" <url>` and its real `<title>` read; pages that answered 404 (e.g. Klexikon "Rauchen", "Bestäubung", "Stärke", "Diagramm") were dropped. Labels use the real page title, including redirects (Klexikon "Lebewesen" → "Leben", "Raps" → "Kohl", "Hasel" → "Haselnuss"). The Nummer gegen Kummer number 116 111 was read on its site. Numbers taken from sources: hearing damage from about 85 dB and the 20–30/60/100 dB examples (Klexikon · Lärm), adults have "etwas über 200 Knochen" (Klexikon · Skelett), 60 minutes of daily activity on average (WHO fact sheet).
+Every link a lesson shows was fetched on 2026-11-14 (the Hilfe-Telefon on 2026-12-25) with `curl -sL -A "Mozilla/5.0" <url>` and its real `<title>` read; pages that answered 404 (e.g. Klexikon "Rauchen", "Bestäubung", "Stärke", "Diagramm") were dropped. Labels use the real page title, including redirects (Klexikon "Lebewesen" → "Leben", "Raps" → "Kohl", "Hasel" → "Haselnuss"). The Nummer gegen Kummer number 116 111 was read on its site. Numbers taken from sources: hearing damage from about 85 dB and the 20–30/60/100 dB examples (Klexikon · Lärm), adults have "etwas über 200 Knochen" (Klexikon · Skelett), 60 minutes of daily activity on average (WHO fact sheet).
 
 | Label | URL |
 | --- | --- |
@@ -119,7 +130,7 @@ Every link a lesson shows was fetched on 2026-11-14 with `curl -sL -A "Mozilla/5
 | Klexikon · Sexualität | https://klexikon.zum.de/wiki/Sexualit%C3%A4t |
 | Klexikon · Schwangerschaft | https://klexikon.zum.de/wiki/Schwangerschaft |
 | Loveline (BIÖG) · Liebe, Körper, Sexualität | https://www.loveline.de/ |
-| Trau dich! · Initiative zur Prävention sexuellen Kindesmissbrauchs | https://www.trau-dich.de/ |
+| Hilfe-Portal Sexueller Missbrauch · Hilfe-Telefon | https://www.hilfe-portal-missbrauch.de/hilfe-telefon |
 | Nummer gegen Kummer · Beratung für Kinder und Jugendliche | https://www.nummergegenkummer.de/ |
 | Klexikon · Blüte | https://klexikon.zum.de/wiki/Bl%C3%BCte |
 | Wikipedia · Blütendiagramm | https://de.wikipedia.org/wiki/Bl%C3%BCtendiagramm |
