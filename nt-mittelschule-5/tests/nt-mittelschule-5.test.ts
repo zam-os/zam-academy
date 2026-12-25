@@ -1,67 +1,31 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
 import replacesMapping from "../replaces-de-by.json";
 import outline from "../src/curriculum/outline.json";
-import { LESSONS, SOURCES, STAGES, findLesson } from "../src/curriculum";
-import { renderQuizFeedback, renderWorkshopFeedback } from "../src/feedback";
-import { FIGURES, renderFigure } from "../src/figures";
-import type { LabKind } from "../src/model/types";
+import { findLesson, LESSONS, SOURCES, STAGES } from "../src/curriculum";
+import mainSource from "../src/main.ts?raw";
+import { canAccept, canReview, esc } from "../src/practice";
 import {
-  STORAGE_KEY,
-  completion,
-  confirmWriting,
   freshProgress,
-  isComplete,
-  recordQuizAnswer,
-  recordWorkshopAnswer,
-  updateDraft,
+  loadProgress,
+  parseProgress,
+  saveProgress,
+  STORAGE_KEY,
+  writingKey,
 } from "../src/storage/progress";
 import {
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  initialOrder,
-  moveEntry,
-} from "../src/workshop";
-import {
-  ZAM_CELL_ID,
   lessonLink,
   parseTrainingDeepLink,
+  ZAM_ACADEMY_APP_URL,
+  ZAM_CELL_ID,
 } from "../src/zam/zam-link";
 import contract from "./fixtures/public-contract.json";
 
 const ULID_RE = /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/;
-const LAB_KINDS: readonly LabKind[] = [
-  "seasons",
-  "thermometer",
-  "eyeLens",
-  "torso",
-  "armLever",
-  "particles",
-];
-
-function learnerText(l: (typeof LESSONS)[number]): string {
-  const work = l.workshop;
-  const excerpt = work.sourceExcerpt
-    ? [
-        work.sourceExcerpt.title,
-        work.sourceExcerpt.author,
-        work.sourceExcerpt.date,
-        work.sourceExcerpt.audience,
-        work.sourceExcerpt.text,
-        work.sourceExcerpt.context,
-      ]
-    : [];
-  const table = work.dataTable
-    ? [
-        work.dataTable.title,
-        work.dataTable.unit,
-        work.dataTable.note,
-        ...work.dataTable.rows.map((r) => r.label),
-      ]
-    : [];
-  return [
+/** Everything a learner reads in a lesson, without ids and URLs. */
+const learnerText = (l: (typeof LESSONS)[number]) =>
+  [
     l.title,
     l.period,
     l.intro,
@@ -72,25 +36,13 @@ function learnerText(l: (typeof LESSONS)[number]): string {
     l.quiz.answer,
     ...l.quiz.wrong,
     l.quiz.explanation,
-    work.title,
-    work.instruction,
-    work.material ?? "",
-    work.materialLabel ?? "",
-    ...excerpt,
-    ...table,
-    ...work.categories,
-    ...work.entries.flatMap((e) => [e.text, e.feedback]),
-    work.conclusion,
-    l.tasks[1].prompt,
-    ...l.tasks[1].hints,
-    l.tasks[1].model,
-    ...l.tasks[1].criteria,
-    l.tasks[2].prompt,
-    ...l.tasks[2].hints,
-    l.tasks[2].model,
-    ...l.tasks[2].criteria,
+    ...Object.values(l.tasks).flatMap((t) => [
+      t.prompt,
+      t.model,
+      ...t.hints,
+      ...t.criteria,
+    ]),
   ].join("\n");
-}
 
 describe("nt-mittelschule-5 curriculum and content", () => {
   it("covers all 41 verbatim LehrplanPLUS rows across 32 lessons in 4 stages", () => {
@@ -140,7 +92,7 @@ describe("nt-mittelschule-5 curriculum and content", () => {
   });
 
   it.each(LESSONS)(
-    "provides explanation, check, figure/lab and two distinct tasks: $id",
+    "provides explanation, checks and two distinct tasks: $id",
     (l) => {
       expect(l.id).toMatch(/^nt5-[a-z0-9-]+$/);
       expect(l.paragraphs).toHaveLength(2);
@@ -152,9 +104,6 @@ describe("nt-mittelschule-5 curriculum and content", () => {
       for (const id of l.sourceIds) {
         expect(SOURCES.find((s) => s.id === id)?.url).toMatch(/^https:\/\//);
       }
-      expect(l.figures.length + (l.lab ? 1 : 0)).toBeGreaterThan(0);
-      for (const id of l.figures) expect(FIGURES[id]).toBeDefined();
-      if (l.lab) expect(LAB_KINDS).toContain(l.lab);
       expect("teacherVideo" in l).toBe(false);
       expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
       expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
@@ -172,52 +121,97 @@ describe("nt-mittelschule-5 curriculum and content", () => {
     expect(text).not.toMatch(/(?<![A-Za-z0-9ÄÖÜäöüß])-\d/);
     expect(text).not.toMatch(/\b(TODO|TBD|Lorem|undefined|NaN)\b/i);
   });
+
+  it("keeps the facts most likely to be mistyped", () => {
+    const all = LESSONS.map(learnerText).join("\n");
+    for (const fact of ["23,5°", "365 Tagen", "24 Stunden", "10 bis 15 %", "3,8 bis 5,7 kg"])
+      expect(all).toContain(fact);
+    // Corrected with the new form: the day in the Australian summer is long,
+    // but not 16 hours, and a lowered bottle is braked by the biceps.
+    expect(findLesson("nt5-jahreszeiten")!.tasks[2].model).not.toContain("16 Stunden");
+    expect(findLesson("nt5-gelenke-und-muskeln")!.tasks[1].model).toContain("bremst");
+    expect(all).not.toMatch(/interaktive[nm] Modell|Teilchenkästchen/);
+  });
+  it("says in the app that pictures are simplified and where the coastlines come from", () => {
+    expect(mainSource).toContain("vereinfachte Zeichnungen, nicht maßstabsgetreu");
+    expect(mainSource).toContain("Natural Earth (gemeinfrei)");
+  });
 });
 
-describe("figures, workshops and feedback", () => {
-  it("renders every registered figure cleanly and rejects unknown keys", () => {
-    expect(renderFigure("missing")).toBe("");
-    for (const id of Object.keys(FIGURES)) {
-      const html = renderFigure(id);
-      expect(html).toContain("<svg");
-      expect(html).toContain('role="img"');
-      expect(html).toContain("<figcaption>");
-      const match = html.match(/aria-label="([^"]+)"/);
-      expect(match?.[1].length ?? 0).toBeGreaterThanOrEqual(40);
-      expect(html).not.toMatch(/\b(NaN|undefined|Infinity)\b/);
-    }
+describe("own texts", () => {
+  it("can be compared only when there is a text and all criteria are checked", () => {
+    expect(canReview("   ")).toBe(false);
+    const text = "Ein ausführlicher eigener Gedankengang.";
+    expect(canAccept(text, [true, true, false])).toBe(false);
+    expect(canAccept(text, [true, true, true])).toBe(true);
   });
+});
 
-  it.each(LESSONS)("builds a solvable workshop for $id", (l) => {
-    const w = l.workshop;
-    expect(w.entries.length).toBeGreaterThanOrEqual(4);
-
-    if (w.kind === "timeline") {
-      expect(w.categories).toEqual([]);
-      const start = initialOrder(w, l.id);
-      expect(checkWorkshop(w, start).every(Boolean)).toBe(false);
-      const solved = w.entries.map((_, i) => i);
-      expect(checkWorkshop(w, solved).every(Boolean)).toBe(true);
-      const moved = moveEntry(solved, 0, 1);
-      expect(moved[0]).toBe(1);
-      expect(renderWorkshopFeedback(w, solved)).toContain(w.conclusion);
-    } else {
-      expect(w.categories.length).toBeGreaterThanOrEqual(2);
-      expect(new Set(w.entries.map((e) => e.target)).size).toBe(
-        w.categories.length,
-      );
-      const solved = w.entries.map((e) => e.target);
-      expect(checkWorkshop(w, solved).every(Boolean)).toBe(true);
-      expect(renderWorkshopFeedback(w, solved)).toContain(w.conclusion);
-    }
-
-    expect(renderQuizFeedback(l.quiz, 0)).toContain(l.quiz.explanation);
-    expect(renderQuizFeedback(l.quiz, 1)).not.toContain(l.quiz.explanation);
-    expect(canReviewDraft("")).toBe(false);
-    expect(canReviewDraft(l.tasks[1].model)).toBe(true);
+describe("offline progress and links", () => {
+  it("uses its own storage key on the shared Academy origin", () => {
+    expect(STORAGE_KEY).toBe("nt_ms5_academy_progress_v1");
+  });
+  it.each([null, "null", "[]", "42", "invalid json"])(
+    "recovers from invalid storage: %s",
+    (raw) => expect(parseProgress(raw)).toEqual(freshProgress()),
+  );
+  it("round trips independent drafts and filters malformed storage", () => {
+    const p = freshProgress(),
+      key = writingKey(p.activeLessonId, 1);
+    p.drafts[key] = "Eine begründete und selbst geschriebene Antwort.";
+    p.writingDone.push(key);
+    expect(parseProgress(JSON.stringify(p))).toEqual(p);
+    const parsed = parseProgress(
+      JSON.stringify({
+        activeLessonId: "bad",
+        quizDone: [p.activeLessonId, p.activeLessonId, "bad"],
+        writingDone: [key],
+        drafts: { [key]: "short", bad: "wrong" },
+      }),
+    );
+    expect(parsed.quizDone).toEqual([p.activeLessonId]);
+    expect(parsed.writingDone).toEqual([]);
+    expect(parsed.drafts).toEqual({ [key]: "short" });
     expect(
-      canAcceptSelfAssessment(l.tasks[1].model, [true, true, true]),
-    ).toBe(true);
+      parseProgress(JSON.stringify({ drafts: { [key]: "a".repeat(9000) } }))
+        .drafts[key],
+    ).toHaveLength(8000);
+  });
+  it("survives blocked storage and escapes entered text", () => {
+    vi.stubGlobal("localStorage", {
+      getItem() {
+        throw Error("blocked");
+      },
+      setItem() {
+        throw Error("blocked");
+      },
+    });
+    try {
+      expect(loadProgress()).toEqual(freshProgress());
+      expect(saveProgress(freshProgress(), freshProgress())).toBe(false);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+    expect(esc('<img src=x onerror="x">')).toBe(
+      "&lt;img src=x onerror=&quot;x&quot;&gt;",
+    );
+  });
+  it("resolves every cited lesson and rejects unsafe or invalid links", () => {
+    expect(ZAM_ACADEMY_APP_URL).toBe(
+      "https://academy.zam-os.org/nt-mittelschule-5/",
+    );
+    for (const l of LESSONS)
+      expect(parseTrainingDeepLink(`#lesson=${l.id}&level=2`)).toEqual({
+        lessonId: l.id,
+        level: 2,
+      });
+    expect(parseTrainingDeepLink("#lesson=%3Cscript%3E&level=3")).toEqual({});
+    expect(
+      parseTrainingDeepLink(
+        "#lesson=nt5-trennverfahren&level=2",
+        "?lesson=nt5-licht-und-schatten&level=1",
+      ),
+    ).toEqual({ lessonId: "nt5-trennverfahren", level: 2 });
   });
 });
 
@@ -305,31 +299,14 @@ describe("ZAM cell and public contract", () => {
     expect(totalPrereqs).toBeGreaterThanOrEqual(18);
   });
 
+  it("builds the deep link of every lesson", () => {
+    for (const l of LESSONS) expect(lessonLink(l.id)).toBe(`${ZAM_ACADEMY_APP_URL}#lesson=${l.id}`);
+  });
+
   it("keeps replaces-de-by.json proposal-only without active overrides", () => {
     expect(replacesMapping.status).toBe("proposal-only");
     expect(replacesMapping.approved).toBeNull();
     expect(replacesMapping.rows).toEqual([]);
     expect("retired_items" in cell).toBe(false);
-  });
-
-  it("builds lesson deep links and tracks completion progress", () => {
-    expect(STORAGE_KEY).toBe("nt_ms5_academy_progress_v1");
-    expect(lessonLink("nt5-forscherweg")).toBe(
-      "https://academy.zam-os.org/nt-mittelschule-5/#lesson=nt5-forscherweg",
-    );
-    expect(parseTrainingDeepLink("#lesson=nt5-forscherweg&level=2")).toEqual({
-      lessonId: "nt5-forscherweg",
-      level: 2,
-    });
-    const p = freshProgress();
-    const id = LESSONS[0].id;
-    recordQuizAnswer(p, id, true);
-    recordWorkshopAnswer(p, id, true);
-    updateDraft(p, id, 1, LESSONS[0].tasks[1].model);
-    expect(isComplete(p, id)).toBe(false);
-    expect(confirmWriting(p, id, 1, LESSONS[0].tasks[1].model)).toBe(true);
-    expect(isComplete(p, id)).toBe(true);
-    expect(completion(p).completed).toBe(1);
-    expect(completion(p).total).toBe(32);
   });
 });

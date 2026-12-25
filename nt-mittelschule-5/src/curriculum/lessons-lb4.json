@@ -3,14 +3,19 @@
     "id": "nt5-reinstoffe-stoffgemische",
     "lb": 4,
     "title": "Reinstoffe und Stoffgemische im Teilchenmodell",
-    "period": "NT5 LB 4 · Stoffe",
+    "period": "Stoffe",
     "intro": "Reiner Kristallzucker besteht überall aus demselben Stoff. Müsli, Limonade oder Sand am Fluss hingegen sind Stoffgemische – im Teilchenmodell sieht man diesen Unterschied sofort.",
     "paragraphs": [
       "Alles, woraus Gegenstände bestehen, nennt man einen Stoff. Besteht ein Stoff durch und durch nur aus einer einzigen Art von Teilchen, handelt es sich um einen Reinstoff – zum Beispiel reines Eisen, reiner Zucker oder destilliertes Wasser. Kommen mindestens zwei verschiedene Stoffe zusammen, ohne dass ein völlig neuer Stoff entsteht, spricht man von einem Stoffgemisch.",
       "Je nachdem, in welchem Zustand die vermischten Bestandteile vorliegen, erhalten Stoffgemische eigene Fachnamen: Ein fest-fest-Gemisch wie Sand und Eisenspäne heißt Gemenge. Schweben feine feste Teilchen in einer Flüssigkeit wie Kreide in Wasser, bildet sich eine Suspension. Löst sich ein Stoff unsichtbar in Wasser (zum Beispiel Salzwasser), entsteht eine klare Lösung. Tröpfchen einer Flüssigkeit in einer anderen, wie beim Schütteln von Öl und Wasser, nennt man Emulsion."
     ],
     "takeaway": "Im Teilchenmodell besteht ein Reinstoff aus nur einer einzigen Teilchensorte, ein Stoffgemisch aus mindestens zwei verschiedenen Teilchensorten (z. B. Gemenge, Suspension, Lösung oder Emulsion).",
-    "sourceIds": ["lehrplan", "kx-chemie", "kx-wasser", "kx-salz"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-chemie",
+      "kx-wasser",
+      "kx-salz"
+    ],
     "quiz": {
       "question": "Woran erkennst du im Teilchenmodell auf den ersten Blick eine Salzlösung im Vergleich zu destilliertem Wasser?",
       "answer": "In der Salzlösung liegen zwischen den Wasserteilchen zusätzlich gleichmäßig verteilte Salzteilchen einer zweiten Sorte.",
@@ -19,40 +24,6 @@
         "Im destillierten Wasser gibt es im Teilchenmodell gar keine Teilchen."
       ],
       "explanation": "Reines Wasser enthält nur Wasserteilchen (Reinstoff). Eine Lösung enthält zwei Teilchensorten, die gleichmäßig vermischt sind."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gemenge, Suspension, Lösung oder Emulsion?",
-      "instruction": "Ordne jedes Alltagsbeispiel dem passenden Stoffgemisch zu.",
-      "categories": [
-        "Gemenge (fest + fest)",
-        "Suspension (Feststoff schwebt in Flüssigkeit)",
-        "Lösung (gleichmäßig klar gelöst)",
-        "Emulsion (Flüssigkeitströpfchen in Flüssigkeit)"
-      ],
-      "entries": [
-        {
-          "text": "Salatdressing aus Essig und Öl nach kräftigem Schütteln",
-          "target": 3,
-          "feedback": "Richtig: Öl und Wasser bzw. Essig bilden feine Tröpfchen – eine Emulsion."
-        },
-        {
-          "text": "Ein Teelöffel Haushaltszucker rührt man in warmem Tee klar auf",
-          "target": 2,
-          "feedback": "Stimmt: Die Zuckerteilchen verteilen sich unsichtbar gleichmäßig in einer Lösung."
-        },
-        {
-          "text": "Trockener Vogelsand gemischt mit feinen Eisenspänen",
-          "target": 0,
-          "feedback": "Richtig: Zwei feste Stoffe nebeneinander ergeben ein Gemenge."
-        },
-        {
-          "text": "Aufgerührtes trübes Pfützenwasser voller Lehmteilchen",
-          "target": 1,
-          "feedback": "Genau: Feste Schwebeteilchen in einer Flüssigkeit nennt man Suspension."
-        }
-      ],
-      "conclusion": "Jedes Stoffgemisch verbindet zwei oder mehr Stoffe, behält aber deren ursprüngliche Teilchen bei."
     },
     "tasks": {
       "1": {
@@ -81,21 +52,25 @@
           "Die Begründung unterscheidet gelöste von ungelösten Feststoffteilchen."
         ]
       }
-    },
-    "figures": ["reinstoff-gemische"]
+    }
   },
   {
     "id": "nt5-aggregatzustaende",
     "lb": 4,
     "title": "Fest, flüssig und gasförmig im Teilchenmodell",
-    "period": "NT5 LB 4 · Aggregatzustände",
+    "period": "Aggregatzustände",
     "intro": "Bei 20 °C Zimmertemperatur ist Eisen fest, Wasser flüssig und Luft gasförmig. Warum lassen sich feste Steine nicht zusammendrücken, Gase in einer Spritze aber leicht?",
     "paragraphs": [
       "Stoffe begegnen uns bei Zimmertemperatur in drei Aggregatzuständen: fest, flüssig und gasförmig. Feste Stoffe wie Eisen oder Zucker besitzen eine eigene Form und ein festes Volumen. Flüssigkeiten wie Wasser oder Öl haben zwar ein festes Volumen, passen ihre Form aber jedem Gefäß an. Gase wie Luft oder Sauerstoff besitzen weder eine eigene Form noch ein festes Volumen – sie breiten sich im ganzen Raum aus.",
       "Das Teilchenmodell erklärt diese Unterschiede anschaulich: In einem festen Stoff sitzen die Teilchen eng und ordentlich auf festen Plätzen und wackeln dort nur leicht. In einer Flüssigkeit sind die Abstände noch gering, aber die Teilchen können aneinander vorbeigleiten. In einem Gas haben die Teilchen sehr große Abstände und fliegen schnell durcheinander – genau deshalb lässt sich Luft in einer verschlossenen Luftpumpe stark zusammendrücken."
     ],
     "takeaway": "Im Teilchenmodell liegen Teilchen im festen Zustand geordnet und eng zusammen, im flüssigen Zustand beweglich und eng, und im gasförmigen Zustand mit großem Abstand frei beweglich.",
-    "sourceIds": ["lehrplan", "wp-aggregat", "kx-fluessigkeit", "kx-gas"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-aggregat",
+      "kx-fluessigkeit",
+      "kx-gas"
+    ],
     "quiz": {
       "question": "Warum lässt sich eine mit Luft gefüllte, zugehaltene Kunststoffspritze leicht eindrücken, eine bis oben mit Wasser gefüllte Spritze aber nicht?",
       "answer": "Zwischen Gasteilchen gibt es große leere Abstände, die sich verkleinern lassen; Wasserteilchen berühren sich schon fast.",
@@ -104,35 +79,6 @@
         "Weil die Luft beim Drücken durch die Kunststoffwand verschwindet."
       ],
       "explanation": "Im Gaszustand liegen weite Zwischenräume zwischen den Teilchen. Flüssige Teilchen sitzen bereits so dicht zusammen, dass man sie praktisch nicht näher zusammenschieben kann."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Eigenschaften dem Aggregatzustand zuordnen",
-      "instruction": "Ordne jede Eigenschaft und Beobachtung bei Zimmertemperatur dem passenden Aggregatzustand zu.",
-      "categories": ["Fest", "Flüssig", "Gasförmig"],
-      "entries": [
-        {
-          "text": "Eisenwürfel: behält auf jedem Tisch seine feste Quaderform",
-          "target": 0,
-          "feedback": "Richtig: Feste Stoffe halten durch feste Teilchenplätze ihre Form."
-        },
-        {
-          "text": "Speiseöl fließt aus der Flasche genau in die runde Pfanne",
-          "target": 1,
-          "feedback": "Stimmt: Flüssigkeiten passen ihre Form dem Gefäß an."
-        },
-        {
-          "text": "Sauerstoff verteilt sich gleichmäßig bis in die letzte Zimmerecke",
-          "target": 2,
-          "feedback": "Richtig: Gase haben große Teilchenabstände und füllen jeden Raum."
-        },
-        {
-          "text": "Die Teilchen sitzen geordnet nebeneinander und zittern nur auf der Stelle",
-          "target": 0,
-          "feedback": "Genau: Das beschreibt den festen Zustand im Teilchenmodell."
-        }
-      ],
-      "conclusion": "Ordnung, Abstand und Beweglichkeit der Teilchen erklären Form und Verhalten bei Zimmertemperatur."
     },
     "tasks": {
       "1": {
@@ -162,22 +108,25 @@
         ]
       }
     },
-    "figures": ["aggregat-alltag"],
-    "lab": "particles",
     "review": "Wiederholung aus HSU 3/4"
   },
   {
     "id": "nt5-stoffeigenschaften-steckbrief",
     "lb": 4,
     "title": "Stoffeigenschaften untersuchen und Steckbriefe anlegen",
-    "period": "NT5 LB 4 · Kenneigenschaften",
+    "period": "Kenneigenschaften",
     "intro": "Zucker, Salz, Kreide oder Mehl sehen auf den ersten Blick alle weiß aus. Erst ein geordneter Vergleich typischer Eigenschaften verrät eindeutig, welcher Stoff vor dir liegt.",
     "paragraphs": [
       "Um Stoffe sicher zu bestimmen und voneinander zu unterscheiden, prüft man gezielt ihre Kenneigenschaften. Zu den wichtigsten Prüfmerkmalen fester Reinstoffe in Klasse 5 gehören das Aussehen (Farbe, Glanz, Kristall- oder Faserform), die Wasserlöslichkeit, magnetische Eigenschaften, die Brennbarkeit sowie die elektrische Leitfähigkeit.",
       "Alle Ergebnisse trägt man übersichtlich in einen Stoffsteckbrief ein. So erkennst du an drei typischen Schulbeispielen sofort die Unterschiede: Zucker bildet weiße Kristalle, löst sich gut in Wasser, wird von keinem Magneten angezogen und schmilzt bzw. karamellisiert beim Erhitzen. Papier besteht aus hellen Fasern, löst sich nicht in Wasser, ist nicht magnetisch und brennt sehr leicht. Eisen glänzt metallisch grau, ist unlöslich in Wasser, leitet elektrischen Strom gut und wird stark vom Magneten angezogen."
     ],
     "takeaway": "Typische Kenneigenschaften wie Aussehen, Wasserlöslichkeit, Magnetisierbarkeit, Brennbarkeit und elektrische Leitfähigkeit machen jeden Reinstoff im Stoffsteckbrief eindeutig erkennbar.",
-    "sourceIds": ["lehrplan", "kx-zucker", "kx-papier", "kx-eisen"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-zucker",
+      "kx-papier",
+      "kx-eisen"
+    ],
     "quiz": {
       "question": "Du hast zwei feine graue Metallpulver vor dir: eines aus reinem Eisen, das andere aus Aluminium. Welche Kenneigenschaft unterscheidet beide sofort ohne Feuer?",
       "answer": "Eisen wird von einem Magneten stark angezogen, Aluminium hingegen nicht.",
@@ -186,35 +135,6 @@
         "Nur Papier und Zucker können Strom leiten, Metalle niemals."
       ],
       "explanation": "Sowohl Eisen als auch Aluminium sind grau und leiten Strom. Ein einfacher Magnet zieht aber Eisen an und lässt Aluminium liegen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Stoffsteckbriefe vervollständigen",
-      "instruction": "Ordne jede geprüfte Stoffeigenschaft dem passenden Stoff aus Eisen, Zucker oder Papier zu.",
-      "categories": ["Eisen", "Zucker", "Papier"],
-      "entries": [
-        {
-          "text": "Löst sich als klare Flüssigkeit in Wasser auf und schmeckt süß (im Alltag)",
-          "target": 1,
-          "feedback": "Richtig: Wasserlöslichkeit und Kristallform kennzeichnen Zucker."
-        },
-        {
-          "text": "Leitet elektrischen Strom und haftet am Hufeisenmagneten",
-          "target": 0,
-          "feedback": "Stimmt: Magnetisierbarkeit und Leitfähigkeit gehören typisch zu Eisen."
-        },
-        {
-          "text": "Besteht aus Fasern, entzündet sich an einer Kerzenflamme rasch und wird nicht magnetisch angezogen",
-          "target": 2,
-          "feedback": "Richtig: Faserstruktur und leichte Brennbarkeit kennzeichnen Papier."
-        },
-        {
-          "text": "Schmilzt beim vorsichtigen Erhitzen braun zu Karamell",
-          "target": 1,
-          "feedback": "Genau: Dieses Verhalten beim Erhitzen gehört zum Zuckersteckbrief."
-        }
-      ],
-      "conclusion": "Ein sauberer Stoffsteckbrief fasst mehrere geprüfte Kenneigenschaften statt nur der Farbe zusammen."
     },
     "tasks": {
       "1": {
@@ -243,21 +163,25 @@
           "Zucker und Salz werden über eine fachgerechte Eigenschaft (Erhitzen) sicher unterschieden."
         ]
       }
-    },
-    "figures": ["stoff-steckbrief"]
+    }
   },
   {
     "id": "nt5-trennverfahren",
     "lb": 4,
     "title": "Stoffgemische im Experiment trennen",
-    "period": "NT5 LB 4 · Trennverfahren",
+    "period": "Trennverfahren",
     "intro": "Wie holt man aus trübem Schlammwasser wieder klares Wasser und aus Meerwasser reines Salz? Jedes Trennverfahren nutzt geschickt aus, worin sich die Stoffe unterscheiden.",
     "paragraphs": [
       "Stoffgemische lassen sich trennen, wenn die beteiligten Stoffe eine unterschiedliche Eigenschaft besitzen. Bei einem Gemenge unterschiedlich großer Körner (wie Kies und feiner Sand) genügt oft das Sieben nach der Teilchengröße. Wenn ungelöste Feststoffkörnchen in Wasser schweben oder zu Boden sinken, hält das feinporige Filterpapier im Trichter die festen Körner als Rückstand zurück, während die klare Flüssigkeit als Filtrat durchläuft – das nennt man Filtrieren.",
       "Ist ein Stoff wie Kochsalz vollständig im Wasser gelöst, gehen seine winzigen Teilchen sogar mit durch das Filterpapier. Hier hilft das Verdampfen (Eindampfen): Erwärmt man die Salzlösung, geht das Wasser als Wasserdampf in die Luft über und reines weißes Salz bleibt in der Schale zurück. Genau dasselbe Prinzip nutzen im Alltag die Kaffeefiltermaschine (Filtrieren von Kaffeesatz) oder Salzgärten am Meer bei der Salzgewinnung unter der Sonne."
     ],
     "takeaway": "Trennverfahren nutzen gezielt unterschiedliche Stoffeigenschaften: Sieben und Filtrieren trennen nach Teilchengröße, Verdampfen gewinnt gelöste Feststoffe aus einer Lösung zurück.",
-    "sourceIds": ["lehrplan", "wp-trennen", "kx-salz", "kx-experiment"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-trennen",
+      "kx-salz",
+      "kx-experiment"
+    ],
     "quiz": {
       "question": "Du filterst trübes Wasser aus Sand und gelöstem Kochsalz durch ein Filterpapier. Was findest du danach im aufgefangenen klaren Filtrat?",
       "answer": "Wasser und das weiterhin gelöste Kochsalz; nur der Sand bleibt im Filterpapier zurück.",
@@ -266,35 +190,6 @@
         "Sowohl der Sand als auch das Wasser laufen komplett ungetrennt durch."
       ],
       "explanation": "Die Poren des Filterpapiers sind groß genug für Wasser- und winzige gelöste Salzteilchen. Nur der gröbere Sand wird als Rückstand gestoppt."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ein Sand-Salz-Gemisch vollständig trennen",
-      "instruction": "Ordne die Arbeitsschritte von oben nach unten so, dass aus einem trockenen Gemisch aus Sand und Kochsalz am Ende sowohl trockener Sand als auch reines Salz getrennt vorliegen.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Das Sand-Salz-Gemisch mit Wasser im Becherglas kräftig umrühren",
-          "target": 0,
-          "feedback": "Zuerst löst sich nur das Salz im Wasser, während der Sand ungelöst bleibt."
-        },
-        {
-          "text": "Die trübe Mischung durch ein Filterpapier in einen Trichter gießen",
-          "target": 1,
-          "feedback": "Beim Filtrieren bleibt der Sand als Rückstand im Filterpapier."
-        },
-        {
-          "text": "Die klare Salzlösung in einer Abdampfschale vorsichtig erwärmen",
-          "target": 2,
-          "feedback": "Durch Erwärmen verdampft das Wasser allmählich."
-        },
-        {
-          "text": "Den trockenen Sand aus dem Filter und das weiße Salz aus der Schale sichern",
-          "target": 3,
-          "feedback": "Zum Schluss liegen beide Reinstoffe sauber getrennt vor."
-        }
-      ],
-      "conclusion": "Mehrere Trennverfahren hintereinander lösen auch knifflige Stoffgemische Schritt für Schritt auf."
     },
     "tasks": {
       "1": {
@@ -323,21 +218,25 @@
           "Die Sonne als Energiequelle (Strahlungsenergie → Wärme) in den Salzgärten wird benannt."
         ]
       }
-    },
-    "figures": ["trennverfahren-labor"]
+    }
   },
   {
     "id": "nt5-muell-und-recycling",
     "lb": 4,
     "title": "Müll als Stoffgemisch trennen und Wertstoffe gewinnen",
-    "period": "NT5 LB 4 · Müll & Recycling",
+    "period": "Müll & Recycling",
     "intro": "Was in den gelben Sack oder in die Restmülltonne wandert, ist ein buntes Stoffgemisch. Moderne Sortieranlagen trennen Kunststoffe, Papier und Metalle mit genau den Eigenschaften, die du aus dem Unterricht kennst.",
     "paragraphs": [
       "Haushaltsabfall ist kein nutzloser Haufen, sondern ein wertvolles Stoffgemisch aus Kunststoffen, Papier, Glas, Eisen, Aluminium und Bioabfällen. Damit aus alten Dosen oder Flaschen wieder neue Produkte entstehen können, muss der Müll möglichst sortenrein in seine Einzelstoffe zerlegt werden – das nennt man Wiederverwertung oder Recycling.",
       "Sortieranlagen nutzen mehrere technische Trennverfahren nacheinander: Große oder störende Teile wie Kartons werden beim Auslesen von Hand oder mit optischen Sensoren aussortiert. Unter einem starken Magnetband – beim Magnettrennen – werden magnetische Weißblechdosen und Eisenteile nach oben aus dem Müllstrom herausgezogen. Beim Windsichten bläst ein gezielter Luftstrom leichte Kunststofffolien fort, während schwere Glas- und Metallstücke nach unten fallen. Je sauberer wir schon zu Hause vorab trennen, desto mehr Wertstoffe lassen sich retten."
     ],
     "takeaway": "Müll ist ein Stoffgemisch; Verfahren wie Auslesen, Magnettrennen und Windsichten isolieren daraus sortenreine Wertstoffe für das Recycling.",
-    "sourceIds": ["lehrplan", "kx-abfall", "kx-recycling", "uba-abfall"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-abfall",
+      "kx-recycling",
+      "uba-abfall"
+    ],
     "quiz": {
       "question": "Mit welchem technischen Trennverfahren holt eine Sortieranlage blitzschnell Stahl- und Eisenteile aus dem laufenden Abfallband?",
       "answer": "Durch Magnettrennen mithilfe eines kräftigen Magneten über dem Förderband.",
@@ -346,35 +245,6 @@
         "Indem man das gesamte Abfallband in ein Filterpapier kippt."
       ],
       "explanation": "Eisen ist magnetisierbar. Ein Überbandmagnet zieht Eisenschrott und Weißblechdosen direkt nach oben aus dem Gemisch."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Trennverfahren in der Sortieranlage anwenden",
-      "instruction": "Ordne jede Aufgabe auf dem Recyclinghof dem passenden Trennverfahren zu.",
-      "categories": ["Auslesen", "Magnettrennen", "Windsichten", "Sieben"],
-      "entries": [
-        {
-          "text": "Weißblech-Konservendosen aus dem Verpackungsmüll ziehen",
-          "target": 1,
-          "feedback": "Richtig: Weißblech enthält Eisen und haftet sofort am Überbandmagneten."
-        },
-        {
-          "text": "Federleichte Plastiktüten durch einen kräftigen Luftstrom von schweren Glasresten trennen",
-          "target": 2,
-          "feedback": "Stimmt: Windsichten nutzt Unterschiede im Gewicht bzw. Luftwiderstand."
-        },
-        {
-          "text": "Große Sperrholzteile oder Störstoffe direkt vom Band herunternehmen",
-          "target": 0,
-          "feedback": "Richtig: Grobe Einzelstücke trennt man durch Auslesen."
-        },
-        {
-          "text": "Sehr kleine Sand- und Krümelreste durch ein Gitter von größeren Teilen abfallen lassen",
-          "target": 3,
-          "feedback": "Genau: Trommelsiebe trennen Müll nach der Teilchengröße."
-        }
-      ],
-      "conclusion": "Technisches Recycling nutzt exakt dieselben Kenneigenschaften der Stoffe wie im Laborversuch."
     },
     "tasks": {
       "1": {
@@ -403,7 +273,6 @@
           "Die Rolle sorgfältiger Haushaltstrennung vor der Maschine wird begründet."
         ]
       }
-    },
-    "figures": ["wertstoff-sortierung"]
+    }
   }
 ]
