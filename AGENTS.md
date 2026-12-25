@@ -363,9 +363,11 @@ Learners have review histories on them.
   type. A new package starts at `0.0`. Every merged change to a package folder
   raises the minor number once:
   `node scripts/package-version.mjs bump <app>` sets all three places, and the
-  `changes` job of CI fails when a changed package kept its version. Only
-  Thomas raises the major number (hard rule 9). The package version is not the
-  cell `version` in `cell.json`, which ZAM reads.
+  `changes` job of CI fails when a changed package kept its version. A change
+  to nothing but the package's `package-lock.json` keeps the version (Thomas's
+  decision of 2026-12-25). Only Thomas raises the major number (hard rule 9).
+  The package version is not the cell `version` in `cell.json`, which ZAM
+  reads.
 - There is no `preview` status any more (Thomas's decision of 2026-11-17):
   every published package is `ready`, and version 0 says that teacher review
   is open.

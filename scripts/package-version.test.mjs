@@ -113,6 +113,24 @@ test("a changed package must raise its version; bump sets all three places", () 
     assert.equal(badgeIn(readFileSync(join(dir, "a/index.html"), "utf8")), versionBadge("0.1"));
   }));
 
+test("a change to nothing but the package's lock file keeps the version", () =>
+  withRepo(({ dir, git, write, base }) => {
+    write("a/package-lock.json", '{ "lockfileVersion": 3 }\n');
+    commit(git);
+    assert.deepEqual(versionProblems(base, dir), []);
+    const next = git("rev-parse", "HEAD");
+    // Any other file still needs a new version, with or without the lock file.
+    write("a/package-lock.json", '{ "lockfileVersion": 3, "packages": {} }\n');
+    write("a/package.json", '{ "private": true }\n');
+    commit(git);
+    assert.match(versionProblems(next, dir).join(), /a: changed, but its version stays 0\.0/);
+    // Only the package's own lock file counts, not one deeper in the folder.
+    const last = git("rev-parse", "HEAD");
+    write("a/tests/package-lock.json", "{}\n");
+    commit(git);
+    assert.match(versionProblems(last, dir).join(), /a: changed, but its version stays 0\.0/);
+  }));
+
 test("a refused bump changes no file", () =>
   withRepo(({ dir, git }) => {
     const files = ["a/publication.json", "a/index.html", "academy.json"];
