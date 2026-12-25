@@ -14,9 +14,6 @@
       "lehrplan",
       "kx-sonnensystem"
     ],
-    "figures": [
-      "sonnensystem"
-    ],
     "quiz": {
       "question": "Der wievielte Planet von der Sonne aus ist die Erde?",
       "answer": "der dritte",
@@ -25,55 +22,6 @@
         "der fünfte"
       ],
       "explanation": "Vor der Erde liegen nur Merkur und Venus. Danach folgen Mars und die vier großen äußeren Planeten."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Die Planeten ordnen",
-      "instruction": "Bringe die Planeten mit den Pfeilen in die richtige Reihenfolge: der Sonne am nächsten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Merkur",
-          "target": 0,
-          "feedback": "Merkur ist der kleinste Planet und der Sonne am nächsten."
-        },
-        {
-          "text": "Venus",
-          "target": 1,
-          "feedback": "Venus ist von der Erde aus oft als heller Abendstern zu sehen."
-        },
-        {
-          "text": "Erde",
-          "target": 2,
-          "feedback": "Die Erde ist der dritte Planet und der einzige, auf dem wir Leben kennen."
-        },
-        {
-          "text": "Mars",
-          "target": 3,
-          "feedback": "Mars heißt wegen seiner Farbe auch der rote Planet."
-        },
-        {
-          "text": "Jupiter",
-          "target": 4,
-          "feedback": "Jupiter ist der größte Planet und der erste der Gasplaneten."
-        },
-        {
-          "text": "Saturn",
-          "target": 5,
-          "feedback": "Saturn ist an seinen Ringen gut zu erkennen."
-        },
-        {
-          "text": "Uranus",
-          "target": 6,
-          "feedback": "Uranus ist ein kalter Gasplanet weit draußen."
-        },
-        {
-          "text": "Neptun",
-          "target": 7,
-          "feedback": "Neptun ist der äußerste der acht Planeten."
-        }
-      ],
-      "conclusion": "Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel: Die Anfangsbuchstaben ergeben die Reihenfolge der acht Planeten."
     },
     "tasks": {
       "1": {
@@ -120,9 +68,6 @@
       "kx-erde",
       "kx-sonnensystem"
     ],
-    "figures": [
-      "erde-entstehung"
-    ],
     "quiz": {
       "question": "Warum gibt es auf der Erde flüssiges Wasser?",
       "answer": "Weil sie den richtigen Abstand zur Sonne hat.",
@@ -131,40 +76,6 @@
         "Weil sie sich nicht um die Sonne dreht."
       ],
       "explanation": "Näher an der Sonne wäre es zu heiß, weiter weg zu kalt. Nur im passenden Abstand bleibt Wasser flüssig."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Die Entstehung ordnen",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: das Früheste nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Eine Wolke aus Gas und Staub zieht sich zusammen.",
-          "target": 0,
-          "feedback": "Aus dieser Wolke entstanden die Sonne und alle Planeten."
-        },
-        {
-          "text": "Die junge Erde ist eine glühend heiße Kugel.",
-          "target": 1,
-          "feedback": "Die Brocken prallten zusammen und erhitzten die Erde stark."
-        },
-        {
-          "text": "Eine feste Kruste mit vielen Vulkanen bildet sich.",
-          "target": 2,
-          "feedback": "Erst als die Erde abkühlte, wurde ihre Oberfläche fest."
-        },
-        {
-          "text": "Regen füllt über lange Zeit die Ozeane.",
-          "target": 3,
-          "feedback": "Der Wasserdampf kühlte ab und fiel als Regen."
-        },
-        {
-          "text": "Im Wasser entstehen die ersten Lebewesen.",
-          "target": 4,
-          "feedback": "Leben braucht flüssiges Wasser, deshalb begann es im Meer."
-        }
-      ],
-      "conclusion": "Erst die Abkühlung und das flüssige Wasser machten die Erde zu einem Planeten, auf dem Leben entstehen konnte."
     },
     "tasks": {
       "1": {
@@ -212,9 +123,6 @@
       "kx-meer",
       "natural-earth"
     ],
-    "figures": [
-      "kontinente"
-    ],
     "quiz": {
       "question": "Welcher Ozean liegt zwischen Europa und Afrika auf der einen und Amerika auf der anderen Seite?",
       "answer": "der Atlantische Ozean",
@@ -223,58 +131,6 @@
         "der Indische Ozean"
       ],
       "explanation": "Der Atlantik trennt Europa und Afrika von Nord- und Südamerika. Der Pazifik liegt auf der anderen Seite Amerikas."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Kontinente auf der Karte finden",
-      "instruction": "Schau dir die Weltkarte an. Wähle zu jeder Nummer den passenden Kontinent und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Afrika",
-        "Antarktis",
-        "Asien",
-        "Australien und Ozeanien",
-        "Europa",
-        "Nordamerika",
-        "Südamerika"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1",
-          "target": 6,
-          "feedback": "Südamerika liegt südlich des Äquators zwischen Pazifik und Atlantik."
-        },
-        {
-          "text": "Nummer 2",
-          "target": 0,
-          "feedback": "Afrika liegt auf beiden Seiten des Äquators."
-        },
-        {
-          "text": "Nummer 3",
-          "target": 2,
-          "feedback": "Asien ist der größte Kontinent."
-        },
-        {
-          "text": "Nummer 4",
-          "target": 4,
-          "feedback": "Europa liegt nördlich von Afrika und westlich von Asien."
-        },
-        {
-          "text": "Nummer 5",
-          "target": 3,
-          "feedback": "Australien liegt zwischen Indischem und Pazifischem Ozean."
-        },
-        {
-          "text": "Nummer 6",
-          "target": 5,
-          "feedback": "Nordamerika liegt nördlich des Äquators zwischen Pazifik und Atlantik."
-        },
-        {
-          "text": "Nummer 7",
-          "target": 1,
-          "feedback": "Die Antarktis liegt am Südpol und ist fast ganz vereist."
-        }
-      ],
-      "conclusion": "Mit dem Äquator und den Ozeanen als Hilfe findest du alle sieben Kontinente auf jeder Weltkarte."
     },
     "tasks": {
       "1": {
@@ -321,9 +177,6 @@
       "kx-globus",
       "kx-landkarte"
     ],
-    "figures": [
-      "globus-karte"
-    ],
     "quiz": {
       "question": "Was teilt die Erde in eine Nordhalbkugel und eine Südhalbkugel?",
       "answer": "der Äquator",
@@ -332,44 +185,6 @@
         "die Grenze zwischen Europa und Asien"
       ],
       "explanation": "Der Äquator läuft um die Mitte der Erde. Der Nullmeridian teilt sie dagegen in eine West- und eine Osthälfte."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Globus oder Karte?",
-      "instruction": "Ordne jede Aussage zu: Trifft sie auf den Globus, auf die Karte oder auf beide zu? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "Globus",
-        "Karte",
-        "beide"
-      ],
-      "entries": [
-        {
-          "text": "zeigt die Erde als Kugel ohne Verzerrung",
-          "target": 0,
-          "feedback": "Nur das Kugelmodell zeigt Formen und Größen richtig."
-        },
-        {
-          "text": "passt gefaltet in die Hosentasche",
-          "target": 1,
-          "feedback": "Eine Karte ist flach und lässt sich falten."
-        },
-        {
-          "text": "kann einen kleinen Ort mit Straßen genau zeigen",
-          "target": 1,
-          "feedback": "Karten können einen kleinen Ausschnitt groß darstellen."
-        },
-        {
-          "text": "zeigt den Äquator",
-          "target": 2,
-          "feedback": "Der Äquator ist auf dem Globus und auf Weltkarten eingezeichnet."
-        },
-        {
-          "text": "lässt die Antarktis viel zu groß erscheinen",
-          "target": 1,
-          "feedback": "Viele Weltkarten verzerren die Gebiete an den Polen."
-        }
-      ],
-      "conclusion": "Jedes Hilfsmittel hat Stärken: der Globus für den Überblick ohne Verzerrung, die Karte für Einzelheiten und unterwegs."
     },
     "tasks": {
       "1": {
@@ -416,9 +231,6 @@
       "kx-klima",
       "natural-earth"
     ],
-    "figures": [
-      "klimazonen"
-    ],
     "quiz": {
       "question": "In welcher Klimazone liegt Deutschland?",
       "answer": "in der gemäßigten Zone",
@@ -427,40 +239,6 @@
         "in der polaren Zone"
       ],
       "explanation": "Deutschland hat vier deutliche Jahreszeiten mit warmen Sommern und kühlen Wintern. Das ist typisch für die gemäßigte Zone."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wetterberichte aus aller Welt",
-      "instruction": "Lies die kurzen Beschreibungen. Ordne jede einer Klimazone zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Tropen",
-        "Subtropen",
-        "gemäßigte Zone",
-        "polare Zone"
-      ],
-      "entries": [
-        {
-          "text": "Jeden Nachmittag regnet es kräftig, das ganze Jahr ist es heiß.",
-          "target": 0,
-          "feedback": "Dauerhafte Hitze und viel Regen gibt es in den Tropen."
-        },
-        {
-          "text": "Im Sommer ist es heiß und trocken, im Winter mild.",
-          "target": 1,
-          "feedback": "Das ist typisch für die Subtropen, etwa am Mittelmeer."
-        },
-        {
-          "text": "Im Herbst fallen die Blätter, im Winter schneit es manchmal.",
-          "target": 2,
-          "feedback": "Vier deutliche Jahreszeiten kennzeichnen die gemäßigte Zone."
-        },
-        {
-          "text": "Monatelang scheint im Winter kaum die Sonne, überall liegt Eis.",
-          "target": 3,
-          "feedback": "Lange Polarnächte und Eis gibt es in der polaren Zone."
-        }
-      ],
-      "conclusion": "Die Klimazonen liegen wie Gürtel um die Erde. Je flacher die Sonnenstrahlen auftreffen, desto kälter ist es."
     },
     "tasks": {
       "1": {
@@ -508,9 +286,6 @@
       "kx-landkarte",
       "bayernatlas"
     ],
-    "figures": [
-      "karte-lesen"
-    ],
     "quiz": {
       "question": "Was erklärt dir die Legende einer Karte?",
       "answer": "was die Zeichen und Farben bedeuten",
@@ -519,40 +294,6 @@
         "wer die Karte gezeichnet hat"
       ],
       "explanation": "Die Legende ist der Schlüssel zur Karte: Sie übersetzt Zeichen und Farben in Dinge wie Wald, Bahnhof oder Fluss."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Orte in Lindenau suchen",
-      "instruction": "Suche jeden Ort auf der Karte. Wähle das Planquadrat, in dem er liegt: erst die Spalte, dann die Zeile. Prüfe dann deine Zuordnung.",
-      "categories": [
-        "A3",
-        "B1",
-        "C1",
-        "D4"
-      ],
-      "entries": [
-        {
-          "text": "Kirche",
-          "target": 1,
-          "feedback": "Die Kirche steht in Spalte B, Zeile 1, rechts vom Fluss."
-        },
-        {
-          "text": "Schule",
-          "target": 2,
-          "feedback": "Die Schule mit der Fahne liegt in Spalte C, Zeile 1."
-        },
-        {
-          "text": "Bahnhof",
-          "target": 3,
-          "feedback": "Der Bahnhof liegt am Ende der Bahnlinie in D4."
-        },
-        {
-          "text": "See",
-          "target": 0,
-          "feedback": "Der See liegt im Westen des Dorfes in A3."
-        }
-      ],
-      "conclusion": "Erst die Spalte, dann die Zeile: So findet jeder denselben Ort, auch ohne ihn zu kennen."
     },
     "tasks": {
       "1": {
@@ -600,10 +341,6 @@
       "hanisau-bundeslaender",
       "natural-earth"
     ],
-    "figures": [
-      "deutschland",
-      "landschaften-profil"
-    ],
     "quiz": {
       "question": "Welcher Berg ist der höchste Deutschlands?",
       "answer": "die Zugspitze",
@@ -612,40 +349,6 @@
         "der Große Arber im Bayerischen Wald"
       ],
       "explanation": "Die Zugspitze in den Alpen ist 2962 m hoch. Brocken und Großer Arber liegen im Mittelgebirge und sind viel niedriger."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Großlandschaft ist gemeint?",
-      "instruction": "Lies die Beschreibungen. Ordne jede einer der vier Großlandschaften zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Norddeutsches Tiefland",
-        "Mittelgebirgsland",
-        "Alpenvorland",
-        "Alpen"
-      ],
-      "entries": [
-        {
-          "text": "Flaches Land mit weiten Feldern, im Norden Deiche an der Küste",
-          "target": 0,
-          "feedback": "Das Tiefland ist flach und reicht bis an Nord- und Ostsee."
-        },
-        {
-          "text": "Bewaldete Berge wie der Harz, die Rhön oder der Bayerische Wald",
-          "target": 1,
-          "feedback": "Diese Berge sind Mittelgebirge, sie werden knapp 1500 m hoch."
-        },
-        {
-          "text": "Hügel und große Seen wie der Chiemsee, geformt von Gletschern",
-          "target": 2,
-          "feedback": "Die Gletscher der Eiszeit haben das Alpenvorland geformt."
-        },
-        {
-          "text": "Steile Gipfel mit Schnee bis in den Sommer, Almen und Seilbahnen",
-          "target": 3,
-          "feedback": "Das sind die Alpen ganz im Süden."
-        }
-      ],
-      "conclusion": "Von Norden nach Süden steigt das Land an: vom Tiefland über Mittelgebirge und Alpenvorland bis zu den Alpen."
     },
     "tasks": {
       "1": {
@@ -694,9 +397,6 @@
       "bayernatlas",
       "natural-earth"
     ],
-    "figures": [
-      "bayern"
-    ],
     "quiz": {
       "question": "An welchem Fluss liegt München?",
       "answer": "an der Isar",
@@ -705,52 +405,6 @@
         "am Inn"
       ],
       "explanation": "Die Isar fließt mitten durch München. Am Main liegt Würzburg, der Inn mündet in Passau in die Donau."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Städte in Bayern finden",
-      "instruction": "Schau dir die Bayernkarte an. Nutze die Flüsse als Hilfe und wähle zu jeder Nummer die richtige Stadt. Prüfe dann deine Zuordnung.",
-      "categories": [
-        "Augsburg",
-        "München",
-        "Nürnberg",
-        "Passau",
-        "Regensburg",
-        "Würzburg"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1",
-          "target": 5,
-          "feedback": "Würzburg liegt im Nordwesten am Main."
-        },
-        {
-          "text": "Nummer 2",
-          "target": 4,
-          "feedback": "Regensburg liegt am nördlichsten Punkt der Donau."
-        },
-        {
-          "text": "Nummer 3",
-          "target": 1,
-          "feedback": "München liegt im Süden an der Isar."
-        },
-        {
-          "text": "Nummer 4",
-          "target": 2,
-          "feedback": "Nürnberg liegt in Mittelfranken, nördlich der Donau."
-        },
-        {
-          "text": "Nummer 5",
-          "target": 3,
-          "feedback": "Passau liegt im Osten, wo der Inn in die Donau mündet."
-        },
-        {
-          "text": "Nummer 6",
-          "target": 0,
-          "feedback": "Augsburg liegt westlich von München in Schwaben."
-        }
-      ],
-      "conclusion": "Flüsse sind gute Wegweiser: Main, Donau, Isar und Inn helfen dir, Städte in Bayern zu finden."
     },
     "tasks": {
       "1": {
@@ -800,9 +454,6 @@
       "np-berchtesgaden",
       "wattenmeer"
     ],
-    "figures": [
-      "alpen-kueste"
-    ],
     "quiz": {
       "question": "Wovor schützen Deiche an der Nordseeküste?",
       "answer": "vor Sturmfluten",
@@ -811,49 +462,6 @@
         "vor Erdbeben"
       ],
       "explanation": "Bei Sturm kann das Meer sehr hoch auflaufen. Deiche halten das Wasser vom tief liegenden Land fern."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Alpen, Küste oder beide?",
-      "instruction": "Ordne jede Aussage zu: Gilt sie für die Alpen in Bayern, für die Nordseeküste oder für beide? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "Alpen",
-        "Küste",
-        "beide"
-      ],
-      "entries": [
-        {
-          "text": "Bei Ebbe kann man über den Meeresboden wandern.",
-          "target": 1,
-          "feedback": "Das Watt liegt nur an der Küste bei Ebbe frei."
-        },
-        {
-          "text": "Im Sommer weiden Kühe auf Almen.",
-          "target": 0,
-          "feedback": "Almwirtschaft gibt es in den Bergen."
-        },
-        {
-          "text": "Viele Menschen verdienen ihr Geld mit Urlaubsgästen.",
-          "target": 2,
-          "feedback": "Tourismus ist in beiden Räumen wichtig."
-        },
-        {
-          "text": "Ein Nationalpark schützt die Natur.",
-          "target": 2,
-          "feedback": "Berchtesgaden und das Wattenmeer sind Nationalparks."
-        },
-        {
-          "text": "Lawinen können Straßen versperren.",
-          "target": 0,
-          "feedback": "Lawinen gibt es nur in steilen, verschneiten Bergen."
-        },
-        {
-          "text": "Deiche schützen Dörfer und Felder.",
-          "target": 1,
-          "feedback": "Deiche baut man an der Küste gegen Sturmfluten."
-        }
-      ],
-      "conclusion": "Die Natur bestimmt, wie Menschen in einem Raum leben und arbeiten. Manches ist trotzdem gleich, etwa Tourismus und Naturschutz."
     },
     "tasks": {
       "1": {
@@ -901,9 +509,6 @@
       "uba-tipps",
       "kx-energie"
     ],
-    "figures": [
-      "energie"
-    ],
     "quiz": {
       "question": "Wie lüftest du im Winter, ohne viel Heizwärme zu verschwenden?",
       "answer": "mehrmals kurz das Fenster ganz öffnen",
@@ -912,43 +517,6 @@
         "nie lüften"
       ],
       "explanation": "Beim Stoßlüften wird die Luft schnell getauscht, aber Wände und Möbel kühlen nicht aus. Nie zu lüften ist schlecht, weil die Luft feucht und verbraucht wird."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Energie-Detektiv",
-      "instruction": "Was spart Energie, was verschwendet sie? Ordne jede Handlung zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "spart Energie",
-        "verschwendet Energie"
-      ],
-      "entries": [
-        {
-          "text": "Der Fernseher bleibt über Nacht im Stand-by.",
-          "target": 1,
-          "feedback": "Im Stand-by fließt weiter Strom."
-        },
-        {
-          "text": "Lena schaltet das Licht aus, wenn sie das Zimmer verlässt.",
-          "target": 0,
-          "feedback": "Licht im leeren Raum nützt niemandem."
-        },
-        {
-          "text": "Die Heizung läuft, das Fenster ist stundenlang gekippt.",
-          "target": 1,
-          "feedback": "Die Wärme entweicht ständig nach draußen."
-        },
-        {
-          "text": "Tim fährt die 800 m zur Schule mit dem Rad.",
-          "target": 0,
-          "feedback": "Fahrrad und Füße brauchen keinen Treibstoff."
-        },
-        {
-          "text": "Nudelwasser wird mit Deckel auf dem Topf erhitzt.",
-          "target": 0,
-          "feedback": "Mit Deckel kocht das Wasser schneller."
-        }
-      ],
-      "conclusion": "Energie sparen ist oft eine Gewohnheit: Wer sie einmal übt, macht es bald ohne nachzudenken."
     },
     "tasks": {
       "1": {
@@ -997,9 +565,6 @@
       "kx-abfall",
       "hanisau-nachhaltigkeit"
     ],
-    "figures": [
-      "umwelt-alltag"
-    ],
     "quiz": {
       "question": "Was ist für die Umwelt am besten?",
       "answer": "Müll gar nicht erst entstehen lassen",
@@ -1008,44 +573,6 @@
         "Müll im Wald vergraben"
       ],
       "explanation": "Vermeiden kommt vor Trennen: Was nicht entsteht, muss weder transportiert noch verwertet werden."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Vermeiden, wiederverwenden oder trennen?",
-      "instruction": "Welcher Schritt wird hier gemacht? Ordne jede Handlung zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "vermeiden",
-        "wiederverwenden",
-        "trennen"
-      ],
-      "entries": [
-        {
-          "text": "Mia nimmt ihr Pausenbrot in einer Brotdose mit.",
-          "target": 0,
-          "feedback": "So entsteht keine Verpackung."
-        },
-        {
-          "text": "Die alte Jacke geht an den jüngeren Cousin.",
-          "target": 1,
-          "feedback": "Die Jacke wird weiter benutzt."
-        },
-        {
-          "text": "Der leere Joghurtbecher kommt zu den Wertstoffen.",
-          "target": 2,
-          "feedback": "Getrennt kann der Kunststoff verwertet werden."
-        },
-        {
-          "text": "Paul kauft Äpfel ohne Plastikschale lose auf dem Markt.",
-          "target": 0,
-          "feedback": "Lose Ware spart Verpackung."
-        },
-        {
-          "text": "Altpapier kommt in die blaue Tonne.",
-          "target": 2,
-          "feedback": "Aus Altpapier wird neues Papier."
-        }
-      ],
-      "conclusion": "Die Reihenfolge lohnt sich: Erst vermeiden, dann wiederverwenden, zuletzt richtig trennen."
     },
     "tasks": {
       "1": {

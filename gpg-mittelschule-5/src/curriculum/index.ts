@@ -11,6 +11,5 @@ export const LESSONS: Lesson[] = [...lb1, ...lb2, ...lb3, ...lb4] as Lesson[];
 export const CORE_LESSONS = LESSONS;
 export const STAGES: Stage[] = outline.stages;
 export const SOURCES: Source[] = outline.sources;
-export const CURRICULUM_URL = SOURCES[0].url;
 export const findLesson = (id: string) =>
   LESSONS.find((lesson) => lesson.id === id);

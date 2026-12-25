@@ -37,7 +37,16 @@ BayEUG Art. 62 Abs. 3 was read for the class-representative lesson: "Ab Jahrgang
 
 ## Maps and drawings
 
-Maps are prepared once from public-domain Natural Earth v5.1.1 data (file hashes in `gpg-mittelschule-5/src/data/NOTICE.md`) and stored as projected SVG paths (213 KB). Natural Earth files all of Russia under Europe and French Guiana under France; the script draws Siberia as Asia (split at 60° E) and French Guiana as South America. The Lech is missing from Natural Earth and is drawn as a simplified line. The Roman Empire around 117 AD and the Limes line are simplified hand-drawn sketches clipped to the land and labelled as such. The Limes cross-section shows the palisade on the Germanic side with ditch and bank behind it, marked as later additions; the Wikipedia article „Obergermanisch-Raetischer Limes“ (read 2026-11-14) confirms that ditch and bank were added later or replaced the palisade and that Raetia got a stone wall instead, but does not state the order in so many words. Drawn scenes (Stone Age, Nile year, Assuan dam, society pyramid, Pnyx, conflict stairs, …) are labelled as simplified where that matters. Every lesson shows at least one figure; each Lernbereich has its own accent colour in light and both dark selectors.
+Maps are prepared once from public-domain Natural Earth v5.1.1 data (file hashes in `gpg-mittelschule-5/src/data/NOTICE.md`) and stored as projected SVG paths (213 KB). Natural Earth files all of Russia under Europe and French Guiana under France; the script draws Siberia as Asia (split at 60° E) and French Guiana as South America. The Lech is missing from Natural Earth and is drawn as a simplified line. The Roman Empire around 117 AD and the Limes line are simplified hand-drawn sketches clipped to the land and labelled as such. The Limes picture shows three stages of the border one after the other: palisade, ditch and bank, stone wall; the Wikipedia article „Obergermanisch-Raetischer Limes“ (read 2026-11-14) confirms that ditch and bank were added later or replaced the palisade and that Raetia got a stone wall instead, but does not state the order in so many words. Drawn scenes (Stone Age, Nile year, Assuan dam, society pyramid, Pnyx, conflict stairs, …) are simplified, and every lesson says so under „Quellen und Hinweise“. Each Lernbereich has its own accent colour in light and both dark selectors.
+
+## Form of the lessons since version 0.1
+
+Version 0.1 (2026-12-25, rank 10 of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md)) changes how the lessons work, not what they teach:
+
+- Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) around a picture that reacts. The start page is a journey through time with 34 stones, a find per lesson and a timeline of the finds.
+- The three key facts of a lesson stand in short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. All 68 cards were compared with the shown text of their lesson by a word search; one missing fact (a globe shows shapes and sizes without distortion) was added to the short text.
+- The old drawings and single workshops became the reacting pictures and the 102 rounds. Quick checks, writing tasks, models, sources, lesson ids, links, cards and the curriculum mapping are unchanged. In `coverage.json` only the `evidence` texts changed; they name what the app shows now.
+- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay.
 
 ## Existing ZAM cards
 
@@ -47,4 +56,4 @@ Cells of other school types cover overlapping topics and stay active: `de-by:rea
 
 ## Verification
 
-In `gpg-mittelschule-5`: `npm ci && npx tsc --noEmit && npm test && npm run build && npm run package:zip`, `node scripts/check-curriculum.mjs`, and `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-cell.mjs` ("ok: 34 atoms / 68 cards installed and verified idempotently."). At the root: `node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs scripts/changed-apps.test.mjs`, `ZAM_CORE=… node scripts/validate-cells.mjs`, `node scripts/build-catalog.mjs`. The PR description records the results.
+In `gpg-mittelschule-5`: `npm ci && npx tsc --noEmit && npm test && npm run build && npm run package:zip`, `node scripts/check-curriculum.mjs`, `npm run test:browser`, and `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-cell.mjs` ("ok: 34 atoms / 68 cards installed and verified idempotently."). At the root: `node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs scripts/changed-apps.test.mjs`, `ZAM_CORE=… node scripts/validate-cells.mjs`, `node scripts/build-catalog.mjs`. The PR description records the results.

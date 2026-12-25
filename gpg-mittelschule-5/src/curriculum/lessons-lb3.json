@@ -16,9 +16,6 @@
       "kx-hieroglyphen",
       "smaek"
     ],
-    "figures": [
-      "aegypten-alltag"
-    ],
     "quiz": {
       "question": "Warum waren Schreiber im alten Ägypten so angesehen?",
       "answer": "Nur wenige Menschen konnten lesen und schreiben.",
@@ -27,50 +24,6 @@
         "Sie waren alle Kinder des Pharaos."
       ],
       "explanation": "Die Verwaltung brauchte Schrift. Wer sie beherrschte, war wichtig und musste keine schwere Feldarbeit leisten."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wer arbeitet hier?",
-      "instruction": "Lies, was die Menschen tun. Ordne jede Tätigkeit einer Gruppe zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Bauern",
-        "Handwerker",
-        "Schreiber",
-        "Priester"
-      ],
-      "entries": [
-        {
-          "text": "pflügt mit zwei Rindern den feuchten Boden",
-          "target": 0,
-          "feedback": "Feldarbeit war die Aufgabe der Bauern."
-        },
-        {
-          "text": "meißelt Bilder und Zeichen in eine Tempelwand",
-          "target": 1,
-          "feedback": "Steinmetze und Maler schmückten Tempel und Gräber."
-        },
-        {
-          "text": "zählt die Getreidesäcke im Speicher des Pharaos",
-          "target": 2,
-          "feedback": "Schreiber führten Listen über Vorräte und Abgaben."
-        },
-        {
-          "text": "bringt den Göttern im Tempel Opfergaben",
-          "target": 3,
-          "feedback": "Priester dienten den Göttern im Tempel."
-        },
-        {
-          "text": "arbeitet während der Flut auf einer Großbaustelle",
-          "target": 0,
-          "feedback": "In der Flutzeit hatten Bauern auf den Feldern nichts zu tun."
-        },
-        {
-          "text": "formt auf der Töpferscheibe Krüge für Bier",
-          "target": 1,
-          "feedback": "Töpfer stellten Gefäße für Vorräte und Getränke her."
-        }
-      ],
-      "conclusion": "In einer Hochkultur teilen sich viele Berufe die Arbeit. Dafür braucht es Vorräte, Verwaltung und Schrift."
     },
     "tasks": {
       "1": {
@@ -117,9 +70,6 @@
       "kx-pharao",
       "kx-aegypten"
     ],
-    "figures": [
-      "pyramide"
-    ],
     "quiz": {
       "question": "Welche Gruppe war im alten Ägypten am größten?",
       "answer": "die Bauern",
@@ -128,51 +78,6 @@
         "die Schreiber"
       ],
       "explanation": "Die breite Grundfläche der Pyramide zeigt: Die meisten Menschen waren Bauern. Mit ihren Abgaben ernährten sie die Gruppen darüber."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wer steht wo in der Pyramide?",
-      "instruction": "Lies die Beschreibungen. Ordne jede der richtigen Gruppe in der Pyramide zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Pharao",
-        "Wesir, Beamte und Priester",
-        "Schreiber",
-        "Handwerker und Händler",
-        "Bauern"
-      ],
-      "entries": [
-        {
-          "text": "galt als Sohn des Sonnengottes und besaß das ganze Land",
-          "target": 0,
-          "feedback": "Der Pharao war Herrscher und göttlich zugleich."
-        },
-        {
-          "text": "verwaltete im Auftrag des Pharaos das ganze Reich",
-          "target": 1,
-          "feedback": "Das war die Aufgabe des Wesirs."
-        },
-        {
-          "text": "lernte viele Jahre Hieroglyphen und berechnete Abgaben",
-          "target": 2,
-          "feedback": "Schreiber waren die Fachleute der Verwaltung."
-        },
-        {
-          "text": "stellte Schmuck und Möbel her oder tauschte Waren",
-          "target": 3,
-          "feedback": "Handwerker und Händler standen in der Mitte der Pyramide."
-        },
-        {
-          "text": "musste einen Teil der Ernte abgeben und war die größte Gruppe",
-          "target": 4,
-          "feedback": "Die Bauern trugen die ganze Pyramide."
-        },
-        {
-          "text": "sorgte im Tempel für die Götter und besaß oft viel Land",
-          "target": 1,
-          "feedback": "Priester gehörten zur obersten Schicht unter dem Pharao."
-        }
-      ],
-      "conclusion": "Je höher eine Gruppe stand, desto mehr Macht hatte sie und desto weniger Menschen gehörten dazu."
     },
     "tasks": {
       "1": {
@@ -220,9 +125,6 @@
       "kx-griechenland",
       "kzm-demokratie"
     ],
-    "figures": [
-      "volksversammlung"
-    ],
     "quiz": {
       "question": "Wer durfte in der Volksversammlung von Athen mitstimmen?",
       "answer": "erwachsene Männer mit athenischem Bürgerrecht",
@@ -231,48 +133,6 @@
         "nur die Mitglieder des Rates der 500"
       ],
       "explanation": "Frauen, Kinder, Sklaven und Zugezogene waren ausgeschlossen. Der Rat bereitete nur vor, entschieden hat die Versammlung."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Darf diese Person mitstimmen?",
-      "instruction": "Stell dir Athen um 450 v. Chr. vor. Entscheide für jede Person, ob sie in der Volksversammlung mitstimmen durfte. Prüfe dann deine Zuordnung.",
-      "categories": [
-        "darf mitstimmen",
-        "darf nicht mitstimmen"
-      ],
-      "entries": [
-        {
-          "text": "ein 30-jähriger Bauer, dessen Eltern beide aus Athen stammen",
-          "target": 0,
-          "feedback": "Er ist ein erwachsener Mann mit Bürgerrecht."
-        },
-        {
-          "text": "eine Weberin aus einer alten athenischen Familie",
-          "target": 1,
-          "feedback": "Frauen hatten kein Stimmrecht, auch nicht aus Bürgerfamilien."
-        },
-        {
-          "text": "ein Händler aus Korinth, der seit 20 Jahren in Athen lebt",
-          "target": 1,
-          "feedback": "Als Metöke hatte er kein Bürgerrecht."
-        },
-        {
-          "text": "ein Sklave, der im Silberbergwerk arbeitet",
-          "target": 1,
-          "feedback": "Sklaven galten als Besitz und hatten keine Rechte."
-        },
-        {
-          "text": "ein Schuster mit athenischem Bürgerrecht",
-          "target": 0,
-          "feedback": "Auch einfache Handwerker durften mitstimmen, wenn sie Bürger waren."
-        },
-        {
-          "text": "der zehnjährige Sohn eines Bürgers",
-          "target": 1,
-          "feedback": "Kinder durften noch nicht mitstimmen."
-        }
-      ],
-      "conclusion": "Viele Bürger konnten mitbestimmen, aber die Mehrheit der Menschen in Athen war ausgeschlossen."
     },
     "tasks": {
       "1": {
@@ -320,9 +180,6 @@
       "hanisau-demokratie",
       "kx-demokratie"
     ],
-    "figures": [
-      "demokratie-vergleich"
-    ],
     "quiz": {
       "question": "Was bedeutet das griechische Wort „Demokratie“?",
       "answer": "Herrschaft des Volkes",
@@ -331,49 +188,6 @@
         "Herrschaft der Reichen"
       ],
       "explanation": "„Dēmos“ heißt Volk, „kratein“ herrschen. Die Herrschaft eines Einzelnen nennt man Monarchie."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Damals, heute oder beides?",
-      "instruction": "Ordne jede Aussage zu: Gilt sie für Athen um 450 v. Chr., für Deutschland heute oder für beide? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "Athen damals",
-        "Deutschland heute",
-        "beides"
-      ],
-      "entries": [
-        {
-          "text": "Alle Staatsbürgerinnen und Staatsbürger ab 18 dürfen den Bundestag wählen.",
-          "target": 1,
-          "feedback": "Heute gehören auch Frauen selbstverständlich dazu."
-        },
-        {
-          "text": "Die Bürger stimmen in einer Versammlung selbst über Krieg und Frieden ab.",
-          "target": 0,
-          "feedback": "Das ist direkte Demokratie wie in Athen."
-        },
-        {
-          "text": "Frauen dürfen nicht mitbestimmen.",
-          "target": 0,
-          "feedback": "Frauen waren in Athen ausgeschlossen."
-        },
-        {
-          "text": "Gewählte Abgeordnete beschließen die Gesetze.",
-          "target": 1,
-          "feedback": "Das ist repräsentative Demokratie."
-        },
-        {
-          "text": "Bei Abstimmungen entscheidet die Mehrheit.",
-          "target": 2,
-          "feedback": "Mehrheitsentscheidungen gab es damals und gibt es heute."
-        },
-        {
-          "text": "Wer mitbestimmen darf, kann seine Meinung frei sagen.",
-          "target": 2,
-          "feedback": "Freie Rede gehörte in Athen zur Volksversammlung und ist heute ein Grundrecht."
-        }
-      ],
-      "conclusion": "Athen erfand wichtige Ideen der Demokratie. Heute gilt Mitbestimmung für viel mehr Menschen."
     },
     "tasks": {
       "1": {
@@ -421,9 +235,6 @@
       "kx-olympia",
       "kzm-demokratie"
     ],
-    "figures": [
-      "griechen-erbe"
-    ],
     "quiz": {
       "question": "Woher kommt das Wort „Politik“?",
       "answer": "von „polis“, dem griechischen Wort für Stadtstaat",
@@ -432,49 +243,6 @@
         "vom lateinischen Wort „populus“ für Volk"
       ],
       "explanation": "Politik bedeutete ursprünglich alles, was die Polis, also die Gemeinschaft der Bürger, betrifft."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was haben wir geerbt?",
-      "instruction": "Ordne jedes Erbe der Griechen einem Bereich zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Politik",
-        "Sport und Feste",
-        "Kunst und Wissen"
-      ],
-      "entries": [
-        {
-          "text": "das Wort „Demokratie“",
-          "target": 0,
-          "feedback": "Herrschaft des Volkes: ein politischer Begriff."
-        },
-        {
-          "text": "Abstimmen nach der Mehrheit in einer Versammlung",
-          "target": 0,
-          "feedback": "So entschied die Volksversammlung."
-        },
-        {
-          "text": "die Olympischen Spiele",
-          "target": 1,
-          "feedback": "Sie waren ein Fest zu Ehren des Zeus."
-        },
-        {
-          "text": "Tragödie und Komödie im Theater",
-          "target": 2,
-          "feedback": "Theaterstücke wurden in Athen bei Festen aufgeführt."
-        },
-        {
-          "text": "der Satz des Pythagoras",
-          "target": 2,
-          "feedback": "Ihr lernt ihn später im Mathematikunterricht."
-        },
-        {
-          "text": "Säulen an einem Museum",
-          "target": 2,
-          "feedback": "Die griechische Bauweise wird bis heute nachgeahmt."
-        }
-      ],
-      "conclusion": "Das Erbe der Griechen begegnet dir in Politik, Sport, Kunst und Wissenschaft, oft schon in einzelnen Wörtern."
     },
     "tasks": {
       "1": {

@@ -6,7 +6,6 @@ export const ZAM_ACADEMY_APP_URL =
 
 /** The ZAM cell that keeps what this app teaches (cell.json in this folder). */
 export const ZAM_CELL_ID = "zam-academy:gpg-mittelschule-5";
-export const ZAM_CELL_TITLE = "Geschichte/Politik/Geographie 5 Mittelschule (ZAM Academy)";
 
 /**
  * The link a ZAM card cites for a lesson. Lesson ids are a public contract:
@@ -16,9 +15,13 @@ export function lessonLink(lessonId: string): string {
   return `${ZAM_ACADEMY_APP_URL}#lesson=${encodeURIComponent(lessonId)}`;
 }
 
-/** What the learner says to their agent in ZAM to take the cell. */
-export function zamEnrolRequest(): string {
-  return `Nimm mich in die Zelle „${ZAM_CELL_TITLE}“ auf.`;
+/** Navigation must not resurrect an old query-string lesson after a reload. */
+export function trainingBaseUrl(pathname: string, search: string): string {
+  const params = new URLSearchParams(search);
+  params.delete("lesson");
+  params.delete("level");
+  const query = params.toString();
+  return `${pathname}${query ? `?${query}` : ""}`;
 }
 
 export interface ParsedTrainingDeepLink {

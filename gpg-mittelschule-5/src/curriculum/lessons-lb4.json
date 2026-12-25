@@ -16,9 +16,6 @@
       "hanisau-konflikt",
       "hanisau-gewalt"
     ],
-    "figures": [
-      "konflikttreppe"
-    ],
     "quiz": {
       "question": "Wann lässt sich ein Konflikt am leichtesten lösen?",
       "answer": "früh, bevor er sich hochschaukelt",
@@ -27,49 +24,6 @@
         "gar nicht, Konflikte lösen sich immer von selbst"
       ],
       "explanation": "Auf den unteren Stufen der Konflikttreppe sind die Gefühle noch nicht so stark verletzt. Dann fällt eine Einigung leichter."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Woher kommt der Streit?",
-      "instruction": "Lies die Situationen. Was ist die Hauptursache des Konflikts? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "verschiedene Wünsche",
-        "Missverständnis",
-        "verletzte Gefühle"
-      ],
-      "entries": [
-        {
-          "text": "Zwei Geschwister wollen am Abend unterschiedliche Sendungen sehen.",
-          "target": 0,
-          "feedback": "Beide wollen etwas anderes, aber es gibt nur einen Fernseher."
-        },
-        {
-          "text": "Ali glaubt, Ben lacht über ihn. Ben lacht aber über ein Video.",
-          "target": 1,
-          "feedback": "Ali hat Bens Lachen falsch verstanden."
-        },
-        {
-          "text": "Lea wird als Einzige nicht zur Party eingeladen.",
-          "target": 2,
-          "feedback": "Ausgeschlossen zu werden tut weh."
-        },
-        {
-          "text": "In der Pause wollen zwei Gruppen gleichzeitig auf den Fußballplatz.",
-          "target": 0,
-          "feedback": "Der Platz reicht nicht für beide Wünsche."
-        },
-        {
-          "text": "Mama denkt, Tim hat seine Hausaufgaben vergessen. Er hat sie aber in der Schule gemacht.",
-          "target": 1,
-          "feedback": "Ein Missverständnis lässt sich oft mit einer Frage klären."
-        },
-        {
-          "text": "Im Klassenchat wird über Sarahs Frisur gelästert.",
-          "target": 2,
-          "feedback": "Lästern verletzt, auch online."
-        }
-      ],
-      "conclusion": "Wer die Ursache kennt, findet leichter eine Lösung: Wünsche ausgleichen, Missverständnisse klären, Verletzungen entschuldigen."
     },
     "tasks": {
       "1": {
@@ -116,9 +70,6 @@
       "hanisau-mediation",
       "hanisau-konflikt"
     ],
-    "figures": [
-      "ich-botschaft"
-    ],
     "quiz": {
       "question": "Welcher Satz ist eine Ich-Botschaft?",
       "answer": "„Ich bin traurig, wenn ich nicht mitspielen darf.“",
@@ -127,40 +78,6 @@
         "„Ihr seid total gemein!“"
       ],
       "explanation": "Die Ich-Botschaft sagt, wie es dir geht, ohne den anderen anzugreifen. Die anderen Sätze sind Vorwürfe."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ablauf einer Streitschlichtung",
-      "instruction": "Bringe die Schritte einer Streitschlichtung in die richtige Reihenfolge: der erste Schritt nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Begrüßen und Regeln vereinbaren: ausreden lassen, nicht beleidigen.",
-          "target": 0,
-          "feedback": "Ohne Regeln wird das Gespräch schnell wieder zum Streit."
-        },
-        {
-          "text": "Jeder erzählt nacheinander seine Sicht, der andere hört zu.",
-          "target": 1,
-          "feedback": "Beide Seiten werden gehört."
-        },
-        {
-          "text": "Beide sagen, wie sie sich fühlen und was sie sich wünschen.",
-          "target": 2,
-          "feedback": "Gefühle und Wünsche zeigen, was eine Lösung leisten muss."
-        },
-        {
-          "text": "Gemeinsam werden möglichst viele Lösungen gesammelt.",
-          "target": 3,
-          "feedback": "Erst sammeln, dann bewerten."
-        },
-        {
-          "text": "Eine Lösung wird ausgewählt und als Vereinbarung aufgeschrieben.",
-          "target": 4,
-          "feedback": "Die Vereinbarung macht die Lösung verbindlich."
-        }
-      ],
-      "conclusion": "Bei einer Streitschlichtung gibt es keine Verlierer: Beide arbeiten an einer Lösung, mit der sie leben können."
     },
     "tasks": {
       "1": {
@@ -208,9 +125,6 @@
       "hanisau-konflikt",
       "hanisau-kompromiss"
     ],
-    "figures": [
-      "klassenregeln"
-    ],
     "quiz": {
       "question": "Welche Regel ist gut formuliert?",
       "answer": "„Wir lassen andere ausreden.“",
@@ -219,48 +133,6 @@
         "„Die Regeln gelten nicht für die Klassensprecher.“"
       ],
       "explanation": "Sie sagt klar und positiv, was alle tun sollen. „Nicht blöd sein“ ist unklar, und Regeln müssen für alle gleich gelten."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Regeln prüfen",
-      "instruction": "Prüfe jede Regel: Ist sie gut formuliert, oder sollte die Klasse sie verbessern? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "gut formuliert",
-        "noch verbessern"
-      ],
-      "entries": [
-        {
-          "text": "Wir fragen, bevor wir uns etwas ausleihen.",
-          "target": 0,
-          "feedback": "Klar, positiv und für alle gleich."
-        },
-        {
-          "text": "Nicht nerven!",
-          "target": 1,
-          "feedback": "Was „nerven“ ist, versteht jeder anders. Die Regel ist unklar."
-        },
-        {
-          "text": "Wer stört, fliegt sofort raus.",
-          "target": 1,
-          "feedback": "Die Folge ist zu hart und hilft nicht, den Fehler wiedergutzumachen."
-        },
-        {
-          "text": "Wer etwas kaputt macht, hilft, es zu reparieren oder zu ersetzen.",
-          "target": 0,
-          "feedback": "Eine faire Wiedergutmachung."
-        },
-        {
-          "text": "Die Jungs dürfen den Fußball immer zuerst nehmen.",
-          "target": 1,
-          "feedback": "Eine Regel muss für alle gleich gelten."
-        },
-        {
-          "text": "Im Streit sprechen wir in Ich-Botschaften.",
-          "target": 0,
-          "feedback": "Die Regel ist klar und hilft, Streit zu lösen."
-        }
-      ],
-      "conclusion": "Gute Regeln sagen klar, was alle tun sollen, und sind fair. Schlechte Regeln lassen sich gemeinsam verbessern."
     },
     "tasks": {
       "1": {
@@ -307,9 +179,6 @@
       "bayeug-62",
       "kx-wahl"
     ],
-    "figures": [
-      "klassensprecherwahl"
-    ],
     "quiz": {
       "question": "Warum ist die Klassensprecherwahl geheim?",
       "answer": "damit jeder wählen kann, ohne unter Druck gesetzt zu werden",
@@ -318,45 +187,6 @@
         "damit niemand weiß, wer gewonnen hat"
       ],
       "explanation": "Wenn niemand sieht, was du wählst, kann dich auch niemand zu einer Stimme drängen. Das Ergebnis wird aber öffentlich ausgezählt."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ablauf der Wahl",
-      "instruction": "Bringe die Schritte der Klassensprecherwahl in die richtige Reihenfolge: der erste Schritt nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Wer kandidieren möchte, meldet sich.",
-          "target": 0,
-          "feedback": "Niemand muss kandidieren, jeder darf."
-        },
-        {
-          "text": "Die Kandidatinnen und Kandidaten stellen sich und ihre Ideen vor.",
-          "target": 1,
-          "feedback": "So weiß die Klasse, wen sie wählt."
-        },
-        {
-          "text": "Alle schreiben geheim einen Namen auf ihren Stimmzettel.",
-          "target": 2,
-          "feedback": "Geheim wählen schützt vor Druck."
-        },
-        {
-          "text": "Die Stimmzettel werden vor der Klasse ausgezählt.",
-          "target": 3,
-          "feedback": "Öffentliches Auszählen sorgt für Vertrauen."
-        },
-        {
-          "text": "Die gewählte Person wird gefragt, ob sie die Wahl annimmt.",
-          "target": 4,
-          "feedback": "Niemand muss ein Amt gegen seinen Willen übernehmen."
-        },
-        {
-          "text": "Danach wird die Stellvertretung gewählt.",
-          "target": 5,
-          "feedback": "Die Stellvertretung springt ein, wenn die Klassensprecherin fehlt."
-        }
-      ],
-      "conclusion": "Eine faire Wahl braucht Kandidaten, Vorstellung, geheime Stimmabgabe und offenes Auszählen."
     },
     "tasks": {
       "1": {
@@ -403,9 +233,6 @@
       "hanisau-kompromiss",
       "hanisau-demokratie"
     ],
-    "figures": [
-      "klassenrat"
-    ],
     "quiz": {
       "question": "Was ist ein Kompromiss?",
       "answer": "eine Lösung, bei der beide Seiten etwas nachgeben",
@@ -414,50 +241,6 @@
         "ein Streit ohne Ende"
       ],
       "explanation": "Bei einem Kompromiss kommt jede Seite der anderen ein Stück entgegen. Dann können alle mit der Lösung leben."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was wird hier geübt?",
-      "instruction": "Welche demokratische Verhaltensweise zeigt jede Szene aus dem Klassenrat? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "aktiv zuhören",
-        "Standpunkt begründen",
-        "Kompromiss finden",
-        "Beschluss umsetzen"
-      ],
-      "entries": [
-        {
-          "text": "Jonas wiederholt mit eigenen Worten, was Mia gesagt hat, bevor er antwortet.",
-          "target": 0,
-          "feedback": "So zeigt Jonas, dass er Mia verstanden hat."
-        },
-        {
-          "text": "Aylin sagt: „Ich bin für den Tierpark, weil wir dort Tiere aus dem Unterricht sehen.“",
-          "target": 1,
-          "feedback": "Aylin nennt ihre Meinung und einen Grund."
-        },
-        {
-          "text": "Die einen wollen Fußball, die anderen Basketball. Die Klasse wechselt jede Woche.",
-          "target": 2,
-          "feedback": "Beide Gruppen geben etwas nach."
-        },
-        {
-          "text": "Das Protokoll hält fest, wer bis Freitag die Bälle einsammelt.",
-          "target": 3,
-          "feedback": "Klare Aufgaben machen aus dem Beschluss eine Tat."
-        },
-        {
-          "text": "Ben fragt nach: „Meinst du, wir sollen die Regel ganz abschaffen?“",
-          "target": 0,
-          "feedback": "Nachfragen gehört zum aktiven Zuhören."
-        },
-        {
-          "text": "Nach zwei Wochen prüft der Klassenrat, ob die neue Pausenregel funktioniert.",
-          "target": 3,
-          "feedback": "Überprüfen gehört zur Umsetzung."
-        }
-      ],
-      "conclusion": "Demokratie übt man im Kleinen: zuhören, begründen, verhandeln, entscheiden und Verantwortung übernehmen."
     },
     "tasks": {
       "1": {
@@ -504,9 +287,6 @@
       "hanisau-familie",
       "kx-ehe"
     ],
-    "figures": [
-      "familienformen"
-    ],
     "quiz": {
       "question": "Was ist eine Patchworkfamilie?",
       "answer": "Partner bringen Kinder aus früheren Beziehungen in die neue Familie mit.",
@@ -515,46 +295,6 @@
         "Großeltern, Eltern und Kinder wohnen in einem Haus."
       ],
       "explanation": "Wie bei einer Patchworkdecke werden Teile aus verschiedenen Familien zusammengefügt. Die anderen Antworten beschreiben Ein-Eltern- und Drei-Generationen-Familien."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Familienform ist es?",
-      "instruction": "Lies die kurzen Beschreibungen. Wähle die passende Familienform und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Ein-Eltern-Familie",
-        "Patchworkfamilie",
-        "Regenbogenfamilie",
-        "drei Generationen unter einem Dach",
-        "Pflegefamilie"
-      ],
-      "entries": [
-        {
-          "text": "Emil lebt bei seiner Mutter. Seinen Vater besucht er jedes zweite Wochenende.",
-          "target": 0,
-          "feedback": "Im Alltag lebt Emil mit einem Elternteil."
-        },
-        {
-          "text": "Zoe lebt mit ihrer Mutter, deren neuem Partner und seinen zwei Söhnen.",
-          "target": 1,
-          "feedback": "Zwei Familien sind zu einer neuen zusammengewachsen."
-        },
-        {
-          "text": "Finn hat zwei Mütter, die miteinander verheiratet sind.",
-          "target": 2,
-          "feedback": "Seit 2017 dürfen gleichgeschlechtliche Paare in Deutschland heiraten."
-        },
-        {
-          "text": "Bei Ayşe wohnen Oma und Opa mit im Haus.",
-          "target": 3,
-          "feedback": "Großeltern, Eltern und Kinder leben zusammen."
-        },
-        {
-          "text": "Lukas lebt bei einer Familie, die ihn betreut, weil seine Eltern sich gerade nicht um ihn kümmern können.",
-          "target": 4,
-          "feedback": "Pflegefamilien geben Kindern ein sicheres Zuhause."
-        }
-      ],
-      "conclusion": "Jede Familienform kann ein gutes Zuhause sein, wenn Menschen verlässlich füreinander da sind."
     },
     "tasks": {
       "1": {
@@ -602,9 +342,6 @@
       "hanisau-familie",
       "kx-ehe"
     ],
-    "figures": [
-      "familienwandel"
-    ],
     "quiz": {
       "question": "Seit wann dürfen in Deutschland auch zwei Frauen oder zwei Männer heiraten?",
       "answer": "seit 2017",
@@ -613,49 +350,6 @@
         "seit 1990"
       ],
       "explanation": "Am 1. Oktober 2017 trat in Deutschland die Ehe für alle in Kraft. 1949 entstand das Grundgesetz, 1990 die deutsche Einheit."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gründe für den Wandel",
-      "instruction": "Welcher Bereich steckt hinter jedem Grund? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Gesetze und Rechte",
-        "Arbeit und Ausbildung",
-        "Einstellungen der Menschen"
-      ],
-      "entries": [
-        {
-          "text": "Seit 2017 dürfen auch gleichgeschlechtliche Paare heiraten.",
-          "target": 0,
-          "feedback": "Ein Gesetz hat sich geändert."
-        },
-        {
-          "text": "Im Grundgesetz steht: Männer und Frauen sind gleichberechtigt.",
-          "target": 0,
-          "feedback": "Das ist ein Grundrecht."
-        },
-        {
-          "text": "Beide Eltern haben einen Beruf, die Kinder gehen in die Ganztagsschule.",
-          "target": 1,
-          "feedback": "Die Arbeitswelt prägt den Familienalltag."
-        },
-        {
-          "text": "Für eine neue Stelle zieht eine Familie weit weg von den Großeltern.",
-          "target": 1,
-          "feedback": "Arbeit verändert, wo und mit wem Familien leben."
-        },
-        {
-          "text": "Viele finden es normal, ohne Trauschein zusammenzuleben.",
-          "target": 2,
-          "feedback": "Die Meinung vieler Menschen hat sich gewandelt."
-        },
-        {
-          "text": "Patchworkfamilien werden kaum noch schief angeschaut.",
-          "target": 2,
-          "feedback": "Mehr Akzeptanz macht neue Formen leichter."
-        }
-      ],
-      "conclusion": "Gesetze, Arbeitswelt und Einstellungen wirken zusammen. Deshalb gibt es heute mehr verschiedene Familienformen."
     },
     "tasks": {
       "1": {
@@ -703,9 +397,6 @@
       "hanisau-inklusion",
       "kx-behinderung"
     ],
-    "figures": [
-      "inklusion"
-    ],
     "quiz": {
       "question": "Wie hilfst du einer Mitschülerin im Rollstuhl am besten?",
       "answer": "Du fragst, ob und wie sie Hilfe möchte.",
@@ -714,48 +405,6 @@
         "Du sprichst nur mit ihrer Begleitung."
       ],
       "explanation": "Sie weiß selbst am besten, was sie braucht. Ungefragtes Helfen kann übergriffig sein."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wertschätzend oder nicht?",
-      "instruction": "Wie wirkt jedes Verhalten auf einen Menschen mit Behinderung? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "wertschätzend",
-        "nicht wertschätzend"
-      ],
-      "entries": [
-        {
-          "text": "Du fragst Mira, ob du ihr die Tür aufhalten sollst.",
-          "target": 0,
-          "feedback": "Fragen zeigt Respekt vor ihrer Entscheidung."
-        },
-        {
-          "text": "Du sprichst mit der Begleitung statt mit dem Jungen, der langsamer spricht.",
-          "target": 1,
-          "feedback": "Sprich direkt mit der Person, um die es geht."
-        },
-        {
-          "text": "Lars ist blind und erzählt gut. In der Gruppenarbeit übernimmt er den Vortrag.",
-          "target": 0,
-          "feedback": "Alle bringen ihre Stärken ein."
-        },
-        {
-          "text": "Einige machen sich über die Gebärden einer gehörlosen Schülerin lustig.",
-          "target": 1,
-          "feedback": "Gebärdensprache ist eine vollwertige Sprache. Lachen darüber verletzt."
-        },
-        {
-          "text": "Die Klasse plant das Sommerfest an einem Ort, den alle erreichen können.",
-          "target": 0,
-          "feedback": "So werden Barrieren von Anfang an vermieden."
-        },
-        {
-          "text": "Du erledigst Pauls Aufgabe einfach selbst, ohne ihn zu fragen.",
-          "target": 1,
-          "feedback": "So nimmst du Paul die Chance, selbst beizutragen."
-        }
-      ],
-      "conclusion": "Wertschätzung heißt: auf Augenhöhe sprechen, fragen statt bestimmen und alle mitmachen lassen."
     },
     "tasks": {
       "1": {
