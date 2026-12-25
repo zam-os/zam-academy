@@ -34,6 +34,16 @@ const packed = execFileSync("unzip", ["-p", zip.pathname, `${folder}/${app}`], {
   encoding: "utf8",
 });
 assert.equal(packed, html, "the ZIP must contain the current build");
+const instructions = execFileSync(
+  "unzip",
+  ["-p", zip.pathname, `${folder}/README-START.txt`],
+  { encoding: "utf8" },
+);
+assert.match(
+  instructions,
+  /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/,
+  "the instructions must describe the current lessons",
+);
 console.log(
   `Verified self-contained HTML and ${zip.pathname.split("/").pop()}.`,
 );

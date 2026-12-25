@@ -90,7 +90,7 @@ export const schreibweisen = makeLesson(5, 5, null, {
           `Auf einem Vorrats- oder Zeitplan stehen ${whole} ${fractions[p]} ${big}. Wie viel ist das insgesamt in ${small}?`,
           [num("Betrag:", value, small, 0)],
           "Teile ein Ganzes in vier gleich große Teile.",
-          `${unit} : 4 = ${unit / 4}. ${p + 1} solche Teile ergeben ${((p + 1) * unit) / 4}.${whole ? ` Dazu ${whole} Ganze.` : ""}`,
+          `${fmt(unit, 0)} : 4 = ${unit / 4}. ${p ? `${p + 1} solche Teile ergeben ${((p + 1) * unit) / 4}.` : "Das ist ein Teil."}${whole ? ` Dazu ${whole === 1 ? "ein Ganzes" : `${whole} Ganze`}.` : ""}`,
           `${fmt(value, 0)} ${small}.`,
           { p, k, whole },
         );

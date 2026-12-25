@@ -55,7 +55,7 @@ const umfang = L(3, {
       },
       {
         id: "rueckwaerts",
-        text: "Stelle a = 8 cm ein und erreiche den Umfang 24 cm.",
+        text: "Stelle a = 8 cm ein. Der Umfang soll 24 cm sein.",
         check: (v) => v.a === 8 && 2 * (v.a + v.b) === 24,
       },
       {
@@ -213,12 +213,12 @@ const umfangVielecke = L(4, {
       },
       {
         id: "l-form",
-        text: "Schneide eine Ecke von 3 m mal 2 m aus einem 8 m mal 6 m großen Grundstück. Der Umfang bleibt 28 m.",
+        text: "Baue ein Grundstück, 8 m mal 6 m. Eine Ecke von 3 m mal 2 m fehlt.",
         check: (v) => v.w === 8 && v.h === 6 && v.cw === 3 && v.ch === 2,
       },
       {
         id: "tor",
-        text: "Baue ein 4 m breites Tor ein und plane genau 20 m Zaun.",
+        text: "Baue ein Tor von 4 m ein. Plane genau 20 m Zaun.",
         check: (v) => v.t === 4 && notchPerimeter(v.w, v.h) - v.t === 20,
       },
     ],

@@ -1,0 +1,46 @@
+// Short learner texts. A term between asterisks carries the thought; it is
+// set in bold, so the eye finds it quickly.
+import { esc } from "../practice";
+
+const NBSP = "\u00a0";
+/** A number and its unit stay on one line, and so do the parts of 3 · 4. */
+const units = (text: string): string =>
+	text
+		.replace(
+			/(\d|[¼½¾]) (%|°C|kg|g|mg|t|ml|l|km|cm²|cm|mm²|mm|dm²|dm|m²|m|min|h|s|d|ct|€|Uhr)(?![\wäöüß])/g,
+			`$1${NBSP}$2`,
+		)
+		.replace(/ ([·:]) (?=[\d(a-z])/g, `${NBSP}$1${NBSP}`);
+const bold = (text: string): string =>
+	text.replace(/\*([^*]+)\*/g, '<b class="term">$1</b>');
+export const rich = (text: string): string =>
+	bold(esc(units(text))).replaceAll("∥", '<span class="par">∥</span>');
+
+/** Where long words may break on a phone: at the joint, not inside a part. */
+const JOINTS = [
+	"Koordinaten|system",
+	"Flächen|einheiten",
+	"Säulen|diagramm",
+	"Balken|diagramm",
+	"Umkehr|aufgabe",
+	"Größen|vergleich",
+	"Rechen|vorteile",
+	"multipli|zieren",
+	"subtra|hieren",
+	"Lage|beziehungen",
+	"Zahlen|gerade",
+	"Schreib|weisen",
+	"Komma|schreibweise",
+].map((joint) => joint.split("|"));
+/** A title or label for a narrow place, with soft hyphens at the joints. */
+export const narrow = (text: string): string =>
+	JOINTS.reduce(
+		(html, [head, tail]) =>
+			html.replace(head + tail, `${head}&shy;${tail}`),
+		rich(text),
+	);
+/** The same text without marks, as it can be read on the page. */
+export const plain = (text: string): string => units(text).replace(/\*/g, "");
+/** Praise with the reason; some reasons already open with "Richtig:". */
+export const praise = (explain: string): string =>
+	explain.startsWith("Richtig: ") ? explain : `Richtig! ${explain}`;

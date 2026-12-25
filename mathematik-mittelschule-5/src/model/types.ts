@@ -38,6 +38,8 @@ export interface RangeParam extends ParamBase {
   value: number;
   /** Decimals shown next to the slider. */
   digits?: number;
+  /** Names of the steps, e.g. the units of a ladder; they become buttons. */
+  names?: (values: LabValues) => string[];
 }
 
 export interface ChoiceParam extends ParamBase {

@@ -32,7 +32,7 @@ export function fmt(value: number, digits = 2): string {
 /** `fmtUnit(2.5, "cm")` → "2,5 cm". */
 export function fmtUnit(value: number, unit: string, digits = 2): string {
   const text = fmt(value, digits);
-  return unit ? `${text} ${unit}` : text;
+  return unit ? `${text}${unit === "°" ? "" : " "}${unit}` : text;
 }
 
 /** A number in brackets when negative, for products: "3 · (−2)". */

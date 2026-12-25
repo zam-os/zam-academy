@@ -63,6 +63,30 @@ real cubes, pouring to measure volume, joint surveys, learner-authored stories,
 and presentations. The app does not claim to complete these activities itself.
 Teacher videos are reserved for the separate video step in the package standard.
 
+## Form of the Grade 5 lessons since version 0.1
+
+Version 0.1 (2026-12-26, rank 15 of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md))
+changes how the Grade 5 lessons work, not what they teach:
+
+- Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben,
+  Zeigen) around a picture that reacts. The start page is a town under
+  construction; every finished lesson becomes a building.
+- The key facts stand in three short pieces and the unchanged key rule. The full
+  text of version 0.0 stays readable under „Alles noch einmal lesen“. All 64
+  cards were read against the pieces and the key rule of their lesson: the
+  rule or method each card asks for stands there.
+- The 32 labs keep their parameters, goals and witnesses; their drawings are new.
+  Goal texts are shorter. The code for terms with whole numbers was not used by
+  any Grade 5 lab and is gone together with its test.
+- The clause on estimating large numbers "auch in Bildern" was marked
+  `implemented`, but no lesson showed how. „Runden“ now explains the grid method
+  with one picture, and the row is `supported`.
+- Some generated tasks were corrected: a diver no longer rises above the sea, a
+  sequence of numbers no longer asks for dots, and wordings became simpler.
+  `cell.json`, lesson ids, links and `replaces-de-by.json` are unchanged.
+- Work saved in version 0.0 counts on. A lesson is now finished with its workshop
+  and one level; before, it needed the quick check, the lab and both levels.
+
 ## Existing histories
 
 The checked ZAM source is `zam-os/zam` at

@@ -7,7 +7,7 @@ import {
   PACK_SIZES,
   rung,
   toMetres,
-} from "../lab/views-groessen";
+} from "../lab/data";
 import { convert, LENGTH, MASS, TIME, VOLUME } from "../models";
 import {
   choice as c,
@@ -232,8 +232,8 @@ const laengeMasse = L(2, {
     [
       c("kind", "Größe", ["Länge", "Masse"]),
       r("amount", "Maßzahl", 1, 5000, 2),
-      r("from", "Von Einheit Nummer", 0, 4, 1),
-      r("to", "Nach Einheit Nummer", 0, 4, 0),
+      { ...r("from", "Von", 0, 4, 1), names: (v) => LADDERS_LM[v.kind].units },
+      { ...r("to", "Nach", 0, 4, 0), names: (v) => LADDERS_LM[v.kind].units },
     ],
     [
       o(
@@ -396,8 +396,8 @@ const geldZeit = L(3, {
     [
       c("kind", "Größe", ["Geld", "Zeit", "Hohlmaß"]),
       r("amount", "Maßzahl", 1, 5000, 3),
-      r("from", "Von Einheit Nummer", 0, 3, 0),
-      r("to", "Nach Einheit Nummer", 0, 3, 1),
+      { ...r("from", "Von", 0, 3, 0), names: (v) => LADDERS_GZH[v.kind].units },
+      { ...r("to", "Nach", 0, 3, 1), names: (v) => LADDERS_GZH[v.kind].units },
     ],
     [
       o(
@@ -582,7 +582,7 @@ const sachaufgaben = L(4, {
     [
       {
         id: "aufgehen",
-        text: "Finde eine Einstellung mit Achterpackungen, bei der nichts übrig bleibt und über 20 Brötchen gebraucht werden.",
+        text: "Kaufe Achterpackungen für mehr als 20 Brötchen. Nichts bleibt übrig.",
         check: (v) => v.pack === 1 && v.k * v.s > 20 && (v.k * v.s) % 8 === 0,
       },
       {
@@ -592,7 +592,7 @@ const sachaufgaben = L(4, {
       },
       {
         id: "rest",
-        text: "Erreiche, dass mit Zehnerpackungen genau 7 Brötchen übrig bleiben.",
+        text: "Kaufe Zehnerpackungen. Genau 7 Brötchen bleiben übrig.",
         check: (v) => v.pack === 2 && (10 - ((v.k * v.s) % 10)) % 10 === 7,
       },
     ],

@@ -80,7 +80,7 @@ export const einheiten = makeLesson(4, 4, null, {
             ),
           ],
           "Je Stufe zur kleineren Einheit mal 100.",
-          `${amount} · 100 = ${amount * 100}.${level === 2 ? ` Dazu ${remainder}.` : ""}`,
+          `${amount} · 100 = ${fmt(amount * 100, 0)}.${level === 2 ? ` Dazu ${remainder}.` : ""}`,
           `${fmt(amount * 100 + (level === 2 ? remainder : 0), 0)} ${units[k]}.`,
           { amount, remainder, k },
         );
@@ -94,11 +94,11 @@ export const einheiten = makeLesson(4, 4, null, {
           other = rng.int(2, 15);
         return task(
           level,
-          `Eine Fläche ist ${amount * 100} ${units[k]} groß. Gib ihren Inhalt in der großen Nachbareinheit ${units[k + 1]} an.`,
-          `Zwei Platten haben Flächeninhalte von ${amount * 100} ${units[k]} und ${other} ${units[k + 1]}. Wie groß ist die Gesamtfläche in ${units[k + 1]}?`,
+          `Eine Fläche ist ${fmt(amount * 100, 0)} ${units[k]} groß. Gib ihren Inhalt in der großen Nachbareinheit ${units[k + 1]} an.`,
+          `Zwei Platten haben Flächeninhalte von ${fmt(amount * 100, 0)} ${units[k]} und ${other} ${units[k + 1]}. Wie groß ist die Gesamtfläche in ${units[k + 1]}?`,
           [num("Fläche:", amount + (level === 2 ? other : 0), units[k + 1], 0)],
           "Je Stufe zur größeren Einheit durch 100.",
-          `${amount * 100} : 100 = ${amount}.${level === 2 ? ` Dann ${amount} + ${other}.` : ""}`,
+          `${fmt(amount * 100, 0)} : 100 = ${amount}.${level === 2 ? ` Dann ${amount} + ${other}.` : ""}`,
           `${amount + (level === 2 ? other : 0)} ${units[k + 1]}.`,
           { amount, other, k },
         );

@@ -2,7 +2,7 @@
   "name": "zam-academy-mathematik-mittelschule-5",
   "version": "0.1.0",
   "private": true,
-  "description": "Bavarian Grade 5 Mittelschule mathematics: seven learning areas, interactive labs and two practice levels.",
+  "description": "Bavarian Grade 5 Mittelschule mathematics: 32 step-by-step lessons in a town under construction, with models to drag, workshop orders and two practice levels.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit",
     "package:zip": "npm run build && node scripts/build-release-zip.mjs",
     "check:curriculum": "node scripts/check-curriculum.mjs",
-    "verify:release": "node scripts/verify-release.mjs"
+    "verify:release": "node scripts/verify-release.mjs",
+    "test:browser": "node scripts/verify-browser.mjs"
   },
   "devDependencies": {
     "typescript": "^6.0.3",

@@ -99,10 +99,12 @@ export const folgen = makeLesson(1, 8, 1, {
           level,
           `Die Folge wird immer mit derselben Zahl multipliziert: ${start}; ${start * factor}; ${start * factor * factor}; … Welche Zahl folgt?`,
           `Ein Muster beginnt mit ${start} Punkten. Jede nächste Figur enthält ${factor}-mal so viele Punkte wie die vorige. Wie viele Punkte enthält die fünfte Figur?`,
-          [num("Punkte:", result, "", 0)],
-          "Vom ersten zum nächsten Bild zählt ein Schritt.",
+          [num(level === 1 ? "Zahl:" : "Punkte:", result, "", 0)],
+          "Womit wird jede Zahl multipliziert, damit die nächste herauskommt?",
           `${count} Schritte: ${Array.from({ length: count + 1 }, (_, i) => n(start * factor ** i)).join(" → ")}.`,
-          `Es sind ${n(result)} Punkte.`,
+          level === 1
+            ? `Die nächste Zahl ist ${n(result)}.`
+            : `Es sind ${n(result)} Punkte.`,
           { start, factor, steps: count },
         );
       },

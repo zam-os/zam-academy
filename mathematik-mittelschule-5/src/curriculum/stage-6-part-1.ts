@@ -1,5 +1,5 @@
 import { fmt } from "../exercises/format";
-import { CHART_KEYS, CHART_NAMES, seemingRatio } from "../lab/views-daten";
+import { CHART_KEYS, CHART_NAMES, seemingRatio } from "../lab/data";
 import {
   choice as c,
   lab,
@@ -61,7 +61,7 @@ const diagramme = L(1, {
     [
       {
         id: "tabelle",
-        text: "Übertrage diese Tabelle ins Säulendiagramm: Sport 5, Kunst 3, Musik 8, Mathe 2, Deutsch 4.",
+        text: "Zeichne ein Säulendiagramm: Sport 5, Kunst 3, Musik 8, Mathe 2, Deutsch 4.",
         check: (v) =>
           v.type === 1 &&
           v.a === 5 &&
@@ -72,12 +72,12 @@ const diagramme = L(1, {
       },
       {
         id: "gleich",
-        text: "Zeige in der Strichliste 30 Stimmen, die sich gleichmäßig auf alle Fächer verteilen.",
+        text: "Zeige in der Strichliste 30 Stimmen: Jedes Fach bekommt gleich viele.",
         check: (v) => v.type === 0 && values(v).every((x) => x === 6),
       },
       {
         id: "balken",
-        text: "Zeige im Balkendiagramm: Sport hat alleine die meisten Stimmen, nämlich 10.",
+        text: "Zeige im Balkendiagramm: Nur Sport hat 10 Stimmen.",
         check: (v) =>
           v.type === 2 &&
           v.a === 10 &&
@@ -99,7 +99,7 @@ const diagramme = L(1, {
         if (level === 1)
           return task(
             level,
-            `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelner Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
+            `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelnen Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
             "",
             [num("Stimmen:", a, "", 0)],
             "Ein Bündel sind 5 Striche.",
@@ -226,17 +226,17 @@ const verzerrungen = L(2, {
     [
       {
         id: "taeuschen",
-        text: "Lasse Säule A mindestens doppelt so hoch wirken, obwohl A weniger als das 1,5-Fache von B ist.",
+        text: "Schummle: A sieht mindestens doppelt so hoch aus wie B, ist aber weniger als anderthalbmal so groß.",
         check: (v) => seemingRatio(v.a, v.b, v.start) >= 2 && v.a / v.b < 1.5,
       },
       {
         id: "ehrlich",
-        text: "Zeige ehrlich: A ist doppelt so groß wie B. Die Achse beginnt bei 0.",
+        text: "Zeige ehrlich: A ist doppelt so groß wie B.",
         check: (v) => v.start === 0 && v.a === 2 * v.b,
       },
       {
         id: "gleich",
-        text: "Stelle zwei gleiche Werte von 80 ein, mit Achse ab 0.",
+        text: "Stelle A und B auf 80. Die Achse beginnt bei 0.",
         check: (v) => v.start === 0 && v.a === 80 && v.b === 80,
       },
     ],
