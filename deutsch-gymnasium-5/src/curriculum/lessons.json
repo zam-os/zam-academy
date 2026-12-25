@@ -58,28 +58,7 @@
 				]
 			}
 		},
-		"extension": "Lass dir eine neue Nachricht vorlesen. Klärt gemeinsam, ob Tempo, Lautstärke, Aussprache oder ein unbekanntes Wort das Hören erschwert hat. Lies sie danach selbst mit der vereinbarten Verbesserung vor.",
-		"visual": {
-			"kind": "flow",
-			"title": "Vom Hören zur sicheren Nachricht",
-			"steps": [
-				{
-					"label": "Hören",
-					"text": "Was ändert sich?",
-					"detail": "Erster Durchgang: Erfasse die Hauptaussage."
-				},
-				{
-					"label": "Notieren",
-					"text": "Mittwoch: große Pause zu",
-					"detail": "Zweiter Durchgang: Halte die Einschränkung „in der großen Pause“, die Rückgabe und den Kontakt fest."
-				},
-				{
-					"label": "Nachfragen",
-					"text": "Welche Angabe fehlt?",
-					"detail": "Frage genau nach der Information, die du nicht verstanden hast."
-				}
-			]
-		}
+		"extension": "Lass dir eine neue Nachricht vorlesen. Klärt gemeinsam, ob Tempo, Lautstärke, Aussprache oder ein unbekanntes Wort das Hören erschwert hat. Lies sie danach selbst mit der vereinbarten Verbesserung vor."
 	},
 	{
 		"id": "d5-fabelhoeren",
@@ -136,27 +115,6 @@
 					"Mein Urteil über die Maus hat einen Grund."
 				]
 			}
-		},
-		"visual": {
-			"kind": "scene",
-			"title": "Eine kleine Hilfe verändert den Blick",
-			"steps": [
-				{
-					"label": "Problem",
-					"text": "Die Maus wird nass",
-					"detail": "Am Anfang sucht die Maus Schutz und hält den Käfer für zu klein."
-				},
-				{
-					"label": "Hilfe",
-					"text": "Ein Platz unter dem Blatt",
-					"detail": "Der Käfer bietet Hilfe an. Das Blatt schützt beide vor dem Regen."
-				},
-				{
-					"label": "Meinungswechsel",
-					"text": "Danke und ein Platz für beide",
-					"detail": "Die Maus bedankt sich und macht Platz. Ihre Handlung zeigt, dass sie die Hilfe anerkennt."
-				}
-			]
 		}
 	},
 	{
@@ -218,28 +176,7 @@
 				]
 			}
 		},
-		"extension": "Trage deinen Plan vor. Bitte eine Person um Rückmeldung zu Tempo, Lautstärke und Aussprache.",
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Wegerklärung sichtbar machen",
-			"steps": [
-				{
-					"label": "Start",
-					"text": "Aula",
-					"detail": "Nenne den bekannten Ausgangspunkt."
-				},
-				{
-					"label": "Weg",
-					"text": "Treppe → links",
-					"detail": "Zeige einen Pfeil und pausiere am Richtungswechsel."
-				},
-				{
-					"label": "Ziel",
-					"text": "Tür 12",
-					"detail": "Nenne ein Merkmal, an dem die Tür zu erkennen ist."
-				}
-			]
-		}
+		"extension": "Trage deinen Plan vor. Bitte eine Person um Rückmeldung zu Tempo, Lautstärke und Aussprache."
 	},
 	{
 		"id": "d5-vorlesen",
@@ -300,28 +237,7 @@
 				]
 			}
 		},
-		"extension": "Übe den vertrauten Text zunächst leise, dann laut. Lies ihn einer Person vor und bitte um Rückmeldung zu Leserichtigkeit, Tempo und sinnvollen Pausen. Trage zusätzlich ein kurzes, vertrautes Gedicht auswendig vor.",
-		"visual": {
-			"kind": "story",
-			"title": "Spannung hörbar machen",
-			"steps": [
-				{
-					"label": "Ausgangslage",
-					"text": "Mira holt ihr Rad",
-					"detail": "Lies die vertraute Situation in ruhigen Wortgruppen."
-				},
-				{
-					"label": "Spannung",
-					"text": "Dann klopfte es.",
-					"detail": "Eine kurze Pause macht das unbekannte Geräusch auffällig."
-				},
-				{
-					"label": "Auflösung",
-					"text": "Ein Spatz!",
-					"detail": "Die Überraschung darf deutlich hörbar werden."
-				}
-			]
-		}
+		"extension": "Übe den vertrauten Text zunächst leise, dann laut. Lies ihn einer Person vor und bitte um Rückmeldung zu Leserichtigkeit, Tempo und sinnvollen Pausen. Trage zusätzlich ein kurzes, vertrautes Gedicht auswendig vor."
 	},
 	{
 		"id": "d5-gespraech",
@@ -382,28 +298,7 @@
 				]
 			}
 		},
-		"extension": "Probiert ein Streitgespräch zu zweit. Vereinbart vorher zwei Gesprächsregeln und besprecht, wann sie euch geholfen haben.",
-		"visual": {
-			"kind": "compare",
-			"title": "Zwei Bedürfnisse zusammenbringen",
-			"steps": [
-				{
-					"label": "Ari",
-					"text": "Frische Luft",
-					"detail": "Gib den Wunsch wieder, ohne ihn abzuwerten."
-				},
-				{
-					"label": "Jo",
-					"text": "Kein kalter Luftzug",
-					"detail": "Verstehe auch das Bedürfnis der zweiten Person."
-				},
-				{
-					"label": "Vereinbarung",
-					"text": "Kurz lüften, Platz wechseln",
-					"detail": "Eine Lösung berücksichtigt beide Bedürfnisse."
-				}
-			]
-		}
+		"extension": "Probiert ein Streitgespräch zu zweit. Vereinbart vorher zwei Gesprächsregeln und besprecht, wann sie euch geholfen haben."
 	},
 	{
 		"id": "d5-meinung",
@@ -464,28 +359,7 @@
 				]
 			}
 		},
-		"extension": "Führe das Gespräch mit anderen. Prüft gemeinsam, ob jede Person aussprechen konnte und ob die Gründe zum jeweiligen Vorschlag passen.",
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Meinung tragen drei Teile",
-			"steps": [
-				{
-					"label": "Standpunkt",
-					"text": "Ich wünsche mir …",
-					"detail": "Sage deutlich, was du möchtest."
-				},
-				{
-					"label": "Grund",
-					"text": "… weil ich Ruhe brauche.",
-					"detail": "Der Grund muss genau zum Wunsch passen."
-				},
-				{
-					"label": "Beispiel",
-					"text": "Im Flur werde ich abgelenkt.",
-					"detail": "Eine konkrete Erfahrung macht den Grund anschaulich."
-				}
-			]
-		}
+		"extension": "Führe das Gespräch mit anderen. Prüft gemeinsam, ob jede Person aussprechen konnte und ob die Gründe zum jeweiligen Vorschlag passen."
 	},
 	{
 		"id": "d5-rolle",
@@ -546,28 +420,7 @@
 				]
 			}
 		},
-		"extension": "Spielt beide Fassungen. Eine dritte Person achtet auf Stimme, Mimik oder Gestik und gibt Rückmeldung zu einem vereinbarten Kriterium.",
-		"visual": {
-			"kind": "scene",
-			"title": "Absicht wird auf der Bühne sichtbar",
-			"steps": [
-				{
-					"label": "Motiv",
-					"text": "Ärger vermeiden",
-					"detail": "Nuri möchte den Riss im Plakat verbergen."
-				},
-				{
-					"label": "Ausdruck",
-					"text": "Wegsehen und flüstern",
-					"detail": "Stimme, Blick und Handbewegung können Unsicherheit zeigen."
-				},
-				{
-					"label": "Alternative",
-					"text": "Riss zeigen, Hilfe anbieten",
-					"detail": "Mit anderer Handlung und Stimme entsteht eine offenere Szene."
-				}
-			]
-		}
+		"extension": "Spielt beide Fassungen. Eine dritte Person achtet auf Stimme, Mimik oder Gestik und gibt Rückmeldung zu einem vereinbarten Kriterium."
 	},
 	{
 		"id": "d5-lesespuren",
@@ -628,28 +481,7 @@
 				]
 			}
 		},
-		"extension": "Lies auch einen Abschnitt aus einem Lehrbuch und eine Tabelle aus einem anderen Fach. Teile die Sätze beim Vorlesen in Sinnabschnitte.",
-		"visual": {
-			"kind": "flow",
-			"title": "Informationen am Text entlang ordnen",
-			"steps": [
-				{
-					"label": "Dienstag",
-					"text": "Abgeben",
-					"detail": "Die Bücher werden in der Aula abgegeben."
-				},
-				{
-					"label": "Mittwoch",
-					"text": "Sortieren",
-					"detail": "Die Klasse ordnet die Bücher nach Themen."
-				},
-				{
-					"label": "Donnerstag",
-					"text": "Auswählen",
-					"detail": "Der Rest nach der Auswahl wird gespendet."
-				}
-			]
-		}
+		"extension": "Lies auch einen Abschnitt aus einem Lehrbuch und eine Tabelle aus einem anderen Fach. Teile die Sätze beim Vorlesen in Sinnabschnitte."
 	},
 	{
 		"id": "d5-textsorten",
@@ -709,27 +541,6 @@
 					"Ich erkläre den unterschiedlichen Zweck."
 				]
 			}
-		},
-		"visual": {
-			"kind": "compare",
-			"title": "Welche Erwartung weckt der Text?",
-			"steps": [
-				{
-					"label": "Märchen",
-					"text": "Wunder können geschehen",
-					"detail": "Ein sprechender Stein passt zur erfundenen Welt."
-				},
-				{
-					"label": "Fabel",
-					"text": "Handlung → Lehre",
-					"detail": "Tierhandlungen zeigen menschliche Verhaltensweisen."
-				},
-				{
-					"label": "Sachtext",
-					"text": "Informationen prüfen",
-					"detail": "Eine Aussage soll sachlich über die Welt informieren."
-				}
-			]
 		}
 	},
 	{
@@ -787,27 +598,6 @@
 					"Ich erkläre die Wirkung meiner Ergänzung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "scene",
-			"title": "Der Weg durch die Märchenwelt",
-			"steps": [
-				{
-					"label": "Aufbruch",
-					"text": "Hinter sieben Bergen",
-					"detail": "Zeit und Ort bleiben unbestimmt; eine Aufgabe führt die Figur los."
-				},
-				{
-					"label": "Prüfungen",
-					"text": "Drei Menschen helfen",
-					"detail": "Wiederholte Aufgaben zeigen das Verhalten des Kindes."
-				},
-				{
-					"label": "Wunder",
-					"text": "Der Schlüssel spricht",
-					"detail": "Die erfundene Welt erlaubt ein wunderbares Hilfsmittel."
-				}
-			]
 		}
 	},
 	{
@@ -868,27 +658,6 @@
 					"Ich erkläre die Übertragung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "scene",
-			"title": "Vom Konflikt zur Lehre",
-			"steps": [
-				{
-					"label": "Besitz",
-					"text": "Die Krähe hält Käse",
-					"detail": "Der Fuchs hat ein Ziel, das den Konflikt auslöst."
-				},
-				{
-					"label": "Handlung",
-					"text": "Loben und singen",
-					"detail": "Begründe „listig“ mit dem Verhalten des Fuchses."
-				},
-				{
-					"label": "Folge",
-					"text": "Vertrauen ausgenutzt",
-					"detail": "Übertrage diese Handlung vorsichtig auf menschliche Situationen."
-				}
-			]
 		}
 	},
 	{
@@ -950,28 +719,7 @@
 				]
 			}
 		},
-		"extension": "Setzt die Szene als Standbild, Zeichnung oder kurze Spielszene um. Besprecht, was sich dadurch anders erschließen lässt als beim Lesen.",
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Figur aus Hinweisen verstehen",
-			"steps": [
-				{
-					"label": "Textspur",
-					"text": "Was tut die Figur?",
-					"detail": "Sammle eine konkrete Handlung oder Äußerung."
-				},
-				{
-					"label": "Deutung",
-					"text": "Was könnte sie wollen?",
-					"detail": "Formuliere eine Vermutung, die zur Textspur passt."
-				},
-				{
-					"label": "Prüfung",
-					"text": "Passt der weitere Text?",
-					"detail": "Andere Deutungen sind möglich; prüfe sie an weiteren Hinweisen."
-				}
-			]
-		}
+		"extension": "Setzt die Szene als Standbild, Zeichnung oder kurze Spielszene um. Besprecht, was sich dadurch anders erschließen lässt als beim Lesen."
 	},
 	{
 		"id": "d5-klang",
@@ -1028,27 +776,6 @@
 					"Ich erkläre den Klang."
 				]
 			}
-		},
-		"visual": {
-			"kind": "poem",
-			"title": "Ein Gedicht hat Klang und Bilder",
-			"steps": [
-				{
-					"label": "Vers",
-					"text": "Der Bach flüstert leise am Stein,",
-					"detail": "Eine Zeile ist ein Vers. „Flüstert“ macht den Bach beinahe menschlich."
-				},
-				{
-					"label": "Reim",
-					"text": "… in die Wellen hinein.",
-					"detail": "Stein und hinein klingen vom betonten Vokal an gleich."
-				},
-				{
-					"label": "Lautmalerei",
-					"text": "Klack!",
-					"detail": "Das Geräuschwort lässt den Aufprall des Kiesels anklingen."
-				}
-			]
 		}
 	},
 	{
@@ -1110,28 +837,7 @@
 				]
 			}
 		},
-		"extension": "Lest die Spielszene zu zweit mit verteilten Rollen vor oder spielt sie kurz. Prüft ohne Blick aufs Blatt, ob die Regieanweisungen an Stimme, Blick und Haltung erkennbar waren.",
-		"visual": {
-			"kind": "scene",
-			"title": "Aufbau einer Spielszene auf Bühne und Blatt",
-			"steps": [
-				{
-					"label": "Rollenname",
-					"text": "MIA: / TOM:",
-					"detail": "Der Name vor dem Doppelpunkt regelt den Sprecherwechsel beim Lesen und Proben."
-				},
-				{
-					"label": "Regieanweisung",
-					"text": "(bleibt stehen und horcht)",
-					"detail": "Hinweise in Klammern beschreiben Stimme, Blick, Bewegung oder Requisiten und werden gespielt statt vorgelesen."
-				},
-				{
-					"label": "Figurenrede",
-					"text": "Die Tür steht offen.",
-					"detail": "Die eigentlichen Sätze der Figur stehen direkt hinter dem Doppelpunkt, meist ohne Anführungszeichen."
-				}
-			]
-		}
+		"extension": "Lest die Spielszene zu zweit mit verteilten Rollen vor oder spielt sie kurz. Prüft ohne Blick aufs Blatt, ob die Regieanweisungen an Stimme, Blick und Haltung erkennbar waren."
 	},
 	{
 		"id": "d5-lesetagebuch",
@@ -1192,28 +898,7 @@
 				]
 			}
 		},
-		"extension": "Leih oder wähle ein ganzes Kinder- oder Jugendbuch. Lies es vollständig, führe ein Lesetagebuch und tausche Empfehlungen aus.",
-		"visual": {
-			"kind": "flow",
-			"title": "Ein Buch begleitet dich",
-			"steps": [
-				{
-					"label": "Festhalten",
-					"text": "Kapitel und Ereignis",
-					"detail": "Notiere kurz, was an einer bestimmten Stelle geschieht."
-				},
-				{
-					"label": "Nachdenken",
-					"text": "Gedanke und Frage",
-					"detail": "Trenne Textinhalt von deiner Reaktion darauf."
-				},
-				{
-					"label": "Empfehlen",
-					"text": "Begründung mit Textspur",
-					"detail": "Erkläre deine Vorliebe, ohne den Schluss zu verraten."
-				}
-			]
-		}
+		"extension": "Leih oder wähle ein ganzes Kinder- oder Jugendbuch. Lies es vollständig, führe ein Lesetagebuch und tausche Empfehlungen aus."
 	},
 	{
 		"id": "d5-sachtext",
@@ -1271,28 +956,7 @@
 				]
 			}
 		},
-		"extension": "Stelle Ergebnisse aus einem weiteren Sachtext mündlich vor und verwende ein Plakat oder eine einfache Pfeilskizze.",
-		"visual": {
-			"kind": "compare",
-			"title": "Die Absicht im Blick",
-			"steps": [
-				{
-					"label": "Informieren",
-					"text": "Abgabe: Dienstag",
-					"detail": "Eine Angabe nennt eine überprüfbare Information."
-				},
-				{
-					"label": "Auffordern",
-					"text": "Bring ein Buch mit!",
-					"detail": "Die Formulierung möchte eine Handlung auslösen."
-				},
-				{
-					"label": "Unterhalten",
-					"text": "Das Buch spart mir Hanteln.",
-					"detail": "Der überraschende Vergleich kann einen humorvollen Eindruck erzeugen."
-				}
-			]
-		}
+		"extension": "Stelle Ergebnisse aus einem weiteren Sachtext mündlich vor und verwende ein Plakat oder eine einfache Pfeilskizze."
 	},
 	{
 		"id": "d5-diagramme",
@@ -1352,27 +1016,6 @@
 					"Die Überschrift passt zur Erhebung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "chart",
-			"title": "20 Buchwünsche, vier Balken",
-			"steps": [
-				{
-					"label": "Ablesen",
-					"text": "Abenteuer: 8",
-					"detail": "Lies die Zahl als Stimmenzahl dieser Klasse, nicht als Zahl gelesener Bücher."
-				},
-				{
-					"label": "Vergleichen",
-					"text": "Tiere 6 · Fantasie 4",
-					"detail": "Zwei Kinder mehr wählen Tiere als Fantasie."
-				},
-				{
-					"label": "Begrenzen",
-					"text": "Eine Klasse, 20 Kinder",
-					"detail": "Die Befragung erlaubt keine Aussage über alle Kinder."
-				}
-			]
 		}
 	},
 	{
@@ -1434,27 +1077,6 @@
 					"Meine Änderung ist konkret und überprüfbar."
 				]
 			}
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Bewusst wählen und zurückblicken",
-			"steps": [
-				{
-					"label": "Ziel",
-					"text": "Was möchte ich?",
-					"detail": "Information und Unterhaltung verlangen unterschiedliche Angebote."
-				},
-				{
-					"label": "Nutzung",
-					"text": "Wie lange und wozu?",
-					"detail": "Beobachte eine konkrete Nutzung statt pauschal alles zu beurteilen."
-				},
-				{
-					"label": "Wirkung",
-					"text": "Wie geht es mir danach?",
-					"detail": "Plane eine passende Pause oder eine andere Auswahl und prüfe ihre Wirkung."
-				}
-			]
 		}
 	},
 	{
@@ -1517,28 +1139,7 @@
 				]
 			}
 		},
-		"extension": "Suche mit einer erwachsenen Person in einer Bibliothek oder einem geeigneten digitalen Nachschlagewerk und vergleiche zwei echte Fundstellen.",
-		"visual": {
-			"kind": "flow",
-			"title": "Von der Frage zum Regal",
-			"steps": [
-				{
-					"label": "Frage",
-					"text": "Was suche ich genau?",
-					"detail": "Wähle passende Suchwörter für Katalog oder Suchmaschine."
-				},
-				{
-					"label": "Fundort",
-					"text": "Thema und Signatur",
-					"detail": "Ein Ordnungsprinzip hilft, das Buch im Regal zu finden."
-				},
-				{
-					"label": "Prüfung",
-					"text": "Passt die Fundstelle?",
-					"detail": "Prüfe Inhalt, Zuständigkeit und Datum; eine Signatur ist keine Seitenzahl."
-				}
-			]
-		}
+		"extension": "Suche mit einer erwachsenen Person in einer Bibliothek oder einem geeigneten digitalen Nachschlagewerk und vergleiche zwei echte Fundstellen."
 	},
 	{
 		"id": "d5-film",
@@ -1593,28 +1194,7 @@
 				]
 			}
 		},
-		"extension": "Schau mit Erlaubnis eine geeignete kurze Filmszene. Achte beim zweiten Sehen gezielt auf eine Änderung von Ton, Licht oder Bildausschnitt.",
-		"visual": {
-			"kind": "compare",
-			"title": "Dieselbe Situation, andere Wirkung",
-			"steps": [
-				{
-					"label": "Weite",
-					"text": "Heller Hof",
-					"detail": "Viel Umgebung und Vogelstimmen können die Szene alltäglich wirken lassen."
-				},
-				{
-					"label": "Detail",
-					"text": "Hand am Türgriff",
-					"detail": "Ein kleiner Ausschnitt lenkt Aufmerksamkeit auf eine entscheidende Handlung."
-				},
-				{
-					"label": "Ton",
-					"text": "Plötzliches Knarren",
-					"detail": "Ein unerwartetes Geräusch kann die Spannung erhöhen."
-				}
-			]
-		}
+		"extension": "Schau mit Erlaubnis eine geeignete kurze Filmszene. Achte beim zweiten Sehen gezielt auf eine Änderung von Ton, Licht oder Bildausschnitt."
 	},
 	{
 		"id": "d5-schreibplan",
@@ -1675,28 +1255,7 @@
 				]
 			}
 		},
-		"extension": "Schreibe einen kurzen Text mit Überschrift, Absätzen und Rand von Hand. Bitte eine Person, eine wichtige Angabe darin zu finden.",
-		"visual": {
-			"kind": "flow",
-			"title": "Vom Ideenstern zum Text",
-			"steps": [
-				{
-					"label": "Sammeln",
-					"text": "Tag · Ort · Ablauf",
-					"detail": "Sammle zunächst mehrere Ideen ohne sofort auszuformulieren."
-				},
-				{
-					"label": "Auswählen",
-					"text": "Was braucht mein Publikum?",
-					"detail": "Streiche Angaben, die für dein Schreibziel nicht helfen."
-				},
-				{
-					"label": "Ordnen",
-					"text": "Abgabe → Auswahl",
-					"detail": "Ordne die Informationen logisch und plane Absätze."
-				}
-			]
-		}
+		"extension": "Schreibe einen kurzen Text mit Überschrift, Absätzen und Rand von Hand. Bitte eine Person, eine wichtige Angabe darin zu finden."
 	},
 	{
 		"id": "d5-erzaehlen",
@@ -1756,27 +1315,6 @@
 					"Wörtliche Rede passt in die Handlung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "story",
-			"title": "Ein Ereignis bekommt einen Verlauf",
-			"steps": [
-				{
-					"label": "Erzählsituation",
-					"text": "Sami holt seine Jacke",
-					"detail": "Figur, Ort und Zeit machen den Anfang verständlich."
-				},
-				{
-					"label": "Ereignis",
-					"text": "Hinter der Bühne klirrt es",
-					"detail": "Geräusche, Wahrnehmungen und gezielte Details steigern die Erwartung."
-				},
-				{
-					"label": "Ausgang",
-					"text": "Der Schlüssel wird gefunden",
-					"detail": "Die Auflösung greift das begonnene Problem auf."
-				}
-			]
 		}
 	},
 	{
@@ -1837,27 +1375,6 @@
 					"Ich erkläre meinen Anschluss."
 				]
 			}
-		},
-		"visual": {
-			"kind": "story",
-			"title": "Den Faden einer Geschichte behalten",
-			"steps": [
-				{
-					"label": "Vorgaben",
-					"text": "Ich · Bücherei · Vergangenheit",
-					"detail": "Perspektive, Ort und Zeitform stehen bereits fest."
-				},
-				{
-					"label": "Offene Spur",
-					"text": "Piepsen und rote Schnur",
-					"detail": "Die Fortsetzung greift eine Spur auf, statt alles auszutauschen."
-				},
-				{
-					"label": "Neue Handlung",
-					"text": "Eine passende Entdeckung",
-					"detail": "Erfinde Neues innerhalb der bisherigen Welt und des Wissens der Figur."
-				}
-			]
 		}
 	},
 	{
@@ -1913,28 +1430,7 @@
 				]
 			}
 		},
-		"extension": "Lass eine andere Person dein Lesezeichen nur nach deiner Anleitung herstellen. Beobachte, an welchem Schritt eine Nachfrage entsteht, und überarbeite genau diese Stelle.",
-		"visual": {
-			"kind": "flow",
-			"title": "Ein Lesezeichen entsteht",
-			"steps": [
-				{
-					"label": "Vorbereiten",
-					"text": "Papier und Werkzeug",
-					"detail": "Nenne alles, was zum Ausführen nötig ist."
-				},
-				{
-					"label": "Ausführen",
-					"text": "Verzieren → lochen",
-					"detail": "Die Arbeitsschritte haben eine sachlogische Reihenfolge."
-				},
-				{
-					"label": "Abschließen",
-					"text": "Band durchziehen",
-					"detail": "Eine genaue Handlung erklärt, wann das Lesezeichen fertig ist."
-				}
-			]
-		}
+		"extension": "Lass eine andere Person dein Lesezeichen nur nach deiner Anleitung herstellen. Beobachte, an welchem Schritt eine Nachfrage entsteht, und überarbeite genau diese Stelle."
 	},
 	{
 		"id": "d5-ereignis",
@@ -1994,27 +1490,6 @@
 					"Ich erfinde keine Reaktionen."
 				]
 			}
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Aus Notizen wird eine Nachricht",
-			"steps": [
-				{
-					"label": "W-Angaben",
-					"text": "Wer · wann · wo?",
-					"detail": "Nenne den Rahmen des Ereignisses ohne Vermutungen."
-				},
-				{
-					"label": "Ablauf",
-					"text": "Abgabe → Sortieren → Auswahl",
-					"detail": "Ordne die belegten Handlungen zeitlich."
-				},
-				{
-					"label": "Ergebnis",
-					"text": "30 Bücher getauscht",
-					"detail": "Berichte, was sicher feststeht; erfinde keine Stimmung."
-				}
-			]
 		}
 	},
 	{
@@ -2073,27 +1548,6 @@
 					"Ich verwende eine höfliche Schlussformel."
 				]
 			}
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Bitte erreicht ihr Gegenüber",
-			"steps": [
-				{
-					"label": "Kontakt",
-					"text": "Betreff und Anrede",
-					"detail": "Sage, worum es geht, und sprich die Person passend an."
-				},
-				{
-					"label": "Anliegen",
-					"text": "Wunsch mit Grund",
-					"detail": "Erkläre, worum du bittest und warum."
-				},
-				{
-					"label": "Abschluss",
-					"text": "Gruß und Name",
-					"detail": "Ein höflicher Abschluss lässt erkennen, von wem die Nachricht ist."
-				}
-			]
 		}
 	},
 	{
@@ -2155,28 +1609,7 @@
 				]
 			}
 		},
-		"extension": "Tauscht Texte in einer Schreibkonferenz. Halte einen persönlichen Fehlerschwerpunkt fest und prüfe ihn in deinem nächsten Text.",
-		"visual": {
-			"kind": "flow",
-			"title": "Drei Lesegänge, drei Fragen",
-			"steps": [
-				{
-					"label": "Inhalt",
-					"text": "Fehlt eine Angabe?",
-					"detail": "Lies aus Sicht einer Person, die das Ereignis nicht kennt."
-				},
-				{
-					"label": "Sprache",
-					"text": "Ist es verständlich?",
-					"detail": "Prüfe Reihenfolge, Sätze und treffende Wörter."
-				},
-				{
-					"label": "Richtigkeit",
-					"text": "Stimmen Formen und Zeichen?",
-					"detail": "Prüfe Rechtschreibung und Grammatik zuletzt gezielt."
-				}
-			]
-		}
+		"extension": "Tauscht Texte in einer Schreibkonferenz. Halte einen persönlichen Fehlerschwerpunkt fest und prüfe ihn in deinem nächsten Text."
 	},
 	{
 		"id": "d5-textverarbeitung",
@@ -2233,27 +1666,6 @@
 					"Ich begründe eine konkrete Überarbeitung."
 				]
 			}
-		},
-		"visual": {
-			"kind": "flow",
-			"title": "Eine Bildschirmseite verständlich gliedern",
-			"steps": [
-				{
-					"label": "Titel",
-					"text": "Büchertausch",
-					"detail": "Die Überschrift nennt das Thema."
-				},
-				{
-					"label": "Absatz",
-					"text": "Tag und Ort zusammen",
-					"detail": "Zusammengehörige Angaben stehen beieinander."
-				},
-				{
-					"label": "Prüfung",
-					"text": "Seid bitte leise.",
-					"detail": "Ein korrekt geschriebenes Wort kann am falschen Platz stehen."
-				}
-			]
 		}
 	},
 	{
@@ -2314,77 +1726,6 @@
 					"Die Sätze erfüllen verschiedene Zwecke."
 				]
 			}
-		},
-		"visual": {
-			"kind": "register",
-			"title": "Für wen schreibst oder sprichst du?",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Kommst du mit?",
-						"label": "Gespräch mit einer Freundin",
-						"tone": "speech"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Höflich bitten",
-					"text": "An eine Lehrkraft",
-					"detail": "Die höfliche Anrede und die genaue Bitte passen zur Lehrkraft.",
-					"blocks": [
-						{
-							"text": "Entschuldigen Sie,",
-							"label": "Anrede",
-							"tone": "speech"
-						},
-						{
-							"text": "können Sie uns den Weg zeigen?",
-							"label": "Bitte",
-							"tone": "main"
-						}
-					]
-				},
-				{
-					"label": "Auf ein Schild schreiben",
-					"text": "Ohne Zeigegeste verständlich",
-					"detail": "Ein Schild muss den Ort mit Wörtern erklären, weil niemand direkt auf Rückfragen antwortet.",
-					"blocks": [
-						{
-							"text": "Anmeldung",
-							"label": "Handlung",
-							"tone": "noun"
-						},
-						{
-							"text": "am Eingang zur Aula",
-							"label": "genauer Ort",
-							"tone": "place"
-						}
-					]
-				},
-				{
-					"label": "Anschaulich erzählen",
-					"text": "Ein sprachliches Bild",
-					"detail": "Der Vergleich mit Segeln veranschaulicht die Bewegung der Blätter.",
-					"blocks": [
-						{
-							"text": "Die Blätter",
-							"label": "Gegenstand",
-							"tone": "noun"
-						},
-						{
-							"text": "flatterten",
-							"label": "Bewegung",
-							"tone": "predicate"
-						},
-						{
-							"text": "wie kleine Segel.",
-							"label": "Vergleich",
-							"tone": "image"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -2444,157 +1785,6 @@
 					"Meine Verbformen passen zum Subjekt."
 				]
 			}
-		},
-		"visual": {
-			"kind": "wordclasses",
-			"title": "Gleicher Satz, verschiedene Wortaufgaben",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Die",
-						"label": "Artikel",
-						"tone": "neutral"
-					},
-					{
-						"text": "zwei",
-						"label": "Numerale",
-						"tone": "neutral"
-					},
-					{
-						"text": "kleinen",
-						"label": "Adjektiv",
-						"tone": "neutral"
-					},
-					{
-						"text": "Hunde",
-						"label": "Nomen",
-						"tone": "neutral"
-					},
-					{
-						"text": "laufen",
-						"label": "Verb",
-						"tone": "neutral"
-					},
-					{
-						"text": "heute",
-						"label": "Adverb",
-						"tone": "neutral"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Nomen hervorheben",
-					"text": "Wer oder was wird benannt?",
-					"detail": "„Hunde“ benennt die Tiere. Die Wortart bleibt gleich, auch wenn du eine andere Gruppe hervorhebst.",
-					"blocks": [
-						{
-							"text": "Die",
-							"label": "Artikel",
-							"tone": "neutral"
-						},
-						{
-							"text": "zwei",
-							"label": "Numerale",
-							"tone": "neutral"
-						},
-						{
-							"text": "kleinen",
-							"label": "Adjektiv",
-							"tone": "neutral"
-						},
-						{
-							"text": "Hunde",
-							"label": "Nomen",
-							"tone": "noun"
-						},
-						{
-							"text": "laufen",
-							"label": "Verb",
-							"tone": "neutral"
-						},
-						{
-							"text": "heute",
-							"label": "Adverb",
-							"tone": "neutral"
-						}
-					]
-				},
-				{
-					"label": "Adjektiv hervorheben",
-					"text": "Welche Eigenschaft wird genannt?",
-					"detail": "„Kleinen“ beschreibt eine Eigenschaft der Hunde und ist an die Nomengruppe angepasst.",
-					"blocks": [
-						{
-							"text": "Die",
-							"label": "Artikel",
-							"tone": "neutral"
-						},
-						{
-							"text": "zwei",
-							"label": "Numerale",
-							"tone": "neutral"
-						},
-						{
-							"text": "kleinen",
-							"label": "Adjektiv",
-							"tone": "adjective"
-						},
-						{
-							"text": "Hunde",
-							"label": "Nomen",
-							"tone": "neutral"
-						},
-						{
-							"text": "laufen",
-							"label": "Verb",
-							"tone": "neutral"
-						},
-						{
-							"text": "heute",
-							"label": "Adverb",
-							"tone": "neutral"
-						}
-					]
-				},
-				{
-					"label": "Verb hervorheben",
-					"text": "Welche Handlung wird genannt?",
-					"detail": "„Laufen“ ist die finite Verbform; sie passt zum Subjekt im Plural.",
-					"blocks": [
-						{
-							"text": "Die",
-							"label": "Artikel",
-							"tone": "neutral"
-						},
-						{
-							"text": "zwei",
-							"label": "Numerale",
-							"tone": "neutral"
-						},
-						{
-							"text": "kleinen",
-							"label": "Adjektiv",
-							"tone": "neutral"
-						},
-						{
-							"text": "Hunde",
-							"label": "Nomen",
-							"tone": "neutral"
-						},
-						{
-							"text": "laufen",
-							"label": "Verb",
-							"tone": "predicate"
-						},
-						{
-							"text": "heute",
-							"label": "Adverb",
-							"tone": "neutral"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -2649,97 +1839,6 @@
 					"Meine Ersatzformen passen zu beiden Fällen."
 				]
 			}
-		},
-		"visual": {
-			"kind": "case",
-			"title": "Der Fall verändert die Wortgruppe",
-			"initial": {
-				"blocks": [
-					{
-						"text": "der",
-						"label": "Artikel",
-						"tone": "word"
-					},
-					{
-						"text": "flinke",
-						"label": "Adjektiv",
-						"tone": "word"
-					},
-					{
-						"text": "Hund",
-						"label": "Nomen",
-						"tone": "word"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Genitiv bilden",
-					"text": "Wessen?",
-					"detail": "„Das Halsband des flinken Hundes“: Artikel, Adjektiv und Nomen zeigen gemeinsam den Genitiv.",
-					"blocks": [
-						{
-							"text": "des",
-							"label": "Artikel",
-							"tone": "case"
-						},
-						{
-							"text": "flinken",
-							"label": "Adjektiv",
-							"tone": "case"
-						},
-						{
-							"text": "Hundes",
-							"label": "Nomen",
-							"tone": "case"
-						}
-					]
-				},
-				{
-					"label": "Dativ bilden",
-					"text": "Wem?",
-					"detail": "„Mira hilft dem flinken Hund“: Die Wortgruppe steht im Dativ.",
-					"blocks": [
-						{
-							"text": "dem",
-							"label": "Artikel",
-							"tone": "case"
-						},
-						{
-							"text": "flinken",
-							"label": "Adjektiv",
-							"tone": "case"
-						},
-						{
-							"text": "Hund",
-							"label": "Nomen",
-							"tone": "case"
-						}
-					]
-				},
-				{
-					"label": "Akkusativ bilden",
-					"text": "Wen oder was?",
-					"detail": "„Mira sieht den flinken Hund“: Der Artikel den macht den Akkusativ sichtbar.",
-					"blocks": [
-						{
-							"text": "den",
-							"label": "Artikel",
-							"tone": "case"
-						},
-						{
-							"text": "flinken",
-							"label": "Adjektiv",
-							"tone": "case"
-						},
-						{
-							"text": "Hund",
-							"label": "Nomen",
-							"tone": "case"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -2797,77 +1896,6 @@
 					"Die Formen passen zum jeweiligen Satz."
 				]
 			}
-		},
-		"visual": {
-			"kind": "reference",
-			"title": "Ein Bezug bleibt, die Form verändert sich",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Mira",
-						"label": "Name",
-						"tone": "noun"
-					},
-					{
-						"text": "winkt.",
-						"label": "Handlung",
-						"tone": "predicate"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Den Namen ersetzen",
-					"text": "Mira → sie",
-					"detail": "„Sie“ ersetzt hier Mira und steht in der dritten Person Singular.",
-					"blocks": [
-						{
-							"text": "Sie",
-							"label": "Personalpronomen",
-							"tone": "pronoun"
-						},
-						{
-							"text": "winkt.",
-							"label": "Handlung",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Zugehörigkeit zeigen",
-					"text": "Miras Heft → ihr Heft",
-					"detail": "„Ihr“ zeigt hier die Zugehörigkeit zu Mira; es begleitet das Nomen Heft.",
-					"blocks": [
-						{
-							"text": "ihr",
-							"label": "Possessivpronomen",
-							"tone": "pronoun"
-						},
-						{
-							"text": "Heft",
-							"label": "Nomen",
-							"tone": "noun"
-						}
-					]
-				},
-				{
-					"label": "Auf ein Heft hinweisen",
-					"text": "Dieses hier!",
-					"detail": "„Dieses“ weist gezielt auf ein bestimmtes Heft. Es ist ein Demonstrativpronomen.",
-					"blocks": [
-						{
-							"text": "Dieses",
-							"label": "Demonstrativpronomen",
-							"tone": "pronoun"
-						},
-						{
-							"text": "hier gehört Mira.",
-							"label": "eindeutiger Bezug",
-							"tone": "main"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -2922,92 +1950,6 @@
 					"Ich nenne die Altersgleichheit."
 				]
 			}
-		},
-		"visual": {
-			"kind": "comparison",
-			"title": "Der Vergleich bestimmt die Form",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Milo: 38 cm",
-						"label": "Höhe",
-						"tone": "noun"
-					},
-					{
-						"text": "Luna: 45 cm",
-						"label": "Höhe",
-						"tone": "noun"
-					},
-					{
-						"text": "Keks: 31 cm",
-						"label": "Höhe",
-						"tone": "noun"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Einen Unterschied ausdrücken",
-					"text": "größer als",
-					"detail": "Luna misst 45 cm, Milo 38 cm: Der Komparativ mit als drückt den Unterschied aus.",
-					"blocks": [
-						{
-							"text": "Luna ist",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "größer",
-							"label": "Komparativ",
-							"tone": "adjective"
-						},
-						{
-							"text": "als Milo.",
-							"label": "Unterschied",
-							"tone": "comparison"
-						}
-					]
-				},
-				{
-					"label": "Gleichheit ausdrücken",
-					"text": "so alt wie",
-					"detail": "Milo und Luna sind beide fünf Jahre alt. Für die Gleichheit steht so alt wie.",
-					"blocks": [
-						{
-							"text": "Milo ist",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "so alt",
-							"label": "Positiv",
-							"tone": "adjective"
-						},
-						{
-							"text": "wie Luna.",
-							"label": "Gleichheit",
-							"tone": "comparison"
-						}
-					]
-				},
-				{
-					"label": "Den höchsten Grad ausdrücken",
-					"text": "am größten",
-					"detail": "Unter den drei genannten Hunden ist Luna am größten. Der Superlativ nennt den höchsten Grad.",
-					"blocks": [
-						{
-							"text": "Luna ist",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "am größten.",
-							"label": "Superlativ",
-							"tone": "adjective"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3069,107 +2011,6 @@
 					"Mein Futur II hat werden, Partizip und haben."
 				]
 			}
-		},
-		"visual": {
-			"kind": "tense",
-			"title": "Die Verbteile auf einer Zeitlinie",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Ich",
-						"label": "Subjekt",
-						"tone": "subject"
-					},
-					{
-						"text": "finde",
-						"label": "finit · Präsens",
-						"tone": "predicate"
-					},
-					{
-						"text": "das Heft.",
-						"label": "Gegenstand",
-						"tone": "object"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Im Präteritum erzählen",
-					"text": "Ich fand das Heft.",
-					"detail": "„Fand“ ist die finite Form im Präteritum und bezeichnet hier den erzählten Fund.",
-					"blocks": [
-						{
-							"text": "Ich",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "fand",
-							"label": "finit · Präteritum",
-							"tone": "predicate"
-						},
-						{
-							"text": "das Heft.",
-							"label": "Gegenstand",
-							"tone": "object"
-						}
-					]
-				},
-				{
-					"label": "Auf ein früheres Ereignis blicken",
-					"text": "Ich hatte es verlegt.",
-					"detail": "„Hatte verlegt“ ist Plusquamperfekt. Das Verlegen liegt vor dem erzählten Fund; hatte ist finit.",
-					"blocks": [
-						{
-							"text": "Ich",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "hatte",
-							"label": "finit · vorher",
-							"tone": "predicate"
-						},
-						{
-							"text": "es",
-							"label": "Gegenstand",
-							"tone": "object"
-						},
-						{
-							"text": "verlegt.",
-							"label": "Partizip",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Zukünftigen Abschluss zeigen",
-					"text": "Ich werde es beschriftet haben.",
-					"detail": "„Werde beschriftet haben“ ist Futur II: Bis morgen wird die Beschriftung fertig sein. Werde ist der finite Teil.",
-					"blocks": [
-						{
-							"text": "Ich",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "werde",
-							"label": "finit · Ausblick",
-							"tone": "predicate"
-						},
-						{
-							"text": "es",
-							"label": "Gegenstand",
-							"tone": "object"
-						},
-						{
-							"text": "beschriftet haben.",
-							"label": "Partizip + Infinitiv",
-							"tone": "predicate"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3231,82 +2072,6 @@
 					"Ich schreibe „eiskalt“ als Adjektiv richtig."
 				]
 			}
-		},
-		"visual": {
-			"kind": "wordparts",
-			"title": "Wortbausteine verändern Bedeutung und Wortart",
-			"initial": {
-				"blocks": [
-					{
-						"text": "les",
-						"label": "Wortstamm",
-						"tone": "stem"
-					},
-					{
-						"text": "-en",
-						"label": "Infinitivendung",
-						"tone": "ending"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Ein Präfix anfügen",
-					"text": "vorlesen",
-					"detail": "Vor- steht vor dem Stamm les-. Die Endung -en bleibt die Infinitivendung.",
-					"blocks": [
-						{
-							"text": "vor-",
-							"label": "Präfix",
-							"tone": "prefix"
-						},
-						{
-							"text": "les",
-							"label": "Stamm",
-							"tone": "stem"
-						},
-						{
-							"text": "-en",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Ein Suffix anfügen",
-					"text": "lesbar",
-					"detail": "Das Suffix -bar macht hier aus dem Verbstamm ein Adjektiv: Das Buch lässt sich lesen.",
-					"blocks": [
-						{
-							"text": "les",
-							"label": "Stamm",
-							"tone": "stem"
-						},
-						{
-							"text": "-bar",
-							"label": "Suffix",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Zwei Wörter zusammensetzen",
-					"text": "Schultür",
-					"detail": "Das Grundwort Tür steht hinten und bestimmt den Artikel: die Schultür.",
-					"blocks": [
-						{
-							"text": "Schul",
-							"label": "Bestimmungswort",
-							"tone": "prefix"
-						},
-						{
-							"text": "tür",
-							"label": "Grundwort · die Tür",
-							"tone": "stem"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3367,77 +2132,6 @@
 					"Mein Homonym hat zwei erkennbare Bedeutungen."
 				]
 			}
-		},
-		"visual": {
-			"kind": "meaning",
-			"title": "Ähnlich, gegensätzlich oder mehrdeutig?",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Bank",
-						"label": "Welche Bedeutung?",
-						"tone": "word"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Ähnliche Bedeutungen verbinden",
-					"text": "beginnen ↔ anfangen",
-					"detail": "Die Wörter sind hier Synonyme. Im Satz „Die Probe beginnt“ passt auch „fängt an“.",
-					"blocks": [
-						{
-							"text": "beginnen",
-							"label": "Wort",
-							"tone": "word"
-						},
-						{
-							"text": "anfangen",
-							"label": "ähnliche Bedeutung",
-							"tone": "word"
-						}
-					]
-				},
-				{
-					"label": "Gegensätze verbinden",
-					"text": "hell ↔ dunkel",
-					"detail": "Hell und dunkel bezeichnen Gegensätze und sind Antonyme.",
-					"blocks": [
-						{
-							"text": "hell",
-							"label": "Eigenschaft",
-							"tone": "image"
-						},
-						{
-							"text": "dunkel",
-							"label": "Gegenteil",
-							"tone": "comparison"
-						}
-					]
-				},
-				{
-					"label": "Eine Wortform verzweigen",
-					"text": "Bank: Sitzmöbel oder Geldinstitut",
-					"detail": "Der Satzzusammenhang entscheidet: Auf der Bank sitzen oder Geld zur Bank bringen.",
-					"blocks": [
-						{
-							"text": "Bank",
-							"label": "gleiche Wortform",
-							"tone": "stem"
-						},
-						{
-							"text": "Sitzmöbel",
-							"label": "Bedeutung 1",
-							"tone": "noun"
-						},
-						{
-							"text": "Geldinstitut",
-							"label": "Bedeutung 2",
-							"tone": "noun"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3492,137 +2186,6 @@
 					"Ort und Zeit sind klar."
 				]
 			}
-		},
-		"visual": {
-			"kind": "sentence",
-			"title": "Verschiebe eine ganze Wortgruppe ins Vorfeld",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Am Morgen",
-						"label": "Zeit",
-						"tone": "time"
-					},
-					{
-						"text": "gibt",
-						"label": "Prädikat",
-						"tone": "predicate"
-					},
-					{
-						"text": "Nele",
-						"label": "Subjekt",
-						"tone": "subject"
-					},
-					{
-						"text": "dem Hund",
-						"label": "Dativobjekt",
-						"tone": "object"
-					},
-					{
-						"text": "einen Napf.",
-						"label": "Akkusativobjekt",
-						"tone": "object"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Mit dem Subjekt beginnen",
-					"text": "Nele an den Anfang",
-					"detail": "Die ganze Wortgruppe Nele steht vorn; das finite Verb gibt folgt weiterhin an zweiter Satzgliedposition.",
-					"blocks": [
-						{
-							"text": "Nele",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "gibt",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "am Morgen",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "dem Hund",
-							"label": "Dativobjekt",
-							"tone": "object"
-						},
-						{
-							"text": "einen Napf.",
-							"label": "Akkusativobjekt",
-							"tone": "object"
-						}
-					]
-				},
-				{
-					"label": "Mit dem Dativobjekt beginnen",
-					"text": "Dem Hund an den Anfang",
-					"detail": "Die zwei Wörter Dem Hund bleiben als Satzglied zusammen. Das finite Verb folgt direkt danach.",
-					"blocks": [
-						{
-							"text": "Dem Hund",
-							"label": "Dativobjekt",
-							"tone": "object"
-						},
-						{
-							"text": "gibt",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "Nele",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "am Morgen",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "einen Napf.",
-							"label": "Akkusativobjekt",
-							"tone": "object"
-						}
-					]
-				},
-				{
-					"label": "Mit dem Akkusativobjekt beginnen",
-					"text": "Einen Napf an den Anfang",
-					"detail": "Auch diese Wortgruppe lässt sich geschlossen voranstellen. Der Satz behält seine Aussage.",
-					"blocks": [
-						{
-							"text": "Einen Napf",
-							"label": "Akkusativobjekt",
-							"tone": "object"
-						},
-						{
-							"text": "gibt",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "Nele",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "am Morgen",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "dem Hund.",
-							"label": "Dativobjekt",
-							"tone": "object"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3683,112 +2246,6 @@
 					"Linker und rechter Prädikatsteil sind eindeutig markiert."
 				]
 			}
-		},
-		"visual": {
-			"kind": "bracket",
-			"title": "Wie ein mehrteiliges Prädikat die Satzklammer bildet",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Das Mädchen",
-						"label": "Vorfeld · Subjekt",
-						"tone": "subject"
-					},
-					{
-						"text": "liest",
-						"label": "einteiliges Prädikat",
-						"tone": "predicate"
-					},
-					{
-						"text": "das Heft.",
-						"label": "Objekt",
-						"tone": "object"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Trennbares Verb",
-					"text": "schlägt … auf",
-					"detail": "Beim trennbaren Verb ‚aufschlagen‘ bleibt die gebeugte Form ‚schlägt‘ links und der Verbzusatz ‚auf‘ schließt den Satz.",
-					"blocks": [
-						{
-							"text": "Das Mädchen",
-							"label": "Vorfeld",
-							"tone": "subject"
-						},
-						{
-							"text": "schlägt",
-							"label": "linke Klammer",
-							"tone": "predicate"
-						},
-						{
-							"text": "das Heft",
-							"label": "Mittelfeld",
-							"tone": "object"
-						},
-						{
-							"text": "auf.",
-							"label": "rechte Klammer",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Perfekt bilden",
-					"text": "hat … aufgeschlagen",
-					"detail": "Im Perfekt steht das Hilfsverb ‚hat‘ in Position zwei und das Partizip ‚aufgeschlagen‘ am Ende.",
-					"blocks": [
-						{
-							"text": "Das Mädchen",
-							"label": "Vorfeld",
-							"tone": "subject"
-						},
-						{
-							"text": "hat",
-							"label": "linke Klammer",
-							"tone": "predicate"
-						},
-						{
-							"text": "das Heft",
-							"label": "Mittelfeld",
-							"tone": "object"
-						},
-						{
-							"text": "aufgeschlagen.",
-							"label": "rechte Klammer",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Modalverb nutzen",
-					"text": "will … aufschlagen",
-					"detail": "Auch ‚will … aufschlagen‘ bildet mit Hilfs-/Modalverb vorn und Infinitiv am Ende eine Satzklammer.",
-					"blocks": [
-						{
-							"text": "Das Mädchen",
-							"label": "Vorfeld",
-							"tone": "subject"
-						},
-						{
-							"text": "will",
-							"label": "linke Klammer",
-							"tone": "predicate"
-						},
-						{
-							"text": "das Heft",
-							"label": "Mittelfeld",
-							"tone": "object"
-						},
-						{
-							"text": "aufschlagen.",
-							"label": "rechte Klammer",
-							"tone": "predicate"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -3843,157 +2300,6 @@
 					"Meine Umstellung erhält die ganze Wortgruppe."
 				]
 			}
-		},
-		"visual": {
-			"kind": "sentence",
-			"title": "Verschiedene Umstände an den Satzanfang stellen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Heute",
-						"label": "Zeit",
-						"tone": "time"
-					},
-					{
-						"text": "liest",
-						"label": "Prädikat",
-						"tone": "predicate"
-					},
-					{
-						"text": "Nuri",
-						"label": "Subjekt",
-						"tone": "subject"
-					},
-					{
-						"text": "im Garten",
-						"label": "Ort",
-						"tone": "place"
-					},
-					{
-						"text": "leise",
-						"label": "Art und Weise",
-						"tone": "manner"
-					},
-					{
-						"text": "aus Rücksicht.",
-						"label": "Grund",
-						"tone": "reason"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Den Ort voranstellen",
-					"text": "Wo? Im Garten",
-					"detail": "Im Garten antwortet auf Wo?. Die Wortgruppe bleibt auch am Satzanfang ein Lokaladverbiale.",
-					"blocks": [
-						{
-							"text": "Im Garten",
-							"label": "Ort",
-							"tone": "place"
-						},
-						{
-							"text": "liest",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "Nuri",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "heute",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "leise",
-							"label": "Art und Weise",
-							"tone": "manner"
-						},
-						{
-							"text": "aus Rücksicht.",
-							"label": "Grund",
-							"tone": "reason"
-						}
-					]
-				},
-				{
-					"label": "Die Art voranstellen",
-					"text": "Wie? Leise",
-					"detail": "Leise nennt die Art und Weise des Lesens, nicht seinen Grund.",
-					"blocks": [
-						{
-							"text": "Leise",
-							"label": "Art und Weise",
-							"tone": "manner"
-						},
-						{
-							"text": "liest",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "Nuri",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "heute",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "im Garten",
-							"label": "Ort",
-							"tone": "place"
-						},
-						{
-							"text": "aus Rücksicht.",
-							"label": "Grund",
-							"tone": "reason"
-						}
-					]
-				},
-				{
-					"label": "Den Grund voranstellen",
-					"text": "Warum? Aus Rücksicht",
-					"detail": "Aus Rücksicht beantwortet Warum?. Nach dem ganzen Kausaladverbiale folgt das finite Verb.",
-					"blocks": [
-						{
-							"text": "Aus Rücksicht",
-							"label": "Grund",
-							"tone": "reason"
-						},
-						{
-							"text": "liest",
-							"label": "Prädikat",
-							"tone": "predicate"
-						},
-						{
-							"text": "Nuri",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "heute",
-							"label": "Zeit",
-							"tone": "time"
-						},
-						{
-							"text": "im Garten",
-							"label": "Ort",
-							"tone": "place"
-						},
-						{
-							"text": "leise.",
-							"label": "Art und Weise",
-							"tone": "manner"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -4051,102 +2357,6 @@
 					"Ich erkläre beide Verbpositionen."
 				]
 			}
-		},
-		"visual": {
-			"kind": "bracket",
-			"title": "Satzart und Verbposition verändern",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Lina",
-						"label": "Subjekt",
-						"tone": "subject"
-					},
-					{
-						"text": "bleibt",
-						"label": "finit · zweite Position",
-						"tone": "predicate"
-					},
-					{
-						"text": "hier.",
-						"label": "Ort",
-						"tone": "place"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Eine Frage bilden",
-					"text": "Bleibt Lina hier?",
-					"detail": "In dieser Ja-Nein-Frage steht die finite Verbform Bleibt vorne.",
-					"blocks": [
-						{
-							"text": "Bleibt",
-							"label": "finit · erste Position",
-							"tone": "predicate"
-						},
-						{
-							"text": "Lina",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "hier?",
-							"label": "Ort",
-							"tone": "place"
-						}
-					]
-				},
-				{
-					"label": "Einen Weil-Nebensatz bilden",
-					"text": "weil es regnet",
-					"detail": "Weil leitet den Nebensatz ein; regnet steht als finite Verbform am Ende.",
-					"blocks": [
-						{
-							"text": "weil",
-							"label": "Einleitung",
-							"tone": "subordinate"
-						},
-						{
-							"text": "es",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "regnet",
-							"label": "finit · Ende",
-							"tone": "predicate"
-						}
-					]
-				},
-				{
-					"label": "Den Nebensatz voranstellen",
-					"text": "Weil es regnet, bleibt Lina hier.",
-					"detail": "Der ganze Nebensatz steht vor dem Hauptsatz. Nach dem Komma folgt direkt bleibt.",
-					"blocks": [
-						{
-							"text": "Weil es regnet,",
-							"label": "Nebensatz",
-							"tone": "subordinate"
-						},
-						{
-							"text": "bleibt",
-							"label": "finit · Hauptsatz",
-							"tone": "predicate"
-						},
-						{
-							"text": "Lina",
-							"label": "Subjekt",
-							"tone": "subject"
-						},
-						{
-							"text": "hier.",
-							"label": "Ort",
-							"tone": "place"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -4201,86 +2411,6 @@
 					"Mein Merksatz verwendet beide Wörter korrekt."
 				]
 			}
-		},
-		"visual": {
-			"kind": "vowel",
-			"title": "Ein langer Vokal, verschiedene Schreibungen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Tal",
-						"label": "langes a ohne Zusatz",
-						"tone": "vowel"
-					}
-				],
-				"length": "long"
-			},
-			"steps": [
-				{
-					"label": "Dehnungs-h untersuchen",
-					"text": "Wahl",
-					"detail": "In Wahl steht nach dem langen a ein Dehnungs-h. Der lange Klang allein sagt das h nicht voraus.",
-					"blocks": [
-						{
-							"text": "Wa",
-							"label": "langer Vokal",
-							"tone": "vowel"
-						},
-						{
-							"text": "h",
-							"label": "Dehnungszeichen",
-							"tone": "marker"
-						},
-						{
-							"text": "l",
-							"label": "Konsonant",
-							"tone": "stem"
-						}
-					],
-					"length": "long"
-				},
-				{
-					"label": "Langes i untersuchen",
-					"text": "Brief",
-					"detail": "In Brief wird der lange i-Laut als ie geschrieben. Tiger zeigt, dass es auch andere Schreibweisen gibt.",
-					"blocks": [
-						{
-							"text": "Br",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "ie",
-							"label": "langer i-Laut",
-							"tone": "vowel"
-						},
-						{
-							"text": "f",
-							"label": "Ende",
-							"tone": "stem"
-						}
-					],
-					"length": "long"
-				},
-				{
-					"label": "Doppelvokal untersuchen",
-					"text": "See",
-					"detail": "See schreibt den langen e-Laut mit ee. Die konkrete Wortschreibung musst du kennen oder nachschlagen.",
-					"blocks": [
-						{
-							"text": "S",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "ee",
-							"label": "langer e-Laut",
-							"tone": "vowel"
-						}
-					],
-					"length": "long"
-				}
-			]
 		}
 	},
 	{
@@ -4335,116 +2465,6 @@
 					"Ich erkläre die Buchstaben am Ende."
 				]
 			}
-		},
-		"visual": {
-			"kind": "vowel",
-			"title": "Vokallänge und folgende Buchstaben vergleichen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "R",
-						"label": "Anfang",
-						"tone": "stem"
-					},
-					{
-						"text": "a",
-						"label": "lang",
-						"tone": "vowel"
-					},
-					{
-						"text": "te",
-						"label": "Ende",
-						"tone": "stem"
-					}
-				],
-				"length": "long"
-			},
-			"steps": [
-				{
-					"label": "Rate mit Ratte vergleichen",
-					"text": "Ratte: kurzes a, tt",
-					"detail": "Ratte bezeichnet das Tier. Der kurze betonte Vokal steht hier vor dem verdoppelten t.",
-					"blocks": [
-						{
-							"text": "R",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "a",
-							"label": "kurz",
-							"tone": "vowel"
-						},
-						{
-							"text": "tt",
-							"label": "Doppelkonsonant",
-							"tone": "marker"
-						},
-						{
-							"text": "e",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					],
-					"length": "short"
-				},
-				{
-					"label": "Den k-Laut untersuchen",
-					"text": "backen: kurzes a, ck",
-					"detail": "Beim üblichen Schärfungsmuster steht für den k-Laut ck statt kk.",
-					"blocks": [
-						{
-							"text": "b",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "a",
-							"label": "kurz",
-							"tone": "vowel"
-						},
-						{
-							"text": "ck",
-							"label": "k-Laut",
-							"tone": "marker"
-						},
-						{
-							"text": "en",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					],
-					"length": "short"
-				},
-				{
-					"label": "Den z-Laut untersuchen",
-					"text": "Katze: kurzes a, tz",
-					"detail": "Nach dem kurzen betonten a steht hier tz statt zz.",
-					"blocks": [
-						{
-							"text": "K",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "a",
-							"label": "kurz",
-							"tone": "vowel"
-						},
-						{
-							"text": "tz",
-							"label": "z-Laut",
-							"tone": "marker"
-						},
-						{
-							"text": "e",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					],
-					"length": "short"
-				}
-			]
 		}
 	},
 	{
@@ -4502,87 +2522,6 @@
 					"Ich unterscheide beide Prüfwege."
 				]
 			}
-		},
-		"visual": {
-			"kind": "extension",
-			"title": "Eine Endung macht den Stamm hörbar",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Hun?",
-						"label": "Endlaut unsicher",
-						"tone": "stem"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Das Nomen verlängern",
-					"text": "Hund → Hunde",
-					"detail": "Vor dem e in Hunde hörst du d. Die Prüfform sichert die Schreibung Hund.",
-					"blocks": [
-						{
-							"text": "Hun",
-							"label": "Stamm",
-							"tone": "stem"
-						},
-						{
-							"text": "d",
-							"label": "geprüfter Buchstabe",
-							"tone": "marker"
-						},
-						{
-							"text": "e",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Ein weiteres Nomen prüfen",
-					"text": "Korb → Körbe",
-					"detail": "Körbe macht den Buchstaben b vor einem Vokal hörbar. Das o wird in der Pluralform zum Umlaut ö.",
-					"blocks": [
-						{
-							"text": "Kör",
-							"label": "Stamm mit Umlaut",
-							"tone": "stem"
-						},
-						{
-							"text": "b",
-							"label": "geprüfter Buchstabe",
-							"tone": "marker"
-						},
-						{
-							"text": "e",
-							"label": "Endung",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Ein Adjektiv verlängern",
-					"text": "gelb → gelbes Blatt",
-					"detail": "In gelbes folgt auf b ein Vokal. So prüfst du das Adjektiv ohne nach einem bloß ähnlichen Wort zu suchen.",
-					"blocks": [
-						{
-							"text": "gel",
-							"label": "Stamm",
-							"tone": "stem"
-						},
-						{
-							"text": "b",
-							"label": "geprüfter Buchstabe",
-							"tone": "marker"
-						},
-						{
-							"text": "es Blatt",
-							"label": "Endung und Nomen",
-							"tone": "ending"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -4643,102 +2582,6 @@
 					"Die Lösungshilfe nennt die passende Wortart- oder Bedeutungsprobe."
 				]
 			}
-		},
-		"visual": {
-			"kind": "spelling",
-			"title": "Wortart- und Bedeutungsprobe am gleich klingenden Wort",
-			"initial": {
-				"blocks": [
-					{
-						"text": "seit",
-						"label": "Zeit · Präposition",
-						"tone": "time"
-					},
-					{
-						"text": "Montag",
-						"label": "Nomen",
-						"tone": "noun"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Mit ‚ihr‘ prüfen → Verb",
-					"text": "Ihr seid bereit.",
-					"detail": "Steht das Verb zu ‚ihr‘ in einer Form von ‚sein‘ (wir sind, ihr seid), endet es auf d.",
-					"blocks": [
-						{
-							"text": "Ihr",
-							"label": "Pronomen",
-							"tone": "pronoun"
-						},
-						{
-							"text": "seid",
-							"label": "Verb · sein",
-							"tone": "predicate"
-						},
-						{
-							"text": "bereit.",
-							"label": "Adjektiv",
-							"tone": "adjective"
-						}
-					]
-				},
-				{
-					"label": "Handlung oder Menge?",
-					"text": "Es fiel viel Schnee.",
-					"detail": "‚fiel‘ ist das Präteritum von ‚fallen‘; ‚viel‘ beschreibt eine große Menge (Gegenteil von ‚wenig‘).",
-					"blocks": [
-						{
-							"text": "Es",
-							"label": "Subjekt",
-							"tone": "pronoun"
-						},
-						{
-							"text": "fiel",
-							"label": "Verb · fallen",
-							"tone": "predicate"
-						},
-						{
-							"text": "viel",
-							"label": "Menge",
-							"tone": "adjective"
-						},
-						{
-							"text": "Schnee.",
-							"label": "Nomen",
-							"tone": "noun"
-						}
-					]
-				},
-				{
-					"label": "‚noch einmal‘ oder ‚gegen‘?",
-					"text": "wieder … wider",
-					"detail": "‚wieder‘ mit ie steht für erneut oder zurück; ‚wider‘ mit i bedeutet ‚gegen‘, etwa in ‚widersprechen‘.",
-					"blocks": [
-						{
-							"text": "Sie",
-							"label": "Subjekt",
-							"tone": "pronoun"
-						},
-						{
-							"text": "kommt",
-							"label": "Verb",
-							"tone": "predicate"
-						},
-						{
-							"text": "wieder,",
-							"label": "noch einmal",
-							"tone": "time"
-						},
-						{
-							"text": "nicht wider Willen.",
-							"label": "gegen",
-							"tone": "reason"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -4799,84 +2642,6 @@
 					"Ich verlängere „Haus“ richtig."
 				]
 			}
-		},
-		"visual": {
-			"kind": "capital",
-			"title": "Kontext und Vokallänge verändern die Schreibung",
-			"initial": {
-				"blocks": [
-					{
-						"text": "lesen",
-						"label": "Verb · klein",
-						"tone": "predicate"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Einen Artikel ergänzen",
-					"text": "beim Lesen",
-					"detail": "Beim bedeutet bei dem. Lesen wird hier wie ein Nomen gebraucht und beginnt groß.",
-					"blocks": [
-						{
-							"text": "beim",
-							"label": "bei dem",
-							"tone": "article"
-						},
-						{
-							"text": "Lesen",
-							"label": "nominalisiert · groß",
-							"tone": "noun"
-						}
-					]
-				},
-				{
-					"label": "Nach kurzem u schreiben",
-					"text": "muss",
-					"detail": "In muss steht nach dem kurzen betonten u ein ss.",
-					"blocks": [
-						{
-							"text": "m",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "u",
-							"label": "kurz",
-							"tone": "vowel"
-						},
-						{
-							"text": "ss",
-							"label": "s-Schreibung",
-							"tone": "marker"
-						}
-					],
-					"length": "short"
-				},
-				{
-					"label": "Nach langem u schreiben",
-					"text": "Fuß",
-					"detail": "In Fuß steht nach dem langen u ein ß. Das ist kein allgemeines Zeichen für jedes Wortende.",
-					"blocks": [
-						{
-							"text": "F",
-							"label": "Anfang",
-							"tone": "stem"
-						},
-						{
-							"text": "u",
-							"label": "lang",
-							"tone": "vowel"
-						},
-						{
-							"text": "ß",
-							"label": "s-Schreibung",
-							"tone": "marker"
-						}
-					],
-					"length": "long"
-				}
-			]
 		}
 	},
 	{
@@ -4937,92 +2702,6 @@
 					"Die Sätze passen zusammen und sind fehlerfrei."
 				]
 			}
-		},
-		"visual": {
-			"kind": "capital",
-			"title": "Signale für nominalisierte Verben und Adjektive",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Wir",
-						"label": "Subjekt",
-						"tone": "pronoun"
-					},
-					{
-						"text": "lesen",
-						"label": "Verb · klein",
-						"tone": "predicate"
-					},
-					{
-						"text": "laut.",
-						"label": "Adverb · klein",
-						"tone": "adjective"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Versteckten Artikel auflösen",
-					"text": "beim (= bei dem) Lesen",
-					"detail": "Verschmolzene Präpositionen wie ‚beim‘, ‚zum‘, ‚am‘ enthalten einen Artikel und machen das Verb zum Nomen.",
-					"blocks": [
-						{
-							"text": "beim",
-							"label": "bei + dem",
-							"tone": "marker"
-						},
-						{
-							"text": "Lesen",
-							"label": "nominalisiert · groß",
-							"tone": "noun"
-						}
-					]
-				},
-				{
-					"label": "Adjektiv dazwischen",
-					"text": "das laute Lesen",
-					"detail": "Steht ein Adjektiv zwischen Artikel und Kern, bleibt das Adjektiv klein und das Kernwort groß.",
-					"blocks": [
-						{
-							"text": "das",
-							"label": "Artikel",
-							"tone": "case"
-						},
-						{
-							"text": "laute",
-							"label": "Adjektiv · klein",
-							"tone": "adjective"
-						},
-						{
-							"text": "Lesen",
-							"label": "Kern · groß",
-							"tone": "noun"
-						}
-					]
-				},
-				{
-					"label": "Mengenangabe nutzen",
-					"text": "etwas Spannendes",
-					"detail": "Steht nach ‚etwas‘, ‚nichts‘, ‚viel‘, ‚wenig‘ oder ‚alles‘ ein allein gebrauchtes Adjektiv ohne eigenes Bezugsnomen dahinter, wird es als Nomen großgeschrieben (‚viel Gutes‘, aber ‚viel gutes Essen‘).",
-					"blocks": [
-						{
-							"text": "etwas",
-							"label": "Signalwort",
-							"tone": "marker"
-						},
-						{
-							"text": "Spannendes",
-							"label": "nominalisiert · groß",
-							"tone": "noun"
-						},
-						{
-							"text": "entdecken",
-							"label": "Verb · klein",
-							"tone": "predicate"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -5083,87 +2762,6 @@
 					"Das Ausrufezeichen bleibt in der Rede."
 				]
 			}
-		},
-		"visual": {
-			"kind": "speech",
-			"title": "Den Begleitsatz verschieben, die Zeichen anpassen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Ich komme morgen.",
-						"label": "gesprochene Äußerung",
-						"tone": "speech"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Begleitsatz nach vorne",
-					"text": "Mia sagt: „Ich komme morgen.“",
-					"detail": "Nach dem vorangestellten Begleitsatz steht der Doppelpunkt; der Punkt gehört in die Rede.",
-					"blocks": [
-						{
-							"text": "Mia sagt",
-							"label": "Begleitsatz",
-							"tone": "report"
-						},
-						{
-							"text": ":",
-							"label": "Doppelpunkt",
-							"tone": "marker"
-						},
-						{
-							"text": "„Ich komme morgen.“",
-							"label": "Rede",
-							"tone": "speech"
-						}
-					]
-				},
-				{
-					"label": "Begleitsatz nach hinten",
-					"text": "„Ich komme morgen“, sagt Mia.",
-					"detail": "Der Punkt der Aussage entfällt vor der schließenden Rede. Das Komma steht außerhalb.",
-					"blocks": [
-						{
-							"text": "„Ich komme morgen“",
-							"label": "Rede ohne Punkt",
-							"tone": "speech"
-						},
-						{
-							"text": ",",
-							"label": "Komma außen",
-							"tone": "marker"
-						},
-						{
-							"text": "sagt Mia.",
-							"label": "Begleitsatz",
-							"tone": "report"
-						}
-					]
-				},
-				{
-					"label": "Begleitsatz einschieben",
-					"text": "„Ich“, sagt Mia, „komme morgen.“",
-					"detail": "Die beiden Kommas stehen außerhalb der Anführungszeichen; komme setzt denselben Satz klein fort.",
-					"blocks": [
-						{
-							"text": "„Ich“",
-							"label": "erster Teil",
-							"tone": "speech"
-						},
-						{
-							"text": ", sagt Mia,",
-							"label": "Begleitsatz mit Kommas",
-							"tone": "report"
-						},
-						{
-							"text": "„komme morgen.“",
-							"label": "Fortsetzung",
-							"tone": "speech"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -5221,92 +2819,6 @@
 					"Der Nebensatz hat ein Komma danach."
 				]
 			}
-		},
-		"visual": {
-			"kind": "commas",
-			"title": "Kommas an sichtbaren Grenzen setzen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "Mira bleibt.",
-						"label": "Hauptsatz",
-						"tone": "main"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Einen Nebensatz anhängen",
-					"text": "Mira bleibt, weil sie hilft.",
-					"detail": "Das Komma trennt den Hauptsatz vom vollständigen Weil-Nebensatz.",
-					"blocks": [
-						{
-							"text": "Mira bleibt",
-							"label": "Hauptsatz",
-							"tone": "main"
-						},
-						{
-							"text": ",",
-							"label": "Grenze",
-							"tone": "marker"
-						},
-						{
-							"text": "weil sie hilft.",
-							"label": "Nebensatz",
-							"tone": "subordinate"
-						}
-					]
-				},
-				{
-					"label": "Den Nebensatz voranstellen",
-					"text": "Weil sie hilft, bleibt Mira.",
-					"detail": "Das Komma wandert mit der Satzgrenze hinter den vorangestellten Nebensatz.",
-					"blocks": [
-						{
-							"text": "Weil sie hilft",
-							"label": "Nebensatz",
-							"tone": "subordinate"
-						},
-						{
-							"text": ",",
-							"label": "Grenze",
-							"tone": "marker"
-						},
-						{
-							"text": "bleibt Mira.",
-							"label": "Hauptsatz",
-							"tone": "main"
-						}
-					]
-				},
-				{
-					"label": "Eine Aufzählung bilden",
-					"text": "Papier, Stifte und Kleber",
-					"detail": "Das Komma trennt Papier und Stifte. Vor dem einfachen und steht hier keines.",
-					"blocks": [
-						{
-							"text": "Papier",
-							"label": "Teil 1",
-							"tone": "noun"
-						},
-						{
-							"text": ",",
-							"label": "Trennung",
-							"tone": "marker"
-						},
-						{
-							"text": "Stifte",
-							"label": "Teil 2",
-							"tone": "noun"
-						},
-						{
-							"text": "und Kleber",
-							"label": "Verbindung + Teil 3",
-							"tone": "noun"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -5361,72 +2873,6 @@
 					"Ich erkenne die Wortgrenze in Schulhof."
 				]
 			}
-		},
-		"visual": {
-			"kind": "syllables",
-			"title": "Silbenbögen und erlaubte Trennstellen",
-			"initial": {
-				"blocks": [
-					{
-						"text": "backen",
-						"label": "noch ungetrennt",
-						"tone": "stem"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "backen trennen",
-					"text": "ba-cken",
-					"detail": "Die beiden Silbenabschnitte sind ba und cken. Die Gruppe ck bleibt zusammen.",
-					"blocks": [
-						{
-							"text": "ba",
-							"label": "Abschnitt 1",
-							"tone": "syllable"
-						},
-						{
-							"text": "cken",
-							"label": "Abschnitt 2 · ck zusammen",
-							"tone": "syllable"
-						}
-					]
-				},
-				{
-					"label": "waschen trennen",
-					"text": "wa-schen",
-					"detail": "Sch gehört zusammen und steht hier vollständig im zweiten Abschnitt.",
-					"blocks": [
-						{
-							"text": "wa",
-							"label": "Abschnitt 1",
-							"tone": "syllable"
-						},
-						{
-							"text": "schen",
-							"label": "Abschnitt 2 · sch zusammen",
-							"tone": "syllable"
-						}
-					]
-				},
-				{
-					"label": "Katze trennen",
-					"text": "Kat-ze",
-					"detail": "Zwischen den Vokalbuchstaben stehen t und z. Der letzte Konsonantenbuchstabe geht in die nächste Zeile.",
-					"blocks": [
-						{
-							"text": "Kat",
-							"label": "Abschnitt 1",
-							"tone": "syllable"
-						},
-						{
-							"text": "ze",
-							"label": "Abschnitt 2",
-							"tone": "syllable"
-						}
-					]
-				}
-			]
 		}
 	},
 	{
@@ -5482,87 +2928,6 @@
 				]
 			}
 		},
-		"extension": "Schlage zwei Wörter aus einem eigenen Entwurf nach. Halte Stichwort, benötigte Angabe und korrigierte Form fest.",
-		"visual": {
-			"kind": "dictionary",
-			"title": "Von einer Wortform zum geordneten Eintrag",
-			"initial": {
-				"blocks": [
-					{
-						"text": "gefunden",
-						"label": "gesuchte Wortform",
-						"tone": "word"
-					}
-				]
-			},
-			"steps": [
-				{
-					"label": "Ein Verb nachschlagen",
-					"text": "gefunden → finden",
-					"detail": "Suche unter f nach dem Infinitiv finden. Im Eintrag steht gefunden als Partizip.",
-					"blocks": [
-						{
-							"text": "gefunden",
-							"label": "Suchform",
-							"tone": "word"
-						},
-						{
-							"text": "finden",
-							"label": "Stichwort",
-							"tone": "entry"
-						},
-						{
-							"text": "Part. II: gefunden",
-							"label": "Formangabe",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Ein Nomen nachschlagen",
-					"text": "Bücher → Buch",
-					"detail": "Der Plural Bücher führt zum Stichwort Buch unter b. Der Eintrag nennt den Plural.",
-					"blocks": [
-						{
-							"text": "Bücher",
-							"label": "Suchform",
-							"tone": "word"
-						},
-						{
-							"text": "Buch",
-							"label": "Stichwort",
-							"tone": "entry"
-						},
-						{
-							"text": "das · Pl.: Bücher",
-							"label": "Artikel und Plural",
-							"tone": "ending"
-						}
-					]
-				},
-				{
-					"label": "Eine Schreibung prüfen",
-					"text": "Interwiev → Interview",
-					"detail": "Prüfe die Schreibung unter i. Das Stichwort lautet Interview; die Pluralform heißt Interviews.",
-					"blocks": [
-						{
-							"text": "Interwiev",
-							"label": "zu prüfende Form",
-							"tone": "word"
-						},
-						{
-							"text": "Interview",
-							"label": "Stichwort",
-							"tone": "entry"
-						},
-						{
-							"text": "das · Pl.: Interviews",
-							"label": "Artikel und Plural",
-							"tone": "ending"
-						}
-					]
-				}
-			]
-		}
+		"extension": "Schlage zwei Wörter aus einem eigenen Entwurf nach. Halte Stichwort, benötigte Angabe und korrigierte Form fest."
 	}
 ]

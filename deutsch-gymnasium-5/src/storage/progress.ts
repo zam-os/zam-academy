@@ -1,5 +1,6 @@
 import { findLesson, LESSONS } from "../curriculum";
 import { canReview, checkCases } from "../practice";
+import { goalKey, solvedKey, studioDone } from "../studio/stars";
 import type { Level } from "../types";
 
 export const STORAGE_KEY = "deutsch_gym5_progress_v1";
@@ -11,6 +12,10 @@ export interface Progress {
 	cases: Record<string, string[]>;
 	drafts: Record<string, string>;
 	writingDone: string[];
+	/** Workshop goals reached, as "lesson:goal" (goal 1 to 3). */
+	goals: string[];
+	/** Practice tasks solved, as "lesson:level:task". */
+	solved: string[];
 }
 export const freshProgress = (): Progress => ({
 	level: 1,
@@ -18,6 +23,8 @@ export const freshProgress = (): Progress => ({
 	cases: {},
 	drafts: {},
 	writingDone: [],
+	goals: [],
+	solved: [],
 });
 export function parseProgress(raw: string | null): Progress {
 	const base = freshProgress();
@@ -57,6 +64,23 @@ export function parseProgress(raw: string | null): Progress {
 		base.writingDone = list(data.writingDone, keys).filter((k) =>
 			canReview(base.drafts[k] ?? ""),
 		);
+		// Both fields arrived with the step-by-step lessons. Progress stored
+		// before that simply has none of them and keeps everything else.
+		const known = (value: unknown, shape: RegExp): string[] =>
+			Array.isArray(value)
+				? [
+						...new Set(
+							value.filter(
+								(v): v is string =>
+									typeof v === "string" &&
+									shape.test(v) &&
+									ids.has(v.split(":")[0]),
+							),
+						),
+					]
+				: [];
+		base.goals = known(data.goals, /^[a-z0-9-]+:[123]$/);
+		base.solved = known(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/);
 		return base;
 	} catch {
 		return base;
@@ -70,8 +94,17 @@ interface PendingChanges {
 	cases: Map<string, number>;
 	drafts: Map<string, number>;
 	writing: Map<string, number>;
+	goals: Map<string, number>;
+	solved: Map<string, number>;
 }
-const kinds = ["quiz", "cases", "drafts", "writing"] as const;
+const kinds = [
+	"quiz",
+	"cases",
+	"drafts",
+	"writing",
+	"goals",
+	"solved",
+] as const;
 let revision = 0;
 const pending = new WeakMap<Progress, PendingChanges>();
 const emptyChanges = (): PendingChanges => ({
@@ -79,6 +112,8 @@ const emptyChanges = (): PendingChanges => ({
 	cases: new Map(),
 	drafts: new Map(),
 	writing: new Map(),
+	goals: new Map(),
+	solved: new Map(),
 });
 function changesFor(progress: Progress): PendingChanges {
 	let changes = pending.get(progress);
@@ -114,6 +149,11 @@ function mergeProgress(
 		if (local.cases[id]) merged.cases[id] = [...local.cases[id]];
 		else delete merged.cases[id];
 	}
+	// Reached goals and solved tasks are only ever added, never taken away.
+	for (const kind of ["goals", "solved"] as const)
+		for (const key of changes[kind].keys())
+			if (local[kind].includes(key) && !merged[kind].includes(key))
+				merged[kind].push(key);
 	const keys = new Set([...changes.drafts.keys(), ...changes.writing.keys()]);
 	for (const key of keys) {
 		const draftChanged = changes.drafts.has(key);
@@ -215,6 +255,21 @@ export function submitCaseAnswers(
 	mark(progress, "cases", id);
 	progress.cases[id] = [...values];
 }
+export function recordGoal(progress: Progress, id: string, goal: number): void {
+	const key = goalKey(id, goal);
+	mark(progress, "goals", key);
+	if (!progress.goals.includes(key)) progress.goals.push(key);
+}
+export function recordSolved(
+	progress: Progress,
+	id: string,
+	level: Level,
+	task: string,
+): void {
+	const key = solvedKey(id, level, task);
+	mark(progress, "solved", key);
+	if (!progress.solved.includes(key)) progress.solved.push(key);
+}
 export function confirmWriting(
 	progress: Progress,
 	id: string,
@@ -242,21 +297,47 @@ export function updateDraft(
 	progress.drafts[key] = bounded;
 	progress.writingDone = progress.writingDone.filter((k) => k !== key);
 }
-export function isComplete(
+/** Has this text been compared with the model, and is it still there? */
+export const compared = (
 	progress: Progress,
 	id: string,
-	level = progress.level,
-): boolean {
-	const lesson = findLesson(id);
+	level: Level,
+): boolean => {
 	const key = writingKey(id, level);
 	return (
-		!!lesson &&
+		progress.writingDone.includes(key) && canReview(progress.drafts[key] ?? "")
+	);
+};
+/**
+ * A finished lesson stays finished whichever level is open: either level
+ * counts. The rule of the first version (quick check, both cases and one
+ * compared text) stays valid, so no earned mark is lost.
+ */
+export function isComplete(progress: Progress, id: string): boolean {
+	const lesson = findLesson(id);
+	if (!lesson) return false;
+	const written = compared(progress, id, 1) || compared(progress, id, 2);
+	const original =
 		progress.quizDone.includes(id) &&
 		checkCases(lesson.cases, progress.cases[id] ?? []).every(Boolean) &&
-		progress.writingDone.includes(key) &&
-		canReview(progress.drafts[key] ?? "")
+		written;
+	// A step-by-step lesson counts through its workshop and the tasks of one
+	// level; a text of one's own is required only where writing is the goal.
+	return (
+		original ||
+		(studioDone(progress, lesson) && (lesson.stage !== "schreiben" || written))
 	);
 }
+/** Has the child already done anything here? */
+export const hasBegun = (progress: Progress): boolean =>
+	[
+		progress.quizDone,
+		progress.writingDone,
+		progress.goals,
+		progress.solved,
+		Object.keys(progress.cases),
+		Object.keys(progress.drafts),
+	].some((list) => list.length > 0);
 export function completion(progress: Progress): {
 	completed: number;
 	total: number;

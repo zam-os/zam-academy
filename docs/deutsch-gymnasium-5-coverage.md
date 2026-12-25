@@ -28,10 +28,21 @@ merge logic and writing self-assessment. Shared foundations are retained, but
 the Gymnasium coverage is independently authored. Dedicated lessons add a
 heard literary passage, fairy-tale and fable interpretation, a bar chart,
 factual event writing, text processing, modal and causal adverbials, word
-meanings and line-end word division. Every lesson has an explorable labelled
-visual. The bar chart changes its emphasis between reading, comparison and
-scope; narrative arcs, timelines, word blocks and scene illustrations connect
-the text to a visible relationship.
+meanings and line-end word division.
+
+### Form of the lessons since version 0.2
+
+Since 25 December 2026 every lesson runs in five steps: a picture that reacts,
+short explanations, a workshop with three rounds, checked tasks on two levels and
+a text of the learner's own with a model comparison. Lesson ids, links,
+materials, quick checks, cases, writing tasks, cards and curriculum bindings are
+unchanged; `cell.json` and `replaces-de-by.json` were not touched. New are the
+pictures, the explanations in short pieces, the 150 workshop rounds, one more
+task per lesson on Level 1 and all tasks on Level 2. A lesson counts as complete
+after the three workshop rounds and all tasks of one level; the own text is
+required in the eight writing lessons and stays an offer in the others. Lessons
+completed under the earlier rule stay complete. The checks are described in the
+[package README](../deutsch-gymnasium-5/README.md).
 
 ## Neighbouring grades and limits
 
@@ -55,10 +66,9 @@ and discussing an authentic film. Further magazine and lexicon texts supplement
 the original factual material.
 
 Free writing is practised through a model and three criteria. Twenty characters
-only unlock comparison; length is not a quality score. A completion mark
-requires a correct quick check, both case decisions and a confirmation tied
-to the compared draft. The two writing levels keep separate drafts and
-completion. Editing removes the old confirmation. localStorage failures leave
+only unlock comparison; length is not a quality score. The mark for a text
+requires a confirmation tied to the compared draft. The two writing levels keep
+separate drafts and marks. Editing removes the old confirmation. localStorage failures leave
 practice usable and display an explicit save warning.
 
 ## Legacy evidence and approved mapping
@@ -128,7 +138,8 @@ The follow-up retains all 46 lesson anchors and 138 atom/item identifiers.
   explaining reasons and applying spelling patterns.
 - The fairy-tale example names the thirteen wise women in Grimm's *Dornröschen*,
   checked against the [1857 primary text](https://de.wikisource.org/wiki/Dornr%C3%B6schen_(1857)).
-- All 19 language/spelling lessons now transform visible words and structures:
+- (Until version 0.1; replaced by the workshops of version 0.2.) All 19
+  language/spelling lessons transform visible words and structures:
   sentence-part order, verb brackets, case forms, pronoun reference, word
   classes, adjective comparison, word parts, meaning relations, vowel length,
   extension probes, capitals, direct speech, commas, syllable division and
