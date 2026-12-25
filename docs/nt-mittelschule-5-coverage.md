@@ -19,6 +19,18 @@ An der bayerischen Mittelschule wird **Natur und Technik** (Jahrgangsstufen 5–
 
 Zeile `(1, 8)` („beurteilen verschiedene Maßnahmen und Verhaltensweisen zur Erhaltung der eigenen Gesundheit“) startet bei Laborsicherheit (`nt5-gefahrstoffe-und-sicherheit`) und verweist zusätzlich auf LB 3 (`nt5-gesund-im-alltag`, `nt5-haltung-und-sport`).
 
+### Form der Lektionen seit Version 0.1
+
+Version 0.1 (2026-12-25, Rang 11 des [Aufwertungskonzepts für Klasse 5](plans/2026-12-24-grade-5-upgrade-concept.md)) ändert, wie die Lektionen arbeiten, nicht, was sie lehren:
+
+- Jede Lektion läuft in fünf Schritten (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) um ein Bild, das reagiert. Die Startseite ist ein Versuchslabor mit vier Räumen; jede geschaffte Lektion stellt ihren Versuch ins Regal.
+- Die Kerngedanken stehen in drei bis vier kurzen Stücken, die Merksätze sind unverändert, und der ausführliche Text bleibt unter „Alles noch einmal lesen“ lesbar. Alle 64 Karten wurden per Wortsuche mit dem sichtbaren Text ihrer Lektion verglichen.
+- Die sechs alten Modelle, die Zeichnungen und die einzelnen Werkstätten wurden zu den reagierenden Bildern und den 96 Runden. Schnellchecks (bis auf eine sprachlich geglättete Begründung), Quellen, Lektions-IDs, Links, Karten und die Lehrplanzuordnung sind unverändert. In `coverage.json` änderten sich nur `evidence`-Texte; sie nennen, was die App jetzt zeigt. Die Belegzeile zu den Trennverfahren nannte „Sedimentieren/Dekantieren“, das die Lektion nicht erklärt; das ist berichtigt.
+- Schreibaufgaben, die ein altes Modell beim Namen nannten, sind umformuliert.
+- Fachlich berichtigte Sätze: In der Musterlösung zu den Jahreszeiten steht für Australien keine Tageslänge von 16 Stunden mehr (so lang wird der Tag dort nicht). Beim langsamen Senken einer Flasche bremst der Bizeps; der Trizeps zieht erst beim kräftigen Strecken. Einseitiges Tragen belastet eine Seite zu stark; von einer dauerhaften Verbiegung der Wirbelsäule ist nicht mehr die Rede.
+- Der Lernstand aus Version 0.0 zählt weiter: Eine geschaffte Lektion behält ihren Werkstatt-Stern und den Stern für Level 1, und Texte bleiben erhalten.
+- Die Küstenlinien des Globus stammen aus Natural Earth (gemeinfrei, siehe `nt-mittelschule-5/src/data/NOTICE.md`); alle anderen Bilder sind vereinfachte eigene Zeichnungen.
+
 ## 2. Geprüfte Quellenangaben (51/51)
 
 Alle 51 Einträge in `nt-mittelschule-5/src/curriculum/outline.json` wurden am `2026-11-14` mit `User-Agent: Mozilla/5.0` abgerufen (jeweils HTTP 200), ihr realer Seitentitel (`<title>`) ausgelesen und als `label` in `outline.json` / `cell.json` hinterlegt; Links öffnen in der App nur auf ausdrücklichen Klick:

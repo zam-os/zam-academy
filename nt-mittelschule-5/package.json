@@ -2,7 +2,7 @@
   "name": "zam-academy-nt-mittelschule-5",
   "version": "0.1.0",
   "private": true,
-  "description": "Natur und Technik for Bavarian Mittelschule Grade 5: scientific inquiry, sun/heat/skin/light, human organ systems, digestion, musculoskeletal system, matter and separation, and linked recall cards.",
+  "description": "Natur und Technik for Bavarian Mittelschule grade 5: 32 step-by-step lessons with experiments that can be set and pictures that react, and linked ZAM cards.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,7 +11,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs"
+    "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs",
+    "check:curriculum": "node scripts/check-curriculum.mjs",
+    "test:browser": "node scripts/verify-browser.mjs"
   },
   "devDependencies": {
     "typescript": "^6.0.3",

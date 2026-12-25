@@ -9,30 +9,53 @@ A ZAM Academy package for Jahrgangsstufe 5 of the Bavarian Mittelschule, aligned
 | 3 · Mensch und Gesundheit | 9 | Four cooperating organ systems, healthy everyday habits, digestive tract, nutrients and energy, evaluating eating habits, skeleton, S-curved spine, joints/muscles as antagonists, back-friendly posture and sport |
 | 4 · Materie, Stoffe und Technik | 5 | Pure substances vs. mixtures in the particle model, states of matter, characteristic substance properties, laboratory separation methods, waste sorting and recycling |
 
-Every lesson has an explanation with a key rule, at least one drawn SVG figure or interactive model (six interactive labs: seasons, thermometer/bimetallic strip, eye & corrective lenses, organ-system torso, arm lever/antagonists, and particle states/mixtures), a quick check with two plausible wrong answers, a workshop (timeline ordering or classification with coloured chips) that is never solved at the start, and two writing tasks: Level 1 with guiding hints, Level 2 as transfer or judgement. A lesson is complete after the quick check, the workshop and the Level 1 self-assessment against a model answer. Writing is not graded automatically and app progress never changes FSRS mastery.
+## How a lesson runs
+
+The start page is „Dein Versuchslabor“: a drawn house with four rooms, one per Lernbereich, and an empty place on the shelves for each of the 32 lessons. Nele and Tarek introduce themselves and guide through the lessons. Every finished lesson puts its experiment on the shelf and a card on „Dein Versuchstisch“. All lessons are open from the start and run in the same five steps:
+
+1. **Entdecken:** set or touch a picture that answers at once, for example turn the Earth, change the colour of a lamp, bend an arm or hold a magnet over a mixture.
+2. **Verstehen:** three or four short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
+3. **Werkstatt:** three rounds, for example sort, put in order, find in a picture, set an experiment, build a sentence or lead a dialogue.
+4. **Üben:** at least three tasks per level, with a tip on Level 1 and in new situations on Level 2.
+5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+
+The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+
+The package has 96 workshop rounds, 96 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 97 new tasks on Level 2 and 64 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off.
+
+| Folder | Content |
+| --- | --- |
+| `src/curriculum/` | full texts, quick checks, writing tasks with models, sources |
+| `src/studio/content/` | explanations, rounds and new tasks of the lessons |
+| `src/studio/scenes/` | the pictures, all drawn in this repository |
+| `src/studio/engine.ts` | rules of the rounds and tasks, without a page |
+| `src/studio/lesson.ts`, `lab.ts` | lesson page and start page |
 
 ## Scope and evidence
 
 [coverage.json](coverage.json) holds all 41 Kompetenzerwartungen verbatim with their lessons; `scripts/check-curriculum.mjs` finds each one in the stored curriculum page (`tests/fixtures/curriculum.html`, SHA-256 `456b05f9d83b5b7b79e6723ebe892bb63f65890bd807947bd29f52a0a213d9b0`). Twelve rows are `supported` rather than `implemented` because physical school experiments, hands-on measurements with real thermometers/scales/glassware, partner work, or personal daily lifestyle routines cannot take place inside an app; the app prepares, models and reflects them (`coverage.json` documents what remains in class).
 
-All drawings and models are inline SVG without external requests. Source links were opened once and their real page titles read (see [docs/nt-mittelschule-5-coverage.md](../docs/nt-mittelschule-5-coverage.md)); they open only on a user click.
+All pictures are SVG drawn in this repository, without external requests; the coasts of the globe come from public-domain Natural Earth data ([src/data/NOTICE.md](src/data/NOTICE.md)). They are simplified, and every lesson says so under „Quellen und Hinweise“. Source links were opened once and their real page titles read (see [docs/nt-mittelschule-5-coverage.md](../docs/nt-mittelschule-5-coverage.md)); they open only on a user click.
 
-Progress, theme and drafts stay in this browser under `nt_ms5_academy_progress_v1` and `nt_ms5_theme`. No accounts, cookies, analytics, external fonts, embeds or background requests. Teacher videos are not part of this initial version; a separate step adds and checks them.
+Progress and texts stay in the `localStorage` of this browser (`nt_ms5_academy_progress_v1`, colour scheme `nt_ms5_theme`, calm view `nt_ms5_motion`). Next to every text field, „Wo bleibt mein Text?“ explains what to do on a shared user account. Resetting the progress deletes the texts too. No accounts, analytics, external fonts, embeds or background requests. Teacher videos are not part of this version; a separate step adds and checks them.
 
 ## Develop and verify
 
 ```sh
 npm ci
 npm run dev           # http://localhost:5243/nt-mittelschule-5/
-npx tsc --noEmit
 npm test
+npm run typecheck
 npm run build
 npm run package:zip
-node scripts/check-curriculum.mjs
+npm run check:curriculum
+npm run test:browser
 ZAM_CORE=file:///absolute/path/to/zam-core/dist/index.js node scripts/validate-cell.mjs
 ```
 
 `npm run package:zip` creates `release/ZAM-Academy-NT-5-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux. `validate-cell.mjs` installs the cell twice in a disposable library, enrols every card and checks idempotence and source links; it never touches a personal library.
+
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
 
 ## Cell contract and publication
 

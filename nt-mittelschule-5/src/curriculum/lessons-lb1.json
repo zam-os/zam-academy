@@ -3,14 +3,18 @@
     "id": "nt5-forscherweg",
     "lb": 1,
     "title": "Wie Naturwissenschaftler forschen",
-    "period": "NT5 LB 1 · Erkenntnisweg",
+    "period": "Erkenntnisweg",
     "intro": "Warum beschlagen kalte Brillen im warmen Zimmer oder löst sich Zucker im heißen Tee schneller? Jede Entdeckung beginnt mit genauem Hinsehen und einer klaren Frage.",
     "paragraphs": [
       "Am Anfang steht ein Alltagsphänomen, also etwas, das du selbst beobachten kannst. Daraus formulierst du eine genaue Fragestellung, zum Beispiel: „Löst sich ein Stück Würfelzucker in warmem Wasser schneller als in kaltem Wasser?“ Bevor du loslegst, überlegst du dir eine begründete Vermutung.",
       "Danach planst du einen einfachen Versuch nach Anleitung und achtest auf die Sicherheitsregeln. Beim Experimentieren untersuchst und vergleichst du genau. Wichtig ist, immer nur eine Bedingung auf einmal zu verändern: Wenn du die Wassertemperatur testest, nimmst du in beiden Gläsern gleich viel Wasser und gleich große Zuckerstücke. Am Schluss wertest du deine Beobachtung aus und prüfst, ob deine Vermutung stimmt."
     ],
     "takeaway": "Der naturwissenschaftliche Erkenntnisweg verläuft in klaren Schritten: Alltagsphänomen beobachten → Frage stellen → Vermutung aufstellen → Versuch mit nur einer veränderten Bedingung durchführen → beobachten und auswerten.",
-    "sourceIds": ["lehrplan", "kx-naturwissenschaft", "kx-experiment"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-naturwissenschaft",
+      "kx-experiment"
+    ],
     "quiz": {
       "question": "Du willst testen, ob sich Salz in warmem Wasser schneller löst als in kaltem. Was muss in beiden Gläsern gleich bleiben?",
       "answer": "Die Wassermenge und die Salzmenge müssen in beiden Gläsern genau gleich groß sein.",
@@ -19,40 +23,6 @@
         "Man nimmt zuerst eine große Portion Grobsalz und im zweiten Glas feines Speisesalz."
       ],
       "explanation": "Nur wenn alle übrigen Bedingungen gleich bleiben (gleiche Wasser- und Salzmenge, gleiches Rühren), erkennst du eindeutig die Wirkung der Temperatur."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Schritte einer Untersuchung ordnen",
-      "instruction": "Bringe die fünf Arbeitsschritte beim naturwissenschaftlichen Forschen in die richtige Reihenfolge von oben nach unten.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Beobachten und eine genaue Fragestellung formulieren",
-          "target": 0,
-          "feedback": "Zuerst beobachtest du genau und stellst eine klare Frage."
-        },
-        {
-          "text": "Eine begründete Vermutung aufstellen",
-          "target": 1,
-          "feedback": "Vor dem Versuch überlegst du, welches Ergebnis du erwartest."
-        },
-        {
-          "text": "Sicherheitsregeln klären und den Versuch nach Anleitung aufbauen",
-          "target": 2,
-          "feedback": "Erst nach dem Sicherheitscheck baust du die Geräte nach Anleitung auf."
-        },
-        {
-          "text": "Versuch durchführen und die Vorgänge genau beobachten",
-          "target": 3,
-          "feedback": "Beim Versuch beobachtest du ohne vorschnell zu raten."
-        },
-        {
-          "text": "Ergebnis auswerten und mit der Vermutung vergleichen",
-          "target": 4,
-          "feedback": "Zum Schluss beantwortest du die Ausgangsfrage und prüfst deine Vermutung."
-        }
-      ],
-      "conclusion": "Mit dieser festen Schrittfolge lassen sich Versuche nachvollziehbar überprüfen und miteinander vergleichen."
     },
     "tasks": {
       "1": {
@@ -81,21 +51,23 @@
           "Dein neuer Plan verändert nur die Papiermarke und hält alle anderen Größen gleich."
         ]
       }
-    },
-    "figures": ["forscherweg"]
+    }
   },
   {
     "id": "nt5-geraete-und-protokoll",
     "lb": 1,
     "title": "Laborgeräte nutzen und Versuche protokollieren",
-    "period": "NT5 LB 1 · Geräte & Protokoll",
+    "period": "Geräte & Protokoll",
     "intro": "Im Fachraum stehen besondere Gläser, Waagen und Werkzeuge bereit. Damit ein Versuch gelingt und jeder ihn wiederholen kann, hältst du Ablauf und Ergebnis genau fest.",
     "paragraphs": [
       "Jedes einfache Laborgerät hat seine eigene Aufgabe: Im Becherglas mischst du Stoffe oder schätzt Flüssigkeitsmengen ab. Das schmale Reagenzglas fasst kleine Stoffproben und steht sicher im Reagenzglasständer. Mit dem Trichter füllst du Flüssigkeiten kleckerfrei um oder hältst ein Filterpapier. Die Lupe vergrößert feine Körner oder Oberflächen, die Waage bestimmt die Masse in Gramm und das Thermometer misst die Temperatur in Grad Celsius.",
       "Ein Versuchsprotokoll ordnet deine Arbeit übersichtlich nach festen Punkten: Frage, Vermutung, Geräte und Materialien, Aufbau und Durchführung, Beobachtung sowie Auswertung. Achte besonders auf den Unterschied zwischen Beobachtung und Auswertung: Unter Beobachtung notierst du nur das, was deine Sinne oder Messgeräte zeigen (zum Beispiel „Die Flüssigkeit trübt sich weiß“). Erst in der Auswertung erklärst du, was das bedeutet."
     ],
     "takeaway": "Nutze jedes Laborgerät sachgerecht nach Anleitung und trenne im Versuchsprotokoll streng zwischen reiner Beobachtung und erklärender Auswertung.",
-    "sourceIds": ["lehrplan", "kx-experiment"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-experiment"
+    ],
     "quiz": {
       "question": "Welcher Satz gehört im Versuchsprotokoll eindeutig in den Abschnitt „Beobachtung“ und noch nicht in die „Auswertung“?",
       "answer": "Nach zehn Sekunden steigen kleine Bläschen auf und das Wasser erwärmt sich auf 38 °C.",
@@ -103,41 +75,7 @@
         "Das Salz löst sich, weil sich Wasserteilchen zwischen die Salzteilchen schieben.",
         "Der Stoff ist ein Wärmeleiter, da Metall die Energie gut weitergibt."
       ],
-      "explanation": "Bläschensehen und eine Temperatur von 38 °C ablesen sind reine Wahrnehmungen und Messwerte. Erklärungen mit Teilchen oder Eigenschaften gehören in die Auswertung."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Passendes Gerät zur Aufgabe wählen",
-      "instruction": "Ordne jede Aufgabe im Fachraum dem passenden Gerät zu.",
-      "categories": [
-        "Becherglas oder Reagenzglas",
-        "Trichter",
-        "Lupe",
-        "Waage oder Thermometer"
-      ],
-      "entries": [
-        {
-          "text": "Kleine Salzprobe mit drei Tropfen Wasser schütteln und prüfen",
-          "target": 0,
-          "feedback": "Richtig: Kleine Proben kommen ins Reagenzglas im Ständer."
-        },
-        {
-          "text": "Zuckerkristalle oder die Körnung von Sand genau betrachten",
-          "target": 2,
-          "feedback": "Stimmt: Die Lupe vergrößert kleine Strukturen deutlich."
-        },
-        {
-          "text": "Wasser sicher durch ein Filterpapier in ein enges Gefäß gießen",
-          "target": 1,
-          "feedback": "Richtig: Der Trichter hält den Filter und verhindert Verschütten."
-        },
-        {
-          "text": "Genau 15 g Kochsalz abwiegen oder 40 °C Wassertemperatur prüfen",
-          "target": 3,
-          "feedback": "Richtig: Masse misst die Waage in Gramm, Temperatur das Thermometer in °C."
-        }
-      ],
-      "conclusion": "Wer für jede Messung und Arbeit das richtige Werkzeug wählt, arbeitet sicher, sauber und genau."
+      "explanation": "Bläschen sehen und 38 °C ablesen: Das sind reine Wahrnehmungen und Messwerte. Erklärungen mit Teilchen oder Eigenschaften gehören in die Auswertung."
     },
     "tasks": {
       "1": {
@@ -166,21 +104,24 @@
           "Die Begründung erklärt den Unterschied zwischen Durchführung und Beobachtung."
         ]
       }
-    },
-    "figures": ["laborgeraete", "versuchsprotokoll"]
+    }
   },
   {
     "id": "nt5-gefahrstoffe-und-sicherheit",
     "lb": 1,
     "title": "Gefahrstoffe erkennen und sicher experimentieren",
-    "period": "NT5 LB 1 · Sicherheit & Gesundheit",
+    "period": "Sicherheit & Gesundheit",
     "intro": "Ob Rohrreiniger im Haushalt oder Spiritus im Fachraum: Manche Stoffe können brennen, die Haut verätzen oder den Augen schaden. Sicherheitsregeln haben immer einen guten Grund.",
     "paragraphs": [
       "Auf vielen Flaschen in Schule und Haushalt kleben rot umrandete Rauten mit schwarzen Zeichen, sogenannte Gefahrstoffpiktogramme. Eine Flamme warnt vor leicht entzündbaren Stoffen, die nicht in die Nähe von Kerzen oder Funken dürfen. Ein Ausrufezeichen weist auf reizende oder gesundheitsschädliche Mittel hin. Tropfen auf Hand und Metall bedeuten Ätzwirkung: Solche Stoffe greifen Haut, Augen und Werkstoffe direkt an.",
       "Jede Sicherheitsregel beim Experimentieren schützt deine Gesundheit gezielt: Eine Schutzbrille hält Spritzer von den empfindlichen Augen fern. Lange Haare werden zusammengebunden, damit sie beim Bücken über das Arbeitsfeld nicht an Flammen geraten oder in Flüssigkeiten tauchen. Im Fachraum isst, trinkst und kostest du niemals unbekannte Stoffe, weil schon kleinste Reste giftig oder reizend sein können."
     ],
     "takeaway": "Gefahrstoffpiktogramme warnen auf einen Blick vor Brand-, Reiz- oder Ätzgefahren; feste Laborregeln wie Schutzbrille und Kostverbot schützen Körper und Gesundheit vorbeugend.",
-    "sourceIds": ["lehrplan", "wp-ghs", "kx-gesundheit"],
+    "sourceIds": [
+      "lehrplan",
+      "wp-ghs",
+      "kx-gesundheit"
+    ],
     "quiz": {
       "question": "Warum darfst du im Natur-und-Technik-Raum niemals eine klare Flüssigkeit durch Probieren untersuchen, auch wenn sie aussieht wie Wasser?",
       "answer": "Viele gefährliche Flüssigkeiten wie Säure oder Alkohol sind ebenfalls farblos und können Schleimhäute verätzen oder vergiften.",
@@ -189,40 +130,6 @@
         "Weil Flüssigkeiten im Becherglas sofort verdampfen, sobald sie die Zunge berühren."
       ],
       "explanation": "Aussehen und Klarheit verraten keine Gefährlichkeit. Viele Lösungen sind glasklar und dennoch stark ätzend oder gesundheitsschädlich."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gefahr und passende Schutzmaßnahme verknüpfen",
-      "instruction": "Ordne jede Gefahrensituation der wichtigsten Schutzregel zu.",
-      "categories": [
-        "Schutzbrille tragen",
-        "Von Zündquellen fernhalten",
-        "Schutzhandschuhe / Vorsicht vor Hautkontakt",
-        "Haare zusammenbinden & Arbeitsplatz frei halten"
-      ],
-      "entries": [
-        {
-          "text": "Reiniger trägt das Ätz-Piktogramm (Tropfen auf Hand und Fläche)",
-          "target": 2,
-          "feedback": "Stimmt: Ätzende Flüssigkeiten schädigen Haut und Gewebe sofort."
-        },
-        {
-          "text": "Auf einer Flasche mit Brennspiritus ist das Flammen-Symbol abgebildet",
-          "target": 1,
-          "feedback": "Richtig: Entzündbare Stoffe und Dämpfe brauchen Abstand zu Feuer und Funken."
-        },
-        {
-          "text": "Beim Umfüllen von Flüssigkeiten könnten Tropfen hochspritzen",
-          "target": 0,
-          "feedback": "Genau: Die Schutzbrille schützt die besonders empfindlichen Augen."
-        },
-        {
-          "text": "Über dem Experimentiertisch steht ein Schrank oder eine Wärmequelle",
-          "target": 3,
-          "feedback": "Richtig: Zusammengebundene Haare und ein freier Tisch verhindern Hängenbleiben und Verschütten."
-        }
-      ],
-      "conclusion": "Jede einzelne Sicherheitsmaßnahme verhindert genau eine bestimmte Verletzung an Augen, Haut oder Atemwegen."
     },
     "tasks": {
       "1": {
@@ -251,21 +158,24 @@
           "Eine sichere Handlungsweise ohne unüberlegtes Anfassen wird empfohlen."
         ]
       }
-    },
-    "figures": ["gefahrstoff-piktogramme"]
+    }
   },
   {
     "id": "nt5-modelle-verstehen",
     "lb": 1,
     "title": "Modelle verwenden und mit der Realität vergleichen",
-    "period": "NT5 LB 1 · Modelle",
+    "period": "Modelle",
     "intro": "Die ganze Erde passt in keinen Rucksack, und winzige Wasserteilchen sieht man mit bloßem Auge nicht. Darum nutzen Naturwissenschaftler Modelle als anschauliche Denkhilfe.",
     "paragraphs": [
       "Ein Modell ist immer eine vereinfachte Nachbildung eines echten Gegenstands oder Vorgangs. Ein Erdglobus zeigt zum Beispiel die Kugelform und die schräge Erdachse sehr deutlich, sodass wir Tag und Nacht erklären können. Genauso hilft ein Hautmodell aus bunten Schaumstoffschichten, den Aufbau unserer dünnen Haut zu begreifen.",
       "Weil ein Modell vieles vereinfacht, darf man es nie mit der Realität verwechseln: Auf dem Globus ist kein echtes Wasser und keine echte Lufthülle, und im Teilchenmodell sind echte Wasserteilchen weder hart noch blau angemalt. Bei jedem Modell lohnt sich deshalb die doppelte Frage: Was zeigt das Modell sehr gut – und wo weicht es von der Wirklichkeit ab?"
     ],
     "takeaway": "Modelle veranschaulichen zu große, zu kleine oder verborgene Dinge der Natur, sind aber immer vereinfacht und zeigen nie alle Eigenschaften der Realität.",
-    "sourceIds": ["lehrplan", "kx-modell", "kx-naturwissenschaft"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-modell",
+      "kx-naturwissenschaft"
+    ],
     "quiz": {
       "question": "Worin unterscheiden sich das gezeichnete Teilchenmodell von Wasser und echtes Wasser aus der Leitung?",
       "answer": "Das Modell zeigt kugelförmige Punkte vergrößert und farbig, um Abstände zu erklären; echte Wasserteilchen sind unvorstellbar klein und nicht bunt.",
@@ -274,38 +184,6 @@
         "Ein Modell muss immer genau genauso groß sein wie das Original."
       ],
       "explanation": "Modelle stellen unsichtbare Dinge stark vergrößert und farblich hervorgehoben dar, damit man Abstände und Bewegung besser versteht."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was passt zum Modell, was zur Wirklichkeit?",
-      "instruction": "Entscheide bei jeder Aussage zum Erdglobus, ob sie den Vorteil des Modells oder einen Unterschied zur echten Erde beschreibt.",
-      "categories": [
-        "Zeigt das Modell gut (Vorteil)",
-        "Weicht von der Wirklichkeit ab (Grenze)"
-      ],
-      "entries": [
-        {
-          "text": "Man kann die schräge Erdachse leicht drehen und beleuchten",
-          "target": 0,
-          "feedback": "Richtig: Tag, Nacht und Jahreszeiten lassen sich so anschaulich zeigen."
-        },
-        {
-          "text": "Gebirge sind fast glatt aufgemalt statt viele Kilometer hoch",
-          "target": 1,
-          "feedback": "Stimmt: Die Höhenunterschiede sind stark vereinfacht dargestellt."
-        },
-        {
-          "text": "Die Ländergrenzen sind als bunte Linien aufgedruckt",
-          "target": 1,
-          "feedback": "Richtig: Auf der echten Erde gibt es keine aufgemalten Staatsgrenzen."
-        },
-        {
-          "text": "Kontinente und Weltmeere lassen sich auf einen Blick vergleichen",
-          "target": 0,
-          "feedback": "Genau: Größenverhältnisse auf der Kugel sind sofort erkennbar."
-        }
-      ],
-      "conclusion": "Gute Naturwissenschaftler wissen immer genau, was ihr Modell erklärt und was nur eine Vereinfachung ist."
     },
     "tasks": {
       "1": {
@@ -334,21 +212,24 @@
           "Der Unterschied zwischen Modellbild und lebendigem Organ wird deutlich."
         ]
       }
-    },
-    "figures": ["modell-vergleich"]
+    }
   },
   {
     "id": "nt5-fachsprache-und-diagramme",
     "lb": 1,
     "title": "Fachsprache, Diagramme und Quellen nutzen",
-    "period": "NT5 LB 1 · Darstellung & Quellen",
+    "period": "Darstellung & Quellen",
     "intro": "„Das Thermometer ging hoch“ klingt im Alltag vertraut, ist im Protokoll aber zu ungenau. Tabellen, Diagramme und die passende Fachsprache machen Ergebnisse eindeutig.",
     "paragraphs": [
       "Messwerte werden zuerst in einer Tabelle gesammelt. Dabei steht im Tabellenkopf sowohl die Messgröße als auch ihre Einheit, also zum Beispiel „Zeit in min“ und „Temperatur in °C“. Möchte man schnell erkennen, wie sich ein Wert verändert hat, überträgt man die Tabelle in ein Liniendiagramm oder zeichnet eine saubere Übersichtsskizze mit klaren Beschriftungsstrichen.",
       "Auch die Wortwahl zählt: Alltagssprache wie „Zucker ist verschwunden“ ersetzt die Fachsprache durch „Zucker hat sich in Wasser gelöst“. Wenn du dich mithilfe verlässlicher Quellen zu einer Frage informierst – etwa in einem Kinderlexikon oder auf Behördenseiten zum UV-Schutz –, suchst du gezielt nach Stichwörtern, liest Überschriften und notierst die wichtigsten Fachbegriffe knapp in eigenen Worten."
     ],
     "takeaway": "Tabellen mit Größe und Einheit sowie Diagramme machen Messungen auf einen Blick sichtbar; Fachsprache beschreibt Phänomene genauer als die Alltagssprache.",
-    "sourceIds": ["lehrplan", "kx-naturwissenschaft", "kx-temperatur"],
+    "sourceIds": [
+      "lehrplan",
+      "kx-naturwissenschaft",
+      "kx-temperatur"
+    ],
     "quiz": {
       "question": "Welche Beschreibung formuliert das Auflösen von Kochsalz in Wasser in genauer Fachsprache?",
       "answer": "Das Kochsalz löst sich vollständig im Wasser und bildet eine klare Salzlösung.",
@@ -357,35 +238,6 @@
         "Das Salz hat sich im Wasser in Luft verwandelt."
       ],
       "explanation": "„Löst sich auf“ und „Lösung“ benennen den Vorgang exakt. Salz verschwindet nicht und wird auch kein Gas, sondern verteilt sich fein im Wasser."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Alltagssprache oder Fachsprache?",
-      "instruction": "Ordne jede Formulierung danach, ob sie Alltagssprache oder genaue naturwissenschaftliche Fachsprache ist.",
-      "categories": ["Alltagssprache", "Fachsprache"],
-      "entries": [
-        {
-          "text": "„Der Topfgriff leitet die Hitze fast gar nicht“ → „Der Kunststoffgriff wirkt als Isolator.“",
-          "target": 1,
-          "feedback": "Richtig: Der Fachbegriff „Isolator“ beschreibt schlechte Wärmeleitung genau."
-        },
-        {
-          "text": "„Das Wasser kocht sprudelnd und wird dabei weniger, weil es wegfliegt.“",
-          "target": 0,
-          "feedback": "Stimmt: „fliegt weg“ ist Alltagssprache; fachsprachlich verdampft das Wasser."
-        },
-        {
-          "text": "„Bei 25 °C liegt die Temperatur höher als beim Gefrierpunkt von Wasser.“",
-          "target": 1,
-          "feedback": "Richtig: Messgröße, genauer Zahlenwert und Einheit °C werden sauber verwendet."
-        },
-        {
-          "text": "„Der Knochen macht im Arm so ein Klapp-Ding.“",
-          "target": 0,
-          "feedback": "Genau: Fachsprachlich heißt diese bewegliche Verbindung „Scharniergelenk“."
-        }
-      ],
-      "conclusion": "Wer Fachbegriffe mit Alltagswissen verknüpft, kann naturwissenschaftliche Vorgänge präzise erklären."
     },
     "tasks": {
       "1": {
@@ -414,7 +266,6 @@
           "Die Formulierung nutzt klare Fachsprache."
         ]
       }
-    },
-    "figures": ["darstellungsformen"]
+    }
   }
 ]
