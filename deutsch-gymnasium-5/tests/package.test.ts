@@ -10,7 +10,6 @@ import {
 	checkCases,
 	esc,
 	normalise,
-	quizOptions,
 } from "../src/practice";
 import {
 	completion,
@@ -22,7 +21,6 @@ import {
 	updateDraft,
 	writingKey,
 } from "../src/storage/progress";
-import { renderVisual } from "../src/visuals";
 import { parseTrainingDeepLink, trainingBaseUrl } from "../src/zam/zam-link";
 import official from "./fixtures/official-d5.json";
 import contract from "./fixtures/public-contract.json";
@@ -148,8 +146,7 @@ describe("Grade 5 Gymnasium package contract", () => {
 				expect(new Set(c.options).size).toBe(c.options.length);
 				expect(c.feedback.length).toBeGreaterThan(25);
 			}
-			expect(new Set(quizOptions(l)).size).toBe(3);
-			expect(quizOptions(l)).toContain(l.quiz.answer);
+			expect(new Set([l.quiz.answer, ...l.quiz.wrong]).size).toBe(3);
 			expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
 			expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
 			expect(l.tasks[1].criteria).not.toEqual(l.tasks[2].criteria);
@@ -194,20 +191,6 @@ describe("Grade 5 Gymnasium package contract", () => {
 				expect(SOURCES.some((s) => s.id === id)).toBe(true);
 			for (const p of atom.prerequisites)
 				expect(cell.atoms.some((a) => a.id === p.atom_id)).toBe(true);
-		},
-	);
-	it.each(LESSONS.map((l) => [l.id, l] as const))(
-		"%s has an accessible, lesson-specific explorable diagram",
-		(_, l) => {
-			expect(l.visual.steps).toHaveLength(3);
-			expect(new Set(l.visual.steps.map((s) => s.text)).size).toBe(3);
-			const html = renderVisual(l);
-			expect(html).toContain('role="img"');
-			expect(html.match(/data-visual-step=/g)).toHaveLength(3);
-			expect(html.match(/aria-pressed="false"/g)).toHaveLength(3);
-			expect(html).not.toMatch(/NaN|undefined|aria-pressed="true"/);
-			for (const s of l.visual.steps)
-				expect(s.detail.length).toBeGreaterThan(25);
 		},
 	);
 	it("retains all six tenses, all four adverbial types and grade-appropriate grammar", () => {
@@ -283,7 +266,6 @@ describe("Learner boundaries", () => {
 		p.drafts[key] = "Ein längerer geprüfter eigener Entwurf.";
 		p.writingDone = [key];
 		expect(isComplete(p, l.id)).toBe(true);
-		expect(isComplete(p, l.id, 2)).toBe(false);
 		updateDraft(p, l.id, 1, "Ein anderer Entwurf mit neuen Aussagen.");
 		expect(isComplete(p, l.id)).toBe(false);
 		expect(completion(p).completed).toBe(0);

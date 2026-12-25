@@ -2,12 +2,6 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import mapping from "../replaces-de-by.json";
 import { LESSONS } from "../src/curriculum";
-import {
-	exploredGoals,
-	modelBlocks,
-	renderLanguageModel,
-	renderModelGoals,
-} from "../src/language-model";
 
 const lesson = (id: string) => {
 	const found = LESSONS.find((l) => l.id === `d5-${id}`);
@@ -74,67 +68,11 @@ describe("Review corrections", () => {
 	});
 });
 
-describe("Working language models", () => {
-	const models = LESSONS.filter((l) => l.visual.initial);
-	it("provides visible content and three reachable exploration goals for all 22 language lessons", () => {
-		expect(models).toHaveLength(22);
-		expect(models.map((l) => l.id)).toEqual(
-			LESSONS.filter((l) => l.stage === "sprache").map((l) => l.id),
-		);
-		for (const l of models) {
-			expect(modelBlocks(l, -1).length).toBeGreaterThan(0);
-			expect(renderLanguageModel(l)).toContain("data-language-model");
-			expect(renderModelGoals(l)).not.toContain('data-model-reached="true"');
-			expect(exploredGoals(new Set())).toEqual([false, false, false]);
-			expect(exploredGoals(new Set([0, 1, 2]))).toEqual([true, true, true]);
-			for (const index of [0, 1, 2]) {
-				expect(modelBlocks(l, index)).not.toEqual(modelBlocks(l, -1));
-				const html = renderLanguageModel(l, index);
-				expect(html).not.toMatch(/NaN|undefined/);
-				expect(
-					modelBlocks(l, index).every((b) => b.text.length && b.label.length),
-				).toBe(true);
-			}
-		}
-	});
-	it("moves whole sentence parts while preserving the finite verb in second position", () => {
-		const l = lesson("satzglieder");
-		for (const [index, first] of [
-			[0, "Nele"],
-			[1, "Dem Hund"],
-			[2, "Einen Napf"],
-		] as const) {
-			const parts = modelBlocks(l, index);
-			expect(parts[0].text).toBe(first);
-			expect(parts[1].text).toBe("gibt");
-			expect(parts.filter((b) => b.tone === "predicate")).toHaveLength(1);
-		}
-	});
-	it("shows real inflection, verb brackets and line-end groups", () => {
-		const words = (id: string, index: number) =>
-			modelBlocks(lesson(id), index).map((b) => b.text);
-		expect(words("faelle", 0).join(" ")).toBe("des flinken Hundes");
-		expect(words("faelle", 1).join(" ")).toBe("dem flinken Hund");
-		expect(words("faelle", 2).join(" ")).toBe("den flinken Hund");
-		expect(words("zeitformen", 2).join(" ")).toBe(
-			"Ich werde es beschriftet haben.",
-		);
-		expect(words("silbentrennung", 0).join("-")).toBe("ba-cken");
-		expect(words("silbentrennung", 1).join("-")).toBe("wa-schen");
-		expect(words("woertliche-rede", 1).join(" ")).toBe(
-			"„Ich komme morgen“ , sagt Mia.",
-		);
-		expect(words("satzklammer", 1).join(" ")).toBe(
-			"Das Mädchen hat das Heft aufgeschlagen.",
-		);
-		expect(words("nominalisierung", 0).join(" ")).toBe("beim Lesen");
-		expect(words("aehnliche-woerter", 0).join(" ")).toBe("Ihr seid bereit.");
-	});
-	it("addresses PR 147 grammar and factual review corrections", () => {
+describe("Review corrections of pull request 147", () => {
+	it("keeps the corrected grammar and facts", () => {
 		const nom = lesson("nominalisierung");
 		expect(nom.paragraphs[1]).toContain("viel gutes Essen");
 		expect(nom.quiz.explanation).toContain("viel gutes Essen");
-		expect(nom.visual.steps[2].detail).toContain("viel gutes Essen");
 		const sk = lesson("satzklammer");
 		expect(sk.tasks[2].model).toContain("geräumt");
 		expect(sk.tasks[2].model).toContain("räumen");

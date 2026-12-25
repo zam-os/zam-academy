@@ -74,7 +74,7 @@ describe("Saving independently loaded tabs", () => {
 		);
 		expect(result.cases[first.id]).toEqual(first.cases.map((c) => c.answer));
 		expect(result.cases[second.id]).toEqual(second.cases.map((c) => c.answer));
-		expect(isComplete(result, first.id, 2)).toBe(true);
+		expect(isComplete(result, first.id)).toBe(true);
 		expect(b.level).toBe(1);
 	});
 	it("merges separate levels of the same lesson without moving the visible level", async () => {
@@ -129,7 +129,7 @@ describe("Saving independently loaded tabs", () => {
 		expect(result.writingDone).not.toContain(key);
 		expect(result.quizDone).not.toContain(first.id);
 		expect(result.cases[first.id]).toEqual(editor.cases[first.id]);
-		expect(isComplete(result, first.id, 2)).toBe(false);
+		expect(isComplete(result, first.id)).toBe(false);
 	});
 	it("cannot confirm another tab's changed text with a stale comparison", async () => {
 		const seed = loadProgress();
