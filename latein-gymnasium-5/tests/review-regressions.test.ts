@@ -1,15 +1,14 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import { findLesson, LESSONS } from "../src/curriculum";
-import { FIGURES, renderFigure } from "../src/figures";
 import { checkPractice } from "../src/practice";
-import { drawDeclensionSvg, INSPECTORS } from "../src/workshop";
+import { STUDIO } from "../src/studio/content";
 
 const text = (id: string) => JSON.stringify(findLesson(id));
 
 describe("Latein 5 regression guards", () => {
 	it("enforces pure Grade-5 active Latin without accidental passive, deponent or Grade-6 forms", () => {
-		const all = JSON.stringify([LESSONS, INSPECTORS, cell, Object.values(FIGURES)]);
+		const all = JSON.stringify([LESSONS, STUDIO, cell]);
 		expect(all).not.toMatch(
 			/vocātur|turbātur|laudātur|expulsus|colloquēbantur|viderī|\bībat\b|sita est|\bdūx(?![-īe])|Audīō|Scīō|Tītus|pā-ter|hominibūs|\beōdem\b/,
 		);
@@ -20,7 +19,6 @@ describe("Latein 5 regression guards", () => {
 		expect(aussprache).toContain("pa-ter");
 		expect(aussprache).toContain("fē-mi-na");
 		expect(aussprache).toContain("ob die drittletzte Silbe selbst lang ist (fē-mi-na) oder kurz");
-		expect(renderFigure("l5-aussprache-betonung", 2)).toContain("FĒ - mi - na");
 		expect(text("l5-imperfekt-futur1")).toContain("a und e: bo-bi-bu");
 		expect(text("l5-imperfekt-futur1")).toContain("a-e-e");
 		expect(text("l5-imperfekt-futur1")).not.toContain("bo-bi-bu bei a und u");
@@ -85,21 +83,6 @@ describe("Latein 5 regression guards", () => {
 		expect(impCard?.question).toContain("drei");
 		expect(impCard?.concept).toContain("dīc!");
 		expect(impCard?.concept).toContain("fac!");
-	});
-
-	it("pins accurate SVG figure labels for inscriptions, prohibitions, concrete, piety and underworld", () => {
-		expect(renderFigure("l5-wendungen-sentenzen", 1)).toContain("R. I. P. = Requiēscat in pāce");
-		expect(renderFigure("l5-esse-posse-velle", 2)).toContain("an eine Person");
-		expect(renderFigure("l5-caput-mundi-kunst", 1)).toContain("Beton (opus caementicium)");
-		expect(renderFigure("l5-senat-werte", 1)).toContain("gegenüber den Göttern");
-		expect(renderFigure("l5-tod-unterwelt", 0)).toContain("D. M. = Dīs Mānibus");
-		expect(renderFigure("l5-ablativ-funktionen", 2)).not.toContain("eōdem");
-	});
-
-	it("preserves morphological hyphens instead of mathematical minus signs in declension SVGs", () => {
-		const svg = drawDeclensionSvg("a", "sg", 1);
-		expect(svg).toContain("Endung: -ae");
-		expect(svg).not.toContain("Endung: −ae");
 	});
 
 	it("keeps deduplicated curriculum bindings on Ablativfunktionen", () => {
