@@ -1,5 +1,9 @@
 # Grade 5 geography: visual learning design
 
+> This page describes version 0.0 (November 2026). Version 0.1 replaced these
+> drawings, models and checks with reacting pictures in five steps; see
+> [Form of the lessons since version 0.1](geographie-5-coverage.md#form-of-the-lessons-since-version-01).
+
 This follow-up to PR #125 compares `geographie-realschule-5` with
 `gpg-mittelschule-5` and adds explanatory graphics throughout Geography.
 The comparison used `main` at `77d75ecd7f2456209377ba0c8317d45cd1319153`.

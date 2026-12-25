@@ -49,54 +49,48 @@ export const SOURCES: Source[] = [
 		label: "Geologischer Überblick Bayern - LfU Bayern",
 	},
 ];
+/** The title is the one of the curriculum; the short title names the stop on the way. */
 export const STAGES: Stage[] = [
 	{
 		lb: 1,
 		title: "Einführung in das Fach",
-		shortTitle: "Einführung in das Fach",
+		shortTitle: "Raumstation",
 		hours: 8,
-		icon: "🧭",
 	},
 	{
 		lb: 2,
 		title: "Planet Erde",
-		shortTitle: "Planet Erde",
+		shortTitle: "Weltall",
 		hours: 8,
-		icon: "🌍",
 	},
 	{
 		lb: 3,
 		title: "Gestalt und Gliederung der Erde",
-		shortTitle: "Gestalt und Gliederung der Erde",
+		shortTitle: "Erdkugel",
 		hours: 10,
-		icon: "🗺️",
 	},
 	{
 		lb: 4,
 		title: "Veränderung der Erdoberfläche",
-		shortTitle: "Veränderung der Erdoberfläche",
+		shortTitle: "Gebirge",
 		hours: 10,
-		icon: "⛰️",
 	},
 	{
 		lb: 5,
 		title: "Naturräumliche und politische Strukturen in Deutschland und Bayern",
-		shortTitle: "Deutschland und Bayern",
+		shortTitle: "Deutschland",
 		hours: 8,
-		icon: "📍",
 	},
 	{
 		lb: 6,
 		title: "Anwendung im Nahraum",
-		shortTitle: "Anwendung im Nahraum",
+		shortTitle: "Schulort",
 		hours: 8,
-		icon: "🏘️",
 	},
 	{
 		lb: 7,
 		title: "Aktuelle geographische Fragestellung",
-		shortTitle: "Aktuelle geographische Fragestellung",
+		shortTitle: "Forscherplatz",
 		hours: 4,
-		icon: "🔎",
 	},
 ];

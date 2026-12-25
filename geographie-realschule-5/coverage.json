@@ -28,7 +28,7 @@
 					"competence": "erläutern die Entstehung von Karten (z. B. vom Luftbild zur Karte) und unterscheiden und lesen einfache topografische, physische und thematische Karten.",
 					"lessons": ["geo-karten"],
 					"status": "implemented",
-					"evidence": "The workshop models selection, simplification and symbols; explanations distinguish topographic, physical and thematic maps."
+					"evidence": "A picture turns an aerial view into a map step by step; the rounds order the steps, read symbols and complete a map with title, legend, scale and north arrow. The texts distinguish topographic, physical and thematic maps."
 				},
 				{
 					"competence": "finden einfache Informationen (z. B. topografische Elemente) in gedruckten und digitalen Kartensammlungen.",
@@ -47,25 +47,25 @@
 					"competence": "beschreiben die Grundstruktur unseres Sonnensystems und kategorisieren darüber hinaus Elemente des Weltalls.",
 					"lessons": ["geo-sonnensystem"],
 					"status": "implemented",
-					"evidence": "Classification separates star, planet, moon and galaxy, with all eight planets and explicit model limits."
+					"evidence": "A flight past all eight planets, a round that sorts star, planet, moon and galaxy, and the address from the school to the Milky Way; the lesson names the limits of the drawing."
 				},
 				{
 					"competence": "erläutern die Bewegungen des Planeten Erde und beurteilen dessen Einzigartigkeit und die Ermöglichung von Leben.",
 					"lessons": ["geo-erdbewegungen", "geo-leben"],
 					"status": "implemented",
-					"evidence": "June/December comparison distinguishes rotation, orbit and tilt; a separate lesson weighs water, energy and atmosphere."
+					"evidence": "Learners move the Earth through the year and compare day, night and season for both hemispheres; a round separates rotation from orbit. A separate lesson changes the distance from the Sun and the atmosphere of a planet and explains why several conditions act together."
 				},
 				{
 					"competence": "beschreiben die menschliche Nutzung des Weltraums, insbesondere mit Satelliten. Darauf aufbauend präsentieren sie Ziele und Risiken einer ausgewählten Weltraummission.",
 					"lessons": ["geo-satelliten"],
 					"status": "supported",
-					"evidence": "A mission planning task explains uses, debris risks and source needs. Research into a selected real mission and its presentation remain classroom work."
+					"evidence": "Learners choose what a satellite observes, compare two satellite pictures and sort uses, debris risks and responsibility; a round plans three slides for a talk. Research into a selected real mission and its presentation remain classroom work."
 				},
 				{
 					"competence": "vergleichen grundlegende Epochen der Erdgeschichte mittels zeitlich und räumlich fassbarer Einheiten und beschreiben den Schalenbau des Planeten Erde.",
 					"lessons": ["geo-erdgeschichte"],
 					"status": "implemented",
-					"evidence": "A 46-part time-line example compares broad epochs and a separate model explains crust, mantle and core, including solid-state mantle deformation."
+					"evidence": "A time line with 46 equal parts compares broad epochs, and a cut through the Earth shows crust, mantle and core; the text explains that large parts of the mantle are solid and still deform."
 				}
 			]
 		},
@@ -78,13 +78,13 @@
 					"competence": "beschreiben die Gliederung der Erdoberfläche und vergleichen deren unterschiedliche Darstellungen in Modellen und Karten.",
 					"lessons": ["geo-weltkarte"],
 					"status": "implemented",
-					"evidence": "All seven continents and five oceans are named; map workshop and tasks compare globe, projection and non-European map centres."
+					"evidence": "All seven continents and five oceans are named and found on a map; learners change the centre and the upper side of the world map and move Greenland towards the Equator to see the distortion."
 				},
 				{
 					"competence": "verbalisieren absolute (z. B. Gradnetzangabe, Höhe über NN) und relative Lagebeziehungen unter Verwendung der Himmelsrichtungen und des Maßstabs.",
 					"lessons": ["geo-gradnetz", "geo-massstab", "geo-orientierung"],
 					"status": "implemented",
-					"evidence": "Coordinate points, an exact scale calculator and contour comparison support absolute and relative locations, directions and height."
+					"evidence": "Learners set latitude and longitude on a globe, measure distances at two scales, turn a map to the north and compare contour lines; this covers absolute and relative location, directions and height."
 				},
 				{
 					"competence": "nutzen räumliche Vorstellungen auf verschiedenen Maßstabsebenen und wenden ausgehend von ihrer Kenntnis des Heimatraums Möglichkeiten der Orientierung im Realraum an.",
@@ -121,7 +121,7 @@
 					"competence": "zeigen exemplarisch Veränderungen der Erdoberfläche durch exogene Kräfte auf und lokalisieren ähnlich ablaufende Prozesse in anderen Teilen der Erde.",
 					"lessons": ["geo-gesteine", "geo-abtragung"],
 					"status": "implemented",
-					"evidence": "Rock pathways and water/wind/temperature workshops distinguish weathering, erosion, transport and deposition and transfer river processes to other continents."
+					"evidence": "A slider follows a grain of sand from the mountain to sandstone, melt and new rock; pictures with water, wind and frost distinguish weathering, erosion, transport and deposition. A world map locates river erosion at the Grand Canyon, deposition in the Nile delta and wind-blown dunes in the Sahara; one task applies the terms to the Nile."
 				},
 				{
 					"competence": "erläutern in einfachen Zusammenhängen, wie der Mensch sich vor den Auswirkungen endogener und exogener Kräfte schützt, diese aber auch nutzt.",
@@ -152,19 +152,19 @@
 					"competence": "beschreiben die physische und politische Grundstruktur Deutschlands und insbesondere Bayerns. Dabei verbalisieren sie Lagebeziehungen markanter topografischer Elemente.",
 					"lessons": ["geo-deutschland", "geo-bayern", "geo-grosslandschaften"],
 					"status": "implemented",
-					"evidence": "Political and relief lessons distinguish natural and administrative structures, name all seven Bavarian districts, and use relative location and capital points. Atlas work supplements boundaries not drawn in the model."
+					"evidence": "Maps show the 16 federal states, the seven Bavarian districts with their seats, the main rivers and the four large landscapes; the rounds ask for places on maps without names. District lines and landscape edges are simplified sketches, so exact boundaries stay with the atlas."
 				},
 				{
 					"competence": "fertigen einfache geographische Skizzen von Deutschland, Bayern und dem Nahraum an, um dadurch differenzierte Mental Maps dieser Räume zu erhalten.",
 					"lessons": ["geo-deutschland", "geo-bayern"],
 					"status": "supported",
-					"evidence": "Specific Germany and Bavaria sketch prompts and atlas correction criteria prepare mental-map work. The learner makes and checks drawings outside the app."
+					"evidence": "A round orders the steps of a sketch from memory, maps without names train the locations, and sketch prompts with atlas checks prepare mental-map work. The learner makes and checks drawings outside the app."
 				},
 				{
 					"competence": "erläutern charakteristische Oberflächenformen Deutschlands und fassen sie in Großlandschaften zusammen. Sie nutzen dazu unter anderem Karten und einfache Profilskizzen .",
 					"lessons": ["geo-grosslandschaften", "geo-orientierung"],
 					"status": "implemented",
-					"evidence": "Four landscapes, named examples, a schematic profile and contour comparison distinguish altitude, slope and regional ordering."
+					"evidence": "A walk from the coast to the Zugspitze, a map of the four landscapes with named examples and a contour comparison distinguish altitude, slope and regional ordering."
 				},
 				{
 					"competence": "erläutern anhand mindestens zweier einfacher thematischer Karten (z. B. zur Bevölkerungsverteilung oder zur wirtschaftlichen Nutzung) die Vielfalt Deutschlands und erkennen grobe Verteilungsmuster.",
@@ -189,7 +189,7 @@
 					"competence": "benennen und beschreiben an einem Beispiel aus dem Nahraum Grundstrukturen der mitteleuropäischen Stadt.",
 					"lessons": ["geo-stadt"],
 					"status": "supported",
-					"evidence": "An authored town model explains historic core, functions and commuting. Learners verify structures against a real local example in class."
+					"evidence": "A drawn invented town, earlier and today, in the morning and in the evening, explains historic core, functions and commuting. Learners verify structures against a real local example in class."
 				},
 				{
 					"competence": "wenden geographische Arbeitsweisen zur Informationsgewinnung an, um naturräumliche und kulturelle Besonderheiten des Nahraumes zu beschreiben.",
@@ -213,7 +213,7 @@
 					"competence": "analysieren einzelne Aspekte der Lebensqualität des Schulortes aus unterschiedlichen Perspektiven und präsentieren einfache Verbesserungsvorschläge.",
 					"lessons": ["geo-lebensqualitaet"],
 					"status": "supported",
-					"evidence": "The bench-location case uses several perspectives and evidence criteria. Analysis of the real school town and presentation of its improvement proposal remain classroom work."
+					"evidence": "Learners improve a drawn square for people with different needs and weigh the effects. Analysis of the real school town and presentation of its improvement proposal remain classroom work."
 				}
 			]
 		},

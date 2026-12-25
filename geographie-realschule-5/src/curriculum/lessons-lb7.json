@@ -10,36 +10,17 @@
 			"Beispiel, ausdrücklich erfunden: Eine Gemeinde berät über die Umgestaltung eines Platzes. Die Frage lautet, wie sich Wege und nutzbare Flächen für verschiedene Menschen ändern würden. Für dein eigenes Thema notierst du im Bogen einen öffentlichen Ort, das tatsächliche Ereignis, seinen aktuellen Anlass und eine überprüfbare Frage. Das Feld prüft nur die Form; du belegst Aktualität und Sachverhalt selbst. Dein Thema muss nicht im Nahraum liegen, soll aber verständlich verortet werden."
 		],
 		"takeaway": "Eine gute aktuelle Frage nennt Ereignis, Ort, Zeit und einen untersuchbaren räumlichen Zusammenhang.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welche Frage ist räumlich und untersuchbar?",
 			"answer": "Wie verändert die geplante Platzgestaltung die Wege zur Schule?",
-			"wrong": ["Ist die Welt gut?", "Welche Farbe mag ich am liebsten?"],
-			"explanation": "Die Frage nennt eine konkrete Veränderung und eine überprüfbare räumliche Folge."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Ein aktuelles Ereignis räumlich untersuchen",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Ort", "Zeit", "Untersuchungsfrage"],
-			"entries": [
-				{
-					"text": "Der öffentliche Platz vor der Bücherei.",
-					"target": 0,
-					"feedback": "Das benennt den Untersuchungsraum."
-				},
-				{
-					"text": "Datum des aktuellen Beratungsstands.",
-					"target": 1,
-					"feedback": "Das klärt den zeitlichen Bezug."
-				},
-				{
-					"text": "Welche Wege ändern sich für Fußgänger?",
-					"target": 2,
-					"feedback": "Das lenkt die Untersuchung auf eine räumliche Folge."
-				}
+			"wrong": [
+				"Ist die Welt gut?",
+				"Welche Farbe mag ich am liebsten?"
 			],
-			"conclusion": "Der erfundene Fall ist ein Beispiel und kein Bericht über ein aktuelles Ereignis."
+			"explanation": "Die Frage nennt eine konkrete Veränderung und eine überprüfbare räumliche Folge."
 		},
 		"tasks": {
 			"1": {
@@ -82,7 +63,9 @@
 			"Beispiel: Zum erfundenen Platzumbau vergleichst du einen Gemeindeplan mit einem Zeitungsbericht. Der Plan zeigt die vorgesehene Gestaltung und vertritt die Planungsperspektive; der Bericht kann Einwände von Anwohnern nennen. Beides sind Quellen mit eigenen Zwecken. Im Recherchebogen hältst du Quellen, Datum, Kartenbezug und konkrete Belege fest. Die App ruft keine Adressen ab und beurteilt weder Glaubwürdigkeit noch Unabhängigkeit."
 		],
 		"takeaway": "Vergleiche Aussagen und Herkunft der Quellen und trenne überprüfbare Tatsachen, Planungen und Meinungen.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Was belegen zwei unterschiedliche Webadressen allein?",
 			"answer": "Noch keine voneinander unabhängige Bestätigung",
@@ -91,30 +74,6 @@
 				"Dass beide Texte aktuell sind"
 			],
 			"explanation": "Verschiedene Seiten können dieselbe Quelle übernehmen oder veraltete Angaben wiederholen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Karte, Fachquelle und Nachricht vergleichen",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Tatsachenangabe prüfen", "Planung", "Meinung"],
-			"entries": [
-				{
-					"text": "Der Bericht nennt das Datum einer Sitzung.",
-					"target": 0,
-					"feedback": "Das Datum lässt sich anhand eines Protokolls prüfen."
-				},
-				{
-					"text": "Der Entwurf sieht neue Sitzplätze vor.",
-					"target": 1,
-					"feedback": "Das beschreibt eine Absicht, keine fertige Umsetzung."
-				},
-				{
-					"text": "Eine befragte Person findet den Entwurf schön.",
-					"target": 2,
-					"feedback": "Das ist eine persönliche Bewertung."
-				}
-			],
-			"conclusion": "Eine Quelle kann Tatsachen, Absichten und Meinungen gleichzeitig enthalten."
 		},
 		"tasks": {
 			"1": {
@@ -157,7 +116,9 @@
 			"Beispiel: Beim erfundenen Platzumbau können kürzere Wege und mehr Schatten für die Planung sprechen, entfallende Stellplätze dagegen. Dein Urteil erklärt, wie du die Kriterien gewichtest und welche Angaben noch fehlen. Für die Präsentation zeigst du eine Karte, die Untersuchungsfrage, Quellen, Ergebnisse und Grenzen. Du besprichst sie im Unterricht. Die App speichert deinen Entwurf und eine Selbsteinschätzung; sie bestätigt keine durchgeführte Präsentation und vergibt keine fachliche Note."
 		],
 		"takeaway": "Ein begründetes Urteil verbindet Beleg, Kriterium, Abwägung und eine offen benannte Unsicherheit.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Was braucht ein nachvollziehbares geographisches Urteil?",
 			"answer": "Belege, Kriterien, Perspektiven und benannte Grenzen",
@@ -166,30 +127,6 @@
 				"Nur ein einzelnes schönes Bild"
 			],
 			"explanation": "Andere können ein Urteil nur prüfen, wenn seine Grundlagen sichtbar sind."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Ein Urteil begründen und präsentieren",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Beleg", "Kriterium", "Grenze"],
-			"entries": [
-				{
-					"text": "Die Karte zeigt einen zusätzlichen Fußweg.",
-					"target": 0,
-					"feedback": "Das ist ein konkreter räumlicher Befund der Planung."
-				},
-				{
-					"text": "Kurze und zugängliche Wege sind mir wichtig.",
-					"target": 1,
-					"feedback": "Das benennt einen Bewertungsmaßstab."
-				},
-				{
-					"text": "Ob der neue Weg genug Schatten hat, ist noch ungeklärt.",
-					"target": 2,
-					"feedback": "Eine fehlende Information begrenzt das Urteil."
-				}
-			],
-			"conclusion": "Die Gewichtung muss begründet werden und kann in der Klasse diskutiert werden."
 		},
 		"tasks": {
 			"1": {

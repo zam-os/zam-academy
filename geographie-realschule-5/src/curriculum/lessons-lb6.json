@@ -10,45 +10,17 @@
 			"Beispiel: In einem gedachten Schulort liegen Markt und Rathaus im alten Kern, neuere Wohngebiete außen und ein Gewerbegebiet an einer Ausfallstraße. Menschen pendeln aus dem Umland zur Arbeit oder Schule hinein und später zurück. Einkäufe, Waren und Freizeitwege verbinden Stadt und Umland. Prüfe dieses Modell an deinem echten Schulort; aus dem Aussehen eines Gebäudes allein folgt seine heutige Nutzung nicht sicher."
 		],
 		"takeaway": "Beschreibe Stadtstruktur und Funktionen mit Belegen und beachte die Verbindungen zum Umland.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Wie nennt man die regelmäßige Fahrt zwischen Wohnort und Arbeitsort ohne dauerhaften Umzug?",
 			"answer": "Berufspendeln",
-			"wrong": ["Binnenwanderung", "Gebirgsbildung"],
+			"wrong": [
+				"Binnenwanderung",
+				"Gebirgsbildung"
+			],
 			"explanation": "Beim Pendeln bleibt der Wohnort bestehen; ein dauerhafter Umzug wäre Wanderung."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Dein Schulort und sein Umland",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": [
-				"Historischer Kern",
-				"Heutige Funktion",
-				"Stadt-Umland-Beziehung"
-			],
-			"entries": [
-				{
-					"text": "Eine erhaltene Stadtmauer um einen alten Markt.",
-					"target": 0,
-					"feedback": "Das kann auf frühere Stadtgrenzen hinweisen."
-				},
-				{
-					"text": "Ein Gebäude wird als Schule genutzt.",
-					"target": 1,
-					"feedback": "Bildung ist eine Grundfunktion des Orts."
-				},
-				{
-					"text": "Menschen fahren täglich aus Nachbarorten zur Arbeit.",
-					"target": 2,
-					"feedback": "Pendeln verbindet Stadt und Umland."
-				},
-				{
-					"text": "Läden versorgen auch Bewohner des Umlands.",
-					"target": 2,
-					"feedback": "Auch Versorgung schafft räumliche Verflechtungen."
-				}
-			],
-			"conclusion": "Das Grundmuster muss durch Beobachtungen am eigenen Ort geprüft werden."
 		},
 		"tasks": {
 			"1": {
@@ -90,7 +62,10 @@
 			"Beispiel: Die Klasse untersucht, wo es am Weg zwischen Schule und Bücherei schattige Sitzplätze gibt. Sie markiert Haltepunkte, beobachtet zu einer festgelegten Zeit und trennt Beobachtung von Vermutung. Eine einzelne Beobachtung gilt nur für diesen Zeitpunkt. Anschließend ordnet ihr Ergebnisse in eine Skizze ein, benennt fehlende Angaben und präsentiert eure Aussagen. Ein vollständig ausgefüllter App-Text bestätigt weder die Durchführung noch die Qualität der Feldarbeit."
 		],
 		"takeaway": "Frage, Route, nachvollziehbare Beobachtung und begrenzte Auswertung machen Feldarbeit prüfbar.",
-		"sourceIds": ["lehrplan", "atlas"],
+		"sourceIds": [
+			"lehrplan",
+			"atlas"
+		],
 		"quiz": {
 			"question": "Was ist eine überprüfbare Beobachtung bei einer Kartierung?",
 			"answer": "Am markierten Haltepunkt stehen zwei Bänke.",
@@ -99,35 +74,6 @@
 				"Die ganze Stadt ist immer ruhig."
 			],
 			"explanation": "Die Aussage nennt ein konkretes beobachtbares Merkmal statt eine pauschale Bewertung."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Eine Exkursion vorbereiten und auswerten",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Vorbereitung", "Erhebung", "Auswertung"],
-			"entries": [
-				{
-					"text": "Route und Beobachtungszeiten gemeinsam festlegen.",
-					"target": 0,
-					"feedback": "Diese Schritte gehören vor die Exkursion."
-				},
-				{
-					"text": "An einem Haltepunkt Bänke und Schatten notieren.",
-					"target": 1,
-					"feedback": "Das ist eine örtliche Beobachtung."
-				},
-				{
-					"text": "Ergebnisse in einer Karte darstellen und Grenzen benennen.",
-					"target": 2,
-					"feedback": "Das ordnet und beurteilt die erhobenen Daten."
-				},
-				{
-					"text": "Eine freiwillige kurze Frage mit der Klasse abstimmen.",
-					"target": 0,
-					"feedback": "Auch eine Befragung wird vorab geplant."
-				}
-			],
-			"conclusion": "Reale Durchführung, Begleitung und Präsentation bleiben Unterrichtsarbeit."
 		},
 		"tasks": {
 			"1": {
@@ -145,7 +91,10 @@
 			},
 			"2": {
 				"prompt": "Eine Gruppe beobachtet morgens, eine andere mittags. Warum sind ihre Schattenkarten nicht unmittelbar vergleichbar?",
-				"hints": ["Ich erkläre den Zeitunterschied.", "Ich prüfe Bedingungen."],
+				"hints": [
+					"Ich erkläre den Zeitunterschied.",
+					"Ich prüfe Bedingungen."
+				],
 				"model": "Schatten verändert sich mit Sonnenstand und Tageszeit. Ich vergleiche Datum, Uhrzeit und Wetter und kennzeichne die Unterschiede. Für einen direkten Vergleich brauchen wir abgestimmte Erhebungsbedingungen oder eine Fragestellung, die gerade die Veränderung im Tageslauf untersucht.",
 				"criteria": [
 					"Ich erkläre den Zeitunterschied.",
@@ -166,40 +115,17 @@
 			"Beispiel: Eine Schülerin möchte einen schattigen Fußweg, ein älterer Mensch kurze Wege mit Sitzplätzen, ein Rollstuhlfahrer stufenlose Zugänge. Ein Vorschlag für mehr Lebensqualität nennt Ort, Betroffene, Belege und mögliche Nachteile. Bevor ihr einen Weg empfehlt, prüft ihr vor Ort beziehungsweise mit verlässlichen Angaben, ob er wirklich passt. Eine schöne Linie auf einer Karte bestätigt weder Barrierefreiheit noch sichere Querungen."
 		],
 		"takeaway": "Wähle Karten nach der Frage und begründe Verbesserungen aus mehreren Perspektiven.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welche Karte hilft zuerst bei der Frage nach einer Busverbindung?",
 			"answer": "Eine ÖPNV-Karte mit Linien und Haltestellen",
-			"wrong": ["Eine Karte der Erdzeitalter", "Ein Globus ohne Ortsnamen"],
+			"wrong": [
+				"Eine Karte der Erdzeitalter",
+				"Ein Globus ohne Ortsnamen"
+			],
 			"explanation": "Die ÖPNV-Karte zeigt das für diese Frage relevante Verkehrsnetz."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Passende Karten und bessere Wege",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": [
-				"Wanderkarte",
-				"ÖPNV-Karte",
-				"Zusätzliche örtliche Prüfung"
-			],
-			"entries": [
-				{
-					"text": "Höhen und Wanderwege für eine Tour vergleichen.",
-					"target": 0,
-					"feedback": "Geländeangaben und Wege sind für die Wanderplanung wichtig."
-				},
-				{
-					"text": "Umsteigestellen zweier Buslinien finden.",
-					"target": 1,
-					"feedback": "Der Linienplan zeigt Verbindungen."
-				},
-				{
-					"text": "Ob eine Querung stufenlos und tatsächlich nutzbar ist.",
-					"target": 2,
-					"feedback": "Dafür braucht es verlässliche aktuelle Angaben und gegebenenfalls eine begleitete Ortsprüfung."
-				}
-			],
-			"conclusion": "Ein Linienplan liefert keine verlässliche Luftlinienentfernung, wenn er schematisch gezeichnet ist."
 		},
 		"tasks": {
 			"1": {

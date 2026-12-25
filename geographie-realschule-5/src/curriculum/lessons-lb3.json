@@ -7,10 +7,12 @@
 		"intro": "Es gibt keinen natürlichen oberen Kartenrand auf der Erde.",
 		"paragraphs": [
 			"Wir unterscheiden hier sieben Kontinente: Europa, Asien, Afrika, Nordamerika, Südamerika, Australien und Antarktika. Europa und Asien bilden eine zusammenhängende Landmasse und werden aus geschichtlichen Gründen getrennt benannt. Die fünf Ozeane heißen Pazifischer, Atlantischer, Indischer, Arktischer und Südlicher Ozean. Sie sind miteinander verbunden. Andere Darstellungen können Kontinente anders zusammenfassen.",
-			"Beispiel: Auf einem Globus vergleichst du Grönland mit Afrika. In manchen ebenen Weltkarten wirkt Grönland viel größer, als es im Flächenvergleich ist. Eine Kugel lässt sich nicht ohne Verzerrungen auf eine Ebene übertragen. Eine Karte mit dem Pazifik in der Mitte zeigt dieselbe Erde mit einem anderen Ausschnitt; Europa muss nicht in der Mitte liegen. Das Modell hier verwendet eine einfache längentreue Darstellung entlang des Äquators, die Flächen in Polnähe stark verzerrt."
+			"Beispiel: Auf einem Globus vergleichst du Grönland mit Afrika. In manchen ebenen Weltkarten wirkt Grönland viel größer, als es im Flächenvergleich ist. Eine Kugel lässt sich nicht ohne Verzerrungen auf eine Ebene übertragen. Eine Karte mit dem Pazifik in der Mitte zeigt dieselbe Erde mit einem anderen Ausschnitt; Europa muss nicht in der Mitte liegen. Die Weltkarte in dieser Lektion ist entlang des Äquators längentreu, verzerrt aber Flächen in Polnähe stark."
 		],
 		"takeaway": "Jede ebene Weltkarte verzerrt Eigenschaften der Erdkugel; Mittelpunkt und Ausrichtung sind Entscheidungen.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Warum braucht eine ebene Weltkarte einen kritischen Vergleich mit dem Globus?",
 			"answer": "Die Übertragung der Kugel auf die Ebene verzerrt Eigenschaften.",
@@ -19,35 +21,6 @@
 				"Ozeane ändern beim Zeichnen ihre echte Größe."
 			],
 			"explanation": "Je nach Projektion werden etwa Flächen, Formen, Winkel oder Entfernungen unterschiedlich verzerrt."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Kontinente, Ozeane und Weltbilder",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Kontinent", "Ozean", "Entscheidung der Darstellung"],
-			"entries": [
-				{
-					"text": "Afrika",
-					"target": 0,
-					"feedback": "Afrika ist einer der hier unterschiedenen Kontinente."
-				},
-				{
-					"text": "Indischer Ozean",
-					"target": 1,
-					"feedback": "Er liegt unter anderem zwischen Afrika, Asien und Australien."
-				},
-				{
-					"text": "Den Pazifik in die Kartenmitte setzen.",
-					"target": 2,
-					"feedback": "Der Mittelpunkt wird vom Kartenautor gewählt."
-				},
-				{
-					"text": "Antarktika",
-					"target": 0,
-					"feedback": "Der Kontinent liegt um den Südpol."
-				}
-			],
-			"conclusion": "Vergleiche Flächen und Nachbarschaften zusätzlich auf einem Globus."
 		},
 		"tasks": {
 			"1": {
@@ -76,8 +49,7 @@
 					"Ich beachte den Darstellungszweck."
 				]
 			}
-		},
-		"model": "world"
+		}
 	},
 	{
 		"id": "geo-gradnetz",
@@ -87,44 +59,20 @@
 		"intro": "Breite und Länge beantworten zwei unterschiedliche Lagefragen.",
 		"paragraphs": [
 			"Der Äquator ist der Breitenkreis bei 0° und trennt Nord- und Südhalbkugel. Breitenkreise verlaufen parallel zu ihm; die Breite reicht bis 90° Nord oder Süd. Meridiane sind Längenhalbkreise zwischen den Polen. Vom Nullmeridian durch Greenwich zählt man bis 180° nach Osten oder Westen. An den Polen laufen alle Meridiane zusammen.",
-			"Beispiel: München liegt ungefähr bei 48° Nord und 11,5° Ost. Zuerst suchst du die Breite nördlich des Äquators, dann die Länge östlich von Greenwich. Beide Angaben zusammen kennzeichnen die Lage. Ein einzelner Breitenkreis enthält viele Orte. Das Gradnetz ist ein gedachtes Hilfsnetz und keine sichtbare Bemalung auf der Erde. Das Weltkartenmodell vereinfacht die Umrisse und dient zur Orientierung."
+			"Beispiel: München liegt ungefähr bei 48° Nord und 11,5° Ost. Zuerst suchst du die Breite nördlich des Äquators, dann die Länge östlich von Greenwich. Beide Angaben zusammen kennzeichnen die Lage. Ein einzelner Breitenkreis enthält viele Orte. Das Gradnetz ist ein gedachtes Hilfsnetz und keine sichtbare Bemalung auf der Erde. Der gezeichnete Globus vereinfacht die Umrisse und dient zur Orientierung."
 		],
 		"takeaway": "Geographische Koordinaten brauchen Breite mit Nord oder Süd und Länge mit Ost oder West.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welcher Breitenkreis liegt bei 0° und trennt Nord- und Südhalbkugel?",
 			"answer": "Der Äquator",
-			"wrong": ["Der Nullmeridian", "Der nördliche Polarkreis"],
-			"explanation": "Der Äquator ist der Ausgangskreis der geographischen Breite."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Mit dem Gradnetz einen Ort angeben",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Geographische Breite", "Geographische Länge"],
-			"entries": [
-				{
-					"text": "48° Nord",
-					"target": 0,
-					"feedback": "Nord bezieht sich auf die Lage zum Äquator."
-				},
-				{
-					"text": "11,5° Ost",
-					"target": 1,
-					"feedback": "Ost bezieht sich auf die Lage zum Nullmeridian."
-				},
-				{
-					"text": "0° am Äquator",
-					"target": 0,
-					"feedback": "Der Äquator trägt die Breite null."
-				},
-				{
-					"text": "0° durch Greenwich",
-					"target": 1,
-					"feedback": "Hier liegt der Ausgangsmeridian der Länge."
-				}
+			"wrong": [
+				"Der Nullmeridian",
+				"Der nördliche Polarkreis"
 			],
-			"conclusion": "Ein Koordinatenpaar braucht beide Richtungsangaben."
+			"explanation": "Der Äquator ist der Ausgangskreis der geographischen Breite."
 		},
 		"tasks": {
 			"1": {
@@ -153,8 +101,7 @@
 					"Ich beachte praktische Genauigkeit."
 				]
 			}
-		},
-		"model": "world"
+		}
 	},
 	{
 		"id": "geo-massstab",
@@ -167,50 +114,25 @@
 			"Beispiel: Zwei Orte liegen auf einer Karte im Maßstab 1 : 25 000 genau 8 cm auseinander. Achtmal 25 000 cm sind 200 000 cm, also 2 000 m oder 2 km. Das ist die Luftlinie, wenn du gerade misst. Ein gekrümmter Weg kann länger sein. Auf dem Bildschirm verändert sich die Länge beim Zoomen; eine eingeblendete Maßstabsleiste passt sich an. Eine gedruckte Verhältniszahl gilt nur bei der vorgesehenen Ausgabegröße."
 		],
 		"takeaway": "Rechne zuerst mit gleichen Einheiten und unterscheide Luftlinie, Weglänge und Bildschirmzoom.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Wie viel Wirklichkeit entspricht 1 cm bei 1 : 50 000?",
 			"answer": "500 m",
-			"wrong": ["50 m", "50 km"],
+			"wrong": [
+				"50 m",
+				"50 km"
+			],
 			"explanation": "50 000 cm ergeben 500 m; ein Meter hat 100 cm."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Maßstab und Entfernungen",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": [
-				"1 : 25 000",
-				"1 : 50 000",
-				"Keine sichere Streckenangabe"
-			],
-			"entries": [
-				{
-					"text": "1 cm entspricht 250 m.",
-					"target": 0,
-					"feedback": "25 000 cm ergeben 250 m."
-				},
-				{
-					"text": "1 cm entspricht 500 m.",
-					"target": 1,
-					"feedback": "50 000 cm ergeben 500 m."
-				},
-				{
-					"text": "Ein vergrößertes Foto einer Karte ohne gültige Leiste.",
-					"target": 2,
-					"feedback": "Die ursprüngliche Verhältniszahl kann nach dem Vergrößern nicht einfach übernommen werden."
-				},
-				{
-					"text": "4 cm entsprechen 1 km.",
-					"target": 0,
-					"feedback": "Viermal 250 m ergeben 1 000 m."
-				}
-			],
-			"conclusion": "Die Rechnung ist erst nach der Einheitenkontrolle fertig."
 		},
 		"tasks": {
 			"1": {
 				"prompt": "Berechne die Luftlinie für 8 cm auf einer Karte mit 1 : 25 000 und erkläre deinen Weg.",
-				"hints": ["Ich erkläre den Maßstab.", "Ich rechne zu 2 km um."],
+				"hints": [
+					"Ich erkläre den Maßstab.",
+					"Ich rechne zu 2 km um."
+				],
 				"model": "Ein Zentimeter entspricht 250 m. Acht Zentimeter entsprechen achtmal 250 m, also 2 000 m oder 2 km. Ich habe gerade zwischen den Orten gemessen. Für einen Straßenweg müsste ich dessen Verlauf messen; er kann länger sein.",
 				"criteria": [
 					"Ich erkläre den Maßstab.",
@@ -231,8 +153,7 @@
 					"Ich nutze ein richtiges Beispiel."
 				]
 			}
-		},
-		"model": "scale"
+		}
 	},
 	{
 		"id": "geo-orientierung",
@@ -245,46 +166,25 @@
 			"Beispiel: Die Schule liegt südlich des Bahnhofs und westlich des Parks. Das sind relative Lageangaben. Eine Koordinate oder eine Höhenangabe über einem festgelegten Bezug liefert eine absolute Lageangabe. Höhenlinien verbinden Punkte gleicher Höhe. Bei gleichem Höhenabstand bedeuten enge Linien einen steilen Hang, weite Linien einen flacheren. Eine Höhenfarbe sagt ohne Legende weder Wald noch Temperatur aus."
 		],
 		"takeaway": "Prüfe Nordrichtung und Legende; nutze mehrere Landmarken und unterscheide Lage, Höhe und Hangneigung.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Was zeigen eng beieinanderliegende Höhenlinien bei gleichem Höhenabstand?",
 			"answer": "Einen steileren Hang",
-			"wrong": ["Immer einen Wald", "Immer einen Fluss"],
-			"explanation": "Auf kurzer waagerechter Strecke wird derselbe Höhenunterschied überwunden."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Himmelsrichtungen, Höhe und Landmarken",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Relative Lage", "Absolute Lage", "Hangneigung"],
-			"entries": [
-				{
-					"text": "Die Schule liegt südlich des Bahnhofs.",
-					"target": 0,
-					"feedback": "Die Lage wird zu einem anderen Ort beschrieben."
-				},
-				{
-					"text": "Ein Ort liegt ungefähr bei 48° Nord und 11,5° Ost.",
-					"target": 1,
-					"feedback": "Die Koordinaten beziehen sich auf ein festgelegtes Netz."
-				},
-				{
-					"text": "Höhenlinien liegen bei gleichem Höhenabstand sehr dicht.",
-					"target": 2,
-					"feedback": "Das deutet auf einen steilen Hang."
-				},
-				{
-					"text": "Ein Gipfel liegt 800 m über dem Höhenbezug.",
-					"target": 1,
-					"feedback": "Die Höhe bezieht sich auf eine festgelegte Bezugsfläche."
-				}
+			"wrong": [
+				"Immer einen Wald",
+				"Immer einen Fluss"
 			],
-			"conclusion": "Eine hohe Lage ist nicht automatisch ein steiler Hang."
+			"explanation": "Auf kurzer waagerechter Strecke wird derselbe Höhenunterschied überwunden."
 		},
 		"tasks": {
 			"1": {
 				"prompt": "Beschreibe den Unterschied zwischen Höhenangabe und eng stehenden Höhenlinien.",
-				"hints": ["Ich erkläre die Höhe.", "Ich erkläre den Linienabstand."],
+				"hints": [
+					"Ich erkläre die Höhe.",
+					"Ich erkläre den Linienabstand."
+				],
 				"model": "Eine Höhenangabe sagt, wie hoch ein Punkt über dem Bezug liegt. Enge Höhenlinien zeigen dagegen bei gleichem Höhenabstand eine große Steigung. Ein hoch gelegenes Plateau kann flach sein; ein tiefer gelegener Hang kann steil sein. Höhe und Neigung sind deshalb verschiedene Eigenschaften.",
 				"criteria": [
 					"Ich erkläre die Höhe.",
@@ -294,7 +194,10 @@
 			},
 			"2": {
 				"prompt": "Beim Schulweg zeigt eine Karte Norden nach links. Wie vermeidest du eine falsche Richtung?",
-				"hints": ["Ich nutze den Nordpfeil.", "Ich vergleiche Landmarken."],
+				"hints": [
+					"Ich nutze den Nordpfeil.",
+					"Ich vergleiche Landmarken."
+				],
 				"model": "Ich suche den Nordpfeil und drehe die Karte passend zum Realraum. Danach vergleiche ich mindestens zwei eindeutige Landmarken. Ich setze den oberen Blattrand nicht automatisch mit Norden gleich. Den tatsächlichen Weg bespreche ich bei Unsicherheit mit einer erwachsenen Begleitung.",
 				"criteria": [
 					"Ich nutze den Nordpfeil.",
@@ -302,8 +205,7 @@
 					"Ich benenne die falsche Annahme."
 				]
 			}
-		},
-		"model": "relief"
+		}
 	},
 	{
 		"id": "geo-forschungsreisen",
@@ -316,7 +218,9 @@
 			"Beispiel: Eine historische Polarreise wollte eine Route erkunden, eine heutige Expedition misst Veränderungen des Meereises. Beide müssen Versorgung und Gefahren planen; Fragestellung und Messmöglichkeiten unterscheiden sich. Ein Raum war für seine Bewohner nicht „unentdeckt“, nur weil europäische Reisende ihn erstmals beschrieben. Vergleiche Berichte mit der Perspektive der Menschen vor Ort und frage, wer sprechen darf und wer Nutzen oder Schäden trägt."
 		],
 		"takeaway": "Vergleiche Ziel, Bedingungen und Perspektiven einer Reise; „entdeckt“ ist eine Aussage aus einem Blickwinkel.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Was gehört zu einem fairen Vergleich von Forschungsreisen?",
 			"answer": "Ziele, technische Möglichkeiten und Perspektiven prüfen",
@@ -325,30 +229,6 @@
 				"Bewohner eines Raums grundsätzlich übergehen"
 			],
 			"explanation": "Reisen finden unter unterschiedlichen Bedingungen statt und werden aus verschiedenen Perspektiven beschrieben."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Forschungsreisen vergleichen",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Ziel", "Bedingung", "Perspektive"],
-			"entries": [
-				{
-					"text": "Die Dicke des Meereises untersuchen.",
-					"target": 0,
-					"feedback": "Das ist die wissenschaftliche Fragestellung."
-				},
-				{
-					"text": "Lebensmittel für einen langen Winter mitnehmen.",
-					"target": 1,
-					"feedback": "Versorgung begrenzt die Durchführung."
-				},
-				{
-					"text": "Eine bewohnte Region als menschenleer darstellen.",
-					"target": 2,
-					"feedback": "Eine solche Aussage blendet die Bewohner aus."
-				}
-			],
-			"conclusion": "Bewerte einen Bericht anhand seiner Aussagen und Auslassungen."
 		},
 		"tasks": {
 			"1": {
@@ -390,45 +270,17 @@
 			"Beispiel: Zwei erfundene Familien planen ihren Alltag, eine in einer arktischen Siedlung und eine in einer Wüstenstadt. Beide nutzen örtliche Kenntnisse und moderne Technik; ihre Versorgung und Wünsche unterscheiden sich je nach Ort und Lebenssituation. Beschreibe konkrete Bedingungen und Handlungen statt „alle Menschen dort“ zu behaupten. Aus deiner Sicht ungewohnte Lebensweisen können aus einer anderen Perspektive gut begründet sein."
 		],
 		"takeaway": "Vergleiche konkrete Lebensbedingungen und Perspektiven, ohne eine ganze Bevölkerung auf ein Bild festzulegen.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welches Merkmal kennzeichnet eine Wüste vor allem?",
 			"answer": "Große Trockenheit",
-			"wrong": ["Überall meterhoher Sand", "Ganzjährig dieselbe Hitze"],
+			"wrong": [
+				"Überall meterhoher Sand",
+				"Ganzjährig dieselbe Hitze"
+			],
 			"explanation": "Wüsten werden durch Wassermangel geprägt; Oberfläche und Temperatur können sehr verschieden sein."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Leben in Polargebiet und Wüste",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": [
-				"Natürliche Bedingung",
-				"Menschliche Anpassung",
-				"Unzulässige Verallgemeinerung"
-			],
-			"entries": [
-				{
-					"text": "Wenig Niederschlag in einer heißen Wüste.",
-					"target": 0,
-					"feedback": "Trockenheit ist eine natürliche Bedingung."
-				},
-				{
-					"text": "Gebäude gegen starke Sonneneinstrahlung beschatten.",
-					"target": 1,
-					"feedback": "Menschen reagieren mit Bauweisen auf Bedingungen."
-				},
-				{
-					"text": "Alle Menschen in der Arktis leben gleich.",
-					"target": 2,
-					"feedback": "Lebensweisen unterscheiden sich zwischen Menschen und Orten."
-				},
-				{
-					"text": "Kleidung gegen starken Wärmeverlust wählen.",
-					"target": 1,
-					"feedback": "Kleidung kann an Kälte angepasst werden."
-				}
-			],
-			"conclusion": "Ein Vergleich braucht Beispiele, keine Rangliste von Kulturen."
 		},
 		"tasks": {
 			"1": {

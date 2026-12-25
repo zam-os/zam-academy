@@ -1,6 +1,6 @@
 # Grade 5 Realschule geography: curriculum and legacy inventory
 
-The package is a published preview in `geographie-realschule-5/`, with 31 lessons and 62 cards. Thomas authorized publication of the remaining local-only packages on 2026-11-14. Its publication marker, Academy listing, catalog entry, Pages build and visible preview notice agree; teacher review and videos remain open. The shell derives from Geography 9; the lessons, maps/models, progress keys, identifiers, source inventory and curriculum bindings are specific to Grade 5.
+The package `geographie-realschule-5/` has 31 lessons and 62 cards. Thomas authorized its publication on 2026-11-14. Teacher review and videos remain open. Since version 0.1 the lessons run in the five-step form of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md); progress keys, identifiers, source inventory and curriculum bindings are those of version 0.0.
 
 ## Official curriculum check
 
@@ -14,13 +14,24 @@ The current Geography 8 and 9 Academy packages were inspected as neighbours and 
 
 ## Teaching scope and limits
 
-The area lesson counts are 4, 5, 6, 5, 5, 3 and 3. All lessons include worked examples, quick checks, classification feedback, two distinct writing levels and self-assessment criteria. All 31 reading panels now have a labelled explanatory graphic with selectable details; the [visual design report](geographie-5-visual-design.md) records its purpose and verification. Six model families are used in nine lessons: world coordinates, seasonal illumination, paper scale, contour/relief, Germany's capital points and two qualitative thematic maps.
+The area lesson counts are 4, 5, 6, 5, 5, 3 and 3. Every lesson has a full text with a worked example, a quick check, three workshop rounds, tasks on two levels and two writing tasks with a model and criteria.
 
-Printed/digital atlas lookup, learner-drawn sketches, historical/current mission research, real local observation, an accompanied school-town excursion, a conservation action and actual presentations cannot be completed by an offline app. Their coverage rows are marked `supported`. Applying the fictional human-impact scenario to the learner’s own environment is also supported classroom work. In particular, the research worksheet validates required text, plausible dates and two different ordinary web addresses; it neither fetches those addresses nor verifies source independence, factual accuracy, the learner's judgment or a performed presentation.
+Printed or digital atlas lookup, learner-drawn sketches, research into a real mission, real local observation, an accompanied school-town excursion, a conservation action and actual presentations cannot be completed by an offline app. Their coverage rows are marked `supported`. Applying the invented human-impact case to the learner's own environment is also supported classroom work. The research notebook of area 7 checks required text, plausible dates and two different ordinary web addresses; it neither fetches those addresses nor verifies source independence, factual accuracy, the learner's judgment or a presentation.
 
-The world map is equirectangular. The Germany map corrects longitude scale at its central latitude, clips land and sea to that geographic window, and shows neighbouring countries as muted land. North Sea and Baltic Sea labels are projected offshore coordinates. Internal state and district boundaries are deliberately omitted. Approximate coordinates support orientation, not navigation or distance measurement. The two thematic maps share an outline and mark selected city regions and agricultural examples; labels explicitly exclude current density statistics or complete coverage. A missing point never means an empty region. Natural Earth source version, hash and public-domain terms are recorded in `src/data/NOTICE.md`.
+The maps of the world, Germany and Bavaria are equirectangular and come from Natural Earth 5.1.1. Since version 0.1 the map of Germany shows the 16 federal states and the map of Bavaria its seven districts. Natural Earth holds no district boundaries, so these lines are a simplified sketch of the package, like the edges of the large landscapes and the plate boundaries. A test checks that a list of Bavarian towns falls into the right district. The two thematic maps mark selected city regions and agricultural examples; the texts say that a missing sign never means an empty region. Provenance and hashes are in `src/data/NOTICE.md`.
 
 Every displayed source was fetched and its actual title read. The initial LfU page was only an HTML redirect, so the final geological overview is linked. Candidate government and Wadden Sea URLs that returned errors were omitted. Teacher videos are absent, following the separate-video-step convention.
+
+## Form of the lessons since version 0.1
+
+Version 0.1 (2026-12-25, rank 12 of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md)) changes how the lessons work, not what they teach:
+
+- Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) around a picture that reacts. The start page is an expedition from a space station down to the learner's own town, with a stamp for every finished lesson.
+- The key facts of a lesson stand in short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. A word search compared all 62 cards with the shown text of their lesson; no word of an answer stands only in the full text.
+- The erosion lesson now locates similar processes on a world map (Grand Canyon, Nile delta, dunes in the Sahara), as the curriculum asks. Version 0.0 only mentioned rivers on other continents.
+- The old drawings, the six model families and the single workshops became the reacting pictures and the 93 rounds. The research notebook of area 7 stays; it is now a voluntary part of „Zeigen“ and no longer a condition for finishing a lesson.
+- Quick checks, writing tasks, models, key rules, sources, lesson ids, links, cards and the mapping are unchanged. Five full texts name the new maps instead of the old models. In `coverage.json` only `evidence` texts changed.
+- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts and the notebook stay.
 
 ## Legacy snapshots and approved mapping
 
@@ -34,13 +45,6 @@ Source repository: `zam-os/zam`, commit `e6a235f75fe87b9d57af38bd61011027b891492
 
 Thomas approved this mapping on 2026-11-14 (`status: "approved"`, `approved: "2026-11-14"`), and `cell.json` `2026.11.2` declares `replaces` for the six A matches: the equator, the 500 m scale conversion, approximate axial tilt, the North German Plain, seven Bavarian districts and work commuting. Each points to exactly one successor slug. The last three come from the neighbouring-grade cell because the current official Grade 5 curriculum teaches German/Bavarian structures and city–hinterland relationships; `de-by:realschule-6-geographie-deutschland-bayern-raum` remains active in `zam-os/zam` until a Grade 6 geography Academy package arrives. All ten C items remain `keep-active` with no `retired_items`.
 
-## Verification evidence
+## Verification
 
-- `npm ci --offline --no-audit --no-fund`: installed the existing locked development tools without new dependencies.
-- `npx tsc --noEmit` and `npm test`: 127 tests passed; compile and verify lesson metadata, explanatory graphics, workshops, arithmetic, map projection, persisted state, research form, anchors and mapping proposal. The research tests retain the reference shell's local-date boundary, malformed date, unsafe URL and draft limits checks.
-- `npm run verify:content`: all 30 statements found in the fetched official page; official and both legacy SHA-256 checks pass.
-- `npm run package:zip` and `npm run verify:release`: produce and verify a self-contained HTML/ZIP and exact starter bytes.
-- `node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs`: 51 tests passed, including preview notices, registry/catalog consistency and exclusion of local-only packages.
-- `ZAM_CORE=file:///private/tmp/zam-core-check54/node_modules/zam-core/dist/index.js node scripts/validate-cells.mjs`: all cells, including this 62-item cell, installed with CI's pinned `zam-core` 0.54.0; card-text and curated-choice checks passed.
-
-`npm run verify:browser` uses installed Chrome (or `CHROME_BIN`) through the browser’s debugging pipe and writes captures plus a JSON report to a fresh temporary folder. It uses built `dist/index.html`, never only Vite source. The recorded browser matrix covers 31 lessons × two levels × light/dark themes, plus learning path, reference view, 64 narrow-screen views, 248 desktop figure-control interactions and existing control events. The visual pass also checks accessible descriptions, label bounds, keyboard activation, selected-detail panning and preservation of drafts, storage and page scroll. Browser captures and the compact result are temporary QA artifacts in the output directory printed by that command; they are not curriculum sources or committed card text.
+In `geographie-realschule-5`: `npm ci && npx tsc --noEmit && npm test && npm run package:zip`, `npm run verify:content` ("30 competence rows; 0 not found in fetched curriculum; official and legacy SHA-256 checks pass.") and `npm run test:browser`. At the root: `node --test scripts/*.test.mjs`, `node scripts/package-version.mjs check origin/main` and `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-cells.mjs geographie-realschule-5`. The PR description records the results.

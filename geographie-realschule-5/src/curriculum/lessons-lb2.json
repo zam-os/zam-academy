@@ -10,41 +10,18 @@
 			"Beispiel: Du ordnest Sonne, Erde, Mond und Milchstraße. Die Erde umläuft die Sonne, der Mond die Erde. Das Sonnensystem ist nur ein kleiner Teil der Milchstraße. Eine Zeichnung auf einer Buchseite kann Größen und Abstände nicht gleichzeitig sinnvoll maßstäblich darstellen: Die Sonne wäre gegenüber der Erde sehr groß, der Raum dazwischen weitgehend leer."
 		],
 		"takeaway": "Stern, Planet, Mond und Galaxie bezeichnen unterschiedliche Arten von Himmelsobjekten.",
-		"sourceIds": ["lehrplan", "nasa-solar"],
+		"sourceIds": [
+			"lehrplan",
+			"nasa-solar"
+		],
 		"quiz": {
 			"question": "Welches Objekt ist ein selbst leuchtender Stern?",
 			"answer": "Die Sonne",
-			"wrong": ["Die Erde", "Der Erdmond"],
-			"explanation": "Die Sonne erzeugt selbst Strahlung. Erde und Mond werden von ihr beleuchtet."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Unser Platz im Weltall",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Stern", "Planet", "Mond", "Galaxie"],
-			"entries": [
-				{
-					"text": "Sonne",
-					"target": 0,
-					"feedback": "Die Sonne ist unser nächster Stern."
-				},
-				{
-					"text": "Erde",
-					"target": 1,
-					"feedback": "Die Erde umläuft die Sonne."
-				},
-				{
-					"text": "Erdmond",
-					"target": 2,
-					"feedback": "Der Mond umläuft die Erde."
-				},
-				{
-					"text": "Milchstraße",
-					"target": 3,
-					"feedback": "Diese Galaxie enthält unser Sonnensystem und viele weitere Sterne."
-				}
+			"wrong": [
+				"Die Erde",
+				"Der Erdmond"
 			],
-			"conclusion": "Eine Umlaufbahn ist kein fester Ring oder eine Schiene."
+			"explanation": "Die Sonne erzeugt selbst Strahlung. Erde und Mond werden von ihr beleuchtet."
 		},
 		"tasks": {
 			"1": {
@@ -62,7 +39,10 @@
 			},
 			"2": {
 				"prompt": "In einer Zeichnung sind Erde und Sonne fast gleich groß und dicht nebeneinander. Wie liest du sie richtig?",
-				"hints": ["Ich prüfe den Modellzweck.", "Ich benenne zwei Grenzen."],
+				"hints": [
+					"Ich prüfe den Modellzweck.",
+					"Ich benenne zwei Grenzen."
+				],
 				"model": "Ich prüfe zuerst, ob die Zeichnung maßstäblich ist. Häufig zeigt sie nur die Reihenfolge oder eine Bewegung. Aus solchen Symbolgrößen kann ich keine echten Größen oder Entfernungen ablesen. Für diese Fragen benötige ich zusätzliche Zahlen oder ein beschriftetes Maßstabsmodell.",
 				"criteria": [
 					"Ich prüfe den Modellzweck.",
@@ -80,44 +60,21 @@
 		"intro": "Zwei Bewegungen und eine geneigte Achse erklären unterschiedliche Beobachtungen.",
 		"paragraphs": [
 			"Die Erde dreht sich von Westen nach Osten um ihre Achse. Eine Drehung dauert ungefähr 24 Stunden: Die beleuchtete Seite hat Tag, die abgewandte Nacht. Zugleich umläuft die Erde die Sonne in etwa einem Jahr. Die Erdachse ist gegenüber der Senkrechten zur Bahnebene um ungefähr 23,5° geneigt und behält während eines Umlaufs annähernd dieselbe Richtung im Raum.",
-			"Beispiel: Im nördlichen Sommer ist die Nordhalbkugel zur Sonne geneigt. Dort sind die Tage länger und Sonnenstrahlen treffen steiler ein. Gleichzeitig ist auf der Südhalbkugel Winter. Ein halbes Jahr später ist es umgekehrt. Die Jahreszeiten entstehen also aus Achsenneigung und Umlauf. Die Entfernung zur Sonne erklärt diese gegensätzlichen Jahreszeiten nicht. Im Modell vergleichst du die Halbjahre; Kreise und Abstände sind schematisch."
+			"Beispiel: Im nördlichen Sommer ist die Nordhalbkugel zur Sonne geneigt. Dort sind die Tage länger und Sonnenstrahlen treffen steiler ein. Gleichzeitig ist auf der Südhalbkugel Winter. Ein halbes Jahr später ist es umgekehrt. Die Jahreszeiten entstehen also aus Achsenneigung und Umlauf. Die Entfernung zur Sonne erklärt diese gegensätzlichen Jahreszeiten nicht. Im Bild vergleichst du die Halbjahre; Kreise und Abstände sind schematisch."
 		],
 		"takeaway": "Rotation erklärt Tag und Nacht; Achsenneigung und Sonnenumlauf erklären die Jahreszeiten.",
-		"sourceIds": ["lehrplan", "nasa-earth"],
+		"sourceIds": [
+			"lehrplan",
+			"nasa-earth"
+		],
 		"quiz": {
 			"question": "Um wie viel ist die Erdachse gegen die Senkrechte zur Bahnebene geneigt?",
 			"answer": "Um ungefähr 23,5°",
-			"wrong": ["Um ungefähr 90°", "Sie ist überhaupt nicht geneigt."],
-			"explanation": "Die Achsenneigung verändert im Jahreslauf Beleuchtungswinkel und Tageslänge."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Tag, Nacht und Jahreszeiten",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Tägliche Rotation", "Umlauf mit Achsenneigung"],
-			"entries": [
-				{
-					"text": "Ein Ort wechselt zwischen Tag- und Nachtseite.",
-					"target": 0,
-					"feedback": "Die Drehung um die Achse führt zu Tag und Nacht."
-				},
-				{
-					"text": "Im Juni sind die Tage auf der Nordhalbkugel besonders lang.",
-					"target": 1,
-					"feedback": "Neigung und Umlauf bestimmen den jahreszeitlichen Sonnenstand."
-				},
-				{
-					"text": "Die Sonne scheint im Tageslauf über den Himmel zu wandern.",
-					"target": 0,
-					"feedback": "Die scheinbare Bewegung hängt mit der Erdrotation zusammen."
-				},
-				{
-					"text": "Australien hat Sommer während des europäischen Winters.",
-					"target": 1,
-					"feedback": "Die Halbkugeln werden gegensätzlich beleuchtet."
-				}
+			"wrong": [
+				"Um ungefähr 90°",
+				"Sie ist überhaupt nicht geneigt."
 			],
-			"conclusion": "Tageszeit und Jahreszeit sind verschiedene Zeitskalen."
+			"explanation": "Die Achsenneigung verändert im Jahreslauf Beleuchtungswinkel und Tageslänge."
 		},
 		"tasks": {
 			"1": {
@@ -146,8 +103,7 @@
 					"Ich trenne Entfernung und Beleuchtung."
 				]
 			}
-		},
-		"model": "earth"
+		}
 	},
 	{
 		"id": "geo-leben",
@@ -160,7 +116,10 @@
 			"Beispiel: Ein Wasserbecher ist flüssig, ein Eiswürfel fest. Auf einem Planeten muss Wasser über längere Zeit unter passenden Bedingungen vorkommen können. Die Erde besitzt große Ozeane und eine Atmosphäre. Daraus folgt keine Garantie für eine unbegrenzt stabile Umwelt. Menschen verändern Lebensräume und die Zusammensetzung der Atmosphäre. Der bekannte Lebensraum Erde verdient deshalb einen sorgsamen Umgang."
 		],
 		"takeaway": "Die Erde bietet ein Zusammenspiel aus Wasser, Energie und geeigneten Bedingungen für bekanntes Leben.",
-		"sourceIds": ["lehrplan", "nasa-earth"],
+		"sourceIds": [
+			"lehrplan",
+			"nasa-earth"
+		],
 		"quiz": {
 			"question": "Welche Aussage über Voraussetzungen bekannten Lebens ist sinnvoll?",
 			"answer": "Flüssiges Wasser, Energie und geeignete Umweltbedingungen wirken zusammen.",
@@ -169,30 +128,6 @@
 				"Allein die Entfernung zur Sonne garantiert Leben."
 			],
 			"explanation": "Keine einzelne Eigenschaft belegt für sich allein lebensfreundliche Bedingungen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Warum die Erde Leben ermöglicht",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Hilfreiche Bedingung", "Unbelegter Schluss"],
-			"entries": [
-				{
-					"text": "Unter passendem Druck kann Wasser flüssig bleiben.",
-					"target": 0,
-					"feedback": "Flüssiges Wasser ist eine wichtige Bedingung bekannten Lebens."
-				},
-				{
-					"text": "Ein Gesteinsplanet ist sicher bewohnt.",
-					"target": 1,
-					"feedback": "Gestein allein beweist kein Leben."
-				},
-				{
-					"text": "Sonnenstrahlung liefert Energie für viele Lebensprozesse.",
-					"target": 0,
-					"feedback": "Energie ermöglicht beispielsweise Photosynthese."
-				}
-			],
-			"conclusion": "Bedingungen für Leben sind kein Nachweis von Leben auf einem anderen Planeten."
 		},
 		"tasks": {
 			"1": {
@@ -234,7 +169,10 @@
 			"Beispiel für eine geplante Präsentation: Eine gedachte Erdbeobachtungsmission soll Waldveränderungen erfassen. Du erläuterst ihr Ziel, die benötigten Bilder und ihren möglichen Nutzen. Zu den Risiken gehören Startfehler und Zusammenstöße mit Weltraumschrott. Kontrolliertes Missionsende und die Vermeidung neuer Trümmer sind wichtige Aufgaben. Für eine echte Mission recherchierst du aktuelle Angaben bei einer Raumfahrtorganisation und präsentierst sie anschließend im Unterricht."
 		],
 		"takeaway": "Beurteile eine Mission nach Ziel, Nutzen, Risiken und verantwortlichem Umgang mit dem Weltraum.",
-		"sourceIds": ["lehrplan", "esa"],
+		"sourceIds": [
+			"lehrplan",
+			"esa"
+		],
 		"quiz": {
 			"question": "Welche Aufgabe können Erdbeobachtungssatelliten übernehmen?",
 			"answer": "Wolken und Veränderungen der Erdoberfläche beobachten",
@@ -243,30 +181,6 @@
 				"Alle Gefahren am Boden beseitigen"
 			],
 			"explanation": "Satelliten liefern Messdaten; diese ersetzen weder Auswertung noch Schutzmaßnahmen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Satelliten und eine Weltraummission",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Nutzen", "Risiko", "Verantwortliche Planung"],
-			"entries": [
-				{
-					"text": "Wolkenbilder für die Wetterbeobachtung gewinnen.",
-					"target": 0,
-					"feedback": "Die Bilder ergänzen andere Messungen."
-				},
-				{
-					"text": "Ein Zusammenstoß erzeugt neue Trümmer.",
-					"target": 1,
-					"feedback": "Weltraumschrott gefährdet andere Raumfahrzeuge."
-				},
-				{
-					"text": "Ein Missionsende ohne neue Trümmer vorbereiten.",
-					"target": 2,
-					"feedback": "Zum Betrieb gehört eine Planung über das Nutzungsende hinaus."
-				}
-			],
-			"conclusion": "Die Werkstatt bereitet deine echte Recherche und Präsentation vor; sie ersetzt sie nicht."
 		},
 		"tasks": {
 			"1": {
@@ -308,41 +222,18 @@
 			"Beispiel: Auf einer gedachten Zeitlinie mit 46 gleichen Abschnitten steht jeder Abschnitt für 100 Millionen Jahre. Die ganze Erdgeschichte füllt diese Linie; die Menschheitsgeschichte nur einen winzigen Teil am Ende. Ein anderes Modell zeigt den Aufbau: außen die dünne Erdkruste, darunter der Mantel und innen der Kern. Große Teile des Mantels sind fest, können sich aber über lange Zeiträume langsam verformen; er ist kein durchgehender flüssiger Ozean."
 		],
 		"takeaway": "Zeitlinie und Schalenmodell erklären verschiedene Eigenschaften der Erde und haben eigene Grenzen.",
-		"sourceIds": ["lehrplan", "nasa-earth"],
+		"sourceIds": [
+			"lehrplan",
+			"nasa-earth"
+		],
 		"quiz": {
 			"question": "Wie lautet die grobe Reihenfolge der Erdschalen von außen nach innen?",
 			"answer": "Erdkruste, Erdmantel, Erdkern",
-			"wrong": ["Erdkern, Erdkruste, Erdmantel", "Atmosphäre, Ozean, Mond"],
-			"explanation": "Die Kruste bildet die äußere feste Schale; darunter liegen Mantel und Kern."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Erdgeschichte und Schalenbau",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Zeitmodell", "Schalenmodell"],
-			"entries": [
-				{
-					"text": "Erdmittelalter vor Erdneuzeit einordnen.",
-					"target": 0,
-					"feedback": "Hier geht es um zeitliche Reihenfolge."
-				},
-				{
-					"text": "Erdkruste außen und Erdkern innen zeigen.",
-					"target": 1,
-					"feedback": "Hier geht es um den inneren Aufbau."
-				},
-				{
-					"text": "Die Menschheitsgeschichte am Ende einer langen Linie markieren.",
-					"target": 0,
-					"feedback": "Ein Zeitmodell macht Größenordnungen vergleichbar."
-				},
-				{
-					"text": "Den Mantel zwischen Kruste und Kern darstellen.",
-					"target": 1,
-					"feedback": "Die Schalen werden räumlich geordnet."
-				}
+			"wrong": [
+				"Erdkern, Erdkruste, Erdmantel",
+				"Atmosphäre, Ozean, Mond"
 			],
-			"conclusion": "Eine Modellzeichnung ist weder ein Blick ins Erdinnere noch eine vollständige Erdchronik."
+			"explanation": "Die Kruste bildet die äußere feste Schale; darunter liegen Mantel und Kern."
 		},
 		"tasks": {
 			"1": {

@@ -1,11 +1,6 @@
 export type Level = 1 | 2;
-export type ModelKind =
-	| "world"
-	| "earth"
-	| "scale"
-	| "relief"
-	| "germany"
-	| "thematic";
+
+/** The three parts of the shared research worksheet in Lernbereich 7. */
 export type ProjectStep = "question" | "evidence" | "judgment";
 
 export interface Source {
@@ -21,18 +16,6 @@ export interface Check {
 	explanation: string;
 }
 
-/** A deliberately authored task; reconstructed material is never called an original. */
-export interface Workshop {
-	kind: "timeline" | "classify";
-	title: string;
-	instruction: string;
-	material?: string;
-	materialLabel?: string;
-	categories: string[];
-	entries: Array<{ text: string; target: number; feedback: string }>;
-	conclusion: string;
-}
-
 export interface WrittenTask {
 	prompt: string;
 	hints: [string, string];
@@ -40,6 +23,7 @@ export interface WrittenTask {
 	criteria: [string, string, string];
 }
 
+/** The text of a lesson; its pictures and tasks are in src/studio/content. */
 export interface Lesson {
 	/** Public contract once published: every card links to this anchor. */
 	id: string;
@@ -47,15 +31,13 @@ export interface Lesson {
 	title: string;
 	period: string;
 	intro: string;
+	/** The whole explanation, opened again beneath the later steps. */
 	paragraphs: string[];
 	takeaway: string;
 	sourceIds: string[];
 	quiz: Check;
-	workshop: Workshop;
 	tasks: Record<Level, WrittenTask>;
-	optional?: boolean;
-	language?: "en";
-	model?: ModelKind;
+	/** This lesson works on one part of the research worksheet. */
 	projectStep?: ProjectStep;
 }
 
@@ -63,7 +45,6 @@ export interface Stage {
 	lb: number;
 	title: string;
 	shortTitle: string;
-	icon: string;
-	hours?: number;
-	optional?: boolean;
+	/** Hours the curriculum plans for this Lernbereich. */
+	hours: number;
 }

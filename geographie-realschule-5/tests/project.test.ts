@@ -10,7 +10,12 @@ import {
 	sourceUrl,
 	validProjectDate,
 } from "../src/project";
-import { freshProgress, isComplete, writingKey } from "../src/storage/progress";
+import {
+	freshProgress,
+	isComplete,
+	parseProgress,
+	writingKey,
+} from "../src/storage/progress";
 const today = "2026-10-20";
 function filledProject(): GeoProject {
 	return {
@@ -98,10 +103,13 @@ describe("actual local research with formal validation", () => {
 		p.quizDone.push(l.id);
 		p.workshopDone.push(l.id);
 		p.writingDone.push(writingKey(l.id, 1));
+		p.drafts[writingKey(l.id, 1)] = "Der Plan zeigt einen kürzeren Weg.";
 		expect(isComplete(p, l.id)).toBe(false);
-		p.project = filledProject();
-		expect(isComplete(p, l.id)).toBe(true);
-		p.project.findings = "";
-		expect(isComplete(p, l.id)).toBe(false);
+		// The first version finished the lesson with the worksheet; so it stays.
+		const { earlier: _, ...old } = p;
+		const read = (project: object) =>
+			isComplete(parseProgress(JSON.stringify({ ...old, project })), l.id);
+		expect(read(filledProject())).toBe(true);
+		expect(read({ ...filledProject(), findings: "" })).toBe(false);
 	});
 });
