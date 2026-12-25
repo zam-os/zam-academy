@@ -1,298 +1,278 @@
-import { CORE_LESSONS, LESSONS } from "../curriculum";
+import { CORE_LESSONS, findLesson, LESSONS } from "../curriculum";
 import type { Level } from "../model/types";
-import { canReviewDraft } from "../workshop";
+import { canReview } from "../practice";
+import {
+	goalKey,
+	goalsReached,
+	solvedKey,
+	studioDone,
+} from "../studio/stars";
 
 export const STORAGE_KEY = "biologie_gy5_academy_progress_v1";
 export interface Progress {
-  activeLessonId: string;
-  level: Level;
-  quizDone: string[];
-  workshopDone: string[];
-  writingDone: string[];
-  drafts: Record<string, string>;
+	/** A confirmed reset must also replace the state held by older tabs. */
+	resetAt: number;
+	activeLessonId: string;
+	level: Level;
+	quizDone: string[];
+	workshopDone: string[];
+	writingDone: string[];
+	drafts: Record<string, string>;
+	/**
+	 * Lessons finished in the first version: quick check, workshop and an own
+	 * text compared with the model on level 1. They stay finished.
+	 */
+	earlier: string[];
+	/** Reached workshop goals, "lesson:1" to "lesson:3". */
+	goals: string[];
+	/** Solved practice tasks, "lesson:level:task". */
+	solved: string[];
 }
-
 export const writingKey = (id: string, level: Level): string =>
-  `${id}:${level}`;
+	`${id}:${level}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
-  LESSONS.flatMap((lesson) => [
-    writingKey(lesson.id, 1),
-    writingKey(lesson.id, 2),
-  ]),
+	LESSONS.flatMap((lesson) => [
+		writingKey(lesson.id, 1),
+		writingKey(lesson.id, 2),
+	]),
 );
-const strings = (value: unknown, allowed: Set<string>): string[] =>
-  Array.isArray(value)
-    ? [
-        ...new Set(
-          value.filter(
-            (entry): entry is string =>
-              typeof entry === "string" && allowed.has(entry),
-          ),
-        ),
-      ]
-    : [];
-
 export function freshProgress(): Progress {
-  return {
-    activeLessonId: CORE_LESSONS[0].id,
-    level: 1,
-    quizDone: [],
-    workshopDone: [],
-    writingDone: [],
-    drafts: {},
-  };
+	return {
+		resetAt: 0,
+		activeLessonId: CORE_LESSONS[0].id,
+		level: 1,
+		quizDone: [],
+		workshopDone: [],
+		writingDone: [],
+		drafts: {},
+		earlier: [],
+		goals: [],
+		solved: [],
+	};
 }
+const unique = (
+	value: unknown,
+	keep: (entry: string) => boolean,
+): string[] =>
+	Array.isArray(value)
+		? [
+				...new Set(
+					value.filter(
+						(entry): entry is string => typeof entry === "string" && keep(entry),
+					),
+				),
+			]
+		: [];
+const strings = (value: unknown, allowed: Set<string>): string[] =>
+	unique(value, (entry) => allowed.has(entry));
+/** Keys written by the step-by-step lessons; the tasks behind them may grow. */
+const lessonKeys = (value: unknown, shape: RegExp): string[] =>
+	unique(
+		value,
+		(entry) => shape.test(entry) && lessonIds.has(entry.split(":")[0]),
+	);
 
 export function parseProgress(raw: string | null): Progress {
-  const base = freshProgress();
-  try {
-    const parsed = JSON.parse(raw ?? "null") as unknown;
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed))
-      return base;
-    const value = parsed as Record<string, unknown>;
-    const drafts: Record<string, string> = {};
-    if (
-      value.drafts &&
-      typeof value.drafts === "object" &&
-      !Array.isArray(value.drafts)
-    ) {
-      for (const [key, draft] of Object.entries(value.drafts)) {
-        if (writingKeys.has(key) && typeof draft === "string")
-          drafts[key] = draft.slice(0, 8000);
-      }
-    }
-    const writingDone = strings(value.writingDone, writingKeys).filter(
-      (key) => (drafts[key]?.trim().length ?? 0) >= 20,
-    );
-    return {
-      activeLessonId:
-        typeof value.activeLessonId === "string" &&
-        lessonIds.has(value.activeLessonId)
-          ? value.activeLessonId
-          : base.activeLessonId,
-      level: value.level === 2 ? 2 : 1,
-      quizDone: strings(value.quizDone, lessonIds),
-      workshopDone: strings(value.workshopDone, lessonIds),
-      writingDone,
-      drafts,
-    };
-  } catch {
-    return base;
-  }
-}
-
-// Each loaded object represents one tab. Only explicit actions are merged;
-// action revisions keep queued saves from consuming edits made after them.
-const initialized = new WeakSet<Progress>();
-interface PendingChanges {
-  quiz: Map<string, number>;
-  workshop: Map<string, number>;
-  drafts: Map<string, number>;
-  writing: Map<string, number>;
-}
-const kinds = ["quiz", "workshop", "drafts", "writing"] as const;
-let revision = 0;
-const pending = new WeakMap<Progress, PendingChanges>();
-const emptyChanges = (): PendingChanges => ({
-  quiz: new Map(),
-  workshop: new Map(),
-  drafts: new Map(),
-  writing: new Map(),
-});
-function changesFor(progress: Progress): PendingChanges {
-  let changes = pending.get(progress);
-  if (!changes) {
-    changes = emptyChanges();
-    pending.set(progress, changes);
-  }
-  return changes;
-}
-function mark(
-  progress: Progress,
-  kind: keyof PendingChanges,
-  key: string,
-): void {
-  changesFor(progress)[kind].set(key, ++revision);
-}
-const copyProgress = (value: Progress): Progress =>
-  parseProgress(JSON.stringify(value));
-function mergeProgress(
-  local: Progress,
-  latest: Progress,
-  changes: PendingChanges,
-): Progress {
-  const merged = copyProgress(latest);
-  // The visible task level belongs to this tab. Adopting another tab's
-  // selection would route the current textarea into the wrong level.
-  merged.level = local.level;
-  merged.activeLessonId = local.activeLessonId;
-  for (const id of changes.quiz.keys()) {
-    merged.quizDone = merged.quizDone.filter((value) => value !== id);
-    if (local.quizDone.includes(id)) merged.quizDone.push(id);
-  }
-  for (const id of changes.workshop.keys()) {
-    merged.workshopDone = merged.workshopDone.filter((value) => value !== id);
-    if (local.workshopDone.includes(id)) merged.workshopDone.push(id);
-  }
-  const keys = new Set([...changes.drafts.keys(), ...changes.writing.keys()]);
-  for (const key of keys) {
-    const draftChanged = changes.drafts.has(key);
-    const text = draftChanged ? local.drafts[key] : latest.drafts[key];
-    if (text !== undefined) merged.drafts[key] = text;
-    else delete merged.drafts[key];
-    // A confirmation belongs to the exact text that was compared. Never
-    // attach a stale tab's confirmation to another tab's changed draft.
-    const confirmed =
-      draftChanged || latest.drafts[key] === local.drafts[key]
-        ? local.writingDone.includes(key)
-        : latest.writingDone.includes(key);
-    merged.writingDone = merged.writingDone.filter((value) => value !== key);
-    if (confirmed && canReviewDraft(text ?? "")) merged.writingDone.push(key);
-  }
-  return copyProgress(merged);
+	const base = freshProgress();
+	try {
+		const value: unknown = JSON.parse(raw ?? "null");
+		if (!value || typeof value !== "object" || Array.isArray(value))
+			return base;
+		const data = value as Record<string, unknown>;
+		const drafts: Record<string, string> = {};
+		if (
+			data.drafts &&
+			typeof data.drafts === "object" &&
+			!Array.isArray(data.drafts)
+		)
+			for (const [key, text] of Object.entries(data.drafts))
+				if (writingKeys.has(key) && typeof text === "string")
+					drafts[key] = text.slice(0, 8000);
+		const quizDone = strings(data.quizDone, lessonIds);
+		const workshopDone = strings(data.workshopDone, lessonIds);
+		const writingDone = strings(data.writingDone, writingKeys).filter((key) =>
+			canReview(drafts[key] ?? ""),
+		);
+		return {
+			resetAt:
+				typeof data.resetAt === "number" &&
+				Number.isSafeInteger(data.resetAt) &&
+				data.resetAt >= 0
+					? data.resetAt
+					: 0,
+			activeLessonId:
+				typeof data.activeLessonId === "string" &&
+				lessonIds.has(data.activeLessonId)
+					? data.activeLessonId
+					: base.activeLessonId,
+			level: data.level === 2 ? 2 : 1,
+			quizDone,
+			workshopDone,
+			writingDone,
+			drafts,
+			// The first version did not know this list; read it from its marks once.
+			earlier: Array.isArray(data.earlier)
+				? strings(data.earlier, lessonIds)
+				: quizDone.filter(
+						(id) =>
+							workshopDone.includes(id) &&
+							writingDone.includes(writingKey(id, 1)),
+					),
+			goals: lessonKeys(data.goals, /^[a-z0-9-]+:[123]$/),
+			solved: lessonKeys(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/),
+		};
+	} catch {
+		return base;
+	}
 }
 export function loadProgress(): Progress {
-  let progress: Progress;
-  try {
-    progress = parseProgress(localStorage.getItem(STORAGE_KEY));
-  } catch {
-    progress = freshProgress();
-  }
-  initialized.add(progress);
-  return progress;
+	try {
+		return parseProgress(localStorage.getItem(STORAGE_KEY));
+	} catch {
+		return freshProgress();
+	}
 }
-function writeProgress(
-  progress: Progress,
-  snapshot: Progress,
-  submitted: PendingChanges,
-): boolean {
-  try {
-    const current = changesFor(progress);
-    const effective = emptyChanges();
-    for (const kind of kinds)
-      for (const [key, rev] of submitted[kind])
-        if (current[kind].get(key) === rev) effective[kind].set(key, rev);
-    // A fresh object is the explicit reset path. Reset it only once, even
-    // if more than one save was queued before the first write succeeded.
-    const merged = initialized.has(progress)
-      ? mergeProgress(
-          snapshot,
-          parseProgress(localStorage.getItem(STORAGE_KEY)),
-          effective,
-        )
-      : copyProgress(snapshot);
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
-    for (const kind of kinds)
-      for (const [key, rev] of effective[kind])
-        if (current[kind].get(key) === rev) current[kind].delete(key);
-    // Adopt remote work while retaining newer local actions that were not
-    // part of this immutable save request (or superseded its actions).
-    Object.assign(progress, mergeProgress(progress, merged, current));
-    initialized.add(progress);
-    return true;
-  } catch {
-    return false;
-  }
-}
-/** Coordinate the entire read/merge/write across tabs when Web Locks exists. */
-export async function saveProgress(progress: Progress): Promise<boolean> {
-  const snapshot = copyProgress(progress);
-  const submitted = emptyChanges();
-  const current = changesFor(progress);
-  for (const kind of kinds) submitted[kind] = new Map(current[kind]);
-  const write = () => writeProgress(progress, snapshot, submitted);
-  try {
-    const locks =
-      typeof navigator === "undefined" ? undefined : navigator.locks;
-    if (!locks) return write();
-    return await locks.request(STORAGE_KEY, write);
-  } catch (error) {
-    // Some offline/opaque origins expose the API but cannot obtain a lock.
-    // Keep the working merge fallback; other lock failures remain visible.
-    if (
-      error instanceof DOMException &&
-      (error.name === "SecurityError" || error.name === "NotSupportedError")
-    )
-      return write();
-    return false;
-  }
-}
-/** Record submissions even when their values equal this tab's old snapshot. */
-export function recordQuizAnswer(
-  progress: Progress,
-  id: string,
-  correct: boolean,
-): void {
-  mark(progress, "quiz", id);
-  progress.quizDone = progress.quizDone.filter((value) => value !== id);
-  if (correct) progress.quizDone.push(id);
-}
-export function recordWorkshopAnswer(
-  progress: Progress,
-  id: string,
-  correct: boolean,
-): void {
-  mark(progress, "workshop", id);
-  progress.workshopDone = progress.workshopDone.filter((value) => value !== id);
-  if (correct) progress.workshopDone.push(id);
-}
-export function invalidateWriting(
-  progress: Progress,
-  id: string,
-  level: Level,
-): void {
-  const key = writingKey(id, level);
-  mark(progress, "writing", key);
-  progress.writingDone = progress.writingDone.filter((value) => value !== key);
-}
-export function confirmWriting(
-  progress: Progress,
-  id: string,
-  level: Level,
-  comparedText: string,
-): boolean {
-  const key = writingKey(id, level);
-  if (progress.drafts[key] !== comparedText || !canReviewDraft(comparedText))
-    return false;
-  mark(progress, "writing", key);
-  if (!progress.writingDone.includes(key)) progress.writingDone.push(key);
-  return true;
-}
-export function updateDraft(
-  progress: Progress,
-  id: string,
-  level: Level,
-  text: string,
-): void {
-  const key = writingKey(id, level);
-  const bounded = text.slice(0, 8000);
-  if (bounded === progress.drafts[key]) return;
-  mark(progress, "drafts", key);
-  mark(progress, "writing", key);
-  progress.drafts[key] = bounded;
-  progress.writingDone = progress.writingDone.filter((k) => k !== key);
-}
-export function isComplete(progress: Progress, id: string): boolean {
-  return (
-    progress.quizDone.includes(id) &&
-    progress.workshopDone.includes(id) &&
-    progress.writingDone.includes(writingKey(id, 1))
-  );
+/**
+ * Finished checks grow across tabs. Only a text edited since this tab's last
+ * saved baseline may replace a newer stored draft; an assessment belongs to
+ * that exact text.
+ */
+export function mergeProgress(
+	stored: Progress,
+	own: Progress,
+	baseline: Progress,
+): Progress {
+	if (stored.resetAt > own.resetAt)
+		return { ...stored, activeLessonId: own.activeLessonId, level: own.level };
+	if (own.resetAt > stored.resetAt) return own;
+	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
+	const drafts: Progress["drafts"] = {};
+	for (const key of new Set([
+		...Object.keys(stored.drafts),
+		...Object.keys(own.drafts),
+	])) {
+		const edited = (own.drafts[key] ?? "") !== (baseline.drafts[key] ?? "");
+		drafts[key] = edited
+			? (own.drafts[key] ?? "")
+			: (stored.drafts[key] ?? own.drafts[key] ?? "");
+	}
+	return {
+		...own,
+		quizDone: join(stored.quizDone, own.quizDone),
+		workshopDone: join(stored.workshopDone, own.workshopDone),
+		drafts,
+		writingDone: join(
+			stored.writingDone.filter((key) => drafts[key] === stored.drafts[key]),
+			own.writingDone.filter((key) => drafts[key] === own.drafts[key]),
+		).filter((key) => canReview(drafts[key] ?? "")),
+		earlier: join(stored.earlier, own.earlier),
+		goals: join(stored.goals, own.goals),
+		solved: join(stored.solved, own.solved),
+	};
 }
 
+/** Read immediately before writing: navigation in a stale tab must not erase work. */
+export function saveProgress(progress: Progress, baseline: Progress): boolean {
+	try {
+		Object.assign(
+			progress,
+			mergeProgress(
+				parseProgress(localStorage.getItem(STORAGE_KEY)),
+				progress,
+				baseline,
+			),
+		);
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+		return true;
+	} catch {
+		return false;
+	}
+}
+
+export function resetProgress(previous: Progress): Progress {
+	return {
+		...freshProgress(),
+		resetAt: Math.max(Date.now(), previous.resetAt + 1),
+	};
+}
+
+/** Any edit invalidates the comparison and self-assessment of that exact draft. */
+export function updateDraft(
+	progress: Progress,
+	id: string,
+	level: Level,
+	text: string,
+): void {
+	const key = writingKey(id, level);
+	const trimmed = text.slice(0, 8000);
+	if (progress.drafts[key] !== trimmed) {
+		progress.drafts[key] = trimmed;
+		progress.writingDone = progress.writingDone.filter(
+			(entry) => entry !== key,
+		);
+	}
+}
+const add = (list: string[], key: string): void => {
+	if (!list.includes(key)) list.push(key);
+};
+/** All three goals are also saved the way the first version read them. */
+export function recordGoal(progress: Progress, id: string, goal: number): void {
+	add(progress.goals, goalKey(id, goal));
+	if (goalsReached(progress, id) === 3) add(progress.workshopDone, id);
+}
+export function recordTask(
+	progress: Progress,
+	id: string,
+	level: Level,
+	task: string,
+): void {
+	if (task === "quiz") add(progress.quizDone, id);
+	else add(progress.solved, solvedKey(id, level, task));
+}
+/** Counts only for the exact text that was compared with the model. */
+export function confirmWriting(
+	progress: Progress,
+	id: string,
+	level: Level,
+	compared: string,
+): boolean {
+	const key = writingKey(id, level);
+	if (!canReview(compared) || progress.drafts[key] !== compared.slice(0, 8000))
+		return false;
+	add(progress.writingDone, key);
+	return true;
+}
+
+/**
+ * Three workshop goals and the tasks of one of the two levels. The level that
+ * is open now plays no part, so a finished lesson stays finished. Everything
+ * the first version called complete is complete by this rule as well.
+ */
+export function isComplete(progress: Progress, id: string): boolean {
+	const lesson = findLesson(id);
+	return lesson !== undefined && studioDone(progress, lesson);
+}
+/** Has the child begun anywhere? Decides between "Los geht’s" and "Weiter". */
+export const hasBegun = (progress: Progress): boolean =>
+	[
+		progress.goals,
+		progress.solved,
+		progress.quizDone,
+		progress.workshopDone,
+		Object.values(progress.drafts).filter((text) => text.trim()),
+	].some((list) => list.length > 0);
 export function completion(progress: Progress): {
-  completed: number;
-  total: number;
-  percent: number;
+	completed: number;
+	total: number;
+	percent: number;
 } {
-  const lessons = CORE_LESSONS;
-  const completed = lessons.filter((lesson) =>
-    isComplete(progress, lesson.id),
-  ).length;
-  return {
-    completed,
-    total: lessons.length,
-    percent: Math.round((100 * completed) / lessons.length),
-  };
+	const completed = CORE_LESSONS.filter((lesson) =>
+		isComplete(progress, lesson.id),
+	).length;
+	return {
+		completed,
+		total: CORE_LESSONS.length,
+		percent: Math.round((100 * completed) / CORE_LESSONS.length),
+	};
 }

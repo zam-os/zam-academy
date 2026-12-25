@@ -26,50 +26,6 @@
       ],
       "explanation": "Die Lichtsinneszellen der Netzhaut sprechen auf Licht an und wandeln es in Signale für das Gehirn um."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welches Sinnesorgan nimmt den Reiz auf?",
-      "instruction": "Ordne jede Situation dem Sinnesorgan zu, das den Reiz aufnimmt.",
-      "categories": [
-        "Auge",
-        "Ohr",
-        "Nase und Zunge",
-        "Haut"
-      ],
-      "entries": [
-        {
-          "text": "Die Ampel springt auf Grün.",
-          "target": 0,
-          "feedback": "Licht wird im Auge aufgenommen."
-        },
-        {
-          "text": "Du liest eine Nachricht auf dem Handy.",
-          "target": 0,
-          "feedback": "Buchstaben sieht man mit dem Auge."
-        },
-        {
-          "text": "Eine Fahrradklingel ertönt hinter dir.",
-          "target": 1,
-          "feedback": "Schall nimmt das Ohr auf."
-        },
-        {
-          "text": "Du merkst im Karussell, dass du dich drehst.",
-          "target": 1,
-          "feedback": "Im Innenohr liegt der Drehsinn."
-        },
-        {
-          "text": "Du riechst frisches Brot.",
-          "target": 2,
-          "feedback": "Duftstoffe erreichen die Riechsinneszellen."
-        },
-        {
-          "text": "Die Herdplatte fühlt sich heiß an.",
-          "target": 3,
-          "feedback": "Wärme- und Schmerzsinneszellen sitzen in der Haut."
-        }
-      ],
-      "conclusion": "Jedes Sinnesorgan ist auf bestimmte Reize spezialisiert. Zusammen geben sie dem Gehirn ein Bild der Umwelt."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre den Satz: „Die Haut ist ein Sinnesorgan mit vielen verschiedenen Sinneszellen.“",
@@ -97,10 +53,7 @@
           "Ich erkläre den Nutzen für die Finger."
         ]
       }
-    },
-    "figures": [
-      "sinnesorgane"
-    ]
+    }
   },
   {
     "id": "bg5-reiz-reaktion",
@@ -127,45 +80,6 @@
         "Das Gehirn nimmt den Reiz direkt auf"
       ],
       "explanation": "Das Sinnesorgan wandelt den Reiz in Signale um, ein Nerv leitet sie weiter. Erst danach verarbeitet das Gehirn die Information."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ball fangen: die Kette ordnen",
-      "instruction": "Ein Ball fliegt auf dich zu und du fängst ihn. Ordne die Stationen.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Licht vom fliegenden Ball trifft das Auge (Reiz).",
-          "target": 0,
-          "feedback": "Der Reiz steht am Anfang."
-        },
-        {
-          "text": "Sinneszellen der Netzhaut wandeln den Reiz in Signale um.",
-          "target": 1,
-          "feedback": "Reizaufnahme und Umwandlung im Sinnesorgan."
-        },
-        {
-          "text": "Der Sehnerv leitet die Signale zum Gehirn.",
-          "target": 2,
-          "feedback": "Weiterleitung über Nerven."
-        },
-        {
-          "text": "Das Gehirn berechnet, wohin der Ball fliegt, und entscheidet.",
-          "target": 3,
-          "feedback": "Verarbeitung im Gehirn."
-        },
-        {
-          "text": "Nerven leiten den Befehl zu den Arm- und Handmuskeln.",
-          "target": 4,
-          "feedback": "Weiterleitung zu den Muskeln."
-        },
-        {
-          "text": "Die Muskeln bewegen die Hände, du fängst den Ball.",
-          "target": 5,
-          "feedback": "Die Reaktion."
-        }
-      ],
-      "conclusion": "Ob Ball, Ampel oder Klingel: Die Kette hat immer dieselben Stationen."
     },
     "tasks": {
       "1": {
@@ -194,10 +108,7 @@
           "Ich ziehe eine allgemeine Folgerung."
         ]
       }
-    },
-    "figures": [
-      "reizkette"
-    ]
+    }
   },
   {
     "id": "bg5-reaktionszeit",
@@ -223,48 +134,6 @@
         "Er wirkt nur auf den Magen und nicht auf das Gehirn"
       ],
       "explanation": "Alkohol stört die Verarbeitung der Reize im Gehirn. Man bemerkt Gefahren später, reagiert langsamer und schätzt Situationen falsch ein."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Länger oder kürzer?",
-      "instruction": "Wie wirkt sich die Situation auf die Reaktionszeit aus?",
-      "categories": [
-        "verlängert die Reaktionszeit",
-        "hilft, schnell zu reagieren"
-      ],
-      "entries": [
-        {
-          "text": "Beim Radfahren eine Nachricht lesen",
-          "target": 0,
-          "feedback": "Ablenkung: Der Blick ist nicht auf der Straße."
-        },
-        {
-          "text": "Nach einer zu kurzen Nacht zur Schule fahren",
-          "target": 0,
-          "feedback": "Müdigkeit verlangsamt das Gehirn."
-        },
-        {
-          "text": "Mit lauter Musik im Kopfhörer Fahrrad fahren",
-          "target": 0,
-          "feedback": "Wichtige Geräusche werden überhört."
-        },
-        {
-          "text": "Alkohol getrunken haben",
-          "target": 0,
-          "feedback": "Alkohol stört die Verarbeitung im Gehirn."
-        },
-        {
-          "text": "Aufmerksam auf den Verkehr achten, beide Hände am Lenker",
-          "target": 1,
-          "feedback": "Volle Aufmerksamkeit verkürzt die Zeit bis zur Reaktion."
-        },
-        {
-          "text": "An einer unübersichtlichen Stelle langsamer fahren",
-          "target": 1,
-          "feedback": "Bei geringerem Tempo ist der Reaktionsweg kürzer."
-        }
-      ],
-      "conclusion": "Die Reaktionszeit lässt sich nicht beliebig verkürzen, aber man kann vermeiden, sie unnötig zu verlängern."
     },
     "tasks": {
       "1": {
@@ -293,11 +162,7 @@
           "Ich komme zu einem klaren, begründeten Urteil."
         ]
       }
-    },
-    "figures": [
-      "reaktion-einfluesse"
-    ],
-    "lab": "reaction"
+    }
   },
   {
     "id": "bg5-sinne-schuetzen",
@@ -327,49 +192,6 @@
       ],
       "explanation": "30 dB entsprechen einem ruhigen Zimmer. Ab etwa 85 dB, vor allem bei längerer Dauer, können Hörsinneszellen zerstört werden."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wovor schützt die Maßnahme?",
-      "instruction": "Ordne jede Maßnahme zu.",
-      "categories": [
-        "schützt das Gehör",
-        "schützt die Augen",
-        "schützt die Haut"
-      ],
-      "entries": [
-        {
-          "text": "Ohrstöpsel beim Konzert",
-          "target": 0,
-          "feedback": "Ohrstöpsel dämpfen den Schall."
-        },
-        {
-          "text": "Kopfhörer auf halbe Lautstärke stellen",
-          "target": 0,
-          "feedback": "Weniger Dezibel direkt am Ohr."
-        },
-        {
-          "text": "Sonnenbrille mit UV-Schutz beim Skifahren",
-          "target": 1,
-          "feedback": "Schnee wirft viel UV-Strahlung zurück."
-        },
-        {
-          "text": "Nie direkt in die Sonne schauen",
-          "target": 1,
-          "feedback": "Das Sonnenlicht kann die Netzhaut schädigen."
-        },
-        {
-          "text": "Mittags im Schatten bleiben",
-          "target": 2,
-          "feedback": "Mittags ist die UV-Strahlung am stärksten."
-        },
-        {
-          "text": "Sonnencreme und T-Shirt im Freibad",
-          "target": 2,
-          "feedback": "Schützt vor Sonnenbrand."
-        }
-      ],
-      "conclusion": "Schäden an Gehör und Augen heilen oft nicht. Vorbeugen ist der beste Schutz."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre, warum lange laute Musik über Kopfhörer dem Gehör schaden kann, und nenne zwei Schutzmaßnahmen.",
@@ -397,10 +219,6 @@
           "Ich gebe eine begründete Empfehlung."
         ]
       }
-    },
-    "figures": [
-      "lautstaerke-skala",
-      "sinnesschutz"
-    ]
+    }
   }
 ]

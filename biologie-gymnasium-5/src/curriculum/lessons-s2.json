@@ -24,55 +24,6 @@
       ],
       "explanation": "Einzelne Kennzeichen kommen auch bei unbelebten Dingen vor. Ein Lebewesen zeigt alle Kennzeichen zusammen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welches Kennzeichen des Lebens?",
-      "instruction": "Ordne jede Beobachtung dem passenden Kennzeichen zu.",
-      "categories": [
-        "Reaktion auf Reize",
-        "Stoffwechsel",
-        "Fortpflanzung",
-        "Wachstum und Entwicklung"
-      ],
-      "entries": [
-        {
-          "text": "Eine Katze dreht die Ohren zu einem Geräusch.",
-          "target": 0,
-          "feedback": "Ein Reiz wird aufgenommen und beantwortet."
-        },
-        {
-          "text": "Die Blüten des Löwenzahns schließen sich abends.",
-          "target": 0,
-          "feedback": "Die Pflanze reagiert auf das Licht."
-        },
-        {
-          "text": "Ein Kaninchen frisst Gras und scheidet Kot aus.",
-          "target": 1,
-          "feedback": "Stoffe werden aufgenommen, umgewandelt und abgegeben."
-        },
-        {
-          "text": "Du atmest Sauerstoff ein und Kohlenstoffdioxid aus.",
-          "target": 1,
-          "feedback": "Auch die Atmung gehört zum Stoffwechsel."
-        },
-        {
-          "text": "Eine Kirsche bildet Samen.",
-          "target": 2,
-          "feedback": "Aus Samen entstehen Nachkommen."
-        },
-        {
-          "text": "Aus einer Kaulquappe wird ein Frosch.",
-          "target": 3,
-          "feedback": "Das Tier verändert sich im Lauf seines Lebens."
-        },
-        {
-          "text": "Ein Baby wird in einem Jahr deutlich größer.",
-          "target": 3,
-          "feedback": "Wachstum."
-        }
-      ],
-      "conclusion": "Jedes Lebewesen zeigt alle diese Kennzeichen, auch wenn man manche nicht sofort sieht."
-    },
     "tasks": {
       "1": {
         "prompt": "Prüfe mit den Kennzeichen des Lebens, ob ein Saugroboter ein Lebewesen ist.",
@@ -100,11 +51,7 @@
           "Ich nenne die Kennzeichen, die dann sichtbar werden."
         ]
       }
-    },
-    "figures": [
-      "kennzeichen-leben",
-      "lebewesen-vergleich"
-    ]
+    }
   },
   {
     "id": "bg5-zellen",
@@ -130,48 +77,6 @@
         "Zellkern, Zellwand und Zellmembran"
       ],
       "explanation": "Zellmembran, Zellplasma und Zellkern haben beide Zelltypen. Zellwand, Chloroplasten und große Vakuole kennzeichnen die Pflanzenzelle."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wo kommt der Bestandteil vor?",
-      "instruction": "Ordne jeden Zellbestandteil zu.",
-      "categories": [
-        "in Tier- und Pflanzenzellen",
-        "nur in Pflanzenzellen"
-      ],
-      "entries": [
-        {
-          "text": "Zellmembran",
-          "target": 0,
-          "feedback": "Jede Zelle ist von einer Membran umgeben."
-        },
-        {
-          "text": "Zellkern",
-          "target": 0,
-          "feedback": "Steuerzentrale mit der Erbinformation."
-        },
-        {
-          "text": "Zellplasma",
-          "target": 0,
-          "feedback": "Füllt jede Zelle aus."
-        },
-        {
-          "text": "Zellwand",
-          "target": 1,
-          "feedback": "Gibt der Pflanzenzelle Form und Halt."
-        },
-        {
-          "text": "Chloroplasten",
-          "target": 1,
-          "feedback": "Grüne Bestandteile, in denen Nährstoffe hergestellt werden."
-        },
-        {
-          "text": "große Vakuole",
-          "target": 1,
-          "feedback": "Zellsaftraum der Pflanzenzelle."
-        }
-      ],
-      "conclusion": "Drei gemeinsame und drei zusätzliche Bestandteile: Damit unterscheidest du die beiden Zelltypen sicher."
     },
     "tasks": {
       "1": {
@@ -200,11 +105,7 @@
           "Ich formuliere eine allgemeine Folgerung."
         ]
       }
-    },
-    "figures": [
-      "zellen-vergleich"
-    ],
-    "lab": "cell"
+    }
   },
   {
     "id": "bg5-gewebe-organe",
@@ -231,40 +132,6 @@
         "Alle Organe eines Lebewesens zusammen"
       ],
       "explanation": "Gleichartige Zellen bilden ein Gewebe; erst mehrere Gewebe zusammen bilden ein Organ."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Organisationsebenen ordnen",
-      "instruction": "Ordne vom Kleinsten zum Größten.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Muskelzelle",
-          "target": 0,
-          "feedback": "Die Zelle ist der kleinste Baustein."
-        },
-        {
-          "text": "Herzmuskelgewebe",
-          "target": 1,
-          "feedback": "Viele gleichartige Muskelzellen."
-        },
-        {
-          "text": "Herz",
-          "target": 2,
-          "feedback": "Ein Organ aus mehreren Geweben."
-        },
-        {
-          "text": "Blutkreislauf mit Herz und Gefäßen",
-          "target": 3,
-          "feedback": "Ein Organsystem."
-        },
-        {
-          "text": "Mensch",
-          "target": 4,
-          "feedback": "Der ganze Organismus."
-        }
-      ],
-      "conclusion": "Jede Ebene baut auf der vorherigen auf und hat Eigenschaften, die die Teile allein nicht haben."
     },
     "tasks": {
       "1": {
@@ -293,10 +160,6 @@
           "Ich ordne den Magen dem Verdauungssystem zu."
         ]
       }
-    },
-    "figures": [
-      "gewebe-mikroskop",
-      "organisationsebenen"
-    ]
+    }
   }
 ]

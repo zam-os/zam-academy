@@ -13,9 +13,29 @@ A ZAM Academy package for Jahrgangsstufe 5 of the Bavarian Gymnasium. At the Gym
 | 7 · Blüten & Samenpflanzen | NT5 2.4 | 5 | Flower structure, flower diagrams, pollination and fertilisation, wind vs. animal pollination, plant families |
 | 8 · Ökosystem Grünland | NT5 2.5 | 3 | Identification key, habitat and community with field measurements, intensive vs. extensive management |
 
-Each station has its own accent colour. Every lesson has an explanation with a key rule, at least one drawn SVG figure (61 figures) or one of **14 interactive models** (fair experiment, detection tests, microscope, cell, ruler reaction test, arm model, food energy, clay cube surface, pulse and breathing, simplified cycle, flower dissection, flower diagram, dichotomous key, meadow management), a quick check with two plausible wrong answers, a workshop (ordering or classification) that is never solved at the start, and two writing tasks: Level 1 with guiding questions, Level 2 as transfer or judgement. Each model has three exploration goals, none reached at the start; once reached, a goal stays reached. A lesson is complete after the quick check, the workshop and the Level 1 self-assessment against a model answer. Writing is not graded automatically and app progress never changes FSRS mastery.
+## How a lesson runs
 
-Physiological numbers in the models (pulse, breathing) and the meadow indices are labelled example or model values; physical formulas (ruler fall time t = √(2s/g), cube surface 96 · n cm², 17/37 kJ per gram) are exact and tested.
+The start page is „Vom Labor bis hinaus auf die Wiese!“: a research station, cut open like a doll's house. One path with 44 stops leads from the laboratory under the roof through the rooms into the garden and the meadow. Romy and Malik introduce themselves and guide through the lessons. Every finished lesson becomes a page in „Dein Feldbuch“. All lessons are open from the start and run in the same five steps:
+
+1. **Entdecken:** set or touch a picture that answers at once, for example cut a cube of clay into smaller ones, bend an arm, follow a drop of blood or take a cherry blossom apart.
+2. **Verstehen:** three short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
+3. **Werkstatt:** three rounds, for example sort, put in order, find in a picture, set a picture, check statements or lead a dialogue.
+4. **Üben:** three tasks per level, with a tip on Level 1 and in new situations on Level 2.
+5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+
+The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+
+The package has 132 workshop rounds, 132 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 132 new tasks on Level 2 and 88 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off. Each area has its own accent colour in both themes.
+
+| Folder | Content |
+| --- | --- |
+| `src/curriculum/` | full texts, quick checks, writing tasks with models, sources |
+| `src/studio/content/` | explanations, rounds and new tasks of the lessons |
+| `src/studio/scenes/` | the pictures, all drawn in this repository |
+| `src/studio/engine.ts` | rules of the rounds and tasks, without a page |
+| `src/studio/lesson.ts`, `way.ts`, `fieldbook.ts` | lesson page, start page and field book |
+
+Measured values in the pictures (pulse, breathing, temperatures on the meadow, bales of hay, the two-point test) are invented examples. Three relations are calculated: fall time of the ruler t = √(2s/g), surface of the cubes 96 · n cm² for edges of 4/n cm, and 17 or 37 kJ per gram.
 
 ## Scope and evidence
 
@@ -23,9 +43,9 @@ Physiological numbers in the models (pulse, breathing) and the meadow indices ar
 
 Content that later grades teach is left out on purpose: hormonal regulation of the cycle, placenta and pregnancy (Biologie 8), seed structure, germination, organ functions of plants and photosynthesis (NT6). A test checks that these terms do not appear.
 
-All drawings and models are inline SVG without external requests. Source links were opened once and their real page titles read (see [docs/biologie-gymnasium-5-coverage.md](../docs/biologie-gymnasium-5-coverage.md)); they open only on a user click.
+All drawings are inline SVG without external requests, and they are simplified. The drawings on the body, puberty and reproduction are plain diagrams. Source links were opened once and their real page titles read (see [docs/biologie-gymnasium-5-coverage.md](../docs/biologie-gymnasium-5-coverage.md)); they open only on a user click.
 
-Progress, theme and drafts stay in this browser under `biologie_gy5_academy_progress_v1` and `biologie_gy5_theme`. No accounts, cookies, analytics, external fonts, embeds or background requests. Teacher videos are not part of this initial version; a separate step adds and checks them.
+Progress and texts stay in the `localStorage` of this browser (`biologie_gy5_academy_progress_v1`, colour scheme `biologie_gy5_theme`, calm view `biologie_gy5_motion`). Next to every text field, „Wo bleibt mein Text?“ explains what to do on a shared user account. Resetting the progress deletes the texts too. No accounts, analytics, external fonts, embeds or background requests. Teacher videos are not part of this version; a separate step adds and checks them.
 
 ## Develop and verify
 
@@ -34,13 +54,15 @@ npm ci
 npm run dev           # http://localhost:5246/biologie-gymnasium-5/
 npx tsc --noEmit
 npm test
-npm run build
-npm run package:zip
+npm run package:zip     # build, ZIP and verify:release
+npm run test:browser
 node scripts/check-curriculum.mjs
 ZAM_CORE=file:///absolute/path/to/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```
 
-`npm run package:zip` creates `release/ZAM-Academy-Biologie-5-Gymnasium-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux. `validate-migration.mjs` installs the three old Gymnasium 5 cells with review histories in a disposable library, then this cell, and checks the approved migration, idempotent install and enrolment, source links and the refused merge on collisions; it never touches a personal library.
+`npm run package:zip` creates `release/ZAM-Academy-Biologie-5-Gymnasium-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux, and verifies it. `validate-migration.mjs` installs the three old Gymnasium 5 cells with review histories in a disposable library, then this cell, and checks the approved migration, idempotent install and enrolment, source links and the refused merge on collisions; it never touches a personal library.
+
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
 
 ## Cell contract and publication
 

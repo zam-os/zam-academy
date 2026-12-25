@@ -33,10 +33,9 @@ const instructions = execFileSync(
   { encoding: "utf8" },
 );
 assert.match(instructions, /BIOLOGIE 5 GYMNASIUM/);
-assert.match(instructions, /In einer Lektion.*Arbeitsweise/);
-assert.ok(instructions.includes("Level 1 · mit Leitfragen"));
-assert.ok(instructions.includes("Level 2 · Transfer"));
-assert.doesNotMatch(instructions, /GPG|GESCHICHTE|REALSCHULE|MITTELSCHULE|NATUR UND TECHNIK 5 MITTEL|🌱|🦅|Oben in der App/);
+assert.match(instructions, /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/);
+assert.match(instructions, /Level 1 .* oder Level 2/);
+assert.doesNotMatch(instructions, /GESCHICHTE|MITTELSCHULE|REALSCHULE|Oben in der App/);
 for (const starter of ["Start-Mac.command", "start-linux.sh"])
   execFileSync("sh", ["-n", join(root, "release", name, starter)]);
 console.log(
