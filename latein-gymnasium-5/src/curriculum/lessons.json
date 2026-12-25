@@ -32,7 +32,7 @@
 		"takeaway": "Klassisch gilt: c = k, v = w, qu = kw. Bei Wörtern ab drei Silben liegt die Betonung auf der vorletzten Silbe (Paenultima), wenn sie lang ist; sonst springt sie auf die drittletzte Silbe (Antepaenultima).",
 		"practice": [
 			{
-				"prompt": "Wie lautet der betonte Vokal oder die betonte Silbe in a-mī-cus? (z. B. mi)",
+				"prompt": "Wie lautet der betonte Vokal oder die betonte Silbe in a-mī-cus?",
 				"answers": [
 					"mi",
 					"mī"
@@ -40,7 +40,7 @@
 				"feedback": "Richtig: Das lange ī in der vorletzten Silbe zieht die Betonung an (a-MĪ-cus)."
 			},
 			{
-				"prompt": "Wie lautet die betonte Silbe in ta-bu-la (mit kurzem u)? (z. B. ta)",
+				"prompt": "Wie lautet die betonte Silbe in ta-bu-la (mit kurzem u)?",
 				"answers": [
 					"ta"
 				],
@@ -68,47 +68,6 @@
 					"Die klassische Aussprache von c (= k) und v (= w) ist genannt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "prosody",
-			"goals": [
-				{
-					"label": "Betonungsregel bei fē-mi-na (vorletzte Silbe -mi- ist kurz)",
-					"before": "Betonung von fē-mi-na",
-					"after": "",
-					"options": [
-						"drittletzte Silbe (FĒ-mi-na)",
-						"vorletzte Silbe (fē-MI-na)",
-						"letzte Silbe (fē-mi-NA)"
-					],
-					"answer": "drittletzte Silbe (FĒ-mi-na)",
-					"explanation": "Kurze vorletzte Silbe → Betonung auf der drittletzten Silbe (FĒ-mi-na)."
-				},
-				{
-					"label": "Betonungsregel bei se-nā-tor (vorletzte Silbe -nā- ist lang)",
-					"before": "Betonung von se-nā-tor",
-					"after": "",
-					"options": [
-						"drittletzte Silbe (SE-nā-tor)",
-						"vorletzte Silbe (se-NĀ-tor)",
-						"letzte Silbe (se-nā-TOR)"
-					],
-					"answer": "vorletzte Silbe (se-NĀ-tor)",
-					"explanation": "Lange vorletzte Silbe → sie trägt selbst den Ton (se-NĀ-tor)."
-				},
-				{
-					"label": "Positionslänge bei ma-gis-ter (zwei Konsonanten st nach i)",
-					"before": "Betonung von ma-gis-ter",
-					"after": "",
-					"options": [
-						"vorletzte Silbe (ma-GIS-ter)",
-						"drittletzte Silbe (MA-gis-ter)",
-						"letzte Silbe (ma-gis-TER)"
-					],
-					"answer": "vorletzte Silbe (ma-GIS-ter)",
-					"explanation": "Zwei Konsonanten nach kurzem Vokal machen die vorletzte Silbe lang: ma-GIS-ter."
-				}
-			]
 		}
 	},
 	{
@@ -143,7 +102,7 @@
 		"takeaway": "Lerne Substantive immer mit Genitiv und Genus, Verben mit ihren Stammformen. Bei mehrdeutigen Wörtern (agere, petere, rēs) entscheidet das Objekt im Satz über die passende deutsche Bedeutung.",
 		"practice": [
 			{
-				"prompt": "Wie heißt der Genitiv Singular zum Wort rēx (König) für deine Vokabelkarte? (z. B. rēgis)",
+				"prompt": "Wie heißt der Genitiv Singular zum Wort rēx (König) für deine Vokabelkarte?",
 				"answers": [
 					"regis",
 					"rēgis"
@@ -180,47 +139,6 @@
 					"Das Prinzip der Kontext-Erschließung ist klar begründet."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "vocab-card",
-			"goals": [
-				{
-					"label": "Kontextbedeutung: Cīvis auxilium petit.",
-					"before": "auxilium (Hilfe) + petit =",
-					"after": "",
-					"options": [
-						"bittet um",
-						"greift an",
-						"läuft nach"
-					],
-					"answer": "bittet um",
-					"explanation": "Mit auxilium bedeutet petere 'bitten um' (Der Bürger bittet um Hilfe)."
-				},
-				{
-					"label": "Kontextbedeutung: Nautae īnsulam petunt.",
-					"before": "īnsula (Insel) + petunt =",
-					"after": "",
-					"options": [
-						"steuern auf ... zu / suchen auf",
-						"bitten um",
-						"verhandeln über"
-					],
-					"answer": "steuern auf ... zu / suchen auf",
-					"explanation": "Bei einem Ziel oder Ort (īnsula) heißt petere 'aufsuchen / ansteuern'."
-				},
-				{
-					"label": "Vollständiger Vokabeleintrag für rēx (König)",
-					"before": "rēx,",
-					"after": "m.",
-					"options": [
-						"rēgis",
-						"rēxī",
-						"rēgōrum"
-					],
-					"answer": "rēgis",
-					"explanation": "Vokabeln werden mit Nominativ Sg., Genitiv Sg. (rēgis) und Genus gelernt."
-				}
-			]
 		}
 	},
 	{
@@ -291,47 +209,6 @@
 					"Der Nutzen für Texterwartung und Übersetzung ist nachvollziehbar erklärt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "wordfield",
-			"goals": [
-				{
-					"label": "Passendes Glied der Wortfamilie rēg- (rēx, König)",
-					"before": "Wortfamilie rēx / rēgnum",
-					"after": "(königlich)",
-					"options": [
-						"rēgius, -a, -um",
-						"rēs, reī",
-						"rīdēre"
-					],
-					"answer": "rēgius, -a, -um",
-					"explanation": "rēgius (königlich) teilt die Wurzel rēg- mit rēx und rēgnum."
-				},
-				{
-					"label": "Unveränderliche Wortart erkennen (Präposition mit Ablativ)",
-					"before": "in, cum, ā/ab, ē/ex =",
-					"after": "",
-					"options": [
-						"Präposition (unveränderlich)",
-						"Substantiv (deklinierbar)",
-						"Verb (konjugierbar)"
-					],
-					"answer": "Präposition (unveränderlich)",
-					"explanation": "Präpositionen verändern ihre Form nie, bestimmen aber den Kasus des folgenden Nomens."
-				},
-				{
-					"label": "Sachfeld 'Haus und Familie' (domus)",
-					"before": "pater, māter, fīlius,",
-					"after": "",
-					"options": [
-						"servus",
-						"navis",
-						"bellum"
-					],
-					"answer": "servus",
-					"explanation": "Zur antiken familia gehörten auch die Haussklaven (servī)."
-				}
-			]
 		}
 	},
 	{
@@ -401,47 +278,6 @@
 					"Der ganze Satz ist sinnvoll ins Deutsche übertragen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "wordbuild",
-			"goals": [
-				{
-					"label": "Verb mit Richtungspräfix: wieder zurück-rufen",
-					"before": "",
-					"after": "+ vocāre = zurückrufen",
-					"options": [
-						"re-",
-						"in-",
-						"sub-"
-					],
-					"answer": "re-",
-					"explanation": "re- bedeutet 'zurück' oder 'wieder' (revocāre = zurückrufen)."
-				},
-				{
-					"label": "Adjektiv mit Verneinungs-Präfix: un-würdig (zu dignus)",
-					"before": "",
-					"after": "+ dignus = unwürdig",
-					"options": [
-						"in-",
-						"ad-",
-						"per-"
-					],
-					"answer": "in-",
-					"explanation": "Vor Adjektiven verneint in- wie deutsches un-: indignus = unwürdig."
-				},
-				{
-					"label": "Personenbezeichnung bilden: Sieger (zu vincere / vict-)",
-					"before": "vict-",
-					"after": "= Sieger",
-					"options": [
-						"-or",
-						"-tās",
-						"-ōsus"
-					],
-					"answer": "-or",
-					"explanation": "vict-or (aus -tor nach t) bezeichnet den Sieger; -tās und -ōsus bilden Abstrakta bzw. Adjektive."
-				}
-			]
 		}
 	},
 	{
@@ -513,47 +349,6 @@
 					"Zwischen wörtlicher und alltäglicher Verwendung ist sauber unterschieden."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "inscription",
-			"goals": [
-				{
-					"label": "Wörtlich vs. übertragen: grātiās agere",
-					"before": "grātiās agere (wörtlich: Dank treiben)",
-					"after": "",
-					"options": [
-						"danken / Dank abstatten",
-						"Dank jagen",
-						"Dank verweigern"
-					],
-					"answer": "danken / Dank abstatten",
-					"explanation": "Feste Verbindung mit agere: grātiās agere alicuī = jemandem danken."
-				},
-				{
-					"label": "Alltagsabkürzung: etc. am Ende einer Aufzählung",
-					"before": "etc. =",
-					"after": "(und so weiter)",
-					"options": [
-						"et cētera",
-						"et caelum",
-						"ex tempore"
-					],
-					"answer": "et cētera",
-					"explanation": "et cētera heißt wörtlich 'und die übrigen Dinge'."
-				},
-				{
-					"label": "Geflügeltes Wort: Carpe diem!",
-					"before": "Carpe diem! (übertragen)",
-					"after": "",
-					"options": [
-						"Nutze den Tag!",
-						"Zähle die Tage!",
-						"Fürchte den Tag!"
-					],
-					"answer": "Nutze den Tag!",
-					"explanation": "Wörtlich 'Pflücke den Tag' (wie eine reife Frucht), übertragen 'Nutze den Tag!'."
-				}
-			]
 		}
 	},
 	{
@@ -588,7 +383,7 @@
 		"takeaway": "Latein ist die Muttersprache der romanischen Sprachen (IT, FR, ES, PT, RO) und hat Deutsch (Lehnwörter wie Fenster, Mauer; Fremdwörter wie Aquarium) sowie Englisch (audience, library) stark geprägt.",
 		"practice": [
 			{
-				"prompt": "Welches deutsche Lehnwort entstand aus lateinisch 'via strāta' (gepflasterte Straße)? (ein deutsches Substantiv)",
+				"prompt": "Welches deutsche Lehnwort entstand aus lateinisch 'via strāta' (gepflasterter Weg)? (ein deutsches Substantiv)",
 				"answers": [
 					"straße",
 					"strasse"
@@ -625,47 +420,6 @@
 					"Der Nutzen des Lateinischen als Brückensprache ist klar formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "etymology",
-			"goals": [
-				{
-					"label": "Lehnwort aus lateinisch mūrus",
-					"before": "lat. mūrus (deutsch)",
-					"after": "",
-					"options": [
-						"Mauer",
-						"Museum",
-						"Musik"
-					],
-					"answer": "Mauer",
-					"explanation": "Die Germanen übernahmen die Steinbaukunst der Römer – mit ihr wanderte mūrus als 'Mauer' ins Deutsche."
-				},
-				{
-					"label": "Romanische Tochtersprachen: lateinisch schola → frz. école / it. scuola",
-					"before": "Beide gehören zur Gruppe der",
-					"after": "",
-					"options": [
-						"romanischen Sprachen",
-						"germanischen Sprachen",
-						"slawischen Sprachen"
-					],
-					"answer": "romanischen Sprachen",
-					"explanation": "Italienisch, Französisch, Spanisch, Portugiesisch und Rumänisch stammen direkt vom Lateinischen ab."
-				},
-				{
-					"label": "Fremdwort aus scrībere (schreiben)",
-					"before": "scrībere (deutsches Fremdwort)",
-					"after": "",
-					"options": [
-						"Skript / Manuskript",
-						"Schriftsteller",
-						"Schreibheft"
-					],
-					"answer": "Skript / Manuskript",
-					"explanation": "Manu-skript kommt von manus (Hand) + scrīptum (Geschriebenes)."
-				}
-			]
 		}
 	},
 	{
@@ -737,47 +491,6 @@
 					"Der Satz ist flüssig auf Deutsch wiedergegeben."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "declension",
-			"goals": [
-				{
-					"label": "Akkusativ Plural eines Maskulinums der o-Deklination (servus)",
-					"before": "serv- +",
-					"after": "= die Sklaven (wen?)",
-					"options": [
-						"-ōs",
-						"-ās",
-						"-a"
-					],
-					"answer": "-ōs",
-					"explanation": "o-Deklination Maskulinum Akk. Pl. lautet -ōs (servōs); -ās gehört zur a-Deklination, -a zum Neutrum."
-				},
-				{
-					"label": "Genitiv Plural in der a-Deklination (puella)",
-					"before": "puell- +",
-					"after": "= der Mädchen (wessen?)",
-					"options": [
-						"-ārum",
-						"-ōrum",
-						"-īs"
-					],
-					"answer": "-ārum",
-					"explanation": "a-Deklination Gen. Pl. lautet -ārum (puellārum)."
-				},
-				{
-					"label": "Nominativ / Akkusativ Plural eines Neutrums (verbum)",
-					"before": "verb- +",
-					"after": "= die Wörter",
-					"options": [
-						"-a",
-						"-ī",
-						"-ōs"
-					],
-					"answer": "-a",
-					"explanation": "Alle Neutra enden im Nom. und Akk. Plural auf -a (verba)."
-				}
-			]
 		}
 	},
 	{
@@ -847,47 +560,6 @@
 					"Der lateinische Satz ist korrekt übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "declension",
-			"goals": [
-				{
-					"label": "Ablativ Singular eines konsonantischen Stamms (senātor, senātōris)",
-					"before": "senātōr- +",
-					"after": "= durch den Senator",
-					"options": [
-						"-e",
-						"-ā",
-						"-ō"
-					],
-					"answer": "-e",
-					"explanation": "Konsonantische Stämme der 3. Deklination bilden den Ablativ Singular auf -e (senātōre)."
-				},
-				{
-					"label": "Akkusativ Singular (m./f.) in der 3. Deklination (vōx, vōcis f.)",
-					"before": "vōc- +",
-					"after": "= die Stimme (wen/was?)",
-					"options": [
-						"-em",
-						"-am",
-						"-um"
-					],
-					"answer": "-em",
-					"explanation": "Maskulina und Feminina der 3. Deklination haben im Akk. Sg. die Endung -em (vōcem)."
-				},
-				{
-					"label": "Genitiv Plural bei i-Stämmen (cīvis, cīvis m.)",
-					"before": "cīv- +",
-					"after": "= der Bürger",
-					"options": [
-						"-ium",
-						"-ōrum",
-						"-ārum"
-					],
-					"answer": "-ium",
-					"explanation": "i-Stämme der 3. Deklination enden im Genitiv Plural auf -ium (cīvium)."
-				}
-			]
 		}
 	},
 	{
@@ -958,47 +630,6 @@
 					"manū fortī (Ablativ mit KNG-Kongruenz bei femininer Ausnahme manus) stimmt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "declension",
-			"goals": [
-				{
-					"label": "Dativ Singular in der u-Deklination (senātus)",
-					"before": "senāt- +",
-					"after": "= dem Senat",
-					"options": [
-						"-uī",
-						"-ō",
-						"-ī"
-					],
-					"answer": "-uī",
-					"explanation": "Der Dativ Singular der u-Deklination lautet -uī (senātuī)."
-				},
-				{
-					"label": "Genitiv Plural in der e-Deklination (rēs)",
-					"before": "r- +",
-					"after": "= der Dinge / Angelegenheiten",
-					"options": [
-						"-ērum",
-						"-uum",
-						"-ārum"
-					],
-					"answer": "-ērum",
-					"explanation": "Analog zu -ārum/-ōrum bildet die e-Deklination den Genitiv Plural auf -ērum (rērum)."
-				},
-				{
-					"label": "Genus-Ausnahme der u-Deklination: meine rechte Hand",
-					"before": "manus",
-					"after": "(rechts, f.)",
-					"options": [
-						"dextra",
-						"dexter",
-						"dextrum"
-					],
-					"answer": "dextra",
-					"explanation": "manus, manūs ist feminin – das Adjektiv braucht deshalb die feminine Endung dextra."
-				}
-			]
 		}
 	},
 	{
@@ -1071,47 +702,6 @@
 					"Die Übersetzung ist vollständig und sprachlich korrekt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "kng",
-			"goals": [
-				{
-					"label": "KNG über Deklinationsgrenzen: die große Schar / Hand (manus f.)",
-					"before": "manus",
-					"after": "(Nom. Sg. f.)",
-					"options": [
-						"magna",
-						"magnus",
-						"magnum"
-					],
-					"answer": "magna",
-					"explanation": "manus sieht aus wie -us, ist aber feminin (manus, manūs f.) → magna."
-				},
-				{
-					"label": "KNG über Deklinationsgrenzen: dem berühmten Seemann (nauta m.)",
-					"before": "nautae",
-					"after": "(Dat. Sg. m.)",
-					"options": [
-						"clārō",
-						"clārae",
-						"clārum"
-					],
-					"answer": "clārō",
-					"explanation": "nautae ist hier Dativ Sg. maskulin → das Adjektiv wählt clārō."
-				},
-				{
-					"label": "Adjektiv der 3. Deklination im Neutrum Plural: tapfere Worte (verba)",
-					"before": "verba",
-					"after": "(Nom./Akk. Pl. n.)",
-					"options": [
-						"fortia",
-						"fortēs",
-						"fortis"
-					],
-					"answer": "fortia",
-					"explanation": "Im Nom./Akk. Plural Neutrum enden i-Stamm-Adjektive der 3. Deklination auf -ia (fortia)."
-				}
-			]
 		}
 	},
 	{
@@ -1181,47 +771,6 @@
 					"Alle drei Sätze sind präzise übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "pronoun",
-			"goals": [
-				{
-					"label": "Reflexiver Besitz (Subjekt besitzt selbst): Julia liest ihren (eigenen) Brief",
-					"before": "Iūlia epistulam",
-					"after": "legit.",
-					"options": [
-						"suam",
-						"eius",
-						"tuam"
-					],
-					"answer": "suam",
-					"explanation": "Iūlia selbst ist die Besitzerin → reflexives suam (KNG-konform zu epistulam)."
-				},
-				{
-					"label": "Nicht-reflexiver Besitz: Marcus sieht Julia und liest deren (Julias) Brief",
-					"before": "Mārcus epistulam",
-					"after": "legit.",
-					"options": [
-						"eius",
-						"suam",
-						"sibi"
-					],
-					"answer": "eius",
-					"explanation": "Der Brief gehört nicht Mārcus, sondern einer anderen Person → Genitiv eius (unveränderlich für Sg. m./f./n.)."
-				},
-				{
-					"label": "Relativpronomen für 'die Frauen, deren Stimmen wir hören' (Pl. f. + Akk. Pl. f.)",
-					"before": "Fēminae,",
-					"after": "vōcēs audīmus.",
-					"options": [
-						"quārum",
-						"quās",
-						"quibus"
-					],
-					"answer": "quārum",
-					"explanation": "'deren' verlangt den Genitiv Plural feminin: quārum."
-				}
-			]
 		}
 	},
 	{
@@ -1290,47 +839,6 @@
 					"Die Erklärung ist in klarem Deutsch formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "numerals",
-			"goals": [
-				{
-					"label": "Römische Subtraktionsschreibweise: wie schreibt man 9?",
-					"before": "novem (9) =",
-					"after": "",
-					"options": [
-						"IX",
-						"XI",
-						"VIIII"
-					],
-					"answer": "IX",
-					"explanation": "I links vor X zieht 1 von 10 ab: IX = 9 (XI wäre 11)."
-				},
-				{
-					"label": "Deklination von 'drei' bei einem Neutrum (drei Geschenke = dōna)",
-					"before": "",
-					"after": "dōna (Nom./Akk. Pl. n.)",
-					"options": [
-						"tria",
-						"trēs",
-						"trī"
-					],
-					"answer": "tria",
-					"explanation": "Im Neutrum heißt 3 immer tria (m./f. heißen trēs)."
-				},
-				{
-					"label": "Ordnungszahl zu decem (10): im zehnten Jahr",
-					"before": "annō",
-					"after": "(Abl. Sg. m.)",
-					"options": [
-						"decimō",
-						"decem",
-						"duodecimō"
-					],
-					"answer": "decimō",
-					"explanation": "Ordnungszahlen werden gebeugt: decimus, -a, -um → Abl. Sg. m. decimō."
-				}
-			]
 		}
 	},
 	{
@@ -1400,47 +908,6 @@
 					"Die Sonderform fac (ohne -e) ist erklärt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "conjugation",
-			"goals": [
-				{
-					"label": "3. Person Plural Präsens der konsonantischen Konjugation (legere = lesen)",
-					"before": "leg- +",
-					"after": "= sie lesen",
-					"options": [
-						"-unt",
-						"-iunt",
-						"-ent"
-					],
-					"answer": "-unt",
-					"explanation": "Konsonantische Verben nehmen in der 3. Plural den Bindevokal -u-: legunt."
-				},
-				{
-					"label": "3. Person Plural der kurzvokalischen i-Konjugation (capere, capiō)",
-					"before": "cap- +",
-					"after": "= sie fangen / fassen",
-					"options": [
-						"-iunt",
-						"-unt",
-						"-ant"
-					],
-					"answer": "-iunt",
-					"explanation": "Wie bei audīre bleibt in der 3. Plural der kurzvokalischen i-Klasse das -i-: capiunt."
-				},
-				{
-					"label": "Kurz-Imperativ Singular zu dūcere (führen)",
-					"before": "Imperativ Sg. von dūcere:",
-					"after": "!",
-					"options": [
-						"dūc",
-						"dūce",
-						"dūcī"
-					],
-					"answer": "dūc",
-					"explanation": "dīc, dūc und fac werfen im Imperativ Singular das -e ab!"
-				}
-			]
 		}
 	},
 	{
@@ -1510,47 +977,6 @@
 					"Sinn und Satzglieder des ganzen Textes stimmen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "irregulars",
-			"goals": [
-				{
-					"label": "3. Person Singular Futur I von esse (er/sie wird sein)",
-					"before": "esse Futur I 3. Sg.",
-					"after": "",
-					"options": [
-						"erit",
-						"erat",
-						"fuit"
-					],
-					"answer": "erit",
-					"explanation": "erō, eris, erit ist Futur I von esse (erat ist Imperfekt, fuit ist Perfekt)."
-				},
-				{
-					"label": "2. Person Singular Präsens von nōlle (du willst nicht)",
-					"before": "tū",
-					"after": "(nicht wollen)",
-					"options": [
-						"nōn vīs",
-						"nōlīs",
-						"nōn vult"
-					],
-					"answer": "nōn vīs",
-					"explanation": "Bei nōlle zerfällt die 2. und 3. Sg. wieder in nōn vīs und nōn vult."
-				},
-				{
-					"label": "Verneinter Imperativ an einen einzelnen Freund (weine nicht!)",
-					"before": "",
-					"after": "flēre, amīce!",
-					"options": [
-						"Nōlī",
-						"Nōlīte",
-						"Nōn vīs"
-					],
-					"answer": "Nōlī",
-					"explanation": "An eine Person (amīce = Vokativ Sg.) richtet man nōlī + Infinitiv."
-				}
-			]
 		}
 	},
 	{
@@ -1563,7 +989,7 @@
 		],
 		"paragraphs": [
 			"Imperfekt und Futur I benutzen beide denselben Präsensstamm wie das Präsens, schieben aber ein festes Tempuszeichen zwischen Stamm und Personalendung! Im Imperfekt heißt das Zeichen -bā- (bei der a- und e-Konjugation: vocābam, monēbam) oder -ēbā- (bei der konsonantischen, der i- und der kurzvokalischen i-Konjugation: mittēbam, audiēbam, capiēbam). Die 1. Person Singular endet dabei immer auf -m, nicht auf -ō!",
-			"Beim Futur I teilt sich die Konjugationstabelle in zwei Gruppen – ein berühmter Merksatz lautet 'a und e: bo-bi-bu – doch bei i und k da merkst du a-e-e' (hier für die e- und a-Konjugation: vocābō, vocābis, vocābit... vocābunt; monēbō, monēbis...). Bei der konsonantischen Konjugation, der i-Konjugation und der kurzvokalischen i-Klasse heißt das Futurzeichen dagegen -a- in der 1. Person Singular und -ē- in allen anderen Personen: mittam, mittēs, mittet; audiam, audiēs, audiet; capiam, capiēs, capiet! Achte auf das -e- vor der Endung: mittit ist Präsens ('er schickt'), mittet ist Futur I ('er wird schicken')!"
+			"Beim Futur I gibt es zwei Gruppen. Ein bekannter Merksatz hilft dir: 'a und e: bo-bi-bu, doch bei i und k, da merkst du a-e-e.' Das heißt: Bei der a- und der e-Konjugation stehen vor der Endung die Zeichen -bō, -bi- oder -bu-: vocābō, vocābis, vocābit … vocābunt; monēbō, monēbis … Bei der i-Konjugation, der konsonantischen Konjugation (k) und der kurzvokalischen i-Klasse heißt das Futurzeichen dagegen -a- in der 1. Person Singular und -e- in allen anderen Personen: audiam, audiēs, audiet; mittam, mittēs, mittet; capiam, capiēs, capiet! Achte auf das -e- vor der Endung: mittit ist Präsens ('er schickt'), mittet ist Futur I ('er wird schicken')!"
 		],
 		"material": "vocābat (er rief) · vocābit (er wird rufen).\nmittēbat (er schickte) · mittam (ich werde schicken) · mittet (er wird schicken) · audient (sie werden hören).",
 		"materialLabel": "Tempuszeichen im Vergleich: Präsensstamm + Signal",
@@ -1621,47 +1047,6 @@
 					"Der Beispielsatz ist treffend übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "tense-timeline",
-			"goals": [
-				{
-					"label": "Imperfekt 3. Plural der i-Konjugation (venīre = kommen)",
-					"before": "veni- +",
-					"after": "= sie kamen",
-					"options": [
-						"-ēbant",
-						"-bant",
-						"-ent"
-					],
-					"answer": "-ēbant",
-					"explanation": "Die i-Konjugation schiebt im Imperfekt -ēbā- ein: veniēbant."
-				},
-				{
-					"label": "Futur I 3. Plural der a-Konjugation (portāre = tragen)",
-					"before": "portā- +",
-					"after": "= sie werden tragen",
-					"options": [
-						"-bunt",
-						"-ent",
-						"-bant"
-					],
-					"answer": "-bunt",
-					"explanation": "a-/e-Konjugation bildet Futur I mit -bo/-bi/-bu-: portābunt."
-				},
-				{
-					"label": "Futur I 2. Singular der konsonantischen Konjugation (dūcere)",
-					"before": "dūc- +",
-					"after": "= du wirst führen",
-					"options": [
-						"-ēs",
-						"-is",
-						"-bis"
-					],
-					"answer": "-ēs",
-					"explanation": "Bei konsonantischen Verben zeigt -ē- das Futur I an (dūcēs; dūcis wäre Präsens)."
-				}
-			]
 		}
 	},
 	{
@@ -1732,47 +1117,6 @@
 					"Die Übersetzung im Vergangenheitstempus stimmt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "perfekt",
-			"goals": [
-				{
-					"label": "s-Perfekt erkennen: dīcere (sagen) → dīc- + s + ī =",
-					"before": "dīcere (1. Sg. Perfekt)",
-					"after": "",
-					"options": [
-						"dīxī",
-						"dīcāvī",
-						"dīcuī"
-					],
-					"answer": "dīxī",
-					"explanation": "c + s verschmelzen immer zu x: dīxī, dīxistī, dīxit."
-				},
-				{
-					"label": "Dehnungsperfekt mit Vokalwechsel: facere (machen)",
-					"before": "facere (3. Sg. Perfekt)",
-					"after": "",
-					"options": [
-						"fēcit",
-						"facuit",
-						"faxit"
-					],
-					"answer": "fēcit",
-					"explanation": "facere dehnt und verändert den Stammvokal zu fēc- → fēcit."
-				},
-				{
-					"label": "3. Person Plural Perfekt Aktiv (Endung am Perfektstamm)",
-					"before": "amāv- +",
-					"after": "= sie haben geliebt",
-					"options": [
-						"-ērunt",
-						"-unt",
-						"-erant"
-					],
-					"answer": "-ērunt",
-					"explanation": "Die 3. Person Plural Perfekt endet auf -ērunt (amāvērunt); -erant bildet das Plusquamperfekt."
-				}
-			]
 		}
 	},
 	{
@@ -1843,47 +1187,6 @@
 					"Beide lateinischen Sätze sind vollständig und idiomatisch übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "tense-timeline",
-			"goals": [
-				{
-					"label": "Plusquamperfekt von esse: 3. Person Singular (er/sie war gewesen)",
-					"before": "fu- +",
-					"after": "= er/sie war gewesen",
-					"options": [
-						"-erat",
-						"-erit",
-						"-it"
-					],
-					"answer": "-erat",
-					"explanation": "Perfektstamm fu- + -erat ergibt das Plusquamperfekt fuerat."
-				},
-				{
-					"label": "Futur II 1. Person Singular von facere (Perfektstamm fēc-)",
-					"before": "fēc- +",
-					"after": "= ich werde gemacht haben",
-					"options": [
-						"-erō",
-						"-eram",
-						"-am"
-					],
-					"answer": "-erō",
-					"explanation": "Perfektstamm + -erō bildet die 1. Person Singular Futur II (fēcerō)."
-				},
-				{
-					"label": "Perfektstamm erkennen: Was passt zu dūxerant (sie hatten geführt)?",
-					"before": "dūxerant gehört zum Tempus",
-					"after": "",
-					"options": [
-						"Plusquamperfekt",
-						"Futur II",
-						"Imperfekt"
-					],
-					"answer": "Plusquamperfekt",
-					"explanation": "-erant am Perfektstamm dūx- zeigt das Plusquamperfekt an."
-				}
-			]
 		}
 	},
 	{
@@ -1952,47 +1255,6 @@
 					"Die deutsche Wortstellung klingt natürlich."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "aspect",
-			"goals": [
-				{
-					"label": "Hintergrundbeschreibung (Die Straßen waren voll; Bürger redeten miteinander)",
-					"before": "Viae plēnae",
-					"after": "; cīvēs dīcēbant.",
-					"options": [
-						"erant (Imperfekt)",
-						"fuērunt (Perfekt)",
-						"erunt (Futur I)"
-					],
-					"answer": "erant (Imperfekt)",
-					"explanation": "Schilderung des Zustands / Hintergrunds erfordert das Imperfekt (erant)."
-				},
-				{
-					"label": "Plötzliches Hauptereignis (Plötzlich rief ein Bote)",
-					"before": "Subitō nūntius",
-					"after": "!",
-					"options": [
-						"clāmāvit (Perfekt)",
-						"clāmābat (Imperfekt)",
-						"clāmāverat (Plusq.)"
-					],
-					"answer": "clāmāvit (Perfekt)",
-					"explanation": "Eintretendes Hauptereignis (Signalwort subitō) steht im Perfekt."
-				},
-				{
-					"label": "Gewohnheit in der Vergangenheit (Früher gingen die Schüler jeden Tag zur Schule)",
-					"before": "Cotīdiē discipulī ad scholam",
-					"after": ".",
-					"options": [
-						"ambulābant (Imperfekt)",
-						"ambulāvērunt (Perfekt)",
-						"ambulābunt (Futur I)"
-					],
-					"answer": "ambulābant (Imperfekt)",
-					"explanation": "Regelmäßige Wiederholung (cotīdiē) drückt das Imperfekt aus."
-				}
-			]
 		}
 	},
 	{
@@ -2027,7 +1289,7 @@
 		"takeaway": "Abfrageschema: 1. Prädikat finden und bestimmen → 2. Wer/was? (Subjekt im Nom.) → 3. Wen/was? (Akk.-Obj.) bzw. Wem? (Dat.-Obj.) bzw. Prädikatsnomen (bei esse) → 4. Adverbiale (Wo/Wann/Womit) und Attribute (Gen./Adj.).",
 		"practice": [
 			{
-				"prompt": "Welche Satzglied-Funktion hat 'amīcus' im Satz 'Mārcus amīcus bonus est'? (ein Wort: z. B. Subjekt / Prädikatsnomen / Objekt)",
+				"prompt": "Welche Satzglied-Funktion hat 'amīcus' im Satz 'Mārcus amīcus bonus est'? (Subjekt, Prädikatsnomen oder Objekt)",
 				"answers": [
 					"prädikatsnomen"
 				],
@@ -2062,47 +1324,6 @@
 					"Die Rolle von Subjekt und Akkusativobjekt bleibt eindeutig gewahrt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "abfrage",
-			"goals": [
-				{
-					"label": "Schritt 1 im Abfrageschema bei 'Mīlitibus dux signum dat'",
-					"before": "Zuerst bestimme ich das Prädikat:",
-					"after": "(3. Sg. Präs.)",
-					"options": [
-						"dat",
-						"dux",
-						"signum"
-					],
-					"answer": "dat",
-					"explanation": "Das finite Verb dat öffnet das Satzbauplan-Feld (wer gibt wem was?)."
-				},
-				{
-					"label": "Schritt 2: Subjekt zu 'dat' finden (Wer gibt?)",
-					"before": "Subjekt im Nominativ Singular =",
-					"after": "",
-					"options": [
-						"dux",
-						"mīlitibus",
-						"signum"
-					],
-					"answer": "dux",
-					"explanation": "dux (Nom. Sg.) ist das handelnde Subjekt; mīlitibus ist Dativ Pl., signum Akkusativ Sg."
-				},
-				{
-					"label": "Prädikatsnomen erkennen in 'Rōma magna urbs est'",
-					"before": "Nach est steht im Nominativ als Prädikatsnomen:",
-					"after": "",
-					"options": [
-						"magna urbs",
-						"Rōma",
-						"est"
-					],
-					"answer": "magna urbs",
-					"explanation": "Rōma ist Subjekt; magna urbs beschreibt als Prädikatsnomen, was Rom ist."
-				}
-			]
 		}
 	},
 	{
@@ -2172,47 +1393,6 @@
 					"Der gesamte Satz ist treffend übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "syntax",
-			"goals": [
-				{
-					"label": "Rektion der Wechselpräposition 'in' auf die Frage 'wo?' (auf dem Forum)",
-					"before": "Cīvēs in",
-					"after": "stant. (wo?)",
-					"options": [
-						"forō (Ablativ)",
-						"forum (Akkusativ)",
-						"forī (Genitiv)"
-					],
-					"answer": "forō (Ablativ)",
-					"explanation": "Ruhe/Ort ('wo?') verlangt bei in den Ablativ: in forō."
-				},
-				{
-					"label": "Rektion von cum (immer derselbe Kasus!): mit den Freunden",
-					"before": "cum",
-					"after": "",
-					"options": [
-						"amīcīs (Ablativ)",
-						"amīcōs (Akkusativ)",
-						"amīcōrum (Genitiv)"
-					],
-					"answer": "amīcīs (Ablativ)",
-					"explanation": "cum verlangt immer den Ablativ (hier Abl. Pl. amīcīs)."
-				},
-				{
-					"label": "Rektion von iuvāre (helfen/unterstützen): dem Bruder helfen",
-					"before": "Soror",
-					"after": "iuvat.",
-					"options": [
-						"frātrem (Akkusativ)",
-						"frātrī (Dativ)",
-						"frātre (Ablativ)"
-					],
-					"answer": "frātrem (Akkusativ)",
-					"explanation": "iuvāre regiert im Lateinischen immer den Akkusativ (frātrem)."
-				}
-			]
 		}
 	},
 	{
@@ -2281,47 +1461,6 @@
 					"Die Rolle des Dativs (dominae) ist korrekt benannt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "cases",
-			"goals": [
-				{
-					"label": "Dativ des Besitzers übersetzen: Rōmānīs multae nāvēs erant.",
-					"before": "Rōmānīs multae nāvēs erant",
-					"after": "",
-					"options": [
-						"Die Römer hatten viele Schiffe.",
-						"Den Römern waren viele Schiffe.",
-						"Die Schiffe gehörten den Römern nicht."
-					],
-					"answer": "Die Römer hatten viele Schiffe.",
-					"explanation": "Dativ (Rōmānīs) + esse (erant) → 'Die Römer hatten ...'"
-				},
-				{
-					"label": "Akkusativ der zeitlichen Ausdehnung (zwei Tage lang)",
-					"before": "Amīcus Rōmae",
-					"after": "manēbit. (wie lange?)",
-					"options": [
-						"duōs diēs (Akk.)",
-						"duōbus diēbus (Abl.)",
-						"duōrum diērum (Gen.)"
-					],
-					"answer": "duōs diēs (Akk.)",
-					"explanation": "Auf die Frage 'wie lange?' steht die Zeitspanne im Akkusativ: duōs diēs."
-				},
-				{
-					"label": "Genitiv der Zugehörigkeit: die Stimme des Konsuls",
-					"before": "vōx",
-					"after": "(wessen Stimme?)",
-					"options": [
-						"cōnsulis",
-						"cōnsulī",
-						"cōnsule"
-					],
-					"answer": "cōnsulis",
-					"explanation": "Die Zugehörigkeit drückt der Genitiv cōnsulis aus."
-				}
-			]
 		}
 	},
 	{
@@ -2392,47 +1531,6 @@
 					"Alle drei Beispiele sind passend übersetzt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "cases",
-			"goals": [
-				{
-					"label": "Werkzeug vs. Begleitung: Er kämpft mit dem Schwert (Sache!)",
-					"before": "Mīles",
-					"after": "pugnat.",
-					"options": [
-						"gladiō (ohne Präp.)",
-						"cum gladiō",
-						"gladium"
-					],
-					"answer": "gladiō (ohne Präp.)",
-					"explanation": "Ein Werkzeug/Mittel steht als reiner Ablātīvus īnstrūmentī ohne cum!"
-				},
-				{
-					"label": "Grund angeben: Sie flohen vor Angst (timor, timōris m.)",
-					"before": "",
-					"after": "fūgērunt.",
-					"options": [
-						"Timōre (Abl. causae)",
-						"Timōrem (Akk.)",
-						"Cum timōribus"
-					],
-					"answer": "Timōre (Abl. causae)",
-					"explanation": "Der Beweggrund ('aus/vor Furcht') steht im reinen Ablativ: timōre."
-				},
-				{
-					"label": "Zeitpunkt vs. Zeitdauer: An jenem Tag (wann?)",
-					"before": "",
-					"after": "senātus convēnit.",
-					"options": [
-						"Eō diē (Abl.)",
-						"Eum diem (Akk.)",
-						"Eius diēī (Gen.)"
-					],
-					"answer": "Eō diē (Abl.)",
-					"explanation": "Ein bestimmter Zeitpunkt ('an jenem Tag') verlangt den Ablātīvus temporis: Eō diē."
-				}
-			]
 		}
 	},
 	{
@@ -2503,47 +1601,6 @@
 					"Die Beispiele sind sprachlich fehlerfrei."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "clauses",
-			"goals": [
-				{
-					"label": "Konzessiven Nebensatz einleiten: Obwohl es dunkel ist...",
-					"before": "",
-					"after": "nox est, lūna lūcet.",
-					"options": [
-						"Quamquam",
-						"Postquam",
-						"Nisi"
-					],
-					"answer": "Quamquam",
-					"explanation": "Ein Widerspruch ('obwohl') wird mit quamquam eingeleitet."
-				},
-				{
-					"label": "Bedingungssatz verneint: Wenn wir nicht helfen...",
-					"before": "",
-					"after": "amīcum iuvāmus, perīculum crēscit.",
-					"options": [
-						"Nisi",
-						"Quia",
-						"Dum"
-					],
-					"answer": "Nisi",
-					"explanation": "nisi bedeutet 'wenn nicht' (verneinter Konditionalsatz)."
-				},
-				{
-					"label": "Relativer Satzanschluss nach Punkt (auf femina bezogen)",
-					"before": "Fēmina fīlium vocat.",
-					"after": "statim venit.",
-					"options": [
-						"Quī (= Dieser, der Sohn)",
-						"Quod (= Dieses)",
-						"Quōs (= Diese, Akk.)"
-					],
-					"answer": "Quī (= Dieser, der Sohn)",
-					"explanation": "Quī (m. Sg. Nom.) knüpft als Subjekt an fīlium an: 'Dieser kommt sofort.'"
-				}
-			]
 		}
 	},
 	{
@@ -2613,47 +1670,6 @@
 					"Die Vorzeitigkeit (vīdisse nach dīcit → 'gesehen hat/habe') stimmt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "aci",
-			"goals": [
-				{
-					"label": "Subjektsakkusativ im AcI richtig einsetzen: Wir wissen, dass die Römer tapfer sind",
-					"before": "Scīmus",
-					"after": "fortēs esse.",
-					"options": [
-						"Rōmānōs",
-						"Rōmānī",
-						"Rōmānīs"
-					],
-					"answer": "Rōmānōs",
-					"explanation": "Das Subjekt im AcI steht immer im Akkusativ (Rōmānōs); Rōmānī wäre Nominativ!"
-				},
-				{
-					"label": "Gleichzeitigkeit zur Vergangenheit: Sie hörte, dass der Dichter sang",
-					"before": "Audīvit poētam",
-					"after": ".",
-					"options": [
-						"cantāre (Inf. Präs.)",
-						"cantāvisse (Inf. Perf.)",
-						"cantat (Indikativ)"
-					],
-					"answer": "cantāre (Inf. Präs.)",
-					"explanation": "Wenn die Handlung gleichzeitig zu audīvit abläuft, steht der Infinitiv Präsens (cantāre)."
-				},
-				{
-					"label": "Vorzeitigkeit zur Vergangenheit: Er wusste, dass der Bote gekommen war",
-					"before": "Scīvit nūntium",
-					"after": ".",
-					"options": [
-						"vēnisse (Inf. Perf.)",
-						"venīre (Inf. Präs.)",
-						"vēnit (Indikativ)"
-					],
-					"answer": "vēnisse (Inf. Perf.)",
-					"explanation": "Für 'vorher geschehen' (Vorzeitigkeit → 'gekommen war') verlangt der AcI den Infinitiv Perfekt (vēnisse)."
-				}
-			]
 		}
 	},
 	{
@@ -2726,47 +1742,6 @@
 					"Die Zusammenhänge sind klar und altersgemäß begründet."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "rome-map",
-			"goals": [
-				{
-					"label": "Politisches und gerichtliches Zentrum im Tal zwischen den Hügeln",
-					"before": "Zentrum für Senat, Recht und Markt =",
-					"after": "",
-					"options": [
-						"Forum Romanum",
-						"Circus Maximus",
-						"Ostia"
-					],
-					"answer": "Forum Romanum",
-					"explanation": "Das Forum Romanum vereinte Curia, Rostra, Basiliken und zentrale Tempel."
-				},
-				{
-					"label": "Heiliger Tempelberg über dem Forum (Haupttempel des Jupiter)",
-					"before": "Tempel des Iuppiter Optimus Maximus",
-					"after": "",
-					"options": [
-						"Kapitol (Capitōlium)",
-						"Aventin",
-						"Circus Maximus"
-					],
-					"answer": "Kapitol (Capitōlium)",
-					"explanation": "Auf dem Kapitol standen die Burg und der Haupttempel der kapitolinischen Trias."
-				},
-				{
-					"label": "Fluss durch Rom, an dessen Furt die Stadt entstand",
-					"before": "Fluss durch Rom =",
-					"after": "",
-					"options": [
-						"Tiber (Tiberis)",
-						"Po (Padus)",
-						"Rubikon"
-					],
-					"answer": "Tiber (Tiberis)",
-					"explanation": "Rom wuchs an der Furt durch den Tiber auf."
-				}
-			]
 		}
 	},
 	{
@@ -2779,7 +1754,7 @@
 			"L5 3"
 		],
 		"paragraphs": [
-			"In der römischen Freizeit und Repräsentation spielten monumentale Bauwerke eine zentrale Rolle. Das Kolosseum (Amphitheātrum Flāvium) war ein riesiges rundes Amphitheater ohne Dach, in dem rund 50 000 Zuschauer auf abgestuften Steinrängen Gladiatorenkämpfe (mūnera) und Tierhetzen (vēnātiōnēs) verfolgten. Unter dem hölzernen Sandboden (arēna = Sand) lag ein dichtes Netz aus Gängen und Aufzügen.",
+			"In der römischen Freizeit und Repräsentation spielten monumentale Bauwerke eine zentrale Rolle. Das Kolosseum (Amphitheātrum Flāvium) war ein riesiges ovales Amphitheater ohne Dach, in dem rund 50 000 Zuschauer auf abgestuften Steinrängen Gladiatorenkämpfe (mūnera) und Tierhetzen (vēnātiōnēs) verfolgten. Unter dem hölzernen Sandboden (arēna = Sand) lag ein dichtes Netz aus Gängen und Aufzügen.",
 			"Der Circus Maximus im Tal zwischen Palatin und Aventin war dagegen eine langgestreckte Rennbahn von über 600 Metern Länge für Pferde- und Wagenrennen mit Viergespannen (quadrīgae) – hier fanden mindestens 150 000 Menschen Platz! Direkt neben dem Kolosseum steht bis heute der Konstantinsbogen, ein dreitoriger Triumphbogen (arcus triumphālis): Er erinnerte als steinernes Denkmal an militärische Siege und geschmückte Einzüge der Kaiser."
 		],
 		"material": "In Amphitheātrō Flāviō spectātōrēs pugnās gladiātōrum spectant; in Circō Maximō aurīgae equōs celerēs incitant. Prope amphitheātrum stat Arcus Cōnstantīnī.",
@@ -2804,7 +1779,7 @@
 		"takeaway": "Kolosseum (Amphitheater): ovale Arena für Gladiatoren und Tierhetzen. Circus Maximus: langgestreckte Rennbahn für Wagenrennen. Konstantinsbogen: dreitoriger Triumphbogen zur Erinnerung an Siege.",
 		"practice": [
 			{
-				"prompt": "Welches lateinische Wort für 'Sand' gab dem Kampfplatz des Kolosseums den Namen 'Arena'? ___",
+				"prompt": "Der Boden im Kolosseum war mit Sand bedeckt. Nach dem lateinischen Wort dafür heißt der Kampfplatz noch heute. Wie lautet es?",
 				"answers": [
 					"arena",
 					"arēna",
@@ -2843,47 +1818,6 @@
 					"Fachbegriffe passen zum historischen Kontext."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "rome-map",
-			"goals": [
-				{
-					"label": "Schauplatz für Wagenrennen zwischen Palatin und Aventin",
-					"before": "Rennbahn für Quadrigen =",
-					"after": "",
-					"options": [
-						"Circus Maximus",
-						"Kolosseum",
-						"Forum Romanum"
-					],
-					"answer": "Circus Maximus",
-					"explanation": "Die über 600 m lange Bahn zwischen Palatin und Aventin heißt Circus Maximus."
-				},
-				{
-					"label": "Ovaler Monumentalbau der Flavier für Gladiatorenkämpfe",
-					"before": "Amphitheātrum Flāvium =",
-					"after": "",
-					"options": [
-						"Kolosseum",
-						"Konstantinsbogen",
-						"Curia"
-					],
-					"answer": "Kolosseum",
-					"explanation": "Das Kolosseum (72–80 n. Chr.) bot Platz für rund 50 000 Zuschauer."
-				},
-				{
-					"label": "Dreitoriges Siegesdenkmal direkt beim Kolosseum",
-					"before": "Arcus Cōnstantīnī =",
-					"after": "",
-					"options": [
-						"Konstantinsbogen (Triumphbogen)",
-						"Aquädukt",
-						"Jupitertempel"
-					],
-					"answer": "Konstantinsbogen (Triumphbogen)",
-					"explanation": "Der Konstantinsbogen von 315 n. Chr. steht bis heute neben dem Kolosseum."
-				}
-			]
 		}
 	},
 	{
@@ -2956,47 +1890,6 @@
 					"Ein sinnvoller Vergleich zur Gegenwart ist gezogen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "rome-map",
-			"goals": [
-				{
-					"label": "Versorgungsleitung von den Bergen nach Rom (aqua + dūcere)",
-					"before": "Wasserleitung mit Gefälle =",
-					"after": "",
-					"options": [
-						"Aquädukt",
-						"Amphitheater",
-						"Basilika"
-					],
-					"answer": "Aquädukt",
-					"explanation": "Aquädukte überbrückten Täler auf Steinbögen, um das Gefälle gleichmäßig zu halten."
-				},
-				{
-					"label": "Seehafen an der Tibermündung (Getreideversorgung Roms)",
-					"before": "Roms Hafenstadt am Meer =",
-					"after": "",
-					"options": [
-						"Ostia",
-						"Kapitol",
-						"Palatin"
-					],
-					"answer": "Ostia",
-					"explanation": "Der Name Ostia kommt von ōstium (Mündung) – dort mündete der Tiber ins Tyrrhenische Meer."
-				},
-				{
-					"label": "Richtige Badeabfolge: lauwarm → heiß → abkühlend",
-					"before": "Tepidārium / Caldārium /",
-					"after": "",
-					"options": [
-						"Frīgidārium (Kaltbad)",
-						"Cūria (Rathaus)",
-						"Rōstra (Rednerbühne)"
-					],
-					"answer": "Frīgidārium (Kaltbad)",
-					"explanation": "Nach der Hitze im Caldārium folgte die Abkühlung im Frīgidārium (frīgidus = kalt)."
-				}
-			]
 		}
 	},
 	{
@@ -3040,7 +1933,7 @@
 				"feedback": "Richtig: caput (Haupt/Kopf) + mundī (der Welt) = 'Haupt der Welt'."
 			},
 			{
-				"prompt": "Wie nennt man ein berühmtes rundes Bauwerk der römischen Architektur mit einer freien Steindecke? (ein Wort: Rund___ oder Kup___)",
+				"prompt": "Welche runde Bauform überspannt einen großen Raum, zum Beispiel im Pantheon, ganz ohne Stützen in der Mitte? (ein Wort)",
 				"answers": [
 					"rundbogen",
 					"kuppel",
@@ -3070,47 +1963,6 @@
 					"Die Antwort bleibt sachlich und präzise."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "arch",
-			"goals": [
-				{
-					"label": "Bedeutung des Ehrentitels Roms als Zentrum des Weltreichs",
-					"before": "Rōma =",
-					"after": "(Haupt der Welt)",
-					"options": [
-						"caput mundī",
-						"mare nostrum",
-						"via sacra"
-					],
-					"answer": "caput mundī",
-					"explanation": "caput mundī (Haupt der Welt) beschreibt Roms politische und kulturelle Zentralstellung."
-				},
-				{
-					"label": "Typisches Bauprinzip für Aquädukte, Arkaden und das Kolosseum",
-					"before": "Tragendes Element über Öffnungen =",
-					"after": "",
-					"options": [
-						"Rundbogen (arcus) & Gewölbe",
-						"Fachwerkbalken",
-						"Spitzdach aus Schilf"
-					],
-					"answer": "Rundbogen (arcus) & Gewölbe",
-					"explanation": "Der Rundbogen verteilt das Gewicht seitlich auf Pfeiler und trägt riesige Stockwerke."
-				},
-				{
-					"label": "Römische Kunstform aus Tausenden bunten Steinchen für Fußböden",
-					"before": "Bodenbild aus Steinwürfeln =",
-					"after": "",
-					"options": [
-						"Mosaik",
-						"Auspizium",
-						"Inschrift"
-					],
-					"answer": "Mosaik",
-					"explanation": "Römische Villen und Thermen wurden reich mit Mosaiken geschmückt."
-				}
-			]
 		}
 	},
 	{
@@ -3181,47 +2033,6 @@
 					"Der Vergleich ist verständlich formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "compare-gr",
-			"goals": [
-				{
-					"label": "Griechisches Vorbild im römischen Tempelbau",
-					"before": "Aus Griechenland übernommen:",
-					"after": "(dorisch, ionisch, korinthisch)",
-					"options": [
-						"Säulenordnungen & Giebel",
-						"Aquädukte aus Beton",
-						"Triumphbögen"
-					],
-					"answer": "Säulenordnungen & Giebel",
-					"explanation": "Die drei klassischen Säulenordnungen stammen aus Griechenland; Rundbogen und Gussbeton sind römische Stärken."
-				},
-				{
-					"label": "Verschmelzung von Göttern: Griechischer Zeus entspricht in Rom",
-					"before": "griech. Zeus (römisch)",
-					"after": "",
-					"options": [
-						"Iuppiter",
-						"Mārs",
-						"Mercurius"
-					],
-					"answer": "Iuppiter",
-					"explanation": "Iuppiter (Jupiter) entspricht als Himmels- und Blitzgott dem griechischen Zeus."
-				},
-				{
-					"label": "Mythenübernahme: Wie kommt Rom über einen Trojaner zu griechischen Heldensagen?",
-					"before": "Verbindung über den Helden",
-					"after": "",
-					"options": [
-						"Aeneas",
-						"Romulus",
-						"Tarquinius"
-					],
-					"answer": "Aeneas",
-					"explanation": "Der trojanische Held Aeneas aus Homers Ilias floh nach Italien und wurde zum Ahnherrn der Römer."
-				}
-			]
 		}
 	},
 	{
@@ -3292,47 +2103,6 @@
 					"Die Wertefrage (z. B. Verlässlichkeit) stellt eine sinnvolle Verbindung zur Gegenwart her."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "values",
-			"goals": [
-				{
-					"label": "Aeneas trägt seinen alten Vater Anchises auf den Schultern aus dem brennenden Troja",
-					"before": "Vorbild für",
-					"after": "(Pflichtgefühl gegen Familie & Götter)",
-					"options": [
-						"pietās",
-						"gravitās",
-						"audācia"
-					],
-					"answer": "pietās",
-					"explanation": "Der Beiname des Helden lautet sogar 'pius Aeneas' – wegen seiner pietās gegen Vater, Götter und Schicksal."
-				},
-				{
-					"label": "Ein Senator hält einen beschworenen Vertrag selbst bei Nachteil ein",
-					"before": "Vorbild für",
-					"after": "(Worttreue & Verlässlichkeit)",
-					"options": [
-						"fidēs",
-						"fortūna",
-						"luxuria"
-					],
-					"answer": "fidēs",
-					"explanation": "fidēs bezeichnet Verlässlichkeit, Treue und Vertrauen auf ein gegebenes Wort."
-				},
-				{
-					"label": "Woran erkannte man auf dem Forum schon von Weitem einen Senator?",
-					"before": "Erkennungszeichen auf der Tunika =",
-					"after": "",
-					"options": [
-						"breiter Purpurstreifen (lātus clāvus)",
-						"goldener Helm",
-						"eiserner Schwertgurt"
-					],
-					"answer": "breiter Purpurstreifen (lātus clāvus)",
-					"explanation": "Nur Senatoren durften den breiten Purpurstreifen auf der Tunika tragen."
-				}
-			]
 		}
 	},
 	{
@@ -3376,7 +2146,7 @@
 				"feedback": "Richtig: Die Tochter trug die weibliche Form des nōmen gentīle Iūlius → Iūlia."
 			},
 			{
-				"prompt": "Welcher Teil der tria nōmina ist in 'C. Iūlius Caesar' mit 'C.' abgekürzt? (lateinische Namensbezeichnung: Gaius oder praenomen)",
+				"prompt": "Welcher Teil der tria nōmina ist in 'C. Iūlius Caesar' mit 'C.' abgekürzt? (lateinischer Fachbegriff)",
 				"answers": [
 					"gaius",
 					"gāius",
@@ -3407,47 +2177,6 @@
 					"Unterschiede bei Gleichberechtigung und Kinderrechten sind herausgearbeitet."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "tria-nomina",
-			"goals": [
-				{
-					"label": "Namensbestandteil für den Sippen-/Familiennamen in 'Gāius Iūlius Caesar'",
-					"before": "Iūlius =",
-					"after": "(Sippenname)",
-					"options": [
-						"Nōmen gentīle",
-						"Praenōmen",
-						"Cognōmen"
-					],
-					"answer": "Nōmen gentīle",
-					"explanation": "Iūlius zeigt die Zugehörigkeit zur gens Iūlia (Familien-/Sippenname)."
-				},
-				{
-					"label": "Wie lautete der Name der Tochter von Mārcus Tullius Cicerō?",
-					"before": "Tullius (Name der Tochter)",
-					"after": "",
-					"options": [
-						"Tullia",
-						"Cicerōna",
-						"Mārcia"
-					],
-					"answer": "Tullia",
-					"explanation": "Töchter übernahmen die weibliche Form des nōmen gentīle: Tullius → Tullia."
-				},
-				{
-					"label": "Wer hatte die rechtliche Entscheidungsgewalt (patria potestās) im römischen Haus?",
-					"before": "Oberhaupt der familia =",
-					"after": "",
-					"options": [
-						"pater familiās",
-						"gladiātor",
-						"magister lūdī"
-					],
-					"answer": "pater familiās",
-					"explanation": "Der Hausvater (pater familiās) vertrat den gesamten Haushalt nach außen und innen."
-				}
-			]
 		}
 	},
 	{
@@ -3519,47 +2248,6 @@
 					"Ein eigenes Werturteil auf Basis der Menschenwürde ist klar formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "society-scale",
-			"goals": [
-				{
-					"label": "Rechtlicher Status eines freigelassenen Sklaven in Rom",
-					"before": "servus nach manūmissiō",
-					"after": "",
-					"options": [
-						"lībertus (Freigelassener)",
-						"senātor",
-						"cōnsul"
-					],
-					"answer": "lībertus (Freigelassener)",
-					"explanation": "Ein Freigelassener hieß lībertus (und blieb seinem früheren Herrn als Klient verbunden)."
-				},
-				{
-					"label": "Ausbildungsstätte und Trainingsort für Gladiatoren",
-					"before": "Gladiatorenschule =",
-					"after": "",
-					"options": [
-						"lūdus gladiātōrius",
-						"forum Rōmānum",
-						"thermae"
-					],
-					"answer": "lūdus gladiātōrius",
-					"explanation": "lūdus bezeichnet sowohl die Schule der Kinder als auch die Ausbildungsstätte der Gladiatoren."
-				},
-				{
-					"label": "Wesentliche Quelle für neue Sklaven in der römischen Antike",
-					"before": "Hauptursache für Versklavung =",
-					"after": "",
-					"options": [
-						"Kriegsgefangenschaft",
-						"Wahl im Senat",
-						"Besuch in den Thermen"
-					],
-					"answer": "Kriegsgefangenschaft",
-					"explanation": "Mit den Eroberungszügen gelangten Zehntausende Kriegsgefangene auf die römischen Sklavenmärkte."
-				}
-			]
 		}
 	},
 	{
@@ -3631,47 +2319,6 @@
 					"Der Vergleich zur eigenen Lebenswelt (5. Klasse) ist anschaulich gezogen."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "school-kit",
-			"goals": [
-				{
-					"label": "Schreibwerkzeug für die Wachstafel (spitz zum Ritzen, flach zum Löschen)",
-					"before": "Schreibgriffel =",
-					"after": "",
-					"options": [
-						"stilus",
-						"calamus",
-						"toga"
-					],
-					"answer": "stilus",
-					"explanation": "Der stilus war der Griffel für Wachstafeln; das Schilfrohr (calamus) schrieb mit Tinte auf Papyrus."
-				},
-				{
-					"label": "Äußeres Gewand der verheirateten römischen Bürgerin (mātrōna)",
-					"before": "Über der Tunika trug die mātrōna die",
-					"after": "",
-					"options": [
-						"stola",
-						"toga virīlis",
-						"bulla"
-					],
-					"answer": "stola",
-					"explanation": "Die lange, gegürtete stola (mit dem Tuch palla) zeichnete die verheiratete Römerin aus."
-				},
-				{
-					"label": "Römisches Wort für die zu einer Rolle zusammengeklebten Papyrusblätter",
-					"before": "Antike Buchrolle =",
-					"after": "",
-					"options": [
-						"volūmen",
-						"tabula",
-						"paedagōgus"
-					],
-					"answer": "volūmen",
-					"explanation": "volūmen (von volvere = rollen) bezeichnet die antike Schriftrolle."
-				}
-			]
 		}
 	},
 	{
@@ -3715,7 +2362,7 @@
 				"feedback": "Richtig: Iūlius (Juli) trägt den Namen Caesars wegen seiner Kalenderreform von 45 v. Chr."
 			},
 			{
-				"prompt": "Auf welchen Tag fallen die Kalenden in jedem römischen Monat (ohne Zusatz)? Auf den ___ (Zahl mit Punkt, z. B. 1.)",
+				"prompt": "Auf welchen Tag fallen die Kalenden in jedem römischen Monat (ohne Zusatz)? Auf den ___ (Zahl mit Punkt)",
 				"answers": [
 					"1.",
 					"1",
@@ -3745,47 +2392,6 @@
 					"Die Gründungszahl 753 v. Chr. stimmt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "calendar",
-			"goals": [
-				{
-					"label": "Iden im Monat Januar (kein M-M-J-O-Monat!)",
-					"before": "Īdūs Iānuāriae =",
-					"after": "Januar",
-					"options": [
-						"13.",
-						"15.",
-						"1."
-					],
-					"answer": "13.",
-					"explanation": "Iānuārius gehört zu den Normalmonaten → Nonen am 5., Iden am 13."
-				},
-				{
-					"label": "Nonen im Monat Juli (M-M-J-O-Monat!)",
-					"before": "Nōnae Iūliae =",
-					"after": "Juli",
-					"options": [
-						"7.",
-						"5.",
-						"15."
-					],
-					"answer": "7.",
-					"explanation": "Im März, Mai, Juli und Oktober fallen die Nonen auf den 7. Tag."
-				},
-				{
-					"label": "Bedeutung der Abkürzung a. u. c. in Geschichtswerken",
-					"before": "a. u. c. =",
-					"after": "(seit Gründung der Stadt)",
-					"options": [
-						"ab urbe conditā",
-						"ante urbem captam",
-						"annō urbis clarae"
-					],
-					"answer": "ab urbe conditā",
-					"explanation": "ab urbe conditā zählt die Jahre ab der mythischen Gründung Roms (753 v. Chr.)."
-				}
-			]
 		}
 	},
 	{
@@ -3856,47 +2462,6 @@
 					"Der Vergleich ist respektvoll und sachlich formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "religion",
-			"goals": [
-				{
-					"label": "Grundprinzip des römischen Opfers (Gegenseitigkeit)",
-					"before": "Gebetsformel: 'dō ut dēs' =",
-					"after": "",
-					"options": [
-						"Ich gebe, damit du gibst.",
-						"Ich schweige, bis du sprichst.",
-						"Ich herrsche allein."
-					],
-					"answer": "Ich gebe, damit du gibst.",
-					"explanation": "Ein exakt ausgeführtes Opfer verpflichtete nach römischer Sicht auch die Götter."
-				},
-				{
-					"label": "Wortbestandteile von auspicium (Vogelschau)",
-					"before": "avis (Vogel) + specere (schauen)",
-					"after": "",
-					"options": [
-						"auspicium (Auspizien)",
-						"orāculum",
-						"aquaeductus"
-					],
-					"answer": "auspicium (Auspizien)",
-					"explanation": "Die Auspizien beobachteten Zeichen am Himmel und besonders Vögel (avēs)."
-				},
-				{
-					"label": "Wo fand das gemeinsame Opfer einer Stadt meist statt?",
-					"before": "Ort des Altars (āra):",
-					"after": "",
-					"options": [
-						"im Freien vor dem Tempel",
-						"im Inneren der Cella auf dem Dachboden",
-						"tief unter der Arena"
-					],
-					"answer": "im Freien vor dem Tempel",
-					"explanation": "Die Cella beherbergte das Standbild; der Altar stand davor unter freiem Himmel."
-				}
-			]
 		}
 	},
 	{
@@ -3946,7 +2511,7 @@
 					"mercurius",
 					"merkur"
 				],
-				"feedback": "Richtig: Mercurius (deutsch Merkur) war Gott der Boten, Reisenden und Kaufleute – daher noch Wörter wie 'Merkur' (Planet/Marke) oder engl. merchant."
+				"feedback": "Richtig: Mercurius (deutsch Merkur) war Gott der Boten, Reisenden und Kaufleute. Nach ihm heißt der Planet Merkur. Zu seinem Namen gehört wohl auch lateinisch merx (Ware); daraus entstand englisch merchant (Kaufmann)."
 			}
 		],
 		"tasks": {
@@ -3970,47 +2535,6 @@
 					"Die Bedeutung der Vesta (ewiges Staatsfeuer am Forum) ist zutreffend beschrieben."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "pantheon",
-			"goals": [
-				{
-					"label": "Eine Statue im Museum hält eine Leier und einen Lorbeerkranz (Licht & Musik)",
-					"before": "Römischer / griechischer Name =",
-					"after": "",
-					"options": [
-						"Apollō / Apollon",
-						"Neptūnus / Poseidon",
-						"Mārs / Ares"
-					],
-					"answer": "Apollō / Apollon",
-					"explanation": "Apollō ist der Gott des Lichts, der Musik (Leier) und des Orakels von Delphi."
-				},
-				{
-					"label": "Göttin von Ackerbau und Getreide (lebt fort im Wort 'Cerealien')",
-					"before": "griech. Demeter (römisch)",
-					"after": "",
-					"options": [
-						"Cerēs",
-						"Iūnō",
-						"Vesta"
-					],
-					"answer": "Cerēs",
-					"explanation": "Cerēs (griech. Demeter) schützt Saat und Ernte; von ihr stammt 'Cerealien'."
-				},
-				{
-					"label": "Schmiedegott der Antike (lebt fort in dem Wort 'Vulkan')",
-					"before": "griech. Hephaistos (römisch)",
-					"after": "",
-					"options": [
-						"Volcānus",
-						"Mercurius",
-						"Bacchus"
-					],
-					"answer": "Volcānus",
-					"explanation": "Volcānus schmiedete Blitze und Waffen in der Tiefe feuriger Berge."
-				}
-			]
 		}
 	},
 	{
@@ -4083,47 +2607,6 @@
 					"Fachbegriffe sind richtig verwendet."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "underworld",
-			"goals": [
-				{
-					"label": "Bedeutung der häufigen Grabinschrift 'D. M.' (Dis Manibus)",
-					"before": "Abkürzung D. M. = Dīs Mānibus",
-					"after": "",
-					"options": [
-						"Den guten Totengeistern (geweiht)",
-						"Dem Mars auf dem Forum",
-						"Den zwölf Monaten"
-					],
-					"answer": "Den guten Totengeistern (geweiht)",
-					"explanation": "Fast jeder römische Grabstein beginnt mit D. M. (Dīs Mānibus = für die Totengeister)."
-				},
-				{
-					"label": "Fährmann über den Fluss Styx / Acheron",
-					"before": "Steuermann des Totenboots =",
-					"after": "",
-					"options": [
-						"Charōn",
-						"Cerberus",
-						"Aeneas"
-					],
-					"answer": "Charōn",
-					"explanation": "Charōn setzte die Seelen der ordentlich Bestatteten über das Totengewässer."
-				},
-				{
-					"label": "Lichtvoller Aufenthaltsort der Seligen in der Unterwelt",
-					"before": "Ort für Gerechte und Helden =",
-					"after": "",
-					"options": [
-						"Ēlysium",
-						"Tartarus",
-						"Via Appia"
-					],
-					"answer": "Ēlysium",
-					"explanation": "Im Elysium leben die Seligen in immerwährendem Frühling; im Tartarus büßen die Frevler."
-				}
-			]
 		}
 	},
 	{
@@ -4200,47 +2683,6 @@
 					"Die sprachliche Darstellung ist flüssig."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "myth-heroes",
-			"goals": [
-				{
-					"label": "Wie überwand Herakles das neunköpfige Ungeheuer in den Sümpfen von Lerna?",
-					"before": "Bekämpfung der",
-					"after": "mit Ausbrennen der Hälse",
-					"options": [
-						"Hydra von Lerna",
-						"Gorgo Medusa",
-						"Minotaurus"
-					],
-					"answer": "Hydra von Lerna",
-					"explanation": "Für jeden abgeschlagenen Kopf der Hydra wuchsen zwei neue, bis Herakles und Iolaos die Wunden ausbrannten."
-				},
-				{
-					"label": "Welcher Erdteil / welches Land war das göttlich bestimmte Ziel von Aeneas' Reise?",
-					"before": "Flucht von Trōia über das Mittelmeer",
-					"after": "",
-					"options": [
-						"Latium / Italien",
-						"Griechenland / Athen",
-						"Gallien"
-					],
-					"answer": "Latium / Italien",
-					"explanation": "Aeneas sollte in Latium ein neues Reich für die überlebenden Trojaner gründen."
-				},
-				{
-					"label": "Göttliche Mutter des Aeneas (und Schutzgöttin des Julischen Geschlechts)",
-					"before": "Mutter des Aeneas =",
-					"after": "",
-					"options": [
-						"Venus (Aphrodite)",
-						"Iūnō (Hera)",
-						"Diāna (Artemis)"
-					],
-					"answer": "Venus (Aphrodite)",
-					"explanation": "Venus (Aphrodite) beschützte ihren Sohn Aeneas auf der Flucht (während Juno ihm lange grollte)."
-				}
-			]
 		}
 	},
 	{
@@ -4315,47 +2757,6 @@
 					"Sage/Mythos und archäologische Befunde werden sinnvoll getrennt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "timeline-rome",
-			"goals": [
-				{
-					"label": "Mythisches Gründungsjahr Roms durch Romulus auf dem Palatin",
-					"before": "Gründung Roms (ab urbe conditā) =",
-					"after": "v. Chr.",
-					"options": [
-						"753",
-						"509",
-						"45"
-					],
-					"answer": "753",
-					"explanation": "Der antike Gelehrte Varro berechnete die Gründung Roms auf das Jahr 753 v. Chr."
-				},
-				{
-					"label": "Autor des großen Geschichtswerks 'Ab urbe conditā'",
-					"before": "Römischer Geschichtsschreiber =",
-					"after": "",
-					"options": [
-						"Titus Līvius",
-						"Vergil",
-						"Homer"
-					],
-					"answer": "Titus Līvius",
-					"explanation": "Titus Līvius erzählte die ganze römische Geschichte 'seit Gründung der Stadt'."
-				},
-				{
-					"label": "Was beendete im Jahr 509 v. Chr. die römische Königszeit?",
-					"before": "Vertreibung des Königs",
-					"after": "",
-					"options": [
-						"Tarquinius Superbus",
-						"Romulus",
-						"Aeneas"
-					],
-					"answer": "Tarquinius Superbus",
-					"explanation": "Nach der Vertreibung des siebten Königs Tarquinius Superbus gründeten die Römer die Republik."
-				}
-			]
 		}
 	},
 	{
@@ -4428,47 +2829,6 @@
 					"Die Antwort zeigt methodisches Verständnis."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "text-map",
-			"goals": [
-				{
-					"label": "Sachfeld-Zuordnung im Text 'De incendio in Forō'",
-					"before": "flammae, ignis, aqua (Sachfeld)",
-					"after": "",
-					"options": [
-						"Brand und Bekämpfung",
-						"Schule und Schreiben",
-						"Schifffahrt nach Ostia"
-					],
-					"answer": "Brand und Bekämpfung",
-					"explanation": "Die Schlüsselwörter flammae (Flammen), ignis (Feuer) und aqua (Wasser) verraten sofort das Thema."
-				},
-				{
-					"label": "Handlungsträger (Subjekte im Nominativ) herausfiltern",
-					"before": "Akteure im Text: cīvēs, cōnsul,",
-					"after": "",
-					"options": [
-						"omnēs (alle)",
-						"Vestae (Genitiv)",
-						"timōre (Ablativ)"
-					],
-					"answer": "omnēs (alle)",
-					"explanation": "omnēs steht im Nominativ Plural als Subjekt vor dēfendunt; Vestae ist Genitiv, timōre Ablativ."
-				},
-				{
-					"label": "Wozu dient das Unterstreichen der Verben (Prädikate) zuerst?",
-					"before": "Alle finiten Verben markieren zeigt:",
-					"after": "",
-					"options": [
-						"Tempus und Handlungskette des Textes",
-						"nur die Großschreibung der Namen",
-						"welche Nomen männlich sind"
-					],
-					"answer": "Tempus und Handlungskette des Textes",
-					"explanation": "Die Verben verraten die Handlungsschritte und ob Erzählung (Perfekt/Imperfekt) oder Gegenwart (Präsens) vorliegt."
-				}
-			]
 		}
 	},
 	{
@@ -4540,47 +2900,6 @@
 					"Die korrigierte deutsche Übersetzung stimmt."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "error-check",
-			"goals": [
-				{
-					"label": "Kasus-Falle entdecken bei 'Amīcum rēx vocāvit'",
-					"before": "Welches Wort ist hier das Subjekt?",
-					"after": "",
-					"options": [
-						"rēx (Nom. Sg.)",
-						"amīcum (Akk. Sg.)",
-						"beide"
-					],
-					"answer": "rēx (Nom. Sg.)",
-					"explanation": "Amīcum endet auf -um (Akkusativobjekt = 'den Freund'); rēx steht im Nominativ."
-				},
-				{
-					"label": "Tempus-Falle bei 'Audiet' vs. 'Audit'",
-					"before": "audiet (i-Konj. mit -e-) übersetze ich mit:",
-					"after": "",
-					"options": [
-						"er/sie wird hören (Futur I)",
-						"er/sie hörte (Imperfekt)",
-						"er/sie hat gehört (Perfekt)"
-					],
-					"answer": "er/sie wird hören (Futur I)",
-					"explanation": "Bei Verben der i- und konsonantischen Konjugation zeigt -e- vor -t das Futur I an."
-				},
-				{
-					"label": "Neutrum-Plural-Check bei 'Templa Rōmānī aedificāvērunt'",
-					"before": "Subjekt zu Templa (Akk. Pl. n.)",
-					"after": "bauten Tempel.",
-					"options": [
-						"Die Römer (Rōmānī)",
-						"Die Tempel",
-						"Rōmānī als Genitiv"
-					],
-					"answer": "Die Römer (Rōmānī)",
-					"explanation": "aedificāvērunt braucht ein handelndes Subjekt; Rōmānī ist Nom. Pl., templa ist Objekt."
-				}
-			]
 		}
 	},
 	{
@@ -4653,47 +2972,6 @@
 					"Eine eigene, nachvollziehbar begründete Stellungnahme zur Gegenwart ist formuliert."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "prosody",
-			"goals": [
-				{
-					"label": "Vortragsbetonung bei 'lī-ber-tā-tem' (langes ā in der Paenultima)",
-					"before": "Betonung von lī-ber-tā-tem",
-					"after": "",
-					"options": [
-						"vorletzte Silbe (lī-ber-TĀ-tem)",
-						"drittletzte Silbe (lī-BER-tā-tem)",
-						"erste Silbe (LĪ-ber-tā-tem)"
-					],
-					"answer": "vorletzte Silbe (lī-ber-TĀ-tem)",
-					"explanation": "Das lange ā der vorletzten Silbe zieht den Hauptton auf -tā-."
-				},
-				{
-					"label": "Wo setzt man beim lauten Vorlesen eine deutliche Sinnpause?",
-					"before": "Cōnsul dīcit, /",
-					"after": "amīcōs venīre.",
-					"options": [
-						"vor Beginn des AcI und am Satzende",
-						"mitten zwischen Adjektiv und Nomen",
-						"nach jedem einzelnen Wort"
-					],
-					"answer": "vor Beginn des AcI und am Satzende",
-					"explanation": "Eine kurze Pause vor dem AcI oder vor Subjunktionen macht die Satzstruktur hörbar."
-				},
-				{
-					"label": "Dreischritt für eine überzeugende Stellungnahme im Lateinunterricht",
-					"before": "1. Textaussage · 2. Prüfen/Vergleichen",
-					"after": "",
-					"options": [
-						"3. eigenes begründetes Urteil abgeben",
-						"3. Vokabeln alphabetisch sortieren",
-						"3. Endungen weglassen"
-					],
-					"answer": "3. eigenes begründetes Urteil abgeben",
-					"explanation": "Erst verstehen, dann abwägen und schließlich mit Argumenten Stellung nehmen."
-				}
-			]
 		}
 	},
 	{
@@ -4727,7 +3005,7 @@
 		"takeaway": "Verteiltes Lernen in kleinen Tagespensen schlägt spätes Pauken. Nutze Eselsbrücken, Mehrkanal-Lernen (hören, sprechen, schreiben), eigene Merkkästen/Grafiken, einen realistischen 5-Tage-Plan vor Prüfungen sowie Lehrbuch-Verzeichnisse als Hilfsmittel.",
 		"practice": [
 			{
-				"prompt": "Welches englische oder deutsche Wort hilft als Eselsbrücke, damit du 'māter, mātris f.' und 'pater, patris m.' sofort sicher behältst? (ein passendes deutsches oder englisches Beispielwort, z. B. Material oder Vater)",
+				"prompt": "Mit welchem Wort merkst du dir 'māter, mātris f.' und 'pater, patris m.'? (ein deutsches oder englisches Wort, das ähnlich klingt)",
 				"answers": [
 					"materie",
 					"matrone",
@@ -4774,47 +3052,6 @@
 					"Die Antwort zeigt klare Reflexion des eigenen Lernstils."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "study-plan",
-			"goals": [
-				{
-					"label": "Beste Lernmethode bei verwechselbaren Stammformen (z. B. mittere – mīsī)",
-					"before": "Schwierige Stammformen festige ich am besten durch",
-					"after": "",
-					"options": [
-						"Vokabelkartei + lautes Mitsprechen + Beispielsatz",
-						"einmaliges stummes Anschauen vor der Pause",
-						"Weglassen der Stammformen"
-					],
-					"answer": "Vokabelkartei + lautes Mitsprechen + Beispielsatz",
-					"explanation": "Mehrkanaliges Lernen (Sehen, Sprechen, Schreiben im Kontext) verankert Stammformen dauerhaft."
-				},
-				{
-					"label": "Sinnvoller Schritt bei der Vorbereitung auf eine Schulaufgabe",
-					"before": "Gute Arbeitsorganisation heißt:",
-					"after": "",
-					"options": [
-						"feste Teilpensen auf mehrere Tage verteilen",
-						"den gesamten Stoff in einer Nacht lernen",
-						"auf Übungsübersetzungen verzichten"
-					],
-					"answer": "feste Teilpensen auf mehrere Tage verteilen",
-					"explanation": "Kleine, geplante Schritte über mehrere Tage verhindern Stress und Wissenslücken."
-				},
-				{
-					"label": "Visualisierung zur Sicherung einer Grammatikregel",
-					"before": "Endungen und Satzbau merke ich mir leicht mit:",
-					"after": "",
-					"options": [
-						"farbigen Merkkästen, Tabellen und Pfeildiagrammen",
-						"unstrukturierten langen Textblöcken",
-						"Raten ohne Aufschrieb"
-					],
-					"answer": "farbigen Merkkästen, Tabellen und Pfeildiagrammen",
-					"explanation": "Strukturierte Visualisierungen zeigen Zusammenhänge und Ausnahmen auf einen Blick."
-				}
-			]
 		}
 	},
 	{
@@ -4885,47 +3122,6 @@
 					"Hilfsbereitschaft und Verantwortung für das gemeinsame Ergebnis kommen zum Ausdruck."
 				]
 			}
-		},
-		"workshop": {
-			"kind": "team-roles",
-			"goals": [
-				{
-					"label": "Kreativer Zugang, um Beziehungen und Gefühle in einer Textszene sichtbar zu machen",
-					"before": "Ohne viel Textaufwand im Klassenzimmer spielbar:",
-					"after": "",
-					"options": [
-						"Standbild oder kurze Spielszene",
-						"Vokabeln 20-mal stumm abschreiben",
-						"Seiten rückwärts zählen"
-					],
-					"answer": "Standbild oder kurze Spielszene",
-					"explanation": "Standbilder und Spielszenen zeigen Blickrichtungen, Abstand und Haltung der Figuren."
-				},
-				{
-					"label": "Sinnvoller Umgang mit Lösungsblättern im Lernzirkel oder bei Freiarbeit",
-					"before": "Bei offenen Unterrichtsformen nutze ich Lösungen:",
-					"after": "",
-					"options": [
-						"erst nach eigener Bearbeitung zur Fehleranalyse",
-						"zum bloßen Abschreiben ohne Nachdenken",
-						"gar nicht"
-					],
-					"answer": "erst nach eigener Bearbeitung zur Fehleranalyse",
-					"explanation": "Selbstkontrolle wirkt nur, wenn man vorher selbst nachgedacht hat und Fehler danach versteht."
-				},
-				{
-					"label": "Angemessene Rückmeldung an ein Mitschüler-Team nach einer Präsentation",
-					"before": "Hilfreiches Feedback lautet:",
-					"after": "",
-					"options": [
-						"'Eure Karte war super übersichtlich; bei dem einen Begriff hilft noch ein Beispiel.'",
-						"'Das war total langweilig.'",
-						"'Ich habe gar nicht zugehört.'"
-					],
-					"answer": "'Eure Karte war super übersichtlich; bei dem einen Begriff hilft noch ein Beispiel.'",
-					"explanation": "Wertschätzung plus ein konkreter Tipp hilft dem Team am besten weiter."
-				}
-			]
 		}
 	}
 ]

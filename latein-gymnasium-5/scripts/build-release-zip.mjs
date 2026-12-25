@@ -73,7 +73,7 @@ const readmeTxt = `ZAM ACADEMY · LATEIN 5 GYMNASIUM · BAYERN (1. FREMDSPRACHE)
 2. Öffne "${appFile}" in einem aktuellen Browser oder nutze den
    Starter für Windows, macOS oder Linux.
 
-Die 44 Lektionen, alle Schaubilder und die Werkstätten laufen vollständig
+Die 44 Lektionen, alle Bilder und die Werkstätten laufen vollständig
 offline ohne Server oder Internetverbindung. Externe Quellenlinks benötigen
 Internet.
 

@@ -28,59 +28,6 @@ export interface Task {
 	criteria: [string, string, string];
 }
 
-export interface WorkshopGoal {
-	label: string;
-	before: string;
-	after: string;
-	options: [string, string, string];
-	answer: string;
-	explanation: string;
-}
-
-export type WorkshopKind =
-	| "prosody"
-	| "vocab-card"
-	| "wordfield"
-	| "wordbuild"
-	| "inscription"
-	| "etymology"
-	| "declension"
-	| "kng"
-	| "pronoun"
-	| "numerals"
-	| "conjugation"
-	| "irregulars"
-	| "tense-timeline"
-	| "perfekt"
-	| "aspect"
-	| "abfrage"
-	| "syntax"
-	| "cases"
-	| "clauses"
-	| "aci"
-	| "rome-map"
-	| "arch"
-	| "compare-gr"
-	| "values"
-	| "tria-nomina"
-	| "society-scale"
-	| "school-kit"
-	| "calendar"
-	| "religion"
-	| "pantheon"
-	| "underworld"
-	| "myth-heroes"
-	| "timeline-rome"
-	| "text-map"
-	| "error-check"
-	| "study-plan"
-	| "team-roles";
-
-export interface Workshop {
-	kind: WorkshopKind;
-	goals: [WorkshopGoal, WorkshopGoal, WorkshopGoal];
-}
-
 export interface Lesson {
 	id: string;
 	stage: string;
@@ -103,6 +50,5 @@ export interface Lesson {
 	takeaway: string;
 	practice: Practice[];
 	tasks: Record<Level, Task>;
-	workshop: Workshop;
 	recitation?: boolean;
 }

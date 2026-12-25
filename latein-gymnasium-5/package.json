@@ -2,7 +2,7 @@
 	"name": "zam-academy-latein-gymnasium-5",
 	"version": "0.0.0",
 	"private": true,
-	"description": "Latin as the first foreign language for Bavarian Gymnasium grade 5: visual concept figures, grammar and Roman topography workshops, two-level translation practice and linked ZAM cards.",
+	"description": "Latin as the first foreign language for Bavarian Gymnasium grade 5: 44 lessons in five steps with pictures that react, a map of Rome that grows with every lesson, workshop rounds, two-level practice and linked ZAM cards.",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
@@ -12,6 +12,7 @@
 		"test:watch": "vitest",
 		"typecheck": "tsc --noEmit",
 		"package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs",
+		"test:browser": "node scripts/verify-browser.mjs",
 		"check:curriculum": "node scripts/check-curriculum.mjs"
 	},
 	"devDependencies": {
