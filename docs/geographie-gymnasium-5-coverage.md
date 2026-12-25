@@ -1,6 +1,6 @@
 # Geographie 5 Gymnasium: curriculum check, sources and card mapping
 
-Package: `geographie-gymnasium-5/` · 44 lessons · 13 labs · 88 cards · built on 14 November 2026.
+Package: `geographie-gymnasium-5/` · 44 lessons · 88 cards · built on 14 November 2026 · lessons in five steps since version 0.1 (25 December 2026).
 
 ## Official curriculum
 
@@ -16,14 +16,14 @@ The live [Fachlehrplan Geographie 5 (Gymnasium)](https://www.lehrplanplus.bayern
 
 `node geographie-gymnasium-5/scripts/check-curriculum.mjs` searches every competence and every "Inhalt zu den Kompetenzen" of `coverage.json` in the stored page (tags and scripts stripped, entities decoded, whitespace normalised): **28 verbatim competence rows, 0 not found; 16 content items, 0 not found; curriculum SHA-256 matches.** The unit tests check that every lesson is cited by a row and every row of Lernbereich 2 to 5 cites a lesson of its own area. Lernbereich 1 is taught across the year on content the teacher chooses, so its rows cite lessons of all areas (for example soil tests in LB 4 and land-use mapping in LB 5).
 
-Seven rows are `supported`, not `implemented`, because they need real activity: measurements (LB 1/6), experiments with rock and soil samples (LB 1/8), own map sketches and profiles (LB 1/9), the excursion (LB 1/10), measurements and experiments with diagrams (LB 4/2), mapping a real street (LB 5/4) and presenting own ideas (LB 5/5). The app explains, rehearses with labs and workshops and states in each row what stays in class.
+Seven rows are `supported`, not `implemented`, because they need real activity: measurements (LB 1/6), experiments with rock and soil samples (LB 1/8), own map sketches and profiles (LB 1/9), the excursion (LB 1/10), measurements and experiments with diagrams (LB 4/2), mapping a real street (LB 5/4) and presenting own ideas (LB 5/5). The app explains and rehearses, and each row states what stays in class.
 
 ### Neighbouring grades
 
 - **Below:** HSU 3/4 (home region, maps with legends, sun, earth and moon). Three lessons mark repetition from HSU (`review`).
 - **Gymnasium 6:** no Geographie (the LehrplanPLUS URL redirects to the start page).
 - **Gymnasium 7** (fetched on the same day): Europe, with climate (Gulf Stream, Föhn), vegetation zones, volcanism and earthquakes in depth, European rural and urban areas, seas and coasts. This package therefore keeps endogenous processes at the basic level the Grade 5 plan asks for and leaves climate zones, seasons and illumination zones out.
-- **Other packages:** `geographie-realschule-5` (published as a preview) and `gpg-mittelschule-5` cover overlapping topics for other school types; nothing was copied from their lessons. The GPG 5 shell, its Natural Earth map data (trimmed to world, Germany and Bavaria) and eight of its drawings were reused.
+- **Other packages:** `geographie-realschule-5` (published as a preview) and `gpg-mittelschule-5` cover overlapping topics for other school types; nothing was copied from their lessons. The Natural Earth map data came from the GPG 5 package (trimmed to world, Germany and Bavaria). Since version 0.1 this package shares its lesson shell, its guides Malin and Kian and part of its pictures with `geographie-realschule-5`; the lessons are its own.
 
 ## Sources shown to learners
 
@@ -44,6 +44,16 @@ Every external link was fetched once on 14 November 2026 with `curl -sL -A "Mozi
 | `dwd` | dwd.de/DE/Home/home_node.html | Wetter und Klima - Deutscher Wetterdienst - Startseite |
 
 The lessons give no current statistics from memory (no population figures, shares of organic farming or commuter numbers). Fixed facts that tests pin include the Zugspitze (2962 m), Großer Arber (1456 m), the Earth's radius (rund 6371 km), the mantle–core boundary (etwa 2900 km), Munich's coordinates (48° 8′ N, 11° 35′ O), the tidal period (12 Stunden und 25 Minuten), Bavaria's 71 Landkreise and 25 kreisfreie Städte, Munich's founding bridge (1158), the Bavarian Forest National Park (1970) and the Wadden Sea World Heritage listing (2009). Calculations in examples and model answers are pinned too (6,4 cm · 50 000 = 3,2 km; (4 + 11 + 6) : 3 = 7 °C; 22 mm in a school week).
+
+## Form of the lessons since version 0.1
+
+Version 0.1 (2026-12-25, rank 13 of the [Grade 5 upgrade](plans/2026-12-24-grade-5-upgrade-concept.md)) changes how the lessons work, not what they teach:
+
+- Every lesson runs in five steps (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) around a picture that reacts. The start page is an expedition from a space station down into a town, with a stamp for every finished lesson.
+- The key facts of a lesson stand in three short pieces; the key rule is unchanged, and the full text of version 0.0 stays readable under „Alles noch einmal lesen“. A word search compared all 88 cards with the shown text of their lesson. In nine lessons a word of a sample solution stands only in the full text; these are words such as „zum Beispiel“, „funktionieren“ or „hin- und herfährt“, no facts.
+- The old drawings, the 13 labs and the single workshops became the reacting pictures and the 132 rounds. The idea of nearly every lab lives on, for example the graticule, the profile, the tides with dike heights, the commuters over a day and the mapping of the main street.
+- Quick checks, writing tasks, models, key rules, full texts, sources, lesson ids, links, cards and the mapping are unchanged. In `coverage.json` only `evidence` texts changed.
+- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay. Goals reached in the old labs were never needed for a finished lesson and are dropped.
 
 ## Existing ZAM cards
 
@@ -68,14 +78,6 @@ Summary: **3 A, 0 B, 5 C** (all C kept active, no retirement). **Thomas approved
 
 `geographie-gymnasium-5/scripts/validate-migration.mjs` (with its CI step) installs the old cell, reviews every old card twice, installs this cell and checks: the three histories move with all FSRS fields and 16 reviews intact, the five C cards stay in active review, 85 new cards start unlearned, repeated install and enrolment change nothing, and for each approved row a learner holding cards on both the old id and its successor makes the install refuse and roll back.
 
-## Verification (14 November 2026)
+## Verification
 
-In `geographie-gymnasium-5/`:
-
-- `npm ci && npx tsc --noEmit && npm test && npm run build && npm run package:zip`: typecheck clean, 3 test files with 322 tests passed, single-file build, ZIP built and verified by `verify-release.mjs`.
-- `node scripts/check-curriculum.mjs`: 28 rows, 0 not found; 16 content items, 0 not found.
-- `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-migration.mjs`: 3 histories moved with all FSRS fields and 16 reviews intact; 5 C cards active; 85 fresh unlearned cards; repeat install/enrolment idempotent; collision refused for each of the 3 approved rows.
-
-At the repository root: `node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs` (51 passed) and `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-cells.mjs` (exit 0; this cell: 88 items, curated-choice checks pass).
-
-Browser: the built `dist/index.html` was opened in headless Chrome for all 44 lessons on both levels (`--dump-dom`, scripts and styles removed, `<main>` checked for title, level prompt, workshop, lab, figures and `NaN`/`undefined`): 88 pages, 0 problems. Screenshots of the learning path, labs and the reference view were checked in light and dark theme, and the lab interactions (dragging the graticule crosshair, buttons, sliders, painting facades) were tried in the dev server, including a 375 px phone viewport without horizontal scrolling.
+In `geographie-gymnasium-5/`: `npm ci && npx tsc --noEmit && npm test && npm run package:zip`, `node scripts/check-curriculum.mjs` ("28 verbatim competence rows, 0 not found; 16 content items, 0 not found; curriculum SHA-256 matches."), `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-migration.mjs` and `npm run test:browser`. At the root: `node --test scripts/*.test.mjs`, `node scripts/package-version.mjs check origin/main` and `ZAM_CORE=<zam-core 0.54.0> node scripts/validate-cells.mjs geographie-gymnasium-5`. The PR description records the results.

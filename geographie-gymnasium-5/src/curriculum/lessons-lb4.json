@@ -25,48 +25,6 @@
       ],
       "explanation": "Mit Traktoren und Mähdreschern schafft ein Betrieb viel mehr Fläche. Viele kleine Höfe haben aufgegeben oder verpachten ihr Land an größere."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Früher oder heute?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "früher",
-        "heute"
-      ],
-      "entries": [
-        {
-          "text": "Fast alle Familien im Dorf arbeiteten in der Landwirtschaft.",
-          "target": 0,
-          "feedback": "Früher war die Landwirtschaft der wichtigste Arbeitgeber."
-        },
-        {
-          "text": "Pferde zogen Pflug und Wagen.",
-          "target": 0,
-          "feedback": "Erst nach und nach kamen Traktoren."
-        },
-        {
-          "text": "Viele Bewohner pendeln jeden Tag zur Arbeit in die Stadt.",
-          "target": 1,
-          "feedback": "Das Dorf ist für viele vor allem Wohnort."
-        },
-        {
-          "text": "Ein Hof mit großen Maschinen bewirtschaftet die Felder mehrerer früherer Höfe.",
-          "target": 1,
-          "feedback": "Die Betriebe sind größer geworden."
-        },
-        {
-          "text": "Auf Scheunendächern erzeugen Solaranlagen Strom.",
-          "target": 1,
-          "feedback": "Energie ist eine neue Aufgabe des ländlichen Raums."
-        },
-        {
-          "text": "Im Dorf gab es Bäcker, Metzger und Schuster.",
-          "target": 0,
-          "feedback": "Heute fehlen solche Läden oft."
-        }
-      ],
-      "conclusion": "Der ländliche Raum ist nicht stehen geblieben. Er verändert seine Aufgaben, und die Menschen gestalten den Wandel mit."
-    },
     "tasks": {
       "1": {
         "prompt": "Beschreibe am Beispiel eines Dorfes in deiner Umgebung Merkmale und Wandel des ländlichen Raums.",
@@ -94,10 +52,7 @@
           "Ich begründe, warum sie helfen."
         ]
       }
-    },
-    "figures": [
-      "dorf-wandel"
-    ]
+    }
   },
   {
     "id": "geogym5-wetter-messen",
@@ -126,49 +81,6 @@
       ],
       "explanation": "1 mm Niederschlag entspricht 1 Liter Wasser auf einem Quadratmeter. 5 mm sind also 5 Liter."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Zu welchem Wetterelement gehört das?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Temperatur",
-        "Niederschlag",
-        "Wind"
-      ],
-      "entries": [
-        {
-          "text": "Thermometer im Schatten in 2 m Höhe",
-          "target": 0,
-          "feedback": "Mit dem Thermometer misst du die Lufttemperatur."
-        },
-        {
-          "text": "Angabe in Grad Celsius (°C)",
-          "target": 0,
-          "feedback": "Die Temperatur gibst du in °C an."
-        },
-        {
-          "text": "Regenmesser im Schulgarten",
-          "target": 1,
-          "feedback": "Der Regenmesser fängt den Niederschlag auf."
-        },
-        {
-          "text": "Angabe in Millimetern, also Litern pro Quadratmeter",
-          "target": 1,
-          "feedback": "So wird Niederschlag angegeben."
-        },
-        {
-          "text": "Windfahne auf dem Dach",
-          "target": 2,
-          "feedback": "Die Windfahne zeigt die Windrichtung."
-        },
-        {
-          "text": "Äste bewegen sich, Fahnen flattern.",
-          "target": 2,
-          "feedback": "So schätzt du die Windstärke."
-        }
-      ],
-      "conclusion": "Jedes Wetterelement hat sein Messgerät und seine Einheit."
-    },
     "tasks": {
       "1": {
         "prompt": "Beschreibe, wie du an deiner Schule eine Woche lang Temperatur und Niederschlag misst und die Werte darstellst.",
@@ -196,9 +108,7 @@
           "Ich nenne Regeln für einen fairen Vergleich."
         ]
       }
-    },
-    "figures": [],
-    "lab": "wetterwoche"
+    }
   },
   {
     "id": "geogym5-boden",
@@ -224,49 +134,6 @@
         "Humus"
       ],
       "explanation": "Sandkörner sind am schwersten und sinken zuerst. Ton bleibt lange im Wasser schweben, Humus schwimmt oft oben."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Sand, Ton oder Löss?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Sand",
-        "Ton",
-        "Löss"
-      ],
-      "entries": [
-        {
-          "text": "Die Probe knirscht und rieselt durch die Finger.",
-          "target": 0,
-          "feedback": "Grobe Körner sind typisch für Sand."
-        },
-        {
-          "text": "Regenwasser versickert sehr schnell.",
-          "target": 0,
-          "feedback": "Zwischen den groben Körnern ist viel Platz."
-        },
-        {
-          "text": "Die Probe lässt sich zu einer glänzenden Rolle formen.",
-          "target": 1,
-          "feedback": "Ton ist bindig und formbar."
-        },
-        {
-          "text": "Nach starkem Regen bleibt das Wasser lange auf dem Feld stehen.",
-          "target": 1,
-          "feedback": "Ton ist dicht und lässt Wasser kaum durch."
-        },
-        {
-          "text": "feiner, gelblicher Staub, vom Wind in der Eiszeit abgelagert",
-          "target": 2,
-          "feedback": "So entstand der Löss."
-        },
-        {
-          "text": "sehr fruchtbar, gut für Weizen und Zuckerrüben",
-          "target": 2,
-          "feedback": "Lössböden gehören zu den besten Ackerböden."
-        }
-      ],
-      "conclusion": "Die Bodenart entscheidet mit, wie viel Wasser und Nährstoffe Pflanzen bekommen."
     },
     "tasks": {
       "1": {
@@ -295,10 +162,7 @@
           "Ich nenne eine Folge einer unpassenden Nutzung."
         ]
       }
-    },
-    "figures": [
-      "boden"
-    ]
+    }
   },
   {
     "id": "geogym5-einflussfaktoren",
@@ -325,48 +189,6 @@
         "weil es dort zu wenig regnet"
       ],
       "explanation": "Viel Regen, kühleres Klima und Hänge sind gut für Gras, aber schlecht für Getreide. Lössböden und Trockenheit passen nicht zum Allgäu."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was begünstigt Ackerbau, was Grünland?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "begünstigt Ackerbau",
-        "begünstigt Grünland"
-      ],
-      "entries": [
-        {
-          "text": "fruchtbarer Lössboden",
-          "target": 0,
-          "feedback": "Löss ist ideal für Weizen und Zuckerrüben."
-        },
-        {
-          "text": "ebene Flächen, auf denen große Maschinen fahren",
-          "target": 0,
-          "feedback": "Ackerbau braucht befahrbare Flächen."
-        },
-        {
-          "text": "mildes Klima mit langer Vegetationszeit",
-          "target": 0,
-          "feedback": "Getreide braucht eine lange Wachstumszeit."
-        },
-        {
-          "text": "sehr hohe Niederschläge",
-          "target": 1,
-          "feedback": "Gras wächst bei viel Regen gut, Felder werden zu nass."
-        },
-        {
-          "text": "hügeliges Gelände mit Hängen",
-          "target": 1,
-          "feedback": "Weiden kann man auch an Hängen nutzen."
-        },
-        {
-          "text": "kühles Klima mit kurzer Vegetationszeit",
-          "target": 1,
-          "feedback": "Gras kommt mit kürzeren Sommern zurecht."
-        }
-      ],
-      "conclusion": "Kein Faktor wirkt allein. Erst ihr Zusammenspiel erklärt, warum ein Raum so genutzt wird."
     },
     "tasks": {
       "1": {
@@ -395,9 +217,7 @@
           "Ich erkläre den Unterschied mit den Faktoren."
         ]
       }
-    },
-    "figures": [],
-    "lab": "landnutzung"
+    }
   },
   {
     "id": "geogym5-agrarraeume",
@@ -424,51 +244,6 @@
         "für Reisanbau"
       ],
       "explanation": "Die Hallertau zwischen Ingolstadt und Landshut ist das größte zusammenhängende Hopfenanbaugebiet der Welt. Wein wächst in Mainfranken, Reis wird in Bayern nicht angebaut."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Nutzung prägt den Agrarraum?",
-      "instruction": "Schau dir die Karte mit den Nummern an. Wähle zu jedem Raum die Nutzung, die ihn prägt.",
-      "categories": [
-        "Weizen und Zuckerrüben",
-        "Grünland und Milch",
-        "Hopfen",
-        "Wein",
-        "Gemüse"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1: Gäuboden in Niederbayern",
-          "target": 0,
-          "feedback": "Fruchtbarer Löss macht den Gäuboden zum Ackerbaugebiet."
-        },
-        {
-          "text": "Nummer 2: Allgäu",
-          "target": 1,
-          "feedback": "Viel Regen und Hügel: Grünland mit Milchvieh."
-        },
-        {
-          "text": "Nummer 3: Hallertau",
-          "target": 2,
-          "feedback": "Das größte zusammenhängende Hopfengebiet der Welt."
-        },
-        {
-          "text": "Nummer 4: Mainfranken um Würzburg",
-          "target": 3,
-          "feedback": "An sonnigen Hängen am Main wächst Wein."
-        },
-        {
-          "text": "Nummer 5: Knoblauchsland bei Nürnberg",
-          "target": 4,
-          "feedback": "Hier wird viel Gemüse angebaut."
-        },
-        {
-          "text": "Nummer 6: Magdeburger Börde",
-          "target": 0,
-          "feedback": "Lössböden machen die Börde zu einem Ackerbaugebiet."
-        }
-      ],
-      "conclusion": "Agrarräume entstehen dort, wo die natürlichen Bedingungen und die Erfahrung der Menschen zu einer Nutzung passen."
     },
     "tasks": {
       "1": {
@@ -497,10 +272,7 @@
           "Ich vergleiche die Länge der Wege."
         ]
       }
-    },
-    "figures": [
-      "agrarraeume"
-    ]
+    }
   },
   {
     "id": "geogym5-oeko-konventionell",
@@ -527,48 +299,6 @@
         "Mist als Dünger"
       ],
       "explanation": "Bio-Betriebe verzichten auf chemisch-synthetischen Pflanzenschutz und Mineralstickstoff. Fruchtwechsel und Mist gehören gerade zum ökologischen Landbau."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Eher konventionell oder eher ökologisch?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "eher konventionell",
-        "eher ökologisch"
-      ],
-      "entries": [
-        {
-          "text": "Mineraldünger erhöht den Ertrag.",
-          "target": 0,
-          "feedback": "Mineralischer Stickstoffdünger ist im Bio-Landbau verboten."
-        },
-        {
-          "text": "Ein Spritzmittel hält Schädlinge vom Raps fern.",
-          "target": 0,
-          "feedback": "Chemisch-synthetischer Pflanzenschutz ist konventionell."
-        },
-        {
-          "text": "Die Lebensmittel sind meist günstiger.",
-          "target": 0,
-          "feedback": "Höhere Erträge senken die Kosten."
-        },
-        {
-          "text": "Die Felder werden mit Mist und Kompost gedüngt.",
-          "target": 1,
-          "feedback": "Das ist typisch für den Bio-Landbau."
-        },
-        {
-          "text": "Ein Striegel entfernt Unkraut mechanisch.",
-          "target": 1,
-          "feedback": "Ohne Spritzmittel wird Unkraut mit Maschinen entfernt."
-        },
-        {
-          "text": "Die Schweine haben Auslauf ins Freie.",
-          "target": 1,
-          "feedback": "Bio-Regeln verlangen mehr Platz und Auslauf."
-        }
-      ],
-      "conclusion": "Beide Arten der Landwirtschaft versorgen uns mit Lebensmitteln. Sie setzen unterschiedliche Schwerpunkte zwischen Ertrag und Umweltschutz."
     },
     "tasks": {
       "1": {
@@ -597,9 +327,6 @@
           "Ich komme zu einer begründeten Entscheidung."
         ]
       }
-    },
-    "figures": [
-      "oeko-konventionell"
-    ]
+    }
   }
 ]

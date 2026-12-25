@@ -8,16 +8,16 @@ import outline from "./outline.json";
 
 /** One file per Lernbereich; the order of the files is the learning path. */
 export const LESSONS: Lesson[] = [
-  ...lb1,
-  ...lb2,
-  ...lb3,
-  ...lb4,
-  ...lb5,
+	...lb1,
+	...lb2,
+	...lb3,
+	...lb4,
+	...lb5,
 ] as Lesson[];
 /** Every lesson belongs to the core path; the package has no optional extensions. */
 export const CORE_LESSONS = LESSONS;
+/** The title is the one of the curriculum; the short title names the stop on the way. */
 export const STAGES: Stage[] = outline.stages;
 export const SOURCES: Source[] = outline.sources;
-export const CURRICULUM_URL = SOURCES[0].url;
 export const findLesson = (id: string) =>
-  LESSONS.find((lesson) => lesson.id === id);
+	LESSONS.find((lesson) => lesson.id === id);

@@ -13,6 +13,10 @@ Version 5.1.1 from https://github.com/nvkelso/natural-earth-vector (tag v5.1.1, 
 
 `maps.json` holds the world, Germany and Bavaria sections that `scripts/build-map-data.mjs <folder>` produces (taken over from `gpg-mittelschule-5`, whose script also drew Egypt and Roman sections): equirectangular, Douglas–Peucker simplified to about 0.6 px, projected SVG paths only. Russia is split at 60° E so that the part east of the Urals is drawn as Asia, as German school atlases do, and French Guiana (part of France's shape) is drawn with South America.
 
-One layer is not Natural Earth data but a simplified hand-drawn line defined in the script: the course of the Lech (Füssen–Schongau–Landsberg–Augsburg–Danube), which Natural Earth does not contain. The regions of Bavaria's natural areas, the agricultural regions and the conurbations are drawn as labelled markers on these maps, not as measured boundaries.
+Greenland was added later as a shape of its own, taken from the country file at 1:110 million listed above. The course of the Lech (Füssen–Schongau–Landsberg–Augsburg–Danube) is a simplified hand-drawn line defined in the script, because Natural Earth does not contain it.
+
+`coast.json` holds the outlines of the continents for the drawn globe: rings of whole degrees, made from the same world section, simplified to about 1.3 degrees. Many islands are missing.
+
+`sketches.ts` is not Natural Earth data. It holds simplified lines drawn by hand for this package: the inner boundaries of the seven Bavarian Regierungsbezirke, the Iller and the edges of the large landscapes. The edges of Bavaria's natural regions, the main watershed and the Upper Rhine in `src/studio/scenes/` are sketches too. Agricultural regions and conurbations are labelled markers. All of them show where something lies, not its exact boundary.
 
 Small-scale borders do not imply legal recognition. The maps are for orientation, not for measuring distances. No online map service is used.
