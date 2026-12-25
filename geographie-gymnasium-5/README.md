@@ -2,42 +2,62 @@
 
 A ZAM Academy package for Jahrgangsstufe 5 of the Bavarian Gymnasium, aligned with the [official Geographie 5 Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/geographie), checked on 14 November 2026. The Gymnasium has one Fachlehrplan for all Ausbildungsrichtungen in Grade 5, so lessons carry no track. Learner text is German and addresses the learner with "du".
 
-| Lernbereich | Lessons | Labs | Focus |
-| --- | ---: | ---: | --- |
-| 1 · Geographische Arbeitstechniken | 5 | 1 | Map types, atlas work, reading texts, pictures, tables and diagrams, drawing column and bar charts, preparing an excursion |
-| 2 · Planet Erde | 11 | 6 | Solar system, Earth's layers, continents and oceans, the Earth's uniqueness and its protection, globe and map, compass directions, graticule, height representation, scale, digital geomedia |
-| 3 · Naturräume in Bayern und Deutschland | 13 | 1 | Germany's and Bavaria's natural regions, sketches and profiles, endogenous and exogenous forces, rocks, the Alps and the glacial series, tourism, natural hazards, uplands, the Bavarian Forest National Park, coasts and the Wadden Sea |
-| 4 · Ländliche Räume in Bayern und Deutschland | 6 | 2 | Rural change, weather measurement, soils, natural factors of farming, agricultural regions, conventional and organic farming |
-| 5 · Städtische Räume in Bayern und Deutschland | 9 | 3 | Administrative structure, conurbations, urban growth and functional zones, suburbanisation, city–hinterland relations, city maps, land-use mapping, sustainable redesign |
+| Lernbereich | Lessons | Focus |
+| --- | ---: | --- |
+| 1 · Geographische Arbeitstechniken | 5 | Map types, atlas work, reading texts, pictures, tables and diagrams, drawing column and bar charts, preparing an excursion |
+| 2 · Planet Erde | 11 | Solar system, Earth's layers, continents and oceans, the Earth's uniqueness and its protection, globe and map, compass directions, graticule, height representation, scale, digital geomedia |
+| 3 · Naturräume in Bayern und Deutschland | 13 | Germany's and Bavaria's natural regions, sketches and profiles, endogenous and exogenous forces, rocks, the Alps and the glacial series, tourism, natural hazards, uplands, the Bavarian Forest National Park, coasts and the Wadden Sea |
+| 4 · Ländliche Räume in Bayern und Deutschland | 6 | Rural change, weather measurement, soils, natural factors of farming, agricultural regions, conventional and organic farming |
+| 5 · Städtische Räume in Bayern und Deutschland | 9 | Administrative structure, conurbations, urban growth and functional zones, suburbanisation, city–hinterland relations, city maps, land-use mapping, sustainable redesign |
 
-Every lesson has an explanation with a key rule, a drawing, map or lab, a quick check with two plausible wrong answers, a workshop (ordering or classification) that is never solved at the start, and two writing tasks: Level 1 with guiding questions, Level 2 as transfer or judgement. A lesson is complete after the quick check, the workshop and the Level 1 self-assessment against a model answer. Writing is not graded automatically.
+## How a lesson runs
 
-Thirteen lessons have a lab with exactly three goals, none reached at the start: a compass map, a draggable crosshair on a world graticule, a scale calculator, contour lines with a live profile, a journey to the Earth's centre, distance and atmosphere for liquid water, a column/bar chart builder, a weather week with a daily mean, a land-use model (temperature, precipitation, soil), tides with storm surge and dike height, commuters over a day, grid squares on a city map and a land-use mapping of a main street. Reached goals are kept in the browser; they do not count towards lesson completion. Each stage has its own accent colour (teal, blue, amber, green, violet) in both themes.
+The start page is „Vom Weltall bis mitten in die Stadt!“: one path with 44 stops from a space station past the globe, the Alps, the coast and the fields into a town. Malin and Kian introduce themselves and guide through the lessons. Every finished lesson puts a stamp into „Dein Reisepass“. All lessons are open from the start and run in the same five steps:
+
+1. **Entdecken:** set or touch a picture that answers at once, for example send the Sun over the sky, melt the glacier in front of the Alps or look for a place for a furniture store.
+2. **Verstehen:** three short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
+3. **Werkstatt:** three rounds, for example sort, put in order, find on a map, set a picture, check facts or lead a dialogue.
+4. **Üben:** three tasks per level, with a tip on Level 1 and in new situations on Level 2.
+5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+
+The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+
+The package has 132 workshop rounds, 132 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 132 new tasks on Level 2 and 88 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off. Each area has its own accent colour in both themes.
+
+| Folder | Content |
+| --- | --- |
+| `src/curriculum/` | full texts, quick checks, writing tasks with models, sources |
+| `src/studio/content/` | explanations, rounds and new tasks of the lessons |
+| `src/studio/scenes/` | the pictures and maps, all drawn in this repository |
+| `src/studio/engine.ts` | rules of the rounds and tasks, without a page |
+| `src/studio/lesson.ts`, `way.ts`, `passport.ts` | lesson page, start page and stamps |
 
 ## Scope and evidence
 
 [coverage.json](coverage.json) holds all 28 Kompetenzerwartungen and the 16 "Inhalte zu den Kompetenzen" verbatim with their lessons; `node scripts/check-curriculum.mjs` finds each one in the stored page (`tests/fixtures/curriculum.html`, SHA-256 in `coverage.json`). Seven rows are `supported` rather than `implemented`: real measurements, experiments with rock and soil samples, drawing own sketches, the excursion, mapping a real street and presenting own ideas. The app prepares and rehearses them; they happen in class.
 
-Maps are drawn locally from public-domain Natural Earth data ([src/data/NOTICE.md](src/data/NOTICE.md)); natural regions, agricultural regions and conurbations are labelled simplifications. Drawings and lab models say what they simplify. Source links were opened once and their real page titles read (see the [documentation](../docs/geographie-gymnasium-5-coverage.md)); they open only on a click.
+Maps come from public-domain Natural Earth data and are stored in the package; the lines of the Bavarian Regierungsbezirke, the natural regions and the large landscapes are simplified sketches ([src/data/NOTICE.md](src/data/NOTICE.md)). They are for orientation, not for measuring or for exact boundaries. The valley, the town, the village and the main street in the pictures are invented examples; the amounts in the climate, planet and farm models are qualitative. Source links were opened once and their real page titles read (see the [documentation](../docs/geographie-gymnasium-5-coverage.md)); they open only on a click.
 
-Progress, lab goals, theme and drafts stay in this browser under `geo_gym5_academy_progress_v1` and `geo_gym5_theme`. No accounts, analytics, external fonts, embeds or background requests. Teacher videos are not part of this version; a separate step adds and checks them.
+Progress and texts stay in the `localStorage` of this browser (`geo_gym5_academy_progress_v1`, colour scheme `geo_gym5_theme`, calm view `geo_gym5_motion`). Next to every text field, „Wo bleibt mein Text?“ explains what to do on a shared user account. Resetting the progress deletes the texts too. No accounts, analytics, external fonts, embeds or background requests. Teacher videos are not part of this version; a separate step adds and checks them.
 
 ## Develop and verify
 
 ```sh
 npm ci
 npm run dev           # http://localhost:5244/geographie-gymnasium-5/
+npx tsc --noEmit
 npm test
-npm run typecheck
-npm run build
-npm run package:zip
+npm run package:zip     # build, ZIP and verify:release
+npm run test:browser
 node scripts/check-curriculum.mjs
 ZAM_CORE=file:///absolute/path/to/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```
 
 `npm run package:zip` creates `release/ZAM-Academy-Geographie-Gymnasium-5-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux, and verifies it. `validate-migration.mjs` uses disposable libraries only.
 
-`scripts/build-map-data.mjs` is a one-off preparation step for `src/data/maps.json` and needs the Natural Earth files listed in the NOTICE; CI does not run it.
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
+
+`scripts/build-map-data.mjs` is a one-off preparation step for `src/data/maps.json` and needs the Natural Earth files listed in the NOTICE; the shape of Greenland was added afterwards. CI does not run it.
 
 ## Cell contract and mapping
 

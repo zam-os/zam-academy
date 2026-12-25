@@ -9,59 +9,27 @@ import {
   SOURCES,
   STAGES,
 } from "../src/curriculum";
-import { FIGURES, renderFigure } from "../src/figures";
 import {
-  CONTINENT_MARKERS,
-  CONURBATIONS,
-  DISTRICT_SEATS,
-  FARM_REGIONS,
-  MAPS,
-} from "../src/figures/maps";
-import { LABS, reachedGoals, renderLab, settle } from "../src/labs";
-import { fmt } from "../src/labs/core";
-import {
-  direction,
-  distanceText,
-  latText,
-  lonText,
-  profileMax,
-  RAIN_VALUES,
-  realMetres,
-  shellAt,
-} from "../src/labs/erde";
-import {
-  allgaeu,
-  bestUse,
-  gaeuboden,
-  IN_CITY,
-  STREET,
-  waterLevel,
-  WEDNESDAY,
-  WEEK_TEMPS,
-} from "../src/labs/raum";
-import {
-  completion,
   freshProgress,
-  isComplete,
-  labGoalKey,
   loadProgress,
   parseProgress,
-  recordLabGoal,
   saveProgress,
   STORAGE_KEY,
   writingKey,
 } from "../src/storage/progress";
+import { canAccept, canReview, esc } from "../src/practice";
+import { STUDIO, studioLesson } from "../src/studio/content";
+import { crop, FARMS, TEMPS } from "../src/studio/scenes/farm";
 import {
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  esc,
-  initialOrder,
-  moveEntry,
-  shuffle,
-} from "../src/workshop";
+  COLUMNS,
+  COUNTED,
+  CROWD_SPOTS,
+  PLACES,
+} from "../src/studio/scenes/city";
+import { MAPS } from "../src/studio/scenes/maps";
+import { DROPS } from "../src/studio/scenes/relief";
+import { RAIN } from "../src/studio/scenes/tools";
 import {
-  CARD_COUNT,
   lessonLink,
   parseTrainingDeepLink,
   ZAM_ACADEMY_APP_URL,
@@ -85,11 +53,6 @@ const learnerText = (l: (typeof LESSONS)[number]) =>
     l.quiz.answer,
     ...l.quiz.wrong,
     l.quiz.explanation,
-    l.workshop.title,
-    l.workshop.instruction,
-    ...l.workshop.categories,
-    ...l.workshop.entries.flatMap((e) => [e.text, e.feedback]),
-    l.workshop.conclusion,
     ...Object.values(l.tasks).flatMap((t) => [
       t.prompt,
       t.model,
@@ -97,14 +60,6 @@ const learnerText = (l: (typeof LESSONS)[number]) =>
       ...t.criteria,
     ]),
   ].join("\n");
-const labLessons = LESSONS.filter((l) => l.lab);
-/** Visible text of a lab: readout, goals, controls; SVG coordinates excluded. */
-const labText = (html: string) =>
-  html
-    .replace(/<svg[\s\S]*?<\/svg>/g, " ")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&[a-z]+;/g, " ");
-
 describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
   it("covers the five Lernbereiche of the Fachlehrplan in 44 lessons", () => {
     expect(LESSONS).toHaveLength(44);
@@ -120,8 +75,6 @@ describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
       STAGES.map((s) => LESSONS.filter((l) => l.lb === s.lb).length),
     ).toEqual([5, 11, 13, 6, 9]);
     expect(new Set(LESSONS.map((l) => l.id)).size).toBe(44);
-    expect(labLessons).toHaveLength(13);
-    expect(new Set(labLessons.map((l) => l.lab)).size).toBe(13);
   });
 
   it("traces all 28 verbatim expectations and every lesson to the official page", () => {
@@ -173,7 +126,7 @@ describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
   });
 
   it.each(LESSONS)(
-    "provides explanation, checks, a picture or lab and two distinct tasks: $id",
+    "provides explanation, checks and two distinct tasks: $id",
     (l) => {
       expect(l.id).toMatch(/^geogym5-[a-z0-9-]+$/);
       expect(l.paragraphs).toHaveLength(2);
@@ -184,8 +137,6 @@ describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
       expect(l.sourceIds[0]).toBe("lehrplan");
       for (const id of l.sourceIds)
         expect(SOURCES.find((s) => s.id === id)?.url).toMatch(/^https:\/\//);
-      expect(l.figures.length + (l.lab ? 1 : 0)).toBeGreaterThan(0);
-      for (const id of l.figures) expect(FIGURES[id]).toBeDefined();
       expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
       expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
       for (const t of Object.values(l.tasks)) {
@@ -230,11 +181,9 @@ describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
     expect(findLesson("geogym5-materialien")!.tasks[1].model).toContain(
       "Zusammen waren es 22 mm",
     );
-    expect(RAIN_VALUES.reduce((a, b) => a + b, 0)).toBe(22);
     expect(findLesson("geogym5-wetter-messen")!.paragraphs[1]).toContain(
       "(4 + 11 + 6) : 3 = 7 °C",
     );
-    expect(WEDNESDAY.reduce((a, b) => a + b, 0) / 3).toBe(WEEK_TEMPS[2]);
     expect(findLesson("geogym5-diagramm")!.tasks[1].model).toContain(
       "4 cm, 5 cm, 3,5 cm, 2,5 cm und 4,5 cm",
     );
@@ -247,241 +196,107 @@ describe("Geographie 5 Gymnasium: curriculum and teaching material", () => {
   });
 });
 
-describe("figures and maps", () => {
-  it.each(Object.keys(FIGURES))(
-    "renders an accessible, finite SVG: %s",
-    (id) => {
-      const html = renderFigure(id);
-      expect(html).toMatch(/^<figure class="lesson-figure"/);
-      expect(html).toMatch(/<svg class="figure-svg" viewBox="0 0 \d+ \d+"/);
-      expect(html).toMatch(/role="img" aria-label="[^"]{40,}"/);
-      expect(html).not.toMatch(/NaN|undefined|Infinity/);
-      expect(FIGURES[id].caption.length).toBeGreaterThan(20);
-    },
-  );
-
-  it("uses every figure in a lesson and labels simplified drawings", () => {
-    const used = new Set(LESSONS.flatMap((l) => l.figures));
-    expect([...used].sort()).toEqual(Object.keys(FIGURES).sort());
-    for (const id of Object.keys(FIGURES))
-      expect(FIGURES[id].caption).toMatch(
-        /vereinfacht|nicht maßstab|überhöht|Schema|schematisch|erfunden|Natural Earth|gerundet|Beispiel/i,
-      );
-    expect(renderFigure("missing")).toBe("");
-  });
-
+describe("models and maps behind the pictures", () => {
   it("keeps the trimmed map data to world, Germany and Bavaria", () => {
     expect(Object.keys(MAPS).sort()).toEqual(["bavaria", "germany", "world"]);
     expect(MAPS.germany.layers.states).toHaveLength(16);
   });
 
-  it("numbers map markers to match the workshops that ask for them", () => {
-    expect(
-      findLesson("geogym5-kontinente")!.workshop.entries.map((e) => e.text),
-    ).toEqual(CONTINENT_MARKERS.map(([, , n]) => `Nummer ${n}`));
-    expect(
-      findLesson("geogym5-agrarraeume")!.workshop.entries.map(
-        (e) => e.text.split(":")[0],
-      ),
-    ).toEqual(FARM_REGIONS.map(([, , n]) => `Nummer ${n}`));
-    expect(
-      findLesson("geogym5-verdichtungsraeume")!.workshop.entries.map(
-        (e) => e.text,
-      ),
-    ).toEqual(CONURBATIONS.map(([, , , n]) => `Nummer ${n}`));
-    const seats = findLesson("geogym5-verwaltung")!.workshop;
-    expect(seats.entries.map((e) => e.text)).toEqual(
-      DISTRICT_SEATS.map(([, , city]) => city),
-    );
-    expect(seats.categories).toEqual(
-      DISTRICT_SEATS.map(([, , , district]) => district),
-    );
+  it("measures weather as the lesson texts say", () => {
+    // The values of the school week in the lessons on materials and diagrams.
+    expect(RAIN).toEqual([3, 0, 11, 6, 2]);
+    expect(RAIN.reduce((a, b) => a + b, 0)).toBe(22);
+    // Sunny wall against shade, and the shade two metres up as the right value.
+    expect(TEMPS[0][1]).toBeGreaterThan(TEMPS[1][1]);
+    const { rounds } = studioLesson("geogym5-wetter-messen");
+    const gauge = rounds[0];
+    if (gauge.kind !== "tune") throw new Error("gauge");
+    expect(gauge.read([5])).toContain("5 Liter");
   });
-});
 
-describe("interactive labs", () => {
-  it.each(labLessons)(
-    "starts with no goal reached and proves each goal reachable: $id",
-    (l) => {
-      const lab = LABS[l.lab!];
-      expect(lab.goals).toHaveLength(3);
-      const start = settle(lab, lab.initial());
-      expect(reachedGoals(lab, start)).toEqual([false, false, false]);
-      lab.witnesses.forEach((w, i) => {
-        expect(reachedGoals(lab, settle(lab, w))[i]).toBe(true);
-      });
-      // The three goals ask for different things: no witness reaches all three.
-      expect(
-        lab.witnesses.some(
-          (w) => !reachedGoals(lab, settle(lab, w)).every(Boolean),
+  it("lets the crops follow temperature, rain and relief", () => {
+    // Gäuboden: mild, moderate rain, flat. Allgäu: cool, wet, hilly.
+    expect(crop([1, 0, 0])).toBe(0);
+    expect(crop([0, 1, 1])).toBe(1);
+    for (const warm of [0, 1])
+      for (const wet of [0, 1]) expect(crop([warm, wet, 2])).toBe(2);
+    for (const way of [[0, 0, 0], [1, 1, 0], [1, 0, 1]])
+      expect(crop(way)).toBe(1);
+  });
+
+  it("puts rivers, farming regions and crowded regions on the right side", () => {
+    const seas = Object.fromEntries(DROPS.map(([name, , , sea]) => [name, sea]));
+    expect(Object.values(seas).filter((s) => s === "Nordsee").length).toBeGreaterThan(0);
+    expect(Object.values(seas).filter((s) => s === "Schwarzes Meer").length).toBeGreaterThan(0);
+    const farm = Object.fromEntries(FARMS.map(([name, what, , , lon, lat]) => [name, { what, lon, lat }]));
+    expect(farm["Gäuboden"].what).toContain("Weizen");
+    expect(farm["Hallertau"].what).toContain("Hopfen");
+    expect(farm["Allgäu"].lat).toBeLessThan(farm["Hallertau"].lat);
+    expect(farm["Mainfranken"].lon).toBeLessThan(farm["Knoblauchsland"].lon);
+    expect(farm["Gäuboden"].lon).toBeGreaterThan(farm["Hallertau"].lon);
+    const sizes = CROWD_SPOTS.map(([, , , size]) => size);
+    expect(CROWD_SPOTS[sizes.indexOf(Math.max(...sizes))][0]).toBe("Rhein-Ruhr");
+  });
+
+  it("finds every place of the town map in its square", () => {
+    const { explore, rounds } = studioLesson("geogym5-stadtplan");
+    if (explore.kind !== "tune") throw new Error("map");
+    expect(PLACES.map(([name, c, r]) => `${name} ${COLUMNS[c]}${r + 1}`)).toEqual([
+      "Museum B1",
+      "Rathaus C2",
+      "Stadtpark A4",
+      "Bahnhof E3",
+    ]);
+    for (const [name, c, r] of PLACES)
+      expect(explore.read([c, r])).toContain(name);
+    expect(explore.goal([4, 2])).toBe(true);
+    const search = rounds[0];
+    if (search.kind !== "tune") throw new Error("search");
+    expect(
+      search.orders.map((o) =>
+        COLUMNS.flatMap((c, i) =>
+          [0, 1, 2, 3].filter((r) => o.fits([i, r])).map((r) => `${c}${r + 1}`),
         ),
-      ).toBe(true);
-    },
-  );
-
-  it.each(labLessons)(
-    "renders finite, accessible drawings and German numbers: $id",
-    (l) => {
-      const lab = LABS[l.lab!];
-      for (const state of [lab.initial(), ...lab.witnesses]) {
-        const html = renderLab(lab, settle(lab, state), [false, true, false]);
-        expect(html).not.toMatch(/NaN|undefined|Infinity/);
-        expect(html).toMatch(/class="figure-svg lab-svg" viewBox="0 0 \d+ \d+" role="img" aria-label="[^"]{40,}"/);
-        const text = labText(html);
-        expect(text).not.toMatch(/\d\.\d/);
-        expect(text).not.toMatch(/(^|[\s(])-\d/);
-        expect(text).not.toMatch(/\d(km|m|cm|mm)\b/);
-      }
-      expect(lab.note.length).toBeGreaterThan(40);
-    },
-  );
-
-  it.each(labLessons.filter((l) => LABS[l.lab!].handles))(
-    "moves every handle towards the pointer and stays put when dropped in place: $id",
-    (l) => {
-      const lab = LABS[l.lab!];
-      const start = settle(lab, lab.initial());
-      for (const h of Object.values(lab.handles!)) {
-        const [x, y] = h.pos(start);
-        expect(settle(lab, h.move(start, x, y))).toEqual(start);
-        for (const [dx, dy] of [
-          [1, 1],
-          [-1, -1],
-          [1, -1],
-          [-1, 1],
-        ]) {
-          const target: [number, number] = [x + dx * 4 * h.step, y + dy * 4 * h.step];
-          const moved = h.move(start, ...target);
-          const [mx, my] = h.pos(moved);
-          for (const v of Object.values(moved))
-            if (typeof v === "number") expect(Number.isFinite(v)).toBe(true);
-          const before = Math.hypot(x - target[0], y - target[1]);
-          const after = Math.hypot(mx - target[0], my - target[1]);
-          expect(after).toBeLessThanOrEqual(before);
-        }
-      }
-    },
-  );
-
-  it("computes the lab models correctly", () => {
-    expect(realMetres(4, 25000)).toBe(1000);
-    expect(realMetres(6.4, 50000)).toBe(3200);
-    expect(distanceText(realMetres(7, 1000000))).toBe("70 km");
-    expect(distanceText(500)).toBe("500 m");
-    expect(fmt(-3.5)).toBe("−3,5");
-    expect(fmt(25000, 0)).toBe("25 000");
-    expect(fmt(6371, 0)).toBe("6371");
-    expect(fmt(1000000, 0)).toBe("1 000 000");
-    expect(direction(440, 85).code).toBe("NO");
-    expect(direction(320, 330).code).toBe("S");
-    expect(direction(330, 205).code).toBe("");
-    expect(latText(-34)).toBe("34° S");
-    expect(lonText(0)).toBe("0° (Nullmeridian)");
-    expect(profileMax(130).west).toBe(540);
-    expect(profileMax(230).east).toBe(410);
-    expect(shellAt(10).name).toBe("Erdkruste");
-    expect(shellAt(3000).name).toBe("äußerer Erdkern");
-    expect(shellAt(6371).name).toBe("innerer Erdkern");
-    expect(waterLevel(0, false)).toBeCloseTo(1.5);
-    expect(waterLevel(6.21, false)).toBeCloseTo(-1.5, 2);
-    expect(waterLevel(0, true)).toBeCloseTo(5.5);
-    expect(bestUse(8.5, 700, "loess")).toBe("Ackerbau");
-    expect(bestUse(7, 1500, "lehm")).toBe("Grünland");
-    expect(bestUse(6, 800, "sand")).toBe("Wald");
-    expect(IN_CITY).toHaveLength(24);
-    expect(STREET).toHaveLength(8);
+      ),
+    ).toEqual([["B1"], ["C2"], ["A4"]]);
   });
 
-  it("states the land-use goals so the model agrees on every matching setting", () => {
-    for (let temp = 5; temp <= 10; temp += 0.5)
-      for (let rain = 500; rain <= 2000; rain += 50)
-        for (const soil of ["sand", "lehm", "loess"] as const) {
-          const s = { temp, rain, soil };
-          if (gaeuboden(s)) expect(bestUse(temp, rain, soil)).toBe("Ackerbau");
-          if (allgaeu(s)) expect(bestUse(temp, rain, soil)).toBe("Grünland");
-        }
+  it("counts the surveyed street like the written task", () => {
+    expect(COUNTED.reduce((sum, [, n]) => sum + n, 0)).toBe(20);
+    const prompt = findLesson("geogym5-kartierung")!.tasks[2].prompt;
+    for (const [, n] of COUNTED) expect(prompt).toContain(String(n));
   });
 
-  it("remembers found grid squares and rejects unknown painting", () => {
-    const lab = LABS.planquadrat;
-    let s = settle(lab, { ...lab.initial(), cell: "C3" });
-    s = settle(lab, { ...s, cell: "A1" });
-    expect(reachedGoals(lab, s)).toEqual([true, false, false]);
-    const map = LABS.kartierung;
-    const painted = settle(map, { ...map.initial(), e0: 2 });
-    expect(reachedGoals(map, painted)).toEqual([false, false, false]);
+  it("asks for all seven districts and gives them their seats", () => {
+    const { explore, rounds } = studioLesson("geogym5-verwaltung");
+    if (explore.kind !== "choose") throw new Error("districts");
+    expect(
+      explore.options.map(({ text, say }) => [text, /\*([^*]+)\*/.exec(say)?.[1]]),
+    ).toEqual([
+      ["Unterfranken", "Würzburg"],
+      ["Oberfranken", "Bayreuth"],
+      ["Mittelfranken", "Ansbach"],
+      ["Oberpfalz", "Regensburg"],
+      ["Niederbayern", "Landshut"],
+      ["Oberbayern", "München"],
+      ["Schwaben", "Augsburg"],
+    ]);
+    const find = rounds[0];
+    if (find.kind !== "spot") throw new Error("map");
+    expect(find.targets).toHaveLength(7);
+  });
+
+  it("keeps the lessons in the published order", () => {
+    expect(STUDIO.map((s) => s.id)).toEqual(LESSONS.map((l) => l.id));
   });
 });
 
-describe("interactive workshops", () => {
-  it.each(LESSONS)(
-    "is solvable, not solved at the start and rejects wrong input: $id",
-    (l) => {
-      const work = l.workshop;
-      const right =
-        work.kind === "timeline"
-          ? work.entries.map((_, i) => i)
-          : work.entries.map((e) => e.target);
-      expect(checkWorkshop(work, right).every(Boolean)).toBe(true);
-      for (const wrong of [
-        [],
-        right.map(() => -1),
-        right.map(() => 999),
-        [...right, 0],
-      ])
-        expect(checkWorkshop(work, wrong).every(Boolean)).toBe(false);
-      expect(work.entries.length).toBeGreaterThanOrEqual(4);
-      if (work.kind === "timeline") {
-        expect(work.categories).toEqual([]);
-        for (let seed = 0; seed < 20; seed++) {
-          const order = initialOrder(work, `${l.id}:${seed}`);
-          expect([...order].sort((a, b) => a - b)).toEqual(right);
-          expect(checkWorkshop(work, order).every(Boolean)).toBe(false);
-        }
-        expect(
-          checkWorkshop(work, initialOrder(work, l.id)).every(Boolean),
-        ).toBe(false);
-      } else {
-        expect(work.categories.length).toBeGreaterThanOrEqual(2);
-        // Every category is needed, so guessing one answer for all fails.
-        expect(new Set(right).size).toBe(work.categories.length);
-        for (let c = 0; c < work.categories.length; c++)
-          expect(
-            checkWorkshop(
-              work,
-              right.map(() => c),
-            ).every(Boolean),
-          ).toBe(false);
-      }
-    },
-  );
-
-  it("moves timeline entries without mutating or dropping data", () => {
-    const order = [2, 0, 1];
-    expect(moveEntry(order, 0, 1)).toEqual([0, 2, 1]);
-    expect(moveEntry(order, 0, -1)).toEqual(order);
-    expect(order).toEqual([2, 0, 1]);
-    expect(shuffle([0, 1, 2], "seed")).toEqual(shuffle([0, 1, 2], "seed"));
-  });
-
-  it("requires a draft and all criteria; Level 2 and labs alone do not complete a lesson", () => {
-    expect(canReviewDraft("   ")).toBe(false);
-    expect(
-      canAcceptSelfAssessment("Ein ausführlicher eigener Gedankengang.", [
-        true,
-        true,
-        false,
-      ]),
-    ).toBe(false);
-    const p = freshProgress(),
-      id = "geogym5-diagramm";
-    p.quizDone.push(id);
-    p.workshopDone.push(id);
-    p.writingDone.push(writingKey(id, 2));
-    for (const g of [0, 1, 2]) recordLabGoal(p, labGoalKey(id, g));
-    expect(isComplete(p, id)).toBe(false);
-    p.writingDone.push(writingKey(id, 1));
-    expect(completion(p)).toEqual({ completed: 1, total: 44, percent: 2 });
+describe("own texts", () => {
+  it("compares only a real text and needs every criterion", () => {
+    expect(canReview("   ")).toBe(false);
+    const text = "Ein ausführlicher eigener Gedankengang.";
+    expect(canAccept(text, [true, true, false])).toBe(false);
+    expect(canAccept(text, [true, true, true])).toBe(true);
   });
 });
 
@@ -493,16 +308,12 @@ describe("offline progress and links", () => {
     "recovers from invalid storage: %s",
     (raw) => expect(parseProgress(raw)).toEqual(freshProgress()),
   );
-  it("round trips drafts and lab goals and filters malformed storage", () => {
+  it("round trips drafts and filters malformed storage", () => {
     const p = freshProgress(),
       key = writingKey(p.activeLessonId, 1);
     p.drafts[key] = "Eine begründete und selbst geschriebene Antwort.";
     p.writingDone.push(key);
-    expect(recordLabGoal(p, labGoalKey("geogym5-gradnetz", 1))).toBe(true);
-    expect(recordLabGoal(p, labGoalKey("geogym5-gradnetz", 1))).toBe(false);
-    // Lessons without a lab and goal numbers above 2 have no goals.
-    expect(recordLabGoal(p, labGoalKey("geogym5-atlas", 0))).toBe(false);
-    expect(recordLabGoal(p, labGoalKey("geogym5-gradnetz", 3))).toBe(false);
+    p.goals.push("geogym5-gradnetz:1");
     expect(parseProgress(JSON.stringify(p))).toEqual(p);
     const parsed = parseProgress(
       JSON.stringify({
@@ -516,7 +327,7 @@ describe("offline progress and links", () => {
     expect(parsed.quizDone).toEqual([p.activeLessonId]);
     expect(parsed.writingDone).toEqual([]);
     expect(parsed.drafts).toEqual({ [key]: "short" });
-    expect(parsed.labGoals).toEqual(["geogym5-hoehen:0"]);
+    expect(parsed).not.toHaveProperty("labGoals");
   });
   it("survives blocked storage and escapes entered text", async () => {
     vi.stubGlobal("localStorage", {
@@ -529,7 +340,7 @@ describe("offline progress and links", () => {
     });
     try {
       expect(loadProgress()).toEqual(freshProgress());
-      expect(await saveProgress(freshProgress())).toBe(false);
+      expect(saveProgress(freshProgress(), freshProgress())).toBe(false);
     } finally {
       vi.unstubAllGlobals();
     }
@@ -554,7 +365,6 @@ describe("cell, pinned contract and mapping proposal", () => {
   it("binds 88 concise cards to real lessons, Gymnasium grade 5 and Geographie", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(items).toHaveLength(88);
-    expect(CARD_COUNT).toBe(items.length);
     expect(cell.atoms.map((a) => a.slug)).toEqual(LESSONS.map((l) => l.id));
     for (const l of LESSONS) {
       const a = cell.atoms.find((a) => a.slug === l.id)!;

@@ -24,55 +24,6 @@
       ],
       "explanation": "In etwa 24 Stunden dreht sich die Erde einmal um sich selbst. Die Seite, die zur Sonne zeigt, hat Tag. Der Umlauf um die Sonne dauert dagegen ein ganzes Jahr."
     },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Die Planeten von innen nach außen",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Merkur",
-          "target": 0,
-          "feedback": "Merkur ist der Sonne am nächsten."
-        },
-        {
-          "text": "Venus",
-          "target": 1,
-          "feedback": "Die Venus ist der innere Nachbar der Erde."
-        },
-        {
-          "text": "Erde",
-          "target": 2,
-          "feedback": "Die Erde ist der dritte Planet."
-        },
-        {
-          "text": "Mars",
-          "target": 3,
-          "feedback": "Mars ist der letzte Gesteinsplanet."
-        },
-        {
-          "text": "Jupiter",
-          "target": 4,
-          "feedback": "Jupiter ist der größte Planet und der erste Gasplanet."
-        },
-        {
-          "text": "Saturn",
-          "target": 5,
-          "feedback": "Saturn ist an seinen hellen Ringen zu erkennen."
-        },
-        {
-          "text": "Uranus",
-          "target": 6,
-          "feedback": "Uranus ist der siebte Planet."
-        },
-        {
-          "text": "Neptun",
-          "target": 7,
-          "feedback": "Neptun ist der äußerste Planet."
-        }
-      ],
-      "conclusion": "„Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel“: Die Anfangsbuchstaben ergeben die Reihenfolge."
-    },
     "tasks": {
       "1": {
         "prompt": "Beschreibe den Aufbau unseres Sonnensystems.",
@@ -101,9 +52,6 @@
         ]
       }
     },
-    "figures": [
-      "sonnensystem"
-    ],
     "review": "Wiederholung aus HSU 3/4: Sonne, Erde und Mond"
   },
   {
@@ -130,49 +78,6 @@
         "der innere Erdkern"
       ],
       "explanation": "Der äußere Kern besteht aus flüssigem Metall. Der innere Kern ist trotz großer Hitze fest, weil der Druck dort so hoch ist. Die Kruste ist festes Gestein."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Kruste, Mantel oder Kern?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Erdkruste",
-        "Erdmantel",
-        "Erdkern"
-      ],
-      "entries": [
-        {
-          "text": "Hier stehen Häuser, und hier wachsen Pflanzen.",
-          "target": 0,
-          "feedback": "Wir leben auf der Erdkruste."
-        },
-        {
-          "text": "unter den Ozeanen nur etwa 5 bis 10 km dick",
-          "target": 0,
-          "feedback": "Die ozeanische Kruste ist besonders dünn."
-        },
-        {
-          "text": "reicht bis in etwa 2900 km Tiefe",
-          "target": 1,
-          "feedback": "Der Mantel ist die dickste Schale."
-        },
-        {
-          "text": "heißes Gestein, das sich sehr langsam bewegt",
-          "target": 1,
-          "feedback": "Das Mantelgestein fließt über lange Zeiträume."
-        },
-        {
-          "text": "besteht vor allem aus Eisen und Nickel",
-          "target": 2,
-          "feedback": "Der Kern ist aus Metall."
-        },
-        {
-          "text": "außen flüssig, innen fest",
-          "target": 2,
-          "feedback": "So ist der Erdkern aufgebaut."
-        }
-      ],
-      "conclusion": "Von außen nach innen wird es immer heißer, und der Druck nimmt zu."
     },
     "tasks": {
       "1": {
@@ -201,9 +106,7 @@
           "Ich mache deutlich, dass es sich um Schlussfolgerungen handelt."
         ]
       }
-    },
-    "figures": [],
-    "lab": "schalen"
+    }
   },
   {
     "id": "geogym5-kontinente",
@@ -230,58 +133,6 @@
         "der Indische Ozean"
       ],
       "explanation": "Der Atlantik trennt Europa und Afrika im Osten von Nord- und Südamerika im Westen. Der Pazifik liegt auf der anderen Seite Amerikas."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Kontinente auf der Karte finden",
-      "instruction": "Schau dir die Weltkarte an. Wähle zu jeder Nummer den passenden Kontinent und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Afrika",
-        "Antarktis",
-        "Asien",
-        "Australien",
-        "Europa",
-        "Nordamerika",
-        "Südamerika"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1",
-          "target": 6,
-          "feedback": "Südamerika liegt größtenteils südlich des Äquators zwischen Pazifik und Atlantik."
-        },
-        {
-          "text": "Nummer 2",
-          "target": 0,
-          "feedback": "Afrika liegt auf beiden Seiten des Äquators."
-        },
-        {
-          "text": "Nummer 3",
-          "target": 2,
-          "feedback": "Asien ist der größte Kontinent."
-        },
-        {
-          "text": "Nummer 4",
-          "target": 4,
-          "feedback": "Europa liegt nördlich von Afrika und westlich von Asien."
-        },
-        {
-          "text": "Nummer 5",
-          "target": 3,
-          "feedback": "Australien liegt zwischen Indischem Ozean und Pazifik."
-        },
-        {
-          "text": "Nummer 6",
-          "target": 5,
-          "feedback": "Nordamerika liegt nördlich des Äquators zwischen Pazifik und Atlantik."
-        },
-        {
-          "text": "Nummer 7",
-          "target": 1,
-          "feedback": "Die Antarktis liegt am Südpol und ist fast ganz von Eis bedeckt."
-        }
-      ],
-      "conclusion": "Mit dem Äquator und den Ozeanen als Hilfe findest du alle sieben Kontinente auf jeder Weltkarte."
     },
     "tasks": {
       "1": {
@@ -310,10 +161,7 @@
           "Ich nenne Kontinente in sinnvoller Reihenfolge."
         ]
       }
-    },
-    "figures": [
-      "kontinente"
-    ]
+    }
   },
   {
     "id": "geogym5-erde-einzigartig",
@@ -340,49 +188,6 @@
         "weil sie der größte Planet ist"
       ],
       "explanation": "Merkur ist der Sonne am nächsten, Jupiter ist am größten; beide haben kein flüssiges Wasser an der Oberfläche. Entscheidend sind der Abstand zur Sonne und die Lufthülle."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was leistet welche Lebensgrundlage?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Lufthülle",
-        "Wasser",
-        "Abstand zur Sonne"
-      ],
-      "entries": [
-        {
-          "text": "enthält Sauerstoff zum Atmen",
-          "target": 0,
-          "feedback": "Die Atmosphäre liefert den Sauerstoff."
-        },
-        {
-          "text": "schützt vor gefährlicher Strahlung aus dem All",
-          "target": 0,
-          "feedback": "Die Lufthülle wirkt wie ein Filter."
-        },
-        {
-          "text": "füllt Meere, Seen und Flüsse und ist dort flüssig",
-          "target": 1,
-          "feedback": "Flüssiges Wasser gibt es so nur auf der Erde."
-        },
-        {
-          "text": "Pflanzen, Tiere und Menschen bestehen zu großen Teilen daraus",
-          "target": 1,
-          "feedback": "Ohne Wasser kein Leben."
-        },
-        {
-          "text": "sorgt dafür, dass es weder zu heiß noch zu kalt ist",
-          "target": 2,
-          "feedback": "Die Erde liegt in der passenden Entfernung."
-        },
-        {
-          "text": "Merkur, der innerste Planet, wird auf der Tagseite glühend heiß",
-          "target": 2,
-          "feedback": "Zu nah an der Sonne ist es zu heiß."
-        }
-      ],
-      "conclusion": "Erst alle Bedingungen zusammen machen die Erde bewohnbar. Fällt eine weg, wird Leben schwierig."
     },
     "tasks": {
       "1": {
@@ -411,11 +216,7 @@
           "Ich unterscheide zwischen „möglich“ und „nachgewiesen“."
         ]
       }
-    },
-    "figures": [
-      "erde-besonders"
-    ],
-    "lab": "lebenszone"
+    }
   },
   {
     "id": "geogym5-erde-schuetzen",
@@ -442,48 +243,6 @@
         "Erdbeeren im Winter aus fernen Ländern kaufen"
       ],
       "explanation": "Wer Rad fährt, verbrennt kein Benzin. Licht in leeren Räumen verbraucht unnötig Strom, und Erdbeeren im Winter haben lange Transportwege."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Schützt oder belastet das die Lebensgrundlagen?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "schützt",
-        "belastet"
-      ],
-      "entries": [
-        {
-          "text": "Plastikflaschen in den Gelben Sack statt in die Natur werfen",
-          "target": 0,
-          "feedback": "Richtig getrennter Müll kann wiederverwertet werden."
-        },
-        {
-          "text": "Äpfel aus der Region im Herbst kaufen",
-          "target": 0,
-          "feedback": "Kurze Wege sparen Energie beim Transport."
-        },
-        {
-          "text": "eine Wiese für einen neuen Parkplatz zubetonieren",
-          "target": 1,
-          "feedback": "Versiegelter Boden nimmt kein Wasser mehr auf."
-        },
-        {
-          "text": "den Fernseher die ganze Nacht im Stand-by laufen lassen",
-          "target": 1,
-          "feedback": "Auch Stand-by verbraucht Strom."
-        },
-        {
-          "text": "mit dem Bus statt mit dem Auto zum Sportverein fahren",
-          "target": 0,
-          "feedback": "Ein Bus ersetzt viele einzelne Autofahrten."
-        },
-        {
-          "text": "Müll beim Picknick am Seeufer liegen lassen",
-          "target": 1,
-          "feedback": "Müll gelangt ins Wasser und gefährdet Tiere."
-        }
-      ],
-      "conclusion": "Kleine Entscheidungen im Alltag summieren sich, wenn viele Menschen sie treffen."
     },
     "tasks": {
       "1": {
@@ -512,10 +271,7 @@
           "Ich zeige, wie man den Erfolg messen kann."
         ]
       }
-    },
-    "figures": [
-      "umwelt-alltag"
-    ]
+    }
   },
   {
     "id": "geogym5-globus-karte",
@@ -541,49 +297,6 @@
         "wie viele Menschen in einem Land leben"
       ],
       "explanation": "Weil der Globus wie die Erde eine Kugel ist, muss er nichts verzerren. Straßen sind auf ihm aber viel zu klein, und Einwohnerzahlen zeigt erst eine thematische Karte."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Globus, Weltkarte oder beide?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Globus",
-        "Weltkarte",
-        "beide"
-      ],
-      "entries": [
-        {
-          "text": "zeigt die Größe Grönlands richtig",
-          "target": 0,
-          "feedback": "Nur der Globus verzerrt nicht."
-        },
-        {
-          "text": "passt gefaltet in den Rucksack",
-          "target": 1,
-          "feedback": "Karten sind flach und handlich."
-        },
-        {
-          "text": "zeigt alle Kontinente auf einen Blick",
-          "target": 1,
-          "feedback": "Auf dem Globus siehst du immer nur eine Hälfte der Erde."
-        },
-        {
-          "text": "zeigt den Äquator",
-          "target": 2,
-          "feedback": "Den Äquator findest du auf beiden."
-        },
-        {
-          "text": "ist ein verkleinertes Abbild der Erde",
-          "target": 2,
-          "feedback": "Beide sind stark verkleinert."
-        },
-        {
-          "text": "lässt die Antarktis viel zu groß erscheinen",
-          "target": 1,
-          "feedback": "Viele Weltkarten verzerren die Polgebiete."
-        }
-      ],
-      "conclusion": "Globus und Karte ergänzen sich: Der Globus zeigt richtig, die Karte zeigt alles auf einmal."
     },
     "tasks": {
       "1": {
@@ -612,10 +325,7 @@
           "Ich formuliere ein klares Urteil."
         ]
       }
-    },
-    "figures": [
-      "globus-karte"
-    ]
+    }
   },
   {
     "id": "geogym5-himmelsrichtungen",
@@ -641,60 +351,6 @@
         "im Osten"
       ],
       "explanation": "Die Sonne geht ungefähr im Osten auf, steht mittags im Süden und geht ungefähr im Westen unter. Mittags steht sie bei uns nie im Norden; nur im Sommer steht sie früh morgens und spät abends ein Stück im Norden."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Von München aus gesehen …",
-      "instruction": "Wähle für jeden Ort die Haupthimmelsrichtung, in der er von München aus liegt. Nutze die Deutschland- oder Bayernkarte im Atlas.",
-      "categories": [
-        "Norden",
-        "Osten",
-        "Süden",
-        "Westen"
-      ],
-      "entries": [
-        {
-          "text": "… liegt Hamburg im",
-          "target": 0,
-          "feedback": "Hamburg liegt weit im Norden Deutschlands."
-        },
-        {
-          "text": "… liegt Ingolstadt im",
-          "target": 0,
-          "feedback": "Ingolstadt liegt an der Donau, nördlich von München."
-        },
-        {
-          "text": "… liegt Passau im",
-          "target": 1,
-          "feedback": "Passau liegt an der Grenze zu Österreich, östlich von München."
-        },
-        {
-          "text": "… liegt Mühldorf am Inn im",
-          "target": 1,
-          "feedback": "Mühldorf liegt am Inn, östlich von München."
-        },
-        {
-          "text": "… liegt Garmisch-Partenkirchen im",
-          "target": 2,
-          "feedback": "Garmisch-Partenkirchen liegt in den Alpen südlich von München."
-        },
-        {
-          "text": "… liegt Bad Tölz im",
-          "target": 2,
-          "feedback": "Bad Tölz liegt an der Isar südlich von München."
-        },
-        {
-          "text": "… liegt Augsburg im",
-          "target": 3,
-          "feedback": "Augsburg liegt westlich von München."
-        },
-        {
-          "text": "… liegt Lindau am Bodensee im",
-          "target": 3,
-          "feedback": "Lindau liegt ganz im Westen Bayerns."
-        }
-      ],
-      "conclusion": "Mit einer genordeten Karte und der Windrose beschreibst du jede Lage genau. Prüfe die Lagen im Atlas."
     },
     "tasks": {
       "1": {
@@ -723,9 +379,7 @@
           "Ich beurteile die Genauigkeit."
         ]
       }
-    },
-    "figures": [],
-    "lab": "kompass"
+    }
   },
   {
     "id": "geogym5-gradnetz",
@@ -751,48 +405,6 @@
         "durch Berlin"
       ],
       "explanation": "Seit 1884 gilt international der Meridian durch die Sternwarte von Greenwich in London als Nullmeridian. Von dort zählt man nach Osten und Westen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Breite oder Länge?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "geographische Breite",
-        "geographische Länge"
-      ],
-      "entries": [
-        {
-          "text": "48° N",
-          "target": 0,
-          "feedback": "N und S stehen bei der Breite."
-        },
-        {
-          "text": "11° O",
-          "target": 1,
-          "feedback": "O und W stehen bei der Länge."
-        },
-        {
-          "text": "verläuft parallel zum Äquator",
-          "target": 0,
-          "feedback": "So verlaufen die Breitenkreise."
-        },
-        {
-          "text": "verläuft von Pol zu Pol",
-          "target": 1,
-          "feedback": "So verlaufen die Längenhalbkreise."
-        },
-        {
-          "text": "Äquator mit 0°",
-          "target": 0,
-          "feedback": "Der Äquator ist der Breitenkreis 0°."
-        },
-        {
-          "text": "Nullmeridian durch Greenwich",
-          "target": 1,
-          "feedback": "Der Nullmeridian ist der Längenhalbkreis 0°."
-        }
-      ],
-      "conclusion": "Breite sagt, wie weit nördlich oder südlich, Länge, wie weit östlich oder westlich ein Ort liegt."
     },
     "tasks": {
       "1": {
@@ -821,11 +433,7 @@
           "Ich beziehe die Angabe auf eine Notsituation."
         ]
       }
-    },
-    "figures": [
-      "gradnetz-globus"
-    ],
-    "lab": "gradnetz"
+    }
   },
   {
     "id": "geogym5-hoehen",
@@ -852,49 +460,6 @@
         "Dort fließt ein Fluss."
       ],
       "explanation": "Dicht liegende Linien bedeuten: Auf kurzer Strecke wird derselbe Höhenunterschied überwunden. Das ist ein steiler Hang."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Darstellung ist gemeint?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Höhenlinien",
-        "Höhenschichten",
-        "Schummerung"
-      ],
-      "entries": [
-        {
-          "text": "Linien verbinden alle Punkte gleicher Höhe.",
-          "target": 0,
-          "feedback": "Das ist die Definition einer Höhenlinie."
-        },
-        {
-          "text": "Je enger die Linien, desto steiler der Hang.",
-          "target": 0,
-          "feedback": "Am Abstand der Höhenlinien erkennst du die Steilheit."
-        },
-        {
-          "text": "Tiefland grün, Mittelgebirge gelb und braun, Hochgebirge weiß",
-          "target": 1,
-          "feedback": "Farbstufen für Höhen sind Höhenschichten."
-        },
-        {
-          "text": "Auf der Atlaskarte erkennst du sofort, wo das Land tief liegt.",
-          "target": 1,
-          "feedback": "Die grünen Höhenschichten zeigen das Tiefland."
-        },
-        {
-          "text": "Schatten lassen die Berge plastisch wirken.",
-          "target": 2,
-          "feedback": "Das ist die Schummerung."
-        },
-        {
-          "text": "Licht scheint gedacht von Nordwesten auf das Gelände.",
-          "target": 2,
-          "feedback": "So wird die Schummerung gezeichnet."
-        }
-      ],
-      "conclusion": "Gute Karten kombinieren die drei Darstellungen: Linien für genaue Höhen, Farben für den Überblick, Schatten für die Form."
     },
     "tasks": {
       "1": {
@@ -923,9 +488,7 @@
           "Ich begründe meine Empfehlung."
         ]
       }
-    },
-    "figures": [],
-    "lab": "hoehen"
+    }
   },
   {
     "id": "geogym5-massstab",
@@ -951,48 +514,6 @@
         "15 km"
       ],
       "explanation": "3 cm mal 50 000 = 150 000 cm = 1500 m = 1,5 km. Bei 150 m oder 15 km ist beim Umrechnen eine Null verloren gegangen oder dazugekommen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Großer oder kleiner Maßstab?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "großer Maßstab",
-        "kleiner Maßstab"
-      ],
-      "entries": [
-        {
-          "text": "Stadtplan im Maßstab 1 : 5000",
-          "target": 0,
-          "feedback": "Wenig verkleinert: großer Maßstab."
-        },
-        {
-          "text": "Wanderkarte im Maßstab 1 : 25 000",
-          "target": 0,
-          "feedback": "Eine Wanderkarte zeigt viele Einzelheiten."
-        },
-        {
-          "text": "Deutschlandkarte im Atlas im Maßstab 1 : 4 500 000",
-          "target": 1,
-          "feedback": "Stark verkleinert: kleiner Maßstab."
-        },
-        {
-          "text": "Weltkarte im Maßstab 1 : 90 000 000",
-          "target": 1,
-          "feedback": "Die ganze Erde passt nur stark verkleinert auf eine Seite."
-        },
-        {
-          "text": "zeigt einzelne Häuser und Gartenwege",
-          "target": 0,
-          "feedback": "Solche Einzelheiten zeigt nur ein großer Maßstab."
-        },
-        {
-          "text": "zeigt ganze Kontinente auf einer Seite",
-          "target": 1,
-          "feedback": "Ein großer Raum braucht einen kleinen Maßstab."
-        }
-      ],
-      "conclusion": "Merke: Je kleiner die Maßstabszahl, desto größer der Maßstab und desto mehr Einzelheiten."
     },
     "tasks": {
       "1": {
@@ -1021,9 +542,7 @@
           "Ich nenne einen Grund für eine längere wirkliche Strecke."
         ]
       }
-    },
-    "figures": [],
-    "lab": "massstab"
+    }
   },
   {
     "id": "geogym5-geomedien",
@@ -1050,48 +569,6 @@
         "mit der Uhrzeit auf dem Display"
       ],
       "explanation": "Satelliten wie die von GPS oder Galileo senden Signale. Aus mehreren Signalen berechnet das Smartphone seine Position. Ein Kompass zeigt nur die Richtung."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Stärke oder Grenze digitaler Karten?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Stärke",
-        "Grenze"
-      ],
-      "entries": [
-        {
-          "text": "Du kannst vom Stadtplan bis zur Weltkarte zoomen.",
-          "target": 0,
-          "feedback": "Digitale Karten wechseln die Maßstabsebene in Sekunden."
-        },
-        {
-          "text": "Ohne Akku zeigt das Smartphone nichts an.",
-          "target": 1,
-          "feedback": "Papierkarten brauchen keinen Strom."
-        },
-        {
-          "text": "Die App berechnet dir eine Route mit Ankunftszeit.",
-          "target": 0,
-          "feedback": "Das spart Planungszeit."
-        },
-        {
-          "text": "Im tiefen Tal oder im Wald fehlt manchmal der Empfang.",
-          "target": 1,
-          "feedback": "Dann ist die Position ungenau oder fehlt."
-        },
-        {
-          "text": "Du kannst ein Luftbild über die Karte legen.",
-          "target": 0,
-          "feedback": "Ebenen lassen sich ein- und ausblenden."
-        },
-        {
-          "text": "Wer den Standort teilt, verrät, wo er sich aufhält.",
-          "target": 1,
-          "feedback": "Standortdaten sind persönliche Daten."
-        }
-      ],
-      "conclusion": "Digitale und gedruckte Karten ergänzen sich. Wer beide lesen kann, ist am besten orientiert."
     },
     "tasks": {
       "1": {
@@ -1120,9 +597,6 @@
           "Ich denke an Natur und an Daten."
         ]
       }
-    },
-    "figures": [
-      "geomedien"
-    ]
+    }
   }
 ]

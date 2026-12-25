@@ -28,58 +28,6 @@
       ],
       "explanation": "Deutschland besteht aus 16 Bundesländern. Sieben ist die Zahl der Regierungsbezirke in Bayern."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Regierungssitze den Bezirken zuordnen",
-      "instruction": "Wähle zu jeder Stadt den Regierungsbezirk, dessen Regierungssitz sie ist. Die Bayernkarte in der Lektion hilft dir.",
-      "categories": [
-        "Oberbayern",
-        "Niederbayern",
-        "Oberpfalz",
-        "Oberfranken",
-        "Mittelfranken",
-        "Unterfranken",
-        "Schwaben"
-      ],
-      "entries": [
-        {
-          "text": "München",
-          "target": 0,
-          "feedback": "München ist Landeshauptstadt und Sitz der Regierung von Oberbayern."
-        },
-        {
-          "text": "Landshut",
-          "target": 1,
-          "feedback": "Landshut ist Sitz der Regierung von Niederbayern."
-        },
-        {
-          "text": "Regensburg",
-          "target": 2,
-          "feedback": "Regensburg ist Sitz der Regierung der Oberpfalz."
-        },
-        {
-          "text": "Bayreuth",
-          "target": 3,
-          "feedback": "Bayreuth ist Sitz der Regierung von Oberfranken."
-        },
-        {
-          "text": "Ansbach",
-          "target": 4,
-          "feedback": "Ansbach ist Sitz der Regierung von Mittelfranken, nicht Nürnberg."
-        },
-        {
-          "text": "Würzburg",
-          "target": 5,
-          "feedback": "Würzburg ist Sitz der Regierung von Unterfranken."
-        },
-        {
-          "text": "Augsburg",
-          "target": 6,
-          "feedback": "Augsburg ist Sitz der Regierung von Schwaben."
-        }
-      ],
-      "conclusion": "Die Karte zeigt die sieben Regierungssitze. Merke dir besonders Ansbach: Die größte Stadt Mittelfrankens, Nürnberg, ist nicht Regierungssitz."
-    },
     "tasks": {
       "1": {
         "prompt": "Beschreibe die politische Gliederung von deiner Gemeinde bis zum Bund.",
@@ -107,11 +55,7 @@
           "Ich unterscheide Größe und Verwaltungsfunktion."
         ]
       }
-    },
-    "figures": [
-      "deutschland",
-      "bayern-bezirke"
-    ]
+    }
   },
   {
     "id": "geogym5-verdichtungsraeume",
@@ -140,52 +84,6 @@
       ],
       "explanation": "Im Rhein-Ruhr-Gebiet liegen viele große Städte wie Köln, Düsseldorf, Essen und Dortmund dicht beieinander. In keinem anderen Verdichtungsraum Deutschlands leben so viele Menschen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Verdichtungsräume auf der Karte",
-      "instruction": "Schau dir die Deutschlandkarte mit den Nummern an. Wähle zu jeder Nummer den Verdichtungsraum.",
-      "categories": [
-        "Rhein-Ruhr",
-        "Berlin",
-        "Hamburg",
-        "Rhein-Main",
-        "München",
-        "Nürnberg-Fürth-Erlangen"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1",
-          "target": 0,
-          "feedback": "Rhein-Ruhr liegt im Westen Deutschlands in Nordrhein-Westfalen."
-        },
-        {
-          "text": "Nummer 2",
-          "target": 1,
-          "feedback": "Berlin liegt im Osten Deutschlands."
-        },
-        {
-          "text": "Nummer 3",
-          "target": 2,
-          "feedback": "Hamburg liegt im Norden an der Elbe."
-        },
-        {
-          "text": "Nummer 4",
-          "target": 3,
-          "feedback": "Rhein-Main um Frankfurt liegt in Hessen."
-        },
-        {
-          "text": "Nummer 5",
-          "target": 4,
-          "feedback": "München liegt im Süden Bayerns."
-        },
-        {
-          "text": "Nummer 6",
-          "target": 5,
-          "feedback": "Nürnberg-Fürth-Erlangen liegt in Mittelfranken."
-        }
-      ],
-      "conclusion": "Die großen Verdichtungsräume liegen über ganz Deutschland verteilt, oft an großen Flüssen und Verkehrswegen."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre, was ein Verdichtungsraum ist, und nenne je zwei Beispiele aus Deutschland und aus Bayern.",
@@ -213,10 +111,7 @@
           "Ich komme zu einem abwägenden Fazit."
         ]
       }
-    },
-    "figures": [
-      "verdichtungsraeume"
-    ]
+    }
   },
   {
     "id": "geogym5-stadtentwicklung",
@@ -242,40 +137,6 @@
         "Weil es an Flüssen nie Hochwasser gab."
       ],
       "explanation": "An einer Furt oder Brücke mussten alle Händler den Fluss überqueren. Dort entstanden Märkte, Zölle und schließlich Städte."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Wie eine Stadt wächst",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Eine Siedlung entsteht an einer Brücke über den Fluss.",
-          "target": 0,
-          "feedback": "Der Flussübergang zieht Händler an."
-        },
-        {
-          "text": "Die Stadt erhält Marktrecht und baut eine Stadtmauer.",
-          "target": 1,
-          "feedback": "Im Mittelalter schützt die Mauer Markt und Bewohner."
-        },
-        {
-          "text": "Mit der Industrialisierung entstehen Bahnhof und Fabriken; die Mauer wird abgerissen.",
-          "target": 2,
-          "feedback": "Im 19. Jahrhundert wächst die Stadt schnell."
-        },
-        {
-          "text": "Große Wohnsiedlungen entstehen am Stadtrand.",
-          "target": 3,
-          "feedback": "Im 20. Jahrhundert wächst die Stadt nach außen."
-        },
-        {
-          "text": "Viele Familien und Betriebe ziehen ins Umland.",
-          "target": 4,
-          "feedback": "Die Stadt wächst über ihre Grenzen hinaus."
-        }
-      ],
-      "conclusion": "Am Stadtplan liest du die Wachstumsringe ab: innen die Altstadt, außen die jüngsten Viertel."
     },
     "tasks": {
       "1": {
@@ -304,10 +165,7 @@
           "Ich nenne spätere Wachstumsphasen."
         ]
       }
-    },
-    "figures": [
-      "stadtwachstum"
-    ]
+    }
   },
   {
     "id": "geogym5-stadtgliederung",
@@ -333,60 +191,6 @@
         "weil dort keine Busse fahren"
       ],
       "explanation": "In der City sind Mieten und Bodenpreise am höchsten. Geschäfte und Büros können sie bezahlen, für Wohnungen wird der Platz knapp und teuer."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welches Viertel ist gemeint?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Innenstadt",
-        "Wohngebiet",
-        "Gewerbe- und Industriegebiet",
-        "Erholungsfläche"
-      ],
-      "entries": [
-        {
-          "text": "Fußgängerzone mit Kaufhäusern und Fachgeschäften",
-          "target": 0,
-          "feedback": "Einkaufen ist eine Hauptfunktion der Innenstadt."
-        },
-        {
-          "text": "Rathaus, Banken und Museen",
-          "target": 0,
-          "feedback": "Verwaltung und Kultur liegen oft im Zentrum."
-        },
-        {
-          "text": "Mehrfamilienhäuser mit Spielplatz und Bäcker um die Ecke",
-          "target": 1,
-          "feedback": "Hier wohnen viele Menschen."
-        },
-        {
-          "text": "Reihenhaussiedlung am Stadtrand",
-          "target": 1,
-          "feedback": "Auch das ist ein Wohngebiet."
-        },
-        {
-          "text": "große Lagerhallen direkt an der Autobahnausfahrt",
-          "target": 2,
-          "feedback": "Gewerbe braucht Platz und gute Verkehrsanbindung."
-        },
-        {
-          "text": "Fabrik mit Gleisanschluss",
-          "target": 2,
-          "feedback": "Industrie liegt oft an Bahnlinien."
-        },
-        {
-          "text": "Stadtpark mit Liegewiese und Teich",
-          "target": 3,
-          "feedback": "Parks dienen der Erholung."
-        },
-        {
-          "text": "Sportplatz und Freibad",
-          "target": 3,
-          "feedback": "Auch Sportanlagen gehören zur Erholung."
-        }
-      ],
-      "conclusion": "Jedes Viertel erfüllt eine Aufgabe. Zusammen ergeben sie die Stadt."
     },
     "tasks": {
       "1": {
@@ -415,10 +219,7 @@
           "Ich nenne einen Nachteil oder eine Ergänzung."
         ]
       }
-    },
-    "figures": [
-      "stadtmodell"
-    ]
+    }
   },
   {
     "id": "geogym5-suburbanisierung",
@@ -445,48 +246,6 @@
         "Eine Altstadt wird abgerissen und neu gebaut."
       ],
       "explanation": "„Suburbia“ ist das Umland einer Stadt. Bei der Suburbanisierung wächst dieses Umland, weil Menschen und Betriebe aus der Stadt dorthin ziehen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Grund oder Folge der Suburbanisierung?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Grund für den Umzug",
-        "Folge"
-      ],
-      "entries": [
-        {
-          "text": "Im Umland ist Bauland günstiger als in der Stadt.",
-          "target": 0,
-          "feedback": "Günstiges Bauland lockt Familien."
-        },
-        {
-          "text": "Die Familie wünscht sich ein Haus mit Garten.",
-          "target": 0,
-          "feedback": "Platz und Grün sind häufige Gründe."
-        },
-        {
-          "text": "Mit der S-Bahn ist man schnell an der Arbeit in der Stadt.",
-          "target": 0,
-          "feedback": "Gute Verkehrsanbindung macht das Umland attraktiv."
-        },
-        {
-          "text": "Felder werden zu Neubaugebieten, Böden werden versiegelt.",
-          "target": 1,
-          "feedback": "Der Flächenverbrauch ist eine Folge."
-        },
-        {
-          "text": "Morgens stauen sich die Autos auf dem Weg in die Stadt.",
-          "target": 1,
-          "feedback": "Mehr Pendler bedeuten mehr Verkehr."
-        },
-        {
-          "text": "Die Umlandgemeinde muss einen neuen Kindergarten bauen.",
-          "target": 1,
-          "feedback": "Wachsende Gemeinden brauchen mehr Einrichtungen."
-        }
-      ],
-      "conclusion": "Was für eine Familie ein guter Grund ist, kann für die Region als Ganzes Probleme bringen."
     },
     "tasks": {
       "1": {
@@ -515,10 +274,7 @@
           "Ich komme zu einem begründeten Vorschlag."
         ]
       }
-    },
-    "figures": [
-      "suburbanisierung"
-    ]
+    }
   },
   {
     "id": "geogym5-stadt-umland",
@@ -545,48 +301,6 @@
         "Sie ist älter als die Dörfer im Umland."
       ],
       "explanation": "Der Überschuss versorgt das Umland mit: Krankenhaus, Gymnasium und Arbeitsplätze werden auch von Menschen aus den Dörfern genutzt."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Was bietet wer?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Die Stadt bietet dem Umland",
-        "Das Umland bietet der Stadt"
-      ],
-      "entries": [
-        {
-          "text": "Arbeitsplätze in Büros, Fabriken und Geschäften",
-          "target": 0,
-          "feedback": "Viele Pendler fahren dafür in die Stadt."
-        },
-        {
-          "text": "Krankenhaus mit Fachabteilungen",
-          "target": 0,
-          "feedback": "Spezialisierte Medizin gibt es meist nur in Städten."
-        },
-        {
-          "text": "Gymnasium und Berufsschule",
-          "target": 0,
-          "feedback": "Weiterführende Schulen liegen oft in der Stadt."
-        },
-        {
-          "text": "Wälder und Seen zur Erholung am Wochenende",
-          "target": 1,
-          "feedback": "Stadtbewohner erholen sich im Umland."
-        },
-        {
-          "text": "Trinkwasser aus Brunnen im Umland",
-          "target": 1,
-          "feedback": "Viele Städte beziehen ihr Wasser aus dem Umland."
-        },
-        {
-          "text": "Milch, Gemüse und Getreide von den Höfen",
-          "target": 1,
-          "feedback": "Landwirtschaft versorgt die Stadt."
-        }
-      ],
-      "conclusion": "Stadt und Umland sind aufeinander angewiesen. Pendler-, Versorgungs- und Freizeitströme verbinden sie."
     },
     "tasks": {
       "1": {
@@ -615,9 +329,7 @@
           "Ich beziehe mich auf Pendlerströme."
         ]
       }
-    },
-    "figures": [],
-    "lab": "pendler"
+    }
   },
   {
     "id": "geogym5-stadtplan",
@@ -644,48 +356,6 @@
         "Er zeigt die Haltestellen in falscher Reihenfolge."
       ],
       "explanation": "Der Netzplan zeigt Reihenfolge und Umstiege richtig, aber die Abstände stimmen nicht. Für Entfernungen brauchst du den Stadtplan."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Stadtplan oder Netzplan von Bus und Bahn?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Stadtplan",
-        "Netzplan"
-      ],
-      "entries": [
-        {
-          "text": "maßstabsgetreu, mit Maßstabsleiste",
-          "target": 0,
-          "feedback": "Nur der Stadtplan ist maßstabsgetreu."
-        },
-        {
-          "text": "Straßenverzeichnis mit Planquadraten",
-          "target": 0,
-          "feedback": "Damit findest du jede Straße."
-        },
-        {
-          "text": "zeigt jedes Gebäude und jeden Park",
-          "target": 0,
-          "feedback": "Der Stadtplan zeigt viele Einzelheiten."
-        },
-        {
-          "text": "Linien sind begradigt, Abstände stimmen nicht",
-          "target": 1,
-          "feedback": "Der Netzplan vereinfacht stark."
-        },
-        {
-          "text": "Farben stehen für einzelne Linien",
-          "target": 1,
-          "feedback": "So erkennst du die Linien im Netzplan."
-        },
-        {
-          "text": "zeigt, wo du umsteigen kannst",
-          "target": 1,
-          "feedback": "Umsteigehaltestellen sind besonders markiert."
-        }
-      ],
-      "conclusion": "Für den Weg mit Bus und Bahn hilft der Netzplan, für Entfernungen und Fußwege der Stadtplan."
     },
     "tasks": {
       "1": {
@@ -714,9 +384,7 @@
           "Ich begründe, warum beide nötig sind."
         ]
       }
-    },
-    "figures": [],
-    "lab": "planquadrat"
+    }
   },
   {
     "id": "geogym5-kartierung",
@@ -742,40 +410,6 @@
         "weil man das Erdgeschoss nicht sehen kann"
       ],
       "explanation": "Unten liegen oft Läden, Cafés oder Praxen, oben Wohnungen oder Büros. Wer nur eine Nutzung je Haus einträgt, verliert diese Information."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Eine Kartierung durchführen",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Eine Leitfrage formulieren",
-          "target": 0,
-          "feedback": "Sie legt fest, was kartiert wird."
-        },
-        {
-          "text": "Grundkarte und Farblegende vorbereiten",
-          "target": 1,
-          "feedback": "Ohne Legende sind die Farben nicht vergleichbar."
-        },
-        {
-          "text": "Die Straße abgehen und jedes Geschoss eintragen",
-          "target": 2,
-          "feedback": "Vor Ort wird beobachtet und notiert."
-        },
-        {
-          "text": "Die Karte sauber zeichnen und die Nutzungen auszählen",
-          "target": 3,
-          "feedback": "Aus der Skizze wird eine Karte mit Diagramm."
-        },
-        {
-          "text": "Die Leitfrage mit den Ergebnissen beantworten",
-          "target": 4,
-          "feedback": "Die Auswertung schließt die Kartierung ab."
-        }
-      ],
-      "conclusion": "Eine Kartierung ist eine Erkundung mit Karte: Leitfrage, Beobachtung, Auswertung."
     },
     "tasks": {
       "1": {
@@ -804,9 +438,7 @@
           "Ich deute den Leerstand."
         ]
       }
-    },
-    "figures": [],
-    "lab": "kartierung"
+    }
   },
   {
     "id": "geogym5-nachhaltige-stadt",
@@ -835,49 +467,6 @@
       ],
       "explanation": "Pflanzen verdunsten Wasser und spenden Schatten, dadurch wird es kühler. Ihre Wurzeln und der Boden speichern Regen, sodass Kanäle bei Starkregen weniger überlaufen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Woran setzt die Maßnahme an?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Verkehr",
-        "Grün und Klima",
-        "Wohnen und Zusammenleben"
-      ],
-      "entries": [
-        {
-          "text": "Ein geschützter Radweg ersetzt eine Autospur.",
-          "target": 0,
-          "feedback": "Mehr Platz fürs Rad macht den Verkehr umweltfreundlicher."
-        },
-        {
-          "text": "Busse fahren alle zehn Minuten in die Innenstadt.",
-          "target": 0,
-          "feedback": "Ein dichter Takt lockt Fahrgäste an."
-        },
-        {
-          "text": "Auf dem Parkhausdach wachsen Gräser und Kräuter.",
-          "target": 1,
-          "feedback": "Dachbegrünung kühlt und speichert Regen."
-        },
-        {
-          "text": "Eine Straße bekommt eine Reihe schattiger Bäume.",
-          "target": 1,
-          "feedback": "Bäume senken die Temperatur an heißen Tagen."
-        },
-        {
-          "text": "Auf einem alten Fabrikgelände entstehen Wohnungen und eine Schule.",
-          "target": 2,
-          "feedback": "Brachflächen zu nutzen spart Felder am Stadtrand."
-        },
-        {
-          "text": "Ein Platz mit Bänken und Spielgeräten wird zum Treffpunkt.",
-          "target": 2,
-          "feedback": "Treffpunkte stärken das Zusammenleben."
-        }
-      ],
-      "conclusion": "Nachhaltiger Stadtumbau verbindet Verkehr, Klima und Zusammenleben. Gute Ideen nützen oft allen drei."
-    },
     "tasks": {
       "1": {
         "prompt": "Nenne drei Maßnahmen, die eine Stadt nachhaltiger machen, und erkläre bei jeder, wie sie die Lebensqualität verbessert.",
@@ -905,9 +494,6 @@
           "Ich berücksichtige Gegenstimmen."
         ]
       }
-    },
-    "figures": [
-      "strasse-umbau"
-    ]
+    }
   }
 ]

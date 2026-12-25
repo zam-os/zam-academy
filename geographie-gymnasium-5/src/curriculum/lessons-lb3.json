@@ -25,40 +25,6 @@
       ],
       "explanation": "Hinter der Küste ist das Land flach und liegt meist unter 200 m. Mittelgebirgsland und Alpenvorland liegen weiter im Süden."
     },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Großlandschaften von Norden nach Süden",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Küsten von Nordsee und Ostsee",
-          "target": 0,
-          "feedback": "Ganz im Norden liegt die Küste."
-        },
-        {
-          "text": "Norddeutsches Tiefland",
-          "target": 1,
-          "feedback": "Flach und meist unter 200 m hoch."
-        },
-        {
-          "text": "Mittelgebirgsland",
-          "target": 2,
-          "feedback": "Bewaldete Höhenzüge wie Harz, Rhön oder Bayerischer Wald."
-        },
-        {
-          "text": "Alpenvorland",
-          "target": 3,
-          "feedback": "Hügelland mit Seen südlich der Donau."
-        },
-        {
-          "text": "Alpen",
-          "target": 4,
-          "feedback": "Das Hochgebirge ganz im Süden mit der Zugspitze."
-        }
-      ],
-      "conclusion": "Deutschland steigt von Norden nach Süden an. Darum fließen die meisten großen Flüsse nach Norden."
-    },
     "tasks": {
       "1": {
         "prompt": "Beschreibe die Großlandschaften Deutschlands von Norden nach Süden mit je einem Merkmal.",
@@ -86,11 +52,7 @@
           "Ich erkläre die Sonderrolle der Donau."
         ]
       }
-    },
-    "figures": [
-      "deutschland",
-      "landschaften-profil"
-    ]
+    }
   },
   {
     "id": "geogym5-bayern-naturraum",
@@ -119,60 +81,6 @@
       ],
       "explanation": "Der Main mündet bei Mainz in den Rhein, der in die Nordsee fließt. Die Donau fließt nach Osten bis ins Schwarze Meer. Zwischen beiden Flusssystemen liegt die Europäische Hauptwasserscheide."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Zu welchem Naturraum gehört das?",
-      "instruction": "Ordne jeden Ort seinem Naturraum zu. Die Bayernkarte in der Lektion und der Atlas helfen dir.",
-      "categories": [
-        "Alpen",
-        "Alpenvorland",
-        "Ostbayerisches Mittelgebirge",
-        "Schichtstufenland"
-      ],
-      "entries": [
-        {
-          "text": "Zugspitze",
-          "target": 0,
-          "feedback": "Der höchste Berg Deutschlands liegt in den Alpen."
-        },
-        {
-          "text": "Watzmann bei Berchtesgaden",
-          "target": 0,
-          "feedback": "Der Watzmann gehört zu den Berchtesgadener Alpen."
-        },
-        {
-          "text": "Chiemsee",
-          "target": 1,
-          "feedback": "Der Chiemsee liegt im Alpenvorland."
-        },
-        {
-          "text": "Münchner Schotterebene",
-          "target": 1,
-          "feedback": "Die Schotterebene haben Schmelzwasser der Eiszeit im Alpenvorland aufgeschüttet."
-        },
-        {
-          "text": "Großer Arber",
-          "target": 2,
-          "feedback": "Der Große Arber ist der höchste Berg des Bayerischen Waldes."
-        },
-        {
-          "text": "Fichtelgebirge",
-          "target": 2,
-          "feedback": "Das Fichtelgebirge liegt im Nordosten Bayerns."
-        },
-        {
-          "text": "Fränkische Alb",
-          "target": 3,
-          "feedback": "Die Fränkische Alb ist eine Stufe des Schichtstufenlands."
-        },
-        {
-          "text": "Mainfränkische Platten bei Würzburg",
-          "target": 3,
-          "feedback": "Die Platten am Main gehören zum Schichtstufenland."
-        }
-      ],
-      "conclusion": "Mit Atlas und Bayernkarte findest du jeden dieser Orte. Achte auf die Höhenschichten."
-    },
     "tasks": {
       "1": {
         "prompt": "Gliedere Bayern in seine Naturräume und nenne zu jedem ein Beispiel.",
@@ -200,10 +108,7 @@
           "Ich erkläre die Hauptwasserscheide."
         ]
       }
-    },
-    "figures": [
-      "bayern-naturraum"
-    ]
+    }
   },
   {
     "id": "geogym5-profil",
@@ -229,40 +134,6 @@
         "weil die Höhenlinien sonst falsch wären"
       ],
       "explanation": "Ein Profil durch Deutschland ist Hunderte Kilometer lang, aber nur wenige Kilometer hoch. Ohne Überhöhung wäre es fast ein gerader Strich."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ein Profil zeichnen",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Auf der Karte eine Profillinie von A nach B einzeichnen",
-          "target": 0,
-          "feedback": "Zuerst wird die Schnittlinie festgelegt."
-        },
-        {
-          "text": "Einen Papierstreifen anlegen und markieren, wo die Linie Höhenlinien kreuzt",
-          "target": 1,
-          "feedback": "Der Streifen speichert Abstände und Höhen."
-        },
-        {
-          "text": "Ein Achsenkreuz mit Strecke und Höhe zeichnen",
-          "target": 2,
-          "feedback": "Die Höhenachse ist überhöht."
-        },
-        {
-          "text": "Die markierten Punkte in der richtigen Höhe übertragen",
-          "target": 3,
-          "feedback": "Jede Markierung bekommt ihre Höhe."
-        },
-        {
-          "text": "Die Punkte verbinden und das Profil beschriften",
-          "target": 4,
-          "feedback": "Zum Schluss: Namen, Himmelsrichtungen, Überhöhung."
-        }
-      ],
-      "conclusion": "Ein Profil verbindet Karte und Wirklichkeit: Es zeigt dir das Gelände von der Seite."
     },
     "tasks": {
       "1": {
@@ -291,10 +162,7 @@
           "Ich begründe die Überhöhung."
         ]
       }
-    },
-    "figures": [
-      "kartenskizze"
-    ]
+    }
   },
   {
     "id": "geogym5-kraefte",
@@ -321,48 +189,6 @@
         "Eine Erdplatte schiebt sich unter eine andere."
       ],
       "explanation": "Exogene Kräfte wirken von außen, etwa durch Wasser, Eis oder Wind. Vulkanausbrüche und Plattenbewegungen kommen aus dem Erdinneren und sind endogen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Endogen oder exogen?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "endogen (von innen)",
-        "exogen (von außen)"
-      ],
-      "entries": [
-        {
-          "text": "Gesteinsschichten werden zu einem Gebirge gefaltet.",
-          "target": 0,
-          "feedback": "Gebirgsbildung ist eine Folge der Plattenbewegung."
-        },
-        {
-          "text": "Bei einem Erdbeben bebt der Boden.",
-          "target": 0,
-          "feedback": "Erdbeben entstehen durch Spannungen in der Erdkruste."
-        },
-        {
-          "text": "Lava tritt aus einem Vulkan aus.",
-          "target": 0,
-          "feedback": "Das geschmolzene Gestein kommt aus der Tiefe."
-        },
-        {
-          "text": "Frost sprengt Felsbrocken von einer Wand.",
-          "target": 1,
-          "feedback": "Frostsprengung ist Verwitterung von außen."
-        },
-        {
-          "text": "Ein Gletscher schleift ein breites Tal aus.",
-          "target": 1,
-          "feedback": "Eis trägt von außen ab."
-        },
-        {
-          "text": "Wind weht feinen Staub über weite Strecken.",
-          "target": 1,
-          "feedback": "Wind transportiert und lagert ab."
-        }
-      ],
-      "conclusion": "Die Formen der Erde sind immer ein Zwischenstand im Wettstreit von Aufbau und Abtragung."
     },
     "tasks": {
       "1": {
@@ -391,10 +217,7 @@
           "Ich erkläre das Gleichgewicht beider."
         ]
       }
-    },
-    "figures": [
-      "kraefte"
-    ]
+    }
   },
   {
     "id": "geogym5-gesteine",
@@ -421,49 +244,6 @@
         "Basalt"
       ],
       "explanation": "Essig reagiert mit Kalk, dabei entsteht ein Gas, das sprudelt. Granit und Basalt enthalten kaum Kalk und zeigen keine Reaktion."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Gesteinsgruppe?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Erstarrungsgestein",
-        "Ablagerungsgestein",
-        "Umwandlungsgestein"
-      ],
-      "entries": [
-        {
-          "text": "Granit aus dem Bayerischen Wald",
-          "target": 0,
-          "feedback": "Granit ist tief in der Erde aus Schmelze erstarrt."
-        },
-        {
-          "text": "Basalt aus erkalteter Lava",
-          "target": 0,
-          "feedback": "Lava ist Gesteinsschmelze, die an der Oberfläche erstarrt."
-        },
-        {
-          "text": "Kalkstein der Fränkischen Alb mit Ammoniten",
-          "target": 1,
-          "feedback": "Er entstand aus Kalkschlamm am Meeresgrund."
-        },
-        {
-          "text": "Sandstein aus verfestigten Sandkörnern",
-          "target": 1,
-          "feedback": "Sandkörner wurden abgelagert und verkittet."
-        },
-        {
-          "text": "Gneis, in der Tiefe unter Druck umgeformt",
-          "target": 2,
-          "feedback": "Druck und Hitze haben das Gestein umgewandelt."
-        },
-        {
-          "text": "Marmor, aus Kalkstein durch Hitze entstanden",
-          "target": 2,
-          "feedback": "Marmor ist umgewandelter Kalkstein."
-        }
-      ],
-      "conclusion": "Wer weiß, wie ein Gestein entstanden ist, kann daraus die Geschichte der Landschaft lesen."
     },
     "tasks": {
       "1": {
@@ -492,10 +272,7 @@
           "Ich schließe auf ein früheres Meer."
         ]
       }
-    },
-    "figures": [
-      "gesteine"
-    ]
+    }
   },
   {
     "id": "geogym5-alpen",
@@ -524,40 +301,6 @@
       ],
       "explanation": "Die Schichten lagerten sich am Grund eines Meeres ab. Erst später wurden sie gefaltet und um Tausende Meter gehoben."
     },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Wie die Alpen entstanden",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Am Grund eines Meeres lagern sich Kalk, Sand und Ton ab.",
-          "target": 0,
-          "feedback": "Am Anfang steht ein Meer."
-        },
-        {
-          "text": "Die Afrikanische Platte bewegt sich auf die Europäische zu.",
-          "target": 1,
-          "feedback": "Die Plattenbewegung ist die Ursache."
-        },
-        {
-          "text": "Die Gesteinsschichten werden gefaltet, übereinandergeschoben und gehoben.",
-          "target": 2,
-          "feedback": "So entsteht das Faltengebirge."
-        },
-        {
-          "text": "In den Eiszeiten schleifen Gletscher Trogtäler und Kare aus.",
-          "target": 3,
-          "feedback": "Gletscher überformen das Gebirge."
-        },
-        {
-          "text": "Frost, Wasser und Lawinen tragen die Gipfel weiter ab.",
-          "target": 4,
-          "feedback": "Die Abtragung geht bis heute weiter."
-        }
-      ],
-      "conclusion": "Endogene Kräfte haben die Alpen aufgebaut, exogene Kräfte formen sie bis heute."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre die Entstehung der Alpen in drei Schritten.",
@@ -585,10 +328,7 @@
           "Ich nenne beide als exogene Kräfte."
         ]
       }
-    },
-    "figures": [
-      "alpen-entstehung"
-    ]
+    }
   },
   {
     "id": "geogym5-alpenvorland",
@@ -615,35 +355,6 @@
         "Menschen stauten Flüsse zu Seen auf."
       ],
       "explanation": "Die Gletscherzungen schürften tiefe Becken aus. Als das Eis abschmolz, blieben dort Seen zurück. Vulkane gab es im Alpenvorland nicht."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Die glaziale Serie von den Alpen nach Norden",
-      "instruction": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge: den ersten nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Alpen: Hier bildeten sich die Gletscher.",
-          "target": 0,
-          "feedback": "Aus den Alpentälern floss das Eis heraus."
-        },
-        {
-          "text": "Zungenbecken: vom Eis ausgeschürft, heute oft ein See",
-          "target": 1,
-          "feedback": "Wo die Gletscherzunge lag, entstand ein Becken."
-        },
-        {
-          "text": "Endmoräne: Hügelkette aus Schutt am Rand des Eises",
-          "target": 2,
-          "feedback": "Hier endete der Gletscher."
-        },
-        {
-          "text": "Schotterebene: ebene Fläche aus Kies der Schmelzwasser",
-          "target": 3,
-          "feedback": "Vor der Endmoräne schütteten Schmelzwasser Kies auf."
-        }
-      ],
-      "conclusion": "Von Süden nach Norden folgt immer dieselbe Abfolge. Sie verrät, wie weit das Eis reichte."
     },
     "tasks": {
       "1": {
@@ -672,10 +383,7 @@
           "Ich erkläre den Zusammenhang mit dem Grundwasser."
         ]
       }
-    },
-    "figures": [
-      "glaziale-serie"
-    ]
+    }
   },
   {
     "id": "geogym5-alpen-nutzung",
@@ -702,49 +410,6 @@
         "mit dem Auto bis zur Almhütte fahren"
       ],
       "explanation": "Sanfter Tourismus nutzt die Landschaft, ohne sie zu zerstören: wenig Verkehr, keine neuen Eingriffe und Rücksicht auf Tiere und Pflanzen."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Nutzen, Belastung oder Schutz?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Nutzen für Menschen",
-        "Belastung der Natur",
-        "Schutzmaßnahme"
-      ],
-      "entries": [
-        {
-          "text": "Bergbahnen und Hotels schaffen Arbeitsplätze im Tal.",
-          "target": 0,
-          "feedback": "Tourismus ist eine wichtige Einnahmequelle."
-        },
-        {
-          "text": "Ein Wasserkraftwerk erzeugt Strom aus dem Gefälle.",
-          "target": 0,
-          "feedback": "Wasser und Gefälle sind Naturpotenzial."
-        },
-        {
-          "text": "Für eine Skipiste wird ein Bergwald gerodet.",
-          "target": 1,
-          "feedback": "Ohne Wald fließt Regen schneller ab, und es drohen Erosion und Lawinen."
-        },
-        {
-          "text": "Lange Autoschlangen verstopfen am Wochenende die Täler.",
-          "target": 1,
-          "feedback": "Lärm und Abgase belasten Menschen und Natur."
-        },
-        {
-          "text": "Im Nationalpark Berchtesgaden darf sich die Natur frei entwickeln.",
-          "target": 2,
-          "feedback": "Schutzgebiete bewahren Lebensräume."
-        },
-        {
-          "text": "Wanderwege werden markiert und Ruhezonen für Wildtiere ausgewiesen.",
-          "target": 2,
-          "feedback": "So wird die Erholung gelenkt."
-        }
-      ],
-      "conclusion": "Nutzung und Schutz schließen sich nicht aus, wenn Menschen Regeln vereinbaren und einhalten."
     },
     "tasks": {
       "1": {
@@ -773,10 +438,7 @@
           "Ich schreibe aus der gewählten Sicht."
         ]
       }
-    },
-    "figures": [
-      "alpen-kueste"
-    ]
+    }
   },
   {
     "id": "geogym5-naturgefahren",
@@ -805,49 +467,6 @@
       ],
       "explanation": "Der Schutzwald hält den Schnee fest, sodass sich große Schneebretter schwerer lösen. Deiche schützen vor Wasser, nicht vor Lawinen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Welche Naturgefahr ist gemeint?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Lawine",
-        "Hochwasser",
-        "Sturmflut"
-      ],
-      "entries": [
-        {
-          "text": "Große Schneemassen rutschen einen steilen Hang hinab.",
-          "target": 0,
-          "feedback": "Das ist eine Lawine."
-        },
-        {
-          "text": "Stahlgitter am Hang stützen die Schneedecke.",
-          "target": 0,
-          "feedback": "Lawinenverbauungen verhindern, dass sich Schnee löst."
-        },
-        {
-          "text": "Nach tagelangem Regen tritt die Donau über die Ufer.",
-          "target": 1,
-          "feedback": "Das ist ein Hochwasser."
-        },
-        {
-          "text": "Ein Rückhaltebecken fängt Wasser auf und gibt es langsam ab.",
-          "target": 1,
-          "feedback": "Rückhaltebecken mindern Hochwasser."
-        },
-        {
-          "text": "Ein Orkan drückt das Wasser der Nordsee gegen die Küste.",
-          "target": 2,
-          "feedback": "Das ist eine Sturmflut."
-        },
-        {
-          "text": "Hohe Deiche schützen das flache Land hinter der Küste.",
-          "target": 2,
-          "feedback": "Deiche sind der wichtigste Schutz gegen Sturmfluten."
-        }
-      ],
-      "conclusion": "Zu jeder Gefahr gehören passende Schutzmaßnahmen. Am besten wirken sie, wenn Natur und Technik zusammenarbeiten."
-    },
     "tasks": {
       "1": {
         "prompt": "Wähle eine Naturgefahr in Bayern und beschreibe ihre Ursachen und zwei Schutzmaßnahmen.",
@@ -875,10 +494,7 @@
           "Ich beziehe das auf Orte flussabwärts."
         ]
       }
-    },
-    "figures": [
-      "naturgefahren"
-    ]
+    }
   },
   {
     "id": "geogym5-mittelgebirge",
@@ -905,48 +521,6 @@
         "Gletscher schieben Schutt zu Stufen zusammen."
       ],
       "explanation": "Weiche Schichten wie Ton verwittern schnell, harte wie Kalkstein langsam. Die harten Schichten bilden den steilen Anstieg der Stufe."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Bruchschollengebirge oder Schichtstufenland?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Bruchschollengebirge",
-        "Schichtstufenland"
-      ],
-      "entries": [
-        {
-          "text": "Die Erdkruste zerbricht in Schollen, die gehoben oder gesenkt werden.",
-          "target": 0,
-          "feedback": "So entstehen Bruchschollengebirge."
-        },
-        {
-          "text": "Schwarzwald und Vogesen mit dem Oberrheingraben dazwischen",
-          "target": 0,
-          "feedback": "Zwei gehobene Schollen beiderseits eines Grabens."
-        },
-        {
-          "text": "Harz",
-          "target": 0,
-          "feedback": "Der Harz ist eine gehobene Scholle."
-        },
-        {
-          "text": "Fränkische Alb",
-          "target": 1,
-          "feedback": "Die Alb ist eine Stufe aus hartem Kalkstein."
-        },
-        {
-          "text": "Eine harte Kalkschicht bildet einen steilen Anstieg.",
-          "target": 1,
-          "feedback": "Harte Schichten bilden die Stufen."
-        },
-        {
-          "text": "Weiche Tonschichten werden schneller abgetragen.",
-          "target": 1,
-          "feedback": "Weiche Schichten bilden die flachen Bereiche vor der Stufe."
-        }
-      ],
-      "conclusion": "Zwei Wege führen zu Mittelgebirgen: Zerbrechen und Heben der Kruste oder ungleiche Abtragung schräg liegender Schichten."
     },
     "tasks": {
       "1": {
@@ -975,10 +549,7 @@
           "Ich erkläre den Höhenunterschied."
         ]
       }
-    },
-    "figures": [
-      "mittelgebirge"
-    ]
+    }
   },
   {
     "id": "geogym5-nationalpark",
@@ -1007,48 +578,6 @@
       ],
       "explanation": "Ein Nationalpark schützt natürliche Abläufe. Holzernte und neue Skigebiete wären Eingriffe, die dort gerade nicht stattfinden sollen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Schützt oder stört das die Natur im Nationalpark?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "schützt",
-        "stört"
-      ],
-      "entries": [
-        {
-          "text": "Umgestürzte Bäume bleiben im Wald liegen.",
-          "target": 0,
-          "feedback": "Totholz ist Lebensraum für Pilze, Käfer und Spechte."
-        },
-        {
-          "text": "Besucher bleiben auf den markierten Wegen.",
-          "target": 0,
-          "feedback": "So werden Pflanzen und Tiere nicht gestört."
-        },
-        {
-          "text": "Der Hund läuft frei durch das Unterholz.",
-          "target": 1,
-          "feedback": "Freilaufende Hunde scheuchen Wildtiere auf."
-        },
-        {
-          "text": "Jemand macht im Wald ein Lagerfeuer.",
-          "target": 1,
-          "feedback": "Feuer ist im Wald gefährlich und im Nationalpark nicht erlaubt."
-        },
-        {
-          "text": "In der Naturzone werden keine Bäume gefällt.",
-          "target": 0,
-          "feedback": "Der Wald darf sich frei entwickeln."
-        },
-        {
-          "text": "Nach dem Picknick bleibt Verpackungsmüll liegen.",
-          "target": 1,
-          "feedback": "Müll schadet Tieren und der Landschaft."
-        }
-      ],
-      "conclusion": "Ein Nationalpark braucht Regeln, damit Menschen die Natur erleben können, ohne sie zu stören."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre, warum im Nationalpark Bayerischer Wald abgestorbene Bäume liegen bleiben.",
@@ -1076,10 +605,7 @@
           "Ich begründe, warum sie beiden hilft."
         ]
       }
-    },
-    "figures": [
-      "nationalpark"
-    ]
+    }
   },
   {
     "id": "geogym5-kueste",
@@ -1108,48 +634,6 @@
       ],
       "explanation": "Förden sind ehemalige Gletscherrinnen. Als das Eis schmolz und der Meeresspiegel stieg, lief Meerwasser in die Rinnen."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Nordseeküste oder Ostseeküste?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Nordseeküste",
-        "Ostseeküste"
-      ],
-      "entries": [
-        {
-          "text": "Zweimal am Tag fällt das Watt trocken.",
-          "target": 0,
-          "feedback": "An der Nordsee wirken starke Gezeiten."
-        },
-        {
-          "text": "Ost- und Nordfriesische Inseln vor dem Wattenmeer",
-          "target": 0,
-          "feedback": "Die Inselketten liegen vor der Nordseeküste."
-        },
-        {
-          "text": "Halligen, kleine Inseln ohne Deich, die bei Sturmflut überflutet werden",
-          "target": 0,
-          "feedback": "Halligen gibt es im nordfriesischen Wattenmeer."
-        },
-        {
-          "text": "Förden wie die Kieler und die Flensburger Förde",
-          "target": 1,
-          "feedback": "Förden sind typisch für die Ostseeküste Schleswig-Holsteins."
-        },
-        {
-          "text": "Flache, verzweigte Bodden in Mecklenburg-Vorpommern",
-          "target": 1,
-          "feedback": "Die Boddenküste gibt es an der Ostsee."
-        },
-        {
-          "text": "Kreidefelsen auf Rügen",
-          "target": 1,
-          "feedback": "Rügen ist die größte deutsche Ostseeinsel."
-        }
-      ],
-      "conclusion": "Gezeiten formen die Nordsee, eiszeitliche Formen und Wellen prägen die Ostsee."
-    },
     "tasks": {
       "1": {
         "prompt": "Vergleiche die Küsten von Nordsee und Ostsee in drei Punkten.",
@@ -1177,10 +661,7 @@
           "Ich beschreibe Transport und Ablagerung."
         ]
       }
-    },
-    "figures": [
-      "kuestenformen"
-    ]
+    }
   },
   {
     "id": "geogym5-wattenmeer",
@@ -1210,48 +691,6 @@
       ],
       "explanation": "Es gibt an der Nordsee zweimal am Tag Hochwasser. Weil sich der Mond weiterbewegt, verschiebt es sich jeden Tag um etwa 50 Minuten."
     },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gefährdung oder Schutz?",
-      "instruction": "Ordne jede Aussage zu und prüfe dann deine Zuordnung. Begründe deine Wahl zuerst für dich.",
-      "categories": [
-        "Gefährdung",
-        "Schutz"
-      ],
-      "entries": [
-        {
-          "text": "Plastikmüll von Schiffen wird ins Watt gespült.",
-          "target": 0,
-          "feedback": "Tiere fressen Plastik oder verfangen sich darin."
-        },
-        {
-          "text": "Ein Tanker verliert Öl.",
-          "target": 0,
-          "feedback": "Öl verklebt Gefieder und vergiftet Watttiere."
-        },
-        {
-          "text": "Der Meeresspiegel steigt durch den Klimawandel.",
-          "target": 0,
-          "feedback": "Wattflächen könnten dauerhaft überflutet werden."
-        },
-        {
-          "text": "Nationalparks schränken Fischerei und Betreten von Ruhezonen ein.",
-          "target": 1,
-          "feedback": "So bekommen Vögel und Seehunde Ruhe."
-        },
-        {
-          "text": "Ein hoher Deich mit flacher Seeseite schützt die Marsch.",
-          "target": 1,
-          "feedback": "Die flache Seeseite bremst die Wellen."
-        },
-        {
-          "text": "Wattführer erklären Gästen die Regeln im Watt.",
-          "target": 1,
-          "feedback": "Gelenkter Tourismus stört weniger."
-        }
-      ],
-      "conclusion": "Küstenschutz schützt Menschen, Naturschutz schützt das Watt. Beides muss zusammenpassen."
-    },
     "tasks": {
       "1": {
         "prompt": "Erkläre die Gezeiten und ihre Bedeutung für das Wattenmeer.",
@@ -1279,8 +718,6 @@
           "Ich komme zu einem begründeten Urteil."
         ]
       }
-    },
-    "figures": [],
-    "lab": "gezeiten"
+    }
   }
 ]
