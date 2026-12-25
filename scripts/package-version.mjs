@@ -6,7 +6,8 @@
 //   1.n  accepted by a teacher of the grade (Thomas records the acceptance)
 //   2.n+ a fully new, modernised package type
 //
-// Every merged change to a package folder raises the minor number. Only
+// Every merged change to a package folder raises the minor number, except one
+// that touches only the package's package-lock.json (build tools). Only
 // Thomas raises the major number; `approval` in publication.json records his
 // decision for exactly that major number, so a teacher's acceptance (1) never
 // counts for a new package generation (2). This is not the cell version in
@@ -149,11 +150,15 @@ export function setVersion(app, version, dir = root) {
  * Each package changed since `base` must raise its version; returns the
  * problems. An unknown base (first push, forced push) checks nothing. A file
  * moved between packages changes both (changedFilesSince lists both paths).
+ * A package whose only changed file is its package-lock.json keeps its version
+ * (Thomas's decision of 2026-12-25).
  */
 export function versionProblems(base, dir = root) {
   const files = changedFilesSince(base, dir);
   if (files === null) return [];
-  const changed = new Set(files.map((file) => file.split("/")[0]));
+  const changed = new Set(
+    files.filter((file) => !/^[^/]+\/package-lock\.json$/.test(file)).map((file) => file.split("/")[0]),
+  );
   const problems = [];
   for (const app of discoverApps(dir).filter((a) => changed.has(a))) {
     const now = readPublication(join(dir, app)).version;
