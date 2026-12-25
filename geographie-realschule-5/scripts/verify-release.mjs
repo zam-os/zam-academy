@@ -27,6 +27,15 @@ for (const file of [
 	"README-START.txt",
 ])
 	assert.ok(entries.includes(`${name}/${file}`));
+const instructions = execFileSync(
+	"unzip",
+	["-p", zip, `${name}/README-START.txt`],
+	{ encoding: "utf8" },
+);
+assert.match(instructions, /GEOGRAPHIE 5 REALSCHULE/);
+assert.match(instructions, /Entdecken, Verstehen, Werkstatt, Üben und Zeigen/);
+assert.match(instructions, /Level 1 .* oder Level 2/);
+assert.doesNotMatch(instructions, /MITTELSCHULE|GYMNASIUM|🌱|🦅|Oben in der App/);
 for (const starter of ["Start-Mac.command", "start-linux.sh"]) {
 	const path = join(root, "release", name, starter);
 	const source = readFileSync(path, "utf8");

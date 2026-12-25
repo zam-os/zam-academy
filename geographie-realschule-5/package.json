@@ -2,7 +2,7 @@
 	"name": "zam-academy-geographie-realschule-5",
 	"version": "0.1.0",
 	"private": true,
-	"description": "ZAM Academy: Grade 5 Realschule geography, Bavaria; offline maps, workshops and local research.",
+	"description": "ZAM Academy: Grade 5 Realschule geography, Bavaria; 31 lessons in five steps from space to school, offline",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
@@ -11,10 +11,10 @@
 		"test": "vitest run",
 		"test:watch": "vitest",
 		"typecheck": "tsc --noEmit",
-		"package:zip": "npm run build && node scripts/build-release-zip.mjs",
+		"package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs",
 		"verify:content": "node scripts/verify-content.mjs",
 		"verify:release": "node scripts/verify-release.mjs",
-		"verify:browser": "node scripts/browser-smoke.mjs"
+		"test:browser": "node scripts/verify-browser.mjs"
 	},
 	"devDependencies": {
 		"typescript": "^6.0.3",

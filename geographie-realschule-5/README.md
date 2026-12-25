@@ -1,76 +1,66 @@
-# Grade 5 geography · Bavarian Realschule
+# Geography 5 · Bavarian Realschule
 
-An offline learning package for the shared Grade 5 LehrplanPLUS curriculum: 31 lessons in seven learning areas, 31 explanatory graphics, 31 classification workshops, writing tasks at two levels, six map/model families and 62 linked ZAM practice items.
+A ZAM Academy package for Grade 5 geography at the Bavarian Realschule, aligned with the [official Fachlehrplan](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/geographie), checked on 13 November 2026. The curriculum is the same for all Wahlpflichtfächergruppen. Learner text is German and addresses the learner with "du".
 
-This package is **published** at version 0.0 (`publication.json`; `0.n` means not yet accepted by a teacher of the grade) at [ZAM Academy](https://academy.zam-os.org/geographie-realschule-5/), registered in the public catalog, atlas and Pages build. The app shows the version next to the Academy link; teacher review and videos remain open. Its cell (`2026.11.2`) carries Thomas's six approved history transfers without any retirements.
-
-## Run locally
-
-```bash
-npm ci
-npm run dev
-```
-
-Open `http://localhost:5240/geographie-realschule-5/`. For an install-free build, run `npm run package:zip` and open the HTML inside `release/ZAM-Academy-Geographie-5-offline.zip`. The ZIP includes Windows, macOS and Linux launchers. No account, server or runtime third-party request is required. External source links open only on a click.
-
-## Learning path
-
-| Area | Lessons | Curriculum hours | Focus |
+| Lernbereich | Lessons | Hours | Focus |
 | --- | ---: | ---: | --- |
-| 1 | 4 | 8 | Geography, media, map construction and atlas lookup |
-| 2 | 5 | 8 | Solar system, Earth movements, life, satellites, Earth history and structure |
-| 3 | 6 | 10 | Continents/oceans, projections, coordinates, scale, orientation, research journeys and contrasting environments |
-| 4 | 5 | 10 | Plate motion, rock pathways, erosion, natural hazards and land-use decisions |
-| 5 | 5 | 8 | Germany, Bavaria, broad landscapes, two thematic maps and protected areas |
-| 6 | 3 | 8 | Local town structure, fieldwork preparation, map choice and quality of life |
-| 7 | 3 | 4 | A real current event, sources, judgment and presentation planning |
+| 1 · Einführung in das Fach | 4 | 8 | Geography, media, from aerial view to map, atlas lookup |
+| 2 · Planet Erde | 5 | 8 | Solar system, Earth movements, life, satellites, Earth history and structure |
+| 3 · Gestalt und Gliederung der Erde | 6 | 10 | Continents and oceans, coordinates, scale, orientation, research journeys, contrasting environments |
+| 4 · Veränderung der Erdoberfläche | 5 | 10 | Plates, rocks, erosion, natural hazards, land-use decisions |
+| 5 · Deutschland und Bayern | 5 | 8 | Federal states, Bavarian districts, large landscapes, thematic maps, protected areas |
+| 6 · Anwendung im Nahraum | 3 | 8 | Town and surroundings, fieldwork, map choice and quality of life |
+| 7 · Aktuelle geographische Fragestellung | 3 | 4 | A question about a current event, sources, judgment |
 
-Each lesson has an explanation and worked example, a takeaway, a three-option check, a classification workshop and distinct guided/transfer writing tasks. Learners compare their own response with a model answer and three criteria; the app does not grade prose. Core completion requires the check, workshop and guided self-assessment, plus opening the required model comparisons and formally completing the relevant research worksheet fields. Level 2 is additional transfer practice.
+## How a lesson runs
 
-Real atlas lookup, sketches, local observations, an accompanied excursion, conservation action, research and presentations remain learner/classroom activities. The [coverage matrix](coverage.json) marks these expectations `supported` and explains the remaining work. A completed field or opened model is never presented as evidence of understanding or a completed presentation.
+The start page is „Vom Weltall bis vor deine Schule!“: one path with 31 stops from a space station down to the learner's own town. Malin and Kian introduce themselves and guide through the lessons. Every finished lesson puts a stamp into „Dein Reisepass“. All lessons are open from the start and run in the same five steps:
 
-## Visual explanations
+1. **Entdecken:** set or touch a picture that answers at once, for example put the Pacific into the middle of the world map, send the Earth through the year or move the clock over a square with benches.
+2. **Verstehen:** three or four short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
+3. **Werkstatt:** three rounds, for example sort, put in order, find on a map, set a picture, build a sentence or lead a dialogue.
+4. **Üben:** at least three tasks per level, with a tip on Level 1 and in new situations on Level 2.
+5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
 
-Every reading panel includes a locally drawn, labelled SVG between the explanation
-and worked example. A question guides observation; selectable parts reveal short
-notes and highlight the relevant relationship. The learning path has seven
-illustrated area cards and an expedition scene. Water, vegetation and processes
-use consistent semantic colours in light and dark themes.
+The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
 
-The figures have descriptive accessible text, keyboard-operable buttons and
-captions explaining invented or schematic details. On narrow screens, the canvas
-can be panned horizontally to keep labels readable; selecting a part brings it
-into view. Exploring figures changes no completion state and preserves drafts.
-The [visual design comparison](../docs/geographie-5-visual-design.md) records the
-comparison with GPG 5 and the teaching purpose of the new graphics.
+The package has 93 workshop rounds, 93 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 94 new tasks on Level 2 and 62 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off.
 
-## Models and data
+| Folder | Content |
+| --- | --- |
+| `src/curriculum/` | full texts, quick checks, writing tasks with models, sources |
+| `src/studio/content/` | explanations, rounds and new tasks of the lessons |
+| `src/studio/scenes/` | the pictures and maps, all drawn in this repository |
+| `src/studio/engine.ts` | rules of the rounds and tasks, without a page |
+| `src/studio/lesson.ts`, `way.ts`, `passport.ts` | lesson page, start page and stamps |
+| `src/studio/notebook.ts`, `src/project.ts` | the research notebook of Lernbereich 7 |
 
-- The world map uses bundled Natural Earth geometry, an equator, a prime meridian and three approximate coordinate examples. The equirectangular projection distorts polar areas.
-- The regional map uses a central-latitude longitude correction. The projected frame includes muted neighbouring land and offshore sea labels. It locates all 16 state capitals and the seven Bavarian government seats; Munich serves both roles. It does not draw state or district boundaries.
-- The scale calculator checks all integer paper lengths from 1–8 cm at 1 : 25 000 and 1 : 50 000. Screen dimensions do not represent paper centimetres.
-- Relief and illumination diagrams are explicitly schematic. They do not provide measured profiles, calibrated distances or an orbital simulation.
-- The two thematic maps mark selected city and agricultural regions. They are qualitative teaching examples, not complete coverage, current statistics or measured density maps.
+## Scope and evidence
 
-[Map provenance and limitations](src/data/NOTICE.md). Source page titles, check dates and SHA-256 values are recorded in [source-checks.json](tests/fixtures/source-checks.json).
+[coverage.json](coverage.json) holds all 30 Kompetenzerwartungen verbatim with their lessons; `npm run verify:content` finds each one in the stored curriculum page and checks its SHA-256. Fourteen rows are `supported` rather than `implemented`: atlas lookup, sketches, local observation, an accompanied excursion, conservation action, research and presentations happen in class or with the learner's own material. The app prepares them and says so; a filled field is never presented as proof of understanding.
 
-Progress, drafts and the shared research worksheet remain in this browser's `localStorage` under the package-specific `geographie_rs5_academy_progress_v1` key. The theme has its own `geographie_rs5_theme` key. Blocked storage produces a visible message and the session continues in memory. Avoid personal data in the worksheet.
+Maps come from public-domain Natural Earth data and are stored in the package; the lines of the Bavarian districts, the large landscapes and the plates are simplified sketches ([src/data/NOTICE.md](src/data/NOTICE.md)). They are for orientation, not for measuring or for exact boundaries. The two thematic maps mark selected examples and carry no statistics. The town, its square and its bus lines are invented examples; the full texts call the town „gedacht“, and checking a real place is a task for class. Source page titles, check dates and SHA-256 values are recorded in [source-checks.json](tests/fixtures/source-checks.json); the links open only on a click.
 
-## Cell and older cards
+Progress, texts and the research notebook stay in the `localStorage` of this browser (`geographie_rs5_academy_progress_v1`, colour scheme `geographie_rs5_theme`, calm view `geographie_rs5_motion`). Next to every text field, „Wo bleibt mein Text?“ explains what to do on a shared user account. Resetting the progress deletes the texts too. No accounts, analytics, external fonts, embeds or background requests. Teacher videos are not part of this version; a separate step adds and checks them.
 
-Cards live only in [cell.json](cell.json). Every item links to a stable lesson fragment. Generated ULIDs, slugs and anchors are pinned in a contract fixture. Each atom binds its real Grade 5 learning area without a track restriction.
+## Develop and verify
 
-[replaces-de-by.json](replaces-de-by.json) records Thomas's approved mapping (`approved: "2026-11-14"`): 6 A transfers via `replaces` (three from Grade 5, three from Grade 6 topics now taught in Grade 5) and 10 C cards kept active without retirement across exact snapshots of the old Grade 5 and Grade 6 geography cells. The [curriculum and inventory report](../docs/geographie-5-coverage.md) explains the scope.
-
-## Verification
-
-```bash
+```sh
+npm ci
+npm run dev             # http://localhost:5240/geographie-realschule-5/
 npx tsc --noEmit
 npm test
 npm run verify:content
-npm run package:zip
-npm run verify:release
-npm run verify:browser # installed Chrome; optionally set CHROME_BIN
+npm run package:zip     # build, ZIP and verify:release
+npm run test:browser
 ```
 
-`verify:content` checks all 30 verbatim competence rows against the fetched official HTML and verifies official/legacy snapshot hashes. The 127 unit tests cover content, graphic coverage and accessibility contracts, workshops, model arithmetic, storage, research validation, deep links and cell/mapping contracts. Browser checks cover 124 lesson/level/theme combinations, 248 desktop figure interactions and 64 mobile views, including label bounds, keyboard activation and selected-detail panning. `verify:release` checks exact ZIP HTML and launcher bytes, shell syntax and the absence of external runtime assets. CI also installs the cell with its pinned published ZAM kernel.
+`npm run package:zip` creates `release/ZAM-Academy-Geographie-5-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux and compares the ZIP with the build.
+
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
+
+## Cell and older cards
+
+`cell.json` is the only card list: 31 atoms, one per lesson, with two cards each, 62 cards. Every card cites `https://academy.zam-os.org/geographie-realschule-5/#lesson=<id>`. ULIDs, slugs and lesson anchors are pinned in a contract fixture.
+
+[replaces-de-by.json](replaces-de-by.json) records the mapping Thomas approved on 2026-11-14: six A transfers via `replaces` (three from the old Grade 5 cell, three from Grade 6 topics now taught in Grade 5) and ten C cards kept active without retirement. The [curriculum and inventory report](../docs/geographie-5-coverage.md) explains the scope.

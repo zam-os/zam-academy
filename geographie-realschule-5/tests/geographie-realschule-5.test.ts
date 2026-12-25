@@ -8,22 +8,8 @@ import official from "./fixtures/official-curriculum.json";
 import legacy5 from "./fixtures/de-by-realschule-5-geographie-erde-gradnetz-orientierung-kvt.json";
 import legacy6 from "./fixtures/de-by-realschule-6-geographie-deutschland-bayern-raum-kvt.json";
 import { LESSONS, SOURCES, STAGES } from "../src/curriculum";
-import {
-	CAPITALS,
-	fmt,
-	MODEL_SCENARIOS,
-	modelReady,
-	realDistanceMeters,
-	recordExploration,
-	THEMATIC_POINTS,
-	WORLD_PLACES,
-} from "../src/models";
-import {
-	applyScenario,
-	initialModelState,
-	mapPoint,
-	renderModel,
-} from "../src/ui/models";
+import { DISTRICTS, type LonLat } from "../src/data/sketches";
+import { canReview } from "../src/practice";
 import {
 	completion,
 	freshProgress,
@@ -34,15 +20,22 @@ import {
 	STORAGE_KEY,
 	writingKey,
 } from "../src/storage/progress";
+import { STUDIO } from "../src/studio/content";
+import { notebookStatus } from "../src/studio/notebook";
+import { plain } from "../src/studio/rich";
+import { starsOf } from "../src/studio/stars";
+import { COUNTS, loss } from "../src/studio/scenes/forces";
+import { MIDDLE, TRIP } from "../src/studio/scenes/home";
+import { onBar } from "../src/studio/scenes/space";
+import { seasonAt } from "../src/studio/scenes/sun";
+import { ROUTES, shaded, WAY } from "../src/studio/scenes/town";
 import {
-	canAcceptSelfAssessment,
-	canReviewDraft,
-	checkWorkshop,
-	esc,
-	initialOrder,
-	moveEntry,
-	shuffle,
-} from "../src/workshop";
+	degrees,
+	distanceText,
+	metres,
+	onWorld,
+	SCALES,
+} from "../src/studio/scenes/world";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
@@ -103,7 +96,6 @@ describe("official curriculum and authored content", () => {
 				intro: l.intro,
 				paragraphs: l.paragraphs,
 				quiz: l.quiz,
-				workshop: l.workshop,
 				tasks: l.tasks,
 			});
 			expect(text).not.toMatch(/\d\.\d/);
@@ -113,185 +105,173 @@ describe("official curriculum and authored content", () => {
 		},
 	);
 });
-describe("workshop goals and self-assessment", () => {
-	it.each(LESSONS)(
-		"has reachable unsolved assignments and rejects malformed answers: $id",
-		(l) => {
-			const w = l.workshop;
-			const correct = w.entries.map((e) => e.target);
-			expect(w.entries.length).toBeGreaterThanOrEqual(3);
-			expect(checkWorkshop(w, correct).every(Boolean)).toBe(true);
-			for (const answer of [
-				[],
-				correct.map(() => -1),
-				correct.map(() => 100),
-				[...correct, 0],
-			])
-				expect(checkWorkshop(w, answer).every(Boolean)).toBe(false);
-			for (const e of w.entries) {
-				expect(w.categories[e.target]).toBeTruthy();
-				expect(e.feedback.length).toBeGreaterThan(15);
-			}
-		},
-	);
-	it("preserves keyboard ordering, escaping and deliberate self-rating gates", () => {
-		const order = [2, 0, 1];
-		expect(moveEntry(order, 0, 1)).toEqual([0, 2, 1]);
-		expect(order).toEqual([2, 0, 1]);
-		expect(moveEntry(order, 0, -1)).toEqual(order);
-		const w = {
-			...LESSONS[0].workshop,
-			kind: "timeline" as const,
-			entries: LESSONS[0].workshop.entries.map((e, target) => ({
-				...e,
-				target,
-			})),
-		};
-		expect(checkWorkshop(w, initialOrder(w, "test")).every(Boolean)).toBe(
-			false,
-		);
-		expect(checkWorkshop(w, [0, 0, 0]).every(Boolean)).toBe(false);
-		expect(
-			new Set(LESSONS.map((l) => shuffle([0, 1, 2], l.id)[0])).size,
-		).toBeGreaterThan(1);
-		expect(canReviewDraft("kurz")).toBe(false);
-		expect(
-			canAcceptSelfAssessment("Eine eigene begründete Antwort.", [
-				true,
-				true,
-				false,
-			]),
-		).toBe(false);
-		expect(
-			canAcceptSelfAssessment("Eine eigene begründete Antwort.", [
-				true,
-				true,
-				true,
-			]),
-		).toBe(true);
-		expect(esc('<script>"&')).toBe("&lt;script&gt;&quot;&amp;");
-	});
-});
-describe("maps, model comparisons and arithmetic", () => {
-	it("recalculates every scale-slider setting in both comparison modes", () => {
-		for (let cm = 1; cm <= 8; cm++)
-			for (const d of [25000, 50000])
-				expect(realDistanceMeters(cm, d)).toBe(cm * (d === 25000 ? 250 : 500));
-		expect(realDistanceMeters(8, 25000)).toBe(2000);
-		expect(realDistanceMeters(1, 50000)).toBe(500);
-		for (const [cm, d] of [
-			[NaN, 50000],
-			[1, Infinity],
-			[-1, 25000],
-			[1, 0],
-		])
-			expect(realDistanceMeters(cm, d)).toBe(0);
-		expect(fmt(-23.5)).toBe("−23,5");
-	});
-	it("projects locations correctly and preserves the regional longitude correction", () => {
-		for (const place of WORLD_PLACES) {
-			const [x, y] = mapPoint(place.lon, place.lat, [-180, 180, -90, 90]);
-			expect(x).toBeGreaterThan(30);
-			expect(x).toBeLessThan(670);
-			expect(y).toBeGreaterThan(25);
-			expect(y).toBeLessThan(345);
-		}
-		const center = mapPoint(0, 0, [-180, 180, -90, 90]);
-		expect(center).toEqual([350, 185]);
-		const origin = mapPoint(10, 51, [5, 16, 47, 56]);
-		const east = mapPoint(11, 51, [5, 16, 47, 56]);
-		const north = mapPoint(10, 52, [5, 16, 47, 56]);
-		expect((east[0] - origin[0]) / (origin[1] - north[1])).toBeCloseTo(
-			Math.cos((51.5 * Math.PI) / 180),
-		);
-		expect(CAPITALS.slice(0, 16)).toHaveLength(16);
-		expect(new Set(CAPITALS.map((c) => c[0])).size).toBe(22);
-		expect(THEMATIC_POINTS.settlement).toHaveLength(3);
-		expect(THEMATIC_POINTS.agriculture).toHaveLength(3);
-	});
 
-	it.each(["geo-deutschland", "geo-bayern", "geo-themenkarten"])(
-		"keeps neighbouring land and the sea background in the same projected frame: %s",
-		(id) => {
-			const lesson = LESSONS.find((l) => l.id === id)!;
-			const html = renderModel(lesson, [], initialModelState(lesson.model!));
-			for (const code of ["NLD", "POL", "DNK", "FRA"])
-				expect(html).toMatch(
-					new RegExp(
-						`<path data-map-country="${code}"[^>]*class="map-context"`,
-					),
-				);
-			expect(html).toMatch(
-				/<path data-map-country="DEU"[^>]*class="map-country"/,
-			);
-			expect(html).toContain('clip-path="url(#regional-map-frame)"');
-			const water = html.match(/<rect[^>]*class="map-water"[^>]*>/)![0];
-			const attribute = (name: string) =>
-				Number(water.match(new RegExp(`${name}="([^" ]+)"`))![1]);
-			expect(attribute("x")).toBeGreaterThan(200);
-			expect(attribute("width")).toBeGreaterThan(280);
-			expect(attribute("width")).toBeLessThan(300);
-			expect(attribute("y")).toBe(25);
-			expect(attribute("height")).toBe(380);
-		},
-	);
-	it("anchors both sea labels within the actual regional window", () => {
-		const lesson = LESSONS.find((l) => l.id === "geo-deutschland")!;
-		const html = renderModel(lesson, [], initialModelState("germany"));
-		for (const [id, lon, lat] of [
-			["north-sea", 7, 54.6],
-			["baltic-sea", 14.3, 54.8],
-		] as const) {
-			const tag = html.match(
-				new RegExp(`<text[^>]*data-sea-label="${id}"[^>]*>`),
-			)![0];
-			const x = Number(tag.match(/ x="([^"]+)"/)![1]);
-			const y = Number(tag.match(/ y="([^"]+)"/)![1]);
-			expect([x, y]).toEqual(mapPoint(lon, lat, [5, 16, 47, 56]));
-			expect(x).toBeGreaterThan(205);
-			expect(x).toBeLessThan(495);
-			expect(y).toBeGreaterThan(25);
-			expect(y).toBeLessThan(105);
+/** Is the place inside the ring? Counts how often a ray crosses the edge. */
+const inside = (ring: LonLat[], lon: number, lat: number): boolean => {
+	let within = false;
+	ring.forEach(([x, y], i) => {
+		const [px, py] = ring[(i || ring.length) - 1];
+		if (y > lat !== py > lat && lon < ((px - x) * (lat - y)) / (py - y) + x)
+			within = !within;
+	});
+	return within;
+};
+const districtOf = (lon: number, lat: number): string[] =>
+	DISTRICTS.filter((d) => inside(d[5], lon, lat)).map((d) => d[1]);
+/** Length of a path of straight lines with absolute coordinates. */
+const lengthOf = (path: string): number => {
+	let [x, y, sum] = [0, 0, 0];
+	for (const [, key, rest] of path.matchAll(/([MLHV])([\d. -]*)/g)) {
+		const n = rest.trim().split(/ +/).map(Number);
+		const to: [number, number][] =
+			key === "H" ? [[n[0], y]] : key === "V" ? [[x, n[0]]] : n.flatMap((v, i) => (i % 2 ? [] : [[v, n[i + 1]] as [number, number]]));
+		for (const [a, b] of to) {
+			if (key !== "M") sum += Math.hypot(a - x, b - y);
+			[x, y] = [a, b];
+		}
+	}
+	return sum;
+};
+describe("the geography behind the pictures", () => {
+	it("puts every seat of government into its own district", () => {
+		expect(Object.fromEntries(DISTRICTS.map(([, name, seat]) => [name, seat]))).toEqual({
+			Unterfranken: "Würzburg",
+			Oberfranken: "Bayreuth",
+			Mittelfranken: "Ansbach",
+			Oberpfalz: "Regensburg",
+			Niederbayern: "Landshut",
+			Oberbayern: "München",
+			Schwaben: "Augsburg",
+		});
+		for (const [id, name, , lon, lat] of DISTRICTS) {
+			expect(districtOf(lon, lat)).toEqual([name]);
+			expect(districtOf(...MIDDLE[id])).toEqual([name]);
 		}
 	});
-	it.each(LESSONS.filter((l) => l.model))(
-		"makes all comparisons reachable and retains explicit model limits: $id",
-		(l) => {
-			const kind = l.model!;
-			let visited: string[] = [];
-			let state = initialModelState(kind);
-			expect(modelReady(kind, visited)).toBe(false);
-			expect(state.selected).toBe("");
-			for (const s of MODEL_SCENARIOS[kind]) {
-				visited = recordExploration(kind, visited, s.id);
-				state = applyScenario(kind, state, s.id);
-				expect(renderModel(l, visited, state)).not.toMatch(/NaN|undefined/);
-			}
-			expect(modelReady(kind, visited)).toBe(true);
-			expect(recordExploration(kind, visited, "unknown")).toEqual(visited);
-			expect(applyScenario(kind, state, "unknown")).toEqual(state);
-			expect(renderModel(l, visited, state)).toContain(
-				"Alle Vergleichssituationen geöffnet",
-			);
-			expect(renderModel(l, visited, state)).toContain(
-				"nicht dein Verständnis",
-			);
-		},
-	);
+	it.each([
+		["Aschaffenburg", 9.15, 49.97, "Unterfranken"],
+		["Schweinfurt", 10.23, 50.05, "Unterfranken"],
+		["Bamberg", 10.89, 49.89, "Oberfranken"],
+		["Hof", 11.92, 50.31, "Oberfranken"],
+		["Nürnberg", 11.08, 49.45, "Mittelfranken"],
+		["Weißenburg", 10.97, 49.03, "Mittelfranken"],
+		["Amberg", 11.86, 49.44, "Oberpfalz"],
+		["Cham", 12.66, 49.22, "Oberpfalz"],
+		["Passau", 13.46, 48.57, "Niederbayern"],
+		["Kelheim", 11.87, 48.92, "Niederbayern"],
+		["Ingolstadt", 11.42, 48.77, "Oberbayern"],
+		["Berchtesgaden", 13.0, 47.63, "Oberbayern"],
+		["Kempten", 10.32, 47.73, "Schwaben"],
+		["Nördlingen", 10.49, 48.85, "Schwaben"],
+	] as const)("finds %s in its district", (_town, lon, lat, name) => {
+		expect(districtOf(lon, lat)).toEqual([name]);
+	});
+	it("travels from Berlin to Munich further south with every stop", () => {
+		expect(TRIP.map(([place]) => place)).toEqual(["Berlin", "Halle", "Erfurt", "Nürnberg", "München"]);
+		TRIP.slice(1).forEach(([, , , lat], i) => expect(lat).toBeLessThan(TRIP[i][3]));
+	});
+	it("calculates distances on both maps", () => {
+		expect(SCALES).toEqual([25000, 50000]);
+		expect(metres(1, 25000)).toBe(250);
+		expect(metres(8, 25000)).toBe(2000);
+		expect(metres(8, 50000)).toBe(4000);
+		expect(plain(distanceText(250)).replace(/\u00a0/g, " ")).toBe("250 m");
+		expect(plain(distanceText(2500)).replace(/\u00a0/g, " ")).toBe("2,5 km");
+	});
+	it("names latitude and longitude by their side", () => {
+		const read = (value: number, plus: string, minus: string) => degrees(value, plus, minus).replace(/\u00a0/g, " ");
+		expect(read(48, "Nord", "Süd")).toBe("48° Nord");
+		expect(read(-34, "Nord", "Süd")).toBe("34° Süd");
+		expect(read(-78.5, "Ost", "West")).toBe("78,5° West");
+		// North is up and east is right on the map of the world.
+		expect(onWorld(12, 48)[1]).toBeLessThan(onWorld(12, 0)[1]);
+		expect(onWorld(12, 48)[0]).toBeGreaterThan(onWorld(-78, 48)[0]);
+	});
+	it("turns the seasons round between the two halves of the Earth", () => {
+		const names = [0, 1, 2, 3].map((m) => [seasonAt(m, 0).name, seasonAt(m, 1).name]);
+		expect(names).toEqual([["Frühling", "Herbst"], ["Sommer", "Winter"], ["Herbst", "Frühling"], ["Winter", "Sommer"]]);
+		// Midday sun at 49° north: 90 − 49 = 41, in summer and winter 23.5 more or less.
+		expect(seasonAt(1, 0).high).toBe(65);
+		expect(seasonAt(3, 0).high).toBe(18);
+	});
+	it("keeps the bar of the Earth's history to scale", () => {
+		// 4600 million years on 720 units: the dinosaurs are at its very end.
+		expect(onBar(0) - onBar(4600)).toBe(720);
+		expect(onBar(0) - onBar(230)).toBe(36);
+	});
+	it("loses more soil with more rain and less with plants", () => {
+		for (const steep of [0, 1]) {
+			for (const plants of [0, 1])
+				expect(loss(1, plants, steep)).toBeGreaterThanOrEqual(loss(0, plants, steep));
+			expect(loss(1, 1, steep)).toBeLessThan(loss(1, 0, steep));
+		}
+	});
+	it("counts the bottles the way the lesson does", () => {
+		expect(COUNTS.map((days) => days.reduce((a, b) => a + b))).toEqual([26, 10]);
+	});
+	it("shades one bench after the other while the sun moves on", () => {
+		expect([0, 1, 2].map(shaded)).toEqual([["A"], ["B"], ["C"]]);
+	});
+	it("draws both ways across the square to the same scale", () => {
+		const [today, planned] = ROUTES.map(lengthOf);
+		expect(planned / today).toBeCloseTo(WAY[1] / WAY[0], 1);
+		expect(Math.abs((planned / today) * WAY[0] - WAY[1])).toBeLessThan(5);
+	});
 });
 describe("local progress and deep links", () => {
-	it("requires models as well as quiz, workshop and a self-assessed response", () => {
-		const p = freshProgress(),
-			l = LESSONS.find((l) => l.model)!;
-		p.quizDone = [l.id];
-		p.workshopDone = [l.id];
-		p.writingDone = [writingKey(l.id, 1)];
-		expect(isComplete(p, l.id)).toBe(false);
-		p.explored[l.id] = MODEL_SCENARIOS[l.model!].map((s) => s.id);
-		expect(isComplete(p, l.id)).toBe(true);
-		expect(completion(p).total).toBe(31);
-		expect(completion(p).completed).toBe(1);
+	const text = "Das ist mein eigener Text, lang genug zum Vergleichen.";
+	/** What the first version stored for a lesson with everything done. */
+	const old = (id: string, more: object = {}) =>
+		JSON.stringify({
+			activeLessonId: id,
+			level: 1,
+			quizDone: [id],
+			workshopDone: [id],
+			writingDone: [writingKey(id, 1)],
+			drafts: { [writingKey(id, 1)]: text },
+			...more,
+		});
+	it("keeps a lesson of the first version finished, by the rule of that version", () => {
+		const done = parseProgress(old("geo-stadt"));
+		expect(isComplete(done, "geo-stadt")).toBe(true);
+		expect(starsOf(done, LESSONS.find((l) => l.id === "geo-stadt")!)).toEqual([true, true, false]);
+		expect(completion(done)).toMatchObject({ completed: 1, total: 31 });
 		expect(STORAGE_KEY).toBe("geographie_rs5_academy_progress_v1");
+		// A second reading changes nothing.
+		expect(parseProgress(JSON.stringify(done))).toEqual(done);
+	});
+	it("asks for the scenarios of an old model before it calls the lesson finished", () => {
+		for (const [id, scenarios] of [
+			["geo-erdbewegungen", ["june", "december"]],
+			["geo-weltkarte", ["munich", "quito", "sydney"]],
+			["geo-massstab", ["detail", "overview"]],
+			["geo-bayern", ["berlin", "munich", "ansbach"]],
+			["geo-grosslandschaften", ["gentle", "steep"]],
+			["geo-themenkarten", ["settlement", "agriculture"]],
+		] as [string, string[]][]) {
+			expect(parseProgress(old(id)).earlier).toEqual([]);
+			expect(parseProgress(old(id, { explored: { [id]: scenarios.slice(1) } })).earlier).toEqual([]);
+			expect(parseProgress(old(id, { explored: { [id]: scenarios } })).earlier).toEqual([id]);
+		}
+	});
+	it("asks for the filled worksheet where the first version asked for it", () => {
+		const id = "geo-aktuelle-frage";
+		const project = {
+			place: "Marktplatz",
+			event: "Die Gemeinde plant den Marktplatz neu.",
+			eventDate: "2026-11-02",
+			question: "Wie verändert der Umbau die Fußwege zur Schule?",
+		};
+		expect(parseProgress(old(id)).earlier).toEqual([]);
+		const filled = parseProgress(old(id, { project }));
+		expect(filled.earlier).toEqual([id]);
+		expect(filled.project.place).toBe("Marktplatz");
+		const lesson = LESSONS.find((l) => l.id === id)!;
+		expect(notebookStatus(lesson, filled.project)).not.toBe(notebookStatus(lesson, freshProgress().project));
+	});
+	it("asks for a real sentence before the comparison opens", () => {
+		expect(canReview("kurz")).toBe(false);
+		expect(canReview(text)).toBe(true);
 	});
 	it("keeps drafts separate by level and drops unknown or oversized data", () => {
 		const p = freshProgress(),
@@ -323,7 +303,7 @@ describe("local progress and deep links", () => {
 		});
 		try {
 			expect(loadProgress()).toEqual(freshProgress());
-			expect(saveProgress(freshProgress())).toBe(false);
+			expect(saveProgress(freshProgress(), freshProgress())).toBe(false);
 		} finally {
 			vi.unstubAllGlobals();
 		}
@@ -341,6 +321,32 @@ describe("local progress and deep links", () => {
 				"?lesson=geo-stadt&level=1",
 			),
 		).toEqual({ lessonId: "geo-atlas", level: 2 });
+	});
+});
+describe("shown text and cards", () => {
+	it("answers the second card of every lesson with words the lesson shows", () => {
+		// The names a learner needs for the written card; they must stand in the
+		// pieces, stops, rounds or found lines and not only in the longer text.
+		const NEEDED: Record<string, string[]> = {
+			"geo-deutschland": ["Südosten", "Bundeshauptstadt", "Landeshauptstadt"],
+			"geo-bayern": ["Oberbayern", "Oberpfalz", "Unterfranken", "Donau", "Main"],
+			"geo-grosslandschaften": ["Hamburg", "Harz", "München", "Zugspitze"],
+			"geo-themenkarten": ["Ruhrgebiet", "Lössbörden", "Allgäu", "Äcker", "Weiden"],
+			"geo-schutzgebiete": ["Tschechien", "Nordseeküste", "Ebbe und Flut"],
+			"geo-stadt": ["Marktplatz", "Rathaus", "Bildung", "pendeln"],
+			"geo-exkursion": ["Frage", "Route", "Haltepunkten", "Uhrzeit", "Skizze"],
+			"geo-lebensqualitaet": ["Linienplan", "Fahrplan", "Wanderkarte", "maßstäblich", "vor Ort"],
+			"geo-aktuelle-frage": ["Fußwege", "Schulkinder", "erfundene"],
+			"geo-quellen": ["vorhat", "Stimmen", "Wer", "Wann", "Belege", "noch nicht gebaut"],
+			"geo-urteil": ["kürzer", "Erreichbarkeit", "Schatten"],
+		};
+		for (const [id, words] of Object.entries(NEEDED)) {
+			const studio = STUDIO.find((s) => s.id === id)!;
+			const text = plain(
+				[studio.hook, studio.found, ...studio.pieces.map((p) => p.text), ...(studio.explore.kind === "slide" ? studio.explore.stops : [])].join(" "),
+			);
+			for (const word of words) expect(text, id).toContain(word);
+		}
 	});
 });
 describe("cell contract and approved history mapping", () => {

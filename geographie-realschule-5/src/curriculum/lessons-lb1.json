@@ -10,7 +10,9 @@
 			"Beispiel: Neben einem Fluss liegt ein neuer Parkplatz. Du verortest ihn zuerst im Stadtplan. Dann fragst du, warum er dort gebaut wurde, welche Fläche vorher dort lag und wohin Regenwasser fließt. Eine Karte zeigt die Lage; eine Beobachtung oder ein Text liefert weitere Hinweise. Eine Vermutung wird erst mit Belegen zu einer begründeten Erklärung."
 		],
 		"takeaway": "Geographisch arbeiten heißt: verorten, beschreiben, Zusammenhänge erklären und Folgen abwägen.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welche Frage untersucht eine Wechselwirkung zwischen Mensch und Natur?",
 			"answer": "Wie verändert ein Parkplatz das Versickern von Regenwasser?",
@@ -19,30 +21,6 @@
 				"Wie viele Buchstaben hat das Wort Fluss?"
 			],
 			"explanation": "Die Frage verbindet eine menschliche Nutzung mit einem natürlichen Vorgang."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Natur und Mensch im Raum",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Natur", "Menschliche Nutzung", "Wechselwirkung"],
-			"entries": [
-				{
-					"text": "Ein Fluss fließt durch ein Tal.",
-					"target": 0,
-					"feedback": "Fluss und Tal sind natürliche Bestandteile."
-				},
-				{
-					"text": "Eine Straße verbindet zwei Orte.",
-					"target": 1,
-					"feedback": "Die Straße wurde von Menschen gebaut."
-				},
-				{
-					"text": "Versiegelter Boden nimmt weniger Regen auf.",
-					"target": 2,
-					"feedback": "Bebauung beeinflusst den Wasserhaushalt."
-				}
-			],
-			"conclusion": "Mehrere Blickwinkel helfen dir, denselben Ort zu untersuchen."
 		},
 		"tasks": {
 			"1": {
@@ -84,41 +62,17 @@
 			"Beispiel: Du suchst einen Fußweg zur Bücherei. Auf dem Luftbild siehst du Dächer und Bäume. Die Karte hebt Wege durch Zeichen hervor. Der Text der Bücherei nennt den Eingang und die Öffnungszeiten. Prüfe bei jedem Medium Urheber, Datum, Ausschnitt und Fragestellung. Ein Foto allein beweist nicht, ob ein Weg öffentlich zugänglich ist."
 		],
 		"takeaway": "Wähle das Medium passend zur Frage und vergleiche es mit einer zweiten Informationsquelle.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Welches Medium zeigt die Kugelform der Erde unmittelbar als Modell?",
 			"answer": "Ein Globus",
-			"wrong": ["Ein Stadtplan", "Ein Senkrechtluftbild"],
-			"explanation": "Ein Globus ist räumlich; Stadtplan und Luftbild sind ebene Darstellungen."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Globus, Luftbild und Karte",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Globus", "Luftbild", "Karte", "Text"],
-			"entries": [
-				{
-					"text": "Die Lage der Erdteile auf einer Kugel vergleichen.",
-					"target": 0,
-					"feedback": "Der Globus bewahrt die räumliche Gesamtform."
-				},
-				{
-					"text": "Dachformen von oben erkennen.",
-					"target": 1,
-					"feedback": "Das Luftbild zeigt sichtbare Oberflächen."
-				},
-				{
-					"text": "Ein durch Zeichen hervorgehobener Wanderweg.",
-					"target": 2,
-					"feedback": "Karten wählen Informationen aus und erklären sie in der Legende."
-				},
-				{
-					"text": "Eine begründete Auskunft über Öffnungszeiten.",
-					"target": 3,
-					"feedback": "Diese Information liefert ein aktueller Text."
-				}
+			"wrong": [
+				"Ein Stadtplan",
+				"Ein Senkrechtluftbild"
 			],
-			"conclusion": "Medien ergänzen sich; keines beantwortet jede Frage."
+			"explanation": "Ein Globus ist räumlich; Stadtplan und Luftbild sind ebene Darstellungen."
 		},
 		"tasks": {
 			"1": {
@@ -160,36 +114,17 @@
 			"Beispiel: Auf einem Schulgelände zeigt ein Luftbild einzelne Baumkronen und parkende Autos. Im vereinfachten Plan werden die Gebäudeflächen als Rechtecke, Wege als Linien und der Baumbestand als Grünfläche gezeichnet. Vorübergehend parkende Autos lässt du weg. Grün bedeutet nur dann Wald oder Park, wenn die Legende genau das festlegt; in einer Höhenkarte kann es eine Höhenstufe meinen."
 		],
 		"takeaway": "Kartenzeichen erhalten ihre Bedeutung durch die Legende und den Zweck der Karte.",
-		"sourceIds": ["lehrplan"],
+		"sourceIds": [
+			"lehrplan"
+		],
 		"quiz": {
 			"question": "Wo erfährst du, was ein Kartenzeichen bedeutet?",
 			"answer": "In der Legende",
-			"wrong": ["Allein an seiner Farbe", "Am Rand des Luftbildes"],
-			"explanation": "Die Legende erklärt die für diese Karte festgelegten Zeichen und Farben."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Vom Luftbild zur Karte",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Auswählen", "Vereinfachen", "Mit Zeichen darstellen"],
-			"entries": [
-				{
-					"text": "Nur Wege und Gebäude für einen Schulwegplan übernehmen.",
-					"target": 0,
-					"feedback": "Die Frage bestimmt, welche Objekte wichtig sind."
-				},
-				{
-					"text": "Den verwinkelten Gebäudeumriss glätten.",
-					"target": 1,
-					"feedback": "Details werden passend zum Maßstab reduziert."
-				},
-				{
-					"text": "Einen Bahnhof durch ein festgelegtes Symbol kennzeichnen.",
-					"target": 2,
-					"feedback": "Das Symbol muss in der Legende erklärt sein."
-				}
+			"wrong": [
+				"Allein an seiner Farbe",
+				"Am Rand des Luftbildes"
 			],
-			"conclusion": "Eine Karte wird lesbar, weil sie nicht alle Bilddetails enthält."
+			"explanation": "Die Legende erklärt die für diese Karte festgelegten Zeichen und Farben."
 		},
 		"tasks": {
 			"1": {
@@ -231,7 +166,10 @@
 			"Beispiel mit erfundenen Atlasangaben: Das Register nennt „Bergstadt, Seite 24, C3“. Du öffnest Seite 24, suchst Spalte C und Zeile 3 und liest anschließend die Legende. Für eine Frage nach Höhen brauchst du eine physische Karte; für Bahnverbindungen eine Verkehrskarte. Digitales Hineinzoomen macht den Ausschnitt kleiner und häufig detailreicher. Die passende Ebene ist trotzdem entscheidend."
 		],
 		"takeaway": "Erst Frage und Kartenart wählen, dann Register oder Suche nutzen und das Ergebnis in der Legende prüfen.",
-		"sourceIds": ["lehrplan", "atlas"],
+		"sourceIds": [
+			"lehrplan",
+			"atlas"
+		],
 		"quiz": {
 			"question": "Was bedeutet C3 in einem Atlasregister normalerweise?",
 			"answer": "Ein Suchfeld der genannten Karte",
@@ -240,30 +178,6 @@
 				"Eine Entfernung von drei Kilometern"
 			],
 			"explanation": "Das Suchgitter gilt für die jeweilige Karte und ersetzt nicht das Gradnetz."
-		},
-		"workshop": {
-			"kind": "classify",
-			"title": "Werkstatt · Im Atlas gezielt finden",
-			"instruction": "Ordne die Beispiele zu. Lies bei der Prüfung auch die Begründungen.",
-			"categories": ["Inhaltsverzeichnis", "Ortsregister", "Legende"],
-			"entries": [
-				{
-					"text": "Eine Karte zur Landnutzung auswählen.",
-					"target": 0,
-					"feedback": "Themen werden im Inhaltsverzeichnis erschlossen."
-				},
-				{
-					"text": "Einen bestimmten Ortsnamen alphabetisch nachschlagen.",
-					"target": 1,
-					"feedback": "Das Register liefert Seite und Suchfeld."
-				},
-				{
-					"text": "Die Bedeutung einer gestrichelten Linie klären.",
-					"target": 2,
-					"feedback": "Die Legende erklärt das Zeichen."
-				}
-			],
-			"conclusion": "Nachschlagen endet mit der Prüfung, ob die Karte die Frage beantwortet."
 		},
 		"tasks": {
 			"1": {

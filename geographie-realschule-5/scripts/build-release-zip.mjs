@@ -81,9 +81,10 @@ geeignete Materialien beziehungsweise eine Internetverbindung.
 Fortschritt und Recherchebogen bleiben in diesem Browser, sofern er lokales
 Speichern erlaubt. Bei gesperrtem Speicher zeigt die App einen Hinweis.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: Leitfragen helfen) und
-- 🦅 Level 2 (Transfer: selbständig begründen).
+Jede Lektion hat fünf Schritte:
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
+Beim Üben wählst du Level 1 (mit Tipp) oder Level 2 (ohne Tipp).
+Eine Lektion ist fertig, wenn du die Werkstatt und ein Level geschafft hast.
 
 Behalten mit ZAM: Die Zelle "Geographie 5 Realschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

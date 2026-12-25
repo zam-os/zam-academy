@@ -627,11 +627,12 @@ records the verified official sources and the additional classroom practice.
 The [Deutsch 7 Mittelschule](deutsch-mittelschule-7/) and [Deutsch 8 Mittelschule](deutsch-mittelschule-8/) packages each add 37 lessons (36 per track: Regelklasse and M-Zug) and 74 linked ZAM cards across all four LehrplanPLUS Bayern areas (*Sprechen und Zuhören*, *Lesen, Literatur und Medien*, *Schreiben*, *Sprachgebrauch und Sprache*). Their [coverage and legacy inventory](docs/deutsch-mittelschule-7-8-coverage.md) checks all 142 Grade 7 and 144 Grade 8 verbatim expectations and confirms that no Mittelschule German `de-by` legacy cards exist.
 
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
-with 31 illustrated lessons, seven learning areas and 62 linked ZAM
-cards. Teacher review and videos remain open; the app shows version 0. The
-[curriculum and legacy inventory](docs/geographie-5-coverage.md) records all 30
-verbatim expectations and a proposal-only history mapping. Run locally on port
-5240 or create the offline ZIP with `npm run package:zip`.
+with 31 lessons in five steps, each starting from a picture that reacts, seven
+learning areas and 62 linked ZAM cards. Teacher review and videos remain open;
+the app shows version 0. The [curriculum and legacy inventory](docs/geographie-5-coverage.md)
+records all 30 verbatim expectations and the mapping Thomas approved on
+2026-11-14. Run locally on port 5240 or create the offline ZIP with
+`npm run package:zip`.
 
 The [Biologie 5 Realschule package](biologie-realschule-5/) covers all four LehrplanPLUS Bayern areas with 25 lessons in five steps, each starting from a picture that reacts, 75 workshop rounds (five of them adjustable models: microscope, cells, torso, arm and cowshed), tasks on two levels and 50 linked ZAM cards. Its [coverage matrix](biologie-realschule-5/coverage.json) quotes all 40 expectations verbatim. The [legacy review](docs/biologie-5-bestandsabgleich.md) records the mapping Thomas approved on 2026-11-13 (5 transfers, 19 old cards kept active).
 
