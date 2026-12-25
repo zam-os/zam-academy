@@ -603,7 +603,7 @@ const greek: StudioLesson = {
 			kind: "text",
 			title: "Lehrer und Geschichten",
 			look: "b0 s0",
-			text: "Reiche Familien holten griechische Lehrer. Der Dichter Horaz schrieb: Das eroberte Griechenland nahm den wilden Sieger gefangen.",
+			text: "Reiche Familien holten griechische Lehrer. Griechische Statuen, Theaterstücke und Gedichte wurden zum Vorbild. Der Dichter Horaz schrieb: Das eroberte Griechenland nahm den wilden Sieger gefangen.",
 			chips: [[c("nom", "Graecia capta"), c("acc", "ferum victōrem"), c("verb", "cēpit.")]],
 		},
 	],

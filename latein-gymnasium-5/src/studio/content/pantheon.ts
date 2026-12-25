@@ -311,7 +311,7 @@ const fourthFifth: StudioLesson = {
 			kind: "text",
 			title: "Wörter mit u",
 			look: "1",
-			text: "Die meisten sind männlich, wie *senātus* und *exercitus*. *Manus* ist weiblich.",
+			text: "Die meisten sind männlich, wie *senātus* und *exercitus*. Weiblich sind *manus* (Hand) und *domus* (Haus).",
 			chips: [[c("nom", "senātus"), c("gen", "senātūs"), c("plain", "m.")], [c("nom", "manus"), c("gen", "manūs"), c("plain", "f.")]],
 		},
 		{

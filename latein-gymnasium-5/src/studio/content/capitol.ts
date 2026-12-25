@@ -324,7 +324,7 @@ const shadows: StudioLesson = {
 			kind: "text",
 			title: "Gräber an der Straße",
 			look: "0",
-			text: "In der Stadt durfte man niemanden bestatten. Darum stehen die Gräber draußen, zum Beispiel an der *Via Appia*.",
+			text: "In der Stadt durfte man niemanden bestatten, aus religiösen Gründen und wegen der Sauberkeit. Darum säumen die Gräber Straßen wie die *Via Appia*. Wer den Namen las, hielt die Erinnerung wach.",
 			chips: [[c("dat", "Dīs Mānibus", "den Totengeistern")]],
 		},
 		{
