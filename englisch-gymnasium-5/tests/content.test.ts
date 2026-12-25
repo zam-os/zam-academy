@@ -11,15 +11,10 @@ import {
 	SOURCES,
 	STAGES,
 } from "../src/curriculum";
-import {
-	canAccept,
-	canReview,
-	checkPractice,
-	normalise,
-	practiceFeedback,
-	quizFeedback,
-	quizOptions,
-} from "../src/practice";
+import { canAccept, canReview } from "../src/practice";
+import { studioLesson } from "../src/studio/content";
+import { optionsOf, solves } from "../src/studio/engine";
+import { practiceTasks } from "../src/studio/stars";
 import {
 	freshProgress,
 	isComplete,
@@ -34,43 +29,26 @@ import {
 	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
-import {
-	GREAT_BRITAIN,
-	IRELAND_ISLAND,
-	SCOTLAND,
-	ENGLAND,
-	WALES,
-	NORTHERN_IRELAND,
-	REPUBLIC_OF_IRELAND,
-	LOWER_48,
-	CANADA,
-	ALASKA,
-	HAWAII,
-	PLACES,
-	renderBritishIsles,
-	type MapPoint,
-} from "../src/places-map";
-import { clockLabel, ordinal, renderWorkshop, workshopGoals } from "../src/workshop";
 
 const items = cell.atoms.flatMap((atom) => atom.practice_items);
 const legacyItems = legacy.atoms.flatMap((atom) => atom.practice_items);
 
-function inside(point: MapPoint, polygon: readonly MapPoint[]): boolean {
-	let contained = false;
-	for (let index = 0, previous = polygon.length - 1; index < polygon.length; previous = index++) {
-		const current = polygon[index];
-		const before = polygon[previous];
-		if (
-			current[1] > point[1] !== before[1] > point[1] &&
-			point[0] <
-				((before[0] - current[0]) * (point[1] - current[1])) /
-					(before[1] - current[1]) +
-					current[0]
-		)
-			contained = !contained;
-	}
-	return contained;
-}
+/** What the app says about the two short answers of a lesson. */
+const short = (id: string, answers: [string, string]): boolean[] => {
+	const lesson = findLesson(id);
+	if (!lesson) throw new Error(id);
+	const [, ...tasks] = practiceTasks(lesson, 1);
+	return tasks.map((task, i) => solves(task, answers[i]));
+};
+/** Every string of a value but the drawing itself. */
+const strings = (value: unknown, key = ""): string[] =>
+	key === "art"
+		? []
+		: typeof value === "string"
+			? [value]
+			: value && typeof value === "object"
+				? Object.entries(value).flatMap(([k, v]) => strings(v, k))
+				: [];
 
 describe("Grade 5 Gymnasium English teaching contract", () => {
 	it("has eight stages and three goals and three cards per lesson", () => {
@@ -91,24 +69,22 @@ describe("Grade 5 Gymnasium English teaching contract", () => {
 		expect(lesson.material.length).toBeGreaterThan(95);
 		expect(lesson.materialLanguage).toBe("en");
 		expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
-		expect(quizOptions(lesson)).toContain(lesson.quiz.answer);
 		expect(lesson.quiz.explanation.length).toBeGreaterThan(15);
-		for (const wrong of lesson.quiz.wrong) {
-			expect(quizFeedback(lesson, wrong)).not.toContain(lesson.quiz.explanation);
-			expect(quizFeedback(lesson, wrong)).toContain("Prüfe");
-		}
-		expect(quizFeedback(lesson, lesson.quiz.answer)).toContain(lesson.quiz.explanation);
+		const [quiz, ...rest] = practiceTasks(lesson, 1);
+		if (quiz.kind !== "choice") throw new Error("quiz");
+		const options = optionsOf(lesson.id, quiz.answer, quiz.wrong);
+		expect(options.filter((option) => solves(quiz, option))).toEqual([quiz.answer]);
+		// A wrong answer gets its own hint that does not give the answer away.
+		expect(quiz.hints).toHaveLength(2);
+		for (const hint of quiz.hints ?? []) expect(hint).not.toContain(lesson.quiz.explanation);
 		expect(lesson.practice).toHaveLength(2);
-		for (const entry of lesson.practice) {
+		for (const [i, entry] of lesson.practice.entries()) {
 			expect(entry.answers.length).toBeGreaterThan(0);
 			expect(entry.feedback.length).toBeGreaterThan(10);
-			expect(practiceFeedback(entry, false)).not.toContain(entry.feedback);
+			for (const answer of entry.answers) expect(solves(rest[i], answer)).toBe(true);
+			expect(solves(rest[i], "wrong")).toBe(false);
 		}
-		expect(checkPractice(lesson.practice, lesson.practice.map((entry) => entry.answers[0]))).toEqual([
-			true,
-			true,
-		]);
-		expect(checkPractice(lesson.practice, ["wrong", "wrong"])).toEqual([false, false]);
+		expect(studioLesson(lesson.id).rounds).toHaveLength(3);
 		expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
 		for (const task of Object.values(lesson.tasks)) {
 			expect(task.criteria).toHaveLength(3);
@@ -129,28 +105,6 @@ describe("Grade 5 Gymnasium English teaching contract", () => {
 		expect(withoutBritishTime).not.toMatch(/\d\.\d/);
 		for (const entry of lesson.practice)
 			expect(entry.prompt, lesson.id).toMatch(/\([^)]+\)/);
-		for (const goal of lesson.workshop.goals)
-			expect(goal.before).not.toContain("→");
-	});
-	it.each(LESSONS)("proves every visual goal reachable and none true initially: $id", (lesson) => {
-		expect(lesson.workshop.goals).toHaveLength(3);
-		expect(workshopGoals(lesson.workshop, [])).toEqual([false, false, false]);
-		expect(workshopGoals(lesson.workshop, lesson.workshop.goals.map((goal) => goal.answer))).toEqual([
-			true,
-			true,
-			true,
-		]);
-		lesson.workshop.goals.forEach((goal, index) => {
-			expect(new Set(goal.options).size).toBe(3);
-			expect(goal.options).toContain(goal.answer);
-			const answers = Array(3).fill("");
-			answers[index] = goal.answer;
-			expect(workshopGoals(lesson.workshop, answers).filter(Boolean)).toHaveLength(1);
-			for (const wrong of goal.options.filter((value) => value !== goal.answer)) {
-				answers[index] = wrong;
-				expect(workshopGoals(lesson.workshop, answers).filter(Boolean)).toHaveLength(0);
-			}
-		});
 	});
 	it("maps every competence and every lesson, with honest limits", () => {
 		expect(coverage.rows).toHaveLength(38);
@@ -185,127 +139,48 @@ describe("Grade 5 Gymnasium English teaching contract", () => {
 		expect(text("e5-clothes")).toContain("put on");
 		expect(text("e5-routine")).toContain("get up");
 		expect(JSON.stringify(LESSONS)).not.toMatch(/present perfect|question tag|going to|Past Progressive/);
-		const time = findLesson("e5-time")!;
-		expect(checkPractice(time.practice, ["7.30", "7.30"])).toEqual([false, false]);
-		expect(checkPractice(time.practice, ["past", "to"])).toEqual([true, true]);
+		expect(short("e5-time", ["7.30", "7.30"])).toEqual([false, false]);
+		expect(short("e5-time", ["past", "to"])).toEqual([true, true]);
 	});
-});
-
-describe("clock, ordinals and the schematic maps", () => {
-	it("reads every offered clock setting in words", () => {
-		for (let hour = 0; hour < 24; hour++)
-			for (const minute of [0, 15, 30, 45]) {
-				const label = clockLabel(hour, minute);
-				expect(label).not.toMatch(/undefined|NaN|\d/);
-				expect(label.length).toBeGreaterThan(3);
+	it("keeps grade 6 grammar out of the step-by-step lessons as well", () => {
+		for (const lesson of LESSONS) {
+			const studio = studioLesson(lesson.id);
+			const pictures = [
+				studio.picture.art,
+				...studio.rounds.map((r) => ("picture" in r && r.picture ? r.picture.art : "")),
+			].join("");
+			const words = [...pictures.matchAll(/<(?:text|tspan)[^>]*>([^<]*)</g)].map((m) => m[1]);
+			for (const text of [...strings(studio), ...words]) {
+				// Past progressive, will and going-to future, comparison, could, may, should.
+				expect(text).not.toMatch(/\b(was|were|wasn’t|weren’t)\s+(?!evening|morning)[a-z]+ing\b/i);
+				expect(text).not.toMatch(/\b(I|you|he|she|it|we|they|there) will\b|[a-z]’ll\b|\bgoing to (?!the\b|school\b|bed\b)[a-z]/i);
+				expect(text).not.toMatch(/\b(bigger|biggest|smaller|older|oldest|more than|better|could|should|might|isn’t it|don’t you\?)\b/i);
+				expect(text).not.toMatch(/\b(have|has|haven’t|hasn’t) (been|seen|gone|done|eaten|played|visited|lived|never)\b/i);
 			}
-		expect(clockLabel(0, 0)).toBe("midnight");
-		expect(clockLabel(7, 0)).toBe("seven o'clock");
-		expect(clockLabel(7, 15)).toBe("quarter past seven");
-		expect(clockLabel(7, 30)).toBe("half past seven");
-		expect(clockLabel(7, 45)).toBe("quarter to eight");
-		expect(clockLabel(12, 0)).toBe("twelve o'clock");
-		expect(clockLabel(21, 0)).toBe("nine o'clock");
-	});
-	it("uses st, nd, rd and keeps 11 to 13 on th", () => {
-		expect(ordinal(1)).toBe("1st");
-		expect(ordinal(2)).toBe("2nd");
-		expect(ordinal(3)).toBe("3rd");
-		expect(ordinal(11)).toBe("11th");
-		expect(ordinal(12)).toBe("12th");
-		expect(ordinal(13)).toBe("13th");
-		expect(ordinal(21)).toBe("21st");
-		expect(ordinal(22)).toBe("22nd");
-		expect(ordinal(23)).toBe("23rd");
-		expect(ordinal(31)).toBe("31st");
-		for (let value = 1; value <= 31; value++) expect(ordinal(value)).toMatch(/^\d+(st|nd|rd|th)$/);
-	});
-	it("puts cities on the land the lessons name", () => {
-		expect(inside(PLACES.london.pin, GREAT_BRITAIN)).toBe(true);
-		expect(inside(PLACES.edinburgh.pin, GREAT_BRITAIN)).toBe(true);
-		expect(inside(PLACES.edinburgh.pin, SCOTLAND)).toBe(true);
-		expect(inside(PLACES.london.pin, ENGLAND)).toBe(true);
-		expect(inside(PLACES.cardiff.pin, WALES)).toBe(true);
-		expect(inside(PLACES.belfast.pin, NORTHERN_IRELAND)).toBe(true);
-		expect(inside(PLACES.dublin.pin, REPUBLIC_OF_IRELAND)).toBe(true);
-		expect(inside(PLACES.dublin.pin, NORTHERN_IRELAND)).toBe(false);
-		expect(inside(PLACES.cardiff.pin, GREAT_BRITAIN)).toBe(true);
-		expect(inside(PLACES.dublin.pin, IRELAND_ISLAND)).toBe(true);
-		expect(inside(PLACES.belfast.pin, IRELAND_ISLAND)).toBe(true);
-		expect(inside(PLACES.london.pin, IRELAND_ISLAND)).toBe(false);
-		expect(inside(PLACES.dublin.pin, GREAT_BRITAIN)).toBe(false);
-		expect(PLACES.edinburgh.pin[1]).toBeLessThan(PLACES.london.pin[1]);
-		expect(PLACES.belfast.pin[1]).toBeLessThan(PLACES.dublin.pin[1]);
-		expect(inside(PLACES.ottawa.pin, CANADA)).toBe(true);
-		expect(inside(PLACES.washington.pin, LOWER_48)).toBe(true);
-		expect(inside(PLACES.newYork.pin, LOWER_48)).toBe(true);
-		expect(inside(PLACES.washington.pin, CANADA)).toBe(false);
-		expect(inside([350, 60], ALASKA)).toBe(true);
-		expect(inside([350, 60], LOWER_48)).toBe(false);
-		expect(inside([360, 235], HAWAII)).toBe(true);
-		expect(inside([360, 235], LOWER_48)).toBe(false);
-		expect(PLACES.newYork.pin[0]).toBeGreaterThan(PLACES.washington.pin[0]);
-		expect(polygonArea(IRELAND_ISLAND)).toBeGreaterThan(polygonArea(WALES) * 2);
-		const landOf = {
-			england: ENGLAND,
-			scotland: SCOTLAND,
-			wales: WALES,
-			republic: REPUBLIC_OF_IRELAND,
-			"northern-ireland": NORTHERN_IRELAND,
-			canada: CANADA,
-			lower48: LOWER_48,
-		} as const;
-		for (const place of Object.values(PLACES)) {
-			expect(Math.hypot(place.pin[0] - place.labelAt[0], place.pin[1] - place.labelAt[1])).toBeLessThanOrEqual(15);
-			expect(inside(place.pin, landOf[place.land])).toBe(true);
-			expect(inside(place.labelAt, landOf[place.land])).toBe(true);
 		}
-		const britain = renderBritishIsles();
-		expect(britain).toContain("Northern Ireland");
-		expect(britain).toContain("Republic of");
-		expect(britain).toContain(">Irish<");
-		expect(britain).toContain(">Sea<");
-		const family = renderWorkshop(findLesson("e5-family")!);
-		expect(family).toContain("my aunt");
-		expect(family).toContain("my parents");
-		expect(family).toContain("her rabbit");
-		expect(family).not.toContain("our parents");
-		const distance = renderWorkshop(findLesson("e5-demonstratives")!);
-		expect(distance).toContain("this book");
-		expect(distance).toContain("that pen");
-		expect(distance).toContain("those bags");
 	});
 });
-
-function polygonArea(polygon: readonly MapPoint[]): number {
-	let sum = 0;
-	for (let index = 0; index < polygon.length; index++) {
-		const current = polygon[index];
-		const next = polygon[(index + 1) % polygon.length];
-		sum += current[0] * next[1] - next[0] * current[1];
-	}
-	return Math.abs(sum) / 2;
-}
 
 describe("answer handling, progress and routes", () => {
 	it("treats apostrophes as equal and keeps its distinct from it's", () => {
-		expect(normalise(" I'm ")).toBe("i'm");
-		expect(normalise("I’m")).toBe("i'm");
-		expect(normalise("its")).not.toBe(normalise("it's"));
-		const lesson = findLesson("e5-to-be")!;
-		expect(checkPractice(lesson.practice, ["is", "aren't"])).toEqual([true, true]);
+		expect(short("e5-to-be", ["is", "aren't"])).toEqual([true, true]);
+		expect(short("e5-to-be", ["is", "aren’t"])).toEqual([true, true]);
+		const its = { id: "x", kind: "type" as const, question: "", answers: ["its"], explain: "" };
+		expect(solves(its, " Its ")).toBe(true);
+		expect(solves(its, "it's")).toBe(false);
+		expect(solves(its, "it’s")).toBe(false);
 	});
-	it("requires workshop, checks and a real self-assessed draft", () => {
+	it("requires workshop, checks and a real self-assessed draft where writing is the competence", () => {
 		const progress = freshProgress();
-		const id = progress.activeLessonId;
+		const id = "e5-writing";
 		progress.quizDone.push(id);
 		progress.practiceDone.push(id);
-		updateDraft(progress, id, 1, "Hello, Mrs Taylor. I am Mia. Goodbye.");
+		updateDraft(progress, id, 1, "Dear Sam, I am in London. See you soon, Mia.");
 		progress.writingDone.push(writingKey(id, 1));
 		expect(isComplete(progress, id)).toBe(false);
 		progress.workshopDone.push(id);
 		expect(isComplete(progress, id)).toBe(true);
-		updateDraft(progress, id, 1, "Hello, Mr Taylor. I am Sam. Goodbye.");
+		updateDraft(progress, id, 1, "Dear Mia, I am in St Ives. See you soon, Sam.");
 		expect(isComplete(progress, id)).toBe(false);
 		expect(canReview(" ".repeat(100))).toBe(false);
 		expect(canAccept("Eine eigene vollständige Antwort.", [true, true, false])).toBe(false);

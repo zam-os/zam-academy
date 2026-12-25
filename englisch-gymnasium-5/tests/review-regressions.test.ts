@@ -1,13 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { findLesson } from "../src/curriculum";
-import { checkPractice } from "../src/practice";
-import { clockLabel } from "../src/workshop";
+import { solves } from "../src/studio/engine";
+import { studioLesson } from "../src/studio/content";
+import { practiceTasks } from "../src/studio/stars";
 
 describe("reviewed learner-facing language", () => {
 	it("asks for the spoken time in words and still rejects bare digits", () => {
-		const lesson = findLesson("e5-time")!;
-		expect(checkPractice(lesson.practice, ["7.30", "7.45"])).toEqual([false, false]);
-		expect(checkPractice(lesson.practice, ["past", "to"])).toEqual([true, true]);
+		const [, first, second] = practiceTasks(findLesson("e5-time")!, 1);
+		expect([solves(first, "past"), solves(second, "to")]).toEqual([true, true]);
+		expect([solves(first, "7.30"), solves(second, "7.45")]).toEqual([false, false]);
 	});
 	it("keeps goes with the o-rule and put on as a practised verb", () => {
 		expect(findLesson("e5-simple-present")!.paragraphs.join(" ")).toContain(
@@ -17,13 +18,14 @@ describe("reviewed learner-facing language", () => {
 			true,
 		);
 	});
-	it.each([
-		[0, 0, "midnight"],
-		[0, 30, "half past twelve"],
-		[12, 0, "twelve o'clock"],
-		[15, 30, "half past three"],
-		[21, 45, "quarter to ten"],
-	] as const)("reads %i:%i as %s", (hour, minute, expected) => {
-		expect(clockLabel(hour, minute)).toBe(expected);
+	it("reads the clock past and to the right hour", () => {
+		const { explore } = studioLesson("e5-time");
+		if (explore.kind !== "slide") throw new Error("time");
+		const said = ["seven o’clock", "quarter past seven", "half past seven", "quarter to eight", "eight o’clock"];
+		expect(explore.stops).toHaveLength(said.length);
+		said.forEach((words, i) => {
+			expect(explore.stops[i]).toContain(words);
+		});
+		expect(JSON.stringify(studioLesson("e5-time").pieces)).toContain("midnight");
 	});
 });

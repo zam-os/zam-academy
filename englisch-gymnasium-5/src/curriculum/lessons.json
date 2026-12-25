@@ -70,47 +70,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Lehrerin",
-					"before": "👩",
-					"after": "Mrs Taylor.",
-					"options": [
-						"Hello,",
-						"Bye,",
-						"No,"
-					],
-					"answer": "Hello,",
-					"explanation": "Die Anrede gehört zur Begrüßung."
-				},
-				{
-					"label": "Freund",
-					"before": "🧒",
-					"after": "Sam!",
-					"options": [
-						"Hi,",
-						"Goodbye,",
-						"Please,"
-					],
-					"answer": "Hi,",
-					"explanation": "Hi passt unter Freunden."
-				},
-				{
-					"label": "Angebot",
-					"before": "🍪",
-					"after": "please.",
-					"options": [
-						"Yes,",
-						"Hi,",
-						"Goodbye,"
-					],
-					"answer": "Yes,",
-					"explanation": "Yes, please nimmt ein Angebot an."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -183,47 +142,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Bitte",
-					"before": "📖",
-					"after": "your book.",
-					"options": [
-						"Open",
-						"Opening",
-						"Opens"
-					],
-					"answer": "Open",
-					"explanation": "Der Imperativ ist die Grundform."
-				},
-				{
-					"label": "Verbot",
-					"before": "🏃",
-					"after": "run.",
-					"options": [
-						"Don't",
-						"Not",
-						"No"
-					],
-					"answer": "Don't",
-					"explanation": "Don't steht vor der Grundform."
-				},
-				{
-					"label": "Hilfe",
-					"before": "🙋",
-					"after": "I don't understand.",
-					"options": [
-						"Sorry,",
-						"Hello,",
-						"Bye,"
-					],
-					"answer": "Sorry,",
-					"explanation": "Sorry leitet die Entschuldigung ein."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
@@ -298,47 +216,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "number",
-			"goals": [
-				{
-					"label": "Eins",
-					"before": "1",
-					"after": "",
-					"options": [
-						"1st",
-						"1nd",
-						"1th"
-					],
-					"answer": "1st",
-					"explanation": "1 bekommt st."
-				},
-				{
-					"label": "Zwölf",
-					"before": "12",
-					"after": "",
-					"options": [
-						"12th",
-						"12nd",
-						"12rd"
-					],
-					"answer": "12th",
-					"explanation": "12 bleibt bei th."
-				},
-				{
-					"label": "Einundzwanzig",
-					"before": "21",
-					"after": "",
-					"options": [
-						"21st",
-						"21th",
-						"21rd"
-					],
-					"answer": "21st",
-					"explanation": "21 folgt der Regel von 1."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -409,47 +286,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "clock",
-			"goals": [
-				{
-					"label": "Volle Stunde",
-					"before": "07:00",
-					"after": "",
-					"options": [
-						"seven o'clock",
-						"half past seven",
-						"quarter to seven"
-					],
-					"answer": "seven o'clock",
-					"explanation": "Eine volle Stunde heißt o'clock."
-				},
-				{
-					"label": "Halb",
-					"before": "07:30",
-					"after": "",
-					"options": [
-						"half past seven",
-						"half to seven",
-						"quarter past seven"
-					],
-					"answer": "half past seven",
-					"explanation": "30 Minuten sind half past."
-				},
-				{
-					"label": "Viertel vor",
-					"before": "07:45",
-					"after": "",
-					"options": [
-						"quarter to eight",
-						"quarter past eight",
-						"quarter to seven"
-					],
-					"answer": "quarter to eight",
-					"explanation": "45 Minuten liegen vor der nächsten Stunde."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -524,47 +360,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "UK",
-					"before": "🌍",
-					"after": "",
-					"options": [
-						"the UK",
-						"only Germany",
-						"a secret number"
-					],
-					"answer": "the UK",
-					"explanation": "Das UK ist ein englischsprachiges Land."
-				},
-				{
-					"label": "Zwischen Ländern",
-					"before": "↔",
-					"after": "countries.",
-					"options": [
-						"between",
-						"under",
-						"without"
-					],
-					"answer": "between",
-					"explanation": "between countries beschreibt den internationalen Gebrauch."
-				},
-				{
-					"label": "Variante",
-					"before": "🗣️",
-					"after": "variety.",
-					"options": [
-						"one",
-						"every",
-						"no"
-					],
-					"answer": "one",
-					"explanation": "In einem Text bleibt eine Varietät."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -637,47 +432,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "ich",
-					"before": "I",
-					"after": "sister",
-					"options": [
-						"my",
-						"me",
-						"I"
-					],
-					"answer": "my",
-					"explanation": "Vor dem Nomen steht my."
-				},
-				{
-					"label": "sie",
-					"before": "she",
-					"after": "brother",
-					"options": [
-						"her",
-						"she",
-						"its"
-					],
-					"answer": "her",
-					"explanation": "she verlangt her."
-				},
-				{
-					"label": "es",
-					"before": "it",
-					"after": "name",
-					"options": [
-						"its",
-						"it's",
-						"it"
-					],
-					"answer": "its",
-					"explanation": "its ist der Begleiter ohne Apostroph."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -748,47 +502,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "sie",
-					"before": "she",
-					"after": "at home.",
-					"options": [
-						"is",
-						"are",
-						"am"
-					],
-					"answer": "is",
-					"explanation": "she verlangt is."
-				},
-				{
-					"label": "wir",
-					"before": "we",
-					"after": "ready.",
-					"options": [
-						"are",
-						"is",
-						"am"
-					],
-					"answer": "are",
-					"explanation": "we verlangt are."
-				},
-				{
-					"label": "Antwort",
-					"before": "Are you ready?",
-					"after": "",
-					"options": [
-						"Yes, I am.",
-						"Yes, I'm.",
-						"Yes, I are."
-					],
-					"answer": "Yes, I am.",
-					"explanation": "Die bejahte Kurzantwort bleibt lang."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -861,47 +574,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "sie",
-					"before": "she",
-					"after": "a rabbit.",
-					"options": [
-						"has got",
-						"have got",
-						"is got"
-					],
-					"answer": "has got",
-					"explanation": "she verlangt has got."
-				},
-				{
-					"label": "Frage",
-					"before": "___ you got a bike?",
-					"after": "",
-					"options": [
-						"Have",
-						"Has",
-						"Do"
-					],
-					"answer": "Have",
-					"explanation": "you verlangt Have."
-				},
-				{
-					"label": "Antwort",
-					"before": "Have you got a computer?",
-					"after": "",
-					"options": [
-						"Yes, I have.",
-						"Yes, I have got.",
-						"Yes, I got."
-					],
-					"answer": "Yes, I have.",
-					"explanation": "got steht nicht in der Kurzantwort."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -972,47 +644,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "ein Bett",
-					"before": "🛏️",
-					"after": "a bed.",
-					"options": [
-						"There is",
-						"There are",
-						"There have"
-					],
-					"answer": "There is",
-					"explanation": "Ein Ding verlangt there is."
-				},
-				{
-					"label": "zwei Stühle",
-					"before": "🪑",
-					"after": "two chairs.",
-					"options": [
-						"There are",
-						"There is",
-						"There be"
-					],
-					"answer": "There are",
-					"explanation": "Mehrere Dinge verlangen there are."
-				},
-				{
-					"label": "Frage",
-					"before": "❓",
-					"after": "a desk?",
-					"options": [
-						"Is there",
-						"Are there",
-						"Has there"
-					],
-					"answer": "Is there",
-					"explanation": "Die Einzahlfrage beginnt mit Is there."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1085,47 +716,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Maus",
-					"before": "🐭",
-					"after": "",
-					"options": [
-						"mice",
-						"mouses",
-						"mousees"
-					],
-					"answer": "mice",
-					"explanation": "mouse wird zu mice."
-				},
-				{
-					"label": "Kind",
-					"before": "🧒",
-					"after": "",
-					"options": [
-						"children",
-						"childs",
-						"childes"
-					],
-					"answer": "children",
-					"explanation": "child wird zu children."
-				},
-				{
-					"label": "Pflege",
-					"before": "I",
-					"after": "the rabbit.",
-					"options": [
-						"look after",
-						"look under",
-						"look to"
-					],
-					"answer": "look after",
-					"explanation": "look after bedeutet sich kümmern."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1195,47 +785,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Apfel",
-					"before": "🍎",
-					"after": "apple",
-					"options": [
-						"an",
-						"a",
-						"the two"
-					],
-					"answer": "an",
-					"explanation": "apple beginnt mit einem Vokal."
-				},
-				{
-					"label": "Stunde",
-					"before": "⏱️",
-					"after": "hour",
-					"options": [
-						"an",
-						"a",
-						"some"
-					],
-					"answer": "an",
-					"explanation": "hour beginnt mit einem Vokallaut."
-				},
-				{
-					"label": "Uniform",
-					"before": "👕",
-					"after": "uniform",
-					"options": [
-						"a",
-						"an",
-						"the many"
-					],
-					"answer": "a",
-					"explanation": "Der erste Laut ist ein Konsonant."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1307,47 +856,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Objekt ich",
-					"before": "Sam knows",
-					"after": "",
-					"options": [
-						"me",
-						"I",
-						"my"
-					],
-					"answer": "me",
-					"explanation": "Nach dem Verb steht me."
-				},
-				{
-					"label": "Objekt er",
-					"before": "The present is for",
-					"after": "",
-					"options": [
-						"him",
-						"he",
-						"his"
-					],
-					"answer": "him",
-					"explanation": "Nach for steht him."
-				},
-				{
-					"label": "Objekt wir",
-					"before": "Mia helps",
-					"after": "",
-					"options": [
-						"us",
-						"we",
-						"our"
-					],
-					"answer": "us",
-					"explanation": "Nach dem Verb steht us."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1417,47 +925,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Person",
-					"before": "Anna",
-					"after": "dog",
-					"options": [
-						"Anna's",
-						"Anna",
-						"of Anna"
-					],
-					"answer": "Anna's",
-					"explanation": "Eine Person nimmt 's."
-				},
-				{
-					"label": "Kinder",
-					"before": "the",
-					"after": "room",
-					"options": [
-						"children's",
-						"childrens'",
-						"children of"
-					],
-					"answer": "children's",
-					"explanation": "children endet nicht auf s."
-				},
-				{
-					"label": "Ort",
-					"before": "the capital",
-					"after": "the UK",
-					"options": [
-						"of",
-						"'s",
-						"from the"
-					],
-					"answer": "of",
-					"explanation": "Einen Ort nennst du hier mit of."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1531,47 +998,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "nah, eins",
-					"before": "📍",
-					"after": "book",
-					"options": [
-						"this",
-						"these",
-						"those"
-					],
-					"answer": "this",
-					"explanation": "Ein nahes Ding heißt this."
-				},
-				{
-					"label": "weit, mehrere",
-					"before": "📦",
-					"after": "bags",
-					"options": [
-						"those",
-						"this",
-						"that"
-					],
-					"answer": "those",
-					"explanation": "Mehrere ferne Dinge heißen those."
-				},
-				{
-					"label": "Pronomen",
-					"before": "👉",
-					"after": "my bag.",
-					"options": [
-						"This is",
-						"This are",
-						"These is"
-					],
-					"answer": "This is",
-					"explanation": "Das Pronomen This steht mit is."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1643,47 +1069,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Angebot",
-					"before": "🧃",
-					"after": "juice?",
-					"options": [
-						"some",
-						"any",
-						"nothing"
-					],
-					"answer": "some",
-					"explanation": "Angebote nehmen some."
-				},
-				{
-					"label": "Verneinung",
-					"before": "I haven't got",
-					"after": "milk.",
-					"options": [
-						"any",
-						"some",
-						"somebody"
-					],
-					"answer": "any",
-					"explanation": "Verneinungen nehmen any."
-				},
-				{
-					"label": "Niemand",
-					"before": "There is",
-					"after": "in the room.",
-					"options": [
-						"nobody",
-						"anybody",
-						"not nobody"
-					],
-					"answer": "nobody",
-					"explanation": "nobody steht ohne zweite Verneinung."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -1757,47 +1142,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Bücher",
-					"before": "How",
-					"after": "books?",
-					"options": [
-						"many",
-						"much",
-						"a"
-					],
-					"answer": "many",
-					"explanation": "books ist zählbar."
-				},
-				{
-					"label": "Hausaufgaben",
-					"before": "How",
-					"after": "homework?",
-					"options": [
-						"much",
-						"many",
-						"a"
-					],
-					"answer": "much",
-					"explanation": "homework ist unzählbar."
-				},
-				{
-					"label": "Info",
-					"before": "a lot of",
-					"after": "",
-					"options": [
-						"information",
-						"informations",
-						"an information"
-					],
-					"answer": "information",
-					"explanation": "information hat hier kein Plural s."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1869,47 +1213,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Satz",
-					"before": "Anna",
-					"after": "a book.",
-					"options": [
-						"reads",
-						"read",
-						"book reads"
-					],
-					"answer": "reads",
-					"explanation": "Das Verb folgt dem Subjekt."
-				},
-				{
-					"label": "Ort und Zeit",
-					"before": "in the park",
-					"after": "",
-					"options": [
-						"on Mondays",
-						"Mondays on the",
-						"plays"
-					],
-					"answer": "on Mondays",
-					"explanation": "Die Zeit folgt dem Ort."
-				},
-				{
-					"label": "Verneinung",
-					"before": "She",
-					"after": "read comics.",
-					"options": [
-						"doesn't",
-						"not",
-						"don't"
-					],
-					"answer": "doesn't",
-					"explanation": "she verneint mit doesn't."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -1980,47 +1283,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Entscheidung",
-					"before": "___ she play tennis?",
-					"after": "",
-					"options": [
-						"Does",
-						"Do",
-						"Is"
-					],
-					"answer": "Does",
-					"explanation": "she verlangt Does."
-				},
-				{
-					"label": "Subjekt",
-					"before": "___ lives here?",
-					"after": "",
-					"options": [
-						"Who",
-						"Who does",
-						"Do who"
-					],
-					"answer": "Who",
-					"explanation": "who als Subjekt braucht kein does."
-				},
-				{
-					"label": "Besitz",
-					"before": "___ bag is this?",
-					"after": "",
-					"options": [
-						"Whose",
-						"Who's",
-						"Who"
-					],
-					"answer": "Whose",
-					"explanation": "Whose fragt nach dem Besitzer."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2090,47 +1352,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Grund",
-					"before": "I stay at home",
-					"after": "it is raining.",
-					"options": [
-						"because",
-						"when",
-						"that"
-					],
-					"answer": "because",
-					"explanation": "because nennt den Grund."
-				},
-				{
-					"label": "Zeit",
-					"before": "___ I get home,",
-					"after": "I do my homework.",
-					"options": [
-						"When",
-						"Because",
-						"That"
-					],
-					"answer": "When",
-					"explanation": "When nennt den Zeitpunkt."
-				},
-				{
-					"label": "Objekt",
-					"before": "I know",
-					"after": "she is at home.",
-					"options": [
-						"that",
-						"because",
-						"when"
-					],
-					"answer": "that",
-					"explanation": "that leitet den Objektsatz ein."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2203,47 +1424,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "become",
-					"before": "to become",
-					"after": "",
-					"options": [
-						"werden",
-						"bekommen",
-						"bedeuten"
-					],
-					"answer": "werden",
-					"explanation": "become heißt werden."
-				},
-				{
-					"label": "Fahrrad",
-					"before": "I",
-					"after": "my bike.",
-					"options": [
-						"ride",
-						"drive",
-						"go"
-					],
-					"answer": "ride",
-					"explanation": "Das Fahrrad gehört zu ride."
-				},
-				{
-					"label": "Kurzform",
-					"before": "I am",
-					"after": "",
-					"options": [
-						"I'm",
-						"its",
-						"I'am"
-					],
-					"answer": "I'm",
-					"explanation": "I'm ist die Kurzform von I am."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2314,47 +1494,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "dritte Person",
-					"before": "she",
-					"after": "tennis.",
-					"options": [
-						"plays",
-						"play",
-						"playing"
-					],
-					"answer": "plays",
-					"explanation": "she bekommt s."
-				},
-				{
-					"label": "Zischlaut",
-					"before": "she",
-					"after": "a film.",
-					"options": [
-						"watches",
-						"watchs",
-						"watch"
-					],
-					"answer": "watches",
-					"explanation": "Nach ch kommt es."
-				},
-				{
-					"label": "Frage",
-					"before": "___ he play tennis?",
-					"after": "",
-					"options": [
-						"Does",
-						"Do",
-						"Is"
-					],
-					"answer": "Does",
-					"explanation": "he fragt mit Does."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2427,47 +1566,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "jetzt",
-					"before": "She",
-					"after": "reading now.",
-					"options": [
-						"is",
-						"does",
-						"did"
-					],
-					"answer": "is",
-					"explanation": "Die Verlaufsform braucht is."
-				},
-				{
-					"label": "Gewohnheit",
-					"before": "She",
-					"after": "to school every day.",
-					"options": [
-						"walks",
-						"is walking",
-						"walk"
-					],
-					"answer": "walks",
-					"explanation": "every day nennt die Gewohnheit."
-				},
-				{
-					"label": "Schreibung",
-					"before": "sit",
-					"after": "",
-					"options": [
-						"sitting",
-						"siting",
-						"sittinging"
-					],
-					"answer": "sitting",
-					"explanation": "Der Konsonant wird verdoppelt."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2538,47 +1636,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Können",
-					"before": "I",
-					"after": "swim.",
-					"options": [
-						"can",
-						"must",
-						"needn't"
-					],
-					"answer": "can",
-					"explanation": "can nennt die Fähigkeit."
-				},
-				{
-					"label": "Verbot",
-					"before": "You",
-					"after": "run.",
-					"options": [
-						"mustn't",
-						"needn't",
-						"don't must"
-					],
-					"answer": "mustn't",
-					"explanation": "mustn't ist das Verbot."
-				},
-				{
-					"label": "Nicht nötig",
-					"before": "You",
-					"after": "shout.",
-					"options": [
-						"needn't",
-						"mustn't",
-						"can to"
-					],
-					"answer": "needn't",
-					"explanation": "needn't heißt nicht nötig."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2652,47 +1709,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Geschmack",
-					"before": "I like",
-					"after": "",
-					"options": [
-						"reading",
-						"to reading",
-						"read"
-					],
-					"answer": "reading",
-					"explanation": "like doing nennt den Geschmack."
-				},
-				{
-					"label": "Wunsch",
-					"before": "I'd like",
-					"after": "read.",
-					"options": [
-						"to",
-						"doing",
-						"for"
-					],
-					"answer": "to",
-					"explanation": "Der Wunsch nimmt to."
-				},
-				{
-					"label": "Nein",
-					"before": "I don't like spinach. I don't",
-					"after": "",
-					"options": [
-						"either",
-						"too",
-						"neither not"
-					],
-					"answer": "either",
-					"explanation": "either nimmt das Nein auf."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2764,47 +1780,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "sein",
-					"before": "she",
-					"after": "at home.",
-					"options": [
-						"was",
-						"were",
-						"is"
-					],
-					"answer": "was",
-					"explanation": "she verlangt was."
-				},
-				{
-					"label": "gehen",
-					"before": "we",
-					"after": "to the park.",
-					"options": [
-						"went",
-						"goed",
-						"go"
-					],
-					"answer": "went",
-					"explanation": "go wird zu went."
-				},
-				{
-					"label": "Frage",
-					"before": "___ she play?",
-					"after": "",
-					"options": [
-						"Did",
-						"Does",
-						"Was"
-					],
-					"answer": "Did",
-					"explanation": "Die Vergangenheit fragt mit Did."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -2875,47 +1850,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Montag",
-					"before": "On Monday I have",
-					"after": "",
-					"options": [
-						"English",
-						"the Monday",
-						"at English"
-					],
-					"answer": "English",
-					"explanation": "Das Fach folgt auf have."
-				},
-				{
-					"label": "Pause",
-					"before": "At",
-					"after": "I talk to Sam.",
-					"options": [
-						"break",
-						"the break time of",
-						"homework"
-					],
-					"answer": "break",
-					"explanation": "break ist die Pause."
-				},
-				{
-					"label": "Hausaufgabe",
-					"before": "I do my",
-					"after": "",
-					"options": [
-						"homework",
-						"homeworks",
-						"a homework"
-					],
-					"answer": "homework",
-					"explanation": "homework bleibt unzählbar."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -2989,47 +1923,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "dialogue",
-			"goals": [
-				{
-					"label": "Bestellung",
-					"before": "I'd like a",
-					"after": "please.",
-					"options": [
-						"sandwich",
-						"sandwichs",
-						"breads"
-					],
-					"answer": "sandwich",
-					"explanation": "Die Bestellung nennt das Lebensmittel."
-				},
-				{
-					"label": "Preis",
-					"before": "How",
-					"after": "is the juice?",
-					"options": [
-						"much",
-						"many",
-						"often"
-					],
-					"answer": "much",
-					"explanation": "Der Preis von juice fragt mit much."
-				},
-				{
-					"label": "Stückzahl",
-					"before": "How",
-					"after": "apples?",
-					"options": [
-						"many",
-						"much",
-						"any"
-					],
-					"answer": "many",
-					"explanation": "Äpfel fragt man mit many."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -3101,47 +1994,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "anziehen",
-					"before": "I",
-					"after": "my jacket.",
-					"options": [
-						"put on",
-						"take off",
-						"look after"
-					],
-					"answer": "put on",
-					"explanation": "put on zieht an."
-				},
-				{
-					"label": "ausziehen",
-					"before": "I",
-					"after": "my cap.",
-					"options": [
-						"take off",
-						"put on",
-						"take on"
-					],
-					"answer": "take off",
-					"explanation": "take off zieht aus."
-				},
-				{
-					"label": "Hose",
-					"before": "a pair of",
-					"after": "",
-					"options": [
-						"trousers",
-						"trouser",
-						"a trousers"
-					],
-					"answer": "trousers",
-					"explanation": "trousers steht im Plural."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -3215,47 +2067,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "aufstehen",
-					"before": "I",
-					"after": "at seven.",
-					"options": [
-						"get up",
-						"go up",
-						"put up"
-					],
-					"answer": "get up",
-					"explanation": "get up heißt aufstehen."
-				},
-				{
-					"label": "Frühstück",
-					"before": "I",
-					"after": "breakfast.",
-					"options": [
-						"have",
-						"do",
-						"eat a"
-					],
-					"answer": "have",
-					"explanation": "have breakfast ist die feste Verbindung."
-				},
-				{
-					"label": "Häufigkeit",
-					"before": "I",
-					"after": "get up at seven.",
-					"options": [
-						"usually",
-						"get usually",
-						"o'clock"
-					],
-					"answer": "usually",
-					"explanation": "usually steht vor dem Vollverb."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -3328,47 +2139,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Weihnachten",
-					"before": "At Christmas many",
-					"after": "give presents.",
-					"options": [
-						"families",
-						"everybody",
-						"all the country"
-					],
-					"answer": "families",
-					"explanation": "families lässt Unterschiede zu."
-				},
-				{
-					"label": "Geburtstag",
-					"before": "Happy",
-					"after": "Sam.",
-					"options": [
-						"birthday",
-						"Christmas",
-						"fireworks"
-					],
-					"answer": "birthday",
-					"explanation": "Der Gruß nennt birthday."
-				},
-				{
-					"label": "Vergleich",
-					"before": "My family",
-					"after": "a special meal.",
-					"options": [
-						"has",
-						"have got everybody",
-						"must all"
-					],
-					"answer": "has",
-					"explanation": "my family steht in der Einzahl mit has."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -3446,47 +2216,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "UK",
-					"before": "The UK includes",
-					"after": "",
-					"options": [
-						"Northern Ireland",
-						"the Republic of Ireland only",
-						"only London"
-					],
-					"answer": "Northern Ireland",
-					"explanation": "Northern Ireland gehört zum UK."
-				},
-				{
-					"label": "Insel",
-					"before": "Great Britain is",
-					"after": "",
-					"options": [
-						"an island",
-						"a city",
-						"the Republic"
-					],
-					"answer": "an island",
-					"explanation": "Great Britain ist eine Insel."
-				},
-				{
-					"label": "Dublin",
-					"before": "Dublin is the capital of",
-					"after": "",
-					"options": [
-						"the Republic of Ireland",
-						"the UK",
-						"Scotland"
-					],
-					"answer": "the Republic of Ireland",
-					"explanation": "Dublin gehört zur Republic of Ireland."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -3562,47 +2291,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Fluss",
-					"before": "London is on the",
-					"after": "",
-					"options": [
-						"Thames",
-						"Rhine",
-						"Danube"
-					],
-					"answer": "Thames",
-					"explanation": "London liegt an der Themse."
-				},
-				{
-					"label": "Palast",
-					"before": "The monarch's residence is",
-					"after": "",
-					"options": [
-						"Buckingham Palace",
-						"Big Ben",
-						"the Thames"
-					],
-					"answer": "Buckingham Palace",
-					"explanation": "Der Palast ist die Residenz."
-				},
-				{
-					"label": "Glocke",
-					"before": "Big Ben is the",
-					"after": "",
-					"options": [
-						"great bell",
-						"capital",
-						"river"
-					],
-					"answer": "great bell",
-					"explanation": "Big Ben ist der Spitzname der Glocke."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -3682,47 +2370,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Hauptstadt",
-					"before": "The capital is",
-					"after": "",
-					"options": [
-						"Washington, D.C.",
-						"New York City",
-						"Ottawa"
-					],
-					"answer": "Washington, D.C.",
-					"explanation": "Die Hauptstadt der USA ist Washington, D.C."
-				},
-				{
-					"label": "Stadt",
-					"before": "A large city in New York State is",
-					"after": "",
-					"options": [
-						"New York City",
-						"Washington, D.C.",
-						"London"
-					],
-					"answer": "New York City",
-					"explanation": "New York City ist nicht die Hauptstadt."
-				},
-				{
-					"label": "Kanada",
-					"before": "The capital of Canada is",
-					"after": "",
-					"options": [
-						"Ottawa",
-						"Toronto",
-						"Washington, D.C."
-					],
-					"answer": "Ottawa",
-					"explanation": "Ottawa ist die Hauptstadt Kanadas."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -3794,47 +2441,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Thema",
-					"before": "The text is about",
-					"after": "",
-					"options": [
-						"a pet",
-						"a train",
-						"a mountain"
-					],
-					"answer": "a pet",
-					"explanation": "Das Thema sind Haustiere."
-				},
-				{
-					"label": "Detail",
-					"before": "The rabbit is",
-					"after": "",
-					"options": [
-						"white",
-						"black",
-						"brown"
-					],
-					"answer": "white",
-					"explanation": "Die Farbe ist white."
-				},
-				{
-					"label": "Gefühl",
-					"before": "Mia is",
-					"after": "",
-					"options": [
-						"happy",
-						"angry",
-						"late"
-					],
-					"answer": "happy",
-					"explanation": "Das Gefühl ist deutlich happy."
-				}
-			]
-		},
 		"listening": true,
 		"speaking": false
 	},
@@ -3905,47 +2511,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Ort",
-					"before": "Mia is in",
-					"after": "",
-					"options": [
-						"London",
-						"the lion",
-						"Ottawa"
-					],
-					"answer": "London",
-					"explanation": "Die Postkarte nennt London."
-				},
-				{
-					"label": "Fluss",
-					"before": "She can see the",
-					"after": "",
-					"options": [
-						"Thames",
-						"lion",
-						"zoo"
-					],
-					"answer": "Thames",
-					"explanation": "Die Themse ist das Detail."
-				},
-				{
-					"label": "Tier",
-					"before": "The big animal is a",
-					"after": "",
-					"options": [
-						"lion",
-						"rabbit",
-						"fish"
-					],
-					"answer": "lion",
-					"explanation": "Der Löwe ist groß."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": false
@@ -4022,47 +2587,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Zeit",
-					"before": "open from",
-					"after": "",
-					"options": [
-						"10 am to 4 pm",
-						"10 am to 6 pm",
-						"9 am to 4 pm"
-					],
-					"answer": "10 am to 4 pm",
-					"explanation": "10 bis 16 Uhr wird zu 10 am to 4 pm."
-				},
-				{
-					"label": "Preis",
-					"before": "Tickets cost",
-					"after": "",
-					"options": [
-						"4 euros",
-						"4 dollars",
-						"free"
-					],
-					"answer": "4 euros",
-					"explanation": "Die übliche Mehrzahl ist euros."
-				},
-				{
-					"label": "Bitte",
-					"before": "Please bring",
-					"after": "",
-					"options": [
-						"juice",
-						"a lion",
-						"homework"
-					],
-					"answer": "juice",
-					"explanation": "Die Bitte nennt juice."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": true
 	},
@@ -4134,47 +2658,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Postkarte",
-					"before": "___ Sam, I am in London.",
-					"after": "",
-					"options": [
-						"Dear",
-						"Hi Sir",
-						"In"
-					],
-					"answer": "Dear",
-					"explanation": "Die Postkarte beginnt mit Dear."
-				},
-				{
-					"label": "E-Mail",
-					"before": "___ Sam, I have PE.",
-					"after": "",
-					"options": [
-						"Hi",
-						"Dear Sir",
-						"Whose"
-					],
-					"answer": "Hi",
-					"explanation": "Die E-Mail an die Freundin beginnt mit Hi."
-				},
-				{
-					"label": "Bild",
-					"before": "In the picture",
-					"after": "a lion.",
-					"options": [
-						"there is",
-						"there are",
-						"whose is"
-					],
-					"answer": "there is",
-					"explanation": "Ein Löwe verlangt there is."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -4244,47 +2727,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sound",
-			"goals": [
-				{
-					"label": "kurzes i",
-					"before": "/ɪ/",
-					"after": "",
-					"options": [
-						"ship",
-						"sheep",
-						"shape"
-					],
-					"answer": "ship",
-					"explanation": "ship hat den kurzen Laut."
-				},
-				{
-					"label": "langes i",
-					"before": "/iː/",
-					"after": "",
-					"options": [
-						"sheep",
-						"ship",
-						"shop"
-					],
-					"answer": "sheep",
-					"explanation": "sheep hat den langen Laut."
-				},
-				{
-					"label": "stimmloses th",
-					"before": "/θ/",
-					"after": "",
-					"options": [
-						"think",
-						"this",
-						"sink"
-					],
-					"answer": "think",
-					"explanation": "think beginnt mit /θ/."
-				}
-			]
 		},
 		"listening": true,
 		"speaking": false
@@ -4357,47 +2799,6 @@
 				"language": "de"
 			}
 		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Feld",
-					"before": "food",
-					"after": "",
-					"options": [
-						"bread",
-						"because",
-						"whose"
-					],
-					"answer": "bread",
-					"explanation": "bread gehört zum Wortfeld food."
-				},
-				{
-					"label": "chunk",
-					"before": "",
-					"after": "",
-					"options": [
-						"I'd like",
-						"like would",
-						"informations"
-					],
-					"answer": "I'd like",
-					"explanation": "I'd like ist ein chunk."
-				},
-				{
-					"label": "Fehler",
-					"before": "he",
-					"after": "football.",
-					"options": [
-						"plays",
-						"play",
-						"playing yesterday"
-					],
-					"answer": "plays",
-					"explanation": "he verlangt plays."
-				}
-			]
-		},
 		"listening": false,
 		"speaking": false
 	},
@@ -4468,47 +2869,6 @@
 				],
 				"language": "de"
 			}
-		},
-		"workshop": {
-			"kind": "sentence",
-			"goals": [
-				{
-					"label": "Reim eins",
-					"before": "star",
-					"after": "",
-					"options": [
-						"are",
-						"sky",
-						"high"
-					],
-					"answer": "are",
-					"explanation": "star reimt sich auf are."
-				},
-				{
-					"label": "Reim zwei",
-					"before": "high",
-					"after": "",
-					"options": [
-						"sky",
-						"star",
-						"are"
-					],
-					"answer": "sky",
-					"explanation": "high reimt sich auf sky."
-				},
-				{
-					"label": "Zeile",
-					"before": "little",
-					"after": "",
-					"options": [
-						"star",
-						"sky",
-						"diamond"
-					],
-					"answer": "star",
-					"explanation": "little star ist die erste Zeile."
-				}
-			]
 		},
 		"listening": false,
 		"speaking": true
