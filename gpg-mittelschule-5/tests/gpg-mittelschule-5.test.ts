@@ -9,17 +9,9 @@ import {
   SOURCES,
   STAGES,
 } from "../src/curriculum";
-import { FIGURES, renderFigure } from "../src/figures";
+import { canAccept, canReview, esc } from "../src/practice";
 import {
-  BAVARIA_CITIES,
-  CONTINENT_MARKERS,
-  MAPS,
-  ROME_MARKERS,
-} from "../src/figures/maps";
-import {
-  completion,
   freshProgress,
-  isComplete,
   loadProgress,
   parseProgress,
   saveProgress,
@@ -27,20 +19,13 @@ import {
   writingKey,
 } from "../src/storage/progress";
 import {
-  canAcceptSelfAssessment,
-  canReviewDraft,
-  checkWorkshop,
-  esc,
-  initialOrder,
-  moveEntry,
-  shuffle,
-} from "../src/workshop";
-import {
   lessonLink,
   parseTrainingDeepLink,
   ZAM_ACADEMY_APP_URL,
   ZAM_CELL_ID,
 } from "../src/zam/zam-link";
+import { MAPS } from "../src/studio/scenes/maps";
+import mainSource from "../src/main.ts?raw";
 import contract from "./fixtures/public-contract.json";
 
 const items = cell.atoms.flatMap((a) => a.practice_items);
@@ -57,11 +42,6 @@ const learnerText = (l: (typeof LESSONS)[number]) =>
     l.quiz.answer,
     ...l.quiz.wrong,
     l.quiz.explanation,
-    l.workshop.title,
-    l.workshop.instruction,
-    ...l.workshop.categories,
-    ...l.workshop.entries.flatMap((e) => [e.text, e.feedback]),
-    l.workshop.conclusion,
     ...Object.values(l.tasks).flatMap((t) => [
       t.prompt,
       t.model,
@@ -123,7 +103,7 @@ describe("GPG 5 curriculum and teaching material", () => {
   });
 
   it.each(LESSONS)(
-    "provides explanation, checks, a figure and two distinct tasks: $id",
+    "provides explanation, checks and two distinct tasks: $id",
     (l) => {
       expect(l.id).toMatch(/^gpg5-[a-z0-9-]+$/);
       expect(l.paragraphs).toHaveLength(2);
@@ -134,8 +114,6 @@ describe("GPG 5 curriculum and teaching material", () => {
       expect(l.sourceIds[0]).toBe("lehrplan");
       for (const id of l.sourceIds)
         expect(SOURCES.find((s) => s.id === id)?.url).toMatch(/^https:\/\//);
-      expect(l.figures.length).toBeGreaterThan(0);
-      for (const id of l.figures) expect(FIGURES[id]).toBeDefined();
       expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
       expect(l.tasks[1].model).not.toBe(l.tasks[2].model);
       for (const t of Object.values(l.tasks)) {
@@ -180,140 +158,26 @@ describe("GPG 5 curriculum and teaching material", () => {
   });
 });
 
-describe("figures and maps", () => {
-  it.each(Object.keys(FIGURES))("renders an accessible, finite SVG: %s", (id) => {
-    const html = renderFigure(id);
-    expect(html).toMatch(/^<figure class="lesson-figure"/);
-    expect(html).toMatch(/<svg class="figure-svg" viewBox="0 0 \d+ \d+"/);
-    expect(html).toMatch(/role="img" aria-label="[^"]{40,}"/);
-    expect(html).not.toMatch(/NaN|undefined|Infinity/);
-    expect(FIGURES[id].caption.length).toBeGreaterThan(20);
-  });
-
-  it("uses every figure in a lesson and keeps simplified drawings labelled", () => {
-    const used = new Set(LESSONS.flatMap((l) => l.figures));
-    expect([...used].sort()).toEqual(Object.keys(FIGURES).sort());
-    for (const id of ["sonnensystem", "rom-karte", "klimazonen", "landschaften-profil", "limes-karte"])
-      expect(FIGURES[id].caption).toMatch(/vereinfacht|nicht maßstabsgetreu|überhöht|Skizze/i);
-    expect(renderFigure("missing")).toBe("");
-  });
-
-  it("draws the farmers, not the slaves, as the widest layer of the pyramid", () => {
-    const svg = renderFigure("pyramide");
-    expect(svg).toContain("Bauern: die größte Gruppe");
-    expect(svg).toContain("kleine Gruppe, oft Kriegsgefangene");
-    const layer = (cls: string) =>
-      [...svg.matchAll(new RegExp(`<path class="${cls}" d="([^"]+)"`, "g"))].flatMap(
-        (m) => [...m[1].matchAll(/[ML]([\d.]+) /g)].map((x) => Number(x[1])),
-      );
-    const width = (xs: number[]) => Math.max(...xs) - Math.min(...xs);
-    for (const upper of ["layer-1", "layer-2", "layer-3", "layer-4"])
-      expect(width(layer("layer-5"))).toBeGreaterThan(width(layer(upper)));
-    const slaves = svg.match(/<rect class="layer-6"[^>]*width="(\d+)"/)!;
-    expect(Number(slaves[1])).toBeLessThan(width(layer("layer-5")) / 3);
-    const lesson = findLesson("gpg5-pyramide")!;
-    expect(lesson.quiz.answer).toBe("die Bauern");
-    expect(lesson.paragraphs.join(" ")).toContain("Sklaven und Unfreie, oft Kriegsgefangene, waren eine kleine Gruppe");
-  });
-
-  it("keeps Europe in Europe: no French Guiana or Siberia in the purple area", () => {
+describe("the map data", () => {
+  it("keeps Europe in Europe: no French Guiana or Siberia in its area", () => {
     const europe = MAPS.world.layers.continents.find((c) => c.id === "Europe")!;
     const xs = [...europe.d.matchAll(/[ML](-?[\d.]+) /g)].map((m) => Number(m[1]));
     const lonOf = (x: number) => x / (MAPS.world.proj.k * MAPS.world.proj.c) + MAPS.world.proj.lonMin;
     expect(lonOf(Math.min(...xs))).toBeGreaterThan(-32);
     expect(lonOf(Math.max(...xs))).toBeLessThanOrEqual(60.5);
   });
-
-  it("numbers map markers to match the workshops that ask for them", () => {
-    const continents = findLesson("gpg5-kontinente")!.workshop;
-    expect(continents.entries.map((e) => e.text)).toEqual(
-      CONTINENT_MARKERS.map(([, , n]) => `Nummer ${n}`),
-    );
-    const bavaria = findLesson("gpg5-bayern")!.workshop;
-    expect(bavaria.entries.map((e) => e.text)).toEqual(
-      BAVARIA_CITIES.map(([, , n]) => `Nummer ${n}`),
-    );
-    const rome = findLesson("gpg5-rom-reich")!.workshop;
-    expect(rome.entries.map((e) => e.text.split(":")[0])).toEqual(
-      ROME_MARKERS.map(([, , n]) => `Nummer ${n}`),
-    );
+  it("says in the app that pictures and maps are simplified", () => {
+    expect(mainSource).toContain("vereinfachte Zeichnungen, nicht maßstabsgetreu");
+    expect(mainSource).toContain("Natural Earth (gemeinfrei)");
   });
 });
 
-describe("interactive workshops", () => {
-  it.each(LESSONS)(
-    "is solvable, not solved at the start and rejects wrong input: $id",
-    (l) => {
-      const work = l.workshop;
-      const right =
-        work.kind === "timeline"
-          ? work.entries.map((_, i) => i)
-          : work.entries.map((e) => e.target);
-      expect(checkWorkshop(work, right).every(Boolean)).toBe(true);
-      for (const wrong of [
-        [],
-        right.map(() => -1),
-        right.map(() => 999),
-        [...right, 0],
-      ])
-        expect(checkWorkshop(work, wrong).every(Boolean)).toBe(false);
-      expect(work.entries.length).toBeGreaterThanOrEqual(4);
-      if (work.kind === "timeline") {
-        expect(work.categories).toEqual([]);
-        expect(
-          checkWorkshop(
-            work,
-            right.map(() => 0),
-          ).every(Boolean),
-        ).toBe(false);
-        for (let seed = 0; seed < 20; seed++) {
-          const order = initialOrder(work, `${l.id}:${seed}`);
-          expect([...order].sort((a, b) => a - b)).toEqual(right);
-          expect(checkWorkshop(work, order).every(Boolean)).toBe(false);
-        }
-        expect(checkWorkshop(work, initialOrder(work, l.id)).every(Boolean)).toBe(false);
-      } else {
-        expect(work.categories.length).toBeGreaterThanOrEqual(2);
-        // Every category is needed, so guessing one answer for all fails.
-        expect(new Set(right).size).toBe(work.categories.length);
-        for (let c = 0; c < work.categories.length; c++)
-          expect(checkWorkshop(work, right.map(() => c)).every(Boolean)).toBe(false);
-      }
-    },
-  );
-
-  it("moves timeline entries without mutating or dropping data", () => {
-    const order = [2, 0, 1];
-    expect(moveEntry(order, 0, 1)).toEqual([0, 2, 1]);
-    expect(moveEntry(order, 0, -1)).toEqual(order);
-    expect(order).toEqual([2, 0, 1]);
-    expect(shuffle([0, 1, 2], "seed")).toEqual(shuffle([0, 1, 2], "seed"));
-  });
-
-  it("requires a draft and all criteria; Level 2 alone does not complete a lesson", () => {
-    expect(canReviewDraft("   ")).toBe(false);
-    expect(
-      canAcceptSelfAssessment("Ein ausführlicher eigener Gedankengang.", [
-        true,
-        true,
-        false,
-      ]),
-    ).toBe(false);
-    expect(
-      canAcceptSelfAssessment("Ein ausführlicher eigener Gedankengang.", [
-        true,
-        true,
-        true,
-      ]),
-    ).toBe(true);
-    const p = freshProgress(),
-      id = p.activeLessonId;
-    p.quizDone.push(id);
-    p.workshopDone.push(id);
-    p.writingDone.push(writingKey(id, 2));
-    expect(isComplete(p, id)).toBe(false);
-    p.writingDone.push(writingKey(id, 1));
-    expect(completion(p)).toEqual({ completed: 1, total: 34, percent: 3 });
+describe("own texts", () => {
+  it("can be compared only when there is a text and all criteria are checked", () => {
+    expect(canReview("   ")).toBe(false);
+    const text = "Ein ausführlicher eigener Gedankengang.";
+    expect(canAccept(text, [true, true, false])).toBe(false);
+    expect(canAccept(text, [true, true, true])).toBe(true);
   });
 });
 
@@ -347,7 +211,7 @@ describe("offline progress and links", () => {
         .drafts[key],
     ).toHaveLength(8000);
   });
-  it("survives blocked storage and escapes entered text", async () => {
+  it("survives blocked storage and escapes entered text", () => {
     vi.stubGlobal("localStorage", {
       getItem() {
         throw Error("blocked");
@@ -358,7 +222,7 @@ describe("offline progress and links", () => {
     });
     try {
       expect(loadProgress()).toEqual(freshProgress());
-      expect(await saveProgress(freshProgress())).toBe(false);
+      expect(saveProgress(freshProgress(), freshProgress())).toBe(false);
     } finally {
       vi.unstubAllGlobals();
     }

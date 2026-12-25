@@ -15,9 +15,6 @@
       "lehrplan",
       "kzm-vorgeschichte"
     ],
-    "figures": [
-      "zeitleiste"
-    ],
     "quiz": {
       "question": "Was war früher?",
       "answer": "300 v. Chr.",
@@ -26,45 +23,6 @@
         "100 n. Chr."
       ],
       "explanation": "Vor Christus zählen die Jahre rückwärts. Von 300 v. Chr. vergingen noch 100 Jahre bis 200 v. Chr."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Jahreszahlen ordnen",
-      "instruction": "Bringe die Jahreszahlen mit den Pfeilen in zeitliche Reihenfolge: das früheste Jahr nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "1200 v. Chr.",
-          "target": 0,
-          "feedback": "Die größte Zahl vor Christus liegt am weitesten zurück."
-        },
-        {
-          "text": "800 v. Chr.",
-          "target": 1,
-          "feedback": "800 v. Chr. kommt 400 Jahre nach 1200 v. Chr."
-        },
-        {
-          "text": "30 v. Chr.",
-          "target": 2,
-          "feedback": "30 v. Chr. liegt kurz vor Christi Geburt."
-        },
-        {
-          "text": "50 n. Chr.",
-          "target": 3,
-          "feedback": "Nach Christus werden die Zahlen wieder größer."
-        },
-        {
-          "text": "800 n. Chr.",
-          "target": 4,
-          "feedback": "800 n. Chr. liegt 750 Jahre nach 50 n. Chr."
-        },
-        {
-          "text": "2026 n. Chr.",
-          "target": 5,
-          "feedback": "Das ist heute."
-        }
-      ],
-      "conclusion": "Vor Christus: große Zahl zuerst. Nach Christus: kleine Zahl zuerst. Christi Geburt liegt dazwischen."
     },
     "tasks": {
       "1": {
@@ -112,9 +70,6 @@
       "kx-steinzeit",
       "archaeologie-bayern"
     ],
-    "figures": [
-      "altsteinzeit"
-    ],
     "quiz": {
       "question": "Warum zogen die Menschen in der Altsteinzeit immer wieder weiter?",
       "answer": "Sie folgten den Tierherden, die sie jagten.",
@@ -123,49 +78,6 @@
         "Sie mussten Steuern an einen König zahlen."
       ],
       "explanation": "Jäger und Sammler hatten keine Felder. Ihre Nahrung zog mit den Herden weiter, also zogen auch sie weiter."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Wofür brauchten sie das?",
-      "instruction": "Ordne jede Tätigkeit zu: Ging es um Nahrung, um Wohnen und Wärme oder um Werkzeug? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "Nahrung",
-        "Wohnen und Wärme",
-        "Werkzeug"
-      ],
-      "entries": [
-        {
-          "text": "eine Rentierherde mit Speeren jagen",
-          "target": 0,
-          "feedback": "Fleisch war eine wichtige Nahrung."
-        },
-        {
-          "text": "Beeren, Nüsse und Wurzeln sammeln",
-          "target": 0,
-          "feedback": "Gesammelte Pflanzen ergänzten das Fleisch."
-        },
-        {
-          "text": "ein Zelt aus Stangen und Fellen aufbauen",
-          "target": 1,
-          "feedback": "Zelte ließen sich abbauen und mitnehmen."
-        },
-        {
-          "text": "das Feuer im Lager am Brennen halten",
-          "target": 1,
-          "feedback": "Feuer wärmte, gab Licht und hielt Tiere fern."
-        },
-        {
-          "text": "aus Feuerstein einen Faustkeil schlagen",
-          "target": 2,
-          "feedback": "Der Faustkeil diente zum Schneiden, Schaben und Hacken."
-        },
-        {
-          "text": "aus einem Knochen eine Nähnadel schnitzen",
-          "target": 2,
-          "feedback": "Mit Nadeln nähten sie Kleidung aus Fellen."
-        }
-      ],
-      "conclusion": "Jäger und Sammler nutzten, was die Natur ihnen bot. Ihr Leben war bestimmt von der Jagd und vom Weiterziehen."
     },
     "tasks": {
       "1": {
@@ -213,9 +125,6 @@
       "kx-steinzeit",
       "archaeologie-bayern"
     ],
-    "figures": [
-      "jungsteinzeit"
-    ],
     "quiz": {
       "question": "Was bedeutet „sesshaft“?",
       "answer": "an einem festen Ort wohnen bleiben",
@@ -224,48 +133,6 @@
         "nur in Höhlen wohnen"
       ],
       "explanation": "Wer Felder hat, muss säen, pflegen und ernten. Deshalb blieben die Menschen am selben Ort und bauten feste Häuser."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Altsteinzeit oder Jungsteinzeit?",
-      "instruction": "Vergleiche die beiden Lebensweisen. Ordne jede Aussage der passenden Zeit zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Altsteinzeit",
-        "Jungsteinzeit"
-      ],
-      "entries": [
-        {
-          "text": "Eine Familie wohnt mit anderen in einem großen Langhaus im Dorf.",
-          "target": 1,
-          "feedback": "Feste Häuser bauten erst sesshafte Menschen."
-        },
-        {
-          "text": "Die Gruppe baut ihr Zelt ab und folgt den Rentieren.",
-          "target": 0,
-          "feedback": "Jäger und Sammler zogen mit den Herden."
-        },
-        {
-          "text": "Im Herbst wird Getreide in Tontöpfen als Vorrat gelagert.",
-          "target": 1,
-          "feedback": "Ackerbau und Tongefäße gehören zur Jungsteinzeit."
-        },
-        {
-          "text": "Jäger gehen mit Speeren auf Mammutjagd.",
-          "target": 0,
-          "feedback": "Mammuts lebten in der Eiszeit."
-        },
-        {
-          "text": "Schafe und Ziegen werden auf einer Weide gehalten.",
-          "target": 1,
-          "feedback": "Haustiere hielten erst die Viehzüchter."
-        },
-        {
-          "text": "Beeren und Wurzeln werden gesammelt, wo die Gruppe gerade ist.",
-          "target": 0,
-          "feedback": "Sammeln war eine Hauptquelle der Nahrung."
-        }
-      ],
-      "conclusion": "Der große Unterschied: Jäger und Sammler nahmen, was sie fanden, und zogen weiter. Bauern erzeugten ihre Nahrung selbst und blieben."
     },
     "tasks": {
       "1": {
@@ -312,9 +179,6 @@
       "kzm-jungsteinzeit",
       "kzm-altsteinzeit"
     ],
-    "figures": [
-      "jaeger-bauern"
-    ],
     "quiz": {
       "question": "Warum konnten in der Jungsteinzeit mehr Menschen an einem Ort leben?",
       "answer": "Vorräte aus dem Ackerbau reichten für mehr Menschen.",
@@ -323,40 +187,6 @@
         "Die Menschen brauchten nichts mehr zu essen."
       ],
       "explanation": "Getreide lässt sich lagern. Mit den Vorräten konnten mehr Menschen auch über den Winter ernährt werden."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Eine Kette von Veränderungen",
-      "instruction": "Bringe die Schritte des Wandels in eine sinnvolle Reihenfolge: das Früheste nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Nach der Eiszeit wird das Klima wärmer, Wildgetreide breitet sich aus.",
-          "target": 0,
-          "feedback": "Das wärmere Klima war die Voraussetzung."
-        },
-        {
-          "text": "Menschen säen Körner gezielt aus und zähmen Tiere.",
-          "target": 1,
-          "feedback": "Aus Sammeln wurde Anbauen, aus Jagen Züchten."
-        },
-        {
-          "text": "Sie bleiben bei ihren Feldern und bauen feste Häuser.",
-          "target": 2,
-          "feedback": "Felder binden die Menschen an einen Ort."
-        },
-        {
-          "text": "Vorräte ernähren mehr Menschen, die Dörfer wachsen.",
-          "target": 3,
-          "feedback": "Mehr Nahrung bedeutet mehr Menschen."
-        },
-        {
-          "text": "Einige arbeiten als Töpfer oder Weber statt auf dem Feld.",
-          "target": 4,
-          "feedback": "Erst wenn genug Nahrung da ist, entsteht Arbeitsteilung."
-        }
-      ],
-      "conclusion": "Jede Veränderung machte die nächste möglich: Aus dem wärmeren Klima wurden über viele Generationen Dörfer mit verschiedenen Berufen."
     },
     "tasks": {
       "1": {
@@ -404,9 +234,6 @@
       "kx-aegypten",
       "natural-earth"
     ],
-    "figures": [
-      "nil-karte"
-    ],
     "quiz": {
       "question": "Warum war die Nilflut für die Bauern so wichtig?",
       "answer": "Sie brachte Wasser und fruchtbaren Schlamm auf die Felder.",
@@ -415,45 +242,6 @@
         "Sie brachte Fische auf die Felder."
       ],
       "explanation": "In Ägypten regnet es kaum. Wasser und Schlamm der Flut machten den Ackerbau am Fluss erst möglich."
-    },
-    "workshop": {
-      "kind": "timeline",
-      "title": "Ein Jahr am Nil",
-      "instruction": "Bringe die Ereignisse eines Jahres am Nil in die richtige Reihenfolge: das Früheste nach oben. Prüfe dann deine Reihenfolge.",
-      "categories": [],
-      "entries": [
-        {
-          "text": "Im Hochland von Äthiopien fällt sehr viel Regen.",
-          "target": 0,
-          "feedback": "Der Regen weit im Süden ist der Ursprung der Flut."
-        },
-        {
-          "text": "Der Nil steigt und überschwemmt die Felder.",
-          "target": 1,
-          "feedback": "Das Wasser braucht Wochen, bis es Ägypten erreicht."
-        },
-        {
-          "text": "Das Wasser sinkt, fruchtbarer Schlamm bleibt liegen.",
-          "target": 2,
-          "feedback": "Der Schlamm ist der natürliche Dünger."
-        },
-        {
-          "text": "Die Bauern säen Getreide in den feuchten Boden.",
-          "target": 3,
-          "feedback": "Gesät wird, sobald die Felder wieder frei sind."
-        },
-        {
-          "text": "Das reife Getreide wird geerntet.",
-          "target": 4,
-          "feedback": "Geerntet wird im Frühjahr, vor der heißen Trockenzeit."
-        },
-        {
-          "text": "In der Trockenzeit ist der Fluss niedrig, alle warten auf die nächste Flut.",
-          "target": 5,
-          "feedback": "Dann beginnt der Kreislauf von vorn."
-        }
-      ],
-      "conclusion": "Das ganze Jahr der Bauern richtete sich nach dem Fluss. Nach diesem Kreislauf teilten die Ägypter ihr Jahr ein."
     },
     "tasks": {
       "1": {
@@ -502,10 +290,6 @@
       "kx-pyramide",
       "smaek"
     ],
-    "figures": [
-      "nil-jahr",
-      "nil-leistungen"
-    ],
     "quiz": {
       "question": "Warum mussten die Ägypter ihre Felder nach jeder Flut neu vermessen?",
       "answer": "Die Flut hatte die Grenzen der Felder weggespült.",
@@ -514,49 +298,6 @@
         "Der Pharao verbot alte Feldgrenzen."
       ],
       "explanation": "Wasser und Schlamm verwischten die Markierungen. Neu vermessene Felder zeigten, wem was gehörte und wie viel Abgaben fällig waren."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Leistungen ordnen",
-      "instruction": "Wozu diente jede Leistung vor allem? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Verkehr und Handel",
-        "Schrift, Kalender und Verwaltung",
-        "Landwirtschaft"
-      ],
-      "entries": [
-        {
-          "text": "Segelschiffe fahren mit dem Nordwind flussaufwärts nach Süden.",
-          "target": 0,
-          "feedback": "So war der Nil in beiden Richtungen befahrbar."
-        },
-        {
-          "text": "Granitblöcke aus Assuan werden auf Schiffen zu Baustellen gebracht.",
-          "target": 0,
-          "feedback": "Schwere Lasten reisten am leichtesten auf dem Wasser."
-        },
-        {
-          "text": "Ein Kalender mit 365 Tagen sagt die Flut voraus.",
-          "target": 1,
-          "feedback": "Der Kalender half, die Arbeit des Jahres zu planen."
-        },
-        {
-          "text": "Schreiber notieren Ernte und Abgaben auf Papyrus.",
-          "target": 1,
-          "feedback": "Ohne Schrift hätte der Staat seine Vorräte nicht verwalten können."
-        },
-        {
-          "text": "Mit dem Schaduf wird Wasser auf höhere Felder gehoben.",
-          "target": 2,
-          "feedback": "So bekamen auch Felder abseits der Flut Wasser."
-        },
-        {
-          "text": "Kanäle leiten das Flutwasser in Becken neben den Feldern.",
-          "target": 2,
-          "feedback": "Das Wasser blieb so länger auf dem Land."
-        }
-      ],
-      "conclusion": "Viele Leistungen der Ägypter entstanden, weil sie mit dem Nil und seiner Flut planen mussten."
     },
     "tasks": {
       "1": {
@@ -603,9 +344,6 @@
       "kx-nil",
       "kx-aegypten"
     ],
-    "figures": [
-      "nil-heute"
-    ],
     "quiz": {
       "question": "Warum brauchen ägyptische Bauern heute Kunstdünger?",
       "answer": "Der Schlamm bleibt im Nasser-Stausee hängen.",
@@ -614,49 +352,6 @@
         "Es regnet jetzt jeden Tag in Ägypten."
       ],
       "explanation": "Früher düngte die Flut die Felder mit Schlamm. Der Damm hält das Wasser und den Schlamm zurück."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Früher, heute oder beides?",
-      "instruction": "Ordne jede Aussage zu: Gilt sie für das alte Ägypten, für heute oder für beide Zeiten? Prüfe dann deine Zuordnung.",
-      "categories": [
-        "früher",
-        "heute",
-        "früher und heute"
-      ],
-      "entries": [
-        {
-          "text": "Jeden Sommer überschwemmt der Fluss die Felder.",
-          "target": 0,
-          "feedback": "Seit dem Hochdamm gibt es diese Flut nicht mehr."
-        },
-        {
-          "text": "Turbinen im Damm erzeugen Strom.",
-          "target": 1,
-          "feedback": "Wasserkraftwerke gibt es erst heute."
-        },
-        {
-          "text": "Schiffe transportieren Menschen und Waren.",
-          "target": 2,
-          "feedback": "Der Nil war und ist eine Verkehrsader."
-        },
-        {
-          "text": "Bauern düngen ihre Felder mit Kunstdünger.",
-          "target": 1,
-          "feedback": "Der Schlamm fehlt, deshalb wird gedüngt."
-        },
-        {
-          "text": "Die meisten Menschen leben nahe am Fluss.",
-          "target": 2,
-          "feedback": "Wo Wasser ist, leben Menschen, damals wie heute."
-        },
-        {
-          "text": "Schreiber berechnen die Abgaben nach der Höhe der Flut.",
-          "target": 0,
-          "feedback": "Die Flut bestimmte die Ernte und damit die Abgaben an den Pharao."
-        }
-      ],
-      "conclusion": "Der Nil bleibt die Lebensader Ägyptens. Verändert hat sich, wie die Menschen sein Wasser steuern und nutzen."
     },
     "tasks": {
       "1": {
@@ -704,9 +399,6 @@
       "kzm-kaiserzeit",
       "natural-earth"
     ],
-    "figures": [
-      "rom-karte"
-    ],
     "quiz": {
       "question": "Welches Meer lag mitten im Römischen Reich?",
       "answer": "das Mittelmeer",
@@ -715,58 +407,6 @@
         "die Ostsee"
       ],
       "explanation": "Das Reich lag rund um das Mittelmeer. Die Römer nannten es deshalb „mare nostrum“, unser Meer."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Gehörte es zum Reich?",
-      "instruction": "Schau dir die Karte an. Entscheide für jede Nummer, ob das Gebiet um 117 n. Chr. zum Römischen Reich gehörte. Prüfe dann deine Zuordnung.",
-      "categories": [
-        "gehörte zum Reich",
-        "gehörte nicht dazu"
-      ],
-      "entries": [
-        {
-          "text": "Nummer 1: das heutige Spanien",
-          "target": 0,
-          "feedback": "Hispanien war schon lange römische Provinz."
-        },
-        {
-          "text": "Nummer 2: Ägypten",
-          "target": 0,
-          "feedback": "Ägypten war seit 30 v. Chr. römisch."
-        },
-        {
-          "text": "Nummer 3: das heutige Dänemark",
-          "target": 1,
-          "feedback": "So weit im Norden reichte das Reich nie."
-        },
-        {
-          "text": "Nummer 4: das heutige England",
-          "target": 0,
-          "feedback": "Der Süden Britanniens war römische Provinz."
-        },
-        {
-          "text": "Nummer 5: das heutige Tunesien",
-          "target": 0,
-          "feedback": "Nordafrika gehörte zum Reich, es versorgte Rom mit Getreide."
-        },
-        {
-          "text": "Nummer 6: die Gegend um das heutige Berlin",
-          "target": 1,
-          "feedback": "Östlich von Rhein und Limes lebten freie Germanen."
-        },
-        {
-          "text": "Nummer 7: Griechenland",
-          "target": 0,
-          "feedback": "Griechenland war römische Provinz."
-        },
-        {
-          "text": "Nummer 8: Irland",
-          "target": 1,
-          "feedback": "Irland haben die Römer nie erobert."
-        }
-      ],
-      "conclusion": "Das Reich umschloss das Mittelmeer. Im Norden bildeten meist Rhein, Donau und der Limes die Grenze; nur Dakien lag jenseits der Donau."
     },
     "tasks": {
       "1": {
@@ -817,10 +457,6 @@
       "kx-regensburg",
       "natural-earth"
     ],
-    "figures": [
-      "limes-karte",
-      "limes-aufbau"
-    ],
     "quiz": {
       "question": "Wozu diente der Limes vor allem?",
       "answer": "die Grenze zu bewachen und den Verkehr zu kontrollieren",
@@ -829,46 +465,6 @@
         "Wasser in die Städte zu leiten"
       ],
       "explanation": "Über die Tore lief Handel. Wachtürme und Soldaten überwachten, wer und was über die Grenze kam."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Römische Namen, heutige Städte",
-      "instruction": "Viele Städte in Bayern gab es schon bei den Römern. Wähle zu jedem lateinischen Namen die heutige Stadt und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Augsburg",
-        "Kempten",
-        "Passau",
-        "Regensburg",
-        "Weißenburg"
-      ],
-      "entries": [
-        {
-          "text": "Augusta Vindelicum, Hauptstadt der Provinz Raetien",
-          "target": 0,
-          "feedback": "Augsburg ist eine der ältesten Städte Deutschlands."
-        },
-        {
-          "text": "Castra Regina, Legionslager an der Donau",
-          "target": 3,
-          "feedback": "Das Lager wurde 179 n. Chr. fertiggestellt; der Name erinnert an den Fluss Regen."
-        },
-        {
-          "text": "Cambodunum, Stadt im Allgäu",
-          "target": 1,
-          "feedback": "In Kempten zeigt ein Archäologischer Park die römische Stadt."
-        },
-        {
-          "text": "Batavis, Kastell an Donau und Inn",
-          "target": 2,
-          "feedback": "Passau liegt an drei Flüssen."
-        },
-        {
-          "text": "Biriciana, Kastell nahe am Limes",
-          "target": 4,
-          "feedback": "In Weißenburg sind Kastell und Thermen erhalten."
-        }
-      ],
-      "conclusion": "Römische Lager und Städte wurden oft zu den Städten, die es heute noch gibt."
     },
     "tasks": {
       "1": {
@@ -917,9 +513,6 @@
       "kx-augsburg",
       "limeskommission"
     ],
-    "figures": [
-      "roemer-spuren"
-    ],
     "quiz": {
       "question": "Aus welchem lateinischen Wort entstand das deutsche Wort „Fenster“?",
       "answer": "fenestra",
@@ -928,50 +521,6 @@
         "vinum"
       ],
       "explanation": "Fenestra bedeutet Fenster. Aus murus wurde Mauer, aus vinum Wein."
-    },
-    "workshop": {
-      "kind": "classify",
-      "title": "Überreste deuten",
-      "instruction": "Was erzählt jeder Überrest vor allem über die Römer? Ordne zu und prüfe dann deine Zuordnung.",
-      "categories": [
-        "Militär und Grenze",
-        "Verkehr und Handel",
-        "Alltag und Freizeit",
-        "Sprache"
-      ],
-      "entries": [
-        {
-          "text": "das Nordtor eines Legionslagers in Regensburg",
-          "target": 0,
-          "feedback": "Im Legionslager lebten rund 6000 Soldaten."
-        },
-        {
-          "text": "die Reste eines Wachturms im Wald bei Weißenburg",
-          "target": 0,
-          "feedback": "Von Wachtürmen aus wurde die Grenze überwacht."
-        },
-        {
-          "text": "eine gepflasterte Straße mit einem Meilenstein",
-          "target": 1,
-          "feedback": "Meilensteine zeigten Reisenden die Entfernung."
-        },
-        {
-          "text": "Münzen aus Rom, gefunden in Augsburg",
-          "target": 1,
-          "feedback": "Mit demselben Geld wurde im ganzen Reich bezahlt."
-        },
-        {
-          "text": "eine Badeanlage mit Warm- und Kaltbad",
-          "target": 2,
-          "feedback": "Baden war für Römer Erholung und Treffpunkt."
-        },
-        {
-          "text": "das Wort „Ziegel“ aus lateinisch „tegula“",
-          "target": 3,
-          "feedback": "Mit dem Steinbau kamen auch die Wörter."
-        }
-      ],
-      "conclusion": "Jeder Überrest beantwortet eine Frage: Wer lebte hier, was taten die Menschen, was haben wir übernommen?"
     },
     "tasks": {
       "1": {
