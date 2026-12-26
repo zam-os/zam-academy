@@ -22,11 +22,11 @@ export const wordForm: ExerciseGenerator = {
       millions = rng.int(2, 9),
       thousands = level === 1 ? 0 : rng.int(2, 9);
     const value = billions * 1e9 + millions * 1e6 + thousands * 1e3;
-    const name = `${words[billions]} Milliarden ${words[millions]} Millionen${thousands ? ` ${words[thousands]} Tausend` : ""}`;
+    const name = `${words[billions]} Milliarden ${words[millions]} Millionen${thousands ? ` ${words[thousands]}tausend` : ""}`;
     return task(
       level,
       `Schreibe die Wortform „${name}“ als Zahl im Dezimalsystem.`,
-      `Eine fiktive Statistik nennt „${name}“ Zähleinheiten. Schreibe die Zahl und gib zusätzlich an, wie viele vollständige Millionen sie enthält.`,
+      `Ein Videoportal zählt „${name}“ Aufrufe. Schreibe die Zahl und gib zusätzlich an, wie viele vollständige Millionen sie enthält.`,
       [
         numberField("Zahl:", value, "", 0),
         ...(level === 2

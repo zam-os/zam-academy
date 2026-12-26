@@ -54,7 +54,7 @@ export const aenderungen = makeLesson(2, 3, null, {
       }),
       goal(
         "probe",
-        "Prüfe die letzte Änderung: Starte bei −5 und gehe 7 nach rechts.",
+        "Mach die Probe: Starte bei −5 und gehe 7 nach rechts.",
         { a: -5, b: 7, op: 0 },
       ),
     ],
@@ -89,19 +89,20 @@ export const aenderungen = makeLesson(2, 3, null, {
     {
       id: "hoehe",
       make: (rng, level) => {
-        const start = -rng.int(2, 20),
-          rise = rng.int(3, 25),
+        // A diver stays in the water; the lift may come out above the ground.
+        const start = -rng.int(level === 1 ? 6 : 2, 20),
+          rise = level === 1 ? rng.int(3, -start - 1) : rng.int(3, 25),
           top = start + rise;
         return task(
           level,
-          `Ein Taucher befindet sich ${-start} m unter dem Meeresspiegel und steigt ${rise} m auf. Wo liegt er danach relativ zum Meeresspiegel?`,
+          `Ein Taucher befindet sich ${-start} m unter dem Meeresspiegel und steigt ${rise} m auf. Auf welcher Höhe ist er danach?`,
           `Ein Förderkorb startet bei ${fmt(start, 0)} m und fährt ${rise} m nach oben. Danach fährt er zum Start zurück. Gib die obere Höhe und die Strecke der Rückfahrt an.`,
           [
             num("Höhe:", top, "m", 0),
             ...(level === 2 ? [num("Rückfahrt:", rise, "m", 0)] : []),
           ],
-          "Die Höhe darf negativ sein; die gefahrene Strecke ist positiv.",
-          `${fmt(start, 0)} + ${rise} = ${fmt(top, 0)}. Die Rückfahrt ist genauso lang wie die Hinfahrt.`,
+          "Der Meeresspiegel ist 0. Unter Wasser ist die Höhe negativ.",
+          `${fmt(start, 0)} + ${rise} = ${fmt(top, 0)}.${level === 2 ? " Die Rückfahrt ist genauso lang wie die Hinfahrt." : ""}`,
           `Höhe ${fmt(top, 0)} m${level === 2 ? `; Rückfahrt ${rise} m` : ""}.`,
           { start, rise },
         );

@@ -1,5 +1,5 @@
 import { fmt } from "../exercises/format";
-import { tileCount, TILES } from "../lab/views-flaechen";
+import { tileCount, TILES } from "../lab/data";
 import { notchArea, notchPerimeter } from "../models";
 import {
   choice as c,
@@ -65,7 +65,7 @@ const flaechenVergleichen = L(1, {
     [
       {
         id: "gleich",
-        text: "Mache beide Figuren gleich groß, obwohl B eine Ecke fehlt.",
+        text: "Mach A und B gleich groß. B fehlt dabei eine Ecke.",
         check: (v) => v.k > 0 && v.a * v.b === v.d * v.e - v.k * v.k,
       },
       {
@@ -75,7 +75,7 @@ const flaechenVergleichen = L(1, {
       },
       {
         id: "vierer",
-        text: "Lege B mit genau 5 Vierer-Fliesen aus und lasse eine Ecke von 2 mal 2 Kästchen fehlen.",
+        text: "Lege B mit 5 Vierer-Fliesen aus. Eine Ecke von 2 mal 2 Kästchen fehlt.",
         check: (v) => v.unit === 2 && v.k === 2 && v.d * v.e - v.k * v.k === 20,
       },
     ],
@@ -216,12 +216,12 @@ const flaecheRechteck = L(2, {
       },
       {
         id: "rueckwaerts",
-        text: "Stelle a = 8 cm ein und erreiche den Flächeninhalt 24 cm².",
+        text: "Stelle a = 8 cm ein. Der Flächeninhalt soll 24 cm² sein.",
         check: (v) => v.a === 8 && v.b === 3,
       },
       {
         id: "gleicher-umfang",
-        text: "Finde ein Rechteck mit dem Umfang 20 cm und dem Flächeninhalt 16 cm².",
+        text: "Finde ein Rechteck mit U = 20 cm und A = 16 cm².",
         check: (v) => 2 * (v.a + v.b) === 20 && v.a * v.b === 16,
       },
     ],
@@ -356,7 +356,7 @@ const zusammengesetzt = L(3, {
     [
       {
         id: "beispiel",
-        text: "Stelle das Beispiel ein: 10 m mal 8 m, Ecke 4 m mal 3 m.",
+        text: "Baue ein Dach, 10 m mal 8 m, mit einer Ecke von 4 m mal 3 m.",
         check: (v) => v.w === 10 && v.h === 8 && v.cw === 4 && v.ch === 3,
       },
       {

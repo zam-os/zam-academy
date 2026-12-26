@@ -86,7 +86,7 @@ const raetsel = makeLesson(7, 1, null, {
         return task(
           level,
           `Welche Zahl x erfüllt ${a} · x = ${total}? Prüfe mit der Multiplikation.`,
-          `${a} gleich große Beutel enthalten zusammen ${total} Murmeln. Jeder Beutel hat denselben Inhalt. Wie viele Murmeln sind in einem Beutel? Beschreibe die Umkehraufgabe.`,
+          `${a} gleich große Beutel enthalten zusammen ${total} Murmeln. Jeder Beutel hat denselben Inhalt. Wie viele Murmeln sind in einem Beutel?`,
           [num("x =", x, "", 0)],
           "Die Umkehrung des Malnehmens ist das Teilen.",
           `${total} : ${a} = ${x}. Probe: ${a} · ${x} = ${total}.`,
@@ -170,7 +170,7 @@ const rechteck = makeLesson(7, 2, null, {
         return task(
           level,
           `Ein Rechteck hat den Umfang ${u} cm. Eine Seite ist ${a} cm lang. Wie lang ist die andere Seite?`,
-          `Ein rechteckiger Bilderrahmen hat einen Umfang von ${u} dm. Er ist ${a} dm breit. Wie groß ist seine rechteckige Innenfläche, wenn die angegebenen Maße unmittelbar die Bildkanten beschreiben?`,
+          `Ein rechteckiges Bild hat einen Umfang von ${u} dm. Es ist ${a} dm breit. Wie groß ist seine Fläche?`,
           [
             num(
               level === 1 ? "Andere Seite:" : "Fläche:",

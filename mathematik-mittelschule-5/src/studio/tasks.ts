@@ -1,0 +1,177 @@
+// The practice step: the quick check and tasks with fresh numbers. A task is
+// made by the lesson's generators and checked by the exercise checker.
+import { checkTask, wrongAnswerHint } from "../exercises/checker";
+import { shuffleTaskChoices } from "../exercises/choice-order";
+import { quizOrder } from "../exercises/quiz-order";
+import { createRng, seedFrom } from "../exercises/rng";
+import type {
+	AnswerField,
+	DifficultyLevel,
+	ExerciseTask,
+	Lesson,
+} from "../model/types";
+import { replay } from "../motion";
+import { esc } from "../practice";
+import { narrow, praise, rich } from "./rich";
+import type { StudioLesson } from "./types";
+
+/** Task number `attempt` for one place; each place keeps its kind of task. */
+export function makeTask(
+	lesson: Lesson,
+	level: DifficultyLevel,
+	place: number,
+	attempt: number,
+): ExerciseTask {
+	const generator = lesson.exercises[(place - 1) % lesson.exercises.length];
+	const rng = createRng(seedFrom(`${lesson.id}:${level}:${attempt}`));
+	return shuffleTaskChoices(generator.make(rng, level), rng);
+}
+interface Open {
+	task: ExerciseTask;
+	inputs: string[];
+	state: "open" | "solved" | "shown";
+}
+/** Tasks stay as they are while the child moves between steps. */
+const opened = new Map<string, Open>();
+export const forgetTasks = (): void => opened.clear();
+
+export interface PracticeHost {
+	body: HTMLElement;
+	lesson: Lesson;
+	studio: StudioLesson;
+	level: DifficultyLevel;
+	page: number;
+	attempt: () => number;
+	say: (html: string, tone: "good" | "hint" | "plain") => void;
+	solved: () => void;
+}
+const answers = (options: string[]): string =>
+	`<div class="answers">${options.map((o, i) => `<button type="button" class="answer" data-answer="${i}">${rich(o)}</button>`).join("")}</div>`;
+const buttonsIn = (body: HTMLElement): HTMLButtonElement[] => [
+	...body.querySelectorAll<HTMLButtonElement>("[data-answer]"),
+];
+/** A star waits only for the first right answer; more tasks may follow. */
+function quickCheck(host: PracticeHost): void {
+	const { body, lesson, studio, level, say } = host;
+	const { quiz } = lesson;
+	const order = quizOrder(lesson);
+	body.innerHTML = `<h2 class="question">${narrow(quiz.question)}</h2>${level === 1 ? `<p class="tip"><b>Tipp</b> ${rich(studio.tip)}</p>` : ""}${answers(order.map((i) => quiz.options[i]))}`;
+	const wrong = quiz.options
+		.map((_, i) => i)
+		.filter((i) => i !== quiz.correctIndex);
+	for (const button of buttonsIn(body))
+		button.addEventListener("click", () => {
+			const option = order[Number(button.dataset.answer)];
+			const right = option === quiz.correctIndex;
+			button.classList.add(right ? "right" : "wrong");
+			if (right) {
+				say(rich(praise(quiz.explanation)), "good");
+				host.solved();
+				return;
+			}
+			say(rich(studio.slips[wrong.indexOf(option)]), "hint");
+			replay(button, "shake");
+		});
+}
+function fieldHtml(field: AnswerField, index: number, open: Open): string {
+	const locked = open.state === "open" ? "" : "disabled";
+	if (field.kind === "choice")
+		return `<div class="mixer-line" role="group" aria-label="${esc(field.label.replace(/<[^>]+>/g, ""))}" data-field-box="${index}"><span>${field.label}</span>${field.options.map((option, i) => `<button type="button" class="word" data-choice="${index}" data-option="${i}" aria-pressed="${open.inputs[index] === String(i)}" ${locked}>${rich(option)}</button>`).join("")}</div>`;
+	return `<label class="number-field" data-field-box="${index}"><span>${field.label}</span><input type="text" inputmode="decimal" autocomplete="off" data-field="${index}" value="${esc(open.inputs[index])}" ${locked}>${field.unit ? `<span>${esc(field.unit)}</span>` : ""}</label>`;
+}
+const wayHtml = (task: ExerciseTask): string =>
+	`<div class="worked"><h3>Rechenweg</h3><ol>${task.steps.map((step) => `<li>${step}</li>`).join("")}</ol></div>`;
+
+export function drawPractice(host: PracticeHost): void {
+	const { body, lesson, level, page, say } = host;
+	if (page === 0) {
+		quickCheck(host);
+		return;
+	}
+	const key = `${lesson.id}:${level}:${page}`;
+	const fresh = (): Open => {
+		const task = makeTask(lesson, level, page, host.attempt());
+		return { task, inputs: task.fields.map(() => ""), state: "open" };
+	};
+	const open = opened.get(key) ?? fresh();
+	opened.set(key, open);
+	const { task, inputs } = open;
+	const only = task.fields.length === 1 ? task.fields[0] : null;
+	const quick = only?.kind === "choice" && open.state === "open" ? only : null;
+	const again = () => {
+		opened.set(key, fresh());
+		say("", "plain");
+		drawPractice(host);
+		body
+			.querySelector<HTMLElement>("[data-field], [data-answer], [data-choice]")
+			?.focus({ preventScroll: true });
+	};
+	body.innerHTML = `<h2 class="question">${task.prompt}</h2>${task.given.length ? `<ul>${task.given.map((line) => `<li>${line}</li>`).join("")}</ul>` : ""}${
+		level === 1 && task.formulaHint
+			? `<p class="tip"><b>Tipp</b> ${task.formulaHint}</p>`
+			: ""
+	}<form class="task-form" id="task-form" novalidate>${quick ? `<p class="ask">${quick.label}</p>${answers(quick.options)}` : task.fields.map((field, i) => fieldHtml(field, i, open)).join("")}<div class="task-buttons">${
+		open.state === "open"
+			? `${quick ? "" : '<button type="submit" class="button accent">Prüfen</button>'}<button type="button" class="button secondary" id="show-way">Rechenweg zeigen</button>`
+			: `<button type="button" class="button secondary" id="again">${open.state === "solved" ? "Noch so eine Aufgabe" : "Neue Aufgabe"}</button>`
+	}</div></form>${open.state === "shown" ? wayHtml(task) : ""}`;
+	body.querySelector("#again")?.addEventListener("click", again);
+	body.querySelector("#show-way")?.addEventListener("click", () => {
+		open.state = "shown";
+		drawPractice(host);
+		say(
+			"Lies den Rechenweg Schritt für Schritt. Danach löst du eine neue Aufgabe.",
+			"plain",
+		);
+		body.querySelector<HTMLElement>("#again")?.focus({ preventScroll: true });
+	});
+	const check = (pressed: Element | null) => {
+		const result = checkTask(task, inputs);
+		for (const [i, field] of result.fields.entries()) {
+			const box = body.querySelector(`[data-field-box="${i}"]`);
+			box?.classList.toggle("right", field.status === "correct");
+			box?.classList.toggle("wrong", field.status === "wrong");
+			box
+				?.querySelector("input")
+				?.setAttribute("aria-invalid", String(field.status === "wrong"));
+		}
+		if (result.status !== "correct") {
+			say(
+				esc(wrongAnswerHint(task, result)),
+				result.status === "invalid" ? "plain" : "hint",
+			);
+			if (result.status === "wrong") replay(pressed, "shake");
+			return;
+		}
+		open.state = "solved";
+		drawPractice(host);
+		say(`Richtig! ${task.steps[0]}`, "good");
+		host.solved();
+	};
+	for (const button of buttonsIn(body))
+		button.addEventListener("click", () => {
+			inputs[0] = button.dataset.answer ?? "";
+			button.classList.add(
+				quick?.correctIndex === Number(inputs[0]) ? "right" : "wrong",
+			);
+			check(button);
+		});
+	for (const input of body.querySelectorAll<HTMLInputElement>("[data-field]"))
+		input.addEventListener("input", () => {
+			inputs[Number(input.dataset.field)] = input.value;
+			input.closest(".number-field")?.classList.remove("right", "wrong");
+		});
+	for (const button of body.querySelectorAll<HTMLElement>("[data-choice]"))
+		button.addEventListener("click", () => {
+			const field = Number(button.dataset.choice);
+			inputs[field] = button.dataset.option ?? "";
+			for (const other of body.querySelectorAll(`[data-choice="${field}"]`))
+				other.setAttribute("aria-pressed", String(other === button));
+			button.closest(".mixer-line")?.classList.remove("right", "wrong");
+		});
+	body.querySelector("#task-form")?.addEventListener("submit", (event) => {
+		event.preventDefault();
+		if (open.state === "open" && !quick)
+			check(body.querySelector(".number-field, .mixer-line"));
+	});
+}

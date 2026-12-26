@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { intTermSteps } from "../src/lab/views-ganz";
 import {
   angleKind,
   angleName,
@@ -113,13 +112,6 @@ describe("Rechenregeln und Rechengesetze", () => {
             const t = termSteps(term, a, b, c);
             expect(Number(t.steps[t.steps.length - 1])).toBe(t.value);
           }
-  });
-
-  it("rechnet Terme mit ganzen Zahlen richtig", () => {
-    expect(intTermSteps(0, -5, 3, -2).value).toBe(-11);
-    expect(intTermSteps(1, -4, 1, -3).value).toBe(9);
-    expect(intTermSteps(2, -2, -3, -4).value).toBe(-14);
-    expect(intTermSteps(0, -5, 3, -2).text).toBe("−5 + 3 · (−2)");
   });
 });
 

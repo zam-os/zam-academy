@@ -54,8 +54,8 @@ export const koordinaten = makeLesson(3, 5, null, {
           dy = rng.int(1, 3);
         return task(
           level,
-          `Vom Ursprung aus gehst du ${x} Einheiten nach rechts und ${y} nach oben. Gib den Rechtswert und den Hochwert des Punkts an.`,
-          `Auf dem Plan liegt der Start bei ${point(x, y, 0)}. Gehe ${dx} Einheiten nach rechts und ${dy} nach oben. Welche Koordinaten hat das Ziel?`,
+          `Vom Ursprung aus gehst du ${x} ${x === 1 ? "Einheit" : "Einheiten"} nach rechts und ${y} nach oben. Gib den Rechtswert und den Hochwert des Punkts an.`,
+          `Auf dem Plan liegt der Start bei ${point(x, y, 0)}. Gehe ${dx} ${dx === 1 ? "Einheit" : "Einheiten"} nach rechts und ${dy} nach oben. Welche Koordinaten hat das Ziel?`,
           [
             num("Rechtswert:", x + (level === 2 ? dx : 0), "", 0),
             num("Hochwert:", y + (level === 2 ? dy : 0), "", 0),
@@ -209,12 +209,12 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
     [
       goal(
         "vierzehn",
-        "Baue ein Dreieck mit Basis 2 cm und zwei Seiten von je 6 cm.",
+        "Baue ein Zelt: Basis 2 cm, schräge Seiten je 6 cm.",
         { base: 2, side: 6 },
       ),
       goal(
         "zwanzig",
-        "Baue ein Dreieck mit Basis 6 cm und zwei Seiten von je 7 cm.",
+        "Baue ein Zelt: Basis 6 cm, schräge Seiten je 7 cm.",
         { base: 6, side: 7 },
       ),
       goal(
@@ -236,7 +236,11 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
           level,
           `Die Seiten eines Dreiecks sind ${a} cm, ${b} cm und ${c0 * 10} mm lang. Wie groß ist der Umfang in cm?`,
           `Eine dreieckige Fahne hat Seiten von ${a * 10} cm, ${b * 10} cm und ${c0} dm. Zum Säumen brauchst du zusätzlich 5 cm Band. Wie viele Zentimeter Band brauchst du?`,
-          [num("Bandlänge / Umfang:", level === 1 ? u : u * 10 + 5, "cm", 0)],
+          [
+            level === 1
+              ? num("Umfang:", u, "cm", 0)
+              : num("Bandlänge:", u * 10 + 5, "cm", 0),
+          ],
           "Erst die Einheiten angleichen; beim Umfang werden Seiten addiert.",
           level === 1
             ? `${c0 * 10} mm = ${c0} cm. ${a} + ${b} + ${c0} = ${u}.`

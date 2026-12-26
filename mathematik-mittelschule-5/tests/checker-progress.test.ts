@@ -5,10 +5,12 @@ import { fmt } from "../src/exercises/format";
 import { createRng, seedFrom } from "../src/exercises/rng";
 import type { ExerciseTask } from "../src/model/types";
 import {
-  isLessonComplete,
-  loadLearnerProgress,
-  saveLearnerProgress,
+  freshProgress,
+  isComplete,
+  loadProgress,
+  saveProgress,
 } from "../src/storage/progress";
+import { placeKey } from "../src/studio/stars";
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -39,25 +41,31 @@ describe("Learner answers and progress", () => {
     expect(checkTask(task(4.175, 2), ["4,17"]).status).toBe("wrong");
   });
 
-  it("keeps quiz, lab and both practice levels as separate completion requirements", () => {
+  it("asks for the workshop and all tasks of one level, not for both levels", () => {
     const data = new Map<string, string>();
     vi.stubGlobal("localStorage", {
       getItem: (key: string) => data.get(key) ?? null,
       setItem: (key: string, value: string) => data.set(key, value),
     });
     const lesson = ALL_LESSONS[0],
-      progress = loadLearnerProgress();
+      progress = loadProgress();
+    const places = (level: 1 | 2) =>
+      [1, 2, 3].map((place) => placeKey(lesson.id, level, place));
     progress.activeLessonId = lesson.id;
-    progress.quizDone = [lesson.id];
     progress.labGoals[lesson.id] = lesson.lab.goals.map((g) => g.id);
-    progress.solved[lesson.id] = { 1: 3, 2: 2 };
-    expect(isLessonComplete(progress, lesson)).toBe(false);
-    progress.solved[lesson.id][2] = 3;
-    expect(isLessonComplete(progress, lesson)).toBe(true);
-    saveLearnerProgress(progress);
-    expect(loadLearnerProgress()).toEqual(progress);
+    progress.places = [...places(1), ...places(2).slice(0, 2)];
+    // The quick check belongs to level 1, and one task of level 2 is missing.
+    expect(isComplete(progress, lesson.id)).toBe(false);
+    progress.places = places(2);
+    expect(isComplete(progress, lesson.id)).toBe(true);
+    progress.places = places(1);
+    expect(isComplete(progress, lesson.id)).toBe(false);
+    progress.quizDone = [lesson.id];
+    expect(isComplete(progress, lesson.id)).toBe(true);
+    expect(saveProgress(progress, freshProgress())).toBe(true);
+    expect(loadProgress()).toEqual(progress);
     progress.labGoals[lesson.id].pop();
-    expect(isLessonComplete(progress, lesson)).toBe(false);
+    expect(isComplete(progress, lesson.id)).toBe(false);
   });
 
   it("formats generated German numbers consistently on both levels", () => {

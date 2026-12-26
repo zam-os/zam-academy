@@ -61,17 +61,17 @@ const zahlenmenge = L(1, {
     [
       {
         id: "million",
-        text: "Stelle eine Million ein: eine 1 mit sechs Nullen.",
+        text: "Stelle eine Million ein.",
         check: (v) => v.digit === 1 && v.exp === 6,
       },
       {
         id: "milliarden",
-        text: "Stelle 5 Milliarden ein: eine 5 mit neun Nullen.",
+        text: "Stelle 5 Milliarden ein.",
         check: (v) => v.digit === 5 && v.exp === 9,
       },
       {
         id: "groesste",
-        text: "Stelle die größte Zahl dieses Labors ein. Ihr Nachfolger zeigt: Es geht trotzdem weiter.",
+        text: "Stelle die größte Zahl ein, die hier geht.",
         check: (v) => v.digit === 9 && v.exp === 12,
       },
     ],
@@ -345,7 +345,7 @@ const zahlenstrahl = L(3, {
       },
       {
         id: "tausend",
-        text: "Markiere 1.300 mit der Einteilung 100. Die Zahl ist größer als 1.000.",
+        text: "Markiere 1.300 mit der Einteilung 100.",
         check: (v) => v.scale === 2 && v.k === 13,
       },
       {
@@ -414,7 +414,7 @@ const runden = L(4, {
   subtitle: "Auf eine Stelle runden und begründen, wann es sinnvoll ist",
   whyItMatters:
     "„Etwa 80.000 Fans“ merkt man sich leichter als 79.846. Beim Eintrittsgeld darf aber niemand runden.",
-  explanationHtml: `<p>Beim <strong>Runden</strong> ersetzt du eine Zahl durch eine benachbarte runde Zahl. Entscheidend ist die Ziffer <strong>rechts neben</strong> der Stelle, auf die du rundest: Bei 0, 1, 2, 3 oder 4 rundest du <strong>ab</strong>, bei 5, 6, 7, 8 oder 9 rundest du <strong>auf</strong>. Das Zeichen ≈ bedeutet „ungefähr gleich“.</p><p>Runden ist sinnvoll, wenn es auf den genauen Wert nicht ankommt: Einwohnerzahlen, Entfernungen, Überschläge. Genau bleiben musst du bei Rechnungen, Telefonnummern oder Medikamenten. Manchmal zwingt dich die Sache auch: Für 23 Personen reichen zwei Tische zu je 10 Plätzen nicht, du brauchst drei.</p><div class="example">79.846 auf Tausender: rechts neben der 9 steht die 8, also aufrunden. 79.846 ≈ 80.000. Auf Hunderter: rechts neben der 8 steht die 4, also abrunden. 79.846 ≈ 79.800.</div><div class="merke"><strong>Merke:</strong> 0 bis 4 abrunden, 5 bis 9 aufrunden. Die Ziffer rechts neben der Rundungsstelle entscheidet.</div>`,
+  explanationHtml: `<p>Beim <strong>Runden</strong> ersetzt du eine Zahl durch eine benachbarte runde Zahl. Entscheidend ist die Ziffer <strong>rechts neben</strong> der Stelle, auf die du rundest: Bei 0, 1, 2, 3 oder 4 rundest du <strong>ab</strong>, bei 5, 6, 7, 8 oder 9 rundest du <strong>auf</strong>. Das Zeichen ≈ bedeutet „ungefähr gleich“.</p><p>Runden ist sinnvoll, wenn es auf den genauen Wert nicht ankommt: Einwohnerzahlen, Entfernungen, Überschläge. Genau bleiben musst du bei Rechnungen, Telefonnummern oder Medikamenten. Manchmal zwingt dich die Sache auch: Für 23 Personen reichen zwei Tische zu je 10 Plätzen nicht, du brauchst drei.</p><p>Auch viele Dinge auf einem Bild musst du nicht einzeln zählen. Mit einem <strong>Raster</strong> <strong>schätzt</strong> du ihre Anzahl: Teile das Bild in gleich große Felder, zähle ein Feld, in dem mittelviele liegen, und multipliziere mit der Anzahl der Felder.</p><div class="example">79.846 auf Tausender: rechts neben der 9 steht die 8, also aufrunden. 79.846 ≈ 80.000. Auf Hunderter: rechts neben der 8 steht die 4, also abrunden. 79.846 ≈ 79.800.</div><div class="merke"><strong>Merke:</strong> 0 bis 4 abrunden, 5 bis 9 aufrunden. Die Ziffer rechts neben der Rundungsstelle entscheidet.</div>`,
   formulas: [
     {
       name: "Rundungsregel",
@@ -459,17 +459,17 @@ const runden = L(4, {
     [
       {
         id: "mitte",
-        text: "Runde 2.650 auf Hunderter. Genau in der Mitte wird aufgerundet.",
+        text: "Runde 2.650 auf Hunderter.",
         check: (v) => v.place === 1 && v.n === 2650,
       },
       {
         id: "knapp",
-        text: "Runde 3.499 auf Tausender. Knapp vor der Mitte wird abgerundet.",
+        text: "Runde 3.499 auf Tausender.",
         check: (v) => v.place === 2 && v.n === 3499,
       },
       {
         id: "kette",
-        text: "Runde 4.995 auf Zehner. Das Ergebnis ist 5.000.",
+        text: "Runde 4.995 auf Zehner.",
         check: (v) => v.place === 0 && v.n === 4995,
       },
     ],
@@ -923,12 +923,12 @@ const sachaufgaben = L(7, {
       },
       {
         id: "gleich",
-        text: "Stelle 40 Kinder und 30 € ein. Überschlag und genauer Wert sind hier gleich.",
+        text: "Stelle 40 Kinder und 30 € ein.",
         check: (v) => v.n === 40 && v.p === 30,
       },
       {
         id: "weit",
-        text: "Finde Werte, bei denen der Überschlag um mehr als 300 € danebenliegt.",
+        text: "Der Überschlag soll um mehr als 300 € danebenliegen.",
         check: (v) =>
           Math.abs(v.n * v.p - roundTo(v.n, 10) * roundTo(v.p, 10)) > 300,
       },
