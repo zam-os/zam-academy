@@ -1,6 +1,7 @@
 import { fmt } from "../exercises/format";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   makeStage,
@@ -61,17 +62,48 @@ const raetsel = makeLesson(7, 1, null, {
     {
       id: "additiv",
       make: (rng, level) => {
+        if (level === 2) {
+          // Two different steps: the order of undoing them matters.
+          const x = rng.int(4, 15),
+            times = rng.int(2, 6),
+            product = x * times,
+            plus = rng.pick([true, false]);
+          const a = rng.int(3, plus ? 20 : Math.min(20, product - 1)),
+            result = plus ? product + a : product - a;
+          return task(
+            level,
+            "",
+            `Ich denke mir eine Zahl, multipliziere sie mit ${times} und ${plus ? "addiere" : "subtrahiere"} dann ${a}. Das Ergebnis ist ${result}. Welche Zahl habe ich gedacht?`,
+            [
+              num("Gedachte Zahl:", x, "", 0, {
+                slips: [
+                  {
+                    value: product,
+                    hint: `Der letzte Schritt ist rückgängig gemacht. Jetzt fehlt noch das Multiplizieren mit ${times}.`,
+                  },
+                  {
+                    value: (plus ? result + a : result - a) / times,
+                    hint: `Der letzte Schritt war ${plus ? "Addieren. Rückgängig machst du ihn mit Subtrahieren" : "Subtrahieren. Rückgängig machst du ihn mit Addieren"}.`,
+                  },
+                ],
+              }),
+            ],
+            "Gehe rückwärts: Welcher Schritt kam zuletzt? Den machst du zuerst rückgängig.",
+            `Rückwärts: ${result} ${plus ? "−" : "+"} ${a} = ${product}, dann ${product} : ${times} = ${x}. Probe: ${x} · ${times} = ${product} und ${product} ${plus ? "+" : "−"} ${a} = ${result}.`,
+            `Die gedachte Zahl ist ${x}.`,
+            { x, times, a, result },
+          );
+        }
         const x = rng.int(5, 35),
           a = rng.int(5, 25),
-          b = x + a,
-          second = rng.int(2, 9);
+          b = x + a;
         return task(
           level,
           `Löse das Zahlenrätsel x + ${a} = ${b}. Du kannst systematisch probieren oder die Umkehraufgabe verwenden.`,
-          `Ich denke mir eine Zahl, addiere ${a} und danach ${second}. Das Ergebnis ist ${b + second}. Welche Zahl habe ich gedacht?`,
+          "",
           [num("x =", x, "", 0)],
           "Mache die Rechenschritte in umgekehrter Reihenfolge rückgängig.",
-          `${level === 2 ? `${b + second} − ${second} = ${b}; dann ` : ""}${b} − ${a} = ${x}. Probe: ${x} + ${a} = ${b}.`,
+          `${b} − ${a} = ${x}. Probe: ${x} + ${a} = ${b}.`,
           `x = ${x}.`,
           { x, a, b },
         );
@@ -80,13 +112,39 @@ const raetsel = makeLesson(7, 1, null, {
     {
       id: "multiplikativ",
       make: (rng, level) => {
+        if (level === 2) {
+          const small = rng.int(3, 15),
+            times = rng.int(2, 5),
+            large = small * times,
+            sum = small + large;
+          return task(
+            level,
+            "",
+            `Zwei Zahlen sind zusammen ${sum}. Die größere ist ${keep(`${times}-mal`)} so groß wie die kleinere. Wie heißen die beiden Zahlen?`,
+            [
+              num("Kleinere Zahl:", small, "", 0, {
+                slips: [
+                  {
+                    value: sum / times,
+                    hint: `Mach die Probe: Dann wäre die größere Zahl schon allein ${sum}.`,
+                  },
+                ],
+              }),
+              num("Größere Zahl:", large, "", 0),
+            ],
+            `Probiere geordnet: Wähle eine kleine Zahl, nimm sie mal ${times} und addiere beide. Ist die Summe zu klein oder zu groß?`,
+            `Die größere Zahl besteht aus ${times} gleichen Teilen, die kleinere aus einem. ${sum} : ${times + 1} = ${small} und ${times} · ${small} = ${large}. Probe: ${small} + ${large} = ${sum}.`,
+            `Die Zahlen heißen ${small} und ${large}.`,
+            { small, large, sum },
+          );
+        }
         const x = rng.int(4, 20),
           a = rng.int(2, 9),
           total = x * a;
         return task(
           level,
           `Welche Zahl x erfüllt ${a} · x = ${total}? Prüfe mit der Multiplikation.`,
-          `${a} gleich große Beutel enthalten zusammen ${total} Murmeln. Jeder Beutel hat denselben Inhalt. Wie viele Murmeln sind in einem Beutel?`,
+          "",
           [num("x =", x, "", 0)],
           "Die Umkehrung des Malnehmens ist das Teilen.",
           `${total} : ${a} = ${x}. Probe: ${a} · ${x} = ${total}.`,

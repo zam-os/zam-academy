@@ -1,6 +1,13 @@
 import { point } from "../exercises/format";
 import { angleName } from "../models";
-import { lab, makeLesson, output as o, range as r, task } from "./builders";
+import {
+  keep,
+  lab,
+  makeLesson,
+  output as o,
+  range as r,
+  task,
+} from "./builders";
 import { goal } from "./extra-helpers";
 import { numberField as num, choiceField as pick } from "./helpers";
 
@@ -48,24 +55,45 @@ export const koordinaten = makeLesson(3, 5, null, {
     {
       id: "koordinaten",
       make: (rng, level) => {
+        if (level === 2) {
+          // The goal is known, the start is not. Everything stays in the first quadrant.
+          const right = rng.pick([true, false]),
+            up = rng.pick([true, false]),
+            dx = rng.int(2, 5),
+            dy = rng.int(2, 5);
+          const x = rng.int(right ? 0 : dx, right ? 9 - dx : 9),
+            y = rng.int(up ? 0 : dy, up ? 9 - dy : 9);
+          const toX = x + (right ? dx : -dx),
+            toY = y + (up ? dy : -dy);
+          const further = (value: number) => ({
+            value,
+            hint: "Du bist in dieselbe Richtung weitergefahren. Der Start liegt in der anderen Richtung.",
+          });
+          return task(
+            level,
+            "",
+            `Ein Roboter steht jetzt bei ${keep(point(toX, toY, 0))}. Vorher ist er ${dx} Einheiten nach ${right ? "rechts" : "links"} und dann ${dy} nach ${up ? "oben" : "unten"} gefahren. Wo ist er gestartet?`,
+            [
+              num("Rechtswert:", x, "", 0, { slips: [further(2 * toX - x)] }),
+              num("Hochwert:", y, "", 0, { slips: [further(2 * toY - y)] }),
+            ],
+            `Fahre den Weg rückwärts: Aus „nach ${up ? "oben" : "unten"}“ wird „nach ${up ? "unten" : "oben"}“, aus „nach ${right ? "rechts" : "links"}“ wird „nach ${right ? "links" : "rechts"}“.`,
+            `Zurück geht es ${dx} nach ${right ? "links" : "rechts"} und ${dy} nach ${up ? "unten" : "oben"}: ${toX} ${right ? "−" : "+"} ${dx} = ${x} und ${toY} ${up ? "−" : "+"} ${dy} = ${y}.`,
+            `Der Start war bei ${point(x, y, 0)}.`,
+            { x, y, toX, toY },
+          );
+        }
         const x = rng.int(1, 7),
-          y = rng.int(1, 5),
-          dx = rng.int(1, 3),
-          dy = rng.int(1, 3);
+          y = rng.int(1, 5);
         return task(
           level,
           `Vom Ursprung aus gehst du ${x} ${x === 1 ? "Einheit" : "Einheiten"} nach rechts und ${y} nach oben. Gib den Rechtswert und den Hochwert des Punkts an.`,
-          `Auf dem Plan liegt der Start bei ${point(x, y, 0)}. Gehe ${dx} ${dx === 1 ? "Einheit" : "Einheiten"} nach rechts und ${dy} nach oben. Welche Koordinaten hat das Ziel?`,
-          [
-            num("Rechtswert:", x + (level === 2 ? dx : 0), "", 0),
-            num("Hochwert:", y + (level === 2 ? dy : 0), "", 0),
-          ],
+          "",
+          [num("Rechtswert:", x, "", 0), num("Hochwert:", y, "", 0)],
           "Rechts verändert den ersten Wert, hoch den zweiten.",
-          level === 1
-            ? `Die Reihenfolge lautet rechts | hoch.`
-            : `${x} + ${dx} = ${x + dx}; ${y} + ${dy} = ${y + dy}.`,
-          `Der Punkt ist ${point(x + (level === 2 ? dx : 0), y + (level === 2 ? dy : 0), 0)}.`,
-          { x, y, dx, dy },
+          "Die Reihenfolge lautet rechts | hoch.",
+          `Der Punkt ist ${point(x, y, 0)}.`,
+          { x, y },
         );
       },
     },
@@ -78,8 +106,8 @@ export const koordinaten = makeLesson(3, 5, null, {
           h = rng.int(2, 5);
         return task(
           level,
-          `A${point(x, y, 0)}, B${point(x + w, y, 0)} und C${point(x + w, y + h, 0)} sind drei aufeinanderfolgende Ecken eines Rechtecks. Gib die vierte Ecke D an.`,
-          `Ein rechteckiges Beet hat auf dem Plan die gegenüberliegenden Ecken A${point(x, y, 0)} und C${point(x + w, y + h, 0)}. Die Seiten verlaufen parallel zu den Achsen. Wie breit und wie hoch ist das Beet in Kästchen?`,
+          `${keep(`A${point(x, y, 0)}`)}, ${keep(`B${point(x + w, y, 0)}`)} und ${keep(`C${point(x + w, y + h, 0)}`)} sind drei aufeinanderfolgende Ecken eines Rechtecks. Gib die vierte Ecke D an.`,
+          `Ein rechteckiges Beet hat auf dem Plan die gegenüberliegenden Ecken ${keep(`A${point(x, y, 0)}`)} und ${keep(`C${point(x + w, y + h, 0)}`)}. Die Seiten verlaufen parallel zu den Achsen. Wie breit und wie hoch ist das Beet in Kästchen?`,
           level === 1
             ? [num("D Rechtswert:", x, "", 0), num("D Hochwert:", y + h, "", 0)]
             : [
@@ -135,25 +163,56 @@ export const winkel = makeLesson(3, 6, null, {
     {
       id: "art",
       make: (rng, level) => {
-        const a = rng.pick([15, 30, 45, 60, 90, 100, 120, 135, 150, 180]),
-          names = [
-            "spitzer Winkel",
-            "rechter Winkel",
-            "stumpfer Winkel",
-            "gestreckter Winkel",
-          ],
-          index = a < 90 ? 0 : a === 90 ? 1 : a < 180 ? 2 : 3;
+        const names = [
+          "spitzer Winkel",
+          "rechter Winkel",
+          "stumpfer Winkel",
+          "gestreckter Winkel",
+        ];
+        const kind = (a: number) =>
+          a < 90 ? 0 : a === 90 ? 1 : a < 180 ? 2 : 3;
+        if (level === 2) {
+          const hour = rng.int(1, 11),
+            steps = Math.min(hour, 12 - hour),
+            a = 30 * steps;
+          return task(
+            level,
+            "",
+            `Es ist genau ${hour} Uhr. Von einer Zahl auf der Uhr bis zur nächsten sind es 30°. Wie groß ist der Winkel zwischen den beiden Zeigern, und wie heißt er? Nimm die Seite, auf der er höchstens 180° groß ist.`,
+            [
+              num("Winkel:", a, "°", 0, {
+                slips: [
+                  ...(steps < 6
+                    ? [
+                        {
+                          value: 30 * (12 - steps),
+                          hint: "Das ist die andere Seite, dort ist der Winkel größer als 180°. Nimm den kürzeren Weg.",
+                        },
+                      ]
+                    : []),
+                  {
+                    value: a - 30,
+                    hint: "Zähle die Schritte von Zahl zu Zahl, nicht die Zahlen dazwischen.",
+                  },
+                ],
+              }),
+              pick("Winkelart:", names, kind(a)),
+            ],
+            "Auf welchen Zahlen stehen die beiden Zeiger? Zähle auf dem kürzeren Weg die Schritte von Zahl zu Zahl.",
+            `Der große Zeiger steht auf der 12, der kleine auf der ${hour}. Dazwischen ${steps === 1 ? "ist es 1 Schritt" : `sind es ${steps} Schritte`}: ${steps} · 30° = ${a}°.${a % 90 ? ` Das ist ${a < 90 ? "kleiner" : "größer"} als 90°.` : ""}`,
+            `${a}°, ein ${names[kind(a)]}.`,
+            { hour, a },
+          );
+        }
+        const a = rng.pick([15, 30, 45, 60, 90, 100, 120, 135, 150, 180]);
         return task(
           level,
           `Du misst einen Winkel von ${a}°. Ordne ihn der richtigen Winkelart zu.`,
-          `Eine Klappe soll ${a}° weit geöffnet werden. Ordne den Winkel ein und gib an, wie viele Grad bis zur gestreckten Öffnung fehlen.`,
-          [
-            pick("Winkelart:", names, index),
-            ...(level === 2 ? [num("Bis 180° fehlen:", 180 - a, "°", 0)] : []),
-          ],
+          "",
+          [pick("Winkelart:", names, kind(a))],
           "Vergleiche zuerst mit 90° und dann mit 180°.",
-          `${a}° ist ${a < 90 ? "kleiner als 90°" : a === 90 ? "genau 90°" : a < 180 ? "zwischen 90° und 180°" : "genau 180°"}.`,
-          `${names[index]}${level === 2 ? `; es fehlen ${180 - a}°` : ""}.`,
+          `${a}° ist ${["kleiner als 90°", "genau 90°", "zwischen 90° und 180°", "genau 180°"][kind(a)]}.`,
+          `${names[kind(a)]}.`,
           { a },
         );
       },
@@ -161,17 +220,40 @@ export const winkel = makeLesson(3, 6, null, {
     {
       id: "skala",
       make: (rng, level) => {
+        if (level === 2) {
+          // Tom reads the wrong one of the two scales; the kind of angle tells it.
+          const read = rng.int(3, 16) * 5 + rng.pick([0, 95]),
+            a = 180 - read,
+            blunt = a > 90;
+          return task(
+            level,
+            "",
+            `Tom misst einen ${blunt ? "stumpfen" : "spitzen"} Winkel und liest am Geodreieck ${read}° ab. Er hat die falsche der beiden Skalen genommen. Wie groß ist der Winkel wirklich?`,
+            [
+              num("Winkel:", a, "°", 0, {
+                slips: [
+                  {
+                    value: read,
+                    hint: `Das hat Tom abgelesen. Ein Winkel von ${read}° ist aber ${blunt ? "spitz" : "stumpf"}.`,
+                  },
+                ],
+              }),
+            ],
+            "An jedem Strich stehen zwei Zahlen. Zusammen ergeben sie immer 180°.",
+            `Am selben Strich steht auf der anderen Skala 180° − ${read}° = ${a}°. Das passt: ${a}° ist ${blunt ? "größer als 90°, also stumpf" : "kleiner als 90°, also spitz"}.`,
+            `Der Winkel hat ${a}°.`,
+            { read, a },
+          );
+        }
         const a = rng.pick([25, 35, 55, 65, 115, 125, 145, 155]),
-          result = level === 1 ? 180 - a : a + 15;
+          result = 180 - a;
         return task(
           level,
           `Am zweiten Schenkel stehen auf dem Geodreieck ${a}° und ${180 - a}°. Die Skala, die am ersten Schenkel mit 0° beginnt, gehört zur zweiten Zahl. Wie groß ist der Winkel?`,
-          `Eine Tür ist ${a}° geöffnet. Du öffnest sie um weitere 15°. Wie groß ist die Öffnung jetzt? Kontrolliere, ob dein Wert unter 180° bleibt.`,
+          "",
           [num("Winkel:", result, "°", 0)],
           "Lies die Skala vom Nullpunkt des ersten Schenkels aus.",
-          level === 1
-            ? `Die vorgegebene passende Skala zeigt ${180 - a}°.`
-            : `${a}° + 15° = ${result}°.`,
+          `Die vorgegebene passende Skala zeigt ${180 - a}°.`,
           `Der Winkel hat ${result}°.`,
           { a },
         );
@@ -207,16 +289,14 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
     [r("base", "Basis", 2, 10, 4), r("side", "Schräge Seite", 6, 10, 7)],
     [o("umfang", "Umfang", (v) => v.base + 2 * v.side, "cm", 0)],
     [
-      goal(
-        "vierzehn",
-        "Baue ein Zelt: Basis 2 cm, schräge Seiten je 6 cm.",
-        { base: 2, side: 6 },
-      ),
-      goal(
-        "zwanzig",
-        "Baue ein Zelt: Basis 6 cm, schräge Seiten je 7 cm.",
-        { base: 6, side: 7 },
-      ),
+      goal("vierzehn", "Baue ein Zelt: Basis 2 cm, schräge Seiten je 6 cm.", {
+        base: 2,
+        side: 6,
+      }),
+      goal("zwanzig", "Baue ein Zelt: Basis 6 cm, schräge Seiten je 7 cm.", {
+        base: 6,
+        side: 7,
+      }),
       goal(
         "gleichseitig",
         "Baue ein gleichseitiges Dreieck mit Seitenlänge 8 cm.",
@@ -229,23 +309,49 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
       id: "rand",
       make: (rng, level) => {
         const a = rng.int(3, 8),
-          b = a + rng.int(0, 3),
-          c0 = b + rng.int(0, 2),
+          b = a + rng.int(0, 3);
+        if (level === 2) {
+          // The joined side is the longest one, so nobody can mix it up.
+          const joined = b + rng.int(1, 2),
+            u = 2 * (a + b);
+          return task(
+            level,
+            "",
+            `Zwei gleiche Dreiecke haben die Seiten ${a} cm, ${b * 10} mm und ${joined} cm. Du legst sie mit den ${joined} cm langen Seiten genau aneinander. Wie groß ist der Umfang der neuen Figur in cm?`,
+            [
+              num("Umfang:", u, "cm", 0, {
+                slips: [
+                  {
+                    value: u + 2 * joined,
+                    hint: "Die aneinandergelegten Seiten liegen jetzt innen. Sie gehören nicht mehr zum Rand.",
+                  },
+                  {
+                    value: u + joined,
+                    hint: "Die gemeinsame Seite liegt innen. Auch einmal zählt sie nicht zum Rand.",
+                  },
+                  {
+                    value: a + b + joined,
+                    hint: "Das ist der Umfang von einem Dreieck. Gefragt ist die neue Figur.",
+                  },
+                ],
+              }),
+            ],
+            "Zeichne eine Skizze und fahre den äußeren Rand nach. Welche Seiten liegen außen?",
+            `${b * 10} mm = ${b} cm. Von jedem Dreieck liegen ${a} cm und ${b} cm außen: 2 · (${a} + ${b}) = ${u}.`,
+            `Der Umfang ist ${u} cm.`,
+            { a, b, joined },
+          );
+        }
+        const c0 = b + rng.int(0, 2),
           u = a + b + c0;
         return task(
           level,
           `Die Seiten eines Dreiecks sind ${a} cm, ${b} cm und ${c0 * 10} mm lang. Wie groß ist der Umfang in cm?`,
-          `Eine dreieckige Fahne hat Seiten von ${a * 10} cm, ${b * 10} cm und ${c0} dm. Zum Säumen brauchst du zusätzlich 5 cm Band. Wie viele Zentimeter Band brauchst du?`,
-          [
-            level === 1
-              ? num("Umfang:", u, "cm", 0)
-              : num("Bandlänge:", u * 10 + 5, "cm", 0),
-          ],
+          "",
+          [num("Umfang:", u, "cm", 0)],
           "Erst die Einheiten angleichen; beim Umfang werden Seiten addiert.",
-          level === 1
-            ? `${c0 * 10} mm = ${c0} cm. ${a} + ${b} + ${c0} = ${u}.`
-            : `${c0} dm = ${c0 * 10} cm. Rand ${u * 10} cm, dazu 5 cm.`,
-          `${level === 1 ? u : u * 10 + 5} cm.`,
+          `${c0 * 10} mm = ${c0} cm. ${a} + ${b} + ${c0} = ${u}.`,
+          `${u} cm.`,
           { a, b, c: c0 },
         );
       },
@@ -253,6 +359,31 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
     {
       id: "fehlende-seite",
       make: (rng, level) => {
+        if (level === 2) {
+          // Two equal sides must be longer together than the third one.
+          const leg = rng.int(5, 16),
+            base = leg + rng.pick([-3, -2, -1, 1, 2, 3]),
+            wire = base + 2 * leg;
+          return task(
+            level,
+            "",
+            `Aus einem ${wire} cm langen Draht biegst du ein Dreieck. Eine Seite ist ${base} cm lang, die beiden anderen sind gleich lang. Wie lang ist jede dieser beiden Seiten?`,
+            [
+              num("Länge:", leg, "cm", 0, {
+                slips: [
+                  {
+                    value: 2 * leg,
+                    hint: "So lang sind die beiden gleichen Seiten zusammen. Gefragt ist eine davon.",
+                  },
+                ],
+              }),
+            ],
+            "Der ganze Draht ist der Umfang. Wie viel bleibt für die beiden gleich langen Seiten zusammen?",
+            `${wire} cm − ${base} cm = ${2 * leg} cm für beide Seiten zusammen. ${2 * leg} cm : 2 = ${leg} cm.`,
+            `Jede der beiden Seiten ist ${leg} cm lang.`,
+            { wire, base, leg },
+          );
+        }
         const a = rng.int(4, 9),
           b = a + 1,
           c0 = a + 2,
@@ -260,18 +391,11 @@ export const dreiecksUmfang = makeLesson(3, 7, null, {
         return task(
           level,
           `Ein Dreieck hat den Umfang ${u} cm. Zwei Seiten sind ${a} cm und ${b} cm lang. Berechne die dritte Seite.`,
-          `Ein dreieckiges Beet hat einen Rand von ${u} m. Eine Seite misst ${a} m, eine zweite ${b} m. Nur an der dritten Seite wird ein Zaun mit einem 1 m breiten Tor gebaut. Wie viel Zaun brauchst du?`,
-          [
-            num(
-              "Gesuchte Länge:",
-              level === 1 ? c0 : c0 - 1,
-              level === 1 ? "cm" : "m",
-              0,
-            ),
-          ],
+          "",
+          [num("Gesuchte Länge:", c0, "cm", 0)],
           "Ziehe die bekannten Randstücke vom ganzen Umfang ab.",
-          `${u} − ${a} − ${b} = ${c0}.${level === 2 ? ` Für das Tor 1 m abziehen.` : ""}`,
-          `${level === 1 ? c0 : c0 - 1} ${level === 1 ? "cm" : "m"}.`,
+          `${u} − ${a} − ${b} = ${c0}.`,
+          `${c0} cm.`,
           { a, b, c: c0, u },
         );
       },

@@ -85,7 +85,35 @@ changes how the Grade 5 lessons work, not what they teach:
   sequence of numbers no longer asks for dots, and wordings became simpler.
   `cell.json`, lesson ids, links and `replaces-de-by.json` are unchanged.
 - Work saved in version 0.0 counts on. A lesson is now finished with its workshop
-  and one level; before, it needed the quick check, the lab and both levels.
+  and its tasks; before, it needed the quick check, the lab and both levels.
+
+## Bonus tasks instead of Level 2 in Grade 5 (version 0.2, 2026-12-26)
+
+- Thomas decided on 2026-12-26 that one level is enough and named this package
+  after Mathematics 5 Gymnasium and Realschule. The quick check and three tasks
+  with a tip are followed in the same row by two harder bonus tasks without one.
+  A lesson is finished without the bonus.
+- The harder versions of all 65 generators were read. 39 are new, because they
+  asked the same as the task with a tip, only with larger numbers or one more
+  addition, or could be guessed between two buttons. 21 of them come from the
+  Realschule package, where the lesson has the same task; 18 were adapted from it
+  or written for the Mittelschule, for example the morning temperature worked out
+  from the evening (2.3), the wrong scale of the set square (3.6) or two triangles
+  joined along one side (3.7). Three more got a better hint. The tasks with a tip are the
+  same as before.
+- The new tasks stay inside the Grade 5 clauses: natural numbers, whole-number
+  states with natural-number changes, the first quadrant, angles through
+  180 degrees, neighbouring area units, halves and quarters, and equations by
+  trying and by inverse operations.
+- `tests/bonus.test.ts` calculates the bonus version of every generator a second
+  time from its words, 300 tasks each, and fails when a generator has no such
+  calculation.
+- The generators keep their names, so the evidence in `coverage.json` still
+  holds; its wording now names the bonus tasks instead of two levels. Cards,
+  lesson ids, links and `replaces-de-by.json` are unchanged.
+- Work saved with two levels counts on: a child who solved only Level 2 keeps
+  the finished lesson and both stars. Single solved Level 2 tasks count as
+  bonus; a new bonus task does not complete a half-done Level 2.
 
 ## Existing histories
 

@@ -236,17 +236,54 @@ const zahlengerade = L(2, {
     {
       id: "ablesen",
       make: (rng, level) => {
-        const step =
-          level === 1 ? rng.pick([1, 2, 5]) : rng.pick([25, 50, 100]);
+        if (level === 2) {
+          const step = rng.pick([5, 10, 20, 25, 50]);
+          const left = rng.int(2, 5),
+            right = rng.int(2, 5),
+            sections = left + right;
+          const from = -left * step,
+            to = right * step;
+          // Never the Null itself: that stroke would need no calculation.
+          const k = rng.pick(
+            Array.from({ length: sections - 1 }, (_, i) => i + 1).filter(
+              (n) => n > 1 && n !== left,
+            ),
+          );
+          const value = from + k * step;
+          return task(
+            level,
+            "",
+            `Auf einer Zahlengeraden stehen nur die Zahlen ${n0(from)} und ${n0(to)}. Dazwischen sind ${sections - 1} Teilstriche in gleichen Abständen. Welche Zahl gehört an den ${k}. Teilstrich rechts von ${n0(from)}?`,
+            [
+              num("Zahl:", value, "", 0, {
+                slips: [
+                  {
+                    value: -value,
+                    hint: "Prüfe die Seite: Liegt dein Teilstrich links oder rechts von der Null?",
+                  },
+                  {
+                    value: k * step,
+                    hint: `Du startest nicht bei 0, sondern bei ${n0(from)}. Zähle von dort nach rechts.`,
+                  },
+                ],
+              }),
+            ],
+            "Zeichne eine Skizze. Wie groß ist der Abstand der beiden Zahlen, und wie viele Abschnitte hat er?",
+            `Von ${n0(from)} bis ${n0(to)} sind es ${sections * step}. Ein Abschnitt: ${sections * step} : ${sections} = ${step}. Dann ist ${n0(from)} + ${k} · ${step} = ${n0(value)}.`,
+            `Am ${k}. Teilstrich steht ${n0(value)}.`,
+            { from, to },
+          );
+        }
+        const step = rng.pick([1, 2, 5]);
         const k = rng.sign() * rng.int(1, 9);
         const value = k * step;
         const strokes = `${Math.abs(k)} ${Math.abs(k) === 1 ? "Strich" : "Striche"}`;
         return task(
           level,
           `Auf einer Zahlengeraden bedeutet ein Teilstrich ${step}. Ein Punkt liegt ${strokes} ${k < 0 ? "links" : "rechts"} von der Null. Welche Zahl ist das?`,
-          `Eine Skala für Höhen zeigt 0 m auf Meereshöhe, ein Strich bedeutet ${step} m. ${k < 0 ? "Ein U-Boot" : "Ein Berggipfel"} liegt ${strokes} ${k < 0 ? "unter" : "über"} der Null. Welche Höhe ist das?`,
+          "",
           [
-            num("Zahl:", value, level === 1 ? "" : "m", 0, {
+            num("Zahl:", value, "", 0, {
               slips: [
                 {
                   value: -value,

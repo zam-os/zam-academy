@@ -68,11 +68,7 @@ export function makeLesson(
   section: number | null,
   content: Omit<
     Lesson,
-    | "stageId"
-    | "stepNumber"
-    | "lehrplan"
-    | "requiredCorrect"
-    | "celebrationMessage"
+    "stageId" | "stepNumber" | "lehrplan" | "requiredCorrect"
   >,
 ): Lesson {
   return {
@@ -83,8 +79,6 @@ export function makeLesson(
       ? `M5 LB ${stage}.${section}: ${SECTIONS[`${stage}.${section}`]}`
       : `M5 LB ${stage}: ${TOPICS[stage]}`,
     requiredCorrect: 3,
-    celebrationMessage:
-      "Du hast Schnellcheck, Labor und beide Aufgabenstufen bearbeitet.",
   };
 }
 
@@ -123,6 +117,10 @@ export function lab(
 ): LabDefinition {
   return { kind, title: `Labor: ${title}`, intro, params, readouts, goals };
 }
+
+/** An equation in a sentence stays on one line, also behind the "?" in 3.4?4. */
+export const keep = (equation: string): string =>
+  `<span class="keep">${equation}</span>`;
 
 /** Shared task envelope; each generator supplies its own model and reasoning. */
 export function task(

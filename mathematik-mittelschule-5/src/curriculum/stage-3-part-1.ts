@@ -1,6 +1,7 @@
 import { fmt } from "../exercises/format";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -128,16 +129,30 @@ const grundbegriffe = L(1, {
             `|AC| = ${a + b} cm`,
             { a, b },
           );
-        const big = a + b + rng.int(1, 6);
+        const c = rng.int(2, 9),
+          all = a + b + c;
         return task(
           level,
           "",
-          `Punkt B liegt auf der Strecke [AC]. Die Strecke ist ${big} cm lang, und |AB| = ${a} cm. Wie lang ist [BC]? Wie viele verschiedene Geraden gehen durch A und C?`,
-          [num("|BC| =", big - a, "cm", 0), num("Geraden:", 1, "", 0)],
-          "Vom Ganzen ziehst du das Teilstück ab.",
-          `${big} cm − ${a} cm = ${big - a} cm. Durch zwei Punkte geht genau eine Gerade.`,
-          `|BC| = ${big - a} cm, genau eine Gerade`,
-          { a, big },
+          `Auf einer Geraden liegen vier Punkte in der Reihenfolge A, B, C, D. Es gilt |AC| = ${a + b} cm, |BD| = ${b + c} cm und |AD| = ${all} cm. Wie lang ist die Strecke [BC]?`,
+          [
+            num("|BC| =", b, "cm", 0, {
+              slips: [
+                {
+                  value: c,
+                  hint: "Das ist |CD|. Gesucht ist das Stück von B bis C.",
+                },
+                {
+                  value: a,
+                  hint: "Das ist |AB|. Gesucht ist das Stück von B bis C.",
+                },
+              ],
+            }),
+          ],
+          "Zeichne eine Skizze mit allen vier Punkten. Wie viel fehlt von C bis D?",
+          `Von C bis D: ${all} cm − ${a + b} cm = ${c} cm. Von B bis C: ${b + c} cm − ${c} cm = ${b} cm.`,
+          `|BC| = ${b} cm`,
+          { a, b, c },
         );
       },
     },
@@ -221,6 +236,37 @@ const lagebeziehungen = L(2, {
     {
       id: "lage",
       make: (rng, level) => {
+        if (level === 2) {
+          const options = ["parallel", "senkrecht zueinander"];
+          // 0 is parallel, 1 is a right angle; at least one right angle.
+          const turns = rng.pick([
+            [0, 1, 1],
+            [1, 0, 1],
+            [1, 1, 0],
+            [1, 1, 1],
+            [0, 0, 1],
+            [0, 1, 0],
+            [1, 0, 0],
+          ] as const);
+          const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
+          const toK = turns[0] + turns[1],
+            toM = toK + turns[2];
+          const way = (line: string, count: number): string =>
+            `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
+          return task(
+            level,
+            "",
+            `Vier verschiedene Geraden liegen in einer Ebene. Es gilt ${keep(`g ${sign[0]} h`)}, ${keep(`h ${sign[1]} k`)} und ${keep(`k ${sign[2]} m`)}. Wie liegen die Geraden zueinander?`,
+            [
+              pick("g und k sind …", options, toK % 2),
+              pick("g und m sind …", options, toM % 2),
+            ],
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
+            `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
+            `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
+            { toK, toM },
+          );
+        }
         const items = [
           ["Die beiden Geraden haben überall den gleichen Abstand.", 0],
           ["Die beiden Geraden schneiden sich im rechten Winkel.", 1],
@@ -232,19 +278,14 @@ const lagebeziehungen = L(2, {
           "senkrecht",
           "schneidend, aber nicht senkrecht",
         ];
-        const sentence = rng.pick([
-          ["Die Längsseiten deines Hefts", 0],
-          ["Die senkrechte Kante einer Zimmerecke und die Kante am Boden", 1],
-          ["Zwei Straßen an einer schrägen Kreuzung", 2],
-        ] as const);
         return task(
           level,
           `${text} Wie liegen sie zueinander?`,
-          `Stelle dir beide als Geraden vor: ${sentence[0]}. Wie liegen sie zueinander?`,
-          [pick("Lage:", names, level === 1 ? index : sentence[1])],
+          "",
+          [pick("Lage:", names, index)],
           "Gleicher Abstand: parallel. 90°: senkrecht.",
           "Prüfe zuerst den Abstand, dann den Winkel.",
-          `Die Lage ist: ${names[level === 1 ? index : sentence[1]]}.`,
+          `Die Lage ist: ${names[index]}.`,
           {},
         );
       },

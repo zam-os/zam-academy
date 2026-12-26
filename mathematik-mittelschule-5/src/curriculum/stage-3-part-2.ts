@@ -69,6 +69,39 @@ const umfang = L(3, {
     {
       id: "umfang-berechnen",
       make: (rng, level) => {
+        if (level === 2) {
+          const long = rng.int(9, 25),
+            wide = rng.int(5, long - 1),
+            price = rng.int(6, 15);
+          const fence = long + 2 * wide;
+          return task(
+            level,
+            "",
+            `Ein rechteckiger Garten ist ${long} m lang und ${wide} m breit. Mit einer langen Seite liegt er an der Hauswand, dort braucht er keinen Zaun. 1 m Zaun kostet ${price} €. Wie viel kostet der Zaun für die drei anderen Seiten?`,
+            [
+              num("Kosten:", fence * price, "€", 0, {
+                slips: [
+                  {
+                    value: 2 * (long + wide) * price,
+                    hint: "Das wäre ein Zaun um alle vier Seiten. An der Hauswand steht keiner.",
+                  },
+                  {
+                    value: fence,
+                    hint: "So viele Meter Zaun braucht man. Gefragt ist, was sie kosten.",
+                  },
+                  {
+                    value: (2 * long + wide) * price,
+                    hint: `Die Hauswand ersetzt eine lange Seite. Es bleiben eine Seite mit ${long} m und zwei mit ${wide} m.`,
+                  },
+                ],
+              }),
+            ],
+            "Zeichne eine Skizze mit der Hauswand. Welche drei Seiten bekommen einen Zaun?",
+            `${long} m + ${wide} m + ${wide} m = ${fence} m. ${fence} · ${price} € = ${n0(fence * price)} €.`,
+            `Der Zaun kostet ${n0(fence * price)} €.`,
+            { long, wide, price },
+          );
+        }
         const a = rng.int(3, 25),
           b = rng.int(2, a - 1);
         const square = rng.int(0, 2) === 0;
@@ -78,11 +111,9 @@ const umfang = L(3, {
           square
             ? `Berechne den Umfang eines Quadrats mit a = ${a} cm.`
             : `Berechne den Umfang eines Rechtecks mit a = ${a} cm und b = ${b} cm.`,
-          square
-            ? `Ein quadratisches Beet hat die Seitenlänge ${a} m. Wie viele Meter Beeteinfassung braucht es?`
-            : `Um ein ${a} m langes und ${b} m breites Spielfeld soll ein Band gelegt werden. Wie lang muss das Band mindestens sein?`,
+          "",
           [
-            num("U =", value, level === 1 ? "cm" : "m", 0, {
+            num("U =", value, "cm", 0, {
               slips: [
                 {
                   value: square ? a * a : a * b,
@@ -103,7 +134,7 @@ const umfang = L(3, {
           square
             ? `4 · ${a} = ${value}.`
             : `2 · (${a} + ${b}) = 2 · ${a + b} = ${value}.`,
-          `U = ${value} ${level === 1 ? "cm" : "m"}`,
+          `U = ${value} cm`,
           { a, b },
         );
       },
@@ -149,7 +180,7 @@ const umfang = L(3, {
               ],
             }),
           ],
-          "b = U : 2 − a",
+          "Länge und Breite kommen beide zweimal vor. Wie viel sind eine Länge und eine Breite zusammen?",
           `${value} m : 2 = ${value / 2} m. ${value / 2} m − ${a} m = ${b} m.`,
           `Der Hof ist ${b} m breit.`,
           { a, b },
@@ -257,7 +288,7 @@ const umfangVielecke = L(4, {
               ],
             }),
           ],
-          "Umfang minus Tor",
+          "Addiere zuerst alle sechs Seiten. Was ändert das Tor?",
           `U = ${total} m. ${total} m − ${gate} m.`,
           `${total - gate} m Zaun`,
           { total, gate },

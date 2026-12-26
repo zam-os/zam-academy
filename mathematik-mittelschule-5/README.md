@@ -30,16 +30,17 @@ lessons are open from the start and run in the same five steps:
    example and formulas.
 3. **Werkstatt:** a model to drag, slide or type into, and three orders to
    build with it. They are the three goals the lesson had before.
-4. **Üben:** Level 1 is the quick check and three generated tasks with a tip,
-   Level 2 three generated tasks in new situations without one. The building of
-   the lesson grows beside the tasks. „Rechenweg zeigen“ solves a task and then
-   offers a new one.
+4. **Üben:** one row with the quick check, three generated tasks with a tip and
+   two bonus tasks. The bonus tasks are harder and show no tip; help comes after
+   a wrong answer. The building of the lesson grows beside the tasks.
+   „Rechenweg zeigen“ solves a task and then offers a new one.
 5. **Zeigen:** an own plan with the model and an own sentence, then a possible
    solution to compare with. The app does not grade the text.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A
-lesson is finished with its workshop and the tasks of one level. A later wrong
-answer takes nothing away, and work saved before version 0.1 still counts.
+The three stars stand for solved tasks only: workshop, tasks, bonus. A lesson is
+finished with its workshop, the quick check and the three tasks; the bonus is
+voluntary. A later wrong answer takes nothing away. Work saved in the versions
+with two levels still counts, also where only Level 2 was solved.
 Completion records practice, not demonstrated mastery, and never changes FSRS
 mastery in ZAM.
 
