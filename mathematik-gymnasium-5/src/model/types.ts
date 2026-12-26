@@ -180,7 +180,6 @@ export interface Lesson {
   exercises: ExerciseGenerator[];
   /** Correct exercises per level that complete the lesson. */
   requiredCorrect: number;
-  celebrationMessage: string;
   /** Plain teacher video link; added and checked in a later step, not by the package author. */
   teacherVideo?: TeacherVideo;
   additionalTeacherVideos?: TeacherVideo[];

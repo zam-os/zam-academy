@@ -916,18 +916,31 @@ const aussagen = L1(9, {
         if (level === 1) {
           const pairs: Array<[number, number]> = [[-a, b], [a, b], [-b, a]];
           const shown = pairs.map(([x, y]) => `${n0(x)} und ${n0(y)}`);
-          const claim = rng.pick([
-            "Von zwei ganzen Zahlen ist immer die größer, die den größeren Betrag hat.",
-            "Die größere von zwei ganzen Zahlen hat immer den größeren Betrag.",
-            "Eine negative Zahl hat immer einen kleineren Betrag als eine positive Zahl.",
-          ]);
+          // The same pair disproves all three claims, but each for its own reason.
+          const [claim, hint, why] = rng.pick([
+            [
+              "Von zwei ganzen Zahlen ist immer die größer, die den größeren Betrag hat.",
+              "Gesucht: größerer Betrag, aber kleinere Zahl. Das geht mit einer negativen Zahl.",
+              `|${n0(-a)}| = ${a} ist größer als |${b}| = ${b}, aber ${n0(-a)} < ${b}.`,
+            ],
+            [
+              "Die größere von zwei ganzen Zahlen hat immer den größeren Betrag.",
+              "Gesucht: größere Zahl, aber kleinerer Betrag. Das geht, wenn die andere Zahl negativ ist.",
+              `${b} ist größer als ${n0(-a)}, aber |${b}| = ${b} ist kleiner als |${n0(-a)}| = ${a}.`,
+            ],
+            [
+              "Eine negative Zahl hat immer einen kleineren Betrag als eine positive Zahl.",
+              "Gesucht: eine negative Zahl, die weiter von der Null entfernt ist als die positive Zahl.",
+              `${n0(-a)} ist negativ, aber |${n0(-a)}| = ${a} ist größer als |${b}| = ${b}.`,
+            ],
+          ] as const);
           return task(
             level,
             `Welches Zahlenpaar widerlegt diese Aussage? „${claim}“`,
             "",
             [pick("Gegenbeispiel:", shown, 0)],
-            "Gesucht: größerer Betrag, aber kleinere Zahl. Das geht mit einer negativen Zahl.",
-            `|${n0(-a)}| = ${a} ist größer als |${b}| = ${b}, aber ${n0(-a)} < ${b}.`,
+            hint,
+            why,
             `Gegenbeispiel: ${n0(-a)} und ${b}`,
             { a, b },
           );

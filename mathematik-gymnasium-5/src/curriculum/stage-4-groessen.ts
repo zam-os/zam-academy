@@ -741,7 +741,7 @@ const dreisatz = L1(6, {
                 ["Ein Buch ist 3 cm dick. Passt der Dreisatz für einen Stapel aus 5 gleichen Büchern?", "Der Stapel ist fünfmal so hoch: 15 cm."],
               ]
             : [
-                ["Ein Kind läuft 100 m in 15 Sekunden. Passt der Dreisatz für 10 km?", "So schnell hält das Kind nicht durch. Auf 10 km wird es langsamer."],
+                ["Ein Kind läuft 100 m in 20 Sekunden. Passt der Dreisatz für 10 km?", "So schnell hält das Kind nicht durch. Auf 10 km wird es langsamer."],
                 ["Ein Kind singt ein Lied in 3 Minuten. Passt der Dreisatz für 4 Kinder, die es gemeinsam singen?", "Gemeinsam dauert das Lied genauso lange: 3 Minuten."],
                 ["Mit 5 Jahren ist Mia 110 cm groß. Passt der Dreisatz für ihre Größe mit 10 Jahren?", "Mit 10 Jahren ist sie nicht doppelt so groß, also nicht 220 cm."],
               ],
@@ -1339,12 +1339,12 @@ const zerlegen = L2(12, {
           level,
           "",
           `${text}. Welcher Weg braucht weniger Rechenschritte?`,
-          [pick("Kürzer ist …", ["Ergänzen", "Zerlegen"], ergaenzenBetter ? 0 : 1)],
+          [pick("Weniger Schritte braucht …", ["Ergänzen", "Zerlegen"], ergaenzenBetter ? 0 : 1)],
           "Zähle die Rechenschritte für beide Wege.",
           ergaenzenBetter
             ? `Ergänzen: ${w} · ${h} − ${cw} · ${ch}. Alle Maße stehen schon da. Beim Zerlegen brauchst du zuerst eine Restlänge wie ${w} m − ${cw} m = ${w - cw} m.`
             : `Zerlegen: 2 · ${w} · ${h}. Die zwei Rechtecke sind schon da. Beim Ergänzen musst du erst ein größeres Rechteck suchen und dann Ecken abziehen.`,
-          ergaenzenBetter ? "Ergänzen ist kürzer." : "Zerlegen ist kürzer.",
+          ergaenzenBetter ? "Ergänzen braucht weniger Schritte." : "Zerlegen braucht weniger Schritte.",
           { w, h, cw, ch },
         );
       },

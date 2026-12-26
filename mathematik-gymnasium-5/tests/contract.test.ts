@@ -238,19 +238,55 @@ describe("Plausible Werte und Texte", () => {
           : value && typeof value === "object"
             ? Object.values(value).flatMap(texts)
             : [];
+    // One expect per generator and lab: an expect for each of the 220 000 texts ran into the time limit in CI.
     for (const lesson of ALL_LESSONS) {
-      for (const generator of lesson.exercises)
+      for (const generator of lesson.exercises) {
+        const hits: string[] = [];
         for (const lv of [1, 2] as const)
           for (let seed = 1; seed <= 120; seed++) {
             const task = generator.make(createRng(seedFrom(`${lesson.id}:${generator.id}:${seed}`)), lv);
-            for (const text of texts(task)) expect(text, `${lesson.id}/${generator.id}`).not.toMatch(wrong);
+            hits.push(...texts(task).filter((text) => wrong.test(text)));
           }
-      const view = labView(lesson.lab.kind);
-      for (const values of enumerateLabGrid(lesson.lab, 3)) {
-        const svg = view.render(values, computeReadouts(lesson.lab, values));
-        expect(svg, lesson.id).not.toMatch(wrong);
+        expect(hits, `${lesson.id}/${generator.id}`).toEqual([]);
       }
+      const view = labView(lesson.lab.kind);
+      const hits: string[] = [];
+      for (const values of enumerateLabGrid(lesson.lab, 3)) {
+        const match = view.render(values, computeReadouts(lesson.lab, values)).match(wrong);
+        if (match) hits.push(`${JSON.stringify(values)}: ${match[0]}`);
+      }
+      expect(hits, `${lesson.id}/lab`).toEqual([]);
     }
+  });
+
+  it("disproves each claim about the Betrag with the marked pair only, and says why", () => {
+    const abs = Math.abs;
+    /** Whether the pair disproves the claim that starts with this text. */
+    const disproves: Record<string, (x: number, y: number) => boolean> = {
+      "Von zwei ganzen": (x, y) => (abs(x) > abs(y) ? x < y : abs(y) > abs(x) && y < x),
+      "Die größere von": (x, y) => (x > y ? abs(x) < abs(y) : abs(y) < abs(x)),
+      "Eine negative Zahl": (x, y) => (x < 0 && y > 0 && abs(x) >= abs(y)) || (y < 0 && x > 0 && abs(y) >= abs(x)),
+    };
+    const reasons: Record<string, RegExp> = {
+      "Von zwei ganzen": /^\|−(\d+)\| = \1 ist größer als \|(\d+)\| = \2, aber −\1 < \2\.$/,
+      "Die größere von": /^(\d+) ist größer als −(\d+), aber \|\1\| = \1 ist kleiner als \|−\2\| = \2\.$/,
+      "Eine negative Zahl": /^−(\d+) ist negativ, aber \|−\1\| = \1 ist größer als \|(\d+)\| = \2\.$/,
+    };
+    const hints = new Map<string, Set<string>>();
+    for (const task of tasks("nz-9-aussagen", "gegenbeispiel-waehlen", 1)) {
+      const claim = Object.keys(disproves).find((start) => task.prompt.includes(`„${start}`))!;
+      const field = task.fields[0];
+      if (field.kind !== "choice") throw new Error("choice expected");
+      field.options.forEach((option, index) => {
+        const [x, y] = option.split(" und ").map(number);
+        expect(disproves[claim](x, y), `${claim}: ${option}`).toBe(index === field.correctIndex);
+      });
+      expect(task.steps[0], claim).toMatch(reasons[claim]);
+      hints.set(claim, (hints.get(claim) ?? new Set()).add(task.formulaHint!));
+    }
+    expect(hints.size).toBe(3);
+    expect([...hints.values()].map((set) => set.size)).toEqual([1, 1, 1]);
+    expect(new Set([...hints.values()].flatMap((set) => [...set])).size).toBe(3);
   });
 
   it("writes large numbers with a separator and sizes with all their places", () => {

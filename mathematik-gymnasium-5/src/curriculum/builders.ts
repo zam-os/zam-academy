@@ -75,7 +75,7 @@ export function makeLesson(
   section: number | null,
   content: Omit<
     Lesson,
-    "stageId" | "stepNumber" | "lehrplan" | "requiredCorrect" | "celebrationMessage"
+    "stageId" | "stepNumber" | "lehrplan" | "requiredCorrect"
   >,
 ): Lesson {
   return {
@@ -86,8 +86,6 @@ export function makeLesson(
       ? `M5 LB ${stage}.${section}: ${SECTIONS[stage][section]}`
       : `M5 LB ${stage}: ${TOPICS[stage]}`,
     requiredCorrect: 3,
-    celebrationMessage:
-      "Du hast Schnellcheck, Labor und beide Aufgabenstufen bearbeitet.",
   };
 }
 

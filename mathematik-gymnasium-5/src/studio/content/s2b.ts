@@ -12,7 +12,7 @@ const described = (v: LabValues): string =>
 		Raute: "Vier gleiche Seiten ohne rechten Winkel: eine Raute.",
 		Parallelogramm: "Zwei Paare paralleler Seiten: ein Parallelogramm.",
 		Drachenviereck: "Zwei Paare gleich langer Nachbarseiten: ein Drachenviereck.",
-		Trapez: "Genau ein Paar paralleler Seiten: ein Trapez.",
+		Trapez: "Ein Paar paralleler Seiten genügt: ein Trapez.",
 		"allgemeines Viereck": "Noch ist nichts Besonderes an diesem Viereck.",
 		"kein einfaches Viereck": "So entsteht kein richtiges Viereck. Zieh die Ecken auseinander.",
 	})[quadName(quadPoints(v))];
@@ -156,11 +156,11 @@ export const S2B: StudioLesson[] = [
 				chips: [
 					[
 						{ role: "rule", label: "Grenzen", text: "0°, 90°, 180°, 360°" },
-						{ role: "first", label: "0° bis 90°", text: "spitz" },
+						{ role: "first", label: "über 0°, unter 90°", text: "spitz" },
 					],
 					[
-						{ role: "second", label: "90° bis 180°", text: "stumpf" },
-						{ role: "warn", label: "180° bis 360°", text: "überstumpf" },
+						{ role: "second", label: "über 90°, unter 180°", text: "stumpf" },
+						{ role: "warn", label: "über 180°, unter 360°", text: "überstumpf" },
 					],
 				],
 			},

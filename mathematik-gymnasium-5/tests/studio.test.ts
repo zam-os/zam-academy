@@ -252,6 +252,14 @@ describe("text on the page", () => {
 			expect(words(s.topic), s.topic).toBeLessThanOrEqual(9);
 		}
 	});
+
+	it("leaves the borders out where it names acute, obtuse and reflex angles", () => {
+		const chips = studioLesson("ge-7-winkel")!.pieces.flatMap((piece) => (piece.chips ?? []).flat());
+		const label = (name: string) => chips.find((chip) => chip.text === name && /\d/.test(chip.label ?? ""))?.label;
+		expect(label("spitz")).toBe("über 0°, unter 90°");
+		expect(label("stumpf")).toBe("über 90°, unter 180°");
+		expect(label("überstumpf")).toBe("über 180°, unter 360°");
+	});
 });
 
 describe("pictures", () => {
