@@ -1,5 +1,5 @@
 import { fmt } from "../exercises/format";
-import { CHART_KEYS, CHART_NAMES, seemingRatio } from "../lab/views-daten";
+import { CHART_KEYS, CHART_NAMES, seemingRatio } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,
@@ -46,9 +46,9 @@ const diagramme = L(1, {
       }),
     ],
     [
-      { id: "tabelle", text: "Übertrage diese Tabelle ins Säulendiagramm: Sport 5, Kunst 3, Musik 8, Mathe 2, Deutsch 4.", check: (v) => v.type === 1 && v.a === 5 && v.b === 3 && v.c === 8 && v.d === 2 && v.e === 4 },
-      { id: "gleich", text: "Zeige in der Strichliste 30 Stimmen, die sich gleichmäßig auf alle Fächer verteilen.", check: (v) => v.type === 0 && values(v).every((x) => x === 6) },
-      { id: "balken", text: "Zeige im Balkendiagramm: Sport hat alleine die meisten Stimmen, nämlich 10.", check: (v) => v.type === 2 && v.a === 10 && values(v).slice(1).every((x) => x < 10) },
+      { id: "tabelle", text: "Zeige als Säulen: Sport 5, Kunst 3, Musik 8, Mathe 2, Deutsch 4.", check: (v) => v.type === 1 && v.a === 5 && v.b === 3 && v.c === 8 && v.d === 2 && v.e === 4 },
+      { id: "gleich", text: "Strichliste: 30 Stimmen, jedes Fach bekommt gleich viele.", check: (v) => v.type === 0 && values(v).every((x) => x === 6) },
+      { id: "balken", text: "Balkendiagramm: Sport gewinnt allein mit 10 Stimmen.", check: (v) => v.type === 2 && v.a === 10 && values(v).slice(1).every((x) => x < 10) },
     ],
   ),
   exercises: [
@@ -62,7 +62,7 @@ const diagramme = L(1, {
         if (level === 1)
           return task(
             level,
-            `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelner Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
+            `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelnen Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
             "",
             [num("Stimmen:", a, "", 0)],
             "Ein Bündel sind 5 Striche.",
@@ -139,7 +139,7 @@ const vierfelder = L(2, {
   lab: lab(
     "four-field",
     "Vierfeldertafel füllen",
-    "Stelle die vier Anzahlen ein. Summen und Gesamtzahl rechnet das Labor. Prüfe, welche Aussagen dann stimmen.",
+    "Stelle die vier Anzahlen ein. Summen und Gesamtzahl rechnet die Tafel selbst. Prüfe, welche Aussagen dann stimmen.",
     [r("a", "Mädchen, Bus", 0, 20, 3), r("b", "Mädchen, Fahrrad", 0, 20, 4), r("c", "Jungen, Bus", 0, 20, 2), r("d", "Jungen, Fahrrad", 0, 20, 6)],
     [
       o("bus", "Bus gesamt", (v) => v.a + v.c),
@@ -149,7 +149,7 @@ const vierfelder = L(2, {
     [
       { id: "beispiel", text: "Stelle das Beispiel ein: 6, 8, 9 und 7. Die Gesamtzahl ist 30.", check: (v) => v.a === 6 && v.b === 8 && v.c === 9 && v.d === 7 },
       { id: "bus", text: "Bei insgesamt 30 Kindern sollen 20 mit dem Bus fahren.", check: (v) => v.a + v.b + v.c + v.d === 30 && v.a + v.c === 20 },
-      { id: "gleich-viele", text: "Es sollen gleich viele Mädchen und Jungen sein, aber verschieden viele im Bus.", check: (v) => v.a + v.b === v.c + v.d && v.a !== v.c },
+      { id: "gleich-viele", text: "Gleich viele Mädchen wie Jungen, aber verschieden viele im Bus.", check: (v) => v.a + v.b === v.c + v.d && v.a !== v.c },
     ],
   ),
   exercises: [
@@ -195,10 +195,11 @@ const vierfelder = L(2, {
           "Wie lang dauert der Schulweg?",
           "Welche Farbe hat der Bus?",
         ]).slice(0, 2);
+        const className = rng.pick(["5a", "5b", "5c", "5d"]);
         const bus = rng.int(4, 18), rad = rng.int(4, 18);
         return task(
           level,
-          `Eine Tafel zeigt, wie viele Mädchen und Jungen mit Bus oder Fahrrad kommen. Welche Frage kannst du damit beantworten?`,
+          `Eine Tafel zeigt, wie viele Mädchen und Jungen der Klasse ${className} mit Bus oder Fahrrad kommen. Welche Frage kannst du damit beantworten?`,
           `Eine Tafel zeigt ${bus} Kinder mit dem Bus und ${rad} mit dem Fahrrad. Wie viele Kinder sind es, und welche Aussage kannst du begründen?`,
           level === 1
             ? [pick("Sinnvolle Frage:", [good, ...bad], 0)]
@@ -248,7 +249,7 @@ const verzerrungen = L(3, {
       o("wahr", "A ist wirklich das …-fache", (v) => v.a / v.b, "", 1),
     ],
     [
-      { id: "taeuschen", text: "Lasse Säule A mindestens doppelt so hoch wirken, obwohl A weniger als das 1,5-Fache von B ist.", check: (v) => seemingRatio(v.a, v.b, v.start) >= 2 && v.a / v.b < 1.5 },
+      { id: "taeuschen", text: "A soll mindestens doppelt so hoch aussehen, obwohl es weniger als 1,5-mal B ist.", check: (v) => seemingRatio(v.a, v.b, v.start) >= 2 && v.a / v.b < 1.5 },
       { id: "ehrlich", text: "Zeige ehrlich: A ist doppelt so groß wie B. Die Achse beginnt bei 0.", check: (v) => v.start === 0 && v.a === 2 * v.b },
       { id: "gleich", text: "Stelle zwei gleiche Werte von 80 ein, mit Achse ab 0.", check: (v) => v.start === 0 && v.a === 80 && v.b === 80 },
     ],

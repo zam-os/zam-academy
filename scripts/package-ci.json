@@ -195,7 +195,7 @@
   "mathematik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"]},
   "mathematik-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"]},
   "mathematik-realschule-10": {"cellChecks": ["validate-migration"]},
-  "mathematik-realschule-5": {"cellChecks": ["validate-migration"]},
+  "mathematik-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "mathematik-realschule-6": {"cellChecks": ["validate-migration"]},
   "mathematik-realschule-7": {"cellChecks": ["validate-migration"]},
   "mathematik-realschule-8": {"cellChecks": ["validate-migration"]},

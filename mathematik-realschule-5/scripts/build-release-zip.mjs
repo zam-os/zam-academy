@@ -16,7 +16,10 @@ const distHtml = join(rootDir, "dist", "index.html");
 const releaseRoot = join(rootDir, "release");
 const bundleDirName = "ZAM-Academy-Mathematik-5";
 const bundleDir = join(releaseRoot, bundleDirName);
-const zipFilePath = join(releaseRoot, "ZAM-Academy-Mathematik-5-offline.zip");
+const zipFilePath = join(
+  releaseRoot,
+  "ZAM-Academy-Mathematik-5-offline.zip",
+);
 const appFile = "ZAM-Academy-Mathematik-5.html";
 
 if (!existsSync(distHtml)) {
@@ -78,9 +81,10 @@ SOFORT-START OHNE INSTALLATION
 Keine Installation, kein Server und kein Internet erforderlich.
 Dein Fortschritt bleibt im Browser gespeichert.
 
-Oben in der App wechselst du zwischen
-- 🌱 Level 1 (geführt: mit Hinweis) und
-- 🦅 Level 2 (Transfer: Textaufgaben ohne Hinweis).
+Jede Lektion hat fünf Schritte:
+Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
+Beim Üben wählst du Level 1 (mit Tipp) oder Level 2 (ohne Tipp).
+Eine Lektion ist fertig, wenn du die Werkstatt und ein Level geschafft hast.
 
 Behalten mit ZAM: Die Zelle "Mathematik 5 Realschule (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

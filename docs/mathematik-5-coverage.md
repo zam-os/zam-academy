@@ -1,10 +1,12 @@
 # Mathematik 5 Realschule: Lehrplan, Umfang und Nachweise
 
-Stand: 6. November 2026. Das Paket umfasst 52 Lektionen in 6 Etappen mit 52 Atomen und 156 Karten.
+Stand: 26. Dezember 2026 (Version 0.1). Das Paket umfasst 52 Lektionen in 6 Etappen mit 52 Atomen und 156 Karten.
 
 ## Offizielle Grundlage
 
 Der aktuelle [Fachlehrplan M5](https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/5/mathematik) wurde am 06.11.2026 direkt abgerufen, keine Archivfassung. Er gilt für alle Schülerinnen und Schüler; Wahlpflichtfächergruppen beginnen erst in Jahrgangsstufe 7. [source.json](../mathematik-realschule-5/src/curriculum/source.json) speichert Stunden, alle Kompetenzerwartungen wortgleich und die HTML-Prüfsumme. [coverage.json](../mathematik-realschule-5/coverage.json) ordnet jede der 38 Erwartungen mit konkreter Evidenz zu.
+
+Am 26.12.2026 wurde die Seite erneut direkt abgerufen (SHA-256 `d16266979b81a565089f80ab3c0647c222a1cb3e95b2532e96c995d92a33b7a6`). Die Prüfsumme der ganzen Seite ist eine andere als im November; alle 38 Erwartungen stehen weiter wortgleich darin (Skriptvergleich ohne Leerraum: 38 Zeilen, 0 nicht gefunden).
 
 | Inhalt | LB | Stunden | Erwartungen | Lektionen |
 | --- | --- | --- | --- | --- |
@@ -33,6 +35,19 @@ Die Vertragstests prüfen die wortgleichen 38 Erwartungen, mindestens eine Lekti
 
 **Offene Punkte.** Eine Lehrkraft hat die Inhalte noch nicht geprüft. Lehrervideos fehlen und folgen als eigener Schritt.
 
+## Form der Lektionen seit Version 0.1
+
+Version 0.1 (26.12.2026, Rang 16 der [Aufwertung für Klasse 5](plans/2026-12-24-grade-5-upgrade-concept.md)) ändert, wie die Lektionen ablaufen, nicht, was sie lehren:
+
+- Jede Lektion läuft in fünf Schritten (Entdecken, Verstehen, Werkstatt, Üben, Zeigen) um ein Bild, das reagiert. Die Startseite ist eine Stadt im Bau, jede fertige Lektion wird ein Bauwerk.
+- Das Wichtigste steht in drei oder vier kurzen Stücken und im unveränderten Merksatz. Der volle Text aus Version 0.0 bleibt unter „Alles noch einmal lesen“. Alle 156 Karten wurden gegen die kurzen Stücke und den Merksatz ihrer Lektion gelesen: Die gefragte Regel oder Rechenart steht dort.
+- Die 38 Erwartungen wurden gegen die neuen Lektionen gelesen. Zwei Dinge standen nur im vollen Text und stehen jetzt auch vorn: Rechenwege vergleichen (1.9) sowie Falten und Geobrett bei Dreiecken und Vierecken (3.4, 3.5).
+- Die 52 Labore behalten Regler, Ziele und Zeugen, ihre Zeichnungen sind neu. In vier Laboren heißen Beschriftungen anders („Von“ statt „Von Einheit Nummer“, „Block aus 2 mal 3“ statt „Zwei Dreierreihen“). 16 Zieltexte sind kürzer.
+- Eine Erklärung ist berichtigt: Beim Schrägbild gibt die Kästchendiagonale nur die Richtung 45° vor, nicht die Länge.
+- Aufgabengeneratoren aller Lernbereiche wurden gelesen und wo nötig berichtigt, zum Beispiel Begründungen, die zur Aussage passen, Jahreszahlen ohne Tausenderpunkt und Tipps, die zum Fall passen. Beim Dreisatz gibt es nun auch einen Fall, in dem er nicht passt.
+- Eine Lektion ist jetzt mit der Werkstatt und den Aufgaben eines Levels fertig; vorher brauchte sie Schnellcheck, Labor und beide Level. Lernstände aus Version 0.0 zählen weiter.
+- `cell.json`, `replaces-de-by.json`, Lektions-IDs und Links sind unverändert.
+
 ## Alte Karten und Historien
 
 Zwei bytegleich gesicherte Zellen aus ZAM `f57e6740854a2f91f985b59b9e101b388186d3bc` enthalten 16 alte Items. [replaces-de-by.json](../mathematik-realschule-5/replaces-de-by.json) dokumentiert jedes Item mit Grund. Thomas hat die Zuordnung am 8. November 2026 freigegeben (`status: approved`). Ab `2026.11.2` trägt jeder A-Nachfolger ein `replaces` auf seine alte Karte; `retired_items` gibt es nicht.
@@ -55,4 +70,6 @@ Im Paket und am Stamm laufen die Befehle der Definition of Done aus [AGENTS.md](
 
 Die Labortests verwenden die Reglergitter der Mathematik-Referenz, alle 156 Zielzeugen (drei je Lektion) und Zeigerpositionen. Je Lektion und Stufe werden 80 erzeugte Aufgaben mit Dezimalkomma und Dezimalpunkt geprüft, insgesamt 8.320 Aufgaben. Unabhängige Gegenproben gibt es für römische Zahlen, Dualzahlen, Runden, schriftliche Verfahren, Teilbarkeitsregeln gegen die Division, Primfaktoren, ggT und kgV, Dreiecke, Vierecke, Körper über den eulerschen Polyedersatz, Würfelnetze und Einheiten. Eigene Tests prüfen plausible Werte, zum Beispiel mögliche Dreiecke und einen größten Dreieckswinkel von mindestens 60°. Regressionstests halten die Befunde aus dem Review von PR 91 fest: exakte Antworten auch bei sehr großen Zahlen, ein Punkt in Ganzzahlfeldern nur als Tausenderpunkt („16.000“ ist nie 16), Hinweise nur beim genau getippten Fehler, plausible Werte, Rechenweg bei Zeitspannen, ganze Zentimeter beim Zeichnen im Maßstab, Einzahl und Mehrzahl in allen Aufgabentexten, und keine Generatoren mit immer gleicher Antwort.
 
-Browserprüfung der gebauten Einzeldatei über die lokale Vorschau: Jede der 52 Lektionen wurde in Hell und Dunkel auf beiden Stufen geöffnet, also 208 Ansichten, und auf Labor, Aufgabentext und Ausgaben wie `NaN` oder `undefined` geprüft; es gab keine Konsolenfehler. Alle Laborzeichnungen wurden als Übersicht angesehen, hell im Start- und in einem Zielzustand, dunkel in einem Zielzustand. Ein Griff wurde mit echtem Ziehen bewegt, eine Lektion vollständig abgeschlossen, Lernpfad und Formelsammlung geöffnet. Bei 375 Pixel Breite scrollt weder eine Lektion noch der Lernpfad noch die Formelsammlung waagrecht. Das Durchlesen einer Beispielaufgabe je Generator und Stufe hat Fehler aufgedeckt, die die Tests nicht fanden, etwa ein Dreieck mit größtem Winkel 30° und einen 40-€-Schein. Diese Fälle sind korrigiert und nun getestet.
+Browserprüfung von Version 0.0 über die lokale Vorschau: Jede der 52 Lektionen wurde in Hell und Dunkel auf beiden Stufen geöffnet, also 208 Ansichten, und auf Labor, Aufgabentext und Ausgaben wie `NaN` oder `undefined` geprüft; es gab keine Konsolenfehler. Alle Laborzeichnungen wurden als Übersicht angesehen, hell im Start- und in einem Zielzustand, dunkel in einem Zielzustand. Ein Griff wurde mit echtem Ziehen bewegt, eine Lektion vollständig abgeschlossen, Lernpfad und Formelsammlung geöffnet. Bei 375 Pixel Breite scrollt weder eine Lektion noch der Lernpfad noch die Formelsammlung waagrecht. Das Durchlesen einer Beispielaufgabe je Generator und Stufe hat Fehler aufgedeckt, die die Tests nicht fanden, etwa ein Dreieck mit größtem Winkel 30° und einen 40-€-Schein. Diese Fälle sind korrigiert und nun getestet.
+
+Seit Version 0.1 öffnet `npm run test:browser` die gebaute Einzeldatei in Chrome, geht jeden Schritt jeder Lektion hell und dunkel bei 1280 und 320 Pixel durch und misst Wortzahl, Schriftgröße, Kontrast, Überlauf und abgeschnittene Bildtexte. Die Ergebnisse stehen in der Pull-Request-Beschreibung.

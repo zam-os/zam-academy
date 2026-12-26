@@ -163,7 +163,7 @@ const lagebeziehungen = L(2, {
         const names = ["parallel", "senkrecht", "schneidend, aber nicht senkrecht"];
         const sentence = rng.pick([
           ["Die Längsseiten deines Hefts", 0],
-          ["Die senkrechte Kante einer Zimmerecke und die Kante am Boden", 1],
+          ["Die Kante, die in einer Zimmerecke nach oben läuft, und die Kante am Boden", 1],
           ["Zwei Straßen an einer schrägen Kreuzung", 2],
         ] as const);
         return task(
@@ -264,13 +264,13 @@ const kreis = L(3, {
     {
       id: "sektoren",
       make: (rng, level) => {
-        const parts = rng.pick([2, 3, 4, 5, 6, 8, 9, 10, 12]);
+        const parts = rng.pick([3, 4, 5, 6, 8, 9, 10, 12]);
         const angle = 360 / parts;
-        const take = rng.int(1, parts - 1);
+        const take = rng.int(2, parts - 1);
         return task(
           level,
           `Ein Kreis wird in ${parts} gleich große Sektoren geteilt. Wie groß ist der Winkel eines Sektors?`,
-          `Eine runde Pizza wird in ${parts} gleiche Stücke geschnitten. Du nimmst ${take} davon. Wie groß ist der Winkel deines Teils zusammen?`,
+          `Eine runde Pizza wird in ${parts} gleiche Stücke geschnitten. Du nimmst ${take} Stücke. Wie groß ist ihr Winkel zusammen?`,
           [num("Winkel:", level === 1 ? angle : take * angle, "°", 0)],
           "Winkel = 360° : Anzahl der Sektoren",
           `360° : ${parts} = ${angle}°${level === 2 ? `, und ${take} · ${angle}°` : ""}.`,
@@ -357,7 +357,7 @@ const dreiecke = L(4, {
             "",
             [pick("Art:", names, index)],
             "Unter 90°: spitz. Genau 90°: recht. Über 90°: stumpf.",
-            `${angle}° ist ${angleName(angle)}.`,
+            `${angle}° ist ein ${angleName(angle)}.`,
             `Das Dreieck ist ${names[index]}.`,
             { angle },
           );
@@ -830,7 +830,7 @@ const koerper = L(9, {
           `Welche Körperform passt am genauesten zu diesem Gegenstand: ${thing}?`,
           [level === 1 ? pick("Körper:", [body.name, ...others.map((s) => s.name)], 0) : pick("Körper:", options, 0)],
           "Schau auf die Form der Flächen.",
-          level === 1 ? body.form : `${thing} hat die Form: ${shape}.`,
+          level === 1 ? `${body.name}: ${body.form}.` : `${shape}: ${SOLIDS.find((s) => s.name === shape)?.form}.`,
           level === 1 ? `Das ist: ${body.name}.` : `Es ist: ${shape}.`,
           {},
         );
@@ -869,7 +869,7 @@ const netze = L(10, {
     [
       { id: "wuerfel", text: "Mache daraus das Netz eines Würfels mit 3 cm Kantenlänge.", check: (v) => v.a === 3 && v.b === 3 && v.c === 3 },
       { id: "breit", text: "Stelle einen Quader ein, dessen Netz genau 14 cm breit und 5 cm hoch ist.", check: (v) => 2 * (v.a + v.c) === 14 && v.b + 2 * v.c === 5 },
-      { id: "draht", text: "Finde einen Quader mit drei verschiedenen Kantenlängen und 48 cm Kantenlänge insgesamt.", check: (v) => 4 * (v.a + v.b + v.c) === 48 && v.a !== v.b && v.b !== v.c && v.a !== v.c },
+      { id: "draht", text: "Finde einen Quader: drei verschiedene Kanten, zusammen 48 cm Draht.", check: (v) => 4 * (v.a + v.b + v.c) === 48 && v.a !== v.b && v.b !== v.c && v.a !== v.c },
     ],
   ),
   exercises: [
@@ -918,7 +918,7 @@ const schraegbild = L(11, {
   subtitle: "Quader und Würfel räumlich auf Papier",
   whyItMatters:
     "Auf dem flachen Papier soll ein Körper räumlich aussehen. Das Schrägbild ist die einfachste Methode dafür.",
-  explanationHtml: `<p>Beim <strong>Schrägbild</strong> zeichnest du die Vorderseite in wahrer Größe. Alle Kanten, die nach hinten laufen, zeichnest du unter einem Winkel von <strong>45°</strong> und nur <strong>halb so lang</strong>. Auf Karopapier ist das einfach: die Diagonale eines Kästchens.</p><p><strong>Verdeckte Kanten</strong> zeichnest du gestrichelt. Beim Quader sind es von vorn drei.</p><p><strong>Reihenfolge:</strong> Vorderseite zeichnen, von jeder Ecke die Tiefe schräg antragen, die hinteren Ecken verbinden, verdeckte Kanten stricheln.</p><div class="example">Würfel mit a = 4 cm: Vorderseite 4 cm mal 4 cm. Tiefe gezeichnet 2 cm unter 45°.</div><div class="merke"><strong>Merke:</strong> Nach hinten: 45° und halbe Länge. Verdeckte Kanten: gestrichelt.</div>`,
+  explanationHtml: `<p>Beim <strong>Schrägbild</strong> zeichnest du die Vorderseite in wahrer Größe. Alle Kanten, die nach hinten laufen, zeichnest du unter einem Winkel von <strong>45°</strong> und nur <strong>halb so lang</strong>. Karopapier hilft: Die Diagonale durch ein Kästchen zeigt dir genau die Richtung 45°. Die Länge misst du mit dem Lineal.</p><p><strong>Verdeckte Kanten</strong> zeichnest du gestrichelt. Beim Quader sind es von vorn drei.</p><p><strong>Reihenfolge:</strong> Vorderseite zeichnen, von jeder Ecke die Tiefe schräg antragen, die hinteren Ecken verbinden, verdeckte Kanten stricheln.</p><div class="example">Würfel mit a = 4 cm: Vorderseite 4 cm mal 4 cm. Tiefe gezeichnet 2 cm unter 45°.</div><div class="merke"><strong>Merke:</strong> Nach hinten: 45° und halbe Länge. Verdeckte Kanten: gestrichelt.</div>`,
   formulas: [
     { name: "Tiefe im Schrägbild", html: "gezeichnet = Tiefe : 2", quantities: "Unter 45° zur Vorderkante" },
   ],
@@ -1033,8 +1033,8 @@ const kopfgeometrie = L(12, {
     ],
     [
       { id: "kreuz", text: "Zeige im Kreuz, welche Fläche der 1 gegenüberliegt.", check: (v) => v.pattern === 0 && v.face === 1 },
-      { id: "kein-netz", text: "Finde das Muster aus zwei Dreierreihen. Es ergibt keinen Würfel.", check: (v) => v.pattern === 3 },
-      { id: "treppe", text: "Zeige in der Treppe die Fläche, die der 5 gegenüberliegt, indem du die 2 wählst.", check: (v) => v.pattern === 1 && v.face === 2 },
+      { id: "kein-netz", text: "Finde den Block aus 2 mal 3. Er ergibt keinen Würfel.", check: (v) => v.pattern === 3 },
+      { id: "treppe", text: "Wähle in der Treppe die Fläche, die der 5 gegenüberliegt.", check: (v) => v.pattern === 1 && v.face === 2 },
     ],
   ),
   exercises: [
@@ -1077,7 +1077,7 @@ const kopfgeometrie = L(12, {
         if (level === 1)
           return task(
             level,
-            `Stelle dir das Muster „${pattern.name}“ aus sechs Quadraten vor. Du findest es im Labor dieser Lektion. Ergibt es einen Würfel?`,
+            `Stelle dir das Muster „${pattern.name}“ aus sechs Quadraten vor. Du findest es in der Werkstatt. Ergibt es einen Würfel?`,
             "",
             [pick("Antwort:", ["ja", "nein"], isNet ? 0 : 1)],
             "Kein 2-mal-2-Block und keine Reihe aus 5 oder mehr.",

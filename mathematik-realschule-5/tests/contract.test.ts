@@ -11,19 +11,15 @@ import { createRng, seedFrom } from "../src/exercises/rng";
 import { computeReadouts, enumerateLabGrid } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
 import { validTriangle } from "../src/models";
-import {
-  isLessonComplete,
-  isStageComplete,
-  overallStats,
-  stageStats,
-  type LearnerProgress,
-} from "../src/storage/progress";
+import { completion, freshProgress, isComplete, recordGoal } from "../src/storage/progress";
+import { placeKey } from "../src/studio/stars";
 import { lessonLink, parseTrainingDeepLink } from "../src/zam/zam-link";
 import source from "../src/curriculum/source.json";
 import coverage from "../coverage.json";
 import rawCell from "../cell.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
+import page from "../index.html?raw";
 
 // Thomas approved the mapping on 2026-11-08 (cell 2026.11.2): each A successor
 // declares `replaces` on exactly its one old card, and no other card does.
@@ -65,21 +61,11 @@ const cell = rawCell as unknown as {
   sources: { uri: string }[];
 };
 const IDS = ALL_LESSONS.map((l) => l.id);
-const blank = (): LearnerProgress => ({
-  activeLessonId: IDS[0],
-  difficultyLevel: 1,
-  quizDone: [],
-  labGoals: {},
-  solved: {},
-  attempts: {},
-  celebratedStageIds: [],
-  celebratedLessonIds: [],
-});
-
 describe("Lehrplan und Umfang", () => {
   it("covers all six Lernbereiche with substantive lessons and one accent per stage", () => {
     expect(STAGES).toHaveLength(6);
     expect(ALL_LESSONS).toHaveLength(52);
+    expect(page).toContain(`${ALL_LESSONS.length} Lektionen`);
     expect(STAGES.map((s) => s.lessons.length)).toEqual([18, 6, 12, 7, 6, 3]);
     expect(new Set(STAGES.map((s) => s.accent)).size).toBe(6);
     expect(new Set(IDS).size).toBe(52);
@@ -414,33 +400,29 @@ describe("Befunde aus dem Review von PR 91", () => {
 });
 
 describe("Fortschritt und Links", () => {
-  it("requires every goal, quiz and three correct tasks at each level", () => {
-    const p = blank();
+  it("finishes a lesson with its workshop and all tasks of one level", () => {
+    const p = freshProgress();
     const l = ALL_LESSONS[0];
+    for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+    expect(isComplete(p, l.id)).toBe(false);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 2, place));
+    expect(isComplete(p, l.id)).toBe(true);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 1, place));
+    expect(isComplete(p, l.id)).toBe(false);
     p.quizDone.push(l.id);
-    p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-    p.solved[l.id] = { 1: 3, 2: 2 };
-    expect(isLessonComplete(p, l)).toBe(false);
-    p.solved[l.id][2] = 3;
-    expect(isLessonComplete(p, l)).toBe(true);
+    expect(isComplete(p, l.id)).toBe(true);
     p.labGoals[l.id].pop();
-    expect(isLessonComplete(p, l)).toBe(false);
+    expect(isComplete(p, l.id)).toBe(false);
   });
 
-  it("counts the whole path and each stage", () => {
-    const p = blank();
-    expect(overallStats(p, STAGES).total).toBe(52);
-    expect(overallStats(p, STAGES).totalStages).toBe(6);
-    expect(isStageComplete(p, STAGES[5])).toBe(false);
+  it("counts the finished lessons of the whole path", () => {
+    const p = freshProgress();
+    expect(completion(p).total).toBe(52);
     for (const l of STAGES[5].lessons) {
-      p.quizDone.push(l.id);
-      p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-      p.solved[l.id] = { 1: 3, 2: 3 };
+      for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+      p.places.push(...[1, 2, 3].map((place) => placeKey(l.id, 2, place)));
     }
-    expect(stageStats(p, STAGES[5]).percent).toBe(100);
-    expect(isStageComplete(p, STAGES[5])).toBe(true);
-    expect(overallStats(p, STAGES).completed).toBe(3);
-    expect(overallStats(p, STAGES).completedStages).toBe(1);
+    expect(completion(p).completed).toBe(3);
   });
 
   it("resolves every card deep link and ignores malformed fragments", () => {

@@ -1,6 +1,5 @@
 import { fmt } from "../exercises/format";
-import { rung } from "../lab/views-groessen";
-import { tileCount, TILES } from "../lab/views-flaechen";
+import { rung, tileCount, TILES } from "../lab/data";
 import { AREA, convert, notchArea, notchPerimeter } from "../models";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
@@ -129,7 +128,7 @@ const umfangVielecke = L(2, {
     ],
     [
       { id: "dreissig", text: "Plane genau 30 m Zaun.", check: (v) => notchPerimeter(v.w, v.h) - v.t === 30 },
-      { id: "l-form", text: "Schneide eine Ecke von 3 m mal 2 m aus einem 8 m mal 6 m großen Grundstück. Der Umfang bleibt 28 m.", check: (v) => v.w === 8 && v.h === 6 && v.cw === 3 && v.ch === 2 },
+      { id: "l-form", text: "Schneide aus 8 m mal 6 m eine Ecke von 3 m mal 2 m aus.", check: (v) => v.w === 8 && v.h === 6 && v.cw === 3 && v.ch === 2 },
       { id: "tor", text: "Baue ein 4 m breites Tor ein und plane genau 20 m Zaun.", check: (v) => v.t === 4 && notchPerimeter(v.w, v.h) - v.t === 20 },
     ],
   ),
@@ -227,7 +226,7 @@ const flaechenVergleichen = L(3, {
     [
       { id: "gleich", text: "Mache beide Figuren gleich groß, obwohl B eine Ecke fehlt.", check: (v) => v.k > 0 && v.a * v.b === v.d * v.e - v.k * v.k },
       { id: "zweier", text: "Lege A mit genau 12 Zweier-Fliesen aus.", check: (v) => v.unit === 1 && v.a * v.b === 24 },
-      { id: "vierer", text: "Lege B mit genau 5 Vierer-Fliesen aus und lasse eine Ecke von 2 mal 2 Kästchen fehlen.", check: (v) => v.unit === 2 && v.k === 2 && v.d * v.e - v.k * v.k === 20 },
+      { id: "vierer", text: "Lege B mit genau 5 Vierer-Fliesen aus. Eine Ecke von 2 mal 2 fehlt.", check: (v) => v.unit === 2 && v.k === 2 && v.d * v.e - v.k * v.k === 20 },
     ],
   ),
   exercises: [
@@ -257,7 +256,7 @@ const flaechenVergleichen = L(3, {
           `Boden A besteht aus ${c2} Fliesen zu je ${size} Karos. Boden B besteht aus ${karosB} einzelnen Karos. Welcher Boden ist größer?`,
           [pick("Größer ist …", ["Boden A", "Boden B", "keiner, sie sind gleich groß"], verdict), num("Karos von Boden A:", c2 * size, "", 0)],
           "Rechne beide auf dieselbe Einheit um.",
-          `${c2} · ${size} = ${c2 * size} Karos, dazu ${karosB} Karos bei Boden B.`,
+          `${c2} · ${size} = ${c2 * size} Karos. Boden B hat ${karosB} Karos.`,
           ["Boden A ist größer.", "Boden B ist größer.", "Beide Böden sind gleich groß."][verdict],
           { c2, size, karosB },
         );
@@ -303,7 +302,7 @@ const flaecheneinheiten = L(4, {
     "area-ladder",
     "Einheitenleiter für Flächen",
     "Stelle Maßzahl und Einheiten ein. Jede Stufe bedeutet mal 100 oder durch 100.",
-    [r("amount", "Maßzahl", 1, 5000, 1), r("from", "Von Einheit Nummer", 0, 6, 3), r("to", "Nach Einheit Nummer", 0, 6, 2)],
+    [r("amount", "Maßzahl", 1, 5000, 1), { ...r("from", "Von", 0, 6, 3), names: () => AREA.units }, { ...r("to", "Nach", 0, 6, 2), names: () => AREA.units }],
     [
       o("von", "Von", (v) => AREA.units[rung(AREA, v.from)]),
       o("nach", "Nach", (v) => AREA.units[rung(AREA, v.to)]),
@@ -416,7 +415,7 @@ const flaecheRechteck = L(5, {
           `Ein Saal ist ${a} m lang und ${b} m breit. Ein Quadratmeter Boden kostet ${price} €. Wie teuer ist der Boden?`,
           [num(level === 1 ? "A =" : "Kosten:", level === 1 ? value : value * price, level === 1 ? "cm²" : "€", 0, { slips: level === 1 ? [{ value: 2 * (a + b), hint: "Das ist der Umfang. Für die Fläche multiplizierst du." }] : [{ value: 2 * (a + b) * price, hint: "Du hast den Umfang genommen. Hier zählt die Fläche." }] })],
           "A = a · b",
-          level === 1 ? `${a} · ${b} = ${value}.` : `A = ${a} · ${b} = ${value} m². ${value} · ${price} = ${value * price}.`,
+          level === 1 ? `${a} · ${b} = ${value}.` : `A = ${a} · ${b} = ${value} m². ${value} · ${price} = ${n0(value * price)}.`,
           level === 1 ? `A = ${value} cm²` : `${n0(value * price)} €`,
           { a, b },
         );

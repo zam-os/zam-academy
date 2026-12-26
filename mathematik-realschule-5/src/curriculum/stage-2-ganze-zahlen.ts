@@ -1,5 +1,5 @@
 import { fmt, paren } from "../exercises/format";
-import { intTermSteps } from "../lab/views-ganz";
+import { intTermSteps } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,
@@ -178,14 +178,14 @@ const begriffe = L(2, {
       make: (rng, level) => {
         const z = rng.int(2, 25);
         const items = [
-          [`|−${z}| = ${z}`, true],
-          [`|−${z}| = −${z}`, false],
-          [`Die Gegenzahl von −${z} ist ${z}.`, true],
-          [`Der Betrag einer Zahl kann negativ sein.`, false],
-          ["Die Null hat kein Vorzeichen.", true],
-          ["Jede ganze Zahl ist entweder positiv oder negativ.", false],
+          [`|−${z}| = ${z}`, true, `−${z} ist ${z} Schritte von der Null entfernt.`],
+          [`|−${z}| = −${z}`, false, `Der Betrag ist ein Abstand: |−${z}| = ${z}.`],
+          [`Die Gegenzahl von −${z} ist ${z}.`, true, "Beide liegen gleich weit von der Null, auf verschiedenen Seiten."],
+          ["Der Betrag einer Zahl kann negativ sein.", false, "Der Betrag ist ein Abstand, und Abstände sind nie negativ."],
+          ["Die Null hat kein Vorzeichen.", true, "Die Null liegt weder rechts noch links von sich selbst."],
+          ["Jede ganze Zahl ist entweder positiv oder negativ.", false, "Die 0 ist eine ganze Zahl, aber weder positiv noch negativ."],
         ] as const;
-        const [claim, truth] = rng.pick(items);
+        const [claim, truth, why] = rng.pick(items);
         if (level === 1)
           return task(
             level,
@@ -193,7 +193,7 @@ const begriffe = L(2, {
             "",
             [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
             "Betrag: Abstand zur Null. Gegenzahl: anderes Vorzeichen.",
-            truth ? "Das passt zu den Begriffen." : "Das widerspricht den Begriffen.",
+            why,
             truth ? "Wahr." : "Falsch.",
             { z },
           );
@@ -346,8 +346,8 @@ const addSub = L(4, {
           level,
           `Berechne die Aufgabe im Kopf oder schriftlich: ${shown}.`,
           `Berechne ohne Taschenrechner: ${shown}. Überlege zuerst, ob das Ergebnis positiv oder negativ wird.`,
-          [num("Ergebnis:", value, "", 0, { slips: [{ value: plus ? a - b : a + b, hint: "Achte auf das Vorzeichen in der Klammer: Minus und Minus wirken wie Plus." }, { value: -value, hint: "Der Betrag stimmt, das Vorzeichen nicht." }] })],
-          plus ? "+ (−b) wirkt wie − b." : "− (−b) wirkt wie + b.",
+          [num("Ergebnis:", value, "", 0, { slips: [{ value: plus ? a - b : a + b, hint: "Schau auf die beiden Zeichen vor der zweiten Zahl. Geht es nach rechts oder nach links?" }, { value: -value, hint: "Der Betrag stimmt, das Vorzeichen nicht." }] })],
+          b < 0 ? (plus ? "+ (−b) wirkt wie − b." : "− (−b) wirkt wie + b.") : `Auf der Zahlengeraden gehst du nach ${plus ? "rechts" : "links"}.`,
           `Schreibe: ${n0(a)} ${(plus ? b : -b) < 0 ? "−" : "+"} ${Math.abs(b)}.`,
           `${shown} = ${n0(value)}`,
           { a, b },
@@ -421,7 +421,7 @@ const multDiv = L(5, {
           `Berechne: ${p0(a)} · ${p0(b)} · ${p0(d)}. Überlege zuerst, welches Vorzeichen das Ergebnis hat.`,
           [num("Ergebnis:", value, "", 0, { slips: [{ value: -value, hint: "Der Betrag stimmt. Prüfe die Vorzeichen: Gleiche ergeben Plus, verschiedene Minus." }] })],
           "Gleiche Vorzeichen: plus. Verschiedene Vorzeichen: minus.",
-          level === 1 ? `${Math.abs(a)} · ${Math.abs(b)} = ${Math.abs(value)}.` : `Beträge: ${Math.abs(a)} · ${Math.abs(b)} · ${Math.abs(d)} = ${Math.abs(value)}. ${[a, b, d].filter((x) => x < 0).length === 1 ? "1 negativer Faktor" : `${[a, b, d].filter((x) => x < 0).length} negative Faktoren`}.`,
+          level === 1 ? `${Math.abs(a)} · ${Math.abs(b)} = ${Math.abs(value)}.` : `Beträge: ${Math.abs(a)} · ${Math.abs(b)} · ${Math.abs(d)} = ${n0(Math.abs(value))}. ${[a, b, d].filter((x) => x < 0).length === 1 ? "1 negativer Faktor" : `${[a, b, d].filter((x) => x < 0).length} negative Faktoren`}.`,
           `Das Ergebnis ist ${n0(value)}.`,
           { a, b, d },
         );

@@ -62,7 +62,7 @@ const zahlenmenge = makeLesson(1, 1, 1, {
     [
       { id: "million", text: "Stelle eine Million ein: eine 1 mit sechs Nullen.", check: (v) => v.digit === 1 && v.exp === 6 },
       { id: "milliarden", text: "Stelle 5 Milliarden ein: eine 5 mit neun Nullen.", check: (v) => v.digit === 5 && v.exp === 9 },
-      { id: "groesste", text: "Stelle die größte Zahl dieses Labors ein. Ihr Nachfolger zeigt: Es geht trotzdem weiter.", check: (v) => v.digit === 9 && v.exp === 12 },
+      { id: "groesste", text: "Stelle die größte Zahl ein. Hat sie einen Nachfolger?", check: (v) => v.digit === 9 && v.exp === 12 },
     ],
   ),
   exercises: [
@@ -474,7 +474,7 @@ const roemisch = makeLesson(1, 6, 2, {
           [num("Zahl:", n, "", 0)],
           "Addieren; ein kleineres Zeichen vor einem größeren wird abgezogen.",
           `Lies ${roman(n)} von links und achte auf die Abzieh-Paare.`,
-          `${roman(n)} = ${n0(n)}`,
+          `${roman(n)} = ${n}`,
           { n },
         );
       },
@@ -505,12 +505,13 @@ const roemisch = makeLesson(1, 6, 2, {
           ["Das Dualsystem braucht nur zwei Zustände, darum passt es gut zu Computern.", "Im Dualsystem sind Zahlen besonders kurz und gut lesbar.", "Römische Zahlen haben ein eigenes Zeichen für die Null."],
           ["Römische Zahlen wirken feierlich, sind aber zum Rechnen unpraktisch.", "Im römischen System hängt der Wert jedes Zeichens von seiner Stelle ab, wie im Dezimalsystem.", "Das Dezimalsystem braucht für große Zahlen mehr Stellen als das Dualsystem."],
         ];
-        const [right, ...wrong] = rng.pick(statements);
+        const about = rng.int(0, 2);
+        const [right, ...wrong] = statements[about];
         const n = rng.pick([100, 500, 1000, 2000, 5000]);
         const dualLength = dual(n).length;
         return task(
           level,
-          "Welche Aussage über die Zahlensysteme stimmt, und was ist an den anderen falsch?",
+          `Drei Kinder reden über ${["das schriftliche Rechnen", "Zahlen im Computer", "römische Zahlen"][about]}. Welche Aussage stimmt?`,
           `Die Zahl ${n0(n)} hat im Dezimalsystem ${String(n).length} Stellen. Wie viele Stellen hat sie im Dualsystem? Welche Folgerung ist richtig?`,
           level === 1
             ? [pick("Richtig ist:", [right, ...wrong], 0)]
@@ -519,7 +520,9 @@ const roemisch = makeLesson(1, 6, 2, {
                 pick("Folgerung:", ["Dualzahlen werden lang, sind für Menschen also unübersichtlicher.", "Dualzahlen sind kürzer, also für Menschen übersichtlicher.", "Beide Systeme brauchen immer gleich viele Stellen."], 0),
               ],
           "Denke an Stellenwerte, die Null und die Länge der Zahlen.",
-          level === 1 ? right : `${n0(n)} im Dualsystem ist ${dual(n)}.`,
+          level === 1
+            ? ["Nur mit Stellenwerten und einer Null rechnest du stellengenau untereinander.", "An und aus genügen für 1 und 0.", "Römische Zeichen haben keine Stellenwerte, und die Null fehlt."][about]
+            : `${n0(2 ** (dualLength - 1))} ist die größte Zweierstufe, die in ${n0(n)} passt. Von dort bis zur 1 sind es ${dualLength} Stellen.`,
           level === 1 ? right : `${dualLength} Stellen im Dualsystem`,
           { n },
         );
@@ -721,7 +724,7 @@ const sachaufgaben = makeLesson(1, 9, 3, {
     ],
     [
       { id: "beispiel", text: "Stelle das Beispiel ein: 28 Kinder, 32 €.", check: (v) => v.n === 28 && v.p === 32 },
-      { id: "gleich", text: "Stelle 40 Kinder und 30 € ein. Überschlag und genauer Wert sind hier gleich.", check: (v) => v.n === 40 && v.p === 30 },
+      { id: "gleich", text: "Stelle 40 Kinder und 30 € ein: Überschlag und genauer Wert sind gleich.", check: (v) => v.n === 40 && v.p === 30 },
       { id: "weit", text: "Finde Werte, bei denen der Überschlag um mehr als 300 € danebenliegt.", check: (v) => Math.abs(v.n * v.p - roundTo(v.n, 10) * roundTo(v.p, 10)) > 300 },
     ],
   ),
@@ -807,7 +810,7 @@ const rechenregeln = makeLesson(1, 10, 3, {
       o("stur", "Stur von links", (v) => termSteps(v.term, v.a, v.b, v.c).wrong),
     ],
     [
-      { id: "punkt", text: "Wähle a + b · c und stelle a = 2, b = 3, c = 4 ein. Richtig ist 14, nicht 20.", check: (v) => v.term === 0 && v.a === 2 && v.b === 3 && v.c === 4 },
+      { id: "punkt", text: "Rechne 2 + 3 · 4. Richtig ist 14, nicht 20.", check: (v) => v.term === 0 && v.a === 2 && v.b === 3 && v.c === 4 },
       { id: "klammer", text: "Wähle die Klammer und erreiche den Wert 20.", check: (v) => v.term === 1 && (v.a + v.b) * v.c === 20 },
       { id: "potenz", text: "Wähle a² + b · c und erreiche den Wert 19.", check: (v) => v.term === 2 && v.a * v.a + v.b * v.c === 19 },
     ],
@@ -1125,7 +1128,7 @@ const zehnerpotenzen = makeLesson(1, 13, 3, {
         return task(
           level,
           `Ergänze den Exponenten: ${n0(value)} = ${a} · 10 hoch …`,
-          `Ein Land hat ${n0(value)} Einwohner. Schreibe die Zahl als ${a} · 10 hoch …. Welcher Exponent gehört dorthin?`,
+          `Ein Land hat ${n0(value)} Einwohner. Schreibe die Zahl als ${a} · 10 hoch … Welcher Exponent gehört dorthin?`,
           [num("Exponent:", n, "", 0, { slips: [{ value: String(value).length, hint: "Du hast alle Stellen gezählt. Zähle nur die Nullen am Ende." }] })],
           "Zähle die Nullen am Ende der Zahl.",
           `Hinter ${a} stehen ${n} Nullen.`,
@@ -1236,7 +1239,7 @@ const teilbarkeit = makeLesson(1, 15, 3, {
     ],
     [
       { id: "drei-teiler", text: "Finde eine Zahl, die durch 2, 3 und 5 teilbar ist und größer als 100 ist.", check: (v) => v.n > 100 && v.n % 30 === 0 },
-      { id: "neun", text: "Finde eine ungerade Zahl, die durch 9 teilbar ist und zwischen 100 und 130 liegt.", check: (v) => v.n % 2 === 1 && v.n % 9 === 0 && v.n > 100 && v.n < 130 },
+      { id: "neun", text: "Finde zwischen 100 und 130 eine ungerade Zahl, die durch 9 teilbar ist.", check: (v) => v.n % 2 === 1 && v.n % 9 === 0 && v.n > 100 && v.n < 130 },
       { id: "viele", text: "Finde eine Zahl mit genau 12 Teilern.", check: (v) => divisors(v.n).length === 12 },
     ],
   ),
@@ -1393,7 +1396,7 @@ const ggtKgv = makeLesson(1, 17, 3, {
     [
       { id: "beispiel", text: "Stelle 12 und 18 ein: ggT 6, kgV 36.", check: (v) => v.a === 12 && v.b === 18 },
       { id: "fremd", text: "Finde zwei teilerfremde Zahlen, die beide größer als 7 sind.", check: (v) => ggt(v.a, v.b) === 1 && v.a > 7 && v.b > 7 },
-      { id: "vielfaches", text: "Finde zwei verschiedene Zahlen, bei denen das kgV die größere der beiden ist.", check: (v) => v.a !== v.b && kgv(v.a, v.b) === Math.max(v.a, v.b) },
+      { id: "vielfaches", text: "Finde zwei verschiedene Zahlen: Das kgV ist die größere davon.", check: (v) => v.a !== v.b && kgv(v.a, v.b) === Math.max(v.a, v.b) },
     ],
   ),
   exercises: [
