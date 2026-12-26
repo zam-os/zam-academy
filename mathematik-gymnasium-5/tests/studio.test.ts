@@ -472,6 +472,10 @@ describe("stars and stored progress", () => {
 		expect(isComplete(again, story.id)).toBe(true);
 		expect(starsOf(again, story)).toEqual([true, true, true]);
 		expect(siteOf(again, story)).toEqual({ built: 1, lamps: [2, 2] });
+		// With the workshop still open, the house shows the solved tasks too.
+		const open = { ...again, labGoals: {} };
+		expect(starsOf(open, story)).toEqual([false, true, true]);
+		expect(siteOf(open, story).built).toBeCloseTo(4 / 7);
 		// The two bonus tasks alone do not replace tasks 1 to 3.
 		again.places = places.slice(0, 2);
 		expect(tasksSolved(again, story)).toBe(false);

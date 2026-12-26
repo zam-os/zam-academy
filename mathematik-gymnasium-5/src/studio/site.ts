@@ -11,6 +11,7 @@ import {
 	pageSolved,
 	requiredPages,
 	studioDone,
+	tasksSolved,
 } from "./stars";
 
 const [WIDE, HIGH, GROUND, SCALE] = [300, 250, 226, 1.72];
@@ -27,10 +28,14 @@ export function siteOf(progress: Evidence, lesson: Lesson): Site {
 	const required = requiredPages(lesson);
 	const bonus = bonusPages(lesson);
 	const parts = lesson.lab.goals.length + required.length;
+	// Whoever solved the whole former level 2 has the star without tasks 1 to 3.
+	const tasks = tasksSolved(progress, lesson)
+		? required.length
+		: solved(required);
 	return {
 		built: studioDone(progress, lesson)
 			? 1
-			: (goalsReached(progress, lesson) + solved(required)) / parts,
+			: (goalsReached(progress, lesson) + tasks) / parts,
 		lamps: [solved(bonus), bonus.length],
 	};
 }
