@@ -55,17 +55,21 @@ const umfang = L(1, {
       id: "umfang-berechnen",
       make: (rng, level) => {
         if (level === 2) {
-          const long = rng.int(9, 25), wide = rng.int(5, long - 1), price = rng.int(6, 15);
-          const fence = long + 2 * wide;
+          const wide = rng.int(4, 12), long = rng.pick([1, 2, 3, 4, 5, 6, 7, 8].map((more) => wide + more).filter((side) => side !== 2 * wide));
+          const all = 4 * (long + wide), value = 2 * (long + 2 * wide);
           return task(
             level,
             "",
-            `Ein rechteckiger Garten ist ${long} m lang und ${wide} m breit. Mit einer langen Seite liegt er an der Hauswand, dort braucht er keinen Zaun. 1 m Zaun kostet ${price} €. Wie viel kostet der Zaun für die drei anderen Seiten?`,
-            [num("Kosten:", fence * price, "€", 0, { slips: [{ value: 2 * (long + wide) * price, hint: "Das wäre ein Zaun um alle vier Seiten. An der Hauswand steht keiner." }, { value: fence, hint: "So viele Meter Zaun braucht man. Gefragt ist, was sie kosten." }, { value: (2 * long + wide) * price, hint: "Du hast zwei lange Seiten eingezäunt. Eine davon ist die Hauswand, dort steht kein Zaun." }] })],
-            "Zeichne eine Skizze mit der Hauswand. Welche drei Seiten bekommen einen Zaun?",
-            `${long} m + ${wide} m + ${wide} m = ${fence} m. ${fence} · ${price} € = ${n0(fence * price)} €.`,
-            `Der Zaun kostet ${n0(fence * price)} €.`,
-            { long, wide, price },
+            `Zwei gleiche Rechtecke sind je ${long} cm lang und ${wide} cm breit. Du legst sie mit einer langen Seite genau aneinander. Welchen Umfang hat die neue Figur?`,
+            [num("U =", value, "cm", 0, { slips: [
+              { value: all, hint: "So lang sind die Ränder beider Rechtecke zusammen. Wo sie sich berühren, ist aber kein Rand mehr." },
+              { value: all - long, hint: "Von beiden Rechtecken liegt eine lange Seite innen, nicht nur von einem." },
+              { value: 2 * (2 * long + wide), hint: "So groß wäre der Umfang, wenn sich die Rechtecke an einer kurzen Seite berühren." },
+            ] })],
+            "Zeichne eine Skizze. Welche Seiten liegen jetzt innen und gehören nicht mehr zum Rand?",
+            `Die neue Figur ist ein Rechteck. Eine Seite ist ${long} cm lang, die andere 2 · ${wide} cm = ${2 * wide} cm. 2 · (${long} + ${2 * wide}) = 2 · ${long + 2 * wide} = ${value}.`,
+            `U = ${value} cm`,
+            { long, wide },
           );
         }
         const a = rng.int(3, 25), b = rng.int(2, a - 1);

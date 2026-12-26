@@ -480,8 +480,10 @@ const SOLVE: Record<string, Solve> = {
 		return [search((kids) => adults * adult + kids * child === paid)];
 	},
 	"uf-1-umfang/umfang-berechnen": (text) => {
-		const [long, wide, , price] = numbers(text);
-		return [(wide + long + wide) * price];
+		const [long, wide] = numbers(text);
+		expect(long, text).toBeGreaterThan(wide);
+		// Both borders, without the long side of each that lies inside.
+		return [2 * (long + wide + long + wide) - long - long];
 	},
 	"uf-2-umfang-vielecke/vieleck": (text) => {
 		const [, shape, word] = /Ein (\S+)eck mit (\S+) gleich langen/.exec(text) ?? [];

@@ -180,6 +180,15 @@ const SOLVE: Record<string, Solve> = {
 		// Behind the mistake every line has the same wrong value.
 		const first = lines.findIndex((line) => line !== right);
 		expect(new Set(lines.slice(first)).size, task.given.join()).toBe(1);
+		// The reason must describe what Ben wrote in that line.
+		const [, x, y] = (
+			[
+				/^Zeile 1 ist falsch: (\d)² bedeutet \1 · \1 = (\d+), nicht \1 · 2\. /,
+				/^Zeile 2 ist falsch: Ben rechnet zuerst (\d+) − (\d)\. Punkt kommt aber vor Strich\. /,
+				/^Zeile 3 ist falsch: Vor der (\d+) steht ein Plus\. Ben zieht sie aber zusammen mit der (\d+) ab\. /,
+			][first].exec(task.steps[0]) ?? []
+		).map(Number);
+		expect(task.given[first], task.steps[0]).toContain([`+ ${x * 2}`, `: ${x - y} · `, ` − ${x + y}`][first]);
 		return [`Zeile ${first + 1}`, right];
 	},
 	"te-2-punkt-vor-strich/klammer-setzen": (text, task) => {

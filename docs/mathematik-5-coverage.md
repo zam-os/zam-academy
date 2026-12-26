@@ -57,7 +57,7 @@ Version 0.1 (26.12.2026, Rang 16 der [Aufwertung für Klasse 5](plans/2026-12-24
 - In derselben Reihe kommt keine Frage zweimal vor.
 - Die Generatoren behalten ihre Namen, darum stimmen die Nachweise in `coverage.json` weiter. Karten und Zuordnung sind unverändert.
 - Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne. Einzelne gelöste Aufgaben aus Level 2 zählen als Bonus; eine neue Bonusaufgabe macht ein halbes Level 2 nicht fertig. Seit Version 0.4 zeigt die Reihe keine offenen Aufgaben mehr, wenn das alte Level 2 ganz gelöst war.
-- Version 0.4 geht alle Bonusaufgaben noch einmal durch. 22 sind geändert, die meisten, weil sie dasselbe fragten wie die Aufgabe mit Tipp, nur mit einem Rechenschritt mehr, oder sich zwischen zwei Knöpfen raten ließen. Neu sind zum Beispiel zwei Zahlen aus Produkt und Summe (2.5) oder der Weg auf einer zweiten Karte (4.5). `tests/bonus.test.ts` rechnet auch sie aus ihrem Wortlaut nach und lässt keine Bonusaufgabe mehr zu, die nur aus Feldern mit je zwei Knöpfen besteht. Die Aufgaben mit Tipp sind dieselben wie vorher.
+- Version 0.4 geht alle Bonusaufgaben noch einmal durch. 23 sind geändert, die meisten, weil sie dasselbe fragten wie die Aufgabe mit Tipp, nur mit einem Rechenschritt mehr, oder sich zwischen zwei Knöpfen raten ließen. Neu sind zum Beispiel zwei Zahlen aus Produkt und Summe (2.5) oder der Weg auf einer zweiten Karte (4.5). `tests/bonus.test.ts` rechnet auch sie aus ihrem Wortlaut nach und lässt keine Bonusaufgabe mehr zu, die nur aus Feldern mit je zwei Knöpfen besteht. Die Aufgaben mit Tipp sind dieselben wie vorher.
 
 ## Alte Karten und Historien
 

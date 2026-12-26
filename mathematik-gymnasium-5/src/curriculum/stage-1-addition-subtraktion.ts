@@ -424,7 +424,7 @@ const roemisch = L1(4, {
           `An einem alten Haus steht ${text}. Ben schreibt die Zahl ab und vertauscht dabei zwei Zeichen: ${other}. Um wie viel ist seine Zahl kleiner?`,
           [num("Unterschied:", 2 * small, "", 0, { slips: [{ value: small, hint: `Vorher wurde ${sign} addiert. Jetzt wird es abgezogen. Vergleiche beide Zahlen.` }] })],
           "Übersetze beide Zahlen. Welches Zeichen steht jetzt vor einem größeren?",
-          `${text}: ${romanWay(n)}. Das ist ${n}. ${other}: ${romanWay(n - 2 * small)}. Das ist ${n - 2 * small}. ${n} − ${n - 2 * small} = ${2 * small}.`,
+          `${text}: ${romanWay(n)}. Das ist ${n0(n)}. ${other}: ${romanWay(n - 2 * small)}. Das ist ${n0(n - 2 * small)}. ${n0(n)} − ${n0(n - 2 * small)} = ${2 * small}.`,
           `Bens Zahl ist um ${2 * small} kleiner.`,
           { n, small },
         );
@@ -1088,7 +1088,7 @@ const schriftlich = L2(10, {
               num("Zweites Fragezeichen:", b0, "", 0, { slips: [{ value: d0 - Number(a0), hint: `In der Einerstelle ist ${a0} kleiner als ${d0}. Dort wurde ein Zehner in 10 Einer getauscht.` }] }),
             ],
             "Mache die Probe: Die zweite Zahl und das Ergebnis ergeben zusammen die erste. Rechne von rechts und achte auf den Übertrag.",
-            `Einer: ${b0} + ${d0} = ${b0 + d0}, Übertrag 1. Zehner: ${b1} + ${d1} + 1 = ${b1 + d1 + 1}, Übertrag 1. Hunderter: ${b2} + ${d2} + 1 = ${b2 + d2 + 1}.`,
+            `Einer: ${b0} + ${d0} = ${b0 + d0}, Übertrag 1. Das zweite Fragezeichen ist ${b0}. Zehner: ${b1} + ${d1} + 1 = ${b1 + d1 + 1}, Übertrag 1. Hunderter: ${b2} + ${d2} + 1 = ${b2 + d2 + 1}${b2 + d2 + 1 > 9 ? ", Übertrag 1" : ""}. Das erste Fragezeichen ist ${a2}. Tausender: ${b3} + ${d3}${b2 + d2 + 1 > 9 ? " + 1" : ""} = ${a3}.`,
             `${n0(a)} − ${n0(b)} = ${n0(d)}`,
             { a, b },
           );

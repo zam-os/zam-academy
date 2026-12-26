@@ -1340,7 +1340,11 @@ const punktVorStrich = L2(13, {
           [`${start} − ${times} · ${gap} + ${square}`, `${start} − ${product} + ${square}`, `${start} − ${product + square}`],
         ][wrong];
         const result = [start - product + 2 * base, (start - times) * gap + square, start - product - square][wrong];
-        const why = [`${base}² bedeutet ${base} · ${base} = ${square}`, `${times} · ${gap} kommt vor dem Minus`, `Plus und Minus sind gleichrangig, also rechnest du von links nach rechts`][wrong];
+        const why = [
+          `${base}² bedeutet ${base} · ${base} = ${square}, nicht ${base} · 2`,
+          `Ben rechnet zuerst ${start} − ${times}. Punkt kommt aber vor Strich`,
+          `Vor der ${square} steht ein Plus. Ben zieht sie aber zusammen mit der ${product} ab`,
+        ][wrong];
         const term = `${start} − ${times} · (${less + gap} − ${less}) + ${base}²`;
         return {
           ...task(
