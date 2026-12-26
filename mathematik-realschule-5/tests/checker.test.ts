@@ -129,21 +129,22 @@ describe("Zahlenprüfung und Hinweise", () => {
     }
   });
 
-  it("names the opposite neighbour of a large number instead of dropping the hint", () => {
-    const generator = findLessonById("nz-1-zahlenmenge")!.lesson.exercises.find(
-      (g) => g.id === "nachbarn",
+  it("names a neighbour of a large number instead of dropping the hint", () => {
+    const generator = findLessonById("nz-4-runden")!.lesson.exercises.find(
+      (g) => g.id === "runden-stelle",
     )!;
     for (let seed = 1; seed <= 40; seed++) {
       const generated = generator.make(createRng(seed), 2);
       const first = generated.fields[0];
       if (first.kind !== "number") throw new Error("missing number field");
-      expect(first.slips, first.label).toHaveLength(1);
-      const number = first.slips![0].value + first.answer;
-      const unchanged = checkTask(generated, [String(number / 2)]);
-      expect(unchanged.status, `the unchanged ${number / 2} is no neighbour`).toBe("wrong");
-      expect(wrongAnswerHint(generated, unchanged), "no slip hint for another number").not.toBe(first.slips![0].hint);
-      const result = checkTask(generated, [String(first.slips![0].value)]);
-      expect(wrongAnswerHint(generated, result)).toBe(first.slips![0].hint);
+      const [neighbour] = first.slips!;
+      expect(neighbour.value - first.answer, first.label).toBe(1);
+      const other = checkTask(generated, [String(first.answer + 3)]);
+      expect(other.status, "a number close by is still wrong").toBe("wrong");
+      expect(wrongAnswerHint(generated, other), "no slip hint for another number").not.toBe(neighbour.hint);
+      const result = checkTask(generated, [String(neighbour.value)]);
+      expect(result.status).toBe("wrong");
+      expect(wrongAnswerHint(generated, result)).toBe(neighbour.hint);
     }
   });
 });

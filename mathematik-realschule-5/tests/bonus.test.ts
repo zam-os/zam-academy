@@ -1,0 +1,438 @@
+import { describe, expect, it } from "vitest";
+import { ALL_LESSONS } from "../src/curriculum";
+import { createRng, seedFrom } from "../src/exercises/rng";
+import type { ExerciseTask } from "../src/model/types";
+
+// Reads each bonus task the way a child does, from its words, and calculates
+// the answer a second time without the numbers inside the generator.
+const strip = (html: string): string =>
+	html.replace(/<\/?span[^>]*>/g, "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<");
+const read = (text: string): number =>
+	Number(text.replace(/\./g, "").replace("−", "-").replace(",", "."));
+const numbers = (text: string): number[] =>
+	(text.match(/−?\d+(?:\.\d{3})*(?:,\d+)?/g) ?? []).map(read);
+const isPrime = (n: number): boolean => {
+	for (let d = 2; d * d <= n; d++) if (n % d === 0) return false;
+	return n > 1;
+};
+const roundTo = (n: number, unit: number): number =>
+	Math.floor(n / unit + 0.5) * unit;
+const LETTERS: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+const fromRoman = (text: string): number =>
+	[...text].reduce((sum, c, i) => {
+		const [here, next] = [LETTERS[c], LETTERS[text[i + 1]] ?? 0];
+		return sum + (here < next ? -here : here);
+	}, 0);
+/** Signs of one Roman digit: 4 is IV and 9 is IX in every place. */
+const ROMAN_SIGNS: Record<number, number> = {
+	0: 0, 1: 1, 2: 2, 3: 3, 4: 2, 5: 1, 6: 2, 7: 3, 8: 4, 9: 2,
+};
+const HIGH: Record<string, number> = { "⁰": 0, "¹": 1, "²": 2, "³": 3, "⁴": 4, "⁵": 5, "⁶": 6, "⁷": 7, "⁸": 8, "⁹": 9 };
+/** "2³ · 5" and "3 · 10⁴" as numbers. */
+const powers = (text: string): number =>
+	text
+		.split(" · ")
+		.map((factor) => {
+			const [, base, high] = /^(\d+)([⁰¹²³⁴-⁹]?)$/.exec(factor.trim()) ?? [];
+			expect(base, text).toBeTruthy();
+			return Number(base) ** (high ? HIGH[high] : 1);
+		})
+		.reduce((a, b) => a * b, 1);
+
+type Solve = (text: string, task: ExerciseTask) => (number | string)[];
+const optionsOf = (task: ExerciseTask, index = 0): string[] => {
+	const field = task.fields[index];
+	if (field.kind !== "choice") throw new Error("choice expected");
+	return field.options.map(strip);
+};
+/** The one option that fits; more or fewer than one is an error in the task. */
+const only = (
+	task: ExerciseTask,
+	fits: (option: string) => boolean,
+	index = 0,
+): string => {
+	const hits = optionsOf(task, index).filter(fits);
+	expect(hits, strip(task.prompt)).toHaveLength(1);
+	return hits[0];
+};
+/** The number x that makes "a + ? = c" and the like true. */
+const missing = (text: string): number => {
+	const equation = text.split("Fragezeichens? ")[1].replace(/−/g, "-");
+	const [left, right] = equation.split(" = ");
+	const js = left.replace(/:/g, "/").replace("?", "(x)");
+	expect(js).toMatch(/^[\dx\s()+/-]+$/);
+	const holds = Function("x", `return ${js} === ${right}`);
+	const hits = [];
+	for (let x = -400; x <= 400; x++) if (x && holds(x)) hits.push(x);
+	expect(hits, text).toHaveLength(1);
+	return hits[0];
+};
+// What is true about triangles and quadrilaterals, written down a second time.
+const TRIANGLES: Record<string, boolean> = {
+	"Ein Dreieck kann zwei rechte Winkel haben.": false,
+	"Ein Dreieck kann zwei stumpfe Winkel haben.": false,
+	"Ein gleichseitiges Dreieck kann rechtwinklig sein.": false,
+	"Jedes gleichschenklige Dreieck ist auch gleichseitig.": false,
+	"Ein stumpfwinkliges Dreieck hat drei stumpfe Winkel.": false,
+	"Ein rechtwinkliges Dreieck kann gleichschenklig sein.": true,
+	"Ein stumpfwinkliges Dreieck kann gleichschenklig sein.": true,
+	"Jedes gleichseitige Dreieck ist auch gleichschenklig.": true,
+	"Jedes gleichseitige Dreieck ist spitzwinklig.": true,
+	"In einem rechtwinkligen Dreieck sind zwei Winkel spitz.": true,
+};
+/** Real quadrilaterals as corners; the statements are measured on them. */
+type Point = [number, number];
+const SHAPES: Record<string, Point[]> = {
+	square: [[0, 0], [4, 0], [4, 4], [0, 4]],
+	rectangle: [[0, 0], [6, 0], [6, 4], [0, 4]],
+	rhombus: [[0, 0], [5, 0], [8, 4], [3, 4]],
+	parallelogram: [[0, 0], [6, 0], [8, 3], [2, 3]],
+	trapezium: [[0, 0], [9, 0], [6, 3], [1, 3]],
+	equalLegs: [[0, 0], [8, 0], [6, 3], [2, 3]],
+	rightTrapezium: [[0, 0], [8, 0], [5, 3], [0, 3]],
+	kite: [[0, 0], [3, 2], [0, 7], [-3, 2]],
+};
+const facts = (p: Point[]) => {
+	const side = (i: number): Point => [
+		p[(i + 1) % 4][0] - p[i % 4][0],
+		p[(i + 1) % 4][1] - p[i % 4][1],
+	];
+	const long = (i: number) => Math.hypot(...side(i));
+	const same = (a: number, b: number) => Math.abs(a - b) < 1e-9;
+	const parallel = (i: number, j: number) => {
+		const [a, b] = [side(i), side(j)];
+		return same(a[0] * b[1], a[1] * b[0]);
+	};
+	const angle = (i: number) => {
+		const [a, b] = [side(i + 3), side(i)];
+		return Math.acos((-a[0] * b[0] - a[1] * b[1]) / (long(i + 3) * long(i)));
+	};
+	const right = [0, 1, 2, 3].filter((i) => same(angle(i), Math.PI / 2)).length;
+	const pairs = [parallel(0, 2), parallel(1, 3)].filter(Boolean).length;
+	const all = [1, 2, 3].every((i) => same(long(0), long(i)));
+	return {
+		"vier gleich lange Seiten": all,
+		"vier rechte Winkel": right === 4,
+		"zwei Paare paralleler Seiten": pairs === 2,
+		"ein Paar paralleler Seiten": pairs >= 1,
+		"ein Quadrat": all && right === 4,
+		"ein Rechteck": right === 4,
+		"eine Raute": all,
+		"ein Parallelogramm": pairs === 2,
+		"Ein Winkel misst 90°.": right > 0,
+		"Zwei Nachbarseiten sind gleich lang.": [0, 1, 2, 3].some((i) => same(long(i), long(i + 1))),
+		"Gegenüberliegende Seiten sind parallel.": pairs === 2,
+		"Gegenüberliegende Seiten sind gleich lang.": same(long(0), long(2)) && same(long(1), long(3)),
+		"Gegenüberliegende Winkel sind gleich groß.": same(angle(0), angle(2)) && same(angle(1), angle(3)),
+		"Die beiden anderen Seiten sind auch parallel.": pairs === 2,
+		"Die beiden anderen Seiten sind gleich lang.":
+			(parallel(0, 2) && same(long(1), long(3))) || (parallel(1, 3) && same(long(0), long(2))),
+	} as Record<string, boolean>;
+};
+const enough = (given: string, extra: string, target: string): boolean => {
+	const own = Object.values(SHAPES).map(facts);
+	for (const name of [given, extra, target]) expect(own[0], name).toHaveProperty([name]);
+	const left = own.filter((f) => f[given] && f[extra]);
+	expect(left.length).toBeGreaterThan(0);
+	return left.every((f) => f[target]);
+};
+const SOLVE: Record<string, Solve> = {
+	"nz-1-zahlenmenge/nachbarn": (text) => {
+		const [from, to] = numbers(text);
+		let count = 0;
+		for (let n = from + 1; n < to; n++) count++;
+		return [count];
+	},
+	"nz-2-stufenzahlen/stelle-wert": (text) => {
+		const [number, digit] = numbers(text);
+		const all = String(number);
+		const [left, right] = [all.indexOf(String(digit)), all.lastIndexOf(String(digit))];
+		expect(left).toBeLessThan(right);
+		expect([...all].filter((c) => c === String(digit))).toHaveLength(2);
+		return [digit * 10 ** (all.length - 1 - left) - digit * 10 ** (all.length - 1 - right)];
+	},
+	"nz-3-zahlenstrahl/ablesen": (text) => {
+		const [from, to, strokes, k] = numbers(text.replace(/(\d+)\. Teil/, "$1 Teil"));
+		return [from + (k * (to - from)) / (strokes + 1)];
+	},
+	"nz-3-zahlenstrahl/vergleichen": (text) => {
+		const [, left, right] = /stimmt\? (\S+) < (\S+)$/.exec(text) ?? [];
+		for (let d = 9; d >= 0; d--)
+			if (read(left.replace("?", String(d))) < read(right)) return [d];
+		return [];
+	},
+	"nz-4-runden/runden-stelle": (text) => {
+		const rounded = numbers(text)[0];
+		const unit = { Hunderter: 100, Tausender: 1000, Zehntausender: 10000 }[
+			/auf (\w+) gerundet/.exec(text)?.[1] ?? ""
+		] ?? Number.NaN;
+		let n = rounded;
+		const step = text.includes("höchstens") ? 1 : -1;
+		while (roundTo(n + step, unit) === rounded) n += step;
+		return [n];
+	},
+	"nz-5-dualsystem/dual-zu-dezimal": (text) => {
+		const [, old, digit] = /Dualzahl ([01]+) .* eine ([01]) an/.exec(text) ?? [];
+		return [Number.parseInt(old + digit, 2)];
+	},
+	"nz-5-dualsystem/dezimal-zu-dual": (text) => {
+		const dual = numbers(text)[0].toString(2);
+		expect(dual).toHaveLength(6);
+		return [dual.replace(/0/g, "").length];
+	},
+	"nz-6-roemisch/roemisch-zu-dezimal": (text) => {
+		const [built, changed] = (text.match(/[IVXLCDM]{2,}/g) ?? []).map(fromRoman);
+		return [changed - built];
+	},
+	"nz-6-roemisch/dezimal-zu-roemisch": (text) => {
+		const digits = [...String(numbers(text)[0]).padStart(4, "0")].map(Number);
+		return [digits.reduce((sum, d) => sum + ROMAN_SIGNS[d], 0)];
+	},
+	"nz-7-addieren-subtrahieren/schriftlich-plus-minus": (text) => {
+		const [, one, two, sum] = /verwischt: (\S+) \+ (\S+) = ([\d.]+)\./.exec(text) ?? [];
+		const hits: number[][] = [];
+		for (let a = 0; a <= 9; a++)
+			for (let b = 0; b <= 9; b++)
+				if (read(one.replace("?", String(a))) + read(two.replace("?", String(b))) === read(sum))
+					hits.push([a, b]);
+		expect(hits, text).toHaveLength(1);
+		return hits[0];
+	},
+	"nz-8-multiplizieren-dividieren/schriftlich-mal": (text) => {
+		const [pallets, each, sold] = numbers(text);
+		return [pallets * each - sold];
+	},
+	"nz-9-sachaufgaben/plausibel": (text) => {
+		const [a, b, claim] = numbers(text);
+		const factor = claim / (a * b);
+		return [
+			roundTo(a, 10) * roundTo(b, 10),
+			factor === 1 ? "plausibel" : factor > 5 ? "etwa zehnmal zu groß" : "etwa zehnmal zu klein",
+		];
+	},
+	"nz-13-zehnerpotenzen/ausschreiben": (text) => {
+		const [, one, two] = /Berechne (.+) \+ (.+)\. Schreibe/.exec(text) ?? [];
+		return [powers(one) + powers(two)];
+	},
+	"nz-13-zehnerpotenzen/exponent-finden": (text) => {
+		const [front, a] = numbers(text);
+		const unit = text.includes("Tausend") ? 1e3 : text.includes("Millionen") ? 1e6 : 1e9;
+		return [Math.round(Math.log10((front * unit) / a))];
+	},
+	"nz-14-wachstum/anzahl-nach-schritten": (text) => {
+		const [each, , rounds] = numbers(text);
+		let [all, fresh] = [1, 1];
+		for (let i = 0; i < rounds; i++) {
+			fresh *= each;
+			all += fresh;
+		}
+		return [all];
+	},
+	"nz-15-teilbarkeit/regel-anwenden": (text) => {
+		const [more, one, two] = numbers(text);
+		let n = more + 1;
+		while (n % one || n % two) n++;
+		return [n];
+	},
+	"nz-15-teilbarkeit/teilermenge": (text) => {
+		const n = numbers(text)[0];
+		let count = 0;
+		for (let a = 1; a * a <= n; a++) if (n % a === 0) count++;
+		return [count];
+	},
+	"nz-16-primfaktoren/prim-erkennen": (text) => {
+		const [from, to] = numbers(text);
+		let count = 0;
+		for (let n = from + 1; n < to; n++) if (isPrime(n)) count++;
+		return [count];
+	},
+	"nz-16-primfaktoren/zerlegen": (text, task) => {
+		const n = powers(/zerlegung (.+?)\. Wie/.exec(text)?.[1] ?? "");
+		return [n, only(task, (o) => n % read(o) === 0, 1)];
+	},
+	"nz-18-kombinatorik/zaehlprinzip": (text) => {
+		const [shirts, pants, shoes] = numbers(text);
+		let count = 0;
+		for (let s = 0; s < shirts; s++)
+			for (let p = 0; p < pants; p++)
+				for (let f = 0; f < shoes; f++) if (s || p) count++;
+		return [count];
+	},
+	"gz-2-begriffe/gegenzahl-betrag": (text) => {
+		const limit = numbers(text)[0];
+		let count = 0;
+		for (let n = -100; n <= 100; n++) if (Math.abs(n) < limit) count++;
+		return [count];
+	},
+	"gz-3-zahlengerade/ablesen": (text) => {
+		const [from, to, strokes, k] = numbers(text.replace(/(\d+)\. Teil/, "$1 Teil"));
+		return [from + (k * (to - from)) / (strokes + 1)];
+	},
+	"gz-4-addieren-subtrahieren/plus-minus": (text) => [missing(text)],
+	"gz-4-addieren-subtrahieren/konto": (text) => {
+		const [start, more, less] = numbers(text);
+		expect(start).toBeLessThan(0);
+		return [start + more - less];
+	},
+	"gz-5-multiplizieren-dividieren/quotient": (text) => [missing(text)],
+	"ge-2-lagebeziehungen/lage": (text) => {
+		const [one, two, three] = (text.match(/[⊥∥]/g) ?? []).map((s) => (s === "⊥" ? 1 : 0));
+		const name = (n: number) => (n % 2 ? "senkrecht zueinander" : "parallel");
+		return [name(one + two), name(one + two + three)];
+	},
+	"ge-3-kreis/radius-durchmesser": (text) => {
+		const [cans, box] = numbers(text);
+		return [box / cans / 2];
+	},
+	"ge-4-dreiecke/nach-seiten": (text) => {
+		const [wire, base] = numbers(text);
+		const leg = (wire - base) / 2;
+		expect(2 * leg, "the triangle closes").toBeGreaterThan(base);
+		expect(leg, "exactly two equal sides").not.toBe(base);
+		return [leg];
+	},
+	"ge-4-dreiecke/nach-winkeln": (text, task) => {
+		for (const claim of optionsOf(task)) expect(TRIANGLES).toHaveProperty([claim]);
+		return [only(task, (claim) => TRIANGLES[claim] === text.endsWith("Welche ist wahr?"))];
+	},
+	"ge-5-vierecke/eigenschaft-name": (text, task) => {
+		const [, given, target] = /Viereck hat (.+?)\. Was .* sicher (.+) ist\?/.exec(text) ?? [];
+		return [only(task, (extra) => enough(given, extra, target))];
+	},
+	"ge-5-vierecke/wahr-falsch": (text) => {
+		const [long, wide] = numbers(text);
+		return [long - wide, long === 2 * wide ? "ein Quadrat" : "ein Rechteck"];
+	},
+	"ge-7-winkel/uhr": (text) => {
+		const [, h1, m1, h2, m2] = (/von (\d+):(\d+) Uhr bis (\d+):(\d+) Uhr/.exec(text) ?? []).map(Number);
+		return [((h2 * 60 + m2 - h1 * 60 - m1) * 360) / 60];
+	},
+	"ge-8-winkelpaare/nebenwinkel-scheitelwinkel": (text) => {
+		const by = numbers(text)[0];
+		for (let small = 1; small < 90; small++)
+			if (180 - small === (text.includes("-mal") ? small * by : small + by)) return [small];
+		return [];
+	},
+	"ge-9-koerper/erkennen": (text) => {
+		const [e, k, f] = text.includes("Prisma") ? [6, 9, 5] : [8, 12, 6];
+		const cuts = text.includes("einer Ecke") ? 1 : numbers(text)[0];
+		// Each cut replaces a corner by three and adds three edges and a face.
+		const after = { Ecken: e + 2 * cuts, Kanten: k + 3 * cuts, Flächen: f + cuts };
+		expect(after.Ecken - after.Kanten + after.Flächen, "Euler").toBe(2);
+		return [after[/Wie viele (\S+) hat/.exec(text)?.[1] as keyof typeof after]];
+	},
+	"gr-1-masszahl-schaetzen/einheit-waehlen": (text) => {
+		const n = numbers(text);
+		if (text.includes("Stau")) return [((n[0] * 1000) / n[2]) * n[1]];
+		if (text.includes("Herz")) return [n[0] * 60 * 24];
+		return [(n[0] / 3) * n[1]];
+	},
+	"gr-1-masszahl-schaetzen/schaetzen": (text) => {
+		const [door, house, real] = numbers(text);
+		return [(house / door) * real];
+	},
+	"gr-2-laenge-masse/umrechnen": (text) => {
+		const [big, part, less, more] = numbers(text);
+		return [big * 1000 + part - less * 1000 - more];
+	},
+	"gr-3-geld-zeit-hohlmass/zeitspanne": (text) => {
+		const [h, min, walk, ready] = numbers(text);
+		const up = h * 60 + min - walk - ready;
+		return [Math.floor(up / 60), up % 60];
+	},
+	"gr-4-schreibweisen/komma-kleine-einheit": (text) => {
+		const [first, whole, small] = numbers(text);
+		const base = / km | kg /.test(text) ? 1000 : 100;
+		return [Math.round(first * base) - whole * base - small];
+	},
+	"gr-5-massstab/karte-wirklichkeit": (text) => {
+		const [, scale, cm, , pace] = numbers(text);
+		const km = (cm * scale) / 100_000;
+		return [km, km * pace];
+	},
+	"gr-6-dreisatz/preis": (text) => {
+		const [n, total, euro] = numbers(text);
+		let [count, left] = [0, euro * 100];
+		while (left >= total / n) {
+			left -= total / n;
+			count++;
+		}
+		return [count, left];
+	},
+	"uf-1-umfang/umfang-berechnen": (text) => {
+		const [long, wide, , price] = numbers(text);
+		return [(wide + long + wide) * price];
+	},
+	"uf-3-flaechen-vergleichen/fliesen": (text) => {
+		const [a, b, c, d, e, f] = numbers(text);
+		return [(a * b - c * d) / (e * f)];
+	},
+	"uf-4-flaecheneinheiten/umrechnen": (text) => {
+		const [amount, each] = numbers(text);
+		return [(amount * 100) / each];
+	},
+	"uf-6-zusammengesetzt/l-form": (text) => {
+		const [w, h, a, b, , price] = numbers(text);
+		return [(w * h - a * b) * price];
+	},
+	"uf-6-zusammengesetzt/wohnung": (text) => {
+		const [long, wide, path] = numbers(text);
+		// Two long strips along the sides and two short ones with the corners.
+		return [2 * long * path + 2 * (wide + 2 * path) * path];
+	},
+	"da-1-diagramme/strichliste-lesen": (text) => {
+		const count = (animal: string) => {
+			const part = new RegExp(`${animal} (\\d) volles? Bündel(?: und (\\d) Striche?)?`).exec(text);
+			expect(part, text).toBeTruthy();
+			return 5 * Number(part?.[1]) + Number(part?.[2] ?? 0);
+		};
+		return [numbers(text)[0] - count("beim Hund") - count("bei der Katze")];
+	},
+	"da-3-verzerrungen/fehler-finden": (text) => {
+		const [start, a, b] = numbers(text);
+		return [(b - start) / (a - start)];
+	},
+};
+
+describe("the bonus tasks, calculated a second time from their words", () => {
+	it.each(Object.keys(SOLVE))("%s", (key) => {
+		const [lessonId, id] = key.split("/");
+		const make = ALL_LESSONS.find((l) => l.id === lessonId)?.exercises.find(
+			(g) => g.id === id,
+		)?.make;
+		if (!make) throw new Error(`Missing generator ${key}`);
+		const wrong: string[] = [];
+		for (let seed = 1; seed <= 300; seed++) {
+			const task = make(createRng(seedFrom(`${key}:${seed}`)), 2);
+			const text = strip(task.prompt).replace(/\s+/g, " ").trim();
+			const mine = SOLVE[key](text, task);
+			const given = task.fields.map((f) =>
+				f.kind === "number" ? f.answer : strip(f.options[f.correctIndex]),
+			);
+			const same =
+				mine.length === given.length &&
+				mine.every((m, i) =>
+					typeof m === "number"
+						? Math.abs(m - Number(given[i])) < 1e-9
+						: m === given[i],
+				);
+			if (!same) wrong.push(`${text} → ${mine} / ${given}`);
+		}
+		expect(wrong.slice(0, 3)).toEqual([]);
+	});
+	it("keeps a number or an equation with a gap on one line", () => {
+		const open = new Set<string>();
+		let kept = 0;
+		for (const lesson of ALL_LESSONS)
+			for (const { id, make } of lesson.exercises)
+				for (const level of [1, 2] as const)
+					for (let seed = 1; seed <= 40; seed++) {
+						const { prompt } = make(createRng(seed), level);
+						const rest = prompt.replace(/<span class="keep">.*?<\/span>/g, "");
+						if (rest !== prompt) kept++;
+						if (/\?[\d.]|[\d.]\?\d|\? [=:+−]|[:+−] \?/.test(rest)) open.add(`${lesson.id}/${id}`);
+					}
+		expect([...open]).toEqual([]);
+		expect(kept).toBeGreaterThan(200);
+	});
+});

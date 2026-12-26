@@ -96,13 +96,13 @@ export interface StudioLesson {
 	read: (values: LabValues, readouts: ReadoutValues) => string;
 	/** In the order of the lab goals. */
 	orders: [Order, Order, Order];
-	/** Help for the quick check on level 1. */
+	/** Help for the quick check. */
 	tip: string;
 	/** What each wrong answer of the quick check mixes up. */
 	slips: [string, string];
 	/** What to build and explain in the last step. */
 	job: string;
-	/** The beginning of a sentence that helps on level 1. */
+	/** The beginning of a sentence that helps to start writing. */
 	start: string;
 	/** One possible text, for comparing. */
 	sample: string;

@@ -17,6 +17,7 @@ import {
 } from "../models";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -69,7 +70,23 @@ const zahlenmenge = makeLesson(1, 1, 1, {
     {
       id: "nachbarn",
       make: (rng, level) => {
-        const zeros = level === 1 ? rng.int(2, 4) : rng.int(5, 9);
+        if (level === 2) {
+          // The span runs over a step such as 40.000, where counting on is hardest.
+          const middle = rng.int(1, 9) * 10 ** rng.int(4, 7);
+          const from = middle - rng.int(2, 6), to = middle + rng.int(2, 6);
+          const between = to - from - 1;
+          return task(
+            level,
+            "",
+            `Wie viele natürliche Zahlen liegen zwischen ${n0(from)} und ${n0(to)}? Die beiden Zahlen selbst zählen nicht mit.`,
+            [num("Anzahl:", between, "", 0, { slips: [{ value: to - from, hint: "Das ist der Unterschied der beiden Zahlen. Dabei zählt eine von ihnen noch mit." }, { value: to - from + 1, hint: "Du hast die beiden Zahlen selbst mitgezählt." }] })],
+            `Schreibe die Zahlen der Reihe nach auf. Beginne mit dem Nachfolger von ${n0(from)}.`,
+            `Der Nachfolger von ${n0(from)} ist ${n0(from + 1)}, der Vorgänger von ${n0(to)} ist ${n0(to - 1)}. Von ${n0(from + 1)} bis ${n0(to - 1)} sind es ${between} Zahlen.`,
+            `Dazwischen liegen ${between} Zahlen.`,
+            { from, to },
+          );
+        }
+        const zeros = rng.int(2, 4);
         const n = rng.int(1, 9) * 10 ** zeros;
         const askNext = rng.int(0, 1) === 1;
         const answer = askNext ? n + 1 : n - 1;
@@ -77,7 +94,7 @@ const zahlenmenge = makeLesson(1, 1, 1, {
         return task(
           level,
           `Wie heißt der ${word} der Zahl ${n0(n)}? Gib ihn an.`,
-          `Ein Videozähler zeigt gerade ${n0(n)} Aufrufe. ${askNext ? "Welche Zahl zeigt er nach dem nächsten Aufruf?" : "Welche Zahl zeigte er direkt vor dem letzten Aufruf?"}`,
+          "",
           [num(`${word}:`, answer, "", 0, { slips: [{ value: askNext ? n - 1 : n + 1, hint: askNext ? "Das ist der Vorgänger. Der Nachfolger ist um 1 größer." : "Das ist der Nachfolger. Der Vorgänger ist um 1 kleiner." }] })],
           askNext ? "Nachfolger = Zahl + 1" : "Vorgänger = Zahl − 1",
           `${n0(n)} ${askNext ? "+" : "−"} 1 = ${n0(answer)}.`,
@@ -150,14 +167,31 @@ const stufenzahlen = makeLesson(1, 2, 1, {
       id: "stelle-wert",
       make: (rng, level) => {
         const digits = rng.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 6);
+        if (level === 2) {
+          const left = rng.int(0, 4), right = rng.int(left + 1, 5);
+          const twice = digits[left];
+          digits[right] = twice;
+          const number = digits.reduce((sum, d) => sum * 10 + d, 0);
+          const more = twice * 10 ** (5 - left), less = twice * 10 ** (5 - right);
+          return task(
+            level,
+            "",
+            `In ${n0(number)} kommt die ${twice} zweimal vor. Um wie viel ist die linke ${twice} mehr wert als die rechte?`,
+            [num("Unterschied:", more - less, "", 0, { slips: [{ value: more, hint: `So viel ist die linke ${twice} wert. Ziehe noch den Wert der rechten ab.` }, { value: 0, hint: "Die Ziffern sind gleich, ihre Werte nicht. Der Wert hängt von der Stelle ab." }] })],
+            "Bestimme zuerst den Wert beider Ziffern: Ziffer mal Stufenzahl. Dann subtrahierst du.",
+            `Die linke ${twice} ist ${n0(more)} wert, die rechte ${n0(less)}. ${n0(more)} − ${n0(less)} = ${n0(more - less)}.`,
+            `Sie ist um ${n0(more - less)} mehr wert.`,
+            { number },
+          );
+        }
         const number = digits.reduce((sum, d) => sum * 10 + d, 0);
-        const place = rng.int(0, level === 1 ? 5 : 4);
+        const place = rng.int(0, 5);
         const names = ["Hunderttausender", "Zehntausender", "Tausender", "Hunderter", "Zehner", "Einer"];
         const value = digits[place] * 10 ** (5 - place);
         return task(
           level,
           `Welchen Wert hat die Ziffer an der ${names[place]}stelle von ${n0(number)}?`,
-          `Mia sagt: „In ${n0(number)} ist die ${digits[place]} genau ${digits[place]} wert.“ Das stimmt nicht. Gib den richtigen Wert der Ziffer ${digits[place]} an.`,
+          "",
           [num("Wert:", value, "", 0, { slips: place < 5 ? [{ value: digits[place], hint: "Das ist nur die Ziffer. Multipliziere sie noch mit ihrer Stufenzahl." }] : [] })],
           "Wert = Ziffer · Stufenzahl",
           `Die Ziffer ${digits[place]} steht an der ${names[place]}stelle: ${digits[place]} · ${n0(10 ** (5 - place))}.`,
@@ -226,15 +260,31 @@ const zahlenstrahl = makeLesson(1, 3, 1, {
     {
       id: "ablesen",
       make: (rng, level) => {
-        const end = level === 1 ? 100 : rng.pick([1000, 5000, 10000]);
+        if (level === 2) {
+          // The line does not start at 0, and there is one section more than strokes.
+          const step = rng.pick([10, 20, 50, 100, 200, 500]), strokes = rng.int(3, 7);
+          const from = rng.int(2, 9) * step, to = from + (strokes + 1) * step;
+          const k = rng.int(2, strokes), value = from + k * step;
+          return task(
+            level,
+            "",
+            `Auf einem Zahlenstrahl stehen nur die Zahlen ${n0(from)} und ${n0(to)}. Dazwischen sind ${strokes} Teilstriche in gleichen Abständen. Welche Zahl gehört an den ${k}. Teilstrich nach ${n0(from)}?`,
+            [num("Zahl:", value, "", 0, { slips: [{ value: k * step, hint: `Der Strahl beginnt hier bei ${n0(from)}. Zähle von dort aus weiter.` }, { value: from + (k - 1) * step, hint: `Bei ${n0(from)} steht noch kein Teilstrich ohne Zahl. Der erste kommt einen Abschnitt weiter.` }] })],
+            "Zeichne eine Skizze und zähle die Abschnitte, nicht die Teilstriche.",
+            `${strokes} Teilstriche ergeben ${strokes + 1} Abschnitte. Ein Abschnitt: (${n0(to)} − ${n0(from)}) : ${strokes + 1} = ${n0(step)}. Dann ist ${n0(from)} + ${k} · ${n0(step)} = ${n0(value)}.`,
+            `Am ${k}. Teilstrich steht ${n0(value)}.`,
+            { from, to },
+          );
+        }
+        const end = 100;
         const parts = rng.pick([4, 5, 10]);
         const step = end / parts;
         const k = rng.int(1, parts - 1);
         return task(
           level,
           `Zwischen 0 und ${n0(end)} ist der Zahlenstrahl in ${parts} gleiche Abschnitte geteilt. Welche Zahl steht am Teilstrich Nummer ${k}?`,
-          `Auf einer Skala für Wasserstände stehen 0 und ${n0(end)} Millimeter, dazwischen ${parts} gleiche Abschnitte. Der Wasserstand zeigt auf Strich Nummer ${k}. Wie hoch ist er?`,
-          [num("Zahl:", k * step, level === 1 ? "" : "mm", 0, { slips: [{ value: k, hint: "Das ist die Nummer des Strichs. Multipliziere sie mit dem Wert eines Abschnitts." }] })],
+          "",
+          [num("Zahl:", k * step, "", 0, { slips: [{ value: k, hint: "Das ist die Nummer des Strichs. Multipliziere sie mit dem Wert eines Abschnitts." }] })],
           "Wert eines Abschnitts = Abstand : Anzahl der Abschnitte",
           `Ein Abschnitt ist ${n0(end)} : ${parts} = ${n0(step)} wert. ${k} · ${n0(step)} = ${n0(k * step)}.`,
           `Am Strich steht ${n0(k * step)}.`,
@@ -245,16 +295,32 @@ const zahlenstrahl = makeLesson(1, 3, 1, {
     {
       id: "vergleichen",
       make: (rng, level) => {
-        const base = rng.int(10, 99) * (level === 1 ? 100 : 10000);
-        const a = base + rng.int(1, 9) * (level === 1 ? 10 : 1000);
-        const b = a + rng.int(1, 5) * (level === 1 ? 10 : 100);
+        if (level === 2) {
+          const lead = rng.int(11, 98), digit = rng.int(2, 8);
+          const [one, two] = rng.shuffle([rng.int(11, 54), rng.int(55, 98)]);
+          // With the same digit the places behind it decide.
+          const best = one < two ? digit : digit - 1;
+          const left = (d: number) => n0(lead * 1000 + d * 100 + one), right = n0(lead * 1000 + digit * 100 + two);
+          return task(
+            level,
+            "",
+            `Welche größte Ziffer darf an der Stelle des Fragezeichens stehen, damit die Aussage stimmt? ${keep(`${lead}.?${one} &lt; ${right}`)}`,
+            [num("Ziffer:", best, "", 0, { slips: [one < two ? { value: digit - 1, hint: `Es geht noch größer. Setze auch die ${digit} ein und vergleiche dann die Stellen dahinter.` } : { value: digit, hint: `Setze die ${digit} ein: Jetzt entscheiden die Stellen dahinter, und ${one} ist größer als ${two}.` }] })],
+            "Setze Ziffern ein und vergleiche die beiden Zahlen von links nach rechts, Stelle für Stelle.",
+            `${left(best)} ist kleiner als ${right}, aber ${left(best + 1)} ist größer.`,
+            `Die größte passende Ziffer ist ${best}.`,
+            { lead, digit },
+          );
+        }
+        const a = rng.int(10, 99) * 100 + rng.int(1, 9) * 10;
+        const b = a + rng.int(1, 5) * 10;
         const swap = rng.int(0, 1) === 1;
         const [x, y] = swap ? [b, a] : [a, b];
         const index = x < y ? 0 : 1;
         return task(
           level,
           `Welches Zeichen gehört zwischen ${n0(x)} und ${n0(y)}?`,
-          `Zwei Städte haben ${n0(x)} und ${n0(y)} Einwohner. Vergleiche die Zahlen in dieser Reihenfolge.`,
+          "",
           [pick(`${n0(x)} … ${n0(y)}`, ["<", ">", "="], index)],
           "Vergleiche die Stellen von links nach rechts.",
           "Die erste verschiedene Ziffer von links entscheidet.",
@@ -306,10 +372,26 @@ const runden = makeLesson(1, 4, 1, {
     {
       id: "runden-stelle",
       make: (rng, level) => {
-        const n = level === 1 ? rng.int(1000, 99999) : rng.int(1000000, 99999999);
-        const places = level === 1 ? [10, 100, 1000] : [1000, 10000, 100000];
-        const place = rng.pick(places);
-        const name = { 10: "Zehner", 100: "Hunderter", 1000: "Tausender", 10000: "Zehntausender", 100000: "Hunderttausender" }[place];
+        const names: Record<number, string> = { 10: "Zehner", 100: "Hunderter", 1000: "Tausender", 10000: "Zehntausender" };
+        if (level === 2) {
+          const place = rng.pick([100, 1000, 10000]);
+          const rounded = rng.int(41, 98) * place;
+          const least = rounded - place / 2, most = rounded + place / 2 - 1;
+          const askMost = rng.int(0, 1) === 1;
+          return task(
+            level,
+            "",
+            `In einem Lexikon steht: „Die Stadt hat rund ${n0(rounded)} Einwohner.“ Die Zahl ist auf ${names[place]} gerundet. Wie viele Einwohner sind es ${askMost ? "höchstens" : "mindestens"}?`,
+            [num(askMost ? "Höchstens:" : "Mindestens:", askMost ? most : least, "", 0, { slips: [askMost ? { value: most + 1, hint: `${n0(most + 1)} wird schon aufgerundet, und zwar auf ${n0(rounded + place)}.` } : { value: least + 1, hint: `Eine kleinere Zahl geht noch: Auch ${n0(least)} wird aufgerundet.` }, { value: rounded, hint: "Das ist die gerundete Zahl. Die genaue Zahl kann etwas kleiner oder größer sein." }] })],
+            `Welche Zahlen werden auf ${n0(rounded)} gerundet? Probiere Zahlen, die etwas kleiner und etwas größer sind.`,
+            `Alle Zahlen von ${n0(least)} bis ${n0(most)} werden auf ${n0(rounded)} gerundet.`,
+            `Es sind ${askMost ? "höchstens" : "mindestens"} ${n0(askMost ? most : least)} Einwohner.`,
+            { rounded, place },
+          );
+        }
+        const n = rng.int(1000, 99999);
+        const place = rng.pick([10, 100, 1000]);
+        const name = names[place];
         const rounded = roundTo(n, place);
         const down = Math.floor(n / place) * place;
         const up = down + place;
@@ -317,7 +399,7 @@ const runden = makeLesson(1, 4, 1, {
         return task(
           level,
           `Runde die Zahl ${n0(n)} auf ${name} und schreibe das Ergebnis auf.`,
-          `Ein Land hat ${n0(n)} Einwohner. Eine Zeitung nennt die Zahl in ganzen ${name}n. Welche Zahl druckt sie?`,
+          "",
           [num("Gerundet:", rounded, "", 0, { slips: [{ value: other, hint: "Du hast in die falsche Richtung gerundet. Schau auf die Ziffer rechts neben der Rundungsstelle." }] })],
           "0 bis 4 abrunden, 5 bis 9 aufrunden",
           `Die Ziffer rechts neben der ${name}stelle von ${n0(n)} ist ${Math.floor(n / (place / 10)) % 10}.`,
@@ -394,11 +476,25 @@ const dualsystem = makeLesson(1, 5, 2, {
     {
       id: "dual-zu-dezimal",
       make: (rng, level) => {
-        const n = level === 1 ? rng.int(5, 31) : rng.int(33, 127);
+        const n = rng.int(5, 31);
+        if (level === 2) {
+          const digit = rng.int(0, 1), value = 2 * n + digit;
+          const moved = "Alle anderen Ziffern rücken eine Stelle nach links und sind dann doppelt so viel wert.";
+          return task(
+            level,
+            "",
+            `An die Dualzahl ${dual(n)} hängst du rechts noch eine ${digit} an. Welche Zahl entsteht? Gib sie im Dezimalsystem an.`,
+            [num("Dezimalzahl:", value, "", 0, { slips: [{ value: n, hint: `Das ist der Wert von ${dual(n)}. ${moved}` }, { value: n + 1, hint: moved }] })],
+            "Schreibe die neue Dualzahl unter die Stellenwerte 32, 16, 8, 4, 2, 1.",
+            `${dual(n)} bedeutet ${n}. Mit der neuen Ziffer ist jede Stelle doppelt so viel wert: 2 · ${n} = ${2 * n}.${digit ? ` Die neue 1 kommt dazu: ${value}.` : ""}`,
+            `${dual(value)} bedeutet ${value}.`,
+            { n, digit },
+          );
+        }
         return task(
           level,
           `Rechne die Dualzahl ${dual(n)} ins Dezimalsystem um.`,
-          `Ein Rechner speichert die Anzahl der gefundenen Dateien als ${dual(n)}. Wie viele Dateien sind das?`,
+          "",
           [num("Dezimalzahl:", n, "", 0)],
           "Stellenwerte von rechts: 1, 2, 4, 8, 16, 32, 64",
           `Addiere die Stellenwerte unter den Einsen von ${dual(n)}.`,
@@ -410,14 +506,28 @@ const dualsystem = makeLesson(1, 5, 2, {
     {
       id: "dezimal-zu-dual",
       make: (rng, level) => {
-        const n = level === 1 ? rng.int(5, 15) : rng.int(17, 62);
+        if (level === 2) {
+          const n = rng.int(33, 62);
+          const parts = [32, 16, 8, 4, 2, 1].filter((value) => Math.floor(n / value) % 2 === 1);
+          return task(
+            level,
+            "",
+            `Sechs Lampen in einer Reihe zeigen die Zahl ${n} im Dualsystem: an bedeutet 1, aus bedeutet 0. Wie viele Lampen leuchten?`,
+            [num("Lampen:", parts.length, "", 0, { slips: [{ value: 6 - parts.length, hint: "So viele Lampen sind aus. Gefragt sind die Lampen, die leuchten." }] })],
+            "Zerlege die Zahl in Zweierstufen: 32, 16, 8, 4, 2, 1. Nimm immer die größte, die noch passt.",
+            `${n} = ${parts.join(" + ")}, also ${dual(n)}.`,
+            `Es leuchten ${parts.length} Lampen.`,
+            { n },
+          );
+        }
+        const n = rng.int(5, 15);
         const right = dual(n);
         const flip = (text: string, at: number) => text.slice(0, at) + (text[at] === "1" ? "0" : "1") + text.slice(at + 1);
         const wrong = [...new Set([flip(right, right.length - 1), flip(right, 1), `${right}0`])].filter((w) => w !== right).slice(0, 2);
         return task(
           level,
           `Welche Dualzahl gehört zur Dezimalzahl ${n}?`,
-          `Du sollst die Hausnummer ${n} als Lichtsignal mit an und aus senden. Welche Dualzahl sendest du?`,
+          "",
           [pick("Dualzahl:", [right, ...wrong], 0)],
           "Nimm immer die größte Zweierstufe, die noch in die Zahl passt.",
           `Zerlege ${n} in Zweierstufen und schreibe an diese Stellen eine 1.`,
@@ -466,11 +576,24 @@ const roemisch = makeLesson(1, 6, 2, {
     {
       id: "roemisch-zu-dezimal",
       make: (rng, level) => {
-        const n = level === 1 ? rng.int(11, 99) : rng.int(1100, 1999);
+        if (level === 2) {
+          const built = rng.int(1100, 1850), changed = built + rng.int(23, 140);
+          return task(
+            level,
+            "",
+            `An einem alten Haus steht: „Erbaut ${roman(built)}, umgebaut ${roman(changed)}“. Wie viele Jahre liegen dazwischen?`,
+            [num("Jahre:", changed - built, "", 0)],
+            "Übersetze zuerst beide Jahreszahlen. Ein kleineres Zeichen vor einem größeren wird abgezogen.",
+            `${roman(built)} = ${built} und ${roman(changed)} = ${changed}. ${changed} − ${built} = ${changed - built}.`,
+            `Dazwischen liegen ${changed - built} Jahre.`,
+            { built, changed },
+          );
+        }
+        const n = rng.int(11, 99);
         return task(
           level,
           `Welche Zahl im Dezimalsystem ist ${roman(n)}?`,
-          `Über dem Tor einer Kirche steht das Baujahr ${roman(n)}. In welchem Jahr wurde sie gebaut?`,
+          "",
           [num("Zahl:", n, "", 0)],
           "Addieren; ein kleineres Zeichen vor einem größeren wird abgezogen.",
           `Lies ${roman(n)} von links und achte auf die Abzieh-Paare.`,
@@ -482,13 +605,30 @@ const roemisch = makeLesson(1, 6, 2, {
     {
       id: "dezimal-zu-roemisch",
       make: (rng, level) => {
-        const n = level === 1 ? rng.pick([4, 9, 14, 19, 24, 29, 40, 44, 90]) : rng.pick([49, 94, 99, 140, 199, 444, 490, 999]);
+        if (level === 2) {
+          const digits = [rng.int(0, 1), rng.pick([0, 1, 2, 4, 6, 9]), rng.pick([1, 3, 4, 6, 8, 9]), rng.pick([4, 9])];
+          const parts = digits.map((d, i) => d * 10 ** (3 - i)).filter((part) => part > 0);
+          const n = parts.reduce((sum, part) => sum + part, 0), right = roman(n);
+          // Without the subtractive pairs: IIII, VIIII, XXXX and so on.
+          const naive = digits.reduce((sum, d) => sum + (d < 5 ? d : d - 4), 0);
+          return task(
+            level,
+            "",
+            `Du meißelst die Zahl ${n0(n)} mit römischen Zeichen in einen Stein. Wie viele Zeichen brauchst du?`,
+            [num("Zeichen:", right.length, "", 0, { slips: [{ value: naive, hint: "Denk an die Abzieh-Paare: 4 ist IV, 9 ist IX, 40 ist XL und 90 ist XC." }] })],
+            "Zerlege die Zahl in Tausender, Hunderter, Zehner und Einer. Schreibe jeden Teil und zähle dann alle Zeichen.",
+            `${parts.map((part) => `${n0(part)} = ${roman(part)}`).join(", ")}. Zusammen: ${right}.`,
+            `Du brauchst ${right.length} Zeichen.`,
+            { n },
+          );
+        }
+        const n = rng.pick([4, 9, 14, 19, 24, 29, 40, 44, 90]);
         const right = roman(n);
         const naive = n % 10 === 4 ? `${roman(n - 4)}IIII` : n % 10 === 9 ? `${roman(n - 9)}VIIII` : `${roman(n)}I`;
         return task(
           level,
           `Wie schreibst du die Zahl ${n} mit römischen Zeichen?`,
-          `Ein Band einer Reihe soll die Nummer ${n} in römischen Zeichen tragen. Welche Schreibweise ist richtig?`,
+          "",
           [pick("Römisch:", [right, naive, `${right}X`], 0)],
           "Zerlege in Tausender, Hunderter, Zehner und Einer.",
           `Schreibe jeden Teil von ${n} einzeln und setze die Teile zusammen.`,
@@ -567,15 +707,37 @@ const addSub = makeLesson(1, 7, 3, {
     {
       id: "schriftlich-plus-minus",
       make: (rng, level) => {
-        const a = level === 1 ? rng.int(1200, 8999) : rng.int(120000, 899999);
-        const b = level === 1 ? rng.int(1200, a - 1 > 1200 ? a - 1 : 1200) : rng.int(12000, a - 1);
+        if (level === 2) {
+          // The ones always carry into the first missing digit.
+          const [a0, a1, a2, a3] = [rng.int(3, 9), rng.int(1, 8), rng.int(1, 9), rng.int(1, 5)];
+          const [b0, b1, b2, b3] = [rng.int(10 - a0, 9), rng.int(1, 9), rng.int(1, 9), rng.int(1, 3)];
+          const a = 1000 * a3 + 100 * a2 + 10 * a1 + a0, b = 1000 * b3 + 100 * b2 + 10 * b1 + b0;
+          const toHundreds = a1 + b1 + 1 > 9 ? 1 : 0, toThousands = a2 + b2 + toHundreds > 9 ? 1 : 0;
+          const column = (name: string, one: number, two: number, carry: number) =>
+            `${name}: ${one} + ${two}${carry ? " + 1" : ""} = ${one + two + carry}.`;
+          return task(
+            level,
+            "",
+            `Zwei Ziffern sind verwischt: ${keep(`${a3}.${a2}?${a0} + ?.${b2}${b1}${b0} = ${n0(a + b)}`)}. Welche Ziffern stehen dort?`,
+            [
+              num("Erstes Fragezeichen:", a1, "", 0, { slips: [{ value: a1 + 1, hint: "Beim ersten Fragezeichen fehlt der Übertrag aus der Einerstelle." }] }),
+              num("Zweites Fragezeichen:", b3, "", 0, { slips: toThousands ? [{ value: b3 + 1, hint: "Beim zweiten Fragezeichen fehlt der Übertrag aus der Hunderterstelle." }] : [] }),
+            ],
+            "Schreibe die Zahlen untereinander und rechne von rechts. Welcher Übertrag kommt in die nächste Stelle?",
+            [column("Einer", a0, b0, 0), column("Zehner", a1, b1, 1), column("Hunderter", a2, b2, toHundreds), column("Tausender", a3, b3, toThousands)].join(" "),
+            `${n0(a)} + ${n0(b)} = ${n0(a + b)}`,
+            { a, b },
+          );
+        }
+        const a = rng.int(1200, 8999);
+        const b = rng.int(1200, a - 1 > 1200 ? a - 1 : 1200);
         const plus = rng.int(0, 1) === 0;
         const value = plus ? a + b : a - b;
         return task(
           level,
           `Berechne schriftlich: ${n0(a)} ${plus ? "+" : "−"} ${n0(b)}.`,
-          `Ein Verein hat ${n0(a)} € auf dem Konto. ${plus ? `Durch ein Sommerfest kommen ${n0(b)} € dazu.` : `Für ein neues Vereinsheim gibt er ${n0(b)} € aus.`} Wie viel Geld hat er dann?`,
-          [num(plus ? "Wert der Summe:" : "Wert der Differenz:", value, level === 1 ? "" : "€", 0, { slips: [{ value: plus ? a - b : a + b, hint: "Prüfe die Rechenart noch einmal." }] })],
+          "",
+          [num(plus ? "Wert der Summe:" : "Wert der Differenz:", value, "", 0, { slips: [{ value: plus ? a - b : a + b, hint: "Prüfe die Rechenart noch einmal." }] })],
           plus ? "Stellengenau untereinander, von rechts, Übertrag beachten." : "Stellengenau untereinander, von rechts, wenn nötig entbündeln.",
           plus ? `Probe durch Überschlag: ${n0(roundTo(a, 1000))} + ${n0(roundTo(b, 1000))}.` : `Probe: ${n0(value)} + ${n0(b)} = ${n0(a)}.`,
           `Ergebnis: ${n0(value)}`,
@@ -655,15 +817,29 @@ const multDiv = makeLesson(1, 8, 3, {
     {
       id: "schriftlich-mal",
       make: (rng, level) => {
-        const a = level === 1 ? rng.int(120, 980) : rng.int(1200, 9800);
-        const b = level === 1 ? rng.int(3, 9) : rng.int(12, 89);
+        if (level === 2) {
+          const each = rng.int(1200, 9800), pallets = rng.int(12, 89), sold = rng.int(12, 99) * 100;
+          const all = each * pallets;
+          return task(
+            level,
+            "",
+            `Eine Druckerei liefert ${pallets} Paletten mit je ${n0(each)} Heften. ${n0(sold)} Hefte sind schon verkauft. Wie viele Hefte sind noch da?`,
+            [num("Hefte:", all - sold, "", 0, { slips: [{ value: all, hint: "So viele Hefte wurden geliefert. Ziehe noch die verkauften ab." }] })],
+            "Rechne zuerst aus, wie viele Hefte geliefert wurden. Multipliziere dabei auch mit den Zehnern.",
+            `${n0(each)} · ${pallets} = ${n0(all)}. ${n0(all)} − ${n0(sold)} = ${n0(all - sold)}.`,
+            `Es sind noch ${n0(all - sold)} Hefte da.`,
+            { each, pallets, sold },
+          );
+        }
+        const a = rng.int(120, 980);
+        const b = rng.int(3, 9);
         return task(
           level,
           `Berechne die Aufgabe schriftlich: ${n0(a)} · ${b}.`,
-          `Eine Druckerei liefert ${b} Paletten mit je ${n0(a)} Heften. Wie viele Hefte sind das?`,
-          [num("Wert des Produkts:", a * b, "", 0, { slips: [{ value: a * (b % 10), hint: "Du hast nur mit den Einern gerechnet. Multipliziere auch mit den Zehnern." }] })],
+          "",
+          [num("Wert des Produkts:", a * b, "", 0)],
           "Mit jeder Ziffer einzeln multiplizieren, stellengenau addieren.",
-          `Überschlag: ${n0(roundTo(a, level === 1 ? 100 : 1000))} · ${level === 1 ? b : roundTo(b, 10)}.`,
+          `Überschlag: ${n0(roundTo(a, 100))} · ${b}.`,
           `${n0(a)} · ${b} = ${n0(a * b)}`,
           { a, b },
         );
@@ -763,16 +939,36 @@ const sachaufgaben = makeLesson(1, 9, 3, {
     {
       id: "plausibel",
       make: (rng, level) => {
+        if (level === 2) {
+          // The last digits stay away from 5, so the rounded product is close.
+          const near = () => rng.int(2, 8) * 10 + rng.pick([-3, -2, -1, 1, 2, 3]);
+          const a = near(), b = near(), exact = a * b;
+          const mood = rng.int(0, 2);
+          const claim = [exact, exact * 10, Math.floor(exact / 10)][mood];
+          const rough = roundTo(a, 10) * roundTo(b, 10);
+          return task(
+            level,
+            "",
+            `In einem Bericht steht: „${a} Klassen haben je ${b} Bücher gesammelt, zusammen ${n0(claim)} Bücher.“ Runde beide Zahlen auf Zehner und überschlage. Was hältst du von dem Ergebnis im Bericht?`,
+            [
+              num("Überschlag:", rough, "", 0, { slips: [{ value: exact, hint: "Das ist das genaue Ergebnis. Runde beim Überschlag zuerst beide Zahlen auf Zehner." }] }),
+              pick("Das Ergebnis im Bericht ist …", ["plausibel", "etwa zehnmal zu groß", "etwa zehnmal zu klein"], mood),
+            ],
+            "Runde beide Zahlen auf Zehner und rechne im Kopf. Vergleiche dann, wie viele Stellen die Ergebnisse haben.",
+            `Überschlag: ${roundTo(a, 10)} · ${roundTo(b, 10)} = ${n0(rough)}. Im Bericht steht ${n0(claim)}, genau sind es ${n0(exact)}.`,
+            `Das Ergebnis ist ${["plausibel", "etwa zehnmal zu groß", "etwa zehnmal zu klein"][mood]}.`,
+            { a, b },
+          );
+        }
         const a = rng.int(21, 89), b = rng.int(21, 89);
         const exact = a * b;
         const estimateValue = roundTo(a, 10) * roundTo(b, 10);
-        const wrongBy10 = exact * 10;
         const showRight = rng.int(0, 1) === 0;
-        const claim = showRight ? exact : wrongBy10;
+        const claim = showRight ? exact : exact * 10;
         return task(
           level,
           `Tom rechnet ${a} · ${b} = ${n0(claim)}. Überschlage: ${roundTo(a, 10)} · ${roundTo(b, 10)}. Kann sein Ergebnis stimmen?`,
-          `In einem Bericht steht: „${a} Klassen haben je ${b} Bücher gesammelt, zusammen ${n0(claim)} Bücher.“ Prüfe mit einem Überschlag, ob das plausibel ist.`,
+          "",
           [pick("Ergebnis ist …", ["plausibel", "nicht plausibel"], showRight ? 0 : 1)],
           "Runde beide Zahlen auf Zehner und rechne im Kopf.",
           `Überschlag: ${roundTo(a, 10)} · ${roundTo(b, 10)} = ${n0(estimateValue)}. Genau: ${n0(exact)}.`,
@@ -1105,12 +1301,26 @@ const zehnerpotenzen = makeLesson(1, 13, 3, {
     {
       id: "ausschreiben",
       make: (rng, level) => {
-        const a = rng.int(2, 99), n = level === 1 ? rng.int(2, 5) : rng.int(6, 10);
+        if (level === 2) {
+          const [a, b] = [rng.int(2, 9), rng.int(2, 9)], m = rng.int(4, 7), n = rng.int(2, m - 1);
+          const big = a * 10 ** m, small = b * 10 ** n;
+          return task(
+            level,
+            "",
+            `Berechne ${a} · 10${sup(m)} + ${b} · 10${sup(n)}. Schreibe das Ergebnis ohne Zehnerpotenz.`,
+            [num("Zahl:", big + small, "", 0, { slips: [{ value: (a + b) * 10 ** m, hint: "Die beiden Zehnerpotenzen sind verschieden. Schreibe zuerst beide Zahlen aus." }, { value: a * 10 * m + b * 10 * n, hint: `10${sup(m)} ist nicht 10 · ${m}. Der Exponent zählt die Nullen.` }] })],
+            "Schreibe zuerst beide Zahlen ohne Zehnerpotenz auf. Dann addierst du stellengenau.",
+            `${n0(big)} + ${n0(small)} = ${n0(big + small)}.`,
+            `Das Ergebnis ist ${n0(big + small)}.`,
+            { a, b, m, n },
+          );
+        }
+        const a = rng.int(2, 99), n = rng.int(2, 5);
         const value = a * 10 ** n;
         return task(
           level,
           `Schreibe ohne Zehnerpotenz: ${a} · 10${sup(n)}.`,
-          `Ein Lexikon gibt die Zahl der Sterne einer Galaxie mit ${a} · 10${sup(n)} an. Schreibe die Zahl aus.`,
+          "",
           [num("Zahl:", value, "", 0, { slips: [{ value: a * 10 * n, hint: `10${sup(n)} ist nicht 10 · ${n}. Der Exponent zählt die Nullen.` }] })],
           "Hänge so viele Nullen an, wie der Exponent sagt.",
           `10${sup(n)} hat ${n} Nullen.`,
@@ -1122,13 +1332,29 @@ const zehnerpotenzen = makeLesson(1, 13, 3, {
     {
       id: "exponent-finden",
       make: (rng, level) => {
-        // At most 99 · 10⁷ on level 2: a population that a real country can have.
-        const a = rng.int(2, 9) * (rng.int(0, 1) ? 1 : 11), n = level === 1 ? rng.int(3, 5) : rng.int(5, 7);
+        if (level === 2) {
+          // "350 Millionen": the word hides six zeros, the number in front one or two more.
+          const [word, zeros] = rng.pick([["Tausend", 3], ["Millionen", 6], ["Milliarden", 9]] as const);
+          const more = rng.int(1, 2);
+          const a = more === 2 ? rng.int(2, 9) : rng.int(1, 9) * 10 + rng.int(1, 9);
+          const front = a * 10 ** more;
+          return task(
+            level,
+            "",
+            `Ein Computer hat ${front} ${word} Zeichen gespeichert. Schreibe die Zahl als ${keep(`${a} · 10 hoch …`)} Welcher Exponent gehört dorthin?`,
+            [num("Exponent:", zeros + more, "", 0, { slips: [{ value: zeros, hint: `Das sind nur die Nullen von „${word}“. Denk auch an ${more === 1 ? "die Null" : "die beiden Nullen"} in ${front}.` }] })],
+            "Schreibe die Zahl zuerst ganz in Ziffern. Zähle dann die Nullen am Ende.",
+            `${front} ${word} = ${n0(front * 10 ** zeros)}. Hinter ${a} stehen ${zeros + more} Nullen.`,
+            `Der Exponent ist ${zeros + more}.`,
+            { a, exponent: zeros + more },
+          );
+        }
+        const a = rng.int(2, 9) * (rng.int(0, 1) ? 1 : 11), n = rng.int(3, 5);
         const value = a * 10 ** n;
         return task(
           level,
           `Ergänze den Exponenten: ${n0(value)} = ${a} · 10 hoch …`,
-          `Ein Land hat ${n0(value)} Einwohner. Schreibe die Zahl als ${a} · 10 hoch … Welcher Exponent gehört dorthin?`,
+          "",
           [num("Exponent:", n, "", 0, { slips: [{ value: String(value).length, hint: "Du hast alle Stellen gezählt. Zähle nur die Nullen am Ende." }] })],
           "Zähle die Nullen am Ende der Zahl.",
           `Hinter ${a} stehen ${n} Nullen.`,
@@ -1175,18 +1401,32 @@ const wachstum = makeLesson(1, 14, 3, {
     {
       id: "anzahl-nach-schritten",
       make: (rng, level) => {
-        const f = level === 1 ? 2 : rng.pick([2, 3]);
-        const n = level === 1 ? rng.int(3, 8) : rng.int(5, 9);
-        const value = f ** n;
+        if (level === 2) {
+          const [f, n] = rng.pick([[2, 3], [2, 4], [2, 5], [3, 3], [3, 4], [4, 3], [4, 4], [5, 3]] as const);
+          const rounds = Array.from({ length: n + 1 }, (_, i) => f ** i);
+          const all = rounds.reduce((sum, count) => sum + count, 0);
+          return task(
+            level,
+            "",
+            `Anton schickt eine Nachricht an ${f} Personen. In der nächsten Runde schickt jede davon sie an ${f} neue Personen, und so geht es weiter. Wie viele Personen kennen die Nachricht nach ${n} Runden, Anton mitgezählt?`,
+            [num("Personen:", all, "", 0, { slips: [{ value: f ** n, hint: `So viele kommen in Runde ${n} neu dazu. Zähle auch die Personen aus den Runden davor.` }, { value: all - 1, hint: "Anton kennt die Nachricht auch." }] })],
+            "Schreibe für jede Runde auf, wie viele Personen neu dazukommen. Dann addierst du alles.",
+            `${rounds.join(" + ")} = ${all}.`,
+            `Nach ${n} Runden kennen ${all} Personen die Nachricht.`,
+            { f, n },
+          );
+        }
+        const n = rng.int(3, 8);
+        const value = 2 ** n;
         return task(
           level,
           `Eine Zelle teilt sich in jedem Schritt in zwei. Wie viele Zellen gibt es nach ${n} Schritten?`,
-          `Eine Nachricht wird in jeder Runde von jeder Person an ${f} neue Personen geschickt. Die erste Runde beginnt mit einer Person. Wie viele Personen werden in Runde ${n} erreicht?`,
-          [num("Anzahl:", value, "", 0, { slips: [{ value: f * n, hint: `Das wäre ${f} · ${n}. Hier wird in jedem Schritt vervielfacht, nicht dazugezählt.` }] })],
+          "",
+          [num("Anzahl:", value, "", 0, { slips: [{ value: 2 * n, hint: `Das wäre 2 · ${n}. Hier wird in jedem Schritt vervielfacht, nicht dazugezählt.` }] })],
           "Anzahl = Faktor hoch Schrittzahl",
-          `${f}${sup(n)} = ${n0(value)}.`,
+          `2${sup(n)} = ${n0(value)}.`,
           `Es sind ${n0(value)}.`,
-          { f, n },
+          { f: 2, n },
         );
       },
     },
@@ -1247,20 +1487,37 @@ const teilbarkeit = makeLesson(1, 15, 3, {
     {
       id: "regel-anwenden",
       make: (rng, level) => {
+        const why = (d: number, n: number) => d === 3 || d === 9 ? `Die Quersumme ist ${digitSum(n)}.` : d === 4 ? `Die letzten beiden Ziffern bilden ${n % 100}.` : `Die letzte Ziffer ist ${n % 10}.`;
+        if (level === 2) {
+          const [one, two] = rng.pick([[2, 3], [3, 4], [3, 5], [4, 5], [2, 9], [3, 10], [5, 9]] as const);
+          const both = one * two;
+          // Start in the lower half between two solutions, so the next number is never the answer.
+          const more = rng.int(Math.ceil(100 / both), Math.floor(900 / both)) * both + rng.int(0, Math.floor(both / 2) - 1);
+          const marbles = more - (more % both) + both;
+          const next = (d: number) => more - (more % d) + d;
+          return task(
+            level,
+            "",
+            `In einer Kiste sind mehr als ${more} Murmeln. ${one} Kinder können sie ohne Rest teilen, ${two} Kinder auch. Wie viele Murmeln sind es mindestens?`,
+            [num("Murmeln:", marbles, "", 0, { slips: [{ value: next(one), hint: `Durch ${one} ist die Zahl teilbar. Prüfe auch ${two}.` }, { value: next(two), hint: `Durch ${two} ist die Zahl teilbar. Prüfe auch ${one}.` }] })],
+            `Gehe von ${more} aus nach oben. Prüfe die Zahlen mit den Regeln für ${one} und für ${two}.`,
+            `${marbles} passt zu beiden Regeln. Teilbar durch ${one}: ${why(one, marbles)} Teilbar durch ${two}: ${why(two, marbles)}`,
+            `Es sind mindestens ${marbles} Murmeln.`,
+            { more, both },
+          );
+        }
         const d = rng.pick([2, 3, 4, 5, 9, 10]);
         const yes = rng.int(0, 1) === 0;
-        const range = level === 1 ? 100 : 10000;
-        let n = rng.int(range / 10, range) * 1;
+        let n = rng.int(10, 100);
         n = yes ? n - (n % d) + d : n - (n % d) + d + 1;
         const divisible = n % d === 0;
-        const why = d === 3 || d === 9 ? `Die Quersumme ist ${digitSum(n)}.` : d === 4 ? `Die letzten beiden Ziffern bilden ${n % 100}.` : `Die letzte Ziffer ist ${n % 10}.`;
         return task(
           level,
           `Ist ${n0(n)} durch ${d} teilbar? Nutze die Regel, ohne schriftlich zu teilen.`,
-          `${n0(n)} Bonbons sollen ohne Rest auf ${d} Gruppen verteilt werden. Geht das? Prüfe mit einer Teilbarkeitsregel.`,
+          "",
           [pick("Antwort:", ["ja", "nein"], divisible ? 0 : 1)],
           d === 3 || d === 9 ? "Quersumme bilden" : d === 4 ? "Letzte zwei Ziffern prüfen" : "Letzte Ziffer prüfen",
-          why,
+          why(d, n),
           divisible ? `Ja, ${n0(n)} ist durch ${d} teilbar.` : `Nein, ${n0(n)} ist nicht durch ${d} teilbar.`,
           { n, d },
         );
@@ -1269,12 +1526,26 @@ const teilbarkeit = makeLesson(1, 15, 3, {
     {
       id: "teilermenge",
       make: (rng, level) => {
-        const n = rng.pick(level === 1 ? [12, 15, 16, 18, 20, 24, 28, 30] : [36, 40, 42, 48, 56, 60, 72, 90]);
+        if (level === 2) {
+          const n = rng.pick([24, 30, 32, 40, 42, 48, 54, 56, 60, 72, 80, 84, 90, 96]);
+          const pairs = divisors(n).filter((d) => d * d < n);
+          return task(
+            level,
+            "",
+            `Aus ${n} gleichen quadratischen Platten legst du ein volles Rechteck. Wie viele verschiedene Rechtecke sind möglich? 2 mal ${n / 2} und ${n / 2} mal 2 ist dasselbe Rechteck.`,
+            [num("Rechtecke:", pairs.length, "", 0, { slips: [{ value: 2 * pairs.length, hint: "Du hast jedes Rechteck doppelt gezählt." }, { value: pairs.length - 1, hint: `Auch eine einzige lange Reihe aus ${n} Platten ist ein Rechteck.` }] })],
+            `Jedes Rechteck gehört zu einem Paar von Teilern. Beginne mit 1 mal ${n}.`,
+            `Die Paare sind ${pairs.map((d) => `${d} · ${n / d}`).join(", ")}.`,
+            `Es gibt ${pairs.length} verschiedene Rechtecke.`,
+            { n },
+          );
+        }
+        const n = rng.pick([12, 15, 16, 18, 20, 24, 28, 30]);
         const list = divisors(n);
         return task(
           level,
           `Bestimme die Anzahl aller Teiler von ${n}. Die Teilermenge beginnt mit 1 und endet mit ${n}.`,
-          `${n} Kinder sollen sich in gleich große Gruppen aufteilen. Wie viele verschiedene Gruppengrößen gibt es, wenn auch 1 Kind und alle ${n} Kinder als Gruppe zählen?`,
+          "",
           [num("Anzahl der Teiler:", list.length, "", 0, { slips: [{ value: list.length - 2, hint: "Die 1 und die Zahl selbst sind auch Teiler." }] })],
           "Suche Teiler paarweise: 1 und die Zahl, 2 und die Hälfte, …",
           `T${[...String(n)].map((d) => "₀₁₂₃₄₅₆₇₈₉"[Number(d)]).join("")} = { ${list.join("; ")} }.`,
@@ -1323,15 +1594,32 @@ const primfaktoren = makeLesson(1, 16, 3, {
     {
       id: "prim-erkennen",
       make: (rng, level) => {
-        const primes = level === 1 ? [7, 11, 13, 17, 19, 23, 29] : [31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97];
-        const fakes = level === 1 ? [9, 15, 21, 25, 27] : [39, 49, 51, 57, 63, 69, 77, 81, 87, 91, 93];
+        if (level === 2) {
+          const from = rng.int(1, 7) * 10, to = from + 20;
+          const inside = Array.from({ length: 19 }, (_, i) => from + 1 + i);
+          const primes = inside.filter(isPrime);
+          // 21, 49, 51, 77 and the like look prime at first sight.
+          const fake = inside.find((n) => !isPrime(n) && n % 2 > 0 && n % 5 > 0) ?? 0;
+          return task(
+            level,
+            "",
+            `Wie viele Primzahlen liegen zwischen ${from} und ${to}?`,
+            [num("Anzahl:", primes.length, "", 0, { slips: [{ value: primes.length + 1, hint: `Eine Zahl zu viel. ${fake} zum Beispiel ist keine Primzahl: ${divisors(fake)[1]} · ${fake / divisors(fake)[1]} = ${fake}.` }] })],
+            "Streiche alle Zahlen, die durch 2, 3, 5 oder 7 teilbar sind. Was übrig bleibt, ist hier eine Primzahl.",
+            `Übrig bleiben ${primes.slice(0, -1).join(", ")} und ${primes[primes.length - 1]}.`,
+            `Es sind ${primes.length} Primzahlen.`,
+            { from },
+          );
+        }
+        const primes = [7, 11, 13, 17, 19, 23, 29];
+        const fakes = [9, 15, 21, 25, 27];
         const yes = rng.int(0, 1) === 0;
         const n = rng.pick(yes ? primes : fakes);
         const teiler = divisors(n);
         return task(
           level,
           `Ist die Zahl ${n} eine Primzahl? Prüfe ihre Teiler.`,
-          `Tim behauptet: „${n} kann man nur durch 1 und durch sich selbst teilen.“ Hat er recht?`,
+          "",
           [pick("Antwort:", ["ja", "nein"], yes ? 0 : 1)],
           "Prüfe die Teiler 2, 3, 5 und 7.",
           yes ? `${n} hat nur die Teiler 1 und ${n}.` : `${n} hat auch den Teiler ${teiler[1]}: ${teiler[1]} · ${n / teiler[1]} = ${n}.`,
@@ -1343,7 +1631,27 @@ const primfaktoren = makeLesson(1, 16, 3, {
     {
       id: "zerlegen",
       make: (rng, level) => {
-        const n = rng.pick(level === 1 ? [12, 18, 20, 28, 30, 42, 45, 50] : [72, 84, 90, 96, 108, 120, 126, 150, 168, 180]);
+        if (level === 2) {
+          const threes = rng.int(0, 2), twos = rng.int(threes ? 1 : 2, 3), p = rng.pick([5, 7, 11]);
+          const n = 2 ** twos * 3 ** threes * p;
+          const divisor = rng.pick([2 * p, 3 * p, 4 * p, 6 * p].filter((d) => d < n && n % d === 0));
+          // One 2 and one 3 too many: neither of them fits into the factors.
+          const misread = (twos === 3 ? 6 : 2 ** twos) * (threes === 2 ? 6 : 3 ** threes) * p;
+          return task(
+            level,
+            "",
+            `Eine Zahl hat die Primfaktorzerlegung ${factorText(n)}. Wie heißt sie? Und durch welche der drei Zahlen ist sie teilbar? Lies es an den Primfaktoren ab.`,
+            [
+              num("Zahl:", n, "", 0, { slips: [{ value: misread, hint: `Eine Potenz ist kein Malnehmen mit dem Exponenten: ${twos === 3 ? "2³ = 2 · 2 · 2" : "3² = 3 · 3"}.` }] }),
+              pick("Teilbar durch:", [n0(divisor), n0(2 ** (twos + 1)), n0(3 ** (threes + 1))], 0),
+            ],
+            "Rechne zuerst die Potenzen aus. Ein Teiler enthält nur Primfaktoren, die auch in der Zerlegung stehen, und keinen davon öfter.",
+            `${primeFactors(n).join(" · ")} = ${n0(n)}. ${divisor} = ${factorText(divisor)}, und diese Faktoren stehen alle in der Zerlegung.`,
+            `Die Zahl heißt ${n0(n)}. Sie ist durch ${divisor} teilbar.`,
+            { n, divisor },
+          );
+        }
+        const n = rng.pick([12, 18, 20, 28, 30, 42, 45, 50]);
         const right = factorText(n);
         const largest = Math.max(...primeFactors(n));
         const wrongA = right.replace(/²|³|⁴|⁵/, "");
@@ -1352,7 +1660,7 @@ const primfaktoren = makeLesson(1, 16, 3, {
         return task(
           level,
           `Welche Schreibweise ist die Primfaktorzerlegung von ${n}? Wie heißt der größte Primfaktor?`,
-          `Für die Rechnung mit ${n} brauchst du die Primfaktoren. Wähle die Zerlegung und gib den größten Primfaktor an.`,
+          "",
           [
             pick("Zerlegung:", [right, wrongA === right ? `${right} · 2` : wrongA, wrongB], 0),
             num("Größter Primfaktor:", largest, "", 0),
@@ -1473,17 +1781,31 @@ const kombinatorik = makeLesson(1, 18, 4, {
     {
       id: "zaehlprinzip",
       make: (rng, level) => {
-        const a = rng.int(2, 6), b = rng.int(2, 5), d = rng.int(2, 4);
-        const value = level === 1 ? a * b : a * b * d;
+        if (level === 2) {
+          const shirts = rng.int(3, 6), pants = rng.int(2, 5), shoes = rng.int(2, 4);
+          const all = shirts * pants * shoes, value = all - shoes;
+          return task(
+            level,
+            "",
+            `Nora hat ${shirts} T-Shirts, ${pants} Hosen und ${shoes} Paar Schuhe. Nur ihr gestreiftes T-Shirt zieht sie nie zur karierten Hose an. Wie viele verschiedene Outfits aus T-Shirt, Hose und Schuhen bleiben?`,
+            [num("Outfits:", value, "", 0, { slips: [{ value: all, hint: "So viele wären es, wenn alles zusammenpasst. Ziehe die Outfits ab, die Nora nicht will." }, { value: all - 1, hint: `Zum gestreiften T-Shirt und zur karierten Hose gehören ${shoes} Paar Schuhe, also mehr als ein Outfit.` }] })],
+            "Zähle zuerst alle Outfits. Überlege dann, wie viele davon das gestreifte T-Shirt und die karierte Hose haben.",
+            `Alle: ${shirts} · ${pants} · ${shoes} = ${all}. Nicht erlaubt: ${shoes}, für jedes Paar Schuhe eines. ${all} − ${shoes} = ${value}.`,
+            `Es bleiben ${value} Outfits.`,
+            { shirts, pants, shoes },
+          );
+        }
+        const a = rng.int(2, 6), b = rng.int(2, 5);
+        const value = a * b;
         return task(
           level,
           `Es gibt ${a} Brötchen und ${b} Beläge. Wie viele verschiedene belegte Brötchen mit einem Belag gibt es?`,
-          `Ein Menü besteht aus einer von ${a} Vorspeisen, einem von ${b} Hauptgerichten und einem von ${d} Nachtischen. Wie viele verschiedene Menüs gibt es?`,
-          [num("Möglichkeiten:", value, "", 0, { slips: [{ value: level === 1 ? a + b : a + b + d, hint: "Du hast addiert. Zu jeder Wahl gehören alle Möglichkeiten der nächsten Stufe, also wird multipliziert." }] })],
+          "",
+          [num("Möglichkeiten:", value, "", 0, { slips: [{ value: a + b, hint: "Du hast addiert. Zu jeder Wahl gehören alle Möglichkeiten der nächsten Stufe, also wird multipliziert." }] })],
           "Zählprinzip: Anzahlen multiplizieren",
-          level === 1 ? `${a} · ${b} = ${value}.` : `${a} · ${b} · ${d} = ${value}.`,
+          `${a} · ${b} = ${value}.`,
           `Es gibt ${value} Möglichkeiten.`,
-          { a, b, d },
+          { a, b },
         );
       },
     },
