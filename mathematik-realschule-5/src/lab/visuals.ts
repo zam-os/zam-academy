@@ -1,18 +1,23 @@
+// The drawing that belongs to each kind of lab.
 import type { LabKind } from "../model/types";
-import { DATEN_VIEWS } from "./views-daten";
-import { FLAECHEN_VIEWS } from "./views-flaechen";
-import { GANZ_VIEWS } from "./views-ganz";
-import { GEOMETRIE_VIEWS } from "./views-geometrie";
-import { GROESSEN_VIEWS } from "./views-groessen";
-import { NATUERLICH_VIEWS } from "./views-natuerlich";
-import type { LabView } from "./svg";
+import { VIEWS_1 } from "../studio/scenes/s1";
+import { VIEWS_1B } from "../studio/scenes/s1b";
+import { VIEWS_2 } from "../studio/scenes/s2";
+import { VIEWS_3 } from "../studio/scenes/s3";
+import { VIEWS_3B } from "../studio/scenes/s3b";
+import { VIEWS_4 } from "../studio/scenes/s4";
+import { VIEWS_5 } from "../studio/scenes/s5";
+import { VIEWS_6 } from "../studio/scenes/s6";
+import type { LabView } from "./view";
 
 const VIEWS: Record<LabKind, LabView> = {
-  ...NATUERLICH_VIEWS,
-  ...GANZ_VIEWS,
-  ...GEOMETRIE_VIEWS,
-  ...GROESSEN_VIEWS,
-  ...FLAECHEN_VIEWS,
-  ...DATEN_VIEWS,
+  ...VIEWS_1,
+  ...VIEWS_1B,
+  ...VIEWS_2,
+  ...VIEWS_3,
+  ...VIEWS_3B,
+  ...VIEWS_4,
+  ...VIEWS_5,
+  ...VIEWS_6,
 };
 export const labView = (kind: LabKind): LabView => VIEWS[kind];

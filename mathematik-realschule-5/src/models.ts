@@ -265,7 +265,7 @@ export const NET_PATTERNS: NetPattern[] = [
   { name: "Kreuz", cells: [[1, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2]] },
   { name: "Treppe", cells: [[0, 0], [1, 0], [1, 1], [2, 1], [2, 2], [3, 2]] },
   { name: "Streifen mit zwei Laschen", cells: [[0, 0], [0, 1], [1, 1], [2, 1], [3, 1], [3, 2]] },
-  { name: "Zwei Dreierreihen", cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]] },
+  { name: "Block aus 2 mal 3", cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]] },
   { name: "Langer Streifen", cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0]] },
   { name: "Viererblock mit Schwanz", cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [0, 3]] },
 ];

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { intTermSteps } from "../src/lab/views-ganz";
+import { intTermSteps } from "../src/lab/data";
 import {
   angleKind,
   angleName,

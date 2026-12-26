@@ -38,6 +38,8 @@ export interface RangeParam extends ParamBase {
   value: number;
   /** Decimals shown next to the slider. */
   digits?: number;
+  /** Names of the steps, e.g. the units of a ladder; they become buttons. */
+  names?: (values: LabValues) => string[];
 }
 
 export interface ChoiceParam extends ParamBase {
@@ -106,7 +108,7 @@ export interface NumberField {
   unit: string;
   /** Decimals the solution is shown with. */
   digits: number;
-  /** Relative tolerance; default 1 %. */
+  /** Optional relative tolerance; otherwise only the requested rounding is accepted. */
   tolerance?: number;
   /** Absolute tolerance in the answer's unit, when rounding conventions differ. */
   absTolerance?: number;

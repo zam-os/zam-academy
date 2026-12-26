@@ -11,7 +11,7 @@ import {
   rung,
   SCALES,
   toMetres,
-} from "../lab/views-groessen";
+} from "../lab/data";
 import { convert, LENGTH, MASS, TIME, VOLUME } from "../models";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
@@ -77,18 +77,19 @@ const masszahl = L(1, {
           ["die Füllmenge einer Badewanne", "l", ["ml", "hl"]],
         ] as const;
         const [text, unit, others] = rng.pick(items);
-        const amounts = rng.pick([
+        const tall = rng.int(0, 2);
+        const amounts = ([
           ["Ein Kind ist etwa 1,4 m groß. Wie viele Zentimeter sind das?", 140, "cm"],
           ["Eine Tür ist etwa 2 m hoch. Wie viele Zentimeter sind das?", 200, "cm"],
           ["Ein Liter Wasser wiegt etwa 1 kg. Wie viele Gramm wiegen 3 Liter?", 3000, "g"],
-        ] as const);
+        ] as const)[tall];
         return task(
           level,
           `Welche Einheit passt am besten für ${text}?`,
           amounts[0],
           level === 1 ? [pick("Einheit:", [unit, ...others], 0)] : [num("Maßzahl:", amounts[1], amounts[2], 0)],
-          "Stelle dir die Sache vor: Die Maßzahl soll weder winzig noch riesig sein.",
-          level === 1 ? `Für ${text} ist ${unit} handlich.` : "Rechne über die Vergleichsgröße um.",
+          level === 1 ? "Stelle dir die Sache vor: Die Maßzahl soll weder winzig noch riesig sein." : "1 m = 100 cm, 1 kg = 1.000 g",
+          level === 1 ? `Für ${text} ist ${unit} handlich.` : ["1,4 m = 1 m 40 cm.", "2 · 100 cm.", "3 kg = 3 · 1.000 g."][tall],
           level === 1 ? `Am besten passt ${unit}.` : `${n0(amounts[1])} ${amounts[2]}`,
           {},
         );
@@ -142,7 +143,7 @@ const laengeMasse = L(2, {
     "ladder-length-mass",
     "Einheitenleiter",
     "Wähle Länge oder Masse, Maßzahl und zwei Einheiten. Die Leiter zeigt die Umrechnungszahlen.",
-    [c("kind", "Größe", ["Länge", "Masse"]), r("amount", "Maßzahl", 1, 5000, 2), r("from", "Von Einheit Nummer", 0, 4, 1), r("to", "Nach Einheit Nummer", 0, 4, 0)],
+    [c("kind", "Größe", ["Länge", "Masse"]), r("amount", "Maßzahl", 1, 5000, 2), { ...r("from", "Von", 0, 4, 1), names: (v) => LADDERS_LM[v.kind].units }, { ...r("to", "Nach", 0, 4, 0), names: (v) => LADDERS_LM[v.kind].units }],
     [
       o("von", "Von", (v) => LADDERS_LM[v.kind].units[rung(LADDERS_LM[v.kind], v.from)]),
       o("nach", "Nach", (v) => LADDERS_LM[v.kind].units[rung(LADDERS_LM[v.kind], v.to)]),
@@ -170,7 +171,7 @@ const laengeMasse = L(2, {
           `Ein Datenblatt nennt ${amount} ${ladder.units[from]}. Das Programm braucht die Angabe in ${ladder.units[to]}. Welche Zahl gibst du ein?`,
           [num("Ergebnis:", value, ladder.units[to], 0, { slips: [{ value: convert(ladder, amount, to, from), hint: "Zur kleineren Einheit wird die Maßzahl größer." }] })],
           "Zur kleineren Einheit: multiplizieren.",
-          `Multipliziere ${amount} mit den Umrechnungszahlen von ${ladder.units[from]} bis ${ladder.units[to]}.`,
+          `${[amount, ...ladder.factors.slice(to, from).reverse().map((f) => n0(f))].join(" · ")} = ${n0(value)}.`,
           `${amount} ${ladder.units[from]} = ${n0(value)} ${ladder.units[to]}`,
           { amount },
         );
@@ -231,7 +232,7 @@ const geldZeit = L(3, {
     "ladder-money-time",
     "Noch mehr Leitern",
     "Wähle Geld, Zeit oder Hohlmaß. Achte auf die Umrechnungszahlen bei der Zeit.",
-    [c("kind", "Größe", ["Geld", "Zeit", "Hohlmaß"]), r("amount", "Maßzahl", 1, 5000, 3), r("from", "Von Einheit Nummer", 0, 3, 0), r("to", "Nach Einheit Nummer", 0, 3, 1)],
+    [c("kind", "Größe", ["Geld", "Zeit", "Hohlmaß"]), r("amount", "Maßzahl", 1, 5000, 3), { ...r("from", "Von", 0, 3, 0), names: (v) => LADDERS_GZH[v.kind].units }, { ...r("to", "Nach", 0, 3, 1), names: (v) => LADDERS_GZH[v.kind].units }],
     [
       o("von", "Von", (v) => LADDERS_GZH[v.kind].units[rung(LADDERS_GZH[v.kind], v.from)]),
       o("nach", "Nach", (v) => LADDERS_GZH[v.kind].units[rung(LADDERS_GZH[v.kind], v.to)]),
@@ -293,7 +294,7 @@ const geldZeit = L(3, {
           `Ein Kanister enthält ${liters} l Saft. Der Saft wird in Flaschen mit je ${bottle} ml gefüllt. Wie viele volle Flaschen entstehen?`,
           [num("Flaschen:", whole, "", 0, { slips: [{ value: Math.floor(liters / bottle), hint: "Rechne erst die Liter in Milliliter um." }] })],
           "Erst in ml umrechnen, dann teilen.",
-          `${liters} l = ${n0(liters * 1000)} ml. ${n0(liters * 1000)} : ${bottle} = ${count}${count !== whole ? ", davon zählen nur die vollen Flaschen" : ""}.`,
+          `${liters} l = ${n0(liters * 1000)} ml. ${n0(liters * 1000)} : ${bottle} = ${whole}${count === whole ? "" : ` Rest ${(liters * 1000) % bottle}. Nur die vollen Flaschen zählen`}.`,
           `${whole} volle Flaschen`,
           { liters, bottle },
         );
@@ -377,14 +378,15 @@ const schreibweisen = L(4, {
           ["¾ km", 750, "m"],
         ] as const;
         const [text, value, unit] = rng.pick(items);
+        const base = unit === "min" ? 60 : 1000;
         const count = rng.int(2, 5);
         return task(
           level,
-          `Wie viel sind ${text} umgerechnet in ${unit}?`,
+          `Wandle um: Wie viele ${unit} sind genau ${text}?`,
           `Du brauchst ${count}-mal ${text}. Wie viel ist das zusammen in ${unit}?`,
           [num("Ergebnis:", level === 1 ? value : count * value, unit, 0)],
           "½ ist die Hälfte, ¼ ist ein Viertel, ¾ sind drei Viertel.",
-          level === 1 ? `Bestimme den Anteil von einem Ganzen in ${unit}.` : `${count} · ${value} ${unit}.`,
+          level === 1 ? `1 ${text.slice(2)} = ${n0(base)} ${unit}. ${n0(base)} : ${text[0] === "½" ? 2 : 4}${text[0] === "¾" ? " · 3" : ""} = ${value}.` : `${text} = ${value} ${unit}, dann ${count} · ${value} ${unit}.`,
           `${n0(level === 1 ? value : count * value)} ${unit}`,
           { count },
         );
@@ -553,16 +555,17 @@ const dreisatz = L(6, {
       id: "preis",
       make: (rng, level) => {
         const n = rng.int(2, 9), unit = level === 1 ? rng.int(2, 9) : rng.int(5, 25) * 10;
-        const t = rng.int(2, 15);
+        const wanted = rng.int(2, 15);
+        const t = wanted === n ? n + 1 : wanted;
         const total = n * unit;
         const money = level === 1 ? "€" : "ct";
         return task(
           level,
           `${n} Bücher kosten ${total} €. Was kosten ${t} Bücher?`,
-          `${n} Bleistifte kosten ${total} ct. Was kosten ${t} Bleistifte? Gib das Ergebnis in Cent an.`,
+          `${n} Bleistifte kosten ${n0(total)} ct. Was kosten ${t} Bleistifte? Gib das Ergebnis in Cent an.`,
           [num("Preis:", t * unit, money, 0, { slips: [{ value: total * t, hint: `Du hast vergessen, zuerst durch ${n} zu teilen.` }] })],
           `Zuerst durch ${n}, dann mal ${t}`,
-          `1 Stück: ${total} : ${n} = ${unit}. ${t} Stück: ${t} · ${unit} = ${t * unit}.`,
+          `1 Stück: ${n0(total)} : ${n} = ${unit}. ${t} Stück: ${t} · ${unit} = ${n0(t * unit)}.`,
           `${t} Stück kosten ${n0(t * unit)} ${money}.`,
           { n, unit, t },
         );
@@ -571,7 +574,8 @@ const dreisatz = L(6, {
     {
       id: "strecke",
       make: (rng, level) => {
-        const h = rng.int(2, 6), perHour = rng.int(2, 9) * 10, t = rng.int(2, 9);
+        const h = rng.int(2, 6), perHour = rng.int(2, 9) * 10, wanted = rng.int(2, 9);
+        const t = wanted === h ? h + 1 : wanted;
         if (level === 1)
           return task(
             level,
@@ -583,6 +587,19 @@ const dreisatz = L(6, {
             `${t * perHour} km`,
             { h, perHour, t },
           );
+        if (rng.int(0, 2) === 0) {
+          const age = rng.int(4, 6), size = 80 + 6 * age;
+          return task(
+            level,
+            "",
+            `Mit ${age} Jahren ist Jonas ${size} cm groß. Kannst du mit dem Dreisatz ausrechnen, wie groß er mit ${2 * age} Jahren ist? Wie groß wäre das Doppelte?`,
+            [pick("Dreisatz passt:", ["ja, doppeltes Alter heißt doppelte Größe", "nein, Kinder wachsen nicht gleichmäßig weiter"], 1), num("Das Doppelte:", 2 * size, "cm", 0)],
+            "Der Dreisatz passt nur, wenn zum Doppelten immer das Doppelte gehört.",
+            `2 · ${size} cm = ${2 * size} cm: So groß ist kein Kind mit ${2 * age} Jahren.`,
+            `Nein, der Dreisatz passt nicht. Das Doppelte wäre ${2 * size} cm.`,
+            { age, size },
+          );
+        }
         const pages = rng.int(3, 8), minutes = rng.int(2, 6), target = rng.int(10, 40);
         return task(
           level,
@@ -626,7 +643,7 @@ const sachaufgaben = L(7, {
       o("rest", "Übrig", (v) => Math.ceil((v.k * v.s) / PACK_SIZES[v.pack]) * PACK_SIZES[v.pack] - v.k * v.s),
     ],
     [
-      { id: "aufgehen", text: "Finde eine Einstellung mit Achterpackungen, bei der nichts übrig bleibt und über 20 Brötchen gebraucht werden.", check: (v) => v.pack === 1 && v.k * v.s > 20 && (v.k * v.s) % 8 === 0 },
+      { id: "aufgehen", text: "Achterpackungen, mehr als 20 Brötchen: Es soll nichts übrig bleiben.", check: (v) => v.pack === 1 && v.k * v.s > 20 && (v.k * v.s) % 8 === 0 },
       { id: "fuenf", text: "Stelle das Beispiel ein: 25 Kinder, 2 Brötchen, Zehnerpackung.", check: (v) => v.k === 25 && v.s === 2 && v.pack === 2 },
       { id: "rest", text: "Erreiche, dass mit Zehnerpackungen genau 7 Brötchen übrig bleiben.", check: (v) => v.pack === 2 && (10 - ((v.k * v.s) % 10)) % 10 === 7 },
     ],
@@ -645,7 +662,7 @@ const sachaufgaben = L(7, {
           `Für einen Wandertag bekommen ${kids} Kinder je ${each} Müsliriegel. Eine Packung mit ${size} Riegeln kostet ${price} €. Wie viel kostet der Einkauf?`,
           [num(level === 1 ? "Packungen:" : "Kosten:", level === 1 ? packs : packs * price, level === 1 ? "" : "€", 0, { slips: need % size ? [{ value: level === 1 ? Math.floor(need / size) : Math.floor(need / size) * price, hint: "Dann reichen die Riegel nicht. Hier musst du aufrunden." }] : [] })],
           "Bedarf : Packungsgröße, dann aufrunden",
-          `${kids} · ${each} = ${need}. ${need} : ${size} ergibt ${packs} Packungen${level === 2 ? `. ${packs} · ${price} € = ${packs * price} €` : ""}.`,
+          `${kids} · ${each} = ${need}. ${need} : ${size} = ${Math.floor(need / size)}${need % size ? ` Rest ${need % size}, also ${packs} Packungen` : ""}${level === 2 ? `. ${packs} · ${price} € = ${packs * price} €` : ""}.`,
           level === 1 ? `${packs} Packungen` : `${packs * price} €`,
           { kids, each, size },
         );
