@@ -9,12 +9,13 @@ import {
   roundTo,
   sup,
   termKind,
+  termKindPhrase,
   termSolve,
   termText,
   termValue,
   type TermNode,
 } from "../models";
-import { MIXED_TERMS } from "../lab/views-gym";
+import { MIXED_TERMS } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,
@@ -87,7 +88,7 @@ const multiplizieren = L1(1, {
           `Eine Druckerei druckt ${n0(rows)} Bücher mit je ${n0(seats)} Seiten. Wie viele Seiten sind das zusammen?`,
           [num("Seiten:", rows * seats, "", 0)],
           "Beide Faktoren sind dreistellig. Ein Überschlag zeigt die Größenordnung.",
-          `Überschlag: ${n0(roundTo(rows, 100))} · ${n0(roundTo(seats, 100))} = ${n0(roundTo(rows, 100) * roundTo(seats, 100))}.`,
+          `${n0(rows)} · ${n0(Math.floor(seats / 100) * 100)} = ${n0(rows * Math.floor(seats / 100) * 100)} und ${n0(rows)} · ${n0(seats % 100)} = ${n0(rows * (seats % 100))}. Überschlag: ${n0(roundTo(rows, 100))} · ${n0(roundTo(seats, 100))} = ${n0(roundTo(rows, 100) * roundTo(seats, 100))}.`,
           `Es sind ${n0(rows * seats)} Seiten.`,
           { rows, seats },
         );
@@ -380,7 +381,7 @@ const primfaktoren = L1(4, {
             "",
             [pick("Zerlegung:", [right, wrong2, wrong1 === right ? "kein Produkt" : wrong1], 0)],
             "Alle Faktoren müssen Primzahlen sein, und das Produkt muss die Zahl ergeben.",
-            `Teile der Reihe nach durch die kleinsten Primzahlen.`,
+            `Teile der Reihe nach durch die kleinsten Primzahlen: ${n} = ${factors.join(" · ")}.`,
             `${n} = ${right}`,
             { n },
           );
@@ -1155,6 +1156,14 @@ const gleichungenMul = L1(11, {
   ],
 });
 
+/** What happens last in a term of this kind. */
+const LAST_STEP: Record<string, string> = {
+  Summe: "wird addiert",
+  Differenz: "wird subtrahiert",
+  Produkt: "wird multipliziert",
+  Quotient: "wird dividiert",
+  Potenz: "wird potenziert",
+};
 const gliedern = L2(12, {
   id: "te-1-gliedern",
   title: "3.12 Terme gliedern",
@@ -1208,8 +1217,8 @@ const gliedern = L2(12, {
             "",
             [pick("Art des Terms:", kinds, kinds.indexOf(kind))],
             "Suche die Rechnung, die zuletzt kommt.",
-            "Die letzte Rechnung bestimmt den Namen des Terms.",
-            `Der Term ist: ${kind}.`,
+            `Zuletzt ${LAST_STEP[kind]}.`,
+            `Der Term ist ${termKindPhrase(term)}.`,
             { a, b, d },
           );
         const value = a * b + d;
@@ -1325,7 +1334,7 @@ const punktVorStrich = L2(13, {
             { value: (start + b) * (won - lost) - e * e, hint: "Du hast von links nach rechts gerechnet. Punkt kommt vor Strich." },
             { value: start + b * (won - lost) - 2 * e, hint: `${e}² bedeutet ${e} · ${e}, nicht 2 · ${e}.` },
           ] })],
-          "Rechne zuerst die Klammer aus, dann die Potenz, dann den Punkt und zuletzt den Strich.",
+          "Rechne zuerst die Klammer aus, dann die Potenz, dann gilt Punkt vor Strich.",
           `= ${termSolve(term).join(" = ")}`,
           `Ihr Punktestand ist am Ende ${n0(termValue(term))}.`,
           { start, b, won, lost, e },

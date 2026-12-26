@@ -52,3 +52,12 @@ export function parseTrainingDeepLink(
   }
   return result;
 }
+
+/** Navigation must not resurrect an old query-string lesson after a reload. */
+export function trainingBaseUrl(pathname: string, search: string): string {
+	const params = new URLSearchParams(search);
+	params.delete("lesson");
+	params.delete("level");
+	const query = params.toString();
+	return `${pathname}${query ? `?${query}` : ""}`;
+}

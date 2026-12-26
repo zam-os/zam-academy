@@ -14,8 +14,20 @@ import {
   TIME,
   type NetPattern,
 } from "../models";
-import { LAKE_AREA, SIZE_KINDS, sizeTimes } from "../lab/views-gym";
-import { MEASURE_OBJECTS, MEASURE_UNITS, NOTATION_KINDS, rung, SCALES, toMetres, timeText } from "../lab/views-groessen";
+import {
+  LADDERS_GZ,
+  LADDERS_LM,
+  LAKE_AREA,
+  MEASURE_OBJECTS,
+  MEASURE_UNITS,
+  NOTATION_KINDS,
+  rung,
+  SCALES,
+  SIZE_KINDS,
+  sizeTimes,
+  timeText,
+  toMetres,
+} from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,
@@ -55,7 +67,7 @@ const laengeMasse = L1(1, {
     "ladder-length-mass",
     "Einheitenleiter",
     "Wähle die Größe, die Maßzahl und die Einheiten. Die Leiter zeigt, ob du multiplizierst oder dividierst.",
-    [c("kind", "Größe", ["Länge", "Masse"]), r("amount", "Maßzahl", 1, 5000, 2), r("from", "Von Einheit Nummer", 0, 4, 1), r("to", "Nach Einheit Nummer", 0, 4, 0)],
+    [c("kind", "Größe", ["Länge", "Masse"]), r("amount", "Maßzahl", 1, 5000, 2), { ...r("from", "Von", 0, 4, 1), names: (v) => LADDERS_LM[v.kind].units }, { ...r("to", "Nach", 0, 4, 0), names: (v) => LADDERS_LM[v.kind].units }],
     [
       o("ergebnis", "Umgerechnet", (v) => {
         const ladder = v.kind === 0 ? LENGTH : MASS;
@@ -172,7 +184,7 @@ const geldZeit = L1(2, {
     "ladder-money-time",
     "Geld und Zeit",
     "Wähle Geld oder Zeit und rechne um. Bei der Zeit steht die 60 auf der Leiter.",
-    [c("kind", "Größe", ["Geld", "Zeit"]), r("amount", "Maßzahl", 1, 5000, 3), r("from", "Von Einheit Nummer", 0, 2, 0), r("to", "Nach Einheit Nummer", 0, 2, 1)],
+    [c("kind", "Größe", ["Geld", "Zeit"]), r("amount", "Maßzahl", 1, 5000, 3), { ...r("from", "Von", 0, 2, 0), names: (v) => LADDERS_GZ[v.kind].units }, { ...r("to", "Nach", 0, 2, 1), names: (v) => LADDERS_GZ[v.kind].units }],
     [
       o("ergebnis", "Umgerechnet", (v) => {
         const ladder = v.kind === 0 ? MONEY : TIME;
@@ -644,7 +656,7 @@ const dreisatz = L1(6, {
   subtitle: "Über die Einheit zum Ziel",
   whyItMatters:
     "Wenn 6 Hefte 18 € kosten, was kosten dann 8? Über den Preis für eines kommst du immer ans Ziel.",
-  explanationHtml: `<p>Bei der <strong>Schlussrechnung</strong> schließt du von einer gegebenen Menge auf eine andere. Wenn doppelt so viel auch doppelt so viel kostet, kannst du sie anwenden. Strukturiert schreibst du sie als <strong>Dreisatz</strong> in drei Zeilen:</p><p>1. Zeile: Das ist gegeben. 2. Zeile: Das gilt für 1 Stück (dividieren). 3. Zeile: Das gilt für die gesuchte Menge (multiplizieren).</p><div class="example">6 Hefte kosten 18 €. 1 Heft kostet 18 € : 6 = 3 €. 8 Hefte kosten 3 € · 8 = 24 €.</div><div class="merke"><strong>Merke:</strong> Gegeben, für eines, für die gesuchte Menge: Erst teilen, dann vervielfachen. Prüfe, ob doppelt so viel wirklich doppelt so viel bedeutet.</div>`,
+  explanationHtml: `<p>Bei der <strong>Schlussrechnung</strong> schließt du von einer gegebenen Menge auf eine andere. Wenn doppelt so viel auch doppelt so viel kostet, kannst du sie anwenden. Strukturiert schreibst du sie als <strong>Dreisatz</strong> in drei Zeilen:</p><p>1. Zeile: Das ist gegeben. 2. Zeile: Das gilt für 1 Stück (dividieren). 3. Zeile: Das gilt für die gesuchte Menge (multiplizieren).</p><div class="example">6 Hefte kosten 18 €. 1 Heft kostet 18 € : 6 = 3 €. 8 Hefte kosten 3 € · 8 = 24 €.</div><div class="merke"><strong>Merke:</strong> Gegeben, für eines, für die gesuchte Menge: Erst teilen, dann vervielfachen. Prüfe, ob beim Verdoppeln der einen Größe auch die andere doppelt so groß wird.</div>`,
   formulas: [
     { name: "Dreisatz", html: "gegeben → 1 Stück → gesucht", quantities: "Erst dividieren, dann multiplizieren" },
   ],
@@ -721,17 +733,26 @@ const dreisatz = L1(6, {
           );
         }
         const proportional = rng.int(0, 1) === 0;
-        const cases = proportional
-          ? ["1 kg Äpfel kostet 3 €. Passt der Dreisatz für 4 kg?", "Eine Maschine füllt in 1 Stunde 200 Flaschen. Passt der Dreisatz für 3 Stunden?"]
-          : ["Ein Kind braucht für 100 m genau 15 Sekunden. Passt der Dreisatz sicher für 10 km?", "Ein Sänger singt ein Lied in 3 Minuten. Passt der Dreisatz für 4 Sänger, die es gemeinsam singen?"];
-        const text = rng.pick(cases);
+        const [text, why] = rng.pick(
+          proportional
+            ? [
+                ["1 kg Äpfel kostet 3 €. Passt der Dreisatz für 4 kg?", "4 kg kosten viermal so viel: 12 €."],
+                ["Eine Maschine füllt in 1 Stunde 200 Flaschen. Passt der Dreisatz für 3 Stunden?", "In 3 Stunden füllt sie dreimal so viele: 600 Flaschen."],
+                ["Ein Buch ist 3 cm dick. Passt der Dreisatz für einen Stapel aus 5 gleichen Büchern?", "Der Stapel ist fünfmal so hoch: 15 cm."],
+              ]
+            : [
+                ["Ein Kind läuft 100 m in 15 Sekunden. Passt der Dreisatz für 10 km?", "So schnell hält das Kind nicht durch. Auf 10 km wird es langsamer."],
+                ["Ein Kind singt ein Lied in 3 Minuten. Passt der Dreisatz für 4 Kinder, die es gemeinsam singen?", "Gemeinsam dauert das Lied genauso lange: 3 Minuten."],
+                ["Mit 5 Jahren ist Mia 110 cm groß. Passt der Dreisatz für ihre Größe mit 10 Jahren?", "Mit 10 Jahren ist sie nicht doppelt so groß, also nicht 220 cm."],
+              ],
+        );
         return task(
           level,
           "",
-          `${text} Überlege, ob doppelt so viel wirklich doppelt so viel bedeutet.`,
+          `${text} Verdoppelt sich mit der einen Größe auch die andere?`,
           [pick("Der Dreisatz passt:", ["ja", "nein"], proportional ? 0 : 1)],
-          "Prüfe: Verdoppelt sich die zweite Größe, wenn sich die erste verdoppelt?",
-          proportional ? "Der Preis oder die Menge wächst gleichmäßig mit." : "Hier wächst die zweite Größe nicht gleichmäßig mit.",
+          "Stelle dir die doppelte erste Größe vor. Was passiert mit der zweiten?",
+          why,
           proportional ? "Ja, der Dreisatz passt." : "Nein, der Dreisatz passt hier nicht.",
           { proportional: proportional ? 1 : 0 },
         );
@@ -958,7 +979,7 @@ const flaecheneinheiten = L2(9, {
     "area-ladder",
     "Einheitenleiter für Flächen",
     "Stelle Maßzahl und Einheiten ein. Bei jedem Schritt ändert sich die Maßzahl um den Faktor 100.",
-    [r("amount", "Maßzahl", 1, 5000, 1), r("from", "Von Einheit Nummer", 0, 6, 3), r("to", "Nach Einheit Nummer", 0, 6, 2)],
+    [r("amount", "Maßzahl", 1, 5000, 1), { ...r("from", "Von", 0, 6, 3), names: () => AREA.units }, { ...r("to", "Nach", 0, 6, 2), names: () => AREA.units }],
     [
       o("ergebnis", "Umgerechnet", (v) => `${fmt(convert(AREA, v.amount, v.from, v.to), 12)} ${AREA.units[v.to]}`),
       o("stufen", "Stufen", (v) => Math.abs(v.from - v.to)),
@@ -1053,7 +1074,7 @@ const umfangFlaeche = L2(10, {
     "perimeter",
     "Rechteck ziehen",
     "Ziehe die Seiten des Rechtecks und beobachte Umfang und Flächeninhalt.",
-    [r("a", "Seite a", 1, 12, 6, 1, "cm"), r("b", "Seite b", 1, 12, 3, 1, "cm")],
+    [r("a", "Seite a", 1, 12, 6, 1, "cm"), r("b", "Seite b", 1, 12, 2, 1, "cm")],
     [o("umfang", "Umfang", (v) => 2 * (v.a + v.b), "cm", 0), o("flaeche", "Flächeninhalt", (v) => v.a * v.b, "cm²", 0)],
     [
       { id: "gleich-u", text: "Forme ein Quadrat mit dem Umfang 24 cm.", check: (v) => v.a === 6 && v.b === 6 },
@@ -1077,16 +1098,19 @@ const umfangFlaeche = L2(10, {
             `U = ${2 * (a + b)} cm, A = ${a * b} cm²`,
             { a, b },
           );
+        const [long, wide] = [Math.max(a, b) * 5, Math.min(a, b) * 5];
+        const [rim, inside] = [2 * (long + wide), long * wide];
+        const place = `Ein Sportplatz ist ${long} m lang und ${wide} m breit.`;
         const scenes = [
-          [`Ein Sportplatz ist ${Math.max(a, b) * 5} m lang und ${Math.min(a, b) * 5} m breit. Um ihn herum wird ein Zaun gebaut. Wie viele Meter Zaun braucht man?`, 2 * (a + b) * 5, "m", "Zaun: Es geht um den Rand."],
-          [`Ein Sportplatz ist ${Math.max(a, b) * 5} m lang und ${Math.min(a, b) * 5} m breit. Er wird neu eingesät. Wie viele Quadratmeter Rasen sind das?`, a * b * 25, "m²", "Rasen: Es geht um die Innenfläche."],
-        ] as const;
-        const [text, answer, unit, why] = rng.pick(scenes);
+          { label: "Zaun:", text: `${place} Um ihn herum wird ein Zaun gebaut. Wie viele Meter Zaun braucht man?`, answer: rim, unit: "m", slip: inside, hint: "Das ist der Flächeninhalt. Der Zaun läuft aber um den Rand.", why: `Der Zaun läuft um den Rand: 2 · ${long} m + 2 · ${wide} m = ${n0(rim)} m.` },
+          { label: "Rasen:", text: `${place} Er wird neu eingesät. Wie viele Quadratmeter Rasen sind das?`, answer: inside, unit: "m²", slip: rim, hint: "Das ist der Umfang. Der Rasen wächst aber innen.", why: `Der Rasen füllt das Innere: ${long} m · ${wide} m = ${n0(inside)} m².` },
+        ];
+        const { label, text, answer, unit, slip, hint, why } = rng.pick(scenes);
         return task(
           level,
           "",
           text,
-          [num("Ergebnis:", answer, unit, 0)],
+          [num(label, answer, unit, 0, { slips: [{ value: slip, hint }] })],
           "Überlege: Rand oder Innenfläche?",
           why,
           `Es sind ${n0(answer)} ${unit}.`,
@@ -1210,7 +1234,7 @@ const naeherung = L2(11, {
               : `Eine Figur liegt ganz innerhalb eines Rechtecks mit ${a} cm und ${b} cm. Ist der Flächeninhalt der Figur größer oder kleiner als ${a * b} cm²?`,
             "",
             [pick("Der Flächeninhalt der Figur ist …", ["größer", "kleiner"], inside ? 0 : 1)],
-            "Was ist das Innere, was das Äußere?",
+            "Was liegt innen, was außen?",
             inside ? "Die Figur enthält das Rechteck und noch mehr." : "Das Rechteck enthält die Figur und noch mehr.",
             inside ? "Der Flächeninhalt der Figur ist größer." : "Der Flächeninhalt der Figur ist kleiner.",
             { a, b, inside: inside ? 1 : 0 },
@@ -1310,16 +1334,16 @@ const zerlegen = L2(12, {
         const ergaenzenBetter = rng.int(0, 1) === 0;
         const text = ergaenzenBetter
           ? `Ein Rechteck ${w} m mal ${h} m hat eine kleine Ecke ${cw} m mal ${ch} m verloren`
-          : `Zwei gleich große Rechtecke ${w} m mal ${h} m liegen so aneinander, dass kein Spalt und keine Überlappung entsteht`;
+          : `Zwei gleich große Rechtecke, je ${w} m mal ${h} m, liegen versetzt aneinander, ohne Lücke und ohne Überlappung`;
         return task(
           level,
           "",
-          `${text}. Welcher Weg ist hier kürzer?`,
+          `${text}. Welcher Weg braucht weniger Rechenschritte?`,
           [pick("Kürzer ist …", ["Ergänzen", "Zerlegen"], ergaenzenBetter ? 0 : 1)],
           "Zähle die Rechenschritte für beide Wege.",
           ergaenzenBetter
-            ? `Ergänzen: ${w} · ${h} − ${cw} · ${ch} nutzt die gegebenen Maße. Beim Zerlegen müsstest du zuerst Restlängen wie ${w - cw} m berechnen.`
-            : `Die Figur besteht schon aus zwei Rechtecken: 2 · ${w} · ${h}. Beim Ergänzen müsstest du erst ein größeres Rechteck suchen.`,
+            ? `Ergänzen: ${w} · ${h} − ${cw} · ${ch}. Alle Maße stehen schon da. Beim Zerlegen brauchst du zuerst eine Restlänge wie ${w} m − ${cw} m = ${w - cw} m.`
+            : `Zerlegen: 2 · ${w} · ${h}. Die zwei Rechtecke sind schon da. Beim Ergänzen musst du erst ein größeres Rechteck suchen und dann Ecken abziehen.`,
           ergaenzenBetter ? "Ergänzen ist kürzer." : "Zerlegen ist kürzer.",
           { w, h, cw, ch },
         );
@@ -1527,19 +1551,22 @@ const zusammengesetzt = L2(14, {
 });
 
 const VALID_NETS = NET_PATTERNS.filter((pattern) => foldNet(pattern.cells));
+/** The pattern as a small drawing; its squares carry the numbers of the task. */
 const netHtml = (pattern: NetPattern): string => {
-  const width = Math.max(...pattern.cells.map(([x]) => x)) + 1;
-  const height = Math.max(...pattern.cells.map(([, y]) => y)) + 1;
-  const rows: string[] = [];
-  for (let y = 0; y < height; y++) {
-    const row: string[] = [];
-    for (let x = 0; x < width; x++) {
-      const index = pattern.cells.findIndex(([cx, cy]) => cx === x && cy === y);
-      row.push(index >= 0 ? String(index + 1) : "·");
-    }
-    rows.push(row.join(" "));
-  }
-  return `<code style="display:block;white-space:pre;line-height:1.5">${rows.join("\n")}</code>`;
+  const side = 44;
+  const [columns, rows] = [0, 1].map((axis) => Math.max(...pattern.cells.map((cell) => cell[axis])) + 1);
+  const words = Array.from({ length: rows }, (_, y) => {
+    const row = pattern.cells
+      .map(([cx, cy], index) => ({ cx, cy, face: index + 1 }))
+      .filter(({ cy }) => cy === y);
+    return `Reihe ${y + 1}: ${row.map(({ cx, face }) => `Feld ${face} in Spalte ${cx + 1}`).join(", ")}`;
+  });
+  return `<svg class="task-net" role="img" aria-label="${pattern.name}. ${words.join(". ")}." width="${columns * side + 4}" height="${rows * side + 4}" viewBox="0 0 ${columns * side + 4} ${rows * side + 4}">${pattern.cells
+    .map(
+      ([x, y], index) =>
+        `<rect x="${x * side + 2}" y="${y * side + 2}" width="${side}" height="${side}" fill="#fffdf6" stroke="#23303f" stroke-width="3"/><text x="${(x + 0.5) * side + 2}" y="${(y + 0.5) * side + 10}" font-size="22" font-weight="700" text-anchor="middle" fill="#23303f">${index + 1}</text>`,
+    )
+    .join("")}</svg>`;
 };
 const kopfgeometrie = L2(15, {
   id: "fl-8-kopfgeometrie",
@@ -1582,7 +1609,7 @@ const kopfgeometrie = L2(15, {
         if (level === 1)
           return task(
             level,
-            `Dieses Muster (${pattern.name}) wird zu einem Würfel gefaltet. Punkte stehen für leere Felder: ${netHtml(pattern)} Welches Feld liegt Feld ${face} gegenüber?`,
+            `Du faltest dieses Muster zu einem Würfel. Welches Feld liegt Feld ${face} gegenüber? ${netHtml(pattern)}`,
             "",
             [num("Feld:", opposite, "", 0)],
             "Falte im Kopf: Zwei Felder in einer Reihe mit genau einem Feld dazwischen liegen sich gegenüber.",

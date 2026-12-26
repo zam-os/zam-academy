@@ -11,19 +11,15 @@ import { quizOrder } from "../src/exercises/quiz-order";
 import { createRng, seedFrom } from "../src/exercises/rng";
 import { computeReadouts, enumerateLabGrid } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
-import {
-  isLessonComplete,
-  isStageComplete,
-  overallStats,
-  stageStats,
-  type LearnerProgress,
-} from "../src/storage/progress";
+import { completion, freshProgress, isComplete, recordGoal } from "../src/storage/progress";
+import { placeKey } from "../src/studio/stars";
 import { lessonLink, parseTrainingDeepLink } from "../src/zam/zam-link";
 import source from "../src/curriculum/source.json";
 import coverage from "../coverage.json";
 import rawCell from "../cell.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
+import page from "../index.html?raw";
 
 interface Item {
   id: string;
@@ -65,21 +61,12 @@ const IDS = ALL_LESSONS.map((l) => l.id);
 const HYPHEN_MINUS = /(^|[\s(|=])-(?=[\s\d(a-zα-ω])/;
 const LESSONS = 55;
 const CARDS = 165;
-const blank = (): LearnerProgress => ({
-  activeLessonId: IDS[0],
-  difficultyLevel: 1,
-  quizDone: [],
-  labGoals: {},
-  solved: {},
-  attempts: {},
-  celebratedStageIds: [],
-  celebratedLessonIds: [],
-});
 
 describe("Lehrplan und Umfang", () => {
   it("covers all four Lernbereiche with substantive lessons and one accent per stage", () => {
     expect(STAGES).toHaveLength(4);
     expect(ALL_LESSONS).toHaveLength(LESSONS);
+    expect(page).toContain(`${LESSONS} Lektionen`);
     expect(STAGES.map((s) => s.lessons.length)).toEqual([15, 9, 16, 15]);
     expect(new Set(STAGES.map((s) => s.accent)).size).toBe(4);
     expect(new Set(IDS).size).toBe(LESSONS);
@@ -495,33 +482,29 @@ describe("Plausible Werte und Texte", () => {
 });
 
 describe("Fortschritt und Links", () => {
-  it("requires every goal, quiz and three correct tasks at each level", () => {
-    const p = blank();
+  it("finishes a lesson with its workshop and all tasks of one level", () => {
+    const p = freshProgress();
     const l = ALL_LESSONS[0];
+    for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+    expect(isComplete(p, l.id)).toBe(false);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 2, place));
+    expect(isComplete(p, l.id)).toBe(true);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 1, place));
+    expect(isComplete(p, l.id)).toBe(false);
     p.quizDone.push(l.id);
-    p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-    p.solved[l.id] = { 1: 3, 2: 2 };
-    expect(isLessonComplete(p, l)).toBe(false);
-    p.solved[l.id][2] = 3;
-    expect(isLessonComplete(p, l)).toBe(true);
+    expect(isComplete(p, l.id)).toBe(true);
     p.labGoals[l.id].pop();
-    expect(isLessonComplete(p, l)).toBe(false);
+    expect(isComplete(p, l.id)).toBe(false);
   });
 
-  it("counts the whole path and each stage", () => {
-    const p = blank();
-    expect(overallStats(p, STAGES).total).toBe(LESSONS);
-    expect(overallStats(p, STAGES).totalStages).toBe(4);
-    expect(isStageComplete(p, STAGES[1])).toBe(false);
+  it("counts the finished lessons of the whole path", () => {
+    const p = freshProgress();
+    expect(completion(p).total).toBe(LESSONS);
     for (const l of STAGES[1].lessons) {
-      p.quizDone.push(l.id);
-      p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-      p.solved[l.id] = { 1: 3, 2: 3 };
+      for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+      p.places.push(...[1, 2, 3].map((place) => placeKey(l.id, 2, place)));
     }
-    expect(stageStats(p, STAGES[1]).percent).toBe(100);
-    expect(isStageComplete(p, STAGES[1])).toBe(true);
-    expect(overallStats(p, STAGES).completed).toBe(9);
-    expect(overallStats(p, STAGES).completedStages).toBe(1);
+    expect(completion(p).completed).toBe(9);
   });
 
   it("resolves every card deep link and ignores malformed fragments", () => {

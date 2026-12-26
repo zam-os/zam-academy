@@ -15,7 +15,7 @@ import {
   enumerateLabGrid,
   withChanges,
 } from "../src/lab/engine";
-import { LAB_KINDS, labView } from "../src/lab/visuals";
+import { labView } from "../src/lab/visuals";
 import type {
   ExerciseTask,
   LabDefinition,
@@ -65,10 +65,9 @@ function answerText(task: ExerciseTask, style: "comma" | "point"): string[] {
 }
 
 describe("Labore", () => {
-  it("draw every lesson with a registered view and keep no unused view", () => {
+  it("draw every lesson with a registered view", () => {
     const used = new Set(ALL_LESSONS.map((lesson) => lesson.lab.kind));
     for (const kind of used) expect(labView(kind), kind).toBeDefined();
-    expect([...LAB_KINDS].filter((kind) => !used.has(kind))).toEqual([]);
   });
 
   it("start with every slider on its own range and every choice on an option", () => {

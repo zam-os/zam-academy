@@ -1,6 +1,6 @@
 # Mathematik 5 Gymnasium
 
-LehrplanPLUS Bayern, Gymnasium, Jahrgangsstufe 5: **55 Lektionen**, **165 ZAM-Karten**. Jeder Lernbereich hat einen eigenen Akzent und jede Lektion Erklärung, Beispiel, Merksatz, Schnellcheck, Labor mit drei Aufträgen und mindestens zwei Aufgabengeneratoren auf zwei Stufen.
+LehrplanPLUS Bayern, Gymnasium, Jahrgangsstufe 5: **55 Lektionen**, **165 ZAM-Karten**.
 
 | Lernbereich | Stunden | Erwartungen | Lektionen |
 | --- | --- | --- | --- |
@@ -11,11 +11,33 @@ LehrplanPLUS Bayern, Gymnasium, Jahrgangsstufe 5: **55 Lektionen**, **165 ZAM-Ka
 
 Am Gymnasium gibt es in Jahrgangsstufe 5 keine Zweige. Darum gibt es hier keine Zweigauswahl, und die Atome der Zelle tragen keinen `track`.
 
-Ein Abschluss verlangt Schnellcheck, alle drei Laboraufträge und je drei richtige Aufgaben auf **beiden** Stufen. Fortschritt bleibt lokal im Browser. Zeichnen und Messen mit dem Geodreieck, Skizzen, Recherche und mündliches Präsentieren geschehen auf Papier oder im Unterricht; die App erläutert und überprüft die zugehörigen Begriffe und Rechnungen.
+## So läuft eine Lektion
+
+Die Startseite heißt „Hier wächst deine Stadt!“: eine Stadt im Bau mit vier Vierteln, eines je Lernbereich, und einer Straße mit 55 Bauplätzen. Ida und Deniz führen durch die Lektionen. Jede fertige Lektion wird ein Bauwerk, der eigene Plan kommt in den Bauordner. Alle Lektionen sind von Anfang an offen und laufen in denselben fünf Schritten:
+
+1. **Entdecken:** ein Bild, das sofort antwortet, zum Beispiel ein Hochhaus aufstocken, Kugeln den Hügel hinunterrollen lassen, mit dem Aufzug zu „Minus mal Minus“ fahren oder ein Paket ganz aufklappen.
+2. **Verstehen:** drei kurze Stücke mit je einem Gedanken (in 23 Lektionen vier) und die Merkkarte. „Alles noch einmal lesen“ öffnet den vollen Text mit Beispiel und Formeln.
+3. **Werkstatt:** ein Modell zum Ziehen, Schieben oder Eintippen und drei Bauaufträge. Das sind die drei Ziele, die das Labor der Lektion schon hatte.
+4. **Üben:** Level 1 ist der Schnellcheck und drei erzeugte Aufgaben mit Tipp, Level 2 drei erzeugte Aufgaben in neuen Situationen ohne Tipp. Neben den Aufgaben wächst das Bauwerk der Lektion. „Rechenweg zeigen“ löst eine Aufgabe und bietet danach eine neue an.
+5. **Zeigen:** ein eigener Plan mit dem Modell und ein eigener Satz, danach ein Muster zum Vergleichen. Die App bewertet den Text nicht.
+
+Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Level 1, Level 2. Eine Lektion ist fertig, wenn die Werkstatt und die Aufgaben **eines** Levels gelöst sind. Eine spätere falsche Antwort nimmt nichts weg, und Lernstände aus Version 0.0 zählen weiter. Der Abschluss zeigt, dass geübt wurde, nicht mehr; er ändert nichts am Lernstand in ZAM.
+
+Alles, was sich ziehen lässt, geht auch mit den Pfeiltasten und mit den Reglern daneben. Eine ruhige Ansicht schaltet die Bewegungen aus. Jeder Lernbereich hat einen eigenen Akzent, hell und dunkel. Preise, Temperaturen, Fahrzeiten und Maße in Bildern und Aufgaben sind erfundene Beispiele.
+
+Zeichnen und Messen mit dem Geodreieck, Skizzen, Recherche und mündliches Präsentieren geschehen auf Papier oder im Unterricht; die App erläutert und überprüft die zugehörigen Begriffe und Rechnungen. Lehrervideos folgen nach dem Paketstandard als eigener Schritt, darum verlinkt dieses Paket noch keine.
+
+| Ordner | Inhalt |
+| --- | --- |
+| `src/curriculum/` | volle Texte, Merksätze, Schnellchecks, Regler und Ziele der Modelle, Aufgabengeneratoren |
+| `src/studio/content/` | erste Bilder, kurze Stücke, Hinweise und eigene Pläne der Lektionen |
+| `src/studio/scenes/` | Bilder und Modelle, alle in diesem Repository gezeichnet |
+| `src/studio/bench.ts`, `tasks.ts` | mit einem Modell arbeiten, eine Aufgabe lösen |
+| `src/studio/lesson.ts`, `way.ts`, `site.ts`, `folder.ts` | Lektionsseite, Stadt, Baustelle und Bauordner |
 
 ## Lehrplan und Nachbarjahrgänge
 
-Der aktuelle offizielle [Fachlehrplan M5](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/mathematik) wurde am 07.11.2026 direkt gelesen. [source.json](src/curriculum/source.json) hält Lernbereiche, Stunden und alle 39 Kompetenzerwartungen wortgleich fest, [coverage.json](coverage.json) ordnet sie den Lektionen zu.
+Der aktuelle offizielle [Fachlehrplan M5](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/5/mathematik) wurde am 07.11.2026 direkt gelesen und am 26.12.2026 erneut mit der Matrix verglichen. [source.json](src/curriculum/source.json) hält Lernbereiche, Stunden und alle 39 Kompetenzerwartungen wortgleich fest, [coverage.json](coverage.json) ordnet sie den Lektionen zu und nennt die Modelle der Werkstatt (dort „Labor“) und die Generatoren als Nachweis. Details stehen im [Lehrplanbericht](../docs/mathematik-gymnasium-5-coverage.md).
 
 Aus der Grundschule 3/4 kommen die schriftlichen Verfahren bis zur Million, Größen und einfache Sachaufgaben; hier werden sie über die Million hinaus vertieft. M6 wird nicht vorgezogen: keine Dezimalbrüche, keine Brüche, kein Prozent, kein Volumen, keine Dreiecksfläche. Ein Komma steht nur bei Geld, Länge, Masse und Flächen, wie es der Plan verlangt, und die Zeit bleibt ohne Komma. Der Realschulstoff der 5. Klasse wurde nicht übernommen, wo der Gymnasialplan abweicht: kein Dualsystem, kein ggT und kgV, keine Dreiecke und keine Daten, dafür ganze Zahlen von Anfang an, Lagebeziehungen von Kreisen, Primfaktorzerlegung, Zählprinzip und Oberflächen.
 
@@ -27,13 +49,27 @@ Zwei alte Zellen enthalten 16 Karten. Bytegleiche Schnappschüsse, Herkunftscomm
 
 ## Lokal starten und prüfen
 
+Das Paket nutzt die TypeScript-, Vite- und Vitest-Werkzeuge der Mathematik-Referenz, keine neue Bibliothek.
+
 ```bash
 npm ci
-npm run dev        # http://localhost:5221/mathematik-gymnasium-5/
-npx tsc --noEmit
+npm run dev          # http://localhost:5221/mathematik-gymnasium-5/
+npm run typecheck
 npm test
-npm run build      # eine Datei in dist/index.html
-npm run package:zip
+npm run build
+npm run package:zip  # baut auch dist/
+npm run verify:release
+npm run test:browser # braucht dist/ und ein installiertes Chrome
 ```
 
-Vom Wurzelordner aus prüft `node mathematik-gymnasium-5/scripts/validate-migration.mjs` die Historien in Wegwerf-Datenbanken; `ZAM_CORE` zeigt dabei auf das in CI festgelegte `zam-core`.
+`npm run test:browser` startet das installierte Chrome ohne Fenster und mit leerem Profil (`CHROME_BIN` nennt einen anderen Ort). Es öffnet jeden Schritt jeder Lektion hell und dunkel bei 1280 und 320 Pixel und misst: höchstens 120 Wörter auf einmal, höchstens 40 vor der ersten Aktion, kein Text unter 14 px (auch in Bildern), Kontrast 4,5 : 1, kein waagrechtes Scrollen. Bei 1280×800, 1366×650 und 375×700 prüft es, ob die erste Aktion beim Öffnen sichtbar ist und ob Modell und Hinweis nach einem falschen Versuch zusammen zu sehen sind. Dazu kommen Schnellcheck, getippte Antwort, Vergleich mit dem Muster, Neuladen und Dialoge; Seitenfehler und fremde Anfragen lassen den Lauf scheitern. `BROWSER_QA_PART` (`positions`, `studio` oder `lessons`), `BROWSER_QA_VIEWS` (zum Beispiel `light-1280,dark-320`) und `BROWSER_QA_SLICE` (zum Beispiel `1/2`) wählen einen Teil, so können Teile gleichzeitig laufen. `BROWSER_QA_DIR` nennt den Ordner für Bilder und Bericht.
+
+Die Einzeldatei liegt in `dist/index.html`, das Offlinepaket in `release/ZAM-Academy-Mathematik-Gymnasium-5-offline.zip`. Zum Lernen braucht es weder Server noch Konto noch Netz. Lernstand und Texte bleiben im `localStorage` dieses Browsers (`mathe_gy5_academy_progress_v1`, Farbschema `mathe_gy5_theme`, ruhige Ansicht `mathe_gy5_motion`). Neben jedem Textfeld erklärt „Wo bleibt mein Text?“, was bei einem geteilten Benutzerkonto zu tun ist; „Fortschritt zurücksetzen“ löscht auch die Texte.
+
+Am Repository-Stamm, mit zam-core in der in CI festgelegten Version:
+
+```bash
+node --test scripts/*.test.mjs
+ZAM_CORE=<Datei-URL von zam-core/dist/index.js> node scripts/validate-cells.mjs mathematik-gymnasium-5
+ZAM_CORE=<Datei-URL von zam-core/dist/index.js> node mathematik-gymnasium-5/scripts/validate-migration.mjs
+```

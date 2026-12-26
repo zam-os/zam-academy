@@ -1,8 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { intTermSteps } from "../src/lab/views-ganz";
-import { ADD_TERMS, LAKE_AREA, MIXED_TERMS, regroupSteps, REGROUP_TERMS, sizeTimes } from "../src/lab/views-gym";
-import { timeText } from "../src/lab/views-groessen";
-import { bigNumber } from "../src/lab/views-natuerlich";
+import {
+  ADD_TERMS,
+  bigNumber,
+  intTermSteps,
+  LAKE_AREA,
+  MIXED_TERMS,
+  regroupSteps,
+  REGROUP_TERMS,
+  sizeTimes,
+  timeText,
+} from "../src/lab/data";
 import {
   additiveEquation,
   angleName,

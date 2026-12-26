@@ -22,7 +22,7 @@ export const MINUS = "−";
 /** `fmt(1234.5)` → "1.234,5"; up to `digits` decimals, trailing zeros dropped, "−" for negatives. */
 export function fmt(value: number, digits = 2): string {
   if (!Number.isFinite(value)) return "–";
-  const rounded = Number(value.toFixed(digits));
+  const rounded = round(value, digits);
   // Avoid "-0".
   return formatter(digits)
     .format(rounded === 0 ? 0 : rounded)
@@ -32,7 +32,7 @@ export function fmt(value: number, digits = 2): string {
 /** `fmtUnit(2.5, "cm")` → "2,5 cm". */
 export function fmtUnit(value: number, unit: string, digits = 2): string {
   const text = fmt(value, digits);
-  return unit ? `${text} ${unit}` : text;
+  return unit ? `${text}${unit === "°" ? "" : " "}${unit}` : text;
 }
 
 /** A number in brackets when negative, for products: "3 · (−2)". */
@@ -51,7 +51,15 @@ export function roundSig(value: number, n = 3): number {
 
 /** Rounds to `digits` decimals. */
 export function round(value: number, digits = 2): number {
-  return Number(value.toFixed(digits));
+  if (!Number.isFinite(value) || value === 0) return value;
+  // Shift the decimal string rather than its binary approximation (1.005).
+  // Round the magnitude so halfway negative values also round away from zero.
+  const [coefficient, exponent = "0"] = Math.abs(value).toString().split("e");
+  const rounded = Math.round(
+    Number(`${coefficient}e${Number(exponent) + digits}`),
+  );
+  const [result, power = "0"] = rounded.toString().split("e");
+  return Math.sign(value) * Number(`${result}e${Number(power) - digits}`);
 }
 
 export function gcd(a: number, b: number): number {
