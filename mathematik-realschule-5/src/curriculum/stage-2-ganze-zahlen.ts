@@ -2,6 +2,7 @@ import { fmt, paren } from "../exercises/format";
 import { intTermSteps } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -160,11 +161,24 @@ const begriffe = L(2, {
     {
       id: "gegenzahl-betrag",
       make: (rng, level) => {
-        const z = rng.sign() * rng.int(3, level === 1 ? 30 : 400);
+        if (level === 2) {
+          const limit = rng.int(4, 30), side = limit - 1;
+          return task(
+            level,
+            "",
+            `Wie viele ganze Zahlen haben einen Betrag, der kleiner als ${limit} ist?`,
+            [num("Anzahl:", 2 * side + 1, "", 0, { slips: [{ value: side, hint: "Auch negative Zahlen und die Null haben einen Betrag." }, { value: 2 * side, hint: "Die Null gehört auch dazu. Ihr Betrag ist 0." }, { value: 2 * limit + 1, hint: `Der Betrag soll kleiner als ${limit} sein. Die Zahlen ${limit} und −${limit} gehören also nicht dazu.` }] })],
+            "Zeichne eine Zahlengerade. Welche Zahlen liegen nah genug an der Null?",
+            `Es sind alle Zahlen von −${side} bis ${side}: ${side} negative, ${side} positive und die Null.`,
+            `Es sind ${2 * side + 1} Zahlen.`,
+            { limit },
+          );
+        }
+        const z = rng.sign() * rng.int(3, 30);
         return task(
           level,
           `Gib zu ${n0(z)} die Gegenzahl und den Betrag an.`,
-          `An der Zahlengeraden liegt ${n0(z)}. Eine zweite Zahl liegt im selben Abstand auf der anderen Seite der Null. Wie heißt sie, und wie groß ist ihr Abstand zur Null?`,
+          "",
           [num("Gegenzahl:", -z, "", 0), num("Betrag:", Math.abs(z), "", 0)],
           "Gegenzahl: Vorzeichen wechseln. Betrag: Abstand zur Null.",
           `Die andere Seite der Null: ${n0(-z)}. Abstand zur Null: ${Math.abs(z)}.`,
@@ -249,15 +263,33 @@ const zahlengerade = L(3, {
     {
       id: "ablesen",
       make: (rng, level) => {
-        const step = level === 1 ? rng.pick([1, 2, 5]) : rng.pick([25, 50, 100]);
+        if (level === 2) {
+          const step = rng.pick([5, 10, 20, 25, 50]);
+          const left = rng.int(2, 5), right = rng.int(2, 5), sections = left + right;
+          const from = -left * step, to = right * step;
+          // Never the Null itself: that stroke would need no calculation.
+          const k = rng.pick(Array.from({ length: sections - 1 }, (_, i) => i + 1).filter((n) => n > 1 && n !== left));
+          const value = from + k * step;
+          return task(
+            level,
+            "",
+            `Auf einer Zahlengeraden stehen nur die Zahlen ${n0(from)} und ${n0(to)}. Dazwischen sind ${sections - 1} Teilstriche in gleichen Abständen. Welche Zahl gehört an den ${k}. Teilstrich rechts von ${n0(from)}?`,
+            [num("Zahl:", value, "", 0, { slips: [{ value: -value, hint: "Prüfe die Seite: Liegt dein Teilstrich links oder rechts von der Null?" }, { value: k * step, hint: `Du startest nicht bei 0, sondern bei ${n0(from)}. Zähle von dort nach rechts.` }] })],
+            "Zeichne eine Skizze. Wie groß ist der Abstand der beiden Zahlen, und wie viele Abschnitte hat er?",
+            `Von ${n0(from)} bis ${n0(to)} sind es ${sections * step}. Ein Abschnitt: ${sections * step} : ${sections} = ${step}. Dann ist ${n0(from)} + ${k} · ${step} = ${n0(value)}.`,
+            `Am ${k}. Teilstrich steht ${n0(value)}.`,
+            { from, to },
+          );
+        }
+        const step = rng.pick([1, 2, 5]);
         const k = rng.sign() * rng.int(1, 9);
         const value = k * step;
         const strokes = `${Math.abs(k)} ${Math.abs(k) === 1 ? "Strich" : "Striche"}`;
         return task(
           level,
           `Auf einer Zahlengeraden bedeutet ein Teilstrich ${step}. Ein Punkt liegt ${strokes} ${k < 0 ? "links" : "rechts"} von der Null. Welche Zahl ist das?`,
-          `Eine Skala für Höhen zeigt 0 m auf Meereshöhe, ein Strich bedeutet ${step} m. ${k < 0 ? "Ein U-Boot" : "Ein Berggipfel"} liegt ${strokes} ${k < 0 ? "unter" : "über"} der Null. Welche Höhe ist das?`,
-          [num("Zahl:", value, level === 1 ? "" : "m", 0, { slips: [{ value: -value, hint: "Prüfe die Seite: Liegt der Punkt links oder rechts der Null?" }, { value: k, hint: "Du hast nur die Striche gezählt. Multipliziere noch mit dem Wert eines Strichs." }] })],
+          "",
+          [num("Zahl:", value, "", 0, { slips: [{ value: -value, hint: "Prüfe die Seite: Liegt der Punkt links oder rechts der Null?" }, { value: k, hint: "Du hast nur die Striche gezählt. Multipliziere noch mit dem Wert eines Strichs." }] })],
           "Anzahl der Striche · Wert eines Strichs, Vorzeichen nach der Seite.",
           `${Math.abs(k)} · ${step} = ${Math.abs(value)}, ${k < 0 ? "negativ" : "positiv"}.`,
           `Die Zahl ist ${n0(value)}.`,
@@ -337,15 +369,32 @@ const addSub = L(4, {
     {
       id: "plus-minus",
       make: (rng, level) => {
-        const max = level === 1 ? 20 : 300;
-        const a = rng.sign() * rng.int(3, max), b = rng.sign() * rng.int(3, max);
+        if (level === 2) {
+          // Never both positive: that would be a task from primary school.
+          const [one, two] = rng.pick([[-1, 1], [1, -1], [-1, -1]] as const);
+          const start = one * rng.int(5, 60), missing = two * rng.int(5, 60);
+          const adds = rng.int(0, 1) === 0;
+          const end = adds ? start + missing : start - missing;
+          const sign = adds ? "+" : "−";
+          return task(
+            level,
+            "",
+            `Welche Zahl gehört an die Stelle des Fragezeichens? ${keep(`${n0(start)} ${sign} ? = ${n0(end)}`)}`,
+            [num("Fragezeichen:", missing, "", 0, { slips: [{ value: -missing, hint: "Der Betrag stimmt. Setze deine Zahl ein und prüfe das Vorzeichen." }] })],
+            `Geh auf der Zahlengeraden von ${n0(start)} nach ${n0(end)}. Wie weit ist es, und in welche Richtung?`,
+            `Von ${n0(start)} bis ${n0(end)} sind es ${Math.abs(missing)} nach ${end > start ? "rechts" : "links"}. Probe: ${n0(start)} ${sign} ${p0(missing)} = ${n0(end)}.`,
+            `Die Zahl ist ${n0(missing)}.`,
+            { start, end },
+          );
+        }
+        const a = rng.sign() * rng.int(3, 20), b = rng.sign() * rng.int(3, 20);
         const plus = rng.int(0, 1) === 0;
         const value = plus ? a + b : a - b;
         const shown = `${p0(a)} ${plus ? "+" : "−"} ${p0(b)}`;
         return task(
           level,
           `Berechne die Aufgabe im Kopf oder schriftlich: ${shown}.`,
-          `Berechne ohne Taschenrechner: ${shown}. Überlege zuerst, ob das Ergebnis positiv oder negativ wird.`,
+          "",
           [num("Ergebnis:", value, "", 0, { slips: [{ value: plus ? a - b : a + b, hint: "Schau auf die beiden Zeichen vor der zweiten Zahl. Geht es nach rechts oder nach links?" }, { value: -value, hint: "Der Betrag stimmt, das Vorzeichen nicht." }] })],
           b < 0 ? (plus ? "+ (−b) wirkt wie − b." : "− (−b) wirkt wie + b.") : `Auf der Zahlengeraden gehst du nach ${plus ? "rechts" : "links"}.`,
           `Schreibe: ${n0(a)} ${(plus ? b : -b) < 0 ? "−" : "+"} ${Math.abs(b)}.`,
@@ -357,7 +406,9 @@ const addSub = L(4, {
     {
       id: "konto",
       make: (rng, level) => {
-        const start = rng.sign() * rng.int(20, 90);
+        const sign = rng.sign();
+        // The bonus always starts in debt.
+        const start = (level === 1 ? sign : -1) * rng.int(20, 90);
         const deposit = rng.int(10, 80);
         const debit = rng.int(10, 120);
         const value = level === 1 ? start + deposit : start + deposit - debit;
@@ -443,17 +494,19 @@ const multDiv = L(5, {
             `Das Ergebnis ist ${n0(q)}.`,
             { a, b },
           );
-        const days = rng.int(3, 7), perDay = rng.int(2, 9);
-        const total = -days * perDay;
+        const first = rng.int(0, 1) === 0;
+        // At least one minus sign.
+        const divisor = q > 0 ? -Math.abs(b) : b, all = q * divisor;
+        const missing = first ? all : divisor;
         return task(
           level,
           "",
-          `Die Temperatur hat sich in ${days} Tagen um insgesamt ${n0(total)} Grad verändert, jeden Tag gleich viel. Um wie viel Grad änderte sie sich pro Tag?`,
-          [num("Änderung pro Tag:", -perDay, "Grad", 0, { slips: [{ value: perDay, hint: "Es wurde kälter. Die Änderung ist also negativ." }] })],
-          "Gesamtänderung : Anzahl der Tage",
-          `${p0(total)} : ${days} = ${n0(-perDay)}.`,
-          `Pro Tag ${n0(-perDay)} Grad.`,
-          { days, perDay },
+          `Welche Zahl gehört an die Stelle des Fragezeichens? ${keep(`${first ? `? : ${p0(divisor)}` : `${n0(all)} : ?`} = ${n0(q)}`)}`,
+          [num("Fragezeichen:", missing, "", 0, { slips: [{ value: -missing, hint: "Der Betrag stimmt. Setze deine Zahl ein und prüfe das Vorzeichen." }] })],
+          first ? "Rechne rückwärts: Dividieren machst du mit Multiplizieren rückgängig." : `Mit welcher Zahl musst du ${n0(q)} multiplizieren, damit ${n0(all)} herauskommt?`,
+          `${p0(q)} · ${p0(divisor)} = ${n0(all)}, also ist ${n0(all)} : ${p0(divisor)} = ${n0(q)}.`,
+          `Die Zahl ist ${n0(missing)}.`,
+          { all, divisor },
         );
       },
     },

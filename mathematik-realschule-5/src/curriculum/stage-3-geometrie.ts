@@ -11,6 +11,7 @@ import {
 } from "../models";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -23,6 +24,29 @@ import {
 const n0 = (value: number) => fmt(value, 0);
 const L = (step: number, content: Parameters<typeof makeLesson>[3]) =>
   makeLesson(3, step, null, content);
+
+/** Statements about triangles for the bonus: [text, holds, reason]. */
+const TRIANGLE_CLAIMS = [
+  ["Ein Dreieck kann zwei rechte Winkel haben.", false, "Hat eine Seite an beiden Enden einen rechten Winkel, sind die anderen Seiten parallel und treffen sich nie."],
+  ["Ein Dreieck kann zwei stumpfe Winkel haben.", false, "Hat eine Seite an beiden Enden einen stumpfen Winkel, laufen die anderen Seiten auseinander und treffen sich nie."],
+  ["Ein gleichseitiges Dreieck kann rechtwinklig sein.", false, "Alle drei Winkel sind gleich groß. Wäre einer ein rechter Winkel, dann wären es alle drei. Aber schon zwei rechte Winkel passen in kein Dreieck."],
+  ["Jedes gleichschenklige Dreieck ist auch gleichseitig.", false, "Gegenbeispiel: ein Dreieck mit den Seiten 3 cm, 3 cm und 5 cm."],
+  ["Ein stumpfwinkliges Dreieck hat drei stumpfe Winkel.", false, "Es hat genau einen stumpfen Winkel. Die beiden anderen sind spitz."],
+  ["Ein rechtwinkliges Dreieck kann gleichschenklig sein.", true, "Falte ein Quadrat entlang der Diagonale: Das Dreieck hat einen rechten Winkel und zwei gleich lange Seiten."],
+  ["Ein stumpfwinkliges Dreieck kann gleichschenklig sein.", true, "Die Seiten 3 cm, 3 cm und 5 cm ergeben ein solches Dreieck."],
+  ["Jedes gleichseitige Dreieck ist auch gleichschenklig.", true, "Gleichschenklig heißt: Mindestens zwei Seiten sind gleich lang. Hier sind es sogar drei."],
+  ["Jedes gleichseitige Dreieck ist spitzwinklig.", true, "Alle drei Winkel sind gleich groß. Wäre einer recht oder stumpf, dann wären es alle drei. Aber schon zwei solche Winkel passen in kein Dreieck. Also sind alle drei spitz."],
+  ["In einem rechtwinkligen Dreieck sind zwei Winkel spitz.", true, "Neben dem rechten Winkel ist kein Platz für einen zweiten rechten oder einen stumpfen Winkel."],
+] as const;
+
+/** What turns one quadrilateral into another: [given, target, enough, not enough, reason]. */
+const QUADRILATERAL_STEPS = [
+  ["vier gleich lange Seiten", "ein Quadrat", "Ein Winkel misst 90°.", ["Gegenüberliegende Seiten sind parallel.", "Gegenüberliegende Winkel sind gleich groß."], "Das Viereck ist eine Raute. Misst dort ein Winkel 90°, dann messen alle vier 90°."],
+  ["vier rechte Winkel", "ein Quadrat", "Zwei Nachbarseiten sind gleich lang.", ["Gegenüberliegende Seiten sind gleich lang.", "Gegenüberliegende Seiten sind parallel."], "Das Viereck ist ein Rechteck. Sind dort zwei Nachbarseiten gleich lang, dann sind es alle vier Seiten."],
+  ["zwei Paare paralleler Seiten", "ein Rechteck", "Ein Winkel misst 90°.", ["Gegenüberliegende Seiten sind gleich lang.", "Zwei Nachbarseiten sind gleich lang."], "Das Viereck ist ein Parallelogramm. Misst dort ein Winkel 90°, dann messen alle vier 90°."],
+  ["zwei Paare paralleler Seiten", "eine Raute", "Zwei Nachbarseiten sind gleich lang.", ["Ein Winkel misst 90°.", "Gegenüberliegende Winkel sind gleich groß."], "Das Viereck ist ein Parallelogramm, gegenüberliegende Seiten sind gleich lang. Mit zwei gleich langen Nachbarseiten sind es alle vier."],
+  ["ein Paar paralleler Seiten", "ein Parallelogramm", "Die beiden anderen Seiten sind auch parallel.", ["Die beiden anderen Seiten sind gleich lang.", "Ein Winkel misst 90°."], "Ein Parallelogramm braucht zwei Paare paralleler Seiten. Ein Trapez kann auch gleich lange Seiten oder rechte Winkel haben."],
+] as const;
 
 const grundbegriffe = L(1, {
   id: "ge-1-grundbegriffe",
@@ -100,16 +124,16 @@ const grundbegriffe = L(1, {
             `|AC| = ${a + b} cm`,
             { a, b },
           );
-        const big = a + b + rng.int(1, 6);
+        const c = rng.int(2, 9), all = a + b + c;
         return task(
           level,
           "",
-          `Punkt B liegt auf der Strecke [AC]. Die Strecke ist ${big} cm lang, und |AB| = ${a} cm. Wie lang ist [BC]? Wie viele verschiedene Geraden gehen durch A und C?`,
-          [num("|BC| =", big - a, "cm", 0), num("Geraden:", 1, "", 0)],
-          "Vom Ganzen ziehst du das Teilstück ab.",
-          `${big} cm − ${a} cm = ${big - a} cm. Durch zwei Punkte geht genau eine Gerade.`,
-          `|BC| = ${big - a} cm, genau eine Gerade`,
-          { a, big },
+          `Auf einer Geraden liegen vier Punkte in der Reihenfolge A, B, C, D. Es gilt |AC| = ${a + b} cm, |BD| = ${b + c} cm und |AD| = ${all} cm. Wie lang ist die Strecke [BC]?`,
+          [num("|BC| =", b, "cm", 0, { slips: [{ value: c, hint: "Das ist |CD|. Gesucht ist das Stück von B bis C." }, { value: a, hint: "Das ist |AB|. Gesucht ist das Stück von B bis C." }] })],
+          "Zeichne eine Skizze mit allen vier Punkten. Wie viel fehlt von C bis D?",
+          `Von C bis D: ${all} cm − ${a + b} cm = ${c} cm. Von B bis C: ${b + c} cm − ${c} cm = ${b} cm.`,
+          `|BC| = ${b} cm`,
+          { a, b, c },
         );
       },
     },
@@ -154,6 +178,25 @@ const lagebeziehungen = L(2, {
     {
       id: "lage",
       make: (rng, level) => {
+        if (level === 2) {
+          const options = ["parallel", "senkrecht zueinander"];
+          // 0 is parallel, 1 is a right angle; at least one right angle.
+          const turns = rng.pick([[0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]] as const);
+          const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
+          const toK = turns[0] + turns[1], toM = toK + turns[2];
+          const way = (line: string, count: number): string =>
+            `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
+          return task(
+            level,
+            "",
+            `Vier verschiedene Geraden liegen in einer Ebene. Es gilt ${keep(`g ${sign[0]} h`)}, ${keep(`h ${sign[1]} k`)} und ${keep(`k ${sign[2]} m`)}. Wie liegen die Geraden zueinander?`,
+            [pick("g und k sind …", options, toK % 2), pick("g und m sind …", options, toM % 2)],
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
+            `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
+            `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
+            { toK, toM },
+          );
+        }
         const items = [
           ["Die beiden Geraden haben überall den gleichen Abstand.", 0],
           ["Die beiden Geraden schneiden sich im rechten Winkel.", 1],
@@ -161,19 +204,14 @@ const lagebeziehungen = L(2, {
         ] as const;
         const [text, index] = rng.pick(items);
         const names = ["parallel", "senkrecht", "schneidend, aber nicht senkrecht"];
-        const sentence = rng.pick([
-          ["Die Längsseiten deines Hefts", 0],
-          ["Die Kante, die in einer Zimmerecke nach oben läuft, und die Kante am Boden", 1],
-          ["Zwei Straßen an einer schrägen Kreuzung", 2],
-        ] as const);
         return task(
           level,
           `${text} Wie liegen sie zueinander?`,
-          `Stelle dir beide als Geraden vor: ${sentence[0]}. Wie liegen sie zueinander?`,
-          [pick("Lage:", names, level === 1 ? index : sentence[1])],
+          "",
+          [pick("Lage:", names, index)],
           "Gleicher Abstand: parallel. 90°: senkrecht.",
           "Prüfe zuerst den Abstand, dann den Winkel.",
-          `Die Lage ist: ${names[level === 1 ? index : sentence[1]]}.`,
+          `Die Lage ist: ${names[index]}.`,
           {},
         );
       },
@@ -247,12 +285,25 @@ const kreis = L(3, {
     {
       id: "radius-durchmesser",
       make: (rng, level) => {
-        const radius = rng.int(2, level === 1 ? 12 : 40);
+        if (level === 2) {
+          const cans = rng.int(3, 8), radius = rng.int(2, 6), box = 2 * radius * cans;
+          return task(
+            level,
+            "",
+            `In eine Schachtel passen genau ${cans} gleich große runde Dosen in einer Reihe nebeneinander. Die Schachtel ist innen ${box} cm lang. Welchen Radius hat eine Dose?`,
+            [num("r =", radius, "cm", 0, { slips: [{ value: 2 * radius, hint: "Das ist der Durchmesser einer Dose. Der Radius ist halb so lang." }] })],
+            "Zeichne die Dosen von oben. Welche Strecke jeder Dose liegt an der langen Seite der Schachtel?",
+            `Jede Dose braucht ihren Durchmesser: ${box} cm : ${cans} = ${2 * radius} cm. ${2 * radius} cm : 2 = ${radius} cm.`,
+            `r = ${radius} cm`,
+            { cans, radius },
+          );
+        }
+        const radius = rng.int(2, 12);
         const askD = rng.int(0, 1) === 0;
         return task(
           level,
           askD ? `Ein Kreis hat den Radius ${radius} cm. Wie groß ist sein Durchmesser?` : `Ein Kreis hat den Durchmesser ${2 * radius} cm. Wie groß ist sein Radius?`,
-          askD ? `Eine Tischplatte soll ${radius} cm vom Mittelpunkt bis zum Rand messen. Wie breit ist die Platte an der breitesten Stelle?` : `Ein rundes Becken ist an der breitesten Stelle ${2 * radius} cm breit. Wie weit ist es vom Mittelpunkt bis zum Rand?`,
+          "",
           [num(askD ? "d =" : "r =", askD ? 2 * radius : radius, "cm", 0, { slips: [{ value: askD ? radius / 2 : 4 * radius, hint: "Prüfe die Richtung: Der Durchmesser ist doppelt so lang wie der Radius." }] })],
           "d = 2 · r",
           askD ? `2 · ${radius} cm.` : `${2 * radius} cm : 2.`,
@@ -318,18 +369,33 @@ const dreiecke = L(4, {
     {
       id: "nach-seiten",
       make: (rng, level) => {
+        if (level === 2) {
+          const leg = rng.int(5, 14);
+          // Shorter than both legs together, and never as long as one of them.
+          const drawn = rng.int(3, 2 * leg - 2), base = drawn === leg ? drawn - 1 : drawn;
+          const wire = 2 * leg + base;
+          return task(
+            level,
+            "",
+            `Aus einem ${wire} cm langen Draht biegst du ein gleichschenkliges Dreieck. Eine Seite ist ${base} cm lang, die beiden anderen sind gleich lang. Wie lang ist jede dieser beiden Seiten?`,
+            [num("Länge:", leg, "cm", 0, { slips: [{ value: 2 * leg, hint: "So lang sind die beiden Seiten zusammen." }, { value: wire - base * 2, hint: `Die Seite mit ${base} cm gibt es nur einmal. Gleich lang sind die beiden anderen.` }] })],
+            "Der ganze Draht wird für die drei Seiten gebraucht. Wie viel bleibt für die beiden gleich langen?",
+            `${wire} cm − ${base} cm = ${2 * leg} cm. ${2 * leg} cm : 2 = ${leg} cm.`,
+            `Jede der beiden Seiten ist ${leg} cm lang.`,
+            { leg, base },
+          );
+        }
         const form = rng.int(0, 2);
         const a = rng.int(3, 9);
         const sides = form === 0 ? [a, a, a] : form === 1 ? [a, a, a + rng.int(1, 2)] : [a, a + 1, a + 3];
         const shown = rng.shuffle(sides);
         const name = sideKind(shown[0], shown[1], shown[2]);
         const names = ["gleichseitig", "gleichschenklig", "unregelmäßig"];
-        const u = shown[0] + shown[1] + shown[2];
         return task(
           level,
           `Ein Dreieck hat die Seiten ${shown.join(" cm, ")} cm. Wie heißt es nach seinen Seiten am genauesten?`,
-          `Ein Draht wird zu einem Dreieck mit den Seiten ${shown.join(" cm, ")} cm gebogen. Wie heißt das Dreieck am genauesten, und wie lang ist der Draht?`,
-          [pick("Art:", names, names.indexOf(name)), ...(level === 2 ? [num("Drahtlänge:", u, "cm", 0)] : [])],
+          "",
+          [pick("Art:", names, names.indexOf(name))],
           "Zähle die gleich langen Seiten.",
           `Gleich lange Seiten: ${form === 0 ? "drei" : form === 1 ? "zwei" : "keine"}.`,
           `Das Dreieck ist ${name}.`,
@@ -343,13 +409,6 @@ const dreiecke = L(4, {
         const angle = rng.pick([65, 70, 75, 80, 85, 90, 90, 100, 110, 120, 130]);
         const names = ["spitzwinklig", "rechtwinklig", "stumpfwinklig"];
         const index = angle === 90 ? 1 : angle > 90 ? 2 : 0;
-        const claims = [
-          ["Sina sagt: „Ein Dreieck kann zwei rechte Winkel haben.“ Stimmt das?", false, "Zwei rechte Winkel an einer Seite: Die anderen Seiten wären parallel und träfen sich nie."],
-          ["Tom sagt: „Ein gleichseitiges Dreieck kann auch rechtwinklig sein.“ Stimmt das?", false, "In einem gleichseitigen Dreieck sind alle Winkel gleich groß, und zwar 60°."],
-          ["Mia sagt: „Ein rechtwinkliges Dreieck kann zugleich gleichschenklig sein.“ Stimmt das?", true, "Falte ein Quadrat entlang der Diagonale: Das Dreieck hat einen rechten Winkel und zwei gleich lange Seiten."],
-          ["Ben sagt: „Ein stumpfwinkliges Dreieck kann zugleich gleichschenklig sein.“ Stimmt das?", true, "Die Seiten 3 cm, 3 cm und 5 cm ergeben ein solches Dreieck."],
-        ] as const;
-        const [claim, truth, reason] = rng.pick(claims);
         if (level === 1)
           return task(
             level,
@@ -361,14 +420,17 @@ const dreiecke = L(4, {
             `Das Dreieck ist ${names[index]}.`,
             { angle },
           );
+        const truth = rng.int(0, 1) === 1;
+        const [claim, , why] = rng.pick(TRIANGLE_CLAIMS.filter(([, holds]) => holds === truth));
+        const others = rng.shuffle(TRIANGLE_CLAIMS.filter(([, holds]) => holds !== truth)).slice(0, 2);
         return task(
           level,
           "",
-          claim,
-          [pick("Antwort:", ["ja", "nein"], truth ? 0 : 1)],
-          "Versuche, das Dreieck zu zeichnen.",
-          reason,
-          truth ? "Ja, das stimmt." : "Nein, das stimmt nicht.",
+          truth ? "Zwei dieser Aussagen über Dreiecke sind falsch. Welche ist wahr?" : "Zwei dieser Aussagen über Dreiecke sind wahr. Welche ist falsch?",
+          [pick(truth ? "Wahr ist:" : "Falsch ist:", [claim, ...others.map(([text]) => text)], 0)],
+          "Versuche zu jeder Aussage, ein passendes Dreieck zu zeichnen.",
+          why,
+          `${truth ? "Wahr" : "Falsch"} ist: ${claim}`,
           {},
         );
       },
@@ -411,6 +473,19 @@ const vierecke = L(5, {
     {
       id: "eigenschaft-name",
       make: (rng, level) => {
+        if (level === 2) {
+          const [given, target, enough, others, why] = rng.pick(QUADRILATERAL_STEPS);
+          return task(
+            level,
+            "",
+            `Ein Viereck hat ${given}. Was muss noch dazukommen, damit es sicher ${target} ist?`,
+            [pick("Das genügt:", [enough, ...others], 0)],
+            "Versuche zu jeder Angabe, ein Viereck zu zeichnen, das sie erfüllt und trotzdem anders heißt.",
+            why,
+            `Es genügt: ${enough}`,
+            {},
+          );
+        }
         const items = [
           ["vier rechte Winkel und vier gleich lange Seiten", "Quadrat"],
           ["vier rechte Winkel, aber nicht vier gleich lange Seiten", "Rechteck"],
@@ -424,7 +499,7 @@ const vierecke = L(5, {
         return task(
           level,
           `Wie heißt ein Viereck am genauesten, das ${text} hat?`,
-          `Du spannst am Geobrett ein Viereck mit dieser Eigenschaft: ${text}. Welcher Name passt am genauesten?`,
+          "",
           [pick("Name:", [name, ...others], 0)],
           "Prüfe Seiten, Parallelen und Winkel.",
           `Das beschreibt genau die Eigenschaften dieser Figur.`,
@@ -436,6 +511,24 @@ const vierecke = L(5, {
     {
       id: "wahr-falsch",
       make: (rng, level) => {
+        if (level === 2) {
+          const wide = rng.int(3, 9), square = rng.int(0, 2) === 0;
+          const drawn = rng.int(1, 9), rest = square ? wide : drawn === wide ? drawn + 1 : drawn;
+          const long = wide + rest;
+          return task(
+            level,
+            "",
+            `Ein Rechteck ist ${long} cm lang und ${wide} cm breit. Du schneidest an einem Ende ein möglichst großes Quadrat ab. Wie viele Zentimeter bleiben von der langen Seite übrig? Und wie heißt das Viereck, das übrig bleibt, am genauesten?`,
+            [
+              num("Rest der langen Seite:", rest, "cm", 0, { slips: [{ value: wide, hint: `So lang ist die Seite des Quadrats. Wie viel bleibt von den ${long} cm übrig?` }] }),
+              pick("Das übrige Viereck ist …", ["ein Quadrat", "ein Rechteck", "ein Trapez"], square ? 0 : 1),
+            ],
+            `Das größte Quadrat ist so breit wie das Rechteck, also ${wide} cm. Zeichne den Schnitt ein.`,
+            `${long} cm − ${wide} cm = ${rest} cm. Übrig bleibt ein Viereck mit vier rechten Winkeln und den Seiten ${rest} cm und ${wide} cm.`,
+            `Es bleiben ${rest} cm, das Viereck ist ein ${square ? "Quadrat" : "Rechteck"}.`,
+            { long, wide },
+          );
+        }
         const items = [
           ["Jedes Quadrat ist ein Rechteck.", true],
           ["Jedes Rechteck ist ein Parallelogramm.", true],
@@ -446,28 +539,15 @@ const vierecke = L(5, {
           ["Jedes Parallelogramm ist ein Rechteck.", false],
         ] as const;
         const [claim, truth] = rng.pick(items);
-        const w = rng.int(3, 8), h = rng.int(1, 5);
-        const name = quadrilateral(w, h, 0, 0).name;
-        if (level === 1)
-          return task(
-            level,
-            `Stimmt die Aussage? ${claim}`,
-            "",
-            [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
-            "Überlege, welche Eigenschaften die erste Figur immer hat.",
-            truth ? "Die erste Figur hat alle Eigenschaften der zweiten." : "Die erste Figur muss nicht alle Eigenschaften der zweiten haben.",
-            truth ? "Wahr." : "Falsch.",
-            {},
-          );
         return task(
           level,
+          `Stimmt die Aussage? ${claim}`,
           "",
-          `Du faltest ein Papier zu einer Figur mit vier rechten Winkeln. Sie ist ${w} cm breit und ${h} cm hoch. Wie heißt sie am genauesten, und wie viele rechte Winkel hat sie?`,
-          [pick("Name:", ["Quadrat", "Rechteck", "Raute"], name === "Quadrat" ? 0 : 1), num("Rechte Winkel:", 4, "", 0)],
-          "Sind alle Seiten gleich lang?",
-          w === h ? "Beide Seiten sind gleich lang." : "Die Seiten sind verschieden lang.",
-          `Es ist ein ${name} mit 4 rechten Winkeln.`,
-          { w, h },
+          [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
+          "Überlege, welche Eigenschaften die erste Figur immer hat.",
+          truth ? "Die erste Figur hat alle Eigenschaften der zweiten." : "Die erste Figur muss nicht alle Eigenschaften der zweiten haben.",
+          truth ? "Wahr." : "Falsch.",
+          {},
         );
       },
     },
@@ -631,7 +711,7 @@ const winkel = L(7, {
     {
       id: "uhr",
       make: (rng, level) => {
-        const hour = rng.int(1, 5);
+        const hour = rng.int(7, 18);
         if (level === 1) {
           const parts = rng.pick([2, 3, 4, 6]);
           return task(
@@ -645,15 +725,17 @@ const winkel = L(7, {
             { parts },
           );
         }
+        const start = rng.int(1, 6) * 5, minutes = rng.int(2, 5) * 5;
+        const clock = (minute: number) => `${hour}:${String(minute).padStart(2, "0")} Uhr`;
         return task(
           level,
           "",
-          `Der große Zeiger einer Uhr steht auf 12, der kleine auf ${hour}. Der Abstand zwischen zwei Zahlen auf dem Zifferblatt beträgt 30°. Welchen Winkel schließen die Zeiger ein?`,
-          [num("Winkel:", hour * 30, "°", 0)],
-          "Zähle die Abstände zwischen den Zeigern.",
-          `${hour} · 30° = ${hour * 30}°.`,
-          `Der Winkel ist ${hour * 30}°.`,
-          { hour },
+          `Der große Zeiger einer Uhr dreht sich in 60 Minuten einmal ganz herum. Um wie viel Grad dreht er sich von ${clock(start)} bis ${clock(start + minutes)}?`,
+          [num("Winkel:", minutes * 6, "°", 0, { slips: [{ value: minutes, hint: "Das sind die Minuten. In 60 Minuten dreht sich der Zeiger um 360°." }, { value: (start + minutes) * 6, hint: `Der Zeiger startet nicht oben bei der 12, sondern bei ${start} Minuten.` }] })],
+          "Wie viele Minuten vergehen? Und um wie viel Grad dreht sich der Zeiger in einer Minute?",
+          `Es vergehen ${minutes} Minuten. 360° : 60 = 6° für jede Minute. ${minutes} · 6° = ${minutes * 6}°.`,
+          `Der Zeiger dreht sich um ${minutes * 6}°.`,
+          { start, minutes },
         );
       },
     },
@@ -697,6 +779,23 @@ const winkelpaare = L(8, {
     {
       id: "nebenwinkel-scheitelwinkel",
       make: (rng, level) => {
+        if (level === 2) {
+          const byFactor = rng.int(0, 1) === 0;
+          const factor = rng.pick([2, 3, 4, 5, 8, 9]), more = rng.int(2, 14) * 10;
+          const small = byFactor ? 180 / (factor + 1) : (180 - more) / 2;
+          return task(
+            level,
+            "",
+            `Zwei Geraden schneiden sich. Ein Winkel ist ${byFactor ? `${factor}-mal so groß wie` : `um ${more}° größer als`} sein Nebenwinkel. Wie groß ist der kleinere der beiden Winkel?`,
+            [num("Winkel:", small, "°", 0, { slips: [{ value: 180 - small, hint: "Das ist der größere der beiden Winkel." }, byFactor ? { value: 180 / factor, hint: `Der große Winkel hat ${factor} Teile, der kleine 1 Teil. Das sind zusammen ${factor + 1} Teile.` } : { value: 180 - more, hint: "So viel bleibt für beide Winkel zusammen, wenn du den Unterschied wegnimmst. Teile noch durch 2." }] })],
+            byFactor ? "Nebenwinkel sind zusammen 180°. Wie viele gleiche Teile sind das hier?" : "Nebenwinkel sind zusammen 180°. Nimm zuerst den Unterschied weg, dann sind beide gleich groß.",
+            byFactor
+              ? `Zusammen sind es 180° und ${factor + 1} gleiche Teile: 180° : ${factor + 1} = ${small}°. Probe: ${small}° + ${180 - small}° = 180°.`
+              : `180° − ${more}° = ${180 - more}°. ${180 - more}° : 2 = ${small}°. Probe: ${small}° + ${180 - small}° = 180°.`,
+            `Der kleinere Winkel misst ${small}°.`,
+            { small },
+          );
+        }
         const a = rng.int(4, 32) * 5;
         const kind = rng.int(0, 1);
         const answer = kind === 0 ? 180 - a : a;
@@ -704,7 +803,7 @@ const winkelpaare = L(8, {
         return task(
           level,
           `Zwei Geraden schneiden sich. Ein Winkel misst ${a}°. Wie groß ist sein ${word}?`,
-          `An einer Straßenkreuzung schneiden sich zwei gerade Straßen. Ein Winkel misst ${a}°. Wie groß ist der Winkel ${kind === 0 ? "direkt daneben" : "genau gegenüber"}?`,
+          "",
           [num("Winkel:", answer, "°", 0, { slips: [{ value: kind === 0 ? a : 180 - a, hint: kind === 0 ? "Das wäre der Scheitelwinkel. Nebenwinkel ergeben zusammen 180°." : "Das wäre der Nebenwinkel. Scheitelwinkel sind gleich groß." }] })],
           "Scheitelwinkel: gleich groß. Nebenwinkel: zusammen 180°.",
           kind === 0 ? `180° − ${a}° = ${180 - a}°.` : "Gegenüberliegende Winkel sind gleich groß.",
@@ -812,26 +911,37 @@ const koerper = L(9, {
     {
       id: "erkennen",
       make: (rng, level) => {
+        if (level === 2) {
+          // In these three bodies exactly three edges meet at every corner.
+          const at = rng.int(0, 2), body = SOLIDS[at];
+          const name = ["einem Würfel", "einem Quader", "einem dreiseitigen Prisma"][at];
+          const cuts = rng.int(1, 3), what = rng.pick(["Ecken", "Kanten", "Flächen"] as const);
+          const [before, after, way, slip] = {
+            Ecken: [body.ecken, body.ecken + 2 * cuts, `Jede abgeschnittene Ecke fällt weg, dafür kommen drei neue dazu: ${body.ecken} − ${cuts} + ${3 * cuts} = ${body.ecken + 2 * cuts}.`, { value: body.ecken + 3 * cuts, hint: "Die abgeschnittene Ecke selbst gibt es nicht mehr." }] as const,
+            Kanten: [body.kanten, body.kanten + 3 * cuts, `Um jede neue Dreiecksfläche liegen drei neue Kanten: ${body.kanten} + ${3 * cuts} = ${body.kanten + 3 * cuts}.`, { value: body.kanten, hint: "Die alten Kanten werden nur kürzer. Um jede neue Fläche kommen Kanten dazu." }] as const,
+            Flächen: [body.flaechen, body.flaechen + cuts, `Jeder Schnitt bringt eine neue Fläche: ${body.flaechen} + ${cuts} = ${body.flaechen + cuts}.`, { value: body.flaechen, hint: "Die neuen Dreiecke sind auch Flächen des Körpers." }] as const,
+          }[what];
+          return task(
+            level,
+            "",
+            `Von ${name} schneidest du ${cuts === 1 ? "an einer Ecke ein kleines Stück gerade ab. Dort entsteht" : `an ${cuts} Ecken jeweils ein kleines Stück gerade ab. Dort entsteht jedes Mal`} ein Dreieck. Wie viele ${what} hat der Körper jetzt?`,
+            [num(`${what}:`, after, "", 0, { slips: [slip] })],
+            "Stell dir ein Stück Käse vor und schneide in Gedanken eine Ecke ab. Was fällt weg, was kommt neu dazu?",
+            `Vorher waren es ${before} ${what}. ${way}`,
+            `Der Körper hat jetzt ${after} ${what}.`,
+            { cuts },
+          );
+        }
         const body = rng.pick(SOLIDS);
         const others = rng.shuffle(SOLIDS.filter((s) => s.name !== body.name && (s.ecken !== body.ecken || s.kanten !== body.kanten))).slice(0, 2);
-        const objects: Array<[string, string]> = [
-          ["eine Konservendose", "Zylinder"],
-          ["eine Eiswaffel", "Kegel"],
-          ["ein Fußball", "Kugel"],
-          ["eine Milchtüte", "Quader"],
-          ["ein Spielwürfel", "Würfel"],
-          ["ein Zelt mit dreieckigem Eingang", "Prisma (dreiseitig)"],
-        ];
-        const [thing, shape] = rng.pick(objects);
-        const options = [shape, ...rng.shuffle(SOLIDS.map((s) => s.name).filter((n) => n !== shape)).slice(0, 2)];
         return task(
           level,
           `Welcher Körper hat ${body.ecken} ${body.ecken === 1 ? "Ecke" : "Ecken"}, ${body.kanten} ${body.kanten === 1 ? "Kante" : "Kanten"} und ${body.flaechen} ${body.flaechen === 1 ? "Fläche" : "Flächen"}? Seine Begrenzung: ${body.form}.`,
-          `Welche Körperform passt am genauesten zu diesem Gegenstand: ${thing}?`,
-          [level === 1 ? pick("Körper:", [body.name, ...others.map((s) => s.name)], 0) : pick("Körper:", options, 0)],
+          "",
+          [pick("Körper:", [body.name, ...others.map((s) => s.name)], 0)],
           "Schau auf die Form der Flächen.",
-          level === 1 ? `${body.name}: ${body.form}.` : `${shape}: ${SOLIDS.find((s) => s.name === shape)?.form}.`,
-          level === 1 ? `Das ist: ${body.name}.` : `Es ist: ${shape}.`,
+          `${body.name}: ${body.form}.`,
+          `Das ist: ${body.name}.`,
           {},
         );
       },
@@ -961,15 +1071,19 @@ const schraegbild = L(11, {
             `${c2} cm`,
             { c1 },
           );
+        const wide = rng.int(3, 12), high = rng.int(3, 12), all = 4 * (wide + high + c1);
         return task(
           level,
           "",
-          `Im Schrägbild eines Quaders ist die schräge Kante ${c2} cm lang. Wie tief ist der Quader in Wirklichkeit? Und unter welchem Winkel ist die Kante gezeichnet?`,
-          [num("Tiefe:", c1, "cm", 0), num("Winkel:", 45, "°", 0)],
-          "Umgekehrt: Du verdoppelst.",
-          `${c2} cm · 2 = ${c1} cm.`,
-          `${c1} cm tief, 45°`,
-          { c2 },
+          `Ein Quader ist ${wide} cm breit und ${high} cm hoch. In seinem Schrägbild ist die schräge Kante ${c2} cm lang. Wie tief ist der Quader in Wirklichkeit, und wie lang sind seine zwölf Kanten in Wirklichkeit zusammen?`,
+          [
+            num("Tiefe:", c1, "cm", 0, { slips: [{ value: c2, hint: "So lang ist die Kante im Bild. In Wirklichkeit ist sie doppelt so lang." }] }),
+            num("Alle Kanten:", all, "cm", 0, { slips: [{ value: 4 * (wide + high + c2), hint: "Nimm für die Tiefe die wahre Länge, nicht die im Bild." }, { value: wide + high + c1, hint: "Jede dieser drei Längen kommt am Quader viermal vor." }] }),
+          ],
+          "Im Bild ist die Tiefe nur halb so lang. Jede der drei Längen kommt am Quader viermal vor.",
+          `Tiefe: 2 · ${c2} cm = ${c1} cm. Alle Kanten: 4 · (${wide} + ${high} + ${c1}) cm = ${all} cm.`,
+          `${c1} cm tief, alle Kanten zusammen ${all} cm`,
+          { c2, wide, high },
         );
       },
     },
@@ -1042,7 +1156,7 @@ const kopfgeometrie = L(12, {
       id: "spielwuerfel",
       make: (rng, level) => {
         const top = rng.int(1, 6);
-        const tosses = rng.int(2, 5);
+        const dice = rng.int(2, 5);
         const shown = `${top} ${top === 1 ? "Auge" : "Augen"}`;
         if (level === 1)
           return task(
@@ -1055,16 +1169,16 @@ const kopfgeometrie = L(12, {
             7 - top === 1 ? "Unten ist 1 Auge." : `Unten sind ${7 - top} Augen.`,
             { top },
           );
-        const hidden = 21 - top;
+        const both = 7 * dice, hidden = both - top;
         return task(
           level,
           "",
-          `Du kippst einen Spielwürfel ${tosses}-mal und er zeigt am Ende oben ${shown}. Wie viele Augen zeigen dann alle anderen fünf Seiten zusammen? Alle Seiten zusammen haben 21 Augen.`,
-          [num("Augen:", hidden, "", 0)],
-          "1 + 2 + 3 + 4 + 5 + 6 = 21",
-          `21 − ${top} = ${hidden}. Das Kippen ändert daran nichts.`,
+          `Du stapelst ${dice} Spielwürfel zu einem Turm. Ganz oben siehst du ${shown}. Alle anderen waagrechten Flächen sind verdeckt, auch die auf dem Tisch. Wie viele Augen haben die verdeckten Flächen zusammen?`,
+          [num("Augen:", hidden, "", 0, { slips: [{ value: both, hint: "Die oberste Fläche ist nicht verdeckt. Zieh sie ab." }, { value: 7 - top, hint: "Das ist nur der oberste Würfel. Darunter liegen noch mehr." }] })],
+          "Bei jedem Würfel ergeben die Fläche oben und die Fläche unten zusammen 7 Augen.",
+          `${dice} Würfel: ${dice} · 7 = ${both}. Ohne die oberste Fläche: ${both} − ${top} = ${hidden}.`,
           `${hidden} Augen`,
-          { top, tosses },
+          { top, dice },
         );
       },
     },
