@@ -99,8 +99,7 @@ const koordinaten = L(1, {
             { x, y },
           );
         }
-        const ax = rng.int(-9, 8), same = rng.int(-9, 9);
-        const bx = ax + rng.int(1, 9 - ax);
+        const ax = rng.int(-9, -1), bx = rng.int(1, 9), same = rng.int(-9, 9);
         return task(
           level,
           "",
@@ -169,23 +168,24 @@ const schreibweisen = L(2, {
             `${symbol} ist eine ${names[kind]}.`,
             { kind },
           );
-        const scenes: Array<[string, number]> = [
-          [`Ein Seil ist zwischen den Pfosten ${p} und ${q} gespannt.`, 0],
-          [`Ein Laser in ${p} sendet einen Strahl durch ${q}, der immer weiterläuft.`, 1],
-          [`Du denkst dir die Linie durch ${p} und ${q} nach beiden Seiten unbegrenzt verlängert.`, 2],
-          [`Eine Sehne des Bogens reicht von ${p} bis ${q}.`, 0],
-          [`Vom Leuchtturm ${p} aus geht ein Lichtstrahl über die Boje ${q} hinaus.`, 1],
-        ];
-        const [scene, answer] = rng.pick(scenes);
+        // Three points in a row; the end of a line decides what still lies on it.
+        const [first, middle, last] = rng.pick([["A", "B", "C"], ["P", "Q", "R"], ["K", "L", "M"]] as const);
+        const forward = rng.int(0, 1) === 0;
+        const [near, far] = forward ? [first, last] : [last, first];
+        const through = rng.shuffle([`[${near}${middle}`, `${first}${middle}`, `[${first}${last}]`, `${middle}${last}`]).slice(0, 2);
+        const [short, why] = rng.pick([
+          [`[${near}${middle}]`, `Die Strecke [${near}${middle}] endet in ${middle}. ${far} liegt dahinter.`],
+          [`[${middle}${near}`, `Die Halbgerade [${middle}${near} beginnt in ${middle} und läuft über ${near}, also von ${far} weg.`],
+        ] as const);
         return task(
           level,
           "",
-          `${scene} Welche Schreibweise passt?`,
-          [pick("Schreibweise:", [`[${p}${q}]`, `[${p}${q}`, `${p}${q}`], answer)],
-          "Überlege, wo die Linie anfängt und wo sie aufhört.",
-          `Die Linie hat ${["zwei Endpunkte", "einen Endpunkt", "keinen Endpunkt"][answer]}.`,
-          `Es passt ${[`[${p}${q}]`, `[${p}${q}`, `${p}${q}`][answer]}.`,
-          { answer },
+          `Auf einer Geraden liegen der Reihe nach die Punkte ${first}, ${middle} und ${last}. Welche Linie enthält den Punkt ${far} nicht?`,
+          [pick("Linie:", [short, ...through], 0)],
+          "Zeichne die drei Punkte. Überlege bei jeder Linie, wo sie anfängt und ob sie irgendwo aufhört.",
+          why,
+          `${short} enthält den Punkt ${far} nicht.`,
+          { forward: forward ? 1 : 0 },
         );
       },
     },
@@ -306,21 +306,19 @@ const lotAbstand = L(3, {
             { pick01 },
           );
         }
-        const [first, second, answer, why] = rng.pick([
-          ["g ∥ h", "h ∥ k", 0, "Alle drei Geraden verlaufen in derselben Richtung."],
-          ["g ⊥ h", "h ⊥ k", 0, "Zwei Senkrechte auf derselben Geraden sind parallel."],
-          ["g ∥ h", "h ⊥ k", 1, "k steht senkrecht auf h und damit auch auf der dazu parallelen Geraden g."],
-          ["g ⊥ h", "h ∥ k", 1, "k verläuft wie h und steht darum ebenfalls senkrecht auf g."],
-        ] as const);
+        // 0 is parallel, 1 is perpendicular; at least one right angle.
+        const turns = rng.pick([[0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]] as const);
+        const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
+        const toK = turns[0] + turns[1], toM = toK + turns[2];
         return task(
           level,
           "",
-          `In einer Ebene gilt ${first} und ${second}. Wie liegen g und k zueinander?`,
-          [pick("g und k sind …", options, answer)],
-          "Zeichne eine kleine Skizze mit drei Geraden.",
-          why,
-          `g und k sind ${options[answer]}.`,
-          { answer },
+          `In einer Ebene gilt g ${sign[0]} h, h ${sign[1]} k und k ${sign[2]} m. Wie liegen die Geraden zueinander?`,
+          [pick("g und k sind …", options, toK % 2), pick("g und m sind …", options, toM % 2)],
+          "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
+          `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. Von g bis k kommt ⊥ ${toK}-mal vor, von g bis m ${toM}-mal. Bei einer geraden Anzahl sind die Geraden parallel.`,
+          `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
+          { toK, toM },
         );
       },
     },
@@ -619,19 +617,28 @@ const orte = L(6, {
             { radius, x, y },
           );
         }
-        const limit = rng.int(2, 6) * 100;
-        const metres = rng.int(1, 9) * 100;
-        const roadAllowed = metres <= limit;
-        return task(
-          level,
-          "",
-          `Eine Stadt erlaubt neue Spielplätze nur im Streifen von höchstens ${limit} m Abstand zur Hauptstraße g. Ein Grundstück liegt ${metres} m von g entfernt. Ist es zulässig?`,
-          [pick("Zulässig:", ["ja", "nein"], roadAllowed ? 0 : 1)],
-          "Alle zulässigen Orte liegen zwischen den beiden Parallelen im Abstand " + limit + " m.",
-          `Das Grundstück hat ${metres} m Abstand, erlaubt sind höchstens ${limit} m.`,
-          roadAllowed ? "Ja, das Grundstück ist zulässig." : "Nein, es liegt außerhalb des Streifens.",
-          { limit, metres },
-        );
+        const near = rng.int(3, 6) * 100, away = rng.int(2, 4) * 50;
+        // One place fits, one lies too close to the road, one too far from the school.
+        const places = [
+          [near - rng.int(0, 2) * 50, away + rng.int(0, 2) * 50],
+          [near - rng.int(1, 3) * 50, away - 50],
+          [near + rng.int(1, 2) * 50, away + rng.int(1, 3) * 50],
+        ];
+        const order = rng.shuffle([0, 1, 2]);
+        const letter = (kind: number) => "ABC"[order.indexOf(kind)];
+        return {
+          ...task(
+            level,
+            "",
+            `Ein Spielplatz soll höchstens ${near} m von der Schule S und mindestens ${away} m von der Straße g entfernt sein. Welcher Platz passt?`,
+            [pick("Es passt:", ["Platz A", "Platz B", "Platz C"], order.indexOf(0))],
+            "Prüfe bei jedem Platz beide Bedingungen: Kreis um S und Streifen an der Straße g.",
+            `Platz ${letter(1)} liegt zu nah an der Straße, Platz ${letter(2)} zu weit weg von der Schule.`,
+            `Nur Platz ${letter(0)} erfüllt beide Bedingungen.`,
+            { near, away },
+          ),
+          given: order.map((kind, i) => `Platz ${"ABC"[i]}: ${places[kind][0]} m bis S, ${places[kind][1]} m bis g`),
+        };
       },
     },
   ],
@@ -912,17 +919,29 @@ const eigenschaften = L(9, {
     {
       id: "jedes-ist",
       make: (rng, level) => {
-        const pool: ReadonlyArray<readonly [string, boolean, string]> = level === 1 ? VIERECK_TRUE : VIERECK_TRANSFER;
-        const [claim, truth, why] = rng.pick(pool);
+        if (level === 1) {
+          const [claim, truth, why] = rng.pick(VIERECK_TRUE);
+          return task(
+            level,
+            `Stimmt die Aussage? ${claim}`,
+            "",
+            [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
+            "Prüfe alle Eigenschaften der zweiten Figur an der ersten.",
+            why,
+            truth ? "Die Aussage ist wahr." : "Die Aussage ist falsch.",
+            { truth: truth ? 1 : 0 },
+          );
+        }
+        const [claim, , why] = rng.pick(VIERECK_TRANSFER.filter(([, truth]) => !truth));
+        const others = rng.shuffle(VIERECK_TRANSFER.filter(([, truth]) => truth)).slice(0, 2);
         return task(
           level,
-          `Stimmt die Aussage? ${claim}`,
-          `Prüfe mit den Eigenschaften der Vierecke und nenne im Kopf ein Gegenbeispiel, falls die Aussage falsch ist: ${claim}`,
-          [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
-          "Prüfe alle Eigenschaften der zweiten Figur an der ersten.",
+          "",
+          "Zwei dieser Aussagen sind wahr. Welche ist falsch?",
+          [pick("Falsch ist:", [claim, ...others.map(([text]) => text)], 0)],
+          "Suche zu jeder Aussage im Kopf ein Gegenbeispiel: ein Viereck, das den Anfang erfüllt und das Ende nicht.",
           why,
-          truth ? "Die Aussage ist wahr." : "Die Aussage ist falsch.",
-          { truth: truth ? 1 : 0 },
+          `Falsch ist: ${claim}`,
         );
       },
     },

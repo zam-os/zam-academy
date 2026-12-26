@@ -102,29 +102,21 @@ const laengeMasse = L1(1, {
             { k, factor },
           );
         }
-        if (length) {
-          const km = rng.int(2, 42), m = rng.int(1, 999);
-          return task(
-            level,
-            "",
-            `Ein Wanderweg ist ${km} km ${m} m lang. Wie viele Meter sind das?`,
-            [num("Länge:", km * 1000 + m, "m", 0)],
-            "Erst die Kilometer umrechnen, dann die Meter dazurechnen.",
-            `${km} · 1.000 m = ${n0(km * 1000)} m, dann ${m} m dazu.`,
-            `Der Weg ist ${n0(km * 1000 + m)} m lang.`,
-            { km, m },
-          );
-        }
-        const t = rng.int(3, 28), kg = rng.int(1, 999);
+        // The smaller part is larger in the second size, so the units cannot be subtracted one by one.
+        const big = rng.int(6, 28), less = rng.int(2, big - 2), part = rng.int(2, 8) * 50, more = part + rng.int(2, 10) * 50;
+        const all = big * 1000 + part, used = less * 1000 + more;
+        const [text, name, unit, result] = length
+          ? [`Ein Wanderweg ist ${big} km ${part} m lang. Du bist schon ${less} km ${more} m gegangen. Wie viele Meter fehlen noch?`, "Noch:", "m", `Es fehlen noch ${n0(all - used)} m.`]
+          : [`Ein Lastwagen darf mit Ladung ${big} t ${part} kg wiegen. Leer wiegt er ${less} t ${more} kg. Wie viele Kilogramm darf er laden?`, "Ladung:", "kg", `Er darf ${n0(all - used)} kg laden.`];
         return task(
           level,
           "",
-          `Ein Lastwagen wiegt ${t} t ${kg} kg. Wie viele Kilogramm sind das?`,
-          [num("Masse:", t * 1000 + kg, "kg", 0)],
-          "Erst die Tonnen umrechnen, dann die Kilogramm dazurechnen.",
-          `${t} · 1.000 kg = ${n0(t * 1000)} kg, dann ${kg} kg dazu.`,
-          `Der Lastwagen wiegt ${n0(t * 1000 + kg)} kg.`,
-          { t, kg },
+          text,
+          [num(name, all - used, unit, 0, { slips: [{ value: (big - less) * 1000 + (more - part), hint: `Rechne zuerst beide Größen ganz in ${unit} um. Dann subtrahierst du.` }] })],
+          `Rechne beide Größen ganz in ${unit} um und subtrahiere dann.`,
+          `${n0(all)} ${unit} − ${n0(used)} ${unit} = ${n0(all - used)} ${unit}.`,
+          result,
+          { all, used },
         );
       },
     },
@@ -275,15 +267,19 @@ const geldZeit = L1(2, {
             `Es sind ${span} min.`,
             { startH, startMin, span },
           );
+        const school = rng.pick([465, 470, 480, 485, 490]);
+        const walk = rng.int(3, 9) * 5, ready = rng.int(6, 12) * 5;
+        const leave = school - walk, up = leave - ready;
+        const at = (minutes: number) => clock(Math.floor(minutes / 60), minutes % 60);
         return task(
           level,
           "",
-          `Ein Zug fährt um ${clock(startH, startMin)} ab und kommt um ${clock(endH, endMin)} an. Wie lange dauert die Fahrt in Minuten?`,
-          [num("Dauer:", span, "min", 0)],
-          hint,
-          way,
-          `Die Fahrt dauert ${span} min.`,
-          { startH, startMin, span },
+          `Du willst um ${at(school)} in der Schule sein. Der Weg dauert ${walk} Minuten. Vorher brauchst du ${ready} Minuten zum Fertigmachen. Wann musst du aufstehen?`,
+          [num("Stunde:", Math.floor(up / 60), "Uhr", 0), num("Minute:", up % 60, "", 0)],
+          "Rechne rückwärts: Zieh erst den Weg ab, dann das Fertigmachen. Eine Stunde hat 60 Minuten.",
+          `${at(school)} − ${walk} min = ${at(leave)}. ${at(leave)} − ${ready} min = ${at(up)}.`,
+          `Du musst um ${at(up)} aufstehen.`,
+          { school, walk, ready },
         );
       },
     },
@@ -347,15 +343,18 @@ const kommaschreibweise = L1(3, {
             `${comma(value, digits)} ${big} = ${n0(whole * base + part)} ${small}`,
             { whole, part, base },
           );
+        // A zero right after the comma is the place where most mistakes happen.
+        const few = rng.int(1, base / 10 - 1);
+        const inSmall = whole * base + few;
         return task(
           level,
           "",
-          `Schreibe die Größe ${n0(whole * base + part)} ${small} in Kommaschreibweise mit der Einheit ${big}.`,
-          [num(`${big}:`, value, big, digits, { slips: [{ value: whole * base + part, hint: "Das ist die Maßzahl in der kleineren Einheit. Das Komma fehlt noch." }] })],
+          `Schreibe die Größe ${n0(inSmall)} ${small} in Kommaschreibweise mit der Einheit ${big}.`,
+          [num(`${big}:`, inSmall / base, big, digits, { slips: [{ value: inSmall, hint: "Das ist die Maßzahl in der kleineren Einheit. Das Komma fehlt noch." }, { value: whole + few / (base / 10), hint: "Nach dem Komma fehlt eine Null. Prüfe die Stellen mit der Einheitentafel." }] })],
           `Teile durch ${n0(base)}: Das Komma rückt ${digits} Stellen nach links.`,
-          `${n0(whole * base + part)} : ${n0(base)}.`,
-          `${n0(whole * base + part)} ${small} = ${comma(value, digits)} ${big}`,
-          { whole, part, base },
+          `${n0(inSmall)} : ${n0(base)}. Das sind ${whole} ${big} und ${few} ${small}.`,
+          `${n0(inSmall)} ${small} = ${comma(inSmall / base, digits)} ${big}`,
+          { whole, part: few, base },
         );
       },
     },
@@ -375,17 +374,17 @@ const kommaschreibweise = L1(3, {
             `Die Schnur ist ${comma(value, 2)} m lang.`,
             { m, cm },
           );
-        const kg = rng.int(1, 12), g = rng.int(5, 999);
-        const inKg = (kg * 1000 + g) / 1000;
+        const kg = rng.int(1, 12), tens = rng.int(1, 9), hundreds = rng.int(1, 9);
+        const first = kg * 1000 + tens * 10, second = kg * 1000 + hundreds * 100;
         return task(
           level,
           "",
-          `Auf dem Paket steht ${comma(inKg, 3)} kg. Wie viele Gramm wiegt es?`,
-          [num("Masse:", kg * 1000 + g, "g", 0)],
-          "1 kg = 1.000 g. Hinter dem Komma stehen drei Stellen.",
-          `${kg} kg = ${n0(kg * 1000)} g, dazu ${g} g.`,
-          `Es wiegt ${n0(kg * 1000 + g)} g.`,
-          { kg, g },
+          `Ein Paket wiegt ${comma(first / 1000, 2)} kg, ein anderes ${kg} kg ${hundreds * 100} g. Um wie viel Gramm ist das zweite schwerer?`,
+          [num("Unterschied:", second - first, "g", 0, { slips: [{ value: hundreds * 100 - tens, hint: `${comma(first / 1000, 2)} kg sind nicht ${kg} kg ${tens} g. Prüfe die Stellen mit der Einheitentafel.` }] })],
+          "Rechne beide Massen in Gramm um. Hinter dem Komma stehen erst die Hunderter, dann die Zehner.",
+          `${comma(first / 1000, 2)} kg = ${n0(first)} g und ${kg} kg ${hundreds * 100} g = ${n0(second)} g.`,
+          `Das zweite Paket ist um ${second - first} g schwerer.`,
+          { kg, tens, hundreds },
         );
       },
     },
@@ -427,6 +426,40 @@ const rechnenMitGroessen = L1(4, {
   ),
   exercises: [
     {
+      id: "vervielfachen-teilen",
+      make: (rng, level) => {
+        if (level === 1) {
+          const kg = rng.int(1, 9), g = rng.int(1, 9) * 100, k = rng.int(2, 9);
+          const total = (kg * 1000 + g) * k;
+          return task(
+            level,
+            `Berechne ${k} · ${kg} kg ${g} g. Gib das Ergebnis in Gramm an.`,
+            "",
+            [num("Masse:", total, "g", 0)],
+            "Rechne zuerst in Gramm um, dann vervielfache die Maßzahl.",
+            `${kg} kg ${g} g = ${n0(kg * 1000 + g)} g. ${k} · ${n0(kg * 1000 + g)} g.`,
+            `Das Ergebnis ist ${n0(total)} g.`,
+            { kg, g, k },
+          );
+        }
+        const piece = rng.pick([20, 25, 40, 50, 75, 80]);
+        const count = rng.int(6, 40);
+        const lengthCm = piece * count;
+        const canMeters = lengthCm % 100 === 0;
+        const shown = canMeters ? `${n0(lengthCm / 100)} m` : `${n0(lengthCm)} cm`;
+        return task(
+          level,
+          "",
+          `Eine Rolle Band ist ${shown} lang. Du schneidest Stücke von je ${piece} cm ab. Wie viele Stücke entstehen?`,
+          [num("Stücke:", count, "", 0)],
+          "Größe durch Größe: Rechne beide in dieselbe Einheit um. Das Ergebnis hat keine Einheit.",
+          `${n0(lengthCm)} cm : ${piece} cm = ${count}.`,
+          `Es entstehen ${count} Stücke.`,
+          { piece, count },
+        );
+      },
+    },
+    {
       id: "gemischte-einheiten",
       make: (rng, level) => {
         if (level === 1 && rng.int(0, 1) === 0) {
@@ -460,16 +493,17 @@ const rechnenMitGroessen = L1(4, {
             { m, cm1, cm2 },
           );
         }
-        const paid = rng.pick([10, 20, 50]);
-        const cents = rng.int(3, 18) * 25 + rng.int(4, 40) * 5;
+        const count = rng.int(2, 4), book = rng.int(9, 39) * 5, block = rng.int(24, 79) * 5;
+        const cents = count * book + block;
+        const paid = cents < 1000 ? 10 : 20;
         const change = paid * 100 - cents;
         return task(
           level,
           "",
-          `Ein Einkauf kostet ${comma(cents / 100, 2)} €. Du zahlst mit einem ${paid}-€-Schein. Wie viel Rückgeld bekommst du?`,
-          [num("Rückgeld:", change / 100, "€", 2)],
-          "Subtrahiere stellengerecht mit dem Komma untereinander.",
-          `${comma(paid, 2)} € − ${comma(cents / 100, 2)} €.`,
+          `Du kaufst ${count} Hefte zu je ${comma(book / 100, 2)} € und einen Block für ${comma(block / 100, 2)} €. Du zahlst mit einem ${paid}-€-Schein. Wie viel Rückgeld bekommst du?`,
+          [num("Rückgeld:", change / 100, "€", 2, { slips: [{ value: paid - (book + block) / 100, hint: `Du kaufst ${count} Hefte, nicht nur eines.` }, { value: cents / 100, hint: "So viel kostet der Einkauf. Gefragt ist das Rückgeld." }] })],
+          "Berechne zuerst den Preis für den ganzen Einkauf. Zieh ihn dann vom Schein ab.",
+          `${count} · ${comma(book / 100, 2)} € + ${comma(block / 100, 2)} € = ${comma(cents / 100, 2)} €. ${comma(paid, 2)} € − ${comma(cents / 100, 2)} € = ${comma(change / 100, 2)} €.`,
           `Du bekommst ${comma(change / 100, 2)} € zurück.`,
           { paid, cents },
         );
@@ -493,51 +527,19 @@ const rechnenMitGroessen = L1(4, {
             { total, parts },
           );
         }
-        const each = rng.int(2, 9);
-        const metres = each * parts;
+        const pieces = rng.int(3, 8), long = rng.int(17, 60) * 5;
+        const rest = pieces * long;
+        const metres = Math.ceil((rest + 45) / 100);
+        const cut = metres * 100 - rest;
         return task(
           level,
           "",
-          `Eine Leine von ${metres} m Länge wird in ${parts} gleich lange Stücke geschnitten. Wie lang ist ein Stück?`,
-          [num("Ein Stück:", each, "m", 0)],
-          "Größe durch Zahl: Das Ergebnis hat wieder eine Einheit.",
-          `${metres} m : ${parts} = ${each} m.`,
-          `Ein Stück ist ${each} m lang.`,
-          { metres, parts },
-        );
-      },
-    },
-    {
-      id: "vervielfachen-teilen",
-      make: (rng, level) => {
-        if (level === 1) {
-          const kg = rng.int(1, 9), g = rng.int(1, 9) * 100, k = rng.int(2, 9);
-          const total = (kg * 1000 + g) * k;
-          return task(
-            level,
-            `Berechne ${k} · ${kg} kg ${g} g. Gib das Ergebnis in Gramm an.`,
-            "",
-            [num("Masse:", total, "g", 0)],
-            "Rechne zuerst in Gramm um, dann vervielfache die Maßzahl.",
-            `${kg} kg ${g} g = ${n0(kg * 1000 + g)} g. ${k} · ${n0(kg * 1000 + g)} g.`,
-            `Das Ergebnis ist ${n0(total)} g.`,
-            { kg, g, k },
-          );
-        }
-        const piece = rng.pick([20, 25, 40, 50, 75, 80]);
-        const count = rng.int(6, 40);
-        const lengthCm = piece * count;
-        const canMeters = lengthCm % 100 === 0;
-        const shown = canMeters ? `${n0(lengthCm / 100)} m` : `${n0(lengthCm)} cm`;
-        return task(
-          level,
-          "",
-          `Eine Rolle Band ist ${shown} lang. Du schneidest Stücke von je ${piece} cm ab. Wie viele Stücke entstehen?`,
-          [num("Stücke:", count, "", 0)],
-          "Größe durch Größe: Rechne beide in dieselbe Einheit um. Das Ergebnis hat keine Einheit.",
-          `${n0(lengthCm)} cm : ${piece} cm = ${count}.`,
-          `Es entstehen ${count} Stücke.`,
-          { piece, count },
+          `Von einer ${metres} m langen Leine schneidest du ${cut} cm ab. Den Rest teilst du in ${pieces} gleich lange Stücke. Wie viele Zentimeter ist ein Stück lang?`,
+          [num("Ein Stück:", long, "cm", 0, { slips: [{ value: (metres * 100) / pieces, hint: `Zieh zuerst die ${cut} cm ab.` }] })],
+          "Rechne die Leine in Zentimeter um und zieh das abgeschnittene Stück ab. Teile erst dann.",
+          `${n0(metres * 100)} cm − ${cut} cm = ${n0(rest)} cm. ${n0(rest)} cm : ${pieces} = ${long} cm.`,
+          `Ein Stück ist ${long} cm lang.`,
+          { metres, cut, pieces },
         );
       },
     },
@@ -603,16 +605,17 @@ const schaetzen = L1(5, {
             `Passend ist ${options[0]}.`,
             { index: items.findIndex((i) => i[0] === question) },
           );
-        const floors = rng.int(4, 28);
+        const door = rng.int(3, 5), times = rng.int(4, 9);
+        const house = door * times;
         return task(
           level,
           "",
-          `Ein Hochhaus hat ${floors} Stockwerke. Schätze seine Höhe mit einer Bezugsgröße von 3 m pro Stockwerk.`,
-          [num("Höhe:", floors * 3, "m", 0)],
-          "Stockwerke mal Bezugsgröße.",
-          `${floors} · 3 m = ${floors * 3} m.`,
-          `Das Haus ist etwa ${floors * 3} m hoch.`,
-          { floors },
+          `Auf einem Foto ist eine Haustür ${door} cm hoch, das ganze Haus ${house} cm. Wie viele Meter ist das Haus in Wirklichkeit ungefähr hoch? Nutze als Bezugsgröße: Eine Tür ist etwa 2 m hoch.`,
+          [num("Höhe:", times * 2, "m", 0, { slips: [{ value: times, hint: "So oft passt die Tür übereinander. Rechne jetzt mit der echten Türhöhe." }, { value: house * 2, hint: "Prüfe zuerst, wie oft die Tür auf dem Foto in das Haus passt." }] })],
+          "Miss mit der Tür: Wie oft passt sie auf dem Foto übereinander?",
+          `${house} cm : ${door} cm = ${times}. Das Haus ist ${times}-mal so hoch wie die Tür: ${times} · 2 m = ${times * 2} m.`,
+          `Das Haus ist etwa ${times * 2} m hoch.`,
+          { door, times },
         );
       },
     },
@@ -632,18 +635,17 @@ const schaetzen = L1(5, {
             { steps },
           );
         }
-        const floors = rng.int(3, 8);
-        const honest = rng.int(0, 1) === 0;
-        const claim = honest ? floors * 3 : floors * 30;
+        const km = rng.int(2, 6), lanes = rng.int(2, 3), each = rng.pick([5, 8, 10]);
+        const row = (km * 1000) / each;
         return task(
           level,
           "",
-          `Lena liest: „Unsere Schule ist ein Gebäude mit ${floors} Stockwerken und ${claim} m Höhe.“ Kann diese Angabe stimmen?`,
-          [pick("Die Angabe …", ["kann stimmen", "kann nicht stimmen"], honest ? 0 : 1)],
-          "Ein Stockwerk ist etwa 3 m hoch.",
-          `Schätzung: ${floors} · 3 m = ${floors * 3} m.`,
-          honest ? "Die Angabe kann stimmen." : "Die Angabe kann nicht stimmen: Sie ist 10-mal zu groß.",
-          { floors, claim },
+          `Ein Stau ist ${km} km lang. Auf ${lanes} Spuren steht ein Auto hinter dem anderen. Ein Auto braucht mit Abstand etwa ${each} m. Wie viele Autos stehen ungefähr im Stau?`,
+          [num("Autos:", row * lanes, "", 0, { slips: [{ value: row, hint: `Das sind die Autos auf einer Spur. Es gibt ${lanes} Spuren.` }] })],
+          "Wie viele Autos passen auf eine Spur? Rechne dafür die Kilometer in Meter um.",
+          `Eine Spur: ${n0(km * 1000)} m : ${each} m = ${n0(row)}. ${lanes} Spuren: ${lanes} · ${n0(row)} = ${n0(row * lanes)}.`,
+          `Es stehen etwa ${n0(row * lanes)} Autos im Stau.`,
+          { km, lanes, each },
         );
       },
     },
@@ -732,29 +734,25 @@ const dreisatz = L1(6, {
             { g, each, kids, target },
           );
         }
-        const proportional = rng.int(0, 1) === 0;
-        const [text, why] = rng.pick(
-          proportional
-            ? [
-                ["1 kg Äpfel kostet 3 €. Passt der Dreisatz für 4 kg?", "4 kg kosten viermal so viel: 12 €."],
-                ["Eine Maschine füllt in 1 Stunde 200 Flaschen. Passt der Dreisatz für 3 Stunden?", "In 3 Stunden füllt sie dreimal so viele: 600 Flaschen."],
-                ["Ein Buch ist 3 cm dick. Passt der Dreisatz für einen Stapel aus 5 gleichen Büchern?", "Der Stapel ist fünfmal so hoch: 15 cm."],
-              ]
-            : [
-                ["Ein Kind läuft 100 m in 20 Sekunden. Passt der Dreisatz für 10 km?", "So schnell hält das Kind nicht durch. Auf 10 km wird es langsamer."],
-                ["Ein Kind singt ein Lied in 3 Minuten. Passt der Dreisatz für 4 Kinder, die es gemeinsam singen?", "Gemeinsam dauert das Lied genauso lange: 3 Minuten."],
-                ["Mit 5 Jahren ist Mia 110 cm groß. Passt der Dreisatz für ihre Größe mit 10 Jahren?", "Mit 10 Jahren ist sie nicht doppelt so groß, also nicht 220 cm."],
-              ],
-        );
+        const fits = [
+          "1 kg Äpfel kostet 3 €. Was kosten 4 kg?",
+          "Eine Maschine füllt in 1 Stunde 200 Flaschen. Wie viele füllt sie in 3 Stunden?",
+          "Ein Buch ist 3 cm dick. Wie hoch ist ein Stapel aus 5 gleichen Büchern?",
+          "Ein Zug fährt gleichmäßig 80 km in 1 Stunde. Wie weit kommt er in 2 Stunden?",
+        ];
+        const [question, why] = rng.pick([
+          ["Ein Kind läuft 100 m in 20 Sekunden. Wie lange braucht es für 10 km?", "So schnell hält das Kind nicht durch. Auf 10 km wird es langsamer."],
+          ["Ein Kind singt ein Lied in 3 Minuten. Wie lange brauchen 4 Kinder, die es gemeinsam singen?", "Gemeinsam dauert das Lied genauso lange: 3 Minuten."],
+          ["Mit 5 Jahren ist Mia 110 cm groß. Wie groß ist sie mit 10 Jahren?", "Mit 10 Jahren ist sie nicht doppelt so groß, also nicht 220 cm."],
+        ]);
         return task(
           level,
           "",
-          `${text} Verdoppelt sich mit der einen Größe auch die andere?`,
-          [pick("Der Dreisatz passt:", ["ja", "nein"], proportional ? 0 : 1)],
-          "Stelle dir die doppelte erste Größe vor. Was passiert mit der zweiten?",
+          "Bei zwei Fragen hilft der Dreisatz. Bei welcher hilft er nicht?",
+          [pick("Der Dreisatz passt nicht:", [question, ...rng.shuffle(fits).slice(0, 2)], 0)],
+          "Stelle dir die doppelte erste Größe vor. Verdoppelt sich dann auch die zweite?",
           why,
-          proportional ? "Ja, der Dreisatz passt." : "Nein, der Dreisatz passt hier nicht.",
-          { proportional: proportional ? 1 : 0 },
+          `Der Dreisatz passt nicht: ${question}`,
         );
       },
     },
@@ -907,16 +905,18 @@ const rechteckFlaeche = L2(8, {
             `A = ${a * b} cm²`,
             { a, b },
           );
-        const roomA = rng.int(6, 12), roomB = rng.int(4, 6);
+        const [longA, wideA, longB, wideB] = [rng.int(5, 9), rng.int(3, 5), rng.int(4, 8), rng.int(2, 4)];
+        const price = rng.pick([10, 12, 15, 20]);
+        const area = longA * wideA + longB * wideB;
         return task(
           level,
           "",
-          `Ein Klassenzimmer ist ${roomA} m lang und ${roomB} m breit. Wie viele Quadratmeter Teppich werden gebraucht?`,
-          [num("Teppich:", roomA * roomB, "m²", 0)],
-          "Der Teppich bedeckt die ganze Fläche.",
-          `${roomA} m · ${roomB} m = ${roomA * roomB} m².`,
-          `Es werden ${roomA * roomB} m² gebraucht.`,
-          { roomA, roomB },
+          `Zwei Zimmer bekommen Teppich. Eines ist ${longA} m lang und ${wideA} m breit, das andere ${longB} m lang und ${wideB} m breit. 1 m² Teppich kostet ${price} €. Wie viel kostet der Teppich zusammen?`,
+          [num("Kosten:", area * price, "€", 0, { slips: [{ value: area, hint: "So viele Quadratmeter sind es. Gefragt ist der Preis." }, { value: longA * wideA * price, hint: "Das ist der Preis für das erste Zimmer. Das zweite fehlt noch." }] })],
+          "Berechne zuerst beide Flächeninhalte und addiere sie. Dann kommt der Preis.",
+          `${longA} · ${wideA} + ${longB} · ${wideB} = ${area}, also ${area} m². ${area} · ${price} € = ${n0(area * price)} €.`,
+          `Der Teppich kostet ${n0(area * price)} €.`,
+          { area, price },
         );
       },
     },
@@ -1098,23 +1098,17 @@ const umfangFlaeche = L2(10, {
             `U = ${2 * (a + b)} cm, A = ${a * b} cm²`,
             { a, b },
           );
-        const [long, wide] = [Math.max(a, b) * 5, Math.min(a, b) * 5];
-        const [rim, inside] = [2 * (long + wide), long * wide];
-        const place = `Ein Sportplatz ist ${long} m lang und ${wide} m breit.`;
-        const scenes = [
-          { label: "Zaun:", text: `${place} Um ihn herum wird ein Zaun gebaut. Wie viele Meter Zaun braucht man?`, answer: rim, unit: "m", slip: inside, hint: "Das ist der Flächeninhalt. Der Zaun läuft aber um den Rand.", why: `Der Zaun läuft um den Rand: 2 · ${long} m + 2 · ${wide} m = ${n0(rim)} m.` },
-          { label: "Rasen:", text: `${place} Er wird neu eingesät. Wie viele Quadratmeter Rasen sind das?`, answer: inside, unit: "m²", slip: rim, hint: "Das ist der Umfang. Der Rasen wächst aber innen.", why: `Der Rasen füllt das Innere: ${long} m · ${wide} m = ${n0(inside)} m².` },
-        ];
-        const { label, text, answer, unit, slip, hint, why } = rng.pick(scenes);
+        const long = rng.int(8, 25), wide = rng.int(3, long - 1);
+        const fence = 2 * (long + wide);
         return task(
           level,
           "",
-          text,
-          [num(label, answer, unit, 0, { slips: [{ value: slip, hint }] })],
-          "Überlege: Rand oder Innenfläche?",
-          why,
-          `Es sind ${n0(answer)} ${unit}.`,
-          { a, b },
+          `Um einen rechteckigen Garten läuft ein ${fence} m langer Zaun. Der Garten ist ${long} m lang. Wie groß ist sein Flächeninhalt?`,
+          [num("A =", long * wide, "m²", 0, { slips: [{ value: wide, hint: "Das ist die Breite. Berechne damit den Flächeninhalt." }, { value: long * (fence - long), hint: "Der Zaun läuft an vier Seiten entlang: zweimal an der Länge und zweimal an der Breite." }] })],
+          "Der Zaun ist der Umfang. Finde damit zuerst die Breite des Gartens.",
+          `Halber Umfang: ${fence} m : 2 = ${long + wide} m. Breite: ${long + wide} m − ${long} m = ${wide} m. A = ${long} m · ${wide} m.`,
+          `A = ${n0(long * wide)} m²`,
+          { long, wide },
         );
       },
     },
@@ -1141,11 +1135,11 @@ const umfangFlaeche = L2(10, {
         return task(
           level,
           "",
-          `Zwei Rechtecke haben beide den Umfang ${2 * half} m. Rechteck 1 ist ${first} m breit, Rechteck 2 ist ${second} m breit. Welches hat den größeren Flächeninhalt?`,
-          [pick("Größer ist …", ["Rechteck 1", "Rechteck 2"], firstArea > secondArea ? 0 : 1)],
+          `Zwei Rechtecke haben beide den Umfang ${2 * half} m. Rechteck 1 ist ${first} m breit, Rechteck 2 ist ${second} m breit. Um wie viele Quadratmeter unterscheiden sich ihre Flächeninhalte?`,
+          [num("Unterschied:", Math.abs(firstArea - secondArea), "m²", 0)],
           "Berechne zuerst die zweite Seite jedes Rechtecks mit dem halben Umfang.",
           `Rechteck 1: ${first} m · ${half - first} m = ${firstArea} m². Rechteck 2: ${second} m · ${half - second} m = ${secondArea} m².`,
-          firstArea > secondArea ? "Rechteck 1 ist größer." : "Rechteck 2 ist größer.",
+          `Sie unterscheiden sich um ${Math.abs(firstArea - secondArea)} m².`,
           { half, first, second },
         );
       },
@@ -1332,19 +1326,20 @@ const zerlegen = L2(12, {
           );
         const w = rng.int(6, 12), h = rng.int(4, 9), cw = rng.int(1, 2), ch = rng.int(1, 2);
         const ergaenzenBetter = rng.int(0, 1) === 0;
+        const area = ergaenzenBetter ? w * h - cw * ch : 2 * w * h;
         const text = ergaenzenBetter
           ? `Ein Rechteck ${w} m mal ${h} m hat eine kleine Ecke ${cw} m mal ${ch} m verloren`
           : `Zwei gleich große Rechtecke, je ${w} m mal ${h} m, liegen versetzt aneinander, ohne Lücke und ohne Überlappung`;
         return task(
           level,
           "",
-          `${text}. Welcher Weg braucht weniger Rechenschritte?`,
-          [pick("Weniger Schritte braucht …", ["Ergänzen", "Zerlegen"], ergaenzenBetter ? 0 : 1)],
-          "Zähle die Rechenschritte für beide Wege.",
+          `${text}. Welcher Weg braucht weniger Rechenschritte? Berechne damit den Flächeninhalt.`,
+          [pick("Weniger Schritte braucht …", ["Ergänzen", "Zerlegen"], ergaenzenBetter ? 0 : 1), num("A =", area, "m²", 0)],
+          "Welche Maße stehen schon da? Der Weg, der damit auskommt, ist kürzer.",
           ergaenzenBetter
             ? `Ergänzen: ${w} · ${h} − ${cw} · ${ch}. Alle Maße stehen schon da. Beim Zerlegen brauchst du zuerst eine Restlänge wie ${w} m − ${cw} m = ${w - cw} m.`
             : `Zerlegen: 2 · ${w} · ${h}. Die zwei Rechtecke sind schon da. Beim Ergänzen musst du erst ein größeres Rechteck suchen und dann Ecken abziehen.`,
-          ergaenzenBetter ? "Ergänzen braucht weniger Schritte." : "Zerlegen braucht weniger Schritte.",
+          `${ergaenzenBetter ? "Ergänzen" : "Zerlegen"} braucht weniger Schritte. A = ${area} m²`,
           { w, h, cw, ch },
         );
       },
@@ -1534,16 +1529,16 @@ const zusammengesetzt = L2(14, {
             `Es sind ${q[1]}.`,
             { answer: q[1] },
           );
-        const a = rng.int(3, 12), b = rng.int(2, 10);
+        const [a, b, h] = [rng.int(6, 12), rng.int(4, 9), rng.int(2, 7)];
         return task(
           level,
           "",
-          `Im Schrägbild eines Quaders zeichnest du die Vorderfläche in Originalgröße: ${a} cm breit und ${b} cm hoch. Welchen Flächeninhalt hat die Vorderfläche in deiner Zeichnung?`,
-          [num("A =", a * b, "cm²", 0)],
-          "Die Vorderfläche bleibt unverzerrt.",
-          `${a} cm · ${b} cm.`,
-          `A = ${a * b} cm²`,
-          { a, b },
+          `Du baust aus Draht die Kanten eines Quaders nach. Er ist ${a} cm lang, ${b} cm breit und ${h} cm hoch. Wie viele Zentimeter Draht brauchst du mindestens?`,
+          [num("Draht:", 4 * (a + b + h), "cm", 0, { slips: [{ value: a + b + h, hint: "Das sind nur drei Kanten. Ein Quader hat zwölf." }, { value: 2 * (a * b + a * h + b * h), hint: "Das ist der Oberflächeninhalt. Draht brauchst du nur an den Kanten." }] })],
+          "Stelle dir das Schrägbild vor: Wie oft kommt jede Kantenlänge vor?",
+          `Jede Länge kommt viermal vor: 4 · (${a} cm + ${b} cm + ${h} cm) = 4 · ${a + b + h} cm.`,
+          `Du brauchst mindestens ${4 * (a + b + h)} cm Draht.`,
+          { a, b, h },
         );
       },
     },
@@ -1617,16 +1612,16 @@ const kopfgeometrie = L2(15, {
             `Feld ${opposite} liegt Feld ${face} gegenüber.`,
             { face, opposite },
           );
-        const spots = rng.pick([1, 2, 3, 4, 5, 6]);
+        const spots = rng.int(1, 6);
         return task(
           level,
           "",
-          `Bei einem Spielwürfel ergeben gegenüberliegende Augenzahlen zusammen immer 7. Oben liegt die ${spots}. Welche Augenzahl liegt unten?`,
-          [num("Augenzahl:", 7 - spots, "", 0)],
-          "Gegenüber: zusammen 7.",
-          `7 − ${spots} = ${7 - spots}.`,
-          `Unten liegt die ${7 - spots}.`,
-          { spots },
+          `Aus diesem Netz wird ein Spielwürfel. Gegenüberliegende Augenzahlen ergeben zusammen immer 7. Auf Feld ${face} ${spots === 1 ? "kommt 1 Auge" : `kommen ${spots} Augen`}. Auf welches Feld ${7 - spots === 1 ? "kommt 1 Auge" : `kommen ${7 - spots} Augen`}? ${netHtml(pattern)}`,
+          [num("Feld:", opposite, "", 0)],
+          `Warum gehören ${spots} und ${7 - spots} zusammen? Falte dann im Kopf.`,
+          `${spots} + ${7 - spots} = 7: Die beiden Felder liegen sich gegenüber. Beim Falten liegt Feld ${opposite} gegenüber von Feld ${face}.`,
+          `Es ist Feld ${opposite}.`,
+          { face, opposite, spots },
         );
       },
     },

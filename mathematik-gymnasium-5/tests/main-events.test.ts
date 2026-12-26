@@ -2,12 +2,18 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import shell from "../index.html?raw";
 import { ALL_LESSONS } from "../src/curriculum";
 import { defaultLabValues, enumerateLabGrid } from "../src/lab/engine";
-import type { DifficultyLevel, LabValues, Lesson } from "../src/model/types";
+import type { LabValues, Lesson } from "../src/model/types";
 import { freshProgress, recordTask, STORAGE_KEY } from "../src/storage/progress";
 import { buildingName } from "../src/studio/buildings";
 import { STUDIO, studioLesson } from "../src/studio/content";
 import { plain, praise } from "../src/studio/rich";
-import { practicePages } from "../src/studio/stars";
+import {
+	bonusPages,
+	isBonus,
+	placeKey,
+	placeOf,
+	requiredPages,
+} from "../src/studio/stars";
 import { makeTask } from "../src/studio/tasks";
 import type { Explore, StepId } from "../src/studio/types";
 import { PageNode } from "./mini-page";
@@ -83,8 +89,6 @@ async function openApp(route = "", initial = freshProgress()) {
 		all,
 		get,
 		press: (selector: string) => get(selector).click(),
-		level: (level: DifficultyLevel) =>
-			get("#level").enter(String(level), "change"),
 		step: (step: StepId) => get(`[data-step="${step}"]`).click(),
 		submit: () =>
 			void get("#task-form").dispatchEvent(
@@ -103,8 +107,8 @@ const lessonOf = (id: string): Lesson => {
 	if (!lesson) throw new Error(`Missing lesson ${id}`);
 	return lesson;
 };
-const at = (lesson: Lesson, step: StepId, level = 1) =>
-	`#lesson=${lesson.id}&level=${level}&step=${step}`;
+const at = (lesson: Lesson, step: StepId) =>
+	`#lesson=${lesson.id}&step=${step}`;
 /** Presses the option of the quick check with this number in the lesson. */
 function choose(app: App, lesson: Lesson, option: number): void {
 	const words = read(lesson.quiz.options[option]);
@@ -143,19 +147,21 @@ describe("Actual page event handlers", () => {
 		app.press("#continue");
 		expect(app.url.hash).toContain(`lesson=${lesson.id}`);
 	});
-	it.each(["?level=1&from=zam", "#level=1"])(
-		"clears stale level routes after a select change: %s",
-		async (route) => {
-			const app = await openApp(route);
-			app.level(2);
-			expect(app.url.hash).toBe("");
-			expect(app.url.searchParams.has("level")).toBe(false);
-			expect(app.read().difficultyLevel).toBe(2);
-			expect(app.get("#level").value).toBe("2");
-			if (route.includes("from=zam"))
-				expect(app.url.searchParams.get("from")).toBe("zam");
-		},
-	);
+	it("opens links and progress of the version with two levels", async () => {
+		const old = { ...freshProgress(), difficultyLevel: 2 };
+		for (const level of [1, 2]) {
+			const app = await openApp(
+				`?from=zam#lesson=${lesson.id}&level=${level}&step=practice`,
+				old,
+			);
+			expect(shown(app.get(".question"))).toBe(read(lesson.quiz.question));
+			expect(app.all("#level")).toHaveLength(0);
+			choose(app, lesson, lesson.quiz.correctIndex);
+			expect(app.url.hash).not.toContain("level");
+			expect(app.url.searchParams.get("from")).toBe("zam");
+			expect(app.read()).not.toHaveProperty("difficultyLevel");
+		}
+	});
 	it("explains every wrong answer of a quick check without marking it", async () => {
 		for (const own of ALL_LESSONS) {
 			const app = await openApp(at(own, "practice"));
@@ -201,12 +207,10 @@ describe("Actual page event handlers", () => {
 		app.step("practice");
 		expect(shown(app.get(".question"))).toBe(open);
 	});
-	it("keeps a solved task when the child tries a wrong answer later or changes the level", async () => {
+	it("keeps a solved task when the child tries a wrong answer later", async () => {
 		const app = await openApp(at(lesson, "practice"));
 		choose(app, lesson, lesson.quiz.correctIndex);
 		choose(app, lesson, wrongOf(lesson)[0]);
-		app.level(2);
-		app.level(1);
 		expect(app.read().quizDone).toEqual([lesson.id]);
 	});
 	it("never takes back what another tab has solved", async () => {
@@ -283,17 +287,52 @@ describe("Actual page event handlers", () => {
 		expect(app.read().writingDone).toEqual([lesson.id]);
 		expect(app.read().drafts[lesson.id]).toBe(text);
 	});
-	it("keeps the mark on „Üben“ when the other level is opened", async () => {
-		const initial = freshProgress();
-		for (const page of practicePages(lesson, 2))
-			recordTask(initial, lesson.id, 2, page);
-		initial.difficultyLevel = 2;
-		const app = await openApp(at(lesson, "practice"), initial);
-		const marked = () =>
+	it("marks „Üben“ as finished without the bonus", async () => {
+		const open = async (pages: number[]) => {
+			const initial = freshProgress();
+			for (const page of pages) recordTask(initial, lesson, page);
+			return openApp(at(lesson, "practice"), initial);
+		};
+		const marked = (app: App) =>
 			app.get('[data-step="practice"]').classList.contains("finished");
-		expect(marked()).toBe(true);
-		app.level(1);
-		expect(marked()).toBe(true);
+		const pages = requiredPages(lesson);
+		expect(marked(await open(pages.slice(1)))).toBe(false);
+		expect(marked(await open(pages))).toBe(true);
+		expect(marked(await open(bonusPages(lesson)))).toBe(false);
+	});
+	it("says when the tasks are done and that the bonus is voluntary", async () => {
+		const initial = freshProgress();
+		const pages = requiredPages(lesson);
+		for (const page of pages.slice(1)) recordTask(initial, lesson, page);
+		const app = await openApp(at(lesson, "practice"), initial);
+		const note = () => shown(app.get("#row-note"));
+		expect(note()).toBe("");
+		choose(app, lesson, lesson.quiz.correctIndex);
+		expect(note()).toContain("Aufgaben geschafft!");
+		expect(note()).toContain("Für dein Bauwerk fehlt noch: 3 Aufträge");
+		expect(note()).toContain("Der Bonus ist freiwillig.");
+		app.press(`[data-page="${pages.at(-1)}"]`);
+		expect(shown(app.get("#step-next"))).toContain("Weiter zum Bonus");
+		app.press("#step-next");
+		expect(note()).toBe("");
+		expect(shown(app.get("#bonus-note"))).toContain("ohne Tipp");
+		expect(app.all(".tip")).toHaveLength(0);
+	});
+	it("leads from the finished card to the open bonus task", async () => {
+		const initial = freshProgress();
+		for (const page of requiredPages(lesson)) recordTask(initial, lesson, page);
+		initial.labGoals[lesson.id] = lesson.lab.goals.map((g) => g.id);
+		const [first, second] = bonusPages(lesson);
+		recordTask(initial, lesson, first);
+		const app = await openApp(at(lesson, "show"), initial);
+		app.press("#to-bonus");
+		expect(
+			app.get(`[data-page="${second}"]`).getAttribute("aria-current"),
+		).toBe("true");
+		recordTask(initial, lesson, second);
+		const all = await openApp(at(lesson, "show"), initial);
+		expect(all.all("#to-bonus")).toHaveLength(0);
+		expect(all.stars()).toEqual([true, true, true]);
 	});
 	it("deletes texts, plans and stars on reset", async () => {
 		const initial = freshProgress();
@@ -350,19 +389,20 @@ function explore(app: App, lesson: Lesson, way: Explore): void {
 		setModel(app, lesson, own(goal));
 	}
 }
-function practise(app: App, lesson: Lesson, level: DifficultyLevel): void {
-	if (level === 1) {
-		app.press('[data-page="0"]');
-		expect(shown(app.get(".question"))).toBe(read(lesson.quiz.question));
-		choose(app, lesson, lesson.quiz.correctIndex);
-	}
-	for (const place of [1, 2, 3]) {
-		app.press(`[data-page="${level === 1 ? place : place - 1}"]`);
+function practise(app: App, lesson: Lesson, pages: number[]): string[] {
+	const seen: string[] = [];
+	for (const page of pages) {
+		app.press(`[data-page="${page}"]`);
+		if (page === 0) {
+			expect(shown(app.get(".question"))).toBe(read(lesson.quiz.question));
+			choose(app, lesson, lesson.quiz.correctIndex);
+			continue;
+		}
 		// Every drawn task takes the next number, whatever place it is for.
 		const question = shown(app.get(".question"));
 		const offered = app.all("[data-answer], [data-choice]").map((b) => shown(b));
-		const task = Array.from({ length: 9 }, (_, i) =>
-			makeTask(lesson, level, place, i + 1),
+		const task = Array.from({ length: 24 }, (_, i) =>
+			makeTask(lesson, page, i + 1),
 		).find(
 			({ prompt, fields }) =>
 				spoken(prompt) === question &&
@@ -374,7 +414,7 @@ function practise(app: App, lesson: Lesson, level: DifficultyLevel): void {
 		);
 		if (!task) throw new Error(`Unknown task: ${question}`);
 		expect(app.all(".tip")).toHaveLength(
-			level === 1 && task.formulaHint ? 1 : 0,
+			!isBonus(lesson, page) && task.formulaHint ? 1 : 0,
 		);
 		task.fields.forEach((field, i) => {
 			if (field.kind === "number")
@@ -390,16 +430,19 @@ function practise(app: App, lesson: Lesson, level: DifficultyLevel): void {
 					?.click();
 			}
 		});
+		seen.push(`${question} ${drawn(app.get(".question"))} ${spoken(task.steps[0])}`);
 		if (app.all("#task-form [type=\"submit\"]").length) app.submit();
 		expect(app.say()).toBe(`Richtig! ${spoken(task.steps[0])}`);
-		expect(app.read().places).toContain(`${lesson.id}:${level}:${place}`);
+		const { level, place } = placeOf(lesson, page);
+		expect(app.read().places).toContain(placeKey(lesson.id, level, place));
 	}
+	return seen;
 }
 describe("the whole way through a lesson", () => {
 	it.each(STUDIO.map((s) => s.id))("%s", async (id) => {
 		const lesson = lessonOf(id);
 		const studio = studioLesson(id);
-		const app = await openApp(`#lesson=${id}&level=1`);
+		const app = await openApp(`#lesson=${id}`);
 		// The marks of the content files must never reach the page.
 		const page = () => {
 			const text = shown(app.get("#main"));
@@ -441,7 +484,7 @@ describe("the whole way through a lesson", () => {
 		expect(app.stars()).toEqual([true, false, false]);
 
 		app.step("practice");
-		practise(app, lesson, 1);
+		const asked = practise(app, lesson, requiredPages(lesson));
 		expect(app.stars()).toEqual([true, true, false]);
 		expect(shown(app.get("#site"))).toContain("fertig!");
 		page();
@@ -455,9 +498,9 @@ describe("the whole way through a lesson", () => {
 		app.press("#accept");
 		expect(app.read().writingDone).toEqual([id]);
 
-		app.level(2);
 		app.step("practice");
-		practise(app, lesson, 2);
+		asked.push(...practise(app, lesson, bonusPages(lesson)));
+		expect(new Set(asked).size, "the same question twice").toBe(5);
 		expect(app.stars()).toEqual([true, true, true]);
 		page();
 

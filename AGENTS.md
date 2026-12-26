@@ -141,7 +141,7 @@ a lesson.
 
 | Subject | Reference | Take from it |
 | --- | --- | --- |
-| Mathematik | `mathematik-realschule-9` | HTML lesson shell, labs with draggable handles, exercise generators on two levels, the full test suite |
+| Mathematik | `mathematik-realschule-9` | HTML lesson shell, labs with draggable handles, exercise generators with a guided and a harder version, the full test suite; the row of tasks (section 3) from `mathematik-gymnasium-5` |
 | Physik, Chemie | `physik-realschule-10`, `chemie-realschule-9` | models, lessons per Zweig, migration validation |
 | Physik (Gymnasium) | `physik-gymnasium-11` | the Physik 10 shell with `coverage.json`, one accent per stage, a Formelsammlung, an Ausbildungsrichtung with Profilbereich, proposal-only mapping |
 | Biologie | `biologie-realschule-10` | one shared learning path (no Zweige), migration validation |
@@ -192,7 +192,7 @@ tests and the mapping tests. For Mathematik that is the suite of
 `mathematik-realschule-9`: finite readouts on a sampled slider grid (9, 6, 4
 or 3 points per slider, 400 seeded settings from seven sliders on), a witness
 per lab goal, no goal reached at the start, handles that follow the pointer,
-and 80 generated tasks per level and lesson that accept the rounded answer
+and 80 generated tasks per version and lesson that accept the rounded answer
 typed with decimal comma or point.
 
 ## 3. Lesson standard
@@ -211,13 +211,30 @@ Every lesson has
   about and gives learners goals they can reach, none reached at the start,
   each proven reachable by a test (Mathematik: exactly three goals per lab);
 - tasks that make learners use the knowledge. Where tasks are generated, a
-  lesson has at least two generators: **Level 1** is guided (values and a
-  hint), **Level 2** is a transfer task in the style of the Abschlussprüfung,
-  and the level must change the task. A lesson is complete after
-  `requiredCorrect` right tasks per level (Mathematik: 3), separately from its
-  lab goals. Values are plausible (triangles exist, probabilities lie in
+  lesson has at least two generators and shows **one row of tasks, no level to
+  choose** (see below). Values are plausible (triangles exist, probabilities lie in
   [0; 1]), rounding never flips a yes/no answer, and typical mistakes get a
   targeted hint.
+
+**One row of tasks** (Thomas's decision of 2026-12-26: one level is enough;
+reference `mathematik-gymnasium-5`):
+
+- **Required:** the quick check and `requiredCorrect` tasks with a tip
+  (Mathematik: 3). With them and the lab goals the lesson is complete, and the
+  page says so.
+- **Bonus:** where harder tasks are possible, tasks 4 and 5 follow in the same
+  row. They show no tip, help comes only after a wrong answer. The page calls
+  them voluntary, and completing a lesson never depends on them.
+- A generator makes both versions: `level` 1 is the required task, `level` 2
+  the bonus. The bonus asks something else, not the same with larger numbers,
+  and is never a guess between two buttons. Check its answers a second time
+  from the words of the task (`tests/bonus.test.ts`).
+- In a grade with an Abschlussprüfung or Abiturprüfung at least one transfer
+  task in the style of the exam belongs to the required tasks.
+- UML keeps its two levels. Other packages with a choice of level keep it until
+  they are reworked. Then every task solved on either former level still
+  counts, a finished lesson stays finished, and old links with `&level=` open
+  the lesson.
 
 Each stage (one per Lernbereich) gets its own accent colour instead of one
 palette for the whole package (`[data-lb]` blocks at the end of
@@ -405,16 +422,16 @@ chrome --headless=new --window-size=1280,2600 --screenshot=<png> "file:///<path>
 ```
 
 Look at every lesson and every view: the learning path, each lesson with its
-interactive part at the start, an exercise on both levels, reference views
+interactive part at the start, a required and a bonus task, reference views
 such as the Formelsammlung, in light and dark theme (`--force-dark-mode`
 gives the dark scheme; a taller window such as `1280,5200` shows the tasks
 at the end of a lesson).
 
 For many lessons, add a check of the rendered page to the screenshots:
-`chrome --headless=new --virtual-time-budget=1500 --dump-dom "<url>#lesson=<id>&level=<n>"`
-for every lesson and level, then look inside `<main>` for the lesson title,
-the task prompt of that level, the interactive part and for `NaN` or
-`undefined`. Remove `<script>` and `<style>` first: the single-file build
+`chrome --headless=new --virtual-time-budget=1500 --dump-dom "<url>#lesson=<id>"`
+for every lesson (with `&level=<n>` where a package still has levels), then
+look inside `<main>` for the lesson title, the task prompt, the interactive
+part and for `NaN` or `undefined`. Remove `<script>` and `<style>` first: the single-file build
 carries every lesson's text in its script, so a search over the whole dump
 finds everything even on a blank page. In zsh, loop over a list with a
 script file or `bash -c`; an unquoted `$ids` is not split into words.
