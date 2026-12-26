@@ -73,7 +73,7 @@ export const folgen = makeLesson(1, 8, 1, {
       make: (rng, level) => {
         if (level === 2) {
           // Two numbers are missing between the ends: two gaps, but three steps.
-          const step = rng.int(3, 25) * 5,
+          const step = rng.int(2, 13) * 10,
             low = rng.int(40, 180) * 5,
             down = rng.pick([true, false]);
           const at = (i: number) => low + (down ? 3 - i : i) * step;

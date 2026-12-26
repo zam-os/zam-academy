@@ -237,34 +237,50 @@ const lagebeziehungen = L(2, {
       id: "lage",
       make: (rng, level) => {
         if (level === 2) {
-          const options = ["parallel", "senkrecht zueinander"];
-          // 0 is parallel, 1 is a right angle; at least one right angle.
-          const turns = rng.pick([
-            [0, 1, 1],
-            [1, 0, 1],
-            [1, 1, 0],
-            [1, 1, 1],
-            [0, 0, 1],
-            [0, 1, 0],
-            [1, 0, 0],
-          ] as const);
-          const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
-          const toK = turns[0] + turns[1],
-            toM = toK + turns[2];
-          const way = (line: string, count: number): string =>
-            `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
+          // 0 is parallel, 1 is a right angle. Some lines, not all, end up parallel to g.
+          const names = ["h", "k", "m", "n"];
+          const chains = Array.from({ length: 16 }, (_, i) =>
+            [8, 4, 2, 1].map((bit) => (i & bit ? 1 : 0)),
+          )
+            .map((turns) => ({
+              turns,
+              parallel: names.filter(
+                (_, at) =>
+                  turns.slice(0, at + 1).reduce<number>((a, b) => a + b, 0) %
+                    2 ===
+                  0,
+              ),
+            }))
+            .filter(({ parallel }) => parallel.length % 4);
+          const { turns, parallel } = rng.pick(chains);
+          const relations = turns.map((turn, at) =>
+            keep(`${["g", ...names][at]} ${turn ? "⊥" : "∥"} ${names[at]}`),
+          );
+          const count = parallel.length,
+            signs = turns.filter((turn) => !turn).length;
+          const list = parallel.join(", ").replace(/, (\w)$/, " und $1");
           return task(
             level,
             "",
-            `Vier verschiedene Geraden liegen in einer Ebene. Es gilt ${keep(`g ${sign[0]} h`)}, ${keep(`h ${sign[1]} k`)} und ${keep(`k ${sign[2]} m`)}. Wie liegen die Geraden zueinander?`,
+            `Fünf verschiedene Geraden liegen in einer Ebene. Es gilt ${relations.slice(0, 3).join(", ")} und ${relations[3]}. Wie viele der anderen vier Geraden sind parallel zu g?`,
             [
-              pick("g und k sind …", options, toK % 2),
-              pick("g und m sind …", options, toM % 2),
+              num("Parallel zu g:", count, "", 0, {
+                slips: [
+                  {
+                    value: 4 - count,
+                    hint: "So viele Geraden sind senkrecht zu g. Gefragt sind die parallelen.",
+                  },
+                  {
+                    value: signs,
+                    hint: "Zähle nicht nur die Zeichen ∥. Vergleiche in deiner Skizze jede Gerade mit g.",
+                  },
+                ].filter((slip) => slip.value !== count),
+              }),
             ],
-            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
-            `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
-            `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
-            { toK, toM },
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten und vergleichst sie dann mit g.",
+            `Bei ∥ bleibt die Lage zu g gleich, bei ⊥ wechselt sie: ${names.map((name) => `${name} ${parallel.includes(name) ? "parallel" : "senkrecht"}`).join(", ")}.`,
+            `Parallel zu g ${count === 1 ? `ist nur ${list}. Das ist 1 Gerade` : `sind ${list}. Das sind ${count} Geraden`}.`,
+            { count },
           );
         }
         const items = [
@@ -314,7 +330,7 @@ const lagebeziehungen = L(2, {
           "",
           `Die Geraden g, h und k sind parallel. h hat von g den Abstand ${a} cm, k hat von g den Abstand ${bb} cm. ${between ? "h und k liegen auf verschiedenen Seiten von g." : "h und k liegen auf derselben Seite von g."} Wie groß ist der Abstand von h und k?`,
           [num("Abstand:", answer, "cm", 0)],
-          "Zeichne eine Skizze: Liegen die Geraden auf verschiedenen Seiten, addierst du.",
+          "Zeichne eine Skizze: zuerst g, dann h und k auf der richtigen Seite. Wie weit ist es von h bis k?",
           between
             ? `${a} cm + ${bb} cm.`
             : `Größerer minus kleinerer Abstand: ${Math.max(a, bb)} cm − ${Math.min(a, bb)} cm.`,

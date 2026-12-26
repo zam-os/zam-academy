@@ -163,8 +163,8 @@ const SOLVE: Record<string, Solve> = {
 		return [buses, left];
 	},
 	"nz-9-sachaufgaben/mehrschritt": (text) => {
-		const [bus, children, entry] = numbers(text);
-		return [bus + children * entry];
+		const [children, all, bus] = numbers(text);
+		return [search((entry) => bus + children * entry === all)];
 	},
 	"nz-9-sachaufgaben/plausibel": (text) => {
 		const [a, b, claim] = numbers(text);
@@ -212,8 +212,12 @@ const SOLVE: Record<string, Solve> = {
 		return [all];
 	},
 	"gz-1-negative-zahlen/temperatur": (text) => {
-		const [start, up, down] = numbers(text);
-		return [start + up - down];
+		const [before, after] = numbers(text);
+		// Count the degrees one by one.
+		let change = 0;
+		for (let t = before; t !== after; t += Math.sign(after - before)) change++;
+		expect(text).toContain(after > before ? "wärmer" : "kälter");
+		return [change];
 	},
 	"gz-1-negative-zahlen/situation": (text) => {
 		const [account, price] = numbers(text);
@@ -268,11 +272,16 @@ const SOLVE: Record<string, Solve> = {
 		return hits;
 	},
 	"ge-2-lagebeziehungen/lage": (text) => {
-		const [one, two, three] = (text.match(/[⊥∥]/g) ?? []).map((s) =>
-			s === "⊥" ? 1 : 0,
-		);
-		const name = (n: number) => (n % 2 ? "senkrecht zueinander" : "parallel");
-		return [name(one + two), name(one + two + three)];
+		const pairs = [...text.matchAll(/(\w) ([⊥∥]) (\w)/g)];
+		expect(pairs).toHaveLength(4);
+		// Draw g flat and every further line flat or upright.
+		const flat: Record<string, boolean> = { g: true };
+		for (const [, from, sign, to] of pairs) {
+			expect(flat).toHaveProperty(from);
+			expect(flat).not.toHaveProperty(to);
+			flat[to] = sign === "∥" ? flat[from] : !flat[from];
+		}
+		return [Object.values(flat).filter(Boolean).length - 1];
 	},
 	"ge-2-lagebeziehungen/abstand": (text) => {
 		const [h, k] = numbers(text);
@@ -288,14 +297,21 @@ const SOLVE: Record<string, Solve> = {
 		return [search((wide) => long + wide + long + wide === fence)];
 	},
 	"uf-2-umfang-vielecke/vieleck": (text) => {
-		const all = numbers(text);
-		expect(all).toHaveLength(7);
-		return [all.slice(0, 6).reduce((a, b) => a + b, 0) - all[6]];
+		const [, shape, word] = /Ein (\S+)eck mit (\S+) gleich langen/.exec(text) ?? [];
+		const corners = WORDS.indexOf(word);
+		expect(corners, text).toBeGreaterThan(4);
+		expect(word.slice(0, 4), text).toBe(shape.toLowerCase().slice(0, 4));
+		const [square] = numbers(text);
+		return [search((side) => corners * side === 4 * square)];
 	},
 	"uf-2-umfang-vielecke/l-form": (text) => {
-		const [w, h, cw, ch, price] = numbers(text);
-		// Walk around the six sides of the L.
-		return [(w + (h - ch) + cw + ch + (w - cw) + h) * price];
+		const [long, short, wide, deep] = numbers(text);
+		expect(deep, text).toBeLessThan(short);
+		// Walk around the eight sides; the notch starts 1 cm from the corner.
+		const before = 1;
+		const after = long - wide - before;
+		expect(after, text).toBeGreaterThan(0);
+		return [before + deep + wide + deep + after + short + long + short];
 	},
 	"ge-koordinaten-erster-quadrant/koordinaten": (text) => {
 		const [toX, toY, dx, dy] = numbers(text);
@@ -359,16 +375,24 @@ const SOLVE: Record<string, Solve> = {
 		return [(a * b - c * d) / (e * f)];
 	},
 	"uf-5-flaeche-rechteck/flaeche-berechnen": (text) => {
-		const [long, wide, price] = numbers(text);
-		return [long * wide * price];
+		const [long, wide, times, again] = numbers(text);
+		expect(again).toBe(times);
+		// Lay the photo side by side until the poster is covered.
+		let area = 0;
+		for (let row = 0; row < times; row++)
+			for (let column = 0; column < again; column++) area += long * wide;
+		return [area];
 	},
 	"uf-5-flaeche-rechteck/seite-aus-flaeche": (text) => {
 		const side = search((n) => n * n === numbers(text)[0]);
 		return [side, side + side + side + side];
 	},
 	"uf-6-zusammengesetzt/l-form": (text) => {
-		const [w, h, a, b, , price] = numbers(text);
-		return [(w * h - a * b) * price];
+		const [long, wide, lawn, bed] = numbers(text);
+		const size = search((n) => lawn + bed * n === long * wide);
+		expect(size, text).toBeLessThan(wide);
+		expect(bed, text).toBeLessThan(long);
+		return [size];
 	},
 	"uf-6-zusammengesetzt/wohnung": (text) => {
 		const [long, wide, path] = numbers(text);
@@ -409,10 +433,10 @@ const SOLVE: Record<string, Solve> = {
 		return [big * 1000 + part - less * 1000 - more];
 	},
 	"gr-2-laenge-masse/gemischt": (text) => {
-		const [kg, g, bags] = numbers(text);
-		let all = 0;
-		for (let i = 0; i < bags; i++) all += 1000 * kg + g;
-		return [all];
+		const [kg, g] = numbers(text);
+		const bags = WORDS.indexOf(text.split(" ")[0].toLowerCase());
+		expect(bags, text).toBeGreaterThan(2);
+		return [search((one) => one * bags === 1000 * kg + g)];
 	},
 	"gr-3-geld-zeit-hohlmass/zeitspanne": (text) => {
 		const [h, min, walk, ready] = numbers(text);
@@ -424,16 +448,14 @@ const SOLVE: Record<string, Solve> = {
 		return [Math.floor((litres * 1000) / bottle)];
 	},
 	"gr-7-sachaufgaben/packungen": (text) => {
-		const [children, each, size, price] = numbers(text);
-		let packs = 0;
-		while (packs * size < children * each) packs++;
-		return [packs * price];
+		const [children, each, size] = numbers(text);
+		let bars = 0;
+		while (bars < children * each) bars += size;
+		return [bars - children * each];
 	},
 	"gr-7-sachaufgaben/tabelle": (text) => {
-		const [adult, child, , adults, children, paid] = numbers(text);
-		const left = paid - adults * adult - children * child;
-		expect(left, text).toBeGreaterThanOrEqual(0);
-		return [left];
+		const [adult, child, , adults, paid] = numbers(text);
+		return [search((kids) => adults * adult + kids * child === paid)];
 	},
 	"gr-alltagsbrueche/anteile": (text) => {
 		const [all, each] = (text.match(/(?:\d+\s)?[¼½¾]/g) ?? []).map(quarters);
@@ -567,6 +589,7 @@ describe("the bonus tasks, calculated a second time from their words", () => {
 			"ge-2-lagebeziehungen/lage",
 			"ge-koordinaten-erster-quadrant/koordinaten",
 			"ge-koordinaten-erster-quadrant/rechteck",
+			"uf-5-flaeche-rechteck/flaeche-berechnen",
 			"gr-1-masszahl-schaetzen/einheit-waehlen",
 			"da-3-verzerrungen/fehler-finden",
 			"gl-zahlenraetsel/multiplikativ",

@@ -86,39 +86,55 @@ const negativeZahlen = L(1, {
     {
       id: "temperatur",
       make: (rng, level) => {
-        const start = rng.int(1, 9),
-          drop = start + rng.int(1, 9);
-        const end = start - drop;
-        if (level === 1)
+        if (level === 2) {
+          // Asks for the change between two states on both sides of 0.
+          const deep = rng.int(2, 12),
+            high = rng.int(2, 9),
+            warmer = rng.pick([true, false]);
+          const change = deep + high;
           return task(
             level,
-            `Am Morgen zeigt das Thermometer ${start} °C. Bis zum Abend wird es ${drop} Grad kälter. Wie warm ist es dann?`,
             "",
+            warmer
+              ? `In der Nacht waren es −${deep} °C, am Mittag sind es ${high} °C. Um wie viel Grad ist es wärmer geworden?`
+              : `Am Mittag waren es ${high} °C, in der Nacht sind es −${deep} °C. Um wie viel Grad ist es kälter geworden?`,
             [
-              num("Temperatur:", end, "°C", 0, {
+              num("Unterschied:", change, "Grad", 0, {
                 slips: [
                   {
-                    value: -end,
-                    hint: "Das Ergebnis liegt unter null. Vergiss das Minuszeichen nicht.",
+                    value: Math.abs(deep - high),
+                    hint: "Zwischen den beiden Temperaturen liegt die 0. Gehe erst bis zur 0 und dann weiter.",
                   },
                 ],
               }),
             ],
-            `Rechne ${start} − ${drop}.`,
-            `Bis 0 °C ${start === 1 ? "ist es" : "sind es"} ${start} Grad. Dann ${drop - start === 1 ? "fehlt" : "fehlen"} noch ${drop - start} Grad.`,
-            `Es sind ${n0(end)} °C.`,
-            { start, drop },
+            "Zeichne ein Thermometer mit beiden Temperaturen. Wie viele Grad sind es bis zur 0, und wie viele danach?",
+            `Von −${deep} °C bis 0 °C sind es ${deep} Grad, von 0 °C bis ${high} °C sind es ${high} Grad. ${deep} + ${high} = ${change}.`,
+            `Es ist um ${change} Grad ${warmer ? "wärmer" : "kälter"} geworden.`,
+            { deep, high },
           );
-        const rise = rng.int(3, 15);
+        }
+        const start = rng.int(1, 9),
+          drop = start + rng.int(1, 9);
+        const end = start - drop;
         return task(
           level,
+          `Am Morgen zeigt das Thermometer ${start} °C. Bis zum Abend wird es ${drop} Grad kälter. Wie warm ist es dann?`,
           "",
-          `In der Nacht hat es ${n0(end)} °C. Bis zum Mittag steigt die Temperatur um ${rise} Grad, am Abend fällt sie wieder um ${drop} Grad. Welche Temperatur ist am Abend?`,
-          [num("Temperatur:", end + rise - drop, "°C", 0)],
-          "Rechne Schritt für Schritt auf der Zahlengeraden.",
-          `${n0(end)} + ${rise} = ${n0(end + rise)}, dann ${n0(end + rise)} − ${drop} = ${n0(end + rise - drop)}.`,
-          `Am Abend sind es ${n0(end + rise - drop)} °C.`,
-          { end, rise, drop },
+          [
+            num("Temperatur:", end, "°C", 0, {
+              slips: [
+                {
+                  value: -end,
+                  hint: "Das Ergebnis liegt unter null. Vergiss das Minuszeichen nicht.",
+                },
+              ],
+            }),
+          ],
+          `Rechne ${start} − ${drop}.`,
+          `Bis 0 °C ${start === 1 ? "ist es" : "sind es"} ${start} Grad. Dann ${drop - start === 1 ? "fehlt" : "fehlen"} noch ${drop - start} Grad.`,
+          `Es sind ${n0(end)} °C.`,
+          { start, drop },
         );
       },
     },

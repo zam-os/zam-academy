@@ -683,6 +683,31 @@ const runden = L(4, {
     {
       id: "runden-sinnvoll",
       make: (rng, level) => {
+        if (level === 2) {
+          // The usual rule rounds down here, but the last guests need a table too.
+          const rest = rng.int(1, 4),
+            full = rng.int(2, 6),
+            persons = 10 * full + rest;
+          return task(
+            level,
+            "",
+            `Zu einem Fest kommen ${persons} Personen. An einen Tisch passen 10 Personen. Wie viele Tische braucht ihr?`,
+            [
+              num("Tische:", full + 1, "", 0, {
+                slips: [
+                  {
+                    value: full,
+                    hint: `${rest === 1 ? "Dann hätte 1 Person" : `Dann hätten ${rest} Personen`} keinen Platz. Hier musst du aufrunden.`,
+                  },
+                ],
+              }),
+            ],
+            "Wie viele Tische werden ganz voll? Haben dann alle einen Platz?",
+            `${persons} : 10 ergibt ${full} Rest ${rest}. ${rest === 1 ? "Auch die letzte Person braucht" : "Auch die restlichen Personen brauchen"} einen Platz.`,
+            `Ihr braucht ${full + 1} Tische.`,
+            { persons },
+          );
+        }
         const items = [
           [
             "die Zuschauerzahl eines Fußballspiels in einem Zeitungsartikel",
@@ -698,46 +723,23 @@ const runden = L(4, {
           ["die Menge eines Medikaments für ein Kind", false],
         ] as const;
         const [text, sensible] = rng.pick(items);
-        const persons = rng.int(21, 58) + (level === 2 ? 1 : 0);
-        const seats = 10;
-        const tables = Math.ceil(persons / seats);
         return task(
           level,
           `Ist es sinnvoll, ${text} zu runden?`,
-          `Zu einem Fest kommen ${persons} Personen. An einen Tisch passen ${seats} Personen. Wie viele Tische braucht ihr? Normales Runden liefert hier nicht immer die richtige Antwort.`,
-          level === 1
-            ? [
-                pick(
-                  "Runden ist hier …",
-                  ["sinnvoll", "nicht sinnvoll"],
-                  sensible ? 0 : 1,
-                ),
-              ]
-            : [
-                num("Tische:", tables, "", 0, {
-                  slips:
-                    persons % 10 > 0 && persons % 10 < 5
-                      ? [
-                          {
-                            value: tables - 1,
-                            hint: `${persons % 10 === 1 ? "Dann hätte 1 Person" : `Dann hätten ${persons % 10} Personen`} keinen Platz. Hier musst du aufrunden.`,
-                          },
-                        ]
-                      : [],
-                }),
-              ],
+          "",
+          [
+            pick(
+              "Runden ist hier …",
+              ["sinnvoll", "nicht sinnvoll"],
+              sensible ? 0 : 1,
+            ),
+          ],
           "Frage dich: Schadet ein ungenauer Wert hier?",
-          level === 1
-            ? sensible
-              ? "Hier kommt es nur auf die ungefähre Größe an."
-              : "Hier muss der Wert genau stimmen."
-            : `${persons} : ${seats} ergibt ${Math.floor(persons / seats)} Rest ${persons % seats}. ${persons % seats === 0 ? "Alle finden genau Platz." : persons % seats === 1 ? "Auch die letzte Person braucht einen Platz." : "Auch die restlichen Personen brauchen einen Platz."}`,
-          level === 1
-            ? sensible
-              ? "Runden ist sinnvoll."
-              : "Runden ist nicht sinnvoll."
-            : `Ihr braucht ${tables} Tische.`,
-          { persons },
+          sensible
+            ? "Hier kommt es nur auf die ungefähre Größe an."
+            : "Hier muss der Wert genau stimmen.",
+          sensible ? "Runden ist sinnvoll." : "Runden ist nicht sinnvoll.",
+          {},
         );
       },
     },
@@ -1177,43 +1179,48 @@ const sachaufgaben = L(7, {
     {
       id: "mehrschritt",
       make: (rng, level) => {
-        const kids = rng.int(21, 32),
-          price = rng.int(12, 19),
-          bus = rng.int(1, 4) * 100;
-        if (level === 1) {
-          const total = kids * price;
+        if (level === 2) {
+          const kids = rng.int(21, 32),
+            price = rng.int(12, 19),
+            bus = rng.int(1, 4) * 100;
+          const entries = kids * price,
+            total = entries + bus;
           return task(
             level,
-            `${kids} Kinder zahlen je ${price} € für einen Ausflug. Wie viel Geld kommt zusammen?`,
             "",
-            [num("Gesamt:", total, "€", 0)],
-            "Anzahl · Preis pro Kind",
-            `${kids} · ${price} = ${total}. Überschlag: ${roundTo(kids, 10)} · ${roundTo(price, 10)} = ${roundTo(kids, 10) * roundTo(price, 10)}.`,
-            `Es kommen ${total} € zusammen.`,
-            { kids, price },
+            `Ein Ausflug kostet für ${kids} Kinder zusammen ${n0(total)} €. Davon kostet der Bus ${bus} €, der Rest ist Eintritt. Wie viel Eintritt zahlt jedes Kind?`,
+            [
+              num("Eintritt:", price, "€", 0, {
+                slips: [
+                  {
+                    value: entries,
+                    hint: `So viel Eintritt zahlen alle zusammen. Teile noch durch ${kids}.`,
+                  },
+                  {
+                    value: Math.floor(total / kids),
+                    hint: "Darin steckt noch der Bus. Ziehe ihn vorher ab.",
+                  },
+                ],
+              }),
+            ],
+            "Wie viel Geld bleibt ohne den Bus? Dieser Betrag gehört allen Kindern zusammen.",
+            `Ohne Bus: ${n0(total)} − ${bus} = ${entries}. ${entries} : ${kids} = ${price}. Probe: ${kids} · ${price} = ${entries}.`,
+            `Jedes Kind zahlt ${price} € Eintritt.`,
+            { kids, total, bus },
           );
         }
-        const each = kids * price;
-        const rest = each + bus;
+        const kids = rng.int(21, 32),
+          price = rng.int(12, 19);
+        const total = kids * price;
         return task(
           level,
+          `${kids} Kinder zahlen je ${price} € für einen Ausflug. Wie viel Geld kommt zusammen?`,
           "",
-          `Der Bus für einen Ausflug kostet ${bus} €. Dazu kommt für jedes der ${kids} Kinder ein Eintritt von ${price} €. Wie viel kostet der Ausflug insgesamt?`,
-          [
-            num("Gesamt:", rest, "€", 0, {
-              slips: [
-                { value: each, hint: "Du hast den Bus vergessen." },
-                {
-                  value: (bus + price) * kids,
-                  hint: "Der Bus wird nur einmal bezahlt, nicht für jedes Kind.",
-                },
-              ],
-            }),
-          ],
-          "Zwei Schritte: erst alle Eintritte, dann den Bus dazu.",
-          `Eintritte: ${kids} · ${price} = ${each}. Dazu der Bus: ${each} + ${bus} = ${rest}.`,
-          `Der Ausflug kostet ${n0(rest)} €.`,
-          { kids, price, bus },
+          [num("Gesamt:", total, "€", 0)],
+          "Anzahl · Preis pro Kind",
+          `${kids} · ${price} = ${total}. Überschlag: ${roundTo(kids, 10)} · ${roundTo(price, 10)} = ${roundTo(kids, 10) * roundTo(price, 10)}.`,
+          `Es kommen ${total} € zusammen.`,
+          { kids, price },
         );
       },
     },
@@ -1249,7 +1256,7 @@ const sachaufgaben = L(7, {
                 mood,
               ),
             ],
-            "Runde beide Zahlen auf Zehner und rechne im Kopf. Vergleiche dann, wie viele Stellen die Ergebnisse haben.",
+            "Runde beide Zahlen auf Zehner und rechne im Kopf. Liegt die Zahl im Bericht nah an deinem Überschlag, oder ist sie etwa zehnmal so groß oder so klein?",
             `Überschlag: ${roundTo(a, 10)} · ${roundTo(b, 10)} = ${n0(rough)}. Im Bericht steht ${n0(claim)}, genau sind es ${n0(exact)}.`,
             `Das Ergebnis ist ${["plausibel", "etwa zehnmal zu groß", "etwa zehnmal zu klein"][mood]}.`,
             { a, b },

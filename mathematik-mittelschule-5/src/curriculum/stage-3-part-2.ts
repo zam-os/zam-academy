@@ -91,7 +91,7 @@ const umfang = L(3, {
                   },
                   {
                     value: (2 * long + wide) * price,
-                    hint: `Die Hauswand ersetzt eine lange Seite. Es bleiben eine Seite mit ${long} m und zwei mit ${wide} m.`,
+                    hint: "Du hast zwei lange Seiten eingezäunt. Eine davon ist die Hauswand, dort steht kein Zaun.",
                   },
                 ],
               }),
@@ -258,81 +258,117 @@ const umfangVielecke = L(4, {
     {
       id: "vieleck",
       make: (rng, level) => {
-        const sides = Array.from({ length: level === 1 ? 5 : 6 }, () =>
-          rng.int(5, 12),
-        );
-        const total = sides.reduce((a, b) => a + b, 0);
-        if (level === 1)
+        if (level === 2) {
+          // Same outline, other number of sides.
+          const [name, word, corners, side, square] = rng.pick([
+            ["Fünfeck", "fünf", 5, 4, 5],
+            ["Sechseck", "sechs", 6, 2, 3],
+            ["Achteck", "acht", 8, 1, 2],
+          ] as const);
+          const size = corners === 8 ? rng.int(4, 12) : rng.int(2, 6);
+          const a = square * size,
+            s = side * size,
+            total = 4 * a;
           return task(
             level,
-            `Ein Fünfeck hat die Seiten ${sides.join(" cm, ")} cm. Berechne seinen Umfang.`,
             "",
-            [num("U =", total, "cm", 0)],
-            "Alle Seiten addieren",
-            `${sides.join(" + ")} = ${total}.`,
-            `U = ${total} cm`,
-            { total },
+            `Ein ${name} mit ${word} gleich langen Seiten hat denselben Umfang wie ein Quadrat mit ${a} cm langen Seiten. Wie lang ist eine Seite des ${name}s?`,
+            [
+              num("Seite:", s, "cm", 0, {
+                slips: [
+                  {
+                    value: total,
+                    hint: `Das ist der Umfang. Verteile ihn auf ${word} gleich lange Seiten.`,
+                  },
+                  {
+                    value: a,
+                    hint: `So lang ist eine Seite des Quadrats. Das ${name} hat mehr Seiten, also sind sie kürzer.`,
+                  },
+                ],
+              }),
+            ],
+            `Rechne zuerst den Umfang des Quadrats aus. Das ${name} hat denselben.`,
+            `Quadrat: 4 · ${a} cm = ${total} cm. ${name}: ${total} cm : ${corners} = ${s} cm.`,
+            `Eine Seite des ${name}s ist ${s} cm lang.`,
+            { a, corners },
           );
-        const gate = rng.int(1, 3);
+        }
+        const sides = Array.from({ length: 5 }, () => rng.int(5, 12));
+        const total = sides.reduce((a, b) => a + b, 0);
         return task(
           level,
+          `Ein Fünfeck hat die Seiten ${sides.join(" cm, ")} cm. Berechne seinen Umfang.`,
           "",
-          `Ein Grundstück hat sechs Seiten: ${sides.join(" m, ")} m. Es bekommt einen Zaun mit einem ${gate} m breiten Tor. Wie viele Meter Zaun braucht man?`,
-          [
-            num("Zaun:", total - gate, "m", 0, {
-              slips: [
-                {
-                  value: total,
-                  hint: "Das ist der ganze Umfang. Das Tor braucht keinen Zaun.",
-                },
-              ],
-            }),
-          ],
-          "Addiere zuerst alle sechs Seiten. Was ändert das Tor?",
-          `U = ${total} m. ${total} m − ${gate} m.`,
-          `${total - gate} m Zaun`,
-          { total, gate },
+          [num("U =", total, "cm", 0)],
+          "Alle Seiten addieren",
+          `${sides.join(" + ")} = ${total}.`,
+          `U = ${total} cm`,
+          { total },
         );
       },
     },
     {
       id: "l-form",
       make: (rng, level) => {
+        if (level === 2) {
+          // Cut out of a side, not of a corner: now the outline gets longer.
+          const long = rng.int(12, 24),
+            short = rng.int(8, long - 1),
+            wide = rng.int(2, 5),
+            deep = rng.int(2, 6);
+          const whole = notchPerimeter(long, short),
+            u = whole + 2 * deep;
+          return task(
+            level,
+            "",
+            `Ein Blatt ist ${long} cm lang und ${short} cm breit. Aus der Mitte einer langen Seite schneidest du ein Rechteck heraus, ${wide} cm breit und ${deep} cm tief. Wie groß ist der Umfang des Rests?`,
+            [
+              num("U =", u, "cm", 0, {
+                slips: [
+                  {
+                    value: whole,
+                    hint: "So groß ist der Umfang des ganzen Blatts. Der Ausschnitt liegt nicht an einer Ecke: Zwei Kanten kommen neu dazu.",
+                  },
+                  {
+                    value: u + wide,
+                    hint: "Vom alten Rand fehlt jetzt ein Stück. Es ist genauso lang wie der Boden des Ausschnitts.",
+                  },
+                  {
+                    value: u - wide,
+                    hint: "Auch der Boden des Ausschnitts gehört zum Rand.",
+                  },
+                ],
+              }),
+            ],
+            "Zeichne eine Skizze und fahre den Rand nach. Welche Kanten kommen neu dazu, und welches Stück fällt weg?",
+            `Ganzes Blatt: 2 · (${long} + ${short}) = ${whole}. Der Boden des Ausschnitts ersetzt das fehlende Stück. Neu sind zwei Kanten mit je ${deep} cm: ${whole} + 2 · ${deep} = ${u}.`,
+            `U = ${u} cm`,
+            { long, short, wide, deep },
+          );
+        }
         const w = rng.int(6, 20),
           h = rng.int(5, 15),
           cw = rng.int(2, 4),
           ch = rng.int(2, 4);
         const u = notchPerimeter(w, h);
-        if (level === 1)
-          return task(
-            level,
-            `Aus einem Rechteck mit ${w} m Länge und ${h} m Breite wird eine Ecke von ${cw} m mal ${ch} m herausgeschnitten. Wie groß ist der Umfang des Rests?`,
-            "",
-            [
-              num("U =", u, "m", 0, {
-                slips: [
-                  {
-                    value: u - 2 * (cw + ch),
-                    hint: "Der Ausschnitt nimmt Stücke weg, bringt aber gleich lange neue Kanten dazu.",
-                  },
-                ],
-              }),
-            ],
-            "Der Umfang bleibt wie beim ganzen Rechteck.",
-            `2 · (${w} + ${h}) = ${u}.`,
-            `U = ${u} m`,
-            { w, h },
-          );
-        const price = rng.int(5, 15);
         return task(
           level,
+          `Aus einem Rechteck mit ${w} m Länge und ${h} m Breite wird eine Ecke von ${cw} m mal ${ch} m herausgeschnitten. Wie groß ist der Umfang des Rests?`,
           "",
-          `Ein L-förmiger Garten entsteht aus einem Rechteck, ${w} m mal ${h} m, mit einer fehlenden Ecke von ${cw} m mal ${ch} m. Ein Meter Hecke kostet ${price} €. Wie viel kostet die Hecke rundherum?`,
-          [num("Kosten:", u * price, "€", 0)],
-          "Erst den Umfang, dann mal Preis pro Meter.",
-          `U = 2 · (${w} + ${h}) = ${u}. ${u} · ${price} = ${u * price}.`,
-          `${n0(u * price)} €`,
-          { w, h, price },
+          [
+            num("U =", u, "m", 0, {
+              slips: [
+                {
+                  value: u - 2 * (cw + ch),
+                  hint: "Der Ausschnitt nimmt Stücke weg, bringt aber gleich lange neue Kanten dazu.",
+                },
+              ],
+            }),
+          ],
+          "Der Umfang bleibt wie beim ganzen Rechteck.",
+          `2 · (${w} + ${h}) = ${u}.`,
+          `U = ${u} m`,
+          { w, h },
         );
       },
     },

@@ -3,6 +3,7 @@ import { tileCount, TILES } from "../lab/data";
 import { notchArea, notchPerimeter } from "../models";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -263,45 +264,57 @@ const flaecheRechteck = L(2, {
     {
       id: "flaeche-berechnen",
       make: (rng, level) => {
+        if (level === 2) {
+          // Both sides grow, so the area grows more than the sides do.
+          const long = rng.int(6, 12),
+            wide = rng.int(4, long - 1),
+            times = rng.int(2, 4);
+          const photo = long * wide,
+            poster = times * long * (times * wide);
+          return task(
+            level,
+            "",
+            `Ein Foto ist ${long} cm lang und ${wide} cm breit. Ein Poster davon ist ${keep(`${times}-mal`)} so lang und ${keep(`${times}-mal`)} so breit. Wie groß ist die Fläche des Posters?`,
+            [
+              num("A =", poster, "cm²", 0, {
+                slips: [
+                  {
+                    value: times * photo,
+                    hint: `Du hast die Fläche nur einmal mit ${times} multipliziert. Es wachsen aber Länge und Breite.`,
+                  },
+                  {
+                    value: photo,
+                    hint: "So groß ist das Foto. Gefragt ist das Poster.",
+                  },
+                ],
+              }),
+            ],
+            "Wie lang und wie breit ist das Poster? Rechne erst danach die Fläche aus.",
+            `Länge: ${times} · ${long} cm = ${times * long} cm. Breite: ${times} · ${wide} cm = ${times * wide} cm. ${times * long} · ${times * wide} = ${n0(poster)}.`,
+            `Das Poster ist ${n0(poster)} cm² groß.`,
+            { long, wide, times },
+          );
+        }
         const a = rng.int(3, 25),
           b = rng.int(2, a);
         const value = a * b;
-        const price = rng.int(3, 12);
         return task(
           level,
           `Berechne den Flächeninhalt eines Rechtecks mit a = ${a} cm und b = ${b} cm.`,
-          `Ein Saal ist ${a} m lang und ${b} m breit. Ein Quadratmeter Boden kostet ${price} €. Wie teuer ist der Boden?`,
+          "",
           [
-            num(
-              level === 1 ? "A =" : "Kosten:",
-              level === 1 ? value : value * price,
-              level === 1 ? "cm²" : "€",
-              0,
-              {
-                slips:
-                  level === 1
-                    ? [
-                        {
-                          value: 2 * (a + b),
-                          hint: "Das ist der Umfang. Für die Fläche multiplizierst du.",
-                        },
-                      ]
-                    : [
-                        {
-                          value: 2 * (a + b) * price,
-                          hint: "Du hast den Umfang genommen. Hier zählt die Fläche.",
-                        },
-                      ],
-              },
-            ),
+            num("A =", value, "cm²", 0, {
+              slips: [
+                {
+                  value: 2 * (a + b),
+                  hint: "Das ist der Umfang. Für die Fläche multiplizierst du.",
+                },
+              ],
+            }),
           ],
-          level === 1
-            ? "A = a · b"
-            : "Rechne zuerst aus, wie viele Quadratmeter der Boden hat. Dann kommt der Preis.",
-          level === 1
-            ? `${a} · ${b} = ${value}.`
-            : `A = ${a} · ${b} = ${value} m². ${value} · ${price} = ${n0(value * price)}.`,
-          level === 1 ? `A = ${value} cm²` : `${n0(value * price)} €`,
+          "A = a · b",
+          `${a} · ${b} = ${value}.`,
+          `A = ${value} cm²`,
           { a, b },
         );
       },
@@ -410,37 +423,42 @@ const zusammengesetzt = L(3, {
     {
       id: "l-form",
       make: (rng, level) => {
+        if (level === 2) {
+          const long = rng.int(9, 16),
+            wide = rng.int(6, long - 1),
+            bed = rng.int(3, 6),
+            size = rng.int(2, Math.min(4, bed));
+          const all = long * wide,
+            lawn = all - bed * size;
+          return task(
+            level,
+            "",
+            `Ein Garten ist ${long} m lang und ${wide} m breit. In einer Ecke liegt ein rechteckiges Beet, der Rest ist Rasen. Der Rasen ist ${lawn} m² groß, das Beet ist ${bed} m lang. Wie breit ist das Beet?`,
+            [
+              num("Breite:", size, "m", 0, {
+                slips: [
+                  {
+                    value: all - lawn,
+                    hint: "So viele Quadratmeter hat das Beet. Gefragt ist seine Breite.",
+                  },
+                  {
+                    value: all,
+                    hint: "Das ist die Fläche des ganzen Gartens. Ziehe den Rasen ab.",
+                  },
+                ],
+              }),
+            ],
+            "Zeichne eine Skizze. Wie viele Quadratmeter bleiben für das Beet?",
+            `Garten: ${long} · ${wide} = ${all}, also ${all} m². Beet: ${all} m² − ${lawn} m² = ${all - lawn} m². ${all - lawn} : ${bed} = ${size}.`,
+            `Das Beet ist ${size} m breit.`,
+            { long, wide, bed, lawn },
+          );
+        }
         const w = rng.int(8, 16),
           h = rng.int(6, 12),
           cw = rng.int(2, 5),
           ch = rng.int(2, 4);
         const area = notchArea(w, h, cw, ch);
-        if (level === 2) {
-          const price = rng.int(4, 9);
-          return task(
-            level,
-            "",
-            `Ein Garten ist ${w} m lang und ${h} m breit. In einer Ecke steht ein Schuppen, der ${cw} m lang und ${ch} m breit ist. Der Rest bekommt Rasen. 1 m² Rasen kostet ${price} €. Wie viel kostet der Rasen?`,
-            [
-              num("Kosten:", area * price, "€", 0, {
-                slips: [
-                  {
-                    value: w * h * price,
-                    hint: "Unter dem Schuppen wächst kein Rasen. Ziehe diese Fläche vorher ab.",
-                  },
-                  {
-                    value: area,
-                    hint: "Das sind die Quadratmeter Rasen. Gefragt ist der Preis.",
-                  },
-                ],
-              }),
-            ],
-            "Zeichne eine Skizze. Rechne zuerst aus, wie viele Quadratmeter Rasen gebraucht werden.",
-            `${w} · ${h} = ${w * h} und ${cw} · ${ch} = ${cw * ch}. ${w * h} m² − ${cw * ch} m² = ${area} m². ${area} · ${price} € = ${n0(area * price)} €.`,
-            `Der Rasen kostet ${n0(area * price)} €.`,
-            { w, h, cw, ch, price },
-          );
-        }
         return task(
           level,
           `Eine Figur entsteht aus einem Rechteck mit ${w} m Breite und ${h} m Höhe, von dem eine Ecke mit ${cw} m mal ${ch} m fehlt. Berechne ihren Flächeninhalt.`,

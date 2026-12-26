@@ -284,6 +284,16 @@ describe("Actual page event handlers", () => {
 		expect(marked(await open(pages))).toBe(true);
 		expect(marked(await open(bonusPages(lesson)))).toBe(false);
 	});
+	it("shows both strokes of ∥ in a task", async () => {
+		const lines = ALL_LESSONS.find((l) => l.id === "ge-2-lagebeziehungen");
+		if (!lines) throw new Error("lesson missing");
+		const app = await openApp(at(lines, "practice"));
+		app.press(`[data-page="${bonusPages(lines)[0]}"]`);
+		const signs = shown(app.get(".question")).split("∥").length - 1;
+		expect(signs).toBeGreaterThan(0);
+		// The bold heading font would draw the sign as one thick stroke.
+		expect(app.all(".question .par")).toHaveLength(signs);
+	});
 	it("says when the tasks are done and that the bonus is voluntary", async () => {
 		const initial = freshProgress();
 		const pages = requiredPages(lesson);
@@ -301,6 +311,18 @@ describe("Actual page event handlers", () => {
 		expect(note()).toBe("");
 		expect(shown(app.get("#bonus-note"))).toContain("ohne Tipp");
 		expect(app.all(".tip")).toHaveLength(0);
+	});
+	it("shows no open task where the whole former level 2 was solved", async () => {
+		const initial = freshProgress();
+		initial.places = [1, 2, 3].map((place) => placeKey(lesson.id, 2, place));
+		const app = await openApp(at(lesson, "practice"), initial);
+		const dots = app.all("[data-page]");
+		expect(dots).toHaveLength(6);
+		for (const dot of dots) {
+			expect(dot.textContent).toBe("★");
+			expect(dot.getAttribute("aria-label")).toMatch(/, geschafft$/);
+		}
+		expect(shown(app.get("#row-note"))).toContain("Aufgaben geschafft!");
 	});
 	it("keeps a lesson open whose level 2 was only half done before", async () => {
 		const initial = freshProgress();
