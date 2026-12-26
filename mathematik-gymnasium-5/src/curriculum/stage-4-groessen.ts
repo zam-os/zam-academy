@@ -428,6 +428,20 @@ const rechnenMitGroessen = L1(4, {
     {
       id: "vervielfachen-teilen",
       make: (rng, level) => {
+        if (level === 1 && rng.int(0, 1) === 1) {
+          const m = rng.int(2, 9), piece = rng.pick([20, 25, 50]);
+          const times = (m * 100) / piece;
+          return task(
+            level,
+            `Wie oft passen ${piece} cm in ${m} m? Berechne ${m} m : ${piece} cm.`,
+            "",
+            [num("Ergebnis:", times, "", 0)],
+            "Größe durch Größe: Rechne beide in dieselbe Einheit um. Das Ergebnis hat keine Einheit.",
+            `${m} m = ${n0(m * 100)} cm. ${n0(m * 100)} cm : ${piece} cm = ${times}.`,
+            `${piece} cm passen ${times}-mal in ${m} m.`,
+            { m, piece },
+          );
+        }
         if (level === 1) {
           const kg = rng.int(1, 9), g = rng.int(1, 9) * 100, k = rng.int(2, 9);
           const total = (kg * 1000 + g) * k;
@@ -442,20 +456,22 @@ const rechnenMitGroessen = L1(4, {
             { kg, g, k },
           );
         }
-        const piece = rng.pick([20, 25, 40, 50, 75, 80]);
-        const count = rng.int(6, 40);
-        const lengthCm = piece * count;
-        const canMeters = lengthCm % 100 === 0;
-        const shown = canMeters ? `${n0(lengthCm / 100)} m` : `${n0(lengthCm)} cm`;
+        // Only rolls with a rest: the last piece would be too short.
+        const [metres, piece] = rng.pick(
+          [2, 3, 4, 5, 6, 7, 8, 9]
+            .flatMap((m) => [30, 35, 40, 45, 60, 70, 75, 80].map((cm) => [m, cm]))
+            .filter(([m, cm]) => (m * 100) % cm > 0),
+        );
+        const roll = metres * 100, rest = roll % piece, count = (roll - rest) / piece;
         return task(
           level,
           "",
-          `Eine Rolle Band ist ${shown} lang. Du schneidest Stücke von je ${piece} cm ab. Wie viele Stücke entstehen?`,
-          [num("Stücke:", count, "", 0)],
-          "Größe durch Größe: Rechne beide in dieselbe Einheit um. Das Ergebnis hat keine Einheit.",
-          `${n0(lengthCm)} cm : ${piece} cm = ${count}.`,
-          `Es entstehen ${count} Stücke.`,
-          { piece, count },
+          `Eine Rolle Band ist ${metres} m lang. Du schneidest möglichst viele Stücke von je ${piece} cm ab. Wie viele Stücke bekommst du, und wie viele Zentimeter bleiben übrig?`,
+          [num("Stücke:", count, "", 0, { slips: [{ value: count + 1, hint: `${count + 1} Stücke sind zusammen ${n0((count + 1) * piece)} cm lang. So lang ist die Rolle nicht.` }] }), num("Übrig:", rest, "cm", 0)],
+          "Rechne die Rolle in Zentimeter um. Wie oft passt ein Stück hinein? Zieh diese Stücke dann von der Rolle ab.",
+          `${metres} m = ${roll} cm. ${count} · ${piece} cm = ${count * piece} cm. ${roll} cm − ${count * piece} cm = ${rest} cm.`,
+          `Du bekommst ${count} Stücke, und ${rest} cm bleiben übrig.`,
+          { metres, piece },
         );
       },
     },

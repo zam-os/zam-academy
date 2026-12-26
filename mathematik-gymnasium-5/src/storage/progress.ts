@@ -21,8 +21,8 @@ export interface Progress {
 	attempts: Record<string, number>;
 	/**
 	 * Solved places in the practice step: "lesson:1:1" to "lesson:1:3" are tasks
-	 * 1 to 3, "lesson:2:1" and "lesson:2:2" the bonus tasks 4 and 5. The former
-	 * level 2 had a third place, which older progress may still hold.
+	 * 1 to 3, "lesson:2:1" and "lesson:2:2" the bonus tasks 4 and 5. A third
+	 * place "lesson:2:3" stands for a finished level 2 of an older version.
 	 */
 	places: string[];
 	/** The child's own explanations, per lesson. */
@@ -31,6 +31,22 @@ export interface Progress {
 	writingDone: string[];
 	/** The child's own setting of the model, for its page in the folder. */
 	plans: Record<string, LabValues>;
+}
+/**
+ * The former level 2 had three places. All three still count as the finished
+ * tasks of a lesson. Fewer move to the two bonus places, so the third place
+ * stands only for a level finished back then, and a new bonus answer can never
+ * complete it.
+ */
+function movedToBonus(places: string[]): string[] {
+	const kept = new Set(places);
+	for (const { id } of ALL_LESSONS) {
+		const [first, second, third] = [1, 2, 3].map((n) => placeKey(id, 2, n));
+		if (!kept.has(third) || (kept.has(first) && kept.has(second))) continue;
+		kept.delete(third);
+		kept.add(kept.has(first) ? second : first);
+	}
+	return [...kept];
 }
 const LIMIT = 4000;
 const lessonIds = new Set(ALL_LESSONS.map((lesson) => lesson.id));
@@ -122,14 +138,16 @@ export function parseProgress(raw: string | null): Progress {
 			),
 			solved,
 			attempts: perLesson(data.attempts, (entry) => count(entry)),
-			places: Array.isArray(data.places)
-				? strings(
-						data.places,
-						(entry) =>
-							/^[a-z0-9-]+:[12]:[123]$/.test(entry) &&
-							known(entry.split(":")[0]),
-					)
-				: earlier,
+			places: movedToBonus(
+				Array.isArray(data.places)
+					? strings(
+							data.places,
+							(entry) =>
+								/^[a-z0-9-]+:[12]:[123]$/.test(entry) &&
+								known(entry.split(":")[0]),
+						)
+					: earlier,
+			),
 			drafts,
 			writingDone: strings(data.writingDone, known).filter((id) =>
 				canReview(drafts[id] ?? ""),

@@ -182,6 +182,10 @@ const SOLVE: Record<string, Solve> = {
 		for (let n = from + 1; n < to; n++) if (isPrime(n)) count++;
 		return [count];
 	},
+	"mu-5-zaehlprinzip/kombinationen": (text) => {
+		const [places, signs] = numbers(text);
+		return [signs ** places];
+	},
 	"mu-6-vorzeichen/produkt-quotient": (text) => {
 		const [start, rate, end] = numbers(text);
 		return [(start - end) / rate];
@@ -223,6 +227,10 @@ const SOLVE: Record<string, Solve> = {
 	"gr-3-kommaschreibweise/einheitentafel": (text) => {
 		const [first, kg, g] = numbers(text);
 		return [kg * 1000 + g - Math.round(first * 1000)];
+	},
+	"gr-4-rechnen/vervielfachen-teilen": (text) => {
+		const [metres, piece] = numbers(text);
+		return [Math.floor((metres * 100) / piece), (metres * 100) % piece];
 	},
 	"gr-4-rechnen/gemischte-einheiten": (text) => {
 		const [count, book, block, bill] = numbers(text);

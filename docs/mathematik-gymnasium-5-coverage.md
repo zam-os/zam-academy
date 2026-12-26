@@ -45,11 +45,13 @@ Version 0.1 (26.12.2026, Rang 17 der [Aufwertung für Klasse 5](plans/2026-12-24
 ## Bonusaufgaben statt Level 2 (Version 0.2, 26.12.2026)
 
 - Thomas hat am 26.12.2026 entschieden, dass ein Level reicht. Auf den Schnellcheck und die drei Aufgaben mit Tipp folgen in derselben Reihe zwei schwerere Bonusaufgaben ohne Tipp. Eine Lektion ist ohne den Bonus fertig.
-- Die schweren Fassungen aller Generatoren wurden gelesen. 41 von 112 sind neu geschrieben, weil sie nicht klar schwerer waren als die Pflichtaufgabe oder sich zwischen zwei Knöpfen raten ließen; sie fragen jetzt nach etwas Neuem, zum Beispiel nach dem höchsten Wert vor dem Runden (1.6), nach dem fehlenden Faktor (3.6) oder nach der Aufstehzeit (4.2).
-- `tests/bonus.test.ts` rechnet diese Aufgaben ein zweites Mal aus ihrem Wortlaut nach.
+- Die schweren Fassungen aller Generatoren wurden gelesen. 42 von 112 sind neu geschrieben, weil sie nicht klar schwerer waren als die Pflichtaufgabe oder sich zwischen zwei Knöpfen raten ließen; sie fragen jetzt nach etwas Neuem, zum Beispiel nach dem höchsten Wert vor dem Runden (1.6), nach dem fehlenden Faktor (3.6) oder nach der Aufstehzeit (4.2).
+- `tests/bonus.test.ts` rechnet diese Aufgaben ein zweites Mal aus ihrem Wortlaut nach. Drei davon sind Aussagen zum Beurteilen (1.9, 2.9, 4.6); sie wurden gelesen.
+- Die Lektionen 3.5 und 4.4 haben drei Aufgabenarten. Ihre erste Bonusaufgabe wechselt zwischen zweien davon, die zweite zeigt immer die dritte. Ein Test prüft, dass jede Art als Aufgabe und als Bonus vorkommt.
+- Größe durch Größe (4.4) kommt in den Aufgaben mit Tipp vor („Wie oft passen 25 cm in 2 m?“) und im Bonus mit Rest.
 - In derselben Reihe kommt keine Frage zweimal vor.
 - Die Generatoren behalten ihre Namen, darum stimmen die Nachweise in `coverage.json` weiter. Karten und Zuordnung sind unverändert.
-- Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne.
+- Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne. Einzelne gelöste Aufgaben aus Level 2 zählen als Bonus; eine neue Bonusaufgabe macht ein halbes Level 2 nicht fertig.
 
 ## Bestandsabgleich der alten Karten
 

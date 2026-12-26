@@ -117,9 +117,9 @@ const multiplizieren = L1(1, {
           "",
           `Laura erhält für ${a} · ${b} das Ergebnis ${n0(claimed)}. Überschlage: Runde ${a} auf Hunderter und ${b} auf Zehner. Kann ihr Ergebnis stimmen?`,
           [num("Überschlag:", rough, "", 0), pick("Ihr Ergebnis …", ["kann stimmen", "kann nicht stimmen"], wrong ? 1 : 0)],
-          "Bilde erst den Überschlag. Vergleiche dann, wie viele Stellen beide Zahlen haben.",
+          "Bilde erst den Überschlag. Liegt Lauras Ergebnis in seiner Nähe, oder ist es etwa 10-mal so groß?",
           `Überschlag: ${roundTo(a, 100)} · ${roundTo(b, 10)} = ${n0(rough)}. Lauras Ergebnis ist ${n0(claimed)}.`,
-          wrong ? "Es kann nicht stimmen, es ist etwa 10-mal zu groß." : "Es kann stimmen, die Größenordnung passt.",
+          wrong ? "Es kann nicht stimmen, es ist etwa 10-mal so groß wie der Überschlag." : "Es kann stimmen, die Größenordnung passt.",
           { a, b },
         );
       },
@@ -637,7 +637,7 @@ const vorzeichen = L1(6, {
             `Das Produkt ist ${n0(value)}.`,
             { negatives },
           );
-const x = rng.sign() * rng.int(2, 9);
+        const x = rng.sign() * rng.int(2, 9);
         const product = value * x;
         return task(
           level,
@@ -1144,7 +1144,7 @@ const gleichungenMul = L1(11, {
             { a, x },
           );
         }
-const all = a * Math.abs(x), sign = x < 0 ? -1 : 1, by = rng.sign() * Math.abs(x);
+        const all = a * Math.abs(x), sign = x < 0 ? -1 : 1, by = rng.sign() * Math.abs(x);
         const result = sign * a;
         return task(
           level,

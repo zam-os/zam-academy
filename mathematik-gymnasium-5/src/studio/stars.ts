@@ -61,7 +61,8 @@ export const goalsReached = (progress: Evidence, lesson: Lesson): number =>
 	lesson.lab.goals.filter((_, i) => goalReached(progress, lesson, i)).length;
 /**
  * The quick check and tasks 1 to 3. Whoever solved all three tasks of the
- * former level 2 has done the harder part and keeps the finished lesson.
+ * former level 2 has done the harder part and keeps the finished lesson; the
+ * third place comes only from that time (see movedToBonus in progress.ts).
  */
 export const tasksSolved = (progress: Evidence, lesson: Lesson): boolean =>
 	requiredPages(lesson).every((page) => pageSolved(progress, lesson, page)) ||

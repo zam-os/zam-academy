@@ -318,6 +318,32 @@ describe("Actual page event handlers", () => {
 		expect(shown(app.get("#bonus-note"))).toContain("ohne Tipp");
 		expect(app.all(".tip")).toHaveLength(0);
 	});
+	it("keeps a lesson open whose level 2 was only half done before", async () => {
+		const initial = freshProgress();
+		initial.labGoals[lesson.id] = lesson.lab.goals.map((g) => g.id);
+		initial.places = [1, 3].map((place) => placeKey(lesson.id, 2, place));
+		const app = await openApp(at(lesson, "practice"), initial);
+		practise(app, lesson, [bonusPages(lesson)[1]]);
+		expect(app.stars()).toEqual([true, false, true]);
+		expect(shown(app.get("#row-note"))).toBe("");
+		app.press("#back");
+		expect(app.get(".tray").textContent).toContain("0 von");
+	});
+	it("tells a screen reader at once which task is done", async () => {
+		const app = await openApp(at(lesson, "practice"));
+		const label = (page: number) =>
+			app.get(`[data-page="${page}"]`).getAttribute("aria-label");
+		expect(label(0)).toBe("Schnellcheck");
+		choose(app, lesson, lesson.quiz.correctIndex);
+		expect(label(0)).toBe("Schnellcheck, geschafft");
+		practise(app, lesson, [1]);
+		expect(label(1)).toBe("Aufgabe 1, geschafft");
+		expect(label(2)).toBe("Aufgabe 2");
+		// Another task of the same place does not add the word again.
+		app.press("#again");
+		practise(app, lesson, [1]);
+		expect(label(1)).toBe("Aufgabe 1, geschafft");
+	});
 	it("leads from the finished card to the open bonus task", async () => {
 		const initial = freshProgress();
 		for (const page of requiredPages(lesson)) recordTask(initial, lesson, page);

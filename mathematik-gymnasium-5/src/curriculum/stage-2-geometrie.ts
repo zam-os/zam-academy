@@ -310,13 +310,15 @@ const lotAbstand = L(3, {
         const turns = rng.pick([[0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]] as const);
         const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
         const toK = turns[0] + turns[1], toM = toK + turns[2];
+        const way = (line: string, count: number): string =>
+          `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
         return task(
           level,
           "",
           `In einer Ebene gilt g ${sign[0]} h, h ${sign[1]} k und k ${sign[2]} m. Wie liegen die Geraden zueinander?`,
           [pick("g und k sind …", options, toK % 2), pick("g und m sind …", options, toM % 2)],
           "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
-          `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. Von g bis k kommt ⊥ ${toK}-mal vor, von g bis m ${toM}-mal. Bei einer geraden Anzahl sind die Geraden parallel.`,
+          `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
           `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
           { toK, toM },
         );

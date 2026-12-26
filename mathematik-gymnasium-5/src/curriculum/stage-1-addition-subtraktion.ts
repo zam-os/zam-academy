@@ -979,7 +979,7 @@ const aussagen = L1(9, {
           ["Es gibt eine kleinste ganze Zahl.", false, "Zu jeder ganzen Zahl n ist n − 1 noch kleiner."],
           ["Es gibt eine kleinste natürliche Zahl.", true, "Die kleinste natürliche Zahl ist 1."],
           ["Zwei verschiedene Zahlen können denselben Betrag haben.", true, "Zum Beispiel 7 und −7."],
-          ["Jede ganze Zahl hat genau eine Gegenzahl.", true, "Auf der anderen Seite der Null gibt es im selben Abstand genau einen Punkt."],
+          ["Jede ganze Zahl hat genau eine Gegenzahl.", true, "Auf der anderen Seite der Null gibt es im selben Abstand genau einen Punkt. Die 0 ist ihre eigene Gegenzahl."],
           ["Die Gegenzahl einer Zahl ist immer negativ.", false, "Gegenbeispiel: Die Gegenzahl von −4 ist 4."],
         ] as const;
         if (level === 1) {

@@ -212,9 +212,9 @@ Every lesson has
   each proven reachable by a test (Mathematik: exactly three goals per lab);
 - tasks that make learners use the knowledge. Where tasks are generated, a
   lesson has at least two generators and shows **one row of tasks, no level to
-  choose** (see below). Values are plausible (triangles exist, probabilities lie in
-  [0; 1]), rounding never flips a yes/no answer, and typical mistakes get a
-  targeted hint.
+  choose** (see below). Values are plausible (triangles exist, probabilities
+  lie in [0; 1]), rounding never flips a yes/no answer, and typical mistakes
+  get a targeted hint.
 
 **One row of tasks** (Thomas's decision of 2026-12-26: one level is enough;
 reference `mathematik-gymnasium-5`):
@@ -222,19 +222,22 @@ reference `mathematik-gymnasium-5`):
 - **Required:** the quick check and `requiredCorrect` tasks with a tip
   (Mathematik: 3). With them and the lab goals the lesson is complete, and the
   page says so.
-- **Bonus:** where harder tasks are possible, tasks 4 and 5 follow in the same
-  row. They show no tip, help comes only after a wrong answer. The page calls
-  them voluntary, and completing a lesson never depends on them.
+- **Bonus:** where harder tasks are possible, two bonus tasks follow in the
+  same row (in Mathematik tasks 4 and 5). They show no tip, help comes only
+  after a wrong answer. The page calls them voluntary, and completing a lesson
+  never depends on them.
 - A generator makes both versions: `level` 1 is the required task, `level` 2
   the bonus. The bonus asks something else, not the same with larger numbers,
   and is never a guess between two buttons. Check its answers a second time
-  from the words of the task (`tests/bonus.test.ts`).
-- In a grade with an Abschlussprüfung or Abiturprüfung at least one transfer
-  task in the style of the exam belongs to the required tasks.
+  from the words of the task (`tests/bonus.test.ts`), and test that the row can
+  show every generator in both versions.
 - UML keeps its two levels. Other packages with a choice of level keep it until
   they are reworked. Then every task solved on either former level still
   counts, a finished lesson stays finished, and old links with `&level=` open
-  the lesson.
+  the lesson. A bonus answer must not complete a half-done former level 2.
+- *Proposal, not decided by Thomas yet:* in a grade with an Abschlussprüfung or
+  Abiturprüfung at least one transfer task in the style of the exam belongs to
+  the required tasks.
 
 Each stage (one per Lernbereich) gets its own accent colour instead of one
 palette for the whole package (`[data-lb]` blocks at the end of
@@ -431,10 +434,10 @@ For many lessons, add a check of the rendered page to the screenshots:
 `chrome --headless=new --virtual-time-budget=1500 --dump-dom "<url>#lesson=<id>"`
 for every lesson (with `&level=<n>` where a package still has levels), then
 look inside `<main>` for the lesson title, the task prompt, the interactive
-part and for `NaN` or `undefined`. Remove `<script>` and `<style>` first: the single-file build
-carries every lesson's text in its script, so a search over the whole dump
-finds everything even on a blank page. In zsh, loop over a list with a
-script file or `bash -c`; an unquoted `$ids` is not split into words.
+part and for `NaN` or `undefined`. Remove `<script>` and `<style>` first: the
+single-file build carries every lesson's text in its script, so a search over
+the whole dump finds everything even on a blank page. In zsh, loop over a list
+with a script file or `bash -c`; an unquoted `$ids` is not split into words.
 
 The PR description states what the package covers per Zweig, the evidence
 above (commands with their results; for added videos the table lesson → id →

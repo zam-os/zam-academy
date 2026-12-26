@@ -553,6 +553,9 @@ class LessonApp {
 		const [page] = this.pages();
 		const dot = this.root.querySelector<HTMLElement>(`[data-page="${page}"]`);
 		if (dot) {
+			const name = dot.getAttribute("aria-label") ?? "";
+			if (!dot.classList.contains("on"))
+				dot.setAttribute("aria-label", `${name}, geschafft`);
 			dot.classList.add("on");
 			dot.textContent = "★";
 			replay(dot, "pop");

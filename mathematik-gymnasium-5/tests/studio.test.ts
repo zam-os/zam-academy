@@ -173,7 +173,11 @@ describe("the step-by-step form", () => {
 
 describe("practice tasks", () => {
 	/** The kinds of tasks behind these pages, by the generators they call. */
-	const kindsOf = (lesson: Lesson, pages: number[]): [string, number][] =>
+	const kindsOf = (
+		lesson: Lesson,
+		pages: number[],
+		attempt = 1,
+	): [string, number][] =>
 		pages.map((page) => {
 			const calls: [string, number][] = [];
 			const exercises = lesson.exercises.map((g) => ({
@@ -183,7 +187,7 @@ describe("practice tasks", () => {
 					return g.make(rng, level);
 				},
 			}));
-			makeTask({ ...lesson, exercises }, page, 1);
+			makeTask({ ...lesson, exercises }, page, attempt);
 			expect(calls).toHaveLength(1);
 			return calls[0];
 		});
@@ -199,6 +203,19 @@ describe("practice tasks", () => {
 				lesson.exercises.length,
 			);
 			expect(new Set(bonus.map(([id]) => id)).size, lesson.id).toBe(2);
+		}
+	});
+	it("lets every kind of task come up as a task and as a bonus", () => {
+		for (const lesson of ALL_LESSONS) {
+			const met = (pages: number[]) =>
+				new Set(
+					[1, 2, 3, 4].flatMap((attempt) =>
+						kindsOf(lesson, pages, attempt).map(([id]) => id),
+					),
+				);
+			const all = new Set(lesson.exercises.map((g) => g.id));
+			expect(met(requiredPages(lesson).slice(1)), lesson.id).toEqual(all);
+			expect(met(bonusPages(lesson)), lesson.id).toEqual(all);
 		}
 	});
 	it("gives a tip to every task and none to the bonus, which has a hint instead", () => {
@@ -459,6 +476,37 @@ describe("stars and stored progress", () => {
 		again.places = places.slice(0, 2);
 		expect(tasksSolved(again, story)).toBe(false);
 		expect(isComplete(again, story.id)).toBe(false);
+	});
+	it("does not let a bonus answer finish a half-done level 2", () => {
+		const level2 = (places: number[]) =>
+			places.map((place) => placeKey(story.id, 2, place));
+		// What the child had solved on level 2, and what it counts as now.
+		for (const [before, after] of [
+			[[1], [1]],
+			[[2], [2]],
+			[[3], [1]],
+			[[1, 2], [1, 2]],
+			[[1, 3], [1, 2]],
+			[[2, 3], [1, 2]],
+		]) {
+			const old = freshProgress();
+			solve(old, story, { goals: 3 });
+			old.places = level2(before);
+			const progress = parseProgress(
+				JSON.stringify({ ...old, difficultyLevel: 2 }),
+			);
+			expect([...progress.places].sort(), String(before)).toEqual(
+				level2(after),
+			);
+			solve(progress, story, { pages: bonusPages(story) });
+			const later = parseProgress(JSON.stringify(progress));
+			for (const state of [progress, later]) {
+				expect(starsOf(state, story)).toEqual([true, false, true]);
+				expect(isComplete(state, story.id)).toBe(false);
+			}
+			solve(later, story, { pages: requiredPages(story) });
+			expect(isComplete(later, story.id)).toBe(true);
+		}
 	});
 	it("drops unknown goals, places and settings from a damaged state", () => {
 		const { id } = story;

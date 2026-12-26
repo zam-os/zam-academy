@@ -11,7 +11,11 @@ import { narrow, praise, rich, units } from "./rich";
 import { BONUS_TASKS, isBonus, placeOf } from "./stars";
 import type { StudioLesson } from "./types";
 
-/** Task number `attempt` for one page; each page keeps its kind of task. */
+/**
+ * Task number `attempt` for one page. Tasks 1 to 3 go round all kinds of the
+ * lesson. The last bonus task takes the last kind, the one before it goes
+ * round the others, so a lesson with three kinds shows each of them.
+ */
 export function makeTask(
 	lesson: Lesson,
 	page: number,
@@ -19,9 +23,10 @@ export function makeTask(
 ): ExerciseTask {
 	const { level, place } = placeOf(lesson, page);
 	const kinds = lesson.exercises;
-	// The bonus takes the last kinds of a lesson, the tasks go round all of them.
-	const first = isBonus(lesson, page) ? kinds.length - BONUS_TASKS : 0;
-	const generator = kinds[(first + place - 1) % kinds.length];
+	const last = kinds.length - 1;
+	const bonus = place === BONUS_TASKS ? last : attempt % last;
+	const generator =
+		kinds[isBonus(lesson, page) ? bonus : (place - 1) % kinds.length];
 	const rng = createRng(seedFrom(`${lesson.id}:${level}:${attempt}`));
 	return shuffleTaskChoices(generator.make(rng, level), rng);
 }
