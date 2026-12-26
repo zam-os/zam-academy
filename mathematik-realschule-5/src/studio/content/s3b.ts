@@ -52,11 +52,11 @@ export const S3B: StudioLesson[] = [
 				chips: [
 					[
 						{ role: "rule", label: "Grenzen", text: "0°, 90°, 180°, 360°" },
-						{ role: "first", label: "0° bis 90°", text: "spitz" },
+						{ role: "first", label: "über 0°, unter 90°", text: "spitz" },
 					],
 					[
-						{ role: "second", label: "90° bis 180°", text: "stumpf" },
-						{ role: "warn", label: "180° bis 360°", text: "überstumpf" },
+						{ role: "second", label: "über 90°, unter 180°", text: "stumpf" },
+						{ role: "warn", label: "über 180°, unter 360°", text: "überstumpf" },
 					],
 				],
 			},
