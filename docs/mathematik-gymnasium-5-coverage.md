@@ -1,6 +1,6 @@
 # Mathematik 5 Gymnasium: Lehrplan, Umfang und Nachweise
 
-Stand: 26. Dezember 2026 (Version 0.3). Das Paket umfasst 55 Lektionen in 4 Etappen mit 55 Atomen und 165 Karten.
+Stand: 26. Dezember 2026 (Version 0.4). Das Paket umfasst 55 Lektionen in 4 Etappen mit 55 Atomen und 165 Karten.
 
 ## Offizielle Grundlage
 
@@ -51,7 +51,8 @@ Version 0.1 (26.12.2026, Rang 17 der [Aufwertung für Klasse 5](plans/2026-12-24
 - Größe durch Größe (4.4) kommt in den Aufgaben mit Tipp vor („Wie oft passen 25 cm in 2 m?“) und im Bonus mit Rest.
 - In derselben Reihe kommt keine Frage zweimal vor.
 - Die Generatoren behalten ihre Namen, darum stimmen die Nachweise in `coverage.json` weiter. Karten und Zuordnung sind unverändert.
-- Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne. Einzelne gelöste Aufgaben aus Level 2 zählen als Bonus; eine neue Bonusaufgabe macht ein halbes Level 2 nicht fertig. Seit Version 0.3 zählt ein ganzes altes Level 2 auch beim Bauwerk mit, wenn die Werkstatt noch offen ist.
+- Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne. Einzelne gelöste Aufgaben aus Level 2 zählen als Bonus; eine neue Bonusaufgabe macht ein halbes Level 2 nicht fertig. Seit Version 0.3 zählt ein ganzes altes Level 2 auch beim Bauwerk mit, wenn die Werkstatt noch offen ist. Seit Version 0.4 zeigt die Reihe dann auch keine offenen Aufgaben mehr.
+- Version 0.4 geht alle Bonusaufgaben noch einmal durch. 19 fragten dasselbe wie die Aufgabe mit Tipp, nur mit einem Rechenschritt mehr, oder ließen sich zwischen zwei Knöpfen raten. Sie sind neu, zum Beispiel zwei verwischte Ziffern (1.10), Bens Rechenfehler finden (3.13) oder der Maßstab einer zweiten Karte (4.7). `tests/bonus.test.ts` rechnet auch sie aus ihrem Wortlaut nach und lässt keine Bonusaufgabe mehr zu, die nur aus Feldern mit je zwei Knöpfen besteht. Die Aufgaben mit Tipp sind dieselben wie vorher.
 
 ## Bestandsabgleich der alten Karten
 

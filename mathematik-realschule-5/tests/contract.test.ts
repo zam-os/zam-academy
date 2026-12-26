@@ -277,14 +277,14 @@ describe("Befunde aus dem Review von PR 91", () => {
     expect(sameHour).toBeGreaterThan(0);
   });
 
-  it("does not read metres as whole kilometres on a map", () => {
+  it("does not read thousands as whole centimetres on a map", () => {
     let whole = 0;
     for (const task of tasks("gr-5-massstab", "karte-wirklichkeit", 2)) {
-      const [length, time] = task.fields;
-      if (length.kind !== "number" || time.kind !== "number") throw new Error("number fields expected");
-      expect(checkTask(task, [String(length.answer), String(time.answer)]).status, task.prompt).toBe("correct");
+      const [length] = task.fields;
+      if (length.kind !== "number") throw new Error("number field expected");
+      expect(checkTask(task, [String(length.answer)]).status, task.prompt).toBe("correct");
       whole++;
-      expect(checkTask(task, [`${length.answer}.000`, String(time.answer)]).status, task.prompt).toBe("wrong");
+      expect(checkTask(task, [`${length.answer}.000`]).status, task.prompt).toBe("wrong");
     }
     expect(whole).toBeGreaterThan(0);
   });
@@ -293,7 +293,10 @@ describe("Befunde aus dem Review von PR 91", () => {
     for (const task of tasks("gr-5-massstab", "massstab-zeichnen"))
       for (const field of task.fields)
         if (field.kind === "number") expect(Number.isInteger(field.answer), task.prompt).toBe(true);
-    expect(answers("gr-5-massstab", "massstab-zeichnen", 2).size).toBeGreaterThan(5);
+    expect(answers("gr-5-massstab", "massstab-zeichnen", 1).size).toBeGreaterThan(5);
+    // All three scales are right now and then, with many lengths.
+    expect(answers("gr-5-massstab", "massstab-zeichnen", 2).size).toBe(3);
+    expect(answers("gr-5-massstab", "massstab-zeichnen", 2, 1).size).toBeGreaterThan(5);
   });
 
   it("keeps cupboards plausible", () => {

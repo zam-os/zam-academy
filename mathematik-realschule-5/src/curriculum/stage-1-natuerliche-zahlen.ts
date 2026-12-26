@@ -411,6 +411,20 @@ const runden = makeLesson(1, 4, 1, {
     {
       id: "runden-sinnvoll",
       make: (rng, level) => {
+        if (level === 2) {
+          // The usual rule rounds down here, but the last guests need a table too.
+          const rest = rng.int(1, 4), full = rng.int(2, 6), persons = 10 * full + rest;
+          return task(
+            level,
+            "",
+            `Zu einem Fest kommen ${persons} Personen. An einen Tisch passen 10 Personen. Wie viele Tische braucht ihr?`,
+            [num("Tische:", full + 1, "", 0, { slips: [{ value: full, hint: `${rest === 1 ? "Dann hätte 1 Person" : `Dann hätten ${rest} Personen`} keinen Platz. Hier musst du aufrunden.` }] })],
+            "Wie viele Tische werden ganz voll? Haben dann alle einen Platz?",
+            `${persons} : 10 ergibt ${full} Rest ${rest}. ${rest === 1 ? "Auch die letzte Person braucht" : "Auch die restlichen Personen brauchen"} einen Platz.`,
+            `Ihr braucht ${full + 1} Tische.`,
+            { persons },
+          );
+        }
         const items = [
           ["die Zuschauerzahl eines Fußballspiels in einem Zeitungsartikel", true],
           ["die Einwohnerzahl von Bayern in einem Vortrag", true],
@@ -420,20 +434,15 @@ const runden = makeLesson(1, 4, 1, {
           ["die Menge eines Medikaments für ein Kind", false],
         ] as const;
         const [text, sensible] = rng.pick(items);
-        const persons = rng.int(21, 58) + (level === 2 ? 1 : 0);
-        const seats = 10;
-        const tables = Math.ceil(persons / seats);
         return task(
           level,
           `Ist es sinnvoll, ${text} zu runden?`,
-          `Zu einem Fest kommen ${persons} Personen. An einen Tisch passen ${seats} Personen. Wie viele Tische braucht ihr? Normales Runden liefert hier nicht immer die richtige Antwort.`,
-          level === 1
-            ? [pick("Runden ist hier …", ["sinnvoll", "nicht sinnvoll"], sensible ? 0 : 1)]
-            : [num("Tische:", tables, "", 0, { slips: persons % 10 > 0 && persons % 10 < 5 ? [{ value: tables - 1, hint: `${persons % 10 === 1 ? "Dann hätte 1 Person" : `Dann hätten ${persons % 10} Personen`} keinen Platz. Hier musst du aufrunden.` }] : [] })],
+          "",
+          [pick("Runden ist hier …", ["sinnvoll", "nicht sinnvoll"], sensible ? 0 : 1)],
           "Frage dich: Schadet ein ungenauer Wert hier?",
-          level === 1 ? (sensible ? "Hier kommt es nur auf die ungefähre Größe an." : "Hier muss der Wert genau stimmen.") : `${persons} : ${seats} ergibt ${Math.floor(persons / seats)} Rest ${persons % seats}. ${persons % seats === 0 ? "Alle finden genau Platz." : persons % seats === 1 ? "Auch die letzte Person braucht einen Platz." : "Auch die restlichen Personen brauchen einen Platz."}`,
-          level === 1 ? (sensible ? "Runden ist sinnvoll." : "Runden ist nicht sinnvoll.") : `Ihr braucht ${tables} Tische.`,
-          { persons },
+          sensible ? "Hier kommt es nur auf die ungefähre Größe an." : "Hier muss der Wert genau stimmen.",
+          sensible ? "Runden ist sinnvoll." : "Runden ist nicht sinnvoll.",
+          {},
         );
       },
     },
@@ -909,30 +918,28 @@ const sachaufgaben = makeLesson(1, 9, 3, {
       id: "mehrschritt",
       make: (rng, level) => {
         const kids = rng.int(21, 32), price = rng.int(12, 19), bus = rng.int(1, 4) * 100;
-        if (level === 1) {
-          const total = kids * price;
+        const entries = kids * price;
+        if (level === 1)
           return task(
             level,
             `${kids} Kinder zahlen je ${price} € für einen Ausflug. Wie viel Geld kommt zusammen?`,
             "",
-            [num("Gesamt:", total, "€", 0)],
+            [num("Gesamt:", entries, "€", 0)],
             "Anzahl · Preis pro Kind",
-            `${kids} · ${price} = ${total}. Überschlag: ${roundTo(kids, 10)} · ${roundTo(price, 10)} = ${roundTo(kids, 10) * roundTo(price, 10)}.`,
-            `Es kommen ${total} € zusammen.`,
+            `${kids} · ${price} = ${entries}. Überschlag: ${roundTo(kids, 10)} · ${roundTo(price, 10)} = ${roundTo(kids, 10) * roundTo(price, 10)}.`,
+            `Es kommen ${entries} € zusammen.`,
             { kids, price },
           );
-        }
-        const each = kids * price;
-        const rest = each + bus;
+        const total = entries + bus;
         return task(
           level,
           "",
-          `Der Bus für einen Ausflug kostet ${bus} €. Dazu kommt für jedes der ${kids} Kinder ein Eintritt von ${price} €. Wie viel kostet der Ausflug insgesamt?`,
-          [num("Gesamt:", rest, "€", 0, { slips: [{ value: each, hint: "Du hast den Bus vergessen." }, { value: (bus + price) * kids, hint: "Der Bus wird nur einmal bezahlt, nicht für jedes Kind." }] })],
-          "Zwei Schritte: erst alle Eintritte, dann den Bus dazu.",
-          `Eintritte: ${kids} · ${price} = ${each}. Dazu der Bus: ${each} + ${bus} = ${rest}.`,
-          `Der Ausflug kostet ${n0(rest)} €.`,
-          { kids, price, bus },
+          `Ein Ausflug kostet für ${kids} Kinder zusammen ${n0(total)} €. Davon kostet der Bus ${bus} €, der Rest ist Eintritt. Wie viel Eintritt zahlt jedes Kind?`,
+          [num("Eintritt:", price, "€", 0, { slips: [{ value: entries, hint: `So viel Eintritt zahlen alle zusammen. Teile noch durch ${kids}.` }, { value: Math.floor(total / kids), hint: "Darin steckt noch der Bus. Ziehe ihn vorher ab." }] })],
+          "Wie viel Geld bleibt ohne den Bus? Dieser Betrag gehört allen Kindern zusammen.",
+          `Ohne Bus: ${n0(total)} − ${bus} = ${entries}. ${entries} : ${kids} = ${price}. Probe: ${kids} · ${price} = ${entries}.`,
+          `Jedes Kind zahlt ${price} € Eintritt.`,
+          { kids, total, bus },
         );
       },
     },
@@ -954,7 +961,7 @@ const sachaufgaben = makeLesson(1, 9, 3, {
               num("Überschlag:", rough, "", 0, { slips: [{ value: exact, hint: "Das ist das genaue Ergebnis. Runde beim Überschlag zuerst beide Zahlen auf Zehner." }] }),
               pick("Das Ergebnis im Bericht ist …", ["plausibel", "etwa zehnmal zu groß", "etwa zehnmal zu klein"], mood),
             ],
-            "Runde beide Zahlen auf Zehner und rechne im Kopf. Vergleiche dann, wie viele Stellen die Ergebnisse haben.",
+            "Runde beide Zahlen auf Zehner und rechne im Kopf. Liegt die Zahl im Bericht nah an deinem Überschlag, oder ist sie etwa zehnmal so groß oder so klein?",
             `Überschlag: ${roundTo(a, 10)} · ${roundTo(b, 10)} = ${n0(rough)}. Im Bericht steht ${n0(claim)}, genau sind es ${n0(exact)}.`,
             `Das Ergebnis ist ${["plausibel", "etwa zehnmal zu groß", "etwa zehnmal zu klein"][mood]}.`,
             { a, b },
@@ -1029,16 +1036,22 @@ const rechenregeln = makeLesson(1, 10, 3, {
             { a, b, d },
           );
         }
-        const value = (a + b) * e ** 2 - d;
+        // Same numbers and signs; only the bracket makes the difference.
+        const square = e ** 2, first = (a + b) * square, second = a + b * square;
         return task(
           level,
           "",
-          `Berechne den Term in der richtigen Reihenfolge: (${a} + ${b}) · ${e}² − ${d}.`,
-          [num("Wert:", value, "", 0, { slips: [{ value: (a + b) * (2 * e) - d, hint: `${e}² bedeutet ${e} · ${e}, nicht ${e} · 2.` }, { value: a + b * e ** 2 - d, hint: "Die Klammer musst du zuerst ausrechnen." }] })],
-          "Klammer, Potenz, Punkt, Strich",
-          `Klammer: ${a + b}. Potenz: ${e ** 2}. Produkt: ${(a + b) * e ** 2}. Zuletzt minus ${d}.`,
-          `Der Wert ist ${value}.`,
-          { a, b, d, e },
+          `Um wie viel ist der Wert von ${keep(`(${a} + ${b}) · ${e}²`)} größer als der Wert von ${keep(`${a} + ${b} · ${e}²`)}?`,
+          [num("Unterschied:", first - second, "", 0, { slips: [
+            { value: 0, hint: "Die Klammer ändert die Reihenfolge. Ohne Klammer kommt nach der Potenz zuerst das Mal." },
+            { value: first, hint: "Das ist der Wert mit Klammer. Ziehe noch den Wert ohne Klammer ab." },
+            { value: second, hint: "Das ist der Wert ohne Klammer. Rechne auch den Term mit Klammer aus." },
+            { value: (a + b) * 2 * e - (a + b * 2 * e), hint: `${e}² bedeutet ${e} · ${e}, nicht ${e} · 2.` },
+          ] })],
+          "Rechne beide Terme einzeln aus. Was kommt jeweils zuerst dran? Dann subtrahierst du.",
+          `Es ist ${e}² = ${square}. Mit Klammer: ${a + b} · ${square} = ${first}. Ohne Klammer: ${b} · ${square} = ${b * square} und ${a} + ${b * square} = ${second}. ${first} − ${second} = ${first - second}.`,
+          `Er ist um ${first - second} größer.`,
+          { a, b, e },
         );
       },
     },

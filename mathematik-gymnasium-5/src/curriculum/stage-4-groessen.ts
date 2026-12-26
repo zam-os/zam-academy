@@ -30,6 +30,7 @@ import {
 } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -138,17 +139,19 @@ const laengeMasse = L1(1, {
             `Länger ist ${firstBigger ? left : `${n0(value)} m`}.`,
             { a, value },
           );
-        const kg = rng.int(4, 40), g = rng.int(1, 9) * 100, parcels = rng.int(3, 9);
-        const total = (kg * 1000 + g) * parcels;
+        // The kilograms alone cannot be shared equally, so converting comes first.
+        const parcels = rng.int(3, 6);
+        const one = rng.pick(Array.from({ length: 60 }, (_, i) => 1050 + i * 50).filter((g) => (g * parcels) % 1000 && Math.floor((g * parcels) / 1000) % parcels));
+        const all = parcels * one, text = `${Math.floor(all / 1000)} kg ${all % 1000} g`;
         return task(
           level,
           "",
-          `Ein Paket wiegt ${kg} kg ${g} g. Wie schwer sind ${parcels} solche Pakete zusammen? Gib das Ergebnis in Gramm an.`,
-          [num("Masse:", total, "g", 0)],
-          "Rechne ein Paket in Gramm um und vervielfache dann.",
-          `${kg} kg ${g} g = ${n0(kg * 1000 + g)} g. ${n0(kg * 1000 + g)} g · ${parcels} = ${n0(total)} g.`,
-          `Sie wiegen ${n0(total)} g.`,
-          { kg, g, parcels },
+          `${["Drei", "Vier", "Fünf", "Sechs"][parcels - 3]} gleich schwere Pakete wiegen zusammen ${text}. Wie viele Gramm wiegt ein Paket?`,
+          [num("Ein Paket:", one, "g", 0, { slips: [{ value: all, hint: `So viel wiegen alle Pakete zusammen. Teile noch durch ${parcels}.` }] })],
+          "Schreibe die ganze Masse zuerst nur in Gramm. Dann verteilst du sie auf die Pakete.",
+          `${text} = ${n0(all)} g. ${n0(all)} : ${parcels} = ${n0(one)}.`,
+          `Ein Paket wiegt ${n0(one)} g.`,
+          { parcels, all },
         );
       },
     },
@@ -854,18 +857,19 @@ const massstab = L1(7, {
             { height, inPlan },
           );
         }
-        const metres = rng.int(2, 12) * 5;
-        const plan = rng.pick([5, 10, 20]);
-        const factor = (metres * 100) / plan;
+        // The same way on a second map; the larger number belongs to the smaller picture.
+        const [from, to] = rng.pick([[25000, 50000], [25000, 100000], [50000, 100000], [50000, 200000], [20000, 100000], [100000, 500000], [50000, 25000], [100000, 25000], [100000, 50000], [100000, 20000]] as const);
+        const smaller = to > from, times = smaller ? to / from : from / to, short = rng.int(2, 5);
+        const [first, second] = smaller ? [short * times, short] : [short, short * times];
         return task(
           level,
           "",
-          `Der Schulhof ist ${metres} m lang. Auf dem Plan ist er ${plan} cm lang. Welche Maßstabszahl hat der Plan?`,
-          [num("1 :", factor, "", 0, { slips: [{ value: metres / plan, hint: "Rechne zuerst beide Längen in dieselbe Einheit um." }] })],
-          "Rechne die wirkliche Länge in Zentimeter um.",
-          `${metres} m = ${n0(metres * 100)} cm. ${n0(metres * 100)} cm : ${plan} cm = ${n0(factor)}.`,
-          `Der Maßstab ist 1 : ${n0(factor)}.`,
-          { metres, plan },
+          `Auf einer Karte im Maßstab 1 : ${n0(from)} ist ein Weg ${first} cm lang. Auf einer zweiten Karte ist derselbe Weg ${second} cm lang. Welche Maßstabszahl hat die zweite Karte?`,
+          [num("1 :", to, "", 0, { slips: [{ value: (from * second) / first, hint: smaller ? "Auf der zweiten Karte ist der Weg kürzer. Dann zeigt 1 cm dort mehr als auf der ersten Karte, nicht weniger." : "Auf der zweiten Karte ist der Weg länger. Dann zeigt 1 cm dort weniger als auf der ersten Karte, nicht mehr." }, { value: from * first, hint: "So viele Zentimeter ist der Weg in Wirklichkeit lang. Teile noch durch die Länge auf der zweiten Karte." }] })],
+          "Rechne mit der ersten Karte aus, wie lang der Weg in Wirklichkeit ist. Die zweite Karte zeigt denselben Weg.",
+          `In Wirklichkeit: ${first} cm · ${n0(from)} = ${n0(first * from)} cm. ${n0(first * from)} cm : ${second} cm = ${n0(to)}.`,
+          `Der Maßstab ist 1 : ${n0(to)}.`,
+          { from, first, second },
         );
       },
     },
@@ -921,18 +925,18 @@ const rechteckFlaeche = L2(8, {
             `A = ${a * b} cm²`,
             { a, b },
           );
-        const [longA, wideA, longB, wideB] = [rng.int(5, 9), rng.int(3, 5), rng.int(4, 8), rng.int(2, 4)];
-        const price = rng.pick([10, 12, 15, 20]);
-        const area = longA * wideA + longB * wideB;
+        // Both sides grow, so the area grows more than the sides do.
+        const long = rng.int(6, 12), wide = rng.int(4, long - 1), times = rng.int(2, 4);
+        const photo = long * wide, poster = times * long * (times * wide);
         return task(
           level,
           "",
-          `Zwei Zimmer bekommen Teppich. Eines ist ${longA} m lang und ${wideA} m breit, das andere ${longB} m lang und ${wideB} m breit. 1 m² Teppich kostet ${price} €. Wie viel kostet der Teppich zusammen?`,
-          [num("Kosten:", area * price, "€", 0, { slips: [{ value: area, hint: "So viele Quadratmeter sind es. Gefragt ist der Preis." }, { value: longA * wideA * price, hint: "Das ist der Preis für das erste Zimmer. Das zweite fehlt noch." }] })],
-          "Berechne zuerst beide Flächeninhalte und addiere sie. Dann kommt der Preis.",
-          `${longA} · ${wideA} + ${longB} · ${wideB} = ${area}, also ${area} m². ${area} · ${price} € = ${n0(area * price)} €.`,
-          `Der Teppich kostet ${n0(area * price)} €.`,
-          { area, price },
+          `Ein Foto ist ${long} cm lang und ${wide} cm breit. Ein Poster davon ist ${keep(`${times}-mal`)} so lang und ${keep(`${times}-mal`)} so breit. Wie groß ist die Fläche des Posters?`,
+          [num("A =", poster, "cm²", 0, { slips: [{ value: times * photo, hint: `Du hast die Fläche nur einmal mit ${times} multipliziert. Es wachsen aber Länge und Breite.` }, { value: photo, hint: "So groß ist das Foto. Gefragt ist das Poster." }] })],
+          "Wie lang und wie breit ist das Poster? Rechne erst danach die Fläche aus.",
+          `Länge: ${times} · ${long} cm = ${times * long} cm. Breite: ${times} · ${wide} cm = ${times * wide} cm. ${times * long} · ${times * wide} = ${n0(poster)}.`,
+          `Das Poster ist ${n0(poster)} cm² groß.`,
+          { long, wide, times },
         );
       },
     },
@@ -1023,17 +1027,21 @@ const flaecheneinheiten = L2(9, {
             { from, k },
           );
         }
-        const from = rng.int(4, 5), whole = rng.int(1, 9), hundredth = rng.pick([5, 10, 25, 40, 50, 60, 75]);
-        const value = (whole * 100 + hundredth) / 100;
+        const [big, small, whole, piece, name] = rng.pick([
+          ["m²", "dm²", "Ein Stoff ist", "Daraus werden ohne Rest Tücher geschnitten, jedes", "Tücher"],
+          ["ha", "a", "Ein Feld ist", "Es wird ohne Rest in Gärten geteilt, jeder", "Gärten"],
+          ["dm²", "cm²", "Ein Stück Karton ist", "Daraus werden ohne Rest Karten geschnitten, jede", "Karten"],
+        ] as const);
+        const amount = rng.int(2, 9), each = rng.pick([4, 5, 10, 20, 25]), all = amount * 100;
         return task(
           level,
           "",
-          `Ein Grundstück hat ${comma(value, 2)} ${AREA.units[from]}. Wie viele ${AREA.units[from - 1]} sind das?`,
-          [num(`${AREA.units[from - 1]}:`, whole * 100 + hundredth, AREA.units[from - 1], 0)],
-          "Jede Einheit belegt zwei Stellen in der Einheitentafel.",
-          `${comma(value, 2)} · 100 = ${whole * 100 + hundredth}.`,
-          `Es sind ${whole * 100 + hundredth} ${AREA.units[from - 1]}.`,
-          { from, whole, hundredth },
+          `${whole} ${amount} ${big} groß. ${piece} ${each} ${small} groß. Wie viele ${name} sind das?`,
+          [num(`${name}:`, all / each, "", 0, { slips: [...((amount * 10) % each ? [] : [{ value: (amount * 10) / each, hint: "Bei Flächen ist die Umrechnungszahl 100, nicht 10." }]), { value: all, hint: `So viele ${small} sind es zusammen. Teile noch durch die Größe von einem Stück.` }] })],
+          `Rechne zuerst die ganze Fläche in ${small} um. Die Umrechnungszahl ist 100.`,
+          `${amount} ${big} = ${all} ${small}. ${all} : ${each} = ${all / each}.`,
+          `Es sind ${all / each} ${name}.`,
+          { amount, each },
         );
       },
     },
@@ -1163,13 +1171,6 @@ const umfangFlaeche = L2(10, {
   ],
 });
 
-const LAKES: Array<[string, number, number]> = [
-  ["Der Bodensee ist etwa 60 km lang und im Mittel etwa 9 km breit", 60, 9],
-  ["Der Chiemsee ist etwa 15 km lang und im Mittel etwa 5 km breit", 15, 5],
-  ["Der Starnberger See ist etwa 20 km lang und im Mittel etwa 3 km breit", 20, 3],
-  ["Bayern lässt sich grob durch ein Rechteck von 350 km Länge und 200 km Breite beschreiben", 350, 200],
-  ["Deutschland lässt sich grob durch ein Rechteck von 800 km Länge und 450 km Breite beschreiben", 800, 450],
-];
 const naeherung = L2(11, {
   id: "fl-4-naeherung",
   title: "4.11 Näherungswerte mit Rechtecken",
@@ -1205,7 +1206,8 @@ const naeherung = L2(11, {
     {
       id: "see-modellieren",
       make: (rng, level) => {
-        const [sentence, a, b] = rng.pick(LAKES);
+        // The unused draw keeps the tasks as they were.
+        rng.int(0, 4);
         if (level === 1) {
           const w = rng.int(3, 12) * 10, h = rng.int(2, 6) * 10;
           return task(
@@ -1219,15 +1221,21 @@ const naeherung = L2(11, {
             { w, h },
           );
         }
+        // Three times as long and three times as wide is nine times the area.
+        const real = rng.int(0, 3) === 0, long = rng.int(3, 9) * 10, wide = rng.int(2, long / 10 - 1) * 10;
+        const down = rng.int(3, 6), across = rng.int(2, down);
+        const [a, b, w, h, unit, times] = real ? [60, 9, 20, 3, "km", 9] : [long * down, wide * across, long, wide, "m", down * across];
         return task(
           level,
           "",
-          `${sentence}. Bestimme mit einem Rechteck einen Näherungswert für den Flächeninhalt.`,
-          [num("A ≈", a * b, "km²", 0, { slips: [{ value: 2 * (a + b), hint: "Das ist der Umfang des Rechtecks. Für den Flächeninhalt multiplizierst du." }, { value: a + b, hint: "Du hast addiert. Für den Flächeninhalt multiplizierst du Länge und Breite." }] })],
-          "A ≈ a · b: Multipliziere die Länge mit der Breite des Rechtecks.",
-          `${n0(a)} km · ${n0(b)} km = ${n0(a * b)} km².`,
-          `A ≈ ${n0(a * b)} km²`,
-          { a, b },
+          real
+            ? `Der Bodensee ist etwa ${a} km lang und im Mittel etwa ${b} km breit, der Starnberger See etwa ${w} km lang und im Mittel etwa ${h} km breit. Modelliere beide Seen mit Rechtecken. Wie viele Starnberger Seen haben zusammen ungefähr so viel Fläche wie der Bodensee?`
+            : `Auf einem Luftbild sieht ein See ungefähr aus wie ein Rechteck von ${a} m Länge und ${b} m Breite, ein Teich wie ein Rechteck von ${w} m Länge und ${h} m Breite. Wie viele solche Teiche haben zusammen ungefähr so viel Fläche wie der See?`,
+          [num("Anzahl:", times, "", 0, { slips: [{ value: a / w, hint: "So oft passt die Länge hinein. Der See ist aber auch breiter." }, { value: b / h, hint: "So oft passt die Breite hinein. Der See ist aber auch länger." }, { value: a / w + b / h, hint: "Du hast addiert. Zeichne ein, wie viele kleine Rechtecke in das große passen." }] })],
+          "Vergleiche die Flächeninhalte, nicht die Längen: Berechne beide Näherungswerte und teile den größeren durch den kleineren.",
+          `${n0(a)} ${unit} · ${b} ${unit} = ${n0(a * b)} ${unit}² und ${w} ${unit} · ${h} ${unit} = ${n0(w * h)} ${unit}². ${n0(a * b)} : ${n0(w * h)} = ${times}.`,
+          `Es sind ungefähr ${times} ${real ? "Seen" : "Teiche"}.`,
+          { a, b, w, h },
         );
       },
     },
@@ -1312,16 +1320,17 @@ const zerlegen = L2(12, {
             `A = ${area} m²`,
             { w, h, cw, ch },
           );
-        const price = rng.int(3, 9);
+        const long = rng.int(9, 16), wide = rng.int(6, long - 1), bed = rng.int(3, 6), size = rng.int(2, Math.min(4, bed));
+        const all = long * wide, lawn = all - bed * size;
         return task(
           level,
           "",
-          `Ein L-förmiger Garten: Außenmaße ${w} m und ${h} m, in einer Ecke steht ein Schuppen mit ${cw} m und ${ch} m. Der Rest bekommt Rasen für ${price} € pro Quadratmeter. Wie viel kostet der Rasen?`,
-          [num("Kosten:", area * price, "€", 0)],
-          "Erst die Rasenfläche bestimmen, dann mit dem Preis multiplizieren.",
-          `${w * h} m² − ${cw * ch} m² = ${area} m². ${area} · ${price} €.`,
-          `Der Rasen kostet ${n0(area * price)} €.`,
-          { w, h, cw, ch, price },
+          `Ein Garten ist ${long} m lang und ${wide} m breit. In einer Ecke liegt ein rechteckiges Beet, der Rest ist Rasen. Der Rasen ist ${lawn} m² groß, das Beet ist ${bed} m lang. Wie breit ist das Beet?`,
+          [num("Breite:", size, "m", 0, { slips: [{ value: all - lawn, hint: "So viele Quadratmeter hat das Beet. Gefragt ist seine Breite." }, { value: all, hint: "Das ist die Fläche des ganzen Gartens. Ziehe den Rasen ab." }] })],
+          "Zeichne eine Skizze. Wie viele Quadratmeter bleiben für das Beet?",
+          `Garten: ${long} · ${wide} = ${all}, also ${all} m². Beet: ${all} m² − ${lawn} m² = ${all - lawn} m². ${all - lawn} : ${bed} = ${size}.`,
+          `Das Beet ist ${size} m breit.`,
+          { long, wide, bed, lawn },
         );
       },
     },

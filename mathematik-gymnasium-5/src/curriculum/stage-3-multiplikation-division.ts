@@ -18,6 +18,7 @@ import {
 import { MIXED_TERMS } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -81,16 +82,19 @@ const multiplizieren = L1(1, {
             `Das Produkt ist ${n0(a * b)}.`,
             { a, b },
           );
-        const rows = rng.int(120, 480), seats = rng.int(112, 349);
+        // Which digits belong in front? The two products left are close together.
+        const digits = rng.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 4);
+        const [p, q, s, t] = [...digits].sort((x, y) => y - x);
+        const [one, two, near, far] = [10 * p + t, 10 * q + s, 10 * p + s, 10 * q + t];
         return task(
           level,
           "",
-          `Eine Druckerei druckt ${n0(rows)} Bücher mit je ${n0(seats)} Seiten. Wie viele Seiten sind das zusammen?`,
-          [num("Seiten:", rows * seats, "", 0)],
-          "Beide Faktoren sind dreistellig. Ein Überschlag zeigt die Größenordnung.",
-          `${n0(rows)} · ${n0(Math.floor(seats / 100) * 100)} = ${n0(rows * Math.floor(seats / 100) * 100)}${seats % 100 ? ` und ${n0(rows)} · ${n0(seats % 100)} = ${n0(rows * (seats % 100))}` : ""}. Überschlag: ${n0(roundTo(rows, 100))} · ${n0(roundTo(seats, 100))} = ${n0(roundTo(rows, 100) * roundTo(seats, 100))}.`,
-          `Es sind ${n0(rows * seats)} Seiten.`,
-          { rows, seats },
+          `Bilde aus den Ziffern ${digits.slice(0, 3).join(", ")} und ${digits[3]} zwei zweistellige Zahlen. Jede Ziffer kommt genau einmal vor. Wie groß ist das größte Produkt, das du bekommen kannst?`,
+          [num("Größtes Produkt:", one * two, "", 0, { slips: [{ value: near * far, hint: "Fast! Tausche die beiden Einerziffern und vergleiche die Produkte." }, { value: (10 * p + q) * (10 * s + t), hint: "Eine Zahl ist groß, die andere klein. Verteile die großen Ziffern auf beide Zahlen." }] })],
+          "Welche Ziffern gehören an die Zehnerstellen? Vergleiche dann die Möglichkeiten für die Einerstellen.",
+          `An die Zehnerstellen gehören die größten Ziffern ${p} und ${q}. Es bleiben ${one} · ${two} = ${n0(one * two)} und ${near} · ${far} = ${n0(near * far)}.`,
+          `Das größte Produkt ist ${n0(one * two)}.`,
+          { p, q, s, t },
         );
       },
     },
@@ -320,7 +324,7 @@ const teilbarkeit = L1(3, {
         return task(
           level,
           "",
-          `Welche kleinste Ziffer kannst du für das Fragezeichen in ${a}.${b}?${last} einsetzen, damit die Zahl durch 3 teilbar wird?`,
+          `Welche kleinste Ziffer kannst du für das Fragezeichen in ${keep(`${a}.${b}?${last}`)} einsetzen, damit die Zahl durch 3 teilbar wird?`,
           [num("Ziffer:", smallest, "", 0)],
           "Die Quersumme muss durch 3 teilbar sein.",
           `${a} + ${b} + ${last} = ${a + b + last}. Mit ${smallest} ergibt sich ${a + b + last + smallest}.`,
@@ -706,17 +710,19 @@ const rechenvorteile = L1(7, {
             `Das Ergebnis ist ${n0(value)}.`,
             { x, y, k },
           );
-        const boxes = rng.pick([4, 5, 8]);
-        const packs = boxes === 8 ? 125 : boxes === 4 ? 25 : 20;
+        // The second factor hides the partner that makes a round number.
+        const [first, partner] = rng.pick([[25, 4], [125, 8], [50, 2], [5, 2], [20, 5]] as const);
+        const rest = rng.int(3, first === 125 ? 11 : 19), other = partner * rest, round = first * partner;
+        const start = sign < 0 ? `(−${first})` : `${first}`;
         return task(
           level,
           "",
-          `Ein Laden bekommt ${boxes} Paletten mit je ${k} Kartons, in jedem Karton sind ${packs} Packungen. Wie viele Packungen sind das? Rechne geschickt.`,
-          [num("Packungen:", boxes * packs * k, "", 0)],
-          "Vertausche die Faktoren so, dass ein rundes Zwischenergebnis entsteht.",
-          `${boxes} · ${packs} = ${n0(boxes * packs)}, dann ${n0(boxes * packs)} · ${k}.`,
-          `Es sind ${n0(boxes * packs * k)} Packungen.`,
-          { boxes, k },
+          `Welche Zahl gehört an die Stelle des Fragezeichens? ${keep(`${start} · ${other} = ${n0(round)} · ?`)}`,
+          [num("Fragezeichen:", sign * rest, "", 0, { slips: [{ value: -sign * rest, hint: "Der Betrag stimmt. Vergleiche die Vorzeichen auf beiden Seiten." }, { value: sign * other, hint: `Aus ${first} wird ${n0(round)}, das ist ${partner}-mal so viel. Dann bleibt vom anderen Faktor nur ein Teil übrig.` }] })],
+          `Zerlege ${other} in zwei Faktoren. Welcher davon macht aus ${first} genau ${n0(round)}?`,
+          `${other} = ${partner} · ${rest}. ${start} · ${partner} · ${rest} = ${p0(sign * round)} · ${rest}${sign < 0 ? ` = ${n0(round)} · ${p0(-rest)}` : ""}.`,
+          `Die Zahl ist ${n0(sign * rest)}.`,
+          { first, other },
         );
       },
     },
@@ -1310,7 +1316,7 @@ const punktVorStrich = L2(13, {
     {
       id: "reihenfolge",
       make: (rng, level) => {
-        const a = rng.int(-15, 20), b = rng.int(2, 9), d = rng.sign() * rng.int(2, 9), e = rng.int(2, 4);
+        const a = rng.int(-15, 20), b = rng.int(2, 9), d = rng.sign() * rng.int(2, 9);
         if (level === 1) {
           const term: TermNode = { op: "+", left: a, right: { op: "·", left: b, right: d } };
           return task(
@@ -1324,26 +1330,38 @@ const punktVorStrich = L2(13, {
             { a, b, d },
           );
         }
-        const start = rng.int(20, 60), won = rng.int(4, 12);
-        const lost = rng.pick([2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15].filter((x) => x !== won));
-        const term: TermNode = {
-          op: "−",
-          left: { op: "+", left: start, right: { op: "·", left: b, right: { op: "−", left: won, right: lost } } },
-          right: { op: "^", left: e, right: 2 },
+        // One of three typical mistakes, carried on correctly to the end.
+        const start = rng.int(60, 95), times = rng.int(3, 6), less = rng.int(2, 9), gap = rng.int(3, 8), base = rng.int(3, 6);
+        const product = times * gap, square = base * base, wrong = rng.int(0, 2);
+        const right = start - product + square;
+        const lines = [
+          [`${start} − ${times} · ${gap} + ${2 * base}`, `${start} − ${product} + ${2 * base}`, `${start - product} + ${2 * base}`],
+          [`${start} − ${times} · ${gap} + ${square}`, `${start - times} · ${gap} + ${square}`, `${n0((start - times) * gap)} + ${square}`],
+          [`${start} − ${times} · ${gap} + ${square}`, `${start} − ${product} + ${square}`, `${start} − ${product + square}`],
+        ][wrong];
+        const result = [start - product + 2 * base, (start - times) * gap + square, start - product - square][wrong];
+        const why = [
+          `${base}² bedeutet ${base} · ${base} = ${square}, nicht ${base} · 2`,
+          `Ben rechnet zuerst ${start} − ${times}. Punkt kommt aber vor Strich`,
+          `Vor der ${square} steht ein Plus. Ben zieht sie aber zusammen mit der ${product} ab`,
+        ][wrong];
+        const term = `${start} − ${times} · (${less + gap} − ${less}) + ${base}²`;
+        return {
+          ...task(
+            level,
+            "",
+            `Ben berechnet ${keep(term)} und macht genau einen Fehler. Welche Zeile ist zuerst falsch, und welchen Wert hat der Term richtig?`,
+            [
+              pick("Zuerst falsch:", ["Zeile 1", "Zeile 2", "Zeile 3"], wrong),
+              num("Richtiger Wert:", right, "", 0, { slips: [{ value: result, hint: "Das ist Bens Ergebnis. Rechne den Term selbst und vergleiche Zeile für Zeile." }] }),
+            ],
+            "Rechne den Term selbst Schritt für Schritt: Klammer, Potenz, Punkt, Strich. Wo weicht Ben zum ersten Mal ab?",
+            `Zeile ${wrong + 1} ist falsch: ${why}. Richtig: ${start} − ${times} · ${gap} + ${square} = ${start} − ${product} + ${square} = ${start - product} + ${square} = ${right}.`,
+            `Der richtige Wert ist ${right}.`,
+            { wrong },
+          ),
+          given: [...lines.map((line, i) => `Zeile ${i + 1}: ${line}`), `Bens Ergebnis: ${n0(result)}`],
         };
-        return task(
-          level,
-          "",
-          `Mia beginnt ein Spiel mit ${start} Punkten. In jeder der ${b} Runden gewinnt sie ${won} Punkte und verliert ${lost} Punkte. Zum Schluss zieht ihr die Strafkarte ${e}² Punkte ab. Berechne ihren Punktestand mit dem Term ${termText(term)} in fortlaufender Rechnung.`,
-          [num("Punktestand:", termValue(term), "", 0, { slips: [
-            { value: (start + b) * (won - lost) - e * e, hint: "Du hast von links nach rechts gerechnet. Punkt kommt vor Strich." },
-            { value: start + b * (won - lost) - 2 * e, hint: `${e}² bedeutet ${e} · ${e}, nicht 2 · ${e}.` },
-          ] })],
-          "Rechne zuerst die Klammer aus, dann die Potenz, dann gilt Punkt vor Strich.",
-          `= ${termSolve(term).join(" = ")}`,
-          `Ihr Punktestand ist am Ende ${n0(termValue(term))}.`,
-          { start, b, won, lost, e },
-        );
       },
     },
     {
@@ -1439,20 +1457,18 @@ const distributiv = L2(14, {
             { a, tens, unit },
           );
         }
-        const price = rng.pick([99, 199, 299, 49, 98]);
-        const round = price === 98 ? 100 : price + 1;
-        const n = rng.int(3, 9);
-        const bill = price * n < 1000 ? 10 : price * n < 2000 ? 20 : 50;
-        const change = bill * 100 - price * n;
+        // The most common slip with this trick: taking the difference away only once.
+        const n = rng.int(4, 9), round = rng.pick([50, 100, 200]), less = rng.int(1, 3), near = round - less;
+        const lena = n * round - less, right = n * near;
         return task(
           level,
           "",
-          `Ein Bastelset kostet ${price} ct. Du kaufst ${n} Stück und zahlst mit einem ${bill}-€-Schein. Wie viel Cent bekommst du zurück? Rechne im Kopf.`,
-          [num("Rückgeld:", change, "ct", 0, { slips: [{ value: price * n, hint: "So viel kosten die Sets. Gefragt ist das Rückgeld." }, { value: bill * 100 - n * round, hint: `Du hast mit ${round} ct gerechnet. Ein Set kostet aber ${price} ct.` }] })],
-          `Rechne zuerst mit ${round} ct und gleiche den Unterschied aus. Der Schein ist ${n0(bill * 100)} ct wert.`,
-          `${n} · (${round} − ${round - price}) = ${n0(n * round)} − ${n * (round - price)} = ${n0(price * n)}. ${n0(bill * 100)} − ${n0(price * n)} = ${n0(change)}.`,
-          `Du bekommst ${n0(change)} ct zurück.`,
-          { price, n },
+          `Lena rechnet ${n} · ${near} im Kopf: „${n} · ${round} = ${n0(n * round)}, minus ${less} ist ${n0(lena)}.“ Um wie viel ist ihr Ergebnis zu groß?`,
+          [num("Zu groß um:", lena - right, "", 0, { slips: [{ value: n * less, hint: `So viel muss Lena insgesamt abziehen. ${less} hat sie schon abgezogen.` }, { value: right, hint: "Das ist das richtige Ergebnis. Vergleiche es mit Lenas Ergebnis." }] })],
+          `${near} ist um ${less} kleiner als ${round}. Wie oft kommt dieser Unterschied in ${n} · ${near} vor?`,
+          `Richtig: ${n} · (${round} − ${less}) = ${n0(n * round)} − ${n} · ${less} = ${n0(n * round)} − ${n * less} = ${n0(right)}. ${n0(lena)} − ${n0(right)} = ${lena - right}.`,
+          `Lenas Ergebnis ist um ${lena - right} zu groß.`,
+          { n, near },
         );
       },
     },
@@ -1474,19 +1490,16 @@ const distributiv = L2(14, {
             `Der Wert ist ${n0(a * sum)}.`,
             { a, b, c1 },
           );
-        const rows = rng.int(6, 19), both = rng.pick([30, 40, 50]);
-        const one = rng.pick([13, 14, 17, 18, 19, 21]);
-        const other = both - one;
-        const taken = rng.int(12, 95);
+        const total = a * sum;
         return task(
           level,
           "",
-          `Für ein Konzert stehen links ${rows} Reihen mit je ${one} Stühlen, rechts ${rows} Reihen mit je ${other} Stühlen. ${taken} Stühle sind schon besetzt. Wie viele sind frei? Rechne geschickt.`,
-          [num("Frei:", rows * both - taken, "", 0, { slips: [{ value: rows * both, hint: "So viele Stühle sind es insgesamt. Zieh noch die besetzten ab." }] })],
-          "In jeder Reihe stehen links und rechts zusammen immer gleich viele Stühle. Klammere die Anzahl der Reihen aus.",
-          `${rows} · ${one} + ${rows} · ${other} = ${rows} · (${one} + ${other}) = ${rows} · ${both} = ${n0(rows * both)}. ${n0(rows * both)} − ${taken} = ${n0(rows * both - taken)}.`,
-          `${n0(rows * both - taken)} Stühle sind frei.`,
-          { rows, one, other, taken },
+          `Welche Zahl gehört an die Stelle des Fragezeichens? ${p0(a)} · ${b} + ${keep(`${p0(a)} · ? = ${n0(total)}`)}`,
+          [num("Fragezeichen:", c1, "", 0, { slips: [{ value: sum, hint: `So groß ist die ganze Klammer, wenn du ausklammerst. ${b} gehört schon dazu.` }, { value: a * c1, hint: `So groß ist das zweite Produkt. Teile noch durch ${p0(a)}.` }] })],
+          "Klammere den gemeinsamen Faktor aus. Welchen Wert muss die Klammer dann haben?",
+          `${p0(a)} · (${b} + ?) = ${n0(total)}. Die Klammer hat den Wert ${n0(total)} : ${p0(a)} = ${sum}. ${sum} − ${b} = ${c1}.`,
+          `Die Zahl ist ${c1}.`,
+          { a, b, total },
         );
       },
     },
@@ -1566,17 +1579,27 @@ const vorwaerts = L2(15, {
             `Es entsteht ${n0(x * a + b)}.`,
             { x, a, b },
           );
-        const rows = rng.int(6, 9), seats = rng.pick([15, 18, 20]), reserved = rng.int(3, 15), arrive = rng.int(20, 40);
-        const free = rows * seats - reserved - arrive;
+        // The same round again and again until the number passes a limit.
+        const start = rng.int(3, 9), times = rng.int(2, 3), more = rng.sign() * rng.int(1, start * (times - 1) - 1);
+        const run = (limit: number): number[] => {
+          const seen = [start];
+          while (seen[seen.length - 1] <= limit) seen.push(seen[seen.length - 1] * times + more);
+          return seen;
+        };
+        const limit = rng.pick([100, 200, 500, 1000].filter((n) => run(n).length > 3 && run(n).length < 9));
+        const seen = run(limit), rounds = seen.length - 1, end = seen[rounds];
         return task(
           level,
           "",
-          `Ein Theatersaal hat ${rows} Reihen mit je ${seats} Plätzen. ${reserved} Plätze sind reserviert, ${arrive} Gäste setzen sich auf die übrigen Plätze. Wie viele Plätze bleiben frei?`,
-          [num("Frei:", free, "", 0)],
-          "Vorwärts: Erst alle Plätze, dann die vergebenen abziehen.",
-          `${rows} · ${seats} = ${rows * seats}. ${rows * seats} − ${reserved} − ${arrive} = ${free}.`,
-          `Es bleiben ${free} Plätze frei.`,
-          { rows, seats, reserved, arrive },
+          `Du startest bei ${start}. In jeder Runde multiplizierst du mit ${times} und ${more > 0 ? "addierst" : "subtrahierst"} dann ${Math.abs(more)}. Nach wie vielen Runden ist die Zahl zum ersten Mal größer als ${n0(limit)}, und wie heißt sie dann?`,
+          [
+            num("Runden:", rounds, "", 0, { slips: [{ value: rounds - 1, hint: `Dann ist die Zahl erst ${n0(seen[rounds - 1])}. Das ist noch nicht größer als ${n0(limit)}.` }, { value: rounds + 1, hint: "Der Start zählt noch nicht als Runde." }] }),
+            num("Zahl:", end, "", 0),
+          ],
+          "Schreibe nach jeder Runde die neue Zahl auf. Mit ihr rechnest du in der nächsten Runde weiter.",
+          `Runde für Runde: ${seen.slice(1).map(n0).join("; ")}.`,
+          `Nach ${rounds} Runden heißt die Zahl ${n0(end)}.`,
+          { start, times, more, limit },
         );
       },
     },
@@ -1664,19 +1687,20 @@ const sachaufgaben = L2(16, {
             `Der Kontostand ist ${n0(end)} €.`,
             { start, rate, months },
           );
-        const income = rng.int(30, 60);
-        const net = income - rate;
-        const months2 = rng.int(3, 8);
-        const end2 = start + net * months2;
+        const money = rng.int(60, 150), fee = rng.int(8, 24);
+        const whole = Math.floor(money / fee), left = money % fee, count = whole + 1, below = left - fee;
         return task(
           level,
           "",
-          `Lena hat ${n0(start)} € auf dem Konto. Monatlich bekommt sie ${income} € und gibt ${rate} € für ihren Verein aus. Wie hoch ist der Kontostand nach ${months2} Monaten? Prüfe mit einem Überschlag.`,
-          [num("Kontostand:", end2, "€", 0)],
-          "Bestimme zuerst, um wie viel sich der Stand pro Monat ändert.",
-          `${income} − ${rate} = ${net}. ${n0(start)} + ${months2} · ${net} = ${n0(end2)}.`,
-          `Der Kontostand ist ${n0(end2)} €.`,
-          { start, income, rate, months2 },
+          `Auf Lenas Konto sind ${money} €. Jeden Monat werden ${fee} € abgebucht, sonst ändert sich nichts. Nach wie vielen Monaten ist das Konto zum ersten Mal im Minus, und wie hoch ist der Kontostand dann?`,
+          [
+            num("Monate:", count, "", 0, { slips: [{ value: whole, hint: left ? `Nach ${whole} Monaten sind noch ${left} € da. Das Konto ist noch nicht im Minus.` : `Nach ${whole} Monaten steht das Konto genau bei 0 €. Das ist noch nicht im Minus.` }] }),
+            num("Kontostand:", below, "€", 0, { slips: [{ value: -below, hint: "Das Konto ist im Minus. Welches Vorzeichen fehlt?" }, { value: left, hint: "So viel ist einen Monat vorher noch da." }] }),
+          ],
+          "Wie oft passt der monatliche Betrag in das Geld auf dem Konto? Was passiert einen Monat später?",
+          `${money} : ${fee} = ${whole}${left ? ` Rest ${left}` : ""}. Nach ${whole} Monaten ${left ? `sind noch ${left} € da` : "steht das Konto bei 0 €"}. Einen Monat später: ${left} − ${fee} = ${n0(below)}.`,
+          `Nach ${count} Monaten sind es ${n0(below)} €.`,
+          { money, fee },
         );
       },
     },

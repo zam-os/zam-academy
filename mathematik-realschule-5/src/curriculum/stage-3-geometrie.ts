@@ -179,22 +179,24 @@ const lagebeziehungen = L(2, {
       id: "lage",
       make: (rng, level) => {
         if (level === 2) {
-          const options = ["parallel", "senkrecht zueinander"];
-          // 0 is parallel, 1 is a right angle; at least one right angle.
-          const turns = rng.pick([[0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]] as const);
-          const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
-          const toK = turns[0] + turns[1], toM = toK + turns[2];
-          const way = (line: string, count: number): string =>
-            `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
+          // 0 is parallel, 1 is a right angle. Some lines, not all, end up parallel to g.
+          const names = ["h", "k", "m", "n"];
+          const chains = Array.from({ length: 16 }, (_, i) => [8, 4, 2, 1].map((bit) => (i & bit ? 1 : 0)))
+            .map((turns) => ({ turns, parallel: names.filter((_, at) => turns.slice(0, at + 1).reduce<number>((a, b) => a + b, 0) % 2 === 0) }))
+            .filter(({ parallel }) => parallel.length % 4);
+          const { turns, parallel } = rng.pick(chains);
+          const relations = turns.map((turn, at) => keep(`${["g", ...names][at]} ${turn ? "⊥" : "∥"} ${names[at]}`));
+          const count = parallel.length, signs = turns.filter((turn) => !turn).length;
+          const list = parallel.join(", ").replace(/, (\w)$/, " und $1");
           return task(
             level,
             "",
-            `Vier verschiedene Geraden liegen in einer Ebene. Es gilt ${keep(`g ${sign[0]} h`)}, ${keep(`h ${sign[1]} k`)} und ${keep(`k ${sign[2]} m`)}. Wie liegen die Geraden zueinander?`,
-            [pick("g und k sind …", options, toK % 2), pick("g und m sind …", options, toM % 2)],
-            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
-            `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
-            `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
-            { toK, toM },
+            `Fünf verschiedene Geraden liegen in einer Ebene. Es gilt ${relations.slice(0, 3).join(", ")} und ${relations[3]}. Wie viele der anderen vier Geraden sind parallel zu g?`,
+            [num("Parallel zu g:", count, "", 0, { slips: [{ value: 4 - count, hint: "So viele Geraden sind senkrecht zu g. Gefragt sind die parallelen." }, { value: signs, hint: "Zähle nicht nur die Zeichen ∥. Vergleiche in deiner Skizze jede Gerade mit g." }] })],
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten und vergleichst sie dann mit g.",
+            `Bei ∥ bleibt die Lage zu g gleich, bei ⊥ wechselt sie: ${names.map((name) => `${name} ${parallel.includes(name) ? "parallel" : "senkrecht"}`).join(", ")}.`,
+            `Parallel zu g ${count === 1 ? `ist nur ${list}. Das ist 1 Gerade` : `sind ${list}. Das sind ${count} Geraden`}.`,
+            { count },
           );
         }
         const items = [
@@ -239,7 +241,7 @@ const lagebeziehungen = L(2, {
           "",
           `Die Geraden g, h und k sind parallel. h hat von g den Abstand ${a} cm, k hat von g den Abstand ${bb} cm. ${between ? "h und k liegen auf verschiedenen Seiten von g." : "h und k liegen auf derselben Seite von g."} Wie groß ist der Abstand von h und k?`,
           [num("Abstand:", answer, "cm", 0)],
-          "Zeichne eine Skizze: Liegen die Geraden auf verschiedenen Seiten, addierst du.",
+          "Zeichne eine Skizze: zuerst g, dann h und k auf der richtigen Seite. Wie weit ist es von h bis k?",
           between ? `${a} cm + ${bb} cm.` : `Größerer minus kleinerer Abstand: ${Math.max(a, bb)} cm − ${Math.min(a, bb)} cm.`,
           `Der Abstand ist ${answer} cm.`,
           { a, bb },
@@ -315,17 +317,30 @@ const kreis = L(3, {
     {
       id: "sektoren",
       make: (rng, level) => {
+        if (level === 2) {
+          const parts = rng.pick([5, 6, 8, 9, 10, 12]), left = rng.int(2, parts - 2);
+          const angle = 360 / parts, rest = left * angle;
+          return task(
+            level,
+            "",
+            `Eine runde Pizza war in ${parts} gleich große Stücke geschnitten. Der Rest auf dem Teller hat zusammen einen Winkel von ${rest}°. Wie viele Stücke sind schon gegessen?`,
+            [num("Gegessen:", parts - left, "", 0, { slips: [{ value: left, hint: "So viele Stücke sind noch da. Gefragt sind die gegessenen." }, { value: 360 - rest, hint: "So groß ist der Winkel, der fehlt. Wie viele Stücke sind das?" }] })],
+            "Wie groß ist der Winkel von einem Stück? Zähle dann, wie viele Stücke noch da sind.",
+            `Ein Stück: 360° : ${parts} = ${angle}°. Noch da: ${rest}° : ${angle}° = ${left} Stücke. ${parts} − ${left} = ${parts - left}.`,
+            `Es sind schon ${parts - left} Stücke gegessen.`,
+            { parts, rest },
+          );
+        }
         const parts = rng.pick([3, 4, 5, 6, 8, 9, 10, 12]);
         const angle = 360 / parts;
-        const take = rng.int(2, parts - 1);
         return task(
           level,
           `Ein Kreis wird in ${parts} gleich große Sektoren geteilt. Wie groß ist der Winkel eines Sektors?`,
-          `Eine runde Pizza wird in ${parts} gleiche Stücke geschnitten. Du nimmst ${take} Stücke. Wie groß ist ihr Winkel zusammen?`,
-          [num("Winkel:", level === 1 ? angle : take * angle, "°", 0)],
+          "",
+          [num("Winkel:", angle, "°", 0)],
           "Winkel = 360° : Anzahl der Sektoren",
-          `360° : ${parts} = ${angle}°${level === 2 ? `, und ${take} · ${angle}°` : ""}.`,
-          `Der Winkel ist ${level === 1 ? angle : take * angle}°.`,
+          `360° : ${parts} = ${angle}°.`,
+          `Der Winkel ist ${angle}°.`,
           { parts },
         );
       },
@@ -591,21 +606,36 @@ const koordinaten = L(6, {
     {
       id: "koordinaten-lesen",
       make: (rng, level) => {
-        const x = level === 1 ? rng.int(1, 9) : rng.sign() * rng.int(1, 9);
-        const y = level === 1 ? rng.int(1, 9) : rng.sign() * rng.int(1, 9);
-        const sideX = x < 0 ? "links" : "rechts";
-        const sideY = y < 0 ? "unten" : "oben";
-        const steps = (count: number) => `${count} ${count === 1 ? "Feld" : "Felder"}`;
+        if (level === 2) {
+          // The goal is known, the start is not. At least one of its coordinates is negative.
+          const right = rng.sign(), up = rng.sign(), dx = rng.int(2, 8), dy = rng.int(2, 8);
+          const x = rng.int(-6, 6), y = x < 0 ? rng.int(-6, 6) : -rng.int(1, 6);
+          const toX = x + right * dx, toY = y + up * dy;
+          const further = (value: number) => ({ value, hint: "Du bist in dieselbe Richtung weitergefahren. Der Start liegt in der anderen Richtung." });
+          const [toSide, fromSide] = right > 0 ? ["rechts", "links"] : ["links", "rechts"];
+          const [toHeight, fromHeight] = up > 0 ? ["oben", "unten"] : ["unten", "oben"];
+          return task(
+            level,
+            "",
+            `Ein Roboter steht jetzt im Punkt ${keep(`Z(${n0(toX)}|${n0(toY)})`)}. Vorher ist er ${dx} Einheiten nach ${toSide} und dann ${dy} Einheiten nach ${toHeight} gefahren. In welchem Punkt ist er gestartet?`,
+            [num("x =", x, "", 0, { slips: [further(2 * toX - x)] }), num("y =", y, "", 0, { slips: [further(2 * toY - y)] })],
+            `Fahre den Weg rückwärts: Aus „nach ${toHeight}“ wird „nach ${fromHeight}“, aus „nach ${toSide}“ wird „nach ${fromSide}“.`,
+            `Zurück geht es ${dx} nach ${fromSide} und ${dy} nach ${fromHeight}: ${n0(toX)} ${right > 0 ? "−" : "+"} ${dx} = ${n0(x)} und ${n0(toY)} ${up > 0 ? "−" : "+"} ${dy} = ${n0(y)}.`,
+            `Der Start war im Punkt S(${n0(x)}|${n0(y)}).`,
+            { x, y, toX, toY },
+          );
+        }
+        const x = rng.int(1, 9), y = rng.int(1, 9);
         return task(
           level,
-          `Vom Ursprung gehst du ${Math.abs(x)} ${Math.abs(x) === 1 ? "Einheit" : "Einheiten"} nach ${sideX} und ${Math.abs(y)} nach ${sideY}. Gib die Koordinaten an.`,
-          `Ein Schatz liegt ${steps(Math.abs(y))} ${sideY === "oben" ? "nördlich" : "südlich"} und ${steps(Math.abs(x))} ${sideX === "rechts" ? "östlich" : "westlich"} vom Ursprung. Rechts ist Osten, oben Norden. Gib die Koordinaten an.`,
+          `Vom Ursprung gehst du ${x} ${x === 1 ? "Einheit" : "Einheiten"} nach rechts und ${y} nach oben. Gib die Koordinaten an.`,
+          "",
           [
-            num("x =", x, "", 0, { slips: Math.abs(x) !== Math.abs(y) ? [{ value: y, hint: "Du hast x und y vertauscht. Erst rechts oder links, dann hoch oder runter." }] : [] }),
+            num("x =", x, "", 0, { slips: x !== y ? [{ value: y, hint: "Du hast x und y vertauscht. Erst rechts oder links, dann hoch oder runter." }] : [] }),
             num("y =", y, "", 0),
           ],
           "P(x|y): erst rechts oder links, dann hoch oder runter",
-          `Nach ${sideX} bestimmt x, nach ${sideY} bestimmt y.`,
+          "Nach rechts bestimmt x, nach oben bestimmt y.",
           `P(${n0(x)}|${n0(y)})`,
           { x, y },
         );

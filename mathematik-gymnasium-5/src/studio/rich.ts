@@ -13,8 +13,13 @@ export const units = (text: string): string =>
 		.replace(/ ([·:]) (?=[\d(a-z])/g, `${NBSP}$1${NBSP}`);
 const bold = (text: string): string =>
 	text.replace(/\*([^*]+)\*/g, '<b class="term">$1</b>');
+/** Some fonts draw ∥ as one short stroke; this one shows both lines. */
+const parallel = (html: string): string =>
+	html.replaceAll("∥", '<span class="par">∥</span>');
 export const rich = (text: string): string =>
-	bold(esc(units(text))).replaceAll("∥", '<span class="par">∥</span>');
+	parallel(bold(esc(units(text))));
+/** The words of a generated task, which bring their own markup. */
+export const taskHtml = (html: string): string => parallel(units(html));
 
 /** Where long words may break on a phone: at the joint, not inside a part. */
 const JOINTS = [
