@@ -109,18 +109,13 @@ export function parseNumber(raw: string, unit = ""): number | null {
 /**
  * The tolerance a number field accepts. An answer that is exact at its shown
  * decimals (x = 3, P = 0,6) must be typed exactly; any other may be rounded
- * to the shown decimals or be off by the relative tolerance (default 1 %).
+ * to the shown decimals. A wider tolerance must be explicitly requested.
  */
 export function toleranceOf(field: NumberField): number {
   const scale = Math.abs(field.answer);
   const exact =
     Math.abs(field.answer - round(field.answer, field.digits)) < 1e-9;
-  const relative =
-    field.tolerance !== undefined
-      ? field.tolerance * scale
-      : exact
-        ? 0
-        : 0.01 * scale;
+  const relative = (field.tolerance ?? 0) * scale;
   // An exact answer allows only floating-point noise, far below its last digit.
   // A relative epsilon alone would accept a neighbouring whole number from 1e9 up.
   const rounding = exact
@@ -150,7 +145,18 @@ function checkNumber(
   const candidates = parseNumberCandidates(raw, field.unit, field.digits === 0);
   if (candidates.length === 0) return { status: "invalid", parsed: null };
   const tolerance = toleranceOf({ ...field, answer });
-  const hit = candidates.find((value) => Math.abs(value - answer) <= tolerance);
+  const hit = candidates.find((value) => {
+    if (Math.abs(value - answer) > tolerance) return false;
+    if (field.tolerance !== undefined || field.absTolerance !== undefined)
+      return true;
+    // At a rounding boundary the lower neighbour is just as near as the
+    // correctly rounded result. Compare their rounded values as well.
+    const rounded = round(answer, field.digits);
+    return (
+      Math.abs(round(value, field.digits) - rounded) <=
+      Math.max(Number.EPSILON * Math.max(1, Math.abs(rounded)) * 4, 1e-12)
+    );
+  });
   if (hit !== undefined) return { status: "correct", parsed: hit };
   const parsed = candidates.reduce((best, value) =>
     Math.abs(value - answer) < Math.abs(best - answer) ? value : best,

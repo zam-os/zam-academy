@@ -11,19 +11,15 @@ import { quizOrder } from "../src/exercises/quiz-order";
 import { createRng, seedFrom } from "../src/exercises/rng";
 import { computeReadouts, enumerateLabGrid } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
-import {
-  isLessonComplete,
-  isStageComplete,
-  overallStats,
-  stageStats,
-  type LearnerProgress,
-} from "../src/storage/progress";
+import { completion, freshProgress, isComplete, recordGoal } from "../src/storage/progress";
+import { placeKey } from "../src/studio/stars";
 import { lessonLink, parseTrainingDeepLink } from "../src/zam/zam-link";
 import source from "../src/curriculum/source.json";
 import coverage from "../coverage.json";
 import rawCell from "../cell.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
+import page from "../index.html?raw";
 
 interface Item {
   id: string;
@@ -65,21 +61,12 @@ const IDS = ALL_LESSONS.map((l) => l.id);
 const HYPHEN_MINUS = /(^|[\s(|=])-(?=[\s\d(a-zα-ω])/;
 const LESSONS = 55;
 const CARDS = 165;
-const blank = (): LearnerProgress => ({
-  activeLessonId: IDS[0],
-  difficultyLevel: 1,
-  quizDone: [],
-  labGoals: {},
-  solved: {},
-  attempts: {},
-  celebratedStageIds: [],
-  celebratedLessonIds: [],
-});
 
 describe("Lehrplan und Umfang", () => {
   it("covers all four Lernbereiche with substantive lessons and one accent per stage", () => {
     expect(STAGES).toHaveLength(4);
     expect(ALL_LESSONS).toHaveLength(LESSONS);
+    expect(page).toContain(`${LESSONS} Lektionen`);
     expect(STAGES.map((s) => s.lessons.length)).toEqual([15, 9, 16, 15]);
     expect(new Set(STAGES.map((s) => s.accent)).size).toBe(4);
     expect(new Set(IDS).size).toBe(LESSONS);
@@ -251,19 +238,65 @@ describe("Plausible Werte und Texte", () => {
           : value && typeof value === "object"
             ? Object.values(value).flatMap(texts)
             : [];
+    // One expect per generator and lab: an expect for each of the 220 000 texts ran into the time limit in CI.
     for (const lesson of ALL_LESSONS) {
-      for (const generator of lesson.exercises)
+      for (const generator of lesson.exercises) {
+        const hits: string[] = [];
         for (const lv of [1, 2] as const)
           for (let seed = 1; seed <= 120; seed++) {
             const task = generator.make(createRng(seedFrom(`${lesson.id}:${generator.id}:${seed}`)), lv);
-            for (const text of texts(task)) expect(text, `${lesson.id}/${generator.id}`).not.toMatch(wrong);
+            hits.push(...texts(task).filter((text) => wrong.test(text)));
           }
-      const view = labView(lesson.lab.kind);
-      for (const values of enumerateLabGrid(lesson.lab, 3)) {
-        const svg = view.render(values, computeReadouts(lesson.lab, values));
-        expect(svg, lesson.id).not.toMatch(wrong);
+        expect(hits, `${lesson.id}/${generator.id}`).toEqual([]);
       }
+      const view = labView(lesson.lab.kind);
+      const hits: string[] = [];
+      for (const values of enumerateLabGrid(lesson.lab, 3)) {
+        const match = view.render(values, computeReadouts(lesson.lab, values)).match(wrong);
+        if (match) hits.push(`${JSON.stringify(values)}: ${match[0]}`);
+      }
+      expect(hits, `${lesson.id}/lab`).toEqual([]);
     }
+  });
+
+  it("disproves each claim about the Betrag with the marked pair only, and says why", () => {
+    const abs = Math.abs;
+    /** Whether the pair disproves the claim that starts with this text. */
+    const disproves: Record<string, (x: number, y: number) => boolean> = {
+      "Von zwei ganzen": (x, y) => (abs(x) > abs(y) ? x < y : abs(y) > abs(x) && y < x),
+      "Die größere von": (x, y) => (x > y ? abs(x) < abs(y) : abs(y) < abs(x)),
+      "Eine negative Zahl": (x, y) => (x < 0 && y > 0 && abs(x) >= abs(y)) || (y < 0 && x > 0 && abs(y) >= abs(x)),
+    };
+    const reasons: Record<string, RegExp> = {
+      "Von zwei ganzen": /^\|−(\d+)\| = \1 ist größer als \|(\d+)\| = \2, aber −\1 < \2\.$/,
+      "Die größere von": /^(\d+) ist größer als −(\d+), aber \|\1\| = \1 ist kleiner als \|−\2\| = \2\.$/,
+      "Eine negative Zahl": /^−(\d+) ist negativ, aber \|−\1\| = \1 ist größer als \|(\d+)\| = \2\.$/,
+    };
+    const hints = new Map<string, Set<string>>();
+    for (const task of tasks("nz-9-aussagen", "gegenbeispiel-waehlen", 1)) {
+      const claim = Object.keys(disproves).find((start) => task.prompt.includes(`„${start}`))!;
+      const field = task.fields[0];
+      if (field.kind !== "choice") throw new Error("choice expected");
+      field.options.forEach((option, index) => {
+        const [x, y] = option.split(" und ").map(number);
+        expect(disproves[claim](x, y), `${claim}: ${option}`).toBe(index === field.correctIndex);
+      });
+      expect(task.steps[0], claim).toMatch(reasons[claim]);
+      hints.set(claim, (hints.get(claim) ?? new Set()).add(task.formulaHint!));
+    }
+    expect(hints.size).toBe(3);
+    expect([...hints.values()].map((set) => set.size)).toEqual([1, 1, 1]);
+    expect(new Set([...hints.values()].flatMap((set) => [...set])).size).toBe(3);
+  });
+
+  it("writes no partial product with 0 in a written multiplication", () => {
+    // Factors such as 30 or 200 have only one partial product.
+    let short = 0;
+    for (const task of tasks("mu-1-multiplizieren", "produkt", undefined, 1500)) {
+      expect(task.steps[0]).not.toMatch(/· 0 = 0/);
+      if (!task.steps[0].includes(" und ")) short++;
+    }
+    expect(short).toBeGreaterThan(0);
   });
 
   it("writes large numbers with a separator and sizes with all their places", () => {
@@ -495,33 +528,29 @@ describe("Plausible Werte und Texte", () => {
 });
 
 describe("Fortschritt und Links", () => {
-  it("requires every goal, quiz and three correct tasks at each level", () => {
-    const p = blank();
+  it("finishes a lesson with its workshop and all tasks of one level", () => {
+    const p = freshProgress();
     const l = ALL_LESSONS[0];
+    for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+    expect(isComplete(p, l.id)).toBe(false);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 2, place));
+    expect(isComplete(p, l.id)).toBe(true);
+    p.places = [1, 2, 3].map((place) => placeKey(l.id, 1, place));
+    expect(isComplete(p, l.id)).toBe(false);
     p.quizDone.push(l.id);
-    p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-    p.solved[l.id] = { 1: 3, 2: 2 };
-    expect(isLessonComplete(p, l)).toBe(false);
-    p.solved[l.id][2] = 3;
-    expect(isLessonComplete(p, l)).toBe(true);
+    expect(isComplete(p, l.id)).toBe(true);
     p.labGoals[l.id].pop();
-    expect(isLessonComplete(p, l)).toBe(false);
+    expect(isComplete(p, l.id)).toBe(false);
   });
 
-  it("counts the whole path and each stage", () => {
-    const p = blank();
-    expect(overallStats(p, STAGES).total).toBe(LESSONS);
-    expect(overallStats(p, STAGES).totalStages).toBe(4);
-    expect(isStageComplete(p, STAGES[1])).toBe(false);
+  it("counts the finished lessons of the whole path", () => {
+    const p = freshProgress();
+    expect(completion(p).total).toBe(LESSONS);
     for (const l of STAGES[1].lessons) {
-      p.quizDone.push(l.id);
-      p.labGoals[l.id] = l.lab.goals.map((g) => g.id);
-      p.solved[l.id] = { 1: 3, 2: 3 };
+      for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
+      p.places.push(...[1, 2, 3].map((place) => placeKey(l.id, 2, place)));
     }
-    expect(stageStats(p, STAGES[1]).percent).toBe(100);
-    expect(isStageComplete(p, STAGES[1])).toBe(true);
-    expect(overallStats(p, STAGES).completed).toBe(9);
-    expect(overallStats(p, STAGES).completedStages).toBe(1);
+    expect(completion(p).completed).toBe(9);
   });
 
   it("resolves every card deep link and ignores malformed fragments", () => {

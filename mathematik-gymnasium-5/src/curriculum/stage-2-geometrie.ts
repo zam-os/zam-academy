@@ -1,6 +1,6 @@
 import { fmt, paren } from "../exercises/format";
 import { angleName, circleLine, quadName, twoCircles, type GridPoint } from "../models";
-import { quadPoints } from "../lab/views-gym";
+import { quadPoints } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,

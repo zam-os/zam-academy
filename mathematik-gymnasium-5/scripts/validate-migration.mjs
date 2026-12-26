@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-// Public cell with Thomas's approved mapping: five histories move unchanged (5 A),
-// the eleven C cards stay active, and a learner who holds cards on both an old id
-// and its successor makes the install refuse an automatic merge.
+// Public cell with Thomas's approved mapping (2026-11-07): every A history moves
+// unchanged to its one successor, the C cards stay active, and a learner who
+// holds cards on both an old id and its successor makes the install refuse an
+// automatic merge. Counts come from replaces-de-by.json.
 // Reads only snapshots and opens only disposable databases, never a learner library.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -69,7 +70,7 @@ const cIds = new Set(
   mapping.rows.filter((row) => row.category === "C").map((row) => row.de_by_id),
 );
 
-const dir = mkdtempSync(join(tmpdir(), "zam-mathe5-gym-history-"));
+const dir = mkdtempSync(join(tmpdir(), "zam-migration-history-"));
 const snapshot = async (database) => ({
   tokens: await database.prepare("SELECT * FROM tokens ORDER BY id").all(),
   replacements: await database
@@ -110,7 +111,7 @@ try {
   rmSync(dir, { recursive: true, force: true });
 }
 
-/** A learner with reviews on all 16 old cards installs the public cell. */
+/** A learner with reviews on every old card installs the public cell. */
 async function migrate() {
   const db = await open("history.db");
   try {
@@ -120,8 +121,8 @@ async function migrate() {
       await reviewed(db, id, userId, index % 2 === 0 ? 3 : 4, 11);
     }
     const before = await snapshot(db);
-    assert.equal(before.cards.length, 16);
-    assert.equal(before.reviews.length, 32);
+    assert.equal(before.cards.length, oldIds.length);
+    assert.equal(before.reviews.length, 2 * oldIds.length);
     await zam.installKvtTile(db, cell);
     const after = await snapshot(db);
     assert.equal(after.cards.length, before.cards.length);
@@ -148,7 +149,7 @@ async function migrate() {
         new_item_id,
       ]),
       [...expected.entries()].sort(([a], [b]) => a.localeCompare(b)),
-      "exactly the five approved transfers, never one for a C card",
+      "exactly the approved transfers, never one for a C card",
     );
     const queue = await zam.buildReviewQueue(db, {
       userId,
@@ -157,7 +158,7 @@ async function migrate() {
       buryNewSiblings: false,
       buryReviewSiblings: false,
     });
-    assert.equal(queue.items.length, cIds.size, "the eleven C cards stay in active review");
+    assert.equal(queue.items.length, cIds.size, "every C card stays in active review");
     await zam.installKvtTile(db, cell);
     assert.deepEqual(await snapshot(db), after, "repeated install changes nothing");
     const atoms = cell.atoms.map((atom) => atom.id);
@@ -192,7 +193,7 @@ async function migrate() {
       "repeated install and enrolment change nothing",
     );
     console.log(
-      `ok   Mathematik 5 Gymnasium public cell: ${rows.length} histories moved with all FSRS fields and 32 reviews intact; ${cIds.size} C cards active; ${itemCount - rows.length} fresh unlearned cards; repeat install/enrolment idempotent`,
+      `ok   ${cell.title} ${cell.version}: ${rows.length} histories moved with all FSRS fields and ${before.reviews.length} reviews intact; ${cIds.size} C cards active; ${itemCount - rows.length} fresh unlearned cards; repeat install/enrolment idempotent`,
     );
   } finally {
     await db.close();

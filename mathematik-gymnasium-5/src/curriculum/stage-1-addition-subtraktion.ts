@@ -1,7 +1,6 @@
 import { fmt, paren } from "../exercises/format";
 import { additiveEquation, fromRoman, roman, romanParts, roundTo, termSolve, termText, termValue, type TermNode } from "../models";
-import { ADD_TERMS, numberName, regroupSteps, REGROUP_TERMS } from "../lab/views-gym";
-import { bigNumber } from "../lab/views-natuerlich";
+import { ADD_TERMS, bigNumber, numberName, regroupSteps, REGROUP_TERMS } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
   lab,
@@ -516,7 +515,11 @@ const zahlenstrahl = L1(5, {
           level,
           "",
           `An einem Zahlenstrahl steht bei ${n0(start)} und bei ${n0(start + span)} je eine Beschriftung, dazwischen sind ${parts - 1} Teilstriche ohne Zahl. Die Marke steht auf dem ${k}. dieser Teilstriche. Welche Zahl zeigt sie?`,
-          [num("Zahl:", value, "", 0, { slips: [{ value: start + (k * span) / (parts - 1), hint: "Die Teilstriche dazwischen ergeben einen Abschnitt mehr, als es Teilstriche sind." }] })],
+          [num("Zahl:", value, "", 0, { slips: [
+            // Counting the marks instead of the gaps; not every such value is a whole number.
+            ...(Number.isInteger((k * span) / (parts - 1)) ? [{ value: start + (k * span) / (parts - 1), hint: "Die Teilstriche dazwischen ergeben einen Abschnitt mehr, als es Teilstriche sind." }] : []),
+            { value: start + k, hint: "Ein Abschnitt bedeutet hier nicht 1. Teile den Abstand durch die Zahl der Abschnitte." },
+          ] })],
           "Teilstriche dazwischen plus 1 ergibt die Zahl der Abschnitte.",
           `${parts - 1} Teilstriche teilen die Strecke in ${parts} Abschnitte. Ein Abschnitt steht für ${n0(step)}, also ${n0(start)} + ${k} · ${n0(step)}.`,
           `Die Marke zeigt ${n0(value)}.`,
@@ -709,7 +712,7 @@ const negativeZahlen = L1(7, {
             level,
             `Am Morgen zeigt das Thermometer ${start} °C. Bis zum Abend wird es ${drop} Grad kälter. Wie warm ist es dann?`,
             "",
-            [num("Temperatur:", end, "°C", 0, { slips: [{ value: -end, hint: "Das Ergebnis liegt unter null. Vergiss das Minuszeichen nicht." }] })],
+            [num("Temperatur:", end, "°C", 0, { slips: [{ value: -end, hint: "Das Ergebnis liegt unter 0 °C. Vergiss das Minuszeichen nicht." }] })],
             `Rechne ${start} − ${drop}.`,
             `Bis 0 °C ${start === 1 ? "ist es" : "sind es"} ${start} Grad, danach ${drop - start === 1 ? "fehlt" : "fehlen"} noch ${drop - start} Grad.`,
             `Es hat ${n0(end)} °C.`,
@@ -913,13 +916,31 @@ const aussagen = L1(9, {
         if (level === 1) {
           const pairs: Array<[number, number]> = [[-a, b], [a, b], [-b, a]];
           const shown = pairs.map(([x, y]) => `${n0(x)} und ${n0(y)}`);
+          // The same pair disproves all three claims, but each for its own reason.
+          const [claim, hint, why] = rng.pick([
+            [
+              "Von zwei ganzen Zahlen ist immer die größer, die den größeren Betrag hat.",
+              "Gesucht: größerer Betrag, aber kleinere Zahl. Das geht mit einer negativen Zahl.",
+              `|${n0(-a)}| = ${a} ist größer als |${b}| = ${b}, aber ${n0(-a)} < ${b}.`,
+            ],
+            [
+              "Die größere von zwei ganzen Zahlen hat immer den größeren Betrag.",
+              "Gesucht: größere Zahl, aber kleinerer Betrag. Das geht, wenn die andere Zahl negativ ist.",
+              `${b} ist größer als ${n0(-a)}, aber |${b}| = ${b} ist kleiner als |${n0(-a)}| = ${a}.`,
+            ],
+            [
+              "Eine negative Zahl hat immer einen kleineren Betrag als eine positive Zahl.",
+              "Gesucht: eine negative Zahl, die weiter von der Null entfernt ist als die positive Zahl.",
+              `${n0(-a)} ist negativ, aber |${n0(-a)}| = ${a} ist größer als |${b}| = ${b}.`,
+            ],
+          ] as const);
           return task(
             level,
-            "Welches Zahlenpaar widerlegt die Aussage „Von zwei ganzen Zahlen ist diejenige größer, die den größeren Betrag hat“?",
+            `Welches Zahlenpaar widerlegt diese Aussage? „${claim}“`,
             "",
             [pick("Gegenbeispiel:", shown, 0)],
-            "Gesucht: größerer Betrag, aber kleinere Zahl. Das geht mit einer negativen Zahl.",
-            `|${n0(-a)}| = ${a} ist größer als |${b}| = ${b}, aber ${n0(-a)} < ${b}.`,
+            hint,
+            why,
             `Gegenbeispiel: ${n0(-a)} und ${b}`,
             { a, b },
           );
@@ -961,9 +982,9 @@ const aussagen = L1(9, {
           ["Jede ganze Zahl ist auch eine natürliche Zahl.", false, "Gegenbeispiel: −1."],
           ["Es gibt eine kleinste ganze Zahl.", false, "Zu jeder ganzen Zahl n ist n − 1 noch kleiner."],
           ["Es gibt eine kleinste natürliche Zahl.", true, "Die kleinste natürliche Zahl ist 1."],
-          ["Zwei verschiedene Zahlen können denselben Betrag haben.", true, `Zum Beispiel ${z} und −${z}.`],
+          ["Zwei verschiedene Zahlen können denselben Betrag haben.", true, "Zum Beispiel 7 und −7."],
           ["Jede ganze Zahl hat genau eine Gegenzahl.", true, "Auf der anderen Seite der Null gibt es im selben Abstand genau einen Punkt."],
-          ["Die Gegenzahl einer Zahl ist immer negativ.", false, `Gegenbeispiel: Die Gegenzahl von −${z} ist ${z}.`],
+          ["Die Gegenzahl einer Zahl ist immer negativ.", false, "Gegenbeispiel: Die Gegenzahl von −4 ist 4."],
         ] as const;
         const pool: ReadonlyArray<readonly [string, boolean, string]> = level === 1 ? easy : hard;
         const [claim, truth, why] = rng.pick(pool);
@@ -1223,7 +1244,7 @@ const differenzen = L2(12, {
     ],
     [
       { id: "minus-minus", text: "Stelle 5 − (−3) ein: Der Pfeil zeigt nach rechts.", check: (v) => v.a === 5 && v.op === 1 && v.b === -3 },
-      { id: "unter-null", text: "Stelle 3 − 10 ein: Das Ergebnis liegt unter null.", check: (v) => v.a === 3 && v.op === 1 && v.b === 10 },
+      { id: "unter-null", text: "Stelle 3 − 10 ein: Das Ergebnis ist kleiner als 0.", check: (v) => v.a === 3 && v.op === 1 && v.b === 10 },
       { id: "gleich", text: "Stelle −4 − (−4) ein.", check: (v) => v.a === -4 && v.op === 1 && v.b === -4 },
     ],
   ),

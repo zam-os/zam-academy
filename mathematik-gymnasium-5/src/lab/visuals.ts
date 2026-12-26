@@ -1,19 +1,23 @@
+// The drawing that belongs to each kind of lab.
 import type { LabKind } from "../model/types";
-import { FLAECHEN_VIEWS } from "./views-flaechen";
-import { GANZ_VIEWS } from "./views-ganz";
-import { GEOMETRIE_VIEWS } from "./views-geometrie";
-import { GROESSEN_VIEWS } from "./views-groessen";
-import { GYM_VIEWS } from "./views-gym";
-import { NATUERLICH_VIEWS } from "./views-natuerlich";
-import type { LabView } from "./svg";
+import { VIEWS_1 } from "../studio/scenes/s1";
+import { VIEWS_1B } from "../studio/scenes/s1b";
+import { VIEWS_2 } from "../studio/scenes/s2";
+import { VIEWS_2B } from "../studio/scenes/s2b";
+import { VIEWS_3 } from "../studio/scenes/s3";
+import { VIEWS_3B } from "../studio/scenes/s3b";
+import { VIEWS_4 } from "../studio/scenes/s4";
+import { VIEWS_4B } from "../studio/scenes/s4b";
+import type { LabView } from "./view";
 
 const VIEWS: Record<LabKind, LabView> = {
-  ...NATUERLICH_VIEWS,
-  ...GANZ_VIEWS,
-  ...GEOMETRIE_VIEWS,
-  ...GROESSEN_VIEWS,
-  ...FLAECHEN_VIEWS,
-  ...GYM_VIEWS,
+  ...VIEWS_1,
+  ...VIEWS_1B,
+  ...VIEWS_2,
+  ...VIEWS_2B,
+  ...VIEWS_3,
+  ...VIEWS_3B,
+  ...VIEWS_4,
+  ...VIEWS_4B,
 };
 export const labView = (kind: LabKind): LabView => VIEWS[kind];
-export const LAB_KINDS: LabKind[] = Object.keys(VIEWS);

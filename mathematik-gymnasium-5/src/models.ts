@@ -181,7 +181,7 @@ export const NET_PATTERNS: NetPattern[] = [
   { name: "Kreuz", cells: [[1, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2]] },
   { name: "Treppe", cells: [[0, 0], [1, 0], [1, 1], [2, 1], [2, 2], [3, 2]] },
   { name: "Streifen mit zwei Laschen", cells: [[0, 0], [0, 1], [1, 1], [2, 1], [3, 1], [3, 2]] },
-  { name: "Zwei Dreierreihen", cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]] },
+  { name: "Block aus 2 mal 3", cells: [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]] },
   { name: "Langer Streifen", cells: [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0]] },
   { name: "Viererblock mit Schwanz", cells: [[0, 0], [1, 0], [0, 1], [1, 1], [0, 2], [0, 3]] },
 ];
@@ -507,9 +507,9 @@ export const termKindPhrase = (node: TermNode): string => {
 export const termKind = (node: TermNode): string =>
   typeof node === "number" ? "Zahl" : TERM_KIND[node.op];
 
-/** Calculates the term one step at a time: first innermost calculation from the left. */
-export function termSolve(node: TermNode): string[] {
-  const out: string[] = [];
+/** The term after each step: always the first calculation from the left whose two numbers are known. */
+export function termStages(node: TermNode): TermNode[] {
+  const out: TermNode[] = [];
   let current = node;
   const step = (n: TermNode): TermNode => {
     if (typeof n === "number") return n;
@@ -520,10 +520,14 @@ export function termSolve(node: TermNode): string[] {
   };
   while (typeof current !== "number") {
     current = step(current);
-    out.push(termText(current).replace(/^\(−(\d+)\)$/, "−$1"));
+    out.push(current);
   }
   return out;
 }
+export const termSolve = (node: TermNode): string[] =>
+  termStages(node).map((stage) =>
+    termText(stage).replace(/^\(−(\d+)\)$/, "−$1"),
+  );
 
 export const boxSurface = (a: number, b: number, c: number): number =>
   2 * (a * b + b * c + a * c);
