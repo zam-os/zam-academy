@@ -209,11 +209,11 @@ describe("Labore", () => {
 });
 
 describe("Aufgaben", () => {
-  it("generate solvable tasks along the task streams learners get, on both levels", () => {
+  it("generate solvable tasks along the task streams learners get, tasks and bonus", () => {
     for (const lesson of ALL_LESSONS) {
       for (const level of [1, 2] as const) {
-        // The app seeds task number `counter` of a lesson and level exactly so
-        // (main.ts, startTask), alternating between the lesson's generators.
+        // The app seeds task number `counter` of a lesson exactly so (makeTask in
+        // studio/tasks.ts); here every kind of task meets every second number.
         for (let counter = 1; counter <= 80; counter++) {
           const generator =
             lesson.exercises[(counter - 1) % lesson.exercises.length];

@@ -27,7 +27,6 @@ export interface WayState {
 	arrival?: Lesson;
 	open: string;
 	notice: string;
-	levelSelect: string;
 }
 const [WIDTH, HEIGHT, ROW] = [420, 1012, 92];
 /** The pavement of a row; its street runs just below. */
@@ -188,7 +187,7 @@ export function wayHtml(state: WayState): string {
 	const ready = lessons.filter((l) => done(l.id));
 	return `${state.notice}
 	<section class="journey"><div class="journey-text">${greeting(state)}<button type="button" class="button accent" id="continue">${call} →</button>${next ? `<p class="next">Nächste Lektion: ${esc(studioLesson(next.id).topic)}</p>` : ""}</div>${map(state)}</section>
-	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Viertel zeigen</button>${state.levelSelect}</div>
+	<div class="path-heading"><h2 id="lessons-title">Lektionen</h2><button type="button" class="button secondary" id="all-rooms" aria-pressed="false">Alle Viertel zeigen</button></div>
 	<div class="stages">${stages
 		.map((stage) => {
 			const n = String(stage.stageNumber);

@@ -100,6 +100,9 @@ Bezug zum Thema lassen wir weg.
    *Entdecken* (Bild anfassen) → *Verstehen* (Erklärung in Stücken) →
    *Werkstatt* (drei Ziele) → *Üben* (Level 1 und 2) → *Zeigen* (eigene Leistung).
    Jeder Schritt bleibt frei wählbar.
+   *Entscheidung vom 26.12.2026:* Ein Level reicht. Statt Level 2 folgen auf die
+   drei Aufgaben zwei schwerere Bonusaufgaben. Die Probe läuft in Mathematik 5
+   Gymnasium, die Regel steht in [AGENTS.md](../../AGENTS.md), Abschnitt 3.
 3. **Ein Schlüsselbild je Lektion.** Es zeigt den Kern des Themas und reagiert auf
    das Kind. Wer es bedient hat, versteht den Merksatz schon halb.
 4. **Werkstätten zum Handeln.** Verschieben, markieren, bauen, regeln, hören und

@@ -83,8 +83,9 @@ Dein Fortschritt bleibt im Browser gespeichert.
 
 Jede Lektion hat fünf Schritte:
 Entdecken, Verstehen, Werkstatt, Üben und Zeigen.
-Beim Üben wählst du Level 1 (mit Tipp) oder Level 2 (ohne Tipp).
-Eine Lektion ist fertig, wenn du die Werkstatt und ein Level geschafft hast.
+Beim Üben löst du einen Schnellcheck und drei Aufgaben mit Tipp.
+Danach kommen zwei Bonusaufgaben: schwerer, ohne Tipp und freiwillig.
+Eine Lektion ist fertig, wenn du die Werkstatt und die Aufgaben geschafft hast.
 
 Behalten mit ZAM: Die Zelle "Mathematik 5 Gymnasium (ZAM Academy)" hält, was du
 hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.

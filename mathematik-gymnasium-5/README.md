@@ -18,10 +18,10 @@ Die Startseite heißt „Hier wächst deine Stadt!“: eine Stadt im Bau mit vie
 1. **Entdecken:** ein Bild, das sofort antwortet, zum Beispiel ein Hochhaus aufstocken, Kugeln den Hügel hinunterrollen lassen, mit dem Aufzug zu „Minus mal Minus“ fahren oder ein Paket ganz aufklappen.
 2. **Verstehen:** drei kurze Stücke mit je einem Gedanken (in 23 Lektionen vier) und die Merkkarte. „Alles noch einmal lesen“ öffnet den vollen Text mit Beispiel und Formeln.
 3. **Werkstatt:** ein Modell zum Ziehen, Schieben oder Eintippen und drei Bauaufträge. Das sind die drei Ziele, die das Labor der Lektion schon hatte.
-4. **Üben:** Level 1 ist der Schnellcheck und drei erzeugte Aufgaben mit Tipp, Level 2 drei erzeugte Aufgaben in neuen Situationen ohne Tipp. Neben den Aufgaben wächst das Bauwerk der Lektion. „Rechenweg zeigen“ löst eine Aufgabe und bietet danach eine neue an.
+4. **Üben:** eine Reihe aus dem Schnellcheck, drei erzeugten Aufgaben mit Tipp und zwei Bonusaufgaben. Die Bonusaufgaben sind schwerer und haben keinen Tipp; nach einer falschen Antwort kommt ein Hinweis. Neben den Aufgaben wächst das Bauwerk der Lektion. „Rechenweg zeigen“ löst eine Aufgabe und bietet danach eine neue an.
 5. **Zeigen:** ein eigener Plan mit dem Modell und ein eigener Satz, danach ein Muster zum Vergleichen. Die App bewertet den Text nicht.
 
-Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Level 1, Level 2. Eine Lektion ist fertig, wenn die Werkstatt und die Aufgaben **eines** Levels gelöst sind. Eine spätere falsche Antwort nimmt nichts weg, und Lernstände aus Version 0.0 zählen weiter. Der Abschluss zeigt, dass geübt wurde, nicht mehr; er ändert nichts am Lernstand in ZAM.
+Die drei Sterne stehen nur für gelöste Aufgaben: Werkstatt, Aufgaben, Bonus. Eine Lektion ist fertig, wenn die Werkstatt, der Schnellcheck und die drei Aufgaben gelöst sind; der Bonus ist freiwillig. Eine spätere falsche Antwort nimmt nichts weg. Lernstände aus den Versionen mit zwei Levels zählen weiter, auch wenn jemand nur Level 2 gelöst hat. Der Abschluss zeigt, dass geübt wurde, nicht mehr; er ändert nichts am Lernstand in ZAM.
 
 Alles, was sich ziehen lässt, geht auch mit den Pfeiltasten und mit den Reglern daneben. Eine ruhige Ansicht schaltet die Bewegungen aus. Jeder Lernbereich hat einen eigenen Akzent, hell und dunkel. Preise, Temperaturen, Fahrzeiten und Maße in Bildern und Aufgaben sind erfundene Beispiele.
 

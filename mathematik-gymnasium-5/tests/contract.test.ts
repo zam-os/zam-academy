@@ -311,7 +311,7 @@ describe("Plausible Werte und Texte", () => {
             if (generator.id !== "roemisch-lesen") expect(shown, `${lesson.id}/${generator.id}`).not.toMatch(bare);
           }
     for (const task of tasks("gr-4-rechnen", "gemischte-einheiten", 2))
-      expect(task.prompt).toMatch(/kostet \d+,\d\d €/);
+      expect(task.prompt).toMatch(/zu je \d+,\d\d € und einen Block für \d+,\d\d €\./);
     for (const task of tasks("gr-4-rechnen", "gemischte-einheiten", 1))
       expect(task.prompt).toMatch(/\d+,\d\d m \+|\d+,\d{3} kg [+−]/);
   });
@@ -376,18 +376,27 @@ describe("Plausible Werte und Texte", () => {
     for (const task of tasks("nz-12-differenzen", "temperaturunterschied", 2)) {
       const field = task.fields[0];
       if (field.kind !== "number") throw new Error("number field expected");
-      expect(field.answer, task.prompt).toBeGreaterThanOrEqual(-20);
-      expect(field.answer, task.prompt).toBeLessThanOrEqual(15);
-      expect(Number(task.prompt.match(/(\d+) Grad/)![1]), task.prompt).toBeLessThanOrEqual(15);
+      const [before, after] = [...task.prompt.matchAll(/(\S+) °C/g)].map((m) => number(m[1]));
+      for (const value of [before, after]) {
+        expect(value, task.prompt).toBeGreaterThanOrEqual(-15);
+        expect(value, task.prompt).toBeLessThanOrEqual(20);
+      }
+      expect(task.prompt.includes("wärmer"), task.prompt).toBe(after > before);
+      expect(field.answer, task.prompt).toBe(Math.abs(after - before));
+      expect(field.answer, task.prompt).toBeGreaterThan(0);
     }
     for (const task of tasks("nz-15-terme", "term-wert", 1)) expect(task.steps[0]).toContain(" = ");
     for (const task of tasks("mu-2-dividieren", "quotient", 1)) expect(task.steps[0]).not.toMatch(/\b0 : \d/);
     for (const task of tasks("nz-4-roemisch", "roemisch-lesen")) expect(task.steps[0]).not.toContain("ergibt");
     for (const task of tasks("nz-4-roemisch", "roemisch-lesen", 2))
       expect(Number(String(task.fields[0].kind === "number" && task.fields[0].answer))).toBeLessThan(2000);
-    // Level 2 of the Viereck statements is its own pool.
-    const prompts = (level: 1 | 2) => new Set([...tasks("ge-9-viereck-eigenschaften", "jedes-ist", level)].map((t) => t.prompt.split(": ").pop()!.replace("Stimmt die Aussage? ", "")));
-    for (const claim of prompts(2)) expect(prompts(1).has(claim), claim).toBe(false);
+    // The bonus takes its Viereck statements from its own pool.
+    const guided = new Set([...tasks("ge-9-viereck-eigenschaften", "jedes-ist", 1)].map((t) => t.prompt.replace("Stimmt die Aussage? ", "")));
+    for (const t of tasks("ge-9-viereck-eigenschaften", "jedes-ist", 2)) {
+      if (t.fields[0].kind !== "choice") throw new Error("choice field expected");
+      expect(new Set(t.fields[0].options).size).toBe(3);
+      for (const claim of t.fields[0].options) expect(guided.has(claim), claim).toBe(false);
+    }
     const power = findLessonById("mu-8-potenzen")!.lesson.lab.goals.find((g) => g.id === "plus-sechzehn")!;
     expect(power.check({ base: -4, exp: 2 }, {})).toBe(true);
     expect(power.check({ base: -2, exp: 4 }, {})).toBe(true);
@@ -471,14 +480,14 @@ describe("Plausible Werte und Texte", () => {
       const field = task.fields[0];
       if (field.kind === "number") {
         expect(Number.isInteger(field.answer), task.prompt).toBe(true);
-        expect(field.unit).toMatch(/^(g|m)$/);
+        expect(field.unit).toMatch(/^(g|m|cm)$/);
       }
     }
   });
 
   it("writes no empty step for a time span and derives the accepted span", () => {
     let sameHour = 0;
-    for (const task of tasks("gr-2-geld-zeit", "zeitspanne")) {
+    for (const task of tasks("gr-2-geld-zeit", "zeitspanne", 1)) {
       expect(task.steps[0]).not.toMatch(/\b0 min/);
       const same = /derselben Stunde/.test(task.steps[0]);
       if (same) sameHour++;
@@ -489,6 +498,14 @@ describe("Plausible Werte und Texte", () => {
       if (stated) expect(Number(stated[1] ?? stated[2]), task.steps[0]).toBe(field.answer);
     }
     expect(sameHour).toBeGreaterThan(0);
+    // The bonus counts back from the time of the school.
+    for (const task of tasks("gr-2-geld-zeit", "zeitspanne", 2)) {
+      const [, h, min, walk, ready] = task.prompt.match(/um (\d+):(\d+) Uhr .* dauert (\d+) Minuten.* brauchst du (\d+) Minuten/)!.map(Number);
+      const up = h * 60 + min - walk - ready;
+      expect(task.fields.map((f) => f.kind === "number" && f.answer)).toEqual([Math.floor(up / 60), up % 60]);
+      expect(up, "nobody gets up before 5 o'clock").toBeGreaterThanOrEqual(300);
+      expect(checkTask(task, [`0${Math.floor(up / 60)}`, String(up % 60).padStart(2, "0")]).status).toBe("correct");
+    }
   });
 
   it("asks for the most exact name wherever several names are true", () => {
@@ -528,13 +545,16 @@ describe("Plausible Werte und Texte", () => {
 });
 
 describe("Fortschritt und Links", () => {
-  it("finishes a lesson with its workshop and all tasks of one level", () => {
+  it("finishes a lesson with its workshop and its tasks, without the bonus", () => {
     const p = freshProgress();
     const l = ALL_LESSONS[0];
     for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
     expect(isComplete(p, l.id)).toBe(false);
+    // The former level 2 in full still counts, its first two tasks do not.
     p.places = [1, 2, 3].map((place) => placeKey(l.id, 2, place));
     expect(isComplete(p, l.id)).toBe(true);
+    p.places.pop();
+    expect(isComplete(p, l.id)).toBe(false);
     p.places = [1, 2, 3].map((place) => placeKey(l.id, 1, place));
     expect(isComplete(p, l.id)).toBe(false);
     p.quizDone.push(l.id);
@@ -548,7 +568,8 @@ describe("Fortschritt und Links", () => {
     expect(completion(p).total).toBe(LESSONS);
     for (const l of STAGES[1].lessons) {
       for (const goal of l.lab.goals) recordGoal(p, l.id, goal.id);
-      p.places.push(...[1, 2, 3].map((place) => placeKey(l.id, 2, place)));
+      p.quizDone.push(l.id);
+      p.places.push(...[1, 2, 3].map((place) => placeKey(l.id, 1, place)));
     }
     expect(completion(p).completed).toBe(9);
   });
@@ -560,7 +581,6 @@ describe("Fortschritt und Links", () => {
     }
     expect(parseTrainingDeepLink(`#lesson=${IDS[0]}&level=2`)).toEqual({
       lessonId: IDS[0],
-      level: 2,
     });
     expect(parseTrainingDeepLink("#lesson=%3Cscript%3E")).toEqual({});
   });
