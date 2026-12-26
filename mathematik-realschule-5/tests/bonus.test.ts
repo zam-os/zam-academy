@@ -275,6 +275,15 @@ const SOLVE: Record<string, Solve> = {
 		return [start + more - less];
 	},
 	"gz-5-multiplizieren-dividieren/quotient": (text) => [missing(text)],
+	"ge-1-grundbegriffe/strecken-auf-gerade": (text) => {
+		const [ac, bd, ad] = numbers(text);
+		// Try every place for B and C between A at 0 and D.
+		const hits: number[] = [];
+		for (let b = 1; b < ad; b++)
+			for (let c = b + 1; c < ad; c++) if (c === ac && ad - b === bd) hits.push(c - b);
+		expect(hits, text).toHaveLength(1);
+		return hits;
+	},
 	"ge-2-lagebeziehungen/lage": (text) => {
 		const [one, two, three] = (text.match(/[⊥∥]/g) ?? []).map((s) => (s === "⊥" ? 1 : 0));
 		const name = (n: number) => (n % 2 ? "senkrecht zueinander" : "parallel");
@@ -316,10 +325,22 @@ const SOLVE: Record<string, Solve> = {
 	"ge-9-koerper/erkennen": (text) => {
 		const [e, k, f] = text.includes("Prisma") ? [6, 9, 5] : [8, 12, 6];
 		const cuts = text.includes("einer Ecke") ? 1 : numbers(text)[0];
+		expect(/jeweils|jedes Mal/.test(text), text).toBe(cuts > 1);
 		// Each cut replaces a corner by three and adds three edges and a face.
 		const after = { Ecken: e + 2 * cuts, Kanten: k + 3 * cuts, Flächen: f + cuts };
 		expect(after.Ecken - after.Kanten + after.Flächen, "Euler").toBe(2);
 		return [after[/Wie viele (\S+) hat/.exec(text)?.[1] as keyof typeof after]];
+	},
+	"ge-11-schraegbild/tiefe": (text) => {
+		const [wide, high, drawn] = numbers(text);
+		const deep = drawn + drawn;
+		return [deep, 4 * wide + 4 * high + 4 * deep];
+	},
+	"ge-12-kopfgeometrie/spielwuerfel": (text) => {
+		const [dice, top] = numbers(text);
+		let hidden = 7 - top;
+		for (let i = 1; i < dice; i++) hidden += 7;
+		return [hidden];
 	},
 	"gr-1-masszahl-schaetzen/einheit-waehlen": (text) => {
 		const n = numbers(text);

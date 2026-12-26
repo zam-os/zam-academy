@@ -288,8 +288,8 @@ const verzerrungen = L(3, {
           return task(
             level,
             "",
-            `Die Achse eines Säulendiagramms beginnt erst bei ${start}. Säule A zeigt ${a}, Säule B zeigt ${b}. Wievielmal so hoch wie Säule A sieht Säule B im Bild aus?`,
-            [num("Wievielmal so hoch:", times, "", 0, { slips: [{ value: times - 1, hint: `Miss beide Säulen erst ab der ${start} und teile dann die Höhen.` }] })],
+            `Die Achse eines Säulendiagramms beginnt erst bei ${start}. Säule A zeigt ${a}, Säule B zeigt ${b}. Im Bild sieht Säule B …-mal so hoch aus wie Säule A. Welche Zahl gehört in die Lücke?`,
+            [num("Zahl in der Lücke:", times, "", 0, { slips: [{ value: times - 1, hint: `Miss beide Säulen erst ab der ${start} und teile dann die Höhen.` }] })],
             `Im Bild fehlt der Teil unter ${start}. Wie hoch ist dann jede Säule?`,
             `Säule A: ${a} − ${start} = ${step}. Säule B: ${b} − ${start} = ${times * step}. ${times * step} : ${step} = ${times}. Die Zahlen ${a} und ${b} liegen viel näher beieinander, als es aussieht.`,
             `Säule B sieht ${times}-mal so hoch aus.`,

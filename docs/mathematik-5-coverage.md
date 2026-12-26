@@ -1,6 +1,6 @@
 # Mathematik 5 Realschule: Lehrplan, Umfang und Nachweise
 
-Stand: 26. Dezember 2026 (Version 0.1). Das Paket umfasst 52 Lektionen in 6 Etappen mit 52 Atomen und 156 Karten.
+Stand: 26. Dezember 2026 (Version 0.3). Das Paket umfasst 52 Lektionen in 6 Etappen mit 52 Atomen und 156 Karten.
 
 ## Offizielle Grundlage
 
@@ -51,7 +51,7 @@ Version 0.1 (26.12.2026, Rang 16 der [Aufwertung für Klasse 5](plans/2026-12-24
 ## Bonusaufgaben statt Level 2 (Version 0.3, 26.12.2026)
 
 - Thomas hat am 26.12.2026 entschieden, dass ein Level reicht, und nach der Probe in Mathematik 5 Gymnasium dieses Paket als nächstes genannt. Auf den Schnellcheck und die drei Aufgaben mit Tipp folgen in derselben Reihe zwei schwerere Bonusaufgaben ohne Tipp. Eine Lektion ist ohne den Bonus fertig.
-- Die schweren Fassungen aller 106 Generatoren wurden gelesen. 47 sind neu geschrieben, weil sie nicht klar schwerer waren als die Pflichtaufgabe oder sich zwischen zwei Knöpfen raten ließen; sie fragen jetzt nach etwas Neuem, zum Beispiel nach der höchsten Zahl vor dem Runden (1.4), nach der fehlenden Zahl in einer Division (2.5) oder nach der Aufstehzeit (4.3). Die Aufgaben mit Tipp sind dieselben wie vorher.
+- Die schweren Fassungen aller 106 Generatoren wurden gelesen. 50 sind neu geschrieben, weil sie nicht klar schwerer waren als die Pflichtaufgabe oder sich zwischen zwei Knöpfen raten ließen; sie fragen jetzt nach etwas Neuem, zum Beispiel nach der höchsten Zahl vor dem Runden (1.4), nach der fehlenden Zahl in einer Division (2.5) oder nach der Aufstehzeit (4.3). Die Aufgaben mit Tipp sind dieselben wie vorher.
 - `tests/bonus.test.ts` rechnet die neuen Aufgaben ein zweites Mal aus ihrem Wortlaut nach. Bei den Vierecken (3.5) misst der Test die Aussagen an acht gezeichneten Figuren. Bei den Dreiecken (3.4) vergleicht er mit einer von Hand geschriebenen Liste aus zehn Aussagen; sie wurden gelesen.
 - Die Lektionen 1.6 und 4.5 haben drei Aufgabenarten. Ihre erste Bonusaufgabe wechselt zwischen zweien davon, die zweite zeigt immer die dritte. Ein Test prüft, dass jede Art als Aufgabe und als Bonus vorkommt.
 - In derselben Reihe kommt keine Frage zweimal vor.

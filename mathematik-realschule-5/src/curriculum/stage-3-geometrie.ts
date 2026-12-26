@@ -29,13 +29,13 @@ const L = (step: number, content: Parameters<typeof makeLesson>[3]) =>
 const TRIANGLE_CLAIMS = [
   ["Ein Dreieck kann zwei rechte Winkel haben.", false, "Hat eine Seite an beiden Enden einen rechten Winkel, sind die anderen Seiten parallel und treffen sich nie."],
   ["Ein Dreieck kann zwei stumpfe Winkel haben.", false, "Hat eine Seite an beiden Enden einen stumpfen Winkel, laufen die anderen Seiten auseinander und treffen sich nie."],
-  ["Ein gleichseitiges Dreieck kann rechtwinklig sein.", false, "In einem gleichseitigen Dreieck sind alle drei Winkel gleich groß. Drei rechte Winkel gehen nicht."],
+  ["Ein gleichseitiges Dreieck kann rechtwinklig sein.", false, "Alle drei Winkel sind gleich groß. Wäre einer ein rechter Winkel, dann wären es alle drei. Aber schon zwei rechte Winkel passen in kein Dreieck."],
   ["Jedes gleichschenklige Dreieck ist auch gleichseitig.", false, "Gegenbeispiel: ein Dreieck mit den Seiten 3 cm, 3 cm und 5 cm."],
   ["Ein stumpfwinkliges Dreieck hat drei stumpfe Winkel.", false, "Es hat genau einen stumpfen Winkel. Die beiden anderen sind spitz."],
   ["Ein rechtwinkliges Dreieck kann gleichschenklig sein.", true, "Falte ein Quadrat entlang der Diagonale: Das Dreieck hat einen rechten Winkel und zwei gleich lange Seiten."],
   ["Ein stumpfwinkliges Dreieck kann gleichschenklig sein.", true, "Die Seiten 3 cm, 3 cm und 5 cm ergeben ein solches Dreieck."],
   ["Jedes gleichseitige Dreieck ist auch gleichschenklig.", true, "Gleichschenklig heißt: Mindestens zwei Seiten sind gleich lang. Hier sind es sogar drei."],
-  ["Jedes gleichseitige Dreieck ist spitzwinklig.", true, "Alle drei Winkel sind gleich groß. Rechte oder stumpfe Winkel kann ein Dreieck nicht dreimal haben."],
+  ["Jedes gleichseitige Dreieck ist spitzwinklig.", true, "Alle drei Winkel sind gleich groß. Wäre einer recht oder stumpf, dann wären es alle drei. Aber schon zwei solche Winkel passen in kein Dreieck. Also sind alle drei spitz."],
   ["In einem rechtwinkligen Dreieck sind zwei Winkel spitz.", true, "Neben dem rechten Winkel ist kein Platz für einen zweiten rechten oder einen stumpfen Winkel."],
 ] as const;
 
@@ -124,16 +124,16 @@ const grundbegriffe = L(1, {
             `|AC| = ${a + b} cm`,
             { a, b },
           );
-        const big = a + b + rng.int(1, 6);
+        const c = rng.int(2, 9), all = a + b + c;
         return task(
           level,
           "",
-          `Punkt B liegt auf der Strecke [AC]. Die Strecke ist ${big} cm lang, und |AB| = ${a} cm. Wie lang ist [BC]? Wie viele verschiedene Geraden gehen durch A und C?`,
-          [num("|BC| =", big - a, "cm", 0), num("Geraden:", 1, "", 0)],
-          "Vom Ganzen ziehst du das Teilstück ab.",
-          `${big} cm − ${a} cm = ${big - a} cm. Durch zwei Punkte geht genau eine Gerade.`,
-          `|BC| = ${big - a} cm, genau eine Gerade`,
-          { a, big },
+          `Auf einer Geraden liegen vier Punkte in der Reihenfolge A, B, C, D. Es gilt |AC| = ${a + b} cm, |BD| = ${b + c} cm und |AD| = ${all} cm. Wie lang ist die Strecke [BC]?`,
+          [num("|BC| =", b, "cm", 0, { slips: [{ value: c, hint: "Das ist |CD|. Gesucht ist das Stück von B bis C." }, { value: a, hint: "Das ist |AB|. Gesucht ist das Stück von B bis C." }] })],
+          "Zeichne eine Skizze mit allen vier Punkten. Wie viel fehlt von C bis D?",
+          `Von C bis D: ${all} cm − ${a + b} cm = ${c} cm. Von B bis C: ${b + c} cm − ${c} cm = ${b} cm.`,
+          `|BC| = ${b} cm`,
+          { a, b, c },
         );
       },
     },
@@ -924,7 +924,7 @@ const koerper = L(9, {
           return task(
             level,
             "",
-            `Von ${name} schneidest du an ${cuts === 1 ? "einer Ecke" : `${cuts} Ecken`} jeweils ein kleines Stück gerade ab. Dort entsteht jedes Mal ein Dreieck. Wie viele ${what} hat der Körper jetzt?`,
+            `Von ${name} schneidest du ${cuts === 1 ? "an einer Ecke ein kleines Stück gerade ab. Dort entsteht" : `an ${cuts} Ecken jeweils ein kleines Stück gerade ab. Dort entsteht jedes Mal`} ein Dreieck. Wie viele ${what} hat der Körper jetzt?`,
             [num(`${what}:`, after, "", 0, { slips: [slip] })],
             "Stell dir ein Stück Käse vor und schneide in Gedanken eine Ecke ab. Was fällt weg, was kommt neu dazu?",
             `Vorher waren es ${before} ${what}. ${way}`,
@@ -1071,15 +1071,19 @@ const schraegbild = L(11, {
             `${c2} cm`,
             { c1 },
           );
+        const wide = rng.int(3, 12), high = rng.int(3, 12), all = 4 * (wide + high + c1);
         return task(
           level,
           "",
-          `Im Schrägbild eines Quaders ist die schräge Kante ${c2} cm lang. Wie tief ist der Quader in Wirklichkeit? Und unter welchem Winkel ist die Kante gezeichnet?`,
-          [num("Tiefe:", c1, "cm", 0), num("Winkel:", 45, "°", 0)],
-          "Umgekehrt: Du verdoppelst.",
-          `${c2} cm · 2 = ${c1} cm.`,
-          `${c1} cm tief, 45°`,
-          { c2 },
+          `Ein Quader ist ${wide} cm breit und ${high} cm hoch. In seinem Schrägbild ist die schräge Kante ${c2} cm lang. Wie tief ist der Quader in Wirklichkeit, und wie lang sind seine zwölf Kanten in Wirklichkeit zusammen?`,
+          [
+            num("Tiefe:", c1, "cm", 0, { slips: [{ value: c2, hint: "So lang ist die Kante im Bild. In Wirklichkeit ist sie doppelt so lang." }] }),
+            num("Alle Kanten:", all, "cm", 0, { slips: [{ value: 4 * (wide + high + c2), hint: "Nimm für die Tiefe die wahre Länge, nicht die im Bild." }, { value: wide + high + c1, hint: "Jede dieser drei Längen kommt am Quader viermal vor." }] }),
+          ],
+          "Im Bild ist die Tiefe nur halb so lang. Jede der drei Längen kommt am Quader viermal vor.",
+          `Tiefe: 2 · ${c2} cm = ${c1} cm. Alle Kanten: 4 · (${wide} + ${high} + ${c1}) cm = ${all} cm.`,
+          `${c1} cm tief, alle Kanten zusammen ${all} cm`,
+          { c2, wide, high },
         );
       },
     },
@@ -1152,7 +1156,7 @@ const kopfgeometrie = L(12, {
       id: "spielwuerfel",
       make: (rng, level) => {
         const top = rng.int(1, 6);
-        const tosses = rng.int(2, 5);
+        const dice = rng.int(2, 5);
         const shown = `${top} ${top === 1 ? "Auge" : "Augen"}`;
         if (level === 1)
           return task(
@@ -1165,16 +1169,16 @@ const kopfgeometrie = L(12, {
             7 - top === 1 ? "Unten ist 1 Auge." : `Unten sind ${7 - top} Augen.`,
             { top },
           );
-        const hidden = 21 - top;
+        const both = 7 * dice, hidden = both - top;
         return task(
           level,
           "",
-          `Du kippst einen Spielwürfel ${tosses}-mal und er zeigt am Ende oben ${shown}. Wie viele Augen zeigen dann alle anderen fünf Seiten zusammen? Alle Seiten zusammen haben 21 Augen.`,
-          [num("Augen:", hidden, "", 0)],
-          "1 + 2 + 3 + 4 + 5 + 6 = 21",
-          `21 − ${top} = ${hidden}. Das Kippen ändert daran nichts.`,
+          `Du stapelst ${dice} Spielwürfel zu einem Turm. Ganz oben siehst du ${shown}. Alle anderen waagrechten Flächen sind verdeckt, auch die auf dem Tisch. Wie viele Augen haben die verdeckten Flächen zusammen?`,
+          [num("Augen:", hidden, "", 0, { slips: [{ value: both, hint: "Die oberste Fläche ist nicht verdeckt. Zieh sie ab." }, { value: 7 - top, hint: "Das ist nur der oberste Würfel. Darunter liegen noch mehr." }] })],
+          "Bei jedem Würfel ergeben die Fläche oben und die Fläche unten zusammen 7 Augen.",
+          `${dice} Würfel: ${dice} · 7 = ${both}. Ohne die oberste Fläche: ${both} − ${top} = ${hidden}.`,
           `${hidden} Augen`,
-          { top, tosses },
+          { top, dice },
         );
       },
     },
