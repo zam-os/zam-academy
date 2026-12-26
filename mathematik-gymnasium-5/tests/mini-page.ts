@@ -220,7 +220,9 @@ export function parse(html: string, root: PageNode): void {
 	for (const [whole, close, name, rest] of html.matchAll(markup)) {
 		if (whole.startsWith("<!--")) continue;
 		if (!name) {
-			open.children.push(decode(whole));
+			// Like a browser: a line break right after the start tag of a text field is lost.
+			const first = open.tag === "textarea" && open.children.length === 0;
+			open.children.push(decode(first ? whole.replace(/^\n/, "") : whole));
 			continue;
 		}
 		if (close) {

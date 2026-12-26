@@ -331,13 +331,18 @@ async function qa() {
 		await go(`${base}#lesson=${lesson.id}&level=1&step=show`, lesson.title);
 		assert.deepEqual(await stored("writingDone"), []);
 		await evaluate(
-			`{const d=document.querySelector('#draft');d.value=${JSON.stringify(bare(STUDIO[0].sample))};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
+			// The blank line at the start must survive a reload; the HTML parser would drop it.
+			`{const d=document.querySelector('#draft');d.value=${JSON.stringify(`\n${bare(STUDIO[0].sample)}`)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
 		);
 		await pause(20);
 		assert.deepEqual(await stored("writingDone"), [lesson.id]);
 		await send("Page.reload");
 		await pause(150);
 		assert.deepEqual(await stored("writingDone"), [lesson.id]);
+		assert.equal(
+			await evaluate("document.querySelector('#draft').value"),
+			`\n${bare(STUDIO[0].sample)}`,
+		);
 		assert.deepEqual(await stored("quizDone"), [lesson.id]);
 		// Real mobile layout and core dialogs.
 		await send("Emulation.setDeviceMetricsOverride", {

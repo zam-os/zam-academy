@@ -129,7 +129,7 @@ export const S1: StudioLesson[] = [
 				"Tausend Sekunden: fast 17 Minuten.",
 				"Eine Million Sekunden: fast 12 Tage.",
 				"Eine Milliarde Sekunden: fast 32 Jahre. Dann ist Ida längst erwachsen!",
-				"Eine Billion Sekunden: über 31.000 Jahre. So lange ist die Zeit der Mammuts her.",
+				"Eine Billion Sekunden: über 31.000 Jahre. Vor so langer Zeit lebten noch Mammuts.",
 			],
 			goal: 3,
 		},

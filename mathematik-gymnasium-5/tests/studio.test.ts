@@ -30,6 +30,7 @@ import { placeKey, practicePages, starsOf } from "../src/studio/stars";
 import { makeTask } from "../src/studio/tasks";
 import type { Explore } from "../src/studio/types";
 import { AREAS, STOPS, type WayState, wayHtml } from "../src/studio/way";
+import finishedBefore from "./fixtures/progress-v0.0.json";
 import { GOAL_WITNESSES } from "./witnesses";
 
 const lessonOf = (id: string): Lesson => {
@@ -346,19 +347,11 @@ describe("stars and stored progress", () => {
 	});
 	it("keeps everything stored before the redesign", () => {
 		const ids = ALL_LESSONS.map((l) => l.id);
-		// Exactly what version 0.0 wrote for a child who had finished everything.
-		const old = {
-			activeLessonId: ids[3],
-			difficultyLevel: 2,
-			quizDone: ids,
-			labGoals: Object.fromEntries(
-				ALL_LESSONS.map((l) => [l.id, l.lab.goals.map((g) => g.id)]),
-			),
-			solved: Object.fromEntries(ids.map((id) => [id, { 1: 3, 2: 5 }])),
-			attempts: Object.fromEntries(ids.map((id) => [id, 9])),
-			celebratedStageIds: STAGES.map((s) => s.id),
-			celebratedLessonIds: ids,
-		};
+		// Written by the code of version 0.0 for a child who had finished everything,
+		// so a lesson or goal id that changes later fails here.
+		const old = finishedBefore;
+		expect(old.quizDone).toEqual(ids);
+		expect(Object.values(old.labGoals).flat()).toHaveLength(165);
 		const progress = parseProgress(JSON.stringify(old));
 		const { celebratedLessonIds, celebratedStageIds, ...kept } = old;
 		expect(celebratedLessonIds).toHaveLength(55);

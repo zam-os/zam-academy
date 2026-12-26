@@ -289,6 +289,16 @@ describe("Plausible Werte und Texte", () => {
     expect(new Set([...hints.values()].flatMap((set) => [...set])).size).toBe(3);
   });
 
+  it("writes no partial product with 0 in a written multiplication", () => {
+    // Factors such as 30 or 200 have only one partial product.
+    let short = 0;
+    for (const task of tasks("mu-1-multiplizieren", "produkt", undefined, 1500)) {
+      expect(task.steps[0]).not.toMatch(/· 0 = 0/);
+      if (!task.steps[0].includes(" und ")) short++;
+    }
+    expect(short).toBeGreaterThan(0);
+  });
+
   it("writes large numbers with a separator and sizes with all their places", () => {
     const bare = /(?<![\d.,:|(])\d{4,}(?![\d.,])/;
     for (const lesson of ALL_LESSONS)

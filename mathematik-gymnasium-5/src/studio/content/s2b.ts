@@ -273,7 +273,7 @@ export const S2B: StudioLesson[] = [
 				],
 			},
 			{
-				title: "Nur ein Paar",
+				title: "Mindestens ein Paar",
 				text: "Ein *Trapez* hat mindestens ein Paar paralleler Seiten. Beim *Drachenviereck* sind je zwei Nachbarseiten gleich lang.",
 				lab: { bx: 9, cx: 7, cy: 4, dx: 3, dy: 4 },
 				chips: [

@@ -77,7 +77,7 @@ const multiplizieren = L1(1, {
             "",
             [num("Produkt:", a * b, "", 0)],
             "Multipliziere stellenweise und addiere die Teilergebnisse.",
-            `${n0(a)} · ${Math.floor(b / 10)} · 10 = ${n0(a * Math.floor(b / 10) * 10)} und ${n0(a)} · ${b % 10} = ${n0(a * (b % 10))}.`,
+            `${n0(a)} · ${Math.floor(b / 10)} · 10 = ${n0(a * Math.floor(b / 10) * 10)}${b % 10 ? ` und ${n0(a)} · ${b % 10} = ${n0(a * (b % 10))}` : ""}.`,
             `Das Produkt ist ${n0(a * b)}.`,
             { a, b },
           );
@@ -88,7 +88,7 @@ const multiplizieren = L1(1, {
           `Eine Druckerei druckt ${n0(rows)} Bücher mit je ${n0(seats)} Seiten. Wie viele Seiten sind das zusammen?`,
           [num("Seiten:", rows * seats, "", 0)],
           "Beide Faktoren sind dreistellig. Ein Überschlag zeigt die Größenordnung.",
-          `${n0(rows)} · ${n0(Math.floor(seats / 100) * 100)} = ${n0(rows * Math.floor(seats / 100) * 100)} und ${n0(rows)} · ${n0(seats % 100)} = ${n0(rows * (seats % 100))}. Überschlag: ${n0(roundTo(rows, 100))} · ${n0(roundTo(seats, 100))} = ${n0(roundTo(rows, 100) * roundTo(seats, 100))}.`,
+          `${n0(rows)} · ${n0(Math.floor(seats / 100) * 100)} = ${n0(rows * Math.floor(seats / 100) * 100)}${seats % 100 ? ` und ${n0(rows)} · ${n0(seats % 100)} = ${n0(rows * (seats % 100))}` : ""}. Überschlag: ${n0(roundTo(rows, 100))} · ${n0(roundTo(seats, 100))} = ${n0(roundTo(rows, 100) * roundTo(seats, 100))}.`,
           `Es sind ${n0(rows * seats)} Seiten.`,
           { rows, seats },
         );

@@ -217,7 +217,8 @@ class LessonApp {
 		const { progress, lesson } = this;
 		const finished: Partial<Record<StepId, boolean>> = {
 			workshop: goalsReached(progress, lesson) === 3,
-			practice: levelSolved(progress, lesson, progress.difficultyLevel),
+			// One level is enough to finish a lesson, whichever of the two is open now.
+			practice: levelSolved(progress, lesson, 1) || levelSolved(progress, lesson, 2),
 			show: progress.writingDone.includes(lesson.id),
 		};
 		for (const button of this.host.main.querySelectorAll<HTMLElement>(
@@ -611,7 +612,7 @@ class LessonApp {
 				? `<div class="starts" role="group" aria-label="Satzanfang"><button type="button" class="word" data-start="${esc(plain(studio.start))}">${rich(studio.start)}</button></div>`
 				: "";
 		this.root.innerHTML = `<h2>${rich(studio.job)}</h2><div id="bench" class="bench"></div>
-		<label class="answer-label" for="draft">Deine Erklärung</label>${starts}<textarea id="draft" maxlength="4000" rows="3">${esc(draft)}</textarea>${this.host.privacyNote()}
+		<label class="answer-label" for="draft">Deine Erklärung</label>${starts}<textarea id="draft" maxlength="4000" rows="3"></textarea>${this.host.privacyNote()}
 		<div class="self-actions"><button type="button" class="button secondary" id="compare" ${canReview(draft) ? "" : "disabled"}>Mit einem Muster vergleichen</button></div>${this.material()}<div id="comparison"></div><p class="done-mark" id="writing-status" role="status">${progress.writingDone.includes(id) ? "Verglichen und selbst eingeschätzt ✓" : ""}</p><div id="card"></div>`;
 		drawBench(this.root.querySelector("#bench") as HTMLElement, {
 			lesson,
@@ -631,6 +632,8 @@ class LessonApp {
 		const status = this.root.querySelector<HTMLElement>("#writing-status");
 		const comparison = this.root.querySelector<HTMLElement>("#comparison");
 		if (!text || !compare || !status || !comparison) return;
+		// Not as markup: the HTML parser drops a line break at the start of a text field.
+		text.value = draft;
 		const changed = () => {
 			updateDraft(this.progress, id, text.value);
 			compare.disabled = !canReview(text.value);

@@ -3,10 +3,11 @@ import shell from "../index.html?raw";
 import { ALL_LESSONS } from "../src/curriculum";
 import { defaultLabValues, enumerateLabGrid } from "../src/lab/engine";
 import type { DifficultyLevel, LabValues, Lesson } from "../src/model/types";
-import { freshProgress, STORAGE_KEY } from "../src/storage/progress";
+import { freshProgress, recordTask, STORAGE_KEY } from "../src/storage/progress";
 import { buildingName } from "../src/studio/buildings";
 import { STUDIO, studioLesson } from "../src/studio/content";
 import { plain, praise } from "../src/studio/rich";
+import { practicePages } from "../src/studio/stars";
 import { makeTask } from "../src/studio/tasks";
 import type { Explore, StepId } from "../src/studio/types";
 import { PageNode } from "./mini-page";
@@ -269,6 +270,30 @@ describe("Actual page event handlers", () => {
 				"eigenes Benutzerkonto",
 			);
 		}
+	});
+	it("keeps a blank line at the start of a text and accepts the text", async () => {
+		const initial = freshProgress();
+		const text = "\nJede Zahl hat einen Nachfolger, der um 1 größer ist.";
+		initial.drafts[lesson.id] = text;
+		const app = await openApp(at(lesson, "show"), initial);
+		expect(app.get("#draft").value).toBe(text);
+		app.press("#compare");
+		for (const box of app.all(".criterion")) box.tick();
+		app.press("#accept");
+		expect(app.read().writingDone).toEqual([lesson.id]);
+		expect(app.read().drafts[lesson.id]).toBe(text);
+	});
+	it("keeps the mark on „Üben“ when the other level is opened", async () => {
+		const initial = freshProgress();
+		for (const page of practicePages(lesson, 2))
+			recordTask(initial, lesson.id, 2, page);
+		initial.difficultyLevel = 2;
+		const app = await openApp(at(lesson, "practice"), initial);
+		const marked = () =>
+			app.get('[data-step="practice"]').classList.contains("finished");
+		expect(marked()).toBe(true);
+		app.level(1);
+		expect(marked()).toBe(true);
 	});
 	it("deletes texts, plans and stars on reset", async () => {
 		const initial = freshProgress();

@@ -126,7 +126,7 @@ export const S1B: StudioLesson[] = [
 			{
 				title: "Stelle unter Stelle",
 				text: "Schreibe Einer unter Einer und Zehner unter Zehner. Das heißt *stellengerecht*. Rechne von *rechts nach links*.",
-				lab: { op: 0, am: 4, at: 587, bm: 2, bt: 319 },
+				lab: { op: 0, am: 3, at: 264, bm: 1, bt: 158 },
 				chips: [
 					[
 						{ role: "first", label: "Übertrag", text: "8 + 5 = 13" },

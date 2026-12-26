@@ -1,0 +1,680 @@
+{
+  "activeLessonId": "nz-4-roemisch",
+  "difficultyLevel": 2,
+  "quizDone": [
+    "nz-1-unendlich",
+    "nz-2-grosse-zahlen",
+    "nz-3-stellenwert",
+    "nz-4-roemisch",
+    "nz-5-zahlenstrahl",
+    "nz-6-runden",
+    "nz-7-negative-zahlen",
+    "nz-8-zahlengerade",
+    "nz-9-aussagen",
+    "nz-10-schriftlich",
+    "nz-11-summen",
+    "nz-12-differenzen",
+    "nz-13-gleichungen",
+    "nz-14-rechenvorteile",
+    "nz-15-terme",
+    "ge-1-koordinaten",
+    "ge-2-schreibweisen",
+    "ge-3-lot-abstand",
+    "ge-4-kreis-gerade",
+    "ge-5-zwei-kreise",
+    "ge-6-punkte-bedingungen",
+    "ge-7-winkel",
+    "ge-8-vierecke",
+    "ge-9-viereck-eigenschaften",
+    "mu-1-multiplizieren",
+    "mu-2-dividieren",
+    "mu-3-teilbarkeit",
+    "mu-4-primfaktoren",
+    "mu-5-zaehlprinzip",
+    "mu-6-vorzeichen",
+    "mu-7-rechenvorteile",
+    "mu-8-potenzen",
+    "mu-9-quadratzahlen",
+    "mu-10-zehnerpotenzen",
+    "mu-11-gleichungen",
+    "te-1-gliedern",
+    "te-2-punkt-vor-strich",
+    "te-3-distributivgesetz",
+    "te-4-vorwaerts-rueckwaerts",
+    "te-5-sachaufgaben",
+    "gr-1-laenge-masse",
+    "gr-2-geld-zeit",
+    "gr-3-kommaschreibweise",
+    "gr-4-rechnen",
+    "gr-5-schaetzen",
+    "gr-6-dreisatz",
+    "gr-7-massstab",
+    "fl-1-rechteck",
+    "fl-2-einheiten",
+    "fl-3-umfang-flaeche",
+    "fl-4-naeherung",
+    "fl-5-zerlegen",
+    "fl-6-oberflaeche",
+    "fl-7-zusammengesetzt",
+    "fl-8-kopfgeometrie"
+  ],
+  "labGoals": {
+    "nz-1-unendlich": [
+      "million",
+      "milliarden",
+      "billion"
+    ],
+    "nz-2-grosse-zahlen": [
+      "bayern",
+      "erde",
+      "nullen"
+    ],
+    "nz-3-stellenwert": [
+      "million",
+      "sieben",
+      "groesste"
+    ],
+    "nz-4-roemisch": [
+      "vierzehn",
+      "lang",
+      "jedes"
+    ],
+    "nz-5-zahlenstrahl": [
+      "siebzig",
+      "tausend",
+      "gross"
+    ],
+    "nz-6-runden": [
+      "mitte",
+      "knapp",
+      "kette"
+    ],
+    "nz-7-negative-zahlen": [
+      "frost",
+      "schulden",
+      "keller"
+    ],
+    "nz-8-zahlengerade": [
+      "minus-sieben",
+      "null",
+      "zwoelf"
+    ],
+    "nz-9-aussagen": [
+      "gegenbeispiel",
+      "beide-negativ",
+      "gleicher-betrag"
+    ],
+    "nz-10-schriftlich": [
+      "zehn-millionen",
+      "uebertrag-tausend",
+      "fast-gleich"
+    ],
+    "nz-11-summen": [
+      "ins-minus",
+      "tiefer",
+      "null"
+    ],
+    "nz-12-differenzen": [
+      "minus-minus",
+      "unter-null",
+      "gleich"
+    ],
+    "nz-13-gleichungen": [
+      "plus",
+      "minus",
+      "subtrahend"
+    ],
+    "nz-14-rechenvorteile": [
+      "erste",
+      "zweite",
+      "dritte"
+    ],
+    "nz-15-terme": [
+      "erster",
+      "zweiter",
+      "dritter"
+    ],
+    "ge-1-koordinaten": [
+      "links-unten",
+      "ursprung",
+      "quadrat"
+    ],
+    "ge-2-schreibweisen": [
+      "strecke",
+      "halbgerade",
+      "gerade"
+    ],
+    "ge-3-lot-abstand": [
+      "senkrecht",
+      "parallel",
+      "auf-g"
+    ],
+    "ge-4-kreis-gerade": [
+      "tangente",
+      "sekante",
+      "passante"
+    ],
+    "ge-5-zwei-kreise": [
+      "aussen",
+      "schneiden",
+      "innen"
+    ],
+    "ge-6-punkte-bedingungen": [
+      "kreis",
+      "parallele",
+      "beide"
+    ],
+    "ge-7-winkel": [
+      "recht",
+      "gestreckt",
+      "ueberstumpf"
+    ],
+    "ge-8-vierecke": [
+      "rechteck",
+      "trapez",
+      "drachen"
+    ],
+    "ge-9-viereck-eigenschaften": [
+      "parallelogramm",
+      "raute",
+      "quadrat"
+    ],
+    "mu-1-multiplizieren": [
+      "tausend",
+      "zwanzig",
+      "gross"
+    ],
+    "mu-2-dividieren": [
+      "ohne-rest",
+      "rest-sieben",
+      "groesster-rest"
+    ],
+    "mu-3-teilbarkeit": [
+      "alle",
+      "nur-drei",
+      "keine"
+    ],
+    "mu-4-primfaktoren": [
+      "prim",
+      "potenz",
+      "drei-verschiedene"
+    ],
+    "mu-5-zaehlprinzip": [
+      "zwoelf",
+      "groesste",
+      "sechs"
+    ],
+    "mu-6-vorzeichen": [
+      "minus-minus",
+      "plus-minus",
+      "geteilt"
+    ],
+    "mu-7-rechenvorteile": [
+      "tauschen",
+      "hundert",
+      "tausend"
+    ],
+    "mu-8-potenzen": [
+      "minus-acht",
+      "plus-sechzehn",
+      "million"
+    ],
+    "mu-9-quadratzahlen": [
+      "dreizehn",
+      "vierhundert",
+      "negativ"
+    ],
+    "mu-10-zehnerpotenzen": [
+      "bayern",
+      "erde",
+      "sonne"
+    ],
+    "mu-11-gleichungen": [
+      "mal",
+      "geteilt",
+      "divisor"
+    ],
+    "te-1-gliedern": [
+      "produkt",
+      "differenz",
+      "quotient"
+    ],
+    "te-2-punkt-vor-strich": [
+      "beispiel",
+      "gleich",
+      "null"
+    ],
+    "te-3-distributivgesetz": [
+      "plus",
+      "minus",
+      "gross"
+    ],
+    "te-4-vorwaerts-rueckwaerts": [
+      "beispiel",
+      "ziel-null",
+      "ziel-gross"
+    ],
+    "te-5-sachaufgaben": [
+      "kein-rest",
+      "wenig-rest",
+      "viele"
+    ],
+    "gr-1-laenge-masse": [
+      "kilometer",
+      "tonne",
+      "gross"
+    ],
+    "gr-2-geld-zeit": [
+      "stunde",
+      "euro",
+      "sekunden"
+    ],
+    "gr-3-kommaschreibweise": [
+      "euro",
+      "kilo",
+      "kilometer"
+    ],
+    "gr-4-rechnen": [
+      "beispiel",
+      "kilo",
+      "geld"
+    ],
+    "gr-5-schaetzen": [
+      "bleistift",
+      "tuer",
+      "weg"
+    ],
+    "gr-6-dreisatz": [
+      "beispiel",
+      "gleich",
+      "hundert"
+    ],
+    "gr-7-massstab": [
+      "zimmer",
+      "karte",
+      "modell"
+    ],
+    "fl-1-rechteck": [
+      "achtundvierzig",
+      "quadrat",
+      "schmal"
+    ],
+    "fl-2-einheiten": [
+      "ar",
+      "hektar",
+      "quadratkilometer"
+    ],
+    "fl-3-umfang-flaeche": [
+      "gleich-u",
+      "gleich-a",
+      "kleinste"
+    ],
+    "fl-4-naeherung": [
+      "passt",
+      "zu-gross",
+      "zu-klein"
+    ],
+    "fl-5-zerlegen": [
+      "beispiel",
+      "achtundvierzig",
+      "zerlegt"
+    ],
+    "fl-6-oberflaeche": [
+      "wuerfel",
+      "zweiundsechzig",
+      "groesste"
+    ],
+    "fl-7-zusammengesetzt": [
+      "beispiel",
+      "kleiner",
+      "breit"
+    ],
+    "fl-8-kopfgeometrie": [
+      "kreuz",
+      "treppe",
+      "kein-wuerfel"
+    ]
+  },
+  "solved": {
+    "nz-1-unendlich": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-2-grosse-zahlen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-3-stellenwert": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-4-roemisch": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-5-zahlenstrahl": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-6-runden": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-7-negative-zahlen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-8-zahlengerade": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-9-aussagen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-10-schriftlich": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-11-summen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-12-differenzen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-13-gleichungen": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-14-rechenvorteile": {
+      "1": 3,
+      "2": 5
+    },
+    "nz-15-terme": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-1-koordinaten": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-2-schreibweisen": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-3-lot-abstand": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-4-kreis-gerade": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-5-zwei-kreise": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-6-punkte-bedingungen": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-7-winkel": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-8-vierecke": {
+      "1": 3,
+      "2": 5
+    },
+    "ge-9-viereck-eigenschaften": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-1-multiplizieren": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-2-dividieren": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-3-teilbarkeit": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-4-primfaktoren": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-5-zaehlprinzip": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-6-vorzeichen": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-7-rechenvorteile": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-8-potenzen": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-9-quadratzahlen": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-10-zehnerpotenzen": {
+      "1": 3,
+      "2": 5
+    },
+    "mu-11-gleichungen": {
+      "1": 3,
+      "2": 5
+    },
+    "te-1-gliedern": {
+      "1": 3,
+      "2": 5
+    },
+    "te-2-punkt-vor-strich": {
+      "1": 3,
+      "2": 5
+    },
+    "te-3-distributivgesetz": {
+      "1": 3,
+      "2": 5
+    },
+    "te-4-vorwaerts-rueckwaerts": {
+      "1": 3,
+      "2": 5
+    },
+    "te-5-sachaufgaben": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-1-laenge-masse": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-2-geld-zeit": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-3-kommaschreibweise": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-4-rechnen": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-5-schaetzen": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-6-dreisatz": {
+      "1": 3,
+      "2": 5
+    },
+    "gr-7-massstab": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-1-rechteck": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-2-einheiten": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-3-umfang-flaeche": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-4-naeherung": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-5-zerlegen": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-6-oberflaeche": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-7-zusammengesetzt": {
+      "1": 3,
+      "2": 5
+    },
+    "fl-8-kopfgeometrie": {
+      "1": 3,
+      "2": 5
+    }
+  },
+  "attempts": {
+    "nz-1-unendlich": 9,
+    "nz-2-grosse-zahlen": 9,
+    "nz-3-stellenwert": 9,
+    "nz-4-roemisch": 9,
+    "nz-5-zahlenstrahl": 9,
+    "nz-6-runden": 9,
+    "nz-7-negative-zahlen": 9,
+    "nz-8-zahlengerade": 9,
+    "nz-9-aussagen": 9,
+    "nz-10-schriftlich": 9,
+    "nz-11-summen": 9,
+    "nz-12-differenzen": 9,
+    "nz-13-gleichungen": 9,
+    "nz-14-rechenvorteile": 9,
+    "nz-15-terme": 9,
+    "ge-1-koordinaten": 9,
+    "ge-2-schreibweisen": 9,
+    "ge-3-lot-abstand": 9,
+    "ge-4-kreis-gerade": 9,
+    "ge-5-zwei-kreise": 9,
+    "ge-6-punkte-bedingungen": 9,
+    "ge-7-winkel": 9,
+    "ge-8-vierecke": 9,
+    "ge-9-viereck-eigenschaften": 9,
+    "mu-1-multiplizieren": 9,
+    "mu-2-dividieren": 9,
+    "mu-3-teilbarkeit": 9,
+    "mu-4-primfaktoren": 9,
+    "mu-5-zaehlprinzip": 9,
+    "mu-6-vorzeichen": 9,
+    "mu-7-rechenvorteile": 9,
+    "mu-8-potenzen": 9,
+    "mu-9-quadratzahlen": 9,
+    "mu-10-zehnerpotenzen": 9,
+    "mu-11-gleichungen": 9,
+    "te-1-gliedern": 9,
+    "te-2-punkt-vor-strich": 9,
+    "te-3-distributivgesetz": 9,
+    "te-4-vorwaerts-rueckwaerts": 9,
+    "te-5-sachaufgaben": 9,
+    "gr-1-laenge-masse": 9,
+    "gr-2-geld-zeit": 9,
+    "gr-3-kommaschreibweise": 9,
+    "gr-4-rechnen": 9,
+    "gr-5-schaetzen": 9,
+    "gr-6-dreisatz": 9,
+    "gr-7-massstab": 9,
+    "fl-1-rechteck": 9,
+    "fl-2-einheiten": 9,
+    "fl-3-umfang-flaeche": 9,
+    "fl-4-naeherung": 9,
+    "fl-5-zerlegen": 9,
+    "fl-6-oberflaeche": 9,
+    "fl-7-zusammengesetzt": 9,
+    "fl-8-kopfgeometrie": 9
+  },
+  "celebratedStageIds": [
+    "stage-1",
+    "stage-2",
+    "stage-3",
+    "stage-4"
+  ],
+  "celebratedLessonIds": [
+    "nz-1-unendlich",
+    "nz-2-grosse-zahlen",
+    "nz-3-stellenwert",
+    "nz-4-roemisch",
+    "nz-5-zahlenstrahl",
+    "nz-6-runden",
+    "nz-7-negative-zahlen",
+    "nz-8-zahlengerade",
+    "nz-9-aussagen",
+    "nz-10-schriftlich",
+    "nz-11-summen",
+    "nz-12-differenzen",
+    "nz-13-gleichungen",
+    "nz-14-rechenvorteile",
+    "nz-15-terme",
+    "ge-1-koordinaten",
+    "ge-2-schreibweisen",
+    "ge-3-lot-abstand",
+    "ge-4-kreis-gerade",
+    "ge-5-zwei-kreise",
+    "ge-6-punkte-bedingungen",
+    "ge-7-winkel",
+    "ge-8-vierecke",
+    "ge-9-viereck-eigenschaften",
+    "mu-1-multiplizieren",
+    "mu-2-dividieren",
+    "mu-3-teilbarkeit",
+    "mu-4-primfaktoren",
+    "mu-5-zaehlprinzip",
+    "mu-6-vorzeichen",
+    "mu-7-rechenvorteile",
+    "mu-8-potenzen",
+    "mu-9-quadratzahlen",
+    "mu-10-zehnerpotenzen",
+    "mu-11-gleichungen",
+    "te-1-gliedern",
+    "te-2-punkt-vor-strich",
+    "te-3-distributivgesetz",
+    "te-4-vorwaerts-rueckwaerts",
+    "te-5-sachaufgaben",
+    "gr-1-laenge-masse",
+    "gr-2-geld-zeit",
+    "gr-3-kommaschreibweise",
+    "gr-4-rechnen",
+    "gr-5-schaetzen",
+    "gr-6-dreisatz",
+    "gr-7-massstab",
+    "fl-1-rechteck",
+    "fl-2-einheiten",
+    "fl-3-umfang-flaeche",
+    "fl-4-naeherung",
+    "fl-5-zerlegen",
+    "fl-6-oberflaeche",
+    "fl-7-zusammengesetzt",
+    "fl-8-kopfgeometrie"
+  ]
+}

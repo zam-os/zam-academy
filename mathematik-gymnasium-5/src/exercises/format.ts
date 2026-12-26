@@ -51,7 +51,8 @@ export function roundSig(value: number, n = 3): number {
 
 /** Rounds to `digits` decimals. */
 export function round(value: number, digits = 2): number {
-  if (!Number.isFinite(value) || value === 0) return value;
+  // Whole numbers have no decimals; shifting a huge one would leave the number range.
+  if (!Number.isFinite(value) || (digits >= 0 && Number.isInteger(value))) return value;
   // Shift the decimal string rather than its binary approximation (1.005).
   // Round the magnitude so halfway negative values also round away from zero.
   const [coefficient, exponent = "0"] = Math.abs(value).toString().split("e");
