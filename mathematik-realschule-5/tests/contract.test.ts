@@ -383,18 +383,24 @@ describe("Befunde aus dem Review von PR 91", () => {
           : value && typeof value === "object"
             ? Object.values(value).flatMap(texts)
             : [];
+    // One expect per generator and lab: an expect for every single text came close to the time limit in CI.
     for (const lesson of ALL_LESSONS) {
-      for (const generator of lesson.exercises)
+      for (const generator of lesson.exercises) {
+        const hits: string[] = [];
         for (const lv of [1, 2] as const)
           for (let seed = 1; seed <= 120; seed++) {
             const task = generator.make(createRng(seedFrom(`${lesson.id}:${generator.id}:${seed}`)), lv);
-            for (const text of texts(task)) expect(text, `${lesson.id}/${generator.id}`).not.toMatch(wrong);
+            hits.push(...texts(task).filter((text) => wrong.test(text)));
           }
-      const view = labView(lesson.lab.kind);
-      for (const values of enumerateLabGrid(lesson.lab, 3)) {
-        const svg = view.render(values, computeReadouts(lesson.lab, values));
-        expect(svg, lesson.id).not.toMatch(wrong);
+        expect(hits, `${lesson.id}/${generator.id}`).toEqual([]);
       }
+      const view = labView(lesson.lab.kind);
+      const hits: string[] = [];
+      for (const values of enumerateLabGrid(lesson.lab, 3)) {
+        const match = view.render(values, computeReadouts(lesson.lab, values)).match(wrong);
+        if (match) hits.push(`${JSON.stringify(values)}: ${match[0]}`);
+      }
+      expect(hits, `${lesson.id}/lab`).toEqual([]);
     }
   });
 });
