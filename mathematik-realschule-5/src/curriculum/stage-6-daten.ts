@@ -268,10 +268,10 @@ const verzerrungen = L(3, {
         return task(
           level,
           `Die Achse beginnt bei ${start}. Säule A zeigt ${a}, Säule B zeigt ${b}. Wie hoch ist Säule A im Bild, und wie hoch ist Säule B, gemessen ab dem Achsenbeginn?`,
-          `Eine Werbung zeigt Säulen für ${a} und ${b} Punkte auf einer Achse ab ${start}. Die Säule von A wirkt doppelt so hoch. Ist A wirklich doppelt so gut wie B?`,
+          `Eine Werbung zeigt Säulen für ${a} und ${b} Punkte auf einer Achse ab ${start}. Die Säule von A wirkt doppelt so hoch. Hat A wirklich doppelt so viele Punkte wie B?`,
           level === 1
             ? [num("Höhe A:", a - start, "", 0), num("Höhe B:", b - start, "", 0)]
-            : [pick("Wirklich doppelt so gut?", ["nein", "ja"], honest ? 1 : 0), num("Doppelter Wert von B wäre:", 2 * b, "", 0)],
+            : [pick("Doppelt so viele Punkte?", ["nein", "ja"], honest ? 1 : 0), num("Doppelter Wert von B wäre:", 2 * b, "", 0)],
           "Im Bild zählt nur der Teil ab dem Achsenbeginn.",
           `${a} − ${start} = ${a - start} und ${b} − ${start} = ${b - start}.${level === 2 ? ` Das Doppelte von ${b} wäre ${2 * b}.` : ""}`,
           level === 1 ? `A: ${a - start}, B: ${b - start}` : honest ? `Ja, die Achse beginnt bei 0, und ${a} ist das Doppelte von ${b}.` : `Nein, ${a} ist nicht das Doppelte von ${b}.`,

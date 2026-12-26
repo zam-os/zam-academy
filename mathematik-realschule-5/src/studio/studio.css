@@ -1040,11 +1040,11 @@ main:has(.studio) {
 .build-site ~ .story {
 	clear: both;
 }
-/* The usual glyph for "parallel" is tiny in many fonts. */
 /* An equation with a gap, such as 3.4?4, must not break behind the "?". */
 .keep {
 	white-space: nowrap;
 }
+/* The usual glyph for "parallel" is tiny in many fonts. */
 .par {
 	font-family: "Cambria Math", "STIX Two Math", "DejaVu Sans", serif;
 }

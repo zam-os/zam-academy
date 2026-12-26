@@ -422,9 +422,9 @@ describe("Plausible Werte und Texte", () => {
         expect(field.kind === "number" && (field.slips?.length ?? 0) > 0 || generator === "quadrat-abrufen").toBe(true);
       }
     for (const t of tasks("te-2-punkt-vor-strich", "reihenfolge", 2)) {
-      expect(t.prompt).toMatch(/^Mia beginnt ein Spiel mit \d+ Punkten\./);
-      expect(t.fields[0].kind === "number" && Number.isInteger(t.fields[0].answer)).toBe(true);
-      expect(t.steps[0]).toMatch(/^= /);
+      expect(t.given).toHaveLength(4);
+      expect(t.fields[1].kind === "number" && Number.isInteger(t.fields[1].answer)).toBe(true);
+      expect(t.steps[0]).toMatch(/^Zeile [123] ist falsch: .+\. Richtig: /);
     }
   });
 

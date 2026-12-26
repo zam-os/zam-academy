@@ -120,6 +120,10 @@ export function lab(
   return { kind, title: `Labor: ${title}`, intro, params, readouts, goals };
 }
 
+/** An equation in a sentence stays on one line, also behind the "?" in 3.4?4. */
+export const keep = (equation: string): string =>
+  `<span class="keep">${equation}</span>`;
+
 /** Shared task envelope; each generator supplies its own model and reasoning. */
 export function task(
   level: DifficultyLevel,

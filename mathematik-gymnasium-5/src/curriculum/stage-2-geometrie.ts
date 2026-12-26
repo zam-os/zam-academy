@@ -3,6 +3,7 @@ import { angleName, circleLine, quadName, twoCircles, type GridPoint } from "../
 import { quadPoints } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -288,39 +289,42 @@ const lotAbstand = L(3, {
     {
       id: "lage-geraden",
       make: (rng, level) => {
-        const options = ["parallel", "senkrecht zueinander"];
-        if (level === 1) {
-          const pick01 = rng.int(0, 1);
-          const y = rng.int(-5, 5), x = rng.int(-5, 5), y2 = y + rng.int(1, 4);
-          const text = pick01 === 0
-            ? `g geht durch ${pt(-4, y)} und ${pt(3, y)}. h geht durch ${pt(-2, y2)} und ${pt(5, y2)}.`
-            : `g geht durch ${pt(-4, y)} und ${pt(3, y)}. h geht durch ${pt(x, -6)} und ${pt(x, 6)}.`;
+        if (level === 2) {
+          // 0 is parallel, 1 is a right angle. Some lines, not all, end up parallel to g.
+          const names = ["h", "k", "m", "n"];
+          const chains = Array.from({ length: 16 }, (_, i) => [8, 4, 2, 1].map((bit) => (i & bit ? 1 : 0)))
+            .map((turns) => ({ turns, parallel: names.filter((_, at) => turns.slice(0, at + 1).reduce<number>((a, b) => a + b, 0) % 2 === 0) }))
+            .filter(({ parallel }) => parallel.length % 4);
+          const { turns, parallel } = rng.pick(chains);
+          const relations = turns.map((turn, at) => keep(`${["g", ...names][at]} ${turn ? "⊥" : "∥"} ${names[at]}`));
+          const count = parallel.length, signs = turns.filter((turn) => !turn).length;
+          const list = parallel.join(", ").replace(/, (\w)$/, " und $1");
           return task(
             level,
-            `${text} Wie liegen g und h zueinander?`,
             "",
-            [pick("g und h sind …", options, pick01)],
-            "Waagrecht bleibt die y-Koordinate gleich, senkrecht die x-Koordinate.",
-            pick01 === 0 ? "Beide Geraden verlaufen waagrecht." : "g verläuft waagrecht, h senkrecht dazu.",
-            `g und h sind ${options[pick01]}.`,
-            { pick01 },
+            `Fünf verschiedene Geraden liegen in einer Ebene. Es gilt ${relations.slice(0, 3).join(", ")} und ${relations[3]}. Wie viele der anderen vier Geraden sind parallel zu g?`,
+            [num("Parallel zu g:", count, "", 0, { slips: [{ value: 4 - count, hint: "So viele Geraden sind senkrecht zu g. Gefragt sind die parallelen." }, { value: signs, hint: "Zähle nicht nur die Zeichen ∥. Vergleiche in deiner Skizze jede Gerade mit g." }] })],
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten und vergleichst sie dann mit g.",
+            `Bei ∥ bleibt die Lage zu g gleich, bei ⊥ wechselt sie: ${names.map((name) => `${name} ${parallel.includes(name) ? "parallel" : "senkrecht"}`).join(", ")}.`,
+            `Parallel zu g ${count === 1 ? `ist nur ${list}. Das ist 1 Gerade` : `sind ${list}. Das sind ${count} Geraden`}.`,
+            { count },
           );
         }
-        // 0 is parallel, 1 is perpendicular; at least one right angle.
-        const turns = rng.pick([[0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]] as const);
-        const sign = turns.map((turn) => (turn ? "⊥" : "∥"));
-        const toK = turns[0] + turns[1], toM = toK + turns[2];
-        const way = (line: string, count: number): string =>
-          `Von g bis ${line} ${["dreht sich nichts", "sind es 90°", "sind es zusammen 180°", "sind es zusammen 270°"][count]}: ${count % 2 ? "senkrecht" : "parallel"}.`;
+        const options = ["parallel", "senkrecht zueinander"];
+        const pick01 = rng.int(0, 1);
+        const y = rng.int(-5, 5), x = rng.int(-5, 5), y2 = y + rng.int(1, 4);
+        const text = pick01 === 0
+          ? `g geht durch ${pt(-4, y)} und ${pt(3, y)}. h geht durch ${pt(-2, y2)} und ${pt(5, y2)}.`
+          : `g geht durch ${pt(-4, y)} und ${pt(3, y)}. h geht durch ${pt(x, -6)} und ${pt(x, 6)}.`;
         return task(
           level,
+          `${text} Wie liegen g und h zueinander?`,
           "",
-          `In einer Ebene gilt g ${sign[0]} h, h ${sign[1]} k und k ${sign[2]} m. Wie liegen die Geraden zueinander?`,
-          [pick("g und k sind …", options, toK % 2), pick("g und m sind …", options, toM % 2)],
-          "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten.",
-          `Jedes ⊥ dreht die Richtung um 90°, bei ∥ bleibt sie gleich. ${way("k", toK)} ${way("m", toM)}`,
-          `g und k sind ${options[toK % 2]}, g und m sind ${options[toM % 2]}.`,
-          { toK, toM },
+          [pick("g und h sind …", options, pick01)],
+          "Waagrecht bleibt die y-Koordinate gleich, senkrecht die x-Koordinate.",
+          pick01 === 0 ? "Beide Geraden verlaufen waagrecht." : "g verläuft waagrecht, h senkrecht dazu.",
+          `g und h sind ${options[pick01]}.`,
+          { pick01 },
         );
       },
     },

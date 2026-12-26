@@ -230,17 +230,16 @@ describe("practice tasks", () => {
 					);
 				}
 	});
-	it("has no bonus task that is only a guess between two buttons", () => {
+	it("has no bonus task that is only guessing between two buttons, once or twice", () => {
 		const guesses = ALL_LESSONS.flatMap((lesson) =>
 			bonusPages(lesson)
 				.filter((page) =>
 					Array.from({ length: 40 }, (_, i) =>
 						makeTask(lesson, page, i + 1),
-					).some(
-						({ fields: [field, ...more] }) =>
-							!more.length &&
-							field.kind === "choice" &&
-							field.options.length < 3,
+					).some(({ fields }) =>
+						fields.every(
+							(field) => field.kind === "choice" && field.options.length < 3,
+						),
 					),
 				)
 				.map((page) => `${lesson.id}:${page}`),

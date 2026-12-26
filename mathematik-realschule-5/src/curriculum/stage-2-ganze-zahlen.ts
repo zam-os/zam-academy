@@ -60,29 +60,34 @@ const negativeZahlen = L(1, {
     {
       id: "temperatur",
       make: (rng, level) => {
-        const start = rng.int(1, 9), drop = start + rng.int(1, 9);
-        const end = start - drop;
-        if (level === 1)
+        if (level === 2) {
+          // Asks for the change between two states on both sides of 0.
+          const deep = rng.int(2, 12), high = rng.int(2, 9), warmer = rng.pick([true, false]);
+          const change = deep + high;
           return task(
             level,
-            `Am Morgen zeigt das Thermometer ${start} °C. Bis zum Abend wird es ${drop} Grad kälter. Wie warm ist es dann?`,
             "",
-            [num("Temperatur:", end, "°C", 0, { slips: [{ value: -end, hint: "Das Ergebnis liegt unter null. Vergiss das Minuszeichen nicht." }] })],
-            `Rechne ${start} − ${drop}.`,
-            `Bis 0 °C ${start === 1 ? "ist es" : "sind es"} ${start} Grad. Dann ${drop - start === 1 ? "fehlt" : "fehlen"} noch ${drop - start} Grad.`,
-            `Es sind ${n0(end)} °C.`,
-            { start, drop },
+            warmer
+              ? `In der Nacht waren es −${deep} °C, am Mittag sind es ${high} °C. Um wie viel Grad ist es wärmer geworden?`
+              : `Am Mittag waren es ${high} °C, in der Nacht sind es −${deep} °C. Um wie viel Grad ist es kälter geworden?`,
+            [num("Unterschied:", change, "Grad", 0, { slips: [{ value: Math.abs(deep - high), hint: "Zwischen den beiden Temperaturen liegt die 0. Gehe erst bis zur 0 und dann weiter." }] })],
+            "Zeichne ein Thermometer mit beiden Temperaturen. Wie viele Grad sind es bis zur 0, und wie viele danach?",
+            `Von −${deep} °C bis 0 °C sind es ${deep} Grad, von 0 °C bis ${high} °C sind es ${high} Grad. ${deep} + ${high} = ${change}.`,
+            `Es ist um ${change} Grad ${warmer ? "wärmer" : "kälter"} geworden.`,
+            { deep, high },
           );
-        const rise = rng.int(3, 15);
+        }
+        const start = rng.int(1, 9), drop = start + rng.int(1, 9);
+        const end = start - drop;
         return task(
           level,
+          `Am Morgen zeigt das Thermometer ${start} °C. Bis zum Abend wird es ${drop} Grad kälter. Wie warm ist es dann?`,
           "",
-          `In der Nacht hat es ${n0(end)} °C. Bis zum Mittag steigt die Temperatur um ${rise} Grad, am Abend fällt sie wieder um ${drop} Grad. Welche Temperatur ist am Abend?`,
-          [num("Temperatur:", end + rise - drop, "°C", 0)],
-          "Rechne Schritt für Schritt auf der Zahlengeraden.",
-          `${n0(end)} + ${rise} = ${n0(end + rise)}, dann ${n0(end + rise)} − ${drop} = ${n0(end + rise - drop)}.`,
-          `Am Abend sind es ${n0(end + rise - drop)} °C.`,
-          { end, rise, drop },
+          [num("Temperatur:", end, "°C", 0, { slips: [{ value: -end, hint: "Das Ergebnis liegt unter null. Vergiss das Minuszeichen nicht." }] })],
+          `Rechne ${start} − ${drop}.`,
+          `Bis 0 °C ${start === 1 ? "ist es" : "sind es"} ${start} Grad. Dann ${drop - start === 1 ? "fehlt" : "fehlen"} noch ${drop - start} Grad.`,
+          `Es sind ${n0(end)} °C.`,
+          { start, drop },
         );
       },
     },
@@ -406,19 +411,30 @@ const addSub = L(4, {
     {
       id: "konto",
       make: (rng, level) => {
-        const sign = rng.sign();
-        // The bonus always starts in debt.
-        const start = (level === 1 ? sign : -1) * rng.int(20, 90);
-        const deposit = rng.int(10, 80);
-        const debit = rng.int(10, 120);
-        const value = level === 1 ? start + deposit : start + deposit - debit;
+        if (level === 2) {
+          // The bookings are told forwards, the child walks them back.
+          const deposit = rng.int(10, 60), debit = deposit + rng.int(10, 60), end = -rng.int(5, 70);
+          const between = end + debit, start = between - deposit;
+          return task(
+            level,
+            "",
+            `Auf ein Konto werden ${deposit} € eingezahlt, danach werden ${debit} € abgebucht. Jetzt steht es bei ${n0(end)} €. Wie hoch war der Kontostand am Anfang?`,
+            [num("Kontostand:", start, "€", 0, { slips: [{ value: end + deposit - debit, hint: "Du hast vom Ende aus weitergerechnet. Gehe zurück: Mache jede Buchung rückgängig." }, { value: between, hint: "So viel war es vor der Abbuchung. Mache auch noch die Einzahlung rückgängig." }] })],
+            "Beginne beim Ende und gehe rückwärts. Die letzte Buchung machst du zuerst rückgängig.",
+            `Vor der Abbuchung: ${n0(end)} + ${debit} = ${n0(between)}. Vor der Einzahlung: ${n0(between)} − ${deposit} = ${n0(start)}. Probe: ${n0(start)} + ${deposit} − ${debit} = ${n0(end)}.`,
+            `Am Anfang waren es ${n0(start)} €.`,
+            { deposit, debit, end },
+          );
+        }
+        const start = rng.sign() * rng.int(20, 90), deposit = rng.int(10, 80);
+        const value = start + deposit;
         return task(
           level,
           `Ein Konto steht bei ${n0(start)} €. Es werden ${deposit} € eingezahlt. Wie lautet der neue Kontostand?`,
-          `Ein Konto steht bei ${n0(start)} €. Es werden ${deposit} € eingezahlt und dann ${debit} € abgebucht. Wie lautet der neue Kontostand?`,
+          "",
           [num("Kontostand:", value, "€", 0)],
           "Einzahlung: plus. Abbuchung: minus.",
-          level === 1 ? `${n0(start)} + ${deposit} = ${n0(value)}.` : `${n0(start)} + ${deposit} = ${n0(start + deposit)}, dann ${n0(start + deposit)} − ${debit} = ${n0(value)}.`,
+          `${n0(start)} + ${deposit} = ${n0(value)}.`,
           `Der Kontostand ist ${n0(value)} €.`,
           { start, deposit },
         );
@@ -462,19 +478,39 @@ const multDiv = L(5, {
     {
       id: "produkt",
       make: (rng, level) => {
-        const a = rng.sign() * rng.int(2, level === 1 ? 12 : 25);
-        const b = rng.sign() * rng.int(2, level === 1 ? 12 : 25);
-        const d = level === 2 ? rng.sign() * rng.int(2, 5) : 1;
-        const value = a * b * d;
+        if (level === 2) {
+          // Two numbers from their product and sum; at least one is negative, the sum is not 0.
+          const one = rng.int(2, 9), two = rng.pick([2, 3, 4, 5, 6, 7, 8, 9].filter((n) => n !== one));
+          const [a, b] = rng.pick([[-one, two], [-one, -two]] as const);
+          const low = Math.min(a, b), high = Math.max(a, b), product = a * b, sum = a + b;
+          const pairs = Array.from({ length: Math.floor(Math.sqrt(one * two)) }, (_, i) => i + 1).filter((n) => (one * two) % n === 0).map((n) => `${n} · ${(one * two) / n}`);
+          const list = pairs.length === 1 ? pairs[0] : `${pairs.slice(0, -1).join(", ")} oder ${pairs.at(-1)}`;
+          const signs = "Addiere deine beiden Zahlen zur Probe. Stimmt auch das Vorzeichen der Summe?";
+          return task(
+            level,
+            "",
+            `Zwei ganze Zahlen haben das Produkt ${n0(product)} und die Summe ${n0(sum)}. Welche Zahlen sind es?`,
+            [
+              num("Kleinere Zahl:", low, "", 0, { slips: [{ value: -high, hint: signs }] }),
+              num("Größere Zahl:", high, "", 0, { slips: [{ value: -low, hint: signs }] }),
+            ],
+            "Was verrät dir das Vorzeichen des Produkts? Suche dann Zahlenpaare mit diesem Produkt und prüfe die Summe.",
+            `${product < 0 ? "Das Produkt ist negativ, also haben die Zahlen verschiedene Vorzeichen." : "Das Produkt ist positiv und die Summe negativ, also sind beide Zahlen negativ."} ${n0(Math.abs(product))} ist ${list}. Die Summe passt nur bei ${n0(low)} und ${n0(high)}: ${p0(low)} + ${p0(high)} = ${n0(sum)}.`,
+            `Die Zahlen sind ${n0(low)} und ${n0(high)}.`,
+            { product, sum },
+          );
+        }
+        const a = rng.sign() * rng.int(2, 12), b = rng.sign() * rng.int(2, 12);
+        const value = a * b;
         return task(
           level,
           `Multipliziere die beiden ganzen Zahlen: ${p0(a)} · ${p0(b)}.`,
-          `Berechne: ${p0(a)} · ${p0(b)} · ${p0(d)}. Überlege zuerst, welches Vorzeichen das Ergebnis hat.`,
+          "",
           [num("Ergebnis:", value, "", 0, { slips: [{ value: -value, hint: "Der Betrag stimmt. Prüfe die Vorzeichen: Gleiche ergeben Plus, verschiedene Minus." }] })],
           "Gleiche Vorzeichen: plus. Verschiedene Vorzeichen: minus.",
-          level === 1 ? `${Math.abs(a)} · ${Math.abs(b)} = ${Math.abs(value)}.` : `Beträge: ${Math.abs(a)} · ${Math.abs(b)} · ${Math.abs(d)} = ${n0(Math.abs(value))}. ${[a, b, d].filter((x) => x < 0).length === 1 ? "1 negativer Faktor" : `${[a, b, d].filter((x) => x < 0).length} negative Faktoren`}.`,
+          `${Math.abs(a)} · ${Math.abs(b)} = ${Math.abs(value)}.`,
           `Das Ergebnis ist ${n0(value)}.`,
-          { a, b, d },
+          { a, b },
         );
       },
     },
@@ -547,14 +583,30 @@ const verbindungen = L(6, {
       id: "gemischt",
       make: (rng, level) => {
         const a = rng.sign() * rng.int(2, 15), b = rng.sign() * rng.int(2, 9), d = rng.sign() * rng.int(2, 9);
-        const term = level === 1 ? 0 : rng.int(1, 2);
-        const t = intTermSteps(term, a, b, d);
-        const slip = term === 0 ? (a + b) * d : term === 1 ? a + b * d : (a - b) * d;
+        if (level === 2) {
+          // The factor is missing: undo the sum first, then the product.
+          const end = a + b * d;
+          return task(
+            level,
+            "",
+            `Welche Zahl gehört an die Stelle des Fragezeichens? ${keep(`${n0(a)} + ? · ${p0(d)} = ${n0(end)}`)}`,
+            [num("Fragezeichen:", b, "", 0, { slips: [
+              { value: b * d, hint: `So groß muss „? · ${p0(d)}“ sein. Welche Zahl gehört dann an die Stelle des Fragezeichens?` },
+              { value: -b, hint: "Der Betrag stimmt. Setze deine Zahl zur Probe ein und achte auf die Vorzeichen." },
+              ...(end % d === 0 ? [{ value: end / d - a, hint: "Du hast von links nach rechts gerechnet. Punkt geht vor Strich." }] : []),
+            ] })],
+            `Decke „? · ${p0(d)}“ mit der Hand ab. Was muss darunter stehen, damit die Rechnung stimmt?`,
+            `„? · ${p0(d)}“ muss ${n0(end)} − ${p0(a)} = ${n0(b * d)} sein. ${n0(b * d)} : ${p0(d)} = ${n0(b)}. Probe: ${n0(a)} + ${p0(b)} · ${p0(d)} = ${n0(a)} + ${p0(b * d)} = ${n0(end)}.`,
+            `Die Zahl ist ${n0(b)}.`,
+            { a, d, end },
+          );
+        }
+        const t = intTermSteps(0, a, b, d);
         return task(
           level,
           `Berechne in der richtigen Reihenfolge: ${t.text}.`,
-          `Berechne: ${t.text}. Erst die Reihenfolge klären, dann die Vorzeichen.`,
-          [num("Wert:", t.value, "", 0, { slips: [{ value: slip, hint: term === 1 ? "Die Klammer musst du zuerst ausrechnen." : "Punkt geht vor Strich." }] })],
+          "",
+          [num("Wert:", t.value, "", 0, { slips: [{ value: (a + b) * d, hint: "Punkt geht vor Strich." }] })],
           "Klammer, Punkt, Strich",
           `${t.text} = ${t.steps.join(" = ")}.`,
           `Der Wert ist ${n0(t.value)}.`,

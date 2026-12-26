@@ -1,8 +1,9 @@
 import { fmt, paren } from "../exercises/format";
-import { additiveEquation, fromRoman, roman, romanParts, roundTo, termSolve, termText, termValue, type TermNode } from "../models";
+import { additiveEquation, roman, romanParts, roundTo, termSolve, termText, termValue, type TermNode } from "../models";
 import { ADD_TERMS, bigNumber, numberName, regroupSteps, REGROUP_TERMS } from "../lab/data";
 import { numberField as num, choiceField as pick } from "./helpers";
 import {
+  keep,
   lab,
   range as r,
   choice as c,
@@ -169,17 +170,20 @@ const grosseZahlen = L1(2, {
             { mio, tsd },
           );
         }
-        const mrd = rng.int(1, 9), mio = rng.pick([99, 199, 299, 499, 799, 999]), tsd = rng.pick([5, 40, 60, 300, 750]);
-        const start = mrd * 1e9 + mio * 1e6 + tsd * 1e3;
-        const value = start + 1e6;
+        // The groups behind the first one need zeros in front.
+        const mrd = rng.int(1, 9), mio = rng.pick([3, 6, 9, 12, 45, 60, 80]), tsd = rng.pick([2, 7, 15, 40, 60, 108, 300, 750]);
+        const value = mrd * 1e9 + mio * 1e6 + tsd * 1e3;
+        const zeros = (text: string) => [...text].filter((digit) => digit === "0").length;
+        const count = zeros(String(value));
+        const group = (size: number) => String(size).padStart(3, "0");
         return task(
           level,
           "",
-          `Schreibe ${numberName(mrd, mio, tsd)} in Ziffern und addiere 1 Million. Welche Zahl erhältst du?`,
-          [num("Zahl:", value, "", 0, { slips: [{ value: start, hint: "Das ist die Zahl, mit der du anfängst. Addiere noch 1 Million." }, { value: start + 1e3, hint: "Du hast 1 Tausend addiert. Eine Million gehört in die Gruppe der Millionen." }] })],
-          "Schreibe jede Gruppe mit drei Ziffern. Dann wird die Gruppe der Millionen um 1 größer.",
-          `In Ziffern: ${n0(start)}. Die Millionen wachsen von ${mio} auf ${n0(mio + 1)}${mio === 999 ? ", das ist 1 Milliarde mehr" : ""}.`,
-          `Du erhältst ${n0(value)}.`,
+          `Du schreibst ${numberName(mrd, mio, tsd)} in Ziffern. Wie viele Nullen hat die Zahl?`,
+          [num("Nullen:", count, "", 0, { slips: [{ value: zeros(`${mrd}${mio}${tsd}000`), hint: "Jede Gruppe hinter der ersten hat drei Ziffern. Fülle sie vorne mit Nullen auf." }, { value: count - 3, hint: "Hinter den Tausendern kommt noch eine Gruppe: die Einer. Sie hat hier drei Nullen." }] })],
+          "Schreibe die Zahl auf, jede Gruppe hinter der ersten mit drei Ziffern. Dann zählst du die Nullen.",
+          `Milliarden: ${mrd}. Millionen: ${group(mio)}. Tausender: ${group(tsd)}. Einer: 000. In Ziffern: ${n0(value)}.`,
+          `Die Zahl hat ${count} Nullen.`,
           { mrd, mio, tsd },
         );
       },
@@ -349,7 +353,13 @@ const ROMAN_SLIPS: Array<[number, string, string]> = [
   [400, "CCCC", "DC"],
   [900, "DCCCC", "MC"],
 ];
-const YEARS = [1492, 1517, 1648, 1776, 1789, 1806, 1871, 1919];
+/** Numbers whose Roman signs give another number when two neighbours change places: LX and XL. */
+const ROMAN_SWAPS = [1, 10, 100].map((small) =>
+  Array.from({ length: 1900 }, (_, i) => i + 40).filter((n) => {
+    const [text, other] = [roman(n), roman(n - 2 * small)];
+    return text.length < 9 && [...text].some((sign, i) => text.slice(0, i) + (text[i + 1] ?? "") + sign + text.slice(i + 2) === other);
+  }),
+);
 /** "M = 1.000, CM = 900, XC = 90": the signs of a number with their values. */
 const romanWay = (n: number) => romanParts(n).map(([value, sign]) => `${sign} = ${n0(value)}`).join(", ");
 const roemisch = L1(4, {
@@ -406,17 +416,17 @@ const roemisch = L1(4, {
             { n },
           );
         }
-        const year = rng.pick(YEARS);
-        const text = roman(year);
+        const index = rng.int(0, 2), small = 10 ** index, n = rng.pick(ROMAN_SWAPS[index]);
+        const [text, other] = [roman(n), roman(n - 2 * small)], sign = roman(small);
         return task(
           level,
           "",
-          `An einem alten Gebäude steht die Jahreszahl ${text}. In welchem Jahr wurde es gebaut?`,
-          [num("Jahr:", fromRoman(text), "", 0)],
-          "Zerlege in Tausender, Hunderter, Zehner und Einer.",
-          `${romanWay(year)}.`,
-          `Es wurde im Jahr ${year} gebaut.`,
-          { year },
+          `An einem alten Haus steht ${text}. Ben schreibt die Zahl ab und vertauscht dabei zwei Zeichen: ${other}. Um wie viel ist seine Zahl kleiner?`,
+          [num("Unterschied:", 2 * small, "", 0, { slips: [{ value: small, hint: `Vorher wurde ${sign} addiert. Jetzt wird es abgezogen. Vergleiche beide Zahlen.` }] })],
+          "Übersetze beide Zahlen. Welches Zeichen steht jetzt vor einem größeren?",
+          `${text}: ${romanWay(n)}. Das ist ${n}. ${other}: ${romanWay(n - 2 * small)}. Das ist ${n - 2 * small}. ${n} − ${n - 2 * small} = ${2 * small}.`,
+          `Bens Zahl ist um ${2 * small} kleiner.`,
+          { n, small },
         );
       },
     },
@@ -714,16 +724,18 @@ const negativeZahlen = L1(7, {
             `Es hat ${n0(end)} °C.`,
             { start, drop },
           );
-        const rise = rng.int(3, 15);
+        // The day is told forwards, the child walks it back.
+        const morning = rng.int(-8, 6), one = rng.int(3, 11), two = one + rng.pick([-2, -1, 1, 2, 3]), up = rng.pick([true, false]);
+        const noon = morning + (up ? one : -one), evening = noon + (up ? -two : two);
         return task(
           level,
           "",
-          `In der Nacht hat es ${n0(end)} °C. Bis zum Mittag steigt die Temperatur um ${rise} Grad, am Abend fällt sie wieder um ${drop} Grad. Welche Temperatur hat es am Abend?`,
-          [num("Temperatur:", end + rise - drop, "°C", 0)],
-          "Rechne Schritt für Schritt und stelle es dir an der Zahlengeraden vor.",
-          `${n0(end)} + ${rise} = ${n0(end + rise)}, dann ${n0(end + rise)} − ${drop} = ${n0(end + rise - drop)}.`,
-          `Am Abend hat es ${n0(end + rise - drop)} °C.`,
-          { end, rise, drop },
+          `Am Abend zeigt das Thermometer ${n0(evening)} °C. Seit dem Morgen ist es erst um ${one} Grad ${up ? "wärmer" : "kälter"} und dann um ${two} Grad ${up ? "kälter" : "wärmer"} geworden. Welche Temperatur hatte es am Morgen?`,
+          [num("Temperatur:", morning, "°C", 0, { slips: [{ value: evening + (up ? one - two : two - one), hint: "Du hast vom Abend aus weitergerechnet. Gehe den Weg zurück: Aus wärmer wird kälter und umgekehrt." }] })],
+          "Beginne beim Abend und gehe rückwärts. Die letzte Änderung machst du zuerst rückgängig.",
+          `Mittags: ${n0(evening)} ${up ? "+" : "−"} ${two} = ${n0(noon)}. Morgens: ${n0(noon)} ${up ? "−" : "+"} ${one} = ${n0(morning)}. Probe: ${n0(morning)} ${up ? "+" : "−"} ${one} = ${n0(noon)} und ${n0(noon)} ${up ? "−" : "+"} ${two} = ${n0(evening)}.`,
+          `Am Morgen hatte es ${n0(morning)} °C.`,
+          { evening, one, two },
         );
       },
     },
@@ -1061,32 +1073,39 @@ const schriftlich = L2(10, {
     {
       id: "spalten",
       make: (rng, level) => {
-        const a = rng.int(2_000_000, 9_000_000) + rng.int(0, 999);
-        const b = rng.int(1_000_000, 1_900_000) + rng.int(0, 999);
-        if (level === 1) {
-          const plus = rng.int(0, 1) === 0;
-          const value = plus ? a + b : a - b;
+        if (level === 2) {
+          // The ones and the tens always carry, so both gaps need the column to their right.
+          const [d0, d1, d2, d3] = [rng.int(3, 9), rng.int(1, 9), rng.int(1, 9), rng.int(1, 4)];
+          const [b0, b1, b2, b3] = [rng.int(10 - d0, 9), rng.int(9 - d1, 9), rng.int(1, 9), rng.int(1, 4)];
+          const d = 1000 * d3 + 100 * d2 + 10 * d1 + d0, b = 1000 * b3 + 100 * b2 + 10 * b1 + b0, a = b + d;
+          const [a3, a2, a1, a0] = String(a);
           return task(
             level,
-            `Berechne schriftlich: ${n0(a)} ${plus ? "+" : "−"} ${n0(b)}.`,
             "",
-            [num("Ergebnis:", value, "", 0)],
-            "Stellengerecht untereinander schreiben, von rechts nach links rechnen.",
-            `Überschlag: rund ${n0(roundTo(a, 1_000_000))} ${plus ? "+" : "−"} ${n0(roundTo(b, 1_000_000))}.`,
-            `Das Ergebnis ist ${n0(value)}.`,
+            `Zwei Ziffern sind verwischt: ${keep(`${a3}.?${a1}${a0} − ${b3}.${b2}${b1}? = ${n0(d)}`)}. Welche Ziffern stehen dort?`,
+            [
+              num("Erstes Fragezeichen:", Number(a2), "", 0, { slips: [{ value: (Number(a2) + 9) % 10, hint: "Beim ersten Fragezeichen fehlt der Übertrag aus der Zehnerstelle." }] }),
+              num("Zweites Fragezeichen:", b0, "", 0, { slips: [{ value: d0 - Number(a0), hint: `In der Einerstelle ist ${a0} kleiner als ${d0}. Dort wurde ein Zehner in 10 Einer getauscht.` }] }),
+            ],
+            "Mache die Probe: Die zweite Zahl und das Ergebnis ergeben zusammen die erste. Rechne von rechts und achte auf den Übertrag.",
+            `Einer: ${b0} + ${d0} = ${b0 + d0}, Übertrag 1. Zehner: ${b1} + ${d1} + 1 = ${b1 + d1 + 1}, Übertrag 1. Hunderter: ${b2} + ${d2} + 1 = ${b2 + d2 + 1}.`,
+            `${n0(a)} − ${n0(b)} = ${n0(d)}`,
             { a, b },
           );
         }
-        const city = rng.int(1_100_000, 1_600_000), more = rng.int(100_000, 900_000);
+        const a = rng.int(2_000_000, 9_000_000) + rng.int(0, 999);
+        const b = rng.int(1_000_000, 1_900_000) + rng.int(0, 999);
+        const plus = rng.int(0, 1) === 0;
+        const value = plus ? a + b : a - b;
         return task(
           level,
+          `Berechne schriftlich: ${n0(a)} ${plus ? "+" : "−"} ${n0(b)}.`,
           "",
-          `In einem Jahr fahren ${n0(city + more)} Menschen mit einer Bahnlinie, im Folgejahr sind es ${n0(city)}. Um wie viele Fahrgäste ist die Zahl gesunken?`,
-          [num("Weniger:", more, "", 0)],
-          "Subtrahiere die kleinere von der größeren Zahl.",
-          `${n0(city + more)} − ${n0(city)} = ${n0(more)}.`,
-          `Die Zahl ist um ${n0(more)} gesunken.`,
-          { city, more },
+          [num("Ergebnis:", value, "", 0)],
+          "Stellengerecht untereinander schreiben, von rechts nach links rechnen.",
+          `Überschlag: rund ${n0(roundTo(a, 1_000_000))} ${plus ? "+" : "−"} ${n0(roundTo(b, 1_000_000))}.`,
+          `Das Ergebnis ist ${n0(value)}.`,
+          { a, b },
         );
       },
     },
@@ -1179,17 +1198,24 @@ const summen = L2(11, {
             { a, b },
           );
         }
-        const start = rng.int(10, 80), out = start + rng.int(10, 60), income = rng.int(5, 90);
-        const end = start - out + income;
+        // Five cards; the two smallest and the two largest numbers count, not the largest amounts.
+        const sizes = rng.shuffle(Array.from({ length: 24 }, (_, i) => i + 2)).slice(0, 5), minus = rng.int(2, 3);
+        const cards = rng.shuffle(sizes.map((size, i) => (i < minus ? -size : size)));
+        const order = [...cards].sort((a, b) => a - b);
+        const low = order[0] + order[1], high = order[4] + order[3];
+        const [near, next, , far, last] = [...cards].sort((a, b) => Math.abs(a) - Math.abs(b));
         return task(
           level,
           "",
-          `Auf Bens Konto sind ${start} €. Er bezahlt ein Ticket für ${out} € und bekommt danach ${income} € Taschengeld. Wie hoch ist der Kontostand jetzt?`,
-          [num("Kontostand:", end, "€", 0)],
-          "Rechne die beiden Buchungen nacheinander.",
-          `${start} − ${out} = ${n0(start - out)}, dann ${p0(start - out)} + ${income} = ${n0(end)}.`,
-          `Der Kontostand ist ${n0(end)} €.`,
-          { start, out, income },
+          `Auf fünf Karten stehen die Zahlen ${cards.slice(0, 4).map(n0).join(", ")} und ${n0(cards[4])}. Du nimmst zwei Karten und addierst ihre Zahlen. Wie groß ist die kleinste Summe, die du bekommen kannst, und wie groß ist die größte?`,
+          [
+            num("Kleinste Summe:", low, "", 0, { slips: [{ value: near + next, hint: "Je weiter links eine Zahl auf der Zahlengeraden steht, desto kleiner ist sie. Suche die beiden Zahlen ganz links." }, { value: -low, hint: "Beide Zahlen sind negativ. Dann ist auch die Summe negativ." }] }),
+            num("Größte Summe:", high, "", 0, { slips: [{ value: far + last, hint: "Eine negative Zahl macht die Summe kleiner. Suche die beiden Zahlen, die auf der Zahlengeraden ganz rechts stehen." }] }),
+          ],
+          "Ordne die fünf Zahlen zuerst auf der Zahlengeraden. Welche beiden stehen ganz links, welche ganz rechts?",
+          `Geordnet: ${order.map(n0).join(" &lt; ")}. Kleinste Summe: ${p0(order[0])} + ${p0(order[1])} = ${n0(low)}. Größte Summe: ${p0(order[4])} + ${p0(order[3])} = ${n0(high)}.`,
+          `Die kleinste Summe ist ${n0(low)}, die größte ist ${n0(high)}.`,
+          { low, high },
         );
       },
     },

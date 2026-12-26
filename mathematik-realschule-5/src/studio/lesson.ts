@@ -568,8 +568,12 @@ class LessonApp {
 	/** The quick check, tasks 1 to 3 and, set apart, the bonus tasks 4 and 5. */
 	private row(): string {
 		const { lesson, progress } = this;
+		// Whoever solved the whole former level 2 sees tasks 1 to 3 as done too.
+		const finished = tasksSolved(progress, lesson);
 		const dot = (page: number): string => {
-			const done = pageSolved(progress, lesson, page);
+			const done =
+				pageSolved(progress, lesson, page) ||
+				(finished && !isBonus(lesson, page));
 			const name = page
 				? `${isBonus(lesson, page) ? "Bonus, " : ""}Aufgabe ${page}`
 				: "Schnellcheck";

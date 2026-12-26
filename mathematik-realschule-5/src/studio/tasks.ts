@@ -7,7 +7,7 @@ import { createRng, seedFrom } from "../exercises/rng";
 import type { AnswerField, ExerciseTask, Lesson } from "../model/types";
 import { replay } from "../motion";
 import { esc } from "../practice";
-import { narrow, praise, rich, units } from "./rich";
+import { narrow, praise, rich, taskHtml } from "./rich";
 import { BONUS_TASKS, isBonus, placeOf } from "./stars";
 import type { StudioLesson } from "./types";
 
@@ -83,7 +83,7 @@ function fieldHtml(field: AnswerField, index: number, open: Open): string {
 	return `<label class="number-field" data-field-box="${index}"><span>${field.label}</span><span class="entry"><input type="text" inputmode="decimal" autocomplete="off" data-field="${index}" value="${esc(open.inputs[index])}" ${locked}>${field.unit ? `<span>${esc(field.unit)}</span>` : ""}</span></label>`;
 }
 const wayHtml = (task: ExerciseTask): string =>
-	`<div class="worked"><h3>Rechenweg</h3><ol>${task.steps.map((step) => `<li>${units(step)}</li>`).join("")}</ol></div>`;
+	`<div class="worked"><h3>Rechenweg</h3><ol>${task.steps.map((step) => `<li>${taskHtml(step)}</li>`).join("")}</ol></div>`;
 
 export function drawPractice(host: PracticeHost): void {
 	const { body, lesson, page, say } = host;
@@ -119,9 +119,9 @@ export function drawPractice(host: PracticeHost): void {
 			.querySelector<HTMLElement>("[data-field], [data-answer], [data-choice]")
 			?.focus({ preventScroll: true });
 	};
-	body.innerHTML = `<h2 class="question">${units(task.prompt)}</h2>${task.given.length ? `<ul>${task.given.map((line) => `<li>${units(line)}</li>`).join("")}</ul>` : ""}${
+	body.innerHTML = `<h2 class="question">${taskHtml(task.prompt)}</h2>${task.given.length ? `<ul>${task.given.map((line) => `<li>${taskHtml(line)}</li>`).join("")}</ul>` : ""}${
 		!isBonus(lesson, page) && task.formulaHint
-			? `<p class="tip"><b>Tipp</b> ${units(task.formulaHint)}</p>`
+			? `<p class="tip"><b>Tipp</b> ${taskHtml(task.formulaHint)}</p>`
 			: ""
 	}<form class="task-form" id="task-form" novalidate>${quick ? `<p class="ask">${quick.label}</p>${answers(quick.options)}` : task.fields.map((field, i) => fieldHtml(field, i, open)).join("")}<div class="task-buttons">${
 		open.state === "open"
@@ -150,7 +150,7 @@ export function drawPractice(host: PracticeHost): void {
 		}
 		if (result.status !== "correct") {
 			say(
-				esc(wrongAnswerHint(task, result)),
+				taskHtml(esc(wrongAnswerHint(task, result))),
 				result.status === "invalid" ? "plain" : "hint",
 			);
 			if (result.status === "wrong") replay(pressed, "shake");
@@ -158,7 +158,7 @@ export function drawPractice(host: PracticeHost): void {
 		}
 		open.state = "solved";
 		drawPractice(host);
-		say(`Richtig! ${units(task.steps[0])}`, "good");
+		say(`Richtig! ${taskHtml(task.steps[0])}`, "good");
 		host.solved();
 	};
 	for (const button of buttonsIn(body))
