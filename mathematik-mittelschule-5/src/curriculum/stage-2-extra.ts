@@ -52,58 +52,112 @@ export const aenderungen = makeLesson(2, 3, null, {
         b: 7,
         op: 1,
       }),
-      goal(
-        "probe",
-        "Mach die Probe: Starte bei −5 und gehe 7 nach rechts.",
-        { a: -5, b: 7, op: 0 },
-      ),
+      goal("probe", "Mach die Probe: Starte bei −5 und gehe 7 nach rechts.", {
+        a: -5,
+        b: 7,
+        op: 0,
+      }),
     ],
   ),
   exercises: [
     {
       id: "temperatur",
       make: (rng, level) => {
+        if (level === 2) {
+          // The day is told forwards, the child walks it back.
+          const morning = rng.int(-8, 6),
+            one = rng.int(3, 11),
+            two = one + rng.pick([-2, -1, 1, 2, 3]),
+            up = rng.pick([true, false]);
+          const noon = morning + (up ? one : -one),
+            evening = noon + (up ? -two : two);
+          const t = (value: number) => fmt(value, 0);
+          return task(
+            level,
+            "",
+            `Am Abend zeigt das Thermometer ${t(evening)} °C. Seit dem Morgen ist es erst um ${one} Grad ${up ? "wärmer" : "kälter"} und dann um ${two} Grad ${up ? "kälter" : "wärmer"} geworden. Welche Temperatur war am Morgen?`,
+            [
+              num("Temperatur:", morning, "°C", 0, {
+                slips: [
+                  {
+                    value: evening + (up ? one - two : two - one),
+                    hint: "Du hast vom Abend aus weitergerechnet. Gehe den Weg zurück: Aus wärmer wird kälter und umgekehrt.",
+                  },
+                ],
+              }),
+            ],
+            "Beginne beim Abend und gehe rückwärts. Die letzte Änderung machst du zuerst rückgängig.",
+            `Mittags: ${t(evening)} ${up ? "+" : "−"} ${two} = ${t(noon)}. Morgens: ${t(noon)} ${up ? "−" : "+"} ${one} = ${t(morning)}. Probe: ${t(morning)} ${up ? "+" : "−"} ${one} = ${t(noon)} und ${t(noon)} ${up ? "−" : "+"} ${two} = ${t(evening)}.`,
+            `Am Morgen waren es ${t(morning)} °C.`,
+            { evening, one, two, up: Number(up) },
+          );
+        }
         const start = rng.int(-12, 8),
           b = rng.int(2, 12),
           up = rng.pick([true, false]),
-          second = rng.int(2, 6),
-          first = start + (up ? b : -b),
-          answer = first - (level === 2 ? second : 0);
+          answer = start + (up ? b : -b);
         return task(
           level,
           `Das Thermometer zeigt ${fmt(start, 0)} °C. Es wird ${b} Grad ${up ? "wärmer" : "kälter"}. Welche Temperatur zeigt es danach?`,
-          `Morgens sind es ${fmt(start, 0)} °C. Mittags ist es ${b} Grad ${up ? "wärmer" : "kälter"}, abends noch einmal ${second} Grad kälter. Wie warm ist es abends?`,
+          "",
           [num("Temperatur:", answer, "°C", 0)],
           "Trage den Start ein. Wärmer: rechts. Kälter: links.",
-          `${fmt(start, 0)} ${up ? "+" : "−"} ${b} = ${fmt(first, 0)}.${level === 2 ? ` Dann ${fmt(first, 0)} − ${second}.` : ""}`,
+          `${fmt(start, 0)} ${up ? "+" : "−"} ${b} = ${fmt(answer, 0)}.`,
           `Es sind ${fmt(answer, 0)} °C.`,
-          {
-            start,
-            amount: b,
-            up: Number(up),
-            second: level === 2 ? second : 0,
-          },
+          { start, amount: b, up: Number(up), second: 0 },
         );
       },
     },
     {
       id: "hoehe",
       make: (rng, level) => {
-        // A diver stays in the water; the lift may come out above the ground.
-        const start = -rng.int(level === 1 ? 6 : 2, 20),
-          rise = level === 1 ? rng.int(3, -start - 1) : rng.int(3, 25),
+        if (level === 2) {
+          // The change is not given: it runs from below the ground to above it.
+          const speed = rng.int(2, 4),
+            seconds = rng.int(5, 12),
+            way = speed * seconds,
+            top = rng.int(2, Math.min(9, way - 3)),
+            deep = way - top;
+          return task(
+            level,
+            "",
+            `Der Erdboden liegt bei 0 m. Ein Förderkorb steht im Schacht auf −${deep} m Höhe und fährt hinauf bis auf ${top} m Höhe. In jeder Sekunde schafft er ${speed} m. Wie viele Sekunden dauert die Fahrt?`,
+            [
+              num("Fahrzeit:", seconds, "s", 0, {
+                slips: [
+                  {
+                    value: way,
+                    hint: "So viele Meter fährt er. Wie viele Sekunden braucht er dafür?",
+                  },
+                  {
+                    value: Math.abs(deep - top) / speed,
+                    hint: "Der Weg geht über die 0 hinaus. Die Meter unter und über dem Erdboden werden addiert.",
+                  },
+                  {
+                    value: deep / speed,
+                    hint: "Damit ist er erst am Erdboden. Er fährt noch weiter hinauf.",
+                  },
+                ],
+              }),
+            ],
+            "Wie viele Meter sind es bis zur 0, und wie viele kommen danach noch dazu?",
+            `Bis zum Erdboden sind es ${deep} m, dann noch ${top} m: zusammen ${way} m. ${way} : ${speed} = ${seconds}.`,
+            `Die Fahrt dauert ${seconds} s.`,
+            { deep, top, speed },
+          );
+        }
+        // A diver stays in the water.
+        const start = -rng.int(6, 20),
+          rise = rng.int(3, -start - 1),
           top = start + rise;
         return task(
           level,
           `Ein Taucher befindet sich ${-start} m unter dem Meeresspiegel und steigt ${rise} m auf. Auf welcher Höhe ist er danach?`,
-          `Ein Förderkorb startet bei ${fmt(start, 0)} m und fährt ${rise} m nach oben. Danach fährt er zum Start zurück. Gib die obere Höhe und die Strecke der Rückfahrt an.`,
-          [
-            num("Höhe:", top, "m", 0),
-            ...(level === 2 ? [num("Rückfahrt:", rise, "m", 0)] : []),
-          ],
+          "",
+          [num("Höhe:", top, "m", 0)],
           "Der Meeresspiegel ist 0. Unter Wasser ist die Höhe negativ.",
-          `${fmt(start, 0)} + ${rise} = ${fmt(top, 0)}.${level === 2 ? " Die Rückfahrt ist genauso lang wie die Hinfahrt." : ""}`,
-          `Höhe ${fmt(top, 0)} m${level === 2 ? `; Rückfahrt ${rise} m` : ""}.`,
+          `${fmt(start, 0)} + ${rise} = ${fmt(top, 0)}.`,
+          `Höhe ${fmt(top, 0)} m.`,
           { start, rise },
         );
       },

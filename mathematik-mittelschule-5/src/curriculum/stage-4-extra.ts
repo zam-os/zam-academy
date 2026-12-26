@@ -8,7 +8,7 @@ import {
   task,
 } from "./builders";
 import { goal } from "./extra-helpers";
-import { numberField as num } from "./helpers";
+import { choiceField as pick, numberField as num } from "./helpers";
 
 const units = ["mm²", "cm²", "dm²", "m²"];
 export const einheiten = makeLesson(4, 4, null, {
@@ -56,51 +56,129 @@ export const einheiten = makeLesson(4, 4, null, {
     {
       id: "nachbar",
       make: (rng, level) => {
+        if (level === 2) {
+          const [big, small, whole, piece, name] = rng.pick([
+              [
+                "m²",
+                "dm²",
+                "Ein Stoff ist",
+                "Tücher geschnitten, jedes",
+                "Tücher",
+              ],
+              [
+                "dm²",
+                "cm²",
+                "Ein Stück Karton ist",
+                "Karten geschnitten, jede",
+                "Karten",
+              ],
+              [
+                "cm²",
+                "mm²",
+                "Ein Stück Folie ist",
+                "Plättchen geschnitten, jedes",
+                "Plättchen",
+              ],
+            ] as const),
+            amount = rng.int(2, 9),
+            each = rng.pick([4, 5, 10, 20, 25]),
+            all = amount * 100;
+          return task(
+            level,
+            "",
+            `${whole} ${amount} ${big} groß. Daraus werden ohne Rest ${piece} ${each} ${small} groß. Wie viele ${name} sind das?`,
+            [
+              num(`${name}:`, all / each, "", 0, {
+                slips: [
+                  {
+                    value: (amount * 10) / each,
+                    hint: "Bei Flächen hat jede Stufe den Faktor 100, nicht 10.",
+                  },
+                  {
+                    value: all,
+                    hint: `So viele ${small} sind es zusammen. Teile noch durch die Größe von einem Stück.`,
+                  },
+                ],
+              }),
+            ],
+            `Rechne zuerst die ganze Fläche in ${small} um. Wie oft passt dann ein Stück hinein?`,
+            `${amount} ${big} = ${all} ${small}. ${all} : ${each} = ${all / each}.`,
+            `Es sind ${all / each} ${name}.`,
+            { amount, each },
+          );
+        }
         const k = rng.int(0, 2),
-          amount = rng.int(2, 45),
-          remainder = rng.int(1, 99);
+          amount = rng.int(2, 45);
         return task(
           level,
           `Rechne ${amount} ${units[k + 1]} in die kleine Nachbareinheit ${units[k]} um.`,
-          `Eine Fläche misst ${amount} ${units[k + 1]} und ${remainder} ${units[k]}. Wie groß ist die gesamte Fläche in ${units[k]}?`,
+          "",
           [
-            num(
-              "Fläche:",
-              amount * 100 + (level === 2 ? remainder : 0),
-              units[k],
-              0,
-              {
-                slips: [
-                  {
-                    value: amount * 10 + (level === 2 ? remainder : 0),
-                    hint: "Bei Flächen hat jede Stufe den Faktor 100, nicht 10.",
-                  },
-                ],
-              },
-            ),
+            num("Fläche:", amount * 100, units[k], 0, {
+              slips: [
+                {
+                  value: amount * 10,
+                  hint: "Bei Flächen hat jede Stufe den Faktor 100, nicht 10.",
+                },
+              ],
+            }),
           ],
           "Je Stufe zur kleineren Einheit mal 100.",
-          `${amount} · 100 = ${fmt(amount * 100, 0)}.${level === 2 ? ` Dazu ${remainder}.` : ""}`,
-          `${fmt(amount * 100 + (level === 2 ? remainder : 0), 0)} ${units[k]}.`,
-          { amount, remainder, k },
+          `${amount} · 100 = ${fmt(amount * 100, 0)}.`,
+          `${fmt(amount * 100, 0)} ${units[k]}.`,
+          { amount, k },
         );
       },
     },
     {
       id: "grosse-einheit",
       make: (rng, level) => {
+        if (level === 2) {
+          // Three units side by side; the biggest number is not the biggest area.
+          const k = rng.int(0, 1),
+            [small, middle, big] = units.slice(k, k + 3),
+            whole = rng.int(2, 8);
+          const [one, two] = rng.shuffle([-40, -30, -20, -10, 10, 20, 30, 40]);
+          const sizes = [whole * 100, whole * 100 + one, whole * 100 + two];
+          const names = [
+            `${whole} ${big}`,
+            `${fmt(sizes[1], 0)} ${middle}`,
+            `${fmt(sizes[2] * 100, 0)} ${small}`,
+          ];
+          const most = Math.max(...sizes),
+            least = Math.min(...sizes);
+          return task(
+            level,
+            "",
+            `Drei ${k ? "Platten" : "Karten"} sind ${names[0]}, ${names[1]} und ${names[2]} groß. Welche ist am größten? Und um wie viele ${middle} ist sie größer als die kleinste?`,
+            [
+              pick("Am größten ist die mit", names, sizes.indexOf(most)),
+              num("Unterschied:", most - least, middle, 0, {
+                slips: [
+                  {
+                    value: most,
+                    hint: "So groß ist die größte. Ziehe noch die kleinste davon ab.",
+                  },
+                ],
+              }),
+            ],
+            `Rechne alle drei Flächen in ${middle} um. Jede Stufe hat den Faktor 100.`,
+            `${names[0]} = ${fmt(sizes[0], 0)} ${middle} und ${names[2]} = ${fmt(sizes[2], 0)} ${middle}. ${fmt(most, 0)} − ${fmt(least, 0)} = ${most - least}.`,
+            `Am größten ist die mit ${names[sizes.indexOf(most)]}, der Unterschied ist ${most - least} ${middle}.`,
+            { most, least },
+          );
+        }
         const k = rng.int(0, 2),
-          amount = rng.int(2, 40),
-          other = rng.int(2, 15);
+          amount = rng.int(2, 40);
         return task(
           level,
           `Eine Fläche ist ${fmt(amount * 100, 0)} ${units[k]} groß. Gib ihren Inhalt in der großen Nachbareinheit ${units[k + 1]} an.`,
-          `Zwei Platten haben Flächeninhalte von ${fmt(amount * 100, 0)} ${units[k]} und ${other} ${units[k + 1]}. Wie groß ist die Gesamtfläche in ${units[k + 1]}?`,
-          [num("Fläche:", amount + (level === 2 ? other : 0), units[k + 1], 0)],
+          "",
+          [num("Fläche:", amount, units[k + 1], 0)],
           "Je Stufe zur größeren Einheit durch 100.",
-          `${fmt(amount * 100, 0)} : 100 = ${amount}.${level === 2 ? ` Dann ${amount} + ${other}.` : ""}`,
-          `${amount + (level === 2 ? other : 0)} ${units[k + 1]}.`,
-          { amount, other, k },
+          `${fmt(amount * 100, 0)} : 100 = ${amount}.`,
+          `${amount} ${units[k + 1]}.`,
+          { amount, k },
         );
       },
     },

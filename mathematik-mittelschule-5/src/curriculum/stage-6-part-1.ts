@@ -2,6 +2,7 @@ import { fmt } from "../exercises/format";
 import { CHART_KEYS, CHART_NAMES, seemingRatio } from "../lab/data";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -91,87 +92,113 @@ const diagramme = L(1, {
     {
       id: "strichliste-lesen",
       make: (rng, level) => {
-        const a = rng.int(6, 19);
-        const drawn = rng.int(6, 19);
-        const b = drawn === a ? drawn + 1 : drawn;
-        const bundles = Math.floor(a / 5),
-          rest = a % 5;
-        if (level === 1)
+        const strokes = (count: number): string => {
+          const bundles = Math.floor(count / 5),
+            rest = count % 5;
+          return `${bundles} ${bundles === 1 ? "volles Bündel" : "volle Bündel"}${rest ? ` und ${rest} ${rest === 1 ? "Strich" : "Striche"}` : ""}`;
+        };
+        if (level === 2) {
+          const dogs = rng.int(6, 19),
+            cats = rng.int(6, 19),
+            fish = rng.int(3, 9);
+          const all = dogs + cats + fish;
           return task(
             level,
-            `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelnen Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
             "",
-            [num("Stimmen:", a, "", 0)],
-            "Ein Bündel sind 5 Striche.",
-            `${bundles} · 5 + ${rest} = ${a}.`,
-            `${a} Stimmen`,
-            { a },
+            `Jedes der ${all} Kinder einer Umfrage nennt ein Lieblingstier. Die Strichliste zeigt beim Hund ${strokes(dogs)}, bei der Katze ${strokes(cats)}. Alle anderen Kinder nennen den Hasen. Wie viele sind das?`,
+            [
+              num("Hase:", fish, "", 0, {
+                slips: [
+                  {
+                    value: dogs + cats,
+                    hint: "So viele Kinder nennen Hund oder Katze. Gefragt sind die anderen.",
+                  },
+                ],
+              }),
+            ],
+            "Lies zuerst beide Strichlisten: Ein volles Bündel sind 5 Striche. Dann rechnest du mit allen Kindern.",
+            `Hund: ${dogs}, Katze: ${cats}. ${dogs} + ${cats} = ${dogs + cats}. ${all} − ${dogs + cats} = ${fish}.`,
+            `${fish} Kinder nennen den Hasen.`,
+            { dogs, cats, all },
           );
-        const big = Math.max(a, b),
-          small = Math.min(a, b);
-        const first = a >= b ? "Hund" : "Katze";
+        }
+        const a = rng.int(6, 19);
+        const bundles = Math.floor(a / 5),
+          rest = a % 5;
         return task(
           level,
+          `Eine Strichliste zeigt ${bundles} ${bundles === 1 ? "volles Fünferbündel" : "volle Fünferbündel"} und ${rest === 0 ? "keine einzelnen Striche" : `${rest} ${rest === 1 ? "einzelnen Strich" : "einzelne Striche"}`}. Wie viele Stimmen sind das?`,
           "",
-          `In einer Umfrage stimmten ${a} Kinder für den Hund und ${b} für die Katze. Übertrage das in Gedanken in zwei Säulen. Wie viele Kinder wurden gefragt, und um wie viele Stimmen ist die höhere Säule größer?`,
-          [
-            num("Befragte:", a + b, "", 0),
-            num("Unterschied:", big - small, "", 0),
-          ],
-          `Die höhere Säule gehört zu: ${first}.`,
-          `${a} + ${b} = ${a + b}. ${big} − ${small} = ${big - small}.`,
-          `${a + b} Befragte, Unterschied ${big - small}`,
-          { a, b },
+          [num("Stimmen:", a, "", 0)],
+          "Ein Bündel sind 5 Striche.",
+          `${bundles} · 5 + ${rest} = ${a}.`,
+          `${a} Stimmen`,
+          { a },
         );
       },
     },
     {
       id: "saeule-einteilung",
       make: (rng, level) => {
-        const step = rng.pick([2, 5, 10]);
-        const lines = rng.int(2, 9);
-        const value = step * lines;
-        if (level === 1)
+        if (level === 2) {
+          // Too fine a scale leaves the sheet, too coarse a one misses the smallest value.
+          const [each, fine, coarse] = rng.pick([
+            [10, 5, 20],
+            [20, 10, 50],
+            [50, 10, 100],
+            [100, 50, 200],
+          ] as const);
+          const lines = rng.int(6, 10),
+            top = lines * each,
+            low = rng.pick([1, 3]) * each;
+          const data = rng.shuffle([top, rng.int(4, 5) * each, low]);
+          const per = (value: number) => `${value} Kinder`;
           return task(
             level,
-            `In einem Säulendiagramm bedeutet ein Teilstrich ${step} Kinder. Eine Säule reicht bis zum ${lines}. Strich. Wie viele Kinder sind das?`,
             "",
+            `Auf deinem Blatt ist Platz für 10 Teilstriche. Du zeichnest Säulen für ${n0(data[0])}, ${n0(data[1])} und ${n0(data[2])} Kinder. Jede Säule soll genau an einem Strich enden. Wie viele Kinder bedeutet ein Strich, und wie viele Striche hoch wird die höchste Säule?`,
             [
-              num("Kinder:", value, "", 0, {
+              pick(
+                "Ein Strich bedeutet",
+                [per(each), per(fine), per(coarse)],
+                0,
+              ),
+              num("Höchste Säule:", lines, "Striche", 0, {
                 slips: [
                   {
-                    value: lines,
-                    hint: `Das ist die Anzahl der Striche. Ein Strich bedeutet ${step} Kinder.`,
+                    value: top / fine,
+                    hint: `So hoch wäre sie mit ${fine} Kindern pro Strich. Auf dem Blatt ist nur Platz für 10 Striche.`,
                   },
                 ],
               }),
             ],
-            "Striche · Wert eines Strichs",
-            `${lines} · ${step} = ${value}.`,
-            `${value} Kinder`,
-            { step, lines },
+            "Probiere jede Einteilung aus: Passt die größte Zahl auf 10 Striche? Endet auch die kleinste Säule genau an einem Strich?",
+            `Mit ${each} Kindern pro Strich: ${n0(top)} : ${each} = ${lines} Striche. Mit ${fine} pro Strich wären es ${top / fine}, das passt nicht auf das Blatt. Mit ${coarse} pro Strich endet die Säule für ${n0(low)} zwischen zwei Strichen.`,
+            `Ein Strich bedeutet ${per(each)}, die höchste Säule ist ${lines} Striche hoch.`,
+            { each, top },
           );
-        const fitting = rng.pick([5, 10, 20, 50]);
-        const top = fitting * rng.int(8, 10);
-        const data = rng.shuffle([
-          rng.int(2, 3) * fitting,
-          rng.int(4, 6) * fitting,
-          top,
-        ]);
-        const options = [
-          `${fitting} pro Strich`,
-          "1 pro Strich",
-          `${n0(fitting * 50)} pro Strich`,
-        ];
+        }
+        const step = rng.pick([2, 5, 10]);
+        const lines = rng.int(2, 9);
+        const value = step * lines;
         return task(
           level,
+          `In einem Säulendiagramm bedeutet ein Teilstrich ${step} Kinder. Eine Säule reicht bis zum ${lines}. Strich. Wie viele Kinder sind das?`,
           "",
-          `Du sollst ${data.join(", ")} als Säulen auf ein Blatt zeichnen, mit etwa 10 Teilstrichen. Welche Einteilung passt?`,
-          [pick("Einteilung:", options, 0)],
-          "Der größte Wert muss noch auf das Blatt passen.",
-          `Bei ${fitting} pro Strich passt ${top} auf ${top / fitting} Striche. Mit 1 pro Strich wären es viel zu viele, mit ${n0(fitting * 50)} pro Strich wären alle Säulen winzig.`,
-          `${fitting} pro Strich`,
-          { top },
+          [
+            num("Kinder:", value, "", 0, {
+              slips: [
+                {
+                  value: lines,
+                  hint: `Das ist die Anzahl der Striche. Ein Strich bedeutet ${step} Kinder.`,
+                },
+              ],
+            }),
+          ],
+          "Striche · Wert eines Strichs",
+          `${lines} · ${step} = ${value}.`,
+          `${value} Kinder`,
+          { step, lines },
         );
       },
     },
@@ -252,7 +279,7 @@ const verzerrungen = L(2, {
         return task(
           level,
           `Die Achse beginnt bei ${start}. Säule A zeigt ${a}, Säule B zeigt ${b}. Wie hoch ist Säule A im Bild, und wie hoch ist Säule B, gemessen ab dem Achsenbeginn?`,
-          `Eine Werbung zeigt Säulen für ${a} und ${b} Punkte auf einer Achse ab ${start}. Die Säule von A wirkt doppelt so hoch. Ist A wirklich doppelt so gut wie B?`,
+          `Eine Werbung zeigt Säulen für ${a} und ${b} Punkte auf einer Achse ab ${start}. Die Säule von A wirkt doppelt so hoch. Hat A wirklich doppelt so viele Punkte wie B?`,
           level === 1
             ? [
                 num("Höhe A:", a - start, "", 0),
@@ -260,7 +287,7 @@ const verzerrungen = L(2, {
               ]
             : [
                 pick(
-                  "Wirklich doppelt so gut?",
+                  "Doppelt so viele Punkte?",
                   ["nein", "ja"],
                   honest ? 1 : 0,
                 ),
@@ -280,6 +307,32 @@ const verzerrungen = L(2, {
     {
       id: "fehler-finden",
       make: (rng, level) => {
+        if (level === 2) {
+          const start = rng.pick([40, 50, 60, 80, 100, 200]),
+            step = rng.pick([5, 10, 20]),
+            times = rng.int(2, 5);
+          const a = start + step,
+            b = start + times * step;
+          return task(
+            level,
+            "",
+            `Die Achse eines Säulendiagramms beginnt erst bei ${start}. Säule A zeigt ${a}, Säule B zeigt ${b}. Im Bild sieht Säule B ${keep("…-mal")} so hoch aus wie Säule A. Welche Zahl gehört in die Lücke?`,
+            [
+              num("Zahl in der Lücke:", times, "", 0, {
+                slips: [
+                  {
+                    value: times - 1,
+                    hint: `Miss beide Säulen erst ab der ${start} und teile dann die Höhen.`,
+                  },
+                ],
+              }),
+            ],
+            `Im Bild fehlt der Teil unter ${start}. Wie hoch ist dann jede Säule?`,
+            `Säule A: ${a} − ${start} = ${step}. Säule B: ${b} − ${start} = ${times * step}. ${times * step} : ${step} = ${times}. Die Zahlen ${a} und ${b} liegen viel näher beieinander, als es aussieht.`,
+            `Säule B sieht ${times}-mal so hoch aus.`,
+            { start, a, b },
+          );
+        }
         const items = [
           [
             "Die Achse beginnt bei 80 statt bei 0.",
@@ -296,24 +349,15 @@ const verzerrungen = L(2, {
         ] as const;
         const [text, effect] = rng.pick(items);
         const others = items.map(([, e]) => e).filter((e) => e !== effect);
-        const low = rng.int(40, 60),
-          high = low + rng.int(2, 9) * 2;
         return task(
           level,
           `Prüfe das Diagramm: ${text} Was ist das Problem?`,
-          `Ein Diagramm zeigt ${low} und ${high}. Um korrekt zu sein, zeichnest du es neu. Bei welcher Zahl beginnt die Achse, und wie groß ist der Unterschied?`,
-          level === 1
-            ? [pick("Problem:", [effect, ...others], 0)]
-            : [
-                num("Achsenbeginn:", 0, "", 0),
-                num("Unterschied:", high - low, "", 0),
-              ],
+          "",
+          [pick("Problem:", [effect, ...others], 0)],
           "Prüfe Achse, Einteilung und Breite.",
-          level === 1
-            ? text
-            : `Eine ehrliche Säule beginnt bei 0. ${high} − ${low} = ${high - low}.`,
-          level === 1 ? effect : `Achse ab 0, Unterschied ${high - low}`,
-          { low, high },
+          text,
+          effect,
+          {},
         );
       },
     },

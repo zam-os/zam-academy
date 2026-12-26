@@ -4,21 +4,27 @@ import { esc } from "../practice";
 
 const NBSP = "\u00a0";
 /** A number and its unit stay on one line, and so do the parts of 3 · 4. */
-const units = (text: string): string =>
+export const units = (text: string): string =>
 	text
 		.replace(
-			/(\d|[¼½¾]) (%|°C|kg|g|mg|t|ml|l|km|cm²|cm|mm²|mm|dm²|dm|m²|m|min|h|s|d|ct|€|Uhr)(?![\wäöüß])/g,
+			/(\d|[¼½¾]) (%|°C|kg|g|mg|t|ml|hl|l|km|ha|a|cm²|cm|mm²|mm|dm²|dm|m²|m|min|h|s|d|ct|€|Uhr|LE|Grad)(?![\wäöüß])/g,
 			`$1${NBSP}$2`,
 		)
 		.replace(/ ([·:]) (?=[\d(a-z])/g, `${NBSP}$1${NBSP}`);
 const bold = (text: string): string =>
 	text.replace(/\*([^*]+)\*/g, '<b class="term">$1</b>');
+/** Some fonts draw ∥ as one short stroke; this one shows both lines. */
+const parallel = (html: string): string =>
+	html.replaceAll("∥", '<span class="par">∥</span>');
 export const rich = (text: string): string =>
-	bold(esc(units(text))).replaceAll("∥", '<span class="par">∥</span>');
+	parallel(bold(esc(units(text))));
+/** The words of a generated task, which bring their own markup. */
+export const taskHtml = (html: string): string => parallel(units(html));
 
 /** Where long words may break on a phone: at the joint, not inside a part. */
 const JOINTS = [
 	"Koordinaten|system",
+	"Hundert|tausender",
 	"Flächen|einheiten",
 	"Säulen|diagramm",
 	"Balken|diagramm",

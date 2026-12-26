@@ -67,7 +67,7 @@ describe("Mittelschule package contract", () => {
           const transfer = generator.make(createRng(1234), 2);
           expect(
             guided.prompt,
-            `${lesson.id}/${generator.id}: distinct levels`,
+            `${lesson.id}/${generator.id}: distinct bonus task`,
           ).not.toBe(transfer.prompt);
           expect(guided.formulaHint).toBeTruthy();
           expect(transfer.formulaHint).toBeUndefined();

@@ -85,7 +85,35 @@ changes how the Grade 5 lessons work, not what they teach:
   sequence of numbers no longer asks for dots, and wordings became simpler.
   `cell.json`, lesson ids, links and `replaces-de-by.json` are unchanged.
 - Work saved in version 0.0 counts on. A lesson is now finished with its workshop
-  and one level; before, it needed the quick check, the lab and both levels.
+  and its tasks; before, it needed the quick check, the lab and both levels.
+
+## Bonus tasks instead of Level 2 in Grade 5 (version 0.2, 2026-12-26)
+
+- Thomas decided on 2026-12-26 that one level is enough and named this package
+  after Mathematics 5 Gymnasium and Realschule. The quick check and three tasks
+  with a tip are followed in the same row by two harder bonus tasks without one.
+  A lesson is finished without the bonus.
+- The harder versions of all 65 generators were read. 47 are new, because they
+  asked the same as the task with a tip, only with larger numbers or one more
+  step such as a price, or could be guessed between two buttons. Many come from
+  the Realschule package, where the lesson has the same task; others were written
+  for the Mittelschule, for example the morning temperature worked out from the
+  evening (2.3), a rectangle cut out of the middle of a side (3.4) or the bars
+  left over in the last pack (5.4). Two more were reworded (1.4, 6.2) and two got
+  a better hint (3.2, 3.3). The tasks with a tip are the same as before.
+- The new tasks stay inside the Grade 5 clauses: natural numbers, whole-number
+  states with natural-number changes, the first quadrant, angles through
+  180 degrees, neighbouring area units, halves and quarters, and equations by
+  trying and by inverse operations.
+- `tests/bonus.test.ts` calculates the bonus version of every generator a second
+  time from its words, 300 tasks each, and fails when a generator has no such
+  calculation.
+- The generators keep their names, so the evidence in `coverage.json` still
+  holds; its wording now names the bonus tasks instead of two levels. Cards,
+  lesson ids, links and `replaces-de-by.json` are unchanged.
+- Work saved with two levels counts on: a child who solved only Level 2 keeps
+  the finished lesson and both stars, and the row shows no open task. Single
+  solved Level 2 tasks count as bonus; a new bonus task does not complete a half-done Level 2.
 
 ## Existing histories
 
@@ -107,7 +135,8 @@ similar content. There is no migration requiring approval.
 
 Each package ports the mathematics reference's checks for finite SVG readouts
 on sampled slider grids, concrete witnesses for all lab goals, no completed
-goal at the start, handle geometry and 80 generated tasks per lesson and level.
+goal at the start, handle geometry and 80 generated tasks per lesson and version
+(Grade 5: with a tip and bonus; Grade 6: both levels).
 Contract tests pin lesson ids and ULIDs, check both directions of curriculum
 coverage, and validate cell links, school bindings and prerequisite acyclicity.
 The cell validator additionally installs the cells using the CI-pinned
@@ -151,7 +180,7 @@ after reload. The Grade 6 cube lesson verified an incorrect attempt without
 credit, a corrected attempt, the cube count and front/side readouts, a reached
 goal and dark mode. Screenshots were saved outside the source tree.
 
-Before opening the PR, both packages were checked again on the branch based on
+Before opening the first PR (version 0.0), both packages were checked again on the branch based on
 current `main`. Chrome CUA checks selected every lesson at both levels in light
 and dark themes: 128 Grade 5 and 140 Grade 6 lesson states. Each state showed the
 lesson heading, a task for the selected level and its SVG, with no `NaN`,

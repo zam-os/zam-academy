@@ -41,7 +41,7 @@ describe("Learner answers and progress", () => {
     expect(checkTask(task(4.175, 2), ["4,17"]).status).toBe("wrong");
   });
 
-  it("asks for the workshop and all tasks of one level, not for both levels", () => {
+  it("asks for the workshop and the row of tasks, not for the bonus", () => {
     const data = new Map<string, string>();
     vi.stubGlobal("localStorage", {
       getItem: (key: string) => data.get(key) ?? null,
@@ -54,8 +54,9 @@ describe("Learner answers and progress", () => {
     progress.activeLessonId = lesson.id;
     progress.labGoals[lesson.id] = lesson.lab.goals.map((g) => g.id);
     progress.places = [...places(1), ...places(2).slice(0, 2)];
-    // The quick check belongs to level 1, and one task of level 2 is missing.
+    // The quick check is missing, and the two bonus tasks do not replace it.
     expect(isComplete(progress, lesson.id)).toBe(false);
+    // Before the bonus tasks, level 2 had three tasks and finished a lesson.
     progress.places = places(2);
     expect(isComplete(progress, lesson.id)).toBe(true);
     progress.places = places(1);
@@ -68,9 +69,11 @@ describe("Learner answers and progress", () => {
     expect(isComplete(progress, lesson.id)).toBe(false);
   });
 
-  it("formats generated German numbers consistently on both levels", () => {
+  it("formats generated German numbers consistently, also in the bonus tasks", () => {
     expect(fmt(-1.5)).toBe("−1,5");
-    const plain = (s: string) => s.replace(/<[^>]*>/g, " ");
+    // "3.2?9" stands for a number with a smudged digit, not for a decimal point.
+    const plain = (s: string) =>
+      s.replace(/<[^>]*>/g, " ").replace(/\?(?=\.?\d)/g, "0");
     for (const lesson of ALL_LESSONS)
       for (const level of [1, 2] as const)
         for (let counter = 1; counter <= 80; counter++) {

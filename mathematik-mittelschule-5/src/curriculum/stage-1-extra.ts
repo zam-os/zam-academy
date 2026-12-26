@@ -1,6 +1,7 @@
 import { fmt } from "../exercises/format";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -70,8 +71,37 @@ export const folgen = makeLesson(1, 8, 1, {
     {
       id: "schritte",
       make: (rng, level) => {
-        const start = rng.int(100, 900) * (level === 1 ? 1 : 1000),
-          step = rng.int(2, 19) * (level === 1 ? 5 : 100),
+        if (level === 2) {
+          // Two numbers are missing between the ends: two gaps, but three steps.
+          const step = rng.int(2, 13) * 10,
+            low = rng.int(40, 180) * 5,
+            down = rng.pick([true, false]);
+          const at = (i: number) => low + (down ? 3 - i : i) * step;
+          const sign = down ? "−" : "+",
+            all = 3 * step;
+          return task(
+            level,
+            "",
+            `Bei dieser Folge ${down ? "wird bei jedem Schritt dieselbe Zahl abgezogen" : "kommt bei jedem Schritt dieselbe Zahl dazu"}: ${keep(`${n(at(0))}; ?; ?; ${n(at(3))}`)}. Welche beiden Zahlen fehlen?`,
+            [
+              num("Erste Lücke:", at(1), "", 0, {
+                slips: [
+                  {
+                    value: at(0) + (at(3) - at(0)) / 2,
+                    hint: "Es sind zwei Lücken, aber drei Schritte. Teile den Unterschied durch 3.",
+                  },
+                ],
+              }),
+              num("Zweite Lücke:", at(2), "", 0),
+            ],
+            "Wie groß ist der Unterschied zwischen der ersten und der letzten Zahl? Auf wie viele Schritte verteilt er sich?",
+            `Von ${n(at(0))} bis ${n(at(3))} sind es ${n(all)}. Das sind drei Schritte: ${n(all)} : 3 = ${n(step)}. ${n(at(0))} ${sign} ${n(step)} = ${n(at(1))} und ${n(at(1))} ${sign} ${n(step)} = ${n(at(2))}.`,
+            `Es fehlen ${n(at(1))} und ${n(at(2))}.`,
+            { from: at(0), to: at(3), step },
+          );
+        }
+        const start = rng.int(100, 900),
+          step = rng.int(2, 19) * 5,
           backwards = rng.pick([true, false]);
         const a = backwards ? start + 5 * step : start,
           direction = backwards ? -1 : 1,
@@ -79,7 +109,7 @@ export const folgen = makeLesson(1, 8, 1, {
         return task(
           level,
           `Immer derselbe Schritt: ${[0, 1, 2, 3].map((i) => n(a + i * step * direction)).join("; ")}; … Welche Zahl folgt?`,
-          `Ein Zähler zeigt nacheinander ${[0, 1, 2].map((i) => n(a + i * step * direction)).join("; ")}. Er ändert sich immer gleich. Welche Zahl zeigt er zwei Schritte nach dem letzten Wert?`,
+          "",
           [num("Zahl:", result, "", 0)],
           "Bestimme die Differenz zweier Nachbarn und prüfe sie nochmals.",
           `Jeder Schritt bedeutet ${backwards ? "−" : "+"} ${n(step)}. Vom Start aus brauchst du vier Schritte.`,
@@ -92,19 +122,44 @@ export const folgen = makeLesson(1, 8, 1, {
       id: "faktor",
       make: (rng, level) => {
         const start = rng.int(2, 8),
-          factor = rng.int(2, 4),
-          count = level === 1 ? 3 : 4,
+          factor = rng.int(2, 4);
+        if (level === 2) {
+          // The number of the figure is one more than the number of steps.
+          const figure = rng.int(
+              9 - 2 * factor > 3 ? 5 : 4,
+              [0, 0, 7, 6, 5][factor],
+            ),
+            points = start * factor ** (figure - 1);
+          return task(
+            level,
+            "",
+            `Ein Muster beginnt mit ${start} Punkten in der ersten Figur. Jede nächste Figur hat ${keep(`${factor}-mal`)} so viele Punkte wie die vorige. Die wievielte Figur hat ${n(points)} Punkte?`,
+            [
+              num("Figur Nummer:", figure, "", 0, {
+                slips: [
+                  {
+                    value: figure - 1,
+                    hint: "So oft hast du malgenommen. Die erste Figur mit dem Startwert zählt auch mit.",
+                  },
+                ],
+              }),
+            ],
+            `Schreibe die Punkte jeder Figur der Reihe nach auf, bis du bei ${n(points)} bist. Zähle dann die Figuren.`,
+            `${Array.from({ length: figure }, (_, i) => n(start * factor ** i)).join(" → ")}. Das sind ${figure} Figuren.`,
+            `Es ist Figur Nummer ${figure}.`,
+            { start, factor, figure },
+          );
+        }
+        const count = 3,
           result = start * factor ** count;
         return task(
           level,
           `Die Folge wird immer mit derselben Zahl multipliziert: ${start}; ${start * factor}; ${start * factor * factor}; … Welche Zahl folgt?`,
-          `Ein Muster beginnt mit ${start} Punkten. Jede nächste Figur enthält ${factor}-mal so viele Punkte wie die vorige. Wie viele Punkte enthält die fünfte Figur?`,
-          [num(level === 1 ? "Zahl:" : "Punkte:", result, "", 0)],
+          "",
+          [num("Zahl:", result, "", 0)],
           "Womit wird jede Zahl multipliziert, damit die nächste herauskommt?",
           `${count} Schritte: ${Array.from({ length: count + 1 }, (_, i) => n(start * factor ** i)).join(" → ")}.`,
-          level === 1
-            ? `Die nächste Zahl ist ${n(result)}.`
-            : `Es sind ${n(result)} Punkte.`,
+          `Die nächste Zahl ist ${n(result)}.`,
           { start, factor, steps: count },
         );
       },
@@ -173,27 +228,57 @@ export const regeln = makeLesson(1, 9, 2, {
       id: "reihenfolge",
       make: (rng, level) => {
         const a = rng.int(2, 15),
-          b = rng.int(2, 12),
-          c0 = rng.int(2, 9),
-          answer = level === 1 ? a + b * c0 : (a + b) * c0;
+          b = rng.int(2, 12);
+        if (level === 2) {
+          const times = rng.int(3, 9),
+            first = (a + b) * times,
+            second = a + b * times;
+          return task(
+            level,
+            "",
+            `Um wie viel ist der Wert von ${keep(`(${a} + ${b}) · ${times}`)} größer als der Wert von ${keep(`${a} + ${b} · ${times}`)}?`,
+            [
+              num("Unterschied:", first - second, "", 0, {
+                slips: [
+                  {
+                    value: 0,
+                    hint: "Die Klammer ändert die Reihenfolge. Ohne Klammer rechnest du zuerst Mal.",
+                  },
+                  {
+                    value: first,
+                    hint: "Das ist der Wert mit Klammer. Ziehe noch den Wert ohne Klammer ab.",
+                  },
+                  {
+                    value: second,
+                    hint: "Das ist der Wert ohne Klammer. Rechne auch den Term mit Klammer aus.",
+                  },
+                ],
+              }),
+            ],
+            "Rechne beide Terme einzeln aus. Was kommt jeweils zuerst dran? Dann subtrahierst du.",
+            `Mit Klammer: ${a + b} · ${times} = ${first}. Ohne Klammer: ${b} · ${times} = ${b * times} und ${a} + ${b * times} = ${second}. ${first} − ${second} = ${first - second}.`,
+            `Er ist um ${first - second} größer.`,
+            { a, b, c: times },
+          );
+        }
+        const c0 = rng.int(2, 9),
+          answer = a + b * c0;
         return task(
           level,
           `Berechne den Term ${a} + ${b} · ${c0}. Achte auf die Reihenfolge.`,
-          `Für ${c0} Gruppen kaufst du jeweils ${a} rote und ${b} blaue Hefte. Wie viele Hefte sind das insgesamt? Stelle dir für jede Gruppe eine Klammer vor.`,
+          "",
           [
             num("Ergebnis:", answer, "", 0, {
               slips: [
                 {
-                  value: level === 1 ? (a + b) * c0 : a + b * c0,
+                  value: (a + b) * c0,
                   hint: "Prüfe, ob die Klammer nur eine Zahl oder die ganze Summe vervielfacht.",
                 },
               ],
             }),
           ],
           "Klammer zuerst, dann Mal, dann Plus.",
-          level === 1
-            ? `Zuerst ${b} · ${c0} = ${b * c0}. Dann ${a} dazu.`
-            : `Je Gruppe ${a} + ${b} = ${a + b}. Dann ${c0} Gruppen.`,
+          `Zuerst ${b} · ${c0} = ${b * c0}. Dann ${a} dazu.`,
           `Das Ergebnis ist ${answer}.`,
           { a, b, c: c0 },
         );
@@ -202,17 +287,52 @@ export const regeln = makeLesson(1, 9, 2, {
     {
       id: "vorteil",
       make: (rng, level) => {
+        if (level === 2) {
+          // The round product hides in the first and the last number.
+          const [shelves, lamps] = rng.pick([
+              [2, 50],
+              [4, 25],
+              [5, 20],
+              [4, 250],
+              [8, 125],
+            ] as const),
+            boxes = rng.pick([13, 14, 17, 18, 19, 23, 24, 27, 29, 32, 36, 37]),
+            round = shelves * lamps;
+          return task(
+            level,
+            "",
+            `In einer Halle stehen ${shelves} Regale mit je ${boxes} Kartons. In jedem Karton liegen ${lamps} Lampen. Wie viele Lampen sind das zusammen? Rechne geschickt im Kopf.`,
+            [
+              num("Lampen:", round * boxes, "", 0, {
+                slips: [
+                  {
+                    value: boxes * lamps,
+                    hint: `So viele Lampen liegen in einem Regal. Es sind ${shelves} Regale.`,
+                  },
+                  {
+                    value: shelves * boxes,
+                    hint: `So viele Kartons sind es. In jedem liegen ${lamps} Lampen.`,
+                  },
+                ],
+              }),
+            ],
+            "Du multiplizierst drei Zahlen und darfst sie vertauschen. Welche zwei ergeben zusammen 100 oder 1.000?",
+            `${shelves} · ${lamps} = ${n(round)}. Dann ${n(round)} · ${boxes} = ${n(round * boxes)}.`,
+            `Es sind ${n(round * boxes)} Lampen.`,
+            { shelves, boxes, lamps },
+          );
+        }
         const a = rng.int(15, 85),
           b = 100 - a,
           c0 = rng.int(13, 67),
-          result = level === 1 ? 100 + c0 : 100 * c0;
+          result = 100 + c0;
         return task(
           level,
           `Rechne geschickt im Kopf: ${a} + ${c0} + ${b}. Welche beiden Zahlen fasst du zuerst zusammen?`,
-          `Ein Stand verkauft ${c0} Tage lang täglich ${a} kleine und ${b} große Brezeln. Wie viele Brezeln verkauft er insgesamt? Nutze die runde Tagessumme.`,
+          "",
           [num("Gesamtzahl:", result, "", 0)],
           "Fasse die beiden Zahlen zusammen, die 100 ergeben.",
-          `${a} + ${b} = 100. ${level === 1 ? `Dazu ${c0}.` : `Das ${c0}-mal.`}`,
+          `${a} + ${b} = 100. Dazu ${c0}.`,
           `Es sind ${n(result)}.`,
           { a, b, c: c0 },
         );

@@ -1,6 +1,7 @@
 import { fmt } from "../exercises/format";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -128,16 +129,30 @@ const grundbegriffe = L(1, {
             `|AC| = ${a + b} cm`,
             { a, b },
           );
-        const big = a + b + rng.int(1, 6);
+        const c = rng.int(2, 9),
+          all = a + b + c;
         return task(
           level,
           "",
-          `Punkt B liegt auf der Strecke [AC]. Die Strecke ist ${big} cm lang, und |AB| = ${a} cm. Wie lang ist [BC]? Wie viele verschiedene Geraden gehen durch A und C?`,
-          [num("|BC| =", big - a, "cm", 0), num("Geraden:", 1, "", 0)],
-          "Vom Ganzen ziehst du das Teilstück ab.",
-          `${big} cm − ${a} cm = ${big - a} cm. Durch zwei Punkte geht genau eine Gerade.`,
-          `|BC| = ${big - a} cm, genau eine Gerade`,
-          { a, big },
+          `Auf einer Geraden liegen vier Punkte in der Reihenfolge A, B, C, D. Es gilt |AC| = ${a + b} cm, |BD| = ${b + c} cm und |AD| = ${all} cm. Wie lang ist die Strecke [BC]?`,
+          [
+            num("|BC| =", b, "cm", 0, {
+              slips: [
+                {
+                  value: c,
+                  hint: "Das ist |CD|. Gesucht ist das Stück von B bis C.",
+                },
+                {
+                  value: a,
+                  hint: "Das ist |AB|. Gesucht ist das Stück von B bis C.",
+                },
+              ],
+            }),
+          ],
+          "Zeichne eine Skizze mit allen vier Punkten. Wie viel fehlt von C bis D?",
+          `Von C bis D: ${all} cm − ${a + b} cm = ${c} cm. Von B bis C: ${b + c} cm − ${c} cm = ${b} cm.`,
+          `|BC| = ${b} cm`,
+          { a, b, c },
         );
       },
     },
@@ -221,6 +236,53 @@ const lagebeziehungen = L(2, {
     {
       id: "lage",
       make: (rng, level) => {
+        if (level === 2) {
+          // 0 is parallel, 1 is a right angle. Some lines, not all, end up parallel to g.
+          const names = ["h", "k", "m", "n"];
+          const chains = Array.from({ length: 16 }, (_, i) =>
+            [8, 4, 2, 1].map((bit) => (i & bit ? 1 : 0)),
+          )
+            .map((turns) => ({
+              turns,
+              parallel: names.filter(
+                (_, at) =>
+                  turns.slice(0, at + 1).reduce<number>((a, b) => a + b, 0) %
+                    2 ===
+                  0,
+              ),
+            }))
+            .filter(({ parallel }) => parallel.length % 4);
+          const { turns, parallel } = rng.pick(chains);
+          const relations = turns.map((turn, at) =>
+            keep(`${["g", ...names][at]} ${turn ? "⊥" : "∥"} ${names[at]}`),
+          );
+          const count = parallel.length,
+            signs = turns.filter((turn) => !turn).length;
+          const list = parallel.join(", ").replace(/, (\w)$/, " und $1");
+          return task(
+            level,
+            "",
+            `Fünf verschiedene Geraden liegen in einer Ebene. Es gilt ${relations.slice(0, 3).join(", ")} und ${relations[3]}. Wie viele der anderen vier Geraden sind parallel zu g?`,
+            [
+              num("Parallel zu g:", count, "", 0, {
+                slips: [
+                  {
+                    value: 4 - count,
+                    hint: "So viele Geraden sind senkrecht zu g. Gefragt sind die parallelen.",
+                  },
+                  {
+                    value: signs,
+                    hint: "Zähle nicht nur die Zeichen ∥. Vergleiche in deiner Skizze jede Gerade mit g.",
+                  },
+                ].filter((slip) => slip.value !== count),
+              }),
+            ],
+            "Zeichne eine kleine Skizze. Jede neue Gerade zeichnest du passend zur letzten und vergleichst sie dann mit g.",
+            `Bei ∥ bleibt die Lage zu g gleich, bei ⊥ wechselt sie: ${names.map((name) => `${name} ${parallel.includes(name) ? "parallel" : "senkrecht"}`).join(", ")}.`,
+            `Parallel zu g ${count === 1 ? `ist nur ${list}. Das ist 1 Gerade` : `sind ${list}. Das sind ${count} Geraden`}.`,
+            { count },
+          );
+        }
         const items = [
           ["Die beiden Geraden haben überall den gleichen Abstand.", 0],
           ["Die beiden Geraden schneiden sich im rechten Winkel.", 1],
@@ -232,19 +294,14 @@ const lagebeziehungen = L(2, {
           "senkrecht",
           "schneidend, aber nicht senkrecht",
         ];
-        const sentence = rng.pick([
-          ["Die Längsseiten deines Hefts", 0],
-          ["Die senkrechte Kante einer Zimmerecke und die Kante am Boden", 1],
-          ["Zwei Straßen an einer schrägen Kreuzung", 2],
-        ] as const);
         return task(
           level,
           `${text} Wie liegen sie zueinander?`,
-          `Stelle dir beide als Geraden vor: ${sentence[0]}. Wie liegen sie zueinander?`,
-          [pick("Lage:", names, level === 1 ? index : sentence[1])],
+          "",
+          [pick("Lage:", names, index)],
           "Gleicher Abstand: parallel. 90°: senkrecht.",
           "Prüfe zuerst den Abstand, dann den Winkel.",
-          `Die Lage ist: ${names[level === 1 ? index : sentence[1]]}.`,
+          `Die Lage ist: ${names[index]}.`,
           {},
         );
       },
@@ -273,7 +330,7 @@ const lagebeziehungen = L(2, {
           "",
           `Die Geraden g, h und k sind parallel. h hat von g den Abstand ${a} cm, k hat von g den Abstand ${bb} cm. ${between ? "h und k liegen auf verschiedenen Seiten von g." : "h und k liegen auf derselben Seite von g."} Wie groß ist der Abstand von h und k?`,
           [num("Abstand:", answer, "cm", 0)],
-          "Zeichne eine Skizze: Liegen die Geraden auf verschiedenen Seiten, addierst du.",
+          "Zeichne eine Skizze: zuerst g, dann h und k auf der richtigen Seite. Wie weit ist es von h bis k?",
           between
             ? `${a} cm + ${bb} cm.`
             : `Größerer minus kleinerer Abstand: ${Math.max(a, bb)} cm − ${Math.min(a, bb)} cm.`,

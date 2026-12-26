@@ -11,6 +11,7 @@ import {
 import { convert, LENGTH, MASS, TIME, VOLUME } from "../models";
 import {
   choice as c,
+  keep,
   lab,
   makeLesson,
   output as o,
@@ -109,6 +110,78 @@ const masszahl = L(1, {
     {
       id: "einheit-waehlen",
       make: (rng, level) => {
+        if (level === 2) {
+          const form = rng.int(0, 2);
+          if (form === 0) {
+            const km = rng.int(2, 6),
+              lanes = rng.int(2, 3),
+              each = rng.pick([8, 10]),
+              row = (km * 1000) / each;
+            return task(
+              level,
+              "",
+              `Ein Stau ist ${km} km lang. Auf ${lanes} Spuren steht ein Auto hinter dem anderen. Ein Auto braucht mit Abstand etwa ${each} m. Wie viele Autos stehen ungefähr im Stau?`,
+              [
+                num("Autos:", row * lanes, "", 0, {
+                  slips: [
+                    {
+                      value: row,
+                      hint: `Das sind die Autos auf einer Spur. Es gibt ${lanes} Spuren.`,
+                    },
+                  ],
+                }),
+              ],
+              "Wie viele Autos passen auf eine Spur? Rechne dafür die Kilometer in Meter um.",
+              `Eine Spur: ${n0(km * 1000)} m : ${each} m = ${n0(row)}. ${lanes} Spuren: ${lanes} · ${n0(row)} = ${n0(row * lanes)}.`,
+              `Es stehen etwa ${n0(row * lanes)} Autos im Stau.`,
+              { km, lanes, each },
+            );
+          }
+          if (form === 1) {
+            const beats = rng.pick([70, 75, 80, 85, 90]),
+              hour = beats * 60;
+            return task(
+              level,
+              "",
+              `Dein Herz schlägt in einer Minute etwa ${keep(`${beats}-mal`)}. Wie oft schlägt es ungefähr an einem ganzen Tag? Rechne mit ${beats}.`,
+              [
+                num("Schläge:", hour * 24, "", 0, {
+                  slips: [
+                    {
+                      value: hour,
+                      hint: "So oft schlägt es in einer Stunde. Ein Tag hat 24 Stunden.",
+                    },
+                  ],
+                }),
+              ],
+              "Rechne zuerst aus, wie oft es in einer Stunde schlägt. Dann nimmst du den ganzen Tag.",
+              `Eine Stunde: 60 · ${beats} = ${n0(hour)}. Ein Tag: 24 · ${n0(hour)} = ${n0(hour * 24)}.`,
+              `Es schlägt etwa ${n0(hour * 24)}-mal am Tag.`,
+              { beats },
+            );
+          }
+          const groups = rng.int(12, 90),
+            children = groups * 3;
+          return task(
+            level,
+            "",
+            `Alle ${children} Kinder einer Schule fassen sich an den Händen und bilden eine lange Kette. Drei Kinder sind mit ausgestreckten Armen zusammen etwa 4 m breit. Wie lang wird die Kette ungefähr?`,
+            [
+              num("Länge:", groups * 4, "m", 0, {
+                slips: [
+                  {
+                    value: children * 4,
+                    hint: "Die 4 m gelten für drei Kinder zusammen, nicht für jedes einzelne.",
+                  },
+                ],
+              }),
+            ],
+            "Wie viele Dreiergruppen gibt es? Jede Gruppe braucht etwa 4 m.",
+            `${children} : 3 = ${groups} Gruppen. ${groups} · 4 m = ${groups * 4} m.`,
+            `Die Kette wird etwa ${groups * 4} m lang.`,
+            { children },
+          );
+        }
         const items = [
           ["die Länge eines Fußballfelds", "m", ["mm", "km"]],
           ["die Dicke einer Münze", "mm", ["m", "km"]],
@@ -118,37 +191,14 @@ const masszahl = L(1, {
           ["die Füllmenge einer Badewanne", "l", ["ml", "cm"]],
         ] as const;
         const [text, unit, others] = rng.pick(items);
-        const amounts = rng.pick([
-          [
-            "Ein Kind ist etwa 1,4 m groß. Wie viele Zentimeter sind das?",
-            140,
-            "cm",
-          ],
-          [
-            "Eine Tür ist etwa 2 m hoch. Wie viele Zentimeter sind das?",
-            200,
-            "cm",
-          ],
-          [
-            "Ein Liter Wasser wiegt etwa 1 kg. Wie viele Gramm wiegen 3 Liter?",
-            3000,
-            "g",
-          ],
-        ] as const);
         return task(
           level,
           `Welche Einheit passt am besten für ${text}?`,
-          amounts[0],
-          level === 1
-            ? [pick("Einheit:", [unit, ...others], 0)]
-            : [num("Maßzahl:", amounts[1], amounts[2], 0)],
+          "",
+          [pick("Einheit:", [unit, ...others], 0)],
           "Stelle dir die Sache vor: Die Maßzahl soll weder winzig noch riesig sein.",
-          level === 1
-            ? `Für ${text} ist ${unit} handlich.`
-            : "Rechne über die Vergleichsgröße um.",
-          level === 1
-            ? `Am besten passt ${unit}.`
-            : `${n0(amounts[1])} ${amounts[2]}`,
+          `Für ${text} ist ${unit} handlich.`,
+          `Am besten passt ${unit}.`,
           {},
         );
       },
@@ -156,6 +206,34 @@ const masszahl = L(1, {
     {
       id: "schaetzen",
       make: (rng, level) => {
+        if (level === 2) {
+          const door = rng.int(3, 5),
+            times = rng.int(4, 9),
+            house = door * times;
+          return task(
+            level,
+            "",
+            `Auf einem Foto ist eine Haustür ${door} cm hoch, das ganze Haus ${house} cm. Wie viele Meter ist das Haus in Wirklichkeit ungefähr hoch? Eine Tür ist etwa 2 m hoch.`,
+            [
+              num("Höhe:", 2 * times, "m", 0, {
+                slips: [
+                  {
+                    value: times,
+                    hint: "So oft passt die Tür übereinander. Rechne jetzt mit der echten Türhöhe.",
+                  },
+                  {
+                    value: 2 * house,
+                    hint: "Prüfe zuerst, wie oft die Tür auf dem Foto in das Haus passt.",
+                  },
+                ],
+              }),
+            ],
+            "Miss mit der Tür: Wie oft passt sie auf dem Foto übereinander?",
+            `${house} cm : ${door} cm = ${times}. Das Haus ist ${times}-mal so hoch wie die Tür: ${times} · 2 m = ${2 * times} m.`,
+            `Das Haus ist etwa ${2 * times} m hoch.`,
+            { door, times },
+          );
+        }
         const items = [
           [
             "Wie hoch ist ein Klassenzimmer?",
@@ -180,20 +258,15 @@ const masszahl = L(1, {
           ],
         ] as const;
         const [question, right, wrong] = rng.pick(items);
-        const size = rng.int(3, 6);
         return task(
           level,
           `${question} Wähle die sinnvolle Angabe.`,
-          `Eine Tür ist etwa 2 m hoch. Ein Haus ist etwa ${size}-mal so hoch wie die Tür. Schätze die Höhe des Hauses.`,
-          level === 1
-            ? [pick("Antwort:", [right, ...wrong], 0)]
-            : [num("Höhe:", 2 * size, "m", 0)],
+          "",
+          [pick("Antwort:", [right, ...wrong], 0)],
           "Vergleiche mit Dingen, die du kennst.",
-          level === 1
-            ? "Die anderen Angaben passen nicht zur Wirklichkeit."
-            : `${size} · 2 m.`,
-          level === 1 ? right : `Etwa ${2 * size} m`,
-          { size },
+          "Die anderen Angaben passen nicht zur Wirklichkeit.",
+          right,
+          {},
         );
       },
     },
@@ -293,15 +366,56 @@ const laengeMasse = L(2, {
       id: "umrechnen",
       make: (rng, level) => {
         const mass = rng.int(0, 1) === 0;
+        if (level === 2) {
+          // The smaller part is larger in the second size, so the units cannot be subtracted one by one.
+          const big = rng.int(6, 28),
+            less = rng.int(2, big - 2),
+            part = rng.int(2, 8) * 50,
+            more = part + rng.int(2, 10) * 50;
+          const all = big * 1000 + part,
+            used = less * 1000 + more;
+          const [text, name, unit, result] = mass
+            ? [
+                `Ein Lastwagen darf mit Ladung ${big} t ${part} kg wiegen. Leer wiegt er ${less} t ${more} kg. Wie viele Kilogramm darf er laden?`,
+                "Ladung:",
+                "kg",
+                `Er darf ${n0(all - used)} kg laden.`,
+              ]
+            : [
+                `Ein Wanderweg ist ${big} km ${part} m lang. Du bist schon ${less} km ${more} m gegangen. Wie viele Meter fehlen noch?`,
+                "Noch:",
+                "m",
+                `Es fehlen noch ${n0(all - used)} m.`,
+              ];
+          return task(
+            level,
+            "",
+            text,
+            [
+              num(name, all - used, unit, 0, {
+                slips: [
+                  {
+                    value: (big - less) * 1000 + (more - part),
+                    hint: `Rechne zuerst beide Größen ganz in ${unit} um. Dann subtrahierst du.`,
+                  },
+                ],
+              }),
+            ],
+            `Rechne beide Größen ganz in ${unit} um und subtrahiere dann.`,
+            `${n0(all)} ${unit} − ${n0(used)} ${unit} = ${n0(all - used)} ${unit}.`,
+            result,
+            { all, used },
+          );
+        }
         const ladder = mass ? MASS : LENGTH;
         const from = rng.int(1, ladder.units.length - 1);
         const to = rng.int(Math.max(0, from - 2), from - 1);
-        const amount = level === 1 ? rng.int(2, 9) : rng.int(11, 99);
+        const amount = rng.int(2, 9);
         const value = convert(ladder, amount, from, to);
         return task(
           level,
           `Rechne in die andere Einheit um: ${amount} ${ladder.units[from]} in ${ladder.units[to]}.`,
-          `Ein Datenblatt nennt ${amount} ${ladder.units[from]}. Das Programm braucht die Angabe in ${ladder.units[to]}. Welche Zahl gibst du ein?`,
+          "",
           [
             num("Ergebnis:", value, ladder.units[to], 0, {
               slips: [
@@ -322,41 +436,59 @@ const laengeMasse = L(2, {
     {
       id: "gemischt",
       make: (rng, level) => {
-        const kg = rng.int(1, 9),
-          g = rng.int(1, 9) * 50;
-        const km = rng.int(1, 9),
-          m = rng.int(1, 9) * 100;
-        if (level === 1)
+        if (level === 2) {
+          // The kilograms alone cannot be shared equally, so converting comes first.
+          const bags = rng.int(3, 6);
+          const one = rng.pick(
+            Array.from({ length: 60 }, (_, i) => 1050 + i * 50).filter(
+              (g) => (g * bags) % 1000 && Math.floor((g * bags) / 1000) % bags,
+            ),
+          );
+          const all = bags * one;
+          const text = `${Math.floor(all / 1000)} kg ${all % 1000} g`;
           return task(
             level,
-            `Schreibe die Länge ${km} km ${m} m nur in Metern.`,
             "",
+            `${["Drei", "Vier", "Fünf", "Sechs"][bags - 3]} gleich schwere Säcke Erde wiegen zusammen ${text}. Wie viele Gramm wiegt ein Sack?`,
             [
-              num("Länge:", km * 1000 + m, "m", 0, {
+              num("Ein Sack:", one, "g", 0, {
                 slips: [
                   {
-                    value: km * 100 + m,
-                    hint: "1 km sind 1.000 m, nicht 100 m.",
+                    value: all,
+                    hint: `So viel wiegen alle Säcke zusammen. Teile noch durch ${bags}.`,
                   },
                 ],
               }),
             ],
-            "1 km = 1.000 m",
-            `${km} · 1.000 m + ${m} m.`,
-            `${n0(km * 1000 + m)} m`,
-            { km, m },
+            "Schreibe die ganze Masse zuerst nur in Gramm. Dann verteilst du sie auf die Säcke.",
+            `${text} = ${n0(all)} g. ${n0(all)} : ${bags} = ${n0(one)}.`,
+            `Ein Sack wiegt ${n0(one)} g.`,
+            { bags, all },
           );
-        const bags = rng.int(2, 6);
-        const total = bags * (kg * 1000 + g);
+        }
+        // The two unused draws keep the tasks as they were.
+        rng.int(1, 9);
+        rng.int(1, 9);
+        const km = rng.int(1, 9),
+          m = rng.int(1, 9) * 100;
         return task(
           level,
+          `Schreibe die Länge ${km} km ${m} m nur in Metern.`,
           "",
-          `Ein Sack Erde wiegt ${kg} kg ${g} g. Wie schwer sind ${bags} Säcke zusammen? Gib das Ergebnis in Gramm an.`,
-          [num("Masse:", total, "g", 0)],
-          "Erst in Gramm umrechnen, dann multiplizieren.",
-          `${kg} kg ${g} g = ${n0(kg * 1000 + g)} g, dann ${bags} · ${n0(kg * 1000 + g)} g.`,
-          `${n0(total)} g`,
-          { kg, g, bags },
+          [
+            num("Länge:", km * 1000 + m, "m", 0, {
+              slips: [
+                {
+                  value: km * 100 + m,
+                  hint: "1 km sind 1.000 m, nicht 100 m.",
+                },
+              ],
+            }),
+          ],
+          "1 km = 1.000 m",
+          `${km} · 1.000 m + ${m} m.`,
+          `${n0(km * 1000 + m)} m`,
+          { km, m },
         );
       },
     },
@@ -453,17 +585,39 @@ const geldZeit = L(3, {
     {
       id: "zeitspanne",
       make: (rng, level) => {
+        const pad = (m: number) => String(m).padStart(2, "0");
+        if (level === 2) {
+          const school = rng.pick([465, 470, 480, 485, 490]);
+          const walk = rng.int(3, 9) * 5,
+            ready = rng.int(6, 12) * 5;
+          const leave = school - walk,
+            up = leave - ready;
+          const at = (minutes: number) =>
+            `${Math.floor(minutes / 60)}:${pad(minutes % 60)} Uhr`;
+          return task(
+            level,
+            "",
+            `Du willst um ${at(school)} in der Schule sein. Der Weg dauert ${walk} Minuten. Vorher brauchst du ${ready} Minuten zum Fertigmachen. Wann musst du aufstehen?`,
+            [
+              num("Stunde:", Math.floor(up / 60), "Uhr", 0),
+              num("Minute:", up % 60, "", 0),
+            ],
+            "Rechne rückwärts: Zieh erst den Weg ab, dann das Fertigmachen. Eine Stunde hat 60 Minuten.",
+            `${at(school)} − ${walk} min = ${at(leave)}. ${at(leave)} − ${ready} min = ${at(up)}.`,
+            `Du musst um ${at(up)} aufstehen.`,
+            { school, walk, ready },
+          );
+        }
         const startH = rng.int(7, 15),
           startM = rng.int(1, 11) * 5;
-        const len = level === 1 ? rng.int(2, 11) * 5 : rng.int(13, 35) * 5;
+        const len = rng.int(2, 11) * 5;
         const endTotal = startH * 60 + startM + len;
         const endH = Math.floor(endTotal / 60),
           endM = endTotal % 60;
-        const pad = (m: number) => String(m).padStart(2, "0");
         return task(
           level,
           `Ein Film beginnt um ${startH}:${pad(startM)} Uhr und endet um ${endH}:${pad(endM)} Uhr. Wie viele Minuten dauert er?`,
-          `Der Bus fährt um ${startH}:${pad(startM)} Uhr ab und kommt um ${endH}:${pad(endM)} Uhr an. Wie lange dauert die Fahrt in Minuten?`,
+          "",
           [
             num("Dauer:", len, "min", 0, {
               slips: [
@@ -479,7 +633,7 @@ const geldZeit = L(3, {
             : "Rechne in Schritten über die volle Stunde.",
           endH === startH
             ? `${endM} − ${startM} = ${len}, denn beide Zeiten liegen in derselben Stunde.`
-            : `Von ${startH}:${pad(startM)} bis ${startH + 1}:00 sind es ${60 - startM} min.${endH > startH + 1 ? ` Bis ${endH}:00 kommen ${(endH - startH - 1) * 60} min dazu.` : ""}${endM > 0 ? ` Bis ${endH}:${pad(endM)} kommen ${endM} min dazu.` : ""}`,
+            : `Von ${startH}:${pad(startM)} bis ${startH + 1}:00 sind es ${60 - startM} min.${endM > 0 ? ` Bis ${endH}:${pad(endM)} kommen ${endM} min dazu.` : ""}`,
           `Die Dauer ist ${len} min.`,
           { len },
         );
@@ -601,41 +755,66 @@ const sachaufgaben = L(4, {
     {
       id: "packungen",
       make: (rng, level) => {
+        if (level === 2) {
+          const size = rng.pick([6, 8, 10, 12]),
+            each = rng.int(2, 3);
+          const kids = rng.pick(
+            Array.from({ length: 19 }, (_, i) => 14 + i).filter(
+              (n) => (n * each) % size,
+            ),
+          );
+          const need = kids * each,
+            packs = Math.ceil(need / size),
+            left = packs * size - need;
+          return task(
+            level,
+            "",
+            `${kids} Kinder bekommen je ${each} Müsliriegel. Riegel gibt es nur in Packungen zu ${size} Stück. Ihr kauft so wenige Packungen wie möglich. Wie viele Riegel bleiben übrig?`,
+            [
+              num("Übrig:", left, "", 0, {
+                slips: [
+                  {
+                    value: need % size,
+                    hint: "So viele Riegel braucht ihr noch aus der letzten Packung. Gefragt ist, was darin übrig bleibt.",
+                  },
+                  {
+                    value: packs,
+                    hint: "So viele Packungen kauft ihr. Wie viele Riegel sind darin?",
+                  },
+                ].filter((slip) => slip.value !== left),
+              }),
+            ],
+            "Wie viele Riegel braucht ihr, und wie viele sind in den gekauften Packungen? Packungen gibt es nur ganz.",
+            `${kids} · ${each} = ${need} Riegel. ${need} : ${size} ergibt ${packs - 1} Rest ${need % size}, also ${packs} Packungen. ${packs} · ${size} = ${packs * size}. ${packs * size} − ${need} = ${left}.`,
+            `Es ${left === 1 ? "bleibt 1 Riegel" : `bleiben ${left} Riegel`} übrig.`,
+            { kids, each, size },
+          );
+        }
         const kids = rng.int(14, 32),
           each = rng.int(1, 3),
           size = rng.pick([6, 8, 10, 12]);
         const need = kids * each;
         const packs = Math.ceil(need / size);
-        const price = rng.int(2, 6);
         return task(
           level,
           `${kids} Kinder bekommen je ${each} Müsliriegel. Riegel gibt es in Packungen zu ${size} Stück. Wie viele Packungen braucht ihr?`,
-          `Für einen Wandertag bekommen ${kids} Kinder je ${each} Müsliriegel. Eine Packung mit ${size} Riegeln kostet ${price} €. Wie viel kostet der Einkauf?`,
+          "",
           [
-            num(
-              level === 1 ? "Packungen:" : "Kosten:",
-              level === 1 ? packs : packs * price,
-              level === 1 ? "" : "€",
-              0,
-              {
-                slips:
-                  need % size
-                    ? [
-                        {
-                          value:
-                            level === 1
-                              ? Math.floor(need / size)
-                              : Math.floor(need / size) * price,
-                          hint: "Dann reichen die Riegel nicht. Hier musst du aufrunden.",
-                        },
-                      ]
-                    : [],
-              },
-            ),
+            num("Packungen:", packs, "", 0, {
+              slips:
+                need % size
+                  ? [
+                      {
+                        value: Math.floor(need / size),
+                        hint: "Dann reichen die Riegel nicht. Hier musst du aufrunden.",
+                      },
+                    ]
+                  : [],
+            }),
           ],
           "Bedarf : Packungsgröße, dann aufrunden",
-          `${kids} · ${each} = ${need}. ${need} : ${size} ergibt ${packs} Packungen${level === 2 ? `. ${packs} · ${price} € = ${packs * price} €` : ""}.`,
-          level === 1 ? `${packs} Packungen` : `${packs * price} €`,
+          `${kids} · ${each} = ${need}. ${need} : ${size} ergibt ${packs} Packungen.`,
+          `${packs} Packungen`,
           { kids, each, size },
         );
       },
@@ -643,28 +822,50 @@ const sachaufgaben = L(4, {
     {
       id: "tabelle",
       make: (rng, level) => {
+        if (level === 2) {
+          const adult = rng.int(6, 14),
+            child = rng.int(2, 5),
+            adults = rng.int(2, 3),
+            kids = rng.int(3, 9);
+          const total = adults * adult + kids * child;
+          return task(
+            level,
+            "",
+            `Preise im Schwimmbad: Erwachsene ${adult} €, Kinder ${child} €, Bademantel 8 €. Eine Gruppe mit ${adults} Erwachsenen zahlt zusammen ${total} € Eintritt. Wie viele Kinder sind dabei?`,
+            [
+              num("Kinder:", kids, "", 0, {
+                slips: [
+                  {
+                    value: kids * child,
+                    hint: `So viele Euro zahlen die Kinder zusammen. Ein Kind zahlt ${child} €.`,
+                  },
+                  {
+                    value: Math.floor(total / child),
+                    hint: "In dem Betrag steckt auch der Eintritt der Erwachsenen. Ziehe ihn vorher ab.",
+                  },
+                ],
+              }),
+            ],
+            "Wie viel zahlen die Erwachsenen? Der Rest ist der Eintritt der Kinder.",
+            `${adults} · ${adult} = ${adults * adult}. ${total} − ${adults * adult} = ${kids * child}. ${kids * child} : ${child} = ${kids}.`,
+            `Es sind ${kids} Kinder dabei.`,
+            { adult, child, adults, total },
+          );
+        }
         const adult = rng.int(6, 14),
           child = rng.int(2, 5),
           adults = rng.int(1, 3),
           kids = rng.int(2, 5);
         const cost = adults * adult + kids * child;
         const grownUps = `${adults} ${adults === 1 ? "Erwachsener" : "Erwachsene"}`;
-        const paid = (Math.floor(cost / 10) + 1) * 10;
         return task(
           level,
           `Preise im Schwimmbad: Erwachsene ${adult} €, Kinder ${child} €, Parken 2 €. Wie viel zahlen ${grownUps} und ${kids} Kinder für den Eintritt? Parken zählt nicht.`,
-          `Preise im Schwimmbad: Erwachsene ${adult} €, Kinder ${child} €, Bademantel 8 €. ${grownUps} und ${kids} Kinder gehen hinein und geben an der Kasse ${paid} €. Wie viel Geld bekommen sie zurück?`,
-          [
-            num(
-              level === 1 ? "Eintritt:" : "Rückgeld:",
-              level === 1 ? cost : paid - cost,
-              "€",
-              0,
-            ),
-          ],
+          "",
+          [num("Eintritt:", cost, "€", 0)],
           "Nimm nur die Angaben, die du wirklich brauchst.",
-          `${adults} · ${adult} + ${kids} · ${child} = ${cost}.${level === 2 ? ` ${paid} − ${cost} = ${paid - cost}.` : ""}`,
-          level === 1 ? `${cost} €` : `${paid - cost} € zurück`,
+          `${adults} · ${adult} + ${kids} · ${child} = ${cost}.`,
+          `${cost} €`,
           { adult, child },
         );
       },
