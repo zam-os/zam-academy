@@ -1,9 +1,7 @@
-import { fmt } from "../exercises/format";
 import { notchPerimeter } from "../models";
 import { lab, makeLesson, output as o, range as r, task } from "./builders";
 import { numberField as num } from "./helpers";
 
-const n0 = (value: number) => fmt(value, 0);
 const L = (step: number, content: Parameters<typeof makeLesson>[3]) =>
   makeLesson(3, step, null, content);
 
@@ -71,35 +69,40 @@ const umfang = L(3, {
       make: (rng, level) => {
         if (level === 2) {
           const long = rng.int(9, 25),
-            wide = rng.int(5, long - 1),
-            price = rng.int(6, 15);
-          const fence = long + 2 * wide;
+            wide = rng.int(5, long - 1);
+          const longWall = long + 2 * wide,
+            shortWall = 2 * long + wide,
+            all = 2 * (long + wide);
+          const four =
+            "Das wäre ein Zaun um alle vier Seiten. An der Hauswand steht keiner.";
           return task(
             level,
             "",
-            `Ein rechteckiger Garten ist ${long} m lang und ${wide} m breit. Mit einer langen Seite liegt er an der Hauswand, dort braucht er keinen Zaun. 1 m Zaun kostet ${price} €. Wie viel kostet der Zaun für die drei anderen Seiten?`,
+            `Ein rechteckiger Garten ist ${long} m lang und ${wide} m breit. Eine Seite liegt an der Hauswand, dort braucht er keinen Zaun. Wie viel Zaun braucht er, wenn die lange Seite an der Wand liegt? Und wie viel, wenn es die kurze Seite ist?`,
             [
-              num("Kosten:", fence * price, "€", 0, {
+              num("Lange Seite an der Wand:", longWall, "m", 0, {
                 slips: [
+                  { value: all, hint: four },
                   {
-                    value: 2 * (long + wide) * price,
-                    hint: "Das wäre ein Zaun um alle vier Seiten. An der Hauswand steht keiner.",
+                    value: shortWall,
+                    hint: "Das passt zur kurzen Seite an der Wand. Liegt die lange dort, brauchst du nur einmal die Länge.",
                   },
+                ],
+              }),
+              num("Kurze Seite an der Wand:", shortWall, "m", 0, {
+                slips: [
+                  { value: all, hint: four },
                   {
-                    value: fence,
-                    hint: "So viele Meter Zaun braucht man. Gefragt ist, was sie kosten.",
-                  },
-                  {
-                    value: (2 * long + wide) * price,
-                    hint: "Du hast zwei lange Seiten eingezäunt. Eine davon ist die Hauswand, dort steht kein Zaun.",
+                    value: longWall,
+                    hint: "Das passt zur langen Seite an der Wand. Liegt die kurze dort, brauchst du nur einmal die Breite.",
                   },
                 ],
               }),
             ],
-            "Zeichne eine Skizze mit der Hauswand. Welche drei Seiten bekommen einen Zaun?",
-            `${long} m + ${wide} m + ${wide} m = ${fence} m. ${fence} · ${price} € = ${n0(fence * price)} €.`,
-            `Der Zaun kostet ${n0(fence * price)} €.`,
-            { long, wide, price },
+            "Zeichne zwei Skizzen mit der Hauswand. Welche drei Seiten bekommen jeweils einen Zaun?",
+            `Lange Seite an der Wand: ${long} m + ${wide} m + ${wide} m = ${longWall} m. Kurze Seite an der Wand: ${long} m + ${long} m + ${wide} m = ${shortWall} m.`,
+            `${longWall} m Zaun mit der langen Seite an der Wand, ${shortWall} m mit der kurzen.`,
+            { long, wide },
           );
         }
         const a = rng.int(3, 25),

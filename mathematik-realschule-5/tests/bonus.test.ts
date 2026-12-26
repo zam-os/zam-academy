@@ -157,6 +157,12 @@ const SOLVE: Record<string, Solve> = {
 		for (let n = from + 1; n < to; n++) count++;
 		return [count];
 	},
+	"nz-1-zahlenmenge/groesste-zahl": (text) => {
+		const [places] = numbers(text);
+		const most = Number("9".repeat(places));
+		expect(String(most + 1).length, text).toBeGreaterThan(places);
+		return [most, String(most + 1).length];
+	},
 	"nz-2-stufenzahlen/stelle-wert": (text) => {
 		const [number, digit] = numbers(text);
 		const all = String(number);
@@ -164,6 +170,10 @@ const SOLVE: Record<string, Solve> = {
 		expect(left).toBeLessThan(right);
 		expect([...all].filter((c) => c === String(digit))).toHaveLength(2);
 		return [digit * 10 ** (all.length - 1 - left) - digit * 10 ** (all.length - 1 - right)];
+	},
+	"nz-2-stufenzahlen/zerlegung-zahl": (text) => {
+		const [, sum] = /durcheinandergeraten: (.+)\. Welche/.exec(text) ?? [];
+		return [value(sum.replace(/\./g, ""))];
 	},
 	"nz-3-zahlenstrahl/ablesen": (text) => {
 		const [from, to, strokes, k] = numbers(text.replace(/(\d+)\. Teil/, "$1 Teil"));
@@ -210,6 +220,12 @@ const SOLVE: Record<string, Solve> = {
 		const digits = [...String(numbers(text)[0]).padStart(4, "0")].map(Number);
 		return [digits.reduce((sum, d) => sum + ROMAN_SIGNS[d], 0)];
 	},
+	"nz-6-roemisch/vor-nachteile": (text, task) => {
+		const [n] = numbers(text);
+		const places = n.toString(2).length;
+		expect(places, text).toBeGreaterThan(String(n).length);
+		return [places, only(task, (o) => o.startsWith("Dualzahlen werden lang"), 1)];
+	},
 	"nz-7-addieren-subtrahieren/schriftlich-plus-minus": (text) => {
 		const [, one, two, sum] = /verwischt: (\S+) \+ (\S+) = ([\d.]+)\./.exec(text) ?? [];
 		const hits: number[][] = [];
@@ -220,9 +236,20 @@ const SOLVE: Record<string, Solve> = {
 		expect(hits, text).toHaveLength(1);
 		return hits[0];
 	},
+	"nz-7-addieren-subtrahieren/fachbegriffe": (text) => {
+		const [, minuend, difference] =
+			/Minuend ist (\S+)\. Der Wert der Differenz ist (\S+)\. .* der Subtrahend\?/.exec(text) ?? [];
+		return [search((n) => read(minuend) - n === read(difference))];
+	},
 	"nz-8-multiplizieren-dividieren/schriftlich-mal": (text) => {
 		const [pallets, each, sold] = numbers(text);
 		return [pallets * each - sold];
+	},
+	"nz-8-multiplizieren-dividieren/schriftlich-durch": (text) => {
+		const [children, seats] = numbers(text);
+		let [buses, left] = [0, children];
+		for (; left >= seats; left -= seats) buses++;
+		return [buses, left];
 	},
 	"nz-9-sachaufgaben/mehrschritt": (text) => {
 		const [children, all, bus] = numbers(text);
@@ -239,6 +266,31 @@ const SOLVE: Record<string, Solve> = {
 	"nz-10-rechenregeln/terme": (text) => {
 		const [, one, two] = /Wert von (.+) größer als der Wert von (.+?)\?/.exec(text) ?? [];
 		return [value(one) - value(two)];
+	},
+	"nz-10-rechenregeln/term-aufstellen": (text, task) => {
+		const [packs, each, single] = numbers(text);
+		let cards = single;
+		for (let pack = 0; pack < packs; pack++) cards += each;
+		return [only(task, (o) => value(o) === cards), cards];
+	},
+	"nz-11-rechengesetze/vorteilhaft": (text) => {
+		const [first, second, price] = numbers(text);
+		return [first * price + second * price];
+	},
+	"nz-11-rechengesetze/gesetz-erkennen": (text) => {
+		const [a, b, again] = numbers(text);
+		expect(again, text).toBe(b);
+		return [a * b];
+	},
+	"nz-12-potenzen/potenzwert": (text) => {
+		const [, power, product, factors] =
+			/Berechne (\S+) und vergleiche mit (\S+)\. .* Produkt (.+)\?/.exec(text) ?? [];
+		expect(value(factors), text).toBe(read(product));
+		return [powers(power), powers(power) - read(product)];
+	},
+	"nz-12-potenzen/quadratzahlen": (text) => {
+		const [tiles] = numbers(text);
+		return [search((side) => side * side === tiles)];
 	},
 	"nz-13-zehnerpotenzen/ausschreiben": (text) => {
 		const [, one, two] = /Berechne (.+) \+ (.+)\. Schreibe/.exec(text) ?? [];
@@ -257,6 +309,14 @@ const SOLVE: Record<string, Solve> = {
 			all += fresh;
 		}
 		return [all];
+	},
+	"nz-14-wachstum/schritte-finden": (text) => {
+		const [hours, end] = numbers(text);
+		expect(text).toContain("Am Anfang ist es ein Bakterium");
+		let [time, now] = [0, 1];
+		for (; now < end; now += now) time += hours;
+		expect(now, text).toBe(end);
+		return [time];
 	},
 	"nz-15-teilbarkeit/regel-anwenden": (text) => {
 		const [more, one, two] = numbers(text);
@@ -280,6 +340,18 @@ const SOLVE: Record<string, Solve> = {
 		const n = powers(/zerlegung (.+?)\. Wie/.exec(text)?.[1] ?? "");
 		return [n, only(task, (o) => n % read(o) === 0, 1)];
 	},
+	"nz-17-ggt-kgv/ggt": (text) => {
+		const [apples, pears] = numbers(text);
+		let bags = apples;
+		while (apples % bags || pears % bags) bags--;
+		return [bags];
+	},
+	"nz-17-ggt-kgv/kgv": (text) => {
+		const [one, two] = numbers(text);
+		let second = 1;
+		while (second % one || second % two) second++;
+		return [second];
+	},
 	"nz-18-kombinatorik/zaehlprinzip": (text) => {
 		const [shirts, pants, shoes] = numbers(text);
 		let count = 0;
@@ -287,6 +359,15 @@ const SOLVE: Record<string, Solve> = {
 			for (let p = 0; p < pants; p++)
 				for (let f = 0; f < shoes; f++) if (s || p) count++;
 		return [count];
+	},
+	"nz-18-kombinatorik/ohne-wiederholung": (text) => {
+		const digits = numbers(text);
+		expect(text).toContain(`${WORDS[digits.length]}stellige`);
+		expect(new Set(digits).size, text).toBe(digits.length);
+		expect(digits, text).not.toContain(0);
+		let all = [""];
+		for (const _ of digits) all = all.flatMap((n) => digits.map((d) => n + d));
+		return [all.filter((n) => new Set(n).size === digits.length).length, all.length];
 	},
 	"gz-1-negative-zahlen/temperatur": (text) => {
 		const [before, after] = numbers(text);
@@ -296,15 +377,30 @@ const SOLVE: Record<string, Solve> = {
 		expect(text).toContain(after > before ? "wärmer" : "kälter");
 		return [change];
 	},
+	"gz-1-negative-zahlen/situation": (text) => {
+		const [, before, price] = /sind (\S+) €\. Sie bezahlt .* für (\S+) €/.exec(text) ?? [];
+		return [read(before) - read(price)];
+	},
 	"gz-2-begriffe/gegenzahl-betrag": (text) => {
 		const limit = numbers(text)[0];
 		let count = 0;
 		for (let n = -100; n <= 100; n++) if (Math.abs(n) < limit) count++;
 		return [count];
 	},
+	"gz-2-begriffe/wahr-falsch": (text) => {
+		const [size] = numbers(text);
+		const hits: number[] = [];
+		for (let n = -500; n <= 500; n++) if (Math.abs(n) === size) hits.push(n);
+		return [hits.length, hits[hits.length - 1] - hits[0]];
+	},
 	"gz-3-zahlengerade/ablesen": (text) => {
 		const [from, to, strokes, k] = numbers(text.replace(/(\d+)\. Teil/, "$1 Teil"));
 		return [from + (k * (to - from)) / (strokes + 1)];
+	},
+	"gz-3-zahlengerade/vergleichen": (text) => {
+		const heights = numbers(text).sort((a, b) => a - b);
+		expect(heights, text).toHaveLength(3);
+		return [heights[0], heights[2] - heights[0]];
 	},
 	"gz-4-addieren-subtrahieren/plus-minus": (text) => [missing(text)],
 	"gz-4-addieren-subtrahieren/konto": (text) => {
@@ -322,6 +418,18 @@ const SOLVE: Record<string, Solve> = {
 	},
 	"gz-5-multiplizieren-dividieren/quotient": (text) => [missing(text)],
 	"gz-6-verbindungen/gemischt": (text) => [missing(text)],
+	"gz-6-verbindungen/vorteilhaft-alltag": (text) => {
+		const [plus, rounds, fines, minus, solved] = numbers(text);
+		expect(minus, text).toBeLessThan(0);
+		let points = solved * plus;
+		for (let round = 0; round < rounds; round++) points += fines * minus;
+		return [points];
+	},
+	"ge-1-grundbegriffe/begriff": (text) => {
+		const [, start, end] = /steht (\[?)[A-Z]{2}(\]?)\./.exec(text) ?? [];
+		const fixed = start.length + end.length;
+		return [["Gerade", "Halbgerade", "Strecke"][fixed], fixed];
+	},
 	"ge-1-grundbegriffe/strecken-auf-gerade": (text) => {
 		const [ac, bd, ad] = numbers(text);
 		// Try every place for B and C between A at 0 and D.
@@ -384,6 +492,18 @@ const SOLVE: Record<string, Solve> = {
 		expect(Math.min(x, y), "not only the first quadrant").toBeLessThan(0);
 		return [x, y];
 	},
+	"ge-6-koordinatensystem/vierter-punkt": (text) => {
+		const [ax, ay, bx, by, cx, cy] = numbers(text);
+		const [x, y] = [ax + cx - bx, ay + cy - by];
+		expect((bx - ax) * (cx - bx) + (by - ay) * (cy - by), text).toBe(0);
+		// The hint says: D lies above A and as high as C.
+		expect([x, y > ay, y], text).toEqual([ax, true, cy]);
+		return [x, y];
+	},
+	"ge-7-winkel/winkelart": (text) => {
+		const [small] = numbers(text);
+		return [search((wide) => wide > 180 && wide + small === 360)];
+	},
 	"ge-7-winkel/uhr": (text) => {
 		const [, h1, m1, h2, m2] = (/von (\d+):(\d+) Uhr bis (\d+):(\d+) Uhr/.exec(text) ?? []).map(Number);
 		return [((h2 * 60 + m2 - h1 * 60 - m1) * 360) / 60];
@@ -394,6 +514,20 @@ const SOLVE: Record<string, Solve> = {
 			if (180 - small === (text.includes("-mal") ? small * by : small + by)) return [small];
 		return [];
 	},
+	"ge-8-winkelpaare/alle-vier": (text) => {
+		const [pair] = numbers(text);
+		return [(360 - pair) / 2];
+	},
+	"ge-9-koerper/zaehlen": (text) => {
+		const [models] = numbers(text);
+		const [, name, base] = /Knetkugeln: (\S+)(?: \((\S+)(?:seitig|eckig)\))?\. Jede/.exec(text) ?? [];
+		const n = base ? WORDS.indexOf(base) : 4;
+		expect(["Prisma", "Pyramide", "Würfel", "Quader"], text).toContain(name);
+		expect(n, text).toBeGreaterThan(2);
+		// Bottom, top or tip, and what joins them.
+		const [edges, corners] = name === "Pyramide" ? [n + n, n + 1] : [n + n + n, n + n];
+		return [models * edges, models * corners];
+	},
 	"ge-9-koerper/erkennen": (text) => {
 		const [e, k, f] = text.includes("Prisma") ? [6, 9, 5] : [8, 12, 6];
 		const cuts = text.includes("einer Ecke") ? 1 : numbers(text)[0];
@@ -403,16 +537,44 @@ const SOLVE: Record<string, Solve> = {
 		expect(after.Ecken - after.Kanten + after.Flächen, "Euler").toBe(2);
 		return [after[/Wie viele (\S+) hat/.exec(text)?.[1] as keyof typeof after]];
 	},
+	"ge-10-netze/kantenlaenge": (text) => {
+		const [a, b, c] = numbers(text);
+		return [[a, b, c, a, b, c, a, b, c, a, b, c].reduce((sum, edge) => sum + edge, 0)];
+	},
+	"ge-10-netze/netzmasse": (text) => {
+		const [, long, high, deep] = (/(\d+) cm lang, (\d+) cm hoch und (\d+) cm tief/.exec(text) ?? []).map(Number);
+		expect(text).toContain("vier Rechtecke nebeneinander, der Deckel über dem vorderen, der Boden darunter");
+		// Front, side, back, side in a row; lid, front, bottom in a column.
+		return [long + deep + long + deep, deep + high + deep];
+	},
 	"ge-11-schraegbild/tiefe": (text) => {
 		const [wide, high, drawn] = numbers(text);
 		const deep = drawn + drawn;
 		return [deep, 4 * wide + 4 * high + 4 * deep];
+	},
+	"ge-11-schraegbild/kanten-im-bild": (text) => {
+		const deep = Number(/Tiefe (\d+) cm/.exec(text)?.[1]);
+		return [deep / 2, deep / 2 + deep / 2 + deep / 2 + deep / 2];
 	},
 	"ge-12-kopfgeometrie/spielwuerfel": (text) => {
 		const [dice, top] = numbers(text);
 		let hidden = 7 - top;
 		for (let i = 1; i < dice; i++) hidden += 7;
 		return [hidden];
+	},
+	"ge-12-kopfgeometrie/netz-oder-nicht": (text) => {
+		const [, ...f] =
+			/Flächen (\d), (\d), (\d) und (\d) in einer Reihe, die (\d) über der (\d) und die (\d) unter der (\d)\. .* der (\d) gegenüber/
+				.exec(text)?.map(Number) ?? [];
+		// The row goes round the cube, the other two close it above and below.
+		const sides = new Map<number, number[]>([
+			[f[0], [1, 0, 0]], [f[1], [0, 1, 0]], [f[2], [-1, 0, 0]], [f[3], [0, -1, 0]],
+			[f[4], [0, 0, 1]], [f[6], [0, 0, -1]],
+		]);
+		expect([...sides.keys()].sort(), text).toEqual([1, 2, 3, 4, 5, 6]);
+		const asked = sides.get(f[8]) ?? [];
+		const hit = [...sides].find(([, side]) => side.every((v, i) => v + asked[i] === 0));
+		return [hit?.[0] ?? 0];
 	},
 	"gr-1-masszahl-schaetzen/einheit-waehlen": (text) => {
 		const n = numbers(text);
@@ -439,10 +601,22 @@ const SOLVE: Record<string, Solve> = {
 		const up = h * 60 + min - walk - ready;
 		return [Math.floor(up / 60), up % 60];
 	},
+	"gr-3-geld-zeit-hohlmass/geld-hohlmass": (text) => {
+		const [litres, bottle] = numbers(text);
+		let full = 0;
+		for (let left = litres * 1000; left >= bottle; left -= bottle) full++;
+		return [full];
+	},
 	"gr-4-schreibweisen/komma-kleine-einheit": (text) => {
 		const [first, whole, small] = numbers(text);
 		const base = / km | kg /.test(text) ? 1000 : 100;
 		return [Math.round(first * base) - whole * base - small];
+	},
+	"gr-4-schreibweisen/alltagsbruch": (text) => {
+		const [, times, part, from, to] = /(\d+)-mal (.) (\w+)\. .* in (\w+)\?/.exec(text) ?? [];
+		const quarters = { "¼": 1, "½": 2, "¾": 3 }[part] ?? Number.NaN;
+		const units: Record<string, number> = { "kg g": 1000, "l ml": 1000, "km m": 1000, "h min": 60 };
+		return [(Number(times) * quarters * units[`${from} ${to}`]) / 4];
 	},
 	"gr-5-massstab/karte-wirklichkeit": (text) => {
 		const [, from, cm, , to] = numbers(text);
@@ -460,6 +634,11 @@ const SOLVE: Record<string, Solve> = {
 		const best = optionsOf(task).filter(fits)[0];
 		return [best, size(best)[0]];
 	},
+	"gr-5-massstab/massstab-bestimmen": (text, task) => {
+		const [real, image] = numbers(text);
+		expect(image, text).toBeGreaterThan(real);
+		return [only(task, (o) => o === "Vergrößerung"), search((n) => n * real === image)];
+	},
 	"gr-6-dreisatz/preis": (text) => {
 		const [n, total, euro] = numbers(text);
 		let [count, left] = [0, euro * 100];
@@ -468,6 +647,15 @@ const SOLVE: Record<string, Solve> = {
 			count++;
 		}
 		return [count, left];
+	},
+	"gr-6-dreisatz/strecke": (text, task) => {
+		if (text.includes("Drucker")) {
+			const [pages, seconds, wanted] = numbers(text);
+			return [only(task, (o) => o.startsWith("ja, ")), (seconds * wanted) / pages];
+		}
+		const [age, size, later] = numbers(text);
+		expect(later, text).toBe(2 * age);
+		return [only(task, (o) => o.startsWith("nein, Kinder wachsen nicht")), size + size];
 	},
 	"gr-7-sachaufgaben/packungen": (text) => {
 		const [children, each, size] = numbers(text);
@@ -484,6 +672,10 @@ const SOLVE: Record<string, Solve> = {
 		expect(long, text).toBeGreaterThan(wide);
 		// Both borders, without the long side of each that lies inside.
 		return [2 * (long + wide + long + wide) - long - long];
+	},
+	"uf-1-umfang/seite-rueckwaerts": (text) => {
+		const [fence, long] = numbers(text);
+		return [search((wide) => long + wide + long + wide === fence)];
 	},
 	"uf-2-umfang-vielecke/vieleck": (text) => {
 		const [, shape, word] = /Ein (\S+)eck mit (\S+) gleich langen/.exec(text) ?? [];
@@ -502,6 +694,12 @@ const SOLVE: Record<string, Solve> = {
 		expect(after, text).toBeGreaterThan(0);
 		return [before + deep + wide + deep + after + short + long + short];
 	},
+	"uf-3-flaechen-vergleichen/kaestchen-zaehlen": (text, task) => {
+		const [tiles, each, b] = numbers(text);
+		const a = tiles * each;
+		const name = a > b ? "Boden A" : a < b ? "Boden B" : "keiner";
+		return [only(task, (o) => o.startsWith(name)), a];
+	},
 	"uf-3-flaechen-vergleichen/fliesen": (text) => {
 		const [a, b, c, d, e, f] = numbers(text);
 		return [(a * b - c * d) / (e * f)];
@@ -509,6 +707,10 @@ const SOLVE: Record<string, Solve> = {
 	"uf-4-flaecheneinheiten/umrechnen": (text) => {
 		const [amount, each] = numbers(text);
 		return [(amount * 100) / each];
+	},
+	"uf-4-flaecheneinheiten/vergleichen-addieren": (text) => {
+		const [hectares, meadow] = numbers(text);
+		return [search((field) => meadow + field === hectares * 100)];
 	},
 	"uf-5-flaeche-rechteck/flaeche-berechnen": (text) => {
 		const [long, wide, times, again] = numbers(text);
@@ -518,6 +720,11 @@ const SOLVE: Record<string, Solve> = {
 		for (let row = 0; row < times; row++)
 			for (let column = 0; column < again; column++) area += long * wide;
 		return [area];
+	},
+	"uf-5-flaeche-rechteck/seite-aus-flaeche": (text) => {
+		const [area] = numbers(text);
+		const side = search((n) => n * n === area);
+		return [side, side + side + side + side];
 	},
 	"uf-6-zusammengesetzt/l-form": (text) => {
 		const [long, wide, lawn, bed] = numbers(text);
@@ -539,18 +746,53 @@ const SOLVE: Record<string, Solve> = {
 		};
 		return [numbers(text)[0] - count("beim Hund") - count("bei der Katze")];
 	},
-	"da-3-verzerrungen/fehler-finden": (text) => {
-		const [start, a, b] = numbers(text);
-		return [(b - start) / (a - start)];
+	"da-1-diagramme/saeule-einteilung": (text, task) => {
+		const [strokes, ...values] = numbers(text).reverse();
+		expect(values, text).toHaveLength(3);
+		// The highest column needs most of the lines, but not many more.
+		const lines = (o: string) => Math.max(...values) / numbers(o)[0];
+		return [only(task, (o) => lines(o) >= strokes / 2 && lines(o) <= strokes * 1.2)];
+	},
+	"da-2-vierfeldertafel/fehlender-wert": (text) => {
+		const [all, bus, girls, girlsBus] = numbers(text);
+		const cells = { girlsBike: girls - girlsBus, boysBus: bus - girlsBus };
+		const boysBike = all - girlsBus - cells.girlsBike - cells.boysBus;
+		expect(Math.min(cells.girlsBike, cells.boysBus, boysBike), text).toBeGreaterThan(0);
+		return [boysBike];
+	},
+	"da-2-vierfeldertafel/fragen": (text, task) => {
+		const [bus, bike] = numbers(text);
+		const more = (o: string) => /(\d+) Kind(?:er)? mehr mit dem (Bus|Fahrrad)/.exec(o);
+		return [
+			bus + bike,
+			only(
+				task,
+				(o) => {
+					if (bus === bike) return o === "Beide Gruppen sind gleich groß.";
+					const [, n, how] = more(o) ?? [];
+					return Number(n) === (how === "Bus" ? bus - bike : bike - bus);
+				},
+				1,
+			),
+		];
 	},
 	"da-3-verzerrungen/wirkung": (text) => {
 		const [a, b, start] = numbers(text);
 		expect(a - start, "looks twice as high").toBe(2 * (b - start));
 		return [a === 2 * b ? "ja" : "nein", b + b];
 	},
+	"da-3-verzerrungen/fehler-finden": (text) => {
+		const [start, a, b] = numbers(text);
+		return [(b - start) / (a - start)];
+	},
 };
 
 describe("the bonus tasks, calculated a second time from their words", () => {
+	it("knows every generator of the package", () => {
+		expect(Object.keys(SOLVE)).toEqual(
+			ALL_LESSONS.flatMap((l) => l.exercises.map((g) => `${l.id}/${g.id}`)),
+		);
+	});
 	it.each(Object.keys(SOLVE))("%s", (key) => {
 		const [lessonId, id] = key.split("/");
 		const make = ALL_LESSONS.find((l) => l.id === lessonId)?.exercises.find(
@@ -575,6 +817,33 @@ describe("the bonus tasks, calculated a second time from their words", () => {
 			if (!same) wrong.push(`${text} → ${mine} / ${given}`);
 		}
 		expect(wrong.slice(0, 3)).toEqual([]);
+	});
+	it("names every answer in the solution it shows", () => {
+		const open = new Set<string>();
+		let seen = 0;
+		for (const lesson of ALL_LESSONS)
+			for (const { id, make } of lesson.exercises)
+				for (const level of [1, 2] as const)
+					for (let seed = 1; seed <= 100; seed++) {
+						const { fields, steps } = make(createRng(seed), level);
+						if (fields.length < 2) continue;
+						seen++;
+						const way = strip(steps.join(" ")).replace(/\s+/g, " ").toLowerCase();
+						const shown = [...numbers(way), ...(way.match(/:\d\d/g) ?? []).map((m) => Number(m.slice(1)))];
+						for (const field of fields) {
+							const named =
+								field.kind === "number"
+									? shown.includes(Number(field.answer))
+									: strip(field.options[field.correctIndex])
+											.toLowerCase()
+											.replace(/\.$/, "")
+											.split(", ")
+											.some((part) => way.includes(part));
+							if (!named) open.add(`${lesson.id}/${id} level ${level}: ${field.label}`);
+						}
+					}
+		expect([...open]).toEqual([]);
+		expect(seen).toBeGreaterThan(500);
 	});
 	it("keeps a number or an equation with a gap on one line", () => {
 		const open = new Set<string>();

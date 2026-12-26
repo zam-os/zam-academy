@@ -287,7 +287,7 @@ const flaechenVergleichen = L(3, {
           [pick("Größer ist …", ["Boden A", "Boden B", "keiner, sie sind gleich groß"], verdict), num("Karos von Boden A:", c2 * size, "", 0)],
           "Rechne beide auf dieselbe Einheit um.",
           `${c2} · ${size} = ${c2 * size} Karos. Boden B hat ${karosB} Karos.`,
-          ["Boden A ist größer.", "Boden B ist größer.", "Beide Böden sind gleich groß."][verdict],
+          ["Boden A ist größer.", "Boden B ist größer.", "Keiner ist größer, beide Böden sind gleich groß."][verdict],
           { c2, size, karosB },
         );
       },

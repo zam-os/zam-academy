@@ -499,7 +499,13 @@ const zweiKreise = L(5, {
           `Zwei Rasensprenger stehen ${gap} m auseinander. Der eine wässert im Umkreis von ${big} m, der andere im Umkreis von ${small} m. Wie viele Punkte haben die beiden Kreisränder gemeinsam?`,
           [num("Punkte:", points, "", 0)],
           "Vergleiche den Abstand mit der Summe und dem Unterschied der Radien.",
-          `Summe ${big + small} m, Unterschied ${big - small} m, Abstand ${gap} m.`,
+          `Summe ${big + small} m, Unterschied ${big - small} m, Abstand ${gap} m. ${
+            gap > big + small ? "Der Abstand ist größer als die Summe: Die Kreise liegen getrennt."
+            : gap === big + small ? "Der Abstand ist genau die Summe: Die Kreise berühren sich von außen."
+            : gap > big - small ? "Der Abstand liegt zwischen Unterschied und Summe: Die Kreise schneiden sich."
+            : gap === big - small ? "Der Abstand ist genau der Unterschied: Der kleine Kreis berührt den großen von innen."
+            : "Der Abstand ist kleiner als der Unterschied: Der kleine Kreis liegt ganz im großen."
+          }`,
           `Sie haben ${points === 0 ? "keinen Punkt" : points === 1 ? "1 Punkt" : "2 Punkte"} gemeinsam.`,
           { a, b, d },
         );
