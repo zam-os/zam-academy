@@ -1,14 +1,15 @@
 // The building site beside the tasks: the lesson's building grows with every
-// solved order and task. Level 2 hangs lamps on the finished house.
-import type { DifficultyLevel, Lesson } from "../model/types";
+// solved order and task. The bonus hangs lamps on the finished house.
+import type { Lesson } from "../model/types";
 import { building, buildingName } from "./buildings";
 import { AMBER, box, dot, INK, line, stroke, times } from "./scenes/ink";
 import { at } from "./scenes/picture";
 import {
+	bonusPages,
 	type Evidence,
 	goalsReached,
 	pageSolved,
-	practicePages,
+	requiredPages,
 	studioDone,
 } from "./stars";
 
@@ -17,24 +18,20 @@ const [WIDE, HIGH, GROUND, SCALE] = [300, 250, 226, 1.72];
 export interface Site {
 	/** Built share of the house, 0 to 1. */
 	built: number;
-	/** Solved tasks of level 2, and how many there are. */
+	/** Solved bonus tasks, and how many there are. */
 	lamps: [number, number];
 }
-export function siteOf(
-	progress: Evidence,
-	lesson: Lesson,
-	level: DifficultyLevel,
-): Site {
-	const solved = (of: DifficultyLevel) =>
-		practicePages(lesson, of).filter((page) =>
-			pageSolved(progress, lesson.id, of, page),
-		).length;
-	const parts = lesson.lab.goals.length + practicePages(lesson, level).length;
+export function siteOf(progress: Evidence, lesson: Lesson): Site {
+	const solved = (pages: number[]) =>
+		pages.filter((page) => pageSolved(progress, lesson, page)).length;
+	const required = requiredPages(lesson);
+	const bonus = bonusPages(lesson);
+	const parts = lesson.lab.goals.length + required.length;
 	return {
 		built: studioDone(progress, lesson)
 			? 1
-			: (goalsReached(progress, lesson) + solved(level)) / parts,
-		lamps: [solved(2), practicePages(lesson, 2).length],
+			: (goalsReached(progress, lesson) + solved(required)) / parts,
+		lamps: [solved(bonus), bonus.length],
 	};
 }
 const slice = (id: string, art: string, from: number, to: number): string =>

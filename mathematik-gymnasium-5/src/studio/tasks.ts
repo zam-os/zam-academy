@@ -4,25 +4,24 @@ import { checkTask, wrongAnswerHint } from "../exercises/checker";
 import { shuffleTaskChoices } from "../exercises/choice-order";
 import { quizOrder } from "../exercises/quiz-order";
 import { createRng, seedFrom } from "../exercises/rng";
-import type {
-	AnswerField,
-	DifficultyLevel,
-	ExerciseTask,
-	Lesson,
-} from "../model/types";
+import type { AnswerField, ExerciseTask, Lesson } from "../model/types";
 import { replay } from "../motion";
 import { esc } from "../practice";
 import { narrow, praise, rich, units } from "./rich";
+import { BONUS_TASKS, isBonus, placeOf } from "./stars";
 import type { StudioLesson } from "./types";
 
-/** Task number `attempt` for one place; each place keeps its kind of task. */
+/** Task number `attempt` for one page; each page keeps its kind of task. */
 export function makeTask(
 	lesson: Lesson,
-	level: DifficultyLevel,
-	place: number,
+	page: number,
 	attempt: number,
 ): ExerciseTask {
-	const generator = lesson.exercises[(place - 1) % lesson.exercises.length];
+	const { level, place } = placeOf(lesson, page);
+	const kinds = lesson.exercises;
+	// The bonus takes the last kinds of a lesson, the tasks go round all of them.
+	const first = isBonus(lesson, page) ? kinds.length - BONUS_TASKS : 0;
+	const generator = kinds[(first + place - 1) % kinds.length];
 	const rng = createRng(seedFrom(`${lesson.id}:${level}:${attempt}`));
 	return shuffleTaskChoices(generator.make(rng, level), rng);
 }
@@ -39,7 +38,6 @@ export interface PracticeHost {
 	body: HTMLElement;
 	lesson: Lesson;
 	studio: StudioLesson;
-	level: DifficultyLevel;
 	page: number;
 	attempt: () => number;
 	say: (html: string, tone: "good" | "hint" | "plain") => void;
@@ -52,10 +50,10 @@ const buttonsIn = (body: HTMLElement): HTMLButtonElement[] => [
 ];
 /** A star waits only for the first right answer; more tasks may follow. */
 function quickCheck(host: PracticeHost): void {
-	const { body, lesson, studio, level, say } = host;
+	const { body, lesson, studio, say } = host;
 	const { quiz } = lesson;
 	const order = quizOrder(lesson);
-	body.innerHTML = `<h2 class="question">${narrow(quiz.question)}</h2>${level === 1 ? `<p class="tip"><b>Tipp</b> ${rich(studio.tip)}</p>` : ""}${answers(order.map((i) => quiz.options[i]))}`;
+	body.innerHTML = `<h2 class="question">${narrow(quiz.question)}</h2><p class="tip"><b>Tipp</b> ${rich(studio.tip)}</p>${answers(order.map((i) => quiz.options[i]))}`;
 	const wrong = quiz.options
 		.map((_, i) => i)
 		.filter((i) => i !== quiz.correctIndex);
@@ -83,14 +81,24 @@ const wayHtml = (task: ExerciseTask): string =>
 	`<div class="worked"><h3>Rechenweg</h3><ol>${task.steps.map((step) => `<li>${units(step)}</li>`).join("")}</ol></div>`;
 
 export function drawPractice(host: PracticeHost): void {
-	const { body, lesson, level, page, say } = host;
+	const { body, lesson, page, say } = host;
 	if (page === 0) {
 		quickCheck(host);
 		return;
 	}
-	const key = `${lesson.id}:${level}:${page}`;
+	const key = `${lesson.id}:${page}`;
+	/** Some kinds have few questions; the open row never shows one twice. */
+	const asked = (task: ExerciseTask): boolean =>
+		[...opened].some(
+			([other, { task: shown }]) =>
+				other.startsWith(`${lesson.id}:`) &&
+				shown.prompt === task.prompt &&
+				shown.steps[0] === task.steps[0],
+		);
 	const fresh = (): Open => {
-		const task = makeTask(lesson, level, page, host.attempt());
+		let task = makeTask(lesson, page, host.attempt());
+		for (let i = 0; i < 12 && asked(task); i++)
+			task = makeTask(lesson, page, host.attempt());
 		return { task, inputs: task.fields.map(() => ""), state: "open" };
 	};
 	const open = opened.get(key) ?? fresh();
@@ -107,7 +115,7 @@ export function drawPractice(host: PracticeHost): void {
 			?.focus({ preventScroll: true });
 	};
 	body.innerHTML = `<h2 class="question">${units(task.prompt)}</h2>${task.given.length ? `<ul>${task.given.map((line) => `<li>${units(line)}</li>`).join("")}</ul>` : ""}${
-		level === 1 && task.formulaHint
+		!isBonus(lesson, page) && task.formulaHint
 			? `<p class="tip"><b>Tipp</b> ${units(task.formulaHint)}</p>`
 			: ""
 	}<form class="task-form" id="task-form" novalidate>${quick ? `<p class="ask">${quick.label}</p>${answers(quick.options)}` : task.fields.map((field, i) => fieldHtml(field, i, open)).join("")}<div class="task-buttons">${

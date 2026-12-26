@@ -13,7 +13,7 @@ import {
 	STORAGE_KEY,
 	saveProgress,
 } from "./storage/progress";
-import type { DifficultyLevel, Lesson } from "./model/types";
+import type { Lesson } from "./model/types";
 import { studioLesson } from "./studio/content";
 import {
 	forgetPlace,
@@ -103,7 +103,7 @@ function navigate(id?: string): void {
 	} else view = id === "reference" ? "reference" : "path";
 	const hash =
 		view === "lesson"
-			? `#lesson=${id}&level=${progress.difficultyLevel}`
+			? `#lesson=${id}`
 			: view === "reference"
 				? "#view=reference"
 				: "";
@@ -113,8 +113,6 @@ function navigate(id?: string): void {
 	main.focus({ preventScroll: true });
 	toTop();
 }
-const levelSelect = (): string =>
-	`<label class="level-select"><span>Aufgaben</span> <select id="level"><option value="1" ${progress.difficultyLevel === 1 ? "selected" : ""}>Level 1 · mit Tipp</option><option value="2" ${progress.difficultyLevel === 2 ? "selected" : ""}>Level 2 · neu</option></select></label>`;
 function render(): void {
 	document
 		.querySelectorAll<HTMLButtonElement>("[data-view]")
@@ -141,14 +139,6 @@ function render(): void {
 				),
 		);
 	main.querySelector("#back")?.addEventListener("click", () => navigate());
-	main
-		.querySelector<HTMLSelectElement>("#level")
-		?.addEventListener("change", (event) => {
-			progress.difficultyLevel = Number(
-				(event.target as HTMLSelectElement).value,
-			) as DifficultyLevel;
-			navigate(view === "lesson" ? progress.activeLessonId : undefined);
-		});
 }
 function renderPath(): void {
 	const next = ALL_LESSONS.find((lesson) => !isComplete(progress, lesson.id));
@@ -165,7 +155,6 @@ function renderPath(): void {
 		notice: routeNotice
 			? `<p class="notice" role="status">${esc(routeNotice)}</p>`
 			: "",
-		levelSelect: levelSelect(),
 	})}<details class="lesson-more"><summary>Für Eltern und Lehrkräfte</summary><p>Jede Lektion hat fünf Schritte: entdecken, verstehen, bauen, üben, zeigen. Die App rechnet Aufgaben nach, eigene Texte bewertet sie nicht. Zeichnen mit Lineal, Zirkel und Geodreieck, Messen an echten Dingen und das Vorstellen vor der Klasse gehören zusätzlich dazu. Ein Bauwerk zeigt bearbeitete Aufgaben, kein geprüftes Wissen. Teilen sich mehrere ein Benutzerkonto, löscht am Ende den Lernstand und die Texte: ganz unten auf der Seite.</p><button type="button" class="text-button" id="practice-info">Merksätze und Ideen für draußen ansehen →</button></details>`;
 	bindWay(main, (stage) => {
 		openStop = stage;
@@ -189,23 +178,17 @@ function renderLesson(lesson: Lesson): void {
 			main,
 			progress: () => progress,
 			persist,
-			levelSelect,
 			privacyNote,
 			address: (open) =>
 				history.replaceState(
 					null,
 					"",
-					`${pageUrl()}#lesson=${lesson.id}&level=${progress.difficultyLevel}&step=${open}`,
+					`${pageUrl()}#lesson=${lesson.id}&step=${open}`,
 				),
 			arrive: () => {
 				if (isComplete(progress, lesson.id)) arrival = lesson;
 				openStop = "";
 				navigate();
-			},
-			practise: (level) => {
-				progress.difficultyLevel = level;
-				wantedStep = "practice";
-				navigate(lesson.id);
 			},
 		},
 		lesson,
@@ -227,7 +210,7 @@ function renderReference(): void {
 					)
 					.join("")}</ul></details>`,
 		).join("")}</section>
-		<section class="panel"><h2>So übst du</h2><p>Alle ${ALL_LESSONS.length} Lektionen sind frei zugänglich. Level 1 hilft dir mit Tipps. In Level 2 wendest du das Gelernte in einer neuen Situation an.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt und je einen für die Aufgaben auf Level 1 und Level 2.</p><p>Sind die Werkstatt und die Aufgaben eines Levels geschafft, steht ein neues Bauwerk in deiner Stadt. Dein Plan kommt in den Bauordner.</p></section>
+		<section class="panel"><h2>So übst du</h2><p>Alle ${ALL_LESSONS.length} Lektionen sind frei zugänglich. Beim Üben kommen erst ein Schnellcheck und drei Aufgaben mit Tipp. Danach warten zwei schwerere Aufgaben als Bonus.</p><p>In jeder Lektion sammelst du drei Sterne: einen in der Werkstatt, einen für die Aufgaben und einen für den Bonus.</p><p>Sind die Werkstatt und die Aufgaben geschafft, steht ein neues Bauwerk in deiner Stadt. Den Bonus brauchst du dafür nicht. Dein Plan kommt in den Bauordner.</p></section>
 		<section class="panel"><h2>Mit anderen und außerhalb der App</h2><ul>
 			<li>Zeichne Strecken, Lote, parallele Geraden und Kreise mit Geodreieck und Zirkel ins Heft.</li>
 			<li>Miss Winkel mit dem Geodreieck: an Türen, Dächern und Buchseiten.</li>
@@ -250,7 +233,6 @@ function applyRoute(): void {
 	const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
 	const lesson = link.lessonId ? findLesson(link.lessonId) : undefined;
 	routeNotice = "";
-	if (link.level) progress.difficultyLevel = link.level;
 	if (lesson) {
 		progress.activeLessonId = lesson.id;
 		openStop = String(stageNumber(lesson));

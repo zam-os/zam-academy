@@ -115,9 +115,9 @@ const multiplizieren = L1(1, {
         return task(
           level,
           "",
-          `Laura erhält für ${a} · ${b} das Ergebnis ${n0(claimed)}. Prüfe mit einem Überschlag: Kann das stimmen?`,
-          [pick("Ihr Ergebnis …", ["kann stimmen", "kann nicht stimmen"], wrong ? 1 : 0)],
-          "Überschlag bilden und die Größenordnung vergleichen.",
+          `Laura erhält für ${a} · ${b} das Ergebnis ${n0(claimed)}. Überschlage: Runde ${a} auf Hunderter und ${b} auf Zehner. Kann ihr Ergebnis stimmen?`,
+          [num("Überschlag:", rough, "", 0), pick("Ihr Ergebnis …", ["kann stimmen", "kann nicht stimmen"], wrong ? 1 : 0)],
+          "Bilde erst den Überschlag. Vergleiche dann, wie viele Stellen beide Zahlen haben.",
           `Überschlag: ${roundTo(a, 100)} · ${roundTo(b, 10)} = ${n0(rough)}. Lauras Ergebnis ist ${n0(claimed)}.`,
           wrong ? "Es kann nicht stimmen, es ist etwa 10-mal zu groß." : "Es kann stimmen, die Größenordnung passt.",
           { a, b },
@@ -282,19 +282,20 @@ const teilbarkeit = L1(3, {
             yes ? `Ja, ${n0(n)} ist durch ${divisor} teilbar.` : `Nein, ${n0(n)} ist nicht durch ${divisor} teilbar.`,
             { n, divisor },
           );
-        const kids = rng.pick([3, 5, 10]);
-        const raw = rng.int(100, 999);
-        const candies = raw - (raw % kids) + rng.int(0, 1);
-        const ok = candies % kids === 0;
+        const [one, two] = rng.pick([[2, 3], [3, 5], [3, 10]] as const);
+        const both = one * two;
+        // Start in the lower half between two solutions, so the next number is never the answer.
+        const more = rng.int(Math.ceil(100 / both), Math.floor(900 / both)) * both + rng.int(0, Math.floor(both / 2) - 1);
+        const marbles = more - (more % both) + both;
         return task(
           level,
           "",
-          `Eine Gruppe aus ${kids} Kindern möchte ${candies} Murmeln gerecht und ohne Rest teilen. Geht das? Entscheide mit einer Teilbarkeitsregel, ohne zu dividieren.`,
-          [pick("Geht:", ["ja", "nein"], ok ? 0 : 1)],
-          kids === 3 ? "Quersumme bilden." : "Letzte Ziffer ansehen.",
-          kids === 3 ? `Die Quersumme von ${candies} ist ${digitSum(candies)}.` : `Die letzte Ziffer von ${candies} ist ${candies % 10}.`,
-          ok ? "Ja, es geht ohne Rest." : "Nein, es bleibt ein Rest.",
-          { kids, candies },
+          `In einer Kiste sind mehr als ${more} Murmeln. ${one} Kinder können sie ohne Rest teilen, ${two} Kinder auch. Wie viele Murmeln sind es mindestens?`,
+          [num("Murmeln:", marbles, "", 0, { slips: [{ value: more - (more % one) + one, hint: `Durch ${one} ist die Zahl teilbar. Prüfe auch ${two}.` }, { value: more - (more % two) + two, hint: `Durch ${two} ist die Zahl teilbar. Prüfe auch ${one}.` }] })],
+          `Gehe von ${more} aus nach oben. Prüfe jede Zahl mit den Regeln für ${one} und für ${two}.`,
+          `${marbles} hat die letzte Ziffer ${marbles % 10} und die Quersumme ${digitSum(marbles)}. Die Zahl ist durch ${one} und durch ${two} teilbar.`,
+          `Es sind mindestens ${marbles} Murmeln.`,
+          { more, both },
         );
       },
     },
@@ -414,19 +415,17 @@ const primfaktoren = L1(4, {
             `Die Zahl heißt ${n}.`,
             { n },
           );
-        const prime = rng.pick([13, 17, 19, 23, 29, 31, 37, 41, 43, 47]);
-        const composite = rng.pick([21, 27, 33, 39, 49, 51, 57]);
-        const candidate = rng.int(0, 1) === 0 ? prime : composite;
-        const yes = isPrime(candidate);
+        const from = rng.int(1, 8) * 10, to = from + 20;
+        const primes = Array.from({ length: 19 }, (_, i) => from + 1 + i).filter(isPrime);
         return task(
           level,
           "",
-          `Tim sagt: „${candidate} ist eine Primzahl.“ Stimmt das? Prüfe zuerst die kleinen Primzahlen 2, 3, 5 und 7.`,
-          [pick("Tim hat …", ["recht", "nicht recht"], yes ? 0 : 1)],
-          "Eine Primzahl hat keinen Teiler außer 1 und sich selbst.",
-          yes ? `${candidate} lässt sich durch keine kleinere Primzahl teilen.` : `${candidate} = ${primeFactors(candidate).join(" · ")}.`,
-          yes ? `${candidate} ist eine Primzahl.` : `${candidate} ist keine Primzahl.`,
-          { candidate },
+          `Wie viele Primzahlen liegen zwischen ${from} und ${to}?`,
+          [num("Anzahl:", primes.length, "", 0)],
+          "Streiche alle Zahlen, die durch 2, 3, 5 oder 7 teilbar sind. Was übrig bleibt, ist hier eine Primzahl.",
+          `Übrig bleiben ${primes.slice(0, -1).join(", ")} und ${primes[primes.length - 1]}.`,
+          `Es sind ${primes.length} Primzahlen.`,
+          { from },
         );
       },
     },
@@ -606,16 +605,17 @@ const vorzeichen = L1(6, {
             { a, b },
           );
         }
-        const debts = rng.int(3, 12), each = rng.int(4, 30);
+        const start = -rng.int(1, 8) * 5, rate = rng.int(4, 15), minutes = rng.int(3, 12);
+        const end = start - rate * minutes;
         return task(
           level,
           "",
-          `Der Kontostand einer Kasse ändert sich an ${debts} Tagen jeweils um −${each} €. Um wie viel Euro hat er sich insgesamt geändert? Schreibe ein Produkt mit einer negativen Zahl.`,
-          [num("Änderung:", -debts * each, "€", 0, { slips: [{ value: debts * each, hint: "Das Konto wird weniger. Die Änderung muss negativ sein." }] })],
-          "Wiederholte Addition einer negativen Zahl ist ein Produkt.",
-          `${debts} · (−${each}) = ${n0(-debts * each)}.`,
-          `Die Änderung beträgt ${n0(-debts * each)} €.`,
-          { debts, each },
+          `Ein Tauchboot ist auf der Höhe ${n0(start)} m. Es sinkt in jeder Minute um ${rate} m. Nach wie vielen Minuten ist es bei ${n0(end)} m?`,
+          [num("Zeit:", minutes, "min", 0, { slips: [{ value: -minutes, hint: "Minus durch Minus ergibt Plus. Eine Zeit ist hier nie negativ." }] })],
+          "Berechne zuerst, wie weit das Boot insgesamt sinkt. Teile dann durch die Änderung in einer Minute.",
+          `Änderung: ${n0(end)} − (${n0(start)}) = ${n0(end - start)}. ${n0(end - start)} : (−${rate}) = ${minutes}.`,
+          `Es ist nach ${minutes} Minuten dort.`,
+          { start, rate, minutes },
         );
       },
     },
@@ -637,15 +637,17 @@ const vorzeichen = L1(6, {
             `Das Produkt ist ${n0(value)}.`,
             { negatives },
           );
+const x = rng.sign() * rng.int(2, 9);
+        const product = value * x;
         return task(
           level,
           "",
-          `Das Produkt ${text} wird nicht ausgerechnet. Ist sein Wert positiv oder negativ?`,
-          [pick("Der Wert ist …", ["positiv", "negativ"], negatives % 2 === 0 ? 0 : 1)],
-          "Zähle die negativen Faktoren.",
-          `${negatives === 1 ? "1 negativer Faktor" : `${negatives} negative Faktoren`}: ${negatives % 2 === 0 ? "gerade" : "ungerade"} Anzahl.`,
-          `Der Wert ist ${negatives % 2 === 0 ? "positiv" : "negativ"}.`,
-          { negatives },
+          `Welche Zahl gehört für x in das Produkt? ${text} · x = ${n0(product)}`,
+          [num("x =", x, "", 0, { slips: [{ value: -x, hint: "Der Betrag stimmt. Zähle die negativen Faktoren noch einmal." }] })],
+          "Berechne zuerst das Produkt ohne x. Dann hilft die Umkehraufgabe.",
+          `${text} = ${n0(value)}. ${n0(product)} : ${p0(value)} = ${n0(x)}.`,
+          `x = ${n0(x)}`,
+          { negatives, x },
         );
       },
     },
@@ -721,7 +723,8 @@ const rechenvorteile = L1(7, {
     {
       id: "gesetz-erkennen",
       make: (rng, level) => {
-        const a = rng.int(3, 20), b = rng.int(3, 20), d = rng.int(3, 20);
+        // Three different numbers: 5 · 5 = 5 · 5 would show no law.
+        const [a, b, d] = rng.shuffle([3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
         if (level === 1) {
           const comm = rng.int(0, 1) === 0;
           return task(
@@ -741,15 +744,16 @@ const rechenvorteile = L1(7, {
           [`(${a} · ${b}) · ${d} = ${a} · (${b} · ${d})`, true, "Faktoren darfst du beliebig zusammenfassen."],
           [`(${n0(a * b * d)} : ${b}) : ${d} = ${n0(a * b * d)} : (${b} : ${d})`, false, "Links wird nacheinander geteilt; rechts steht eine andere Rechnung."],
         ] as const;
-        const [claim, truth, why] = rng.pick(claims);
+        const [claim, , why] = rng.pick(claims.filter(([, truth]) => truth));
+        const others = claims.filter(([, truth]) => !truth).map(([text]) => text);
         return task(
           level,
           "",
-          `Stimmt die Gleichung? Entscheide mit den Rechengesetzen: ${claim}`,
-          [pick("Die Gleichung …", ["stimmt", "stimmt nicht"], truth ? 0 : 1)],
+          "Nur eine dieser Gleichungen stimmt. Welche? Entscheide mit den Rechengesetzen.",
+          [pick("Es stimmt:", [claim, ...others], 0)],
           "Kommutativ- und Assoziativgesetz gelten für Produkte, nicht für Quotienten.",
           why,
-          truth ? "Die Gleichung stimmt." : "Die Gleichung stimmt nicht.",
+          `Es stimmt: ${claim}`,
           { a, b, d },
         );
       },
@@ -1109,18 +1113,17 @@ const gleichungenMul = L1(11, {
             `x = ${n0(solution)}`,
             { form, a, b },
           );
-        const pack = rng.pick([6, 8, 12, 15]);
-        const packs = rng.int(3, 24);
-        const total = pack * packs;
+        const minus = rng.int(3, 20);
+        const product = a0 * x;
         return task(
           level,
           "",
-          `Für ein Fest werden ${total} Brezen gebraucht. Sie kommen in Tüten zu je ${pack} Stück. Stelle die Gleichung ${pack} · x = ${total} auf und löse sie.`,
-          [num("x =", packs, "", 0)],
-          "Bilde die Umkehraufgabe.",
-          `x = ${total} : ${pack} = ${packs}.`,
-          `Es sind ${packs} Tüten.`,
-          { pack, packs },
+          `Lena multipliziert eine Zahl mit ${p0(a0)}. Das Ergebnis ist genauso groß wie ${n0(product + minus)} − ${minus}. Wie heißt die Zahl?`,
+          [num("Zahl:", x, "", 0, { slips: [{ value: -x, hint: "Prüfe das Vorzeichen, indem du deine Zahl einsetzt." }, { value: product, hint: `Das ist das Ergebnis. Gefragt ist die Zahl vor dem Multiplizieren.` }] })],
+          "Rechne zuerst das Ergebnis aus. Stelle dann eine Gleichung mit x auf und bilde die Umkehraufgabe.",
+          `${n0(product + minus)} − ${minus} = ${n0(product)}. Gleichung: ${p0(a0)} · x = ${n0(product)}, also x = ${n0(product)} : ${p0(a0)}.`,
+          `Die Zahl heißt ${n0(x)}.`,
+          { a: a0, x },
         );
       },
     },
@@ -1141,15 +1144,17 @@ const gleichungenMul = L1(11, {
             { a, x },
           );
         }
+const all = a * Math.abs(x), sign = x < 0 ? -1 : 1, by = rng.sign() * Math.abs(x);
+        const result = sign * a;
         return task(
           level,
           "",
-          `Mia denkt sich eine Zahl und dividiert sie durch ${a}. Es kommt ${n0(x)} heraus. Wie heißt ihre Zahl?`,
-          [num("Zahl:", a * x, "", 0, { slips: [{ value: x, hint: "Das ist das Ergebnis. Gesucht ist die Zahl davor." }] })],
-          "Die Umkehrung von Dividieren ist Multiplizieren.",
-          `x : ${a} = ${n0(x)}, also x = ${n0(x)} · ${a}.`,
-          `Ihre Zahl ist ${n0(a * x)}.`,
-          { a, x },
+          `Mia teilt ${n0(result * by)} durch eine Zahl und erhält ${n0(result)}. Durch welche Zahl hat sie geteilt?`,
+          [num("Zahl:", by, "", 0, { slips: [{ value: -by, hint: "Der Betrag stimmt. Prüfe das Vorzeichen, indem du deine Zahl einsetzt." }, { value: result * by * result, hint: "Du hast multipliziert. Gesucht ist die Zahl, durch die Mia teilt." }] })],
+          `Schreibe die Gleichung mit x auf und überlege: ${n0(result)} mal welche Zahl ergibt ${n0(result * by)}?`,
+          `${n0(result * by)} : x = ${n0(result)}, also ${p0(result)} · x = ${n0(result * by)}. Der Betrag von x ist ${all} : ${a} = ${Math.abs(by)}.`,
+          `Sie hat durch ${n0(by)} geteilt.`,
+          { result, by },
         );
       },
     },
@@ -1360,18 +1365,23 @@ const punktVorStrich = L2(13, {
             { a, b, d },
           );
         }
-        const withBracket = (a + b) * d;
-        const needsBracket = rng.int(0, 1) === 0;
-        const target = needsBracket ? withBracket : a + b * d;
+        const factor = rng.int(4, 9), less = rng.int(2, factor - 1);
+        const terms = [
+          [`(${a} + ${b}) · ${factor} − ${less}`, (a + b) * factor - less, `(${a} + ${b}) · ${factor} − ${less} = ${a + b} · ${factor} − ${less} = ${(a + b) * factor - less}.`],
+          [`${a} + ${b} · (${factor} − ${less})`, a + b * (factor - less), `${a} + ${b} · (${factor} − ${less}) = ${a} + ${b} · ${factor - less} = ${a + b * (factor - less)}.`],
+          [`${a} + ${b} · ${factor} − ${less}`, a + b * factor - less, `${a} + ${b} · ${factor} − ${less} = ${a} + ${b * factor} − ${less} = ${a + b * factor - less}.`],
+        ] as const;
+        const right = rng.int(0, 2);
+        const [text, target, way] = terms[right];
         return task(
           level,
           "",
-          `Soll ${a} + ${b} · ${d} den Wert ${target} haben, muss dann eine Klammer gesetzt werden?`,
-          [pick("Klammer nötig:", ["ja", "nein"], needsBracket ? 0 : 1)],
-          "Berechne den Term ohne Klammer und vergleiche.",
-          `Ohne Klammer ist der Wert ${a + b * d}.`,
-          needsBracket ? `Ja: (${a} + ${b}) · ${d} = ${withBracket}.` : `Nein, der Wert stimmt bereits.`,
-          { a, b, d },
+          `Drei Terme mit denselben Zahlen: Welcher hat den Wert ${target}?`,
+          [pick("Term:", terms.map(([term]) => term), right)],
+          "Überschlage zuerst, welcher Term groß und welcher klein wird. Rechne dann nach: Klammer zuerst, Punkt vor Strich.",
+          way,
+          `Es ist der Term ${text}.`,
+          { a, b, factor, less },
         );
       },
     },
@@ -1432,14 +1442,16 @@ const distributiv = L2(14, {
         const price = rng.pick([99, 199, 299, 49, 98]);
         const round = price === 98 ? 100 : price + 1;
         const n = rng.int(3, 9);
+        const bill = price * n < 1000 ? 10 : price * n < 2000 ? 20 : 50;
+        const change = bill * 100 - price * n;
         return task(
           level,
           "",
-          `Ein Bastelset kostet ${price} ct. Du kaufst ${n} Stück. Wie viel Cent musst du zahlen? Rechne im Kopf mit dem Distributivgesetz.`,
-          [num("Preis:", price * n, "ct", 0)],
-          "Rechne mit der runden Zahl und ziehe den Unterschied wieder ab.",
-          `${n} · (${round} − ${round - price}) = ${n0(n * round)} − ${n * (round - price)}.`,
-          `Du zahlst ${n0(price * n)} ct.`,
+          `Ein Bastelset kostet ${price} ct. Du kaufst ${n} Stück und zahlst mit einem ${bill}-€-Schein. Wie viel Cent bekommst du zurück? Rechne im Kopf.`,
+          [num("Rückgeld:", change, "ct", 0, { slips: [{ value: price * n, hint: "So viel kosten die Sets. Gefragt ist das Rückgeld." }, { value: bill * 100 - n * round, hint: `Du hast mit ${round} ct gerechnet. Ein Set kostet aber ${price} ct.` }] })],
+          `Rechne zuerst mit ${round} ct und gleiche den Unterschied aus. Der Schein ist ${n0(bill * 100)} ct wert.`,
+          `${n} · (${round} − ${round - price}) = ${n0(n * round)} − ${n * (round - price)} = ${n0(price * n)}. ${n0(bill * 100)} − ${n0(price * n)} = ${n0(change)}.`,
+          `Du bekommst ${n0(change)} ct zurück.`,
           { price, n },
         );
       },
@@ -1462,19 +1474,19 @@ const distributiv = L2(14, {
             `Der Wert ist ${n0(a * sum)}.`,
             { a, b, c1 },
           );
-        const k = rng.int(3, 12);
-        const claim = rng.int(0, 1) === 0;
-        const right = `${k} · ${b} + ${k} · ${c1}`;
-        const wrong = `${k} · ${b} + ${c1}`;
+        const rows = rng.int(6, 19), both = rng.pick([30, 40, 50]);
+        const one = rng.pick([13, 14, 17, 18, 19, 21]);
+        const other = both - one;
+        const taken = rng.int(12, 95);
         return task(
           level,
           "",
-          `Stimmt diese Umformung? ${k} · (${b} + ${c1}) = ${claim ? right : wrong}`,
-          [pick("Die Umformung …", ["stimmt", "stimmt nicht"], claim ? 0 : 1)],
-          "Der Faktor vor der Klammer muss mit jedem Summanden multipliziert werden.",
-          claim ? "Beide Summanden werden mit dem Faktor multipliziert." : `Der Summand ${c1} wurde nicht multipliziert.`,
-          claim ? "Die Umformung stimmt." : "Die Umformung stimmt nicht.",
-          { k, b, c1 },
+          `Für ein Konzert stehen links ${rows} Reihen mit je ${one} Stühlen, rechts ${rows} Reihen mit je ${other} Stühlen. ${taken} Stühle sind schon besetzt. Wie viele sind frei? Rechne geschickt.`,
+          [num("Frei:", rows * both - taken, "", 0, { slips: [{ value: rows * both, hint: "So viele Stühle sind es insgesamt. Zieh noch die besetzten ab." }] })],
+          "In jeder Reihe stehen links und rechts zusammen immer gleich viele Stühle. Klammere die Anzahl der Reihen aus.",
+          `${rows} · ${one} + ${rows} · ${other} = ${rows} · (${one} + ${other}) = ${rows} · ${both} = ${n0(rows * both)}. ${n0(rows * both)} − ${taken} = ${n0(rows * both - taken)}.`,
+          `${n0(rows * both - taken)} Stühle sind frei.`,
+          { rows, one, other, taken },
         );
       },
     },

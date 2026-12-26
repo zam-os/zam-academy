@@ -1,5 +1,3 @@
-import type { DifficultyLevel } from "../model/types";
-
 /** Where this app is served; every ZAM card about it cites a lesson here. */
 export const ZAM_ACADEMY_APP_URL =
   "https://academy.zam-os.org/mathematik-gymnasium-5/";
@@ -23,13 +21,12 @@ export function zamEnrolRequest(): string {
 
 export interface ParsedTrainingDeepLink {
   lessonId?: string;
-  level?: DifficultyLevel;
 }
 
 /**
- * Reads `#lesson=<lesson id>` (as ZAM cards cite it), optionally with
- * `level=1|2`, from the URL hash or query. The caller checks that the
- * lesson exists.
+ * Reads `#lesson=<lesson id>` (as ZAM cards cite it) from the URL hash or
+ * query. The caller checks that the lesson exists. A `level=1|2` from an older
+ * link has no meaning any more and is ignored.
  */
 export function parseTrainingDeepLink(
   hash: string,
@@ -45,10 +42,6 @@ export function parseTrainingDeepLink(
   const rawLesson = params.get("lesson")?.trim();
   if (rawLesson && /^[a-z0-9-]{1,64}$/.test(rawLesson)) {
     result.lessonId = rawLesson;
-  }
-  const rawLevel = params.get("level")?.trim();
-  if (rawLevel === "1" || rawLevel === "2") {
-    result.level = Number(rawLevel) as DifficultyLevel;
   }
   return result;
 }

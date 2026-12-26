@@ -7,7 +7,7 @@ import {
 	enumerateLabGrid,
 } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
-import type { DifficultyLevel, LabValues, Lesson } from "../src/model/types";
+import type { ExerciseTask, LabValues, Lesson } from "../src/model/types";
 import {
 	completion,
 	freshProgress,
@@ -26,7 +26,14 @@ import { planPage } from "../src/studio/folder";
 import { plain, rich } from "../src/studio/rich";
 import { siteHtml, siteOf } from "../src/studio/site";
 import { type Picture, pictureHtml } from "../src/studio/scenes/picture";
-import { placeKey, practicePages, starsOf } from "../src/studio/stars";
+import {
+	bonusPages,
+	placeKey,
+	practicePages,
+	requiredPages,
+	starsOf,
+	tasksSolved,
+} from "../src/studio/stars";
 import { makeTask } from "../src/studio/tasks";
 import type { Explore } from "../src/studio/types";
 import { AREAS, STOPS, type WayState, wayHtml } from "../src/studio/way";
@@ -38,7 +45,6 @@ const lessonOf = (id: string): Lesson => {
 	if (!lesson) throw new Error(`Missing lesson ${id}`);
 	return lesson;
 };
-const LEVELS: DifficultyLevel[] = [1, 2];
 const words = (text: string): number => text.split(/\s+/).length;
 const pages = STUDIO.map((studio) => ({
 	id: studio.id,
@@ -166,38 +172,100 @@ describe("the step-by-step form", () => {
 });
 
 describe("practice tasks", () => {
-	it("gives every level three places with at least two kinds of tasks", () => {
+	/** The kinds of tasks behind these pages, by the generators they call. */
+	const kindsOf = (lesson: Lesson, pages: number[]): [string, number][] =>
+		pages.map((page) => {
+			const calls: [string, number][] = [];
+			const exercises = lesson.exercises.map((g) => ({
+				...g,
+				make: (...[rng, level]: Parameters<typeof g.make>): ExerciseTask => {
+					calls.push([g.id, level]);
+					return g.make(rng, level);
+				},
+			}));
+			makeTask({ ...lesson, exercises }, page, 1);
+			expect(calls).toHaveLength(1);
+			return calls[0];
+		});
+	it("has three tasks with a tip and two harder bonus tasks of different kinds", () => {
+		for (const lesson of ALL_LESSONS) {
+			expect(practicePages(lesson)).toEqual([0, 1, 2, 3, 4, 5]);
+			const tasks = kindsOf(lesson, requiredPages(lesson).slice(1));
+			const bonus = kindsOf(lesson, bonusPages(lesson));
+			expect(tasks.map(([, level]) => level)).toEqual([1, 1, 1]);
+			expect(bonus.map(([, level]) => level)).toEqual([2, 2]);
+			// All kinds of a lesson come up in the tasks, and two in the bonus.
+			expect(new Set(tasks.map(([id]) => id)).size, lesson.id).toBe(
+				lesson.exercises.length,
+			);
+			expect(new Set(bonus.map(([id]) => id)).size, lesson.id).toBe(2);
+		}
+	});
+	it("gives a tip to every task and none to the bonus, which has a hint instead", () => {
 		for (const lesson of ALL_LESSONS)
-			for (const level of LEVELS) {
-				const places = practicePages(lesson, level).filter((page) => page > 0);
-				expect(places).toEqual([1, 2, 3]);
-				const kinds = places.map(
-					(place) =>
-						lesson.exercises[(place - 1) % lesson.exercises.length].id,
+			for (const page of practicePages(lesson).slice(1))
+				for (let attempt = 1; attempt <= 12; attempt++) {
+					const task = makeTask(lesson, page, attempt);
+					const where = `${lesson.id}:${page}`;
+					expect(Boolean(task.formulaHint), where).toBe(page <= 3);
+					expect(task.feedbackHint?.length, where).toBeGreaterThan(
+						page <= 3 ? 10 : 20,
+					);
+				}
+	});
+	it("has no bonus task that is only a guess between two buttons", () => {
+		const guesses = ALL_LESSONS.flatMap((lesson) =>
+			bonusPages(lesson)
+				.filter((page) =>
+					Array.from({ length: 40 }, (_, i) =>
+						makeTask(lesson, page, i + 1),
+					).some(
+						({ fields: [field, ...more] }) =>
+							!more.length &&
+							field.kind === "choice" &&
+							field.options.length < 3,
+					),
+				)
+				.map((page) => `${lesson.id}:${page}`),
+		);
+		expect(guesses).toEqual([]);
+	});
+	it("asks the bonus in other words than the tasks", () => {
+		const frame = (task: ExerciseTask) =>
+			task.prompt.replace(/<[^>]*>/g, " ").replace(/[\d.,−]+/g, "#");
+		const same = ALL_LESSONS.flatMap((lesson) => {
+			const frames = (pages: number[]) =>
+				new Set(
+					pages.flatMap((page) =>
+						Array.from({ length: 30 }, (_, i) =>
+							frame(makeTask(lesson, page, i + 1)),
+						),
+					),
 				);
-				expect(new Set(kinds).size, lesson.id).toBeGreaterThan(1);
-			}
+			const tasks = frames(requiredPages(lesson).slice(1));
+			return [...frames(bonusPages(lesson))]
+				.filter((text) => tasks.has(text))
+				.map((text) => `${lesson.id}: ${text}`);
+		});
+		expect(same).toEqual([]);
 	});
 	it("makes the same task from the same numbers and new ones after that", () => {
 		for (const lesson of ALL_LESSONS)
-			for (const level of LEVELS)
-				for (const place of [1, 2, 3]) {
-					const prompts = Array.from(
-						{ length: 12 },
-						(_, attempt) => makeTask(lesson, level, place, attempt + 1).prompt,
-					);
-					expect(makeTask(lesson, level, place, 1).prompt).toBe(prompts[0]);
-					expect(
-						new Set(prompts).size,
-						`${lesson.id}:${level}:${place}`,
-					).toBeGreaterThan(1);
-				}
+			for (const page of practicePages(lesson).slice(1)) {
+				const drawn = Array.from({ length: 12 }, (_, attempt) => {
+					const { prompt, given, fields } = makeTask(lesson, page, attempt + 1);
+					return JSON.stringify([prompt, given, fields]);
+				});
+				const { prompt, given, fields } = makeTask(lesson, page, 1);
+				expect(JSON.stringify([prompt, given, fields])).toBe(drawn[0]);
+				expect(new Set(drawn).size, `${lesson.id}:${page}`).toBeGreaterThan(1);
+			}
 	});
 	it("writes large numbers in groups of three and one thing in the singular", () => {
 		for (const lesson of ALL_LESSONS)
-			for (const level of LEVELS)
-				for (let attempt = 1; attempt <= 90; attempt++) {
-					const task = makeTask(lesson, level, (attempt % 3) + 1, attempt);
+			for (const page of practicePages(lesson).slice(1))
+				for (let attempt = 1; attempt <= 40; attempt++) {
+					const task = makeTask(lesson, page, attempt);
 					const text = [task.prompt, ...task.given, ...task.steps]
 						.join(" ")
 						.replace(/<[^>]*>/g, " ");
@@ -320,13 +388,11 @@ describe("pictures", () => {
 function solve(
 	progress: Progress,
 	lesson: Lesson,
-	parts: { goals?: number; levels?: DifficultyLevel[] },
+	parts: { goals?: number; pages?: number[] },
 ): void {
 	for (const goal of lesson.lab.goals.slice(0, parts.goals ?? 0))
 		recordGoal(progress, lesson.id, goal.id);
-	for (const level of parts.levels ?? [])
-		for (const page of practicePages(lesson, level))
-			recordTask(progress, lesson.id, level, page);
+	for (const page of parts.pages ?? []) recordTask(progress, lesson, page);
 }
 describe("stars and stored progress", () => {
 	const story = lessonOf("nz-6-runden");
@@ -339,10 +405,10 @@ describe("stars and stored progress", () => {
 		solve(progress, story, { goals: 3 });
 		expect(starsOf(progress, story)).toEqual([true, false, false]);
 		expect(isComplete(progress, story.id)).toBe(false);
-		solve(progress, story, { levels: [1] });
+		solve(progress, story, { pages: requiredPages(story) });
 		expect(starsOf(progress, story)).toEqual([true, true, false]);
 		expect(isComplete(progress, story.id)).toBe(true);
-		solve(progress, story, { levels: [2] });
+		solve(progress, story, { pages: bonusPages(story) });
 		expect(starsOf(progress, story)).toEqual([true, true, true]);
 	});
 	it("keeps everything stored before the redesign", () => {
@@ -353,19 +419,23 @@ describe("stars and stored progress", () => {
 		expect(old.quizDone).toEqual(ids);
 		expect(Object.values(old.labGoals).flat()).toHaveLength(165);
 		const progress = parseProgress(JSON.stringify(old));
-		const { celebratedLessonIds, celebratedStageIds, ...kept } = old;
+		const { celebratedLessonIds, celebratedStageIds, difficultyLevel, ...kept } =
+			old;
+		expect(difficultyLevel).toBe(2);
 		expect(celebratedLessonIds).toHaveLength(55);
 		expect(celebratedStageIds).toHaveLength(4);
 		expect(progress).toEqual({
 			...freshProgress(),
 			...kept,
 			places: ids.flatMap((id) =>
-				LEVELS.flatMap((level) =>
+				([1, 2] as const).flatMap((level) =>
 					[1, 2, 3].map((place) => placeKey(id, level, place)),
 				),
 			),
 		});
 		expect(completion(progress).completed).toBe(55);
+		for (const lesson of ALL_LESSONS)
+			expect(starsOf(progress, lesson), lesson.id).toEqual([true, true, true]);
 		// A child in the middle of a lesson keeps each solved task as well.
 		const half = parseProgress(
 			JSON.stringify({ ...old, solved: { [story.id]: { 1: 2, 2: 0 } } }),
@@ -373,16 +443,22 @@ describe("stars and stored progress", () => {
 		expect(half.places).toEqual([`${story.id}:1:1`, `${story.id}:1:2`]);
 		expect(starsOf(half, story)).toEqual([true, false, false]);
 	});
-	it("keeps a finished lesson finished when the level changes", () => {
-		for (const level of LEVELS) {
-			const progress = freshProgress();
-			progress.difficultyLevel = level;
-			solve(progress, story, { goals: 3, levels: [level] });
-			expect(isComplete(progress, story.id)).toBe(true);
-			progress.difficultyLevel = level === 1 ? 2 : 1;
-			expect(isComplete(progress, story.id)).toBe(true);
-			expect(completion(progress).completed).toBe(1);
-		}
+	it("keeps a lesson finished that was solved on level 2 only", () => {
+		const progress = freshProgress();
+		solve(progress, story, { goals: 3 });
+		const places = [1, 2, 3].map((place) => placeKey(story.id, 2, place));
+		progress.places = places;
+		const again = parseProgress(
+			JSON.stringify({ ...progress, difficultyLevel: 2 }),
+		);
+		expect(again).not.toHaveProperty("difficultyLevel");
+		expect(isComplete(again, story.id)).toBe(true);
+		expect(starsOf(again, story)).toEqual([true, true, true]);
+		expect(siteOf(again, story)).toEqual({ built: 1, lamps: [2, 2] });
+		// The two bonus tasks alone do not replace tasks 1 to 3.
+		again.places = places.slice(0, 2);
+		expect(tasksSolved(again, story)).toBe(false);
+		expect(isComplete(again, story.id)).toBe(false);
 	});
 	it("drops unknown goals, places and settings from a damaged state", () => {
 		const { id } = story;
@@ -417,7 +493,7 @@ describe("stars and stored progress", () => {
 		recordGoal(one, story.id, first.id);
 		saveProgress(one, start);
 		recordGoal(two, story.id, second.id);
-		recordTask(two, story.id, 2, 1);
+		recordTask(two, story, bonusPages(story)[0]);
 		saveProgress(two, start);
 		const merged = parseProgress(stored.get(STORAGE_KEY) ?? null);
 		expect([...merged.labGoals[story.id]].sort()).toEqual(
@@ -432,22 +508,22 @@ describe("the building site beside the tasks", () => {
 	const lesson = lessonOf("ge-1-koordinaten");
 	it("grows with every solved order and task and is finished with the lesson", () => {
 		const progress = freshProgress();
-		const shares = [siteOf(progress, lesson, 1).built];
+		const shares = [siteOf(progress, lesson).built];
 		for (const goal of lesson.lab.goals) {
 			recordGoal(progress, lesson.id, goal.id);
-			shares.push(siteOf(progress, lesson, 1).built);
+			shares.push(siteOf(progress, lesson).built);
 		}
-		for (const page of practicePages(lesson, 1)) {
+		for (const page of requiredPages(lesson)) {
 			expect(isComplete(progress, lesson.id)).toBe(false);
-			recordTask(progress, lesson.id, 1, page);
-			shares.push(siteOf(progress, lesson, 1).built);
+			recordTask(progress, lesson, page);
+			shares.push(siteOf(progress, lesson).built);
 		}
 		expect(shares[0]).toBe(0);
 		expect(shares.at(-1)).toBe(1);
 		for (let i = 1; i < shares.length; i++)
 			expect(shares[i]).toBeGreaterThan(shares[i - 1]);
-		recordTask(progress, lesson.id, 2, 1);
-		expect(siteOf(progress, lesson, 2)).toEqual({ built: 1, lamps: [1, 3] });
+		recordTask(progress, lesson, bonusPages(lesson)[0]);
+		expect(siteOf(progress, lesson)).toEqual({ built: 1, lamps: [1, 2] });
 	});
 	it("draws every building at every stage", () => {
 		for (const own of ALL_LESSONS)
@@ -457,7 +533,7 @@ describe("the building site beside the tasks", () => {
 				[1, 0.8],
 				[1, 1],
 			]) {
-				const html = siteHtml(own, { built, lamps: [2, 3] }, before);
+				const html = siteHtml(own, { built, lamps: [1, 2] }, before);
 				expectWellFormed(html.replace(/<\/?figcaption>/g, ""));
 				expect(html).toContain(buildingName(own.id));
 				expect(html.includes("fertig!")).toBe(built === 1);
@@ -477,7 +553,6 @@ describe("the town", () => {
 			next: ALL_LESSONS[0],
 			open: "1",
 			notice: "",
-			levelSelect: "",
 			...more,
 		});
 	const count = (html: string, part: string) => html.split(part).length - 1;

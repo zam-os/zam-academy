@@ -39,8 +39,17 @@ Version 0.1 (26.12.2026, Rang 17 der [Aufwertung für Klasse 5](plans/2026-12-24
 - Die 39 Erwartungen wurden gegen die neuen Lektionen gelesen. Beim Zählprinzip (3.5) sagt das kurze Stück jetzt auch, wann es passt.
 - Die 55 Labore behalten Regler, Ziele und Zeugen, ihre Zeichnungen sind neu. In vier Laboren heißen Beschriftungen anders („Von“ statt „Von Einheit Nummer“, „Block aus 2 mal 3“ statt „Zwei Dreierreihen“). Das Rechteck in 4.10 startet mit 6 mal 2 statt 6 mal 3. Ein Zieltext und ein Merksatz (4.6) sind klarer formuliert.
 - Die Aufgabengeneratoren aller Lernbereiche wurden gelesen und wo nötig berichtigt, zum Beispiel Begründungen, die zur Aussage passen (4.6), Hinweise zu typischen Fehlern (1.5, 4.10), eine klarere Frage beim Zerlegen (4.12) und ein gezeichnetes Würfelnetz statt eines Musters aus Ziffern und Punkten (4.15).
-- Eine Lektion ist jetzt mit der Werkstatt und den Aufgaben eines Levels fertig; vorher brauchte sie Schnellcheck, Labor und beide Level. Lernstände aus Version 0.0 zählen weiter.
+- Eine Lektion ist jetzt mit der Werkstatt und den Aufgaben fertig; vorher brauchte sie Schnellcheck, Labor und beide Level. Lernstände aus Version 0.0 zählen weiter.
 - `cell.json`, `replaces-de-by.json`, `coverage.json`, Lektions-IDs und Links sind unverändert.
+
+## Bonusaufgaben statt Level 2 (Version 0.2, 26.12.2026)
+
+- Thomas hat am 26.12.2026 entschieden, dass ein Level reicht. Auf den Schnellcheck und die drei Aufgaben mit Tipp folgen in derselben Reihe zwei schwerere Bonusaufgaben ohne Tipp. Eine Lektion ist ohne den Bonus fertig.
+- Die schweren Fassungen aller Generatoren wurden gelesen. 41 von 112 sind neu geschrieben, weil sie nicht klar schwerer waren als die Pflichtaufgabe oder sich zwischen zwei Knöpfen raten ließen; sie fragen jetzt nach etwas Neuem, zum Beispiel nach dem höchsten Wert vor dem Runden (1.6), nach dem fehlenden Faktor (3.6) oder nach der Aufstehzeit (4.2).
+- `tests/bonus.test.ts` rechnet diese Aufgaben ein zweites Mal aus ihrem Wortlaut nach.
+- In derselben Reihe kommt keine Frage zweimal vor.
+- Die Generatoren behalten ihre Namen, darum stimmen die Nachweise in `coverage.json` weiter. Karten und Zuordnung sind unverändert.
+- Lernstände mit zwei Levels zählen weiter: Wer nur Level 2 gelöst hatte, behält die fertige Lektion und beide Sterne.
 
 ## Bestandsabgleich der alten Karten
 

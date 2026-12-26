@@ -118,15 +118,6 @@ const unendlich = L1(1, {
   ],
 });
 
-const FACTS: Array<[string, number]> = [
-  ["Die Erde ist im Mittel rund 149 Millionen 600 Tausend km von der Sonne entfernt", 149_600_000],
-  ["Auf der Erde leben rund 8 Milliarden Menschen", 8_000_000_000],
-  ["In Deutschland leben rund 84 Millionen Menschen", 84_000_000],
-  ["In Bayern leben rund 13 Millionen 400 Tausend Menschen", 13_400_000],
-  ["Licht legt in einer Sekunde rund 300 Tausend km zurück", 300_000],
-  ["Der Mond ist im Mittel rund 384 Tausend km von der Erde entfernt", 384_000],
-];
-
 const grosseZahlen = L1(2, {
   id: "nz-2-grosse-zahlen",
   title: "1.2 Große Zahlen benennen",
@@ -178,16 +169,18 @@ const grosseZahlen = L1(2, {
             { mio, tsd },
           );
         }
-        const [sentence, value] = rng.pick(FACTS);
+        const mrd = rng.int(1, 9), mio = rng.pick([99, 199, 299, 499, 799, 999]), tsd = rng.pick([5, 40, 60, 300, 750]);
+        const start = mrd * 1e9 + mio * 1e6 + tsd * 1e3;
+        const value = start + 1e6;
         return task(
           level,
           "",
-          `${sentence}. Schreibe die Zahl in Ziffern.`,
-          [num("Zahl:", value, "", 0)],
-          "Million: 6 Nullen. Milliarde: 9 Nullen. Tausend: 3 Nullen.",
-          `Zerlege den Zahlnamen in Dreiergruppen und fülle fehlende Gruppen mit Nullen.`,
-          `Die Zahl heißt ${n0(value)}.`,
-          { value },
+          `Schreibe ${numberName(mrd, mio, tsd)} in Ziffern und addiere 1 Million. Welche Zahl erhältst du?`,
+          [num("Zahl:", value, "", 0, { slips: [{ value: start, hint: "Das ist die Zahl, mit der du anfängst. Addiere noch 1 Million." }, { value: start + 1e3, hint: "Du hast 1 Tausend addiert. Eine Million gehört in die Gruppe der Millionen." }] })],
+          "Schreibe jede Gruppe mit drei Ziffern. Dann wird die Gruppe der Millionen um 1 größer.",
+          `In Ziffern: ${n0(start)}. Die Millionen wachsen von ${mio} auf ${n0(mio + 1)}${mio === 999 ? ", das ist 1 Milliarde mehr" : ""}.`,
+          `Du erhältst ${n0(value)}.`,
+          { mrd, mio, tsd },
         );
       },
     },
@@ -207,20 +200,17 @@ const grosseZahlen = L1(2, {
             { k },
           );
         }
-        const digits = rng.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]);
-        const value = digits.slice(0, 9).reduce((sum, digit) => sum * 10 + digit, 0);
-        const places: Array<[string, number]> = [["Millionenstelle", 6], ["Zehnmillionenstelle", 7], ["Hundertmillionenstelle", 8], ["Hunderttausenderstelle", 5]];
-        const [name, exp] = rng.pick(places);
-        const digit = Math.floor(value / 10 ** exp) % 10;
+        const seats = rng.pick([20, 25, 40, 50]), mio = rng.int(2, 9);
+        const each = 1000 / seats;
         return task(
           level,
           "",
-          `Welche Ziffer steht in ${n0(value)} an der ${name}?`,
-          [num("Ziffer:", digit, "", 0)],
-          "Zähle die Dreiergruppen von rechts: Einer, Tausender, Millionen.",
-          `Von rechts gezählt ist es die Stelle Nummer ${exp + 1}.`,
-          `Dort steht die Ziffer ${digit}.`,
-          { value, exp },
+          `In ein Stadion passen ${seats} Tausend Menschen. Wie viele solche Stadien füllen ${mio} Millionen Menschen?`,
+          [num("Stadien:", mio * each, "", 0, { slips: [{ value: each, hint: `Das reicht für 1 Million. Gefragt ist nach ${mio} Millionen.` }] })],
+          "Rechne zuerst aus, wie viele Stadien 1 Million Menschen füllen. 1 Million sind 1.000 Tausend.",
+          `1 Million: 1.000 : ${seats} = ${each} Stadien. ${mio} Millionen: ${mio} · ${each} = ${mio * each}.`,
+          `Sie füllen ${mio * each} Stadien.`,
+          { seats, mio },
         );
       },
     },
@@ -319,18 +309,23 @@ const stellenwert = L1(3, {
             `Die Zahl heißt ${n0(value)}.`,
             { value },
           );
-        const add = rng.pick([1, 10, 100, 1000]);
-        const name = { 1: "Einer", 10: "Zehner", 100: "Hunderter", 1000: "Tausender" }[add]!;
-        const big = rng.int(1, 9) * 10 ** 6 + value;
+        const exp = rng.int(1, 3);
+        const name = ["Zehner", "Hunderter", "Tausender"][exp - 1];
+        // The digit is 7 or more and a 9 stands before it: two carries in a row.
+        const digits = Array.from({ length: 7 }, (_, i) => (i === 6 ? rng.int(1, 9) : rng.int(0, 8)));
+        digits[exp] = rng.int(7, 9);
+        digits[exp + 1] = 9;
+        const big = digits.reduce((sum, digit, i) => sum + digit * 10 ** i, 0);
+        const sum = big + 3 * 10 ** exp;
         return task(
           level,
           "",
           `Zu ${n0(big)} addierst du 3 ${name}. Wie heißt die neue Zahl?`,
-          [num("Zahl:", big + 3 * add, "", 0)],
-          "3 Einheiten dieser Stelle: 3 mal den Stellenwert addieren. Ein Übertrag geht in die nächste Stelle.",
-          `${n0(big)} + 3 · ${n0(add)} = ${n0(big + 3 * add)}.`,
-          `Die Zahl heißt ${n0(big + 3 * add)}.`,
-          { big, add },
+          [num("Zahl:", sum, "", 0, { slips: [{ value: sum - 10 ** (exp + 1), hint: "Der Übertrag fehlt. 10 Einheiten einer Stelle sind 1 Einheit der nächsten." }, { value: big + 3 * 10 ** (exp - 1), hint: `Prüfe die Stelle: Wo stehen die ${name}?` }] })],
+          "Addiere an der richtigen Stelle. Der Übertrag geht in die nächste Stelle, und dort steht schon eine 9.",
+          `${digits[exp]} + 3 = ${digits[exp] + 3}: Es bleibt ${digits[exp] - 7}, 1 wird übertragen. Aus der 9 wird 0, und wieder wird 1 übertragen.`,
+          `Die Zahl heißt ${n0(sum)}.`,
+          { big, exp },
         );
       },
     },
@@ -612,18 +607,19 @@ const runden = L1(6, {
             { value, place },
           );
         }
-        const visitors = rng.int(11_000, 74_999);
         const place = rng.pick([100, 1000]);
-        const result = roundTo(visitors, place);
+        const rounded = roundTo(rng.int(11_000, 74_999), place);
+        const most = rounded + place / 2 - 1;
+        const name = place === 100 ? "Hunderter" : "Tausender";
         return task(
           level,
           "",
-          `Bei einem Fußballspiel sind ${n0(visitors)} Zuschauer im Stadion. Die Zeitung rundet auf ${place === 100 ? "Hunderter" : "Tausender"}. Welche Zahl steht in der Zeitung?`,
-          [num("Zuschauer:", result, "", 0)],
-          "Runden wie gelernt. Die Zeitung schreibt dann „rund“.",
-          `Die Ziffer rechts der Rundungsstelle ist ${Math.floor(visitors / (place / 10)) % 10}.`,
-          `In der Zeitung steht rund ${n0(result)}.`,
-          { visitors, place },
+          `Die Zeitung schreibt: „Rund ${n0(rounded)} Menschen waren im Stadion.“ Sie hat auf ${name} gerundet. Wie viele Menschen waren es höchstens?`,
+          [num("Höchstens:", most, "", 0, { slips: [{ value: most + 1, hint: "Diese Zahl wird schon aufgerundet." }, { value: rounded - place / 2, hint: "So viele waren es mindestens. Gefragt ist nach der größten Zahl." }] })],
+          `Suche die größte Zahl, die beim Runden auf ${name} noch ${n0(rounded)} ergibt.`,
+          `Ab ${n0(most + 1)} wird auf ${n0(rounded + place)} aufgerundet.`,
+          `Es waren höchstens ${n0(most)} Menschen.`,
+          { rounded, place },
         );
       },
     },
@@ -986,16 +982,29 @@ const aussagen = L1(9, {
           ["Jede ganze Zahl hat genau eine Gegenzahl.", true, "Auf der anderen Seite der Null gibt es im selben Abstand genau einen Punkt."],
           ["Die Gegenzahl einer Zahl ist immer negativ.", false, "Gegenbeispiel: Die Gegenzahl von −4 ist 4."],
         ] as const;
-        const pool: ReadonlyArray<readonly [string, boolean, string]> = level === 1 ? easy : hard;
-        const [claim, truth, why] = rng.pick(pool);
+        if (level === 1) {
+          const [claim, truth, why] = rng.pick(easy);
+          return task(
+            level,
+            `Stimmt diese Aussage über ganze Zahlen? ${claim}`,
+            "",
+            [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
+            "Prüfe die Begriffe, und denke auch an die 0 und an negative Zahlen.",
+            why,
+            truth ? "Die Aussage ist wahr." : "Die Aussage ist falsch.",
+            { z },
+          );
+        }
+        const [claim, , why] = rng.pick(hard.filter(([, truth]) => !truth));
+        const others = rng.shuffle(hard.filter(([, truth]) => truth)).slice(0, 2);
         return task(
           level,
-          `Stimmt diese Aussage über ganze Zahlen? ${claim}`,
-          `Prüfe die Aussage und begründe mit einem Gegenbeispiel, falls sie falsch ist: ${claim}`,
-          [pick("Die Aussage ist …", ["wahr", "falsch"], truth ? 0 : 1)],
-          "Prüfe die Begriffe, und denke auch an die 0 und an negative Zahlen.",
+          "",
+          "Zwei dieser Aussagen sind wahr. Welche ist falsch?",
+          [pick("Falsch ist:", [claim, ...others.map(([text]) => text)], 0)],
+          "Suche zu jeder Aussage ein Gegenbeispiel. Denke auch an die 0 und an negative Zahlen.",
           why,
-          truth ? "Die Aussage ist wahr." : "Die Aussage ist falsch.",
+          `Falsch ist: ${claim}`,
           { z },
         );
       },
@@ -1104,10 +1113,10 @@ const schriftlich = L2(10, {
         return task(
           level,
           "",
-          `Tom rechnet ${n0(a)} + ${n0(b)} und erhält ${n0(claimed)}. Kann das nach einem Überschlag stimmen?`,
-          [pick("Sein Ergebnis …", ["kann stimmen", "kann nicht stimmen"], wrong ? 1 : 0)],
-          "Runde auf Millionen und vergleiche die Größenordnung.",
-          `Überschlag: ${n0(rough)}. Toms Ergebnis ist ${n0(claimed)}.`,
+          `Tom rechnet ${n0(a)} + ${n0(b)} und erhält ${n0(claimed)}. Überschlage: Runde beide Zahlen auf Millionen. Kann sein Ergebnis stimmen?`,
+          [num("Überschlag:", rough, "", 0), pick("Sein Ergebnis …", ["kann stimmen", "kann nicht stimmen"], wrong ? 1 : 0)],
+          "Runde beide Zahlen auf Millionen, addiere und vergleiche mit Toms Ergebnis.",
+          `Überschlag: ${n0(roundTo(a, 1_000_000))} + ${n0(roundTo(b, 1_000_000))} = ${n0(rough)}. Toms Ergebnis ist ${n0(claimed)}.`,
           wrong ? "Sein Ergebnis kann nicht stimmen: Es ist etwa 10-mal zu groß." : "Sein Ergebnis kann stimmen: Die Größenordnung passt.",
           { a, b },
         );
@@ -1269,9 +1278,9 @@ const differenzen = L2(12, {
         return task(
           level,
           "",
-          `Ein Gipfel liegt ${n0(peak)} m über dem Meeresspiegel, eine Höhle tief im Meer ${below} m darunter. Berechne den Höhenunterschied als Differenz: ${n0(peak)} − (−${below}).`,
+          `Ein Gipfel liegt ${n0(peak)} m über dem Meeresspiegel, eine Höhle im Meer liegt ${below} m unter dem Meeresspiegel. Wie groß ist der Höhenunterschied?`,
           [num("Höhenunterschied:", peak + below, "m", 0, { slips: [{ value: peak - below, hint: "Beide Orte liegen auf verschiedenen Seiten des Meeresspiegels." }] })],
-          "Eine negative Zahl subtrahieren heißt: ihre Gegenzahl addieren.",
+          "Schreibe beide Höhen als ganze Zahlen. Dann rechnest du: höherer Ort minus tieferer Ort.",
           `${n0(peak)} − (−${below}) = ${n0(peak)} + ${below} = ${n0(peak + below)}.`,
           `Der Höhenunterschied ist ${n0(peak + below)} m.`,
           { peak, below },
@@ -1293,21 +1302,21 @@ const differenzen = L2(12, {
             `Das Ergebnis ist ${high - low}.`,
             { low, high },
           );
-        const morning = -rng.int(1, 12);
-        const warmer = rng.int(0, 1) === 0;
-        const change = warmer ? rng.int(3, 15) : rng.int(2, 8);
-        const later = warmer ? morning + change : morning - change;
+        const cold = -rng.int(3, 15);
+        const warm = cold + rng.int(2, 20);
+        const rising = rng.int(0, 1) === 0;
+        const change = warm - cold;
         return task(
           level,
           "",
-          warmer
-            ? `Am Morgen hat es ${n0(morning)} °C. Am Nachmittag ist es ${change} Grad wärmer. Welche Temperatur hat es am Nachmittag?`
-            : `Am Morgen hat es ${n0(morning)} °C. Bis zum Abend wird es noch ${change} Grad kälter. Welche Temperatur hat es am Abend?`,
-          [num("Temperatur:", later, "°C", 0)],
-          "Wärmer: addieren. Kälter: subtrahieren.",
-          warmer ? `${p0(morning)} + ${change} = ${n0(later)}.` : `${n0(morning)} − ${change} = ${n0(later)}.`,
-          `Es hat ${n0(later)} °C.`,
-          { morning, change },
+          rising
+            ? `Am Morgen hat es ${n0(cold)} °C, am Nachmittag ${n0(warm)} °C. Um wie viel Grad ist es wärmer geworden?`
+            : `Am Mittag hat es ${n0(warm)} °C, in der Nacht ${n0(cold)} °C. Um wie viel Grad ist es kälter geworden?`,
+          [num("Unterschied:", change, "Grad", 0, { slips: [{ value: Math.abs(warm + cold), hint: "Prüfe am Thermometer: Wie viele Schritte sind es von einer Temperatur zur anderen?" }] })],
+          "Rechne: höhere Temperatur minus tiefere Temperatur.",
+          `${n0(warm)} − (${n0(cold)}) = ${n0(warm)} + ${-cold} = ${change}.`,
+          `Der Unterschied beträgt ${change} Grad.`,
+          { warm, cold },
         );
       },
     },
@@ -1491,7 +1500,7 @@ const rechenvorteile = L2(14, {
     {
       id: "differenz-als-summe",
       make: (rng, level) => {
-        const a = rng.int(12, 60), b = rng.int(3, 30), c1 = rng.int(2, 20);
+        const a = rng.int(31, 60), b = rng.int(3, 30), c1 = (b + rng.int(1, 9)) % 20 + 2; // never equal to b
         if (level === 1)
           return task(
             level,
@@ -1509,15 +1518,16 @@ const rechenvorteile = L2(14, {
           [`(${a} − ${b}) − ${c1} = ${a} − (${b} − ${c1})`, false, "Das Assoziativgesetz gilt nicht für Differenzen: Rechts wird etwas Anderes abgezogen."],
           [`${a} + ${b} − ${c1} = ${a} − ${c1} + ${b}`, true, "Jede Zahl behält ihr Vorzeichen, die Reihenfolge ändert sich."],
         ] as const;
-        const [claim, truth, why] = rng.pick(claims);
+        const [claim, , why] = rng.pick(claims.filter(([, truth]) => truth));
+        const others = claims.filter(([, truth]) => !truth).map(([text]) => text);
         return task(
           level,
           "",
-          `Stimmt die Gleichung, ohne dass du alles ausrechnest? ${claim}`,
-          [pick("Die Gleichung …", ["stimmt", "stimmt nicht"], truth ? 0 : 1)],
+          "Nur eine dieser Gleichungen stimmt. Welche? Du musst nicht alles ausrechnen.",
+          [pick("Es stimmt:", [claim, ...others], 0)],
           "Schreibe alles als Summe. Dann darfst du vertauschen, aber nicht einfach Klammern verschieben.",
           why,
-          truth ? "Die Gleichung stimmt." : "Die Gleichung stimmt nicht.",
+          `Es stimmt: ${claim}`,
           { a, b, c1 },
         );
       },
@@ -1583,7 +1593,8 @@ const termeAdd = L2(15, {
             `Der Term ist eine ${node.op === "+" ? "Summe" : "Differenz"}.`,
             { a, b, c1, d },
           );
-        const askLeft = rng.int(0, 1) === 0;
+        // Ask for a part that has to be calculated, not for one that can be read off.
+        const askLeft = typeof node.right === "number" || (typeof node.left !== "number" && rng.int(0, 1) === 0);
         const part = askLeft ? node.left : node.right;
         const name = askLeft ? (node.op === "+" ? "ersten Summanden" : "Minuenden") : node.op === "+" ? "zweiten Summanden" : "Subtrahenden";
         return task(
@@ -1592,7 +1603,7 @@ const termeAdd = L2(15, {
           `Gliedere den Term ${termText(term)}. Welchen Wert hat sein ${name.replace("ersten", "erster").replace("zweiten", "zweiter").replace("Summanden", "Summand").replace("Minuenden", "Minuend").replace("Subtrahenden", "Subtrahend")}?`,
           [num("Wert:", termValue(part), "", 0)],
           "Suche die Rechnung, die zuletzt kommt. Links und rechts davon stehen die beiden Teile.",
-          typeof part === "number" ? `Der Teil ist die Zahl ${n0(part)}.` : `Der Teil ${termText(part)} hat den Wert ${n0(termValue(part))}.`,
+          `Der Teil ${termText(part)} hat den Wert ${n0(termValue(part))}.`,
           `Der Wert ist ${n0(termValue(part))}.`,
           { a, b, c1, d },
         );

@@ -390,9 +390,6 @@ main:has(.studio) {
 	flex: 1;
 	min-width: 0;
 }
-.studio-head .level-select {
-	font-size: 0.875rem;
-}
 .studio-head h1 {
 	font-size: clamp(1.4rem, 2.6vw, 1.9rem);
 	line-height: 1.2;
@@ -545,6 +542,36 @@ main:has(.studio) {
 	background: #f7b52c;
 	border-color: #a86a00;
 	color: #3d2700;
+}
+/* A solved task keeps its star; the ring shows which one is open. */
+.dots .on[aria-current] {
+	box-shadow:
+		0 0 0 1px var(--surface),
+		0 0 0 4px var(--stage-accent);
+}
+/* Tasks 4 and 5 stand apart: the word says that they are extra. */
+.bonus-word {
+	align-self: center;
+	margin-left: 0.5rem;
+	font-weight: 700;
+	color: var(--gold);
+}
+.row-note {
+	width: fit-content;
+	max-width: 100%;
+	margin: 0.8rem 0;
+	padding: 0.45rem 0.9rem;
+	border: 2px solid var(--gold);
+	border-radius: 0.7rem;
+	background: var(--gold-soft);
+}
+/* On a wide screen it stands level with the row of tasks. */
+#bonus-note {
+	margin-top: 0;
+}
+.row-note > b:first-child {
+	color: var(--gold);
+	margin-right: 0.3rem;
 }
 .portrait {
 	width: 4.2rem;
@@ -1342,6 +1369,10 @@ main *,
 	}
 	.step:not([data-step="workshop"]) .dots {
 		float: none;
+		margin-left: 0;
+	}
+	#bonus-note {
+		margin-top: 0.8rem;
 	}
 	.build-site {
 		display: none;
@@ -1408,11 +1439,7 @@ main *,
 		padding: 0.7rem 0.8rem;
 		white-space: nowrap;
 	}
-	.path-heading .level-select {
-		flex-wrap: wrap;
-		gap: 0.2rem 0.7rem;
-	}
-	/* One row for the way back, stars and level; the title gets its own. */
+	/* One row for the way back and the stars; the title gets its own. */
 	.studio-head {
 		flex-wrap: wrap;
 		justify-content: space-between;
@@ -1424,17 +1451,6 @@ main *,
 	}
 	.studio-head .eyebrow {
 		display: none;
-	}
-	.studio-head .level-select > span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.studio-head .level-select select {
-		font-size: 0.875rem;
-		padding-inline: 0.5rem 0.3rem;
 	}
 	.studio-head .star {
 		width: 1.5rem;

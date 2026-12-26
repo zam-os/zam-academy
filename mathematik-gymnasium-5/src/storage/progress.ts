@@ -2,7 +2,7 @@ import { ALL_LESSONS, findLessonById } from "../curriculum";
 import { clampParam, defaultLabValues } from "../lab/engine";
 import type { DifficultyLevel, LabValues, Lesson } from "../model/types";
 import { canReview } from "../practice";
-import { goalsReached, placeKey, studioDone } from "../studio/stars";
+import { goalsReached, placeKey, placeOf, studioDone } from "../studio/stars";
 
 export const STORAGE_KEY = "mathe_gy5_academy_progress_v1";
 export const DEFAULT_LESSON_ID = "nz-1-unendlich";
@@ -11,16 +11,19 @@ export interface Progress {
 	/** A confirmed reset must also replace the state held by older tabs. */
 	resetAt: number;
 	activeLessonId: string;
-	difficultyLevel: DifficultyLevel;
 	/** Lessons whose quick check was answered correctly. */
 	quizDone: string[];
 	/** Lab goal ids reached, per lesson. */
 	labGoals: Record<string, string[]>;
-	/** Correctly solved exercises per lesson and level. */
+	/** Correctly solved exercises per lesson: 1 the tasks, 2 the bonus. */
 	solved: Record<string, { 1: number; 2: number }>;
 	/** Attempt counters that seed the next generated task, per lesson. */
 	attempts: Record<string, number>;
-	/** Solved places in the practice step, "lesson:level:1" to "lesson:level:3". */
+	/**
+	 * Solved places in the practice step: "lesson:1:1" to "lesson:1:3" are tasks
+	 * 1 to 3, "lesson:2:1" and "lesson:2:2" the bonus tasks 4 and 5. The former
+	 * level 2 had a third place, which older progress may still hold.
+	 */
 	places: string[];
 	/** The child's own explanations, per lesson. */
 	drafts: Record<string, string>;
@@ -35,7 +38,6 @@ export function freshProgress(): Progress {
 	return {
 		resetAt: 0,
 		activeLessonId: DEFAULT_LESSON_ID,
-		difficultyLevel: 1,
 		quizDone: [],
 		labGoals: {},
 		solved: {},
@@ -114,7 +116,6 @@ export function parseProgress(raw: string | null): Progress {
 				typeof data.activeLessonId === "string" && known(data.activeLessonId)
 					? data.activeLessonId
 					: base.activeLessonId,
-			difficultyLevel: data.difficultyLevel === 2 ? 2 : 1,
 			quizDone: strings(data.quizDone, known),
 			labGoals: perLesson(data.labGoals, (entry, { lab }) =>
 				strings(entry, (id) => lab.goals.some((goal) => goal.id === id)),
@@ -175,11 +176,7 @@ export function mergeProgress(
 	baseline: Progress,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
-		return {
-			...stored,
-			activeLessonId: own.activeLessonId,
-			difficultyLevel: own.difficultyLevel,
-		};
+		return { ...stored, activeLessonId: own.activeLessonId };
 	if (own.resetAt > stored.resetAt) return own;
 	const drafts = edited(stored.drafts, own.drafts, baseline.drafts);
 	const most = (id: string, level: DifficultyLevel) =>
@@ -243,20 +240,21 @@ export function recordGoal(progress: Progress, id: string, goal: string): void {
 	progress.labGoals[id] ??= [];
 	add(progress.labGoals[id], goal);
 }
-/** Page 0 is the quick check, 1 to 3 are the generated tasks. */
+/** Page 0 is the quick check, 1 to 3 are the tasks, 4 and 5 the bonus. */
 export function recordTask(
 	progress: Progress,
-	id: string,
-	level: DifficultyLevel,
+	lesson: Lesson,
 	page: number,
 ): void {
+	const { id } = lesson;
 	if (page === 0) {
 		add(progress.quizDone, id);
 		return;
 	}
+	const { level, place } = placeOf(lesson, page);
 	progress.solved[id] ??= { 1: 0, 2: 0 };
 	progress.solved[id][level] += 1;
-	add(progress.places, placeKey(id, level, page));
+	add(progress.places, placeKey(id, level, place));
 }
 /** Every generated task takes the next number, so no task comes twice in a row. */
 export function nextAttempt(progress: Progress, id: string): number {
@@ -287,9 +285,8 @@ export function confirmWriting(
 }
 
 /**
- * Three workshop orders and the tasks of one of the two levels. The level that
- * is open now plays no part, so a finished lesson stays finished. Everything
- * the first version called complete is complete by this rule as well.
+ * Three workshop orders, the quick check and tasks 1 to 3; the bonus is extra.
+ * Everything an earlier version called complete is complete by this rule too.
  */
 export function isComplete(progress: Progress, id: string): boolean {
 	const found = findLessonById(id);

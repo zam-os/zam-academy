@@ -62,8 +62,7 @@ body {
 }
 button,
 input,
-textarea,
-select {
+textarea {
 	font: inherit;
 }
 button {
@@ -83,7 +82,6 @@ a:hover {
 button,
 a,
 input,
-select,
 textarea {
 	-webkit-tap-highlight-color: transparent;
 }
@@ -374,20 +372,6 @@ input[type="checkbox"] {
 }
 .notice p {
 	margin: 0.5rem 0;
-}
-.level-select {
-	display: flex;
-	align-items: center;
-	gap: 0.7rem;
-	color: var(--muted);
-}
-select {
-	color: var(--ink);
-	background: var(--surface);
-	border: 1px solid var(--line);
-	padding: 0.5rem 0.6rem;
-	border-radius: 0.5rem;
-	min-height: 2.7rem;
 }
 .intro {
 	color: var(--muted);
