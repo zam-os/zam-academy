@@ -1,9 +1,10 @@
 // Lernbereich 2, second part: the skin and how to protect it, light and
 // shadow, mirrors and traffic, colours, and the eye.
+import { screens } from "../scenes/bonus";
 import { ANGLES, colours, eye, lorry, mirror, prism, road, seenAs, shadow, sharpAt, SPOTS } from "../scenes/light";
 import { dangers, HOURS, lake, skin } from "../scenes/skin";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, c, choice, mixer, place, spot, tap, tune, type } from "./make";
 
 const skinLayers: StudioLesson = {
 	id: "nt5-haut-aufbau-eigenschaften",
@@ -83,17 +84,27 @@ const skinLayers: StudioLesson = {
 	],
 	tip: "Such im Bild: Wo beginnt der blaue Schlauch?",
 	slips: ["Außen liegen nur verhornte Zellen. Sie sind sehr dünn.", "So tief reicht die Haut nicht."],
-	practice: {
-		1: [
-			choice("reihe", "Welche Reihenfolge stimmt von außen nach innen?", "Oberhaut, Lederhaut, Unterhaut", [["Lederhaut, Oberhaut, Unterhaut", "„Ober“ heißt: ganz oben."], ["Unterhaut, Lederhaut, Oberhaut", "Das ist genau umgekehrt."]], "Oben die Oberhaut, in der Mitte die Lederhaut, unten die Unterhaut.", "Die Namen „Ober“ und „Unter“ verraten es."),
-			tap("leder", "Was liegt in der Lederhaut?", ["Schweißdrüsen", "Blutgefäße", "Fettpolster", "Haarwurzeln"], [0, 1, 3], "Das Fettpolster liegt darunter, in der Unterhaut.", "Schau dir die rote Schicht an."),
-		],
-		2: [
-			choice("wal", "Robben leben im eiskalten Wasser. Welche Hautschicht ist bei ihnen wohl besonders dick?", "die Unterhaut mit viel Fett", [["die Oberhaut mit vielen Pigmenten", "Pigmente schützen vor Licht, nicht vor Kälte."], ["die Schicht mit den Schweißdrüsen", "Schwitzen würde sie noch mehr kühlen."]], "Eine dicke Fettschicht hält die Körperwärme fest."),
-			choice("schramme", "Du schürfst dir ganz leicht die Haut auf, es blutet nicht. Welche Schicht ist verletzt?", "nur die Oberhaut", [["die Lederhaut", "Dort sind Blutgefäße, es würde bluten."], ["die Unterhaut", "Sie liegt noch viel tiefer."]], "In der Oberhaut gibt es keine Blutgefäße."),
-			tap("spueren", "Was kann deine Haut spüren?", ["Druck", "Farben", "Wärme", "Schmerz"], [0, 2, 3], "Farben sieht nur das Auge."),
-		],
-	},
+	practice: [
+		choice("reihe", "Welche Reihenfolge stimmt von außen nach innen?", "Oberhaut, Lederhaut, Unterhaut", [["Lederhaut, Oberhaut, Unterhaut", "„Ober“ heißt: ganz oben."], ["Unterhaut, Lederhaut, Oberhaut", "Das ist genau umgekehrt."]], "Oben die Oberhaut, in der Mitte die Lederhaut, unten die Unterhaut.", "Die Namen „Ober“ und „Unter“ verraten es."),
+		tap("leder", "Was liegt in der Lederhaut?", ["Schweißdrüsen", "Blutgefäße", "Fettpolster", "Haarwurzeln"], [0, 1, 3], "Das Fettpolster liegt darunter, in der Unterhaut.", "Schau dir die rote Schicht an."),
+	],
+	bonus: [
+		choice(
+			"wal",
+			"Robben leben im eiskalten Wasser. Welche Hautschicht ist bei ihnen wohl besonders dick?",
+			"die Unterhaut mit viel Fett",
+			[["die Oberhaut mit ihren Hornzellen", "Hornzellen schützen die Oberfläche. Gesucht ist ein Polster gegen Wärmeverlust."], ["die Lederhaut mit ihren Schweißdrüsen", "Schweiß hilft beim Abkühlen. Welche Schicht hält Wärme im Körper?"]],
+			"Die Unterhaut mit viel Fett ist besonders dick. Das Fettgewebe isoliert und bremst den Wärmeverlust an das kalte Wasser.",
+		),
+		bonusTap(
+			"druesen",
+			"Nele zeichnet zwei Hautdrüsen. Eine hilft beim Abkühlen, die andere hält die Haut geschmeidig. Welche beiden Stoffe geben sie ab?",
+			["Melanin", "Schweiß", "Blut", "Talg"],
+			[1, 3],
+			"Schweiß aus den Schweißdrüsen hilft beim Abkühlen. Talg aus den Talgdrüsen hält die Haut geschmeidig. Melanin ist ein Farbstoff.",
+			"Suche in den beiden Aufgaben der Drüsen Hinweise darauf, welche Stoffe sie bilden.",
+		),
+	],
 	jobs: ["Stell die drei Schichten und ihre Aufgaben vor.", "Warum wirst du beim Sport rot und nass?"],
 	starts: ["Ganz außen liegt …", "In der Lederhaut …", "Die Unterhaut …"],
 	topic: "was in der Haut steckt",
@@ -189,18 +200,27 @@ const protect: StudioLesson = {
 	],
 	tip: "LSF heißt Lichtschutzfaktor. Ein Faktor ist eine Zahl zum Malnehmen.",
 	slips: ["Auch mit Creme ist die Zeit in der Sonne begrenzt.", "Gegen Sonnenstich hilft der Hut, nicht die Creme."],
-	practice: {
-		1: [
-			choice("mittag", "Wann ist die UV-Strahlung im Sommer am stärksten?", "zwischen 11 und 15 Uhr", [["morgens um 8 Uhr", "Da steht die Sonne noch tief."], ["abends um 19 Uhr", "Da steht die Sonne schon wieder tief."]], "Mittags steht die Sonne hoch, die UV-Strahlung ist stark.", "Stell im Bild die Uhr: Wann erscheint „UV hoch“?"),
-			tap("schutz", "Was schützt vor Sonnenbrand?", ["Schatten", "dichte Kleidung", "nasse Haut", "Sonnencreme"], [0, 1, 3], "Wasser auf der Haut schützt nicht vor UV-Strahlung.", "Eines davon fühlt sich nur kühl an."),
-		],
-		2: [
-			choice("rechnung", "Eigenschutzzeit 10 Minuten, LSF 20: Was heißt das rechnerisch?", "200 Minuten, aber nie ausreizen", [["20 Minuten und keine Sekunde mehr", "Der Faktor wird malgenommen, nicht dazugezählt."], ["den ganzen Tag sorglos", "Creme wird abgerieben und schützt nie ganz."]], "10 · 20 = 200 Minuten sind nur ein Rechenwert. Sicher bleibst du deutlich darunter."),
-			choice("wolken", "Es ist Juli, 13 Uhr und leicht bewölkt. Brauchst du Sonnenschutz?", "Ja, UV-Strahlen dringen durch dünne Wolken.", [["Nein, ohne Sonne gibt es kein UV.", "Ein Teil der Strahlung kommt durch dünne Wolken."], ["Nein, es ist ja nicht heiß.", "Hitze und UV-Strahlung sind nicht dasselbe."]], "UV-Strahlung ist unsichtbar und nicht spürbar."),
-			tap("strand", "Was hält am Strand UV-Strahlen von deiner Haut ab?", ["Hut mit Krempe", "kaltes Getränk", "Sonnencreme", "UV-Shirt"], [0, 2, 3], "Das Getränk ist gut gegen Hitze, hält aber kein UV ab."),
-			choice("typ", "Amir hat dunkle Haut (Typ V). Was stimmt?", "Amir hat mehr Eigenschutz, braucht aber auch Schutz.", [["Amir kann keinen Sonnenbrand bekommen.", "Auch dunkle Haut kann verbrennen."], ["Amir ist gefährdeter als Typ I.", "Mehr Pigmente schützen etwas besser."]], "Pigmente helfen, aber sie schützen nicht vollständig."),
-		],
-	},
+	practice: [
+		choice("mittag", "Wann ist die UV-Strahlung im Sommer am stärksten?", "zwischen 11 und 15 Uhr", [["morgens um 8 Uhr", "Da steht die Sonne noch tief."], ["abends um 19 Uhr", "Da steht die Sonne schon wieder tief."]], "Mittags steht die Sonne hoch, die UV-Strahlung ist stark.", "Stell im Bild die Uhr: Wann erscheint „UV hoch“?"),
+		tap("schutz", "Was schützt vor Sonnenbrand?", ["Schatten", "dichte Kleidung", "nasse Haut", "Sonnencreme"], [0, 1, 3], "Wasser auf der Haut schützt nicht vor UV-Strahlung.", "Eines davon fühlt sich nur kühl an."),
+	],
+	bonus: [
+		bonusTap(
+			"schutzfilm",
+			"Bei zwei Notizen passen Ursache und Wirkung zusammen. Welche sind es?",
+			["Reibung und Sonnenbrand", "Schürfwunde und Eintrittsstelle für Keime", "UV-Strahlung und Schürfwunde", "Starker Reiniger und beschädigter Schutzfilm"],
+			[1, 3],
+			"Eine Schürfwunde öffnet Keimen einen Weg durch die Haut. Ein starker Reiniger kann den natürlichen Schutzfilm der Haut angreifen.",
+			"Unterscheide eine Verletzung durch Reibung von einer Schädigung durch einen chemischen Stoff.",
+		),
+		choice(
+			"typ",
+			"Amir hat dunkle Haut (Typ V). Was stimmt?",
+			"Amir hat mehr Eigenschutz, braucht aber auch Schutz.",
+			[["Bei diesem Hauttyp zeigt jede Rötung sofort den Beginn eines Schadens.", "Hautschäden lassen sich nicht zuverlässig an einer sofortigen Rötung erkennen."], ["Bei gleicher UV-Strahlung röten sich alle Hauttypen gleich schnell.", "Vergleiche die Eigenschutzzeit verschiedener Hauttypen."]],
+			"Amir hat mehr Eigenschutz als ein Kind mit sehr heller Haut. Trotzdem kann UV-Strahlung seine Haut schädigen. Darum braucht auch er Sonnenschutz.",
+		),
+	],
 	jobs: ["Was gilt für Typ I und Typ IV gleich?", "Warum wartest du nicht, bis die Haut brennt?"],
 	starts: ["Sehr helle Haut …", "Beide brauchen aber …", "Zwischen 11 und 15 Uhr …"],
 	topic: "Schutz vor UV-Strahlen",
@@ -280,17 +300,27 @@ const lightShadow: StudioLesson = {
 	],
 	tip: "Denk an den Bären: Wo stand er, als der Schatten riesig war?",
 	slips: ["Direkt an der Wand wird der Schatten nur so groß wie die Hand.", "Die Lampe muss auf die Hand scheinen."],
-	practice: {
-		1: [
-			choice("gerade", "Wie breitet sich Licht aus?", "geradlinig nach allen Seiten", [["in Bögen", "Dann könntest du um die Ecke sehen."], ["nur nach unten", "Eine Kerze siehst du von allen Seiten."]], "Licht läuft von der Quelle aus immer geradeaus.", "Schau dir die gestrichelte Linie im Bild an."),
-			tap("schatten", "Was brauchst du für einen Schatten?", ["eine Lichtquelle", "einen undurchsichtigen Körper", "ein Mikrofon", "eine Fläche dahinter"], [0, 1, 3], "Lampe, Körper, Wand: mehr braucht es nicht.", "Eines davon hat mit Tönen zu tun."),
-		],
-		2: [
-			choice("sonne", "Mittags ist dein Schatten kurz, abends lang. Warum?", "Abends steht die Sonne tief.", [["Abends bist du größer.", "Deine Größe ändert sich nicht so schnell."], ["Abends ist die Sonne schwächer.", "Die Länge hängt vom Winkel ab, nicht von der Stärke."]], "Tiefe Sonne wirft lange Schatten."),
-			choice("rohr", "Du schaust durch einen geraden und einen gebogenen Schlauch auf eine Kerze. Was siehst du?", "Nur durch den geraden siehst du die Flamme.", [["Durch beide siehst du die Flamme.", "Dafür müsste Licht um die Kurve laufen."], ["Durch keinen siehst du sie.", "Durch das gerade Rohr läuft das Licht hindurch."]], "Licht läuft geradeaus und bleibt an der Kurve hängen."),
-			tap("groesser", "Der Schatten der Figur soll größer werden. Was hilft?", ["Figur näher an die Lampe", "Figur näher an die Wand", "Lampe näher an die Figur"], [0, 2], "Je näher sich Lampe und Figur sind, desto größer wird der Schatten."),
-		],
-	},
+	practice: [
+		choice("gerade", "Wie breitet sich Licht aus?", "geradlinig nach allen Seiten", [["in Bögen", "Dann könntest du um die Ecke sehen."], ["nur nach unten", "Eine Kerze siehst du von allen Seiten."]], "Licht läuft von der Quelle aus immer geradeaus.", "Schau dir die gestrichelte Linie im Bild an."),
+		tap("schatten", "Was brauchst du für ein sichtbares Schattenbild?", ["eine Lichtquelle", "einen undurchsichtigen Körper", "ein Mikrofon", "eine Fläche dahinter"], [0, 1, 3], "Der Körper hält Licht der Lampe auf. Auf der Fläche dahinter siehst du das Schattenbild.", "Eines davon hat mit Tönen zu tun."),
+	],
+	bonus: [
+		{ ...bonusTap(
+			"lampen",
+			"Zwei Lampen beleuchten einen Schirm. Die Tabelle zeigt, wo ihr Licht ankommt. An welchen beiden Stellen entsteht Halbschatten?",
+			["A", "B", "C", "D"],
+			[0, 3],
+			"Bei A kommt nur das Licht der ersten Lampe an, bei D nur das der zweiten. Mit genau einer von zwei Lampen entsteht Halbschatten. B bleibt ganz dunkel und C ist voll beleuchtet.",
+			"Zähle für jede Stelle einzeln, von wie vielen Lampen dort Licht ankommt.",
+		), diagram: screens },
+		choice(
+			"ausfall",
+			"Eine Lampe beleuchtet einen undurchsichtigen Ball im dunklen Zimmer. Mia zieht den Schirm hinter dem Ball weg. Was bleibt im Modell erhalten?",
+			"Der Schattenraum hinter dem Ball",
+			[["Nur ein dunkler Fleck direkt auf dem Ball", "Wohin gelangen die Strahlen, die am Ball aufgehalten werden?"], ["Ein Schattenbild an der bisherigen Stelle des Schirms", "Worauf könnte dort noch ein Bild zu sehen sein?"]],
+			"Der Schattenraum hinter dem Ball bleibt erhalten. Der Ball hält die Strahlen weiter auf. Auf dem Schirm konnte man einen Schnitt durch diesen Raum sehen.",
+		),
+	],
 	jobs: ["Beschreibe den Versuch mit Lampe, Bär und Wand.", "Warum hat ein Spieler im Flutlicht zwei Schatten?"],
 	starts: ["Die Lampe schickt Licht …", "Der Bär hält …", "Schiebe ich ihn näher …"],
 	topic: "ein Bär wirft Schatten",
@@ -377,17 +407,27 @@ const mirrors: StudioLesson = {
 	],
 	tip: "Was macht Schwarz mit dem Licht? Und was machen Reflektoren?",
 	slips: ["Reflektoren brauchen keinen Strom. Sie werfen fremdes Licht zurück.", "Schwarz sendet kein Licht aus, es verschluckt Licht."],
-	practice: {
-		1: [
-			type("winkel", "Licht trifft mit einem Einfallswinkel von 35° auf einen Spiegel. Wie groß ist der Ausfallswinkel?", ["35", "35°", "35 Grad"], "Einfallswinkel und Ausfallswinkel sind gleich groß.", "Beide Winkel sind immer gleich."),
-			tap("tot", "Wo liegt am Lkw ein toter Winkel?", ["rechts daneben", "dicht dahinter", "weit weg auf dem Gehweg", "dicht davor"], [0, 1, 3], "Mit viel Abstand sieht dich der Fahrer.", "Denk an die roten Zonen."),
-		],
-		2: [
-			type("gesamt", "Der Einfallswinkel ist 25°. Wie groß ist der ganze Winkel zwischen ankommendem und zurückgeworfenem Strahl?", ["50", "50°", "50 Grad"], "Einfallswinkel 25° und Ausfallswinkel 25° sind zusammen 50°."),
-			choice("spiegel", "Du siehst im Spiegel des Busses das Gesicht der Fahrerin. Was heißt das?", "Sie kann dich auch sehen.", [["Sie kann dich nicht sehen.", "Der Lichtweg geht in beide Richtungen."], ["Der Spiegel ist falsch eingestellt.", "Er zeigt genau, was er soll."]], "Licht läuft auf demselben Weg hin und zurück."),
-			choice("jacke", "Welche Jacke wählst du für den Schulweg im Dezember?", "dunkelblau mit breiten Reflexstreifen", [["ganz weiß ohne Streifen", "Hell hilft, aber Streifen wirken viel weiter."], ["ganz schwarz", "Schwarz verschluckt das Licht."]], "Reflexstreifen werfen das Licht direkt zum Auto zurück."),
-		],
-	},
+	practice: [
+		type("winkel", "Licht trifft mit einem Einfallswinkel von 35° auf einen Spiegel. Wie groß ist der Ausfallswinkel?", ["35", "35°", "35 Grad"], "Einfallswinkel und Ausfallswinkel sind gleich groß.", "Beide Winkel sind immer gleich."),
+		tap("tot", "Wo liegt am Lkw ein toter Winkel?", ["rechts daneben", "dicht dahinter", "weit weg auf dem Gehweg", "dicht davor"], [0, 1, 3], "Mit viel Abstand sieht dich der Fahrer.", "Denk an die roten Zonen."),
+	],
+	bonus: [
+		bonusTap(
+			"lichtweg",
+			"Eine Lampe beleuchtet eine raue, dunkle Fläche. Nach dem Polieren spiegelt die Fläche. Welche zwei Beobachtungen passen zu diesem Unterschied?",
+			["Vorher wird ein Teil des Lichts in viele Richtungen gestreut.", "Vorher kommt jeder Strahl genau zur Lampe zurück.", "Nachher verteilt die glatte Fläche jeden Strahl in alle Richtungen.", "Nachher wirft die glatte Fläche einen Strahl in eine bestimmte Richtung zurück."],
+			[0, 3],
+			"Die raue Fläche verschluckt viel Licht und streut den Rest in viele Richtungen. An der glatten Fläche bestimmt der Einfallswinkel, in welche Richtung der Strahl zurückgeworfen wird.",
+			"Vergleiche, was mit einem einzelnen Strahl am Spiegel und mit Licht auf rauem Asphalt passiert.",
+		),
+		choice(
+			"sichtfeld",
+			"Im Modell verdeckt ein Lkw einen Teil der Straße. Ein Kind steht außerhalb der Sicht durch Fenster und Spiegel. Warum hilft ein heller Reflektor allein dort nicht?",
+			"Es fehlt ein sichtbarer Lichtweg zum Fahrer.",
+			[["Der Reflektor lenkt Licht immer nur zur Seite.", "Überlege, wohin ein Rückstrahler das Licht schickt."], ["Ein heller Reflektor vergrößert das Sichtfeld des Spiegels.", "Die Helligkeit ändert nicht, welche Stellen der Spiegel zeigt."]],
+			"Im toten Winkel fehlt ein sichtbarer Lichtweg zum Fahrer. Ein Reflektor kann Licht zurückwerfen, aber die verdeckte Stelle bleibt außerhalb des Sichtfelds.",
+		),
+	],
 	jobs: ["Erkläre das Reflexionsgesetz und den Reflektor.", "Wie verhältst du dich neben einem Lkw?"],
 	starts: ["Trifft Licht auf einen Spiegel, …", "Ein Reflektor schickt …", "Schwarze Kleidung dagegen …"],
 	topic: "gesehen werden im Dunkeln",
@@ -480,17 +520,27 @@ const colour: StudioLesson = {
 	],
 	tip: "Probier es im Bild von „Entdecken“: roter Apfel, grüne Lampe.",
 	slips: ["In grünem Licht steckt kein Blau.", "Für Weiß müssten alle Farben zurückkommen."],
-	practice: {
-		1: [
-			choice("prisma", "Was macht ein Prisma mit weißem Licht?", "Es fächert es in Farben auf.", [["Es färbt das Licht rot.", "Rot steckt schon im weißen Licht."], ["Es löscht das Licht.", "Das Licht kommt auf der anderen Seite heraus."]], "Weißes Licht ist ein Gemisch aus allen Spektralfarben.", "Denk an das bunte Band hinter dem Glas."),
-			tap("spektral", "Welche sind Spektralfarben?", ["Rot", "Braun", "Grün", "Violett"], [0, 2, 3], "Braun kommt im Regenbogen nicht vor.", "Welche Farben siehst du im Regenbogen?"),
-		],
-		2: [
-			tap("weiss", "Welche Farben stecken im weißen Licht?", ["Rot", "Braun", "Grün", "Violett"], [0, 2, 3], "Braun kommt im Spektrum nicht vor."),
-			choice("buehne", "Eine Tänzerin im weißen Kleid steht im blauen Scheinwerferlicht. Wie wirkt das Kleid?", "blau", [["weiß", "Dafür müsste weißes Licht auf das Kleid fallen."], ["schwarz", "Weiß wirft jedes Licht zurück, auch blaues."]], "Weißer Stoff wirft das blaue Licht zurück."),
-			choice("abend", "Abends steht die Sonne im Westen, im Osten regnet es. Wo suchst du den Regenbogen?", "im Osten", [["im Westen, bei der Sonne", "Beim Regenbogen steht die Sonne hinter dir."], ["genau über dir", "Er steht immer gegenüber der Sonne."]], "Mit der Sonne im Rücken schaust du auf den Regen."),
-		],
-	},
+	practice: [
+		choice("prisma", "Was macht ein Prisma mit weißem Licht?", "Es fächert es in Farben auf.", [["Es färbt das Licht rot.", "Rot steckt schon im weißen Licht."], ["Es löscht das Licht.", "Das Licht kommt auf der anderen Seite heraus."]], "Weißes Licht ist ein Gemisch aus allen Spektralfarben.", "Denk an das bunte Band hinter dem Glas."),
+		tap("spektral", "Welche sind Spektralfarben?", ["Rot", "Braun", "Grün", "Violett"], [0, 2, 3], "Braun kommt im Regenbogen nicht vor.", "Welche Farben siehst du im Regenbogen?"),
+	],
+	bonus: [
+		choice(
+			"abend",
+			"Abends steht die Sonne im Westen, im Osten regnet es. Wo suchst du den Regenbogen?",
+			"im Osten",
+			[["im Westen", "Dort steht die Sonne. Für einen Regenbogen ist sie hinter dir."], ["im Süden", "Dann wäre die Sonne seitlich von dir. Wo müsste sie für einen Regenbogen stehen?"]],
+			"Im Osten fällt Regen und die Sonne im Westen steht hinter dir, wenn du nach Osten schaust. Die Tropfen fächern das Licht zum Regenbogen auf.",
+		),
+		bonusTap(
+			"dach",
+			"Zwei Dächer bestehen aus demselben Material. Eines ist weiß, eines schwarz. Welche zwei Aussagen erklären, warum das schwarze Dach in der Sonne wärmer wird?",
+			["Weiß absorbiert alle Farben.", "Schwarz absorbiert viel Licht.", "Weiß wirft viel Licht zurück.", "Beide Dächer nehmen gleich viel Licht auf."],
+			[1, 2],
+			"Schwarz absorbiert viel Licht und wird dadurch warm. Weiß wirft viel Licht zurück und nimmt weniger davon auf.",
+			"Überlege bei jeder Farbe, wie viel Licht zum Auge zurückkommt und wie viel das Dach aufnimmt.",
+		),
+	],
 	jobs: ["Erkläre Prisma, Absorption und Reflexion.", "Wer spielt am Himmel das Prisma?"],
 	starts: ["Weißes Licht besteht aus …", "Ein weißes Auto …", "Schwarz dagegen …"],
 	topic: "ein schwarzer roter Apfel",
@@ -586,17 +636,27 @@ const seeing: StudioLesson = {
 	],
 	tip: "Kurzsichtig: Der Punkt liegt zu weit vorn. Wohin muss er?",
 	slips: ["Eine Sammellinse zieht den Punkt noch weiter nach vorn.", "Durch Holz kommt kein Licht."],
-	practice: {
-		1: [
-			tap("bild", "Wie sieht das Bild auf der Netzhaut aus?", ["auf dem Kopf", "verkleinert", "schwarz-weiß", "riesengroß"], [0, 1], "Das Gehirn dreht das Bild wieder richtig herum.", "Denk an die Blume im Auge. Zwei Antworten stimmen."),
-			choice("netzhaut", "Wo entsteht das scharfe Bild im Auge?", "auf der Netzhaut", [["auf der Hornhaut", "Die Hornhaut ist vorn und durchsichtig."], ["in der Pupille", "Die Pupille ist nur ein Loch."]], "Die Netzhaut ist lichtempfindlich und liegt ganz hinten.", "Sie liegt ganz hinten im Auge."),
-		],
-		2: [
-			choice("brille", "Du findest eine Brille. Durch das Glas sieht alles größer aus. Wem hilft sie wohl?", "einem weitsichtigen Menschen", [["einem kurzsichtigen Menschen", "Eine Zerstreuungslinse macht kleiner."], ["niemandem", "Mit Sammellinsen sehen weitsichtige Menschen besser."]], "Vergrößern kann nur die Sammellinse. Sie hilft bei Weitsichtigkeit."),
-			choice("dunkel", "Warum wird deine Pupille im Dunkeln groß?", "Damit mehr Licht ins Auge kommt.", [["Damit das Auge schärfer wird.", "Scharf stellt die Linse, nicht die Pupille."], ["Damit das Auge schläft.", "Im Schlaf sind die Lider zu."]], "Die Pupille regelt, wie viel Licht hineinfällt."),
-			tap("netzbild", "Nele schaut einen Baum an. Was stimmt für das Bild auf ihrer Netzhaut?", ["verkleinert", "vergrößert", "auf dem Kopf"], [0, 2], "Das Bild ist klein und steht kopf. Das Gehirn dreht es um."),
-		],
-	},
+	practice: [
+		tap("bild", "Wie sieht das Bild auf der Netzhaut aus?", ["auf dem Kopf", "verkleinert", "schwarz-weiß", "riesengroß"], [0, 1], "Das Gehirn dreht das Bild wieder richtig herum.", "Denk an die Blume im Auge. Zwei Antworten stimmen."),
+		choice("netzhaut", "Wo entsteht das scharfe Bild im Auge?", "auf der Netzhaut", [["auf der Hornhaut", "Die Hornhaut ist vorn und durchsichtig."], ["in der Pupille", "Die Pupille ist nur ein Loch."]], "Die Netzhaut ist lichtempfindlich und liegt ganz hinten.", "Sie liegt ganz hinten im Auge."),
+	],
+	bonus: [
+		choice(
+			"weglicht",
+			"Ein Lichtstrahl kommt von einer Kerze ins Auge. Auf welchem Weg erreicht er die Linse?",
+			"Erst durch die Hornhaut, dann durch die Pupille",
+			[["Erst durch die Pupille, dann durch die Hornhaut", "Die Hornhaut liegt ganz vorn. Welche Öffnung liegt dahinter?"], ["Erst durch die Netzhaut, dann durch die Pupille", "Die Netzhaut liegt hinten im Auge. Wo tritt das Licht vorn ein?"]],
+			"Zuerst durchquert das Licht die durchsichtige Hornhaut. Durch die Öffnung der Pupille gelangt es danach zur Linse.",
+		),
+		bonusTap(
+			"weitsicht",
+			"Beim Lesen läge der scharfe Bildpunkt im Augenmodell hinter der Netzhaut. Welche zwei Angaben passen dazu?",
+			["Der Augapfel ist im Modell zu lang.", "Eine Zerstreuungslinse bringt den Bildpunkt nach vorn.", "Der Augapfel ist im Modell zu kurz.", "Eine Sammellinse bündelt das Licht früher."],
+			[2, 3],
+			"Bei einem zu kurzen Augapfel liegt der Bildpunkt hinter der Netzhaut. Eine Sammellinse bündelt das Licht stärker, sodass die Strahlen sich früher treffen.",
+			"Prüfe, ob die Strahlen früher oder später zusammentreffen müssen. Was macht eine Sammellinse?",
+		),
+	],
 	jobs: ["Beschreibe den Weg des Lichts und die zwei Brillen.", "Warum sieht Jana mit Omas Brille schlecht?"],
 	starts: ["Licht gelangt durch …", "Beim kurzsichtigen Auge …", "Die Zerstreuungslinse …"],
 	topic: "ein Auge und seine Brille",

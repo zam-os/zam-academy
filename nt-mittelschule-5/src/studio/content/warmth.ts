@@ -1,5 +1,6 @@
 // Lernbereich 2, first part: day and night, the year, energy from the sun,
 // measuring temperature, and how heat makes things grow and travels on.
+import { curve, joint } from "../scenes/bonus";
 import {
 	bowls,
 	bridge,
@@ -14,7 +15,7 @@ import {
 } from "../scenes/heat";
 import { dayNight, HALVES, SEASONS, seasonAt, seasons, solar } from "../scenes/sun";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, tap, tune, type } from "./make";
 
 const turning: StudioLesson = {
 	id: "nt5-tag-und-nacht",
@@ -98,17 +99,27 @@ const turning: StudioLesson = {
 	],
 	tip: "Die Rückseite zeigt genau von der Sonne weg.",
 	slips: ["Die Sonne beleuchtet immer nur eine Hälfte der Kugel.", "Winter hat mit der Drehung in 24 Stunden nichts zu tun."],
-	practice: {
-		1: [
-			type("stunden", "Wie viele Stunden braucht die Erde für eine Drehung um sich selbst?", ["24", "24 Stunden", "vierundzwanzig"], "In 24 Stunden dreht sich die Erde einmal um ihre Achse.", "So lang sind ein Tag und eine Nacht zusammen."),
-			choice("osten", "In welcher Himmelsrichtung geht die Sonne auf?", "im Osten", [["im Westen", "Dort geht sie abends unter."], ["im Norden", "Dort sehen wir sie in Bayern mittags nie."]], "Wir drehen uns nach Osten, also kommt sie dort zuerst in Sicht.", "Wohin dreht sich die Erde?"),
-		],
-		2: [
-			choice("steht", "Stell dir vor, die Erde würde sich nicht mehr drehen. Was wäre die Folge?", "Eine Seite hätte sehr lange Tag, die andere Nacht.", [["Überall wäre es halbdunkel.", "Die Sonne würde weiter nur eine Hälfte beleuchten."], ["Tag und Nacht wechselten schneller.", "Der Wechsel kommt ja gerade von der Drehung."]], "Ohne die Drehung in 24 Stunden gäbe es den schnellen Wechsel nicht."),
-			choice("telefon", "In New York (weit im Westen) ist es früher als bei uns. In Bayern ist es 15 Uhr. Was passt zu New York?", "Dort ist noch Vormittag.", [["Dort ist schon Nacht.", "Nacht ist es um diese Zeit weiter im Osten."], ["Dort ist auch 15 Uhr.", "New York dreht sich erst später zur Sonne."]], "Orte im Westen drehen sich später ins Licht, ihre Uhren gehen nach."),
-			tap("falsch", "Welche Sätze sind richtig?", ["Die Erde dreht sich nach Osten.", "Die Sonne kreist um die Erde.", "Nachts leuchtet die Sonne weiter."], [0, 2], "Es sieht nur so aus, als würde die Sonne um uns wandern."),
-		],
-	},
+	practice: [
+		type("stunden", "Wie viele Stunden braucht die Erde für eine Drehung um sich selbst?", ["24", "24 Stunden", "vierundzwanzig"], "In 24 Stunden dreht sich die Erde einmal um ihre Achse.", "So lang sind ein Tag und eine Nacht zusammen."),
+		choice("osten", "In welcher Himmelsrichtung geht die Sonne auf?", "im Osten", [["im Westen", "Dort geht sie abends unter."], ["im Norden", "Dort sehen wir sie in Bayern mittags nie."]], "Wir drehen uns nach Osten, also kommt sie dort zuerst in Sicht.", "Wohin dreht sich die Erde?"),
+	],
+	bonus: [
+		choice(
+			"globus",
+			"Im Modell dreht sich ein markierter Ort aus dem Licht der Lampe in den Schatten. Welche Tageszeit beginnt dort gerade?",
+			"Der Abend",
+			[["Der Morgen", "Am Morgen käme die Markierung aus dem Schatten ins Licht."], ["Der Mittag", "Mittags liegt der Ort noch auf der beleuchteten Seite."]],
+			"Der Abend beginnt, weil sich der Ort aus dem Licht in den Schatten dreht. Für die Menschen dort geht die Sonne unter.",
+		),
+		bonusTap(
+			"himmel",
+			"Ein Kind sieht die Sonne über den Himmel nach Westen wandern. Welche zwei Aussagen erklären den Eindruck im Modell?",
+			["Die Sonne kreist jeden Tag um die Erde.", "Die Erdachse kippt am Abend nach Westen.", "Die Erde dreht sich nach Osten.", "Wir drehen uns mit der Erde mit."],
+			[2, 3],
+			"Die Erde dreht sich nach Osten und wir drehen uns mit ihr mit. Deshalb sieht es für uns so aus, als wandere die Sonne nach Westen.",
+			"Denke an die Person auf der Erdkugel. Bewegt sich ihr Standort im Modell?",
+		),
+	],
 	jobs: ["Erkläre einem Kind: Warum wird es Nacht?", "Warum ist es in Tokio schon dunkel?"],
 	starts: ["Die Sonne leuchtet immer, aber …", "Am Abend dreht sich Bayern …", "Auf der anderen Seite …"],
 	topic: "die Erde dreht sich in 24 Stunden",
@@ -196,17 +207,27 @@ const year: StudioLesson = {
 	],
 	tip: "Es sind zwei Dinge zusammen: ein Weg und etwas Schiefes.",
 	slips: ["Die Erde dreht sich das ganze Jahr gleich schnell.", "Die Sonne ist im Winter genauso heiß."],
-	practice: {
-		1: [
-			choice("jahr", "Wie lange braucht die Erde für einen Weg um die Sonne?", "365 Tage", [["24 Stunden", "So lange dauert eine Drehung um sich selbst."], ["30 Tage", "Das ist ungefähr ein Monat."]], "Ein Umlauf dauert ein Jahr, also 365 Tage.", "Wie viele Tage hat ein Jahr?"),
-			tap("sommer", "Was gehört zum Sommer in Bayern?", ["steile Strahlen", "kurze Tage", "Norden zur Sonne geneigt", "hohe Mittagssonne"], [0, 2, 3], "Im Sommer sind die Tage lang.", "Nur eines passt zum Winter."),
-		],
-		2: [
-			choice("senkrecht", "Stell dir vor, die Erdachse stünde ganz senkrecht. Was wäre anders?", "Es gäbe keine Jahreszeiten.", [["Es gäbe keinen Tag und keine Nacht.", "Die Erde würde sich trotzdem drehen."], ["Es wäre immer Winter.", "Die Sonne stünde bei uns das ganze Jahr gleich hoch, mittelhoch."]], "Ohne die Neigung bliebe die Mittagssonne das ganze Jahr gleich hoch."),
-			tap("sommer", "In welchen Monaten braucht Lina in Australien einen Sonnenhut?", ["Dezember", "Januar", "Juni", "Juli"], [0, 1], "Wenn bei uns Winter ist, hat die Südhalbkugel Sommer."),
-			choice("boden", "Warum wärmt flaches Sonnenlicht weniger?", "Es verteilt sich auf mehr Boden.", [["Es ist langsamer.", "Licht ist immer gleich schnell."], ["Es kommt von einer anderen Sonne.", "Es ist dieselbe Sonne, nur der Winkel ist anders."]], "Dieselbe Energie trifft auf eine größere Fläche."),
-		],
-	},
+	practice: [
+		choice("jahr", "Wie lange braucht die Erde für einen Weg um die Sonne?", "365 Tage", [["24 Stunden", "So lange dauert eine Drehung um sich selbst."], ["30 Tage", "Das ist ungefähr ein Monat."]], "Ein Umlauf dauert ein Jahr, also 365 Tage.", "Wie viele Tage hat ein Jahr?"),
+		tap("sommer", "Was gehört zum Sommer in Bayern?", ["steile Strahlen", "kurze Tage", "Norden zur Sonne geneigt", "hohe Mittagssonne"], [0, 2, 3], "Im Sommer sind die Tage lang.", "Nur eines passt zum Winter."),
+	],
+	bonus: [
+		bonusType(
+			"lichtzeit",
+			"Im Modell ist es in Bayern im Juni 16 Stunden und im Dezember 8 Stunden hell. Um wie viele Stunden ist die Nacht im Dezember länger? Beide Tage haben 24 Stunden.",
+			["8", "acht", "8 Stunden", "acht Stunden", "8 h"],
+			"Im Juni bleiben von 24 Stunden noch 8 Stunden Nacht. Im Dezember sind es 16 Stunden Nacht. Die Dezembernacht ist also 8 Stunden länger.",
+			"Ziehe für jeden Monat die hellen Stunden von 24 ab. Vergleiche dann die beiden Nächte.",
+		),
+		bonusTap(
+			"sueden",
+			"In Bayern sind im Dezember die Tage kurz. Was passt dann zu einem Ort weit südlich des Äquators, etwa in Südafrika? Wähle zwei.",
+			["Dort ist Sommer.", "Dort sind die Tage besonders kurz.", "Die Strahlen treffen flacher ein als dort im Juni.", "Die Südhalbkugel ist zur Sonne geneigt."],
+			[0, 3],
+			"Die Südhalbkugel ist im Dezember zur Sonne geneigt. Dort ist Sommer, weil das Licht steiler einfällt und die Tage länger sind.",
+			"Die Erdachse behält ihre Neigung. Wenn sich der Norden von der Sonne wegneigt, was geschieht im Süden?",
+		),
+	],
 	jobs: ["Vergleiche Juni und Dezember in Bayern.", "Ist an Weihnachten auf der ganzen Welt Winter?"],
 	starts: ["Im Juni neigt sich …", "Die Mittagssonne steht …", "Im Dezember dagegen …"],
 	topic: "warum es Sommer und Winter gibt",
@@ -298,17 +319,27 @@ const energy: StudioLesson = {
 	],
 	tip: "Was geht in die Solarzelle hinein? Und was kommt heraus?",
 	slips: ["Das wäre genau die umgekehrte Richtung.", "Aus Wärme wird kein Wasser."],
-	practice: {
-		1: [
-			choice("kollektor", "Was macht ein dunkler Sonnenkollektor auf dem Dach?", "Er erwärmt Wasser.", [["Er macht Strom.", "Das macht die Solarzelle."], ["Er kühlt das Haus.", "Dunkle Flächen werden in der Sonne heiß."]], "Der Kollektor wandelt Strahlungsenergie in Wärmeenergie um.", "Denk an die Dusche im Bild."),
-			tap("buendeln", "Womit kannst du Sonnenlicht bündeln?", ["Sammellinse", "Hohlspiegel", "Fensterscheibe", "Lupe"], [0, 1, 3], "Eine flache Scheibe lässt das Licht nur durch.", "Eine Lupe ist auch eine Sammellinse."),
-		],
-		2: [
-			choice("nachts", "Eine Solarlampe leuchtet nachts. Wie geht das?", "Ein Akku hat am Tag Strom gespeichert.", [["Der Mond treibt sie an.", "Mondlicht ist dafür viel zu schwach."], ["Sie macht ihre Energie selbst.", "Energie entsteht nie aus dem Nichts."]], "Tagsüber lädt die Solarzelle den Akku."),
-			tap("weg", "Welche Energieformen kommen beim Solarventilator vor?", ["Strahlungsenergie", "elektrische Energie", "Windenergie vom Berg", "Bewegungsenergie"], [0, 1, 3], "Licht wird Strom, Strom wird Bewegung."),
-			choice("farbe", "Zwei gleiche Wasserflaschen liegen in der Sonne: eine schwarz, eine weiß. Was erwartest du?", "Das Wasser in der schwarzen wird wärmer.", [["Beide werden gleich warm.", "Dunkle Flächen nehmen mehr Strahlung auf."], ["Das Wasser in der weißen wird wärmer.", "Weiß wirft viel Licht zurück."]], "Darum sind Sonnenkollektoren dunkel."),
-		],
-	},
+	practice: [
+		choice("kollektor", "Was macht ein dunkler Sonnenkollektor auf dem Dach?", "Er erwärmt Wasser.", [["Er macht Strom.", "Das macht die Solarzelle."], ["Er kühlt das Haus.", "Dunkle Flächen werden in der Sonne heiß."]], "Der Kollektor wandelt Strahlungsenergie in Wärmeenergie um.", "Denk an die Dusche im Bild."),
+		tap("buendeln", "Womit kannst du Sonnenlicht bündeln?", ["Sammellinse", "Hohlspiegel", "Fensterscheibe", "Lupe"], [0, 1, 3], "Eine flache Scheibe lässt das Licht nur durch.", "Eine Lupe ist auch eine Sammellinse."),
+	],
+	bonus: [
+		bonusType(
+			"ventilator",
+			"Mia zeichnet die Energiekette eines Solarventilators. Was schreibt sie nach der elektrischen Energie auf? Nenne die Energieform des drehenden Propellers.",
+			["Bewegungsenergie", "Bewegung", "kinetische Energie"],
+			"Der Motor nutzt die elektrische Energie zum Drehen. Im laufenden Propeller steckt deshalb Bewegungsenergie.",
+			"Was verändert sich am Propeller, wenn der Motor Strom bekommt?",
+		),
+		bonusTap(
+			"sonnenofen",
+			"Ein Sonnenofen in Mont-Louis kann Metall schmelzen. Welche zwei Erklärungen passen zusammen?",
+			["Spiegel lenken viele Strahlen auf eine kleine Stelle.", "Die Spiegel verteilen das Licht über eine größere Fläche.", "Dort wird Strahlungsenergie zu Wärmeenergie.", "Eine Solarzelle muss zuerst Strom erzeugen."],
+			[0, 2],
+			"Spiegel bündeln viele Strahlen auf einer kleinen Stelle. Dort wird Strahlungsenergie zu Wärmeenergie. So wird das Metall sehr heiß.",
+			"Vergleiche die Wirkung des Spiegels mit der einer Solarzelle.",
+		),
+	],
 	jobs: ["Wie bündelst du Sonnenlicht? Und was ist gefährlich?", "Verfolge die Energie im Solarboot."],
 	starts: ["Eine Sammellinse …", "Im Brennpunkt …", "Gefährlich ist, dass …"],
 	topic: "Strom und Wärme aus Sonnenlicht",
@@ -396,17 +427,27 @@ const measure: StudioLesson = {
 	],
 	tip: "Denk an den Versuch: Was sagt die kalte Hand, was die warme?",
 	slips: ["Hände messen keine Grade. Sie vergleichen nur.", "Lauwarmes Wasser spürst du sehr wohl."],
-	practice: {
-		1: [
-			choice("null", "Was geschieht bei 0 °C?", "Eis schmilzt.", [["Wasser kocht.", "Das passiert bei 100 °C."], ["Der Mensch hat Fieber.", "Fieber beginnt über 38 °C."]], "Schmelzendes Eis legt den Fixpunkt 0 °C fest.", "Denk an einen Eiswürfel im Glas."),
-			type("kochen", "Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?", ["100", "100 °C", "100°C", "100 Grad", "hundert"], "Kochendes Wasser legt den Fixpunkt 100 °C fest.", "Es ist der obere Fixpunkt der Skala."),
-		],
-		2: [
-			choice("bergsee", "Der See hat 18 °C. Mila kommt aus der heißen Sonne, Ben aus dem 12 °C kalten Bach. Wie fühlt er sich an?", "Für Mila kühl, für Ben warm.", [["Für beide gleich.", "Es kommt darauf an, ob die Haut vorher warm oder kalt war."], ["Für Mila warm, für Ben kühl.", "Wer aus der Hitze kommt, findet 18 °C frisch."]], "Die Haut spürt nur den Unterschied zu vorher."),
-			choice("tief", "Es wird von 4 °C um 9 Grad kälter. Was zeigt das Thermometer?", "−5 °C", [["5 °C", "Zähl von 4 rückwärts über die Null hinaus."], ["−9 °C", "Du startest nicht bei 0, sondern bei 4."]], "4 Schritte bis 0, dann noch 5 Schritte darunter."),
-			tap("fehler", "Welche Messungen gehen mit einem Fieberthermometer nicht?", ["Backofen", "Körper", "Eiswasser", "kochende Suppe"], [0, 2, 3], "Es misst nur von etwa 35 °C bis 42 °C."),
-		],
-	},
+	practice: [
+		choice("null", "Was geschieht bei 0 °C?", "Eis schmilzt.", [["Wasser kocht.", "Das passiert bei 100 °C."], ["Der Mensch hat Fieber.", "Fieber beginnt über 38 °C."]], "Schmelzendes Eis legt den Fixpunkt 0 °C fest.", "Denk an einen Eiswürfel im Glas."),
+		type("kochen", "Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?", ["100", "100 °C", "100°C", "100 Grad", "hundert"], "Kochendes Wasser legt den Fixpunkt 100 °C fest.", "Es ist der obere Fixpunkt der Skala."),
+	],
+	bonus: [
+		{ ...bonusType(
+			"kurve",
+			"Das Diagramm zeigt die Temperatur an einem Morgen. Um wie viele Grad steigt sie zwischen 8 Uhr und 10 Uhr?",
+			["6", "6 Grad", "6 °C", "6°C", "sechs", "sechs Grad"],
+			"Um 8 Uhr sind es 12 °C und um 10 Uhr 18 °C. Die Temperatur steigt also um 6 Grad. Der erste Messpunkt um 6 Uhr gehört nicht zu diesem Zeitraum.",
+			"Lies erst die Uhrzeiten unten ab. Welcher Temperaturwert steht links auf der Höhe jedes Punktes?",
+		), diagram: curve },
+		bonusTap(
+			"messgeraet",
+			"Die Klasse untersucht, welches Thermometer wofür gebaut ist. Welche zwei Zuordnungen passen zu den Geräten aus der Lektion?",
+			["Wasserbad bei 20 °C und Fieberthermometer", "Backofen und robustes Bimetallthermometer", "Zimmer und Flüssigkeitsthermometer", "Backofen und digitales Fieberthermometer"],
+			[1, 2],
+			"Das robuste Bimetallthermometer passt zum Backofen, das Flüssigkeitsthermometer zum Zimmer. Das Fieberthermometer misst nur in einem engen Bereich um die Körpertemperatur.",
+			"Prüfe besonders, welchen Temperaturbereich das Fieberthermometer abdeckt.",
+		),
+	],
 	jobs: ["Warum reicht die Hand auf der Stirn nicht?", "Warum passen die beiden Thermometer nicht?"],
 	starts: ["Meine Haut merkt nur …", "Ein Beispiel ist …", "Ein Thermometer dagegen …"],
 	topic: "drei Schalen und eine Skala",
@@ -500,17 +541,27 @@ const growing: StudioLesson = {
 	],
 	tip: "Schau in die Lupe: Werden die Teilchen größer? Mehr? Oder schneller?",
 	slips: ["Die Teilchen selbst bleiben gleich groß. Nur ihr Abstand wächst.", "Es kommen keine Teilchen dazu."],
-	practice: {
-		1: [
-			choice("abkuehlen", "Was macht ein Stoff, wenn er abkühlt?", "Er zieht sich zusammen.", [["Er dehnt sich aus.", "Das passiert beim Erwärmen."], ["Er verschwindet.", "Alle Teilchen sind noch da, nur enger zusammen."]], "Die Teilchen werden langsamer und rücken näher zusammen.", "Es ist das Gegenteil vom Erwärmen."),
-			tap("teilchen", "Was ändert sich beim Erwärmen im Teilchenmodell?", ["die Bewegung", "der Abstand", "die Zahl der Teilchen", "das Volumen"], [0, 1, 3], "Die Zahl der Teilchen bleibt gleich.", "Zähl die Teilchen in der Lupe: Werden es mehr?"),
-		],
-		2: [
-			tap("platz", "Wo lassen Menschen absichtlich Platz, weil sich etwas ausdehnt?", ["Spalt an der Brücke", "Loch im Käse", "Bogen in langen Heizungsrohren"], [0, 2], "Brücken und Rohre werden bei Wärme länger und brauchen Platz."),
-			choice("strom", "Stromleitungen hängen im Sommer stärker durch als im Winter. Warum?", "Das Metall ist bei Wärme länger.", [["Im Sommer sind sie schwerer.", "Es ist gleich viel Metall."], ["Der Strom macht sie weich.", "Es liegt an der Temperatur draußen."]], "Warmer Draht dehnt sich aus und hängt durch."),
-			choice("flasche", "Du stellst eine leere, verschlossene Plastikflasche ins Gefrierfach. Was siehst du später?", "Sie ist eingedellt.", [["Sie ist prall.", "Prall wird sie in der Wärme."], ["Sie ist voll Eis.", "Es war nur Luft darin."]], "Die kalte Luft in der Flasche braucht weniger Platz."),
-		],
-	},
+	practice: [
+		choice("abkuehlen", "Was macht ein Stoff, wenn er abkühlt?", "Er zieht sich zusammen.", [["Er dehnt sich aus.", "Das passiert beim Erwärmen."], ["Er verschwindet.", "Alle Teilchen sind noch da, nur enger zusammen."]], "Die Teilchen werden langsamer und rücken näher zusammen.", "Es ist das Gegenteil vom Erwärmen."),
+		tap("teilchen", "Was ändert sich beim Erwärmen im Teilchenmodell?", ["die Bewegung", "der Abstand", "die Zahl der Teilchen", "das Volumen"], [0, 1, 3], "Die Zahl der Teilchen bleibt gleich.", "Zähl die Teilchen in der Lupe: Werden es mehr?"),
+	],
+	bonus: [
+		{ ...bonusType(
+			"bruecke",
+			"Zwei Brückenteile sind außen fest. Beim Erwärmen rücken ihre freien Enden um die eingezeichneten Strecken in die Lücke. Wie viele Millimeter bleiben frei?",
+			["5", "5 mm", "5 Millimeter", "fünf", "fünf Millimeter"],
+			"Die Lücke ist zuerst 12 mm breit. Bei Wärme dehnen sich beide Teile aus. Von links gehen 3 mm und von rechts 4 mm ab. Es bleiben 5 mm.",
+			"Beide Pfeile zeigen in die Lücke. Wie viel Platz besetzen die beiden Teile zusammen zusätzlich?",
+		), diagram: joint },
+		bonusTap(
+			"streifen",
+			"Ein Bimetallstreifen biegt sich beim Erwärmen. Was muss dafür zusammenkommen? Wähle zwei.",
+			["Die Metalle sind fest verbunden.", "Beide Metalle verlängern sich gleich stark.", "Die Metalle können frei aneinander vorbeigleiten.", "Ein Metall dehnt sich stärker aus."],
+			[0, 3],
+			"Ein Metall dehnt sich stärker aus. Weil beide Metalle fest verbunden sind, können sie sich nicht getrennt verlängern. Deshalb biegt sich der Streifen.",
+			"Vergleiche zwei lose Streifen mit zwei fest verbundenen. Was geschieht bei verschieden starker Ausdehnung?",
+		),
+	],
 	jobs: ["Beschreibe Säule, Teilchen und Bimetall bei 0 °C und 90 °C.", "Wozu braucht eine Brücke Fugen?"],
 	starts: ["Bei 0 °C steht die Säule …", "Bei 90 °C bewegen sich die Teilchen …", "Der Metallstreifen …"],
 	topic: "warum Warmes mehr Platz braucht",
@@ -610,17 +661,27 @@ const conduct: StudioLesson = {
 	],
 	tip: "Beide sind gleich warm. Wer nimmt deiner Hand die Wärme schneller weg?",
 	slips: ["Kälte wird nicht erzeugt. Dir wird Wärme genommen.", "Das Holz hat dieselbe Temperatur wie das Zimmer: 20 °C."],
-	practice: {
-		1: [
-			choice("leiter", "Welcher Stoff leitet Wärme gut?", "Kupfer", [["Kork", "Kork schützt gerade vor Hitze."], ["Wolle", "Wolle hält die Wärme fest."]], "Kupfer ist ein Metall, und Metalle sind gute Wärmeleiter.", "Such das Metall."),
-			tap("isolator", "Tippe alle Isolatoren an.", ["Holz", "Stahl", "Styropor", "ruhende Luft"], [0, 2, 3], "Stahl ist ein Metall und leitet gut.", "Einer davon ist ein Metall."),
-		],
-		2: [
-			choice("eis", "Du wickelst einen Eiswürfel in Wolle. Was passiert?", "Er schmilzt langsamer.", [["Er schmilzt schneller, denn Wolle wärmt.", "Wolle macht keine Wärme. Sie hält Wärme auf, auch von außen."], ["Er schmilzt gar nicht.", "Langsam kommt doch Wärme hinein."]], "Ein Isolator bremst Wärme in beide Richtungen."),
-			choice("rutsche", "Warum fühlt sich die Metallrutsche morgens kälter an als die Holzbank daneben?", "Metall leitet die Wärme der Haut schneller ab.", [["Metall ist nachts kälter als Holz.", "Beide haben die Temperatur der Luft angenommen."], ["Holz speichert die Sonne von gestern.", "Über Nacht kühlt auch das Holz aus."]], "Gleiche Temperatur, aber verschieden gute Leiter."),
-			tap("fenster", "Wo hilft eingeschlossene Luft beim Warmhalten?", ["Doppelfenster", "Kupferdraht", "Daunenjacke", "Styroporbox"], [0, 2, 3], "Im Kupferdraht steckt keine Luft, er leitet gut."),
-		],
-	},
+	practice: [
+		choice("leiter", "Welcher Stoff leitet Wärme gut?", "Kupfer", [["Kork", "Kork schützt gerade vor Hitze."], ["Wolle", "Wolle hält die Wärme fest."]], "Kupfer ist ein Metall, und Metalle sind gute Wärmeleiter.", "Such das Metall."),
+		tap("isolator", "Tippe alle Isolatoren an.", ["Holz", "Stahl", "Styropor", "ruhende Luft"], [0, 2, 3], "Stahl ist ein Metall und leitet gut.", "Einer davon ist ein Metall."),
+	],
+	bonus: [
+		choice(
+			"kuehlbox",
+			"Zwei gleich große Eiswürfel liegen im warmen Zimmer. Einer steckt in einer dicken Hülle aus Wolle. Was geschieht zuerst?",
+			"Der Eiswürfel ohne Wolle schmilzt zuerst.",
+			[["Der Eiswürfel in Wolle schmilzt zuerst.", "Wolle erzeugt keine Wärme. Sie bremst den Wärmetransport."], ["Beide schmelzen gleichzeitig, weil das Zimmer gleich warm ist.", "Die Luft ist gleich warm. Aber wie schnell erreicht ihre Wärme das Eis?"]],
+			"Der Eiswürfel ohne Wolle schmilzt zuerst. Wolle isoliert. Durch die Hülle erreicht die Wärme aus dem Zimmer das Eis langsamer.",
+		),
+		bonusTap(
+			"kochtopf",
+			"Ein Topf soll das Essen rasch erwärmen und möglichst wenig Wärme an die Hand weitergeben. Welche zwei Bauteile passen dazu?",
+			["Boden aus Aluminium", "Griff aus Holz", "Boden aus Kork", "Griff aus Stahl"],
+			[0, 1],
+			"Der Boden aus Aluminium leitet Wärme schnell zum Essen. Der Griff aus Holz gibt Wärme nur langsam an die Hand weiter.",
+			"An welcher Stelle soll Wärme schnell weiterkommen und an welcher möglichst langsam?",
+		),
+	],
 	jobs: ["Beschreibe den Löffelversuch und zwei Dinge aus dem Alltag.", "Warum hält eine Daunenjacke so warm?"],
 	starts: ["Der Kupferlöffel wird …", "Holz und Kunststoff …", "Im Alltag nutzt man das bei …"],
 	topic: "Butter auf drei Löffeln",
@@ -714,17 +775,27 @@ const transport: StudioLesson = {
 	],
 	tip: "Im Weltall gibt es fast keine Teilchen. Welcher Weg braucht keine?",
 	slips: ["Zwischen Sonne und Erde ist keine Brücke.", "Im leeren Weltall gibt es keinen Wind."],
-	practice: {
-		1: [
-			choice("richtung", "In welche Richtung wandert Wärme von selbst?", "von warm nach kalt", [["von kalt nach warm", "Dann würde dein Kakao im Zimmer immer heißer."], ["immer nach oben", "Leitung und Strahlung gehen in alle Richtungen."]], "Das geht so lange, bis beide gleich warm sind.", "Denk an deinen Kakao auf dem Tisch."),
-			tap("wege", "Auf welchen drei Wegen wandert Wärme?", ["Leitung", "Spiegelung", "Strömung", "Strahlung"], [0, 2, 3], "Leitung, Strömung und Strahlung bringen Wärme von warm nach kalt.", "Ein Wort gehört ins Badezimmer an die Wand."),
-		],
-		2: [
-			choice("decke", "Eine glänzende Rettungsdecke hält Verletzte warm. Welchen Weg bremst der Glanz?", "die Strahlung", [["die Leitung im Boden", "Dafür wäre eine dicke Matte nötig."], ["die Schwerkraft", "Das ist kein Weg der Wärme."]], "Die glänzende Schicht wirft Wärmestrahlung zurück."),
-			choice("limo", "Eine Limo mit 6 °C steht im 24 °C warmen Zimmer. Was passiert?", "Wärme wandert vom Zimmer in die Limo.", [["Kälte wandert aus der Limo ins Zimmer.", "Es gibt keine wandernde Kälte, nur Wärme."], ["Nichts, sie bleibt bei 6 °C.", "Der Temperaturausgleich geht von selbst los."]], "Am Ende hat die Limo 24 °C wie das Zimmer."),
-			tap("mond", "Auf dem Mond gibt es keine Luft. Welche Wege der Wärme gibt es dort trotzdem?", ["Leitung im Gestein", "Strömung in der Luft", "Strahlung der Sonne"], [0, 2], "Ohne Luft kann nichts strömen."),
-		],
-	},
+	practice: [
+		choice("richtung", "In welche Richtung wandert Wärme von selbst?", "von warm nach kalt", [["von kalt nach warm", "Dann würde dein Kakao im Zimmer immer heißer."], ["immer nach oben", "Leitung und Strahlung gehen in alle Richtungen."]], "Das geht so lange, bis beide gleich warm sind.", "Denk an deinen Kakao auf dem Tisch."),
+		tap("wege", "Auf welchen drei Wegen wandert Wärme?", ["Leitung", "Spiegelung", "Strömung", "Strahlung"], [0, 2, 3], "Leitung, Strömung und Strahlung bringen Wärme von warm nach kalt.", "Ein Wort gehört ins Badezimmer an die Wand."),
+	],
+	bonus: [
+		bonusType(
+			"ausgleich",
+			"Ein Getränk mit 6 °C steht in einem Raum, der bei 22 °C bleibt. Um wie viele Grad hat sich das Getränk beim vollständigen Temperaturausgleich erwärmt?",
+			["16", "16 °C", "16°C", "16 Grad", "sechzehn", "sechzehn Grad"],
+			"Beim Temperaturausgleich haben Getränk und Raum 22 °C. Von 6 °C bis 22 °C steigt die Temperatur um 16 Grad.",
+			"Unterscheide die Endtemperatur von der Änderung seit dem Anfang.",
+		),
+		bonusTap(
+			"heizkoerper",
+			"Ein Heizkörper erwärmt die Luft. Die Fensterbank aus Metall berührt ihn und wird am anderen Ende warm. Welche zwei Vorgänge erklären das?",
+			["Im Metall strömen warme Teilchen zum anderen Ende.", "Die erwärmte Luft sinkt zum Boden.", "Warme Luft steigt auf und trägt Wärme mit.", "Im Metall geben Teilchen Wärme weiter."],
+			[2, 3],
+			"Warme Luft steigt auf und trägt Wärme mit. Das ist Strömung. Im festen Metall geben die Teilchen Wärme weiter, ohne mitzuwandern. Das ist Leitung.",
+			"Vergleiche die Bewegung der Luft mit dem Wärmetransport in einem festen Körper.",
+		),
+	],
 	jobs: ["Wohin geht die Wärme deines Kakaos?", "Warum bleibt der Tee in der Kanne heiß?"],
 	starts: ["Die Wärme wandert vom … zum …", "Durch den Becherboden …", "Am Ende hat der Kakao …"],
 	topic: "drei Wege am Lagerfeuer",

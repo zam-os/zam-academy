@@ -1,4 +1,4 @@
-export type Level = 1 | 2;
+export type WritingSlot = 1 | 2;
 
 export interface Source {
 	id: string;
@@ -33,7 +33,7 @@ export interface Lesson {
 	takeaway: string;
 	sourceIds: string[];
 	quiz: Check;
-	tasks: Record<Level, WrittenTask>;
+	tasks: Record<WritingSlot, WrittenTask>;
 	/** Earlier school knowledge this lesson repeats, e.g. "Wiederholung aus HSU 3/4". */
 	review?: string;
 }

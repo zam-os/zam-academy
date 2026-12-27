@@ -642,6 +642,13 @@ also offers two harder bonus tasks and a second writing prompt. The
 [coverage notes](docs/gpg-mittelschule-5-coverage.md) describe classroom
 activities and how earlier answers count.
 
+[Grade 5 Natur und Technik for Bavarian Mittelschule](nt-mittelschule-5/)
+links 32 lessons to 64 ZAM cards. Three workshop goals, a quick check and two
+tasks with tips put an experiment on the shelf. Learners can then try two
+optional bonus tasks and write a second text. The
+[coverage notes](docs/nt-mittelschule-5-coverage.md) describe the classroom
+activities and how previous work carries over.
+
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
 with 31 lessons in five steps, each starting from a picture that reacts, seven
 learning areas and 62 linked ZAM cards. Three workshop goals, a quick check and

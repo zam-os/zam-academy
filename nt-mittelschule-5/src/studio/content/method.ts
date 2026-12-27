@@ -1,8 +1,9 @@
 // Lernbereich 1: how research works, tools and records, safety, models, and
 // the language of science with tables and curves.
+import { timing } from "../scenes/bonus";
 import { CURVE, course, models, onCurve, safety, sugar, TOOLS, tools } from "../scenes/lab";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, talk, tap, tune } from "./make";
 
 const GLASS: Control[] = [
 	{ id: "a", label: "Wasser", stops: ["kalt", "warm"] },
@@ -90,17 +91,27 @@ const research: StudioLesson = {
 	],
 	tip: "Du testest nur die Wärme. Was darf sich dann nicht ändern?",
 	slips: ["Das Umrühren wäre eine zweite Veränderung.", "Verschiedene Salzsorten wären eine zweite Veränderung."],
-	practice: {
-		1: [
-			choice("vermutung", "Was kommt direkt vor dem Versuch, aber nach der Frage?", "die Vermutung", [["die Auswertung", "Auswerten kannst du erst, wenn es ein Ergebnis gibt."], ["das Ergebnis", "Das Ergebnis liefert erst der Versuch."]], "Du überlegst vorher, was du erwartest, und begründest es.", "Du denkst nach, bevor du etwas tust."),
-			tap("gleich", "Du testest nur die Wassertemperatur. Tippe an, was gleich bleiben muss.", ["Wassermenge", "Temperatur", "Zuckerstück", "Umrühren"], [0, 2, 3], "Nur die Temperatur darf verschieden sein.", "Verändert wird genau eine Sache."),
-		],
-		2: [
-			choice("pflanze", "Mila gießt Pflanze A täglich und stellt sie ans Fenster. Pflanze B gießt sie nie und stellt sie in den Keller. Was ist falsch?", "Sie verändert Wasser und Licht zugleich.", [["Sie braucht noch eine dritte Pflanze.", "Zwei genügen, wenn der Vergleich fair ist."], ["Pflanzen darf man nicht testen.", "Doch, das ist ein guter Versuch, wenn er fair geplant ist."]], "Bei zwei Veränderungen weißt du nicht, welche gewirkt hat."),
-			tap("schritte", "Welche Karten gehören zur Vorbereitung, also vor den Versuch?", ["Frage stellen", "Ergebnis vergleichen", "Vermutung aufstellen", "Sicherheit klären"], [0, 2, 3], "Verglichen und ausgewertet wird erst nach dem Versuch."),
-			choice("falschvermutet", "Dein Versuch zeigt etwas anderes, als du vermutet hast. Was tust du?", "Ich schreibe das Ergebnis ehrlich auf.", [["Ich ändere die Messwerte.", "Messwerte zu ändern ist geschummelt. Dann hilft der Versuch niemandem."], ["Ich werfe das Protokoll weg.", "Auch ein überraschendes Ergebnis ist ein Ergebnis."]], "Auch eine widerlegte Vermutung bringt die Forschung weiter."),
-		],
-	},
+	practice: [
+		choice("vermutung", "Was kommt direkt vor dem Versuch, aber nach der Frage?", "die Vermutung", [["die Auswertung", "Auswerten kannst du erst, wenn es ein Ergebnis gibt."], ["das Ergebnis", "Das Ergebnis liefert erst der Versuch."]], "Du überlegst vorher, was du erwartest, und begründest es.", "Du denkst nach, bevor du etwas tust."),
+		tap("gleich", "Du testest nur die Wassertemperatur. Tippe an, was gleich bleiben muss.", ["Wassermenge", "Temperatur", "Zuckerstück", "Umrühren"], [0, 2, 3], "Nur die Temperatur darf verschieden sein.", "Verändert wird genau eine Sache."),
+	],
+	bonus: [
+		{ ...bonusTap(
+			"beleg",
+			"Die Tabelle zeigt, wie lange es bei einem fairen Vergleich dauert, bis der Zucker gelöst ist. Welche zwei Aussagen passen zu den Messwerten?",
+			["Im warmen Wasser geht es schneller.", "Im kalten Wasser dauert es doppelt so lange.", "Im warmen Wasser bleibt mehr Zucker übrig.", "Im kalten Wasser dauert es 20 Sekunden länger."],
+			[0, 1],
+			"Warm dauert es 30 Sekunden, kalt 60 Sekunden. Im warmen Wasser geht es also schneller. Im kalten Wasser dauert es doppelt so lange.",
+			"Eine kürzere Zeit bedeutet schnelleres Lösen. Vergleiche beide Zeiten auch miteinander.",
+		), diagram: timing },
+		choice(
+			"falschvermutet",
+			"Dein Versuch zeigt etwas anderes, als du vermutet hast. Was tust du?",
+			"Ich schreibe das Ergebnis ehrlich auf.",
+			[["Ich passe meine erste Vermutung unbemerkt an.", "Dann lässt sich später nicht mehr prüfen, was du vorher vermutet hast."], ["Ich notiere nur die Ergebnisse, die zu meiner Vermutung passen.", "Für die Auswertung brauchst du auch die überraschenden Beobachtungen."]],
+			"Ich schreibe das Ergebnis ehrlich auf. Nur so kann ich prüfen, ob die Beobachtung meine Vermutung stützt oder ihr widerspricht.",
+		),
+	],
 	jobs: ["Plane einen fairen Versuch: Wo trocknet ein Tuch schneller?", "Hilf Lena, ihren Versuch fair zu machen."],
 	starts: ["Meine Frage lautet: …", "Ich vermute, dass …", "Bei beiden Tüchern bleibt gleich: …"],
 	topic: "fair vergleichen, Schritt für Schritt",
@@ -197,17 +208,27 @@ const devices: StudioLesson = {
 	],
 	tip: "Such den Satz, den du nur mit Augen und Messgerät schreiben kannst.",
 	slips: ["Das Wort „weil“ zeigt eine Erklärung.", "„Ist ein Wärmeleiter, da …“ erklärt schon."],
-	practice: {
-		1: [
-			choice("einheit", "In welcher Einheit zeigt die Laborwaage die Masse?", "Gramm (g)", [["Grad Celsius (°C)", "Das ist die Einheit der Temperatur."], ["Milliliter (ml)", "Damit misst du die Menge einer Flüssigkeit."]], "Die Waage misst die Masse in Gramm.", "Denk an die Waage in der Küche."),
-			tap("auge", "Tippe alles an, was in die Beobachtung gehört.", ["Das Wasser wird gelb.", "Es riecht süß.", "Der Stoff ist ein Salz.", "Die Kerze erlischt."], [0, 1, 3], "Beobachtungen machst du mit deinen Sinnen oder Messgeräten.", "Was kannst du direkt wahrnehmen?"),
-		],
-		2: [
-			choice("spritzer", "Du sollst 5 ml einer Probe mit einem Tropfen prüfen. Wo hinein?", "ins Reagenzglas", [["ins große Becherglas", "Die kleine Probe würde nur den Boden bedecken."], ["in den Trichter", "Der Trichter ist unten offen."]], "Für kleine Proben ist das schmale Reagenzglas da."),
-			choice("wiederholen", "Im Protokoll fehlt „Geräte und Material“. Was ist die Folge?", "Niemand kann den Versuch genau wiederholen.", [["Die Beobachtung wird falsch.", "Beobachten kannst du auch ohne Liste."], ["Das Ergebnis ändert sich.", "Das Ergebnis bleibt gleich, aber andere können es nicht prüfen."]], "Ein Protokoll soll so genau sein, dass andere den Versuch nachmachen können."),
-			tap("also", "Welche Sätze gehören in die Auswertung?", ["Das Eis ist nach 9 Minuten weg.", "Salz lässt Eis schneller schmelzen.", "Die Vermutung stimmt.", "Der Rand ist nass."], [1, 2], "Schlussfolgerungen und der Vergleich mit der Vermutung stehen in der Auswertung."),
-		],
-	},
+	practice: [
+		choice("einheit", "In welcher Einheit zeigt die Laborwaage die Masse?", "Gramm (g)", [["Grad Celsius (°C)", "Das ist die Einheit der Temperatur."], ["Milliliter (ml)", "Damit misst du die Menge einer Flüssigkeit."]], "Die Waage misst die Masse in Gramm.", "Denk an die Waage in der Küche."),
+		tap("auge", "Tippe alles an, was in die Beobachtung gehört.", ["Das Wasser wird gelb.", "Es riecht süß.", "Der Stoff ist ein Salz.", "Die Kerze erlischt."], [0, 1, 3], "Beobachtungen machst du mit deinen Sinnen oder Messgeräten.", "Was kannst du direkt wahrnehmen?"),
+	],
+	bonus: [
+		bonusTap(
+			"umzug",
+			"Mia möchte eine Flüssigkeit durch eine enge Öffnung umfüllen und danach feine Körnchen vergrößert betrachten. Welche zwei Geräte erfüllen genau diese Aufgaben?",
+			["Trichter", "Becherglas", "Lupe", "Reagenzglasständer"],
+			[0, 2],
+			"Der Trichter leitet die Probe durch die enge Öffnung. Die Lupe vergrößert die Körnchen. Ein Ständer hält das Reagenzglas nur fest.",
+			"Was lenkt den Flüssigkeitsstrahl und was lässt kleine Dinge größer erscheinen?",
+		),
+		choice(
+			"luecke",
+			"Im Protokoll stehen alle Geräte und die gemessenen Temperaturen. Der nächsten Gruppe ist unklar, in welcher Reihenfolge sie die Geräte benutzen soll. Was fehlt?",
+			"Die Beschreibung der Durchführung",
+			[["Die Liste der Materialien", "Eine Liste nennt die Dinge. Wo steht, was man damit tut?"], ["Die Auswertung der Messwerte", "Die Auswertung erklärt die Ergebnisse. Gesucht ist der Ablauf davor."]],
+			"In der Durchführung steht Schritt für Schritt, was die Gruppe mit den Geräten getan hat. So lässt sich der Ablauf wiederholen.",
+		),
+	],
 	jobs: ["Schreib zwei Beobachtungen und zwei Auswertungen.", "Ordne die Protokollsätze zu."],
 	starts: ["Ich sehe, dass …", "Nach drei Minuten …", "Das bedeutet: …"],
 	topic: "sechs Geräte und ein Protokoll",
@@ -297,17 +318,27 @@ const secure: StudioLesson = {
 	],
 	tip: "Kannst du am Aussehen erkennen, ob etwas giftig ist?",
 	slips: ["Mit dem Stehen hat das nichts zu tun.", "Eine Flüssigkeit bleibt flüssig, auch auf der Zunge. Gerade das ist gefährlich."],
-	practice: {
-		1: [
-			choice("flamme", "Was bedeutet die Flamme in der roten Raute?", "Der Stoff ist entzündbar.", [["Der Stoff ist heiß.", "Das Zeichen sagt nichts über die Temperatur."], ["Der Stoff ist ätzend.", "Dafür stehen die Tropfen auf Hand und Metall."]], "Solche Stoffe hältst du von Kerzen und Funken fern.", "Was tun Flammen?"),
-			tap("drei", "Tippe die drei Grundregeln für unbekannte Stoffe an.", ["Piktogramme prüfen", "kurz probieren", "Schutzbrille tragen", "nichts essen und trinken"], [0, 2, 3], "Zeichen prüfen, Augen schützen, nichts kosten.", "Eine Regel ist hier eine gefährliche Idee."),
-		],
-		2: [
-			choice("umfuellen", "Jemand füllt Reiniger in eine leere Limoflasche. Warum ist das gefährlich?", "Jemand könnte davon trinken.", [["Der Reiniger wird dadurch stärker.", "Der Reiniger bleibt gleich. Das Problem ist die Flasche."], ["Die Flasche könnte umfallen.", "Das kann jede Flasche. Hier geht es um eine Verwechslung."]], "In einer Trinkflasche fehlt das Warnzeichen. So kommt es zu schweren Vergiftungen."),
-			tap("arbeitsplatz", "Welche Dinge gehören beim Experimentieren weg vom Tisch?", ["Pausenbrot", "Schutzbrille", "Schultasche im Gang", "Trinkflasche"], [0, 2, 3], "Essen, Trinken und Stolperfallen haben am Versuchsplatz nichts verloren."),
-			choice("spiritus", "Auf einer Flasche sind Flamme und Ausrufezeichen. Was heißt das?", "Beide Gefahren gelten gleichzeitig.", [["Nur das größere Zeichen gilt.", "Jedes Zeichen warnt vor einer eigenen Gefahr."], ["Die Zeichen heben sich auf.", "Warnungen heben sich nie auf."]], "Ein Stoff kann entzündbar und zugleich reizend sein."),
-		],
-	},
+	practice: [
+		choice("flamme", "Was bedeutet die Flamme in der roten Raute?", "Der Stoff ist entzündbar.", [["Der Stoff ist heiß.", "Das Zeichen sagt nichts über die Temperatur."], ["Der Stoff ist ätzend.", "Dafür stehen die Tropfen auf Hand und Metall."]], "Solche Stoffe hältst du von Kerzen und Funken fern.", "Was tun Flammen?"),
+		tap("drei", "Tippe die drei Grundregeln für unbekannte Stoffe an.", ["Piktogramme prüfen", "kurz probieren", "Schutzbrille tragen", "nichts essen und trinken"], [0, 2, 3], "Zeichen prüfen, Augen schützen, nichts kosten.", "Eine Regel ist hier eine gefährliche Idee."),
+	],
+	bonus: [
+		choice(
+			"spiritus",
+			"Auf einer Flasche sind Flamme und Ausrufezeichen. Was heißt das?",
+			"Beide Gefahren gelten gleichzeitig.",
+			[["Die Zeichen warnen nur vor einer Gefahr für die Haut.", "Die Flamme warnt vor einer weiteren Gefahr."], ["Das Ausrufezeichen verstärkt nur die Warnung vor Feuer.", "Jedes Bild hat eine eigene Bedeutung. Was sagt das Ausrufezeichen allein?"]],
+			"Beide Gefahren gelten gleichzeitig. Die Flamme warnt vor Entzündbarkeit. Das Ausrufezeichen kann vor Reizung oder anderen gesundheitlichen Schäden warnen.",
+		),
+		bonusTap(
+			"begriffe",
+			"Auf einem Etikett siehst du Tropfen auf einer Hand und auf Metall. Welche zwei Schäden erklärt genau dieses Zeichen?",
+			["Der Stoff kann durch Funken Feuer fangen.", "Der Stoff kann die Haut verätzen.", "Der Stoff kann Metall angreifen.", "Der Stoff kann nur die Haut leicht reizen."],
+			[1, 2],
+			"Die Tropfen stehen für Ätzwirkung. Der Stoff kann die Haut verätzen und Metall angreifen. Die Flamme wäre ein anderes Zeichen.",
+			"Betrachte beide Oberflächen unter den Tropfen. Was geschieht mit ihnen?",
+		),
+	],
 	jobs: ["Erkläre drei Sicherheitsregeln.", "Was soll Jonas mit dem offenen Reiniger tun?"],
 	starts: ["Erstens tragen alle …, weil …", "Zweitens …", "Drittens …"],
 	topic: "Warnzeichen lesen, sicher arbeiten",
@@ -389,17 +420,27 @@ const imagine: StudioLesson = {
 	],
 	tip: "Such die Antwort, die beides sagt: was das Modell zeigt und wie es wirklich ist.",
 	slips: ["Auch echtes Wasser besteht aus Teilchen. Du siehst sie nur nicht.", "Modelle sind oft größer oder kleiner als das Original."],
-	practice: {
-		1: [
-			choice("modell", "Was ist ein Modell?", "eine vereinfachte Nachbildung", [["ein genaues Doppel", "Ein Modell lässt immer etwas weg."], ["eine falsche Erklärung", "Ein Modell hilft beim Erklären, auch wenn es vereinfacht."]], "Ein Modell zeigt nur einzelne Eigenschaften, aber die besonders gut.", "Denk an den Globus: Ist er genau wie die Erde?"),
-			tap("wofuer", "Wofür brauchst du Modelle? Tippe an.", ["zu große Dinge", "zu kleine Dinge", "deinen Bleistift", "verborgene Dinge"], [0, 1, 3], "Den Bleistift kannst du direkt untersuchen.", "Eines davon liegt offen vor dir."),
-		],
-		2: [
-			choice("teilchen", "Im Film sind Wasserteilchen lächelnde blaue Kugeln. Was stimmt trotzdem?", "Die Teilchen bewegen sich.", [["Teilchen sind blau.", "Die Farbe ist nur zum Zeigen da."], ["Teilchen haben Gesichter.", "Das ist ein Spaß des Zeichners."]], "Bewegung und Abstand zeigt das Modell richtig, Farbe und Gesicht nicht."),
-			choice("grenze", "Ein Hautmodell aus Schaumstoff heilt nicht, wenn du es schneidest. Was zeigt das?", "eine Grenze des Modells", [["einen Fehler beim Basteln", "Auch perfekt gebaut kann Schaumstoff nicht heilen."], ["dass Haut nicht heilt", "Echte Haut heilt kleine Wunden."]], "Lebendige Aufgaben wie das Heilen kann ein Modell aus Schaumstoff nicht zeigen."),
-			tap("landkarte", "Auch eine Landkarte ist ein Modell. Was weicht von der Wirklichkeit ab?", ["Sie ist flach.", "Sie zeigt, wo Orte liegen.", "Sie ist viel kleiner.", "Straßen sind bunte Linien."], [0, 2, 3], "Die Lage der Orte zeigt die Karte gut. Der Rest ist vereinfacht."),
-		],
-	},
+	practice: [
+		choice("modell", "Was ist ein Modell?", "eine vereinfachte Nachbildung", [["ein genaues Doppel", "Ein Modell lässt immer etwas weg."], ["eine falsche Erklärung", "Ein Modell hilft beim Erklären, auch wenn es vereinfacht."]], "Ein Modell zeigt nur einzelne Eigenschaften, aber die besonders gut.", "Denk an den Globus: Ist er genau wie die Erde?"),
+		tap("wofuer", "Wofür brauchst du Modelle? Tippe an.", ["zu große Dinge", "zu kleine Dinge", "deinen Bleistift", "verborgene Dinge"], [0, 1, 3], "Den Bleistift kannst du direkt untersuchen.", "Eines davon liegt offen vor dir."),
+	],
+	bonus: [
+		bonusTap(
+			"lampe",
+			"Eine Lampe beleuchtet einen Globus. Mia dreht ihn. Welche zwei Dinge kann sie mit diesem Modell untersuchen?",
+			["Wie sich Wind in der Lufthülle bewegt", "Wie ein Ort ins Licht kommt", "Wie tief das Wasser im Meer ist", "Wie die Erdachse geneigt ist"],
+			[1, 3],
+			"Beim Drehen kommt ein Ort aus dem Schatten ins Licht. Die schräge Achse zeigt die Neigung der Erdachse. Echtes Meerwasser und eine Lufthülle fehlen.",
+			"Was kannst du an der Kugel und bei ihrer Drehung wirklich sehen?",
+		),
+		choice(
+			"grenze",
+			"Ein Hautmodell aus Schaumstoff heilt nicht, wenn du es schneidest. Was zeigt das?",
+			"eine Grenze des Modells",
+			[["ein Beweis, dass Haut nicht heilen kann", "Das Modell besteht aus Schaumstoff. Welche Eigenschaften hat nur echte Haut?"], ["ein Fehler in der Reihenfolge der Schichten", "Die Reihenfolge der Schichten kannst du unabhängig von der Heilung prüfen."]],
+			"Das ist eine Grenze des Modells. Die Schichten zeigen den Aufbau der Haut. Der Schaumstoff kann die Heilung lebender Haut nicht zeigen.",
+		),
+	],
 	jobs: ["Vergleiche das Modell der Wirbelsäule mit der echten.", "Ist Haut wie eine Winterjacke? Prüfe den Vergleich."],
 	starts: ["Das Modell zeigt gut, dass …", "Gemeinsam ist …", "Anders ist, dass …"],
 	topic: "was Modelle zeigen und was nicht",
@@ -495,17 +536,27 @@ const language: StudioLesson = {
 	],
 	tip: "Such den Satz mit den Wörtern „löst sich“ und „Lösung“.",
 	slips: ["Zaubern ist keine Erklärung. Das Salz ist noch im Wasser.", "Salz wird im Wasser nicht zu Gas."],
-	practice: {
-		1: [
-			choice("kopf", "Was gehört in den Kopf jeder Tabellenspalte?", "Größe und Einheit", [["nur die Zahl", "Zahlen stehen in den Zeilen darunter."], ["dein Name", "Dein Name steht oben auf dem Blatt."]], "Zum Beispiel „Temperatur in °C“.", "Denk an „Zeit in min“."),
-			tap("fach", "Tippe die Sätze in Fachsprache an.", ["Das Eis schmilzt bei 0 °C.", "Das Zeug wurde matschig.", "Der Zucker löst sich im Wasser.", "Es wurde irgendwie wärmer."], [0, 2], "Fachsprache nennt Stoff, Vorgang und oft einen Messwert.", "Wörter wie „irgendwie“ sind ungenau."),
-		],
-		2: [
-			type("ablesen", "Ein Thermometer zeigt nach 0, 2 und 4 Minuten 10 °C, 15 °C und 20 °C. Welcher Wert ist nach 6 Minuten zu erwarten, wenn es gleichmäßig weitergeht?", ["25", "25 °C", "25°C", "25 Grad"], "Alle 2 Minuten kommen 5 °C dazu: 20 °C + 5 °C = 25 °C."),
-			choice("vergleich", "Du willst zeigen, wie sich die Temperatur an einem Tag verändert. Was passt am besten?", "ein Liniendiagramm", [["ein langer Text", "Aus einem Text sieht man den Verlauf nicht auf einen Blick."], ["eine Liste ohne Einheiten", "Ohne Einheiten weiß niemand, was die Zahlen bedeuten."]], "Eine Linie zeigt den Verlauf auf einen Blick."),
-			tap("quelle", "Du suchst Fakten zum UV-Schutz. Welche Quellen sind verlässlich?", ["Kinderlexikon", "Werbung für Sonnencreme", "Seite einer Behörde", "Video ohne Namen"], [0, 2], "Lexikon und Behörden prüfen ihre Angaben. Werbung will verkaufen."),
-		],
-	},
+	practice: [
+		choice("kopf", "Was gehört in den Kopf jeder Tabellenspalte?", "Größe und Einheit", [["nur die Zahl", "Zahlen stehen in den Zeilen darunter."], ["dein Name", "Dein Name steht oben auf dem Blatt."]], "Zum Beispiel „Temperatur in °C“.", "Denk an „Zeit in min“."),
+		tap("fach", "Tippe die Sätze in Fachsprache an.", ["Das Eis schmilzt bei 0 °C.", "Das Zeug wurde matschig.", "Der Zucker löst sich im Wasser.", "Es wurde irgendwie wärmer."], [0, 2], "Fachsprache nennt Stoff, Vorgang und oft einen Messwert.", "Wörter wie „irgendwie“ sind ungenau."),
+	],
+	bonus: [
+		bonusType(
+			"ablesen",
+			"Ein Thermometer zeigt nach 0, 2 und 4 Minuten 10 °C, 15 °C und 20 °C. Welcher Wert ist nach 6 Minuten zu erwarten, wenn es gleichmäßig weitergeht?",
+			["25", "25 °C", "25°C", "25 Grad"],
+			"Alle 2 Minuten steigt die Temperatur um 5 °C. Von Minute 4 bis Minute 6 kommen zu 20 °C nochmals 5 °C dazu. Das ergibt 25 °C.",
+			"Vergleiche, um wie viele Grad die Temperatur von einer Messung zur nächsten steigt.",
+		),
+		bonusTap(
+			"quelle",
+			"Du suchst Fakten zum UV-Schutz. Welche Quellen sind verlässlich?",
+			["Kinderlexikon", "Werbung für Sonnencreme", "Seite einer Behörde", "Video ohne Namen"],
+			[0, 2],
+			"Ein Kinderlexikon und die Seite einer Behörde sind hier die verlässlichen Quellen. Sie haben eine erkennbare Redaktion oder Fachstelle. Werbung will etwas verkaufen, beim namenlosen Video ist die Herkunft unklar.",
+			"Achte darauf, wer die Informationen verantwortet und ob jemand etwas verkaufen will.",
+		),
+	],
 	jobs: ["Mach aus dem Text drei Stichpunkte.", "Was fehlt der Tabelle? Und was zeigt das Diagramm?"],
 	starts: ["Fest ist Wasser …", "Flüssig ist es …", "In Fachsprache heißt der Satz: …"],
 	topic: "Tabelle, Diagramm und Fachsprache",

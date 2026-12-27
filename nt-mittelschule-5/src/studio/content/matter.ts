@@ -1,8 +1,9 @@
 // Lernbereich 4: pure substances and mixtures, states of matter, profiles,
 // taking mixtures apart, rubbish.
+import { particles } from "../scenes/bonus";
 import { fourLenses, FOUR, mixtures, MIXES, plant, RUBBISH, separate, sieve, states, STATIONS, STUFF, syringe, tester, TESTS, WARM } from "../scenes/matter";
 import type { Control, StudioLesson } from "../types";
-import { choice, mark, mixer, place, spot, tap, tune } from "./make";
+import { bonusTap, bonusType, choice, mark, mixer, place, spot, tap, tune } from "./make";
 
 const PROBE: Control[] = [{ id: "p", label: "Unter der Lupe", stops: MIXES }];
 const LOOKS_LIKE = [
@@ -85,17 +86,26 @@ const mixed: StudioLesson = {
 	],
 	tip: "Zähl die Sorten in der Lupe: eine oder mehr?",
 	slips: ["Er ist noch da, nur fein verteilt.", "Salzwasser hat zwei Sorten Teilchen."],
-	practice: {
-		1: [
-			choice("rein", "Wie viele Sorten Teilchen hat ein Reinstoff?", "genau eine", [["mindestens zwei", "Das wäre ein Stoffgemisch."], ["gar keine", "Jeder Stoff besteht aus Teilchen."]], "Eine Sorte: Reinstoff. Mehrere Sorten: Stoffgemisch.", "Schau dir das destillierte Wasser an."),
-			tap("rein-tap", "Welche Stoffe sind Reinstoffe?", ["reiner Zucker", "Müsli", "destilliertes Wasser", "reines Eisen"], [0, 2, 3], "Müsli ist ein Gemenge aus vielen Zutaten.", "In einem davon sind Flocken und Nüsse."),
-		],
-		2: [
-			choice("stehen", "Schlammwasser steht eine Stunde. Unten liegt nun Schlamm, oben ist es klarer. Was war es?", "eine Suspension", [["eine Lösung", "Gelöstes setzt sich nicht einfach ab."], ["ein Reinstoff", "Schlamm und Wasser sind mindestens zwei Stoffe."]], "Feste Teilchen einer Suspension sinken mit der Zeit zu Boden."),
-			choice("schuettel", "Auf Milas Dressing steht: „Vor dem Öffnen schütteln!“ Warum?", "Öl und Wasser trennen sich wieder.", [["Das Öl löst sich im Wasser auf.", "Öl löst sich nicht in Wasser."], ["Die Teilchen schlafen sonst ein.", "Teilchen bewegen sich immer."]], "Geschüttelt entsteht wieder eine Emulsion aus vielen Tröpfchen."),
-			tap("gemisch-tap", "Welche Fachwörter nennen ein Gemisch mit Flüssigkeit?", ["Lösung", "Gemenge", "Emulsion", "Suspension"], [0, 2, 3], "Beim Gemenge sind alle Teile fest."),
-		],
-	},
+	practice: [
+		choice("rein", "Wie viele Sorten Teilchen hat ein Reinstoff?", "genau eine", [["mindestens zwei", "Das wäre ein Stoffgemisch."], ["gar keine", "Jeder Stoff besteht aus Teilchen."]], "Eine Sorte: Reinstoff. Mehrere Sorten: Stoffgemisch.", "Schau dir das destillierte Wasser an."),
+		tap("rein-tap", "Welche Stoffe sind Reinstoffe?", ["reiner Zucker", "Müsli", "destilliertes Wasser", "reines Eisen"], [0, 2, 3], "Müsli ist ein Gemenge aus vielen Zutaten.", "In einem davon sind Flocken und Nüsse."),
+	],
+	bonus: [
+		choice(
+			"stehen",
+			"Schlammwasser steht eine Stunde. Unten liegt nun Schlamm, oben ist es klarer. Was war es?",
+			"eine Suspension",
+			[["eine Lösung", "Bei einer Lösung bleiben die Teilchen gleichmäßig verteilt. Was sammelt sich hier unten?"], ["eine Emulsion", "Bei einer Emulsion schweben Flüssigkeitströpfchen in einer anderen Flüssigkeit. Woraus besteht der Bodensatz?"]],
+			"Es war eine Suspension. Feste Schlammteilchen schwebten im Wasser und setzten sich mit der Zeit am Boden ab.",
+		),
+		bonusType(
+			"tropfen",
+			"Zwei Flüssigkeiten werden geschüttelt. Das Modell zeigt danach kleine Öltröpfchen im Wasser. Wie heißt diese Art von Gemisch?",
+			["Emulsion", "eine Emulsion"],
+			"Das Gemisch ist eine Emulsion. Kleine Tröpfchen einer Flüssigkeit, hier Öl, sind in einer anderen Flüssigkeit, dem Wasser, verteilt.",
+			"Vergleiche, ob der verteilte Stoff aus festen Körnchen oder aus flüssigen Tropfen besteht.",
+		),
+	],
 	jobs: ["Reiner Zucker und Salzwasser: Erkläre den Unterschied.", "Welche zwei Gemische stecken in der Brause?"],
 	starts: ["Im reinen Zucker gibt es …", "Im Salzwasser …", "Die Lupe zeigt …"],
 	topic: "Reinstoffe und Gemische",
@@ -188,17 +198,26 @@ const threeStates: StudioLesson = {
 	],
 	tip: "Schau in die Lupe: Wie eng? Wie beweglich?",
 	slips: ["Teilchen bleiben gleich, nur ihre Bewegung ändert sich.", "Beide haben ein festes Volumen."],
-	practice: {
-		1: [
-			choice("form", "Welcher Zustand hat eine eigene Form?", "fest", [["flüssig", "Eine Flüssigkeit passt sich dem Gefäß an."], ["gasförmig", "Ein Gas breitet sich überall aus."]], "Im Feststoff sitzen die Teilchen auf festen Plätzen.", "Denk an einen Stein."),
-			tap("gas", "Was stimmt bei Gasen?", ["großer Abstand", "freie Bewegung", "feste Plätze", "füllen den Raum"], [0, 1, 3], "Feste Plätze gibt es nur im Feststoff.", "Eines passt zum Eis."),
-		],
-		2: [
-			tap("spritze", "Was lässt sich in einer zugehaltenen Spritze leicht zusammendrücken?", ["Luft", "Wasser", "Sauerstoff", "Öl"], [0, 2], "Nur bei Gasen ist viel leerer Abstand zwischen den Teilchen."),
-			choice("reifen", "Warum federt ein Fahrradreifen mit Luft, aber nicht mit Wasser gefüllt?", "Luft lässt sich zusammendrücken.", [["Wasser ist zu kalt.", "Die Temperatur ist hier nicht wichtig."], ["Luft hat keine Teilchen.", "Auch Luft besteht aus Teilchen."]], "Zwischen Gasteilchen ist viel leerer Abstand."),
-			choice("beschlag", "An der kalten Fensterscheibe entstehen Tropfen. Was tun die Wasserteilchen?", "Sie rücken eng zusammen.", [["Sie fliegen weiter auseinander.", "Dann bliebe es gasförmig."], ["Sie entstehen neu aus Glas.", "Sie waren vorher in der Luft."]], "Unsichtbarer Wasserdampf wird an der kalten Scheibe flüssig."),
-		],
-	},
+	practice: [
+		choice("form", "Welcher Zustand hat eine eigene Form?", "fest", [["flüssig", "Eine Flüssigkeit passt sich dem Gefäß an."], ["gasförmig", "Ein Gas breitet sich überall aus."]], "Im Feststoff sitzen die Teilchen auf festen Plätzen.", "Denk an einen Stein."),
+		tap("gas", "Was stimmt bei Gasen?", ["großer Abstand", "freie Bewegung", "feste Plätze", "füllen den Raum"], [0, 1, 3], "Feste Plätze gibt es nur im Feststoff.", "Eines passt zum Eis."),
+	],
+	bonus: [
+		{ ...bonusType(
+			"teilchenbild",
+			"In den drei gleich großen Modellkästen bewegen sich Teilchen verschieden. Welcher Kasten passt zu flüssigem Wasser? Die Pfeile zeigen mögliche Bewegungen.",
+			["B", "Kasten B", "Bild B", "Modell B"],
+			"In B liegen die Teilchen dicht beieinander und können aneinander vorbeigleiten. In A bleiben sie an festen Plätzen, in C haben sie große Abstände.",
+			"Prüfe beides. Wie weit sind die Teilchen voneinander entfernt und können sie den Platz wechseln?",
+		), diagram: particles },
+		choice(
+			"umgiessen",
+			"Der Inhalt eines vollen Glases wird ohne Verlust in eine breite Schale gegossen. Was ändert sich am Wasser, was bleibt gleich?",
+			"Die Form ändert sich, das Volumen bleibt gleich.",
+			[["Die Form bleibt gleich, das Volumen nimmt ab.", "Vergleiche die Formen von Glas und Schale. Ist Wasser verloren gegangen?"], ["Das Volumen wächst, weil die Schale breiter ist.", "Eine größere Bodenfläche bedeutet nicht, dass Wasser dazugekommen ist."]],
+			"Das Wasser nimmt die Form der Schale an, weil seine Teilchen aneinander vorbeigleiten. Ohne Verlust bleibt bei gleicher Temperatur das Volumen gleich.",
+		),
+	],
 	jobs: ["Vergleiche Wasser und Luft im Teilchenmodell.", "Was tun die Teilchen, wenn Butter schmilzt?"],
 	starts: ["Die Teilchen im Wasser …", "In der Luft …", "Beim Schmelzen …"],
 	topic: "Eis, Wasser und Dampf in der Lupe",
@@ -290,17 +309,27 @@ const profile: StudioLesson = {
 	],
 	tip: "Wähle zuerst einen Stoff und probier alle vier Tests.",
 	slips: ["Viele Stoffe sind weiß. Ein Merkmal reicht nicht.", "Beide leiten den Strom."],
-	practice: {
-		1: [
-			choice("leitet", "Welcher der drei Stoffe leitet Strom?", "Eisen", [["Papier", "Mit Papier bleibt die Lampe aus."], ["Zucker", "Mit trockenem Zucker bleibt die Lampe aus."]], "Metalle leiten Strom gut.", "Schau nach, wann die Lampe leuchtet."),
-			tap("fuenf", "Welche Punkte gehören in den Steckbrief?", ["Aussehen", "Brennbarkeit", "Preis", "Wasserlöslichkeit"], [0, 1, 3], "Der Preis ist keine Stoffeigenschaft.", "Eines davon steht im Laden auf dem Schild."),
-		],
-		2: [
-			choice("pulver", "Ein graues Pulver leitet Strom, aber der Magnet lässt es liegen. Was ist möglich?", "Aluminium", [["Eisen", "Eisen würde am Magneten haften."], ["Zucker", "Zucker ist weiß und leitet trocken nicht."]], "Zwei Tests zusammen schließen Eisen und Zucker aus."),
-			choice("probieren", "Ein weißes Pulver liegt im Fachraum. Jonas will probieren. Was sagst du?", "Nie! Es könnte giftig sein.", [["Nur mit der Zungenspitze.", "Auch kleine Mengen können gefährlich sein."], ["Klar, weiß heißt Zucker.", "Viele Stoffe sind weiß."]], "Im Fachraum wird nichts gegessen, getrunken oder probiert."),
-			tap("dose", "Du willst Eisen und Papier trennen. Welche Eigenschaften unterscheiden sie?", ["Magnetisierbarkeit", "Brennbarkeit", "Wasserlöslichkeit", "Leitfähigkeit"], [0, 1, 3], "In Wasser lösen sich beide nicht."),
-		],
-	},
+	practice: [
+		choice("leitet", "Welcher der drei Stoffe leitet Strom?", "Eisen", [["Papier", "Mit Papier bleibt die Lampe aus."], ["Zucker", "Mit trockenem Zucker bleibt die Lampe aus."]], "Metalle leiten Strom gut.", "Schau nach, wann die Lampe leuchtet."),
+		tap("fuenf", "Welche Punkte gehören in den Steckbrief?", ["Aussehen", "Brennbarkeit", "Preis", "Wasserlöslichkeit"], [0, 1, 3], "Der Preis ist keine Stoffeigenschaft.", "Eines davon steht im Laden auf dem Schild."),
+	],
+	bonus: [
+		bonusType(
+			"fasern",
+			"Eine Probe im Modell ist hell, nicht magnetisch und in Wasser unlöslich. Unter der Lupe siehst du Fasern. Welcher Stoff aus der Lektion passt?",
+			["Papier", "das Papier"],
+			"Papier besteht aus hellen Fasern und löst sich nicht in Wasser. Zucker bildet Kristalle und ist löslich. Eisen wäre magnetisch.",
+			"Vergleiche zuerst die Wasserlöslichkeit und dann das Aussehen unter der Lupe.",
+		),
+		bonusTap(
+			"abgleich",
+			"Am Probenkasten steht „Eisen“. Zwei Einträge im Steckbrief widersprechen diesem Schild. Welche sind es?",
+			["Glänzt metallisch grau", "Leitet elektrischen Strom gut", "Löst sich gut in Wasser", "Bleibt am Magneten nicht hängen"],
+			[2, 3],
+			"Eisen ist in Wasser unlöslich und wird vom Magneten angezogen. Gute Löslichkeit und fehlende Anziehung widersprechen dem Schild. Glanz und Leitfähigkeit passen zu Eisen.",
+			"Prüfe für jedes Merkmal, welches Ergebnis du bei Eisen erwarten würdest.",
+		),
+	],
 	jobs: ["Schreibe einen Steckbrief mit vier Eigenschaften.", "Drei weiße Pulver: Wie findest du sie heraus?"],
 	starts: ["Mein Stoff heißt …", "Er sieht … aus", "Im Wasser …"],
 	topic: "Stoffe auf dem Prüfstand",
@@ -389,17 +418,27 @@ const apart: StudioLesson = {
 	],
 	tip: "Frag dich: Worin unterscheiden sich die Stoffe?",
 	slips: ["Gelöste Teilchen gehen durch das Papier.", "Beides trennt nach der Größe."],
-	practice: {
-		1: [
-			choice("rueckstand", "Wie heißt das, was im Filterpapier liegen bleibt?", "Rückstand", [["Filtrat", "Das Filtrat läuft durch."], ["Lösung", "Die Lösung ist flüssig und klar."]], "Rückstand bleibt zurück, Filtrat läuft durch.", "Das Wort sagt es: Es bleibt zurück."),
-			tap("groesse", "Welche Verfahren trennen nach der Größe?", ["Sieben", "Magnettrennen", "Filtrieren"], [0, 2], "Der Magnet achtet auf den Stoff, nicht auf die Größe.", "Eines davon braucht einen Magneten."),
-		],
-		2: [
-			tap("filterrest", "Du filterst Meerwasser mit Sand und Algen. Was bleibt im Filterpapier?", ["Sand", "gelöstes Salz", "Algen", "Wasser"], [0, 2], "Wasser und gelöstes Salz laufen durch."),
-			choice("insel", "Auf einer Insel gibt es nur Salzwasser. Hilft ein Papierfilter?", "Nein, das gelöste Salz geht durch.", [["Ja, das Salz bleibt im Papier.", "Gelöste Teilchen sind zu klein dafür."], ["Ja, wenn man zweimal filtert.", "Auch beim zweiten Mal geht das Salz durch."]], "Man müsste das Wasser verdampfen und den Dampf wieder auffangen."),
-			choice("reihenfolge", "Nele gießt ein trockenes Gemisch aus Sand und Salz in den Filter. Was fehlt?", "Wasser, das zuerst das Salz löst", [["ein stärkerer Magnet", "Weder Sand noch Salz ist magnetisch."], ["mehr Sand", "Dann wäre noch mehr zu trennen."]], "Erst wenn das Salz gelöst ist, kommt es durch das Papier."),
-		],
-	},
+	practice: [
+		choice("rueckstand", "Wie heißt das, was im Filterpapier liegen bleibt?", "Rückstand", [["Filtrat", "Das Filtrat läuft durch."], ["Lösung", "Die Lösung ist flüssig und klar."]], "Rückstand bleibt zurück, Filtrat läuft durch.", "Das Wort sagt es: Es bleibt zurück."),
+		tap("groesse", "Welche Verfahren trennen nach der Größe?", ["Sieben", "Magnettrennen", "Filtrieren"], [0, 2], "Der Magnet achtet auf den Stoff, nicht auf die Größe.", "Eines davon braucht einen Magneten."),
+	],
+	bonus: [
+		bonusType(
+			"salzgarten",
+			"In flachen Becken am Meer bleibt nach sonnigen Tagen festes Salz zurück. Welches Trennverfahren aus dem Labor nutzt dasselbe Prinzip?",
+			["Eindampfen", "Verdampfen", "Verdunsten", "das Eindampfen", "das Verdampfen", "das Verdunsten"],
+			"Das Prinzip ist wie beim Eindampfen. Das Wasser geht als Wasserdampf in die Luft und das gelöste Salz bleibt im Becken zurück.",
+			"Beobachte in Gedanken, welcher Teil des Gemischs in die Luft gelangt.",
+		),
+		bonusTap(
+			"siebauswahl",
+			"Ein Sieb hat 3 mm breite quadratische Löcher. Die Mischung enthält harte Kugeln verschiedener Größe. Welche beiden Durchmesser passen durch die Löcher?",
+			["1 mm", "4 mm", "2 mm", "5 mm"],
+			[0, 2],
+			"Kugeln mit 1 mm und 2 mm Durchmesser sind schmaler als die 3 mm breiten Löcher und passen hindurch. Die größeren Kugeln bleiben im Sieb.",
+			"Vergleiche jeden Durchmesser einzeln mit der Breite eines Lochs.",
+		),
+	],
 	jobs: ["Trenne Kreide und Wasser: Welches Verfahren, wie genau?", "Vergleiche Salzgarten und Abdampfschale."],
 	starts: ["Ich wähle das …", "Zuerst …", "Zurück bleibt …"],
 	topic: "das große Trennen",
@@ -487,17 +526,27 @@ const rubbish: StudioLesson = {
 	],
 	tip: "Schwer oder leicht? Groß oder klein? Aus Eisen oder nicht?",
 	slips: ["Es stecken noch viele Wertstoffe darin.", "Aluminium ist nicht magnetisch."],
-	practice: {
-		1: [
-			choice("wind", "Was holt das Windsichten heraus?", "leichte Folien", [["schwere Glasstücke", "Sie sind zu schwer und fallen nach unten."], ["Eisenteile", "Dafür ist der Magnet da."]], "Ein Luftstrom trägt leichte Teile fort.", "Was fliegt im Wind davon?"),
-			tap("drei", "Welche Verfahren nutzt eine Sortieranlage?", ["Magnettrennen", "Sieben", "Verdampfen", "Windsichten"], [0, 1, 3], "Verdampfen hilft nur bei Lösungen.", "Eines davon gehört zum Salzwasser."),
-		],
-		2: [
-			choice("alu", "Eine Getränkedose aus Aluminium läuft unter dem Magneten durch. Warum bleibt sie liegen?", "Aluminium ist nicht magnetisch.", [["Die Dose ist zu leicht.", "Leichte Eisenteile würde der Magnet holen."], ["Der Magnet mag kein Rot.", "Farbe spielt für Magnete keine Rolle."]], "Für Aluminium brauchen Anlagen ein anderes Verfahren."),
-			choice("becher", "Jana reißt den Aludeckel vom Joghurtbecher ab, bevor sie beides wegwirft. Wozu?", "So kann die Anlage beide Stoffe trennen.", [["Dann wiegt der Müll weniger.", "Beides wird ja weggeworfen."], ["Damit der Becher schneller verrottet.", "Kunststoff verrottet kaum."]], "Fest verbundene Stoffe kann keine Maschine sauber trennen."),
-			tap("magnetisch", "Welche Teile holt der Magnet vom Band?", ["Stahlschraube", "Aluminiumdose", "Konservendose aus Weißblech", "Joghurtbecher"], [0, 2], "Nur Eisen und Stahl haften. Weißblech ist dünner Stahl."),
-		],
-	},
+	practice: [
+		choice("wind", "Was holt das Windsichten heraus?", "leichte Folien", [["schwere Glasstücke", "Sie sind zu schwer und fallen nach unten."], ["Eisenteile", "Dafür ist der Magnet da."]], "Ein Luftstrom trägt leichte Teile fort.", "Was fliegt im Wind davon?"),
+		tap("drei", "Welche Verfahren nutzt eine Sortieranlage?", ["Magnettrennen", "Sieben", "Verdampfen", "Windsichten"], [0, 1, 3], "Verdampfen hilft nur bei Lösungen.", "Eines davon gehört zum Salzwasser."),
+	],
+	bonus: [
+		choice(
+			"becher",
+			"Jana reißt den Aludeckel vom Joghurtbecher ab, bevor sie beides wegwirft. Wozu?",
+			"So kann die Anlage beide Stoffe trennen.",
+			[["Damit der Magnet den Aludeckel herauszieht.", "Wie reagiert Aluminium auf den Magneten in der Sortieranlage?"], ["Damit beide Teile zusammen zu neuem Kunststoff werden.", "Sind Deckel und Becher aus demselben Material?"]],
+			"So kann die Anlage beide Stoffe trennen. Der Deckel aus Aluminium und der Becher aus Kunststoff lassen sich getrennt sortenrein sammeln und wiederverwerten.",
+		),
+		bonusTap(
+			"vorauswahl",
+			"Die Anlage soll große Kartons und kleine Krümel vor dem Windsichten aussortieren. Welche beiden Schritte passen dazu?",
+			["Kartons mit dem Magnetband anheben", "Große Kartons mit Greifern auslesen", "Kleine Krümel durch ein Sieb fallen lassen", "Krümel mit einem groben Sieb über den Kartons auffangen"],
+			[1, 2],
+			"Greifer lesen große Kartons aus. Durch die Löcher eines passenden Siebs fallen kleine Krümel. Die beiden Schritte nutzen die unterschiedliche Größe der Abfallstücke.",
+			"Welche Teile kann ein Greifer gut fassen und welche können durch ein Gitter fallen?",
+		),
+	],
 	jobs: ["Zeige an zwei Beispielen, wie Müll getrennt wird.", "Warum schaden Batterien und Essensreste?"],
 	starts: ["Müll ist ein Stoffgemisch, weil …", "Der Magnet …", "Der Luftstrom …"],
 	topic: "die Sortieranlage",

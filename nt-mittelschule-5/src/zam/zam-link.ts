@@ -1,5 +1,3 @@
-import type { Level } from "../model/types";
-
 /** Where this app is served; every ZAM card about it cites a lesson here. */
 export const ZAM_ACADEMY_APP_URL =
   "https://academy.zam-os.org/nt-mittelschule-5/";
@@ -20,20 +18,16 @@ export function trainingBaseUrl(pathname: string, search: string): string {
   const params = new URLSearchParams(search);
   params.delete("lesson");
   params.delete("level");
+  params.delete("step");
   const query = params.toString();
   return `${pathname}${query ? `?${query}` : ""}`;
 }
 
 export interface ParsedTrainingDeepLink {
   lessonId?: string;
-  level?: Level;
 }
 
-/**
- * Reads `#lesson=<lesson id>` (as ZAM cards cite it), optionally with
- * `level=1|2`, from the URL hash or query. The caller checks that the
- * lesson exists.
- */
+/** Accept old links, ignoring their obsolete difficulty setting. */
 export function parseTrainingDeepLink(
   hash: string,
   search = "",
@@ -48,10 +42,6 @@ export function parseTrainingDeepLink(
   const rawLesson = params.get("lesson")?.trim();
   if (rawLesson && /^[a-z0-9-]{1,64}$/.test(rawLesson)) {
     result.lessonId = rawLesson;
-  }
-  const rawLevel = params.get("level")?.trim();
-  if (rawLevel === "1" || rawLevel === "2") {
-    result.level = Number(rawLevel) as Level;
   }
   return result;
 }

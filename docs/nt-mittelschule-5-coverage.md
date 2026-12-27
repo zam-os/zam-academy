@@ -28,8 +28,15 @@ Version 0.1 (2026-12-25, Rang 11 des [Aufwertungskonzepts für Klasse 5](plans/2
 - Die sechs alten Modelle, die Zeichnungen und die einzelnen Werkstätten wurden zu den reagierenden Bildern und den 96 Runden. Schnellchecks (bis auf eine sprachlich geglättete Begründung), Quellen, Lektions-IDs, Links, Karten und die Lehrplanzuordnung sind unverändert. In `coverage.json` änderten sich nur `evidence`-Texte; sie nennen, was die App jetzt zeigt. Die Belegzeile zu den Trennverfahren nannte „Sedimentieren/Dekantieren“, das die Lektion nicht erklärt; das ist berichtigt.
 - Schreibaufgaben, die ein altes Modell beim Namen nannten, sind umformuliert.
 - Fachlich berichtigte Sätze: In der Musterlösung zu den Jahreszeiten steht für Australien keine Tageslänge von 16 Stunden mehr (so lang wird der Tag dort nicht). Beim langsamen Senken einer Flasche bremst der Bizeps; der Trizeps zieht erst beim kräftigen Strecken. Einseitiges Tragen belastet eine Seite zu stark; von einer dauerhaften Verbiegung der Wirbelsäule ist nicht mehr die Rede.
-- Der Lernstand aus Version 0.0 zählt weiter: Eine geschaffte Lektion behält ihren Werkstatt-Stern und den Stern für Level 1, und Texte bleiben erhalten.
 - Die Küstenlinien des Globus stammen aus Natural Earth (gemeinfrei, siehe `nt-mittelschule-5/src/data/NOTICE.md`); alle anderen Bilder sind vereinfachte eigene Zeichnungen.
+
+### Practice in v0.2
+
+The 32 lessons each have three workshop goals, a quick check and two required tasks with tips. These six goals earn the experiment on the shelf. Each lesson also offers two optional bonus tasks with help after a wrong answer and a second optional writing prompt.
+
+The 64 bonus tasks include 13 earlier questions and 51 new ones. Six drawings provide evidence for interpreting a fair test, a temperature curve, a bridge joint, illumination from two lamps, a stack of model vertebrae and the motion of particles. All 96 required tasks keep their answers and tips. Card mappings are unchanged. One question and its explanation now specify that a surface is needed for a visible shadow image. The bonus explores why the region in shadow remains when the screen is removed.
+
+Completed lessons from v0.0 keep their workshop and required-task credit. Both writing drafts from v0.1 remain available. Each earlier advanced answer still contributes to bonus credit. All original tasks in a set must have been solved to substitute for required practice, including all four in the skin protection lesson. A later bonus answer can never supply missing evidence for that set.
 
 ## 2. Geprüfte Quellenangaben (51/51)
 
