@@ -8,7 +8,7 @@ import type { ExerciseTask } from "../src/model/types";
 const strip = (html: string): string =>
 	html
 		.replace(/<\/?span[^>]*>/g, "")
-		.replace(/<[^>]+>/g, " ")
+		.replace(/<\/?[a-z][^>]*>/gi, " ")
 		.replace(/&lt;/g, "<");
 const read = (text: string): number =>
 	Number(text.replace(/\./g, "").replace("−", "-").replace(",", "."));
@@ -289,8 +289,10 @@ const SOLVE: Record<string, Solve> = {
 		return [Math.abs(h - (text.includes("verschiedenen Seiten") ? -k : k))];
 	},
 	"uf-1-umfang/umfang-berechnen": (text) => {
-		const [long, wide, , price] = numbers(text);
-		return [(wide + long + wide) * price];
+		const [long, wide] = numbers(text);
+		expect(long, text).toBeGreaterThan(wide);
+		const around = long + wide + long + wide;
+		return [around - long, around - wide];
 	},
 	"uf-1-umfang/seite-rueckwaerts": (text) => {
 		const [fence, long] = numbers(text);
@@ -551,6 +553,50 @@ describe("the bonus tasks, calculated a second time from their words", () => {
 			if (!same) wrong.push(`${text} → ${mine} / ${given}`);
 		}
 		expect(wrong.slice(0, 3)).toEqual([]);
+	});
+	it("names every answer in the solution it shows", () => {
+		const open = new Set<string>();
+		let seen = 0;
+		for (const lesson of ALL_LESSONS)
+			for (const { id, make } of lesson.exercises)
+				for (const level of [1, 2] as const)
+					for (let seed = 1; seed <= 100; seed++) {
+						const { fields, steps } = make(createRng(seed), level);
+						seen++;
+						const way = strip(steps.join(" ")).replace(/\s+/g, " ").toLowerCase();
+						const shown = [...numbers(way), ...(way.match(/:\d\d/g) ?? []).map((m) => Number(m.slice(1)))];
+						for (const field of fields) {
+							const named =
+								field.kind === "number"
+									? shown.includes(Number(field.answer)) || (field.answer === 0 && /\bkein/.test(way))
+									: strip(field.options[field.correctIndex])
+											.toLowerCase()
+											.replace(/\.$/, "")
+											.split(", ")
+											.some((part) => way.includes(part));
+							if (!named) open.add(`${lesson.id}/${id} level ${level}: ${field.label}`);
+						}
+					}
+		expect([...open]).toEqual([]);
+		expect(seen).toBeGreaterThan(10_000);
+	});
+	it("asks for nothing it has no field for", () => {
+		const open = new Set<string>();
+		let twice = 0;
+		for (const lesson of ALL_LESSONS)
+			for (const { id, make } of lesson.exercises)
+				for (const level of [1, 2] as const)
+					for (let seed = 1; seed <= 100; seed++) {
+						const { prompt, fields } = make(createRng(seed), level);
+						const text = strip(prompt).replace(/\s+/g, " ").trim();
+						const asked =
+							(text.match(/[\p{L}\d²³€%)“]\?(?!\d)/gu) ?? []).length +
+							(text.match(/ und (?:um )?(?:wie|was|wo|welche[rs]?) /g) ?? []).length;
+						if (asked > 1) twice++;
+						if (asked > fields.length) open.add(`${lesson.id}/${id} level ${level}`);
+					}
+		expect([...open]).toEqual([]);
+		expect(twice).toBeGreaterThan(100);
 	});
 	it("never calls the right answer a typical mistake", () => {
 		const wrong = new Set<string>();

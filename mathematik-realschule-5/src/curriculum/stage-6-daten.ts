@@ -200,6 +200,7 @@ const vierfelder = L(2, {
         ]).slice(0, 2);
         const className = rng.pick(["5a", "5b", "5c", "5d"]);
         const bus = rng.int(4, 18), rad = rng.int(4, 18);
+        const more = Math.abs(bus - rad) === 1 ? "Es kommt 1 Kind" : `Es kommen ${Math.abs(bus - rad)} Kinder`;
         return task(
           level,
           `Eine Tafel zeigt, wie viele Mädchen und Jungen der Klasse ${className} mit Bus oder Fahrrad kommen. Welche Frage kannst du damit beantworten?`,
@@ -212,13 +213,13 @@ const vierfelder = L(2, {
                   "Begründbare Aussage:",
                   bus === rad
                     ? ["Beide Gruppen sind gleich groß.", "Bus ist beliebter, weil er bequem ist.", "Mit dem Fahrrad ist man schneller."]
-                    : [`${Math.abs(bus - rad) === 1 ? "Es kommt 1 Kind" : `Es kommen ${Math.abs(bus - rad)} Kinder`} mehr mit ${bus > rad ? "dem Bus" : "dem Fahrrad"}.`, "Der Schulweg ist für alle gleich lang.", "Mit dem Fahrrad ist man schneller."],
+                    : [`${more} mehr mit ${bus > rad ? "dem Bus" : "dem Fahrrad"}.`, "Der Schulweg ist für alle gleich lang.", "Mit dem Fahrrad ist man schneller."],
                   0,
                 ),
               ],
           "Sinnvoll ist eine Frage, wenn die Antwort in den Daten steht.",
-          level === 1 ? "Die anderen Fragen betreffen Dinge, die nicht in der Tafel stehen." : `${bus} + ${rad} = ${bus + rad}.`,
-          level === 1 ? good : `${bus + rad} Kinder`,
+          level === 1 ? "Die anderen Fragen betreffen Dinge, die nicht in der Tafel stehen." : `${bus} + ${rad} = ${bus + rad}. ${bus === rad ? `Beide Zahlen sind ${bus}.` : `${Math.max(bus, rad)} − ${Math.min(bus, rad)} = ${Math.abs(bus - rad)}.`} Warum die Kinder so fahren und wie lang der Weg ist, steht nicht in der Tafel.`,
+          level === 1 ? good : `${bus + rad} Kinder. ${bus === rad ? "Beide Gruppen sind gleich groß." : `${more} mehr mit ${bus > rad ? "dem Bus" : "dem Fahrrad"}.`}`,
           { bus, rad },
         );
       },

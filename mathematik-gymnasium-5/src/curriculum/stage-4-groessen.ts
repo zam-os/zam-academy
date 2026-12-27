@@ -1430,7 +1430,7 @@ const oberflaeche = L2(13, {
           `Eine Schachtel ohne Deckel ist ${a} cm lang, ${b} cm breit und ${c1} cm hoch. Wie viele Quadratzentimeter Pappe braucht man ohne Klebekanten?`,
           [num("Pappe:", open, "cm²", 0, { slips: [{ value: boxSurface(a, b, c1), hint: "Der Deckel fehlt. Ziehe seine Fläche ab." }] })],
           "Oberflächeninhalt des Quaders minus Deckel.",
-          `${n0(boxSurface(a, b, c1))} cm² − ${a * b} cm².`,
+          `Ganzer Quader: 2 · (${a * b} + ${b * c1} + ${a * c1}) = ${n0(boxSurface(a, b, c1))}. Ohne Deckel: ${n0(boxSurface(a, b, c1))} cm² − ${a * b} cm² = ${n0(open)} cm².`,
           `Man braucht ${n0(open)} cm² Pappe.`,
           { a, b, c1 },
         );

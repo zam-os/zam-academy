@@ -114,6 +114,12 @@ changes how the Grade 5 lessons work, not what they teach:
 - Work saved with two levels counts on: a child who solved only Level 2 keeps
   the finished lesson and both stars, and the row shows no open task. Single
   solved Level 2 tasks count as bonus; a new bonus task does not complete a half-done Level 2.
+- Version 0.3 replaces the bonus task on the garden fence (3.3), which was only
+  a length times a price. It now asks how much fence the garden needs with its
+  long side at the house wall and how much with its short side. The solution of
+  3.1 now also names the number of end points. A test checks for every task that
+  the solution names every answer, a second one that no task asks for something
+  it has no field for.
 
 ## Existing histories
 

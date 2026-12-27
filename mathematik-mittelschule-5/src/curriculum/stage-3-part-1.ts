@@ -108,7 +108,7 @@ const grundbegriffe = L(1, {
           "Eine eckige Klammer markiert einen festen Endpunkt.",
           level === 1
             ? `Das ist eine ${names[index]}.`
-            : `${notation[0]} ist eine ${names[notation[1]]}.`,
+            : `${notation[0]} ist eine ${names[notation[1]]} mit ${["2 Endpunkten", "1 Endpunkt", "0 Endpunkten"][notation[1]]}.`,
           {},
         );
       },

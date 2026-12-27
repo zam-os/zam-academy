@@ -104,7 +104,7 @@ const grundbegriffe = L(1, {
             : [pick("Linie:", names, notation[1]), num("Endpunkte:", 2 - notation[1], "", 0)],
           "Zähle die festen Endpunkte: Strecke 2, Halbgerade 1, Gerade 0.",
           "Eine eckige Klammer markiert einen festen Endpunkt.",
-          level === 1 ? `Das ist eine ${names[index]}.` : `${notation[0]} ist eine ${names[notation[1]]}.`,
+          level === 1 ? `Das ist eine ${names[index]}.` : `${notation[0]} ist eine ${names[notation[1]]} mit ${["2 Endpunkten", "1 Endpunkt", "0 Endpunkten"][notation[1]]}.`,
           {},
         );
       },
@@ -1040,9 +1040,14 @@ const netze = L(10, {
         return task(
           level,
           `Ein Quader hat die Kanten a = ${a} cm, b = ${b} cm und c = ${d} cm. Wie breit ist der Streifen aus vier Rechtecken in seinem Netz? Rechne 2 · (a + c).`,
-          `Du willst eine Schachtel mit den Maßen ${a} cm, ${b} cm (Höhe) und ${d} cm (Tiefe) falten. Wie breit und wie hoch muss das rechteckige Blatt für das Netz mindestens sein?`,
-          [num("Breite:", width, "cm", 0), ...(level === 2 ? [num("Höhe:", height, "cm", 0)] : [])],
-          "Breite 2 · (a + c), Höhe b + 2 · c",
+          `Eine Schachtel ist ${a} cm lang, ${b} cm hoch und ${d} cm tief. Ihr Netz: vier Rechtecke nebeneinander, der Deckel über dem vorderen, der Boden darunter. Wie breit und wie hoch ist das Netz?`,
+          level === 1
+            ? [num("Breite:", width, "cm", 0)]
+            : [
+                num("Breite:", width, "cm", 0, { slips: [{ value: a + d, hint: "Das sind erst zwei der vier Rechtecke: vorn und eine Seite. Hinten und die andere Seite fehlen noch." }] }),
+                num("Höhe:", height, "cm", 0, { slips: [{ value: b + d, hint: "Deckel und Boden kommen beide dazu, nicht nur einer." }] }),
+              ],
+          level === 1 ? "Breite 2 · (a + c), Höhe b + 2 · c" : "Im Streifen wechseln sich Länge und Tiefe ab. Deckel und Boden sind im Netz so hoch, wie die Schachtel tief ist.",
           `Breite: 2 · (${a} + ${d}) = ${width}.${level === 2 ? ` Höhe: ${b} + 2 · ${d} = ${height}.` : ""}`,
           level === 1 ? `${width} cm` : `${width} cm breit und ${height} cm hoch`,
           { a, b, d },

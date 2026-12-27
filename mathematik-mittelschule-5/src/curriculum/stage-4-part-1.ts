@@ -130,7 +130,7 @@ const flaechenVergleichen = L(1, {
           [
             "Boden A ist größer.",
             "Boden B ist größer.",
-            "Beide Böden sind gleich groß.",
+            "Keiner ist größer, beide Böden sind gleich groß.",
           ][verdict],
           { c2, size, karosB },
         );

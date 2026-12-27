@@ -671,8 +671,8 @@ const roemisch = makeLesson(1, 6, 2, {
           "Denke an Stellenwerte, die Null und die Länge der Zahlen.",
           level === 1
             ? ["Nur mit Stellenwerten und einer Null rechnest du stellengenau untereinander.", "An und aus genügen für 1 und 0.", "Römische Zeichen haben keine Stellenwerte, und die Null fehlt."][about]
-            : `${n0(2 ** (dualLength - 1))} ist die größte Zweierstufe, die in ${n0(n)} passt. Von dort bis zur 1 sind es ${dualLength} Stellen.`,
-          level === 1 ? right : `${dualLength} Stellen im Dualsystem`,
+            : `${n0(2 ** (dualLength - 1))} ist die größte Zweierstufe, die in ${n0(n)} passt. Von dort bis zur 1 sind es ${dualLength} Stellen. Im Dezimalsystem genügen ${String(n).length}.`,
+          level === 1 ? right : `${dualLength} Stellen im Dualsystem. Dualzahlen werden lang, sind für Menschen also unübersichtlicher.`,
           { n },
         );
       },
@@ -1083,7 +1083,7 @@ const rechenregeln = makeLesson(1, 10, 3, {
             num("Karten:", value, "", 0),
           ],
           "Erst die Packungen, dann die einzelnen Karten dazu.",
-          `${packs} · ${per} = ${packs * per}, dann ${packs * per} + ${lose}.`,
+          `Term: ${packs} · ${per} + ${lose}. Rechne ${packs} · ${per} = ${packs * per}, dann ${packs * per} + ${lose} = ${value}.`,
           `Emma hat ${value} Karten.`,
           { packs, per, lose },
         );
@@ -1242,8 +1242,8 @@ const potenzen = makeLesson(1, 12, 3, {
             ...(level === 2 ? [num("Unterschied:", value - base * exp, "", 0)] : []),
           ],
           "Die Basis so oft als Faktor schreiben, wie der Exponent sagt.",
-          `${Array.from({ length: exp }, () => base).join(" · ")} = ${n0(value)}.`,
-          `${base}${sup(exp)} = ${n0(value)}`,
+          `${Array.from({ length: exp }, () => base).join(" · ")} = ${n0(value)}.${level === 2 ? ` ${n0(value)} − ${base * exp} = ${n0(value - base * exp)}.` : ""}`,
+          level === 1 ? `${base}${sup(exp)} = ${n0(value)}` : `${base}${sup(exp)} = ${n0(value)}, das ist ${n0(value - base * exp)} mehr als ${base} · ${exp}.`,
           { base, exp },
         );
       },
@@ -1636,7 +1636,7 @@ const primfaktoren = makeLesson(1, 16, 3, {
           [pick("Antwort:", ["ja", "nein"], yes ? 0 : 1)],
           "Prüfe die Teiler 2, 3, 5 und 7.",
           yes ? `${n} hat nur die Teiler 1 und ${n}.` : `${n} hat auch den Teiler ${teiler[1]}: ${teiler[1]} · ${n / teiler[1]} = ${n}.`,
-          yes ? `${n} ist eine Primzahl.` : `${n} ist keine Primzahl.`,
+          yes ? `Ja, ${n} ist eine Primzahl.` : `Nein, ${n} ist keine Primzahl.`,
           { n },
         );
       },
