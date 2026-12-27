@@ -22,7 +22,7 @@ export const turnMap: Picture = {
 };
 
 export const reliefMap: Picture = {
-	label: "Der Weg führt von A auf Grün über B auf Gelb zu C auf Braun.",
+	label: "Eine gestrichelte Linie verbindet drei Punkte. Links liegt A auf Grün, rechts C auf Braun und dazwischen B auf Gelb.",
 	art: `<rect width="800" height="400" fill="#94d187"/>
 	<path d="M324 0Q370 150 260 231T202 400H800V0" fill="#ffe473"/>
 	<path d="M625 0Q534 61 562 146T468 400H800V0" fill="#ac6943"/>
