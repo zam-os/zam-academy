@@ -89,7 +89,9 @@ npm run test:browser        # needs dist/ and an installed Chrome
 empty profile (set `CHROME_BIN` if Chrome is installed elsewhere). It opens
 every step of every lesson in both themes at 1280 and 320 pixels and measures:
 at most 120 words at once, at most 40 before the first action, no text below
-14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of
+14 px (pictures included), contrast 4.5:1, no sideways scrolling, no step name
+broken inside a word and nothing below the row of dots. The steps with dots are
+also opened at 768 and 641 pixels. In windows of
 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a
 lesson opens, and that model and hint are visible together after a wrong try. It
 also checks the quick check, a typed answer, the comparison with a sample,

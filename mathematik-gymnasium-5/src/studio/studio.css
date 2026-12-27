@@ -521,7 +521,7 @@ main:has(.studio) {
 	gap: 0.4rem;
 	list-style: none;
 	padding: 0;
-	margin: 0 0 0 0.9rem;
+	margin: 0 0 0.4rem 0.9rem;
 }
 .dots button {
 	width: 2rem;
@@ -556,7 +556,9 @@ main:has(.studio) {
 	font-weight: 700;
 	color: var(--gold);
 }
+/* flow-root: the note stands beside the floating dots, not behind them. */
 .row-note {
+	display: flow-root;
 	width: fit-content;
 	max-width: 100%;
 	margin: 0.8rem 0;
@@ -1352,6 +1354,30 @@ main *,
 		width: min(100%, 30rem);
 	}
 }
+/* Five step names break on a narrow tablet, so only the open step has one. */
+@media (max-width: 740px) {
+	.stepper button {
+		flex-direction: column;
+		gap: 0.1rem;
+		font-size: 0.875rem;
+	}
+	.stepper button:not([aria-current]) span {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+	.stepper {
+		grid-template-columns: repeat(5, auto);
+	}
+	.stepper button {
+		position: relative;
+	}
+	.stepper [aria-current] span {
+		white-space: nowrap;
+	}
+}
 @media (max-width: 640px) {
 	/* The lesson fills the phone, so words inside a picture stay readable. */
 	main:has(.studio) {
@@ -1373,7 +1399,7 @@ main *,
 	}
 	.step:not([data-step="workshop"]) .dots {
 		float: none;
-		margin-left: 0;
+		margin: 0;
 	}
 	#bonus-note {
 		margin-top: 0.8rem;
@@ -1395,27 +1421,6 @@ main *,
 	.studio:has([data-step="workshop"][aria-current]) h1 {
 		font-size: 1.1rem;
 		text-wrap: wrap;
-	}
-	.stepper button {
-		flex-direction: column;
-		gap: 0.1rem;
-		font-size: 0.875rem;
-	}
-	.stepper button:not([aria-current]) span {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip-path: inset(50%);
-	}
-	.stepper {
-		grid-template-columns: repeat(5, auto);
-	}
-	.stepper button {
-		position: relative;
-	}
-	.stepper [aria-current] span {
-		white-space: nowrap;
 	}
 	/* The arrow back already leads back; the lesson gets the height. */
 	body:has(.studio) :is(.header nav, #zam) {
