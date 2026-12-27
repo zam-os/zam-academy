@@ -1147,7 +1147,9 @@ main:has(.studio) {
 .question {
 	max-width: 46rem;
 }
+/* flow-root: beside the floating picture, not behind it. */
 .tip {
+	display: flow-root;
 	width: fit-content;
 	max-width: 100%;
 	padding: 0.45rem 0.9rem;

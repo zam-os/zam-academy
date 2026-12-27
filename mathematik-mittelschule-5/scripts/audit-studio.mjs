@@ -92,12 +92,12 @@ function look(width) {
 		split: [],
 		covered: [],
 	};
-	// The row of dots floats beside the text: nothing may lie below a dot.
-	const dots = [...step.querySelectorAll(".dots li")].map((e) =>
-		e.getBoundingClientRect(),
-	);
+	// The dots and the building float beside the text: nothing may lie below.
+	const floats = [...step.querySelectorAll(".dots li, .build-site")]
+		.filter(visible)
+		.map((e) => e.getBoundingClientRect());
 	const cover = (box) =>
-		dots.some(
+		floats.some(
 			(d) =>
 				d.left < box.right - 1 &&
 				d.right > box.left + 1 &&
@@ -112,7 +112,7 @@ function look(width) {
 		const parent = node.parentElement;
 		if (!text || parent.closest("svg, select, script, style")) continue;
 		if (!visible(parent)) continue;
-		if (step.contains(node) && !parent.closest(".dots")) {
+		if (step.contains(node) && !parent.closest(".dots, .build-site")) {
 			const range = document.createRange();
 			range.selectNodeContents(node);
 			if ([...range.getClientRects()].some(cover))
@@ -234,7 +234,7 @@ export async function auditStudio({ send, evaluate, go, shot, base, lessons }) {
 		...r.faint.map((s) => `${where(r)}: contrast ${s}`),
 		...r.narrow.map((s) => `${where(r)}: target ${s}`),
 		...r.split.map((s) => `${where(r)}: word breaks without a hyphen: ${s}`),
-		...r.covered.map((s) => `${where(r)}: below the dots: ${s}`),
+		...r.covered.map((s) => `${where(r)}: below the dots or the building: ${s}`),
 		...r.cut.map((s) => `${where(r)}: cut off in the picture: ${s}`),
 	]);
 	const at = (list, pick) => ({
