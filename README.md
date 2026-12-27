@@ -635,6 +635,13 @@ bonus tasks and a second writing prompt are optional. The
 [curriculum check](docs/geographie-gymnasium-5-coverage.md) describes the
 classroom activities and how earlier answers still count.
 
+[Grade 5 Geschichte/Politik/Geographie for Bavarian Mittelschule](gpg-mittelschule-5/)
+links 34 lessons in four learning areas to 68 ZAM cards. Three workshop goals,
+a quick check and two tasks with tips earn a find on the timeline. Each lesson
+also offers two harder bonus tasks and a second writing prompt. The
+[coverage notes](docs/gpg-mittelschule-5-coverage.md) describe classroom
+activities and how earlier answers count.
+
 [Grade 5 geography for Bavarian Realschule](geographie-realschule-5/) is available
 with 31 lessons in five steps, each starting from a picture that reacts, seven
 learning areas and 62 linked ZAM cards. Three workshop goals, a quick check and

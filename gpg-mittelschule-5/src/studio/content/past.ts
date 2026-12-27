@@ -1,4 +1,5 @@
 // Lernbereich 2: time, Stone Age, Egypt at the Nile and the Romans.
+import { finds } from "../scenes/bonus";
 import {
 	border,
 	bonds,
@@ -13,7 +14,7 @@ import {
 import { calendar, dam, fields, nileMap, nileYear, sailing } from "../scenes/nile";
 import { camp, cave, farmstead, timeline, twoWays, YEARS, yearName } from "../scenes/past";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
+import { bonusTap, bonusType, c, choice, mixer, place, spot, talk, tap, tune, type } from "./make";
 
 const yearStops = YEARS.map(([year]) => yearName(year));
 const time: StudioLesson = {
@@ -97,17 +98,26 @@ const time: StudioLesson = {
 	],
 	tip: "Stell dir die drei Jahre auf der Zeitleiste vor: Welches liegt ganz links?",
 	slips: ["200 v. Chr. liegt näher an Christi Geburt.", "Alles nach Christus kommt später als alles vor Christus."],
-	practice: {
-		1: [
-			choice("null", "Welches Jahr folgt auf das Jahr 1 v. Chr.?", "das Jahr 1 n. Chr.", [["das Jahr 0", "Dieses Jahr gibt es in unserer Zählung nicht."], ["das Jahr 2 v. Chr.", "Vor Christus zählen die Jahre rückwärts."]], "Ein Jahr 0 gibt es nicht.", "Lies noch einmal nach, welches Jahr es nicht gibt."),
-			type("jahrhundert", "Wie viele Jahre hat ein Jahrhundert?", ["100", "hundert", "einhundert"], "Ein Jahrhundert hat 100 Jahre.", "Das Zahlwort steckt im Wort."),
-		],
-		2: [
-			tap("spaeter", "Welche zwei Jahre liegen nach 400 v. Chr.?", ["900 v. Chr.", "350 v. Chr.", "450 v. Chr.", "20 n. Chr."], [1, 3], "350 v. Chr. ist näher an Christi Geburt, 20 n. Chr. liegt danach."),
-			type("haus", "Ein Haus wurde 100 v. Chr. gebaut. Es brannte 50 v. Chr. ab. Wie viele Jahre stand es?", ["50", "50 Jahre", "fünfzig"], "Von 100 v. Chr. bis 50 v. Chr. vergehen 50 Jahre."),
-			choice("rom", "Ein Fundstück ist von 600 v. Chr., ein anderes von 300 v. Chr. Welches ist älter?", "das von 600 v. Chr.", [["das von 300 v. Chr.", "Es liegt näher an Christi Geburt."], ["beide sind gleich alt", "Zwischen beiden liegen 300 Jahre."]], "Vor Christus bedeutet die größere Zahl: länger her."),
-		],
-	},
+	practice: [
+		choice("null", "Welches Jahr folgt auf das Jahr 1 v. Chr.?", "das Jahr 1 n. Chr.", [["das Jahr 0", "Dieses Jahr gibt es in unserer Zählung nicht."], ["das Jahr 2 v. Chr.", "Vor Christus zählen die Jahre rückwärts."]], "Ein Jahr 0 gibt es nicht.", "Lies noch einmal nach, welches Jahr es nicht gibt."),
+		type("jahrhundert", "Wie viele Jahre hat ein Jahrhundert?", ["100", "hundert", "einhundert"], "Ein Jahrhundert hat 100 Jahre.", "Das Zahlwort steckt im Wort."),
+	],
+	bonus: [
+		bonusType(
+			"haus",
+			"Ein Haus wurde 100 v. Chr. gebaut. Es brannte 50 v. Chr. ab. Wie viele Jahre stand es?",
+			["50", "50 Jahre", "fünfzig"],
+			"Das Haus stand 50 Jahre. Vor Christus werden die Jahreszahlen mit der Zeit kleiner. Von 100 bis 50 sind es 50 Jahre.",
+			"Bleib auf derselben Seite der Zeitrechnung und suche den Abstand zwischen den Jahren.",
+		),
+		{ ...bonusType(
+			"fundzeit",
+			"Die Punkte sind gleich weit auseinander. In welchem Jahr liegt der Fund am Punkt B? Schreib die Zahl mit „v. Chr.“ oder „n. Chr.“.",
+			["200 v. Chr.", "200 v. Chr", "200 v.Chr.", "200 v Chr", "200 vor Christus", "200 v Chr."],
+			"B liegt bei 200 v. Chr. Von 300 bis 100 v. Chr. sind es zwei gleiche Schritte von je 100 Jahren. Nach rechts werden die Zahlen kleiner.",
+			"Lies beide Enden. Auf welcher Seite der Zeitrechnung liegen sie?",
+		), diagram: finds },
+	],
 	jobs: ["Warum ist 500 v. Chr. früher als 100 v. Chr.?", "15 v. Chr. bis 2026: Erkläre deinen Rechenweg."],
 	starts: ["Vor Christus zählt man …", "500 v. Chr. ist …", "Auf der Zeitleiste liegt …"],
 	topic: "Jahre vor und nach Christus",
@@ -210,17 +220,27 @@ const hunters: StudioLesson = {
 	],
 	tip: "Was war ihre wichtigste Nahrung und wohin ging sie?",
 	slips: ["Felder gab es erst viel später, in der Jungsteinzeit.", "Könige und Steuern gab es damals noch nicht."],
-	practice: {
-		1: [
-			choice("nomaden", "Was sind Nomaden?", "Menschen, die immer wieder weiterziehen", [["Menschen, die in Städten wohnen", "Städte gab es noch lange nicht."], ["Menschen, die Getreide anbauen", "Wer Felder hat, muss dort bleiben."]], "Die Gruppen zogen den Herden nach.", "Denk an die Zelte im Bild."),
-			tap("essen", "Was aßen die Menschen in der Altsteinzeit? Tippe drei an.", ["Beeren", "Brot", "Rentierfleisch", "Nudeln", "Nüsse"], [0, 2, 4], "Sie jagten und sammelten, was die Natur bot.", "Brot und Nudeln macht man aus Getreide."),
-		],
-		2: [
-			choice("zelt", "Warum bauten die Menschen keine Häuser aus Stein?", "Zelte konnten sie abbauen und mitnehmen.", [["Sie kannten keine Steine.", "Aus Stein machten sie sogar Werkzeuge."], ["Der König verbot es.", "Könige gab es noch nicht."]], "Wer den Herden folgt, braucht eine Wohnung zum Mitnehmen."),
-			tap("fehler", "Ein Bild zeigt die Altsteinzeit. Zwei Dinge passen nicht. Welche?", ["Fellkleidung", "Kuhstall", "Speer", "Getreidefeld", "Zelt"], [1, 3], "Haustiere im Stall und Felder kamen erst in der Jungsteinzeit."),
-			choice("gletscher", "Wie sah Bayern in der Eiszeit aus?", "kalt und fast ohne Bäume, mit Gletschern am Alpenrand", [["voller Regenwald", "Dafür war es viel zu kalt."], ["wie heute", "Es war lange Zeit viel kälter."]], "Die Gletscher reichten weit ins Alpenvorland."),
-		],
-	},
+	practice: [
+		choice("nomaden", "Was sind Nomaden?", "Menschen, die immer wieder weiterziehen", [["Menschen, die in Städten wohnen", "Städte gab es noch lange nicht."], ["Menschen, die Getreide anbauen", "Wer Felder hat, muss dort bleiben."]], "Die Gruppen zogen den Herden nach.", "Denk an die Zelte im Bild."),
+		tap("essen", "Was aßen die Menschen in der Altsteinzeit? Tippe drei an.", ["Beeren", "Brot", "Rentierfleisch", "Nudeln", "Nüsse"], [0, 2, 4], "Sie jagten und sammelten, was die Natur bot.", "Brot und Nudeln macht man aus Getreide."),
+	],
+	bonus: [
+		choice(
+			"lager",
+			"Bei einem alten Lager liegen Knochennadeln und Fellreste mit kleinen Löchern am Rand. Welche Vermutung passt zu beiden Funden zusammen am besten?",
+			"Menschen nähten Felle zu Kleidung zusammen.",
+			[["Menschen zerlegten hier ihre Jagdbeute.", "Das erklärt die Felle, aber wozu dienten die feinen Löcher?"], ["Menschen schnitzten hier nur Nadeln.", "Warum liegen dort auch Felle mit Löchern am Rand?"]],
+			"Menschen konnten mit Knochennadeln Felle zu Kleidung zusammennähen. Dazu passen die Löcher am Rand und die Nadeln zusammen.",
+		),
+		bonusTap(
+			"feuernacht",
+			"Eine Gruppe sitzt nachts ohne Feuer am Lagerplatz. Die Felle halten alle warm. Welche zwei Vorteile des Feuers fehlen trotzdem?",
+			["Licht bei Dunkelheit", "Ein Dach gegen Regen", "Schutz vor wilden Tieren", "Ein Vorrat an Beeren"],
+			[0, 2],
+			"Ein Feuer spendet Licht und kann wilde Tiere fernhalten. Felle ersetzen diese beiden Vorteile auch dann nicht, wenn sie warm halten.",
+			"Überlege, was man nachts sieht und welche Gefahr sich dem Lager nähern könnte.",
+		),
+	],
 	jobs: ["Beschreibe einen Tag eines Kindes in der Eiszeit.", "Was verraten die Funde aus einer Höhle?"],
 	starts: ["Das Kind wacht auf …", "Die Erwachsenen …", "Am Abend …"],
 	topic: "Jäger und Sammler in der Eiszeit",
@@ -314,17 +334,27 @@ const farmers: StudioLesson = {
 	],
 	tip: "Im Wort steckt „sitzen“: Bleibt man da oder geht man?",
 	slips: ["Das taten die Nomaden in der Altsteinzeit.", "Sesshafte Menschen bauten Häuser."],
-	practice: {
-		1: [
-			type("jahr", "Ab wann gab es in Bayern Ackerbauern? Ergänze: ab etwa … v. Chr.", ["5500", "5500 v. Chr.", "5 500"], "Ab etwa 5500 v. Chr. begann hier die Jungsteinzeit.", "Schau in der Erklärung nach der Zahl."),
-			tap("neu", "Was war in der Jungsteinzeit neu? Tippe drei an.", ["Feuer", "Haustiere", "Getreidefelder", "Jagd", "Langhäuser"], [1, 2, 4], "Feuer und Jagd gab es schon vorher.", "Was gab es im Lager der Jäger noch nicht?"),
-		],
-		2: [
-			choice("topf", "Warum waren Gefäße aus Ton für Bauern so nützlich?", "Darin blieben Vorräte lange geschützt.", [["Damit konnte man jagen.", "Zum Jagen nahm man Speere."], ["Sie waren leicht zu tragen.", "Ton ist schwer und zerbricht. Beim Umziehen stört er."]], "Vorräte im Topf reichten über den Winter."),
-			choice("fund", "Archäologen finden dunkle Löcher im Boden, in denen einmal Pfosten standen. Sie bilden ein Rechteck von 25 m Länge. Was stand dort?", "ein Langhaus", [["ein Zelt der Jäger", "Ein Zelt ist viel kleiner und hat keine dicken Pfosten."], ["ein Mammut", "Ein Tier hinterlässt keine Pfostenlöcher."]], "Langhäuser waren oft über 20 m lang."),
-			tap("grund", "Welche zwei Dinge banden die Menschen an einen Ort?", ["Felder", "Speere", "Vorräte", "Felle"], [0, 2], "Felder und Vorräte kann man nicht einfach mitnehmen."),
-		],
-	},
+	practice: [
+		type("jahr", "Ab wann gab es in Bayern Ackerbauern? Ergänze: ab etwa … v. Chr.", ["5500", "5500 v. Chr.", "5 500"], "Ab etwa 5500 v. Chr. begann hier die Jungsteinzeit.", "Schau in der Erklärung nach der Zahl."),
+		tap("neu", "Was war in der Jungsteinzeit neu? Tippe drei an.", ["Feuer", "Haustiere", "Getreidefelder", "Jagd", "Langhäuser"], [1, 2, 4], "Feuer und Jagd gab es schon vorher.", "Was gab es im Lager der Jäger noch nicht?"),
+	],
+	bonus: [
+		choice(
+			"vorratsfund",
+			"Im Dorf liegen Getreidekörner in einem großen Tontopf. Welche Arbeit erklärt der Topf besser als ein Fund von Sicheln?",
+			"Die Ernte aufbewahren",
+			[["Das Getreide abschneiden", "Zum Schneiden braucht man eine scharfe Kante."], ["Den Wald für ein Feld roden", "Zum Fällen von Bäumen diente ein Steinbeil."]],
+			"Im Tontopf konnten Bauern die Ernte aufbewahren. Sicheln dienten dagegen zum Abschneiden des Getreides.",
+		),
+		bonusTap(
+			"geraete",
+			"Für eine Ausstellung brauchst du ein Werkzeug zum Fällen von Bäumen und ein Gerät für die Herstellung von Stoff. Welche zwei nimmst du?",
+			["Sichel", "Geschliffenes Steinbeil", "Webstuhl", "Tongefäß"],
+			[1, 2],
+			"Mit dem geschliffenen Steinbeil fällten die Menschen Bäume. Am Webstuhl machten sie Stoffe. Die Sichel diente der Ernte und der Topf dem Lagern.",
+			"Denk an die Arbeit im Wald und daran, wie aus Fäden ein Stoff wird.",
+		),
+	],
 	jobs: ["Warum machte der Ackerbau die Menschen sesshaft?", "Vergleiche Zelt und Langhaus."],
 	starts: ["Ein Feld muss man …", "Das dauert …", "Deshalb blieben die Menschen …"],
 	topic: "Felder, Haustiere und feste Häuser",
@@ -448,17 +478,27 @@ const change: StudioLesson = {
 	],
 	tip: "Was lag in den Töpfen?",
 	slips: ["Mammuts gab es hier in der Jungsteinzeit nicht mehr.", "Essen mussten sie natürlich weiterhin."],
-	practice: {
-		1: [
-			choice("teilung", "Was bedeutet Arbeitsteilung?", "Verschiedene Menschen machen verschiedene Arbeiten.", [["Alle arbeiten nur halb so lang.", "Es geht nicht um die Zeit, sondern um die Aufgabe."], ["Jeder macht alles.", "Das Gegenteil ist richtig."]], "Der Töpfer töpfert, der Bauer erntet.", "Denk an die ersten Berufe."),
-			tap("nachteil", "Tippe zwei Nachteile der Sesshaftigkeit an.", ["Hunger bei Missernte", "Vorräte", "Streit um Besitz", "feste Häuser"], [0, 2], "Vorräte und feste Häuser waren Vorteile.", "Was machte das Leben schwerer?"),
-		],
-		2: [
-			choice("urteil", "Welches Urteil ist gut begründet?", "Die Bauern hatten mehr Vorräte, aber auch harte Arbeit und Hungerjahre.", [["Den Bauern ging es immer besser.", "Prüfe auch die Nachteile."], ["Früher war alles schlecht.", "Das nennt keinen Grund."]], "Ein gutes Urteil nennt beide Seiten."),
-			choice("heute", "Was ist bis heute eine Folge dieses Wandels?", "Es gibt viele verschiedene Berufe.", [["Wir folgen den Tierherden.", "Das taten die Jäger und Sammler."], ["Niemand baut Getreide an.", "Denk an dein Pausenbrot."]], "Mit der Arbeitsteilung begannen die Berufe."),
-			tap("kette", "Was musste zuerst da sein, damit jemand Töpfer sein konnte?", ["genug Nahrung für alle", "ein König", "eine Mammutherde"], [0], "Wer nicht aufs Feld muss, wird von den Vorräten der anderen satt."),
-		],
-	},
+	practice: [
+		choice("teilung", "Was bedeutet Arbeitsteilung?", "Verschiedene Menschen machen verschiedene Arbeiten.", [["Alle arbeiten nur halb so lang.", "Es geht nicht um die Zeit, sondern um die Aufgabe."], ["Jeder macht alles.", "Das Gegenteil ist richtig."]], "Der Töpfer töpfert, der Bauer erntet.", "Denk an die ersten Berufe."),
+		tap("nachteil", "Tippe zwei Nachteile der Sesshaftigkeit an.", ["Hunger bei Missernte", "Vorräte", "Streit um Besitz", "feste Häuser"], [0, 2], "Vorräte und feste Häuser waren Vorteile.", "Was machte das Leben schwerer?"),
+	],
+	bonus: [
+		choice(
+			"nebeneinander",
+			"Zwei gleich alte Lagerplätze liegen nah beieinander. In einem gibt es Spuren von Ackerbau, im anderen lebte eine Gruppe von Jägern und Sammlern. Wie passt das zusammen?",
+			"Der Wandel dauerte viele Generationen.",
+			[["Das Lager der Jäger muss älter sein.", "Die beiden Plätze sind gleich alt. Mussten alle Menschen zugleich wechseln?"], ["Beide Gruppen müssen schon Felder bestellt haben.", "Ackerbau ist nur an einem der beiden Plätze belegt."]],
+			"Der Wandel dauerte viele Generationen. Deshalb konnten Jäger und Sammler zur selben Zeit wie die ersten Bauern in der Nähe leben.",
+		),
+		bonusTap(
+			"dorfleben",
+			"Ein Dorf wächst. Die Ernte ist gut und alle haben genug zu essen. Was kann sich durch die Vorräte und die Nähe vieler Menschen ändern? Wähle zwei.",
+			["Krankheiten breiten sich leichter aus.", "Alle müssen selbst Nahrung suchen.", "Mehr Nähe schützt vor Ansteckung.", "Mehr Menschen können ein Handwerk ausüben."],
+			[0, 3],
+			"Bei engem Kontakt breiten sich Krankheiten leichter aus. Weil die Ernte für alle reicht, können mehr Menschen ein Handwerk ausüben.",
+			"Prüfe getrennt, was viele enge Kontakte bewirken und was eine gute Ernte ermöglicht.",
+		),
+	],
 	jobs: ["Nenne zwei Vorteile und zwei Nachteile.", "Ging es den Bauern besser? Wäge ab."],
 	starts: ["Ein Vorteil war …", "Ein Nachteil war …", "Ich finde …"],
 	topic: "Vorteile und Nachteile des Bleibens",
@@ -562,17 +602,27 @@ const river: StudioLesson = {
 	],
 	tip: "Was blieb auf den Feldern liegen, als das Wasser zurückging?",
 	slips: ["Die Wüste gibt es bis heute.", "Entscheidend war nicht das Tier im Wasser, sondern die Erde darin."],
-	practice: {
-		1: [
-			choice("muendung", "In welches Meer mündet der Nil?", "ins Mittelmeer", [["ins Schwarze Meer", "Das ist das Ziel der Donau."], ["in die Nordsee", "Der Nil fließt durch Afrika."]], "Er bildet dort ein breites Delta.", "Es liegt nördlich von Ägypten."),
-			tap("flut", "Was brachte die Nilflut auf die Felder? Tippe zwei an.", ["Wasser", "Sandsturm", "fruchtbaren Schlamm", "Schnee"], [0, 2], "Beides machte den Ackerbau möglich.", "Schau dir den dunklen Boden im Bild an."),
-		],
-		2: [
-			choice("aethiopien", "In Äthiopien fällt ein Jahr lang kaum Regen. Was passiert in Ägypten?", "Die Flut fällt niedrig aus und die Ernte wird klein.", [["Nichts, Äthiopien ist weit weg.", "Von dort kommt aber das Wasser der Flut."], ["Der Nil fließt nach Süden.", "Die Richtung bleibt gleich."]], "Der Regen im Hochland speiste die Flut."),
-			choice("kemet", "Warum nannten die Ägypter ihr Land „schwarzes Land“?", "wegen der dunklen, fruchtbaren Erde am Fluss", [["weil es dort immer Nacht war", "Dort scheint sehr oft die Sonne."], ["weil die Pyramiden schwarz waren", "Pyramiden bestehen aus hellem Stein."]], "Der Schlamm der Flut war dunkel."),
-			tap("wohnen", "Wo würdest du im alten Ägypten ein Dorf bauen?", ["mitten in der Wüste", "auf einem Hügel neben den Feldern am Nil", "direkt im Flussbett"], [1], "Nah am Wasser, aber höher als die Flut."),
-		],
-	},
+	practice: [
+		choice("muendung", "In welches Meer mündet der Nil?", "ins Mittelmeer", [["ins Schwarze Meer", "Das ist das Ziel der Donau."], ["in die Nordsee", "Der Nil fließt durch Afrika."]], "Er bildet dort ein breites Delta.", "Es liegt nördlich von Ägypten."),
+		tap("flut", "Was brachte die Nilflut auf die Felder? Tippe zwei an.", ["Wasser", "Sandsturm", "fruchtbaren Schlamm", "Schnee"], [0, 2], "Beides machte den Ackerbau möglich.", "Schau dir den dunklen Boden im Bild an."),
+	],
+	bonus: [
+		choice(
+			"flutjahr",
+			"Im Hochland von Äthiopien bleibt der starke Sommerregen fast aus. Was drohte dadurch den Bauern im alten Ägypten?",
+			"Eine schwache Flut und Hunger",
+			[["Eine besonders hohe Flut und Schäden an Häusern", "Für eine hohe Flut müsste besonders viel Wasser in den Fluss gelangen."], ["Eine normale Flut, weil nur der Regen in Ägypten zählte", "Folge dem Wasser aus dem Hochland flussabwärts."]],
+			"Weniger Regen in Äthiopien ließ den Nil weniger anschwellen. Bei einer schwachen Flut fehlte den Feldern Wasser und den Menschen drohte Hunger.",
+		),
+		bonusTap(
+			"dorfplatz",
+			"Ein Dorf soll bei der jährlichen Flut trocken bleiben. Die Bauern wollen ihre Felder zu Fuß schnell erreichen. Welche zwei Merkmale muss der Bauplatz haben?",
+			["Höher als das Hochwasser", "Nahe am fruchtbaren Uferstreifen", "Mitten im überschwemmten Ackerland", "Weit in der Wüste"],
+			[0, 1],
+			"Ein Platz höher als das Hochwasser hält die Häuser trocken. Nahe am fruchtbaren Uferstreifen bleiben die Wege zu den Feldern kurz.",
+			"Prüfe jeden Vorschlag einmal für die Zeit der Flut und einmal für den Weg zur Feldarbeit.",
+		),
+	],
 	jobs: ["Beschreibe zwei Besonderheiten des Nils.", "Die Flut ist zu niedrig. Was folgt daraus?"],
 	starts: ["Der Nil fließt von … nach …", "Links und rechts des Flusses …", "Die Flut brachte …"],
 	topic: "ein Fluss macht die Wüste fruchtbar",
@@ -674,17 +724,27 @@ const works: StudioLesson = {
 	],
 	tip: "Was sieht man noch, wenn überall Schlamm liegt?",
 	slips: ["Felder wachsen nicht, nur das Getreide darauf.", "Der Pharao wollte die Grenzen sogar genau wissen."],
-	practice: {
-		1: [
-			type("tage", "Wie viele Tage hatte der ägyptische Kalender?", ["365"], "12 Monate zu 30 Tagen und 5 Zusatztage sind 365 Tage.", "Rechne 12 · 30 + 5."),
-			choice("papyrus", "Was ist Papyrus?", "ein Schreibmaterial aus einer Pflanze", [["eine Schriftart", "Die Schrift hieß Hieroglyphen."], ["ein Schiff", "Schiffe fuhren auf dem Nil."]], "Die Papyruspflanze wuchs am Nil.", "Schreiber brauchten es jeden Tag."),
-		],
-		2: [
-			choice("kairo", "Ein Schiff mit Granit fährt von Assuan im Süden nach Norden. Was treibt es an?", "die Strömung", [["der Nordwind", "Der Nordwind bläst dem Schiff entgegen."], ["ein Motor", "Motoren gab es noch nicht."]], "Der Nil fließt nach Norden und trägt das Schiff mit."),
-			choice("ohne", "Was wäre ohne Schiffe auf dem Nil beim Pyramidenbau schwieriger gewesen?", "schwere Steine von weit her zu holen", [["die Sonne zu sehen", "Die Sonne hat nichts mit Schiffen zu tun."], ["den Kalender zu lesen", "Dafür braucht man keine Schiffe."]], "Über Land hätte der Transport viel länger gedauert."),
-			tap("vermesser", "Was brauchten Landvermesser für ihre Arbeit? Tippe zwei an.", ["Seile", "Rechnen", "Segel", "Speere"], [0, 1], "Sie spannten Seile und rechneten die Flächen aus."),
-		],
-	},
+	practice: [
+		type("tage", "Wie viele Tage hatte der ägyptische Kalender?", ["365"], "12 Monate zu 30 Tagen und 5 Zusatztage sind 365 Tage.", "Rechne 12 · 30 + 5."),
+		choice("papyrus", "Was ist Papyrus?", "ein Schreibmaterial aus einer Pflanze", [["eine Schriftart", "Die Schrift hieß Hieroglyphen."], ["ein Schiff", "Schiffe fuhren auf dem Nil."]], "Die Papyruspflanze wuchs am Nil.", "Schreiber brauchten es jeden Tag."),
+	],
+	bonus: [
+		choice(
+			"lastfahrt",
+			"Ein Schiff bringt Steine aus dem Süden nach Norden und fährt leer zurück. Wie nutzen die Seeleute Strömung und Wind am Nil?",
+			"Hin mit der Strömung, zurück mit Nordwind",
+			[["Hin mit Nordwind, zurück mit der Strömung", "Nordwind kommt aus Norden. Wohin drückt er ein Segel?"], ["Hin mit der Strömung, zurück mit Südwind", "Ein Wind aus Süden würde das Segel auf dem Rückweg in die falsche Richtung drücken."]],
+			"Die Strömung trägt das Schiff nach Norden. Auf dem Rückweg nach Süden hilft Nordwind, denn er weht aus Norden.",
+		),
+		bonusTap(
+			"hochfeld",
+			"Ein Feld liegt weit vom Fluss und höher als der Wasserspiegel. Was hilft, das Wasser dorthin zu leiten und dann zu heben? Wähle zwei.",
+			["Ein Messseil", "Ein Kalender", "Ein Kanal", "Ein Schaduf"],
+			[2, 3],
+			"Ein Kanal leitet das Wasser zum Feld. Mit dem Eimer am Hebebalken des Schadufs heben die Bauern es auf die höhere Fläche.",
+			"Die erste Aufgabe ist der weite Weg, die zweite der Höhenunterschied.",
+		),
+	],
 	jobs: ["Wie brachte der Nil die Ägypter auf eine Idee?", "Pyramiden ohne Schiffe: Was wäre anders?"],
 	starts: ["Die Ägypter mussten wissen, wann …", "Deshalb …", "So entstand …"],
 	topic: "Schiffe, Kalender und Vermessung",
@@ -808,17 +868,27 @@ const today: StudioLesson = {
 	],
 	tip: "Wo im Bild liegt der dunkle Schlamm?",
 	slips: ["Die Fließrichtung ist gleich geblieben: nach Norden.", "Regen ist in Ägypten auch heute selten."],
-	practice: {
-		1: [
-			tap("damm", "Was leistet der Assuan-Hochdamm? Tippe drei an.", ["verhindert Hochwasser", "bringt Schlamm", "speichert Wasser", "erzeugt Strom", "macht Regen"], [0, 2, 3], "Den Schlamm hält er leider zurück.", "Denk an See, Turbine und Flut."),
-			choice("wohnen", "Wo leben heute die meisten Menschen in Ägypten?", "am Nil und im Delta", [["in der Wüste", "Dort gibt es kaum Wasser."], ["auf dem Stausee", "Dort ist nur Wasser."]], "So war es auch schon früher.", "Wo gibt es Wasser?"),
-		],
-		2: [
-			choice("abusimbel", "Warum wurde der Tempel von Abu Simbel versetzt?", "Sonst wäre er im Stausee versunken.", [["Er war zu klein.", "Er ist riesig."], ["Der Pharao wollte es.", "Der Damm wurde erst 1971 fertig."]], "Er wurde Stein für Stein an einen höheren Ort gebracht."),
-			choice("delta", "Warum wird das Nildelta an der Küste kleiner?", "Es kommt kein neuer Schlamm mehr an.", [["Es regnet zu viel.", "Regen ist dort selten."], ["Der Nil fließt jetzt nach Süden.", "Er fließt weiter nach Norden."]], "Früher ersetzte der Schlamm, was das Meer wegspülte."),
-			tap("gleich", "Was ist seit dem alten Ägypten gleich geblieben? Tippe zwei an.", ["Der Nil ist eine Verkehrsstraße.", "Die Flut kommt jedes Jahr.", "Fast alle leben am Fluss.", "Turbinen machen Strom."], [0, 2], "Flut gab es nur früher, Turbinen gibt es nur heute."),
-		],
-	},
+	practice: [
+		tap("damm", "Was leistet der Assuan-Hochdamm? Tippe drei an.", ["verhindert Hochwasser", "bringt Schlamm", "speichert Wasser", "erzeugt Strom", "macht Regen"], [0, 2, 3], "Den Schlamm hält er leider zurück.", "Denk an See, Turbine und Flut."),
+		choice("wohnen", "Wo leben heute die meisten Menschen in Ägypten?", "am Nil und im Delta", [["in der Wüste", "Dort gibt es kaum Wasser."], ["auf dem Stausee", "Dort ist nur Wasser."]], "So war es auch schon früher.", "Wo gibt es Wasser?"),
+	],
+	bonus: [
+		choice(
+			"abusimbel",
+			"Warum wurde der Tempel von Abu Simbel versetzt?",
+			"Sonst wäre er im Stausee versunken.",
+			[["Damit der Tempel vor der jährlichen Nilflut sicher war.", "Den Tempel gab es schon lange vor dem Dammbau. Was veränderte sich für immer?"], ["Damit der Tempel näher an der Hauptstadt stand.", "Der Umzug hing mit dem neuen Wasserstand bei Assuan zusammen."]],
+			"Der Damm staute den Nil zu einem See. Am alten Platz wäre der Tempel von Abu Simbel im Stausee versunken.",
+		),
+		bonusTap(
+			"schiffstage",
+			"Ein Frachter und ein Ausflugsboot fahren auf dem Nil. Welche zwei Tätigkeiten zeigen, wie der Fluss heute als Verkehrsweg dient?",
+			["Felder am Ufer bewässern", "Getreide nach Kairo liefern", "Trinkwasser für die Stadt gewinnen", "Gäste zu Tempeln bringen"],
+			[1, 3],
+			"Ein Frachter kann Getreide nach Kairo liefern, ein Ausflugsboot Gäste zu Tempeln bringen. Der Fluss ist dabei ein Weg für Waren und Menschen.",
+			"Bei welchen Tätigkeiten gelangen Menschen oder Waren auf dem Wasser von Ort zu Ort?",
+		),
+	],
 	jobs: ["Nenne zwei Vorteile und einen Nachteil des Damms.", "Vergleiche den Nil früher und heute."],
 	starts: ["Der Damm verhindert …", "Außerdem …", "Ein Nachteil ist …"],
 	topic: "der Damm und seine Folgen",
@@ -919,17 +989,27 @@ const realm: StudioLesson = {
 	],
 	tip: "Schau auf die Karte: Welches Meer ist rundum rot?",
 	slips: ["Die Nordsee lag am Rand des Reiches.", "Bis zur Ostsee kamen die Römer mit ihrem Reich nicht."],
-	practice: {
-		1: [
-			type("jahr", "In welchem Jahr nach Christus war das Reich am größten?", ["117", "117 n. Chr.", "im Jahr 117"], "Das war 117 n. Chr. unter Kaiser Trajan.", "Schau auf das Schild an der Karte."),
-			choice("mare", "Was bedeutet „mare nostrum“?", "unser Meer", [["unser Berg", "„Mare“ ist etwas mit viel Wasser."], ["unsere Stadt", "Gemeint ist etwas mitten im Reich."]], "So nannten die Römer das Mittelmeer.", "Was lag in der Mitte des Reiches?"),
-		],
-		2: [
-			choice("reise", "Eine Händlerin reist um 117 n. Chr. von Spanien nach Ägypten. Was braucht sie nicht?", "neues Geld in jedem Land", [["Nahrung für die Reise", "Die braucht jeder Mensch."], ["Zeit", "Der Weg dauerte viele Wochen."]], "Im ganzen Reich galt dasselbe Geld."),
-			tap("grenze", "Welche zwei Flüsse bildeten im Norden meistens die Grenze?", ["Rhein", "Nil", "Donau", "Tiber"], [0, 2], "Zwischen Rhein und Donau verlief der Limes."),
-			choice("strasse", "Warum bauten die Römer so viele feste Straßen?", "Damit Soldaten, Boten und Waren schnell vorankamen.", [["Damit die Kinder dort spielen konnten.", "Straßen waren teuer. Es musste sich für das Reich lohnen."], ["Weil es keine Schiffe gab.", "Die Römer hatten viele Schiffe."]], "Schnelle Wege hielten das Reich zusammen."),
-		],
-	},
+	practice: [
+		type("jahr", "In welchem Jahr nach Christus war das Reich am größten?", ["117", "117 n. Chr.", "im Jahr 117"], "Das war 117 n. Chr. unter Kaiser Trajan.", "Schau auf das Schild an der Karte."),
+		choice("mare", "Was bedeutet „mare nostrum“?", "unser Meer", [["unser Berg", "„Mare“ ist etwas mit viel Wasser."], ["unsere Stadt", "Gemeint ist etwas mitten im Reich."]], "So nannten die Römer das Mittelmeer.", "Was lag in der Mitte des Reiches?"),
+	],
+	bonus: [
+		bonusTap(
+			"bote",
+			"Ein Bote muss rasch durch mehrere Provinzen reisen und überall dieselbe Nachricht vorlesen. Welche zwei Dinge halfen ihm besonders bei Weg und Verständigung?",
+			["Gemeinsames Geld", "Feste Straßen", "Römisches Recht", "Latein als gemeinsame Sprache"],
+			[1, 3],
+			"Feste Straßen halfen dem Boten beim schnellen Reisen. Latein als gemeinsame Sprache half ihm, die Nachricht zu übermitteln.",
+			"Prüfe, was die Reise beschleunigt und was das Verstehen der Worte erleichtert.",
+		),
+		choice(
+			"dakien",
+			"Auf einer Karte für das Jahr 117 n. Chr. fehlt Dakien nördlich der Donau. Wie prüfst du, ob die Karte stimmt?",
+			"Dakien muss hinein, weil es seit 106 n. Chr. zum Reich gehörte.",
+			[["Dakien bleibt draußen, weil der Fluss überall die Grenze war.", "Suche in der Lektion nach einer Ausnahme an der Donau."], ["Dakien bleibt draußen, weil 117 n. Chr. vor 106 n. Chr. liegt.", "Beide Jahre liegen nach Christus. In welche Richtung zählen sie?"]],
+			"Dakien lag nördlich der Donau und gehörte seit 106 n. Chr. zum Reich. Es muss also auf der Karte von 117 n. Chr. erscheinen.",
+		),
+	],
 	jobs: ["Beschreibe das Reich in allen vier Himmelsrichtungen.", "Was hielt das Reich zusammen?"],
 	starts: ["Im Norden reichte es bis …", "Im Süden …", "In der Mitte lag …"],
 	topic: "von der Stadt zum Weltreich",
@@ -1044,17 +1124,27 @@ const frontier: StudioLesson = {
 	],
 	tip: "Wozu gab es Tore und Wachtürme?",
 	slips: ["Handel war an den Toren erlaubt und üblich.", "Dafür bauten die Römer eigene Wasserleitungen."],
-	practice: {
-		1: [
-			type("laenge", "Wie viele Kilometer lang war der Limes etwa?", ["550", "550 km", "etwa 550"], "Er war etwa 550 km lang.", "Die Zahl steht in der ersten Erklärung."),
-			tap("teile", "Was gehörte zum Limes? Tippe drei an.", ["Wachturm", "Pyramide", "Palisade", "Kastell", "Leuchtturm"], [0, 2, 3], "Pyramiden stehen in Ägypten.", "Denk an das Bild von der Grenze."),
-		],
-		2: [
-			choice("fluss", "Warum brauchte es östlich von Eining keinen Limes?", "Dort war die Donau die Grenze.", [["Dort lebte niemand.", "Regensburg und Passau liegen dort."], ["Dort war das Meer.", "Schau auf die Karte: Dort fließt ein Fluss."]], "Der Fluss selbst bildete die Grenze."),
-			choice("name", "In Regensburg stand das Lager Castra Regina. Was lag gleich daneben?", "die Donau", [["der Bodensee", "Der liegt weit im Südwesten."], ["der Rhein", "Der Rhein fließt weit im Westen."]], "Regensburg liegt an der Donau, der Grenze des Reiches."),
-			tap("reihe", "Was bauten die Römer am Limes zuerst?", ["Steinmauer", "Graben und Wall", "Palisade aus Holz"], [2], "Erst die Palisade, später Graben und Wall oder eine Mauer."),
-		],
-	},
+	practice: [
+		type("laenge", "Wie viele Kilometer lang war der Limes etwa?", ["550", "550 km", "etwa 550"], "Er war etwa 550 km lang.", "Die Zahl steht in der ersten Erklärung."),
+		tap("teile", "Was gehörte zum Limes? Tippe drei an.", ["Wachturm", "Pyramide", "Palisade", "Kastell", "Leuchtturm"], [0, 2, 3], "Pyramiden stehen in Ägypten.", "Denk an das Bild von der Grenze."),
+	],
+	bonus: [
+		bonusTap(
+			"bauspuren",
+			"In einem Modell siehst du die spätere Grenzmauer der Römer in Raetien. Welche zwei Schilder gehören zu dieser Provinz?",
+			["Die Steinmauer ersetzte eine Holzpalisade.", "Erst um 260 n. Chr. begann der Bau.", "Der gebaute Limes reichte bis Regensburg.", "In Augsburg lag die Hauptstadt."],
+			[0, 3],
+			"In Raetien ersetzte die Steinmauer die ältere Holzpalisade. Die Provinzhauptstadt war das heutige Augsburg.",
+			"Suche eine Angabe zum Ausbau und eine zur Lage der Hauptstadt.",
+		),
+		choice(
+			"eining",
+			"Eine Klasse zeichnet den gebauten Limes über Eining hinaus nach Osten weiter. Was muss sie an der Karte ändern?",
+			"Die Linie bei Eining beenden. Weiter östlich folgte die Grenze der Donau.",
+			[["Die Linie am Rhein beenden. Östlich davon gab es nur Flussgrenzen.", "Zwischen Rhein und Donau lag gerade der gebaute Abschnitt."], ["Die Linie bis Augsburg ziehen. Dort lag die Provinzhauptstadt.", "Eine Provinzhauptstadt ist kein Beleg für das Ende einer Grenzanlage."]],
+			"Bei Eining erreichte der gebaute Limes die Donau. Weiter östlich bildete dort der Fluss selbst die Grenze.",
+		),
+	],
 	jobs: ["Beschreibe den Verlauf des Limes.", "„Niemand durfte hinüber.“ Stell das richtig."],
 	starts: ["Der Limes begann am …", "Er endete an der …", "Sonst bildeten …"],
 	topic: "eine Grenze mit Türmen und Toren",
@@ -1158,17 +1248,27 @@ const remains: StudioLesson = {
 	],
 	tip: "Sprich die Wörter laut. Welches klingt ähnlich wie Fenster?",
 	slips: ["Aus murus wurde Mauer.", "Aus vinum wurde Wein."],
-	practice: {
-		1: [
-			type("mauer", "Welches deutsche Wort entstand aus „murus“?", ["Mauer", "die Mauer"], "Aus murus wurde Mauer.", "Man baut sie aus Steinen."),
-			choice("thermen", "Was waren Thermen?", "große Badeanlagen", [["Lager für Soldaten", "Die hießen Kastelle."], ["Straßen über die Alpen", "Eine hieß Via Claudia Augusta."]], "In Weißenburg kannst du welche besichtigen.", "Denk an ein Thermalbad."),
-		],
-		2: [
-			choice("scherbe", "Auf einem Acker bei Augsburg liegt eine Scherbe. Sie stammt von einem Weinkrug aus Italien. Was verrät sie?", "Waren wurden über die Alpen gehandelt.", [["Hier regnete es viel.", "Über das Wetter sagt eine Scherbe nichts."], ["Die Römer tranken nie Wein.", "Der Krug war gerade dafür da."]], "Der Krug kam auf einer Handelsstraße hierher."),
-			tap("fragen", "Welche zwei Fragen helfen dir, einen Überrest zu deuten?", ["Wozu diente das?", "Ist es teuer?", "Was taten die Menschen hier?", "Ist es schön?"], [0, 2], "Gute Fragen zielen auf das Leben der Menschen."),
-			choice("wort", "Warum übernahmen die Germanen gerade Wörter wie Ziegel, Mauer und Keller?", "Sie lernten von den Römern den Steinbau kennen.", [["Sie hatten vorher keine Sprache.", "Sie hatten ihre eigene Sprache."], ["Der Kaiser befahl es.", "Wörter kommen meistens mit den Dingen."]], "Mit der Sache kam auch das Wort."),
-		],
-	},
+	practice: [
+		type("mauer", "Welches deutsche Wort entstand aus „murus“?", ["Mauer", "die Mauer"], "Aus murus wurde Mauer.", "Man baut sie aus Steinen."),
+		choice("thermen", "Was waren Thermen?", "große Badeanlagen", [["Lager für Soldaten", "Die hießen Kastelle."], ["Straßen über die Alpen", "Eine hieß Via Claudia Augusta."]], "In Weißenburg kannst du welche besichtigen.", "Denk an ein Thermalbad."),
+	],
+	bonus: [
+		choice(
+			"krug",
+			"Eine Scherbe aus Augsburg gehörte zu einem Krug aus Italien. Was belegt dieser Fund über den Transport?",
+			"Ein Stück aus Italien gelangte bis nach Augsburg.",
+			[["Der Krug kam genau auf der Via Claudia Augusta an.", "Die Straße wäre möglich. Verrät die Scherbe auch die genaue Route?"], ["Der Besitzer brachte den Krug selbst aus Italien mit.", "Die Herkunft eines Gegenstands verrät noch nicht, wer ihn transportierte."]],
+			"Das Stück stammt aus Italien und wurde in Augsburg gefunden. Damit ist der Transport zwischen den Regionen belegt. Wer es auf welchem Weg brachte, bleibt offen.",
+		),
+		bonusTap(
+			"orte",
+			"Ein Museum sucht zwei Orte für eine Ausstellung über römische Soldaten in Bayern. Welche Überreste zeigen direkt ihre Lager?",
+			["Thermen in Weißenburg", "Nordtor in Regensburg", "Kastell Abusina in Eining", "Meilenstein der Via Claudia Augusta"],
+			[1, 2],
+			"Das Nordtor in Regensburg gehörte zum Legionslager. Das Kastell Abusina in Eining war selbst ein Lager für Soldaten.",
+			"Ein Straßenstein belegt einen Weg. Suche Bauwerke, die zu einem Militärlager gehörten.",
+		),
+	],
 	jobs: ["Was verrät ein römischer Überrest?", "Plane einen Ausflug mit drei Fragen."],
 	starts: ["In … steht noch …", "Dort haben die Menschen …", "Das zeigt, dass …"],
 	topic: "Tore, Thermen und lateinische Wörter",

@@ -217,18 +217,19 @@ async function qa() {
 			}
 			themeColours[theme] = colours.map((c) => c.icon);
 			await shot(`${theme}-path`);
-			for (const level of [1, 2]) {
+			for (const slot of [1, 2]) {
 				for (const lesson of lessons) {
 					await go(
-						`${base}#lesson=${lesson.id}&level=${level}&step=show`,
+						`${base}#lesson=${lesson.id}&step=show`,
 						lesson.title,
 					);
+					if (slot === 2) await evaluate("document.querySelector('#switch-text').click()");
 					const content = await evaluate(
-						`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,level:document.querySelector('#level').value,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
+						`({title:document.querySelector('main h1').textContent,task:document.querySelector('.task-prompt').textContent,key:document.querySelector('#draft').dataset.writingKey,text:document.querySelector('main').innerText,overflow:document.documentElement.scrollWidth>innerWidth,theme:document.documentElement.dataset.theme})`,
 					);
 					assert.equal(plain(content.title), lesson.title);
-					assert.equal(plain(content.task), lesson.tasks[level].prompt);
-					assert.equal(content.level, String(level));
+					assert.equal(plain(content.task), lesson.tasks[slot].prompt);
+					assert.equal(content.key, `${lesson.id}:${slot}`);
 					assert.equal(content.theme, theme);
 					assert.ok(!/NaN|undefined/.test(content.text));
 					assert.equal(content.overflow, false);
@@ -236,27 +237,27 @@ async function qa() {
 					// Inspect the actual rendered model too: script text alone would also
 					// be present in a broken single-file build.
 					await evaluate(
-						`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[level].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
+						`{const draft=document.querySelector('#draft');draft.value=${JSON.stringify(lesson.tasks[slot].model)};draft.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();}`,
 					);
 					assert.equal(
 						await evaluate(
 							"document.querySelector('.model-answer .material')?.textContent",
 						),
-						lesson.tasks[level].model,
+						lesson.tasks[slot].model,
 					);
 					assert.equal(
 						await evaluate("document.querySelectorAll('.criterion').length"),
-						lesson.tasks[level].criteria.length,
+						lesson.tasks[slot].criteria.length,
 					);
 					assert.equal(
 						await evaluate("document.documentElement.scrollWidth>innerWidth"),
 						false,
 					);
-					await shot(`${theme}-l${level}-${lesson.id}`);
+					await shot(`${theme}-text${slot}-${lesson.id}`);
 					states++;
 				}
 				console.log(
-					`${theme}, Level ${level}, ${lessons.length} rendered lessons checked`,
+					`${theme}, text ${slot}, ${lessons.length} rendered lessons checked`,
 				);
 			}
 			await go(`${base}#view=reference`, "Merksätze & Praxis");
@@ -288,9 +289,11 @@ async function qa() {
 			themeColours.light,
 		);
 		await send("Emulation.setEmulatedMedia", { features: [] });
-		// Exercise actual UI completion and reload persistence on both levels.
+		// Exercise actual UI completion and reload persistence for both texts.
 		const lesson = lessons[0];
-		await go(`${base}#lesson=${lesson.id}&level=1&step=practice`, lesson.title);
+		await go(`${base}#lesson=${lesson.id}&level=2&step=practice`, lesson.title);
+		assert.equal(await evaluate("!!document.querySelector('#level') || location.hash.includes('level=')"), false);
+		assert.equal(await evaluate("document.querySelectorAll('.task-row button').length"), 5);
 		const answer = (text) =>
 			evaluate(
 				`{const b=[...document.querySelectorAll('.answer')].find(b=>b.textContent.trim()===${JSON.stringify(text)});b.click();document.querySelector('#say p').textContent}`,
@@ -307,21 +310,22 @@ async function qa() {
 		assert.equal(await answer(quiz.answer), `Richtig! ${quiz.explanation}`);
 		await pause(20);
 		assert.equal(await quizDone(), true);
-		for (const level of [1, 2]) {
-			await go(`${base}#lesson=${lesson.id}&level=${level}&step=show`, lesson.title);
+		for (const slot of [1, 2]) {
+			if (slot === 1) await go(`${base}#lesson=${lesson.id}&step=show`, lesson.title);
+			else await evaluate("document.querySelector('#switch-text').click()");
 			assert.equal(
 				await evaluate(
-					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${slot}')`,
 				),
 				false,
 			);
 			await evaluate(
-				`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[level].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
+				`{const d=document.querySelector('#draft');d.value=${JSON.stringify(lesson.tasks[slot].model)};d.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#compare').click();document.querySelectorAll('.criterion').forEach(x=>{x.checked=true;x.dispatchEvent(new Event('change'))});document.querySelector('#accept').click();}`,
 			);
 			await pause(20);
 			assert.equal(
 				await evaluate(
-					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${level}')`,
+					`JSON.parse(localStorage.getItem('${STORE}')).writingDone.includes('${lesson.id}:${slot}')`,
 				),
 				true,
 			);
@@ -359,7 +363,7 @@ async function qa() {
 		report.push({
 			lessons: lessons.length,
 			states,
-			levelCompletionAndReload: true,
+			writingCompletionAndReload: true,
 			mobileOverflow: false,
 			themeAccentsVerified: true,
 			helpAfterWrongAnswer: true,

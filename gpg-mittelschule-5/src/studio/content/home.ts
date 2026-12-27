@@ -14,7 +14,7 @@ import {
 	TOWNS,
 } from "../scenes/home";
 import type { StudioLesson } from "../types";
-import { c, choice, mixer, place, spot, tap, tune, type } from "./make";
+import { bonusTap, c, choice, mixer, place, spot, tap, tune, type } from "./make";
 
 const country: StudioLesson = {
 	id: "gpg5-deutschland",
@@ -106,17 +106,27 @@ const country: StudioLesson = {
 	],
 	tip: "Such den Namen, der zu den Alpen gehört.",
 	slips: ["Der Brocken liegt im Harz, also im Mittelgebirge.", "Der Große Arber ist der höchste Berg im Bayerischen Wald, aber viel niedriger."],
-	practice: {
-		1: [
-			type("laender", "Wie viele Bundesländer hat Deutschland?", ["16", "sechzehn"], "Deutschland hat 16 Bundesländer.", "Es sind mehr als zehn und weniger als zwanzig."),
-			choice("hauptstadt", "Wie heißt die Hauptstadt von Deutschland?", "Berlin", [["München", "München ist die Hauptstadt von Bayern."], ["Hamburg", "Hamburg ist eine große Hafenstadt, aber nicht die Hauptstadt."]], "Berlin ist die Hauptstadt.", "Auf der Karte ist sie der rote Punkt."),
-		],
-		2: [
-			choice("ferien", "Aylin fährt an einen See, den ein Gletscher geformt hat. In welcher Landschaft ist sie?", "im Alpenvorland", [["im Norddeutschen Tiefland", "Sieh dir an, wo der Chiemsee liegt."], ["im Mittelgebirgsland", "Dort gibt es vor allem bewaldete Berge."]], "Der Chiemsee liegt zum Beispiel im Alpenvorland."),
-			tap("nachbarn", "Tippe die drei Länder an, die an Deutschland grenzen.", ["Polen", "Italien", "Belgien", "Spanien", "Luxemburg"], [0, 2, 4], "Italien und Spanien haben keine gemeinsame Grenze mit Deutschland."),
-			choice("main", "Ein Schiff fährt auf dem Main flussabwärts. Auf welchen Fluss kommt es?", "auf den Rhein", [["auf die Donau", "Die Donau fließt weiter südlich."], ["auf die Oder", "Die Oder liegt ganz im Osten."]], "Der Main mündet in den Rhein."),
-		],
-	},
+	practice: [
+		type("laender", "Wie viele Bundesländer hat Deutschland?", ["16", "sechzehn"], "Deutschland hat 16 Bundesländer.", "Es sind mehr als zehn und weniger als zwanzig."),
+		choice("hauptstadt", "Wie heißt die Hauptstadt von Deutschland?", "Berlin", [["München", "München ist die Hauptstadt von Bayern."], ["Hamburg", "Hamburg ist eine große Hafenstadt, aber nicht die Hauptstadt."]], "Berlin ist die Hauptstadt.", "Auf der Karte ist sie der rote Punkt."),
+	],
+	bonus: [
+		bonusTap(
+			"flussweg",
+			"Ein Blatt treibt den Main hinunter und bis ins Meer. Welche zwei Angaben passen zu seinem Weg?",
+			["Es gelangt in die Donau.", "Es gelangt in den Rhein.", "Es treibt weiter nach Norden.", "Es erreicht das Schwarze Meer."],
+			[1, 2],
+			"Der Main mündet in den Rhein. Der trägt das Blatt weiter nach Norden zur Nordsee. Ins Schwarze Meer fließt die Donau.",
+			"Folge zuerst dem Main bis zu seiner Mündung. Welcher Fluss nimmt das Blatt mit?",
+		),
+		choice(
+			"seenland",
+			"Ein Zug fährt von der Nordseeküste zu den Alpen. Nach den bewaldeten Mittelgebirgen sieht Mia Hügel und viele Gletscherseen. Wo ist sie jetzt?",
+			"Im Alpenvorland",
+			[["Im Norddeutschen Tiefland", "Das flache Land an der Küste hat Mia schon verlassen."], ["Mitten in den Alpen", "Die hohen Berge liegen noch vor ihr."]],
+			"Zwischen den Mittelgebirgen und den Alpen liegt das Alpenvorland. Dort formten Gletscher in der Eiszeit viele Seen.",
+		),
+	],
 	jobs: ["Beschreibe die vier Landschaften.", "Donau und Rhein: Vergleiche ihren Weg."],
 	starts: ["Im Norden liegt …", "Danach folgt …", "Ganz im Süden …"],
 	topic: "vier Landschaften vom Meer bis zu den Alpen",
@@ -216,17 +226,27 @@ const homeland: StudioLesson = {
 	],
 	tip: "Denk an deine Karte: Welcher Fluss kommt aus den Bergen und fließt durch die Hauptstadt?",
 	slips: ["Am Main liegt zum Beispiel Würzburg.", "Der Inn mündet in Passau in die Donau."],
-	practice: {
-		1: [
-			type("bezirke", "Wie viele Regierungsbezirke hat Bayern?", ["sieben", "7"], "Es sind sieben, zum Beispiel Schwaben und die Oberpfalz.", "Es sind so viele wie die Tage einer Woche."),
-			tap("franken", "Tippe die drei fränkischen Regierungsbezirke an.", ["Oberfranken", "Schwaben", "Mittelfranken", "Niederbayern", "Unterfranken"], [0, 2, 4], "Ober-, Mittel- und Unterfranken liegen im Norden Bayerns.", "Der Name verrät es."),
-		],
-		2: [
-			choice("grenze", "Welches Land grenzt im Osten an Bayern?", "Tschechien", [["Frankreich", "Frankreich liegt im Westen und grenzt nicht an Bayern."], ["Polen", "Polen grenzt weiter nördlich an Deutschland."]], "Bayern grenzt an Tschechien und an Österreich."),
-			choice("boot", "Du fährst mit dem Boot auf der Donau von Regensburg nach Passau. In welche Richtung?", "nach Osten", [["nach Westen", "Du fährst mit der Strömung, nicht zur Quelle."], ["nach Norden", "Bei Regensburg erreicht die Donau schon ihren nördlichsten Punkt."]], "Die Donau fließt durch Bayern von Westen nach Osten."),
-			type("stadt", "Diese Stadt liegt dort, wo Inn und Ilz in die Donau münden. Wie heißt sie?", ["Passau"], "Das ist Passau, die Stadt an drei Flüssen."),
-		],
-	},
+	practice: [
+		type("bezirke", "Wie viele Regierungsbezirke hat Bayern?", ["sieben", "7"], "Es sind sieben, zum Beispiel Schwaben und die Oberpfalz.", "Es sind so viele wie die Tage einer Woche."),
+		tap("franken", "Tippe die drei fränkischen Regierungsbezirke an.", ["Oberfranken", "Schwaben", "Mittelfranken", "Niederbayern", "Unterfranken"], [0, 2, 4], "Ober-, Mittel- und Unterfranken liegen im Norden Bayerns.", "Der Name verrät es."),
+	],
+	bonus: [
+		choice(
+			"boot",
+			"Du fährst mit dem Boot auf der Donau von Regensburg nach Passau. In welche Richtung?",
+			"nach Osten",
+			[["nach Westen", "So geht es auf der Donau zurück in Richtung ihrer Quelle."], ["nach Norden", "Bei Regensburg erreicht der Fluss schon seinen nördlichsten Punkt."]],
+			"Das Boot fährt insgesamt nach Osten. Die Donau durchquert Bayern von Westen nach Osten und erreicht Passau nach Regensburg.",
+		),
+		bonusTap(
+			"postkarten",
+			"Im Album sind zwei Postkarten falsch beschriftet. Welche beiden Städtenamen passen nicht zum Fluss?",
+			["Nürnberg an der Pegnitz", "Würzburg am Lech", "Passau an der Donau", "Augsburg am Main"],
+			[1, 3],
+			"Würzburg am Lech und Augsburg am Main sind vertauscht. Würzburg liegt am Main und Augsburg am Lech.",
+			"Überprüfe besonders den Main in Franken und den Lech im Süden.",
+		),
+	],
 	jobs: ["Beschreibe, wo dein Wohnort liegt.", "Beschreibe eine Reise durch Bayern."],
 	starts: ["Mein Wohnort liegt im Regierungsbezirk …", "Die nächste große Stadt ist …", "Nördlich davon …"],
 	topic: "Städte, Flüsse und Berge in Bayern",
@@ -324,17 +344,27 @@ const coast: StudioLesson = {
 	],
 	tip: "Was kommt bei Sturm vom Meer?",
 	slips: ["Lawinen gibt es in steilen, verschneiten Bergen.", "Gegen Erdbeben hilft kein Deich."],
-	practice: {
-		1: [
-			choice("watt", "Was ist das Watt?", "Meeresboden, der bei Ebbe frei liegt", [["ein Berg an der Küste", "Das Land an der Nordsee ist flach."], ["ein Schiff zum Fischen", "Fischerboote heißen dort Kutter."]], "Das Watt besteht aus Schlick und Sand.", "Darauf kann man wandern, wenn das Wasser weg ist."),
-			tap("alpen", "Was gehört in die Alpen? Tippe drei an.", ["Alm", "Deich", "Seilbahn", "Leuchtturm", "Lawine"], [0, 2, 4], "Deich und Leuchtturm stehen an der Küste.", "Was braucht steile Berge?"),
-		],
-		2: [
-			choice("wanderung", "Eine Klasse wandert im Watt. Was muss sie unbedingt wissen?", "wann die Flut kommt", [["wann der Schnee schmilzt", "Das ist in den Bergen wichtig."], ["wann die Kühe auf die Alm gehen", "Almen gibt es am Meer nicht."]], "Bei Flut steht das Watt wieder unter Wasser. Geh nur mit einer Führung."),
-			choice("arbeit", "Warum gibt es an der Küste viele Windräder?", "Über dem flachen Land weht viel Wind.", [["Sie halten das Wasser ab.", "Dafür sind Deiche da."], ["Sie machen den Wind.", "Windräder nutzen den Wind, sie machen ihn nicht."]], "Die Menschen nutzen, was die Natur bietet."),
-			tap("beide", "Was gibt es in den Alpen und an der Nordsee? Tippe zwei an.", ["Nationalparks", "Ebbe und Flut", "Urlaubsgäste", "Almen"], [0, 2], "Berchtesgaden und das Wattenmeer sind Nationalparks."),
-		],
-	},
+	practice: [
+		choice("watt", "Was ist das Watt?", "Meeresboden, der bei Ebbe frei liegt", [["ein Berg an der Küste", "Das Land an der Nordsee ist flach."], ["ein Schiff zum Fischen", "Fischerboote heißen dort Kutter."]], "Das Watt besteht aus Schlick und Sand.", "Darauf kann man wandern, wenn das Wasser weg ist."),
+		tap("alpen", "Was gehört in die Alpen? Tippe drei an.", ["Alm", "Deich", "Seilbahn", "Leuchtturm", "Lawine"], [0, 2, 4], "Deich und Leuchtturm stehen an der Küste.", "Was braucht steile Berge?"),
+	],
+	bonus: [
+		bonusTap(
+			"beide",
+			"Was gibt es in den Alpen und an der Nordsee? Tippe zwei an.",
+			["Nationalparks", "Ebbe und Flut", "Urlaubsgäste", "Almen"],
+			[0, 2],
+			"Nationalparks schützen in den Alpen und am Wattenmeer die Natur. Beide Landschaften ziehen Urlaubsgäste an, etwa zum Wandern oder Baden.",
+			"Vergleiche, wo Menschen Urlaub machen und wo sie die Natur schützen.",
+		),
+		choice(
+			"kultur",
+			"Eine Ausstellung trennt Naturraum und Kulturraum. Welches Bildpaar zeigt in beiden Regionen, wie Menschen die Landschaft gestaltet haben?",
+			"Eine Seilbahn und ein Hafen",
+			[["Eine Seilbahn und das Watt", "Der Meeresboden fällt durch die Gezeiten trocken. Gehört er zum Kulturraum?"], ["Ein Berggipfel und ein Hafen", "Den Hafen haben Menschen gebaut. Wie entstand der Berg selbst?"]],
+			"Die Seilbahn in den Alpen und der Hafen an der Küste gehören zum Kulturraum. Menschen haben beide für den Verkehr gebaut.",
+		),
+	],
 	jobs: ["Vergleiche die Alpen und die Nordseeküste.", "Vergleiche deinen Wohnort mit der Küste."],
 	starts: ["In den Alpen gibt es …", "An der Küste dagegen …", "Beide Räume haben …"],
 	topic: "Alm und Watt im Vergleich",
@@ -429,17 +459,27 @@ const energy: StudioLesson = {
 	],
 	tip: "Die Luft soll schnell wechseln, die Wände sollen warm bleiben.",
 	slips: ["Beim Kippen entweicht die Wärme stundenlang.", "Ohne Lüften wird die Luft feucht und verbraucht."],
-	practice: {
-		1: [
-			tap("sparen", "Tippe drei Dinge an, die Energie sparen.", ["Licht aus", "Stand-by", "Deckel auf den Topf", "Fenster lange kippen", "Stoßlüften"], [0, 2, 4], "Stand-by und langes Kippen verschwenden Energie.", "Denk an die vier Handgriffe im Wohnzimmer."),
-			choice("standby", "Was bedeutet Stand-by?", "Das Gerät wartet und verbraucht weiter Strom.", [["Das Gerät ist ganz aus.", "Achte auf das kleine rote Licht."], ["Das Gerät lädt sich selbst auf.", "Von allein bekommt es keine Energie."]], "Erst ganz ausgeschaltet fließt kein Strom mehr.", "Was zeigt das rote Licht am Fernseher?"),
-		],
-		2: [
-			choice("schule", "Kofi wohnt 700 m von der Schule entfernt. Was spart am meisten Energie?", "zu Fuß gehen", [["mit dem Auto gebracht werden", "Ein Auto braucht für jeden Weg Treibstoff."], ["mit dem Motorroller fahren", "Auch der Roller braucht Treibstoff oder Strom."]], "Kurze Wege gehen zu Fuß oder mit dem Rad."),
-			choice("solar", "Tonis Oma sagt: „Wir haben Solarstrom, also muss ich nicht sparen.“ Was antwortest du?", "Auch Solaranlagen brauchen Platz und Material.", [["Stimmt, Solarstrom ist unbegrenzt da.", "Nachts scheint keine Sonne."], ["Solarstrom macht viel Rauch.", "Dabei entsteht kein Rauch."]], "Am besten ist Energie, die gar nicht erst verbraucht wird."),
-			tap("fehler", "Zwei Kinder machen einen Fehler. Tippe sie an.", ["Mia lüftet fünf Minuten mit offenem Fenster.", "Ben kippt das Fenster und heizt weiter.", "Ayşe schaltet die Konsole ganz aus.", "Leo kocht Nudeln ohne Deckel."], [1, 3], "Beim Kippen und ohne Deckel geht Wärme verloren."),
-		],
-	},
+	practice: [
+		tap("sparen", "Tippe drei Dinge an, die Energie sparen.", ["Licht aus", "Stand-by", "Deckel auf den Topf", "Fenster lange kippen", "Stoßlüften"], [0, 2, 4], "Stand-by und langes Kippen verschwenden Energie.", "Denk an die vier Handgriffe im Wohnzimmer."),
+		choice("standby", "Was bedeutet Stand-by?", "Das Gerät wartet und verbraucht weiter Strom.", [["Das Gerät ist ganz aus.", "Achte auf das kleine rote Licht."], ["Das Gerät lädt sich selbst auf.", "Von allein bekommt es keine Energie."]], "Erst ganz ausgeschaltet fließt kein Strom mehr.", "Was zeigt das rote Licht am Fernseher?"),
+	],
+	bonus: [
+		choice(
+			"solar",
+			"Tonis Oma sagt: „Wir haben Solarstrom, also muss ich nicht sparen.“ Was antwortest du?",
+			"Auch Solaranlagen brauchen Platz und Material.",
+			[["Sparen hilft nur bei Strom aus Kohle.", "Denk auch daran, was man zum Bau der Anlagen braucht."], ["Nur die Kosten auf der Rechnung zählen.", "Für die Umwelt zählt auch, was für die Stromerzeugung gebaut wird."]],
+			"Auch Solaranlagen brauchen Platz und Material. Wer weniger Strom braucht, kommt mit weniger Anlagen aus.",
+		),
+		bonusTap(
+			"heizvergleich",
+			"Zwei Schulen haben gleich gute Gasheizungen. In einer bleibt nach dem Umbau mehr Wärme im Haus. Was ändert sich bei gleicher Raumtemperatur und gleichem Wetter? Wähle zwei.",
+			["Die Heizung braucht gleich viel Gas.", "Sie muss öfter nachheizen.", "Sie verbrennt weniger Gas.", "Es entstehen weniger Abgase."],
+			[2, 3],
+			"Weil weniger Wärme entweicht, muss die Schule weniger nachheizen. Sie verbrennt weniger Gas. Dabei entstehen auch weniger Abgase.",
+			"Folge dem Weg vom Brennstoff über die Heizung bis zum Schornstein.",
+		),
+	],
 	jobs: ["Nenne drei eigene Spartipps und einen Grund.", "Mach eine Woche lang den Energie-Check."],
 	starts: ["Ich schalte …", "Im Winter lüfte ich …", "Das hilft, weil …"],
 	topic: "vier Handgriffe gegen Verschwendung",
@@ -529,17 +569,27 @@ const shopping: StudioLesson = {
 	],
 	tip: "Welcher Müll macht gar keine Arbeit?",
 	slips: ["In der falschen Tonne kann er nicht gut verwertet werden.", "Im Wald schadet er Tieren und Pflanzen und ist verboten."],
-	practice: {
-		1: [
-			choice("regional", "Was bedeutet „regional einkaufen“?", "Lebensmittel aus der Nähe kaufen", [["nur im Supermarkt kaufen", "Es kommt darauf an, woher das Essen stammt."], ["alles im Internet bestellen", "Auch das Paket hat oft einen langen Weg."]], "Regionales hat einen kurzen Weg in den Laden.", "Denk an den Apfel vom Hof."),
-			tap("vermeiden", "Womit vermeidest du Müll in der Pause? Tippe drei an.", ["Brotdose", "Alufolie", "Trinkflasche", "Stofftasche", "Einwegbecher"], [0, 2, 3], "Diese drei benutzt du immer wieder.", "Was kannst du morgen wieder mitnehmen?"),
-		],
-		2: [
-			choice("winter", "Im Januar gibt es im Laden Tomaten aus einem beheizten Gewächshaus. Was ist das Problem?", "Das Heizen braucht viel Energie.", [["Tomaten sind im Winter giftig.", "Giftig sind sie nicht. Denk an die Jahreszeit."], ["Sie sind zu klein.", "Die Größe schadet der Umwelt nicht."]], "Saisonales Gemüse wächst ohne Heizung draußen."),
-			choice("rad", "Tonis Fahrrad ist kaputt. Was ist zuerst sinnvoll?", "das Fahrrad reparieren", [["ein neues kaufen und das alte wegwerfen", "So entsteht unnötig Müll."], ["es an den Waldrand stellen", "Müll in der Natur ist verboten."]], "Reparieren kommt vor Wegwerfen."),
-			tap("ordnung", "Was kommt an erster Stelle?", ["richtig trennen", "vermeiden", "wiederverwenden"], [1], "Vermeiden kommt zuerst, dann Wiederverwenden, dann Trennen."),
-		],
-	},
+	practice: [
+		choice("regional", "Was bedeutet „regional einkaufen“?", "Lebensmittel aus der Nähe kaufen", [["nur im Supermarkt kaufen", "Es kommt darauf an, woher das Essen stammt."], ["alles im Internet bestellen", "Auch das Paket hat oft einen langen Weg."]], "Regionales hat einen kurzen Weg in den Laden.", "Denk an den Apfel vom Hof."),
+		tap("vermeiden", "Womit vermeidest du Müll in der Pause? Tippe drei an.", ["Brotdose", "Alufolie", "Trinkflasche", "Stofftasche", "Einwegbecher"], [0, 2, 3], "Diese drei benutzt du immer wieder.", "Was kannst du morgen wieder mitnehmen?"),
+	],
+	bonus: [
+		choice(
+			"hofladen",
+			"Der Hof nebenan verkauft im Winter Tomaten aus seinem beheizten Gewächshaus. Welcher Vorteil bleibt und welcher fehlt?",
+			"Kurzer Weg, aber Energie zum Heizen nötig",
+			[["Kurzer Weg und Anbau ohne Heizenergie", "Prüfe, wie die Tomaten im Winter warm bleiben."], ["Langer Transport, dafür Ernte im Freien", "Achte darauf, wo und wie die Tomaten wachsen."]],
+			"Der Hof ist nah, also ist der Weg kurz. Die Tomaten wachsen im Winter im beheizten Gewächshaus. Das braucht Heizenergie.",
+		),
+		bonusTap(
+			"papier",
+			"Die Schule zieht in eine andere Gemeinde. Welche zwei Schritte helfen, aus alten Heften wieder Papier zu machen?",
+			["Papier getrennt sammeln", "Die frühere Tonnenfarbe ungeprüft übernehmen", "Papier mit allen Verpackungen mischen", "Örtliche Sammelregeln erfragen"],
+			[0, 3],
+			"Getrennt gesammeltes Papier lässt sich wiederverwerten. Die Klasse sollte die örtlichen Sammelregeln erfragen, weil jede Gemeinde sie selbst festlegt.",
+			"Was muss getrennt bleiben und wer legt den richtigen Sammelort fest?",
+		),
+	],
 	jobs: ["Warum ist der Apfel aus der Nähe oft besser?", "Prüfe einen Tag lang deinen Müll."],
 	starts: ["Der Apfel aus der Region …", "Der Apfel aus Neuseeland …", "Deshalb …"],
 	topic: "kurze Wege und weniger Müll",
