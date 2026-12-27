@@ -15,9 +15,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Sprich schneller, damit niemand auf den Plan schauen muss.",
-			"explanation": "Die Rückmeldung würdigt den richtigen Inhalt und verbessert die konkrete Darstellung."
+			"explanation": "Sie lobt, was stimmt, und sagt genau, was Sam beim nächsten Mal anders machen kann."
 		},
-		"takeaway": "Gib Rückmeldung mit Beobachtung, Wirkung und einem konkreten Verbesserungsvorschlag.",
+		"takeaway": "Eine gute Rückmeldung sagt: Das hat geklappt. Das ist mir aufgefallen. Und so geht es noch besser.",
 		"lehrplan": "D6 LB 1.2, 1.1",
 		"cases": [
 			{
@@ -27,7 +27,7 @@
 					"Die Termine stimmen; ich konnte sie hinter dir aber nicht lesen.",
 					"Alles ist falsch, weil du auf die Folie geschaut hast."
 				],
-				"feedback": "Richtige Angaben bleiben richtig. Sichtbarkeit und Blickkontakt werden als eigene Kriterien beurteilt."
+				"feedback": "Die Termine sind ja richtig. Nur sehen konnte man sie nicht. Beides bekommt einen eigenen Satz."
 			},
 			{
 				"prompt": "Welche Änderung hilft beim nächsten Vortrag?",
@@ -36,26 +36,26 @@
 					"Den vollständigen Text noch kleiner auf die Folie setzen.",
 					"Drei große Stichwörter zeigen, seitlich stehen und den Treffpunkt mündlich erläutern."
 				],
-				"feedback": "Wenige gut sichtbare Stichwörter stützen freies Sprechen, ohne das Publikum zu verdecken."
+				"feedback": "Drei große Stichwörter kann jeder lesen. Den Rest erzählst du frei, und niemand steht im Bild."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe eine Rückmeldung mit einer inhaltlichen Stärke, einer beobachteten Schwierigkeit und einem Verbesserungsschritt.",
+				"prompt": "Schreib Sam eine Rückmeldung: Was war gut? Was hat nicht geklappt? Was kann Sam beim nächsten Mal anders machen?",
 				"model": "Die drei Termine waren richtig. Weil du vor der Folie standest, konnte ich den Treffpunkt nicht lesen. Stelle dich daneben und zeige ihn mit einer kurzen Erklärung.",
 				"criteria": [
-					"Ich benenne eine inhaltliche Stärke.",
-					"Ich beschreibe eine Beobachtung und ihre Wirkung.",
-					"Meine Verbesserung ist umsetzbar."
+					"Ich lobe etwas, das stimmt.",
+					"Ich sage, was ich gesehen habe und wie es gewirkt hat.",
+					"Mein Tipp lässt sich wirklich umsetzen."
 				]
 			},
 			"2": {
-				"prompt": "Plane einen zweiminütigen Vortrag über eine Klassenaktion. Erstelle drei Stichwörter, einen Medienhinweis und einen Rückmeldebogen mit drei Kriterien.",
+				"prompt": "Plane einen Vortrag von zwei Minuten über eine Aktion deiner Klasse. Notiere drei Stichwörter, ein Bild oder Plakat dazu und drei Fragen für einen Rückmeldebogen.",
 				"model": "Stichwörter: Ziel – Ablauf – Treffpunkt. Ein großer Ablaufplan begleitet den mittleren Teil. Danach schaue ich wieder ins Publikum. Kriterien: Waren die Angaben vollständig? War das Medium sichtbar? Konnte man Stimme und Tempo gut verfolgen?",
 				"criteria": [
-					"Ich ordne Inhalt und Medium.",
-					"Ich plane Blickkontakt und verständliche Vortragsweise.",
-					"Meine Kriterien sind am Vortrag beobachtbar."
+					"Stichwörter und Bild passen zusammen.",
+					"Ich plane, wann ich ins Publikum schaue.",
+					"Auf meine drei Fragen kann man beim Zuhören eine Antwort finden."
 				]
 			}
 		},
@@ -77,9 +77,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Eine völlig gleichförmige Lesung ohne Sinnpausen.",
-			"explanation": "Die Körperreaktion und die Worte weisen hier auf Erleichterung hin."
+			"explanation": "Wer ausatmet und „Zum Glück“ sagt, ist erleichtert. So soll auch deine Stimme klingen."
 		},
-		"takeaway": "Stimme, Pausen und Betonung müssen zum Sinn und zur Figur passen; Satzzeichen sind dabei Orientierung.",
+		"takeaway": "Lies so, wie die Figur sich fühlt. Stimme, Pausen und Betonung verraten es, und die Satzzeichen helfen dir.",
 		"lehrplan": "D6 LB 1.2, 2.1, 1.4",
 		"cases": [
 			{
@@ -89,7 +89,7 @@
 					"Erleichterung, mit ruhiger werdender Stimme.",
 					"Wut, ohne weitere Hinweise im Text."
 				],
-				"feedback": "Ausatmen und die Äußerung stützen die erleichterte Lesart."
+				"feedback": "Elif atmet aus und sagt „Zum Glück“. Beides passt zu Erleichterung, von Wut steht da nichts."
 			},
 			{
 				"prompt": "Was ändert sich durch „wich einen Schritt zurück“?",
@@ -98,26 +98,26 @@
 					"Die Stimme muss in beiden Fassungen völlig gleich bleiben.",
 					"Eine vorsichtige oder misstrauische Sprechweise wird plausibler."
 				],
-				"feedback": "Die geänderte Körperreaktion verändert einen Hinweis auf die Haltung der Figur."
+				"feedback": "Wer zurückweicht, traut der Sache nicht. Also klingt auch die Stimme vorsichtiger."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Markiere zwei sinnvolle Pausen im Text und notiere eine Betonung, die Elifs Erleichterung hörbar macht.",
+				"prompt": "Setze zwei Pausen in den Text und wähle ein Wort, das du betonst. Man soll hören, dass Elif erleichtert ist.",
 				"model": "Nach „stehen“ endet die Ortsbeschreibung. Nach „Koffer“ folgt die Reaktion. „Zum Glück“ lese ich langsam und mit weicher Stimme, weil Elif jetzt aufatmet.",
 				"criteria": [
-					"Meine Pausen erhalten Sinneinheiten.",
-					"Ich benenne eine konkrete Betonung.",
-					"Ich begründe mit einem Textsignal."
+					"Meine Pausen zerreißen keinen Satz.",
+					"Ich nenne ein Wort, das ich betone.",
+					"Ich zeige eine Stelle im Text, die dazu passt."
 				]
 			},
 			"2": {
-				"prompt": "Lies beide Fassungen einer Person vor. Notiere vorab je eine Stimm- und Temporegie und danach eine Rückfrage zur erkannten Haltung.",
+				"prompt": "Lies jemandem beide Fassungen vor. Notiere vorher, wie deine Stimme klingen soll. Überlege dir danach eine Frage: Was hat die andere Person herausgehört?",
 				"model": "Fassung A: ruhiger werden, „Glück“ weich betonen. Fassung B: nach „Du“ kurz zögern und die Frage vorsichtig sprechen. Rückfrage: Welche Textstelle und welches Stimmmerkmal ließen dich Erleichterung oder Misstrauen vermuten?",
 				"criteria": [
-					"Ich gestalte die Fassungen unterschiedlich.",
-					"Meine Regie passt zu den Textsignalen.",
-					"Meine Rückfrage prüft die Wirkung statt nur Gefallen."
+					"Die beiden Fassungen klingen verschieden.",
+					"Meine Stimme passt zu Wörtern im Text.",
+					"Ich frage nach der Wirkung und nicht nur, ob es gefallen hat."
 				]
 			}
 		},
@@ -139,9 +139,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Jos Zustimmung ohne Nachfrage voraussetzen.",
-			"explanation": "Die Nachfrage klärt die Bedeutung des Signals, ohne eine Absicht festzulegen."
+			"explanation": "Verschränkte Arme können vieles bedeuten. Erst wenn du fragst, weißt du, was los ist."
 		},
-		"takeaway": "Plane deinen Beitrag, greife den Einwand auf und kläre nonverbale Signale durch eine respektvolle Nachfrage.",
+		"takeaway": "Hör genau hin, greife auf, was andere sagen, und frag nach, wenn jemand schweigt.",
 		"lehrplan": "D6 LB 1.3, 1.2, 4.1",
 		"cases": [
 			{
@@ -151,7 +151,7 @@
 					"Wir lesen erst den kurzen Abschnitt und verteilen danach die Rollen.",
 					"Wer noch Fragen hat, bekommt einfach keine Rolle."
 				],
-				"feedback": "Der Vorschlag berücksichtigt den Informationsbedarf und führt trotzdem zur Entscheidung."
+				"feedback": "Mina wollte den Text vorher kennen. Genau das bekommt sie, und danach geht es trotzdem weiter."
 			},
 			{
 				"prompt": "Wie deutest du Jos verschränkte Arme angemessen?",
@@ -160,26 +160,26 @@
 					"Als sicheren Beweis, dass Jo die Gruppe ärgern will.",
 					"Als mögliches Signal zum Nachfragen, nicht als sicheren Beweis für Ablehnung."
 				],
-				"feedback": "Eine Körperhaltung kann verschiedene Gründe haben; eine Nachfrage klärt sie."
+				"feedback": "Vielleicht ist Jo kalt, müde oder dagegen. Die Arme allein verraten es nicht."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe einen Beitrag mit Zustimmung zu Minas Anliegen, einer Nachfrage an Jo und einem Zeitvorschlag.",
+				"prompt": "Was sagst du in der Gruppe? Nimm Minas Wunsch auf, frag Jo etwas und mach einen Vorschlag für die Zeit.",
 				"model": "Mina, du möchtest den Text vor der Entscheidung kennen. Das hilft uns allen. Jo, brauchst du noch Informationen? Lasst uns fünf Minuten lesen und dann die Rollen verteilen.",
 				"criteria": [
-					"Ich greife den Einwand auf.",
-					"Meine Nachfrage unterstellt keine Absicht.",
-					"Mein Vorschlag passt zum Zeitrahmen."
+					"Ich gehe auf Minas Wunsch ein.",
+					"Meine Frage an Jo beschuldigt niemanden.",
+					"Mein Vorschlag passt in die Zeit, die ihr habt."
 				]
 			},
 			"2": {
-				"prompt": "Spiele den Vorschlag einmal mit abgewandtem, einmal mit zugewandtem Körper. Notiere, welche Wirkung du erwartest, und plane eine Rückfrage an die Gruppe.",
+				"prompt": "Sag denselben Vorschlag zweimal: einmal weggedreht, einmal zugewandt. Notiere, wie es wohl wirkt, und überlege dir eine Frage an die Gruppe.",
 				"model": "Zugewandt und mit ruhiger Stimme signalisiere ich Gesprächsbereitschaft. Abgewandt könnte dieselbe Bitte abweisend wirken. Ich frage danach: Bei welcher Fassung konntet ihr leichter antworten, und welches Signal war dafür wichtig?",
 				"criteria": [
-					"Ich plane flexible sprachliche Reaktionen.",
-					"Ich berücksichtige nonverbale Wirkung.",
-					"Ich prüfe meine Vermutung im Gespräch."
+					"Ich beschreibe beide Körperhaltungen.",
+					"Ich sage, wie jede auf andere wirken kann.",
+					"Mit meiner Frage finde ich heraus, ob das stimmt."
 				]
 			}
 		},
@@ -201,9 +201,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Es beweist, dass Mina alle Gedanken Jos kennt.",
-			"explanation": "Die Figuren handeln mit unterschiedlichem Wissen; daran richten sich die Rollenentscheidungen aus."
+			"explanation": "Jo weiß etwas, das Mina nicht weiß. Darum weicht Jo aus, und darum fragt Mina weiter."
 		},
-		"takeaway": "Rolleninterpretation verbindet Textbelege, Figurenwissen und bewusste stimmliche oder akustische Entscheidungen.",
+		"takeaway": "Bevor du eine Rolle spielst, frag dich: Was weiß die Figur? Was will sie? Dann passen Stimme, Haltung und Geräusche.",
 		"lehrplan": "D6 LB 1.4, 2.2",
 		"cases": [
 			{
@@ -213,7 +213,7 @@
 					"Jo kennt den Fund; Mina sucht noch.",
 					"Mina weiß von Beginn an sicher, was in der Tasche liegt."
 				],
-				"feedback": "Die Erzählung nennt Jos Fund, Mina erhält erst durch das Klirren einen Hinweis."
+				"feedback": "Jo hat den Schlüssel gefunden. Mina ahnt erst beim Klirren etwas."
 			},
 			{
 				"prompt": "Welche Regie lässt Jos Zögern erkennen?",
@@ -222,26 +222,26 @@
 					"Die Antwort schnell und unbekümmert sprechen, ohne weiteren Hinweis.",
 					"Vor „Noch nicht“ stocken und die Tasche festhalten."
 				],
-				"feedback": "Pause und Haltung können das Verheimlichen zeigen; die Wirkung muss anschließend besprochen werden."
+				"feedback": "Wer stockt und die Tasche festhält, verbirgt etwas. Das sieht man sogar ganz hinten im Saal."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Notiere für Jo ein Motiv und für Mina eine veränderte Reaktion nach dem Klirren. Plane ein Geräusch.",
+				"prompt": "Warum schweigt Jo? Und was tut Mina nach dem Klirren? Schreib beides auf und plane ein Geräusch dazu.",
 				"model": "Jo möchte zuerst an sein Kostüm. Jo zögert vor der Antwort; ein leises Klirren ist hörbar. Mina hält danach inne und fragt genauer nach.",
 				"criteria": [
-					"Ich unterscheide die Motive und das Wissen.",
-					"Ich plane eine konkrete Stimmreaktion.",
-					"Mein Geräusch verändert die Szene nachvollziehbar."
+					"Jo und Mina wissen Verschiedenes.",
+					"Ich beschreibe, wie sich eine Stimme verändert.",
+					"Nach meinem Geräusch geht die Szene anders weiter."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe zwei Enden: Jo gesteht den Fund oder versucht weiter auszuweichen. Gib zu beiden eine Tonhöhen-, Tempo- und Geräuschregie und benenne eine Rückmeldefrage.",
+				"prompt": "Schreib zwei Schlüsse: In einem gibt Jo alles zu, im anderen redet Jo sich heraus. Notiere jeweils, wie die Stimme klingt und welches Geräusch man hört. Überlege dir eine Frage ans Publikum.",
 				"model": "Geständnis: Jo spricht erst leise, dann klar und legt den Schlüssel hörbar auf den Tisch. Ausweichen: Jo antwortet hastig; die Tasche klirrt erneut. Frage: Welche Regie machte Jos Absicht erkennbar und welche Textstelle stützt eure Deutung?",
 				"criteria": [
-					"Meine Enden entwickeln die Figur unterschiedlich.",
-					"Ich setze akustische Mittel gezielt ein.",
-					"Meine Rückmeldung verbindet Darstellung und Textbeleg."
+					"Jo verhält sich in beiden Schlüssen verschieden.",
+					"Stimme und Geräusch passen zu Jo.",
+					"Meine Frage fragt nach einer Stelle im Spiel."
 				]
 			}
 		},
@@ -263,9 +263,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Gar nicht, obwohl ein Beleg passt.",
-			"explanation": "Eine Bewertung muss Qualität und vereinbartes Kriterium berücksichtigen, statt nur zu zählen."
+			"explanation": "Zwei passende Belege waren das Ziel, einer ist da. Die Farbe der Jacke zählt nicht als Beleg."
 		},
-		"takeaway": "Ein Rückblick vergleicht Ziel, Ergebnis und Beleg; das nächste Ziel folgt aus einer noch sichtbaren Schwierigkeit.",
+		"takeaway": "Vergleiche dein Ziel mit dem, was du geschafft hast. Was noch fehlt, wird dein nächstes Ziel.",
 		"lehrplan": "D6 LB 1.3, 3.3",
 		"cases": [
 			{
@@ -275,7 +275,7 @@
 					"Teilweise erreicht: Ein Beleg passt, der zweite nicht.",
 					"Vollständig erreicht, weil zwei Textstellen genannt sind."
 				],
-				"feedback": "Die Anzahl allein erfüllt das Ziel nicht; jede Stelle muss die zugehörige Deutung stützen."
+				"feedback": "Zwei Stellen stehen zwar da, aber nur eine passt. Es kommt auf das Passen an, nicht auf die Zahl."
 			},
 			{
 				"prompt": "Welches Folgeziel passt?",
@@ -284,26 +284,26 @@
 					"Noch mehr Farben der Kleidung sammeln.",
 					"Eine Handlung oder Äußerung suchen, die Ehrlichkeit zeigt, und die Verbindung erklären."
 				],
-				"feedback": "Das Folgeziel bearbeitet genau die erkennbare Schwierigkeit des zweiten Belegs."
+				"feedback": "Genau das fehlt noch: eine Stelle, an der man die Ehrlichkeit merkt. Noch mehr Farben helfen nicht."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Formuliere eine Bewertung mit Beleg und ein passendes Folgeziel.",
+				"prompt": "Wurde das Ziel erreicht? Begründe es mit den beiden Textstellen und schreib ein passendes nächstes Ziel auf.",
 				"model": "Mein Ziel ist teilweise erreicht. Das Tragen der Tasche passt zu hilfsbereit, die blaue Jacke belegt Ehrlichkeit nicht. Ich suche dafür eine passende Handlung und erkläre sie.",
 				"criteria": [
-					"Ich beziehe mich auf das vereinbarte Ziel.",
-					"Ich bewerte anhand beider Ergebnisse.",
-					"Mein nächster Schritt bearbeitet die Lücke."
+					"Ich schaue nach, was das Ziel war.",
+					"Ich beurteile beide Textstellen.",
+					"Das nächste Ziel packt an, was noch fehlt."
 				]
 			},
 			"2": {
-				"prompt": "Entwirf für einen eigenen Lernschritt einen Rückblickbogen mit Ziel, beobachtetem Ergebnis, Hindernis und neuer Prüffrage.",
+				"prompt": "Mach dir einen Rückblickbogen für etwas, das du gerade lernst: Ziel, Ergebnis, Hindernis und eine Frage fürs nächste Mal.",
 				"model": "Ziel: Zwei Deutungen begründen. Ergebnis: Eine Verbindung ist schon klar. Hindernis: Ich wähle auffällige statt passende Textstellen. Neue Frage: Welche konkrete Handlung stützt meine zweite Eigenschaft und warum?",
 				"criteria": [
-					"Ich trenne Ergebnis und Selbsteindruck.",
-					"Ich benenne ein Lernhindernis.",
-					"Meine Prüffrage zeigt die nächste Verbesserung."
+					"Ich trenne, was ich geschafft habe, von meinem Gefühl dabei.",
+					"Ich nenne ein Hindernis.",
+					"Meine Frage hilft mir beim nächsten Mal weiter."
 				]
 			}
 		},
@@ -324,9 +324,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Aylin hat das Fenster sicher geöffnet.",
-			"explanation": "Die Erklärung der Hausmeisterin und der Fund klären den Standort; die Person am Fenster bleibt unbekannt."
+			"explanation": "Die Hausmeisterin erklärt es selbst, und der Pokal steht wirklich im Schrank. Wer am Fenster war, bleibt offen."
 		},
-		"takeaway": "Sichere Hörhinweise, ordne die Zeitfolge und trenne Vermutungen von geklärten Ergebnissen.",
+		"takeaway": "Merke dir Spuren und Reihenfolge. Trenne, was sicher ist, von dem, was jemand nur vermutet.",
 		"lehrplan": "D6 LB 1.1, 2.2",
 		"cases": [
 			{
@@ -336,7 +336,7 @@
 					"Der Pokal fehlte im Regal."
 				],
 				"answer": "Jemand hat den Pokal gestohlen.",
-				"feedback": "Das Fehlen war beobachtet, ein Diebstahl dadurch noch nicht bewiesen."
+				"feedback": "Dass der Pokal fehlte, konnten alle sehen. An einen Diebstahl hat Ben nur geglaubt."
 			},
 			{
 				"prompt": "Welche Frage bleibt offen?",
@@ -345,26 +345,26 @@
 					"Wer hat das Fenster geöffnet?"
 				],
 				"answer": "Wer hat das Fenster geöffnet?",
-				"feedback": "Der neue Standort wird geklärt; die Person am Fenster wird nicht genannt."
+				"feedback": "Den Pokal findet Aylin im Schrank. Wer das Fenster geöffnet hat, sagt in der Geschichte niemand."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Höre den Text zweimal. Fasse den Fall in vier Sätzen zusammen und kennzeichne eine offene Frage.",
+				"prompt": "Hör dir die Geschichte zweimal an. Erzähl den Fall in vier Sätzen und schreib dazu, welche Frage offenbleibt.",
 				"model": "Der Pokal fehlte nach der Pause. Ben vermutete einen Diebstahl wegen der nassen Spuren. Die Hausmeisterin hatte ihn wegen des Regens in den Schrank gestellt, wo Aylin ihn fand. Offen bleibt, wer das Fenster öffnete.",
 				"criteria": [
-					"Ich halte die Reihenfolge ein.",
-					"Ich kennzeichne Bens Vermutung.",
-					"Ich benenne die offene Frage."
+					"Die Reihenfolge stimmt.",
+					"Man merkt, dass Ben nur etwas vermutet.",
+					"Ich nenne die offene Frage."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere drei Fragen für ein Gespräch nach dem Hören: eine zu einem Hinweis, eine zur Erklärung und eine zum noch Unbekannten. Begründe die Reihenfolge.",
+				"prompt": "Überlege dir drei Fragen für ein Gespräch über die Geschichte: eine zu einer Spur, eine zur Erklärung und eine zu dem, was offenbleibt. Warum fragst du in dieser Reihenfolge?",
 				"model": "Welche Spuren wurden gesehen? Warum stand der Pokal im Schrank? Wer öffnete das Fenster? Ich sichere zuerst Beobachtungen, kläre dann die Erklärung und trenne zuletzt die offene Frage.",
 				"criteria": [
-					"Meine Fragen beziehen sich auf Gehörtes.",
-					"Ich unterscheide Hinweis und Erklärung.",
-					"Ich vermeide eine unbelegte Beschuldigung."
+					"Meine Fragen passen zur Geschichte.",
+					"Ich trenne Spur und Erklärung.",
+					"Ich beschuldige niemanden ohne Beweis."
 				]
 			}
 		},
@@ -386,9 +386,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Noch vollständig vorhanden.",
-			"explanation": "Die Erläuterung nach dem Doppelpunkt macht deutlich, dass kein Wasser mehr übrig ist."
+			"explanation": "Nach dem Doppelpunkt steht die Erklärung: Die Kanne war leer. Also war das Wasser aufgebraucht."
 		},
-		"takeaway": "Prüfe eine Wortvermutung an den Nachbarsätzen und begründe die Kernaussage mit einer passenden Stelle.",
+		"takeaway": "Verstehst du ein Wort nicht, lies die Sätze davor und danach. Eine passende Stelle beweist, dass du richtig liegst.",
 		"lehrplan": "D6 LB 2.1, 2.3",
 		"cases": [
 			{
@@ -398,7 +398,7 @@
 					"Der Wasservorrat ist aufgebraucht.",
 					"Die Kannen sind müde."
 				],
-				"feedback": "Die leere letzte Kanne erklärt die Bedeutung im Zusammenhang."
+				"feedback": "Der Text sagt gleich danach, dass die Kanne leer war. Müde werden können nur Lebewesen."
 			},
 			{
 				"prompt": "Welche Aussage ist belegt?",
@@ -407,26 +407,26 @@
 					"Beim nächsten Mal werden sicher mehr Kinder trinken.",
 					"Das Team will künftig früher nachsehen."
 				],
-				"feedback": "Der Beschluss steht im Text; die spätere Beteiligung bleibt ausdrücklich offen."
+				"feedback": "Vom früheren Nachsehen steht etwas im Text. Ob mehr Kinder trinken werden, bleibt offen."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Fasse Problem und Lösung in zwei Sätzen zusammen. Erkläre „erschöpft“ mit einem Beleg.",
+				"prompt": "Was war das Problem, und wie hat das Team es gelöst? Schreib zwei Sätze. Erkläre dann „erschöpft“ mit einer Stelle aus dem Text.",
 				"model": "Das Wasser ging aus, deshalb füllte das Team die Kannen nach. Es will künftig früher kontrollieren. Erschöpft bedeutet aufgebraucht, denn auch die letzte Kanne war leer.",
 				"criteria": [
-					"Ich sichere Problem und Reaktion.",
-					"Ich erschließe das Wort im Zusammenhang.",
-					"Ich nenne einen passenden Beleg."
+					"Problem und Lösung kommen vor.",
+					"Ich erkläre das Wort so, wie es hier gemeint ist.",
+					"Ich nenne die passende Stelle."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere eine Kernaussage, eine ausdrücklich belegte Einzelinformation und eine offene Frage. Begründe, warum die Frage offenbleibt.",
+				"prompt": "Schreib auf, worum es im ganzen Text geht, eine sichere Einzelheit und eine offene Frage. Warum bleibt die Frage offen?",
 				"model": "Kernaussage: Das Team verbessert die Versorgung nach einem leeren Vorrat. Belegt: Es füllt beide Kannen nach. Offen: Werden künftig mehr Kinder trinken? Der Text nennt dazu keine Beobachtung.",
 				"criteria": [
-					"Ich unterscheide Kernaussage und Detail.",
-					"Ich sichere die Information mit dem Text.",
-					"Ich kennzeichne eine Grenze des Wissens."
+					"Ich trenne die Hauptsache von der Einzelheit.",
+					"Die Einzelheit steht wirklich im Text.",
+					"Ich sage, was man nicht wissen kann."
 				]
 			}
 		},
@@ -448,9 +448,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Eine reine Zeitangabe ohne Bildwirkung.",
-			"explanation": "Wie verbindet zwei Bereiche über ein gemeinsames Klangmerkmal."
+			"explanation": "„Wie“ verbindet zwei Dinge: die Uhr und den Hammer. Gemeinsam haben sie den harten Schlag."
 		},
-		"takeaway": "Benenne das Gestaltungsmittel, zeige seine Textstelle und erkläre die mögliche Wirkung im ganzen Gedicht.",
+		"takeaway": "Zeig auf das Sprachbild im Gedicht und erkläre, was man dabei hört, sieht oder fühlt.",
 		"lehrplan": "D6 LB 2.2, 4.1, 2.1",
 		"cases": [
 			{
@@ -460,7 +460,7 @@
 					"Das Ticken wird als hart und auffällig wahrgenommen.",
 					"Im Saal wird nachweislich mit einem echten Hammer gearbeitet."
 				],
-				"feedback": "Das Vergleichswort wie verbindet Uhr und Hammer über einen Klangeindruck."
+				"feedback": "Ein Hammer schlägt hart und regelmäßig. So hört sich hier auch das Ticken an."
 			},
 			{
 				"prompt": "Wie könnte sich der Vortrag am Schluss verändern?",
@@ -469,26 +469,26 @@
 					"Jeden Vers unabhängig vom Inhalt gleich abgehackt lesen.",
 					"Nach dem langsamen Warten bei der Ankunft des Freunds aufhellen."
 				],
-				"feedback": "Der Schluss verändert die Situation; die Stimme kann diesen Wechsel nachvollziehbar machen."
+				"feedback": "Am Schluss ist das Warten vorbei, denn der Freund kommt. Das darf man deiner Stimme anhören."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Nenne die Zahl der Verse und erkläre den Vergleich mit einer Textstelle. Plane eine Pause.",
+				"prompt": "Wie viele Verse hat das Gedicht? Erkläre den Vergleich mit einer Stelle und plane eine Pause fürs Vorlesen.",
 				"model": "Das Gedicht hat vier Verse. „Wie ein kleiner Hammer“ lässt das Ticken hart erscheinen. Vor dem letzten Vers pausiere ich kurz, damit die Veränderung durch den Freund hörbar wird.",
 				"criteria": [
-					"Ich benenne die Form korrekt.",
-					"Meine Deutung bezieht sich auf einen Wortlaut.",
-					"Meine Pause folgt dem Sinn."
+					"Die Zahl der Verse stimmt.",
+					"Ich nenne die Wörter, die ich erkläre.",
+					"Meine Pause passt zum Inhalt."
 				]
 			},
 			"2": {
-				"prompt": "Verändere zwei Verse so, dass das Warten friedlich wirkt. Erkläre eine Wortwahl und plane den Vortrag.",
+				"prompt": "Schreib zwei Verse so um, dass das Warten friedlich wirkt. Erkläre ein Wort, das du geändert hast, und sag, wie du vorlesen würdest.",
 				"model": "Die Uhr klingt wie ein leises Lied,\nein warmer Streifen Licht bleibt hier.\nLied und warm ersetzen den harten Klang und die langen Schatten. Ich lese ruhig und gleichmäßig, ohne eine bedrohliche Pause.",
 				"criteria": [
-					"Ich verändere die Stimmung gezielt.",
-					"Ich erkläre eine sprachliche Entscheidung.",
-					"Meine Stimmgestaltung passt zur neuen Fassung."
+					"Die Stimmung ist jetzt anders.",
+					"Ich erkläre, warum ich ein Wort gewählt habe.",
+					"Meine Stimme passt zur neuen Fassung."
 				]
 			}
 		}
@@ -509,9 +509,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Es erklärt jede erste Vermutung zur sicheren Wahrheit.",
-			"explanation": "Die Verbindung von Erwartung und neuem Beleg macht den Lernweg beim Lesen sichtbar."
+			"explanation": "Zuerst hast du etwas vermutet, dann liest du eine neue Stelle. Der Vergleich zeigt, wie sich deine Meinung ändert."
 		},
-		"takeaway": "Ein Lesetagebuch hält Fundstelle, Textbeobachtung und eigene Deutung auseinander und macht Veränderungen des Verstehens sichtbar.",
+		"takeaway": "Schreib ins Lesetagebuch: Wo steht es? Was steht da? Was denke ich dazu? So siehst du, wie sich deine Meinung ändert.",
 		"lehrplan": "D6 LB 2.2, 2.1",
 		"cases": [
 			{
@@ -521,7 +521,7 @@
 					"Jo gibt den Koffer ungeöffnet ab.",
 					"Der Titel enthält das Wort Koffer."
 				],
-				"feedback": "Die konkrete Rückgabehandlung ist ein Beleg gegen das erwartete Behalten."
+				"feedback": "Du hast erwartet, dass Jo den Koffer behält. Aber Jo gibt ihn zurück, und er ist nicht einmal geöffnet."
 			},
 			{
 				"prompt": "Was darf eine neue Fassung aus Minas Sicht sicher enthalten?",
@@ -530,26 +530,26 @@
 					"Jos unausgesprochene Gedanken als sicher gewusst.",
 					"Minas Erleichterung über das vorhandene Kostüm."
 				],
-				"feedback": "Mina kann eigene Gedanken schildern; Jos innere Sicht bleibt ohne Mitteilung unbekannt."
+				"feedback": "Mina kennt ihre eigenen Gefühle. Was Jo denkt, weiß sie nur, wenn Jo es sagt."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe einen Tagebucheintrag mit erster Erwartung, Textbeleg und veränderter Deutung.",
+				"prompt": "Schreib einen Eintrag: Was hast du zuerst erwartet? Welche Stelle hat dich überrascht? Was denkst du jetzt?",
 				"model": "Zuerst erwartete ich einen Diebstahl. Im Ausschnitt gibt Jo den Koffer ungeöffnet zurück. Jetzt vermute ich, dass das Vertrauen zwischen den Figuren wichtig wird.",
 				"criteria": [
-					"Ich nenne die Ausgangserwartung.",
-					"Ich sichere die Änderung mit einer Handlung.",
-					"Ich kennzeichne meine Deutung als Vermutung."
+					"Ich nenne meine erste Vermutung.",
+					"Ich nenne eine Handlung, die dagegen spricht.",
+					"Man merkt, dass meine neue Idee eine Vermutung ist."
 				]
 			},
 			"2": {
-				"prompt": "Plane für ein ganzes Kinderbuch drei Tagebucheinträge und eine Buchvorstellung. Ergänze einen Perspektivenwechsel und eine Frage für ein Lesegespräch.",
+				"prompt": "Plane drei Einträge für ein ganzes Kinderbuch und eine Buchvorstellung. Lass eine Stelle von einer anderen Figur erzählen und überlege dir eine Frage für ein Gespräch über das Buch.",
 				"model": "Ich notiere nach Anfang, Wendepunkt und Schluss jeweils Kapitel, Beleg und Deutung. Eine Schlüsselszene schreibe ich aus Sicht der Nebenfigur, ohne ihr fremdes Wissen zu geben. In der Vorstellung begründe ich meine Empfehlung mit einer frühen Stelle und frage, welche Figur andere anders deuten.",
 				"criteria": [
-					"Mein Plan bezieht sich auf eine Ganzschrift.",
-					"Ich verbinde Analyse und produktives Schreiben.",
-					"Ich plane begründeten Austausch über Lesevorlieben."
+					"Meine Einträge gehen vom Anfang bis zum Schluss des Buches.",
+					"Ich plane auch eine Stelle, die ich selbst schreibe.",
+					"Über meine Frage kann man gut reden."
 				]
 			}
 		},
@@ -571,9 +571,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Der Grund für den Unterschied steht damit fest.",
-			"explanation": "Die Werte beschreiben Ausleihen. Personen und Ursachen erfordern zusätzliche Informationen."
+			"explanation": "18 weniger 12 sind sechs Ausleihen. Warum es so war und wie viele Kinder kamen, steht nicht in der Tabelle."
 		},
-		"takeaway": "Lies Tabellen nach Zeile, Spalte und Einheit; gleiche ihre Angaben mit den Kernaussagen des Fließtexts ab.",
+		"takeaway": "Lies in einer Tabelle Zeile, Spalte und Einheit. Vergleiche die Zahlen dann mit dem Text.",
 		"lehrplan": "D6 LB 2.3, 2.1",
 		"cases": [
 			{
@@ -583,7 +583,7 @@
 					"Am Dienstag wurden weniger Spiele ausgeliehen; die Ursache ist nicht sicher geklärt.",
 					"Die Unterbrechung ist nachweislich die einzige Ursache für den Rückgang."
 				],
-				"feedback": "Der Text nennt die Unterbrechung, stellt den ursächlichen Zusammenhang aber ausdrücklich nicht fest."
+				"feedback": "Der Text erzählt von der Unterbrechung. Ob sie der Grund war, lässt er offen, also lässt du es auch offen."
 			},
 			{
 				"prompt": "Welche Funktion hat der letzte Satz?",
@@ -592,26 +592,26 @@
 					"Er zählt die ausgeliehenen Spiele.",
 					"Er fordert zur pünktlichen Rückgabe auf."
 				],
-				"feedback": "Der Imperativ richtet einen Appell an die Lesenden."
+				"feedback": "„Gib dein Spiel pünktlich zurück!“ sagt dir, was du tun sollst. Das nennt man einen Appell."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Fasse den Informationsteil in zwei Sätzen zusammen und nenne den Unterschied der Ausleihzahlen.",
+				"prompt": "Fasse den Informationsteil in zwei Sätzen zusammen. Schreib dazu, wie groß der Unterschied zwischen den beiden Tagen ist.",
 				"model": "Montag wurden 18 und Dienstag 12 Spiele ausgegeben, also am Dienstag sechs weniger. Die Ausgabe war kurz unterbrochen; ob das den Unterschied erklärt, bleibt ungeklärt.",
 				"criteria": [
-					"Ich lese beide Zahlen richtig.",
-					"Ich berechne den Unterschied korrekt.",
-					"Ich unterscheide Beobachtung und vermutete Ursache."
+					"Beide Zahlen stimmen.",
+					"Der Unterschied ist richtig ausgerechnet.",
+					"Ich behaupte keinen Grund, der nicht sicher ist."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe aus den Angaben eine sachliche Mitteilung und einen getrennten Aufruf. Formuliere zusätzlich eine Recherchefrage, die die Tabelle nicht beantwortet.",
+				"prompt": "Schreib eine kurze Mitteilung mit den Zahlen und davon getrennt einen Aufruf. Überlege dir auch eine Frage, auf die die Tabelle keine Antwort gibt.",
 				"model": "Mitteilung: In der großen Pause wurden Montag 18, Dienstag 12 Spiele ausgeliehen. Aufruf: Gib dein Spiel bitte pünktlich zurück! Frage: Wie viele Ausleihen fanden während der Unterbrechung nicht statt? Dazu fehlen Angaben.",
 				"criteria": [
-					"Ich trenne Information und Appell.",
-					"Ich behalte die gesicherten Daten bei.",
-					"Meine Frage benennt eine wirkliche Datenlücke."
+					"Die Mitteilung informiert, der Aufruf fordert auf.",
+					"Alle Zahlen stimmen.",
+					"Meine Frage kann man mit der Tabelle wirklich nicht beantworten."
 				]
 			}
 		},
@@ -629,13 +629,13 @@
 			"Begründe eine Medienwahl für eine konkrete Aufgabe und unterscheide Informationsgehalt und Wirkung. Beispiel: Ein spannender Trailer macht neugierig auf einen Film, liefert aber nicht automatisch die Sachinformationen für ein Referat. Ein kurzes Interview mit einer benannten Fachperson kann besser passen, wenn es die gestellte Frage tatsächlich behandelt."
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "Übungsangebote zum Thema Schulhof:\nA: Sechsminütiges Hörinterview mit einer Gärtnerin; erklärt Schatten und Sitzplätze.\nB: 90-sekündiger Abenteuer-Trailer; Kinder verfolgen einen geheimnisvollen Ball.\nC: Zweiseitiger Bauplan mit Maßangaben, aber ohne Erklärung zur Wirkung von Schatten.\nAuftrag: Für die Klasse erläutern, warum Schattenplätze die Nutzung des Schulhofs verändern können.",
+		"material": "Übungsangebote zum Thema Schulhof:\nA: Sechsminütiges Hörinterview mit einer Gärtnerin; erklärt Schatten und Sitzplätze.\nB: 90-sekündiger Abenteuer-Trailer; Kinder verfolgen einen geheimnisvollen Ball.\nC: Zweiseitiger Bauplan mit Maßangaben, aber ohne Erklärung zur Wirkung von Schatten.\nFrage der Klasse: Was ändert sich auf dem Schulhof, wenn es dort Schatten gibt?",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ob alle in deiner Klasse dasselbe Gerät nutzen.",
-			"explanation": "Die Eignung ergibt sich zuerst aus dem Zusammenhang zwischen Inhalt und Informationsziel."
+			"explanation": "Zuerst zählt, ob du dort eine Antwort findest. Spannend darf es natürlich trotzdem sein."
 		},
-		"takeaway": "Vergleiche Zweck, Inhalt, Verständlichkeit, Länge und beabsichtigte Wirkung statt nur dein Lieblingsmedium.",
+		"takeaway": "Frag zuerst: Wozu brauche ich es? Dann vergleiche Inhalt, Länge und Verständlichkeit.",
 		"lehrplan": "D6 LB 2.4, 2.1",
 		"cases": [
 			{
@@ -645,7 +645,7 @@
 					"A, weil es die Wirkung von Schatten und Sitzplätzen behandelt.",
 					"B, weil ein spannender Trailer immer die beste Sachquelle ist."
 				],
-				"feedback": "Der Inhalt des Interviews passt zur Frage; Unterhaltung allein genügt für den Informationszweck nicht."
+				"feedback": "Im Interview geht es genau um Schatten und Sitzplätze. Der Trailer ist spannend, beantwortet die Frage aber nicht."
 			},
 			{
 				"prompt": "Wozu könnte C zusätzlich helfen?",
@@ -654,26 +654,26 @@
 					"Als Beweis für jede Aussage über die Nutzung des Hofs.",
 					"Zum räumlichen Planen, wenn die Erklärfrage zuvor geklärt wurde."
 				],
-				"feedback": "Maßangaben dienen einem anderen Teilziel als Erklärungen zur Nutzung."
+				"feedback": "Auf dem Plan stehen Maße. Damit findest du den Platz für die Bank, aber keine Erklärung."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Wähle ein Hauptangebot und begründe es mit Inhalt und Zweck. Nenne eine Grenze.",
+				"prompt": "Welches Angebot nimmst du für die Frage? Begründe es und sag auch, was dieses Angebot nicht kann.",
 				"model": "Ich wähle A, weil es die gefragten Wirkungen erklärt. Sechs Minuten passen zum Auftrag. Wie ein genauer Bau aussehen könnte, klärt das Interview allein nicht.",
 				"criteria": [
-					"Ich verbinde Inhalt und Aufgabe.",
-					"Ich verwende zwei Auswahlkriterien.",
-					"Ich benenne eine Grenze des Angebots."
+					"Mein Angebot passt zur Frage.",
+					"Ich nenne zwei Gründe.",
+					"Ich sage, was fehlt."
 				]
 			},
 			"2": {
-				"prompt": "Plane dieselben Angebote einmal für ein Sachreferat und einmal für einen Filmnachmittag. Erkläre, warum du anders auswählst und welche Angaben du vorab noch prüfen würdest.",
+				"prompt": "Wähle einmal für ein Referat und einmal für einen Filmnachmittag aus. Erkläre, warum du verschieden wählst und was du vorher noch prüfst.",
 				"model": "Für das Referat beginne ich mit A und nutze C nur für einen Lageplan. Für einen Filmnachmittag macht B auf die Handlung neugierig; vor der Auswahl prüfe ich noch Altersempfehlung und die Länge des ganzen Films.",
 				"criteria": [
-					"Ich unterscheide zwei Nutzungszwecke.",
-					"Meine Kriterien erklären die andere Wahl.",
-					"Ich benenne noch fehlende Informationen."
+					"Ich trenne die beiden Zwecke.",
+					"Man versteht, warum ich verschieden wähle.",
+					"Ich sage, welche Angaben noch fehlen."
 				]
 			}
 		}
@@ -694,9 +694,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Der Flyer widerlegt automatisch die Museumsseite.",
-			"explanation": "Vor einer Bewertung prüfst du, ob die Aussagen überhaupt denselben Gegenstand betreffen."
+			"explanation": "Eine Angabe gilt für den Workshop, die andere für die Ausstellung. Beide können stimmen."
 		},
-		"takeaway": "Eine Quelle passt, wenn sie die Frage beantwortet und ihre Zuständigkeit, Aktualität und Absicht erkennbar sind.",
+		"takeaway": "Eine gute Quelle beantwortet deine Frage. Prüfe: Wer schreibt? Wie aktuell ist es? Will jemand etwas verkaufen?",
 		"lehrplan": "D6 LB 2.3, 2.4",
 		"cases": [
 			{
@@ -706,32 +706,32 @@
 					"Für den Workshop muss die Gruppe angemeldet werden.",
 					"Auch der Workshop ist ohne Anmeldung zugänglich."
 				],
-				"feedback": "Die Bedingung bezieht sich ausdrücklich auf den Workshop; Ausstellung und Workshop sind verschieden."
+				"feedback": "In A steht „Workshop“ und „Anmeldung“ zusammen. Ohne Anmeldung geht nur die Ausstellung."
 			},
 			{
 				"prompt": "Welche Buchseite suchst du zuerst für dieselbe Frage?",
 				"answer": "Seite 15 über Workshops.",
 				"options": ["Seite 22 über die Anfahrt.", "Seite 15 über Workshops."],
-				"feedback": "Das Inhaltsverzeichnis führt zum inhaltlich passenden Abschnitt."
+				"feedback": "Deine Frage dreht sich um den Workshop. Das Inhaltsverzeichnis schickt dich dafür auf Seite 15."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Beantworte die Frage und notiere die genaue Fundstelle. Erkläre, warum B dafür nicht reicht.",
+				"prompt": "Beantworte die Frage und schreib auf, wo du die Antwort gefunden hast. Erkläre, warum B dafür nicht reicht.",
 				"model": "Der Workshop verlangt eine Anmeldung. Fundstelle: aktuelle Museumsinformation, Abschnitt Gruppen. Der Flyer spricht nur allgemein von der Ausstellung und wirbt für spontane Besuche.",
 				"criteria": [
 					"Ich beantworte genau die Frage.",
 					"Ich nenne Quelle und Abschnitt.",
-					"Ich vergleiche Inhalt und Absicht."
+					"Ich erkläre den Unterschied zwischen A und B."
 				]
 			},
 			"2": {
-				"prompt": "Plane eine Suche für einen echten Ausflug mit Suchbegriffen, Buchkapitel und einer Prüfung widersprüchlicher Angaben. Trage hier keine ungeprüften Öffnungszeiten ein.",
+				"prompt": "Plane eine Suche für einen echten Ausflug: Suchwörter, ein Kapitel im Buch und was du tust, wenn zwei Quellen sich widersprechen. Öffnungszeiten trägst du erst ein, wenn du sie geprüft hast.",
 				"model": "Suchbegriffe: Museumsname, Gruppen, Workshop, Anmeldung. Im Buch suche ich das Workshopkapitel. Bei Widerspruch prüfe ich Datum, Zuständigkeit und ob beide Quellen dieselbe Besuchsform meinen; nötigenfalls frage ich beim Museum nach.",
 				"criteria": [
-					"Meine Suche ist gezielt.",
-					"Ich berücksichtige digitale und gedruckte Orientierung.",
-					"Ich plane eine begründete Prüfung statt einer geratenen Antwort."
+					"Meine Suchwörter sind genau.",
+					"Ich suche im Netz und in einem Buch.",
+					"Ich prüfe nach und rate nicht."
 				]
 			}
 		},
@@ -755,7 +755,7 @@
 			"wrong": "Eine Nahaufnahme des Gesichts.",
 			"explanation": "Die Detailaufnahme zeigt nur die Hand. Dadurch siehst du auch kleine Bewegungen der Finger."
 		},
-		"takeaway": "Nenne das filmische Mittel und erkläre seine Wirkung an einer konkreten Stelle.",
+		"takeaway": "Nenne das Mittel, zum Beispiel Detail oder Totale, und erkläre an einer Stelle, wie es wirkt.",
 		"lehrplan": "D6 LB 2.4, 2.2",
 		"cases": [
 			{
@@ -809,16 +809,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "15 Minuten.",
-			"explanation": "Parallele Tätigkeiten verlängern die vergangene Spielphase nicht."
+			"explanation": "Die Lieder laufen, während gespielt wird. Die Uhr läuft dabei nur einmal, also 30 Minuten."
 		},
-		"takeaway": "Unterscheide vergangene Zeit, parallele Nutzung und beobachtete Folgen; prüfe deine Regel nach einer Erprobung.",
+		"takeaway": "Was gleichzeitig läuft, zählst du nur einmal. Probiere eine Regel aus und schau danach, ob sie wirklich hilft.",
 		"lehrplan": "D6 LB 2.4",
 		"cases": [
 			{
 				"prompt": "Wie viel Zeit verging während der Spielphase am Mittwoch?",
 				"answer": "30 Minuten.",
 				"options": ["30 Minuten.", "45 Minuten."],
-				"feedback": "Die Musik lief teilweise gleichzeitig und wird für die vergangene Gesamtzeit nicht zusätzlich addiert."
+				"feedback": "Die Musik kam nicht danach, sondern dazu. Darum zählst du die 15 Minuten nicht noch einmal."
 			},
 			{
 				"prompt": "Warum greift der Regelvorschlag zu kurz?",
@@ -827,26 +827,26 @@
 					"Ein Musikwechsel beweist automatisch, dass die Hausaufgaben früher fertig sind.",
 					"Er ändert die aufgeschobenen Hausaufgaben nicht."
 				],
-				"feedback": "Das beobachtete Problem betrifft die Reihenfolge; die vorgeschlagene Änderung muss daran ansetzen."
+				"feedback": "Das Problem sind die Hausaufgaben, die liegen bleiben. Andere Musik ändert daran nichts."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Werte das Protokoll mit Zeit, Folge und einer passenden Änderung aus.",
+				"prompt": "Werte das Protokoll aus: Wie viel Zeit verging? Was war die Folge? Was würdest du ändern?",
 				"model": "Mittwoch vergingen 30 Minuten, nicht 45. Sam begann die Hausaufgaben spät und geriet unter Druck. Ich würde zuerst eine feste Arbeitsphase und danach eine begrenzte Medienpause erproben.",
 				"criteria": [
-					"Ich rechne parallele Nutzung nicht doppelt.",
-					"Ich nenne eine beobachtete Folge.",
-					"Meine Änderung bearbeitet das Problem."
+					"Die Musik zähle ich nicht doppelt.",
+					"Ich nenne eine Folge, die im Protokoll steht.",
+					"Meine Änderung passt zum Problem."
 				]
 			},
 			"2": {
-				"prompt": "Plane eine zweitägige Erprobung einer eigenen Medienregel mit Prüffragen. Unterscheide erwartete und tatsächlich beobachtete Wirkung.",
+				"prompt": "Erfinde eine eigene Medienregel und plane, wie du sie zwei Tage lang testest. Was erwartest du, und was schreibst du an beiden Tagen auf?",
 				"model": "Erwartung: Wenn ich vor dem Spielen eine Aufgabe abschließe, bleibt der Abend ruhiger. An zwei Tagen notiere ich Beginn, Dauer und Gefühl danach. Erst anschließend prüfe ich, ob die Aufgabe fertig war und ob ich mich weniger gehetzt fühlte.",
 				"criteria": [
-					"Meine Regel ist überprüfbar.",
-					"Ich trenne Erwartung und Beobachtung.",
-					"Ich plane eine Auswertung nach der Erprobung."
+					"Man kann prüfen, ob ich die Regel einhalte.",
+					"Ich trenne, was ich erwarte, von dem, was wirklich passiert.",
+					"Am Ende schaue ich mir meine Notizen an."
 				]
 			}
 		},
@@ -868,9 +868,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ein Ausrufezeichen beweist stets eine Beleidigung.",
-			"explanation": "Ohne nonverbale Hinweise muss die Bedeutung gegebenenfalls durch Nachfragen geklärt werden."
+			"explanation": "Im Chat hörst du keine Stimme und siehst kein Gesicht. Darum kann derselbe Satz Lob oder Spott sein."
 		},
-		"takeaway": "Klär Mehrdeutiges, begrenze die Weitergabe persönlicher Inhalte und schildere Angriffe sachlich einer vertrauten Person.",
+		"takeaway": "Frag nach, wenn etwas unklar ist. Schick nichts Persönliches weiter. Hol dir Hilfe, wenn jemand angegriffen wird.",
 		"lehrplan": "D6 LB 2.4, 4.1, 1.3",
 		"cases": [
 			{
@@ -880,7 +880,7 @@
 					"Nachfragen, worauf sich die Aussage bezieht und wie sie gemeint ist.",
 					"Ohne Nachfrage sicher behaupten, Alex wolle Jo beleidigen."
 				],
-				"feedback": "Schrift ohne Tonfall kann mehrdeutig sein; eine Klärungsfrage vermeidet eine unbelegte Unterstellung."
+				"feedback": "Aus dem Satz allein kannst du nicht wissen, wie Alex es meint. Fragen ist besser als beschuldigen."
 			},
 			{
 				"prompt": "Welche Reaktion schützt Jo bei den folgenden Angriffen?",
@@ -889,26 +889,26 @@
 					"Den Screenshot zur Unterhaltung an noch mehr Personen schicken.",
 					"Nicht weiterverbreiten und eine vertraute erwachsene Person um Hilfe bitten."
 				],
-				"feedback": "Die Weitergabe vergrößert den Angriff; Unterstützung darf sich auf eine sachliche Schilderung beschränken."
+				"feedback": "Jedes Weiterschicken macht den Angriff größer. Einer erwachsenen Person erzählst du ruhig, was passiert ist."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe eine Klärungsfrage an Alex und einen Satz, der die Screenshot-Weitergabe stoppt.",
+				"prompt": "Schreib Alex eine Frage, mit der du klärst, was gemeint war. Schreib dann einen Satz, der das Weiterschicken stoppt.",
 				"model": "Alex, meinst du die Lösung oder die Präsentation, und war das als Lob gemeint? Bitte schickt den Screenshot mit Jos Namen nicht weiter; Jo möchte das nicht.",
 				"criteria": [
-					"Meine Frage lässt die Absicht offen.",
-					"Ich benenne die betroffene Weitergabe.",
-					"Ich unterstütze Jo respektvoll."
+					"Meine Frage beschuldigt Alex nicht.",
+					"Ich sage, was nicht weitergeschickt werden soll.",
+					"Ich helfe Jo, ohne jemanden zu beleidigen."
 				]
 			},
 			"2": {
-				"prompt": "Verfasse eine sachliche E-Mail an eine vertraute Lehrkraft. Nutze erfundene Namen, beschreibe den Verlauf und bitte um ein Gespräch, ohne private Chattexte zu verbreiten.",
+				"prompt": "Schreib eine sachliche E-Mail an eine Lehrkraft, der du vertraust. Nimm erfundene Namen, erzähl, was der Reihe nach passiert ist, und bitte um ein Gespräch. Private Nachrichten schreibst du nicht ab.",
 				"model": "Guten Tag Frau Kaya,\nnach unserer Präsentation wurde eine Nachricht zunächst unterschiedlich verstanden. Danach folgten abwertende Nachrichten gegen ein Kind, obwohl es widersprochen hatte. Können wir mit Ihnen besprechen, wie wir die Angriffe stoppen?\nViele Grüße\nAlex",
 				"criteria": [
-					"Ich unterscheide Missverständnis und spätere Angriffe.",
-					"Ich bitte konkret um Unterstützung.",
-					"Form und Sprache passen zur Empfängerin."
+					"Ich trenne das Missverständnis von den Angriffen danach.",
+					"Ich bitte klar um Hilfe.",
+					"Anrede, Ton und Gruß passen zu einer Lehrkraft."
 				]
 			}
 		},
@@ -929,16 +929,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Jeder Text mit einer Ich-Figur.",
-			"explanation": "Die Kombination aus Ortsbindung und übernatürlicher Überlieferung ist ein typisches Merkmal."
+			"explanation": "In einer Sage passiert etwas Übernatürliches, und zwar an einem Ort, den man nennen kann."
 		},
-		"takeaway": "Begründe die Textsorte mit Ort, Handlung und Gestaltungsabsicht; ein wahrer Ort beweist keine Sage.",
+		"takeaway": "Eine Sage spielt an einem bestimmten Ort und erzählt dazu etwas Übernatürliches. Beides zusammen macht sie aus.",
 		"lehrplan": "D6 LB 2.2, 2.4",
 		"cases": [
 			{
 				"prompt": "Welcher Text erklärt einen auffälligen Ort mit einer fantastischen Handlung?",
 				"options": ["Text A.", "Text B."],
 				"answer": "Text A.",
-				"feedback": "Der Riese soll die Form des Felsens erklären."
+				"feedback": "Der Riese soll den Felsen geformt haben. Text B erzählt nichts Übernatürliches."
 			},
 			{
 				"prompt": "Was darfst du aus A über den Felsen folgern?",
@@ -947,26 +947,26 @@
 					"Der Text erzählt eine fantastische Erklärung, beweist sie aber nicht."
 				],
 				"answer": "Der Text erzählt eine fantastische Erklärung, beweist sie aber nicht.",
-				"feedback": "Eine Sage ist keine naturwissenschaftliche Erklärung."
+				"feedback": "Eine Sage erzählt, was sich die Leute früher ausgemalt haben. Ein Beweis ist das nicht."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Vergleiche A und B mit zwei Merkmalen und ihrer möglichen Absicht.",
+				"prompt": "Vergleiche Text A und Text B. Nenne zwei Merkmale und sag, was jeder Text wohl erreichen will.",
 				"model": "Beide nennen den Steinsee. A erzählt eine übernatürliche Überlieferung und erklärt fantasievoll den Felsen. B erzählt ein mögliches Alltagserlebnis ohne Wunder.",
 				"criteria": [
-					"Ich benutze beide Texte.",
-					"Ich nenne mehr als ein Merkmal.",
-					"Ich trenne Erzählung und Beweis."
+					"Ich schreibe über beide Texte.",
+					"Ich nenne mindestens zwei Merkmale.",
+					"Ich weiß: Eine Sage ist kein Beweis."
 				]
 			},
 			"2": {
-				"prompt": "Erfinde zu einem auffälligen Baum eine kurze Ortssage. Kennzeichne deine Erfindung und erkläre danach die Merkmale.",
+				"prompt": "Erfinde eine kurze Sage zu einem auffälligen Baum. Schreib dazu, dass sie erfunden ist, und erkläre, woran man die Sage erkennt.",
 				"model": "Erfundene Sage: Am Dorfrand steht die krumme Eiche. Man erzählte, ein Windgeist habe sie bei einem Tanz gebogen. Der bestimmte Ort und die übernatürliche Erklärung machen die Form zur Ortssage.",
 				"criteria": [
-					"Meine Fassung ist als erfunden gekennzeichnet.",
-					"Ort und Besonderheit gehören zusammen.",
-					"Ich erkläre die Textsortenmerkmale."
+					"Man sieht, dass ich sie erfunden habe.",
+					"Der Ort und das Besondere am Baum gehören zusammen.",
+					"Ich erkläre die Merkmale einer Sage."
 				]
 			}
 		},
@@ -987,9 +987,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Mina hasst jede Unterhaltung.",
-			"explanation": "Ruf und Handgriff stützen Nähe; die anderen Motive werden im Ausschnitt nicht belegt."
+			"explanation": "Mina ruft und greift nach der Hand. Beides zeigt, dass sie bei Jo sein will. Vom Stehlen steht da nichts."
 		},
-		"takeaway": "Verbinde eine Deutung mit einer passenden Textstelle und prüfe, was der Text offenlässt.",
+		"takeaway": "Zu jeder Deutung gehört eine Stelle im Text. Was der Text nicht sagt, bleibt offen.",
 		"lehrplan": "D6 LB 2.2",
 		"cases": [
 			{
@@ -999,7 +999,7 @@
 					"Ein ausdrücklich heller Festsaal."
 				],
 				"answer": "Der enge und dunkle Flur.",
-				"feedback": "Enge und Dunkelheit können Minas Nähebedürfnis plausibel machen."
+				"feedback": "Eng und dunkel: Da fühlen sich viele unwohl. In einem hellen Saal wäre das anders."
 			},
 			{
 				"prompt": "Welche Aussage geht über den Ausschnitt hinaus?",
@@ -1008,26 +1008,26 @@
 					"Mina hat vor jedem Raum Angst."
 				],
 				"answer": "Mina hat vor jedem Raum Angst.",
-				"feedback": "Eine einzelne Szene erlaubt keine sichere Aussage über jedes Verhalten der Figur."
+				"feedback": "Der Text zeigt nur einen einzigen Flur. Über alle anderen Räume weißt du nichts."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Deute Minas Verhalten mit einem Beleg und nenne eine Wirkung des Raums.",
+				"prompt": "Wie geht es Mina? Begründe es mit einer Stelle und sag, was der dunkle Flur dazu beiträgt.",
 				"model": "Mina scheint nicht allein gehen zu wollen, denn sie ruft Jo zurück und greift nach seiner Hand. Der dunkle, enge Flur könnte ihre Unsicherheit verstärken.",
 				"criteria": [
-					"Ich formuliere vorsichtig.",
+					"Ich schreibe vorsichtig, zum Beispiel mit „vielleicht“.",
 					"Ich nenne eine passende Stelle.",
-					"Ich beziehe den Raum ein."
+					"Der Flur kommt in meiner Antwort vor."
 				]
 			},
 			"2": {
-				"prompt": "Entwirf eine andere Raumfassung mit derselben Handlung. Erkläre, wie sich die Deutung verändern könnte, und plane eine Frage fürs Lesegespräch.",
+				"prompt": "Verändere den Raum, aber nicht, was Mina tut. Wie wirkt die Szene jetzt? Überlege dir dazu eine Frage für ein Gespräch über den Text.",
 				"model": "Der Flur ist hell und voller lachender Kinder. Mina greift nach Jos Hand. Das könnte nun eher freundschaftlich als ängstlich wirken. Ich frage: Welche Textstelle stützt für euch welche Deutung?",
 				"criteria": [
-					"Ich ändere den Raum gezielt.",
-					"Ich beschreibe eine mögliche Wirkung.",
-					"Meine Frage lädt zu begründeten Deutungen ein."
+					"Der Raum ist deutlich anders.",
+					"Ich beschreibe, wie die Szene jetzt wirken kann.",
+					"Auf meine Frage gibt es mehr als eine gute Antwort."
 				]
 			}
 		},
@@ -1048,16 +1048,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Eine Anrede an die Lesenden.",
-			"explanation": "Das Ich berichtet die eigene Wahrnehmung und kennzeichnet seine Wissensgrenze."
+			"explanation": "„Ich“ erzählt nur, was es selbst erlebt. „Wusste ich nicht“ zeigt, dass es nicht alles weiß."
 		},
-		"takeaway": "Trenne die erzählende Stimme von der Autorperson und beachte die Wissensgrenze der Perspektive.",
+		"takeaway": "Wer „ich“ sagt, ist eine erfundene Figur. Sie erzählt nur, was sie selbst sieht, hört und denkt.",
 		"lehrplan": "D6 LB 2.2, 3.2, 1.4",
 		"cases": [
 			{
 				"prompt": "Welche Aussage ist im Material unmittelbar beobachtet?",
 				"options": ["Jo lächelt.", "Jo hat seit einer Stunde Angst."],
 				"answer": "Jo lächelt.",
-				"feedback": "Das Lächeln wird genannt, eine Stunde Angst nicht."
+				"feedback": "Das Lächeln kann das Ich sehen. Von einer Stunde Angst steht nichts im Text."
 			},
 			{
 				"prompt": "Was darf Jo in einer eigenen Ich-Fassung sicher erzählen?",
@@ -1066,26 +1066,26 @@
 					"Seine eigenen Gedanken beim Warten."
 				],
 				"answer": "Seine eigenen Gedanken beim Warten.",
-				"feedback": "Ein Perspektivenwechsel eröffnet das Wissen der neuen Figur, aber kein unbegrenztes Wissen."
+				"feedback": "Jetzt ist Jo das Ich und kennt die eigenen Gedanken. In andere Köpfe schaut auch Jo nicht hinein."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Markiere eine Beobachtung und eine Wissenslücke aus dem Text. Formuliere beides mit eigenen Worten.",
+				"prompt": "Was sieht oder hört das Ich? Und was weiß es nicht? Schreib beides mit eigenen Worten auf.",
 				"model": "Das Ich sieht Jo lächeln und hört „Endlich“. Es weiß nicht, ob Jo nach ihm gesucht hat oder nur auf die Pause wartet.",
 				"criteria": [
-					"Ich unterscheide Wahrnehmung und Deutung.",
-					"Ich nenne die Wissenslücke.",
-					"Ich bleibe beim Ausschnitt."
+					"Ich trenne Gesehenes von Vermutetem.",
+					"Ich nenne, was das Ich nicht weiß.",
+					"Ich erfinde nichts dazu."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe die Szene aus Jos Ich-Perspektive neu. Erfinde ein Motiv und erkläre danach, was du ergänzt hast.",
+				"prompt": "Jetzt erzählt Jo: Schreib die Szene neu mit „ich“. Erfinde einen Grund für Jos Verhalten und erkläre danach, was du ergänzt hast.",
 				"model": "Ich wartete auf die Pause und dachte an mein Pausenbrot. Da ging die Tür auf. „Endlich!“, sagte ich und lächelte. Ergänzt ist Jos Gedanke ans Essen; die ursprüngliche Ich-Figur konnte ihn nicht kennen.",
 				"criteria": [
-					"Ich halte Jos Perspektive durch.",
-					"Ich erhalte die sichtbare Handlung.",
-					"Ich kennzeichne meine Ergänzung."
+					"Jo erzählt von Anfang bis Ende.",
+					"Was man sehen konnte, bleibt gleich.",
+					"Ich sage, was von mir dazukommt."
 				]
 			}
 		},
@@ -1107,9 +1107,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Alle Ideen ohne Auswahl in beliebiger Reihenfolge.",
-			"explanation": "Einladungen brauchen Orientierung für die Teilnahme; ein Schreibplan wählt nach diesem Zweck aus."
+			"explanation": "Wer kommen soll, muss wissen, wann und wo. Das Ende der Geschichte verdirbt nur die Spannung."
 		},
-		"takeaway": "Ein Schreibplan wählt aus der Ideensammlung die Angaben aus, die Textziel und Lesende brauchen, und ordnet sie in Abschnitte.",
+		"takeaway": "Such dir aus deinen Ideen die passenden aus und bring sie in eine Reihenfolge. Erst dann schreibst du.",
 		"lehrplan": "D6 LB 3.1, 3.2, 2.1",
 		"cases": [
 			{
@@ -1119,7 +1119,7 @@
 					"Treffpunkt bei trockenem Wetter und bei Regen.",
 					"Die überraschende Auflösung der vorgelesenen Geschichte."
 				],
-				"feedback": "Der Ausweichort hilft bei der Teilnahme; die Auflösung würde den Zweck der Einladung nicht unterstützen."
+				"feedback": "Ohne Treffpunkt steht jemand vielleicht im Regen. Die Auflösung heben sich die Vorleser für den Tag auf."
 			},
 			{
 				"prompt": "Welche Ordnung passt zur Einladung?",
@@ -1128,26 +1128,26 @@
 					"Erst jede zufällige Idee, danach vielleicht den Termin nennen.",
 					"Anlass und Einladung – Termin und Ort – Ablauf und freiwillige Mitwirkung."
 				],
-				"feedback": "Die Ordnung führt von Anlass und Orientierung zu den Einzelheiten."
+				"feedback": "Erst weiß man, worum es geht, dann wann und wo. Einzelheiten kommen danach."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Erstelle aus der Mindmap einen Plan mit drei Abschnitten. Nenne zwei Ideen, die du für die Einladung nicht brauchst.",
+				"prompt": "Mach aus der Mindmap einen Plan mit drei Abschnitten. Nenne auch zwei Ideen, die nicht in die Einladung gehören.",
 				"model": "Anlass: Lesefest für Klasse 5. Orientierung: Freitag, große Pause, Innenhof oder bei Regen Aula. Ablauf: zwei Lesungen, Buchspende freiwillig. Vorhangfarbe und Geschichtenende lasse ich weg.",
 				"criteria": [
-					"Ich wähle passend zur Zielgruppe aus.",
-					"Meine Abschnitte haben verschiedene Aufgaben.",
-					"Ich begründe eine Auslassung."
+					"Meine Auswahl hilft den Gästen.",
+					"Jeder Abschnitt hat eine eigene Aufgabe.",
+					"Ich erkläre, warum ich etwas weglasse."
 				]
 			},
 			"2": {
-				"prompt": "Plane zum selben Fest eine Einladung und einen späteren Bericht. Vergleiche je zwei nötige Angaben und kennzeichne Informationen, die du erst nach dem Fest ermitteln kannst.",
+				"prompt": "Plane zu demselben Fest eine Einladung und einen Bericht für danach. Nenne für beide je zwei wichtige Angaben. Was kannst du erst nach dem Fest wissen?",
 				"model": "Die Einladung nennt den künftigen Termin und den Regenort. Der Bericht nennt den tatsächlichen Ort und Ablauf. Wie viele Kinder teilnahmen und welche Rückmeldung sie gaben, muss ich nach dem Fest ermitteln.",
 				"criteria": [
-					"Ich unterscheide beide Schreibziele.",
-					"Meine Pläne ordnen passende Angaben.",
-					"Ich erfinde keine späteren Ergebnisse."
+					"Ich trenne Einladung und Bericht.",
+					"Die Angaben passen zu ihrem Text.",
+					"Ich erfinde keine Ergebnisse."
 				]
 			}
 		},
@@ -1169,9 +1169,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Die Geschichte hat einen Anfang und ein Ende.",
-			"explanation": "Geräusch, Licht und treffende Verben machen die Situation erfahrbar."
+			"explanation": "Man hört das Schaben und sieht das Licht. „Unglaublich spannend“ behauptet nur, dass es spannend ist."
 		},
-		"takeaway": "Atmosphäre entsteht durch ausgewählte Wahrnehmungen und Handlungen; steigere sie bis zum Erzählkern und löse den Zusammenhang nachvollziehbar auf.",
+		"takeaway": "Lass hören, sehen und fühlen, was passiert. An der spannendsten Stelle erzählst du langsam.",
 		"lehrplan": "D6 LB 3.2, 1.2",
 		"cases": [
 			{
@@ -1181,7 +1181,7 @@
 					"Ein dünner Lichtstreifen flackerte; hinter der Tür schabte es.",
 					"Es war sehr, sehr, sehr spannend."
 				],
-				"feedback": "Treffende Verben und konkrete Sinneseindrücke bauen die Atmosphäre aus."
+				"feedback": "„Flackerte“ und „schabte“ lassen dich hören und sehen. Dreimal „sehr“ zeigt gar nichts."
 			},
 			{
 				"prompt": "Welche Verzögerung passt vor die Auflösung?",
@@ -1190,26 +1190,26 @@
 					"Ein neuer Erzähler erklärt sofort alles, bevor Lea etwas bemerkt.",
 					"Lea hielt den Atem an und legte die Hand an den kühlen Griff."
 				],
-				"feedback": "Die verlangsamte einzelne Handlung hält Leas Wahrnehmung im Mittelpunkt."
+				"feedback": "Eine einzige kleine Handlung wird ganz langsam erzählt. So wartet man mit Lea, was gleich passiert."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Ersetze den nüchternen Anfang durch drei Sätze mit zwei treffenden Verben, einem Sinneseindruck und einem Gedanken.",
+				"prompt": "Mach den langweiligen Anfang spannend. Schreib drei Sätze mit zwei genauen Verben, einem Sinneseindruck und einem Gedanken von Lea.",
 				"model": "Lea schob die Notenblätter zusammen. Unter der Schranktür flackerte ein dünner Streifen Licht, dazu schabte es leise. War dort jemand eingeschlossen?",
 				"criteria": [
-					"Ich gestalte eine konkrete Wahrnehmung.",
-					"Meine Verben sind genauer als machen oder sein.",
-					"Der Gedanke passt zu Leas Wissen."
+					"Man kann etwas hören, sehen oder fühlen.",
+					"Meine Verben sind genauer als „machen“ oder „sein“.",
+					"Leas Gedanke passt zu dem, was sie weiß."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe die Szene mit Ausgangslage, verlangsamtem entscheidenden Moment und nachvollziehbarer Auflösung. Erkläre danach zwei Mittel deiner Atmosphäre.",
+				"prompt": "Schreib die ganze Szene: Anfang, eine langsam erzählte spannende Stelle und eine Auflösung. Erkläre danach zwei Tricks, die du benutzt hast.",
 				"model": "Im stillen Musikraum stapelte Lea die Hefte. Da flackerte Licht unter dem Schrank. Sie lauschte, legte zögernd die Hand an den kühlen Griff und zog. Ein kleiner Zug stieß surrend gegen die Rückwand. Lea lachte und schaltete ihn aus. Kühlen und surrend verbinden Tastsinn und Gehör mit den einzelnen Handlungen.",
 				"criteria": [
-					"Ich halte den Erzählkern zusammen.",
-					"Ich setze mehrere erzählerische Mittel gezielt ein.",
-					"Meine Erklärung zeigt ihre Wirkung am Text."
+					"Alles dreht sich um ein Ereignis.",
+					"Ich habe mehrere Erzähltricks benutzt.",
+					"Ich zeige an meinem Text, wie sie wirken."
 				]
 			}
 		}
@@ -1230,9 +1230,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ich kannte sofort die unausgesprochenen Gedanken aller.",
-			"explanation": "Die Formulierung trennt wahrgenommenes Geräusch und vermutete Erklärung."
+			"explanation": "Das Klirren hat das Ich gehört. Den Schlüssel kann es nur vermuten, denn die Tür ist zu."
 		},
-		"takeaway": "Eine Fortsetzung erhält Perspektive und Zeitform und löst wichtige Hinweise auf, ohne der Figur unbemerkt fremdes Wissen zu geben.",
+		"takeaway": "Bleib bei der Figur und bei der Zeitform. Greif die Spuren vom Anfang auf und löse sie am Ende.",
 		"lehrplan": "D6 LB 3.2, 2.2, 1.4",
 		"cases": [
 			{
@@ -1242,7 +1242,7 @@
 					"Vielleicht lag ein Schlüssel hinter der Tür; ich konnte es nicht sehen.",
 					"Ich wusste sofort sicher, was alle im Raum dachten."
 				],
-				"feedback": "Eine Vermutung passt zur begrenzten Wahrnehmung des Ichs."
+				"feedback": "„Vielleicht“ passt: Das Ich hört etwas, sieht aber nichts. In fremde Köpfe schauen kann es nicht."
 			},
 			{
 				"prompt": "Welche Auflösung greift beide sichtbaren Hinweise auf?",
@@ -1251,26 +1251,26 @@
 					"Ohne Zusammenhang erscheint ein neuer Ort mit ganz anderen Figuren.",
 					"Ein Schlüsselbund am roten Band fällt beim Öffnen auf den Boden."
 				],
-				"feedback": "Schlüsselklirren und roter Faden erhalten gemeinsam eine nachvollziehbare Funktion."
+				"feedback": "Das Klirren kam vom Schlüsselbund und der Faden vom roten Band. So haben beide Spuren einen Sinn."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe drei Sätze weiter. Behalte Ich und Präteritum bei und kennzeichne eine Vermutung.",
+				"prompt": "Schreib drei Sätze weiter. Bleib beim Ich und im Präteritum. Ein Satz soll eine Vermutung sein.",
 				"model": "Vielleicht war der Faden ein Band an einem Schlüssel. Ich fragte, ob ich helfen könne. Hinter der Tür wurde es still, dann hörte ich Schritte.",
 				"criteria": [
-					"Meine Perspektive bleibt beim Ich.",
-					"Meine Zeitform schließt an.",
-					"Ich unterscheide Vermutung und Wahrnehmung."
+					"Das Ich erzählt weiter.",
+					"Alle Verben stehen im Präteritum.",
+					"Man merkt, was nur vermutet ist."
 				]
 			},
 			"2": {
-				"prompt": "Entwickle einen Ausgang, der Stimme, Klirren und Band aufgreift. Schreibe anschließend denselben Moment aus Sicht einer Figur im Raum und benenne den Wissensunterschied.",
+				"prompt": "Erfinde einen Schluss, in dem Stimme, Klirren und roter Faden vorkommen. Erzähl den Moment dann noch einmal von drinnen. Was weiß die Figur dort, das das Ich nicht weiß?",
 				"model": "Als die Tür aufging, fiel ein Schlüsselbund am roten Band zu Boden. Dahinter probte die Theatergruppe eine Überraschung. Aus der Sicht einer Person drinnen kann ich das Probenziel schon nennen; das ursprüngliche Ich erfährt es erst beim Öffnen.",
 				"criteria": [
-					"Meine Fortsetzung greift mehrere Hinweise auf.",
-					"Der Perspektivenwechsel bleibt schlüssig.",
-					"Ich erkläre eine konkrete Wissensgrenze."
+					"Mein Schluss nimmt mehrere Spuren auf.",
+					"Beide Fassungen passen zusammen.",
+					"Ich nenne den Unterschied im Wissen."
 				]
 			}
 		}
@@ -1291,9 +1291,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Die Katze will alle Menschen erschrecken.",
-			"explanation": "Die Haltung ist sichtbar; über innere Absichten sagt sie allein nichts Sicheres aus."
+			"explanation": "Dass die Katze sich duckt, kannst du sehen. Was sie will, kann sie dir nicht sagen."
 		},
-		"takeaway": "Eine sachliche Beschreibung ordnet überprüfbare Merkmale und kennzeichnet Ungewisses, statt Stimmung oder Absichten als Tatsache auszugeben.",
+		"takeaway": "Beschreib der Reihe nach, was man sehen kann. Vermutungen und Meinungen lässt du weg.",
 		"lehrplan": "D6 LB 3.2, 4.2",
 		"cases": [
 			{
@@ -1303,7 +1303,7 @@
 					"Die weißen Vorderpfoten und die Kerbe am linken Ohr.",
 					"Sie ist bestimmt die schönste Katze der Gegend."
 				],
-				"feedback": "Ein Fellmerkmal und eine auffällige Ohrform lassen sich konkret vergleichen."
+				"feedback": "Weiße Pfoten und eine Kerbe im Ohr kann jeder nachprüfen. „Die schönste“ hilft beim Suchen nicht."
 			},
 			{
 				"prompt": "Was solltest du am Entwurf ändern?",
@@ -1312,26 +1312,26 @@
 					"Die Vermutung als sicheren Charakterzug ausschmücken.",
 					"Die Angriffsabsicht durch die beobachtete geduckte Haltung ersetzen."
 				],
-				"feedback": "Aus einer Haltung folgt keine sicher bekannte Absicht."
+				"feedback": "Du siehst nur, dass sie sich duckt. Vielleicht spielt sie, vielleicht hat sie Angst."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Überarbeite den Entwurf in drei sachliche Sätze mit geordneter Beschreibung.",
+				"prompt": "Schreib den Entwurf neu: drei sachliche Sätze in einer guten Reihenfolge.",
 				"model": "Die mittelgroße Katze hat graues Fell und weiße Vorderpfoten. Ihr Schwanz ist dunkel; am linken Ohr fehlt ein kleines dreieckiges Stück. Sie duckt sich hinter einen Eimer.",
 				"criteria": [
-					"Ich ordne sichtbare Merkmale.",
-					"Ich entferne unbelegte Wertungen.",
-					"Meine Beschreibung steht im Präsens."
+					"Ich beschreibe geordnet, was man sieht.",
+					"Vermutungen und Meinungen sind gestrichen.",
+					"Alle Verben stehen im Präsens."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe eine knappe Fundbeschreibung für eine erwachsene Ansprechperson. Vergleiche danach die Angabe „rechte Ohrkerbe“ eines zweiten Beobachters mit deinen Notizen und formuliere eine Rückfrage.",
+				"prompt": "Schreib eine kurze Beschreibung für das Tierheim. Eine zweite Person hat „Kerbe am rechten Ohr“ notiert. Vergleiche das mit deinen Notizen und stell ihr eine Frage.",
 				"model": "Ich beschreibe Größe, Fell, Vorderpfoten, Schwanz und die Kerbe am linken Ohr. Die zweite Notiz nennt rechts. Rückfrage: Meinst du die rechte Seite aus deiner Sicht oder das rechte Ohr der Katze? Bis zur Klärung behaupte ich keine sichere Übereinstimmung.",
 				"criteria": [
-					"Meine Auswahl dient dem Wiedererkennen.",
-					"Ich erkenne widersprüchliche Angaben.",
-					"Meine Nachfrage klärt die Perspektive."
+					"Mit meinen Angaben erkennt man die Katze wieder.",
+					"Ich merke, dass zwei Angaben nicht zusammenpassen.",
+					"Meine Frage klärt, von wem aus rechts gemeint ist."
 				]
 			}
 		},
@@ -1353,9 +1353,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Wir wiederholen nur den Termin ohne Bezug zu Ihrer Frage.",
-			"explanation": "Die Antwort verbindet die geäußerte Sorge mit einem begründeten Lösungsvorschlag."
+			"explanation": "Der Satz nimmt die Sorge ernst und schlägt gleich etwas vor. So fühlt man sich verstanden."
 		},
-		"takeaway": "Gehe auf die erhaltene Nachricht ein, begründe dein Anliegen und nutze Betreff, Anrede und Gruß passend zur Beziehung.",
+		"takeaway": "Antworte auf das, was der andere geschrieben hat. Begründe deinen Vorschlag und wähle Anrede und Gruß passend.",
 		"lehrplan": "D6 LB 3.2, 4.3, 4.1",
 		"cases": [
 			{
@@ -1365,32 +1365,32 @@
 					"Damit wir andere nicht stören, teilen wir die Klasse in zwei Gruppen.",
 					"Unser Plan ist gut, weil wir ihn gut finden."
 				],
-				"feedback": "Der begründete Vorschlag reagiert auf das konkrete Anliegen der Empfängerin."
+				"feedback": "Frau Kaya sorgt sich um die anderen Kinder. Die zwei Gruppen sind die Antwort darauf."
 			},
 			{
 				"prompt": "Welche Form passt zum Schluss der E-Mail?",
 				"answer": "Viele Grüße\nKlasse 6a",
 				"options": ["Viele Grüße,\nKlasse 6a", "Viele Grüße\nKlasse 6a"],
-				"feedback": "Die Grußformel steht ohne Komma; der Name folgt in einer neuen Zeile."
+				"feedback": "Nach „Viele Grüße“ steht kein Komma. Der Name kommt in die nächste Zeile."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe Betreff, Anrede und einen begründeten Vorschlag als Antwort auf die Nachricht.",
+				"prompt": "Antworte Frau Kaya mit Betreff, Anrede und einem Vorschlag. Begründe den Vorschlag.",
 				"model": "Betreff: Ablauf der Pausenlesung\nSehr geehrte Frau Kaya,\nvielen Dank für Ihre Rückmeldung. Damit wir andere nicht stören, schlagen wir zwei Gruppen nacheinander vor. Die wartende Gruppe bleibt ruhig im Nebenraum.\nViele Grüße\nKlasse 6a",
 				"criteria": [
-					"Ich nehme Bezug auf die Nachricht.",
-					"Mein Vorschlag beantwortet die Einwendung.",
-					"Anrede und Gruß sind korrekt gesetzt."
+					"Ich gehe auf ihre Nachricht ein.",
+					"Mein Vorschlag löst ihr Problem.",
+					"Anrede und Gruß stimmen, auch die Zeichen."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere denselben Plan einmal als Nachricht an eine befreundete Person und einmal als E-Mail an die Büchereileitung. Erkläre zwei Änderungen bei Sprache und Aufbau.",
+				"prompt": "Schreib denselben Plan zweimal: als Nachricht an Jo und als E-Mail an die Leitung der Bücherei. Erkläre zwei Unterschiede.",
 				"model": "An Jo: Wir lesen in zwei Gruppen; die zweite wartet nebenan. Hilfst du beim Einteilen? An die Leitung nutze ich einen Betreff, eine höfliche Anrede und erläutere den Grund der Aufteilung. Die informelle Nachricht ist kürzer; die formelle macht das Anliegen ohne gemeinsames Vorwissen verständlich.",
 				"criteria": [
-					"Meine Fassungen berücksichtigen verschiedene Beziehungen.",
-					"Der sachliche Plan bleibt erhalten.",
-					"Ich begründe Änderungen in Sprache und Aufbau."
+					"Man merkt, wer die Nachricht bekommt.",
+					"Der Plan ist in beiden Texten gleich.",
+					"Ich erkläre zwei Unterschiede."
 				]
 			}
 		}
@@ -1411,9 +1411,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Nichts, weil Rechtschreibung allein jeden Text verständlich macht.",
-			"explanation": "Überarbeitung betrifft auch Wortwahl, Bezüge und Inhalt, nicht nur die Schreibung."
+			"explanation": "Alle Wörter sind richtig geschrieben. Trotzdem weiß niemand, was „machen“ und „es“ hier bedeuten."
 		},
-		"takeaway": "Prüfe zuerst Sinn und Vollständigkeit, dann Sätze und Wortwahl und abschließend Schreibung; erkläre die Wirkung deiner Änderungen.",
+		"takeaway": "Prüfe zuerst, ob man alles versteht. Dann kommen Sätze und Wörter dran, die Rechtschreibung zum Schluss.",
 		"lehrplan": "D6 LB 3.3, 4.3",
 		"cases": [
 			{
@@ -1423,7 +1423,7 @@
 					"Die Spieleaktion benennen und Rückgabe vor neuer Ausleihe ordnen.",
 					"Nur die Schriftfarbe ändern."
 				],
-				"feedback": "Thema und Ablauf sind übergreifende Verständlichkeitsfragen des Texts."
+				"feedback": "Worum geht es, und was kommt zuerst? Das betrifft den ganzen Text und nicht nur ein Wort."
 			},
 			{
 				"prompt": "Welche Korrektur betrifft Satzbau und Zeichensetzung?",
@@ -1432,26 +1432,26 @@
 					"In der aula weil die Spiele dann neu.",
 					"Nach der Rückgabe können die Kinder neue Spiele auswählen."
 				],
-				"feedback": "Die neue Fassung hat einen vollständigen Satz und eine klare zeitliche Beziehung."
+				"feedback": "Jetzt ist der Satz vollständig. „Nach der Rückgabe“ sagt außerdem, wann es passiert."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Überarbeite den Entwurf mit einer klaren Überschrift und zwei geordneten Sätzen. Nenne danach eine Änderung auf Wort- und Textebene.",
+				"prompt": "Verbessere den Entwurf: eine klare Überschrift und zwei geordnete Sätze. Nenne danach eine Änderung an einem Wort und eine am ganzen Text.",
 				"model": "Spieleaktion am Freitag\nIn der großen Pause geben wir in der Aula zuerst die Spiele zurück. Anschließend können wir neue Spiele ausleihen. „Ausleihen“ ersetzt das ungenaue machen; die Reihenfolge klärt die Rückmeldung zum Ablauf.",
 				"criteria": [
-					"Ich ergänze die fehlende Orientierung.",
+					"Jetzt weiß man, worum es geht.",
 					"Meine Sätze sind vollständig und richtig geschrieben.",
-					"Ich erkläre zwei verschiedene Überarbeitungsebenen."
+					"Ich nenne zwei verschiedene Änderungen."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere eine respektvolle Rückmeldung zum Entwurf und einen eigenen dreistufigen Überarbeitungsplan. Zeige eine Erweiterung „über den Rand hinaus“ für eine fehlende Information.",
+				"prompt": "Schreib eine freundliche Rückmeldung zum Entwurf und einen Plan mit drei Schritten zum Überarbeiten. Zeig auch, was du am Rand ergänzen würdest.",
 				"model": "Die Aktion klingt interessant; mir fehlen die genaue Zeit und die Bedeutung von das. Am Rand ergänze ich „Spieleaktion in der großen Pause“. Danach prüfe ich die Reihenfolge, ersetze ungenaue Verben und kontrolliere am Schluss Nomen und Satzzeichen.",
 				"criteria": [
-					"Meine Rückmeldung benennt konkrete Stellen.",
-					"Ich ergänze fehlenden Inhalt statt nur Schreibfehler.",
-					"Mein Plan trennt die Prüfebenen."
+					"Ich nenne genaue Stellen.",
+					"Ich ergänze etwas, das fehlt.",
+					"Mein Plan hat drei verschiedene Schritte."
 				]
 			}
 		},
@@ -1473,9 +1473,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ob du grundsätzlich gar nicht mehr schreiben solltest.",
-			"explanation": "Lesbarkeit ist ein Kriterium; unnötig hoher Druck erfordert zusätzlich eine gezielte Veränderung."
+			"explanation": "Lesen kann man die Schrift schon. Damit die Hand nicht wehtut, probierst du weniger Druck und einen lockeren Griff."
 		},
-		"takeaway": "Beurteile Handschrift am Schreibzweck und verändere Haltung, Druck oder Tempo anhand einer Beobachtung.",
+		"takeaway": "Frag dich: Wer soll das lesen? Probiere dann eine Sache aus: Haltung, Druck oder Tempo.",
 		"lehrplan": "D6 LB 3.1, 4.3",
 		"cases": [
 			{
@@ -1485,7 +1485,7 @@
 					"Schreibdruck und lockere Handhaltung.",
 					"Ob Wörter überhaupt einen Inhalt haben dürfen."
 				],
-				"feedback": "Die Druckspuren liefern eine Beobachtung für eine gezielte Selbstkorrektur."
+				"feedback": "Die tiefen Rillen zeigen, dass du stark drückst. Daran kannst du etwas ändern."
 			},
 			{
 				"prompt": "Wie prüfst du eine Änderung verlässlich?",
@@ -1494,26 +1494,26 @@
 					"Nur versprechen, ab morgen schöner zu schreiben.",
 					"Denselben Satz erneut schreiben und Lesbarkeit sowie Druckspuren vergleichen."
 				],
-				"feedback": "Die vergleichbare neue Probe macht die Wirkung der Änderung sichtbar."
+				"feedback": "Nur bei demselben Satz siehst du, was der lockere Griff bewirkt. Ein Versprechen kann man nicht vergleichen."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe den Satz zweimal auf Papier. Verändere in der zweiten Probe nur den Druck oder das Tempo und notiere deine Beobachtung.",
+				"prompt": "Schreib den Satz zweimal auf Papier. Ändere beim zweiten Mal nur den Druck oder nur das Tempo. Was fällt dir auf?",
 				"model": "Ich verringere beim zweiten Schreiben den Druck. Die Wörter bleiben lesbar; auf der Rückseite sind weniger tiefe Spuren. Falls meine eigene Probe anders ausfällt, beschreibe ich genau das beobachtete Ergebnis.",
 				"criteria": [
-					"Ich führe zwei echte Schreibproben aus.",
-					"Ich verändere gezielt einen Punkt.",
-					"Ich bewerte an einer beobachteten Wirkung."
+					"Ich habe wirklich zweimal geschrieben.",
+					"Ich habe nur eine Sache geändert.",
+					"Ich beschreibe, was ich gesehen habe."
 				]
 			},
 			"2": {
-				"prompt": "Gestalte dieselbe Information als Heftnotiz und als Plakathinweis. Begründe Größe und Tempo und plane eine selbständige Prüfung von Haltung, Druck und Lesbarkeit.",
+				"prompt": "Schreib dieselbe Nachricht einmal fürs Heft und einmal fürs Plakat. Begründe Größe und Tempo. Wie prüfst du Haltung, Druck und Lesbarkeit?",
 				"model": "Fürs Heft schreibe ich zügig mit klaren Wortabständen. Fürs Plakat wähle ich größere Druckbuchstaben und mehr Abstand. Ich prüfe die Rückseite, lockere bei Bedarf die Hand und bitte jemanden, beide Fassungen aus passendem Abstand zu lesen.",
 				"criteria": [
-					"Meine Schrift passt zu zwei Zwecken.",
-					"Ich plane selbständige Korrektur.",
-					"Ich prüfe das Ergebnis mit einer passenden Lesesituation."
+					"Beide Schriften passen zu ihrem Zweck.",
+					"Ich weiß, was ich selbst verbessern kann.",
+					"Ich prüfe das Plakat aus der Entfernung."
 				]
 			}
 		},
@@ -1530,14 +1530,14 @@
 			"Beispiel: Ein Aushang erhält die Überschrift „Büchertausch“, darunter die Abschnitte „Abgeben“ und „Auswählen“. Ein kleiner Lageplan zeigt die Aula. Ein beliebiges Tierfoto würde diese Information nicht erklären. In einem Textprogramm nutzt du Absatzumbrüche statt vieler Leerzeichen.",
 			"Verknüpfe Text und Bild sinnvoll und überprüfe die Gestaltung an festen Lesekriterien. Beispiel: Bei einem Aushang zur Spieleausleihe erklärt eine Skizze mit Ausgabetisch und Rückgabekiste den Ablauf. Ein dekoratives Foto ohne Bezug hilft dabei nicht. Ein gut lesbares Textdokument nutzt klare Absätze und gezielte statt beliebiger Hervorhebungen."
 		],
-		"material": "Seitenauftrag: Eine Seite zur Spieleausleihe für neue Kinder.\nNötige Angaben: große Pause, Aula, zuerst Rückgabe, danach neue Ausleihe.\nBildideen: A – beschriftete Ablaufskizze mit zwei Pfeilen; B – großes unbeschriftetes Urlaubsfoto.\nPrüfkriterien: Information schnell auffindbar, Schrift lesbar, Bild erklärt einen Schritt.",
+		"material": "Seitenauftrag: Eine Seite zur Spieleausleihe für neue Kinder.\nNötige Angaben: große Pause, Aula, zuerst Rückgabe, danach neue Ausleihe.\nBildideen: A – beschriftete Ablaufskizze mit zwei Pfeilen; B – großes unbeschriftetes Urlaubsfoto.\nDrei Punkte zum Prüfen: Man findet alles schnell. Man kann alles lesen. Das Bild erklärt einen Schritt.",
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Das Bild enthält absichtlich eine andere Reihenfolge.",
-			"explanation": "Bild und Text sollen dieselbe Information verständlicher machen und einander unterstützen."
+			"explanation": "Das Bild zeigt denselben Schritt, den der Text erklärt. So versteht man ihn doppelt so gut."
 		},
-		"takeaway": "Ein Bild braucht eine inhaltliche Aufgabe, eine eindeutige Beschriftung und einen passenden Bezug zum Text.",
+		"takeaway": "Ein Bild soll etwas erklären. Es braucht eine klare Beschriftung und steht neben dem passenden Text.",
 		"lehrplan": "D6 LB 3.1",
 		"cases": [
 			{
@@ -1547,7 +1547,7 @@
 					"A, weil die Skizze Rückgabe und Ausleihe ordnet.",
 					"B, allein weil ein großes Foto immer besser erklärt."
 				],
-				"feedback": "Die Skizze trägt eine inhaltliche Funktion; die Größe allein ist kein Qualitätskriterium."
+				"feedback": "Die Skizze zeigt, was zuerst kommt und was danach. Ein Foto kann groß sein und trotzdem nichts erklären."
 			},
 			{
 				"prompt": "Welche Beschriftung ist eindeutig?",
@@ -1556,26 +1556,26 @@
 					"Hier irgendwie weiter.",
 					"Erst zurückgeben → danach neu ausleihen."
 				],
-				"feedback": "Die Beschriftung benennt Reihenfolge und Handlungen."
+				"feedback": "Hier steht, was man tut und in welcher Reihenfolge. „Irgendwie weiter“ hilft niemandem."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Entwirf Überschrift, zwei Textabschnitte und eine passende Bildunterschrift.",
+				"prompt": "Entwirf eine Seite: eine Überschrift, zwei kurze Abschnitte und eine passende Bildunterschrift.",
 				"model": "Spieleausleihe in der Aula\nIn der großen Pause gibst du zuerst dein Spiel zurück. Danach wählst du ein neues Spiel aus.\nBildunterschrift: Rückgabekiste → Ausgabetisch; die Pfeile zeigen die Reihenfolge.",
 				"criteria": [
-					"Meine Gliederung macht Angaben auffindbar.",
-					"Das Bild hat eine erklärte Funktion.",
-					"Text und Beschriftung widersprechen sich nicht."
+					"Man findet alles schnell.",
+					"Das Bild erklärt etwas.",
+					"Text und Bildunterschrift passen zusammen."
 				]
 			},
 			"2": {
-				"prompt": "Setze die Seite in einem Textprogramm um und prüfe sie mit den drei Kriterien. Beschreibe eine konkrete Änderung nach einer Rückmeldung.",
+				"prompt": "Gestalte die Seite in einem Textprogramm und prüfe sie mit den drei Punkten von eben. Was hast du nach einer Rückmeldung geändert?",
 				"model": "Ich ordne Ablauf und Bild direkt nebeneinander. Nach dem Probedruck fällt auf, dass die Bildbeschriftung zu klein ist. Ich vergrößere sie und prüfe erneut, ob ein neues Kind die Reihenfolge ohne Zusatzhilfe erklären kann.",
 				"criteria": [
-					"Ich erstelle ein echtes elektronisches Dokument.",
-					"Meine Prüfung nutzt feste Kriterien.",
-					"Ich verbessere eine beobachtete Gestaltungsschwäche."
+					"Ich habe die Seite wirklich am Computer gestaltet.",
+					"Ich habe alle drei Punkte geprüft.",
+					"Ich nenne eine Änderung und den Grund dafür."
 				]
 			}
 		},
@@ -1597,16 +1597,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Die eigene Telefonnummer statt der Gruppe.",
-			"explanation": "Die richtige Angabe ergibt sich aus Feldname und Aufgabe, nicht nur aus einem vorhandenen Datum."
+			"explanation": "Gefragt ist nach der Gruppe, also nach dem Sport. „Yilmaz“ ist der Nachname, dafür gibt es ein anderes Feld."
 		},
-		"takeaway": "Lies Feldnamen und Hinweise zusammen, erfinde keine unbekannten Pflichtangaben und behandle eine echte Anmeldung mit einer zuständigen erwachsenen Person.",
+		"takeaway": "Lies genau, was im Feld stehen soll. Bei einer echten Anmeldung hilft dir ein Erwachsener.",
 		"lehrplan": "D6 LB 3.1",
 		"cases": [
 			{
 				"prompt": "Was gehört ins Feld „gewünschte Gruppe“?",
 				"answer": "Tischtennis.",
 				"options": ["Tischtennis.", "Deniz Yilmaz."],
-				"feedback": "Der Feldname fragt nach der Sportgruppe; der Name steht in eigenen Feldern."
+				"feedback": "Lies immer zuerst, wie das Feld heißt. Der Name hat schon seine eigenen Felder."
 			},
 			{
 				"prompt": "Welche Erfahrung passt zur Übungsfigur?",
@@ -1615,26 +1615,26 @@
 					"Bereits trainiert, weil ein Verein das lieber lesen könnte.",
 					"Anfänger/in."
 				],
-				"feedback": "Ein Formular verlangt passende tatsächliche Angaben, keine gewünschte Selbstdarstellung."
+				"feedback": "Deniz fängt gerade erst an. Mit einer ehrlichen Angabe passt das Training."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Fülle die vier Angaben der Übungsfigur aus. Erkläre den Hinweis zur Zustimmung.",
+				"prompt": "Fülle die vier Felder für die Übungsfigur aus. Erkläre dann, was mit der Zustimmung gemeint ist.",
 				"model": "Nachname: Yilmaz; Vorname: Deniz; gewünschte Gruppe: Tischtennis; Erfahrung: Anfänger/in. Diese Übung ist keine Anmeldung; bei einer echten Anmeldung kläre ich die Zustimmung mit einer zuständigen erwachsenen Person.",
 				"criteria": [
-					"Ich ordne jede Angabe richtig zu.",
-					"Ich bleibe bei den erfundenen Übungsdaten.",
-					"Ich beachte die zusätzliche Anweisung."
+					"Jede Angabe steht im richtigen Feld.",
+					"Ich benutze nur die erfundenen Daten.",
+					"Ich sage, wer bei einer echten Anmeldung zustimmt."
 				]
 			},
 			"2": {
-				"prompt": "Entwirf für eine schulische AG ein kurzes Übungsformular. Prüfe zwei missverständliche Feldnamen und verbessere sie, ohne unnötige private Daten zu verlangen.",
+				"prompt": "Entwirf ein kurzes Übungsformular für eine AG. Suche zwei Feldnamen, die man falsch verstehen kann, und verbessere sie. Frag nicht nach unnötigen privaten Dingen.",
 				"model": "Statt „Name“ verwende ich getrennt Vorname und Nachname; statt „Wunsch“ schreibe ich gewünschte AG. Ergänzend reicht die Klasse zur schulischen Zuordnung. Ich prüfe mit einer anderen Person, ob jedes Feld ohne Rückfrage verständlich ist.",
 				"criteria": [
-					"Meine Felder dienen dem beschriebenen Zweck.",
-					"Ich verbessere zwei unklare Bezeichnungen.",
-					"Ich plane eine Verständlichkeitsprüfung."
+					"Jedes Feld wird für die AG gebraucht.",
+					"Zwei Feldnamen sind jetzt klarer.",
+					"Ich lasse jemanden prüfen, ob man alles versteht."
 				]
 			}
 		},
@@ -1655,9 +1655,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Wer widerspricht, hat keine Ahnung.",
-			"explanation": "Der Zugang für Buskinder ist ein nachvollziehbarer Grund statt einer Wiederholung oder Abwertung."
+			"explanation": "Du erfährst, wem die Öffnung hilft und warum. „Gut, weil sie gut ist“ dreht sich im Kreis."
 		},
-		"takeaway": "Verbinde Behauptung, passenden Grund und Beispiel und gehe auf einen Einwand sachlich ein.",
+		"takeaway": "Sag deine Meinung, nenne einen Grund und gib ein Beispiel. Geh auch darauf ein, was andere dagegen sagen.",
 		"lehrplan": "D6 LB 3.2, 1.3, 1.2",
 		"cases": [
 			{
@@ -1667,7 +1667,7 @@
 					"Die Öffnung hilft. Punkt."
 				],
 				"answer": "Die Öffnung hilft, weil Buskinder sonst keine Zeit haben.",
-				"feedback": "Der Weil-Satz nennt einen konkreten Zusammenhang."
+				"feedback": "Nach „weil“ steht der Grund: Buskinder haben sonst keine Zeit."
 			},
 			{
 				"prompt": "Wie greifst du den Einwand auf?",
@@ -1676,26 +1676,26 @@
 					"Der Dienst braucht Pausen; deshalb könnte er freiwillig wechseln."
 				],
 				"answer": "Der Dienst braucht Pausen; deshalb könnte er freiwillig wechseln.",
-				"feedback": "Die Antwort nimmt das Problem ernst und schlägt einen passenden Ausgleich vor."
+				"feedback": "Die Antwort nimmt die Sorge ernst und macht einen Vorschlag: abwechseln."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe Behauptung, Grund und Beispiel für die Pausenöffnung.",
+				"prompt": "Soll die Bücherei in der Pause öffnen? Schreib deine Meinung, einen Grund und ein Beispiel.",
 				"model": "Ich bin für eine Pausenöffnung, weil dann mehr Kinder Zugang zu Büchern haben. Zum Beispiel kann ein Buskind vor der Heimfahrt ein Buch ausleihen.",
 				"criteria": [
-					"Mein Standpunkt ist klar.",
-					"Mein Grund erklärt ihn.",
+					"Meine Meinung ist klar.",
+					"Mein Grund erklärt sie.",
 					"Mein Beispiel passt zum Grund."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe einen kurzen Vorschlag an den Klassenrat. Beziehe den Einwand zum Dienst ein und begründe eine Lösung.",
+				"prompt": "Schreib einen kurzen Vorschlag für den Klassenrat. Nimm die Sorge um den Dienst ernst und begründe deine Lösung.",
 				"model": "Ich schlage eine freiwillige Pausenöffnung vor, weil Buskinder die Bücherei sonst schlecht erreichen. Der Dienst braucht ebenfalls Pause. Deshalb könnten mehrere Freiwillige sich abwechseln und nur eine Öffnung pro Woche übernehmen.",
 				"criteria": [
-					"Ich verknüpfe meine Gedanken.",
-					"Ich behandle den Einwand fair.",
-					"Meine Lösung berücksichtigt beide Anliegen."
+					"Meine Sätze hängen zusammen.",
+					"Ich nehme die Sorge fair auf.",
+					"Meine Lösung hilft beiden Seiten."
 				]
 			}
 		},
@@ -1716,9 +1716,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Vielleicht ist irgendwo etwas.",
-			"explanation": "Der Satz nennt eine konkrete Handlung und die entscheidenden Angaben."
+			"explanation": "Du weißt sofort, was du tun sollst, wann und wo. Das macht einen guten Aufruf aus."
 		},
-		"takeaway": "Formuliere Handlung, Termin, Ort und Grund passend für deine Zielgruppe und dein Medium.",
+		"takeaway": "Sag, was man tun soll, wann, wo und warum. Wähle Worte, die zu deinen Lesern passen.",
 		"lehrplan": "D6 LB 3.2, 3.1, 2.3",
 		"cases": [
 			{
@@ -1728,7 +1728,7 @@
 					"Ein Text über alles."
 				],
 				"answer": "Tausch dein Buch – entdecke Neues!",
-				"feedback": "Die Überschrift nennt Handlung und möglichen Nutzen."
+				"feedback": "Sie sagt, was man tun kann und was man davon hat. „Ein Text über alles“ macht niemanden neugierig."
 			},
 			{
 				"prompt": "Welche Gestaltung hilft?",
@@ -1737,26 +1737,26 @@
 					"Termin und Ort klar hervorheben."
 				],
 				"answer": "Termin und Ort klar hervorheben.",
-				"feedback": "Der Flyer soll die entscheidenden Informationen schnell zugänglich machen."
+				"feedback": "Beim Vorbeigehen liest man nur das Größte. Darum gehören Termin und Ort groß auf den Flyer."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe aus dem Material einen kurzen Flyertext mit Überschrift.",
+				"prompt": "Schreib aus dem Material einen kurzen Flyer mit einer Überschrift, die neugierig macht.",
 				"model": "Tausch dein Buch!\nKlasse 6 trifft sich am Donnerstag in der großen Pause in der Aula. Bring freiwillig ein gut erhaltenes Buch mit. So entdecken wir neue Geschichten ohne Neukauf.",
 				"criteria": [
-					"Ich spreche die Zielgruppe an.",
-					"Ich nenne Handlung, Termin und Ort.",
-					"Ich begründe die Einladung."
+					"Ich spreche die Kinder direkt an.",
+					"Was, wann und wo stehen da.",
+					"Man erfährt, warum es sich lohnt."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere den Aufruf als E-Mail an eine andere Klasse. Erkläre danach zwei Änderungen gegenüber dem Flyer.",
+				"prompt": "Schreib den Aufruf als E-Mail an eine andere Klasse. Erkläre danach zwei Unterschiede zum Flyer.",
 				"model": "Betreff: Einladung zum Büchertausch\nLiebe Klasse 6b,\nwir laden euch am Donnerstag in der großen Pause in die Aula ein. Wer möchte, bringt ein gut erhaltenes Buch mit. So teilen wir Leseideen.\nViele Grüße\nKlasse 6a\n\nDie E-Mail hat Betreff und Anrede statt großer Plakatschrift.",
 				"criteria": [
-					"Die Form passt zur E-Mail.",
-					"Die wichtigen Angaben bleiben erhalten.",
-					"Ich erkläre zwei medienbezogene Änderungen."
+					"Betreff, Anrede und Gruß sind da.",
+					"Alle wichtigen Angaben stehen auch in der E-Mail.",
+					"Ich erkläre zwei Unterschiede zum Flyer."
 				]
 			}
 		},
@@ -1778,9 +1778,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Genau 19 verschiedene Kinder.",
-			"explanation": "Verschiedene Vorgänge können von denselben Personen ausgeführt worden sein."
+			"explanation": "Ein Kind kann drei Spiele zurückgeben und zwei neue ausleihen. Gezählt wurden Spiele, nicht Kinder."
 		},
-		"takeaway": "Ein recherchierter Bericht ordnet belegte Angaben, verwendet passende Fachwörter und macht offene Fragen kenntlich.",
+		"takeaway": "In einen Bericht kommt nur, was belegt ist, und zwar der Reihe nach. Was niemand weiß, schreibst du als offen auf.",
 		"lehrplan": "D6 LB 3.2, 1.2, 3.1",
 		"cases": [
 			{
@@ -1790,7 +1790,7 @@
 					"24 Rückgaben und 19 neue Ausleihen.",
 					"43 verschiedene Kinder."
 				],
-				"feedback": "Rückgaben und Ausleihen zählen Vorgänge, nicht zwangsläufig unterschiedliche Personen."
+				"feedback": "Diese beiden Zahlen stehen im Protokoll. Wer sie zusammenzählt, zählt manche Kinder doppelt."
 			},
 			{
 				"prompt": "Wie gehst du mit dem Gerücht um?",
@@ -1799,26 +1799,26 @@
 					"Als genaue Statistik in die Überschrift setzen.",
 					"Nicht als gesicherte Besucherzahl übernehmen."
 				],
-				"feedback": "Die Quellen belegen keine Zahl verschiedener Kinder."
+				"feedback": "Ein Gerücht hat niemand gezählt. In einen Bericht gehört nur, was belegt ist."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe aus den Quellen einen kurzen Bericht mit Zeit, Ort und Ergebnis.",
+				"prompt": "Schreib aus den Notizen einen kurzen Bericht: Wann war es, wo war es und was kam heraus?",
 				"model": "Am Freitag fand in der großen Pause in der Aula die Spieleaktion statt. Nach 24 Rückgaben wurden 19 Spiele neu ausgeliehen. Die Zahl der beteiligten Kinder wurde nicht erfasst.",
 				"criteria": [
-					"Ich nenne Zeit und Ort.",
-					"Ich verwende die Zahlen mit ihrer richtigen Bedeutung.",
-					"Ich kennzeichne eine fehlende Angabe."
+					"Zeit und Ort stehen da.",
+					"Ich weiß, was die Zahlen zählen.",
+					"Ich sage, welche Angabe fehlt."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe einen Bericht für die Schülerzeitung und erkläre danach, welche zusätzliche Recherche eine Aussage über die Besucherzahl oder die Ursache der Warteschlange bräuchte.",
+				"prompt": "Schreib den Bericht für die Schülerzeitung. Erkläre danach, was du noch herausfinden müsstest, um die Zahl der Kinder oder den Grund für die Schlange zu nennen.",
 				"model": "Der Bericht nennt den Ablauf und die erfassten Vorgänge. Für die Besucherzahl müsste ich wissen, welche Vorgänge zu denselben Kindern gehören; für eine Ursache der Schlange wären weitere Beobachtungen nötig. Die Notiz über eine kürzere Schlange beweist noch keinen bestimmten Grund.",
 				"criteria": [
-					"Meine Darstellung bleibt sachlich und geordnet.",
-					"Ich unterscheide erfasste Daten und Vermutung.",
-					"Ich formuliere eine konkrete weitere Recherchefrage."
+					"Mein Bericht ist sachlich und geordnet.",
+					"Ich trenne Gezähltes und Vermutetes.",
+					"Ich nenne eine Frage, der ich nachgehen würde."
 				]
 			}
 		},
@@ -1840,9 +1840,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ein vollständiger Satz ist dadurch unnötig.",
-			"explanation": "Die genaue Nomengruppe und der Zielort verhindern einen unklaren Verweis."
+			"explanation": "Jetzt weiß man, was man legt und wohin. „Es“ und „rein“ könnten alles Mögliche bedeuten."
 		},
-		"takeaway": "Eine Anleitung braucht Material, geordnete präzise Handlungen und erklärten Wortschatz; eine Erprobung zeigt verbleibende Lücken.",
+		"takeaway": "Zuerst das Material, dann jeder Schritt genau und der Reihe nach. Ob es klappt, zeigt ein Versuch.",
 		"lehrplan": "D6 LB 3.2, 2.3",
 		"cases": [
 			{
@@ -1852,7 +1852,7 @@
 					"Die beiden langen Seiten des Blatts aufeinanderlegen.",
 					"Das Blatt irgendwie kleiner machen."
 				],
-				"feedback": "Die Formulierung benennt die Orientierung der Faltung genauer."
+				"feedback": "Mit den langen Seiten weiß jeder, wie das Blatt liegen muss. „Irgendwie kleiner“ kann man auch knüllen."
 			},
 			{
 				"prompt": "Was macht die letzte Anweisung eindeutig?",
@@ -1861,26 +1861,26 @@
 					"Das Wort rein ohne Bezug stehen lassen.",
 					"Den Streifen zwischen zwei Buchseiten legen."
 				],
-				"feedback": "Die Ergänzung klärt Gegenstand und Zielort der Handlung."
+				"feedback": "Der Streifen kommt zwischen zwei Seiten. So kann niemand mehr raten."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe die Anleitung mit einer Materialzeile und vier präzisen Schritten neu.",
+				"prompt": "Schreib die Anleitung neu: eine Zeile für das Material und vier genaue Schritte.",
 				"model": "Material: rechteckiges Blatt, Stift. Lege beim Falten die beiden langen Seiten aufeinander. Streiche die Faltlinie flach. Schreibe den Buchtitel auf die Vorderseite. Lege den Streifen zwischen zwei Buchseiten.",
 				"criteria": [
-					"Ich nenne das nötige Material.",
-					"Ich erkläre Richtung und Fachausdruck.",
-					"Meine Reihenfolge und Bezüge sind eindeutig."
+					"Das Material steht am Anfang.",
+					"Ich erkläre, wie man faltet.",
+					"Man weiß bei jedem Schritt, was gemeint ist."
 				]
 			},
 			"2": {
-				"prompt": "Lass eine unerfahrene Person nach deiner Anleitung handeln. Notiere eine erwartete Schwierigkeit, eine echte Beobachtung und eine daraus abgeleitete Änderung.",
+				"prompt": "Lass jemanden nach deiner Anleitung basteln. Schreib auf: Was könnte schiefgehen? Was ist wirklich passiert? Was änderst du?",
 				"model": "Ich erwarte eine Rückfrage zu Vorderseite. Bei der Erprobung prüfe ich, ob die Person vor dem Beschriften die Seite wählen kann. Erst nach der Beobachtung entscheide ich, ob eine kleine beschriftete Skizze oder eine zusätzliche Erklärung nötig ist.",
 				"criteria": [
-					"Ich plane eine echte Erprobung.",
-					"Ich trenne Erwartung und Beobachtung.",
-					"Ich leite die Änderung aus einem konkreten Problem ab."
+					"Ich plane einen echten Versuch.",
+					"Ich trenne, was ich erwarte, von dem, was ich sehe.",
+					"Meine Änderung löst ein echtes Problem."
 				]
 			}
 		},
@@ -1902,9 +1902,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Die Person ist über den Fund sicher wütend.",
-			"explanation": "Die Redensart beschreibt Erleichterung in einem übertragenen Bild."
+			"explanation": "Sorgen fühlen sich schwer an wie ein Stein. Fällt er herunter, ist man erleichtert."
 		},
-		"takeaway": "Deute übertragene Wendungen im Zusammenhang; ein Sprichwort formuliert eine allgemeine Erfahrung, keine ausnahmslose Naturregel.",
+		"takeaway": "Redensarten meinen etwas anderes, als die Wörter sagen. Ein Sprichwort ist ein guter Rat, aber keine feste Regel.",
 		"lehrplan": "D6 LB 4.1, 1.2",
 		"cases": [
 			{
@@ -1914,7 +1914,7 @@
 					"Jo ist über den Fund sehr erleichtert.",
 					"Jo berichtet von einem echten Stein im Körper."
 				],
-				"feedback": "Die Wendung beschreibt ein Gefühl in einem übertragenen Bild."
+				"feedback": "Jo meint ein Gefühl und keinen echten Stein. Der Koffer ist wieder da, die Sorge ist weg."
 			},
 			{
 				"prompt": "Welche Deutung des Sprichworts passt zur Ermutigung?",
@@ -1923,26 +1923,26 @@
 					"Wer noch stockt, darf keine Unterstützung brauchen.",
 					"Wiederholtes Üben mit Hilfe kann die Fertigkeit verbessern."
 				],
-				"feedback": "Das Sprichwort ermutigt zur Weiterarbeit; es ist kein Beweis für sofortige oder gleiche Erfolge."
+				"feedback": "Das Sprichwort macht Mut: Wer dranbleibt, wird besser. Hilfe ist dabei erlaubt."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Erkläre Redensart und Sprichwort mit eigenen Worten. Nenne eine passende eigene Gesprächssituation für eine der beiden Wendungen.",
+				"prompt": "Erkläre die Redensart und das Sprichwort mit eigenen Worten. Denk dir eine Situation aus, in der eines davon passt.",
 				"model": "Der Stein vom Herzen bedeutet Erleichterung. Übung macht den Meister ermutigt zum Dranbleiben. Nach einer bestandenen schwierigen Aufgabe könnte ich erleichtert sagen, mir sei ein Stein vom Herzen gefallen.",
 				"criteria": [
-					"Ich erkläre beide übertragenen Bedeutungen.",
-					"Meine Situation passt zur Wendung.",
-					"Ich vermeide eine rein wörtliche Deutung."
+					"Ich erkläre beide.",
+					"Meine Situation passt dazu.",
+					"Ich nehme die Wörter nicht wörtlich."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe den Kofferfund einmal als persönliche Nachricht mit einer passenden Redensart und einmal als sachliche E-Mail. Begründe den Unterschied und formuliere eine Grenze des Sprichworts.",
+				"prompt": "Schreib vom Kofferfund: einmal als Nachricht an einen Freund mit einer Redensart, einmal als sachliche E-Mail. Erkläre den Unterschied und nenne eine Grenze des Sprichworts.",
 				"model": "An Jo: Mir fällt ein Stein vom Herzen, der Koffer ist wieder da! An die Leitung: Guten Tag Frau Kaya,\nder Koffer wurde gefunden. Wir können ihn am vereinbarten Termin abholen.\nViele Grüße\nMina\n\nDie persönliche Nachricht zeigt mein Gefühl. Die sachliche Fassung stellt die Information voran. Üben hilft, kann aber Unterstützung nicht ersetzen.",
 				"criteria": [
-					"Ich passe die Sprache an die Beziehung an.",
-					"Die Redensart hat einen passenden Zusammenhang.",
-					"Ich erkläre eine Grenze der allgemeinen Aussage."
+					"Beide Texte passen zu den Menschen, die sie lesen.",
+					"Die Redensart passt zur Situation.",
+					"Ich sage, wann das Sprichwort nicht stimmt."
 				]
 			}
 		}
@@ -1963,9 +1963,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "der kleine rote Wagen",
-			"explanation": "Mit verlangt hier den Dativ; Artikel und Adjektive passen sich an."
+			"explanation": "Nach „mit“ steht der Dativ: dem Wagen. Die Adjektive bekommen dann die Endung -en."
 		},
-		"takeaway": "Adjektive beschreiben und vergleichen; ihre Endung richtet sich innerhalb einer Nomengruppe nach Begleiter, Fall und Zahl.",
+		"takeaway": "Mit Adjektiven beschreibst und vergleichst du. Ihre Endung passt zum Begleiter und zum Fall.",
 		"lehrplan": "D6 LB 4.2, 3.2",
 		"cases": [
 			{
@@ -1975,32 +1975,32 @@
 					"Der blaue Wagen ist höher als der rote, aber beide sind gleich lang.",
 					"Der blaue Wagen ist höher und deshalb sicher auch länger."
 				],
-				"feedback": "Höhe und Länge sind getrennte Merkmale; nur die genannten Werte dürfen verglichen werden."
+				"feedback": "Höher ist nur der blaue Wagen, bei der Länge sind beide gleich. Das sind zwei verschiedene Messungen."
 			},
 			{
 				"prompt": "Welche Form passt nach „mit“?",
 				"answer": "mit dem kleinen roten Wagen",
 				"options": ["mit den kleine rote Wagen", "mit dem kleinen roten Wagen"],
-				"feedback": "Die Präposition verlangt hier den Dativ; Begleiter und Adjektive passen zur Nomengruppe."
+				"feedback": "„Mit“ verlangt den Dativ. Darum heißt es „dem“, und beide Adjektive enden auf -en."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe je einen Vergleich mit als und so … wie. Ergänze eine Form mit „für den … Wagen“.",
+				"prompt": "Schreib einen Vergleich mit „als“ und einen mit „so … wie“. Ergänze dann „für den … Wagen“.",
 				"model": "Der blaue Wagen ist höher als der rote. Er ist so lang wie der rote. Die Karte ist für den höheren blauen Wagen.",
 				"criteria": [
-					"Meine Vergleiche passen zu den Angaben.",
-					"Ich unterscheide Gleichheit und Unterschied.",
-					"Meine Adjektivendungen passen zum Satz."
+					"Meine Vergleiche passen zu den Maßen.",
+					"„Als“ und „wie“ sind richtig benutzt.",
+					"Die Endungen der Adjektive stimmen."
 				]
 			},
 			"2": {
-				"prompt": "Beschreibe die beiden Wagen für eine Auswahlaufgabe und erkläre, warum die größere Höhe allein nicht „besser“ bedeutet. Verwende zwei verschiedene Kasusformen.",
+				"prompt": "Beschreib die beiden Wagen so, dass man einen aussuchen kann. Erkläre, warum „höher“ nicht automatisch „besser“ heißt. Benutze zwei verschiedene Fälle.",
 				"model": "Wir arbeiten mit dem kleineren roten Wagen, wenn wir eine niedrigere Ablage brauchen. Für den höheren blauen Wagen wählen wir einen passenden Stellplatz. Welcher besser passt, hängt vom Zweck ab; die Länge ist bei beiden gleich.",
 				"criteria": [
-					"Ich verwende genaue gebeugte Formen.",
-					"Ich begründe einen zweckbezogenen Vergleich.",
-					"Ich verallgemeinere ein Merkmal nicht zu einem Gesamturteil."
+					"Meine Endungen stimmen.",
+					"Ich sage, wofür welcher Wagen passt.",
+					"Ich mache aus einem Maß kein Gesamturteil."
 				]
 			}
 		}
@@ -2017,13 +2017,13 @@
 			"Nutze Wortbausteine zum Verstehen eines Fachtexts und erfinde eine verständliche neue Bezeichnung. Bei einer Ableitung ergänzt eine Vorsilbe den Wortstamm oder eine Nachsilbe folgt ihm: „sammeln – Sammlung“, „brauchbar – unbrauchbar“. In „Regenwasserspeicher“ ist Speicher das Grundwort: Gemeint ist ein Speicher für Regenwasser. Für eine Bücherkiste könnt ihr eine eigene Neuschöpfung wie „Lesefunkenkiste“ erfinden und erklären, dass sie neue Leseideen anregen soll. Dieser Aktionsname ist kein allgemein eingeführter Fachbegriff."
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "Eigener Werkstatttext: „Der Regenwasserspeicher sammelt Wasser vom Dach. Vor der Nutzung prüft die Gruppe die Abdeckung des Behälters. Das gesammelte Wasser wird im Versuch in beschriftete Gefäße verteilt.“\nSprachauftrag: Regenwasserspeicher und Abdeckung im Zusammenhang erschließen; für eine Kiste mit Buchempfehlungen eine verständliche Neuschöpfung vorschlagen.",
+		"material": "Eigener Werkstatttext: „Der Regenwasserspeicher sammelt Wasser vom Dach. Vor der Nutzung prüft die Gruppe die Abdeckung des Behälters. Das gesammelte Wasser wird im Versuch in beschriftete Gefäße verteilt.“\nWas ist ein Regenwasserspeicher, und wozu gehört die Abdeckung? Der Text hilft dir.",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Wasser: jedes beliebige Wort endet auf Wasser.",
-			"explanation": "Das Grundwort steht hier rechts; der übrige Wortteil grenzt die Art des Speichers ein."
+			"explanation": "Das Wort ganz hinten sagt, was es ist: ein Speicher. Davor steht, was hineinkommt."
 		},
-		"takeaway": "Erschließe Zusammensetzungen vom Grundwort aus und prüfe ihre Bedeutung im Text; kennzeichne eine eigene Neuschöpfung als erfundenen Namen.",
+		"takeaway": "Lies ein langes Wort von hinten: Der letzte Teil sagt, was es ist. Der Text zeigt dir, ob du richtig liegst.",
 		"lehrplan": "D6 LB 4.2, 4.3",
 		"cases": [
 			{
@@ -2033,7 +2033,7 @@
 					"Als Speicher für Regenwasser; der Text erklärt das Sammeln vom Dach.",
 					"Als Wetterbericht über ein Regal für Bücher."
 				],
-				"feedback": "Das Grundwort Speicher und der Textzusammenhang stützen gemeinsam die Bedeutung."
+				"feedback": "Es ist ein Speicher, und zwar für Regenwasser. Im Text läuft das Wasser vom Dach hinein."
 			},
 			{
 				"prompt": "Wie gehst du mit „Lesefunkenkiste“ um?",
@@ -2042,26 +2042,26 @@
 					"Ohne Erklärung als allgemein bekannten naturwissenschaftlichen Fachbegriff ausgeben.",
 					"Als erfundenen Aktionsnamen erklären, der neue Leseideen anregen soll."
 				],
-				"feedback": "Eine Neuschöpfung kann anschaulich sein, braucht aber gerade bei neuen Lesenden eine Erklärung."
+				"feedback": "Das Wort steht in keinem Wörterbuch. Mit einer kurzen Erklärung versteht es trotzdem jeder."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Erkläre die beiden Wortbildungen aus dem Werkstatttext und nenne eine verwandte Ableitung.",
+				"prompt": "Erkläre die beiden Wörter aus dem Werkstatttext. Nenne dann ein Wort, das zur selben Familie gehört.",
 				"model": "Regenwasserspeicher ist eine Zusammensetzung mit Speicher als Grundwort. Abdeckung gehört zu abdecken; die Endung -ung bildet hier ein Nomen. Der Text zeigt, dass die Abdeckung vor der Nutzung geprüft wird.",
 				"criteria": [
-					"Ich erschließe ein Grundwort.",
-					"Ich erkenne eine Ableitung.",
-					"Meine Erklärung passt zum pragmatischen Text."
+					"Ich finde das Grundwort.",
+					"Ich erkenne die Nachsilbe.",
+					"Meine Erklärung passt zum Text."
 				]
 			},
 			"2": {
-				"prompt": "Erfinde für eine Kiste mit Buchempfehlungen einen transparenten Namen. Schreibe einen sachlichen Erklärungssatz und einen werbenden Satz und vergleiche ihre Wirkung.",
+				"prompt": "Erfinde einen Namen für eine Kiste mit Buchtipps. Schreib einen Satz, der ihn sachlich erklärt, und einen, der dafür wirbt. Wie wirken die beiden Sätze?",
 				"model": "Erfundener Name: Lesefunkenkiste. Sachlich: In dieser Kiste sammeln wir kurze Buchempfehlungen. Werbend: Lass dich von der Lesefunkenkiste auf eine neue Geschichte bringen! Die Erklärung klärt den Zweck, der neue Name und die Aufforderung sollen neugierig machen.",
 				"criteria": [
-					"Meine Neuschöpfung ist nachvollziehbar.",
-					"Ich erkläre ihren Zweck ohne sie als Fachwort auszugeben.",
-					"Ich unterscheide Information und beabsichtigte Wirkung."
+					"Man versteht, wie mein Wort gebaut ist.",
+					"Ich sage, dass der Name erfunden ist.",
+					"Ich erkläre den Unterschied zwischen den Sätzen."
 				]
 			}
 		}
@@ -2078,13 +2078,13 @@
 			"Unterscheide Zeit, Ort, Art und Weise und Objekte mit mehreren Satzproben. Beispiel: „Mit der Schere“ steht zwar im Dativ, ist in „Kira schneidet mit der Schere“ aber eine Angabe zum Mittel, kein Dativobjekt. „Kira hilft ihrem Bruder“ enthält dagegen das vom Verb verlangte Dativobjekt. Wiederholung: In „Wir gedenken der Opfer“ ist „der Opfer“ das Genitivobjekt. „Des Hundes“ in „der Napf des Hundes“ ist ein Genitivattribut innerhalb der Nomengruppe."
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "Am frühen Abend gibt Kira ihrem Bruder im Garten vorsichtig die neue Lampe.\nDanach schneidet sie das Band mit einer Schere.\nProben: Zeit oder Ort voranstellen; die Empfängergruppe durch „ihm“ ersetzen; eine zusätzliche Angabe weglassen.",
+		"material": "Am frühen Abend gibt Kira ihrem Bruder im Garten vorsichtig die neue Lampe.\nDanach schneidet sie das Band mit einer Schere.\nZum Ausprobieren: Stell Zeit oder Ort nach vorne. Ersetze „ihrem Bruder“ durch „ihm“. Lass eine Angabe weg.",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Dativobjekt: empfangende Person.",
-			"explanation": "Vorsichtig beantwortet hier wie, nicht wann oder wem."
+			"explanation": "Frag: Wie gibt Kira die Lampe? Vorsichtig. Nach „wem“ oder „wann“ passt die Antwort nicht."
 		},
-		"takeaway": "Bestimme die Aufgabe im Satz durch Fragen und Proben; eine Kasusform allein entscheidet noch nicht, ob eine Gruppe ein Objekt ist.",
+		"takeaway": "Frag vom Verb aus: Wer? Wem? Wen oder was? Wann? Wo? Wie? Die Antwort zeigt dir das Satzglied.",
 		"lehrplan": "D6 LB 4.2",
 		"cases": [
 			{
@@ -2094,7 +2094,7 @@
 					"Modal: Es beschreibt, wie Kira handelt.",
 					"Temporal: Es nennt einen Zeitpunkt."
 				],
-				"feedback": "Die Frage wie zielt hier auf die Art und Weise, die Frage wann auf die Zeit."
+				"feedback": "„Vorsichtig“ antwortet auf die Frage „Wie?“. Einen Zeitpunkt nennt das Wort nicht."
 			},
 			{
 				"prompt": "Warum ist „mit einer Schere“ nicht einfach ein Dativobjekt?",
@@ -2103,26 +2103,26 @@
 					"Jede Gruppe mit einer Dativform ist immer ein Dativobjekt.",
 					"Die Gruppe nennt hier ein Mittel der Handlung; der Dativ folgt der Präposition mit."
 				],
-				"feedback": "Kasusform und Satzgliedfunktion müssen getrennt geprüft werden."
+				"feedback": "Man fragt: Womit? Mit einer Schere. Den Dativ verlangt nur das kleine Wort „mit“."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Bestimme im ersten Satz Zeit, Ort, Art und Weise und Dativobjekt. Stelle dann den Ort voran.",
+				"prompt": "Suche im ersten Satz: Wann? Wo? Wie? Wem? Stell dann den Ort an den Anfang des Satzes.",
 				"model": "Temporal: am frühen Abend; lokal: im Garten; modal: vorsichtig; Dativobjekt: ihrem Bruder. Im Garten gibt Kira ihrem Bruder am frühen Abend vorsichtig die neue Lampe.",
 				"criteria": [
-					"Ich unterscheide drei Angaben.",
-					"Ich frage das Objekt vom Verb aus.",
-					"Meine Umstellung erhält die Gruppen."
+					"Ich finde Zeit, Ort und Art.",
+					"Ich finde mit „Wem?“ das Dativobjekt.",
+					"Beim Umstellen bleiben die Gruppen zusammen."
 				]
 			},
 			"2": {
-				"prompt": "Vergleiche „Kira hilft ihrem Bruder“ und „Kira schneidet mit einer Schere“. Verwende Ersatz- und Weglassprobe und erkläre, warum gleiche Kasusformen keine gleiche Funktion garantieren.",
+				"prompt": "Vergleiche „Kira hilft ihrem Bruder“ und „Kira schneidet mit einer Schere“. Ersetze Gruppen und lass welche weg. Warum ist nur eine Gruppe ein Dativobjekt?",
 				"model": "Ihrem Bruder lässt sich durch ihm ersetzen und ergänzt helfen als Dativobjekt. Mit einer Schere nennt das Mittel und kann als ganze Angabe entfallen. Der Dativ dieser Gruppe wird von mit verlangt, nicht allein von der Objektfunktion.",
 				"criteria": [
-					"Ich nutze zwei sinnvolle Proben.",
-					"Ich unterscheide Kasus und Funktion.",
-					"Ich begründe an beiden vollständigen Sätzen."
+					"Ich benutze zwei Proben.",
+					"Ich weiß: Dativ heißt nicht immer Dativobjekt.",
+					"Ich begründe es an beiden Sätzen."
 				]
 			}
 		}
@@ -2143,16 +2143,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Liehd",
-			"explanation": "Die gemeinte Bedeutung ist der Teil am Auge, nicht ein Gesang."
+			"explanation": "Gemeint ist die Haut über dem Auge, und die schreibt man „Lid“. Ein „Lied“ kann man singen."
 		},
-		"takeaway": "Langer Vokalklang allein entscheidet die Schreibung nicht; Bedeutung und überprüfte Wortform gehören zur Entscheidung.",
+		"takeaway": "Ein langer Vokal kann verschieden geschrieben werden. Frag nach der Bedeutung und schlag im Zweifel nach.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
 				"prompt": "Welche Form passt zum Auge?",
 				"answer": "Lid",
 				"options": ["Lid", "Lied"],
-				"feedback": "Die Bedeutung des Augenlids verlangt Lid, auch wenn das i lang klingt."
+				"feedback": "Das Augenlid schreibt man nur mit i, obwohl es lang klingt."
 			},
 			{
 				"prompt": "Welche Aussage über Boot ist richtig?",
@@ -2161,26 +2161,26 @@
 					"Jedes Wort mit langem o wird automatisch mit oo geschrieben.",
 					"Der Doppelvokal gehört zur überprüften Wortschreibung."
 				],
-				"feedback": "Viele lange Vokale haben kein Doppelzeichen; der Klang allein liefert diese Schreibung nicht."
+				"feedback": "Denk an „Brot“ und „rot“: Auch dort klingt das o lang. „Boot“ merkst du dir mit oo."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Ergänze die drei Lücken und begründe jeweils mit Bedeutung oder überprüfter Schreibung.",
+				"prompt": "Fülle die drei Lücken. Schreib jedes Mal dazu, warum du so schreibst.",
 				"model": "Sam senkte das müde Lid. Die Gruppe sang ein neues Lied. Jo fand ein kleines Boot aus Holz. Auge und Gesang klären die ersten beiden Bedeutungen; Boot ist ein Wort mit oo.",
 				"criteria": [
-					"Ich unterscheide Lid und Lied.",
-					"Ich ergänze das Merkwort richtig.",
-					"Meine Gründe gehen über den Klang hinaus."
+					"„Lid“ und „Lied“ sind richtig verteilt.",
+					"Das Merkwort stimmt.",
+					"Ich begründe nicht nur mit dem Klang."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe einen kurzen eigenen Text mit Lid, Lied und Boot. Erkläre einer jüngeren Person, warum ein bloßes „Schreib lange Vokale doppelt“ nicht funktioniert.",
+				"prompt": "Schreib einen kurzen Text mit Lid, Lied und Boot. Erkläre dann einem jüngeren Kind, warum „Schreib lange Vokale doppelt“ nicht funktioniert.",
 				"model": "Auf dem Boot sang Mina ein Lied. Nach einer Weile fiel ihr müdes Lid zu. Die Wörter zeigen unterschiedliche Schreibungen langer Vokale: einfaches i, ie und oo. Es gibt keine allgemeine Verdopplungsregel für jeden langen Laut.",
 				"criteria": [
-					"Alle Wörter passen inhaltlich.",
-					"Meine Schreibungen stimmen.",
-					"Ich erkläre die Grenze einer falschen Regel."
+					"Alle drei Wörter passen in den Text.",
+					"Alle sind richtig geschrieben.",
+					"Ich zeige, wo die falsche Regel scheitert."
 				]
 			}
 		}
@@ -2197,13 +2197,13 @@
 			"Verbinde die Schreibung kurzer Vokale mit Stammprinzip und Wortzusammensetzung. Beispiel: „rennt“ behält nn aus rennen, obwohl danach noch t steht. In „Schifffahrt“ treffen Schiff und Fahrt aufeinander; die beiden f des ersten Worts und das f des zweiten bleiben erhalten. Eine einfache Lautzählregel für das ganze zusammengesetzte Wort reicht hier nicht."
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "rennen → er rennt\nSchiff + Fahrt → Schifffahrt\nKanne und Kante: Nach dem kurzen a folgen unterschiedliche Konsonantenverhältnisse.\nEntwurf: „Er rent zur Schifahrt.“",
+		"material": "rennen → er rennt\nSchiff + Fahrt → Schifffahrt\nKanne: Nach dem kurzen a hört man nur n. Kante: Nach dem kurzen a hört man n und t.\nEntwurf: „Er rent zur Schifahrt.“",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Weil rennt aus zwei selbständigen Nomen besteht.",
-			"explanation": "Das Stammprinzip sichert die Schreibung auch in einer gebeugten Form."
+			"explanation": "„Rennt“ kommt von „rennen“. Der Stamm „renn“ behält sein nn in jeder Form."
 		},
-		"takeaway": "Prüfe den Wortstamm; seine Buchstaben können auch bei Endungen oder an einer Zusammensetzungsgrenze erhalten bleiben.",
+		"takeaway": "Such den Wortstamm. Seine Buchstaben bleiben, auch wenn eine Endung oder ein zweites Wort dazukommt.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
@@ -2213,7 +2213,7 @@
 					"Die Form gehört zum Stamm von rennen.",
 					"Das zusätzliche t löscht immer einen Stammbuchstaben."
 				],
-				"feedback": "Die gebeugte Form erhält die Schreibung des Wortstamms."
+				"feedback": "Die Grundform heißt „rennen“. Das nn bleibt, auch wenn ein t dazukommt."
 			},
 			{
 				"prompt": "Wie erklärt sich fff in Schifffahrt?",
@@ -2222,26 +2222,26 @@
 					"Jeder kurze Vokal verlangt immer drei gleiche Buchstaben.",
 					"Schiff endet auf ff und Fahrt beginnt mit f."
 				],
-				"feedback": "Die drei Buchstaben entstehen an der Grenze der beiden Wortbestandteile."
+				"feedback": "Zwei f bringt das Schiff mit, eines die Fahrt. Zusammen sind es drei, und keines fällt weg."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Korrigiere den Entwurf und begründe beide Änderungen.",
+				"prompt": "Verbessere die beiden Fehler im Entwurf und erkläre, warum man so schreibt.",
 				"model": "Er rennt zur Schifffahrt. Rennt behält nn aus rennen. Schifffahrt enthält Schiff mit ff und Fahrt mit f.",
 				"criteria": [
-					"Ich verbessere beide Schreibungen.",
-					"Ich nutze den Wortstamm.",
-					"Ich unterscheide Endung und Zusammensetzung."
+					"Beide Wörter sind richtig.",
+					"Ich erkläre es mit dem Wortstamm.",
+					"Ich trenne Endung und zusammengesetztes Wort."
 				]
 			},
 			"2": {
-				"prompt": "Erkläre mit Kanne, Kante und Schifffahrt, warum „kurzer Vokal = immer doppelt“ keine vollständige Prüfanweisung ist.",
+				"prompt": "Nimm Kanne, Kante und Schifffahrt. Erkläre damit, warum „kurzer Vokal = immer doppelt“ nicht reicht.",
 				"model": "Kanne hat nn nach dem kurzen a. In Kante folgen n und t, daher wird das n nicht zusätzlich verdoppelt. Schifffahrt muss ich an der Zusammensetzungsgrenze prüfen: Schiff und Fahrt behalten ihre Buchstaben.",
 				"criteria": [
-					"Ich verwende drei unterschiedliche Fälle.",
-					"Meine Erklärungen passen zur Wortstruktur.",
-					"Ich zeige die Grenze der vereinfachten Regel."
+					"Ich erkläre alle drei Wörter.",
+					"Meine Erklärung passt zu jedem Wort.",
+					"Ich zeige, wo die einfache Regel nicht hilft."
 				]
 			}
 		}
@@ -2258,45 +2258,45 @@
 			"Wähle eine passende Prüfform und unterscheide Verlängern von Ableiten. Beispiel: „Rad – Räder“ macht d hörbar; für das ä in Räder hilft die verwandte Grundform Rad. „Bläulich“ gehört zu blau und erklärt dadurch äu. Ein nur ähnlich klingendes Wort ohne Bedeutungsverwandtschaft ist keine verlässliche Prüfform."
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "Fehlernotiz: „Die Räder sind gelp. Ein bläulicher Streifen läuft über den Rand.“\nPrüfangebote: gelbes Blatt; blau; Rad; raten.\nAuftrag: Den Endlaut und die beiden Umlautschreibungen gezielt prüfen.",
+		"material": "Fehlernotiz: „Die Räder sind gelp. Ein bläulicher Streifen läuft über den Rand.“\nZum Prüfen: gelbes Blatt, blau, Rad, raten. Drei davon helfen, eines nicht.",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "das Rad",
-			"explanation": "Beim Verlängern folgt ein Vokal auf b; dadurch wird der Endlaut besser erkennbar."
+			"explanation": "Sprich „das gelbe Blatt“: Jetzt hörst du das b. Bei „gelb“ klingt es wie p."
 		},
-		"takeaway": "Eine Prüfform muss wirklich zum Wort gehören; Verlängern klärt Endlaute, Ableiten kann verwandte Schreibungen mit ä oder äu erklären.",
+		"takeaway": "Mach das Wort länger, dann hörst du den letzten Buchstaben. Ein Verwandter mit a oder au erklärt ä und äu.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
 				"prompt": "Welche Form prüft den Endlaut von gelb?",
 				"answer": "gelbes Blatt",
 				"options": ["gelbes Blatt", "blau"],
-				"feedback": "In gelbes folgt auf b ein Vokal, sodass der Konsonant besser hörbar wird."
+				"feedback": "In „gelbes“ kommt nach dem b noch ein Vokal. Dann hörst du es deutlich."
 			},
 			{
 				"prompt": "Welche Ableitung erklärt bläulich?",
 				"answer": "blau",
 				"options": ["blühen", "blau"],
-				"feedback": "Wortbedeutung und Stamm verbinden bläulich mit blau, nicht nur ein ähnlicher Laut."
+				"feedback": "„Bläulich“ heißt: ein bisschen blau. Aus au wird äu. „Blühen“ klingt nur ähnlich."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Korrigiere den Endlautfehler und erkläre Räder sowie bläulich mit passenden verwandten Wörtern.",
+				"prompt": "Verbessere den Fehler am Wortende. Erkläre dann „Räder“ und „bläulich“ mit einem verwandten Wort.",
 				"model": "Die Räder sind gelb. Gelbes macht das b hörbar. Räder gehört zu Rad, bläulich zu blau; die verwandten Formen helfen bei ä und äu.",
 				"criteria": [
-					"Ich wähle eine passende Verlängerung.",
-					"Ich ordne beide Ableitungen richtig zu.",
-					"Ich beschreibe verschiedene Funktionen der Proben."
+					"Meine Verlängerung passt zum Wort.",
+					"Beide Verwandten sind richtig.",
+					"Ich weiß, wann ich verlängere und wann ich ableite."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe drei neue Beispielsätze und erkläre einer anderen Person, warum raten keine Prüfform für Räder ist.",
+				"prompt": "Schreib drei neue Beispielsätze. Erkläre jemandem, warum „raten“ bei „Räder“ nicht hilft.",
 				"model": "Das Rad steht am Rand. Die Räder sind gelb. Ein bläulicher Streifen läuft darum. Raten klingt teilweise ähnlich, hat aber eine andere Bedeutung und gehört nicht zur Wortfamilie von Rad.",
 				"criteria": [
-					"Meine Beispiele sind richtig geschrieben.",
-					"Ich verknüpfe Bedeutung und Wortfamilie.",
-					"Ich begründe die Ablehnung einer unpassenden Prüfform."
+					"Alle Wörter sind richtig geschrieben.",
+					"Bedeutung und Wortfamilie passen zusammen.",
+					"Ich erkläre, warum ein ähnlicher Klang nicht reicht."
 				]
 			}
 		}
@@ -2313,13 +2313,13 @@
 			"Gestalte eine zusammenhängende Szene mit verschiedenen Redebegleitsätzen und prüfe ihre Zeichen. Beispiel: „Ist der Raum frei?“, fragte Mina. „Warte!“, rief Jo. In beiden Fällen bleibt das Satzzeichen der Rede erhalten. Unterbricht der Begleitsatz einen Satz, setzt du beide Kommas außen: „Nach der Pause“, erklärte Jo, „ist der Raum frei.“"
 		],
 		"materialLabel": "Eigenes Übungsmaterial für Deutsch 6",
-		"material": "Szene ohne Redezeichen:\nMina fragte Ist der Raum frei\nWarte rief Jo\nNach der Pause erklärte Jo ist der Raum frei\nAufgabe: Frage, Ausruf und unterbrochene Aussage unterscheiden.",
+		"material": "Szene ohne Redezeichen:\nMina fragte Ist der Raum frei\nWarte rief Jo\nNach der Pause erklärte Jo ist der Raum frei\nEine Frage, ein Ausruf und ein unterbrochener Satz: Alle Zeichen fehlen.",
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "„Ist der Raum frei?“ fragte Mina.",
-			"explanation": "Das Fragezeichen bleibt in der Rede; danach schließen Anführungszeichen und Komma die Rede an den Begleitsatz an."
+			"explanation": "Das Fragezeichen gehört zu Minas Frage. Dann kommen das Anführungszeichen oben und das Komma."
 		},
-		"takeaway": "Frage- und Ausrufezeichen bleiben in der Rede; ein nachgestellter Begleitsatz wird außerhalb der Anführungszeichen mit Komma angeschlossen.",
+		"takeaway": "Frage- und Ausrufezeichen bleiben in der Rede. Kommt danach „fragte Mina“, trennt ein Komma.",
 		"lehrplan": "D6 LB 4.3, 3.2",
 		"cases": [
 			{
@@ -2329,7 +2329,7 @@
 					"„Ist der Raum frei?“, fragte Mina.",
 					"„Ist der Raum frei“, fragte Mina?"
 				],
-				"feedback": "Das Fragezeichen gehört zur direkten Frage; das anschließende Komma steht außerhalb der Rede."
+				"feedback": "Mina fragt, also steht das Fragezeichen in der Rede. „Fragte Mina“ ist selbst keine Frage."
 			},
 			{
 				"prompt": "Wie setzt sich die unterbrochene Aussage fort?",
@@ -2338,26 +2338,26 @@
 					"„Nach der Pause“, erklärte Jo „Ist der Raum frei.“",
 					"„Nach der Pause“, erklärte Jo, „ist der Raum frei.“"
 				],
-				"feedback": "Die Kommas grenzen den eingeschobenen Begleitsatz ab; derselbe Satz geht hier klein weiter."
+				"feedback": "Jo sagt nur einen einzigen Satz. Darum geht er nach der Unterbrechung klein weiter, mit Kommas auf beiden Seiten."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Setze in allen drei Zeilen die Redezeichen und erkläre die Zeichenfolge beim nachgestellten Fragesatz.",
+				"prompt": "Setze in allen drei Zeilen die Redezeichen. Erkläre dann die Zeichen in der Zeile mit der Frage.",
 				"model": "„Ist der Raum frei?“, fragte Mina.\n„Warte!“, rief Jo.\n„Nach der Pause“, erklärte Jo, „ist der Raum frei.“\nNach der Frage folgen Fragezeichen, schließendes Anführungszeichen und Komma vor dem Begleitsatz.",
 				"criteria": [
-					"Ich unterscheide Frage und Ausruf.",
-					"Ich setze beide Kommas beim Einschub.",
-					"Ich erkläre eine Zeichenfolge richtig."
+					"Frage und Ausruf haben das richtige Zeichen.",
+					"Bei der Unterbrechung stehen zwei Kommas.",
+					"Ich erkläre die Zeichen der Reihe nach."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe die Auskunft einmal als sachlichen Bericht und einmal als kurze Dialogszene mit Frage und eingeschobenem Begleitsatz. Begründe, wofür die genaue Redeform nützlich ist.",
+				"prompt": "Schreib die Auskunft einmal als sachlichen Bericht und einmal als kleines Gespräch mit einer Frage und einer Unterbrechung. Wozu braucht man die wörtliche Rede?",
 				"model": "Bericht: Jo teilte mit, dass der Raum nach der Pause frei ist. Dialog: „Wann können wir hinein?“, fragte Mina. „Nach der Pause“, antwortete Jo, „ist der Raum frei.“ Der Bericht fasst den Inhalt zusammen; der Dialog lässt die Nachfrage und Jos Formulierung hörbar werden.",
 				"criteria": [
-					"Ich unterscheide zusammenfassendes Berichten und direkte Rede.",
-					"Die Dialogzeichen stimmen.",
-					"Ich erkläre den Nutzen der gewählten Form."
+					"Im Bericht spricht niemand selbst.",
+					"Alle Redezeichen stimmen.",
+					"Ich erkläre, was die wörtliche Rede besser kann."
 				]
 			}
 		}
@@ -2378,9 +2378,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Zwischen der und Regen.",
-			"explanation": "Der vorangestellte Nebensatz endet bei aufhört und wird vom folgenden Hauptsatz abgegrenzt."
+			"explanation": "Bis „aufhört“ geht der Nebensatz mit „wenn“. Dort setzt du das Komma."
 		},
-		"takeaway": "Grenze Nebensätze ab und unterscheide Satzverknüpfungen von einfachen Aufzählungen; bestimme zuerst den Satzbau.",
+		"takeaway": "Such zuerst die Verben: So findest du die Teilsätze. Zwischen Teilsätzen und in Aufzählungen stehen Kommas, vor „und“ nicht.",
 		"lehrplan": "D6 LB 4.3, 4.2",
 		"cases": [
 			{
@@ -2390,7 +2390,7 @@
 					"Wenn der Regen aufhört, tragen wir Papier, Stifte und Kleber hinaus.",
 					"Wenn der Regen aufhört tragen wir Papier, Stifte, und Kleber hinaus."
 				],
-				"feedback": "Die erste Satzgrenze braucht ein Komma; die einfache Aufzählung benötigt vor und keines."
+				"feedback": "Nach „aufhört“ endet der Nebensatz, da steht ein Komma. In der Aufzählung steht vor „und“ keines."
 			},
 			{
 				"prompt": "Wo steht das Komma im letzten Satz?",
@@ -2399,26 +2399,26 @@
 					"Nur zwischen den Wörtern die und Tür.",
 					"Vor aber zwischen den beiden Hauptsätzen."
 				],
-				"feedback": "Aber verbindet hier zwei vollständige Hauptsätze und wird durch ein Komma abgegrenzt."
+				"feedback": "„Aber“ zeigt einen Gegensatz. Davor steht immer ein Komma."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Setze alle notwendigen Kommas im Entwurf. Benenne für drei Stellen jeweils den Grund.",
+				"prompt": "Setze alle fehlenden Kommas im Entwurf. Erkläre bei drei Stellen, warum dort eines steht.",
 				"model": "Wenn der Regen aufhört, tragen wir Papier, Stifte und Kleber hinaus. Jo wartet drinnen, weil die Plakate noch trocknen. Mina holt den Wagen, aber die Tür ist verschlossen. Gründe: Nebensatzgrenze, Aufzählung und Hauptsatzverbindung mit aber.",
 				"criteria": [
-					"Ich bestimme die Satzgrenzen.",
-					"Ich erkenne die einfache Aufzählung.",
-					"Ich begründe verschiedene Kommafunktionen."
+					"Ich finde das Ende der Nebensätze.",
+					"Ich erkenne die Aufzählung.",
+					"Ich nenne verschiedene Gründe."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe für einen neuen Ablauf eine Satzreihe mit aber und zwei Satzgefüge: einmal mit voran-, einmal mit nachgestelltem Nebensatz. Erkläre, wie die Verknüpfungen den Sinn ordnen.",
+				"prompt": "Schreib drei Sätze: einen mit „aber“, einen mit dem Nebensatz vorne und einen mit dem Nebensatz hinten. Erkläre, was die Bindewörter bedeuten.",
 				"model": "Wir wollen draußen lesen, aber der Hof ist nass. Wenn die Bänke trocken sind, beginnen wir dort. Jo holt die Bücher, weil die Gruppe warten muss. Aber zeigt den Gegensatz; wenn nennt die Bedingung und weil den Grund.",
 				"criteria": [
-					"Meine drei Satzverbindungen sind verschieden.",
-					"Ich setze die Kommas nach dem Satzbau.",
-					"Ich erkläre die Bedeutungsbeziehungen."
+					"Meine drei Sätze sind verschieden gebaut.",
+					"Alle Kommas stimmen.",
+					"Ich erkläre jedes Bindewort."
 				]
 			}
 		}
@@ -2439,9 +2439,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Eine vorgeschlagene Zeitform des Verbs lesen.",
-			"explanation": "Der Zusammenhang am Koffer legt die Verschlussbedeutung nahe."
+			"explanation": "Am Koffer kann nur ein Schloss zum Zusperren sein. Ein Schloss für Könige passt dort nicht hin."
 		},
-		"takeaway": "Ein Nachschlagewort kann mehrere Bedeutungen haben; nur eine zum Zusammenhang passende Bedeutung oder Ersetzung hilft deinem Text.",
+		"takeaway": "Ein Wort kann mehrere Bedeutungen haben. Setz deinen Fund in den Satz ein und prüfe, ob er passt.",
 		"lehrplan": "D6 LB 4.3, 3.3, 4.2",
 		"cases": [
 			{
@@ -2451,32 +2451,32 @@
 					"Eine Vorrichtung zum Verschließen.",
 					"Ein herrschaftliches Gebäude im Koffer."
 				],
-				"feedback": "Koffer und Verschließen bestimmen die gemeinte Bedeutung des mehrdeutigen Nomens."
+				"feedback": "Lies den ganzen Satz: Ein Gebäude hat in keinem Koffer Platz."
 			},
 			{
 				"prompt": "Welches Ersatzwort ist für prüft hier passend?",
 				"answer": "kontrolliert",
 				"options": ["spaziert", "kontrolliert"],
-				"feedback": "Das Ersatzwort muss die Handlung im konkreten Satz sinnvoll wiedergeben."
+				"feedback": "Setz das Wort in den Satz ein. „Sie kontrolliert das Schloss“ ergibt Sinn, „spaziert“ nicht."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe den Satz mit einem passenden Ersatz für prüft und erkläre die gewählte Bedeutung von Schloss.",
+				"prompt": "Schreib den Satz mit einem anderen Wort für „prüft“. Erkläre auch, was „Schloss“ hier bedeutet.",
 				"model": "Vor der Fahrt kontrolliert Mina das Schloss am Koffer. Schloss bezeichnet hier den Verschluss; die Gebäudebedeutung passt nicht zum Koffer.",
 				"criteria": [
-					"Mein Ersatz erhält den Sinn.",
-					"Ich wähle die passende Bedeutung.",
-					"Ich begründe mit dem Satzkontext."
+					"Der Satz bedeutet noch dasselbe.",
+					"Ich nehme die richtige Bedeutung.",
+					"Ich begründe es mit dem Satz."
 				]
 			},
 			"2": {
-				"prompt": "Verfasse zwei Sätze zu den verschiedenen Bedeutungen von Schloss. Erkläre anschließend, warum eine Synonymliste allein noch keine fertige Überarbeitung ist.",
+				"prompt": "Schreib zwei Sätze, in denen „Schloss“ Verschiedenes bedeutet. Erkläre, warum eine Liste mit ähnlichen Wörtern allein nicht reicht.",
 				"model": "Die Klasse besichtigt ein Schloss. Mina schließt das Schloss am Koffer. Ein Ersatz wie Palast kann zum ersten Satz passen, aber nicht zum zweiten. Ich muss jede vorgeschlagene Ersetzung an Bedeutung und Satzbau prüfen.",
 				"criteria": [
-					"Meine beiden Sätze machen den Bedeutungsunterschied klar.",
-					"Ich prüfe einen möglichen Ersatz im Kontext.",
-					"Ich erkläre eine Grenze des Nachschlagewerks."
+					"Man merkt den Unterschied sofort.",
+					"Ich setze ein Ersatzwort zur Probe ein.",
+					"Ich sage, was die Liste nicht weiß."
 				]
 			}
 		},
@@ -2498,9 +2498,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Merkwörter weiter ausschließlich mit der Artikelprobe prüfen.",
-			"explanation": "Die Fehleranalyse zeigt, welche Strategie greift und welche Fehlerart noch eine andere Hilfe braucht."
+			"explanation": "Bei Nomen hilft die Artikelprobe schon. Merkwörter brauchen eine andere Übung."
 		},
-		"takeaway": "Vergleiche möglichst ähnliche Aufgaben, ordne Fehlerarten und prüfe jede gewählte Strategie später an neuen Beispielen.",
+		"takeaway": "Sortiere deine Fehler nach Arten. Übe für jede Art passend und teste dich später mit neuen Wörtern.",
 		"lehrplan": "D6 LB 4.3, 3.3",
 		"cases": [
 			{
@@ -2510,7 +2510,7 @@
 					"Nomenfehler gingen zurück; die anderen beiden Fehlerarten blieben in der Anzahl gleich.",
 					"Alle Fehlerarten wurden sicher vollständig beherrscht."
 				],
-				"feedback": "Nur die Nomenzahl sinkt; die übrigen Angaben erlauben keine Behauptung vollständiger Beherrschung."
+				"feedback": "Nur bei den Nomen ist die Zahl kleiner geworden. Die beiden anderen Zahlen sind noch gleich."
 			},
 			{
 				"prompt": "Welche Ergänzung passt zum Übungsplan?",
@@ -2519,26 +2519,26 @@
 					"Unverändert nur Artikelproben üben und die Merkwörter ignorieren.",
 					"Merkwörter gezielt nachschlagen und später in neuen Sätzen ohne Vorlage prüfen."
 				],
-				"feedback": "Eine andere Fehlerart braucht eine passende andere Strategie und eine spätere Erfolgskontrolle."
+				"feedback": "Merkwörter kann man nicht mit einer Probe lösen. Man schlägt sie nach, übt sie und testet sich später."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Vergleiche A und B und formuliere eine vorsichtige Bewertung sowie einen nächsten Übungsschritt.",
+				"prompt": "Vergleiche A und B. Was ist besser geworden, was nicht? Nenne den nächsten Schritt beim Üben.",
 				"model": "Die Nomenfehler sinken von drei auf einen. Endlaut- und Merkwortfehler bleiben gleich häufig. Ich übe deshalb zusätzlich die Merkwörter und prüfe sie in neuen Sätzen; dauerhaft sicher ist die Schreibung damit noch nicht belegt.",
 				"criteria": [
 					"Meine Zahlen stimmen.",
-					"Ich unterscheide beobachteten Fortschritt und sichere Beherrschung.",
-					"Mein nächster Schritt passt zur offenen Fehlerart."
+					"Ich behaupte nicht, dass schon alles sicher sitzt.",
+					"Mein nächster Schritt passt zu den Fehlern, die noch da sind."
 				]
 			},
 			"2": {
-				"prompt": "Erstelle einen Wochenplan mit einer Strategie für jede Fehlerart und einer abschließenden Auswertung an einem neuen vergleichbaren Text.",
+				"prompt": "Mach einen Übungsplan für eine Woche mit einer Hilfe für jede Fehlerart. Am Ende steht ein Test mit einem neuen Text.",
 				"model": "Nomen prüfe ich mit Begleitern, Endlaute durch passende Verlängerungen. Merkwörter schlage ich nach und übe sie ohne Vorlage. Am Ende schreibe ich einen neuen ähnlich langen Text, ordne die Fehlerarten erneut und entscheide, welche Strategie ich fortsetze oder verändere.",
 				"criteria": [
-					"Ich ordne jeder Fehlerart eine geeignete Hilfe zu.",
-					"Ich prüfe an neuen Beispielen.",
-					"Ich plane eine begründete Anpassung statt bloßer Wiederholung."
+					"Jede Fehlerart hat eine passende Hilfe.",
+					"Ich teste mich mit neuen Wörtern.",
+					"Ich sage, was ich danach ändere."
 				]
 			}
 		},
@@ -2560,9 +2560,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "mit der kleine Hund",
-			"explanation": "„Mit“ verlangt den Dativ; Artikel und Adjektiv passen sich entsprechend an."
+			"explanation": "Nach „mit“ steht immer der Dativ: dem Hund. Das Adjektiv bekommt die Endung -en."
 		},
-		"takeaway": "Prüfe die Präposition und den Zusammenhang; passe Artikel, Nomen und Adjektiv an den verlangten Fall an.",
+		"takeaway": "Schau auf das kleine Wort davor: Es bestimmt den Fall. Bei „in“ oder „auf“ frag „Wo?“ oder „Wohin?“.",
 		"lehrplan": "D6 LB 4.2",
 		"cases": [
 			{
@@ -2572,32 +2572,32 @@
 					"Ich lege das Buch in die Tasche."
 				],
 				"answer": "Das Buch liegt in der Tasche.",
-				"feedback": "Liegen bezeichnet hier die Lage; legen nennt das Ziel einer Handlung."
+				"feedback": "Frag „Wo?“: Das Buch liegt in der Tasche. Bei „Wohin?“ bewegt es sich noch."
 			},
 			{
 				"prompt": "Welche Wortart hat „weil“ im letzten Satz?",
 				"options": ["Präposition.", "Konjunktion."],
 				"answer": "Konjunktion.",
-				"feedback": "Weil verbindet Haupt- und Nebensatz, statt eine Nomengruppe mit einem Fall einzuleiten."
+				"feedback": "„Weil“ verbindet zwei Sätze. Eine Präposition steht vor einem Nomen, zum Beispiel „in der Tasche“."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe je einen Satz mit „mit“ und „für“. Verwende „der kleine Hund“ in der richtigen Form.",
+				"prompt": "Schreib einen Satz mit „mit“ und einen mit „für“. Benutze „der kleine Hund“ in der richtigen Form.",
 				"model": "Ich spiele mit dem kleinen Hund. Ich kaufe Futter für den kleinen Hund.",
 				"criteria": [
-					"Ich verwende mit und für.",
-					"Meine Kasusformen passen.",
-					"Ich passe auch das Adjektiv an."
+					"Beide Wörter kommen vor.",
+					"Der Fall stimmt.",
+					"Auch das Adjektiv hat die richtige Endung."
 				]
 			},
 			"2": {
-				"prompt": "Erkläre die Fälle in „Ich laufe im Park“ und „Ich laufe in den Park“. Ergänze je eine alternative Form mit einem Adjektiv.",
+				"prompt": "Erkläre die Fälle in „Ich laufe im Park“ und „Ich laufe in den Park“. Schreib beide noch einmal mit einem Adjektiv.",
 				"model": "Im Park: Ort, Dativ, im großen Park. In den Park: Ziel, Akkusativ, in den großen Park. Dass in beiden Sätzen eine Bewegung vorkommt, entscheidet den Fall nicht allein.",
 				"criteria": [
-					"Ich unterscheide Ort und Ziel.",
-					"Ich bezeichne die Fälle richtig.",
-					"Ich widerlege die bloße Bewegungsregel."
+					"Ich trenne Ort und Ziel.",
+					"Ich nenne beide Fälle richtig.",
+					"Ich weiß: Bewegung allein sagt noch nichts über den Fall."
 				]
 			}
 		},
@@ -2618,9 +2618,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Beide Handlungen sind sicher gleichzeitig.",
-			"explanation": "Das Plusquamperfekt „hatte gefunden“ zeigt hier die vorherige Handlung."
+			"explanation": "„Hatte gefunden“ war vor „ankam“. Als Ben kommt, hat Mina den Schlüssel schon."
 		},
-		"takeaway": "Nutze Plusquamperfekt für Vorzeitigkeit in der Vergangenheit und Futur I für passende Zukunftsaussagen.",
+		"takeaway": "Was noch früher war, steht im Plusquamperfekt: „hatte verloren“. Was erst kommt, steht im Futur I: „wird suchen“.",
 		"lehrplan": "D6 LB 4.2, 3.2",
 		"cases": [
 			{
@@ -2630,32 +2630,32 @@
 					"Er hat den Schlüssel verloren."
 				],
 				"answer": "Er hatte den Schlüssel verloren.",
-				"feedback": "„Hatte verloren“ ist Plusquamperfekt; „hat verloren“ ist Perfekt."
+				"feedback": "Das Plusquamperfekt erkennst du an „hatte“ oder „war“. Mit „hat“ ist es Perfekt."
 			},
 			{
 				"prompt": "Welche Form ist Futur I?",
 				"options": ["Er wurde ein Schild.", "Er wird ein Schild anhängen."],
 				"answer": "Er wird ein Schild anhängen.",
-				"feedback": "Eine Form von werden verbindet sich im Futur I mit dem Infinitiv."
+				"feedback": "Futur I heißt: „wird“ und dazu die Grundform, hier „anhängen“."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Verbinde Verlust und Fund im Präteritum mit einem Rückblick im Plusquamperfekt.",
+				"prompt": "Ben verliert den Schlüssel und findet ihn wieder. Erzähl den Fund im Präteritum und den Verlust im Plusquamperfekt.",
 				"model": "Ben fand den Schlüssel am Tor. Vorher hatte er ihn verloren.",
 				"criteria": [
-					"Ich ordne die Handlungen richtig.",
+					"Man versteht, was zuerst war.",
 					"Der Fund steht im Präteritum.",
-					"Der frühere Verlust steht im Plusquamperfekt."
+					"Der Verlust steht im Plusquamperfekt."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe eine Rückblende und danach einen Vorsatz für morgen im Futur I. Erkläre die Reihenfolge.",
+				"prompt": "Schreib einen Rückblick und danach, was morgen passieren wird. Erkläre die Reihenfolge.",
 				"model": "Als Ben den Schlüssel wiederfand, hatte er lange gesucht. Morgen wird er ein Namensschild anhängen. Das Suchen lag vor dem Fund; der Vorsatz bezieht sich auf die Zukunft.",
 				"criteria": [
-					"Ich bilde beide neuen Zeitformen.",
-					"Ich erkläre die Zeitbezüge.",
-					"Meine Verknüpfung ist verständlich."
+					"Beide Zeitformen stimmen.",
+					"Ich erkläre, was früher und was später ist.",
+					"Man versteht den Zusammenhang."
 				]
 			}
 		},
@@ -2676,9 +2676,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Die Kinder sortieren die Bücher.",
-			"explanation": "„Werden sortiert“ besteht aus Hilfsverb und Partizip; „werden sortieren“ ist hier Futur I."
+			"explanation": "Mit den Büchern geschieht etwas: Sie „werden sortiert“. „Werden sortieren“ ist dagegen Futur I."
 		},
-		"takeaway": "Prüfe werden plus Partizip für das Vorgangspassiv; werden plus Infinitiv kann Futur I sein.",
+		"takeaway": "Aktiv: Jemand tut etwas. Passiv: Mit etwas geschieht etwas, „wird geöffnet“. „Wird öffnen“ ist dagegen Futur I.",
 		"lehrplan": "D6 LB 4.2, 3.2",
 		"cases": [
 			{
@@ -2688,7 +2688,7 @@
 					"Immer nur die Namen der Kinder."
 				],
 				"answer": "Der Vorgang an den Büchern.",
-				"feedback": "Das Passiv setzt hier die Bücher und das Sortieren in den Vordergrund."
+				"feedback": "Im Passiv ist wichtig, was mit den Büchern geschieht. Wer es tut, kann man weglassen."
 			},
 			{
 				"prompt": "Welche Passivumformung nennt die handelnde Person weiterhin?",
@@ -2697,26 +2697,26 @@
 					"Die Tür wird von Mina geöffnet."
 				],
 				"answer": "Die Tür wird von Mina geöffnet.",
-				"feedback": "Die Von-Gruppe nennt Mina ausdrücklich als Handelnde; im Passiv ohne diese Ergänzung bleibt die Person ungenannt."
+				"feedback": "„Von Mina“ verrät, wer es tut. Ohne diese zwei Wörter erfährt man es nicht."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Forme „Mina öffnet die Tür“ ins Passiv um. Nenne das neue Subjekt.",
+				"prompt": "Forme „Mina öffnet die Tür“ ins Passiv um. Schreib dazu, was jetzt das Subjekt ist.",
 				"model": "Die Tür wird von Mina geöffnet. Das Subjekt im Passiv ist „die Tür“.",
 				"criteria": [
-					"Ich verwende werden und Partizip.",
-					"Ich erhalte die Handlung.",
-					"Ich bestimme das neue Subjekt."
+					"Ich benutze „wird“ und das Partizip.",
+					"Es passiert noch dasselbe.",
+					"Ich nenne das neue Subjekt."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere je einen Aktiv- und Passivsatz über die Buchausgabe. Erkläre, in welcher Situation du welche Form wählst.",
+				"prompt": "Schreib einen Satz im Aktiv und einen im Passiv über die Buchausgabe. Wann nimmst du welchen?",
 				"model": "Aktiv: Der Büchereidienst gibt die Bücher aus. Passiv: Die Bücher werden vom Büchereidienst ausgegeben. Für die Zuständigkeit nenne ich zuerst den Dienst; für den Ablauf hebe ich die Ausgabe hervor.",
 				"criteria": [
-					"Meine beiden Sätze beschreiben dasselbe.",
-					"Meine Verbformen stimmen.",
-					"Ich begründe die Wirkung der Formwahl."
+					"Beide Sätze erzählen dasselbe.",
+					"Die Verbformen stimmen.",
+					"Ich erkläre, wann welcher Satz besser passt."
 				]
 			}
 		},
@@ -2737,9 +2737,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Lies bitte draußen!",
-			"explanation": "Der Wenn-Satz nennt hier die Voraussetzung für das Lesen im Freien."
+			"explanation": "„Wenn“ nennt eine Bedingung: Nur bei trockenem Wetter geht es nach draußen."
 		},
-		"takeaway": "Wähle Satzart und Konjunktion passend zu Information, Grund, Zeit oder Bedingung.",
+		"takeaway": "„Weil“ nennt den Grund, „als“ die Zeit, „wenn“ die Bedingung. Das Verb rückt im Nebensatz ans Ende.",
 		"lehrplan": "D6 LB 4.2, 4.3",
 		"cases": [
 			{
@@ -2749,32 +2749,32 @@
 					"Wir bleiben drinnen, als es regnet."
 				],
 				"answer": "Wir bleiben drinnen, weil es regnet.",
-				"feedback": "Weil stellt hier den passenden Begründungszusammenhang her."
+				"feedback": "Frag „Warum?“: weil es regnet. „Weil“ nennt immer den Grund."
 			},
 			{
 				"prompt": "Welche Form ist eine höfliche Aufforderung?",
 				"options": ["Das Buch liegt dort.", "Gib mir bitte das Buch."],
 				"answer": "Gib mir bitte das Buch.",
-				"feedback": "Die erste Form bittet um eine Handlung, die zweite informiert über einen Ort."
+				"feedback": "„Gib mir bitte …“ ist eine Bitte. „Das Buch liegt dort“ sagt nur, wo etwas ist."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Verbinde die drei Satzpaare mit weil, als und wenn. Setze Kommas.",
+				"prompt": "Verbinde die drei Satzpaare mit „weil“, „als“ und „wenn“. Vergiss die Kommas nicht.",
 				"model": "Weil es regnet, bleiben wir drinnen. Als die Pause begann, holten wir die Bücher. Wenn es trocken bleibt, lesen wir draußen.",
 				"criteria": [
-					"Meine Konjunktionen passen zum Sinn.",
-					"Meine finiten Verben stehen im Nebensatz am Ende.",
-					"Ich grenze die Nebensätze ab."
+					"Jedes Bindewort passt zum Sinn.",
+					"Im Nebensatz steht das Verb am Ende.",
+					"Alle Kommas sind da."
 				]
 			},
 			"2": {
-				"prompt": "Formuliere für eine neue Leseaktion eine Information, eine höfliche Aufforderung und ein Satzgefüge mit einer Bedingung. Begründe die Formen.",
+				"prompt": "Schreib für eine neue Leseaktion eine Information, eine höfliche Bitte und einen Satz mit „wenn“. Erkläre, wozu jeder Satz da ist.",
 				"model": "Die Leseaktion beginnt morgen. Bring bitte dein Buch mit. Wenn es regnet, treffen wir uns in der Aula. Der erste Satz informiert, der zweite bittet um eine Handlung, der dritte nennt die Ausweichbedingung.",
 				"criteria": [
-					"Ich verwende drei verschiedene Aufgaben der Sätze.",
-					"Mein Satzgefüge ist korrekt.",
-					"Ich erkläre die Wirkung."
+					"Jeder Satz hat eine andere Aufgabe.",
+					"Komma und Verb stimmen im Satz mit „wenn“.",
+					"Ich erkläre, wie die Sätze wirken."
 				]
 			}
 		},
@@ -2795,16 +2795,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Beim Leisen lesen entdecke Ich etwas neues.",
-			"explanation": "Lesen und Neues werden hier nominal gebraucht; leisen beschreibt das nominalisierte Lesen."
+			"explanation": "Nach „beim“ wird „Lesen“ zum Nomen, nach „etwas“ auch „Neues“. „Leisen“ ist nur ein Adjektiv dazu."
 		},
-		"takeaway": "Prüfe den nominalen Gebrauch und schreibe die direkte Höflichkeitsanrede Sie, Ihnen und Ihr groß.",
+		"takeaway": "Nach „das“, „beim“ oder „etwas“ werden Verben und Adjektive zu Nomen: groß. Auch das höfliche „Sie“ und „Ihr“ ist groß.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
 				"prompt": "Welches „lesen“ bleibt klein?",
 				"options": ["Wir lesen heute.", "Das Lesen hilft."],
 				"answer": "Wir lesen heute.",
-				"feedback": "Im ersten Satz ist lesen eine Verbform; im zweiten ist es nominalisiert."
+				"feedback": "„Wir lesen“ sagt, was wir tun. Das ist ein Verb. Mit „das“ davor wird „Lesen“ zum Nomen."
 			},
 			{
 				"prompt": "Welche Anrede passt an Frau Kaya?",
@@ -2813,26 +2813,26 @@
 					"Können Sie mir Ihr Buch zeigen?"
 				],
 				"answer": "Können Sie mir Ihr Buch zeigen?",
-				"feedback": "Sie und Ihr sind hier direkte Höflichkeitsanreden."
+				"feedback": "Wer jemanden höflich anredet, schreibt „Sie“ und „Ihr“ groß."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Korrigiere die drei Zeilen des Materials und begründe zwei Großschreibungen.",
+				"prompt": "Verbessere die drei Zeilen. Erkläre dann zwei Wörter, die man großschreibt.",
 				"model": "Wir lesen. Das Lesen macht Spaß. Ich entdecke etwas Neues. Können Sie mir Ihr Buch zeigen, Frau Kaya? Lesen ist nominalisiert, Sie ist eine Höflichkeitsanrede.",
 				"criteria": [
-					"Ich unterscheide Verb und Nomen.",
-					"Ich erkenne das nominalisierte Adjektiv.",
-					"Ich schreibe die Anrede richtig."
+					"Ich trenne Verb und Nomen.",
+					"Ich erkenne das Adjektiv, das zum Nomen wurde.",
+					"Die höfliche Anrede ist groß."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe eine kurze höfliche E-Mail mit einer Nominalisierung eines Verbs und eines Adjektivs. Erkläre die Schreibungen.",
+				"prompt": "Schreib eine kurze höfliche E-Mail. Darin wird ein Verb zum Nomen und ein Adjektiv auch. Erkläre, warum du sie großschreibst.",
 				"model": "Guten Tag Frau Kaya,\nbeim Lesen habe ich etwas Neues entdeckt. Können Sie uns morgen Ihr Buch zeigen?\nViele Grüße\nSam\n\nLesen und Neues sind nominalisiert; Sie und Ihr sprechen die Empfängerin höflich direkt an.",
 				"criteria": [
-					"Ich verwende beide Nominalisierungen.",
-					"Meine Anrede passt zur Person.",
-					"Ich begründe die Großschreibung."
+					"Beide neuen Nomen kommen vor.",
+					"Die Anrede passt zur Person.",
+					"Ich begründe die großen Buchstaben."
 				]
 			}
 		},
@@ -2853,16 +2853,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "beide Formen sind hier gleich möglich",
-			"explanation": "Hier leitet die Konjunktion einen Nebensatz ein; dieses, jenes oder welches passt nicht."
+			"explanation": "Setz „dieses“ oder „welches“ ein: Das klingt falsch. Also schreibst du „dass“ mit ss."
 		},
-		"takeaway": "Prüfe jedes das oder dass nach seiner Funktion; ein Komma ist keine Schreibregel für ss.",
+		"takeaway": "Setz „dieses“, „jenes“ oder „welches“ ein. Passt eines davon, schreibst du „das“. Sonst schreibst du „dass“.",
 		"lehrplan": "D6 LB 4.3, 4.2",
 		"cases": [
 			{
 				"prompt": "Welche Probe passt zu „das Heft“?",
 				"options": ["dieses Heft", "dass Heft"],
 				"answer": "dieses Heft",
-				"feedback": "Ein Artikel lässt sich hier durch dieses ersetzen."
+				"feedback": "„Dieses Heft“ klingt richtig. Dann schreibst du „das“ mit einem s."
 			},
 			{
 				"prompt": "Was zeigt „Das Heft, das dort liegt“?",
@@ -2871,26 +2871,26 @@
 					"Nach einem Komma kann auch das stehen."
 				],
 				"answer": "Nach einem Komma kann auch das stehen.",
-				"feedback": "Die Funktion, nicht das Komma allein, entscheidet über das oder dass."
+				"feedback": "„Das Heft, welches dort liegt“ klingt richtig, also „das“. Auf das Komma allein ist kein Verlass."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Ergänze alle Lücken im Material. Nenne bei der letzten Zeile beide Funktionen.",
+				"prompt": "Fülle alle Lücken. Erkläre in der letzten Zeile, warum dort beide Wörter vorkommen.",
 				"model": "Ich hoffe, dass du kommst. Das Heft, das dort liegt, ist meines. Ich weiß, dass das Heft neu ist. In der letzten Zeile ist dass die Konjunktion und das der Artikel zu Heft.",
 				"criteria": [
 					"Ich prüfe jede Lücke einzeln.",
-					"Ich unterscheide Konjunktion und Artikel.",
-					"Ich verwende eine passende Probe."
+					"Ich trenne Bindewort und Artikel.",
+					"Ich zeige meine Probe."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe einen Satz, in dem dass und das direkt nacheinander stehen. Erkläre, warum beide Formen nötig sind.",
+				"prompt": "Schreib einen Satz, in dem „dass“ und „das“ direkt nebeneinander stehen. Erkläre, warum man beide braucht.",
 				"model": "Ich glaube, dass das Buch dir gefällt. Dass leitet den Nebensatz ein; das begleitet Buch und kann durch dieses ersetzt werden.",
 				"criteria": [
 					"Mein Satz ist vollständig.",
-					"Die beiden Schreibungen stimmen.",
-					"Meine Erklärung bezieht sich auf die Funktion."
+					"Beide Wörter sind richtig geschrieben.",
+					"Ich erkläre, welche Aufgabe jedes Wort hat."
 				]
 			}
 		},
@@ -2911,16 +2911,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ich möchte Rad Fahren.",
-			"explanation": "Rad bleibt in dieser Verbindung ein eigenständiges Nomen und wird vom Verb getrennt geschrieben."
+			"explanation": "„Rad“ ist hier ein eigenes Nomen: Man schreibt es groß und getrennt vom Verb."
 		},
-		"takeaway": "Prüfe Eigenständigkeit mit Erweiterung und Umstellung und schlage unklare Verbindungen nach.",
+		"takeaway": "Passt ein Adjektiv oder ein Artikel dazwischen, schreibst du getrennt. Im Zweifel schlägst du nach.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
 				"prompt": "Welche Verbindung ist ein zusammengesetztes Nomen?",
 				"options": ["Haustür", "Buch lesen"],
 				"answer": "Haustür",
-				"feedback": "Haustür hat Tür als Grundwort; Buch lesen verbindet Nomen und Verb."
+				"feedback": "Eine Haustür ist eine Tür, also ein Nomen aus zwei Nomen. Bei „Buch lesen“ steht hinten ein Verb."
 			},
 			{
 				"prompt": "Was tust du bei einem unklaren Sonderfall?",
@@ -2929,26 +2929,26 @@
 					"Im Wörterbuch den passenden Gebrauch nachschlagen."
 				],
 				"answer": "Im Wörterbuch den passenden Gebrauch nachschlagen.",
-				"feedback": "Die einfachen Proben ersetzen nicht die Prüfung aller besonderen Schreibungen."
+				"feedback": "Manche Wörter halten sich nicht an die Proben. Dann hilft nur das Wörterbuch."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Zeige an „Rad fahren“ eine Erweiterung und bestimme das Grundwort von „Haustür“.",
+				"prompt": "Zeig an „Rad fahren“, dass „Rad“ ein eigenes Wort ist. Nenne dann das Grundwort von „Haustür“.",
 				"model": "Ich fahre mit dem roten Rad. Rad ist hier ein eigenständiges Nomen. In Haustür ist Tür das Grundwort: Es ist eine Tür.",
 				"criteria": [
-					"Ich zeige eine sinnvolle Erweiterung.",
-					"Ich erkläre die Eigenständigkeit.",
-					"Ich benenne das Grundwort."
+					"Mein eingeschobenes Wort passt.",
+					"Ich erkläre, warum man getrennt schreibt.",
+					"Ich nenne das Grundwort."
 				]
 			},
 			"2": {
-				"prompt": "Erkläre den Unterschied zwischen „Fußball spielen“ und „Fußballspiel“. Formuliere jeweils einen Satz.",
+				"prompt": "Erkläre den Unterschied zwischen „Fußball spielen“ und „Fußballspiel“. Schreib zu jedem einen Satz.",
 				"model": "Wir spielen Fußball. Fußball bleibt ein Nomen neben dem Verb. Das Fußballspiel beginnt. Fußballspiel ist eine Zusammensetzung mit dem Grundwort Spiel.",
 				"criteria": [
-					"Ich schreibe beide Verbindungen richtig.",
-					"Ich verwende sie in vollständigen Sätzen.",
-					"Ich begründe mit dem jeweiligen Aufbau."
+					"Beide sind richtig geschrieben.",
+					"Beide stehen in ganzen Sätzen.",
+					"Ich erkläre, wie sie gebaut sind."
 				]
 			}
 		},
@@ -2969,9 +2969,9 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "A-bend",
-			"explanation": "Seen hat zwei Silben und auf beiden Seiten bleiben mindestens zwei Buchstaben; See hat nur eine Silbe."
+			"explanation": "„Seen“ kann man in zwei Silben klatschen, und kein Buchstabe bleibt allein. „See“ hat nur eine Silbe."
 		},
-		"takeaway": "Lass Doppellaute zusammen, trenne gleiche Vokale nur an einer wirklichen Silbengrenze und stelle keinen einzelnen Vokal frei.",
+		"takeaway": "Klatsch die Silben. „Ck“, „ch“ und „äu“ bleiben zusammen, und kein Buchstabe steht allein.",
 		"lehrplan": "D6 LB 4.3",
 		"cases": [
 			{
@@ -2981,32 +2981,32 @@
 					"Jedes Wort mit A ist untrennbar."
 				],
 				"answer": "Ein einzelner Vokalbuchstabe darf nicht allein stehen.",
-				"feedback": "Die Regel bezieht sich auf den einzelnen Buchstaben, nicht auf jeden Wortanfang mit A."
+				"feedback": "Ein einzelner Buchstabe bleibt nie allein am Zeilenende stehen. Trenne „Abend“ also gar nicht."
 			},
 			{
 				"prompt": "Welche Trennung erhält den Doppellaut?",
 				"options": ["Hä-user", "Häu-ser"],
 				"answer": "Häu-ser",
-				"feedback": "Äu gehört als Doppellaut zusammen."
+				"feedback": "„Äu“ ist ein einziger Laut. Den reißt man nicht auseinander."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Notiere für die sechs Wörter erlaubte Trennungen oder „nicht trennbar“.",
+				"prompt": "Trenne die sechs Wörter oder schreib „nicht trennbar“ dazu.",
 				"model": "Abend: nicht trennbar; Häuser: Häu-ser; See: nicht trennbar; Seen: Se-en; backen: ba-cken; Ofen: nicht trennbar.",
 				"criteria": [
-					"Ich vermeide einzelne Vokalbuchstaben.",
-					"Ich halte äu und ck zusammen.",
-					"Ich unterscheide See und Seen."
+					"Kein Buchstabe steht allein.",
+					"„Äu“ und „ck“ bleiben zusammen.",
+					"Ich trenne „Seen“, aber nicht „See“."
 				]
 			},
 			"2": {
-				"prompt": "Korrigiere „A-bend“, „Se-e“ und „Hä-user“ und erkläre drei verschiedene Gründe.",
+				"prompt": "Verbessere „A-bend“, „Se-e“ und „Hä-user“. Erkläre jedes Mal, was falsch war.",
 				"model": "Abend und See bleiben ungetrennt: Bei Abend stünde A allein, See ist einsilbig. Häuser trenne ich Häu-ser, damit der Doppellaut äu zusammenbleibt.",
 				"criteria": [
-					"Ich korrigiere alle Beispiele.",
-					"Ich nenne drei passende Gründe.",
-					"Ich trenne Schreibung und Silbenzahl sorgfältig."
+					"Alle drei sind verbessert.",
+					"Ich nenne drei Gründe.",
+					"Ich zähle die Silben und achte auf die Buchstaben."
 				]
 			}
 		},
@@ -3027,16 +3027,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Ein Bild beweist jede Behauptung.",
-			"explanation": "Die Verbformulierung zeigt, wer etwas tut und in welcher Reihenfolge."
+			"explanation": "„Wir sammeln“ sagt, wer etwas tut. Im anderen Satz verstecken sich alle hinter langen Nomen."
 		},
-		"takeaway": "Vergleiche Wortwahl, Satzarten, Bild und Ton im Zusammenhang mit Absicht und Verständlichkeit.",
+		"takeaway": "Vergleiche, wie Text, Bild und Ton zusammenspielen. Mit Verben versteht man es leichter als mit langen Nomen.",
 		"lehrplan": "D6 LB 4.1, 2.4",
 		"cases": [
 			{
 				"prompt": "Welcher Text fordert direkt zum Handeln auf?",
 				"options": ["Flyer C.", "Nur Hörbeitrag A."],
 				"answer": "Flyer C.",
-				"feedback": "Die Aufforderungen „Mach mit“ und „Bring“ zeigen die Appellabsicht."
+				"feedback": "„Mach mit“ und „Bring“ sprechen dich direkt an. Der Flyer will, dass du etwas tust."
 			},
 			{
 				"prompt": "Was ergänzen die Bilder im Drehbuch B?",
@@ -3045,26 +3045,26 @@
 					"Sie können die genannten Handlungsschritte zeigen."
 				],
 				"answer": "Sie können die genannten Handlungsschritte zeigen.",
-				"feedback": "Bild und Sprache unterstützen einander; ein Bild allein erklärt nicht unbedingt die Reihenfolge."
+				"feedback": "Die Bilder zeigen, wie es geht. Was zuerst kommt, muss oft trotzdem jemand sagen."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Vergleiche A und B mit je einem sprachlichen Merkmal.",
+				"prompt": "Vergleiche A und B. Nenne bei jedem ein Merkmal der Sprache.",
 				"model": "A verwendet die Nomen Sammlung und Sortierung. B nennt wir und die Verben sammeln und ordnen; die Reihenfolge wird durch zuerst und danach deutlich. Das geplante Bild zeigt den Arbeitstisch.",
 				"criteria": [
-					"Ich benenne konkrete Wörter.",
-					"Ich erkläre die Verständlichkeit.",
-					"Ich berücksichtige die Bildidee."
+					"Ich nenne Wörter aus den Texten.",
+					"Ich sage, was man leichter versteht.",
+					"Ich denke auch an das Bild."
 				]
 			},
 			"2": {
-				"prompt": "Schreibe aus A einen verständlichen Hörtext und danach zwei Bild-Ton-Anweisungen für einen kurzen Erklärfilm.",
+				"prompt": "Mach aus A einen Hörtext, den man leicht versteht. Plane dann für einen kurzen Film zwei Bilder und den Ton dazu.",
 				"model": "Hörtext: Wir sammeln die Bücher in der Aula. Danach sortieren wir sie nach Themen. Filmplan: Erst die Abgabekiste zeigen, dazu den Sammelsatz sprechen. Dann die beschrifteten Themenstapel zeigen und den Sortiersatz sprechen.",
 				"criteria": [
-					"Mein Hörtext ist ohne Bild verständlich.",
-					"Bild und Ton passen jeweils zusammen.",
-					"Die beiden Schritte bleiben klar geordnet."
+					"Den Hörtext versteht man ohne Bild.",
+					"Bild und Ton passen zusammen.",
+					"Die Reihenfolge der Schritte ist klar."
 				]
 			}
 		},
@@ -3085,16 +3085,16 @@
 		"sourceIds": ["lehrplan"],
 		"check": {
 			"wrong": "Eine Flüssigkeit verschwindet ohne jeden Vorgang.",
-			"explanation": "Der Fachbegriff benennt den Übergang in den gasförmigen Zustand genauer als „weggehen“."
+			"explanation": "Die Flüssigkeit ist nicht weg. Sie wird langsam zu Gas und verteilt sich in der Luft."
 		},
-		"takeaway": "Erkläre Fachbegriffe im Zusammenhang und vergleiche die Verwendung von Grußformeln ohne vorschnelle Gleichsetzungen.",
+		"takeaway": "Erkläre ein Fachwort mit dem Satz, in dem es steht. Und schau genau hin: Ähnliche Wörter bedeuten nicht immer dasselbe.",
 		"lehrplan": "D6 LB 4.1",
 		"cases": [
 			{
 				"prompt": "Welche Form passt als morgendlicher Gruß an eine neue Lehrkraft?",
 				"options": ["Guten Morgen, Frau Kaya.", "Ey, du da!"],
 				"answer": "Guten Morgen, Frau Kaya.",
-				"feedback": "Die erste Form passt hier zur Person und zum formelleren Zusammenhang."
+				"feedback": "Eine neue Lehrkraft grüßt man freundlich und mit Namen. „Ey, du da!“ klingt unhöflich."
 			},
 			{
 				"prompt": "Was haben Guten Morgen und Good morning gemeinsam?",
@@ -3103,26 +3103,26 @@
 					"Sie dienen als morgendlicher Gruß."
 				],
 				"answer": "Sie dienen als morgendlicher Gruß.",
-				"feedback": "Die ähnliche Funktion bedeutet nicht gleiche Schreibung und Lautung."
+				"feedback": "Mit beiden Grüßen beginnt man den Morgen. Geschrieben und gesprochen werden sie verschieden."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Erkläre „verdunsten“ mit eigenen Worten und vergleiche zwei Grußformeln aus dem Material.",
+				"prompt": "Erkläre „verdunsten“ mit eigenen Worten. Vergleiche dann zwei Grüße aus dem Material.",
 				"model": "Beim Verdunsten wird flüssiges Wasser nach und nach gasförmig. Guten Morgen und Good morning begrüßen am Morgen, klingen und schreiben sich aber verschieden.",
 				"criteria": [
 					"Meine Erklärung passt zum Fachwort.",
-					"Ich benenne eine Gemeinsamkeit.",
-					"Ich benenne einen Unterschied."
+					"Ich nenne etwas Gemeinsames.",
+					"Ich nenne einen Unterschied."
 				]
 			},
 			"2": {
-				"prompt": "Plane eine kleine Sammlung von Begrüßungen mit Sprache, Situation und Bedeutung. Ergänze eine Prüffrage und nutze nur Beispiele, deren Bedeutung du kennst.",
+				"prompt": "Leg eine kleine Sammlung von Begrüßungen an: Sprache, Situation und Bedeutung. Nimm nur Beispiele, die du kennst, und stell eine Frage zum Prüfen.",
 				"model": "Spalten: Sprache | Gruß | Situation | Bedeutung. Beispiel: Deutsch | Guten Morgen | morgens, auch formell | morgendlicher Gruß. Englisch | Good morning | morgens | morgendlicher Gruß. Prüffrage: Passt der Gruß auch am Abend?",
 				"criteria": [
-					"Ich halte Form und Verwendung auseinander.",
-					"Ich kennzeichne Ungeprüftes.",
-					"Meine Prüffrage klärt eine echte Grenze."
+					"Man sieht, wann man welchen Gruß benutzt.",
+					"Was ich nicht sicher weiß, markiere ich.",
+					"Meine Frage klärt etwas Echtes."
 				]
 			}
 		},

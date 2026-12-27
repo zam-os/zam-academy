@@ -10,13 +10,13 @@ import {
 	canReview,
 	checkCases,
 	esc,
-	quizOptions,
 } from "../src/practice";
 import {
 	completion,
 	confirmWriting,
 	freshProgress,
 	isComplete,
+	isWritten,
 	loadProgress,
 	parseProgress,
 	recordQuizAnswer,
@@ -26,12 +26,14 @@ import {
 	updateDraft,
 	writingKey,
 } from "../src/storage/progress";
+import { optionsOf } from "../src/studio/engine";
 import {
 	lessonLink,
 	parseTrainingDeepLink,
 	trainingBaseUrl,
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
+import type { Lesson } from "../src/types";
 import official from "./fixtures/official-curriculum.json";
 import contract from "./fixtures/public-contract.json";
 
@@ -39,6 +41,7 @@ const GRADE = 6;
 const COUNT = 52;
 const EXPECTATIONS = 76;
 const APP = `deutsch-mittelschule-${GRADE}`;
+const quizOptions = (l: Lesson) => optionsOf(`${l.id}quiz`, l.quiz.answer, l.quiz.wrong);
 afterEach(() => vi.unstubAllGlobals());
 
 describe("Curriculum and publication contract", () => {
@@ -213,13 +216,13 @@ describe("Curriculum and publication contract", () => {
 		if (!l) throw new Error("Missing listening lesson");
 		const rendered = renderMaterial(l);
 		expect(rendered).toContain('<audio controls preload="none"');
-		expect(rendered).toContain("<details>");
+		expect(rendered).toContain(esc(l.material).slice(0, 40));
 		expect(rendered).toContain("Computerstimme");
 		expect(rendered).not.toMatch(/src="https?:/);
 	});
 });
 
-describe("Honest progress and separate writing levels", () => {
+describe("Honest progress and separate texts", () => {
 	const l = LESSONS[0];
 	function completed() {
 		const p = freshProgress();
@@ -238,16 +241,13 @@ describe("Honest progress and separate writing levels", () => {
 		const p = completed();
 		expect(isComplete(p, l.id)).toBe(true);
 		expect(completion(p)).toEqual({ completed: 1, total: COUNT });
-		p.level = 2;
-		expect(isComplete(p, l.id)).toBe(false);
-		p.level = 1;
 		recordQuizAnswer(p, l.id, false);
 		expect(isComplete(p, l.id)).toBe(false);
 		recordQuizAnswer(p, l.id, true);
 		submitCaseAnswers(p, l.id, ["wrong", l.cases[1].answer]);
 		expect(isComplete(p, l.id)).toBe(false);
 	});
-	it("invalidates only the edited level and rejects a stale comparison", () => {
+	it("invalidates only the edited text and rejects a stale comparison", () => {
 		const p = completed();
 		updateDraft(p, l.id, 2, "Ein eigenständiger neuer Entwurf auf Level zwei.");
 		confirmWriting(p, l.id, 2, p.drafts[writingKey(l.id, 2)]);
@@ -259,8 +259,9 @@ describe("Honest progress and separate writing levels", () => {
 			"Ein überarbeiteter Entwurf braucht einen neuen Vergleich.",
 		);
 		expect(confirmWriting(p, l.id, 1, old)).toBe(false);
-		expect(isComplete(p, l.id, 1)).toBe(false);
-		expect(isComplete(p, l.id, 2)).toBe(true);
+		expect(isWritten(p, l.id, 1)).toBe(false);
+		expect(isWritten(p, l.id, 2)).toBe(true);
+		expect(isComplete(p, l.id)).toBe(true);
 		expect(parseProgress(JSON.stringify(p))).toEqual(p);
 	});
 	it("requires a substantial draft and all three self-check criteria", () => {
@@ -289,7 +290,7 @@ describe("Honest progress and separate writing levels", () => {
 				writingDone: ["unknown"],
 			}),
 		);
-		expect(p.level).toBe(1);
+		expect(p).not.toHaveProperty("level");
 		expect(p.quizDone).toEqual([l.id]);
 		expect(p.cases[l.id]).toEqual(["", ""]);
 		expect(p.writingDone).toEqual([]);
@@ -314,7 +315,7 @@ describe("Navigation and escaped text", () => {
 	it("uses fragment precedence, validates ids and supports query links", () => {
 		expect(
 			parseTrainingDeepLink(`#lesson=${id}&level=2`, `?lesson=other&level=1`),
-		).toEqual({ lessonId: id, level: 2 });
+		).toEqual({ lessonId: id });
 		expect(parseTrainingDeepLink("", `?lesson=${id}`)).toEqual({
 			lessonId: id,
 		});
