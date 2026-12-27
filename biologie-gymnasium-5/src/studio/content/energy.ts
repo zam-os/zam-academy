@@ -3,7 +3,7 @@ import { barEnergy, balance, CARBS, cellFire, day, FATS, grams, lunchBox, meal, 
 import { AREAS, bodyCell, breath, BREATHS, chop, cilia, COUNTS, craving, cubes, folds, foodWay, habits, loop, minutes, pulse, seats, vesselTypes, week } from "../scenes/inside";
 import { lime, yeast } from "../scenes/lab";
 import type { StudioLesson } from "../types";
-import { c, choice, mark, place, spot, tap, talk, tune, type } from "./make";
+import { c, choice, mark, order, place, spot, talk, tap, tune, type } from "./make";
 
 const need: StudioLesson = {
 	id: "bg5-energiebedarf",
@@ -92,17 +92,15 @@ const need: StudioLesson = {
 	],
 	tip: "Was lief im Bild auch nachts weiter?",
 	slips: ["Der Balken war auch nachts nicht leer.", "Auch Herz und Atemmuskeln arbeiten."],
-	practice: {
-		1: [
-			tap("t1", "Wofür braucht dein Körper *Energie*?", ["Wachstum", "Bewegung", "Körpertemperatur", "Schuhgröße messen"], [0, 1, 2], "Regeneration gehört auch noch dazu.", "Eines ist keine Arbeit des Körpers."),
-			type("t2", "In welcher *Einheit* gibt man Energie an?", ["Kilojoule", "kJ", "Joule"], "Daneben steht oft noch kcal.", "Abgekürzt: kJ."),
-		],
-		2: [
-			choice("c1", "Warum haben Kinder im *Wachstum* oft großen Hunger?", "Ihr Körper baut viele neue Zellen, das braucht Energie.", [["Ihr Magen ist größer als bei Erwachsenen.", "Ein Kindermagen ist eher kleiner."], ["Sie frieren mehr.", "Es geht um neue Zellen."]], "Wachsen kostet Energie und Baustoffe."),
-			choice("c2", "Zwillinge essen *gleich viel*. Ali spielt täglich Fußball, Ben sitzt viel. Was gilt?", "Ben speichert eher Energie als Fett.", [["Beide verbrauchen gleich viel.", "Bewegung verbraucht mehr Energie."], ["Ali braucht weniger Energie.", "Fußball kostet viel Energie."]], "Entscheidend ist die Bilanz aus Essen und Verbrauch."),
-			tap("t3", "Wovon hängt dein *Energiebedarf* ab?", ["Alter", "Größe", "Augenfarbe", "Bewegung"], [0, 1, 3], "Die Augenfarbe spielt keine Rolle."),
-		],
-	},
+	practice: [
+		tap("t1", "Wofür braucht dein Körper *Energie*?", ["Wachstum", "Bewegung", "Körpertemperatur", "Schuhgröße messen"], [0, 1, 2], "Regeneration gehört auch noch dazu.", "Eines ist keine Arbeit des Körpers."),
+		type("t2", "In welcher *Einheit* gibt man Energie an?", ["Kilojoule", "kJ", "Joule"], "Daneben steht oft noch kcal.", "Abgekürzt: kJ."),
+		tap("t3", "Wovon hängt dein *Energiebedarf* ab?", ["Alter", "Größe", "Augenfarbe", "Bewegung"], [0, 1, 3], "Die Augenfarbe spielt keine Rolle.", "Wer braucht mehr: ein Baby oder ein Jugendlicher? Jemand, der sitzt, oder jemand, der rennt?"),
+	],
+	bonus: [
+		type("bike", "Beim Sitzen braucht Mia in einer Stunde etwa 250 kJ, beim Radfahren etwa 900 kJ.\nHeute fährt sie zwei Stunden Rad, statt zu sitzen.\nWie viele Kilojoule braucht sie dadurch mehr?", ["1300", "1300 kJ", "1.300", "1300 Kilojoule"], "In einer Stunde sind es 900 kJ − 250 kJ = 650 kJ mehr, in zwei Stunden 1300 kJ.", "Wie groß ist der Unterschied in *einer* Stunde? Dann rechne auf zwei Stunden um."),
+		tap("still", "Alle fünf Kinder bewegen sich gerade kaum.\nWelche *zwei* brauchen trotzdem mehr Energie als sonst?", ["Ben liegt mit 39 °C Fieber im Bett.", "Lea liest im warmen Zimmer.", "Bei Ali heilt eine große Wunde.", "Mia schläft.", "Tom sieht fern."], [0, 2], "Ben hält seinen Körper wärmer als sonst, und Ali bildet viele neue Zellen. Beides kostet Energie, ganz ohne Sport.", "Energie braucht der Körper auch für Wärme, Wachstum und Regeneration. Wo ist davon mehr nötig als sonst?"),
+	],
 	jobs: ["Warum haben Jugendliche im Wachstum oft großen Hunger?", "Zwillinge, gleiches Essen, verschiedene Bewegung: Vergleiche ihre Energiebilanz!"],
 	starts: ["Im Wachstum …", "Wer viel Sport treibt, …", "Der Rest …"],
 	topic: "Energie rund um die Uhr",
@@ -189,17 +187,15 @@ const respiration: StudioLesson = {
 	],
 	tip: "Welche zwei Stoffe kamen aus der Zelle heraus?",
 	slips: ["Die gehen hinein, nicht heraus.", "Die stecken in der Nahrung."],
-	practice: {
-		1: [
-			type("t1", "Traubenzucker + ? → Kohlenstoffdioxid + Wasser. Was fehlt?", ["Sauerstoff", "der Sauerstoff"], "Er kommt aus der Atemluft.", "Du atmest ihn ein."),
-			tap("t2", "Was *entsteht* bei der Zellatmung?", ["Kohlenstoffdioxid", "Wasser", "Traubenzucker", "Stärke"], [0, 1], "Dabei wird auch Energie umgewandelt.", "Es sind genau zwei."),
-		],
-		2: [
-			choice("c1", "Wo findet die *Zellatmung* statt?", "in allen Körperzellen", [["nur in der Lunge", "Dort werden nur Gase ausgetauscht."], ["nur in den Muskeln", "Auch Gehirn- und Hautzellen brauchen Energie."]], "Jede Zelle braucht Energie."),
-			choice("c2", "Warum steht die *Energie* nicht als Stoff im Schema?", "Energie ist kein Stoff. Sie wird umgewandelt.", [["Sie ist zu klein zum Aufschreiben.", "Es kommt nicht auf die Größe an."], ["Es entsteht gar keine.", "Im Bild leuchtete die Zelle."]], "Stoffe werden zu neuen Stoffen, Energie wird umgewandelt."),
-			tap("t3", "Wer betreibt *Zellatmung*?", ["ein Hund", "Hefepilze", "ein Kieselstein", "ein Apfelbaum"], [0, 1, 3], "Der Stein lebt nicht."),
-		],
-	},
+	practice: [
+		type("t1", "Traubenzucker + ? → Kohlenstoffdioxid + Wasser. Was fehlt?", ["Sauerstoff", "der Sauerstoff"], "Er kommt aus der Atemluft.", "Du atmest ihn ein."),
+		tap("t2", "Was *entsteht* bei der Zellatmung?", ["Kohlenstoffdioxid", "Wasser", "Traubenzucker", "Stärke"], [0, 1], "Dabei wird auch Energie umgewandelt.", "Es sind genau zwei."),
+		tap("t3", "Wer betreibt *Zellatmung*?", ["ein Hund", "Hefepilze", "ein Kieselstein", "ein Apfelbaum"], [0, 1, 3], "Der Stein lebt nicht.", "Frag dich bei jedem: Lebt das?"),
+	],
+	bonus: [
+		choice("peas", "Zwei Thermoskannen stehen nebeneinander, beide am Anfang 20 °C warm. Nach zwei Tagen:\nKanne mit keimenden Erbsen: 29 °C\nKanne mit gekochten, kalten Erbsen: 20 °C\nWas erklärt den Unterschied?", "Die lebenden Erbsen betreiben Zellatmung.", [["Die keimenden Erbsen speichern Sonnenlicht.", "In der geschlossenen Kanne ist es dunkel."], ["Die gekochten Erbsen kühlen ihre Kanne.", "Ihre Kanne ist so warm wie am Anfang."], ["Die eine Kanne hält besser warm.", "Warm halten kann eine Kanne nur, was schon warm ist. Am Anfang waren beide bei 20 °C."]], "In ihren Zellen reagiert Traubenzucker mit Sauerstoff. Ein Teil der Energie wird als Wärme frei. Gekochte Erbsen leben nicht mehr.", "Bei welchem Vorgang in lebenden Zellen entsteht Wärme?"),
+		choice("breath", "Mia sitzt ganz still und hält die Luft an. Schon nach kurzer Zeit muss sie wieder atmen.\nWarum, obwohl sie sich nicht bewegt?", "Ihre Zellen verbrauchen ständig Sauerstoff.", [["Nur ihre Lunge verbraucht den Sauerstoff.", "Die Lunge gibt ihn ans Blut weiter. Wer braucht ihn dann?"], ["Ohne Luft bleibt sofort ihr Herz stehen.", "Das Herz schlägt weiter. Es braucht aber wie alle Organe Nachschub."], ["In Ruhe entsteht besonders viel Traubenzucker.", "Traubenzucker kommt aus der Nahrung und wird verbraucht."]], "Zellatmung läuft in jeder Zelle, auch in Gehirn und Herz und auch in Ruhe. Dabei entsteht Kohlenstoffdioxid, das hinaus muss.", "In welchen Zellen läuft die Zellatmung? Macht sie Pausen?"),
+	],
 	jobs: ["Schreib das Reaktionsschema auf. Woher kommen die Stoffe, wohin gehen sie?", "Nach einem Sprint atmest du schneller und dir wird warm. Erkläre beides!"],
 	starts: ["Traubenzucker + …", "Der Sauerstoff kommt …", "Ein Teil der Energie …"],
 	topic: "Das Kraftwerk Zelle",
@@ -287,17 +283,15 @@ const nutrients: StudioLesson = {
 	],
 	tip: "Welche Säule war die höchste?",
 	slips: ["Eiweiß liefert nur etwa 17 kJ pro Gramm.", "Kohlenhydrate liefern nur etwa 17 kJ pro Gramm."],
-	practice: {
-		1: [
-			type("t1", "Wie viele kJ liefern *10 g Kohlenhydrate*? (17 kJ pro Gramm)", ["170", "170 kJ"], "10 · 17 kJ = 170 kJ.", "Rechne 10 mal 17."),
-			tap("t2", "Was sind *Nährstoffe mit Energie*?", ["Fette", "Eiweiße", "Kohlenhydrate", "Wasser"], [0, 1, 2], "Wasser liefert keine Energie.", "Es sind drei."),
-		],
-		2: [
-			type("t3", "Ein Riegel: *20 g* Kohlenhydrate, *5 g* Fett, *3 g* Eiweiß. Wie viele kJ?", ["576", "576 kJ"], "340 kJ + 185 kJ + 51 kJ = 576 kJ."),
-			choice("c1", "20 g Butter (17 g Fett) oder 100 g Apfel (12 g Kohlenhydrate): Wo steckt *mehr Energie*?", "in der Butter, etwa 629 kJ gegen 204 kJ", [["im Apfel, denn er wiegt mehr", "Vergleiche die Nährstoffe, nicht das Gewicht."], ["in beiden gleich viel", "17 · 37 ist viel mehr als 12 · 17."]], "Fett liefert pro Gramm mehr als doppelt so viel."),
-			choice("c2", "Warum sollst du *Ballaststoffe* essen, obwohl du sie nicht verdauen kannst?", "Sie halten die Verdauung in Gang.", [["Sie liefern besonders viel Energie.", "Unverdaut liefern sie kaum Energie."], ["Sie werden zu Muskeln.", "Dafür ist Eiweiß da."]], "Sie stecken in Vollkorn, Gemüse und Obst."),
-		],
-	},
+	practice: [
+		type("t1", "Wie viele kJ liefern *10 g Kohlenhydrate*? (17 kJ pro Gramm)", ["170", "170 kJ"], "10 · 17 kJ = 170 kJ.", "Rechne 10 mal 17."),
+		tap("t2", "Was sind *Nährstoffe mit Energie*?", ["Fette", "Eiweiße", "Kohlenhydrate", "Wasser"], [0, 1, 2], "Wasser liefert keine Energie.", "Es sind drei."),
+		choice("c2", "Warum sollst du *Ballaststoffe* essen, obwohl du sie nicht verdauen kannst?", "Sie halten die Verdauung in Gang.", [["Sie liefern besonders viel Energie.", "Unverdaut liefern sie kaum Energie."], ["Sie werden zu Muskeln.", "Dafür ist Eiweiß da."]], "Sie stecken in Vollkorn, Gemüse und Obst.", "Sie wandern unverdaut durch den ganzen Darm. Was bewirken sie dort?"),
+	],
+	bonus: [
+		choice("label", "In der Nährwerttabelle steht für je 100 g:\nNüsse: 2500 kJ\nCracker: 1800 kJ\nTom isst 20 g Nüsse und 50 g Cracker. Womit nimmt er mehr Energie auf?", "mit den Crackern: 900 kJ statt 500 kJ", [["mit den Nüssen: 2500 kJ statt 1800 kJ", "Diese Werte gelten für 100 g. Tom isst aber weniger."], ["mit den Nüssen: 1250 kJ statt 360 kJ", "Du hast die Mengen vertauscht."], ["mit beiden gleich viel", "Rechne aus, wie viel in seinen 20 g und 50 g steckt."]], "20 g sind ein Fünftel von 100 g: 2500 kJ : 5 = 500 kJ. 50 g sind die Hälfte: 1800 kJ : 2 = 900 kJ. Es kommt auch auf die Menge an.", "Welcher Teil von 100 g sind 20 g, welcher 50 g? Teile die Werte passend."),
+		choice("table", "Drei Lebensmittel, je 100 g:\nNummer 1: 100 g Fett\nNummer 2: 100 g Kohlenhydrate\nNummer 3: 24 g Eiweiß, 41 g Kohlenhydrate, 2 g Fett\nWas ist was?", "1 Öl, 2 Zucker, 3 Linsen", [["1 Zucker, 2 Öl, 3 Linsen", "Zucker ist ein Kohlenhydrat. Und was ist Öl?"], ["1 Öl, 2 Linsen, 3 Zucker", "In Linsen steckt auch viel Eiweiß."], ["1 Linsen, 2 Zucker, 3 Öl", "Linsen bestehen nicht aus reinem Fett."]], "Öl ist reines Fett, Haushaltszucker ein reines Kohlenhydrat. Hülsenfrüchte wie Linsen enthalten viel Eiweiß.", "Welches Lebensmittel besteht nur aus Fett? In welchem steckt viel Eiweiß?"),
+	],
 	jobs: ["Ein Riegel mit 20 g Kohlenhydraten, 5 g Fett, 3 g Eiweiß: Berechne die Energie!", "20 g Butter gegen 100 g Apfel: Wer liefert mehr Energie? Was folgt daraus?"],
 	starts: ["20 g · 17 kJ = …", "Fett liefert …", "Das bedeutet …"],
 	topic: "Nährstoffe und ihre Energie",
@@ -383,17 +377,15 @@ const balanced: StudioLesson = {
 	],
 	tip: "Welche Stufe war die breiteste?",
 	slips: ["Die stehen ganz oben an der Spitze.", "Die stehen weiter oben, man isst sie mäßig."],
-	practice: {
-		1: [
-			tap("t1", "Was isst oder trinkst du *reichlich*?", ["Wasser", "Gemüse", "Limonade", "Vollkornbrot"], [0, 1, 3], "Limonade enthält viel Zucker.", "Eines gehört an die Spitze."),
-			choice("c1", "Cola und Schokocroissant zum Frühstück: Was wäre *ausgewogener*?", "Wasser und Vollkornbrot mit Käse und Tomate", [["Cola und zwei Croissants", "Noch mehr Zucker und Fett."], ["gar kein Frühstück", "Dann fehlt dir Energie."]], "Aus jeder breiten Stufe etwas.", "Schau auf die unteren Stufen."),
-		],
-		2: [
-			type("t2", "Welcher *Nährstoff* soll mehr als die Hälfte der Energie liefern?", ["Kohlenhydrate", "die Kohlenhydrate", "Kohlenhydrat"], "Am besten aus Vollkorn, Kartoffeln, Obst und Gemüse."),
-			choice("c2", "Oma sagt: „*Eine* Pizza, und die Woche ist ungesund!“ Stimmt das?", "Nein, es kommt auf die ganze Woche an.", [["Ja, eine Mahlzeit entscheidet alles.", "Ein einzelnes Essen entscheidet nicht."], ["Nein, Pizza steht ganz unten in der Pyramide.", "Unten stehen Getränke."]], "Die Mischung über die Woche zählt."),
-			choice("c3", "Jemand isst nur *Pommes und Nudeln mit Butter*. Was fehlt vor allem?", "Vitamine, Mineralstoffe und Ballaststoffe aus Gemüse und Obst", [["Fett", "Davon ist reichlich dabei."], ["Energie", "Davon ist eher zu viel dabei."]], "Gemüse und Obst bilden eine breite Stufe."),
-		],
-	},
+	practice: [
+		tap("t1", "Was isst oder trinkst du *reichlich*?", ["Wasser", "Gemüse", "Limonade", "Vollkornbrot"], [0, 1, 3], "Limonade enthält viel Zucker.", "Eines gehört an die Spitze."),
+		choice("c1", "Cola und Schokocroissant zum Frühstück: Was wäre *ausgewogener*?", "Wasser und Vollkornbrot mit Käse und Tomate", [["Cola und zwei Croissants", "Noch mehr Zucker und Fett."], ["gar kein Frühstück", "Dann fehlt dir Energie."]], "Aus jeder breiten Stufe etwas.", "Schau auf die unteren Stufen."),
+		type("t2", "Welcher *Nährstoff* soll mehr als die Hälfte der Energie liefern?", ["Kohlenhydrate", "die Kohlenhydrate", "Kohlenhydrat"], "Am besten aus Vollkorn, Kartoffeln, Obst und Gemüse.", "Dazu gehören Stärke und Zucker."),
+	],
+	bonus: [
+		type("fat", "Tims Mittagessen liefert 2400 kJ, davon 1100 kJ aus Fett.\nHöchstens etwa ein Drittel der Energie soll aus Fett kommen.\nWie viele Kilojoule aus Fett sind hier zu viel?", ["300", "300 kJ", "300 Kilojoule"], "Ein Drittel von 2400 kJ sind 800 kJ. 1100 kJ − 800 kJ = 300 kJ. Am Abend passt dann etwas mit wenig Fett.", "Rechne zuerst aus, wie viel ein Drittel von 2400 kJ ist."),
+		choice("supper", "Ali hat heute gegessen:\nmorgens: Käsebrot und Milch\nmittags: Nudeln mit Fisch\nnachmittags: ein Joghurt\nWelches Abendessen ergänzt seinen Tag am besten?", "Gemüsesuppe und ein Apfel", [["Nudeln mit viel Butter", "Nudeln hatte er schon, und Butter liefert viel Fett."], ["ein Käsebrot mit einem Glas Milch", "Milchprodukte hatte er heute schon dreimal."], ["Chips und ein Glas Limonade", "Fett, Salz und Zucker stehen ganz oben in der Pyramide."]], "Eine ganze Stufe der Pyramide fehlte noch: Gemüse und Obst. Es kommt auf den ganzen Tag an.", "Geh die Stufen der Pyramide durch. Welche hat Ali heute noch gar nicht gehabt?"),
+	],
 	jobs: ["Cola und Schokocroissant zum Frühstück: Bewerte und schlag etwas Besseres vor!", "3000 kJ, die Hälfte aus Fett: Prüfe das Mittagessen und ändere es."],
 	starts: ["Es fehlen …", "Besser wäre …", "Fett soll höchstens …"],
 	topic: "Die Ernährungspyramide",
@@ -481,17 +473,15 @@ const digestion: StudioLesson = {
 	],
 	tip: "Wo war im Bild das rote Blut gleich unter der Darmwand?",
 	slips: ["Im Magen wird vor allem geknetet und zerlegt.", "Sie transportiert nur."],
-	practice: {
-		1: [
-			type("t1", "Aus *Stärke* wird bei der Verdauung …?", ["Traubenzucker", "Zucker"], "Traubenzucker ist klein genug für die Darmwand.", "Es ist der Baustein der Stärke."),
-			tap("t2", "Welche *Organe* gehören zur Verdauung?", ["Magen", "Dünndarm", "Lunge", "Leber"], [0, 1, 3], "Die Lunge gehört zur Atmung.", "Mit einem davon atmest du."),
-		],
-		2: [
-			choice("c1", "Kaust du Brot *sehr lange*, schmeckt es süß. Warum?", "Der Speichel zerlegt Stärke zu Zucker.", [["Der Mund macht Zucker aus Luft.", "Zucker entsteht nicht aus Luft."], ["Die Zähne geben Zucker ab.", "Zähne zerkleinern nur."]], "Schon im Mund beginnt die Verdauung der Stärke."),
-			choice("c2", "Warum müssen Nährstoffe *zerlegt* werden?", "Nur kleine Bausteine gelangen durch die Darmwand ins Blut.", [["Damit sie besser schmecken.", "Im Darm schmeckst du nichts."], ["Damit der Magen Platz hat.", "Es geht um den Weg ins Blut."]], "Das ist das Grundprinzip der Verdauung."),
-			type("c3", "Bei *Durchfall* arbeitet der Dickdarm nicht richtig. Was fehlt dem Körper dann vor allem?", ["Wasser", "das Wasser"], "Der Dickdarm holt sonst das Wasser zurück. Darum musst du viel trinken."),
-		],
-	},
+	practice: [
+		type("t1", "Aus *Stärke* wird bei der Verdauung …?", ["Traubenzucker", "Zucker"], "Traubenzucker ist klein genug für die Darmwand.", "Es ist der Baustein der Stärke."),
+		tap("t2", "Welche *Organe* gehören zur Verdauung?", ["Magen", "Dünndarm", "Lunge", "Leber"], [0, 1, 3], "Die Lunge gehört zur Atmung.", "Mit einem davon atmest du."),
+		choice("c2", "Warum müssen Nährstoffe *zerlegt* werden?", "Nur kleine Bausteine gelangen durch die Darmwand ins Blut.", [["Damit sie besser schmecken.", "Im Darm schmeckst du nichts."], ["Damit der Magen Platz hat.", "Es geht um den Weg ins Blut."]], "Das ist das Grundprinzip der Verdauung.", "Wohin sollen die Nährstoffe vom Darm aus? Und was ist im Weg?"),
+	],
+	bonus: [
+		type("c3", "Bei *Durchfall* arbeitet der Dickdarm nicht richtig. Was fehlt dem Körper dann vor allem?", ["Wasser", "das Wasser"], "Der Dickdarm holt sonst das Wasser zurück. Darum musst du viel trinken.", "Was macht der Dickdarm mit dem Rest, bevor er ausgeschieden wird?"),
+		choice("bag", "Ein Beutel aus sehr dünner Folie enthält Stärke und Traubenzucker. Er liegt eine Stunde in Wasser. Dann wird nur das *Wasser* geprüft:\nIod-Lösung: bleibt braun\nZuckertest: Traubenzucker gefunden\nWas zeigt der Modellversuch?", "Nur Traubenzucker passt durch die Folie.", [["Nur Stärke passt durch die Folie.", "Dann hätte sich die Iod-Lösung blauschwarz gefärbt."], ["Beide Stoffe passen durch die Folie.", "Dann wäre auch Stärke im Wasser. Was zeigt die Iod-Lösung?"], ["Die Folie zerlegt Stärke in Traubenzucker.", "Traubenzucker war von Anfang an im Beutel. Folie verdaut nichts."]], "Die Folie steht für die Darmwand. Stärke ist zu groß und muss erst in Traubenzucker zerlegt werden.", "Welcher Stoff ist draußen im Wasser angekommen? Denk an den Stärkenachweis."),
+	],
 	jobs: ["Warum müssen Nährstoffe zerlegt werden, bevor der Körper sie nutzen kann?", "Brot lange kauen: Es wird süß. Erkläre und plane einen Nachweis!"],
 	starts: ["Große Teilchen …", "Der Speichel …", "Nachweisen könnte ich es mit …"],
 	topic: "Der Weg der Nahrung",
@@ -578,17 +568,15 @@ const surface: StudioLesson = {
 	],
 	tip: "Wie veränderte sich die Säule beim ersten Schnitt?",
 	slips: ["Die Menge bleibt gleich, die Fläche nicht.", "Schau: Die Säule wurde höher."],
-	practice: {
-		1: [
-			choice("c1", "Wozu hat der Dünndarm *Zotten*?", "Sie vergrößern die Fläche für die Aufnahme der Bausteine.", [["Sie zerkleinern das Essen.", "Das tun die Zähne."], ["Sie machen den Darm fest.", "Es geht um die Aufnahme ins Blut."]], "Viel Fläche, viel Aufnahme.", "Denk an den Knetwürfel."),
-			tap("t1", "Was bleibt beim Zerschneiden *gleich*?", ["die Knetmenge", "die Oberfläche", "die Farbe"], [0, 2], "Die Oberfläche wächst.", "Eines wird größer."),
-		],
-		2: [
-			type("t2", "27 kleine Würfel haben zusammen *288 cm²*, der ganze Würfel 96 cm². *Wievielmal* so groß ist die Fläche?", ["3", "dreimal", "3-mal", "3mal", "drei"], "288 : 96 = 3. Die Fläche ist dreimal so groß."),
-			choice("c2", "Bei einer Krankheit sind die *Darmzotten* flach geworden. Was folgt?", "Es gelangen weniger Nährstoffe ins Blut.", [["Es gelangen mehr Nährstoffe ins Blut.", "Weniger Fläche heißt weniger Aufnahme."], ["Nichts, denn der Darm ist noch gleich lang.", "Die Länge allein genügt nicht."]], "Flache Wand, wenig Fläche."),
-			choice("c3", "Was zeigt das *Knetmodell* nicht?", "wie dünn die Wände sind und dass Blutgefäße daran liegen", [["dass die Oberfläche wächst", "Genau das zeigt es."], ["dass die Menge gleich bleibt", "Auch das zeigt es."]], "Ein Modell zeigt nur einen Teil."),
-		],
-	},
+	practice: [
+		choice("c1", "Wozu hat der Dünndarm *Zotten*?", "Sie vergrößern die Fläche für die Aufnahme der Bausteine.", [["Sie zerkleinern das Essen.", "Das tun die Zähne."], ["Sie machen den Darm fest.", "Es geht um die Aufnahme ins Blut."]], "Viel Fläche, viel Aufnahme.", "Denk an den Knetwürfel."),
+		tap("t1", "Was bleibt beim Zerschneiden *gleich*?", ["die Knetmenge", "die Oberfläche", "die Farbe"], [0, 2], "Die Oberfläche wächst.", "Eines wird größer."),
+		choice("c3", "Was zeigt das *Knetmodell* nicht?", "wie dünn die Wände sind und dass Blutgefäße daran liegen", [["dass die Oberfläche wächst", "Genau das zeigt es."], ["dass die Menge gleich bleibt", "Auch das zeigt es."]], "Ein Modell zeigt nur einen Teil.", "Vergleiche Knete mit der Wand eines Lungenbläschens. Was fehlt?"),
+	],
+	bonus: [
+		choice("c2", "Bei einer Krankheit sind die *Darmzotten* flach geworden. Was folgt?", "Es gelangen weniger Nährstoffe ins Blut.", [["Es gelangen mehr Nährstoffe ins Blut.", "Weniger Fläche heißt weniger Aufnahme."], ["Nichts, denn der Darm ist noch gleich lang.", "Die Länge allein genügt nicht."]], "Flache Wand, wenig Fläche.", "Was geschieht mit der Fläche, wenn die Zotten flach werden?"),
+		type("cube", "Ein Stück Knete ist 4 cm lang, 1 cm breit und 1 cm hoch. Seine Oberfläche ist 18 cm² groß.\nDu schneidest es in vier Würfel mit 1 cm Kante.\nUm wie viele cm² *wächst* die Oberfläche dabei?", ["6", "6 cm²", "6 cm2", "um 6 cm²", "sechs"], "Ein Würfel hat 6 · 1 cm² Oberfläche, vier Würfel haben zusammen 24 cm². Das sind 6 cm² mehr als vorher. Jeder der drei Schnitte bringt zwei neue Flächen.", "Wie groß ist die Oberfläche *eines* Würfels? Und wie groß ist die von allen vier zusammen?"),
+	],
 	jobs: ["Erkläre mit dem Knetwürfel, warum Darmzotten so wichtig sind.", "Der Würfel (4 cm) wird in 27 Würfel zerteilt: Berechne die Oberfläche und vergleiche!"],
 	starts: ["Beim Zerteilen …", "Die Darmzotten …", "Ein kleiner Würfel hat …"],
 	topic: "Viel Fläche, wenig Platz",
@@ -672,17 +660,15 @@ const breathing: StudioLesson = {
 	],
 	tip: "Welche Punkte wanderten im Bild ins Blut?",
 	slips: ["Genau anders herum!", "Nährstoffe kommen aus dem Darm."],
-	practice: {
-		1: [
-			type("t1", "Wo in der Lunge findet der *Gasaustausch* statt?", ["Lungenbläschen", "in den Lungenbläschen", "im Lungenbläschen"], "Ihre Wand ist hauchdünn.", "Sie sehen aus wie winzige Ballons."),
-			choice("c1", "Was enthält ausgeatmete Luft *mehr* als eingeatmete?", "Kohlenstoffdioxid", [["Sauerstoff", "Er wird im Körper verbraucht."], ["Traubenzucker", "Er reist im Blut."]], "Etwa 4 % statt 0,04 %.", "Es entsteht bei der Zellatmung."),
-		],
-		2: [
-			choice("c2", "Was geschieht beim Gasaustausch *in den Körperzellen*?", "Sauerstoff geht in die Zellen, Kohlenstoffdioxid ins Blut.", [["Kohlenstoffdioxid geht in die Zellen.", "Die Zellen wollen es loswerden."], ["Beide Gase bleiben im Blut.", "Dann bekäme die Zelle keinen Sauerstoff."]], "Es läuft umgekehrt wie in der Lunge."),
-			choice("c3", "Warum ist die *Wand* der Lungenbläschen hauchdünn?", "Damit die Gase leicht hindurchwandern.", [["Damit sie leicht platzen.", "Das wäre gefährlich."], ["Damit kein Blut in die Nähe kommt.", "Das Blut liegt direkt daran."]], "Dünne Wand und große Fläche helfen dem Austausch."),
-			tap("t2", "Was braucht eine Muskelzelle für die *Zellatmung*?", ["Sauerstoff", "Traubenzucker", "Kohlenstoffdioxid"], [0, 1], "Kohlenstoffdioxid entsteht dabei."),
-		],
-	},
+	practice: [
+		type("t1", "Wo in der Lunge findet der *Gasaustausch* statt?", ["Lungenbläschen", "in den Lungenbläschen", "im Lungenbläschen"], "Ihre Wand ist hauchdünn.", "Sie sehen aus wie winzige Ballons."),
+		choice("c1", "Was enthält ausgeatmete Luft *mehr* als eingeatmete?", "Kohlenstoffdioxid", [["Sauerstoff", "Er wird im Körper verbraucht."], ["Traubenzucker", "Er reist im Blut."]], "Etwa 4 % statt 0,04 %.", "Es entsteht bei der Zellatmung."),
+		choice("c3", "Warum ist die *Wand* der Lungenbläschen hauchdünn?", "Damit die Gase leicht hindurchwandern.", [["Damit sie leicht platzen.", "Das wäre gefährlich."], ["Damit kein Blut in die Nähe kommt.", "Das Blut liegt direkt daran."]], "Dünne Wand und große Fläche helfen dem Austausch.", "Was muss durch diese Wand hindurch?"),
+	],
+	bonus: [
+		type("sip", "In 100 mL eingeatmeter Luft stecken 21 mL Sauerstoff, in 100 mL ausgeatmeter noch 16 mL.\nEin Atemzug fasst etwa 500 mL.\nWie viele Milliliter Sauerstoff behält der Körper bei einem Atemzug?", ["25", "25 mL", "25 ml", "25 Milliliter"], "Von je 100 mL Luft bleiben 5 mL Sauerstoff im Körper. 5 · 5 mL = 25 mL. Der Rest wird wieder ausgeatmet.", "Wie viel bleibt von 100 mL Luft im Körper? Und wie oft passen 100 mL in einen Atemzug?"),
+		choice("rescue", "Bei der Ersten Hilfe bläst man einem Menschen, der nicht atmet, die eigene *ausgeatmete* Luft in die Lunge.\nWarum kann das sein Leben retten?", "Sie enthält noch genug Sauerstoff.", [["Sie enthält besonders viel Kohlenstoffdioxid.", "Das stimmt, aber sein Körper braucht etwas anderes."], ["Sie enthält Traubenzucker für seine Zellen.", "Traubenzucker reist im Blut, nicht in der Atemluft."], ["Sie ist wärmer als die Luft im Raum.", "Auf die Wärme kommt es hier nicht an."]], "Von 21 % Sauerstoff verbrauchst du nur einen Teil: In der ausgeatmeten Luft sind noch etwa 16 %.", "Verbraucht dein Körper beim Einatmen den ganzen Sauerstoff?"),
+	],
 	jobs: ["Warum enthält ausgeatmete Luft weniger Sauerstoff und mehr Kohlenstoffdioxid?", "Eine Beinmuskelzelle braucht Energie. Wie arbeiten Atmung, Verdauung und Blut zusammen?"],
 	starts: ["Im Lungenbläschen …", "Die Zellen verbrauchen …", "Das Blut bringt …"],
 	topic: "Der Weg des Sauerstoffs",
@@ -768,17 +754,15 @@ const circulation: StudioLesson = {
 	],
 	tip: "Welches Gefäß hatte die dicke Wand?",
 	slips: ["Venen führen zum Herzen hin.", "Das sind keine Blutgefäße."],
-	practice: {
-		1: [
-			tap("t1", "Was *transportiert* das Blut?", ["Sauerstoff", "Nährstoffe", "Kohlenstoffdioxid", "Knochen"], [0, 1, 2], "Knochen bleiben, wo sie sind.", "Eines ist viel zu groß."),
-			type("t2", "Wie heißen die *feinsten* Blutgefäße?", ["Kapillaren", "die Kapillaren", "Kapillare", "Haargefäße", "Haargefässe"], "Nur dort werden Stoffe ausgetauscht.", "Es beginnt mit K."),
-		],
-		2: [
-			type("c1", "Welche Herzhälfte pumpt *sauerstoffreiches* Blut in den Körper?", ["linke", "die linke", "links", "linke Herzhälfte", "die linke Herzhälfte"], "Links kommt das Blut frisch aus der Lunge an."),
-			choice("c2", "Die *Lungenarterie* enthält sauerstoff*armes* Blut. Warum heißt sie trotzdem Arterie?", "Weil sie vom Herzen wegführt.", [["Weil ihr Blut rot ist.", "Auf die Farbe kommt es nicht an."], ["Der Name ist ein Irrtum.", "Entscheidend ist die Richtung."]], "Die Richtung bestimmt den Namen, nicht der Sauerstoff."),
-			choice("c3", "Warum tauschen *Arterien* keine Stoffe mit den Zellen aus?", "Ihre Wand ist zu dick.", [["Sie enthalten kein Blut.", "Sie sind voller Blut."], ["Sie sind zu kurz.", "Die Länge ist nicht der Grund."]], "Der Austausch gelingt nur durch die hauchdünne Wand der Kapillaren."),
-		],
-	},
+	practice: [
+		tap("t1", "Was *transportiert* das Blut?", ["Sauerstoff", "Nährstoffe", "Kohlenstoffdioxid", "Knochen"], [0, 1, 2], "Knochen bleiben, wo sie sind.", "Eines ist viel zu groß."),
+		type("t2", "Wie heißen die *feinsten* Blutgefäße?", ["Kapillaren", "die Kapillaren", "Kapillare", "Haargefäße", "Haargefässe"], "Nur dort werden Stoffe ausgetauscht.", "Es beginnt mit K."),
+		type("c1", "Welche Herzhälfte pumpt *sauerstoffreiches* Blut in den Körper?", ["linke", "die linke", "links", "linke Herzhälfte", "die linke Herzhälfte"], "Links kommt das Blut frisch aus der Lunge an.", "Das Blut kommt von der Lunge zurück. In welcher Hälfte kommt es an?"),
+	],
+	bonus: [
+		choice("c2", "Die *Lungenarterie* enthält sauerstoff*armes* Blut. Warum heißt sie trotzdem Arterie?", "Weil sie vom Herzen wegführt.", [["Weil ihr Blut rot ist.", "Auf die Farbe kommt es nicht an."], ["Der Name ist ein Irrtum.", "Entscheidend ist die Richtung."]], "Die Richtung bestimmt den Namen, nicht der Sauerstoff.", "Schau auf die Richtung: Woher kommt das Blut in ihr, und wohin fließt es?"),
+		order("toe", "Ein rotes Blutkörperchen hat im großen Zeh seinen Sauerstoff abgegeben.\nTipp seinen Weg bis zum nächsten Einsatz in der richtigen Reihenfolge an.", ["durch eine Vene zum Herzen", "in die rechte Herzhälfte", "in die Kapillaren der Lunge", "in die linke Herzhälfte", "durch eine Arterie in den Körper"], "Das Blut fließt zweimal durch das Herz: einmal auf dem Weg zur Lunge, einmal auf dem Weg in den Körper.", "Ohne Sauerstoff kommt es rechts im Herzen an. Wo holt es sich neuen?"),
+	],
 	jobs: ["Skizziere den Blutkreislauf mit Herz, Lunge, Körper, Arterien und Venen.", "Galen dachte, Blut werde verbraucht. Warum kann das nicht stimmen?"],
 	starts: ["Von der rechten Herzhälfte …", "Das Blut kehrt …", "Heute weiß man, …"],
 	topic: "Eine Runde mit dem Blut",
@@ -863,17 +847,15 @@ const beat: StudioLesson = {
 	],
 	tip: "Was brauchen arbeitende Muskeln?",
 	slips: ["Durchschütteln ist nicht der Grund.", "Sie braucht beim Rennen mehr Luft."],
-	practice: {
-		1: [
-			type("t1", "Ben zählt in 15 Sekunden *20* Schläge. Wie viele sind das *pro Minute*?", ["80", "80 Schläge"], "20 · 4 = 80.", "Eine Minute hat viermal 15 Sekunden."),
-			tap("t2", "Was *steigt* beim Rennen?", ["Puls", "Atemfrequenz", "Körpergröße", "Zellatmung in den Muskeln"], [0, 1, 3], "Größer wirst du beim Rennen nicht.", "Eines ändert sich nicht."),
-		],
-		2: [
-			type("t3", "Nach dem Hampelmann zählt Ben *35* Schläge in 15 Sekunden. Wie viele *pro Minute*?", ["140", "140 Schläge"], "35 · 4 = 140."),
-			choice("c1", "Warum wird beim Sport auch die *Atmung* schneller?", "Es muss mehr Sauerstoff ins Blut und mehr Kohlenstoffdioxid hinaus.", [["Damit die Lunge kühl bleibt.", "Es geht um die Gase."], ["Weil man dabei viel redet.", "Sie steigt auch, wenn du schweigst."]], "Mehr Zellatmung braucht mehr Gasaustausch."),
-			choice("c2", "Welche Messung ist *fair*?", "beide nach demselben Lauf und nach gleicher Zeit", [["Emma nach dem Lauf, Paul im Sitzen", "Dann vergleichst du Verschiedenes."], ["jeder, wann er will", "Die Bedingungen müssen gleich sein."]], "Nur unter gleichen Bedingungen darfst du vergleichen."),
-		],
-	},
+	practice: [
+		type("t1", "Ben zählt in 15 Sekunden *20* Schläge. Wie viele sind das *pro Minute*?", ["80", "80 Schläge"], "20 · 4 = 80.", "Eine Minute hat viermal 15 Sekunden."),
+		tap("t2", "Was *steigt* beim Rennen?", ["Puls", "Atemfrequenz", "Körpergröße", "Zellatmung in den Muskeln"], [0, 1, 3], "Größer wirst du beim Rennen nicht.", "Eines ändert sich nicht."),
+		choice("c2", "Welche Messung ist *fair*?", "beide nach demselben Lauf und nach gleicher Zeit", [["Emma nach dem Lauf, Paul im Sitzen", "Dann vergleichst du Verschiedenes."], ["jeder, wann er will", "Die Bedingungen müssen gleich sein."]], "Nur unter gleichen Bedingungen darfst du vergleichen.", "Bei einem fairen Vergleich ist nur die Person verschieden."),
+	],
+	bonus: [
+		choice("minute", "Mia läuft zweimal gleich weit und gleich schnell.\nNach dem 1. Lauf zählt sie 15 Sekunden lang und nimmt mal vier: 140.\nNach dem 2. Lauf zählt sie eine ganze Minute lang: 118.\nWarum ist der zweite Wert kleiner?", "Beim langen Zählen sinkt der Puls schon.", [["Sie hat das Malnehmen vergessen.", "Beim 2. Lauf hat sie eine ganze Minute gezählt. Da muss sie nicht mehr rechnen."], ["Eine Minute ist kürzer als 15 Sekunden.", "Eine Minute hat 60 Sekunden."], ["Beim 2. Lauf hat ihr Herz weniger zu tun.", "Sie läuft dieselbe Strecke gleich schnell."]], "Gleich nach dem Lauf erholt sich der Körper. Wer kurz zählt, misst den Puls der Belastung genauer.", "Was macht der Puls in der Minute nach dem Lauf?"),
+		choice("mountain", "Auf einem sehr hohen Berg bringt jeder Atemzug weniger Sauerstoff in die Lunge als im Tal.\nRomy sitzt oben auf einer Bank. Was misst sie bei sich?", "schnellere Atmung und höheren Puls", [["langsamere Atmung und niedrigeren Puls", "Dann bekämen ihre Zellen noch weniger Sauerstoff."], ["schnellere Atmung, aber gleichen Puls", "Das Blut muss den Sauerstoff auch schneller verteilen."], ["die gleichen Werte wie im Tal", "Ihre Zellen brauchen gleich viel Sauerstoff, aber jeder Atemzug bringt weniger."]], "Romy atmet öfter, damit genug Sauerstoff ins Blut gelangt. Ihr Herz schlägt schneller, damit er überall ankommt.", "Ihre Zellen brauchen genauso viel Sauerstoff wie im Tal. Wie gleicht der Körper den Mangel aus?"),
+	],
 	jobs: ["Ben: 20 Schläge in Ruhe, 35 nach dem Hüpfen, je 15 Sekunden. Rechne und erkläre!", "Emmas Puls 90, Pauls 130, zwei Minuten nach dem Lauf. Deute vorsichtig!"],
 	starts: ["Pro Minute sind das …", "Die Muskelzellen …", "Das könnte bedeuten, …"],
 	topic: "Puls und Atmung",
@@ -955,17 +937,15 @@ const strongHeart: StudioLesson = {
 	],
 	tip: "Wo lag die rote Linie im Bild?",
 	slips: ["Das wären keine zehn Minuten am Tag.", "Das reicht dem Herzen nicht."],
-	practice: {
-		1: [
-			tap("t1", "Was hält dein *Herz* gesund?", ["Bewegung", "genug Schlaf", "Rauchen", "ausgewogenes Essen"], [0, 1, 3], "Rauchen schädigt die Blutgefäße.", "Eines schadet."),
-			choice("c1", "Was passiert mit dem Herzen durch *Training*?", "Es wird kräftiger.", [["Es nutzt sich ab.", "Muskeln werden durch Training stärker."], ["Es verändert sich nicht.", "Das Herz ist ein Muskel."]], "Es pumpt mit jedem Schlag mehr Blut.", "Es ist ein Muskel."),
-		],
-		2: [
-			choice("c2", "Warum schlägt ein trainiertes Herz in Ruhe *langsamer*?", "Es pumpt mit jedem Schlag mehr Blut.", [["Es ist müde.", "Es ist kräftiger, nicht müder."], ["Es braucht keinen Sauerstoff mehr.", "Jeder Muskel braucht Sauerstoff."]], "Weniger Schläge reichen für die gleiche Menge Blut."),
-			type("t2", "30, 20, 90, 15, 30, 120, 40 Minuten: zusammen *345*. Wie viele sind es *im Schnitt am Tag* (gerundet)?", ["49", "49 Minuten", "etwa 49"], "345 : 7 ≈ 49. Bis 60 fehlen etwa 11 Minuten am Tag."),
-			choice("c3", "Lea turnt nur am Samstag, aber *lange*. Welcher Rat passt?", "Beweg dich auch an den anderen Tagen, zum Beispiel auf dem Schulweg.", [["Hör am Samstag auf.", "Das Turnen tut ihr gut."], ["Sitz unter der Woche mehr.", "Dann fehlt Bewegung."]], "Bewegung jeden Tag ist am besten."),
-		],
-	},
+	practice: [
+		tap("t1", "Was hält dein *Herz* gesund?", ["Bewegung", "genug Schlaf", "Rauchen", "ausgewogenes Essen"], [0, 1, 3], "Rauchen schädigt die Blutgefäße.", "Eines schadet."),
+		choice("c1", "Was passiert mit dem Herzen durch *Training*?", "Es wird kräftiger.", [["Es nutzt sich ab.", "Muskeln werden durch Training stärker."], ["Es verändert sich nicht.", "Das Herz ist ein Muskel."]], "Es pumpt mit jedem Schlag mehr Blut.", "Es ist ein Muskel."),
+		choice("c3", "Lea turnt nur am Samstag, aber *lange*. Welcher Rat passt?", "Beweg dich auch an den anderen Tagen, zum Beispiel auf dem Schulweg.", [["Hör am Samstag auf.", "Das Turnen tut ihr gut."], ["Sitz unter der Woche mehr.", "Dann fehlt Bewegung."]], "Bewegung jeden Tag ist am besten.", "Das Herz mag es regelmäßig. Was ist von Sonntag bis Freitag?"),
+	],
+	bonus: [
+		type("weekend", "Leas Ziel: im Schnitt 60 Minuten Bewegung am Tag, also 420 Minuten in der Woche.\nMontag bis Freitag: 50, 40, 90, 30 und 60 Minuten\nWie viele Minuten fehlen noch für das Wochenende?", ["150", "150 Minuten", "150 min"], "50 + 40 + 90 + 30 + 60 = 270. 420 − 270 = 150. Zwei Stunden im Schwimmbad und ein Spaziergang: geschafft!", "Zähl zuerst die fünf Tage zusammen."),
+		type("trained", "Zwei Herzen pumpen in Ruhe gleich viel Blut: 5400 mL in der Minute.\nHerz A: 90 mL mit jedem Schlag\nHerz B: 72 mL mit jedem Schlag\nWie oft schlägt das *trainierte* Herz in der Minute?", ["60", "60-mal", "60 mal", "60 Schläge", "sechzig"], "Herz A schafft mit jedem Schlag mehr Blut, also ist es trainiert: 5400 : 90 = 60. Herz B muss dafür 75-mal schlagen.", "Ein trainiertes Herz ist kräftiger. Welches der beiden ist das? Dann teile."),
+	],
 	jobs: ["Warum schlägt ein trainiertes Herz in Ruhe langsamer? Erkläre!", "Mo 30, Di 20, Mi 90, Do 15, Fr 30, Sa 120, So 40: Prüfe und schlag zwei Änderungen vor."],
 	starts: ["Mit jedem Schlag …", "Im Durchschnitt …", "Am Donnerstag könnte …"],
 	topic: "Ein starkes Herz",
@@ -1051,17 +1031,15 @@ const smoking: StudioLesson = {
 	],
 	tip: "Welcher Stoff wirkt im Gehirn?",
 	slips: ["Teer verklebt die Lunge, macht aber nicht abhängig.", "Den brauchst du zum Leben."],
-	practice: {
-		1: [
-			type("t1", "Was *lagert* sich beim Rauchen in der Lunge ab?", ["Teer", "der Teer"], "Teer verklebt die Atemwege.", "Es ist braun und klebrig."),
-			choice("c1", "Was tun gesunde *Flimmerhärchen*?", "Sie schieben Staub und Schleim nach oben.", [["Sie wärmen das Blut.", "Sie sitzen in den Atemwegen."], ["Sie nehmen Sauerstoff auf.", "Das geschieht in den Lungenbläschen."]], "So bleibt die Lunge sauber.", "Schau noch einmal auf den grünen Pfeil."),
-		],
-		2: [
-			choice("c2", "Warum sind Raucher beim Sport schneller *außer Atem*?", "Kohlenmonoxid verdrängt Sauerstoff im Blut.", [["Sie haben kleinere Muskeln.", "Es liegt am Sauerstoff."], ["Nikotin macht müde Beine.", "Entscheidend ist, was im Blut fehlt."]], "Weniger Sauerstoff kommt bei den Muskeln an."),
-			choice("c3", "Warum *husten* viele Raucher?", "Ohne Flimmerhärchen bleibt Schleim in den Atemwegen liegen.", [["Weil Rauch kalt ist.", "Rauch ist heiß."], ["Aus Langeweile.", "Es ist eine Reaktion des Körpers."]], "Husten muss die Arbeit der Härchen übernehmen."),
-			tap("t2", "Was sind Zeichen für eine *Abhängigkeit*?", ["Unruhe ohne Zigarette", "ständiges Verlangen", "gute Laune beim Sport", "Gereiztheit"], [0, 1, 3], "Gute Laune beim Sport ist gesund."),
-		],
-	},
+	practice: [
+		type("t1", "Was *lagert* sich beim Rauchen in der Lunge ab?", ["Teer", "der Teer"], "Teer verklebt die Atemwege.", "Es ist braun und klebrig."),
+		choice("c1", "Was tun gesunde *Flimmerhärchen*?", "Sie schieben Staub und Schleim nach oben.", [["Sie wärmen das Blut.", "Sie sitzen in den Atemwegen."], ["Sie nehmen Sauerstoff auf.", "Das geschieht in den Lungenbläschen."]], "So bleibt die Lunge sauber.", "Schau noch einmal auf den grünen Pfeil."),
+		tap("t2", "Was sind Zeichen für eine *Abhängigkeit*?", ["Unruhe ohne Zigarette", "ständiges Verlangen", "gute Laune beim Sport", "Gereiztheit"], [0, 1, 3], "Gute Laune beim Sport ist gesund.", "Was fühlt jemand, dem die Zigarette fehlt?"),
+	],
+	bonus: [
+		choice("c3", "Warum *husten* viele Raucher?", "Schleim bleibt in den Atemwegen liegen.", [["Der kalte Rauch lässt die Atemwege einfrieren.", "Rauch ist heiß."], ["Nikotin macht müde, und Husten hält sie dann wach.", "Mit Müdigkeit hat der Husten nichts zu tun. Er befördert etwas nach oben."]], "Husten muss die Arbeit der Härchen übernehmen.", "Wer schiebt sonst Staub und Schleim nach oben?"),
+		choice("vape", "In einer E-Zigarette verbrennt kein Tabak, also entsteht kein Teer. Auf der Packung steht: „20 mg Nikotin je mL“.\nTim meint: „Davon kann man nicht abhängig werden.“ Was antwortest du?", "Doch, denn Nikotin macht abhängig.", [["Stimmt, denn nur Teer macht abhängig.", "Teer schadet der Lunge. Abhängig macht ein anderer Stoff."], ["Stimmt, denn Dampf ist nur Wasser.", "Lies auf der Packung, was noch darin steckt."], ["Doch, denn Teer entsteht erst später.", "Ohne verbrannten Tabak entsteht kein Teer. Was steht auf der Packung?"]], "Das Nikotin gelangt auch aus dem Dampf ins Gehirn. Kein Teer heißt nicht: harmlos.", "Welcher Stoff aus dem Tabak wirkt im Gehirn? Findest du ihn auf der Packung?"),
+	],
 	jobs: ["Warum husten Raucher oft und sind schnell außer Atem?", "„Eine einzige schadet doch nicht.“ Wäge ab und formuliere deine Antwort!"],
 	starts: ["Die Flimmerhärchen …", "Kohlenmonoxid …", "Nein danke, denn …"],
 	topic: "Rauch in der Luftröhre",

@@ -20,12 +20,16 @@ The start page is „Vom Labor bis hinaus auf die Wiese!“: a research station,
 1. **Entdecken:** set or touch a picture that answers at once, for example cut a cube of clay into smaller ones, bend an arm, follow a drop of blood or take a cherry blossom apart.
 2. **Verstehen:** three short pieces with one idea each, and the key rule. „Alles noch einmal lesen“ opens the full text.
 3. **Werkstatt:** three rounds, for example sort, put in order, find in a picture, set a picture, check statements or lead a dialogue.
-4. **Üben:** three tasks per level, with a tip on Level 1 and in new situations on Level 2.
-5. **Zeigen:** write freely, then compare with a possible solution. The app does not grade free writing.
+4. **Üben:** one row of tasks: the quick check, three tasks with a tip and two harder bonus tasks.
+5. **Zeigen:** write freely, then compare with a possible solution. A second text is voluntary. The app does not grade free writing.
 
-The three stars stand for solved tasks only: workshop, Level 1, Level 2. A lesson is finished with its workshop and the tasks of one level, whichever level is selected at the moment. A later wrong click takes nothing away, and lessons finished before version 0.1 still count. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+The bonus tasks show no tip; help comes only after a wrong answer. They ask for something else than the required tasks: read the result of an experiment, compare measured values, find the mistake in someone's work, put steps in order or transfer a principle to something new.
 
-The package has 132 workshop rounds, 132 tasks on Level 1 (the quick check of each lesson as before, plus two new tasks), 132 new tasks on Level 2 and 88 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off. Each area has its own accent colour in both themes.
+The three stars stand for solved tasks only: workshop, tasks, bonus. A lesson is finished with its workshop and the tasks that have a tip; the bonus is voluntary. A later wrong click takes nothing away. Completion records practice, not demonstrated mastery, and never changes FSRS mastery in ZAM.
+
+Until version 0.1 the lessons had two levels. Every task solved there still counts, a finished lesson stays finished, and old links with `&level=` open the lesson. `src/studio/former-level.ts` keeps the names of the old tasks for this. A bonus answer never completes a former Level 2 that was only half done.
+
+The package has 132 workshop rounds, 176 required tasks, 88 bonus tasks (23 of them from the former Level 2, 65 new) and 88 writing tasks with a model. Every drag also works by tapping and with the keyboard; a calm view switches the movement off. Each area has its own accent colour in both themes.
 
 | Folder | Content |
 | --- | --- |
@@ -62,7 +66,7 @@ ZAM_CORE=file:///absolute/path/to/zam-core/dist/index.js node scripts/validate-m
 
 `npm run package:zip` creates `release/ZAM-Academy-Biologie-5-Gymnasium-offline.zip` with the self-contained HTML and starters for Windows, macOS and Linux, and verifies it. `validate-migration.mjs` installs the three old Gymnasium 5 cells with review histories in a disposable library, then this cell, and checks the approved migration, idempotent install and enrolment, source links and the refused merge on collisions; it never touches a personal library.
 
-`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, the comparison with a model, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
+`npm run test:browser` starts the installed Chrome without a window and with an empty profile (set `CHROME_BIN` if Chrome is installed elsewhere) and checks `dist/index.html`. It opens every step of every lesson in the light and the dark theme at 1280 and 320 pixels and measures: at most 120 words at once, at most 40 before the first action, no text below 14 px (pictures included), contrast 4.5:1, no sideways scrolling; at 1280, 768 and 320 pixels no text under the row of dots. In windows of 1280×800, 1366×650 and 375×700 it checks that the first action is visible when a lesson opens and that card and tip stay visible after a wrong card. It also checks the quick check, both texts of every lesson with their models, reloading and the dialogs, and rejects page errors and external requests. `BROWSER_QA_PART` (`positions`, `studio` or `lessons`), `BROWSER_QA_VIEWS` (for example `light-1280,dark-320`) and `BROWSER_QA_SLICE` (for example `1/2`) select a part, so parts can run at the same time. `BROWSER_QA_DIR` sets the folder for pictures and the report.
 
 ## Cell contract and publication
 

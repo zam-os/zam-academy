@@ -87,17 +87,15 @@ const skeleton: StudioLesson = {
 	],
 	tip: "Was lag im Bild blau zwischen den Wirbeln?",
 	slips: ["Mit Blut haben sie nichts zu tun.", "Das übernehmen die Sehnen."],
-	practice: {
-		1: [
-			tap("t1", "Was sind die drei *Aufgaben* des Skeletts?", ["stützen", "schützen", "verdauen", "Bewegung ermöglichen"], [0, 1, 3], "Verdaut wird im Darm.", "Eine gehört zu Magen und Darm."),
-			type("t2", "Welcher Knochen schützt das *Gehirn*?", ["Schädel", "der Schädel", "Schädelknochen", "Kopf"], "Er umschließt das Gehirn wie ein Helm.", "Er sitzt ganz oben."),
-		],
-		2: [
-			choice("c1", "Stell dir vor, deine Wirbelsäule wäre *kerzengerade*. Was würde passieren?", "Jeder Stoß würde kaum gebremst bis zum Kopf gelangen.", [["Ich könnte höher springen.", "Die Kraft zum Springen kommt aus den Muskeln."], ["Nichts, die Form ist egal.", "Denk an das Ei auf dem geraden Stab."]], "Die doppelte S-Form federt."),
-			choice("c2", "Wie passt der *Brustkorb* zu seiner Aufgabe?", "Er umgibt Herz und Lunge wie ein Käfig und bleibt beim Atmen beweglich.", [["Er ist eine feste Kugel ohne Lücken.", "Dann könnte sich die Lunge nicht weiten."], ["Er trägt das ganze Körpergewicht.", "Das tun die Beinknochen."]], "Schutz und Beweglichkeit zugleich."),
-			tap("t3", "Was macht die *Wirbelsäule* zum guten Stoßdämpfer?", ["ihre doppelte S-Form", "die Bandscheiben", "ihre Farbe", "ihre Beweglichkeit"], [0, 1, 3], "Form und Polster wirken zusammen."),
-		],
-	},
+	practice: [
+		tap("t1", "Was sind die drei *Aufgaben* des Skeletts?", ["stützen", "schützen", "verdauen", "Bewegung ermöglichen"], [0, 1, 3], "Verdaut wird im Darm.", "Eine gehört zu Magen und Darm."),
+		type("t2", "Welcher Knochen schützt das *Gehirn*?", ["Schädel", "der Schädel", "Schädelknochen", "Kopf"], "Er umschließt das Gehirn wie ein Helm.", "Er sitzt ganz oben."),
+		tap("t3", "Was macht die *Wirbelsäule* zum guten Stoßdämpfer?", ["ihre doppelte S-Form", "die Bandscheiben", "ihre Farbe", "ihre Beweglichkeit"], [0, 1, 3], "Form und Polster wirken zusammen.", "Eine Angabe sagt nur etwas über das Aussehen."),
+	],
+	bonus: [
+		choice("space", "In der Schwerelosigkeit wird eine Raumfahrerin etwa 3 cm größer. Zurück auf der Erde ist sie bald wieder so groß wie vorher.\nWarum?", "Ohne Last werden die Bandscheiben dicker.", [["Im Weltall wachsen Knochen viel schneller.", "Dann wäre sie auch auf der Erde noch größer."], ["Im Weltall hat sie mehr Wirbel.", "Die Zahl der Wirbel ändert sich nicht."], ["Auf der Erde schrumpfen die Beinknochen.", "Knochen sind hart und schrumpfen nicht so schnell."]], "Auf der Erde drückt das Gewicht die elastischen Polster zusammen. Im Weltall fehlt dieser Druck.", "Welche Teile der Wirbelsäule sind elastisch? Was drückt auf der Erde auf sie?"),
+		choice("paper", "Ein Blatt Papier liegt flach zwischen zwei Büchern. Unter drei Stiften biegt es sich durch. Zu einer Röhre gerollt trägt dasselbe Blatt zehn Stifte.\nWas am Skelett erklärt dieser Versuch?", "warum Röhrenknochen leicht und trotzdem stabil sind", [["warum Bandscheiben elastisch sind und Stöße abfedern", "Das Papier federt nicht. Es geht um die Form."], ["warum die Rippen das Herz schützen", "Hier wird nichts umschlossen. Das Papier trägt eine Last."], ["warum schwere Knochen am besten tragen", "Das Blatt ist beide Male gleich schwer."]], "Gleich viel Papier, andere Form: Als Röhre trägt es viel mehr. So sind auch die langen Knochen der Beine gebaut.", "Das Papier wiegt beide Male gleich viel. Was hat sich geändert?"),
+	],
 	jobs: ["Erkläre am Brustkorb, wie Bau und Aufgabe zusammenpassen.", "Gerade Stange oder doppeltes S: Was wäre mit einer geraden Wirbelsäule?"],
 	starts: ["Die Rippen bilden …", "Eine gerade Stange …", "Deshalb federt …"],
 	topic: "Das Skelett",
@@ -183,17 +181,15 @@ const hinges: StudioLesson = {
 	],
 	tip: "Welches Gelenk dreht sich in alle Richtungen?",
 	slips: ["Damit ginge nur beugen und strecken.", "Das sitzt oben am Hals."],
-	practice: {
-		1: [
-			type("t1", "Ellbogen und Finger haben ein …?", ["Scharniergelenk", "ein Scharniergelenk", "Scharnier"], "Es beugt und streckt wie eine Türangel.", "Denk an eine Tür."),
-			choice("c1", "Was tut die *Gelenkschmiere*?", "Sie lässt die Knochen fast ohne Reibung gleiten.", [["Sie klebt die Knochen fest.", "Dann könntest du dich nicht bewegen."], ["Sie ernährt die Muskeln.", "Das übernimmt das Blut."]], "Sie wirkt wie Öl.", "Womit schmierst du ein Fahrrad?"),
-		],
-		2: [
-			choice("c2", "Warum lässt sich der Unterarm *nicht zur Seite* klappen?", "Der Ellbogen ist ein Scharniergelenk. Seine Flächen führen nur in eine Richtung.", [["Die Muskeln dafür sind zu schwach.", "Es liegt an der Form des Gelenks."], ["Die Haut hält ihn fest.", "Haut ist dehnbar."]], "Die Form der Gelenkflächen bestimmt die Bewegung."),
-			tap("t2", "Wo hast du ein *Kugelgelenk*?", ["Schulter", "Hüfte", "Ellbogen", "Finger"], [0, 1], "Ellbogen und Finger sind Scharniere."),
-			choice("c3", "Der *Knorpel* im Knie ist abgenutzt. Was spürt man?", "Schmerzen, weil Stöße kaum noch gedämpft werden", [["nichts, Knorpel hat keine Aufgabe", "Er ist glatt und dämpft."], ["Das Knie wird zum Kugelgelenk.", "Der Gelenktyp ändert sich nicht."]], "Knorpel dämpft und lässt gleiten."),
-		],
-	},
+	practice: [
+		type("t1", "Ellbogen und Finger haben ein …?", ["Scharniergelenk", "ein Scharniergelenk", "Scharnier"], "Es beugt und streckt wie eine Türangel.", "Denk an eine Tür."),
+		choice("c1", "Was tut die *Gelenkschmiere*?", "Sie lässt die Knochen fast ohne Reibung gleiten.", [["Sie klebt die Knochen fest.", "Dann könntest du dich nicht bewegen."], ["Sie ernährt die Muskeln.", "Das übernimmt das Blut."]], "Sie wirkt wie Öl.", "Womit schmierst du ein Fahrrad?"),
+		tap("t2", "Wo hast du ein *Kugelgelenk*?", ["Schulter", "Hüfte", "Ellbogen", "Finger"], [0, 1], "Ellbogen und Finger sind Scharniere.", "Dieses Gelenk bewegt sich in alle Richtungen. Probier es an deinem Körper aus!"),
+	],
+	bonus: [
+		choice("tech", "Ein Joystick lässt sich in alle Richtungen kippen. Ein Laptop klappt nur auf und zu.\nZu welchen Gelenken passt das?", "Joystick: Hüfte, Laptop: Ellbogen", [["Joystick: Ellbogen, Laptop: Hüfte", "Beweg beide Gelenke. Welches kann mehr?"], ["Joystick: Hüfte, Laptop: Schulter", "Deine Schulter kann mehr als auf und zu."], ["Joystick: Finger, Laptop: Ellbogen", "Ein Fingergelenk beugt und streckt nur."]], "Die Hüfte ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk. Technik und Körper lösen die Aufgabe ähnlich.", "Mach die Bewegungen nach: Welches Gelenk kreist, welches klappt nur?"),
+		choice("hip", "Bei einer künstlichen Hüfte sind Gelenkkopf und Gelenkpfanne besonders glatt.\nWelchen Teil des echten Gelenks ersetzt die glatte Oberfläche?", "den Gelenkknorpel", [["die Gelenkkapsel", "Sie umschließt das Gelenk von außen."], ["die Bänder", "Sie halten die Knochen zusammen."], ["die Sehnen", "Sie verbinden Muskeln mit Knochen."]], "Der Knorpel überzieht Kopf und Pfanne und macht sie glatt. Ist er abgenutzt, tut jede Bewegung weh.", "Was überzieht im echten Gelenk die Enden der Knochen?"),
+	],
 	jobs: ["Wozu dienen Knorpel und Gelenkschmiere? Erkläre!", "Unterarm zur Seite klappen? Teste und erkläre mit dem Bau der Gelenke."],
 	starts: ["Der Knorpel …", "Der Ellbogen ist ein …", "In der Schulter dagegen …"],
 	topic: "Vier Gelenktypen",
@@ -279,17 +275,15 @@ const pair: StudioLesson = {
 	],
 	tip: "Kann ein Muskel schieben?",
 	slips: ["Zum Beugen reicht seine Kraft.", "Genau umgekehrt: Er verkürzt sich."],
-	practice: {
-		1: [
-			type("t1", "Welcher Muskel *streckt* den Arm?", ["Trizeps", "der Trizeps"], "Der Trizeps liegt an der Rückseite des Oberarms.", "Er ist der Gegenspieler des Bizeps."),
-			tap("t2", "Was tut ein Muskel, wenn er *arbeitet*?", ["Er wird kürzer.", "Er wird dicker.", "Er schiebt.", "Er zieht am Knochen."], [0, 1, 3], "Muskeln können nicht schieben.", "Eines kann kein Muskel."),
-		],
-		2: [
-			choice("c1", "Du stellst einen *Becher* wieder ab. Der Arm wird aktiv *gestreckt*. Was tun die Muskeln?", "Der Trizeps verkürzt sich, der Bizeps wird gedehnt.", [["Der Bizeps schiebt den Arm weg.", "Muskeln können nicht schieben."], ["Beide verkürzen sich gleich stark.", "Dann bliebe der Arm stehen."]], "Der Strecker zieht, der Beuger gibt nach."),
-			choice("c2", "Die *Sehne* des Bizeps ist gerissen. Was geht nicht mehr richtig?", "den Arm kräftig beugen", [["den Arm strecken", "Das übernimmt der Trizeps."], ["den Arm spüren", "Dafür sind Nerven da."]], "Ohne Sehne kommt der Zug nicht am Knochen an."),
-			tap("c3", "Welche Paare sind *Gegenspieler*?", ["Kniebeuger und Kniestrecker", "Bauchmuskeln und Rückenmuskeln", "zwei Beuger am selben Knie", "Bizeps und Trizeps"], [0, 1, 3], "Einer beugt, der andere streckt: Das gilt im ganzen Körper."),
-		],
-	},
+	practice: [
+		type("t1", "Welcher Muskel *streckt* den Arm?", ["Trizeps", "der Trizeps"], "Der Trizeps liegt an der Rückseite des Oberarms.", "Er ist der Gegenspieler des Bizeps."),
+		tap("t2", "Was tut ein Muskel, wenn er *arbeitet*?", ["Er wird kürzer.", "Er wird dicker.", "Er schiebt.", "Er zieht am Knochen."], [0, 1, 3], "Muskeln können nicht schieben.", "Eines kann kein Muskel."),
+		tap("c3", "Welche Paare sind *Gegenspieler*?", ["Kniebeuger und Kniestrecker", "Bauchmuskeln und Rückenmuskeln", "zwei Beuger am selben Knie", "Bizeps und Trizeps"], [0, 1, 3], "Einer beugt, der andere streckt: Das gilt im ganzen Körper.", "Gegenspieler bewegen einen Körperteil in entgegengesetzte Richtungen."),
+	],
+	bonus: [
+		choice("c2", "Die *Sehne* des Bizeps ist gerissen. Was geht nicht mehr richtig?", "den Arm kräftig beugen", [["den Arm strecken", "Das übernimmt der Trizeps."], ["den Arm spüren", "Dafür sind Nerven da."]], "Ohne Sehne kommt der Zug nicht am Knochen an.", "Die Sehne überträgt den Zug auf den Knochen. Welche Bewegung macht der Bizeps?"),
+		choice("kick", "Vorn am Oberschenkel liegt der Kniestrecker, hinten der Kniebeuger.\nDu schießt einen Ball: Zuerst holst du mit dem Unterschenkel nach hinten aus, dann schnellt er nach vorn.\nWelcher Muskel verkürzt sich wann?", "erst der hintere, dann der vordere", [["erst der vordere, dann der hintere", "Der vordere Muskel streckt das Knie. Passiert das beim Ausholen?"], ["beide die ganze Zeit", "Dann würde sich das Knie kaum bewegen."], ["nur der vordere, er zieht und schiebt", "Ein Muskel kann nicht schieben."]], "Der Kniebeuger zieht den Unterschenkel nach hinten, der Kniestrecker zieht ihn wieder nach vorn. Beim Arm machen das Bizeps und Trizeps.", "Beim Ausholen wird das Knie gebeugt, beim Schuss gestreckt."),
+	],
 	jobs: ["Becher zum Mund und zurück: Was tun Bizeps und Trizeps?", "Bewerte das Armmodell aus Pappe: Was zeigt es, was nicht?"],
 	starts: ["Zuerst verkürzt sich …", "Das Modell zeigt …", "Nicht zu sehen ist …"],
 	topic: "Bizeps und Trizeps",
@@ -373,17 +367,15 @@ const health: StudioLesson = {
 	],
 	tip: "Welcher Stoff aus der Milch macht Knochen fest?",
 	slips: ["Zucker macht Knochen nicht fest.", "Pommes liefern vor allem Fett."],
-	practice: {
-		1: [
-			tap("t1", "Was hält Knochen und Muskeln *gesund*?", ["regelmäßige Bewegung", "Calcium", "langes Sitzen", "Aufwärmen"], [0, 1, 3], "Langes Sitzen schwächt beide.", "Eines schwächt sie."),
-			choice("c1", "Wie *hebst* du eine schwere Kiste?", "aus den Knien, mit geradem Rücken", [["mit rundem Rücken", "Das belastet die Bandscheiben."], ["mit gestreckten Beinen", "Dann muss der Rücken alles tragen."]], "Die kräftigen Beinmuskeln heben mit.", "Sieh dir das erste Kind an."),
-		],
-		2: [
-			choice("c2", "Mia hat ein *Band* am Fuß gerissen. Was fehlt ihr jetzt?", "der feste Halt im Gelenk", [["der Befehl vom Gehirn", "Den leiten die Nerven weiter."], ["das Calcium im Knochen", "Das hat mit dem Band nichts zu tun."]], "Bänder halten die Knochen zusammen."),
-			tap("t2", "Welche Stoffe brauchen *Knochen* besonders?", ["Calcium", "Vitamin D", "Zucker", "Koffein"], [0, 1], "Zucker und Koffein machen Knochen nicht fest."),
-			type("t3", "Welches *Vitamin* bildet der Körper mit Sonnenlicht?", ["Vitamin D", "D", "das Vitamin D"], "Vitamin D hilft, Calcium einzubauen."),
-		],
-	},
+	practice: [
+		tap("t1", "Was hält Knochen und Muskeln *gesund*?", ["regelmäßige Bewegung", "Calcium", "langes Sitzen", "Aufwärmen"], [0, 1, 3], "Langes Sitzen schwächt beide.", "Eines schwächt sie."),
+		choice("c1", "Wie *hebst* du eine schwere Kiste?", "aus den Knien, mit geradem Rücken", [["mit rundem Rücken", "Das belastet die Bandscheiben."], ["mit gestreckten Beinen", "Dann muss der Rücken alles tragen."]], "Die kräftigen Beinmuskeln heben mit.", "Sieh dir das erste Kind an."),
+		type("t3", "Welches *Vitamin* bildet der Körper mit Sonnenlicht?", ["Vitamin D", "D", "das Vitamin D"], "Vitamin D hilft, Calcium einzubauen.", "Es hilft, Calcium in die Knochen einzubauen. Hinter dem Wort Vitamin steht ein einziger Buchstabe."),
+	],
+	bonus: [
+		choice("c2", "Mia hat ein *Band* am Fuß gerissen. Was fehlt ihr jetzt?", "der feste Halt im Gelenk", [["der Befehl vom Gehirn", "Den leiten die Nerven weiter."], ["das Calcium im Knochen", "Das hat mit dem Band nichts zu tun."]], "Bänder halten die Knochen zusammen.", "Was tun Bänder in einem Gelenk?"),
+		choice("cast", "Nach einem Beinbruch steckt Jonas’ Bein sechs Wochen im Gips. Danach ist die Wade dünner als am anderen Bein.\nWarum?", "Die Muskeln wurden kaum gebraucht.", [["Der Gips hat den Knochen gequetscht.", "Der Gips hält den Knochen nur ruhig."], ["Der Knochen ist dort dünner zusammengewachsen.", "Die Wade besteht vor allem aus Muskeln."], ["Das Bein bekam im Gips kein Blut mehr.", "Ohne Blut würde das Bein absterben. Es wird auch im Gips versorgt."]], "Muskeln, die nichts zu tun haben, werden schwächer und dünner. Mit Training kommen sie zurück.", "Woraus besteht eine Wade vor allem? Und was hat sie im Gips getan?"),
+	],
 	jobs: ["Drei Maßnahmen gegen Sportverletzungen: Nenne und begründe sie!", "Lukas sitzt viel und isst kaum Milchprodukte. Beurteile und gib zwei Tipps."],
 	starts: ["Vor dem Sport …, weil …", "Knochen brauchen …", "Ich rate Lukas, …"],
 	topic: "Starker Rücken",

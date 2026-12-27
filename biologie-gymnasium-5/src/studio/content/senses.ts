@@ -88,17 +88,15 @@ const organs: StudioLesson = {
 	],
 	tip: "Auf welchen Reiz sprach das Auge im Bild an?",
 	slips: ["Dafür hast du die Ohren.", "Die riecht deine Nase."],
-	practice: {
-		1: [
-			tap("t1", "Was spürst du mit der *Haut*?", ["Druck", "Kälte", "Duft", "Schmerz"], [0, 1, 3], "In der Haut liegen verschiedene Sinneszellen.", "Eines bemerkt die Nase."),
-			type("t2", "Wohin leiten die Nerven die Signale der *Sinnesorgane*?", ["Gehirn", "zum Gehirn", "ins Gehirn", "das Gehirn"], "Erst im Gehirn entsteht der Eindruck.", "Es liegt im Kopf."),
-		],
-		2: [
-			choice("c1", "Warum spürt die *Fingerkuppe* zwei Spitzen schon bei 3 mm Abstand?", "Dort liegen die Tastsinneszellen sehr dicht.", [["Dort ist die Haut am wärmsten.", "Auf die Wärme kommt es nicht an."], ["Dort gibt es keine Nerven.", "Ohne Nerven käme kein Signal ins Gehirn."]], "Viele Sinneszellen nebeneinander unterscheiden feiner."),
-			choice("c2", "Dir wird auf dem *Karussell* schwindlig. Welches Organ meldet das Drehen?", "das Innenohr", [["die Zunge", "Sie bemerkt Geschmacksstoffe."], ["die Nase", "Sie bemerkt Duftstoffe."]], "Im Innenohr sitzen auch Sinneszellen für Lage und Drehung."),
-			tap("t3", "Welche Reize nimmst du mit der *Haut* auf?", ["ein kalter Eiswürfel", "ein lauter Knall", "eine kratzige Decke", "ein süßer Saft"], [0, 2], "Kälte und Berührung spürt die Haut."),
-		],
-	},
+	practice: [
+		tap("t1", "Was spürst du mit der *Haut*?", ["Druck", "Kälte", "Duft", "Schmerz"], [0, 1, 3], "In der Haut liegen verschiedene Sinneszellen.", "Eines bemerkt die Nase."),
+		type("t2", "Wohin leiten die Nerven die Signale der *Sinnesorgane*?", ["Gehirn", "zum Gehirn", "ins Gehirn", "das Gehirn"], "Erst im Gehirn entsteht der Eindruck.", "Es liegt im Kopf."),
+		choice("c2", "Dir wird auf dem *Karussell* schwindlig. Welches Organ meldet das Drehen?", "das Innenohr", [["die Zunge", "Sie bemerkt Geschmacksstoffe."], ["die Nase", "Sie bemerkt Duftstoffe."]], "Im Innenohr sitzen auch Sinneszellen für Lage und Drehung.", "Das Organ liegt tief im Kopf. Es kann noch mehr, als Drehungen zu melden."),
+	],
+	bonus: [
+		choice("braille", "Die Punkte der Blindenschrift liegen sehr eng beieinander. Man liest sie mit den Fingerkuppen.\nWarum geht das nicht mit dem Unterarm?", "Dort würdest du mehrere Punkte als einen spüren.", [["Dort gibt es keine Sinneszellen.", "Auch am Unterarm spürst du Berührungen."], ["Der Unterarm ist weiter vom Gehirn entfernt.", "Er liegt sogar näher am Gehirn als die Finger."], ["Dort spürst du nur Wärme und Kälte.", "Die Haut spürt überall auch Druck und Schmerz."]], "Am Unterarm liegen die Tastsinneszellen weit auseinander. Feine Unterschiede bemerkst du dort nicht.", "Denk an die Zirkelprobe: Wo spürst du zwei Spitzen erst bei großem Abstand?"),
+		choice("cold", "Mia hat starken Schnupfen. Süß und salzig schmeckt sie noch, aber Erdbeere und Himbeere kann sie nicht mehr unterscheiden.\nWarum?", "Der Duft erreicht ihre Riechsinneszellen nicht.", [["Der Schnupfen hat ihre Zunge gelähmt.", "Süß und salzig schmeckt sie ja noch."], ["Beim Schnupfen verlieren Früchte ihr Aroma.", "Die Früchte sind wie immer. Geändert hat sich etwas bei Mia."], ["Ihr Gehirn verarbeitet keine Signale mehr.", "Dann könnte sie auch süß und salzig nicht mehr schmecken."]], "Die Zunge meldet nur Geschmack wie süß, sauer, salzig und bitter. Das Aroma erkennst du mit der Nase, und die ist verstopft.", "Welches Organ ist bei Schnupfen verstopft? Und was nimmt es wahr?"),
+	],
 	jobs: ["Die Haut hat viele verschiedene Sinneszellen. Erkläre!", "Fingerkuppe ab 3 mm, Unterarm ab 40 mm: Werte die Zirkelprobe aus."],
 	starts: ["In der Haut liegen …", "An der Fingerkuppe …", "Daraus schließe ich …"],
 	topic: "Reize und Sinnesorgane",
@@ -187,17 +185,15 @@ const reaction: StudioLesson = {
 	],
 	tip: "Was kam im Bild nach dem Auge?",
 	slips: ["Der Muskel kommt erst fast am Ende.", "Das Gehirn bekommt nur Signale über Nerven."],
-	practice: {
-		1: [
-			type("t1", "Reiz, Sinnesorgan, Nerv, …: Welche Station *verarbeitet* jetzt?", ["Gehirn", "das Gehirn"], "Das Gehirn verarbeitet und entscheidet.", "Sie liegt im Kopf."),
-			choice("c1", "Deine Freundin *ruft* dich, du drehst dich um. Was ist der *Reiz*?", "der Schall ihrer Stimme", [["das Umdrehen", "Das ist die Reaktion."], ["dein Gehirn", "Es verarbeitet den Reiz."]], "Der Schall trifft auf dein Ohr.", "Womit fängt alles an?"),
-		],
-		2: [
-			tap("t2", "Ampel springt auf Rot, Essen duftet: Was ist bei beiden Ketten *gleich*?", ["Das Gehirn verarbeitet.", "Nerven leiten weiter.", "Das Auge nimmt auf.", "Muskeln führen aus."], [0, 1, 3], "Beim Duft nimmt die Nase den Reiz auf."),
-			choice("c2", "Bei Mia ist der *Sehnerv* unterbrochen. Was geschieht?", "Die Signale erreichen das Gehirn nicht. Mia sieht mit diesem Auge nichts.", [["Der Muskel übernimmt das Sehen.", "Muskeln führen nur Bewegungen aus."], ["Der Reiz kommt gar nicht im Auge an.", "Das Licht trifft weiter auf die Netzhaut."]], "Fehlt eine Station, reißt die Kette."),
-			choice("c3", "In welcher Station wird mit *Erfahrungen* verglichen?", "im Gehirn", [["im Muskel", "Er führt Befehle aus."], ["im Nerv", "Er leitet nur weiter."]], "„Rot heißt stehen“ weiß dein Gehirn."),
-		],
-	},
+	practice: [
+		type("t1", "Reiz, Sinnesorgan, Nerv, …: Welche Station *verarbeitet* jetzt?", ["Gehirn", "das Gehirn"], "Das Gehirn verarbeitet und entscheidet.", "Sie liegt im Kopf."),
+		choice("c1", "Deine Freundin *ruft* dich, du drehst dich um. Was ist der *Reiz*?", "der Schall ihrer Stimme", [["das Umdrehen", "Das ist die Reaktion."], ["dein Gehirn", "Es verarbeitet den Reiz."]], "Der Schall trifft auf dein Ohr.", "Womit fängt alles an?"),
+		choice("c3", "In welcher Station wird mit *Erfahrungen* verglichen?", "im Gehirn", [["im Muskel", "Er führt Befehle aus."], ["im Nerv", "Er leitet nur weiter."]], "„Rot heißt stehen“ weiß dein Gehirn.", "Wo wird entschieden, was du tust?"),
+	],
+	bonus: [
+		choice("c2", "Bei Mia ist der *Sehnerv* unterbrochen. Was geschieht?", "Mia sieht mit diesem Auge nichts.", [["Der Muskel übernimmt das Sehen.", "Muskeln führen nur Bewegungen aus."], ["Der Reiz kommt gar nicht im Auge an.", "Das Licht trifft weiter auf die Netzhaut."]], "Das Auge nimmt den Reiz auf, aber die Signale erreichen das Gehirn nicht. Fehlt eine Station, reißt die Kette.", "Welche Station fällt aus? Was kommt bei den Stationen danach noch an?"),
+		tap("ball", "Tim beschreibt, wie er einen Ball fängt.\nWelche *zwei* Sätze sind falsch?", ["Licht vom Ball trifft auf mein Auge.", "Das Auge entscheidet: fangen!", "Nerven leiten den Befehl zu den Armen.", "Dort verkürzt sich die Haut.", "Meine Hände greifen den Ball."], [1, 3], "Entschieden wird im Gehirn, das Auge wandelt nur den Reiz um. Und verkürzen können sich nur Muskeln.", "Prüf bei jedem Satz: Macht dieser Körperteil das wirklich?"),
+	],
 	jobs: ["Deine Freundin ruft, du drehst dich um. Zeichne die Kette mit Pfeilen!", "Rote Ampel und Essensduft: Vergleiche die zwei Ketten."],
 	starts: ["Reiz → …", "Gleich ist …", "Verschieden sind …"],
 	topic: "Vom Reiz zur Reaktion",
@@ -288,17 +284,15 @@ const quick: StudioLesson = {
 	],
 	tip: "Wo in der Reizkette stört Alkohol?",
 	slips: ["Stärker macht Alkohol niemanden.", "Er gelangt mit dem Blut auch ins Gehirn."],
-	practice: {
-		1: [
-			choice("c1", "Bei Paul fällt das Lineal *15 cm*, bei Lea *30 cm*. Wer war schneller?", "Paul, denn sein Lineal ist weniger weit gefallen.", [["Lea, denn 30 ist mehr als 15.", "Mehr Weg heißt: später gefangen."], ["Beide gleich schnell.", "Die Fallwege sind verschieden."]], "Kurzer Fallweg, kurze Reaktionszeit.", "Je weiter, desto langsamer."),
-			tap("t1", "Was *verlängert* die Reaktionszeit?", ["Müdigkeit", "Ablenkung", "Aufmerksamkeit", "Alkohol"], [0, 1, 3], "Aufmerksam reagierst du am schnellsten.", "Eines hilft dir."),
-		],
-		2: [
-			choice("c2", "„Ein Bier, und ich fahre trotzdem sicher!“ Was antwortest du?", "Alkohol verlangsamt das Gehirn. Du bemerkst Gefahren später.", [["Ein Bier wirkt nur auf den Magen.", "Alkohol gelangt mit dem Blut ins Gehirn."], ["Mit Übung merkt man nichts.", "Übung hebt die Wirkung nicht auf."]], "Schon wenig Alkohol verschlechtert die Reaktion."),
-			type("t2", "Wie heißt der Weg, den du *zwischen Reiz und Reaktion* zurücklegst?", ["Reaktionsweg", "der Reaktionsweg"], "Danach beginnt erst der Bremsweg."),
-			tap("t3", "Wodurch wird der *Reaktionsweg* länger?", ["höheres Tempo", "Blick aufs Handy", "Helm auf dem Kopf", "Müdigkeit"], [0, 1, 3], "Der Helm schützt, ändert aber den Weg nicht."),
-		],
-	},
+	practice: [
+		choice("c1", "Bei Paul fällt das Lineal *15 cm*, bei Lea *30 cm*. Wer war schneller?", "Paul, denn sein Lineal ist weniger weit gefallen.", [["Lea, denn 30 ist mehr als 15.", "Mehr Weg heißt: später gefangen."], ["Beide gleich schnell.", "Die Fallwege sind verschieden."]], "Kurzer Fallweg, kurze Reaktionszeit.", "Je weiter, desto langsamer."),
+		tap("t1", "Was *verlängert* die Reaktionszeit?", ["Müdigkeit", "Ablenkung", "Aufmerksamkeit", "Alkohol"], [0, 1, 3], "Aufmerksam reagierst du am schnellsten.", "Eines hilft dir."),
+		type("t2", "Wie heißt der Weg, den du *zwischen Reiz und Reaktion* zurücklegst?", ["Reaktionsweg", "der Reaktionsweg"], "Danach beginnt erst der Bremsweg.", "Der Weg danach heißt Bremsweg. Wie heißt dann der Weg, solange du noch nicht reagiert hast?"),
+	],
+	bonus: [
+		type("phone", "Mit 15 km/h fährt ein Fahrrad in jeder Sekunde etwa 4 m weit.\nAufmerksam bremst Paul nach 1 Sekunde, mit Blick aufs Handy erst nach 3 Sekunden.\nUm wie viele Meter wird sein Reaktionsweg länger?", ["8", "8 m", "8 Meter", "um 8 m", "um 8 Meter", "acht"], "Aufmerksam sind es 4 m, mit dem Handy 3 · 4 m = 12 m. Paul fährt also 8 m weiter, bevor er überhaupt bremst.", "Rechne beide Wege aus. Wie groß ist der Unterschied?"),
+		choice("asked", "Lea macht den Linealtest. So weit fällt das Lineal:\n1. Versuch: 28 cm\n2. Versuch: 22 cm\n3. Versuch: 19 cm\n4. Versuch: 18 cm\n5. Versuch: 27 cm\nBeim 5. Versuch hat Tim sie etwas gefragt. Was sagt der letzte Wert?", "Die Frage hat Lea abgelenkt.", [["Das Lineal ist schneller gefallen.", "Ein Lineal fällt jedes Mal gleich schnell."], ["Lea hat durch das Üben nachgelassen.", "Bis zum 4. Versuch wurde sie immer besser."], ["Lea hat schneller reagiert als vorher.", "Je weiter das Lineal fällt, desto länger war die Reaktionszeit."]], "Mit Übung reagierte Lea schneller. Abgelenkt bemerkte sie das Fallen erst spät, so wie jemand am Handy im Verkehr.", "Wurde Leas Reaktionszeit beim letzten Mal länger oder kürzer? Was war anders?"),
+	],
 	jobs: ["Paul 15 cm, Lea 30 cm: Wer hat schneller reagiert? Begründe.", "„Ein Bier, und ich fahre sicher Rad.“ Antworte mit Argumenten aus der Biologie!"],
 	starts: ["Schneller war …, denn …", "Alkohol verlangsamt …", "Im Straßenverkehr …"],
 	topic: "Das fallende Lineal",
@@ -388,17 +382,15 @@ const protect: StudioLesson = {
 	],
 	tip: "Wo lag im Bild die rote Linie?",
 	slips: ["So leise ist ein ruhiges Zimmer.", "So laut wird es nicht einmal am Flughafen."],
-	practice: {
-		1: [
-			tap("t1", "Was schützt dein *Gehör*?", ["Ohrstöpsel", "Ruhepausen", "Sonnenbrille", "Abstand zum Lautsprecher"], [0, 1, 3], "Die Brille schützt die Augen.", "Eines gehört zu den Augen."),
-			type("t2", "In welcher Einheit misst man die *Lautstärke*?", ["Dezibel", "dB", "in Dezibel"], "Ein Fernseher bringt es auf etwa 60 dB.", "Abgekürzt: dB."),
-		],
-		2: [
-			choice("c1", "Eine Familie kauft *sehr dunkle* Sonnenbrillen *ohne* UV-Schutz. Gut?", "Nein. Die Pupille wird weit, und noch mehr UV-Strahlung dringt ein.", [["Ja, dunkel schützt immer.", "Dunkel heißt nicht UV-Schutz."], ["Ja, im Schnee gibt es keine UV-Strahlung.", "Schnee wirft sogar besonders viel zurück."]], "Achte auf die Angabe zum UV-Schutz."),
-			choice("c2", "Nach dem Konzert *piept* es im Ohr. Was tust du?", "Ich gönne den Ohren Ruhe und trage das nächste Mal Gehörschutz.", [["Ich höre laute Musik dagegen an.", "Das belastet die Sinneszellen noch mehr."], ["Nichts, die Zellen wachsen nach.", "Zerstörte Hörsinneszellen wachsen nicht nach."]], "Das Piepen ist ein Warnzeichen."),
-			tap("t3", "Wo ist die *UV-Strahlung* besonders stark?", ["im Schnee", "im Gebirge", "abends im Zimmer", "am Wasser"], [0, 1, 3], "Schnee und Wasser werfen Licht zurück."),
-		],
-	},
+	practice: [
+		tap("t1", "Was schützt dein *Gehör*?", ["Ohrstöpsel", "Ruhepausen", "Sonnenbrille", "Abstand zum Lautsprecher"], [0, 1, 3], "Die Brille schützt die Augen.", "Eines gehört zu den Augen."),
+		type("t2", "In welcher Einheit misst man die *Lautstärke*?", ["Dezibel", "dB", "in Dezibel"], "Ein Fernseher bringt es auf etwa 60 dB.", "Abgekürzt: dB."),
+		tap("t3", "Wo ist die *UV-Strahlung* besonders stark?", ["im Schnee", "im Gebirge", "abends im Zimmer", "am Wasser"], [0, 1, 3], "Schnee und Wasser werfen Licht zurück.", "Wo ist die Luft dünn? Wo wird viel Licht zurückgeworfen?"),
+	],
+	bonus: [
+		type("band", "Faustregel: Bei 85 dB kann Lärm nach etwa acht Stunden am Tag schaden. Mit je 3 dB mehr halbiert sich diese Zeit.\nEine Band spielt mit 94 dB.\nNach wie vielen Minuten kann das schaden?", ["60", "60 Minuten", "60 min", "1 Stunde", "eine Stunde", "sechzig"], "88 dB: 4 Stunden, 91 dB: 2 Stunden, 94 dB: 1 Stunde, also 60 Minuten. Ein bisschen lauter heißt: viel kürzer.", "Geh in Schritten von 3 dB von 85 bis 94 und halbiere jedes Mal."),
+		choice("chin", "Beim Skifahren bekommt Tim einen Sonnenbrand unter dem Kinn. Dort scheint die Sonne nie direkt hin.\nWie kommt das?", "Der Schnee wirft UV-Strahlung nach oben.", [["Die Kälte verbrennt die Haut.", "Kälte kann die Haut schädigen, aber ein Sonnenbrand kommt von UV-Strahlung."], ["Unter dem Kinn ist die Haut am wärmsten.", "Die Wärme der Haut macht keinen Sonnenbrand."], ["Die Sonne steht im Winter besonders tief.", "Auch die tiefe Sonne scheint nicht von unten."]], "Die Strahlung trifft auf den Schnee und kommt von unten zurück. Deshalb gehört Sonnencreme auch unter das Kinn.", "Von welcher Seite muss die Strahlung kommen? Was liegt dort?"),
+	],
 	jobs: ["Warum schadet lange laute Musik im Kopfhörer? Nenne zwei Schutzmaßnahmen.", "Billige dunkle Brillen ohne UV-Schutz für den Skiurlaub: Bewerte!"],
 	starts: ["Lärm zerstört …", "Schützen kann man sich, indem …", "Dunkle Gläser …"],
 	topic: "Ohren und Augen schützen",

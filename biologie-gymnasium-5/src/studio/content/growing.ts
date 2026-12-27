@@ -2,7 +2,7 @@
 // one's own body.
 import { AGES, care, cycle, feelsGood, gametes, help, organs, route, secrets, starts, teens, zones } from "../scenes/growing";
 import type { StudioLesson } from "../types";
-import { c, choice, place, spot, talk, tap, tune, type } from "./make";
+import { c, choice, order, place, spot, talk, tap, tune, type } from "./make";
 
 const organsLesson: StudioLesson = {
 	id: "bg5-geschlechtsorgane",
@@ -80,17 +80,15 @@ const organsLesson: StudioLesson = {
 	],
 	tip: "Schau auf Station 1 des Weges.",
 	slips: ["Die Vorsteherdrüse gibt nur Flüssigkeit dazu.", "Im Penis verläuft nur der letzte Teil des Weges."],
-	practice: {
-		1: [
-			tap("t1", "Welche Organe gehören zu den *weiblichen* Geschlechtsorganen?", ["Eierstock", "Hoden", "Eileiter", "Gebärmutter"], [0, 2, 3], "Die Hoden gehören zu den männlichen.", "Drei der vier sind richtig."),
-			type("t2", "In welchem Organ *wächst ein Kind heran*?", ["Gebärmutter", "in der Gebärmutter", "die Gebärmutter"], "Sie ist ein Hohlorgan aus Muskeln.", "Das große Organ in der Mitte des Schemas."),
-		],
-		2: [
-			choice("c1", "Warum liegen die *Hoden* im Hodensack und nicht im Bauch?", "Dort ist es etwas kühler. Das erleichtert die Bildung der Spermienzellen.", [["Dort ist es wärmer als im Bauch.", "Es ist umgekehrt."], ["Im Bauch ist kein Platz mehr.", "Es geht um die Temperatur."]], "Spermienzellen entstehen besser, wenn es etwas kühler ist."),
-			choice("c2", "Welches Paar hat eine *ähnliche Aufgabe*?", "Eierstöcke und Hoden", [["Gebärmutter und Nebenhoden", "Im Nebenhoden wächst kein Kind."], ["Scheide und Hoden", "In der Scheide entstehen keine Keimzellen."]], "In beiden reifen oder entstehen Keimzellen."),
-			tap("t3", "Was geschieht mit Spermienzellen im *Nebenhoden*?", ["Sie reifen.", "Sie werden gespeichert.", "Sie werden zu Eizellen.", "Sie werden befruchtet."], [0, 1], "Beim Samenerguss gelangen sie von dort weiter."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Organe gehören zu den *weiblichen* Geschlechtsorganen?", ["Eierstock", "Hoden", "Eileiter", "Gebärmutter"], [0, 2, 3], "Die Hoden gehören zu den männlichen.", "Drei der vier sind richtig."),
+		type("t2", "In welchem Organ *wächst ein Kind heran*?", ["Gebärmutter", "in der Gebärmutter", "die Gebärmutter"], "Sie ist ein Hohlorgan aus Muskeln.", "Das große Organ in der Mitte des Schemas."),
+		tap("t3", "Was geschieht mit Spermienzellen im *Nebenhoden*?", ["Sie reifen.", "Sie werden gespeichert.", "Sie werden zu Eizellen.", "Sie werden befruchtet."], [0, 1], "Beim Samenerguss gelangen sie von dort weiter.", "Sie bleiben dort bis zum Samenerguss. Was geschieht in dieser Zeit?"),
+	],
+	bonus: [
+		choice("c1", "Warum liegen die *Hoden* im Hodensack und nicht im Bauch?", "Dort ist es etwas kühler als im Bauch.", [["Dort ist es wärmer als im Bauch.", "Es ist umgekehrt."], ["Im Bauch ist neben dem Darm kein Platz mehr.", "Es geht um die Temperatur."]], "Spermienzellen entstehen besser, wenn es etwas kühler ist.", "Vergleiche die Temperatur im Bauch und im Hodensack."),
+		choice("tube", "Bei einer Frau ist *ein* Eileiter verschlossen, der andere ist frei. Alle anderen Organe sind gesund.\nKann sie ein Kind bekommen?", "Ja, der andere Eileiter genügt.", [["Nein, sie braucht beide Eileiter.", "Zu jedem Eierstock gehört ein eigener Eileiter."], ["Nein, bei ihr reifen keine Eizellen.", "Eizellen reifen in den Eierstöcken, und die sind gesund."], ["Ja, das Kind wächst im anderen Eileiter.", "Ein Kind wächst in der Gebärmutter."]], "Eierstöcke und Eileiter gibt es doppelt. Durch den freien Eileiter gelangt die Eizelle in die Gebärmutter.", "Wie viele Eierstöcke und Eileiter hat eine Frau?"),
+	],
 	jobs: ["Beschreibe den Weg einer Eizelle bis in die Gebärmutter!", "Vergleiche weibliche und männliche Organe: Welche haben ähnliche Aufgaben?"],
 	starts: ["Die Eizelle reift im …", "Dann gelangt sie in den …", "In der Gebärmutter …"],
 	topic: "Geschlechtsorgane und ihre Aufgaben",
@@ -182,17 +180,15 @@ const cycleLesson: StudioLesson = {
 	],
 	tip: "Wo war die Eizelle nach dem Eisprung?",
 	slips: ["Durch die Scheide schwimmen die Spermienzellen nur hindurch.", "Den Eierstock hat die Eizelle beim Eisprung verlassen."],
-	practice: {
-		1: [
-			type("t1", "Wie heißt der Moment, in dem die reife Eizelle in den *Eileiter* gelangt?", ["Eisprung", "der Eisprung"], "Er findet etwa in der Mitte des Zyklus statt.", "Ei + …"),
-			tap("t2", "Was gehört zur *ersten Hälfte* des Zyklus?", ["Menstruation", "Schleimhaut wächst", "Eizelle geht zugrunde", "Eizelle reift"], [0, 1, 3], "Erst nach dem Eisprung kann die Eizelle zugrunde gehen.", "Drei Vorgänge liegen vor dem Eisprung."),
-		],
-		2: [
-			choice("c1", "Bei Lena dauert der Zyklus erst *24*, dann *33 Tage*. Was sagst du?", "Das ist normal, gerade in den ersten Jahren.", [["Er muss immer genau 28 Tage dauern.", "28 Tage sind nur ein Durchschnitt."], ["Dann hat sie gar keinen Zyklus.", "Doch, seine Länge schwankt nur."]], "28 Tage sind ein vereinfachter Wert."),
-			choice("c2", "Warum *bleibt die Menstruation aus*, wenn sich eine befruchtete Eizelle einnistet?", "Die Schleimhaut wird jetzt gebraucht und nicht abgestoßen.", [["Es wird keine Schleimhaut mehr gebildet.", "Sie ist da und wird gebraucht."], ["Die Gebärmutter ist verschlossen.", "Es geht um die Schleimhaut."]], "In der Schleimhaut nistet sich die Eizelle ein."),
-			tap("t3", "Worin unterscheidet sich die *Eizelle* von der Spermienzelle?", ["Sie ist viel größer.", "Sie hat keinen Schwanz.", "Sie hat keinen Zellkern.", "Es reift etwa eine im Monat."], [0, 1, 3], "Einen Zellkern haben beide. Die Kerne verschmelzen."),
-		],
-	},
+	practice: [
+		type("t1", "Wie heißt der Moment, in dem die reife Eizelle in den *Eileiter* gelangt?", ["Eisprung", "der Eisprung"], "Er findet etwa in der Mitte des Zyklus statt.", "Ei + …"),
+		tap("t2", "Was gehört zur *ersten Hälfte* des Zyklus?", ["Menstruation", "Schleimhaut wächst", "Eizelle geht zugrunde", "Eizelle reift"], [0, 1, 3], "Erst nach dem Eisprung kann die Eizelle zugrunde gehen.", "Drei Vorgänge liegen vor dem Eisprung."),
+		tap("t3", "Worin unterscheidet sich die *Eizelle* von der Spermienzelle?", ["Sie ist viel größer.", "Sie hat keinen Schwanz.", "Sie hat keinen Zellkern.", "Es reift etwa eine im Monat."], [0, 1, 3], "Einen Zellkern haben beide. Die Kerne verschmelzen.", "Vergleiche Größe, Form und wie viele davon reifen."),
+	],
+	bonus: [
+		type("calendar", "Lenas Menstruation beginnt am 3. Mai. Dieser Zyklus dauert bei ihr genau 28 Tage.\nAn welchem Tag beginnt die nächste Menstruation?", ["31. Mai", "31 Mai", "am 31. Mai", "31.5.", "31.05.", "31"], "Der 3. Mai ist Zyklustag 1, der 30. Mai ist Tag 28. Am 31. Mai beginnt ein neuer Zyklus. Oft kommt er ein paar Tage früher oder später.", "Der erste Tag der Menstruation ist der erste Zyklustag. Zähl 28 Tage weiter."),
+		order("nest", "Spermienzellen sind in die Scheide gelangt, eine reife Eizelle ist im Eileiter.\nTipp an, was nacheinander geschieht.", ["Spermienzellen schwimmen durch die Gebärmutter.", "Eine davon dringt in die Eizelle ein.", "Die Zellkerne verschmelzen.", "Die befruchtete Eizelle teilt sich und wandert.", "Sie nistet sich in der Schleimhaut ein."], "Befruchtet wird im Eileiter, eingenistet wird in der Gebärmutter. Danach bleibt die Menstruation aus.", "Wo treffen sich die Zellen? Und wo wächst später das Kind?"),
+	],
 	jobs: ["Warum wird die Schleimhaut jeden Monat auf- und wieder abgebaut?", "Vergleiche Eizelle und Spermienzelle und erkläre, warum das sinnvoll ist!"],
 	starts: ["Die Schleimhaut wird aufgebaut, damit …", "Kommt keine befruchtete Eizelle, …", "Dann beginnt …"],
 	topic: "Zyklus und Befruchtung",
@@ -284,17 +280,15 @@ const puberty: StudioLesson = {
 	],
 	tip: "Eine Veränderung muss wirklich *beide* betreffen.",
 	slips: ["Der Stimmbruch ist vor allem bei Jungen deutlich.", "Eine Menstruation bekommen nur Mädchen."],
-	practice: {
-		1: [
-			tap("t1", "Was betrifft in der Pubertät *alle*?", ["Wachstumsschub", "Haare unter den Achseln", "Menstruation", "mehr Schweiß"], [0, 1, 3], "Die Menstruation gibt es bei Mädchen.", "Drei der vier sind richtig."),
-			type("t2", "Wie heißt es, wenn die *Stimme* deutlich tiefer wird?", ["Stimmbruch", "der Stimmbruch"], "Er ist vor allem bei Jungen ausgeprägt.", "Stimm + …"),
-		],
-		2: [
-			choice("c1", "Warum wird *Körperpflege* jetzt wichtiger?", "Man schwitzt mehr, und die Haut wird fettiger.", [["Die Haut wird trockener.", "Sie wird fettiger."], ["Kinder brauchen keine Hygiene.", "Doch, aber jetzt ist mehr nötig."]], "Sauberkeit schützt auch vor Infektionen."),
-			choice("c2", "Zwei Jungen sind 13. Einer ist im *Stimmbruch*, der andere nicht. Was stimmt?", "Beides ist normal.", [["Einer von beiden ist krank.", "Der Zeitpunkt ist bei jedem anders."], ["Mit 13 müssen alle im Stimmbruch sein.", "Es gibt kein festes Alter."]], "Zeitpunkt und Tempo sind verschieden."),
-			tap("t3", "Welche *Maßnahmen* helfen in der Pubertät?", ["täglich waschen", "frische Kleidung", "Binden regelmäßig wechseln", "weniger trinken"], [0, 1, 2], "Trinken bleibt wichtig, gerade wenn du schwitzt."),
-		],
-	},
+	practice: [
+		tap("t1", "Was betrifft in der Pubertät *alle*?", ["Wachstumsschub", "Haare unter den Achseln", "Menstruation", "mehr Schweiß"], [0, 1, 3], "Die Menstruation gibt es bei Mädchen.", "Drei der vier sind richtig."),
+		type("t2", "Wie heißt es, wenn die *Stimme* deutlich tiefer wird?", ["Stimmbruch", "der Stimmbruch"], "Er ist vor allem bei Jungen ausgeprägt.", "Stimm + …"),
+		tap("t3", "Welche *Maßnahmen* helfen in der Pubertät?", ["täglich waschen", "frische Kleidung", "Binden regelmäßig wechseln", "weniger trinken"], [0, 1, 2], "Trinken bleibt wichtig, gerade wenn du schwitzt.", "Man schwitzt mehr. Welche Idee wäre dann sogar schlecht?"),
+	],
+	bonus: [
+		choice("spurt", "Mias Größe an jedem Geburtstag:\n10 Jahre: 140 cm\n11 Jahre: 146 cm\n12 Jahre: 154 cm\n13 Jahre: 160 cm\n14 Jahre: 163 cm\nWann ist sie am schnellsten gewachsen?", "zwischen 11 und 12 Jahren", [["zwischen 10 und 11 Jahren", "Da sind 6 cm dazugekommen. Es gibt ein Jahr mit mehr."], ["zwischen 12 und 13 Jahren", "Auch da sind es 6 cm. In einem anderen Jahr sind es mehr."], ["zwischen 13 und 14 Jahren", "Da ist sie am größten, aber es kommen nur 3 cm dazu."]], "Von 146 cm auf 154 cm sind es 8 cm in einem Jahr: Das ist ihr Wachstumsschub. Bei anderen kommt er früher oder später.", "Rechne aus, wie viele Zentimeter in jedem Jahr dazukommen."),
+		choice("twins", "Lea und Jan sind Zwillinge. Mit 12 ist Lea 5 cm größer als Jan. Mit 16 ist Jan 9 cm größer als Lea.\nWas ist die wahrscheinlichste Erklärung?", "Leas Wachstumsschub kam früher als Jans.", [["Jan hat mit 12 zu wenig gegessen.", "Dafür gibt es keinen Hinweis."], ["Jungen wachsen erst ab 12 Jahren.", "Alle Kinder wachsen von Geburt an."], ["Lea ist nach 12 wieder geschrumpft.", "Jugendliche schrumpfen nicht. Jan hat sie überholt."]], "Bei Mädchen beginnt die Pubertät meist etwas früher, und mit ihr der Wachstumsschub. Jan holt später auf.", "Bei wem beginnt die Pubertät meist früher? Was gehört dazu?"),
+	],
 	jobs: ["Warum wird Hygiene wichtiger? Nenne drei Maßnahmen!", "Lea ist zwölf und macht sich Sorgen. Was antwortest du ihr?"],
 	starts: ["In der Pubertät schwitzt man …", "Darum sollte man …", "Das schützt vor …"],
 	topic: "Der Körper wird erwachsen",
@@ -378,17 +372,15 @@ const myBody: StudioLesson = {
 	],
 	tip: "Was macht dieses Geheimnis mit dir?",
 	slips: ["Auch Erwachsene dürfen das nicht verlangen.", "Nicht warten: Hol gleich Hilfe."],
-	practice: {
-		1: [
-			tap("t1", "Was hilft, wenn sich eine Berührung *falsch* anfühlt?", ["Nein sagen", "weggehen", "schweigen", "Hilfe holen"], [0, 1, 3], "Erzähl es einer Person, der du vertraust.", "Eines davon hilft nicht."),
-			choice("t2", "Welches Geheimnis ist ein *gutes*?", "Das Geschenk für Papas Geburtstag", [["Eine Drohung, von der niemand wissen soll", "Das macht Angst."], ["Eine Berührung, über die du nicht reden darfst", "Das ist ein schlechtes Geheimnis."]], "Gute Geheimnisse machen Freude.", "Es macht Freude."),
-		],
-		2: [
-			choice("c1", "Du hast Ja zu einer Umarmung gesagt. Jetzt willst du sie *nicht mehr*. Was gilt?", "Du darfst jederzeit Nein sagen.", [["Gesagt ist gesagt.", "Du darfst deine Meinung immer ändern."], ["Du musst erst einen Grund nennen.", "Ein Nein genügt."]], "Nähe braucht das Ja aller, und zwar die ganze Zeit."),
-			choice("c2", "Tante Eva will zur Begrüßung einen *Kuss*. Du magst das nicht. Was kannst du tun?", "Freundlich sagen: „Nein, lieber die Hand geben.“", [["Es aushalten, sie ist ja verwandt.", "Auch Verwandte müssen fragen."], ["Nichts sagen und dich ärgern.", "Sag ruhig, was du willst."]], "Du bestimmst, wer dir wie nahekommt."),
-			type("t3", "Unter welcher Nummer erreichst du die *Nummer gegen Kummer*?", ["116 111", "116111"], "Sie ist kostenlos und anonym."),
-		],
-	},
+	practice: [
+		tap("t1", "Was hilft, wenn sich eine Berührung *falsch* anfühlt?", ["Nein sagen", "weggehen", "schweigen", "Hilfe holen"], [0, 1, 3], "Erzähl es einer Person, der du vertraust.", "Eines davon hilft nicht."),
+		choice("t2", "Welches Geheimnis ist ein *gutes*?", "Das Geschenk für Papas Geburtstag", [["Eine Drohung, von der niemand wissen soll", "Das macht Angst."], ["Eine Berührung, über die du nicht reden darfst", "Das ist ein schlechtes Geheimnis."]], "Gute Geheimnisse machen Freude.", "Es macht Freude."),
+		type("t3", "Unter welcher Nummer erreichst du die *Nummer gegen Kummer*?", ["116 111", "116111"], "Sie ist kostenlos und anonym.", "Die Nummer hat sechs Ziffern und beginnt mit 116."),
+	],
+	bonus: [
+		choice("c1", "Du hast Ja zu einer Umarmung gesagt. Jetzt willst du sie *nicht mehr*. Was gilt?", "Du darfst jederzeit Nein sagen.", [["Gesagt ist gesagt.", "Du darfst deine Meinung immer ändern."], ["Du musst erst einen Grund nennen.", "Ein Nein genügt."]], "Nähe braucht das Ja aller, und zwar die ganze Zeit.", "Nähe braucht das Ja von allen. Gilt ein Ja für immer?"),
+		choice("friend", "Deine Freundin erzählt dir: Ihr Trainer fasst sie an, obwohl sie das nicht will. Du sollst es niemandem sagen.\nWas ist richtig?", "Ich gehe mit ihr zu einer Vertrauensperson.", [["Ich schweige, versprochen ist versprochen.", "Ein Geheimnis, das Angst macht, darfst du immer weitererzählen."], ["Ich rede allein mit dem Trainer.", "Das ist keine Aufgabe für Kinder. Holt euch Erwachsene dazu."], ["Ich rate ihr, einfach nicht mehr hinzugehen.", "Dann bleibt sie mit der Sache allein. Sie braucht Hilfe."]], "Glaub ihr und sag ihr, dass sie keine Schuld hat. Hilfe holen ist kein Petzen. Auch unter 116 111 hört euch jemand zu.", "Ist das ein gutes oder ein schlechtes Geheimnis? Wer kann wirklich helfen?"),
+	],
 	jobs: ["Erkläre den Unterschied zwischen gutem und schlechtem Geheimnis!", "Eine Freundin wird gegen ihren Willen angefasst. Was rätst du ihr?"],
 	starts: ["Ein gutes Geheimnis …", "Ein schlechtes Geheimnis …", "Dann hole ich …"],
 	topic: "Nähe, Grenzen und Hilfe",

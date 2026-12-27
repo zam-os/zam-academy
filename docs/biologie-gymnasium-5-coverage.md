@@ -40,7 +40,14 @@ Version 0.1 (2026-12-25, rank 14 of the [Grade 5 upgrade](plans/2026-12-24-grade
 - The old drawings, the 14 models and the single workshops became the reacting pictures and the 132 rounds. The flower diagram of the meadow sage was part of an old model and is gone; cherry and rapeseed stay.
 - Full texts, quick checks, writing tasks, models, key rules, lesson ids, links, cards and the mapping are unchanged. In `coverage.json` only `evidence` texts changed.
 - One source is replaced: `www.trau-dich.de` now says that the site no longer exists. The lesson "Mein Körper gehört mir" and `cell.json` cite the Hilfe-Telefon Sexueller Missbrauch instead (page fetched and title read on 2026-12-25). `cell.json` therefore has the version `2026.12.1`; its atoms and cards are unchanged.
-- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its Level 1 star, and drafts stay.
+- Progress of version 0.0 counts on: a finished lesson keeps its workshop star and its star for the tasks, and drafts stay.
+
+Version 0.2 (2026-12-27) replaces the two levels by one row of tasks, as [AGENTS.md](../AGENTS.md) section 3 asks:
+
+- Required are the quick check and three tasks with a tip: the two tasks of the former Level 1 and one of the former Level 2. Two voluntary bonus tasks follow, 23 from the former Level 2 and 65 new ones.
+- The bonus tasks stay inside the 47 competences of Lernbereich 2. Content of later grades stays out; the test for the terms named above covers them too.
+- `tests/bonus.test.ts` works out 26 bonus answers a second time from the words of the task, for example measured values, calculated amounts, dates and the path through a key.
+- Full texts, key rules, quick checks, writing tasks, models, lesson ids, cards and the mapping are unchanged.
 
 ## Neighbouring grades
 

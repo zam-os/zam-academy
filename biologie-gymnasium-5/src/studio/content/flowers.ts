@@ -86,17 +86,15 @@ const flowerLesson: StudioLesson = {
 	],
 	tip: "Wo saßen die gelben Beutel?",
 	slips: ["Die Kronblätter locken nur an.", "Im Fruchtknoten liegt die Eizelle, nicht der Pollen."],
-	practice: {
-		1: [
-			tap("t1", "Welche Teile gehören zum *Fruchtblatt*?", ["Narbe", "Staubbeutel", "Griffel", "Fruchtknoten"], [0, 2, 3], "Der Staubbeutel gehört zum Staubblatt.", "Drei Teile, von oben nach unten."),
-			type("t2", "Welche Blätter haben die *Knospe geschützt*?", ["Kelchblätter", "die Kelchblätter", "Kelchblatt"], "Sie sind grün und sitzen ganz außen.", "Grün, ganz außen."),
-		],
-		2: [
-			choice("c1", "Eine Gärtnerin nimmt einer Kirschblüte alle *Staubblätter* weg. Kann daraus eine Kirsche werden?", "Ja, wenn Pollen einer anderen Kirschblüte auf die Narbe kommt.", [["Nein, ohne Staubblätter nie.", "Der Pollen kann auch von einer anderen Blüte kommen."], ["Ja, auch ganz ohne Pollen.", "Ohne Pollen keine Befruchtung."]], "Das Fruchtblatt mit der Eizelle ist noch da."),
-			choice("c2", "Warum heißt die Kirschblüte *Zwitterblüte*?", "Sie hat männliche und weibliche Teile.", [["Sie hat zwei Farben.", "Es geht um Staub- und Fruchtblätter."], ["Sie blüht zweimal im Jahr.", "Zähl nicht die Blütezeiten, schau auf die Teile."]], "Staubblätter und Fruchtblatt stehen in derselben Blüte."),
-			tap("t3", "Was wird nach der Befruchtung *woraus*? Tippe auf die richtigen Sätze.", ["Samenanlage → Samen", "Fruchtknoten → Frucht", "Kronblatt → Frucht"], [0, 1], "Die Kronblätter fallen ab."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Teile gehören zum *Fruchtblatt*?", ["Narbe", "Staubbeutel", "Griffel", "Fruchtknoten"], [0, 2, 3], "Der Staubbeutel gehört zum Staubblatt.", "Drei Teile, von oben nach unten."),
+		type("t2", "Welche Blätter haben die *Knospe geschützt*?", ["Kelchblätter", "die Kelchblätter", "Kelchblatt"], "Sie sind grün und sitzen ganz außen.", "Grün, ganz außen."),
+		choice("c2", "Warum heißt die Kirschblüte *Zwitterblüte*?", "Sie hat männliche und weibliche Teile.", [["Sie hat zwei Farben.", "Es geht um Staub- und Fruchtblätter."], ["Sie blüht zweimal im Jahr.", "Zähl nicht die Blütezeiten, schau auf die Teile."]], "Staubblätter und Fruchtblatt stehen in derselben Blüte.", "Welche Teile der Kirschblüte bilden Pollen? Welcher Teil enthält die Eizelle?"),
+	],
+	bonus: [
+		choice("c1", "Eine Gärtnerin nimmt einer Kirschblüte alle *Staubblätter* weg. Kann daraus eine Kirsche werden?", "Ja, wenn Pollen einer anderen Kirschblüte auf die Narbe kommt.", [["Nein, denn ohne Staubblätter hat die Blüte keine Eizelle mehr.", "Die Eizelle liegt im Fruchtblatt, nicht in den Staubblättern."], ["Ja, auch ganz ohne Pollen.", "Ohne Pollen keine Befruchtung."]], "Das Fruchtblatt mit der Eizelle ist noch da.", "Aus welchem Teil wird die Kirsche? Ist er noch da?"),
+		choice("frost", "In einer kalten Aprilnacht erfrieren in allen Kirschblüten die Fruchtknoten. Am Morgen sehen die weißen Blüten noch schön aus.\nWas wird aus der Ernte?", "Es gibt keine Kirschen.", [["Es gibt viele Kirschen, die Blüten sind ja noch da.", "Die Kronblätter fallen ab. Aus welchem Teil wird die Frucht?"], ["Es gibt Kirschen, wenn genug Bienen kommen.", "Auch mit Pollen kann ein erfrorener Fruchtknoten nicht wachsen."], ["Es gibt Kirschen ohne Kern.", "Fruchtfleisch und Kern entstehen beide aus dem Fruchtknoten."]], "Die Kronblätter locken nur an. Die Frucht entsteht aus dem Fruchtknoten, und der ist erfroren.", "Geh die Teile der Blüte durch: Welcher wird zur Kirsche?"),
+	],
 	jobs: ["Wie zerlegst du eine Kirschblüte und klebst die Teile geordnet auf?", "Blüte ohne Staubblätter: Kann eine Kirsche entstehen? Begründe!"],
 	starts: ["Zuerst nehme ich …", "Dann folgen …", "In der Mitte …"],
 	topic: "Bau der Kirschblüte",
@@ -192,17 +190,15 @@ const plan: StudioLesson = {
 	],
 	tip: "Kannst du an der Zeichnung riechen?",
 	slips: ["Die Kronblätter kannst du im Diagramm abzählen.", "Die Anordnung zeigt es ganz genau."],
-	practice: {
-		1: [
-			tap("t1", "Was kannst du an einem Blütendiagramm *ablesen*?", ["Zahl der Kronblätter", "Duft", "Zahl der Staubblätter", "Anordnung"], [0, 2, 3], "Der Duft fehlt im Modell.", "Drei der vier sind richtig."),
-			type("t2", "Wie viele *Kronblätter* hat eine Kirschblüte?", ["5", "fünf"], "Kirsche: 5, 5, viele, 1.", "Zähl die weißen Blätter im Bild."),
-		],
-		2: [
-			choice("c1", "Ein Diagramm zeigt *5 Kelchblätter, 5 Kronblätter, 2 Staubblätter, 2 Fruchtblätter*. Welche Blüte ist es?", "keine von beiden", [["die Kirsche", "Die Kirsche hat viele Staubblätter."], ["der Raps", "Der Raps hat vier Kronblätter."]], "So sieht das Diagramm des Wiesen-Salbeis aus."),
-			choice("c2", "Zwei Diagramme sehen *gleich* aus, die Blüten aber nicht. Wie kann das sein?", "Größe und Farbe zeigt das Diagramm nicht.", [["Dann ist eines falsch.", "Nicht unbedingt: Das Modell lässt etwas weg."], ["Diagramme sind immer gleich.", "Raps und Kirsche haben verschiedene."]], "Gleich sind nur Anzahl und Anordnung."),
-			type("t3", "Ein Fruchtknoten ist durch Linien in *zwei Kammern* geteilt. Wie viele Fruchtblätter sind verwachsen?", ["2", "zwei"], "So viele Kammern, so viele Fruchtblätter."),
-		],
-	},
+	practice: [
+		tap("t1", "Was kannst du an einem Blütendiagramm *ablesen*?", ["Zahl der Kronblätter", "Duft", "Zahl der Staubblätter", "Anordnung"], [0, 2, 3], "Der Duft fehlt im Modell.", "Drei der vier sind richtig."),
+		type("t2", "Wie viele *Kronblätter* hat eine Kirschblüte?", ["5", "fünf"], "Kirsche: 5, 5, viele, 1.", "Zähl die weißen Blätter im Bild."),
+		choice("c2", "Zwei Diagramme sehen *gleich* aus, die Blüten aber nicht. Wie kann das sein?", "Größe und Farbe zeigt das Diagramm nicht.", [["Dann ist eines falsch.", "Nicht unbedingt: Das Modell lässt etwas weg."], ["Diagramme sind immer gleich.", "Raps und Kirsche haben verschiedene."]], "Gleich sind nur Anzahl und Anordnung.", "Was lässt ein Blütendiagramm alles weg?"),
+	],
+	bonus: [
+		choice("c1", "Ein Diagramm zeigt *5 Kelchblätter, 5 Kronblätter, 2 Staubblätter, 2 Fruchtblätter*. Welche Blüte ist es?", "keine von beiden", [["die Kirsche", "Die Kirsche hat viele Staubblätter."], ["der Raps", "Der Raps hat vier Kronblätter."]], "So sieht das Diagramm des Wiesen-Salbeis aus.", "Vergleiche Zahl für Zahl mit Kirsche und Raps."),
+		choice("tulip", "Eine Tulpe hat sechs bunte Blütenblätter, sechs Staubblätter und drei verwachsene Fruchtblätter. Grüne Kelchblätter hat sie nicht.\nWelches Blütendiagramm gehört zu ihr?", "6 farbige Bögen, 6 Doppelovale, 3 Kammern", [["3 grüne Bögen, 3 farbige Bögen, 6 Doppelovale, 3 Kammern", "Grüne Bögen stehen für Kelchblätter. Die hat die Tulpe nicht."], ["6 farbige Bögen, 6 Doppelovale, 1 Kammer", "Verwachsen sind drei Fruchtblätter."], ["6 farbige Bögen, 3 Doppelovale, 6 Kammern", "Doppelovale stehen für die Staubblätter. Zähl noch einmal."]], "Bunte Blätter werden farbige Bögen, Staubblätter werden Doppelovale, und jedes Fruchtblatt ergibt eine Kammer.", "Übersetze Teil für Teil: Blütenblätter, Staubblätter, Fruchtblätter."),
+	],
 	jobs: ["Wie kommst du von der echten Blüte zum Diagramm?", "Vergleiche Diagramm und echte Salbeiblüte: Was fehlt im Modell?"],
 	starts: ["Zuerst zerlege ich …", "Dann zähle ich …", "Jeder Kreis …"],
 	topic: "Die Blüte als Grundriss",
@@ -289,17 +285,15 @@ const pollination: StudioLesson = {
 	],
 	tip: "Was wuchs durch den Griffel nach unten?",
 	slips: ["Der Wind bringt Pollen nur bis zur Narbe.", "Die Biene kommt nur bis zur Narbe."],
-	practice: {
-		1: [
-			type("t1", "Wie heißt es, wenn Pollen auf die *Narbe* gelangt?", ["Bestäubung", "die Bestäubung"], "Die Befruchtung kommt erst danach.", "Es beginnt mit Be-, aber nicht mit Bef-."),
-			tap("t2", "Was wird nach der Befruchtung aus der *Blüte*?", ["Samenanlage → Samen", "Fruchtknoten → Kirsche", "Kronblätter → Kern"], [0, 1], "Die Kronblätter fallen ab.", "Zwei Sätze stimmen."),
-		],
-		2: [
-			choice("c1", "Pollen einer *Tulpe* landet auf einer Kirschblüte. Was geschieht?", "Es entsteht keine Kirsche. Der Pollen ist von einer anderen Art.", [["Es entsteht eine Mischung aus Tulpe und Kirsche.", "Der Pollen muss von derselben Art sein."], ["Die Kirsche wird nur kleiner.", "Es gibt keine Befruchtung."]], "Bestäubung heißt: Pollen *derselben Art* auf die Narbe."),
-			choice("c2", "Die Narbe ist voller Pollen, aber der *Griffel* ist abgeknickt. Was fehlt?", "Der Pollenschlauch kommt nicht zur Eizelle: keine Befruchtung.", [["Nichts, die Bestäubung genügt.", "Bestäubung allein reicht nicht."], ["Es fehlt eine zweite Biene.", "Pollen ist schon genug da."]], "Der Schlauch muss durch den Griffel wachsen."),
-			tap("t3", "Was haben Kirsche und Mensch *gemeinsam*?", ["männliche Keimzellen", "Eizellen", "Pollenschlauch", "Verschmelzen der Zellkerne"], [0, 1, 3], "Einen Pollenschlauch gibt es nur bei Pflanzen."),
-		],
-	},
+	practice: [
+		type("t1", "Wie heißt es, wenn Pollen auf die *Narbe* gelangt?", ["Bestäubung", "die Bestäubung"], "Die Befruchtung kommt erst danach.", "Es beginnt mit Be-, aber nicht mit Bef-."),
+		tap("t2", "Was wird nach der Befruchtung aus der *Blüte*?", ["Samenanlage → Samen", "Fruchtknoten → Kirsche", "Kronblätter → Kern"], [0, 1], "Die Kronblätter fallen ab.", "Zwei Sätze stimmen."),
+		tap("t3", "Was haben Kirsche und Mensch *gemeinsam*?", ["männliche Keimzellen", "Eizellen", "Pollenschlauch", "Verschmelzen der Zellkerne"], [0, 1, 3], "Einen Pollenschlauch gibt es nur bei Pflanzen.", "Eines davon gibt es nur bei Pflanzen."),
+	],
+	bonus: [
+		choice("c2", "Die Narbe ist voller Pollen, aber der *Griffel* ist abgeknickt. Was fehlt?", "Der Pollenschlauch kommt nicht zur Eizelle: keine Befruchtung.", [["Nichts, mit der Bestäubung ist auch die Eizelle schon befruchtet.", "Bestäubung allein reicht nicht."], ["Es fehlt eine zweite Biene mit noch mehr Pollen.", "Pollen ist schon genug da."]], "Der Schlauch muss durch den Griffel wachsen.", "Welchen Weg nimmt der Pollenschlauch von der Narbe aus?"),
+		choice("net", "Versuch am Kirschbaum mit je 100 Blüten:\nohne Netz: 38 Kirschen\nmit Netz gegen Insekten: 1 Kirsche\nmit Netz, Pollen einer anderen Kirschsorte mit dem Pinsel aufgetragen: 41 Kirschen\nWas zeigt der Versuch?", "Ohne Bestäubung gibt es kaum Kirschen.", [["Das Netz schadet den Blüten.", "Auch beim dritten Mal ist ein Netz da, trotzdem wachsen 41 Kirschen."], ["Der Wind bestäubt die Kirschblüten.", "Der Wind kommt auch durch das Netz. Dort wuchs aber nur eine Kirsche."], ["Aus jeder bestäubten Blüte wird eine Kirsche.", "Dann wären es 100 Kirschen gewesen."]], "Hält das Netz die Bienen ab, fehlt der Pollen. Mit dem Pinsel übernimmt der Mensch ihre Arbeit.", "Vergleiche die beiden Zeilen mit Netz. Was ist verschieden?"),
+	],
 	jobs: ["Erkläre den Unterschied zwischen Bestäubung und Befruchtung!", "Vergleiche Kirsche und Mensch: zwei Gemeinsamkeiten, zwei Unterschiede!"],
 	starts: ["Bei der Bestäubung …", "Danach wächst …", "Bei der Befruchtung …"],
 	topic: "Der Weg des Pollens",
@@ -386,17 +380,15 @@ const windOrBee: StudioLesson = {
 	],
 	tip: "Trifft der Wind die Narbe mit Absicht?",
 	slips: ["Um Insekten geht es bei der Hasel nicht.", "Der Pollen der Hasel ist gerade *leicht*."],
-	practice: {
-		1: [
-			tap("t1", "Welche Pflanzen werden vom *Wind* bestäubt?", ["Hasel", "Kirsche", "Birke", "Gräser"], [0, 2, 3], "Die Kirsche setzt auf Insekten.", "Drei davon haben unscheinbare Blüten."),
-			type("t2", "Womit *belohnt* die Kirschblüte die Biene?", ["Nektar", "mit Nektar", "Nektar und Pollen"], "Der süße Saft ist die Belohnung.", "Es ist ein süßer Saft."),
-		],
-		2: [
-			choice("c1", "Es gibt immer weniger *Insekten*. Wen trifft das am stärksten?", "Kirschbäume, denn sie brauchen Bestäuber.", [["Haselsträucher", "Die Hasel nutzt den Wind."], ["Gräser", "Gräser nutzen den Wind."]], "Obstbauern ernten dann weniger."),
-			choice("c2", "Warum blüht die *Hasel* schon, bevor ihre Blätter da sind?", "Der Pollen fliegt dann ungehindert.", [["Bienen mögen keine Blätter.", "Die Hasel braucht keine Bienen."], ["Sie hat keine Blätter.", "Doch, sie treiben später aus."]], "Blätter würden den Pollen abfangen."),
-			tap("t3", "Du findest eine Blüte mit *großen federigen Narben*, ohne Duft und Farbe. Was passt?", ["Windbestäubung", "viel leichter Pollen", "Nektar"], [0, 1], "Große Narben fangen Pollen aus der Luft."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Pflanzen werden vom *Wind* bestäubt?", ["Hasel", "Kirsche", "Birke", "Gräser"], [0, 2, 3], "Die Kirsche setzt auf Insekten.", "Drei davon haben unscheinbare Blüten."),
+		type("t2", "Womit *belohnt* die Kirschblüte die Biene?", ["Nektar", "mit Nektar", "Nektar und Pollen"], "Der süße Saft ist die Belohnung.", "Es ist ein süßer Saft."),
+		tap("t3", "Du findest eine Blüte mit *großen federigen Narben*, ohne Duft und Farbe. Was passt?", ["Windbestäubung", "viel leichter Pollen", "Nektar"], [0, 1], "Große Narben fangen Pollen aus der Luft.", "Ohne Duft und Farbe kommen keine Insekten. Wer bringt den Pollen dann?"),
+	],
+	bonus: [
+		choice("c1", "Es gibt immer weniger *Insekten*. Wen trifft das am stärksten?", "Kirschbäume", [["Haselsträucher", "Die Hasel nutzt den Wind."], ["Gräser", "Gräser nutzen den Wind."]], "Kirschblüten brauchen Bestäuber. Fehlen die Insekten, ernten Obstbauern weniger.", "Welche Pflanzen brauchen Tiere für ihre Bestäubung?"),
+		choice("sneeze", "Viele Menschen niesen, wenn Hasel, Birke und Gräser blühen. Bei Kirschblüten niest kaum jemand.\nWarum?", "Der Pollen der Windblütler fliegt überall umher.", [["Kirschblüten bilden keinen Pollen.", "Doch, in ihren Staubbeuteln."], ["Kirschblüten duften, und Duft hilft gegen Niesen.", "Der Duft lockt Insekten an. Gegen Niesen hilft er nicht."], ["Die Bienen fressen den Pollen von Hasel und Birke.", "Dann würde er die Menschen gerade nicht stören."]], "Er ist leicht, trocken und in riesigen Mengen in der Luft. Der klebrige Pollen der Kirsche haftet an Insekten.", "Wie kommt der Pollen jeweils zur nächsten Blüte?"),
+	],
 	jobs: ["Hasel: Was spart sie, was muss sie dafür tun? Mach eine Tabelle!", "Immer weniger Insekten: Wen trifft das, und was heißt das für Obstbauern?"],
 	starts: ["Die Hasel spart …", "Dafür braucht sie …", "Der Wind …"],
 	topic: "Wind und Biene im Vergleich",
@@ -481,17 +473,15 @@ const familyLesson: StudioLesson = {
 	],
 	tip: "Schau auf die Pflanze rechts im Bild.",
 	slips: ["Vier Kronblätter über Kreuz haben Kreuzblütler.", "Kätzchen haben windblütige Pflanzen wie die Hasel."],
-	practice: {
-		1: [
-			tap("t1", "Welche Pflanzen sind *Kreuzblütler*?", ["Raps", "Taubnessel", "Senf", "Radieschen"], [0, 2, 3], "Die Taubnessel ist ein Lippenblütler.", "Drei der vier sind richtig."),
-			type("t2", "Wie heißt die *Frucht* der Kreuzblütler?", ["Schote", "die Schote", "eine Schote"], "Du siehst sie am Raps.", "Sie ist lang und schmal."),
-		],
-		2: [
-			choice("c1", "Eine Pflanze duftet nach *Minze*, der Stängel ist *vierkantig*. Welche Blüte erwartest du?", "eine mit Ober- und Unterlippe", [["eine mit vier Kronblättern über Kreuz", "Das wäre ein Kreuzblütler."], ["ein hängendes Kätzchen", "Kätzchen hat zum Beispiel die Hasel."]], "Vierkantiger Stängel und Duft sprechen für Lippenblütler."),
-			choice("c2", "Warum ordnet man Pflanzen nach dem *Blütenbau* und nicht nach der Größe?", "Der Blütenbau verändert sich viel weniger.", [["Blüten sind schöner.", "Schönheit ist kein Merkmal zum Ordnen."], ["Alle Pflanzen sind gleich groß.", "Gerade die Größe schwankt stark."]], "Auf gutem Boden wird dieselbe Art viel größer."),
-			tap("t3", "Welche Organe haben *alle* Samenpflanzen?", ["Wurzel", "Schote", "Sprossachse", "Laubblätter"], [0, 2, 3], "Die Schote ist nur eine Fruchtform."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Pflanzen sind *Kreuzblütler*?", ["Raps", "Taubnessel", "Senf", "Radieschen"], [0, 2, 3], "Die Taubnessel ist ein Lippenblütler.", "Drei der vier sind richtig."),
+		type("t2", "Wie heißt die *Frucht* der Kreuzblütler?", ["Schote", "die Schote", "eine Schote"], "Du siehst sie am Raps.", "Sie ist lang und schmal."),
+		tap("t3", "Welche Organe haben *alle* Samenpflanzen?", ["Wurzel", "Schote", "Sprossachse", "Laubblätter"], [0, 2, 3], "Die Schote ist nur eine Fruchtform.", "Eines davon gibt es nur bei manchen Pflanzen, zum Beispiel beim Raps."),
+	],
+	bonus: [
+		choice("c1", "Eine Pflanze duftet nach *Minze*, der Stängel ist *vierkantig*. Welche Blüte erwartest du?", "eine mit Ober- und Unterlippe", [["eine mit vier Kronblättern über Kreuz", "Das wäre ein Kreuzblütler."], ["ein hängendes Kätzchen", "Kätzchen hat zum Beispiel die Hasel."]], "Vierkantiger Stängel und Duft sprechen für Lippenblütler.", "Zu welcher Familie gehört der vierkantige Stängel?"),
+		choice("pair", "Vier Pflanzen von einer Wiese:\nNummer 1: 20 cm hoch, weiß, 4 Kronblätter über Kreuz, 6 Staubblätter\nNummer 2: 90 cm hoch, gelb, 4 Kronblätter über Kreuz, 6 Staubblätter\nNummer 3: 20 cm hoch, weiß, 5 Kronblätter, viele Staubblätter\nNummer 4: 90 cm hoch, gelb, 5 Kronblätter, viele Staubblätter\nWelche beiden sind Kreuzblütler?", "Nummer 1 und 2", [["Nummer 1 und 3", "Sie sind gleich hoch und weiß. Schau auf den Blütenbau!"], ["Nummer 2 und 4", "Sie sind gleich hoch und gelb. Schau auf den Blütenbau!"], ["Nummer 3 und 4", "Ihr Blütenbau ist gleich. Kreuzblütler haben aber vier Kronblätter."]], "4 Kronblätter über Kreuz und 6 Staubblätter: Das ist der Bauplan der Kreuzblütler. Höhe und Farbe täuschen leicht.", "Streich Höhe und Farbe in Gedanken durch. Was bleibt?"),
+	],
 	jobs: ["Nenne die Grundorgane und zwei Merkmale, die Familien unterscheiden!", "Vier gelbe Kronblätter über Kreuz, Schoten: Welche Familie? Begründe!"],
 	starts: ["Jede Samenpflanze hat …", "Familien unterscheiden sich in …", "Zum Beispiel …"],
 	topic: "Ordnung in der Vielfalt",

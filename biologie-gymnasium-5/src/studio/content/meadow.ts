@@ -83,17 +83,15 @@ const keyLesson: StudioLesson = {
 	],
 	tip: "Wie viele Wege gab es nach jeder Frage?",
 	slips: ["Raten nach Bildern ist kein Schlüssel.", "Es sind immer genau zwei Antworten."],
-	practice: {
-		1: [
-			tap("t1", "Woran erkennst du den *Löwenzahn*?", ["Milchsaft", "gelbes Körbchen", "vierkantiger Stängel", "hohler Stängel"], [0, 1, 3], "Vierkantig ist der Stängel des Wiesen-Salbeis.", "Drei der vier sind richtig."),
-			type("t2", "Der Schlüssel heißt *dichotom*. Wie viele Antworten hat jede Frage?", ["2", "zwei"], "Dichotom heißt zweigeteilt.", "Ja oder …"),
-		],
-		2: [
-			choice("c1", "Tim bestimmt einen *Löwenzahn* als Margerite. Bei welcher Frage lief es schief?", "Bei der Frage nach dem Milchsaft", [["Bei der Frage nach dem Körbchen", "Ein Körbchen haben beide."], ["Bei der Frage nach bunten Blüten", "Bunt sind beide."]], "Ganz gelb mit Milchsaft: Das ist nur der Löwenzahn."),
-			choice("c2", "Du findest eine *geschützte* Pflanze. Was tust du?", "stehen lassen, zeichnen oder fotografieren", [["pflücken und pressen", "Geschützte Pflanzen bleiben stehen."], ["ausgraben und zu Hause einpflanzen", "Auch das ist verboten."]], "Bestimmen geht auch, ohne zu pflücken."),
-			tap("t3", "Welche Fragen passen in einen *dichotomen* Schlüssel?", ["Ist der Stängel vierkantig?", "Hat die Blüte ein Körbchen?", "Gefällt dir die Blüte?"], [0, 1], "Gefragt wird nach Merkmalen, die man sehen oder fühlen kann."),
-		],
-	},
+	practice: [
+		tap("t1", "Woran erkennst du den *Löwenzahn*?", ["Milchsaft", "gelbes Körbchen", "vierkantiger Stängel", "hohler Stängel"], [0, 1, 3], "Vierkantig ist der Stängel des Wiesen-Salbeis.", "Drei der vier sind richtig."),
+		type("t2", "Der Schlüssel heißt *dichotom*. Wie viele Antworten hat jede Frage?", ["2", "zwei"], "Dichotom heißt zweigeteilt.", "Ja oder …"),
+		tap("t3", "Welche Fragen passen in einen *dichotomen* Schlüssel?", ["Ist der Stängel vierkantig?", "Hat die Blüte ein Körbchen?", "Gefällt dir die Blüte?"], [0, 1], "Gefragt wird nach Merkmalen, die man sehen oder fühlen kann.", "Eine Frage würde jeder anders beantworten."),
+	],
+	bonus: [
+		choice("path", "Frage 1: Viele Blüten in einem Körbchen? Ja: Frage 2. Nein: Frage 3.\nFrage 2: Milchsaft im Stängel? Ja: Löwenzahn. Nein: Margerite.\nFrage 3: Vierkantiger Stängel? Ja: Wiesen-Salbei. Nein: Hahnenfuß.\nTim hat einen Löwenzahn und landet bei der Margerite. Wo hat er sich geirrt?", "bei Frage 2", [["bei Frage 1", "Dann wäre er zu Frage 3 gekommen."], ["bei Frage 3", "Zu dieser Frage ist er gar nicht gekommen."], ["bei Frage 1 und Frage 2", "Dann wäre er nicht bei der Margerite gelandet."]], "Das Körbchen hat er richtig erkannt, den weißen Milchsaft aber übersehen. Ein Fehler führt im Schlüssel sofort zur falschen Art.", "Geh den Weg rückwärts: Von welcher Frage kommt man zur Margerite?"),
+		choice("ask", "Vor dir liegen drei Blumen:\nMargerite: weiß und gelb, viele Blüten in einem Körbchen\nRot-Klee: rosarot, viele Blüten in einem Köpfchen\nHahnenfuß: gelb, eine einzelne Blüte mit fünf Kronblättern\nMit welcher Frage trennst du den Hahnenfuß von *beiden* anderen?", "Sitzen viele Blüten dicht beisammen?", [["Ist etwas an der Blume gelb?", "Gelb sind Hahnenfuß und Margerite."], ["Ist die Blume rosarot?", "Damit trennst du nur den Rot-Klee ab."], ["Wächst die Blume auf der Wiese?", "Das trifft auf alle drei zu."]], "Margerite und Rot-Klee: Ja. Hahnenfuß: Nein. Eine gute Frage teilt die Pflanzen in zwei klare Gruppen.", "Such etwas, das Margerite und Rot-Klee gemeinsam haben, der Hahnenfuß aber nicht."),
+	],
 	jobs: ["Fünf glänzend gelbe Kronblätter, runder Stängel: Schreib jeden Schritt auf!", "Löwenzahn für Margerite gehalten: Wo passierte der Fehler?"],
 	starts: ["Sind die Blüten bunt? …", "Sitzt oben ein Körbchen? …", "Also ist es …"],
 	topic: "Pflanzen bestimmen mit dem Schlüssel",
@@ -185,17 +183,15 @@ const meadowLesson: StudioLesson = {
 	],
 	tip: "In *Lebensgemeinschaft* steckt das Wort Leben.",
 	slips: ["Boden und Regen gehören zum Lebensraum.", "Tiere und andere Pflanzen gehören auch dazu."],
-	practice: {
-		1: [
-			tap("t1", "Was sind *Umweltfaktoren*?", ["Licht", "Temperatur", "Feldmaus", "Niederschlag"], [0, 1, 3], "Die Feldmaus ist ein Lebewesen.", "Drei davon sind unbelebt."),
-			type("t2", "Lebensraum und Lebensgemeinschaft zusammen nennt man …", ["Ökosystem", "ein Ökosystem", "das Ökosystem"], "Die Wiese ist ein Beispiel dafür.", "Öko + …"),
-		],
-		2: [
-			choice("c1", "Wiese: *24 °C* und viele Blumen. Waldrand: *17 °C*, Farne und Moose. Was schließt du?", "Umweltfaktoren bestimmen, welche Pflanzen wo wachsen.", [["Farne machen die Luft warm.", "Am Waldrand ist es kühler."], ["Pflanzen wachsen überall gleich.", "Die Beobachtung zeigt das Gegenteil."]], "Licht und Temperatur sind an beiden Stellen verschieden."),
-			choice("c2", "Mia misst um *8 Uhr* auf der Wiese und um *13 Uhr* am Waldrand. Was ist das Problem?", "Die Uhrzeit ist verschieden. So kann sie die Orte nicht vergleichen.", [["Sie darf nur einmal messen.", "Mehrere Messungen sind gut."], ["Ein Thermometer geht nur auf der Wiese.", "Es misst überall."]], "Beim Vergleich darf sich nur der Ort ändern."),
-			tap("t3", "Wer gehört zur *Lebensgemeinschaft* der Wiese?", ["Heuschrecke", "Gräser", "Wind", "Regenwurm"], [0, 1, 3], "Der Wind ist unbelebt."),
-		],
-	},
+	practice: [
+		tap("t1", "Was sind *Umweltfaktoren*?", ["Licht", "Temperatur", "Feldmaus", "Niederschlag"], [0, 1, 3], "Die Feldmaus ist ein Lebewesen.", "Drei davon sind unbelebt."),
+		type("t2", "Lebensraum und Lebensgemeinschaft zusammen nennt man …", ["Ökosystem", "ein Ökosystem", "das Ökosystem"], "Die Wiese ist ein Beispiel dafür.", "Öko + …"),
+		tap("t3", "Wer gehört zur *Lebensgemeinschaft* der Wiese?", ["Heuschrecke", "Gräser", "Wind", "Regenwurm"], [0, 1, 3], "Der Wind ist unbelebt.", "Eines davon ist kein Lebewesen."),
+	],
+	bonus: [
+		choice("c2", "Mia misst um *8 Uhr* auf der Wiese und um *13 Uhr* am Waldrand. Was ist das Problem?", "Sie misst zu verschiedenen Uhrzeiten.", [["Sie darf nur einmal messen.", "Mehrere Messungen sind gut."], ["Ein Thermometer geht nur auf der Wiese.", "Es misst überall."]], "Beim Vergleich darf sich nur der Ort ändern.", "Was ist außer dem Ort noch verschieden?"),
+		choice("dry", "Acht Wochen fällt kein Regen. Der Boden der Wiese wird hart und trocken. Die Regenwürmer ziehen sich tief zurück, und die Amseln finden kaum Futter für ihre Jungen.\nWas zeigt das Beispiel?", "Unbelebte Umweltfaktoren wirken auf Lebewesen.", [["Lebewesen bestimmen, wie viel es regnet.", "Hier ist es umgekehrt: Am Anfang fehlt der Regen."], ["Amseln gehören nicht zur Lebensgemeinschaft.", "Sie suchen auf der Wiese Futter und gehören dazu."], ["Regenwürmer sind ein unbelebter Umweltfaktor.", "Regenwürmer leben. Unbelebt ist zum Beispiel der Niederschlag."]], "Der fehlende Niederschlag verändert den Boden, das trifft die Regenwürmer und dann die Amseln. Im Ökosystem hängt alles zusammen.", "Womit beginnt die Kette? Lebt das?"),
+	],
 	jobs: ["Leg ein Protokoll für eine Wiese an: Was gehört hinein?", "24 °C auf der Wiese, 17 °C am Waldrand: Was zeigt das? Nenne eine Fehlerquelle!"],
 	starts: ["Ort und Datum: …", "Wetter: …", "Gemessen habe ich …"],
 	topic: "Ökosystem Wiese",
@@ -287,17 +283,15 @@ const mowingLesson: StudioLesson = {
 	],
 	tip: "Wann bilden Blumen ihre Samen?",
 	slips: ["Schau auf die grüne Säule: Sie wurde kleiner.", "Licht gibt es nach dem Mähen sogar mehr."],
-	practice: {
-		1: [
-			tap("t1", "Was gehört zu einer *extensiven* Wiese?", ["selten mähen", "wenig düngen", "sehr viel Futter", "viele Arten"], [0, 1, 3], "Sehr viel Futter liefert die intensive Wiese.", "Drei der vier sind richtig."),
-			type("t2", "Oft mähen und stark düngen: Wie heißt diese Bewirtschaftung?", ["intensiv", "intensive Bewirtschaftung"], "Das Gegenteil heißt extensiv.", "Das Gegenteil von extensiv."),
-		],
-		2: [
-			choice("c1", "Ein Dorf hört auf, eine Bergwiese zu *mähen*. Was geschieht über viele Jahre?", "Sträucher und Bäume wachsen, die Wiese verschwindet.", [["Es wachsen immer mehr Wiesenblumen.", "Sträucher und Bäume nehmen ihnen das Licht."], ["Nichts, sie bleibt eine Wiese.", "Die meisten Wiesen brauchen Mahd oder Weide."]], "Die meisten Wiesen in Bayern bleiben nur durch Menschen."),
-			choice("c2", "Ein Hof lässt am Rand *Blühstreifen* stehen und bekommt dafür Geld. Wem hilft das?", "dem Hof und den Insekten", [["nur dem Hof", "Auch Wildbienen finden dort Nahrung."], ["nur den Insekten", "Der Hof bekommt einen Ausgleich."]], "Ökonomie und Ökologie gehen hier zusammen."),
-			tap("t3", "Welche Folgen hat *starkes Düngen und häufiges Mähen*?", ["mehr Futter", "schnell wachsende Gräser", "mehr Blumenarten"], [0, 1], "Die Gräser verdrängen andere Arten."),
-		],
-	},
+	practice: [
+		tap("t1", "Was gehört zu einer *extensiven* Wiese?", ["selten mähen", "wenig düngen", "sehr viel Futter", "viele Arten"], [0, 1, 3], "Sehr viel Futter liefert die intensive Wiese.", "Drei der vier sind richtig."),
+		type("t2", "Oft mähen und stark düngen: Wie heißt diese Bewirtschaftung?", ["intensiv", "intensive Bewirtschaftung"], "Das Gegenteil heißt extensiv.", "Das Gegenteil von extensiv."),
+		tap("t3", "Welche Folgen hat *starkes Düngen und häufiges Mähen*?", ["mehr Futter", "schnell wachsende Gräser", "mehr Blumenarten"], [0, 1], "Die Gräser verdrängen andere Arten.", "Viele Wiesenblumen kommen dann nicht mehr dazu, Samen zu bilden."),
+	],
+	bonus: [
+		choice("c1", "Ein Dorf hört auf, eine Bergwiese zu *mähen*. Was geschieht über viele Jahre?", "Sträucher und Bäume wachsen, die Wiese verschwindet.", [["Es wachsen jedes Jahr mehr Wiesenblumen und Schmetterlinge.", "Sträucher und Bäume nehmen ihnen das Licht."], ["Nichts, sie bleibt auch ohne Menschen eine Wiese.", "Die meisten Wiesen brauchen Mahd oder Weide."]], "Die meisten Wiesen in Bayern bleiben nur durch Menschen.", "Was wächst auf einer Fläche, um die sich viele Jahre niemand kümmert?"),
+		choice("nest", "Das Braunkehlchen brütet am Boden der Wiese, von Mitte Mai bis Anfang Juli.\nEin Hof bekommt Geld, wenn er die Nester schützt. Welcher Plan passt?", "erster Schnitt Mitte Juli, dann noch einer im Herbst", [["erster Schnitt Anfang Mai, dann alle fünf Wochen", "Schon der zweite Schnitt fällt mitten in die Brutzeit."], ["erster Schnitt Anfang Juni, danach keiner mehr", "Anfang Juni liegen Eier und Junge in den Nestern."], ["gar kein Schnitt mehr, auch nicht in den nächsten Jahren", "Dann wachsen nach und nach Sträucher, und die Wiese verschwindet."]], "Mitte Juli sind die Jungen ausgeflogen. Der Hof erntet weniger Futter, das Geld gleicht das aus.", "Wann sind Eier oder Junge im Nest? In dieser Zeit darf niemand mähen."),
+	],
 	jobs: ["Vergleiche intensiv und extensiv in einer Tabelle!", "Alles intensiv oder alles extensiv? Finde einen Kompromiss und begründe ihn!"],
 	starts: ["Intensive Wiesen werden …", "Extensive Wiesen werden …", "Dort wachsen …"],
 	topic: "Futter und Artenvielfalt",

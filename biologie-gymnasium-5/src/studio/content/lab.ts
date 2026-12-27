@@ -1,7 +1,7 @@
 // Lernbereich 2.1: how biologists find something out, in the laboratory.
 import { bell, BEATS, charts, columns, desk, FOCUS, gear, jars, lime, microscope, proofs, report, rules, sketch, slant, slide, twoDishes, twoModels, weigh, yeast } from "../scenes/lab";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, talk, tap, tune, type } from "./make";
+import { c, choice, mark, order, place, spot, talk, tap, tune, type } from "./make";
 
 const WARMTH: Control = { id: "t", label: "Wasser rechts", stops: ["20 °C", "35 °C"] };
 const SUGAR: Control = { id: "z", label: "Zucker rechts", stops: ["1 Würfel", "3 Würfel"] };
@@ -90,17 +90,15 @@ const inquiry: StudioLesson = {
 	],
 	tip: "Wie viele Dinge dürfen verschieden sein?",
 	slips: ["Hier sind Temperatur und Zucker verschieden.", "Ohne Vergleich weißt du nicht, ob es mehr ist."],
-	practice: {
-		1: [
-			type("t1", "Wie heißt eine *begründete Vermutung*, die man überprüfen kann?", ["Hypothese", "die Hypothese", "eine Hypothese"], "Eine Hypothese kann bestätigt oder widerlegt werden.", "Das Wort beginnt mit Hypo…"),
-			tap("t2", "Was gehört zu einem *fairen* Experiment?", ["nur ein Faktor anders", "ein Kontrollansatz", "möglichst viele Unterschiede", "Wiederholungen"], [0, 1, 3], "Bei vielen Unterschieden weißt du nicht, woran es lag.", "Eines davon macht den Versuch unbrauchbar."),
-		],
-		2: [
-			choice("c1", "Der Ballon *ohne Hefe* wird auch dick. Was bedeutet das?", "Das Gas kommt nicht nur von der Hefe.", [["Die Hypothese ist bewiesen.", "Der Kontrollansatz spricht gerade dagegen."], ["Man braucht noch mehr Hefe.", "In diesem Kolben ist gar keine Hefe."]], "Der Kontrollansatz deckt auf, dass noch etwas anderes wirkt."),
-			tap("t3", "Mia prüft: „Keimt Kresse mit mehr Wasser schneller?“ Was hält sie *gleich*?", ["die Wassermenge", "die Temperatur", "das Licht", "die Zahl der Samen"], [1, 2, 3], "Die Wassermenge ist der Faktor, den Mia verändert."),
-			choice("c2", "Welcher Satz ist eine *Hypothese*?", "Schnecken kriechen auf feuchtem Boden schneller als auf trockenem.", [["Wie schnell kriecht eine Schnecke?", "Das ist eine Frage."], ["Die Schnecke kroch 6 cm in einer Minute.", "Das ist ein Messwert."]], "Eine Hypothese ist eine Vermutung, die du prüfen kannst."),
-		],
-	},
+	practice: [
+		type("t1", "Wie heißt eine *begründete Vermutung*, die man überprüfen kann?", ["Hypothese", "die Hypothese", "eine Hypothese"], "Eine Hypothese kann bestätigt oder widerlegt werden.", "Das Wort beginnt mit Hypo…"),
+		tap("t2", "Was gehört zu einem *fairen* Experiment?", ["nur ein Faktor anders", "ein Kontrollansatz", "möglichst viele Unterschiede", "Wiederholungen"], [0, 1, 3], "Bei vielen Unterschieden weißt du nicht, woran es lag.", "Eines davon macht den Versuch unbrauchbar."),
+		choice("c2", "Welcher Satz ist eine *Hypothese*?", "Schnecken kriechen auf feuchtem Boden schneller als auf trockenem.", [["Wie schnell kriecht eine Schnecke?", "Das ist eine Frage."], ["Die Schnecke kroch 6 cm in einer Minute.", "Das ist ein Messwert."]], "Eine Hypothese ist eine Vermutung, die du prüfen kannst.", "Eine Frage endet mit einem Fragezeichen, ein Messwert enthält eine Zahl. Was bleibt übrig?"),
+	],
+	bonus: [
+		choice("c1", "Der Ballon *ohne Hefe* wird auch dick. Was bedeutet das?", "Das Gas kommt nicht nur von der Hefe.", [["Die Hypothese ist bewiesen.", "Der Kontrollansatz spricht gerade dagegen."], ["Man braucht noch mehr Hefe.", "In diesem Kolben ist gar keine Hefe."]], "Der Kontrollansatz deckt auf, dass noch etwas anderes wirkt.", "In diesem Kolben ist keine Hefe. Woher kann das Gas dann kommen?"),
+		choice("heat", "Hypothese: Je wärmer das Wasser, desto mehr Gas bildet die Hefe.\n20 °C: Ballon 4 cm breit\n35 °C: Ballon 9 cm breit\n60 °C: Ballon bleibt schlaff\nWas schließt du aus den Ergebnissen?", "Die Hypothese ist widerlegt.", [["Die Hypothese ist bestätigt.", "Von 20 °C auf 35 °C passt sie. Und was ist bei 60 °C?"], ["Der Wert bei 60 °C zählt nicht.", "Ein Ergebnis lässt du nicht weg, nur weil es nicht passt."], ["Hefe bildet nur bei 20 °C Gas.", "Bei 35 °C war der Ballon sogar noch dicker."]], "„Je wärmer, desto mehr“ stimmt bei 60 °C nicht mehr: So heißes Wasser tötet die Hefe. Die neue Hypothese könnte heißen: Um 35 °C bildet Hefe besonders viel Gas.", "Passt jedes der drei Ergebnisse zu „je wärmer, desto mehr“?"),
+	],
 	jobs: ["Wozu braucht der Hefe-Versuch einen Kolben ohne Hefe?", "Keimt Kresse im Dunkeln besser? Plane ein faires Experiment."],
 	starts: ["Meine Hypothese ist …", "Gleich bleiben …", "Zur Kontrolle …"],
 	topic: "Der Versuch mit den Luftballons",
@@ -188,17 +186,15 @@ const techniques: StudioLesson = {
 	],
 	tip: "Was darf die Waage nicht mitzählen?",
 	slips: ["Schätzen ist nicht messen.", "Dann zählt die Schale mit."],
-	practice: {
-		1: [
-			tap("t1", "Wie liest du ein *Thermometer* richtig ab?", ["auf Augenhöhe", "sofort nach dem Eintauchen", "wenn die Anzeige stillsteht", "mit Einheit notieren"], [0, 2, 3], "Gleich nach dem Eintauchen ändert sich der Wert noch.", "Einmal ist jemand zu schnell."),
-			choice("c1", "Was fehlt bei dieser Notiz: „Das Wasser hat 22“?", "die Einheit °C", [["der Name des Glases", "Wichtiger ist, was die Zahl bedeutet."], ["ein Ausrufezeichen", "Das ändert an der Messung nichts."]], "22 °C ist eindeutig, 22 allein nicht.", "22 was?"),
-		],
-		2: [
-			type("t2", "Die Waage ist nicht genullt. Die leere Schale zeigt 30 g, mit Samen 42 g. Wie viel Gramm wiegen die Samen?", ["12", "12 g", "12 Gramm"], "42 g − 30 g = 12 g."),
-			choice("c2", "Warum tragt ihr eine *Schutzbrille*, wenn Wasser erhitzt wird?", "Spritzer können die Augen verletzen.", [["Damit man besser sieht.", "Sie schützt, sie vergrößert nicht."], ["Weil Wasser giftig ist.", "Wasser ist nicht giftig, aber heiß."]], "Regeln schützen dich und andere."),
-			tap("t3", "Ihr untersucht eine Wiese. Was ist *richtig*?", ["wenige häufige Blumen pflücken", "alle Käfer mitnehmen", "danach Hände waschen", "geschützte Arten ausgraben"], [0, 2], "Tiere bleiben auf der Wiese, geschützte Arten bleiben stehen."),
-		],
-	},
+	practice: [
+		tap("t1", "Wie liest du ein *Thermometer* richtig ab?", ["auf Augenhöhe", "sofort nach dem Eintauchen", "wenn die Anzeige stillsteht", "mit Einheit notieren"], [0, 2, 3], "Gleich nach dem Eintauchen ändert sich der Wert noch.", "Einmal ist jemand zu schnell."),
+		choice("c1", "Was fehlt bei dieser Notiz: „Das Wasser hat 22“?", "die Einheit °C", [["der Name des Glases", "Wichtiger ist, was die Zahl bedeutet."], ["ein Ausrufezeichen", "Das ändert an der Messung nichts."]], "22 °C ist eindeutig, 22 allein nicht.", "22 was?"),
+		choice("c2", "Warum tragt ihr eine *Schutzbrille*, wenn Wasser erhitzt wird?", "Spritzer können die Augen verletzen.", [["Damit man besser sieht.", "Sie schützt, sie vergrößert nicht."], ["Weil Wasser giftig ist.", "Wasser ist nicht giftig, aber heiß."]], "Regeln schützen dich und andere.", "Denk an einen Topf mit kochendem Wasser. Was springt da manchmal heraus?"),
+	],
+	bonus: [
+		type("bean", "Leere Schale: 30 g\nSchale mit acht Bohnensamen: 34 g\nWie viel Gramm wiegt *ein* Samen im Durchschnitt?", ["0,5", "0,5 g", "0,5 Gramm", "1/2", "1/2 g", "½", "½ g", "ein halbes Gramm"], "34 g − 30 g = 4 g. Acht Samen wiegen zusammen 4 g, also wiegt einer 0,5 g.", "Zieh zuerst die Schale ab. Teile das Ergebnis dann auf acht Samen auf."),
+		choice("wait", "Arzu hält ein Thermometer in warmes Wasser und liest immer wieder ab.\nnach 10 Sekunden: 31 °C\nnach 30 Sekunden: 44 °C\nnach 60 Sekunden: 48 °C\nnach 90 Sekunden: 48 °C\nWie warm ist das Wasser?", "48 °C", [["31 °C", "Da war das Thermometer selbst noch kalt."], ["etwa 43 °C", "Das wäre der Durchschnitt. Die ersten Werte waren aber zu früh abgelesen."], ["79 °C", "Messwerte zählt man nicht zusammen."]], "Erst wenn sich die Anzeige nicht mehr ändert, hat das Thermometer die Temperatur des Wassers.", "Ab wann ändert sich die Anzeige nicht mehr?"),
+	],
 	jobs: ["Erkläre in drei Schritten, wie du die Temperatur von Wasser misst.", "Schreib vier Regeln für einen Ausflug auf die Wiese und begründe sie."],
 	starts: ["Zuerst stelle ich …", "Ich warte, bis …", "Auf der Wiese …"],
 	topic: "Meine Laborgeräte",
@@ -286,17 +282,15 @@ const errors: StudioLesson = {
 	],
 	tip: "Zähle, was bei den beiden Gruppen verschieden ist.",
 	slips: ["Kresse braucht sehr wohl Wasser.", "Genau messen hilft hier nicht, der Plan ist ungleich."],
-	practice: {
-		1: [
-			tap("t1", "Was macht Ergebnisse *verlässlicher*?", ["Messungen wiederholen", "sofort notieren", "unpassende Werte löschen", "nur einen Faktor ändern"], [0, 1, 3], "Unpassende Werte löscht man nicht. Man sucht den Grund.", "Einmal wird geschummelt."),
-			choice("c1", "Wohin gehört dein Auge beim Ablesen?", "auf die Höhe der Säule", [["weit darüber", "Dann liest du zu wenig ab."], ["weit darunter", "Dann liest du zu viel ab."]], "Auf Augenhöhe gibt es keinen schrägen Blick.", "Denk an die drei Kinder mit dem Thermometer."),
-		],
-		2: [
-			type("t2", "Die leere Waage zeigt 3 g. Mit Apfel zeigt sie 153 g. Wie schwer ist der Apfel? Schreib die Zahl.", ["150", "150 g", "150 Gramm"], "153 g − 3 g = 150 g."),
-			choice("c2", "Drei Messungen: 18 cm, 19 cm, 31 cm. Was tust du?", "Ich suche nach dem Grund und messe noch einmal.", [["Ich streiche 31 cm einfach weg.", "Weglassen ohne Grund verfälscht das Ergebnis."], ["Ich nehme den größten Wert.", "Der größte Wert ist nicht automatisch richtig."]], "Weicht ein Wert stark ab, kann ein Messfehler dahinterstecken."),
-			tap("t3", "Zwei Töpfe Bohnen. Welche Unterschiede machen den Vergleich *unfair*, wenn du nur den Dünger prüfen willst?", ["verschieden viel Licht", "verschieden viel Wasser", "mit und ohne Dünger", "verschiedene Erde"], [0, 1, 3], "Nur der Dünger darf verschieden sein. Ihn willst du ja prüfen."),
-		],
-	},
+	practice: [
+		tap("t1", "Was macht Ergebnisse *verlässlicher*?", ["Messungen wiederholen", "sofort notieren", "unpassende Werte löschen", "nur einen Faktor ändern"], [0, 1, 3], "Unpassende Werte löscht man nicht. Man sucht den Grund.", "Einmal wird geschummelt."),
+		choice("c1", "Wohin gehört dein Auge beim Ablesen?", "auf die Höhe der Säule", [["weit darüber", "Dann liest du zu wenig ab."], ["weit darunter", "Dann liest du zu viel ab."]], "Auf Augenhöhe gibt es keinen schrägen Blick.", "Denk an die drei Kinder mit dem Thermometer."),
+		type("t2", "Die leere Waage zeigt 3 g. Mit Apfel zeigt sie 153 g. Wie schwer ist der Apfel? Schreib die Zahl.", ["150", "150 g", "150 Gramm"], "153 g − 3 g = 150 g.", "Die Waage war nicht auf null. Was hat sie schon ohne Apfel angezeigt?"),
+	],
+	bonus: [
+		choice("sugar", "Lena fragt: Löst sich Zucker in warmem Wasser schneller?\nGlas 1: 20 °C, 200 mL Wasser, ein Würfel, nicht umgerührt\nGlas 2: 60 °C, 200 mL Wasser, ein Würfel, umgerührt\nWas muss sie ändern?", "beide Gläser gleich viel umrühren", [["beide Gläser gleich warm machen", "Die Wärme will sie ja prüfen. Sie muss verschieden sein."], ["in Glas 1 zwei Zuckerwürfel geben", "Dann ist noch etwas verschieden."], ["in Glas 2 mehr Wasser gießen als in Glas 1", "Die Wassermenge ist schon gleich, und das soll so bleiben."]], "Sonst weiß Lena nicht, ob die Wärme oder das Umrühren geholfen hat.", "Vergleiche die Gläser Punkt für Punkt. Nur die Wärme darf verschieden sein."),
+		choice("spread", "Zwei Gruppen stoppen viermal, wie lange *dieselbe* Murmelbahn dauert.\nGruppe A: 12 s, 13 s, 12 s, 12 s\nGruppe B: 8 s, 17 s, 11 s, 14 s\nWelcher Gruppe vertraust du mehr?", "Gruppe A, ihre Werte liegen dicht beieinander", [["Gruppe B, sie hat den höchsten Wert", "Der höchste Wert ist nicht automatisch der richtige."], ["Gruppe B, bei ihr kommt kein Wert doppelt vor", "Gleiche Werte sind kein Fehler. Sie zeigen, dass du sorgfältig misst."], ["beiden gleich, beide haben viermal gemessen", "Es kommt auch darauf an, wie gut die Werte zusammenpassen."]], "Gruppe A schwankt nur um 1 s, Gruppe B um 9 s. Gruppe B sollte ihre Fehlerquelle suchen, zum Beispiel beim Drücken der Stoppuhr.", "Rechne aus: Wie weit liegen der kleinste und der größte Wert jeder Gruppe auseinander?"),
+	],
 	jobs: ["21 °C, 22 °C und 35 °C: Was schließt du daraus und was tust du?", "Verschieden große Eiswürfel: Beurteile Lenas Versuch und verbessere ihn."],
 	starts: ["Der Wert … passt nicht, weil …", "Verschieden sind …", "Besser wäre …"],
 	topic: "Drei Kinder, drei Werte",
@@ -381,17 +375,15 @@ const tests: StudioLesson = {
 	],
 	tip: "Welcher Stoff macht die braune Lösung blauschwarz?",
 	slips: ["Fett zeigt sich als Fleck auf Papier.", "Dieses Gas zeigt sich mit Kalkwasser."],
-	practice: {
-		1: [
-			tap("t1", "Welche Proben färben Iod-Lösung *blauschwarz*?", ["Kartoffel", "Traubenzucker", "Brot", "Reis"], [0, 2, 3], "Traubenzucker ist keine Stärke und bleibt braun.", "Eine Probe schmeckt süß."),
-			choice("c1", "Woran erkennst du bei der *Fettfleckprobe* Fett?", "Nach dem Trocknen bleibt ein durchscheinender Fleck.", [["Das Papier wird blauschwarz.", "Das gehört zur Stärke."], ["Das Papier wird sofort wieder trocken.", "So verhält sich ein Wasserfleck."]], "Ein Wasserfleck verschwindet, ein Fettfleck bleibt.", "Was passiert mit einem Wasserfleck?"),
-		],
-		2: [
-			choice("c2", "Auf einer Kekspackung steht „ohne Fett“. Was würde das *widerlegen*?", "ein Fleck auf Papier, der nach dem Trocknen bleibt", [["trübes Kalkwasser", "Das zeigt ein Gas an, kein Fett."], ["braune Iod-Lösung", "Das sagt nur etwas über Stärke."]], "Der bleibende Fleck wäre der Beweis für Fett."),
-			type("t2", "Ein Gas macht *Kalkwasser* trüb. Wie heißt es?", ["Kohlenstoffdioxid", "Kohlendioxid", "CO2", "CO₂"], "Kohlenstoffdioxid steckt in der Luft, die du ausatmest."),
-			choice("c3", "Du pustest durch Kalkwasser. Warum leitest du auch *Raumluft* gleich lang hindurch?", "zum Vergleich, als Kontrolle", [["damit das Wasser warm wird", "Die Temperatur spielt hier keine Rolle."], ["damit es schneller trüb wird", "Raumluft trübt es kaum."]], "Nur im Vergleich siehst du, dass Ausatemluft mehr davon enthält."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Proben färben Iod-Lösung *blauschwarz*?", ["Kartoffel", "Traubenzucker", "Brot", "Reis"], [0, 2, 3], "Traubenzucker ist keine Stärke und bleibt braun.", "Eine Probe schmeckt süß."),
+		choice("c1", "Woran erkennst du bei der *Fettfleckprobe* Fett?", "Nach dem Trocknen bleibt ein durchscheinender Fleck.", [["Das Papier wird blauschwarz.", "Das gehört zur Stärke."], ["Das Papier wird sofort wieder trocken.", "So verhält sich ein Wasserfleck."]], "Ein Wasserfleck verschwindet, ein Fettfleck bleibt.", "Was passiert mit einem Wasserfleck?"),
+		type("t2", "Ein Gas macht *Kalkwasser* trüb. Wie heißt es?", ["Kohlenstoffdioxid", "Kohlendioxid", "CO2", "CO₂"], "Kohlenstoffdioxid steckt in der Luft, die du ausatmest.", "Dasselbe Gas bildet die Hefe beim Gären."),
+	],
+	bonus: [
+		choice("chips", "Drei Proben im Test:\nProbe 1: Iod-Lösung wird blauschwarz, kein Fettfleck\nProbe 2: Iod-Lösung bleibt braun, Fettfleck\nProbe 3: Iod-Lösung wird blauschwarz, Fettfleck\nWelche Probe stammt von *Kartoffelchips*?", "Probe 3", [["Probe 1", "Das passt zu einer gekochten Kartoffel. Chips werden aber in Öl gebacken."], ["Probe 2", "Das passt zu Butter. In Chips steckt aber auch Kartoffel."], ["keine der drei", "Chips bestehen aus Kartoffel und Öl. Welche zwei Nachweise fallen dann positiv aus?"]], "Chips enthalten Stärke aus der Kartoffel und Fett aus dem Öl. Beide Nachweise fallen positiv aus.", "Woraus werden Chips gemacht, und worin werden sie gebacken?"),
+		choice("wet", "Tim reibt eine Gurkenscheibe auf Papier. Sofort sieht er einen durchscheinenden Fleck und ruft: „Die Gurke enthält Fett!“\nWas hat Tim falsch gemacht?", "Er hat das Papier nicht trocknen lassen.", [["Er hätte Iod-Lösung nehmen müssen.", "Iod-Lösung zeigt Stärke an, kein Fett."], ["Er hätte eine ganze Gurke nehmen müssen.", "Für den Nachweis genügt ein kleines Stück."], ["Nichts, die Gurke enthält viel Fett.", "Eine Gurke besteht fast nur aus Wasser."]], "Auch Wasser macht Papier durchscheinend. Erst nach dem Trocknen zeigt sich, ob Fett dabei war.", "Eine Gurke ist sehr saftig. Was passiert mit einem Wasserfleck nach einer Weile?"),
+	],
 	jobs: ["Wie zeigst du, dass du mehr Kohlenstoffdioxid ausatmest, als in der Raumluft ist?", "„Ohne Fett“? Plane, wie du die Kekse prüfst."],
 	starts: ["Ich gebe … auf …", "Zum Vergleich …", "Bleibt ein Fleck, dann …"],
 	topic: "Unsichtbares sichtbar machen",
@@ -483,17 +475,15 @@ const microscopy: StudioLesson = {
 	],
 	tip: "Rechnest du plus oder mal?",
 	slips: ["Du hast plus gerechnet.", "Du hast geteilt."],
-	practice: {
-		1: [
-			type("t1", "Okular 5-fach, Objektiv 10-fach. Wie stark ist die *Gesamtvergrößerung*? Schreib die Zahl.", ["50", "50-fach", "50fach"], "5 · 10 = 50.", "Nimm die beiden Zahlen mal."),
-			choice("c1", "Womit beginnst du *immer*?", "mit dem kleinsten Objektiv", [["mit dem stärksten Objektiv", "Es steht sehr dicht über dem Glas."], ["mit dem Feintrieb", "Er kommt erst zum Schluss."]], "So findest du die Stelle leichter, und nichts geht kaputt.", "Erst die Übersicht, dann die Einzelheiten."),
-		],
-		2: [
-			choice("c2", "Du brauchst 100-fach. Dein Okular hat 10-fach. Welches *Objektiv* nimmst du?", "10-fach", [["4-fach", "10 · 4 wären 40-fach."], ["40-fach", "10 · 40 wären 400-fach."]], "10 · 10 = 100."),
-			choice("c3", "Bei 400-fach ist das Bild scharf, aber *dunkel*. Was hilft?", "die Blende etwas öffnen", [["am Grobtrieb drehen", "Das könnte das Glas zerdrücken."], ["das Okular putzen", "Dunkel wird es durch die starke Vergrößerung."]], "Bei starker Vergrößerung wird das Bild dunkler."),
-			tap("t2", "Welche zwei Teile *vergrößern*?", ["Lampe", "Okular", "Objekttisch", "Objektiv", "Blende"], [1, 3], "Gesamtvergrößerung = Okular · Objektiv."),
-		],
-	},
+	practice: [
+		type("t1", "Okular 5-fach, Objektiv 10-fach. Wie stark ist die *Gesamtvergrößerung*? Schreib die Zahl.", ["50", "50-fach", "50fach"], "5 · 10 = 50.", "Nimm die beiden Zahlen mal."),
+		choice("c1", "Womit beginnst du *immer*?", "mit dem kleinsten Objektiv", [["mit dem stärksten Objektiv", "Es steht sehr dicht über dem Glas."], ["mit dem Feintrieb", "Er kommt erst zum Schluss."]], "So findest du die Stelle leichter, und nichts geht kaputt.", "Erst die Übersicht, dann die Einzelheiten."),
+		tap("t2", "Welche zwei Teile *vergrößern*?", ["Lampe", "Okular", "Objekttisch", "Objektiv", "Blende"], [1, 3], "Gesamtvergrößerung = Okular · Objektiv.", "In das eine schaust du hinein, das andere sitzt dicht über dem Präparat."),
+	],
+	bonus: [
+		type("size", "Fünf Zellen liegen in einer Reihe. Zusammen sind sie 1 mm lang.\nDu siehst sie bei 100-facher Vergrößerung an.\nWie viele Millimeter lang erscheint dir *eine* Zelle?", ["20", "20 mm", "20 Millimeter", "2 cm", "zwanzig"], "Die ganze Reihe erscheint 100 mm lang. Sie besteht aus fünf Zellen, also erscheint jede 20 mm lang.", "Wie lang erscheint die ganze Reihe? Teile sie dann auf die Zellen auf."),
+		choice("gone", "Mia sieht bei 40-fach am Rand des Bildes eine schöne Zelle, ganz scharf. Dann dreht sie das stärkere Objektiv ein. Die Zelle ist weg!\nWoran liegt das?", "Sie hat die Zelle nicht in die Mitte geschoben.", [["Das starke Objektiv hat die Zelle zerdrückt.", "Das passiert nur, wenn man das Objektiv zu weit nach unten dreht."], ["Das starke Objektiv zeigt die Zelle viel kleiner als vorher.", "Es vergrößert sie noch mehr."], ["Die Lampe hat die Zelle verbrannt.", "So heiß wird das Licht nicht."]], "Je stärker du vergrößerst, desto kleiner ist der Ausschnitt, den du siehst. Was am Rand lag, liegt dann außerhalb.", "Bei stärkerer Vergrößerung siehst du nur noch einen kleinen Ausschnitt. Welcher Teil des Bildes bleibt?"),
+	],
 	jobs: ["Warum beginnst du immer mit dem kleinsten Objektiv?", "Bei 400-fach ist alles dunkel und verschwommen. Nenne zwei Ursachen und Hilfen."],
 	starts: ["Mit dem kleinsten Objektiv …", "Das Bild ist dunkel, weil …", "Ich drehe am …"],
 	topic: "Mein Mikroskop",
@@ -583,17 +573,15 @@ const specimen: StudioLesson = {
 	],
 	tip: "Was soll unter dem Glas nicht zurückbleiben?",
 	slips: ["Gefärbt wird erst später, wenn nötig.", "Das Objektiv berührt das Glas gar nicht."],
-	practice: {
-		1: [
-			tap("t1", "Was gehört *unbedingt* zu einer biologischen Zeichnung?", ["Überschrift", "Buntstifte", "Vergrößerung", "gerade Beschriftungslinien"], [0, 2, 3], "Farbe lässt man weg.", "Eines davon bleibt im Mäppchen."),
-			choice("c1", "Was kommt *zuerst* auf den Objektträger?", "ein Tropfen Wasser", [["das Deckgläschen", "Es kommt obendrauf."], ["das Filterpapier", "Es hilft erst beim Anfärben."]], "In den Tropfen legst du dann die Zwiebelhaut.", "Worin liegt die Zwiebelhaut?"),
-		],
-		2: [
-			choice("c2", "Wozu *färbt* man ein Präparat an?", "damit Teile wie der Zellkern besser zu sehen sind", [["damit es schöner aussieht", "Es geht um das Erkennen."], ["damit es länger frisch bleibt", "Farbstoff macht nicht haltbar."]], "Viele Farbstoffe machen den Zellkern deutlich."),
-			choice("c3", "Im Buch hat die Zelle einen Zellkern, du siehst *keinen*. Was zeichnest du?", "keinen Zellkern", [["den Kern aus dem Buch", "Dann zeichnest du etwas, das du nicht siehst."], ["einen großen Fragezeichen-Kern", "Gezeichnet wird nur Gesehenes."]], "Eine Zeichnung dokumentiert, was du wirklich siehst."),
-			type("t2", "Womit saugst du die Farbe unter dem Deckgläschen durch? Mit …", ["Filterpapier", "einem Filterpapier", "dem Filterpapier"], "Das Filterpapier liegt auf der anderen Seite und saugt."),
-		],
-	},
+	practice: [
+		tap("t1", "Was gehört *unbedingt* zu einer biologischen Zeichnung?", ["Überschrift", "Buntstifte", "Vergrößerung", "gerade Beschriftungslinien"], [0, 2, 3], "Farbe lässt man weg.", "Eines davon bleibt im Mäppchen."),
+		choice("c1", "Was kommt *zuerst* auf den Objektträger?", "ein Tropfen Wasser", [["das Deckgläschen", "Es kommt obendrauf."], ["das Filterpapier", "Es hilft erst beim Anfärben."]], "In den Tropfen legst du dann die Zwiebelhaut.", "Worin liegt die Zwiebelhaut?"),
+		choice("c2", "Wozu *färbt* man ein Präparat an?", "damit Teile wie der Zellkern besser zu sehen sind", [["damit es schöner aussieht", "Es geht um das Erkennen."], ["damit es länger frisch bleibt", "Farbstoff macht nicht haltbar."]], "Viele Farbstoffe machen den Zellkern deutlich.", "Eine Zwiebelzelle ist fast durchsichtig. Was ist dann schwer zu erkennen?"),
+	],
+	bonus: [
+		order("stain", "Du willst Zwiebelhaut präparieren und danach anfärben.\nTipp die Schritte in der richtigen Reihenfolge an.", ["einen Tropfen Wasser auf den Objektträger geben", "die Zwiebelhaut hineinlegen", "das Deckgläschen schräg ansetzen und absenken", "Farbstoff an den Rand des Deckgläschens tropfen", "ihn mit Filterpapier darunter durchsaugen"], "Gefärbt wird erst, wenn das Deckgläschen liegt. So bleibt das Präparat an seinem Platz.", "Der Farbstoff kommt erst zum Schluss dazu, neben das Deckgläschen."),
+		choice("thick", "Tim legt ein dickes Stück Zwiebel unter das Mikroskop. Die Lampe leuchtet, trotzdem bleibt das Bild schwarz.\nWarum?", "Durch das dicke Stück kommt kein Licht.", [["In einem dicken Stück gibt es keine Zellen.", "Jede Pflanze besteht aus Zellen."], ["Er hat das Stück nicht angefärbt.", "Farbe macht Zellteile deutlicher. Hier siehst du aber gar nichts."], ["Er hat zu schwach vergrößert.", "Stärker vergrößert wäre es genauso schwarz."]], "Im Lichtmikroskop leuchtet die Lampe von unten durch das Präparat. Deshalb nimmt man nur die hauchdünne Haut.", "Wo sitzt die Lampe? Und wie kommt das Licht bis zu deinem Auge?"),
+	],
 	jobs: ["Beschreibe in vier Schritten dein Präparat von der Zwiebelhaut.", "Farbig, ohne Überschrift, „ungefähr“: Gib drei Tipps zu dieser Zeichnung."],
 	starts: ["Zuerst tropfe ich …", "Das Deckgläschen …", "Zeichne lieber …"],
 	topic: "Zwiebelhaut unter Glas",
@@ -682,17 +670,15 @@ const models: StudioLesson = {
 	],
 	tip: "Was liegt im Körper unter der Lunge?",
 	slips: ["Dafür stehen die Ballons.", "Dafür steht das Rohr."],
-	practice: {
-		1: [
-			tap("t1", "Was gilt für *alle* Modelle?", ["Sie vereinfachen.", "Sie haben Grenzen.", "Sie sind immer kleiner als das Original.", "Sie heben Wichtiges hervor."], [0, 1, 3], "Ein Zellmodell ist viel größer als die echte Zelle.", "Denk an ein Modell einer winzigen Zelle."),
-			choice("c1", "Ein Torso zeigt die Lage der Organe. Was für ein Modell ist er?", "ein Strukturmodell", [["ein Funktionsmodell", "Am Torso bewegt sich nichts."], ["gar kein Modell", "Er stellt den Körper vereinfacht dar."]], "Er zeigt den Bau.", "Zeigt er den Bau oder die Arbeitsweise?"),
-		],
-		2: [
-			choice("c2", "Ein Gartenschlauch steht für den *Darm*. Was zeigt er gut?", "Der Darm ist ein langer, biegsamer Schlauch.", [["Der Darm nimmt Nährstoffe auf.", "Das kann ein Gartenschlauch nicht."], ["Der Darm hat innen viele Falten.", "Der Schlauch ist innen glatt."]], "Falten, Zotten und Blutgefäße fehlen im Modell."),
-			type("t2", "Wie heißt ein Modell, das zeigt, *wie etwas arbeitet*?", ["Funktionsmodell", "ein Funktionsmodell"], "Das Lungenmodell ist ein Funktionsmodell."),
-			tap("t3", "Warum arbeiten Biologen mit Modellen? Weil Originale oft …", ["zu klein sind", "im Körper verborgen sind", "zu schnell ablaufen", "langweilig sind"], [0, 1, 2], "Langweilig sind Originale nie, nur schwer zu beobachten."),
-		],
-	},
+	practice: [
+		tap("t1", "Was gilt für *alle* Modelle?", ["Sie vereinfachen.", "Sie haben Grenzen.", "Sie sind immer kleiner als das Original.", "Sie heben Wichtiges hervor."], [0, 1, 3], "Ein Zellmodell ist viel größer als die echte Zelle.", "Denk an ein Modell einer winzigen Zelle."),
+		choice("c1", "Ein Torso zeigt die Lage der Organe. Was für ein Modell ist er?", "ein Strukturmodell", [["ein Funktionsmodell", "Am Torso bewegt sich nichts."], ["gar kein Modell", "Er stellt den Körper vereinfacht dar."]], "Er zeigt den Bau.", "Zeigt er den Bau oder die Arbeitsweise?"),
+		tap("t3", "Warum arbeiten Biologen mit Modellen? Weil Originale oft …", ["zu klein sind", "im Körper verborgen sind", "zu schnell ablaufen", "langweilig sind"], [0, 1, 2], "Langweilig sind Originale nie, nur schwer zu beobachten.", "Drei Gründe machen das Beobachten schwer. Einer hat damit nichts zu tun."),
+	],
+	bonus: [
+		choice("c2", "Ein Gartenschlauch steht für den *Darm*. Was zeigt er gut?", "Der Darm ist ein langer, biegsamer Schlauch.", [["Der Darm nimmt Nährstoffe auf.", "Das kann ein Gartenschlauch nicht."], ["Der Darm hat innen viele Falten.", "Der Schlauch ist innen glatt."]], "Falten, Zotten und Blutgefäße fehlen im Modell.", "Vergleiche Punkt für Punkt: Form, Innenseite, Aufgabe. Was stimmt überein?"),
+		type("eye", "Ein Modell vom Auge ist 12 cm breit. Es ist fünfmal so groß wie das Original.\nWie viele Millimeter breit ist ein echtes Auge?", ["24", "24 mm", "24 Millimeter", "2,4 cm"], "12 cm sind 120 mm. 120 mm : 5 = 24 mm. Das Modell vergrößert, damit du den Bau gut erkennst.", "Rechne zuerst die Zentimeter in Millimeter um. Das Original ist kleiner als das Modell."),
+	],
 	jobs: ["Strukturmodell oder Funktionsmodell? Erkläre den Unterschied mit zwei Beispielen.", "Ein Gartenschlauch als Darm: Was zeigt er, wo sind seine Grenzen?"],
 	starts: ["Ein Strukturmodell zeigt …", "Übereinstimmung: …", "Eine Grenze ist …"],
 	topic: "Die Lunge im Glas",
@@ -787,17 +773,15 @@ const protocol: StudioLesson = {
 	],
 	tip: "Welcher Satz beschreibt nur, was man sieht?",
 	slips: ["Das deutet die Beobachtung schon.", "Das ist eine Vermutung vor dem Versuch."],
-	practice: {
-		1: [
-			choice("c1", "Du willst zeigen, wie eine Bohne *Tag für Tag* wächst. Welches Diagramm passt?", "Liniendiagramm", [["Säulendiagramm", "Für Veränderungen mit der Zeit ist die Linie besser."], ["gar keines", "Ein Diagramm zeigt das Wachstum sehr gut."]], "Die Linie zeigt die Veränderung mit der Zeit.", "Verändert sich hier etwas mit der Zeit?"),
-			tap("t1", "Welche Teile hat ein *Protokoll*?", ["Titel", "Beobachtung", "Auswertung", "Werbung", "Aufbau und Durchführung"], [0, 1, 2, 4], "Werbung hat in einem Protokoll nichts verloren.", "Einer gehört in eine Zeitschrift."),
-		],
-		2: [
-			choice("c2", "Was gehört *über* jede Spalte einer Tabelle?", "was gemessen wurde, und die Einheit", [["das Datum von morgen", "Das hilft niemandem beim Lesen."], ["die Vermutung", "Sie steht vor dem Versuch, nicht in der Tabelle."]], "Ohne Einheit weiß niemand, was 80 bedeutet."),
-			tap("t2", "Wofür passt ein *Säulendiagramm*?", ["Lieblingsobst in drei Klassen", "Temperatur von 8 bis 18 Uhr", "Puls von vier Kindern", "Größe eines Kindes über zehn Jahre"], [0, 2], "Bei Temperatur und Größe verändert sich ein Wert mit der Zeit: Linie!"),
-			type("t3", "Puls in Ruhe: 80. Nach dem Rennen: 165. Um wie viele Schläge ist er gestiegen? Schreib die Zahl.", ["85", "85 Schläge", "um 85"], "165 − 80 = 85."),
-		],
-	},
+	practice: [
+		choice("c1", "Du willst zeigen, wie eine Bohne *Tag für Tag* wächst. Welches Diagramm passt?", "Liniendiagramm", [["Säulendiagramm", "Für Veränderungen mit der Zeit ist die Linie besser."], ["gar keines", "Ein Diagramm zeigt das Wachstum sehr gut."]], "Die Linie zeigt die Veränderung mit der Zeit.", "Verändert sich hier etwas mit der Zeit?"),
+		tap("t1", "Welche Teile hat ein *Protokoll*?", ["Titel", "Beobachtung", "Auswertung", "Werbung", "Aufbau und Durchführung"], [0, 1, 2, 4], "Werbung hat in einem Protokoll nichts verloren.", "Einer gehört in eine Zeitschrift."),
+		choice("c2", "Was gehört *über* jede Spalte einer Tabelle?", "was gemessen wurde, und die Einheit", [["das Datum von morgen", "Das hilft niemandem beim Lesen."], ["die Vermutung", "Sie steht vor dem Versuch, nicht in der Tabelle."]], "Ohne Einheit weiß niemand, was 80 bedeutet.", "Stell dir vor, in einer Tabelle steht nur „80“. Was musst du noch wissen?"),
+	],
+	bonus: [
+		tap("t2", "Wofür passt ein *Säulendiagramm*?", ["Lieblingsobst in drei Klassen", "Temperatur von 8 bis 18 Uhr", "Puls von vier Kindern", "Größe eines Kindes über zehn Jahre"], [0, 2], "Bei Temperatur und Größe verändert sich ein Wert mit der Zeit: Linie!", "Frag dich jedes Mal: Vergleiche ich einzelne Dinge, oder verfolge ich etwas über längere Zeit?"),
+		choice("line", "Ein Liniendiagramm zeigt die Temperatur auf der Wiese.\nVon 8 bis 14 Uhr steigt die Linie. Von 14 bis 16 Uhr verläuft sie waagerecht. Danach fällt sie.\nWas liest du ab?", "Zwischen 14 und 16 Uhr war es am wärmsten.", [["Zwischen 14 und 16 Uhr wurde nicht gemessen.", "Dann hätte die Linie dort eine Lücke."], ["Zwischen 14 und 16 Uhr wurde es immer wärmer.", "Dann würde die Linie weiter steigen."], ["Um 8 Uhr war es am wärmsten.", "Ab 8 Uhr steigt die Linie. Dort beginnt sie weit unten."]], "Die Linie liegt dort am höchsten, und sie bleibt auf gleicher Höhe: Die Temperatur änderte sich nicht.", "Zeichne die Linie mit dem Finger in die Luft. Wo ist sie ganz oben?"),
+	],
 	jobs: ["Puls 80, 100, 165: Lege eine Tabelle an. Welches Diagramm passt?", "Temperatur von 8 bis 18 Uhr: Welche Darstellung wählst du und warum?"],
 	starts: ["In der Tabelle stehen …", "Es passt ein …, weil …", "Beobachtet habe ich …"],
 	topic: "Ein Tag auf der Wiese",
@@ -879,17 +863,15 @@ const sources: StudioLesson = {
 	],
 	tip: "Welcher Satz benennt den Muskel genau?",
 	slips: ["Muskeln drücken nicht.", "Das ist sehr ungenau."],
-	practice: {
-		1: [
-			tap("t1", "Welche Fragen stellst du an eine *Quelle*?", ["Wer hat sie geschrieben?", "Wann?", "Ist sie bunt?", "Nennt sie Belege?"], [0, 1, 3], "Bunt oder nicht: Das sagt nichts über den Inhalt.", "Eine Frage hilft dir nicht weiter."),
-			type("t2", "Wie heißt „Blütenstaub“ in der *Fachsprache*?", ["Pollen", "der Pollen", "die Pollen"], "Die Staubblätter bilden den Pollen.", "Allergiker kennen das Wort gut."),
-		],
-		2: [
-			choice("c1", "Welcher Satz ist eine Behauptung *mit Begründung*?", "Im Labor isst man nicht, weil Chemikalien an den Händen sein können.", [["Im Labor isst man nicht!", "Hier fehlt die Begründung."], ["Alle wissen das doch.", "Das begründet nichts."]], "Das Wort „weil“ leitet die Begründung ein."),
-			choice("c2", "Zwei Quellen widersprechen sich. Was tust du?", "Ich prüfe, wer sie wann geschrieben hat, und suche eine dritte.", [["Ich nehme die kürzere.", "Die Länge sagt nichts über die Wahrheit."], ["Ich mische beide zusammen.", "Dann wird die Antwort nicht richtiger."]], "Vergleichen hilft: Vielleicht ist eine Quelle veraltet."),
-			tap("t3", "Welche Sätze stehen in *Fachsprache*?", ["Die Wurzel nimmt Wasser auf.", "Die Pflanze trinkt.", "Das Okular vergrößert 10-fach.", "Da drin ist alles riesig."], [0, 2], "„Trinkt“ und „riesig“ sind Alltagssprache."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche Fragen stellst du an eine *Quelle*?", ["Wer hat sie geschrieben?", "Wann?", "Ist sie bunt?", "Nennt sie Belege?"], [0, 1, 3], "Bunt oder nicht: Das sagt nichts über den Inhalt.", "Eine Frage hilft dir nicht weiter."),
+		type("t2", "Wie heißt „Blütenstaub“ in der *Fachsprache*?", ["Pollen", "der Pollen", "die Pollen"], "Die Staubblätter bilden den Pollen.", "Allergiker kennen das Wort gut."),
+		tap("t3", "Welche Sätze stehen in *Fachsprache*?", ["Die Wurzel nimmt Wasser auf.", "Die Pflanze trinkt.", "Das Okular vergrößert 10-fach.", "Da drin ist alles riesig."], [0, 2], "„Trinkt“ und „riesig“ sind Alltagssprache.", "Welche Sätze könnten so in einem Biologiebuch stehen?"),
+	],
+	bonus: [
+		choice("which", "Deine Frage: Wie viele Wildbienenarten leben *heute* in Bayern?\nQuelle 1: Lexikon von 1978, nennt Belege\nQuelle 2: Seite eines Museums, von diesem Jahr, nennt Belege\nQuelle 3: Werbung für Honig, von diesem Jahr\nWelche Quelle passt?", "Quelle 2, sie ist aktuell und belegt", [["Quelle 1, denn ein Lexikon veraltet nie", "Seit 1978 kann sich viel verändert haben."], ["Quelle 3, denn Honigfirmen kennen Bienen", "Werbung will verkaufen und nennt oft keine Belege."], ["Quelle 1 und 3, denn doppelt hält besser", "Zwei schwache Quellen ersetzen keine gute."]], "Wer hat es geschrieben, wann, und gibt es Belege? Nur bei der Museumsseite passt alles zu deiner Frage.", "In der Frage steht „heute“. Prüf bei jeder Quelle das Jahr und die Belege."),
+		choice("mole", "„Der Maulwurf hält keinen Winterschlaf. Er frisst vor allem Regenwürmer. Bei Frost sind sie tief im Boden, dann gräbt er dort. Im Sommer erbeutet er auch Larven von Käfern.“\nWas macht der Maulwurf bei Frost?", "Er gräbt tief unten nach Regenwürmern.", [["Er schläft, bis es wieder warm wird.", "Lies den ersten Satz noch einmal."], ["Er frisst Käferlarven.", "Von ihnen steht nur etwas über den Sommer."], ["Er frisst Wurzeln von Pflanzen.", "Davon steht nichts im Text."]], "Die Antwort steckt in zwei Sätzen: Er frisst Regenwürmer, und bei Frost sind sie tief im Boden.", "Such die Stelle mit „Frost“. Was bedeutet „dort“, und was frisst er am liebsten?"),
+	],
 	jobs: ["„Wer rennt, schnauft mehr, weil der Körper mehr Luft will.“ Sag es in Fachsprache.", "„Macht dich doppelt so stark“: Taugt diese Werbung für die Hausaufgabe?"],
 	starts: ["Fachlich heißt es: …", "Die Quelle ist …, weil …", "Es fehlen Belege für …"],
 	topic: "Vier Quellen auf dem Tisch",
@@ -973,17 +955,15 @@ const history: StudioLesson = {
 	],
 	tip: "Woher kamen die Maden im offenen Glas?",
 	slips: ["Dann wären auch im bedeckten Glas Maden.", "Luft kam in beide Gläser."],
-	practice: {
-		1: [
-			choice("c1", "Warum gab es im Glas *mit Gaze* keine Maden im Fleisch?", "Die Fliegen konnten keine Eier auf das Fleisch legen.", [["Das Fleisch war älter.", "In beiden Gläsern war das gleiche Fleisch."], ["Die Gaze hielt die Luft ab.", "Durch Gaze kommt Luft hindurch."]], "Nur aus Fliegeneiern werden Maden.", "Wo saßen die Fliegen?"),
-			tap("t1", "Wodurch *verändert* sich Wissen?", ["neue Versuche", "neue Geräte", "laute Behauptungen", "neue Beobachtungen"], [0, 1, 3], "Lautstärke ist kein Beweis.", "Eines davon überzeugt keinen Forscher."),
-		],
-		2: [
-			choice("c2", "Vor Hooke wusste niemand von *Zellen*. Warum?", "Ohne Mikroskop kann man sie nicht sehen.", [["Es gab damals noch keine Zellen.", "Lebewesen bestanden immer schon daraus."], ["Niemand interessierte sich für Kork.", "Es fehlte vor allem das Gerät."]], "Neue Geräte ermöglichen neue Beobachtungen."),
-			type("t2", "Wer zeigte 1628, dass das Blut *im Kreis* fließt?", ["Harvey", "William Harvey"], "Damit widerlegte er Galen."),
-			choice("c3", "Was wäre passiert, wenn Maden *von selbst* aus Fleisch entstünden?", "In beiden Gläsern wären Maden gewesen.", [["In keinem Glas wären Maden gewesen.", "Dann gäbe es ja nichts zu erklären."], ["Nur im Glas mit Gaze wären Maden.", "Die Gaze macht keine Maden."]], "Weil es nur im offenen Glas geschah, war die Idee widerlegt."),
-		],
-	},
+	practice: [
+		choice("c1", "Warum gab es im Glas *mit Gaze* keine Maden im Fleisch?", "Die Fliegen konnten keine Eier auf das Fleisch legen.", [["Das Fleisch war älter.", "In beiden Gläsern war das gleiche Fleisch."], ["Die Gaze hielt die Luft ab.", "Durch Gaze kommt Luft hindurch."]], "Nur aus Fliegeneiern werden Maden.", "Wo saßen die Fliegen?"),
+		tap("t1", "Wodurch *verändert* sich Wissen?", ["neue Versuche", "neue Geräte", "laute Behauptungen", "neue Beobachtungen"], [0, 1, 3], "Lautstärke ist kein Beweis.", "Eines davon überzeugt keinen Forscher."),
+		choice("c2", "Vor Hooke wusste niemand von *Zellen*. Warum?", "Ohne Mikroskop kann man sie nicht sehen.", [["Es gab damals noch keine Zellen.", "Lebewesen bestanden immer schon daraus."], ["Niemand interessierte sich für Kork.", "Es fehlte vor allem das Gerät."]], "Neue Geräte ermöglichen neue Beobachtungen.", "Wie groß sind die meisten Zellen?"),
+	],
+	bonus: [
+		choice("c3", "Was wäre passiert, wenn Maden *von selbst* aus Fleisch entstünden?", "In beiden Gläsern wären Maden gewesen.", [["In keinem Glas wären Maden gewesen.", "Dann gäbe es ja nichts zu erklären."], ["Nur im Glas mit Gaze wären Maden.", "Die Gaze macht keine Maden."]], "Weil es nur im offenen Glas geschah, war die Idee widerlegt.", "Dann bräuchte es keine Fliegen. Was hätte die Gaze dann noch geändert?"),
+		choice("harvey", "Harvey rechnete nach: In einer halben Stunde pumpt das Herz mehr Blut, als im ganzen Körper ist.\nWarum sprach das gegen Galen?", "So viel Blut kann der Körper nicht neu bilden.", [["Das Herz bildet das Blut und nicht die Leber.", "Harvey meinte nicht, dass das Herz Blut bildet. Es pumpt es nur."], ["Der Körper verbraucht noch viel mehr Blut.", "Dann wäre bald keines mehr da."], ["Das Herz schlägt bei jedem Menschen gleich schnell.", "Das stimmt nicht und hat mit Galen nichts zu tun."]], "Es muss also dasselbe Blut sein, das immer wieder im Kreis fließt. Eine Rechnung hat eine sehr alte Vorstellung widerlegt.", "Galen dachte, das Blut werde ständig neu gebildet und verbraucht. Passt das zu so großen Mengen?"),
+	],
 	jobs: ["Welche Rolle spielten die Gläser mit Gaze?", "Ein Schulbuch von 1950 und eins von heute sind sich uneinig. Was tust du?"],
 	starts: ["Die Gläser mit Gaze …", "Ich vergleiche …", "Wissen ändert sich, weil …"],
 	topic: "Redis Gläser von 1668",

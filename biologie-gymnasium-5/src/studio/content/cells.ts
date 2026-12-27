@@ -1,7 +1,7 @@
 // Lernbereich 2.2: what is alive, what it is made of.
 import { alive, cells, levels, seedling, tissues } from "../scenes/cells";
 import type { Control, StudioLesson } from "../types";
-import { c, choice, mark, place, spot, tap, tune, type } from "./make";
+import { c, choice, mark, order, place, spot, tap, tune, type } from "./make";
 
 const signs: StudioLesson = {
 	id: "bg5-kennzeichen-lebewesen",
@@ -85,17 +85,15 @@ const signs: StudioLesson = {
 	],
 	tip: "Reicht es, ein paar Kennzeichen zu zeigen?",
 	slips: ["Du bist selbst warm und lebst.", "Lebewesen bewegen sich sehr wohl."],
-	practice: {
-		1: [
-			tap("t1", "Welche sind *Kennzeichen des Lebens*?", ["Stoffwechsel", "Fortpflanzung", "bunte Farbe", "Aufbau aus Zellen"], [0, 1, 3], "Bunt sind auch Spielzeuge.", "Eines gilt auch für Bauklötze."),
-			choice("c1", "Eine Blüte *schließt* sich am Abend. Was zeigt das?", "Auch Pflanzen reagieren und bewegen sich.", [["Die Pflanze ist tot.", "Morgens öffnet sie sich wieder."], ["Pflanzen können laufen.", "Sie bleiben an ihrem Platz."]], "Aktive Bewegung gibt es auch bei Pflanzen.", "Was nimmt die Blüte wahr?"),
-		],
-		2: [
-			choice("c2", "Ein *Kristall* wird jeden Tag größer. Lebt er?", "Nein, denn es fehlen andere Kennzeichen wie Zellen und Stoffwechsel.", [["Ja, denn er wächst.", "Ein Kennzeichen allein genügt nicht."], ["Nein, denn er ist zu klein.", "Auch winzige Lebewesen leben."]], "Erst alle Kennzeichen zusammen machen ein Lebewesen aus."),
-			choice("c3", "Wie prüfst du, ob ein alter *Bohnensamen* noch lebt?", "Ich halte ihn feucht und warm und warte, ob er keimt.", [["Ich zerdrücke ihn.", "Dann kann er nicht mehr keimen."], ["Ich lege ihn in den Gefrierschrank.", "Zum Keimen braucht er Wärme."]], "Keimt er, war er lebendig."),
-			type("t2", "Eine Katze frisst, atmet und gibt Kot ab. Wie heißt dieses *Kennzeichen*?", ["Stoffwechsel", "der Stoffwechsel"], "Stoffe werden aufgenommen, umgewandelt und abgegeben."),
-		],
-	},
+	practice: [
+		tap("t1", "Welche sind *Kennzeichen des Lebens*?", ["Stoffwechsel", "Fortpflanzung", "bunte Farbe", "Aufbau aus Zellen"], [0, 1, 3], "Bunt sind auch Spielzeuge.", "Eines gilt auch für Bauklötze."),
+		choice("c1", "Eine Blüte *schließt* sich am Abend. Was zeigt das?", "Auch Pflanzen reagieren und bewegen sich.", [["Die Pflanze ist tot.", "Morgens öffnet sie sich wieder."], ["Pflanzen können laufen.", "Sie bleiben an ihrem Platz."]], "Aktive Bewegung gibt es auch bei Pflanzen.", "Was nimmt die Blüte wahr?"),
+		type("t2", "Eine Katze frisst, atmet und gibt Kot ab. Wie heißt dieses *Kennzeichen*?", ["Stoffwechsel", "der Stoffwechsel"], "Stoffe werden aufgenommen, umgewandelt und abgegeben.", "Etwas geht hinein, wird umgewandelt, und etwas anderes kommt heraus."),
+	],
+	bonus: [
+		choice("c3", "Wie prüfst du, ob ein alter *Bohnensamen* noch lebt?", "Ich halte ihn feucht und warm und warte, ob er keimt.", [["Ich zerdrücke ihn und suche innen nach etwas Grünem.", "Dann kann er nicht mehr keimen."], ["Ich lege ihn in den Gefrierschrank und schaue, ob er wächst.", "Zum Keimen braucht er Wärme."]], "Keimt er, war er lebendig.", "Was macht ein lebender Samen, wenn er Wasser und Wärme bekommt?"),
+		choice("unknown", "Eine Forscherin untersucht ein graues Pulver in warmem Zuckerwasser.\nEs besteht aus lauter Zellen.\nEs verbraucht Zucker und gibt ein Gas ab.\nNach ein paar Stunden sind es mehr Zellen als vorher.\nWas könnte es sein?", "Hefe", [["zermahlener Kristall", "Auch ein Kristall kann wachsen. Er besteht aber nicht aus Zellen."], ["Asche von einer Kerze", "Eine Flamme verbraucht Stoffe. Asche tut das nicht, und Zellen hat sie auch nicht."], ["feiner Sand", "Sand verbraucht keinen Zucker."]], "Zellen, Stoffwechsel und Fortpflanzung: Zusammen zeigen sie, dass hier etwas lebt. Hefe besteht aus winzigen Pilzen.", "Prüf jede Antwort an allen drei Beobachtungen."),
+	],
 	jobs: ["Prüfe mit den Kennzeichen: Ist ein Saugroboter ein Lebewesen?", "Ein trockener Bohnensamen: Lebt er? Schlage einen Versuch vor."],
 	starts: ["Der Roboter zeigt …", "Es fehlen …", "Zum Prüfen lege ich …"],
 	topic: "Katze, Kerze, Saugroboter",
@@ -183,17 +181,15 @@ const cell: StudioLesson = {
 	],
 	tip: "Welche drei Teile fehlten der Tierzelle?",
 	slips: ["Diese drei haben beide.", "Zellkern und Zellmembran haben beide."],
-	practice: {
-		1: [
-			tap("t1", "Was haben *Tierzellen und Pflanzenzellen* gemeinsam?", ["Zellkern", "Zellwand", "Zellmembran", "Zellplasma"], [0, 2, 3], "Eine Zellwand hat nur die Pflanzenzelle.", "Ein Teil macht Pflanzenzellen eckig."),
-			type("t2", "Welcher Teil *steuert* die Zelle?", ["Zellkern", "der Zellkern", "Kern", "der Kern"], "Der Zellkern enthält die Erbinformation.", "Er sieht aus wie eine Kugel."),
-		],
-		2: [
-			choice("c1", "Eckige Zellen, dicht an dicht, mit *grünen Körnchen*. Woher stammen sie?", "aus einem grünen Pflanzenteil", [["aus der Mundschleimhaut", "Diese Zellen sind rundlich und nicht grün."], ["aus der Zwiebelhaut", "Sie ist nicht grün."]], "Grüne Körnchen sind Chloroplasten."),
-			choice("c2", "Eine Zelle hat keine Chloroplasten. Kann sie trotzdem eine *Pflanzenzelle* sein?", "Ja, wenn sie Zellwand und große Vakuole hat.", [["Nein, niemals.", "Denk an die Zwiebelhaut."], ["Ja, wenn sie rund ist.", "Runde Zellen ohne Wand sind eher Tierzellen."]], "Nicht grüne Pflanzenteile haben keine Chloroplasten."),
-			tap("t3", "Welche Teile fehlen einer Zelle der *Mundschleimhaut*?", ["Zellwand", "Zellkern", "Chloroplasten", "große Vakuole"], [0, 2, 3], "Sie ist eine Tierzelle: Membran, Plasma und Kern sind da."),
-		],
-	},
+	practice: [
+		tap("t1", "Was haben *Tierzellen und Pflanzenzellen* gemeinsam?", ["Zellkern", "Zellwand", "Zellmembran", "Zellplasma"], [0, 2, 3], "Eine Zellwand hat nur die Pflanzenzelle.", "Ein Teil macht Pflanzenzellen eckig."),
+		type("t2", "Welcher Teil *steuert* die Zelle?", ["Zellkern", "der Zellkern", "Kern", "der Kern"], "Der Zellkern enthält die Erbinformation.", "Er sieht aus wie eine Kugel."),
+		tap("t3", "Welche Teile fehlen einer Zelle der *Mundschleimhaut*?", ["Zellwand", "Zellkern", "Chloroplasten", "große Vakuole"], [0, 2, 3], "Sie ist eine Tierzelle: Membran, Plasma und Kern sind da.", "Die Mundschleimhaut stammt vom Menschen. Welche Teile haben nur Pflanzenzellen?"),
+	],
+	bonus: [
+		choice("c2", "Eine Zelle hat keine Chloroplasten. Kann sie trotzdem eine *Pflanzenzelle* sein?", "Ja, wenn sie Zellwand und große Vakuole hat.", [["Nein, denn jede Pflanzenzelle ist grün.", "Denk an die Zwiebelhaut."], ["Ja, wenn sie rund ist.", "Runde Zellen ohne Wand sind eher Tierzellen."]], "Nicht grüne Pflanzenteile haben keine Chloroplasten.", "Sind alle Teile einer Pflanze grün? Denk an Wurzeln und Zwiebeln."),
+		choice("three", "Drei Zellen im Mikroskop:\nZelle 1: Zellkern, keine Zellwand\nZelle 2: Zellkern, Zellwand, große Vakuole, keine Chloroplasten\nZelle 3: Zellkern, Zellwand, große Vakuole, Chloroplasten\nWoher stammen sie?", "1 Mundschleimhaut, 2 Zwiebelhaut, 3 Wasserpest", [["1 Zwiebelhaut, 2 Mundschleimhaut, 3 Wasserpest", "Die Zwiebel ist eine Pflanze. Ihre Zellen haben eine Zellwand."], ["1 Mundschleimhaut, 2 Wasserpest, 3 Zwiebelhaut", "Die Wasserpest ist grün, die Zwiebelhaut nicht."], ["1 Wasserpest, 2 Zwiebelhaut, 3 Mundschleimhaut", "Chloroplasten gibt es im Mund nicht."]], "Die Zellwand trennt Pflanze und Tier. Die Chloroplasten trennen grüne von nicht grünen Pflanzenteilen.", "Frag zuerst nach der Zellwand, dann nach den Chloroplasten."),
+	],
 	jobs: ["Eckige Zellen mit grünen Körnchen: Bestimme den Zelltyp und begründe.", "Zwiebelhaut hat keine Chloroplasten. Warum sind es trotzdem Pflanzenzellen?"],
 	starts: ["Es ist eine …, denn …", "Chloroplasten gibt es nur …", "Trotzdem erkenne ich …"],
 	topic: "Zwei Zellen im Vergleich",
@@ -281,17 +277,15 @@ const organism: StudioLesson = {
 	],
 	tip: "Sind die Zellen gleich oder verschieden?",
 	slips: ["Das Herz ist schon ein Organ.", "Das wäre der ganze Organismus."],
-	practice: {
-		1: [
-			type("t1", "Mehrere *Gewebe* arbeiten zusammen. Was bilden sie?", ["Organ", "ein Organ", "das Organ", "Organe"], "Das Herz ist ein Organ.", "Zum Beispiel Herz, Magen oder Lunge."),
-			tap("t2", "Welche sind *Organe*?", ["Herz", "Muskelzelle", "Magen", "Lunge"], [0, 2, 3], "Eine Muskelzelle ist nur ein einzelner Baustein.", "Eines ist viel zu klein."),
-		],
-		2: [
-			choice("c1", "Warum ist der *Magen* kein Gewebe?", "Er besteht aus mehreren verschiedenen Geweben.", [["Er ist zu groß.", "Nicht die Größe zählt, sondern der Aufbau."], ["Er besteht nicht aus Zellen.", "Alle Organe bestehen aus Zellen."]], "Ein Gewebe hat nur gleichartige Zellen."),
-			choice("c2", "Was ist die richtige *Reihenfolge*?", "Zelle, Gewebe, Organ, Organsystem, Organismus", [["Zelle, Organ, Gewebe, Organismus, Organsystem", "Organe bestehen aus Geweben, nicht umgekehrt."], ["Gewebe, Zelle, Organsystem, Organ, Organismus", "Am Anfang steht der kleinste Baustein."]], "Jede Ebene baut auf der vorigen auf."),
-			tap("t3", "Was stimmt für die *Mundschleimhaut*?", ["flache Zellen", "feste Zellwände", "ein tierisches Gewebe", "unregelmäßige Form"], [0, 2, 3], "Zellwände haben nur Pflanzenzellen."),
-		],
-	},
+	practice: [
+		type("t1", "Mehrere *Gewebe* arbeiten zusammen. Was bilden sie?", ["Organ", "ein Organ", "das Organ", "Organe"], "Das Herz ist ein Organ.", "Zum Beispiel Herz, Magen oder Lunge."),
+		tap("t2", "Welche sind *Organe*?", ["Herz", "Muskelzelle", "Magen", "Lunge"], [0, 2, 3], "Eine Muskelzelle ist nur ein einzelner Baustein.", "Eines ist viel zu klein."),
+		tap("t3", "Was stimmt für die *Mundschleimhaut*?", ["flache Zellen", "feste Zellwände", "ein tierisches Gewebe", "unregelmäßige Form"], [0, 2, 3], "Zellwände haben nur Pflanzenzellen.", "Die Mundschleimhaut stammt vom Menschen. Eine Angabe passt nur zu Pflanzenzellen."),
+	],
+	bonus: [
+		choice("c1", "Warum ist der *Magen* kein Gewebe?", "Er besteht aus mehreren verschiedenen Geweben.", [["Er ist viel größer als jedes andere Gewebe.", "Nicht die Größe zählt, sondern der Aufbau."], ["Er besteht nicht aus Zellen, sondern aus Muskeln.", "Auch Muskeln bestehen aus Zellen."]], "Ein Gewebe hat nur gleichartige Zellen.", "Wie viele Arten von Zellen hat ein Gewebe? Und wie ist das beim Magen?"),
+		order("tree", "Auch eine Pflanze hat Organisationsebenen. Hier ist sogar etwas dabei, das kleiner ist als eine Zelle.\nTipp alles vom Kleinsten bis zum Größten an.", ["Chloroplast", "eine grüne Zelle", "grünes Gewebe im Blatt", "ein Blatt", "der ganze Kirschbaum"], "Der Chloroplast ist nur ein Teil der Zelle. Das Blatt ist ein Organ, denn es besteht aus mehreren Geweben. Der Baum ist der Organismus.", "Was liegt in der Zelle? Und was besteht aus vielen gleichartigen Zellen?"),
+	],
 	jobs: ["Zwiebelhaut und Mundschleimhaut im Mikroskop: Beschreibe die Unterschiede.", "Ordne den Magen ein. Warum ist er ein Organ und kein Gewebe?"],
 	starts: ["Die Zellen der Zwiebelhaut …", "Der Magen besteht aus …", "Er gehört zum …"],
 	topic: "Von der Zelle bis zu Malik",

@@ -1,11 +1,13 @@
 import { CORE_LESSONS, findLesson, LESSONS } from "../curriculum";
-import type { Level } from "../model/types";
+import type { TextNumber } from "../model/types";
 import { canReview } from "../practice";
+import { FORMER_LEVEL_1 } from "../studio/former-level";
 import {
 	goalKey,
 	goalsReached,
 	solvedKey,
 	studioDone,
+	type TaskGroup,
 } from "../studio/stars";
 
 export const STORAGE_KEY = "biologie_gy5_academy_progress_v1";
@@ -13,23 +15,23 @@ export interface Progress {
 	/** A confirmed reset must also replace the state held by older tabs. */
 	resetAt: number;
 	activeLessonId: string;
-	level: Level;
 	quizDone: string[];
 	workshopDone: string[];
 	writingDone: string[];
 	drafts: Record<string, string>;
 	/**
-	 * Lessons finished in the first version: quick check, workshop and an own
-	 * text compared with the model on level 1. They stay finished.
+	 * Lessons whose required tasks were finished under an earlier rule: in the
+	 * first version quick check, workshop and an own text compared with the
+	 * model, in version 0.1 all of level 1. They stay finished.
 	 */
 	earlier: string[];
 	/** Reached workshop goals, "lesson:1" to "lesson:3". */
 	goals: string[];
-	/** Solved practice tasks, "lesson:level:task". */
+	/** Solved practice tasks, "lesson:group:task"; see TaskGroup. */
 	solved: string[];
 }
-export const writingKey = (id: string, level: Level): string =>
-	`${id}:${level}`;
+export const writingKey = (id: string, text: TextNumber): string =>
+	`${id}:${text}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
 	LESSONS.flatMap((lesson) => [
@@ -41,7 +43,6 @@ export function freshProgress(): Progress {
 	return {
 		resetAt: 0,
 		activeLessonId: CORE_LESSONS[0].id,
-		level: 1,
 		quizDone: [],
 		workshopDone: [],
 		writingDone: [],
@@ -94,6 +95,29 @@ export function parseProgress(raw: string | null): Progress {
 		const writingDone = strings(data.writingDone, writingKeys).filter((key) =>
 			canReview(drafts[key] ?? ""),
 		);
+		const solved = lessonKeys(
+			data.solved,
+			/^[a-z0-9-]+:(?:1|2|bonus):[a-z0-9-]+$/,
+		);
+		// The first version did not know this list; read it from its marks once.
+		const earlier = Array.isArray(data.earlier)
+			? strings(data.earlier, lessonIds)
+			: quizDone.filter(
+					(id) =>
+						workshopDone.includes(id) &&
+						writingDone.includes(writingKey(id, 1)),
+				);
+		// Only progress from the time of the two levels names a level. There the
+		// quick check and two tasks were the whole level 1; it stays finished.
+		if ("level" in data)
+			for (const id of quizDone)
+				if (
+					!earlier.includes(id) &&
+					(FORMER_LEVEL_1[id] ?? "")
+						.split(" ")
+						.every((task) => solved.includes(solvedKey(id, "1", task)))
+				)
+					earlier.push(id);
 		return {
 			resetAt:
 				typeof data.resetAt === "number" &&
@@ -106,21 +130,13 @@ export function parseProgress(raw: string | null): Progress {
 				lessonIds.has(data.activeLessonId)
 					? data.activeLessonId
 					: base.activeLessonId,
-			level: data.level === 2 ? 2 : 1,
 			quizDone,
 			workshopDone,
 			writingDone,
 			drafts,
-			// The first version did not know this list; read it from its marks once.
-			earlier: Array.isArray(data.earlier)
-				? strings(data.earlier, lessonIds)
-				: quizDone.filter(
-						(id) =>
-							workshopDone.includes(id) &&
-							writingDone.includes(writingKey(id, 1)),
-					),
+			earlier,
 			goals: lessonKeys(data.goals, /^[a-z0-9-]+:[123]$/),
-			solved: lessonKeys(data.solved, /^[a-z0-9-]+:[12]:[a-z0-9-]+$/),
+			solved,
 		};
 	} catch {
 		return base;
@@ -144,7 +160,7 @@ export function mergeProgress(
 	baseline: Progress,
 ): Progress {
 	if (stored.resetAt > own.resetAt)
-		return { ...stored, activeLessonId: own.activeLessonId, level: own.level };
+		return { ...stored, activeLessonId: own.activeLessonId };
 	if (own.resetAt > stored.resetAt) return own;
 	const join = (a: string[], b: string[]) => [...new Set([...a, ...b])];
 	const drafts: Progress["drafts"] = {};
@@ -201,10 +217,10 @@ export function resetProgress(previous: Progress): Progress {
 export function updateDraft(
 	progress: Progress,
 	id: string,
-	level: Level,
+	number: TextNumber,
 	text: string,
 ): void {
-	const key = writingKey(id, level);
+	const key = writingKey(id, number);
 	const trimmed = text.slice(0, 8000);
 	if (progress.drafts[key] !== trimmed) {
 		progress.drafts[key] = trimmed;
@@ -224,30 +240,36 @@ export function recordGoal(progress: Progress, id: string, goal: number): void {
 export function recordTask(
 	progress: Progress,
 	id: string,
-	level: Level,
+	group: Exclude<TaskGroup, "2">,
 	task: string,
 ): void {
 	if (task === "quiz") add(progress.quizDone, id);
-	else add(progress.solved, solvedKey(id, level, task));
+	else add(progress.solved, solvedKey(id, group, task));
 }
 /** Counts only for the exact text that was compared with the model. */
 export function confirmWriting(
 	progress: Progress,
 	id: string,
-	level: Level,
+	number: TextNumber,
 	compared: string,
 ): boolean {
-	const key = writingKey(id, level);
+	const key = writingKey(id, number);
 	if (!canReview(compared) || progress.drafts[key] !== compared.slice(0, 8000))
 		return false;
 	add(progress.writingDone, key);
 	return true;
 }
 
+/** Whether a text of the child's own was compared with its model. */
+export const isWritten = (
+	progress: Progress,
+	id: string,
+	number: TextNumber,
+): boolean => progress.writingDone.includes(writingKey(id, number));
+
 /**
- * Three workshop goals and the tasks of one of the two levels. The level that
- * is open now plays no part, so a finished lesson stays finished. Everything
- * the first version called complete is complete by this rule as well.
+ * Three workshop goals and the required tasks; the bonus is never needed.
+ * Everything an earlier version called complete is complete by this rule too.
  */
 export function isComplete(progress: Progress, id: string): boolean {
 	const lesson = findLesson(id);
